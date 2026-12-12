@@ -1,0 +1,1377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFileFailed" xml:space="preserve">
+    <value>Asura не удалось добавить выбранный файл. {reason}</value>
+  </data>
+  <data name="AddFilterConditionName" xml:space="preserve">
+    <value>Добавить условие фильтра</value>
+  </data>
+  <data name="AddFilterConditionTooltip" xml:space="preserve">
+    <value>Добавить условие</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Добавить строку</value>
+  </data>
+  <data name="AddRowMenuName" xml:space="preserve">
+    <value>Добавить строку базы данных из контекстного меню</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Добавить строку базы данных</value>
+  </data>
+  <data name="AddRowTooltip" xml:space="preserve">
+    <value>Добавить строку</value>
+  </data>
+  <data name="ApplyCellEditorName" xml:space="preserve">
+    <value>Применить значение редактора ячейки базы данных</value>
+  </data>
+  <data name="ApplyFilterName" xml:space="preserve">
+    <value>Применить фильтр таблицы</value>
+  </data>
+  <data name="CatalogExtractionTimedOut" xml:space="preserve">
+    <value>Извлечение каталога остановлено через {seconds} с.</value>
+  </data>
+  <data name="CatalogFirstObjectsOnly" xml:space="preserve">
+    <value>Загружены только первые {loaded} из {total} объектов.</value>
+  </data>
+  <data name="CatalogIntrinsicLimit" xml:space="preserve">
+    <value>Каталог встроенных символов достиг безопасного лимита метаданных.</value>
+  </data>
+  <data name="CatalogIntrinsicTimedOut" xml:space="preserve">
+    <value>Извлечение встроенных символов остановлено через {seconds} с.</value>
+  </data>
+  <data name="CatalogIntrinsicUnavailable" xml:space="preserve">
+    <value>Встроенные метаданные SQL недоступны для этого подключения.</value>
+  </data>
+  <data name="CatalogParameterCountLimit" xml:space="preserve">
+    <value>Каталог подпрограмм достиг безопасного лимита количества параметров.</value>
+  </data>
+  <data name="CatalogRoutineArityContradicts" xml:space="preserve">
+    <value>Подпрограмма «{routine}» исключена из списка, так как количество её аргументов противоречит её параметрам.</value>
+  </data>
+  <data name="CatalogRoutineArityInvalid" xml:space="preserve">
+    <value>Подпрограмма «{routine}» исключена из списка, так как метаданные о количестве её аргументов некорректны.</value>
+  </data>
+  <data name="CatalogRoutineArityTooLarge" xml:space="preserve">
+    <value>Подпрограмма «{routine}» исключена из списка, так как количество её аргументов превышает безопасный предел.</value>
+  </data>
+  <data name="CatalogRoutineBudgetSpent" xml:space="preserve">
+    <value>В каталоге подпрограмм исчерпан бюджет метаданных.</value>
+  </data>
+  <data name="CatalogRoutineCountLimit" xml:space="preserve">
+    <value>Каталог подпрограмм достиг безопасного лимита количества подпрограмм.</value>
+  </data>
+  <data name="CatalogRoutineLimit" xml:space="preserve">
+    <value>Каталог подпрограмм достиг безопасного лимита метаданных.</value>
+  </data>
+  <data name="CatalogRoutineParametersInconsistent" xml:space="preserve">
+    <value>Подпрограмма «{routine}» исключена из списка, так как метаданные её параметров противоречивы.</value>
+  </data>
+  <data name="CatalogRoutineSizeLimit" xml:space="preserve">
+    <value>Каталог подпрограмм достиг безопасного лимита размера метаданных.</value>
+  </data>
+  <data name="CatalogRoutineTimedOut" xml:space="preserve">
+    <value>Извлечение подпрограмм остановлено через {seconds} с.</value>
+  </data>
+  <data name="CatalogRoutinesUnavailable" xml:space="preserve">
+    <value>Метаданные подпрограмм недоступны для этого подключения.</value>
+  </data>
+  <data name="CatalogSizeLimit" xml:space="preserve">
+    <value>Каталог достиг безопасного лимита размера метаданных.</value>
+  </data>
+  <data name="CellEditorDialogName" xml:space="preserve">
+    <value>Диалог редактора ячейки базы данных</value>
+  </data>
+  <data name="CellEditorTitle" xml:space="preserve">
+    <value>Редактор ячейки</value>
+  </data>
+  <data name="CellEditorValueName" xml:space="preserve">
+    <value>Значение редактора ячейки для {column}</value>
+  </data>
+  <data name="ChooseFileForColumnTitle" xml:space="preserve">
+    <value>Выберите файл для «{column}»</value>
+  </data>
+  <data name="ChooseFilterColumnAndOperator" xml:space="preserve">
+    <value>Сначала выберите столбец и оператор.</value>
+  </data>
+  <data name="ClearFilterName" xml:space="preserve">
+    <value>Очистить фильтр таблицы</value>
+  </data>
+  <data name="ClipboardCopyTooLarge" xml:space="preserve">
+    <value>Данные слишком велики для буфера обмена. Экспортируйте текущую страницу в файл.</value>
+  </data>
+  <data name="ClipboardNoText" xml:space="preserve">
+    <value>Буфер обмена не содержит текста.</value>
+  </data>
+  <data name="ClipboardValueTooLarge" xml:space="preserve">
+    <value>Значение в буфере обмена превышает 16 МиБ.</value>
+  </data>
+  <data name="ClipboardWriteFailed" xml:space="preserve">
+    <value>Asura не удалось скопировать данные в буфер обмена. {reason}</value>
+  </data>
+  <data name="CloseCellEditorName" xml:space="preserve">
+    <value>Закрыть редактор ячейки базы данных</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Закрыть панель базы данных</value>
+  </data>
+  <data name="CloseRowInspectorName" xml:space="preserve">
+    <value>Закрыть инспектор строк</value>
+  </data>
+  <data name="CloseRowInspectorTooltip" xml:space="preserve">
+    <value>Закрыть инспектор строк</value>
+  </data>
+  <data name="ColumnNotEditable" xml:space="preserve">
+    <value>Столбец {column} требует значения, которое нельзя безопасно изменить здесь. Измените его с помощью SQL.</value>
+  </data>
+  <data name="ColumnNotNullable" xml:space="preserve">
+    <value>Столбец {column} не допускает значение NULL.</value>
+  </data>
+  <data name="ColumnRequiresBoolean" xml:space="preserve">
+    <value>Столбец {column} требует значение true или false.</value>
+  </data>
+  <data name="ColumnRequiresFile" xml:space="preserve">
+    <value>Столбец {column} требует файл.</value>
+  </data>
+  <data name="ColumnRequiresValue" xml:space="preserve">
+    <value>Для столбца {column} требуется значение.</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Требуется имя подключения.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Подключено к {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Подключение к {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Не удалось подключиться к {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Нет подключения</value>
+  </data>
+  <data name="ConnectionStringUnreadable" xml:space="preserve">
+    <value>Asura не удаётся прочитать эту строку подключения для {driver}. Проверьте её формат или выберите «Параметры» и заполните поля вручную.</value>
+  </data>
+  <data name="ConnectionSummaryName" xml:space="preserve">
+    <value>Сводка подключения</value>
+  </data>
+  <data name="CopyCellValue" xml:space="preserve">
+    <value>Копировать значение ячейки</value>
+  </data>
+  <data name="CopyCellValueName" xml:space="preserve">
+    <value>Копировать значение активной ячейки базы данных</value>
+  </data>
+  <data name="CopyColumnValues" xml:space="preserve">
+    <value>Копировать все значения столбца</value>
+  </data>
+  <data name="CopyColumnValuesName" xml:space="preserve">
+    <value>Копировать все значения активного столбца базы данных</value>
+  </data>
+  <data name="CopyObjectNameName" xml:space="preserve">
+    <value>Копировать имя этого объекта</value>
+  </data>
+  <data name="CopyRow" xml:space="preserve">
+    <value>Копировать строку</value>
+  </data>
+  <data name="CopyRowAs" xml:space="preserve">
+    <value>Копировать строку как</value>
+  </data>
+  <data name="CopyRowAsCsvName" xml:space="preserve">
+    <value>Копировать выбранную строку базы данных как CSV</value>
+  </data>
+  <data name="CopyRowAsInsertName" xml:space="preserve">
+    <value>Копировать выбранную строку базы данных как инструкцию SQL INSERT</value>
+  </data>
+  <data name="CopyRowAsInsertTooltip" xml:space="preserve">
+    <value>Копировать исполняемую инструкцию INSERT для активной базы данных.</value>
+  </data>
+  <data name="CopyRowAsInsertUnavailable" xml:space="preserve">
+    <value>Для копирования в виде INSERT требуются строки из одной таблицы.</value>
+  </data>
+  <data name="CopyRowAsJsonName" xml:space="preserve">
+    <value>Копировать выбранную строку базы данных как JSON</value>
+  </data>
+  <data name="CopyRowAsName" xml:space="preserve">
+    <value>Копировать выбранную строку базы данных как</value>
+  </data>
+  <data name="CopyRowFailed" xml:space="preserve">
+    <value>Asura не удалось скопировать выбранную строку. {reason}</value>
+  </data>
+  <data name="CopyRowName" xml:space="preserve">
+    <value>Копировать выбранную строку базы данных</value>
+  </data>
+  <data name="CopyValueFailed" xml:space="preserve">
+    <value>Asura не удалось скопировать выбранное значение. {reason}</value>
+  </data>
+  <data name="CsvColumnNameTooLong" xml:space="preserve">
+    <value>Имя столбца в первой строке CSV-файла длиннее {limit} символов. Сократите его и повторите импорт.</value>
+  </data>
+  <data name="CsvColumnNotText" xml:space="preserve">
+    <value>Столбец «{column}» не может хранить текст, поэтому его нельзя импортировать из CSV.</value>
+  </data>
+  <data name="CsvDuplicateColumns" xml:space="preserve">
+    <value>{count, plural, one {Имена столбцов в CSV-файле должны быть уникальными, но имя {names} встречается более одного раза. Переименуйте повторяющиеся столбцы и повторите импорт.} few {Имена столбцов в CSV-файле должны быть уникальными, но имена {names} встречаются более одного раза. Переименуйте повторяющиеся столбцы и повторите импорт.} many {Имена столбцов в CSV-файле должны быть уникальными, но имена {names} встречаются более одного раза. Переименуйте повторяющиеся столбцы и повторите импорт.} other {Имена столбцов в CSV-файле должны быть уникальными, но имена {names} встречаются более одного раза. Переименуйте повторяющиеся столбцы и повторите импорт.}}</value>
+  </data>
+  <data name="CsvEmpty" xml:space="preserve">
+    <value>CSV-файл пуст. Выберите файл, в первой строке которого указаны имена столбцов.</value>
+  </data>
+  <data name="CsvFileTooLarge" xml:space="preserve">
+    <value>CSV-файл слишком велик для импорта. Импортируйте файл размером до 16 МБ или разделите его на меньшие файлы.</value>
+  </data>
+  <data name="CsvGeneratedColumn" xml:space="preserve">
+    <value>Столбец CSV «{column}» заполняется базой данных, поэтому его нельзя импортировать.</value>
+  </data>
+  <data name="CsvMissingColumnName" xml:space="preserve">
+    <value>У каждого столбца должно быть имя в первой строке CSV-файла. Добавьте недостающие имена и повторите импорт.</value>
+  </data>
+  <data name="CsvNoRows" xml:space="preserve">
+    <value>В CSV-файле нет строк с данными.</value>
+  </data>
+  <data name="CsvQuoteInsideValue" xml:space="preserve">
+    <value>В CSV-файле найдена кавычка внутри значения без кавычек на символе {position, number}. Заключите значение в кавычки и продублируйте внутреннюю кавычку, затем повторите импорт.</value>
+  </data>
+  <data name="CsvReadFailed" xml:space="preserve">
+    <value>Asura не удалось прочитать CSV-файл. Убедитесь, что это текстовый файл с разделителями-запятыми и именами столбцов в первой строке, затем повторите импорт.</value>
+  </data>
+  <data name="CsvRowError" xml:space="preserve">
+    <value>Строка CSV {row, number}: {error}</value>
+  </data>
+  <data name="CsvRowWidthMismatch" xml:space="preserve">
+    <value>В строке {row, number} CSV-файла {values, plural, one {# значение} few {# значения} many {# значений} other {# значений}}, но в заголовке {columns, plural, one {# столбец} few {# столбца} many {# столбцов} other {# столбцов}}. Исправьте эту строку и повторите импорт.</value>
+  </data>
+  <data name="CsvTextAfterQuote" xml:space="preserve">
+    <value>В CSV-файле найден текст после закрывающей кавычки на символе {position, number}. Исправьте кавычки и повторите импорт.</value>
+  </data>
+  <data name="CsvTooLargeToStage" xml:space="preserve">
+    <value>Объём импорта слишком велик для подготовки за один раз. Импортируйте меньше строк за раз.</value>
+  </data>
+  <data name="CsvTooManyCells" xml:space="preserve">
+    <value>Импорт изменит более {limit} ячеек. Импортируйте меньше строк за раз.</value>
+  </data>
+  <data name="CsvTooManyColumns" xml:space="preserve">
+    <value>В строке CSV-файла больше {count, plural, one {# столбца} few {# столбцов} many {# столбцов} other {# столбцов}}. Удалите лишние столбцы и повторите импорт.</value>
+  </data>
+  <data name="CsvTooManyRows" xml:space="preserve">
+    <value>В CSV-файле больше {limit} строк. Разделите его на файлы, не превышающие этот лимит, и импортируйте каждый по отдельности.</value>
+  </data>
+  <data name="CsvUnclosedQuote" xml:space="preserve">
+    <value>CSV-файл заканчивается внутри значения в кавычках. Добавьте недостающую закрывающую кавычку и повторите импорт.</value>
+  </data>
+  <data name="CsvUnknownColumn" xml:space="preserve">
+    <value>Столбец CSV «{column}» отсутствует в этой таблице.</value>
+  </data>
+  <data name="CurrentDatabaseName" xml:space="preserve">
+    <value>Текущая база данных</value>
+  </data>
+  <data name="DatabasePerspectiveDiagram" xml:space="preserve">
+    <value>ER-диаграмма</value>
+  </data>
+  <data name="DatabasePerspectiveDiagramName" xml:space="preserve">
+    <value>Показать ER-диаграмму Mermaid базы данных</value>
+  </data>
+  <data name="DatabasePerspectiveName" xml:space="preserve">
+    <value>Представление базы данных</value>
+  </data>
+  <data name="DatabasePerspectiveObjects" xml:space="preserve">
+    <value>Объекты</value>
+  </data>
+  <data name="DatabasePerspectiveObjectsName" xml:space="preserve">
+    <value>Показать объекты базы данных</value>
+  </data>
+  <data name="DatabaseProfileValidationConnectionString" xml:space="preserve">
+    <value>Для сохранённого подключения к базе данных требуется строка подключения.</value>
+  </data>
+  <data name="DatabaseProfileValidationInlineTunnel" xml:space="preserve">
+    <value>Встроенный туннель базы данных должен быть конечной точкой SSH.</value>
+  </data>
+  <data name="DatabaseProfileValidationTunnelBoth" xml:space="preserve">
+    <value>Подключение к базе данных может использовать туннель через сохранённое подключение или собственный туннель, но не оба одновременно.</value>
+  </data>
+  <data name="DeleteRow" xml:space="preserve">
+    <value>Удалить строку</value>
+  </data>
+  <data name="DeleteRowMenuName" xml:space="preserve">
+    <value>Удалить выбранную строку базы данных из контекстного меню</value>
+  </data>
+  <data name="DeleteRowsMenu" xml:space="preserve">
+    <value>{count, plural, one {Удалить # строку} few {Удалить # строки} many {Удалить # строк} other {Удалить # строк}}</value>
+  </data>
+  <data name="DeleteRowsName" xml:space="preserve">
+    <value>Удалить выбранные строки базы данных</value>
+  </data>
+  <data name="DeleteRowsTooltip" xml:space="preserve">
+    <value>Удалить выбранные строки</value>
+  </data>
+  <data name="DiagramChangedWhileSaving" xml:space="preserve">
+    <value>Диаграмма базы данных изменилась, пока диалог сохранения был открыт. Сохраните её снова.</value>
+  </data>
+  <data name="DiagramCopyFailed" xml:space="preserve">
+    <value>Asura не удалось скопировать диаграмму. {reason}</value>
+  </data>
+  <data name="DiagramCopySource" xml:space="preserve">
+    <value>Копировать исходный код</value>
+  </data>
+  <data name="DiagramCopySourceName" xml:space="preserve">
+    <value>Копировать исходный код ER-диаграммы Mermaid</value>
+  </data>
+  <data name="DiagramCopySvg" xml:space="preserve">
+    <value>Копировать SVG</value>
+  </data>
+  <data name="DiagramCopySvgName" xml:space="preserve">
+    <value>Копировать отрисованный SVG ER-диаграммы Mermaid</value>
+  </data>
+  <data name="DiagramFit" xml:space="preserve">
+    <value>Вместить</value>
+  </data>
+  <data name="DiagramFitName" xml:space="preserve">
+    <value>Вместить ER-диаграмму</value>
+  </data>
+  <data name="DiagramFitTooltip" xml:space="preserve">
+    <value>Вместить всю диаграмму</value>
+  </data>
+  <data name="DiagramMustRenderForSvg" xml:space="preserve">
+    <value>Диаграмма должна завершить отрисовку перед экспортом в SVG. Выберите Mermaid Markdown, чтобы экспортировать полную схему без отрисовки.</value>
+  </data>
+  <data name="DiagramName" xml:space="preserve">
+    <value>Отрисованная ER-диаграмма Mermaid</value>
+  </data>
+  <data name="DiagramRenderFailed" xml:space="preserve">
+    <value>Asura не удалось отрисовать ER-диаграмму. {reason}</value>
+  </data>
+  <data name="DiagramSave" xml:space="preserve">
+    <value>Сохранить…</value>
+  </data>
+  <data name="DiagramSaveFailed" xml:space="preserve">
+    <value>Asura не удалось сохранить диаграмму. {reason}</value>
+  </data>
+  <data name="DiagramSaveName" xml:space="preserve">
+    <value>Сохранить ER-диаграмму Mermaid</value>
+  </data>
+  <data name="DiagramStoppedResponding" xml:space="preserve">
+    <value>Диаграмма перестала отвечать. Откройте её заново для повторной отрисовки.</value>
+  </data>
+  <data name="DiagramTooLargeForClipboard" xml:space="preserve">
+    <value>Эта диаграмма слишком велика для буфера обмена. Сохраните её в файл, чтобы сохранить полную диаграмму.</value>
+  </data>
+  <data name="DiagramZoomInName" xml:space="preserve">
+    <value>Увеличить масштаб ER-диаграммы</value>
+  </data>
+  <data name="DiagramZoomInTooltip" xml:space="preserve">
+    <value>Увеличить</value>
+  </data>
+  <data name="DiagramZoomOutName" xml:space="preserve">
+    <value>Уменьшить масштаб ER-диаграммы</value>
+  </data>
+  <data name="DiagramZoomOutTooltip" xml:space="preserve">
+    <value>Уменьшить</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Отключиться</value>
+  </data>
+  <data name="DriverDatabasePathLabel" xml:space="preserve">
+    <value>Путь к базе данных</value>
+  </data>
+  <data name="DriverServiceLabel" xml:space="preserve">
+    <value>Сервис</value>
+  </data>
+  <data name="DuplicateRow" xml:space="preserve">
+    <value>Дублировать строку</value>
+  </data>
+  <data name="DuplicateRowName" xml:space="preserve">
+    <value>Дублировать выбранную строку базы данных</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Изменить это подключение к базе данных</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Изменить подключение…</value>
+  </data>
+  <data name="EditingInnoDbOnly" xml:space="preserve">
+    <value>Безопасное редактирование строк поддерживается только для транзакционных таблиц InnoDB.</value>
+  </data>
+  <data name="EditingKeyNotParameterizable" xml:space="preserve">
+    <value>Этот тип первичного ключа нельзя безопасно параметризовать.</value>
+  </data>
+  <data name="EditingNeedsPrimaryKey" xml:space="preserve">
+    <value>Для безопасного редактирования строк требуется первичный ключ.</value>
+  </data>
+  <data name="EditingNotAdvertised" xml:space="preserve">
+    <value>Эта база данных не сообщает о поддержке безопасного редактирования строк.</value>
+  </data>
+  <data name="EditingRowChanged" xml:space="preserve">
+    <value>Строка изменилась с момента загрузки.</value>
+  </data>
+  <data name="EditingViewsReadOnly" xml:space="preserve">
+    <value>Представления доступны только для чтения.</value>
+  </data>
+  <data name="EmptyResultHint" xml:space="preserve">
+    <value>Подключитесь, затем выполните инструкцию или выберите объект для просмотра его строк.</value>
+  </data>
+  <data name="EnterConnectionStringFirst" xml:space="preserve">
+    <value>Сначала введите строку подключения.</value>
+  </data>
+  <data name="EnterConnectionStringOrUrl" xml:space="preserve">
+    <value>Сначала введите строку подключения или URL.</value>
+  </data>
+  <data name="EnterStatement" xml:space="preserve">
+    <value>Введите инструкцию для выполнения.</value>
+  </data>
+  <data name="ErrorConnectionLost" xml:space="preserve">
+    <value>Подключение к базе данных потеряно.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Ошибка базы данных</value>
+  </data>
+  <data name="ErrorOutcomeUnknown" xml:space="preserve">
+    <value>Asura потеряла связь с базой данных до подтверждения результата, поэтому изменения могли примениться или не примениться. Перезагрузите данные и проверьте их перед повторной попыткой.</value>
+  </data>
+  <data name="ErrorReconnectNextStep" xml:space="preserve">
+    <value>Переподключитесь и повторите попытку.</value>
+  </data>
+  <data name="ErrorSecureConnection" xml:space="preserve">
+    <value>Asura не удалось установить защищённое подключение. Проверьте настройки TLS подключения и повторите попытку.</value>
+  </data>
+  <data name="ErrorServerSaid" xml:space="preserve">
+    <value>Ответ базы данных: {reason}</value>
+  </data>
+  <data name="ErrorServerUnreachable" xml:space="preserve">
+    <value>Asura не удалось связаться с сервером базы данных. Проверьте хост и порт, убедитесь, что сервер запущен, и подключитесь снова.</value>
+  </data>
+  <data name="ErrorStatementsMayHaveRun" xml:space="preserve">
+    <value>Предыдущие инструкции уже могли выполниться. Проверьте базу данных перед повторным запуском.</value>
+  </data>
+  <data name="ErrorTimedOut" xml:space="preserve">
+    <value>База данных не ответила вовремя.</value>
+  </data>
+  <data name="ErrorTimedOutNextStep" xml:space="preserve">
+    <value>Проверьте подключение и повторите попытку.</value>
+  </data>
+  <data name="ExpandedCellEditorName" xml:space="preserve">
+    <value>Развёрнутый редактор ячейки</value>
+  </data>
+  <data name="ExportChooseFolder" xml:space="preserve">
+    <value>Выберите папку для экспорта страницы.</value>
+  </data>
+  <data name="ExportLocationUnsafe" xml:space="preserve">
+    <value>Это расположение нельзя безопасно заменить. Выберите папку на этом компьютере, чтобы прерванный экспорт не повредил существующий файл.</value>
+  </data>
+  <data name="ExportPage" xml:space="preserve">
+    <value>Экспортировать страницу…</value>
+  </data>
+  <data name="ExportPageChanged" xml:space="preserve">
+    <value>Страница базы данных изменилась, пока диалог сохранения был открыт. Начните экспорт заново.</value>
+  </data>
+  <data name="ExportPageDialogTitle" xml:space="preserve">
+    <value>Экспорт страницы</value>
+  </data>
+  <data name="ExportPageFailed" xml:space="preserve">
+    <value>Asura не удалось экспортировать страницу. {reason}</value>
+  </data>
+  <data name="ExportPageName" xml:space="preserve">
+    <value>Экспортировать текущую страницу базы данных</value>
+  </data>
+  <data name="ExportUnsupportedExtension" xml:space="preserve">
+    <value>Asura не может экспортировать страницу в файл «{extension}». Используйте имя с расширением .csv или .json.</value>
+  </data>
+  <data name="FailedConnect" xml:space="preserve">
+    <value>Asura не удалось подключиться к базе данных.</value>
+  </data>
+  <data name="FailedLoadRows" xml:space="preserve">
+    <value>Asura не удалось загрузить строки.</value>
+  </data>
+  <data name="FailedOpenDiagram" xml:space="preserve">
+    <value>Asura не удалось открыть диаграмму.</value>
+  </data>
+  <data name="FailedOpenValue" xml:space="preserve">
+    <value>Asura не удалось открыть полное значение.</value>
+  </data>
+  <data name="FailedReloadAfterSave" xml:space="preserve">
+    <value>Изменения сохранены, но Asura не удалось перезагрузить строки.</value>
+  </data>
+  <data name="FailedRunStatement" xml:space="preserve">
+    <value>Asura не удалось выполнить инструкцию.</value>
+  </data>
+  <data name="FailedSaveChanges" xml:space="preserve">
+    <value>Asura не удалось сохранить изменения.</value>
+  </data>
+  <data name="FieldDatabaseLabel" xml:space="preserve">
+    <value>База данных</value>
+  </data>
+  <data name="FilePathRequired" xml:space="preserve">
+    <value>Требуется путь к файлу базы данных.</value>
+  </data>
+  <data name="FileTypeCsv" xml:space="preserve">
+    <value>Данные CSV</value>
+  </data>
+  <data name="FileTypeJson" xml:space="preserve">
+    <value>Данные JSON</value>
+  </data>
+  <data name="FileTypeMermaidMarkdown" xml:space="preserve">
+    <value>Mermaid Markdown</value>
+  </data>
+  <data name="FileTypeSvgDiagram" xml:space="preserve">
+    <value>Диаграмма SVG</value>
+  </data>
+  <data name="FilterColumnGone" xml:space="preserve">
+    <value>Столбец «{column}» больше не доступен.</value>
+  </data>
+  <data name="FilterColumnName" xml:space="preserve">
+    <value>Столбец фильтра</value>
+  </data>
+  <data name="FilterColumnWatermark" xml:space="preserve">
+    <value>Столбец</value>
+  </data>
+  <data name="FilterConditionEnabledName" xml:space="preserve">
+    <value>Включить это условие фильтра</value>
+  </data>
+  <data name="FilterConditionEnabledTooltip" xml:space="preserve">
+    <value>Учитывать это условие при применении фильтра</value>
+  </data>
+  <data name="FilterListCount" xml:space="preserve">
+    <value>Фильтры IN требуют от 1 до {max} значений, разделённых запятыми.</value>
+  </data>
+  <data name="FilterListTooLong" xml:space="preserve">
+    <value>Списки фильтров ограничены 64 КиБ текста.</value>
+  </data>
+  <data name="FilterOperatorAtLeast" xml:space="preserve">
+    <value>Не меньше</value>
+  </data>
+  <data name="FilterOperatorAtMost" xml:space="preserve">
+    <value>Не больше</value>
+  </data>
+  <data name="FilterOperatorContains" xml:space="preserve">
+    <value>Содержит</value>
+  </data>
+  <data name="FilterOperatorEndsWith" xml:space="preserve">
+    <value>Заканчивается на</value>
+  </data>
+  <data name="FilterOperatorEqual" xml:space="preserve">
+    <value>Равно</value>
+  </data>
+  <data name="FilterOperatorGreaterThan" xml:space="preserve">
+    <value>Больше</value>
+  </data>
+  <data name="FilterOperatorIn" xml:space="preserve">
+    <value>В списке</value>
+  </data>
+  <data name="FilterOperatorIsNotNull" xml:space="preserve">
+    <value>Не является NULL</value>
+  </data>
+  <data name="FilterOperatorIsNull" xml:space="preserve">
+    <value>Является NULL</value>
+  </data>
+  <data name="FilterOperatorLessThan" xml:space="preserve">
+    <value>Меньше</value>
+  </data>
+  <data name="FilterOperatorName" xml:space="preserve">
+    <value>Оператор фильтра</value>
+  </data>
+  <data name="FilterOperatorNotContains" xml:space="preserve">
+    <value>Не содержит</value>
+  </data>
+  <data name="FilterOperatorNotEqual" xml:space="preserve">
+    <value>Не равно</value>
+  </data>
+  <data name="FilterOperatorNotIn" xml:space="preserve">
+    <value>Не в списке</value>
+  </data>
+  <data name="FilterOperatorStartsWith" xml:space="preserve">
+    <value>Начинается с</value>
+  </data>
+  <data name="FilterOperatorWatermark" xml:space="preserve">
+    <value>Оператор</value>
+  </data>
+  <data name="FilterToggle" xml:space="preserve">
+    <value>Фильтр</value>
+  </data>
+  <data name="FilterValueName" xml:space="preserve">
+    <value>Значение фильтра</value>
+  </data>
+  <data name="ImportBusy" xml:space="preserve">
+    <value>Сейчас нельзя импортировать строки. Повторите попытку после завершения текущего изменения.</value>
+  </data>
+  <data name="ImportCsv" xml:space="preserve">
+    <value>Импортировать CSV…</value>
+  </data>
+  <data name="ImportCsvDialogTitle" xml:space="preserve">
+    <value>Импорт строк CSV</value>
+  </data>
+  <data name="ImportCsvFailed" xml:space="preserve">
+    <value>Asura не удалось импортировать CSV-файл. {reason}</value>
+  </data>
+  <data name="ImportCsvName" xml:space="preserve">
+    <value>Импортировать строки базы данных из CSV</value>
+  </data>
+  <data name="ImportPageChangedWhileOpen" xml:space="preserve">
+    <value>Страница базы данных изменилась, пока CSV-файл был открыт. Начните импорт заново.</value>
+  </data>
+  <data name="ImportPageChangedWhileReading" xml:space="preserve">
+    <value>Страница базы данных изменилась во время чтения CSV-файла. Начните импорт заново.</value>
+  </data>
+  <data name="ImportedPanelNeedsConnection" xml:space="preserve">
+    <value>Этой импортированной панели базы данных требуется подключение. Локальный адрес и учётные данные с другого устройства не были импортированы.</value>
+  </data>
+  <data name="IndexesColumnsHeader" xml:space="preserve">
+    <value>Столбцы</value>
+  </data>
+  <data name="IndexesGridName" xml:space="preserve">
+    <value>Индексы объекта базы данных</value>
+  </data>
+  <data name="IndexesNameHeader" xml:space="preserve">
+    <value>Индекс</value>
+  </data>
+  <data name="IndexesPredicateHeader" xml:space="preserve">
+    <value>Предикат или выражение</value>
+  </data>
+  <data name="IndexesStatusHeader" xml:space="preserve">
+    <value>Статус</value>
+  </data>
+  <data name="IndexesUniqueHeader" xml:space="preserve">
+    <value>Уникальный</value>
+  </data>
+  <data name="InsertValueUnsafe" xml:space="preserve">
+    <value>Значение в столбце «{column}» нельзя безопасно записать в скрипт INSERT. Скопируйте строки другим способом, например как CSV.</value>
+  </data>
+  <data name="InspectorApplyFieldName" xml:space="preserve">
+    <value>Применить {name}</value>
+  </data>
+  <data name="InspectorApplyValueTooltip" xml:space="preserve">
+    <value>Применить (подготавливает изменение; «Сохранить» фиксирует строку)</value>
+  </data>
+  <data name="InspectorCopyAsCsvName" xml:space="preserve">
+    <value>Копировать строку как CSV</value>
+  </data>
+  <data name="InspectorCopyAsInsertName" xml:space="preserve">
+    <value>Копировать строку как инструкцию SQL INSERT</value>
+  </data>
+  <data name="InspectorCopyAsInsertTooltip" xml:space="preserve">
+    <value>Исполняемая инструкция INSERT для активной базы данных</value>
+  </data>
+  <data name="InspectorCopyAsJsonName" xml:space="preserve">
+    <value>Копировать строку как JSON</value>
+  </data>
+  <data name="InspectorCopyAsLabel" xml:space="preserve">
+    <value>Копировать как</value>
+  </data>
+  <data name="InspectorCopyAsName" xml:space="preserve">
+    <value>Копировать строку в другом формате</value>
+  </data>
+  <data name="InspectorCopyAsTooltip" xml:space="preserve">
+    <value>Копировать эту строку в другом формате</value>
+  </data>
+  <data name="InspectorDraftValueName" xml:space="preserve">
+    <value>Черновое значение для {name}</value>
+  </data>
+  <data name="InspectorEditFieldName" xml:space="preserve">
+    <value>Изменить {name}</value>
+  </data>
+  <data name="InspectorEditValueTooltip" xml:space="preserve">
+    <value>Изменить это значение</value>
+  </data>
+  <data name="InspectorRevertFieldName" xml:space="preserve">
+    <value>Отменить {name}</value>
+  </data>
+  <data name="InspectorRevertValueTooltip" xml:space="preserve">
+    <value>Отменить это изменение</value>
+  </data>
+  <data name="InvalidValueBoolean" xml:space="preserve">
+    <value>«{value}» не является значением true или false.</value>
+  </data>
+  <data name="InvalidValueDate" xml:space="preserve">
+    <value>«{value}» не является датой, например 2026-10-08.</value>
+  </data>
+  <data name="InvalidValueDuration" xml:space="preserve">
+    <value>«{value}» не является длительностью, например 01:30:00.</value>
+  </data>
+  <data name="InvalidValueGuid" xml:space="preserve">
+    <value>«{value}» не является UUID.</value>
+  </data>
+  <data name="InvalidValueInteger" xml:space="preserve">
+    <value>«{value}» не является целым числом.</value>
+  </data>
+  <data name="InvalidValueJson" xml:space="preserve">
+    <value>«{value}» не является корректным JSON.</value>
+  </data>
+  <data name="InvalidValueNumber" xml:space="preserve">
+    <value>«{value}» не является числом.</value>
+  </data>
+  <data name="InvalidValueOther" xml:space="preserve">
+    <value>«{value}» не является допустимым значением для этого столбца.</value>
+  </data>
+  <data name="InvalidValueTime" xml:space="preserve">
+    <value>«{value}» не является временем, например 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestamp" xml:space="preserve">
+    <value>«{value}» не является датой и временем, например 2026-10-08 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestampWithZone" xml:space="preserve">
+    <value>«{value}» не является датой и временем с часовым поясом, например 2026-10-08 14:30:00+02:00.</value>
+  </data>
+  <data name="InvalidValueUnsignedInteger" xml:space="preserve">
+    <value>«{value}» не является целым числом от 0 и больше.</value>
+  </data>
+  <data name="JsonExportDuplicateColumn" xml:space="preserve">
+    <value>Для экспорта в JSON требуются уникальные имена столбцов, а столбец «{column}» встречается более одного раза. Экспортируйте в CSV.</value>
+  </data>
+  <data name="KillSwitchBlocking" xml:space="preserve">
+    <value>Маршрут рабочего пространства недоступен, и его аварийный выключатель (kill switch) блокирует трафик до восстановления. Переподключите сеть рабочего пространства или отключите kill switch в настройках рабочего пространства и повторите попытку.</value>
+  </data>
+  <data name="NextPageName" xml:space="preserve">
+    <value>Показать следующую страницу базы данных</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Следующая страница</value>
+  </data>
+  <data name="NextStepCheckConnection" xml:space="preserve">
+    <value>Проверьте настройки подключения и подключитесь снова.</value>
+  </data>
+  <data name="NextStepCheckFilters" xml:space="preserve">
+    <value>Проверьте фильтры и сортировку и повторите попытку.</value>
+  </data>
+  <data name="NextStepCorrectValues" xml:space="preserve">
+    <value>Ваши правки сохранены. Исправьте значения и сохраните снова.</value>
+  </data>
+  <data name="NextStepReloadTable" xml:space="preserve">
+    <value>Перезагрузите таблицу, чтобы увидеть их.</value>
+  </data>
+  <data name="NextStepSaveAgain" xml:space="preserve">
+    <value>Ваши правки сохранены. Сохраните снова; если ошибка повторится, переподключитесь.</value>
+  </data>
+  <data name="NextStepTryAgain" xml:space="preserve">
+    <value>Повторите попытку; если ошибка повторится, переподключитесь.</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Нет подключения — выберите его в меню подключений.</value>
+  </data>
+  <data name="ObjectActionsName" xml:space="preserve">
+    <value>Действия с объектом базы данных</value>
+  </data>
+  <data name="ObjectCount" xml:space="preserve">
+    <value>{count, plural, =0 {Нет объектов} one {# объект} few {# объекта} many {# объектов} other {# объектов}}</value>
+  </data>
+  <data name="ObjectFilterName" xml:space="preserve">
+    <value>Фильтровать объекты базы данных</value>
+  </data>
+  <data name="ObjectFilterWatermark" xml:space="preserve">
+    <value>Фильтр объектов</value>
+  </data>
+  <data name="ObjectKindTable" xml:space="preserve">
+    <value>Таблица</value>
+  </data>
+  <data name="ObjectKindView" xml:space="preserve">
+    <value>Представление</value>
+  </data>
+  <data name="ObjectListSplitterName" xml:space="preserve">
+    <value>Изменить размер списка объектов базы данных</value>
+  </data>
+  <data name="ObjectPerspectiveData" xml:space="preserve">
+    <value>Данные</value>
+  </data>
+  <data name="ObjectPerspectiveDataName" xml:space="preserve">
+    <value>Показать данные таблицы</value>
+  </data>
+  <data name="ObjectPerspectiveIndexes" xml:space="preserve">
+    <value>Индексы</value>
+  </data>
+  <data name="ObjectPerspectiveIndexesName" xml:space="preserve">
+    <value>Показать индексы таблицы</value>
+  </data>
+  <data name="ObjectPerspectiveName" xml:space="preserve">
+    <value>Представление объекта</value>
+  </data>
+  <data name="ObjectPerspectiveStructure" xml:space="preserve">
+    <value>Структура</value>
+  </data>
+  <data name="ObjectPerspectiveStructureName" xml:space="preserve">
+    <value>Показать структуру таблицы</value>
+  </data>
+  <data name="ObjectPickerName" xml:space="preserve">
+    <value>Выбрать объект базы данных</value>
+  </data>
+  <data name="ObjectPickerPlaceholder" xml:space="preserve">
+    <value>Объекты</value>
+  </data>
+  <data name="OpenCellEditor" xml:space="preserve">
+    <value>Открыть редактор ячейки…</value>
+  </data>
+  <data name="OpenCellEditorName" xml:space="preserve">
+    <value>Открыть активную ячейку базы данных в редакторе ячейки</value>
+  </data>
+  <data name="OpenInNewPanel" xml:space="preserve">
+    <value>Открыть в новой панели</value>
+  </data>
+  <data name="OpenInNewPanelName" xml:space="preserve">
+    <value>Открыть этот объект в новой панели рядом с текущей</value>
+  </data>
+  <data name="OpenInNewTab" xml:space="preserve">
+    <value>Открыть в новой вкладке</value>
+  </data>
+  <data name="OpenInNewTabName" xml:space="preserve">
+    <value>Открыть этот объект в новой вкладке</value>
+  </data>
+  <data name="OpenInViewer" xml:space="preserve">
+    <value>Открыть в просмотрщике</value>
+  </data>
+  <data name="OpenInViewerName" xml:space="preserve">
+    <value>Открыть эту базу данных во вкладке «База данных»</value>
+  </data>
+  <data name="OpenInViewerTooltip" xml:space="preserve">
+    <value>Открыть эту базу данных в полной вкладке просмотра</value>
+  </data>
+  <data name="OpenObjectName" xml:space="preserve">
+    <value>Открыть {name}</value>
+  </data>
+  <data name="OpenStructure" xml:space="preserve">
+    <value>Открыть структуру</value>
+  </data>
+  <data name="OpenStructureName" xml:space="preserve">
+    <value>Открыть структуру этого объекта</value>
+  </data>
+  <data name="OracleEmptyText" xml:space="preserve">
+    <value>Oracle хранит пустой текст как NULL. Введите значение для «{column}» или установите NULL.</value>
+  </data>
+  <data name="OtherCount" xml:space="preserve">
+    <value>{count, plural, one {# другое} few {# других} many {# других} other {# других}}</value>
+  </data>
+  <data name="OverviewSchemaHeader" xml:space="preserve">
+    <value>Схема</value>
+  </data>
+  <data name="PageEmptySummary" xml:space="preserve">
+    <value>Нет строк · {elapsed} мс</value>
+  </data>
+  <data name="PagePosition" xml:space="preserve">
+    <value>Страница {page, number}</value>
+  </data>
+  <data name="PagePositionName" xml:space="preserve">
+    <value>Позиция страницы базы данных</value>
+  </data>
+  <data name="PagePositionOfTotal" xml:space="preserve">
+    <value>Страница {page, number} из {pages, number}</value>
+  </data>
+  <data name="PageSizeOutOfRange" xml:space="preserve">
+    <value>Размер страницы должен быть от 1 до {max}.</value>
+  </data>
+  <data name="PageSummary" xml:space="preserve">
+    <value>Строки {first, number}–{last, number} · {elapsed} мс</value>
+  </data>
+  <data name="PageTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {Первая # строка · для постраничного просмотра нужен первичный ключ · {elapsed} мс} few {Первые # строки · для постраничного просмотра нужен первичный ключ · {elapsed} мс} many {Первые # строк · для постраничного просмотра нужен первичный ключ · {elapsed} мс} other {Первые # строк · для постраничного просмотра нужен первичный ключ · {elapsed} мс}}</value>
+  </data>
+  <data name="PanelKindLabel" xml:space="preserve">
+    <value>База данных</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Панель базы данных</value>
+  </data>
+  <data name="PasswordPromptBody" xml:space="preserve">
+    <value>Это подключение сохранено без пароля. Введённый пароль используется только в этом сеансе.</value>
+  </data>
+  <data name="PasswordPromptCancelName" xml:space="preserve">
+    <value>Отменить ввод пароля</value>
+  </data>
+  <data name="PasswordPromptConnectName" xml:space="preserve">
+    <value>Подключиться с этим паролем</value>
+  </data>
+  <data name="PasswordPromptFallbackName" xml:space="preserve">
+    <value>База данных</value>
+  </data>
+  <data name="PasswordPromptFieldName" xml:space="preserve">
+    <value>Пароль базы данных</value>
+  </data>
+  <data name="PasswordPromptFieldNameFor" xml:space="preserve">
+    <value>Пароль для {name}</value>
+  </data>
+  <data name="PasswordPromptSaveBody" xml:space="preserve">
+    <value>Используйте этот пароль для текущего сеанса или надёжно сохраните его для будущих подключений.</value>
+  </data>
+  <data name="PasswordPromptSavePasswordName" xml:space="preserve">
+    <value>Сохранить пароль в {store}</value>
+  </data>
+  <data name="PasswordPromptTitle" xml:space="preserve">
+    <value>Пароль базы данных</value>
+  </data>
+  <data name="PasswordPromptTitleFor" xml:space="preserve">
+    <value>Пароль для {name}</value>
+  </data>
+  <data name="PasteCell" xml:space="preserve">
+    <value>Вставить</value>
+  </data>
+  <data name="PasteCellName" xml:space="preserve">
+    <value>Вставить значение ячейки базы данных из буфера обмена</value>
+  </data>
+  <data name="PasteFailed" xml:space="preserve">
+    <value>Asura не удалось вставить из буфера обмена. {reason}</value>
+  </data>
+  <data name="PendingChangesBeforeConnectionChange" xml:space="preserve">
+    <value>Сохраните или отмените несохранённые изменения строк перед сменой подключения.</value>
+  </data>
+  <data name="PendingChangesBeforeDatabaseSwitch" xml:space="preserve">
+    <value>Сохраните или отмените несохранённые изменения строк перед переключением базы данных.</value>
+  </data>
+  <data name="PendingChangesBeforeDisconnect" xml:space="preserve">
+    <value>Сохраните или отмените несохранённые изменения строк перед отключением.</value>
+  </data>
+  <data name="PendingChangesBeforeDriverChange" xml:space="preserve">
+    <value>Сохраните или отмените несохранённые изменения строк перед сменой драйвера базы данных.</value>
+  </data>
+  <data name="PendingChangesBeforeLeavingObject" xml:space="preserve">
+    <value>Сохраните или отмените несохранённые изменения строк перед выходом из этого объекта.</value>
+  </data>
+  <data name="PendingChangesBeforeOpeningObject" xml:space="preserve">
+    <value>Сохраните или отмените несохранённые изменения строк перед открытием другого объекта.</value>
+  </data>
+  <data name="PendingChangesBeforeReconnect" xml:space="preserve">
+    <value>Сохраните или отмените несохранённые изменения строк перед переподключением.</value>
+  </data>
+  <data name="PendingChangesBeforeRouteChange" xml:space="preserve">
+    <value>Сохраните или отмените несохранённые изменения строк перед изменением маршрута подключения.</value>
+  </data>
+  <data name="PendingChangesBeforeRunningSql" xml:space="preserve">
+    <value>Сохраните или отмените несохранённые изменения строк перед выполнением SQL.</value>
+  </data>
+  <data name="PendingChangesFirst" xml:space="preserve">
+    <value>Сначала сохраните или отмените несохранённые изменения строк.</value>
+  </data>
+  <data name="PortOutOfRange" xml:space="preserve">
+    <value>Порт должен быть числом от 1 до 65535.</value>
+  </data>
+  <data name="PreviousPageName" xml:space="preserve">
+    <value>Показать предыдущую страницу базы данных</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Предыдущая страница</value>
+  </data>
+  <data name="QueryResultsTitle" xml:space="preserve">
+    <value>Результаты запроса</value>
+  </data>
+  <data name="QuerySummary" xml:space="preserve">
+    <value>{count, plural, =0 {Нет строк · {elapsed} мс} one {# строка · {elapsed} мс} few {# строки · {elapsed} мс} many {# строк · {elapsed} мс} other {# строк · {elapsed} мс}}</value>
+  </data>
+  <data name="QueryTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {Первая # строка (усечено) · {elapsed} мс} few {Первые # строки (усечено) · {elapsed} мс} many {Первые # строк (усечено) · {elapsed} мс} other {Первые # строк (усечено) · {elapsed} мс}}</value>
+  </data>
+  <data name="QuickFilter" xml:space="preserve">
+    <value>Быстрый фильтр</value>
+  </data>
+  <data name="QuickFilterContains" xml:space="preserve">
+    <value>{column} содержит {value}</value>
+  </data>
+  <data name="QuickFilterHasPrefix" xml:space="preserve">
+    <value>{column} начинается с {value}</value>
+  </data>
+  <data name="QuickFilterHasSuffix" xml:space="preserve">
+    <value>{column} заканчивается на {value}</value>
+  </data>
+  <data name="QuickFilterItemName" xml:space="preserve">
+    <value>Быстро фильтровать {column} с оператором «{filterOperator}»</value>
+  </data>
+  <data name="QuickFilterName" xml:space="preserve">
+    <value>Быстрый фильтр по активной ячейке базы данных</value>
+  </data>
+  <data name="QuickFilterNoValue" xml:space="preserve">
+    <value>Столбец {column} не содержит допустимого значения для фильтра.</value>
+  </data>
+  <data name="QuickFilterNotContains" xml:space="preserve">
+    <value>{column} не содержит {value}</value>
+  </data>
+  <data name="QuickFilterUnavailable" xml:space="preserve">
+    <value>Оператор {filterOperator} недоступен для столбца {column}.</value>
+  </data>
+  <data name="ReadOnlyDisplayOnlyKey" xml:space="preserve">
+    <value>Это значение первичного ключа нельзя безопасно изменить здесь. Измените его с помощью SQL.</value>
+  </data>
+  <data name="ReadOnlyQueryNotOneTable" xml:space="preserve">
+    <value>Результат этого запроса не соответствует однозначно одной редактируемой таблице.</value>
+  </data>
+  <data name="ReadOnlyReasonName" xml:space="preserve">
+    <value>Причина режима «только чтение» базы данных</value>
+  </data>
+  <data name="ReadOnlyRunPreview" xml:space="preserve">
+    <value>Откройте предпросмотр таблицы, чтобы редактировать строки.</value>
+  </data>
+  <data name="ReadOnlyStatementResult" xml:space="preserve">
+    <value>Результат этой инструкции можно скопировать или экспортировать, но нельзя безопасно выполнить повторно, отфильтровать, отсортировать или отредактировать.</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>Переподключиться</value>
+  </data>
+  <data name="RecoveryError" xml:space="preserve">
+    <value>Asura не удалось восстановить подключение к базе данных. Разблокируйте {store} и повторите попытку или выберите подключение заново.</value>
+  </data>
+  <data name="RecoveryFailed" xml:space="preserve">
+    <value>Asura не удалось восстановить это подключение к базе данных из {store}. Разблокируйте {store} и повторите попытку или выберите подключение заново.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Подключение к базе данных</value>
+  </data>
+  <data name="RecoveryRestoring" xml:space="preserve">
+    <value>Восстановление подключения к базе данных из {store}…</value>
+  </data>
+  <data name="RefreshPageName" xml:space="preserve">
+    <value>Обновить текущую страницу базы данных</value>
+  </data>
+  <data name="RemoveFilterConditionName" xml:space="preserve">
+    <value>Удалить это условие фильтра</value>
+  </data>
+  <data name="RemoveFilterConditionTooltip" xml:space="preserve">
+    <value>Удалить это условие</value>
+  </data>
+  <data name="RevertChanges" xml:space="preserve">
+    <value>Отменить</value>
+  </data>
+  <data name="RevertChangesName" xml:space="preserve">
+    <value>Отменить несохранённые изменения базы данных</value>
+  </data>
+  <data name="RevertChangesTooltip" xml:space="preserve">
+    <value>Отменить несохранённые изменения</value>
+  </data>
+  <data name="RowCountPlain" xml:space="preserve">
+    <value>{count, plural, one {# строка} few {# строки} many {# строк} other {# строк}}</value>
+  </data>
+  <data name="RowsAffectedSummary" xml:space="preserve">
+    <value>{count, plural, one {Затронута # строка · {elapsed} мс} few {Затронуты # строки · {elapsed} мс} many {Затронуто # строк · {elapsed} мс} other {Затронуто # строк · {elapsed} мс}}</value>
+  </data>
+  <data name="RowsContextMenuName" xml:space="preserve">
+    <value>Контекстное меню строк базы данных</value>
+  </data>
+  <data name="RowsGridName" xml:space="preserve">
+    <value>Строки базы данных</value>
+  </data>
+  <data name="RowsPerPageHelp" xml:space="preserve">
+    <value>Введите значение от 1 до 5000 и нажмите Enter</value>
+  </data>
+  <data name="RowsPerPageLabel" xml:space="preserve">
+    <value>Строк на странице:</value>
+  </data>
+  <data name="RowsPerPageName" xml:space="preserve">
+    <value>Лимит строк на странице базы данных</value>
+  </data>
+  <data name="RowsPerPageTooltip" xml:space="preserve">
+    <value>Строк на странице, от 1 до 5000</value>
+  </data>
+  <data name="RunSqlName" xml:space="preserve">
+    <value>Выполнить SQL-запрос</value>
+  </data>
+  <data name="SaveChangesName" xml:space="preserve">
+    <value>Сохранить изменения в базе данных</value>
+  </data>
+  <data name="SaveChangesTooltip" xml:space="preserve">
+    <value>Сохранить изменения</value>
+  </data>
+  <data name="SaveConflict" xml:space="preserve">
+    <value>Строка изменилась в базе данных. Обновите её перед повторным сохранением.</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura не удалось сохранить подключение в {store}. Предыдущее сохранённое подключение осталось без изменений.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura не удалось сохранить подключение в {store}. Предыдущее сохранённое подключение осталось без изменений. Возможно, потребуется удалить неиспользуемые учётные данные восстановления в разделе «Безопасность и секреты».</value>
+  </data>
+  <data name="SaveDiagramDialogTitle" xml:space="preserve">
+    <value>Сохранить ER-диаграмму</value>
+  </data>
+  <data name="SavedChanges" xml:space="preserve">
+    <value>{count, plural, one {Сохранено # изменение} few {Сохранено # изменения} many {Сохранено # изменений} other {Сохранено # изменений}}</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Выбрать подключение</value>
+  </data>
+  <data name="SelectedFileTooLarge" xml:space="preserve">
+    <value>Размер выбранного файла превышает 16 МиБ.</value>
+  </data>
+  <data name="SelectedRowTitle" xml:space="preserve">
+    <value>Строка {row, number}</value>
+  </data>
+  <data name="SelectedRowsTitle" xml:space="preserve">
+    <value>Строка {row, number} · выбрано: {count, number}</value>
+  </data>
+  <data name="ServerReasonLine" xml:space="preserve">
+    <value>строка {line}</value>
+  </data>
+  <data name="ServerReasonPosition" xml:space="preserve">
+    <value>позиция {position}</value>
+  </data>
+  <data name="SetCellDefaultName" xml:space="preserve">
+    <value>Установить для активной ячейки базы данных значение DEFAULT из контекстного меню</value>
+  </data>
+  <data name="SetCellEmpty" xml:space="preserve">
+    <value>Пустая строка</value>
+  </data>
+  <data name="SetCellEmptyName" xml:space="preserve">
+    <value>Задать для активной ячейки базы данных пустую строку</value>
+  </data>
+  <data name="SetCellFromFile" xml:space="preserve">
+    <value>Выбрать файл…</value>
+  </data>
+  <data name="SetCellFromFileName" xml:space="preserve">
+    <value>Задать значение активной ячейки базы данных из файла</value>
+  </data>
+  <data name="SetCellNullName" xml:space="preserve">
+    <value>Установить для активной ячейки базы данных значение NULL из контекстного меню</value>
+  </data>
+  <data name="SetCellValue" xml:space="preserve">
+    <value>Задать значение</value>
+  </data>
+  <data name="SetCellValueName" xml:space="preserve">
+    <value>Задать значение активной ячейки базы данных</value>
+  </data>
+  <data name="SettingsConnectionGone" xml:space="preserve">
+    <value>Это подключение к базе данных больше не существует.</value>
+  </data>
+  <data name="SettingsConnectionNameRequired" xml:space="preserve">
+    <value>У сохранённого подключения к базе данных должно быть название.</value>
+  </data>
+  <data name="SettingsDraftAlreadySaved" xml:space="preserve">
+    <value>Этот черновик базы данных уже сохранён. Откройте его заново перед редактированием.</value>
+  </data>
+  <data name="SettingsEnterPasswordFirst" xml:space="preserve">
+    <value>Введите пароль перед сохранением.</value>
+  </data>
+  <data name="SettingsUnusedPasswordNotRemoved" xml:space="preserve">
+    <value>Asura не удалось удалить неиспользуемый пароль базы данных из {store}. Удалите его в разделе «Настройки › Безопасность и секреты».</value>
+  </data>
+  <data name="ShowObjectsTooltip" xml:space="preserve">
+    <value>Показать объекты базы данных</value>
+  </data>
+  <data name="ShowOverviewName" xml:space="preserve">
+    <value>Показать обзор базы данных</value>
+  </data>
+  <data name="SingleRowOnly" xml:space="preserve">
+    <value>Выберите одну строку, чтобы использовать это.</value>
+  </data>
+  <data name="SortHeaderHelp" xml:space="preserve">
+    <value>{state, select, ascending {{type}; по возрастанию} descending {{type}; по убыванию} other {{type}; без сортировки}}</value>
+  </data>
+  <data name="SortHeaderName" xml:space="preserve">
+    <value>{state, select, ascending {Сортировать столбец базы данных {column}, по возрастанию} descending {Сортировать столбец базы данных {column}, по убыванию} other {Сортировать столбец базы данных {column}, без сортировки}}</value>
+  </data>
+  <data name="SpreadsheetRiskName" xml:space="preserve">
+    <value>Риск формул электронных таблиц</value>
+  </data>
+  <data name="SpreadsheetRiskNotice" xml:space="preserve">
+    <value>Эти данные содержат ячейки или заголовки, похожие на формулы. Табличные редакторы могут выполнить их при вставке или импорте. Значения не изменены; проверьте их перед открытием в электронной таблице.</value>
+  </data>
+  <data name="SqlCompletionUnavailable" xml:space="preserve">
+    <value>Автодополнение SQL недоступно.</value>
+  </data>
+  <data name="SqlCoverageNoFunctions" xml:space="preserve">
+    <value>Метаданные функций сервера недоступны; непроверенные встроенные функции исключены.</value>
+  </data>
+  <data name="SqlCoverageNoIntrinsics" xml:space="preserve">
+    <value>Метаданные встроенных операторов недоступны; непроверенные базовые встроенные элементы исключены.</value>
+  </data>
+  <data name="SqlCoveragePartial" xml:space="preserve">
+    <value>Метаданные функций сервера неполные; непроверенные встроенные функции исключены.</value>
+  </data>
+  <data name="SqlCoverageUserRoutinesOnly" xml:space="preserve">
+    <value>Метаданные сервера охватывают только пользовательские процедуры и функции; непроверенные встроенные функции исключены.</value>
+  </data>
+  <data name="SqlEditorName" xml:space="preserve">
+    <value>SQL-запрос</value>
+  </data>
+  <data name="SqlErrorCount" xml:space="preserve">
+    <value>{count, plural, one {# ошибка} few {# ошибки} many {# ошибок} other {# ошибок}}</value>
+  </data>
+  <data name="SqlLanguageAvailable" xml:space="preserve">
+    <value>Автодополнение и проверка SQL доступны.</value>
+  </data>
+  <data name="SqlLanguageConnectFirst" xml:space="preserve">
+    <value>Подключитесь к базе данных, чтобы включить автодополнение и проверку SQL.</value>
+  </data>
+  <data name="SqlLanguageFailed" xml:space="preserve">
+    <value>Автодополнение и проверка SQL недоступны для этого подключения. Переподключитесь, чтобы попробовать снова.</value>
+  </data>
+  <data name="SqlLanguageKnows" xml:space="preserve">
+    <value>Автодополнение и проверка SQL знают {objects, plural, one {# объект базы данных} few {# объекта базы данных} many {# объектов базы данных} other {# объектов базы данных}} и {routines, plural, one {# серверную подпрограмму} few {# серверные подпрограммы} many {# серверных подпрограмм} other {# серверных подпрограмм}}. {coverage}</value>
+  </data>
+  <data name="SqlLanguageKnowsPartial" xml:space="preserve">
+    <value>Автодополнение и проверка SQL знают {objects, plural, one {# объект базы данных} few {# объекта базы данных} many {# объектов базы данных} other {# объектов базы данных}} и {routines, plural, one {# серверную подпрограмму} few {# серверные подпрограммы} many {# серверных подпрограмм} other {# серверных подпрограмм}} из ограниченного каталога. {limitation} {coverage}</value>
+  </data>
+  <data name="SqlLanguageLoading" xml:space="preserve">
+    <value>Загрузка каталога базы данных для автодополнения SQL…</value>
+  </data>
+  <data name="SqlLanguageNotInVersion" xml:space="preserve">
+    <value>Автодополнение и проверка SQL недоступны в этой версии Asura.</value>
+  </data>
+  <data name="SqlLanguageNotInstalled" xml:space="preserve">
+    <value>Автодополнение и проверка SQL не установлены в этой копии Asura.</value>
+  </data>
+  <data name="SqlLanguageUnavailable" xml:space="preserve">
+    <value>Автодополнение и проверка SQL недоступны.</value>
+  </data>
+  <data name="SqlLanguageWorkerRefused" xml:space="preserve">
+    <value>Автодополнение и проверка SQL недоступны для этого подключения.</value>
+  </data>
+  <data name="SqlLanguageWorkerStartFailed" xml:space="preserve">
+    <value>Не удалось запустить автодополнение и проверку SQL. Asura повторит попытку в ближайшее время.</value>
+  </data>
+  <data name="SqlLanguageWorkerStopped" xml:space="preserve">
+    <value>Автодополнение и проверка SQL прекратили работу. Asura скоро перезапустит их.</value>
+  </data>
+  <data name="SqlLanguageWorkerTimedOut" xml:space="preserve">
+    <value>Автодополнение и проверка SQL слишком долго не отвечают. Asura повторит попытку в ближайшее время.</value>
+  </data>
+  <data name="SqlNoteCount" xml:space="preserve">
+    <value>{count, plural, one {# примечание} few {# примечания} many {# примечаний} other {# примечаний}}</value>
+  </data>
+  <data name="SqlWarningCount" xml:space="preserve">
+    <value>{count, plural, one {# предупреждение} few {# предупреждения} many {# предупреждений} other {# предупреждений}}</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Состояние базы данных</value>
+  </data>
+  <data name="StatusConnectedObjects" xml:space="preserve">
+    <value>{count, plural, one {Подключено · # объект} few {Подключено · # объекта} many {Подключено · # объектов} other {Подключено · # объектов}}</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Не подключено</value>
+  </data>
+  <data name="StatusWorking" xml:space="preserve">
+    <value>Выполняется…</value>
+  </data>
+  <data name="StructureColumnHeader" xml:space="preserve">
+    <value>Столбец</value>
+  </data>
+  <data name="StructureDefaultHeader" xml:space="preserve">
+    <value>По умолчанию</value>
+  </data>
+  <data name="StructureFlagsHeader" xml:space="preserve">
+    <value>Флаги</value>
+  </data>
+  <data name="StructureGridName" xml:space="preserve">
+    <value>Структура объекта базы данных</value>
+  </data>
+  <data name="StructureKeyHeader" xml:space="preserve">
+    <value>Ключ</value>
+  </data>
+  <data name="StructureNullableHeader" xml:space="preserve">
+    <value>Допускает NULL</value>
+  </data>
+  <data name="TestCantOpenTunnel" xml:space="preserve">
+    <value>Asura не удаётся открыть SSH-туннель для этой проверки. Проверьте настройки туннеля и повторите проверку.</value>
+  </data>
+  <data name="TestCantTestSettings" xml:space="preserve">
+    <value>Asura не может проверить подключение с такими настройками. Проверьте каждое значение и повторите проверку.</value>
+  </data>
+  <data name="TestConnectFailed" xml:space="preserve">
+    <value>Asura не удалось подключиться к базе данных. Проверьте настройки подключения и повторите проверку.</value>
+  </data>
+  <data name="TestConnected" xml:space="preserve">
+    <value>Подключено</value>
+  </data>
+  <data name="TestFactNoTls" xml:space="preserve">
+    <value>без TLS</value>
+  </data>
+  <data name="TestFactViaSsh" xml:space="preserve">
+    <value>через SSH ({name})</value>
+  </data>
+  <data name="TestFileUnavailable" xml:space="preserve">
+    <value>Asura не удалось открыть файл базы данных. Проверьте путь и права доступа и повторите проверку.</value>
+  </data>
+  <data name="TestHostKeyNotTrusted" xml:space="preserve">
+    <value>Недоверенный ключ хоста</value>
+  </data>
+  <data name="TestHostKeyUnavailable" xml:space="preserve">
+    <value>Ключ хоста недоступен</value>
+  </data>
+  <data name="TestNotTested" xml:space="preserve">
+    <value>Не проверено</value>
+  </data>
+  <data name="TestOpening" xml:space="preserve">
+    <value>Открытие подключения и чтение сведений о сервере…</value>
+  </data>
+  <data name="TestRefused" xml:space="preserve">
+    <value>Сервер отклонил подключение. Проверьте имя пользователя, пароль и базу данных, затем повторите проверку.</value>
+  </data>
+  <data name="TestReviewHostKey" xml:space="preserve">
+    <value>Проверьте ключ хоста SSH</value>
+  </data>
+  <data name="TestSaveWithoutTesting" xml:space="preserve">
+    <value>Можно сохранить без проверки.</value>
+  </data>
+  <data name="TestSecureConnection" xml:space="preserve">
+    <value>Asura не удалось установить защищённое подключение. Проверьте настройки TLS на сервере и повторите проверку.</value>
+  </data>
+  <data name="TestServerTimedOut" xml:space="preserve">
+    <value>Сервер не ответил вовремя. Проверьте хост и порт и повторите проверку.</value>
+  </data>
+  <data name="TestServerUnreachable" xml:space="preserve">
+    <value>Asura не удалось связаться с сервером. Проверьте хост и порт, убедитесь, что сервер запущен, и повторите проверку.</value>
+  </data>
+  <data name="TestTesting" xml:space="preserve">
+    <value>Проверка подключения</value>
+  </data>
+  <data name="TestUnavailable" xml:space="preserve">
+    <value>Проверка недоступна</value>
+  </data>
+  <data name="TestValidating" xml:space="preserve">
+    <value>Проверка параметров подключения…</value>
+  </data>
+  <data name="TestVerifyFingerprint" xml:space="preserve">
+    <value>Перед подключением проверьте отпечаток по доверенному каналу.</value>
+  </data>
+  <data name="TotalRowsName" xml:space="preserve">
+    <value>Всего подходящих строк базы данных</value>
+  </data>
+  <data name="TunnelConnectionGone" xml:space="preserve">
+    <value>SSH-подключение, выбранное для туннеля, больше не существует. Выберите другое и повторите проверку.</value>
+  </data>
+  <data name="TunnelCustom" xml:space="preserve">
+    <value>Настраиваемый — только для этого подключения</value>
+  </data>
+  <data name="TunnelHostRequired" xml:space="preserve">
+    <value>Для SSH-туннеля требуется хост.</value>
+  </data>
+  <data name="TunnelMissing" xml:space="preserve">
+    <value>Отсутствует · {id}</value>
+  </data>
+  <data name="TunnelNoStoredPassword" xml:space="preserve">
+    <value>У SSH-туннеля нет сохранённого пароля для проверки. Введите пароль, сохраните подключение и повторите проверку.</value>
+  </data>
+  <data name="TunnelNone" xml:space="preserve">
+    <value>Без туннеля</value>
+  </data>
+  <data name="TunnelPasswordRequired" xml:space="preserve">
+    <value>Введите пароль для SSH-туннеля или переключите его на SSH-агент.</value>
+  </data>
+  <data name="TunnelPasswordSavedOnSave" xml:space="preserve">
+    <value>Пароль туннеля сохраняется в {store} при сохранении. Сохраните подключение, затем проверьте его.</value>
+  </data>
+  <data name="TunnelPortOutOfRange" xml:space="preserve">
+    <value>Порт туннеля должен быть числом от 1 до 65535.</value>
+  </data>
+  <data name="UnsupportedParameter" xml:space="preserve">
+    <value>{engine} не может использовать параметр {list} из URL подключения. Удалите его из URL или запишите подключение в виде пар keyword=value.</value>
+  </data>
+  <data name="UnsupportedParameterUnnamed" xml:space="preserve">
+    <value>{engine} не может использовать один из параметров URL подключения. Запишите подключение в виде пар keyword=value.</value>
+  </data>
+  <data name="UnsupportedParameters" xml:space="preserve">
+    <value>{engine} не может использовать параметры {list} из URL подключения. Удалите их из URL или запишите подключение в виде пар keyword=value.</value>
+  </data>
+  <data name="UnsupportedParametersAndOthers" xml:space="preserve">
+    <value>{engine} не может использовать некоторые параметры URL подключения ({list} и другие). Удалите их из URL или запишите подключение в виде пар keyword=value.</value>
+  </data>
+  <data name="ValueBinaryTooLarge" xml:space="preserve">
+    <value>Двоичное значение превышает ограничение размера ({limit} байт).</value>
+  </data>
+  <data name="ValueBinaryTooLargeSized" xml:space="preserve">
+    <value>Двоичное значение превышает ограничение размера в {limit} байт ({size} байт).</value>
+  </data>
+  <data name="ValueTooLargeForEditor" xml:space="preserve">
+    <value>Недостаточно памяти, чтобы открыть это значение полностью в текстовом редакторе. Экспортируйте полное значение в файл или освободите немного памяти и повторите попытку.</value>
+  </data>
+</root>

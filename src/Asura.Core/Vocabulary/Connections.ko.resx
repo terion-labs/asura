@@ -1,0 +1,2286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddAnyConnectPasswordTitle" xml:space="preserve">
+    <value>AnyConnect 비밀번호 추가</value>
+  </data>
+  <data name="AddClientCertificateTitle" xml:space="preserve">
+    <value>클라이언트 인증서 추가</value>
+  </data>
+  <data name="AddCredentialTitle" xml:space="preserve">
+    <value>자격 증명 추가</value>
+  </data>
+  <data name="AddCredentialToRouteButton" xml:space="preserve">
+    <value>경로에 추가</value>
+  </data>
+  <data name="AddCredentialToRouteButtonName" xml:space="preserve">
+    <value>경로에 자격 증명 추가</value>
+  </data>
+  <data name="AddEllipsis" xml:space="preserve">
+    <value>추가…</value>
+  </data>
+  <data name="AddNewCredentialName" xml:space="preserve">
+    <value>새 {label} 추가</value>
+  </data>
+  <data name="AddOpenVpnPasswordTitle" xml:space="preserve">
+    <value>OpenVPN 비밀번호 추가</value>
+  </data>
+  <data name="AddOpenVpnProfileTitle" xml:space="preserve">
+    <value>OpenVPN 프로필 추가</value>
+  </data>
+  <data name="AddPrivateKeyTitle" xml:space="preserve">
+    <value>개인 키 추가</value>
+  </data>
+  <data name="AddProxyPasswordTitle" xml:space="preserve">
+    <value>프록시 비밀번호 추가</value>
+  </data>
+  <data name="AddTailscaleAuthKeyTitle" xml:space="preserve">
+    <value>Tailscale 인증 키 추가</value>
+  </data>
+  <data name="AddWireGuardConfigurationTitle" xml:space="preserve">
+    <value>WireGuard 구성 추가</value>
+  </data>
+  <data name="AiProviderUnauthenticated" xml:space="preserve">
+    <value>이 공급자는 인증 없는 로컬 액세스용으로 구성되어 있습니다.</value>
+  </data>
+  <data name="AllowUnencryptedHttpCheckBox" xml:space="preserve">
+    <value>암호화되지 않은 HTTP 허용</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupFieldName" xml:space="preserve">
+    <value>AnyConnect 인증 그룹</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupHint" xml:space="preserve">
+    <value>선택적 게이트웨이 그룹입니다.</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupLabel" xml:space="preserve">
+    <value>인증 그룹</value>
+  </data>
+  <data name="AnyConnectClientCertificateLabel" xml:space="preserve">
+    <value>클라이언트 인증서</value>
+  </data>
+  <data name="AnyConnectGatewayFieldName" xml:space="preserve">
+    <value>AnyConnect 게이트웨이</value>
+  </data>
+  <data name="AnyConnectGatewayHint" xml:space="preserve">
+    <value>절대 HTTPS URL입니다.</value>
+  </data>
+  <data name="AnyConnectGatewayLabel" xml:space="preserve">
+    <value>게이트웨이</value>
+  </data>
+  <data name="AnyConnectUsernameFieldName" xml:space="preserve">
+    <value>AnyConnect 사용자 이름</value>
+  </data>
+  <data name="AuthenticationLabel" xml:space="preserve">
+    <value>인증</value>
+  </data>
+  <data name="CancelCredentialDraftButtonName" xml:space="preserve">
+    <value>자격 증명 추가 취소</value>
+  </data>
+  <data name="CancelTestBeforeAddingRoute" xml:space="preserve">
+    <value>다른 경로를 추가하기 전에 테스트를 취소하세요.</value>
+  </data>
+  <data name="CancelTestBeforeChangingCredentials" xml:space="preserve">
+    <value>자격 증명을 변경하기 전에 테스트를 취소하세요.</value>
+  </data>
+  <data name="CancelTestBeforeDeletingRoute" xml:space="preserve">
+    <value>경로를 삭제하기 전에 테스트를 취소하세요.</value>
+  </data>
+  <data name="CancelTestBeforeEditingRoute" xml:space="preserve">
+    <value>다른 경로를 편집하기 전에 테스트를 취소하세요.</value>
+  </data>
+  <data name="CancelTestBeforeSavingRoute" xml:space="preserve">
+    <value>경로를 저장하기 전에 테스트를 취소하세요.</value>
+  </data>
+  <data name="CancelTestButton" xml:space="preserve">
+    <value>테스트 취소</value>
+  </data>
+  <data name="CatalogConnectsThroughOwned" xml:space="preserve">
+    <value>이 항목은 “{workspace}” 작업 공간에서만 사용할 수 있는 “{connection}” 연결을 통해 연결됩니다. 먼저 “{connection}”을(를) 이동하거나 다른 연결을 선택하세요.</value>
+  </data>
+  <data name="CatalogNetworkRouteMissing" xml:space="preserve">
+    <value>네트워크 설정에서 더 이상 존재하지 않는 경로를 사용하고 있습니다. 다른 경로를 선택하세요.</value>
+  </data>
+  <data name="CatalogNetworkSettingsDamaged" xml:space="preserve">
+    <value>Asura의 네트워크 설정이 손상되어 읽을 수 없습니다.</value>
+  </data>
+  <data name="CatalogNetworkSettingsUndeletable" xml:space="preserve">
+    <value>Asura의 네트워크 설정은 항상 유지되며 삭제할 수 없습니다.</value>
+  </data>
+  <data name="CatalogOnlyConnectionsAndRoutes" xml:space="preserve">
+    <value>연결과 경로만 작업 공간에 속할 수 있습니다.</value>
+  </data>
+  <data name="CatalogRouteInUse" xml:space="preserve">
+    <value>기본 경로 또는 작업 공간의 네트워크 설정에서 이 경로를 사용하고 있으므로 삭제할 수 없습니다.</value>
+  </data>
+  <data name="CatalogRouteOfferedElsewhere" xml:space="preserve">
+    <value>“{workspace}” 작업 공간에서 “{route}” 경로를 제공하고 있습니다. 먼저 해당 작업 공간의 네트워크 설정에서 선택을 해제하세요.</value>
+  </data>
+  <data name="CatalogRouteOwnedElsewhere" xml:space="preserve">
+    <value>“{workspace}” 작업 공간에서만 “{route}” 경로를 사용할 수 있습니다. 다른 경로를 선택하거나 “{route}” 경로를 모든 작업 공간과 공유하세요.</value>
+  </data>
+  <data name="CatalogTunnelMissing" xml:space="preserve">
+    <value>터널 연결이 더 이상 존재하지 않습니다. 다른 연결을 선택하세요.</value>
+  </data>
+  <data name="CheckingSecretStore" xml:space="preserve">
+    <value>{store} 확인 중…</value>
+  </data>
+  <data name="CheckingStoredCredentialOption" xml:space="preserve">
+    <value>저장된 자격 증명 확인 중…</value>
+  </data>
+  <data name="ChooseCredentialOption" xml:space="preserve">
+    <value>자격 증명 선택</value>
+  </data>
+  <data name="ChooseDatabaseFileButtonName" xml:space="preserve">
+    <value>데이터베이스 파일 선택</value>
+  </data>
+  <data name="ChooseDatabaseFilePickerTitle" xml:space="preserve">
+    <value>{driver} 데이터베이스 선택</value>
+  </data>
+  <data name="ChooseExistingAiProviderForCredential" xml:space="preserve">
+    <value>이 자격 증명에 사용할 기존 AI 공급자 프로필을 선택하세요.</value>
+  </data>
+  <data name="ChooseExistingConnectionForCredential" xml:space="preserve">
+    <value>이 자격 증명에 사용할 기존 연결을 선택하세요.</value>
+  </data>
+  <data name="ChooseExistingFileProviderForCredential" xml:space="preserve">
+    <value>이 자격 증명에 사용할 기존 파일 공급자 프로필을 선택하세요.</value>
+  </data>
+  <data name="ChooseKubeconfigFilePickerTitle" xml:space="preserve">
+    <value>Kubeconfig 파일 선택</value>
+  </data>
+  <data name="ChooseRepositoryPickerTitle" xml:space="preserve">
+    <value>리포지토리 선택</value>
+  </data>
+  <data name="ChooseRouteOrDirect" xml:space="preserve">
+    <value>경로를 선택하거나 직접 연결을 선택하세요.</value>
+  </data>
+  <data name="ChooseShellPickerTitle" xml:space="preserve">
+    <value>셸 선택</value>
+  </data>
+  <data name="ChooseWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>작업 디렉터리 선택</value>
+  </data>
+  <data name="CloseFolderBrowserButtonName" xml:space="preserve">
+    <value>폴더 브라우저 닫기</value>
+  </data>
+  <data name="ConfigurationValidatedStatus" xml:space="preserve">
+    <value>구성 검증됨</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstDetail" xml:space="preserve">
+    <value>이 설정이 적용된 경로를 통해 연결된 작업 공간이 없습니다. 경로를 저장하고 작업 공간에서 연결하여 로그인한 다음 여기에서 테스트하세요. 테스트해도 새 Tailscale 기기는 생성되지 않습니다.</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstStatus" xml:space="preserve">
+    <value>먼저 작업 공간에서 연결</value>
+  </data>
+  <data name="ConnectWorkspaceRouteName" xml:space="preserve">
+    <value>작업 공간 경로 연결</value>
+  </data>
+  <data name="ConnectionActionsName" xml:space="preserve">
+    <value>{name} 작업</value>
+  </data>
+  <data name="ConnectionActionsTooltip" xml:space="preserve">
+    <value>연결 작업</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePassword" xml:space="preserve">
+    <value>비밀번호</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePrivateKey" xml:space="preserve">
+    <value>개인 키</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH 에이전트</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSystemConfiguration" xml:space="preserve">
+    <value>시스템 구성</value>
+  </data>
+  <data name="ConnectionCredentialPickerName" xml:space="preserve">
+    <value>연결 자격 증명</value>
+  </data>
+  <data name="ConnectionCredentialStorageHint" xml:space="preserve">
+    <value>연결을 취소해도 저장된 자격 증명은 {store}에 유지됩니다. 설정 › 보안 및 비밀에서 관리하거나, 연결이 작업 공간에 속한 경우 해당 작업 공간 설정에서 관리하세요.</value>
+  </data>
+  <data name="ConnectionEditorSubtitle" xml:space="preserve">
+    <value>연결과 자격 증명을 구성합니다.</value>
+  </data>
+  <data name="ConnectionErrorAdapterUnavailable" xml:space="preserve">
+    <value>Asura에서 이 유형의 연결을 열 수 없습니다. 다른 연결 유형을 선택하세요.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationFailed" xml:space="preserve">
+    <value>서버가 사용자 이름, 비밀번호 또는 키를 수락하지 않았습니다.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationRequired" xml:space="preserve">
+    <value>이 연결에는 로그인이 필요합니다.</value>
+  </data>
+  <data name="ConnectionErrorCancelled" xml:space="preserve">
+    <value>연결이 취소되었습니다.</value>
+  </data>
+  <data name="ConnectionErrorContainerNotFound" xml:space="preserve">
+    <value>선택한 컨테이너가 존재하지 않거나 실행 중이 아닙니다.</value>
+  </data>
+  <data name="ConnectionErrorDistributionNotFound" xml:space="preserve">
+    <value>선택한 WSL 배포판이 설치되어 있지 않습니다.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyChanged" xml:space="preserve">
+    <value>마지막 연결 이후 서버의 호스트 키가 변경되었습니다.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyReviewExpired" xml:space="preserve">
+    <value>호스트 키 검토 시간이 초과되었습니다.</value>
+  </data>
+  <data name="ConnectionErrorInvalidProfile" xml:space="preserve">
+    <value>이 연결의 일부 설정이 불완전하거나 잘못되었습니다.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerMissing" xml:space="preserve">
+    <value>SSH에 연결되었지만 터미널 연속성을 유지하려면 원격 호스트에 tmux 또는 GNU Screen이 필요합니다.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerSessionMissing" xml:space="preserve">
+    <value>SSH에 연결되었지만 Asura에서 저장된 tmux 또는 GNU Screen 세션을 찾을 수 없습니다. 세션이 종료되었거나 서버가 재시작되었을 수 있습니다.</value>
+  </data>
+  <data name="ConnectionErrorOffline" xml:space="preserve">
+    <value>Asura가 서버에 연결할 수 없습니다. 서버가 오프라인이거나 주소가 잘못되었을 수 있습니다.</value>
+  </data>
+  <data name="ConnectionErrorPermissionDenied" xml:space="preserve">
+    <value>Asura에 이 연결을 열 수 있는 권한이 없습니다.</value>
+  </data>
+  <data name="ConnectionErrorProcessFailed" xml:space="preserve">
+    <value>연결이 예기치 않게 중지되었습니다.</value>
+  </data>
+  <data name="ConnectionErrorRuntimeMissing" xml:space="preserve">
+    <value>이 연결에 필요한 프로그램이 설치되어 있지 않거나 실행할 수 없습니다.</value>
+  </data>
+  <data name="ConnectionErrorSecretAccessDenied" xml:space="preserve">
+    <value>{store}에서 Asura가 이 연결에 필요한 비밀번호 또는 키를 읽도록 허용하지 않았습니다.</value>
+  </data>
+  <data name="ConnectionErrorSecretInvalid" xml:space="preserve">
+    <value>이 연결에 필요한 비밀번호 또는 키가 손상되었거나 형식이 잘못되었습니다.</value>
+  </data>
+  <data name="ConnectionErrorSecretNotFound" xml:space="preserve">
+    <value>이 연결에 필요한 비밀번호 또는 키가 없습니다.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreFailure" xml:space="preserve">
+    <value>{store}에서 요청을 완료하지 못했습니다.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreUnavailable" xml:space="preserve">
+    <value>Asura가 {store}에 연결할 수 없습니다.</value>
+  </data>
+  <data name="ConnectionErrorTimeout" xml:space="preserve">
+    <value>서버가 제한 시간 내에 응답하지 않았습니다.</value>
+  </data>
+  <data name="ConnectionErrorUnknownHostKey" xml:space="preserve">
+    <value>Asura가 아직 서버의 호스트 키를 인식하지 못합니다.</value>
+  </data>
+  <data name="ConnectionErrorUnsupportedPlatform" xml:space="preserve">
+    <value>이 컴퓨터에서는 이 유형의 연결을 사용할 수 없습니다. 다른 연결 유형을 선택하세요.</value>
+  </data>
+  <data name="ConnectionFamilyDatabase" xml:space="preserve">
+    <value>데이터베이스</value>
+  </data>
+  <data name="ConnectionFamilyFiles" xml:space="preserve">
+    <value>파일</value>
+  </data>
+  <data name="ConnectionFamilyTerminal" xml:space="preserve">
+    <value>터미널</value>
+  </data>
+  <data name="ConnectionNameFieldName" xml:space="preserve">
+    <value>연결 이름</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>연결 이름은 필수입니다.</value>
+  </data>
+  <data name="ConnectionNoLongerExists" xml:space="preserve">
+    <value>해당 연결이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="ConnectionProgressAuthenticating" xml:space="preserve">
+    <value>엔드포인트와 인증하는 중입니다.</value>
+  </data>
+  <data name="ConnectionProgressBuildingPlan" xml:space="preserve">
+    <value>연결을 준비하는 중입니다.</value>
+  </data>
+  <data name="ConnectionProgressCompleted" xml:space="preserve">
+    <value>연결되었습니다.</value>
+  </data>
+  <data name="ConnectionProgressDetectingRuntime" xml:space="preserve">
+    <value>연결 런타임을 감지하는 중입니다.</value>
+  </data>
+  <data name="ConnectionProgressInspectingHostKey" xml:space="preserve">
+    <value>원격 SSH 호스트 키를 검사하는 중입니다.</value>
+  </data>
+  <data name="ConnectionProgressProbing" xml:space="preserve">
+    <value>연결 엔드포인트를 테스트하는 중입니다.</value>
+  </data>
+  <data name="ConnectionProgressReconnecting" xml:space="preserve">
+    <value>엔드포인트에 다시 연결하는 중입니다.</value>
+  </data>
+  <data name="ConnectionProgressResolvingCredentials" xml:space="preserve">
+    <value>자격 증명을 확인하는 중입니다.</value>
+  </data>
+  <data name="ConnectionProgressValidating" xml:space="preserve">
+    <value>연결 프로필을 검증하는 중입니다.</value>
+  </data>
+  <data name="ConnectionSaveRefusedFallback" xml:space="preserve">
+    <value>이 설정으로는 Asura에 연결을 저장할 수 없습니다. 각 값을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="ConnectionSucceededStatus" xml:space="preserve">
+    <value>연결 성공</value>
+  </data>
+  <data name="ConnectionTestCanceledDetail" xml:space="preserve">
+    <value>연결 테스트가 취소되었습니다.</value>
+  </data>
+  <data name="ConnectionTestCouldNotFinish" xml:space="preserve">
+    <value>Asura가 연결 테스트를 완료하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="ConnectionTestCredentialsAvailable" xml:space="preserve">
+    <value>이 연결에 필요한 모든 자격 증명을 사용할 수 있습니다.</value>
+  </data>
+  <data name="ConnectionTestHostKeyCheckOff" xml:space="preserve">
+    <value>이 프로필에서는 호스트 키 확인이 명시적으로 비활성화되어 있습니다.</value>
+  </data>
+  <data name="ConnectionTestHostKeyTrusted" xml:space="preserve">
+    <value>신뢰할 수 있는 SSH 호스트 키가 이 연결에 고정되어 적용됩니다.</value>
+  </data>
+  <data name="ConnectionTestNoCredentialNeeded" xml:space="preserve">
+    <value>이 프로필에는 저장된 자격 증명이 필요하지 않습니다.</value>
+  </data>
+  <data name="ConnectionTestNotTestedDetail" xml:space="preserve">
+    <value>테스트하지 않고 저장할 수 있습니다.</value>
+  </data>
+  <data name="ConnectionTestProfileValid" xml:space="preserve">
+    <value>연결 프로필이 유효합니다.</value>
+  </data>
+  <data name="ConnectionTestRefusedFallback" xml:space="preserve">
+    <value>이 설정으로는 Asura에서 연결을 테스트할 수 없습니다. 각 값을 확인한 후 다시 테스트하세요.</value>
+  </data>
+  <data name="ConnectionTestRuntimeAvailable" xml:space="preserve">
+    <value>필수 연결 런타임을 사용할 수 있습니다.</value>
+  </data>
+  <data name="ConnectionTestVerifiedConfiguration" xml:space="preserve">
+    <value>연결 구성이 유효합니다.</value>
+  </data>
+  <data name="ConnectionTestVerifiedDocker" xml:space="preserve">
+    <value>Docker 컨테이너에 연결할 수 있습니다.</value>
+  </data>
+  <data name="ConnectionTestVerifiedRuntime" xml:space="preserve">
+    <value>필수 런타임을 사용할 수 있습니다.</value>
+  </data>
+  <data name="ConnectionTestVerifiedSsh" xml:space="preserve">
+    <value>SSH 엔드포인트가 인증을 수락했습니다.</value>
+  </data>
+  <data name="ConnectionTestVerifiedWsl" xml:space="preserve">
+    <value>WSL 배포판에 연결할 수 있습니다.</value>
+  </data>
+  <data name="ConnectionTypeKubeconfigContext" xml:space="preserve">
+    <value>Kubeconfig 컨텍스트</value>
+  </data>
+  <data name="ConnectionTypeLocal" xml:space="preserve">
+    <value>로컬</value>
+  </data>
+  <data name="ConnectionTypeLocalFolder" xml:space="preserve">
+    <value>로컬 폴더</value>
+  </data>
+  <data name="ConnectionTypeLocalRepository" xml:space="preserve">
+    <value>로컬 리포지토리</value>
+  </data>
+  <data name="ControlServerInvalid" xml:space="preserve">
+    <value>제어 서버를 https://login.example.com과 같은 전체 HTTPS 주소로 입력하거나 비워 두세요.</value>
+  </data>
+  <data name="CredentialAvailableDetail" xml:space="preserve">
+    <value>{kind} · {storage} · 업데이트: {updated}</value>
+  </data>
+  <data name="CredentialDependentAiProvider" xml:space="preserve">
+    <value>AI 공급자 {name}</value>
+  </data>
+  <data name="CredentialDependentBrowserProfile" xml:space="preserve">
+    <value>브라우저 프로필 {name}</value>
+  </data>
+  <data name="CredentialDependentConnection" xml:space="preserve">
+    <value>연결 {name}</value>
+  </data>
+  <data name="CredentialDependentDatabase" xml:space="preserve">
+    <value>데이터베이스 {name}</value>
+  </data>
+  <data name="CredentialDependentFileProvider" xml:space="preserve">
+    <value>파일 공급자 {name}</value>
+  </data>
+  <data name="CredentialDependentKubernetesConnection" xml:space="preserve">
+    <value>Kubernetes 연결 {name}</value>
+  </data>
+  <data name="CredentialDependentMcpServer" xml:space="preserve">
+    <value>MCP 서버 {name}</value>
+  </data>
+  <data name="CredentialDependentRoute" xml:space="preserve">
+    <value>경로 {name}</value>
+  </data>
+  <data name="CredentialDetailsUnavailableDetail" xml:space="preserve">
+    <value>세부 정보를 사용할 수 없음</value>
+  </data>
+  <data name="CredentialDetailsUnavailableProblem" xml:space="preserve">
+    <value>{store}에서 이 자격 증명의 세부 정보를 제공하지 못했습니다.</value>
+  </data>
+  <data name="CredentialDraftCancelButtonName" xml:space="preserve">
+    <value>새 자격 증명 취소</value>
+  </data>
+  <data name="CredentialDraftDescription" xml:space="preserve">
+    <value>연결을 저장할 때까지 값은 메모리에 유지되며, 저장 후 {store}(으)로 이동하고 이 양식에서 지워집니다.</value>
+  </data>
+  <data name="CredentialDraftDocumentFieldName" xml:space="preserve">
+    <value>자격 증명 문서</value>
+  </data>
+  <data name="CredentialDraftDocumentPlaceholder" xml:space="preserve">
+    <value>파일 내용을 붙여넣으세요</value>
+  </data>
+  <data name="CredentialDraftIncomplete" xml:space="preserve">
+    <value>자격 증명 유형을 선택하고 레이블을 지정한 다음 값을 입력하세요.</value>
+  </data>
+  <data name="CredentialDraftLabelFieldName" xml:space="preserve">
+    <value>자격 증명 레이블</value>
+  </data>
+  <data name="CredentialDraftLabelHint" xml:space="preserve">
+    <value>여기 및 설정 › 보안 및 비밀에 이 자격 증명이 표시되는 이름입니다.</value>
+  </data>
+  <data name="CredentialDraftLabelPlaceholder" xml:space="preserve">
+    <value>사무실 VPN 비밀번호</value>
+  </data>
+  <data name="CredentialDraftNewValueFieldName" xml:space="preserve">
+    <value>새 자격 증명 값</value>
+  </data>
+  <data name="CredentialDraftSecretValueLabel" xml:space="preserve">
+    <value>비밀 값</value>
+  </data>
+  <data name="CredentialDraftValueFieldName" xml:space="preserve">
+    <value>자격 증명 값</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>이 연결에 저장된 자격 증명을 선택하거나 새로 추가하세요.</value>
+  </data>
+  <data name="CredentialKindApiKey" xml:space="preserve">
+    <value>API 키</value>
+  </data>
+  <data name="CredentialKindCertificate" xml:space="preserve">
+    <value>인증서</value>
+  </data>
+  <data name="CredentialKindConfiguration" xml:space="preserve">
+    <value>구성</value>
+  </data>
+  <data name="CredentialKindCredential" xml:space="preserve">
+    <value>자격 증명</value>
+  </data>
+  <data name="CredentialKindOther" xml:space="preserve">
+    <value>기타</value>
+  </data>
+  <data name="CredentialKindPassphrase" xml:space="preserve">
+    <value>암호 구문</value>
+  </data>
+  <data name="CredentialKindPrivateKey" xml:space="preserve">
+    <value>개인 키</value>
+  </data>
+  <data name="CredentialKindToken" xml:space="preserve">
+    <value>토큰</value>
+  </data>
+  <data name="CredentialLabel" xml:space="preserve">
+    <value>자격 증명</value>
+  </data>
+  <data name="CredentialLabelAndValueRequired" xml:space="preserve">
+    <value>레이블과 자격 증명 값을 입력하세요.</value>
+  </data>
+  <data name="CredentialLabelAndValueRequiredShort" xml:space="preserve">
+    <value>자격 증명 레이블과 값은 필수입니다.</value>
+  </data>
+  <data name="CredentialLabelRequired" xml:space="preserve">
+    <value>자격 증명 레이블을 입력하세요.</value>
+  </data>
+  <data name="CredentialLabelRequiredTryAgain" xml:space="preserve">
+    <value>자격 증명 레이블을 입력한 후 다시 시도하세요.</value>
+  </data>
+  <data name="CredentialLabelTooLong" xml:space="preserve">
+    <value>레이블이 너무 깁니다. 256자 이하로 입력한 후 다시 시도하세요.</value>
+  </data>
+  <data name="CredentialMetadataUnavailableOption" xml:space="preserve">
+    <value>자격 증명 메타데이터를 사용할 수 없음</value>
+  </data>
+  <data name="CredentialMissingDetail" xml:space="preserve">
+    <value>누락됨</value>
+  </data>
+  <data name="CredentialNeverUsed" xml:space="preserve">
+    <value>사용한 적 없음</value>
+  </data>
+  <data name="CredentialNoLongerInStore" xml:space="preserve">
+    <value>이 자격 증명이 더 이상 {store}에 없습니다. 다른 자격 증명을 선택하거나 새로 추가하세요.</value>
+  </data>
+  <data name="CredentialNotAddedDetail" xml:space="preserve">
+    <value>테스트하기 전에 입력한 자격 증명을 경로 초안에 추가하세요.</value>
+  </data>
+  <data name="CredentialNotAddedStatus" xml:space="preserve">
+    <value>자격 증명이 추가되지 않음</value>
+  </data>
+  <data name="CredentialNotUsedBySavedItem" xml:space="preserve">
+    <value>저장된 항목에서 사용되지 않음</value>
+  </data>
+  <data name="CredentialOptionPending" xml:space="preserve">
+    <value>{label} · 저장 준비됨</value>
+  </data>
+  <data name="CredentialPendingDetail" xml:space="preserve">
+    <value>{kind} · 경로 저장 시 함께 저장됨</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Asura가 자격 증명을 저장하지 못했습니다. {store}의 잠금이 해제되어 있는지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="CredentialScopeAiProvider" xml:space="preserve">
+    <value>AI 공급자용</value>
+  </data>
+  <data name="CredentialScopeBrowserProfile" xml:space="preserve">
+    <value>브라우저 프로필용</value>
+  </data>
+  <data name="CredentialScopeConnection" xml:space="preserve">
+    <value>연결용</value>
+  </data>
+  <data name="CredentialScopeDatabaseConnection" xml:space="preserve">
+    <value>데이터베이스 연결용</value>
+  </data>
+  <data name="CredentialScopeDatabaseRecovery" xml:space="preserve">
+    <value>데이터베이스 복구용</value>
+  </data>
+  <data name="CredentialScopeFileProvider" xml:space="preserve">
+    <value>파일 연결용</value>
+  </data>
+  <data name="CredentialScopeGlobal" xml:space="preserve">
+    <value>전역</value>
+  </data>
+  <data name="CredentialScopeKubernetesConnection" xml:space="preserve">
+    <value>Kubernetes 연결용</value>
+  </data>
+  <data name="CredentialScopeMcpServer" xml:space="preserve">
+    <value>MCP 서버용</value>
+  </data>
+  <data name="CredentialScopeNetworkConnection" xml:space="preserve">
+    <value>경로용</value>
+  </data>
+  <data name="CredentialScopeOther" xml:space="preserve">
+    <value>기타 항목용</value>
+  </data>
+  <data name="CredentialScopeWorkspaceChat" xml:space="preserve">
+    <value>작업 공간 채팅용</value>
+  </data>
+  <data name="CredentialStillReferenced" xml:space="preserve">
+    <value>이 자격 증명은 다음 항목에서 계속 사용 중입니다: {items}. 삭제하기 전에 다른 자격 증명으로 대체하세요.</value>
+  </data>
+  <data name="CredentialStoragePassphraseVault" xml:space="preserve">
+    <value>암호 구문으로 보호된 저장소</value>
+  </data>
+  <data name="CredentialStorageThisSession" xml:space="preserve">
+    <value>현재 세션</value>
+  </data>
+  <data name="CredentialStorageUnavailable" xml:space="preserve">
+    <value>저장소 사용 불가</value>
+  </data>
+  <data name="CredentialStoreUnavailableFallback" xml:space="preserve">
+    <value>지금은 Asura가 이 연결의 자격 증명을 저장할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="CredentialTargetAnyConnectPassword" xml:space="preserve">
+    <value>AnyConnect 비밀번호</value>
+  </data>
+  <data name="CredentialTargetOpenVpnPassword" xml:space="preserve">
+    <value>OpenVPN 비밀번호</value>
+  </data>
+  <data name="CredentialTargetOpenVpnProfile" xml:space="preserve">
+    <value>OpenVPN 프로필</value>
+  </data>
+  <data name="CredentialTargetProxyPassword" xml:space="preserve">
+    <value>프록시 비밀번호</value>
+  </data>
+  <data name="CredentialTargetTailscaleAuthKey" xml:space="preserve">
+    <value>Tailscale 인증 키</value>
+  </data>
+  <data name="CredentialTargetWireGuardConfiguration" xml:space="preserve">
+    <value>WireGuard 구성</value>
+  </data>
+  <data name="CredentialUnavailableOption" xml:space="preserve">
+    <value>자격 증명을 사용할 수 없음</value>
+  </data>
+  <data name="CredentialUnavailableStatus" xml:space="preserve">
+    <value>자격 증명을 사용할 수 없음</value>
+  </data>
+  <data name="CredentialUpdateRefusedFallback" xml:space="preserve">
+    <value>Asura가 자격 증명을 업데이트하지 못했습니다. 레이블과 값을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="CredentialUpdatedUnknown" xml:space="preserve">
+    <value>알 수 없음</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>사용 대상: {items}</value>
+  </data>
+  <data name="CurrentLocalUserPlaceholder" xml:space="preserve">
+    <value>현재 로컬 사용자</value>
+  </data>
+  <data name="DatabaseConnectionStringFieldName" xml:space="preserve">
+    <value>데이터베이스 연결 문자열 또는 URL</value>
+  </data>
+  <data name="DatabaseConnectionStringHint" xml:space="preserve">
+    <value>URL(postgresql://…, mysql://…) 또는 키워드 문자열입니다. 저장 시 문자열에 포함된 비밀번호는 {store}에 저장되며, 저장된 연결에는 절대 포함되지 않습니다.</value>
+  </data>
+  <data name="DatabaseFilePathFieldName" xml:space="preserve">
+    <value>데이터베이스 파일 경로</value>
+  </data>
+  <data name="DatabaseFileType" xml:space="preserve">
+    <value>{driver} 데이터베이스</value>
+  </data>
+  <data name="DatabaseHostFieldName" xml:space="preserve">
+    <value>데이터베이스 호스트</value>
+  </data>
+  <data name="DatabaseInputModeConnectionString" xml:space="preserve">
+    <value>연결 문자열</value>
+  </data>
+  <data name="DatabaseInputModeConnectionStringName" xml:space="preserve">
+    <value>단일 문자열로 연결 지정</value>
+  </data>
+  <data name="DatabaseInputModeParameters" xml:space="preserve">
+    <value>매개변수</value>
+  </data>
+  <data name="DatabaseInputModeParametersName" xml:space="preserve">
+    <value>필드로 연결 지정</value>
+  </data>
+  <data name="DatabaseNameFieldName" xml:space="preserve">
+    <value>데이터베이스 이름</value>
+  </data>
+  <data name="DatabaseNamePlaceholder" xml:space="preserve">
+    <value>데이터베이스 이름</value>
+  </data>
+  <data name="DatabaseOptionsFieldName" xml:space="preserve">
+    <value>추가 연결 옵션</value>
+  </data>
+  <data name="DatabaseOptionsLabel" xml:space="preserve">
+    <value>옵션</value>
+  </data>
+  <data name="DatabasePasswordFieldName" xml:space="preserve">
+    <value>데이터베이스 비밀번호</value>
+  </data>
+  <data name="DatabasePasswordNote" xml:space="preserve">
+    <value>저장된 연결에는 비밀번호가 절대 포함되지 않습니다. 저장하지 않으면 연결할 때마다 Asura가 비밀번호를 요청합니다.</value>
+  </data>
+  <data name="DatabasePortFieldName" xml:space="preserve">
+    <value>데이터베이스 포트</value>
+  </data>
+  <data name="DatabaseUsernameFieldName" xml:space="preserve">
+    <value>데이터베이스 사용자 이름</value>
+  </data>
+  <data name="DefaultRouteDeleted" xml:space="preserve">
+    <value>기본 경로가 삭제되었습니다. 다른 경로를 선택하거나 직접 연결을 선택하세요.</value>
+  </data>
+  <data name="DefaultRouteSaved" xml:space="preserve">
+    <value>기본 경로를 저장했습니다.</value>
+  </data>
+  <data name="DeleteConnectionMenuItem" xml:space="preserve">
+    <value>연결 삭제</value>
+  </data>
+  <data name="DeleteEllipsis" xml:space="preserve">
+    <value>삭제…</value>
+  </data>
+  <data name="DockerContainerLabel" xml:space="preserve">
+    <value>컨테이너</value>
+  </data>
+  <data name="DockerContainerRequired" xml:space="preserve">
+    <value>Docker 컨테이너는 필수입니다.</value>
+  </data>
+  <data name="DockerContextOptionalLabel" xml:space="preserve">
+    <value>Docker 컨텍스트(선택 사항)</value>
+  </data>
+  <data name="EditConnectionMenuItem" xml:space="preserve">
+    <value>연결 편집…</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>연결 편집</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>연결 편집…</value>
+  </data>
+  <data name="EditNamedItemName" xml:space="preserve">
+    <value>{name} 편집</value>
+  </data>
+  <data name="EditRouteTitle" xml:space="preserve">
+    <value>경로 편집</value>
+  </data>
+  <data name="EditorEndpointSummary" xml:space="preserve">
+    <value>{endpoint} · 포트 {port}</value>
+  </data>
+  <data name="ExitNodeRequired" xml:space="preserve">
+    <value>종료 노드의 이름 또는 주소를 입력하세요.</value>
+  </data>
+  <data name="FailureAuthenticationFailed" xml:space="preserve">
+    <value>인증 실패</value>
+  </data>
+  <data name="FailureAuthenticationRequired" xml:space="preserve">
+    <value>인증 필요</value>
+  </data>
+  <data name="FailureHostKeyChanged" xml:space="preserve">
+    <value>호스트 키 변경됨</value>
+  </data>
+  <data name="FailureOffline" xml:space="preserve">
+    <value>연결할 수 없음</value>
+  </data>
+  <data name="FailureOther" xml:space="preserve">
+    <value>테스트에서 문제가 발견되었습니다</value>
+  </data>
+  <data name="FailurePermissionDenied" xml:space="preserve">
+    <value>권한 거부됨</value>
+  </data>
+  <data name="FailureTimeout" xml:space="preserve">
+    <value>연결 시간 초과</value>
+  </data>
+  <data name="FailureUnknownHostKey" xml:space="preserve">
+    <value>알 수 없는 호스트 키</value>
+  </data>
+  <data name="FileCredentialDescription" xml:space="preserve">
+    <value>이 연결에 저장된 자격 증명을 선택하세요. S3 자격 증명은 accessKeyId, secretAccessKey 및 선택적 sessionToken을 포함하는 JSON 형식입니다.</value>
+  </data>
+  <data name="FileTransferFailedTitle" xml:space="preserve">
+    <value>파일 전송 실패</value>
+  </data>
+  <data name="FinishRouteBeforeAdding" xml:space="preserve">
+    <value>다른 경로를 추가하기 전에 열려 있는 경로를 저장하거나 취소하세요.</value>
+  </data>
+  <data name="FinishRouteBeforeEditing" xml:space="preserve">
+    <value>다른 경로를 편집하기 전에 열려 있는 경로를 저장하거나 취소하세요.</value>
+  </data>
+  <data name="FromSavedConnectionLabel" xml:space="preserve">
+    <value>저장된 연결에서</value>
+  </data>
+  <data name="FtpAllowPlaintextCheckBox" xml:space="preserve">
+    <value>일반 텍스트 FTP가 자격 증명과 파일을 노출한다는 점을 이해합니다</value>
+  </data>
+  <data name="FtpConnectionModeActive" xml:space="preserve">
+    <value>능동(Active)</value>
+  </data>
+  <data name="FtpConnectionModeAutoPassive" xml:space="preserve">
+    <value>자동 수동(Auto Passive)</value>
+  </data>
+  <data name="FtpConnectionModePassive" xml:space="preserve">
+    <value>수동(Passive)</value>
+  </data>
+  <data name="FtpDataConnectionLabel" xml:space="preserve">
+    <value>데이터 연결</value>
+  </data>
+  <data name="FtpSecurityModeExplicitTls" xml:space="preserve">
+    <value>명시적 TLS</value>
+  </data>
+  <data name="FtpSecurityModeImplicitTls" xml:space="preserve">
+    <value>암시적 TLS</value>
+  </data>
+  <data name="FtpSecurityModePlaintext" xml:space="preserve">
+    <value>일반 텍스트</value>
+  </data>
+  <data name="FtpTlsModeLabel" xml:space="preserve">
+    <value>TLS 모드</value>
+  </data>
+  <data name="FtpUsernamePlaceholder" xml:space="preserve">
+    <value>익명의 경우 비워 두세요</value>
+  </data>
+  <data name="GatewayInvalid" xml:space="preserve">
+    <value>게이트웨이를 https://vpn.example.com과 같은 전체 HTTPS 주소로 입력하세요.</value>
+  </data>
+  <data name="GitUnavailableForBrowsing" xml:space="preserve">
+    <value>이 버전의 Asura에서는 Git을 사용할 수 없으므로 리포지토리를 탐색할 수 없습니다.</value>
+  </data>
+  <data name="HostKeyAlgorithmHeading" xml:space="preserve">
+    <value>알고리즘</value>
+  </data>
+  <data name="HostKeyChangedDialogTitle" xml:space="preserve">
+    <value>SSH 호스트 키가 변경됨</value>
+  </data>
+  <data name="HostKeyChangedExplanation" xml:space="preserve">
+    <value>서버가 이전에 신뢰한 것과 다른 ID를 제시했습니다. 이는 서버가 재구축되었거나, 엔드포인트가 변경되었거나, 중간 가로채기 시도일 수 있습니다.</value>
+  </data>
+  <data name="HostKeyCurrentlyTrustedHeading" xml:space="preserve">
+    <value>현재 신뢰됨</value>
+  </data>
+  <data name="HostKeyFirstSeenExplanation" xml:space="preserve">
+    <value>저장된 이 연결에서 Asura가 처음 확인한 호스트 키입니다.</value>
+  </data>
+  <data name="HostKeyNotTrustedStatus" xml:space="preserve">
+    <value>호스트 키 신뢰 안 함</value>
+  </data>
+  <data name="HostKeyPolicyLabel" xml:space="preserve">
+    <value>호스트 키 정책</value>
+  </data>
+  <data name="HostKeyPresentedHeading" xml:space="preserve">
+    <value>제시된 키</value>
+  </data>
+  <data name="HostKeyPreviousHeading" xml:space="preserve">
+    <value>이전 키</value>
+  </data>
+  <data name="HostKeyReviewCanceledDetail" xml:space="preserve">
+    <value>신뢰하는 호스트 키가 변경되지 않았습니다.</value>
+  </data>
+  <data name="HostKeyReviewCanceledStatus" xml:space="preserve">
+    <value>호스트 키 검토 취소됨</value>
+  </data>
+  <data name="HostKeyReviewChangedTitle" xml:space="preserve">
+    <value>SSH 호스트 키 변경됨</value>
+  </data>
+  <data name="HostKeyReviewEndpointLabel" xml:space="preserve">
+    <value>엔드포인트</value>
+  </data>
+  <data name="HostKeyReviewPresentedLabel" xml:space="preserve">
+    <value>제시된 호스트 키</value>
+  </data>
+  <data name="HostKeyReviewPreviouslyTrustedLabel" xml:space="preserve">
+    <value>이전에 신뢰됨</value>
+  </data>
+  <data name="HostKeyReviewTrustedTitle" xml:space="preserve">
+    <value>SSH 호스트 키 신뢰됨</value>
+  </data>
+  <data name="HostKeyReviewUnknownTitle" xml:space="preserve">
+    <value>알 수 없는 SSH 호스트 키</value>
+  </data>
+  <data name="HostKeyReviewVerificationDisabledTitle" xml:space="preserve">
+    <value>SSH 호스트 키 확인 비활성화됨</value>
+  </data>
+  <data name="HostKeyReviewVerifyNotice" xml:space="preserve">
+    <value>계속하기 전에 별도의 신뢰할 수 있는 채널을 통해 이 지문을 확인하세요. Asura는 변경된 키를 자동으로 교체하지 않습니다.</value>
+  </data>
+  <data name="HostKeyTrustCouldNotSave" xml:space="preserve">
+    <value>Asura가 이 호스트 키를 신뢰하려는 선택을 저장하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>호스트 키를 신뢰합니다. 연결을 확인하려면 다시 테스트하세요.</value>
+  </data>
+  <data name="HostKeyTrustedStatus" xml:space="preserve">
+    <value>호스트 키 신뢰됨</value>
+  </data>
+  <data name="HostProviderReadyStatus" xml:space="preserve">
+    <value>호스트 공급자 준비됨</value>
+  </data>
+  <data name="HostVpnReadyDetail" xml:space="preserve">
+    <value>호스트 VPN 세션이 준비되었습니다. 작업 공간에서 경로를 선택하면 격리된 작업 공간 연결이 확인됩니다.</value>
+  </data>
+  <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
+    <value>{kind} 연결은 이 격리된 작업 공간 내부에서 실행할 수 없습니다. 격리되지 않은 작업 공간에서 여세요.</value>
+  </data>
+  <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
+    <value>격리된 작업 공간 내부에서 실행할 수 있을 때까지 연결 테스트를 사용할 수 없습니다.</value>
+  </data>
+  <data name="IsolationBindingMissing" xml:space="preserve">
+    <value>작업 공간 격리 바인딩을 사용할 수 없습니다. 다른 터미널을 시작하기 전에 작업 공간을 닫았다가 다시 여세요.</value>
+  </data>
+  <data name="IsolationScopeChanged" xml:space="preserve">
+    <value>이 작업 공간이 열려 있는 동안 작업 공간 격리 설정이 변경되었습니다. 다른 터미널을 시작하기 전에 작업 공간을 닫았다가 다시 여세요.</value>
+  </data>
+  <data name="KeepAliveCheckBox" xml:space="preserve">
+    <value>연결 유지(Keep-alive)</value>
+  </data>
+  <data name="KeepAliveDescription" xml:space="preserve">
+    <value>Asura가 이 간격으로 연결을 확인하며, 이 횟수만큼 응답이 없으면 연결을 끊습니다.</value>
+  </data>
+  <data name="KeepAliveIntervalLabel" xml:space="preserve">
+    <value>간격(초)</value>
+  </data>
+  <data name="KeepAliveMaxFailuresLabel" xml:space="preserve">
+    <value>최대 실패 횟수</value>
+  </data>
+  <data name="KillSwitchBlockingTraffic" xml:space="preserve">
+    <value>작업 공간 네트워크 킬 스위치가 트래픽을 차단하고 있습니다.</value>
+  </data>
+  <data name="KillSwitchOnMenuItem" xml:space="preserve">
+    <value>킬 스위치 켜짐</value>
+  </data>
+  <data name="KillSwitchOnTooltip" xml:space="preserve">
+    <value>경로에 장애가 발생하면 트래픽이 계속 차단됩니다.</value>
+  </data>
+  <data name="KubeconfigFileLabel" xml:space="preserve">
+    <value>Kubeconfig 파일</value>
+  </data>
+  <data name="KubernetesContextFieldName" xml:space="preserve">
+    <value>Kubernetes 컨텍스트</value>
+  </data>
+  <data name="KubernetesContextLabel" xml:space="preserve">
+    <value>컨텍스트</value>
+  </data>
+  <data name="KubernetesContextPlaceholder" xml:space="preserve">
+    <value>정확한 kubeconfig 컨텍스트 이름</value>
+  </data>
+  <data name="KubernetesContextsPickerName" xml:space="preserve">
+    <value>검색된 Kubernetes 컨텍스트</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceFieldName" xml:space="preserve">
+    <value>기본 Kubernetes 네임스페이스</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceLabel" xml:space="preserve">
+    <value>기본 네임스페이스</value>
+  </data>
+  <data name="KubernetesReviewConfigurationButton" xml:space="preserve">
+    <value>구성 검토</value>
+  </data>
+  <data name="KubernetesSavingDescription" xml:space="preserve">
+    <value>저장해도 연결되거나 자격 증명 플러그인이 실행되지 않습니다. 선택한 컨텍스트가 이 연결에 바인딩되며 kubectl current-context는 변경되지 않습니다.</value>
+  </data>
+  <data name="KubernetesTrustConfigurationCheckBox" xml:space="preserve">
+    <value>이 엔드포인트, TLS 구성 및 자격 증명 소스 신뢰</value>
+  </data>
+  <data name="KubernetesTrustConfigurationDescription" xml:space="preserve">
+    <value>작업 공간 격리가 없으면 자격 증명 파일 및 명령이 이 컴퓨터를 사용합니다. 격리된 작업 공간은 작업 공간 내부에서 자격 증명을 확인합니다.</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandCheckBox" xml:space="preserve">
+    <value>연결 시 이 정확한 자격 증명 명령 신뢰</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandDescription" xml:space="preserve">
+    <value>작업 공간 격리가 없으면 인증은 이 컴퓨터에 설치된 도구, 로그인 파일 및 네트워크를 사용하여 실행됩니다. Kubernetes 트래픽은 작업 공간 네트워크 연결을 사용합니다. 격리된 작업 공간에서는 인증이 작업 공간 내부에서 실행됩니다.</value>
+  </data>
+  <data name="LocalFolderHint" xml:space="preserve">
+    <value>Asura는 이 폴더 내부에만 머무르며 폴더 외부로 연결되는 링크를 따라가지 않습니다.</value>
+  </data>
+  <data name="McpCredentialBindingChanged" xml:space="preserve">
+    <value>해당 MCP 자격 증명 바인딩이 변경되었습니다. 서버 설정을 다시 여세요.</value>
+  </data>
+  <data name="NamePlaceholderDevelopmentContainer" xml:space="preserve">
+    <value>개발 컨테이너</value>
+  </data>
+  <data name="NamePlaceholderLocalShell" xml:space="preserve">
+    <value>로컬 셸</value>
+  </data>
+  <data name="NamePlaceholderProductionCluster" xml:space="preserve">
+    <value>프로덕션 클러스터</value>
+  </data>
+  <data name="NamePlaceholderProductionDatabase" xml:space="preserve">
+    <value>프로덕션 데이터베이스</value>
+  </data>
+  <data name="NamePlaceholderProductionServer" xml:space="preserve">
+    <value>프로덕션 서버</value>
+  </data>
+  <data name="NamePlaceholderProjectFiles" xml:space="preserve">
+    <value>프로젝트 파일</value>
+  </data>
+  <data name="NamePlaceholderProjectRepository" xml:space="preserve">
+    <value>프로젝트 리포지토리</value>
+  </data>
+  <data name="NamePlaceholderSharedFiles" xml:space="preserve">
+    <value>공유 파일</value>
+  </data>
+  <data name="NetworkAnyConnectConnectingProgress" xml:space="preserve">
+    <value>앱 범위 SOCKS5 프록시를 통해 Cisco AnyConnect에 연결하는 중…</value>
+  </data>
+  <data name="NetworkAnyConnectEngineMissing" xml:space="preserve">
+    <value>번들된 Cisco AnyConnect 연결 엔진이 없거나 잘못되었습니다. 복원하려면 Asura를 다시 설치하거나 업데이트하세요.</value>
+  </data>
+  <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
+    <value>격리된 Cisco AnyConnect 경로를 사용하려면 호스트에 OpenConnect와 번들된 작업 공간 네트워크 도우미가 필요합니다.</value>
+  </data>
+  <data name="NetworkAnyConnectWindowsUnavailable" xml:space="preserve">
+    <value>앱 범위 Cisco AnyConnect에는 OpenConnect script-tun 및 번들된 패킷 도우미가 필요하지만, 해당 사용자 공간 소켓 전송은 Windows에서 사용할 수 없습니다.</value>
+  </data>
+  <data name="NetworkGatewayAlreadyActive" xml:space="preserve">
+    <value>이 작업 공간 환경에는 이미 활성화된 호스트 패킷 게이트웨이가 있습니다.</value>
+  </data>
+  <data name="NetworkGatewayAnyConnectAdapterMissing" xml:space="preserve">
+    <value>Cisco AnyConnect는 현재 호스트 SOCKS 경로만 노출합니다. 격리된 작업 공간에는 OpenConnect 원시 패킷 어댑터가 필요하지만 이 빌드에는 포함되어 있지 않습니다.</value>
+  </data>
+  <data name="NetworkGatewayConnectingProgress" xml:space="preserve">
+    <value>호스트 패킷 게이트웨이에 연결하는 중…</value>
+  </data>
+  <data name="NetworkGatewayHelperFailed" xml:space="preserve">
+    <value>작업 공간 네트워크 경로를 시작하지 못했습니다. 작업 공간을 다시 시작한 후 시도하세요.</value>
+  </data>
+  <data name="NetworkGatewayHelperFailedWithGuest" xml:space="preserve">
+    <value>작업 공간 네트워크 경로를 시작하지 못했습니다. 작업 공간을 다시 시작한 후 시도하세요. 게스트 라우터: {detail}</value>
+  </data>
+  <data name="NetworkGatewayHelperMissing" xml:space="preserve">
+    <value>이 Asura 설치에 작업 공간 네트워크 도우미가 없습니다.</value>
+  </data>
+  <data name="NetworkGatewayHostDnsMissing" xml:space="preserve">
+    <value>Asura가 격리된 작업 공간의 호스트 DNS 설정을 읽지 못했습니다.</value>
+  </data>
+  <data name="NetworkGatewayHostOnlyMissing" xml:space="preserve">
+    <value>작업 공간 환경에 패킷 게이트웨이용 호스트 전용 네트워크가 없습니다.</value>
+  </data>
+  <data name="NetworkGatewayProcessStopped" xml:space="preserve">
+    <value>{component, select, router {작업 공간 패킷 라우터가 예기치 않게 중지되었습니다.} anyconnect {Cisco AnyConnect가 예기치 않게 중지되었습니다.} other {호스트 패킷 게이트웨이가 예기치 않게 중지되었습니다.}}</value>
+  </data>
+  <data name="NetworkGatewayProcessStoppedExitCode" xml:space="preserve">
+    <value>{component, select, router {작업 공간 패킷 라우터가 예기치 않게 중지되었습니다. 종료 코드: {exitCode}.} anyconnect {Cisco AnyConnect가 예기치 않게 중지되었습니다. 종료 코드: {exitCode}.} other {호스트 패킷 게이트웨이가 예기치 않게 중지되었습니다. 종료 코드: {exitCode}.}}</value>
+  </data>
+  <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
+    <value>선택한 연결이 격리된 작업 공간에 DNS 설정을 제공하지 않았습니다.</value>
+  </data>
+  <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
+    <value>선택한 연결이 작업 공간 게이트웨이에서 사용할 수 있는 호스트 경로를 노출하지 않습니다.</value>
+  </data>
+  <data name="NetworkGatewayProviderStopped" xml:space="preserve">
+    <value>선택한 작업 공간 네트워크 연결이 예기치 않게 중지되었습니다.</value>
+  </data>
+  <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
+    <value>{kind} 네트워크 공급자를 사용할 수 없습니다.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelAuthentication" xml:space="preserve">
+    <value>패킷 채널 인증에 실패했습니다.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelMalformed" xml:space="preserve">
+    <value>패킷 채널이 잘못된 형식의 패킷을 수신했습니다.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelSequence" xml:space="preserve">
+    <value>패킷 채널에서 패킷 순서가 유실되었습니다.</value>
+  </data>
+  <data name="NetworkGatewayReasonGatewayCrashed" xml:space="preserve">
+    <value>호스트 이더넷 게이트웨이가 비정상 종료되었습니다.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestNicUnresponsive" xml:space="preserve">
+    <value>게스트 네트워크 인터페이스가 응답을 중지했습니다.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestRejectedPacket" xml:space="preserve">
+    <value>게스트가 수신 네트워크 패킷을 거부했습니다.</value>
+  </data>
+  <data name="NetworkGatewayReasonHostChannelClosed" xml:space="preserve">
+    <value>호스트-작업 공간 패킷 채널이 닫혔습니다.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicCongestion" xml:space="preserve">
+    <value>호스트 작업 공간 네트워크 인터페이스의 버퍼 공간이 부족합니다.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicFailed" xml:space="preserve">
+    <value>호스트 작업 공간 네트워크 인터페이스에 오류가 발생했습니다.</value>
+  </data>
+  <data name="NetworkGatewayReasonShortBuffer" xml:space="preserve">
+    <value>네트워크 패킷이 경로의 버퍼 크기를 초과했습니다.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelClosed" xml:space="preserve">
+    <value>VPN-작업 공간 패킷 채널이 닫혔습니다.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelFailed" xml:space="preserve">
+    <value>VPN-작업 공간 패킷 채널에 오류가 발생했습니다.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnHandshakeFailed" xml:space="preserve">
+    <value>VPN 패킷 채널을 설정할 수 없습니다.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketCongestion" xml:space="preserve">
+    <value>VPN 패킷 소켓의 버퍼 공간이 부족합니다.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketUnresponsive" xml:space="preserve">
+    <value>VPN 패킷 소켓이 응답을 중지했습니다.</value>
+  </data>
+  <data name="NetworkGatewayRouteIncomplete" xml:space="preserve">
+    <value>호스트 경로는 협상된 모든 작업 공간 주소 패밀리의 TCP 트래픽을 전달해야 합니다.</value>
+  </data>
+  <data name="NetworkGatewayRouteStartCanceled" xml:space="preserve">
+    <value>작업 공간 패킷 경로 시작이 취소되었습니다.</value>
+  </data>
+  <data name="NetworkGatewaySocketMissing" xml:space="preserve">
+    <value>작업 공간 환경이 패킷 게이트웨이 소켓을 노출하지 않습니다.</value>
+  </data>
+  <data name="NetworkGatewayStartCanceled" xml:space="preserve">
+    <value>호스트 패킷 게이트웨이 시작이 취소되었습니다.</value>
+  </data>
+  <data name="NetworkGatewayStartFailed" xml:space="preserve">
+    <value>호스트 패킷 게이트웨이를 시작할 수 없습니다. 패킷 경로가 열리지 않았습니다.</value>
+  </data>
+  <data name="NetworkGatewayStartRace" xml:space="preserve">
+    <value>작업 공간 패킷 경로가 시작되는 동안 중지되었습니다.</value>
+  </data>
+  <data name="NetworkGatewayStartingProgress" xml:space="preserve">
+    <value>호스트 패킷 게이트웨이 시작 중…</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyHostInvalid" xml:space="preserve">
+    <value>격리된 작업 공간에서 사용하는 HTTPS 프록시에는 DNS 이름 또는 IPv4 주소가 있어야 합니다.</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyToolsMissing" xml:space="preserve">
+    <value>이 HTTPS 프록시를 적용하려면 작업 공간 이미지에 iproute2, nftables, procps, redsocks, socat 및 ca-certificates가 필요합니다.</value>
+  </data>
+  <data name="NetworkGuardProxyCanceled" xml:space="preserve">
+    <value>시작 후 격리된 작업 공간 프록시 활성화가 취소되었습니다. 가드 상태를 확인할 수 없어 직접 외부 통신은 차단된 것으로 처리됩니다.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
+    <value>DNS가 프록시를 통과하지 못했습니다. 프록시는 포트 53의 DNS 리졸버에 대한 TCP 연결을 허용해야 합니다. 직접 외부 통신은 계속 차단됩니다.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
+    <value>격리된 작업 공간에서 프록시를 통해 DNS를 구성하지 못했습니다. 직접 외부 통신은 계속 차단됩니다.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordControlCharacters" xml:space="preserve">
+    <value>프록시 비밀번호에는 제어 문자를 포함할 수 없습니다.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordNotUtf8" xml:space="preserve">
+    <value>프록시 비밀번호는 유효한 UTF-8 텍스트여야 합니다.</value>
+  </data>
+  <data name="NetworkGuardProxyPrivilegesMissing" xml:space="preserve">
+    <value>작업 공간 사용자에게 프록시 경로에 필요한 격리된 네트워크 경계를 관리할 권한이 없습니다.</value>
+  </data>
+  <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
+    <value>격리된 작업 공간에서 프록시 서버를 IPv4 주소로 확인하지 못했습니다. 직접 외부 통신은 계속 차단됩니다.</value>
+  </data>
+  <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
+    <value>격리된 작업 공간에서 프록시 경로를 적용하지 못했습니다. 직접 외부 통신은 계속 차단됩니다.</value>
+  </data>
+  <data name="NetworkGuardProxyServiceFailed" xml:space="preserve">
+    <value>격리된 작업 공간에서 투명 프록시 서비스를 시작하지 못했습니다. 직접 외부 통신은 계속 차단됩니다.</value>
+  </data>
+  <data name="NetworkGuardProxyStartUnconfirmed" xml:space="preserve">
+    <value>격리된 작업 공간 프록시 시작이 완료되지 않았습니다. 가드 상태를 확인할 수 없어 직접 외부 통신은 차단된 것으로 처리됩니다.</value>
+  </data>
+  <data name="NetworkGuardProxyToolsMissing" xml:space="preserve">
+    <value>이 프록시를 적용하려면 작업 공간 이미지에 iproute2, nftables, procps 및 redsocks가 필요합니다.</value>
+  </data>
+  <data name="NetworkGuardStateUnconfirmed" xml:space="preserve">
+    <value>{reason} 가드 상태를 확인할 수 없어 직접 외부 통신은 차단된 것으로 처리됩니다.</value>
+  </data>
+  <data name="NetworkKillSwitchArmFailed" xml:space="preserve">
+    <value>격리 환경 내부에서 작업 공간 네트워크 킬 스위치를 활성화하지 못했습니다.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceled" xml:space="preserve">
+    <value>작업 공간 네트워크 킬 스위치 변경이 취소되었습니다.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceledAfterLaunch" xml:space="preserve">
+    <value>시작 후 작업 공간 네트워크 킬 스위치 변경이 취소되었습니다. 가드 상태를 확인할 수 없어 직접 외부 통신은 차단된 것으로 처리됩니다.</value>
+  </data>
+  <data name="NetworkKillSwitchDisarmFailed" xml:space="preserve">
+    <value>작업 공간 네트워크 킬 스위치가 격리 환경의 직접 외부 통신을 복원하지 못했습니다.</value>
+  </data>
+  <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
+    <value>VPN 킬 스위치에는 작업 공간 격리가 필요하며, 호스트 전체 라우팅은 변경되지 않습니다.</value>
+  </data>
+  <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
+    <value>작업 공간 사용자에게 킬 스위치에 필요한 격리된 네트워크 네임스페이스를 관리할 권한이 없습니다.</value>
+  </data>
+  <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
+    <value>격리된 작업 공간에서 네트워크 킬 스위치를 적용하려면 iproute2, nftables 및 procps가 필요합니다.</value>
+  </data>
+  <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
+    <value>이 작업 공간 격리 런타임에서는 VPN 킬 스위치를 적용할 수 없습니다.</value>
+  </data>
+  <data name="NetworkPasswordNeeded" xml:space="preserve">
+    <value>{name}에 연결하려면 비밀번호가 필요합니다.</value>
+  </data>
+  <data name="NetworkProxyAdapterStartFailed" xml:space="preserve">
+    <value>로컬 프록시 어댑터를 시작하지 못했습니다.</value>
+  </data>
+  <data name="NetworkProxyConfigurationInvalid" xml:space="preserve">
+    <value>선택한 네트워크 연결이 프록시 구성이 아닙니다.</value>
+  </data>
+  <data name="NetworkProxyCredentialAuthenticationRequired" xml:space="preserve">
+    <value>프록시 자격 증명에 액세스하려면 인증이 필요합니다.</value>
+  </data>
+  <data name="NetworkProxyCredentialCanceled" xml:space="preserve">
+    <value>프록시 자격 증명 액세스가 취소되었습니다.</value>
+  </data>
+  <data name="NetworkProxyCredentialUnavailable" xml:space="preserve">
+    <value>프록시 자격 증명을 사용할 수 없습니다.</value>
+  </data>
+  <data name="NetworkProxyEnabledStatus" xml:space="preserve">
+    <value>프록시 활성화됨</value>
+  </data>
+  <data name="NetworkProxyEnforcedInWorkspace" xml:space="preserve">
+    <value>작업 공간 환경 내부에서 프록시가 적용됩니다.</value>
+  </data>
+  <data name="NetworkProxyIsolatedUnavailable" xml:space="preserve">
+    <value>프록시 라우팅이 아직 격리된 작업 공간의 모든 트래픽을 처리할 수 없습니다.</value>
+  </data>
+  <data name="NetworkProxyPasswordRejected" xml:space="preserve">
+    <value>프록시가 제공된 비밀번호를 거부했습니다.</value>
+  </data>
+  <data name="NetworkProxyPreparingProgress" xml:space="preserve">
+    <value>프록시 어댑터 준비 중…</value>
+  </data>
+  <data name="NetworkProxyProbeDestinationRejected" xml:space="preserve">
+    <value>프록시가 공용 상태 확인 피어로의 연결을 거부했습니다. 허용된 대상과 액세스 정책을 확인하세요.</value>
+  </data>
+  <data name="NetworkProxyProbeFailed" xml:space="preserve">
+    <value>프록시가 공용 상태 확인을 전달하지 못했습니다. 주소, 자격 증명, 허용된 대상 및 방화벽을 확인하세요.</value>
+  </data>
+  <data name="NetworkProxyProbeHandshakeRejected" xml:space="preserve">
+    <value>프록시가 Asura의 SOCKS5 상태 확인을 거부했습니다.</value>
+  </data>
+  <data name="NetworkProxyProbeInvalidResponse" xml:space="preserve">
+    <value>트래픽이 프록시를 통과했지만 공용 상태 확인 피어가 잘못된 응답을 반환했습니다.</value>
+  </data>
+  <data name="NetworkProxyProbeListenerUnavailable" xml:space="preserve">
+    <value>Asura가 테스트하기 전에 로컬 프록시 어댑터가 중지되었습니다.</value>
+  </data>
+  <data name="NetworkProxyProbeTimedOut" xml:space="preserve">
+    <value>공용 상태 확인 피어에 연결하는 동안 프록시 시간이 초과되었습니다. 주소, 방화벽 및 액세스 정책을 확인하세요.</value>
+  </data>
+  <data name="NetworkProxyProbeTlsRejected" xml:space="preserve">
+    <value>트래픽이 프록시를 통과했지만 TLS 유효성 검사에 실패했습니다. 경로에 TLS 가로채기가 있는지 확인하세요.</value>
+  </data>
+  <data name="NetworkProxyTestCanceled" xml:space="preserve">
+    <value>프록시 경로 테스트가 취소되었습니다.</value>
+  </data>
+  <data name="NetworkProxyVerifyingProgress" xml:space="preserve">
+    <value>프록시 경로 연결 가능 여부 확인 중…</value>
+  </data>
+  <data name="NetworkReconnectingAutomatically" xml:space="preserve">
+    <value>{reason} 자동으로 다시 연결하는 중입니다.</value>
+  </data>
+  <data name="NetworkRouteCleanupFailed" xml:space="preserve">
+    <value>이전 경로를 안전하게 닫지 못했습니다.</value>
+  </data>
+  <data name="NetworkRouteConnectCanceled" xml:space="preserve">
+    <value>경로 연결이 취소되었습니다.</value>
+  </data>
+  <data name="NetworkRouteConnectionLost" xml:space="preserve">
+    <value>경로 연결이 끊어졌습니다.</value>
+  </data>
+  <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
+    <value>격리된 작업 공간 네트워크 게이트웨이가 준비되지 않았습니다.</value>
+  </data>
+  <data name="NetworkRouteGatewayUnavailable" xml:space="preserve">
+    <value>이 설치에서는 격리된 작업 공간 네트워크 게이트웨이를 시작할 수 없습니다.</value>
+  </data>
+  <data name="NetworkRoutePasswordRejectedWaiting" xml:space="preserve">
+    <value>저장된 비밀번호가 거부되었습니다. 새 비밀번호를 기다리는 중…</value>
+  </data>
+  <data name="NetworkRouteProviderNotAvailable" xml:space="preserve">
+    <value>{kind} 네트워크 공급자를 사용할 수 없습니다.</value>
+  </data>
+  <data name="NetworkRouteProviderUnusable" xml:space="preserve">
+    <value>네트워크 공급자가 사용 가능한 작업 공간 경로를 반환하지 않았습니다.</value>
+  </data>
+  <data name="NetworkRouteReconnectStopped" xml:space="preserve">
+    <value>자동 네트워크 재연결이 예기치 않게 중지되었습니다. 다시 시도하려면 경로를 다시 선택하세요.</value>
+  </data>
+  <data name="NetworkRouteWaitingForPassword" xml:space="preserve">
+    <value>비밀번호 대기 중…</value>
+  </data>
+  <data name="NetworkRouterHelperMissing" xml:space="preserve">
+    <value>필수 도우미가 없어 작업 공간 패킷 라우터를 시작하지 못했습니다.</value>
+  </data>
+  <data name="NetworkRouterStartingProgress" xml:space="preserve">
+    <value>작업 공간 패킷 라우터 시작 중…</value>
+  </data>
+  <data name="NetworkSecretAccessCanceled" xml:space="preserve">
+    <value>{secret}에 대한 액세스가 취소되었습니다.</value>
+  </data>
+  <data name="NetworkSecretAnyConnectCertificate" xml:space="preserve">
+    <value>Cisco AnyConnect 클라이언트 인증서</value>
+  </data>
+  <data name="NetworkSecretAnyConnectPassword" xml:space="preserve">
+    <value>Cisco AnyConnect 비밀번호</value>
+  </data>
+  <data name="NetworkSecretAuthenticationRequired" xml:space="preserve">
+    <value>{secret}에 액세스하려면 인증이 필요합니다.</value>
+  </data>
+  <data name="NetworkSecretOpenVpnPassword" xml:space="preserve">
+    <value>OpenVPN 비밀번호</value>
+  </data>
+  <data name="NetworkSecretTailscaleAuthKey" xml:space="preserve">
+    <value>Tailscale 인증 키</value>
+  </data>
+  <data name="NetworkSecretUnavailable" xml:space="preserve">
+    <value>{secret}을(를) 사용할 수 없거나 유효하지 않습니다.</value>
+  </data>
+  <data name="NetworkSecretVpnConfiguration" xml:space="preserve">
+    <value>{name} 구성</value>
+  </data>
+  <data name="NetworkSelectRouteToReconnect" xml:space="preserve">
+    <value>{reason} 다시 연결하려면 경로를 다시 선택하세요.</value>
+  </data>
+  <data name="NetworkSettingsMenuItem" xml:space="preserve">
+    <value>네트워크 설정…</value>
+  </data>
+  <data name="NetworkSettingsSaveFailed" xml:space="preserve">
+    <value>Asura가 네트워크 설정을 저장하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="NetworkSettingsSaveRefusedFallback" xml:space="preserve">
+    <value>Asura가 아직 네트워크 설정을 저장할 수 없습니다. 사용 가능한 경로를 선택한 후 다시 시도하세요.</value>
+  </data>
+  <data name="NetworkTailscaleApprovalTimedOut" xml:space="preserve">
+    <value>Tailscale이 5분 이내에 이 기기를 승인하지 않았습니다. 로그인 페이지에서 이 tailnet의 계정을 사용했는지, tailnet의 요금제가 활성 상태인지 확인한 후 다시 연결하세요. 연결 설정에 인증 키를 입력하면 브라우저 없이 로그인할 수 있습니다.</value>
+  </data>
+  <data name="NetworkTailscaleAuthenticatingProgress" xml:space="preserve">
+    <value>비공개 Tailscale 네트워크 인증 중…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingApproval" xml:space="preserve">
+    <value>Tailscale 관리 콘솔에서 이 기기를 승인하세요. 기기 승인을 기다리는 중…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingSignIn" xml:space="preserve">
+    <value>브라우저에서 Tailscale 로그인을 완료하세요. 인증을 기다리는 중…</value>
+  </data>
+  <data name="NetworkTailscaleBrowserUnavailable" xml:space="preserve">
+    <value>Asura가 Tailscale 로그인 페이지를 열지 못했습니다. 기본 브라우저를 확인하고 다시 시도하거나 연결 설정에 인증 키를 추가하세요.</value>
+  </data>
+  <data name="NetworkTailscaleControlSocketMissing" xml:space="preserve">
+    <value>비공개 Tailscale 데몬이 로컬 제어 소켓을 생성하지 않았습니다.</value>
+  </data>
+  <data name="NetworkTailscaleEngineMissing" xml:space="preserve">
+    <value>번들된 Tailscale 연결 엔진이 없거나 잘못되었습니다. 복원하려면 Asura를 다시 설치하거나 업데이트하세요.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeAmbiguous" xml:space="preserve">
+    <value>표시되는 기기 중 두 개 이상이 이 종료 노드 이름과 일치합니다. Tailscale IP 또는 전체 MagicDNS 이름을 사용하세요.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeCheckName" xml:space="preserve">
+    <value>이름이 이 클라이언트의 tailnet에 있는 표시되고 승인된 종료 노드와 일치하는지 확인하세요.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeFailed" xml:space="preserve">
+    <value>Tailscale에 로그인했지만 종료 노드를 선택하지 못했습니다(종료 코드 {exitCode}). {reason}</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeIsSelf" xml:space="preserve">
+    <value>선택한 주소가 Asura의 비공개 Tailscale 클라이언트 자체에 속합니다. 다른 Tailscale 기기를 종료 노드로 선택하세요.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotAdvertised" xml:space="preserve">
+    <value>Tailscale이 기기를 찾았지만 해당 기기가 이 클라이언트에 종료 노드를 제공하지 않습니다. 종료 노드 알림 및 경로 승인을 확인하세요.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotVisible" xml:space="preserve">
+    <value>선택한 이름 또는 IP가 이 클라이언트의 피어 맵에 없습니다. tailnet 정책에서 기기 표시 여부와 종료 노드 액세스를 확인하거나 노드의 Tailscale IP를 사용해 보세요.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeTimedOut" xml:space="preserve">
+    <value>Tailscale 종료 노드 선택이 제한 시간 내에 현재 연결 단계를 완료하지 못했습니다.</value>
+  </data>
+  <data name="NetworkTailscaleLoginFailed" xml:space="preserve">
+    <value>비공개 Tailscale 클라이언트가 로그인하지 못했습니다(종료 코드 {exitCode}). 인증 키, 제어 서버 및 기기 승인을 확인하세요.</value>
+  </data>
+  <data name="NetworkTailscaleNotRunning" xml:space="preserve">
+    <value>Tailscale이 실행 중인 세션을 보고하지 않았습니다. tailnet 관리 콘솔에서 기기 승인을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="NetworkTailscaleSelectingExitNodeProgress" xml:space="preserve">
+    <value>Tailscale 종료 노드 선택 중…</value>
+  </data>
+  <data name="NetworkTailscaleSignInLinkInvalid" xml:space="preserve">
+    <value>Tailscale이 잘못된 로그인 링크를 반환했습니다. 경로 설정에서 제어 서버를 확인하세요.</value>
+  </data>
+  <data name="NetworkTailscaleSignInProcessFailed" xml:space="preserve">
+    <value>Tailscale 로그인 프로세스를 실행하지 못했습니다. 다시 연결해 보세요.</value>
+  </data>
+  <data name="NetworkTailscaleSignedIn" xml:space="preserve">
+    <value>tailnet “{tailnet}”에 로그인했습니다.</value>
+  </data>
+  <data name="NetworkTailscaleSignedInDifferent" xml:space="preserve">
+    <value>이 경로에서 이전에 사용했던 “{previous}”이(가) 아니라 tailnet “{tailnet}”에 로그인했습니다.</value>
+  </data>
+  <data name="NetworkTailscaleSocksUnavailable" xml:space="preserve">
+    <value>Tailscale이 실행 중인 세션을 보고했지만 로컬 SOCKS 리스너를 사용할 수 없습니다.</value>
+  </data>
+  <data name="NetworkTailscaleStartingProgress" xml:space="preserve">
+    <value>비공개 Tailscale 사용자 공간 네트워크 시작 중…</value>
+  </data>
+  <data name="NetworkTailscaleStatusUnreadable" xml:space="preserve">
+    <value>Tailscale 설정이 완료되었지만 로컬 상태를 읽지 못했습니다.</value>
+  </data>
+  <data name="NetworkTailscaleStillAwaitingSignIn" xml:space="preserve">
+    <value>Tailscale에서 이 기기를 승인하기를 여전히 기다리는 중입니다. 로그인 페이지에서 다른 Tailscale 계정을 사용했거나 요금제가 종료된 tailnet을 사용한 경우 Tailscale이 승인하지 않습니다. 페이지에서 계정을 전환한 후 다시 로그인하세요.</value>
+  </data>
+  <data name="NetworkTailscaleWindowsUnavailable" xml:space="preserve">
+    <value>이 빌드에서는 Windows용 비공개 앱 범위 tailscaled 제어 소켓을 아직 사용할 수 없습니다. Asura는 시스템 전체 Tailscale 서비스를 재사용하지 않습니다.</value>
+  </data>
+  <data name="NetworkVpnAuthenticationRejected" xml:space="preserve">
+    <value>{name}에서 제공된 인증을 거부했습니다.</value>
+  </data>
+  <data name="NetworkVpnConfigurationMissing" xml:space="preserve">
+    <value>선택한 연결에 {name} 구성이 포함되어 있지 않습니다.</value>
+  </data>
+  <data name="NetworkVpnConnectCanceled" xml:space="preserve">
+    <value>{name} 연결이 취소되었습니다.</value>
+  </data>
+  <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
+    <value>{name}을(를) 작업 공간 패킷 경로에 연결하는 중…</value>
+  </data>
+  <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
+    <value>앱 범위 사용자 공간 네트워크를 통해 {name}에 연결하는 중…</value>
+  </data>
+  <data name="NetworkVpnEngineMissing" xml:space="preserve">
+    <value>번들된 {name} 엔진이 없습니다. Asura를 다시 설치하거나 업데이트하세요.</value>
+  </data>
+  <data name="NetworkVpnEngineMissingOrInvalid" xml:space="preserve">
+    <value>번들된 {name} 엔진이 없거나 유효하지 않습니다. Asura를 다시 설치하거나 업데이트하세요.</value>
+  </data>
+  <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
+    <value>격리된 작업 공간 연결은 호스트 패킷 게이트웨이를 사용해야 합니다. 작업 공간 이미지 내부에는 VPN 소프트웨어가 필요하지 않습니다.</value>
+  </data>
+  <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
+    <value>작업 공간 VPN 킬 스위치가 격리 환경의 직접 송신 경로를 복원하지 못했습니다.</value>
+  </data>
+  <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
+    <value>{name}에서 작업 공간 패킷 경로를 설정하지 못했습니다.</value>
+  </data>
+  <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
+    <value>{name} 사용자 공간 프로세스를 시작하지 못했습니다.</value>
+  </data>
+  <data name="NetworkVpnProcessStopped" xml:space="preserve">
+    <value>앱 범위 VPN 프로세스가 예기치 않게 중지되었습니다. 종료 코드: {exitCode}.</value>
+  </data>
+  <data name="NetworkVpnProcessStoppedRejected" xml:space="preserve">
+    <value>앱 범위 VPN 프로세스가 예기치 않게 중지되었습니다. 종료 코드: {exitCode}. VPN 서버가 인증을 거부했습니다.</value>
+  </data>
+  <data name="NetworkVpnProcessUnmonitored" xml:space="preserve">
+    <value>앱 범위 VPN 프로세스를 더 이상 모니터링할 수 없습니다.</value>
+  </data>
+  <data name="NetworkVpnSessionEstablished" xml:space="preserve">
+    <value>{name}에서 앱 범위 VPN 세션을 설정했습니다.</value>
+  </data>
+  <data name="NetworkVpnSocksRouteNotReady" xml:space="preserve">
+    <value>{name}에서 준비된 앱 범위 SOCKS5 경로를 노출하지 않았습니다.</value>
+  </data>
+  <data name="NetworkVpnStepTimedOut" xml:space="preserve">
+    <value>{name}이(가) 제한 시간 내에 현재 연결 단계를 완료하지 못했습니다.</value>
+  </data>
+  <data name="NetworkingAddRouteButtonName" xml:space="preserve">
+    <value>경로 추가</value>
+  </data>
+  <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
+    <value>고유 설정으로 대체하지 않는 한 모든 작업 공간에서 이 설정을 사용합니다.</value>
+  </data>
+  <data name="NetworkingDefaultGroupHeading" xml:space="preserve">
+    <value>작업 공간 기본값</value>
+  </data>
+  <data name="NetworkingDefaultRouteDescription" xml:space="preserve">
+    <value>직접 연결은 이 컴퓨터의 자체 네트워크를 사용합니다.</value>
+  </data>
+  <data name="NetworkingDefaultRouteLabel" xml:space="preserve">
+    <value>경로</value>
+  </data>
+  <data name="NetworkingDefaultRouteName" xml:space="preserve">
+    <value>기본 경로</value>
+  </data>
+  <data name="NetworkingDefaultRouteProblemName" xml:space="preserve">
+    <value>기본 경로 문제</value>
+  </data>
+  <data name="NetworkingDeleteRouteButtonName" xml:space="preserve">
+    <value>선택한 경로 삭제</value>
+  </data>
+  <data name="NetworkingDeleteRouteTooltip" xml:space="preserve">
+    <value>경로 삭제…</value>
+  </data>
+  <data name="NetworkingDescription" xml:space="preserve">
+    <value>저장된 프록시 또는 VPN을 통해 작업 공간 트래픽을 전송합니다. 각 작업 공간은 아래 기본값을 따르거나 자체 경로를 선택합니다.</value>
+  </data>
+  <data name="NetworkingHeading" xml:space="preserve">
+    <value>네트워킹</value>
+  </data>
+  <data name="NetworkingKillSwitchDescription" xml:space="preserve">
+    <value>경로에 장애가 발생하면 직접 연결하는 대신 라우팅된 트래픽을 차단합니다. 프록시 설정을 무시하는 프로그램은 제한되지 않으며, 모든 프로세스를 제한하려면 작업 공간을 격리하세요.</value>
+  </data>
+  <data name="NetworkingKillSwitchLabel" xml:space="preserve">
+    <value>킬 스위치</value>
+  </data>
+  <data name="NetworkingKillSwitchName" xml:space="preserve">
+    <value>기본 킬 스위치</value>
+  </data>
+  <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
+    <value>작업 공간으로 이동</value>
+  </data>
+  <data name="NetworkingNewRouteTooltip" xml:space="preserve">
+    <value>새 경로…</value>
+  </data>
+  <data name="NetworkingNoRoutesText" xml:space="preserve">
+    <value>프록시 또는 VPN을 추가한 다음 기본값으로 선택하거나 작업 공간에 제공하세요.</value>
+  </data>
+  <data name="NetworkingNoRoutesTitle" xml:space="preserve">
+    <value>아직 경로가 없음</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
+    <value>해당 작업 공간만 사용할 수 있는 경로를 보유하고 있습니다. 확인하려면 작업 공간의 네트워크 설정을 여세요.</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
+    <value>자체 경로를 가진 작업 공간</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
+    <value>자체 네트워크 설정을 유지하고 있으므로 여기의 변경 사항이 적용되지 않습니다.</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesLabel" xml:space="preserve">
+    <value>자체 설정을 가진 작업 공간</value>
+  </data>
+  <data name="NetworkingRoutesDescription" xml:space="preserve">
+    <value>모든 작업 공간에 제공할 수 있는 저장된 프록시 및 VPN입니다. 자격 증명은 {store}에 보관됩니다.</value>
+  </data>
+  <data name="NetworkingRoutesHeading" xml:space="preserve">
+    <value>경로</value>
+  </data>
+  <data name="NewConnectionCredentialButtonName" xml:space="preserve">
+    <value>새 연결 자격 증명</value>
+  </data>
+  <data name="NewConnectionEllipsis" xml:space="preserve">
+    <value>새 연결…</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>새 연결</value>
+  </data>
+  <data name="NewCredentialButton" xml:space="preserve">
+    <value>새 자격 증명…</value>
+  </data>
+  <data name="NewFileCredentialButtonName" xml:space="preserve">
+    <value>새 파일 연결 자격 증명</value>
+  </data>
+  <data name="NewPassphraseButton" xml:space="preserve">
+    <value>새 암호 문구…</value>
+  </data>
+  <data name="NewPassphraseButtonName" xml:space="preserve">
+    <value>새 개인 키 암호 문구</value>
+  </data>
+  <data name="NewRouteDefaultName" xml:space="preserve">
+    <value>새 경로</value>
+  </data>
+  <data name="NewRouteTitle" xml:space="preserve">
+    <value>새 경로</value>
+  </data>
+  <data name="NoCredentialDetail" xml:space="preserve">
+    <value>이 필드에 자격 증명을 사용하지 않습니다.</value>
+  </data>
+  <data name="NoPassphraseOption" xml:space="preserve">
+    <value>암호 문구 없음</value>
+  </data>
+  <data name="NoPreviouslyTrustedKey" xml:space="preserve">
+    <value>이전에 신뢰된 키 없음</value>
+  </data>
+  <data name="NoRoutesOfferedMenuItem" xml:space="preserve">
+    <value>제공된 경로 없음</value>
+  </data>
+  <data name="NoStoredCredentialOption" xml:space="preserve">
+    <value>저장된 자격 증명 없음</value>
+  </data>
+  <data name="OpenNetworkingSettingsName" xml:space="preserve">
+    <value>네트워킹 설정 열기</value>
+  </data>
+  <data name="OpenRouteBeforeSaving" xml:space="preserve">
+    <value>저장하기 전에 경로를 여세요.</value>
+  </data>
+  <data name="OpenRouteBeforeTesting" xml:space="preserve">
+    <value>테스트하기 전에 경로를 여세요.</value>
+  </data>
+  <data name="OpenVpnConfigurationHint" xml:space="preserve">
+    <value>{store}에 저장된 클라이언트 구성 파일입니다.</value>
+  </data>
+  <data name="OpenVpnPasswordHint" xml:space="preserve">
+    <value>선택 사항입니다. 저장된 비밀번호가 없으면 경로가 연결될 때마다 입력하라는 메시지가 표시됩니다.</value>
+  </data>
+  <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
+    <value>OpenVPN 프로필 자격 증명</value>
+  </data>
+  <data name="OpenVpnProfileReferenceRequired" xml:space="preserve">
+    <value>OpenVPN 프로필 자격 증명 참조를 입력하세요.</value>
+  </data>
+  <data name="OpenVpnUsernameFieldName" xml:space="preserve">
+    <value>OpenVPN 사용자 이름</value>
+  </data>
+  <data name="OpenVpnUsernameHint" xml:space="preserve">
+    <value>Proton VPN 등 비밀번호 인증용입니다. 인증서 전용 프로필인 경우 비워 두세요.</value>
+  </data>
+  <data name="OpeningRepositoryStatus" xml:space="preserve">
+    <value>리포지토리 여는 중</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>선택 사항입니다.</value>
+  </data>
+  <data name="OptionalPlaceholder" xml:space="preserve">
+    <value>선택 사항</value>
+  </data>
+  <data name="PanelConnectionFilterName" xml:space="preserve">
+    <value>저장된 연결 필터링</value>
+  </data>
+  <data name="PanelConnectionFilterPlaceholder" xml:space="preserve">
+    <value>연결 필터링</value>
+  </data>
+  <data name="PanelConnectionNewButtonName" xml:space="preserve">
+    <value>새 연결 만들기 및 연결</value>
+  </data>
+  <data name="PanelConnectionNoMatches" xml:space="preserve">
+    <value>일치하는 저장된 연결이 없습니다.</value>
+  </data>
+  <data name="PanelConnectionSelectorName" xml:space="preserve">
+    <value>연결: {name}</value>
+  </data>
+  <data name="PassphraseOptionalLabel" xml:space="preserve">
+    <value>암호 문구(선택 사항)</value>
+  </data>
+  <data name="PassphraseValueHint" xml:space="preserve">
+    <value>개인 키의 잠금을 해제하는 암호 문구를 입력하세요.</value>
+  </data>
+  <data name="PasswordNeedsUsername" xml:space="preserve">
+    <value>비밀번호를 사용하려면 사용자 이름이 필요합니다. 사용자 이름을 입력하거나 비밀번호를 삭제하세요.</value>
+  </data>
+  <data name="PasswordPromptCanceled" xml:space="preserve">
+    <value>비밀번호 입력 프롬프트가 취소되었습니다.</value>
+  </data>
+  <data name="PasswordPromptFailed" xml:space="preserve">
+    <value>Asura가 비밀번호 입력 프롬프트를 표시하지 못했습니다. 다시 연결해 보세요.</value>
+  </data>
+  <data name="PasswordPromptNoWindow" xml:space="preserve">
+    <value>“{name}”에 비밀번호가 필요하지만 이를 요청할 열린 Asura 창이 없습니다. 창을 연 다음 다시 연결하세요.</value>
+  </data>
+  <data name="PasswordRequiredToConnect" xml:space="preserve">
+    <value>“{name}”에 연결하려면 비밀번호를 입력하세요.</value>
+  </data>
+  <data name="PasswordSecretReferenceRequired" xml:space="preserve">
+    <value>비밀번호 비밀 참조가 필요합니다.</value>
+  </data>
+  <data name="PasswordValueHint" xml:space="preserve">
+    <value>이 연결의 비밀번호를 입력하세요.</value>
+  </data>
+  <data name="PreparingCredentialsDetail" xml:space="preserve">
+    <value>자격 증명 준비 중…</value>
+  </data>
+  <data name="PreviousCredentialNotReplaced" xml:space="preserve">
+    <value>{store}에서 이전 자격 증명을 제거하지 않아 교체할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="PrivateKeyPassphrasePickerName" xml:space="preserve">
+    <value>개인 키 암호 문구</value>
+  </data>
+  <data name="PrivateKeySecretReferenceRequired" xml:space="preserve">
+    <value>개인 키 비밀 참조가 필요합니다.</value>
+  </data>
+  <data name="PrivateKeyValueHint" xml:space="preserve">
+    <value>BEGIN 및 END 줄을 포함한 전체 개인 키를 붙여넣으세요.</value>
+  </data>
+  <data name="ProgressAuthenticating" xml:space="preserve">
+    <value>인증 중</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>실행 계획 구성 중</value>
+  </data>
+  <data name="ProgressCheckingCredentials" xml:space="preserve">
+    <value>자격 증명 확인 중</value>
+  </data>
+  <data name="ProgressDetectingRuntime" xml:space="preserve">
+    <value>런타임 감지 중</value>
+  </data>
+  <data name="ProgressInspectingHostKey" xml:space="preserve">
+    <value>호스트 키 검사 중</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>엔드포인트 확인 중</value>
+  </data>
+  <data name="ProgressReconnecting" xml:space="preserve">
+    <value>다시 연결 중</value>
+  </data>
+  <data name="ProgressTestComplete" xml:space="preserve">
+    <value>테스트 완료</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>프로필 유효성 검사 중</value>
+  </data>
+  <data name="PromptCredentialDetail" xml:space="preserve">
+    <value>비밀번호는 해당 연결에만 사용되며 저장되지 않습니다.</value>
+  </data>
+  <data name="PromptOnEachConnectionOption" xml:space="preserve">
+    <value>연결할 때마다 묻기</value>
+  </data>
+  <data name="ProxyHostFieldName" xml:space="preserve">
+    <value>프록시 호스트</value>
+  </data>
+  <data name="ProxyHostInvalid" xml:space="preserve">
+    <value>공백, 슬래시 또는 http:// 같은 스킴 없이 프록시의 호스트 이름이나 IP 주소를 입력하세요.</value>
+  </data>
+  <data name="ProxyPortFieldName" xml:space="preserve">
+    <value>프록시 포트</value>
+  </data>
+  <data name="ProxyPortInvalid" xml:space="preserve">
+    <value>1에서 65535 사이의 프록시 포트를 입력하세요.</value>
+  </data>
+  <data name="ProxyProtocolLabel" xml:space="preserve">
+    <value>프로토콜</value>
+  </data>
+  <data name="ProxyProtocolPickerName" xml:space="preserve">
+    <value>프록시 프로토콜</value>
+  </data>
+  <data name="ProxyReadyDetail" xml:space="preserve">
+    <value>이 컴퓨터에서 프록시 검사를 통과했습니다. 격리된 작업 공간 연결은 작업 공간에서 경로를 선택할 때 확인됩니다.</value>
+  </data>
+  <data name="ProxyUsernameFieldName" xml:space="preserve">
+    <value>프록시 사용자 이름</value>
+  </data>
+  <data name="ProxyUsernameHint" xml:space="preserve">
+    <value>비밀번호를 사용할 때 필요합니다.</value>
+  </data>
+  <data name="ReadingRouteCredentialsDetail" xml:space="preserve">
+    <value>{store}에서 이 경로의 자격 증명을 읽는 중…</value>
+  </data>
+  <data name="RecoveryEditProfile" xml:space="preserve">
+    <value>연결을 편집한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="RecoveryGrantPermission" xml:space="preserve">
+    <value>시스템 설정에서 액세스를 허용한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>설치한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>로그인 설정을 확인한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="RecoveryReviewHostKey" xml:space="preserve">
+    <value>호스트 키를 검토한 다음 다시 연결하세요.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>실행 중인 컨테이너를 선택한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>설치된 WSL 배포판을 선택한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="RecoveryUnlockSecretStore" xml:space="preserve">
+    <value>{store}의 잠금을 해제한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="ReferencedConnectionMissingDetail" xml:space="preserve">
+    <value>이 프로필이 참조하는 저장된 SSH 연결이 더 이상 존재하지 않습니다. 엔드포인트를 직접 입력하거나 다른 저장된 연결을 선택하세요.</value>
+  </data>
+  <data name="ReferencedConnectionMissingStatus" xml:space="preserve">
+    <value>참조된 연결 없음</value>
+  </data>
+  <data name="ReferencedConnectionNoLongerExists" xml:space="preserve">
+    <value>참조된 연결이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="RemoteRootLabel" xml:space="preserve">
+    <value>원격 루트</value>
+  </data>
+  <data name="ReopenSignInMenuItem" xml:space="preserve">
+    <value>로그인 페이지 다시 열기</value>
+  </data>
+  <data name="ReopenSignInName" xml:space="preserve">
+    <value>네트워크 로그인 페이지 다시 열기</value>
+  </data>
+  <data name="ReplaceTrustedKeyButton" xml:space="preserve">
+    <value>신뢰된 키 교체…</value>
+  </data>
+  <data name="ReplaceTrustedKeyConfirm" xml:space="preserve">
+    <value>신뢰된 키 교체</value>
+  </data>
+  <data name="ReplacementValueRequired" xml:space="preserve">
+    <value>자격 증명을 순환하기 전에 대체 값을 입력하세요.</value>
+  </data>
+  <data name="RepositoryBrowseRefusedFallback" xml:space="preserve">
+    <value>이 설정으로는 Asura에서 리포지토리를 찾아볼 수 없습니다. 호스트와 로그인 값을 확인한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="RepositoryNotOpenedStatus" xml:space="preserve">
+    <value>리포지토리 열리지 않음</value>
+  </data>
+  <data name="RepositoryOpenedDetail" xml:space="preserve">
+    <value>{path}의 Git 리포지토리입니다.</value>
+  </data>
+  <data name="RepositoryOpenedStatus" xml:space="preserve">
+    <value>리포지토리 열림</value>
+  </data>
+  <data name="RepositoryPathFieldName" xml:space="preserve">
+    <value>Git 리포지토리 경로</value>
+  </data>
+  <data name="RepositoryPathHint" xml:space="preserve">
+    <value>연결이 이 리포지토리에서 열립니다.</value>
+  </data>
+  <data name="RepositoryPathLabel" xml:space="preserve">
+    <value>리포지토리 경로</value>
+  </data>
+  <data name="RepositoryPathRequired" xml:space="preserve">
+    <value>리포지토리 경로가 필요합니다.</value>
+  </data>
+  <data name="ResolvingRepositoryDetail" xml:space="preserve">
+    <value>대상에서 {path} 경로 확인 중…</value>
+  </data>
+  <data name="ReviewHostKeyButton" xml:space="preserve">
+    <value>호스트 키 검토…</value>
+  </data>
+  <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
+    <value>작업 공간이 이 Tailscale 설정으로 연결되어 있습니다. 인증된 세션이 활성 상태이므로 추가 로그인이 필요하지 않습니다.</value>
+  </data>
+  <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
+    <value>경로가 이미 연결됨</value>
+  </data>
+  <data name="RouteConnectFailed" xml:space="preserve">
+    <value>Asura가 연결하지 못했습니다. 경로 설정을 확인한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="RouteConnectionTestUnavailable" xml:space="preserve">
+    <value>활성 작업 공간 네트워크 경로를 사용할 수 있을 때까지 연결 테스트를 사용할 수 없습니다.</value>
+  </data>
+  <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
+    <value>{store}에서 이 경로의 자격 증명 세부 정보를 제공하지 못했습니다.</value>
+  </data>
+  <data name="RouteDeleteFailed" xml:space="preserve">
+    <value>Asura가 경로를 삭제하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="RouteDeleted" xml:space="preserve">
+    <value>{name}을(를) 삭제했습니다.</value>
+  </data>
+  <data name="RouteDeletedCredentialNotRemoved" xml:space="preserve">
+    <value>“{name}”을(를) 삭제했지만 {store}에서 자격 증명을 제거하지 못했습니다. 설정 › 보안 및 비밀에서 삭제하세요.</value>
+  </data>
+  <data name="RouteDraftDiscardedCredentialNotRemoved" xml:space="preserve">
+    <value>경로 초안을 폐기했지만 {store}에서 사용하지 않는 자격 증명을 제거하지 못했습니다. 설정 › 보안 및 비밀에서 삭제하세요.</value>
+  </data>
+  <data name="RouteEditorSubtitle" xml:space="preserve">
+    <value>연결에는 자격 증명 참조가 저장되며 실제 값은 {store}에 보관됩니다.</value>
+  </data>
+  <data name="RouteKindAnyConnectDescription" xml:space="preserve">
+    <value>OpenConnect를 통한 Cisco AnyConnect 호환 게이트웨이입니다.</value>
+  </data>
+  <data name="RouteKindOpenVpnDescription" xml:space="preserve">
+    <value>{store}에 저장된 OpenVPN 클라이언트 프로필입니다.</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>프록시</value>
+  </data>
+  <data name="RouteKindProxyDescription" xml:space="preserve">
+    <value>SOCKS5, HTTP 또는 HTTPS 프록시입니다.</value>
+  </data>
+  <data name="RouteKindTailscaleDescription" xml:space="preserve">
+    <value>작업 공간 트래픽용 Tailscale 출구 노드입니다.</value>
+  </data>
+  <data name="RouteKindWireGuardDescription" xml:space="preserve">
+    <value>{store}에 저장된 WireGuard 클라이언트 구성입니다.</value>
+  </data>
+  <data name="RouteNameFieldName" xml:space="preserve">
+    <value>경로 이름</value>
+  </data>
+  <data name="RouteNamePlaceholder" xml:space="preserve">
+    <value>사무실 VPN</value>
+  </data>
+  <data name="RouteNameRequired" xml:space="preserve">
+    <value>이 경로의 이름을 입력하세요.</value>
+  </data>
+  <data name="RouteNoLongerExists" xml:space="preserve">
+    <value>해당 경로가 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="RoutePasswordHint" xml:space="preserve">
+    <value>저장된 비밀번호를 사용하거나 경로가 연결될 때마다 묻습니다.</value>
+  </data>
+  <data name="RouteSaveFailed" xml:space="preserve">
+    <value>Asura가 경로를 저장하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="RouteSaveFailedCredentialNotRemoved" xml:space="preserve">
+    <value>{message} 사용하지 않는 자격 증명을 {store}에서 제거하지 못했습니다.</value>
+  </data>
+  <data name="RouteSaveRefusedFallback" xml:space="preserve">
+    <value>이 설정으로는 Asura가 경로를 저장할 수 없습니다. 각 값을 확인한 다음 다시 저장하세요.</value>
+  </data>
+  <data name="RouteSaved" xml:space="preserve">
+    <value>{name}을(를) 저장했습니다.</value>
+  </data>
+  <data name="RouteSavedCredentialNotRemoved" xml:space="preserve">
+    <value>“{name}”을(를) 저장했지만 {store}에서 이전 자격 증명을 제거하지 못했습니다. 설정 › 보안 및 비밀에서 삭제하세요.</value>
+  </data>
+  <data name="RouteSettingsControlCharacters" xml:space="preserve">
+    <value>경로 설정에서 줄 바꿈 및 기타 제어 문자를 제거하세요.</value>
+  </data>
+  <data name="RouteSettingsNeedAttentionStatus" xml:space="preserve">
+    <value>확인 필요한 설정</value>
+  </data>
+  <data name="RouteSettingsUnusable" xml:space="preserve">
+    <value>Asura가 이 경로 설정을 사용할 수 없습니다. 각 필드를 확인한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="RouteSettingsValid" xml:space="preserve">
+    <value>경로 설정이 유효합니다.</value>
+  </data>
+  <data name="RouteStatusValid" xml:space="preserve">
+    <value>유효함</value>
+  </data>
+  <data name="RouteTestCanceledDetail" xml:space="preserve">
+    <value>테스트가 취소되었으며 임시 연결이 닫혔습니다.</value>
+  </data>
+  <data name="RouteTestCleanupFailedDetail" xml:space="preserve">
+    <value>Asura가 테스트 연결을 완전히 닫지 못했습니다. 이 경로를 사용하기 전에 Asura를 다시 시작하세요.</value>
+  </data>
+  <data name="RouteTestCleanupFailedStatus" xml:space="preserve">
+    <value>정리 실패</value>
+  </data>
+  <data name="RouteTestCouldNotFinish" xml:space="preserve">
+    <value>Asura가 경로 테스트를 완료하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedDetail" xml:space="preserve">
+    <value>{store}에서 임시 테스트 자격 증명을 제거하지 못했습니다. 초안을 취소하고 다시 시도하세요.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedStatus" xml:space="preserve">
+    <value>자격 증명 정리 실패</value>
+  </data>
+  <data name="RouteTestNotTestedDetail" xml:space="preserve">
+    <value>저장하지 않고 현재 초안을 테스트합니다.</value>
+  </data>
+  <data name="RouteTestRefusedFallback" xml:space="preserve">
+    <value>이 설정으로는 Asura가 경로를 테스트할 수 없습니다. 각 값을 확인한 다음 다시 테스트하세요.</value>
+  </data>
+  <data name="RouteTestResultName" xml:space="preserve">
+    <value>경로 테스트 결과</value>
+  </data>
+  <data name="RouteTestUnavailableDetail" xml:space="preserve">
+    <value>이 버전의 Asura에서는 경로 테스트를 사용할 수 없습니다.</value>
+  </data>
+  <data name="RouteTestUnavailableStatus" xml:space="preserve">
+    <value>테스트 불가</value>
+  </data>
+  <data name="RouteTypePickerName" xml:space="preserve">
+    <value>경로 유형</value>
+  </data>
+  <data name="RouteUsageDefaultRoute" xml:space="preserve">
+    <value>기본 경로</value>
+  </data>
+  <data name="RouteUsageUsedBy" xml:space="preserve">
+    <value>{names}에서 사용 중</value>
+  </data>
+  <data name="S3BucketLabel" xml:space="preserve">
+    <value>버킷</value>
+  </data>
+  <data name="S3CredentialValueHint" xml:space="preserve">
+    <value>S3의 경우 accessKeyId, secretAccessKey 및 선택 사항인 sessionToken이 포함된 JSON을 입력하세요.</value>
+  </data>
+  <data name="S3ForcePathStyleCheckBox" xml:space="preserve">
+    <value>경로 스타일 요청 강제</value>
+  </data>
+  <data name="S3Heading" xml:space="preserve">
+    <value>S3 / S3 호환</value>
+  </data>
+  <data name="S3InitialPrefixLabel" xml:space="preserve">
+    <value>초기 접두사</value>
+  </data>
+  <data name="S3InitialPrefixPlaceholder" xml:space="preserve">
+    <value>선택/경로/접두사</value>
+  </data>
+  <data name="S3RegionLabel" xml:space="preserve">
+    <value>리전</value>
+  </data>
+  <data name="S3ServiceUriLabel" xml:space="preserve">
+    <value>서비스 URI</value>
+  </data>
+  <data name="S3ServiceUriPlaceholder" xml:space="preserve">
+    <value>호환 서비스를 위한 선택적 HTTPS 엔드포인트</value>
+  </data>
+  <data name="SaveConnectionCheckBox" xml:space="preserve">
+    <value>연결 저장</value>
+  </data>
+  <data name="SaveConnectionCheckBoxName" xml:space="preserve">
+    <value>나중에 사용할 수 있도록 이 연결 저장</value>
+  </data>
+  <data name="SaveRouteButton" xml:space="preserve">
+    <value>경로 저장</value>
+  </data>
+  <data name="SavedCredentialHeading" xml:space="preserve">
+    <value>저장된 자격 증명</value>
+  </data>
+  <data name="SavedCredentialUnavailableOption" xml:space="preserve">
+    <value>저장된 자격 증명을 사용할 수 없음</value>
+  </data>
+  <data name="SavedSshConnectionPickerName" xml:space="preserve">
+    <value>저장된 SSH 연결 사용</value>
+  </data>
+  <data name="SavedSshSourceManual" xml:space="preserve">
+    <value>직접 입력</value>
+  </data>
+  <data name="SavedSshSourceManualHint" xml:space="preserve">
+    <value>아래에 호스트와 자격 증명을 입력하세요.</value>
+  </data>
+  <data name="SavedSshSourceReferenceHint" xml:space="preserve">
+    <value>이 연결의 호스트와 자격 증명을 사용합니다. 연결을 변경하면 여기에도 적용됩니다.</value>
+  </data>
+  <data name="SecretEditorCredentialIdLabel" xml:space="preserve">
+    <value>자격 증명 ID</value>
+  </data>
+  <data name="SecretEditorLabelHint" xml:space="preserve">
+    <value>레이블을 변경해도 이 자격 증명이 사용되는 위치는 바뀌지 않습니다.</value>
+  </data>
+  <data name="SecretEditorReplacementValueHint" xml:space="preserve">
+    <value>값 순환은 저장된 값을 제자리에서 교체하므로 종속 항목을 수정할 필요가 없습니다.</value>
+  </data>
+  <data name="SecretEditorReplacementValueLabel" xml:space="preserve">
+    <value>대체 값</value>
+  </data>
+  <data name="SecretEditorReplacementValuePlaceholder" xml:space="preserve">
+    <value>순환할 새 값 입력</value>
+  </data>
+  <data name="SecretEditorRotateValueButton" xml:space="preserve">
+    <value>값 순환</value>
+  </data>
+  <data name="SecretEditorSaveLabelButton" xml:space="preserve">
+    <value>레이블 저장</value>
+  </data>
+  <data name="SecretEditorSubtitle" xml:space="preserve">
+    <value>값은 {store}에 보관되며 화면에 표시되지 않습니다.</value>
+  </data>
+  <data name="SecretEditorTitle" xml:space="preserve">
+    <value>자격 증명 관리</value>
+  </data>
+  <data name="SecretStoreLocalVault" xml:space="preserve">
+    <value>로컬 볼트</value>
+  </data>
+  <data name="SecretStoreReadFailed" xml:space="preserve">
+    <value>Asura가 {store}을(를) 읽지 못했습니다. 잠금이 해제되어 있는지 확인한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="SecretStoreSaveIn" xml:space="preserve">
+    <value>{store}에 저장</value>
+  </data>
+  <data name="SecretStoreStoredIn" xml:space="preserve">
+    <value>{store}에 저장됨</value>
+  </data>
+  <data name="SecretStoreUnreachable" xml:space="preserve">
+    <value>Asura가 {store}에 연결할 수 없어 자격 증명을 저장할 수 없습니다. 나중에 다시 시도하세요.</value>
+  </data>
+  <data name="SftpDescription" xml:space="preserve">
+    <value>SFTP는 터미널과 동일한 SSH 연결 및 자격 증명을 사용합니다.</value>
+  </data>
+  <data name="ShellExecutableHint" xml:space="preserve">
+    <value>호스트 기본 셸을 사용하려면 비워 두세요.</value>
+  </data>
+  <data name="ShellExecutableLabel" xml:space="preserve">
+    <value>셸 실행 파일</value>
+  </data>
+  <data name="SmbCredentialModeGuest" xml:space="preserve">
+    <value>게스트</value>
+  </data>
+  <data name="SmbCredentialModeUsernamePassword" xml:space="preserve">
+    <value>사용자 이름 및 비밀번호</value>
+  </data>
+  <data name="SmbDomainLabel" xml:space="preserve">
+    <value>도메인</value>
+  </data>
+  <data name="SmbServerLabel" xml:space="preserve">
+    <value>서버</value>
+  </data>
+  <data name="SmbShareLabel" xml:space="preserve">
+    <value>공유</value>
+  </data>
+  <data name="SshConnectionLabel" xml:space="preserve">
+    <value>SSH 연결</value>
+  </data>
+  <data name="SshHostKeyPolicyAcceptNew" xml:space="preserve">
+    <value>새 키 수락</value>
+  </data>
+  <data name="SshHostKeyPolicyInsecureIgnore" xml:space="preserve">
+    <value>무시(안전하지 않음)</value>
+  </data>
+  <data name="SshHostKeyPolicyNotApplicable" xml:space="preserve">
+    <value>해당 없음</value>
+  </data>
+  <data name="SshHostKeyPolicyStrict" xml:space="preserve">
+    <value>엄격</value>
+  </data>
+  <data name="SshHostRequired" xml:space="preserve">
+    <value>SSH 호스트가 필요합니다.</value>
+  </data>
+  <data name="SshServerIdentityNeedsReview" xml:space="preserve">
+    <value>SSH 서버 ID 검토 필요</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyChanged" xml:space="preserve">
+    <value>SSH 서버 호스트 키가 변경되었습니다. 브라우저를 라우팅하기 전에 연결을 검토하세요.</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyUntrusted" xml:space="preserve">
+    <value>SSH 서버 호스트 키를 신뢰할 수 없습니다. 브라우저를 라우팅하기 전에 연결을 검토하세요.</value>
+  </data>
+  <data name="SshTunnelBrowserIdentityUnverified" xml:space="preserve">
+    <value>SSH 서버 ID가 확인되지 않았습니다.</value>
+  </data>
+  <data name="SshTunnelBrowserNoIdentity" xml:space="preserve">
+    <value>브라우저를 라우팅하는 데 사용할 수 있는 SSH ID가 없습니다.</value>
+  </data>
+  <data name="SshTunnelBrowserNotSsh" xml:space="preserve">
+    <value>“{connection}”은(는) SSH 연결이 아니므로 브라우저가 이를 경유할 수 없습니다.</value>
+  </data>
+  <data name="SshTunnelBrowserUsernameRequired" xml:space="preserve">
+    <value>브라우저를 라우팅하려면 SSH 프로필에 명시적 사용자 이름이 필요합니다.</value>
+  </data>
+  <data name="SshTunnelCredentialReadFailed" xml:space="preserve">
+    <value>Asura가 {store}에서 SSH 자격 증명을 읽지 못했습니다. 잠금이 해제되어 있는지 확인한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="SshTunnelCredentialsRejected" xml:space="preserve">
+    <value>서버가 자격 증명을 수락하지 않았습니다. 연결의 사용자 이름과 비밀번호 또는 키를 확인한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyChanged" xml:space="preserve">
+    <value>SSH 서버 호스트 키가 변경되었습니다. 터널링하기 전에 연결을 검토하세요.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyUntrusted" xml:space="preserve">
+    <value>SSH 서버 호스트 키를 신뢰할 수 없습니다. 터널링하기 전에 연결을 검토하세요.</value>
+  </data>
+  <data name="SshTunnelDatabaseNoIdentity" xml:space="preserve">
+    <value>이 연결을 터널링하는 데 사용할 수 있는 SSH ID가 없습니다.</value>
+  </data>
+  <data name="SshTunnelDatabaseUsernameRequired" xml:space="preserve">
+    <value>데이터베이스를 터널링하려면 SSH 프로필에 명시적 사용자 이름이 필요합니다.</value>
+  </data>
+  <data name="SshTunnelHostKeyStoreInvalid" xml:space="preserve">
+    <value>신뢰된 SSH 호스트 키 저장소를 사용할 수 없거나 형식이 잘못되었습니다.</value>
+  </data>
+  <data name="SshTunnelLabel" xml:space="preserve">
+    <value>SSH 터널</value>
+  </data>
+  <data name="SshTunnelNoResponse" xml:space="preserve">
+    <value>서버가 응답하지 않았습니다. 호스트에 연결할 수 있는지 확인한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="SshTunnelOpenFailed" xml:space="preserve">
+    <value>{target, select, browser {Asura가 “{connection}”을(를) 통해 브라우저 경로를 열지 못했습니다.} other {Asura가 “{connection}”을(를) 통해 SSH 터널을 열지 못했습니다.}}</value>
+  </data>
+  <data name="SshTunnelPickerName" xml:space="preserve">
+    <value>SSH 터널 연결</value>
+  </data>
+  <data name="SshTunnelRetry" xml:space="preserve">
+    <value>다시 시도하세요. 계속 실패하면 설정에서 연결을 테스트하세요.</value>
+  </data>
+  <data name="StartupCommandLabel" xml:space="preserve">
+    <value>시작 명령</value>
+  </data>
+  <data name="StartupCommandPlaceholder" xml:space="preserve">
+    <value>셸에서 실행할 선택적 명령</value>
+  </data>
+  <data name="StartupCommandSingleLine" xml:space="preserve">
+    <value>시작 명령은 한 줄이어야 합니다. 줄 바꿈과 탭을 제거하세요.</value>
+  </data>
+  <data name="StorePasswordInSecretStore" xml:space="preserve">
+    <value>{store}에 비밀번호 저장</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedDetail" xml:space="preserve">
+    <value>Asura가 “{name}”의 비밀번호를 업데이트하지 못했습니다. 이 창이 열려 있는 동안 경로가 변경되었거나 {store}이(가) 잠겨 있을 수 있습니다.</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedHeading" xml:space="preserve">
+    <value>저장된 비밀번호가 업데이트되지 않음</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedNotice" xml:space="preserve">
+    <value>경로 연결은 유지됩니다. 설정 › 네트워킹에서 저장된 비밀번호를 교체할 수 있습니다.</value>
+  </data>
+  <data name="StoredPasswordNote" xml:space="preserve">
+    <value>이 연결에 비밀번호가 저장되어 있습니다. 필드를 비워 두면 유지되고 새 비밀번호를 저장하면 교체됩니다.</value>
+  </data>
+  <data name="StoredPasswordRejected" xml:space="preserve">
+    <value>저장된 비밀번호가 거부되었습니다. 다시 시도하려면 대체 비밀번호를 입력하세요. 연결이 정상 작동하면 저장된 비밀번호를 업데이트할지 선택할 수 있습니다.</value>
+  </data>
+  <data name="StoredTunnelPasswordNote" xml:space="preserve">
+    <value>이 연결에 터널 비밀번호가 저장되어 있습니다. 필드를 비워 두면 유지되고 새 비밀번호를 저장하면 교체됩니다.</value>
+  </data>
+  <data name="TailscaleAuthKeyHint" xml:space="preserve">
+    <value>선택 사항입니다. 저장된 키가 없으면 연결 시 기본 브라우저를 사용하여 로그인합니다.</value>
+  </data>
+  <data name="TailscaleAuthKeyLabel" xml:space="preserve">
+    <value>인증 키</value>
+  </data>
+  <data name="TailscaleControlServerFieldName" xml:space="preserve">
+    <value>Tailscale 제어 서버</value>
+  </data>
+  <data name="TailscaleControlServerHint" xml:space="preserve">
+    <value>Headscale 또는 다른 제어 서버용 선택적 HTTPS URL입니다.</value>
+  </data>
+  <data name="TailscaleControlServerLabel" xml:space="preserve">
+    <value>제어 서버</value>
+  </data>
+  <data name="TailscaleExitNodeFieldName" xml:space="preserve">
+    <value>Tailscale 출구 노드</value>
+  </data>
+  <data name="TailscaleExitNodeLabel" xml:space="preserve">
+    <value>출구 노드</value>
+  </data>
+  <data name="TailscaleExitNodePlaceholder" xml:space="preserve">
+    <value>exit-node-name</value>
+  </data>
+  <data name="TestButton" xml:space="preserve">
+    <value>테스트</value>
+  </data>
+  <data name="TestFailureDetailsName" xml:space="preserve">
+    <value>테스트 실패 세부 정보</value>
+  </data>
+  <data name="TestPassedStatus" xml:space="preserve">
+    <value>테스트 통과</value>
+  </data>
+  <data name="TestRouteButton" xml:space="preserve">
+    <value>경로 테스트</value>
+  </data>
+  <data name="TestRouteButtonName" xml:space="preserve">
+    <value>경로 테스트</value>
+  </data>
+  <data name="TestingConnectionStatus" xml:space="preserve">
+    <value>연결 테스트 중</value>
+  </data>
+  <data name="TestingEllipsis" xml:space="preserve">
+    <value>테스트 중…</value>
+  </data>
+  <data name="TestingRouteStatus" xml:space="preserve">
+    <value>경로 테스트 중</value>
+  </data>
+  <data name="TrustHostKeyButton" xml:space="preserve">
+    <value>호스트 키 신뢰…</value>
+  </data>
+  <data name="TrustHostKeyConfirm" xml:space="preserve">
+    <value>호스트 키 신뢰</value>
+  </data>
+  <data name="TrustHostKeyDialogTitle" xml:space="preserve">
+    <value>이 SSH 호스트 키를 신뢰하시겠습니까?</value>
+  </data>
+  <data name="TunnelAuthenticationChoicePassword" xml:space="preserve">
+    <value>비밀번호</value>
+  </data>
+  <data name="TunnelAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH 에이전트</value>
+  </data>
+  <data name="TunnelAuthenticationPickerName" xml:space="preserve">
+    <value>터널 인증</value>
+  </data>
+  <data name="TunnelHostFieldName" xml:space="preserve">
+    <value>터널 호스트</value>
+  </data>
+  <data name="TunnelPasswordFieldName" xml:space="preserve">
+    <value>터널 비밀번호</value>
+  </data>
+  <data name="TunnelPortFieldName" xml:space="preserve">
+    <value>터널 포트</value>
+  </data>
+  <data name="TunnelUsernameFieldName" xml:space="preserve">
+    <value>터널 사용자 이름</value>
+  </data>
+  <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
+    <value>작업 공간 경로 끄기</value>
+  </data>
+  <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
+    <value>이 빌드의 {engine} 드라이버는 URL에서 매개변수를 사용할 수 없습니다. 대신 연결 정보를 keyword=value 쌍으로 작성하세요.</value>
+  </data>
+  <data name="UnsupportedUrlParameters" xml:space="preserve">
+    <value>이 빌드의 {engine} 드라이버가 {names}을(를) 인식하지 못합니다. URL에서 {count, plural, other {이를}} 제거하거나 대신 연결 정보를 keyword=value 쌍으로 작성하세요.</value>
+  </data>
+  <data name="UpdatePasswordButton" xml:space="preserve">
+    <value>비밀번호 업데이트</value>
+  </data>
+  <data name="UpdateStoredPasswordDetail" xml:space="preserve">
+    <value>대체 비밀번호가 정상 작동했습니다.</value>
+  </data>
+  <data name="UpdateStoredPasswordHeading" xml:space="preserve">
+    <value>“{name}”의 저장된 비밀번호를 업데이트하시겠습니까?</value>
+  </data>
+  <data name="UpdateStoredPasswordNotice" xml:space="preserve">
+    <value>업데이트하지 않으면 저장된 비밀번호는 그대로 유지되며, 이 경로는 연결이 끊어질 때까지 대체 비밀번호를 사용합니다.</value>
+  </data>
+  <data name="UseConnectionName" xml:space="preserve">
+    <value>{name} 연결 사용</value>
+  </data>
+  <data name="UseFolderButton" xml:space="preserve">
+    <value>폴더 사용</value>
+  </data>
+  <data name="UseRouteName" xml:space="preserve">
+    <value>{name} 경로 사용</value>
+  </data>
+  <data name="UsernameOptionalLabel" xml:space="preserve">
+    <value>사용자 이름(선택 사항)</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>프로필 유효성 검사 중…</value>
+  </data>
+  <data name="VerificationAllChecksPassed" xml:space="preserve">
+    <value>완료된 모든 검사를 통과했습니다.</value>
+  </data>
+  <data name="VerificationConfigurationValid" xml:space="preserve">
+    <value>연결 구성이 유효합니다.</value>
+  </data>
+  <data name="VerificationConfigurationValidatedTerminal" xml:space="preserve">
+    <value>런타임 및 자격 증명 참조가 유효합니다. 저장된 자격 증명은 터미널이 시작될 때만 사용됩니다.</value>
+  </data>
+  <data name="VerificationContainerReachable" xml:space="preserve">
+    <value>Docker 컨테이너에 연결할 수 있습니다.</value>
+  </data>
+  <data name="VerificationDistributionReachable" xml:space="preserve">
+    <value>WSL 배포판에 연결할 수 있습니다.</value>
+  </data>
+  <data name="VerificationEndpointAuthenticated" xml:space="preserve">
+    <value>SSH 엔드포인트가 인증을 수락했습니다.</value>
+  </data>
+  <data name="VerificationRuntimeAvailable" xml:space="preserve">
+    <value>필요한 로컬 런타임을 사용할 수 있습니다.</value>
+  </data>
+  <data name="WebDavBaseUriLabel" xml:space="preserve">
+    <value>기본 URI</value>
+  </data>
+  <data name="WebDavUsernamePlaceholder" xml:space="preserve">
+    <value>인증이 필요하지 않은 경우 비워 두세요</value>
+  </data>
+  <data name="WireGuardConfigurationCredentialLabel" xml:space="preserve">
+    <value>WireGuard 구성 자격 증명</value>
+  </data>
+  <data name="WireGuardConfigurationReferenceRequired" xml:space="preserve">
+    <value>WireGuard 구성 자격 증명 참조를 입력하세요.</value>
+  </data>
+  <data name="WorkingDirectoryLabel" xml:space="preserve">
+    <value>작업 디렉터리</value>
+  </data>
+  <data name="WorkspaceNetworkStatusName" xml:space="preserve">
+    <value>작업 공간 네트워크 상태: {status}</value>
+  </data>
+  <data name="WslDistributionLabel" xml:space="preserve">
+    <value>배포판</value>
+  </data>
+  <data name="WslDistributionRequired" xml:space="preserve">
+    <value>WSL 배포판이 필요합니다.</value>
+  </data>
+</root>

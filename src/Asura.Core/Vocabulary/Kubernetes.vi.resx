@@ -1,0 +1,1608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionsTab" xml:space="preserve">
+    <value>Thao tác</value>
+  </data>
+  <data name="AddConnection" xml:space="preserve">
+    <value>Thêm kết nối Kubernetes…</value>
+  </data>
+  <data name="AgeColumn" xml:space="preserve">
+    <value>Tuổi</value>
+  </data>
+  <data name="AgeJustNow" xml:space="preserve">
+    <value>vừa xong</value>
+  </data>
+  <data name="AllNamespaces" xml:space="preserve">
+    <value>Tất cả namespace</value>
+  </data>
+  <data name="AllowEmptyDirDeletion" xml:space="preserve">
+    <value>Cho phép xóa dữ liệu emptyDir</value>
+  </data>
+  <data name="AllowUnmanagedPods" xml:space="preserve">
+    <value>Cho phép pod không được quản lý</value>
+  </data>
+  <data name="AnnotationsToggle" xml:space="preserve">
+    <value>Annotations</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNamespace" xml:space="preserve">
+    <value>Áp dụng hoặc hủy các chỉnh sửa manifest trước khi đổi namespace.</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNavigating" xml:space="preserve">
+    <value>Áp dụng hoặc hủy các chỉnh sửa manifest trước khi điều hướng.</value>
+  </data>
+  <data name="BackToResources" xml:space="preserve">
+    <value>Quay lại tài nguyên</value>
+  </data>
+  <data name="BrowseContainerFiles" xml:space="preserve">
+    <value>Duyệt tệp container</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>Một bảng đang dùng kết nối Kubernetes không còn tồn tại. Hãy chọn kết nối khác cho bảng này.</value>
+  </data>
+  <data name="CatalogTunnelInvalid" xml:space="preserve">
+    <value>SSH tunnel cho Kubernetes phải là kết nối SSH không đi qua máy chủ trung gian khác.</value>
+  </data>
+  <data name="ChangeReleaseTab" xml:space="preserve">
+    <value>Thay đổi bản phát hành</value>
+  </data>
+  <data name="ChartReferenceHint" xml:space="preserve">
+    <value>Tham chiếu OCI được ghim bằng @sha256:…</value>
+  </data>
+  <data name="ChartReferenceLabel" xml:space="preserve">
+    <value>Tham chiếu chart</value>
+  </data>
+  <data name="ChartReferenceName" xml:space="preserve">
+    <value>Chart OCI Helm đã ghim</value>
+  </data>
+  <data name="ChartVersionHint" xml:space="preserve">
+    <value>Phiên bản chính xác cần cài đặt.</value>
+  </data>
+  <data name="ChartVersionLabel" xml:space="preserve">
+    <value>Phiên bản chart</value>
+  </data>
+  <data name="ChartVersionName" xml:space="preserve">
+    <value>Phiên bản chart Helm</value>
+  </data>
+  <data name="ChooseContainerWatermark" xml:space="preserve">
+    <value>Chọn container</value>
+  </data>
+  <data name="ChooseNamespaceTooltip" xml:space="preserve">
+    <value>Chọn namespace</value>
+  </data>
+  <data name="CloseDetailsName" xml:space="preserve">
+    <value>Đóng chi tiết tài nguyên</value>
+  </data>
+  <data name="CloseDetailsTooltip" xml:space="preserve">
+    <value>Đóng chi tiết</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Đóng bảng Kubernetes</value>
+  </data>
+  <data name="ConditionsHeading" xml:space="preserve">
+    <value>Điều kiện</value>
+  </data>
+  <data name="ConfirmHelmChange" xml:space="preserve">
+    <value>Xác nhận thay đổi Helm</value>
+  </data>
+  <data name="ConfirmNodeButton" xml:space="preserve">
+    <value>Xác nhận</value>
+  </data>
+  <data name="ConfirmOperationButton" xml:space="preserve">
+    <value>Xác nhận</value>
+  </data>
+  <data name="ConflictError" xml:space="preserve">
+    <value>Tài nguyên đã thay đổi trên cluster sau khi bạn tải về. Hãy làm mới, kiểm tra lại rồi thử lại.</value>
+  </data>
+  <data name="ConnectBody" xml:space="preserve">
+    <value>Chọn một kết nối đã lưu từ menu kết nối, hoặc thêm một kubeconfig context cụ thể. Context kubectl hiện tại của bạn sẽ không bị thay đổi.</value>
+  </data>
+  <data name="ConnectHeading" xml:space="preserve">
+    <value>Kết nối cluster Kubernetes</value>
+  </data>
+  <data name="ConnectSettingsError" xml:space="preserve">
+    <value>Asura không thể kết nối bằng cài đặt Kubernetes của kết nối này. Hãy chỉnh sửa kết nối để kiểm tra context, thông tin xác thực và máy chủ, sau đó làm mới.</value>
+  </data>
+  <data name="ConnectionFailedError" xml:space="preserve">
+    <value>Asura không thể kết nối tới cluster. Hãy kiểm tra kết nối mạng của không gian làm việc và địa chỉ của cluster, sau đó làm mới.</value>
+  </data>
+  <data name="ConnectionFieldsInvalid" xml:space="preserve">
+    <value>Nhập tên, đường dẫn kubeconfig, context cụ thể và namespace hợp lệ.</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Kết nối Kubernetes đó không còn tồn tại.</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>Container</value>
+  </data>
+  <data name="ContainerNotReady" xml:space="preserve">
+    <value>Chưa sẵn sàng</value>
+  </data>
+  <data name="ContainerReady" xml:space="preserve">
+    <value>Sẵn sàng</value>
+  </data>
+  <data name="ContainerRestarts" xml:space="preserve">
+    <value>Số lần khởi động lại: {count}</value>
+  </data>
+  <data name="ContainerStateExit" xml:space="preserve">
+    <value>{state} · Mã thoát {code}</value>
+  </data>
+  <data name="ContainersHeading" xml:space="preserve">
+    <value>Container</value>
+  </data>
+  <data name="ContextDescriptionInsecure" xml:space="preserve">
+    <value>{server} · {authentication} · Đã tắt xác minh TLS trong cấu hình</value>
+  </data>
+  <data name="ContextName" xml:space="preserve">
+    <value>Context Kubernetes</value>
+  </data>
+  <data name="ControlledByColumn" xml:space="preserve">
+    <value>Được điều khiển bởi</value>
+  </data>
+  <data name="CordonNodeButton" xml:space="preserve">
+    <value>Cordon node</value>
+  </data>
+  <data name="CordonReviewed" xml:space="preserve">
+    <value>Cordon {node}. Chạy thử trên máy chủ thành công.</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>Lịch sử CPU của container {container} trong giờ qua</value>
+  </data>
+  <data name="CredentialCommandDetails" xml:space="preserve">
+    <value>{command}
+Tên biến môi trường: {names}
+Dấu vân tay: {fingerprint}</value>
+  </data>
+  <data name="CredentialFilesList" xml:space="preserve">
+    <value>Các tệp thông tin xác thực được đọc khi kết nối:
+{paths}</value>
+  </data>
+  <data name="CurrentResourceHeading" xml:space="preserve">
+    <value>Tài nguyên hiện tại</value>
+  </data>
+  <data name="CurrentResourceName" xml:space="preserve">
+    <value>Tài nguyên Kubernetes hiện tại</value>
+  </data>
+  <data name="CurrentUsageUnavailable" xml:space="preserve">
+    <value>Không có mức sử dụng hiện tại. {reason}</value>
+  </data>
+  <data name="DeclaredPorts" xml:space="preserve">
+    <value>Cổng đã khai báo: {ports}</value>
+  </data>
+  <data name="DefaultContainer" xml:space="preserve">
+    <value>container mặc định</value>
+  </data>
+  <data name="DeleteDescription" xml:space="preserve">
+    <value>Xóa</value>
+  </data>
+  <data name="DetailsSecretHidden" xml:space="preserve">
+    <value>Giá trị Secret được ẩn.</value>
+  </data>
+  <data name="DetailsSelectPrompt" xml:space="preserve">
+    <value>Chọn một tài nguyên để kiểm tra thuộc tính.</value>
+  </data>
+  <data name="DetailsTooLarge" xml:space="preserve">
+    <value>Tài nguyên quá lớn để hiển thị trong chế độ xem thuộc tính.</value>
+  </data>
+  <data name="DetailsUnavailable" xml:space="preserve">
+    <value>Thuộc tính có cấu trúc không khả dụng cho tài nguyên này.</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>Hủy bỏ</value>
+  </data>
+  <data name="DiscardBeforeNamespaceChange" xml:space="preserve">
+    <value>Hủy bỏ hoặc áp dụng các chỉnh sửa manifest trước khi đổi namespace.</value>
+  </data>
+  <data name="DiscardBeforeResourceChange" xml:space="preserve">
+    <value>Hủy bỏ hoặc áp dụng các chỉnh sửa manifest trước khi đổi tài nguyên.</value>
+  </data>
+  <data name="DiscardBeforeTypeChange" xml:space="preserve">
+    <value>Hủy bỏ hoặc áp dụng các chỉnh sửa manifest trước khi đổi loại tài nguyên.</value>
+  </data>
+  <data name="DiskColumn" xml:space="preserve">
+    <value>Ổ đĩa</value>
+  </data>
+  <data name="DiskRootFilesystem" xml:space="preserve">
+    <value>Ổ đĩa · hệ thống tệp gốc (/)</value>
+  </data>
+  <data name="DiskUsageDetail" xml:space="preserve">
+    <value>Đã dùng {used} / {capacity} · Hệ thống tệp gốc (/)</value>
+  </data>
+  <data name="DiskUsageUnavailable" xml:space="preserve">
+    <value>Không có mức sử dụng hệ thống tệp gốc (/)</value>
+  </data>
+  <data name="DrainBlockEmptyDir" xml:space="preserve">
+    <value>Bị chặn: đang sử dụng dữ liệu emptyDir</value>
+  </data>
+  <data name="DrainBlockUnmanaged" xml:space="preserve">
+    <value>Bị chặn: không do controller quản lý</value>
+  </data>
+  <data name="DrainBlocked" xml:space="preserve">
+    <value>Quá trình drain chưa bắt đầu: có một số pod đang chặn.</value>
+  </data>
+  <data name="DrainCompleted" xml:space="preserve">
+    <value>Drain hoàn tất. Mọi pod đều đã được di dời hoặc bỏ qua.</value>
+  </data>
+  <data name="DrainHeading" xml:space="preserve">
+    <value>Drain</value>
+  </data>
+  <data name="DrainNodeButton" xml:space="preserve">
+    <value>Drain node</value>
+  </data>
+  <data name="DrainNotDispatched" xml:space="preserve">
+    <value>Quá trình drain chưa bắt đầu: không thể cordon node.</value>
+  </data>
+  <data name="DrainOutcomeUnknown" xml:space="preserve">
+    <value>Không rõ kết quả drain. Hãy kiểm tra node trước khi thử lại.</value>
+  </data>
+  <data name="DrainPartial" xml:space="preserve">
+    <value>Quá trình drain đã dừng giữa chừng. Hãy kiểm tra từng pod bên dưới trước khi thực hiện thao tác khác.</value>
+  </data>
+  <data name="DrainPodBlocked" xml:space="preserve">
+    <value>Bị chặn</value>
+  </data>
+  <data name="DrainPodEvicted" xml:space="preserve">
+    <value>Đã di dời</value>
+  </data>
+  <data name="DrainPodEvictionAccepted" xml:space="preserve">
+    <value>Đã chấp nhận di dời</value>
+  </data>
+  <data name="DrainPodNotEvicted" xml:space="preserve">
+    <value>Không được di dời</value>
+  </data>
+  <data name="DrainPodOutcomeUnknown" xml:space="preserve">
+    <value>Không rõ kết quả</value>
+  </data>
+  <data name="DrainPodOutcomeWithReason" xml:space="preserve">
+    <value>{outcome}: {reason}</value>
+  </data>
+  <data name="DrainPodSkipped" xml:space="preserve">
+    <value>Đã bỏ qua</value>
+  </data>
+  <data name="DrainReasonBlockers" xml:space="preserve">
+    <value>bản xem trước có các pod đang chặn quá trình drain</value>
+  </data>
+  <data name="DrainReasonBudget" xml:space="preserve">
+    <value>ngân sách gián đoạn hoặc giới hạn tốc độ đã từ chối việc di dời</value>
+  </data>
+  <data name="DrainReasonCanceled" xml:space="preserve">
+    <value>quá trình drain đã bị hủy hoặc hết thời gian chờ</value>
+  </data>
+  <data name="DrainReasonConflict" xml:space="preserve">
+    <value>đã thay đổi trên máy chủ</value>
+  </data>
+  <data name="DrainReasonFinalCheck" xml:space="preserve">
+    <value>không thể chạy kiểm tra cuối cùng cho node</value>
+  </data>
+  <data name="DrainReasonForbidden" xml:space="preserve">
+    <value>bị từ chối truy cập</value>
+  </data>
+  <data name="DrainReasonNoAnswer" xml:space="preserve">
+    <value>kết nối đã ngắt trước khi cluster phản hồi</value>
+  </data>
+  <data name="DrainReasonNotFound" xml:space="preserve">
+    <value>không còn tồn tại</value>
+  </data>
+  <data name="DrainReasonOther" xml:space="preserve">
+    <value>cluster đã báo lỗi</value>
+  </data>
+  <data name="DrainReasonRateLimited" xml:space="preserve">
+    <value>cluster đang giới hạn tốc độ yêu cầu</value>
+  </data>
+  <data name="DrainReasonStillOnNode" xml:space="preserve">
+    <value>vẫn đang chạy trên node</value>
+  </data>
+  <data name="DrainReasonUncordoned" xml:space="preserve">
+    <value>node đã bị uncordon trong khi đang drain</value>
+  </data>
+  <data name="DrainReasonUnreachable" xml:space="preserve">
+    <value>không thể kết nối tới cluster</value>
+  </data>
+  <data name="DrainResultWithReason" xml:space="preserve">
+    <value>{result} Lý do: {reason}.</value>
+  </data>
+  <data name="DrainReviewed" xml:space="preserve">
+    <value>Drain {node}. Bản xem trước hết hạn lúc {time}. Drain sẽ cordon node và di dời các pod; quá trình này có thể hoàn tất một phần và tuân thủ ngân sách gián đoạn.</value>
+  </data>
+  <data name="DrainSkipCompleted" xml:space="preserve">
+    <value>Đã bỏ qua (đã kết thúc)</value>
+  </data>
+  <data name="DrainSkipDaemonSet" xml:space="preserve">
+    <value>Đã bỏ qua (daemon set)</value>
+  </data>
+  <data name="DrainSkipStaticPod" xml:space="preserve">
+    <value>Đã bỏ qua (static pod)</value>
+  </data>
+  <data name="DrainSummaryWithCordon" xml:space="preserve">
+    <value>{summary} {cordon}</value>
+  </data>
+  <data name="DrainWillEvict" xml:space="preserve">
+    <value>Sẽ được di dời</value>
+  </data>
+  <data name="DryRun" xml:space="preserve">
+    <value>Chạy thử</value>
+  </data>
+  <data name="DryRunResultHeading" xml:space="preserve">
+    <value>Kết quả chạy thử trên máy chủ</value>
+  </data>
+  <data name="EmptyScopeBody" xml:space="preserve">
+    <value>Chọn một namespace khác hoặc xóa bộ lọc.</value>
+  </data>
+  <data name="EmptyScopeHeading" xml:space="preserve">
+    <value>Không có tài nguyên nào trong phạm vi này</value>
+  </data>
+  <data name="EphemeralContainerName" xml:space="preserve">
+    <value>Ephemeral · {name}</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Lỗi Kubernetes</value>
+  </data>
+  <data name="ErrorStatusBusy" xml:space="preserve">
+    <value>Cluster đang bận</value>
+  </data>
+  <data name="ErrorStatusConfiguration" xml:space="preserve">
+    <value>Cần kiểm tra cài đặt kết nối</value>
+  </data>
+  <data name="ErrorStatusConflict" xml:space="preserve">
+    <value>Đã thay đổi trên máy chủ</value>
+  </data>
+  <data name="ErrorStatusConnectionFailed" xml:space="preserve">
+    <value>Không thể kết nối tới cluster</value>
+  </data>
+  <data name="ErrorStatusExpired" xml:space="preserve">
+    <value>Đã lỗi thời</value>
+  </data>
+  <data name="ErrorStatusFailed" xml:space="preserve">
+    <value>Yêu cầu thất bại</value>
+  </data>
+  <data name="ErrorStatusForbidden" xml:space="preserve">
+    <value>Bị từ chối truy cập</value>
+  </data>
+  <data name="ErrorStatusInvalidResponse" xml:space="preserve">
+    <value>Phản hồi không mong đợi từ cluster</value>
+  </data>
+  <data name="ErrorStatusNotFound" xml:space="preserve">
+    <value>Không tìm thấy</value>
+  </data>
+  <data name="ErrorStatusTargetChanged" xml:space="preserve">
+    <value>Cluster đã thay đổi</value>
+  </data>
+  <data name="ErrorStatusTooLarge" xml:space="preserve">
+    <value>Phản hồi quá lớn</value>
+  </data>
+  <data name="ErrorStatusUnauthorized" xml:space="preserve">
+    <value>Yêu cầu đăng nhập</value>
+  </data>
+  <data name="ErrorStatusUnavailable" xml:space="preserve">
+    <value>Cluster không khả dụng</value>
+  </data>
+  <data name="ErrorStatusUnsupported" xml:space="preserve">
+    <value>Không được cluster này hỗ trợ</value>
+  </data>
+  <data name="EventsFirstHundred" xml:space="preserve">
+    <value>Đang hiển thị 100 sự kiện liên quan đầu tiên.</value>
+  </data>
+  <data name="EventsForbidden" xml:space="preserve">
+    <value>Bạn không có quyền đọc sự kiện trong namespace này.</value>
+  </data>
+  <data name="EventsHeading" xml:space="preserve">
+    <value>Sự kiện</value>
+  </data>
+  <data name="EventsLoading" xml:space="preserve">
+    <value>Đang tải các sự kiện liên quan…</value>
+  </data>
+  <data name="EventsNeedIdentity" xml:space="preserve">
+    <value>Sự kiện yêu cầu danh tính tài nguyên hợp lệ.</value>
+  </data>
+  <data name="EventsNotDiscovered" xml:space="preserve">
+    <value>Sự kiện không khả dụng trong phần khám phá API.</value>
+  </data>
+  <data name="EventsSelectPrompt" xml:space="preserve">
+    <value>Chọn một tài nguyên để xem các sự kiện của nó.</value>
+  </data>
+  <data name="EventsUnavailable" xml:space="preserve">
+    <value>Các sự kiện liên quan không khả dụng. Hãy làm mới tài nguyên để thử lại.</value>
+  </data>
+  <data name="FilesAccessDenied" xml:space="preserve">
+    <value>Người dùng của container không thể đọc vị trí này.</value>
+  </data>
+  <data name="FilesCommandFailed" xml:space="preserve">
+    <value>Lệnh tệp của container thất bại. Hãy kiểm tra đường dẫn và các công cụ bắt buộc trong container.</value>
+  </data>
+  <data name="FilesExecUnavailable" xml:space="preserve">
+    <value>Asura không thể đọc container này. Hãy kiểm tra xem pod còn tồn tại không, bạn có quyền chạy lệnh trong đó không và không gian làm việc đã được kết nối chưa.</value>
+  </data>
+  <data name="FilesFolderTooLarge" xml:space="preserve">
+    <value>Thư mục này vượt quá giới hạn duyệt 10.000 mục.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Vị trí tệp hoặc phản hồi không thuộc về container này.</value>
+  </data>
+  <data name="FilesPathMissing" xml:space="preserve">
+    <value>Đường dẫn không tồn tại hoặc không phải là tệp hay thư mục thông thường.</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Chế độ duyệt container Kubernetes chỉ cho phép đọc.</value>
+  </data>
+  <data name="FilesReadTimedOut" xml:space="preserve">
+    <value>Hết thời gian đọc tệp container. Hãy kiểm tra container và thử lại.</value>
+  </data>
+  <data name="FilesStreamFailed" xml:space="preserve">
+    <value>Luồng tệp container gặp lỗi hoặc vượt quá giới hạn kích thước.</value>
+  </data>
+  <data name="FilesToolsMissing" xml:space="preserve">
+    <value>Tính năng tệp container yêu cầu /bin/sh và head trong container đã chọn.</value>
+  </data>
+  <data name="FindBackingPods" xml:space="preserve">
+    <value>Tìm pod hỗ trợ sẵn sàng</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Theo dõi</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Theo dõi nhật ký pod</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Tiếp tục hiển thị các dòng nhật ký mới khi chúng xuất hiện</value>
+  </data>
+  <data name="ForbiddenError" xml:space="preserve">
+    <value>Bị từ chối truy cập cho phạm vi này. Hãy nhập một namespace được phép rồi làm mới, hoặc kiểm tra lại quyền Kubernetes của bạn.</value>
+  </data>
+  <data name="ForceOwnership" xml:space="preserve">
+    <value>Bắt buộc ghi đè quyền sở hữu trường</value>
+  </data>
+  <data name="ForceOwnershipTooltip" xml:space="preserve">
+    <value>Thay thế rõ ràng quyền sở hữu trường bị xung đột. Cần chạy thử lại.</value>
+  </data>
+  <data name="ForwardAddressName" xml:space="preserve">
+    <value>Địa chỉ cục bộ chuyển tiếp</value>
+  </data>
+  <data name="ForwardConnectionLostError" xml:space="preserve">
+    <value>Chuyển tiếp đã dừng vì mất kết nối tới cluster. Hãy khởi động lại.</value>
+  </data>
+  <data name="ForwardDatabaseCredentialsInvalid" xml:space="preserve">
+    <value>Kiểm tra lại tên cơ sở dữ liệu và tên người dùng cho trình điều khiển này.</value>
+  </data>
+  <data name="ForwardDatabaseDriverName" xml:space="preserve">
+    <value>Trình điều khiển cơ sở dữ liệu được chuyển tiếp</value>
+  </data>
+  <data name="ForwardDatabaseName" xml:space="preserve">
+    <value>Tên cơ sở dữ liệu được chuyển tiếp</value>
+  </data>
+  <data name="ForwardDatabaseNote" xml:space="preserve">
+    <value>Kết nối tạm thời. Hãy mở lại chuyển tiếp sau khi khởi động lại Asura. Thông tin xác thực không được lưu.</value>
+  </data>
+  <data name="ForwardDatabaseWatermark" xml:space="preserve">
+    <value>Cơ sở dữ liệu</value>
+  </data>
+  <data name="ForwardDestinationInvalid" xml:space="preserve">
+    <value>Chọn một đích Service cụ thể hoặc nhập cổng pod từ 1 đến 65535.</value>
+  </data>
+  <data name="ForwardForbiddenError" xml:space="preserve">
+    <value>Chuyển tiếp đã dừng vì cluster từ chối quyền truy cập vào pod. Hãy kiểm tra quyền của bạn rồi khởi động lại.</value>
+  </data>
+  <data name="ForwardHint" xml:space="preserve">
+    <value>Asura sẽ chọn một cổng cục bộ trống. Chuyển tiếp vẫn hoạt động cho đến khi bạn dừng lại hoặc đóng không gian làm việc.</value>
+  </data>
+  <data name="ForwardOpenFailed" xml:space="preserve">
+    <value>Mạng của không gian làm việc không thể mở chuyển tiếp này. Hãy kiểm tra kết nối mạng của không gian làm việc rồi thử lại.</value>
+  </data>
+  <data name="ForwardPasswordName" xml:space="preserve">
+    <value>Mật khẩu phiên cơ sở dữ liệu được chuyển tiếp</value>
+  </data>
+  <data name="ForwardPasswordWatermark" xml:space="preserve">
+    <value>Mật khẩu phiên</value>
+  </data>
+  <data name="ForwardStatusActive" xml:space="preserve">
+    <value>Đang hoạt động</value>
+  </data>
+  <data name="ForwardStatusConnectionClosed" xml:space="preserve">
+    <value>Đã đóng kết nối</value>
+  </data>
+  <data name="ForwardStatusEnded" xml:space="preserve">
+    <value>Kết nối chuyển tiếp đã kết thúc</value>
+  </data>
+  <data name="ForwardStatusStopped" xml:space="preserve">
+    <value>Đã dừng</value>
+  </data>
+  <data name="ForwardStoppedError" xml:space="preserve">
+    <value>Chuyển tiếp đã dừng. Hãy khởi động lại.</value>
+  </data>
+  <data name="ForwardTargetGoneError" xml:space="preserve">
+    <value>Chuyển tiếp đã dừng vì pod của nó đã bị thay thế hoặc xóa bỏ. Hãy tạo một chuyển tiếp mới.</value>
+  </data>
+  <data name="ForwardUsernameName" xml:space="preserve">
+    <value>Tên người dùng cơ sở dữ liệu được chuyển tiếp</value>
+  </data>
+  <data name="ForwardedDatabaseTitle" xml:space="preserve">
+    <value>Cơ sở dữ liệu được chuyển tiếp</value>
+  </data>
+  <data name="GroupAccessControl" xml:space="preserve">
+    <value>Kiểm soát truy cập</value>
+  </data>
+  <data name="GroupCluster" xml:space="preserve">
+    <value>Cluster</value>
+  </data>
+  <data name="GroupConfig" xml:space="preserve">
+    <value>Cấu hình</value>
+  </data>
+  <data name="GroupCustomResources" xml:space="preserve">
+    <value>Tài nguyên tùy chỉnh</value>
+  </data>
+  <data name="GroupNetwork" xml:space="preserve">
+    <value>Mạng</value>
+  </data>
+  <data name="GroupStorage" xml:space="preserve">
+    <value>Lưu trữ</value>
+  </data>
+  <data name="GroupWorkloads" xml:space="preserve">
+    <value>Workloads</value>
+  </data>
+  <data name="HelmApplied" xml:space="preserve">
+    <value>Đã áp dụng thay đổi Helm. Tải lại danh sách bản phát hành để kiểm tra kết quả.</value>
+  </data>
+  <data name="HelmChangeInputError" xml:space="preserve">
+    <value>Asura không thể chuẩn bị thay đổi Helm này. Để nâng cấp, hãy nhập tham chiếu chart OCI được ghim bằng @sha256 kèm đầy đủ digest, phiên bản chart chính xác và các giá trị dưới dạng một ánh xạ YAML hoặc JSON. Sau đó kiểm tra lại thay đổi.</value>
+  </data>
+  <data name="HelmChangeLabel" xml:space="preserve">
+    <value>Thay đổi</value>
+  </data>
+  <data name="HelmChangeName" xml:space="preserve">
+    <value>Thay đổi Helm</value>
+  </data>
+  <data name="HelmChangeOther" xml:space="preserve">
+    <value>Thay đổi Helm</value>
+  </data>
+  <data name="HelmChangeRollBack" xml:space="preserve">
+    <value>Khôi phục</value>
+  </data>
+  <data name="HelmChangeStatusInitial" xml:space="preserve">
+    <value>Kiểm tra chính xác thay đổi bản phát hành trước khi xác nhận.</value>
+  </data>
+  <data name="HelmChangeUninstall" xml:space="preserve">
+    <value>Gỡ cài đặt</value>
+  </data>
+  <data name="HelmChangeUpgrade" xml:space="preserve">
+    <value>Nâng cấp</value>
+  </data>
+  <data name="HelmCheckedNotApplied" xml:space="preserve">
+    <value>Thay đổi Helm đã được kiểm tra nhưng chưa được áp dụng. Hãy kiểm tra lại để áp dụng.</value>
+  </data>
+  <data name="HelmForbiddenError" xml:space="preserve">
+    <value>Bạn không có quyền đọc các bản phát hành Helm trong namespace này. Hãy chọn namespace khác hoặc kiểm tra lại quyền Kubernetes của bạn.</value>
+  </data>
+  <data name="HelmHooksRun" xml:space="preserve">
+    <value>Chạy hook</value>
+  </data>
+  <data name="HelmHooksSkipped" xml:space="preserve">
+    <value>Bỏ qua hook</value>
+  </data>
+  <data name="HelmInputError" xml:space="preserve">
+    <value>Asura không thể đọc bản phát hành Helm này. Hãy kiểm tra namespace bạn đã nhập rồi làm mới.</value>
+  </data>
+  <data name="HelmNoValues" xml:space="preserve">
+    <value>không có</value>
+  </data>
+  <data name="HelmNotDispatched" xml:space="preserve">
+    <value>Thay đổi Helm chưa được gửi tới cluster. Hãy kiểm tra lại để thử lại.</value>
+  </data>
+  <data name="HelmOutcomeUnknown" xml:space="preserve">
+    <value>Không rõ kết quả Helm. Hãy tải lại lịch sử bản phát hành trước khi thử lại.</value>
+  </data>
+  <data name="HelmReleaseCount" xml:space="preserve">
+    <value>{count, plural, =0 {Không có bản phát hành Helm nào} other {# bản phát hành Helm}}</value>
+  </data>
+  <data name="HelmReleasesTitle" xml:space="preserve">
+    <value>Bản phát hành Helm</value>
+  </data>
+  <data name="HelmReviewChart" xml:space="preserve">
+    <value>Chart: {chart} · phiên bản {version}</value>
+  </data>
+  <data name="HelmReviewChartRollback" xml:space="preserve">
+    <value>Chart: {chart} · phiên bản {version} · Khôi phục về bản sửa đổi {revision}</value>
+  </data>
+  <data name="HelmReviewFooter" xml:space="preserve">
+    <value>{hooks} · {values} · Hết hạn {time}. Helm kiểm tra bản sửa đổi trước khi gửi; các thay đổi bản phát hành đồng thời vẫn có thể xung đột.</value>
+  </data>
+  <data name="HelmReviewHeader" xml:space="preserve">
+    <value>{change}: {release} · bản sửa đổi {revision}.</value>
+  </data>
+  <data name="HelmRevisionNumber" xml:space="preserve">
+    <value>Bản sửa đổi {number}</value>
+  </data>
+  <data name="HelmRollbackRevisionInvalid" xml:space="preserve">
+    <value>Nhập số bản sửa đổi dương để khôi phục từ lịch sử bản phát hành này.</value>
+  </data>
+  <data name="HelmUnavailableError" xml:space="preserve">
+    <value>Helm không khả dụng tại nơi không gian làm việc này chạy lệnh. Hãy cài đặt Helm ở đó rồi làm mới.</value>
+  </data>
+  <data name="HelmUnchanged" xml:space="preserve">
+    <value>không đổi</value>
+  </data>
+  <data name="HelmValuesHash" xml:space="preserve">
+    <value>SHA256 giá trị: {hash}</value>
+  </data>
+  <data name="HelmValuesKept" xml:space="preserve">
+    <value>Giữ nguyên giá trị hiện tại</value>
+  </data>
+  <data name="HelmValuesReplaced" xml:space="preserve">
+    <value>Thay thế giá trị hiện tại</value>
+  </data>
+  <data name="HelmViewName" xml:space="preserve">
+    <value>Chế độ xem bản phát hành Helm</value>
+  </data>
+  <data name="HistoryCanceled" xml:space="preserve">
+    <value>Yêu cầu lịch sử đã bị hủy hoặc hết thời gian chờ.</value>
+  </data>
+  <data name="HistoryExpiredFinishEdits" xml:space="preserve">
+    <value>Lịch sử tài nguyên đã hết hạn. Hãy hoàn tất chỉnh sửa manifest rồi làm mới.</value>
+  </data>
+  <data name="HistoryExpiredReloading" xml:space="preserve">
+    <value>Lịch sử tài nguyên đã hết hạn. Đang tải lại…</value>
+  </data>
+  <data name="HistoryForbidden" xml:space="preserve">
+    <value>Bị từ chối quyền truy cập lịch sử cho dịch vụ này.</value>
+  </data>
+  <data name="HistoryLoading" xml:space="preserve">
+    <value>Đang tải dữ liệu giờ qua…</value>
+  </data>
+  <data name="HistoryNone" xml:space="preserve">
+    <value>Không có lịch sử nào từ dịch vụ này cho pod này.</value>
+  </data>
+  <data name="HistoryRange" xml:space="preserve">
+    <value>{start}–{end} · Mẫu 1 phút · Có thể bao gồm các pod trước đó có cùng tên này.</value>
+  </data>
+  <data name="HistoryStatusInitial" xml:space="preserve">
+    <value>Chọn một dịch vụ Prometheus trong cluster. Lịch sử bao gồm tên pod này, kể cả các pod thay thế.</value>
+  </data>
+  <data name="InitContainerName" xml:space="preserve">
+    <value>Init · {name}</value>
+  </data>
+  <data name="InspectorViewName" xml:space="preserve">
+    <value>Chế độ xem chi tiết tài nguyên</value>
+  </data>
+  <data name="InvalidResponseError" xml:space="preserve">
+    <value>Cluster đã gửi phản hồi mà Asura không thể đọc được. Hãy làm mới để thử lại.</value>
+  </data>
+  <data name="KubeconfigReviewFailedError" xml:space="preserve">
+    <value>Asura không thể kiểm tra tệp kubeconfig đó. Hãy thử lại.</value>
+  </data>
+  <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
+    <value>Tính năng kiểm tra tệp kubeconfig không khả dụng tại nơi không gian làm việc này chạy lệnh.</value>
+  </data>
+  <data name="KubeconfigUnreadableError" xml:space="preserve">
+    <value>Asura không thể đọc tệp kubeconfig đó. Hãy kiểm tra xem đường dẫn có trỏ đến tệp kubeconfig đọc được không rồi kiểm tra lại.</value>
+  </data>
+  <data name="KubernetesProfileValidationConfigurationTrust" xml:space="preserve">
+    <value>Tin cậy cấu hình Kubernetes phải là dấu vân tay SHA-256.</value>
+  </data>
+  <data name="KubernetesProfileValidationCredentialTrust" xml:space="preserve">
+    <value>Tin cậy tệp thực thi thông tin xác thực phải là dấu vân tay SHA-256.</value>
+  </data>
+  <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
+    <value>Hồ sơ Kubernetes yêu cầu phải có danh tính, tên và context cụ thể.</value>
+  </data>
+  <data name="KubernetesProfileValidationKubeconfigPath" xml:space="preserve">
+    <value>Đường dẫn kubeconfig được liên kết không hợp lệ.</value>
+  </data>
+  <data name="KubernetesProfileValidationManagedReference" xml:space="preserve">
+    <value>Tham chiếu cấu hình được quản lý không hợp lệ.</value>
+  </data>
+  <data name="KubernetesProfileValidationNamespace" xml:space="preserve">
+    <value>Namespace mặc định của Kubernetes không hợp lệ.</value>
+  </data>
+  <data name="KubernetesProfileValidationSchema" xml:space="preserve">
+    <value>Lược đồ hồ sơ Kubernetes không được hỗ trợ.</value>
+  </data>
+  <data name="KubernetesProfileValidationSource" xml:space="preserve">
+    <value>Hồ sơ Kubernetes đã bật yêu cầu đúng một nguồn cấu hình được liên kết hoặc được quản lý.</value>
+  </data>
+  <data name="KubernetesProfileValidationSshHop" xml:space="preserve">
+    <value>Tham chiếu SSH hop của Kubernetes không hợp lệ.</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationAnonymous" xml:space="preserve">
+    <value>Ẩn danh</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationCertificate" xml:space="preserve">
+    <value>Chứng chỉ máy khách</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationExec" xml:space="preserve">
+    <value>Tệp thực thi cấp thông tin xác thực</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationToken" xml:space="preserve">
+    <value>Bearer token</value>
+  </data>
+  <data name="LabelsToggle" xml:space="preserve">
+    <value>Nhãn</value>
+  </data>
+  <data name="LiveUpdatesStopped" xml:space="preserve">
+    <value>Cập nhật trực tiếp đã dừng. Làm mới để kết nối lại.</value>
+  </data>
+  <data name="LoadMore" xml:space="preserve">
+    <value>Tải thêm</value>
+  </data>
+  <data name="LoadMoreResources" xml:space="preserve">
+    <value>Tải thêm tài nguyên</value>
+  </data>
+  <data name="LoadRecentLogs" xml:space="preserve">
+    <value>Tải gần đây</value>
+  </data>
+  <data name="LoadReleases" xml:space="preserve">
+    <value>Tải bản phát hành</value>
+  </data>
+  <data name="LoadingMetricHistoryName" xml:space="preserve">
+    <value>Đang tải lịch sử chỉ số</value>
+  </data>
+  <data name="LoadingMetricsName" xml:space="preserve">
+    <value>Đang tải chỉ số tài nguyên</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Đang tải tài nguyên Kubernetes</value>
+  </data>
+  <data name="LogContainerHint" xml:space="preserve">
+    <value>Tùy chọn cho pod chỉ có một container</value>
+  </data>
+  <data name="LogContainerName" xml:space="preserve">
+    <value>Container nhật ký pod</value>
+  </data>
+  <data name="LogsName" xml:space="preserve">
+    <value>Nhật ký pod</value>
+  </data>
+  <data name="LogsRecent" xml:space="preserve">
+    <value>Đang hiển thị các dòng nhật ký gần đây nhất</value>
+  </data>
+  <data name="LogsRecentTruncated" xml:space="preserve">
+    <value>Đang hiển thị các dòng nhật ký gần đây nhất · Đã lược bỏ các dòng cũ hơn</value>
+  </data>
+  <data name="LogsTab" xml:space="preserve">
+    <value>Nhật ký</value>
+  </data>
+  <data name="ManifestEditMode" xml:space="preserve">
+    <value>Chỉnh sửa</value>
+  </data>
+  <data name="ManifestEditingUnsupported" xml:space="preserve">
+    <value>Tính năng chỉnh sửa manifest không khả dụng cho kết nối này.</value>
+  </data>
+  <data name="ManifestEditorName" xml:space="preserve">
+    <value>Manifest tài nguyên Kubernetes, YAML hoặc JSON</value>
+  </data>
+  <data name="ManifestInputError" xml:space="preserve">
+    <value>Asura không thể áp dụng manifest này. Hãy kiểm tra xem đó có phải là một tài liệu YAML hoặc JSON cho tài nguyên đã chọn, với cùng kind, tên và phiên bản API không. Hãy đặt trong dấu ngoặc kép các giá trị như 0123 hoặc yes mà YAML có thể đọc thành số hoặc true/false, rồi kiểm tra lại.</value>
+  </data>
+  <data name="ManifestReviewMode" xml:space="preserve">
+    <value>Kiểm tra</value>
+  </data>
+  <data name="ManifestReviewTooltip" xml:space="preserve">
+    <value>Kết quả chạy thử trên máy chủ bên cạnh tài nguyên hiện tại</value>
+  </data>
+  <data name="ManifestTab" xml:space="preserve">
+    <value>Manifest</value>
+  </data>
+  <data name="ManifestTabTooltip" xml:space="preserve">
+    <value>Tài nguyên ở dạng YAML hoặc JSON</value>
+  </data>
+  <data name="ManifestViewName" xml:space="preserve">
+    <value>Chế độ xem manifest</value>
+  </data>
+  <data name="MemoryHistoryName" xml:space="preserve">
+    <value>Lịch sử bộ nhớ của container {container} trong giờ qua</value>
+  </data>
+  <data name="MetricHistoryName" xml:space="preserve">
+    <value>Chuỗi lịch sử chỉ số</value>
+  </data>
+  <data name="MetricsCanceled" xml:space="preserve">
+    <value>Yêu cầu chỉ số đã bị hủy hoặc hết thời gian chờ.</value>
+  </data>
+  <data name="MetricsForbidden" xml:space="preserve">
+    <value>Bị từ chối quyền truy cập chỉ số. Việc duyệt tài nguyên vẫn hoạt động.</value>
+  </data>
+  <data name="MetricsForbiddenError" xml:space="preserve">
+    <value>Bạn không có quyền đọc mức sử dụng tài nguyên. Việc duyệt tài nguyên vẫn hoạt động.</value>
+  </data>
+  <data name="MetricsHeading" xml:space="preserve">
+    <value>Chỉ số</value>
+  </data>
+  <data name="MetricsInputError" xml:space="preserve">
+    <value>Asura không thể đọc mức sử dụng từ dịch vụ chỉ số đã chọn. Hãy chọn một dịch vụ chỉ số khác rồi làm mới.</value>
+  </data>
+  <data name="MetricsLoading" xml:space="preserve">
+    <value>Đang tải mức sử dụng hiện tại…</value>
+  </data>
+  <data name="MetricsProviderName" xml:space="preserve">
+    <value>Nhà cung cấp chỉ số Kubernetes</value>
+  </data>
+  <data name="MetricsProviderWatermark" xml:space="preserve">
+    <value>Chọn nhà cung cấp chỉ số</value>
+  </data>
+  <data name="MetricsStatusInitial" xml:space="preserve">
+    <value>Tải mức sử dụng hiện tại từ API chỉ số của cluster.</value>
+  </data>
+  <data name="MetricsTimeUnknown" xml:space="preserve">
+    <value>Không rõ thời gian</value>
+  </data>
+  <data name="MetricsTimedOut" xml:space="preserve">
+    <value>Cluster không báo cáo mức sử dụng kịp thời. Hãy làm mới để thử lại.</value>
+  </data>
+  <data name="MetricsUnavailableError" xml:space="preserve">
+    <value>Cluster này không cung cấp mức sử dụng tài nguyên. Hãy cài đặt metrics server trên cluster hoặc chọn một dịch vụ chỉ số, sau đó làm mới.</value>
+  </data>
+  <data name="MutationApplied" xml:space="preserve">
+    <value>Đã áp dụng thay đổi.</value>
+  </data>
+  <data name="MutationDryRunSucceeded" xml:space="preserve">
+    <value>Chạy thử trên máy chủ thành công. Áp dụng sẽ gửi chính xác các chỉnh sửa này tới context này.</value>
+  </data>
+  <data name="MutationNotDispatched" xml:space="preserve">
+    <value>Thay đổi chưa được gửi. Hãy xem lại lỗi và thử lại.</value>
+  </data>
+  <data name="MutationOutcomeUnknown" xml:space="preserve">
+    <value>Kết nối đã ngắt sau khi thay đổi được gửi. Hãy kiểm tra tài nguyên trước khi thực hiện thay đổi khác.</value>
+  </data>
+  <data name="MutationStatusInitial" xml:space="preserve">
+    <value>Chỉnh sửa YAML hoặc JSON. Kiểm tra kết quả chạy thử trên máy chủ trước khi áp dụng.</value>
+  </data>
+  <data name="NamespaceButtonName" xml:space="preserve">
+    <value>Namespace Kubernetes</value>
+  </data>
+  <data name="NamespaceFilterName" xml:space="preserve">
+    <value>Lọc namespace Kubernetes</value>
+  </data>
+  <data name="NamespaceFilterWatermark" xml:space="preserve">
+    <value>Lọc namespace</value>
+  </data>
+  <data name="NamespaceListName" xml:space="preserve">
+    <value>Danh sách namespace Kubernetes</value>
+  </data>
+  <data name="NewForwardHeading" xml:space="preserve">
+    <value>Chuyển tiếp mới</value>
+  </data>
+  <data name="NoContextSelected" xml:space="preserve">
+    <value>Chưa chọn context</value>
+  </data>
+  <data name="NoCredentialFiles" xml:space="preserve">
+    <value>Không có tệp thông tin xác thực bên ngoài.</value>
+  </data>
+  <data name="NoListableTypes" xml:space="preserve">
+    <value>Không tìm thấy loại tài nguyên nào có thể liệt kê.</value>
+  </data>
+  <data name="NoResourceTypesMatch" xml:space="preserve">
+    <value>Không có loại tài nguyên nào khớp.</value>
+  </data>
+  <data name="NodeAllocatable" xml:space="preserve">
+    <value>Có thể cấp phát · {resource}</value>
+  </data>
+  <data name="NodeCapacity" xml:space="preserve">
+    <value>Dung lượng · {resource}</value>
+  </data>
+  <data name="NodeChangeInputError" xml:space="preserve">
+    <value>Asura không thể chuẩn bị thay đổi node này. Hãy làm mới, chọn node và kiểm tra lại thay đổi.</value>
+  </data>
+  <data name="NodeChangeNotSent" xml:space="preserve">
+    <value>Thay đổi chưa được gửi. Hãy kiểm tra lại để thử lại.</value>
+  </data>
+  <data name="NodeColumn" xml:space="preserve">
+    <value>Node</value>
+  </data>
+  <data name="NodeCordoned" xml:space="preserve">
+    <value>Đã cordon</value>
+  </data>
+  <data name="NodeCordonedNote" xml:space="preserve">
+    <value>Node đã được cordon.</value>
+  </data>
+  <data name="NodeCordonedResult" xml:space="preserve">
+    <value>Đã cordon node. Các pod mới sẽ không được lập lịch lên node này.</value>
+  </data>
+  <data name="NodeHintAllowEmptyDir" xml:space="preserve">
+    <value>Cho phép xóa dữ liệu emptyDir để tiếp tục.</value>
+  </data>
+  <data name="NodeHintAllowUnmanaged" xml:space="preserve">
+    <value>Cho phép pod không được quản lý để tiếp tục.</value>
+  </data>
+  <data name="NodeHintCordonOrDrain" xml:space="preserve">
+    <value>Kiểm tra Cordon hoặc Xem trước Drain để tiếp tục.</value>
+  </data>
+  <data name="NodeHintPreviewExpired" xml:space="preserve">
+    <value>Bản xem trước đã hết hạn. Hãy xem trước quá trình drain lại để tiếp tục.</value>
+  </data>
+  <data name="NodeHintUncordonOrDrain" xml:space="preserve">
+    <value>Kiểm tra Uncordon hoặc Xem trước Drain để tiếp tục.</value>
+  </data>
+  <data name="NodeNotCordonedNote" xml:space="preserve">
+    <value>Node chưa được cordon.</value>
+  </data>
+  <data name="NodeReady" xml:space="preserve">
+    <value>Sẵn sàng</value>
+  </data>
+  <data name="NodeReadyCordoned" xml:space="preserve">
+    <value>Sẵn sàng / Đã cordon</value>
+  </data>
+  <data name="NodeSchedulable" xml:space="preserve">
+    <value>Có thể lập lịch</value>
+  </data>
+  <data name="NodeStatusInitial" xml:space="preserve">
+    <value>Xem trước chính xác thao tác trên node trước khi xác nhận.</value>
+  </data>
+  <data name="NodeUncordonedResult" xml:space="preserve">
+    <value>Đã uncordon node. Các pod mới có thể được lập lịch lên node này.</value>
+  </data>
+  <data name="NodeUsageUnavailable" xml:space="preserve">
+    <value>Không có mức sử dụng node. Dịch vụ chỉ số cần các mẫu node-exporter được liên kết với các node Kubernetes.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="NotFoundError" xml:space="preserve">
+    <value>Tài nguyên không còn tồn tại trên cluster. Hãy làm mới để xem những gì hiện có.</value>
+  </data>
+  <data name="NotReadyStatus" xml:space="preserve">
+    <value>Chưa sẵn sàng</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Không được báo cáo</value>
+  </data>
+  <data name="OpenDatabase" xml:space="preserve">
+    <value>Mở cơ sở dữ liệu</value>
+  </data>
+  <data name="OpenDatabaseThroughForward" xml:space="preserve">
+    <value>Mở cơ sở dữ liệu qua chuyển tiếp này</value>
+  </data>
+  <data name="OpenInBrowser" xml:space="preserve">
+    <value>Mở trong trình duyệt</value>
+  </data>
+  <data name="OpenPodTerminal" xml:space="preserve">
+    <value>Mở terminal của pod</value>
+  </data>
+  <data name="OpenTabFirst" xml:space="preserve">
+    <value>Mở một tab không gian làm việc trước khi thêm bảng Kubernetes.</value>
+  </data>
+  <data name="OperationCompleted" xml:space="preserve">
+    <value>Thao tác hoàn tất. Hãy làm mới để kiểm tra tài nguyên hiện tại.</value>
+  </data>
+  <data name="OperationNotDispatched" xml:space="preserve">
+    <value>Thao tác chưa được gửi.</value>
+  </data>
+  <data name="OperationOutcomeUnknown" xml:space="preserve">
+    <value>Kết nối đã ngắt sau khi thao tác được gửi. Hãy kiểm tra tài nguyên trước khi thử thao tác khác.</value>
+  </data>
+  <data name="OperationReviewFailed" xml:space="preserve">
+    <value>Asura không thể chuẩn bị bản kiểm tra cho thay đổi này nên không thể xác nhận. Hãy thử lại.</value>
+  </data>
+  <data name="OperationReviewed" xml:space="preserve">
+    <value>{operation}: {resource}. Chạy thử trên máy chủ thành công.</value>
+  </data>
+  <data name="OperationsHeading" xml:space="preserve">
+    <value>Thao tác</value>
+  </data>
+  <data name="OperationsHint" xml:space="preserve">
+    <value>Mỗi thao tác đều chạy thử trên máy chủ trước khi xác nhận.</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Tùy chọn.</value>
+  </data>
+  <data name="OverviewTab" xml:space="preserve">
+    <value>Tổng quan</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Bảng Kubernetes</value>
+  </data>
+  <data name="PanelOrConnectionGone" xml:space="preserve">
+    <value>Bảng hoặc kết nối Kubernetes không còn khả dụng.</value>
+  </data>
+  <data name="PodFilesTitle" xml:space="preserve">
+    <value>Tệp của {name}</value>
+  </data>
+  <data name="PodForwardTitle" xml:space="preserve">
+    <value>Chuyển tiếp pod</value>
+  </data>
+  <data name="PodRunningNotReady" xml:space="preserve">
+    <value>Đang chạy / Chưa sẵn sàng</value>
+  </data>
+  <data name="PortsTab" xml:space="preserve">
+    <value>Cổng</value>
+  </data>
+  <data name="PreviewDrain" xml:space="preserve">
+    <value>Xem trước Drain</value>
+  </data>
+  <data name="PreviousContainerLogs" xml:space="preserve">
+    <value>Container trước đó</value>
+  </data>
+  <data name="PrometheusUsageWindow" xml:space="preserve">
+    <value>Tốc độ CPU trong 5 phút; bộ nhớ hiện tại</value>
+  </data>
+  <data name="PropertiesHeading" xml:space="preserve">
+    <value>Thuộc tính</value>
+  </data>
+  <data name="PropertyArchitecture" xml:space="preserve">
+    <value>Kiến trúc</value>
+  </data>
+  <data name="PropertyAvailableReplicas" xml:space="preserve">
+    <value>Replica khả dụng</value>
+  </data>
+  <data name="PropertyClusterIP" xml:space="preserve">
+    <value>Cluster IP</value>
+  </data>
+  <data name="PropertyContainerRuntime" xml:space="preserve">
+    <value>Container runtime</value>
+  </data>
+  <data name="PropertyControlledBy" xml:space="preserve">
+    <value>Được điều khiển bởi</value>
+  </data>
+  <data name="PropertyCreated" xml:space="preserve">
+    <value>Thời gian tạo</value>
+  </data>
+  <data name="PropertyDesiredReplicas" xml:space="preserve">
+    <value>Số replica mong muốn</value>
+  </data>
+  <data name="PropertyDesiredScheduled" xml:space="preserve">
+    <value>Số lượng lập lịch mong muốn</value>
+  </data>
+  <data name="PropertyExternalIPs" xml:space="preserve">
+    <value>IP bên ngoài</value>
+  </data>
+  <data name="PropertyExternalName" xml:space="preserve">
+    <value>Tên bên ngoài</value>
+  </data>
+  <data name="PropertyExternalTrafficPolicy" xml:space="preserve">
+    <value>Chính sách lưu lượng bên ngoài</value>
+  </data>
+  <data name="PropertyHostIP" xml:space="preserve">
+    <value>Host IP</value>
+  </data>
+  <data name="PropertyKernel" xml:space="preserve">
+    <value>Kernel</value>
+  </data>
+  <data name="PropertyLoadBalancer" xml:space="preserve">
+    <value>Bộ cân bằng tải</value>
+  </data>
+  <data name="PropertyNode" xml:space="preserve">
+    <value>Node</value>
+  </data>
+  <data name="PropertyNodeSelector" xml:space="preserve">
+    <value>Bộ chọn node</value>
+  </data>
+  <data name="PropertyOperatingSystem" xml:space="preserve">
+    <value>Hệ điều hành</value>
+  </data>
+  <data name="PropertyOwner" xml:space="preserve">
+    <value>Chủ sở hữu</value>
+  </data>
+  <data name="PropertyPodCIDR" xml:space="preserve">
+    <value>Pod CIDR</value>
+  </data>
+  <data name="PropertyPodIP" xml:space="preserve">
+    <value>Pod IP</value>
+  </data>
+  <data name="PropertyPodIPs" xml:space="preserve">
+    <value>Các Pod IP</value>
+  </data>
+  <data name="PropertyPorts" xml:space="preserve">
+    <value>Cổng</value>
+  </data>
+  <data name="PropertyPriority" xml:space="preserve">
+    <value>Độ ưu tiên</value>
+  </data>
+  <data name="PropertyQoSClass" xml:space="preserve">
+    <value>Lớp QoS</value>
+  </data>
+  <data name="PropertyReady" xml:space="preserve">
+    <value>Sẵn sàng</value>
+  </data>
+  <data name="PropertyReadyReplicas" xml:space="preserve">
+    <value>Replica sẵn sàng</value>
+  </data>
+  <data name="PropertyResourceVersion" xml:space="preserve">
+    <value>Phiên bản tài nguyên</value>
+  </data>
+  <data name="PropertyRestartPolicy" xml:space="preserve">
+    <value>Chính sách khởi động lại</value>
+  </data>
+  <data name="PropertyScheduling" xml:space="preserve">
+    <value>Lập lịch</value>
+  </data>
+  <data name="PropertySelector" xml:space="preserve">
+    <value>Bộ chọn</value>
+  </data>
+  <data name="PropertyServiceAccount" xml:space="preserve">
+    <value>Service account</value>
+  </data>
+  <data name="PropertySessionAffinity" xml:space="preserve">
+    <value>Gắn kết phiên</value>
+  </data>
+  <data name="PropertyStatus" xml:space="preserve">
+    <value>Trạng thái</value>
+  </data>
+  <data name="PropertyStrategy" xml:space="preserve">
+    <value>Chiến lược</value>
+  </data>
+  <data name="PropertyTaints" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="PropertyTolerations" xml:space="preserve">
+    <value>Tolerations</value>
+  </data>
+  <data name="PropertyUpdatedReplicas" xml:space="preserve">
+    <value>Replica đã cập nhật</value>
+  </data>
+  <data name="ProviderChoose" xml:space="preserve">
+    <value>Chọn một dịch vụ chỉ số để cho phép truy vấn mức sử dụng và lịch sử.</value>
+  </data>
+  <data name="ProviderDiscoveryCanceled" xml:space="preserve">
+    <value>Quá trình tìm kiếm nhà cung cấp chỉ số đã bị hủy hoặc hết thời gian chờ.</value>
+  </data>
+  <data name="ProviderDiscoveryForbidden" xml:space="preserve">
+    <value>Quá trình tìm kiếm chỉ số yêu cầu quyền liệt kê dịch vụ và truy cập proxy.</value>
+  </data>
+  <data name="ProviderDiscoveryUnavailable" xml:space="preserve">
+    <value>Tính năng tìm kiếm dịch vụ chỉ số không khả dụng. Hãy làm mới để thử lại.</value>
+  </data>
+  <data name="ProviderLooking" xml:space="preserve">
+    <value>Đang tìm dịch vụ chỉ số trong cluster.</value>
+  </data>
+  <data name="ProviderNoneFound" xml:space="preserve">
+    <value>Không tìm thấy dịch vụ truy vấn Prometheus hoặc VictoriaMetrics nào.</value>
+  </data>
+  <data name="ProviderWithTenant" xml:space="preserve">
+    <value>{service} · tenant {tenant}</value>
+  </data>
+  <data name="QosColumn" xml:space="preserve">
+    <value>QoS</value>
+  </data>
+  <data name="ReadyColumn" xml:space="preserve">
+    <value>Sẵn sàng</value>
+  </data>
+  <data name="RedactedValue" xml:space="preserve">
+    <value>[đã ẩn]</value>
+  </data>
+  <data name="RefreshResourcesName" xml:space="preserve">
+    <value>Làm mới tài nguyên Kubernetes</value>
+  </data>
+  <data name="RefreshResourcesTooltip" xml:space="preserve">
+    <value>Làm mới tài nguyên</value>
+  </data>
+  <data name="RelatedEventCount" xml:space="preserve">
+    <value>{count, plural, =0 {Không có sự kiện nào được ghi nhận cho tài nguyên này.} other {# sự kiện liên quan}}</value>
+  </data>
+  <data name="RelatedResourceReplaced" xml:space="preserve">
+    <value>Tài nguyên liên quan đã bị thay thế. Hãy làm mới trước khi mở.</value>
+  </data>
+  <data name="RemotePortName" xml:space="preserve">
+    <value>Cổng pod từ xa</value>
+  </data>
+  <data name="RemotePortWatermark" xml:space="preserve">
+    <value>Cổng pod từ xa, 1–65535</value>
+  </data>
+  <data name="ReplicaCountInvalid" xml:space="preserve">
+    <value>Nhập số lượng replica không âm.</value>
+  </data>
+  <data name="ReplicasLabel" xml:space="preserve">
+    <value>Replica</value>
+  </data>
+  <data name="ReplicasName" xml:space="preserve">
+    <value>Số lượng replica mong muốn</value>
+  </data>
+  <data name="RequestFailedError" xml:space="preserve">
+    <value>Yêu cầu tới cluster chưa hoàn tất. Hãy làm mới để thử lại.</value>
+  </data>
+  <data name="RequestInputError" xml:space="preserve">
+    <value>Asura không thể gửi yêu cầu này. Hãy kiểm tra namespace và bộ chọn nhãn bạn đã nhập rồi làm mới.</value>
+  </data>
+  <data name="ResizeNavigatorName" xml:space="preserve">
+    <value>Thay đổi kích thước trình điều hướng Kubernetes</value>
+  </data>
+  <data name="ResourceApiUnavailable" xml:space="preserve">
+    <value>API tài nguyên này không khả dụng trong cluster hiện tại.</value>
+  </data>
+  <data name="ResourceChangeInputError" xml:space="preserve">
+    <value>Asura không thể chuẩn bị thay đổi này cho tài nguyên đã chọn. Hãy làm mới, chọn tài nguyên rồi thử lại.</value>
+  </data>
+  <data name="ResourceChangedDraftKept" xml:space="preserve">
+    <value>Tài nguyên đã thay đổi trên máy chủ. Bản nháp của bạn vẫn giữ phiên bản gốc; hãy sao chép nếu cần, sau đó hủy bỏ các chỉnh sửa để tải tài nguyên hiện tại.</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Không có tài nguyên nào} other {# tài nguyên}}</value>
+  </data>
+  <data name="ResourceCountMore" xml:space="preserve">
+    <value>{count, plural, other {#+ tài nguyên}}</value>
+  </data>
+  <data name="ResourceCountOf" xml:space="preserve">
+    <value>{shown, number} trong số {total, plural, other {# tài nguyên}}</value>
+  </data>
+  <data name="ResourceDetailsTitle" xml:space="preserve">
+    <value>Chi tiết tài nguyên</value>
+  </data>
+  <data name="ResourceExpiredError" xml:space="preserve">
+    <value>Danh sách đã lỗi thời. Hãy làm mới để tải lại.</value>
+  </data>
+  <data name="ResourceFilterName" xml:space="preserve">
+    <value>Lọc tài nguyên Kubernetes</value>
+  </data>
+  <data name="ResourceFilterWatermark" xml:space="preserve">
+    <value>Lọc tài nguyên</value>
+  </data>
+  <data name="ResourceGridName" xml:space="preserve">
+    <value>Tài nguyên Kubernetes</value>
+  </data>
+  <data name="ResourceLimitReached" xml:space="preserve">
+    <value>Thu hẹp namespace hoặc loại tài nguyên để xem thêm</value>
+  </data>
+  <data name="ResourceTypeCSIDrivers" xml:space="preserve">
+    <value>CSI Drivers</value>
+  </data>
+  <data name="ResourceTypeCSINodes" xml:space="preserve">
+    <value>CSI Nodes</value>
+  </data>
+  <data name="ResourceTypeClusterRoleBindings" xml:space="preserve">
+    <value>Cluster Role Bindings</value>
+  </data>
+  <data name="ResourceTypeClusterRoles" xml:space="preserve">
+    <value>Cluster Roles</value>
+  </data>
+  <data name="ResourceTypeConfigMaps" xml:space="preserve">
+    <value>Config Maps</value>
+  </data>
+  <data name="ResourceTypeCronJobs" xml:space="preserve">
+    <value>Cron Jobs</value>
+  </data>
+  <data name="ResourceTypeDaemonSets" xml:space="preserve">
+    <value>Daemon Sets</value>
+  </data>
+  <data name="ResourceTypeDeployments" xml:space="preserve">
+    <value>Deployments</value>
+  </data>
+  <data name="ResourceTypeEndpointSlices" xml:space="preserve">
+    <value>Endpoint Slices</value>
+  </data>
+  <data name="ResourceTypeEndpoints" xml:space="preserve">
+    <value>Endpoints</value>
+  </data>
+  <data name="ResourceTypeEvents" xml:space="preserve">
+    <value>Events</value>
+  </data>
+  <data name="ResourceTypeFilterName" xml:space="preserve">
+    <value>Lọc loại tài nguyên Kubernetes</value>
+  </data>
+  <data name="ResourceTypeFilterWatermark" xml:space="preserve">
+    <value>Lọc loại tài nguyên</value>
+  </data>
+  <data name="ResourceTypeHorizontalPodAutoscalers" xml:space="preserve">
+    <value>Horizontal Pod Autoscalers</value>
+  </data>
+  <data name="ResourceTypeIngressClasses" xml:space="preserve">
+    <value>Ingress Classes</value>
+  </data>
+  <data name="ResourceTypeIngresses" xml:space="preserve">
+    <value>Ingresses</value>
+  </data>
+  <data name="ResourceTypeJobs" xml:space="preserve">
+    <value>Jobs</value>
+  </data>
+  <data name="ResourceTypeLimitRanges" xml:space="preserve">
+    <value>Limit Ranges</value>
+  </data>
+  <data name="ResourceTypeNamespaces" xml:space="preserve">
+    <value>Namespaces</value>
+  </data>
+  <data name="ResourceTypeNetworkPolicies" xml:space="preserve">
+    <value>Network Policies</value>
+  </data>
+  <data name="ResourceTypeNodes" xml:space="preserve">
+    <value>Nodes</value>
+  </data>
+  <data name="ResourceTypePersistentVolumeClaims" xml:space="preserve">
+    <value>Persistent Volume Claims</value>
+  </data>
+  <data name="ResourceTypePersistentVolumes" xml:space="preserve">
+    <value>Persistent Volumes</value>
+  </data>
+  <data name="ResourceTypePodDisruptionBudgets" xml:space="preserve">
+    <value>Pod Disruption Budgets</value>
+  </data>
+  <data name="ResourceTypePods" xml:space="preserve">
+    <value>Pods</value>
+  </data>
+  <data name="ResourceTypeReplicaSets" xml:space="preserve">
+    <value>Replica Sets</value>
+  </data>
+  <data name="ResourceTypeReplicationControllers" xml:space="preserve">
+    <value>Replication Controllers</value>
+  </data>
+  <data name="ResourceTypeResourceQuotas" xml:space="preserve">
+    <value>Resource Quotas</value>
+  </data>
+  <data name="ResourceTypeRoleBindings" xml:space="preserve">
+    <value>Role Bindings</value>
+  </data>
+  <data name="ResourceTypeRoles" xml:space="preserve">
+    <value>Roles</value>
+  </data>
+  <data name="ResourceTypeSecrets" xml:space="preserve">
+    <value>Secrets</value>
+  </data>
+  <data name="ResourceTypeServiceAccounts" xml:space="preserve">
+    <value>Service Accounts</value>
+  </data>
+  <data name="ResourceTypeServices" xml:space="preserve">
+    <value>Services</value>
+  </data>
+  <data name="ResourceTypeStatefulSets" xml:space="preserve">
+    <value>Stateful Sets</value>
+  </data>
+  <data name="ResourceTypeStorageClasses" xml:space="preserve">
+    <value>Storage Classes</value>
+  </data>
+  <data name="ResourceTypeVolumeAttachments" xml:space="preserve">
+    <value>Volume Attachments</value>
+  </data>
+  <data name="ResourcesTitle" xml:space="preserve">
+    <value>Tài nguyên</value>
+  </data>
+  <data name="ResponseTooLargeError" xml:space="preserve">
+    <value>Phản hồi của cluster quá lớn để hiển thị. Hãy thu hẹp bằng namespace hoặc bộ chọn nhãn rồi làm mới.</value>
+  </data>
+  <data name="RestartRolloutButton" xml:space="preserve">
+    <value>Khởi động lại rollout</value>
+  </data>
+  <data name="RestartRolloutDescription" xml:space="preserve">
+    <value>Khởi động lại rollout</value>
+  </data>
+  <data name="RestartsColumn" xml:space="preserve">
+    <value>Số lần khởi động lại</value>
+  </data>
+  <data name="ResultsLimited" xml:space="preserve">
+    <value>Kết quả bị giới hạn</value>
+  </data>
+  <data name="ReuseValues" xml:space="preserve">
+    <value>Dùng lại giá trị của bản phát hành</value>
+  </data>
+  <data name="ReviewCordon" xml:space="preserve">
+    <value>Xem lại cordon</value>
+  </data>
+  <data name="ReviewDelete" xml:space="preserve">
+    <value>Xem lại thao tác xóa</value>
+  </data>
+  <data name="ReviewHelmChange" xml:space="preserve">
+    <value>Xem lại thay đổi Helm</value>
+  </data>
+  <data name="ReviewRolloutRestart" xml:space="preserve">
+    <value>Xem lại khởi động lại rollout</value>
+  </data>
+  <data name="ReviewScale" xml:space="preserve">
+    <value>Xem lại thay đổi quy mô</value>
+  </data>
+  <data name="ReviewStatusChanged" xml:space="preserve">
+    <value>Cấu hình đã thay đổi. Hãy xem lại endpoint, cài đặt TLS và nguồn thông tin xác thực trước khi kết nối.</value>
+  </data>
+  <data name="ReviewStatusContextsFound" xml:space="preserve">
+    <value>{count, plural, =0 {Không tìm thấy context nào} other {Tìm thấy # context}}. Việc xem lại không chạy lệnh lấy thông tin xác thực hay kết nối.</value>
+  </data>
+  <data name="ReviewStatusInitial" xml:space="preserve">
+    <value>Xem lại tệp để chọn context và kiểm tra phương thức xác thực.</value>
+  </data>
+  <data name="ReviewUnavailable" xml:space="preserve">
+    <value>Không thể xem lại cấu hình trong môi trường thực thi này.</value>
+  </data>
+  <data name="ReviewUncordon" xml:space="preserve">
+    <value>Xem lại uncordon</value>
+  </data>
+  <data name="RolesColumn" xml:space="preserve">
+    <value>Vai trò</value>
+  </data>
+  <data name="RollbackRevisionLabel" xml:space="preserve">
+    <value>Phiên bản rollback</value>
+  </data>
+  <data name="RollbackRevisionName" xml:space="preserve">
+    <value>Phiên bản rollback Helm</value>
+  </data>
+  <data name="RunChartHooks" xml:space="preserve">
+    <value>Chạy hook của chart</value>
+  </data>
+  <data name="SampleLine" xml:space="preserve">
+    <value>{time} · Khoảng {window}</value>
+  </data>
+  <data name="SavedConnectionUnavailable" xml:space="preserve">
+    <value>Kết nối Kubernetes đã lưu không còn khả dụng.</value>
+  </data>
+  <data name="ScaleToReplicas" xml:space="preserve">
+    <value>{count, plural, other {Điều chỉnh thành # replica}}</value>
+  </data>
+  <data name="ScaleToReplicasTitle" xml:space="preserve">
+    <value>{count, plural, other {Điều chỉnh thành # replica}}</value>
+  </data>
+  <data name="SchedulingHeading" xml:space="preserve">
+    <value>Lập lịch</value>
+  </data>
+  <data name="SchedulingOutcomeUnknown" xml:space="preserve">
+    <value>Không rõ kết quả lập lịch. Hãy kiểm tra node trước khi thử lại.</value>
+  </data>
+  <data name="ScreenConnectionMissing" xml:space="preserve">
+    <value>Không tìm thấy hoặc đã tắt · {name}</value>
+  </data>
+  <data name="SelectConnectionLabel" xml:space="preserve">
+    <value>Chọn kết nối</value>
+  </data>
+  <data name="SelectResourcePrompt" xml:space="preserve">
+    <value>Chọn một tài nguyên để kiểm tra.</value>
+  </data>
+  <data name="SelectedResourceDeleted" xml:space="preserve">
+    <value>Tài nguyên đã chọn đã bị xóa. Bản nháp manifest của bạn vẫn được giữ lại để bạn có thể sao chép.</value>
+  </data>
+  <data name="ServerUnavailableError" xml:space="preserve">
+    <value>Máy chủ API của cluster không phản hồi. Hãy kiểm tra xem cluster có đang chạy không, rồi làm mới.</value>
+  </data>
+  <data name="ServiceForwardChoiceLabel" xml:space="preserve">
+    <value>{pod} · Service {servicePort} → Pod {targetPort}</value>
+  </data>
+  <data name="ServiceForwardChoices" xml:space="preserve">
+    <value>{count, plural, other {# lựa chọn pod/cổng sẵn sàng}}. Hãy chọn đích đến chính xác.</value>
+  </data>
+  <data name="ServiceForwardChoicesFirstPage" xml:space="preserve">
+    <value>{count, plural, other {# lựa chọn pod/cổng sẵn sàng}} · Chỉ ở trang đầu tiên. Hãy chọn đích đến chính xác.</value>
+  </data>
+  <data name="ServiceForwardName" xml:space="preserve">
+    <value>Đích chuyển tiếp Service</value>
+  </data>
+  <data name="ServiceForwardWatermark" xml:space="preserve">
+    <value>Chọn pod và cổng đích</value>
+  </data>
+  <data name="ServiceNoPorts" xml:space="preserve">
+    <value>Service này không khai báo cổng nào.</value>
+  </data>
+  <data name="ServiceNoReadyPods" xml:space="preserve">
+    <value>Không có pod sẵn sàng nào mở cổng đích TCP khớp với Service này.</value>
+  </data>
+  <data name="ServiceNoSelector" xml:space="preserve">
+    <value>Service này không có pod selector. Hãy chọn trực tiếp pod nền để chuyển tiếp cổng.</value>
+  </data>
+  <data name="ServicePortWithNodePort" xml:space="preserve">
+    <value>{port} → {target}/{protocol} · Node {nodePort}</value>
+  </data>
+  <data name="ShellLabel" xml:space="preserve">
+    <value>Shell</value>
+  </data>
+  <data name="ShellName" xml:space="preserve">
+    <value>Tệp thực thi shell của pod</value>
+  </data>
+  <data name="ShowDryRunResult" xml:space="preserve">
+    <value>Hiển thị kết quả dry run</value>
+  </data>
+  <data name="ShowForwardsName" xml:space="preserve">
+    <value>Hiển thị các chuyển tiếp cổng Kubernetes đang hoạt động</value>
+  </data>
+  <data name="ShowForwardsTooltip" xml:space="preserve">
+    <value>Hiển thị các chuyển tiếp cổng đang hoạt động</value>
+  </data>
+  <data name="ShowNamespaceTooltip" xml:space="preserve">
+    <value>Hiển thị namespace {name}</value>
+  </data>
+  <data name="ShowNodeTooltip" xml:space="preserve">
+    <value>Hiển thị node {name}</value>
+  </data>
+  <data name="ShowOwnerTooltip" xml:space="preserve">
+    <value>Hiển thị {owner}</value>
+  </data>
+  <data name="SomeKindsUnlisted" xml:space="preserve">
+    <value>Asura không thể liệt kê một số loại tài nguyên. Đang hiển thị các loại khả dụng.</value>
+  </data>
+  <data name="StartForward" xml:space="preserve">
+    <value>Bắt đầu chuyển tiếp</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Trạng thái Kubernetes</value>
+  </data>
+  <data name="StatusColumn" xml:space="preserve">
+    <value>Trạng thái</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Đã kết nối tới {context}</value>
+  </data>
+  <data name="StatusConnectedWithProblem" xml:space="preserve">
+    <value>Đã kết nối tới {context} nhưng gặp sự cố</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Đang kết nối…</value>
+  </data>
+  <data name="StatusConnectingTo" xml:space="preserve">
+    <value>Đang kết nối tới {context}…</value>
+  </data>
+  <data name="StatusLoadingKind" xml:space="preserve">
+    <value>Đang tải {kind}…</value>
+  </data>
+  <data name="StatusNoConnection" xml:space="preserve">
+    <value>Không có kết nối Kubernetes</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Chưa kết nối tới {context}</value>
+  </data>
+  <data name="StatusRequestNotSent" xml:space="preserve">
+    <value>Chưa gửi yêu cầu</value>
+  </data>
+  <data name="StatusSelectConnection" xml:space="preserve">
+    <value>Chọn một kết nối Kubernetes đã lưu.</value>
+  </data>
+  <data name="StatusUnreachable" xml:space="preserve">
+    <value>Không thể kết nối tới “{context}”</value>
+  </data>
+  <data name="StopForward" xml:space="preserve">
+    <value>Dừng chuyển tiếp</value>
+  </data>
+  <data name="TableStatusAllNamespaces" xml:space="preserve">
+    <value>{resources} trong tất cả namespace</value>
+  </data>
+  <data name="TableStatusCluster" xml:space="preserve">
+    <value>{resources} trên toàn cluster</value>
+  </data>
+  <data name="TableStatusInNamespace" xml:space="preserve">
+    <value>{resources} trong {namespaceName}</value>
+  </data>
+  <data name="TableStatusLive" xml:space="preserve">
+    <value>Trực tiếp</value>
+  </data>
+  <data name="TaintsColumn" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="TargetChangedError" xml:space="preserve">
+    <value>Tài nguyên đã được thay thế trên cluster. Hãy chọn lại trước khi tiếp tục.</value>
+  </data>
+  <data name="TerminalContainerName" xml:space="preserve">
+    <value>Container terminal của pod</value>
+  </data>
+  <data name="TerminalHeading" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="TerminalHint" xml:space="preserve">
+    <value>Mở terminal trong pod này. Các lệnh sẽ chạy trong container đã chọn.</value>
+  </data>
+  <data name="TimestampUnavailable" xml:space="preserve">
+    <value>Không có dấu thời gian</value>
+  </data>
+  <data name="ToggleNavigatorName" xml:space="preserve">
+    <value>Hiện hoặc ẩn trình điều hướng Kubernetes</value>
+  </data>
+  <data name="ToggleNavigatorTooltip" xml:space="preserve">
+    <value>Hiện hoặc ẩn trình điều hướng</value>
+  </data>
+  <data name="TooManyRequestsError" xml:space="preserve">
+    <value>Cluster đang bận và yêu cầu Asura giảm tốc độ. Hãy đợi một lát rồi làm mới.</value>
+  </data>
+  <data name="UnauthorizedError" xml:space="preserve">
+    <value>Cluster không chấp nhận thông tin xác thực của kết nối. Hãy đăng nhập lại bằng công cụ dòng lệnh của cluster tại nơi không gian làm việc này chạy lệnh, rồi làm mới.</value>
+  </data>
+  <data name="UnavailableInEnvironment" xml:space="preserve">
+    <value>Kubernetes không khả dụng trong môi trường thực thi của không gian làm việc này.</value>
+  </data>
+  <data name="UncordonNodeButton" xml:space="preserve">
+    <value>Uncordon node</value>
+  </data>
+  <data name="UncordonReviewed" xml:space="preserve">
+    <value>Uncordon {node}. Dry run trên máy chủ thành công.</value>
+  </data>
+  <data name="UnsupportedError" xml:space="preserve">
+    <value>Cluster hoặc kết nối này không hỗ trợ thao tác đó.</value>
+  </data>
+  <data name="UsageLine" xml:space="preserve">
+    <value>CPU {cpu} · Bộ nhớ {memory}</value>
+  </data>
+  <data name="UsageValueUnavailable" xml:space="preserve">
+    <value>không khả dụng</value>
+  </data>
+  <data name="ValuesYamlLabel" xml:space="preserve">
+    <value>Values YAML</value>
+  </data>
+  <data name="ValuesYamlName" xml:space="preserve">
+    <value>Helm values YAML</value>
+  </data>
+  <data name="VersionColumn" xml:space="preserve">
+    <value>Phiên bản</value>
+  </data>
+</root>

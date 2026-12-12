@@ -1,0 +1,2934 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutAboutAsuraTitle" xml:space="preserve">
+    <value>关于 Asura</value>
+  </data>
+  <data name="AboutAcknowledgmentsButton" xml:space="preserve">
+    <value>致谢…</value>
+  </data>
+  <data name="AboutAcknowledgmentsMissing" xml:space="preserve">
+    <value>Asura 找不到致谢文件。请重新安装 Asura 以恢复该文件。</value>
+  </data>
+  <data name="AboutAcknowledgmentsNoApp" xml:space="preserve">
+    <value>Asura 找不到可用于打开致谢文件的应用。</value>
+  </data>
+  <data name="AboutApplicationUpdateStatusAccessibleName" xml:space="preserve">
+    <value>应用更新状态</value>
+  </data>
+  <data name="AboutBundledText" xml:space="preserve">
+    <value>内置</value>
+  </data>
+  <data name="AboutChannelDevelopment" xml:space="preserve">
+    <value>开发版</value>
+  </data>
+  <data name="AboutChannelGitHub" xml:space="preserve">
+    <value>直接下载 · GitHub · {channel}</value>
+  </data>
+  <data name="AboutChannelLinuxPackageManager" xml:space="preserve">
+    <value>Linux 软件包管理器</value>
+  </data>
+  <data name="AboutChannelMacAppStore" xml:space="preserve">
+    <value>Mac App Store</value>
+  </data>
+  <data name="AboutChannelMicrosoftStore" xml:space="preserve">
+    <value>Microsoft Store</value>
+  </data>
+  <data name="AboutCheckApplicationUpdatesAccessibleName" xml:space="preserve">
+    <value>检查应用更新</value>
+  </data>
+  <data name="AboutCheckUpdatesButton" xml:space="preserve">
+    <value>检查更新</value>
+  </data>
+  <data name="AboutDownloadApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>下载应用更新</value>
+  </data>
+  <data name="AboutDownloadUpdateButton" xml:space="preserve">
+    <value>下载更新</value>
+  </data>
+  <data name="AboutOpenSourceComponentsHeading" xml:space="preserve">
+    <value>开源组件</value>
+  </data>
+  <data name="AboutPreparingUpdateRestartAccessibleName" xml:space="preserve">
+    <value>正在准备重启以更新</value>
+  </data>
+  <data name="AboutRestartApplyApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>重启以应用更新</value>
+  </data>
+  <data name="AboutRestartUpdateButton" xml:space="preserve">
+    <value>重启以更新</value>
+  </data>
+  <data name="AboutUpToDate" xml:space="preserve">
+    <value>Asura 已是最新版本。</value>
+  </data>
+  <data name="AboutUpdateApplyFailed" xml:space="preserve">
+    <value>Asura 无法重启以完成更新，因此未能应用更新。请重试。</value>
+  </data>
+  <data name="AboutUpdateAvailable" xml:space="preserve">
+    <value>有新版本 {version} 可用。</value>
+  </data>
+  <data name="AboutUpdateCheckFailed" xml:space="preserve">
+    <value>检查更新失败。请检查网络连接后重试。</value>
+  </data>
+  <data name="AboutUpdateChecking" xml:space="preserve">
+    <value>正在检查更新…</value>
+  </data>
+  <data name="AboutUpdateDownloadFailed" xml:space="preserve">
+    <value>无法下载更新。请重试。</value>
+  </data>
+  <data name="AboutUpdateDownloadProgressAccessibleName" xml:space="preserve">
+    <value>更新下载进度</value>
+  </data>
+  <data name="AboutUpdateDownloading" xml:space="preserve">
+    <value>正在下载版本 {version} · {percent}</value>
+  </data>
+  <data name="AboutUpdateFailed" xml:space="preserve">
+    <value>Asura 无法完成更新。请重试。</value>
+  </data>
+  <data name="AboutUpdateIdle" xml:space="preserve">
+    <value>Asura 尚未检查更新。应用会在启动后不久检查一次，之后每隔几小时检查一次。</value>
+  </data>
+  <data name="AboutUpdateManagedExternally" xml:space="preserve">
+    <value>更新由您的安装来源负责检查、下载和应用。</value>
+  </data>
+  <data name="AboutUpdateNotInstalledByInstaller" xml:space="preserve">
+    <value>此 Asura 副本并非通过 Asura 安装程序安装，因此无法自动更新。请手动下载最新版本。</value>
+  </data>
+  <data name="AboutUpdateNowTooltip" xml:space="preserve">
+    <value>更新到版本 {version} 并重启</value>
+  </data>
+  <data name="AboutUpdatePreparingRestart" xml:space="preserve">
+    <value>正在关闭会话并保存工作区状态，随后将重启…</value>
+  </data>
+  <data name="AboutUpdateReady" xml:space="preserve">
+    <value>版本 {version} 已准备就绪。请重启以应用更新。</value>
+  </data>
+  <data name="AboutUpdateUnavailable" xml:space="preserve">
+    <value>此构建版本不支持更新。</value>
+  </data>
+  <data name="AboutVersionUpdatesOpenSourceDescription" xml:space="preserve">
+    <value>版本信息、更新以及 Asura 内置的开源组件。</value>
+  </data>
+  <data name="AiAIProvidersAccessibleName" xml:space="preserve">
+    <value>AI 提供商</value>
+  </data>
+  <data name="AiAPIKeyLabel" xml:space="preserve">
+    <value>API 密钥</value>
+  </data>
+  <data name="AiAddAIProviderAccessibleName" xml:space="preserve">
+    <value>添加 AI 提供商</value>
+  </data>
+  <data name="AiAddFirstAIProviderAccessibleName" xml:space="preserve">
+    <value>添加首个 AI 提供商</value>
+  </data>
+  <data name="AiAddInstructionsHowAgentWatermark" xml:space="preserve">
+    <value>添加关于智能体工作方式的指令…</value>
+  </data>
+  <data name="AiAddLocalRemoteMCPDescription" xml:space="preserve">
+    <value>添加本地或远程 MCP 服务器，使所选工具可供智能体使用。</value>
+  </data>
+  <data name="AiAddMCPServerAccessibleName" xml:space="preserve">
+    <value>添加 MCP 服务器</value>
+  </data>
+  <data name="AiAddProviderBelowThenText" xml:space="preserve">
+    <value>请先在下方添加提供商，然后在此处选择默认提供商和模型。</value>
+  </data>
+  <data name="AiAddProviderButton" xml:space="preserve">
+    <value>添加提供商…</value>
+  </data>
+  <data name="AiAddProviderStartUsingDescription" xml:space="preserve">
+    <value>添加提供商以开始使用 AI 智能体。</value>
+  </data>
+  <data name="AiAddProviderTooltip" xml:space="preserve">
+    <value>添加提供商…</value>
+  </data>
+  <data name="AiAddServerTooltip" xml:space="preserve">
+    <value>添加服务器…</value>
+  </data>
+  <data name="AiAgentCanReadOperateDescription" xml:space="preserve">
+    <value>在系统允许并开启桌面应用权限后，智能体可通过辅助功能读取并操作其他应用。</value>
+  </data>
+  <data name="AiAgentHistoryHeading" xml:space="preserve">
+    <value>智能体历史记录</value>
+  </data>
+  <data name="AiAgentHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>智能体历史记录保留时长</value>
+  </data>
+  <data name="AiAgentHistoryStatusAccessibleName" xml:space="preserve">
+    <value>智能体历史记录状态</value>
+  </data>
+  <data name="AiAskButton" xml:space="preserve">
+    <value>询问</value>
+  </data>
+  <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
+    <value>添加到每个新智能体对话的基础指令。工作区或已保存的屏幕可覆盖此设置。</value>
+  </data>
+  <data name="AiCapabilityPermissionAccessibleName" xml:space="preserve">
+    <value>{name} 权限</value>
+  </data>
+  <data name="AiChooseAgentDefaultsConnectDescription" xml:space="preserve">
+    <value>选择智能体默认设置、连接模型提供商并管理 MCP 服务器。工作区和已保存的屏幕可覆盖智能体默认设置。</value>
+  </data>
+  <data name="AiChooseAvailableProviderValidText" xml:space="preserve">
+    <value>请选择可用的提供商和有效模型。两项均设置后将自动保存默认配置。</value>
+  </data>
+  <data name="AiChooseCredentialBindingAboveText" xml:space="preserve">
+    <value>请在上方选择凭据绑定。</value>
+  </data>
+  <data name="AiChooseHowMuchAgentDescription" xml:space="preserve">
+    <value>选择要保留的智能体历史记录数量，或导出过往运行记录。</value>
+  </data>
+  <data name="AiChooseProviderError" xml:space="preserve">
+    <value>请选择此 API 密钥所属的提供商。</value>
+  </data>
+  <data name="AiChooseProviderWatermark" xml:space="preserve">
+    <value>选择提供商</value>
+  </data>
+  <data name="AiChooseServerSettingError" xml:space="preserve">
+    <value>请选择此凭据用于填充的服务器设置。</value>
+  </data>
+  <data name="AiChooseServerSettingWatermark" xml:space="preserve">
+    <value>选择服务器和设置</value>
+  </data>
+  <data name="AiClearHistoryButton" xml:space="preserve">
+    <value>清除历史记录</value>
+  </data>
+  <data name="AiClearMCPDiagnosticHistoryAccessibleName" xml:space="preserve">
+    <value>清除 MCP 诊断历史记录</value>
+  </data>
+  <data name="AiCompactionModelLabel" xml:space="preserve">
+    <value>压缩模型</value>
+  </data>
+  <data name="AiConnectLocalRemoteMCPText" xml:space="preserve">
+    <value>连接本地或远程 MCP 服务器并选择其提供的工具，或允许此电脑上的其他智能体使用 Asura 的工具。</value>
+  </data>
+  <data name="AiConnectedMCPServersAccessibleName" xml:space="preserve">
+    <value>已连接的 MCP 服务器</value>
+  </data>
+  <data name="AiConnectedServersHeading" xml:space="preserve">
+    <value>已连接的服务器</value>
+  </data>
+  <data name="AiCredentialBindingLabel" xml:space="preserve">
+    <value>凭据绑定</value>
+  </data>
+  <data name="AiDefaultAIModelAccessibleName" xml:space="preserve">
+    <value>默认 AI 模型</value>
+  </data>
+  <data name="AiDefaultAIProviderProfileAccessibleName" xml:space="preserve">
+    <value>默认 AI 提供商配置文件</value>
+  </data>
+  <data name="AiDefaultAgentConfigurationHeading" xml:space="preserve">
+    <value>默认智能体配置</value>
+  </data>
+  <data name="AiDefaultAgentSystemPromptAccessibleName" xml:space="preserve">
+    <value>默认智能体系统提示词</value>
+  </data>
+  <data name="AiDefaultAgentToolPermissionsAccessibleName" xml:space="preserve">
+    <value>默认智能体工具权限</value>
+  </data>
+  <data name="AiDefaultEveryWorkspaceAgentDescription" xml:space="preserve">
+    <value>所有工作区的默认设置。除非当前工作区或已保存的屏幕有自己的 AI 设置，否则智能体将使用此配置。</value>
+  </data>
+  <data name="AiDefaultModelLabel" xml:space="preserve">
+    <value>默认模型</value>
+  </data>
+  <data name="AiDeleteProviderTooltip" xml:space="preserve">
+    <value>删除提供商…</value>
+  </data>
+  <data name="AiDeleteSelectedAIProviderAccessibleName" xml:space="preserve">
+    <value>删除所选 AI 提供商</value>
+  </data>
+  <data name="AiDeleteSelectedMCPServerAccessibleName" xml:space="preserve">
+    <value>删除所选 MCP 服务器</value>
+  </data>
+  <data name="AiDeleteServerTooltip" xml:space="preserve">
+    <value>删除服务器…</value>
+  </data>
+  <data name="AiDesktopAutomationHeading" xml:space="preserve">
+    <value>桌面自动化</value>
+  </data>
+  <data name="AiEditMcpServerAccessibleName" xml:space="preserve">
+    <value>编辑 MCP 服务器 {name}</value>
+  </data>
+  <data name="AiEditProviderAccessibleName" xml:space="preserve">
+    <value>编辑 AI 提供商 {name}</value>
+  </data>
+  <data name="AiExpandEditOffAskHelpText" xml:space="preserve">
+    <value>展开以编辑每项能力的“关闭”、“询问”和“自动”权限。</value>
+  </data>
+  <data name="AiExportAgentHistoryAccessibleName" xml:space="preserve">
+    <value>导出智能体历史记录</value>
+  </data>
+  <data name="AiExportHistoryLabel" xml:space="preserve">
+    <value>导出历史记录</value>
+  </data>
+  <data name="AiKeepHistoryLabel" xml:space="preserve">
+    <value>保留历史记录</value>
+  </data>
+  <data name="AiLongConversationsCompactAutomaticallyDescription" xml:space="preserve">
+    <value>长对话会在达到提供商的上下文上限前自动压缩。</value>
+  </data>
+  <data name="AiMCPCredentialBindingAccessibleName" xml:space="preserve">
+    <value>MCP 凭据绑定</value>
+  </data>
+  <data name="AiMCPCredentialKindAccessibleName" xml:space="preserve">
+    <value>MCP 凭据类型</value>
+  </data>
+  <data name="AiMCPCredentialLabelAccessibleName" xml:space="preserve">
+    <value>MCP 凭据标签</value>
+  </data>
+  <data name="AiMCPCredentialValueAccessibleName" xml:space="preserve">
+    <value>MCP 凭据值</value>
+  </data>
+  <data name="AiMcpCredentialDescription" xml:space="preserve">
+    <value>为已保存的 MCP 服务器存储凭据。凭据值将保存在 {store} 中。</value>
+  </data>
+  <data name="AiMcpServerAccessibleName" xml:space="preserve">
+    <value>MCP 服务器 {name}</value>
+  </data>
+  <data name="AiMcpServerStatusAccessibleName" xml:space="preserve">
+    <value>MCP 服务器状态 · {status}</value>
+  </data>
+  <data name="AiModelProvidersSharedAllWorkspacesDescription" xml:space="preserve">
+    <value>模型提供商，由所有工作区共享。</value>
+  </data>
+  <data name="AiModelUsedCompactLongAccessibleName" xml:space="preserve">
+    <value>用于压缩长 AI 对话的模型</value>
+  </data>
+  <data name="AiModelUsedGenerateAIAccessibleName" xml:space="preserve">
+    <value>用于生成 AI 对话标题的模型</value>
+  </data>
+  <data name="AiNoMCPServerConfiguredHeading" xml:space="preserve">
+    <value>未配置 MCP 服务器</value>
+  </data>
+  <data name="AiNoProviderConfiguredHeading" xml:space="preserve">
+    <value>未配置提供商</value>
+  </data>
+  <data name="AiOpenSystemSettingsButton" xml:space="preserve">
+    <value>打开系统设置…</value>
+  </data>
+  <data name="AiProviderAPIKeyHeading" xml:space="preserve">
+    <value>提供商 API 密钥</value>
+  </data>
+  <data name="AiProviderApiKeyDescription" xml:space="preserve">
+    <value>为已保存的提供商存储 API 密钥。密钥将保存在 {store} 中。</value>
+  </data>
+  <data name="AiProviderDefaultModel" xml:space="preserve">
+    <value>默认模型：{model}</value>
+  </data>
+  <data name="AiProviderLabel" xml:space="preserve">
+    <value>提供商</value>
+  </data>
+  <data name="AiProviderOrder" xml:space="preserve">
+    <value>顺序 {order}</value>
+  </data>
+  <data name="AiProviderProfileLabel" xml:space="preserve">
+    <value>提供商配置文件</value>
+  </data>
+  <data name="AiProvidersHeading" xml:space="preserve">
+    <value>提供商</value>
+  </data>
+  <data name="AiRecordPastRunsOneFileDescription" xml:space="preserve">
+    <value>以单个文件形式保存的过往运行记录。</value>
+  </data>
+  <data name="AiServerTokenWatermark" xml:space="preserve">
+    <value>服务器令牌</value>
+  </data>
+  <data name="AiServersAgentCanCallDescription" xml:space="preserve">
+    <value>智能体可调用的服务器。每台服务器都会列出其提供的工具；请仅启用您需要的工具。</value>
+  </data>
+  <data name="AiStoreAIProviderCredentialAccessibleName" xml:space="preserve">
+    <value>存储 AI 提供商凭据</value>
+  </data>
+  <data name="AiStoreMCPCredentialHeading" xml:space="preserve">
+    <value>存储 MCP 凭据</value>
+  </data>
+  <data name="AiSystemPromptHeading" xml:space="preserve">
+    <value>系统提示词</value>
+  </data>
+  <data name="AiTestMcpServerAccessibleName" xml:space="preserve">
+    <value>测试 MCP 服务器 {name}</value>
+  </data>
+  <data name="AiTheseKeepAISettingsDescription" xml:space="preserve">
+    <value>这些工作区拥有各自的 AI 设置，因此此处的更改不会影响它们。</value>
+  </data>
+  <data name="AiTitleModelLabel" xml:space="preserve">
+    <value>标题模型</value>
+  </data>
+  <data name="AiToolPermissionsMenuItem" xml:space="preserve">
+    <value>工具权限</value>
+  </data>
+  <data name="AiWhenConfiguredTitleGenerationDescription" xml:space="preserve">
+    <value>配置后，系统会在首次完成回复后自动生成一次标题。</value>
+  </data>
+  <data name="AiWorkspacesTheirOwnSettingsLabel" xml:space="preserve">
+    <value>拥有独立设置的工作区</value>
+  </data>
+  <data name="AppearanceAccentFollowSystem" xml:space="preserve">
+    <value>跟随系统强调色</value>
+  </data>
+  <data name="AppearanceAccentHeading" xml:space="preserve">
+    <value>强调色</value>
+  </data>
+  <data name="AppearanceAccentModeAccessibleName" xml:space="preserve">
+    <value>强调色模式</value>
+  </data>
+  <data name="AppearanceAccentSourceBrand" xml:space="preserve">
+    <value>Asura 品牌强调色</value>
+  </data>
+  <data name="AppearanceAccentSourceCustom" xml:space="preserve">
+    <value>自定义强调色</value>
+  </data>
+  <data name="AppearanceAccentSourceHost" xml:space="preserve">
+    <value>系统强调色</value>
+  </data>
+  <data name="AppearanceAccentStatus" xml:space="preserve">
+    <value>强调色：{source}</value>
+  </data>
+  <data name="AppearanceAccentStatusAdjusted" xml:space="preserve">
+    <value>强调色：{source} · 已调整对比度</value>
+  </data>
+  <data name="AppearanceAppearanceValidationStatusAccessibleName" xml:space="preserve">
+    <value>外观验证状态</value>
+  </data>
+  <data name="AppearanceApplicationSavesAutomatically" xml:space="preserve">
+    <value>应用外观会自动保存。</value>
+  </data>
+  <data name="AppearanceApplicationTextSizeLabel" xml:space="preserve">
+    <value>应用文字大小</value>
+  </data>
+  <data name="AppearanceAppliesOnlyWhenSourceCustomDescription" xml:space="preserve">
+    <value>仅当来源为“自定义”时适用。</value>
+  </data>
+  <data name="AppearanceAsuraFollowsSystemsAppearanceDescription" xml:space="preserve">
+    <value>Asura 默认跟随系统外观。仅在您希望 Asura 呈现不同外观时才需要覆盖此设置。</value>
+  </data>
+  <data name="AppearanceAsuraOrangeButton" xml:space="preserve">
+    <value>Asura 橙</value>
+  </data>
+  <data name="AppearanceBackgroundLabel" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityLabel" xml:space="preserve">
+    <value>背景不透明度</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityRange" xml:space="preserve">
+    <value>背景不透明度必须介于 {minimum}% 到 {maximum}% 之间。</value>
+  </data>
+  <data name="AppearanceBottomText" xml:space="preserve">
+    <value>底部</value>
+  </data>
+  <data name="AppearanceColorFormatInvalid" xml:space="preserve">
+    <value>请以六位十六进制数字输入每个颜色，例如 #FF8800。</value>
+  </data>
+  <data name="AppearanceColorModeDarkAccessibleName" xml:space="preserve">
+    <value>深色模式</value>
+  </data>
+  <data name="AppearanceColorModeLightAccessibleName" xml:space="preserve">
+    <value>浅色模式</value>
+  </data>
+  <data name="AppearanceColorModeSystemAccessibleName" xml:space="preserve">
+    <value>跟随系统颜色模式</value>
+  </data>
+  <data name="AppearanceColorsHeading" xml:space="preserve">
+    <value>颜色</value>
+  </data>
+  <data name="AppearanceCompactButton" xml:space="preserve">
+    <value>紧凑</value>
+  </data>
+  <data name="AppearanceCompactDensityAccessibleName" xml:space="preserve">
+    <value>紧凑布局密度</value>
+  </data>
+  <data name="AppearanceContentGlass" xml:space="preserve">
+    <value>内容毛玻璃</value>
+  </data>
+  <data name="AppearanceContentOpaque" xml:space="preserve">
+    <value>内容不透明</value>
+  </data>
+  <data name="AppearanceContrastAccentWarning" xml:space="preserve">
+    <value>自定义强调色在某种颜色模式下可能难以辨认</value>
+  </data>
+  <data name="AppearanceContrastAnsiWarning" xml:space="preserve">
+    <value>{count, plural, other {有 # 个 ANSI 颜色与终端背景的对比度低于 4.5:1}}</value>
+  </data>
+  <data name="AppearanceContrastCursorWarning" xml:space="preserve">
+    <value>终端光标对比度为 {ratio}:1（建议至少 3:1）</value>
+  </data>
+  <data name="AppearanceContrastSelectedTextWarning" xml:space="preserve">
+    <value>所选终端文本对比度为 {ratio}:1（建议至少 4.5:1）</value>
+  </data>
+  <data name="AppearanceContrastSelectionEdgeWarning" xml:space="preserve">
+    <value>终端选区边缘对比度为 {ratio}:1（建议至少 3:1）</value>
+  </data>
+  <data name="AppearanceContrastTextWarning" xml:space="preserve">
+    <value>终端文本对比度为 {ratio}:1（建议至少 4.5:1）</value>
+  </data>
+  <data name="AppearanceContrastWarning" xml:space="preserve">
+    <value>对比度警告：{warnings}。</value>
+  </data>
+  <data name="AppearanceCornersUIHeading" xml:space="preserve">
+    <value>圆角与界面</value>
+  </data>
+  <data name="AppearanceCursorLabel" xml:space="preserve">
+    <value>光标</value>
+  </data>
+  <data name="AppearanceCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>自定义强调色</value>
+  </data>
+  <data name="AppearanceCustomColorLabel" xml:space="preserve">
+    <value>自定义颜色</value>
+  </data>
+  <data name="AppearanceCustomizeHowAppLooksDescription" xml:space="preserve">
+    <value>自定义应用的外观，包括配色方案、强调色和窗口样式。</value>
+  </data>
+  <data name="AppearanceDarkText" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="AppearanceDensityLabel" xml:space="preserve">
+    <value>布局密度</value>
+  </data>
+  <data name="AppearanceDensityTranslucencyHasBeenTooltip" xml:space="preserve">
+    <value>当前布局密度或半透明效果与该配置文件的默认值不同。</value>
+  </data>
+  <data name="AppearanceDiscardChangesButton" xml:space="preserve">
+    <value>放弃更改</value>
+  </data>
+  <data name="AppearanceDiscardChangesDetail" xml:space="preserve">
+    <value>部分外观更改无法保存。放弃更改将恢复上次保存的外观。</value>
+  </data>
+  <data name="AppearanceDiscardChangesHeading" xml:space="preserve">
+    <value>要放弃外观更改吗？</value>
+  </data>
+  <data name="AppearanceDiscardUnsavedAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>放弃未保存的外观更改</value>
+  </data>
+  <data name="AppearanceEffectiveAccentStatusAccessibleName" xml:space="preserve">
+    <value>当前生效的强调色状态</value>
+  </data>
+  <data name="AppearanceEffectiveAppearanceStatusAccessibleName" xml:space="preserve">
+    <value>当前生效的外观状态</value>
+  </data>
+  <data name="AppearanceEffectiveMaterialStatusAccessibleName" xml:space="preserve">
+    <value>当前生效的材质状态</value>
+  </data>
+  <data name="AppearanceEffectiveStatus" xml:space="preserve">
+    <value>当前生效：{profile} · {mode}</value>
+  </data>
+  <data name="AppearanceEffectiveStatusHighContrast" xml:space="preserve">
+    <value>当前生效：{profile} · {mode} · 高对比度</value>
+  </data>
+  <data name="AppearanceExportDialogTitle" xml:space="preserve">
+    <value>导出外观</value>
+  </data>
+  <data name="AppearanceExportFailed" xml:space="preserve">
+    <value>无法导出外观主题。</value>
+  </data>
+  <data name="AppearanceExportWaitForSave" xml:space="preserve">
+    <value>请等待外观保存完成，然后再导出。</value>
+  </data>
+  <data name="AppearanceExported" xml:space="preserve">
+    <value>已导出便携式外观主题。</value>
+  </data>
+  <data name="AppearanceFamilyLabel" xml:space="preserve">
+    <value>字体</value>
+  </data>
+  <data name="AppearanceFileInvalid" xml:space="preserve">
+    <value>此文件不是 Asura 外观主题文件，或者已损坏。</value>
+  </data>
+  <data name="AppearanceFileNoPermission" xml:space="preserve">
+    <value>Asura 没有权限打开该文件。</value>
+  </data>
+  <data name="AppearanceFileUnreadable" xml:space="preserve">
+    <value>无法读取外观主题。请检查该文件是否仍然存在，然后重试。</value>
+  </data>
+  <data name="AppearanceFineTuneTerminalPaletteDescription" xml:space="preserve">
+    <value>微调终端调色板并查看其 ANSI 颜色。</value>
+  </data>
+  <data name="AppearanceFollowSystemButton" xml:space="preserve">
+    <value>跟随系统</value>
+  </data>
+  <data name="AppearanceFollowSystemUsesSystemsDescription" xml:space="preserve">
+    <value>“跟随系统”将使用系统的文字大小。更改会立即生效。</value>
+  </data>
+  <data name="AppearanceFontFamilyInvalid" xml:space="preserve">
+    <value>请在同一行内输入字体名称。</value>
+  </data>
+  <data name="AppearanceFontHeading" xml:space="preserve">
+    <value>字体</value>
+  </data>
+  <data name="AppearanceFontSizeRange" xml:space="preserve">
+    <value>字体大小必须介于 6 到 96 磅之间。</value>
+  </data>
+  <data name="AppearanceForegroundLabel" xml:space="preserve">
+    <value>前景</value>
+  </data>
+  <data name="AppearanceGlassPanelsLabel" xml:space="preserve">
+    <value>毛玻璃面板</value>
+  </data>
+  <data name="AppearanceImportDialogTitle" xml:space="preserve">
+    <value>导入外观</value>
+  </data>
+  <data name="AppearanceLeftText" xml:space="preserve">
+    <value>左侧</value>
+  </data>
+  <data name="AppearanceLetDesktopShowThroughDescription" xml:space="preserve">
+    <value>使桌面内容也能透过面板显示，而不仅限于侧边栏和标题栏。</value>
+  </data>
+  <data name="AppearanceLightText" xml:space="preserve">
+    <value>浅色</value>
+  </data>
+  <data name="AppearanceLineHeightLabel" xml:space="preserve">
+    <value>行高</value>
+  </data>
+  <data name="AppearanceLineHeightLoose" xml:space="preserve">
+    <value>宽松</value>
+  </data>
+  <data name="AppearanceLineHeightRange" xml:space="preserve">
+    <value>行高必须介于 0.8 到 3 之间。</value>
+  </data>
+  <data name="AppearanceLineHeightTight" xml:space="preserve">
+    <value>紧凑</value>
+  </data>
+  <data name="AppearanceLiquidGlassUnavailable" xml:space="preserve">
+    <value>Liquid Glass 不可用；正在使用 macOS Classic</value>
+  </data>
+  <data name="AppearanceMaterialActive" xml:space="preserve">
+    <value>窗口材质：已启用 · {content}</value>
+  </data>
+  <data name="AppearanceMaterialGlassSidebar" xml:space="preserve">
+    <value>窗口材质：毛玻璃侧边栏和导航栏 · {content}</value>
+  </data>
+  <data name="AppearanceMaterialHighContrast" xml:space="preserve">
+    <value>窗口材质：不透明回退（高对比度）</value>
+  </data>
+  <data name="AppearanceMaterialOff" xml:space="preserve">
+    <value>窗口材质：关闭</value>
+  </data>
+  <data name="AppearanceMaterialReducedTransparency" xml:space="preserve">
+    <value>窗口材质：不透明回退（降低透明度）</value>
+  </data>
+  <data name="AppearanceMaterialUnsupported" xml:space="preserve">
+    <value>窗口材质：不透明回退（当前系统不支持）</value>
+  </data>
+  <data name="AppearanceModeMatchSystem" xml:space="preserve">
+    <value>匹配系统</value>
+  </data>
+  <data name="AppearanceModeSummary" xml:space="preserve">
+    <value>模式：{mode}</value>
+  </data>
+  <data name="AppearanceNoTerminalProfile" xml:space="preserve">
+    <value>没有可预览的终端配置文件。</value>
+  </data>
+  <data name="AppearanceNormalButton" xml:space="preserve">
+    <value>标准</value>
+  </data>
+  <data name="AppearanceNormalDensityAccessibleName" xml:space="preserve">
+    <value>标准布局密度</value>
+  </data>
+  <data name="AppearanceOffLeavesMaterialsOwnDescription" xml:space="preserve">
+    <value>关闭时会保留材质自身的半透明效果。开启后会在其上方绘制窗口颜色：数值越低，透出的桌面内容越多；设为最大时，它看起来更像是面板周围的边框，而非玻璃效果。</value>
+  </data>
+  <data name="AppearanceOpacityClear" xml:space="preserve">
+    <value>全透明</value>
+  </data>
+  <data name="AppearanceOpacityOpaque" xml:space="preserve">
+    <value>不透明</value>
+  </data>
+  <data name="AppearanceOverrideBackgroundOpacityAccessibleName" xml:space="preserve">
+    <value>覆盖背景不透明度</value>
+  </data>
+  <data name="AppearanceOverrideSystemAppearanceAccessibleName" xml:space="preserve">
+    <value>覆盖系统外观</value>
+  </data>
+  <data name="AppearancePaddingSpacingCornerRoundingDescription" xml:space="preserve">
+    <value>整个界面的内边距、间距与圆角半径。</value>
+  </data>
+  <data name="AppearancePaletteLabel" xml:space="preserve">
+    <value>调色板</value>
+  </data>
+  <data name="AppearancePickCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>选取自定义强调色</value>
+  </data>
+  <data name="AppearancePickPresetStartCustomDescription" xml:space="preserve">
+    <value>选择一个预设或从自定义调色板开始。更改会立即应用于所有终端。</value>
+  </data>
+  <data name="AppearancePickTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>选取终端背景颜色</value>
+  </data>
+  <data name="AppearancePickTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>选取终端光标颜色</value>
+  </data>
+  <data name="AppearancePickTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>选取终端前景颜色</value>
+  </data>
+  <data name="AppearancePickTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>选取终端选区颜色</value>
+  </data>
+  <data name="AppearancePlatformProfileLabel" xml:space="preserve">
+    <value>平台配置文件</value>
+  </data>
+  <data name="AppearancePlatformSummary" xml:space="preserve">
+    <value>平台：{platform}</value>
+  </data>
+  <data name="AppearancePreviewFailed" xml:space="preserve">
+    <value>无法预览这些设置。请检查数值后重试。</value>
+  </data>
+  <data name="AppearancePreviewHeading" xml:space="preserve">
+    <value>预览</value>
+  </data>
+  <data name="AppearancePreviewInUse" xml:space="preserve">
+    <value>另一个窗口正在编辑外观。请先应用或取消该预览，然后再在此处编辑。</value>
+  </data>
+  <data name="AppearanceProfileMacOsClassic" xml:space="preserve">
+    <value>macOS Classic</value>
+  </data>
+  <data name="AppearanceProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS Liquid Glass</value>
+  </data>
+  <data name="AppearanceProfileSettingsChangedAccessibleName" xml:space="preserve">
+    <value>配置文件设置已更改</value>
+  </data>
+  <data name="AppearancePutsBackTerminalPaletteHelpText" xml:space="preserve">
+    <value>恢复打开此页面时的终端调色板和字体。</value>
+  </data>
+  <data name="AppearanceResetAppDefaultsButton" xml:space="preserve">
+    <value>重置应用默认设置</value>
+  </data>
+  <data name="AppearanceResetApplicationAppearanceDefaultsAccessibleName" xml:space="preserve">
+    <value>将应用外观重置为默认值</value>
+  </data>
+  <data name="AppearanceRetrySavingAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>重试保存外观更改</value>
+  </data>
+  <data name="AppearanceRevertButton" xml:space="preserve">
+    <value>还原</value>
+  </data>
+  <data name="AppearanceRevertTerminalPaletteFontAccessibleName" xml:space="preserve">
+    <value>还原终端调色板和字体</value>
+  </data>
+  <data name="AppearanceRightText" xml:space="preserve">
+    <value>右侧</value>
+  </data>
+  <data name="AppearanceSampleAccentColorScreenAccessibleName" xml:space="preserve">
+    <value>从屏幕吸取强调色</value>
+  </data>
+  <data name="AppearanceSampleColorHint" xml:space="preserve">
+    <value>点击任意位置以吸取{field}颜色 · 按 Esc 取消</value>
+  </data>
+  <data name="AppearanceSampleColorScreenTooltip" xml:space="preserve">
+    <value>从屏幕吸取颜色</value>
+  </data>
+  <data name="AppearanceSampleColorWindowTooltip" xml:space="preserve">
+    <value>从窗口吸取颜色</value>
+  </data>
+  <data name="AppearanceSampleTerminalBackgroundColorWindowAccessibleName" xml:space="preserve">
+    <value>从窗口吸取终端背景颜色</value>
+  </data>
+  <data name="AppearanceSampleTerminalCursorColorWindowAccessibleName" xml:space="preserve">
+    <value>从窗口吸取终端光标颜色</value>
+  </data>
+  <data name="AppearanceSampleTerminalForegroundColorWindowAccessibleName" xml:space="preserve">
+    <value>从窗口吸取终端前景颜色</value>
+  </data>
+  <data name="AppearanceSampleTerminalSelectionColorWindowAccessibleName" xml:space="preserve">
+    <value>从窗口吸取终端选区颜色</value>
+  </data>
+  <data name="AppearanceSaveCanceled" xml:space="preserve">
+    <value>已取消保存外观更改。</value>
+  </data>
+  <data name="AppearanceSaveChangesFailed" xml:space="preserve">
+    <value>Asura 无法保存外观更改。请重试。</value>
+  </data>
+  <data name="AppearanceSaveFailed" xml:space="preserve">
+    <value>无法保存外观。请检查数值后重试。</value>
+  </data>
+  <data name="AppearanceSaved" xml:space="preserve">
+    <value>外观已保存。</value>
+  </data>
+  <data name="AppearanceSavedAppearanceHeading" xml:space="preserve">
+    <value>已保存的外观</value>
+  </data>
+  <data name="AppearanceSavedConnectionsText" xml:space="preserve">
+    <value>已保存的连接</value>
+  </data>
+  <data name="AppearanceSavedProfileShellRendersDescription" xml:space="preserve">
+    <value>当前 Shell 渲染出的已保存配置文件效果。</value>
+  </data>
+  <data name="AppearanceSavedRestored" xml:space="preserve">
+    <value>已恢复上次保存的外观。</value>
+  </data>
+  <data name="AppearanceScaleApplicationTextAcrossDescription" xml:space="preserve">
+    <value>缩放所有 Asura 窗口中的应用文字大小。</value>
+  </data>
+  <data name="AppearanceScreensText" xml:space="preserve">
+    <value>屏幕</value>
+  </data>
+  <data name="AppearanceScrollbackRange" xml:space="preserve">
+    <value>回滚行数必须介于 0 到 10,000,000 行之间。</value>
+  </data>
+  <data name="AppearanceSelectionLabel" xml:space="preserve">
+    <value>选区</value>
+  </data>
+  <data name="AppearanceSetBackgroundOpacityLabel" xml:space="preserve">
+    <value>设置背景不透明度</value>
+  </data>
+  <data name="AppearanceSettingsText" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="AppearanceShowDesktopThroughWindowsDescription" xml:space="preserve">
+    <value>透过窗口的侧边栏和标题栏显示桌面。</value>
+  </data>
+  <data name="AppearanceShowTabBarLabel" xml:space="preserve">
+    <value>显示标签栏</value>
+  </data>
+  <data name="AppearanceShowWorkspacesPanelLabel" xml:space="preserve">
+    <value>显示工作区面板</value>
+  </data>
+  <data name="AppearanceSizeLabel" xml:space="preserve">
+    <value>大小</value>
+  </data>
+  <data name="AppearanceSourceLabel" xml:space="preserve">
+    <value>来源</value>
+  </data>
+  <data name="AppearanceSpaciousButton" xml:space="preserve">
+    <value>宽松</value>
+  </data>
+  <data name="AppearanceSpaciousDensityAccessibleName" xml:space="preserve">
+    <value>宽松布局密度</value>
+  </data>
+  <data name="AppearanceSystemText" xml:space="preserve">
+    <value>跟随系统</value>
+  </data>
+  <data name="AppearanceTabPlacementLabel" xml:space="preserve">
+    <value>标签栏位置</value>
+  </data>
+  <data name="AppearanceTabStripBottomAccessibleName" xml:space="preserve">
+    <value>标签栏位于底部</value>
+  </data>
+  <data name="AppearanceTabStripOnLeftAccessibleName" xml:space="preserve">
+    <value>标签栏位于左侧</value>
+  </data>
+  <data name="AppearanceTabStripOnRightAccessibleName" xml:space="preserve">
+    <value>标签栏位于右侧</value>
+  </data>
+  <data name="AppearanceTabStripTopAccessibleName" xml:space="preserve">
+    <value>标签栏位于顶部</value>
+  </data>
+  <data name="AppearanceTabsWorkspacesHeading" xml:space="preserve">
+    <value>标签页与工作区</value>
+  </data>
+  <data name="AppearanceTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>终端背景颜色</value>
+  </data>
+  <data name="AppearanceTerminalContrastStatusAccessibleName" xml:space="preserve">
+    <value>终端对比度状态</value>
+  </data>
+  <data name="AppearanceTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>终端光标颜色</value>
+  </data>
+  <data name="AppearanceTerminalFontFamilyAccessibleName" xml:space="preserve">
+    <value>终端字体</value>
+  </data>
+  <data name="AppearanceTerminalFontSizeAccessibleName" xml:space="preserve">
+    <value>终端字体大小</value>
+  </data>
+  <data name="AppearanceTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>终端前景颜色</value>
+  </data>
+  <data name="AppearanceTerminalLineHeightAccessibleName" xml:space="preserve">
+    <value>终端行高</value>
+  </data>
+  <data name="AppearanceTerminalPaletteHeading" xml:space="preserve">
+    <value>终端调色板</value>
+  </data>
+  <data name="AppearanceTerminalProfilesTypefaceSizeDescription" xml:space="preserve">
+    <value>终端配置文件的字体、字号和行高。</value>
+  </data>
+  <data name="AppearanceTerminalSaveFailed" xml:space="preserve">
+    <value>无法保存终端外观。</value>
+  </data>
+  <data name="AppearanceTerminalSaveRefused" xml:space="preserve">
+    <value>Asura 无法保存终端外观。请检查字体、字号和颜色，然后重试。</value>
+  </data>
+  <data name="AppearanceTerminalSavesAutomatically" xml:space="preserve">
+    <value>终端外观会自动保存。“还原”会恢复打开此页面时的调色板和字体。</value>
+  </data>
+  <data name="AppearanceTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>终端选区颜色</value>
+  </data>
+  <data name="AppearanceTextScaleFollowHost" xml:space="preserve">
+    <value>跟随系统</value>
+  </data>
+  <data name="AppearanceTextSizeRange" xml:space="preserve">
+    <value>文字大小必须介于 50% 到 400% 之间。</value>
+  </data>
+  <data name="AppearanceTextSizeSummary" xml:space="preserve">
+    <value>文字大小：{size}</value>
+  </data>
+  <data name="AppearanceThemeFileType" xml:space="preserve">
+    <value>Asura 外观主题</value>
+  </data>
+  <data name="AppearanceThemeHeading" xml:space="preserve">
+    <value>主题</value>
+  </data>
+  <data name="AppearanceTopText" xml:space="preserve">
+    <value>顶部</value>
+  </data>
+  <data name="AppearanceTranslucencyLabel" xml:space="preserve">
+    <value>半透明效果</value>
+  </data>
+  <data name="AppearanceTranslucentTerminalBackgroundLabel" xml:space="preserve">
+    <value>半透明终端背景</value>
+  </data>
+  <data name="AppearanceTryAgainButton" xml:space="preserve">
+    <value>重试</value>
+  </data>
+  <data name="AppearanceTypographyHeading" xml:space="preserve">
+    <value>排版</value>
+  </data>
+  <data name="AppearanceUsePaletteAccessibleName" xml:space="preserve">
+    <value>使用 {name} 调色板</value>
+  </data>
+  <data name="AppearanceWhereInterfaceAccentComesDescription" xml:space="preserve">
+    <value>界面强调色的来源。</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription" xml:space="preserve">
+    <value>标签栏的位置，以及工作区面板的排列方式。</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription2" xml:space="preserve">
+    <value>标签栏的位置</value>
+  </data>
+  <data name="AppearanceWhichEdgeWorkspacesPanelDescription" xml:space="preserve">
+    <value>工作区面板靠哪一侧停靠</value>
+  </data>
+  <data name="AppearanceWhichSystemsLookMatchDescription" xml:space="preserve">
+    <value>匹配哪种系统的外观风格：窗口控件、圆角半径和布局密度。</value>
+  </data>
+  <data name="AppearanceWindowCornersDensityInterfaceBehaviorDescription" xml:space="preserve">
+    <value>窗口圆角、布局密度和界面行为。</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnLeftAccessibleName" xml:space="preserve">
+    <value>工作区面板位于左侧</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnRightAccessibleName" xml:space="preserve">
+    <value>工作区面板位于右侧</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelPlacementLabel" xml:space="preserve">
+    <value>工作区面板位置</value>
+  </data>
+  <data name="ArtifactCount" xml:space="preserve">
+    <value>{count, plural, other {# 个文件}}</value>
+  </data>
+  <data name="BrowserAddBrowserProfileAccessibleName" xml:space="preserve">
+    <value>添加浏览器配置文件</value>
+  </data>
+  <data name="BrowserAddPersistentBrowserProfileAccessibleName" xml:space="preserve">
+    <value>添加持久浏览器配置文件</value>
+  </data>
+  <data name="BrowserAddPersistentButton" xml:space="preserve">
+    <value>添加持久配置</value>
+  </data>
+  <data name="BrowserAddPrivateButton" xml:space="preserve">
+    <value>添加隐私配置</value>
+  </data>
+  <data name="BrowserAddPrivateSessionBrowserProfileAccessibleName" xml:space="preserve">
+    <value>添加隐私会话浏览器配置文件</value>
+  </data>
+  <data name="BrowserAddProfileTooltip" xml:space="preserve">
+    <value>添加配置文件…</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationHostAccessibleName" xml:space="preserve">
+    <value>浏览器 HTTP 身份验证主机</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationNetworkRouteAccessibleName" xml:space="preserve">
+    <value>浏览器 HTTP 身份验证网络路由</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPasswordAccessibleName" xml:space="preserve">
+    <value>浏览器 HTTP 身份验证密码</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPortAccessibleName" xml:space="preserve">
+    <value>浏览器 HTTP 身份验证端口</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationProtocolAccessibleName" xml:space="preserve">
+    <value>浏览器 HTTP 身份验证协议</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationRealmAccessibleName" xml:space="preserve">
+    <value>浏览器 HTTP 身份验证域</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationSchemeAccessibleName" xml:space="preserve">
+    <value>浏览器 HTTP 身份验证方案</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationUsernameAccessibleName" xml:space="preserve">
+    <value>浏览器 HTTP 身份验证用户名</value>
+  </data>
+  <data name="BrowserBrowsingDataHeading" xml:space="preserve">
+    <value>浏览数据</value>
+  </data>
+  <data name="BrowserCancelBrowserProfileClearingAccessibleName" xml:space="preserve">
+    <value>取消清除浏览器配置文件</value>
+  </data>
+  <data name="BrowserClearCookiesButton" xml:space="preserve">
+    <value>清除 Cookie</value>
+  </data>
+  <data name="BrowserClearCookiesHTTPAuthenticationDescription" xml:space="preserve">
+    <value>单独清除所选配置文件的 Cookie 或 HTTP 身份验证。如需重置其全部数据，请先关闭所有正在使用该配置文件的浏览器面板。下载已被阻止，且清除操作绝不会影响您的个人文件。</value>
+  </data>
+  <data name="BrowserClearCookiesSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>清除所选浏览器配置文件的 Cookie</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationButton" xml:space="preserve">
+    <value>清除 HTTP 身份验证</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationSelectedAccessibleName" xml:space="preserve">
+    <value>清除所选浏览器配置文件的 HTTP 身份验证</value>
+  </data>
+  <data name="BrowserConnectThroughLabel" xml:space="preserve">
+    <value>连接路径</value>
+  </data>
+  <data name="BrowserDefaultBrowserProfileSharingAccessibleName" xml:space="preserve">
+    <value>默认浏览器配置文件共享</value>
+  </data>
+  <data name="BrowserDefaultNamedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>默认命名浏览器配置文件</value>
+  </data>
+  <data name="BrowserDefaultNamedProfileLabel" xml:space="preserve">
+    <value>默认命名配置文件</value>
+  </data>
+  <data name="BrowserDefaultProfileSharingLabel" xml:space="preserve">
+    <value>默认配置文件共享</value>
+  </data>
+  <data name="BrowserDefaultsHeading" xml:space="preserve">
+    <value>默认设置</value>
+  </data>
+  <data name="BrowserDeleteMenuItem" xml:space="preserve">
+    <value>删除…</value>
+  </data>
+  <data name="BrowserDeleteProfileTooltip" xml:space="preserve">
+    <value>删除配置文件…</value>
+  </data>
+  <data name="BrowserDeleteSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>删除所选浏览器配置文件</value>
+  </data>
+  <data name="BrowserDetachButton" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="BrowserDetachSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>移除所选浏览器配置文件的 HTTP 身份验证</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationDetail" xml:space="preserve">
+    <value>您为此浏览器配置文件输入的 HTTP 身份验证尚未保存。如果放弃更改，该配置文件将保留原有的身份验证设置。</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationHeading" xml:space="preserve">
+    <value>要放弃 HTTP 身份验证更改吗？</value>
+  </data>
+  <data name="BrowserDiscardedWhenPanelClosesTooltip" xml:space="preserve">
+    <value>面板关闭时即丢弃</value>
+  </data>
+  <data name="BrowserEnableProfileAccessibleName" xml:space="preserve">
+    <value>启用浏览器配置文件 {name}</value>
+  </data>
+  <data name="BrowserHTTPAuthenticationHeading" xml:space="preserve">
+    <value>HTTP 身份验证</value>
+  </data>
+  <data name="BrowserHttpAuthenticationDescription" xml:space="preserve">
+    <value>为所选配置文件自动响应通过指定路径访问的单一站点的 Basic 或 Digest 登录请求。密码保存在 {store} 中。</value>
+  </data>
+  <data name="BrowserKeptBetweenRunsEncryptedTooltip" xml:space="preserve">
+    <value>在多次运行之间保留，Asura 退出时加密存储</value>
+  </data>
+  <data name="BrowserLeavePasswordEmptyKeepText" xml:space="preserve">
+    <value>将密码留空可保留已存储的密码。内置配置文件无法存储身份验证信息。已打开的浏览器面板会一直保持启动时的配置文件设置，直到面板关闭。</value>
+  </data>
+  <data name="BrowserManageBrowserProfilesPersistentDescription" xml:space="preserve">
+    <value>管理浏览器配置文件。持久配置文件会在多次运行之间将 Cookie、站点存储、缓存和历史记录保存在加密存储中。权限请求和下载均被阻止。</value>
+  </data>
+  <data name="BrowserNamedBrowserProfilesAccessibleName" xml:space="preserve">
+    <value>命名浏览器配置文件</value>
+  </data>
+  <data name="BrowserNamedProfilesHeading" xml:space="preserve">
+    <value>命名配置文件</value>
+  </data>
+  <data name="BrowserNewBrowserProfileNameAccessibleName" xml:space="preserve">
+    <value>新建浏览器配置文件名称</value>
+  </data>
+  <data name="BrowserNewProfileNameWatermark" xml:space="preserve">
+    <value>新配置文件名称</value>
+  </data>
+  <data name="BrowserOperationsWatermark" xml:space="preserve">
+    <value>运维</value>
+  </data>
+  <data name="BrowserPersistentProfilesEncryptedWhenDescription" xml:space="preserve">
+    <value>持久配置文件会在 Asura 退出时加密，并在下次打开时恢复。隐私配置文件会在其面板关闭时丢弃。请在下方选择一个配置文件以管理其身份验证和已保存数据。</value>
+  </data>
+  <data name="BrowserPersistentProfilesKeepCookiesDescription" xml:space="preserve">
+    <value>持久配置文件会在多次运行之间将 Cookie、站点存储、缓存和历史记录保存在加密存储中。权限请求和下载均被阻止。</value>
+  </data>
+  <data name="BrowserProfileNameLabel" xml:space="preserve">
+    <value>配置文件名称</value>
+  </data>
+  <data name="BrowserProtocolLabel" xml:space="preserve">
+    <value>协议</value>
+  </data>
+  <data name="BrowserRealmOptionalLabel" xml:space="preserve">
+    <value>域（可选）</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingLeaveHelpText" xml:space="preserve">
+    <value>绑定时必填；留空可保留已存储的密码。</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingWatermark" xml:space="preserve">
+    <value>绑定时必填</value>
+  </data>
+  <data name="BrowserResetAllDataButton" xml:space="preserve">
+    <value>重置全部数据</value>
+  </data>
+  <data name="BrowserResetAllDataSelectedAccessibleName" xml:space="preserve">
+    <value>重置所选浏览器配置文件的全部数据</value>
+  </data>
+  <data name="BrowserSaveAuthenticationButton" xml:space="preserve">
+    <value>保存身份验证</value>
+  </data>
+  <data name="BrowserSaveSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>保存所选浏览器配置文件的 HTTP 身份验证</value>
+  </data>
+  <data name="BrowserSavedDataLabel" xml:space="preserve">
+    <value>已保存的数据</value>
+  </data>
+  <data name="BrowserSchemeLabel" xml:space="preserve">
+    <value>方案</value>
+  </data>
+  <data name="BrowserUsedNewBrowserPanelsDescription" xml:space="preserve">
+    <value>供新的浏览器面板使用。如果已停用或缺失，面板会提示该状态，而不会改用其他配置文件。</value>
+  </data>
+  <data name="BrowserWhetherBrowserPanelsUseDescription" xml:space="preserve">
+    <value>使用内置“默认”配置文件的浏览器面板是在所有工作区之间共享同一会话，还是为每个工作区保留独立会话。</value>
+  </data>
+  <data name="ClearedSnapshots" xml:space="preserve">
+    <value>{count, plural, other {已清除 # 个快照。}}</value>
+  </data>
+  <data name="ConflictCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {无冲突} other {# 个冲突}}</value>
+  </data>
+  <data name="ConnectionsAddConnectionAccessibleName" xml:space="preserve">
+    <value>添加连接</value>
+  </data>
+  <data name="ConnectionsAddConnectionReachServerDescription" xml:space="preserve">
+    <value>添加连接以访问服务器、集群、数据库或远程文件。</value>
+  </data>
+  <data name="ConnectionsAddConnectionTooltip" xml:space="preserve">
+    <value>添加连接…</value>
+  </data>
+  <data name="ConnectionsCredentialsStayIn" xml:space="preserve">
+    <value>已保存连接的凭据将存储在 {store} 中。</value>
+  </data>
+  <data name="ConnectionsDeleteConnectionTooltip" xml:space="preserve">
+    <value>删除连接</value>
+  </data>
+  <data name="ConnectionsDeleteSelectedConnectionAccessibleName" xml:space="preserve">
+    <value>删除所选连接</value>
+  </data>
+  <data name="ConnectionsEditConnectionAccessibleName" xml:space="preserve">
+    <value>编辑连接 {name}</value>
+  </data>
+  <data name="ConnectionsFilterConnectionsWatermark" xml:space="preserve">
+    <value>筛选连接</value>
+  </data>
+  <data name="ConnectionsFilterSavedConnectionsAccessibleName" xml:space="preserve">
+    <value>筛选已保存的连接</value>
+  </data>
+  <data name="ConnectionsManageSavedTerminalFileDescription" xml:space="preserve">
+    <value>管理您已保存的终端、文件、数据库和 Kubernetes 连接。</value>
+  </data>
+  <data name="ConnectionsMoveWorkspaceMenuItem" xml:space="preserve">
+    <value>移至工作区</value>
+  </data>
+  <data name="ConnectionsNoMatchesHeading" xml:space="preserve">
+    <value>无匹配项</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionMatchesFilterDescription" xml:space="preserve">
+    <value>没有符合筛选条件的已保存连接。</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionsHeading" xml:space="preserve">
+    <value>无已保存的连接</value>
+  </data>
+  <data name="ConnectionsSavedConnectionsHeading" xml:space="preserve">
+    <value>已保存的连接</value>
+  </data>
+  <data name="ConnectionsSharedAllWorkspacesAnyDescription" xml:space="preserve">
+    <value>由所有工作区共享：任意工作区都可在标签页或面板中打开这些连接。</value>
+  </data>
+  <data name="ConnectionsTheseKeepConnectionsOnlyDescription" xml:space="preserve">
+    <value>这些工作区保留各自独立的连接。请打开工作区设置进行查看。</value>
+  </data>
+  <data name="ConnectionsWorkspacesTheirOwnConnectionsLabel" xml:space="preserve">
+    <value>拥有独立连接的工作区</value>
+  </data>
+  <data name="DataCurrentSessionHistoryPrivacyAccessibleName" xml:space="preserve">
+    <value>当前会话历史记录隐私设置</value>
+  </data>
+  <data name="DataExportSupportInformationWithoutDescription" xml:space="preserve">
+    <value>导出技术支持信息，其中不包含终端内容、命令、凭据或环境变量值。</value>
+  </data>
+  <data name="DataGettingStartedLocalPrivacyLabel" xml:space="preserve">
+    <value>入门引导与本地隐私</value>
+  </data>
+  <data name="DataOpenSessionHistoryPrivacyControlsAccessibleName" xml:space="preserve">
+    <value>打开会话历史记录隐私控制</value>
+  </data>
+  <data name="DataReviewGettingStartedSetupAccessibleName" xml:space="preserve">
+    <value>查看入门引导设置</value>
+  </data>
+  <data name="DataReviewSetupButton" xml:space="preserve">
+    <value>查看设置…</value>
+  </data>
+  <data name="DataReviewSetupImportExportDescription" xml:space="preserve">
+    <value>查看初始设置、导入或导出设置，并管理会话历史记录保留策略。</value>
+  </data>
+  <data name="DataSessionHistoryButton" xml:space="preserve">
+    <value>会话历史记录</value>
+  </data>
+  <data name="DataSetupPrivacyHeading" xml:space="preserve">
+    <value>设置与隐私</value>
+  </data>
+  <data name="DiagnosticsActionUnavailable" xml:space="preserve">
+    <value>此操作在此电脑上不可用。</value>
+  </data>
+  <data name="DiagnosticsBundleActionCanceled" xml:space="preserve">
+    <value>诊断包操作已取消。</value>
+  </data>
+  <data name="DiagnosticsBundleCreated" xml:space="preserve">
+    <value>已创建诊断包 {name}。</value>
+  </data>
+  <data name="DiagnosticsBundleFileType" xml:space="preserve">
+    <value>Asura 诊断包</value>
+  </data>
+  <data name="DiagnosticsCancelDiagnosticsExportAccessibleName" xml:space="preserve">
+    <value>取消导出诊断信息</value>
+  </data>
+  <data name="DiagnosticsChooseDetailMessage" xml:space="preserve">
+    <value>选择要包含的符合条件的诊断详细信息级别。机密信息过滤始终强制启用。</value>
+  </data>
+  <data name="DiagnosticsCollecting" xml:space="preserve">
+    <value>正在收集所选诊断信息。</value>
+  </data>
+  <data name="DiagnosticsCompleteSaveDialog" xml:space="preserve">
+    <value>请完成或关闭系统保存对话框以继续。</value>
+  </data>
+  <data name="DiagnosticsCreateBundleButton" xml:space="preserve">
+    <value>创建诊断包…</value>
+  </data>
+  <data name="DiagnosticsCreateDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>创建诊断包</value>
+  </data>
+  <data name="DiagnosticsCreateFailed" xml:space="preserve">
+    <value>Asura 无法创建诊断文件。请重试。</value>
+  </data>
+  <data name="DiagnosticsCreateFailedNothingShared" xml:space="preserve">
+    <value>Asura 无法创建诊断文件。未共享任何诊断详细信息。请重试。</value>
+  </data>
+  <data name="DiagnosticsCreateSupportArchiveAfterDescription" xml:space="preserve">
+    <value>查看所含内容后创建支持归档包。</value>
+  </data>
+  <data name="DiagnosticsDestinationUnavailable" xml:space="preserve">
+    <value>所选诊断保存位置不可用或不可写。</value>
+  </data>
+  <data name="DiagnosticsDiagnosticDetailLabel" xml:space="preserve">
+    <value>诊断详细信息</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsBundleHeading" xml:space="preserve">
+    <value>诊断包</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsDetailRedactionLevelAccessibleName" xml:space="preserve">
+    <value>诊断详细信息和脱敏级别</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsExportProgressAccessibleName" xml:space="preserve">
+    <value>诊断信息导出进度</value>
+  </data>
+  <data name="DiagnosticsExportCanceled" xml:space="preserve">
+    <value>已取消导出诊断信息。</value>
+  </data>
+  <data name="DiagnosticsExportDialogTitle" xml:space="preserve">
+    <value>导出诊断信息</value>
+  </data>
+  <data name="DiagnosticsFullDescription" xml:space="preserve">
+    <value>包含符合条件的应用日志和崩溃报告；仍会强制执行机密信息过滤。</value>
+  </data>
+  <data name="DiagnosticsFullOption" xml:space="preserve">
+    <value>完整诊断</value>
+  </data>
+  <data name="DiagnosticsInvalidRequest" xml:space="preserve">
+    <value>诊断源生成了无效的导出请求。</value>
+  </data>
+  <data name="DiagnosticsLastExportedBundleHeading" xml:space="preserve">
+    <value>上次导出的诊断包</value>
+  </data>
+  <data name="DiagnosticsOpenLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>打开上次的诊断包</value>
+  </data>
+  <data name="DiagnosticsOpenedBundle" xml:space="preserve">
+    <value>已打开上次的诊断包。</value>
+  </data>
+  <data name="DiagnosticsReceiptSummary" xml:space="preserve">
+    <value>{artifacts} · {size} 归档</value>
+  </data>
+  <data name="DiagnosticsRevealLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>在文件管理器中显示上次的诊断包</value>
+  </data>
+  <data name="DiagnosticsRevealedBundle" xml:space="preserve">
+    <value>已在文件管理器中显示上次的诊断包。</value>
+  </data>
+  <data name="DiagnosticsSafeOnlyMessage" xml:space="preserve">
+    <value>此安装仅支持安全摘要导出。机密信息过滤始终强制启用。</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryDescription" xml:space="preserve">
+    <value>仅导出组件状态和性能摘要，包含最少的诊断详细信息。</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryOption" xml:space="preserve">
+    <value>安全摘要</value>
+  </data>
+  <data name="DiagnosticsSecretsNeverIncludedTitle" xml:space="preserve">
+    <value>绝不包含机密信息</value>
+  </data>
+  <data name="DiagnosticsShowFailed" xml:space="preserve">
+    <value>Asura 无法显示诊断文件。请前往您选择的文件夹中查找。</value>
+  </data>
+  <data name="DiagnosticsShowFolderButton" xml:space="preserve">
+    <value>在文件夹中显示</value>
+  </data>
+  <data name="DiagnosticsStatusAccessibleName" xml:space="preserve">
+    <value>诊断信息导出状态</value>
+  </data>
+  <data name="DiagnosticsStatusCanceled" xml:space="preserve">
+    <value>已取消</value>
+  </data>
+  <data name="DiagnosticsStatusChoosing" xml:space="preserve">
+    <value>正在选择</value>
+  </data>
+  <data name="DiagnosticsStatusCollecting" xml:space="preserve">
+    <value>正在收集</value>
+  </data>
+  <data name="DiagnosticsStatusCreated" xml:space="preserve">
+    <value>已创建</value>
+  </data>
+  <data name="DiagnosticsStatusError" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="DiagnosticsStatusExporting" xml:space="preserve">
+    <value>正在导出</value>
+  </data>
+  <data name="DiagnosticsStatusWithMessageAccessibleName" xml:space="preserve">
+    <value>诊断信息导出状态：{message}</value>
+  </data>
+  <data name="DiagnosticsTerminalContentsCommandsCredentialsFootnote" xml:space="preserve">
+    <value>终端内容、命令、凭据、环境变量值及其他机密信息绝不会被添加到诊断包中。</value>
+  </data>
+  <data name="DiagnosticsTooLarge" xml:space="preserve">
+    <value>所选诊断信息超出安全导出大小限制。</value>
+  </data>
+  <data name="DiagnosticsUnsafeContent" xml:space="preserve">
+    <value>导出已停止，因为诊断信息未通过强制安全审查。</value>
+  </data>
+  <data name="DiagnosticsWritingBundle" xml:space="preserve">
+    <value>正在审查并写入诊断包。</value>
+  </data>
+  <data name="ExportSessionHistoryTitle" xml:space="preserve">
+    <value>{count, plural, other {导出会话历史记录（# 个会话）}}</value>
+  </data>
+  <data name="FailedSequenceBehaviorDiscardAndShowHint" xml:space="preserve">
+    <value>丢弃并显示提示</value>
+  </data>
+  <data name="FailedSequenceBehaviorPassThrough" xml:space="preserve">
+    <value>直接透传</value>
+  </data>
+  <data name="FileCount" xml:space="preserve">
+    <value>{count, plural, other {# 个文件}}</value>
+  </data>
+  <data name="FilesAutoLoadPreviewThresholdMegabytesAccessibleName" xml:space="preserve">
+    <value>自动加载预览阈值（MB）</value>
+  </data>
+  <data name="FilesAutoLoadPreviewsUpLabel" xml:space="preserve">
+    <value>自动加载预览上限</value>
+  </data>
+  <data name="FilesChooseHowRemoteFilesDescription" xml:space="preserve">
+    <value>选择远程文件的预览和缓存方式。文件连接位于“连接”页面。</value>
+  </data>
+  <data name="FilesClearCacheButton" xml:space="preserve">
+    <value>清除缓存</value>
+  </data>
+  <data name="FilesClearPreviewCacheAccessibleName" xml:space="preserve">
+    <value>清除预览缓存</value>
+  </data>
+  <data name="FilesKeepDownloadedPreviewsBetweenRunsLabel" xml:space="preserve">
+    <value>在各次运行之间保留已下载的预览</value>
+  </data>
+  <data name="FilesMBText" xml:space="preserve">
+    <value>MB</value>
+  </data>
+  <data name="FilesMostDiskPreviewCacheDescription" xml:space="preserve">
+    <value>预览缓存最多可占用的磁盘空间。缓存满时，系统会优先删除最久未查看的副本。此设置仅限制缓存大小，不会阻止预览。</value>
+  </data>
+  <data name="FilesPreviewCacheLabel" xml:space="preserve">
+    <value>预览缓存</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitLabel" xml:space="preserve">
+    <value>预览缓存大小上限</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitMegabytesAccessibleName" xml:space="preserve">
+    <value>预览缓存大小上限（单位：MB）</value>
+  </data>
+  <data name="FilesRemotePreviewsHeading" xml:space="preserve">
+    <value>远程预览</value>
+  </data>
+  <data name="FilesSelectingRemoteFileDownloadsDescription" xml:space="preserve">
+    <value>选中远程文件时会将其下载以供预览。不超过此大小的文件会在选中时立即获取；更大的文件则会显示下载操作，避免在浏览列表时消耗不必要的流量。本地文件不受影响，不会触发任何下载。</value>
+  </data>
+  <data name="FilesWhenOnDownloadedFilesDescription" xml:space="preserve">
+    <value>开启后，已下载的文件会保留在磁盘上，即使重启后也能立即再次打开。关闭后，预览仅在 Asura 运行期间保存在内存或加密文件中，并在退出时删除。如果 Asura 意外退出，残留的副本也无法读取。</value>
+  </data>
+  <data name="FormatSample" xml:space="preserve">
+    <value>{date} · {time} · {number} · {size}</value>
+  </data>
+  <data name="FormatSampleName" xml:space="preserve">
+    <value>格式示例</value>
+  </data>
+  <data name="IconPickerAllText" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="IconPickerFilterIconsWatermark" xml:space="preserve">
+    <value>筛选图标</value>
+  </data>
+  <data name="IconPickerIconCount" xml:space="preserve">
+    <value>{count, plural, other {# 个图标}}</value>
+  </data>
+  <data name="IconPickerNoMatches" xml:space="preserve">
+    <value>没有匹配该搜索条件的图标。</value>
+  </data>
+  <data name="IconPickerPickOrNarrow" xml:space="preserve">
+    <value>请选择一个图标，或缩小搜索范围。</value>
+  </data>
+  <data name="IconPickerSearchForMore" xml:space="preserve">
+    <value>搜索以查找其余图标。</value>
+  </data>
+  <data name="IconPickerShowEveryIconTooltip" xml:space="preserve">
+    <value>显示所有图标</value>
+  </data>
+  <data name="KeybindingConflictsBeforeSave" xml:space="preserve">
+    <value>{count, plural, other {请先解决 # 个快捷键冲突再保存。{issues}}}</value>
+  </data>
+  <data name="KeymapIssueExactBinding" xml:space="preserve">
+    <value>“{shortcut}”在{contexts}中被多次分配。</value>
+  </data>
+  <data name="KeymapIssueMenuShortcut" xml:space="preserve">
+    <value>“{shortcut}”是{owner}的菜单快捷键，因此按下时会执行菜单命令而不是此命令。</value>
+  </data>
+  <data name="KeymapIssueOverlappingContexts" xml:space="preserve">
+    <value>“{shortcut}”在可同时处于活动状态的上下文中存在歧义。</value>
+  </data>
+  <data name="KeymapIssuePrefixCollision" xml:space="preserve">
+    <value>当上下文重叠时，“{first}”和“{second}”无法同时生效。</value>
+  </data>
+  <data name="KeymapIssueShadowedBinding" xml:space="preserve">
+    <value>当两个上下文同时处于活动状态时，较低优先级上下文中的“{shortcut}”会被遮蔽。</value>
+  </data>
+  <data name="KeymapIssueSystemShortcut" xml:space="preserve">
+    <value>“{shortcut}”已被 macOS 保留用于“{owner}”，因此该快捷键不会传递到 Asura。</value>
+  </data>
+  <data name="KeymapIssueTerminalSequence" xml:space="preserve">
+    <value>终端快捷键“{shortcut}”必须仅包含一次按键。多键序列仅可用于应用程序快捷键映射。</value>
+  </data>
+  <data name="KeymapIssueUnknownCommand" xml:space="preserve">
+    <value>当前版本的 Asura 不包含命令“{command}”，其快捷键将保留供后续版本使用。</value>
+  </data>
+  <data name="KeymapIssueUnsupportedTerminalKey" xml:space="preserve">
+    <value>终端按键“{key}”并非受所有桌面渲染器支持。</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="LanguageRegionDescription" xml:space="preserve">
+    <value>Asura 界面文本所使用的语言，以及日期、时间和数字所遵循的地区格式。</value>
+  </data>
+  <data name="LanguageRegionHeading" xml:space="preserve">
+    <value>语言与地区</value>
+  </data>
+  <data name="NavAILabel" xml:space="preserve">
+    <value>AI</value>
+  </data>
+  <data name="NavAboutLabel" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="NavAppearanceLabel" xml:space="preserve">
+    <value>外观</value>
+  </data>
+  <data name="NavBackToAccessibleName" xml:space="preserve">
+    <value>返回“{page}”</value>
+  </data>
+  <data name="NavBackToTooltip" xml:space="preserve">
+    <value>返回“{page}” (⌘[)</value>
+  </data>
+  <data name="NavBackTooltip" xml:space="preserve">
+    <value>返回 (⌘[)</value>
+  </data>
+  <data name="NavBrowserLabel" xml:space="preserve">
+    <value>浏览器</value>
+  </data>
+  <data name="NavConnectionsLabel" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="NavDataDiagnosticsLabel" xml:space="preserve">
+    <value>数据与诊断</value>
+  </data>
+  <data name="NavFilesTransfersLabel" xml:space="preserve">
+    <value>文件与传输</value>
+  </data>
+  <data name="NavForwardAccessibleName" xml:space="preserve">
+    <value>前进</value>
+  </data>
+  <data name="NavForwardToTooltip" xml:space="preserve">
+    <value>前进到“{page}” (⌘])</value>
+  </data>
+  <data name="NavForwardTooltip" xml:space="preserve">
+    <value>前进 (⌘])</value>
+  </data>
+  <data name="NavGeneralText" xml:space="preserve">
+    <value>通用</value>
+  </data>
+  <data name="NavKeyboardShortcutsLabel" xml:space="preserve">
+    <value>键盘快捷键</value>
+  </data>
+  <data name="NavNetworkingLabel" xml:space="preserve">
+    <value>网络</value>
+  </data>
+  <data name="NavNoResultsOnPageText" xml:space="preserve">
+    <value>此页面无结果</value>
+  </data>
+  <data name="NavNoResultsText" xml:space="preserve">
+    <value>无结果</value>
+  </data>
+  <data name="NavNotificationsLabel" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="NavPanelsText" xml:space="preserve">
+    <value>面板</value>
+  </data>
+  <data name="NavQuickTerminalLabel" xml:space="preserve">
+    <value>快速终端</value>
+  </data>
+  <data name="NavSearchSettingsAccessibleName" xml:space="preserve">
+    <value>搜索设置</value>
+  </data>
+  <data name="NavSecuritySecretsLabel" xml:space="preserve">
+    <value>安全与密钥</value>
+  </data>
+  <data name="NavSettingsPagesAccessibleName" xml:space="preserve">
+    <value>设置页面</value>
+  </data>
+  <data name="NavSharedAllWorkspacesText" xml:space="preserve">
+    <value>所有工作区共享</value>
+  </data>
+  <data name="NavTerminalLabel" xml:space="preserve">
+    <value>终端</value>
+  </data>
+  <data name="NavWorkspacesScreensLabel" xml:space="preserve">
+    <value>工作区与屏幕</value>
+  </data>
+  <data name="NetworkConnectionMovedToWorkspace" xml:space="preserve">
+    <value>“{connection}”现已归属“{workspace}”工作区。</value>
+  </data>
+  <data name="NetworkConnectionNowShared" xml:space="preserve">
+    <value>“{connection}”现已由所有工作区共享。</value>
+  </data>
+  <data name="NetworkCredentialReady" xml:space="preserve">
+    <value>{credential}已就绪。保存路由即可将其存储到 {store}。</value>
+  </data>
+  <data name="NotificationsAgentCompletedBody" xml:space="preserve">
+    <value>智能体已完成工作。</value>
+  </data>
+  <data name="NotificationsAgentFailedBody" xml:space="preserve">
+    <value>智能体运行失败。</value>
+  </data>
+  <data name="NotificationsAgentRunFinishesFailsDescription" xml:space="preserve">
+    <value>当智能体运行在面板不可见时完成或失败。</value>
+  </data>
+  <data name="NotificationsAgentRunNotificationsAccessibleName" xml:space="preserve">
+    <value>智能体运行通知</value>
+  </data>
+  <data name="NotificationsAgentRunsLabel" xml:space="preserve">
+    <value>智能体运行</value>
+  </data>
+  <data name="NotificationsAllowed" xml:space="preserve">
+    <value>已允许</value>
+  </data>
+  <data name="NotificationsAsuraPostsSystemsNotificationDescription" xml:space="preserve">
+    <value>当你在其他应用中工作时，Asura 会向系统通知中心发送通知。当 Asura 位于前台时，它会在面板、标签页和工作区上显示提醒标记，而不是弹出横幅。</value>
+  </data>
+  <data name="NotificationsAuthorizedDetail" xml:space="preserve">
+    <value>系统会显示 Asura 的通知。通知的外观可在“系统设置”中配置。</value>
+  </data>
+  <data name="NotificationsBackgroundWorkBody" xml:space="preserve">
+    <value>“{workspace}”中的任务已完成。</value>
+  </data>
+  <data name="NotificationsBackgroundWorkTitle" xml:space="preserve">
+    <value>后台任务已完成</value>
+  </data>
+  <data name="NotificationsBellBody" xml:space="preserve">
+    <value>终端发出了响铃。</value>
+  </data>
+  <data name="NotificationsChooseWhatAsuraPostsDescription" xml:space="preserve">
+    <value>选择当你在其他应用中工作时，Asura 向系统通知中心发送哪些通知。当 Asura 位于前台时，它会在面板、标签页和工作区上显示提醒标记，而不是弹出横幅。</value>
+  </data>
+  <data name="NotificationsDefaultBody" xml:space="preserve">
+    <value>新通知</value>
+  </data>
+  <data name="NotificationsDeniedDetail" xml:space="preserve">
+    <value>在“系统设置”中已关闭 Asura 的通知，因此以下来源均无法发送通知。Asura 内部的提醒标记仍会显示。</value>
+  </data>
+  <data name="NotificationsEachSourcePostsOnDescription" xml:space="preserve">
+    <value>每个来源都会独立发送通知。关闭某一项会停止其横幅通知，但 Asura 内部的提醒标记仍会保留。</value>
+  </data>
+  <data name="NotificationsFileTransferFinishesFailsDescription" xml:space="preserve">
+    <value>文件传输完成或失败时。</value>
+  </data>
+  <data name="NotificationsFileTransferNotificationsAccessibleName" xml:space="preserve">
+    <value>文件传输通知</value>
+  </data>
+  <data name="NotificationsFileTransfersLabel" xml:space="preserve">
+    <value>文件传输</value>
+  </data>
+  <data name="NotificationsNotDeterminedDetail" xml:space="preserve">
+    <value>当 Asura 首次需要通知你时，系统会请求授权。</value>
+  </data>
+  <data name="NotificationsNotYetAsked" xml:space="preserve">
+    <value>尚未请求</value>
+  </data>
+  <data name="NotificationsNotificationsAsuraLabel" xml:space="preserve">
+    <value>Asura 通知</value>
+  </data>
+  <data name="NotificationsNotificationsProgramsSendTerminalDescription" xml:space="preserve">
+    <value>程序从终端发送的通知、终端配置文件向系统发送的响铃，以及在后台工作区中完成的任务。</value>
+  </data>
+  <data name="NotificationsOpenNotificationSettingsAsuraAccessibleName" xml:space="preserve">
+    <value>在“系统设置”中打开 Asura 的通知设置</value>
+  </data>
+  <data name="NotificationsSourcesHeading" xml:space="preserve">
+    <value>来源</value>
+  </data>
+  <data name="NotificationsSystemPermissionHeading" xml:space="preserve">
+    <value>系统权限</value>
+  </data>
+  <data name="NotificationsTerminalNotificationsAccessibleName" xml:space="preserve">
+    <value>终端通知</value>
+  </data>
+  <data name="NotificationsTransferCompletedBody" xml:space="preserve">
+    <value>文件传输已完成。</value>
+  </data>
+  <data name="NotificationsTransferFailedBody" xml:space="preserve">
+    <value>文件传输失败。</value>
+  </data>
+  <data name="NotificationsTurnedOff" xml:space="preserve">
+    <value>已关闭</value>
+  </data>
+  <data name="NotificationsUnavailableDetail" xml:space="preserve">
+    <value>此系统没有可供 Asura 发送通知的通知中心。Asura 内部的提醒标记仍会显示。</value>
+  </data>
+  <data name="NotificationsUnknownDetail" xml:space="preserve">
+    <value>系统未指明是否允许 Asura 发送通知。</value>
+  </data>
+  <data name="OnboardingCheckFailed" xml:space="preserve">
+    <value>无法检查你的设置，未作任何更改。</value>
+  </data>
+  <data name="OnboardingCheckingSetup" xml:space="preserve">
+    <value>正在检查你的设置…</value>
+  </data>
+  <data name="OnboardingCheckingShell" xml:space="preserve">
+    <value>正在检查默认 Shell 是否可用。</value>
+  </data>
+  <data name="OnboardingCheckingState" xml:space="preserve">
+    <value>正在检查</value>
+  </data>
+  <data name="OnboardingCheckingVault" xml:space="preserve">
+    <value>正在检查安全密码存储是否可用。</value>
+  </data>
+  <data name="OnboardingLoadFailed" xml:space="preserve">
+    <value>无法加载你的设置状态，请重试。</value>
+  </data>
+  <data name="OnboardingNeedsAttention" xml:space="preserve">
+    <value>以下部分项目需要处理，但你仍可使用启动器。</value>
+  </data>
+  <data name="OnboardingNoLocalTerminal" xml:space="preserve">
+    <value>尚未设置本地终端。请在“连接”中添加。</value>
+  </data>
+  <data name="OnboardingNothingAccessed" xml:space="preserve">
+    <value>这些检查过程中未打开任何终端，也未访问任何密码。</value>
+  </data>
+  <data name="OnboardingReviewIntroduction" xml:space="preserve">
+    <value>确保你的终端和安全密码存储已准备就绪。</value>
+  </data>
+  <data name="OnboardingReviewTitle" xml:space="preserve">
+    <value>检查你的设置</value>
+  </data>
+  <data name="OnboardingSaveStepFailed" xml:space="preserve">
+    <value>无法保存此步骤，请重试。</value>
+  </data>
+  <data name="OnboardingSaveStepFailedNothingChanged" xml:space="preserve">
+    <value>无法保存此步骤，其他内容未作更改。</value>
+  </data>
+  <data name="OnboardingSaving" xml:space="preserve">
+    <value>正在保存…</value>
+  </data>
+  <data name="OnboardingSetupReady" xml:space="preserve">
+    <value>你的设置已就绪。</value>
+  </data>
+  <data name="OnboardingShellAvailable" xml:space="preserve">
+    <value>你的默认 Shell 可用。</value>
+  </data>
+  <data name="OnboardingShellFailed" xml:space="preserve">
+    <value>{error} 请打开“连接”进行修复。</value>
+  </data>
+  <data name="OnboardingStillLoading" xml:space="preserve">
+    <value>你的设置状态仍在加载中，请稍后重试。</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnly" xml:space="preserve">
+    <value>仅限内存</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnlyDetail" xml:space="preserve">
+    <value>密码仅保留至 Asura 关闭。</value>
+  </data>
+  <data name="OnboardingVaultPassphrase" xml:space="preserve">
+    <value>你的密码短语会保护保存在此工作区中的密码。</value>
+  </data>
+  <data name="OnboardingVaultSystem" xml:space="preserve">
+    <value>密码可由操作系统安全存储。</value>
+  </data>
+  <data name="OnboardingVaultUnavailableDetail" xml:space="preserve">
+    <value>Asura 无法安全保存密码。不需要保存密码的终端仍可正常使用。</value>
+  </data>
+  <data name="OnboardingWelcomeIntroduction" xml:space="preserve">
+    <value>Asura 已检查你开始使用所需的基本项。</value>
+  </data>
+  <data name="OnboardingWelcomeTitle" xml:space="preserve">
+    <value>欢迎使用 Asura</value>
+  </data>
+  <data name="OwnedNowShared" xml:space="preserve">
+    <value>{connections, plural, =0 {{routes, plural, other {其 # 条路由现已由所有工作区共享。}}} other {{routes, plural, =0 {其 {connectionTotal, number} 个连接现已由所有工作区共享。} other {其 {connectionTotal, number} 个连接和 # 条路由现已由所有工作区共享。}}}}</value>
+  </data>
+  <data name="PlatformProfileAsura" xml:space="preserve">
+    <value>Asura</value>
+  </data>
+  <data name="PlatformProfileAutomatic" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="PlatformProfileCustom" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="PlatformProfileGnome" xml:space="preserve">
+    <value>GNOME</value>
+  </data>
+  <data name="PlatformProfileKde" xml:space="preserve">
+    <value>KDE</value>
+  </data>
+  <data name="PlatformProfileMacOsClassic" xml:space="preserve">
+    <value>macOS 经典</value>
+  </data>
+  <data name="PlatformProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS 液态玻璃</value>
+  </data>
+  <data name="PlatformProfileWindows11" xml:space="preserve">
+    <value>Windows 11</value>
+  </data>
+  <data name="PseudoLanguageName" xml:space="preserve">
+    <value>伪本地化英语</value>
+  </data>
+  <data name="RecordStrokesSubtitle" xml:space="preserve">
+    <value>{maximum, plural, other {最多可录制 # 次按键。保存配置文件前会检查冲突。}}</value>
+  </data>
+  <data name="RecorderAddNonModifierKey" xml:space="preserve">
+    <value>请添加一个非修饰键以完成此次按键。</value>
+  </data>
+  <data name="RecorderClickHereThenPressShortcutText" xml:space="preserve">
+    <value>点击此处，然后按下快捷键</value>
+  </data>
+  <data name="RecorderConflictsCheckedBeforeProfileSubtitle" xml:space="preserve">
+    <value>保存配置文件前会检查冲突。</value>
+  </data>
+  <data name="RecorderMenuShortcut" xml:space="preserve">
+    <value>{shortcut} 是“{owner}”的菜单快捷键。</value>
+  </data>
+  <data name="RecorderNoKeysRecordedText" xml:space="preserve">
+    <value>尚未录制按键</value>
+  </data>
+  <data name="RecorderPressKeys" xml:space="preserve">
+    <value>请按下快捷键组合键。按 Esc 取消。</value>
+  </data>
+  <data name="RecorderPressToAddStroke" xml:space="preserve">
+    <value>请按下另一组按键以添加键序，或选择“使用快捷键”。</value>
+  </data>
+  <data name="RecorderPressToReplace" xml:space="preserve">
+    <value>请按下新的快捷键以替换当前快捷键，或选择“使用快捷键”。</value>
+  </data>
+  <data name="RecorderRecordShortcutTitle" xml:space="preserve">
+    <value>录制快捷键</value>
+  </data>
+  <data name="RecorderRemoveLastButton" xml:space="preserve">
+    <value>移除最后一个</value>
+  </data>
+  <data name="RecorderReservedBySystem" xml:space="preserve">
+    <value>{shortcut} 已被 macOS 保留用于“{owner}”。Asura 无法接收该按键。</value>
+  </data>
+  <data name="RecorderShortcutCaptureAreaAccessibleName" xml:space="preserve">
+    <value>快捷键捕获区域</value>
+  </data>
+  <data name="RecorderShortcutReady" xml:space="preserve">
+    <value>快捷键已准备就绪。</value>
+  </data>
+  <data name="RecorderTabMovesControlsEscapeCancelsText" xml:space="preserve">
+    <value>按 Tab 移动到控件；按 Esc 取消。</value>
+  </data>
+  <data name="RecorderTooManyStrokes" xml:space="preserve">
+    <value>快捷键不能超过 {maximum, number} 次按键。</value>
+  </data>
+  <data name="RecorderUseShortcutButton" xml:space="preserve">
+    <value>使用快捷键</value>
+  </data>
+  <data name="RegionLabel" xml:space="preserve">
+    <value>地区</value>
+  </data>
+  <data name="RemoveExtraStrokes" xml:space="preserve">
+    <value>{extra, plural, other {此导入的快捷键包含过多按键。请移除 # 次按键以修复。}}</value>
+  </data>
+  <data name="RestartNote" xml:space="preserve">
+    <value>语言和地区的更改将在重启 Asura 后生效。</value>
+  </data>
+  <data name="SecretKindApiKey" xml:space="preserve">
+    <value>API 密钥</value>
+  </data>
+  <data name="SecretKindCertificate" xml:space="preserve">
+    <value>证书</value>
+  </data>
+  <data name="SecretKindOther" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="SecretKindPassphrase" xml:space="preserve">
+    <value>密码短语</value>
+  </data>
+  <data name="SecretKindPassword" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="SecretKindPrivateKey" xml:space="preserve">
+    <value>私钥</value>
+  </data>
+  <data name="SecretKindToken" xml:space="preserve">
+    <value>令牌</value>
+  </data>
+  <data name="SecretVaultAccessDenied" xml:space="preserve">
+    <value>{store} 拒绝访问该凭据。</value>
+  </data>
+  <data name="SecretVaultAlreadyExists" xml:space="preserve">
+    <value>该凭据已存在于 {store} 中。请直接选择它，而不要重复添加。</value>
+  </data>
+  <data name="SecretVaultAuditFailed" xml:space="preserve">
+    <value>凭据更改成功，但 Asura 无法将其记录到审计日志中。请先在“设置 › 安全与密钥”中检查该凭据，然后再重试。</value>
+  </data>
+  <data name="SecretVaultAuthenticationRequired" xml:space="preserve">
+    <value>请解锁 {store} 以继续。</value>
+  </data>
+  <data name="SecretVaultCancelled" xml:space="preserve">
+    <value>凭据请求已取消。</value>
+  </data>
+  <data name="SecretVaultCorruptEntry" xml:space="preserve">
+    <value>存储在 {store} 中的凭据已损坏。请将其删除并重新保存。</value>
+  </data>
+  <data name="SecretVaultInvalidRequest" xml:space="preserve">
+    <value>缺少部分凭据详情。请检查后重试。</value>
+  </data>
+  <data name="SecretVaultNotFound" xml:space="preserve">
+    <value>该凭据已不在 {store} 中。请重新保存。</value>
+  </data>
+  <data name="SecretVaultPlatformFailure" xml:space="preserve">
+    <value>{store} 无法完成请求，请重试。</value>
+  </data>
+  <data name="SecretVaultUnavailable" xml:space="preserve">
+    <value>{store} 不可用。请检查其是否已设置并解锁，然后重试。</value>
+  </data>
+  <data name="SecurityApplicationSecurityHeading" xml:space="preserve">
+    <value>应用安全</value>
+  </data>
+  <data name="SecurityBackupKeyMissing" xml:space="preserve">
+    <value>存在加密的迁移备份，但 {store} 中缺少其恢复密钥。请先恢复该密钥，然后再开启应用加密。</value>
+  </data>
+  <data name="SecurityBackupKeyNotKept" xml:space="preserve">
+    <value>加密的迁移备份仍依赖当前配置密钥，但 {store} 未能保留该密钥。请检查其是否已解锁，然后重试。</value>
+  </data>
+  <data name="SecurityCancelExportButton" xml:space="preserve">
+    <value>取消导出</value>
+  </data>
+  <data name="SecurityCancelSessionHistoryExportAccessibleName" xml:space="preserve">
+    <value>取消导出会话历史记录</value>
+  </data>
+  <data name="SecurityChooseConnectionError" xml:space="preserve">
+    <value>请选择此凭据对应的连接。</value>
+  </data>
+  <data name="SecurityChooseConnectionWatermark" xml:space="preserve">
+    <value>选择连接</value>
+  </data>
+  <data name="SecurityChooseFileProviderError" xml:space="preserve">
+    <value>请选择此凭据对应的文件提供程序。</value>
+  </data>
+  <data name="SecurityChooseFileProviderWatermark" xml:space="preserve">
+    <value>选择文件提供程序</value>
+  </data>
+  <data name="SecurityChooseKindError" xml:space="preserve">
+    <value>请选择此凭据的类型。</value>
+  </data>
+  <data name="SecurityChoosePINLabel" xml:space="preserve">
+    <value>设置 PIN 码</value>
+  </data>
+  <data name="SecurityClearHistoryButton" xml:space="preserve">
+    <value>清除历史记录…</value>
+  </data>
+  <data name="SecurityClearSessionHistoryAccessibleName" xml:space="preserve">
+    <value>清除会话历史记录</value>
+  </data>
+  <data name="SecurityConfigKeyUnavailable" xml:space="preserve">
+    <value>配置数据库密钥不可用。</value>
+  </data>
+  <data name="SecurityConfirmLockAppNowDescription" xml:space="preserve">
+    <value>请确认以立即锁定应用或关闭保护。</value>
+  </data>
+  <data name="SecurityConnectionsRoutesProvidersEveryDescription" xml:space="preserve">
+    <value>用于所有工作区共享的连接、路由和提供程序。</value>
+  </data>
+  <data name="SecurityCredentialIDAccessibleName" xml:space="preserve">
+    <value>凭据 ID</value>
+  </data>
+  <data name="SecurityCredentialLastUsed" xml:space="preserve">
+    <value>上次使用：{time}</value>
+  </data>
+  <data name="SecurityCredentialsWorkspacesOwnConnectionsDescription" xml:space="preserve">
+    <value>工作区自身连接和路由的凭据列在其各自设置中。</value>
+  </data>
+  <data name="SecurityCurrentPINLabel" xml:space="preserve">
+    <value>当前 PIN 码</value>
+  </data>
+  <data name="SecurityCurrentStartupPINAccessibleName" xml:space="preserve">
+    <value>当前启动 PIN 码</value>
+  </data>
+  <data name="SecurityDecryptFailed" xml:space="preserve">
+    <value>Asura 无法解密其设置数据库。未作任何更改，请重试。</value>
+  </data>
+  <data name="SecurityDecryptFailedKeptKeys" xml:space="preserve">
+    <value>Asura 无法解密其设置数据库，因此保留了现有密钥。请重启 Asura 以检查数据库使用的密钥。</value>
+  </data>
+  <data name="SecurityDeleteCredentialTooltip" xml:space="preserve">
+    <value>删除凭据…</value>
+  </data>
+  <data name="SecurityDeleteSelectedCredentialAccessibleName" xml:space="preserve">
+    <value>删除所选凭据</value>
+  </data>
+  <data name="SecurityEditCredentialAccessibleName" xml:space="preserve">
+    <value>编辑凭据 {label}</value>
+  </data>
+  <data name="SecurityEnableAppEncryptionLabel" xml:space="preserve">
+    <value>启用应用加密</value>
+  </data>
+  <data name="SecurityEncryptFailed" xml:space="preserve">
+    <value>Asura 无法加密其设置数据库。未作任何更改，请重试。</value>
+  </data>
+  <data name="SecurityEncryptFailedKeptKeys" xml:space="preserve">
+    <value>Asura 无法加密其设置数据库，因此保留了现有密钥。请重启 Asura 以检查数据库使用的密钥。</value>
+  </data>
+  <data name="SecurityEncryptionNeedsStore" xml:space="preserve">
+    <value>应用加密需要 {store}，但当前不可用。{reason}</value>
+  </data>
+  <data name="SecurityEncryptionRequiredForVault" xml:space="preserve">
+    <value>使用本地保管库需要启用应用加密。</value>
+  </data>
+  <data name="SecurityEncryptionUnverified" xml:space="preserve">
+    <value>Asura 无法验证先前的加密更改。请重启 Asura 以安全地核对数据库与保留的密钥。</value>
+  </data>
+  <data name="SecurityEncryptsConfigurationDatabasePreviewDescription" xml:space="preserve">
+    <value>加密配置数据库、预览缓存和已保存的浏览器会话。关闭加密将移除已保存的浏览器会话。</value>
+  </data>
+  <data name="SecurityEnterTwiceTurnStartupDescription" xml:space="preserve">
+    <value>输入两次以开启启动保护。</value>
+  </data>
+  <data name="SecurityExportAllButton" xml:space="preserve">
+    <value>全部导出…</value>
+  </data>
+  <data name="SecurityExportAllSessionHistoryAccessibleName" xml:space="preserve">
+    <value>导出全部会话历史记录</value>
+  </data>
+  <data name="SecurityFileProviderLabel" xml:space="preserve">
+    <value>文件提供程序</value>
+  </data>
+  <data name="SecurityHistoryExportStatusAccessibleName" xml:space="preserve">
+    <value>历史记录导出状态</value>
+  </data>
+  <data name="SecurityHistoryRetentionStatusAccessibleName" xml:space="preserve">
+    <value>历史记录保留状态</value>
+  </data>
+  <data name="SecurityHistorySettingsBecomeAvailableDescription" xml:space="preserve">
+    <value>已保存的设置加载完成后，历史记录设置即可使用。</value>
+  </data>
+  <data name="SecurityHowLongAppMayDescription" xml:space="preserve">
+    <value>应用在自动锁定前可处于空闲状态的时长。任何按键或指针输入均计为活动。</value>
+  </data>
+  <data name="SecurityHowLongLauncherKeepsDescription" xml:space="preserve">
+    <value>启动器保留已打开项目记录的时长。</value>
+  </data>
+  <data name="SecurityKeepSessionHistoryLabel" xml:space="preserve">
+    <value>保留会话历史记录</value>
+  </data>
+  <data name="SecurityKeysNotAccepted" xml:space="preserve">
+    <value>{store} 未接受加密密钥。请检查其是否已解锁，然后重试。</value>
+  </data>
+  <data name="SecurityKeysNotSaved" xml:space="preserve">
+    <value>Asura 无法保存加密密钥。请检查配置文件目录是否可写，然后重试。</value>
+  </data>
+  <data name="SecurityKeysNotTakenBack" xml:space="preserve">
+    <value>{store} 未接受收回加密密钥，因此 PIN 码保护将继续保持开启。</value>
+  </data>
+  <data name="SecurityKeysProtectedCopiesRemain" xml:space="preserve">
+    <value>加密密钥已受保护，但 {store} 无法移除所有未受保护的副本。PIN 码保护尚未完成。请在 {store} 可用时重试。</value>
+  </data>
+  <data name="SecurityLoadingSessionHistoryHeading" xml:space="preserve">
+    <value>正在加载会话历史记录…</value>
+  </data>
+  <data name="SecurityLocalVaultLabel" xml:space="preserve">
+    <value>本地保管库</value>
+  </data>
+  <data name="SecurityLockAsuraNowAccessibleName" xml:space="preserve">
+    <value>立即锁定 Asura</value>
+  </data>
+  <data name="SecurityLockLocalVaultAccessibleName" xml:space="preserve">
+    <value>锁定本地保管库</value>
+  </data>
+  <data name="SecurityLockNowButton" xml:space="preserve">
+    <value>立即锁定</value>
+  </data>
+  <data name="SecurityLockTimeoutLabel" xml:space="preserve">
+    <value>锁定超时</value>
+  </data>
+  <data name="SecurityLocksAsuraOnStartupDescription" xml:space="preserve">
+    <value>在启动时以及达到所选空闲超时时间后锁定 Asura。</value>
+  </data>
+  <data name="SecurityManageAppEncryptionSavedCredentialsDescription" xml:space="preserve">
+    <value>管理应用加密和已保存的凭据。</value>
+  </data>
+  <data name="SecurityNeverDisplayedAgainWatermark" xml:space="preserve">
+    <value>不会再次显示</value>
+  </data>
+  <data name="SecurityNewConnectionCredentialHeading" xml:space="preserve">
+    <value>新建连接凭据</value>
+  </data>
+  <data name="SecurityNewFileProviderCredentialHeading" xml:space="preserve">
+    <value>新建文件提供程序凭据</value>
+  </data>
+  <data name="SecurityNewStartupPINAccessibleName" xml:space="preserve">
+    <value>新启动 PIN 码</value>
+  </data>
+  <data name="SecurityNoStoredCredentialsHeading" xml:space="preserve">
+    <value>无已保存的凭据</value>
+  </data>
+  <data name="SecurityOffUnlessTurnOnDescription" xml:space="preserve">
+    <value>除非主动开启，否则默认关闭。开启后，启动器会记住你打开过的内容：仅记录名称和位置，绝不记录命令、输出、环境变量值或凭据。</value>
+  </data>
+  <data name="SecurityPassphraseRefused" xml:space="preserve">
+    <value>该密码短语无法解锁此保管库。</value>
+  </data>
+  <data name="SecurityPassphraseTooShort" xml:space="preserve">
+    <value>请使用至少包含 {count, plural, other {# 个字符}}的密码短语。</value>
+  </data>
+  <data name="SecurityPinKeyMissing" xml:space="preserve">
+    <value>{store} 未返回 PIN 码保护密钥。请检查其是否已解锁，然后重试。</value>
+  </data>
+  <data name="SecurityPinKeyNotAccepted" xml:space="preserve">
+    <value>{store} 未接受 PIN 码保护密钥。请检查其是否已解锁，然后重试。</value>
+  </data>
+  <data name="SecurityPinRefused" xml:space="preserve">
+    <value>PIN 码不正确。</value>
+  </data>
+  <data name="SecurityPinRefusedRetry" xml:space="preserve">
+    <value>PIN 码不正确。请在 {seconds} 秒后重试。</value>
+  </data>
+  <data name="SecurityPinSavedCopiesRemain" xml:space="preserve">
+    <value>PIN 码已保存，但 {store} 无法移除所有未受保护的加密密钥副本。PIN 码保护尚未完成。请在 {store} 可用时重新保存 PIN 码。</value>
+  </data>
+  <data name="SecurityPinTooOld" xml:space="preserve">
+    <value>此 PIN 码是在引入密封密钥之前设置的；请关闭并重新开启保护以刷新它。</value>
+  </data>
+  <data name="SecurityPinTooShort" xml:space="preserve">
+    <value>PIN 码至少需要 4 个字符。</value>
+  </data>
+  <data name="SecurityProductionPasswordWatermark" xml:space="preserve">
+    <value>生产环境密码</value>
+  </data>
+  <data name="SecurityProductionProviderCredentialWatermark" xml:space="preserve">
+    <value>生产环境提供程序凭据</value>
+  </data>
+  <data name="SecurityProtectionNeedsStore" xml:space="preserve">
+    <value>启动保护需要 {store}，但当前不可用。{reason}</value>
+  </data>
+  <data name="SecurityProtectionRequiredForVault" xml:space="preserve">
+    <value>使用本地保管库需要启用启动保护。</value>
+  </data>
+  <data name="SecurityRepeatPINWatermark" xml:space="preserve">
+    <value>再次输入 PIN 码</value>
+  </data>
+  <data name="SecurityRepeatStartupPINAccessibleName" xml:space="preserve">
+    <value>重复启动 PIN 码</value>
+  </data>
+  <data name="SecurityResetUnreadableHistoryButton" xml:space="preserve">
+    <value>重置无法读取的历史记录…</value>
+  </data>
+  <data name="SecurityResetUnreadableSessionHistoryAccessibleName" xml:space="preserve">
+    <value>重置无法读取的会话历史记录</value>
+  </data>
+  <data name="SecuritySaveProviderFirstThenText" xml:space="preserve">
+    <value>请先保存提供程序，然后再存储并选择其凭据。</value>
+  </data>
+  <data name="SecuritySavedCredentialsAppearHereDescription" xml:space="preserve">
+    <value>已保存的凭据将显示在此处。</value>
+  </data>
+  <data name="SecuritySavedCredentialsHeading" xml:space="preserve">
+    <value>已保存的凭据</value>
+  </data>
+  <data name="SecuritySessionHistoryHeading" xml:space="preserve">
+    <value>会话历史记录</value>
+  </data>
+  <data name="SecuritySessionHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>会话历史记录保留时长</value>
+  </data>
+  <data name="SecuritySessionHistoryUnavailableHeading" xml:space="preserve">
+    <value>会话历史记录不可用</value>
+  </data>
+  <data name="SecurityStartupCacheKeyUnreadable" xml:space="preserve">
+    <value>本地保管库无法读取缓存密钥。请从备份恢复配置文件。</value>
+  </data>
+  <data name="SecurityStartupConfigKeyMissing" xml:space="preserve">
+    <value>配置数据库已加密，但 {store} 中找不到其密钥。你的数据已保留。请重试，或打开独立的恢复工作区。</value>
+  </data>
+  <data name="SecurityStartupConfigKeyUnreadable" xml:space="preserve">
+    <value>本地保管库无法读取配置密钥。请从备份恢复配置文件。</value>
+  </data>
+  <data name="SecurityStartupDatabaseTruncated" xml:space="preserve">
+    <value>配置数据库已被截断，无法安全打开。你的数据已保留。请重试，或打开独立的恢复工作区。</value>
+  </data>
+  <data name="SecurityStartupDatabaseUnencrypted" xml:space="preserve">
+    <value>本地保管库配置数据库意外处于未加密状态。请恢复已加密的配置文件以继续。</value>
+  </data>
+  <data name="SecurityStartupProtectionHeading" xml:space="preserve">
+    <value>启动保护</value>
+  </data>
+  <data name="SecurityStartupProtectionIsntAvailableText" xml:space="preserve">
+    <value>当前版本的 Asura 不支持启动保护。</value>
+  </data>
+  <data name="SecurityStartupProtectionOnText" xml:space="preserve">
+    <value>启动保护已开启。</value>
+  </data>
+  <data name="SecurityStoreConnectionCredentialAccessibleName" xml:space="preserve">
+    <value>存储连接凭据</value>
+  </data>
+  <data name="SecurityStoreCredentialButton" xml:space="preserve">
+    <value>存储凭据</value>
+  </data>
+  <data name="SecurityStoreFileProviderCredentialAccessibleName" xml:space="preserve">
+    <value>存储文件提供程序凭据</value>
+  </data>
+  <data name="SecurityStoredCredentialsAccessibleName" xml:space="preserve">
+    <value>已存储的凭据</value>
+  </data>
+  <data name="SecurityTurnOffButton" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="SecurityTurnOffStartupProtectionAccessibleName" xml:space="preserve">
+    <value>关闭启动保护</value>
+  </data>
+  <data name="SecurityTurnOnButton" xml:space="preserve">
+    <value>开启</value>
+  </data>
+  <data name="SecurityTurnOnStartupProtectionAccessibleName" xml:space="preserve">
+    <value>开启启动保护</value>
+  </data>
+  <data name="SecurityUseCredentialWhenEditingConnectionText" xml:space="preserve">
+    <value>编辑连接时使用此凭据。</value>
+  </data>
+  <data name="SecurityVaultAlreadyOpening" xml:space="preserve">
+    <value>保管库正在打开中。</value>
+  </data>
+  <data name="SecurityVaultLocked" xml:space="preserve">
+    <value>保管库已锁定。</value>
+  </data>
+  <data name="SecurityWorkspacesTheirOwnCredentialsLabel" xml:space="preserve">
+    <value>使用独立凭据的工作区</value>
+  </data>
+  <data name="SettingsWindowTitle" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="ShortcutContextBrowser" xml:space="preserve">
+    <value>浏览器</value>
+  </data>
+  <data name="ShortcutContextGlobal" xml:space="preserve">
+    <value>全局</value>
+  </data>
+  <data name="ShortcutContextModal" xml:space="preserve">
+    <value>模态窗口</value>
+  </data>
+  <data name="ShortcutContextPanel" xml:space="preserve">
+    <value>面板</value>
+  </data>
+  <data name="ShortcutContextQuickTerminal" xml:space="preserve">
+    <value>快速终端</value>
+  </data>
+  <data name="ShortcutContextTab" xml:space="preserve">
+    <value>标签页</value>
+  </data>
+  <data name="ShortcutContextTerminal" xml:space="preserve">
+    <value>终端</value>
+  </data>
+  <data name="ShortcutContextTextEditing" xml:space="preserve">
+    <value>文本编辑</value>
+  </data>
+  <data name="ShortcutContextWindow" xml:space="preserve">
+    <value>窗口</value>
+  </data>
+  <data name="ShortcutContextWorkspace" xml:space="preserve">
+    <value>工作区</value>
+  </data>
+  <data name="ShortcutOwnerApplicationWindows" xml:space="preserve">
+    <value>应用程序窗口</value>
+  </data>
+  <data name="ShortcutOwnerBrowserReload" xml:space="preserve">
+    <value>浏览器面板中的“重新加载页面”</value>
+  </data>
+  <data name="ShortcutOwnerCharacterViewer" xml:space="preserve">
+    <value>字符检视器</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseAddRow" xml:space="preserve">
+    <value>数据库面板中的“添加行”</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseCellEditor" xml:space="preserve">
+    <value>数据库面板中的“打开单元格编辑器…”</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseCopyCell" xml:space="preserve">
+    <value>数据库面板中的“复制单元格值”</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseRefresh" xml:space="preserve">
+    <value>数据库面板中的“刷新”</value>
+  </data>
+  <data name="ShortcutOwnerDock" xml:space="preserve">
+    <value>显示或隐藏程序坞</value>
+  </data>
+  <data name="ShortcutOwnerFilesMoveToTrash" xml:space="preserve">
+    <value>文件面板中的“移到废纸篓”</value>
+  </data>
+  <data name="ShortcutOwnerFilesNewFolder" xml:space="preserve">
+    <value>文件面板中的“新建文件夹…”</value>
+  </data>
+  <data name="ShortcutOwnerFilesOpen" xml:space="preserve">
+    <value>文件面板中的“打开”</value>
+  </data>
+  <data name="ShortcutOwnerFocusDock" xml:space="preserve">
+    <value>将焦点移到程序坞</value>
+  </data>
+  <data name="ShortcutOwnerFocusMenuBar" xml:space="preserve">
+    <value>将焦点移到菜单栏</value>
+  </data>
+  <data name="ShortcutOwnerFocusStatusMenus" xml:space="preserve">
+    <value>将焦点移到状态菜单</value>
+  </data>
+  <data name="ShortcutOwnerFocusToolbar" xml:space="preserve">
+    <value>将焦点移到窗口工具栏</value>
+  </data>
+  <data name="ShortcutOwnerFocusWindow" xml:space="preserve">
+    <value>将焦点移到活跃窗口或下一个窗口</value>
+  </data>
+  <data name="ShortcutOwnerForceQuit" xml:space="preserve">
+    <value>强制退出</value>
+  </data>
+  <data name="ShortcutOwnerHelp" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="ShortcutOwnerHideAsura" xml:space="preserve">
+    <value>隐藏 Asura</value>
+  </data>
+  <data name="ShortcutOwnerHideOthers" xml:space="preserve">
+    <value>隐藏其他</value>
+  </data>
+  <data name="ShortcutOwnerKeyboardAccess" xml:space="preserve">
+    <value>打开或关闭键盘控制</value>
+  </data>
+  <data name="ShortcutOwnerLockScreen" xml:space="preserve">
+    <value>锁定屏幕</value>
+  </data>
+  <data name="ShortcutOwnerLogOut" xml:space="preserve">
+    <value>退出登录</value>
+  </data>
+  <data name="ShortcutOwnerLookUp" xml:space="preserve">
+    <value>查询</value>
+  </data>
+  <data name="ShortcutOwnerMinimizeAll" xml:space="preserve">
+    <value>全部最小化</value>
+  </data>
+  <data name="ShortcutOwnerNextInputSource" xml:space="preserve">
+    <value>选择下一个输入法</value>
+  </data>
+  <data name="ShortcutOwnerNextWindow" xml:space="preserve">
+    <value>将焦点移到下一个窗口</value>
+  </data>
+  <data name="ShortcutOwnerPreviousInputSource" xml:space="preserve">
+    <value>选择上一个输入法</value>
+  </data>
+  <data name="ShortcutOwnerPreviousWindow" xml:space="preserve">
+    <value>将焦点移到上一个窗口</value>
+  </data>
+  <data name="ShortcutOwnerQuitAsura" xml:space="preserve">
+    <value>退出 Asura</value>
+  </data>
+  <data name="ShortcutOwnerScreenshot" xml:space="preserve">
+    <value>截屏</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotOptions" xml:space="preserve">
+    <value>截屏与录制选项</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotSelection" xml:space="preserve">
+    <value>选取部分截屏</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotToClipboard" xml:space="preserve">
+    <value>将屏幕截图存储到剪贴板</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotTouchBar" xml:space="preserve">
+    <value>触控栏截屏</value>
+  </data>
+  <data name="ShortcutOwnerSelectionScreenshotToClipboard" xml:space="preserve">
+    <value>将所选区域的截图存储到剪贴板</value>
+  </data>
+  <data name="ShortcutOwnerSpaceLeft" xml:space="preserve">
+    <value>向左移动一个空间</value>
+  </data>
+  <data name="ShortcutOwnerSpaceRight" xml:space="preserve">
+    <value>向右移动一个空间</value>
+  </data>
+  <data name="ShortcutOwnerSpotlightInFinder" xml:space="preserve">
+    <value>在“访达”中“聚焦”搜索</value>
+  </data>
+  <data name="ShortcutOwnerSwitchApps" xml:space="preserve">
+    <value>切换应用</value>
+  </data>
+  <data name="ShortcutOwnerTabFocusMode" xml:space="preserve">
+    <value>更改 Tab 键移动焦点的方式</value>
+  </data>
+  <data name="ShortcutsActionsText" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="ShortcutsActiveApplicationProfile" xml:space="preserve">
+    <value>当前应用配置文件 · {name}</value>
+  </data>
+  <data name="ShortcutsApplicationPrefixHeading" xml:space="preserve">
+    <value>应用前缀</value>
+  </data>
+  <data name="ShortcutsCantSave" xml:space="preserve">
+    <value>Asura 尚无法保存快捷键。请先解决所有冲突，然后再保存。</value>
+  </data>
+  <data name="ShortcutsCategoryText" xml:space="preserve">
+    <value>类别</value>
+  </data>
+  <data name="ShortcutsChangeSearchQueryChooseDescription" xml:space="preserve">
+    <value>更改搜索条件或选择其他配置文件。</value>
+  </data>
+  <data name="ShortcutsClearApplicationPrefixAccessibleName" xml:space="preserve">
+    <value>清除应用前缀</value>
+  </data>
+  <data name="ShortcutsClonePresetButton" xml:space="preserve">
+    <value>克隆预设</value>
+  </data>
+  <data name="ShortcutsClonePresetToEdit" xml:space="preserve">
+    <value>选择“克隆预设”以编辑内置快捷键的副本。</value>
+  </data>
+  <data name="ShortcutsClonedProfileName" xml:space="preserve">
+    <value>{name} 副本</value>
+  </data>
+  <data name="ShortcutsCommandText" xml:space="preserve">
+    <value>命令</value>
+  </data>
+  <data name="ShortcutsContextText" xml:space="preserve">
+    <value>上下文</value>
+  </data>
+  <data name="ShortcutsDiscardChangesDetail" xml:space="preserve">
+    <value>未保存的快捷键、前缀和冲突解决方案将会丢失。</value>
+  </data>
+  <data name="ShortcutsDiscardChangesHeading" xml:space="preserve">
+    <value>放弃键盘快捷键更改？</value>
+  </data>
+  <data name="ShortcutsFilterCommandsShortcutsWatermark" xml:space="preserve">
+    <value>筛选命令或快捷键</value>
+  </data>
+  <data name="ShortcutsFilterKeyboardShortcutsAccessibleName" xml:space="preserve">
+    <value>筛选键盘快捷键</value>
+  </data>
+  <data name="ShortcutsKeyboardShortcutProfileAccessibleName" xml:space="preserve">
+    <value>键盘快捷键配置文件</value>
+  </data>
+  <data name="ShortcutsMsText" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="ShortcutsNewProfileUnsaved" xml:space="preserve">
+    <value>新的快捷键配置文件尚未保存。</value>
+  </data>
+  <data name="ShortcutsNewestCustomApplicationProfileText" xml:space="preserve">
+    <value>你最新创建的自定义应用配置文件当前处于活动状态。要使用类似 tmux 的前缀，请选择对应预设并将其克隆。</value>
+  </data>
+  <data name="ShortcutsNoMatchingShortcutsHeading" xml:space="preserve">
+    <value>无匹配的快捷键</value>
+  </data>
+  <data name="ShortcutsNoPrefix" xml:space="preserve">
+    <value>无前缀</value>
+  </data>
+  <data name="ShortcutsOnUnknownSequenceLabel" xml:space="preserve">
+    <value>遇到未知键序时</value>
+  </data>
+  <data name="ShortcutsPrefixSingleKeystroke" xml:space="preserve">
+    <value>前缀必须是单次按键。</value>
+  </data>
+  <data name="ShortcutsPrefixTimeoutMillisecondsAccessibleName" xml:space="preserve">
+    <value>前缀超时（单位：毫秒）</value>
+  </data>
+  <data name="ShortcutsPresetMissing" xml:space="preserve">
+    <value>该内置快捷键预设已不存在。</value>
+  </data>
+  <data name="ShortcutsPresetReadOnly" xml:space="preserve">
+    <value>内置预设为只读。请克隆此预设以进行自定义。</value>
+  </data>
+  <data name="ShortcutsProfileHeading" xml:space="preserve">
+    <value>配置文件</value>
+  </data>
+  <data name="ShortcutsProfileMissing" xml:space="preserve">
+    <value>该快捷键配置文件已不存在。</value>
+  </data>
+  <data name="ShortcutsProfileSaved" xml:space="preserve">
+    <value>已保存快捷键配置文件。</value>
+  </data>
+  <data name="ShortcutsProfileStatePreset" xml:space="preserve">
+    <value>预设</value>
+  </data>
+  <data name="ShortcutsProfileStateUnsaved" xml:space="preserve">
+    <value>未保存</value>
+  </data>
+  <data name="ShortcutsRecordButton" xml:space="preserve">
+    <value>录制…</value>
+  </data>
+  <data name="ShortcutsRecordForCommandAccessibleName" xml:space="preserve">
+    <value>为“{command}”录制快捷键</value>
+  </data>
+  <data name="ShortcutsRecordPrefixButton" xml:space="preserve">
+    <value>录制前缀…</value>
+  </data>
+  <data name="ShortcutsRecordUnbindResetCheckDescription" xml:space="preserve">
+    <value>录制、解绑、重置并检查应用程序和终端快捷键。存在阻塞冲突的快捷键无法保存。</value>
+  </data>
+  <data name="ShortcutsRepeatableLabel" xml:space="preserve">
+    <value>可重复</value>
+  </data>
+  <data name="ShortcutsRepeatablePrefixAccessibleName" xml:space="preserve">
+    <value>可重复前缀</value>
+  </data>
+  <data name="ShortcutsResetButton" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="ShortcutsResetProfileButton" xml:space="preserve">
+    <value>重置配置文件</value>
+  </data>
+  <data name="ShortcutsResolveConflicts" xml:space="preserve">
+    <value>{count, plural, other {请先解决 # 个冲突再保存。}}</value>
+  </data>
+  <data name="ShortcutsRowStateActive" xml:space="preserve">
+    <value>已生效</value>
+  </data>
+  <data name="ShortcutsRowStateConflict" xml:space="preserve">
+    <value>冲突</value>
+  </data>
+  <data name="ShortcutsRowStateNeverFires" xml:space="preserve">
+    <value>不会触发</value>
+  </data>
+  <data name="ShortcutsRowStateUnbound" xml:space="preserve">
+    <value>未绑定</value>
+  </data>
+  <data name="ShortcutsSaveShortcutsButton" xml:space="preserve">
+    <value>保存快捷键</value>
+  </data>
+  <data name="ShortcutsSelectPresetToClone" xml:space="preserve">
+    <value>请选择要克隆的内置快捷键预设。</value>
+  </data>
+  <data name="ShortcutsSelectProfileBeforeSaving" xml:space="preserve">
+    <value>请先选择快捷键配置文件再保存。</value>
+  </data>
+  <data name="ShortcutsShortcutConflictsBlockSavingHeading" xml:space="preserve">
+    <value>快捷键冲突导致无法保存</value>
+  </data>
+  <data name="ShortcutsShortcutProfileLabel" xml:space="preserve">
+    <value>快捷键配置文件</value>
+  </data>
+  <data name="ShortcutsShortcutText" xml:space="preserve">
+    <value>快捷键</value>
+  </data>
+  <data name="ShortcutsShortcutsBlockingConflictsCantSavedDescription" xml:space="preserve">
+    <value>存在阻塞冲突的快捷键无法保存。</value>
+  </data>
+  <data name="ShortcutsShortcutsCommandsVersionDoesntText" xml:space="preserve">
+    <value>当前版本无法识别的命令快捷键会被保留，因此旧版本不会将其清除。</value>
+  </data>
+  <data name="ShortcutsShortcutsText" xml:space="preserve">
+    <value>快捷键</value>
+  </data>
+  <data name="ShortcutsStatusText" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="ShortcutsTimeoutLabel" xml:space="preserve">
+    <value>超时</value>
+  </data>
+  <data name="ShortcutsUnbindButton" xml:space="preserve">
+    <value>解绑</value>
+  </data>
+  <data name="ShortcutsUnsavedChanges" xml:space="preserve">
+    <value>有未保存的快捷键更改。</value>
+  </data>
+  <data name="ShortcutsUnsavedShortcutsRemainEditorDescription" xml:space="preserve">
+    <value>未保存的快捷键仍保留在编辑器中。请解决标记的冲突，然后保存此草稿。</value>
+  </data>
+  <data name="ShortcutsUntilTimeoutPassesFurtherDescription" xml:space="preserve">
+    <value>在超时之前，无需再次按下前缀即可继续使用后续快捷键。</value>
+  </data>
+  <data name="SlotCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {无插槽} other {# 个插槽}}</value>
+  </data>
+  <data name="SnapshotCount" xml:space="preserve">
+    <value>{count, plural, other {# 个快照}}</value>
+  </data>
+  <data name="StorageAlreadyEmpty" xml:space="preserve">
+    <value>所选的应用托管存储空间本就为空。</value>
+  </data>
+  <data name="StorageAppManagedCacheLogsHeading" xml:space="preserve">
+    <value>应用托管的缓存与日志</value>
+  </data>
+  <data name="StorageCacheDescription" xml:space="preserve">
+    <value>存储在 Asura 专用缓存位置中的临时文件。</value>
+  </data>
+  <data name="StorageCacheTitle" xml:space="preserve">
+    <value>应用托管的缓存</value>
+  </data>
+  <data name="StorageCanceled" xml:space="preserve">
+    <value>应用托管存储操作已取消。</value>
+  </data>
+  <data name="StorageCanceledBeforeRemoval" xml:space="preserve">
+    <value>应用托管存储操作已在删除任何文件前取消。</value>
+  </data>
+  <data name="StorageClearButton" xml:space="preserve">
+    <value>清除…</value>
+  </data>
+  <data name="StorageClearCacheAccessibleName" xml:space="preserve">
+    <value>清除 Asura 应用托管的缓存</value>
+  </data>
+  <data name="StorageClearFailed" xml:space="preserve">
+    <value>Asura 无法清除所选文件，请重试。</value>
+  </data>
+  <data name="StorageClearLogsAccessibleName" xml:space="preserve">
+    <value>清除非活动状态的 Asura 应用日志</value>
+  </data>
+  <data name="StorageCleared" xml:space="preserve">
+    <value>已清除 {files}（{size}）。</value>
+  </data>
+  <data name="StorageClearedReloading" xml:space="preserve">
+    <value>{status} 正在加载当前应用托管存储元数据…</value>
+  </data>
+  <data name="StorageClearing" xml:space="preserve">
+    <value>正在清除{name}…</value>
+  </data>
+  <data name="StorageClickRefreshSeeWhatDescription" xml:space="preserve">
+    <value>点击“刷新”以查看 Asura 已存储的内容。</value>
+  </data>
+  <data name="StorageFilesAsuraKeepsOwnDescription" xml:space="preserve">
+    <value>Asura 保存在其自身缓存和日志文件夹中的文件。正在使用的日志不会列出。</value>
+  </data>
+  <data name="StorageFilesTakeUp" xml:space="preserve">
+    <value>{count, plural, other {# 个文件共占用 {size}。}}</value>
+  </data>
+  <data name="StorageLoadFailed" xml:space="preserve">
+    <value>Asura 无法加载有关其缓存和日志的详细信息，请重试。</value>
+  </data>
+  <data name="StorageLoading" xml:space="preserve">
+    <value>正在加载应用托管的缓存与日志元数据…</value>
+  </data>
+  <data name="StorageLoadingCacheLogDetailsHeading" xml:space="preserve">
+    <value>正在加载缓存与日志详情…</value>
+  </data>
+  <data name="StorageLogsDescription" xml:space="preserve">
+    <value>先前运行 Asura 时保存的日志。此版本的 Asura 不会保留当前运行的日志。</value>
+  </data>
+  <data name="StorageLogsTitle" xml:space="preserve">
+    <value>非活动应用日志</value>
+  </data>
+  <data name="StorageMetadataUnavailable" xml:space="preserve">
+    <value>应用托管的缓存与日志元数据不可用。未再删除任何文件。</value>
+  </data>
+  <data name="StorageNothingListedYetHeading" xml:space="preserve">
+    <value>尚未列出任何内容</value>
+  </data>
+  <data name="StorageNothingRemovedWhileAsuraDescription" xml:space="preserve">
+    <value>在 Asura 检查存储空间期间不会删除任何内容。</value>
+  </data>
+  <data name="StorageNothingStored" xml:space="preserve">
+    <value>未存储任何应用托管的缓存文件或非活动持久日志。</value>
+  </data>
+  <data name="StorageNothingWasRemovedClickDescription" xml:space="preserve">
+    <value>未删除任何内容。请点击“刷新”重试。</value>
+  </data>
+  <data name="StoragePartialRemoval" xml:space="preserve">
+    <value>已移除 {files}，但清理未完成。请先刷新再重试。</value>
+  </data>
+  <data name="StorageRefreshCacheLogListAccessibleName" xml:space="preserve">
+    <value>刷新缓存与日志列表</value>
+  </data>
+  <data name="StorageReloadFailed" xml:space="preserve">
+    <value>{status} Asura 无法加载当前缓存与日志的详细信息。请刷新后重试。</value>
+  </data>
+  <data name="StorageSavedWorkspacesScreensConnectionsText" xml:space="preserve">
+    <value>已保存的工作区、屏幕、连接、密钥、历史记录、恢复快照、终端内容、系统缓存、调试跟踪以及正在使用的日志绝不会在此处清除。</value>
+  </data>
+  <data name="StorageStatusAccessibleName" xml:space="preserve">
+    <value>应用托管存储状态：{status}</value>
+  </data>
+  <data name="StorageStorageCouldntCheckedHeading" xml:space="preserve">
+    <value>无法检查存储空间</value>
+  </data>
+  <data name="StrokesOfMaximum" xml:space="preserve">
+    <value>{count, number} / {maximum, plural, other {# 次按键}}</value>
+  </data>
+  <data name="SystemDefault" xml:space="preserve">
+    <value>系统默认</value>
+  </data>
+  <data name="SystemDefaultWithValue" xml:space="preserve">
+    <value>系统默认 ({value})</value>
+  </data>
+  <data name="TabCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {无标签页} other {# 个标签页}}</value>
+  </data>
+  <data name="TerminalAskBeforeClosingRunningSessionsLabel" xml:space="preserve">
+    <value>关闭正在运行的会话前询问</value>
+  </data>
+  <data name="TerminalBellLabel" xml:space="preserve">
+    <value>响铃</value>
+  </data>
+  <data name="TerminalBlinkCursorLabel" xml:space="preserve">
+    <value>闪烁光标</value>
+  </data>
+  <data name="TerminalClipboardReadLabel" xml:space="preserve">
+    <value>剪贴板读取</value>
+  </data>
+  <data name="TerminalClipboardWriteLabel" xml:space="preserve">
+    <value>剪贴板写入</value>
+  </data>
+  <data name="TerminalCompatibilityLabel" xml:space="preserve">
+    <value>兼容性</value>
+  </data>
+  <data name="TerminalConnectionStartupSettingsLiveText" xml:space="preserve">
+    <value>连接启动设置保存在每个已保存的连接或已保存屏幕面板中；此配置文件仅控制终端行为与渲染。</value>
+  </data>
+  <data name="TerminalContinuityHeading" xml:space="preserve">
+    <value>连续性</value>
+  </data>
+  <data name="TerminalCursorBufferHeading" xml:space="preserve">
+    <value>光标与缓冲区</value>
+  </data>
+  <data name="TerminalCursorShapeLabel" xml:space="preserve">
+    <value>光标形状</value>
+  </data>
+  <data name="TerminalCustomizeTerminalBehaviorAppearanceDescription" xml:space="preserve">
+    <value>自定义终端行为与外观。更改将应用于新会话。</value>
+  </data>
+  <data name="TerminalEnableIMEInputLabel" xml:space="preserve">
+    <value>启用输入法 (IME) 输入</value>
+  </data>
+  <data name="TerminalEndManagedRemoteSessionAccessibleName" xml:space="preserve">
+    <value>结束托管远程会话</value>
+  </data>
+  <data name="TerminalEndSessionButton" xml:space="preserve">
+    <value>结束会话</value>
+  </data>
+  <data name="TerminalForgetButton" xml:space="preserve">
+    <value>忽略</value>
+  </data>
+  <data name="TerminalForgetManagedRemoteSessionRecordAccessibleName" xml:space="preserve">
+    <value>忽略托管远程会话记录</value>
+  </data>
+  <data name="TerminalHowCaretDrawnHowDescription" xml:space="preserve">
+    <value>光标的绘制方式以及每个会话保留的历史记录行数。</value>
+  </data>
+  <data name="TerminalInputSafetyHeading" xml:space="preserve">
+    <value>输入与安全</value>
+  </data>
+  <data name="TerminalIntegrationCompatibilityHeading" xml:space="preserve">
+    <value>集成与兼容性</value>
+  </data>
+  <data name="TerminalManagedRemoteSessionsHeading" xml:space="preserve">
+    <value>托管远程会话</value>
+  </data>
+  <data name="TerminalMultiplexSSHTerminalsLabel" xml:space="preserve">
+    <value>复用 SSH 终端</value>
+  </data>
+  <data name="TerminalNewSSHTerminalsUseDescription" xml:space="preserve">
+    <value>新建的 SSH 终端将使用由应用托管的 tmux 会话，并在不可用时回退到 GNU Screen。断开连接或关闭 Asura 会保留该会话；显式关闭面板、标签页或工作区则会结束它。</value>
+  </data>
+  <data name="TerminalNoManagedRemoteSessionsText" xml:space="preserve">
+    <value>无托管远程会话</value>
+  </data>
+  <data name="TerminalOpenTerminalLinksLabel" xml:space="preserve">
+    <value>打开终端链接</value>
+  </data>
+  <data name="TerminalScrollbackLinesLabel" xml:space="preserve">
+    <value>回滚行数</value>
+  </data>
+  <data name="TerminalSessionsCreatedAsuraRemainDescription" xml:space="preserve">
+    <value>由 Asura 创建的会话会保留在此处，直到你结束或忽略它们。</value>
+  </data>
+  <data name="TerminalShellIntegrationLabel" xml:space="preserve">
+    <value>Shell 集成</value>
+  </data>
+  <data name="TerminalTerminalKeymapLabel" xml:space="preserve">
+    <value>终端按键映射</value>
+  </data>
+  <data name="TerminalTerminalSettingsApplyNewSessionsDescription" xml:space="preserve">
+    <value>终端设置将应用于新会话。</value>
+  </data>
+  <data name="TimeFormatLabel" xml:space="preserve">
+    <value>时间格式</value>
+  </data>
+  <data name="TipAddPanel" xml:space="preserve">
+    <value>添加面板</value>
+  </data>
+  <data name="TipCloseTab" xml:space="preserve">
+    <value>关闭标签页</value>
+  </data>
+  <data name="TipNewTab" xml:space="preserve">
+    <value>新建标签页</value>
+  </data>
+  <data name="TipRunStatement" xml:space="preserve">
+    <value>运行语句</value>
+  </data>
+  <data name="TipToggleAgentPanel" xml:space="preserve">
+    <value>显示或隐藏智能体面板</value>
+  </data>
+  <data name="TwelveHour" xml:space="preserve">
+    <value>12 小时制</value>
+  </data>
+  <data name="TwentyFourHour" xml:space="preserve">
+    <value>24 小时制</value>
+  </data>
+  <data name="VaultDpapiStatus" xml:space="preserve">
+    <value>凭据已为你的 Windows 用户账户加密。</value>
+  </data>
+  <data name="VaultDpapiUnavailable" xml:space="preserve">
+    <value>Windows DPAPI 密钥库仅在 Windows 上可用。</value>
+  </data>
+  <data name="VaultInstallSecretTool" xml:space="preserve">
+    <value>要在 {store} 中存储密码，请安装 libsecret 中的 secret-tool 命令，然后重启 Asura。</value>
+  </data>
+  <data name="VaultKeychainUnavailable" xml:space="preserve">
+    <value>Keychain Services 仅在 macOS 上可用。</value>
+  </data>
+  <data name="VaultMemoryOnlyStatus" xml:space="preserve">
+    <value>凭据仅在当前进程中可用，重启后不会保留。</value>
+  </data>
+  <data name="VaultOpenFailed" xml:space="preserve">
+    <value>Asura 无法打开 {store}。请重启 Asura，然后重试。</value>
+  </data>
+  <data name="VaultPassphraseStatus" xml:space="preserve">
+    <value>凭据已使用你的密钥库口令加密。</value>
+  </data>
+  <data name="VaultPlatformUnsupported" xml:space="preserve">
+    <value>Asura 无法在此操作系统上存储密码和密钥。</value>
+  </data>
+  <data name="VaultSecretServiceUnavailable" xml:space="preserve">
+    <value>Secret Service 需要 Linux 以及可用的 secret-tool 可执行文件。</value>
+  </data>
+  <data name="VaultStoredInLoginStatus" xml:space="preserve">
+    <value>凭据存储在你的登录 {store} 中。</value>
+  </data>
+  <data name="VaultStoredInStatus" xml:space="preserve">
+    <value>凭据存储在 {store} 中。</value>
+  </data>
+  <data name="VaultWindowsOnly" xml:space="preserve">
+    <value>{store} 仅在 Windows 上可用。</value>
+  </data>
+  <data name="WarningCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {无警告} other {# 条警告}}</value>
+  </data>
+  <data name="WorkspacesAsuraUsesAppleContainerText" xml:space="preserve">
+    <value>Asura 在此 Mac 上使用 Apple container，让每个隔离的工作区在各自独立的持久环境中运行。请安装并启动 Apple container，然后重启 Asura。</value>
+  </data>
+  <data name="WorkspacesCustomAIButton" xml:space="preserve">
+    <value>自定义 AI</value>
+  </data>
+  <data name="WorkspacesCustomNetworkButton" xml:space="preserve">
+    <value>自定义网络</value>
+  </data>
+  <data name="WorkspacesDeleteSavedScreenTooltip" xml:space="preserve">
+    <value>删除已保存的屏幕</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedSavedScreenAccessibleName" xml:space="preserve">
+    <value>删除选中的已保存屏幕</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedWorkspaceAccessibleName" xml:space="preserve">
+    <value>删除选中的工作区</value>
+  </data>
+  <data name="WorkspacesDeleteWorkspaceTooltip" xml:space="preserve">
+    <value>删除工作区</value>
+  </data>
+  <data name="WorkspacesDismissButton" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="WorkspacesDismissSavedScreenDeleteNoticeAccessibleName" xml:space="preserve">
+    <value>关闭已保存屏幕删除通知</value>
+  </data>
+  <data name="WorkspacesEditLayoutAccessibleName" xml:space="preserve">
+    <value>编辑布局 {name}</value>
+  </data>
+  <data name="WorkspacesEditScreenAccessibleName" xml:space="preserve">
+    <value>编辑已保存屏幕 {name}</value>
+  </data>
+  <data name="WorkspacesEditWorkspaceAccessibleName" xml:space="preserve">
+    <value>编辑工作区 {name}</value>
+  </data>
+  <data name="WorkspacesExportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>导出你的 Asura 配置</value>
+  </data>
+  <data name="WorkspacesExportButton" xml:space="preserve">
+    <value>导出…</value>
+  </data>
+  <data name="WorkspacesExportImportConnectionsScreensDescription" xml:space="preserve">
+    <value>将连接、屏幕、布局、配置文件、主题和快捷键导出或导入为单个 JSON 文件。</value>
+  </data>
+  <data name="WorkspacesExportImportHeading" xml:space="preserve">
+    <value>导出与导入</value>
+  </data>
+  <data name="WorkspacesHasAISettingsOwnTooltip" xml:space="preserve">
+    <value>使用自己的 AI 设置，而非应用默认设置</value>
+  </data>
+  <data name="WorkspacesHasNetworkSettingsOwnTooltip" xml:space="preserve">
+    <value>使用自己的网络设置，而非应用默认设置</value>
+  </data>
+  <data name="WorkspacesImportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>导入 Asura 配置</value>
+  </data>
+  <data name="WorkspacesImportButton" xml:space="preserve">
+    <value>导入…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerButton" xml:space="preserve">
+    <value>安装 Apple container…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerEnableTitle" xml:space="preserve">
+    <value>安装 Apple container 以启用工作区隔离</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerRuntimeAccessibleName" xml:space="preserve">
+    <value>安装 Apple container 运行时</value>
+  </data>
+  <data name="WorkspacesIsolatedText" xml:space="preserve">
+    <value>已隔离</value>
+  </data>
+  <data name="WorkspacesIsolatedWorkspaceAccessibleName" xml:space="preserve">
+    <value>{name} 已隔离</value>
+  </data>
+  <data name="WorkspacesLayoutCantSave" xml:space="preserve">
+    <value>Asura 尚无法保存该布局。请检查每个槽位在网格中是否都有位置，然后重新保存。</value>
+  </data>
+  <data name="WorkspacesLayoutChangesPending" xml:space="preserve">
+    <value>请先保存或放弃当前的布局更改。</value>
+  </data>
+  <data name="WorkspacesLayoutDefaultName" xml:space="preserve">
+    <value>布局</value>
+  </data>
+  <data name="WorkspacesLayoutDesignerButton" xml:space="preserve">
+    <value>布局设计器…</value>
+  </data>
+  <data name="WorkspacesLayoutGridRange" xml:space="preserve">
+    <value>布局的行数和列数必须在 1 到 4 之间。</value>
+  </data>
+  <data name="WorkspacesLayoutMissing" xml:space="preserve">
+    <value>该布局已不存在。</value>
+  </data>
+  <data name="WorkspacesLayoutsHeading" xml:space="preserve">
+    <value>布局</value>
+  </data>
+  <data name="WorkspacesManageSavedWorkspacesScreensDescription" xml:space="preserve">
+    <value>管理已保存的工作区、它们打开的屏幕以及启动布局。</value>
+  </data>
+  <data name="WorkspacesMoveAsuraSetupLabel" xml:space="preserve">
+    <value>迁移你的 Asura 配置</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenAccessibleName" xml:space="preserve">
+    <value>新建已保存屏幕</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenTooltip" xml:space="preserve">
+    <value>新建已保存屏幕…</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceAccessibleName" xml:space="preserve">
+    <value>新建工作区</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceTooltip" xml:space="preserve">
+    <value>新建工作区…</value>
+  </data>
+  <data name="WorkspacesNoLayoutsHeading" xml:space="preserve">
+    <value>暂无布局</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerFirst" xml:space="preserve">
+    <value>保存布局前，请先打开布局设计器。</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerMakeOneDescription" xml:space="preserve">
+    <value>打开布局设计器创建一个布局。</value>
+  </data>
+  <data name="WorkspacesOwnAiAccessibleName" xml:space="preserve">
+    <value>{name} 拥有自己的 AI 设置</value>
+  </data>
+  <data name="WorkspacesOwnNetworkAccessibleName" xml:space="preserve">
+    <value>{name} 拥有自己的网络设置</value>
+  </data>
+  <data name="WorkspacesReopenTabsPanelsConnectionsDescription" xml:space="preserve">
+    <value>重新打开上次会话中的标签页、面板、连接和位置。</value>
+  </data>
+  <data name="WorkspacesRestoreSavedScreenJustDeletedHelpText" xml:space="preserve">
+    <value>恢复刚刚删除的已保存屏幕。</value>
+  </data>
+  <data name="WorkspacesRestoreSessionsOnStartLabel" xml:space="preserve">
+    <value>启动时恢复会话</value>
+  </data>
+  <data name="WorkspacesRunsOwnPersistentEnvironmentTooltip" xml:space="preserve">
+    <value>在独立的持久环境中运行</value>
+  </data>
+  <data name="WorkspacesSavedScreensHeading" xml:space="preserve">
+    <value>已保存的屏幕</value>
+  </data>
+  <data name="WorkspacesStartupHeading" xml:space="preserve">
+    <value>启动</value>
+  </data>
+  <data name="WorkspacesUndoBringsBackSavedHelpText" xml:space="preserve">
+    <value>撤销将按原样恢复已保存的屏幕。已显示该屏幕的标签页不会改变。</value>
+  </data>
+  <data name="WorkspacesUndoButton" xml:space="preserve">
+    <value>撤销</value>
+  </data>
+  <data name="WorkspacesUndoDeletedSavedScreenAccessibleName" xml:space="preserve">
+    <value>撤销删除已保存屏幕</value>
+  </data>
+  <data name="WorkspacesWorkspacesHeading" xml:space="preserve">
+    <value>工作区</value>
+  </data>
+</root>

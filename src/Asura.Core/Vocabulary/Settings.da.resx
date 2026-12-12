@@ -1,0 +1,2934 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutAboutAsuraTitle" xml:space="preserve">
+    <value>Om Asura</value>
+  </data>
+  <data name="AboutAcknowledgmentsButton" xml:space="preserve">
+    <value>Anerkendelser…</value>
+  </data>
+  <data name="AboutAcknowledgmentsMissing" xml:space="preserve">
+    <value>Asura kunne ikke finde sin anerkendelsesfil. Geninstaller Asura for at gendanne den.</value>
+  </data>
+  <data name="AboutAcknowledgmentsNoApp" xml:space="preserve">
+    <value>Asura kunne ikke finde en app til at åbne anerkendelsesfilen.</value>
+  </data>
+  <data name="AboutApplicationUpdateStatusAccessibleName" xml:space="preserve">
+    <value>Status for programopdatering</value>
+  </data>
+  <data name="AboutBundledText" xml:space="preserve">
+    <value>Medfølgende</value>
+  </data>
+  <data name="AboutChannelDevelopment" xml:space="preserve">
+    <value>Udviklingsbuild</value>
+  </data>
+  <data name="AboutChannelGitHub" xml:space="preserve">
+    <value>Direkte · GitHub · {channel}</value>
+  </data>
+  <data name="AboutChannelLinuxPackageManager" xml:space="preserve">
+    <value>Linux-pakkehåndtering</value>
+  </data>
+  <data name="AboutChannelMacAppStore" xml:space="preserve">
+    <value>Mac App Store</value>
+  </data>
+  <data name="AboutChannelMicrosoftStore" xml:space="preserve">
+    <value>Microsoft Store</value>
+  </data>
+  <data name="AboutCheckApplicationUpdatesAccessibleName" xml:space="preserve">
+    <value>Søg efter programopdateringer</value>
+  </data>
+  <data name="AboutCheckUpdatesButton" xml:space="preserve">
+    <value>Søg efter opdateringer</value>
+  </data>
+  <data name="AboutDownloadApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>Download programopdatering</value>
+  </data>
+  <data name="AboutDownloadUpdateButton" xml:space="preserve">
+    <value>Download opdatering</value>
+  </data>
+  <data name="AboutOpenSourceComponentsHeading" xml:space="preserve">
+    <value>Open source-komponenter</value>
+  </data>
+  <data name="AboutPreparingUpdateRestartAccessibleName" xml:space="preserve">
+    <value>Forbereder genstart for opdatering</value>
+  </data>
+  <data name="AboutRestartApplyApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>Genstart for at installere programopdatering</value>
+  </data>
+  <data name="AboutRestartUpdateButton" xml:space="preserve">
+    <value>Genstart for at opdatere</value>
+  </data>
+  <data name="AboutUpToDate" xml:space="preserve">
+    <value>Asura er opdateret.</value>
+  </data>
+  <data name="AboutUpdateApplyFailed" xml:space="preserve">
+    <value>Asura kunne ikke genstarte for at fuldføre opdateringen, så den blev ikke installeret. Prøv igen.</value>
+  </data>
+  <data name="AboutUpdateAvailable" xml:space="preserve">
+    <value>Version {version} er tilgængelig.</value>
+  </data>
+  <data name="AboutUpdateCheckFailed" xml:space="preserve">
+    <value>Opdateringstjekket mislykkedes. Tjek din forbindelse, og prøv igen.</value>
+  </data>
+  <data name="AboutUpdateChecking" xml:space="preserve">
+    <value>Søger efter opdateringer…</value>
+  </data>
+  <data name="AboutUpdateDownloadFailed" xml:space="preserve">
+    <value>Kunne ikke downloade opdateringen. Prøv igen.</value>
+  </data>
+  <data name="AboutUpdateDownloadProgressAccessibleName" xml:space="preserve">
+    <value>Status for download af opdatering</value>
+  </data>
+  <data name="AboutUpdateDownloading" xml:space="preserve">
+    <value>Downloader version {version} · {percent}</value>
+  </data>
+  <data name="AboutUpdateFailed" xml:space="preserve">
+    <value>Asura kunne ikke opdatere. Prøv igen.</value>
+  </data>
+  <data name="AboutUpdateIdle" xml:space="preserve">
+    <value>Asura har ikke søgt efter opdateringer endnu. Den tjekker kort efter opstart og derefter med nogle timers mellemrum.</value>
+  </data>
+  <data name="AboutUpdateManagedExternally" xml:space="preserve">
+    <value>Din installationskilde søger efter, downloader og installerer opdateringer.</value>
+  </data>
+  <data name="AboutUpdateNotInstalledByInstaller" xml:space="preserve">
+    <value>Denne kopi af Asura blev ikke installeret med Asura-installationsprogrammet og kan derfor ikke opdatere sig selv. Download den nyeste version i stedet.</value>
+  </data>
+  <data name="AboutUpdateNowTooltip" xml:space="preserve">
+    <value>Opdater til version {version} og genstart</value>
+  </data>
+  <data name="AboutUpdatePreparingRestart" xml:space="preserve">
+    <value>Lukker sessioner og gemmer arbejdsområdets tilstand før genstart…</value>
+  </data>
+  <data name="AboutUpdateReady" xml:space="preserve">
+    <value>Version {version} er klar. Genstart for at installere den.</value>
+  </data>
+  <data name="AboutUpdateUnavailable" xml:space="preserve">
+    <value>Opdateringer er ikke tilgængelige for dette build.</value>
+  </data>
+  <data name="AboutVersionUpdatesOpenSourceDescription" xml:space="preserve">
+    <value>Version, opdateringer og de open source-komponenter, som Asura indeholder.</value>
+  </data>
+  <data name="AiAIProvidersAccessibleName" xml:space="preserve">
+    <value>AI-udbydere</value>
+  </data>
+  <data name="AiAPIKeyLabel" xml:space="preserve">
+    <value>API-nøgle</value>
+  </data>
+  <data name="AiAddAIProviderAccessibleName" xml:space="preserve">
+    <value>Tilføj AI-udbyder</value>
+  </data>
+  <data name="AiAddFirstAIProviderAccessibleName" xml:space="preserve">
+    <value>Tilføj første AI-udbyder</value>
+  </data>
+  <data name="AiAddInstructionsHowAgentWatermark" xml:space="preserve">
+    <value>Tilføj instruktioner til, hvordan agenten skal arbejde…</value>
+  </data>
+  <data name="AiAddLocalRemoteMCPDescription" xml:space="preserve">
+    <value>Tilføj en lokal eller ekstern MCP-server for at gøre dens valgte værktøjer tilgængelige for agenten.</value>
+  </data>
+  <data name="AiAddMCPServerAccessibleName" xml:space="preserve">
+    <value>Tilføj MCP-server</value>
+  </data>
+  <data name="AiAddProviderBelowThenText" xml:space="preserve">
+    <value>Tilføj en udbyder nedenfor, og vælg derefter standardudbyder og -model her.</value>
+  </data>
+  <data name="AiAddProviderButton" xml:space="preserve">
+    <value>Tilføj udbyder…</value>
+  </data>
+  <data name="AiAddProviderStartUsingDescription" xml:space="preserve">
+    <value>Tilføj en udbyder for at begynde at bruge AI-agenten.</value>
+  </data>
+  <data name="AiAddProviderTooltip" xml:space="preserve">
+    <value>Tilføj udbyder…</value>
+  </data>
+  <data name="AiAddServerTooltip" xml:space="preserve">
+    <value>Tilføj server…</value>
+  </data>
+  <data name="AiAgentCanReadOperateDescription" xml:space="preserve">
+    <value>Agenten kan læse og betjene andre apps via tilgængelighed, når systemet tillader det, og du slår tilladelserne til skrivebordsapps til.</value>
+  </data>
+  <data name="AiAgentHistoryHeading" xml:space="preserve">
+    <value>Agentens historik</value>
+  </data>
+  <data name="AiAgentHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Opbevaring af agentens historik</value>
+  </data>
+  <data name="AiAgentHistoryStatusAccessibleName" xml:space="preserve">
+    <value>Status for agentens historik</value>
+  </data>
+  <data name="AiAskButton" xml:space="preserve">
+    <value>Spørg</value>
+  </data>
+  <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
+    <value>Grundinstruktioner, der føjes til hver ny agentsamtale. Et arbejdsområde eller en gemt skærm kan tilsidesætte dem.</value>
+  </data>
+  <data name="AiCapabilityPermissionAccessibleName" xml:space="preserve">
+    <value>Tilladelse til {name}</value>
+  </data>
+  <data name="AiChooseAgentDefaultsConnectDescription" xml:space="preserve">
+    <value>Vælg standardindstillinger for agenten, forbind modeludbydere, og administrer MCP-servere. Arbejdsområder og gemte skærme kan tilsidesætte agentens standarder.</value>
+  </data>
+  <data name="AiChooseAvailableProviderValidText" xml:space="preserve">
+    <value>Vælg en tilgængelig udbyder og en gyldig model. Standarden gemmes, når begge er angivet.</value>
+  </data>
+  <data name="AiChooseCredentialBindingAboveText" xml:space="preserve">
+    <value>Vælg en legitimationsbinding ovenfor.</value>
+  </data>
+  <data name="AiChooseHowMuchAgentDescription" xml:space="preserve">
+    <value>Vælg, hvor meget af agentens historik der skal gemmes, eller eksporter en oversigt over tidligere kørsler.</value>
+  </data>
+  <data name="AiChooseProviderError" xml:space="preserve">
+    <value>Vælg den udbyder, denne API-nøgle hører til.</value>
+  </data>
+  <data name="AiChooseProviderWatermark" xml:space="preserve">
+    <value>Vælg en udbyder</value>
+  </data>
+  <data name="AiChooseServerSettingError" xml:space="preserve">
+    <value>Vælg den serverindstilling, denne legitimation udfylder.</value>
+  </data>
+  <data name="AiChooseServerSettingWatermark" xml:space="preserve">
+    <value>Vælg en server og indstilling</value>
+  </data>
+  <data name="AiClearHistoryButton" xml:space="preserve">
+    <value>Ryd historik</value>
+  </data>
+  <data name="AiClearMCPDiagnosticHistoryAccessibleName" xml:space="preserve">
+    <value>Ryd diagnostikhistorik for MCP</value>
+  </data>
+  <data name="AiCompactionModelLabel" xml:space="preserve">
+    <value>Komprimeringsmodel</value>
+  </data>
+  <data name="AiConnectLocalRemoteMCPText" xml:space="preserve">
+    <value>Forbind lokale eller eksterne MCP-servere, og vælg hvilke værktøjer de stiller til rådighed, eller lad en anden agent på denne computer bruge Asuras værktøjer.</value>
+  </data>
+  <data name="AiConnectedMCPServersAccessibleName" xml:space="preserve">
+    <value>Forbundne MCP-servere</value>
+  </data>
+  <data name="AiConnectedServersHeading" xml:space="preserve">
+    <value>Forbundne servere</value>
+  </data>
+  <data name="AiCredentialBindingLabel" xml:space="preserve">
+    <value>Legitimationsbinding</value>
+  </data>
+  <data name="AiDefaultAIModelAccessibleName" xml:space="preserve">
+    <value>Standard-AI-model</value>
+  </data>
+  <data name="AiDefaultAIProviderProfileAccessibleName" xml:space="preserve">
+    <value>Standardprofil for AI-udbyder</value>
+  </data>
+  <data name="AiDefaultAgentConfigurationHeading" xml:space="preserve">
+    <value>Standardkonfiguration for agent</value>
+  </data>
+  <data name="AiDefaultAgentSystemPromptAccessibleName" xml:space="preserve">
+    <value>Standard-systemprompt for agent</value>
+  </data>
+  <data name="AiDefaultAgentToolPermissionsAccessibleName" xml:space="preserve">
+    <value>Standardtilladelser til agentværktøjer</value>
+  </data>
+  <data name="AiDefaultEveryWorkspaceAgentDescription" xml:space="preserve">
+    <value>Standarden for alle arbejdsområder. Agenten bruger den, medmindre det aktuelle arbejdsområde eller den gemte skærm har sine egne AI-indstillinger.</value>
+  </data>
+  <data name="AiDefaultModelLabel" xml:space="preserve">
+    <value>Standardmodel</value>
+  </data>
+  <data name="AiDeleteProviderTooltip" xml:space="preserve">
+    <value>Slet udbyder…</value>
+  </data>
+  <data name="AiDeleteSelectedAIProviderAccessibleName" xml:space="preserve">
+    <value>Slet valgt AI-udbyder</value>
+  </data>
+  <data name="AiDeleteSelectedMCPServerAccessibleName" xml:space="preserve">
+    <value>Slet valgt MCP-server</value>
+  </data>
+  <data name="AiDeleteServerTooltip" xml:space="preserve">
+    <value>Slet server…</value>
+  </data>
+  <data name="AiDesktopAutomationHeading" xml:space="preserve">
+    <value>Skrivebordsautomatisering</value>
+  </data>
+  <data name="AiEditMcpServerAccessibleName" xml:space="preserve">
+    <value>Rediger MCP-serveren {name}</value>
+  </data>
+  <data name="AiEditProviderAccessibleName" xml:space="preserve">
+    <value>Rediger AI-udbyderen {name}</value>
+  </data>
+  <data name="AiExpandEditOffAskHelpText" xml:space="preserve">
+    <value>Udvid for at redigere tilladelserne Fra, Spørg og Auto for hver funktion.</value>
+  </data>
+  <data name="AiExportAgentHistoryAccessibleName" xml:space="preserve">
+    <value>Eksporter agentens historik</value>
+  </data>
+  <data name="AiExportHistoryLabel" xml:space="preserve">
+    <value>Eksporter historik</value>
+  </data>
+  <data name="AiKeepHistoryLabel" xml:space="preserve">
+    <value>Gem historik</value>
+  </data>
+  <data name="AiLongConversationsCompactAutomaticallyDescription" xml:space="preserve">
+    <value>Lange samtaler komprimeres automatisk, før de når udbyderens kontekstgrænse.</value>
+  </data>
+  <data name="AiMCPCredentialBindingAccessibleName" xml:space="preserve">
+    <value>MCP-legitimationsbinding</value>
+  </data>
+  <data name="AiMCPCredentialKindAccessibleName" xml:space="preserve">
+    <value>Type af MCP-legitimation</value>
+  </data>
+  <data name="AiMCPCredentialLabelAccessibleName" xml:space="preserve">
+    <value>Etiket for MCP-legitimation</value>
+  </data>
+  <data name="AiMCPCredentialValueAccessibleName" xml:space="preserve">
+    <value>Værdi for MCP-legitimation</value>
+  </data>
+  <data name="AiMcpCredentialDescription" xml:space="preserve">
+    <value>Gem en legitimation til en gemt MCP-server. Værdier bliver i {store}.</value>
+  </data>
+  <data name="AiMcpServerAccessibleName" xml:space="preserve">
+    <value>MCP-server {name}</value>
+  </data>
+  <data name="AiMcpServerStatusAccessibleName" xml:space="preserve">
+    <value>MCP-serverstatus · {status}</value>
+  </data>
+  <data name="AiModelProvidersSharedAllWorkspacesDescription" xml:space="preserve">
+    <value>Modeludbydere, delt mellem alle arbejdsområder.</value>
+  </data>
+  <data name="AiModelUsedCompactLongAccessibleName" xml:space="preserve">
+    <value>Model, der bruges til at komprimere lange AI-samtaler</value>
+  </data>
+  <data name="AiModelUsedGenerateAIAccessibleName" xml:space="preserve">
+    <value>Model, der bruges til at generere titler til AI-samtaler</value>
+  </data>
+  <data name="AiNoMCPServerConfiguredHeading" xml:space="preserve">
+    <value>Ingen MCP-server konfigureret</value>
+  </data>
+  <data name="AiNoProviderConfiguredHeading" xml:space="preserve">
+    <value>Ingen udbyder konfigureret</value>
+  </data>
+  <data name="AiOpenSystemSettingsButton" xml:space="preserve">
+    <value>Åbn Systemindstillinger…</value>
+  </data>
+  <data name="AiProviderAPIKeyHeading" xml:space="preserve">
+    <value>API-nøgle til udbyder</value>
+  </data>
+  <data name="AiProviderApiKeyDescription" xml:space="preserve">
+    <value>Gem en API-nøgle til en gemt udbyder. Nøgler bliver i {store}.</value>
+  </data>
+  <data name="AiProviderDefaultModel" xml:space="preserve">
+    <value>Standardmodel: {model}</value>
+  </data>
+  <data name="AiProviderLabel" xml:space="preserve">
+    <value>Udbyder</value>
+  </data>
+  <data name="AiProviderOrder" xml:space="preserve">
+    <value>Rækkefølge {order}</value>
+  </data>
+  <data name="AiProviderProfileLabel" xml:space="preserve">
+    <value>Udbyderprofil</value>
+  </data>
+  <data name="AiProvidersHeading" xml:space="preserve">
+    <value>Udbydere</value>
+  </data>
+  <data name="AiRecordPastRunsOneFileDescription" xml:space="preserve">
+    <value>En oversigt over tidligere kørsler som én fil.</value>
+  </data>
+  <data name="AiServerTokenWatermark" xml:space="preserve">
+    <value>Servertoken</value>
+  </data>
+  <data name="AiServersAgentCanCallDescription" xml:space="preserve">
+    <value>Servere, som agenten kan kalde. Hver server viser de værktøjer, den tilbyder; aktiver kun dem, du ønsker.</value>
+  </data>
+  <data name="AiStoreAIProviderCredentialAccessibleName" xml:space="preserve">
+    <value>Gem legitimation til AI-udbyder</value>
+  </data>
+  <data name="AiStoreMCPCredentialHeading" xml:space="preserve">
+    <value>Gem MCP-legitimation</value>
+  </data>
+  <data name="AiSystemPromptHeading" xml:space="preserve">
+    <value>Systemprompt</value>
+  </data>
+  <data name="AiTestMcpServerAccessibleName" xml:space="preserve">
+    <value>Test MCP-serveren {name}</value>
+  </data>
+  <data name="AiTheseKeepAISettingsDescription" xml:space="preserve">
+    <value>Disse har deres egne AI-indstillinger, så ændringer her påvirker dem ikke.</value>
+  </data>
+  <data name="AiTitleModelLabel" xml:space="preserve">
+    <value>Titelmodel</value>
+  </data>
+  <data name="AiToolPermissionsMenuItem" xml:space="preserve">
+    <value>Værktøjstilladelser</value>
+  </data>
+  <data name="AiWhenConfiguredTitleGenerationDescription" xml:space="preserve">
+    <value>Når den er konfigureret, kører titelgenerering én gang efter det første fuldførte svar.</value>
+  </data>
+  <data name="AiWorkspacesTheirOwnSettingsLabel" xml:space="preserve">
+    <value>Arbejdsområder med egne indstillinger</value>
+  </data>
+  <data name="AppearanceAccentFollowSystem" xml:space="preserve">
+    <value>Følg systemets accentfarve</value>
+  </data>
+  <data name="AppearanceAccentHeading" xml:space="preserve">
+    <value>Accentfarve</value>
+  </data>
+  <data name="AppearanceAccentModeAccessibleName" xml:space="preserve">
+    <value>Accenttilstand</value>
+  </data>
+  <data name="AppearanceAccentSourceBrand" xml:space="preserve">
+    <value>Asura-brand</value>
+  </data>
+  <data name="AppearanceAccentSourceCustom" xml:space="preserve">
+    <value>brugerdefineret</value>
+  </data>
+  <data name="AppearanceAccentSourceHost" xml:space="preserve">
+    <value>systemet</value>
+  </data>
+  <data name="AppearanceAccentStatus" xml:space="preserve">
+    <value>Accentfarve: {source}</value>
+  </data>
+  <data name="AppearanceAccentStatusAdjusted" xml:space="preserve">
+    <value>Accentfarve: {source} · kontrastjusteret</value>
+  </data>
+  <data name="AppearanceAppearanceValidationStatusAccessibleName" xml:space="preserve">
+    <value>Valideringsstatus for udseende</value>
+  </data>
+  <data name="AppearanceApplicationSavesAutomatically" xml:space="preserve">
+    <value>Appens udseende gemmes automatisk.</value>
+  </data>
+  <data name="AppearanceApplicationTextSizeLabel" xml:space="preserve">
+    <value>Appens tekststørrelse</value>
+  </data>
+  <data name="AppearanceAppliesOnlyWhenSourceCustomDescription" xml:space="preserve">
+    <value>Gælder kun, når kilden er Brugerdefineret.</value>
+  </data>
+  <data name="AppearanceAsuraFollowsSystemsAppearanceDescription" xml:space="preserve">
+    <value>Asura følger systemets udseende. Tilsidesæt det kun, hvis Asura skal se anderledes ud.</value>
+  </data>
+  <data name="AppearanceAsuraOrangeButton" xml:space="preserve">
+    <value>Asura Orange</value>
+  </data>
+  <data name="AppearanceBackgroundLabel" xml:space="preserve">
+    <value>Baggrund</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityLabel" xml:space="preserve">
+    <value>Baggrundsopacitet</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityRange" xml:space="preserve">
+    <value>Baggrundsopacitet skal være fra {minimum}% til {maximum}%.</value>
+  </data>
+  <data name="AppearanceBottomText" xml:space="preserve">
+    <value>Nederst</value>
+  </data>
+  <data name="AppearanceColorFormatInvalid" xml:space="preserve">
+    <value>Angiv hver farve som seks hex-cifre, f.eks. #FF8800.</value>
+  </data>
+  <data name="AppearanceColorModeDarkAccessibleName" xml:space="preserve">
+    <value>Farvetilstand Mørk</value>
+  </data>
+  <data name="AppearanceColorModeLightAccessibleName" xml:space="preserve">
+    <value>Farvetilstand Lys</value>
+  </data>
+  <data name="AppearanceColorModeSystemAccessibleName" xml:space="preserve">
+    <value>Farvetilstand System</value>
+  </data>
+  <data name="AppearanceColorsHeading" xml:space="preserve">
+    <value>Farver</value>
+  </data>
+  <data name="AppearanceCompactButton" xml:space="preserve">
+    <value>Kompakt</value>
+  </data>
+  <data name="AppearanceCompactDensityAccessibleName" xml:space="preserve">
+    <value>Kompakt tæthed</value>
+  </data>
+  <data name="AppearanceContentGlass" xml:space="preserve">
+    <value>indhold i glas</value>
+  </data>
+  <data name="AppearanceContentOpaque" xml:space="preserve">
+    <value>uigennemsigtigt indhold</value>
+  </data>
+  <data name="AppearanceContrastAccentWarning" xml:space="preserve">
+    <value>brugerdefineret accentfarve kan være svær at skelne i én farvetilstand</value>
+  </data>
+  <data name="AppearanceContrastAnsiWarning" xml:space="preserve">
+    <value>{count, plural, one {# ANSI-farve er under 4,5:1 mod terminalbaggrunden} other {# ANSI-farver er under 4,5:1 mod terminalbaggrunden}}</value>
+  </data>
+  <data name="AppearanceContrastCursorWarning" xml:space="preserve">
+    <value>kontrasten for terminalmarkøren er {ratio}:1 (3:1 anbefales)</value>
+  </data>
+  <data name="AppearanceContrastSelectedTextWarning" xml:space="preserve">
+    <value>kontrasten for markeret terminaltekst er {ratio}:1 (4,5:1 anbefales)</value>
+  </data>
+  <data name="AppearanceContrastSelectionEdgeWarning" xml:space="preserve">
+    <value>kontrasten for terminalmarkeringens kant er {ratio}:1 (3:1 anbefales)</value>
+  </data>
+  <data name="AppearanceContrastTextWarning" xml:space="preserve">
+    <value>kontrasten for terminaltekst er {ratio}:1 (4,5:1 anbefales)</value>
+  </data>
+  <data name="AppearanceContrastWarning" xml:space="preserve">
+    <value>Kontrastadvarsel: {warnings}.</value>
+  </data>
+  <data name="AppearanceCornersUIHeading" xml:space="preserve">
+    <value>Hjørner og brugerflade</value>
+  </data>
+  <data name="AppearanceCursorLabel" xml:space="preserve">
+    <value>Markør</value>
+  </data>
+  <data name="AppearanceCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>Brugerdefineret accentfarve</value>
+  </data>
+  <data name="AppearanceCustomColorLabel" xml:space="preserve">
+    <value>Brugerdefineret farve</value>
+  </data>
+  <data name="AppearanceCustomizeHowAppLooksDescription" xml:space="preserve">
+    <value>Tilpas appens udseende — farveskema, accentfarve og vinduesstil.</value>
+  </data>
+  <data name="AppearanceDarkText" xml:space="preserve">
+    <value>Mørk</value>
+  </data>
+  <data name="AppearanceDensityLabel" xml:space="preserve">
+    <value>Tæthed</value>
+  </data>
+  <data name="AppearanceDensityTranslucencyHasBeenTooltip" xml:space="preserve">
+    <value>Tæthed eller halvgennemsigtighed afviger fra denne profils standarder.</value>
+  </data>
+  <data name="AppearanceDiscardChangesButton" xml:space="preserve">
+    <value>Kasser ændringer</value>
+  </data>
+  <data name="AppearanceDiscardChangesDetail" xml:space="preserve">
+    <value>Nogle ændringer af udseendet kunne ikke gemmes. Hvis du kasserer dem, gendannes det senest gemte udseende.</value>
+  </data>
+  <data name="AppearanceDiscardChangesHeading" xml:space="preserve">
+    <value>Kasser ændringer af udseende?</value>
+  </data>
+  <data name="AppearanceDiscardUnsavedAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>Kasser ikke-gemte ændringer af udseende</value>
+  </data>
+  <data name="AppearanceEffectiveAccentStatusAccessibleName" xml:space="preserve">
+    <value>Gældende status for accentfarve</value>
+  </data>
+  <data name="AppearanceEffectiveAppearanceStatusAccessibleName" xml:space="preserve">
+    <value>Gældende status for udseende</value>
+  </data>
+  <data name="AppearanceEffectiveMaterialStatusAccessibleName" xml:space="preserve">
+    <value>Gældende status for materiale</value>
+  </data>
+  <data name="AppearanceEffectiveStatus" xml:space="preserve">
+    <value>Aktiv: {profile} · {mode}</value>
+  </data>
+  <data name="AppearanceEffectiveStatusHighContrast" xml:space="preserve">
+    <value>Aktiv: {profile} · {mode} · Høj kontrast</value>
+  </data>
+  <data name="AppearanceExportDialogTitle" xml:space="preserve">
+    <value>Eksporter udseende</value>
+  </data>
+  <data name="AppearanceExportFailed" xml:space="preserve">
+    <value>Kunne ikke eksportere udseendetemaet.</value>
+  </data>
+  <data name="AppearanceExportWaitForSave" xml:space="preserve">
+    <value>Vent på, at udseendet er færdig med at gemme, og eksporter det derefter.</value>
+  </data>
+  <data name="AppearanceExported" xml:space="preserve">
+    <value>Flytbart udseendetema eksporteret.</value>
+  </data>
+  <data name="AppearanceFamilyLabel" xml:space="preserve">
+    <value>Familie</value>
+  </data>
+  <data name="AppearanceFileInvalid" xml:space="preserve">
+    <value>Denne fil er ikke et Asura-udseendetema, eller også er den beskadiget.</value>
+  </data>
+  <data name="AppearanceFileNoPermission" xml:space="preserve">
+    <value>Asura har ikke tilladelse til at åbne denne fil.</value>
+  </data>
+  <data name="AppearanceFileUnreadable" xml:space="preserve">
+    <value>Kunne ikke læse udseendetemaet. Kontroller, at filen stadig findes, og prøv igen.</value>
+  </data>
+  <data name="AppearanceFineTuneTerminalPaletteDescription" xml:space="preserve">
+    <value>Finjuster terminalpaletten, og gennemgå dens ANSI-farver.</value>
+  </data>
+  <data name="AppearanceFollowSystemButton" xml:space="preserve">
+    <value>Følg system</value>
+  </data>
+  <data name="AppearanceFollowSystemUsesSystemsDescription" xml:space="preserve">
+    <value>Følg system bruger systemets tekststørrelse. Ændringer træder i kraft med det samme.</value>
+  </data>
+  <data name="AppearanceFontFamilyInvalid" xml:space="preserve">
+    <value>Angiv navnet på en skrifttypefamilie på én linje.</value>
+  </data>
+  <data name="AppearanceFontHeading" xml:space="preserve">
+    <value>Skrifttype</value>
+  </data>
+  <data name="AppearanceFontSizeRange" xml:space="preserve">
+    <value>Skriftstørrelsen skal være fra 6 til 96 punkt.</value>
+  </data>
+  <data name="AppearanceForegroundLabel" xml:space="preserve">
+    <value>Forgrund</value>
+  </data>
+  <data name="AppearanceGlassPanelsLabel" xml:space="preserve">
+    <value>Glaspaneler</value>
+  </data>
+  <data name="AppearanceImportDialogTitle" xml:space="preserve">
+    <value>Importer udseende</value>
+  </data>
+  <data name="AppearanceLeftText" xml:space="preserve">
+    <value>Venstre</value>
+  </data>
+  <data name="AppearanceLetDesktopShowThroughDescription" xml:space="preserve">
+    <value>Lad også skrivebordet skinne igennem panelerne, ikke kun sidepanelerne og titellinjen.</value>
+  </data>
+  <data name="AppearanceLightText" xml:space="preserve">
+    <value>Lys</value>
+  </data>
+  <data name="AppearanceLineHeightLabel" xml:space="preserve">
+    <value>Linjehøjde</value>
+  </data>
+  <data name="AppearanceLineHeightLoose" xml:space="preserve">
+    <value>Løs</value>
+  </data>
+  <data name="AppearanceLineHeightRange" xml:space="preserve">
+    <value>Linjehøjden skal være fra 0,8 til 3.</value>
+  </data>
+  <data name="AppearanceLineHeightTight" xml:space="preserve">
+    <value>Tæt</value>
+  </data>
+  <data name="AppearanceLiquidGlassUnavailable" xml:space="preserve">
+    <value>Liquid Glass er ikke tilgængelig; bruger macOS Classic</value>
+  </data>
+  <data name="AppearanceMaterialActive" xml:space="preserve">
+    <value>Vinduesmateriale: aktivt · {content}</value>
+  </data>
+  <data name="AppearanceMaterialGlassSidebar" xml:space="preserve">
+    <value>Vinduesmateriale: sidepanel og skinne i glas · {content}</value>
+  </data>
+  <data name="AppearanceMaterialHighContrast" xml:space="preserve">
+    <value>Vinduesmateriale: uigennemsigtig reserve (høj kontrast)</value>
+  </data>
+  <data name="AppearanceMaterialOff" xml:space="preserve">
+    <value>Vinduesmateriale: fra</value>
+  </data>
+  <data name="AppearanceMaterialReducedTransparency" xml:space="preserve">
+    <value>Vinduesmateriale: uigennemsigtig reserve (reduceret gennemsigtighed)</value>
+  </data>
+  <data name="AppearanceMaterialUnsupported" xml:space="preserve">
+    <value>Vinduesmateriale: uigennemsigtig reserve (ikke understøttet af denne vært)</value>
+  </data>
+  <data name="AppearanceModeMatchSystem" xml:space="preserve">
+    <value>Følg system</value>
+  </data>
+  <data name="AppearanceModeSummary" xml:space="preserve">
+    <value>Tilstand: {mode}</value>
+  </data>
+  <data name="AppearanceNoTerminalProfile" xml:space="preserve">
+    <value>Der er ingen terminalprofil at vise en forhåndsvisning af.</value>
+  </data>
+  <data name="AppearanceNormalButton" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="AppearanceNormalDensityAccessibleName" xml:space="preserve">
+    <value>Normal tæthed</value>
+  </data>
+  <data name="AppearanceOffLeavesMaterialsOwnDescription" xml:space="preserve">
+    <value>Fra lader materialets egen halvgennemsigtighed være uændret. Til maler vinduets farve hen over det: lavere værdier lader mere af skrivebordet skinne igennem; ved fuld styrke fremstår det som en ramme omkring panelerne frem for som glas.</value>
+  </data>
+  <data name="AppearanceOpacityClear" xml:space="preserve">
+    <value>Gennemsigtig</value>
+  </data>
+  <data name="AppearanceOpacityOpaque" xml:space="preserve">
+    <value>Uigennemsigtig</value>
+  </data>
+  <data name="AppearanceOverrideBackgroundOpacityAccessibleName" xml:space="preserve">
+    <value>Tilsidesæt baggrundsopacitet</value>
+  </data>
+  <data name="AppearanceOverrideSystemAppearanceAccessibleName" xml:space="preserve">
+    <value>Tilsidesæt systemets udseende</value>
+  </data>
+  <data name="AppearancePaddingSpacingCornerRoundingDescription" xml:space="preserve">
+    <value>Indvendig margen, mellemrum og hjørneafrunding i brugerfladen.</value>
+  </data>
+  <data name="AppearancePaletteLabel" xml:space="preserve">
+    <value>Palet</value>
+  </data>
+  <data name="AppearancePickCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>Vælg en brugerdefineret accentfarve</value>
+  </data>
+  <data name="AppearancePickPresetStartCustomDescription" xml:space="preserve">
+    <value>Vælg en forudindstilling, eller start fra en brugerdefineret palet. Ændringer gælder straks for alle terminaler.</value>
+  </data>
+  <data name="AppearancePickTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>Vælg terminalens baggrundsfarve</value>
+  </data>
+  <data name="AppearancePickTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>Vælg terminalens markørfarve</value>
+  </data>
+  <data name="AppearancePickTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>Vælg terminalens forgrundsfarve</value>
+  </data>
+  <data name="AppearancePickTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>Vælg terminalens markeringsfarve</value>
+  </data>
+  <data name="AppearancePlatformProfileLabel" xml:space="preserve">
+    <value>Platformsprofil</value>
+  </data>
+  <data name="AppearancePlatformSummary" xml:space="preserve">
+    <value>Platform: {platform}</value>
+  </data>
+  <data name="AppearancePreviewFailed" xml:space="preserve">
+    <value>Kan ikke forhåndsvise disse indstillinger. Kontroller værdierne, og prøv igen.</value>
+  </data>
+  <data name="AppearancePreviewHeading" xml:space="preserve">
+    <value>Forhåndsvisning</value>
+  </data>
+  <data name="AppearancePreviewInUse" xml:space="preserve">
+    <value>Udseendet redigeres allerede i et andet vindue. Anvend eller annuller den forhåndsvisning, før du redigerer her.</value>
+  </data>
+  <data name="AppearanceProfileMacOsClassic" xml:space="preserve">
+    <value>macOS Classic</value>
+  </data>
+  <data name="AppearanceProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS Liquid Glass</value>
+  </data>
+  <data name="AppearanceProfileSettingsChangedAccessibleName" xml:space="preserve">
+    <value>Profilindstillinger ændret</value>
+  </data>
+  <data name="AppearancePutsBackTerminalPaletteHelpText" xml:space="preserve">
+    <value>Gendanner terminalpaletten og skrifttypen fra da denne side blev åbnet.</value>
+  </data>
+  <data name="AppearanceResetAppDefaultsButton" xml:space="preserve">
+    <value>Nulstil appstandarder</value>
+  </data>
+  <data name="AppearanceResetApplicationAppearanceDefaultsAccessibleName" xml:space="preserve">
+    <value>Nulstil appens udseende til standard</value>
+  </data>
+  <data name="AppearanceRetrySavingAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>Prøv at gemme ændringer af udseende igen</value>
+  </data>
+  <data name="AppearanceRevertButton" xml:space="preserve">
+    <value>Gendan</value>
+  </data>
+  <data name="AppearanceRevertTerminalPaletteFontAccessibleName" xml:space="preserve">
+    <value>Gendan terminalpaletten og skrifttypen</value>
+  </data>
+  <data name="AppearanceRightText" xml:space="preserve">
+    <value>Højre</value>
+  </data>
+  <data name="AppearanceSampleAccentColorScreenAccessibleName" xml:space="preserve">
+    <value>Hent accentfarven fra skærmen</value>
+  </data>
+  <data name="AppearanceSampleColorHint" xml:space="preserve">
+    <value>Klik hvor som helst for at hente farve til {field} · Esc for at annullere</value>
+  </data>
+  <data name="AppearanceSampleColorScreenTooltip" xml:space="preserve">
+    <value>Hent en farve fra skærmen</value>
+  </data>
+  <data name="AppearanceSampleColorWindowTooltip" xml:space="preserve">
+    <value>Hent en farve fra vinduet</value>
+  </data>
+  <data name="AppearanceSampleTerminalBackgroundColorWindowAccessibleName" xml:space="preserve">
+    <value>Hent terminalens baggrundsfarve fra vinduet</value>
+  </data>
+  <data name="AppearanceSampleTerminalCursorColorWindowAccessibleName" xml:space="preserve">
+    <value>Hent terminalens markørfarve fra vinduet</value>
+  </data>
+  <data name="AppearanceSampleTerminalForegroundColorWindowAccessibleName" xml:space="preserve">
+    <value>Hent terminalens forgrundsfarve fra vinduet</value>
+  </data>
+  <data name="AppearanceSampleTerminalSelectionColorWindowAccessibleName" xml:space="preserve">
+    <value>Hent terminalens markeringsfarve fra vinduet</value>
+  </data>
+  <data name="AppearanceSaveCanceled" xml:space="preserve">
+    <value>Lagring af ændringer i udseendet blev annulleret.</value>
+  </data>
+  <data name="AppearanceSaveChangesFailed" xml:space="preserve">
+    <value>Asura kunne ikke gemme ændringerne i udseendet. Prøv igen.</value>
+  </data>
+  <data name="AppearanceSaveFailed" xml:space="preserve">
+    <value>Kan ikke gemme udseendet. Kontroller værdierne, og prøv igen.</value>
+  </data>
+  <data name="AppearanceSaved" xml:space="preserve">
+    <value>Udseende gemt.</value>
+  </data>
+  <data name="AppearanceSavedAppearanceHeading" xml:space="preserve">
+    <value>Gemt udseende</value>
+  </data>
+  <data name="AppearanceSavedConnectionsText" xml:space="preserve">
+    <value>Gemte forbindelser</value>
+  </data>
+  <data name="AppearanceSavedProfileShellRendersDescription" xml:space="preserve">
+    <value>Den gemte profil, sådan som skallen gengiver den lige nu.</value>
+  </data>
+  <data name="AppearanceSavedRestored" xml:space="preserve">
+    <value>Gemt udseende gendannet.</value>
+  </data>
+  <data name="AppearanceScaleApplicationTextAcrossDescription" xml:space="preserve">
+    <value>Skaler appens tekst i alle Asura-vinduer.</value>
+  </data>
+  <data name="AppearanceScreensText" xml:space="preserve">
+    <value>Skærme</value>
+  </data>
+  <data name="AppearanceScrollbackRange" xml:space="preserve">
+    <value>Tilbagerulning skal være fra 0 til 10.000.000 linjer.</value>
+  </data>
+  <data name="AppearanceSelectionLabel" xml:space="preserve">
+    <value>Markering</value>
+  </data>
+  <data name="AppearanceSetBackgroundOpacityLabel" xml:space="preserve">
+    <value>Angiv baggrundsopacitet</value>
+  </data>
+  <data name="AppearanceSettingsText" xml:space="preserve">
+    <value>Indstillinger</value>
+  </data>
+  <data name="AppearanceShowDesktopThroughWindowsDescription" xml:space="preserve">
+    <value>Lad skrivebordet skinne igennem vinduets sidepaneler og titellinje.</value>
+  </data>
+  <data name="AppearanceShowTabBarLabel" xml:space="preserve">
+    <value>Vis fanebjælke</value>
+  </data>
+  <data name="AppearanceShowWorkspacesPanelLabel" xml:space="preserve">
+    <value>Vis arbejdsområdepanel</value>
+  </data>
+  <data name="AppearanceSizeLabel" xml:space="preserve">
+    <value>Størrelse</value>
+  </data>
+  <data name="AppearanceSourceLabel" xml:space="preserve">
+    <value>Kilde</value>
+  </data>
+  <data name="AppearanceSpaciousButton" xml:space="preserve">
+    <value>Rummelig</value>
+  </data>
+  <data name="AppearanceSpaciousDensityAccessibleName" xml:space="preserve">
+    <value>Rummelig tæthed</value>
+  </data>
+  <data name="AppearanceSystemText" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="AppearanceTabPlacementLabel" xml:space="preserve">
+    <value>Faneplacering</value>
+  </data>
+  <data name="AppearanceTabStripBottomAccessibleName" xml:space="preserve">
+    <value>Fanebjælke nederst</value>
+  </data>
+  <data name="AppearanceTabStripOnLeftAccessibleName" xml:space="preserve">
+    <value>Fanebjælke til venstre</value>
+  </data>
+  <data name="AppearanceTabStripOnRightAccessibleName" xml:space="preserve">
+    <value>Fanebjælke til højre</value>
+  </data>
+  <data name="AppearanceTabStripTopAccessibleName" xml:space="preserve">
+    <value>Fanebjælke øverst</value>
+  </data>
+  <data name="AppearanceTabsWorkspacesHeading" xml:space="preserve">
+    <value>Faner og arbejdsområder</value>
+  </data>
+  <data name="AppearanceTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>Terminalens baggrundsfarve</value>
+  </data>
+  <data name="AppearanceTerminalContrastStatusAccessibleName" xml:space="preserve">
+    <value>Kontraststatus for terminal</value>
+  </data>
+  <data name="AppearanceTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>Terminalens markørfarve</value>
+  </data>
+  <data name="AppearanceTerminalFontFamilyAccessibleName" xml:space="preserve">
+    <value>Terminalens skrifttypefamilie</value>
+  </data>
+  <data name="AppearanceTerminalFontSizeAccessibleName" xml:space="preserve">
+    <value>Terminalens skriftstørrelse</value>
+  </data>
+  <data name="AppearanceTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>Terminalens forgrundsfarve</value>
+  </data>
+  <data name="AppearanceTerminalLineHeightAccessibleName" xml:space="preserve">
+    <value>Terminalens linjehøjde</value>
+  </data>
+  <data name="AppearanceTerminalPaletteHeading" xml:space="preserve">
+    <value>Terminalpalet</value>
+  </data>
+  <data name="AppearanceTerminalProfilesTypefaceSizeDescription" xml:space="preserve">
+    <value>Terminalprofilens skrifttype, størrelse og linjehøjde.</value>
+  </data>
+  <data name="AppearanceTerminalSaveFailed" xml:space="preserve">
+    <value>Kunne ikke gemme terminalens udseende.</value>
+  </data>
+  <data name="AppearanceTerminalSaveRefused" xml:space="preserve">
+    <value>Asura kunne ikke gemme terminalens udseende. Kontroller skrifttype, størrelser og farver, og prøv igen.</value>
+  </data>
+  <data name="AppearanceTerminalSavesAutomatically" xml:space="preserve">
+    <value>Terminalens udseende gemmes automatisk. Gendan sætter paletten og skrifttypen tilbage til, da denne side blev åbnet.</value>
+  </data>
+  <data name="AppearanceTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>Terminalens markeringsfarve</value>
+  </data>
+  <data name="AppearanceTextScaleFollowHost" xml:space="preserve">
+    <value>Følg vært</value>
+  </data>
+  <data name="AppearanceTextSizeRange" xml:space="preserve">
+    <value>Tekststørrelsen skal være fra 50% til 400%.</value>
+  </data>
+  <data name="AppearanceTextSizeSummary" xml:space="preserve">
+    <value>Tekststørrelse: {size}</value>
+  </data>
+  <data name="AppearanceThemeFileType" xml:space="preserve">
+    <value>Asura-udseendetema</value>
+  </data>
+  <data name="AppearanceThemeHeading" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="AppearanceTopText" xml:space="preserve">
+    <value>Øverst</value>
+  </data>
+  <data name="AppearanceTranslucencyLabel" xml:space="preserve">
+    <value>Halvgennemsigtighed</value>
+  </data>
+  <data name="AppearanceTranslucentTerminalBackgroundLabel" xml:space="preserve">
+    <value>Halvgennemsigtig terminalbaggrund</value>
+  </data>
+  <data name="AppearanceTryAgainButton" xml:space="preserve">
+    <value>Prøv igen</value>
+  </data>
+  <data name="AppearanceTypographyHeading" xml:space="preserve">
+    <value>Typografi</value>
+  </data>
+  <data name="AppearanceUsePaletteAccessibleName" xml:space="preserve">
+    <value>Brug paletten {name}</value>
+  </data>
+  <data name="AppearanceWhereInterfaceAccentComesDescription" xml:space="preserve">
+    <value>Hvor brugerfladens accentfarve kommer fra.</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription" xml:space="preserve">
+    <value>Hvor fanebjælken er placeret, samt hvordan arbejdsområdepanelet er arrangeret.</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription2" xml:space="preserve">
+    <value>Hvor fanebjælken er placeret</value>
+  </data>
+  <data name="AppearanceWhichEdgeWorkspacesPanelDescription" xml:space="preserve">
+    <value>Hvilken kant arbejdsområdepanelet sidder ved</value>
+  </data>
+  <data name="AppearanceWhichSystemsLookMatchDescription" xml:space="preserve">
+    <value>Hvilket systems udseende der skal matches: vinduesknapper, hjørneradius og tæthed.</value>
+  </data>
+  <data name="AppearanceWindowCornersDensityInterfaceBehaviorDescription" xml:space="preserve">
+    <value>Vindueshjørner, tæthed og brugerfladens adfærd.</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnLeftAccessibleName" xml:space="preserve">
+    <value>Arbejdsområdepanel til venstre</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnRightAccessibleName" xml:space="preserve">
+    <value>Arbejdsområdepanel til højre</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelPlacementLabel" xml:space="preserve">
+    <value>Placering af arbejdsområdepanel</value>
+  </data>
+  <data name="ArtifactCount" xml:space="preserve">
+    <value>{count, plural, one {# artefakt} other {# artefakter}}</value>
+  </data>
+  <data name="BrowserAddBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Tilføj browserprofil</value>
+  </data>
+  <data name="BrowserAddPersistentBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Tilføj vedvarende browserprofil</value>
+  </data>
+  <data name="BrowserAddPersistentButton" xml:space="preserve">
+    <value>Tilføj vedvarende</value>
+  </data>
+  <data name="BrowserAddPrivateButton" xml:space="preserve">
+    <value>Tilføj privat</value>
+  </data>
+  <data name="BrowserAddPrivateSessionBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Tilføj browserprofil til privat session</value>
+  </data>
+  <data name="BrowserAddProfileTooltip" xml:space="preserve">
+    <value>Tilføj profil…</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationHostAccessibleName" xml:space="preserve">
+    <value>Vært for browserens HTTP-godkendelse</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationNetworkRouteAccessibleName" xml:space="preserve">
+    <value>Netværksrute for browserens HTTP-godkendelse</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPasswordAccessibleName" xml:space="preserve">
+    <value>Adgangskode for browserens HTTP-godkendelse</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPortAccessibleName" xml:space="preserve">
+    <value>Port for browserens HTTP-godkendelse</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationProtocolAccessibleName" xml:space="preserve">
+    <value>Protokol for browserens HTTP-godkendelse</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationRealmAccessibleName" xml:space="preserve">
+    <value>Realm for browserens HTTP-godkendelse</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationSchemeAccessibleName" xml:space="preserve">
+    <value>Skema for browserens HTTP-godkendelse</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationUsernameAccessibleName" xml:space="preserve">
+    <value>Brugernavn for browserens HTTP-godkendelse</value>
+  </data>
+  <data name="BrowserBrowsingDataHeading" xml:space="preserve">
+    <value>Browserdata</value>
+  </data>
+  <data name="BrowserCancelBrowserProfileClearingAccessibleName" xml:space="preserve">
+    <value>Annuller rydning af browserprofil</value>
+  </data>
+  <data name="BrowserClearCookiesButton" xml:space="preserve">
+    <value>Ryd cookies</value>
+  </data>
+  <data name="BrowserClearCookiesHTTPAuthenticationDescription" xml:space="preserve">
+    <value>Ryd cookies eller HTTP-godkendelse for den valgte profil hver for sig. For at nulstille alle dens data skal du først lukke alle browserpaneler, der bruger den. Downloads er blokeret, og rydning rører aldrig dine egne filer.</value>
+  </data>
+  <data name="BrowserClearCookiesSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Ryd cookies for den valgte browserprofil</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationButton" xml:space="preserve">
+    <value>Ryd HTTP-godkendelse</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationSelectedAccessibleName" xml:space="preserve">
+    <value>Ryd HTTP-godkendelse for den valgte browserprofil</value>
+  </data>
+  <data name="BrowserConnectThroughLabel" xml:space="preserve">
+    <value>Forbind via</value>
+  </data>
+  <data name="BrowserDefaultBrowserProfileSharingAccessibleName" xml:space="preserve">
+    <value>Deling af standardbrowserprofil</value>
+  </data>
+  <data name="BrowserDefaultNamedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Standard navngiven browserprofil</value>
+  </data>
+  <data name="BrowserDefaultNamedProfileLabel" xml:space="preserve">
+    <value>Standard navngiven profil</value>
+  </data>
+  <data name="BrowserDefaultProfileSharingLabel" xml:space="preserve">
+    <value>Deling af standardprofil</value>
+  </data>
+  <data name="BrowserDefaultsHeading" xml:space="preserve">
+    <value>Standarder</value>
+  </data>
+  <data name="BrowserDeleteMenuItem" xml:space="preserve">
+    <value>Slet…</value>
+  </data>
+  <data name="BrowserDeleteProfileTooltip" xml:space="preserve">
+    <value>Slet profil…</value>
+  </data>
+  <data name="BrowserDeleteSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Slet valgt browserprofil</value>
+  </data>
+  <data name="BrowserDetachButton" xml:space="preserve">
+    <value>Fjern</value>
+  </data>
+  <data name="BrowserDetachSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Fjern HTTP-godkendelse fra valgt browserprofil</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationDetail" xml:space="preserve">
+    <value>Den HTTP-godkendelse, du har indtastet for denne browserprofil, er ikke gemt. Hvis du kasserer den, beholder profilen den godkendelse, den havde.</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationHeading" xml:space="preserve">
+    <value>Kasser ændringer af HTTP-godkendelse?</value>
+  </data>
+  <data name="BrowserDiscardedWhenPanelClosesTooltip" xml:space="preserve">
+    <value>Kasseres, når dens panel lukkes</value>
+  </data>
+  <data name="BrowserEnableProfileAccessibleName" xml:space="preserve">
+    <value>Aktiver browserprofilen {name}</value>
+  </data>
+  <data name="BrowserHTTPAuthenticationHeading" xml:space="preserve">
+    <value>HTTP-godkendelse</value>
+  </data>
+  <data name="BrowserHttpAuthenticationDescription" xml:space="preserve">
+    <value>Besvarer Basic- eller Digest-loginanmodninger fra ét websted, nået ad én vej, for den valgte profil. Adgangskoden bliver i {store}.</value>
+  </data>
+  <data name="BrowserKeptBetweenRunsEncryptedTooltip" xml:space="preserve">
+    <value>Gemmes mellem kørsler, krypteres når Asura afsluttes</value>
+  </data>
+  <data name="BrowserLeavePasswordEmptyKeepText" xml:space="preserve">
+    <value>Lad adgangskoden være tom for at beholde den gemte. Den indbyggede profil kan ikke gemme godkendelse. Åbne browserpaneler beholder de profilindstillinger, de startede med, indtil de lukkes.</value>
+  </data>
+  <data name="BrowserManageBrowserProfilesPersistentDescription" xml:space="preserve">
+    <value>Administrer browserprofiler. Vedvarende profiler gemmer cookies, webstedsdata, cache og historik i krypteret lagring mellem kørsler. Tilladelsesanmodninger og downloads er blokeret.</value>
+  </data>
+  <data name="BrowserNamedBrowserProfilesAccessibleName" xml:space="preserve">
+    <value>Navngivne browserprofiler</value>
+  </data>
+  <data name="BrowserNamedProfilesHeading" xml:space="preserve">
+    <value>Navngivne profiler</value>
+  </data>
+  <data name="BrowserNewBrowserProfileNameAccessibleName" xml:space="preserve">
+    <value>Nyt navn på browserprofil</value>
+  </data>
+  <data name="BrowserNewProfileNameWatermark" xml:space="preserve">
+    <value>Nyt profilnavn</value>
+  </data>
+  <data name="BrowserOperationsWatermark" xml:space="preserve">
+    <value>Drift</value>
+  </data>
+  <data name="BrowserPersistentProfilesEncryptedWhenDescription" xml:space="preserve">
+    <value>Vedvarende profiler krypteres, når Asura afsluttes, og gendannes næste gang den åbnes. Private profiler kasseres, når deres panel lukkes. Vælg en profil for at administrere dens godkendelse og gemte data nedenfor.</value>
+  </data>
+  <data name="BrowserPersistentProfilesKeepCookiesDescription" xml:space="preserve">
+    <value>Vedvarende profiler gemmer cookies, webstedsdata, cache og historik i krypteret lagring mellem kørsler. Tilladelsesanmodninger og downloads er blokeret.</value>
+  </data>
+  <data name="BrowserProfileNameLabel" xml:space="preserve">
+    <value>Profilnavn</value>
+  </data>
+  <data name="BrowserProtocolLabel" xml:space="preserve">
+    <value>Protokol</value>
+  </data>
+  <data name="BrowserRealmOptionalLabel" xml:space="preserve">
+    <value>Realm (valgfrit)</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingLeaveHelpText" xml:space="preserve">
+    <value>Påkrævet ved tilknytning; lad være tom for at beholde den gemte adgangskode.</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingWatermark" xml:space="preserve">
+    <value>Påkrævet ved tilknytning</value>
+  </data>
+  <data name="BrowserResetAllDataButton" xml:space="preserve">
+    <value>Nulstil alle data</value>
+  </data>
+  <data name="BrowserResetAllDataSelectedAccessibleName" xml:space="preserve">
+    <value>Nulstil alle data for den valgte browserprofil</value>
+  </data>
+  <data name="BrowserSaveAuthenticationButton" xml:space="preserve">
+    <value>Gem godkendelse</value>
+  </data>
+  <data name="BrowserSaveSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Gem HTTP-godkendelse for valgt browserprofil</value>
+  </data>
+  <data name="BrowserSavedDataLabel" xml:space="preserve">
+    <value>Gemte data</value>
+  </data>
+  <data name="BrowserSchemeLabel" xml:space="preserve">
+    <value>Skema</value>
+  </data>
+  <data name="BrowserUsedNewBrowserPanelsDescription" xml:space="preserve">
+    <value>Bruges af nye browserpaneler. Hvis den er slået fra eller mangler, giver panelet besked om det i stedet for at bruge en anden profil.</value>
+  </data>
+  <data name="BrowserWhetherBrowserPanelsUseDescription" xml:space="preserve">
+    <value>Om browserpaneler, der bruger den indbyggede standardprofil, deler én session på tværs af arbejdsområder eller holder én for hvert arbejdsområde.</value>
+  </data>
+  <data name="ClearedSnapshots" xml:space="preserve">
+    <value>{count, plural, one {Ryddede # snapshot.} other {Ryddede # snapshots.}}</value>
+  </data>
+  <data name="ConflictCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Ingen konflikter} one {# konflikt} other {# konflikter}}</value>
+  </data>
+  <data name="ConnectionsAddConnectionAccessibleName" xml:space="preserve">
+    <value>Tilføj forbindelse</value>
+  </data>
+  <data name="ConnectionsAddConnectionReachServerDescription" xml:space="preserve">
+    <value>Tilføj en forbindelse for at få adgang til en server, et cluster, en database eller eksterne filer.</value>
+  </data>
+  <data name="ConnectionsAddConnectionTooltip" xml:space="preserve">
+    <value>Tilføj forbindelse…</value>
+  </data>
+  <data name="ConnectionsCredentialsStayIn" xml:space="preserve">
+    <value>Legitimationsoplysninger til gemte forbindelser bliver i {store}.</value>
+  </data>
+  <data name="ConnectionsDeleteConnectionTooltip" xml:space="preserve">
+    <value>Slet forbindelse</value>
+  </data>
+  <data name="ConnectionsDeleteSelectedConnectionAccessibleName" xml:space="preserve">
+    <value>Slet valgt forbindelse</value>
+  </data>
+  <data name="ConnectionsEditConnectionAccessibleName" xml:space="preserve">
+    <value>Rediger forbindelsen {name}</value>
+  </data>
+  <data name="ConnectionsFilterConnectionsWatermark" xml:space="preserve">
+    <value>Filtrer forbindelser</value>
+  </data>
+  <data name="ConnectionsFilterSavedConnectionsAccessibleName" xml:space="preserve">
+    <value>Filtrer gemte forbindelser</value>
+  </data>
+  <data name="ConnectionsManageSavedTerminalFileDescription" xml:space="preserve">
+    <value>Administrer dine gemte terminal-, fil-, database- og Kubernetes-forbindelser.</value>
+  </data>
+  <data name="ConnectionsMoveWorkspaceMenuItem" xml:space="preserve">
+    <value>Flyt til arbejdsområde</value>
+  </data>
+  <data name="ConnectionsNoMatchesHeading" xml:space="preserve">
+    <value>Ingen resultater</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionMatchesFilterDescription" xml:space="preserve">
+    <value>Ingen gemt forbindelse matcher filteret.</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionsHeading" xml:space="preserve">
+    <value>Ingen gemte forbindelser</value>
+  </data>
+  <data name="ConnectionsSavedConnectionsHeading" xml:space="preserve">
+    <value>Gemte forbindelser</value>
+  </data>
+  <data name="ConnectionsSharedAllWorkspacesAnyDescription" xml:space="preserve">
+    <value>Delt af alle arbejdsområder: ethvert arbejdsområde kan åbne en i en fane eller et panel.</value>
+  </data>
+  <data name="ConnectionsTheseKeepConnectionsOnlyDescription" xml:space="preserve">
+    <value>Disse arbejdsområder har deres egne forbindelser. Åbn et arbejdsområdes indstillinger for at se dem.</value>
+  </data>
+  <data name="ConnectionsWorkspacesTheirOwnConnectionsLabel" xml:space="preserve">
+    <value>Arbejdsområder med egne forbindelser</value>
+  </data>
+  <data name="DataCurrentSessionHistoryPrivacyAccessibleName" xml:space="preserve">
+    <value>Privatliv for aktuel sessionshistorik</value>
+  </data>
+  <data name="DataExportSupportInformationWithoutDescription" xml:space="preserve">
+    <value>Eksporter supportoplysninger uden terminalindhold, kommandoer, legitimationsoplysninger eller miljøværdier.</value>
+  </data>
+  <data name="DataGettingStartedLocalPrivacyLabel" xml:space="preserve">
+    <value>Kom godt i gang og lokalt privatliv</value>
+  </data>
+  <data name="DataOpenSessionHistoryPrivacyControlsAccessibleName" xml:space="preserve">
+    <value>Åbn indstillinger for privatliv for sessionshistorik</value>
+  </data>
+  <data name="DataReviewGettingStartedSetupAccessibleName" xml:space="preserve">
+    <value>Gennemgå opsætning til at komme i gang</value>
+  </data>
+  <data name="DataReviewSetupButton" xml:space="preserve">
+    <value>Gennemgå opsætning…</value>
+  </data>
+  <data name="DataReviewSetupImportExportDescription" xml:space="preserve">
+    <value>Gennemgå opsætning, importer eller eksporter indstillinger, og administrer opbevaring af sessionshistorik.</value>
+  </data>
+  <data name="DataSessionHistoryButton" xml:space="preserve">
+    <value>Sessionshistorik</value>
+  </data>
+  <data name="DataSetupPrivacyHeading" xml:space="preserve">
+    <value>Opsætning og privatliv</value>
+  </data>
+  <data name="DiagnosticsActionUnavailable" xml:space="preserve">
+    <value>Det er ikke tilgængeligt på denne computer.</value>
+  </data>
+  <data name="DiagnosticsBundleActionCanceled" xml:space="preserve">
+    <value>Handlingen for diagnostikpakken blev annulleret.</value>
+  </data>
+  <data name="DiagnosticsBundleCreated" xml:space="preserve">
+    <value>Diagnostikpakken {name} blev oprettet.</value>
+  </data>
+  <data name="DiagnosticsBundleFileType" xml:space="preserve">
+    <value>Asura-diagnostikpakke</value>
+  </data>
+  <data name="DiagnosticsCancelDiagnosticsExportAccessibleName" xml:space="preserve">
+    <value>Annuller eksport af diagnostik</value>
+  </data>
+  <data name="DiagnosticsChooseDetailMessage" xml:space="preserve">
+    <value>Vælg, hvor mange egnede diagnostiske detaljer der skal medtages. Filtrering af hemmeligheder håndhæves altid.</value>
+  </data>
+  <data name="DiagnosticsCollecting" xml:space="preserve">
+    <value>Indsamler den valgte diagnostik.</value>
+  </data>
+  <data name="DiagnosticsCompleteSaveDialog" xml:space="preserve">
+    <value>Fuldfør eller luk systemets gem-dialog for at fortsætte.</value>
+  </data>
+  <data name="DiagnosticsCreateBundleButton" xml:space="preserve">
+    <value>Opret pakke…</value>
+  </data>
+  <data name="DiagnosticsCreateDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Opret diagnostikpakke</value>
+  </data>
+  <data name="DiagnosticsCreateFailed" xml:space="preserve">
+    <value>Asura kunne ikke oprette diagnostikfilen. Prøv igen.</value>
+  </data>
+  <data name="DiagnosticsCreateFailedNothingShared" xml:space="preserve">
+    <value>Asura kunne ikke oprette diagnostikfilen. Ingen diagnostiske detaljer blev delt. Prøv igen.</value>
+  </data>
+  <data name="DiagnosticsCreateSupportArchiveAfterDescription" xml:space="preserve">
+    <value>Opret et supportarkiv, efter du har gennemgået indholdet.</value>
+  </data>
+  <data name="DiagnosticsDestinationUnavailable" xml:space="preserve">
+    <value>Den valgte destination til diagnostik er utilgængelig eller ikke skrivbar.</value>
+  </data>
+  <data name="DiagnosticsDiagnosticDetailLabel" xml:space="preserve">
+    <value>Diagnostisk detaljeringsgrad</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsBundleHeading" xml:space="preserve">
+    <value>Diagnostikpakke</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsDetailRedactionLevelAccessibleName" xml:space="preserve">
+    <value>Detaljeringsgrad og sløringsniveau for diagnostik</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsExportProgressAccessibleName" xml:space="preserve">
+    <value>Status for eksport af diagnostik</value>
+  </data>
+  <data name="DiagnosticsExportCanceled" xml:space="preserve">
+    <value>Eksport af diagnostik blev annulleret.</value>
+  </data>
+  <data name="DiagnosticsExportDialogTitle" xml:space="preserve">
+    <value>Eksporter diagnostik</value>
+  </data>
+  <data name="DiagnosticsFullDescription" xml:space="preserve">
+    <value>Tilføjer egnede programlogge og nedbrudsrapporter; obligatorisk filtrering af hemmeligheder gælder stadig.</value>
+  </data>
+  <data name="DiagnosticsFullOption" xml:space="preserve">
+    <value>Fuld diagnostik</value>
+  </data>
+  <data name="DiagnosticsInvalidRequest" xml:space="preserve">
+    <value>Diagnostikkilden oprettede en ugyldig eksportanmodning.</value>
+  </data>
+  <data name="DiagnosticsLastExportedBundleHeading" xml:space="preserve">
+    <value>Senest eksporterede pakke</value>
+  </data>
+  <data name="DiagnosticsOpenLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Åbn seneste diagnostikpakke</value>
+  </data>
+  <data name="DiagnosticsOpenedBundle" xml:space="preserve">
+    <value>Åbnede den seneste diagnostikpakke.</value>
+  </data>
+  <data name="DiagnosticsReceiptSummary" xml:space="preserve">
+    <value>{artifacts} · {size} arkiv</value>
+  </data>
+  <data name="DiagnosticsRevealLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Vis seneste diagnostikpakke i filhåndteringen</value>
+  </data>
+  <data name="DiagnosticsRevealedBundle" xml:space="preserve">
+    <value>Viste den seneste diagnostikpakke i filhåndteringen.</value>
+  </data>
+  <data name="DiagnosticsSafeOnlyMessage" xml:space="preserve">
+    <value>Denne installation understøtter kun eksport af sikker oversigt. Filtrering af hemmeligheder håndhæves altid.</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryDescription" xml:space="preserve">
+    <value>Eksporterer komponentstatus og ydeevneoversigter med færrest diagnostiske detaljer.</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryOption" xml:space="preserve">
+    <value>Sikker oversigt</value>
+  </data>
+  <data name="DiagnosticsSecretsNeverIncludedTitle" xml:space="preserve">
+    <value>Hemmeligheder medtages aldrig</value>
+  </data>
+  <data name="DiagnosticsShowFailed" xml:space="preserve">
+    <value>Asura kunne ikke vise diagnostikfilen. Find den i den mappe, du valgte.</value>
+  </data>
+  <data name="DiagnosticsShowFolderButton" xml:space="preserve">
+    <value>Vis i mappe</value>
+  </data>
+  <data name="DiagnosticsStatusAccessibleName" xml:space="preserve">
+    <value>Status for eksport af diagnostik</value>
+  </data>
+  <data name="DiagnosticsStatusCanceled" xml:space="preserve">
+    <value>Annulleret</value>
+  </data>
+  <data name="DiagnosticsStatusChoosing" xml:space="preserve">
+    <value>Vælger</value>
+  </data>
+  <data name="DiagnosticsStatusCollecting" xml:space="preserve">
+    <value>Indsamler</value>
+  </data>
+  <data name="DiagnosticsStatusCreated" xml:space="preserve">
+    <value>Oprettet</value>
+  </data>
+  <data name="DiagnosticsStatusError" xml:space="preserve">
+    <value>Fejl</value>
+  </data>
+  <data name="DiagnosticsStatusExporting" xml:space="preserve">
+    <value>Eksporterer</value>
+  </data>
+  <data name="DiagnosticsStatusWithMessageAccessibleName" xml:space="preserve">
+    <value>Status for eksport af diagnostik: {message}</value>
+  </data>
+  <data name="DiagnosticsTerminalContentsCommandsCredentialsFootnote" xml:space="preserve">
+    <value>Terminalindhold, kommandoer, legitimationsoplysninger, miljøværdier og andre hemmeligheder føjes aldrig til pakken.</value>
+  </data>
+  <data name="DiagnosticsTooLarge" xml:space="preserve">
+    <value>Den valgte diagnostik overskrider størrelsesgrænserne for sikker eksport.</value>
+  </data>
+  <data name="DiagnosticsUnsafeContent" xml:space="preserve">
+    <value>Eksporten blev stoppet, fordi diagnostikken ikke bestod den obligatoriske sikkerhedsgennemgang.</value>
+  </data>
+  <data name="DiagnosticsWritingBundle" xml:space="preserve">
+    <value>Gennemgår og skriver diagnostikpakken.</value>
+  </data>
+  <data name="ExportSessionHistoryTitle" xml:space="preserve">
+    <value>{count, plural, one {Eksporter sessionshistorik (# session)} other {Eksporter sessionshistorik (# sessioner)}}</value>
+  </data>
+  <data name="FailedSequenceBehaviorDiscardAndShowHint" xml:space="preserve">
+    <value>Kasser og vis tip</value>
+  </data>
+  <data name="FailedSequenceBehaviorPassThrough" xml:space="preserve">
+    <value>Send igennem</value>
+  </data>
+  <data name="FileCount" xml:space="preserve">
+    <value>{count, plural, one {# fil} other {# filer}}</value>
+  </data>
+  <data name="FilesAutoLoadPreviewThresholdMegabytesAccessibleName" xml:space="preserve">
+    <value>Grænse i megabyte for automatisk indlæsning af forhåndsvisning</value>
+  </data>
+  <data name="FilesAutoLoadPreviewsUpLabel" xml:space="preserve">
+    <value>Indlæs forhåndsvisninger automatisk op til</value>
+  </data>
+  <data name="FilesChooseHowRemoteFilesDescription" xml:space="preserve">
+    <value>Vælg, hvordan eksterne filer forhåndsvises og caches. Filforbindelser findes på siden Forbindelser.</value>
+  </data>
+  <data name="FilesClearCacheButton" xml:space="preserve">
+    <value>Ryd cache</value>
+  </data>
+  <data name="FilesClearPreviewCacheAccessibleName" xml:space="preserve">
+    <value>Ryd cache til forhåndsvisning</value>
+  </data>
+  <data name="FilesKeepDownloadedPreviewsBetweenRunsLabel" xml:space="preserve">
+    <value>Behold hentede forhåndsvisninger mellem kørsler</value>
+  </data>
+  <data name="FilesMBText" xml:space="preserve">
+    <value>MB</value>
+  </data>
+  <data name="FilesMostDiskPreviewCacheDescription" xml:space="preserve">
+    <value>Maksimal diskplads, som cachen til forhåndsvisning må bruge. Når den er fuld, fjernes de mindst nyligt viste kopier først. Dette begrænser cachestørrelsen og forhindrer aldrig en forhåndsvisning.</value>
+  </data>
+  <data name="FilesPreviewCacheLabel" xml:space="preserve">
+    <value>Cache til forhåndsvisning</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitLabel" xml:space="preserve">
+    <value>Størrelsesgrænse for forhåndsvisningscache</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitMegabytesAccessibleName" xml:space="preserve">
+    <value>Størrelsesgrænse for forhåndsvisningscache i megabyte</value>
+  </data>
+  <data name="FilesRemotePreviewsHeading" xml:space="preserve">
+    <value>Eksterne forhåndsvisninger</value>
+  </data>
+  <data name="FilesSelectingRemoteFileDownloadsDescription" xml:space="preserve">
+    <value>Når du vælger en ekstern fil, hentes den til forhåndsvisning. Filer op til denne størrelse hentes i det øjeblik, de vælges; større filer viser i stedet en hent-handling, så rulning i en liste aldrig bruger båndbredde, du ikke har bedt om at bruge. Lokale filer påvirkes ikke — der hentes intet for dem.</value>
+  </data>
+  <data name="FilesWhenOnDownloadedFilesDescription" xml:space="preserve">
+    <value>Når dette er slået til, forbliver hentede filer på disken, så de åbnes øjeblikkeligt næste gang, selv efter en genstart. Når det er slået fra, gemmes forhåndsvisninger kun, mens Asura kører, i hukommelsen eller i en krypteret fil, og slettes, når du slutter. En kopi, der efterlades, hvis Asura lukker uventet, kan ikke læses.</value>
+  </data>
+  <data name="FormatSample" xml:space="preserve">
+    <value>{date} · {time} · {number} · {size}</value>
+  </data>
+  <data name="FormatSampleName" xml:space="preserve">
+    <value>Formateksempel</value>
+  </data>
+  <data name="IconPickerAllText" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="IconPickerFilterIconsWatermark" xml:space="preserve">
+    <value>Filtrer ikoner</value>
+  </data>
+  <data name="IconPickerIconCount" xml:space="preserve">
+    <value>{count, plural, one {# ikon} other {# ikoner}}</value>
+  </data>
+  <data name="IconPickerNoMatches" xml:space="preserve">
+    <value>Ingen ikoner matcher den søgning.</value>
+  </data>
+  <data name="IconPickerPickOrNarrow" xml:space="preserve">
+    <value>Vælg et, eller indsnævr søgningen.</value>
+  </data>
+  <data name="IconPickerSearchForMore" xml:space="preserve">
+    <value>Søg for at se resten af sættet.</value>
+  </data>
+  <data name="IconPickerShowEveryIconTooltip" xml:space="preserve">
+    <value>Vis alle ikoner</value>
+  </data>
+  <data name="KeybindingConflictsBeforeSave" xml:space="preserve">
+    <value>{count, plural, one {Løs # genvejskonflikt, før du gemmer. {issues}} other {Løs # genvejskonflikter, før du gemmer. {issues}}}</value>
+  </data>
+  <data name="KeymapIssueExactBinding" xml:space="preserve">
+    <value>”{shortcut}” er tildelt mere end én gang i {contexts}.</value>
+  </data>
+  <data name="KeymapIssueMenuShortcut" xml:space="preserve">
+    <value>”{shortcut}” er menugenvejen til {owner}, så menuen kører i stedet for denne kommando.</value>
+  </data>
+  <data name="KeymapIssueOverlappingContexts" xml:space="preserve">
+    <value>”{shortcut}” er flertydig i kontekster, der kan være aktive samtidigt.</value>
+  </data>
+  <data name="KeymapIssuePrefixCollision" xml:space="preserve">
+    <value>”{first}” og ”{second}” kan ikke begge fortolkes, mens deres kontekster overlapper.</value>
+  </data>
+  <data name="KeymapIssueShadowedBinding" xml:space="preserve">
+    <value>”{shortcut}” i konteksten med lavere prioritet overskygges, når begge kontekster er aktive.</value>
+  </data>
+  <data name="KeymapIssueSystemShortcut" xml:space="preserve">
+    <value>”{shortcut}” er reserveret af macOS til {owner}, så denne genvej når aldrig frem til Asura.</value>
+  </data>
+  <data name="KeymapIssueTerminalSequence" xml:space="preserve">
+    <value>Terminalgenvejen ”{shortcut}” må kun indeholde præcis ét tastetryk. Sekvenser med flere tryk er tilgængelige i programtastaturgenveje.</value>
+  </data>
+  <data name="KeymapIssueUnknownCommand" xml:space="preserve">
+    <value>Denne version af Asura har ikke kommandoen ”{command}”. Dens genvej bevares til senere versioner.</value>
+  </data>
+  <data name="KeymapIssueUnsupportedTerminalKey" xml:space="preserve">
+    <value>Terminaltasten ”{key}” understøttes ikke af alle skrivebordsgengivere.</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Sprog</value>
+  </data>
+  <data name="LanguageRegionDescription" xml:space="preserve">
+    <value>Sproget, som Asuras tekst vises på, og det område, som datoer, klokkeslæt og tal følger.</value>
+  </data>
+  <data name="LanguageRegionHeading" xml:space="preserve">
+    <value>Sprog og område</value>
+  </data>
+  <data name="NavAILabel" xml:space="preserve">
+    <value>AI</value>
+  </data>
+  <data name="NavAboutLabel" xml:space="preserve">
+    <value>Om</value>
+  </data>
+  <data name="NavAppearanceLabel" xml:space="preserve">
+    <value>Udseende</value>
+  </data>
+  <data name="NavBackToAccessibleName" xml:space="preserve">
+    <value>Tilbage til {page}</value>
+  </data>
+  <data name="NavBackToTooltip" xml:space="preserve">
+    <value>Tilbage til {page} (⌘[)</value>
+  </data>
+  <data name="NavBackTooltip" xml:space="preserve">
+    <value>Tilbage (⌘[)</value>
+  </data>
+  <data name="NavBrowserLabel" xml:space="preserve">
+    <value>Browser</value>
+  </data>
+  <data name="NavConnectionsLabel" xml:space="preserve">
+    <value>Forbindelser</value>
+  </data>
+  <data name="NavDataDiagnosticsLabel" xml:space="preserve">
+    <value>Data og diagnosticering</value>
+  </data>
+  <data name="NavFilesTransfersLabel" xml:space="preserve">
+    <value>Filer og overførsler</value>
+  </data>
+  <data name="NavForwardAccessibleName" xml:space="preserve">
+    <value>Frem</value>
+  </data>
+  <data name="NavForwardToTooltip" xml:space="preserve">
+    <value>Frem til {page} (⌘])</value>
+  </data>
+  <data name="NavForwardTooltip" xml:space="preserve">
+    <value>Frem (⌘])</value>
+  </data>
+  <data name="NavGeneralText" xml:space="preserve">
+    <value>Generelt</value>
+  </data>
+  <data name="NavKeyboardShortcutsLabel" xml:space="preserve">
+    <value>Tastaturgenveje</value>
+  </data>
+  <data name="NavNetworkingLabel" xml:space="preserve">
+    <value>Netværk</value>
+  </data>
+  <data name="NavNoResultsOnPageText" xml:space="preserve">
+    <value>Ingen resultater på denne side</value>
+  </data>
+  <data name="NavNoResultsText" xml:space="preserve">
+    <value>Ingen resultater</value>
+  </data>
+  <data name="NavNotificationsLabel" xml:space="preserve">
+    <value>Notifikationer</value>
+  </data>
+  <data name="NavPanelsText" xml:space="preserve">
+    <value>Paneler</value>
+  </data>
+  <data name="NavQuickTerminalLabel" xml:space="preserve">
+    <value>Hurtigterminal</value>
+  </data>
+  <data name="NavSearchSettingsAccessibleName" xml:space="preserve">
+    <value>Søg i indstillinger</value>
+  </data>
+  <data name="NavSecuritySecretsLabel" xml:space="preserve">
+    <value>Sikkerhed og hemmeligheder</value>
+  </data>
+  <data name="NavSettingsPagesAccessibleName" xml:space="preserve">
+    <value>Indstillingssider</value>
+  </data>
+  <data name="NavSharedAllWorkspacesText" xml:space="preserve">
+    <value>Delt af alle arbejdsområder</value>
+  </data>
+  <data name="NavTerminalLabel" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="NavWorkspacesScreensLabel" xml:space="preserve">
+    <value>Arbejdsområder og skærme</value>
+  </data>
+  <data name="NetworkConnectionMovedToWorkspace" xml:space="preserve">
+    <value>”{connection}” tilhører nu arbejdsområdet ”{workspace}”.</value>
+  </data>
+  <data name="NetworkConnectionNowShared" xml:space="preserve">
+    <value>”{connection}” deles nu af alle arbejdsområder.</value>
+  </data>
+  <data name="NetworkCredentialReady" xml:space="preserve">
+    <value>{credential} er klar. Gem ruten for at lagre den i {store}.</value>
+  </data>
+  <data name="NotificationsAgentCompletedBody" xml:space="preserve">
+    <value>Agenten fuldførte sit arbejde.</value>
+  </data>
+  <data name="NotificationsAgentFailedBody" xml:space="preserve">
+    <value>Agentkørslen mislykkedes.</value>
+  </data>
+  <data name="NotificationsAgentRunFinishesFailsDescription" xml:space="preserve">
+    <value>En agentkørsel, der afsluttes eller mislykkes, mens dens panel er ude af syne.</value>
+  </data>
+  <data name="NotificationsAgentRunNotificationsAccessibleName" xml:space="preserve">
+    <value>Notifikationer om agentkørsler</value>
+  </data>
+  <data name="NotificationsAgentRunsLabel" xml:space="preserve">
+    <value>Agentkørsler</value>
+  </data>
+  <data name="NotificationsAllowed" xml:space="preserve">
+    <value>Tilladt</value>
+  </data>
+  <data name="NotificationsAsuraPostsSystemsNotificationDescription" xml:space="preserve">
+    <value>Asura sender til systemets notifikationscenter, mens du arbejder i en anden app. Mens Asura er forrest, vises opmærksomhedsmærker på panelet, fanen og arbejdsområdet i stedet for et banner.</value>
+  </data>
+  <data name="NotificationsAuthorizedDetail" xml:space="preserve">
+    <value>Systemet viser Asuras notifikationer. Hvordan de ser ud, indstilles i Systemindstillinger.</value>
+  </data>
+  <data name="NotificationsBackgroundWorkBody" xml:space="preserve">
+    <value>Arbejdet i ”{workspace}” er afsluttet.</value>
+  </data>
+  <data name="NotificationsBackgroundWorkTitle" xml:space="preserve">
+    <value>Baggrundsarbejde afsluttet</value>
+  </data>
+  <data name="NotificationsBellBody" xml:space="preserve">
+    <value>Terminalen ringede med sin klokke.</value>
+  </data>
+  <data name="NotificationsChooseWhatAsuraPostsDescription" xml:space="preserve">
+    <value>Vælg, hvad Asura sender til systemets notifikationscenter, mens du arbejder i en anden app. Mens Asura er forrest, vises opmærksomhedsmærker på panelet, fanen og arbejdsområdet i stedet for et banner.</value>
+  </data>
+  <data name="NotificationsDefaultBody" xml:space="preserve">
+    <value>Ny notifikation</value>
+  </data>
+  <data name="NotificationsDeniedDetail" xml:space="preserve">
+    <value>Notifikationer for Asura er slået fra i Systemindstillinger, så ingen af kilderne nedenfor kan sende. Opmærksomhedsmærker inde i Asura vises stadig.</value>
+  </data>
+  <data name="NotificationsEachSourcePostsOnDescription" xml:space="preserve">
+    <value>Hver kilde sender uafhængigt af de andre. Slår du én fra, stopper dens bannere; dens opmærksomhedsmærker inde i Asura bevares.</value>
+  </data>
+  <data name="NotificationsFileTransferFinishesFailsDescription" xml:space="preserve">
+    <value>En filoverførsel, der fuldføres eller mislykkes.</value>
+  </data>
+  <data name="NotificationsFileTransferNotificationsAccessibleName" xml:space="preserve">
+    <value>Notifikationer om filoverførsler</value>
+  </data>
+  <data name="NotificationsFileTransfersLabel" xml:space="preserve">
+    <value>Filoverførsler</value>
+  </data>
+  <data name="NotificationsNotDeterminedDetail" xml:space="preserve">
+    <value>Systemet beder om tilladelse første gang, Asura har noget at fortælle dig.</value>
+  </data>
+  <data name="NotificationsNotYetAsked" xml:space="preserve">
+    <value>Endnu ikke spurgt</value>
+  </data>
+  <data name="NotificationsNotificationsAsuraLabel" xml:space="preserve">
+    <value>Notifikationer for Asura</value>
+  </data>
+  <data name="NotificationsNotificationsProgramsSendTerminalDescription" xml:space="preserve">
+    <value>Notifikationer, som programmer sender fra terminalen, klokken når terminalprofilen sender den til systemet, samt arbejde der afsluttes i et arbejdsområde i baggrunden.</value>
+  </data>
+  <data name="NotificationsOpenNotificationSettingsAsuraAccessibleName" xml:space="preserve">
+    <value>Åbn notifikationsindstillinger for Asura i Systemindstillinger</value>
+  </data>
+  <data name="NotificationsSourcesHeading" xml:space="preserve">
+    <value>Kilder</value>
+  </data>
+  <data name="NotificationsSystemPermissionHeading" xml:space="preserve">
+    <value>Systemtilladelse</value>
+  </data>
+  <data name="NotificationsTerminalNotificationsAccessibleName" xml:space="preserve">
+    <value>Terminalnotifikationer</value>
+  </data>
+  <data name="NotificationsTransferCompletedBody" xml:space="preserve">
+    <value>Filoverførslen blev fuldført.</value>
+  </data>
+  <data name="NotificationsTransferFailedBody" xml:space="preserve">
+    <value>Filoverførslen mislykkedes.</value>
+  </data>
+  <data name="NotificationsTurnedOff" xml:space="preserve">
+    <value>Slået fra</value>
+  </data>
+  <data name="NotificationsUnavailableDetail" xml:space="preserve">
+    <value>Dette system har intet notifikationscenter, som Asura kan sende til. Opmærksomhedsmærker inde i Asura vises stadig.</value>
+  </data>
+  <data name="NotificationsUnknownDetail" xml:space="preserve">
+    <value>Systemet oplyste ikke, om Asura må sende notifikationer.</value>
+  </data>
+  <data name="OnboardingCheckFailed" xml:space="preserve">
+    <value>Vi kunne ikke kontrollere din opsætning. Intet blev ændret.</value>
+  </data>
+  <data name="OnboardingCheckingSetup" xml:space="preserve">
+    <value>Kontrollerer din opsætning…</value>
+  </data>
+  <data name="OnboardingCheckingShell" xml:space="preserve">
+    <value>Kontrollerer, at din standardshell er tilgængelig.</value>
+  </data>
+  <data name="OnboardingCheckingState" xml:space="preserve">
+    <value>Kontrollerer</value>
+  </data>
+  <data name="OnboardingCheckingVault" xml:space="preserve">
+    <value>Kontrollerer, at sikker adgangskodelagring er tilgængelig.</value>
+  </data>
+  <data name="OnboardingLoadFailed" xml:space="preserve">
+    <value>Vi kunne ikke indlæse status for din opsætning. Prøv igen.</value>
+  </data>
+  <data name="OnboardingNeedsAttention" xml:space="preserve">
+    <value>Noget nedenfor kræver opmærksomhed, men du kan stadig bruge starteren.</value>
+  </data>
+  <data name="OnboardingNoLocalTerminal" xml:space="preserve">
+    <value>Ingen lokal terminal er sat op. Tilføj én under Forbindelser.</value>
+  </data>
+  <data name="OnboardingNothingAccessed" xml:space="preserve">
+    <value>Ingen terminal blev åbnet, og ingen adgangskoder blev tilgået under disse kontroller.</value>
+  </data>
+  <data name="OnboardingReviewIntroduction" xml:space="preserve">
+    <value>Sørg for, at din terminal og sikre adgangskodelagring er klar til brug.</value>
+  </data>
+  <data name="OnboardingReviewTitle" xml:space="preserve">
+    <value>Kontroller din opsætning</value>
+  </data>
+  <data name="OnboardingSaveStepFailed" xml:space="preserve">
+    <value>Vi kunne ikke gemme dette trin. Prøv igen.</value>
+  </data>
+  <data name="OnboardingSaveStepFailedNothingChanged" xml:space="preserve">
+    <value>Vi kunne ikke gemme dette trin. Intet andet blev ændret.</value>
+  </data>
+  <data name="OnboardingSaving" xml:space="preserve">
+    <value>Gemmer…</value>
+  </data>
+  <data name="OnboardingSetupReady" xml:space="preserve">
+    <value>Din opsætning er klar.</value>
+  </data>
+  <data name="OnboardingShellAvailable" xml:space="preserve">
+    <value>Din standardshell er tilgængelig.</value>
+  </data>
+  <data name="OnboardingShellFailed" xml:space="preserve">
+    <value>{error} Åbn Forbindelser for at rette det.</value>
+  </data>
+  <data name="OnboardingStillLoading" xml:space="preserve">
+    <value>Status for din opsætning indlæses stadig. Prøv igen om et øjeblik.</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnly" xml:space="preserve">
+    <value>Kun i hukommelsen</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnlyDetail" xml:space="preserve">
+    <value>Adgangskoder gemmes kun, indtil Asura lukker.</value>
+  </data>
+  <data name="OnboardingVaultPassphrase" xml:space="preserve">
+    <value>Din adgangssætning beskytter adgangskoder, der gemmes i dette arbejdsområde.</value>
+  </data>
+  <data name="OnboardingVaultSystem" xml:space="preserve">
+    <value>Adgangskoder kan lagres sikkert af dit operativsystem.</value>
+  </data>
+  <data name="OnboardingVaultUnavailableDetail" xml:space="preserve">
+    <value>Asura kan ikke gemme adgangskoder sikkert. Terminaler, der ikke behøver en gemt adgangskode, vil stadig fungere.</value>
+  </data>
+  <data name="OnboardingWelcomeIntroduction" xml:space="preserve">
+    <value>Asura kontrollerede det grundlæggende, du skal bruge for at komme i gang.</value>
+  </data>
+  <data name="OnboardingWelcomeTitle" xml:space="preserve">
+    <value>Velkommen til Asura</value>
+  </data>
+  <data name="OwnedNowShared" xml:space="preserve">
+    <value>{connections, plural, =0 {{routes, plural, one {Dens rute deles nu af alle arbejdsområder.} other {Dens # ruter deles nu af alle arbejdsområder.}}} one {{routes, plural, =0 {Dens forbindelse deles nu af alle arbejdsområder.} one {Dens forbindelse og rute deles nu af alle arbejdsområder.} other {Dens forbindelse og # ruter deles nu af alle arbejdsområder.}}} other {{routes, plural, =0 {Dens {connectionTotal, number} forbindelser deles nu af alle arbejdsområder.} one {Dens {connectionTotal, number} forbindelser og rute deles nu af alle arbejdsområder.} other {Dens {connectionTotal, number} forbindelser og # ruter deles nu af alle arbejdsområder.}}}}</value>
+  </data>
+  <data name="PlatformProfileAsura" xml:space="preserve">
+    <value>Asura</value>
+  </data>
+  <data name="PlatformProfileAutomatic" xml:space="preserve">
+    <value>Automatisk</value>
+  </data>
+  <data name="PlatformProfileCustom" xml:space="preserve">
+    <value>Tilpasset</value>
+  </data>
+  <data name="PlatformProfileGnome" xml:space="preserve">
+    <value>GNOME</value>
+  </data>
+  <data name="PlatformProfileKde" xml:space="preserve">
+    <value>KDE</value>
+  </data>
+  <data name="PlatformProfileMacOsClassic" xml:space="preserve">
+    <value>macOS Classic</value>
+  </data>
+  <data name="PlatformProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS Liquid Glass</value>
+  </data>
+  <data name="PlatformProfileWindows11" xml:space="preserve">
+    <value>Windows 11</value>
+  </data>
+  <data name="PseudoLanguageName" xml:space="preserve">
+    <value>Pseudolokaliseret engelsk</value>
+  </data>
+  <data name="RecordStrokesSubtitle" xml:space="preserve">
+    <value>{maximum, plural, one {Optag ét tastetryk i terminalen. Konflikter kontrolleres, før profilen kan gemmes.} other {Optag op til # tastetryk. Konflikter kontrolleres, før profilen kan gemmes.}}</value>
+  </data>
+  <data name="RecorderAddNonModifierKey" xml:space="preserve">
+    <value>Tilføj en tast, der ikke er en ændringstast, for at fuldføre trykket.</value>
+  </data>
+  <data name="RecorderClickHereThenPressShortcutText" xml:space="preserve">
+    <value>Klik her, og tryk derefter på genvejen</value>
+  </data>
+  <data name="RecorderConflictsCheckedBeforeProfileSubtitle" xml:space="preserve">
+    <value>Konflikter kontrolleres, før profilen kan gemmes.</value>
+  </data>
+  <data name="RecorderMenuShortcut" xml:space="preserve">
+    <value>{shortcut} er menugenvejen til {owner}.</value>
+  </data>
+  <data name="RecorderNoKeysRecordedText" xml:space="preserve">
+    <value>Ingen taster optaget</value>
+  </data>
+  <data name="RecorderPressKeys" xml:space="preserve">
+    <value>Tryk på tasterne til genvejen. Escape annullerer.</value>
+  </data>
+  <data name="RecorderPressToAddStroke" xml:space="preserve">
+    <value>Tryk på en anden tastekombination for at tilføje et tryk, eller vælg Brug genvej.</value>
+  </data>
+  <data name="RecorderPressToReplace" xml:space="preserve">
+    <value>Tryk på en ny genvej for at erstatte denne, eller vælg Brug genvej.</value>
+  </data>
+  <data name="RecorderRecordShortcutTitle" xml:space="preserve">
+    <value>Optag genvej</value>
+  </data>
+  <data name="RecorderRemoveLastButton" xml:space="preserve">
+    <value>Fjern sidste</value>
+  </data>
+  <data name="RecorderReservedBySystem" xml:space="preserve">
+    <value>{shortcut} er reserveret af macOS til {owner}. Asura modtager den aldrig.</value>
+  </data>
+  <data name="RecorderShortcutCaptureAreaAccessibleName" xml:space="preserve">
+    <value>Område til genvejsoptagelse</value>
+  </data>
+  <data name="RecorderShortcutReady" xml:space="preserve">
+    <value>Genvejen er klar til brug.</value>
+  </data>
+  <data name="RecorderTabMovesControlsEscapeCancelsText" xml:space="preserve">
+    <value>Tab flytter til betjeningselementerne; Escape annullerer.</value>
+  </data>
+  <data name="RecorderTooManyStrokes" xml:space="preserve">
+    <value>En genvej må højst bestå af {maximum, number} tastetryk.</value>
+  </data>
+  <data name="RecorderUseShortcutButton" xml:space="preserve">
+    <value>Brug genvej</value>
+  </data>
+  <data name="RegionLabel" xml:space="preserve">
+    <value>Område</value>
+  </data>
+  <data name="RemoveExtraStrokes" xml:space="preserve">
+    <value>{extra, plural, one {Denne importerede genvej har for mange tastetryk. Fjern # tastetryk for at reparere den.} other {Denne importerede genvej har for mange tastetryk. Fjern # tastetryk for at reparere den.}}</value>
+  </data>
+  <data name="RestartNote" xml:space="preserve">
+    <value>Ændringer af sprog og område træder i kraft, når Asura genstartes.</value>
+  </data>
+  <data name="SecretKindApiKey" xml:space="preserve">
+    <value>API-nøgle</value>
+  </data>
+  <data name="SecretKindCertificate" xml:space="preserve">
+    <value>Certifikat</value>
+  </data>
+  <data name="SecretKindOther" xml:space="preserve">
+    <value>Andet</value>
+  </data>
+  <data name="SecretKindPassphrase" xml:space="preserve">
+    <value>Adgangssætning</value>
+  </data>
+  <data name="SecretKindPassword" xml:space="preserve">
+    <value>Adgangskode</value>
+  </data>
+  <data name="SecretKindPrivateKey" xml:space="preserve">
+    <value>Privat nøgle</value>
+  </data>
+  <data name="SecretKindToken" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="SecretVaultAccessDenied" xml:space="preserve">
+    <value>{store} nægtede adgang til legitimationsoplysningen.</value>
+  </data>
+  <data name="SecretVaultAlreadyExists" xml:space="preserve">
+    <value>Den legitimationsoplysning findes allerede i {store}. Vælg den i stedet for at tilføje den igen.</value>
+  </data>
+  <data name="SecretVaultAuditFailed" xml:space="preserve">
+    <value>Ændringen af legitimationsoplysningen lykkedes, men Asura kunne ikke registrere den i revisionsloggen. Kontroller legitimationsoplysningen under Indstillinger › Sikkerhed og hemmeligheder, før du prøver igen.</value>
+  </data>
+  <data name="SecretVaultAuthenticationRequired" xml:space="preserve">
+    <value>Lås {store} op for at fortsætte.</value>
+  </data>
+  <data name="SecretVaultCancelled" xml:space="preserve">
+    <value>Anmodningen om legitimationsoplysning blev annulleret.</value>
+  </data>
+  <data name="SecretVaultCorruptEntry" xml:space="preserve">
+    <value>Legitimationsoplysningen i {store} er beskadiget. Slet den, og gem den igen.</value>
+  </data>
+  <data name="SecretVaultInvalidRequest" xml:space="preserve">
+    <value>Nogle af detaljerne for legitimationsoplysningen mangler. Kontroller dem, og prøv derefter igen.</value>
+  </data>
+  <data name="SecretVaultNotFound" xml:space="preserve">
+    <value>Den legitimationsoplysning findes ikke længere i {store}. Gem den igen.</value>
+  </data>
+  <data name="SecretVaultPlatformFailure" xml:space="preserve">
+    <value>{store} kunne ikke fuldføre anmodningen. Prøv igen.</value>
+  </data>
+  <data name="SecretVaultUnavailable" xml:space="preserve">
+    <value>{store} er ikke tilgængelig. Kontroller, at den er sat op og låst op, og prøv derefter igen.</value>
+  </data>
+  <data name="SecurityApplicationSecurityHeading" xml:space="preserve">
+    <value>Program­sikkerhed</value>
+  </data>
+  <data name="SecurityBackupKeyMissing" xml:space="preserve">
+    <value>Der findes krypterede migreringsbackups, men deres genoprettelsesnøgle mangler i {store}. Gendan den nøgle, før du slår programkryptering til.</value>
+  </data>
+  <data name="SecurityBackupKeyNotKept" xml:space="preserve">
+    <value>Krypterede migreringsbackups afhænger stadig af den aktive konfigurationsnøgle, og {store} beholdt den ikke. Kontroller, at den er låst op, og prøv derefter igen.</value>
+  </data>
+  <data name="SecurityCancelExportButton" xml:space="preserve">
+    <value>Annuller eksport</value>
+  </data>
+  <data name="SecurityCancelSessionHistoryExportAccessibleName" xml:space="preserve">
+    <value>Annuller eksport af sessionshistorik</value>
+  </data>
+  <data name="SecurityChooseConnectionError" xml:space="preserve">
+    <value>Vælg den forbindelse, denne legitimationsoplysning er til.</value>
+  </data>
+  <data name="SecurityChooseConnectionWatermark" xml:space="preserve">
+    <value>Vælg en forbindelse</value>
+  </data>
+  <data name="SecurityChooseFileProviderError" xml:space="preserve">
+    <value>Vælg den filudbyder, denne legitimationsoplysning er til.</value>
+  </data>
+  <data name="SecurityChooseFileProviderWatermark" xml:space="preserve">
+    <value>Vælg en filudbyder</value>
+  </data>
+  <data name="SecurityChooseKindError" xml:space="preserve">
+    <value>Vælg, hvilken type legitimationsoplysning dette er.</value>
+  </data>
+  <data name="SecurityChoosePINLabel" xml:space="preserve">
+    <value>Vælg en PIN-kode</value>
+  </data>
+  <data name="SecurityClearHistoryButton" xml:space="preserve">
+    <value>Ryd historik…</value>
+  </data>
+  <data name="SecurityClearSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Ryd sessionshistorik</value>
+  </data>
+  <data name="SecurityConfigKeyUnavailable" xml:space="preserve">
+    <value>Nøglen til konfigurationsdatabasen er ikke tilgængelig.</value>
+  </data>
+  <data name="SecurityConfirmLockAppNowDescription" xml:space="preserve">
+    <value>Bekræft den for at låse appen nu eller for at slå beskyttelsen fra.</value>
+  </data>
+  <data name="SecurityConnectionsRoutesProvidersEveryDescription" xml:space="preserve">
+    <value>Til de forbindelser, ruter og udbydere, som alle arbejdsområder deler.</value>
+  </data>
+  <data name="SecurityCredentialIDAccessibleName" xml:space="preserve">
+    <value>ID for legitimationsoplysning</value>
+  </data>
+  <data name="SecurityCredentialLastUsed" xml:space="preserve">
+    <value>Sidst brugt: {time}</value>
+  </data>
+  <data name="SecurityCredentialsWorkspacesOwnConnectionsDescription" xml:space="preserve">
+    <value>Legitimationsoplysninger til et arbejdsområdes egne forbindelser og ruter vises i dets indstillinger.</value>
+  </data>
+  <data name="SecurityCurrentPINLabel" xml:space="preserve">
+    <value>Nuværende PIN-kode</value>
+  </data>
+  <data name="SecurityCurrentStartupPINAccessibleName" xml:space="preserve">
+    <value>Nuværende PIN-kode ved start</value>
+  </data>
+  <data name="SecurityDecryptFailed" xml:space="preserve">
+    <value>Asura kunne ikke dekryptere sin indstillingsdatabase. Intet blev ændret. Prøv igen.</value>
+  </data>
+  <data name="SecurityDecryptFailedKeptKeys" xml:space="preserve">
+    <value>Asura kunne ikke dekryptere sin indstillingsdatabase, så den beholdt sine nøgler. Genstart Asura, så den kan kontrollere, hvilken nøgle databasen bruger.</value>
+  </data>
+  <data name="SecurityDeleteCredentialTooltip" xml:space="preserve">
+    <value>Slet legitimationsoplysning…</value>
+  </data>
+  <data name="SecurityDeleteSelectedCredentialAccessibleName" xml:space="preserve">
+    <value>Slet valgte legitimationsoplysning</value>
+  </data>
+  <data name="SecurityEditCredentialAccessibleName" xml:space="preserve">
+    <value>Rediger legitimationsoplysningen {label}</value>
+  </data>
+  <data name="SecurityEnableAppEncryptionLabel" xml:space="preserve">
+    <value>Aktiver appkryptering</value>
+  </data>
+  <data name="SecurityEncryptFailed" xml:space="preserve">
+    <value>Asura kunne ikke kryptere sin indstillingsdatabase. Intet blev ændret. Prøv igen.</value>
+  </data>
+  <data name="SecurityEncryptFailedKeptKeys" xml:space="preserve">
+    <value>Asura kunne ikke kryptere sin indstillingsdatabase, så den beholdt sine nøgler. Genstart Asura, så den kan kontrollere, hvilken nøgle databasen bruger.</value>
+  </data>
+  <data name="SecurityEncryptionNeedsStore" xml:space="preserve">
+    <value>Programkryptering kræver {store}, som ikke er tilgængelig. {reason}</value>
+  </data>
+  <data name="SecurityEncryptionRequiredForVault" xml:space="preserve">
+    <value>Programkryptering er påkrævet for en lokal boks.</value>
+  </data>
+  <data name="SecurityEncryptionUnverified" xml:space="preserve">
+    <value>Asura kunne ikke bekræfte den forrige krypteringsændring. Genstart Asura for sikkert at afstemme databasen og de bevarede nøgler.</value>
+  </data>
+  <data name="SecurityEncryptsConfigurationDatabasePreviewDescription" xml:space="preserve">
+    <value>Krypterer konfigurationsdatabasen, forhåndsvisningscachen og gemte browsersessioner. Slår du kryptering fra, fjernes gemte browsersessioner.</value>
+  </data>
+  <data name="SecurityEnterTwiceTurnStartupDescription" xml:space="preserve">
+    <value>Indtast den to gange for at slå startbeskyttelse til.</value>
+  </data>
+  <data name="SecurityExportAllButton" xml:space="preserve">
+    <value>Eksporter alle…</value>
+  </data>
+  <data name="SecurityExportAllSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Eksporter al sessionshistorik</value>
+  </data>
+  <data name="SecurityFileProviderLabel" xml:space="preserve">
+    <value>Filudbyder</value>
+  </data>
+  <data name="SecurityHistoryExportStatusAccessibleName" xml:space="preserve">
+    <value>Status for eksport af historik</value>
+  </data>
+  <data name="SecurityHistoryRetentionStatusAccessibleName" xml:space="preserve">
+    <value>Status for opbevaring af historik</value>
+  </data>
+  <data name="SecurityHistorySettingsBecomeAvailableDescription" xml:space="preserve">
+    <value>Historikindstillinger bliver tilgængelige, når den gemte indstilling er indlæst.</value>
+  </data>
+  <data name="SecurityHowLongAppMayDescription" xml:space="preserve">
+    <value>Hvor længe appen må være inaktiv, før den låser sig selv. Enhver tast eller markørhandling tæller som aktivitet.</value>
+  </data>
+  <data name="SecurityHowLongLauncherKeepsDescription" xml:space="preserve">
+    <value>Hvor længe starteren gemmer en oversigt over, hvad der blev åbnet.</value>
+  </data>
+  <data name="SecurityKeepSessionHistoryLabel" xml:space="preserve">
+    <value>Behold sessionshistorik</value>
+  </data>
+  <data name="SecurityKeysNotAccepted" xml:space="preserve">
+    <value>{store} accepterede ikke krypteringsnøglerne. Kontroller, at den er låst op, og prøv derefter igen.</value>
+  </data>
+  <data name="SecurityKeysNotSaved" xml:space="preserve">
+    <value>Asura kunne ikke gemme krypteringsnøglerne. Kontroller, at profilmappen er skrivbar, og prøv igen.</value>
+  </data>
+  <data name="SecurityKeysNotTakenBack" xml:space="preserve">
+    <value>{store} tog ikke krypteringsnøglerne tilbage, så PIN-beskyttelsen forbliver slået til.</value>
+  </data>
+  <data name="SecurityKeysProtectedCopiesRemain" xml:space="preserve">
+    <value>Krypteringsnøglerne blev beskyttet, men {store} kunne ikke fjerne alle ubeskyttede kopier. PIN-beskyttelsen er ikke fuldført endnu. Prøv igen, når {store} er tilgængelig.</value>
+  </data>
+  <data name="SecurityLoadingSessionHistoryHeading" xml:space="preserve">
+    <value>Indlæser sessionshistorik…</value>
+  </data>
+  <data name="SecurityLocalVaultLabel" xml:space="preserve">
+    <value>Lokal boks</value>
+  </data>
+  <data name="SecurityLockAsuraNowAccessibleName" xml:space="preserve">
+    <value>Lås Asura nu</value>
+  </data>
+  <data name="SecurityLockLocalVaultAccessibleName" xml:space="preserve">
+    <value>Lås lokal boks</value>
+  </data>
+  <data name="SecurityLockNowButton" xml:space="preserve">
+    <value>Lås nu</value>
+  </data>
+  <data name="SecurityLockTimeoutLabel" xml:space="preserve">
+    <value>Timeout for lås</value>
+  </data>
+  <data name="SecurityLocksAsuraOnStartupDescription" xml:space="preserve">
+    <value>Låser Asura ved start og efter den valgte inaktivitetstimeout.</value>
+  </data>
+  <data name="SecurityManageAppEncryptionSavedCredentialsDescription" xml:space="preserve">
+    <value>Administrer appkryptering og gemte legitimationsoplysninger.</value>
+  </data>
+  <data name="SecurityNeverDisplayedAgainWatermark" xml:space="preserve">
+    <value>Vises aldrig igen</value>
+  </data>
+  <data name="SecurityNewConnectionCredentialHeading" xml:space="preserve">
+    <value>Ny legitimationsoplysning til forbindelse</value>
+  </data>
+  <data name="SecurityNewFileProviderCredentialHeading" xml:space="preserve">
+    <value>Ny legitimationsoplysning til filudbyder</value>
+  </data>
+  <data name="SecurityNewStartupPINAccessibleName" xml:space="preserve">
+    <value>Ny PIN-kode ved start</value>
+  </data>
+  <data name="SecurityNoStoredCredentialsHeading" xml:space="preserve">
+    <value>Ingen gemte legitimationsoplysninger</value>
+  </data>
+  <data name="SecurityOffUnlessTurnOnDescription" xml:space="preserve">
+    <value>Slået fra, medmindre du slår det til. Når det er slået til, husker starteren, hvad du åbnede: kun navne og placeringer, aldrig kommandoer, output, miljøværdier eller legitimationsoplysninger.</value>
+  </data>
+  <data name="SecurityPassphraseRefused" xml:space="preserve">
+    <value>Adgangssætningen kunne ikke låse denne boks op.</value>
+  </data>
+  <data name="SecurityPassphraseTooShort" xml:space="preserve">
+    <value>Brug en adgangssætning på mindst {count, plural, one {# tegn} other {# tegn}}.</value>
+  </data>
+  <data name="SecurityPinKeyMissing" xml:space="preserve">
+    <value>{store} returnerede ikke nøglen til PIN-beskyttelse. Kontroller, at den er låst op, og prøv derefter igen.</value>
+  </data>
+  <data name="SecurityPinKeyNotAccepted" xml:space="preserve">
+    <value>{store} accepterede ikke nøglen til PIN-beskyttelse. Kontroller, at den er låst op, og prøv derefter igen.</value>
+  </data>
+  <data name="SecurityPinRefused" xml:space="preserve">
+    <value>Forkert PIN-kode.</value>
+  </data>
+  <data name="SecurityPinRefusedRetry" xml:space="preserve">
+    <value>Forkert PIN-kode. Prøv igen om {seconds} s.</value>
+  </data>
+  <data name="SecurityPinSavedCopiesRemain" xml:space="preserve">
+    <value>PIN-koden blev gemt, men {store} kunne ikke fjerne alle ubeskyttede kopier af krypteringsnøglerne. PIN-beskyttelsen er ikke fuldført endnu. Gem PIN-koden igen, når {store} er tilgængelig.</value>
+  </data>
+  <data name="SecurityPinTooOld" xml:space="preserve">
+    <value>Denne PIN-kode blev angivet, før forseglede nøgler fandtes; slå beskyttelsen fra og til igen for at opdatere den.</value>
+  </data>
+  <data name="SecurityPinTooShort" xml:space="preserve">
+    <value>En PIN-kode skal bestå af mindst fire tegn.</value>
+  </data>
+  <data name="SecurityProductionPasswordWatermark" xml:space="preserve">
+    <value>Adgangskode til produktion</value>
+  </data>
+  <data name="SecurityProductionProviderCredentialWatermark" xml:space="preserve">
+    <value>Legitimationsoplysning til produktionsudbyder</value>
+  </data>
+  <data name="SecurityProtectionNeedsStore" xml:space="preserve">
+    <value>Startbeskyttelse kræver {store}, som ikke er tilgængelig. {reason}</value>
+  </data>
+  <data name="SecurityProtectionRequiredForVault" xml:space="preserve">
+    <value>Startbeskyttelse er påkrævet for en lokal boks.</value>
+  </data>
+  <data name="SecurityRepeatPINWatermark" xml:space="preserve">
+    <value>Gentag PIN-koden</value>
+  </data>
+  <data name="SecurityRepeatStartupPINAccessibleName" xml:space="preserve">
+    <value>Gentag PIN-kode ved start</value>
+  </data>
+  <data name="SecurityResetUnreadableHistoryButton" xml:space="preserve">
+    <value>Nulstil ulæselig historik…</value>
+  </data>
+  <data name="SecurityResetUnreadableSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Nulstil ulæselig sessionshistorik</value>
+  </data>
+  <data name="SecuritySaveProviderFirstThenText" xml:space="preserve">
+    <value>Gem udbyderen først, og lagr og vælg derefter dens legitimationsoplysning.</value>
+  </data>
+  <data name="SecuritySavedCredentialsAppearHereDescription" xml:space="preserve">
+    <value>Gemte legitimationsoplysninger vises her.</value>
+  </data>
+  <data name="SecuritySavedCredentialsHeading" xml:space="preserve">
+    <value>Gemte legitimationsoplysninger</value>
+  </data>
+  <data name="SecuritySessionHistoryHeading" xml:space="preserve">
+    <value>Sessionshistorik</value>
+  </data>
+  <data name="SecuritySessionHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Opbevaring af sessionshistorik</value>
+  </data>
+  <data name="SecuritySessionHistoryUnavailableHeading" xml:space="preserve">
+    <value>Sessionshistorik utilgængelig</value>
+  </data>
+  <data name="SecurityStartupCacheKeyUnreadable" xml:space="preserve">
+    <value>Den lokale boks kunne ikke læse cachenøglen. Gendan profilfilerne fra en sikkerhedskopi.</value>
+  </data>
+  <data name="SecurityStartupConfigKeyMissing" xml:space="preserve">
+    <value>Konfigurationsdatabasen er krypteret, men dens nøgle findes ikke i {store}. Dine data bevares. Prøv igen, eller åbn et separat genoprettelsesarbejdsområde.</value>
+  </data>
+  <data name="SecurityStartupConfigKeyUnreadable" xml:space="preserve">
+    <value>Den lokale boks kunne ikke læse konfigurationsnøglen. Gendan profilfilerne fra en sikkerhedskopi.</value>
+  </data>
+  <data name="SecurityStartupDatabaseTruncated" xml:space="preserve">
+    <value>Konfigurationsdatabasen er afkortet og kan ikke åbnes sikkert. Dine data bevares. Prøv igen, eller åbn et separat genoprettelsesarbejdsområde.</value>
+  </data>
+  <data name="SecurityStartupDatabaseUnencrypted" xml:space="preserve">
+    <value>Den lokale boks’ konfigurationsdatabase er uventet ukrypteret. Gendan den krypterede profil for at fortsætte.</value>
+  </data>
+  <data name="SecurityStartupProtectionHeading" xml:space="preserve">
+    <value>Startbeskyttelse</value>
+  </data>
+  <data name="SecurityStartupProtectionIsntAvailableText" xml:space="preserve">
+    <value>Startbeskyttelse er ikke tilgængelig i denne version af Asura.</value>
+  </data>
+  <data name="SecurityStartupProtectionOnText" xml:space="preserve">
+    <value>Startbeskyttelse er slået til.</value>
+  </data>
+  <data name="SecurityStoreConnectionCredentialAccessibleName" xml:space="preserve">
+    <value>Lagr legitimationsoplysning til forbindelse</value>
+  </data>
+  <data name="SecurityStoreCredentialButton" xml:space="preserve">
+    <value>Lagr legitimationsoplysning</value>
+  </data>
+  <data name="SecurityStoreFileProviderCredentialAccessibleName" xml:space="preserve">
+    <value>Lagr legitimationsoplysning til filudbyder</value>
+  </data>
+  <data name="SecurityStoredCredentialsAccessibleName" xml:space="preserve">
+    <value>Lagrede legitimationsoplysninger</value>
+  </data>
+  <data name="SecurityTurnOffButton" xml:space="preserve">
+    <value>Slå fra</value>
+  </data>
+  <data name="SecurityTurnOffStartupProtectionAccessibleName" xml:space="preserve">
+    <value>Slå startbeskyttelse fra</value>
+  </data>
+  <data name="SecurityTurnOnButton" xml:space="preserve">
+    <value>Slå til</value>
+  </data>
+  <data name="SecurityTurnOnStartupProtectionAccessibleName" xml:space="preserve">
+    <value>Slå startbeskyttelse til</value>
+  </data>
+  <data name="SecurityUseCredentialWhenEditingConnectionText" xml:space="preserve">
+    <value>Brug denne legitimationsoplysning ved redigering af en forbindelse.</value>
+  </data>
+  <data name="SecurityVaultAlreadyOpening" xml:space="preserve">
+    <value>Boksen åbnes allerede.</value>
+  </data>
+  <data name="SecurityVaultLocked" xml:space="preserve">
+    <value>Boksen er låst.</value>
+  </data>
+  <data name="SecurityWorkspacesTheirOwnCredentialsLabel" xml:space="preserve">
+    <value>Arbejdsområder med deres egne legitimationsoplysninger</value>
+  </data>
+  <data name="SettingsWindowTitle" xml:space="preserve">
+    <value>Indstillinger</value>
+  </data>
+  <data name="ShortcutContextBrowser" xml:space="preserve">
+    <value>Browser</value>
+  </data>
+  <data name="ShortcutContextGlobal" xml:space="preserve">
+    <value>Global</value>
+  </data>
+  <data name="ShortcutContextModal" xml:space="preserve">
+    <value>Modal dialog</value>
+  </data>
+  <data name="ShortcutContextPanel" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="ShortcutContextQuickTerminal" xml:space="preserve">
+    <value>Hurtigterminal</value>
+  </data>
+  <data name="ShortcutContextTab" xml:space="preserve">
+    <value>Fane</value>
+  </data>
+  <data name="ShortcutContextTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="ShortcutContextTextEditing" xml:space="preserve">
+    <value>Tekstredigering</value>
+  </data>
+  <data name="ShortcutContextWindow" xml:space="preserve">
+    <value>Vindue</value>
+  </data>
+  <data name="ShortcutContextWorkspace" xml:space="preserve">
+    <value>Arbejdsområde</value>
+  </data>
+  <data name="ShortcutOwnerApplicationWindows" xml:space="preserve">
+    <value>Programvinduer</value>
+  </data>
+  <data name="ShortcutOwnerBrowserReload" xml:space="preserve">
+    <value>Genindlæs side i et browserpanel</value>
+  </data>
+  <data name="ShortcutOwnerCharacterViewer" xml:space="preserve">
+    <value>Tegnoversigt</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseAddRow" xml:space="preserve">
+    <value>Tilføj række i et databasepanel</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseCellEditor" xml:space="preserve">
+    <value>Åbn celleredigering… i et databasepanel</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseCopyCell" xml:space="preserve">
+    <value>Kopier celleværdi i et databasepanel</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseRefresh" xml:space="preserve">
+    <value>Opdater i et databasepanel</value>
+  </data>
+  <data name="ShortcutOwnerDock" xml:space="preserve">
+    <value>Vis eller skjul Dock</value>
+  </data>
+  <data name="ShortcutOwnerFilesMoveToTrash" xml:space="preserve">
+    <value>Flyt til papirkurv i et filpanel</value>
+  </data>
+  <data name="ShortcutOwnerFilesNewFolder" xml:space="preserve">
+    <value>Ny mappe… i et filpanel</value>
+  </data>
+  <data name="ShortcutOwnerFilesOpen" xml:space="preserve">
+    <value>Åbn i et filpanel</value>
+  </data>
+  <data name="ShortcutOwnerFocusDock" xml:space="preserve">
+    <value>Flyt fokus til Dock</value>
+  </data>
+  <data name="ShortcutOwnerFocusMenuBar" xml:space="preserve">
+    <value>Flyt fokus til menulinjen</value>
+  </data>
+  <data name="ShortcutOwnerFocusStatusMenus" xml:space="preserve">
+    <value>Flyt fokus til statusmenuerne</value>
+  </data>
+  <data name="ShortcutOwnerFocusToolbar" xml:space="preserve">
+    <value>Flyt fokus til vinduets værktøjslinje</value>
+  </data>
+  <data name="ShortcutOwnerFocusWindow" xml:space="preserve">
+    <value>Flyt fokus til det aktive eller næste vindue</value>
+  </data>
+  <data name="ShortcutOwnerForceQuit" xml:space="preserve">
+    <value>Tvangsafslut</value>
+  </data>
+  <data name="ShortcutOwnerHelp" xml:space="preserve">
+    <value>Hjælp</value>
+  </data>
+  <data name="ShortcutOwnerHideAsura" xml:space="preserve">
+    <value>Skjul Asura</value>
+  </data>
+  <data name="ShortcutOwnerHideOthers" xml:space="preserve">
+    <value>Skjul andre</value>
+  </data>
+  <data name="ShortcutOwnerKeyboardAccess" xml:space="preserve">
+    <value>Slå tastaturbetjening til eller fra</value>
+  </data>
+  <data name="ShortcutOwnerLockScreen" xml:space="preserve">
+    <value>Lås skærm</value>
+  </data>
+  <data name="ShortcutOwnerLogOut" xml:space="preserve">
+    <value>Log ud</value>
+  </data>
+  <data name="ShortcutOwnerLookUp" xml:space="preserve">
+    <value>Slå op</value>
+  </data>
+  <data name="ShortcutOwnerMinimizeAll" xml:space="preserve">
+    <value>Minimer alle</value>
+  </data>
+  <data name="ShortcutOwnerNextInputSource" xml:space="preserve">
+    <value>Vælg næste inputkilde</value>
+  </data>
+  <data name="ShortcutOwnerNextWindow" xml:space="preserve">
+    <value>Flyt fokus til næste vindue</value>
+  </data>
+  <data name="ShortcutOwnerPreviousInputSource" xml:space="preserve">
+    <value>Vælg forrige inputkilde</value>
+  </data>
+  <data name="ShortcutOwnerPreviousWindow" xml:space="preserve">
+    <value>Flyt fokus til forrige vindue</value>
+  </data>
+  <data name="ShortcutOwnerQuitAsura" xml:space="preserve">
+    <value>Slut Asura</value>
+  </data>
+  <data name="ShortcutOwnerScreenshot" xml:space="preserve">
+    <value>Skærmbillede</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotOptions" xml:space="preserve">
+    <value>Indstillinger for skærmbillede og optagelse</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotSelection" xml:space="preserve">
+    <value>Skærmbillede af et udsnit</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotToClipboard" xml:space="preserve">
+    <value>Skærmbillede til udklipsholder</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotTouchBar" xml:space="preserve">
+    <value>Skærmbillede af Touch Bar</value>
+  </data>
+  <data name="ShortcutOwnerSelectionScreenshotToClipboard" xml:space="preserve">
+    <value>Skærmbillede af udsnit til udklipsholder</value>
+  </data>
+  <data name="ShortcutOwnerSpaceLeft" xml:space="preserve">
+    <value>Flyt ét område til venstre</value>
+  </data>
+  <data name="ShortcutOwnerSpaceRight" xml:space="preserve">
+    <value>Flyt ét område til højre</value>
+  </data>
+  <data name="ShortcutOwnerSpotlightInFinder" xml:space="preserve">
+    <value>Spotlight i Finder</value>
+  </data>
+  <data name="ShortcutOwnerSwitchApps" xml:space="preserve">
+    <value>Skift apps</value>
+  </data>
+  <data name="ShortcutOwnerTabFocusMode" xml:space="preserve">
+    <value>Skift den måde, Tab flytter fokus på</value>
+  </data>
+  <data name="ShortcutsActionsText" xml:space="preserve">
+    <value>Handlinger</value>
+  </data>
+  <data name="ShortcutsActiveApplicationProfile" xml:space="preserve">
+    <value>Aktiv programprofil · {name}</value>
+  </data>
+  <data name="ShortcutsApplicationPrefixHeading" xml:space="preserve">
+    <value>Programpræfiks</value>
+  </data>
+  <data name="ShortcutsCantSave" xml:space="preserve">
+    <value>Asura kan ikke gemme genvejene endnu. Løs eventuelle konflikter, og gem derefter igen.</value>
+  </data>
+  <data name="ShortcutsCategoryText" xml:space="preserve">
+    <value>Kategori</value>
+  </data>
+  <data name="ShortcutsChangeSearchQueryChooseDescription" xml:space="preserve">
+    <value>Skift søgeforespørgslen, eller vælg en anden profil.</value>
+  </data>
+  <data name="ShortcutsClearApplicationPrefixAccessibleName" xml:space="preserve">
+    <value>Ryd programpræfiks</value>
+  </data>
+  <data name="ShortcutsClonePresetButton" xml:space="preserve">
+    <value>Klon forudindstilling</value>
+  </data>
+  <data name="ShortcutsClonePresetToEdit" xml:space="preserve">
+    <value>Vælg Klon forudindstilling for at redigere en kopi af de indbyggede genveje.</value>
+  </data>
+  <data name="ShortcutsClonedProfileName" xml:space="preserve">
+    <value>{name} (kopi)</value>
+  </data>
+  <data name="ShortcutsCommandText" xml:space="preserve">
+    <value>Kommando</value>
+  </data>
+  <data name="ShortcutsContextText" xml:space="preserve">
+    <value>Kontekst</value>
+  </data>
+  <data name="ShortcutsDiscardChangesDetail" xml:space="preserve">
+    <value>De ikke-gemte genveje, præfikset og konfliktløsningerne går tabt.</value>
+  </data>
+  <data name="ShortcutsDiscardChangesHeading" xml:space="preserve">
+    <value>Vil du kassere ændringerne i tastaturgenveje?</value>
+  </data>
+  <data name="ShortcutsFilterCommandsShortcutsWatermark" xml:space="preserve">
+    <value>Filtrer kommandoer eller genveje</value>
+  </data>
+  <data name="ShortcutsFilterKeyboardShortcutsAccessibleName" xml:space="preserve">
+    <value>Filtrer tastaturgenveje</value>
+  </data>
+  <data name="ShortcutsKeyboardShortcutProfileAccessibleName" xml:space="preserve">
+    <value>Tastaturgenvejsprofil</value>
+  </data>
+  <data name="ShortcutsMsText" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="ShortcutsNewProfileUnsaved" xml:space="preserve">
+    <value>Den nye genvejsprofil er ikke gemt.</value>
+  </data>
+  <data name="ShortcutsNewestCustomApplicationProfileText" xml:space="preserve">
+    <value>Din nyeste tilpassede programprofil er den aktive. Hvis du vil bruge det tmux-lignende præfiks, skal du vælge dens forudindstilling og klone den.</value>
+  </data>
+  <data name="ShortcutsNoMatchingShortcutsHeading" xml:space="preserve">
+    <value>Ingen matchende genveje</value>
+  </data>
+  <data name="ShortcutsNoPrefix" xml:space="preserve">
+    <value>Intet præfiks</value>
+  </data>
+  <data name="ShortcutsOnUnknownSequenceLabel" xml:space="preserve">
+    <value>Ved ukendt sekvens</value>
+  </data>
+  <data name="ShortcutsPrefixSingleKeystroke" xml:space="preserve">
+    <value>Præfikset skal være et enkelt tastetryk.</value>
+  </data>
+  <data name="ShortcutsPrefixTimeoutMillisecondsAccessibleName" xml:space="preserve">
+    <value>Timeout for præfiks i millisekunder</value>
+  </data>
+  <data name="ShortcutsPresetMissing" xml:space="preserve">
+    <value>Den indbyggede genvejsforudindstilling findes ikke længere.</value>
+  </data>
+  <data name="ShortcutsPresetReadOnly" xml:space="preserve">
+    <value>Indbyggede forudindstillinger er skrivebeskyttede. Klon denne forudindstilling for at tilpasse den.</value>
+  </data>
+  <data name="ShortcutsProfileHeading" xml:space="preserve">
+    <value>Profil</value>
+  </data>
+  <data name="ShortcutsProfileMissing" xml:space="preserve">
+    <value>Den genvejsprofil findes ikke længere.</value>
+  </data>
+  <data name="ShortcutsProfileSaved" xml:space="preserve">
+    <value>Genvejsprofilen blev gemt.</value>
+  </data>
+  <data name="ShortcutsProfileStatePreset" xml:space="preserve">
+    <value>Forudindstilling</value>
+  </data>
+  <data name="ShortcutsProfileStateUnsaved" xml:space="preserve">
+    <value>Ikke gemt</value>
+  </data>
+  <data name="ShortcutsRecordButton" xml:space="preserve">
+    <value>Optag…</value>
+  </data>
+  <data name="ShortcutsRecordForCommandAccessibleName" xml:space="preserve">
+    <value>Optag en genvej til {command}</value>
+  </data>
+  <data name="ShortcutsRecordPrefixButton" xml:space="preserve">
+    <value>Optag præfiks…</value>
+  </data>
+  <data name="ShortcutsRecordUnbindResetCheckDescription" xml:space="preserve">
+    <value>Optag, fjern tildeling, nulstil og kontroller program- og terminalgenveje. Genveje med blokerende konflikter kan ikke gemmes.</value>
+  </data>
+  <data name="ShortcutsRepeatableLabel" xml:space="preserve">
+    <value>Gentagelig</value>
+  </data>
+  <data name="ShortcutsRepeatablePrefixAccessibleName" xml:space="preserve">
+    <value>Gentageligt præfiks</value>
+  </data>
+  <data name="ShortcutsResetButton" xml:space="preserve">
+    <value>Nulstil</value>
+  </data>
+  <data name="ShortcutsResetProfileButton" xml:space="preserve">
+    <value>Nulstil profil</value>
+  </data>
+  <data name="ShortcutsResolveConflicts" xml:space="preserve">
+    <value>{count, plural, one {Løs # konflikt, før du gemmer.} other {Løs # konflikter, før du gemmer.}}</value>
+  </data>
+  <data name="ShortcutsRowStateActive" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="ShortcutsRowStateConflict" xml:space="preserve">
+    <value>Konflikt</value>
+  </data>
+  <data name="ShortcutsRowStateNeverFires" xml:space="preserve">
+    <value>Udløses aldrig</value>
+  </data>
+  <data name="ShortcutsRowStateUnbound" xml:space="preserve">
+    <value>Ikke tildelt</value>
+  </data>
+  <data name="ShortcutsSaveShortcutsButton" xml:space="preserve">
+    <value>Gem genveje</value>
+  </data>
+  <data name="ShortcutsSelectPresetToClone" xml:space="preserve">
+    <value>Vælg en indbygget genvejsforudindstilling, der skal klones.</value>
+  </data>
+  <data name="ShortcutsSelectProfileBeforeSaving" xml:space="preserve">
+    <value>Vælg en genvejsprofil, før du gemmer.</value>
+  </data>
+  <data name="ShortcutsShortcutConflictsBlockSavingHeading" xml:space="preserve">
+    <value>Genvejskonflikter blokerer for lagring</value>
+  </data>
+  <data name="ShortcutsShortcutProfileLabel" xml:space="preserve">
+    <value>Genvejsprofil</value>
+  </data>
+  <data name="ShortcutsShortcutText" xml:space="preserve">
+    <value>Genvej</value>
+  </data>
+  <data name="ShortcutsShortcutsBlockingConflictsCantSavedDescription" xml:space="preserve">
+    <value>Genveje med blokerende konflikter kan ikke gemmes.</value>
+  </data>
+  <data name="ShortcutsShortcutsCommandsVersionDoesntText" xml:space="preserve">
+    <value>Genveje til kommandoer, som denne version ikke kender, bevares, så en ældre version aldrig sletter dem.</value>
+  </data>
+  <data name="ShortcutsShortcutsText" xml:space="preserve">
+    <value>Genveje</value>
+  </data>
+  <data name="ShortcutsStatusText" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="ShortcutsTimeoutLabel" xml:space="preserve">
+    <value>Timeout</value>
+  </data>
+  <data name="ShortcutsUnbindButton" xml:space="preserve">
+    <value>Fjern tildeling</value>
+  </data>
+  <data name="ShortcutsUnsavedChanges" xml:space="preserve">
+    <value>Ikke-gemte ændringer i genveje.</value>
+  </data>
+  <data name="ShortcutsUnsavedShortcutsRemainEditorDescription" xml:space="preserve">
+    <value>Dine ikke-gemte genveje forbliver i redigeringsværktøjet. Løs de markerede konflikter, og gem derefter den samme kladde.</value>
+  </data>
+  <data name="ShortcutsUntilTimeoutPassesFurtherDescription" xml:space="preserve">
+    <value>Indtil timeouten udløber, fungerer efterfølgende genveje uden at trykke på præfikset igen.</value>
+  </data>
+  <data name="SlotCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Ingen pladser} one {# plads} other {# pladser}}</value>
+  </data>
+  <data name="SnapshotCount" xml:space="preserve">
+    <value>{count, plural, one {# snapshot} other {# snapshots}}</value>
+  </data>
+  <data name="StorageAlreadyEmpty" xml:space="preserve">
+    <value>Det valgte app-administrerede lager var allerede tomt.</value>
+  </data>
+  <data name="StorageAppManagedCacheLogsHeading" xml:space="preserve">
+    <value>App-administreret cache og logge</value>
+  </data>
+  <data name="StorageCacheDescription" xml:space="preserve">
+    <value>Midlertidige filer lagret på Asuras dedikerede cacheplacering.</value>
+  </data>
+  <data name="StorageCacheTitle" xml:space="preserve">
+    <value>App-administreret cache</value>
+  </data>
+  <data name="StorageCanceled" xml:space="preserve">
+    <value>Handlingen på det app-administrerede lager blev annulleret.</value>
+  </data>
+  <data name="StorageCanceledBeforeRemoval" xml:space="preserve">
+    <value>Handlingen på det app-administrerede lager blev annulleret, før nogen filer blev fjernet.</value>
+  </data>
+  <data name="StorageClearButton" xml:space="preserve">
+    <value>Ryd…</value>
+  </data>
+  <data name="StorageClearCacheAccessibleName" xml:space="preserve">
+    <value>Ryd Asuras app-administrerede cache</value>
+  </data>
+  <data name="StorageClearFailed" xml:space="preserve">
+    <value>Asura kunne ikke rydde de valgte filer. Prøv igen.</value>
+  </data>
+  <data name="StorageClearLogsAccessibleName" xml:space="preserve">
+    <value>Ryd inaktive programlogge for Asura</value>
+  </data>
+  <data name="StorageCleared" xml:space="preserve">
+    <value>Ryddede {files} ({size}).</value>
+  </data>
+  <data name="StorageClearedReloading" xml:space="preserve">
+    <value>{status} Indlæser aktuelle metadata for app-administreret lager…</value>
+  </data>
+  <data name="StorageClearing" xml:space="preserve">
+    <value>Rydder {name}…</value>
+  </data>
+  <data name="StorageClickRefreshSeeWhatDescription" xml:space="preserve">
+    <value>Klik på Opdater for at se, hvad Asura har lagret.</value>
+  </data>
+  <data name="StorageFilesAsuraKeepsOwnDescription" xml:space="preserve">
+    <value>Filer, Asura opbevarer i sine egne cache- og logmapper. Den log, der er i brug, vises ikke.</value>
+  </data>
+  <data name="StorageFilesTakeUp" xml:space="preserve">
+    <value>{count, plural, one {# fil fylder i alt {size}.} other {# filer fylder i alt {size}.}}</value>
+  </data>
+  <data name="StorageLoadFailed" xml:space="preserve">
+    <value>Asura kunne ikke indlæse detaljer om sine cacher og logge. Prøv igen.</value>
+  </data>
+  <data name="StorageLoading" xml:space="preserve">
+    <value>Indlæser metadata for app-administreret cache og logge…</value>
+  </data>
+  <data name="StorageLoadingCacheLogDetailsHeading" xml:space="preserve">
+    <value>Indlæser cache- og logdetaljer…</value>
+  </data>
+  <data name="StorageLogsDescription" xml:space="preserve">
+    <value>Logge gemt fra tidligere kørsler af Asura. Denne version af Asura fører ikke en log over den aktuelle kørsel.</value>
+  </data>
+  <data name="StorageLogsTitle" xml:space="preserve">
+    <value>Inaktive programlogge</value>
+  </data>
+  <data name="StorageMetadataUnavailable" xml:space="preserve">
+    <value>Metadata for app-administreret cache og logge er utilgængelig. Ingen yderligere filer blev fjernet.</value>
+  </data>
+  <data name="StorageNothingListedYetHeading" xml:space="preserve">
+    <value>Intet vist endnu</value>
+  </data>
+  <data name="StorageNothingRemovedWhileAsuraDescription" xml:space="preserve">
+    <value>Intet fjernes, mens Asura kontrollerer sit lager.</value>
+  </data>
+  <data name="StorageNothingStored" xml:space="preserve">
+    <value>Ingen app-administrerede cachefiler eller inaktive vedvarende logge er lagret.</value>
+  </data>
+  <data name="StorageNothingWasRemovedClickDescription" xml:space="preserve">
+    <value>Intet blev fjernet. Klik på Opdater for at prøve igen.</value>
+  </data>
+  <data name="StoragePartialRemoval" xml:space="preserve">
+    <value>Fjernede {files}, men oprydningen blev ikke færdig. Opdater, før du prøver igen.</value>
+  </data>
+  <data name="StorageRefreshCacheLogListAccessibleName" xml:space="preserve">
+    <value>Opdater cache- og loglisten</value>
+  </data>
+  <data name="StorageReloadFailed" xml:space="preserve">
+    <value>{status} Asura kunne ikke indlæse de aktuelle detaljer om sine cacher og logge. Opdater for at prøve igen.</value>
+  </data>
+  <data name="StorageSavedWorkspacesScreensConnectionsText" xml:space="preserve">
+    <value>Gemte arbejdsområder, skærme, forbindelser, hemmeligheder, historik, gendannelsessnapshots, terminalindhold, systemcacher, fejlfindingsspor og den log, der er i brug, ryddes aldrig her.</value>
+  </data>
+  <data name="StorageStatusAccessibleName" xml:space="preserve">
+    <value>Status for app-administreret lager: {status}</value>
+  </data>
+  <data name="StorageStorageCouldntCheckedHeading" xml:space="preserve">
+    <value>Lageret kunne ikke kontrolleres</value>
+  </data>
+  <data name="StrokesOfMaximum" xml:space="preserve">
+    <value>{count, number} af {maximum, plural, one {# tastetryk} other {# tastetryk}}</value>
+  </data>
+  <data name="SystemDefault" xml:space="preserve">
+    <value>Systemstandard</value>
+  </data>
+  <data name="SystemDefaultWithValue" xml:space="preserve">
+    <value>Systemstandard ({value})</value>
+  </data>
+  <data name="TabCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Ingen faner} one {# fane} other {# faner}}</value>
+  </data>
+  <data name="TerminalAskBeforeClosingRunningSessionsLabel" xml:space="preserve">
+    <value>Spørg før lukning af kørende sessioner</value>
+  </data>
+  <data name="TerminalBellLabel" xml:space="preserve">
+    <value>Klokke</value>
+  </data>
+  <data name="TerminalBlinkCursorLabel" xml:space="preserve">
+    <value>Blinkende markør</value>
+  </data>
+  <data name="TerminalClipboardReadLabel" xml:space="preserve">
+    <value>Læsning fra udklipsholder</value>
+  </data>
+  <data name="TerminalClipboardWriteLabel" xml:space="preserve">
+    <value>Skrivning til udklipsholder</value>
+  </data>
+  <data name="TerminalCompatibilityLabel" xml:space="preserve">
+    <value>Kompatibilitet</value>
+  </data>
+  <data name="TerminalConnectionStartupSettingsLiveText" xml:space="preserve">
+    <value>Startindstillinger for forbindelser hører til hver gemt forbindelse eller hvert panel med gemt skærm; denne profil styrer kun terminalens adfærd og gengivelse.</value>
+  </data>
+  <data name="TerminalContinuityHeading" xml:space="preserve">
+    <value>Kontinuitet</value>
+  </data>
+  <data name="TerminalCursorBufferHeading" xml:space="preserve">
+    <value>Markør og buffer</value>
+  </data>
+  <data name="TerminalCursorShapeLabel" xml:space="preserve">
+    <value>Markørform</value>
+  </data>
+  <data name="TerminalCustomizeTerminalBehaviorAppearanceDescription" xml:space="preserve">
+    <value>Tilpas terminalens adfærd og udseende. Ændringer gælder for nye sessioner.</value>
+  </data>
+  <data name="TerminalEnableIMEInputLabel" xml:space="preserve">
+    <value>Aktiver IME-input</value>
+  </data>
+  <data name="TerminalEndManagedRemoteSessionAccessibleName" xml:space="preserve">
+    <value>Afslut administreret ekstern session</value>
+  </data>
+  <data name="TerminalEndSessionButton" xml:space="preserve">
+    <value>Afslut session</value>
+  </data>
+  <data name="TerminalForgetButton" xml:space="preserve">
+    <value>Glem</value>
+  </data>
+  <data name="TerminalForgetManagedRemoteSessionRecordAccessibleName" xml:space="preserve">
+    <value>Glem registrering af administreret ekstern session</value>
+  </data>
+  <data name="TerminalHowCaretDrawnHowDescription" xml:space="preserve">
+    <value>Hvordan tekstmarkøren tegnes, og hvor meget historik hver session beholder.</value>
+  </data>
+  <data name="TerminalInputSafetyHeading" xml:space="preserve">
+    <value>Input og sikkerhed</value>
+  </data>
+  <data name="TerminalIntegrationCompatibilityHeading" xml:space="preserve">
+    <value>Integration og kompatibilitet</value>
+  </data>
+  <data name="TerminalManagedRemoteSessionsHeading" xml:space="preserve">
+    <value>Administrerede eksterne sessioner</value>
+  </data>
+  <data name="TerminalMultiplexSSHTerminalsLabel" xml:space="preserve">
+    <value>Multipleks SSH-terminaler</value>
+  </data>
+  <data name="TerminalNewSSHTerminalsUseDescription" xml:space="preserve">
+    <value>Nye SSH-terminaler bruger en app-administreret tmux-session med GNU Screen som reserve. Afbrydelse eller lukning af Asura bevarer den; eksplicit lukning af panelet, fanen eller arbejdsområdet afslutter den.</value>
+  </data>
+  <data name="TerminalNoManagedRemoteSessionsText" xml:space="preserve">
+    <value>Ingen administrerede eksterne sessioner</value>
+  </data>
+  <data name="TerminalOpenTerminalLinksLabel" xml:space="preserve">
+    <value>Åbn terminallinks</value>
+  </data>
+  <data name="TerminalScrollbackLinesLabel" xml:space="preserve">
+    <value>Tilbagerulningslinjer</value>
+  </data>
+  <data name="TerminalSessionsCreatedAsuraRemainDescription" xml:space="preserve">
+    <value>Sessioner oprettet af Asura bliver her, indtil du afslutter eller glemmer dem.</value>
+  </data>
+  <data name="TerminalShellIntegrationLabel" xml:space="preserve">
+    <value>Shell-integration</value>
+  </data>
+  <data name="TerminalTerminalKeymapLabel" xml:space="preserve">
+    <value>Terminaltastaturgenveje</value>
+  </data>
+  <data name="TerminalTerminalSettingsApplyNewSessionsDescription" xml:space="preserve">
+    <value>Terminalindstillinger gælder for nye sessioner.</value>
+  </data>
+  <data name="TimeFormatLabel" xml:space="preserve">
+    <value>Tidsformat</value>
+  </data>
+  <data name="TipAddPanel" xml:space="preserve">
+    <value>Tilføj panel</value>
+  </data>
+  <data name="TipCloseTab" xml:space="preserve">
+    <value>Luk fane</value>
+  </data>
+  <data name="TipNewTab" xml:space="preserve">
+    <value>Ny fane</value>
+  </data>
+  <data name="TipRunStatement" xml:space="preserve">
+    <value>Kør sætningen</value>
+  </data>
+  <data name="TipToggleAgentPanel" xml:space="preserve">
+    <value>Vis eller skjul agentpanelet</value>
+  </data>
+  <data name="TwelveHour" xml:space="preserve">
+    <value>12-timers</value>
+  </data>
+  <data name="TwentyFourHour" xml:space="preserve">
+    <value>24-timers</value>
+  </data>
+  <data name="VaultDpapiStatus" xml:space="preserve">
+    <value>Legitimationsoplysninger er krypteret til din Windows-brugerkonto.</value>
+  </data>
+  <data name="VaultDpapiUnavailable" xml:space="preserve">
+    <value>Windows DPAPI-boksen er kun tilgængelig på Windows.</value>
+  </data>
+  <data name="VaultInstallSecretTool" xml:space="preserve">
+    <value>Hvis du vil gemme adgangskoder i {store}, skal du installere kommandoen secret-tool fra libsecret og derefter genstarte Asura.</value>
+  </data>
+  <data name="VaultKeychainUnavailable" xml:space="preserve">
+    <value>Keychain Services er kun tilgængelig på macOS.</value>
+  </data>
+  <data name="VaultMemoryOnlyStatus" xml:space="preserve">
+    <value>Legitimationsoplysninger er kun tilgængelige for den aktuelle proces og bevares ikke ved genstart.</value>
+  </data>
+  <data name="VaultOpenFailed" xml:space="preserve">
+    <value>Asura kunne ikke åbne {store}. Genstart Asura, og prøv igen.</value>
+  </data>
+  <data name="VaultPassphraseStatus" xml:space="preserve">
+    <value>Legitimationsoplysninger er krypteret med din adgangssætning til boksen.</value>
+  </data>
+  <data name="VaultPlatformUnsupported" xml:space="preserve">
+    <value>Asura kan ikke gemme adgangskoder og nøgler på dette operativsystem.</value>
+  </data>
+  <data name="VaultSecretServiceUnavailable" xml:space="preserve">
+    <value>Secret Service kræver Linux og en tilgængelig eksekverbar secret-tool-fil.</value>
+  </data>
+  <data name="VaultStoredInLoginStatus" xml:space="preserve">
+    <value>Legitimationsoplysninger gemmes i din login-{store}.</value>
+  </data>
+  <data name="VaultStoredInStatus" xml:space="preserve">
+    <value>Legitimationsoplysninger gemmes i {store}.</value>
+  </data>
+  <data name="VaultWindowsOnly" xml:space="preserve">
+    <value>{store} er kun tilgængelig på Windows.</value>
+  </data>
+  <data name="WarningCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Ingen advarsler} one {# advarsel} other {# advarsler}}</value>
+  </data>
+  <data name="WorkspacesAsuraUsesAppleContainerText" xml:space="preserve">
+    <value>Asura bruger Apple container på denne Mac til at køre hvert isoleret arbejdsområde i sit eget vedvarende miljø. Installer og start Apple container, og genstart derefter Asura.</value>
+  </data>
+  <data name="WorkspacesCustomAIButton" xml:space="preserve">
+    <value>Brugerdefineret AI</value>
+  </data>
+  <data name="WorkspacesCustomNetworkButton" xml:space="preserve">
+    <value>Brugerdefineret netværk</value>
+  </data>
+  <data name="WorkspacesDeleteSavedScreenTooltip" xml:space="preserve">
+    <value>Slet gemt skærm</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedSavedScreenAccessibleName" xml:space="preserve">
+    <value>Slet valgt gemt skærm</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedWorkspaceAccessibleName" xml:space="preserve">
+    <value>Slet valgt arbejdsområde</value>
+  </data>
+  <data name="WorkspacesDeleteWorkspaceTooltip" xml:space="preserve">
+    <value>Slet arbejdsområde</value>
+  </data>
+  <data name="WorkspacesDismissButton" xml:space="preserve">
+    <value>Afvis</value>
+  </data>
+  <data name="WorkspacesDismissSavedScreenDeleteNoticeAccessibleName" xml:space="preserve">
+    <value>Afvis meddelelse om sletning af gemt skærm</value>
+  </data>
+  <data name="WorkspacesEditLayoutAccessibleName" xml:space="preserve">
+    <value>Rediger layoutet {name}</value>
+  </data>
+  <data name="WorkspacesEditScreenAccessibleName" xml:space="preserve">
+    <value>Rediger den gemte skærm {name}</value>
+  </data>
+  <data name="WorkspacesEditWorkspaceAccessibleName" xml:space="preserve">
+    <value>Rediger arbejdsområdet {name}</value>
+  </data>
+  <data name="WorkspacesExportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>Eksporter din Asura-opsætning</value>
+  </data>
+  <data name="WorkspacesExportButton" xml:space="preserve">
+    <value>Eksporter…</value>
+  </data>
+  <data name="WorkspacesExportImportConnectionsScreensDescription" xml:space="preserve">
+    <value>Eksporter eller importer forbindelser, skærme, layouts, profiler, temaer og tastaturgenveje som én JSON-fil.</value>
+  </data>
+  <data name="WorkspacesExportImportHeading" xml:space="preserve">
+    <value>Eksport og import</value>
+  </data>
+  <data name="WorkspacesHasAISettingsOwnTooltip" xml:space="preserve">
+    <value>Bruger sine egne AI-indstillinger i stedet for appens standard</value>
+  </data>
+  <data name="WorkspacesHasNetworkSettingsOwnTooltip" xml:space="preserve">
+    <value>Bruger sine egne netværksindstillinger i stedet for appens standard</value>
+  </data>
+  <data name="WorkspacesImportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>Importer en Asura-opsætning</value>
+  </data>
+  <data name="WorkspacesImportButton" xml:space="preserve">
+    <value>Importer…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerButton" xml:space="preserve">
+    <value>Installer Apple container…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerEnableTitle" xml:space="preserve">
+    <value>Installer Apple container for at aktivere isolering af arbejdsområder</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerRuntimeAccessibleName" xml:space="preserve">
+    <value>Installer Apple container-runtime</value>
+  </data>
+  <data name="WorkspacesIsolatedText" xml:space="preserve">
+    <value>Isoleret</value>
+  </data>
+  <data name="WorkspacesIsolatedWorkspaceAccessibleName" xml:space="preserve">
+    <value>{name} er isoleret</value>
+  </data>
+  <data name="WorkspacesLayoutCantSave" xml:space="preserve">
+    <value>Asura kan ikke gemme layoutet endnu. Kontroller, at hver plads er placeret i gitteret, og gem derefter igen.</value>
+  </data>
+  <data name="WorkspacesLayoutChangesPending" xml:space="preserve">
+    <value>Gem eller kasser de aktuelle layoutændringer først.</value>
+  </data>
+  <data name="WorkspacesLayoutDefaultName" xml:space="preserve">
+    <value>Layout</value>
+  </data>
+  <data name="WorkspacesLayoutDesignerButton" xml:space="preserve">
+    <value>Layoutdesigner…</value>
+  </data>
+  <data name="WorkspacesLayoutGridRange" xml:space="preserve">
+    <value>Antallet af rækker og kolonner i layoutet skal være mellem én og fire.</value>
+  </data>
+  <data name="WorkspacesLayoutMissing" xml:space="preserve">
+    <value>Det layout findes ikke længere.</value>
+  </data>
+  <data name="WorkspacesLayoutsHeading" xml:space="preserve">
+    <value>Layouts</value>
+  </data>
+  <data name="WorkspacesManageSavedWorkspacesScreensDescription" xml:space="preserve">
+    <value>Administrer gemte arbejdsområder, de skærme, de åbner, og startlayouts.</value>
+  </data>
+  <data name="WorkspacesMoveAsuraSetupLabel" xml:space="preserve">
+    <value>Flyt din Asura-opsætning</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenAccessibleName" xml:space="preserve">
+    <value>Ny gemt skærm</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenTooltip" xml:space="preserve">
+    <value>Ny gemt skærm…</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceAccessibleName" xml:space="preserve">
+    <value>Nyt arbejdsområde</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceTooltip" xml:space="preserve">
+    <value>Nyt arbejdsområde…</value>
+  </data>
+  <data name="WorkspacesNoLayoutsHeading" xml:space="preserve">
+    <value>Ingen layouts</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerFirst" xml:space="preserve">
+    <value>Åbn layoutdesigneren, før du gemmer et layout.</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerMakeOneDescription" xml:space="preserve">
+    <value>Åbn layoutdesigneren for at oprette et.</value>
+  </data>
+  <data name="WorkspacesOwnAiAccessibleName" xml:space="preserve">
+    <value>{name} har sine egne AI-indstillinger</value>
+  </data>
+  <data name="WorkspacesOwnNetworkAccessibleName" xml:space="preserve">
+    <value>{name} har sine egne netværksindstillinger</value>
+  </data>
+  <data name="WorkspacesReopenTabsPanelsConnectionsDescription" xml:space="preserve">
+    <value>Genåbn faner, paneler, forbindelser og placeringer fra den forrige session.</value>
+  </data>
+  <data name="WorkspacesRestoreSavedScreenJustDeletedHelpText" xml:space="preserve">
+    <value>Gendan den gemte skærm, du lige har slettet.</value>
+  </data>
+  <data name="WorkspacesRestoreSessionsOnStartLabel" xml:space="preserve">
+    <value>Gendan sessioner ved start</value>
+  </data>
+  <data name="WorkspacesRunsOwnPersistentEnvironmentTooltip" xml:space="preserve">
+    <value>Kører i sit eget vedvarende miljø</value>
+  </data>
+  <data name="WorkspacesSavedScreensHeading" xml:space="preserve">
+    <value>Gemte skærme</value>
+  </data>
+  <data name="WorkspacesStartupHeading" xml:space="preserve">
+    <value>Opstart</value>
+  </data>
+  <data name="WorkspacesUndoBringsBackSavedHelpText" xml:space="preserve">
+    <value>Fortryd gendanner den gemte skærm præcis, som den var. Faner, der allerede viser den, ændres ikke.</value>
+  </data>
+  <data name="WorkspacesUndoButton" xml:space="preserve">
+    <value>Fortryd</value>
+  </data>
+  <data name="WorkspacesUndoDeletedSavedScreenAccessibleName" xml:space="preserve">
+    <value>Fortryd sletning af gemt skærm</value>
+  </data>
+  <data name="WorkspacesWorkspacesHeading" xml:space="preserve">
+    <value>Arbejdsområder</value>
+  </data>
+</root>

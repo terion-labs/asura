@@ -1,0 +1,3531 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveToolName" xml:space="preserve">
+    <value>Herramienta: {tool}</value>
+  </data>
+  <data name="ActiveToolRunningIn" xml:space="preserve">
+    <value>Ejecutándose en {target}</value>
+  </data>
+  <data name="ActiveToolTarget" xml:space="preserve">
+    <value>Destino: {target}</value>
+  </data>
+  <data name="AgentActivityName" xml:space="preserve">
+    <value>Actividad del agente de IA</value>
+  </data>
+  <data name="AgentHistoryLoading" xml:space="preserve">
+    <value>Cargando controles del historial del agente…</value>
+  </data>
+  <data name="AgentPanelTitle" xml:space="preserve">
+    <value>Agente de IA</value>
+  </data>
+  <data name="AgentProgressHeading" xml:space="preserve">
+    <value>Progreso del agente</value>
+  </data>
+  <data name="AgentProgressHelp" xml:space="preserve">
+    <value>Estado en tiempo real del modelo de IA</value>
+  </data>
+  <data name="AgentProgressName" xml:space="preserve">
+    <value>Progreso del agente de IA</value>
+  </data>
+  <data name="AgentStateChipName" xml:space="preserve">
+    <value>Estado del agente de IA</value>
+  </data>
+  <data name="AgentStatusName" xml:space="preserve">
+    <value>Estado del agente de IA</value>
+  </data>
+  <data name="AgentWorkingName" xml:space="preserve">
+    <value>Agente de IA trabajando</value>
+  </data>
+  <data name="AgentWorkingStatusName" xml:space="preserve">
+    <value>Estado de trabajo del agente de IA</value>
+  </data>
+  <data name="AiProviderKindAnthropic" xml:space="preserve">
+    <value>Anthropic</value>
+  </data>
+  <data name="AiProviderKindBedrock" xml:space="preserve">
+    <value>Bedrock</value>
+  </data>
+  <data name="AiProviderKindDeepSeek" xml:space="preserve">
+    <value>DeepSeek</value>
+  </data>
+  <data name="AiProviderKindGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderKindGoogle" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="AiProviderKindMoonshotAi" xml:space="preserve">
+    <value>Moonshot AI</value>
+  </data>
+  <data name="AiProviderKindOllama" xml:space="preserve">
+    <value>Ollama</value>
+  </data>
+  <data name="AiProviderKindOpenAi" xml:space="preserve">
+    <value>OpenAI</value>
+  </data>
+  <data name="AiProviderKindOpenAiCompatible" xml:space="preserve">
+    <value>Compatible con OpenAI</value>
+  </data>
+  <data name="AiProviderKindOpenRouter" xml:space="preserve">
+    <value>OpenRouter</value>
+  </data>
+  <data name="AiProviderKindXAi" xml:space="preserve">
+    <value>xAI</value>
+  </data>
+  <data name="AiProviderProtocolAmazonBedrockConverse" xml:space="preserve">
+    <value>Amazon Bedrock Converse</value>
+  </data>
+  <data name="AiProviderProtocolAnthropicMessages" xml:space="preserve">
+    <value>Anthropic Messages</value>
+  </data>
+  <data name="AiProviderProtocolGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderProtocolGoogleGenerativeAi" xml:space="preserve">
+    <value>Google Generative AI</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiChatCompletions" xml:space="preserve">
+    <value>OpenAI Chat Completions</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiResponses" xml:space="preserve">
+    <value>OpenAI Responses API</value>
+  </data>
+  <data name="AiSettingsButton" xml:space="preserve">
+    <value>Configuración de IA…</value>
+  </data>
+  <data name="AnnounceApproval" xml:space="preserve">
+    <value>Aprobación requerida: {tool} en {target}</value>
+  </data>
+  <data name="AnnouncePermission" xml:space="preserve">
+    <value>Permiso solicitado: {title}</value>
+  </data>
+  <data name="AnnounceQuestion" xml:space="preserve">
+    <value>El agente pregunta: {question}</value>
+  </data>
+  <data name="AnnounceResponseComplete" xml:space="preserve">
+    <value>Respuesta completa</value>
+  </data>
+  <data name="AnnounceRunStarted" xml:space="preserve">
+    <value>Ejecución del agente iniciada</value>
+  </data>
+  <data name="AnnounceRunStopped" xml:space="preserve">
+    <value>Ejecución detenida</value>
+  </data>
+  <data name="ApprovalApproveOnceButton" xml:space="preserve">
+    <value>Aprobar una vez</value>
+  </data>
+  <data name="ApprovalApproveOnceName" xml:space="preserve">
+    <value>Aprobar acción del agente de IA una vez</value>
+  </data>
+  <data name="ApprovalArgumentChange" xml:space="preserve">
+    <value>Cambio</value>
+  </data>
+  <data name="ApprovalArgumentDestination" xml:space="preserve">
+    <value>Destino</value>
+  </data>
+  <data name="ApprovalArgumentPanel" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="ApprovalArgumentPreview" xml:space="preserve">
+    <value>Vista previa</value>
+  </data>
+  <data name="ApprovalArgumentResource" xml:space="preserve">
+    <value>Recurso</value>
+  </data>
+  <data name="ApprovalArgumentReviewedJson" xml:space="preserve">
+    <value>Cambio revisado (JSON)</value>
+  </data>
+  <data name="ApprovalArgumentSession" xml:space="preserve">
+    <value>Sesión</value>
+  </data>
+  <data name="ApprovalArgumentSplit" xml:space="preserve">
+    <value>División</value>
+  </data>
+  <data name="ApprovalArgumentStartingAt" xml:space="preserve">
+    <value>A partir de</value>
+  </data>
+  <data name="ApprovalArgumentTab" xml:space="preserve">
+    <value>Pestaña</value>
+  </data>
+  <data name="ApprovalArgumentUrlPattern" xml:space="preserve">
+    <value>Patrón de URL</value>
+  </data>
+  <data name="ApprovalArgumentWindow" xml:space="preserve">
+    <value>Ventana</value>
+  </data>
+  <data name="ApprovalCardHeading" xml:space="preserve">
+    <value>Aprobación requerida</value>
+  </data>
+  <data name="ApprovalCardHelp" xml:space="preserve">
+    <value>Revisa la acción, dónde se ejecuta y sus argumentos antes de decidir. Los identificadores exactos están en Detalles técnicos. La aprobación se aplica una sola vez a esta acción exacta.</value>
+  </data>
+  <data name="ApprovalCardName" xml:space="preserve">
+    <value>Aprobación requerida · {tool} · en {target} · {risk}</value>
+  </data>
+  <data name="ApprovalDenyButton" xml:space="preserve">
+    <value>Denegar</value>
+  </data>
+  <data name="ApprovalDenyName" xml:space="preserve">
+    <value>Denegar acción del agente de IA</value>
+  </data>
+  <data name="ApprovalExactTargetLabel" xml:space="preserve">
+    <value>Destino exacto</value>
+  </data>
+  <data name="ApprovalExpiresLabel" xml:space="preserve">
+    <value>Expira</value>
+  </data>
+  <data name="ApprovalModeAskMenu" xml:space="preserve">
+    <value>Solicitar aprobación</value>
+  </data>
+  <data name="ApprovalModeAskTooltip" xml:space="preserve">
+    <value>Preguntar antes de cada acción del agente que realice cambios</value>
+  </data>
+  <data name="ApprovalModeButtonName" xml:space="preserve">
+    <value>Elegir cómo se aprueban las acciones de IA</value>
+  </data>
+  <data name="ApprovalModeFullAccessMenu" xml:space="preserve">
+    <value>Acceso total</value>
+  </data>
+  <data name="ApprovalModeFullAccessTooltip" xml:space="preserve">
+    <value>Permitir que el agente actúe sin preguntar durante el resto de esta ejecución</value>
+  </data>
+  <data name="ApprovalPermissionLabel" xml:space="preserve">
+    <value>Permiso</value>
+  </data>
+  <data name="ApprovalRiskLabel" xml:space="preserve">
+    <value>Riesgo</value>
+  </data>
+  <data name="ApprovalRuntimeTargetLabel" xml:space="preserve">
+    <value>Destino de ejecución</value>
+  </data>
+  <data name="ApprovalScopeNote" xml:space="preserve">
+    <value>La aprobación se aplica solo a esta acción.</value>
+  </data>
+  <data name="ApprovalTargetFact" xml:space="preserve">
+    <value>Destino</value>
+  </data>
+  <data name="ApprovalTargetIn" xml:space="preserve">
+    <value>En {target}</value>
+  </data>
+  <data name="ApprovalTechnicalDetails" xml:space="preserve">
+    <value>Detalles técnicos</value>
+  </data>
+  <data name="ApprovalToolIdLabel" xml:space="preserve">
+    <value>ID de herramienta</value>
+  </data>
+  <data name="ArgumentCount" xml:space="preserve">
+    <value>{count, plural, one {# argumento} other {# argumentos}}</value>
+  </data>
+  <data name="AttachFileName" xml:space="preserve">
+    <value>Adjuntar un archivo al mensaje del agente de IA</value>
+  </data>
+  <data name="AttachFileTooltip" xml:space="preserve">
+    <value>Adjuntar archivo</value>
+  </data>
+  <data name="AttachFilesTitle" xml:space="preserve">
+    <value>Adjuntar archivos</value>
+  </data>
+  <data name="AttachedFilesName" xml:space="preserve">
+    <value>Archivos adjuntos al próximo mensaje</value>
+  </data>
+  <data name="AttachedImagesName" xml:space="preserve">
+    <value>Imágenes adjuntas al próximo mensaje</value>
+  </data>
+  <data name="AttachmentBadName" xml:space="preserve">
+    <value>No se puede adjuntar uno de los archivos por su nombre. Cámbiale el nombre por uno simple de hasta 255 caracteres y vuelve a adjuntarlo.</value>
+  </data>
+  <data name="AttachmentClipboardTimeout" xml:space="preserve">
+    <value>El portapapeles no respondió a tiempo. Vuelve a copiar los elementos y pégalos de nuevo.</value>
+  </data>
+  <data name="AttachmentComposerChanged" xml:space="preserve">
+    <value>El editor cambió mientras se importaban los archivos. Vuelve a adjuntarlos.</value>
+  </data>
+  <data name="AttachmentFailed" xml:space="preserve">
+    <value>Asura no pudo adjuntar los archivos. Inténtalo de nuevo.</value>
+  </data>
+  <data name="AttachmentFileGone" xml:space="preserve">
+    <value>Uno de los archivos ya no está disponible. Selecciónalo de nuevo.</value>
+  </data>
+  <data name="AttachmentFilesNotFolders" xml:space="preserve">
+    <value>Elige archivos, no carpetas.</value>
+  </data>
+  <data name="AttachmentImageLimit" xml:space="preserve">
+    <value>Puedes adjuntar hasta cuatro imágenes que sumen un máximo de 8 MiB por mensaje.</value>
+  </data>
+  <data name="AttachmentIoFailed" xml:space="preserve">
+    <value>No se pudo leer o guardar uno de los archivos. Comprueba que siga existiendo y que haya espacio libre en el disco, y vuelve a adjuntarlo.</value>
+  </data>
+  <data name="AttachmentLimit" xml:space="preserve">
+    <value>Puedes agregar hasta ocho archivos adjuntos por mensaje.</value>
+  </data>
+  <data name="AttachmentNoPermission" xml:space="preserve">
+    <value>Asura no tiene permiso para leer uno de los archivos. Revisa sus permisos y vuelve a adjuntarlo.</value>
+  </data>
+  <data name="AttachmentProviderNoImages" xml:space="preserve">
+    <value>El proveedor seleccionado no admite imágenes. Elige un proveedor que admita imágenes.</value>
+  </data>
+  <data name="AttachmentStorageFull" xml:space="preserve">
+    <value>Las conversaciones del agente de este espacio de trabajo han usado todo el 1 GiB de almacenamiento para archivos adjuntos. Elimina conversaciones antiguas del historial y vuelve a adjuntar los archivos.</value>
+  </data>
+  <data name="AttachmentTooLarge" xml:space="preserve">
+    <value>Un archivo adjunto no puede superar los 50 MiB.</value>
+  </data>
+  <data name="AttachmentTotalTooLarge" xml:space="preserve">
+    <value>El conjunto de archivos adjuntos no puede superar los 200 MiB. Quita algunos e inténtalo de nuevo.</value>
+  </data>
+  <data name="AttachmentWaitForRun" xml:space="preserve">
+    <value>Espera a que termine la ejecución actual antes de adjuntar archivos.</value>
+  </data>
+  <data name="AttachmentWaitForRunImages" xml:space="preserve">
+    <value>Espera a que termine la ejecución actual o deténla antes de adjuntar imágenes.</value>
+  </data>
+  <data name="AuditAccessEnds" xml:space="preserve">
+    <value>El acceso finaliza {time}</value>
+  </data>
+  <data name="AuditChanged" xml:space="preserve">
+    <value>Las acciones registradas cambiaron. Actualiza para ver las más recientes.</value>
+  </data>
+  <data name="AuditEmpty" xml:space="preserve">
+    <value>Aún no hay acciones registradas en esta conversación.</value>
+  </data>
+  <data name="AuditEntryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Sin acciones} one {# entrada} other {# entradas}}</value>
+  </data>
+  <data name="AuditEntryDetailsName" xml:space="preserve">
+    <value>Detalles de {entry}</value>
+  </data>
+  <data name="AuditErrorCode" xml:space="preserve">
+    <value>Código de error</value>
+  </data>
+  <data name="AuditExpandToLoad" xml:space="preserve">
+    <value>Expande para cargar las acciones registradas de esta conversación.</value>
+  </data>
+  <data name="AuditExpanderHelp" xml:space="preserve">
+    <value>Mostrar acciones registradas de esta conversación</value>
+  </data>
+  <data name="AuditExpanderName" xml:space="preserve">
+    <value>Revisar actividad del agente de IA</value>
+  </data>
+  <data name="AuditHeading" xml:space="preserve">
+    <value>Acciones registradas</value>
+  </data>
+  <data name="AuditKindAction" xml:space="preserve">
+    <value>Acción</value>
+  </data>
+  <data name="AuditKindPermissions" xml:space="preserve">
+    <value>Permisos</value>
+  </data>
+  <data name="AuditLoadCanceled" xml:space="preserve">
+    <value>Se canceló la carga de acciones registradas.</value>
+  </data>
+  <data name="AuditLoadOlderButton" xml:space="preserve">
+    <value>Cargar anteriores</value>
+  </data>
+  <data name="AuditLoadOlderName" xml:space="preserve">
+    <value>Cargar acciones registradas anteriores del agente</value>
+  </data>
+  <data name="AuditLoading" xml:space="preserve">
+    <value>Cargando acciones registradas…</value>
+  </data>
+  <data name="AuditLoadingName" xml:space="preserve">
+    <value>Cargando actividad del agente</value>
+  </data>
+  <data name="AuditLoadingOlder" xml:space="preserve">
+    <value>Cargando acciones anteriores…</value>
+  </data>
+  <data name="AuditNotRun" xml:space="preserve">
+    <value>No se ejecutó · {reason}</value>
+  </data>
+  <data name="AuditOutcomeApproved" xml:space="preserve">
+    <value>Aprobada</value>
+  </data>
+  <data name="AuditOutcomeDenied" xml:space="preserve">
+    <value>Denegada</value>
+  </data>
+  <data name="AuditOutcomeFailed" xml:space="preserve">
+    <value>Fallida</value>
+  </data>
+  <data name="AuditOutcomeRequested" xml:space="preserve">
+    <value>Solicitada</value>
+  </data>
+  <data name="AuditOutcomeStarted" xml:space="preserve">
+    <value>Iniciada</value>
+  </data>
+  <data name="AuditOutcomeSucceeded" xml:space="preserve">
+    <value>Exitosa</value>
+  </data>
+  <data name="AuditPolicyGeneration" xml:space="preserve">
+    <value>Generación de política</value>
+  </data>
+  <data name="AuditPrivacyNote" xml:space="preserve">
+    <value>Solo se registran las acciones. No se muestra el contenido confidencial.</value>
+  </data>
+  <data name="AuditReadFailed" xml:space="preserve">
+    <value>Asura no pudo leer las acciones registradas de esta ejecución, por lo que permanecen ocultas.</value>
+  </data>
+  <data name="AuditRefreshName" xml:space="preserve">
+    <value>Actualizar acciones registradas del agente</value>
+  </data>
+  <data name="AuditResultCode" xml:space="preserve">
+    <value>Código de resultado</value>
+  </data>
+  <data name="AuditResultUnknown" xml:space="preserve">
+    <value>Resultado desconocido · Asura se cerró antes de que terminara la acción</value>
+  </data>
+  <data name="AuditSendToRecord" xml:space="preserve">
+    <value>Envía un mensaje para registrar las acciones del agente.</value>
+  </data>
+  <data name="AuditShowingAll" xml:space="preserve">
+    <value>Mostrando todas las acciones registradas.</value>
+  </data>
+  <data name="AuditShowingNewest" xml:space="preserve">
+    <value>Mostrando las acciones más recientes. Hay entradas anteriores disponibles.</value>
+  </data>
+  <data name="AuditStatusName" xml:space="preserve">
+    <value>Estado de las acciones registradas del agente</value>
+  </data>
+  <data name="AuditTook" xml:space="preserve">
+    <value>Tardó {duration}</value>
+  </data>
+  <data name="AuditUnavailable" xml:space="preserve">
+    <value>Las acciones registradas no están disponibles temporalmente.</value>
+  </data>
+  <data name="AuditVerifiedTarget" xml:space="preserve">
+    <value>Destino verificado</value>
+  </data>
+  <data name="AuthorYou" xml:space="preserve">
+    <value>Tú</value>
+  </data>
+  <data name="AuthorizationErrorAlreadyCompleted" xml:space="preserve">
+    <value>Repitió una acción que ya había terminado</value>
+  </data>
+  <data name="AuthorizationErrorApprovalActorMismatch" xml:space="preserve">
+    <value>La respuesta provino de fuera de esta conversación</value>
+  </data>
+  <data name="AuthorizationErrorApprovalDenied" xml:space="preserve">
+    <value>La denegaste</value>
+  </data>
+  <data name="AuthorizationErrorApprovalExpired" xml:space="preserve">
+    <value>La aprobación expiró</value>
+  </data>
+  <data name="AuthorizationErrorApprovalNotFound" xml:space="preserve">
+    <value>La aprobación ya no estaba pendiente</value>
+  </data>
+  <data name="AuthorizationErrorAuditUnavailable" xml:space="preserve">
+    <value>Asura no pudo registrarla</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationExpired" xml:space="preserve">
+    <value>Su permiso expiró</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationMismatch" xml:space="preserve">
+    <value>La acción cambió después de haber sido permitida</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationNotFound" xml:space="preserve">
+    <value>Su permiso ya no estaba disponible</value>
+  </data>
+  <data name="AuthorizationErrorCancelled" xml:space="preserve">
+    <value>Fue cancelada</value>
+  </data>
+  <data name="AuthorizationErrorCapacityExceeded" xml:space="preserve">
+    <value>Había demasiadas acciones en espera</value>
+  </data>
+  <data name="AuthorizationErrorDuplicateAction" xml:space="preserve">
+    <value>Ya se había solicitado la misma acción</value>
+  </data>
+  <data name="AuthorizationErrorInvalidRequest" xml:space="preserve">
+    <value>No se pudo leer la solicitud</value>
+  </data>
+  <data name="AuthorizationErrorPolicyChanged" xml:space="preserve">
+    <value>Los permisos del agente cambiaron antes de ejecutarse</value>
+  </data>
+  <data name="AuthorizationErrorPolicyDenied" xml:space="preserve">
+    <value>Los permisos del agente no lo permiten</value>
+  </data>
+  <data name="AuthorizationErrorRunActorMismatch" xml:space="preserve">
+    <value>La solicitud provino de otra conversación</value>
+  </data>
+  <data name="AuthorizationErrorRunAlreadyRegistered" xml:space="preserve">
+    <value>La conversación se inició dos veces</value>
+  </data>
+  <data name="AuthorizationErrorRunCancelled" xml:space="preserve">
+    <value>La conversación se detuvo</value>
+  </data>
+  <data name="AuthorizationErrorRunNotFound" xml:space="preserve">
+    <value>La conversación había terminado</value>
+  </data>
+  <data name="AuthorizationErrorRunSuspended" xml:space="preserve">
+    <value>La conversación estaba en pausa</value>
+  </data>
+  <data name="AuthorizationErrorTargetOutsideRunScope" xml:space="preserve">
+    <value>Estaba fuera de lo que el agente puede usar</value>
+  </data>
+  <data name="AuthorizationErrorUnknownTool" xml:space="preserve">
+    <value>El agente solicitó una herramienta que Asura no tiene</value>
+  </data>
+  <data name="AuthorizationErrorYoloConfirmationRequired" xml:space="preserve">
+    <value>No se confirmó el acceso total</value>
+  </data>
+  <data name="AuthorizedByAutoPolicy" xml:space="preserve">
+    <value>Permitida automáticamente</value>
+  </data>
+  <data name="AuthorizedByHumanApproval" xml:space="preserve">
+    <value>Aprobada por ti</value>
+  </data>
+  <data name="AuthorizedByYoloPolicy" xml:space="preserve">
+    <value>Permitida por acceso total</value>
+  </data>
+  <data name="BrowserToolsAvailableNotice" xml:space="preserve">
+    <value>Las herramientas del navegador están disponibles.</value>
+  </data>
+  <data name="CancelAction" xml:space="preserve">
+    <value>Cancelar acción</value>
+  </data>
+  <data name="CancelActionName" xml:space="preserve">
+    <value>Agente de IA · {action}</value>
+  </data>
+  <data name="CancelTerminalActionHelp" xml:space="preserve">
+    <value>Cancelar la acción de terminal actual</value>
+  </data>
+  <data name="CancelingAction" xml:space="preserve">
+    <value>Cancelando acción…</value>
+  </data>
+  <data name="CapabilityArtifactTransfer" xml:space="preserve">
+    <value>Transferencia de artefactos</value>
+  </data>
+  <data name="CapabilityBrowserData" xml:space="preserve">
+    <value>Datos del navegador</value>
+  </data>
+  <data name="CapabilityBrowserDiagnostics" xml:space="preserve">
+    <value>Diagnósticos del navegador</value>
+  </data>
+  <data name="CapabilityBrowserInteraction" xml:space="preserve">
+    <value>Interacción con el navegador</value>
+  </data>
+  <data name="CapabilityBrowserNavigation" xml:space="preserve">
+    <value>Navegación del navegador</value>
+  </data>
+  <data name="CapabilityBrowserScripting" xml:space="preserve">
+    <value>Ejecución de scripts en el navegador</value>
+  </data>
+  <data name="CapabilityCheck" xml:space="preserve">
+    <value>Comprobación de capacidades</value>
+  </data>
+  <data name="CapabilityDatabaseRead" xml:space="preserve">
+    <value>Lectura de base de datos</value>
+  </data>
+  <data name="CapabilityDatabaseWrite" xml:space="preserve">
+    <value>Escritura en base de datos</value>
+  </data>
+  <data name="CapabilityDescriptionArtifactTransfer" xml:space="preserve">
+    <value>Transferir artefactos aprobados del navegador y entre paneles.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserData" xml:space="preserve">
+    <value>Leer el estado de la página del navegador.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserDiagnostics" xml:space="preserve">
+    <value>Usar la consola del navegador, la red y diagnósticos aprobados de DevTools.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserInteraction" xml:space="preserve">
+    <value>Interactuar con los controles de la página.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserNavigation" xml:space="preserve">
+    <value>Navegar por los paneles del navegador.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserScripting" xml:space="preserve">
+    <value>Evaluar JavaScript en un documento exacto del navegador.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseRead" xml:space="preserve">
+    <value>Leer datos acotados de bases de datos relacionales y Redis.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseWrite" xml:space="preserve">
+    <value>Modificar datos de bases de datos relacionales y Redis.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopControl" xml:space="preserve">
+    <value>Abrir, enfocar, cerrar y pulsar teclas en otras aplicaciones.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopData" xml:space="preserve">
+    <value>Leer los controles de otras aplicaciones de este equipo mediante accesibilidad.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopInteraction" xml:space="preserve">
+    <value>Hacer clic, escribir y desplazar controles en otras aplicaciones sin mover el puntero.</value>
+  </data>
+  <data name="CapabilityDescriptionDestructiveTerminalActions" xml:space="preserve">
+    <value>Ejecutar acciones de terminal clasificadas como destructivas.</value>
+  </data>
+  <data name="CapabilityDescriptionDocker" xml:space="preserve">
+    <value>Administrar el ciclo de vida de cargas de trabajo de Docker.</value>
+  </data>
+  <data name="CapabilityDescriptionDockerData" xml:space="preserve">
+    <value>Inspeccionar cargas de trabajo de Docker sin control del ciclo de vida.</value>
+  </data>
+  <data name="CapabilityDescriptionEditFiles" xml:space="preserve">
+    <value>Crear, modificar y eliminar archivos.</value>
+  </data>
+  <data name="CapabilityDescriptionGit" xml:space="preserve">
+    <value>Modificar repositorios de Git.</value>
+  </data>
+  <data name="CapabilityDescriptionGitData" xml:space="preserve">
+    <value>Inspeccionar repositorios de Git sin modificarlos.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesControl" xml:space="preserve">
+    <value>Simular y confirmar cambios de recursos revisados.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesData" xml:space="preserve">
+    <value>Leer recursos de Kubernetes y registros acotados sin modificar el clúster.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesExec" xml:space="preserve">
+    <value>Enviar entrada a terminales de pods abiertos explícitamente.</value>
+  </data>
+  <data name="CapabilityDescriptionMcpTools" xml:space="preserve">
+    <value>Usar herramientas expuestas por servidores MCP configurados.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessControl" xml:space="preserve">
+    <value>Controlar procesos locales cuando haya herramientas de modificación disponibles.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessData" xml:space="preserve">
+    <value>Leer información acotada de procesos locales.</value>
+  </data>
+  <data name="CapabilityDescriptionReadFiles" xml:space="preserve">
+    <value>Leer archivos y listar carpetas.</value>
+  </data>
+  <data name="CapabilityDescriptionRunCommands" xml:space="preserve">
+    <value>Enviar comandos a sesiones de terminal.</value>
+  </data>
+  <data name="CapabilityDescriptionSearch" xml:space="preserve">
+    <value>Buscar en el contenido y las rutas de los archivos.</value>
+  </data>
+  <data name="CapabilityDescriptionSecretUse" xml:space="preserve">
+    <value>Resolver referencias de secretos aprobadas para las herramientas.</value>
+  </data>
+  <data name="CapabilityDescriptionSystemData" xml:space="preserve">
+    <value>Leer estadísticas agregadas del sistema local.</value>
+  </data>
+  <data name="CapabilityDescriptionTerminalRead" xml:space="preserve">
+    <value>Leer la salida visible del terminal.</value>
+  </data>
+  <data name="CapabilityDescriptionWebFetch" xml:space="preserve">
+    <value>Buscar y obtener recursos de internet.</value>
+  </data>
+  <data name="CapabilityDescriptionWorkspaceLayout" xml:space="preserve">
+    <value>Crear, dividir y cerrar pestañas y paneles en este espacio de trabajo.</value>
+  </data>
+  <data name="CapabilityDesktopControl" xml:space="preserve">
+    <value>Control de aplicaciones de escritorio</value>
+  </data>
+  <data name="CapabilityDesktopData" xml:space="preserve">
+    <value>Datos de aplicaciones de escritorio</value>
+  </data>
+  <data name="CapabilityDesktopInteraction" xml:space="preserve">
+    <value>Interacción con aplicaciones de escritorio</value>
+  </data>
+  <data name="CapabilityDestructiveTerminalActions" xml:space="preserve">
+    <value>Acciones destructivas de terminal</value>
+  </data>
+  <data name="CapabilityDockerData" xml:space="preserve">
+    <value>Datos de Docker</value>
+  </data>
+  <data name="CapabilityEditFiles" xml:space="preserve">
+    <value>Editar archivos</value>
+  </data>
+  <data name="CapabilityEnableAskButton" xml:space="preserve">
+    <value>Activar Preguntar para esta ejecución</value>
+  </data>
+  <data name="CapabilityEnableAskHelp" xml:space="preserve">
+    <value>Cambia esta capacidad de Desactivado a Preguntar para la ejecución actual sin aprobar ninguna acción</value>
+  </data>
+  <data name="CapabilityEnableAskName" xml:space="preserve">
+    <value>Activar Preguntar para esta capacidad en esta ejecución</value>
+  </data>
+  <data name="CapabilityGitData" xml:space="preserve">
+    <value>Datos de Git</value>
+  </data>
+  <data name="CapabilityGrantWarning" xml:space="preserve">
+    <value>Activar Preguntar no aprueba ninguna acción. Cada acción de terminal, archivo, navegador o proceso seguirá requiriendo su propia aprobación.</value>
+  </data>
+  <data name="CapabilityKeepOffButton" xml:space="preserve">
+    <value>Mantener desactivado</value>
+  </data>
+  <data name="CapabilityKeepOffHelp" xml:space="preserve">
+    <value>Rechazar esta solicitud</value>
+  </data>
+  <data name="CapabilityKeepOffName" xml:space="preserve">
+    <value>Mantener desactivada esta capacidad del agente de IA</value>
+  </data>
+  <data name="CapabilityKubernetesControl" xml:space="preserve">
+    <value>Cambios en Kubernetes</value>
+  </data>
+  <data name="CapabilityKubernetesData" xml:space="preserve">
+    <value>Datos de Kubernetes</value>
+  </data>
+  <data name="CapabilityKubernetesExec" xml:space="preserve">
+    <value>Comandos de pods de Kubernetes</value>
+  </data>
+  <data name="CapabilityMcpTools" xml:space="preserve">
+    <value>Herramientas MCP</value>
+  </data>
+  <data name="CapabilityProcessControl" xml:space="preserve">
+    <value>Control de procesos</value>
+  </data>
+  <data name="CapabilityProcessData" xml:space="preserve">
+    <value>Datos de procesos</value>
+  </data>
+  <data name="CapabilityReadFiles" xml:space="preserve">
+    <value>Leer archivos</value>
+  </data>
+  <data name="CapabilityRequestAllowsLabel" xml:space="preserve">
+    <value>Permite solicitar:</value>
+  </data>
+  <data name="CapabilityRequestChange" xml:space="preserve">
+    <value>Desactivado → Preguntar</value>
+  </data>
+  <data name="CapabilityRequestDetailsName" xml:space="preserve">
+    <value>Detalles de la solicitud</value>
+  </data>
+  <data name="CapabilityRequestExpires" xml:space="preserve">
+    <value>Vence {time}</value>
+  </data>
+  <data name="CapabilityRequestHeading" xml:space="preserve">
+    <value>Solicitud de permiso</value>
+  </data>
+  <data name="CapabilityRequestName" xml:space="preserve">
+    <value>Solicitud de capacidad del agente de IA · {title} · de Desactivado a Preguntar para esta ejecución · destino {target} · vence {time}</value>
+  </data>
+  <data name="CapabilityRunCommands" xml:space="preserve">
+    <value>Ejecutar comandos</value>
+  </data>
+  <data name="CapabilitySearch" xml:space="preserve">
+    <value>Buscar</value>
+  </data>
+  <data name="CapabilitySecretUse" xml:space="preserve">
+    <value>Uso de secretos</value>
+  </data>
+  <data name="CapabilitySystemData" xml:space="preserve">
+    <value>Datos del sistema</value>
+  </data>
+  <data name="CapabilityTerminalAccess" xml:space="preserve">
+    <value>Acceso al terminal</value>
+  </data>
+  <data name="CapabilityTerminalRead" xml:space="preserve">
+    <value>Lectura del terminal</value>
+  </data>
+  <data name="CapabilityWebFetch" xml:space="preserve">
+    <value>Búsqueda y obtención web</value>
+  </data>
+  <data name="CapabilityWorkspaceLayout" xml:space="preserve">
+    <value>Diseño del espacio de trabajo</value>
+  </data>
+  <data name="CatalogPolicyProviderMissing" xml:space="preserve">
+    <value>La configuración del agente necesita un proveedor de IA existente y activado.</value>
+  </data>
+  <data name="CatalogProviderInUseDelete" xml:space="preserve">
+    <value>Una pantalla o espacio de trabajo guardado usa este proveedor de IA para su agente, por lo que no se puede eliminar.</value>
+  </data>
+  <data name="CatalogProviderInUseDisable" xml:space="preserve">
+    <value>Una pantalla o espacio de trabajo guardado usa este proveedor de IA para su agente, por lo que no se puede desactivar.</value>
+  </data>
+  <data name="CatalogProviderOrderTaken" xml:space="preserve">
+    <value>Cada proveedor de IA necesita su propia posición en la lista.</value>
+  </data>
+  <data name="ChatSecretPlaceholder" xml:space="preserve">
+    <value>&lt;secreto&gt;</value>
+  </data>
+  <data name="ChooseProviderStatus" xml:space="preserve">
+    <value>Elegir un proveedor</value>
+  </data>
+  <data name="ClearAgentSessionButton" xml:space="preserve">
+    <value>Borrar sesión del agente</value>
+  </data>
+  <data name="ClearAgentSessionName" xml:space="preserve">
+    <value>Borrar sesión del agente</value>
+  </data>
+  <data name="ClearFailedRunButton" xml:space="preserve">
+    <value>Borrar ejecución fallida</value>
+  </data>
+  <data name="ClearFailedRunHelp" xml:space="preserve">
+    <value>Descarta esta ejecución para que puedas volver a enviar el mensaje.</value>
+  </data>
+  <data name="ClearFailedRunName" xml:space="preserve">
+    <value>Borrar la ejecución fallida del agente de IA</value>
+  </data>
+  <data name="ClearWhileWorking" xml:space="preserve">
+    <value>No puedes borrar la ejecución mientras el agente está trabajando. Detenlo primero.</value>
+  </data>
+  <data name="CloseImagePreview" xml:space="preserve">
+    <value>Cerrar vista previa de la imagen</value>
+  </data>
+  <data name="CompactContextName" xml:space="preserve">
+    <value>Compactar el contexto de la conversación ahora</value>
+  </data>
+  <data name="CompactContextTooltip" xml:space="preserve">
+    <value>Resumir el contexto anterior conservando el último turno y tu historial de chat</value>
+  </data>
+  <data name="CompactNowLabel" xml:space="preserve">
+    <value>Compactar ahora</value>
+  </data>
+  <data name="CompactUnavailableBusy" xml:space="preserve">
+    <value>Podrás compactar cuando el agente termine esta ejecución.</value>
+  </data>
+  <data name="CompactUnavailableTooShort" xml:space="preserve">
+    <value>Todavía no hay suficiente conversación para compactar.</value>
+  </data>
+  <data name="CompactingLabel" xml:space="preserve">
+    <value>Compactando…</value>
+  </data>
+  <data name="CompactionCanceled" xml:space="preserve">
+    <value>Compactación cancelada.</value>
+  </data>
+  <data name="CompactionFailed" xml:space="preserve">
+    <value>Asura no pudo acortar la conversación. Inténtalo de nuevo.</value>
+  </data>
+  <data name="CompactionSummarizing" xml:space="preserve">
+    <value>Resumiendo el contexto anterior. Tu historial de chat sigue disponible.</value>
+  </data>
+  <data name="ConnectProviderBody" xml:space="preserve">
+    <value>Agrega un proveedor de modelos para empezar a usar el agente de IA.</value>
+  </data>
+  <data name="ConnectProviderHeading" xml:space="preserve">
+    <value>Conectar un proveedor de IA</value>
+  </data>
+  <data name="ContextActiveWork" xml:space="preserve">
+    <value>trabajo activo</value>
+  </data>
+  <data name="ContextBrowserAvailable" xml:space="preserve">
+    <value>Las herramientas del navegador están disponibles</value>
+  </data>
+  <data name="ContextFilesRoot" xml:space="preserve">
+    <value>{profile} · raíz de confianza {root}</value>
+  </data>
+  <data name="ContextInspectorName" xml:space="preserve">
+    <value>Inspeccionar contexto del agente · {summary}</value>
+  </data>
+  <data name="ContextItemName" xml:space="preserve">
+    <value>{title}; pestaña {tab}; {state}; identidad exacta {identity}; contexto {context}; operaciones {operations}</value>
+  </data>
+  <data name="ContextNoFiles" xml:space="preserve">
+    <value>No hay ningún panel de Archivos disponible</value>
+  </data>
+  <data name="ContextNoOperations" xml:space="preserve">
+    <value>Sin operaciones del panel de {kind}</value>
+  </data>
+  <data name="ContextNotReported" xml:space="preserve">
+    <value>Conexión y directorio de trabajo no informados</value>
+  </data>
+  <data name="ContextOverBudget" xml:space="preserve">
+    <value>{used} tokens usados. El presupuesto de trabajo es de {budget}.</value>
+  </data>
+  <data name="ContextProcessesAvailable" xml:space="preserve">
+    <value>Los procesos locales están disponibles</value>
+  </data>
+  <data name="ContextStatisticsAvailable" xml:space="preserve">
+    <value>Las estadísticas de recursos locales están disponibles</value>
+  </data>
+  <data name="ContextUsage" xml:space="preserve">
+    <value>{used} / {budget} tokens usados. El contexto anterior se compacta automáticamente.</value>
+  </data>
+  <data name="ContextUsageLocalBudget" xml:space="preserve">
+    <value>{used} / {budget} tokens usados · Presupuesto de trabajo local; límite del modelo no disponible. El contexto anterior se compacta automáticamente.</value>
+  </data>
+  <data name="ContextWindowLabel" xml:space="preserve">
+    <value>Ventana de contexto</value>
+  </data>
+  <data name="ContextWindowName" xml:space="preserve">
+    <value>Contexto: {percent} usado</value>
+  </data>
+  <data name="ConversationDamaged" xml:space="preserve">
+    <value>Dañada — no se puede abrir ni exportar · {updated}</value>
+  </data>
+  <data name="ConversationDeleteHelp" xml:space="preserve">
+    <value>Pulsa Suprimir para eliminar esta conversación.</value>
+  </data>
+  <data name="ConversationDeleted" xml:space="preserve">
+    <value>Se eliminó la conversación y su historial de auditoría.</value>
+  </data>
+  <data name="ConversationFilterName" xml:space="preserve">
+    <value>Filtrar conversaciones de IA guardadas</value>
+  </data>
+  <data name="ConversationFilterWatermark" xml:space="preserve">
+    <value>Filtrar conversaciones</value>
+  </data>
+  <data name="ConversationPartial" xml:space="preserve">
+    <value>Metadatos parciales · {updated}</value>
+  </data>
+  <data name="ConversationProviderDisabled" xml:space="preserve">
+    <value>El proveedor de esta conversación ya no está activado. Elige otro proveedor para continuar.</value>
+  </data>
+  <data name="ConversationTemporarilyUnavailable" xml:space="preserve">
+    <value>No disponible temporalmente · {updated}</value>
+  </data>
+  <data name="ConversationUnavailable" xml:space="preserve">
+    <value>No disponible · {updated}</value>
+  </data>
+  <data name="ConversationsButtonName" xml:space="preserve">
+    <value>Abrir conversaciones de IA guardadas</value>
+  </data>
+  <data name="ConversationsEmpty" xml:space="preserve">
+    <value>Aún no hay conversaciones guardadas</value>
+  </data>
+  <data name="ConversationsNoMatches" xml:space="preserve">
+    <value>No hay conversaciones que coincidan</value>
+  </data>
+  <data name="ConversationsTooltip" xml:space="preserve">
+    <value>Conversaciones</value>
+  </data>
+  <data name="CopyConversationFailed" xml:space="preserve">
+    <value>Asura no pudo copiar la conversación. Inténtalo de nuevo.</value>
+  </data>
+  <data name="CopyMessageName" xml:space="preserve">
+    <value>Copiar este mensaje</value>
+  </data>
+  <data name="CopyMessageTooltip" xml:space="preserve">
+    <value>Copiar mensaje</value>
+  </data>
+  <data name="CopyQuestionName" xml:space="preserve">
+    <value>Copiar pregunta</value>
+  </data>
+  <data name="CopyRevealedContent" xml:space="preserve">
+    <value>Copiar contenido revelado</value>
+  </data>
+  <data name="CopyYourAnswerName" xml:space="preserve">
+    <value>Copiar tu respuesta</value>
+  </data>
+  <data name="CurrentModelStatus" xml:space="preserve">
+    <value>Modelo actual</value>
+  </data>
+  <data name="DefaultPolicyCannotTurnOff" xml:space="preserve">
+    <value>La configuración predeterminada de IA no se puede desactivar. Elige primero otra configuración predeterminada.</value>
+  </data>
+  <data name="DefaultPolicyLoadBusy" xml:space="preserve">
+    <value>Asura no pudo leer la configuración predeterminada de IA porque su almacenamiento de configuración está ocupado, así que las capacidades del agente están desactivadas. Reinicia Asura o revisa la configuración y guárdala para volver a activar las capacidades del agente.</value>
+  </data>
+  <data name="DefaultPolicyLoadFailed" xml:space="preserve">
+    <value>Asura no pudo leer la configuración predeterminada de IA guardada, así que las capacidades del agente están desactivadas. Revisa la configuración y guárdala para volver a activar las capacidades del agente.</value>
+  </data>
+  <data name="DefaultPolicySaveBusy" xml:space="preserve">
+    <value>Asura no pudo guardar la configuración predeterminada de IA porque su almacenamiento de configuración está ocupado. Inténtalo de nuevo en un momento.</value>
+  </data>
+  <data name="DefaultPolicySaveCanceled" xml:space="preserve">
+    <value>Se canceló el guardado de la configuración predeterminada de IA. Tus cambios siguen aquí; vuelve a guardar para conservarlos.</value>
+  </data>
+  <data name="DefaultPolicySaveFailed" xml:space="preserve">
+    <value>Asura no pudo guardar la configuración predeterminada de IA. Inténtalo de nuevo.</value>
+  </data>
+  <data name="DefaultPolicySaveRefused" xml:space="preserve">
+    <value>Elige un proveedor de IA disponible e introduce un modelo, y luego vuelve a guardar.</value>
+  </data>
+  <data name="DefaultPolicyStorageUnavailable" xml:space="preserve">
+    <value>El almacenamiento de la configuración predeterminada de IA no está disponible.</value>
+  </data>
+  <data name="DeleteConversationButton" xml:space="preserve">
+    <value>Eliminar conversación…</value>
+  </data>
+  <data name="DeleteConversationFailed" xml:space="preserve">
+    <value>Asura no pudo eliminar la conversación guardada. Inténtalo de nuevo.</value>
+  </data>
+  <data name="DeleteConversationHelp" xml:space="preserve">
+    <value>Elimina la conversación guardada junto con su ejecución fallida, después de confirmarlo.</value>
+  </data>
+  <data name="DeleteConversationWithFailedRunName" xml:space="preserve">
+    <value>Eliminar la conversación «{title}» con su ejecución fallida</value>
+  </data>
+  <data name="DesktopAccessAccessNotGranted" xml:space="preserve">
+    <value>Acceso no concedido</value>
+  </data>
+  <data name="DesktopAccessChecking" xml:space="preserve">
+    <value>Comprobando…</value>
+  </data>
+  <data name="DesktopAccessCheckingDetail" xml:space="preserve">
+    <value>Asura está leyendo el ajuste de accesibilidad del sistema.</value>
+  </data>
+  <data name="DesktopAccessGrantedDetail" xml:space="preserve">
+    <value>El sistema permite que Asura opere otras aplicaciones. El agente también necesita los permisos de aplicaciones de escritorio en Permisos de herramientas.</value>
+  </data>
+  <data name="DesktopAccessHeading" xml:space="preserve">
+    <value>Permiso del sistema</value>
+  </data>
+  <data name="DesktopAccessInstructionsMac" xml:space="preserve">
+    <value>El agente necesita usar otra aplicación. Activa Asura en Ajustes del Sistema › Privacidad y seguridad › {list}. El agente continuará en cuanto se active.</value>
+  </data>
+  <data name="DesktopAccessInstructionsOther" xml:space="preserve">
+    <value>El agente necesita usar otra aplicación, pero el sistema aún no permite que Asura opere otras aplicaciones. Activa la compatibilidad de accesibilidad de tu escritorio y el agente continuará en cuanto esté disponible.</value>
+  </data>
+  <data name="DesktopAccessNotGrantedDetail" xml:space="preserve">
+    <value>El sistema aún no ha concedido acceso de accesibilidad a Asura. El agente te lo solicitará cuando necesite otra aplicación.</value>
+  </data>
+  <data name="DesktopAccessNotNowButton" xml:space="preserve">
+    <value>Ahora no</value>
+  </data>
+  <data name="DesktopAccessNotNowHelp" xml:space="preserve">
+    <value>Deja de esperar; se le indica al agente que no se concedió el acceso</value>
+  </data>
+  <data name="DesktopAccessNotNowName" xml:space="preserve">
+    <value>No permitir que Asura opere otras aplicaciones ahora</value>
+  </data>
+  <data name="DesktopAccessOpenListName" xml:space="preserve">
+    <value>Abrir {list} en Ajustes del Sistema</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsButton" xml:space="preserve">
+    <value>Abrir Ajustes del Sistema</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsHelp" xml:space="preserve">
+    <value>Abre la lista en Ajustes del Sistema donde se activa Asura</value>
+  </data>
+  <data name="DesktopAccessReassurance" xml:space="preserve">
+    <value>Esto permite que Asura vea y use otras aplicaciones. El agente seguirá preguntando antes de cada acción que modifique algo.</value>
+  </data>
+  <data name="DesktopAccessSettingsDidNotOpen" xml:space="preserve">
+    <value>No se pudo abrir Ajustes del Sistema. Ábrelo manualmente y ve a Privacidad y seguridad.</value>
+  </data>
+  <data name="DesktopAccessSettingsFailedDetail" xml:space="preserve">
+    <value>Asura no pudo abrir Ajustes del Sistema. Ábrelo, ve a Privacidad y seguridad › {list} y activa Asura.</value>
+  </data>
+  <data name="DesktopAccessTitle" xml:space="preserve">
+    <value>Permitir que Asura opere otras aplicaciones</value>
+  </data>
+  <data name="DesktopAccessTurnOnDetail" xml:space="preserve">
+    <value>Activa Asura en Privacidad y seguridad › {list} en Ajustes del Sistema. Hasta entonces, el agente te lo solicitará cuando necesite otra aplicación.</value>
+  </data>
+  <data name="DesktopAccessUnavailableDetail" xml:space="preserve">
+    <value>Esta copia de Asura no puede operar otras aplicaciones en este equipo, por lo que no se ofrecen al agente las herramientas de aplicaciones de escritorio.</value>
+  </data>
+  <data name="DesktopAccessWaitingChip" xml:space="preserve">
+    <value>Esperando</value>
+  </data>
+  <data name="EnabledToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {Sin herramientas activadas} one {# herramienta activada} other {# herramientas activadas}}</value>
+  </data>
+  <data name="ExportHistoryTitle" xml:space="preserve">
+    <value>Exportar historial del agente</value>
+  </data>
+  <data name="FailureHeadingGeneric" xml:space="preserve">
+    <value>Error en la respuesta</value>
+  </data>
+  <data name="FailureHeadingModel" xml:space="preserve">
+    <value>{model} no pudo responder</value>
+  </data>
+  <data name="FavoriteAddName" xml:space="preserve">
+    <value>Agregar {model} a modelos favoritos</value>
+  </data>
+  <data name="FavoriteRemoveName" xml:space="preserve">
+    <value>Quitar {model} de modelos favoritos</value>
+  </data>
+  <data name="FavoriteSaveFailed" xml:space="preserve">
+    <value>Asura no pudo guardar el modelo favorito. Inténtalo de nuevo.</value>
+  </data>
+  <data name="FileAttachmentsUnavailable" xml:space="preserve">
+    <value>Los archivos adjuntos no están disponibles en este espacio de trabajo.</value>
+  </data>
+  <data name="FileToolsScopeNotice" xml:space="preserve">
+    <value>Las herramientas de archivos solo pueden acceder a la carpeta abierta en el panel Archivos seleccionado.</value>
+  </data>
+  <data name="ForkConversationName" xml:space="preserve">
+    <value>Bifurcar conversación desde este mensaje</value>
+  </data>
+  <data name="ForkConversationTooltip" xml:space="preserve">
+    <value>Bifurcar conversación aquí</value>
+  </data>
+  <data name="HideRevealedContentName" xml:space="preserve">
+    <value>Ocultar contenido revelado</value>
+  </data>
+  <data name="HistoryControlsCorrupt" xml:space="preserve">
+    <value>Los controles del historial del agente no están disponibles porque los metadatos conservados están dañados.</value>
+  </data>
+  <data name="HistoryControlsUnavailable" xml:space="preserve">
+    <value>Los controles del historial del agente no están disponibles temporalmente.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Se canceló la exportación del historial del agente.</value>
+  </data>
+  <data name="HistoryExportChooseFolder" xml:space="preserve">
+    <value>Elige una carpeta para la exportación.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Asura no pudo exportar el historial del agente y tampoco pudo eliminar su archivo temporal. Inténtalo de nuevo.</value>
+  </data>
+  <data name="HistoryExportFailedNoFile" xml:space="preserve">
+    <value>Error al exportar el historial del agente. No se creó ningún archivo.</value>
+  </data>
+  <data name="HistoryExportFailedPreserved" xml:space="preserve">
+    <value>Error al exportar el historial del agente. No se modificó el archivo existente.</value>
+  </data>
+  <data name="HistoryExportSaveFailed" xml:space="preserve">
+    <value>Asura no pudo guardar el archivo del historial del agente. Elige otra ubicación e inténtalo de nuevo.</value>
+  </data>
+  <data name="HistoryExportStoppedCorrupt" xml:space="preserve">
+    <value>Exportación detenida: un registro de auditoría conservado está incompleto o dañado.</value>
+  </data>
+  <data name="HistoryExported" xml:space="preserve">
+    <value>{count, plural, one {Se exportó # ejecución del agente solo con metadatos.} other {Se exportaron # ejecuciones del agente solo con metadatos.}}</value>
+  </data>
+  <data name="HistoryFileType" xml:space="preserve">
+    <value>Historial del agente de Asura</value>
+  </data>
+  <data name="HistoryOperationActive" xml:space="preserve">
+    <value>Hay otra operación del historial del agente activa.</value>
+  </data>
+  <data name="HistoryRetentionApplied" xml:space="preserve">
+    <value>Retención aplicada y ejecuciones anteriores eliminadas.</value>
+  </data>
+  <data name="HistoryRetentionBalanced" xml:space="preserve">
+    <value>Equilibrada</value>
+  </data>
+  <data name="HistoryRetentionCompact" xml:space="preserve">
+    <value>Compacta</value>
+  </data>
+  <data name="HistoryRetentionConflict" xml:space="preserve">
+    <value>La retención del historial del agente cambió en otro lugar. Recarga e inténtalo de nuevo.</value>
+  </data>
+  <data name="HistoryRetentionCorrupt" xml:space="preserve">
+    <value>La retención del historial del agente está dañada y no se modificó.</value>
+  </data>
+  <data name="HistoryRetentionDescription" xml:space="preserve">
+    <value>{runs, plural, one {# ejecución} other {# ejecuciones}} · {days, plural, one {# día} other {# días}}</value>
+  </data>
+  <data name="HistoryRetentionEffect" xml:space="preserve">
+    <value>Al aplicar esta configuración, se eliminan de inmediato las conversaciones guardadas más antiguas fuera de {runs, plural, one {# ejecución} other {# ejecuciones}} o {days, plural, one {# día} other {# días}}. La ejecución activa actual está protegida.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Extendido</value>
+  </data>
+  <data name="HistoryRetentionFailed" xml:space="preserve">
+    <value>Asura no pudo cambiar cuánto tiempo se conserva el historial del agente. Vuelve a intentarlo.</value>
+  </data>
+  <data name="HistoryRetentionKeeping" xml:space="preserve">
+    <value>Se conservan hasta {runs, plural, one {# ejecución} other {# ejecuciones}} durante {days, plural, one {# día} other {# días}}.</value>
+  </data>
+  <data name="ImageDefaultName" xml:space="preserve">
+    <value>Imagen</value>
+  </data>
+  <data name="ImageFallback" xml:space="preserve">
+    <value>Imagen · {name}</value>
+  </data>
+  <data name="ImageLimit" xml:space="preserve">
+    <value>Puedes adjuntar hasta cuatro imágenes a un prompt.</value>
+  </data>
+  <data name="ImageLoading" xml:space="preserve">
+    <value>Cargando imagen…</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>Vista previa de imagen no disponible</value>
+  </data>
+  <data name="ImagePreviewUnavailableNamed" xml:space="preserve">
+    <value>Vista previa de imagen no disponible · {name}</value>
+  </data>
+  <data name="ImageSizeLimit" xml:space="preserve">
+    <value>Las imágenes adjuntas a un prompt superan el límite de 8 MiB.</value>
+  </data>
+  <data name="InputYieldWarning" xml:space="preserve">
+    <value>Al aprobar, se cede temporalmente la entrada de la terminal al agente solo para esta acción. Tu próxima entrada física tiene prioridad y la interrumpe.</value>
+  </data>
+  <data name="LocalMcpAccepting" xml:space="preserve">
+    <value>Aceptando conexiones de agentes en este equipo.</value>
+  </data>
+  <data name="LocalMcpActionFailed" xml:space="preserve">
+    <value>Asura no pudo completar esa acción. Vuelve a intentarlo.</value>
+  </data>
+  <data name="LocalMcpApplyPortName" xml:space="preserve">
+    <value>Aplicar puerto del servidor MCP de Asura o reintentar</value>
+  </data>
+  <data name="LocalMcpApplying" xml:space="preserve">
+    <value>Aplicando la configuración de MCP…</value>
+  </data>
+  <data name="LocalMcpApplyingDetail" xml:space="preserve">
+    <value>Aplicando la configuración…</value>
+  </data>
+  <data name="LocalMcpCopyTokenButton" xml:space="preserve">
+    <value>Copiar token</value>
+  </data>
+  <data name="LocalMcpCopyTokenName" xml:space="preserve">
+    <value>Copiar token de autenticación MCP de Asura</value>
+  </data>
+  <data name="LocalMcpCopyUrlName" xml:space="preserve">
+    <value>Copiar URL del servidor MCP de Asura</value>
+  </data>
+  <data name="LocalMcpCopyUrlTooltip" xml:space="preserve">
+    <value>Copiar URL del servidor</value>
+  </data>
+  <data name="LocalMcpDescription" xml:space="preserve">
+    <value>Permite que un agente en este equipo llame a las herramientas de Asura mediante MCP. Se siguen aplicando los permisos del espacio de trabajo y las solicitudes de aprobación.</value>
+  </data>
+  <data name="LocalMcpErrorTitle" xml:space="preserve">
+    <value>Error del servidor MCP</value>
+  </data>
+  <data name="LocalMcpHeading" xml:space="preserve">
+    <value>Usar Asura desde otro agente</value>
+  </data>
+  <data name="LocalMcpListenFailed" xml:space="preserve">
+    <value>No se pudo iniciar el servidor MCP. Es posible que el puerto esté en uso o que no se pueda leer su token. Elige otro puerto o reemplaza el token y vuelve a intentarlo.</value>
+  </data>
+  <data name="LocalMcpMessageName" xml:space="preserve">
+    <value>Mensaje del servidor MCP de Asura</value>
+  </data>
+  <data name="LocalMcpNotListening" xml:space="preserve">
+    <value>Sin escuchar. Actívalo para que un agente en este equipo pueda llamar a las herramientas de Asura.</value>
+  </data>
+  <data name="LocalMcpPortDescription" xml:space="preserve">
+    <value>Escucha solo en este equipo. Cambiar el puerto reinicia el servidor.</value>
+  </data>
+  <data name="LocalMcpPortInvalid" xml:space="preserve">
+    <value>Ingresa un puerto entre 1024 y 65535.</value>
+  </data>
+  <data name="LocalMcpPortName" xml:space="preserve">
+    <value>Puerto del servidor MCP de Asura</value>
+  </data>
+  <data name="LocalMcpReplaceTokenButton" xml:space="preserve">
+    <value>Reemplazar token</value>
+  </data>
+  <data name="LocalMcpReplaceTokenName" xml:space="preserve">
+    <value>Reemplazar token de autenticación MCP de Asura</value>
+  </data>
+  <data name="LocalMcpRunningStatus" xml:space="preserve">
+    <value>En ejecución · acepta conexiones en este equipo</value>
+  </data>
+  <data name="LocalMcpServerLabel" xml:space="preserve">
+    <value>Servidor MCP</value>
+  </data>
+  <data name="LocalMcpSettingsNotApplied" xml:space="preserve">
+    <value>No se pudo aplicar la configuración de MCP. Comprueba el puerto y vuelve a intentarlo.</value>
+  </data>
+  <data name="LocalMcpStartFailed" xml:space="preserve">
+    <value>No se pudo iniciar el servidor MCP. Comprueba su configuración y vuelve a intentarlo.</value>
+  </data>
+  <data name="LocalMcpStateApplying" xml:space="preserve">
+    <value>Aplicando</value>
+  </data>
+  <data name="LocalMcpStateRunning" xml:space="preserve">
+    <value>En ejecución</value>
+  </data>
+  <data name="LocalMcpStatusName" xml:space="preserve">
+    <value>Estado del servidor MCP de Asura</value>
+  </data>
+  <data name="LocalMcpToggleName" xml:space="preserve">
+    <value>Habilitar servidor MCP de Asura</value>
+  </data>
+  <data name="LocalMcpTokenCopied" xml:space="preserve">
+    <value>Token copiado. Pégalo en la configuración de autenticación MCP de tu agente.</value>
+  </data>
+  <data name="LocalMcpTokenDescription" xml:space="preserve">
+    <value>Se envía en cada solicitud como token bearer. Al reemplazarlo, se desconectan todos los agentes conectados hasta que usen el nuevo.</value>
+  </data>
+  <data name="LocalMcpTokenLabel" xml:space="preserve">
+    <value>Token de acceso</value>
+  </data>
+  <data name="LocalMcpTokenNotReplaced" xml:space="preserve">
+    <value>No se pudo reemplazar el token de MCP. Vuelve a intentarlo.</value>
+  </data>
+  <data name="LocalMcpTokenReplaced" xml:space="preserve">
+    <value>Token reemplazado. Copia el nuevo token para volver a conectar tus agentes.</value>
+  </data>
+  <data name="LocalMcpUnavailable" xml:space="preserve">
+    <value>El servidor MCP no está disponible.</value>
+  </data>
+  <data name="LocalMcpUrlCopied" xml:space="preserve">
+    <value>URL del servidor copiada.</value>
+  </data>
+  <data name="LocalMcpUrlDescription" xml:space="preserve">
+    <value>En la configuración de MCP del agente, elige Streamable HTTP y pega esta dirección.</value>
+  </data>
+  <data name="LocalMcpUrlLabel" xml:space="preserve">
+    <value>URL del servidor</value>
+  </data>
+  <data name="LocalMcpUrlName" xml:space="preserve">
+    <value>URL del servidor MCP de Asura</value>
+  </data>
+  <data name="MacAccessibilityListName" xml:space="preserve">
+    <value>Accesibilidad</value>
+  </data>
+  <data name="MacDeviceControlListName" xml:space="preserve">
+    <value>Control de dispositivos y acceso a datos</value>
+  </data>
+  <data name="McpAddArgumentButton" xml:space="preserve">
+    <value>Agregar argumento</value>
+  </data>
+  <data name="McpAddArgumentName" xml:space="preserve">
+    <value>Agregar argumento del servidor MCP</value>
+  </data>
+  <data name="McpAddBindingButton" xml:space="preserve">
+    <value>Agregar enlace</value>
+  </data>
+  <data name="McpAddBindingName" xml:space="preserve">
+    <value>Agregar enlace de entorno MCP</value>
+  </data>
+  <data name="McpAddHeaderButton" xml:space="preserve">
+    <value>Agregar encabezado</value>
+  </data>
+  <data name="McpAddHeaderName" xml:space="preserve">
+    <value>Agregar enlace de encabezado HTTP MCP</value>
+  </data>
+  <data name="McpAddToolButton" xml:space="preserve">
+    <value>Agregar herramienta</value>
+  </data>
+  <data name="McpAddToolName" xml:space="preserve">
+    <value>Agregar herramienta MCP habilitada</value>
+  </data>
+  <data name="McpArgumentLimit" xml:space="preserve">
+    <value>{maximum, plural, one {Un servidor MCP no puede tener más de # argumento. Quita uno antes de agregar otro.} other {Un servidor MCP no puede tener más de # argumentos. Quita uno antes de agregar otro.}}</value>
+  </data>
+  <data name="McpArgumentName" xml:space="preserve">
+    <value>Argumento {position, number}</value>
+  </data>
+  <data name="McpArgumentWatermark" xml:space="preserve">
+    <value>Un argumento</value>
+  </data>
+  <data name="McpArgumentsHeading" xml:space="preserve">
+    <value>Argumentos ordenados</value>
+  </data>
+  <data name="McpArgumentsInvalid" xml:space="preserve">
+    <value>El servidor rechazó los argumentos de una herramienta.</value>
+  </data>
+  <data name="McpArgumentsNote" xml:space="preserve">
+    <value>Cada fila se pasa al servidor como un único argumento, exactamente tal como está escrita. Las filas nunca se unen en un comando de shell.</value>
+  </data>
+  <data name="McpChangeAddLocal" xml:space="preserve">
+    <value>Agregar un nuevo proceso de servidor MCP local</value>
+  </data>
+  <data name="McpChangeAddRemote" xml:space="preserve">
+    <value>Agregar un nuevo servidor MCP remoto de Streamable HTTP</value>
+  </data>
+  <data name="McpChangeArguments" xml:space="preserve">
+    <value>Cambiar la lista ordenada de argumentos</value>
+  </data>
+  <data name="McpChangeEnable" xml:space="preserve">
+    <value>Habilitar este servidor</value>
+  </data>
+  <data name="McpChangeEnableTool" xml:space="preserve">
+    <value>Habilitar la herramienta MCP “{tool}”</value>
+  </data>
+  <data name="McpChangeEnableTools" xml:space="preserve">
+    <value>{count, plural, one {Habilitar # herramienta MCP adicional} other {Habilitar # herramientas MCP adicionales}}</value>
+  </data>
+  <data name="McpChangeEndpoint" xml:space="preserve">
+    <value>Cambiar el endpoint remoto</value>
+  </data>
+  <data name="McpChangeEnvironment" xml:space="preserve">
+    <value>Cambiar las variables de entorno que usan credenciales almacenadas</value>
+  </data>
+  <data name="McpChangeExecutable" xml:space="preserve">
+    <value>Cambiar el ejecutable</value>
+  </data>
+  <data name="McpChangeHeaders" xml:space="preserve">
+    <value>Cambiar los encabezados HTTP que usan credenciales almacenadas</value>
+  </data>
+  <data name="McpChangeRefused" xml:space="preserve">
+    <value>Asura no pudo aplicar ese cambio al servidor MCP. Vuelve a intentarlo.</value>
+  </data>
+  <data name="McpChangeTransport" xml:space="preserve">
+    <value>Cambiar el transporte del servidor MCP</value>
+  </data>
+  <data name="McpChangeTrustImported" xml:space="preserve">
+    <value>Confiar en este servidor importado</value>
+  </data>
+  <data name="McpChangeWorkingDirectory" xml:space="preserve">
+    <value>Cambiar el directorio de trabajo</value>
+  </data>
+  <data name="McpCleanupUncertain" xml:space="preserve">
+    <value>Asura no pudo confirmar si el proceso del servidor finalizó. Reinicia Asura antes de volver a intentarlo.</value>
+  </data>
+  <data name="McpConfirmTrustBeforeSaving" xml:space="preserve">
+    <value>Confirma los detalles del transporte MCP de confianza antes de guardar este perfil.</value>
+  </data>
+  <data name="McpConnectedLoadedTools" xml:space="preserve">
+    <value>Conectado y con sus herramientas cargadas.</value>
+  </data>
+  <data name="McpCredentialAutomationName" xml:space="preserve">
+    <value>{binding}, credencial almacenada: {metadata}; {state}</value>
+  </data>
+  <data name="McpCredentialAvailable" xml:space="preserve">
+    <value>Disponible para este perfil de servidor MCP</value>
+  </data>
+  <data name="McpCredentialIdWatermark" xml:space="preserve">
+    <value>ID de credencial guardada</value>
+  </data>
+  <data name="McpCredentialMetadataNotFound" xml:space="preserve">
+    <value>No se encontraron metadatos de la credencial</value>
+  </data>
+  <data name="McpCredentialMissing" xml:space="preserve">
+    <value>Falta la credencial</value>
+  </data>
+  <data name="McpCredentialNotFound" xml:space="preserve">
+    <value>No encontrada</value>
+  </data>
+  <data name="McpCredentialWrongScope" xml:space="preserve">
+    <value>Ámbito incorrecto · no disponible para este perfil de servidor MCP</value>
+  </data>
+  <data name="McpDegraded" xml:space="preserve">
+    <value>Falló una llamada a herramienta. El servidor sigue en ejecución.</value>
+  </data>
+  <data name="McpDiscoveryFailed" xml:space="preserve">
+    <value>El servidor falló al iniciarse o al cargar sus herramientas.</value>
+  </data>
+  <data name="McpEditTitle" xml:space="preserve">
+    <value>Editar servidor MCP</value>
+  </data>
+  <data name="McpEditorCancelName" xml:space="preserve">
+    <value>Cancelar los cambios del servidor MCP</value>
+  </data>
+  <data name="McpEditorErrorsName" xml:space="preserve">
+    <value>Errores de validación del servidor MCP</value>
+  </data>
+  <data name="McpEditorFooterHint" xml:space="preserve">
+    <value>La configuración del servidor y las credenciales guardadas se administran por separado.</value>
+  </data>
+  <data name="McpEditorReviewAndSaveButton" xml:space="preserve">
+    <value>Revisar y guardar…</value>
+  </data>
+  <data name="McpEditorReviewAndSaveName" xml:space="preserve">
+    <value>Revisar y guardar servidor MCP</value>
+  </data>
+  <data name="McpEmptyArgument" xml:space="preserve">
+    <value>(argumento vacío)</value>
+  </data>
+  <data name="McpEnableCheckBox" xml:space="preserve">
+    <value>Habilitar este servidor</value>
+  </data>
+  <data name="McpEnabledToolsHeading" xml:space="preserve">
+    <value>Herramientas habilitadas</value>
+  </data>
+  <data name="McpEnabledToolsMatched" xml:space="preserve">
+    <value>{count, plural, =0 {No coincidió ninguna herramienta habilitada.} one {Coincidió # herramienta habilitada.} other {Coincidieron # herramientas habilitadas.}}</value>
+  </data>
+  <data name="McpEnabledToolsNote" xml:space="preserve">
+    <value>Al agente solo se le ofrecen las herramientas indicadas aquí, escritas exactamente igual y respetando mayúsculas y minúsculas.</value>
+  </data>
+  <data name="McpEndpointFieldName" xml:space="preserve">
+    <value>Endpoint Streamable HTTP de MCP</value>
+  </data>
+  <data name="McpEndpointHint" xml:space="preserve">
+    <value>Usa HTTPS. Solo se acepta HTTP en texto plano para localhost o una dirección IP de loopback exacta.</value>
+  </data>
+  <data name="McpEndpointLabel" xml:space="preserve">
+    <value>Endpoint Streamable HTTP</value>
+  </data>
+  <data name="McpEndpointNotAbsolute" xml:space="preserve">
+    <value>El endpoint Streamable HTTP debe ser una URI HTTPS absoluta.</value>
+  </data>
+  <data name="McpEndpointNotHttps" xml:space="preserve">
+    <value>El endpoint Streamable HTTP debe usar HTTPS; HTTP en texto plano solo se permite para un host de loopback exacto.</value>
+  </data>
+  <data name="McpEndpointRequired" xml:space="preserve">
+    <value>El endpoint Streamable HTTP es obligatorio.</value>
+  </data>
+  <data name="McpEnvironmentCredentialHelp" xml:space="preserve">
+    <value>Selecciona una credencial guardada. No ingreses el valor del secreto.</value>
+  </data>
+  <data name="McpEnvironmentHeading" xml:space="preserve">
+    <value>Enlaces de entorno</value>
+  </data>
+  <data name="McpEnvironmentLimit" xml:space="preserve">
+    <value>{maximum, plural, one {Un servidor MCP no puede tener más de # enlace de entorno. Quita uno antes de agregar otro.} other {Un servidor MCP no puede tener más de # enlaces de entorno. Quita uno antes de agregar otro.}}</value>
+  </data>
+  <data name="McpEnvironmentNameField" xml:space="preserve">
+    <value>Nombre de variable del enlace de entorno {position, number}</value>
+  </data>
+  <data name="McpEnvironmentNameRequired" xml:space="preserve">
+    <value>El nombre de la variable de entorno es obligatorio.</value>
+  </data>
+  <data name="McpEnvironmentNote" xml:space="preserve">
+    <value>Elige un nombre de variable de entorno y la credencial guardada que debe usar.</value>
+  </data>
+  <data name="McpEnvironmentReferenceField" xml:space="preserve">
+    <value>Referencia de secreto del enlace de entorno {position, number}</value>
+  </data>
+  <data name="McpEnvironmentReferenceRequired" xml:space="preserve">
+    <value>La referencia de secreto de entorno es obligatoria.</value>
+  </data>
+  <data name="McpEnvironmentRemove" xml:space="preserve">
+    <value>Quitar enlace de entorno {position, number}</value>
+  </data>
+  <data name="McpEnvironmentVariableNamePlaceholder" xml:space="preserve">
+    <value>NOMBRE_VARIABLE</value>
+  </data>
+  <data name="McpExecutableFieldName" xml:space="preserve">
+    <value>Ruta del ejecutable del servidor MCP</value>
+  </data>
+  <data name="McpExecutableHint" xml:space="preserve">
+    <value>Ingresa una única ruta de ejecutable completa. Asura la ejecuta directamente; este campo no es un comando de shell.</value>
+  </data>
+  <data name="McpExecutableLabel" xml:space="preserve">
+    <value>Ejecutable</value>
+  </data>
+  <data name="McpExecutableNotFullPath" xml:space="preserve">
+    <value>El ejecutable debe ser una ruta local completa.</value>
+  </data>
+  <data name="McpExecutableRequired" xml:space="preserve">
+    <value>El ejecutable es obligatorio.</value>
+  </data>
+  <data name="McpExecutableWatermark" xml:space="preserve">
+    <value>/ruta/absoluta/al/servidor</value>
+  </data>
+  <data name="McpHeaderCredentialHelp" xml:space="preserve">
+    <value>Selecciona una credencial guardada. No ingreses el valor del encabezado HTTP.</value>
+  </data>
+  <data name="McpHeaderLimit" xml:space="preserve">
+    <value>{maximum, plural, one {Un servidor MCP no puede tener más de # enlace de encabezado HTTP. Quita uno antes de agregar otro.} other {Un servidor MCP no puede tener más de # enlaces de encabezado HTTP. Quita uno antes de agregar otro.}}</value>
+  </data>
+  <data name="McpHeaderNameField" xml:space="preserve">
+    <value>Nombre del enlace de encabezado HTTP {position, number}</value>
+  </data>
+  <data name="McpHeaderNameRequired" xml:space="preserve">
+    <value>El nombre del encabezado HTTP es obligatorio.</value>
+  </data>
+  <data name="McpHeaderReferenceField" xml:space="preserve">
+    <value>Referencia de secreto del enlace de encabezado HTTP {position, number}</value>
+  </data>
+  <data name="McpHeaderReferenceRequired" xml:space="preserve">
+    <value>La referencia de secreto del encabezado HTTP es obligatoria.</value>
+  </data>
+  <data name="McpHeaderRemove" xml:space="preserve">
+    <value>Quitar enlace de encabezado HTTP {position, number}</value>
+  </data>
+  <data name="McpHeadersHeading" xml:space="preserve">
+    <value>Encabezados HTTP secretos</value>
+  </data>
+  <data name="McpHeadersNote" xml:space="preserve">
+    <value>Elige un nombre de encabezado HTTP y la credencial guardada que debe usar.</value>
+  </data>
+  <data name="McpLaunchFailed" xml:space="preserve">
+    <value>No se pudo iniciar el servidor. Comprueba su comando y argumentos.</value>
+  </data>
+  <data name="McpLaunchPathInvalid" xml:space="preserve">
+    <value>El comando y la carpeta de trabajo del servidor deben ser rutas completas.</value>
+  </data>
+  <data name="McpLimitExceeded" xml:space="preserve">
+    <value>El servidor superó un límite que Asura establece para sus respuestas.</value>
+  </data>
+  <data name="McpMessageInvalid" xml:space="preserve">
+    <value>El servidor envió una respuesta que Asura no pudo leer.</value>
+  </data>
+  <data name="McpMessageTooLarge" xml:space="preserve">
+    <value>El servidor envió una respuesta más grande de lo que Asura acepta.</value>
+  </data>
+  <data name="McpMoveArgumentDownTooltip" xml:space="preserve">
+    <value>Mover argumento hacia abajo</value>
+  </data>
+  <data name="McpMoveArgumentUpTooltip" xml:space="preserve">
+    <value>Mover argumento hacia arriba</value>
+  </data>
+  <data name="McpMoveRowDownName" xml:space="preserve">
+    <value>Mover {row} hacia abajo</value>
+  </data>
+  <data name="McpMoveRowUpName" xml:space="preserve">
+    <value>Mover {row} hacia arriba</value>
+  </data>
+  <data name="McpNameFieldName" xml:space="preserve">
+    <value>Nombre del servidor MCP</value>
+  </data>
+  <data name="McpNameRequired" xml:space="preserve">
+    <value>El nombre del servidor es obligatorio.</value>
+  </data>
+  <data name="McpNameWatermark" xml:space="preserve">
+    <value>Herramientas locales</value>
+  </data>
+  <data name="McpNetworkKillSwitch" xml:space="preserve">
+    <value>El interruptor de corte de red del espacio de trabajo está bloqueando el servidor.</value>
+  </data>
+  <data name="McpNewTitle" xml:space="preserve">
+    <value>Nuevo servidor MCP</value>
+  </data>
+  <data name="McpProfileNotFound" xml:space="preserve">
+    <value>Este servidor fue eliminado.</value>
+  </data>
+  <data name="McpProfileRevisionMismatch" xml:space="preserve">
+    <value>La configuración del servidor cambió durante la prueba. Vuelve a probarlo.</value>
+  </data>
+  <data name="McpProgramFolder" xml:space="preserve">
+    <value>La carpeta del programa</value>
+  </data>
+  <data name="McpProtocolUnsupported" xml:space="preserve">
+    <value>El servidor usa una versión de MCP que Asura no admite.</value>
+  </data>
+  <data name="McpRemoteError" xml:space="preserve">
+    <value>El servidor informó un error.</value>
+  </data>
+  <data name="McpRemoveArgumentTooltip" xml:space="preserve">
+    <value>Quitar argumento</value>
+  </data>
+  <data name="McpRemoveBindingTooltip" xml:space="preserve">
+    <value>Quitar enlace de entorno</value>
+  </data>
+  <data name="McpRemoveHeaderTooltip" xml:space="preserve">
+    <value>Quitar enlace de encabezado HTTP</value>
+  </data>
+  <data name="McpRemoveRowName" xml:space="preserve">
+    <value>Quitar {row}</value>
+  </data>
+  <data name="McpRemoveToolTooltip" xml:space="preserve">
+    <value>Quitar herramienta habilitada</value>
+  </data>
+  <data name="McpRequestCanceled" xml:space="preserve">
+    <value>Se canceló la solicitud.</value>
+  </data>
+  <data name="McpRunningForAgentRun" xml:space="preserve">
+    <value>En ejecución para una ejecución del agente.</value>
+  </data>
+  <data name="McpSaveRefused" xml:space="preserve">
+    <value>Asura no puede guardar el servidor MCP con esta configuración. Comprueba cada valor y vuelve a intentarlo.</value>
+  </data>
+  <data name="McpSecretInvalid" xml:space="preserve">
+    <value>Una credencial que usa este servidor no tiene un formato que pueda enviarse.</value>
+  </data>
+  <data name="McpSecretLimitExceeded" xml:space="preserve">
+    <value>Las credenciales de este servidor son demasiado grandes para enviarse.</value>
+  </data>
+  <data name="McpSecretUnavailable" xml:space="preserve">
+    <value>Una credencial que usa este servidor no está disponible.</value>
+  </data>
+  <data name="McpServerDisabled" xml:space="preserve">
+    <value>Este servidor está desactivado para las ejecuciones del agente.</value>
+  </data>
+  <data name="McpServerExited" xml:space="preserve">
+    <value>El servidor se cerró inesperadamente.</value>
+  </data>
+  <data name="McpServerFailed" xml:space="preserve">
+    <value>El servidor dejó de funcionar. Vuelve a probarlo.</value>
+  </data>
+  <data name="McpServerNoLongerExists" xml:space="preserve">
+    <value>Ese servidor MCP ya no existe.</value>
+  </data>
+  <data name="McpServerPickerTitle" xml:space="preserve">
+    <value>Elegir servidor MCP</value>
+  </data>
+  <data name="McpServerStillRunning" xml:space="preserve">
+    <value>El servidor sigue en ejecución.</value>
+  </data>
+  <data name="McpServerStopped" xml:space="preserve">
+    <value>El servidor se detuvo.</value>
+  </data>
+  <data name="McpServerStoppedWithErrors" xml:space="preserve">
+    <value>El servidor se detuvo después de escribir en su salida de error.</value>
+  </data>
+  <data name="McpStartingForAgentRun" xml:space="preserve">
+    <value>Iniciando el servidor para una ejecución del agente…</value>
+  </data>
+  <data name="McpStartingServer" xml:space="preserve">
+    <value>Iniciando el servidor…</value>
+  </data>
+  <data name="McpTestCanceled" xml:space="preserve">
+    <value>Se canceló la prueba.</value>
+  </data>
+  <data name="McpTestTimedOut" xml:space="preserve">
+    <value>El servidor no terminó de cargar sus herramientas a tiempo.</value>
+  </data>
+  <data name="McpTestUnfinished" xml:space="preserve">
+    <value>La prueba no terminó. Vuelve a intentarlo.</value>
+  </data>
+  <data name="McpTestingConnection" xml:space="preserve">
+    <value>Probando la conexión y cargando sus herramientas…</value>
+  </data>
+  <data name="McpToolCallFailed" xml:space="preserve">
+    <value>Falló una llamada a herramienta.</value>
+  </data>
+  <data name="McpToolCapacityExceeded" xml:space="preserve">
+    <value>Hay demasiadas herramientas habilitadas para una ejecución. Desactiva algunas.</value>
+  </data>
+  <data name="McpToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {Sin herramientas} one {# herramienta} other {# herramientas}}</value>
+  </data>
+  <data name="McpToolLimit" xml:space="preserve">
+    <value>{maximum, plural, one {Un servidor MCP no puede tener más de # herramienta habilitada. Quita una antes de añadir otra.} other {Un servidor MCP no puede tener más de # herramientas habilitadas. Quita una antes de añadir otra.}}</value>
+  </data>
+  <data name="McpToolNameField" xml:space="preserve">
+    <value>Nombre de la herramienta MCP habilitada {position, number}</value>
+  </data>
+  <data name="McpToolNamePlaceholder" xml:space="preserve">
+    <value>nombre.exacto.herramienta</value>
+  </data>
+  <data name="McpToolNameRequired" xml:space="preserve">
+    <value>El nombre de la herramienta habilitada es obligatorio.</value>
+  </data>
+  <data name="McpToolOutcomeUnknown" xml:space="preserve">
+    <value>Asura no pudo confirmar si la última llamada a la herramienta finalizó.</value>
+  </data>
+  <data name="McpToolRemove" xml:space="preserve">
+    <value>Quitar herramienta MCP habilitada {position, number}</value>
+  </data>
+  <data name="McpToolsChanged" xml:space="preserve">
+    <value>Las herramientas del servidor cambiaron. Prueba el servidor de nuevo para revisarlas.</value>
+  </data>
+  <data name="McpToolsUnsupported" xml:space="preserve">
+    <value>El servidor no ofrece ninguna herramienta.</value>
+  </data>
+  <data name="McpTransportClosed" xml:space="preserve">
+    <value>Se perdió la conexión con el servidor.</value>
+  </data>
+  <data name="McpTransportComboName" xml:space="preserve">
+    <value>Transporte del servidor MCP</value>
+  </data>
+  <data name="McpTransportHint" xml:space="preserve">
+    <value>Elige un proceso local iniciado directamente o un punto de conexión remoto de Streamable HTTP.</value>
+  </data>
+  <data name="McpTransportHttp" xml:space="preserve">
+    <value>Servidor remoto (Streamable HTTP)</value>
+  </data>
+  <data name="McpTransportHttpDetail" xml:space="preserve">
+    <value>Conéctate a un punto de conexión HTTPS; el texto sin cifrar se limita a loopback.</value>
+  </data>
+  <data name="McpTransportLabel" xml:space="preserve">
+    <value>Transporte</value>
+  </data>
+  <data name="McpTransportSecurityLocal" xml:space="preserve">
+    <value>Proceso local</value>
+  </data>
+  <data name="McpTransportSecurityPlaintext" xml:space="preserve">
+    <value>Loopback en texto sin cifrar · confirmado explícitamente</value>
+  </data>
+  <data name="McpTransportSecurityTls" xml:space="preserve">
+    <value>HTTPS · TLS obligatorio</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>Proceso local (stdio)</value>
+  </data>
+  <data name="McpTransportStdioDetail" xml:space="preserve">
+    <value>Inicia directamente un ejecutable con ruta completa.</value>
+  </data>
+  <data name="McpTransportUnsupported" xml:space="preserve">
+    <value>Asura no puede conectarse a este tipo de servidor.</value>
+  </data>
+  <data name="McpTrustAcknowledgeHelp" xml:space="preserve">
+    <value>Obligatorio antes de guardar estos cambios del servidor MCP</value>
+  </data>
+  <data name="McpTrustAcknowledgeName" xml:space="preserve">
+    <value>He revisado este servidor MCP, sus credenciales y las herramientas habilitadas</value>
+  </data>
+  <data name="McpTrustAcknowledgeText" xml:space="preserve">
+    <value>He revisado este servidor, sus credenciales y las herramientas habilitadas.</value>
+  </data>
+  <data name="McpTrustBeforeTesting" xml:space="preserve">
+    <value>Confía en este servidor antes de probarlo.</value>
+  </data>
+  <data name="McpTrustBeforeUsing" xml:space="preserve">
+    <value>Confía en este servidor antes de usarlo.</value>
+  </data>
+  <data name="McpTrustCancelName" xml:space="preserve">
+    <value>Cancelar confirmación de confianza de MCP</value>
+  </data>
+  <data name="McpTrustChangesHeading" xml:space="preserve">
+    <value>Cambios</value>
+  </data>
+  <data name="McpTrustCredentialReference" xml:space="preserve">
+    <value>Credencial · {reference}</value>
+  </data>
+  <data name="McpTrustCredentialValuesHidden" xml:space="preserve">
+    <value>Los valores de las credenciales nunca se muestran.</value>
+  </data>
+  <data name="McpTrustDirectLaunch" xml:space="preserve">
+    <value>Inicio directo</value>
+  </data>
+  <data name="McpTrustEndpointLabel" xml:space="preserve">
+    <value>Punto de conexión</value>
+  </data>
+  <data name="McpTrustEndpointName" xml:space="preserve">
+    <value>Punto de conexión Streamable HTTP de MCP de confianza</value>
+  </data>
+  <data name="McpTrustEnvironmentCredentials" xml:space="preserve">
+    <value>Credenciales de entorno</value>
+  </data>
+  <data name="McpTrustExecutableName" xml:space="preserve">
+    <value>Ejecutable MCP de confianza</value>
+  </data>
+  <data name="McpTrustHeaderCredentials" xml:space="preserve">
+    <value>Credenciales de encabezado HTTP</value>
+  </data>
+  <data name="McpTrustHeaderValuesHidden" xml:space="preserve">
+    <value>Los valores de los encabezados nunca se muestran.</value>
+  </data>
+  <data name="McpTrustLocalFootnote" xml:space="preserve">
+    <value>Revisa el ejecutable, los argumentos y los nombres de variables antes de permitirlo.</value>
+  </data>
+  <data name="McpTrustLocalText" xml:space="preserve">
+    <value>Asura iniciará este ejecutable y pasará las variables de entorno seleccionadas.</value>
+  </data>
+  <data name="McpTrustLocalTitle" xml:space="preserve">
+    <value>Ejecutar un servidor local</value>
+  </data>
+  <data name="McpTrustNoArguments" xml:space="preserve">
+    <value>Sin argumentos</value>
+  </data>
+  <data name="McpTrustNoEnvironmentBindings" xml:space="preserve">
+    <value>Sin enlaces de entorno</value>
+  </data>
+  <data name="McpTrustNoHeaders" xml:space="preserve">
+    <value>Sin encabezados HTTP secretos</value>
+  </data>
+  <data name="McpTrustNoToolsEnabled" xml:space="preserve">
+    <value>Sin herramientas habilitadas</value>
+  </data>
+  <data name="McpTrustRemoteEndpoint" xml:space="preserve">
+    <value>Punto de conexión remoto</value>
+  </data>
+  <data name="McpTrustRemoteFootnote" xml:space="preserve">
+    <value>Revisa la dirección y los nombres de los encabezados antes de permitirlo.</value>
+  </data>
+  <data name="McpTrustRemoteText" xml:space="preserve">
+    <value>Asura se conectará a esta dirección y enviará los encabezados HTTP seleccionados.</value>
+  </data>
+  <data name="McpTrustRemoteTitle" xml:space="preserve">
+    <value>Conectar a un servidor remoto</value>
+  </data>
+  <data name="McpTrustSaveButton" xml:space="preserve">
+    <value>Confiar y guardar</value>
+  </data>
+  <data name="McpTrustSaveName" xml:space="preserve">
+    <value>Confiar y guardar los cambios del servidor MCP</value>
+  </data>
+  <data name="McpTrustSubtitle" xml:space="preserve">
+    <value>Revisa los cambios en “{server}” antes de guardar.</value>
+  </data>
+  <data name="McpTrustTitle" xml:space="preserve">
+    <value>¿Confiar en estos cambios del servidor MCP?</value>
+  </data>
+  <data name="McpTrustTransportSecurityLabel" xml:space="preserve">
+    <value>Seguridad del transporte</value>
+  </data>
+  <data name="McpTrustTransportSecurityName" xml:space="preserve">
+    <value>Seguridad del transporte MCP de confianza</value>
+  </data>
+  <data name="McpTrustWorkingDirectoryName" xml:space="preserve">
+    <value>Directorio de trabajo MCP de confianza</value>
+  </data>
+  <data name="McpWorkingDirectoryFieldName" xml:space="preserve">
+    <value>Directorio de trabajo del servidor MCP</value>
+  </data>
+  <data name="McpWorkingDirectoryLabel" xml:space="preserve">
+    <value>Directorio de trabajo</value>
+  </data>
+  <data name="McpWorkingDirectoryNotFullPath" xml:space="preserve">
+    <value>Introduce el directorio de trabajo como una ruta completa en este equipo.</value>
+  </data>
+  <data name="McpWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Elegir directorio de trabajo</value>
+  </data>
+  <data name="McpWorkingDirectoryRequired" xml:space="preserve">
+    <value>El directorio de trabajo es obligatorio.</value>
+  </data>
+  <data name="McpWorkingDirectoryWatermark" xml:space="preserve">
+    <value>Ruta absoluta opcional</value>
+  </data>
+  <data name="McpWorkspaceRouteUnavailable" xml:space="preserve">
+    <value>El servidor no pudo acceder al entorno del espacio de trabajo.</value>
+  </data>
+  <data name="MessageFiles" xml:space="preserve">
+    <value>Archivos · {files}</value>
+  </data>
+  <data name="ModelFilterName" xml:space="preserve">
+    <value>Filtrar modelos de IA disponibles</value>
+  </data>
+  <data name="ModelFilterWatermark" xml:space="preserve">
+    <value>Filtrar modelos</value>
+  </data>
+  <data name="ModelListName" xml:space="preserve">
+    <value>Modelos</value>
+  </data>
+  <data name="ModelPickerButtonName" xml:space="preserve">
+    <value>Elegir proveedor y modelo de IA</value>
+  </data>
+  <data name="ModelRowCurrentName" xml:space="preserve">
+    <value>{model}, {provider}, modelo actual</value>
+  </data>
+  <data name="ModelUnavailable" xml:space="preserve">
+    <value>Modelo no disponible</value>
+  </data>
+  <data name="ModelsAvailable" xml:space="preserve">
+    <value>{count, plural, one {Hay # modelo disponible.} other {Hay # modelos disponibles.}}</value>
+  </data>
+  <data name="ModelsNoMatches" xml:space="preserve">
+    <value>No hay modelos coincidentes</value>
+  </data>
+  <data name="NewConversationButton" xml:space="preserve">
+    <value>Nueva conversación</value>
+  </data>
+  <data name="NewConversationButtonName" xml:space="preserve">
+    <value>Iniciar una nueva conversación de IA</value>
+  </data>
+  <data name="NewConversationWhileWorking" xml:space="preserve">
+    <value>No se puede iniciar una nueva conversación mientras el agente está trabajando. Detenlo primero.</value>
+  </data>
+  <data name="NoModel" xml:space="preserve">
+    <value>Sin modelo</value>
+  </data>
+  <data name="NoPanelSelected" xml:space="preserve">
+    <value>Ningún panel seleccionado</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>No informado</value>
+  </data>
+  <data name="OpenConversationFailed" xml:space="preserve">
+    <value>Asura no pudo abrir la conversación guardada. Inténtalo de nuevo.</value>
+  </data>
+  <data name="OpenConversationName" xml:space="preserve">
+    <value>Abrir conversación {title}</value>
+  </data>
+  <data name="OpenImagePreviewName" xml:space="preserve">
+    <value>Abrir vista previa de imagen {name}</value>
+  </data>
+  <data name="PastedImageTooBig" xml:space="preserve">
+    <value>La imagen pegada supera los 4 MiB. Cambia su tamaño o adjúntala como archivo.</value>
+  </data>
+  <data name="PastedImageTooLarge" xml:space="preserve">
+    <value>La imagen pegada es demasiado grande. Cambia su tamaño antes de pegarla de nuevo.</value>
+  </data>
+  <data name="PendingCapabilityNotice" xml:space="preserve">
+    <value>Las capacidades se verifican según el ámbito del panel seleccionado al enviar.</value>
+  </data>
+  <data name="PendingImagesCount" xml:space="preserve">
+    <value>{count, plural, one {# imagen adjunta} other {# imágenes adjuntas}}</value>
+  </data>
+  <data name="PermissionAsk" xml:space="preserve">
+    <value>Preguntar</value>
+  </data>
+  <data name="PermissionAuto" xml:space="preserve">
+    <value>Automático</value>
+  </data>
+  <data name="PermissionOff" xml:space="preserve">
+    <value>Desactivado</value>
+  </data>
+  <data name="PersistenceConversationNotSaved" xml:space="preserve">
+    <value>Conversación no guardada</value>
+  </data>
+  <data name="PersistenceHiddenNotSaved" xml:space="preserve">
+    <value>Contenido oculto no guardado</value>
+  </data>
+  <data name="PinAgentPanelName" xml:space="preserve">
+    <value>Fijar o desfijar el panel del agente de IA</value>
+  </data>
+  <data name="PlaceAnotherWindow" xml:space="preserve">
+    <value>Otra ventana</value>
+  </data>
+  <data name="PlacePanel" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="PlacePanels" xml:space="preserve">
+    <value>Paneles</value>
+  </data>
+  <data name="PlaceTab" xml:space="preserve">
+    <value>Pestaña</value>
+  </data>
+  <data name="PlaceThisWindow" xml:space="preserve">
+    <value>Esta ventana</value>
+  </data>
+  <data name="PlaceUntitledPanel" xml:space="preserve">
+    <value>Panel sin título</value>
+  </data>
+  <data name="PlaceWindow" xml:space="preserve">
+    <value>Ventana</value>
+  </data>
+  <data name="PolicyAppDefault" xml:space="preserve">
+    <value>Predeterminado de la aplicación: {permission}</value>
+  </data>
+  <data name="PolicyComparisonName" xml:space="preserve">
+    <value>{capability} · base {baseline} · ejecución {run} · efectivo {effective}</value>
+  </data>
+  <data name="PolicyComparisonSummary" xml:space="preserve">
+    <value>Base → ejecución → efectivo · generación {generation}</value>
+  </data>
+  <data name="PolicyModeFullAccess" xml:space="preserve">
+    <value>Acceso total</value>
+  </data>
+  <data name="PolicyPermissionsDiffer" xml:space="preserve">
+    <value>{count, plural, =0 {Todos los permisos coinciden con el valor predeterminado de la aplicación.} one {# permiso difiere del valor predeterminado de la aplicación, marcado con un punto.} other {# permisos difieren del valor predeterminado de la aplicación, marcados con un punto.}}</value>
+  </data>
+  <data name="PolicyProviderDisabled" xml:space="preserve">
+    <value>Deshabilitado · {name}</value>
+  </data>
+  <data name="PolicyProviderUnavailable" xml:space="preserve">
+    <value>No disponible · {id}</value>
+  </data>
+  <data name="PolicyTransitionUpdated" xml:space="preserve">
+    <value>Permisos cambiados</value>
+  </data>
+  <data name="PolicyTransitionYoloDisabled" xml:space="preserve">
+    <value>Acceso total desactivado</value>
+  </data>
+  <data name="PolicyTransitionYoloEnabled" xml:space="preserve">
+    <value>Acceso total activado</value>
+  </data>
+  <data name="PolicyTransitionYoloExpired" xml:space="preserve">
+    <value>Acceso total finalizado</value>
+  </data>
+  <data name="PresenceBackground" xml:space="preserve">
+    <value>En segundo plano</value>
+  </data>
+  <data name="PresenceFocused" xml:space="preserve">
+    <value>Con foco</value>
+  </data>
+  <data name="PresenceVisible" xml:space="preserve">
+    <value>Visible</value>
+  </data>
+  <data name="ProcessAvailableNotice" xml:space="preserve">
+    <value>La información de procesos locales está disponible.</value>
+  </data>
+  <data name="ProcessDisabledNotice" xml:space="preserve">
+    <value>Las herramientas de procesos están deshabilitadas en este espacio de trabajo.</value>
+  </data>
+  <data name="ProgressNameInProgress" xml:space="preserve">
+    <value>Progreso del agente de IA · {message} · en curso</value>
+  </data>
+  <data name="ProgressNamePercent" xml:space="preserve">
+    <value>Progreso del agente de IA · {message} · {percent}</value>
+  </data>
+  <data name="PromptBoxName" xml:space="preserve">
+    <value>Prompt del agente de IA</value>
+  </data>
+  <data name="PromptPlaceholder" xml:space="preserve">
+    <value>Pregunta a Asura…</value>
+  </data>
+  <data name="PromptPlaceholderFailed" xml:space="preserve">
+    <value>Limpia la ejecución fallida para escribir un nuevo mensaje</value>
+  </data>
+  <data name="ProviderAccessDenied" xml:space="preserve">
+    <value>El proveedor de IA denegó el acceso a esta operación.</value>
+  </data>
+  <data name="ProviderAddApiKeyBelow" xml:space="preserve">
+    <value>Añade una clave de API a continuación</value>
+  </data>
+  <data name="ProviderAddNewApiKeyBelow" xml:space="preserve">
+    <value>Añade una nueva clave de API a continuación</value>
+  </data>
+  <data name="ProviderApiKeyWatermark" xml:space="preserve">
+    <value>Pega una clave de API</value>
+  </data>
+  <data name="ProviderAuthApiKey" xml:space="preserve">
+    <value>Clave de API</value>
+  </data>
+  <data name="ProviderAuthApiKeyDetail" xml:space="preserve">
+    <value>Usa una clave de API almacenada en {store}.</value>
+  </data>
+  <data name="ProviderAuthAws" xml:space="preserve">
+    <value>Cadena de credenciales de AWS</value>
+  </data>
+  <data name="ProviderAuthAwsDetail" xml:space="preserve">
+    <value>Solo configuración tipada; las solicitudes a Bedrock fallarán de forma segura hasta que SigV4 esté disponible.</value>
+  </data>
+  <data name="ProviderAuthBrowser" xml:space="preserve">
+    <value>OAuth en el navegador</value>
+  </data>
+  <data name="ProviderAuthBrowserDetail" xml:space="preserve">
+    <value>Inicia sesión a través del navegador. Asura guarda la sesión en {store}.</value>
+  </data>
+  <data name="ProviderAuthDevice" xml:space="preserve">
+    <value>Autorización de dispositivo</value>
+  </data>
+  <data name="ProviderAuthDeviceDetail" xml:space="preserve">
+    <value>Introduce un código corto en el flujo del navegador del proveedor.</value>
+  </data>
+  <data name="ProviderAuthNone" xml:space="preserve">
+    <value>Sin autenticación</value>
+  </data>
+  <data name="ProviderAuthNoneDetail" xml:space="preserve">
+    <value>Permitido solo para puntos de conexión loopback exactos.</value>
+  </data>
+  <data name="ProviderAuthenticationCanceled" xml:space="preserve">
+    <value>Se canceló la autenticación.</value>
+  </data>
+  <data name="ProviderAuthenticationDenied" xml:space="preserve">
+    <value>Se denegó la autenticación.</value>
+  </data>
+  <data name="ProviderAuthenticationFailed" xml:space="preserve">
+    <value>Error de autenticación.</value>
+  </data>
+  <data name="ProviderAuthenticationFlowUnsupported" xml:space="preserve">
+    <value>Este proveedor no admite el flujo de autenticación seleccionado.</value>
+  </data>
+  <data name="ProviderAuthenticationLabel" xml:space="preserve">
+    <value>Autenticación</value>
+  </data>
+  <data name="ProviderAuthenticationPrompt" xml:space="preserve">
+    <value>Elige cómo Asura autentica este proveedor.</value>
+  </data>
+  <data name="ProviderAvailable" xml:space="preserve">
+    <value>Este proveedor está disponible.</value>
+  </data>
+  <data name="ProviderCategoryDirect" xml:space="preserve">
+    <value>Directo</value>
+  </data>
+  <data name="ProviderCategoryGateway" xml:space="preserve">
+    <value>Puerta de enlace</value>
+  </data>
+  <data name="ProviderCategoryLocal" xml:space="preserve">
+    <value>Local</value>
+  </data>
+  <data name="ProviderChatAlreadyRunning" xml:space="preserve">
+    <value>El agente nativo ya está procesando una respuesta.</value>
+  </data>
+  <data name="ProviderChatBusy" xml:space="preserve">
+    <value>Espera la respuesta actual o cancélala.</value>
+  </data>
+  <data name="ProviderChatCanceledStatus" xml:space="preserve">
+    <value>Respuesta cancelada.</value>
+  </data>
+  <data name="ProviderChatCancelingStatus" xml:space="preserve">
+    <value>Cancelando respuesta…</value>
+  </data>
+  <data name="ProviderChatChooseProvider" xml:space="preserve">
+    <value>Elige un proveedor para iniciar una sesión solo de chat.</value>
+  </data>
+  <data name="ProviderChatClearBeforeSwitching" xml:space="preserve">
+    <value>Limpia el chat actual antes de cambiar de proveedor.</value>
+  </data>
+  <data name="ProviderChatInvalidStream" xml:space="preserve">
+    <value>El proveedor devolvió una respuesta en streaming no válida.</value>
+  </data>
+  <data name="ProviderChatLimitExceeded" xml:space="preserve">
+    <value>La respuesta superó los límites de seguridad del agente nativo.</value>
+  </data>
+  <data name="ProviderChatNotCompleted" xml:space="preserve">
+    <value>No se pudo completar la respuesta del chat nativo.</value>
+  </data>
+  <data name="ProviderChatPromptTooLarge" xml:space="preserve">
+    <value>El prompt supera el límite de entrada del chat.</value>
+  </data>
+  <data name="ProviderChatReady" xml:space="preserve">
+    <value>Listo · {name}</value>
+  </data>
+  <data name="ProviderChatRequestFailed" xml:space="preserve">
+    <value>Error en la solicitud al proveedor. Revisa su punto de conexión y su credencial.</value>
+  </data>
+  <data name="ProviderChatResponseCanceled" xml:space="preserve">
+    <value>Se canceló la respuesta del chat.</value>
+  </data>
+  <data name="ProviderChatResponseCompleted" xml:space="preserve">
+    <value>La respuesta se completó.</value>
+  </data>
+  <data name="ProviderChatWaiting" xml:space="preserve">
+    <value>Esperando a {name}…</value>
+  </data>
+  <data name="ProviderChooseAuthentication" xml:space="preserve">
+    <value>Elige un método de autenticación.</value>
+  </data>
+  <data name="ProviderCodexVersionUnavailable" xml:space="preserve">
+    <value>No se pudo leer la versión instalada de Codex. Instala Codex, añádelo a PATH e inténtalo de nuevo.</value>
+  </data>
+  <data name="ProviderComboName" xml:space="preserve">
+    <value>Proveedor de IA</value>
+  </data>
+  <data name="ProviderComingSoon" xml:space="preserve">
+    <value>{category} · Próximamente</value>
+  </data>
+  <data name="ProviderCompleteInBrowser" xml:space="preserve">
+    <value>Completa la autenticación en el navegador.</value>
+  </data>
+  <data name="ProviderConfigurationInvalid" xml:space="preserve">
+    <value>La configuración del proveedor de IA no es válida.</value>
+  </data>
+  <data name="ProviderConfigurationValid" xml:space="preserve">
+    <value>Configuración válida</value>
+  </data>
+  <data name="ProviderConnectBeforeSaving" xml:space="preserve">
+    <value>Conecta este proveedor antes de guardar su método de autenticación OAuth.</value>
+  </data>
+  <data name="ProviderConnectInBrowser" xml:space="preserve">
+    <value>Conectar en el navegador</value>
+  </data>
+  <data name="ProviderConnectWithDeviceCode" xml:space="preserve">
+    <value>Conectar con código de dispositivo</value>
+  </data>
+  <data name="ProviderConnected" xml:space="preserve">
+    <value>Proveedor conectado</value>
+  </data>
+  <data name="ProviderConnectedModels" xml:space="preserve">
+    <value>Conectado a {name}. {count, plural, one {Hay # modelo disponible.} other {Hay # modelos disponibles.}}</value>
+  </data>
+  <data name="ProviderConnectionDropped" xml:space="preserve">
+    <value>Se perdió la conexión con el proveedor de IA antes de que terminara la respuesta. Envía el mensaje de nuevo.</value>
+  </data>
+  <data name="ProviderCredentialLabel" xml:space="preserve">
+    <value>Credencial</value>
+  </data>
+  <data name="ProviderCredentialMissing" xml:space="preserve">
+    <value>Falta · {reference}</value>
+  </data>
+  <data name="ProviderCredentialMissingStatus" xml:space="preserve">
+    <value>Falta la credencial</value>
+  </data>
+  <data name="ProviderCredentialRejected" xml:space="preserve">
+    <value>El proveedor de IA rechazó su credencial.</value>
+  </data>
+  <data name="ProviderCredentialUnavailable" xml:space="preserve">
+    <value>La credencial del proveedor de IA no está disponible.</value>
+  </data>
+  <data name="ProviderDefaultModelLabel" xml:space="preserve">
+    <value>Modelo predeterminado</value>
+  </data>
+  <data name="ProviderDefaultModelNotReturned" xml:space="preserve">
+    <value>El punto de conexión es accesible, pero no devolvió el modelo predeterminado configurado.</value>
+  </data>
+  <data name="ProviderDefaultModelRequired" xml:space="preserve">
+    <value>El modelo predeterminado es obligatorio.</value>
+  </data>
+  <data name="ProviderDefaultModelWatermark" xml:space="preserve">
+    <value>Ejecuta Probar para detectar modelos o introduce un ID de modelo</value>
+  </data>
+  <data name="ProviderDeviceCodeExpired" xml:space="preserve">
+    <value>El código de dispositivo expiró.</value>
+  </data>
+  <data name="ProviderDeviceCodeLabel" xml:space="preserve">
+    <value>Código de dispositivo</value>
+  </data>
+  <data name="ProviderDisabledDetail" xml:space="preserve">
+    <value>Este proveedor está deshabilitado.</value>
+  </data>
+  <data name="ProviderDisplayOrderLabel" xml:space="preserve">
+    <value>Orden de visualización</value>
+  </data>
+  <data name="ProviderEditTitle" xml:space="preserve">
+    <value>Editar proveedor de IA</value>
+  </data>
+  <data name="ProviderEditorFooterHint" xml:space="preserve">
+    <value>Las pruebas cargan la lista de modelos del proveedor.</value>
+  </data>
+  <data name="ProviderEnableCheckBox" xml:space="preserve">
+    <value>Habilitar este proveedor para futuras selecciones del agente</value>
+  </data>
+  <data name="ProviderEndedWithoutReason" xml:space="preserve">
+    <value>El proveedor de IA finalizó la respuesta con un error sin indicar el motivo. Vuelve a enviar el mensaje.</value>
+  </data>
+  <data name="ProviderEndpointInvalid" xml:space="preserve">
+    <value>El punto de conexión debe ser un URI HTTP(S) absoluto.</value>
+  </data>
+  <data name="ProviderEndpointLabel" xml:space="preserve">
+    <value>Punto de conexión base de la API</value>
+  </data>
+  <data name="ProviderEndpointPolicy" xml:space="preserve">
+    <value>Se requiere HTTPS, excepto para un punto de conexión de loopback exacto. Se rechazan las redirecciones, las credenciales incrustadas, las consultas y los fragmentos.</value>
+  </data>
+  <data name="ProviderEndpointPolicyOAuth" xml:space="preserve">
+    <value>Los destinos de solicitud de OAuth están fijados al punto de conexión oficial del proveedor.</value>
+  </data>
+  <data name="ProviderEndpointRequired" xml:space="preserve">
+    <value>El punto de conexión es obligatorio.</value>
+  </data>
+  <data name="ProviderEnterApiKeyFirst" xml:space="preserve">
+    <value>Introduce una clave de API antes de guardarla.</value>
+  </data>
+  <data name="ProviderEnterDeviceCode" xml:space="preserve">
+    <value>Introduce el código de dispositivo en el navegador y luego vuelve aquí.</value>
+  </data>
+  <data name="ProviderFieldLabel" xml:space="preserve">
+    <value>Proveedor</value>
+  </data>
+  <data name="ProviderInteractiveUnavailableBuild" xml:space="preserve">
+    <value>La autenticación interactiva no está disponible en esta compilación.</value>
+  </data>
+  <data name="ProviderInvalidResponse" xml:space="preserve">
+    <value>El proveedor de IA devolvió una respuesta no compatible o no válida.</value>
+  </data>
+  <data name="ProviderKeyStored" xml:space="preserve">
+    <value>La clave de API está almacenada en {store} y seleccionada para este proveedor.</value>
+  </data>
+  <data name="ProviderLastModelsLabel" xml:space="preserve">
+    <value>Últimos modelos detectados</value>
+  </data>
+  <data name="ProviderLimitReached" xml:space="preserve">
+    <value>Asura no puede agregar más proveedores de IA. Elimina uno que no uses y luego agrega el nuevo.</value>
+  </data>
+  <data name="ProviderLoadingModels" xml:space="preserve">
+    <value>Cargando la lista de modelos del proveedor…</value>
+  </data>
+  <data name="ProviderMalformedResponse" xml:space="preserve">
+    <value>El proveedor de IA devolvió una respuesta que Asura no pudo leer ({site}).</value>
+  </data>
+  <data name="ProviderMissingCredential" xml:space="preserve">
+    <value>Falta la credencial</value>
+  </data>
+  <data name="ProviderModelUnavailable" xml:space="preserve">
+    <value>El modelo de IA configurado no está disponible.</value>
+  </data>
+  <data name="ProviderModelsNotLoaded" xml:space="preserve">
+    <value>No se pudieron cargar los modelos de este proveedor.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>El nombre del proveedor es obligatorio.</value>
+  </data>
+  <data name="ProviderNameWatermark" xml:space="preserve">
+    <value>OpenAI de producción</value>
+  </data>
+  <data name="ProviderNewApiKeyLabel" xml:space="preserve">
+    <value>Nueva clave de API</value>
+  </data>
+  <data name="ProviderNewApiKeyName" xml:space="preserve">
+    <value>Nueva clave de API del proveedor</value>
+  </data>
+  <data name="ProviderNewTitle" xml:space="preserve">
+    <value>Nuevo proveedor de IA</value>
+  </data>
+  <data name="ProviderNoAuthenticationNotAllowed" xml:space="preserve">
+    <value>Solo un proveedor compatible con OpenAI que se ejecute en este equipo puede funcionar sin autenticación. Elige un método de autenticación.</value>
+  </data>
+  <data name="ProviderNoImageInput" xml:space="preserve">
+    <value>El proveedor de IA seleccionado no admite la entrada de imágenes.</value>
+  </data>
+  <data name="ProviderNoLongerExists" xml:space="preserve">
+    <value>Ese proveedor de IA ya no existe.</value>
+  </data>
+  <data name="ProviderNotSupported" xml:space="preserve">
+    <value>Asura aún no es compatible con este proveedor de IA, por lo que no puedes guardarlo ni probarlo.</value>
+  </data>
+  <data name="ProviderOAuthExchangeRejected" xml:space="preserve">
+    <value>OpenAI rechazó el intercambio del token de OAuth. Inicia la autenticación de nuevo.</value>
+  </data>
+  <data name="ProviderOAuthExchangeUnavailable" xml:space="preserve">
+    <value>El intercambio de tokens de OAuth de OpenAI no está disponible temporalmente.</value>
+  </data>
+  <data name="ProviderOAuthInvalidExpiry" xml:space="preserve">
+    <value>La respuesta de OAuth de OpenAI incluía una caducidad del token no válida.</value>
+  </data>
+  <data name="ProviderOAuthInvalidResponse" xml:space="preserve">
+    <value>OpenAI devolvió una respuesta de token de OAuth no válida.</value>
+  </data>
+  <data name="ProviderOAuthMissingAccessToken" xml:space="preserve">
+    <value>La respuesta de OAuth de OpenAI no incluía un token de acceso válido.</value>
+  </data>
+  <data name="ProviderOAuthMissingRefreshToken" xml:space="preserve">
+    <value>La respuesta de OAuth de OpenAI no incluía un token de actualización.</value>
+  </data>
+  <data name="ProviderOAuthPageComplete" xml:space="preserve">
+    <value>Autenticación completada. Vuelve a Asura.</value>
+  </data>
+  <data name="ProviderOAuthPageFailed" xml:space="preserve">
+    <value>{reason} Vuelve a Asura.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingAccessToken" xml:space="preserve">
+    <value>La respuesta de OAuth de OpenAI no incluía un token de acceso válido.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingRefreshToken" xml:space="preserve">
+    <value>La respuesta de OAuth de OpenAI no incluía un token de actualización.</value>
+  </data>
+  <data name="ProviderOAuthSessionStored" xml:space="preserve">
+    <value>La sesión de OAuth está almacenada en {store}.</value>
+  </data>
+  <data name="ProviderOAuthStoreFailed" xml:space="preserve">
+    <value>Asura no pudo almacenar la sesión de OAuth en {store}. Comprueba que esté desbloqueado y vuelve a intentarlo.</value>
+  </data>
+  <data name="ProviderProfileDisabledNotSelected" xml:space="preserve">
+    <value>Este perfil de proveedor de IA está deshabilitado y no se seleccionará.</value>
+  </data>
+  <data name="ProviderProtocolNotImplemented" xml:space="preserve">
+    <value>Este protocolo de proveedor de IA no está implementado y no se seleccionará.</value>
+  </data>
+  <data name="ProviderQuotaExceeded" xml:space="preserve">
+    <value>La cuenta del proveedor de IA no tiene cuota disponible.</value>
+  </data>
+  <data name="ProviderRateLimited" xml:space="preserve">
+    <value>El proveedor de IA limitó temporalmente la frecuencia de la solicitud.</value>
+  </data>
+  <data name="ProviderReadyDetail" xml:space="preserve">
+    <value>Listo.</value>
+  </data>
+  <data name="ProviderReadyToAuthenticate" xml:space="preserve">
+    <value>Listo para iniciar la autenticación interactiva.</value>
+  </data>
+  <data name="ProviderRejectedWithCode" xml:space="preserve">
+    <value>El proveedor de IA rechazó la solicitud ({code}).</value>
+  </data>
+  <data name="ProviderRequestCanceled" xml:space="preserve">
+    <value>Se canceló la solicitud al proveedor de IA.</value>
+  </data>
+  <data name="ProviderRequestRejected" xml:space="preserve">
+    <value>El proveedor de IA rechazó la solicitud.</value>
+  </data>
+  <data name="ProviderRequestTimedOut" xml:space="preserve">
+    <value>Se agotó el tiempo de espera de la solicitud al proveedor de IA.</value>
+  </data>
+  <data name="ProviderRequestTooLarge" xml:space="preserve">
+    <value>La conversación y los archivos adjuntos son demasiado grandes para enviarlos. Inicia un nuevo chat o usa archivos adjuntos más pequeños.</value>
+  </data>
+  <data name="ProviderResponseTooLarge" xml:space="preserve">
+    <value>La respuesta del proveedor de IA superó su límite de seguridad.</value>
+  </data>
+  <data name="ProviderSaveButton" xml:space="preserve">
+    <value>Guardar proveedor</value>
+  </data>
+  <data name="ProviderSaveRefused" xml:space="preserve">
+    <value>Asura no puede guardar el proveedor con esta configuración. Revisa cada valor y vuelve a intentarlo.</value>
+  </data>
+  <data name="ProviderSecretKindApiKey" xml:space="preserve">
+    <value>Clave de API</value>
+  </data>
+  <data name="ProviderSelectedProfileUnavailable" xml:space="preserve">
+    <value>El perfil de proveedor de IA seleccionado no está disponible.</value>
+  </data>
+  <data name="ProviderSignInPageFailed" xml:space="preserve">
+    <value>No se pudo abrir la página de inicio de sesión. Vuelve a intentarlo.</value>
+  </data>
+  <data name="ProviderSignInSessionStored" xml:space="preserve">
+    <value>Conectado. La sesión de inicio de sesión está almacenada en {store}.</value>
+  </data>
+  <data name="ProviderSignInStartFailed" xml:space="preserve">
+    <value>Asura no pudo iniciar el proceso de inicio de sesión. Vuelve a intentarlo.</value>
+  </data>
+  <data name="ProviderStartingAuthentication" xml:space="preserve">
+    <value>Iniciando autenticación…</value>
+  </data>
+  <data name="ProviderStoreApiKeyButton" xml:space="preserve">
+    <value>Almacenar clave de API</value>
+  </data>
+  <data name="ProviderStoreApiKeyName" xml:space="preserve">
+    <value>Almacenar la clave de API en {store}</value>
+  </data>
+  <data name="ProviderStoreApiKeyNote" xml:space="preserve">
+    <value>Almacenar, Probar o Guardar escribe la clave introducida en {store} y la selecciona aquí. Una clave almacenada permanece en {store} si cancelas; las claves existentes no se sobrescriben.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeSaving" xml:space="preserve">
+    <value>Almacena la clave de API introducida antes de guardar el proveedor.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeTesting" xml:space="preserve">
+    <value>Almacena la clave de API en {store} antes de probar.</value>
+  </data>
+  <data name="ProviderStoreKeyCanceled" xml:space="preserve">
+    <value>Se canceló el almacenamiento de la clave de API.</value>
+  </data>
+  <data name="ProviderStoreKeyFailed" xml:space="preserve">
+    <value>Asura no pudo almacenar la clave de API. Introduce un nombre de proveedor y una clave, y vuelve a intentarlo.</value>
+  </data>
+  <data name="ProviderStoreKeyFailedLocked" xml:space="preserve">
+    <value>Asura no pudo almacenar la clave de API. Comprueba que {store} esté desbloqueado y vuelve a intentarlo.</value>
+  </data>
+  <data name="ProviderTestButton" xml:space="preserve">
+    <value>Probar</value>
+  </data>
+  <data name="ProviderTestCanceledDetail" xml:space="preserve">
+    <value>Se canceló la prueba del proveedor.</value>
+  </data>
+  <data name="ProviderTestCanceledStatus" xml:space="preserve">
+    <value>Prueba cancelada</value>
+  </data>
+  <data name="ProviderTestCannotStart" xml:space="preserve">
+    <value>Asura no puede probar el proveedor con esta configuración. Comprueba el punto de conexión y la autenticación, y vuelve a probar.</value>
+  </data>
+  <data name="ProviderTestDetailInitial" xml:space="preserve">
+    <value>Las pruebas usan la credencial guardada para cargar la lista de modelos del proveedor.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Prueba fallida</value>
+  </data>
+  <data name="ProviderTestUnfinished" xml:space="preserve">
+    <value>Asura no pudo terminar de probar el proveedor de IA. Vuelve a intentarlo.</value>
+  </data>
+  <data name="ProviderTesting" xml:space="preserve">
+    <value>Probando proveedor</value>
+  </data>
+  <data name="ProviderUnavailable" xml:space="preserve">
+    <value>El proveedor de IA no está disponible.</value>
+  </data>
+  <data name="ProviderUnavailableName" xml:space="preserve">
+    <value>Proveedor no disponible</value>
+  </data>
+  <data name="ProviderUnavailableSend" xml:space="preserve">
+    <value>El proveedor de IA no está disponible. Elige un proveedor habilitado en el selector de modelos y vuelve a enviar.</value>
+  </data>
+  <data name="ProviderUnavailableStatus" xml:space="preserve">
+    <value>Proveedor no disponible</value>
+  </data>
+  <data name="ProviderUnavailableWithCode" xml:space="preserve">
+    <value>El proveedor de IA no está disponible ({code}). Vuelve a enviar el mensaje.</value>
+  </data>
+  <data name="ProviderUnreachable" xml:space="preserve">
+    <value>Asura no pudo comunicarse con el proveedor de IA. Comprueba la conexión de red y vuelve a enviar.</value>
+  </data>
+  <data name="ProviderUnsupportedResponsePart" xml:space="preserve">
+    <value>{kind, select, output {El proveedor de IA envió un tipo de salida que Asura aún no puede leer (“{identifier}”). Actualiza Asura o elige otro modelo.} stop {El proveedor de IA envió un motivo de detención anticipada que Asura aún no puede leer (“{identifier}”). Actualiza Asura o elige otro modelo.} other {El proveedor de IA envió una respuesta que Asura aún no puede leer (“{identifier}”). Actualiza Asura o elige otro modelo.}}</value>
+  </data>
+  <data name="ProviderUsesProtocol" xml:space="preserve">
+    <value>Usa {protocol}.</value>
+  </data>
+  <data name="ProvidersUnavailable" xml:space="preserve">
+    <value>Los proveedores de IA no están disponibles en esta versión de Asura.</value>
+  </data>
+  <data name="ProvisionalThought" xml:space="preserve">
+    <value>Pensó</value>
+  </data>
+  <data name="QuestionAnswerBoxName" xml:space="preserve">
+    <value>Responder a la pregunta del agente de IA</value>
+  </data>
+  <data name="QuestionAnswerInvalid" xml:space="preserve">
+    <value>Introduce una respuesta imprimible de una sola línea sin contraseñas, tokens, claves privadas ni otras credenciales.</value>
+  </data>
+  <data name="QuestionAnswerLabel" xml:space="preserve">
+    <value>Tu respuesta</value>
+  </data>
+  <data name="QuestionCardHeading" xml:space="preserve">
+    <value>Entrada necesaria</value>
+  </data>
+  <data name="QuestionCardName" xml:space="preserve">
+    <value>Pregunta del agente de IA · {question} · caduca {time}</value>
+  </data>
+  <data name="QuestionExpires" xml:space="preserve">
+    <value>Caduca · {time}</value>
+  </data>
+  <data name="QuestionLabel" xml:space="preserve">
+    <value>Pregunta</value>
+  </data>
+  <data name="QuestionSendButton" xml:space="preserve">
+    <value>Enviar respuesta</value>
+  </data>
+  <data name="QuestionSendName" xml:space="preserve">
+    <value>Enviar respuesta al agente de IA</value>
+  </data>
+  <data name="QuestionSkipButton" xml:space="preserve">
+    <value>Omitir</value>
+  </data>
+  <data name="QuestionSkipHelp" xml:space="preserve">
+    <value>Continuar sin responder</value>
+  </data>
+  <data name="QuestionSkipName" xml:space="preserve">
+    <value>Omitir la pregunta del agente de IA</value>
+  </data>
+  <data name="QueueBlockedBySecrets" xml:space="preserve">
+    <value>Bloquea los secretos del mensaje y desactiva «Enviar secretos sin procesar» para poner en cola, o espera a que el agente termine antes de enviar.</value>
+  </data>
+  <data name="QueueMessageButton" xml:space="preserve">
+    <value>Poner mensaje en cola</value>
+  </data>
+  <data name="QueueMessageName" xml:space="preserve">
+    <value>Poner un mensaje en cola para el agente de IA</value>
+  </data>
+  <data name="QueuedFollowUps" xml:space="preserve">
+    <value>{count, plural, one {# seguimiento en cola} other {# seguimientos en cola}}</value>
+  </data>
+  <data name="QueuedMessageDeleteName" xml:space="preserve">
+    <value>Eliminar mensaje del agente en cola</value>
+  </data>
+  <data name="QueuedMessageDeleteTooltip" xml:space="preserve">
+    <value>Eliminar mensaje en cola</value>
+  </data>
+  <data name="QueuedMessageDragName" xml:space="preserve">
+    <value>Arrastrar mensaje del agente en cola para reordenar</value>
+  </data>
+  <data name="QueuedMessageDragTooltip" xml:space="preserve">
+    <value>Arrastrar para reordenar</value>
+  </data>
+  <data name="QueuedMessageEditMenu" xml:space="preserve">
+    <value>Editar mensaje</value>
+  </data>
+  <data name="QueuedMessageEditName" xml:space="preserve">
+    <value>Editar mensaje del agente en cola</value>
+  </data>
+  <data name="QueuedMessageOptionsName" xml:space="preserve">
+    <value>Opciones del mensaje del agente en cola</value>
+  </data>
+  <data name="QueuedMessageOptionsTooltip" xml:space="preserve">
+    <value>Opciones del mensaje en cola</value>
+  </data>
+  <data name="QueuedMessageSendNextName" xml:space="preserve">
+    <value>Enviar este mensaje en cola en el siguiente límite seguro</value>
+  </data>
+  <data name="QueuedNextLabel" xml:space="preserve">
+    <value>Siguiente</value>
+  </data>
+  <data name="QueuedSteerLabel" xml:space="preserve">
+    <value>Redirigir</value>
+  </data>
+  <data name="ReasonedEffort" xml:space="preserve">
+    <value>Razonado · {effort}</value>
+  </data>
+  <data name="ReasonedTokens" xml:space="preserve">
+    <value>Razonado · {tokens} tokens</value>
+  </data>
+  <data name="ReasoningEffortAutomatic" xml:space="preserve">
+    <value>Automático</value>
+  </data>
+  <data name="ReasoningEffortExtraHigh" xml:space="preserve">
+    <value>Extra alto</value>
+  </data>
+  <data name="ReasoningEffortHigh" xml:space="preserve">
+    <value>Alto</value>
+  </data>
+  <data name="ReasoningEffortLow" xml:space="preserve">
+    <value>Bajo</value>
+  </data>
+  <data name="ReasoningEffortMax" xml:space="preserve">
+    <value>Máximo</value>
+  </data>
+  <data name="ReasoningEffortMedium" xml:space="preserve">
+    <value>Medio</value>
+  </data>
+  <data name="ReasoningEffortMinimal" xml:space="preserve">
+    <value>Mínimo</value>
+  </data>
+  <data name="ReasoningEffortName" xml:space="preserve">
+    <value>Esfuerzo de razonamiento de la IA</value>
+  </data>
+  <data name="ReasoningEffortOptionExtraHigh" xml:space="preserve">
+    <value>Extra alto</value>
+  </data>
+  <data name="ReasoningEffortTooltip" xml:space="preserve">
+    <value>Esfuerzo de razonamiento</value>
+  </data>
+  <data name="ReasoningInProgressName" xml:space="preserve">
+    <value>Razonamiento en curso</value>
+  </data>
+  <data name="ReasoningInProgressSummaryName" xml:space="preserve">
+    <value>Resumen de razonamiento de la IA en curso</value>
+  </data>
+  <data name="ReasoningInProgressToggleName" xml:space="preserve">
+    <value>Mostrar u ocultar el razonamiento en curso</value>
+  </data>
+  <data name="ReasoningOff" xml:space="preserve">
+    <value>Razonamiento desactivado</value>
+  </data>
+  <data name="ReasoningRequested" xml:space="preserve">
+    <value>{effort, select, automatic {Razonamiento automático solicitado} minimal {Razonamiento mínimo solicitado} low {Razonamiento bajo solicitado} medium {Razonamiento medio solicitado} high {Razonamiento alto solicitado} extraHigh {Razonamiento extra alto solicitado} max {Razonamiento máximo solicitado} other {Razonamiento solicitado}}</value>
+  </data>
+  <data name="ReasoningRequestedReported" xml:space="preserve">
+    <value>{effort, select, automatic {Razonamiento automático solicitado} minimal {Razonamiento mínimo solicitado} low {Razonamiento bajo solicitado} medium {Razonamiento medio solicitado} high {Razonamiento alto solicitado} extraHigh {Razonamiento extra alto solicitado} max {Razonamiento máximo solicitado} other {Razonamiento solicitado}} · el proveedor informó {tokens} tokens de razonamiento</value>
+  </data>
+  <data name="ReasoningStatusName" xml:space="preserve">
+    <value>Estado del razonamiento</value>
+  </data>
+  <data name="ReasoningSummaryName" xml:space="preserve">
+    <value>Resumen de razonamiento de la IA</value>
+  </data>
+  <data name="ReasoningSummaryToggleName" xml:space="preserve">
+    <value>Mostrar u ocultar el resumen de razonamiento de la IA</value>
+  </data>
+  <data name="ReasoningTitle" xml:space="preserve">
+    <value>Razonamiento</value>
+  </data>
+  <data name="RefreshModelsTooltip" xml:space="preserve">
+    <value>Actualizar modelos del proveedor</value>
+  </data>
+  <data name="RemoveAttachedFileName" xml:space="preserve">
+    <value>Quitar archivo adjunto {file}</value>
+  </data>
+  <data name="RemoveAttachedImageName" xml:space="preserve">
+    <value>Quitar imagen adjunta {file}</value>
+  </data>
+  <data name="RemoveFileTooltip" xml:space="preserve">
+    <value>Quitar archivo</value>
+  </data>
+  <data name="RemoveImageTooltip" xml:space="preserve">
+    <value>Quitar imagen</value>
+  </data>
+  <data name="ResizeFloatingPanelHeightName" xml:space="preserve">
+    <value>Cambiar el alto del panel flotante del agente</value>
+  </data>
+  <data name="ResizePanelHeightTooltip" xml:space="preserve">
+    <value>Cambiar alto</value>
+  </data>
+  <data name="ResizePanelName" xml:space="preserve">
+    <value>Cambiar el tamaño del panel del agente</value>
+  </data>
+  <data name="ResizePanelTooltip" xml:space="preserve">
+    <value>Cambiar tamaño</value>
+  </data>
+  <data name="ResponseInProgressName" xml:space="preserve">
+    <value>Respuesta de la IA en curso</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# resultado} other {# resultados}}</value>
+  </data>
+  <data name="RevealHiddenContentName" xml:space="preserve">
+    <value>Mostrar contenido oculto {reference}</value>
+  </data>
+  <data name="RiskDestructive" xml:space="preserve">
+    <value>Puede eliminar datos</value>
+  </data>
+  <data name="RiskMutation" xml:space="preserve">
+    <value>Realiza cambios</value>
+  </data>
+  <data name="RiskObservation" xml:space="preserve">
+    <value>Solo lectura</value>
+  </data>
+  <data name="RiskPrivileged" xml:space="preserve">
+    <value>Necesita privilegios elevados</value>
+  </data>
+  <data name="RiskRoutine" xml:space="preserve">
+    <value>Rutinario</value>
+  </data>
+  <data name="RuntimeActionApprovedOnce" xml:space="preserve">
+    <value>Se aprobó la acción exacta una vez.</value>
+  </data>
+  <data name="RuntimeActionDenied" xml:space="preserve">
+    <value>Se denegó la acción exacta.</value>
+  </data>
+  <data name="RuntimeActionDeniedReturning" xml:space="preserve">
+    <value>Acción denegada; devolviendo ese resultado al proveedor…</value>
+  </data>
+  <data name="RuntimeActionStillNeedsApproval" xml:space="preserve">
+    <value>La acción aún requiere aprobación.</value>
+  </data>
+  <data name="RuntimeAlreadyClearing" xml:space="preserve">
+    <value>La ejecución del agente ya se está limpiando.</value>
+  </data>
+  <data name="RuntimeAnswerAccepted" xml:space="preserve">
+    <value>Se aceptó la respuesta; el agente continúa.</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedChecking" xml:space="preserve">
+    <value>Respuesta aceptada; comprobando el destino de ejecución…</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedReturning" xml:space="preserve">
+    <value>Respuesta aceptada; devolviéndola al proveedor…</value>
+  </data>
+  <data name="RuntimeApplyingQueuedSteering" xml:space="preserve">
+    <value>Aplicando redirección en cola…</value>
+  </data>
+  <data name="RuntimeApplyingSteering" xml:space="preserve">
+    <value>Aplicando redirección…</value>
+  </data>
+  <data name="RuntimeApprovalAcceptedPreparing" xml:space="preserve">
+    <value>Aprobación aceptada; preparando la acción exacta…</value>
+  </data>
+  <data name="RuntimeApprovalCanceled" xml:space="preserve">
+    <value>Se canceló la decisión de aprobación.</value>
+  </data>
+  <data name="RuntimeApprovalCouldNotApply" xml:space="preserve">
+    <value>No se pudo aplicar la aprobación.</value>
+  </data>
+  <data name="RuntimeApprovalExpiredPreparing" xml:space="preserve">
+    <value>La aprobación caducó; preparando una nueva solicitud…</value>
+  </data>
+  <data name="RuntimeApprovalInProgress" xml:space="preserve">
+    <value>Ya se está aplicando una decisión de aprobación.</value>
+  </data>
+  <data name="RuntimeApprovalModeRetry" xml:space="preserve">
+    <value>No se pudo confirmar el cambio de modo de aprobación. Vuelve a intentarlo.</value>
+  </data>
+  <data name="RuntimeApprovalNotApplied" xml:space="preserve">
+    <value>No se pudo aplicar la aprobación.</value>
+  </data>
+  <data name="RuntimeApprovalNotPending" xml:space="preserve">
+    <value>Esa aprobación ya no está pendiente.</value>
+  </data>
+  <data name="RuntimeApprovalServiceUnavailable" xml:space="preserve">
+    <value>El servicio de aprobación no está disponible temporalmente.</value>
+  </data>
+  <data name="RuntimeAuditOutcomeUnresolved" xml:space="preserve">
+    <value>Es posible que la acción se haya completado, pero su resultado de auditoría no está resuelto. La ejecución se puso en cuarentena y debe limpiarse antes de volver a usarla.</value>
+  </data>
+  <data name="RuntimeCancelAlreadyRequested" xml:space="preserve">
+    <value>Ya se solicitó la cancelación para esta acción del agente.</value>
+  </data>
+  <data name="RuntimeCancelRequested" xml:space="preserve">
+    <value>Se solicitó la cancelación para esta acción del agente.</value>
+  </data>
+  <data name="RuntimeCancelingAction" xml:space="preserve">
+    <value>Cancelando esta acción…</value>
+  </data>
+  <data name="RuntimeCapabilityAllowedContinuing" xml:space="preserve">
+    <value>Permitido para esta ejecución. Cada acción seguirá pidiendo confirmación primero. Continuando…</value>
+  </data>
+  <data name="RuntimeCapabilityArtifactTransfer" xml:space="preserve">
+    <value>Transferencias de artefactos</value>
+  </data>
+  <data name="RuntimeCapabilityAskGranted" xml:space="preserve">
+    <value>La capacidad ahora usa la aprobación habitual por acción para esta ejecución.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditNotPersisted" xml:space="preserve">
+    <value>No se pudo guardar la auditoría de la solicitud de capacidad.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditUnconfirmed" xml:space="preserve">
+    <value>No se pudo confirmar la auditoría de la decisión sobre la capacidad.</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseRead" xml:space="preserve">
+    <value>Lectura de bases de datos</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseWrite" xml:space="preserve">
+    <value>Cambios en bases de datos</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionChecking" xml:space="preserve">
+    <value>Decisión de capacidad aceptada; comprobando el destino y la política de la ejecución…</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionDiscarded" xml:space="preserve">
+    <value>El destino de la ejecución cambió; se descartó la decisión de capacidad.</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionInProgress" xml:space="preserve">
+    <value>Ya se está aplicando una decisión para esa solicitud de capacidad.</value>
+  </data>
+  <data name="RuntimeCapabilityDocker" xml:space="preserve">
+    <value>Control de Docker</value>
+  </data>
+  <data name="RuntimeCapabilityDockerData" xml:space="preserve">
+    <value>Inspección de Docker</value>
+  </data>
+  <data name="RuntimeCapabilityEditFiles" xml:space="preserve">
+    <value>Cambios en archivos</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredBeforeDecision" xml:space="preserve">
+    <value>Esa solicitud de capacidad expiró antes de que se aceptara la decisión.</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredReturning" xml:space="preserve">
+    <value>La solicitud de capacidad expiró; devolviendo ese resultado al proveedor…</value>
+  </data>
+  <data name="RuntimeCapabilityGit" xml:space="preserve">
+    <value>Cambios de Git</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffContinuing" xml:space="preserve">
+    <value>Capacidad mantenida desactivada; continuando el turno del proveedor…</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffReturning" xml:space="preserve">
+    <value>Capacidad mantenida desactivada; devolviendo ese resultado al proveedor…</value>
+  </data>
+  <data name="RuntimeCapabilityNoLongerAvailable" xml:space="preserve">
+    <value>Esa capacidad ya no está disponible para esta ejecución.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChanged" xml:space="preserve">
+    <value>La política de la ejecución cambió antes de poder aplicar la decisión.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChangedDiscarded" xml:space="preserve">
+    <value>La política de la ejecución cambió; se descartó la decisión de capacidad.</value>
+  </data>
+  <data name="RuntimeCapabilityProcessData" xml:space="preserve">
+    <value>Inspección de procesos</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantined" xml:space="preserve">
+    <value>La actualización de la política de capacidades falló en modo cerrado. La ejecución se puso en cuarentena y se revocó su autoridad.</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantinedClear" xml:space="preserve">
+    <value>La actualización de la política de capacidades falló en modo cerrado. Limpia la ejecución en cuarentena antes de continuar.</value>
+  </data>
+  <data name="RuntimeCapabilityReadFiles" xml:space="preserve">
+    <value>Lectura de archivos</value>
+  </data>
+  <data name="RuntimeCapabilityRemainsOff" xml:space="preserve">
+    <value>La capacidad permanece desactivada.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestCanceled" xml:space="preserve">
+    <value>Se canceló la solicitud de capacidad.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestExpired" xml:space="preserve">
+    <value>Esa solicitud de capacidad expiró.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestNotPending" xml:space="preserve">
+    <value>Esa solicitud de capacidad ya no está pendiente.</value>
+  </data>
+  <data name="RuntimeCapabilityRunCommands" xml:space="preserve">
+    <value>Comandos de terminal</value>
+  </data>
+  <data name="RuntimeCapabilitySearch" xml:space="preserve">
+    <value>Búsqueda en el espacio de trabajo</value>
+  </data>
+  <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
+    <value>Capacidad establecida en Preguntar para esta ejecución; las acciones posteriores seguirán requiriendo aprobación.</value>
+  </data>
+  <data name="RuntimeCapabilitySystemData" xml:space="preserve">
+    <value>Estadísticas del sistema</value>
+  </data>
+  <data name="RuntimeCapabilityTargetChanged" xml:space="preserve">
+    <value>El destino de la ejecución cambió antes de poder aplicar la decisión.</value>
+  </data>
+  <data name="RuntimeCapabilityTerminalRead" xml:space="preserve">
+    <value>Lectura de terminal</value>
+  </data>
+  <data name="RuntimeCapabilityUnavailableDiscarded" xml:space="preserve">
+    <value>La capacidad ya no está disponible; se descartó la decisión.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateFailedClosed" xml:space="preserve">
+    <value>La actualización de capacidad falló en modo cerrado; se detuvo la ejecución.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateUnconfirmed" xml:space="preserve">
+    <value>No se pudo confirmar la actualización de la política de capacidades.</value>
+  </data>
+  <data name="RuntimeCapabilityWebFetch" xml:space="preserve">
+    <value>Acceso web</value>
+  </data>
+  <data name="RuntimeChooseProvider" xml:space="preserve">
+    <value>Elige un perfil de proveedor de IA habilitado.</value>
+  </data>
+  <data name="RuntimeChooseProviderAndTerminal" xml:space="preserve">
+    <value>Elige un proveedor de IA y una terminal activa.</value>
+  </data>
+  <data name="RuntimeClearBeforePolicyChange" xml:space="preserve">
+    <value>Limpia la ejecución actual antes de cambiar su política de confianza.</value>
+  </data>
+  <data name="RuntimeClearBeforeScopeChange" xml:space="preserve">
+    <value>Limpia la ejecución actual antes de cambiar el ámbito de sus paneles.</value>
+  </data>
+  <data name="RuntimeClearExternalRunFirst" xml:space="preserve">
+    <value>Limpia la ejecución MCP externa antes de iniciar el agente interno.</value>
+  </data>
+  <data name="RuntimeClearFailedRunFirst" xml:space="preserve">
+    <value>Limpia la ejecución fallida antes de iniciar otra.</value>
+  </data>
+  <data name="RuntimeCompactingStatus" xml:space="preserve">
+    <value>Compactando la conversación…</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestReasonRetry" xml:space="preserve">
+    <value>No se pudo compactar la conversación antes de la siguiente solicitud al proveedor. {reason} Inténtalo de nuevo.</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestRetry" xml:space="preserve">
+    <value>No se pudo compactar la conversación antes de la siguiente solicitud al proveedor. Inténtalo de nuevo.</value>
+  </data>
+  <data name="RuntimeCompactionCanceledUnchanged" xml:space="preserve">
+    <value>Compactación cancelada. Tu conversación no ha cambiado.</value>
+  </data>
+  <data name="RuntimeCompactionCompleted" xml:space="preserve">
+    <value>Contexto compactado. Se conserva tu historial de chat.</value>
+  </data>
+  <data name="RuntimeCompactionFailedReasonUnchanged" xml:space="preserve">
+    <value>No se pudo compactar la conversación. {reason} Tu conversación no ha cambiado.</value>
+  </data>
+  <data name="RuntimeCompactionFailedTryAgain" xml:space="preserve">
+    <value>No se pudo compactar la conversación. Inténtalo de nuevo.</value>
+  </data>
+  <data name="RuntimeCompactionFailedUnchanged" xml:space="preserve">
+    <value>No se pudo compactar la conversación. Tu conversación no ha cambiado.</value>
+  </data>
+  <data name="RuntimeCompactionNeedsIdle" xml:space="preserve">
+    <value>La compactación necesita una conversación inactiva con historial para resumir.</value>
+  </data>
+  <data name="RuntimeCompactionSaveFailed" xml:space="preserve">
+    <value>Contexto compactado, pero no se pudo guardar la conversación actualizada.</value>
+  </data>
+  <data name="RuntimeCompactionToFitReasonStartNew" xml:space="preserve">
+    <value>No se pudo compactar la conversación para ajustarla al modelo. {reason} Inicia un nuevo chat.</value>
+  </data>
+  <data name="RuntimeCompactionToFitStartNew" xml:space="preserve">
+    <value>No se pudo compactar la conversación para ajustarla al modelo. Inicia un nuevo chat.</value>
+  </data>
+  <data name="RuntimeContextOverflowCompacting" xml:space="preserve">
+    <value>La conversación superó el contexto del modelo. Compactando mensajes anteriores…</value>
+  </data>
+  <data name="RuntimeContextTerminalConnections" xml:space="preserve">
+    <value>{count, plural, one {# conexión de terminal} other {# conexiones de terminal}}</value>
+  </data>
+  <data name="RuntimeContextUnavailableRetry" xml:space="preserve">
+    <value>El contexto del espacio de trabajo seleccionado no está disponible temporalmente. Inténtalo de nuevo.</value>
+  </data>
+  <data name="RuntimeContextWorkingDirectories" xml:space="preserve">
+    <value>{count, plural, one {# directorio de trabajo} other {# directorios de trabajo}}</value>
+  </data>
+  <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
+    <value>La conversación del agente pertenece a otro espacio de trabajo.</value>
+  </data>
+  <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
+    <value>Conversación dañada</value>
+  </data>
+  <data name="RuntimeConversationTitleCorruptMetadata" xml:space="preserve">
+    <value>Metadatos de conversación dañados</value>
+  </data>
+  <data name="RuntimeConversationTitleImage" xml:space="preserve">
+    <value>Conversación con imagen</value>
+  </data>
+  <data name="RuntimeConversationTitleUnavailable" xml:space="preserve">
+    <value>Conversación no disponible</value>
+  </data>
+  <data name="RuntimeConversationTitleUntitled" xml:space="preserve">
+    <value>Conversación sin título</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevocationUnconfirmed" xml:space="preserve">
+    <value>La automatización de escritorio falló internamente. Se detuvo la ejecución, pero no se pudo confirmar la revocación de la autoridad del agente.</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevoked" xml:space="preserve">
+    <value>La automatización de escritorio falló internamente. Se detuvo la ejecución y se revocó su autoridad; revisa la otra aplicación antes de continuar.</value>
+  </data>
+  <data name="RuntimeDisposed" xml:space="preserve">
+    <value>Entorno de ejecución del agente liberado.</value>
+  </data>
+  <data name="RuntimeDisposedAuthorityDiscarded" xml:space="preserve">
+    <value>Entorno de ejecución del agente liberado; se descartó la autoridad local de la ejecución.</value>
+  </data>
+  <data name="RuntimeExternalActionFinished" xml:space="preserve">
+    <value>Acción MCP externa finalizada.</value>
+  </data>
+  <data name="RuntimeExternalOutcomeUncertain" xml:space="preserve">
+    <value>Una acción externa tiene un resultado incierto. Inspecciona el espacio de trabajo y limpia la ejecución antes de continuar.</value>
+  </data>
+  <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
+    <value>No se pudo actualizar la política de acciones externas. Vuelve a intentar la acción.</value>
+  </data>
+  <data name="RuntimeFailureRevocationUnconfirmed" xml:space="preserve">
+    <value>{message} No se pudo confirmar la revocación de la autoridad del agente.</value>
+  </data>
+  <data name="RuntimeFollowUpEditTooLarge" xml:space="preserve">
+    <value>El mensaje editado supera el tamaño máximo de la cola.</value>
+  </data>
+  <data name="RuntimeFollowUpMoved" xml:space="preserve">
+    <value>Se movió el mensaje en cola.</value>
+  </data>
+  <data name="RuntimeFollowUpNotFound" xml:space="preserve">
+    <value>El mensaje en cola ya no está disponible.</value>
+  </data>
+  <data name="RuntimeFollowUpPositionUnavailable" xml:space="preserve">
+    <value>La posición solicitada en la cola ya no está disponible.</value>
+  </data>
+  <data name="RuntimeFollowUpQueueFull" xml:space="preserve">
+    <value>La cola limitada de seguimientos está llena.</value>
+  </data>
+  <data name="RuntimeFollowUpQueued" xml:space="preserve">
+    <value>El seguimiento se ejecutará cuando el agente vaya a detenerse.</value>
+  </data>
+  <data name="RuntimeFollowUpRemoved" xml:space="preserve">
+    <value>Se eliminó el mensaje en cola.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringAhead" xml:space="preserve">
+    <value>Los mensajes de redirección permanecen delante de los seguimientos normales.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringQueued" xml:space="preserve">
+    <value>El mensaje se enviará en el siguiente punto seguro del agente.</value>
+  </data>
+  <data name="RuntimeFollowUpTargetRefreshFailed" xml:space="preserve">
+    <value>No se pudo actualizar el destino del seguimiento en cola y no se pudo confirmar la revocación de la autoridad del agente.</value>
+  </data>
+  <data name="RuntimeFollowUpUnavailable" xml:space="preserve">
+    <value>Solo se pueden poner mensajes en cola mientras haya un turno supervisado activo.</value>
+  </data>
+  <data name="RuntimeFollowUpUpdated" xml:space="preserve">
+    <value>Se actualizó el mensaje en cola.</value>
+  </data>
+  <data name="RuntimeFullAccessAlreadyOn" xml:space="preserve">
+    <value>El acceso total ya está habilitado para esta ejecución.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabled" xml:space="preserve">
+    <value>El acceso total está habilitado para las acciones del agente en esta ejecución.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabledStatus" xml:space="preserve">
+    <value>Acceso total habilitado para las acciones del agente en esta ejecución. Deshabilítalo en cualquier momento o detén la ejecución.</value>
+  </data>
+  <data name="RuntimeFullAccessExpiredRetry" xml:space="preserve">
+    <value>El acceso total expiró, pero no se pudo confirmar el cambio de política. Inténtalo de nuevo.</value>
+  </data>
+  <data name="RuntimeFullAccessRetry" xml:space="preserve">
+    <value>No se pudo confirmar el acceso total. Vuelve a intentar cambiar el modo.</value>
+  </data>
+  <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
+    <value>Elige contenido oculto de esta conversación del espacio de trabajo antes de enviarlo.</value>
+  </data>
+  <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
+    <value>El contenido oculto seleccionado no está disponible. Desbloquea {secretStore} o envía sin los originales.</value>
+  </data>
+  <data name="RuntimeHiddenOriginalsNotStored" xml:space="preserve">
+    <value>La conversación se guardó con contenido oculto, pero algunos originales no se pudieron almacenar en {secretStore}. No estarán disponibles después de reiniciar Asura.</value>
+  </data>
+  <data name="RuntimeManifestNotFrozen" xml:space="preserve">
+    <value>No se pudo fijar de forma segura el manifiesto de herramientas MCP configurado.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedQuarantined" xml:space="preserve">
+    <value>El manifiesto MCP cambió durante la ejecución. Se cerró la sesión MCP y la ejecución quedó en cuarentena hasta que se limpie.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedRevocationUnconfirmed" xml:space="preserve">
+    <value>El manifiesto MCP cambió durante la ejecución. Se cerró la sesión MCP, pero no se pudo confirmar la revocación de la autoridad del agente.</value>
+  </data>
+  <data name="RuntimeNamingConversation" xml:space="preserve">
+    <value>Nombrando la conversación…</value>
+  </data>
+  <data name="RuntimeNoActionToCancel" xml:space="preserve">
+    <value>No hay ninguna acción del agente para cancelar.</value>
+  </data>
+  <data name="RuntimeNoLiveRun" xml:space="preserve">
+    <value>No hay ninguna ejecución activa para actualizar; el editor aplica el modo seleccionado al siguiente mensaje.</value>
+  </data>
+  <data name="RuntimeNoRunToStop" xml:space="preserve">
+    <value>No hay ninguna ejecución del agente para detener.</value>
+  </data>
+  <data name="RuntimePanelMembershipChanged" xml:space="preserve">
+    <value>La composición exacta de paneles de esta ejecución cambió. Límpiala antes de continuar.</value>
+  </data>
+  <data name="RuntimePolicyAlreadyChanging" xml:space="preserve">
+    <value>Ya hay otro cambio de política del agente en curso.</value>
+  </data>
+  <data name="RuntimePolicyChangeInProgress" xml:space="preserve">
+    <value>Ya hay otro cambio de ciclo de vida o de política del agente en curso.</value>
+  </data>
+  <data name="RuntimePolicyProviderMismatch" xml:space="preserve">
+    <value>La política de confianza del agente no coincide con ningún perfil de proveedor ni modelo disponibles.</value>
+  </data>
+  <data name="RuntimePreparingFollowUp" xml:space="preserve">
+    <value>Preparando el seguimiento en cola…</value>
+  </data>
+  <data name="RuntimeProviderChangedSendAgain" xml:space="preserve">
+    <value>El perfil del proveedor de IA cambió mientras se preparaba la solicitud. Envíala de nuevo.</value>
+  </data>
+  <data name="RuntimeProviderMismatch" xml:space="preserve">
+    <value>El perfil del proveedor de IA resuelto no coincide con el perfil seleccionado.</value>
+  </data>
+  <data name="RuntimeProviderNotPrepared" xml:space="preserve">
+    <value>No se pudo preparar el proveedor de IA o el modelo seleccionado. Comprueba la selección y envía de nuevo.</value>
+  </data>
+  <data name="RuntimeProviderRequestFailed" xml:space="preserve">
+    <value>La solicitud al proveedor falló antes de completar una respuesta.</value>
+  </data>
+  <data name="RuntimeQuestionCanceled" xml:space="preserve">
+    <value>Se canceló la pregunta del agente.</value>
+  </data>
+  <data name="RuntimeQuestionExpired" xml:space="preserve">
+    <value>Esa pregunta del agente expiró.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredBeforeResponse" xml:space="preserve">
+    <value>Esa pregunta expiró antes de que se aceptara la respuesta.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredReturning" xml:space="preserve">
+    <value>La pregunta expiró; devolviendo ese resultado al proveedor…</value>
+  </data>
+  <data name="RuntimeQuestionNotPending" xml:space="preserve">
+    <value>Esa pregunta del agente ya no está pendiente.</value>
+  </data>
+  <data name="RuntimeQuestionResponseDiscarded" xml:space="preserve">
+    <value>El destino de la ejecución cambió; se descartó la respuesta.</value>
+  </data>
+  <data name="RuntimeQuestionResponseInProgress" xml:space="preserve">
+    <value>Ya se está aplicando una respuesta a esa pregunta del agente.</value>
+  </data>
+  <data name="RuntimeQuestionSkipped" xml:space="preserve">
+    <value>Se omitió la pregunta.</value>
+  </data>
+  <data name="RuntimeQuestionSkippedContinuing" xml:space="preserve">
+    <value>Pregunta omitida; continuando el turno del proveedor…</value>
+  </data>
+  <data name="RuntimeQuestionSkippedReturning" xml:space="preserve">
+    <value>Pregunta omitida; devolviendo ese resultado al proveedor…</value>
+  </data>
+  <data name="RuntimeQuestionTargetChanged" xml:space="preserve">
+    <value>El destino de la ejecución cambió antes de poder aplicar la respuesta.</value>
+  </data>
+  <data name="RuntimeRecentMessagesNotSaved" xml:space="preserve">
+    <value>No se pudieron guardar los mensajes recientes.</value>
+  </data>
+  <data name="RuntimeResolvingScope" xml:space="preserve">
+    <value>Resolviendo el ámbito de paneles seleccionado…</value>
+  </data>
+  <data name="RuntimeResumingConversation" xml:space="preserve">
+    <value>Reanudando la conversación…</value>
+  </data>
+  <data name="RuntimeReturningToolResult" xml:space="preserve">
+    <value>Devolviendo el resultado de la herramienta supervisada al proveedor…</value>
+  </data>
+  <data name="RuntimeReturningToolResults" xml:space="preserve">
+    <value>Devolviendo los resultados de las herramientas supervisadas al proveedor…</value>
+  </data>
+  <data name="RuntimeRouteNotUpdated" xml:space="preserve">
+    <value>No se pudo actualizar de forma segura la ruta de la conversación.</value>
+  </data>
+  <data name="RuntimeRunNotRegistered" xml:space="preserve">
+    <value>No se pudo registrar la ejecución supervisada del agente.</value>
+  </data>
+  <data name="RuntimeRunningTool" xml:space="preserve">
+    <value>Ejecutando {tool}…</value>
+  </data>
+  <data name="RuntimeSaveBlockedByCredentialFilter" xml:space="preserve">
+    <value>El filtro de credenciales bloqueó el guardado de una parte de esta conversación.</value>
+  </data>
+  <data name="RuntimeSaveDataInvalid" xml:space="preserve">
+    <value>No se pudieron validar los datos locales de la conversación.</value>
+  </data>
+  <data name="RuntimeSaveDatabaseFailed" xml:space="preserve">
+    <value>La base de datos local no pudo guardar esta conversación.</value>
+  </data>
+  <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
+    <value>{reason} Mantén este espacio de trabajo abierto y copia los mensajes que necesites antes de reiniciar.</value>
+  </data>
+  <data name="RuntimeSaveFailedStatus" xml:space="preserve">
+    <value>No se pudo guardar esta conversación localmente.</value>
+  </data>
+  <data name="RuntimeSaveInterrupted" xml:space="preserve">
+    <value>Se interrumpió el guardado de la conversación.</value>
+  </data>
+  <data name="RuntimeSaveNotReady" xml:space="preserve">
+    <value>La conversación no estaba lista para guardarse.</value>
+  </data>
+  <data name="RuntimeSaveOverLimits" xml:space="preserve">
+    <value>No se pudo preparar la conversación dentro de los límites de guardado local.</value>
+  </data>
+  <data name="RuntimeSaveRevisionConflict" xml:space="preserve">
+    <value>Una versión guardada en conflicto impidió actualizar esta conversación.</value>
+  </data>
+  <data name="RuntimeSavedContextNotRefreshed" xml:space="preserve">
+    <value>No se pudo actualizar de forma segura el contexto del sistema de la conversación guardada.</value>
+  </data>
+  <data name="RuntimeSavedNotResumable" xml:space="preserve">
+    <value>No se pudo reanudar de forma segura la conversación guardada.</value>
+  </data>
+  <data name="RuntimeSetupConversationRetry" xml:space="preserve">
+    <value>No se pudo preparar la conversación para este turno. Inténtalo de nuevo.</value>
+  </data>
+  <data name="RuntimeSetupManifestRetry" xml:space="preserve">
+    <value>El agente no pudo inicializar su manifiesto de herramientas. Inténtalo de nuevo.</value>
+  </data>
+  <data name="RuntimeSetupProviderRetry" xml:space="preserve">
+    <value>No se pudo inicializar el proveedor de IA seleccionado. Inténtalo de nuevo.</value>
+  </data>
+  <data name="RuntimeSetupRegisterRetry" xml:space="preserve">
+    <value>El agente no pudo registrar esta ejecución. Inténtalo de nuevo.</value>
+  </data>
+  <data name="RuntimeSetupTurnRetry" xml:space="preserve">
+    <value>El agente no pudo iniciar este turno. Inténtalo de nuevo.</value>
+  </data>
+  <data name="RuntimeSteeringAlreadyChecking" xml:space="preserve">
+    <value>Ya se está comprobando otra actualización de redirección.</value>
+  </data>
+  <data name="RuntimeSteeringApplied" xml:space="preserve">
+    <value>Se aplicó la actualización de redirección a esta respuesta del proveedor.</value>
+  </data>
+  <data name="RuntimeSteeringAppliedWaiting" xml:space="preserve">
+    <value>Redirección aplicada · esperando la respuesta revisada del proveedor…</value>
+  </data>
+  <data name="RuntimeSteeringCanceled" xml:space="preserve">
+    <value>Se canceló la actualización de redirección.</value>
+  </data>
+  <data name="RuntimeSteeringCannotRestart" xml:space="preserve">
+    <value>El proveedor no puede iniciar la respuesta revisada.</value>
+  </data>
+  <data name="RuntimeSteeringChecking" xml:space="preserve">
+    <value>Comprobando la actualización de redirección frente a la ejecución actual…</value>
+  </data>
+  <data name="RuntimeSteeringEarlierResponse" xml:space="preserve">
+    <value>Esa actualización de redirección pertenece a una respuesta anterior del proveedor.</value>
+  </data>
+  <data name="RuntimeSteeringInputTooLarge" xml:space="preserve">
+    <value>La entrada combinada del usuario supera el límite del turno del proveedor.</value>
+  </data>
+  <data name="RuntimeSteeringLifecycleChanged" xml:space="preserve">
+    <value>El ciclo de vida de la ejecución cambió antes de poder aplicar la redirección.</value>
+  </data>
+  <data name="RuntimeSteeringOnlyWhileStreaming" xml:space="preserve">
+    <value>La redirección solo está disponible mientras se transmite la respuesta inicial del proveedor.</value>
+  </data>
+  <data name="RuntimeSteeringPolicyChanged" xml:space="preserve">
+    <value>La política de la ejecución supervisada cambió antes de poder aplicar la redirección.</value>
+  </data>
+  <data name="RuntimeSteeringProviderChanged" xml:space="preserve">
+    <value>El perfil del proveedor de IA fijado cambió antes de poder aplicar la redirección.</value>
+  </data>
+  <data name="RuntimeSteeringResponseFinished" xml:space="preserve">
+    <value>La respuesta inicial del proveedor terminó antes de poder aplicar la redirección.</value>
+  </data>
+  <data name="RuntimeSteeringRunInactive" xml:space="preserve">
+    <value>Esa ejecución del agente ya no está activa.</value>
+  </data>
+  <data name="RuntimeSteeringTargetChanged" xml:space="preserve">
+    <value>El destino del agente cambió antes de poder aplicar la redirección.</value>
+  </data>
+  <data name="RuntimeSteeringTargetNotRechecked" xml:space="preserve">
+    <value>No se pudo volver a comprobar el destino exacto del agente.</value>
+  </data>
+  <data name="RuntimeSteeringTargetUnavailable" xml:space="preserve">
+    <value>El destino exacto del agente ya no está disponible.</value>
+  </data>
+  <data name="RuntimeSteeringTranscriptChanged" xml:space="preserve">
+    <value>La transcripción de la ejecución cambió antes de poder aplicar la redirección.</value>
+  </data>
+  <data name="RuntimeStopped" xml:space="preserve">
+    <value>Se detuvo el agente.</value>
+  </data>
+  <data name="RuntimeStoppedBeforeYolo" xml:space="preserve">
+    <value>La ejecución se detuvo antes de que YOLO pudiera activarse.</value>
+  </data>
+  <data name="RuntimeStoppedNotResumable" xml:space="preserve">
+    <value>No se pudo reanudar de forma segura la conversación detenida.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmed" xml:space="preserve">
+    <value>Agente detenido localmente; no se pudo confirmar la revocación de la autoridad.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmedResult" xml:space="preserve">
+    <value>El agente se detuvo, pero no se pudo confirmar la revocación de la autoridad.</value>
+  </data>
+  <data name="RuntimeStoppedRevoked" xml:space="preserve">
+    <value>Agente detenido. Se revocó su autoridad sobre los paneles.</value>
+  </data>
+  <data name="RuntimeStopping" xml:space="preserve">
+    <value>Deteniendo el agente y revocando su autoridad…</value>
+  </data>
+  <data name="RuntimeTerminalsPartlyWritable" xml:space="preserve">
+    <value>La entrada supervisada está disponible en {available, number} de {total, number} terminales; el resto permanece solo para lectura y espera.</value>
+  </data>
+  <data name="RuntimeTerminalsReadOnly" xml:space="preserve">
+    <value>{count, plural, =1 {Este renderizador de terminal actualmente solo admite lecturas y esperas supervisadas. La entrada del agente permanece deshabilitada hasta que la entrada física humana pueda interrumpirla de forma segura.} other {Todas las # terminales actualmente solo admiten lecturas y esperas supervisadas. La entrada del agente permanece deshabilitada hasta que la entrada física humana pueda interrumpirla de forma segura.}}</value>
+  </data>
+  <data name="RuntimeTopologyRefreshFailed" xml:space="preserve">
+    <value>No se pudo actualizar la topología del espacio de trabajo y no se pudo confirmar la revocación de la autoridad del agente.</value>
+  </data>
+  <data name="RuntimeTurnCanceled" xml:space="preserve">
+    <value>Se canceló el turno supervisado del agente.</value>
+  </data>
+  <data name="RuntimeTurnCompleted" xml:space="preserve">
+    <value>Se completó el turno supervisado del agente.</value>
+  </data>
+  <data name="RuntimeTurnStoppedInternally" xml:space="preserve">
+    <value>Algo dentro de Asura detuvo el turno del agente. Intenta enviar el mensaje de nuevo.</value>
+  </data>
+  <data name="RuntimeWaitForCurrentWork" xml:space="preserve">
+    <value>Espera a que finalice el proveedor actual, la acción del panel o el cambio de política.</value>
+  </data>
+  <data name="RuntimeWaitingForApproval" xml:space="preserve">
+    <value>Esperando tu aprobación para una acción…</value>
+  </data>
+  <data name="RuntimeWaitingForCapability" xml:space="preserve">
+    <value>Esperando a que permitas o mantengas desactivado {title}…</value>
+  </data>
+  <data name="RuntimeWaitingForClarification" xml:space="preserve">
+    <value>Esperando tu aclaración sin datos confidenciales…</value>
+  </data>
+  <data name="RuntimeWaitingForDesktopAccess" xml:space="preserve">
+    <value>Esperando a que permitas que Asura controle otras aplicaciones…</value>
+  </data>
+  <data name="RuntimeWorkspaceIdentityChanged" xml:space="preserve">
+    <value>La identidad del espacio de trabajo de esta ejecución cambió. Límpiala antes de continuar.</value>
+  </data>
+  <data name="RuntimeYoloDisabled" xml:space="preserve">
+    <value>Se desactivó YOLO.</value>
+  </data>
+  <data name="RuntimeYoloDisabledStatus" xml:space="preserve">
+    <value>YOLO desactivado. La política de terminal por acción vuelve a estar activa.</value>
+  </data>
+  <data name="RuntimeYoloExpired" xml:space="preserve">
+    <value>El intervalo de YOLO expiró.</value>
+  </data>
+  <data name="RuntimeYoloExpiredStatus" xml:space="preserve">
+    <value>YOLO expiró. La política de terminal por acción vuelve a estar activa.</value>
+  </data>
+  <data name="RuntimeYoloNotEnabled" xml:space="preserve">
+    <value>YOLO no está activado para esta ejecución.</value>
+  </data>
+  <data name="RuntimeYoloNotExpired" xml:space="preserve">
+    <value>El intervalo de YOLO no ha expirado.</value>
+  </data>
+  <data name="ScopeActingIn" xml:space="preserve">
+    <value>actuando en · {target}</value>
+  </data>
+  <data name="ScopeActivePanel" xml:space="preserve">
+    <value>Panel activo</value>
+  </data>
+  <data name="ScopeChooseTerminals" xml:space="preserve">
+    <value>{maximum, plural, one {Elige entre 1 y # terminal activa de este espacio de trabajo.} other {Elige entre 1 y # terminales activas de este espacio de trabajo.}}</value>
+  </data>
+  <data name="ScopeCurrentTab" xml:space="preserve">
+    <value>Pestaña actual</value>
+  </data>
+  <data name="ScopeNoLiveTerminals" xml:space="preserve">
+    <value>No hay sesiones de terminal activas disponibles en este espacio de trabajo.</value>
+  </data>
+  <data name="ScopeNoPanelOpen" xml:space="preserve">
+    <value>Abre un panel de Terminal, Navegador, Archivos, Estadísticas o Procesos antes de enviar una solicitud al agente.</value>
+  </data>
+  <data name="ScopeSelectAtLeastOne" xml:space="preserve">
+    <value>Selecciona al menos una terminal activa antes de enviar.</value>
+  </data>
+  <data name="ScopeSelectCapablePanel" xml:space="preserve">
+    <value>Selecciona un panel de Terminal, Navegador, Archivos, Estadísticas o Procesos, o elige un alcance más amplio para el agente.</value>
+  </data>
+  <data name="ScopeSelectNoMore" xml:space="preserve">
+    <value>{maximum, plural, one {No selecciones más de # terminal.} other {No selecciones más de # terminales.}}</value>
+  </data>
+  <data name="ScopeSelectPanel" xml:space="preserve">
+    <value>Selecciona un panel activo</value>
+  </data>
+  <data name="ScopeSelectedCount" xml:space="preserve">
+    <value>{count, plural, one {# seleccionada} other {# seleccionadas}}</value>
+  </data>
+  <data name="ScopeSelectedTerminals" xml:space="preserve">
+    <value>Terminales seleccionadas</value>
+  </data>
+  <data name="ScopeTerminalNotLive" xml:space="preserve">
+    <value>Una terminal seleccionada ya no está activa. Revisa las terminales seleccionadas antes de enviar.</value>
+  </data>
+  <data name="ScopeTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, one {# terminal seleccionada. La selección se bloquea al iniciar la ejecución.} other {# terminales seleccionadas. La selección se bloquea al iniciar la ejecución.}}</value>
+  </data>
+  <data name="SecretsPreviouslySent" xml:space="preserve">
+    <value>Se enviaron secretos sin ocultar anteriormente a {destination}.</value>
+  </data>
+  <data name="SecretsWillBeSent" xml:space="preserve">
+    <value>Los secretos de este mensaje se enviarán a {destination} en la próxima solicitud. Haz clic para mantenerlos ocultos.</value>
+  </data>
+  <data name="SecretsWillStayHidden" xml:space="preserve">
+    <value>Los secretos de este mensaje permanecerán ocultos en la próxima solicitud. Haz clic para enviarlos una vez.</value>
+  </data>
+  <data name="SelectedProviderFallback" xml:space="preserve">
+    <value>el proveedor seleccionado</value>
+  </data>
+  <data name="SendButton" xml:space="preserve">
+    <value>Enviar</value>
+  </data>
+  <data name="SendFailed" xml:space="preserve">
+    <value>Asura no pudo enviar este mensaje. Inténtalo de nuevo.</value>
+  </data>
+  <data name="SendPromptName" xml:space="preserve">
+    <value>Enviar instrucción al agente de IA</value>
+  </data>
+  <data name="SendRawSecretsCheckBox" xml:space="preserve">
+    <value>Enviar secretos sin ocultar</value>
+  </data>
+  <data name="SendRawSecretsExplanation" xml:space="preserve">
+    <value>Envía los secretos de este nuevo mensaje a {provider} / {model}. Se desactiva después de enviar. Usa el botón de candado de un mensaje para enviar sus secretos en la próxima solicitud. Revelar un secreto solo lo muestra localmente.</value>
+  </data>
+  <data name="SendRawSecretsHelpOff" xml:space="preserve">
+    <value>Los secretos de este mensaje permanecen ocultos para el modelo.</value>
+  </data>
+  <data name="SendRawSecretsHelpOn" xml:space="preserve">
+    <value>Los secretos de este mensaje se envían a {provider} / {model}. Se desactiva después de enviar.</value>
+  </data>
+  <data name="ServiceTierComboName" xml:space="preserve">
+    <value>Nivel de servicio de IA</value>
+  </data>
+  <data name="ServiceTierFlex" xml:space="preserve">
+    <value>Flex</value>
+  </data>
+  <data name="ServiceTierLabel" xml:space="preserve">
+    <value>Velocidad</value>
+  </data>
+  <data name="ServiceTierPriority" xml:space="preserve">
+    <value>Prioritario</value>
+  </data>
+  <data name="ServiceTierStandard" xml:space="preserve">
+    <value>Estándar</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Cerrada</value>
+  </data>
+  <data name="SessionClosing" xml:space="preserve">
+    <value>Cerrando</value>
+  </data>
+  <data name="SessionConnecting" xml:space="preserve">
+    <value>Conectando</value>
+  </data>
+  <data name="SessionDegraded" xml:space="preserve">
+    <value>Degradada</value>
+  </data>
+  <data name="SessionEnded" xml:space="preserve">
+    <value>Finalizada</value>
+  </data>
+  <data name="SessionFailed" xml:space="preserve">
+    <value>Fallida</value>
+  </data>
+  <data name="SessionHealthy" xml:space="preserve">
+    <value>Saludable</value>
+  </data>
+  <data name="SessionNotResponding" xml:space="preserve">
+    <value>No responde</value>
+  </data>
+  <data name="SessionRunning" xml:space="preserve">
+    <value>En ejecución</value>
+  </data>
+  <data name="SessionStarting" xml:space="preserve">
+    <value>Iniciando</value>
+  </data>
+  <data name="SetupCredentialsHelp" xml:space="preserve">
+    <value>Elige la configuración predeterminada del agente y conecta proveedores de IA. Las credenciales permanecen en {store}.</value>
+  </data>
+  <data name="SetupRequiredBody" xml:space="preserve">
+    <value>Elige los modelos que usa el agente en Configuración de IA.</value>
+  </data>
+  <data name="SetupRequiredHeading" xml:space="preserve">
+    <value>Se requiere configuración de IA</value>
+  </data>
+  <data name="StateApproval" xml:space="preserve">
+    <value>Aprobación</value>
+  </data>
+  <data name="StateCapabilityRequest" xml:space="preserve">
+    <value>Solicitud de capacidad</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Fallido</value>
+  </data>
+  <data name="StateInputNeeded" xml:space="preserve">
+    <value>Requiere entrada</value>
+  </data>
+  <data name="StateStopped" xml:space="preserve">
+    <value>Detenido</value>
+  </data>
+  <data name="StateStopping" xml:space="preserve">
+    <value>Deteniendo</value>
+  </data>
+  <data name="StateThinking" xml:space="preserve">
+    <value>Pensando</value>
+  </data>
+  <data name="StateToolActive" xml:space="preserve">
+    <value>Herramienta activa</value>
+  </data>
+  <data name="StatisticsAvailableNotice" xml:space="preserve">
+    <value>Las estadísticas de recursos locales están disponibles.</value>
+  </data>
+  <data name="StatisticsDisabledNotice" xml:space="preserve">
+    <value>Las estadísticas de recursos locales están desactivadas en este espacio de trabajo.</value>
+  </data>
+  <data name="StopRunName" xml:space="preserve">
+    <value>Detener ejecución del agente de IA</value>
+  </data>
+  <data name="StopRunTooltip" xml:space="preserve">
+    <value>Detén esta ejecución para cambiar el modelo o enviar un nuevo mensaje</value>
+  </data>
+  <data name="StoredCredentialCount" xml:space="preserve">
+    <value>{count, plural, one {# credencial almacenada} other {# credenciales almacenadas}}</value>
+  </data>
+  <data name="TargetNounDatabase" xml:space="preserve">
+    <value>Base de datos</value>
+  </data>
+  <data name="TargetNounGitRepository" xml:space="preserve">
+    <value>Repositorio Git</value>
+  </data>
+  <data name="TargetNounWeb" xml:space="preserve">
+    <value>Web</value>
+  </data>
+  <data name="TargetSelectedPanels" xml:space="preserve">
+    <value>paneles seleccionados</value>
+  </data>
+  <data name="TargetSelectedPanelsIn" xml:space="preserve">
+    <value>paneles seleccionados en {workspace}</value>
+  </data>
+  <data name="TargetThisConnection" xml:space="preserve">
+    <value>esta conexión</value>
+  </data>
+  <data name="TargetThisPanel" xml:space="preserve">
+    <value>este panel</value>
+  </data>
+  <data name="TargetThisTab" xml:space="preserve">
+    <value>esta pestaña</value>
+  </data>
+  <data name="TargetThisWorkspace" xml:space="preserve">
+    <value>este espacio de trabajo</value>
+  </data>
+  <data name="TerminalSelectionHelp" xml:space="preserve">
+    <value>Las etiquetas de terminal y pestaña no son de confianza. Identidad exacta: {identity}.</value>
+  </data>
+  <data name="TerminalSelectionName" xml:space="preserve">
+    <value>Incluir la terminal {panel} de la pestaña {tab} en el alcance del agente de IA</value>
+  </data>
+  <data name="TerminalToolsAvailableNotice" xml:space="preserve">
+    <value>Las herramientas de terminal están disponibles.</value>
+  </data>
+  <data name="ThinkingEllipsis" xml:space="preserve">
+    <value>Pensando…</value>
+  </data>
+  <data name="TokenCount" xml:space="preserve">
+    <value>{count, plural, one {# token} other {# tokens}}</value>
+  </data>
+  <data name="TokenUsageName" xml:space="preserve">
+    <value>Uso de tokens de IA · {usage}</value>
+  </data>
+  <data name="ToolActivityName" xml:space="preserve">
+    <value>Actividad de herramientas del agente de IA</value>
+  </data>
+  <data name="ToolDetailsExpanderName" xml:space="preserve">
+    <value>Mostrar detalles de la herramienta del agente de IA</value>
+  </data>
+  <data name="UntitledPanel" xml:space="preserve">
+    <value>Panel de {kind} sin título</value>
+  </data>
+  <data name="UntitledTab" xml:space="preserve">
+    <value>Pestaña sin título</value>
+  </data>
+  <data name="UsageCached" xml:space="preserve">
+    <value>{tokens} en caché</value>
+  </data>
+  <data name="UsageReasoning" xml:space="preserve">
+    <value>{tokens} de razonamiento</value>
+  </data>
+  <data name="UsageTotals" xml:space="preserve">
+    <value>{total} · {inputTokens} de entrada / {outputTokens} de salida</value>
+  </data>
+  <data name="YoloMinutesWindow" xml:space="preserve">
+    <value>Intervalo de {minutes} min</value>
+  </data>
+  <data name="YoloUntilChanged" xml:space="preserve">
+    <value>Hasta que se cambie o finalice la ejecución</value>
+  </data>
+  <data name="YoloWarning" xml:space="preserve">
+    <value>Las acciones del agente pueden ejecutarse sin aprobación por acción. El alcance de ejecución seleccionado, las protecciones de host tipadas, la intervención humana, la detención y la auditoría siguen activos.</value>
+  </data>
+  <data name="YourAnswerLabel" xml:space="preserve">
+    <value>Tu respuesta</value>
+  </data>
+</root>

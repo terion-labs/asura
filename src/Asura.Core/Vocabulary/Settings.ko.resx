@@ -1,0 +1,2934 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutAboutAsuraTitle" xml:space="preserve">
+    <value>Asura 정보</value>
+  </data>
+  <data name="AboutAcknowledgmentsButton" xml:space="preserve">
+    <value>감사의 글…</value>
+  </data>
+  <data name="AboutAcknowledgmentsMissing" xml:space="preserve">
+    <value>Asura가 감사의 글 파일을 찾을 수 없습니다. 복원하려면 Asura를 다시 설치하세요.</value>
+  </data>
+  <data name="AboutAcknowledgmentsNoApp" xml:space="preserve">
+    <value>Asura가 감사의 글 파일을 열 수 있는 앱을 찾지 못했습니다.</value>
+  </data>
+  <data name="AboutApplicationUpdateStatusAccessibleName" xml:space="preserve">
+    <value>애플리케이션 업데이트 상태</value>
+  </data>
+  <data name="AboutBundledText" xml:space="preserve">
+    <value>기본 포함</value>
+  </data>
+  <data name="AboutChannelDevelopment" xml:space="preserve">
+    <value>개발 빌드</value>
+  </data>
+  <data name="AboutChannelGitHub" xml:space="preserve">
+    <value>직접 설치 · GitHub · {channel}</value>
+  </data>
+  <data name="AboutChannelLinuxPackageManager" xml:space="preserve">
+    <value>Linux 패키지 관리자</value>
+  </data>
+  <data name="AboutChannelMacAppStore" xml:space="preserve">
+    <value>Mac App Store</value>
+  </data>
+  <data name="AboutChannelMicrosoftStore" xml:space="preserve">
+    <value>Microsoft Store</value>
+  </data>
+  <data name="AboutCheckApplicationUpdatesAccessibleName" xml:space="preserve">
+    <value>애플리케이션 업데이트 확인</value>
+  </data>
+  <data name="AboutCheckUpdatesButton" xml:space="preserve">
+    <value>업데이트 확인</value>
+  </data>
+  <data name="AboutDownloadApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>애플리케이션 업데이트 다운로드</value>
+  </data>
+  <data name="AboutDownloadUpdateButton" xml:space="preserve">
+    <value>업데이트 다운로드</value>
+  </data>
+  <data name="AboutOpenSourceComponentsHeading" xml:space="preserve">
+    <value>오픈소스 구성 요소</value>
+  </data>
+  <data name="AboutPreparingUpdateRestartAccessibleName" xml:space="preserve">
+    <value>업데이트를 위해 다시 시작 준비 중</value>
+  </data>
+  <data name="AboutRestartApplyApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>다시 시작하여 애플리케이션 업데이트 적용</value>
+  </data>
+  <data name="AboutRestartUpdateButton" xml:space="preserve">
+    <value>다시 시작하여 업데이트</value>
+  </data>
+  <data name="AboutUpToDate" xml:space="preserve">
+    <value>Asura가 최신 상태입니다.</value>
+  </data>
+  <data name="AboutUpdateApplyFailed" xml:space="preserve">
+    <value>Asura가 업데이트를 완료하기 위해 다시 시작하지 못해 업데이트가 적용되지 않았습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="AboutUpdateAvailable" xml:space="preserve">
+    <value>버전 {version}을 사용할 수 있습니다.</value>
+  </data>
+  <data name="AboutUpdateCheckFailed" xml:space="preserve">
+    <value>업데이트 확인에 실패했습니다. 네트워크 연결을 확인하고 다시 시도하세요.</value>
+  </data>
+  <data name="AboutUpdateChecking" xml:space="preserve">
+    <value>업데이트 확인 중…</value>
+  </data>
+  <data name="AboutUpdateDownloadFailed" xml:space="preserve">
+    <value>업데이트를 다운로드할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="AboutUpdateDownloadProgressAccessibleName" xml:space="preserve">
+    <value>업데이트 다운로드 진행률</value>
+  </data>
+  <data name="AboutUpdateDownloading" xml:space="preserve">
+    <value>버전 {version} 다운로드 중 · {percent}</value>
+  </data>
+  <data name="AboutUpdateFailed" xml:space="preserve">
+    <value>Asura를 업데이트할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="AboutUpdateIdle" xml:space="preserve">
+    <value>Asura가 아직 업데이트를 확인하지 않았습니다. 시작 직후 확인하고 이후 몇 시간마다 확인합니다.</value>
+  </data>
+  <data name="AboutUpdateManagedExternally" xml:space="preserve">
+    <value>설치 원본에서 업데이트를 확인, 다운로드 및 적용합니다.</value>
+  </data>
+  <data name="AboutUpdateNotInstalledByInstaller" xml:space="preserve">
+    <value>이 Asura 사본은 Asura 설치 프로그램으로 설치되지 않아 자체 업데이트할 수 없습니다. 대신 최신 버전을 다운로드하세요.</value>
+  </data>
+  <data name="AboutUpdateNowTooltip" xml:space="preserve">
+    <value>버전 {version}으로 업데이트하고 다시 시작</value>
+  </data>
+  <data name="AboutUpdatePreparingRestart" xml:space="preserve">
+    <value>다시 시작하기 전에 세션을 닫고 작업 공간 상태를 저장하는 중…</value>
+  </data>
+  <data name="AboutUpdateReady" xml:space="preserve">
+    <value>버전 {version}이 준비되었습니다. 적용하려면 다시 시작하세요.</value>
+  </data>
+  <data name="AboutUpdateUnavailable" xml:space="preserve">
+    <value>이 빌드에서는 업데이트를 사용할 수 없습니다.</value>
+  </data>
+  <data name="AboutVersionUpdatesOpenSourceDescription" xml:space="preserve">
+    <value>버전, 업데이트 및 Asura에 기본 포함된 오픈소스 구성 요소입니다.</value>
+  </data>
+  <data name="AiAIProvidersAccessibleName" xml:space="preserve">
+    <value>AI 공급자</value>
+  </data>
+  <data name="AiAPIKeyLabel" xml:space="preserve">
+    <value>API 키</value>
+  </data>
+  <data name="AiAddAIProviderAccessibleName" xml:space="preserve">
+    <value>AI 공급자 추가</value>
+  </data>
+  <data name="AiAddFirstAIProviderAccessibleName" xml:space="preserve">
+    <value>첫 번째 AI 공급자 추가</value>
+  </data>
+  <data name="AiAddInstructionsHowAgentWatermark" xml:space="preserve">
+    <value>에이전트가 작동할 방식에 대한 지침을 추가하세요…</value>
+  </data>
+  <data name="AiAddLocalRemoteMCPDescription" xml:space="preserve">
+    <value>로컬 또는 원격 MCP 서버를 추가하여 선택한 도구를 에이전트에서 사용할 수 있게 합니다.</value>
+  </data>
+  <data name="AiAddMCPServerAccessibleName" xml:space="preserve">
+    <value>MCP 서버 추가</value>
+  </data>
+  <data name="AiAddProviderBelowThenText" xml:space="preserve">
+    <value>아래에서 공급자를 추가한 다음 여기에서 기본 공급자와 모델을 선택하세요.</value>
+  </data>
+  <data name="AiAddProviderButton" xml:space="preserve">
+    <value>공급자 추가…</value>
+  </data>
+  <data name="AiAddProviderStartUsingDescription" xml:space="preserve">
+    <value>AI 에이전트 사용을 시작하려면 공급자를 추가하세요.</value>
+  </data>
+  <data name="AiAddProviderTooltip" xml:space="preserve">
+    <value>공급자 추가…</value>
+  </data>
+  <data name="AiAddServerTooltip" xml:space="preserve">
+    <value>서버 추가…</value>
+  </data>
+  <data name="AiAgentCanReadOperateDescription" xml:space="preserve">
+    <value>시스템에서 허용하고 데스크톱 앱 권한을 켜면 에이전트가 손쉬운 사용을 통해 다른 앱을 읽고 조작할 수 있습니다.</value>
+  </data>
+  <data name="AiAgentHistoryHeading" xml:space="preserve">
+    <value>에이전트 기록</value>
+  </data>
+  <data name="AiAgentHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>에이전트 기록 보관 기간</value>
+  </data>
+  <data name="AiAgentHistoryStatusAccessibleName" xml:space="preserve">
+    <value>에이전트 기록 상태</value>
+  </data>
+  <data name="AiAskButton" xml:space="preserve">
+    <value>묻기</value>
+  </data>
+  <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
+    <value>모든 새 에이전트 대화에 추가되는 기본 지침입니다. 작업 공간 또는 저장된 화면에서 재정의할 수 있습니다.</value>
+  </data>
+  <data name="AiCapabilityPermissionAccessibleName" xml:space="preserve">
+    <value>{name} 권한</value>
+  </data>
+  <data name="AiChooseAgentDefaultsConnectDescription" xml:space="preserve">
+    <value>에이전트 기본값을 선택하고, 모델 공급자를 연결하며, MCP 서버를 관리합니다. 작업 공간과 저장된 화면에서 에이전트 기본값을 재정의할 수 있습니다.</value>
+  </data>
+  <data name="AiChooseAvailableProviderValidText" xml:space="preserve">
+    <value>사용 가능한 공급자와 유효한 모델을 선택하세요. 두 항목이 모두 설정되면 기본값이 저장됩니다.</value>
+  </data>
+  <data name="AiChooseCredentialBindingAboveText" xml:space="preserve">
+    <value>위에서 자격 증명 바인딩을 선택하세요.</value>
+  </data>
+  <data name="AiChooseHowMuchAgentDescription" xml:space="preserve">
+    <value>보관할 에이전트 기록 양을 선택하거나 이전 실행 기록을 내보냅니다.</value>
+  </data>
+  <data name="AiChooseProviderError" xml:space="preserve">
+    <value>이 API 키에 해당하는 공급자를 선택하세요.</value>
+  </data>
+  <data name="AiChooseProviderWatermark" xml:space="preserve">
+    <value>공급자 선택</value>
+  </data>
+  <data name="AiChooseServerSettingError" xml:space="preserve">
+    <value>이 자격 증명을 채울 서버 설정을 선택하세요.</value>
+  </data>
+  <data name="AiChooseServerSettingWatermark" xml:space="preserve">
+    <value>서버 및 설정 선택</value>
+  </data>
+  <data name="AiClearHistoryButton" xml:space="preserve">
+    <value>기록 지우기</value>
+  </data>
+  <data name="AiClearMCPDiagnosticHistoryAccessibleName" xml:space="preserve">
+    <value>MCP 진단 기록 지우기</value>
+  </data>
+  <data name="AiCompactionModelLabel" xml:space="preserve">
+    <value>압축 모델</value>
+  </data>
+  <data name="AiConnectLocalRemoteMCPText" xml:space="preserve">
+    <value>로컬 또는 원격 MCP 서버를 연결하여 제공할 도구를 선택하거나, 이 컴퓨터의 다른 에이전트가 Asura의 도구를 사용하도록 허용합니다.</value>
+  </data>
+  <data name="AiConnectedMCPServersAccessibleName" xml:space="preserve">
+    <value>연결된 MCP 서버</value>
+  </data>
+  <data name="AiConnectedServersHeading" xml:space="preserve">
+    <value>연결된 서버</value>
+  </data>
+  <data name="AiCredentialBindingLabel" xml:space="preserve">
+    <value>자격 증명 바인딩</value>
+  </data>
+  <data name="AiDefaultAIModelAccessibleName" xml:space="preserve">
+    <value>기본 AI 모델</value>
+  </data>
+  <data name="AiDefaultAIProviderProfileAccessibleName" xml:space="preserve">
+    <value>기본 AI 공급자 프로필</value>
+  </data>
+  <data name="AiDefaultAgentConfigurationHeading" xml:space="preserve">
+    <value>기본 에이전트 구성</value>
+  </data>
+  <data name="AiDefaultAgentSystemPromptAccessibleName" xml:space="preserve">
+    <value>기본 에이전트 시스템 프롬프트</value>
+  </data>
+  <data name="AiDefaultAgentToolPermissionsAccessibleName" xml:space="preserve">
+    <value>기본 에이전트 도구 권한</value>
+  </data>
+  <data name="AiDefaultEveryWorkspaceAgentDescription" xml:space="preserve">
+    <value>모든 작업 공간의 기본값입니다. 현재 작업 공간 또는 저장된 화면에 고유한 AI 설정이 없는 한 에이전트가 이 값을 사용합니다.</value>
+  </data>
+  <data name="AiDefaultModelLabel" xml:space="preserve">
+    <value>기본 모델</value>
+  </data>
+  <data name="AiDeleteProviderTooltip" xml:space="preserve">
+    <value>공급자 삭제…</value>
+  </data>
+  <data name="AiDeleteSelectedAIProviderAccessibleName" xml:space="preserve">
+    <value>선택한 AI 공급자 삭제</value>
+  </data>
+  <data name="AiDeleteSelectedMCPServerAccessibleName" xml:space="preserve">
+    <value>선택한 MCP 서버 삭제</value>
+  </data>
+  <data name="AiDeleteServerTooltip" xml:space="preserve">
+    <value>서버 삭제…</value>
+  </data>
+  <data name="AiDesktopAutomationHeading" xml:space="preserve">
+    <value>데스크톱 자동화</value>
+  </data>
+  <data name="AiEditMcpServerAccessibleName" xml:space="preserve">
+    <value>MCP 서버 {name} 편집</value>
+  </data>
+  <data name="AiEditProviderAccessibleName" xml:space="preserve">
+    <value>AI 공급자 {name} 편집</value>
+  </data>
+  <data name="AiExpandEditOffAskHelpText" xml:space="preserve">
+    <value>각 기능의 끄기, 묻기, 자동 권한을 편집하려면 펼치세요.</value>
+  </data>
+  <data name="AiExportAgentHistoryAccessibleName" xml:space="preserve">
+    <value>에이전트 기록 내보내기</value>
+  </data>
+  <data name="AiExportHistoryLabel" xml:space="preserve">
+    <value>기록 내보내기</value>
+  </data>
+  <data name="AiKeepHistoryLabel" xml:space="preserve">
+    <value>기록 보관</value>
+  </data>
+  <data name="AiLongConversationsCompactAutomaticallyDescription" xml:space="preserve">
+    <value>긴 대화는 공급자의 컨텍스트 한도에 도달하기 전에 자동으로 압축됩니다.</value>
+  </data>
+  <data name="AiMCPCredentialBindingAccessibleName" xml:space="preserve">
+    <value>MCP 자격 증명 바인딩</value>
+  </data>
+  <data name="AiMCPCredentialKindAccessibleName" xml:space="preserve">
+    <value>MCP 자격 증명 종류</value>
+  </data>
+  <data name="AiMCPCredentialLabelAccessibleName" xml:space="preserve">
+    <value>MCP 자격 증명 레이블</value>
+  </data>
+  <data name="AiMCPCredentialValueAccessibleName" xml:space="preserve">
+    <value>MCP 자격 증명 값</value>
+  </data>
+  <data name="AiMcpCredentialDescription" xml:space="preserve">
+    <value>저장된 MCP 서버의 자격 증명을 저장합니다. 값은 {store}에 보관됩니다.</value>
+  </data>
+  <data name="AiMcpServerAccessibleName" xml:space="preserve">
+    <value>MCP 서버 {name}</value>
+  </data>
+  <data name="AiMcpServerStatusAccessibleName" xml:space="preserve">
+    <value>MCP 서버 상태 · {status}</value>
+  </data>
+  <data name="AiModelProvidersSharedAllWorkspacesDescription" xml:space="preserve">
+    <value>모든 작업 공간에서 공유하는 모델 공급자입니다.</value>
+  </data>
+  <data name="AiModelUsedCompactLongAccessibleName" xml:space="preserve">
+    <value>긴 AI 대화 압축에 사용되는 모델</value>
+  </data>
+  <data name="AiModelUsedGenerateAIAccessibleName" xml:space="preserve">
+    <value>AI 대화 제목 생성에 사용되는 모델</value>
+  </data>
+  <data name="AiNoMCPServerConfiguredHeading" xml:space="preserve">
+    <value>구성된 MCP 서버 없음</value>
+  </data>
+  <data name="AiNoProviderConfiguredHeading" xml:space="preserve">
+    <value>구성된 공급자 없음</value>
+  </data>
+  <data name="AiOpenSystemSettingsButton" xml:space="preserve">
+    <value>시스템 설정 열기…</value>
+  </data>
+  <data name="AiProviderAPIKeyHeading" xml:space="preserve">
+    <value>공급자 API 키</value>
+  </data>
+  <data name="AiProviderApiKeyDescription" xml:space="preserve">
+    <value>저장된 공급자의 API 키를 저장합니다. 키는 {store}에 보관됩니다.</value>
+  </data>
+  <data name="AiProviderDefaultModel" xml:space="preserve">
+    <value>기본 모델: {model}</value>
+  </data>
+  <data name="AiProviderLabel" xml:space="preserve">
+    <value>공급자</value>
+  </data>
+  <data name="AiProviderOrder" xml:space="preserve">
+    <value>순서 {order}</value>
+  </data>
+  <data name="AiProviderProfileLabel" xml:space="preserve">
+    <value>공급자 프로필</value>
+  </data>
+  <data name="AiProvidersHeading" xml:space="preserve">
+    <value>공급자</value>
+  </data>
+  <data name="AiRecordPastRunsOneFileDescription" xml:space="preserve">
+    <value>이전 실행 기록을 단일 파일로 저장합니다.</value>
+  </data>
+  <data name="AiServerTokenWatermark" xml:space="preserve">
+    <value>서버 토큰</value>
+  </data>
+  <data name="AiServersAgentCanCallDescription" xml:space="preserve">
+    <value>에이전트가 호출할 수 있는 서버입니다. 각 서버는 제공하는 도구를 나열하며, 원하는 도구만 활성화할 수 있습니다.</value>
+  </data>
+  <data name="AiStoreAIProviderCredentialAccessibleName" xml:space="preserve">
+    <value>AI 공급자 자격 증명 저장</value>
+  </data>
+  <data name="AiStoreMCPCredentialHeading" xml:space="preserve">
+    <value>MCP 자격 증명 저장</value>
+  </data>
+  <data name="AiSystemPromptHeading" xml:space="preserve">
+    <value>시스템 프롬프트</value>
+  </data>
+  <data name="AiTestMcpServerAccessibleName" xml:space="preserve">
+    <value>MCP 서버 {name} 테스트</value>
+  </data>
+  <data name="AiTheseKeepAISettingsDescription" xml:space="preserve">
+    <value>이 항목들은 고유한 AI 설정을 유지하므로 여기에서의 변경 사항이 적용되지 않습니다.</value>
+  </data>
+  <data name="AiTitleModelLabel" xml:space="preserve">
+    <value>제목 모델</value>
+  </data>
+  <data name="AiToolPermissionsMenuItem" xml:space="preserve">
+    <value>도구 권한</value>
+  </data>
+  <data name="AiWhenConfiguredTitleGenerationDescription" xml:space="preserve">
+    <value>구성된 경우 첫 번째 응답이 완료된 후 제목 생성이 한 번 실행됩니다.</value>
+  </data>
+  <data name="AiWorkspacesTheirOwnSettingsLabel" xml:space="preserve">
+    <value>고유 설정을 사용하는 작업 공간</value>
+  </data>
+  <data name="AppearanceAccentFollowSystem" xml:space="preserve">
+    <value>시스템 강조 색상 따르기</value>
+  </data>
+  <data name="AppearanceAccentHeading" xml:space="preserve">
+    <value>강조 색상</value>
+  </data>
+  <data name="AppearanceAccentModeAccessibleName" xml:space="preserve">
+    <value>강조 색상 모드</value>
+  </data>
+  <data name="AppearanceAccentSourceBrand" xml:space="preserve">
+    <value>Asura 브랜드 강조 색상</value>
+  </data>
+  <data name="AppearanceAccentSourceCustom" xml:space="preserve">
+    <value>사용자 지정 강조 색상</value>
+  </data>
+  <data name="AppearanceAccentSourceHost" xml:space="preserve">
+    <value>호스트 강조 색상</value>
+  </data>
+  <data name="AppearanceAccentStatus" xml:space="preserve">
+    <value>강조 색상: {source}</value>
+  </data>
+  <data name="AppearanceAccentStatusAdjusted" xml:space="preserve">
+    <value>강조 색상: {source} · 대비 조정됨</value>
+  </data>
+  <data name="AppearanceAppearanceValidationStatusAccessibleName" xml:space="preserve">
+    <value>모양 유효성 검사 상태</value>
+  </data>
+  <data name="AppearanceApplicationSavesAutomatically" xml:space="preserve">
+    <value>애플리케이션 모양이 자동으로 저장됩니다.</value>
+  </data>
+  <data name="AppearanceApplicationTextSizeLabel" xml:space="preserve">
+    <value>애플리케이션 텍스트 크기</value>
+  </data>
+  <data name="AppearanceAppliesOnlyWhenSourceCustomDescription" xml:space="preserve">
+    <value>원본이 사용자 지정일 때만 적용됩니다.</value>
+  </data>
+  <data name="AppearanceAsuraFollowsSystemsAppearanceDescription" xml:space="preserve">
+    <value>Asura는 시스템 모양을 따릅니다. Asura의 모양을 다르게 설정하려는 경우에만 재정의하세요.</value>
+  </data>
+  <data name="AppearanceAsuraOrangeButton" xml:space="preserve">
+    <value>Asura 오렌지</value>
+  </data>
+  <data name="AppearanceBackgroundLabel" xml:space="preserve">
+    <value>배경</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityLabel" xml:space="preserve">
+    <value>배경 불투명도</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityRange" xml:space="preserve">
+    <value>배경 불투명도는 {minimum}%에서 {maximum}% 사이여야 합니다.</value>
+  </data>
+  <data name="AppearanceBottomText" xml:space="preserve">
+    <value>하단</value>
+  </data>
+  <data name="AppearanceColorFormatInvalid" xml:space="preserve">
+    <value>각 색상을 #FF8800과 같이 6자리 16진수로 입력하세요.</value>
+  </data>
+  <data name="AppearanceColorModeDarkAccessibleName" xml:space="preserve">
+    <value>다크 색상 모드</value>
+  </data>
+  <data name="AppearanceColorModeLightAccessibleName" xml:space="preserve">
+    <value>라이트 색상 모드</value>
+  </data>
+  <data name="AppearanceColorModeSystemAccessibleName" xml:space="preserve">
+    <value>시스템 색상 모드</value>
+  </data>
+  <data name="AppearanceColorsHeading" xml:space="preserve">
+    <value>색상</value>
+  </data>
+  <data name="AppearanceCompactButton" xml:space="preserve">
+    <value>좁게</value>
+  </data>
+  <data name="AppearanceCompactDensityAccessibleName" xml:space="preserve">
+    <value>좁은 밀도</value>
+  </data>
+  <data name="AppearanceContentGlass" xml:space="preserve">
+    <value>콘텐츠 유리</value>
+  </data>
+  <data name="AppearanceContentOpaque" xml:space="preserve">
+    <value>콘텐츠 불투명</value>
+  </data>
+  <data name="AppearanceContrastAccentWarning" xml:space="preserve">
+    <value>사용자 지정 강조 색상이 한 색상 모드에서 구분하기 어려울 수 있음</value>
+  </data>
+  <data name="AppearanceContrastAnsiWarning" xml:space="preserve">
+    <value>{count, plural, other {터미널 배경과의 대비가 4.5:1 미만인 ANSI 색상 #개}}</value>
+  </data>
+  <data name="AppearanceContrastCursorWarning" xml:space="preserve">
+    <value>터미널 커서 대비 {ratio}:1 (3:1 권장)</value>
+  </data>
+  <data name="AppearanceContrastSelectedTextWarning" xml:space="preserve">
+    <value>선택된 터미널 텍스트 대비 {ratio}:1 (4.5:1 권장)</value>
+  </data>
+  <data name="AppearanceContrastSelectionEdgeWarning" xml:space="preserve">
+    <value>터미널 선택 영역 테두리 대비 {ratio}:1 (3:1 권장)</value>
+  </data>
+  <data name="AppearanceContrastTextWarning" xml:space="preserve">
+    <value>터미널 텍스트 대비 {ratio}:1 (4.5:1 권장)</value>
+  </data>
+  <data name="AppearanceContrastWarning" xml:space="preserve">
+    <value>대비 경고: {warnings}.</value>
+  </data>
+  <data name="AppearanceCornersUIHeading" xml:space="preserve">
+    <value>모서리 및 UI</value>
+  </data>
+  <data name="AppearanceCursorLabel" xml:space="preserve">
+    <value>커서</value>
+  </data>
+  <data name="AppearanceCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>사용자 지정 강조 색상</value>
+  </data>
+  <data name="AppearanceCustomColorLabel" xml:space="preserve">
+    <value>사용자 지정 색상</value>
+  </data>
+  <data name="AppearanceCustomizeHowAppLooksDescription" xml:space="preserve">
+    <value>앱의 모양(색상 테마, 강조 색상, 창 스타일)을 사용자 지정합니다.</value>
+  </data>
+  <data name="AppearanceDarkText" xml:space="preserve">
+    <value>다크</value>
+  </data>
+  <data name="AppearanceDensityLabel" xml:space="preserve">
+    <value>밀도</value>
+  </data>
+  <data name="AppearanceDensityTranslucencyHasBeenTooltip" xml:space="preserve">
+    <value>밀도 또는 반투명도가 이 프로필의 기본값과 다릅니다.</value>
+  </data>
+  <data name="AppearanceDiscardChangesButton" xml:space="preserve">
+    <value>변경 사항 취소</value>
+  </data>
+  <data name="AppearanceDiscardChangesDetail" xml:space="preserve">
+    <value>일부 모양 변경 사항을 저장하지 못했습니다. 변경 사항을 취소하면 마지막으로 저장된 모양으로 복원됩니다.</value>
+  </data>
+  <data name="AppearanceDiscardChangesHeading" xml:space="preserve">
+    <value>모양 변경 사항을 취소할까요?</value>
+  </data>
+  <data name="AppearanceDiscardUnsavedAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>저장되지 않은 모양 변경 사항 취소</value>
+  </data>
+  <data name="AppearanceEffectiveAccentStatusAccessibleName" xml:space="preserve">
+    <value>적용 중인 강조 색상 상태</value>
+  </data>
+  <data name="AppearanceEffectiveAppearanceStatusAccessibleName" xml:space="preserve">
+    <value>적용 중인 모양 상태</value>
+  </data>
+  <data name="AppearanceEffectiveMaterialStatusAccessibleName" xml:space="preserve">
+    <value>적용 중인 재질 상태</value>
+  </data>
+  <data name="AppearanceEffectiveStatus" xml:space="preserve">
+    <value>적용됨: {profile} · {mode}</value>
+  </data>
+  <data name="AppearanceEffectiveStatusHighContrast" xml:space="preserve">
+    <value>적용됨: {profile} · {mode} · 고대비</value>
+  </data>
+  <data name="AppearanceExportDialogTitle" xml:space="preserve">
+    <value>모양 내보내기</value>
+  </data>
+  <data name="AppearanceExportFailed" xml:space="preserve">
+    <value>모양 테마를 내보낼 수 없습니다.</value>
+  </data>
+  <data name="AppearanceExportWaitForSave" xml:space="preserve">
+    <value>모양 저장이 완료될 때까지 기다린 후 내보내세요.</value>
+  </data>
+  <data name="AppearanceExported" xml:space="preserve">
+    <value>이동식 모양 테마를 내보냈습니다.</value>
+  </data>
+  <data name="AppearanceFamilyLabel" xml:space="preserve">
+    <value>서체</value>
+  </data>
+  <data name="AppearanceFileInvalid" xml:space="preserve">
+    <value>이 파일은 Asura 모양 테마가 아니거나 손상되었습니다.</value>
+  </data>
+  <data name="AppearanceFileNoPermission" xml:space="preserve">
+    <value>Asura에 해당 파일을 열 권한이 없습니다.</value>
+  </data>
+  <data name="AppearanceFileUnreadable" xml:space="preserve">
+    <value>모양 테마를 읽을 수 없습니다. 파일이 그대로 있는지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="AppearanceFineTuneTerminalPaletteDescription" xml:space="preserve">
+    <value>터미널 팔레트를 미세 조정하고 ANSI 색상을 확인합니다.</value>
+  </data>
+  <data name="AppearanceFollowSystemButton" xml:space="preserve">
+    <value>시스템 따르기</value>
+  </data>
+  <data name="AppearanceFollowSystemUsesSystemsDescription" xml:space="preserve">
+    <value>‘시스템 따르기’는 시스템의 텍스트 크기를 사용합니다. 변경 사항은 즉시 적용됩니다.</value>
+  </data>
+  <data name="AppearanceFontFamilyInvalid" xml:space="preserve">
+    <value>글꼴 이름을 한 줄로 입력하세요.</value>
+  </data>
+  <data name="AppearanceFontHeading" xml:space="preserve">
+    <value>글꼴</value>
+  </data>
+  <data name="AppearanceFontSizeRange" xml:space="preserve">
+    <value>글꼴 크기는 6~96포인트여야 합니다.</value>
+  </data>
+  <data name="AppearanceForegroundLabel" xml:space="preserve">
+    <value>전경</value>
+  </data>
+  <data name="AppearanceGlassPanelsLabel" xml:space="preserve">
+    <value>유리 패널</value>
+  </data>
+  <data name="AppearanceImportDialogTitle" xml:space="preserve">
+    <value>모양 가져오기</value>
+  </data>
+  <data name="AppearanceLeftText" xml:space="preserve">
+    <value>왼쪽</value>
+  </data>
+  <data name="AppearanceLetDesktopShowThroughDescription" xml:space="preserve">
+    <value>사이드바와 제목 표시줄뿐만 아니라 패널을 통해서도 데스크톱 배경이 비치도록 합니다.</value>
+  </data>
+  <data name="AppearanceLightText" xml:space="preserve">
+    <value>라이트</value>
+  </data>
+  <data name="AppearanceLineHeightLabel" xml:space="preserve">
+    <value>줄 높이</value>
+  </data>
+  <data name="AppearanceLineHeightLoose" xml:space="preserve">
+    <value>넓게</value>
+  </data>
+  <data name="AppearanceLineHeightRange" xml:space="preserve">
+    <value>줄 높이는 0.8~3 사이여야 합니다.</value>
+  </data>
+  <data name="AppearanceLineHeightTight" xml:space="preserve">
+    <value>좁게</value>
+  </data>
+  <data name="AppearanceLiquidGlassUnavailable" xml:space="preserve">
+    <value>Liquid Glass를 사용할 수 없어 macOS Classic을 사용합니다</value>
+  </data>
+  <data name="AppearanceMaterialActive" xml:space="preserve">
+    <value>창 재질: 활성 · {content}</value>
+  </data>
+  <data name="AppearanceMaterialGlassSidebar" xml:space="preserve">
+    <value>창 재질: 유리 사이드바 및 레일 · {content}</value>
+  </data>
+  <data name="AppearanceMaterialHighContrast" xml:space="preserve">
+    <value>창 재질: 불투명 대체 (고대비)</value>
+  </data>
+  <data name="AppearanceMaterialOff" xml:space="preserve">
+    <value>창 재질: 끔</value>
+  </data>
+  <data name="AppearanceMaterialReducedTransparency" xml:space="preserve">
+    <value>창 재질: 불투명 대체 (투명도 줄이기)</value>
+  </data>
+  <data name="AppearanceMaterialUnsupported" xml:space="preserve">
+    <value>창 재질: 불투명 대체 (이 호스트에서 지원되지 않음)</value>
+  </data>
+  <data name="AppearanceModeMatchSystem" xml:space="preserve">
+    <value>시스템과 일치</value>
+  </data>
+  <data name="AppearanceModeSummary" xml:space="preserve">
+    <value>모드: {mode}</value>
+  </data>
+  <data name="AppearanceNoTerminalProfile" xml:space="preserve">
+    <value>미리 볼 터미널 프로필이 없습니다.</value>
+  </data>
+  <data name="AppearanceNormalButton" xml:space="preserve">
+    <value>보통</value>
+  </data>
+  <data name="AppearanceNormalDensityAccessibleName" xml:space="preserve">
+    <value>보통 밀도</value>
+  </data>
+  <data name="AppearanceOffLeavesMaterialsOwnDescription" xml:space="preserve">
+    <value>끄면 재질 자체의 반투명도를 유지합니다. 켜면 그 위에 창 색상을 칠하며, 값이 낮을수록 데스크톱이 더 많이 비치고 최대치에서는 유리 대신 패널 주위의 프레임처럼 보입니다.</value>
+  </data>
+  <data name="AppearanceOpacityClear" xml:space="preserve">
+    <value>투명</value>
+  </data>
+  <data name="AppearanceOpacityOpaque" xml:space="preserve">
+    <value>불투명</value>
+  </data>
+  <data name="AppearanceOverrideBackgroundOpacityAccessibleName" xml:space="preserve">
+    <value>배경 불투명도 재정의</value>
+  </data>
+  <data name="AppearanceOverrideSystemAppearanceAccessibleName" xml:space="preserve">
+    <value>시스템 모양 재정의</value>
+  </data>
+  <data name="AppearancePaddingSpacingCornerRoundingDescription" xml:space="preserve">
+    <value>인터페이스 전반의 여백, 간격 및 모서리 둥글기입니다.</value>
+  </data>
+  <data name="AppearancePaletteLabel" xml:space="preserve">
+    <value>팔레트</value>
+  </data>
+  <data name="AppearancePickCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>사용자 지정 강조 색상 선택</value>
+  </data>
+  <data name="AppearancePickPresetStartCustomDescription" xml:space="preserve">
+    <value>사전 설정을 선택하거나 사용자 지정 팔레트로 시작하세요. 변경 사항은 모든 터미널에 즉시 적용됩니다.</value>
+  </data>
+  <data name="AppearancePickTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>터미널 배경 색상 선택</value>
+  </data>
+  <data name="AppearancePickTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>터미널 커서 색상 선택</value>
+  </data>
+  <data name="AppearancePickTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>터미널 전경 색상 선택</value>
+  </data>
+  <data name="AppearancePickTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>터미널 선택 영역 색상 선택</value>
+  </data>
+  <data name="AppearancePlatformProfileLabel" xml:space="preserve">
+    <value>플랫폼 프로필</value>
+  </data>
+  <data name="AppearancePlatformSummary" xml:space="preserve">
+    <value>플랫폼: {platform}</value>
+  </data>
+  <data name="AppearancePreviewFailed" xml:space="preserve">
+    <value>이 설정을 미리 볼 수 없습니다. 값을 확인하고 다시 시도하세요.</value>
+  </data>
+  <data name="AppearancePreviewHeading" xml:space="preserve">
+    <value>미리 보기</value>
+  </data>
+  <data name="AppearancePreviewInUse" xml:space="preserve">
+    <value>다른 창에서 이미 모양을 편집하고 있습니다. 여기에서 편집하기 전에 해당 미리 보기를 적용하거나 취소하세요.</value>
+  </data>
+  <data name="AppearanceProfileMacOsClassic" xml:space="preserve">
+    <value>macOS Classic</value>
+  </data>
+  <data name="AppearanceProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS Liquid Glass</value>
+  </data>
+  <data name="AppearanceProfileSettingsChangedAccessibleName" xml:space="preserve">
+    <value>프로필 설정 변경됨</value>
+  </data>
+  <data name="AppearancePutsBackTerminalPaletteHelpText" xml:space="preserve">
+    <value>이 페이지를 열었을 때의 터미널 팔레트와 글꼴로 복원합니다.</value>
+  </data>
+  <data name="AppearanceResetAppDefaultsButton" xml:space="preserve">
+    <value>앱 기본값으로 재설정</value>
+  </data>
+  <data name="AppearanceResetApplicationAppearanceDefaultsAccessibleName" xml:space="preserve">
+    <value>애플리케이션 모양을 기본값으로 재설정</value>
+  </data>
+  <data name="AppearanceRetrySavingAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>모양 변경 사항 저장 다시 시도</value>
+  </data>
+  <data name="AppearanceRevertButton" xml:space="preserve">
+    <value>되돌리기</value>
+  </data>
+  <data name="AppearanceRevertTerminalPaletteFontAccessibleName" xml:space="preserve">
+    <value>터미널 팔레트 및 글꼴 되돌리기</value>
+  </data>
+  <data name="AppearanceRightText" xml:space="preserve">
+    <value>오른쪽</value>
+  </data>
+  <data name="AppearanceSampleAccentColorScreenAccessibleName" xml:space="preserve">
+    <value>화면에서 강조 색상 추출</value>
+  </data>
+  <data name="AppearanceSampleColorHint" xml:space="preserve">
+    <value>아무 곳이나 클릭하여 {field} 색상 추출 · Esc 키를 눌러 취소</value>
+  </data>
+  <data name="AppearanceSampleColorScreenTooltip" xml:space="preserve">
+    <value>화면에서 색상 추출</value>
+  </data>
+  <data name="AppearanceSampleColorWindowTooltip" xml:space="preserve">
+    <value>창에서 색상 추출</value>
+  </data>
+  <data name="AppearanceSampleTerminalBackgroundColorWindowAccessibleName" xml:space="preserve">
+    <value>창에서 터미널 배경 색상 추출</value>
+  </data>
+  <data name="AppearanceSampleTerminalCursorColorWindowAccessibleName" xml:space="preserve">
+    <value>창에서 터미널 커서 색상 추출</value>
+  </data>
+  <data name="AppearanceSampleTerminalForegroundColorWindowAccessibleName" xml:space="preserve">
+    <value>창에서 터미널 전경 색상 추출</value>
+  </data>
+  <data name="AppearanceSampleTerminalSelectionColorWindowAccessibleName" xml:space="preserve">
+    <value>창에서 터미널 선택 영역 색상 추출</value>
+  </data>
+  <data name="AppearanceSaveCanceled" xml:space="preserve">
+    <value>모양 변경 사항 저장이 취소되었습니다.</value>
+  </data>
+  <data name="AppearanceSaveChangesFailed" xml:space="preserve">
+    <value>Asura가 모양 변경 사항을 저장하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="AppearanceSaveFailed" xml:space="preserve">
+    <value>모양을 저장할 수 없습니다. 값을 확인하고 다시 시도하세요.</value>
+  </data>
+  <data name="AppearanceSaved" xml:space="preserve">
+    <value>모양이 저장되었습니다.</value>
+  </data>
+  <data name="AppearanceSavedAppearanceHeading" xml:space="preserve">
+    <value>저장된 모양</value>
+  </data>
+  <data name="AppearanceSavedConnectionsText" xml:space="preserve">
+    <value>저장된 연결</value>
+  </data>
+  <data name="AppearanceSavedProfileShellRendersDescription" xml:space="preserve">
+    <value>현재 셸이 렌더링하는 저장된 프로필입니다.</value>
+  </data>
+  <data name="AppearanceSavedRestored" xml:space="preserve">
+    <value>저장된 모양이 복원되었습니다.</value>
+  </data>
+  <data name="AppearanceScaleApplicationTextAcrossDescription" xml:space="preserve">
+    <value>모든 Asura 창에서 애플리케이션 텍스트 크기를 조절합니다.</value>
+  </data>
+  <data name="AppearanceScreensText" xml:space="preserve">
+    <value>화면</value>
+  </data>
+  <data name="AppearanceScrollbackRange" xml:space="preserve">
+    <value>스크롤백은 0~10,000,000줄이어야 합니다.</value>
+  </data>
+  <data name="AppearanceSelectionLabel" xml:space="preserve">
+    <value>선택 영역</value>
+  </data>
+  <data name="AppearanceSetBackgroundOpacityLabel" xml:space="preserve">
+    <value>배경 불투명도 설정</value>
+  </data>
+  <data name="AppearanceSettingsText" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="AppearanceShowDesktopThroughWindowsDescription" xml:space="preserve">
+    <value>창의 사이드바와 제목 표시줄을 통해 데스크톱 배경이 비치도록 합니다.</value>
+  </data>
+  <data name="AppearanceShowTabBarLabel" xml:space="preserve">
+    <value>탭 막대 표시</value>
+  </data>
+  <data name="AppearanceShowWorkspacesPanelLabel" xml:space="preserve">
+    <value>작업 공간 패널 표시</value>
+  </data>
+  <data name="AppearanceSizeLabel" xml:space="preserve">
+    <value>크기</value>
+  </data>
+  <data name="AppearanceSourceLabel" xml:space="preserve">
+    <value>원본</value>
+  </data>
+  <data name="AppearanceSpaciousButton" xml:space="preserve">
+    <value>넓게</value>
+  </data>
+  <data name="AppearanceSpaciousDensityAccessibleName" xml:space="preserve">
+    <value>넓은 밀도</value>
+  </data>
+  <data name="AppearanceSystemText" xml:space="preserve">
+    <value>시스템</value>
+  </data>
+  <data name="AppearanceTabPlacementLabel" xml:space="preserve">
+    <value>탭 위치</value>
+  </data>
+  <data name="AppearanceTabStripBottomAccessibleName" xml:space="preserve">
+    <value>하단 탭 막대</value>
+  </data>
+  <data name="AppearanceTabStripOnLeftAccessibleName" xml:space="preserve">
+    <value>왼쪽 탭 막대</value>
+  </data>
+  <data name="AppearanceTabStripOnRightAccessibleName" xml:space="preserve">
+    <value>오른쪽 탭 막대</value>
+  </data>
+  <data name="AppearanceTabStripTopAccessibleName" xml:space="preserve">
+    <value>상단 탭 막대</value>
+  </data>
+  <data name="AppearanceTabsWorkspacesHeading" xml:space="preserve">
+    <value>탭 및 작업 공간</value>
+  </data>
+  <data name="AppearanceTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>터미널 배경 색상</value>
+  </data>
+  <data name="AppearanceTerminalContrastStatusAccessibleName" xml:space="preserve">
+    <value>터미널 대비 상태</value>
+  </data>
+  <data name="AppearanceTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>터미널 커서 색상</value>
+  </data>
+  <data name="AppearanceTerminalFontFamilyAccessibleName" xml:space="preserve">
+    <value>터미널 글꼴</value>
+  </data>
+  <data name="AppearanceTerminalFontSizeAccessibleName" xml:space="preserve">
+    <value>터미널 글꼴 크기</value>
+  </data>
+  <data name="AppearanceTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>터미널 전경 색상</value>
+  </data>
+  <data name="AppearanceTerminalLineHeightAccessibleName" xml:space="preserve">
+    <value>터미널 줄 높이</value>
+  </data>
+  <data name="AppearanceTerminalPaletteHeading" xml:space="preserve">
+    <value>터미널 팔레트</value>
+  </data>
+  <data name="AppearanceTerminalProfilesTypefaceSizeDescription" xml:space="preserve">
+    <value>터미널 프로필의 서체, 크기 및 줄 높이입니다.</value>
+  </data>
+  <data name="AppearanceTerminalSaveFailed" xml:space="preserve">
+    <value>터미널 모양을 저장할 수 없습니다.</value>
+  </data>
+  <data name="AppearanceTerminalSaveRefused" xml:space="preserve">
+    <value>Asura가 터미널 모양을 저장하지 못했습니다. 글꼴, 크기 및 색상을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="AppearanceTerminalSavesAutomatically" xml:space="preserve">
+    <value>터미널 모양은 자동으로 저장됩니다. 되돌리기를 누르면 이 페이지를 열었을 때의 팔레트와 글꼴로 복원됩니다.</value>
+  </data>
+  <data name="AppearanceTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>터미널 선택 영역 색상</value>
+  </data>
+  <data name="AppearanceTextScaleFollowHost" xml:space="preserve">
+    <value>호스트 따르기</value>
+  </data>
+  <data name="AppearanceTextSizeRange" xml:space="preserve">
+    <value>텍스트 크기는 50%에서 400% 사이여야 합니다.</value>
+  </data>
+  <data name="AppearanceTextSizeSummary" xml:space="preserve">
+    <value>텍스트 크기: {size}</value>
+  </data>
+  <data name="AppearanceThemeFileType" xml:space="preserve">
+    <value>Asura 모양 테마</value>
+  </data>
+  <data name="AppearanceThemeHeading" xml:space="preserve">
+    <value>테마</value>
+  </data>
+  <data name="AppearanceTopText" xml:space="preserve">
+    <value>상단</value>
+  </data>
+  <data name="AppearanceTranslucencyLabel" xml:space="preserve">
+    <value>반투명도</value>
+  </data>
+  <data name="AppearanceTranslucentTerminalBackgroundLabel" xml:space="preserve">
+    <value>반투명 터미널 배경</value>
+  </data>
+  <data name="AppearanceTryAgainButton" xml:space="preserve">
+    <value>다시 시도</value>
+  </data>
+  <data name="AppearanceTypographyHeading" xml:space="preserve">
+    <value>타이포그래피</value>
+  </data>
+  <data name="AppearanceUsePaletteAccessibleName" xml:space="preserve">
+    <value>{name} 팔레트 사용</value>
+  </data>
+  <data name="AppearanceWhereInterfaceAccentComesDescription" xml:space="preserve">
+    <value>인터페이스 강조 색상의 출처입니다.</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription" xml:space="preserve">
+    <value>탭 막대 위치 및 작업 공간 패널 배치 방식입니다.</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription2" xml:space="preserve">
+    <value>탭 막대 위치</value>
+  </data>
+  <data name="AppearanceWhichEdgeWorkspacesPanelDescription" xml:space="preserve">
+    <value>작업 공간 패널을 배치할 가장자리</value>
+  </data>
+  <data name="AppearanceWhichSystemsLookMatchDescription" xml:space="preserve">
+    <value>창 컨트롤, 모서리 반경 및 밀도에서 맞출 시스템 스타일입니다.</value>
+  </data>
+  <data name="AppearanceWindowCornersDensityInterfaceBehaviorDescription" xml:space="preserve">
+    <value>창 모서리, 밀도 및 인터페이스 동작입니다.</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnLeftAccessibleName" xml:space="preserve">
+    <value>왼쪽의 작업 공간 패널</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnRightAccessibleName" xml:space="preserve">
+    <value>오른쪽의 작업 공간 패널</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelPlacementLabel" xml:space="preserve">
+    <value>작업 공간 패널 위치</value>
+  </data>
+  <data name="ArtifactCount" xml:space="preserve">
+    <value>{count, plural, other {아티팩트 #개}}</value>
+  </data>
+  <data name="BrowserAddBrowserProfileAccessibleName" xml:space="preserve">
+    <value>브라우저 프로필 추가</value>
+  </data>
+  <data name="BrowserAddPersistentBrowserProfileAccessibleName" xml:space="preserve">
+    <value>영구 브라우저 프로필 추가</value>
+  </data>
+  <data name="BrowserAddPersistentButton" xml:space="preserve">
+    <value>영구 프로필 추가</value>
+  </data>
+  <data name="BrowserAddPrivateButton" xml:space="preserve">
+    <value>비공개 프로필 추가</value>
+  </data>
+  <data name="BrowserAddPrivateSessionBrowserProfileAccessibleName" xml:space="preserve">
+    <value>비공개 세션 브라우저 프로필 추가</value>
+  </data>
+  <data name="BrowserAddProfileTooltip" xml:space="preserve">
+    <value>프로필 추가…</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationHostAccessibleName" xml:space="preserve">
+    <value>브라우저 HTTP 인증 호스트</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationNetworkRouteAccessibleName" xml:space="preserve">
+    <value>브라우저 HTTP 인증 네트워크 경로</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPasswordAccessibleName" xml:space="preserve">
+    <value>브라우저 HTTP 인증 비밀번호</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPortAccessibleName" xml:space="preserve">
+    <value>브라우저 HTTP 인증 포트</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationProtocolAccessibleName" xml:space="preserve">
+    <value>브라우저 HTTP 인증 프로토콜</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationRealmAccessibleName" xml:space="preserve">
+    <value>브라우저 HTTP 인증 Realm</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationSchemeAccessibleName" xml:space="preserve">
+    <value>브라우저 HTTP 인증 방식</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationUsernameAccessibleName" xml:space="preserve">
+    <value>브라우저 HTTP 인증 사용자 이름</value>
+  </data>
+  <data name="BrowserBrowsingDataHeading" xml:space="preserve">
+    <value>브라우징 데이터</value>
+  </data>
+  <data name="BrowserCancelBrowserProfileClearingAccessibleName" xml:space="preserve">
+    <value>브라우저 프로필 지우기 취소</value>
+  </data>
+  <data name="BrowserClearCookiesButton" xml:space="preserve">
+    <value>쿠키 지우기</value>
+  </data>
+  <data name="BrowserClearCookiesHTTPAuthenticationDescription" xml:space="preserve">
+    <value>선택한 프로필의 쿠키 또는 HTTP 인증만 개별적으로 지웁니다. 모든 데이터를 재설정하려면 먼저 해당 프로필을 사용하는 모든 브라우저 패널을 닫으세요. 다운로드는 차단되며, 지우기 작업은 사용자 개인 파일에 영향을 주지 않습니다.</value>
+  </data>
+  <data name="BrowserClearCookiesSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>선택한 브라우저 프로필의 쿠키 지우기</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationButton" xml:space="preserve">
+    <value>HTTP 인증 지우기</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationSelectedAccessibleName" xml:space="preserve">
+    <value>선택한 브라우저 프로필의 HTTP 인증 지우기</value>
+  </data>
+  <data name="BrowserConnectThroughLabel" xml:space="preserve">
+    <value>연결 경로</value>
+  </data>
+  <data name="BrowserDefaultBrowserProfileSharingAccessibleName" xml:space="preserve">
+    <value>기본 브라우저 프로필 공유</value>
+  </data>
+  <data name="BrowserDefaultNamedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>기본 명명된 브라우저 프로필</value>
+  </data>
+  <data name="BrowserDefaultNamedProfileLabel" xml:space="preserve">
+    <value>기본 명명된 프로필</value>
+  </data>
+  <data name="BrowserDefaultProfileSharingLabel" xml:space="preserve">
+    <value>기본 프로필 공유</value>
+  </data>
+  <data name="BrowserDefaultsHeading" xml:space="preserve">
+    <value>기본값</value>
+  </data>
+  <data name="BrowserDeleteMenuItem" xml:space="preserve">
+    <value>삭제…</value>
+  </data>
+  <data name="BrowserDeleteProfileTooltip" xml:space="preserve">
+    <value>프로필 삭제…</value>
+  </data>
+  <data name="BrowserDeleteSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>선택한 브라우저 프로필 삭제</value>
+  </data>
+  <data name="BrowserDetachButton" xml:space="preserve">
+    <value>연결 해제</value>
+  </data>
+  <data name="BrowserDetachSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>선택한 브라우저 프로필의 HTTP 인증 연결 해제</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationDetail" xml:space="preserve">
+    <value>이 브라우저 프로필에 입력한 HTTP 인증 정보가 저장되지 않았습니다. 변경 사항을 취소하면 프로필의 기존 인증 정보가 유지됩니다.</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationHeading" xml:space="preserve">
+    <value>HTTP 인증 변경 사항을 취소할까요?</value>
+  </data>
+  <data name="BrowserDiscardedWhenPanelClosesTooltip" xml:space="preserve">
+    <value>패널이 닫힐 때 삭제됨</value>
+  </data>
+  <data name="BrowserEnableProfileAccessibleName" xml:space="preserve">
+    <value>브라우저 프로필 {name} 활성화</value>
+  </data>
+  <data name="BrowserHTTPAuthenticationHeading" xml:space="preserve">
+    <value>HTTP 인증</value>
+  </data>
+  <data name="BrowserHttpAuthenticationDescription" xml:space="preserve">
+    <value>선택한 프로필에 대해 지정된 경로로 접속한 단일 사이트의 Basic 또는 Digest 로그인 요청에 응답합니다. 비밀번호는 {store}에 보관됩니다.</value>
+  </data>
+  <data name="BrowserKeptBetweenRunsEncryptedTooltip" xml:space="preserve">
+    <value>실행 간에 유지되며 Asura 종료 시 암호화됨</value>
+  </data>
+  <data name="BrowserLeavePasswordEmptyKeepText" xml:space="preserve">
+    <value>저장된 비밀번호를 유지하려면 비밀번호를 비워 두세요. 기본 제공 프로필에는 인증 정보를 저장할 수 없습니다. 열려 있는 브라우저 패널은 닫힐 때까지 시작 시점의 프로필 설정을 유지합니다.</value>
+  </data>
+  <data name="BrowserManageBrowserProfilesPersistentDescription" xml:space="preserve">
+    <value>브라우저 프로필을 관리합니다. 영구 프로필은 실행 간에 쿠키, 사이트 저장소, 캐시 및 방문 기록을 암호화된 저장소에 보관합니다. 권한 요청과 다운로드는 차단됩니다.</value>
+  </data>
+  <data name="BrowserNamedBrowserProfilesAccessibleName" xml:space="preserve">
+    <value>명명된 브라우저 프로필</value>
+  </data>
+  <data name="BrowserNamedProfilesHeading" xml:space="preserve">
+    <value>명명된 프로필</value>
+  </data>
+  <data name="BrowserNewBrowserProfileNameAccessibleName" xml:space="preserve">
+    <value>새 브라우저 프로필 이름</value>
+  </data>
+  <data name="BrowserNewProfileNameWatermark" xml:space="preserve">
+    <value>새 프로필 이름</value>
+  </data>
+  <data name="BrowserOperationsWatermark" xml:space="preserve">
+    <value>운영</value>
+  </data>
+  <data name="BrowserPersistentProfilesEncryptedWhenDescription" xml:space="preserve">
+    <value>영구 프로필은 Asura를 종료할 때 암호화되며 다음에 열 때 복원됩니다. 비공개 프로필은 패널이 닫힐 때 삭제됩니다. 아래에서 프로필을 선택하여 인증 및 저장된 데이터를 관리하세요.</value>
+  </data>
+  <data name="BrowserPersistentProfilesKeepCookiesDescription" xml:space="preserve">
+    <value>영구 프로필은 실행 간에 쿠키, 사이트 저장소, 캐시 및 방문 기록을 암호화된 저장소에 보관합니다. 권한 요청과 다운로드는 차단됩니다.</value>
+  </data>
+  <data name="BrowserProfileNameLabel" xml:space="preserve">
+    <value>프로필 이름</value>
+  </data>
+  <data name="BrowserProtocolLabel" xml:space="preserve">
+    <value>프로토콜</value>
+  </data>
+  <data name="BrowserRealmOptionalLabel" xml:space="preserve">
+    <value>Realm(선택 사항)</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingLeaveHelpText" xml:space="preserve">
+    <value>연결 시 필수이며, 저장된 비밀번호를 유지하려면 비워 두세요.</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingWatermark" xml:space="preserve">
+    <value>연결 시 필수</value>
+  </data>
+  <data name="BrowserResetAllDataButton" xml:space="preserve">
+    <value>모든 데이터 재설정</value>
+  </data>
+  <data name="BrowserResetAllDataSelectedAccessibleName" xml:space="preserve">
+    <value>선택한 브라우저 프로필의 모든 데이터 재설정</value>
+  </data>
+  <data name="BrowserSaveAuthenticationButton" xml:space="preserve">
+    <value>인증 저장</value>
+  </data>
+  <data name="BrowserSaveSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>선택한 브라우저 프로필 HTTP 인증 저장</value>
+  </data>
+  <data name="BrowserSavedDataLabel" xml:space="preserve">
+    <value>저장된 데이터</value>
+  </data>
+  <data name="BrowserSchemeLabel" xml:space="preserve">
+    <value>인증 방식</value>
+  </data>
+  <data name="BrowserUsedNewBrowserPanelsDescription" xml:space="preserve">
+    <value>새 브라우저 패널에서 사용됩니다. 꺼져 있거나 없는 경우 다른 프로필을 대신 사용하지 않고 해당 상태를 표시합니다.</value>
+  </data>
+  <data name="BrowserWhetherBrowserPanelsUseDescription" xml:space="preserve">
+    <value>기본 제공 ‘기본’ 프로필을 사용하는 브라우저 패널이 작업 공간 간에 단일 세션을 공유할지, 각 작업 공간별로 세션을 유지할지 설정합니다.</value>
+  </data>
+  <data name="ClearedSnapshots" xml:space="preserve">
+    <value>{count, plural, other {스냅샷 #개를 지웠습니다.}}</value>
+  </data>
+  <data name="ConflictCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {충돌 없음} other {충돌 #개}}</value>
+  </data>
+  <data name="ConnectionsAddConnectionAccessibleName" xml:space="preserve">
+    <value>연결 추가</value>
+  </data>
+  <data name="ConnectionsAddConnectionReachServerDescription" xml:space="preserve">
+    <value>서버, 클러스터, 데이터베이스 또는 원격 파일에 접속하기 위한 연결을 추가하세요.</value>
+  </data>
+  <data name="ConnectionsAddConnectionTooltip" xml:space="preserve">
+    <value>연결 추가…</value>
+  </data>
+  <data name="ConnectionsCredentialsStayIn" xml:space="preserve">
+    <value>저장된 연결의 자격 증명은 {store}에 보관됩니다.</value>
+  </data>
+  <data name="ConnectionsDeleteConnectionTooltip" xml:space="preserve">
+    <value>연결 삭제</value>
+  </data>
+  <data name="ConnectionsDeleteSelectedConnectionAccessibleName" xml:space="preserve">
+    <value>선택한 연결 삭제</value>
+  </data>
+  <data name="ConnectionsEditConnectionAccessibleName" xml:space="preserve">
+    <value>연결 {name} 편집</value>
+  </data>
+  <data name="ConnectionsFilterConnectionsWatermark" xml:space="preserve">
+    <value>연결 필터링</value>
+  </data>
+  <data name="ConnectionsFilterSavedConnectionsAccessibleName" xml:space="preserve">
+    <value>저장된 연결 필터링</value>
+  </data>
+  <data name="ConnectionsManageSavedTerminalFileDescription" xml:space="preserve">
+    <value>저장된 터미널, 파일, 데이터베이스 및 Kubernetes 연결을 관리합니다.</value>
+  </data>
+  <data name="ConnectionsMoveWorkspaceMenuItem" xml:space="preserve">
+    <value>작업 공간으로 이동</value>
+  </data>
+  <data name="ConnectionsNoMatchesHeading" xml:space="preserve">
+    <value>일치하는 항목 없음</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionMatchesFilterDescription" xml:space="preserve">
+    <value>필터와 일치하는 저장된 연결이 없습니다.</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionsHeading" xml:space="preserve">
+    <value>저장된 연결 없음</value>
+  </data>
+  <data name="ConnectionsSavedConnectionsHeading" xml:space="preserve">
+    <value>저장된 연결</value>
+  </data>
+  <data name="ConnectionsSharedAllWorkspacesAnyDescription" xml:space="preserve">
+    <value>모든 작업 공간에서 공유됨: 어떤 작업 공간에서든 탭이나 패널로 열 수 있습니다.</value>
+  </data>
+  <data name="ConnectionsTheseKeepConnectionsOnlyDescription" xml:space="preserve">
+    <value>이 작업 공간들은 고유한 연결을 유지합니다. 확인하려면 작업 공간 설정을 여세요.</value>
+  </data>
+  <data name="ConnectionsWorkspacesTheirOwnConnectionsLabel" xml:space="preserve">
+    <value>고유 연결을 사용하는 작업 공간</value>
+  </data>
+  <data name="DataCurrentSessionHistoryPrivacyAccessibleName" xml:space="preserve">
+    <value>현재 세션 기록 개인정보 보호</value>
+  </data>
+  <data name="DataExportSupportInformationWithoutDescription" xml:space="preserve">
+    <value>터미널 내용, 명령어, 자격 증명 또는 환경 변수 값을 제외하고 지원 정보를 내보냅니다.</value>
+  </data>
+  <data name="DataGettingStartedLocalPrivacyLabel" xml:space="preserve">
+    <value>시작하기 및 로컬 개인정보 보호</value>
+  </data>
+  <data name="DataOpenSessionHistoryPrivacyControlsAccessibleName" xml:space="preserve">
+    <value>세션 기록 개인정보 보호 제어 열기</value>
+  </data>
+  <data name="DataReviewGettingStartedSetupAccessibleName" xml:space="preserve">
+    <value>시작 설정 검토</value>
+  </data>
+  <data name="DataReviewSetupButton" xml:space="preserve">
+    <value>설정 검토…</value>
+  </data>
+  <data name="DataReviewSetupImportExportDescription" xml:space="preserve">
+    <value>설정을 검토하고, 설정을 가져오거나 내보내며, 세션 기록 보관을 관리합니다.</value>
+  </data>
+  <data name="DataSessionHistoryButton" xml:space="preserve">
+    <value>세션 기록</value>
+  </data>
+  <data name="DataSetupPrivacyHeading" xml:space="preserve">
+    <value>설정 및 개인정보 보호</value>
+  </data>
+  <data name="DiagnosticsActionUnavailable" xml:space="preserve">
+    <value>이 컴퓨터에서는 사용할 수 없습니다.</value>
+  </data>
+  <data name="DiagnosticsBundleActionCanceled" xml:space="preserve">
+    <value>번들 작업이 취소되었습니다.</value>
+  </data>
+  <data name="DiagnosticsBundleCreated" xml:space="preserve">
+    <value>진단 번들({name})이 생성되었습니다.</value>
+  </data>
+  <data name="DiagnosticsBundleFileType" xml:space="preserve">
+    <value>Asura 진단 번들</value>
+  </data>
+  <data name="DiagnosticsCancelDiagnosticsExportAccessibleName" xml:space="preserve">
+    <value>진단 내보내기 취소</value>
+  </data>
+  <data name="DiagnosticsChooseDetailMessage" xml:space="preserve">
+    <value>포함할 수 있는 진단 세부 정보의 수준을 선택하세요. 비밀 정보 필터링은 항상 적용됩니다.</value>
+  </data>
+  <data name="DiagnosticsCollecting" xml:space="preserve">
+    <value>선택한 진단 정보를 수집하는 중입니다.</value>
+  </data>
+  <data name="DiagnosticsCompleteSaveDialog" xml:space="preserve">
+    <value>계속하려면 시스템 저장 대화 상자를 완료하거나 닫으세요.</value>
+  </data>
+  <data name="DiagnosticsCreateBundleButton" xml:space="preserve">
+    <value>번들 생성…</value>
+  </data>
+  <data name="DiagnosticsCreateDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>진단 번들 생성</value>
+  </data>
+  <data name="DiagnosticsCreateFailed" xml:space="preserve">
+    <value>Asura가 진단 파일을 생성하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="DiagnosticsCreateFailedNothingShared" xml:space="preserve">
+    <value>Asura가 진단 파일을 생성하지 못했습니다. 공유된 진단 세부 정보가 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="DiagnosticsCreateSupportArchiveAfterDescription" xml:space="preserve">
+    <value>포함된 내용을 확인한 후 지원 아카이브를 생성합니다.</value>
+  </data>
+  <data name="DiagnosticsDestinationUnavailable" xml:space="preserve">
+    <value>선택한 진단 저장 대상을 사용할 수 없거나 쓸 수 없습니다.</value>
+  </data>
+  <data name="DiagnosticsDiagnosticDetailLabel" xml:space="preserve">
+    <value>진단 세부 수준</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsBundleHeading" xml:space="preserve">
+    <value>진단 번들</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsDetailRedactionLevelAccessibleName" xml:space="preserve">
+    <value>진단 세부 정보 및 마스킹 수준</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsExportProgressAccessibleName" xml:space="preserve">
+    <value>진단 내보내기 진행률</value>
+  </data>
+  <data name="DiagnosticsExportCanceled" xml:space="preserve">
+    <value>진단 내보내기가 취소되었습니다.</value>
+  </data>
+  <data name="DiagnosticsExportDialogTitle" xml:space="preserve">
+    <value>진단 내보내기</value>
+  </data>
+  <data name="DiagnosticsFullDescription" xml:space="preserve">
+    <value>허용되는 애플리케이션 로그와 충돌 보고서를 추가하며, 필수 비밀 정보 필터링이 계속 적용됩니다.</value>
+  </data>
+  <data name="DiagnosticsFullOption" xml:space="preserve">
+    <value>전체 진단</value>
+  </data>
+  <data name="DiagnosticsInvalidRequest" xml:space="preserve">
+    <value>진단 원본에서 잘못된 내보내기 요청을 생성했습니다.</value>
+  </data>
+  <data name="DiagnosticsLastExportedBundleHeading" xml:space="preserve">
+    <value>마지막으로 내보낸 번들</value>
+  </data>
+  <data name="DiagnosticsOpenLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>마지막 진단 번들 열기</value>
+  </data>
+  <data name="DiagnosticsOpenedBundle" xml:space="preserve">
+    <value>마지막 진단 번들을 열었습니다.</value>
+  </data>
+  <data name="DiagnosticsReceiptSummary" xml:space="preserve">
+    <value>{artifacts} · {size} 아카이브</value>
+  </data>
+  <data name="DiagnosticsRevealLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>파일 관리자에서 마지막 진단 번들 표시</value>
+  </data>
+  <data name="DiagnosticsRevealedBundle" xml:space="preserve">
+    <value>파일 관리자에서 마지막 진단 번들을 표시했습니다.</value>
+  </data>
+  <data name="DiagnosticsSafeOnlyMessage" xml:space="preserve">
+    <value>이 설치 버전은 안전 요약 내보내기만 지원합니다. 비밀 정보 필터링은 항상 적용됩니다.</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryDescription" xml:space="preserve">
+    <value>최소한의 진단 세부 정보로 구성 요소 상태 및 성능 요약을 내보냅니다.</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryOption" xml:space="preserve">
+    <value>안전 요약</value>
+  </data>
+  <data name="DiagnosticsSecretsNeverIncludedTitle" xml:space="preserve">
+    <value>비밀 정보는 절대 포함되지 않습니다</value>
+  </data>
+  <data name="DiagnosticsShowFailed" xml:space="preserve">
+    <value>Asura가 진단 파일을 표시하지 못했습니다. 선택한 폴더에서 직접 확인하세요.</value>
+  </data>
+  <data name="DiagnosticsShowFolderButton" xml:space="preserve">
+    <value>폴더에서 보기</value>
+  </data>
+  <data name="DiagnosticsStatusAccessibleName" xml:space="preserve">
+    <value>진단 내보내기 상태</value>
+  </data>
+  <data name="DiagnosticsStatusCanceled" xml:space="preserve">
+    <value>취소됨</value>
+  </data>
+  <data name="DiagnosticsStatusChoosing" xml:space="preserve">
+    <value>선택 중</value>
+  </data>
+  <data name="DiagnosticsStatusCollecting" xml:space="preserve">
+    <value>수집 중</value>
+  </data>
+  <data name="DiagnosticsStatusCreated" xml:space="preserve">
+    <value>생성됨</value>
+  </data>
+  <data name="DiagnosticsStatusError" xml:space="preserve">
+    <value>오류</value>
+  </data>
+  <data name="DiagnosticsStatusExporting" xml:space="preserve">
+    <value>내보내는 중</value>
+  </data>
+  <data name="DiagnosticsStatusWithMessageAccessibleName" xml:space="preserve">
+    <value>진단 내보내기 상태: {message}</value>
+  </data>
+  <data name="DiagnosticsTerminalContentsCommandsCredentialsFootnote" xml:space="preserve">
+    <value>터미널 내용, 명령어, 자격 증명, 환경 변수 값 및 기타 비밀 정보는 번들에 추가되지 않습니다.</value>
+  </data>
+  <data name="DiagnosticsTooLarge" xml:space="preserve">
+    <value>선택한 진단 정보가 안전 내보내기 크기 제한을 초과합니다.</value>
+  </data>
+  <data name="DiagnosticsUnsafeContent" xml:space="preserve">
+    <value>진단 정보가 필수 안전 검토를 통과하지 못해 내보내기가 중지되었습니다.</value>
+  </data>
+  <data name="DiagnosticsWritingBundle" xml:space="preserve">
+    <value>진단 번들을 검토하고 기록하는 중입니다.</value>
+  </data>
+  <data name="ExportSessionHistoryTitle" xml:space="preserve">
+    <value>{count, plural, other {세션 기록 내보내기 (세션 #개)}}</value>
+  </data>
+  <data name="FailedSequenceBehaviorDiscardAndShowHint" xml:space="preserve">
+    <value>무시하고 힌트 표시</value>
+  </data>
+  <data name="FailedSequenceBehaviorPassThrough" xml:space="preserve">
+    <value>그대로 전달</value>
+  </data>
+  <data name="FileCount" xml:space="preserve">
+    <value>{count, plural, other {파일 #개}}</value>
+  </data>
+  <data name="FilesAutoLoadPreviewThresholdMegabytesAccessibleName" xml:space="preserve">
+    <value>자동 미리 보기 로드 임계값(MB)</value>
+  </data>
+  <data name="FilesAutoLoadPreviewsUpLabel" xml:space="preserve">
+    <value>미리 보기 자동 로드 최대 크기</value>
+  </data>
+  <data name="FilesChooseHowRemoteFilesDescription" xml:space="preserve">
+    <value>원격 파일을 미리 보고 캐시하는 방법을 선택합니다. 파일 연결은 연결 페이지에 있습니다.</value>
+  </data>
+  <data name="FilesClearCacheButton" xml:space="preserve">
+    <value>캐시 지우기</value>
+  </data>
+  <data name="FilesClearPreviewCacheAccessibleName" xml:space="preserve">
+    <value>미리보기 캐시 지우기</value>
+  </data>
+  <data name="FilesKeepDownloadedPreviewsBetweenRunsLabel" xml:space="preserve">
+    <value>실행 간 다운로드한 미리보기 유지</value>
+  </data>
+  <data name="FilesMBText" xml:space="preserve">
+    <value>MB</value>
+  </data>
+  <data name="FilesMostDiskPreviewCacheDescription" xml:space="preserve">
+    <value>미리보기 캐시가 사용할 수 있는 최대 디스크 공간입니다. 공간이 가득 차면 가장 오래전에 본 사본부터 제거됩니다. 이는 캐시 크기만 제한하며 미리보기를 막지는 않습니다.</value>
+  </data>
+  <data name="FilesPreviewCacheLabel" xml:space="preserve">
+    <value>미리보기 캐시</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitLabel" xml:space="preserve">
+    <value>미리보기 캐시 크기 제한</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitMegabytesAccessibleName" xml:space="preserve">
+    <value>미리보기 캐시 크기 제한(MB)</value>
+  </data>
+  <data name="FilesRemotePreviewsHeading" xml:space="preserve">
+    <value>원격 미리보기</value>
+  </data>
+  <data name="FilesSelectingRemoteFileDownloadsDescription" xml:space="preserve">
+    <value>원격 파일을 선택하면 미리보기를 위해 다운로드합니다. 이 크기 이하의 파일은 선택하는 즉시 가져오고, 더 큰 파일은 대신 다운로드 동작을 표시하므로 목록을 스크롤할 때 원하지 않는 대역폭을 소모하지 않습니다. 로컬 파일은 영향을 받지 않으며 아무것도 다운로드되지 않습니다.</value>
+  </data>
+  <data name="FilesWhenOnDownloadedFilesDescription" xml:space="preserve">
+    <value>켜면 다운로드한 파일이 디스크에 유지되므로 재시작 후에도 다시 열 때 즉시 표시됩니다. 끄면 미리보기는 Asura가 실행되는 동안에만 메모리나 암호화된 파일에 보관되며 종료 시 삭제됩니다. Asura가 예기치 않게 종료되어 남은 사본은 읽을 수 없습니다.</value>
+  </data>
+  <data name="FormatSample" xml:space="preserve">
+    <value>{date} · {time} · {number} · {size}</value>
+  </data>
+  <data name="FormatSampleName" xml:space="preserve">
+    <value>서식 예시</value>
+  </data>
+  <data name="IconPickerAllText" xml:space="preserve">
+    <value>모두</value>
+  </data>
+  <data name="IconPickerFilterIconsWatermark" xml:space="preserve">
+    <value>아이콘 필터링</value>
+  </data>
+  <data name="IconPickerIconCount" xml:space="preserve">
+    <value>{count, plural, other {아이콘 #개}}</value>
+  </data>
+  <data name="IconPickerNoMatches" xml:space="preserve">
+    <value>검색과 일치하는 아이콘이 없습니다.</value>
+  </data>
+  <data name="IconPickerPickOrNarrow" xml:space="preserve">
+    <value>하나를 선택하거나 검색 범위를 좁혀 보세요.</value>
+  </data>
+  <data name="IconPickerSearchForMore" xml:space="preserve">
+    <value>나머지 아이콘을 찾으려면 검색하세요.</value>
+  </data>
+  <data name="IconPickerShowEveryIconTooltip" xml:space="preserve">
+    <value>모든 아이콘 보기</value>
+  </data>
+  <data name="KeybindingConflictsBeforeSave" xml:space="preserve">
+    <value>{count, plural, other {저장하기 전에 단축키 충돌 #건을 해결하세요. {issues}}}</value>
+  </data>
+  <data name="KeymapIssueExactBinding" xml:space="preserve">
+    <value>“{shortcut}” 단축키가 {contexts}에서 중복 할당되었습니다.</value>
+  </data>
+  <data name="KeymapIssueMenuShortcut" xml:space="preserve">
+    <value>“{shortcut}” 단축키는 {owner} 메뉴 단축키이므로 이 명령 대신 메뉴가 실행됩니다.</value>
+  </data>
+  <data name="KeymapIssueOverlappingContexts" xml:space="preserve">
+    <value>“{shortcut}” 단축키는 동시에 활성화될 수 있는 컨텍스트에서 모호합니다.</value>
+  </data>
+  <data name="KeymapIssuePrefixCollision" xml:space="preserve">
+    <value>컨텍스트가 겹치는 동안에는 “{first}” 및 “{second}” 단축키를 동시에 처리할 수 없습니다.</value>
+  </data>
+  <data name="KeymapIssueShadowedBinding" xml:space="preserve">
+    <value>두 컨텍스트가 모두 활성화되면 우선순위가 낮은 컨텍스트의 “{shortcut}” 단축키가 가려집니다.</value>
+  </data>
+  <data name="KeymapIssueSystemShortcut" xml:space="preserve">
+    <value>“{shortcut}” 단축키는 macOS에서 '{owner}' 용도로 예약되어 있어 Asura에 전달되지 않습니다.</value>
+  </data>
+  <data name="KeymapIssueTerminalSequence" xml:space="preserve">
+    <value>터미널 단축키 “{shortcut}”에는 단일 키 입력만 포함해야 합니다. 다중 키 입력 시퀀스는 애플리케이션 키맵에서 사용할 수 있습니다.</value>
+  </data>
+  <data name="KeymapIssueUnknownCommand" xml:space="preserve">
+    <value>이 버전의 Asura에는 “{command}” 명령이 없습니다. 해당 단축키는 이후 버전을 위해 유지됩니다.</value>
+  </data>
+  <data name="KeymapIssueUnsupportedTerminalKey" xml:space="preserve">
+    <value>“{key}” 터미널 키는 모든 데스크톱 렌더러에서 지원되지는 않습니다.</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>언어</value>
+  </data>
+  <data name="LanguageRegionDescription" xml:space="preserve">
+    <value>Asura의 텍스트 언어와 날짜, 시간 및 숫자가 따르는 지역입니다.</value>
+  </data>
+  <data name="LanguageRegionHeading" xml:space="preserve">
+    <value>언어 및 지역</value>
+  </data>
+  <data name="NavAILabel" xml:space="preserve">
+    <value>AI</value>
+  </data>
+  <data name="NavAboutLabel" xml:space="preserve">
+    <value>정보</value>
+  </data>
+  <data name="NavAppearanceLabel" xml:space="preserve">
+    <value>화면 모양</value>
+  </data>
+  <data name="NavBackToAccessibleName" xml:space="preserve">
+    <value>{page}(으)로 돌아가기</value>
+  </data>
+  <data name="NavBackToTooltip" xml:space="preserve">
+    <value>{page}(으)로 돌아가기 (⌘[)</value>
+  </data>
+  <data name="NavBackTooltip" xml:space="preserve">
+    <value>뒤로 (⌘[)</value>
+  </data>
+  <data name="NavBrowserLabel" xml:space="preserve">
+    <value>브라우저</value>
+  </data>
+  <data name="NavConnectionsLabel" xml:space="preserve">
+    <value>연결</value>
+  </data>
+  <data name="NavDataDiagnosticsLabel" xml:space="preserve">
+    <value>데이터 및 진단</value>
+  </data>
+  <data name="NavFilesTransfersLabel" xml:space="preserve">
+    <value>파일 및 전송</value>
+  </data>
+  <data name="NavForwardAccessibleName" xml:space="preserve">
+    <value>앞으로</value>
+  </data>
+  <data name="NavForwardToTooltip" xml:space="preserve">
+    <value>{page}(으)로 앞으로 이동 (⌘])</value>
+  </data>
+  <data name="NavForwardTooltip" xml:space="preserve">
+    <value>앞으로 (⌘])</value>
+  </data>
+  <data name="NavGeneralText" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="NavKeyboardShortcutsLabel" xml:space="preserve">
+    <value>키보드 단축키</value>
+  </data>
+  <data name="NavNetworkingLabel" xml:space="preserve">
+    <value>네트워킹</value>
+  </data>
+  <data name="NavNoResultsOnPageText" xml:space="preserve">
+    <value>이 페이지에 결과 없음</value>
+  </data>
+  <data name="NavNoResultsText" xml:space="preserve">
+    <value>결과 없음</value>
+  </data>
+  <data name="NavNotificationsLabel" xml:space="preserve">
+    <value>알림</value>
+  </data>
+  <data name="NavPanelsText" xml:space="preserve">
+    <value>패널</value>
+  </data>
+  <data name="NavQuickTerminalLabel" xml:space="preserve">
+    <value>빠른 터미널</value>
+  </data>
+  <data name="NavSearchSettingsAccessibleName" xml:space="preserve">
+    <value>설정 검색</value>
+  </data>
+  <data name="NavSecuritySecretsLabel" xml:space="preserve">
+    <value>보안 및 보안 비밀</value>
+  </data>
+  <data name="NavSettingsPagesAccessibleName" xml:space="preserve">
+    <value>설정 페이지</value>
+  </data>
+  <data name="NavSharedAllWorkspacesText" xml:space="preserve">
+    <value>모든 작업 공간에서 공유</value>
+  </data>
+  <data name="NavTerminalLabel" xml:space="preserve">
+    <value>터미널</value>
+  </data>
+  <data name="NavWorkspacesScreensLabel" xml:space="preserve">
+    <value>작업 공간 및 화면</value>
+  </data>
+  <data name="NetworkConnectionMovedToWorkspace" xml:space="preserve">
+    <value>이제 “{connection}” 연결이 “{workspace}” 작업 공간에 속합니다.</value>
+  </data>
+  <data name="NetworkConnectionNowShared" xml:space="preserve">
+    <value>이제 “{connection}” 연결이 모든 작업 공간에서 공유됩니다.</value>
+  </data>
+  <data name="NetworkCredentialReady" xml:space="preserve">
+    <value>{credential} 준비가 완료되었습니다. {store}에 저장하려면 경로를 저장하세요.</value>
+  </data>
+  <data name="NotificationsAgentCompletedBody" xml:space="preserve">
+    <value>에이전트가 작업을 완료했습니다.</value>
+  </data>
+  <data name="NotificationsAgentFailedBody" xml:space="preserve">
+    <value>에이전트 실행에 실패했습니다.</value>
+  </data>
+  <data name="NotificationsAgentRunFinishesFailsDescription" xml:space="preserve">
+    <value>패널이 보이지 않는 상태에서 에이전트 실행이 완료되거나 실패한 경우입니다.</value>
+  </data>
+  <data name="NotificationsAgentRunNotificationsAccessibleName" xml:space="preserve">
+    <value>에이전트 실행 알림</value>
+  </data>
+  <data name="NotificationsAgentRunsLabel" xml:space="preserve">
+    <value>에이전트 실행</value>
+  </data>
+  <data name="NotificationsAllowed" xml:space="preserve">
+    <value>허용됨</value>
+  </data>
+  <data name="NotificationsAsuraPostsSystemsNotificationDescription" xml:space="preserve">
+    <value>다른 앱에서 작업하는 동안 Asura가 시스템 알림 센터에 알림을 게시합니다. Asura가 활성 상태일 때는 배너 대신 패널, 탭 및 작업 공간에 주의 표시를 나타냅니다.</value>
+  </data>
+  <data name="NotificationsAuthorizedDetail" xml:space="preserve">
+    <value>시스템에서 Asura의 알림을 표시합니다. 알림 표시 방식은 시스템 설정에서 지정합니다.</value>
+  </data>
+  <data name="NotificationsBackgroundWorkBody" xml:space="preserve">
+    <value>“{workspace}” 작업 공간에서의 작업이 완료되었습니다.</value>
+  </data>
+  <data name="NotificationsBackgroundWorkTitle" xml:space="preserve">
+    <value>백그라운드 작업 완료됨</value>
+  </data>
+  <data name="NotificationsBellBody" xml:space="preserve">
+    <value>터미널에서 벨이 울렸습니다.</value>
+  </data>
+  <data name="NotificationsChooseWhatAsuraPostsDescription" xml:space="preserve">
+    <value>다른 앱에서 작업하는 동안 Asura가 시스템 알림 센터에 게시할 알림을 선택하세요. Asura가 활성 상태일 때는 배너 대신 패널, 탭 및 작업 공간에 주의 표시를 나타냅니다.</value>
+  </data>
+  <data name="NotificationsDefaultBody" xml:space="preserve">
+    <value>새 알림</value>
+  </data>
+  <data name="NotificationsDeniedDetail" xml:space="preserve">
+    <value>시스템 설정에서 Asura의 알림이 꺼져 있으므로 아래 소스는 모두 알림을 게시할 수 없습니다. Asura 내부의 주의 표시는 계속 나타납니다.</value>
+  </data>
+  <data name="NotificationsEachSourcePostsOnDescription" xml:space="preserve">
+    <value>각 소스는 개별적으로 알림을 게시합니다. 하나를 끄면 해당 배너는 중단되지만 Asura 내부의 주의 표시는 유지됩니다.</value>
+  </data>
+  <data name="NotificationsFileTransferFinishesFailsDescription" xml:space="preserve">
+    <value>파일 전송이 완료되거나 실패한 경우입니다.</value>
+  </data>
+  <data name="NotificationsFileTransferNotificationsAccessibleName" xml:space="preserve">
+    <value>파일 전송 알림</value>
+  </data>
+  <data name="NotificationsFileTransfersLabel" xml:space="preserve">
+    <value>파일 전송</value>
+  </data>
+  <data name="NotificationsNotDeterminedDetail" xml:space="preserve">
+    <value>Asura가 처음으로 알림을 보낼 때 시스템이 권한을 요청합니다.</value>
+  </data>
+  <data name="NotificationsNotYetAsked" xml:space="preserve">
+    <value>아직 요청하지 않음</value>
+  </data>
+  <data name="NotificationsNotificationsAsuraLabel" xml:space="preserve">
+    <value>Asura 알림</value>
+  </data>
+  <data name="NotificationsNotificationsProgramsSendTerminalDescription" xml:space="preserve">
+    <value>프로그램이 터미널에서 보내는 알림, 터미널 프로필이 시스템으로 보내는 벨 및 백그라운드 작업 공간에서 완료되는 작업입니다.</value>
+  </data>
+  <data name="NotificationsOpenNotificationSettingsAsuraAccessibleName" xml:space="preserve">
+    <value>시스템 설정에서 Asura 알림 설정 열기</value>
+  </data>
+  <data name="NotificationsSourcesHeading" xml:space="preserve">
+    <value>소스</value>
+  </data>
+  <data name="NotificationsSystemPermissionHeading" xml:space="preserve">
+    <value>시스템 권한</value>
+  </data>
+  <data name="NotificationsTerminalNotificationsAccessibleName" xml:space="preserve">
+    <value>터미널 알림</value>
+  </data>
+  <data name="NotificationsTransferCompletedBody" xml:space="preserve">
+    <value>파일 전송이 완료되었습니다.</value>
+  </data>
+  <data name="NotificationsTransferFailedBody" xml:space="preserve">
+    <value>파일 전송에 실패했습니다.</value>
+  </data>
+  <data name="NotificationsTurnedOff" xml:space="preserve">
+    <value>꺼짐</value>
+  </data>
+  <data name="NotificationsUnavailableDetail" xml:space="preserve">
+    <value>이 시스템에는 Asura가 알림을 게시할 수 있는 알림 센터가 없습니다. Asura 내부의 주의 표시는 계속 나타납니다.</value>
+  </data>
+  <data name="NotificationsUnknownDetail" xml:space="preserve">
+    <value>시스템에서 Asura의 알림 게시 허용 여부를 알 수 없습니다.</value>
+  </data>
+  <data name="OnboardingCheckFailed" xml:space="preserve">
+    <value>설정을 확인할 수 없습니다. 변경된 사항은 없습니다.</value>
+  </data>
+  <data name="OnboardingCheckingSetup" xml:space="preserve">
+    <value>설정을 확인하는 중…</value>
+  </data>
+  <data name="OnboardingCheckingShell" xml:space="preserve">
+    <value>기본 셸을 사용할 수 있는지 확인하는 중입니다.</value>
+  </data>
+  <data name="OnboardingCheckingState" xml:space="preserve">
+    <value>확인 중</value>
+  </data>
+  <data name="OnboardingCheckingVault" xml:space="preserve">
+    <value>보안 암호 저장소를 사용할 수 있는지 확인하는 중입니다.</value>
+  </data>
+  <data name="OnboardingLoadFailed" xml:space="preserve">
+    <value>설정 상태를 불러올 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="OnboardingNeedsAttention" xml:space="preserve">
+    <value>아래 항목 중 확인이 필요한 사항이 있지만, 런처는 계속 사용할 수 있습니다.</value>
+  </data>
+  <data name="OnboardingNoLocalTerminal" xml:space="preserve">
+    <value>설정된 로컬 터미널이 없습니다. '연결'에서 추가하세요.</value>
+  </data>
+  <data name="OnboardingNothingAccessed" xml:space="preserve">
+    <value>이 확인 과정 동안 열린 터미널이나 접근한 암호는 없습니다.</value>
+  </data>
+  <data name="OnboardingReviewIntroduction" xml:space="preserve">
+    <value>터미널과 보안 암호 저장소를 사용할 준비가 되었는지 확인하세요.</value>
+  </data>
+  <data name="OnboardingReviewTitle" xml:space="preserve">
+    <value>설정 확인</value>
+  </data>
+  <data name="OnboardingSaveStepFailed" xml:space="preserve">
+    <value>이 단계를 저장할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="OnboardingSaveStepFailedNothingChanged" xml:space="preserve">
+    <value>이 단계를 저장할 수 없습니다. 다른 변경 사항은 없습니다.</value>
+  </data>
+  <data name="OnboardingSaving" xml:space="preserve">
+    <value>저장 중…</value>
+  </data>
+  <data name="OnboardingSetupReady" xml:space="preserve">
+    <value>설정이 완료되었습니다.</value>
+  </data>
+  <data name="OnboardingShellAvailable" xml:space="preserve">
+    <value>기본 셸을 사용할 수 있습니다.</value>
+  </data>
+  <data name="OnboardingShellFailed" xml:space="preserve">
+    <value>{error} 수정하려면 '연결'을 여세요.</value>
+  </data>
+  <data name="OnboardingStillLoading" xml:space="preserve">
+    <value>설정 상태를 아직 불러오는 중입니다. 잠시 후 다시 시도하세요.</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnly" xml:space="preserve">
+    <value>메모리 전용</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnlyDetail" xml:space="preserve">
+    <value>암호는 Asura가 닫힐 때까지만 유지됩니다.</value>
+  </data>
+  <data name="OnboardingVaultPassphrase" xml:space="preserve">
+    <value>암호 문구가 이 작업 공간에 저장된 암호를 보호합니다.</value>
+  </data>
+  <data name="OnboardingVaultSystem" xml:space="preserve">
+    <value>운영 체제에서 암호를 안전하게 저장할 수 있습니다.</value>
+  </data>
+  <data name="OnboardingVaultUnavailableDetail" xml:space="preserve">
+    <value>Asura가 암호를 안전하게 저장할 수 없습니다. 저장된 암호가 필요하지 않은 터미널은 계속 작동합니다.</value>
+  </data>
+  <data name="OnboardingWelcomeIntroduction" xml:space="preserve">
+    <value>Asura가 시작하는 데 필요한 기본 사항을 확인했습니다.</value>
+  </data>
+  <data name="OnboardingWelcomeTitle" xml:space="preserve">
+    <value>Asura에 오신 것을 환영합니다</value>
+  </data>
+  <data name="OwnedNowShared" xml:space="preserve">
+    <value>{connections, plural, =0 {{routes, plural, other {해당 경로 #개가 이제 모든 작업 공간에서 공유됩니다.}}} other {{routes, plural, =0 {해당 연결 {connectionTotal, number}개가 이제 모든 작업 공간에서 공유됩니다.} other {해당 연결 {connectionTotal, number}개 및 경로 #개가 이제 모든 작업 공간에서 공유됩니다.}}}}</value>
+  </data>
+  <data name="PlatformProfileAsura" xml:space="preserve">
+    <value>Asura</value>
+  </data>
+  <data name="PlatformProfileAutomatic" xml:space="preserve">
+    <value>자동</value>
+  </data>
+  <data name="PlatformProfileCustom" xml:space="preserve">
+    <value>사용자 정의</value>
+  </data>
+  <data name="PlatformProfileGnome" xml:space="preserve">
+    <value>GNOME</value>
+  </data>
+  <data name="PlatformProfileKde" xml:space="preserve">
+    <value>KDE</value>
+  </data>
+  <data name="PlatformProfileMacOsClassic" xml:space="preserve">
+    <value>macOS Classic</value>
+  </data>
+  <data name="PlatformProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS Liquid Glass</value>
+  </data>
+  <data name="PlatformProfileWindows11" xml:space="preserve">
+    <value>Windows 11</value>
+  </data>
+  <data name="PseudoLanguageName" xml:space="preserve">
+    <value>의사 현지화 영어</value>
+  </data>
+  <data name="RecordStrokesSubtitle" xml:space="preserve">
+    <value>{maximum, plural, other {최대 #개의 키 입력을 기록합니다. 프로필을 저장하기 전에 충돌 여부를 확인합니다.}}</value>
+  </data>
+  <data name="RecorderAddNonModifierKey" xml:space="preserve">
+    <value>보조 키 외의 키를 추가하여 키 입력을 완료하세요.</value>
+  </data>
+  <data name="RecorderClickHereThenPressShortcutText" xml:space="preserve">
+    <value>여기를 클릭한 다음 단축키를 누르세요</value>
+  </data>
+  <data name="RecorderConflictsCheckedBeforeProfileSubtitle" xml:space="preserve">
+    <value>프로필을 저장하기 전에 충돌 여부를 확인합니다.</value>
+  </data>
+  <data name="RecorderMenuShortcut" xml:space="preserve">
+    <value>{shortcut} 단축키는 {owner} 메뉴 단축키입니다.</value>
+  </data>
+  <data name="RecorderNoKeysRecordedText" xml:space="preserve">
+    <value>기록된 키 없음</value>
+  </data>
+  <data name="RecorderPressKeys" xml:space="preserve">
+    <value>단축키로 사용할 키를 누르세요. Esc 키를 누르면 취소됩니다.</value>
+  </data>
+  <data name="RecorderPressToAddStroke" xml:space="preserve">
+    <value>다른 키 조합을 눌러 키 입력을 추가하거나 '단축키 사용'을 선택하세요.</value>
+  </data>
+  <data name="RecorderPressToReplace" xml:space="preserve">
+    <value>새 단축키를 눌러 교체하거나 '단축키 사용'을 선택하세요.</value>
+  </data>
+  <data name="RecorderRecordShortcutTitle" xml:space="preserve">
+    <value>단축키 기록</value>
+  </data>
+  <data name="RecorderRemoveLastButton" xml:space="preserve">
+    <value>마지막 항목 제거</value>
+  </data>
+  <data name="RecorderReservedBySystem" xml:space="preserve">
+    <value>{shortcut} 단축키는 macOS에서 '{owner}' 용도로 예약되어 있어 Asura에서 수신할 수 없습니다.</value>
+  </data>
+  <data name="RecorderShortcutCaptureAreaAccessibleName" xml:space="preserve">
+    <value>단축키 입력 영역</value>
+  </data>
+  <data name="RecorderShortcutReady" xml:space="preserve">
+    <value>단축키를 사용할 준비가 되었습니다.</value>
+  </data>
+  <data name="RecorderTabMovesControlsEscapeCancelsText" xml:space="preserve">
+    <value>Tab 키로 컨트롤 이동, Esc 키로 취소합니다.</value>
+  </data>
+  <data name="RecorderTooManyStrokes" xml:space="preserve">
+    <value>단축키는 키 입력이 {maximum, number}개를 초과할 수 없습니다.</value>
+  </data>
+  <data name="RecorderUseShortcutButton" xml:space="preserve">
+    <value>단축키 사용</value>
+  </data>
+  <data name="RegionLabel" xml:space="preserve">
+    <value>지역</value>
+  </data>
+  <data name="RemoveExtraStrokes" xml:space="preserve">
+    <value>{extra, plural, other {가져온 단축키에 키 입력이 너무 많습니다. 복구하려면 #개의 키 입력을 제거하세요.}}</value>
+  </data>
+  <data name="RestartNote" xml:space="preserve">
+    <value>언어 및 지역 변경 사항은 Asura를 재시작한 후 적용됩니다.</value>
+  </data>
+  <data name="SecretKindApiKey" xml:space="preserve">
+    <value>API 키</value>
+  </data>
+  <data name="SecretKindCertificate" xml:space="preserve">
+    <value>인증서</value>
+  </data>
+  <data name="SecretKindOther" xml:space="preserve">
+    <value>기타</value>
+  </data>
+  <data name="SecretKindPassphrase" xml:space="preserve">
+    <value>암호 문구</value>
+  </data>
+  <data name="SecretKindPassword" xml:space="preserve">
+    <value>암호</value>
+  </data>
+  <data name="SecretKindPrivateKey" xml:space="preserve">
+    <value>개인 키</value>
+  </data>
+  <data name="SecretKindToken" xml:space="preserve">
+    <value>토큰</value>
+  </data>
+  <data name="SecretVaultAccessDenied" xml:space="preserve">
+    <value>{store}에서 자격 증명 접근을 거부했습니다.</value>
+  </data>
+  <data name="SecretVaultAlreadyExists" xml:space="preserve">
+    <value>해당 자격 증명이 이미 {store}에 있습니다. 다시 추가하지 말고 기존 항목을 선택하세요.</value>
+  </data>
+  <data name="SecretVaultAuditFailed" xml:space="preserve">
+    <value>자격 증명 변경은 완료되었지만 Asura가 감사 로그에 기록할 수 없었습니다. 다시 시도하기 전에 설정 › 보안 및 보안 비밀에서 자격 증명을 확인하세요.</value>
+  </data>
+  <data name="SecretVaultAuthenticationRequired" xml:space="preserve">
+    <value>계속하려면 {store}의 잠금을 해제하세요.</value>
+  </data>
+  <data name="SecretVaultCancelled" xml:space="preserve">
+    <value>자격 증명 요청이 취소되었습니다.</value>
+  </data>
+  <data name="SecretVaultCorruptEntry" xml:space="preserve">
+    <value>{store}에 저장된 자격 증명이 손상되었습니다. 삭제한 후 다시 저장하세요.</value>
+  </data>
+  <data name="SecretVaultInvalidRequest" xml:space="preserve">
+    <value>자격 증명 세부 정보 중 일부가 누락되었습니다. 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="SecretVaultNotFound" xml:space="preserve">
+    <value>해당 자격 증명이 더 이상 {store}에 없습니다. 다시 저장하세요.</value>
+  </data>
+  <data name="SecretVaultPlatformFailure" xml:space="preserve">
+    <value>{store}에서 요청을 완료할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="SecretVaultUnavailable" xml:space="preserve">
+    <value>현재 {store}에 접근할 수 없습니다. 설정 및 잠금 해제 여부를 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="SecurityApplicationSecurityHeading" xml:space="preserve">
+    <value>애플리케이션 보안</value>
+  </data>
+  <data name="SecurityBackupKeyMissing" xml:space="preserve">
+    <value>암호화된 마이그레이션 백업이 있지만 {store}에 복구 키가 없습니다. 애플리케이션 암호화를 켜기 전에 해당 키를 복원하세요.</value>
+  </data>
+  <data name="SecurityBackupKeyNotKept" xml:space="preserve">
+    <value>암호화된 마이그레이션 백업이 여전히 활성 구성 키에 의존하고 있으며, {store}에 해당 키가 보관되어 있지 않습니다. 잠금이 해제되어 있는지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="SecurityCancelExportButton" xml:space="preserve">
+    <value>내보내기 취소</value>
+  </data>
+  <data name="SecurityCancelSessionHistoryExportAccessibleName" xml:space="preserve">
+    <value>세션 기록 내보내기 취소</value>
+  </data>
+  <data name="SecurityChooseConnectionError" xml:space="preserve">
+    <value>이 자격 증명을 사용할 연결을 선택하세요.</value>
+  </data>
+  <data name="SecurityChooseConnectionWatermark" xml:space="preserve">
+    <value>연결 선택</value>
+  </data>
+  <data name="SecurityChooseFileProviderError" xml:space="preserve">
+    <value>이 자격 증명을 사용할 파일 공급자를 선택하세요.</value>
+  </data>
+  <data name="SecurityChooseFileProviderWatermark" xml:space="preserve">
+    <value>파일 공급자 선택</value>
+  </data>
+  <data name="SecurityChooseKindError" xml:space="preserve">
+    <value>자격 증명 종류를 선택하세요.</value>
+  </data>
+  <data name="SecurityChoosePINLabel" xml:space="preserve">
+    <value>PIN 설정</value>
+  </data>
+  <data name="SecurityClearHistoryButton" xml:space="preserve">
+    <value>기록 지우기…</value>
+  </data>
+  <data name="SecurityClearSessionHistoryAccessibleName" xml:space="preserve">
+    <value>세션 기록 지우기</value>
+  </data>
+  <data name="SecurityConfigKeyUnavailable" xml:space="preserve">
+    <value>구성 데이터베이스 키를 사용할 수 없습니다.</value>
+  </data>
+  <data name="SecurityConfirmLockAppNowDescription" xml:space="preserve">
+    <value>지금 앱을 잠그거나 보호를 끄려면 확인하세요.</value>
+  </data>
+  <data name="SecurityConnectionsRoutesProvidersEveryDescription" xml:space="preserve">
+    <value>모든 작업 공간이 공유하는 연결, 경로 및 공급자에 사용됩니다.</value>
+  </data>
+  <data name="SecurityCredentialIDAccessibleName" xml:space="preserve">
+    <value>자격 증명 ID</value>
+  </data>
+  <data name="SecurityCredentialLastUsed" xml:space="preserve">
+    <value>마지막 사용: {time}</value>
+  </data>
+  <data name="SecurityCredentialsWorkspacesOwnConnectionsDescription" xml:space="preserve">
+    <value>작업 공간 고유의 연결 및 경로에 대한 자격 증명은 해당 작업 공간 설정에 표시됩니다.</value>
+  </data>
+  <data name="SecurityCurrentPINLabel" xml:space="preserve">
+    <value>현재 PIN</value>
+  </data>
+  <data name="SecurityCurrentStartupPINAccessibleName" xml:space="preserve">
+    <value>현재 시작 PIN</value>
+  </data>
+  <data name="SecurityDecryptFailed" xml:space="preserve">
+    <value>Asura가 설정 데이터베이스를 복호화할 수 없습니다. 변경된 사항은 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="SecurityDecryptFailedKeptKeys" xml:space="preserve">
+    <value>Asura가 설정 데이터베이스를 복호화할 수 없어 기존 키를 유지했습니다. 데이터베이스에서 사용하는 키를 확인할 수 있도록 Asura를 재시작하세요.</value>
+  </data>
+  <data name="SecurityDeleteCredentialTooltip" xml:space="preserve">
+    <value>자격 증명 삭제…</value>
+  </data>
+  <data name="SecurityDeleteSelectedCredentialAccessibleName" xml:space="preserve">
+    <value>선택한 자격 증명 삭제</value>
+  </data>
+  <data name="SecurityEditCredentialAccessibleName" xml:space="preserve">
+    <value>자격 증명 {label} 편집</value>
+  </data>
+  <data name="SecurityEnableAppEncryptionLabel" xml:space="preserve">
+    <value>앱 암호화 사용</value>
+  </data>
+  <data name="SecurityEncryptFailed" xml:space="preserve">
+    <value>Asura가 설정 데이터베이스를 암호화할 수 없습니다. 변경된 사항은 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="SecurityEncryptFailedKeptKeys" xml:space="preserve">
+    <value>Asura가 설정 데이터베이스를 암호화할 수 없어 기존 키를 유지했습니다. 데이터베이스에서 사용하는 키를 확인할 수 있도록 Asura를 재시작하세요.</value>
+  </data>
+  <data name="SecurityEncryptionNeedsStore" xml:space="preserve">
+    <value>애플리케이션 암호화에는 {store} 저장소가 필요하지만 사용할 수 없습니다. {reason}</value>
+  </data>
+  <data name="SecurityEncryptionRequiredForVault" xml:space="preserve">
+    <value>로컬 보관함을 사용하려면 애플리케이션 암호화가 필요합니다.</value>
+  </data>
+  <data name="SecurityEncryptionUnverified" xml:space="preserve">
+    <value>Asura가 이전 암호화 변경 사항을 확인할 수 없습니다. 데이터베이스와 유지된 키를 안전하게 조정하려면 Asura를 재시작하세요.</value>
+  </data>
+  <data name="SecurityEncryptsConfigurationDatabasePreviewDescription" xml:space="preserve">
+    <value>구성 데이터베이스, 미리보기 캐시 및 저장된 브라우저 세션을 암호화합니다. 암호화를 끄면 저장된 브라우저 세션이 삭제됩니다.</value>
+  </data>
+  <data name="SecurityEnterTwiceTurnStartupDescription" xml:space="preserve">
+    <value>시작 보호를 켜려면 두 번 입력하세요.</value>
+  </data>
+  <data name="SecurityExportAllButton" xml:space="preserve">
+    <value>모두 내보내기…</value>
+  </data>
+  <data name="SecurityExportAllSessionHistoryAccessibleName" xml:space="preserve">
+    <value>모든 세션 기록 내보내기</value>
+  </data>
+  <data name="SecurityFileProviderLabel" xml:space="preserve">
+    <value>파일 공급자</value>
+  </data>
+  <data name="SecurityHistoryExportStatusAccessibleName" xml:space="preserve">
+    <value>기록 내보내기 상태</value>
+  </data>
+  <data name="SecurityHistoryRetentionStatusAccessibleName" xml:space="preserve">
+    <value>기록 보관 상태</value>
+  </data>
+  <data name="SecurityHistorySettingsBecomeAvailableDescription" xml:space="preserve">
+    <value>저장된 설정을 불러오면 기록 설정을 사용할 수 있습니다.</value>
+  </data>
+  <data name="SecurityHowLongAppMayDescription" xml:space="preserve">
+    <value>앱이 자동으로 잠기기 전까지 유휴 상태로 유지할 수 있는 시간입니다. 모든 키 또는 포인터 입력은 활동으로 간주됩니다.</value>
+  </data>
+  <data name="SecurityHowLongLauncherKeepsDescription" xml:space="preserve">
+    <value>런처가 연 항목의 기록을 보관하는 기간입니다.</value>
+  </data>
+  <data name="SecurityKeepSessionHistoryLabel" xml:space="preserve">
+    <value>세션 기록 유지</value>
+  </data>
+  <data name="SecurityKeysNotAccepted" xml:space="preserve">
+    <value>{store}에서 암호화 키를 수락하지 않았습니다. 잠금이 해제되어 있는지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="SecurityKeysNotSaved" xml:space="preserve">
+    <value>Asura가 암호화 키를 저장할 수 없습니다. 프로필 폴더에 쓰기 권한이 있는지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="SecurityKeysNotTakenBack" xml:space="preserve">
+    <value>{store}에서 암호화 키를 다시 수락하지 않아 PIN 보호가 계속 유지됩니다.</value>
+  </data>
+  <data name="SecurityKeysProtectedCopiesRemain" xml:space="preserve">
+    <value>암호화 키는 보호되었지만 {store}에서 보호되지 않은 모든 사본을 제거하지 못했습니다. PIN 보호가 아직 완료되지 않았습니다. {store} 사용이 가능할 때 다시 시도하세요.</value>
+  </data>
+  <data name="SecurityLoadingSessionHistoryHeading" xml:space="preserve">
+    <value>세션 기록을 불러오는 중…</value>
+  </data>
+  <data name="SecurityLocalVaultLabel" xml:space="preserve">
+    <value>로컬 보관함</value>
+  </data>
+  <data name="SecurityLockAsuraNowAccessibleName" xml:space="preserve">
+    <value>지금 Asura 잠그기</value>
+  </data>
+  <data name="SecurityLockLocalVaultAccessibleName" xml:space="preserve">
+    <value>로컬 보관함 잠그기</value>
+  </data>
+  <data name="SecurityLockNowButton" xml:space="preserve">
+    <value>지금 잠그기</value>
+  </data>
+  <data name="SecurityLockTimeoutLabel" xml:space="preserve">
+    <value>잠금 제한 시간</value>
+  </data>
+  <data name="SecurityLocksAsuraOnStartupDescription" xml:space="preserve">
+    <value>시작 시 및 선택한 유휴 시간 초과 후 Asura를 잠급니다.</value>
+  </data>
+  <data name="SecurityManageAppEncryptionSavedCredentialsDescription" xml:space="preserve">
+    <value>앱 암호화 및 저장된 자격 증명을 관리합니다.</value>
+  </data>
+  <data name="SecurityNeverDisplayedAgainWatermark" xml:space="preserve">
+    <value>다시 표시되지 않음</value>
+  </data>
+  <data name="SecurityNewConnectionCredentialHeading" xml:space="preserve">
+    <value>새 연결 자격 증명</value>
+  </data>
+  <data name="SecurityNewFileProviderCredentialHeading" xml:space="preserve">
+    <value>새 파일 공급자 자격 증명</value>
+  </data>
+  <data name="SecurityNewStartupPINAccessibleName" xml:space="preserve">
+    <value>새 시작 PIN</value>
+  </data>
+  <data name="SecurityNoStoredCredentialsHeading" xml:space="preserve">
+    <value>저장된 자격 증명 없음</value>
+  </data>
+  <data name="SecurityOffUnlessTurnOnDescription" xml:space="preserve">
+    <value>켜지 않으면 꺼진 상태로 유지됩니다. 켜면 런처가 연 항목의 이름과 위치만 기억하며, 명령, 출력, 환경 변수 값 또는 자격 증명은 절대 저장하지 않습니다.</value>
+  </data>
+  <data name="SecurityPassphraseRefused" xml:space="preserve">
+    <value>암호 문구로 이 보관함의 잠금을 해제할 수 없습니다.</value>
+  </data>
+  <data name="SecurityPassphraseTooShort" xml:space="preserve">
+    <value>최소 {count, plural, other {#자}} 이상의 암호 문구를 사용하세요.</value>
+  </data>
+  <data name="SecurityPinKeyMissing" xml:space="preserve">
+    <value>{store}에서 PIN 보호 키를 반환하지 않았습니다. 잠금이 해제되어 있는지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="SecurityPinKeyNotAccepted" xml:space="preserve">
+    <value>{store}에서 PIN 보호 키를 수락하지 않았습니다. 잠금이 해제되어 있는지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="SecurityPinRefused" xml:space="preserve">
+    <value>PIN이 올바르지 않습니다.</value>
+  </data>
+  <data name="SecurityPinRefusedRetry" xml:space="preserve">
+    <value>PIN이 올바르지 않습니다. {seconds}초 후에 다시 시도하세요.</value>
+  </data>
+  <data name="SecurityPinSavedCopiesRemain" xml:space="preserve">
+    <value>PIN이 저장되었지만 {store}에서 보호되지 않은 암호화 키 사본을 모두 제거하지 못했습니다. PIN 보호가 아직 완료되지 않았습니다. {store} 사용이 가능할 때 PIN을 다시 저장하세요.</value>
+  </data>
+  <data name="SecurityPinTooOld" xml:space="preserve">
+    <value>이 PIN은 봉인된 키가 도입되기 전에 설정되었습니다. 새로 고치려면 보호를 껐다가 다시 켜세요.</value>
+  </data>
+  <data name="SecurityPinTooShort" xml:space="preserve">
+    <value>PIN은 4자 이상이어야 합니다.</value>
+  </data>
+  <data name="SecurityProductionPasswordWatermark" xml:space="preserve">
+    <value>프로덕션 암호</value>
+  </data>
+  <data name="SecurityProductionProviderCredentialWatermark" xml:space="preserve">
+    <value>프로덕션 공급자 자격 증명</value>
+  </data>
+  <data name="SecurityProtectionNeedsStore" xml:space="preserve">
+    <value>시작 보호에는 {store} 저장소가 필요하지만 사용할 수 없습니다. {reason}</value>
+  </data>
+  <data name="SecurityProtectionRequiredForVault" xml:space="preserve">
+    <value>로컬 보관함을 사용하려면 시작 보호가 필요합니다.</value>
+  </data>
+  <data name="SecurityRepeatPINWatermark" xml:space="preserve">
+    <value>PIN 다시 입력</value>
+  </data>
+  <data name="SecurityRepeatStartupPINAccessibleName" xml:space="preserve">
+    <value>시작 PIN 다시 입력</value>
+  </data>
+  <data name="SecurityResetUnreadableHistoryButton" xml:space="preserve">
+    <value>읽을 수 없는 기록 초기화…</value>
+  </data>
+  <data name="SecurityResetUnreadableSessionHistoryAccessibleName" xml:space="preserve">
+    <value>읽을 수 없는 세션 기록 초기화</value>
+  </data>
+  <data name="SecuritySaveProviderFirstThenText" xml:space="preserve">
+    <value>먼저 공급자를 저장한 다음 해당 자격 증명을 저장하고 선택하세요.</value>
+  </data>
+  <data name="SecuritySavedCredentialsAppearHereDescription" xml:space="preserve">
+    <value>저장된 자격 증명이 여기에 표시됩니다.</value>
+  </data>
+  <data name="SecuritySavedCredentialsHeading" xml:space="preserve">
+    <value>저장된 자격 증명</value>
+  </data>
+  <data name="SecuritySessionHistoryHeading" xml:space="preserve">
+    <value>세션 기록</value>
+  </data>
+  <data name="SecuritySessionHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>세션 기록 보관</value>
+  </data>
+  <data name="SecuritySessionHistoryUnavailableHeading" xml:space="preserve">
+    <value>세션 기록을 사용할 수 없음</value>
+  </data>
+  <data name="SecurityStartupCacheKeyUnreadable" xml:space="preserve">
+    <value>로컬 보관함에서 캐시 키를 읽을 수 없습니다. 백업에서 프로필 파일을 복원하세요.</value>
+  </data>
+  <data name="SecurityStartupConfigKeyMissing" xml:space="preserve">
+    <value>구성 데이터베이스가 암호화되어 있지만 {store}에 해당 키가 없습니다. 데이터는 보존됩니다. 다시 시도하거나 별도의 복구 작업 공간을 여세요.</value>
+  </data>
+  <data name="SecurityStartupConfigKeyUnreadable" xml:space="preserve">
+    <value>로컬 보관함에서 구성 키를 읽을 수 없습니다. 백업에서 프로필 파일을 복원하세요.</value>
+  </data>
+  <data name="SecurityStartupDatabaseTruncated" xml:space="preserve">
+    <value>구성 데이터베이스가 잘려 안전하게 열 수 없습니다. 데이터는 보존됩니다. 다시 시도하거나 별도의 복구 작업 공간을 여세요.</value>
+  </data>
+  <data name="SecurityStartupDatabaseUnencrypted" xml:space="preserve">
+    <value>로컬 보관함 구성 데이터베이스가 예기치 않게 암호화되지 않았습니다. 계속하려면 암호화된 프로필을 복원하세요.</value>
+  </data>
+  <data name="SecurityStartupProtectionHeading" xml:space="preserve">
+    <value>시작 보호</value>
+  </data>
+  <data name="SecurityStartupProtectionIsntAvailableText" xml:space="preserve">
+    <value>이 버전의 Asura에서는 시작 보호를 사용할 수 없습니다.</value>
+  </data>
+  <data name="SecurityStartupProtectionOnText" xml:space="preserve">
+    <value>시작 보호가 켜져 있습니다.</value>
+  </data>
+  <data name="SecurityStoreConnectionCredentialAccessibleName" xml:space="preserve">
+    <value>연결 자격 증명 저장</value>
+  </data>
+  <data name="SecurityStoreCredentialButton" xml:space="preserve">
+    <value>자격 증명 저장</value>
+  </data>
+  <data name="SecurityStoreFileProviderCredentialAccessibleName" xml:space="preserve">
+    <value>파일 공급자 자격 증명 저장</value>
+  </data>
+  <data name="SecurityStoredCredentialsAccessibleName" xml:space="preserve">
+    <value>저장된 자격 증명</value>
+  </data>
+  <data name="SecurityTurnOffButton" xml:space="preserve">
+    <value>끄기</value>
+  </data>
+  <data name="SecurityTurnOffStartupProtectionAccessibleName" xml:space="preserve">
+    <value>시작 보호 끄기</value>
+  </data>
+  <data name="SecurityTurnOnButton" xml:space="preserve">
+    <value>켜기</value>
+  </data>
+  <data name="SecurityTurnOnStartupProtectionAccessibleName" xml:space="preserve">
+    <value>시작 보호 켜기</value>
+  </data>
+  <data name="SecurityUseCredentialWhenEditingConnectionText" xml:space="preserve">
+    <value>연결을 편집할 때 이 자격 증명을 사용하세요.</value>
+  </data>
+  <data name="SecurityVaultAlreadyOpening" xml:space="preserve">
+    <value>보관함을 이미 여는 중입니다.</value>
+  </data>
+  <data name="SecurityVaultLocked" xml:space="preserve">
+    <value>보관함이 잠겨 있습니다.</value>
+  </data>
+  <data name="SecurityWorkspacesTheirOwnCredentialsLabel" xml:space="preserve">
+    <value>자체 자격 증명이 있는 작업 공간</value>
+  </data>
+  <data name="SettingsWindowTitle" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="ShortcutContextBrowser" xml:space="preserve">
+    <value>브라우저</value>
+  </data>
+  <data name="ShortcutContextGlobal" xml:space="preserve">
+    <value>전역</value>
+  </data>
+  <data name="ShortcutContextModal" xml:space="preserve">
+    <value>모달</value>
+  </data>
+  <data name="ShortcutContextPanel" xml:space="preserve">
+    <value>패널</value>
+  </data>
+  <data name="ShortcutContextQuickTerminal" xml:space="preserve">
+    <value>빠른 터미널</value>
+  </data>
+  <data name="ShortcutContextTab" xml:space="preserve">
+    <value>탭</value>
+  </data>
+  <data name="ShortcutContextTerminal" xml:space="preserve">
+    <value>터미널</value>
+  </data>
+  <data name="ShortcutContextTextEditing" xml:space="preserve">
+    <value>텍스트 편집</value>
+  </data>
+  <data name="ShortcutContextWindow" xml:space="preserve">
+    <value>윈도우</value>
+  </data>
+  <data name="ShortcutContextWorkspace" xml:space="preserve">
+    <value>작업 공간</value>
+  </data>
+  <data name="ShortcutOwnerApplicationWindows" xml:space="preserve">
+    <value>응용 프로그램 윈도우</value>
+  </data>
+  <data name="ShortcutOwnerBrowserReload" xml:space="preserve">
+    <value>브라우저 패널의 ‘페이지 새로 고침’</value>
+  </data>
+  <data name="ShortcutOwnerCharacterViewer" xml:space="preserve">
+    <value>문자 보기</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseAddRow" xml:space="preserve">
+    <value>데이터베이스 패널의 ‘행 추가’</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseCellEditor" xml:space="preserve">
+    <value>데이터베이스 패널의 ‘셀 편집기 열기…’</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseCopyCell" xml:space="preserve">
+    <value>데이터베이스 패널의 ‘셀 값 복사’</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseRefresh" xml:space="preserve">
+    <value>데이터베이스 패널의 ‘새로 고침’</value>
+  </data>
+  <data name="ShortcutOwnerDock" xml:space="preserve">
+    <value>Dock 보기 또는 가리기</value>
+  </data>
+  <data name="ShortcutOwnerFilesMoveToTrash" xml:space="preserve">
+    <value>파일 패널의 ‘휴지통으로 이동’</value>
+  </data>
+  <data name="ShortcutOwnerFilesNewFolder" xml:space="preserve">
+    <value>파일 패널의 ‘새 폴더…’</value>
+  </data>
+  <data name="ShortcutOwnerFilesOpen" xml:space="preserve">
+    <value>파일 패널의 ‘열기’</value>
+  </data>
+  <data name="ShortcutOwnerFocusDock" xml:space="preserve">
+    <value>Dock으로 초점 이동</value>
+  </data>
+  <data name="ShortcutOwnerFocusMenuBar" xml:space="preserve">
+    <value>메뉴 막대로 초점 이동</value>
+  </data>
+  <data name="ShortcutOwnerFocusStatusMenus" xml:space="preserve">
+    <value>상태 메뉴로 초점 이동</value>
+  </data>
+  <data name="ShortcutOwnerFocusToolbar" xml:space="preserve">
+    <value>윈도우 도구 막대로 초점 이동</value>
+  </data>
+  <data name="ShortcutOwnerFocusWindow" xml:space="preserve">
+    <value>활성 윈도우 또는 다음 윈도우로 초점 이동</value>
+  </data>
+  <data name="ShortcutOwnerForceQuit" xml:space="preserve">
+    <value>강제 종료</value>
+  </data>
+  <data name="ShortcutOwnerHelp" xml:space="preserve">
+    <value>도움말</value>
+  </data>
+  <data name="ShortcutOwnerHideAsura" xml:space="preserve">
+    <value>Asura 가리기</value>
+  </data>
+  <data name="ShortcutOwnerHideOthers" xml:space="preserve">
+    <value>기타 가리기</value>
+  </data>
+  <data name="ShortcutOwnerKeyboardAccess" xml:space="preserve">
+    <value>키보드 접근 켜기 또는 끄기</value>
+  </data>
+  <data name="ShortcutOwnerLockScreen" xml:space="preserve">
+    <value>화면 잠금</value>
+  </data>
+  <data name="ShortcutOwnerLogOut" xml:space="preserve">
+    <value>로그아웃</value>
+  </data>
+  <data name="ShortcutOwnerLookUp" xml:space="preserve">
+    <value>찾아보기</value>
+  </data>
+  <data name="ShortcutOwnerMinimizeAll" xml:space="preserve">
+    <value>모두 최소화</value>
+  </data>
+  <data name="ShortcutOwnerNextInputSource" xml:space="preserve">
+    <value>다음 입력 소스 선택</value>
+  </data>
+  <data name="ShortcutOwnerNextWindow" xml:space="preserve">
+    <value>다음 윈도우로 초점 이동</value>
+  </data>
+  <data name="ShortcutOwnerPreviousInputSource" xml:space="preserve">
+    <value>이전 입력 소스 선택</value>
+  </data>
+  <data name="ShortcutOwnerPreviousWindow" xml:space="preserve">
+    <value>이전 윈도우로 초점 이동</value>
+  </data>
+  <data name="ShortcutOwnerQuitAsura" xml:space="preserve">
+    <value>Asura 종료</value>
+  </data>
+  <data name="ShortcutOwnerScreenshot" xml:space="preserve">
+    <value>스크린샷</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotOptions" xml:space="preserve">
+    <value>스크린샷 및 화면 기록 옵션</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotSelection" xml:space="preserve">
+    <value>선택 영역 스크린샷</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotToClipboard" xml:space="preserve">
+    <value>클립보드에 스크린샷 저장</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotTouchBar" xml:space="preserve">
+    <value>Touch Bar 스크린샷</value>
+  </data>
+  <data name="ShortcutOwnerSelectionScreenshotToClipboard" xml:space="preserve">
+    <value>선택 영역 스크린샷을 클립보드에 저장</value>
+  </data>
+  <data name="ShortcutOwnerSpaceLeft" xml:space="preserve">
+    <value>왼쪽 스페이스로 이동</value>
+  </data>
+  <data name="ShortcutOwnerSpaceRight" xml:space="preserve">
+    <value>오른쪽 스페이스로 이동</value>
+  </data>
+  <data name="ShortcutOwnerSpotlightInFinder" xml:space="preserve">
+    <value>Finder에서 Spotlight 검색</value>
+  </data>
+  <data name="ShortcutOwnerSwitchApps" xml:space="preserve">
+    <value>앱 전환</value>
+  </data>
+  <data name="ShortcutOwnerTabFocusMode" xml:space="preserve">
+    <value>Tab으로 초점을 이동하는 방법 변경</value>
+  </data>
+  <data name="ShortcutsActionsText" xml:space="preserve">
+    <value>동작</value>
+  </data>
+  <data name="ShortcutsActiveApplicationProfile" xml:space="preserve">
+    <value>활성 애플리케이션 프로필 · {name}</value>
+  </data>
+  <data name="ShortcutsApplicationPrefixHeading" xml:space="preserve">
+    <value>애플리케이션 접두사</value>
+  </data>
+  <data name="ShortcutsCantSave" xml:space="preserve">
+    <value>아직 단축키를 저장할 수 없습니다. 충돌을 모두 해결한 후 다시 저장하세요.</value>
+  </data>
+  <data name="ShortcutsCategoryText" xml:space="preserve">
+    <value>카테고리</value>
+  </data>
+  <data name="ShortcutsChangeSearchQueryChooseDescription" xml:space="preserve">
+    <value>검색어를 변경하거나 다른 프로필을 선택하세요.</value>
+  </data>
+  <data name="ShortcutsClearApplicationPrefixAccessibleName" xml:space="preserve">
+    <value>애플리케이션 접두사 지우기</value>
+  </data>
+  <data name="ShortcutsClonePresetButton" xml:space="preserve">
+    <value>프리셋 복제</value>
+  </data>
+  <data name="ShortcutsClonePresetToEdit" xml:space="preserve">
+    <value>내장 단축키의 사본을 편집하려면 '프리셋 복제'를 선택하세요.</value>
+  </data>
+  <data name="ShortcutsClonedProfileName" xml:space="preserve">
+    <value>{name} 사본</value>
+  </data>
+  <data name="ShortcutsCommandText" xml:space="preserve">
+    <value>명령</value>
+  </data>
+  <data name="ShortcutsContextText" xml:space="preserve">
+    <value>컨텍스트</value>
+  </data>
+  <data name="ShortcutsDiscardChangesDetail" xml:space="preserve">
+    <value>저장하지 않은 단축키, 접두사 및 충돌 해결 내용이 손실됩니다.</value>
+  </data>
+  <data name="ShortcutsDiscardChangesHeading" xml:space="preserve">
+    <value>키보드 단축키 변경 사항을 버리시겠습니까?</value>
+  </data>
+  <data name="ShortcutsFilterCommandsShortcutsWatermark" xml:space="preserve">
+    <value>명령 또는 단축키 필터링</value>
+  </data>
+  <data name="ShortcutsFilterKeyboardShortcutsAccessibleName" xml:space="preserve">
+    <value>키보드 단축키 필터링</value>
+  </data>
+  <data name="ShortcutsKeyboardShortcutProfileAccessibleName" xml:space="preserve">
+    <value>키보드 단축키 프로필</value>
+  </data>
+  <data name="ShortcutsMsText" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="ShortcutsNewProfileUnsaved" xml:space="preserve">
+    <value>새 단축키 프로필이 아직 저장되지 않았습니다.</value>
+  </data>
+  <data name="ShortcutsNewestCustomApplicationProfileText" xml:space="preserve">
+    <value>가장 최근에 만든 사용자 정의 애플리케이션 프로필이 활성화되어 있습니다. tmux 스타일의 접두사를 사용하려면 해당 프리셋을 선택하고 복제하세요.</value>
+  </data>
+  <data name="ShortcutsNoMatchingShortcutsHeading" xml:space="preserve">
+    <value>일치하는 단축키 없음</value>
+  </data>
+  <data name="ShortcutsNoPrefix" xml:space="preserve">
+    <value>접두사 없음</value>
+  </data>
+  <data name="ShortcutsOnUnknownSequenceLabel" xml:space="preserve">
+    <value>알 수 없는 시퀀스 입력 시</value>
+  </data>
+  <data name="ShortcutsPrefixSingleKeystroke" xml:space="preserve">
+    <value>접두사는 단일 키 입력이어야 합니다.</value>
+  </data>
+  <data name="ShortcutsPrefixTimeoutMillisecondsAccessibleName" xml:space="preserve">
+    <value>접두사 제한 시간(ms)</value>
+  </data>
+  <data name="ShortcutsPresetMissing" xml:space="preserve">
+    <value>해당 내장 단축키 프리셋이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="ShortcutsPresetReadOnly" xml:space="preserve">
+    <value>내장 프리셋은 읽기 전용입니다. 사용자 정의하려면 이 프리셋을 복제하세요.</value>
+  </data>
+  <data name="ShortcutsProfileHeading" xml:space="preserve">
+    <value>프로필</value>
+  </data>
+  <data name="ShortcutsProfileMissing" xml:space="preserve">
+    <value>해당 단축키 프로필이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="ShortcutsProfileSaved" xml:space="preserve">
+    <value>단축키 프로필을 저장했습니다.</value>
+  </data>
+  <data name="ShortcutsProfileStatePreset" xml:space="preserve">
+    <value>프리셋</value>
+  </data>
+  <data name="ShortcutsProfileStateUnsaved" xml:space="preserve">
+    <value>저장되지 않음</value>
+  </data>
+  <data name="ShortcutsRecordButton" xml:space="preserve">
+    <value>기록…</value>
+  </data>
+  <data name="ShortcutsRecordForCommandAccessibleName" xml:space="preserve">
+    <value>{command} 단축키 기록</value>
+  </data>
+  <data name="ShortcutsRecordPrefixButton" xml:space="preserve">
+    <value>접두사 기록…</value>
+  </data>
+  <data name="ShortcutsRecordUnbindResetCheckDescription" xml:space="preserve">
+    <value>애플리케이션 및 터미널 단축키를 기록, 바인딩 해제, 초기화하고 확인합니다. 저장을 막는 충돌이 있는 단축키는 저장할 수 없습니다.</value>
+  </data>
+  <data name="ShortcutsRepeatableLabel" xml:space="preserve">
+    <value>반복 가능</value>
+  </data>
+  <data name="ShortcutsRepeatablePrefixAccessibleName" xml:space="preserve">
+    <value>반복 가능한 접두사</value>
+  </data>
+  <data name="ShortcutsResetButton" xml:space="preserve">
+    <value>초기화</value>
+  </data>
+  <data name="ShortcutsResetProfileButton" xml:space="preserve">
+    <value>프로필 초기화</value>
+  </data>
+  <data name="ShortcutsResolveConflicts" xml:space="preserve">
+    <value>{count, plural, other {저장하기 전에 충돌 #건을 해결하세요.}}</value>
+  </data>
+  <data name="ShortcutsRowStateActive" xml:space="preserve">
+    <value>활성</value>
+  </data>
+  <data name="ShortcutsRowStateConflict" xml:space="preserve">
+    <value>충돌</value>
+  </data>
+  <data name="ShortcutsRowStateNeverFires" xml:space="preserve">
+    <value>실행 안 됨</value>
+  </data>
+  <data name="ShortcutsRowStateUnbound" xml:space="preserve">
+    <value>바인딩 안 됨</value>
+  </data>
+  <data name="ShortcutsSaveShortcutsButton" xml:space="preserve">
+    <value>단축키 저장</value>
+  </data>
+  <data name="ShortcutsSelectPresetToClone" xml:space="preserve">
+    <value>복제할 내장 단축키 프리셋을 선택하세요.</value>
+  </data>
+  <data name="ShortcutsSelectProfileBeforeSaving" xml:space="preserve">
+    <value>저장하기 전에 단축키 프로필을 선택하세요.</value>
+  </data>
+  <data name="ShortcutsShortcutConflictsBlockSavingHeading" xml:space="preserve">
+    <value>단축키 충돌로 인해 저장할 수 없음</value>
+  </data>
+  <data name="ShortcutsShortcutProfileLabel" xml:space="preserve">
+    <value>단축키 프로필</value>
+  </data>
+  <data name="ShortcutsShortcutText" xml:space="preserve">
+    <value>단축키</value>
+  </data>
+  <data name="ShortcutsShortcutsBlockingConflictsCantSavedDescription" xml:space="preserve">
+    <value>저장을 막는 충돌이 있는 단축키는 저장할 수 없습니다.</value>
+  </data>
+  <data name="ShortcutsShortcutsCommandsVersionDoesntText" xml:space="preserve">
+    <value>이 버전에서 인식하지 못하는 명령의 단축키는 유지되므로 이전 버전에서 이를 지우지 않습니다.</value>
+  </data>
+  <data name="ShortcutsShortcutsText" xml:space="preserve">
+    <value>단축키</value>
+  </data>
+  <data name="ShortcutsStatusText" xml:space="preserve">
+    <value>상태</value>
+  </data>
+  <data name="ShortcutsTimeoutLabel" xml:space="preserve">
+    <value>제한 시간</value>
+  </data>
+  <data name="ShortcutsUnbindButton" xml:space="preserve">
+    <value>바인딩 해제</value>
+  </data>
+  <data name="ShortcutsUnsavedChanges" xml:space="preserve">
+    <value>저장하지 않은 단축키 변경 사항이 있습니다.</value>
+  </data>
+  <data name="ShortcutsUnsavedShortcutsRemainEditorDescription" xml:space="preserve">
+    <value>저장하지 않은 단축키가 편집기에 남아 있습니다. 표시된 충돌을 해결한 후 동일한 초안을 저장하세요.</value>
+  </data>
+  <data name="ShortcutsUntilTimeoutPassesFurtherDescription" xml:space="preserve">
+    <value>제한 시간이 지나기 전까지는 접두사를 다시 누르지 않고도 후속 단축키가 작동합니다.</value>
+  </data>
+  <data name="SlotCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {슬롯 없음} other {슬롯 #개}}</value>
+  </data>
+  <data name="SnapshotCount" xml:space="preserve">
+    <value>{count, plural, other {스냅샷 #개}}</value>
+  </data>
+  <data name="StorageAlreadyEmpty" xml:space="preserve">
+    <value>선택한 앱 관리 저장소가 이미 비어 있습니다.</value>
+  </data>
+  <data name="StorageAppManagedCacheLogsHeading" xml:space="preserve">
+    <value>앱 관리 캐시 및 로그</value>
+  </data>
+  <data name="StorageCacheDescription" xml:space="preserve">
+    <value>Asura 전용 캐시 위치에 저장된 임시 파일입니다.</value>
+  </data>
+  <data name="StorageCacheTitle" xml:space="preserve">
+    <value>앱 관리 캐시</value>
+  </data>
+  <data name="StorageCanceled" xml:space="preserve">
+    <value>앱 관리 저장소 작업이 취소되었습니다.</value>
+  </data>
+  <data name="StorageCanceledBeforeRemoval" xml:space="preserve">
+    <value>파일이 제거되기 전에 앱 관리 저장소 작업이 취소되었습니다.</value>
+  </data>
+  <data name="StorageClearButton" xml:space="preserve">
+    <value>지우기…</value>
+  </data>
+  <data name="StorageClearCacheAccessibleName" xml:space="preserve">
+    <value>Asura 앱 관리 캐시 지우기</value>
+  </data>
+  <data name="StorageClearFailed" xml:space="preserve">
+    <value>Asura가 선택한 파일을 지울 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="StorageClearLogsAccessibleName" xml:space="preserve">
+    <value>비활성 Asura 애플리케이션 로그 지우기</value>
+  </data>
+  <data name="StorageCleared" xml:space="preserve">
+    <value>{files}({size}) 지우기를 완료했습니다.</value>
+  </data>
+  <data name="StorageClearedReloading" xml:space="preserve">
+    <value>{status} 현재 앱 관리 저장소 메타데이터를 불러오는 중…</value>
+  </data>
+  <data name="StorageClearing" xml:space="preserve">
+    <value>{name} 지우는 중…</value>
+  </data>
+  <data name="StorageClickRefreshSeeWhatDescription" xml:space="preserve">
+    <value>Asura에 저장된 항목을 확인하려면 '새로 고침'을 클릭하세요.</value>
+  </data>
+  <data name="StorageFilesAsuraKeepsOwnDescription" xml:space="preserve">
+    <value>Asura가 자체 캐시 및 로그 폴더에 보관하는 파일입니다. 현재 사용 중인 로그는 표시되지 않습니다.</value>
+  </data>
+  <data name="StorageFilesTakeUp" xml:space="preserve">
+    <value>{count, plural, other {파일 #개가 총 {size}의 공간을 차지합니다.}}</value>
+  </data>
+  <data name="StorageLoadFailed" xml:space="preserve">
+    <value>Asura가 캐시 및 로그에 대한 세부 정보를 불러올 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="StorageLoading" xml:space="preserve">
+    <value>앱 관리 캐시 및 로그 메타데이터를 불러오는 중…</value>
+  </data>
+  <data name="StorageLoadingCacheLogDetailsHeading" xml:space="preserve">
+    <value>캐시 및 로그 세부 정보를 불러오는 중…</value>
+  </data>
+  <data name="StorageLogsDescription" xml:space="preserve">
+    <value>이전 Asura 실행에서 저장된 로그입니다. 이 버전의 Asura는 현재 실행의 로그를 보관하지 않습니다.</value>
+  </data>
+  <data name="StorageLogsTitle" xml:space="preserve">
+    <value>비활성 애플리케이션 로그</value>
+  </data>
+  <data name="StorageMetadataUnavailable" xml:space="preserve">
+    <value>앱 관리 캐시 및 로그 메타데이터를 사용할 수 없습니다. 추가 파일은 제거되지 않았습니다.</value>
+  </data>
+  <data name="StorageNothingListedYetHeading" xml:space="preserve">
+    <value>아직 나열된 항목 없음</value>
+  </data>
+  <data name="StorageNothingRemovedWhileAsuraDescription" xml:space="preserve">
+    <value>Asura가 저장소를 확인하는 동안에는 아무것도 제거되지 않습니다.</value>
+  </data>
+  <data name="StorageNothingStored" xml:space="preserve">
+    <value>저장된 앱 관리 캐시 파일이나 비활성 영구 로그가 없습니다.</value>
+  </data>
+  <data name="StorageNothingWasRemovedClickDescription" xml:space="preserve">
+    <value>아무것도 제거되지 않았습니다. 다시 시도하려면 '새로 고침'을 클릭하세요.</value>
+  </data>
+  <data name="StoragePartialRemoval" xml:space="preserve">
+    <value>{files} 항목을 제거했지만 정리가 완료되지 않았습니다. 다시 시도하기 전에 새로 고침하세요.</value>
+  </data>
+  <data name="StorageRefreshCacheLogListAccessibleName" xml:space="preserve">
+    <value>캐시 및 로그 목록 새로 고침</value>
+  </data>
+  <data name="StorageReloadFailed" xml:space="preserve">
+    <value>{status} Asura가 캐시 및 로그에 대한 현재 세부 정보를 불러올 수 없습니다. 다시 시도하려면 새로 고침하세요.</value>
+  </data>
+  <data name="StorageSavedWorkspacesScreensConnectionsText" xml:space="preserve">
+    <value>저장된 작업 공간, 화면, 연결, 보안 비밀, 기록, 복구 스냅샷, 터미널 내용, 시스템 캐시, 디버그 추적 및 사용 중인 로그는 여기에서 지워지지 않습니다.</value>
+  </data>
+  <data name="StorageStatusAccessibleName" xml:space="preserve">
+    <value>앱 관리 저장소 상태: {status}</value>
+  </data>
+  <data name="StorageStorageCouldntCheckedHeading" xml:space="preserve">
+    <value>저장소를 확인할 수 없음</value>
+  </data>
+  <data name="StrokesOfMaximum" xml:space="preserve">
+    <value>키 입력 {maximum, plural, other {#개}} 중 {count, number}개</value>
+  </data>
+  <data name="SystemDefault" xml:space="preserve">
+    <value>시스템 기본값</value>
+  </data>
+  <data name="SystemDefaultWithValue" xml:space="preserve">
+    <value>시스템 기본값({value})</value>
+  </data>
+  <data name="TabCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {탭 없음} other {탭 #개}}</value>
+  </data>
+  <data name="TerminalAskBeforeClosingRunningSessionsLabel" xml:space="preserve">
+    <value>실행 중인 세션을 닫기 전에 확인</value>
+  </data>
+  <data name="TerminalBellLabel" xml:space="preserve">
+    <value>벨</value>
+  </data>
+  <data name="TerminalBlinkCursorLabel" xml:space="preserve">
+    <value>커서 깜빡임</value>
+  </data>
+  <data name="TerminalClipboardReadLabel" xml:space="preserve">
+    <value>클립보드 읽기</value>
+  </data>
+  <data name="TerminalClipboardWriteLabel" xml:space="preserve">
+    <value>클립보드 쓰기</value>
+  </data>
+  <data name="TerminalCompatibilityLabel" xml:space="preserve">
+    <value>호환성</value>
+  </data>
+  <data name="TerminalConnectionStartupSettingsLiveText" xml:space="preserve">
+    <value>연결 시작 설정은 저장된 각 연결 또는 저장된 화면 패널에 저장되며, 이 프로필은 터미널 동작과 렌더링만 제어합니다.</value>
+  </data>
+  <data name="TerminalContinuityHeading" xml:space="preserve">
+    <value>연속성</value>
+  </data>
+  <data name="TerminalCursorBufferHeading" xml:space="preserve">
+    <value>커서 및 버퍼</value>
+  </data>
+  <data name="TerminalCursorShapeLabel" xml:space="preserve">
+    <value>커서 모양</value>
+  </data>
+  <data name="TerminalCustomizeTerminalBehaviorAppearanceDescription" xml:space="preserve">
+    <value>터미널 동작과 화면 모양을 사용자 정의합니다. 변경 사항은 새 세션에 적용됩니다.</value>
+  </data>
+  <data name="TerminalEnableIMEInputLabel" xml:space="preserve">
+    <value>IME 입력 사용</value>
+  </data>
+  <data name="TerminalEndManagedRemoteSessionAccessibleName" xml:space="preserve">
+    <value>관리형 원격 세션 종료</value>
+  </data>
+  <data name="TerminalEndSessionButton" xml:space="preserve">
+    <value>세션 종료</value>
+  </data>
+  <data name="TerminalForgetButton" xml:space="preserve">
+    <value>기록 지우기</value>
+  </data>
+  <data name="TerminalForgetManagedRemoteSessionRecordAccessibleName" xml:space="preserve">
+    <value>관리형 원격 세션 기록 지우기</value>
+  </data>
+  <data name="TerminalHowCaretDrawnHowDescription" xml:space="preserve">
+    <value>커서를 그리는 방식과 각 세션에서 유지하는 기록의 양입니다.</value>
+  </data>
+  <data name="TerminalInputSafetyHeading" xml:space="preserve">
+    <value>입력 및 안전</value>
+  </data>
+  <data name="TerminalIntegrationCompatibilityHeading" xml:space="preserve">
+    <value>통합 및 호환성</value>
+  </data>
+  <data name="TerminalManagedRemoteSessionsHeading" xml:space="preserve">
+    <value>관리형 원격 세션</value>
+  </data>
+  <data name="TerminalMultiplexSSHTerminalsLabel" xml:space="preserve">
+    <value>SSH 터미널 다중화</value>
+  </data>
+  <data name="TerminalNewSSHTerminalsUseDescription" xml:space="preserve">
+    <value>새 SSH 터미널은 앱에서 관리하는 tmux 세션을 사용하며, 대체 수단으로 GNU Screen을 사용합니다. 연결을 끊거나 Asura를 닫아도 세션은 유지되며, 패널, 탭 또는 작업 공간을 명시적으로 닫으면 종료됩니다.</value>
+  </data>
+  <data name="TerminalNoManagedRemoteSessionsText" xml:space="preserve">
+    <value>관리형 원격 세션 없음</value>
+  </data>
+  <data name="TerminalOpenTerminalLinksLabel" xml:space="preserve">
+    <value>터미널 링크 열기</value>
+  </data>
+  <data name="TerminalScrollbackLinesLabel" xml:space="preserve">
+    <value>스크롤백 줄 수</value>
+  </data>
+  <data name="TerminalSessionsCreatedAsuraRemainDescription" xml:space="preserve">
+    <value>Asura에서 만든 세션은 종료하거나 기록을 지울 때까지 여기에 유지됩니다.</value>
+  </data>
+  <data name="TerminalShellIntegrationLabel" xml:space="preserve">
+    <value>셸 통합</value>
+  </data>
+  <data name="TerminalTerminalKeymapLabel" xml:space="preserve">
+    <value>터미널 키맵</value>
+  </data>
+  <data name="TerminalTerminalSettingsApplyNewSessionsDescription" xml:space="preserve">
+    <value>터미널 설정은 새 세션에 적용됩니다.</value>
+  </data>
+  <data name="TimeFormatLabel" xml:space="preserve">
+    <value>시간 형식</value>
+  </data>
+  <data name="TipAddPanel" xml:space="preserve">
+    <value>패널 추가</value>
+  </data>
+  <data name="TipCloseTab" xml:space="preserve">
+    <value>탭 닫기</value>
+  </data>
+  <data name="TipNewTab" xml:space="preserve">
+    <value>새 탭</value>
+  </data>
+  <data name="TipRunStatement" xml:space="preserve">
+    <value>구문 실행</value>
+  </data>
+  <data name="TipToggleAgentPanel" xml:space="preserve">
+    <value>에이전트 패널 표시 또는 숨기기</value>
+  </data>
+  <data name="TwelveHour" xml:space="preserve">
+    <value>12시간제</value>
+  </data>
+  <data name="TwentyFourHour" xml:space="preserve">
+    <value>24시간제</value>
+  </data>
+  <data name="VaultDpapiStatus" xml:space="preserve">
+    <value>자격 증명이 Windows 사용자 계정에 맞게 암호화됩니다.</value>
+  </data>
+  <data name="VaultDpapiUnavailable" xml:space="preserve">
+    <value>Windows DPAPI 볼트는 Windows에서만 사용할 수 있습니다.</value>
+  </data>
+  <data name="VaultInstallSecretTool" xml:space="preserve">
+    <value>{store}에 암호를 저장하려면 libsecret의 secret-tool 명령을 설치한 다음 Asura를 다시 시작하세요.</value>
+  </data>
+  <data name="VaultKeychainUnavailable" xml:space="preserve">
+    <value>Keychain Services는 macOS에서만 사용할 수 있습니다.</value>
+  </data>
+  <data name="VaultMemoryOnlyStatus" xml:space="preserve">
+    <value>자격 증명은 현재 프로세스에서만 사용할 수 있으며 재시작 후에는 유지되지 않습니다.</value>
+  </data>
+  <data name="VaultOpenFailed" xml:space="preserve">
+    <value>Asura에서 {store}을(를) 열 수 없습니다. Asura를 다시 시작한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="VaultPassphraseStatus" xml:space="preserve">
+    <value>자격 증명이 볼트 암호로 암호화됩니다.</value>
+  </data>
+  <data name="VaultPlatformUnsupported" xml:space="preserve">
+    <value>Asura는 이 운영 체제에서 암호와 키를 저장할 수 없습니다.</value>
+  </data>
+  <data name="VaultSecretServiceUnavailable" xml:space="preserve">
+    <value>Secret Service를 사용하려면 Linux와 사용 가능한 secret-tool 실행 파일이 필요합니다.</value>
+  </data>
+  <data name="VaultStoredInLoginStatus" xml:space="preserve">
+    <value>자격 증명이 로그인 {store}에 저장됩니다.</value>
+  </data>
+  <data name="VaultStoredInStatus" xml:space="preserve">
+    <value>자격 증명이 {store}에 저장됩니다.</value>
+  </data>
+  <data name="VaultWindowsOnly" xml:space="preserve">
+    <value>{store}은(는) Windows에서만 사용할 수 있습니다.</value>
+  </data>
+  <data name="WarningCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {경고 없음} other {경고 #개}}</value>
+  </data>
+  <data name="WorkspacesAsuraUsesAppleContainerText" xml:space="preserve">
+    <value>Asura는 이 Mac에서 각 격리된 작업 공간을 자체 영구 환경에서 실행하기 위해 Apple container를 사용합니다. Apple container를 설치하고 시작한 다음 Asura를 다시 시작하세요.</value>
+  </data>
+  <data name="WorkspacesCustomAIButton" xml:space="preserve">
+    <value>사용자 지정 AI</value>
+  </data>
+  <data name="WorkspacesCustomNetworkButton" xml:space="preserve">
+    <value>사용자 지정 네트워크</value>
+  </data>
+  <data name="WorkspacesDeleteSavedScreenTooltip" xml:space="preserve">
+    <value>저장된 화면 삭제</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedSavedScreenAccessibleName" xml:space="preserve">
+    <value>선택한 저장된 화면 삭제</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedWorkspaceAccessibleName" xml:space="preserve">
+    <value>선택한 작업 공간 삭제</value>
+  </data>
+  <data name="WorkspacesDeleteWorkspaceTooltip" xml:space="preserve">
+    <value>작업 공간 삭제</value>
+  </data>
+  <data name="WorkspacesDismissButton" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="WorkspacesDismissSavedScreenDeleteNoticeAccessibleName" xml:space="preserve">
+    <value>저장된 화면 삭제 알림 닫기</value>
+  </data>
+  <data name="WorkspacesEditLayoutAccessibleName" xml:space="preserve">
+    <value>레이아웃 {name} 편집</value>
+  </data>
+  <data name="WorkspacesEditScreenAccessibleName" xml:space="preserve">
+    <value>저장된 화면 {name} 편집</value>
+  </data>
+  <data name="WorkspacesEditWorkspaceAccessibleName" xml:space="preserve">
+    <value>작업 공간 {name} 편집</value>
+  </data>
+  <data name="WorkspacesExportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>Asura 설정 내보내기</value>
+  </data>
+  <data name="WorkspacesExportButton" xml:space="preserve">
+    <value>내보내기…</value>
+  </data>
+  <data name="WorkspacesExportImportConnectionsScreensDescription" xml:space="preserve">
+    <value>연결, 화면, 레이아웃, 프로필, 테마 및 키보드 단축키를 하나의 JSON 파일로 내보내거나 가져옵니다.</value>
+  </data>
+  <data name="WorkspacesExportImportHeading" xml:space="preserve">
+    <value>내보내기 및 가져오기</value>
+  </data>
+  <data name="WorkspacesHasAISettingsOwnTooltip" xml:space="preserve">
+    <value>앱 기본값 대신 자체 AI 설정 사용</value>
+  </data>
+  <data name="WorkspacesHasNetworkSettingsOwnTooltip" xml:space="preserve">
+    <value>앱 기본값 대신 자체 네트워크 설정 사용</value>
+  </data>
+  <data name="WorkspacesImportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>Asura 설정 가져오기</value>
+  </data>
+  <data name="WorkspacesImportButton" xml:space="preserve">
+    <value>가져오기…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerButton" xml:space="preserve">
+    <value>Apple container 설치…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerEnableTitle" xml:space="preserve">
+    <value>작업 공간 격리를 사용하려면 Apple container 설치</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerRuntimeAccessibleName" xml:space="preserve">
+    <value>Apple container 런타임 설치</value>
+  </data>
+  <data name="WorkspacesIsolatedText" xml:space="preserve">
+    <value>격리됨</value>
+  </data>
+  <data name="WorkspacesIsolatedWorkspaceAccessibleName" xml:space="preserve">
+    <value>{name} 격리됨</value>
+  </data>
+  <data name="WorkspacesLayoutCantSave" xml:space="preserve">
+    <value>Asura에서 아직 레이아웃을 저장할 수 없습니다. 모든 슬롯이 그리드에 배치되었는지 확인한 다음 다시 저장하세요.</value>
+  </data>
+  <data name="WorkspacesLayoutChangesPending" xml:space="preserve">
+    <value>먼저 현재 레이아웃 변경 사항을 저장하거나 취소하세요.</value>
+  </data>
+  <data name="WorkspacesLayoutDefaultName" xml:space="preserve">
+    <value>레이아웃</value>
+  </data>
+  <data name="WorkspacesLayoutDesignerButton" xml:space="preserve">
+    <value>레이아웃 디자이너…</value>
+  </data>
+  <data name="WorkspacesLayoutGridRange" xml:space="preserve">
+    <value>레이아웃의 행과 열 수는 1에서 4 사이여야 합니다.</value>
+  </data>
+  <data name="WorkspacesLayoutMissing" xml:space="preserve">
+    <value>해당 레이아웃이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="WorkspacesLayoutsHeading" xml:space="preserve">
+    <value>레이아웃</value>
+  </data>
+  <data name="WorkspacesManageSavedWorkspacesScreensDescription" xml:space="preserve">
+    <value>저장된 작업 공간, 열리는 화면 및 실행 레이아웃을 관리합니다.</value>
+  </data>
+  <data name="WorkspacesMoveAsuraSetupLabel" xml:space="preserve">
+    <value>Asura 설정 이동</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenAccessibleName" xml:space="preserve">
+    <value>새 저장된 화면</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenTooltip" xml:space="preserve">
+    <value>새 저장된 화면…</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceAccessibleName" xml:space="preserve">
+    <value>새 작업 공간</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceTooltip" xml:space="preserve">
+    <value>새 작업 공간…</value>
+  </data>
+  <data name="WorkspacesNoLayoutsHeading" xml:space="preserve">
+    <value>레이아웃 없음</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerFirst" xml:space="preserve">
+    <value>레이아웃을 저장하기 전에 레이아웃 디자이너를 먼저 여세요.</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerMakeOneDescription" xml:space="preserve">
+    <value>레이아웃을 만들려면 레이아웃 디자이너를 여세요.</value>
+  </data>
+  <data name="WorkspacesOwnAiAccessibleName" xml:space="preserve">
+    <value>{name}에 자체 AI 설정 있음</value>
+  </data>
+  <data name="WorkspacesOwnNetworkAccessibleName" xml:space="preserve">
+    <value>{name}에 자체 네트워크 설정 있음</value>
+  </data>
+  <data name="WorkspacesReopenTabsPanelsConnectionsDescription" xml:space="preserve">
+    <value>이전 세션의 탭, 패널, 연결 및 위치를 다시 엽니다.</value>
+  </data>
+  <data name="WorkspacesRestoreSavedScreenJustDeletedHelpText" xml:space="preserve">
+    <value>방금 삭제한 저장된 화면을 복원합니다.</value>
+  </data>
+  <data name="WorkspacesRestoreSessionsOnStartLabel" xml:space="preserve">
+    <value>시작 시 세션 복원</value>
+  </data>
+  <data name="WorkspacesRunsOwnPersistentEnvironmentTooltip" xml:space="preserve">
+    <value>자체 영구 환경에서 실행</value>
+  </data>
+  <data name="WorkspacesSavedScreensHeading" xml:space="preserve">
+    <value>저장된 화면</value>
+  </data>
+  <data name="WorkspacesStartupHeading" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="WorkspacesUndoBringsBackSavedHelpText" xml:space="preserve">
+    <value>실행 취소하면 저장된 화면이 이전 상태 그대로 복원됩니다. 해당 화면을 이미 표시 중인 탭은 변경되지 않습니다.</value>
+  </data>
+  <data name="WorkspacesUndoButton" xml:space="preserve">
+    <value>실행 취소</value>
+  </data>
+  <data name="WorkspacesUndoDeletedSavedScreenAccessibleName" xml:space="preserve">
+    <value>저장된 화면 삭제 실행 취소</value>
+  </data>
+  <data name="WorkspacesWorkspacesHeading" xml:space="preserve">
+    <value>작업 공간</value>
+  </data>
+</root>

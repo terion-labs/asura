@@ -1,0 +1,1377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFileFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να προσθέσει το επιλεγμένο αρχείο. {reason}</value>
+  </data>
+  <data name="AddFilterConditionName" xml:space="preserve">
+    <value>Προσθήκη συνθήκης φίλτρου</value>
+  </data>
+  <data name="AddFilterConditionTooltip" xml:space="preserve">
+    <value>Προσθήκη συνθήκης</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Προσθήκη γραμμής</value>
+  </data>
+  <data name="AddRowMenuName" xml:space="preserve">
+    <value>Προσθήκη γραμμής βάσης δεδομένων από το μενού περιβάλλοντος</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Προσθήκη γραμμής βάσης δεδομένων</value>
+  </data>
+  <data name="AddRowTooltip" xml:space="preserve">
+    <value>Προσθήκη γραμμής</value>
+  </data>
+  <data name="ApplyCellEditorName" xml:space="preserve">
+    <value>Εφαρμογή τιμής επεξεργαστή κελιού βάσης δεδομένων</value>
+  </data>
+  <data name="ApplyFilterName" xml:space="preserve">
+    <value>Εφαρμογή φίλτρου πίνακα</value>
+  </data>
+  <data name="CatalogExtractionTimedOut" xml:space="preserve">
+    <value>Η εξαγωγή καταλόγου διακόπηκε μετά από {seconds} δευτερόλεπτα.</value>
+  </data>
+  <data name="CatalogFirstObjectsOnly" xml:space="preserve">
+    <value>Φορτώθηκαν μόνο τα πρώτα {loaded} από {total} αντικείμενα.</value>
+  </data>
+  <data name="CatalogIntrinsicLimit" xml:space="preserve">
+    <value>Ο κατάλογος εγγενών συμβόλων έφτασε το ασφαλές όριο μεταδεδομένων του.</value>
+  </data>
+  <data name="CatalogIntrinsicTimedOut" xml:space="preserve">
+    <value>Η εξαγωγή εγγενών συμβόλων διακόπηκε μετά από {seconds} δευτερόλεπτα.</value>
+  </data>
+  <data name="CatalogIntrinsicUnavailable" xml:space="preserve">
+    <value>Τα εγγενή μεταδεδομένα SQL δεν ήταν διαθέσιμα για αυτή τη σύνδεση.</value>
+  </data>
+  <data name="CatalogParameterCountLimit" xml:space="preserve">
+    <value>Ο κατάλογος ρουτινών έφτασε το ασφαλές όριο πλήθους παραμέτρων του.</value>
+  </data>
+  <data name="CatalogRoutineArityContradicts" xml:space="preserve">
+    <value>Η λίστα ρουτινών παραλείπει τη ρουτίνα «{routine}», επειδή το πλήθος ορισμάτων της έρχεται σε αντίθεση με τις παραμέτρους της.</value>
+  </data>
+  <data name="CatalogRoutineArityInvalid" xml:space="preserve">
+    <value>Η λίστα ρουτινών παραλείπει τη ρουτίνα «{routine}», επειδή τα μεταδεδομένα πλήθους ορισμάτων της δεν είναι έγκυρα.</value>
+  </data>
+  <data name="CatalogRoutineArityTooLarge" xml:space="preserve">
+    <value>Η λίστα ρουτινών παραλείπει τη ρουτίνα «{routine}», επειδή το πλήθος ορισμάτων της υπερβαίνει το όριο ασφαλείας.</value>
+  </data>
+  <data name="CatalogRoutineBudgetSpent" xml:space="preserve">
+    <value>Ο κατάλογος ρουτινών δεν διέθετε άλλο υπόλοιπο πόρων μεταδεδομένων.</value>
+  </data>
+  <data name="CatalogRoutineCountLimit" xml:space="preserve">
+    <value>Ο κατάλογος ρουτινών έφτασε το ασφαλές όριο πλήθους ρουτινών του.</value>
+  </data>
+  <data name="CatalogRoutineLimit" xml:space="preserve">
+    <value>Ο κατάλογος ρουτινών έφτασε το ασφαλές όριο μεταδεδομένων του.</value>
+  </data>
+  <data name="CatalogRoutineParametersInconsistent" xml:space="preserve">
+    <value>Η λίστα ρουτινών παραλείπει τη ρουτίνα «{routine}», επειδή τα μεταδεδομένα παραμέτρων της είναι ασυνεπή.</value>
+  </data>
+  <data name="CatalogRoutineSizeLimit" xml:space="preserve">
+    <value>Ο κατάλογος ρουτινών έφτασε το ασφαλές όριο μεγέθους μεταδεδομένων του.</value>
+  </data>
+  <data name="CatalogRoutineTimedOut" xml:space="preserve">
+    <value>Η εξαγωγή ρουτινών διακόπηκε μετά από {seconds} δευτερόλεπτα.</value>
+  </data>
+  <data name="CatalogRoutinesUnavailable" xml:space="preserve">
+    <value>Τα μεταδεδομένα ρουτινών δεν ήταν διαθέσιμα για αυτή τη σύνδεση.</value>
+  </data>
+  <data name="CatalogSizeLimit" xml:space="preserve">
+    <value>Ο κατάλογος έφτασε το ασφαλές όριο μεγέθους μεταδεδομένων του.</value>
+  </data>
+  <data name="CellEditorDialogName" xml:space="preserve">
+    <value>Παράθυρο διαλόγου επεξεργαστή κελιού βάσης δεδομένων</value>
+  </data>
+  <data name="CellEditorTitle" xml:space="preserve">
+    <value>Επεξεργαστής κελιού</value>
+  </data>
+  <data name="CellEditorValueName" xml:space="preserve">
+    <value>Τιμή επεξεργαστή κελιού για τη στήλη {column}</value>
+  </data>
+  <data name="ChooseFileForColumnTitle" xml:space="preserve">
+    <value>Επιλογή αρχείου για τη στήλη «{column}»</value>
+  </data>
+  <data name="ChooseFilterColumnAndOperator" xml:space="preserve">
+    <value>Επιλέξτε πρώτα στήλη και τελεστή.</value>
+  </data>
+  <data name="ClearFilterName" xml:space="preserve">
+    <value>Εκκαθάριση φίλτρου πίνακα</value>
+  </data>
+  <data name="ClipboardCopyTooLarge" xml:space="preserve">
+    <value>Τα δεδομένα είναι πολύ μεγάλα για το πρόχειρο. Εξαγάγετε την τρέχουσα σελίδα σε αρχείο αντ’ αυτού.</value>
+  </data>
+  <data name="ClipboardNoText" xml:space="preserve">
+    <value>Το πρόχειρο δεν περιέχει κείμενο.</value>
+  </data>
+  <data name="ClipboardValueTooLarge" xml:space="preserve">
+    <value>Η τιμή του προχείρου είναι μεγαλύτερη από 16 MiB.</value>
+  </data>
+  <data name="ClipboardWriteFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αντιγράψει στο πρόχειρο. {reason}</value>
+  </data>
+  <data name="CloseCellEditorName" xml:space="preserve">
+    <value>Κλείσιμο επεξεργαστή κελιού βάσης δεδομένων</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Κλείσιμο πλαισίου βάσης δεδομένων</value>
+  </data>
+  <data name="CloseRowInspectorName" xml:space="preserve">
+    <value>Κλείσιμο επιθεωρητή γραμμής</value>
+  </data>
+  <data name="CloseRowInspectorTooltip" xml:space="preserve">
+    <value>Κλείσιμο επιθεωρητή γραμμής</value>
+  </data>
+  <data name="ColumnNotEditable" xml:space="preserve">
+    <value>Η στήλη {column} χρειάζεται μια τιμή που δεν μπορεί να τροποποιηθεί με ασφάλεια εδώ. Επεξεργαστείτε την με SQL αντ’ αυτού.</value>
+  </data>
+  <data name="ColumnNotNullable" xml:space="preserve">
+    <value>Η στήλη {column} δεν επιτρέπει NULL.</value>
+  </data>
+  <data name="ColumnRequiresBoolean" xml:space="preserve">
+    <value>Η στήλη {column} απαιτεί true ή false.</value>
+  </data>
+  <data name="ColumnRequiresFile" xml:space="preserve">
+    <value>Η στήλη {column} απαιτεί τιμή αρχείου.</value>
+  </data>
+  <data name="ColumnRequiresValue" xml:space="preserve">
+    <value>Η στήλη {column} απαιτεί μια τιμή.</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Απαιτείται όνομα σύνδεσης.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Συνδεδεμένο στο {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Σύνδεση στο {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Αδυναμία σύνδεσης στο {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Χωρίς σύνδεση</value>
+  </data>
+  <data name="ConnectionStringUnreadable" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να διαβάσει αυτή τη συμβολοσειρά σύνδεσης για {driver}. Ελέγξτε τη μορφή της ή επιλέξτε «Παράμετροι» και συμπληρώστε τα πεδία αντ’ αυτού.</value>
+  </data>
+  <data name="ConnectionSummaryName" xml:space="preserve">
+    <value>Σύνοψη σύνδεσης</value>
+  </data>
+  <data name="CopyCellValue" xml:space="preserve">
+    <value>Αντιγραφή τιμής κελιού</value>
+  </data>
+  <data name="CopyCellValueName" xml:space="preserve">
+    <value>Αντιγραφή της ενεργής τιμής κελιού βάσης δεδομένων</value>
+  </data>
+  <data name="CopyColumnValues" xml:space="preserve">
+    <value>Αντιγραφή όλων των τιμών στήλης</value>
+  </data>
+  <data name="CopyColumnValuesName" xml:space="preserve">
+    <value>Αντιγραφή όλων των τιμών της ενεργής στήλης βάσης δεδομένων</value>
+  </data>
+  <data name="CopyObjectNameName" xml:space="preserve">
+    <value>Αντιγραφή ονόματος αυτού του αντικειμένου</value>
+  </data>
+  <data name="CopyRow" xml:space="preserve">
+    <value>Αντιγραφή γραμμής</value>
+  </data>
+  <data name="CopyRowAs" xml:space="preserve">
+    <value>Αντιγραφή γραμμής ως</value>
+  </data>
+  <data name="CopyRowAsCsvName" xml:space="preserve">
+    <value>Αντιγραφή της επιλεγμένης γραμμής βάσης δεδομένων ως CSV</value>
+  </data>
+  <data name="CopyRowAsInsertName" xml:space="preserve">
+    <value>Αντιγραφή της επιλεγμένης γραμμής βάσης δεδομένων ως εντολή SQL INSERT</value>
+  </data>
+  <data name="CopyRowAsInsertTooltip" xml:space="preserve">
+    <value>Αντιγραφή εκτελέσιμης εντολής INSERT για την ενεργή βάση δεδομένων.</value>
+  </data>
+  <data name="CopyRowAsInsertUnavailable" xml:space="preserve">
+    <value>Η αντιγραφή ως INSERT απαιτεί γραμμές από έναν μόνο πίνακα.</value>
+  </data>
+  <data name="CopyRowAsJsonName" xml:space="preserve">
+    <value>Αντιγραφή της επιλεγμένης γραμμής βάσης δεδομένων ως JSON</value>
+  </data>
+  <data name="CopyRowAsName" xml:space="preserve">
+    <value>Αντιγραφή της επιλεγμένης γραμμής βάσης δεδομένων ως</value>
+  </data>
+  <data name="CopyRowFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αντιγράψει την επιλεγμένη γραμμή. {reason}</value>
+  </data>
+  <data name="CopyRowName" xml:space="preserve">
+    <value>Αντιγραφή της επιλεγμένης γραμμής βάσης δεδομένων</value>
+  </data>
+  <data name="CopyValueFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αντιγράψει την επιλεγμένη τιμή. {reason}</value>
+  </data>
+  <data name="CsvColumnNameTooLong" xml:space="preserve">
+    <value>Ένα όνομα στήλης στην πρώτη γραμμή του αρχείου CSV υπερβαίνει τους {limit} χαρακτήρες. Συντομεύστε το και δοκιμάστε ξανά την εισαγωγή.</value>
+  </data>
+  <data name="CsvColumnNotText" xml:space="preserve">
+    <value>Η στήλη «{column}» δεν μπορεί να δεχτεί κείμενο, επομένως δεν μπορεί να εισαχθεί από CSV.</value>
+  </data>
+  <data name="CsvDuplicateColumns" xml:space="preserve">
+    <value>{count, plural, one {Τα ονόματα στηλών σε ένα αρχείο CSV πρέπει να είναι μοναδικά, αλλά το {names} εμφανίζεται περισσότερες από μία φορές. Μετονομάστε τις επαναλαμβανόμενες στήλες και δοκιμάστε ξανά την εισαγωγή.} other {Τα ονόματα στηλών σε ένα αρχείο CSV πρέπει να είναι μοναδικά, αλλά τα {names} εμφανίζονται περισσότερες από μία φορές. Μετονομάστε τις επαναλαμβανόμενες στήλες και δοκιμάστε ξανά την εισαγωγή.}}</value>
+  </data>
+  <data name="CsvEmpty" xml:space="preserve">
+    <value>Το αρχείο CSV είναι κενό. Επιλέξτε ένα αρχείο του οποίου η πρώτη γραμμή ονομάζει τις στήλες.</value>
+  </data>
+  <data name="CsvFileTooLarge" xml:space="preserve">
+    <value>Το αρχείο CSV είναι πολύ μεγάλο για εισαγωγή. Εισαγάγετε ένα αρχείο έως 16 MB ή χωρίστε το σε μικρότερα αρχεία.</value>
+  </data>
+  <data name="CsvGeneratedColumn" xml:space="preserve">
+    <value>Η στήλη CSV «{column}» συμπληρώνεται από τη βάση δεδομένων, επομένως δεν μπορεί να εισαχθεί.</value>
+  </data>
+  <data name="CsvMissingColumnName" xml:space="preserve">
+    <value>Κάθε στήλη χρειάζεται ένα όνομα στην πρώτη γραμμή του αρχείου CSV. Προσθέστε τα ονόματα που λείπουν και δοκιμάστε ξανά την εισαγωγή.</value>
+  </data>
+  <data name="CsvNoRows" xml:space="preserve">
+    <value>Το αρχείο CSV δεν έχει γραμμές δεδομένων.</value>
+  </data>
+  <data name="CsvQuoteInsideValue" xml:space="preserve">
+    <value>Το αρχείο CSV περιέχει εισαγωγικό μέσα σε τιμή χωρίς εισαγωγικά, στον χαρακτήρα {position, number}. Βάλτε την τιμή σε εισαγωγικά, διπλασιάστε το εσωτερικό εισαγωγικό και δοκιμάστε ξανά την εισαγωγή.</value>
+  </data>
+  <data name="CsvReadFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να διαβάσει το αρχείο CSV. Ελέγξτε ότι είναι κείμενο διαχωρισμένο με κόμματα με τα ονόματα στηλών στην πρώτη γραμμή και δοκιμάστε ξανά την εισαγωγή.</value>
+  </data>
+  <data name="CsvRowError" xml:space="preserve">
+    <value>Γραμμή CSV {row, number}: {error}</value>
+  </data>
+  <data name="CsvRowWidthMismatch" xml:space="preserve">
+    <value>Η γραμμή {row, number} του αρχείου CSV έχει {values, plural, one {# τιμή} other {# τιμές}}, αλλά η κεφαλίδα έχει {columns, plural, one {# στήλη} other {# στήλες}}. Διορθώστε αυτή τη γραμμή και δοκιμάστε ξανά την εισαγωγή.</value>
+  </data>
+  <data name="CsvTextAfterQuote" xml:space="preserve">
+    <value>Το αρχείο CSV έχει κείμενο μετά από εισαγωγικό κλεισίματος, στον χαρακτήρα {position, number}. Διορθώστε τα εισαγωγικά και δοκιμάστε ξανά την εισαγωγή.</value>
+  </data>
+  <data name="CsvTooLargeToStage" xml:space="preserve">
+    <value>Η εισαγωγή είναι πολύ μεγάλη για να προετοιμαστεί μονομιάς. Εισαγάγετε λιγότερες γραμμές κάθε φορά.</value>
+  </data>
+  <data name="CsvTooManyCells" xml:space="preserve">
+    <value>Η εισαγωγή θα άλλαζε περισσότερα από {limit} κελιά. Εισαγάγετε λιγότερες γραμμές κάθε φορά.</value>
+  </data>
+  <data name="CsvTooManyColumns" xml:space="preserve">
+    <value>Μια γραμμή του αρχείου CSV έχει περισσότερες από {count, plural, one {# στήλη} other {# στήλες}}. Αφαιρέστε τις επιπλέον στήλες και δοκιμάστε ξανά την εισαγωγή.</value>
+  </data>
+  <data name="CsvTooManyRows" xml:space="preserve">
+    <value>Το αρχείο CSV έχει περισσότερες από {limit} γραμμές. Χωρίστε το σε αρχεία με το πολύ τόσες γραμμές και εισαγάγετε το καθένα ξεχωριστά.</value>
+  </data>
+  <data name="CsvUnclosedQuote" xml:space="preserve">
+    <value>Το αρχείο CSV τελειώνει μέσα σε τιμή εντός εισαγωγικών. Προσθέστε το εισαγωγικό κλεισίματος που λείπει και δοκιμάστε ξανά την εισαγωγή.</value>
+  </data>
+  <data name="CsvUnknownColumn" xml:space="preserve">
+    <value>Η στήλη CSV «{column}» δεν υπάρχει σε αυτόν τον πίνακα.</value>
+  </data>
+  <data name="CurrentDatabaseName" xml:space="preserve">
+    <value>Τρέχουσα βάση δεδομένων</value>
+  </data>
+  <data name="DatabasePerspectiveDiagram" xml:space="preserve">
+    <value>Διάγραμμα ER</value>
+  </data>
+  <data name="DatabasePerspectiveDiagramName" xml:space="preserve">
+    <value>Εμφάνιση διαγράμματος ER Mermaid της βάσης δεδομένων</value>
+  </data>
+  <data name="DatabasePerspectiveName" xml:space="preserve">
+    <value>Προβολή βάσης δεδομένων</value>
+  </data>
+  <data name="DatabasePerspectiveObjects" xml:space="preserve">
+    <value>Αντικείμενα</value>
+  </data>
+  <data name="DatabasePerspectiveObjectsName" xml:space="preserve">
+    <value>Εμφάνιση αντικειμένων βάσης δεδομένων</value>
+  </data>
+  <data name="DatabaseProfileValidationConnectionString" xml:space="preserve">
+    <value>Μια αποθηκευμένη σύνδεση βάσης δεδομένων χρειάζεται συμβολοσειρά σύνδεσης.</value>
+  </data>
+  <data name="DatabaseProfileValidationInlineTunnel" xml:space="preserve">
+    <value>Μια ενσωματωμένη σήραγγα βάσης δεδομένων πρέπει να είναι τελικό σημείο SSH.</value>
+  </data>
+  <data name="DatabaseProfileValidationTunnelBoth" xml:space="preserve">
+    <value>Μια σύνδεση βάσης δεδομένων μπορεί να δρομολογηθεί μέσω αποθηκευμένης σύνδεσης ή δικής της σήραγγας, όχι και των δύο.</value>
+  </data>
+  <data name="DeleteRow" xml:space="preserve">
+    <value>Διαγραφή γραμμής</value>
+  </data>
+  <data name="DeleteRowMenuName" xml:space="preserve">
+    <value>Διαγραφή της επιλεγμένης γραμμής βάσης δεδομένων από το μενού περιβάλλοντος</value>
+  </data>
+  <data name="DeleteRowsMenu" xml:space="preserve">
+    <value>{count, plural, one {Διαγραφή # γραμμής} other {Διαγραφή # γραμμών}}</value>
+  </data>
+  <data name="DeleteRowsName" xml:space="preserve">
+    <value>Διαγραφή των επιλεγμένων γραμμών βάσης δεδομένων</value>
+  </data>
+  <data name="DeleteRowsTooltip" xml:space="preserve">
+    <value>Διαγραφή των επιλεγμένων γραμμών</value>
+  </data>
+  <data name="DiagramChangedWhileSaving" xml:space="preserve">
+    <value>Το διάγραμμα βάσης δεδομένων άλλαξε όσο ήταν ανοιχτό το παράθυρο αποθήκευσης. Αποθηκεύστε το ξανά.</value>
+  </data>
+  <data name="DiagramCopyFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αντιγράψει το διάγραμμα. {reason}</value>
+  </data>
+  <data name="DiagramCopySource" xml:space="preserve">
+    <value>Αντιγραφή πηγαίου κώδικα</value>
+  </data>
+  <data name="DiagramCopySourceName" xml:space="preserve">
+    <value>Αντιγραφή πηγαίου κώδικα διαγράμματος ER Mermaid</value>
+  </data>
+  <data name="DiagramCopySvg" xml:space="preserve">
+    <value>Αντιγραφή SVG</value>
+  </data>
+  <data name="DiagramCopySvgName" xml:space="preserve">
+    <value>Αντιγραφή του σχεδιασμένου SVG διαγράμματος ER Mermaid</value>
+  </data>
+  <data name="DiagramFit" xml:space="preserve">
+    <value>Προσαρμογή</value>
+  </data>
+  <data name="DiagramFitName" xml:space="preserve">
+    <value>Προσαρμογή διαγράμματος ER</value>
+  </data>
+  <data name="DiagramFitTooltip" xml:space="preserve">
+    <value>Προσαρμογή ολόκληρου του διαγράμματος</value>
+  </data>
+  <data name="DiagramMustRenderForSvg" xml:space="preserve">
+    <value>Το διάγραμμα πρέπει να ολοκληρώσει τη σχεδίαση πριν μπορέσετε να το εξαγάγετε ως SVG. Επιλέξτε Mermaid Markdown για να εξαγάγετε ολόκληρο το σχήμα χωρίς σχεδίαση.</value>
+  </data>
+  <data name="DiagramName" xml:space="preserve">
+    <value>Σχεδιασμένο διάγραμμα ER Mermaid</value>
+  </data>
+  <data name="DiagramRenderFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να σχεδιάσει το διάγραμμα ER. {reason}</value>
+  </data>
+  <data name="DiagramSave" xml:space="preserve">
+    <value>Αποθήκευση…</value>
+  </data>
+  <data name="DiagramSaveFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αποθηκεύσει το διάγραμμα. {reason}</value>
+  </data>
+  <data name="DiagramSaveName" xml:space="preserve">
+    <value>Αποθήκευση διαγράμματος ER Mermaid</value>
+  </data>
+  <data name="DiagramStoppedResponding" xml:space="preserve">
+    <value>Το διάγραμμα σταμάτησε να ανταποκρίνεται. Ανοίξτε το ξανά για να σχεδιαστεί εκ νέου.</value>
+  </data>
+  <data name="DiagramTooLargeForClipboard" xml:space="preserve">
+    <value>Αυτό το διάγραμμα είναι πολύ μεγάλο για το πρόχειρο. Αποθηκεύστε το σε αρχείο για να διατηρήσετε ολόκληρο το διάγραμμα.</value>
+  </data>
+  <data name="DiagramZoomInName" xml:space="preserve">
+    <value>Μεγέθυνση διαγράμματος ER</value>
+  </data>
+  <data name="DiagramZoomInTooltip" xml:space="preserve">
+    <value>Μεγέθυνση</value>
+  </data>
+  <data name="DiagramZoomOutName" xml:space="preserve">
+    <value>Σμίκρυνση διαγράμματος ER</value>
+  </data>
+  <data name="DiagramZoomOutTooltip" xml:space="preserve">
+    <value>Σμίκρυνση</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Αποσύνδεση</value>
+  </data>
+  <data name="DriverDatabasePathLabel" xml:space="preserve">
+    <value>Διαδρομή βάσης δεδομένων</value>
+  </data>
+  <data name="DriverServiceLabel" xml:space="preserve">
+    <value>Υπηρεσία</value>
+  </data>
+  <data name="DuplicateRow" xml:space="preserve">
+    <value>Δημιουργία αντιγράφου γραμμής</value>
+  </data>
+  <data name="DuplicateRowName" xml:space="preserve">
+    <value>Δημιουργία αντιγράφου της επιλεγμένης γραμμής βάσης δεδομένων</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Επεξεργασία αυτής της σύνδεσης βάσης δεδομένων</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Επεξεργασία σύνδεσης…</value>
+  </data>
+  <data name="EditingInnoDbOnly" xml:space="preserve">
+    <value>Μόνο οι συναλλακτικοί πίνακες InnoDB υποστηρίζουν ασφαλή επεξεργασία γραμμών.</value>
+  </data>
+  <data name="EditingKeyNotParameterizable" xml:space="preserve">
+    <value>Αυτός ο τύπος πρωτεύοντος κλειδιού δεν μπορεί να παραμετροποιηθεί με ασφάλεια.</value>
+  </data>
+  <data name="EditingNeedsPrimaryKey" xml:space="preserve">
+    <value>Απαιτείται πρωτεύον κλειδί για ασφαλή επεξεργασία γραμμών.</value>
+  </data>
+  <data name="EditingNotAdvertised" xml:space="preserve">
+    <value>Αυτή η βάση δεδομένων δεν δηλώνει υποστήριξη ασφαλούς επεξεργασίας γραμμών.</value>
+  </data>
+  <data name="EditingRowChanged" xml:space="preserve">
+    <value>Η γραμμή άλλαξε από τη στιγμή που φορτώθηκε.</value>
+  </data>
+  <data name="EditingViewsReadOnly" xml:space="preserve">
+    <value>Οι προβολές είναι μόνο για ανάγνωση.</value>
+  </data>
+  <data name="EmptyResultHint" xml:space="preserve">
+    <value>Συνδεθείτε και έπειτα εκτελέστε μια εντολή ή επιλέξτε ένα αντικείμενο για προεπισκόπηση των γραμμών του.</value>
+  </data>
+  <data name="EnterConnectionStringFirst" xml:space="preserve">
+    <value>Εισαγάγετε πρώτα μια συμβολοσειρά σύνδεσης.</value>
+  </data>
+  <data name="EnterConnectionStringOrUrl" xml:space="preserve">
+    <value>Εισαγάγετε πρώτα μια συμβολοσειρά σύνδεσης ή URL.</value>
+  </data>
+  <data name="EnterStatement" xml:space="preserve">
+    <value>Εισαγάγετε μια εντολή για εκτέλεση.</value>
+  </data>
+  <data name="ErrorConnectionLost" xml:space="preserve">
+    <value>Η σύνδεση με τη βάση δεδομένων χάθηκε.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Σφάλμα βάσης δεδομένων</value>
+  </data>
+  <data name="ErrorOutcomeUnknown" xml:space="preserve">
+    <value>Το Asura έχασε την επαφή με τη βάση δεδομένων πριν επιβεβαιώσει το αποτέλεσμα, οπότε η αλλαγή μπορεί να έγινε ή να μην έγινε. Επαναφορτώστε τα δεδομένα και ελέγξτε τα πριν δοκιμάσετε ξανά.</value>
+  </data>
+  <data name="ErrorReconnectNextStep" xml:space="preserve">
+    <value>Επανασυνδεθείτε και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="ErrorSecureConnection" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να δημιουργήσει ασφαλή σύνδεση. Ελέγξτε τις ρυθμίσεις TLS της σύνδεσης και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="ErrorServerSaid" xml:space="preserve">
+    <value>Η βάση δεδομένων ανέφερε: {reason}</value>
+  </data>
+  <data name="ErrorServerUnreachable" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να επικοινωνήσει με τον διακομιστή της βάσης δεδομένων. Ελέγξτε τον κεντρικό υπολογιστή και τη θύρα, βεβαιωθείτε ότι ο διακομιστής εκτελείται και συνδεθείτε ξανά.</value>
+  </data>
+  <data name="ErrorStatementsMayHaveRun" xml:space="preserve">
+    <value>Εντολές πριν από αυτήν ενδέχεται να έχουν ήδη εκτελεστεί. Ελέγξτε τη βάση δεδομένων πριν την εκτελέσετε ξανά.</value>
+  </data>
+  <data name="ErrorTimedOut" xml:space="preserve">
+    <value>Η βάση δεδομένων δεν απάντησε εγκαίρως.</value>
+  </data>
+  <data name="ErrorTimedOutNextStep" xml:space="preserve">
+    <value>Ελέγξτε τη σύνδεση και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="ExpandedCellEditorName" xml:space="preserve">
+    <value>Ανεπτυγμένος επεξεργαστής κελιού</value>
+  </data>
+  <data name="ExportChooseFolder" xml:space="preserve">
+    <value>Επιλέξτε φάκελο για την εξαγωγή της σελίδας.</value>
+  </data>
+  <data name="ExportLocationUnsafe" xml:space="preserve">
+    <value>Αυτή η τοποθεσία δεν μπορεί να αντικατασταθεί με ασφάλεια. Επιλέξτε έναν φάκελο σε αυτόν τον υπολογιστή, ώστε μια διακοπείσα εξαγωγή να μην προκαλέσει φθορά σε υπάρχον αρχείο.</value>
+  </data>
+  <data name="ExportPage" xml:space="preserve">
+    <value>Εξαγωγή σελίδας…</value>
+  </data>
+  <data name="ExportPageChanged" xml:space="preserve">
+    <value>Η σελίδα της βάσης δεδομένων άλλαξε όσο ήταν ανοιχτό το παράθυρο αποθήκευσης. Ξεκινήστε την εξαγωγή ξανά.</value>
+  </data>
+  <data name="ExportPageDialogTitle" xml:space="preserve">
+    <value>Εξαγωγή σελίδας</value>
+  </data>
+  <data name="ExportPageFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να εξαγάγει τη σελίδα. {reason}</value>
+  </data>
+  <data name="ExportPageName" xml:space="preserve">
+    <value>Εξαγωγή της τρέχουσας σελίδας βάσης δεδομένων</value>
+  </data>
+  <data name="ExportUnsupportedExtension" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να εξαγάγει μια σελίδα ως αρχείο «{extension}». Χρησιμοποιήστε όνομα που τελειώνει σε .csv ή .json.</value>
+  </data>
+  <data name="FailedConnect" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να συνδεθεί στη βάση δεδομένων.</value>
+  </data>
+  <data name="FailedLoadRows" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να φορτώσει τις γραμμές.</value>
+  </data>
+  <data name="FailedOpenDiagram" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να ανοίξει το διάγραμμα.</value>
+  </data>
+  <data name="FailedOpenValue" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να ανοίξει την πλήρη τιμή.</value>
+  </data>
+  <data name="FailedReloadAfterSave" xml:space="preserve">
+    <value>Οι αλλαγές αποθηκεύτηκαν, αλλά το Asura δεν μπόρεσε να επαναφορτώσει τις γραμμές.</value>
+  </data>
+  <data name="FailedRunStatement" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να εκτελέσει την εντολή.</value>
+  </data>
+  <data name="FailedSaveChanges" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αποθηκεύσει τις αλλαγές.</value>
+  </data>
+  <data name="FieldDatabaseLabel" xml:space="preserve">
+    <value>Βάση δεδομένων</value>
+  </data>
+  <data name="FilePathRequired" xml:space="preserve">
+    <value>Απαιτείται διαδρομή αρχείου βάσης δεδομένων.</value>
+  </data>
+  <data name="FileTypeCsv" xml:space="preserve">
+    <value>Δεδομένα CSV</value>
+  </data>
+  <data name="FileTypeJson" xml:space="preserve">
+    <value>Δεδομένα JSON</value>
+  </data>
+  <data name="FileTypeMermaidMarkdown" xml:space="preserve">
+    <value>Mermaid Markdown</value>
+  </data>
+  <data name="FileTypeSvgDiagram" xml:space="preserve">
+    <value>Διάγραμμα SVG</value>
+  </data>
+  <data name="FilterColumnGone" xml:space="preserve">
+    <value>Η στήλη «{column}» δεν είναι πλέον διαθέσιμη.</value>
+  </data>
+  <data name="FilterColumnName" xml:space="preserve">
+    <value>Στήλη φίλτρου</value>
+  </data>
+  <data name="FilterColumnWatermark" xml:space="preserve">
+    <value>Στήλη</value>
+  </data>
+  <data name="FilterConditionEnabledName" xml:space="preserve">
+    <value>Συμπερίληψη αυτής της συνθήκης φίλτρου</value>
+  </data>
+  <data name="FilterConditionEnabledTooltip" xml:space="preserve">
+    <value>Συμπερίληψη αυτής της συνθήκης κατά την εφαρμογή του φίλτρου</value>
+  </data>
+  <data name="FilterListCount" xml:space="preserve">
+    <value>Τα φίλτρα IN απαιτούν από 1 έως {max} τιμές διαχωρισμένες με κόμμα.</value>
+  </data>
+  <data name="FilterListTooLong" xml:space="preserve">
+    <value>Οι λίστες φίλτρων περιορίζονται σε 64 KiB κειμένου.</value>
+  </data>
+  <data name="FilterOperatorAtLeast" xml:space="preserve">
+    <value>Τουλάχιστον</value>
+  </data>
+  <data name="FilterOperatorAtMost" xml:space="preserve">
+    <value>Το πολύ</value>
+  </data>
+  <data name="FilterOperatorContains" xml:space="preserve">
+    <value>Περιέχει</value>
+  </data>
+  <data name="FilterOperatorEndsWith" xml:space="preserve">
+    <value>Τελειώνει σε</value>
+  </data>
+  <data name="FilterOperatorEqual" xml:space="preserve">
+    <value>Ισούται με</value>
+  </data>
+  <data name="FilterOperatorGreaterThan" xml:space="preserve">
+    <value>Μεγαλύτερο από</value>
+  </data>
+  <data name="FilterOperatorIn" xml:space="preserve">
+    <value>Μέσα σε</value>
+  </data>
+  <data name="FilterOperatorIsNotNull" xml:space="preserve">
+    <value>Δεν είναι NULL</value>
+  </data>
+  <data name="FilterOperatorIsNull" xml:space="preserve">
+    <value>Είναι NULL</value>
+  </data>
+  <data name="FilterOperatorLessThan" xml:space="preserve">
+    <value>Μικρότερο από</value>
+  </data>
+  <data name="FilterOperatorName" xml:space="preserve">
+    <value>Τελεστής φίλτρου</value>
+  </data>
+  <data name="FilterOperatorNotContains" xml:space="preserve">
+    <value>Δεν περιέχει</value>
+  </data>
+  <data name="FilterOperatorNotEqual" xml:space="preserve">
+    <value>Δεν ισούται με</value>
+  </data>
+  <data name="FilterOperatorNotIn" xml:space="preserve">
+    <value>Όχι μέσα σε</value>
+  </data>
+  <data name="FilterOperatorStartsWith" xml:space="preserve">
+    <value>Ξεκινά με</value>
+  </data>
+  <data name="FilterOperatorWatermark" xml:space="preserve">
+    <value>Τελεστής</value>
+  </data>
+  <data name="FilterToggle" xml:space="preserve">
+    <value>Φίλτρο</value>
+  </data>
+  <data name="FilterValueName" xml:space="preserve">
+    <value>Τιμή φίλτρου</value>
+  </data>
+  <data name="ImportBusy" xml:space="preserve">
+    <value>Δεν είναι δυνατή η εισαγωγή γραμμών αυτή τη στιγμή. Δοκιμάστε ξανά όταν ολοκληρωθεί η τρέχουσα αλλαγή.</value>
+  </data>
+  <data name="ImportCsv" xml:space="preserve">
+    <value>Εισαγωγή CSV…</value>
+  </data>
+  <data name="ImportCsvDialogTitle" xml:space="preserve">
+    <value>Εισαγωγή γραμμών CSV</value>
+  </data>
+  <data name="ImportCsvFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να εισαγάγει το αρχείο CSV. {reason}</value>
+  </data>
+  <data name="ImportCsvName" xml:space="preserve">
+    <value>Εισαγωγή γραμμών βάσης δεδομένων από CSV</value>
+  </data>
+  <data name="ImportPageChangedWhileOpen" xml:space="preserve">
+    <value>Η σελίδα της βάσης δεδομένων άλλαξε όσο ήταν ανοιχτό το αρχείο CSV. Ξεκινήστε την εισαγωγή ξανά.</value>
+  </data>
+  <data name="ImportPageChangedWhileReading" xml:space="preserve">
+    <value>Η σελίδα της βάσης δεδομένων άλλαξε κατά την ανάγνωση του αρχείου CSV. Ξεκινήστε την εισαγωγή ξανά.</value>
+  </data>
+  <data name="ImportedPanelNeedsConnection" xml:space="preserve">
+    <value>Αυτό το πλαίσιο βάσης δεδομένων που εισήχθη χρειάζεται σύνδεση. Ο τοπικός προορισμός συσκευής και τα διαπιστευτήριά του δεν εισήχθησαν.</value>
+  </data>
+  <data name="IndexesColumnsHeader" xml:space="preserve">
+    <value>Στήλες</value>
+  </data>
+  <data name="IndexesGridName" xml:space="preserve">
+    <value>Ευρετήρια αντικειμένου βάσης δεδομένων</value>
+  </data>
+  <data name="IndexesNameHeader" xml:space="preserve">
+    <value>Ευρετήριο</value>
+  </data>
+  <data name="IndexesPredicateHeader" xml:space="preserve">
+    <value>Κατηγόρημα ή παράσταση</value>
+  </data>
+  <data name="IndexesStatusHeader" xml:space="preserve">
+    <value>Κατάσταση</value>
+  </data>
+  <data name="IndexesUniqueHeader" xml:space="preserve">
+    <value>Μοναδικό</value>
+  </data>
+  <data name="InsertValueUnsafe" xml:space="preserve">
+    <value>Η τιμή στη στήλη «{column}» δεν μπορεί να γραφτεί με ασφάλεια σε σενάριο INSERT. Αντιγράψτε τις γραμμές με άλλον τρόπο, όπως CSV.</value>
+  </data>
+  <data name="InspectorApplyFieldName" xml:space="preserve">
+    <value>Εφαρμογή {name}</value>
+  </data>
+  <data name="InspectorApplyValueTooltip" xml:space="preserve">
+    <value>Εφαρμογή (προετοιμάζει την αλλαγή· η Αποθήκευση καταχωρεί τη γραμμή)</value>
+  </data>
+  <data name="InspectorCopyAsCsvName" xml:space="preserve">
+    <value>Αντιγραφή της γραμμής ως CSV</value>
+  </data>
+  <data name="InspectorCopyAsInsertName" xml:space="preserve">
+    <value>Αντιγραφή της γραμμής ως εντολή SQL INSERT</value>
+  </data>
+  <data name="InspectorCopyAsInsertTooltip" xml:space="preserve">
+    <value>Εκτελέσιμη εντολή INSERT για την ενεργή βάση δεδομένων</value>
+  </data>
+  <data name="InspectorCopyAsJsonName" xml:space="preserve">
+    <value>Αντιγραφή της γραμμής ως JSON</value>
+  </data>
+  <data name="InspectorCopyAsLabel" xml:space="preserve">
+    <value>Αντιγραφή ως</value>
+  </data>
+  <data name="InspectorCopyAsName" xml:space="preserve">
+    <value>Αντιγραφή της γραμμής σε άλλη μορφή</value>
+  </data>
+  <data name="InspectorCopyAsTooltip" xml:space="preserve">
+    <value>Αντιγραφή αυτής της γραμμής σε άλλη μορφή</value>
+  </data>
+  <data name="InspectorDraftValueName" xml:space="preserve">
+    <value>Πρόχειρη τιμή για {name}</value>
+  </data>
+  <data name="InspectorEditFieldName" xml:space="preserve">
+    <value>Επεξεργασία {name}</value>
+  </data>
+  <data name="InspectorEditValueTooltip" xml:space="preserve">
+    <value>Επεξεργασία αυτής της τιμής</value>
+  </data>
+  <data name="InspectorRevertFieldName" xml:space="preserve">
+    <value>Επαναφορά {name}</value>
+  </data>
+  <data name="InspectorRevertValueTooltip" xml:space="preserve">
+    <value>Επαναφορά αυτής της επεξεργασίας</value>
+  </data>
+  <data name="InvalidValueBoolean" xml:space="preserve">
+    <value>Το «{value}» δεν είναι true ή false.</value>
+  </data>
+  <data name="InvalidValueDate" xml:space="preserve">
+    <value>Το «{value}» δεν είναι ημερομηνία, όπως 2026-10-08.</value>
+  </data>
+  <data name="InvalidValueDuration" xml:space="preserve">
+    <value>Το «{value}» δεν είναι διάρκεια, όπως 01:30:00.</value>
+  </data>
+  <data name="InvalidValueGuid" xml:space="preserve">
+    <value>Το «{value}» δεν είναι UUID.</value>
+  </data>
+  <data name="InvalidValueInteger" xml:space="preserve">
+    <value>Το «{value}» δεν είναι ακέραιος αριθμός.</value>
+  </data>
+  <data name="InvalidValueJson" xml:space="preserve">
+    <value>Το «{value}» δεν είναι έγκυρο JSON.</value>
+  </data>
+  <data name="InvalidValueNumber" xml:space="preserve">
+    <value>Το «{value}» δεν είναι αριθμός.</value>
+  </data>
+  <data name="InvalidValueOther" xml:space="preserve">
+    <value>Το «{value}» δεν είναι τιμή που δέχεται αυτή η στήλη.</value>
+  </data>
+  <data name="InvalidValueTime" xml:space="preserve">
+    <value>Το «{value}» δεν είναι ώρα, όπως 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestamp" xml:space="preserve">
+    <value>Το «{value}» δεν είναι ημερομηνία και ώρα, όπως 2026-10-08 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestampWithZone" xml:space="preserve">
+    <value>Το «{value}» δεν είναι ημερομηνία και ώρα με ζώνη ώρας, όπως 2026-10-08 14:30:00+02:00.</value>
+  </data>
+  <data name="InvalidValueUnsignedInteger" xml:space="preserve">
+    <value>Το «{value}» δεν είναι ακέραιος αριθμός 0 ή μεγαλύτερος.</value>
+  </data>
+  <data name="JsonExportDuplicateColumn" xml:space="preserve">
+    <value>Η εξαγωγή JSON χρειάζεται μοναδικά ονόματα στηλών και το «{column}» εμφανίζεται περισσότερες από μία φορές. Εξαγάγετε ως CSV αντ’ αυτού.</value>
+  </data>
+  <data name="KillSwitchBlocking" xml:space="preserve">
+    <value>Η διαδρομή του χώρου εργασίας είναι εκτός λειτουργίας και ο διακόπτης διακοπής (kill switch) αποκλείει την κίνηση μέχρι να επανέλθει. Επανασυνδέστε το δίκτυο του χώρου εργασίας ή απενεργοποιήστε τον διακόπτη διακοπής στις Ρυθμίσεις χώρου εργασίας και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="NextPageName" xml:space="preserve">
+    <value>Εμφάνιση επόμενης σελίδας βάσης δεδομένων</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Επόμενη σελίδα</value>
+  </data>
+  <data name="NextStepCheckConnection" xml:space="preserve">
+    <value>Ελέγξτε τις ρυθμίσεις της σύνδεσης και συνδεθείτε ξανά.</value>
+  </data>
+  <data name="NextStepCheckFilters" xml:space="preserve">
+    <value>Ελέγξτε τα φίλτρα και την ταξινόμηση και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="NextStepCorrectValues" xml:space="preserve">
+    <value>Οι επεξεργασίες σας διατηρήθηκαν. Διορθώστε τις τιμές και αποθηκεύστε ξανά.</value>
+  </data>
+  <data name="NextStepReloadTable" xml:space="preserve">
+    <value>Επαναφορτώστε τον πίνακα για να τις δείτε.</value>
+  </data>
+  <data name="NextStepSaveAgain" xml:space="preserve">
+    <value>Οι επεξεργασίες σας διατηρήθηκαν. Αποθηκεύστε ξανά· αν συνεχίσει να αποτυγχάνει, επανασυνδεθείτε.</value>
+  </data>
+  <data name="NextStepTryAgain" xml:space="preserve">
+    <value>Δοκιμάστε ξανά· αν συνεχίσει να αποτυγχάνει, επανασυνδεθείτε.</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Χωρίς σύνδεση — επιλέξτε μία από το μενού συνδέσεων.</value>
+  </data>
+  <data name="ObjectActionsName" xml:space="preserve">
+    <value>Ενέργειες αντικειμένου βάσης δεδομένων</value>
+  </data>
+  <data name="ObjectCount" xml:space="preserve">
+    <value>{count, plural, =0 {Κανένα αντικείμενο} one {# αντικείμενο} other {# αντικείμενα}}</value>
+  </data>
+  <data name="ObjectFilterName" xml:space="preserve">
+    <value>Φιλτράρισμα αντικειμένων βάσης δεδομένων</value>
+  </data>
+  <data name="ObjectFilterWatermark" xml:space="preserve">
+    <value>Φιλτράρισμα αντικειμένων</value>
+  </data>
+  <data name="ObjectKindTable" xml:space="preserve">
+    <value>Πίνακας</value>
+  </data>
+  <data name="ObjectKindView" xml:space="preserve">
+    <value>Προβολή</value>
+  </data>
+  <data name="ObjectListSplitterName" xml:space="preserve">
+    <value>Αλλαγή μεγέθους λίστας αντικειμένων βάσης δεδομένων</value>
+  </data>
+  <data name="ObjectPerspectiveData" xml:space="preserve">
+    <value>Δεδομένα</value>
+  </data>
+  <data name="ObjectPerspectiveDataName" xml:space="preserve">
+    <value>Εμφάνιση δεδομένων πίνακα</value>
+  </data>
+  <data name="ObjectPerspectiveIndexes" xml:space="preserve">
+    <value>Ευρετήρια</value>
+  </data>
+  <data name="ObjectPerspectiveIndexesName" xml:space="preserve">
+    <value>Εμφάνιση ευρετηρίων πίνακα</value>
+  </data>
+  <data name="ObjectPerspectiveName" xml:space="preserve">
+    <value>Προβολή αντικειμένου</value>
+  </data>
+  <data name="ObjectPerspectiveStructure" xml:space="preserve">
+    <value>Δομή</value>
+  </data>
+  <data name="ObjectPerspectiveStructureName" xml:space="preserve">
+    <value>Εμφάνιση δομής πίνακα</value>
+  </data>
+  <data name="ObjectPickerName" xml:space="preserve">
+    <value>Επιλογή αντικειμένου βάσης δεδομένων</value>
+  </data>
+  <data name="ObjectPickerPlaceholder" xml:space="preserve">
+    <value>Αντικείμενα</value>
+  </data>
+  <data name="OpenCellEditor" xml:space="preserve">
+    <value>Άνοιγμα επεξεργαστή κελιού…</value>
+  </data>
+  <data name="OpenCellEditorName" xml:space="preserve">
+    <value>Άνοιγμα του ενεργού κελιού βάσης δεδομένων στον επεξεργαστή κελιού</value>
+  </data>
+  <data name="OpenInNewPanel" xml:space="preserve">
+    <value>Άνοιγμα σε νέο πλαίσιο</value>
+  </data>
+  <data name="OpenInNewPanelName" xml:space="preserve">
+    <value>Άνοιγμα αυτού του αντικειμένου σε νέο πλαίσιο δίπλα σε αυτό</value>
+  </data>
+  <data name="OpenInNewTab" xml:space="preserve">
+    <value>Άνοιγμα σε νέα καρτέλα</value>
+  </data>
+  <data name="OpenInNewTabName" xml:space="preserve">
+    <value>Άνοιγμα αυτού του αντικειμένου σε νέα καρτέλα</value>
+  </data>
+  <data name="OpenInViewer" xml:space="preserve">
+    <value>Άνοιγμα σε πρόγραμμα προβολής</value>
+  </data>
+  <data name="OpenInViewerName" xml:space="preserve">
+    <value>Άνοιγμα αυτής της βάσης δεδομένων σε καρτέλα βάσης δεδομένων</value>
+  </data>
+  <data name="OpenInViewerTooltip" xml:space="preserve">
+    <value>Άνοιγμα αυτής της βάσης δεδομένων σε πλήρη καρτέλα προβολής</value>
+  </data>
+  <data name="OpenObjectName" xml:space="preserve">
+    <value>Άνοιγμα {name}</value>
+  </data>
+  <data name="OpenStructure" xml:space="preserve">
+    <value>Άνοιγμα δομής</value>
+  </data>
+  <data name="OpenStructureName" xml:space="preserve">
+    <value>Άνοιγμα της δομής αυτού του αντικειμένου</value>
+  </data>
+  <data name="OracleEmptyText" xml:space="preserve">
+    <value>Η Oracle αποθηκεύει το κενό κείμενο ως NULL. Εισαγάγετε τιμή για τη στήλη «{column}» ή ορίστε την σε NULL.</value>
+  </data>
+  <data name="OtherCount" xml:space="preserve">
+    <value>{count, plural, one {# ακόμη} other {# ακόμη}}</value>
+  </data>
+  <data name="OverviewSchemaHeader" xml:space="preserve">
+    <value>Σχήμα</value>
+  </data>
+  <data name="PageEmptySummary" xml:space="preserve">
+    <value>Καμία γραμμή · {elapsed} ms</value>
+  </data>
+  <data name="PagePosition" xml:space="preserve">
+    <value>Σελίδα {page, number}</value>
+  </data>
+  <data name="PagePositionName" xml:space="preserve">
+    <value>Θέση σελίδας βάσης δεδομένων</value>
+  </data>
+  <data name="PagePositionOfTotal" xml:space="preserve">
+    <value>Σελίδα {page, number} από {pages, number}</value>
+  </data>
+  <data name="PageSizeOutOfRange" xml:space="preserve">
+    <value>Το μέγεθος σελίδας πρέπει να είναι μεταξύ 1 και {max}.</value>
+  </data>
+  <data name="PageSummary" xml:space="preserve">
+    <value>Γραμμές {first, number}–{last, number} · {elapsed} ms</value>
+  </data>
+  <data name="PageTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {Πρώτη # γραμμή · η σελιδοποίηση απαιτεί πρωτεύον κλειδί · {elapsed} ms} other {Πρώτες # γραμμές · η σελιδοποίηση απαιτεί πρωτεύον κλειδί · {elapsed} ms}}</value>
+  </data>
+  <data name="PanelKindLabel" xml:space="preserve">
+    <value>Βάση δεδομένων</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Πλαίσιο βάσης δεδομένων</value>
+  </data>
+  <data name="PasswordPromptBody" xml:space="preserve">
+    <value>Αυτή η σύνδεση είναι αποθηκευμένη χωρίς κωδικό πρόσβασης. Ο κωδικός πρόσβασης που εισάγετε χρησιμοποιείται μόνο για αυτή τη συνεδρία.</value>
+  </data>
+  <data name="PasswordPromptCancelName" xml:space="preserve">
+    <value>Ακύρωση προτροπής κωδικού πρόσβασης</value>
+  </data>
+  <data name="PasswordPromptConnectName" xml:space="preserve">
+    <value>Σύνδεση με αυτόν τον κωδικό πρόσβασης</value>
+  </data>
+  <data name="PasswordPromptFallbackName" xml:space="preserve">
+    <value>Βάση δεδομένων</value>
+  </data>
+  <data name="PasswordPromptFieldName" xml:space="preserve">
+    <value>Κωδικός πρόσβασης βάσης δεδομένων</value>
+  </data>
+  <data name="PasswordPromptFieldNameFor" xml:space="preserve">
+    <value>Κωδικός πρόσβασης {name}</value>
+  </data>
+  <data name="PasswordPromptSaveBody" xml:space="preserve">
+    <value>Χρησιμοποιήστε αυτόν τον κωδικό πρόσβασης για την τρέχουσα συνεδρία ή αποθηκεύστε τον με ασφάλεια για μελλοντικές συνδέσεις.</value>
+  </data>
+  <data name="PasswordPromptSavePasswordName" xml:space="preserve">
+    <value>Αποθήκευση κωδικού πρόσβασης στο {store}</value>
+  </data>
+  <data name="PasswordPromptTitle" xml:space="preserve">
+    <value>Κωδικός πρόσβασης βάσης δεδομένων</value>
+  </data>
+  <data name="PasswordPromptTitleFor" xml:space="preserve">
+    <value>Κωδικός πρόσβασης {name}</value>
+  </data>
+  <data name="PasteCell" xml:space="preserve">
+    <value>Επικόλληση</value>
+  </data>
+  <data name="PasteCellName" xml:space="preserve">
+    <value>Επικόλληση τιμής κελιού βάσης δεδομένων από το πρόχειρο</value>
+  </data>
+  <data name="PasteFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να κάνει επικόλληση από το πρόχειρο. {reason}</value>
+  </data>
+  <data name="PendingChangesBeforeConnectionChange" xml:space="preserve">
+    <value>Αποθηκεύστε ή επαναφέρετε τις εκκρεμείς αλλαγές γραμμών πριν αλλάξετε τη σύνδεση.</value>
+  </data>
+  <data name="PendingChangesBeforeDatabaseSwitch" xml:space="preserve">
+    <value>Αποθηκεύστε ή επαναφέρετε τις εκκρεμείς αλλαγές γραμμών πριν αλλάξετε βάση δεδομένων.</value>
+  </data>
+  <data name="PendingChangesBeforeDisconnect" xml:space="preserve">
+    <value>Αποθηκεύστε ή επαναφέρετε τις εκκρεμείς αλλαγές γραμμών πριν αποσυνδεθείτε.</value>
+  </data>
+  <data name="PendingChangesBeforeDriverChange" xml:space="preserve">
+    <value>Αποθηκεύστε ή επαναφέρετε τις εκκρεμείς αλλαγές γραμμών πριν αλλάξετε το πρόγραμμα οδήγησης βάσης δεδομένων.</value>
+  </data>
+  <data name="PendingChangesBeforeLeavingObject" xml:space="preserve">
+    <value>Αποθηκεύστε ή επαναφέρετε τις εκκρεμείς αλλαγές γραμμών πριν αποχωρήσετε από αυτό το αντικείμενο.</value>
+  </data>
+  <data name="PendingChangesBeforeOpeningObject" xml:space="preserve">
+    <value>Αποθηκεύστε ή επαναφέρετε τις εκκρεμείς αλλαγές γραμμών πριν ανοίξετε άλλο αντικείμενο.</value>
+  </data>
+  <data name="PendingChangesBeforeReconnect" xml:space="preserve">
+    <value>Αποθηκεύστε ή επαναφέρετε τις εκκρεμείς αλλαγές γραμμών πριν επανασυνδεθείτε.</value>
+  </data>
+  <data name="PendingChangesBeforeRouteChange" xml:space="preserve">
+    <value>Αποθηκεύστε ή επαναφέρετε τις εκκρεμείς αλλαγές γραμμών πριν αλλάξετε τη διαδρομή σύνδεσης.</value>
+  </data>
+  <data name="PendingChangesBeforeRunningSql" xml:space="preserve">
+    <value>Αποθηκεύστε ή επαναφέρετε τις εκκρεμείς αλλαγές γραμμών πριν εκτελέσετε SQL.</value>
+  </data>
+  <data name="PendingChangesFirst" xml:space="preserve">
+    <value>Αποθηκεύστε ή επαναφέρετε πρώτα τις εκκρεμείς αλλαγές γραμμών.</value>
+  </data>
+  <data name="PortOutOfRange" xml:space="preserve">
+    <value>Η θύρα πρέπει να είναι αριθμός μεταξύ 1 και 65535.</value>
+  </data>
+  <data name="PreviousPageName" xml:space="preserve">
+    <value>Εμφάνιση προηγούμενης σελίδας βάσης δεδομένων</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Προηγούμενη σελίδα</value>
+  </data>
+  <data name="QueryResultsTitle" xml:space="preserve">
+    <value>Αποτελέσματα ερωτήματος</value>
+  </data>
+  <data name="QuerySummary" xml:space="preserve">
+    <value>{count, plural, =0 {Καμία γραμμή · {elapsed} ms} one {# γραμμή · {elapsed} ms} other {# γραμμές · {elapsed} ms}}</value>
+  </data>
+  <data name="QueryTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {Πρώτη # γραμμή (περικομμένη) · {elapsed} ms} other {Πρώτες # γραμμές (περικομμένες) · {elapsed} ms}}</value>
+  </data>
+  <data name="QuickFilter" xml:space="preserve">
+    <value>Γρήγορο φίλτρο</value>
+  </data>
+  <data name="QuickFilterContains" xml:space="preserve">
+    <value>{column} Περιέχει {value}</value>
+  </data>
+  <data name="QuickFilterHasPrefix" xml:space="preserve">
+    <value>{column} Έχει πρόθεμα {value}</value>
+  </data>
+  <data name="QuickFilterHasSuffix" xml:space="preserve">
+    <value>{column} Τελειώνει σε {value}</value>
+  </data>
+  <data name="QuickFilterItemName" xml:space="preserve">
+    <value>Γρήγορο φιλτράρισμα της στήλης {column} με {filterOperator}</value>
+  </data>
+  <data name="QuickFilterName" xml:space="preserve">
+    <value>Γρήγορο φιλτράρισμα του ενεργού κελιού βάσης δεδομένων</value>
+  </data>
+  <data name="QuickFilterNoValue" xml:space="preserve">
+    <value>Η στήλη {column} δεν περιέχει έγκυρη τιμή φίλτρου.</value>
+  </data>
+  <data name="QuickFilterNotContains" xml:space="preserve">
+    <value>{column} Δεν περιέχει {value}</value>
+  </data>
+  <data name="QuickFilterUnavailable" xml:space="preserve">
+    <value>Ο τελεστής {filterOperator} δεν είναι διαθέσιμος για τη στήλη {column}.</value>
+  </data>
+  <data name="ReadOnlyDisplayOnlyKey" xml:space="preserve">
+    <value>Αυτή η τιμή πρωτεύοντος κλειδιού δεν μπορεί να τροποποιηθεί με ασφάλεια εδώ. Επεξεργαστείτε την με SQL αντ’ αυτού.</value>
+  </data>
+  <data name="ReadOnlyQueryNotOneTable" xml:space="preserve">
+    <value>Αυτό το αποτέλεσμα ερωτήματος δεν αντιστοιχεί επακριβώς σε έναν επεξεργάσιμο πίνακα.</value>
+  </data>
+  <data name="ReadOnlyReasonName" xml:space="preserve">
+    <value>Αιτία κατάστασης μόνο για ανάγνωση βάσης δεδομένων</value>
+  </data>
+  <data name="ReadOnlyRunPreview" xml:space="preserve">
+    <value>Εκτελέστε προεπισκόπηση πίνακα για να επεξεργαστείτε γραμμές.</value>
+  </data>
+  <data name="ReadOnlyStatementResult" xml:space="preserve">
+    <value>Αυτό το αποτέλεσμα εντολής μπορεί να αντιγραφεί ή να εξαχθεί, αλλά δεν μπορεί να επανεκτελεστεί, να φιλτραριστεί, να ταξινομηθεί ή να επεξεργαστεί με ασφάλεια.</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>Επανασύνδεση</value>
+  </data>
+  <data name="RecoveryError" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να επαναφέρει τη σύνδεση βάσης δεδομένων. Ξεκλειδώστε το {store} και δοκιμάστε ξανά ή επιλέξτε ξανά τη σύνδεση.</value>
+  </data>
+  <data name="RecoveryFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να επαναφέρει αυτή τη σύνδεση βάσης δεδομένων από το {store}. Ξεκλειδώστε το {store} και δοκιμάστε ξανά ή επιλέξτε ξανά τη σύνδεση.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Σύνδεση βάσης δεδομένων</value>
+  </data>
+  <data name="RecoveryRestoring" xml:space="preserve">
+    <value>Επαναφορά της σύνδεσης βάσης δεδομένων από το {store}…</value>
+  </data>
+  <data name="RefreshPageName" xml:space="preserve">
+    <value>Ανανέωση της τρέχουσας σελίδας βάσης δεδομένων</value>
+  </data>
+  <data name="RemoveFilterConditionName" xml:space="preserve">
+    <value>Αφαίρεση αυτής της συνθήκης φίλτρου</value>
+  </data>
+  <data name="RemoveFilterConditionTooltip" xml:space="preserve">
+    <value>Αφαίρεση αυτής της συνθήκης</value>
+  </data>
+  <data name="RevertChanges" xml:space="preserve">
+    <value>Επαναφορά</value>
+  </data>
+  <data name="RevertChangesName" xml:space="preserve">
+    <value>Επαναφορά μη αποθηκευμένων αλλαγών βάσης δεδομένων</value>
+  </data>
+  <data name="RevertChangesTooltip" xml:space="preserve">
+    <value>Επαναφορά μη αποθηκευμένων αλλαγών</value>
+  </data>
+  <data name="RowCountPlain" xml:space="preserve">
+    <value>{count, plural, one {# γραμμή} other {# γραμμές}}</value>
+  </data>
+  <data name="RowsAffectedSummary" xml:space="preserve">
+    <value>{count, plural, one {Επηρεάστηκε # γραμμή · {elapsed} ms} other {Επηρεάστηκαν # γραμμές · {elapsed} ms}}</value>
+  </data>
+  <data name="RowsContextMenuName" xml:space="preserve">
+    <value>Μενού περιβάλλοντος γραμμών βάσης δεδομένων</value>
+  </data>
+  <data name="RowsGridName" xml:space="preserve">
+    <value>Γραμμές βάσης δεδομένων</value>
+  </data>
+  <data name="RowsPerPageHelp" xml:space="preserve">
+    <value>Εισαγάγετε τιμή από 1 έως 5000 και πατήστε Enter</value>
+  </data>
+  <data name="RowsPerPageLabel" xml:space="preserve">
+    <value>Γραμμές ανά σελίδα:</value>
+  </data>
+  <data name="RowsPerPageName" xml:space="preserve">
+    <value>Όριο γραμμών σελίδας βάσης δεδομένων</value>
+  </data>
+  <data name="RowsPerPageTooltip" xml:space="preserve">
+    <value>Γραμμές ανά σελίδα, από 1 έως 5000</value>
+  </data>
+  <data name="RunSqlName" xml:space="preserve">
+    <value>Εκτέλεση εντολής SQL</value>
+  </data>
+  <data name="SaveChangesName" xml:space="preserve">
+    <value>Αποθήκευση αλλαγών βάσης δεδομένων</value>
+  </data>
+  <data name="SaveChangesTooltip" xml:space="preserve">
+    <value>Αποθήκευση αλλαγών</value>
+  </data>
+  <data name="SaveConflict" xml:space="preserve">
+    <value>Η γραμμή άλλαξε στη βάση δεδομένων. Επαναφορτώστε την πριν αποθηκεύσετε ξανά.</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αποθηκεύσει τη σύνδεση στο {store}. Η προηγούμενη αποθηκευμένη σύνδεση παραμένει αμετάβλητη.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αποθηκεύσει τη σύνδεση στο {store}. Η προηγούμενη αποθηκευμένη σύνδεση παραμένει αμετάβλητη. Ενδέχεται να χρειαστεί να αφαιρέσετε ένα αχρησιμοποίητο διαπιστευτήριο ανάκτησης στην ενότητα «Ασφάλεια &amp; μυστικά».</value>
+  </data>
+  <data name="SaveDiagramDialogTitle" xml:space="preserve">
+    <value>Αποθήκευση διαγράμματος ER</value>
+  </data>
+  <data name="SavedChanges" xml:space="preserve">
+    <value>{count, plural, one {Αποθηκεύτηκε # αλλαγή} other {Αποθηκεύτηκαν # αλλαγές}}</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Επιλογή σύνδεσης</value>
+  </data>
+  <data name="SelectedFileTooLarge" xml:space="preserve">
+    <value>Το επιλεγμένο αρχείο είναι μεγαλύτερο από 16 MiB.</value>
+  </data>
+  <data name="SelectedRowTitle" xml:space="preserve">
+    <value>Γραμμή {row, number}</value>
+  </data>
+  <data name="SelectedRowsTitle" xml:space="preserve">
+    <value>Γραμμή {row, number} · {count, number} επιλεγμένες</value>
+  </data>
+  <data name="ServerReasonLine" xml:space="preserve">
+    <value>γραμμή {line}</value>
+  </data>
+  <data name="ServerReasonPosition" xml:space="preserve">
+    <value>θέση {position}</value>
+  </data>
+  <data name="SetCellDefaultName" xml:space="preserve">
+    <value>Ορισμός του ενεργού κελιού βάσης δεδομένων σε DEFAULT από το μενού περιβάλλοντος</value>
+  </data>
+  <data name="SetCellEmpty" xml:space="preserve">
+    <value>Κενό</value>
+  </data>
+  <data name="SetCellEmptyName" xml:space="preserve">
+    <value>Ορισμός του ενεργού κελιού βάσης δεδομένων σε κενό κείμενο</value>
+  </data>
+  <data name="SetCellFromFile" xml:space="preserve">
+    <value>Επιλογή αρχείου…</value>
+  </data>
+  <data name="SetCellFromFileName" xml:space="preserve">
+    <value>Ορισμός του ενεργού κελιού βάσης δεδομένων από αρχείο</value>
+  </data>
+  <data name="SetCellNullName" xml:space="preserve">
+    <value>Ορισμός του ενεργού κελιού βάσης δεδομένων σε NULL από το μενού περιβάλλοντος</value>
+  </data>
+  <data name="SetCellValue" xml:space="preserve">
+    <value>Ορισμός τιμής</value>
+  </data>
+  <data name="SetCellValueName" xml:space="preserve">
+    <value>Ορισμός της ενεργής τιμής κελιού βάσης δεδομένων</value>
+  </data>
+  <data name="SettingsConnectionGone" xml:space="preserve">
+    <value>Αυτή η σύνδεση βάσης δεδομένων δεν υπάρχει πλέον.</value>
+  </data>
+  <data name="SettingsConnectionNameRequired" xml:space="preserve">
+    <value>Μια αποθηκευμένη σύνδεση βάσης δεδομένων χρειάζεται όνομα.</value>
+  </data>
+  <data name="SettingsDraftAlreadySaved" xml:space="preserve">
+    <value>Αυτό το πρόχειρο βάσης δεδομένων έχει ήδη αποθηκευτεί. Ανοίξτε το ξανά πριν το επεξεργαστείτε.</value>
+  </data>
+  <data name="SettingsEnterPasswordFirst" xml:space="preserve">
+    <value>Εισαγάγετε κωδικό πρόσβασης πριν τον αποθηκεύσετε.</value>
+  </data>
+  <data name="SettingsUnusedPasswordNotRemoved" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αφαιρέσει έναν αχρησιμοποίητο κωδικό πρόσβασης βάσης δεδομένων από το {store}. Διαγράψτε τον από «Ρυθμίσεις › Ασφάλεια &amp; μυστικά».</value>
+  </data>
+  <data name="ShowObjectsTooltip" xml:space="preserve">
+    <value>Εμφάνιση αντικειμένων βάσης δεδομένων</value>
+  </data>
+  <data name="ShowOverviewName" xml:space="preserve">
+    <value>Εμφάνιση επισκόπησης βάσης δεδομένων</value>
+  </data>
+  <data name="SingleRowOnly" xml:space="preserve">
+    <value>Επιλέξτε μία μόνο γραμμή για να το χρησιμοποιήσετε.</value>
+  </data>
+  <data name="SortHeaderHelp" xml:space="preserve">
+    <value>{state, select, ascending {{type}, αύξουσα} descending {{type}, φθίνουσα} other {{type}, χωρίς ταξινόμηση}}</value>
+  </data>
+  <data name="SortHeaderName" xml:space="preserve">
+    <value>{state, select, ascending {Ταξινόμηση στήλης βάσης δεδομένων {column}, αύξουσα} descending {Ταξινόμηση στήλης βάσης δεδομένων {column}, φθίνουσα} other {Ταξινόμηση στήλης βάσης δεδομένων {column}, χωρίς ταξινόμηση}}</value>
+  </data>
+  <data name="SpreadsheetRiskName" xml:space="preserve">
+    <value>Κίνδυνος τύπων υπολογιστικών φύλλων</value>
+  </data>
+  <data name="SpreadsheetRiskNotice" xml:space="preserve">
+    <value>Αυτά τα δεδομένα περιέχουν κελιά ή επικεφαλίδες που μοιάζουν με τύπους. Οι εφαρμογές υπολογιστικών φύλλων ενδέχεται να τους εκτελέσουν κατά την επικόλληση ή την εισαγωγή. Οι τιμές παραμένουν αμετάβλητες· ελέγξτε τες πριν τις ανοίξετε σε υπολογιστικό φύλλο.</value>
+  </data>
+  <data name="SqlCompletionUnavailable" xml:space="preserve">
+    <value>Η αυτόματη συμπλήρωση SQL δεν είναι διαθέσιμη.</value>
+  </data>
+  <data name="SqlCoverageNoFunctions" xml:space="preserve">
+    <value>Τα μεταδεδομένα συναρτήσεων διακομιστή δεν είναι διαθέσιμα· οι μη επαληθευμένες ενσωματωμένες συναρτήσεις παραλείπονται.</value>
+  </data>
+  <data name="SqlCoverageNoIntrinsics" xml:space="preserve">
+    <value>Τα μεταδεδομένα εγγενών τελεστών δεν είναι διαθέσιμα· οι μη επαληθευμένες απλές ενσωματωμένες συναρτήσεις παραλείπονται.</value>
+  </data>
+  <data name="SqlCoveragePartial" xml:space="preserve">
+    <value>Τα μεταδεδομένα συναρτήσεων διακομιστή είναι ελλιπή· οι μη επαληθευμένες ενσωματωμένες συναρτήσεις παραλείπονται.</value>
+  </data>
+  <data name="SqlCoverageUserRoutinesOnly" xml:space="preserve">
+    <value>Τα μεταδεδομένα διακομιστή καλύπτουν μόνο ρουτίνες ορισμένες από τον χρήστη· οι μη επαληθευμένες ενσωματωμένες συναρτήσεις παραλείπονται.</value>
+  </data>
+  <data name="SqlEditorName" xml:space="preserve">
+    <value>Εντολή SQL</value>
+  </data>
+  <data name="SqlErrorCount" xml:space="preserve">
+    <value>{count, plural, one {# σφάλμα} other {# σφάλματα}}</value>
+  </data>
+  <data name="SqlLanguageAvailable" xml:space="preserve">
+    <value>Η αυτόματη συμπλήρωση και η επικύρωση SQL είναι διαθέσιμες.</value>
+  </data>
+  <data name="SqlLanguageConnectFirst" xml:space="preserve">
+    <value>Συνδεθείτε σε μια βάση δεδομένων για να ενεργοποιήσετε την αυτόματη συμπλήρωση και την επικύρωση SQL.</value>
+  </data>
+  <data name="SqlLanguageFailed" xml:space="preserve">
+    <value>Η αυτόματη συμπλήρωση και η επικύρωση SQL δεν είναι διαθέσιμες για αυτή τη σύνδεση. Επανασυνδεθείτε για να δοκιμάσετε ξανά.</value>
+  </data>
+  <data name="SqlLanguageKnows" xml:space="preserve">
+    <value>Η αυτόματη συμπλήρωση και η επικύρωση SQL γνωρίζουν {objects, plural, one {# αντικείμενο βάσης δεδομένων} other {# αντικείμενα βάσης δεδομένων}} και {routines, plural, one {# ρουτίνα διακομιστή} other {# ρουτίνες διακομιστή}}. {coverage}</value>
+  </data>
+  <data name="SqlLanguageKnowsPartial" xml:space="preserve">
+    <value>Η αυτόματη συμπλήρωση και η επικύρωση SQL γνωρίζουν {objects, plural, one {# αντικείμενο βάσης δεδομένων} other {# αντικείμενα βάσης δεδομένων}} και {routines, plural, one {# ρουτίνα διακομιστή} other {# ρουτίνες διακομιστή}} από έναν περιορισμένο κατάλογο. {limitation} {coverage}</value>
+  </data>
+  <data name="SqlLanguageLoading" xml:space="preserve">
+    <value>Φόρτωση του καταλόγου βάσης δεδομένων για αυτόματη συμπλήρωση SQL…</value>
+  </data>
+  <data name="SqlLanguageNotInVersion" xml:space="preserve">
+    <value>Η αυτόματη συμπλήρωση και η επικύρωση SQL δεν είναι διαθέσιμες σε αυτή την έκδοση του Asura.</value>
+  </data>
+  <data name="SqlLanguageNotInstalled" xml:space="preserve">
+    <value>Η αυτόματη συμπλήρωση και η επικύρωση SQL δεν είναι εγκατεστημένες με αυτό το αντίγραφο του Asura.</value>
+  </data>
+  <data name="SqlLanguageUnavailable" xml:space="preserve">
+    <value>Η αυτόματη συμπλήρωση και η επικύρωση SQL δεν είναι διαθέσιμες.</value>
+  </data>
+  <data name="SqlLanguageWorkerRefused" xml:space="preserve">
+    <value>Η αυτόματη συμπλήρωση και η επικύρωση SQL δεν είναι διαθέσιμες για αυτή τη σύνδεση.</value>
+  </data>
+  <data name="SqlLanguageWorkerStartFailed" xml:space="preserve">
+    <value>Η αυτόματη συμπλήρωση και η επικύρωση SQL δεν μπόρεσαν να ξεκινήσουν. Το Asura θα δοκιμάσει ξανά σύντομα.</value>
+  </data>
+  <data name="SqlLanguageWorkerStopped" xml:space="preserve">
+    <value>Η αυτόματη συμπλήρωση και η επικύρωση SQL σταμάτησαν να λειτουργούν. Το Asura θα τις επανεκκινήσει σύντομα.</value>
+  </data>
+  <data name="SqlLanguageWorkerTimedOut" xml:space="preserve">
+    <value>Η αυτόματη συμπλήρωση και η επικύρωση SQL άργησαν πολύ να απαντήσουν. Το Asura θα δοκιμάσει ξανά σύντομα.</value>
+  </data>
+  <data name="SqlNoteCount" xml:space="preserve">
+    <value>{count, plural, one {# σημείωση} other {# σημειώσεις}}</value>
+  </data>
+  <data name="SqlWarningCount" xml:space="preserve">
+    <value>{count, plural, one {# προειδοποίηση} other {# προειδοποιήσεις}}</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Κατάσταση βάσης δεδομένων</value>
+  </data>
+  <data name="StatusConnectedObjects" xml:space="preserve">
+    <value>{count, plural, one {Συνδεδεμένο · # αντικείμενο} other {Συνδεδεμένο · # αντικείμενα}}</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Χωρίς σύνδεση</value>
+  </data>
+  <data name="StatusWorking" xml:space="preserve">
+    <value>Σε εξέλιξη…</value>
+  </data>
+  <data name="StructureColumnHeader" xml:space="preserve">
+    <value>Στήλη</value>
+  </data>
+  <data name="StructureDefaultHeader" xml:space="preserve">
+    <value>Προεπιλογή</value>
+  </data>
+  <data name="StructureFlagsHeader" xml:space="preserve">
+    <value>Σημαίες</value>
+  </data>
+  <data name="StructureGridName" xml:space="preserve">
+    <value>Δομή αντικειμένου βάσης δεδομένων</value>
+  </data>
+  <data name="StructureKeyHeader" xml:space="preserve">
+    <value>Κλειδί</value>
+  </data>
+  <data name="StructureNullableHeader" xml:space="preserve">
+    <value>Επιδέχεται NULL</value>
+  </data>
+  <data name="TestCantOpenTunnel" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να ανοίξει τη σήραγγα SSH για αυτή τη δοκιμή. Ελέγξτε τις ρυθμίσεις της σήραγγας και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="TestCantTestSettings" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να δοκιμάσει τη σύνδεση με αυτές τις ρυθμίσεις. Ελέγξτε κάθε τιμή και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="TestConnectFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να συνδεθεί στη βάση δεδομένων. Ελέγξτε τις ρυθμίσεις της σύνδεσης και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="TestConnected" xml:space="preserve">
+    <value>Συνδέθηκε</value>
+  </data>
+  <data name="TestFactNoTls" xml:space="preserve">
+    <value>χωρίς TLS</value>
+  </data>
+  <data name="TestFactViaSsh" xml:space="preserve">
+    <value>μέσω SSH ({name})</value>
+  </data>
+  <data name="TestFileUnavailable" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να ανοίξει το αρχείο βάσης δεδομένων. Ελέγξτε τη διαδρομή και τα δικαιώματά του και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="TestHostKeyNotTrusted" xml:space="preserve">
+    <value>Μη αξιόπιστο κλειδί κεντρικού υπολογιστή</value>
+  </data>
+  <data name="TestHostKeyUnavailable" xml:space="preserve">
+    <value>Μη διαθέσιμο κλειδί κεντρικού υπολογιστή</value>
+  </data>
+  <data name="TestNotTested" xml:space="preserve">
+    <value>Δεν έχει δοκιμαστεί</value>
+  </data>
+  <data name="TestOpening" xml:space="preserve">
+    <value>Άνοιγμα σύνδεσης και ανάγνωση λεπτομερειών διακομιστή…</value>
+  </data>
+  <data name="TestRefused" xml:space="preserve">
+    <value>Ο διακομιστής απέρριψε τη σύνδεση. Ελέγξτε το όνομα χρήστη, τον κωδικό πρόσβασης και τη βάση δεδομένων και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="TestReviewHostKey" xml:space="preserve">
+    <value>Έλεγχος κλειδιού κεντρικού υπολογιστή SSH</value>
+  </data>
+  <data name="TestSaveWithoutTesting" xml:space="preserve">
+    <value>Μπορείτε να αποθηκεύσετε χωρίς δοκιμή.</value>
+  </data>
+  <data name="TestSecureConnection" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να δημιουργήσει ασφαλή σύνδεση. Ελέγξτε τις ρυθμίσεις TLS του διακομιστή και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="TestServerTimedOut" xml:space="preserve">
+    <value>Ο διακομιστής δεν απάντησε εγκαίρως. Ελέγξτε τον κεντρικό υπολογιστή και τη θύρα και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="TestServerUnreachable" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να επικοινωνήσει με τον διακομιστή. Ελέγξτε τον κεντρικό υπολογιστή και τη θύρα, βεβαιωθείτε ότι ο διακομιστής εκτελείται και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="TestTesting" xml:space="preserve">
+    <value>Δοκιμή σύνδεσης</value>
+  </data>
+  <data name="TestUnavailable" xml:space="preserve">
+    <value>Δοκιμή μη διαθέσιμη</value>
+  </data>
+  <data name="TestValidating" xml:space="preserve">
+    <value>Επικύρωση παραμέτρων σύνδεσης…</value>
+  </data>
+  <data name="TestVerifyFingerprint" xml:space="preserve">
+    <value>Επαληθεύστε το δακτυλικό αποτύπωμα μέσω αξιόπιστου καναλιού πριν συνδεθείτε.</value>
+  </data>
+  <data name="TotalRowsName" xml:space="preserve">
+    <value>Σύνολο αντίστοιχων γραμμών βάσης δεδομένων</value>
+  </data>
+  <data name="TunnelConnectionGone" xml:space="preserve">
+    <value>Η σύνδεση SSH που επιλέχθηκε για τη σήραγγα δεν υπάρχει πλέον. Επιλέξτε άλλη και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="TunnelCustom" xml:space="preserve">
+    <value>Προσαρμοσμένη — μόνο για αυτή τη σύνδεση</value>
+  </data>
+  <data name="TunnelHostRequired" xml:space="preserve">
+    <value>Η σήραγγα SSH χρειάζεται κεντρικό υπολογιστή.</value>
+  </data>
+  <data name="TunnelMissing" xml:space="preserve">
+    <value>Λείπει · {id}</value>
+  </data>
+  <data name="TunnelNoStoredPassword" xml:space="preserve">
+    <value>Η σήραγγα SSH δεν έχει αποθηκευμένο κωδικό πρόσβασης για δοκιμή. Εισαγάγετε τον κωδικό πρόσβασής της, αποθηκεύστε τη σύνδεση και δοκιμάστε την.</value>
+  </data>
+  <data name="TunnelNone" xml:space="preserve">
+    <value>Χωρίς σήραγγα</value>
+  </data>
+  <data name="TunnelPasswordRequired" xml:space="preserve">
+    <value>Εισαγάγετε κωδικό πρόσβασης για τη σήραγγα SSH ή αλλάξτε την σε χρήση του SSH agent.</value>
+  </data>
+  <data name="TunnelPasswordSavedOnSave" xml:space="preserve">
+    <value>Ο κωδικός πρόσβασης σήραγγας αποθηκεύεται στο {store} κατά την αποθήκευση. Αποθηκεύστε τη σύνδεση και δοκιμάστε την.</value>
+  </data>
+  <data name="TunnelPortOutOfRange" xml:space="preserve">
+    <value>Η θύρα σήραγγας πρέπει να είναι αριθμός μεταξύ 1 και 65535.</value>
+  </data>
+  <data name="UnsupportedParameter" xml:space="preserve">
+    <value>Το {engine} δεν μπορεί να χρησιμοποιήσει την παράμετρο {list} του URL σύνδεσης. Αφαιρέστε την από το URL ή γράψτε τη σύνδεση ως ζεύγη keyword=value αντ’ αυτού.</value>
+  </data>
+  <data name="UnsupportedParameterUnnamed" xml:space="preserve">
+    <value>Το {engine} δεν μπορεί να χρησιμοποιήσει μία από τις παραμέτρους του URL σύνδεσης. Γράψτε τη σύνδεση ως ζεύγη keyword=value αντ’ αυτού.</value>
+  </data>
+  <data name="UnsupportedParameters" xml:space="preserve">
+    <value>Το {engine} δεν μπορεί να χρησιμοποιήσει τις παραμέτρους {list} του URL σύνδεσης. Αφαιρέστε τις από το URL ή γράψτε τη σύνδεση ως ζεύγη keyword=value αντ’ αυτού.</value>
+  </data>
+  <data name="UnsupportedParametersAndOthers" xml:space="preserve">
+    <value>Το {engine} δεν μπορεί να χρησιμοποιήσει ορισμένες παραμέτρους URL σύνδεσης ({list} και άλλες). Αφαιρέστε τες από το URL ή γράψτε τη σύνδεση ως ζεύγη keyword=value.</value>
+  </data>
+  <data name="ValueBinaryTooLarge" xml:space="preserve">
+    <value>Η δυαδική τιμή υπερβαίνει το όριο μεγέθους των {limit} byte.</value>
+  </data>
+  <data name="ValueBinaryTooLargeSized" xml:space="preserve">
+    <value>Η δυαδική τιμή υπερβαίνει το όριο μεγέθους των {limit} byte ({size} byte).</value>
+  </data>
+  <data name="ValueTooLargeForEditor" xml:space="preserve">
+    <value>Δεν υπάρχει αρκετή μνήμη για να ανοίξει ολόκληρη αυτή η τιμή στον επεξεργαστή κειμένου. Εξαγάγετε την πλήρη τιμή σε ένα αρχείο ή ελευθερώστε λίγη μνήμη και δοκιμάστε ξανά.</value>
+  </data>
+</root>

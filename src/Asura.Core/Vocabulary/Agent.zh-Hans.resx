@@ -1,0 +1,3531 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveToolName" xml:space="preserve">
+    <value>工具：{tool}</value>
+  </data>
+  <data name="ActiveToolRunningIn" xml:space="preserve">
+    <value>正在 {target} 中运行</value>
+  </data>
+  <data name="ActiveToolTarget" xml:space="preserve">
+    <value>目标：{target}</value>
+  </data>
+  <data name="AgentActivityName" xml:space="preserve">
+    <value>AI 智能体活动</value>
+  </data>
+  <data name="AgentHistoryLoading" xml:space="preserve">
+    <value>正在加载智能体历史记录控件…</value>
+  </data>
+  <data name="AgentPanelTitle" xml:space="preserve">
+    <value>AI 智能体</value>
+  </data>
+  <data name="AgentProgressHeading" xml:space="preserve">
+    <value>智能体进度</value>
+  </data>
+  <data name="AgentProgressHelp" xml:space="preserve">
+    <value>来自 AI 模型的实时状态</value>
+  </data>
+  <data name="AgentProgressName" xml:space="preserve">
+    <value>AI 智能体进度</value>
+  </data>
+  <data name="AgentStateChipName" xml:space="preserve">
+    <value>AI 智能体状态</value>
+  </data>
+  <data name="AgentStatusName" xml:space="preserve">
+    <value>AI 智能体状态</value>
+  </data>
+  <data name="AgentWorkingName" xml:space="preserve">
+    <value>AI 智能体正在运行</value>
+  </data>
+  <data name="AgentWorkingStatusName" xml:space="preserve">
+    <value>AI 智能体运行状态</value>
+  </data>
+  <data name="AiProviderKindAnthropic" xml:space="preserve">
+    <value>Anthropic</value>
+  </data>
+  <data name="AiProviderKindBedrock" xml:space="preserve">
+    <value>Bedrock</value>
+  </data>
+  <data name="AiProviderKindDeepSeek" xml:space="preserve">
+    <value>DeepSeek</value>
+  </data>
+  <data name="AiProviderKindGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderKindGoogle" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="AiProviderKindMoonshotAi" xml:space="preserve">
+    <value>Moonshot AI</value>
+  </data>
+  <data name="AiProviderKindOllama" xml:space="preserve">
+    <value>Ollama</value>
+  </data>
+  <data name="AiProviderKindOpenAi" xml:space="preserve">
+    <value>OpenAI</value>
+  </data>
+  <data name="AiProviderKindOpenAiCompatible" xml:space="preserve">
+    <value>OpenAI 兼容</value>
+  </data>
+  <data name="AiProviderKindOpenRouter" xml:space="preserve">
+    <value>OpenRouter</value>
+  </data>
+  <data name="AiProviderKindXAi" xml:space="preserve">
+    <value>xAI</value>
+  </data>
+  <data name="AiProviderProtocolAmazonBedrockConverse" xml:space="preserve">
+    <value>Amazon Bedrock Converse</value>
+  </data>
+  <data name="AiProviderProtocolAnthropicMessages" xml:space="preserve">
+    <value>Anthropic Messages</value>
+  </data>
+  <data name="AiProviderProtocolGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderProtocolGoogleGenerativeAi" xml:space="preserve">
+    <value>Google Generative AI</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiChatCompletions" xml:space="preserve">
+    <value>OpenAI Chat Completions</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiResponses" xml:space="preserve">
+    <value>OpenAI Responses API</value>
+  </data>
+  <data name="AiSettingsButton" xml:space="preserve">
+    <value>AI 设置…</value>
+  </data>
+  <data name="AnnounceApproval" xml:space="preserve">
+    <value>需要批准：在 {target} 中执行 {tool}</value>
+  </data>
+  <data name="AnnouncePermission" xml:space="preserve">
+    <value>请求权限：{title}</value>
+  </data>
+  <data name="AnnounceQuestion" xml:space="preserve">
+    <value>智能体询问：{question}</value>
+  </data>
+  <data name="AnnounceResponseComplete" xml:space="preserve">
+    <value>回复完成</value>
+  </data>
+  <data name="AnnounceRunStarted" xml:space="preserve">
+    <value>智能体运行已开始</value>
+  </data>
+  <data name="AnnounceRunStopped" xml:space="preserve">
+    <value>运行已停止</value>
+  </data>
+  <data name="ApprovalApproveOnceButton" xml:space="preserve">
+    <value>单次批准</value>
+  </data>
+  <data name="ApprovalApproveOnceName" xml:space="preserve">
+    <value>单次批准 AI 智能体操作</value>
+  </data>
+  <data name="ApprovalArgumentChange" xml:space="preserve">
+    <value>更改</value>
+  </data>
+  <data name="ApprovalArgumentDestination" xml:space="preserve">
+    <value>目标位置</value>
+  </data>
+  <data name="ApprovalArgumentPanel" xml:space="preserve">
+    <value>面板</value>
+  </data>
+  <data name="ApprovalArgumentPreview" xml:space="preserve">
+    <value>预览</value>
+  </data>
+  <data name="ApprovalArgumentResource" xml:space="preserve">
+    <value>资源</value>
+  </data>
+  <data name="ApprovalArgumentReviewedJson" xml:space="preserve">
+    <value>已审阅的更改 (JSON)</value>
+  </data>
+  <data name="ApprovalArgumentSession" xml:space="preserve">
+    <value>会话</value>
+  </data>
+  <data name="ApprovalArgumentSplit" xml:space="preserve">
+    <value>分栏</value>
+  </data>
+  <data name="ApprovalArgumentStartingAt" xml:space="preserve">
+    <value>起始位置</value>
+  </data>
+  <data name="ApprovalArgumentTab" xml:space="preserve">
+    <value>标签页</value>
+  </data>
+  <data name="ApprovalArgumentUrlPattern" xml:space="preserve">
+    <value>URL 模式</value>
+  </data>
+  <data name="ApprovalArgumentWindow" xml:space="preserve">
+    <value>窗口</value>
+  </data>
+  <data name="ApprovalCardHeading" xml:space="preserve">
+    <value>需要批准</value>
+  </data>
+  <data name="ApprovalCardHelp" xml:space="preserve">
+    <value>在作出选择前，请检查该操作、其运行位置以及参数。确切标识符位于“技术详情”下。批准仅对该确切操作生效一次。</value>
+  </data>
+  <data name="ApprovalCardName" xml:space="preserve">
+    <value>需要批准 · {tool} · 位于 {target} · {risk}</value>
+  </data>
+  <data name="ApprovalDenyButton" xml:space="preserve">
+    <value>拒绝</value>
+  </data>
+  <data name="ApprovalDenyName" xml:space="preserve">
+    <value>拒绝 AI 智能体操作</value>
+  </data>
+  <data name="ApprovalExactTargetLabel" xml:space="preserve">
+    <value>确切目标</value>
+  </data>
+  <data name="ApprovalExpiresLabel" xml:space="preserve">
+    <value>过期时间</value>
+  </data>
+  <data name="ApprovalModeAskMenu" xml:space="preserve">
+    <value>请求批准</value>
+  </data>
+  <data name="ApprovalModeAskTooltip" xml:space="preserve">
+    <value>在智能体每次执行会引发更改的操作前询问</value>
+  </data>
+  <data name="ApprovalModeButtonName" xml:space="preserve">
+    <value>选择 AI 操作的批准方式</value>
+  </data>
+  <data name="ApprovalModeFullAccessMenu" xml:space="preserve">
+    <value>完全访问</value>
+  </data>
+  <data name="ApprovalModeFullAccessTooltip" xml:space="preserve">
+    <value>允许智能体在本次运行的剩余时间内无需询问直接执行操作</value>
+  </data>
+  <data name="ApprovalPermissionLabel" xml:space="preserve">
+    <value>权限</value>
+  </data>
+  <data name="ApprovalRiskLabel" xml:space="preserve">
+    <value>风险</value>
+  </data>
+  <data name="ApprovalRuntimeTargetLabel" xml:space="preserve">
+    <value>运行时目标</value>
+  </data>
+  <data name="ApprovalScopeNote" xml:space="preserve">
+    <value>批准仅适用于此操作。</value>
+  </data>
+  <data name="ApprovalTargetFact" xml:space="preserve">
+    <value>目标</value>
+  </data>
+  <data name="ApprovalTargetIn" xml:space="preserve">
+    <value>位于 {target}</value>
+  </data>
+  <data name="ApprovalTechnicalDetails" xml:space="preserve">
+    <value>技术详情</value>
+  </data>
+  <data name="ApprovalToolIdLabel" xml:space="preserve">
+    <value>工具 ID</value>
+  </data>
+  <data name="ArgumentCount" xml:space="preserve">
+    <value>{count, plural, other {# 个参数}}</value>
+  </data>
+  <data name="AttachFileName" xml:space="preserve">
+    <value>将文件附加到 AI 智能体提示词</value>
+  </data>
+  <data name="AttachFileTooltip" xml:space="preserve">
+    <value>附加文件</value>
+  </data>
+  <data name="AttachFilesTitle" xml:space="preserve">
+    <value>附加文件</value>
+  </data>
+  <data name="AttachedFilesName" xml:space="preserve">
+    <value>附加到下一条消息的文件</value>
+  </data>
+  <data name="AttachedImagesName" xml:space="preserve">
+    <value>附加到下一条消息的图片</value>
+  </data>
+  <data name="AttachmentBadName" xml:space="preserve">
+    <value>其中一个文件因文件名原因无法附加。请将其重命名为不超过 255 个字符的常规名称，然后重新附加。</value>
+  </data>
+  <data name="AttachmentClipboardTimeout" xml:space="preserve">
+    <value>剪贴板响应超时。请重新复制项目后再粘贴。</value>
+  </data>
+  <data name="AttachmentComposerChanged" xml:space="preserve">
+    <value>导入文件时输入框内容已更改。请重新附加文件。</value>
+  </data>
+  <data name="AttachmentFailed" xml:space="preserve">
+    <value>Asura 无法附加这些文件。请重试。</value>
+  </data>
+  <data name="AttachmentFileGone" xml:space="preserve">
+    <value>其中一个文件已不存在。请重新选择。</value>
+  </data>
+  <data name="AttachmentFilesNotFolders" xml:space="preserve">
+    <value>请选择文件，而不是文件夹。</value>
+  </data>
+  <data name="AttachmentImageLimit" xml:space="preserve">
+    <value>单条提示词最多可附加 4 张总计不超过 8 MiB 的图片。</value>
+  </data>
+  <data name="AttachmentIoFailed" xml:space="preserve">
+    <value>无法读取或保存其中一个文件。请检查该文件是否仍然存在且磁盘有足够可用空间，然后重新附加。</value>
+  </data>
+  <data name="AttachmentLimit" xml:space="preserve">
+    <value>单条提示词最多可添加 8 个附件。</value>
+  </data>
+  <data name="AttachmentNoPermission" xml:space="preserve">
+    <value>Asura 没有权限读取其中一个文件。请检查文件权限，然后重新附加。</value>
+  </data>
+  <data name="AttachmentProviderNoImages" xml:space="preserve">
+    <value>所选提供商不支持图片。请选择支持图片的提供商。</value>
+  </data>
+  <data name="AttachmentStorageFull" xml:space="preserve">
+    <value>此工作区的智能体对话已用尽全部 1 GiB 附件存储空间。请从对话历史记录中删除较早的对话，然后重新附加文件。</value>
+  </data>
+  <data name="AttachmentTooLarge" xml:space="preserve">
+    <value>单个附件不能超过 50 MiB。</value>
+  </data>
+  <data name="AttachmentTotalTooLarge" xml:space="preserve">
+    <value>所有附件总大小不能超过 200 MiB。请移除部分附件后重试。</value>
+  </data>
+  <data name="AttachmentWaitForRun" xml:space="preserve">
+    <value>请等待当前运行完成后再附加文件。</value>
+  </data>
+  <data name="AttachmentWaitForRunImages" xml:space="preserve">
+    <value>请等待当前运行完成或停止运行后再附加图片。</value>
+  </data>
+  <data name="AuditAccessEnds" xml:space="preserve">
+    <value>访问权限将于 {time} 结束</value>
+  </data>
+  <data name="AuditChanged" xml:space="preserve">
+    <value>已记录的操作发生变更。请刷新以查看最新内容。</value>
+  </data>
+  <data name="AuditEmpty" xml:space="preserve">
+    <value>此对话中尚无已记录的操作。</value>
+  </data>
+  <data name="AuditEntryCount" xml:space="preserve">
+    <value>{count, plural, =0 {无操作} other {# 条记录}}</value>
+  </data>
+  <data name="AuditEntryDetailsName" xml:space="preserve">
+    <value>{entry} 的详情</value>
+  </data>
+  <data name="AuditErrorCode" xml:space="preserve">
+    <value>错误代码</value>
+  </data>
+  <data name="AuditExpandToLoad" xml:space="preserve">
+    <value>展开以加载此对话中已记录的操作。</value>
+  </data>
+  <data name="AuditExpanderHelp" xml:space="preserve">
+    <value>显示此对话中已记录的操作</value>
+  </data>
+  <data name="AuditExpanderName" xml:space="preserve">
+    <value>查看 AI 智能体活动</value>
+  </data>
+  <data name="AuditHeading" xml:space="preserve">
+    <value>已记录的操作</value>
+  </data>
+  <data name="AuditKindAction" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="AuditKindPermissions" xml:space="preserve">
+    <value>权限</value>
+  </data>
+  <data name="AuditLoadCanceled" xml:space="preserve">
+    <value>已取消加载已记录的操作。</value>
+  </data>
+  <data name="AuditLoadOlderButton" xml:space="preserve">
+    <value>加载更早记录</value>
+  </data>
+  <data name="AuditLoadOlderName" xml:space="preserve">
+    <value>加载更早的已记录智能体操作</value>
+  </data>
+  <data name="AuditLoading" xml:space="preserve">
+    <value>正在加载已记录的操作…</value>
+  </data>
+  <data name="AuditLoadingName" xml:space="preserve">
+    <value>正在加载智能体活动</value>
+  </data>
+  <data name="AuditLoadingOlder" xml:space="preserve">
+    <value>正在加载更早的操作…</value>
+  </data>
+  <data name="AuditNotRun" xml:space="preserve">
+    <value>未运行 · {reason}</value>
+  </data>
+  <data name="AuditOutcomeApproved" xml:space="preserve">
+    <value>已批准</value>
+  </data>
+  <data name="AuditOutcomeDenied" xml:space="preserve">
+    <value>已拒绝</value>
+  </data>
+  <data name="AuditOutcomeFailed" xml:space="preserve">
+    <value>失败</value>
+  </data>
+  <data name="AuditOutcomeRequested" xml:space="preserve">
+    <value>已请求</value>
+  </data>
+  <data name="AuditOutcomeStarted" xml:space="preserve">
+    <value>已开始</value>
+  </data>
+  <data name="AuditOutcomeSucceeded" xml:space="preserve">
+    <value>成功</value>
+  </data>
+  <data name="AuditPolicyGeneration" xml:space="preserve">
+    <value>策略代数</value>
+  </data>
+  <data name="AuditPrivacyNote" xml:space="preserve">
+    <value>仅记录操作，不显示敏感内容。</value>
+  </data>
+  <data name="AuditReadFailed" xml:space="preserve">
+    <value>Asura 无法读取本次运行中已记录的操作，因此已将其隐藏。</value>
+  </data>
+  <data name="AuditRefreshName" xml:space="preserve">
+    <value>刷新已记录的智能体操作</value>
+  </data>
+  <data name="AuditResultCode" xml:space="preserve">
+    <value>结果代码</value>
+  </data>
+  <data name="AuditResultUnknown" xml:space="preserve">
+    <value>结果未知 · Asura 在操作完成前已退出</value>
+  </data>
+  <data name="AuditSendToRecord" xml:space="preserve">
+    <value>发送一条消息即可开始记录智能体操作。</value>
+  </data>
+  <data name="AuditShowingAll" xml:space="preserve">
+    <value>正在显示所有已记录的操作。</value>
+  </data>
+  <data name="AuditShowingNewest" xml:space="preserve">
+    <value>正在显示最新操作，还有更早的记录可用。</value>
+  </data>
+  <data name="AuditStatusName" xml:space="preserve">
+    <value>已记录的智能体操作状态</value>
+  </data>
+  <data name="AuditTook" xml:space="preserve">
+    <value>耗时 {duration}</value>
+  </data>
+  <data name="AuditUnavailable" xml:space="preserve">
+    <value>已记录的操作暂时不可用。</value>
+  </data>
+  <data name="AuditVerifiedTarget" xml:space="preserve">
+    <value>已验证的目标</value>
+  </data>
+  <data name="AuthorYou" xml:space="preserve">
+    <value>你</value>
+  </data>
+  <data name="AuthorizationErrorAlreadyCompleted" xml:space="preserve">
+    <value>重复执行了已完成的操作</value>
+  </data>
+  <data name="AuthorizationErrorApprovalActorMismatch" xml:space="preserve">
+    <value>响应来自此对话之外</value>
+  </data>
+  <data name="AuthorizationErrorApprovalDenied" xml:space="preserve">
+    <value>你已拒绝该操作</value>
+  </data>
+  <data name="AuthorizationErrorApprovalExpired" xml:space="preserve">
+    <value>批准请求已过期</value>
+  </data>
+  <data name="AuthorizationErrorApprovalNotFound" xml:space="preserve">
+    <value>该批准请求已不再处于等待状态</value>
+  </data>
+  <data name="AuthorizationErrorAuditUnavailable" xml:space="preserve">
+    <value>Asura 无法记录该操作</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationExpired" xml:space="preserve">
+    <value>其权限已过期</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationMismatch" xml:space="preserve">
+    <value>操作在获得允许后发生了变化</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationNotFound" xml:space="preserve">
+    <value>其权限已不再有效</value>
+  </data>
+  <data name="AuthorizationErrorCancelled" xml:space="preserve">
+    <value>操作已取消</value>
+  </data>
+  <data name="AuthorizationErrorCapacityExceeded" xml:space="preserve">
+    <value>等待处理的操作过多</value>
+  </data>
+  <data name="AuthorizationErrorDuplicateAction" xml:space="preserve">
+    <value>已请求过相同的操作</value>
+  </data>
+  <data name="AuthorizationErrorInvalidRequest" xml:space="preserve">
+    <value>无法读取该请求</value>
+  </data>
+  <data name="AuthorizationErrorPolicyChanged" xml:space="preserve">
+    <value>智能体的权限在运行前发生了变更</value>
+  </data>
+  <data name="AuthorizationErrorPolicyDenied" xml:space="preserve">
+    <value>智能体的权限不允许执行该操作</value>
+  </data>
+  <data name="AuthorizationErrorRunActorMismatch" xml:space="preserve">
+    <value>该请求来自另一个对话</value>
+  </data>
+  <data name="AuthorizationErrorRunAlreadyRegistered" xml:space="preserve">
+    <value>该对话被重复启动</value>
+  </data>
+  <data name="AuthorizationErrorRunCancelled" xml:space="preserve">
+    <value>该对话已停止</value>
+  </data>
+  <data name="AuthorizationErrorRunNotFound" xml:space="preserve">
+    <value>该对话已结束</value>
+  </data>
+  <data name="AuthorizationErrorRunSuspended" xml:space="preserve">
+    <value>该对话已暂停</value>
+  </data>
+  <data name="AuthorizationErrorTargetOutsideRunScope" xml:space="preserve">
+    <value>超出了智能体可访问的范围</value>
+  </data>
+  <data name="AuthorizationErrorUnknownTool" xml:space="preserve">
+    <value>智能体请求了 Asura 未提供的工具</value>
+  </data>
+  <data name="AuthorizationErrorYoloConfirmationRequired" xml:space="preserve">
+    <value>尚未确认完全访问权限</value>
+  </data>
+  <data name="AuthorizedByAutoPolicy" xml:space="preserve">
+    <value>已自动允许</value>
+  </data>
+  <data name="AuthorizedByHumanApproval" xml:space="preserve">
+    <value>已由你批准</value>
+  </data>
+  <data name="AuthorizedByYoloPolicy" xml:space="preserve">
+    <value>由完全访问权限允许</value>
+  </data>
+  <data name="BrowserToolsAvailableNotice" xml:space="preserve">
+    <value>浏览器工具可用。</value>
+  </data>
+  <data name="CancelAction" xml:space="preserve">
+    <value>取消操作</value>
+  </data>
+  <data name="CancelActionName" xml:space="preserve">
+    <value>AI 智能体 · {action}</value>
+  </data>
+  <data name="CancelTerminalActionHelp" xml:space="preserve">
+    <value>取消当前终端操作</value>
+  </data>
+  <data name="CancelingAction" xml:space="preserve">
+    <value>正在取消操作…</value>
+  </data>
+  <data name="CapabilityArtifactTransfer" xml:space="preserve">
+    <value>产物传输</value>
+  </data>
+  <data name="CapabilityBrowserData" xml:space="preserve">
+    <value>浏览器数据</value>
+  </data>
+  <data name="CapabilityBrowserDiagnostics" xml:space="preserve">
+    <value>浏览器诊断</value>
+  </data>
+  <data name="CapabilityBrowserInteraction" xml:space="preserve">
+    <value>浏览器交互</value>
+  </data>
+  <data name="CapabilityBrowserNavigation" xml:space="preserve">
+    <value>浏览器导航</value>
+  </data>
+  <data name="CapabilityBrowserScripting" xml:space="preserve">
+    <value>浏览器脚本</value>
+  </data>
+  <data name="CapabilityCheck" xml:space="preserve">
+    <value>能力检查</value>
+  </data>
+  <data name="CapabilityDatabaseRead" xml:space="preserve">
+    <value>数据库读取</value>
+  </data>
+  <data name="CapabilityDatabaseWrite" xml:space="preserve">
+    <value>数据库写入</value>
+  </data>
+  <data name="CapabilityDescriptionArtifactTransfer" xml:space="preserve">
+    <value>传输已批准的浏览器和跨面板产物。</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserData" xml:space="preserve">
+    <value>读取浏览器页面状态。</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserDiagnostics" xml:space="preserve">
+    <value>使用浏览器控制台、网络和已批准的 DevTools 诊断工具。</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserInteraction" xml:space="preserve">
+    <value>与页面控件交互。</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserNavigation" xml:space="preserve">
+    <value>在浏览器面板中导航。</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserScripting" xml:space="preserve">
+    <value>在指定的浏览器文档中执行 JavaScript。</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseRead" xml:space="preserve">
+    <value>读取受限范围的关系型数据库和 Redis 数据。</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseWrite" xml:space="preserve">
+    <value>修改关系型数据库和 Redis 数据。</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopControl" xml:space="preserve">
+    <value>打开、聚焦、退出其他应用以及在其中模拟按键。</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopData" xml:space="preserve">
+    <value>通过辅助功能读取此电脑上其他应用的控件。</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopInteraction" xml:space="preserve">
+    <value>在不移动指针的情况下点击、输入和滚动其他应用中的控件。</value>
+  </data>
+  <data name="CapabilityDescriptionDestructiveTerminalActions" xml:space="preserve">
+    <value>运行被归类为破坏性的终端操作。</value>
+  </data>
+  <data name="CapabilityDescriptionDocker" xml:space="preserve">
+    <value>管理 Docker 工作负载生命周期。</value>
+  </data>
+  <data name="CapabilityDescriptionDockerData" xml:space="preserve">
+    <value>查看 Docker 工作负载，但不进行生命周期控制。</value>
+  </data>
+  <data name="CapabilityDescriptionEditFiles" xml:space="preserve">
+    <value>创建、修改和删除文件。</value>
+  </data>
+  <data name="CapabilityDescriptionGit" xml:space="preserve">
+    <value>更改 Git 仓库。</value>
+  </data>
+  <data name="CapabilityDescriptionGitData" xml:space="preserve">
+    <value>查看 Git 仓库，但不进行更改。</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesControl" xml:space="preserve">
+    <value>对已审阅的资源更改执行试运行 (Dry Run) 和提交。</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesData" xml:space="preserve">
+    <value>读取 Kubernetes 资源和受限范围的日志，但不更改集群。</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesExec" xml:space="preserve">
+    <value>向显式打开的 Pod 终端发送输入。</value>
+  </data>
+  <data name="CapabilityDescriptionMcpTools" xml:space="preserve">
+    <value>使用已配置的 MCP 服务器公开的工具。</value>
+  </data>
+  <data name="CapabilityDescriptionProcessControl" xml:space="preserve">
+    <value>在变更工具可用时控制本地进程。</value>
+  </data>
+  <data name="CapabilityDescriptionProcessData" xml:space="preserve">
+    <value>读取受限范围的本地进程信息。</value>
+  </data>
+  <data name="CapabilityDescriptionReadFiles" xml:space="preserve">
+    <value>读取文件和列出文件夹。</value>
+  </data>
+  <data name="CapabilityDescriptionRunCommands" xml:space="preserve">
+    <value>向终端会话发送命令。</value>
+  </data>
+  <data name="CapabilityDescriptionSearch" xml:space="preserve">
+    <value>搜索文件内容和路径。</value>
+  </data>
+  <data name="CapabilityDescriptionSecretUse" xml:space="preserve">
+    <value>为工具解析已批准的机密引用。</value>
+  </data>
+  <data name="CapabilityDescriptionSystemData" xml:space="preserve">
+    <value>读取本地系统汇总统计信息。</value>
+  </data>
+  <data name="CapabilityDescriptionTerminalRead" xml:space="preserve">
+    <value>读取可见的终端输出。</value>
+  </data>
+  <data name="CapabilityDescriptionWebFetch" xml:space="preserve">
+    <value>搜索和获取互联网资源。</value>
+  </data>
+  <data name="CapabilityDescriptionWorkspaceLayout" xml:space="preserve">
+    <value>在此工作区中创建、拆分和关闭标签页及面板。</value>
+  </data>
+  <data name="CapabilityDesktopControl" xml:space="preserve">
+    <value>桌面应用控制</value>
+  </data>
+  <data name="CapabilityDesktopData" xml:space="preserve">
+    <value>桌面应用数据</value>
+  </data>
+  <data name="CapabilityDesktopInteraction" xml:space="preserve">
+    <value>桌面应用交互</value>
+  </data>
+  <data name="CapabilityDestructiveTerminalActions" xml:space="preserve">
+    <value>破坏性终端操作</value>
+  </data>
+  <data name="CapabilityDockerData" xml:space="preserve">
+    <value>Docker 数据</value>
+  </data>
+  <data name="CapabilityEditFiles" xml:space="preserve">
+    <value>编辑文件</value>
+  </data>
+  <data name="CapabilityEnableAskButton" xml:space="preserve">
+    <value>本次运行启用“询问”</value>
+  </data>
+  <data name="CapabilityEnableAskHelp" xml:space="preserve">
+    <value>在当前运行期间将此能力从“关闭”更改为“询问”，但不会批准任何操作</value>
+  </data>
+  <data name="CapabilityEnableAskName" xml:space="preserve">
+    <value>在本次运行中为此能力启用“询问”</value>
+  </data>
+  <data name="CapabilityGitData" xml:space="preserve">
+    <value>Git 数据</value>
+  </data>
+  <data name="CapabilityGrantWarning" xml:space="preserve">
+    <value>启用“询问”不会批准任何操作。每次终端、文件、浏览器或进程操作仍需单独批准。</value>
+  </data>
+  <data name="CapabilityKeepOffButton" xml:space="preserve">
+    <value>保持关闭</value>
+  </data>
+  <data name="CapabilityKeepOffHelp" xml:space="preserve">
+    <value>拒绝此请求</value>
+  </data>
+  <data name="CapabilityKeepOffName" xml:space="preserve">
+    <value>保持此 AI 智能体能力为“关闭”</value>
+  </data>
+  <data name="CapabilityKubernetesControl" xml:space="preserve">
+    <value>Kubernetes 更改</value>
+  </data>
+  <data name="CapabilityKubernetesData" xml:space="preserve">
+    <value>Kubernetes 数据</value>
+  </data>
+  <data name="CapabilityKubernetesExec" xml:space="preserve">
+    <value>Kubernetes Pod 命令</value>
+  </data>
+  <data name="CapabilityMcpTools" xml:space="preserve">
+    <value>MCP 工具</value>
+  </data>
+  <data name="CapabilityProcessControl" xml:space="preserve">
+    <value>进程控制</value>
+  </data>
+  <data name="CapabilityProcessData" xml:space="preserve">
+    <value>进程数据</value>
+  </data>
+  <data name="CapabilityReadFiles" xml:space="preserve">
+    <value>读取文件</value>
+  </data>
+  <data name="CapabilityRequestAllowsLabel" xml:space="preserve">
+    <value>允许请求执行以下操作：</value>
+  </data>
+  <data name="CapabilityRequestChange" xml:space="preserve">
+    <value>关闭 → 询问</value>
+  </data>
+  <data name="CapabilityRequestDetailsName" xml:space="preserve">
+    <value>请求详情</value>
+  </data>
+  <data name="CapabilityRequestExpires" xml:space="preserve">
+    <value>将于 {time} 过期</value>
+  </data>
+  <data name="CapabilityRequestHeading" xml:space="preserve">
+    <value>权限请求</value>
+  </data>
+  <data name="CapabilityRequestName" xml:space="preserve">
+    <value>AI 智能体能力请求 · {title} · 本次运行从“关闭”改为“询问” · 目标 {target} · 过期时间 {time}</value>
+  </data>
+  <data name="CapabilityRunCommands" xml:space="preserve">
+    <value>运行命令</value>
+  </data>
+  <data name="CapabilitySearch" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="CapabilitySecretUse" xml:space="preserve">
+    <value>机密使用</value>
+  </data>
+  <data name="CapabilitySystemData" xml:space="preserve">
+    <value>系统数据</value>
+  </data>
+  <data name="CapabilityTerminalAccess" xml:space="preserve">
+    <value>终端访问</value>
+  </data>
+  <data name="CapabilityTerminalRead" xml:space="preserve">
+    <value>终端读取</value>
+  </data>
+  <data name="CapabilityWebFetch" xml:space="preserve">
+    <value>网络搜索与获取</value>
+  </data>
+  <data name="CapabilityWorkspaceLayout" xml:space="preserve">
+    <value>工作区布局</value>
+  </data>
+  <data name="CatalogPolicyProviderMissing" xml:space="preserve">
+    <value>智能体设置需要一个已存在且已启用的 AI 提供商。</value>
+  </data>
+  <data name="CatalogProviderInUseDelete" xml:space="preserve">
+    <value>已保存的屏幕或工作区正在为其智能体使用此 AI 提供商，因此无法删除。</value>
+  </data>
+  <data name="CatalogProviderInUseDisable" xml:space="preserve">
+    <value>已保存的屏幕或工作区正在为其智能体使用此 AI 提供商，因此无法关闭。</value>
+  </data>
+  <data name="CatalogProviderOrderTaken" xml:space="preserve">
+    <value>每个 AI 提供商在列表中都需要占用独立的位置。</value>
+  </data>
+  <data name="ChatSecretPlaceholder" xml:space="preserve">
+    <value>&lt;机密&gt;</value>
+  </data>
+  <data name="ChooseProviderStatus" xml:space="preserve">
+    <value>选择提供商</value>
+  </data>
+  <data name="ClearAgentSessionButton" xml:space="preserve">
+    <value>清除智能体会话</value>
+  </data>
+  <data name="ClearAgentSessionName" xml:space="preserve">
+    <value>清除智能体会话</value>
+  </data>
+  <data name="ClearFailedRunButton" xml:space="preserve">
+    <value>清除失败的运行</value>
+  </data>
+  <data name="ClearFailedRunHelp" xml:space="preserve">
+    <value>丢弃本次运行，以便你可以重新发送消息。</value>
+  </data>
+  <data name="ClearFailedRunName" xml:space="preserve">
+    <value>清除失败的 AI 智能体运行</value>
+  </data>
+  <data name="ClearWhileWorking" xml:space="preserve">
+    <value>智能体正在运行时无法清除该运行。请先停止它。</value>
+  </data>
+  <data name="CloseImagePreview" xml:space="preserve">
+    <value>关闭图片预览</value>
+  </data>
+  <data name="CompactContextName" xml:space="preserve">
+    <value>立即压缩对话上下文</value>
+  </data>
+  <data name="CompactContextTooltip" xml:space="preserve">
+    <value>总结较早的上下文，同时保留最新轮次和你的聊天历史记录</value>
+  </data>
+  <data name="CompactNowLabel" xml:space="preserve">
+    <value>立即压缩</value>
+  </data>
+  <data name="CompactUnavailableBusy" xml:space="preserve">
+    <value>智能体完成本次运行后即可进行压缩。</value>
+  </data>
+  <data name="CompactUnavailableTooShort" xml:space="preserve">
+    <value>当前对话内容还不足以进行压缩。</value>
+  </data>
+  <data name="CompactingLabel" xml:space="preserve">
+    <value>正在压缩…</value>
+  </data>
+  <data name="CompactionCanceled" xml:space="preserve">
+    <value>已取消压缩。</value>
+  </data>
+  <data name="CompactionFailed" xml:space="preserve">
+    <value>Asura 无法压缩对话内容。请重试。</value>
+  </data>
+  <data name="CompactionSummarizing" xml:space="preserve">
+    <value>正在总结较早的上下文。你的聊天历史记录仍可查看。</value>
+  </data>
+  <data name="ConnectProviderBody" xml:space="preserve">
+    <value>添加模型提供商以开始使用 AI 智能体。</value>
+  </data>
+  <data name="ConnectProviderHeading" xml:space="preserve">
+    <value>连接 AI 提供商</value>
+  </data>
+  <data name="ContextActiveWork" xml:space="preserve">
+    <value>正在执行任务</value>
+  </data>
+  <data name="ContextBrowserAvailable" xml:space="preserve">
+    <value>浏览器工具可用</value>
+  </data>
+  <data name="ContextFilesRoot" xml:space="preserve">
+    <value>{profile} · 受信任根目录 {root}</value>
+  </data>
+  <data name="ContextInspectorName" xml:space="preserve">
+    <value>检查智能体上下文 · {summary}</value>
+  </data>
+  <data name="ContextItemName" xml:space="preserve">
+    <value>{title}；标签页 {tab}；{state}；确切标识 {identity}；上下文 {context}；操作 {operations}</value>
+  </data>
+  <data name="ContextNoFiles" xml:space="preserve">
+    <value>没有可用的“文件”面板</value>
+  </data>
+  <data name="ContextNoOperations" xml:space="preserve">
+    <value>没有{kind}面板操作</value>
+  </data>
+  <data name="ContextNotReported" xml:space="preserve">
+    <value>未报告连接和工作目录</value>
+  </data>
+  <data name="ContextOverBudget" xml:space="preserve">
+    <value>已使用 {used} 个 Token。工作预算为 {budget}。</value>
+  </data>
+  <data name="ContextProcessesAvailable" xml:space="preserve">
+    <value>本地进程可用</value>
+  </data>
+  <data name="ContextStatisticsAvailable" xml:space="preserve">
+    <value>本地资源统计信息可用</value>
+  </data>
+  <data name="ContextUsage" xml:space="preserve">
+    <value>已使用 {used} / {budget} 个 Token。较早的上下文会自动压缩。</value>
+  </data>
+  <data name="ContextUsageLocalBudget" xml:space="preserve">
+    <value>已使用 {used} / {budget} 个 Token · 本地工作预算；模型上限不可用。较早的上下文会自动压缩。</value>
+  </data>
+  <data name="ContextWindowLabel" xml:space="preserve">
+    <value>上下文窗口</value>
+  </data>
+  <data name="ContextWindowName" xml:space="preserve">
+    <value>上下文：已使用 {percent}</value>
+  </data>
+  <data name="ConversationDamaged" xml:space="preserve">
+    <value>已损坏 — 无法打开或导出 · {updated}</value>
+  </data>
+  <data name="ConversationDeleteHelp" xml:space="preserve">
+    <value>按 Delete 键删除此对话。</value>
+  </data>
+  <data name="ConversationDeleted" xml:space="preserve">
+    <value>已删除该对话及其审计历史记录。</value>
+  </data>
+  <data name="ConversationFilterName" xml:space="preserve">
+    <value>筛选已保存的 AI 对话</value>
+  </data>
+  <data name="ConversationFilterWatermark" xml:space="preserve">
+    <value>筛选对话</value>
+  </data>
+  <data name="ConversationPartial" xml:space="preserve">
+    <value>部分元数据 · {updated}</value>
+  </data>
+  <data name="ConversationProviderDisabled" xml:space="preserve">
+    <value>此对话使用的提供商已不再启用。请选择其他提供商以继续。</value>
+  </data>
+  <data name="ConversationTemporarilyUnavailable" xml:space="preserve">
+    <value>暂时不可用 · {updated}</value>
+  </data>
+  <data name="ConversationUnavailable" xml:space="preserve">
+    <value>不可用 · {updated}</value>
+  </data>
+  <data name="ConversationsButtonName" xml:space="preserve">
+    <value>打开已保存的 AI 对话</value>
+  </data>
+  <data name="ConversationsEmpty" xml:space="preserve">
+    <value>尚无已保存的对话</value>
+  </data>
+  <data name="ConversationsNoMatches" xml:space="preserve">
+    <value>没有匹配的对话</value>
+  </data>
+  <data name="ConversationsTooltip" xml:space="preserve">
+    <value>对话</value>
+  </data>
+  <data name="CopyConversationFailed" xml:space="preserve">
+    <value>Asura 无法复制该对话。请重试。</value>
+  </data>
+  <data name="CopyMessageName" xml:space="preserve">
+    <value>复制此消息</value>
+  </data>
+  <data name="CopyMessageTooltip" xml:space="preserve">
+    <value>复制消息</value>
+  </data>
+  <data name="CopyQuestionName" xml:space="preserve">
+    <value>复制问题</value>
+  </data>
+  <data name="CopyRevealedContent" xml:space="preserve">
+    <value>复制已显示的内容</value>
+  </data>
+  <data name="CopyYourAnswerName" xml:space="preserve">
+    <value>复制你的回答</value>
+  </data>
+  <data name="CurrentModelStatus" xml:space="preserve">
+    <value>当前模型</value>
+  </data>
+  <data name="DefaultPolicyCannotTurnOff" xml:space="preserve">
+    <value>无法关闭默认 AI 设置。请先选择另一个默认设置。</value>
+  </data>
+  <data name="DefaultPolicyLoadBusy" xml:space="preserve">
+    <value>由于设置存储正忙，Asura 无法读取默认 AI 设置，因此智能体能力已关闭。请重启 Asura，或检查并保存设置以重新开启智能体能力。</value>
+  </data>
+  <data name="DefaultPolicyLoadFailed" xml:space="preserve">
+    <value>Asura 无法读取已保存的默认 AI 设置，因此智能体能力已关闭。请检查并保存设置以重新开启智能体能力。</value>
+  </data>
+  <data name="DefaultPolicySaveBusy" xml:space="preserve">
+    <value>由于设置存储正忙，Asura 无法保存默认 AI 设置。请稍后重试。</value>
+  </data>
+  <data name="DefaultPolicySaveCanceled" xml:space="preserve">
+    <value>已取消保存默认 AI 设置。你的更改仍保留在此处，请再次保存以保留这些更改。</value>
+  </data>
+  <data name="DefaultPolicySaveFailed" xml:space="preserve">
+    <value>Asura 无法保存默认 AI 设置。请重试。</value>
+  </data>
+  <data name="DefaultPolicySaveRefused" xml:space="preserve">
+    <value>请选择可用的 AI 提供商并输入模型，然后再次保存。</value>
+  </data>
+  <data name="DefaultPolicyStorageUnavailable" xml:space="preserve">
+    <value>默认 AI 配置存储不可用。</value>
+  </data>
+  <data name="DeleteConversationButton" xml:space="preserve">
+    <value>删除对话…</value>
+  </data>
+  <data name="DeleteConversationFailed" xml:space="preserve">
+    <value>Asura 无法删除已保存的对话。请重试。</value>
+  </data>
+  <data name="DeleteConversationHelp" xml:space="preserve">
+    <value>在你确认后，删除包含失败运行的已保存对话。</value>
+  </data>
+  <data name="DeleteConversationWithFailedRunName" xml:space="preserve">
+    <value>删除包含失败运行的对话“{title}”</value>
+  </data>
+  <data name="DesktopAccessAccessNotGranted" xml:space="preserve">
+    <value>未授予访问权限</value>
+  </data>
+  <data name="DesktopAccessChecking" xml:space="preserve">
+    <value>正在检查…</value>
+  </data>
+  <data name="DesktopAccessCheckingDetail" xml:space="preserve">
+    <value>Asura 正在读取系统的辅助功能设置。</value>
+  </data>
+  <data name="DesktopAccessGrantedDetail" xml:space="preserve">
+    <value>系统已允许 Asura 操作其他应用。智能体还需要在“工具权限”下获得桌面应用权限。</value>
+  </data>
+  <data name="DesktopAccessHeading" xml:space="preserve">
+    <value>系统权限</value>
+  </data>
+  <data name="DesktopAccessInstructionsMac" xml:space="preserve">
+    <value>智能体需要使用其他应用。请在“系统设置 › 隐私与安全性 › {list}”中开启 Asura。开启后，智能体将立即继续。</value>
+  </data>
+  <data name="DesktopAccessInstructionsOther" xml:space="preserve">
+    <value>智能体需要使用其他应用，但系统尚未允许 Asura 操作其他应用。请开启桌面的辅助功能支持，可用后智能体将立即继续。</value>
+  </data>
+  <data name="DesktopAccessNotGrantedDetail" xml:space="preserve">
+    <value>系统尚未授予 Asura 辅助功能权限。当智能体需要使用其他应用时，会向你请求此权限。</value>
+  </data>
+  <data name="DesktopAccessNotNowButton" xml:space="preserve">
+    <value>暂不</value>
+  </data>
+  <data name="DesktopAccessNotNowHelp" xml:space="preserve">
+    <value>停止等待；系统会告知智能体未授予访问权限</value>
+  </data>
+  <data name="DesktopAccessNotNowName" xml:space="preserve">
+    <value>暂不允许 Asura 操作其他应用</value>
+  </data>
+  <data name="DesktopAccessOpenListName" xml:space="preserve">
+    <value>在系统设置中打开“{list}”</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsButton" xml:space="preserve">
+    <value>打开系统设置</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsHelp" xml:space="preserve">
+    <value>在系统设置中打开用于开启 Asura 的列表</value>
+  </data>
+  <data name="DesktopAccessReassurance" xml:space="preserve">
+    <value>这允许 Asura 查看和使用其他应用。智能体在每次执行会引发更改的操作前仍会向你询问。</value>
+  </data>
+  <data name="DesktopAccessSettingsDidNotOpen" xml:space="preserve">
+    <value>未能打开“系统设置”。请自行打开并前往“隐私与安全性”。</value>
+  </data>
+  <data name="DesktopAccessSettingsFailedDetail" xml:space="preserve">
+    <value>Asura 无法打开“系统设置”。请自行打开并前往“隐私与安全性 › {list}”，然后开启 Asura。</value>
+  </data>
+  <data name="DesktopAccessTitle" xml:space="preserve">
+    <value>允许 Asura 操作其他应用</value>
+  </data>
+  <data name="DesktopAccessTurnOnDetail" xml:space="preserve">
+    <value>请在“系统设置”中的“隐私与安全性 › {list}”内开启 Asura。在此之前，当智能体需要使用其他应用时，会向你请求此权限。</value>
+  </data>
+  <data name="DesktopAccessUnavailableDetail" xml:space="preserve">
+    <value>此版本的 Asura 无法操作此电脑上的其他应用，因此未向智能体提供桌面应用工具。</value>
+  </data>
+  <data name="DesktopAccessWaitingChip" xml:space="preserve">
+    <value>等待中</value>
+  </data>
+  <data name="EnabledToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {无已启用工具} other {# 个已启用工具}}</value>
+  </data>
+  <data name="ExportHistoryTitle" xml:space="preserve">
+    <value>导出智能体历史记录</value>
+  </data>
+  <data name="FailureHeadingGeneric" xml:space="preserve">
+    <value>回复失败</value>
+  </data>
+  <data name="FailureHeadingModel" xml:space="preserve">
+    <value>{model} 无法回复</value>
+  </data>
+  <data name="FavoriteAddName" xml:space="preserve">
+    <value>将 {model} 添加到收藏模型</value>
+  </data>
+  <data name="FavoriteRemoveName" xml:space="preserve">
+    <value>从收藏模型中移除 {model}</value>
+  </data>
+  <data name="FavoriteSaveFailed" xml:space="preserve">
+    <value>Asura 无法保存收藏模型。请重试。</value>
+  </data>
+  <data name="FileAttachmentsUnavailable" xml:space="preserve">
+    <value>文件附件在此工作区中不可用。</value>
+  </data>
+  <data name="FileToolsScopeNotice" xml:space="preserve">
+    <value>文件工具只能访问所选“文件”面板中打开的文件夹。</value>
+  </data>
+  <data name="ForkConversationName" xml:space="preserve">
+    <value>从此消息创建对话分支</value>
+  </data>
+  <data name="ForkConversationTooltip" xml:space="preserve">
+    <value>在此处创建对话分支</value>
+  </data>
+  <data name="HideRevealedContentName" xml:space="preserve">
+    <value>隐藏已显示的内容</value>
+  </data>
+  <data name="HistoryControlsCorrupt" xml:space="preserve">
+    <value>由于保留的元数据已损坏，智能体历史记录控件不可用。</value>
+  </data>
+  <data name="HistoryControlsUnavailable" xml:space="preserve">
+    <value>智能体历史记录控件暂时不可用。</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>已取消导出智能体历史记录。</value>
+  </data>
+  <data name="HistoryExportChooseFolder" xml:space="preserve">
+    <value>请选择用于导出的文件夹。</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Asura 无法导出智能体历史记录，且无法移除其临时文件。请重试。</value>
+  </data>
+  <data name="HistoryExportFailedNoFile" xml:space="preserve">
+    <value>智能体历史记录导出失败。未创建任何文件。</value>
+  </data>
+  <data name="HistoryExportFailedPreserved" xml:space="preserve">
+    <value>智能体历史记录导出失败。现有文件未发生更改。</value>
+  </data>
+  <data name="HistoryExportSaveFailed" xml:space="preserve">
+    <value>Asura 无法保存智能体历史记录文件。请选择其他位置，然后重试。</value>
+  </data>
+  <data name="HistoryExportStoppedCorrupt" xml:space="preserve">
+    <value>导出已停止：保留的审计追踪不完整或已损坏。</value>
+  </data>
+  <data name="HistoryExported" xml:space="preserve">
+    <value>{count, plural, other {已导出 # 条仅含元数据的智能体运行记录。}}</value>
+  </data>
+  <data name="HistoryFileType" xml:space="preserve">
+    <value>Asura 智能体历史记录</value>
+  </data>
+  <data name="HistoryOperationActive" xml:space="preserve">
+    <value>另一个智能体历史记录操作正在进行中。</value>
+  </data>
+  <data name="HistoryRetentionApplied" xml:space="preserve">
+    <value>已应用保留策略并移除较早的运行记录。</value>
+  </data>
+  <data name="HistoryRetentionBalanced" xml:space="preserve">
+    <value>均衡</value>
+  </data>
+  <data name="HistoryRetentionCompact" xml:space="preserve">
+    <value>精简</value>
+  </data>
+  <data name="HistoryRetentionConflict" xml:space="preserve">
+    <value>智能体历史记录保留策略已在别处更改。请重新加载并重试。</value>
+  </data>
+  <data name="HistoryRetentionCorrupt" xml:space="preserve">
+    <value>智能体历史记录保留配置已损坏，未作更改。</value>
+  </data>
+  <data name="HistoryRetentionDescription" xml:space="preserve">
+    <value>{runs, plural, other {# 次运行}} · {days, plural, other {# 天}}</value>
+  </data>
+  <data name="HistoryRetentionEffect" xml:space="preserve">
+    <value>应用此设置将立即移除超出 {runs, plural, other {# 次运行}}或 {days, plural, other {# 天}}范围的较早保存的对话。当前活跃的运行受保护不会被移除。</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>扩展</value>
+  </data>
+  <data name="HistoryRetentionFailed" xml:space="preserve">
+    <value>Asura 无法更改智能体历史记录的保留时长。请重试。</value>
+  </data>
+  <data name="HistoryRetentionKeeping" xml:space="preserve">
+    <value>最多保留 {runs, plural, other {# 次运行}}，保留 {days, plural, other {# 天}}。</value>
+  </data>
+  <data name="ImageDefaultName" xml:space="preserve">
+    <value>图片</value>
+  </data>
+  <data name="ImageFallback" xml:space="preserve">
+    <value>图片 · {name}</value>
+  </data>
+  <data name="ImageLimit" xml:space="preserve">
+    <value>单条提示词最多可附加 4 张图片。</value>
+  </data>
+  <data name="ImageLoading" xml:space="preserve">
+    <value>正在加载图片…</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>图片预览不可用</value>
+  </data>
+  <data name="ImagePreviewUnavailableNamed" xml:space="preserve">
+    <value>图片预览不可用 · {name}</value>
+  </data>
+  <data name="ImageSizeLimit" xml:space="preserve">
+    <value>单条提示词中附加的图片超过了 8 MiB 限制。</value>
+  </data>
+  <data name="InputYieldWarning" xml:space="preserve">
+    <value>批准后将在本次操作期间将终端输入临时交由智能体控制。你的下一次物理输入将立即抢占并收回控制权。</value>
+  </data>
+  <data name="LocalMcpAccepting" xml:space="preserve">
+    <value>正在接受来自此电脑上智能体的连接。</value>
+  </data>
+  <data name="LocalMcpActionFailed" xml:space="preserve">
+    <value>Asura 无法完成该操作。请重试。</value>
+  </data>
+  <data name="LocalMcpApplyPortName" xml:space="preserve">
+    <value>应用 Asura MCP 服务器端口或重试</value>
+  </data>
+  <data name="LocalMcpApplying" xml:space="preserve">
+    <value>正在应用 MCP 设置…</value>
+  </data>
+  <data name="LocalMcpApplyingDetail" xml:space="preserve">
+    <value>正在应用设置…</value>
+  </data>
+  <data name="LocalMcpCopyTokenButton" xml:space="preserve">
+    <value>复制令牌</value>
+  </data>
+  <data name="LocalMcpCopyTokenName" xml:space="preserve">
+    <value>复制 Asura MCP 身份验证令牌</value>
+  </data>
+  <data name="LocalMcpCopyUrlName" xml:space="preserve">
+    <value>复制 Asura MCP 服务器 URL</value>
+  </data>
+  <data name="LocalMcpCopyUrlTooltip" xml:space="preserve">
+    <value>复制服务器 URL</value>
+  </data>
+  <data name="LocalMcpDescription" xml:space="preserve">
+    <value>允许此电脑上的智能体通过 MCP 调用 Asura 的工具。工作区权限和批准提示仍然适用。</value>
+  </data>
+  <data name="LocalMcpErrorTitle" xml:space="preserve">
+    <value>MCP 服务器错误</value>
+  </data>
+  <data name="LocalMcpHeading" xml:space="preserve">
+    <value>从其他智能体使用 Asura</value>
+  </data>
+  <data name="LocalMcpListenFailed" xml:space="preserve">
+    <value>无法启动 MCP 服务器。端口可能已被占用，或者其令牌无法读取。请选择其他端口或替换令牌，然后重试。</value>
+  </data>
+  <data name="LocalMcpMessageName" xml:space="preserve">
+    <value>Asura MCP 服务器消息</value>
+  </data>
+  <data name="LocalMcpNotListening" xml:space="preserve">
+    <value>未监听。开启后即可允许此电脑上的智能体调用 Asura 的工具。</value>
+  </data>
+  <data name="LocalMcpPortDescription" xml:space="preserve">
+    <value>仅在此电脑上监听。更改端口将重启服务器。</value>
+  </data>
+  <data name="LocalMcpPortInvalid" xml:space="preserve">
+    <value>请输入 1024 到 65535 之间的端口。</value>
+  </data>
+  <data name="LocalMcpPortName" xml:space="preserve">
+    <value>Asura MCP 服务器端口</value>
+  </data>
+  <data name="LocalMcpReplaceTokenButton" xml:space="preserve">
+    <value>替换令牌</value>
+  </data>
+  <data name="LocalMcpReplaceTokenName" xml:space="preserve">
+    <value>替换 Asura MCP 身份验证令牌</value>
+  </data>
+  <data name="LocalMcpRunningStatus" xml:space="preserve">
+    <value>正在运行 · 接受此电脑上的连接</value>
+  </data>
+  <data name="LocalMcpServerLabel" xml:space="preserve">
+    <value>MCP 服务器</value>
+  </data>
+  <data name="LocalMcpSettingsNotApplied" xml:space="preserve">
+    <value>无法应用 MCP 设置。请检查端口后重试。</value>
+  </data>
+  <data name="LocalMcpStartFailed" xml:space="preserve">
+    <value>无法启动 MCP 服务器。请检查其设置后重试。</value>
+  </data>
+  <data name="LocalMcpStateApplying" xml:space="preserve">
+    <value>正在应用</value>
+  </data>
+  <data name="LocalMcpStateRunning" xml:space="preserve">
+    <value>正在运行</value>
+  </data>
+  <data name="LocalMcpStatusName" xml:space="preserve">
+    <value>Asura MCP 服务器状态</value>
+  </data>
+  <data name="LocalMcpToggleName" xml:space="preserve">
+    <value>启用 Asura MCP 服务器</value>
+  </data>
+  <data name="LocalMcpTokenCopied" xml:space="preserve">
+    <value>令牌已复制。请将其粘贴到你的智能体的 MCP 身份验证设置中。</value>
+  </data>
+  <data name="LocalMcpTokenDescription" xml:space="preserve">
+    <value>随每次请求作为 Bearer 令牌发送。替换令牌会断开所有已连接智能体的连接，直到其改用新令牌为止。</value>
+  </data>
+  <data name="LocalMcpTokenLabel" xml:space="preserve">
+    <value>访问令牌</value>
+  </data>
+  <data name="LocalMcpTokenNotReplaced" xml:space="preserve">
+    <value>无法替换 MCP 令牌。请重试。</value>
+  </data>
+  <data name="LocalMcpTokenReplaced" xml:space="preserve">
+    <value>令牌已替换。请复制新令牌以重新连接你的智能体。</value>
+  </data>
+  <data name="LocalMcpUnavailable" xml:space="preserve">
+    <value>MCP 服务器不可用。</value>
+  </data>
+  <data name="LocalMcpUrlCopied" xml:space="preserve">
+    <value>服务器 URL 已复制。</value>
+  </data>
+  <data name="LocalMcpUrlDescription" xml:space="preserve">
+    <value>在智能体的 MCP 设置中，选择 Streamable HTTP 并粘贴此地址。</value>
+  </data>
+  <data name="LocalMcpUrlLabel" xml:space="preserve">
+    <value>服务器 URL</value>
+  </data>
+  <data name="LocalMcpUrlName" xml:space="preserve">
+    <value>Asura MCP 服务器 URL</value>
+  </data>
+  <data name="MacAccessibilityListName" xml:space="preserve">
+    <value>辅助功能</value>
+  </data>
+  <data name="MacDeviceControlListName" xml:space="preserve">
+    <value>设备控制与数据访问</value>
+  </data>
+  <data name="McpAddArgumentButton" xml:space="preserve">
+    <value>添加参数</value>
+  </data>
+  <data name="McpAddArgumentName" xml:space="preserve">
+    <value>添加 MCP 服务器参数</value>
+  </data>
+  <data name="McpAddBindingButton" xml:space="preserve">
+    <value>添加绑定</value>
+  </data>
+  <data name="McpAddBindingName" xml:space="preserve">
+    <value>添加 MCP 环境变量绑定</value>
+  </data>
+  <data name="McpAddHeaderButton" xml:space="preserve">
+    <value>添加请求头</value>
+  </data>
+  <data name="McpAddHeaderName" xml:space="preserve">
+    <value>添加 MCP HTTP 请求头绑定</value>
+  </data>
+  <data name="McpAddToolButton" xml:space="preserve">
+    <value>添加工具</value>
+  </data>
+  <data name="McpAddToolName" xml:space="preserve">
+    <value>添加已启用的 MCP 工具</value>
+  </data>
+  <data name="McpArgumentLimit" xml:space="preserve">
+    <value>{maximum, plural, other {MCP 服务器的参数不能超过 # 个。请先移除一个参数，然后再添加。}}</value>
+  </data>
+  <data name="McpArgumentName" xml:space="preserve">
+    <value>参数 {position, number}</value>
+  </data>
+  <data name="McpArgumentWatermark" xml:space="preserve">
+    <value>单个参数</value>
+  </data>
+  <data name="McpArgumentsHeading" xml:space="preserve">
+    <value>有序参数列表</value>
+  </data>
+  <data name="McpArgumentsInvalid" xml:space="preserve">
+    <value>服务器拒绝了某个工具的参数。</value>
+  </data>
+  <data name="McpArgumentsNote" xml:space="preserve">
+    <value>每一行都会按原样作为单个参数传递给服务器。各行绝不会拼接成 Shell 命令。</value>
+  </data>
+  <data name="McpChangeAddLocal" xml:space="preserve">
+    <value>添加新的本地 MCP 服务器进程</value>
+  </data>
+  <data name="McpChangeAddRemote" xml:space="preserve">
+    <value>添加新的远程 Streamable HTTP MCP 服务器</value>
+  </data>
+  <data name="McpChangeArguments" xml:space="preserve">
+    <value>更改有序参数列表</value>
+  </data>
+  <data name="McpChangeEnable" xml:space="preserve">
+    <value>启用此服务器</value>
+  </data>
+  <data name="McpChangeEnableTool" xml:space="preserve">
+    <value>启用 MCP 工具“{tool}”</value>
+  </data>
+  <data name="McpChangeEnableTools" xml:space="preserve">
+    <value>{count, plural, other {额外启用 # 个 MCP 工具}}</value>
+  </data>
+  <data name="McpChangeEndpoint" xml:space="preserve">
+    <value>更改远程端点</value>
+  </data>
+  <data name="McpChangeEnvironment" xml:space="preserve">
+    <value>更改使用已存储凭据的环境变量</value>
+  </data>
+  <data name="McpChangeExecutable" xml:space="preserve">
+    <value>更改可执行文件</value>
+  </data>
+  <data name="McpChangeHeaders" xml:space="preserve">
+    <value>更改使用已存储凭据的 HTTP 请求头</value>
+  </data>
+  <data name="McpChangeRefused" xml:space="preserve">
+    <value>Asura 无法对该 MCP 服务器执行该更改。请重试。</value>
+  </data>
+  <data name="McpChangeTransport" xml:space="preserve">
+    <value>更改 MCP 服务器传输方式</value>
+  </data>
+  <data name="McpChangeTrustImported" xml:space="preserve">
+    <value>信任此导入的服务器</value>
+  </data>
+  <data name="McpChangeWorkingDirectory" xml:space="preserve">
+    <value>更改工作目录</value>
+  </data>
+  <data name="McpCleanupUncertain" xml:space="preserve">
+    <value>Asura 无法确认服务器进程是否已结束。请重启 Asura 后重试。</value>
+  </data>
+  <data name="McpConfirmTrustBeforeSaving" xml:space="preserve">
+    <value>保存此配置前，请确认受信任的 MCP 传输详情。</value>
+  </data>
+  <data name="McpConnectedLoadedTools" xml:space="preserve">
+    <value>已连接并加载其工具。</value>
+  </data>
+  <data name="McpCredentialAutomationName" xml:space="preserve">
+    <value>{binding} 已存储凭据：{metadata}；{state}</value>
+  </data>
+  <data name="McpCredentialAvailable" xml:space="preserve">
+    <value>可用于此 MCP 服务器配置</value>
+  </data>
+  <data name="McpCredentialIdWatermark" xml:space="preserve">
+    <value>已保存的凭据 ID</value>
+  </data>
+  <data name="McpCredentialMetadataNotFound" xml:space="preserve">
+    <value>未找到凭据元数据</value>
+  </data>
+  <data name="McpCredentialMissing" xml:space="preserve">
+    <value>缺少凭据</value>
+  </data>
+  <data name="McpCredentialNotFound" xml:space="preserve">
+    <value>未找到</value>
+  </data>
+  <data name="McpCredentialWrongScope" xml:space="preserve">
+    <value>作用域错误 · 不可用于此 MCP 服务器配置</value>
+  </data>
+  <data name="McpDegraded" xml:space="preserve">
+    <value>工具调用失败。服务器仍在运行。</value>
+  </data>
+  <data name="McpDiscoveryFailed" xml:space="preserve">
+    <value>服务器启动或加载其工具时失败。</value>
+  </data>
+  <data name="McpEditTitle" xml:space="preserve">
+    <value>编辑 MCP 服务器</value>
+  </data>
+  <data name="McpEditorCancelName" xml:space="preserve">
+    <value>取消 MCP 服务器更改</value>
+  </data>
+  <data name="McpEditorErrorsName" xml:space="preserve">
+    <value>MCP 服务器验证错误</value>
+  </data>
+  <data name="McpEditorFooterHint" xml:space="preserve">
+    <value>服务器设置和已保存凭据分别管理。</value>
+  </data>
+  <data name="McpEditorReviewAndSaveButton" xml:space="preserve">
+    <value>检查并保存…</value>
+  </data>
+  <data name="McpEditorReviewAndSaveName" xml:space="preserve">
+    <value>检查并保存 MCP 服务器</value>
+  </data>
+  <data name="McpEmptyArgument" xml:space="preserve">
+    <value>（空参数）</value>
+  </data>
+  <data name="McpEnableCheckBox" xml:space="preserve">
+    <value>启用此服务器</value>
+  </data>
+  <data name="McpEnabledToolsHeading" xml:space="preserve">
+    <value>已启用工具</value>
+  </data>
+  <data name="McpEnabledToolsMatched" xml:space="preserve">
+    <value>{count, plural, =0 {没有匹配的已启用工具。} other {匹配了 # 个已启用工具。}}</value>
+  </data>
+  <data name="McpEnabledToolsNote" xml:space="preserve">
+    <value>智能体仅可使用此处列出的工具，名称拼写与大小写必须完全一致。</value>
+  </data>
+  <data name="McpEndpointFieldName" xml:space="preserve">
+    <value>MCP Streamable HTTP 端点</value>
+  </data>
+  <data name="McpEndpointHint" xml:space="preserve">
+    <value>请使用 HTTPS。仅 localhost 或精确的回环 IP 地址允许使用明文 HTTP。</value>
+  </data>
+  <data name="McpEndpointLabel" xml:space="preserve">
+    <value>Streamable HTTP 端点</value>
+  </data>
+  <data name="McpEndpointNotAbsolute" xml:space="preserve">
+    <value>Streamable HTTP 端点必须是绝对 HTTPS URI。</value>
+  </data>
+  <data name="McpEndpointNotHttps" xml:space="preserve">
+    <value>Streamable HTTP 端点必须使用 HTTPS；仅精确的回环主机允许使用明文 HTTP。</value>
+  </data>
+  <data name="McpEndpointRequired" xml:space="preserve">
+    <value>必须填写 Streamable HTTP 端点。</value>
+  </data>
+  <data name="McpEnvironmentCredentialHelp" xml:space="preserve">
+    <value>请选择已保存的凭据，不要直接输入密钥值。</value>
+  </data>
+  <data name="McpEnvironmentHeading" xml:space="preserve">
+    <value>环境变量绑定</value>
+  </data>
+  <data name="McpEnvironmentLimit" xml:space="preserve">
+    <value>{maximum, plural, other {一个 MCP 服务器最多只能有 # 个环境变量绑定。请先移除一个再添加。}}</value>
+  </data>
+  <data name="McpEnvironmentNameField" xml:space="preserve">
+    <value>环境变量绑定 {position, number} 变量名</value>
+  </data>
+  <data name="McpEnvironmentNameRequired" xml:space="preserve">
+    <value>必须填写环境变量名。</value>
+  </data>
+  <data name="McpEnvironmentNote" xml:space="preserve">
+    <value>选择环境变量名及其应使用的已保存凭据。</value>
+  </data>
+  <data name="McpEnvironmentReferenceField" xml:space="preserve">
+    <value>环境变量绑定 {position, number} 密钥引用</value>
+  </data>
+  <data name="McpEnvironmentReferenceRequired" xml:space="preserve">
+    <value>必须填写环境变量密钥引用。</value>
+  </data>
+  <data name="McpEnvironmentRemove" xml:space="preserve">
+    <value>移除环境变量绑定 {position, number}</value>
+  </data>
+  <data name="McpEnvironmentVariableNamePlaceholder" xml:space="preserve">
+    <value>VARIABLE_NAME</value>
+  </data>
+  <data name="McpExecutableFieldName" xml:space="preserve">
+    <value>MCP 服务器可执行文件路径</value>
+  </data>
+  <data name="McpExecutableHint" xml:space="preserve">
+    <value>请输入单个完整限定的可执行文件路径。Asura 会直接启动它；此字段不是 shell 命令。</value>
+  </data>
+  <data name="McpExecutableLabel" xml:space="preserve">
+    <value>可执行文件</value>
+  </data>
+  <data name="McpExecutableNotFullPath" xml:space="preserve">
+    <value>可执行文件必须是完整限定的本地路径。</value>
+  </data>
+  <data name="McpExecutableRequired" xml:space="preserve">
+    <value>必须填写可执行文件。</value>
+  </data>
+  <data name="McpExecutableWatermark" xml:space="preserve">
+    <value>/absolute/path/to/server</value>
+  </data>
+  <data name="McpHeaderCredentialHelp" xml:space="preserve">
+    <value>请选择已保存的凭据，不要直接输入 HTTP 请求头值。</value>
+  </data>
+  <data name="McpHeaderLimit" xml:space="preserve">
+    <value>{maximum, plural, other {一个 MCP 服务器最多只能有 # 个 HTTP 请求头绑定。请先移除一个再添加。}}</value>
+  </data>
+  <data name="McpHeaderNameField" xml:space="preserve">
+    <value>HTTP 请求头绑定 {position, number} 名称</value>
+  </data>
+  <data name="McpHeaderNameRequired" xml:space="preserve">
+    <value>必须填写 HTTP 请求头名称。</value>
+  </data>
+  <data name="McpHeaderReferenceField" xml:space="preserve">
+    <value>HTTP 请求头绑定 {position, number} 密钥引用</value>
+  </data>
+  <data name="McpHeaderReferenceRequired" xml:space="preserve">
+    <value>必须填写 HTTP 请求头密钥引用。</value>
+  </data>
+  <data name="McpHeaderRemove" xml:space="preserve">
+    <value>移除 HTTP 请求头绑定 {position, number}</value>
+  </data>
+  <data name="McpHeadersHeading" xml:space="preserve">
+    <value>机密 HTTP 请求头</value>
+  </data>
+  <data name="McpHeadersNote" xml:space="preserve">
+    <value>选择 HTTP 请求头名称及其应使用的已保存凭据。</value>
+  </data>
+  <data name="McpLaunchFailed" xml:space="preserve">
+    <value>服务器无法启动。请检查其命令和参数。</value>
+  </data>
+  <data name="McpLaunchPathInvalid" xml:space="preserve">
+    <value>服务器的命令和工作文件夹必须是完整路径。</value>
+  </data>
+  <data name="McpLimitExceeded" xml:space="preserve">
+    <value>服务器超出了 Asura 对其响应设置的限制。</value>
+  </data>
+  <data name="McpMessageInvalid" xml:space="preserve">
+    <value>服务器发送了 Asura 无法读取的响应。</value>
+  </data>
+  <data name="McpMessageTooLarge" xml:space="preserve">
+    <value>服务器发送的响应超过了 Asura 允许的大小。</value>
+  </data>
+  <data name="McpMoveArgumentDownTooltip" xml:space="preserve">
+    <value>下移参数</value>
+  </data>
+  <data name="McpMoveArgumentUpTooltip" xml:space="preserve">
+    <value>上移参数</value>
+  </data>
+  <data name="McpMoveRowDownName" xml:space="preserve">
+    <value>下移 {row}</value>
+  </data>
+  <data name="McpMoveRowUpName" xml:space="preserve">
+    <value>上移 {row}</value>
+  </data>
+  <data name="McpNameFieldName" xml:space="preserve">
+    <value>MCP 服务器名称</value>
+  </data>
+  <data name="McpNameRequired" xml:space="preserve">
+    <value>必须填写服务器名称。</value>
+  </data>
+  <data name="McpNameWatermark" xml:space="preserve">
+    <value>本地工具</value>
+  </data>
+  <data name="McpNetworkKillSwitch" xml:space="preserve">
+    <value>工作区的网络断路开关正在阻止该服务器。</value>
+  </data>
+  <data name="McpNewTitle" xml:space="preserve">
+    <value>新建 MCP 服务器</value>
+  </data>
+  <data name="McpProfileNotFound" xml:space="preserve">
+    <value>此服务器已被移除。</value>
+  </data>
+  <data name="McpProfileRevisionMismatch" xml:space="preserve">
+    <value>测试期间服务器设置已更改。请重新测试。</value>
+  </data>
+  <data name="McpProgramFolder" xml:space="preserve">
+    <value>程序所在文件夹</value>
+  </data>
+  <data name="McpProtocolUnsupported" xml:space="preserve">
+    <value>该服务器使用的 MCP 版本不受 Asura 支持。</value>
+  </data>
+  <data name="McpRemoteError" xml:space="preserve">
+    <value>服务器报告了错误。</value>
+  </data>
+  <data name="McpRemoveArgumentTooltip" xml:space="preserve">
+    <value>移除参数</value>
+  </data>
+  <data name="McpRemoveBindingTooltip" xml:space="preserve">
+    <value>移除环境变量绑定</value>
+  </data>
+  <data name="McpRemoveHeaderTooltip" xml:space="preserve">
+    <value>移除 HTTP 请求头绑定</value>
+  </data>
+  <data name="McpRemoveRowName" xml:space="preserve">
+    <value>移除 {row}</value>
+  </data>
+  <data name="McpRemoveToolTooltip" xml:space="preserve">
+    <value>移除已启用工具</value>
+  </data>
+  <data name="McpRequestCanceled" xml:space="preserve">
+    <value>请求已取消。</value>
+  </data>
+  <data name="McpRunningForAgentRun" xml:space="preserve">
+    <value>正在为智能体运行提供服务。</value>
+  </data>
+  <data name="McpSaveRefused" xml:space="preserve">
+    <value>Asura 无法使用这些设置保存 MCP 服务器。请检查各项值后重试。</value>
+  </data>
+  <data name="McpSecretInvalid" xml:space="preserve">
+    <value>此服务器使用的某个凭据格式无法发送。</value>
+  </data>
+  <data name="McpSecretLimitExceeded" xml:space="preserve">
+    <value>此服务器的凭据过大，无法发送。</value>
+  </data>
+  <data name="McpSecretUnavailable" xml:space="preserve">
+    <value>此服务器使用的某个凭据不可用。</value>
+  </data>
+  <data name="McpServerDisabled" xml:space="preserve">
+    <value>此服务器已在智能体运行中关闭。</value>
+  </data>
+  <data name="McpServerExited" xml:space="preserve">
+    <value>服务器意外退出。</value>
+  </data>
+  <data name="McpServerFailed" xml:space="preserve">
+    <value>服务器停止工作。请重新测试。</value>
+  </data>
+  <data name="McpServerNoLongerExists" xml:space="preserve">
+    <value>该 MCP 服务器已不存在。</value>
+  </data>
+  <data name="McpServerPickerTitle" xml:space="preserve">
+    <value>选择 MCP 服务器</value>
+  </data>
+  <data name="McpServerStillRunning" xml:space="preserve">
+    <value>服务器仍在运行。</value>
+  </data>
+  <data name="McpServerStopped" xml:space="preserve">
+    <value>服务器已停止。</value>
+  </data>
+  <data name="McpServerStoppedWithErrors" xml:space="preserve">
+    <value>服务器在写入错误输出后已停止。</value>
+  </data>
+  <data name="McpStartingForAgentRun" xml:space="preserve">
+    <value>正在为智能体运行启动服务器…</value>
+  </data>
+  <data name="McpStartingServer" xml:space="preserve">
+    <value>正在启动服务器…</value>
+  </data>
+  <data name="McpTestCanceled" xml:space="preserve">
+    <value>测试已取消。</value>
+  </data>
+  <data name="McpTestTimedOut" xml:space="preserve">
+    <value>服务器未能在超时前完成加载其工具。</value>
+  </data>
+  <data name="McpTestUnfinished" xml:space="preserve">
+    <value>测试未完成。请重试。</value>
+  </data>
+  <data name="McpTestingConnection" xml:space="preserve">
+    <value>正在测试连接并加载其工具…</value>
+  </data>
+  <data name="McpToolCallFailed" xml:space="preserve">
+    <value>工具调用失败。</value>
+  </data>
+  <data name="McpToolCapacityExceeded" xml:space="preserve">
+    <value>单次运行启用的工具过多。请关闭部分工具。</value>
+  </data>
+  <data name="McpToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {无工具} other {# 个工具}}</value>
+  </data>
+  <data name="McpToolLimit" xml:space="preserve">
+    <value>{maximum, plural, other {一个 MCP 服务器最多只能启用 # 个工具。请先移除一个再添加。}}</value>
+  </data>
+  <data name="McpToolNameField" xml:space="preserve">
+    <value>已启用的 MCP 工具 {position, number} 名称</value>
+  </data>
+  <data name="McpToolNamePlaceholder" xml:space="preserve">
+    <value>exact.tool.name</value>
+  </data>
+  <data name="McpToolNameRequired" xml:space="preserve">
+    <value>必须填写已启用的工具名称。</value>
+  </data>
+  <data name="McpToolOutcomeUnknown" xml:space="preserve">
+    <value>Asura 无法确认上一次工具调用是否已完成。</value>
+  </data>
+  <data name="McpToolRemove" xml:space="preserve">
+    <value>移除已启用的 MCP 工具 {position, number}</value>
+  </data>
+  <data name="McpToolsChanged" xml:space="preserve">
+    <value>服务器的工具已更改。请重新测试服务器以查看变更。</value>
+  </data>
+  <data name="McpToolsUnsupported" xml:space="preserve">
+    <value>该服务器不提供任何工具。</value>
+  </data>
+  <data name="McpTransportClosed" xml:space="preserve">
+    <value>与服务器的连接已断开。</value>
+  </data>
+  <data name="McpTransportComboName" xml:space="preserve">
+    <value>MCP 服务器传输方式</value>
+  </data>
+  <data name="McpTransportHint" xml:space="preserve">
+    <value>选择直接启动的本地进程，或单个远程 Streamable HTTP 端点。</value>
+  </data>
+  <data name="McpTransportHttp" xml:space="preserve">
+    <value>远程服务器 (Streamable HTTP)</value>
+  </data>
+  <data name="McpTransportHttpDetail" xml:space="preserve">
+    <value>连接到单个 HTTPS 端点；仅回环地址允许使用明文。</value>
+  </data>
+  <data name="McpTransportLabel" xml:space="preserve">
+    <value>传输方式</value>
+  </data>
+  <data name="McpTransportSecurityLocal" xml:space="preserve">
+    <value>本地进程</value>
+  </data>
+  <data name="McpTransportSecurityPlaintext" xml:space="preserve">
+    <value>明文回环 · 已明确确认</value>
+  </data>
+  <data name="McpTransportSecurityTls" xml:space="preserve">
+    <value>HTTPS · 需要 TLS</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>本地进程 (stdio)</value>
+  </data>
+  <data name="McpTransportStdioDetail" xml:space="preserve">
+    <value>直接启动单个完整限定的可执行文件。</value>
+  </data>
+  <data name="McpTransportUnsupported" xml:space="preserve">
+    <value>Asura 无法连接到此类服务器。</value>
+  </data>
+  <data name="McpTrustAcknowledgeHelp" xml:space="preserve">
+    <value>保存这些 MCP 服务器更改前必须确认</value>
+  </data>
+  <data name="McpTrustAcknowledgeName" xml:space="preserve">
+    <value>我已检查此 MCP 服务器、其凭据及已启用工具</value>
+  </data>
+  <data name="McpTrustAcknowledgeText" xml:space="preserve">
+    <value>我已检查此服务器、其凭据及已启用工具。</value>
+  </data>
+  <data name="McpTrustBeforeTesting" xml:space="preserve">
+    <value>请先信任此服务器，然后再进行测试。</value>
+  </data>
+  <data name="McpTrustBeforeUsing" xml:space="preserve">
+    <value>请先信任此服务器，然后再使用。</value>
+  </data>
+  <data name="McpTrustCancelName" xml:space="preserve">
+    <value>取消 MCP 信任确认</value>
+  </data>
+  <data name="McpTrustChangesHeading" xml:space="preserve">
+    <value>更改内容</value>
+  </data>
+  <data name="McpTrustCredentialReference" xml:space="preserve">
+    <value>凭据 · {reference}</value>
+  </data>
+  <data name="McpTrustCredentialValuesHidden" xml:space="preserve">
+    <value>绝不显示凭据值。</value>
+  </data>
+  <data name="McpTrustDirectLaunch" xml:space="preserve">
+    <value>直接启动</value>
+  </data>
+  <data name="McpTrustEndpointLabel" xml:space="preserve">
+    <value>端点</value>
+  </data>
+  <data name="McpTrustEndpointName" xml:space="preserve">
+    <value>受信任的 MCP Streamable HTTP 端点</value>
+  </data>
+  <data name="McpTrustEnvironmentCredentials" xml:space="preserve">
+    <value>环境变量凭据</value>
+  </data>
+  <data name="McpTrustExecutableName" xml:space="preserve">
+    <value>受信任的 MCP 可执行文件</value>
+  </data>
+  <data name="McpTrustHeaderCredentials" xml:space="preserve">
+    <value>HTTP 请求头凭据</value>
+  </data>
+  <data name="McpTrustHeaderValuesHidden" xml:space="preserve">
+    <value>绝不显示请求头值。</value>
+  </data>
+  <data name="McpTrustLocalFootnote" xml:space="preserve">
+    <value>允许前请检查可执行文件、参数和变量名。</value>
+  </data>
+  <data name="McpTrustLocalText" xml:space="preserve">
+    <value>Asura 将运行此可执行文件并传入所选环境变量。</value>
+  </data>
+  <data name="McpTrustLocalTitle" xml:space="preserve">
+    <value>运行本地服务器</value>
+  </data>
+  <data name="McpTrustNoArguments" xml:space="preserve">
+    <value>无参数</value>
+  </data>
+  <data name="McpTrustNoEnvironmentBindings" xml:space="preserve">
+    <value>无环境变量绑定</value>
+  </data>
+  <data name="McpTrustNoHeaders" xml:space="preserve">
+    <value>无机密 HTTP 请求头</value>
+  </data>
+  <data name="McpTrustNoToolsEnabled" xml:space="preserve">
+    <value>未启用任何工具</value>
+  </data>
+  <data name="McpTrustRemoteEndpoint" xml:space="preserve">
+    <value>远程端点</value>
+  </data>
+  <data name="McpTrustRemoteFootnote" xml:space="preserve">
+    <value>允许前请检查地址和请求头名称。</value>
+  </data>
+  <data name="McpTrustRemoteText" xml:space="preserve">
+    <value>Asura 将连接到此地址并发送所选 HTTP 请求头。</value>
+  </data>
+  <data name="McpTrustRemoteTitle" xml:space="preserve">
+    <value>连接到远程服务器</value>
+  </data>
+  <data name="McpTrustSaveButton" xml:space="preserve">
+    <value>信任并保存</value>
+  </data>
+  <data name="McpTrustSaveName" xml:space="preserve">
+    <value>信任并保存 MCP 服务器更改</value>
+  </data>
+  <data name="McpTrustSubtitle" xml:space="preserve">
+    <value>保存前请检查对“{server}”的更改。</value>
+  </data>
+  <data name="McpTrustTitle" xml:space="preserve">
+    <value>是否信任这些 MCP 服务器更改？</value>
+  </data>
+  <data name="McpTrustTransportSecurityLabel" xml:space="preserve">
+    <value>传输安全性</value>
+  </data>
+  <data name="McpTrustTransportSecurityName" xml:space="preserve">
+    <value>受信任的 MCP 传输安全性</value>
+  </data>
+  <data name="McpTrustWorkingDirectoryName" xml:space="preserve">
+    <value>受信任的 MCP 工作目录</value>
+  </data>
+  <data name="McpWorkingDirectoryFieldName" xml:space="preserve">
+    <value>MCP 服务器工作目录</value>
+  </data>
+  <data name="McpWorkingDirectoryLabel" xml:space="preserve">
+    <value>工作目录</value>
+  </data>
+  <data name="McpWorkingDirectoryNotFullPath" xml:space="preserve">
+    <value>请输入此计算机上的完整路径作为工作目录。</value>
+  </data>
+  <data name="McpWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>选择工作目录</value>
+  </data>
+  <data name="McpWorkingDirectoryRequired" xml:space="preserve">
+    <value>必须填写工作目录。</value>
+  </data>
+  <data name="McpWorkingDirectoryWatermark" xml:space="preserve">
+    <value>可选绝对路径</value>
+  </data>
+  <data name="McpWorkspaceRouteUnavailable" xml:space="preserve">
+    <value>服务器无法访问工作区环境。</value>
+  </data>
+  <data name="MessageFiles" xml:space="preserve">
+    <value>文件 · {files}</value>
+  </data>
+  <data name="ModelFilterName" xml:space="preserve">
+    <value>筛选可用的 AI 模型</value>
+  </data>
+  <data name="ModelFilterWatermark" xml:space="preserve">
+    <value>筛选模型</value>
+  </data>
+  <data name="ModelListName" xml:space="preserve">
+    <value>模型</value>
+  </data>
+  <data name="ModelPickerButtonName" xml:space="preserve">
+    <value>选择 AI 提供商和模型</value>
+  </data>
+  <data name="ModelRowCurrentName" xml:space="preserve">
+    <value>{model}，{provider}，当前模型</value>
+  </data>
+  <data name="ModelUnavailable" xml:space="preserve">
+    <value>模型不可用</value>
+  </data>
+  <data name="ModelsAvailable" xml:space="preserve">
+    <value>{count, plural, other {有 # 个可用模型。}}</value>
+  </data>
+  <data name="ModelsNoMatches" xml:space="preserve">
+    <value>没有匹配的模型</value>
+  </data>
+  <data name="NewConversationButton" xml:space="preserve">
+    <value>新建对话</value>
+  </data>
+  <data name="NewConversationButtonName" xml:space="preserve">
+    <value>开始新的 AI 对话</value>
+  </data>
+  <data name="NewConversationWhileWorking" xml:space="preserve">
+    <value>智能体正在工作，无法开始新对话。请先停止当前运行。</value>
+  </data>
+  <data name="NoModel" xml:space="preserve">
+    <value>无模型</value>
+  </data>
+  <data name="NoPanelSelected" xml:space="preserve">
+    <value>未选择面板</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>未报告</value>
+  </data>
+  <data name="OpenConversationFailed" xml:space="preserve">
+    <value>Asura 无法打开已保存的对话。请重试。</value>
+  </data>
+  <data name="OpenConversationName" xml:space="preserve">
+    <value>打开对话 {title}</value>
+  </data>
+  <data name="OpenImagePreviewName" xml:space="preserve">
+    <value>打开图片预览 {name}</value>
+  </data>
+  <data name="PastedImageTooBig" xml:space="preserve">
+    <value>粘贴的图片超过了 4 MiB。请调整大小或作为文件附加。</value>
+  </data>
+  <data name="PastedImageTooLarge" xml:space="preserve">
+    <value>粘贴的图片过大。请调整大小后再粘贴。</value>
+  </data>
+  <data name="PendingCapabilityNotice" xml:space="preserve">
+    <value>发送时将根据所选面板范围验证功能权限。</value>
+  </data>
+  <data name="PendingImagesCount" xml:space="preserve">
+    <value>{count, plural, other {已附加 # 张图片}}</value>
+  </data>
+  <data name="PermissionAsk" xml:space="preserve">
+    <value>询问</value>
+  </data>
+  <data name="PermissionAuto" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="PermissionOff" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="PersistenceConversationNotSaved" xml:space="preserve">
+    <value>对话未保存</value>
+  </data>
+  <data name="PersistenceHiddenNotSaved" xml:space="preserve">
+    <value>隐藏内容未保存</value>
+  </data>
+  <data name="PinAgentPanelName" xml:space="preserve">
+    <value>固定或取消固定 AI 智能体面板</value>
+  </data>
+  <data name="PlaceAnotherWindow" xml:space="preserve">
+    <value>另一个窗口</value>
+  </data>
+  <data name="PlacePanel" xml:space="preserve">
+    <value>面板</value>
+  </data>
+  <data name="PlacePanels" xml:space="preserve">
+    <value>面板</value>
+  </data>
+  <data name="PlaceTab" xml:space="preserve">
+    <value>标签页</value>
+  </data>
+  <data name="PlaceThisWindow" xml:space="preserve">
+    <value>当前窗口</value>
+  </data>
+  <data name="PlaceUntitledPanel" xml:space="preserve">
+    <value>无标题面板</value>
+  </data>
+  <data name="PlaceWindow" xml:space="preserve">
+    <value>窗口</value>
+  </data>
+  <data name="PolicyAppDefault" xml:space="preserve">
+    <value>应用默认：{permission}</value>
+  </data>
+  <data name="PolicyComparisonName" xml:space="preserve">
+    <value>{capability} · 基线 {baseline} · 本次运行 {run} · 实际生效 {effective}</value>
+  </data>
+  <data name="PolicyComparisonSummary" xml:space="preserve">
+    <value>基线 → 本次运行 → 实际生效 · 第 {generation} 代</value>
+  </data>
+  <data name="PolicyModeFullAccess" xml:space="preserve">
+    <value>完全访问权限</value>
+  </data>
+  <data name="PolicyPermissionsDiffer" xml:space="preserve">
+    <value>{count, plural, =0 {所有权限均与应用默认设置一致。} other {有 # 项权限与应用默认设置不同，已用圆点标记。}}</value>
+  </data>
+  <data name="PolicyProviderDisabled" xml:space="preserve">
+    <value>已禁用 · {name}</value>
+  </data>
+  <data name="PolicyProviderUnavailable" xml:space="preserve">
+    <value>不可用 · {id}</value>
+  </data>
+  <data name="PolicyTransitionUpdated" xml:space="preserve">
+    <value>权限已更改</value>
+  </data>
+  <data name="PolicyTransitionYoloDisabled" xml:space="preserve">
+    <value>已关闭完全访问权限</value>
+  </data>
+  <data name="PolicyTransitionYoloEnabled" xml:space="preserve">
+    <value>已开启完全访问权限</value>
+  </data>
+  <data name="PolicyTransitionYoloExpired" xml:space="preserve">
+    <value>完全访问权限已结束</value>
+  </data>
+  <data name="PresenceBackground" xml:space="preserve">
+    <value>后台</value>
+  </data>
+  <data name="PresenceFocused" xml:space="preserve">
+    <value>已聚焦</value>
+  </data>
+  <data name="PresenceVisible" xml:space="preserve">
+    <value>可见</value>
+  </data>
+  <data name="ProcessAvailableNotice" xml:space="preserve">
+    <value>本地进程信息可用。</value>
+  </data>
+  <data name="ProcessDisabledNotice" xml:space="preserve">
+    <value>此工作区已禁用进程工具。</value>
+  </data>
+  <data name="ProgressNameInProgress" xml:space="preserve">
+    <value>AI 智能体进度 · {message} · 进行中</value>
+  </data>
+  <data name="ProgressNamePercent" xml:space="preserve">
+    <value>AI 智能体进度 · {message} · {percent}</value>
+  </data>
+  <data name="PromptBoxName" xml:space="preserve">
+    <value>AI 智能体提示词输入框</value>
+  </data>
+  <data name="PromptPlaceholder" xml:space="preserve">
+    <value>向 Asura 提问…</value>
+  </data>
+  <data name="PromptPlaceholderFailed" xml:space="preserve">
+    <value>清除失败的运行记录以编写新消息</value>
+  </data>
+  <data name="ProviderAccessDenied" xml:space="preserve">
+    <value>AI 提供商拒绝访问此操作。</value>
+  </data>
+  <data name="ProviderAddApiKeyBelow" xml:space="preserve">
+    <value>在下方添加 API 密钥</value>
+  </data>
+  <data name="ProviderAddNewApiKeyBelow" xml:space="preserve">
+    <value>在下方添加新的 API 密钥</value>
+  </data>
+  <data name="ProviderApiKeyWatermark" xml:space="preserve">
+    <value>粘贴 API 密钥</value>
+  </data>
+  <data name="ProviderAuthApiKey" xml:space="preserve">
+    <value>API 密钥</value>
+  </data>
+  <data name="ProviderAuthApiKeyDetail" xml:space="preserve">
+    <value>使用存储在 {store} 中的 API 密钥。</value>
+  </data>
+  <data name="ProviderAuthAws" xml:space="preserve">
+    <value>AWS 凭据链</value>
+  </data>
+  <data name="ProviderAuthAwsDetail" xml:space="preserve">
+    <value>仅支持类型化配置；在 SigV4 可用前，Bedrock 请求将默认拒绝。</value>
+  </data>
+  <data name="ProviderAuthBrowser" xml:space="preserve">
+    <value>浏览器 OAuth</value>
+  </data>
+  <data name="ProviderAuthBrowserDetail" xml:space="preserve">
+    <value>通过浏览器登录。Asura 会将会话保存在 {store} 中。</value>
+  </data>
+  <data name="ProviderAuthDevice" xml:space="preserve">
+    <value>设备授权</value>
+  </data>
+  <data name="ProviderAuthDeviceDetail" xml:space="preserve">
+    <value>在提供商的浏览器授权流程中输入简短代码。</value>
+  </data>
+  <data name="ProviderAuthNone" xml:space="preserve">
+    <value>无身份验证</value>
+  </data>
+  <data name="ProviderAuthNoneDetail" xml:space="preserve">
+    <value>仅允许用于精确的回环端点。</value>
+  </data>
+  <data name="ProviderAuthenticationCanceled" xml:space="preserve">
+    <value>身份验证已取消。</value>
+  </data>
+  <data name="ProviderAuthenticationDenied" xml:space="preserve">
+    <value>身份验证被拒绝。</value>
+  </data>
+  <data name="ProviderAuthenticationFailed" xml:space="preserve">
+    <value>身份验证失败。</value>
+  </data>
+  <data name="ProviderAuthenticationFlowUnsupported" xml:space="preserve">
+    <value>此提供商不支持所选的身份验证流程。</value>
+  </data>
+  <data name="ProviderAuthenticationLabel" xml:space="preserve">
+    <value>身份验证</value>
+  </data>
+  <data name="ProviderAuthenticationPrompt" xml:space="preserve">
+    <value>选择 Asura 对此提供商进行身份验证的方式。</value>
+  </data>
+  <data name="ProviderAvailable" xml:space="preserve">
+    <value>此提供商可用。</value>
+  </data>
+  <data name="ProviderCategoryDirect" xml:space="preserve">
+    <value>直连</value>
+  </data>
+  <data name="ProviderCategoryGateway" xml:space="preserve">
+    <value>网关</value>
+  </data>
+  <data name="ProviderCategoryLocal" xml:space="preserve">
+    <value>本地</value>
+  </data>
+  <data name="ProviderChatAlreadyRunning" xml:space="preserve">
+    <value>原生智能体已在处理响应。</value>
+  </data>
+  <data name="ProviderChatBusy" xml:space="preserve">
+    <value>请等待当前响应完成或将其取消。</value>
+  </data>
+  <data name="ProviderChatCanceledStatus" xml:space="preserve">
+    <value>响应已取消。</value>
+  </data>
+  <data name="ProviderChatCancelingStatus" xml:space="preserve">
+    <value>正在取消响应…</value>
+  </data>
+  <data name="ProviderChatChooseProvider" xml:space="preserve">
+    <value>选择一个提供商以开始纯对话会话。</value>
+  </data>
+  <data name="ProviderChatClearBeforeSwitching" xml:space="preserve">
+    <value>切换提供商前请先清空当前对话。</value>
+  </data>
+  <data name="ProviderChatInvalidStream" xml:space="preserve">
+    <value>提供商返回了无效的流式响应。</value>
+  </data>
+  <data name="ProviderChatLimitExceeded" xml:space="preserve">
+    <value>响应超出了原生智能体的安全限制。</value>
+  </data>
+  <data name="ProviderChatNotCompleted" xml:space="preserve">
+    <value>无法完成原生对话响应。</value>
+  </data>
+  <data name="ProviderChatPromptTooLarge" xml:space="preserve">
+    <value>提示词超出了对话输入限制。</value>
+  </data>
+  <data name="ProviderChatReady" xml:space="preserve">
+    <value>就绪 · {name}</value>
+  </data>
+  <data name="ProviderChatRequestFailed" xml:space="preserve">
+    <value>提供商请求失败。请检查其端点和凭据。</value>
+  </data>
+  <data name="ProviderChatResponseCanceled" xml:space="preserve">
+    <value>对话响应已取消。</value>
+  </data>
+  <data name="ProviderChatResponseCompleted" xml:space="preserve">
+    <value>响应已完成。</value>
+  </data>
+  <data name="ProviderChatWaiting" xml:space="preserve">
+    <value>正在等待 {name}…</value>
+  </data>
+  <data name="ProviderChooseAuthentication" xml:space="preserve">
+    <value>请选择身份验证方式。</value>
+  </data>
+  <data name="ProviderCodexVersionUnavailable" xml:space="preserve">
+    <value>无法读取已安装的 Codex 版本。请安装 Codex 并将其添加到 PATH 后重试。</value>
+  </data>
+  <data name="ProviderComboName" xml:space="preserve">
+    <value>AI 提供商</value>
+  </data>
+  <data name="ProviderComingSoon" xml:space="preserve">
+    <value>{category} · 即将推出</value>
+  </data>
+  <data name="ProviderCompleteInBrowser" xml:space="preserve">
+    <value>请在浏览器中完成身份验证。</value>
+  </data>
+  <data name="ProviderConfigurationInvalid" xml:space="preserve">
+    <value>AI 提供商配置无效。</value>
+  </data>
+  <data name="ProviderConfigurationValid" xml:space="preserve">
+    <value>配置有效</value>
+  </data>
+  <data name="ProviderConnectBeforeSaving" xml:space="preserve">
+    <value>保存其 OAuth 身份验证方式前，请先连接此提供商。</value>
+  </data>
+  <data name="ProviderConnectInBrowser" xml:space="preserve">
+    <value>在浏览器中连接</value>
+  </data>
+  <data name="ProviderConnectWithDeviceCode" xml:space="preserve">
+    <value>使用设备代码连接</value>
+  </data>
+  <data name="ProviderConnected" xml:space="preserve">
+    <value>提供商已连接</value>
+  </data>
+  <data name="ProviderConnectedModels" xml:space="preserve">
+    <value>已连接到 {name}。{count, plural, other {有 # 个可用模型。}}</value>
+  </data>
+  <data name="ProviderConnectionDropped" xml:space="preserve">
+    <value>在响应完成前与 AI 提供商的连接已断开。请重新发送消息。</value>
+  </data>
+  <data name="ProviderCredentialLabel" xml:space="preserve">
+    <value>凭据</value>
+  </data>
+  <data name="ProviderCredentialMissing" xml:space="preserve">
+    <value>缺失 · {reference}</value>
+  </data>
+  <data name="ProviderCredentialMissingStatus" xml:space="preserve">
+    <value>凭据缺失</value>
+  </data>
+  <data name="ProviderCredentialRejected" xml:space="preserve">
+    <value>AI 提供商拒绝了其凭据。</value>
+  </data>
+  <data name="ProviderCredentialUnavailable" xml:space="preserve">
+    <value>AI 提供商凭据不可用。</value>
+  </data>
+  <data name="ProviderDefaultModelLabel" xml:space="preserve">
+    <value>默认模型</value>
+  </data>
+  <data name="ProviderDefaultModelNotReturned" xml:space="preserve">
+    <value>端点可访问，但未返回所配置的默认模型。</value>
+  </data>
+  <data name="ProviderDefaultModelRequired" xml:space="preserve">
+    <value>必须填写默认模型。</value>
+  </data>
+  <data name="ProviderDefaultModelWatermark" xml:space="preserve">
+    <value>运行“测试”以发现模型，或输入模型 ID</value>
+  </data>
+  <data name="ProviderDeviceCodeExpired" xml:space="preserve">
+    <value>设备代码已过期。</value>
+  </data>
+  <data name="ProviderDeviceCodeLabel" xml:space="preserve">
+    <value>设备代码</value>
+  </data>
+  <data name="ProviderDisabledDetail" xml:space="preserve">
+    <value>此提供商已禁用。</value>
+  </data>
+  <data name="ProviderDisplayOrderLabel" xml:space="preserve">
+    <value>显示顺序</value>
+  </data>
+  <data name="ProviderEditTitle" xml:space="preserve">
+    <value>编辑 AI 提供商</value>
+  </data>
+  <data name="ProviderEditorFooterHint" xml:space="preserve">
+    <value>测试会加载该提供商的模型列表。</value>
+  </data>
+  <data name="ProviderEnableCheckBox" xml:space="preserve">
+    <value>启用此提供商以供后续智能体选择</value>
+  </data>
+  <data name="ProviderEndedWithoutReason" xml:space="preserve">
+    <value>AI 提供商因错误结束了响应，但未提供原因。请重新发送消息。</value>
+  </data>
+  <data name="ProviderEndpointInvalid" xml:space="preserve">
+    <value>端点必须是绝对 HTTP(S) URI。</value>
+  </data>
+  <data name="ProviderEndpointLabel" xml:space="preserve">
+    <value>API 基础端点</value>
+  </data>
+  <data name="ProviderEndpointPolicy" xml:space="preserve">
+    <value>除精确的回环端点外，必须使用 HTTPS。拒绝重定向、内嵌凭据、查询参数和片段。</value>
+  </data>
+  <data name="ProviderEndpointPolicyOAuth" xml:space="preserve">
+    <value>OAuth 请求目标已固定为提供商的官方端点。</value>
+  </data>
+  <data name="ProviderEndpointRequired" xml:space="preserve">
+    <value>必须填写端点。</value>
+  </data>
+  <data name="ProviderEnterApiKeyFirst" xml:space="preserve">
+    <value>保存前请先输入 API 密钥。</value>
+  </data>
+  <data name="ProviderEnterDeviceCode" xml:space="preserve">
+    <value>请在浏览器中输入设备代码，然后返回此处。</value>
+  </data>
+  <data name="ProviderFieldLabel" xml:space="preserve">
+    <value>提供商</value>
+  </data>
+  <data name="ProviderInteractiveUnavailableBuild" xml:space="preserve">
+    <value>此构建版本中无法使用交互式身份验证。</value>
+  </data>
+  <data name="ProviderInvalidResponse" xml:space="preserve">
+    <value>AI 提供商返回了不受支持或无效的响应。</value>
+  </data>
+  <data name="ProviderKeyStored" xml:space="preserve">
+    <value>API 密钥已存储在 {store} 中并已为此提供商选中。</value>
+  </data>
+  <data name="ProviderLastModelsLabel" xml:space="preserve">
+    <value>上次发现的模型</value>
+  </data>
+  <data name="ProviderLimitReached" xml:space="preserve">
+    <value>Asura 无法添加更多 AI 提供商。请删除一个不用的提供商后再添加。</value>
+  </data>
+  <data name="ProviderLoadingModels" xml:space="preserve">
+    <value>正在加载提供商的模型列表…</value>
+  </data>
+  <data name="ProviderMalformedResponse" xml:space="preserve">
+    <value>AI 提供商返回了 Asura 无法读取的响应（{site}）。</value>
+  </data>
+  <data name="ProviderMissingCredential" xml:space="preserve">
+    <value>缺少凭据</value>
+  </data>
+  <data name="ProviderModelUnavailable" xml:space="preserve">
+    <value>配置的 AI 模型不可用。</value>
+  </data>
+  <data name="ProviderModelsNotLoaded" xml:space="preserve">
+    <value>无法从此提供商加载模型。</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>必须填写提供商名称。</value>
+  </data>
+  <data name="ProviderNameWatermark" xml:space="preserve">
+    <value>生产环境 OpenAI</value>
+  </data>
+  <data name="ProviderNewApiKeyLabel" xml:space="preserve">
+    <value>新建 API 密钥</value>
+  </data>
+  <data name="ProviderNewApiKeyName" xml:space="preserve">
+    <value>新提供商 API 密钥</value>
+  </data>
+  <data name="ProviderNewTitle" xml:space="preserve">
+    <value>新建 AI 提供商</value>
+  </data>
+  <data name="ProviderNoAuthenticationNotAllowed" xml:space="preserve">
+    <value>仅在本机运行的 OpenAI 兼容提供商才可无需身份验证。请选择一种身份验证方式。</value>
+  </data>
+  <data name="ProviderNoImageInput" xml:space="preserve">
+    <value>所选 AI 提供商不支持图片输入。</value>
+  </data>
+  <data name="ProviderNoLongerExists" xml:space="preserve">
+    <value>该 AI 提供商已不存在。</value>
+  </data>
+  <data name="ProviderNotSupported" xml:space="preserve">
+    <value>Asura 暂不支持此 AI 提供商，因此无法保存或测试。</value>
+  </data>
+  <data name="ProviderOAuthExchangeRejected" xml:space="preserve">
+    <value>OpenAI 拒绝了 OAuth 令牌交换。请重新开始身份验证。</value>
+  </data>
+  <data name="ProviderOAuthExchangeUnavailable" xml:space="preserve">
+    <value>OpenAI 的 OAuth 令牌交换暂时不可用。</value>
+  </data>
+  <data name="ProviderOAuthInvalidExpiry" xml:space="preserve">
+    <value>OpenAI 的 OAuth 响应包含无效的令牌过期时间。</value>
+  </data>
+  <data name="ProviderOAuthInvalidResponse" xml:space="preserve">
+    <value>OpenAI 返回了无效的 OAuth 令牌响应。</value>
+  </data>
+  <data name="ProviderOAuthMissingAccessToken" xml:space="preserve">
+    <value>OpenAI 的 OAuth 响应未包含有效的访问令牌。</value>
+  </data>
+  <data name="ProviderOAuthMissingRefreshToken" xml:space="preserve">
+    <value>OpenAI 的 OAuth 响应未包含刷新令牌。</value>
+  </data>
+  <data name="ProviderOAuthPageComplete" xml:space="preserve">
+    <value>身份验证已完成。请返回 Asura。</value>
+  </data>
+  <data name="ProviderOAuthPageFailed" xml:space="preserve">
+    <value>{reason} 请返回 Asura。</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingAccessToken" xml:space="preserve">
+    <value>OpenAI 的 OAuth 响应未包含有效的访问令牌。</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingRefreshToken" xml:space="preserve">
+    <value>OpenAI 的 OAuth 响应未包含刷新令牌。</value>
+  </data>
+  <data name="ProviderOAuthSessionStored" xml:space="preserve">
+    <value>OAuth 会话已存储在 {store} 中。</value>
+  </data>
+  <data name="ProviderOAuthStoreFailed" xml:space="preserve">
+    <value>Asura 无法将 OAuth 会话存储到 {store} 中。请检查其是否已解锁，然后重试。</value>
+  </data>
+  <data name="ProviderProfileDisabledNotSelected" xml:space="preserve">
+    <value>此 AI 提供商配置文件已禁用，不会被选中。</value>
+  </data>
+  <data name="ProviderProtocolNotImplemented" xml:space="preserve">
+    <value>此 AI 提供商协议尚未实现，不会被选中。</value>
+  </data>
+  <data name="ProviderQuotaExceeded" xml:space="preserve">
+    <value>AI 提供商账户已无可用配额。</value>
+  </data>
+  <data name="ProviderRateLimited" xml:space="preserve">
+    <value>AI 提供商暂时对该请求进行了速率限制。</value>
+  </data>
+  <data name="ProviderReadyDetail" xml:space="preserve">
+    <value>就绪。</value>
+  </data>
+  <data name="ProviderReadyToAuthenticate" xml:space="preserve">
+    <value>准备开始交互式身份验证。</value>
+  </data>
+  <data name="ProviderRejectedWithCode" xml:space="preserve">
+    <value>AI 提供商拒绝了请求（{code}）。</value>
+  </data>
+  <data name="ProviderRequestCanceled" xml:space="preserve">
+    <value>AI 提供商请求已取消。</value>
+  </data>
+  <data name="ProviderRequestRejected" xml:space="preserve">
+    <value>AI 提供商拒绝了请求。</value>
+  </data>
+  <data name="ProviderRequestTimedOut" xml:space="preserve">
+    <value>AI 提供商请求超时。</value>
+  </data>
+  <data name="ProviderRequestTooLarge" xml:space="preserve">
+    <value>对话内容和附件过大，无法发送。请开始新对话或使用更小的附件。</value>
+  </data>
+  <data name="ProviderResponseTooLarge" xml:space="preserve">
+    <value>AI 提供商响应超出了安全限制。</value>
+  </data>
+  <data name="ProviderSaveButton" xml:space="preserve">
+    <value>保存提供商</value>
+  </data>
+  <data name="ProviderSaveRefused" xml:space="preserve">
+    <value>Asura 无法使用这些设置保存提供商。请检查各项值后重试。</value>
+  </data>
+  <data name="ProviderSecretKindApiKey" xml:space="preserve">
+    <value>API 密钥</value>
+  </data>
+  <data name="ProviderSelectedProfileUnavailable" xml:space="preserve">
+    <value>所选的 AI 提供商配置文件不可用。</value>
+  </data>
+  <data name="ProviderSignInPageFailed" xml:space="preserve">
+    <value>无法打开登录页面。请重试。</value>
+  </data>
+  <data name="ProviderSignInSessionStored" xml:space="preserve">
+    <value>已连接。登录会话已存储在 {store} 中。</value>
+  </data>
+  <data name="ProviderSignInStartFailed" xml:space="preserve">
+    <value>Asura 无法开始登录。请重试。</value>
+  </data>
+  <data name="ProviderStartingAuthentication" xml:space="preserve">
+    <value>正在开始身份验证…</value>
+  </data>
+  <data name="ProviderStoreApiKeyButton" xml:space="preserve">
+    <value>存储 API 密钥</value>
+  </data>
+  <data name="ProviderStoreApiKeyName" xml:space="preserve">
+    <value>将 API 密钥存储到 {store}</value>
+  </data>
+  <data name="ProviderStoreApiKeyNote" xml:space="preserve">
+    <value>“存储”、“测试”或“保存”会将输入的密钥写入 {store} 并在此处选中。若您取消操作，已存储的密钥仍会保留在 {store} 中；现有密钥不会被覆盖。</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeSaving" xml:space="preserve">
+    <value>保存提供商前，请先存储已输入的 API 密钥。</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeTesting" xml:space="preserve">
+    <value>测试前，请先将 API 密钥存储到 {store} 中。</value>
+  </data>
+  <data name="ProviderStoreKeyCanceled" xml:space="preserve">
+    <value>已取消存储 API 密钥。</value>
+  </data>
+  <data name="ProviderStoreKeyFailed" xml:space="preserve">
+    <value>Asura 无法存储 API 密钥。请输入提供商名称和密钥后重试。</value>
+  </data>
+  <data name="ProviderStoreKeyFailedLocked" xml:space="preserve">
+    <value>Asura 无法存储 API 密钥。请检查 {store} 是否已解锁，然后重试。</value>
+  </data>
+  <data name="ProviderTestButton" xml:space="preserve">
+    <value>测试</value>
+  </data>
+  <data name="ProviderTestCanceledDetail" xml:space="preserve">
+    <value>提供商测试已取消。</value>
+  </data>
+  <data name="ProviderTestCanceledStatus" xml:space="preserve">
+    <value>测试已取消</value>
+  </data>
+  <data name="ProviderTestCannotStart" xml:space="preserve">
+    <value>Asura 无法使用这些设置测试提供商。请检查端点和身份验证后重新测试。</value>
+  </data>
+  <data name="ProviderTestDetailInitial" xml:space="preserve">
+    <value>测试将使用已保存的凭据加载提供商的模型列表。</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>测试失败</value>
+  </data>
+  <data name="ProviderTestUnfinished" xml:space="preserve">
+    <value>Asura 无法完成对 AI 提供商的测试。请重试。</value>
+  </data>
+  <data name="ProviderTesting" xml:space="preserve">
+    <value>正在测试提供商</value>
+  </data>
+  <data name="ProviderUnavailable" xml:space="preserve">
+    <value>AI 提供商不可用。</value>
+  </data>
+  <data name="ProviderUnavailableName" xml:space="preserve">
+    <value>提供商不可用</value>
+  </data>
+  <data name="ProviderUnavailableSend" xml:space="preserve">
+    <value>AI 提供商不可用。请在模型选择器中选择一个已启用的提供商，然后重新发送。</value>
+  </data>
+  <data name="ProviderUnavailableStatus" xml:space="preserve">
+    <value>提供商不可用</value>
+  </data>
+  <data name="ProviderUnavailableWithCode" xml:space="preserve">
+    <value>AI 提供商不可用（{code}）。请重新发送消息。</value>
+  </data>
+  <data name="ProviderUnreachable" xml:space="preserve">
+    <value>Asura 无法连接到 AI 提供商。请检查网络连接后重新发送。</value>
+  </data>
+  <data name="ProviderUnsupportedResponsePart" xml:space="preserve">
+    <value>{kind, select, output {AI 提供商发送了 Asura 尚无法读取的输出类型（“{identifier}”）。请更新 Asura，或选择其他模型。} stop {AI 提供商发送了 Asura 尚无法读取的提前停止原因（“{identifier}”）。请更新 Asura，或选择其他模型。} other {AI 提供商发送了 Asura 尚无法读取的响应（“{identifier}”）。请更新 Asura，或选择其他模型。}}</value>
+  </data>
+  <data name="ProviderUsesProtocol" xml:space="preserve">
+    <value>使用 {protocol}。</value>
+  </data>
+  <data name="ProvidersUnavailable" xml:space="preserve">
+    <value>此版本的 Asura 暂不支持 AI 提供商。</value>
+  </data>
+  <data name="ProvisionalThought" xml:space="preserve">
+    <value>已思考</value>
+  </data>
+  <data name="QuestionAnswerBoxName" xml:space="preserve">
+    <value>回答 AI 智能体的问题</value>
+  </data>
+  <data name="QuestionAnswerInvalid" xml:space="preserve">
+    <value>请输入可打印的单行回答，不要包含密码、令牌、私钥或其他凭据。</value>
+  </data>
+  <data name="QuestionAnswerLabel" xml:space="preserve">
+    <value>您的回答</value>
+  </data>
+  <data name="QuestionCardHeading" xml:space="preserve">
+    <value>需要输入</value>
+  </data>
+  <data name="QuestionCardName" xml:space="preserve">
+    <value>AI 智能体问题 · {question} · 过期时间 {time}</value>
+  </data>
+  <data name="QuestionExpires" xml:space="preserve">
+    <value>过期时间 · {time}</value>
+  </data>
+  <data name="QuestionLabel" xml:space="preserve">
+    <value>问题</value>
+  </data>
+  <data name="QuestionSendButton" xml:space="preserve">
+    <value>发送回答</value>
+  </data>
+  <data name="QuestionSendName" xml:space="preserve">
+    <value>向 AI 智能体发送回答</value>
+  </data>
+  <data name="QuestionSkipButton" xml:space="preserve">
+    <value>跳过</value>
+  </data>
+  <data name="QuestionSkipHelp" xml:space="preserve">
+    <value>不回答并继续</value>
+  </data>
+  <data name="QuestionSkipName" xml:space="preserve">
+    <value>跳过 AI 智能体的问题</value>
+  </data>
+  <data name="QueueBlockedBySecrets" xml:space="preserve">
+    <value>请锁定消息机密并关闭“发送原始机密”以加入队列，或等待智能体完成后再发送。</value>
+  </data>
+  <data name="QueueMessageButton" xml:space="preserve">
+    <value>加入发送队列</value>
+  </data>
+  <data name="QueueMessageName" xml:space="preserve">
+    <value>为 AI 智能体排队发送消息</value>
+  </data>
+  <data name="QueuedFollowUps" xml:space="preserve">
+    <value>{count, plural, other {已排队 # 条后续消息}}</value>
+  </data>
+  <data name="QueuedMessageDeleteName" xml:space="preserve">
+    <value>删除已排队的智能体消息</value>
+  </data>
+  <data name="QueuedMessageDeleteTooltip" xml:space="preserve">
+    <value>删除已排队消息</value>
+  </data>
+  <data name="QueuedMessageDragName" xml:space="preserve">
+    <value>拖动已排队的智能体消息以重新排序</value>
+  </data>
+  <data name="QueuedMessageDragTooltip" xml:space="preserve">
+    <value>拖动以重新排序</value>
+  </data>
+  <data name="QueuedMessageEditMenu" xml:space="preserve">
+    <value>编辑消息</value>
+  </data>
+  <data name="QueuedMessageEditName" xml:space="preserve">
+    <value>编辑已排队的智能体消息</value>
+  </data>
+  <data name="QueuedMessageOptionsName" xml:space="preserve">
+    <value>已排队的智能体消息选项</value>
+  </data>
+  <data name="QueuedMessageOptionsTooltip" xml:space="preserve">
+    <value>已排队消息选项</value>
+  </data>
+  <data name="QueuedMessageSendNextName" xml:space="preserve">
+    <value>在下一个安全边界发送此排队消息</value>
+  </data>
+  <data name="QueuedNextLabel" xml:space="preserve">
+    <value>下一条</value>
+  </data>
+  <data name="QueuedSteerLabel" xml:space="preserve">
+    <value>引导</value>
+  </data>
+  <data name="ReasonedEffort" xml:space="preserve">
+    <value>已推理 · {effort}</value>
+  </data>
+  <data name="ReasonedTokens" xml:space="preserve">
+    <value>已推理 · {tokens} 个 token</value>
+  </data>
+  <data name="ReasoningEffortAutomatic" xml:space="preserve">
+    <value>自动</value>
+  </data>
+  <data name="ReasoningEffortExtraHigh" xml:space="preserve">
+    <value>超高</value>
+  </data>
+  <data name="ReasoningEffortHigh" xml:space="preserve">
+    <value>高</value>
+  </data>
+  <data name="ReasoningEffortLow" xml:space="preserve">
+    <value>低</value>
+  </data>
+  <data name="ReasoningEffortMax" xml:space="preserve">
+    <value>最大</value>
+  </data>
+  <data name="ReasoningEffortMedium" xml:space="preserve">
+    <value>中</value>
+  </data>
+  <data name="ReasoningEffortMinimal" xml:space="preserve">
+    <value>极低</value>
+  </data>
+  <data name="ReasoningEffortName" xml:space="preserve">
+    <value>AI 推理强度</value>
+  </data>
+  <data name="ReasoningEffortOptionExtraHigh" xml:space="preserve">
+    <value>超高</value>
+  </data>
+  <data name="ReasoningEffortTooltip" xml:space="preserve">
+    <value>推理强度</value>
+  </data>
+  <data name="ReasoningInProgressName" xml:space="preserve">
+    <value>正在推理</value>
+  </data>
+  <data name="ReasoningInProgressSummaryName" xml:space="preserve">
+    <value>正在生成 AI 推理摘要</value>
+  </data>
+  <data name="ReasoningInProgressToggleName" xml:space="preserve">
+    <value>显示或隐藏正在进行的推理</value>
+  </data>
+  <data name="ReasoningOff" xml:space="preserve">
+    <value>推理已关闭</value>
+  </data>
+  <data name="ReasoningRequested" xml:space="preserve">
+    <value>{effort, select, automatic {已请求自动推理} minimal {已请求极低强度推理} low {已请求低强度推理} medium {已请求中等强度推理} high {已请求高强度推理} extraHigh {已请求超高强度推理} max {已请求最大强度推理} other {已请求推理}}</value>
+  </data>
+  <data name="ReasoningRequestedReported" xml:space="preserve">
+    <value>{effort, select, automatic {已请求自动推理} minimal {已请求极低强度推理} low {已请求低强度推理} medium {已请求中等强度推理} high {已请求高强度推理} extraHigh {已请求超高强度推理} max {已请求最大强度推理} other {已请求推理}} · 提供商报告了 {tokens} 个推理 token</value>
+  </data>
+  <data name="ReasoningStatusName" xml:space="preserve">
+    <value>推理状态</value>
+  </data>
+  <data name="ReasoningSummaryName" xml:space="preserve">
+    <value>AI 推理摘要</value>
+  </data>
+  <data name="ReasoningSummaryToggleName" xml:space="preserve">
+    <value>显示或隐藏 AI 推理摘要</value>
+  </data>
+  <data name="ReasoningTitle" xml:space="preserve">
+    <value>推理过程</value>
+  </data>
+  <data name="RefreshModelsTooltip" xml:space="preserve">
+    <value>从提供商刷新模型</value>
+  </data>
+  <data name="RemoveAttachedFileName" xml:space="preserve">
+    <value>移除附加文件 {file}</value>
+  </data>
+  <data name="RemoveAttachedImageName" xml:space="preserve">
+    <value>移除附加图片 {file}</value>
+  </data>
+  <data name="RemoveFileTooltip" xml:space="preserve">
+    <value>移除文件</value>
+  </data>
+  <data name="RemoveImageTooltip" xml:space="preserve">
+    <value>移除图片</value>
+  </data>
+  <data name="ResizeFloatingPanelHeightName" xml:space="preserve">
+    <value>调整浮动智能体面板高度</value>
+  </data>
+  <data name="ResizePanelHeightTooltip" xml:space="preserve">
+    <value>调整高度</value>
+  </data>
+  <data name="ResizePanelName" xml:space="preserve">
+    <value>调整智能体面板大小</value>
+  </data>
+  <data name="ResizePanelTooltip" xml:space="preserve">
+    <value>调整大小</value>
+  </data>
+  <data name="ResponseInProgressName" xml:space="preserve">
+    <value>AI 正在生成响应</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, other {# 个结果}}</value>
+  </data>
+  <data name="RevealHiddenContentName" xml:space="preserve">
+    <value>显示隐藏内容 {reference}</value>
+  </data>
+  <data name="RiskDestructive" xml:space="preserve">
+    <value>可能删除数据</value>
+  </data>
+  <data name="RiskMutation" xml:space="preserve">
+    <value>会进行更改</value>
+  </data>
+  <data name="RiskObservation" xml:space="preserve">
+    <value>只读</value>
+  </data>
+  <data name="RiskPrivileged" xml:space="preserve">
+    <value>需要提升的权限</value>
+  </data>
+  <data name="RiskRoutine" xml:space="preserve">
+    <value>常规操作</value>
+  </data>
+  <data name="RuntimeActionApprovedOnce" xml:space="preserve">
+    <value>该确切操作已获得一次性批准。</value>
+  </data>
+  <data name="RuntimeActionDenied" xml:space="preserve">
+    <value>该确切操作已被拒绝。</value>
+  </data>
+  <data name="RuntimeActionDeniedReturning" xml:space="preserve">
+    <value>操作已拒绝；正在将该结果返回给提供商…</value>
+  </data>
+  <data name="RuntimeActionStillNeedsApproval" xml:space="preserve">
+    <value>该操作仍需要批准。</value>
+  </data>
+  <data name="RuntimeAlreadyClearing" xml:space="preserve">
+    <value>智能体运行已在清除中。</value>
+  </data>
+  <data name="RuntimeAnswerAccepted" xml:space="preserve">
+    <value>回答已接受；智能体正在继续执行。</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedChecking" xml:space="preserve">
+    <value>回答已接受；正在检查运行目标…</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedReturning" xml:space="preserve">
+    <value>回答已接受；正在将其返回给提供商…</value>
+  </data>
+  <data name="RuntimeApplyingQueuedSteering" xml:space="preserve">
+    <value>正在应用已排队的引导指令…</value>
+  </data>
+  <data name="RuntimeApplyingSteering" xml:space="preserve">
+    <value>正在应用引导指令…</value>
+  </data>
+  <data name="RuntimeApprovalAcceptedPreparing" xml:space="preserve">
+    <value>批准已接受；正在准备执行该确切操作…</value>
+  </data>
+  <data name="RuntimeApprovalCanceled" xml:space="preserve">
+    <value>审批决定已取消。</value>
+  </data>
+  <data name="RuntimeApprovalCouldNotApply" xml:space="preserve">
+    <value>无法应用审批结果。</value>
+  </data>
+  <data name="RuntimeApprovalExpiredPreparing" xml:space="preserve">
+    <value>批准已过期；正在准备新的请求…</value>
+  </data>
+  <data name="RuntimeApprovalInProgress" xml:space="preserve">
+    <value>正在应用另一项审批决定。</value>
+  </data>
+  <data name="RuntimeApprovalModeRetry" xml:space="preserve">
+    <value>无法确认审批模式更改。请重试。</value>
+  </data>
+  <data name="RuntimeApprovalNotApplied" xml:space="preserve">
+    <value>无法应用审批结果。</value>
+  </data>
+  <data name="RuntimeApprovalNotPending" xml:space="preserve">
+    <value>该审批已不再处于待处理状态。</value>
+  </data>
+  <data name="RuntimeApprovalServiceUnavailable" xml:space="preserve">
+    <value>审批服务暂时不可用。</value>
+  </data>
+  <data name="RuntimeAuditOutcomeUnresolved" xml:space="preserve">
+    <value>该操作可能已完成，但其审计结果未决。此次运行已被隔离，必须先清除才能再次使用。</value>
+  </data>
+  <data name="RuntimeCancelAlreadyRequested" xml:space="preserve">
+    <value>此前已请求取消此智能体操作。</value>
+  </data>
+  <data name="RuntimeCancelRequested" xml:space="preserve">
+    <value>已请求取消此智能体操作。</value>
+  </data>
+  <data name="RuntimeCancelingAction" xml:space="preserve">
+    <value>正在取消此操作…</value>
+  </data>
+  <data name="RuntimeCapabilityAllowedContinuing" xml:space="preserve">
+    <value>已允许在此次运行中使用。每次操作仍会先询问。正在继续…</value>
+  </data>
+  <data name="RuntimeCapabilityArtifactTransfer" xml:space="preserve">
+    <value>制品传输</value>
+  </data>
+  <data name="RuntimeCapabilityAskGranted" xml:space="preserve">
+    <value>该能力在此次运行中现已采用常规的逐项操作审批。</value>
+  </data>
+  <data name="RuntimeCapabilityAuditNotPersisted" xml:space="preserve">
+    <value>无法保存能力请求审计记录。</value>
+  </data>
+  <data name="RuntimeCapabilityAuditUnconfirmed" xml:space="preserve">
+    <value>无法确认能力决策审计记录。</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseRead" xml:space="preserve">
+    <value>数据库读取</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseWrite" xml:space="preserve">
+    <value>数据库更改</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionChecking" xml:space="preserve">
+    <value>已接受能力决策；正在检查运行目标和策略…</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionDiscarded" xml:space="preserve">
+    <value>运行目标已更改；已丢弃该能力决策。</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionInProgress" xml:space="preserve">
+    <value>正在应用该能力请求的决策。</value>
+  </data>
+  <data name="RuntimeCapabilityDocker" xml:space="preserve">
+    <value>Docker 控制</value>
+  </data>
+  <data name="RuntimeCapabilityDockerData" xml:space="preserve">
+    <value>Docker 检查</value>
+  </data>
+  <data name="RuntimeCapabilityEditFiles" xml:space="preserve">
+    <value>文件更改</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredBeforeDecision" xml:space="preserve">
+    <value>该能力请求在决策被接受前已过期。</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredReturning" xml:space="preserve">
+    <value>能力请求已过期；正在将该结果返回给提供商…</value>
+  </data>
+  <data name="RuntimeCapabilityGit" xml:space="preserve">
+    <value>Git 更改</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffContinuing" xml:space="preserve">
+    <value>已保持关闭该能力；正在继续提供商轮次…</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffReturning" xml:space="preserve">
+    <value>已保持关闭该能力；正在将该结果返回给提供商…</value>
+  </data>
+  <data name="RuntimeCapabilityNoLongerAvailable" xml:space="preserve">
+    <value>该能力在此次运行中已不再可用。</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChanged" xml:space="preserve">
+    <value>在应用决策前，运行策略已更改。</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChangedDiscarded" xml:space="preserve">
+    <value>运行策略已更改；已丢弃该能力决策。</value>
+  </data>
+  <data name="RuntimeCapabilityProcessData" xml:space="preserve">
+    <value>进程检查</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantined" xml:space="preserve">
+    <value>能力策略更新触发故障关闭。该运行已被隔离，且其权限已撤销。</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantinedClear" xml:space="preserve">
+    <value>能力策略更新触发故障关闭。请先清除已隔离的运行，然后再继续。</value>
+  </data>
+  <data name="RuntimeCapabilityReadFiles" xml:space="preserve">
+    <value>文件读取</value>
+  </data>
+  <data name="RuntimeCapabilityRemainsOff" xml:space="preserve">
+    <value>该能力仍保持关闭。</value>
+  </data>
+  <data name="RuntimeCapabilityRequestCanceled" xml:space="preserve">
+    <value>该能力请求已取消。</value>
+  </data>
+  <data name="RuntimeCapabilityRequestExpired" xml:space="preserve">
+    <value>该能力请求已过期。</value>
+  </data>
+  <data name="RuntimeCapabilityRequestNotPending" xml:space="preserve">
+    <value>该能力请求已不再处于待处理状态。</value>
+  </data>
+  <data name="RuntimeCapabilityRunCommands" xml:space="preserve">
+    <value>终端命令</value>
+  </data>
+  <data name="RuntimeCapabilitySearch" xml:space="preserve">
+    <value>工作区搜索</value>
+  </data>
+  <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
+    <value>此次运行已将该能力设为询问；后续操作仍需要审批。</value>
+  </data>
+  <data name="RuntimeCapabilitySystemData" xml:space="preserve">
+    <value>系统统计信息</value>
+  </data>
+  <data name="RuntimeCapabilityTargetChanged" xml:space="preserve">
+    <value>在应用决策前，运行目标已更改。</value>
+  </data>
+  <data name="RuntimeCapabilityTerminalRead" xml:space="preserve">
+    <value>终端读取</value>
+  </data>
+  <data name="RuntimeCapabilityUnavailableDiscarded" xml:space="preserve">
+    <value>该能力已不再可用；已丢弃该决策。</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateFailedClosed" xml:space="preserve">
+    <value>能力更新触发故障关闭；运行已停止。</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateUnconfirmed" xml:space="preserve">
+    <value>无法确认能力策略更新。</value>
+  </data>
+  <data name="RuntimeCapabilityWebFetch" xml:space="preserve">
+    <value>Web 访问</value>
+  </data>
+  <data name="RuntimeChooseProvider" xml:space="preserve">
+    <value>请选择一个已启用的 AI 提供商配置。</value>
+  </data>
+  <data name="RuntimeChooseProviderAndTerminal" xml:space="preserve">
+    <value>请选择一个 AI 提供商和一个活动终端。</value>
+  </data>
+  <data name="RuntimeClearBeforePolicyChange" xml:space="preserve">
+    <value>更改受信任策略前，请先清除当前运行。</value>
+  </data>
+  <data name="RuntimeClearBeforeScopeChange" xml:space="preserve">
+    <value>更改面板范围前，请先清除当前运行。</value>
+  </data>
+  <data name="RuntimeClearExternalRunFirst" xml:space="preserve">
+    <value>启动内部智能体前，请先清除外部 MCP 运行。</value>
+  </data>
+  <data name="RuntimeClearFailedRunFirst" xml:space="preserve">
+    <value>启动新运行前，请先清除失败的运行。</value>
+  </data>
+  <data name="RuntimeCompactingStatus" xml:space="preserve">
+    <value>正在压缩对话…</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestReasonRetry" xml:space="preserve">
+    <value>无法在下一个提供商请求前压缩对话。{reason} 请重试。</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestRetry" xml:space="preserve">
+    <value>无法在下一个提供商请求前压缩对话。请重试。</value>
+  </data>
+  <data name="RuntimeCompactionCanceledUnchanged" xml:space="preserve">
+    <value>压缩已取消。您的对话未作更改。</value>
+  </data>
+  <data name="RuntimeCompactionCompleted" xml:space="preserve">
+    <value>上下文已压缩。您的聊天记录已保留。</value>
+  </data>
+  <data name="RuntimeCompactionFailedReasonUnchanged" xml:space="preserve">
+    <value>无法压缩对话。{reason} 您的对话未作更改。</value>
+  </data>
+  <data name="RuntimeCompactionFailedTryAgain" xml:space="preserve">
+    <value>无法压缩对话。请重试。</value>
+  </data>
+  <data name="RuntimeCompactionFailedUnchanged" xml:space="preserve">
+    <value>无法压缩对话。您的对话未作更改。</value>
+  </data>
+  <data name="RuntimeCompactionNeedsIdle" xml:space="preserve">
+    <value>压缩需要一个包含历史记录的空闲对话才能进行摘要。</value>
+  </data>
+  <data name="RuntimeCompactionSaveFailed" xml:space="preserve">
+    <value>上下文已压缩，但无法保存更新后的对话。</value>
+  </data>
+  <data name="RuntimeCompactionToFitReasonStartNew" xml:space="preserve">
+    <value>无法压缩对话以适配模型上下文。{reason} 请开始新对话。</value>
+  </data>
+  <data name="RuntimeCompactionToFitStartNew" xml:space="preserve">
+    <value>无法压缩对话以适配模型上下文。请开始新对话。</value>
+  </data>
+  <data name="RuntimeContextOverflowCompacting" xml:space="preserve">
+    <value>对话已超出模型的上下文限制。正在压缩较早的消息…</value>
+  </data>
+  <data name="RuntimeContextTerminalConnections" xml:space="preserve">
+    <value>{count, plural, other {# 个终端连接}}</value>
+  </data>
+  <data name="RuntimeContextUnavailableRetry" xml:space="preserve">
+    <value>所选工作区上下文暂时不可用。请重试。</value>
+  </data>
+  <data name="RuntimeContextWorkingDirectories" xml:space="preserve">
+    <value>{count, plural, other {# 个工作目录}}</value>
+  </data>
+  <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
+    <value>该智能体对话属于另一个工作区。</value>
+  </data>
+  <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
+    <value>已损坏的对话</value>
+  </data>
+  <data name="RuntimeConversationTitleCorruptMetadata" xml:space="preserve">
+    <value>已损坏的对话元数据</value>
+  </data>
+  <data name="RuntimeConversationTitleImage" xml:space="preserve">
+    <value>图片对话</value>
+  </data>
+  <data name="RuntimeConversationTitleUnavailable" xml:space="preserve">
+    <value>不可用的对话</value>
+  </data>
+  <data name="RuntimeConversationTitleUntitled" xml:space="preserve">
+    <value>无标题对话</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevocationUnconfirmed" xml:space="preserve">
+    <value>桌面自动化发生内部故障。运行已停止，但无法确认智能体权限是否已撤销。</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevoked" xml:space="preserve">
+    <value>桌面自动化发生内部故障。运行已停止且其权限已撤销；请先检查其他应用程序，然后再继续。</value>
+  </data>
+  <data name="RuntimeDisposed" xml:space="preserve">
+    <value>智能体运行时已释放。</value>
+  </data>
+  <data name="RuntimeDisposedAuthorityDiscarded" xml:space="preserve">
+    <value>智能体运行时已释放；运行本地权限已丢弃。</value>
+  </data>
+  <data name="RuntimeExternalActionFinished" xml:space="preserve">
+    <value>外部 MCP 操作已完成。</value>
+  </data>
+  <data name="RuntimeExternalOutcomeUncertain" xml:space="preserve">
+    <value>某个外部操作的结果不确定。请检查工作区并清除该运行，然后再继续。</value>
+  </data>
+  <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
+    <value>无法刷新外部操作策略。请重试该操作。</value>
+  </data>
+  <data name="RuntimeFailureRevocationUnconfirmed" xml:space="preserve">
+    <value>{message} 无法确认智能体权限是否已撤销。</value>
+  </data>
+  <data name="RuntimeFollowUpEditTooLarge" xml:space="preserve">
+    <value>编辑后的消息超出了有界队列的大小限制。</value>
+  </data>
+  <data name="RuntimeFollowUpMoved" xml:space="preserve">
+    <value>已移动队列中的消息。</value>
+  </data>
+  <data name="RuntimeFollowUpNotFound" xml:space="preserve">
+    <value>队列中的该消息已不再可用。</value>
+  </data>
+  <data name="RuntimeFollowUpPositionUnavailable" xml:space="preserve">
+    <value>请求的队列位置已不再可用。</value>
+  </data>
+  <data name="RuntimeFollowUpQueueFull" xml:space="preserve">
+    <value>有界后续消息队列已满。</value>
+  </data>
+  <data name="RuntimeFollowUpQueued" xml:space="preserve">
+    <value>后续消息将在智能体原本将停止时运行。</value>
+  </data>
+  <data name="RuntimeFollowUpRemoved" xml:space="preserve">
+    <value>已从队列移除该消息。</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringAhead" xml:space="preserve">
+    <value>引导消息仍优先于普通后续消息。</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringQueued" xml:space="preserve">
+    <value>该消息将在下一个安全的智能体边界点发送。</value>
+  </data>
+  <data name="RuntimeFollowUpTargetRefreshFailed" xml:space="preserve">
+    <value>无法刷新排队后续消息的目标，且无法确认智能体权限是否已撤销。</value>
+  </data>
+  <data name="RuntimeFollowUpUnavailable" xml:space="preserve">
+    <value>仅在受控轮次处于活动状态时才能将消息加入队列。</value>
+  </data>
+  <data name="RuntimeFollowUpUpdated" xml:space="preserve">
+    <value>已更新队列中的消息。</value>
+  </data>
+  <data name="RuntimeFullAccessAlreadyOn" xml:space="preserve">
+    <value>此运行已启用完全访问权限。</value>
+  </data>
+  <data name="RuntimeFullAccessEnabled" xml:space="preserve">
+    <value>已为此运行中的智能体操作启用完全访问权限。</value>
+  </data>
+  <data name="RuntimeFullAccessEnabledStatus" xml:space="preserve">
+    <value>已为此运行中的智能体操作启用完全访问权限。您可以随时禁用或停止运行。</value>
+  </data>
+  <data name="RuntimeFullAccessExpiredRetry" xml:space="preserve">
+    <value>完全访问权限已过期，但无法确认策略更改。请重试。</value>
+  </data>
+  <data name="RuntimeFullAccessRetry" xml:space="preserve">
+    <value>无法确认完全访问权限。请再次尝试切换模式。</value>
+  </data>
+  <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
+    <value>发送前，请从当前工作区对话中选择隐藏内容。</value>
+  </data>
+  <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
+    <value>所选隐藏内容不可用。请解锁 {secretStore}，或在不包含原始内容的情况下发送。</value>
+  </data>
+  <data name="RuntimeHiddenOriginalsNotStored" xml:space="preserve">
+    <value>对话已连同隐藏内容一并保存，但部分原始内容无法存储到 {secretStore} 中。Asura 重启后，这些内容将不可用。</value>
+  </data>
+  <data name="RuntimeManifestNotFrozen" xml:space="preserve">
+    <value>无法安全冻结已配置的 MCP 工具清单。</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedQuarantined" xml:space="preserve">
+    <value>运行期间 MCP 清单发生了变更。MCP 会话已关闭，且该运行已被隔离，直至被清除。</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedRevocationUnconfirmed" xml:space="preserve">
+    <value>运行期间 MCP 清单发生了变更。MCP 会话已关闭，但无法确认智能体权限是否已撤销。</value>
+  </data>
+  <data name="RuntimeNamingConversation" xml:space="preserve">
+    <value>正在命名对话…</value>
+  </data>
+  <data name="RuntimeNoActionToCancel" xml:space="preserve">
+    <value>没有可取消的智能体操作。</value>
+  </data>
+  <data name="RuntimeNoLiveRun" xml:space="preserve">
+    <value>没有可更新的活动运行；输入框会将所选模式应用于下一条提示词。</value>
+  </data>
+  <data name="RuntimeNoRunToStop" xml:space="preserve">
+    <value>没有可停止的智能体运行。</value>
+  </data>
+  <data name="RuntimePanelMembershipChanged" xml:space="preserve">
+    <value>此运行的精确面板成员已发生变更。请先清除该运行，然后再继续。</value>
+  </data>
+  <data name="RuntimePolicyAlreadyChanging" xml:space="preserve">
+    <value>另一项智能体策略更改已在进行中。</value>
+  </data>
+  <data name="RuntimePolicyChangeInProgress" xml:space="preserve">
+    <value>另一项智能体生命周期或策略更改已在进行中。</value>
+  </data>
+  <data name="RuntimePolicyProviderMismatch" xml:space="preserve">
+    <value>受信任的智能体策略与可用的提供商配置和模型不匹配。</value>
+  </data>
+  <data name="RuntimePreparingFollowUp" xml:space="preserve">
+    <value>正在准备排队的后续消息…</value>
+  </data>
+  <data name="RuntimeProviderChangedSendAgain" xml:space="preserve">
+    <value>准备请求期间 AI 提供商配置已更改。请重新发送。</value>
+  </data>
+  <data name="RuntimeProviderMismatch" xml:space="preserve">
+    <value>解析的 AI 提供商配置与所选配置不匹配。</value>
+  </data>
+  <data name="RuntimeProviderNotPrepared" xml:space="preserve">
+    <value>无法准备所选的 AI 提供商或模型。请检查选择后重新发送。</value>
+  </data>
+  <data name="RuntimeProviderRequestFailed" xml:space="preserve">
+    <value>提供商请求在完成响应前失败。</value>
+  </data>
+  <data name="RuntimeQuestionCanceled" xml:space="preserve">
+    <value>智能体提问已取消。</value>
+  </data>
+  <data name="RuntimeQuestionExpired" xml:space="preserve">
+    <value>该智能体提问已过期。</value>
+  </data>
+  <data name="RuntimeQuestionExpiredBeforeResponse" xml:space="preserve">
+    <value>该提问在回复被接受前已过期。</value>
+  </data>
+  <data name="RuntimeQuestionExpiredReturning" xml:space="preserve">
+    <value>提问已过期；正在将该结果返回给提供商…</value>
+  </data>
+  <data name="RuntimeQuestionNotPending" xml:space="preserve">
+    <value>该智能体提问已不再处于待回复状态。</value>
+  </data>
+  <data name="RuntimeQuestionResponseDiscarded" xml:space="preserve">
+    <value>运行目标已更改；已丢弃该回复。</value>
+  </data>
+  <data name="RuntimeQuestionResponseInProgress" xml:space="preserve">
+    <value>正在应用该智能体提问的回复。</value>
+  </data>
+  <data name="RuntimeQuestionSkipped" xml:space="preserve">
+    <value>已跳过该提问。</value>
+  </data>
+  <data name="RuntimeQuestionSkippedContinuing" xml:space="preserve">
+    <value>已跳过提问；正在继续提供商轮次…</value>
+  </data>
+  <data name="RuntimeQuestionSkippedReturning" xml:space="preserve">
+    <value>已跳过提问；正在将该结果返回给提供商…</value>
+  </data>
+  <data name="RuntimeQuestionTargetChanged" xml:space="preserve">
+    <value>在应用回复前，运行目标已更改。</value>
+  </data>
+  <data name="RuntimeRecentMessagesNotSaved" xml:space="preserve">
+    <value>无法保存最近的消息。</value>
+  </data>
+  <data name="RuntimeResolvingScope" xml:space="preserve">
+    <value>正在解析所选面板范围…</value>
+  </data>
+  <data name="RuntimeResumingConversation" xml:space="preserve">
+    <value>正在恢复对话…</value>
+  </data>
+  <data name="RuntimeReturningToolResult" xml:space="preserve">
+    <value>正在将受控工具结果返回给提供商…</value>
+  </data>
+  <data name="RuntimeReturningToolResults" xml:space="preserve">
+    <value>正在将受控工具结果返回给提供商…</value>
+  </data>
+  <data name="RuntimeRouteNotUpdated" xml:space="preserve">
+    <value>无法安全更新对话路由。</value>
+  </data>
+  <data name="RuntimeRunNotRegistered" xml:space="preserve">
+    <value>无法注册受控智能体运行。</value>
+  </data>
+  <data name="RuntimeRunningTool" xml:space="preserve">
+    <value>正在运行 {tool}…</value>
+  </data>
+  <data name="RuntimeSaveBlockedByCredentialFilter" xml:space="preserve">
+    <value>凭据过滤器阻止保存此对话的部分内容。</value>
+  </data>
+  <data name="RuntimeSaveDataInvalid" xml:space="preserve">
+    <value>无法验证本地对话数据。</value>
+  </data>
+  <data name="RuntimeSaveDatabaseFailed" xml:space="preserve">
+    <value>本地数据库无法保存此对话。</value>
+  </data>
+  <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
+    <value>{reason} 请保持此工作区打开，并在重启前复制您需要的任何消息。</value>
+  </data>
+  <data name="RuntimeSaveFailedStatus" xml:space="preserve">
+    <value>无法在本地保存此对话。</value>
+  </data>
+  <data name="RuntimeSaveInterrupted" xml:space="preserve">
+    <value>保存对话被中断。</value>
+  </data>
+  <data name="RuntimeSaveNotReady" xml:space="preserve">
+    <value>对话尚未准备好保存。</value>
+  </data>
+  <data name="RuntimeSaveOverLimits" xml:space="preserve">
+    <value>无法在本地保存限制内准备该对话。</value>
+  </data>
+  <data name="RuntimeSaveRevisionConflict" xml:space="preserve">
+    <value>存在冲突的已保存版本，无法更新此对话。</value>
+  </data>
+  <data name="RuntimeSavedContextNotRefreshed" xml:space="preserve">
+    <value>无法安全刷新已保存对话的系统上下文。</value>
+  </data>
+  <data name="RuntimeSavedNotResumable" xml:space="preserve">
+    <value>无法安全恢复已保存的对话。</value>
+  </data>
+  <data name="RuntimeSetupConversationRetry" xml:space="preserve">
+    <value>无法为此轮次准备对话。请重试。</value>
+  </data>
+  <data name="RuntimeSetupManifestRetry" xml:space="preserve">
+    <value>智能体无法初始化其工具清单。请重试。</value>
+  </data>
+  <data name="RuntimeSetupProviderRetry" xml:space="preserve">
+    <value>无法初始化所选的 AI 提供商。请重试。</value>
+  </data>
+  <data name="RuntimeSetupRegisterRetry" xml:space="preserve">
+    <value>智能体无法注册此次运行。请重试。</value>
+  </data>
+  <data name="RuntimeSetupTurnRetry" xml:space="preserve">
+    <value>智能体无法启动此轮次。请重试。</value>
+  </data>
+  <data name="RuntimeSteeringAlreadyChecking" xml:space="preserve">
+    <value>正在检查另一项引导更新。</value>
+  </data>
+  <data name="RuntimeSteeringApplied" xml:space="preserve">
+    <value>已将引导更新应用到此提供商响应。</value>
+  </data>
+  <data name="RuntimeSteeringAppliedWaiting" xml:space="preserve">
+    <value>已应用引导 · 正在等待修订后的提供商响应…</value>
+  </data>
+  <data name="RuntimeSteeringCanceled" xml:space="preserve">
+    <value>引导更新已取消。</value>
+  </data>
+  <data name="RuntimeSteeringCannotRestart" xml:space="preserve">
+    <value>提供商无法启动修订后的响应。</value>
+  </data>
+  <data name="RuntimeSteeringChecking" xml:space="preserve">
+    <value>正在针对当前运行检查引导更新…</value>
+  </data>
+  <data name="RuntimeSteeringEarlierResponse" xml:space="preserve">
+    <value>该引导更新属于先前的提供商响应。</value>
+  </data>
+  <data name="RuntimeSteeringInputTooLarge" xml:space="preserve">
+    <value>合并后的用户输入超出了提供商轮次限制。</value>
+  </data>
+  <data name="RuntimeSteeringLifecycleChanged" xml:space="preserve">
+    <value>在应用引导前，运行生命周期已更改。</value>
+  </data>
+  <data name="RuntimeSteeringOnlyWhileStreaming" xml:space="preserve">
+    <value>仅在初始提供商响应流式传输期间可使用引导。</value>
+  </data>
+  <data name="RuntimeSteeringPolicyChanged" xml:space="preserve">
+    <value>在应用引导前，受控运行策略已更改。</value>
+  </data>
+  <data name="RuntimeSteeringProviderChanged" xml:space="preserve">
+    <value>在应用引导前，固定的 AI 提供商配置已更改。</value>
+  </data>
+  <data name="RuntimeSteeringResponseFinished" xml:space="preserve">
+    <value>在应用引导前，初始提供商响应已结束。</value>
+  </data>
+  <data name="RuntimeSteeringRunInactive" xml:space="preserve">
+    <value>该智能体运行已不再处于活动状态。</value>
+  </data>
+  <data name="RuntimeSteeringTargetChanged" xml:space="preserve">
+    <value>在应用引导前，智能体目标已更改。</value>
+  </data>
+  <data name="RuntimeSteeringTargetNotRechecked" xml:space="preserve">
+    <value>无法重新检查精确的智能体目标。</value>
+  </data>
+  <data name="RuntimeSteeringTargetUnavailable" xml:space="preserve">
+    <value>精确的智能体目标已不再可用。</value>
+  </data>
+  <data name="RuntimeSteeringTranscriptChanged" xml:space="preserve">
+    <value>在应用引导前，运行记录已更改。</value>
+  </data>
+  <data name="RuntimeStopped" xml:space="preserve">
+    <value>智能体已停止。</value>
+  </data>
+  <data name="RuntimeStoppedBeforeYolo" xml:space="preserve">
+    <value>运行在 YOLO 生效前已停止。</value>
+  </data>
+  <data name="RuntimeStoppedNotResumable" xml:space="preserve">
+    <value>无法安全恢复已停止的对话。</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmed" xml:space="preserve">
+    <value>智能体已在本地停止；无法确认权限是否已撤销。</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmedResult" xml:space="preserve">
+    <value>智能体已停止，但无法确认权限是否已撤销。</value>
+  </data>
+  <data name="RuntimeStoppedRevoked" xml:space="preserve">
+    <value>智能体已停止。其面板权限已撤销。</value>
+  </data>
+  <data name="RuntimeStopping" xml:space="preserve">
+    <value>正在停止智能体并撤销其权限…</value>
+  </data>
+  <data name="RuntimeTerminalsPartlyWritable" xml:space="preserve">
+    <value>在 {total, number} 个终端中有 {available, number} 个支持受控输入；其余终端仍仅支持读取和等待。</value>
+  </data>
+  <data name="RuntimeTerminalsReadOnly" xml:space="preserve">
+    <value>{count, plural, other {这 # 个终端当前仅支持受控读取和等待。在人工物理输入能够安全抢占之前，智能体输入将保持禁用状态。}}</value>
+  </data>
+  <data name="RuntimeTopologyRefreshFailed" xml:space="preserve">
+    <value>无法刷新工作区拓扑，且无法确认智能体权限是否已撤销。</value>
+  </data>
+  <data name="RuntimeTurnCanceled" xml:space="preserve">
+    <value>受控智能体轮次已取消。</value>
+  </data>
+  <data name="RuntimeTurnCompleted" xml:space="preserve">
+    <value>受控智能体轮次已完成。</value>
+  </data>
+  <data name="RuntimeTurnStoppedInternally" xml:space="preserve">
+    <value>Asura 内部异常导致智能体轮次停止。请尝试重新发送消息。</value>
+  </data>
+  <data name="RuntimeWaitForCurrentWork" xml:space="preserve">
+    <value>请等待当前提供商、面板操作或策略更改完成。</value>
+  </data>
+  <data name="RuntimeWaitingForApproval" xml:space="preserve">
+    <value>正在等待您的单次操作审批…</value>
+  </data>
+  <data name="RuntimeWaitingForCapability" xml:space="preserve">
+    <value>正在等待您允许或保持关闭 {title}…</value>
+  </data>
+  <data name="RuntimeWaitingForClarification" xml:space="preserve">
+    <value>正在等待您提供非敏感澄清信息…</value>
+  </data>
+  <data name="RuntimeWaitingForDesktopAccess" xml:space="preserve">
+    <value>正在等待您允许 Asura 操作其他应用…</value>
+  </data>
+  <data name="RuntimeWorkspaceIdentityChanged" xml:space="preserve">
+    <value>此运行的工作区标识已更改。请先清除该运行，然后再继续。</value>
+  </data>
+  <data name="RuntimeYoloDisabled" xml:space="preserve">
+    <value>已禁用 YOLO。</value>
+  </data>
+  <data name="RuntimeYoloDisabledStatus" xml:space="preserve">
+    <value>已禁用 YOLO。逐项操作终端策略已重新生效。</value>
+  </data>
+  <data name="RuntimeYoloExpired" xml:space="preserve">
+    <value>YOLO 时间窗口已过期。</value>
+  </data>
+  <data name="RuntimeYoloExpiredStatus" xml:space="preserve">
+    <value>YOLO 已过期。逐项操作终端策略已重新生效。</value>
+  </data>
+  <data name="RuntimeYoloNotEnabled" xml:space="preserve">
+    <value>此运行未启用 YOLO。</value>
+  </data>
+  <data name="RuntimeYoloNotExpired" xml:space="preserve">
+    <value>YOLO 时间窗口尚未过期。</value>
+  </data>
+  <data name="ScopeActingIn" xml:space="preserve">
+    <value>作用于 · {target}</value>
+  </data>
+  <data name="ScopeActivePanel" xml:space="preserve">
+    <value>活动面板</value>
+  </data>
+  <data name="ScopeChooseTerminals" xml:space="preserve">
+    <value>{maximum, plural, other {从此工作区选择 1 到 # 个活动终端。}}</value>
+  </data>
+  <data name="ScopeCurrentTab" xml:space="preserve">
+    <value>当前标签页</value>
+  </data>
+  <data name="ScopeNoLiveTerminals" xml:space="preserve">
+    <value>此工作区中没有可用的活动终端会话。</value>
+  </data>
+  <data name="ScopeNoPanelOpen" xml:space="preserve">
+    <value>向智能体发送请求前，请先打开终端、浏览器、文件、统计信息或进程面板。</value>
+  </data>
+  <data name="ScopeSelectAtLeastOne" xml:space="preserve">
+    <value>发送前请至少选择一个活动终端。</value>
+  </data>
+  <data name="ScopeSelectCapablePanel" xml:space="preserve">
+    <value>请选择终端、浏览器、文件、统计信息或进程面板，或选择更宽泛的智能体范围。</value>
+  </data>
+  <data name="ScopeSelectNoMore" xml:space="preserve">
+    <value>{maximum, plural, other {最多选择 # 个终端。}}</value>
+  </data>
+  <data name="ScopeSelectPanel" xml:space="preserve">
+    <value>选择活动面板</value>
+  </data>
+  <data name="ScopeSelectedCount" xml:space="preserve">
+    <value>{count, plural, other {已选择 # 个}}</value>
+  </data>
+  <data name="ScopeSelectedTerminals" xml:space="preserve">
+    <value>选定终端</value>
+  </data>
+  <data name="ScopeTerminalNotLive" xml:space="preserve">
+    <value>所选终端中有会话已不再处于活动状态。发送前请检查选定终端。</value>
+  </data>
+  <data name="ScopeTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, other {已选择 # 个终端。运行开始后选择将被锁定。}}</value>
+  </data>
+  <data name="SecretsPreviouslySent" xml:space="preserve">
+    <value>此前已向 {destination} 发送原始机密。</value>
+  </data>
+  <data name="SecretsWillBeSent" xml:space="preserve">
+    <value>此消息中的机密将在下次请求时发送给 {destination}。点击可保持隐藏。</value>
+  </data>
+  <data name="SecretsWillStayHidden" xml:space="preserve">
+    <value>此消息中的机密将在下次请求时保持隐藏。点击可单次发送。</value>
+  </data>
+  <data name="SelectedProviderFallback" xml:space="preserve">
+    <value>所选提供商</value>
+  </data>
+  <data name="SendButton" xml:space="preserve">
+    <value>发送</value>
+  </data>
+  <data name="SendFailed" xml:space="preserve">
+    <value>Asura 无法发送此消息。请重试。</value>
+  </data>
+  <data name="SendPromptName" xml:space="preserve">
+    <value>发送 AI 智能体提示词</value>
+  </data>
+  <data name="SendRawSecretsCheckBox" xml:space="preserve">
+    <value>发送原始机密</value>
+  </data>
+  <data name="SendRawSecretsExplanation" xml:space="preserve">
+    <value>将此新消息中的机密发送给 {provider} / {model}。发送后将自动关闭。使用消息的锁定按钮可在下次请求时发送其中的机密。显示机密仅在本地可见。</value>
+  </data>
+  <data name="SendRawSecretsHelpOff" xml:space="preserve">
+    <value>此消息中的机密将对模型保持隐藏。</value>
+  </data>
+  <data name="SendRawSecretsHelpOn" xml:space="preserve">
+    <value>此消息中的机密将发送给 {provider} / {model}。发送后将自动关闭。</value>
+  </data>
+  <data name="ServiceTierComboName" xml:space="preserve">
+    <value>AI 服务层级</value>
+  </data>
+  <data name="ServiceTierFlex" xml:space="preserve">
+    <value>弹性</value>
+  </data>
+  <data name="ServiceTierLabel" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="ServiceTierPriority" xml:space="preserve">
+    <value>优先</value>
+  </data>
+  <data name="ServiceTierStandard" xml:space="preserve">
+    <value>标准</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>已关闭</value>
+  </data>
+  <data name="SessionClosing" xml:space="preserve">
+    <value>正在关闭</value>
+  </data>
+  <data name="SessionConnecting" xml:space="preserve">
+    <value>正在连接</value>
+  </data>
+  <data name="SessionDegraded" xml:space="preserve">
+    <value>已降级</value>
+  </data>
+  <data name="SessionEnded" xml:space="preserve">
+    <value>已结束</value>
+  </data>
+  <data name="SessionFailed" xml:space="preserve">
+    <value>已失败</value>
+  </data>
+  <data name="SessionHealthy" xml:space="preserve">
+    <value>正常</value>
+  </data>
+  <data name="SessionNotResponding" xml:space="preserve">
+    <value>无响应</value>
+  </data>
+  <data name="SessionRunning" xml:space="preserve">
+    <value>运行中</value>
+  </data>
+  <data name="SessionStarting" xml:space="preserve">
+    <value>正在启动</value>
+  </data>
+  <data name="SetupCredentialsHelp" xml:space="preserve">
+    <value>选择智能体默认设置并连接 AI 提供商。凭据保留在 {store} 中。</value>
+  </data>
+  <data name="SetupRequiredBody" xml:space="preserve">
+    <value>请在“AI 设置”中选择智能体使用的模型。</value>
+  </data>
+  <data name="SetupRequiredHeading" xml:space="preserve">
+    <value>需要配置 AI</value>
+  </data>
+  <data name="StateApproval" xml:space="preserve">
+    <value>等待审批</value>
+  </data>
+  <data name="StateCapabilityRequest" xml:space="preserve">
+    <value>能力请求</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>已失败</value>
+  </data>
+  <data name="StateInputNeeded" xml:space="preserve">
+    <value>需要输入</value>
+  </data>
+  <data name="StateStopped" xml:space="preserve">
+    <value>已停止</value>
+  </data>
+  <data name="StateStopping" xml:space="preserve">
+    <value>正在停止</value>
+  </data>
+  <data name="StateThinking" xml:space="preserve">
+    <value>思考中</value>
+  </data>
+  <data name="StateToolActive" xml:space="preserve">
+    <value>工具运行中</value>
+  </data>
+  <data name="StatisticsAvailableNotice" xml:space="preserve">
+    <value>本地资源统计信息可用。</value>
+  </data>
+  <data name="StatisticsDisabledNotice" xml:space="preserve">
+    <value>此工作区已禁用本地资源统计信息。</value>
+  </data>
+  <data name="StopRunName" xml:space="preserve">
+    <value>停止 AI 智能体运行</value>
+  </data>
+  <data name="StopRunTooltip" xml:space="preserve">
+    <value>停止此次运行以更改模型或发送新消息</value>
+  </data>
+  <data name="StoredCredentialCount" xml:space="preserve">
+    <value>{count, plural, other {# 个已存储凭据}}</value>
+  </data>
+  <data name="TargetNounDatabase" xml:space="preserve">
+    <value>数据库</value>
+  </data>
+  <data name="TargetNounGitRepository" xml:space="preserve">
+    <value>Git 仓库</value>
+  </data>
+  <data name="TargetNounWeb" xml:space="preserve">
+    <value>Web</value>
+  </data>
+  <data name="TargetSelectedPanels" xml:space="preserve">
+    <value>选定面板</value>
+  </data>
+  <data name="TargetSelectedPanelsIn" xml:space="preserve">
+    <value>{workspace} 中的选定面板</value>
+  </data>
+  <data name="TargetThisConnection" xml:space="preserve">
+    <value>此连接</value>
+  </data>
+  <data name="TargetThisPanel" xml:space="preserve">
+    <value>此面板</value>
+  </data>
+  <data name="TargetThisTab" xml:space="preserve">
+    <value>此标签页</value>
+  </data>
+  <data name="TargetThisWorkspace" xml:space="preserve">
+    <value>此工作区</value>
+  </data>
+  <data name="TerminalSelectionHelp" xml:space="preserve">
+    <value>终端和标签页名称不受信任。精确标识：{identity}。</value>
+  </data>
+  <data name="TerminalSelectionName" xml:space="preserve">
+    <value>将标签页 {tab} 中的终端 {panel} 包含在 AI 智能体范围内</value>
+  </data>
+  <data name="TerminalToolsAvailableNotice" xml:space="preserve">
+    <value>终端工具可用。</value>
+  </data>
+  <data name="ThinkingEllipsis" xml:space="preserve">
+    <value>正在思考…</value>
+  </data>
+  <data name="TokenCount" xml:space="preserve">
+    <value>{count, plural, other {# 个 Token}}</value>
+  </data>
+  <data name="TokenUsageName" xml:space="preserve">
+    <value>AI Token 用量 · {usage}</value>
+  </data>
+  <data name="ToolActivityName" xml:space="preserve">
+    <value>AI 智能体工具活动</value>
+  </data>
+  <data name="ToolDetailsExpanderName" xml:space="preserve">
+    <value>显示 AI 智能体工具详情</value>
+  </data>
+  <data name="UntitledPanel" xml:space="preserve">
+    <value>无标题{kind}面板</value>
+  </data>
+  <data name="UntitledTab" xml:space="preserve">
+    <value>无标题标签页</value>
+  </data>
+  <data name="UsageCached" xml:space="preserve">
+    <value>{tokens} 已缓存</value>
+  </data>
+  <data name="UsageReasoning" xml:space="preserve">
+    <value>{tokens} 推理</value>
+  </data>
+  <data name="UsageTotals" xml:space="preserve">
+    <value>{total} · {inputTokens} 输入 / {outputTokens} 输出</value>
+  </data>
+  <data name="YoloMinutesWindow" xml:space="preserve">
+    <value>{minutes} 分钟窗口</value>
+  </data>
+  <data name="YoloUntilChanged" xml:space="preserve">
+    <value>直到更改或运行结束</value>
+  </data>
+  <data name="YoloWarning" xml:space="preserve">
+    <value>智能体操作无需逐项审批即可运行。所选运行范围、强类型主机防护、人工抢占、停止和审计仍保持生效。</value>
+  </data>
+  <data name="YourAnswerLabel" xml:space="preserve">
+    <value>您的回答</value>
+  </data>
+</root>

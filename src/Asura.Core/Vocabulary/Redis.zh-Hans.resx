@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFields" xml:space="preserve">
+    <value>添加字段</value>
+  </data>
+  <data name="AddHeadingEntry" xml:space="preserve">
+    <value>新建条目</value>
+  </data>
+  <data name="AddHeadingFields" xml:space="preserve">
+    <value>新建字段</value>
+  </data>
+  <data name="AddHeadingJson" xml:space="preserve">
+    <value>新建 JSON</value>
+  </data>
+  <data name="AddHeadingMembers" xml:space="preserve">
+    <value>新建成员</value>
+  </data>
+  <data name="AddHeadingSample" xml:space="preserve">
+    <value>新建样本</value>
+  </data>
+  <data name="AddHeadingValue" xml:space="preserve">
+    <value>新建值</value>
+  </data>
+  <data name="AddHeadingValues" xml:space="preserve">
+    <value>新建值</value>
+  </data>
+  <data name="AddMembers" xml:space="preserve">
+    <value>添加成员</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>添加行</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>添加另一条</value>
+  </data>
+  <data name="AddSample" xml:space="preserve">
+    <value>添加样本</value>
+  </data>
+  <data name="AddValueName" xml:space="preserve">
+    <value>要添加的 Redis 值</value>
+  </data>
+  <data name="Append" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="AppendEntry" xml:space="preserve">
+    <value>追加条目</value>
+  </data>
+  <data name="ApplyTtlName" xml:space="preserve">
+    <value>应用 Redis 生存时间</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>关闭 Redis 面板</value>
+  </data>
+  <data name="ClusterDatabaseZeroOnly" xml:space="preserve">
+    <value>Redis 集群仅支持数据库 0。请选择数据库 0 以继续。</value>
+  </data>
+  <data name="CommandFailed" xml:space="preserve">
+    <value>Asura 无法完成该 Redis 命令。请重试；如果仍然失败，请重新连接。</value>
+  </data>
+  <data name="CommandOutOfMemory" xml:space="preserve">
+    <value>Redis 服务器内存不足，已拒绝写入。请释放服务器上的部分内存后重试。</value>
+  </data>
+  <data name="CommandPermission" xml:space="preserve">
+    <value>此 Redis 用户无权执行该命令。请联系服务器管理员获取权限，或使用其他用户连接。</value>
+  </data>
+  <data name="CommandReadOnly" xml:space="preserve">
+    <value>此 Redis 服务器为只读模式。请连接到主节点以进行更改。</value>
+  </data>
+  <data name="CommandRefused" xml:space="preserve">
+    <value>Redis 拒绝了该命令。请检查输入的值后重试。</value>
+  </data>
+  <data name="CommandTimedOut" xml:space="preserve">
+    <value>Redis 服务器响应超时。请重试或缩小请求范围。</value>
+  </data>
+  <data name="CommandTls" xml:space="preserve">
+    <value>与 Redis 服务器的安全连接失败。请重新连接后重试。</value>
+  </data>
+  <data name="CommandUnreachable" xml:space="preserve">
+    <value>与 Redis 服务器的连接已断开。请重新连接后重试。</value>
+  </data>
+  <data name="CommandWrongType" xml:space="preserve">
+    <value>该键当前保存的值类型已发生变化。请刷新该键后重试。</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>确认删除</value>
+  </data>
+  <data name="ConnectDescription" xml:space="preserve">
+    <value>连接到 Redis</value>
+  </data>
+  <data name="ConnectFailed" xml:space="preserve">
+    <value>Asura 无法连接到 Redis 服务器。请检查连接设置后重试。</value>
+  </data>
+  <data name="ConnectPermission" xml:space="preserve">
+    <value>此 Redis 用户无权连接。请检查用户名，或联系服务器管理员获取权限。</value>
+  </data>
+  <data name="ConnectRefused" xml:space="preserve">
+    <value>Redis 服务器拒绝了连接。请检查连接设置后重试。</value>
+  </data>
+  <data name="ConnectTimedOut" xml:space="preserve">
+    <value>Redis 服务器响应超时。请检查连接后重试。</value>
+  </data>
+  <data name="ConnectTls" xml:space="preserve">
+    <value>Asura 无法与 Redis 服务器建立安全连接。请检查该连接的 TLS 设置后重试。</value>
+  </data>
+  <data name="ConnectUnreachable" xml:space="preserve">
+    <value>Asura 无法访问该 Redis 服务器。请确认服务器正在运行且主机和端口正确，然后重试。</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>已连接到 {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>正在连接到 {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>无法连接到 {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>无连接</value>
+  </data>
+  <data name="ConnectionStatusNotConnected" xml:space="preserve">
+    <value>未连接</value>
+  </data>
+  <data name="ConnectionStatusPasswordRequired" xml:space="preserve">
+    <value>{name} 需要密码</value>
+  </data>
+  <data name="CreateKey" xml:space="preserve">
+    <value>创建键</value>
+  </data>
+  <data name="CreateKeySubmitName" xml:space="preserve">
+    <value>创建 Redis 键</value>
+  </data>
+  <data name="DatabaseOutOfRange" xml:space="preserve">
+    <value>此 Redis 服务器包含数据库 0 到 {last}。请选择其中的一个数据库以继续。</value>
+  </data>
+  <data name="DeleteKey" xml:space="preserve">
+    <value>删除键</value>
+  </data>
+  <data name="DeleteKeyName" xml:space="preserve">
+    <value>删除所选 Redis 键</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>断开连接</value>
+  </data>
+  <data name="DisconnectDescription" xml:space="preserve">
+    <value>断开与 Redis 的连接</value>
+  </data>
+  <data name="DriverDatabaseLabel" xml:space="preserve">
+    <value>逻辑数据库</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>编辑 Redis 连接</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>编辑连接…</value>
+  </data>
+  <data name="EditJsonName" xml:space="preserve">
+    <value>要写回的 Redis JSON 文档</value>
+  </data>
+  <data name="EditValueName" xml:space="preserve">
+    <value>要写回的 Redis 值</value>
+  </data>
+  <data name="EnterAtLeastOneEntry" xml:space="preserve">
+    <value>请至少输入一条条目。</value>
+  </data>
+  <data name="EnterConnectionString" xml:space="preserve">
+    <value>请输入 Redis 连接字符串或 URL，然后重新连接。</value>
+  </data>
+  <data name="EnterDatabaseNumber" xml:space="preserve">
+    <value>请输入大于或等于 0 的数据库编号，然后重新连接。</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>请输入字段名称。</value>
+  </data>
+  <data name="EnterFieldNameEveryRow" xml:space="preserve">
+    <value>请为每一行输入字段名称。</value>
+  </data>
+  <data name="EnterHost" xml:space="preserve">
+    <value>请输入 Redis 服务器的主机名或地址，然后重新连接。</value>
+  </data>
+  <data name="EnterKeyName" xml:space="preserve">
+    <value>请输入键名。</value>
+  </data>
+  <data name="EnterNewKeyFieldName" xml:space="preserve">
+    <value>请输入新键的字段名称。</value>
+  </data>
+  <data name="EnterSampleValue" xml:space="preserve">
+    <value>请输入有效的时序样本值。</value>
+  </data>
+  <data name="EnterScoreEveryRow" xml:space="preserve">
+    <value>请为每一行输入有效的有序集合分值。</value>
+  </data>
+  <data name="EnterSortedSetScore" xml:space="preserve">
+    <value>请输入有效的有序集合分值。</value>
+  </data>
+  <data name="EntriesFields" xml:space="preserve">
+    <value>字段</value>
+  </data>
+  <data name="EntriesMembers" xml:space="preserve">
+    <value>成员</value>
+  </data>
+  <data name="EntriesNotRemovable" xml:space="preserve">
+    <value>此类型的条目无法逐个移除。请直接删除整个键。</value>
+  </data>
+  <data name="EntriesValues" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="EntryChanged" xml:space="preserve">
+    <value>该 Redis 条目在显示后已发生变化。Asura 已刷新该值，未执行删除。</value>
+  </data>
+  <data name="EntryHeadingDocument" xml:space="preserve">
+    <value>文档</value>
+  </data>
+  <data name="EntryHeadingSelected" xml:space="preserve">
+    <value>所选条目</value>
+  </data>
+  <data name="EntryHeadingValue" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="EntryNotEditable" xml:space="preserve">
+    <value>此条目无法就地修改。请删除后重新添加。</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Redis 错误</value>
+  </data>
+  <data name="ExpiryNotPositive" xml:space="preserve">
+    <value>过期时间必须是大于 0 的秒数。</value>
+  </data>
+  <data name="FieldHeader" xml:space="preserve">
+    <value>字段</value>
+  </data>
+  <data name="FormFieldLabel" xml:space="preserve">
+    <value>字段</value>
+  </data>
+  <data name="FormMemberLabel" xml:space="preserve">
+    <value>成员</value>
+  </data>
+  <data name="FormSampleLabel" xml:space="preserve">
+    <value>样本</value>
+  </data>
+  <data name="FormScoreLabel" xml:space="preserve">
+    <value>分值</value>
+  </data>
+  <data name="FormValueLabel" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="IdentityEntry" xml:space="preserve">
+    <value>条目</value>
+  </data>
+  <data name="IdentityField" xml:space="preserve">
+    <value>字段</value>
+  </data>
+  <data name="IdentityHeader" xml:space="preserve">
+    <value>标识</value>
+  </data>
+  <data name="IdentityMember" xml:space="preserve">
+    <value>成员</value>
+  </data>
+  <data name="IdentityPosition" xml:space="preserve">
+    <value>位置</value>
+  </data>
+  <data name="KeyCount" xml:space="preserve">
+    <value>{count, plural, other {# 个键}}</value>
+  </data>
+  <data name="KeyFilterName" xml:space="preserve">
+    <value>筛选 Redis 键</value>
+  </data>
+  <data name="KeyFilterTooltip" xml:space="preserve">
+    <value>Glob 模式；按回车键筛选键列表</value>
+  </data>
+  <data name="KeyFilterWatermark" xml:space="preserve">
+    <value>筛选键，例如 user:*</value>
+  </data>
+  <data name="KeyListSplitterName" xml:space="preserve">
+    <value>调整 Redis 键列表大小</value>
+  </data>
+  <data name="KeyPersistent" xml:space="preserve">
+    <value>永不过期</value>
+  </data>
+  <data name="KeyRowName" xml:space="preserve">
+    <value>Redis 键 {name}</value>
+  </data>
+  <data name="KeySizeUnknown" xml:space="preserve">
+    <value>大小未知</value>
+  </data>
+  <data name="KeySnapshotGone" xml:space="preserve">
+    <value>该键已不存在。</value>
+  </data>
+  <data name="KeySnapshotJsonLimit" xml:space="preserve">
+    <value>JSON 预览最多显示 {limit} 个字符。</value>
+  </data>
+  <data name="KeyTimeToLive" xml:space="preserve">
+    <value>TTL {remaining}</value>
+  </data>
+  <data name="KeyValueName" xml:space="preserve">
+    <value>Redis 键值</value>
+  </data>
+  <data name="KeysListName" xml:space="preserve">
+    <value>Redis 键列表</value>
+  </data>
+  <data name="KeysView" xml:space="preserve">
+    <value>键</value>
+  </data>
+  <data name="KeysViewName" xml:space="preserve">
+    <value>浏览 Redis 键</value>
+  </data>
+  <data name="ListElementByPosition" xml:space="preserve">
+    <value>列表元素通过其位置进行定位。</value>
+  </data>
+  <data name="LoadMoreKeys" xml:space="preserve">
+    <value>加载更多键</value>
+  </data>
+  <data name="LoadMoreKeysName" xml:space="preserve">
+    <value>加载更多 Redis 键</value>
+  </data>
+  <data name="LogicalDatabaseName" xml:space="preserve">
+    <value>Redis 逻辑数据库</value>
+  </data>
+  <data name="LogicalDatabaseOption" xml:space="preserve">
+    <value>DB {index}</value>
+  </data>
+  <data name="MessageChannelHeader" xml:space="preserve">
+    <value>频道</value>
+  </data>
+  <data name="MessagePayloadHeader" xml:space="preserve">
+    <value>载荷</value>
+  </data>
+  <data name="MessageTimeHeader" xml:space="preserve">
+    <value>时间</value>
+  </data>
+  <data name="MessagesListName" xml:space="preserve">
+    <value>Redis 消息</value>
+  </data>
+  <data name="NewKeyAddRowName" xml:space="preserve">
+    <value>添加另一条新键条目</value>
+  </data>
+  <data name="NewKeyJsonName" xml:space="preserve">
+    <value>新 Redis JSON 文档</value>
+  </data>
+  <data name="NewKeyName" xml:space="preserve">
+    <value>创建 Redis 键</value>
+  </data>
+  <data name="NewKeyNameLabel" xml:space="preserve">
+    <value>键</value>
+  </data>
+  <data name="NewKeyNameName" xml:space="preserve">
+    <value>新 Redis 键名</value>
+  </data>
+  <data name="NewKeyRemoveRowName" xml:space="preserve">
+    <value>移除此新键条目</value>
+  </data>
+  <data name="NewKeyTitle" xml:space="preserve">
+    <value>新建键</value>
+  </data>
+  <data name="NewKeyTooltip" xml:space="preserve">
+    <value>新建键…</value>
+  </data>
+  <data name="NewKeyTtlHint" xml:space="preserve">
+    <value>留空表示永不过期。</value>
+  </data>
+  <data name="NewKeyTtlName" xml:space="preserve">
+    <value>新 Redis 键生存时间（秒）</value>
+  </data>
+  <data name="NewKeyTypeName" xml:space="preserve">
+    <value>新 Redis 键类型</value>
+  </data>
+  <data name="NewKeyValueName" xml:space="preserve">
+    <value>新 Redis 键值</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>无连接 — 请从连接菜单中选择一个连接。</value>
+  </data>
+  <data name="NoEntriesBody" xml:space="preserve">
+    <value>此键在当前页没有可显示的条目。</value>
+  </data>
+  <data name="NoEntriesHeading" xml:space="preserve">
+    <value>无条目</value>
+  </data>
+  <data name="NoKeySelectedBody" xml:space="preserve">
+    <value>值按页加载，并根据每种键类型提供对应的编辑方式。</value>
+  </data>
+  <data name="NoKeySelectedHeading" xml:space="preserve">
+    <value>选择一个 Redis 键</value>
+  </data>
+  <data name="NoKeysBody" xml:space="preserve">
+    <value>连接后进行扫描。仅读取匹配上方模式的键。</value>
+  </data>
+  <data name="NoKeysHeading" xml:space="preserve">
+    <value>暂无键</value>
+  </data>
+  <data name="NoMessagesBody" xml:space="preserve">
+    <value>按最新消息优先排序。面板保留最近收到的 500 条消息。</value>
+  </data>
+  <data name="NoMessagesHeading" xml:space="preserve">
+    <value>暂无消息</value>
+  </data>
+  <data name="NoResultsBody" xml:space="preserve">
+    <value>选择一个索引并运行查询。</value>
+  </data>
+  <data name="NoResultsHeading" xml:space="preserve">
+    <value>无结果</value>
+  </data>
+  <data name="NoSshTunnels" xml:space="preserve">
+    <value>此版本的 Asura 无法打开 SSH 隧道。请改用直连 Redis 服务器。</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Redis 面板</value>
+  </data>
+  <data name="PubSubDeliveryNote" xml:space="preserve">
+    <value>最多一次投递：未订阅期间发送的消息将会丢失。</value>
+  </data>
+  <data name="PubSubView" xml:space="preserve">
+    <value>Pub/Sub</value>
+  </data>
+  <data name="PubSubViewName" xml:space="preserve">
+    <value>显示 Redis 发布与订阅</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>发布</value>
+  </data>
+  <data name="PublishChannelName" xml:space="preserve">
+    <value>要发布到的 Redis 频道</value>
+  </data>
+  <data name="PublishChannelWatermark" xml:space="preserve">
+    <value>频道</value>
+  </data>
+  <data name="PublishHeading" xml:space="preserve">
+    <value>发布</value>
+  </data>
+  <data name="PublishName" xml:space="preserve">
+    <value>发布 Redis 消息</value>
+  </data>
+  <data name="PublishPayloadName" xml:space="preserve">
+    <value>Redis 消息载荷</value>
+  </data>
+  <data name="PublishPayloadWatermark" xml:space="preserve">
+    <value>载荷</value>
+  </data>
+  <data name="PublishSharded" xml:space="preserve">
+    <value>分片</value>
+  </data>
+  <data name="PublishShardedName" xml:space="preserve">
+    <value>发布到分片频道</value>
+  </data>
+  <data name="RedisSubscriptionKindChannel" xml:space="preserve">
+    <value>频道</value>
+  </data>
+  <data name="RedisSubscriptionKindPattern" xml:space="preserve">
+    <value>模式</value>
+  </data>
+  <data name="RedisSubscriptionKindShard" xml:space="preserve">
+    <value>分片</value>
+  </data>
+  <data name="RefreshIndexes" xml:space="preserve">
+    <value>刷新索引</value>
+  </data>
+  <data name="RefreshIndexesName" xml:space="preserve">
+    <value>刷新 Redis 搜索索引</value>
+  </data>
+  <data name="RemoveEntry" xml:space="preserve">
+    <value>移除条目</value>
+  </data>
+  <data name="RemoveEntryName" xml:space="preserve">
+    <value>移除所选 Redis 条目</value>
+  </data>
+  <data name="RemoveField" xml:space="preserve">
+    <value>移除字段</value>
+  </data>
+  <data name="RemoveMember" xml:space="preserve">
+    <value>移除成员</value>
+  </data>
+  <data name="RemoveRowName" xml:space="preserve">
+    <value>移除此条目</value>
+  </data>
+  <data name="RemoveRowTooltip" xml:space="preserve">
+    <value>移除此行</value>
+  </data>
+  <data name="RemoveValue" xml:space="preserve">
+    <value>移除值</value>
+  </data>
+  <data name="ReplaceDocument" xml:space="preserve">
+    <value>替换文档</value>
+  </data>
+  <data name="ReplaceMember" xml:space="preserve">
+    <value>替换成员</value>
+  </data>
+  <data name="RestartScanName" xml:space="preserve">
+    <value>重新扫描 Redis 键</value>
+  </data>
+  <data name="RestartScanTooltip" xml:space="preserve">
+    <value>重新扫描</value>
+  </data>
+  <data name="RunSearchName" xml:space="preserve">
+    <value>运行 Redis 搜索</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura 无法将连接保存到 {store}。此前保存的连接保持不变。</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura 无法将连接保存到 {store}。此前保存的连接保持不变。您可能需要在“安全与密钥”中移除未使用的恢复凭据。</value>
+  </data>
+  <data name="SaveField" xml:space="preserve">
+    <value>保存字段</value>
+  </data>
+  <data name="SaveMember" xml:space="preserve">
+    <value>保存成员</value>
+  </data>
+  <data name="SaveValue" xml:space="preserve">
+    <value>保存值</value>
+  </data>
+  <data name="ScanComplete" xml:space="preserve">
+    <value>{count, plural, other {扫描完成 · 已加载 # 个键}}</value>
+  </data>
+  <data name="ScanLive" xml:space="preserve">
+    <value>{count, plural, other {已加载 # 个键 · 实时 SCAN}}</value>
+  </data>
+  <data name="ScanProgressName" xml:space="preserve">
+    <value>Redis 键扫描进度</value>
+  </data>
+  <data name="ScoreHeader" xml:space="preserve">
+    <value>分值</value>
+  </data>
+  <data name="SearchDocumentHeader" xml:space="preserve">
+    <value>文档</value>
+  </data>
+  <data name="SearchIndexLabel" xml:space="preserve">
+    <value>索引</value>
+  </data>
+  <data name="SearchIndexName" xml:space="preserve">
+    <value>Redis 搜索索引</value>
+  </data>
+  <data name="SearchMatched" xml:space="preserve">
+    <value>搜索匹配 {total, number} 项</value>
+  </data>
+  <data name="SearchMatchedTruncated" xml:space="preserve">
+    <value>搜索匹配 {total, number} 项；当前显示前 200 项</value>
+  </data>
+  <data name="SearchQueryLabel" xml:space="preserve">
+    <value>查询</value>
+  </data>
+  <data name="SearchQueryName" xml:space="preserve">
+    <value>Redis 搜索查询</value>
+  </data>
+  <data name="SearchResultHeader" xml:space="preserve">
+    <value>结果</value>
+  </data>
+  <data name="SearchResultsName" xml:space="preserve">
+    <value>Redis 搜索结果</value>
+  </data>
+  <data name="SearchUnavailableBody" xml:space="preserve">
+    <value>此服务器不支持 FT.SEARCH，或您的 Redis 用户无权检查其支持的命令。</value>
+  </data>
+  <data name="SearchUnavailableHeading" xml:space="preserve">
+    <value>Redis Search 不可用</value>
+  </data>
+  <data name="SearchView" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="SearchViewName" xml:space="preserve">
+    <value>查询 Redis 搜索索引</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>选择连接</value>
+  </data>
+  <data name="SelectKeyHint" xml:space="preserve">
+    <value>选择一个键以查看其值。</value>
+  </data>
+  <data name="SelectRowHint" xml:space="preserve">
+    <value>在上方选择一行以进行编辑。</value>
+  </data>
+  <data name="SelectedEntryName" xml:space="preserve">
+    <value>所选 Redis 条目</value>
+  </data>
+  <data name="SelectedKeyName" xml:space="preserve">
+    <value>所选 Redis 键</value>
+  </data>
+  <data name="ServerFacts" xml:space="preserve">
+    <value>Redis {version} · {topology} · DB {database}</value>
+  </data>
+  <data name="ServerSummaryName" xml:space="preserve">
+    <value>Redis 服务器摘要</value>
+  </data>
+  <data name="SetValue" xml:space="preserve">
+    <value>设置值</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Redis 状态</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>已连接</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>正在连接</value>
+  </data>
+  <data name="StatusConnectionFailed" xml:space="preserve">
+    <value>连接失败</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>已断开</value>
+  </data>
+  <data name="StatusPasswordRequired" xml:space="preserve">
+    <value>需要密码</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>订阅</value>
+  </data>
+  <data name="SubscribeHeading" xml:space="preserve">
+    <value>订阅</value>
+  </data>
+  <data name="SubscribeName" xml:space="preserve">
+    <value>订阅 Redis 频道</value>
+  </data>
+  <data name="SubscribeTargetName" xml:space="preserve">
+    <value>Redis 频道或模式</value>
+  </data>
+  <data name="SubscribeTargetWatermark" xml:space="preserve">
+    <value>频道或模式</value>
+  </data>
+  <data name="SubscriptionKindName" xml:space="preserve">
+    <value>Redis 订阅类型</value>
+  </data>
+  <data name="SubscriptionsListName" xml:space="preserve">
+    <value>Redis 订阅列表</value>
+  </data>
+  <data name="TcpOnly" xml:space="preserve">
+    <value>Asura 仅通过 TCP 连接到 Redis。请输入服务器的主机和端口。</value>
+  </data>
+  <data name="TopologyCluster" xml:space="preserve">
+    <value>集群</value>
+  </data>
+  <data name="TopologySentinel" xml:space="preserve">
+    <value>Sentinel</value>
+  </data>
+  <data name="TopologyStandalone" xml:space="preserve">
+    <value>单机</value>
+  </data>
+  <data name="TopologyUnknown" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="TtlName" xml:space="preserve">
+    <value>Redis 生存时间（秒）</value>
+  </data>
+  <data name="TtlSecondsLabel" xml:space="preserve">
+    <value>TTL（秒）</value>
+  </data>
+  <data name="TtlTooltip" xml:space="preserve">
+    <value>键过期前的秒数。留空可移除过期时间。</value>
+  </data>
+  <data name="UnknownVersion" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>取消订阅</value>
+  </data>
+  <data name="UnsubscribeName" xml:space="preserve">
+    <value>取消订阅所选 Redis 订阅</value>
+  </data>
+  <data name="UnsupportedNewKeyType" xml:space="preserve">
+    <value>Asura 无法创建该类型的键。请选择其他类型。</value>
+  </data>
+  <data name="ViewPickerName" xml:space="preserve">
+    <value>Redis 视图</value>
+  </data>
+  <data name="WithServerReply" xml:space="preserve">
+    <value>{message} Redis 返回：{reply}</value>
+  </data>
+  <data name="WriteBackName" xml:space="preserve">
+    <value>写回已编辑的 Redis 值</value>
+  </data>
+  <data name="WriteValueName" xml:space="preserve">
+    <value>写入 Redis 值</value>
+  </data>
+</root>

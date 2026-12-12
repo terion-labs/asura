@@ -222,7 +222,8 @@ public sealed class TimeSeriesChart : Control
     private static string FormatCores(double value)
     {
         var text = value.ToString("0.###", CultureInfo.CurrentCulture);
-        return FormatsText.CpuCores(text, text);
+        var category = PluralRules.SelectCategoryName(CultureInfo.CurrentUICulture, value);
+        return FormatsText.CpuCores(category, text);
     }
 
     /// <summary>

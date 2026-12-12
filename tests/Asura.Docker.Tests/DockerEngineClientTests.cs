@@ -231,7 +231,7 @@ public sealed class DockerEngineClientTests
         var error = Assert.IsType<DockerResult<DockerEngineSnapshot>.Failure>(result).Error;
         Assert.Equal(DockerErrorCode.RuntimeUnavailable, error.Code);
         Assert.Equal(
-            "Docker is not installed in this environment, or its daemon is not running. "
+            "Docker isn't installed in this environment, or its daemon isn't running. "
             + "Install or start Docker, then retry.",
             error.Message);
         Assert.True(error.Retryable);

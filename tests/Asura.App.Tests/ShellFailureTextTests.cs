@@ -103,7 +103,7 @@ public sealed class ShellFailureTextTests
             "A session still has work running, so it wasn’t closed. Close it again to confirm.",
             ShellFailureText.SessionCloseFailed(SessionCloseOutcome.ConfirmationRequired));
         Assert.Equal(
-            "A session couldn’t be closed, so it’s still open. Try closing it again.",
+            "Couldn't close a session, so it's still open. Try closing it again.",
             ShellFailureText.SessionCloseFailed(SessionCloseOutcome.EngineFailed));
     }
 

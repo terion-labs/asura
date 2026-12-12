@@ -122,7 +122,7 @@
     <value>Clear the table filter</value>
   </data>
   <data name="ClipboardCopyTooLarge" xml:space="preserve">
-    <value>The copy is larger than the clipboard can hold. Export the current page to a file instead.</value>
+    <value>The data is too large for the clipboard. Export the current page to a file instead.</value>
   </data>
   <data name="ClipboardNoText" xml:space="preserve">
     <value>The clipboard doesn’t contain text.</value>
@@ -340,7 +340,7 @@
     <value>An inline database tunnel must be an SSH endpoint.</value>
   </data>
   <data name="DatabaseProfileValidationTunnelBoth" xml:space="preserve">
-    <value>A database connection tunnels through a saved connection or its own — not both.</value>
+    <value>A database connection can tunnel through a saved connection or its own tunnel, not both.</value>
   </data>
   <data name="DeleteRow" xml:space="preserve">
     <value>Delete Row</value>
@@ -359,7 +359,7 @@
     <value>Delete the selected rows</value>
   </data>
   <data name="DiagramChangedWhileSaving" xml:space="preserve">
-    <value>The database diagram changed while the destination was open. Save it again.</value>
+    <value>The database diagram changed while the save dialog was open. Save it again.</value>
   </data>
   <data name="DiagramCopyFailed" xml:space="preserve">
     <value>Asura couldn’t copy the diagram. {reason}</value>
@@ -388,7 +388,7 @@
     <value>Fit the whole diagram</value>
   </data>
   <data name="DiagramMustRenderForSvg" xml:space="preserve">
-    <value>The diagram must render before SVG can be exported. Choose Mermaid Markdown to export the complete schema without rendering.</value>
+    <value>The diagram must finish rendering before you can export it as SVG. Choose Mermaid Markdown to export the complete schema without rendering.</value>
   </data>
   <data name="DiagramName" xml:space="preserve">
     <value>Rendered Mermaid ER diagram</value>
@@ -453,13 +453,13 @@
     <value>Only transactional InnoDB tables support safe row editing.</value>
   </data>
   <data name="EditingKeyNotParameterizable" xml:space="preserve">
-    <value>This primary-key type cannot be parameterized safely.</value>
+    <value>This primary-key type can't be parameterized safely.</value>
   </data>
   <data name="EditingNeedsPrimaryKey" xml:space="preserve">
     <value>A primary key is required for safe row editing.</value>
   </data>
   <data name="EditingNotAdvertised" xml:space="preserve">
-    <value>This database does not advertise safe row editing.</value>
+    <value>This database doesn't advertise safe row editing.</value>
   </data>
   <data name="EditingRowChanged" xml:space="preserve">
     <value>The row changed since it was loaded.</value>
@@ -530,7 +530,7 @@
     <value>Export Page…</value>
   </data>
   <data name="ExportPageChanged" xml:space="preserve">
-    <value>The database page changed while the export destination was open. Start the export again.</value>
+    <value>The database page changed while the save dialog was open. Start the export again.</value>
   </data>
   <data name="ExportPageDialogTitle" xml:space="preserve">
     <value>Export Page</value>
@@ -1019,7 +1019,7 @@
     <value>Database panel</value>
   </data>
   <data name="PasswordPromptBody" xml:space="preserve">
-    <value>This connection is saved without a password. It is used for this session only.</value>
+    <value>This connection is saved without a password. The password you enter is used for this session only.</value>
   </data>
   <data name="PasswordPromptCancelName" xml:space="preserve">
     <value>Cancel the password prompt</value>
@@ -1073,7 +1073,7 @@
     <value>Save or revert the pending row changes before disconnecting.</value>
   </data>
   <data name="PendingChangesBeforeDriverChange" xml:space="preserve">
-    <value>Save or revert the pending row changes before changing database driver.</value>
+    <value>Save or revert the pending row changes before changing the database driver.</value>
   </data>
   <data name="PendingChangesBeforeLeavingObject" xml:space="preserve">
     <value>Save or revert the pending row changes before leaving this object.</value>
@@ -1122,11 +1122,11 @@
     <comment>Quick-filter menu item. {column} is a column name; {value} the cell's value, quoted.</comment>
   </data>
   <data name="QuickFilterHasPrefix" xml:space="preserve">
-    <value>{column} Has prefix {value}</value>
+    <value>{column} Has Prefix {value}</value>
     <comment>Quick-filter menu item. {column} is a column name; {value} the cell's value, quoted.</comment>
   </data>
   <data name="QuickFilterHasSuffix" xml:space="preserve">
-    <value>{column} Has suffix {value}</value>
+    <value>{column} Ends with {value}</value>
     <comment>Quick-filter menu item. {column} is a column name; {value} the cell's value, quoted.</comment>
   </data>
   <data name="QuickFilterItemName" xml:space="preserve">
@@ -1141,7 +1141,7 @@
     <comment>{column} is a column name.</comment>
   </data>
   <data name="QuickFilterNotContains" xml:space="preserve">
-    <value>{column} Not contains {value}</value>
+    <value>{column} Doesn't contain {value}</value>
     <comment>Quick-filter menu item. {column} is a column name; {value} the cell's value, quoted.</comment>
   </data>
   <data name="QuickFilterUnavailable" xml:space="preserve">
@@ -1245,7 +1245,7 @@
     <comment>{store} is the system's secret store, such as the macOS Keychain.</comment>
   </data>
   <data name="SaveConnectionFailedCleanup" xml:space="preserve">
-    <value>Asura couldn't save the connection in {store}. The previously saved connection is unchanged. An unused recovery credential may need removal in Security &amp; secrets.</value>
+    <value>Asura couldn't save the connection in {store}. The previously saved connection is unchanged. You may need to remove an unused recovery credential in Security &amp; Secrets.</value>
     <comment>{store} is the system's secret store, such as the macOS Keychain. Security &amp; secrets is a Settings section.</comment>
   </data>
   <data name="SaveDiagramDialogTitle" xml:space="preserve">
@@ -1257,7 +1257,7 @@
     <comment>Result line after saving edited rows. # is the number of changes.</comment>
   </data>
   <data name="SelectConnection" xml:space="preserve">
-    <value>Select connection</value>
+    <value>Select Connection</value>
     <comment>Connection button label when the panel has nothing to connect to yet.</comment>
   </data>
   <data name="SelectedFileTooLarge" xml:space="preserve">
@@ -1317,11 +1317,11 @@
     <value>Enter a password before saving it.</value>
   </data>
   <data name="SettingsUnusedPasswordNotRemoved" xml:space="preserve">
-    <value>An unused database password couldn't be removed from {store}. Delete it in Settings › Security &amp; Secrets.</value>
+    <value>Asura couldn't remove an unused database password from {store}. Delete it in Settings › Security &amp; Secrets.</value>
     <comment>{store} is the system's secret store, such as the macOS Keychain. Settings › Security &amp; Secrets is a place in Settings.</comment>
   </data>
   <data name="ShowObjectsTooltip" xml:space="preserve">
-    <value>Show the database's objects</value>
+    <value>Show database objects</value>
   </data>
   <data name="ShowOverviewName" xml:space="preserve">
     <value>Show the database overview</value>
@@ -1370,7 +1370,7 @@
     <value>SQL completion and validation are available.</value>
   </data>
   <data name="SqlLanguageConnectFirst" xml:space="preserve">
-    <value>Connect a database to enable SQL completion and validation.</value>
+    <value>Connect to a database to enable SQL completion and validation.</value>
   </data>
   <data name="SqlLanguageFailed" xml:space="preserve">
     <value>SQL completion and validation aren't available for this connection. Reconnect to try again.</value>
@@ -1494,7 +1494,7 @@
     <comment>Connection test state.</comment>
   </data>
   <data name="TestOpening" xml:space="preserve">
-    <value>Opening a connection and reading the server's session facts…</value>
+    <value>Opening a connection and reading server details…</value>
   </data>
   <data name="TestRefused" xml:space="preserve">
     <value>The server refused the connection. Check the username, password, and database, then test again.</value>
@@ -1510,10 +1510,10 @@
     <value>Asura couldn’t set up a secure connection. Check the server’s TLS settings, then test again.</value>
   </data>
   <data name="TestServerTimedOut" xml:space="preserve">
-    <value>The server didn’t answer in time. Check the host and port, then test again.</value>
+    <value>The server didn't respond in time. Check the host and port, then test again.</value>
   </data>
   <data name="TestServerUnreachable" xml:space="preserve">
-    <value>Asura couldn’t reach the server. Check the host and port and that the server is running, then test again.</value>
+    <value>Asura couldn't reach the server. Check the host and port, make sure the server is running, then test again.</value>
   </data>
   <data name="TestTesting" xml:space="preserve">
     <value>Testing connection</value>
@@ -1554,7 +1554,7 @@
     <comment>Tunnel picker option: connect directly, without an SSH tunnel.</comment>
   </data>
   <data name="TunnelPasswordRequired" xml:space="preserve">
-    <value>The SSH tunnel needs a password, or switch it to the SSH agent.</value>
+    <value>Enter a password for the SSH tunnel, or switch it to the SSH agent.</value>
   </data>
   <data name="TunnelPasswordSavedOnSave" xml:space="preserve">
     <value>The tunnel password is stored in {store} when you save. Save the connection, then test it.</value>
@@ -1576,15 +1576,15 @@
     <comment>{engine} is a database product name, such as MySQL; {list} is a list of parameter names, such as “ssl, timeout, and mode”. keyword=value is literal syntax.</comment>
   </data>
   <data name="UnsupportedParametersAndOthers" xml:space="preserve">
-    <value>{engine} can’t use the connection URL’s {list}, and others parameters. Remove them from the URL, or write the connection as keyword=value pairs instead.</value>
+    <value>{engine} can't use some connection URL parameters ({list}, and others). Remove them from the URL, or write the connection as keyword=value pairs instead.</value>
     <comment>{engine} is a database product name, such as MySQL; {list} is a list of the first few parameter names; more were left out. keyword=value is literal syntax.</comment>
   </data>
   <data name="ValueBinaryTooLarge" xml:space="preserve">
-    <value>Binary value exceeds the {limit} byte materialization limit.</value>
+    <value>Binary value exceeds the {limit}-byte size limit.</value>
     <comment>limit: a whole number of bytes.</comment>
   </data>
   <data name="ValueBinaryTooLargeSized" xml:space="preserve">
-    <value>Binary value exceeds the {limit} byte materialization limit ({size} bytes).</value>
+    <value>Binary value exceeds the {limit}-byte size limit ({size} bytes).</value>
     <comment>limit, size: whole numbers of bytes.</comment>
   </data>
   <data name="ValueTooLargeForEditor" xml:space="preserve">

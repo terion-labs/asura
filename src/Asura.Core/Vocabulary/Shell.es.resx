@@ -1,0 +1,3139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutComponentChromium" xml:space="preserve">
+    <value>Entorno de ejecución de Chromium integrado</value>
+  </data>
+  <data name="AboutComponentChromiumBinding" xml:space="preserve">
+    <value>Enlace de Chromium fuera de pantalla para Avalonia</value>
+  </data>
+  <data name="AboutComponentDesktopUi" xml:space="preserve">
+    <value>Interfaz de escritorio multiplataforma</value>
+  </data>
+  <data name="AboutComponentIcons" xml:space="preserve">
+    <value>Iconografía de la interfaz</value>
+  </data>
+  <data name="AboutComponentRuntime" xml:space="preserve">
+    <value>Entorno de ejecución administrado</value>
+  </data>
+  <data name="AboutComponentSsh" xml:space="preserve">
+    <value>Conectividad SSH y SFTP</value>
+  </data>
+  <data name="AboutComponentStorage" xml:space="preserve">
+    <value>Almacenamiento local cifrado y persistente</value>
+  </data>
+  <data name="AboutComponentTerminal" xml:space="preserve">
+    <value>Renderizado nativo de terminal e integración con el shell</value>
+  </data>
+  <data name="ActivePanelNotTerminal" xml:space="preserve">
+    <value>El panel activo no acepta entrada de terminal.</value>
+  </data>
+  <data name="ActivePanelNotTerminalShort" xml:space="preserve">
+    <value>El panel activo no es una terminal.</value>
+  </data>
+  <data name="AddPanelNoTab" xml:space="preserve">
+    <value>Abre una pestaña del espacio de trabajo antes de agregar un panel.</value>
+  </data>
+  <data name="AppMenuQuit" xml:space="preserve">
+    <value>Salir de {app}</value>
+  </data>
+  <data name="AppearanceMaterialWithTerminal" xml:space="preserve">
+    <value>{status}, terminal translúcida</value>
+  </data>
+  <data name="BrowserRecoveryName" xml:space="preserve">
+    <value>Recuperación del navegador</value>
+  </data>
+  <data name="BundleExportLocalOnly" xml:space="preserve">
+    <value>Elige una ubicación en este equipo para guardar la exportación.</value>
+  </data>
+  <data name="BundleExportPickerTitle" xml:space="preserve">
+    <value>Exportar configuración de Asura</value>
+  </data>
+  <data name="BundleImportLocalOnly" xml:space="preserve">
+    <value>Elige un archivo en este equipo para importarlo.</value>
+  </data>
+  <data name="BundleImportPickerTitle" xml:space="preserve">
+    <value>Importar configuración de Asura</value>
+  </data>
+  <data name="BundlePickerFileType" xml:space="preserve">
+    <value>Configuración de Asura</value>
+  </data>
+  <data name="CatalogDeleteConflict" xml:space="preserve">
+    <value>Cambió en otro lugar antes de poder eliminarlo. Vuelve a abrirlo e inténtalo de nuevo.</value>
+  </data>
+  <data name="CatalogItemGone" xml:space="preserve">
+    <value>Ese elemento ya no existe.</value>
+  </data>
+  <data name="CatalogItemUndeletable" xml:space="preserve">
+    <value>Este elemento no se puede eliminar.</value>
+  </data>
+  <data name="CatalogNameTaken" xml:space="preserve">
+    <value>Ya existe algo con este nombre. Elige otro nombre.</value>
+  </data>
+  <data name="CatalogSaveConflict" xml:space="preserve">
+    <value>Cambió en otro lugar antes de poder guardarlo. Vuelve a abrirlo e inténtalo de nuevo.</value>
+  </data>
+  <data name="CensusNothingRunning" xml:space="preserve">
+    <value>No hay nada en ejecución.</value>
+  </data>
+  <data name="CensusQuitEnds" xml:space="preserve">
+    <value>{coverage, select, partial {No se pudieron comprobar otras ventanas. } other {}}Al salir {target, select, it {se cerrará} other {se cerrarán}}.</value>
+  </data>
+  <data name="CensusUnconfirmed" xml:space="preserve">
+    <value>Asura no pudo confirmar que todas las sesiones estén inactivas. Al salir se cerrarán las que sigan en ejecución.</value>
+  </data>
+  <data name="ChartLatest" xml:space="preserve">
+    <value>Último {value}</value>
+  </data>
+  <data name="ChartNoSample" xml:space="preserve">
+    <value>Sin muestra</value>
+  </data>
+  <data name="ChartNoSamples" xml:space="preserve">
+    <value>Aún no hay muestras</value>
+  </data>
+  <data name="ChartReadoutAgo" xml:space="preserve">
+    <value>{value} · {age}</value>
+  </data>
+  <data name="ChartReadoutNow" xml:space="preserve">
+    <value>{value} · ahora</value>
+  </data>
+  <data name="ChartScaleHelp" xml:space="preserve">
+    <value>Escala de 0 a {ceiling}</value>
+  </data>
+  <data name="ChartSummary" xml:space="preserve">
+    <value>Último {latest}, mínimo {lowest}, máximo {highest}, {trend, select, rising {en ascenso} falling {en descenso} other {estable}}</value>
+  </data>
+  <data name="CliInstallFailedReason" xml:space="preserve">
+    <value>No se pudo instalar la herramienta de línea de comandos: {reason}</value>
+  </data>
+  <data name="CliInstallFailedTitle" xml:space="preserve">
+    <value>No se pudo instalar la herramienta de línea de comandos</value>
+  </data>
+  <data name="CliInstallMacOnly" xml:space="preserve">
+    <value>La herramienta de línea de comandos solo se puede instalar desde la aplicación Asura en Mac.</value>
+  </data>
+  <data name="CliInstallNeedsAdministrator" xml:space="preserve">
+    <value>No se instaló la herramienta de línea de comandos. Se necesitan permisos de administrador para escribir en /usr/local/bin.</value>
+  </data>
+  <data name="CliInstalledDetail" xml:space="preserve">
+    <value>Ejecuta “{command}” en una terminal para abrir una carpeta en Asura como una terminal allí, o agrega “{filesOption}” o “{gitOption}”.</value>
+  </data>
+  <data name="CliInstalledTitle" xml:space="preserve">
+    <value>Herramienta de línea de comandos instalada</value>
+  </data>
+  <data name="CloseConfirmationSaveFailed" xml:space="preserve">
+    <value>Asura no pudo guardar ese ajuste, así que seguirá preguntando antes de cerrar.</value>
+  </data>
+  <data name="CloseFailedDeadline" xml:space="preserve">
+    <value>Una sesión no se cerró a tiempo, por lo que sigue abierta. Intenta cerrarla de nuevo.</value>
+  </data>
+  <data name="CloseFailedSessions" xml:space="preserve">
+    <value>Asura no pudo cerrar las sesiones, por lo que siguen abiertas. Intenta cerrarlas de nuevo.</value>
+  </data>
+  <data name="CloseFailedUnconfirmed" xml:space="preserve">
+    <value>Asura no pudo confirmar que todas las sesiones se hayan cerrado. Intenta cerrar de nuevo.</value>
+  </data>
+  <data name="CloseNeedsConfirmation" xml:space="preserve">
+    <value>Una sesión todavía requiere tu confirmación antes de poder cerrarse.</value>
+  </data>
+  <data name="ClosedTabNone" xml:space="preserve">
+    <value>No hay ninguna pestaña cerrada para volver a abrir en este espacio de trabajo.</value>
+  </data>
+  <data name="CodeEditorSqlDiagnosticsName" xml:space="preserve">
+    <value>Diagnósticos SQL</value>
+  </data>
+  <data name="CommandCannotRunHere" xml:space="preserve">
+    <value>“{command}” no se puede ejecutar desde aquí.</value>
+  </data>
+  <data name="CommandCategoryAgent" xml:space="preserve">
+    <value>Agente</value>
+  </data>
+  <data name="CommandCategoryApplication" xml:space="preserve">
+    <value>Aplicación</value>
+  </data>
+  <data name="CommandCategoryBrowser" xml:space="preserve">
+    <value>Navegador</value>
+  </data>
+  <data name="CommandCategoryDatabase" xml:space="preserve">
+    <value>Base de datos</value>
+  </data>
+  <data name="CommandCategoryDocker" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="CommandCategoryEdit" xml:space="preserve">
+    <value>Editar</value>
+  </data>
+  <data name="CommandCategoryFiles" xml:space="preserve">
+    <value>Archivos</value>
+  </data>
+  <data name="CommandCategoryGit" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="CommandCategoryHelp" xml:space="preserve">
+    <value>Ayuda</value>
+  </data>
+  <data name="CommandCategoryKubernetes" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="CommandCategoryPanels" xml:space="preserve">
+    <value>Paneles</value>
+  </data>
+  <data name="CommandCategoryProcesses" xml:space="preserve">
+    <value>Procesos</value>
+  </data>
+  <data name="CommandCategoryRedis" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="CommandCategoryTabs" xml:space="preserve">
+    <value>Pestañas</value>
+  </data>
+  <data name="CommandCategoryTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="CommandCategoryView" xml:space="preserve">
+    <value>Ver</value>
+  </data>
+  <data name="CommandCategoryWindow" xml:space="preserve">
+    <value>Ventana</value>
+  </data>
+  <data name="CommandCategoryWorkspaces" xml:space="preserve">
+    <value>Espacios de trabajo</value>
+  </data>
+  <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
+    <value>No se admite esa dirección de enfoque del panel.</value>
+  </data>
+  <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>La posición del espacio de trabajo abierto debe estar entre 0 y 8.</value>
+  </data>
+  <data name="CommandResourceUnavailable" xml:space="preserve">
+    <value>Asura no pudo terminar ese comando porque un archivo o una sesión necesarios no estaban disponibles. Inténtalo de nuevo.</value>
+  </data>
+  <data name="CommandSplitOrientationUnsupported" xml:space="preserve">
+    <value>No se admite esa orientación de división.</value>
+  </data>
+  <data name="CommandTabNotOpen" xml:space="preserve">
+    <value>La posición de pestaña {position} no está abierta.</value>
+  </data>
+  <data name="CommandTabPositionOutOfRange" xml:space="preserve">
+    <value>La posición de la pestaña debe estar entre 0 y 9.</value>
+  </data>
+  <data name="CommandUnavailable" xml:space="preserve">
+    <value>Ese comando no está disponible.</value>
+  </data>
+  <data name="CommandUnavailableHere" xml:space="preserve">
+    <value>“{command}” no está disponible aquí.</value>
+  </data>
+  <data name="CommandUnknown" xml:space="preserve">
+    <value>Asura no tiene ese comando.</value>
+  </data>
+  <data name="CommandWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>La posición del espacio de trabajo debe estar entre 0 y 8.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Confirmar eliminación de conversación del agente</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteButton" xml:space="preserve">
+    <value>Eliminar conversación</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteDetail" xml:space="preserve">
+    <value>Se eliminarán “{title}” y su registro de actividad.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteHeading" xml:space="preserve">
+    <value>¿Eliminar esta conversación?</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteNotice" xml:space="preserve">
+    <value>No se puede eliminar una conversación mientras se está ejecutando. Asura no puede deshacer la eliminación.</value>
+  </data>
+  <data name="ConfirmAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Confirmar cambio de retención del historial del agente</value>
+  </data>
+  <data name="ConfirmAgentRetentionHeading" xml:space="preserve">
+    <value>¿Aplicar y depurar el historial del agente?</value>
+  </data>
+  <data name="ConfirmAgentRetentionNotice" xml:space="preserve">
+    <value>Las conversaciones guardadas y sus registros de actividad que queden fuera del nuevo límite se eliminan de inmediato. La ejecución en curso se conserva. Las exportaciones nunca incluyen prompts ni contenido de herramientas.</value>
+  </data>
+  <data name="ConfirmAgentTabAccessibleName" xml:space="preserve">
+    <value>Permitir que el agente use esta pestaña abierta</value>
+  </data>
+  <data name="ConfirmAgentTabButton" xml:space="preserve">
+    <value>Permitir esta pestaña</value>
+  </data>
+  <data name="ConfirmAgentTabDetail" xml:space="preserve">
+    <value>Esta pestaña abierta tiene {panels} en “{workspace}”. Se abrió desde la pantalla guardada “{screen}” (versión {version}).</value>
+  </data>
+  <data name="ConfirmAgentTabHeading" xml:space="preserve">
+    <value>¿Permitir que el agente use la pestaña “{tab}”?</value>
+  </data>
+  <data name="ConfirmAgentTabNotice" xml:space="preserve">
+    <value>Solo se autoriza esta pestaña abierta. La pantalla guardada no concede permiso por sí sola, y los cambios posteriores en ella no pueden redirigir este permiso a otra pestaña.</value>
+  </data>
+  <data name="ConfirmApplyAndPruneButton" xml:space="preserve">
+    <value>Aplicar y depurar</value>
+  </data>
+  <data name="ConfirmCancelAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Cancelar eliminación de conversación del agente</value>
+  </data>
+  <data name="ConfirmCancelAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Cancelar cambio de retención del historial del agente</value>
+  </data>
+  <data name="ConfirmCancelAgentTabAccessibleName" xml:space="preserve">
+    <value>No permitir todavía que el agente use esta pestaña</value>
+  </data>
+  <data name="ConfirmCancelClearArtifactAccessibleName" xml:space="preserve">
+    <value>Cancelar limpieza de almacenamiento administrado por la aplicación</value>
+  </data>
+  <data name="ConfirmCancelCloseAccessibleName" xml:space="preserve">
+    <value>Cancelar cierre</value>
+  </data>
+  <data name="ConfirmCancelDeleteAccessibleName" xml:space="preserve">
+    <value>Cancelar eliminación</value>
+  </data>
+  <data name="ConfirmCancelGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Cancelar eliminación de rama</value>
+  </data>
+  <data name="ConfirmCancelGitDiscardAccessibleName" xml:space="preserve">
+    <value>Cancelar descarte de cambio</value>
+  </data>
+  <data name="ConfirmCancelGitDropStashAccessibleName" xml:space="preserve">
+    <value>Cancelar descarte de stash</value>
+  </data>
+  <data name="ConfirmCancelGitMergeAccessibleName" xml:space="preserve">
+    <value>Cancelar fusión de rama</value>
+  </data>
+  <data name="ConfirmCancelGitPushAccessibleName" xml:space="preserve">
+    <value>Cancelar push de rama</value>
+  </data>
+  <data name="ConfirmCancelGitRebaseAccessibleName" xml:space="preserve">
+    <value>Cancelar rebase de rama</value>
+  </data>
+  <data name="ConfirmCancelGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Cancelar eliminación de remoto</value>
+  </data>
+  <data name="ConfirmCancelGitTrustAccessibleName" xml:space="preserve">
+    <value>Cancelar confianza en repositorio</value>
+  </data>
+  <data name="ConfirmCancelHistoryClearAccessibleName" xml:space="preserve">
+    <value>Cancelar limpieza de historial</value>
+  </data>
+  <data name="ConfirmCancelHistoryResetAccessibleName" xml:space="preserve">
+    <value>Cancelar restablecimiento de historial</value>
+  </data>
+  <data name="ConfirmCancelHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Cancelar cambio de retención del historial</value>
+  </data>
+  <data name="ConfirmCancelQuitAccessibleName" xml:space="preserve">
+    <value>Cancelar salida</value>
+  </data>
+  <data name="ConfirmCancelRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Cancelar limpieza de datos de recuperación ante fallos</value>
+  </data>
+  <data name="ConfirmCancelRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Cancelar recreación de entorno de espacio de trabajo</value>
+  </data>
+  <data name="ConfirmCancelTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Cancelar finalización de espacio de trabajo</value>
+  </data>
+  <data name="ConfirmCancelWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Cancelar reinicio de espacio de trabajo</value>
+  </data>
+  <data name="ConfirmClearArtifactDetail" xml:space="preserve">
+    <value>Actualmente: {files}, {size}. Todos los archivos de esta categoría al iniciar la limpieza se eliminarán de forma permanente de la carpeta de almacenamiento propia de Asura.</value>
+  </data>
+  <data name="ConfirmClearArtifactNotice" xml:space="preserve">
+    <value>No se ven afectados los espacios de trabajo guardados, las pantallas, las conexiones, los secretos, el historial, las instantáneas de recuperación, el contenido de la terminal, los datos administrados por el sistema ni las sesiones activas.</value>
+  </data>
+  <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
+    <value>Confirmar limpieza de caché administrada por la aplicación Asura</value>
+  </data>
+  <data name="ConfirmClearCacheHeading" xml:space="preserve">
+    <value>¿Limpiar la caché administrada por la aplicación?</value>
+  </data>
+  <data name="ConfirmClearFilesButton" xml:space="preserve">
+    <value>Limpiar archivos</value>
+  </data>
+  <data name="ConfirmClearFilesHeading" xml:space="preserve">
+    <value>¿Limpiar estos archivos?</value>
+  </data>
+  <data name="ConfirmClearLogsAccessibleName" xml:space="preserve">
+    <value>Confirmar limpieza de registros inactivos de la aplicación Asura</value>
+  </data>
+  <data name="ConfirmClearLogsHeading" xml:space="preserve">
+    <value>¿Limpiar registros inactivos de la aplicación?</value>
+  </data>
+  <data name="ConfirmClearSelectedAccessibleName" xml:space="preserve">
+    <value>Confirmar limpieza de archivos seleccionados administrados por la aplicación</value>
+  </data>
+  <data name="ConfirmClearSelectedDetail" xml:space="preserve">
+    <value>Los archivos seleccionados se eliminarán de forma permanente.</value>
+  </data>
+  <data name="ConfirmClearSelectedHeading" xml:space="preserve">
+    <value>¿Limpiar los archivos seleccionados administrados por la aplicación?</value>
+  </data>
+  <data name="ConfirmCloseAnywayButton" xml:space="preserve">
+    <value>Cerrar de todos modos</value>
+  </data>
+  <data name="ConfirmCloseDetail" xml:space="preserve">
+    <value>{sessions, plural, =0 {Al cerrar finalizarán las sesiones activas. Puede perderse el trabajo sin guardar.} one {Asura no pudo confirmar que esta sesión esté inactiva. Al cerrarla finalizará la sesión.} other {Asura no pudo confirmar que # sesiones estén inactivas. Al cerrarlas finalizarán.}}</value>
+  </data>
+  <data name="ConfirmCloseErrorHeading" xml:space="preserve">
+    <value>No se pudo terminar de cerrar</value>
+  </data>
+  <data name="ConfirmClosePanelHeading" xml:space="preserve">
+    <value>¿Cerrar este panel?</value>
+  </data>
+  <data name="ConfirmCloseSessionHeading" xml:space="preserve">
+    <value>¿Cerrar esta sesión?</value>
+  </data>
+  <data name="ConfirmCloseSessionsHeading" xml:space="preserve">
+    <value>¿Cerrar sesiones activas?</value>
+  </data>
+  <data name="ConfirmCloseTabHeading" xml:space="preserve">
+    <value>¿Cerrar esta pestaña?</value>
+  </data>
+  <data name="ConfirmCloseWindowButton" xml:space="preserve">
+    <value>Cerrar ventana</value>
+  </data>
+  <data name="ConfirmCloseWindowHeading" xml:space="preserve">
+    <value>¿Cerrar esta ventana?</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteDetail" xml:space="preserve">
+    <value>“{name}” se eliminará de forma permanente. Asura no puede deshacer esta acción.</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteNotice" xml:space="preserve">
+    <value>Todo lo que siga en uso en otro lugar se conserva.</value>
+  </data>
+  <data name="ConfirmDeleteAccessibleName" xml:space="preserve">
+    <value>Confirmar eliminación</value>
+  </data>
+  <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
+    <value>¿Eliminar proveedor de IA?</value>
+  </data>
+  <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
+    <value>¿Eliminar perfil de navegador?</value>
+  </data>
+  <data name="ConfirmDeleteCredentialHeading" xml:space="preserve">
+    <value>¿Eliminar credencial?</value>
+  </data>
+  <data name="ConfirmDeleteFileHeading" xml:space="preserve">
+    <value>¿Eliminar archivo?</value>
+  </data>
+  <data name="ConfirmDeleteFolderHeading" xml:space="preserve">
+    <value>¿Eliminar carpeta?</value>
+  </data>
+  <data name="ConfirmDeleteMcpServerHeading" xml:space="preserve">
+    <value>¿Eliminar servidor MCP?</value>
+  </data>
+  <data name="ConfirmDeleteRouteHeading" xml:space="preserve">
+    <value>¿Eliminar ruta?</value>
+  </data>
+  <data name="ConfirmDiscardAccessibleName" xml:space="preserve">
+    <value>Descartar cambios sin guardar</value>
+  </data>
+  <data name="ConfirmDiscardLayoutDetail" xml:space="preserve">
+    <value>Se perderán los cambios sin guardar en la cuadrícula, los tamaños de los paneles, el orden y los tamaños mínimos.</value>
+  </data>
+  <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
+    <value>¿Descartar cambios del diseño?</value>
+  </data>
+  <data name="ConfirmDismissErrorAccessibleName" xml:space="preserve">
+    <value>Descartar error</value>
+  </data>
+  <data name="ConfirmDontAskAgain" xml:space="preserve">
+    <value>No volver a preguntar</value>
+  </data>
+  <data name="ConfirmDontSave" xml:space="preserve">
+    <value>No guardar</value>
+  </data>
+  <data name="ConfirmFileDeleteButton" xml:space="preserve">
+    <value>Eliminar permanentemente</value>
+  </data>
+  <data name="ConfirmFileDeleteDetail" xml:space="preserve">
+    <value>Se eliminará “{name}” de {provider}.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticePermanent" xml:space="preserve">
+    <value>Esta ubicación no tiene Papelera ni historial de versiones, por lo que la eliminación es permanente. Asura no puede deshacerla.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticeVersioned" xml:space="preserve">
+    <value>Asura no puede deshacer esto. La ubicación conserva el historial de versiones, por lo que un administrador podría recuperar una versión anterior.</value>
+  </data>
+  <data name="ConfirmForceCloseAccessibleName" xml:space="preserve">
+    <value>Confirmar cierre forzado</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Confirmar eliminación de rama</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchButton" xml:space="preserve">
+    <value>Eliminar rama</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchDetail" xml:space="preserve">
+    <value>La rama se elimina aunque no esté fusionada, por lo que los commits accesibles solo desde ella quedan atrás.</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchHeading" xml:space="preserve">
+    <value>¿Eliminar la rama “{name}”?</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchNotice" xml:space="preserve">
+    <value>Asura no puede deshacer esta eliminación; una punta sin fusionar solo sobrevive en el reflog hasta que Git la depure.</value>
+  </data>
+  <data name="ConfirmGitDiscardAccessibleName" xml:space="preserve">
+    <value>Confirmar descarte de cambio</value>
+  </data>
+  <data name="ConfirmGitDiscardNotice" xml:space="preserve">
+    <value>Asura no puede deshacer un cambio descartado del árbol de trabajo.</value>
+  </data>
+  <data name="ConfirmGitDropStashAccessibleName" xml:space="preserve">
+    <value>Confirmar descarte de stash</value>
+  </data>
+  <data name="ConfirmGitDropStashButton" xml:space="preserve">
+    <value>Descartar stash</value>
+  </data>
+  <data name="ConfirmGitDropStashDetail" xml:space="preserve">
+    <value>“{subject}” se elimina de la lista de stash sin aplicarse.</value>
+  </data>
+  <data name="ConfirmGitDropStashHeading" xml:space="preserve">
+    <value>¿Descartar este stash?</value>
+  </data>
+  <data name="ConfirmGitDropStashNotice" xml:space="preserve">
+    <value>Asura no puede deshacer un stash descartado; su registro solo sobrevive hasta que Git lo depure.</value>
+  </data>
+  <data name="ConfirmGitMergeAccessibleName" xml:space="preserve">
+    <value>Confirmar fusión de rama</value>
+  </data>
+  <data name="ConfirmGitMergeButton" xml:space="preserve">
+    <value>Fusionar</value>
+  </data>
+  <data name="ConfirmGitMergeDetail" xml:space="preserve">
+    <value>La fusión crea un commit en la rama actual y reescribe el árbol de trabajo.</value>
+  </data>
+  <data name="ConfirmGitMergeHeading" xml:space="preserve">
+    <value>¿Fusionar “{source}” en “{target}”?</value>
+  </data>
+  <data name="ConfirmGitMergeNotice" xml:space="preserve">
+    <value>Los archivos en conflicto permanecen en el conjunto de trabajo marcados como conflictos hasta que se resuelvan y se haga commit de ellos.</value>
+  </data>
+  <data name="ConfirmGitPushAccessibleName" xml:space="preserve">
+    <value>Confirmar push de rama</value>
+  </data>
+  <data name="ConfirmGitPushButton" xml:space="preserve">
+    <value>Hacer push</value>
+  </data>
+  <data name="ConfirmGitPushDetail" xml:space="preserve">
+    <value>Los commits locales de la rama se suben al remoto y su referencia de seguimiento remoto avanza con ellos.</value>
+  </data>
+  <data name="ConfirmGitPushHeading" xml:space="preserve">
+    <value>¿Hacer push de “{branch}” a “{remote}”?</value>
+  </data>
+  <data name="ConfirmGitRebaseAccessibleName" xml:space="preserve">
+    <value>Confirmar rebase de rama</value>
+  </data>
+  <data name="ConfirmGitRebaseButton" xml:space="preserve">
+    <value>Hacer rebase</value>
+  </data>
+  <data name="ConfirmGitRebaseDetail" xml:space="preserve">
+    <value>Los commits exclusivos de “{current}” se reaplican sobre “{onto}”, reescribiendo sus identidades.</value>
+  </data>
+  <data name="ConfirmGitRebaseHeading" xml:space="preserve">
+    <value>¿Hacer rebase de “{current}” sobre “{onto}”?</value>
+  </data>
+  <data name="ConfirmGitRebaseNotice" xml:space="preserve">
+    <value>Un rebase que encuentre conflictos se cancela automáticamente, dejando la rama tal como estaba.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Confirmar eliminación de remoto</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteButton" xml:space="preserve">
+    <value>Eliminar remoto</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
+    <value>El remoto y sus ramas de seguimiento remoto se eliminan de este repositorio.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
+    <value>¿Eliminar el remoto “{name}”?</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteNotice" xml:space="preserve">
+    <value>No se toca nada en el servidor remoto en sí; volver a agregar el remoto lo restaura.</value>
+  </data>
+  <data name="ConfirmGitTrustAccessibleName" xml:space="preserve">
+    <value>Confirmar confianza en repositorio</value>
+  </data>
+  <data name="ConfirmGitTrustButton" xml:space="preserve">
+    <value>Confiar en el repositorio</value>
+  </data>
+  <data name="ConfirmGitTrustDetail" xml:space="preserve">
+    <value>“{path}” pertenece a un usuario distinto del que inicia sesión con esta conexión, por lo que Git rechaza abrirlo. Asura ejecuta git config --global --add safe.directory {path} para el usuario que inició sesión en esa máquina.</value>
+  </data>
+  <data name="ConfirmGitTrustHeading" xml:space="preserve">
+    <value>¿Confiar en este repositorio?</value>
+  </data>
+  <data name="ConfirmGitTrustNotice" xml:space="preserve">
+    <value>Entonces Git confiará en la configuración local del repositorio. Confía solo en repositorios que controles.</value>
+  </data>
+  <data name="ConfirmHistoryClearAccessibleName" xml:space="preserve">
+    <value>Confirmar limpieza de historial</value>
+  </data>
+  <data name="ConfirmHistoryClearDetail" xml:space="preserve">
+    <value>Se borrará la lista de espacios de trabajo, pantallas y conexiones abiertos recientemente.</value>
+  </data>
+  <data name="ConfirmHistoryClearHeading" xml:space="preserve">
+    <value>¿Limpiar sesiones recientes?</value>
+  </data>
+  <data name="ConfirmHistoryClearNotice" xml:space="preserve">
+    <value>Esto no cierra sesiones activas ni elimina conexiones, pantallas ni espacios de trabajo guardados. Aquí nunca se almacenaron comandos ni contenido de la terminal.</value>
+  </data>
+  <data name="ConfirmHistoryResetAccessibleName" xml:space="preserve">
+    <value>Confirmar restablecimiento de historial ilegible</value>
+  </data>
+  <data name="ConfirmHistoryResetButton" xml:space="preserve">
+    <value>Restablecer historial</value>
+  </data>
+  <data name="ConfirmHistoryResetDetail" xml:space="preserve">
+    <value>Asura no pudo leer el historial de sesiones guardado. Al restablecerlo se elimina por completo, incluidas las entradas dañadas, para poder empezar de nuevo.</value>
+  </data>
+  <data name="ConfirmHistoryResetHeading" xml:space="preserve">
+    <value>¿Restablecer el historial ilegible?</value>
+  </data>
+  <data name="ConfirmHistoryResetNotice" xml:space="preserve">
+    <value>Esto no cierra sesiones activas ni elimina conexiones, pantallas ni espacios de trabajo guardados. No puede limitarse a las entradas mostradas porque las entradas dañadas no se pueden mostrar.</value>
+  </data>
+  <data name="ConfirmHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Confirmar cambio de retención del historial</value>
+  </data>
+  <data name="ConfirmHistoryRetentionHeading" xml:space="preserve">
+    <value>¿Aplicar una retención de historial más estricta?</value>
+  </data>
+  <data name="ConfirmHistoryRetentionNotice" xml:space="preserve">
+    <value>El historial que quede fuera del nuevo límite se elimina de inmediato y no se puede restaurar. Las sesiones activas permanecen abiertas y las conexiones, pantallas y espacios de trabajo guardados no cambian.</value>
+  </data>
+  <data name="ConfirmKeepEditingAccessibleName" xml:space="preserve">
+    <value>Seguir editando</value>
+  </data>
+  <data name="ConfirmQuitAccessibleName" xml:space="preserve">
+    <value>Salir de Asura y finalizar las sesiones en ejecución</value>
+  </data>
+  <data name="ConfirmQuitButton" xml:space="preserve">
+    <value>Salir</value>
+  </data>
+  <data name="ConfirmQuitHeading" xml:space="preserve">
+    <value>¿Salir de Asura?</value>
+  </data>
+  <data name="ConfirmRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Confirmar limpieza de datos de recuperación ante fallos</value>
+  </data>
+  <data name="ConfirmRecoveryClearButton" xml:space="preserve">
+    <value>Limpiar datos de recuperación</value>
+  </data>
+  <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
+    <value>Las instantáneas de recuperación de ejecuciones anteriores se eliminarán de forma permanente.</value>
+  </data>
+  <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
+    <value>¿Limpiar los datos guardados de recuperación ante fallos?</value>
+  </data>
+  <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
+    <value>Las conexiones guardadas, pantallas, espacios de trabajo, secretos, historial de sesiones, sesiones activas y la instantánea de recuperación propia de esta ejecución no se ven afectados.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Confirmar recreación del entorno del espacio de trabajo</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentButton" xml:space="preserve">
+    <value>Recrear entorno</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentDetail" xml:space="preserve">
+    <value>El espacio de trabajo se cerrará y volverá a iniciarse en un entorno nuevo.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentHeading" xml:space="preserve">
+    <value>¿Recrear el entorno de “{workspace}”?</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentNotice" xml:space="preserve">
+    <value>Los paquetes instalados y los archivos exclusivos del entorno invitado se eliminarán de forma permanente. Los archivos montados desde el host no se eliminan.</value>
+  </data>
+  <data name="ConfirmSaveChangesAccessibleName" xml:space="preserve">
+    <value>Guardar cambios</value>
+  </data>
+  <data name="ConfirmSaveLayoutHeading" xml:space="preserve">
+    <value>¿Quieres guardar los cambios en el diseño “{name}”?</value>
+  </data>
+  <data name="ConfirmSaveNewLayoutHeading" xml:space="preserve">
+    <value>¿Quieres guardar los cambios en el nuevo diseño?</value>
+  </data>
+  <data name="ConfirmSaveNewWorkspaceHeading" xml:space="preserve">
+    <value>¿Quieres guardar los cambios en el nuevo espacio de trabajo?</value>
+  </data>
+  <data name="ConfirmSaveWorkspaceHeading" xml:space="preserve">
+    <value>¿Quieres guardar los cambios en el espacio de trabajo “{name}”?</value>
+  </data>
+  <data name="ConfirmTerminateButton" xml:space="preserve">
+    <value>Finalizar</value>
+  </data>
+  <data name="ConfirmTerminateThisWorkspaceHeading" xml:space="preserve">
+    <value>¿Finalizar este espacio de trabajo?</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Confirmar finalización del espacio de trabajo</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceDetail" xml:space="preserve">
+    <value>{tabs, plural, =0 {El espacio de trabajo se detiene.} one {Se cierra su pestaña y finalizan todas las sesiones que se ejecutan en ella.} other {Se cierran sus # pestañas y finalizan todas las sesiones que se ejecutan en ellas.}} El espacio de trabajo permanece en la barra lateral y se puede volver a abrir.</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceHeading" xml:space="preserve">
+    <value>¿Finalizar “{workspace}”?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Confirmar reinicio del espacio de trabajo</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartButton" xml:space="preserve">
+    <value>Reiniciar espacio de trabajo</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartDetail" xml:space="preserve">
+    <value>El espacio de trabajo se reinicia para aplicar la nueva configuración de aislamiento.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartHeading" xml:space="preserve">
+    <value>¿Reiniciar “{workspace}”?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNotice" xml:space="preserve">
+    <value>Se detendrán todas las conexiones y terminales locales que se ejecutan en este espacio de trabajo. El espacio de trabajo se vuelve a abrir con su configuración guardada.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNoticeRebuild" xml:space="preserve">
+    <value>Se detendrán todas las conexiones del espacio de trabajo. Cambiar la imagen de tiempo de ejecución elimina los paquetes instalados y los archivos exclusivos del entorno invitado antes de que el espacio de trabajo se vuelva a abrir. Los archivos montados desde el host no se eliminan.</value>
+  </data>
+  <data name="ConfirmationDefaultDetail" xml:space="preserve">
+    <value>Esta acción necesita una segunda revisión antes de ejecutarse.</value>
+  </data>
+  <data name="ConfirmationDefaultHeading" xml:space="preserve">
+    <value>¿Estás seguro?</value>
+  </data>
+  <data name="DatabaseDiscardManyMessage" xml:space="preserve">
+    <value>{count, plural, other {Se perderán los cambios de filas sin guardar en # paneles de base de datos.}}</value>
+  </data>
+  <data name="DatabaseDiscardOneMessage" xml:space="preserve">
+    <value>Se perderán los cambios de filas sin guardar en {name}.</value>
+  </data>
+  <data name="DatabaseDiscardTitle" xml:space="preserve">
+    <value>¿Descartar cambios de la base de datos?</value>
+  </data>
+  <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
+    <value>El proveedor de IA importado se desactivó y se desvinculó su clave de API o enlace OAuth. Revisa su endpoint, modelo, capacidades y autenticación en Configuración antes de activarlo.</value>
+  </data>
+  <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
+    <value>Se desactivó la red de aplicación importada. Revisa la conexión seleccionada y sus credenciales en Configuración antes de activarla.</value>
+  </data>
+  <data name="DefinitionBundleApprovalRequired" xml:space="preserve">
+    <value>Revisa y aprueba explícitamente el contenido ejecutable y la autoridad de conexión de esta importación antes de aplicarla.</value>
+  </data>
+  <data name="DefinitionBundleBrowserProfileDetached" xml:space="preserve">
+    <value>El perfil de navegador importado se desactivó y se desvinculó su credencial local del equipo. El contenido web nunca se incluye en una exportación de configuración.</value>
+  </data>
+  <data name="DefinitionBundleCheckFailed" xml:space="preserve">
+    <value>Asura no pudo comprobar esta importación. Inténtalo de nuevo.</value>
+  </data>
+  <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
+    <value>Este espacio de trabajo contiene sesiones de base de datos locales del dispositivo. Sus destinos confidenciales y credenciales no se importan; vuelve a elegir esas conexiones de base de datos después de abrirlo.</value>
+  </data>
+  <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
+    <value>El archivo contiene el mismo elemento más de una vez.</value>
+  </data>
+  <data name="DefinitionBundleEmptyItem" xml:space="preserve">
+    <value>El archivo contiene un elemento vacío.</value>
+  </data>
+  <data name="DefinitionBundleFileChanged" xml:space="preserve">
+    <value>El archivo cambió mientras Asura lo estaba leyendo. Inténtalo de nuevo.</value>
+  </data>
+  <data name="DefinitionBundleImportFailed" xml:space="preserve">
+    <value>Asura no pudo terminar la importación, por lo que no se cambió nada. Inténtalo de nuevo.</value>
+  </data>
+  <data name="DefinitionBundleItemCount" xml:space="preserve">
+    <value>El archivo no tiene elementos, o tiene más elementos de los que Asura puede importar a la vez.</value>
+  </data>
+  <data name="DefinitionBundleItemsExist" xml:space="preserve">
+    <value>Algunos elementos ya existen, por lo que no se importó nada.</value>
+  </data>
+  <data name="DefinitionBundleKubernetesDetached" xml:space="preserve">
+    <value>El perfil de Kubernetes importado se desactivó; se desvincularon las credenciales administradas y la confianza de ejecutables. Revisa el archivo vinculado, el contexto explícito y el asistente de credenciales antes de conectarte.</value>
+  </data>
+  <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
+    <value>Un destino de base de datos antiguo no se puede comprobar para exportarlo de forma segura. Abre y vuelve a conectar ese panel antes de exportar; no se creó ninguna exportación.</value>
+  </data>
+  <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
+    <value>Se capturó una pantalla local vinculada como una instantánea independiente. Sus sesiones de base de datos requieren reconexión y ya no sigue las actualizaciones de la pantalla guardada original.</value>
+  </data>
+  <data name="DefinitionBundleMcpServerDisabled" xml:space="preserve">
+    <value>El servidor MCP importado se desactivó. Revisa su programa, argumentos, secretos y herramientas permitidas en Configuración antes de activarlo.</value>
+  </data>
+  <data name="DefinitionBundleModeRefused" xml:space="preserve">
+    <value>Asura no puede importar el archivo de esa manera.</value>
+  </data>
+  <data name="DefinitionBundleRouteDetached" xml:space="preserve">
+    <value>Se desvincularon los enlaces de credenciales locales del equipo de la ruta importada. Agrega sus credenciales en Configuración antes de usarla.</value>
+  </data>
+  <data name="DefinitionBundleSetupChanged" xml:space="preserve">
+    <value>Tu configuración cambió después de revisar la importación. Importa el archivo de nuevo para revisar los cambios.</value>
+  </data>
+  <data name="DefinitionBundleTooManyScreens" xml:space="preserve">
+    <value>La importación crearía más pantallas de las que Asura puede almacenar. Importa menos espacios de trabajo a la vez.</value>
+  </data>
+  <data name="DefinitionBundleUnknownFormat" xml:space="preserve">
+    <value>El archivo usa un formato que esta versión de Asura no puede leer.</value>
+  </data>
+  <data name="DefinitionBundleUnreadable" xml:space="preserve">
+    <value>Asura no pudo leer el archivo. Puede estar dañado.</value>
+  </data>
+  <data name="DefinitionBundleWorkspaceNetworkingDisabled" xml:space="preserve">
+    <value>Se desactivó la red de espacio de trabajo importada. Revisa la conexión seleccionada y sus credenciales en Configuración antes de activarla.</value>
+  </data>
+  <data name="DefinitionBundlesUnavailable" xml:space="preserve">
+    <value>La exportación y la importación no están disponibles en esta versión de Asura.</value>
+  </data>
+  <data name="DefinitionDeleteDismissName" xml:space="preserve">
+    <value>Descartar aviso de eliminación</value>
+  </data>
+  <data name="DefinitionDeleteUndoHelp" xml:space="preserve">
+    <value>Restaura exactamente lo que se acaba de eliminar.</value>
+  </data>
+  <data name="DefinitionDeleteUndoName" xml:space="preserve">
+    <value>Deshacer eliminación</value>
+  </data>
+  <data name="DefinitionDeleteUndoNoticeHelp" xml:space="preserve">
+    <value>Deshacer restaura exactamente lo que se eliminó.</value>
+  </data>
+  <data name="DefinitionExportBadLocation" xml:space="preserve">
+    <value>Asura no puede guardar en esa ubicación. Elige otro nombre de archivo o carpeta.</value>
+  </data>
+  <data name="DefinitionExportCanceled" xml:space="preserve">
+    <value>Se canceló la exportación.</value>
+  </data>
+  <data name="DefinitionExportDone" xml:space="preserve">
+    <value>{count, plural, =0 {No se exportaron elementos} one {Se exportó # elemento} other {Se exportaron # elementos}} a “{file}”.</value>
+  </data>
+  <data name="DefinitionExportPrepareFailed" xml:space="preserve">
+    <value>Asura no pudo preparar la exportación. Inténtalo de nuevo.</value>
+  </data>
+  <data name="DefinitionExportReconnectWarning" xml:space="preserve">
+    <value>{count, plural, one {# panel de base de datos antiguo en esta exportación necesita que se vuelva a elegir su conexión} other {# paneles de base de datos antiguos en esta exportación necesitan que se vuelvan a elegir sus conexiones}} porque sus conexiones guardadas contienen credenciales. Tus conexiones guardadas en este equipo no cambian.</value>
+  </data>
+  <data name="DefinitionExportUnwritableValue" xml:space="preserve">
+    <value>Tu configuración contiene un valor que Asura no puede escribir en un archivo de exportación.</value>
+  </data>
+  <data name="DefinitionExportWriteFailed" xml:space="preserve">
+    <value>Asura no pudo escribir el archivo de exportación. Comprueba que puedas guardar en esa carpeta e inténtalo de nuevo.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
+    <value>La configuración del agente para {item} usa un proveedor de IA que ya no existe. Elige otro proveedor de IA y vuelve a guardar.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
+    <value>La configuración del agente para {item} usa el proveedor de IA “{provider}”, que está desactivado. Actívalo o elige otro proveedor de IA.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
+    <value>Un proveedor de IA guardado está dañado y no se puede leer. Elimínalo en Configuración › Proveedores de IA y vuelve a agregarlo.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
+    <value>Los proveedores de IA “{first}” y “{second}” ocupan el mismo lugar en la lista. Mueve uno de ellos y vuelve a guardar.</value>
+  </data>
+  <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
+    <value>{item} necesita una conexión SSH, pero usa {connection}. Elige una conexión SSH y vuelve a guardar.</value>
+  </data>
+  <data name="DefinitionGraphHopNested" xml:space="preserve">
+    <value>{item}, que a su vez pasa por otro host</value>
+  </data>
+  <data name="DefinitionGraphHopNotSsh" xml:space="preserve">
+    <value>{item}, que no es una conexión SSH</value>
+  </data>
+  <data name="DefinitionGraphHostHop" xml:space="preserve">
+    <value>{item} pasa por {hop}. Elige una conexión SSH que se conecte directamente como host.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseKind" xml:space="preserve">
+    <value>{item} solo puede basarse en un mapa de teclas del mismo tipo, y “{keymap}” no lo es. Elige otro mapa de teclas base.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseMissing" xml:space="preserve">
+    <value>{item} se basa en un mapa de teclas que ya no existe. Elige otro mapa de teclas base.</value>
+  </data>
+  <data name="DefinitionGraphKeymapCycle" xml:space="preserve">
+    <value>{item} no puede basarse en sí mismo, ni directamente ni a través de otro mapa de teclas. Elige otro mapa de teclas base.</value>
+  </data>
+  <data name="DefinitionGraphMissingConnection" xml:space="preserve">
+    <value>una conexión que ya no existe</value>
+  </data>
+  <data name="DefinitionGraphMissingReference" xml:space="preserve">
+    <value>{item} usa {target} que ya no existe. Elige otra opción ({noun}) y vuelve a guardar.</value>
+  </data>
+  <data name="DefinitionGraphOwnerMissing" xml:space="preserve">
+    <value>Asura no pudo encontrar {item} que usa este elemento. Inténtalo de nuevo. Si sigue ocurriendo, reinicia Asura.</value>
+  </data>
+  <data name="DefinitionGraphScreenLayoutMissing" xml:space="preserve">
+    <value>{item} usa un diseño que ya no existe. Elige otro diseño.</value>
+  </data>
+  <data name="DefinitionGraphTabLayoutMissing" xml:space="preserve">
+    <value>La pestaña “{tab}” en {workspace} usa un diseño que ya no existe. Elige otro diseño.</value>
+  </data>
+  <data name="DefinitionGraphTerminalNeedsKeymap" xml:space="preserve">
+    <value>{item} necesita un mapa de teclas de terminal. Elige uno y vuelve a guardar.</value>
+  </data>
+  <data name="DefinitionGraphTunnelHop" xml:space="preserve">
+    <value>{item} pasa su túnel por {hop}. Elige una conexión SSH que se conecte directamente como túnel.</value>
+  </data>
+  <data name="DefinitionGraphUsesItself" xml:space="preserve">
+    <value>{item} no puede usarse como su propia referencia.</value>
+  </data>
+  <data name="DefinitionGraphWouldBreak" xml:space="preserve">
+    <value>Este cambio rompería {item}, que lo usa. {reason}</value>
+  </data>
+  <data name="DefinitionImportBadLayout" xml:space="preserve">
+    <value>El archivo seleccionado contiene un diseño demasiado grande o dañado.</value>
+  </data>
+  <data name="DefinitionImportBadLocation" xml:space="preserve">
+    <value>Asura no puede abrir esa ubicación. Elige otro archivo.</value>
+  </data>
+  <data name="DefinitionImportBlockedHint" xml:space="preserve">
+    <value>Corrige los problemas que bloquean la operación o elige otro archivo. Este archivo no se puede importar.</value>
+  </data>
+  <data name="DefinitionImportCanceled" xml:space="preserve">
+    <value>Se canceló la importación.</value>
+  </data>
+  <data name="DefinitionImportCanceledUnchanged" xml:space="preserve">
+    <value>Se canceló la importación. No se cambió nada.</value>
+  </data>
+  <data name="DefinitionImportChooseFile" xml:space="preserve">
+    <value>Elegir archivo…</value>
+  </data>
+  <data name="DefinitionImportCloseWorkspaces" xml:space="preserve">
+    <value>Cierra los espacios de trabajo que modifica esta importación e importa de nuevo.</value>
+  </data>
+  <data name="DefinitionImportCommandsHeading" xml:space="preserve">
+    <value>Comandos y conexiones</value>
+  </data>
+  <data name="DefinitionImportDefaultFileName" xml:space="preserve">
+    <value>Configuración de Asura</value>
+  </data>
+  <data name="DefinitionImportModeSubtitle" xml:space="preserve">
+    <value>Elige qué sucede con los elementos que ya tienes. Asura revisa el archivo antes de cambiar nada.</value>
+  </data>
+  <data name="DefinitionImportModeTitle" xml:space="preserve">
+    <value>Importar configuración</value>
+  </data>
+  <data name="DefinitionImportNeedsReview" xml:space="preserve">
+    <value>Revisa y aprueba los comandos y conexiones de esta importación antes de importarla.</value>
+  </data>
+  <data name="DefinitionImportNoIssues" xml:space="preserve">
+    <value>No se encontraron conflictos ni problemas de compatibilidad.</value>
+  </data>
+  <data name="DefinitionImportNotAnExport" xml:space="preserve">
+    <value>El archivo seleccionado no es una exportación de configuración de Asura.</value>
+  </data>
+  <data name="DefinitionImportReadFailed" xml:space="preserve">
+    <value>Asura no pudo leer el archivo seleccionado. Comprueba que todavía existe e inténtalo de nuevo.</value>
+  </data>
+  <data name="DefinitionImportRefreshFailed" xml:space="preserve">
+    <value>Se importó tu configuración, pero Asura no pudo actualizar sus listas.</value>
+  </data>
+  <data name="DefinitionImportReplaceHint" xml:space="preserve">
+    <value>Los elementos coincidentes se reemplazan todos a la vez. Las importaciones nunca incluyen valores secretos: las credenciales de IA quedan sin asignar, y los proveedores de IA y servidores MCP permanecen desactivados hasta que los revises.</value>
+  </data>
+  <data name="DefinitionImportReplaceMatching" xml:space="preserve">
+    <value>Reemplazar elementos coincidentes</value>
+  </data>
+  <data name="DefinitionImportReplaceMatchingDescription" xml:space="preserve">
+    <value>Los elementos que ya tienes se reemplazan por los importados después de que revises la importación.</value>
+  </data>
+  <data name="DefinitionImportResult" xml:space="preserve">
+    <value>{inserted, plural, =0 {{replaced, plural, =0 {No se importó nada} one {Se reemplazó # elemento} other {Se reemplazaron # elementos}}} one {Se importó # elemento nuevo{replaced, plural, =0 {} one { y se reemplazó # elemento} other { y se reemplazaron # elementos}}} other {Se importaron # elementos nuevos{replaced, plural, =0 {} one { y se reemplazó # elemento} other { y se reemplazaron # elementos}}}}{outcome, select, reloaded {.} unavailable {, pero Asura no pudo volver a cargar la configuración. Los espacios de trabajo importados no estarán disponibles hasta que Asura la vuelva a cargar o se reinicie.} failed {, pero Asura no pudo volver a cargar la configuración.} other {}}</value>
+  </data>
+  <data name="DefinitionImportReviewSubtitle" xml:space="preserve">
+    <value>Asura comprobó el archivo. Todavía no se ha importado nada.</value>
+  </data>
+  <data name="DefinitionImportReviewTitle" xml:space="preserve">
+    <value>Revisar importación</value>
+  </data>
+  <data name="DefinitionImportStopHint" xml:space="preserve">
+    <value>Todo se importa a la vez y los elementos que ya tienes permanecen tal como están. Las credenciales de IA quedan sin asignar, y los proveedores de IA y servidores MCP permanecen desactivados hasta que los revises.</value>
+  </data>
+  <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
+    <value>Detener si hay conflictos</value>
+  </data>
+  <data name="DefinitionImportStopOnConflictsDescription" xml:space="preserve">
+    <value>Opción más segura. Los elementos que ya tienes nunca se reemplazan.</value>
+  </data>
+  <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
+    <value>Revisé y confío en estos comandos, imágenes, montajes de host y destinos de conexión. Abrir un espacio de trabajo o panel importado puede ejecutar este código o conectarse con esta configuración.</value>
+  </data>
+  <data name="DefinitionImportUnknownFormat" xml:space="preserve">
+    <value>El archivo seleccionado usa un formato que esta versión de Asura no puede leer.</value>
+  </data>
+  <data name="DefinitionImportWorkspacesAfterRestart" xml:space="preserve">
+    <value>{reason} Los espacios de trabajo importados se abren después de reiniciar Asura.</value>
+  </data>
+  <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
+    <value>Proveedor de IA desactivado para revisión</value>
+  </data>
+  <data name="DefinitionIssueBlocking" xml:space="preserve">
+    <value>Bloqueante</value>
+  </data>
+  <data name="DefinitionIssueDamagedFile" xml:space="preserve">
+    <value>Archivo dañado</value>
+  </data>
+  <data name="DefinitionIssueDuplicateIdentity" xml:space="preserve">
+    <value>Elemento duplicado</value>
+  </data>
+  <data name="DefinitionIssueExistingIdentity" xml:space="preserve">
+    <value>Ya existe</value>
+  </data>
+  <data name="DefinitionIssueInvalidPayload" xml:space="preserve">
+    <value>Elemento dañado</value>
+  </data>
+  <data name="DefinitionIssueMcpDisabled" xml:space="preserve">
+    <value>Servidor MCP desactivado para revisión</value>
+  </data>
+  <data name="DefinitionIssueMissingDependency" xml:space="preserve">
+    <value>Dependencia faltante</value>
+  </data>
+  <data name="DefinitionIssueNotice" xml:space="preserve">
+    <value>Aviso</value>
+  </data>
+  <data name="DefinitionIssueUnsafePayload" xml:space="preserve">
+    <value>Contenido no seguro rechazado</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedKind" xml:space="preserve">
+    <value>Tipo de elemento no compatible</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedSchema" xml:space="preserve">
+    <value>Versión de archivo no compatible</value>
+  </data>
+  <data name="DefinitionItemAgentPermissionsUnknown" xml:space="preserve">
+    <value>La configuración del agente usa permisos que esta versión de Asura no reconoce.</value>
+  </data>
+  <data name="DefinitionItemBrowserDefaultUnusable" xml:space="preserve">
+    <value>El perfil de navegador predeterminado tiene una configuración que esta versión de Asura no puede usar.</value>
+  </data>
+  <data name="DefinitionItemDamaged" xml:space="preserve">
+    <value>Un elemento está dañado y no se puede leer.</value>
+  </data>
+  <data name="DefinitionItemEnterName" xml:space="preserve">
+    <value>Escribe un nombre.</value>
+  </data>
+  <data name="DefinitionItemHasSecret" xml:space="preserve">
+    <value>Un elemento contiene datos secretos, los cuales Asura nunca importa ni exporta.</value>
+  </data>
+  <data name="DefinitionItemKeymapUnusable" xml:space="preserve">
+    <value>El mapa de teclas tiene un atajo o un mapa de teclas base que esta versión de Asura no puede usar.</value>
+  </data>
+  <data name="DefinitionItemNamed" xml:space="preserve">
+    <value>{kind, select, connection {la conexión “{name}”} layout {el diseño “{name}”} screen {la pantalla “{name}”} workspace {el espacio de trabajo “{name}”} theme {el tema “{name}”} terminalProfile {el perfil de terminal “{name}”} keymap {el mapa de teclas “{name}”} fileProvider {el proveedor de archivos “{name}”} aiProvider {el proveedor de IA “{name}”} mcpServer {el servidor MCP “{name}”} browserProfile {el perfil de navegador “{name}”} kubernetesConnection {la conexión de Kubernetes “{name}”} databaseConnection {la conexión de base de datos “{name}”} quickTerminal {el ajuste de Terminal rápido “{name}”} route {la ruta “{name}”} networkSettings {el ajuste de red “{name}”} other {el elemento “{name}”}}</value>
+  </data>
+  <data name="DefinitionItemNamedAtStart" xml:space="preserve">
+    <value>{kind, select, connection {La conexión “{name}”} layout {El diseño “{name}”} screen {La pantalla “{name}”} workspace {El espacio de trabajo “{name}”} theme {El tema “{name}”} terminalProfile {El perfil de terminal “{name}”} keymap {El mapa de teclas “{name}”} fileProvider {El proveedor de archivos “{name}”} aiProvider {El proveedor de IA “{name}”} mcpServer {El servidor MCP “{name}”} browserProfile {El perfil de navegador “{name}”} kubernetesConnection {La conexión de Kubernetes “{name}”} databaseConnection {La conexión de base de datos “{name}”} quickTerminal {El ajuste de Terminal rápido “{name}”} route {La ruta “{name}”} networkSettings {El ajuste de red “{name}”} other {El elemento “{name}”}}</value>
+  </data>
+  <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
+    <value>Esta versión de Asura no puede leer uno de los elementos. Actualiza Asura e inténtalo de nuevo.</value>
+  </data>
+  <data name="DefinitionItemNoun" xml:space="preserve">
+    <value>{kind, select, connection {conexión} layout {diseño} screen {pantalla} workspace {espacio de trabajo} theme {tema} terminalProfile {perfil de terminal} keymap {mapa de teclas} fileProvider {proveedor de archivos} aiProvider {proveedor de IA} mcpServer {servidor MCP} browserProfile {perfil de navegador} kubernetesConnection {conexión de Kubernetes} databaseConnection {conexión de base de datos} quickTerminal {ajuste de Terminal rápido} route {ruta} networkSettings {ajuste de red} other {elemento}}</value>
+  </data>
+  <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
+    <value>La pantalla usa un diseño, un panel o una conexión que no está disponible.</value>
+  </data>
+  <data name="DefinitionItemSettingsConflict" xml:space="preserve">
+    <value>Algunas opciones de su configuración no son compatibles entre sí. Revísalas y vuelve a guardar.</value>
+  </data>
+  <data name="DefinitionItemTerminalNeedsKeymap" xml:space="preserve">
+    <value>El perfil de terminal necesita un mapa de teclas. Elige uno y vuelve a guardar.</value>
+  </data>
+  <data name="DefinitionItemThis" xml:space="preserve">
+    <value>{kind, select, connection {Esta conexión} layout {Este diseño} screen {Esta pantalla} workspace {Este espacio de trabajo} theme {Este tema} terminalProfile {Este perfil de terminal} keymap {Este mapa de teclas} fileProvider {Este proveedor de archivos} aiProvider {Este proveedor de IA} mcpServer {Este servidor MCP} browserProfile {Este perfil de navegador} kubernetesConnection {Esta conexión de Kubernetes} databaseConnection {Esta conexión de base de datos} quickTerminal {Este ajuste de Terminal rápido} route {Esta ruta} networkSettings {Este ajuste de red} other {Este elemento}}</value>
+  </data>
+  <data name="DefinitionItemTooLarge" xml:space="preserve">
+    <value>Un elemento es demasiado grande para importarlo o exportarlo.</value>
+  </data>
+  <data name="DefinitionItemUnknownSetting" xml:space="preserve">
+    <value>Usa un ajuste que esta versión de Asura no reconoce.</value>
+  </data>
+  <data name="DefinitionItemWithArticle" xml:space="preserve">
+    <value>{kind, select, connection {una conexión} layout {un diseño} screen {una pantalla} workspace {un espacio de trabajo} theme {un tema} terminalProfile {un perfil de terminal} keymap {un mapa de teclas} fileProvider {un proveedor de archivos} aiProvider {un proveedor de IA} mcpServer {un servidor MCP} browserProfile {un perfil de navegador} kubernetesConnection {una conexión de Kubernetes} databaseConnection {una conexión de base de datos} quickTerminal {un ajuste de Terminal rápido} route {una ruta} networkSettings {un ajuste de red} other {un elemento}}</value>
+  </data>
+  <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
+    <value>{kind, select, connection {Una conexión} layout {Un diseño} screen {Una pantalla} workspace {Un espacio de trabajo} theme {Un tema} terminalProfile {Un perfil de terminal} keymap {Un mapa de teclas} fileProvider {Un proveedor de archivos} aiProvider {Un proveedor de IA} mcpServer {Un servidor MCP} browserProfile {Un perfil de navegador} kubernetesConnection {Una conexión de Kubernetes} databaseConnection {Una conexión de base de datos} quickTerminal {Un ajuste de Terminal rápido} route {Una ruta} networkSettings {Un ajuste de red} other {Un elemento}}</value>
+  </data>
+  <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
+    <value>El modo YOLO solo se aplica a una única ejecución y no se puede guardar en una política del agente.</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationAgent" xml:space="preserve">
+    <value>agente SSH del host (puede autenticar con las claves cargadas)</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationKey" xml:space="preserve">
+    <value>referencia de clave privada almacenada {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationNone" xml:space="preserve">
+    <value>sin credenciales almacenadas</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationPassword" xml:space="preserve">
+    <value>referencia de contraseña almacenada {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationUnknown" xml:space="preserve">
+    <value>autenticación desconocida</value>
+  </data>
+  <data name="DefinitionReviewBootsImage" xml:space="preserve">
+    <value>Al abrir este espacio de trabajo, se inicia código desde esa imagen.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
+    <value>Panel: {panelId}; conexión: {connection}
+Destino: {address}
+Al abrir este espacio de trabajo o pantalla, esta dirección se carga automáticamente, incluso en pestañas en segundo plano antes de seleccionarlas.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupHeading" xml:space="preserve">
+    <value>Inicio del navegador — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewConnectionHeading" xml:space="preserve">
+    <value>Autoridad e inicio de conexión — {name}</value>
+  </data>
+  <data name="DefinitionReviewConnectionLine" xml:space="preserve">
+    <value>Conexión: {id}</value>
+  </data>
+  <data name="DefinitionReviewCredentialLine" xml:space="preserve">
+    <value>Referencia de credencial almacenada: {reference}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
+    <value>Destino/opciones: {target}
+Al abrir este panel se conecta automáticamente; la autenticación integrada puede usar la autoridad de cuenta de este equipo.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
+    <value>Conexión automática de base de datos — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
+    <value>Abrir un panel de base de datos puede conectar automáticamente. La autenticación integrada usa la autoridad de cuenta de este equipo cuando está configurada.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
+    <value>Conexión de base de datos — {name}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
+    <value>El destino confidencial local del dispositivo no se importa. Vuelve a elegir esta conexión de base de datos después de abrir el espacio de trabajo. Este panel importado no accede a ninguna credencial de base de datos o SSH almacenada.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
+    <value>Reconexión de base de datos requerida — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDriverLine" xml:space="preserve">
+    <value>Controlador: {driver}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLine" xml:space="preserve">
+    <value>Punto de conexión: {endpoint}; autenticación: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLocal" xml:space="preserve">
+    <value>Shell local {shell}</value>
+  </data>
+  <data name="DefinitionReviewEnvironmentLine" xml:space="preserve">
+    <value>Entorno: {name}={value}</value>
+  </data>
+  <data name="DefinitionReviewGuestImageLine" xml:space="preserve">
+    <value>Imagen de invitado: {image}</value>
+  </data>
+  <data name="DefinitionReviewInlineSshEndpointLine" xml:space="preserve">
+    <value>Punto de conexión SSH integrado: {endpoint}; autenticación: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewIsolatedHeading" xml:space="preserve">
+    <value>Espacio de trabajo aislado — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesDetails" xml:space="preserve">
+    <value>Contexto: {context}
+Configuración: {configuration}
+Los perfiles importados permanecen deshabilitados. Revisa los ejecutables de credenciales y el acceso a archivos locales antes de conectar.</value>
+  </data>
+  <data name="DefinitionReviewKubernetesHeading" xml:space="preserve">
+    <value>Conexión de Kubernetes — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesManagedConfiguration" xml:space="preserve">
+    <value>se debe proporcionar la configuración administrada</value>
+  </data>
+  <data name="DefinitionReviewLocalConnection" xml:space="preserve">
+    <value>local</value>
+  </data>
+  <data name="DefinitionReviewMountReadOnly" xml:space="preserve">
+    <value>Montaje de host de solo lectura: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewMountWritable" xml:space="preserve">
+    <value>Montaje de host CON PERMISO DE ESCRITURA: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupDetails" xml:space="preserve">
+    <value>Panel: {panelId}; conexión: {connection}
+Se ejecuta automáticamente:
+{commands}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupHeading" xml:space="preserve">
+    <value>Inicio de panel — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewRunsLine" xml:space="preserve">
+    <value>Se ejecuta automáticamente: {command}</value>
+  </data>
+  <data name="DefinitionReviewScreenCopyDetails" xml:space="preserve">
+    <value>Esta entrada importada usa una copia independiente de la pantalla guardada, desvinculada de futuras actualizaciones de la pantalla original. La copia conserva la política del agente y el diseño propios de la pantalla, pero sus sesiones de base de datos locales del dispositivo requieren reconexión; la pantalla guardada original no cambia.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
+    <value>Esta entrada importada se convierte en una instantánea local del espacio de trabajo, desvinculada de futuras actualizaciones de la pantalla guardada vinculada. Sus sesiones de base de datos locales del dispositivo requieren reconexión; la pantalla guardada original no cambia.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotHeading" xml:space="preserve">
+    <value>Instantánea de pantalla local — {workspace} / {screen}</value>
+  </data>
+  <data name="DefinitionReviewSshEndpointLine" xml:space="preserve">
+    <value>Punto de conexión SSH: {endpoint}; autenticación: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewSshRouteLine" xml:space="preserve">
+    <value>Usa la ruta SSH guardada: {route}</value>
+  </data>
+  <data name="DefinitionReviewSystemDefaultShell" xml:space="preserve">
+    <value>(predeterminado del sistema)</value>
+  </data>
+  <data name="DefinitionReviewTargetLine" xml:space="preserve">
+    <value>Destino/opciones: {target}</value>
+  </data>
+  <data name="DefinitionStillUsedFrom" xml:space="preserve">
+    <value>“{target}” sigue en uso por {owner}. Quítalo de “{ownerName}” primero y luego elimínalo.</value>
+  </data>
+  <data name="DefinitionStillUsedThere" xml:space="preserve">
+    <value>“{target}” sigue en uso por {owner}. Quítalo de ahí primero y luego elimínalo.</value>
+  </data>
+  <data name="DefinitionStoreAlreadyExists" xml:space="preserve">
+    <value>Ya existe. Vuelve a abrirlo e inténtalo de nuevo.</value>
+  </data>
+  <data name="DefinitionStoreDeleteCanceled" xml:space="preserve">
+    <value>Se canceló la eliminación.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailed" xml:space="preserve">
+    <value>Asura no pudo eliminarlo. Inténtalo de nuevo.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailedReopen" xml:space="preserve">
+    <value>Asura no pudo eliminarlo. Vuelve a abrirlo e inténtalo de nuevo.</value>
+  </data>
+  <data name="DefinitionStoreDependenciesCorrupt" xml:space="preserve">
+    <value>Los metadatos de dependencias almacenados están dañados.</value>
+  </data>
+  <data name="DefinitionStoreGraphSaveCanceled" xml:space="preserve">
+    <value>Se canceló y revirtió el guardado del diseño y sus elementos relacionados.</value>
+  </data>
+  <data name="DefinitionStoreItemDamaged" xml:space="preserve">
+    <value>Un elemento guardado está dañado y no se puede leer.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveCanceled" xml:space="preserve">
+    <value>Se canceló y revirtió el guardado del diseño.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveFailed" xml:space="preserve">
+    <value>Asura no pudo guardar el diseño. Inténtalo de nuevo.</value>
+  </data>
+  <data name="DefinitionStoreLayoutUnwritable" xml:space="preserve">
+    <value>Esta versión de Asura no puede guardar este diseño.</value>
+  </data>
+  <data name="DefinitionStoreLoadCanceled" xml:space="preserve">
+    <value>Se canceló la carga.</value>
+  </data>
+  <data name="DefinitionStoreReadFailed" xml:space="preserve">
+    <value>Asura no pudo leer su configuración guardada. Inténtalo de nuevo.</value>
+  </data>
+  <data name="DefinitionStoreSaveCanceled" xml:space="preserve">
+    <value>Se canceló el guardado.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailed" xml:space="preserve">
+    <value>Asura no pudo guardar el cambio. Inténtalo de nuevo.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailedReopen" xml:space="preserve">
+    <value>Asura no pudo guardar el cambio. Vuelve a abrirlo e inténtalo de nuevo.</value>
+  </data>
+  <data name="DefinitionStoreScreenUnwritable" xml:space="preserve">
+    <value>Esta versión de Asura no puede guardar una de las pantallas que usan este diseño.</value>
+  </data>
+  <data name="DefinitionStoreUnsupportedKind" xml:space="preserve">
+    <value>Asura no puede almacenar este tipo de elemento.</value>
+  </data>
+  <data name="DefinitionStoreVersionCantSave" xml:space="preserve">
+    <value>Esta versión de Asura no puede guardar este elemento.</value>
+  </data>
+  <data name="DefinitionThisStillUsedFrom" xml:space="preserve">
+    <value>{item} sigue en uso por {owner}. Quítalo de “{ownerName}” primero y luego elimínalo.</value>
+  </data>
+  <data name="DefinitionThisStillUsedThere" xml:space="preserve">
+    <value>{item} sigue en uso por {owner}. Quítalo de ahí primero y luego elimínalo.</value>
+  </data>
+  <data name="DeleteChangedMeanwhile" xml:space="preserve">
+    <value>“{name}” cambió antes de poder eliminarse.</value>
+  </data>
+  <data name="DeleteUndoAlreadyRestoring" xml:space="preserve">
+    <value>El elemento eliminado ya se está restaurando.</value>
+  </data>
+  <data name="DeleteUndoConnectionGone" xml:space="preserve">
+    <value>Esa conexión ya no existe.</value>
+  </data>
+  <data name="DeleteUndoDeleted" xml:space="preserve">
+    <value>Se eliminó “{name}”.</value>
+  </data>
+  <data name="DeleteUndoIsolateKept" xml:space="preserve">
+    <value>Su entorno aislado y los paquetes instalados se conservan; elimínalos con el entorno de ejecución de la plataforma.</value>
+  </data>
+  <data name="DeleteUndoNothing" xml:space="preserve">
+    <value>No hay ninguna eliminación que deshacer.</value>
+  </data>
+  <data name="DeleteUndoRestoreCanceled" xml:space="preserve">
+    <value>Se canceló la restauración de “{name}”. Inténtalo de nuevo o descarta esta acción de deshacer.</value>
+  </data>
+  <data name="DeleteUndoRestoreFailed" xml:space="preserve">
+    <value>Asura no pudo restaurar “{name}”. Inténtalo de nuevo o descarta esta acción de deshacer.</value>
+  </data>
+  <data name="DeleteUndoRestored" xml:space="preserve">
+    <value>Se restauró “{name}”.</value>
+  </data>
+  <data name="DeleteUndoRestoring" xml:space="preserve">
+    <value>Restaurando “{name}”…</value>
+  </data>
+  <data name="DeleteUndoTabsKeepRunning" xml:space="preserve">
+    <value>Sus pestañas abiertas siguen en ejecución hasta que se cierren.</value>
+  </data>
+  <data name="DeleteUndoWorkspaceGone" xml:space="preserve">
+    <value>Ese espacio de trabajo ya no existe.</value>
+  </data>
+  <data name="DeleteWaitForRestore" xml:space="preserve">
+    <value>Espera a que se restaure el elemento anterior antes de eliminar otro.</value>
+  </data>
+  <data name="DraggedItemName" xml:space="preserve">
+    <value>Elemento arrastrado</value>
+  </data>
+  <data name="EditSessionNotEditable" xml:space="preserve">
+    <value>Este elemento no se puede editar aquí.</value>
+  </data>
+  <data name="EditSessionNothingChosen" xml:space="preserve">
+    <value>Elige un espacio de trabajo o una pantalla guardada para editar.</value>
+  </data>
+  <data name="EditSessionScreenGone" xml:space="preserve">
+    <value>Esa pantalla guardada ya no existe.</value>
+  </data>
+  <data name="EditorTitleEditSavedScreen" xml:space="preserve">
+    <value>Editar pantalla guardada</value>
+  </data>
+  <data name="EditorTitleLayout" xml:space="preserve">
+    <value>Diseño</value>
+  </data>
+  <data name="EditorTitleLayoutDesigner" xml:space="preserve">
+    <value>Diseñador de diseños</value>
+  </data>
+  <data name="EditorTitleNewLayout" xml:space="preserve">
+    <value>Nuevo diseño</value>
+  </data>
+  <data name="EditorTitleNewWorkspace" xml:space="preserve">
+    <value>Nuevo espacio de trabajo</value>
+  </data>
+  <data name="EditorTitleWorkspace" xml:space="preserve">
+    <value>Espacio de trabajo</value>
+  </data>
+  <data name="EditorTitleWorkspaceSettings" xml:space="preserve">
+    <value>Configuración del espacio de trabajo</value>
+  </data>
+  <data name="EncryptionChangeFailed" xml:space="preserve">
+    <value>Asura no pudo cambiar el cifrado de la aplicación. Tus datos no han cambiado. Inténtalo de nuevo.</value>
+  </data>
+  <data name="EncryptionDecrypting" xml:space="preserve">
+    <value>Descifrando la base de datos de configuración…</value>
+  </data>
+  <data name="EncryptionEncrypting" xml:space="preserve">
+    <value>Cifrando la base de datos de configuración…</value>
+  </data>
+  <data name="EncryptionKeysKeptIn" xml:space="preserve">
+    <value>Las claves de cifrado se guardan en {store}, nunca junto a los datos.</value>
+  </data>
+  <data name="EncryptionNeedsPin" xml:space="preserve">
+    <value>Introduce primero tu PIN actual en Proteger inicio: las nuevas claves se sellan con él.</value>
+  </data>
+  <data name="EncryptionUnavailable" xml:space="preserve">
+    <value>El cifrado de la aplicación no está disponible en esta versión de Asura.</value>
+  </data>
+  <data name="EncryptionVaultKeys" xml:space="preserve">
+    <value>Tu frase de contraseña del almacén protege las claves de cifrado. Se requieren protección al inicio y cifrado para este espacio de trabajo.</value>
+  </data>
+  <data name="ErrorNoticeDismiss" xml:space="preserve">
+    <value>Descartar error</value>
+  </data>
+  <data name="FailureAiProviderEditor" xml:space="preserve">
+    <value>Asura no pudo abrir ni guardar el proveedor de IA. Inténtalo de nuevo.</value>
+  </data>
+  <data name="FailureBrowserNavigation" xml:space="preserve">
+    <value>El navegador no pudo hacer eso en este momento. Espera a que termine de cargar la página e inténtalo de nuevo.</value>
+  </data>
+  <data name="FailureCommand" xml:space="preserve">
+    <value>Asura no pudo completar ese comando. Inténtalo de nuevo.</value>
+  </data>
+  <data name="FailureConnectionEditor" xml:space="preserve">
+    <value>Asura no pudo terminar de editar la conexión. Revisa su configuración e inténtalo de nuevo.</value>
+  </data>
+  <data name="FailureFileGone" xml:space="preserve">
+    <value>El archivo o carpeta ya no existe. Vuelve a elegirlo.</value>
+  </data>
+  <data name="FailureFileIo" xml:space="preserve">
+    <value>No se pudo leer ni escribir el archivo. Comprueba que el disco esté disponible e inténtalo de nuevo.</value>
+  </data>
+  <data name="FailureFileTransfer" xml:space="preserve">
+    <value>Asura no pudo poner en cola la transferencia. Comprueba el destino e inténtalo de nuevo.</value>
+  </data>
+  <data name="FailureMcpServerEditor" xml:space="preserve">
+    <value>Asura no pudo abrir ni guardar el servidor MCP. Inténtalo de nuevo.</value>
+  </data>
+  <data name="FailureNoPermission" xml:space="preserve">
+    <value>Asura no tiene permiso para usar ese archivo. Elige otra ubicación o comprueba los permisos del archivo.</value>
+  </data>
+  <data name="FailureNotUtf8" xml:space="preserve">
+    <value>El archivo no es texto UTF-8.</value>
+  </data>
+  <data name="FailurePanelConnection" xml:space="preserve">
+    <value>Asura no pudo cambiar el panel a esa conexión. Vuelve a elegir la conexión en el menú de conexiones del panel.</value>
+  </data>
+  <data name="FailurePathTooLong" xml:space="preserve">
+    <value>La ruta del archivo es demasiado larga. Elige una ubicación con una ruta más corta.</value>
+  </data>
+  <data name="FailureSavedScreenEditor" xml:space="preserve">
+    <value>Asura no pudo abrir la pantalla. Inténtalo de nuevo.</value>
+  </data>
+  <data name="FailureUnexpected" xml:space="preserve">
+    <value>Ocurrió un error inesperado. Inténtalo de nuevo.</value>
+  </data>
+  <data name="FailureWorkspaceSave" xml:space="preserve">
+    <value>Asura no pudo guardar el espacio de trabajo. Revisa su configuración y vuelve a guardar.</value>
+  </data>
+  <data name="HistoryChangeAlreadyRunning" xml:space="preserve">
+    <value>Ya se está ejecutando otro cambio del historial de sesiones.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Se canceló la exportación del historial de sesiones.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>No se exportó el historial de sesiones y quedó un archivo temporal en la carpeta que elegiste. Elimínalo e inténtalo de nuevo.</value>
+  </data>
+  <data name="HistoryExportDamaged" xml:space="preserve">
+    <value>No se pudo exportar el historial de sesiones porque un registro está dañado.</value>
+  </data>
+  <data name="HistoryExportDone" xml:space="preserve">
+    <value>{count, plural, =0 {No se exportó ningún registro del historial de sesiones} one {Se exportó # registro del historial de sesiones} other {Se exportaron # registros del historial de sesiones}} a “{file}”.</value>
+  </data>
+  <data name="HistoryExportFailed" xml:space="preserve">
+    <value>No se pudo exportar el historial de sesiones. Elige otro destino e inténtalo de nuevo.</value>
+  </data>
+  <data name="HistoryExportLocalOnly" xml:space="preserve">
+    <value>El historial de sesiones debe exportarse a una ruta del sistema de archivos local.</value>
+  </data>
+  <data name="HistoryExportNothing" xml:space="preserve">
+    <value>No hay historial de sesiones para exportar.</value>
+  </data>
+  <data name="HistoryExportPreparing" xml:space="preserve">
+    <value>Preparando la exportación del historial solo de metadatos…</value>
+  </data>
+  <data name="HistoryExportPrivacyNote" xml:space="preserve">
+    <value>Las exportaciones del historial contienen solo nombres, horas y detalles similares. Se excluyen los comandos y la salida de la terminal.</value>
+  </data>
+  <data name="HistoryExportTooMany" xml:space="preserve">
+    <value>Hay más historial de sesiones del que cabe en una sola exportación.</value>
+  </data>
+  <data name="HistoryExportUnavailable" xml:space="preserve">
+    <value>La exportación del historial de sesiones no está disponible.</value>
+  </data>
+  <data name="HistoryFileCleanupFailed" xml:space="preserve">
+    <value>La exportación no terminó y Asura no pudo eliminar el archivo temporal “{file}”. Elimínalo de la carpeta que elegiste e inténtalo de nuevo.</value>
+  </data>
+  <data name="HistoryFileExportCanceled" xml:space="preserve">
+    <value>Se canceló la exportación del historial de sesiones.</value>
+  </data>
+  <data name="HistoryFileSaveFailed" xml:space="preserve">
+    <value>Asura no pudo guardar el archivo de historial. Elige otra ubicación e inténtalo de nuevo.</value>
+  </data>
+  <data name="HistoryInProgress" xml:space="preserve">
+    <value>En curso</value>
+  </data>
+  <data name="HistoryOutcomeActive" xml:space="preserve">
+    <value>Activa</value>
+  </data>
+  <data name="HistoryOutcomeCanceled" xml:space="preserve">
+    <value>Cancelada</value>
+  </data>
+  <data name="HistoryOutcomeClosed" xml:space="preserve">
+    <value>Cerrada</value>
+  </data>
+  <data name="HistoryOutcomeFailed" xml:space="preserve">
+    <value>Fallida</value>
+  </data>
+  <data name="HistoryOutcomeForceTerminated" xml:space="preserve">
+    <value>Finalizada a la fuerza</value>
+  </data>
+  <data name="HistoryOutcomeInterrupted" xml:space="preserve">
+    <value>Interrumpida</value>
+  </data>
+  <data name="HistoryPersistenceFailed" xml:space="preserve">
+    <value>Asura no pudo terminar de guardar el historial reciente. Inténtalo de nuevo.</value>
+  </data>
+  <data name="HistoryPersistenceWaitCanceled" xml:space="preserve">
+    <value>Se canceló la espera para guardar las sesiones recientes.</value>
+  </data>
+  <data name="HistoryPickerFileType" xml:space="preserve">
+    <value>Historial de sesiones de Asura</value>
+  </data>
+  <data name="HistoryReconcileCanceled" xml:space="preserve">
+    <value>Se canceló la conciliación de las sesiones recientes interrumpidas.</value>
+  </data>
+  <data name="HistoryReopenAvailable" xml:space="preserve">
+    <value>Al volver a abrir, se abre el espacio de trabajo o la pantalla tal como está guardado ahora. El historial conserva nombres y horas, no lo que había en pantalla.</value>
+  </data>
+  <data name="HistoryReopenUnavailable" xml:space="preserve">
+    <value>El espacio de trabajo o la pantalla de donde procedía esa sesión ya no existe o no está disponible en este equipo. Sus detalles permanecen aquí para revisión.</value>
+  </data>
+  <data name="HistoryResultCountMatched" xml:space="preserve">
+    <value>Coincidencias: {count, number}</value>
+  </data>
+  <data name="HistoryResultCountRetained" xml:space="preserve">
+    <value>Conservadas: {count, number}</value>
+  </data>
+  <data name="HistoryRetentionChangedElsewhere" xml:space="preserve">
+    <value>La configuración de privacidad del historial cambió en otro lugar; se volvió a cargar la política actual.</value>
+  </data>
+  <data name="HistoryRetentionCustom" xml:space="preserve">
+    <value>Personalizada · {entries, number} / {days} días</value>
+  </data>
+  <data name="HistoryRetentionCustomDescription" xml:space="preserve">
+    <value>Conserva como máximo {entries, number} registros durante un máximo de {days} días.</value>
+  </data>
+  <data name="HistoryRetentionDisabledSummary" xml:space="preserve">
+    <value>El historial de sesiones está deshabilitado; las sesiones nuevas que se abran no se conservarán.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Extendida · 500 / 90 días</value>
+  </data>
+  <data name="HistoryRetentionExtendedDescription" xml:space="preserve">
+    <value>Conserva como máximo 500 registros durante un máximo de 90 días.</value>
+  </data>
+  <data name="HistoryRetentionLoading" xml:space="preserve">
+    <value>Cargando la configuración local de privacidad del historial…</value>
+  </data>
+  <data name="HistoryRetentionMaximum" xml:space="preserve">
+    <value>Máxima · 1000 / 365 días</value>
+  </data>
+  <data name="HistoryRetentionMaximumDescription" xml:space="preserve">
+    <value>Conserva como máximo 1000 registros durante un máximo de 365 días.</value>
+  </data>
+  <data name="HistoryRetentionOffDescription" xml:space="preserve">
+    <value>No conserva metadatos de sesión. Se elimina el historial existente.</value>
+  </data>
+  <data name="HistoryRetentionPrivate" xml:space="preserve">
+    <value>Privada · 20 / 7 días</value>
+  </data>
+  <data name="HistoryRetentionPrivateDescription" xml:space="preserve">
+    <value>Conserva como máximo 20 registros durante un máximo de 7 días.</value>
+  </data>
+  <data name="HistoryRetentionSaveCanceled" xml:space="preserve">
+    <value>Se canceló el guardado de la retención de sesiones recientes.</value>
+  </data>
+  <data name="HistoryRetentionSaveFailed" xml:space="preserve">
+    <value>Asura no pudo guardar la configuración de privacidad del historial. Inténtalo de nuevo.</value>
+  </data>
+  <data name="HistoryRetentionSaved" xml:space="preserve">
+    <value>Se guardó la configuración de privacidad del historial.</value>
+  </data>
+  <data name="HistoryRetentionSavedPruned" xml:space="preserve">
+    <value>Se guardó la configuración de privacidad del historial; se {count, plural, one {eliminó # registro conservado} other {eliminaron # registros conservados}}.</value>
+  </data>
+  <data name="HistoryRetentionSettingsUnavailable" xml:space="preserve">
+    <value>La configuración de retención de sesiones recientes no está disponible.</value>
+  </data>
+  <data name="HistoryRetentionStandard" xml:space="preserve">
+    <value>Estándar · 100 / 30 días</value>
+  </data>
+  <data name="HistoryRetentionStandardDescription" xml:space="preserve">
+    <value>Conserva como máximo 100 registros durante un máximo de 30 días.</value>
+  </data>
+  <data name="HistoryRetentionSummary" xml:space="preserve">
+    <value>Retención local de metadatos: hasta {entries, number} registros durante {days} días.</value>
+  </data>
+  <data name="HistoryRetentionUnavailable" xml:space="preserve">
+    <value>La configuración de privacidad del historial no está disponible ({code}).</value>
+  </data>
+  <data name="HistorySaveListFailed" xml:space="preserve">
+    <value>Asura no pudo guardar la lista de sesiones recientes. {reason}</value>
+  </data>
+  <data name="HistorySearchNoMatch" xml:space="preserve">
+    <value>Ninguna sesión conservada coincide con “{query}”.</value>
+  </data>
+  <data name="HistorySourceConnection" xml:space="preserve">
+    <value>Conexión</value>
+  </data>
+  <data name="HistorySourceScreen" xml:space="preserve">
+    <value>Pantalla</value>
+  </data>
+  <data name="HistorySourceWorkspace" xml:space="preserve">
+    <value>Espacio de trabajo</value>
+  </data>
+  <data name="HistoryStatusDisabled" xml:space="preserve">
+    <value>El historial de sesiones está deshabilitado en la configuración local de privacidad.</value>
+  </data>
+  <data name="HistoryStatusEmpty" xml:space="preserve">
+    <value>Las sesiones que abras aparecerán aquí sin almacenar contenido ni comandos de la terminal.</value>
+  </data>
+  <data name="HistoryStatusListed" xml:space="preserve">
+    <value>Las sesiones recientes solo conservan nombres, horas y detalles similares. No se almacenan los comandos ni la salida de la terminal.</value>
+  </data>
+  <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
+    <value>Los metadatos de sesiones recientes no están disponibles temporalmente ({code}).</value>
+  </data>
+  <data name="HistoryUnavailable" xml:space="preserve">
+    <value>Los metadatos de sesiones recientes no están disponibles ({code}).</value>
+  </data>
+  <data name="HostRefusedCanceled" xml:space="preserve">
+    <value>Se canceló.</value>
+  </data>
+  <data name="HostRefusedChangedMeanwhile" xml:space="preserve">
+    <value>El espacio de trabajo cambió mientras Asura trabajaba en él. Inténtalo de nuevo.</value>
+  </data>
+  <data name="HostRefusedDeadline" xml:space="preserve">
+    <value>No terminó a tiempo. Inténtalo de nuevo.</value>
+  </data>
+  <data name="HostRefusedInUse" xml:space="preserve">
+    <value>Otro proceso está usando esa parte del espacio de trabajo. Inténtalo de nuevo en un momento.</value>
+  </data>
+  <data name="HostRefusedNoLongerOpen" xml:space="preserve">
+    <value>Parte del espacio de trabajo ya no está abierta. Comprueba qué hay abierto e inténtalo de nuevo.</value>
+  </data>
+  <data name="HostRefusedUnsupported" xml:space="preserve">
+    <value>El espacio de trabajo no puede hacer ese cambio.</value>
+  </data>
+  <data name="ImageFitName" xml:space="preserve">
+    <value>Ajustar imagen al área de vista previa</value>
+  </data>
+  <data name="ImageFitTooltip" xml:space="preserve">
+    <value>Ajustar al área de vista previa</value>
+  </data>
+  <data name="ImageRotateLeft" xml:space="preserve">
+    <value>Girar a la izquierda</value>
+  </data>
+  <data name="ImageRotateRight" xml:space="preserve">
+    <value>Girar a la derecha</value>
+  </data>
+  <data name="ImageZoomIn" xml:space="preserve">
+    <value>Acercar</value>
+  </data>
+  <data name="ImageZoomOut" xml:space="preserve">
+    <value>Alejar</value>
+  </data>
+  <data name="KeySequenceSendFailed" xml:space="preserve">
+    <value>Asura no pudo enviar ese atajo al panel. Inténtalo de nuevo.</value>
+  </data>
+  <data name="KeySequenceStatusName" xml:space="preserve">
+    <value>Estado de la secuencia de teclas de la aplicación</value>
+  </data>
+  <data name="KeySequenceUnbound" xml:space="preserve">
+    <value>Esa tecla no está asignada después del prefijo de la aplicación.</value>
+  </data>
+  <data name="KeySequenceWaiting" xml:space="preserve">
+    <value>{prefix} — esperando un comando · {profile}</value>
+  </data>
+  <data name="KindBadgeLocal" xml:space="preserve">
+    <value>Local</value>
+  </data>
+  <data name="KindBadgeNewPanel" xml:space="preserve">
+    <value>Nuevo panel</value>
+  </data>
+  <data name="KubernetesDiscardMessage" xml:space="preserve">
+    <value>{count, plural, one {Se perderán los cambios sin guardar del manifiesto en # panel de Kubernetes.} other {Se perderán los cambios sin guardar del manifiesto en # paneles de Kubernetes.}}</value>
+  </data>
+  <data name="KubernetesDiscardTitle" xml:space="preserve">
+    <value>¿Descartar los cambios del manifiesto de Kubernetes?</value>
+  </data>
+  <data name="LauncherAddConnection" xml:space="preserve">
+    <value>Agregar conexión…</value>
+  </data>
+  <data name="LauncherCloseName" xml:space="preserve">
+    <value>Cerrar el iniciador de nueva pestaña o sesión</value>
+  </data>
+  <data name="LauncherCloseTooltip" xml:space="preserve">
+    <value>Cerrar iniciador</value>
+  </data>
+  <data name="LauncherDefaultTerminal" xml:space="preserve">
+    <value>Terminal predeterminada</value>
+  </data>
+  <data name="LauncherGettingStartedName" xml:space="preserve">
+    <value>Primeros pasos</value>
+  </data>
+  <data name="LauncherGettingStartedStatusName" xml:space="preserve">
+    <value>Estado de primeros pasos</value>
+  </data>
+  <data name="LauncherHistoryFilterHelp" xml:space="preserve">
+    <value>Coincide con título, origen, tipo, resultado o ID de sesión.</value>
+  </data>
+  <data name="LauncherHistoryFilterName" xml:space="preserve">
+    <value>Filtrar historial de sesiones</value>
+  </data>
+  <data name="LauncherHistoryFilterTooltip" xml:space="preserve">
+    <value>Filtrar por título, origen, tipo, resultado o ID de sesión</value>
+  </data>
+  <data name="LauncherHistoryFilterWatermark" xml:space="preserve">
+    <value>Filtrar historial</value>
+  </data>
+  <data name="LauncherLayoutDesigner" xml:space="preserve">
+    <value>Diseñador de diseños…</value>
+  </data>
+  <data name="LauncherManageConnections" xml:space="preserve">
+    <value>Administrar conexiones…</value>
+  </data>
+  <data name="LauncherNoHistoryResults" xml:space="preserve">
+    <value>No hay resultados en el historial</value>
+  </data>
+  <data name="LauncherNoSavedWorkspaces" xml:space="preserve">
+    <value>Todavía no hay espacios de trabajo guardados.</value>
+  </data>
+  <data name="LauncherOpenSavedScreenName" xml:space="preserve">
+    <value>Abrir pantalla guardada {name} en una pestaña</value>
+  </data>
+  <data name="LauncherReopenSessionName" xml:space="preserve">
+    <value>Volver a abrir la sesión {title}</value>
+  </data>
+  <data name="LauncherSavedConnectionsHeading" xml:space="preserve">
+    <value>Conexiones guardadas</value>
+  </data>
+  <data name="LauncherSavedScreensHeading" xml:space="preserve">
+    <value>Pantallas guardadas</value>
+  </data>
+  <data name="LauncherSavedWorkspacesName" xml:space="preserve">
+    <value>Espacios de trabajo guardados</value>
+  </data>
+  <data name="LauncherSearchName" xml:space="preserve">
+    <value>Buscar comandos, conexiones, pantallas, espacios de trabajo e historial de sesiones</value>
+  </data>
+  <data name="LauncherSearchPrompt" xml:space="preserve">
+    <value>Buscar…</value>
+  </data>
+  <data name="LauncherSecurePasswordStorage" xml:space="preserve">
+    <value>Almacenamiento seguro de contraseñas</value>
+  </data>
+  <data name="LauncherSetupCheckFailed" xml:space="preserve">
+    <value>Error en la comprobación de configuración</value>
+  </data>
+  <data name="LauncherStartSomethingNew" xml:space="preserve">
+    <value>Empezar algo nuevo</value>
+  </data>
+  <data name="LauncherWorkspacesHeading" xml:space="preserve">
+    <value>Espacios de trabajo</value>
+  </data>
+  <data name="LockBiometricReason" xml:space="preserve">
+    <value>desbloquear Asura</value>
+  </data>
+  <data name="LockEnrollAction" xml:space="preserve">
+    <value>Crear almacén cifrado</value>
+  </data>
+  <data name="LockEnrollHeading" xml:space="preserve">
+    <value>Protege tu almacén local</value>
+  </data>
+  <data name="LockEnrollPrompt" xml:space="preserve">
+    <value>Asura no pudo acceder a {store}. Elige una frase de contraseña de al menos {length, number} caracteres para cifrar las credenciales de este espacio de trabajo. Si la pierdes, no se podrán recuperar.</value>
+  </data>
+  <data name="LockHeading" xml:space="preserve">
+    <value>Asura está bloqueado</value>
+  </data>
+  <data name="LockPassphraseLabel" xml:space="preserve">
+    <value>Frase de contraseña del almacén</value>
+  </data>
+  <data name="LockPassphraseMismatch" xml:space="preserve">
+    <value>Las frases de contraseña no coinciden.</value>
+  </data>
+  <data name="LockPassphrasePrompt" xml:space="preserve">
+    <value>Introduce tu frase de contraseña para desbloquear el almacén local.</value>
+  </data>
+  <data name="LockPinLabel" xml:space="preserve">
+    <value>PIN de desbloqueo</value>
+  </data>
+  <data name="LockPinMismatch" xml:space="preserve">
+    <value>Los dos PIN introducidos no coinciden.</value>
+  </data>
+  <data name="LockPinPrompt" xml:space="preserve">
+    <value>Introduce tu PIN para continuar.</value>
+  </data>
+  <data name="LockPinRefused" xml:space="preserve">
+    <value>No se aceptó ese PIN.</value>
+  </data>
+  <data name="LockRepeatPassphraseName" xml:space="preserve">
+    <value>Repetir frase de contraseña del almacén</value>
+  </data>
+  <data name="LockRepeatPassphraseWatermark" xml:space="preserve">
+    <value>Repetir frase de contraseña</value>
+  </data>
+  <data name="LockRetryWait" xml:space="preserve">
+    <value>Espera {seconds, number} s antes del siguiente intento.</value>
+  </data>
+  <data name="LockTimeoutFifteenMinutes" xml:space="preserve">
+    <value>Después de 15 minutos</value>
+  </data>
+  <data name="LockTimeoutFiveMinutes" xml:space="preserve">
+    <value>Después de 5 minutos</value>
+  </data>
+  <data name="LockTimeoutNever" xml:space="preserve">
+    <value>Nunca</value>
+  </data>
+  <data name="LockTimeoutOneHour" xml:space="preserve">
+    <value>Después de 1 hora</value>
+  </data>
+  <data name="LockTimeoutOneMinute" xml:space="preserve">
+    <value>Después de 1 minuto</value>
+  </data>
+  <data name="LockUnlockAction" xml:space="preserve">
+    <value>Desbloquear</value>
+  </data>
+  <data name="LockUnlockBiometricsName" xml:space="preserve">
+    <value>Desbloquear con biometría</value>
+  </data>
+  <data name="LockUnlockName" xml:space="preserve">
+    <value>Desbloquear Asura</value>
+  </data>
+  <data name="LockUnlockWith" xml:space="preserve">
+    <value>Desbloquear con {method}</value>
+  </data>
+  <data name="LockVaultFileFailed" xml:space="preserve">
+    <value>Asura no pudo abrir ni guardar el almacén. Comprueba los archivos de perfil e inténtalo de nuevo.</value>
+  </data>
+  <data name="LockedDiscardMessage" xml:space="preserve">
+    <value>Se perderán los cambios sin guardar.</value>
+  </data>
+  <data name="LockedDiscardTitle" xml:space="preserve">
+    <value>¿Descartar los cambios sin guardar?</value>
+  </data>
+  <data name="LockedErrorHidden" xml:space="preserve">
+    <value>Desbloquea Asura para ver el motivo.</value>
+  </data>
+  <data name="MainAgentChooseModels" xml:space="preserve">
+    <value>Elige los modelos que usa el agente en Configuración de IA y vuelve a enviar.</value>
+  </data>
+  <data name="MainAgentFinishedBody" xml:space="preserve">
+    <value>El agente en “{workspace}” finalizó su ejecución y está listo para revisión.</value>
+  </data>
+  <data name="MainAgentFinishedTitle" xml:space="preserve">
+    <value>Agente finalizado</value>
+  </data>
+  <data name="MainAgentMixedPolicies" xml:space="preserve">
+    <value>Algunas pestañas aquí siguen la política del agente propia de una pantalla guardada y otras siguen la Configuración de IA, por lo que el agente no puede trabajar en todas a la vez. Cierra las pestañas en las que no lo necesites o asigna la misma política del agente a sus pantallas guardadas.</value>
+  </data>
+  <data name="MainAgentNoTabs" xml:space="preserve">
+    <value>No hay pestañas abiertas para que trabaje el agente. Abre una pestaña y vuelve a enviar.</value>
+  </data>
+  <data name="MainAgentPanelPinTip" xml:space="preserve">
+    <value>Fijar al diseño del espacio de trabajo</value>
+  </data>
+  <data name="MainAgentPanelUnpinTip" xml:space="preserve">
+    <value>Desfijar — flotar sobre el espacio de trabajo</value>
+  </data>
+  <data name="MainAgentPanelsClosed" xml:space="preserve">
+    <value>Se cerraron algunos paneles en los que el agente estaba configurado para trabajar. Elige dónde debe trabajar y vuelve a enviar.</value>
+  </data>
+  <data name="MainAgentPoliciesConflict" xml:space="preserve">
+    <value>No se pueden combinar las políticas del agente de las pantallas guardadas abiertas aquí. Cierra las pestañas en las que no necesites el agente o edita la política del agente de sus pantallas guardadas.</value>
+  </data>
+  <data name="MainAgentPolicyModelsDiffer" xml:space="preserve">
+    <value>Las pestañas aquí provienen de pantallas guardadas cuyas políticas del agente usan distintos proveedores o modelos de IA. Cierra las pestañas en las que no necesites el agente o elige el mismo proveedor y modelo para esas pantallas guardadas.</value>
+  </data>
+  <data name="MainAgentRunFailedBody" xml:space="preserve">
+    <value>El agente en “{workspace}” se detuvo con un error. Abre el panel del agente para ver qué salió mal.</value>
+  </data>
+  <data name="MainAgentRunFailedTitle" xml:space="preserve">
+    <value>Error en la ejecución del agente</value>
+  </data>
+  <data name="MainAgentRunning" xml:space="preserve">
+    <value>En ejecución</value>
+  </data>
+  <data name="MainAgentScreenAllowBeforeSending" xml:space="preserve">
+    <value>Abre la pantalla guardada en una pestaña, revísala y permite que el agente la use antes de enviar.</value>
+  </data>
+  <data name="MainAgentScreenAllowed" xml:space="preserve">
+    <value>El agente puede usar “{tab}” con {panels}. Los cambios posteriores en la pantalla guardada no cambian qué pestaña usa el agente.</value>
+  </data>
+  <data name="MainAgentScreenChanged" xml:space="preserve">
+    <value>La pantalla guardada cambió o se eliminó. Vuelve a elegirla y revísala.</value>
+  </data>
+  <data name="MainAgentScreenChangedBeforeOpening" xml:space="preserve">
+    <value>La pantalla guardada cambió o se eliminó. Vuelve a elegirla antes de abrirla en una pestaña.</value>
+  </data>
+  <data name="MainAgentScreenMismatch" xml:space="preserve">
+    <value>La nueva pestaña ya no coincide con la pantalla guardada, así que el agente no tiene acceso. Vuelve a elegir la pantalla guardada.</value>
+  </data>
+  <data name="MainAgentScreenNoAccess" xml:space="preserve">
+    <value>Elegir una pantalla guardada no le da acceso al agente. Ábrela en una pestaña, revisa la pestaña y luego permite que el agente la use.</value>
+  </data>
+  <data name="MainAgentScreenOpenCanceled" xml:space="preserve">
+    <value>Se canceló la apertura de la pantalla guardada. El agente no tiene acceso.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailed" xml:space="preserve">
+    <value>Asura no pudo abrir la pantalla guardada en una pestaña, así que el agente no tiene acceso. Inténtalo de nuevo.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailedWithReason" xml:space="preserve">
+    <value>Asura no pudo abrir la pantalla guardada en una pestaña, así que el agente no tiene acceso. {reason}</value>
+  </data>
+  <data name="MainAgentScreenOpenFirst" xml:space="preserve">
+    <value>Abre la pantalla guardada en una pestaña antes de permitir que el agente la use.</value>
+  </data>
+  <data name="MainAgentScreenOpened" xml:space="preserve">
+    <value>Se abrió “{tab}” con {panels}. Revisa la pestaña y luego permite que el agente la use.</value>
+  </data>
+  <data name="MainAgentScreenOpening" xml:space="preserve">
+    <value>Abriendo “{screen}” en una nueva pestaña. El agente aún no tiene acceso.</value>
+  </data>
+  <data name="MainAgentScreenSelected" xml:space="preserve">
+    <value>Se seleccionó “{screen}”. El agente aún no tiene acceso. Ábrela en una pestaña, revisa la pestaña y luego permite que el agente la use.</value>
+  </data>
+  <data name="MainAgentScreenTabClosed" xml:space="preserve">
+    <value>La pestaña que el agente tenía permiso de usar ya no está abierta. Vuelve a abrir la pantalla guardada y revísala.</value>
+  </data>
+  <data name="MainAgentScreenTabNotVisible" xml:space="preserve">
+    <value>La pestaña que revisaste ya no es la pestaña visible. Vuelve a ella o abre de nuevo la pantalla guardada.</value>
+  </data>
+  <data name="MainAgentScreenUnavailable" xml:space="preserve">
+    <value>Esa pantalla guardada ya no está disponible. Elige otra.</value>
+  </data>
+  <data name="MainAgentTabClosed" xml:space="preserve">
+    <value>Se cerró la pestaña en la que el agente estaba configurado para trabajar. Elige dónde debe trabajar y vuelve a enviar.</value>
+  </data>
+  <data name="MainAgentWaitingForAnswer" xml:space="preserve">
+    <value>Esperando tu respuesta</value>
+  </data>
+  <data name="MainAgentWaitingForApproval" xml:space="preserve">
+    <value>Esperando aprobación</value>
+  </data>
+  <data name="MainAgentWaitingForPermission" xml:space="preserve">
+    <value>Esperando permiso del sistema</value>
+  </data>
+  <data name="MainAgentWorkingInPanel" xml:space="preserve">
+    <value>Agente de IA trabajando en este panel</value>
+  </data>
+  <data name="MainAppearanceAppPreviewActive" xml:space="preserve">
+    <value>Vista previa de la apariencia de la aplicación activa.</value>
+  </data>
+  <data name="MainAppearanceAppRestored" xml:space="preserve">
+    <value>Se restauró la apariencia guardada de la aplicación.</value>
+  </data>
+  <data name="MainAppearanceAppSaved" xml:space="preserve">
+    <value>Se guardó la apariencia de la aplicación.</value>
+  </data>
+  <data name="MainAppearanceAppSavedAutomatically" xml:space="preserve">
+    <value>La apariencia de la aplicación se guardó automáticamente.</value>
+  </data>
+  <data name="MainAppearancePreviewIntro" xml:space="preserve">
+    <value>Obtén una vista previa de los cambios y luego aplica o cancela cada sección por separado.</value>
+  </data>
+  <data name="MainAppearanceSavesAutomatically" xml:space="preserve">
+    <value>La apariencia se guarda automáticamente.</value>
+  </data>
+  <data name="MainAppearanceTerminalPreviewActive" xml:space="preserve">
+    <value>Vista previa de la apariencia de la terminal activa.</value>
+  </data>
+  <data name="MainAppearanceTerminalRestored" xml:space="preserve">
+    <value>Se restauró la apariencia guardada de la terminal.</value>
+  </data>
+  <data name="MainBrowserConnectionNotInCatalog" xml:space="preserve">
+    <value>La conexión del navegador ya no está en el catálogo. Repara la pantalla guardada con una conexión local o SSH.</value>
+  </data>
+  <data name="MainBrowserEngineMissing" xml:space="preserve">
+    <value>Esta compilación de Asura no incluye el motor del navegador. Instala la compilación completa para agregar paneles de navegador.</value>
+  </data>
+  <data name="MainBrowserLinkFailed" xml:space="preserve">
+    <value>El navegador no pudo abrir el enlace. Intenta abrirlo de nuevo.</value>
+  </data>
+  <data name="MainBrowserNeedsLocalOrSsh" xml:space="preserve">
+    <value>Un navegador solo puede usar una conexión local o SSH.</value>
+  </data>
+  <data name="MainBrowserNeedsTab" xml:space="preserve">
+    <value>Abre primero una pestaña y luego agrégale un panel de navegador.</value>
+  </data>
+  <data name="MainBrowserRouteGone" xml:space="preserve">
+    <value>La ruta de navegador que usa esta página ya no está disponible.</value>
+  </data>
+  <data name="MainBrowserRouteNotLocalOrSsh" xml:space="preserve">
+    <value>Esta ruta de navegador no es una conexión local ni SSH.</value>
+  </data>
+  <data name="MainBrowserStartFailedReopen" xml:space="preserve">
+    <value>No se pudo iniciar el navegador. Cierra el panel y vuelve a abrirlo.</value>
+  </data>
+  <data name="MainBrowserStartFailedRestart" xml:space="preserve">
+    <value>No se pudo iniciar el navegador. Reinicia Asura e inténtalo de nuevo.</value>
+  </data>
+  <data name="MainBrowserTitle" xml:space="preserve">
+    <value>Navegador</value>
+  </data>
+  <data name="MainBrowserUnavailable" xml:space="preserve">
+    <value>El navegador integrado no está disponible en esta compilación.</value>
+  </data>
+  <data name="MainBuildLacksDatabase" xml:space="preserve">
+    <value>Esta compilación de Asura no incluye los controladores de base de datos.</value>
+  </data>
+  <data name="MainBuildLacksDocker" xml:space="preserve">
+    <value>Esta compilación de Asura no incluye compatibilidad con Docker.</value>
+  </data>
+  <data name="MainBuildLacksGit" xml:space="preserve">
+    <value>Esta compilación de Asura no incluye compatibilidad con Git.</value>
+  </data>
+  <data name="MainChooseDatabaseConnection" xml:space="preserve">
+    <value>Elige una conexión de base de datos en el selector del panel.</value>
+  </data>
+  <data name="MainChooseIsolatedWorkspace" xml:space="preserve">
+    <value>Elige un espacio de trabajo aislado guardado para recrear su entorno.</value>
+  </data>
+  <data name="MainCloseEditorBeforeSavedTab" xml:space="preserve">
+    <value>Cierra el editor actual antes de agregar una pestaña guardada.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeChangingTabs" xml:space="preserve">
+    <value>Cierra la superposición actual antes de cambiar de pestaña.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeCreatingTab" xml:space="preserve">
+    <value>Cierra la superposición actual antes de crear una pestaña.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeTerminalTab" xml:space="preserve">
+    <value>Cierra la superposición actual antes de crear una pestaña de terminal.</value>
+  </data>
+  <data name="MainCommandNotAvailableHere" xml:space="preserve">
+    <value>No disponible aquí</value>
+  </data>
+  <data name="MainCommandPaletteAction" xml:space="preserve">
+    <value>{shortcut}  Buscar</value>
+  </data>
+  <data name="MainCommandPaletteSettingsAction" xml:space="preserve">
+    <value>{shortcut}  Buscar y comandos</value>
+  </data>
+  <data name="MainConfiguredRoot" xml:space="preserve">
+    <value>Raíz configurada</value>
+  </data>
+  <data name="MainConnectionCannotOpenPanel" xml:space="preserve">
+    <value>“{connection}” no puede abrir {panel}. Elige otra conexión.</value>
+  </data>
+  <data name="MainConnectionCantOpenFiles" xml:space="preserve">
+    <value>Esa conexión no puede abrir un panel de Archivos. Elige una conexión de archivos en el selector del panel.</value>
+  </data>
+  <data name="MainConnectionMissing" xml:space="preserve">
+    <value>Esa conexión ya no existe.</value>
+  </data>
+  <data name="MainConnectionStillStarting" xml:space="preserve">
+    <value>La conexión todavía se está iniciando.</value>
+  </data>
+  <data name="MainConnectionUnavailableOnPlatform" xml:space="preserve">
+    <value>Esa conexión no está disponible en esta plataforma.</value>
+  </data>
+  <data name="MainDatabaseConnectionMissing" xml:space="preserve">
+    <value>Esa conexión de base de datos ya no existe.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailable" xml:space="preserve">
+    <value>Los controladores de base de datos no están disponibles en esta compilación.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailableStatus" xml:space="preserve">
+    <value>Los controladores de base de datos no están disponibles en esta compilación</value>
+  </data>
+  <data name="MainDatabasePanelChangedBeforeSwitch" xml:space="preserve">
+    <value>El panel de base de datos cambió antes de poder cambiar su conexión.</value>
+  </data>
+  <data name="MainDatabasePanelClosed" xml:space="preserve">
+    <value>Ese panel de base de datos ya no está abierto.</value>
+  </data>
+  <data name="MainDatabaseTitle" xml:space="preserve">
+    <value>Base de datos</value>
+  </data>
+  <data name="MainDefaultLocalShell" xml:space="preserve">
+    <value>Shell local predeterminado</value>
+  </data>
+  <data name="MainDefinitionBundleIntro" xml:space="preserve">
+    <value>Las exportaciones incluyen la configuración guardada, pero no las credenciales ni el contenido de la terminal.</value>
+  </data>
+  <data name="MainDockerContainerDetail" xml:space="preserve">
+    <value>Contenedor {container}</value>
+  </data>
+  <data name="MainDockerNeedsLocalOrSsh" xml:space="preserve">
+    <value>Un panel de Docker solo puede usar una conexión local o SSH.</value>
+  </data>
+  <data name="MainDockerPanelClosed" xml:space="preserve">
+    <value>Ese panel de Docker ya no está abierto.</value>
+  </data>
+  <data name="MainDockerPanelConnectionUnavailable" xml:space="preserve">
+    <value>La conexión del panel de Docker ya no está disponible.</value>
+  </data>
+  <data name="MainDockerPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Los paneles de Docker solo pueden usar una conexión local o SSH.</value>
+  </data>
+  <data name="MainDockerUnavailable" xml:space="preserve">
+    <value>La compatibilidad con Docker no está disponible en esta compilación.</value>
+  </data>
+  <data name="MainEnvironmentRecreateCanceled" xml:space="preserve">
+    <value>Se canceló la recreación del entorno del espacio de trabajo.</value>
+  </data>
+  <data name="MainEnvironmentRecreateFailed" xml:space="preserve">
+    <value>Asura no pudo volver a configurar el espacio de trabajo. Cierra el espacio de trabajo y vuelve a abrirlo.</value>
+  </data>
+  <data name="MainFileConnectionMissing" xml:space="preserve">
+    <value>Esa conexión de archivos ya no existe.</value>
+  </data>
+  <data name="MainFileConnectionNotReady" xml:space="preserve">
+    <value>Esa conexión de archivos aún no está lista.</value>
+  </data>
+  <data name="MainFileConnectionsUnavailable" xml:space="preserve">
+    <value>Las conexiones de archivos no están disponibles en esta compilación</value>
+  </data>
+  <data name="MainFilesNeedWorkspaceOrConnection" xml:space="preserve">
+    <value>Abre primero un espacio de trabajo o guarda una conexión.</value>
+  </data>
+  <data name="MainFilesPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>El panel de Archivos cambió antes de poder cambiar su conexión.</value>
+  </data>
+  <data name="MainFilesPanelClosed" xml:space="preserve">
+    <value>Ese panel de Archivos ya no está abierto.</value>
+  </data>
+  <data name="MainFilesPanelNoSession" xml:space="preserve">
+    <value>Este panel de Archivos no tiene ninguna sesión alojada que cerrar.</value>
+  </data>
+  <data name="MainGitHostConnectionMissing" xml:space="preserve">
+    <value>La conexión guardada que usa esta conexión de Git ya no existe. Edita la conexión de Git y vuelve a elegir su conexión SSH.</value>
+  </data>
+  <data name="MainGitNeedsLocalOrSsh" xml:space="preserve">
+    <value>Un panel de Git solo puede usar una conexión local o SSH.</value>
+  </data>
+  <data name="MainGitPanelConnectionUnavailable" xml:space="preserve">
+    <value>La conexión del panel de Git ya no está disponible.</value>
+  </data>
+  <data name="MainGitPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Los paneles de Git solo pueden usar una conexión local o SSH.</value>
+  </data>
+  <data name="MainGitUnavailable" xml:space="preserve">
+    <value>La compatibilidad con Git no está disponible en esta compilación.</value>
+  </data>
+  <data name="MainInvalidStartupLocation" xml:space="preserve">
+    <value>Este panel tiene una ubicación de inicio no válida. Repara la pantalla guardada con una ubicación admitida por su proveedor de archivos.</value>
+  </data>
+  <data name="MainInvalidStartupUrl" xml:space="preserve">
+    <value>Este panel tiene una URL de inicio no válida. Repara la pantalla guardada con una dirección HTTP o HTTPS completa.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpen" xml:space="preserve">
+    <value>El aislamiento del espacio de trabajo cambió mientras estaba abierto. Ciérralo y vuelve a abrirlo para aplicar la nueva configuración de aislamiento.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpening" xml:space="preserve">
+    <value>El aislamiento del espacio de trabajo o los montajes del host cambiaron mientras se abría el espacio de trabajo. Vuelve a abrirlo para usar la configuración guardada.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRecovering" xml:space="preserve">
+    <value>El aislamiento del espacio de trabajo o los montajes del host cambiaron mientras se preparaba la recuperación. Descarta la instantánea de recuperación o restáurala de nuevo con la configuración guardada.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRestoring" xml:space="preserve">
+    <value>El aislamiento del espacio de trabajo o los montajes del host cambiaron mientras se restauraba el espacio de trabajo. Restáuralo de nuevo para usar la configuración guardada.</value>
+  </data>
+  <data name="MainIsolationRestartFailed" xml:space="preserve">
+    <value>Asura no pudo reiniciar el espacio de trabajo para aplicar su nueva configuración de aislamiento. Cierra el espacio de trabajo y vuelve a abrirlo.</value>
+  </data>
+  <data name="MainIsolationServicesUnavailable" xml:space="preserve">
+    <value>Los servicios de aislamiento de espacios de trabajo no están disponibles en esta compilación de la aplicación. No se inició ningún proceso en el host.</value>
+  </data>
+  <data name="MainIsolationUnavailableOnHost" xml:space="preserve">
+    <value>El aislamiento del espacio de trabajo no está disponible en este host.</value>
+  </data>
+  <data name="MainLauncherShortcutSummary" xml:space="preserve">
+    <value>{workspaces} espacios de trabajo   {settings} configuración   {search} buscar</value>
+  </data>
+  <data name="MainLayoutSaveFailed" xml:space="preserve">
+    <value>Asura no pudo guardar la disposición del espacio de trabajo. Inténtalo de nuevo.</value>
+  </data>
+  <data name="MainLocalConnectionMissing" xml:space="preserve">
+    <value>La conexión local ya no existe.</value>
+  </data>
+  <data name="MainLocalSystemWorkspaceName" xml:space="preserve">
+    <value>Sistema local</value>
+  </data>
+  <data name="MainMcpAddMissingCredentials" xml:space="preserve">
+    <value>{count, plural, one {Agrega la credencial que falta.} other {Agrega # credenciales que faltan.}}</value>
+  </data>
+  <data name="MainMcpChangedBeforeTest" xml:space="preserve">
+    <value>El servidor MCP cambió antes de que pudiera iniciarse la prueba.</value>
+  </data>
+  <data name="MainMcpChooseTool" xml:space="preserve">
+    <value>Elige al menos una herramienta antes de habilitar este servidor.</value>
+  </data>
+  <data name="MainMcpCleanupUncertain" xml:space="preserve">
+    <value>Limpieza incierta</value>
+  </data>
+  <data name="MainMcpCleanupUncertainDetail" xml:space="preserve">
+    <value>Es posible que un proceso MCP anterior siga en ejecución. Reinicia Asura antes de volver a intentarlo.</value>
+  </data>
+  <data name="MainMcpCredentialMissing" xml:space="preserve">
+    <value>Falta una credencial</value>
+  </data>
+  <data name="MainMcpDegraded" xml:space="preserve">
+    <value>Degradado</value>
+  </data>
+  <data name="MainMcpEnabledForRuns" xml:space="preserve">
+    <value>Habilitado para nuevas ejecuciones</value>
+  </data>
+  <data name="MainMcpFailed" xml:space="preserve">
+    <value>Fallido</value>
+  </data>
+  <data name="MainMcpHealthy" xml:space="preserve">
+    <value>Saludable</value>
+  </data>
+  <data name="MainMcpLastTestPassed" xml:space="preserve">
+    <value>Última prueba superada</value>
+  </data>
+  <data name="MainMcpNoTools" xml:space="preserve">
+    <value>Sin herramientas habilitadas</value>
+  </data>
+  <data name="MainMcpReady" xml:space="preserve">
+    <value>Listo.</value>
+  </data>
+  <data name="MainMcpReviewSettings" xml:space="preserve">
+    <value>Revisa la configuración de este servidor antes de probarlo o activarlo.</value>
+  </data>
+  <data name="MainMcpStarting" xml:space="preserve">
+    <value>Iniciando</value>
+  </data>
+  <data name="MainMcpStopped" xml:space="preserve">
+    <value>Detenido</value>
+  </data>
+  <data name="MainMcpTestCanceled" xml:space="preserve">
+    <value>Se canceló la prueba del servidor MCP.</value>
+  </data>
+  <data name="MainMcpTestFailed" xml:space="preserve">
+    <value>Asura no pudo terminar de probar el servidor MCP. Inténtalo de nuevo.</value>
+  </data>
+  <data name="MainMcpTestMismatch" xml:space="preserve">
+    <value>El resultado de la prueba no coincidió con la configuración guardada del servidor.</value>
+  </data>
+  <data name="MainMcpTestOnly" xml:space="preserve">
+    <value>Puedes probar este servidor, pero el agente no puede usarlo.</value>
+  </data>
+  <data name="MainMcpTestPassedDetail" xml:space="preserve">
+    <value>Probado: {completed}. Encontradas: {discovered}; {enabled}</value>
+  </data>
+  <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
+    <value>Probado: {completed}. Encontradas: {discovered}; {enabled} No hay herramientas habilitadas para las ejecuciones del agente.</value>
+  </data>
+  <data name="MainMcpTestUnavailable" xml:space="preserve">
+    <value>Prueba no disponible</value>
+  </data>
+  <data name="MainMcpTesting" xml:space="preserve">
+    <value>Probando</value>
+  </data>
+  <data name="MainMcpTestingDetail" xml:space="preserve">
+    <value>Probando la conexión y cargando sus herramientas…</value>
+  </data>
+  <data name="MainMcpTrustedDisabled" xml:space="preserve">
+    <value>De confianza · deshabilitado para ejecuciones</value>
+  </data>
+  <data name="MainMcpUntrusted" xml:space="preserve">
+    <value>No es de confianza</value>
+  </data>
+  <data name="MainMonitoredConnectionNotInCatalog" xml:space="preserve">
+    <value>La conexión que supervisa este panel ya no está en el catálogo. Repara la pantalla guardada con una conexión que siga existiendo o quítala del panel para supervisar el host local.</value>
+  </data>
+  <data name="MainNewWorkspace" xml:space="preserve">
+    <value>Nuevo espacio de trabajo</value>
+  </data>
+  <data name="MainOpenDocker" xml:space="preserve">
+    <value>Abrir Docker</value>
+  </data>
+  <data name="MainOpenFiles" xml:space="preserve">
+    <value>Abrir Archivos</value>
+  </data>
+  <data name="MainOpenGit" xml:space="preserve">
+    <value>Abrir Git</value>
+  </data>
+  <data name="MainOpenKubernetes" xml:space="preserve">
+    <value>Abrir Kubernetes</value>
+  </data>
+  <data name="MainOpenLocalWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Abre un espacio de trabajo con una conexión local antes de crear una pestaña.</value>
+  </data>
+  <data name="MainOpenProcesses" xml:space="preserve">
+    <value>Abrir Procesos</value>
+  </data>
+  <data name="MainOpenStatistics" xml:space="preserve">
+    <value>Abrir Estadísticas</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingBrowser" xml:space="preserve">
+    <value>Abre una pestaña de espacio de trabajo antes de agregar un panel de navegador.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDatabase" xml:space="preserve">
+    <value>Abre una pestaña de espacio de trabajo antes de agregar un panel de base de datos.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDocker" xml:space="preserve">
+    <value>Abre una pestaña de espacio de trabajo antes de agregar un panel de Docker.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingFiles" xml:space="preserve">
+    <value>Abre una pestaña de espacio de trabajo antes de agregar un panel de Archivos.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingGit" xml:space="preserve">
+    <value>Abre una pestaña de espacio de trabajo antes de agregar un panel de Git.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingPanel" xml:space="preserve">
+    <value>Abre una pestaña de espacio de trabajo antes de agregar un panel.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingProcesses" xml:space="preserve">
+    <value>Abre una pestaña de espacio de trabajo antes de agregar un panel de Procesos.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingStatistics" xml:space="preserve">
+    <value>Abre una pestaña de espacio de trabajo antes de agregar un panel de Estadísticas.</value>
+  </data>
+  <data name="MainOpenTabBeforeSplittingPanel" xml:space="preserve">
+    <value>Abre una pestaña de espacio de trabajo antes de dividir un panel.</value>
+  </data>
+  <data name="MainOpenTerminal" xml:space="preserve">
+    <value>Abrir Terminal</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeAddingPanel" xml:space="preserve">
+    <value>Abre un espacio de trabajo antes de agregar un panel.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeConnectionTab" xml:space="preserve">
+    <value>Abre un espacio de trabajo antes de agregar una conexión guardada como pestaña.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Abre un espacio de trabajo antes de crear una pestaña.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeDatabaseTab" xml:space="preserve">
+    <value>Abre un espacio de trabajo antes de abrir una pestaña de base de datos.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectPanel" xml:space="preserve">
+    <value>Abre un espacio de trabajo antes de abrir un objeto en un panel.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectTab" xml:space="preserve">
+    <value>Abre un espacio de trabajo antes de abrir un objeto en una pestaña.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
+    <value>Abre un espacio de trabajo antes de agregar una pantalla guardada como pestaña.</value>
+  </data>
+  <data name="MainPanelCantSwitchConnection" xml:space="preserve">
+    <value>Este tipo de panel no admite el cambio de conexión.</value>
+  </data>
+  <data name="MainPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>El panel cambió antes de que se pudiera cambiar su conexión.</value>
+  </data>
+  <data name="MainPanelClosed" xml:space="preserve">
+    <value>Ese panel ya no está abierto.</value>
+  </data>
+  <data name="MainPanelConnectionUnavailable" xml:space="preserve">
+    <value>Este panel hace referencia a una conexión que no está disponible. Repara la pantalla guardada en Configuración.</value>
+  </data>
+  <data name="MainPanelFallbackTitle" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="MainPanelTypeUnavailableInBuild" xml:space="preserve">
+    <value>Los paneles de {panel} no están disponibles en esta versión de Asura.</value>
+  </data>
+  <data name="MainRecentKindUnsupported" xml:space="preserve">
+    <value>Ese tipo de sesión reciente no se puede volver a abrir aquí.</value>
+  </data>
+  <data name="MainRecentSourceUnavailable" xml:space="preserve">
+    <value>El espacio de trabajo o la pantalla de donde proviene esa sesión ya no existe o no está disponible en este equipo.</value>
+  </data>
+  <data name="MainRecoveredBrowserAddressInvalid" xml:space="preserve">
+    <value>La dirección de navegador recuperada no es válida.</value>
+  </data>
+  <data name="MainRecoveredBrowserConnectionUnavailable" xml:space="preserve">
+    <value>La conexión de navegador recuperada ya no está disponible.</value>
+  </data>
+  <data name="MainRecoveredBrowserProfileUnavailable" xml:space="preserve">
+    <value>El perfil de navegador recuperado no está disponible. {reason}</value>
+  </data>
+  <data name="MainRecoveredDockerUnavailable" xml:space="preserve">
+    <value>La conexión de Docker recuperada ya no está disponible.</value>
+  </data>
+  <data name="MainRecoveredGitUnavailable" xml:space="preserve">
+    <value>La conexión de Git recuperada ya no está disponible.</value>
+  </data>
+  <data name="MainRecoveredLayoutName" xml:space="preserve">
+    <value>Disposición de ejecución recuperada</value>
+  </data>
+  <data name="MainRecoveredMonitorUnavailable" xml:space="preserve">
+    <value>La conexión de supervisión recuperada ya no está disponible.</value>
+  </data>
+  <data name="MainRecoveredPanelTypeUnavailable" xml:space="preserve">
+    <value>Este tipo de panel recuperado no está disponible en la compilación actual.</value>
+  </data>
+  <data name="MainRecoveredTerminalUnavailable" xml:space="preserve">
+    <value>La conexión de terminal recuperada ya no está disponible. Repara o vuelve a crear la conexión y luego vuelve a abrir el panel.</value>
+  </data>
+  <data name="MainRecoveryInvalidTarget" xml:space="preserve">
+    <value>El estado de recuperación contiene un destino no válido.</value>
+  </data>
+  <data name="MainRecoveryReopenFailed" xml:space="preserve">
+    <value>Asura no pudo volver a abrir lo que estaba abierto antes. Vuelve a abrir tus espacios de trabajo desde la barra lateral.</value>
+  </data>
+  <data name="MainRedisUnavailable" xml:space="preserve">
+    <value>La compatibilidad con Redis no está disponible en esta compilación.</value>
+  </data>
+  <data name="MainRestorePreferenceLoadFailed" xml:space="preserve">
+    <value>Asura no pudo cargar la configuración para restaurar ventanas. Compruébala en Configuración.</value>
+  </data>
+  <data name="MainRestorePreferenceSaveFailed" xml:space="preserve">
+    <value>Asura no pudo guardar el ajuste para restaurar ventanas. Inténtalo de nuevo.</value>
+  </data>
+  <data name="MainRestoreReadFailed" xml:space="preserve">
+    <value>Asura no pudo leer lo que estaba abierto antes. Vuelve a abrir tus espacios de trabajo desde la barra lateral.</value>
+  </data>
+  <data name="MainRestoreWindowsFailed" xml:space="preserve">
+    <value>Asura no pudo restaurar tus ventanas anteriores. Vuelve a abrir tus espacios de trabajo desde la barra lateral.</value>
+  </data>
+  <data name="MainRestoringWorkspace" xml:space="preserve">
+    <value>Restaurando paneles y conexiones del espacio de trabajo…</value>
+  </data>
+  <data name="MainRouteMissing" xml:space="preserve">
+    <value>Esa ruta ya no existe.</value>
+  </data>
+  <data name="MainSavedDatabaseConnectionMissing" xml:space="preserve">
+    <value>La conexión de base de datos guardada ya no existe.</value>
+  </data>
+  <data name="MainScreenDefaultDescription" xml:space="preserve">
+    <value>Pantalla reutilizable</value>
+  </data>
+  <data name="MainScreenMissing" xml:space="preserve">
+    <value>Esa pantalla guardada ya no existe.</value>
+  </data>
+  <data name="MainScreenMissingLayout" xml:space="preserve">
+    <value>Falta la disposición</value>
+  </data>
+  <data name="MainSearchConnectionCategory" xml:space="preserve">
+    <value>Conexión · {kind}</value>
+  </data>
+  <data name="MainSearchRecentCategory" xml:space="preserve">
+    <value>Sesión reciente · {kind}</value>
+  </data>
+  <data name="MainSearchScreenCategory" xml:space="preserve">
+    <value>Pantalla guardada · {layout}</value>
+  </data>
+  <data name="MainSelectRunningContainer" xml:space="preserve">
+    <value>Selecciona un contenedor en ejecución antes de abrir un shell.</value>
+  </data>
+  <data name="MainSftpDetail" xml:space="preserve">
+    <value>Conexión SSH {connection} · {root}</value>
+  </data>
+  <data name="MainSshTunnelMissing" xml:space="preserve">
+    <value>Esa conexión de túnel SSH ya no existe.</value>
+  </data>
+  <data name="MainTabMoved" xml:space="preserve">
+    <value>Se movió la pestaña “{tab}” a la posición {position, number} de {count, number}.</value>
+  </data>
+  <data name="MainTerminalAddNeedsLocal" xml:space="preserve">
+    <value>Abre un espacio de trabajo con una conexión local antes de agregar un panel de terminal.</value>
+  </data>
+  <data name="MainTerminalChangedBeforeSwitch" xml:space="preserve">
+    <value>La terminal cambió antes de que se pudiera cambiar su conexión.</value>
+  </data>
+  <data name="MainTerminalPanelClosed" xml:space="preserve">
+    <value>Ese panel de terminal ya no está abierto.</value>
+  </data>
+  <data name="MainTerminalSplitNeedsLocal" xml:space="preserve">
+    <value>Abre un espacio de trabajo con una conexión local antes de dividir un panel de terminal.</value>
+  </data>
+  <data name="MainTerminalTitle" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="MainTunnelPasswordNeedsSave" xml:space="preserve">
+    <value>Las contraseñas de túnel se guardan en {store}. Guarda la conexión para usar un túnel con contraseña.</value>
+  </data>
+  <data name="MainTurnedOffInSettings" xml:space="preserve">
+    <value>Desactivado en Configuración</value>
+  </data>
+  <data name="MainUnavailableOnPlatform" xml:space="preserve">
+    <value>No disponible en esta plataforma</value>
+  </data>
+  <data name="MainUnknownPlatform" xml:space="preserve">
+    <value>Plataforma desconocida</value>
+  </data>
+  <data name="MainUnsupportedEndpoint" xml:space="preserve">
+    <value>Punto de conexión no compatible</value>
+  </data>
+  <data name="MainUnsupportedProvider" xml:space="preserve">
+    <value>Proveedor no compatible</value>
+  </data>
+  <data name="MainValidatedOnConnect" xml:space="preserve">
+    <value>Validado al conectar</value>
+  </data>
+  <data name="MainValidatedOnOpen" xml:space="preserve">
+    <value>Validado al abrir</value>
+  </data>
+  <data name="MainVersion" xml:space="preserve">
+    <value>Versión {version}</value>
+  </data>
+  <data name="MainVersionWithBuild" xml:space="preserve">
+    <value>Versión {version} ({build})</value>
+  </data>
+  <data name="MainWorkspaceBusyRestoreAgain" xml:space="preserve">
+    <value>Este espacio de trabajo ya se está abriendo en esta ventana, o se está guardando su configuración de aislamiento. Espera a que termine esa operación y luego vuelve a restaurar.</value>
+  </data>
+  <data name="MainWorkspaceBusyTryAgain" xml:space="preserve">
+    <value>Este espacio de trabajo ya se está abriendo en esta ventana, o se está guardando su configuración de aislamiento. Espera a que termine esa operación y luego inténtalo de nuevo.</value>
+  </data>
+  <data name="MainWorkspaceConnectionName" xml:space="preserve">
+    <value>Espacio de trabajo</value>
+  </data>
+  <data name="MainWorkspaceEnvironmentName" xml:space="preserve">
+    <value>Entorno del espacio de trabajo</value>
+  </data>
+  <data name="MainWorkspaceMissing" xml:space="preserve">
+    <value>Ese espacio de trabajo ya no existe.</value>
+  </data>
+  <data name="MainWorkspaceNoDescription" xml:space="preserve">
+    <value>Sin descripción</value>
+  </data>
+  <data name="MainWorkspacePanelLimit" xml:space="preserve">
+    <value>{count, plural, one {Un espacio de trabajo puede contener como máximo # panel.} other {Un espacio de trabajo puede contener como máximo # paneles.}}</value>
+  </data>
+  <data name="MainWorkspacePositionUnavailable" xml:space="preserve">
+    <value>La posición {position, number} del espacio de trabajo no está disponible.</value>
+  </data>
+  <data name="MainWorkspaceSettingsChangedWhileOpening" xml:space="preserve">
+    <value>La configuración del espacio de trabajo cambió mientras se abría. Intenta abrirlo de nuevo.</value>
+  </data>
+  <data name="MainWorkspacesMenuName" xml:space="preserve">
+    <value>Espacios de trabajo</value>
+  </data>
+  <data name="MainWslDistributionDetail" xml:space="preserve">
+    <value>Distribución {distribution}</value>
+  </data>
+  <data name="MarkdownCopyLink" xml:space="preserve">
+    <value>Copiar enlace</value>
+  </data>
+  <data name="MarkdownOpenLink" xml:space="preserve">
+    <value>Abrir enlace</value>
+  </data>
+  <data name="McpBindingEnvironment" xml:space="preserve">
+    <value>Entorno</value>
+  </data>
+  <data name="McpBindingHttpHeader" xml:space="preserve">
+    <value>Encabezado HTTP</value>
+  </data>
+  <data name="McpTestButton" xml:space="preserve">
+    <value>Probar</value>
+  </data>
+  <data name="McpTestingButton" xml:space="preserve">
+    <value>Probando…</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>stdio local</value>
+  </data>
+  <data name="McpTransportStreamableHttp" xml:space="preserve">
+    <value>HTTP transmisible</value>
+  </data>
+  <data name="NeedsAttentionCount" xml:space="preserve">
+    <value>{count, plural, one {{name}, # requiere atención} other {{name}, # requieren atención}}</value>
+  </data>
+  <data name="OpenFolderAsFilesDescription" xml:space="preserve">
+    <value>Explorar esta carpeta</value>
+  </data>
+  <data name="OpenFolderAsListName" xml:space="preserve">
+    <value>Abrir la carpeta como</value>
+  </data>
+  <data name="OpenFolderAsNamedTitle" xml:space="preserve">
+    <value>Abrir “{name}” como</value>
+  </data>
+  <data name="OpenFolderAsNotRepository" xml:space="preserve">
+    <value>No está en un repositorio Git</value>
+  </data>
+  <data name="OpenFolderAsRepositoryAt" xml:space="preserve">
+    <value>El repositorio en {path}</value>
+  </data>
+  <data name="OpenFolderAsTerminalDescription" xml:space="preserve">
+    <value>Un shell en esta carpeta</value>
+  </data>
+  <data name="OpenFolderAsTitle" xml:space="preserve">
+    <value>Abrir carpeta como</value>
+  </data>
+  <data name="OpenFolderCreateWorkspace" xml:space="preserve">
+    <value>Crea un espacio de trabajo antes de abrir una carpeta.</value>
+  </data>
+  <data name="OpenFolderMissing" xml:space="preserve">
+    <value>No hay ninguna carpeta en {path}.</value>
+  </data>
+  <data name="OpenFolderNoWorkspace" xml:space="preserve">
+    <value>Abre un espacio de trabajo antes de abrir una carpeta.</value>
+  </data>
+  <data name="OpenFolderNotRepository" xml:space="preserve">
+    <value>{path} no está en un repositorio Git.</value>
+  </data>
+  <data name="PaletteCloseName" xml:space="preserve">
+    <value>Cerrar paleta de comandos</value>
+  </data>
+  <data name="PaletteDimmedResultsHint" xml:space="preserve">
+    <value>Los resultados atenuados no se pueden usar en este momento.</value>
+  </data>
+  <data name="PaletteKeyHint" xml:space="preserve">
+    <value>{choose} para elegir · {open} para abrir · {close} para cerrar</value>
+  </data>
+  <data name="PaletteListName" xml:space="preserve">
+    <value>Comandos y destinos de inicio</value>
+  </data>
+  <data name="PaletteNoMatch" xml:space="preserve">
+    <value>Ningún comando ni destino de inicio coincide con “{query}”.</value>
+  </data>
+  <data name="PaletteNoResults" xml:space="preserve">
+    <value>Sin resultados</value>
+  </data>
+  <data name="PaletteNoResultsName" xml:space="preserve">
+    <value>La búsqueda del lanzador no tiene resultados</value>
+  </data>
+  <data name="PaletteNoTargets" xml:space="preserve">
+    <value>No hay comandos ni destinos de inicio guardados disponibles.</value>
+  </data>
+  <data name="PaletteSearchName" xml:space="preserve">
+    <value>Buscar comandos y destinos de inicio</value>
+  </data>
+  <data name="PaletteSearchWatermark" xml:space="preserve">
+    <value>Buscar comandos, conexiones, pantallas, espacios de trabajo y sesiones</value>
+  </data>
+  <data name="PanelCloseName" xml:space="preserve">
+    <value>Cerrar panel</value>
+  </data>
+  <data name="PanelCollapseMenuItem" xml:space="preserve">
+    <value>Contraer panel</value>
+  </data>
+  <data name="PanelCollapseName" xml:space="preserve">
+    <value>Contraer este panel</value>
+  </data>
+  <data name="PanelCollapseTooltip" xml:space="preserve">
+    <value>Contraer panel</value>
+  </data>
+  <data name="PanelDockBackMenuItem" xml:space="preserve">
+    <value>Devolver al espacio de trabajo</value>
+  </data>
+  <data name="PanelDockBackName" xml:space="preserve">
+    <value>Devolver este panel al espacio de trabajo</value>
+  </data>
+  <data name="PanelDockBackTooltip" xml:space="preserve">
+    <value>Devolver al espacio de trabajo</value>
+  </data>
+  <data name="PanelDockHandleName" xml:space="preserve">
+    <value>Reorganizar panel</value>
+  </data>
+  <data name="PanelDockHandleTooltip" xml:space="preserve">
+    <value>Arrastra para reorganizar</value>
+  </data>
+  <data name="PanelExpandMenuItem" xml:space="preserve">
+    <value>Expandir panel</value>
+  </data>
+  <data name="PanelExpandName" xml:space="preserve">
+    <value>Expandir este panel</value>
+  </data>
+  <data name="PanelMoreActions" xml:space="preserve">
+    <value>Más acciones del panel</value>
+  </data>
+  <data name="PanelMoveChangedMeanwhile" xml:space="preserve">
+    <value>El espacio de trabajo cambió antes de que se pudiera mover el panel. Intenta arrastrarlo de nuevo.</value>
+  </data>
+  <data name="PanelMoveToTabFailed" xml:space="preserve">
+    <value>No se pudo mover el panel a esa pestaña. Inténtalo de nuevo.</value>
+  </data>
+  <data name="PanelPopOutMenuItem" xml:space="preserve">
+    <value>Mover a su propia ventana</value>
+  </data>
+  <data name="PanelPopOutName" xml:space="preserve">
+    <value>Mover este panel a su propia ventana</value>
+  </data>
+  <data name="PanelPopOutTooltip" xml:space="preserve">
+    <value>Mover a su propia ventana</value>
+  </data>
+  <data name="PanelResizeName" xml:space="preserve">
+    <value>Cambiar el tamaño de este panel</value>
+  </data>
+  <data name="PanelRestoreAllMenuItem" xml:space="preserve">
+    <value>Restaurar todos los paneles</value>
+  </data>
+  <data name="PanelRestoreAllName" xml:space="preserve">
+    <value>Restaurar todos los paneles</value>
+  </data>
+  <data name="PanelSplitHorizontalMenuItem" xml:space="preserve">
+    <value>Dividir a izquierda y derecha</value>
+  </data>
+  <data name="PanelSplitHorizontalName" xml:space="preserve">
+    <value>Dividir este panel a izquierda y derecha</value>
+  </data>
+  <data name="PanelSplitHorizontalTooltip" xml:space="preserve">
+    <value>Dividir izquierda/derecha</value>
+  </data>
+  <data name="PanelSplitVerticalMenuItem" xml:space="preserve">
+    <value>Dividir arriba y abajo</value>
+  </data>
+  <data name="PanelSplitVerticalName" xml:space="preserve">
+    <value>Dividir este panel arriba y abajo</value>
+  </data>
+  <data name="PanelSplitVerticalTooltip" xml:space="preserve">
+    <value>Dividir arriba/abajo</value>
+  </data>
+  <data name="PanelTypeBrowser" xml:space="preserve">
+    <value>Navegador</value>
+  </data>
+  <data name="PanelTypeBrowserDescription" xml:space="preserve">
+    <value>Páginas web en un panel junto a tu trabajo</value>
+  </data>
+  <data name="PanelTypeDatabase" xml:space="preserve">
+    <value>Base de datos</value>
+  </data>
+  <data name="PanelTypeDatabaseDescription" xml:space="preserve">
+    <value>Consulta SQLite, PostgreSQL o MySQL</value>
+  </data>
+  <data name="PanelTypeDockerDescription" xml:space="preserve">
+    <value>Contenedores, imágenes, volúmenes y redes</value>
+  </data>
+  <data name="PanelTypeFiles" xml:space="preserve">
+    <value>Archivos</value>
+  </data>
+  <data name="PanelTypeFilesDescription" xml:space="preserve">
+    <value>Explora archivos aquí o en una conexión guardada</value>
+  </data>
+  <data name="PanelTypeGitDescription" xml:space="preserve">
+    <value>Prepara cambios, haz commit y explora el historial</value>
+  </data>
+  <data name="PanelTypeKubernetesDescription" xml:space="preserve">
+    <value>Recursos del clúster, manifiestos y registros de pods</value>
+  </data>
+  <data name="PanelTypeProcesses" xml:space="preserve">
+    <value>Procesos</value>
+  </data>
+  <data name="PanelTypeProcessesDescription" xml:space="preserve">
+    <value>Supervisa los procesos en ejecución en este equipo</value>
+  </data>
+  <data name="PanelTypeStatistics" xml:space="preserve">
+    <value>Estadísticas</value>
+  </data>
+  <data name="PanelTypeStatisticsDescription" xml:space="preserve">
+    <value>Uso en tiempo real de CPU, memoria, disco y red</value>
+  </data>
+  <data name="PanelTypeTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="PanelTypeTerminalDescription" xml:space="preserve">
+    <value>Tu shell predeterminado en este equipo</value>
+  </data>
+  <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
+    <value>Este panel tiene una notificación sin leer</value>
+  </data>
+  <data name="PathFieldChooseFileName" xml:space="preserve">
+    <value>Elegir un archivo</value>
+  </data>
+  <data name="PathFieldChooseFolderName" xml:space="preserve">
+    <value>Elegir una carpeta</value>
+  </data>
+  <data name="PathFieldChooseNamed" xml:space="preserve">
+    <value>Elegir {name}</value>
+  </data>
+  <data name="PathFieldFilePickerTitle" xml:space="preserve">
+    <value>Elegir archivo</value>
+  </data>
+  <data name="PathFieldFolderPickerTitle" xml:space="preserve">
+    <value>Elegir carpeta</value>
+  </data>
+  <data name="PlaceholderPanelCloseName" xml:space="preserve">
+    <value>Cerrar panel nuevo</value>
+  </data>
+  <data name="PlaceholderPanelName" xml:space="preserve">
+    <value>Panel nuevo</value>
+  </data>
+  <data name="PortRequirement" xml:space="preserve">
+    <value>El puerto debe ser un número entre 1 y 65535.</value>
+  </data>
+  <data name="RecentSessionGone" xml:space="preserve">
+    <value>Esa sesión reciente ya no está disponible.</value>
+  </data>
+  <data name="RecoveryAlreadyRemoved" xml:space="preserve">
+    <value>Ya se {subject, select, run {había eliminado la recuperación guardada} other {habían eliminado los datos de recuperación guardados}}.</value>
+  </data>
+  <data name="RecoveryClearAllButton" xml:space="preserve">
+    <value>Borrar todo…</value>
+  </data>
+  <data name="RecoveryClearAllName" xml:space="preserve">
+    <value>Borrar todos los datos anteriores de recuperación tras fallos</value>
+  </data>
+  <data name="RecoveryClearFailed" xml:space="preserve">
+    <value>Asura no pudo borrar {subject, select, run {la recuperación guardada} other {los datos de recuperación guardados}}. Inténtalo de nuevo.</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton" xml:space="preserve">
+    <value>Borrar…</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton2" xml:space="preserve">
+    <value>Borrar instantánea</value>
+  </data>
+  <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
+    <value>{count, plural, one {Se eliminará permanentemente # instantánea de una ejecución anterior.} other {Se eliminarán permanentemente # instantáneas de una ejecución anterior.}}</value>
+  </data>
+  <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
+    <value>¿Borrar esta instantánea de recuperación?</value>
+  </data>
+  <data name="RecoveryClearedReloadFailed" xml:space="preserve">
+    <value>{status} Asura no pudo cargar los detalles sobre los datos de recuperación restantes. Actualiza para intentarlo de nuevo.</value>
+  </data>
+  <data name="RecoveryClearedReloading" xml:space="preserve">
+    <value>{status} Cargando los metadatos de recuperación restantes…</value>
+  </data>
+  <data name="RecoveryClearing" xml:space="preserve">
+    <value>Borrando {subject, select, run {la recuperación guardada} other {los datos de recuperación guardados}}…</value>
+  </data>
+  <data name="RecoveryDescription" xml:space="preserve">
+    <value>Revisa las instantáneas de recuperación de ejecuciones anteriores.</value>
+  </data>
+  <data name="RecoveryEmptyBody" xml:space="preserve">
+    <value>La instantánea propia de esta ejecución está protegida, por lo que no aparece en la lista.</value>
+  </data>
+  <data name="RecoveryEmptyHeading" xml:space="preserve">
+    <value>No hay instantáneas de ejecuciones anteriores</value>
+  </data>
+  <data name="RecoveryFootnote" xml:space="preserve">
+    <value>Asura las conserva para volver a abrir tu trabajo después de un fallo. La instantánea propia de esta ejecución no aparece en la lista.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Datos de recuperación tras fallos</value>
+  </data>
+  <data name="RecoveryInventory" xml:space="preserve">
+    <value>{snapshots, plural, one {# instantánea} other {# instantáneas}} de {runs, plural, one {# ejecución anterior} other {# ejecuciones anteriores}}.</value>
+  </data>
+  <data name="RecoveryInventoryPartial" xml:space="preserve">
+    <value>Mostrando {snapshots, plural, one {# instantánea} other {# instantáneas}} de {runs, plural, one {# ejecución anterior más reciente} other {las # ejecuciones anteriores más recientes}}. También hay ejecuciones de recuperación más antiguas almacenadas.</value>
+  </data>
+  <data name="RecoveryLoadFailed" xml:space="preserve">
+    <value>Asura no pudo cargar los detalles sobre sus datos de recuperación tras fallos. Inténtalo de nuevo.</value>
+  </data>
+  <data name="RecoveryLoadFailedBody" xml:space="preserve">
+    <value>No se eliminó nada. Haz clic en Actualizar para intentarlo de nuevo.</value>
+  </data>
+  <data name="RecoveryLoadFailedHeading" xml:space="preserve">
+    <value>No se pudieron cargar las instantáneas de recuperación</value>
+  </data>
+  <data name="RecoveryLoadingBody" xml:space="preserve">
+    <value>La instantánea propia de esta ejecución permanece protegida mientras se cargan las anteriores.</value>
+  </data>
+  <data name="RecoveryLoadingHeading" xml:space="preserve">
+    <value>Cargando instantáneas de recuperación…</value>
+  </data>
+  <data name="RecoveryLoadingMetadata" xml:space="preserve">
+    <value>Cargando metadatos de recuperación guardados…</value>
+  </data>
+  <data name="RecoveryMetadataUnavailable" xml:space="preserve">
+    <value>Los metadatos de recuperación tras fallos no están disponibles. No se modificó ningún dato de recuperación.</value>
+  </data>
+  <data name="RecoveryNoData" xml:space="preserve">
+    <value>No hay datos guardados de recuperación tras fallos de ejecuciones anteriores.</value>
+  </data>
+  <data name="RecoveryOperationCanceled" xml:space="preserve">
+    <value>Se canceló la operación de datos de recuperación.</value>
+  </data>
+  <data name="RecoveryRefreshName" xml:space="preserve">
+    <value>Actualizar datos de recuperación tras fallos</value>
+  </data>
+  <data name="RecoveryRunClearName" xml:space="preserve">
+    <value>Borrar recuperación guardada {number}</value>
+  </data>
+  <data name="RecoveryRunLastSaved" xml:space="preserve">
+    <value>Último guardado: {date}</value>
+  </data>
+  <data name="RecoveryRunTitle" xml:space="preserve">
+    <value>Recuperación guardada {number}</value>
+  </data>
+  <data name="RecoveryStatusName" xml:space="preserve">
+    <value>Estado de los datos de recuperación tras fallos: {status}</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Directa</value>
+  </data>
+  <data name="RouteKindMissing" xml:space="preserve">
+    <value>Faltante</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteMissingDetail" xml:space="preserve">
+    <value>Quita esta ruta no disponible antes de guardar.</value>
+  </data>
+  <data name="RouteMissingName" xml:space="preserve">
+    <value>Ruta faltante ({id})</value>
+  </data>
+  <data name="RouteOpenVpnSummary" xml:space="preserve">
+    <value>Perfil de OpenVPN de {store}</value>
+  </data>
+  <data name="RouteRemoveMissingFirst" xml:space="preserve">
+    <value>Quita las rutas faltantes y luego elige una ruta disponible antes de guardar.</value>
+  </data>
+  <data name="RouteSummaryDirect" xml:space="preserve">
+    <value>El tráfico se conecta directamente.</value>
+  </data>
+  <data name="RouteSummaryUses" xml:space="preserve">
+    <value>El tráfico usa {name}.</value>
+  </data>
+  <data name="RouteTailscaleSummary" xml:space="preserve">
+    <value>Nodo de salida {node}</value>
+  </data>
+  <data name="RouteWireGuardSummary" xml:space="preserve">
+    <value>Configuración de WireGuard de {store}</value>
+  </data>
+  <data name="RunningInQuickTerminal" xml:space="preserve">
+    <value> en Terminal rápida</value>
+  </data>
+  <data name="RunningInWindows" xml:space="preserve">
+    <value>{count, plural, one { en # ventana} other { en # ventanas}}</value>
+  </data>
+  <data name="RunningInWindowsAndQuickTerminal" xml:space="preserve">
+    <value>{count, plural, one { en # ventana y en Terminal rápida} other { en # ventanas y en Terminal rápida}}</value>
+  </data>
+  <data name="SaveChangesInvalidDetail" xml:space="preserve">
+    <value>Estos cambios aún no se pueden guardar: {problems}</value>
+  </data>
+  <data name="SaveChangesLostDetail" xml:space="preserve">
+    <value>Tus cambios se perderán si no los guardas.</value>
+  </data>
+  <data name="SaveFailureNoPermission" xml:space="preserve">
+    <value>Asura no tiene permiso para guardar ahí. Elige otra carpeta.</value>
+  </data>
+  <data name="SaveFailureUnsupportedLocation" xml:space="preserve">
+    <value>Asura no puede guardar en esa ubicación. Elige una carpeta en este equipo.</value>
+  </data>
+  <data name="SaveFailureWriteFailed" xml:space="preserve">
+    <value>No se pudo escribir el archivo. Comprueba que haya espacio en el disco y vuelve a intentarlo.</value>
+  </data>
+  <data name="SearchFieldClearName" xml:space="preserve">
+    <value>Borrar búsqueda</value>
+  </data>
+  <data name="SessionCloseFailed" xml:space="preserve">
+    <value>No se pudo cerrar una sesión, por lo que sigue abierta. Intenta cerrarla de nuevo.</value>
+  </data>
+  <data name="SessionCloseNeedsConfirmation" xml:space="preserve">
+    <value>Una sesión aún tiene trabajo en ejecución, por lo que no se cerró. Ciérrala de nuevo para confirmar.</value>
+  </data>
+  <data name="SessionsStillRunning" xml:space="preserve">
+    <value>{count, plural, one {# sesión{place} sigue en ejecución.} other {# sesiones{place} siguen en ejecución.}}</value>
+  </data>
+  <data name="ShortcutsDiscardOnClose" xml:space="preserve">
+    <value>Los atajos, el prefijo y las resoluciones de conflictos sin guardar se perderán cuando {closing, select, quit {se cierre Asura} other {se cierre esta ventana}}.</value>
+  </data>
+  <data name="ShortcutsDiscardTitle" xml:space="preserve">
+    <value>¿Descartar los cambios en los atajos de teclado?</value>
+  </data>
+  <data name="SingleInstanceActivationCanceled" xml:space="preserve">
+    <value>Se canceló la activación de la aplicación.</value>
+  </data>
+  <data name="SingleInstanceActivationUnavailable" xml:space="preserve">
+    <value>Otro proceso de Asura todavía tiene abierto tu perfil y no responde. Ciérralo en el Monitor de Actividad y vuelve a intentarlo.</value>
+  </data>
+  <data name="SingleInstanceProfileUnavailable" xml:space="preserve">
+    <value>Asura no pudo abrir la carpeta que contiene tu perfil. Comprueba que su disco esté disponible y vuelve a intentarlo.</value>
+  </data>
+  <data name="SliderRangeHelp" xml:space="preserve">
+    <value>De {start} a {end}</value>
+  </data>
+  <data name="StartupAuditTrailUnavailable" xml:space="preserve">
+    <value>El registro de auditoría del agente local no está disponible o no es válido.</value>
+  </data>
+  <data name="StartupCatalogUnavailable" xml:space="preserve">
+    <value>Las conexiones guardadas y los espacios de trabajo no están disponibles ({code}).</value>
+  </data>
+  <data name="StartupChooseRecoveryTitle" xml:space="preserve">
+    <value>Elige un espacio de trabajo para recuperar</value>
+  </data>
+  <data name="StartupLocalDataUnavailable" xml:space="preserve">
+    <value>Los datos locales de la aplicación no están disponibles ({code}).</value>
+  </data>
+  <data name="StartupLocalVaultUnreadable" xml:space="preserve">
+    <value>Asura no pudo leer este almacén local. Comprueba los archivos del perfil o restáuralos desde una copia de seguridad y luego vuelve a abrir Asura.</value>
+  </data>
+  <data name="StartupOpenFolderFailed" xml:space="preserve">
+    <value>No se pudo iniciar Asura para abrir la carpeta.</value>
+  </data>
+  <data name="StartupOpenRecoveryAutomationName" xml:space="preserve">
+    <value>Abrir un espacio de trabajo de recuperación independiente</value>
+  </data>
+  <data name="StartupOpenRecoveryButton" xml:space="preserve">
+    <value>Abrir espacio de trabajo de recuperación</value>
+  </data>
+  <data name="StartupProfileFailedTitle" xml:space="preserve">
+    <value>Asura no pudo abrir este perfil</value>
+  </data>
+  <data name="StartupProfileKeptDetail" xml:space="preserve">
+    <value>Tu perfil guardado se conserva. Puedes volver a intentarlo o usar un espacio de trabajo de recuperación independiente. El trabajo que hagas allí se guarda por separado.</value>
+  </data>
+  <data name="StartupQuitAutomationName" xml:space="preserve">
+    <value>Salir de Asura</value>
+  </data>
+  <data name="StartupRecoverTitle" xml:space="preserve">
+    <value>Asura necesita recuperarse</value>
+  </data>
+  <data name="StartupRecoveryLaunchFailed" xml:space="preserve">
+    <value>Asura no pudo iniciar otra ventana. Comprueba el espacio disponible en disco y el acceso a la aplicación, y vuelve a intentarlo.</value>
+  </data>
+  <data name="StartupRecoveryWindowQualifier" xml:space="preserve">
+    <value>Espacio de trabajo de recuperación</value>
+  </data>
+  <data name="StartupSavedDataFailed" xml:space="preserve">
+    <value>No se pudieron abrir los datos guardados. Tu perfil se conserva. Vuelve a intentarlo o usa un espacio de trabajo de recuperación independiente.</value>
+  </data>
+  <data name="StartupSelectedWorkspaceFailedDetail" xml:space="preserve">
+    <value>No se pudo abrir el espacio de trabajo seleccionado. Tus datos guardados se conservan.</value>
+  </data>
+  <data name="StartupTryAgainAutomationName" xml:space="preserve">
+    <value>Intentar abrir el perfil guardado de nuevo</value>
+  </data>
+  <data name="StartupWorkspaceFailed" xml:space="preserve">
+    <value>No se pudo abrir el espacio de trabajo. Vuelve a intentarlo o usa un espacio de trabajo de recuperación independiente.</value>
+  </data>
+  <data name="StartupWorkspaceHasSavedData" xml:space="preserve">
+    <value>Este espacio de trabajo ya tiene datos guardados. Restaura su almacén de secretos original o el encabezado del almacén local y luego vuelve a abrir Asura.</value>
+  </data>
+  <data name="StartupWorkspaceStoppedDetail" xml:space="preserve">
+    <value>El espacio de trabajo se detuvo inesperadamente. Tu perfil guardado se conserva.</value>
+  </data>
+  <data name="StateConflict" xml:space="preserve">
+    <value>Conflicto</value>
+  </data>
+  <data name="StateDestructive" xml:space="preserve">
+    <value>Acción destructiva</value>
+  </data>
+  <data name="StateEmpty" xml:space="preserve">
+    <value>Vacío</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="StateNoResults" xml:space="preserve">
+    <value>Sin resultados</value>
+  </data>
+  <data name="StateOffline" xml:space="preserve">
+    <value>Sin conexión</value>
+  </data>
+  <data name="StatePartial" xml:space="preserve">
+    <value>Parcialmente completado</value>
+  </data>
+  <data name="StatePermissionRequired" xml:space="preserve">
+    <value>Se requiere permiso</value>
+  </data>
+  <data name="StateRetry" xml:space="preserve">
+    <value>Reintento disponible</value>
+  </data>
+  <data name="StateStale" xml:space="preserve">
+    <value>Desactualizado</value>
+  </data>
+  <data name="StateUnsupported" xml:space="preserve">
+    <value>No compatible</value>
+  </data>
+  <data name="SwatchPickerOtherColorGenericName" xml:space="preserve">
+    <value>Cualquier otro color</value>
+  </data>
+  <data name="SwatchPickerOtherColorTooltip" xml:space="preserve">
+    <value>Cualquier otro color</value>
+  </data>
+  <data name="SwatchPickerOtherWorkspaceColorName" xml:space="preserve">
+    <value>Cualquier otro color del espacio de trabajo</value>
+  </data>
+  <data name="SwatchPickerSampleColorGenericName" xml:space="preserve">
+    <value>Tomar muestra del color desde la pantalla</value>
+  </data>
+  <data name="SwatchPickerSampleColorTooltip" xml:space="preserve">
+    <value>Tomar muestra de un color desde la pantalla</value>
+  </data>
+  <data name="SwatchPickerSampleWorkspaceColorName" xml:space="preserve">
+    <value>Tomar muestra del color del espacio de trabajo desde la pantalla</value>
+  </data>
+  <data name="TabButtonHelp" xml:space="preserve">
+    <value>Arrastra para reordenar o haz clic con el botón central para cerrar. Abre el menú contextual para cambiar el nombre, cambiar el icono, mover o cerrar la pestaña.</value>
+  </data>
+  <data name="TabCloseButtonHelp" xml:space="preserve">
+    <value>Cierra esta pestaña. Si tiene sesiones en ejecución, pregunta primero.</value>
+  </data>
+  <data name="TabCloseName" xml:space="preserve">
+    <value>Cerrar {title}</value>
+  </data>
+  <data name="TabDragGhostAction" xml:space="preserve">
+    <value>Mover pestaña</value>
+  </data>
+  <data name="TabIconNeedsTabBar" xml:space="preserve">
+    <value>Muestra la barra de pestañas para cambiar el icono de una pestaña.</value>
+  </data>
+  <data name="TabIconTooltip" xml:space="preserve">
+    <value>Haz doble clic para cambiar el icono</value>
+  </data>
+  <data name="TabMenuChangeIcon" xml:space="preserve">
+    <value>Cambiar icono…</value>
+  </data>
+  <data name="TabMenuClose" xml:space="preserve">
+    <value>Cerrar pestaña</value>
+  </data>
+  <data name="TabMenuCloseOthers" xml:space="preserve">
+    <value>Cerrar otras pestañas</value>
+  </data>
+  <data name="TabMenuLastTabHint" xml:space="preserve">
+    <value>Un espacio de trabajo conserva su última pestaña</value>
+  </data>
+  <data name="TabMenuLastTabTooltip" xml:space="preserve">
+    <value>Un espacio de trabajo conserva su última pestaña</value>
+  </data>
+  <data name="TabMenuMoveToNewWindow" xml:space="preserve">
+    <value>Mover a una ventana nueva</value>
+  </data>
+  <data name="TabMenuMoveToWorkspace" xml:space="preserve">
+    <value>Mover al espacio de trabajo</value>
+  </data>
+  <data name="TabMenuNoOtherWorkspaces" xml:space="preserve">
+    <value>No hay otros espacios de trabajo abiertos</value>
+  </data>
+  <data name="TabMenuRename" xml:space="preserve">
+    <value>Cambiar nombre de la pestaña…</value>
+  </data>
+  <data name="TabMoveFailed" xml:space="preserve">
+    <value>No se pudo mover la pestaña allí. Inténtalo de nuevo.</value>
+  </data>
+  <data name="TabMoveToNewWindowFailed" xml:space="preserve">
+    <value>Asura no pudo mover la pestaña a una ventana nueva. Inténtalo de nuevo.</value>
+  </data>
+  <data name="TabNameEditorName" xml:space="preserve">
+    <value>Nombre de la pestaña</value>
+  </data>
+  <data name="TabStripOpenTabsName" xml:space="preserve">
+    <value>Pestañas abiertas</value>
+  </data>
+  <data name="TabStripShowAllTabs" xml:space="preserve">
+    <value>Mostrar todas las pestañas</value>
+  </data>
+  <data name="TabStripTabsName" xml:space="preserve">
+    <value>Pestañas</value>
+  </data>
+  <data name="TerminalTranslucencyEnabled" xml:space="preserve">
+    <value>Deja que el material de la ventana se vea a través de las terminales, con la opacidad de fondo.</value>
+  </data>
+  <data name="TerminalTranslucencyHighContrast" xml:space="preserve">
+    <value>No disponible mientras Aumentar contraste esté activado.</value>
+  </data>
+  <data name="TerminalTranslucencyNotRequested" xml:space="preserve">
+    <value>No disponible mientras la translucidez de la ventana esté desactivada.</value>
+  </data>
+  <data name="TerminalTranslucencyReducedTransparency" xml:space="preserve">
+    <value>No disponible mientras Reducir transparencia esté activado.</value>
+  </data>
+  <data name="TerminalTranslucencyUnsupported" xml:space="preserve">
+    <value>No disponible porque este sistema no admite la translucidez de ventanas.</value>
+  </data>
+  <data name="WorkspaceCardAgentActive" xml:space="preserve">
+    <value>Agente de IA activo en este espacio de trabajo</value>
+  </data>
+  <data name="WorkspaceCardIsolationEnabled" xml:space="preserve">
+    <value>Aislamiento del espacio de trabajo habilitado</value>
+  </data>
+  <data name="WorkspaceCardOpenName" xml:space="preserve">
+    <value>Abrir este espacio de trabajo</value>
+  </data>
+  <data name="WorkspaceCardSaveLayout" xml:space="preserve">
+    <value>Guardar disposición del espacio de trabajo</value>
+  </data>
+  <data name="WorkspaceCardTerminateName" xml:space="preserve">
+    <value>Finalizar este espacio de trabajo</value>
+  </data>
+  <data name="WorkspaceCardTerminateTooltip" xml:space="preserve">
+    <value>Finaliza este espacio de trabajo y todo lo que se ejecuta en él</value>
+  </data>
+  <data name="WorkspaceDiscardChangesMessage" xml:space="preserve">
+    <value>Se perderán el orden del espacio de trabajo, las pestañas, los paneles y la configuración de inicio sin guardar.</value>
+  </data>
+  <data name="WorkspaceDiscardChangesTitle" xml:space="preserve">
+    <value>¿Descartar los cambios del espacio de trabajo?</value>
+  </data>
+  <data name="WorkspaceDiscardInvalidChanges" xml:space="preserve">
+    <value>Estos cambios aún no se pueden guardar y, al cambiar de espacio de trabajo, se pierden.\n\n{problems}</value>
+  </data>
+  <data name="WorkspaceDiscardOnClose" xml:space="preserve">
+    <value>Se perderán el orden del espacio de trabajo, las pestañas, los paneles y la configuración de inicio sin guardar cuando {closing, select, quit {se cierre Asura} other {se cierre esta ventana}}.</value>
+  </data>
+  <data name="WorkspaceIsolationChangeCanceled" xml:space="preserve">
+    <value>Se canceló el cambio de aislamiento del espacio de trabajo.</value>
+  </data>
+  <data name="WorkspaceSaveBeforeRecreate" xml:space="preserve">
+    <value>Guarda los cambios del espacio de trabajo antes de volver a crear su entorno.</value>
+  </data>
+  <data name="WorkspaceStartCancelName" xml:space="preserve">
+    <value>Cancelar el inicio del espacio de trabajo</value>
+  </data>
+</root>

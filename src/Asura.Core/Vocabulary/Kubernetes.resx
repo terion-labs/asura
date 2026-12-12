@@ -112,7 +112,7 @@
     <comment>Confirm button before an operation is reviewed.</comment>
   </data>
   <data name="ConflictError" xml:space="preserve">
-    <value>The resource changed on the cluster after you loaded it. Refresh, review it again, then try again.</value>
+    <value>The resource changed on the cluster after you loaded it. Refresh, review it, and try again.</value>
   </data>
   <data name="ConnectBody" xml:space="preserve">
     <value>Choose a saved connection from the connection menu, or add an explicit kubeconfig context. Your current kubectl context stays unchanged.</value>
@@ -127,7 +127,7 @@
     <value>Asura couldn’t reach the cluster. Check the workspace’s network connection and the cluster’s address, then refresh.</value>
   </data>
   <data name="ConnectionFieldsInvalid" xml:space="preserve">
-    <value>Enter a name, kubeconfig path, explicit context and valid namespace.</value>
+    <value>Enter a name, kubeconfig path, explicit context, and valid namespace.</value>
     <comment>Validation message of the connection editor.</comment>
   </data>
   <data name="ConnectionGone" xml:space="preserve">
@@ -182,7 +182,7 @@
   </data>
   <data name="CredentialCommandDetails" xml:space="preserve">
     <value>{command}
-Environment names: {names}
+Environment variable names: {names}
 Fingerprint: {fingerprint}</value>
     <comment>Connection editor; command is the credential command line, names a comma-separated list of environment variable names, fingerprint a hash.</comment>
   </data>
@@ -263,7 +263,7 @@ Fingerprint: {fingerprint}</value>
     <comment>Pod state in the drain preview.</comment>
   </data>
   <data name="DrainBlocked" xml:space="preserve">
-    <value>Drain didn’t start: some pods block it.</value>
+    <value>Drain didn't start: some pods are blocking it.</value>
   </data>
   <data name="DrainCompleted" xml:space="preserve">
     <value>Drain complete. Every pod was evicted or skipped.</value>
@@ -277,13 +277,13 @@ Fingerprint: {fingerprint}</value>
     <comment>Confirm button for the reviewed node operation.</comment>
   </data>
   <data name="DrainNotDispatched" xml:space="preserve">
-    <value>Drain didn’t start: the node couldn’t be cordoned.</value>
+    <value>Drain didn't start: couldn't cordon the node.</value>
   </data>
   <data name="DrainOutcomeUnknown" xml:space="preserve">
     <value>Drain outcome unknown. Inspect the node before retrying.</value>
   </data>
   <data name="DrainPartial" xml:space="preserve">
-    <value>Drain stopped partway. Review each pod below before another operation.</value>
+    <value>Drain stopped partway. Review each pod below before starting another operation.</value>
   </data>
   <data name="DrainPodBlocked" xml:space="preserve">
     <value>Blocked</value>
@@ -370,7 +370,7 @@ Fingerprint: {fingerprint}</value>
     <comment>Drain result followed by why it failed; reason starts in lowercase.</comment>
   </data>
   <data name="DrainReviewed" xml:space="preserve">
-    <value>Drain {node}. Preview expires {time}. Drain cordons the node and evicts pods; it can complete partially and respects disruption budgets.</value>
+    <value>Drain {node}. Preview expires at {time}. Drain cordons the node and evicts pods; it can complete partially and respects disruption budgets.</value>
     <comment>node is context/node name; time is when the preview expires, such as 14:05.</comment>
   </data>
   <data name="DrainSkipCompleted" xml:space="preserve">
@@ -474,7 +474,7 @@ Fingerprint: {fingerprint}</value>
     <value>Showing the first 100 related events.</value>
   </data>
   <data name="EventsForbidden" xml:space="preserve">
-    <value>Permission to read events is required for this namespace.</value>
+    <value>You don't have permission to read events in this namespace.</value>
   </data>
   <data name="EventsHeading" xml:space="preserve">
     <value>Events</value>
@@ -579,7 +579,7 @@ Fingerprint: {fingerprint}</value>
     <comment>Placeholder of the database name field.</comment>
   </data>
   <data name="ForwardDestinationInvalid" xml:space="preserve">
-    <value>Choose a concrete Service destination or enter a pod port between 1 and 65535.</value>
+    <value>Choose a specific Service destination or enter a pod port between 1 and 65535.</value>
   </data>
   <data name="ForwardForbiddenError" xml:space="preserve">
     <value>The forward stopped because the cluster denied access to the pod. Check your permissions, then start it again.</value>
@@ -605,7 +605,7 @@ Fingerprint: {fingerprint}</value>
     <comment>Port forward state.</comment>
   </data>
   <data name="ForwardStatusEnded" xml:space="preserve">
-    <value>Forward connection ended.</value>
+    <value>Forward connection ended</value>
     <comment>Port forward state.</comment>
   </data>
   <data name="ForwardStatusStopped" xml:space="preserve">
@@ -622,7 +622,7 @@ Fingerprint: {fingerprint}</value>
     <value>Forwarded database username</value>
   </data>
   <data name="ForwardedDatabaseTitle" xml:space="preserve">
-    <value>Forwarded database</value>
+    <value>Forwarded Database</value>
     <comment>Title of a database panel opened through a port forward.</comment>
   </data>
   <data name="GroupAccessControl" xml:space="preserve">
@@ -710,7 +710,7 @@ Fingerprint: {fingerprint}</value>
     <value>The Helm change wasn’t sent to the cluster. Review it again to retry.</value>
   </data>
   <data name="HelmOutcomeUnknown" xml:space="preserve">
-    <value>Helm outcome unknown. Reload release history before any retry.</value>
+    <value>Helm outcome unknown. Reload release history before retrying.</value>
   </data>
   <data name="HelmReleaseCount" xml:space="preserve">
     <value>{count, plural, =0 {No Helm releases} one {# Helm release} other {# Helm releases}}</value>
@@ -729,7 +729,7 @@ Fingerprint: {fingerprint}</value>
     <comment>Helm change review; chart is an OCI chart reference, version a chart version, revision a number.</comment>
   </data>
   <data name="HelmReviewFooter" xml:space="preserve">
-    <value>{hooks} · {values} · Expires {time}. Helm checks the revision before dispatch; concurrent release changes can still race.</value>
+    <value>{hooks} · {values} · Expires {time}. Helm checks the revision before sending; concurrent release changes can still race.</value>
     <comment>Last line of the Helm change review; hooks and values are short phrases such as Hooks run and Current values kept; time is when the review expires.</comment>
   </data>
   <data name="HelmReviewHeader" xml:space="preserve">
@@ -817,7 +817,7 @@ Fingerprint: {fingerprint}</value>
     <value>Credential executable trust must be a SHA-256 fingerprint.</value>
   </data>
   <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
-    <value>A Kubernetes profile requires an identity, name and explicit context.</value>
+    <value>A Kubernetes profile requires an identity, name, and explicit context.</value>
   </data>
   <data name="KubernetesProfileValidationKubeconfigPath" xml:space="preserve">
     <value>The linked kubeconfig path is invalid.</value>
@@ -946,7 +946,7 @@ Fingerprint: {fingerprint}</value>
     <value>Metrics request canceled or timed out.</value>
   </data>
   <data name="MetricsForbidden" xml:space="preserve">
-    <value>Metrics access denied. Resource browsing remains available.</value>
+    <value>Metrics access denied. Resource browsing still works.</value>
   </data>
   <data name="MetricsForbiddenError" xml:space="preserve">
     <value>You don’t have permission to read resource usage. Resource browsing still works.</value>
@@ -986,10 +986,10 @@ Fingerprint: {fingerprint}</value>
     <value>Server dry run succeeded. Apply sends these exact edits to this context.</value>
   </data>
   <data name="MutationNotDispatched" xml:space="preserve">
-    <value>The change wasn't dispatched. Review the error and retry.</value>
+    <value>The change wasn't sent. Review the error and try again.</value>
   </data>
   <data name="MutationOutcomeUnknown" xml:space="preserve">
-    <value>The connection ended after dispatch. Check the resource before making another change.</value>
+    <value>The connection ended after the change was sent. Check the resource before making another change.</value>
   </data>
   <data name="MutationStatusInitial" xml:space="preserve">
     <value>Edit YAML or JSON. Review the server dry run before applying.</value>
@@ -1032,7 +1032,7 @@ Fingerprint: {fingerprint}</value>
     <comment>Property label; resource is a Kubernetes resource name such as cpu or memory, kept as is.</comment>
   </data>
   <data name="NodeChangeInputError" xml:space="preserve">
-    <value>Asura can’t prepare this node change. Refresh, select the node again, then review the change again.</value>
+    <value>Asura can't prepare this node change. Refresh, select the node, and review the change again.</value>
   </data>
   <data name="NodeChangeNotSent" xml:space="preserve">
     <value>The change wasn't sent. Review it again to retry.</value>
@@ -1128,10 +1128,10 @@ Fingerprint: {fingerprint}</value>
     <value>Operation completed. Refresh to inspect the current resource.</value>
   </data>
   <data name="OperationNotDispatched" xml:space="preserve">
-    <value>The operation wasn't dispatched.</value>
+    <value>The operation wasn't sent.</value>
   </data>
   <data name="OperationOutcomeUnknown" xml:space="preserve">
-    <value>Connection ended after dispatch. Inspect the resource before trying another operation.</value>
+    <value>The connection ended after the operation was sent. Inspect the resource before trying another operation.</value>
   </data>
   <data name="OperationReviewFailed" xml:space="preserve">
     <value>Asura couldn't prepare a review of this change, so it can't be confirmed. Try again.</value>
@@ -1413,10 +1413,10 @@ Fingerprint: {fingerprint}</value>
     <value>This resource API isn't available in the current cluster.</value>
   </data>
   <data name="ResourceChangeInputError" xml:space="preserve">
-    <value>Asura can’t prepare this change for the selected resource. Refresh, select the resource again, then try again.</value>
+    <value>Asura can't prepare this change for the selected resource. Refresh, select the resource, and try again.</value>
   </data>
   <data name="ResourceChangedDraftKept" xml:space="preserve">
-    <value>The resource changed on the server. Your draft retains its original version; copy it if needed, then discard edits to load the current resource.</value>
+    <value>The resource changed on the server. Your draft still has its original version; copy it if needed, then discard your edits to load the current resource.</value>
   </data>
   <data name="ResourceCount" xml:space="preserve">
     <value>{count, plural, =0 {No resources} one {# resource} other {# resources}}</value>
@@ -1634,7 +1634,7 @@ Fingerprint: {fingerprint}</value>
     <value>Review Scale</value>
   </data>
   <data name="ReviewStatusChanged" xml:space="preserve">
-    <value>Configuration changed. Review its endpoint, TLS settings and credential sources before connecting.</value>
+    <value>Configuration changed. Review its endpoint, TLS settings, and credential sources before connecting.</value>
   </data>
   <data name="ReviewStatusContextsFound" xml:space="preserve">
     <value>{count, plural, =0 {No contexts found} one {# context found} other {# contexts found}}. Reviewing doesn't run credential commands or connect.</value>
@@ -1697,7 +1697,7 @@ Fingerprint: {fingerprint}</value>
     <value>Select a resource to inspect it.</value>
   </data>
   <data name="SelectedResourceDeleted" xml:space="preserve">
-    <value>The selected resource was deleted. Your manifest draft is retained for copying.</value>
+    <value>The selected resource was deleted. Your manifest draft is kept so you can copy it.</value>
   </data>
   <data name="ServerUnavailableError" xml:space="preserve">
     <value>The cluster’s API server didn’t respond. Check that the cluster is running, then refresh.</value>
@@ -1765,7 +1765,7 @@ Fingerprint: {fingerprint}</value>
     <comment>Tooltip; owner is the owning resource as written by Kubernetes, such as ReplicaSet/web-7d9f.</comment>
   </data>
   <data name="SomeKindsUnlisted" xml:space="preserve">
-    <value>Asura couldn't list some kinds of resources. The ones it could list are shown.</value>
+    <value>Asura couldn't list some resource kinds. Showing the available ones.</value>
   </data>
   <data name="StartForward" xml:space="preserve">
     <value>Start Forward</value>
@@ -1791,7 +1791,7 @@ Fingerprint: {fingerprint}</value>
     <comment>Status line of the Kubernetes panel.</comment>
   </data>
   <data name="StatusConnectingTo" xml:space="preserve">
-    <value>Connecting to {context}</value>
+    <value>Connecting to {context}…</value>
     <comment>Panel header state; context is the kubeconfig context name.</comment>
   </data>
   <data name="StatusLoadingKind" xml:space="preserve">

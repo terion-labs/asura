@@ -1,0 +1,3139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutComponentChromium" xml:space="preserve">
+    <value>Medfølgende indlejret Chromium-runtime</value>
+  </data>
+  <data name="AboutComponentChromiumBinding" xml:space="preserve">
+    <value>Avalonia off-screen-binding til Chromium</value>
+  </data>
+  <data name="AboutComponentDesktopUi" xml:space="preserve">
+    <value>Tværplatform-skrivebordsgrænseflade</value>
+  </data>
+  <data name="AboutComponentIcons" xml:space="preserve">
+    <value>Grænsefladeikoner</value>
+  </data>
+  <data name="AboutComponentRuntime" xml:space="preserve">
+    <value>Administreret runtime</value>
+  </data>
+  <data name="AboutComponentSsh" xml:space="preserve">
+    <value>SSH- og SFTP-forbindelse</value>
+  </data>
+  <data name="AboutComponentStorage" xml:space="preserve">
+    <value>Krypteret lokal vedvarende lagring</value>
+  </data>
+  <data name="AboutComponentTerminal" xml:space="preserve">
+    <value>Indbygget terminalrendering og shell-integration</value>
+  </data>
+  <data name="ActivePanelNotTerminal" xml:space="preserve">
+    <value>Det aktive panel modtager ikke terminalinput.</value>
+  </data>
+  <data name="ActivePanelNotTerminalShort" xml:space="preserve">
+    <value>Det aktive panel er ikke en terminal.</value>
+  </data>
+  <data name="AddPanelNoTab" xml:space="preserve">
+    <value>Åbn en fane i arbejdsområdet, før du tilføjer et panel.</value>
+  </data>
+  <data name="AppMenuQuit" xml:space="preserve">
+    <value>Afslut {app}</value>
+  </data>
+  <data name="AppearanceMaterialWithTerminal" xml:space="preserve">
+    <value>{status}, gennemsigtig terminal</value>
+  </data>
+  <data name="BrowserRecoveryName" xml:space="preserve">
+    <value>Browsergendannelse</value>
+  </data>
+  <data name="BundleExportLocalOnly" xml:space="preserve">
+    <value>Vælg en placering på denne computer for at gemme eksporten.</value>
+  </data>
+  <data name="BundleExportPickerTitle" xml:space="preserve">
+    <value>Eksporter Asura-opsætning</value>
+  </data>
+  <data name="BundleImportLocalOnly" xml:space="preserve">
+    <value>Vælg en fil på denne computer at importere.</value>
+  </data>
+  <data name="BundleImportPickerTitle" xml:space="preserve">
+    <value>Importer Asura-opsætning</value>
+  </data>
+  <data name="BundlePickerFileType" xml:space="preserve">
+    <value>Asura-opsætning</value>
+  </data>
+  <data name="CatalogDeleteConflict" xml:space="preserve">
+    <value>Det blev ændret et andet sted, før det kunne slettes. Åbn det igen, og prøv på ny.</value>
+  </data>
+  <data name="CatalogItemGone" xml:space="preserve">
+    <value>Dette element findes ikke længere.</value>
+  </data>
+  <data name="CatalogItemUndeletable" xml:space="preserve">
+    <value>Dette element kan ikke slettes.</value>
+  </data>
+  <data name="CatalogNameTaken" xml:space="preserve">
+    <value>Der findes allerede noget med dette navn. Vælg et andet navn.</value>
+  </data>
+  <data name="CatalogSaveConflict" xml:space="preserve">
+    <value>Det blev ændret et andet sted, før det kunne gemmes. Åbn det igen, og prøv på ny.</value>
+  </data>
+  <data name="CensusNothingRunning" xml:space="preserve">
+    <value>Intet kører.</value>
+  </data>
+  <data name="CensusQuitEnds" xml:space="preserve">
+    <value>{coverage, select, partial {Andre kunne ikke kontrolleres. } other {}}Hvis du afslutter, stoppes {target, select, it {den} other {de}}.</value>
+  </data>
+  <data name="CensusUnconfirmed" xml:space="preserve">
+    <value>Asura kunne ikke bekræfte, at alle sessioner er inaktive. Hvis du afslutter, stoppes alle, der stadig kører.</value>
+  </data>
+  <data name="ChartLatest" xml:space="preserve">
+    <value>Seneste {value}</value>
+  </data>
+  <data name="ChartNoSample" xml:space="preserve">
+    <value>Ingen måling</value>
+  </data>
+  <data name="ChartNoSamples" xml:space="preserve">
+    <value>Ingen målinger endnu</value>
+  </data>
+  <data name="ChartReadoutAgo" xml:space="preserve">
+    <value>{value} · {age}</value>
+  </data>
+  <data name="ChartReadoutNow" xml:space="preserve">
+    <value>{value} · nu</value>
+  </data>
+  <data name="ChartScaleHelp" xml:space="preserve">
+    <value>Skala fra 0 til {ceiling}</value>
+  </data>
+  <data name="ChartSummary" xml:space="preserve">
+    <value>Seneste {latest}, laveste {lowest}, højeste {highest}, {trend, select, rising {stigende} falling {faldende} other {stabil}}</value>
+  </data>
+  <data name="CliInstallFailedReason" xml:space="preserve">
+    <value>Kunne ikke installere kommandolinjeværktøjet: {reason}</value>
+  </data>
+  <data name="CliInstallFailedTitle" xml:space="preserve">
+    <value>Kunne ikke installere kommandolinjeværktøjet</value>
+  </data>
+  <data name="CliInstallMacOnly" xml:space="preserve">
+    <value>Kommandolinjeværktøjet kan kun installeres fra Asura-appen på en Mac.</value>
+  </data>
+  <data name="CliInstallNeedsAdministrator" xml:space="preserve">
+    <value>Kommandolinjeværktøjet blev ikke installeret. Administratortilladelse er nødvendig for at skrive til /usr/local/bin.</value>
+  </data>
+  <data name="CliInstalledDetail" xml:space="preserve">
+    <value>Kør “{command}” i en terminal for at åbne en mappe i Asura som en terminal dér, eller tilføj “{filesOption}” eller “{gitOption}”.</value>
+  </data>
+  <data name="CliInstalledTitle" xml:space="preserve">
+    <value>Kommandolinjeværktøj installeret</value>
+  </data>
+  <data name="CloseConfirmationSaveFailed" xml:space="preserve">
+    <value>Asura kunne ikke gemme den indstilling, så appen bliver ved med at spørge før lukning.</value>
+  </data>
+  <data name="CloseFailedDeadline" xml:space="preserve">
+    <value>En session lukkede ikke i tide, så den er stadig åben. Prøv at lukke den igen.</value>
+  </data>
+  <data name="CloseFailedSessions" xml:space="preserve">
+    <value>Asura kunne ikke lukke sessionerne, så de er stadig åbne. Prøv at lukke dem igen.</value>
+  </data>
+  <data name="CloseFailedUnconfirmed" xml:space="preserve">
+    <value>Asura kunne ikke bekræfte, at alle sessioner blev lukket. Prøv at lukke igen.</value>
+  </data>
+  <data name="CloseNeedsConfirmation" xml:space="preserve">
+    <value>En session kræver stadig din bekræftelse, før den kan lukkes.</value>
+  </data>
+  <data name="ClosedTabNone" xml:space="preserve">
+    <value>Der er ingen lukket fane at genåbne i dette arbejdsområde.</value>
+  </data>
+  <data name="CodeEditorSqlDiagnosticsName" xml:space="preserve">
+    <value>SQL-diagnostik</value>
+  </data>
+  <data name="CommandCannotRunHere" xml:space="preserve">
+    <value>“{command}” kan ikke køre herfra.</value>
+  </data>
+  <data name="CommandCategoryAgent" xml:space="preserve">
+    <value>Agent</value>
+  </data>
+  <data name="CommandCategoryApplication" xml:space="preserve">
+    <value>Program</value>
+  </data>
+  <data name="CommandCategoryBrowser" xml:space="preserve">
+    <value>Browser</value>
+  </data>
+  <data name="CommandCategoryDatabase" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="CommandCategoryDocker" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="CommandCategoryEdit" xml:space="preserve">
+    <value>Rediger</value>
+  </data>
+  <data name="CommandCategoryFiles" xml:space="preserve">
+    <value>Filer</value>
+  </data>
+  <data name="CommandCategoryGit" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="CommandCategoryHelp" xml:space="preserve">
+    <value>Hjælp</value>
+  </data>
+  <data name="CommandCategoryKubernetes" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="CommandCategoryPanels" xml:space="preserve">
+    <value>Paneler</value>
+  </data>
+  <data name="CommandCategoryProcesses" xml:space="preserve">
+    <value>Processer</value>
+  </data>
+  <data name="CommandCategoryRedis" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="CommandCategoryTabs" xml:space="preserve">
+    <value>Faner</value>
+  </data>
+  <data name="CommandCategoryTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="CommandCategoryView" xml:space="preserve">
+    <value>Vis</value>
+  </data>
+  <data name="CommandCategoryWindow" xml:space="preserve">
+    <value>Vindue</value>
+  </data>
+  <data name="CommandCategoryWorkspaces" xml:space="preserve">
+    <value>Arbejdsområder</value>
+  </data>
+  <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
+    <value>Panelets fokusretning understøttes ikke.</value>
+  </data>
+  <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>Positionen for åbent arbejdsområde skal være mellem 0 og 8.</value>
+  </data>
+  <data name="CommandResourceUnavailable" xml:space="preserve">
+    <value>Asura kunne ikke fuldføre kommandoen, fordi en påkrævet fil eller session ikke var tilgængelig. Prøv igen.</value>
+  </data>
+  <data name="CommandSplitOrientationUnsupported" xml:space="preserve">
+    <value>Opdelingsretningen understøttes ikke.</value>
+  </data>
+  <data name="CommandTabNotOpen" xml:space="preserve">
+    <value>Faneposition {position} er ikke åben.</value>
+  </data>
+  <data name="CommandTabPositionOutOfRange" xml:space="preserve">
+    <value>Fanepositionen skal være mellem 0 og 9.</value>
+  </data>
+  <data name="CommandUnavailable" xml:space="preserve">
+    <value>Den kommando er utilgængelig.</value>
+  </data>
+  <data name="CommandUnavailableHere" xml:space="preserve">
+    <value>“{command}” er ikke tilgængelig her.</value>
+  </data>
+  <data name="CommandUnknown" xml:space="preserve">
+    <value>Asura har ikke den kommando.</value>
+  </data>
+  <data name="CommandWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>Arbejdsområdets position skal være mellem 0 og 8.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Bekræft sletning af agentsamtale</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteButton" xml:space="preserve">
+    <value>Slet samtale</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteDetail" xml:space="preserve">
+    <value>“{title}” og dens aktivitetsregistrering bliver slettet.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteHeading" xml:space="preserve">
+    <value>Slet denne samtale?</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteNotice" xml:space="preserve">
+    <value>En samtale kan ikke slettes, mens den kører. Asura kan ikke fortryde sletningen.</value>
+  </data>
+  <data name="ConfirmAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Bekræft ændring af opbevaring for agenthistorik</value>
+  </data>
+  <data name="ConfirmAgentRetentionHeading" xml:space="preserve">
+    <value>Anvend og beskær agenthistorik?</value>
+  </data>
+  <data name="ConfirmAgentRetentionNotice" xml:space="preserve">
+    <value>Gemte samtaler og deres aktivitetsregistreringer uden for den nye grænse fjernes med det samme. Den igangværende kørsel beholdes. Eksporter indeholder aldrig prompter eller værktøjsindhold.</value>
+  </data>
+  <data name="ConfirmAgentTabAccessibleName" xml:space="preserve">
+    <value>Tillad agenten at bruge denne åbne fane</value>
+  </data>
+  <data name="ConfirmAgentTabButton" xml:space="preserve">
+    <value>Tillad denne fane</value>
+  </data>
+  <data name="ConfirmAgentTabDetail" xml:space="preserve">
+    <value>Denne åbne fane har {panels} i “{workspace}”. Den blev åbnet fra den gemte skærm “{screen}” (version {version}).</value>
+  </data>
+  <data name="ConfirmAgentTabHeading" xml:space="preserve">
+    <value>Vil du lade agenten bruge fanen “{tab}”?</value>
+  </data>
+  <data name="ConfirmAgentTabNotice" xml:space="preserve">
+    <value>Kun denne åbne fane er tilladt. Den gemte skærm giver ikke tilladelse i sig selv, og senere redigeringer af den kan ikke pege denne tilladelse mod en anden fane.</value>
+  </data>
+  <data name="ConfirmApplyAndPruneButton" xml:space="preserve">
+    <value>Anvend og beskær</value>
+  </data>
+  <data name="ConfirmCancelAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Annuller sletning af agentsamtale</value>
+  </data>
+  <data name="ConfirmCancelAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Annuller ændring af opbevaring for agenthistorik</value>
+  </data>
+  <data name="ConfirmCancelAgentTabAccessibleName" xml:space="preserve">
+    <value>Tillad ikke agenten at bruge denne fane endnu</value>
+  </data>
+  <data name="ConfirmCancelClearArtifactAccessibleName" xml:space="preserve">
+    <value>Annuller rydning af app-administreret lager</value>
+  </data>
+  <data name="ConfirmCancelCloseAccessibleName" xml:space="preserve">
+    <value>Annuller lukning</value>
+  </data>
+  <data name="ConfirmCancelDeleteAccessibleName" xml:space="preserve">
+    <value>Annuller sletning</value>
+  </data>
+  <data name="ConfirmCancelGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Annuller sletning af gren</value>
+  </data>
+  <data name="ConfirmCancelGitDiscardAccessibleName" xml:space="preserve">
+    <value>Annuller kassering af ændring</value>
+  </data>
+  <data name="ConfirmCancelGitDropStashAccessibleName" xml:space="preserve">
+    <value>Annuller drop af stash</value>
+  </data>
+  <data name="ConfirmCancelGitMergeAccessibleName" xml:space="preserve">
+    <value>Annuller fletning af gren</value>
+  </data>
+  <data name="ConfirmCancelGitPushAccessibleName" xml:space="preserve">
+    <value>Annuller push af gren</value>
+  </data>
+  <data name="ConfirmCancelGitRebaseAccessibleName" xml:space="preserve">
+    <value>Annuller rebase af gren</value>
+  </data>
+  <data name="ConfirmCancelGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Annuller fjernelse af remote</value>
+  </data>
+  <data name="ConfirmCancelGitTrustAccessibleName" xml:space="preserve">
+    <value>Annuller tillid til repository</value>
+  </data>
+  <data name="ConfirmCancelHistoryClearAccessibleName" xml:space="preserve">
+    <value>Annuller rydning af historik</value>
+  </data>
+  <data name="ConfirmCancelHistoryResetAccessibleName" xml:space="preserve">
+    <value>Annuller nulstilling af historik</value>
+  </data>
+  <data name="ConfirmCancelHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Annuller ændring af historikopbevaring</value>
+  </data>
+  <data name="ConfirmCancelQuitAccessibleName" xml:space="preserve">
+    <value>Annuller afslutning</value>
+  </data>
+  <data name="ConfirmCancelRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Annuller rydning af nedbrudsgendannelsesdata</value>
+  </data>
+  <data name="ConfirmCancelRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Annuller genskabelse af arbejdsområdemiljø</value>
+  </data>
+  <data name="ConfirmCancelTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Annuller afslutning af arbejdsområde</value>
+  </data>
+  <data name="ConfirmCancelWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Annuller genstart af arbejdsområde</value>
+  </data>
+  <data name="ConfirmClearArtifactDetail" xml:space="preserve">
+    <value>Nu: {files}, {size}. Hver fil i denne kategori, når rydningen starter, bliver slettet permanent fra Asuras egen lagermappe.</value>
+  </data>
+  <data name="ConfirmClearArtifactNotice" xml:space="preserve">
+    <value>Gemte arbejdsområder, skærme, forbindelser, hemmeligheder, historik, gendannelsessnapshots, terminalindhold, systemadministrerede data og aktive sessioner påvirkes ikke.</value>
+  </data>
+  <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
+    <value>Bekræft rydning af app-administreret Asura-cache</value>
+  </data>
+  <data name="ConfirmClearCacheHeading" xml:space="preserve">
+    <value>Ryd app-administreret cache?</value>
+  </data>
+  <data name="ConfirmClearFilesButton" xml:space="preserve">
+    <value>Ryd filer</value>
+  </data>
+  <data name="ConfirmClearFilesHeading" xml:space="preserve">
+    <value>Ryd disse filer?</value>
+  </data>
+  <data name="ConfirmClearLogsAccessibleName" xml:space="preserve">
+    <value>Bekræft rydning af inaktive Asura-programlogfiler</value>
+  </data>
+  <data name="ConfirmClearLogsHeading" xml:space="preserve">
+    <value>Ryd inaktive programlogfiler?</value>
+  </data>
+  <data name="ConfirmClearSelectedAccessibleName" xml:space="preserve">
+    <value>Bekræft rydning af valgte app-administrerede filer</value>
+  </data>
+  <data name="ConfirmClearSelectedDetail" xml:space="preserve">
+    <value>De valgte filer bliver fjernet permanent.</value>
+  </data>
+  <data name="ConfirmClearSelectedHeading" xml:space="preserve">
+    <value>Ryd valgte app-administrerede filer?</value>
+  </data>
+  <data name="ConfirmCloseAnywayButton" xml:space="preserve">
+    <value>Luk alligevel</value>
+  </data>
+  <data name="ConfirmCloseDetail" xml:space="preserve">
+    <value>{sessions, plural, =0 {Lukning afslutter aktive sessioner. Ikke-gemt arbejde kan gå tabt.} one {Asura kunne ikke bekræfte, at denne session er inaktiv. Hvis du lukker den, afsluttes sessionen.} other {Asura kunne ikke bekræfte, at # sessioner er inaktive. Hvis du lukker dem, afsluttes de.}}</value>
+  </data>
+  <data name="ConfirmCloseErrorHeading" xml:space="preserve">
+    <value>Kunne ikke fuldføre lukning</value>
+  </data>
+  <data name="ConfirmClosePanelHeading" xml:space="preserve">
+    <value>Luk dette panel?</value>
+  </data>
+  <data name="ConfirmCloseSessionHeading" xml:space="preserve">
+    <value>Luk denne session?</value>
+  </data>
+  <data name="ConfirmCloseSessionsHeading" xml:space="preserve">
+    <value>Luk aktive sessioner?</value>
+  </data>
+  <data name="ConfirmCloseTabHeading" xml:space="preserve">
+    <value>Luk denne fane?</value>
+  </data>
+  <data name="ConfirmCloseWindowButton" xml:space="preserve">
+    <value>Luk vindue</value>
+  </data>
+  <data name="ConfirmCloseWindowHeading" xml:space="preserve">
+    <value>Luk dette vindue?</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteDetail" xml:space="preserve">
+    <value>“{name}” bliver slettet permanent. Asura kan ikke fortryde dette.</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteNotice" xml:space="preserve">
+    <value>Alt, hvad der stadig er i brug andre steder, beholdes.</value>
+  </data>
+  <data name="ConfirmDeleteAccessibleName" xml:space="preserve">
+    <value>Bekræft sletning</value>
+  </data>
+  <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
+    <value>Slet AI-udbyder?</value>
+  </data>
+  <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
+    <value>Slet browserprofil?</value>
+  </data>
+  <data name="ConfirmDeleteCredentialHeading" xml:space="preserve">
+    <value>Slet legitimationsoplysning?</value>
+  </data>
+  <data name="ConfirmDeleteFileHeading" xml:space="preserve">
+    <value>Slet fil?</value>
+  </data>
+  <data name="ConfirmDeleteFolderHeading" xml:space="preserve">
+    <value>Slet mappe?</value>
+  </data>
+  <data name="ConfirmDeleteMcpServerHeading" xml:space="preserve">
+    <value>Slet MCP-server?</value>
+  </data>
+  <data name="ConfirmDeleteRouteHeading" xml:space="preserve">
+    <value>Slet rute?</value>
+  </data>
+  <data name="ConfirmDiscardAccessibleName" xml:space="preserve">
+    <value>Kasser ikke-gemte ændringer</value>
+  </data>
+  <data name="ConfirmDiscardLayoutDetail" xml:space="preserve">
+    <value>Ikke-gemte ændringer af gitteret, panelstørrelser, rækkefølge og minimumsstørrelser går tabt.</value>
+  </data>
+  <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
+    <value>Kasser layoutændringer?</value>
+  </data>
+  <data name="ConfirmDismissErrorAccessibleName" xml:space="preserve">
+    <value>Luk fejl</value>
+  </data>
+  <data name="ConfirmDontAskAgain" xml:space="preserve">
+    <value>Spørg ikke igen</value>
+  </data>
+  <data name="ConfirmDontSave" xml:space="preserve">
+    <value>Gem ikke</value>
+  </data>
+  <data name="ConfirmFileDeleteButton" xml:space="preserve">
+    <value>Slet permanent</value>
+  </data>
+  <data name="ConfirmFileDeleteDetail" xml:space="preserve">
+    <value>“{name}” bliver fjernet fra {provider}.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticePermanent" xml:space="preserve">
+    <value>Denne placering har ingen papirkurv eller versionshistorik, så sletningen er permanent. Asura kan ikke fortryde den.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticeVersioned" xml:space="preserve">
+    <value>Asura kan ikke fortryde dette. Placeringen gemmer versionshistorik, så en administrator kan muligvis gendanne en ældre version.</value>
+  </data>
+  <data name="ConfirmForceCloseAccessibleName" xml:space="preserve">
+    <value>Bekræft tvungen lukning</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Bekræft sletning af gren</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchButton" xml:space="preserve">
+    <value>Slet gren</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchDetail" xml:space="preserve">
+    <value>Grenen slettes, selvom den ikke er flettet, så commits, der kun kan nås fra den, efterlades.</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchHeading" xml:space="preserve">
+    <value>Slet grenen “{name}”?</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchNotice" xml:space="preserve">
+    <value>Asura kan ikke fortryde denne sletning; en ikke-flettet spids overlever kun i reflog, indtil Git rydder op i den.</value>
+  </data>
+  <data name="ConfirmGitDiscardAccessibleName" xml:space="preserve">
+    <value>Bekræft kassering af ændring</value>
+  </data>
+  <data name="ConfirmGitDiscardNotice" xml:space="preserve">
+    <value>Asura kan ikke fortryde en kasseret ændring i arbejdstræet.</value>
+  </data>
+  <data name="ConfirmGitDropStashAccessibleName" xml:space="preserve">
+    <value>Bekræft drop af stash</value>
+  </data>
+  <data name="ConfirmGitDropStashButton" xml:space="preserve">
+    <value>Drop stash</value>
+  </data>
+  <data name="ConfirmGitDropStashDetail" xml:space="preserve">
+    <value>“{subject}” fjernes fra stash-listen uden at blive anvendt.</value>
+  </data>
+  <data name="ConfirmGitDropStashHeading" xml:space="preserve">
+    <value>Drop denne stash?</value>
+  </data>
+  <data name="ConfirmGitDropStashNotice" xml:space="preserve">
+    <value>Asura kan ikke fortryde en droppet stash; dens post overlever kun, indtil Git rydder op i den.</value>
+  </data>
+  <data name="ConfirmGitMergeAccessibleName" xml:space="preserve">
+    <value>Bekræft fletning af gren</value>
+  </data>
+  <data name="ConfirmGitMergeButton" xml:space="preserve">
+    <value>Flet</value>
+  </data>
+  <data name="ConfirmGitMergeDetail" xml:space="preserve">
+    <value>Fletningen committer ind i den aktuelle gren og omskriver arbejdstræet.</value>
+  </data>
+  <data name="ConfirmGitMergeHeading" xml:space="preserve">
+    <value>Flet “{source}” ind i “{target}”?</value>
+  </data>
+  <data name="ConfirmGitMergeNotice" xml:space="preserve">
+    <value>Filer med konflikter forbliver i arbejdssættet markeret som konflikter, indtil de er løst og committet.</value>
+  </data>
+  <data name="ConfirmGitPushAccessibleName" xml:space="preserve">
+    <value>Bekræft push af gren</value>
+  </data>
+  <data name="ConfirmGitPushButton" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="ConfirmGitPushDetail" xml:space="preserve">
+    <value>Grenens lokale commits uploades til remoten, og dens remote-tracking-ref flyttes med dem.</value>
+  </data>
+  <data name="ConfirmGitPushHeading" xml:space="preserve">
+    <value>Push “{branch}” til “{remote}”?</value>
+  </data>
+  <data name="ConfirmGitRebaseAccessibleName" xml:space="preserve">
+    <value>Bekræft rebase af gren</value>
+  </data>
+  <data name="ConfirmGitRebaseButton" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="ConfirmGitRebaseDetail" xml:space="preserve">
+    <value>De commits, der er unikke for “{current}”, afspilles oven på “{onto}”, hvilket omskriver deres identiteter.</value>
+  </data>
+  <data name="ConfirmGitRebaseHeading" xml:space="preserve">
+    <value>Rebase “{current}” på “{onto}”?</value>
+  </data>
+  <data name="ConfirmGitRebaseNotice" xml:space="preserve">
+    <value>En rebase, der støder på konflikter, afbrydes automatisk og efterlader grenen, som den var.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Bekræft fjernelse af remote</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteButton" xml:space="preserve">
+    <value>Fjern remote</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
+    <value>Remoten og dens remote-tracking-grene fjernes fra dette repository.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
+    <value>Fjern remote “{name}”?</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteNotice" xml:space="preserve">
+    <value>Intet på selve fjernserveren røres; hvis du tilføjer remoten igen, gendannes den.</value>
+  </data>
+  <data name="ConfirmGitTrustAccessibleName" xml:space="preserve">
+    <value>Bekræft tillid til repository</value>
+  </data>
+  <data name="ConfirmGitTrustButton" xml:space="preserve">
+    <value>Stol på repository</value>
+  </data>
+  <data name="ConfirmGitTrustDetail" xml:space="preserve">
+    <value>“{path}” tilhører en anden bruger end den, som denne forbindelse logger ind som, så Git nægter at åbne det. Asura kører git config --global --add safe.directory {path} for den indloggede bruger på den maskine.</value>
+  </data>
+  <data name="ConfirmGitTrustHeading" xml:space="preserve">
+    <value>Stol på dette repository?</value>
+  </data>
+  <data name="ConfirmGitTrustNotice" xml:space="preserve">
+    <value>Git vil derefter stole på repositoryets lokale konfiguration. Stol kun på repositories, du selv kontrollerer.</value>
+  </data>
+  <data name="ConfirmHistoryClearAccessibleName" xml:space="preserve">
+    <value>Bekræft rydning af historik</value>
+  </data>
+  <data name="ConfirmHistoryClearDetail" xml:space="preserve">
+    <value>Listen over senest åbnede arbejdsområder, skærme og forbindelser bliver ryddet.</value>
+  </data>
+  <data name="ConfirmHistoryClearHeading" xml:space="preserve">
+    <value>Ryd seneste sessioner?</value>
+  </data>
+  <data name="ConfirmHistoryClearNotice" xml:space="preserve">
+    <value>Dette lukker ikke aktive sessioner og sletter ikke gemte forbindelser, skærme eller arbejdsområder. Terminalindhold og kommandoer har aldrig været gemt her.</value>
+  </data>
+  <data name="ConfirmHistoryResetAccessibleName" xml:space="preserve">
+    <value>Bekræft nulstilling af ulæselig historik</value>
+  </data>
+  <data name="ConfirmHistoryResetButton" xml:space="preserve">
+    <value>Nulstil historik</value>
+  </data>
+  <data name="ConfirmHistoryResetDetail" xml:space="preserve">
+    <value>Asura kunne ikke læse den gemte sessionshistorik. Nulstilling fjerner det hele, inklusive de beskadigede poster, så historikken kan starte på en frisk.</value>
+  </data>
+  <data name="ConfirmHistoryResetHeading" xml:space="preserve">
+    <value>Nulstil ulæselig historik?</value>
+  </data>
+  <data name="ConfirmHistoryResetNotice" xml:space="preserve">
+    <value>Dette lukker ikke aktive sessioner og sletter ikke gemte forbindelser, skærme eller arbejdsområder. Det kan ikke begrænses til de viste poster, fordi de beskadigede poster ikke kan vises.</value>
+  </data>
+  <data name="ConfirmHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Bekræft ændring af opbevaring for historik</value>
+  </data>
+  <data name="ConfirmHistoryRetentionHeading" xml:space="preserve">
+    <value>Anvend strengere opbevaring af historik?</value>
+  </data>
+  <data name="ConfirmHistoryRetentionNotice" xml:space="preserve">
+    <value>Historik uden for den nye grænse fjernes med det samme og kan ikke gendannes. Aktive sessioner forbliver åbne, og gemte forbindelser, skærme og arbejdsområder ændres ikke.</value>
+  </data>
+  <data name="ConfirmKeepEditingAccessibleName" xml:space="preserve">
+    <value>Fortsæt redigering</value>
+  </data>
+  <data name="ConfirmQuitAccessibleName" xml:space="preserve">
+    <value>Afslut Asura, og afslut kørende sessioner</value>
+  </data>
+  <data name="ConfirmQuitButton" xml:space="preserve">
+    <value>Afslut</value>
+  </data>
+  <data name="ConfirmQuitHeading" xml:space="preserve">
+    <value>Afslut Asura?</value>
+  </data>
+  <data name="ConfirmRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Bekræft rydning af nedbrudsgendannelsesdata</value>
+  </data>
+  <data name="ConfirmRecoveryClearButton" xml:space="preserve">
+    <value>Ryd gendannelsesdata</value>
+  </data>
+  <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
+    <value>Gendannelsessnapshots fra tidligere kørsler bliver slettet permanent.</value>
+  </data>
+  <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
+    <value>Ryd gemte nedbrudsgendannelsesdata?</value>
+  </data>
+  <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
+    <value>Gemte forbindelser, skærme, arbejdsområder, hemmeligheder, sessionshistorik, aktive sessioner og denne kørsels eget gendannelsessnapshot påvirkes ikke.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Bekræft genskabelse af arbejdsområdemiljø</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentButton" xml:space="preserve">
+    <value>Genskab miljø</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentDetail" xml:space="preserve">
+    <value>Arbejdsområdet lukker og starter igen i et nyt miljø.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentHeading" xml:space="preserve">
+    <value>Genskab miljøet for “{workspace}”?</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentNotice" xml:space="preserve">
+    <value>Installerede pakker og rene gæstefiler bliver fjernet permanent. Værtsmonterede filer fjernes ikke.</value>
+  </data>
+  <data name="ConfirmSaveChangesAccessibleName" xml:space="preserve">
+    <value>Gem ændringer</value>
+  </data>
+  <data name="ConfirmSaveLayoutHeading" xml:space="preserve">
+    <value>Vil du gemme ændringerne til layoutet “{name}”?</value>
+  </data>
+  <data name="ConfirmSaveNewLayoutHeading" xml:space="preserve">
+    <value>Vil du gemme ændringerne til det nye layout?</value>
+  </data>
+  <data name="ConfirmSaveNewWorkspaceHeading" xml:space="preserve">
+    <value>Vil du gemme ændringerne til det nye arbejdsområde?</value>
+  </data>
+  <data name="ConfirmSaveWorkspaceHeading" xml:space="preserve">
+    <value>Vil du gemme ændringerne til arbejdsområdet “{name}”?</value>
+  </data>
+  <data name="ConfirmTerminateButton" xml:space="preserve">
+    <value>Afslut</value>
+  </data>
+  <data name="ConfirmTerminateThisWorkspaceHeading" xml:space="preserve">
+    <value>Afslut dette arbejdsområde?</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Bekræft afslutning af arbejdsområde</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceDetail" xml:space="preserve">
+    <value>{tabs, plural, =0 {Arbejdsområdet stopper.} one {Dets fane lukkes, og alle sessioner, der kører i den, afsluttes.} other {Dets # faner lukkes, og alle sessioner, der kører i dem, afsluttes.}} Arbejdsområdet forbliver i sidepanelet og kan åbnes igen.</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceHeading" xml:space="preserve">
+    <value>Afslut “{workspace}”?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Bekræft genstart af arbejdsområde</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartButton" xml:space="preserve">
+    <value>Genstart arbejdsområde</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartDetail" xml:space="preserve">
+    <value>Arbejdsområdet genstarter for at anvende de nye isolationsindstillinger.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartHeading" xml:space="preserve">
+    <value>Genstart “{workspace}”?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNotice" xml:space="preserve">
+    <value>Alle forbindelser og lokale terminaler, der kører i dette arbejdsområde, stopper. Arbejdsområdet genåbner med sine gemte indstillinger.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNoticeRebuild" xml:space="preserve">
+    <value>Alle arbejdsområdeforbindelser stopper. Ændring af runtime-imaget fjerner installerede pakker og rene gæstefiler, før arbejdsområdet genåbner. Værtsmonterede filer fjernes ikke.</value>
+  </data>
+  <data name="ConfirmationDefaultDetail" xml:space="preserve">
+    <value>Denne handling kræver et ekstra blik, før den kører.</value>
+  </data>
+  <data name="ConfirmationDefaultHeading" xml:space="preserve">
+    <value>Er du sikker?</value>
+  </data>
+  <data name="DatabaseDiscardManyMessage" xml:space="preserve">
+    <value>{count, plural, other {Ikke-gemte rækkeændringer i # databasepaneler går tabt.}}</value>
+  </data>
+  <data name="DatabaseDiscardOneMessage" xml:space="preserve">
+    <value>De ikke-gemte rækkeændringer i {name} går tabt.</value>
+  </data>
+  <data name="DatabaseDiscardTitle" xml:space="preserve">
+    <value>Kasser databaseændringer?</value>
+  </data>
+  <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
+    <value>Den importerede AI-udbyder blev deaktiveret, og dens API-nøgle- eller OAuth-binding blev frakoblet. Gennemgå dens endpoint, model, funktioner og godkendelse i Indstillinger, før du aktiverer den.</value>
+  </data>
+  <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
+    <value>Importeret programnetværk blev deaktiveret. Gennemgå den valgte forbindelse og legitimationsoplysninger i Indstillinger, før du aktiverer det.</value>
+  </data>
+  <data name="DefinitionBundleApprovalRequired" xml:space="preserve">
+    <value>Gennemgå og godkend eksplicit denne imports eksekverbare indhold og forbindelsesautoritet, før du anvender den.</value>
+  </data>
+  <data name="DefinitionBundleBrowserProfileDetached" xml:space="preserve">
+    <value>Den importerede browserprofil blev deaktiveret, og dens maskinlokale legitimationsbinding blev frakoblet. Webindhold er aldrig inkluderet i en opsætningseksport.</value>
+  </data>
+  <data name="DefinitionBundleCheckFailed" xml:space="preserve">
+    <value>Asura kunne ikke kontrollere denne import. Prøv igen.</value>
+  </data>
+  <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
+    <value>Dette arbejdsområde indeholder enhedslokale databasesessioner. Deres fortrolige mål og legitimationsoplysninger importeres ikke; vælg disse databaseforbindelser igen, efter du har åbnet det.</value>
+  </data>
+  <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
+    <value>Filen indeholder det samme element mere end én gang.</value>
+  </data>
+  <data name="DefinitionBundleEmptyItem" xml:space="preserve">
+    <value>Filen indeholder et tomt element.</value>
+  </data>
+  <data name="DefinitionBundleFileChanged" xml:space="preserve">
+    <value>Filen blev ændret, mens Asura læste den. Prøv igen.</value>
+  </data>
+  <data name="DefinitionBundleImportFailed" xml:space="preserve">
+    <value>Asura kunne ikke fuldføre importen, så intet blev ændret. Prøv igen.</value>
+  </data>
+  <data name="DefinitionBundleItemCount" xml:space="preserve">
+    <value>Filen har ingen elementer, eller flere elementer end Asura kan importere på én gang.</value>
+  </data>
+  <data name="DefinitionBundleItemsExist" xml:space="preserve">
+    <value>Nogle elementer findes allerede, så intet blev importeret.</value>
+  </data>
+  <data name="DefinitionBundleKubernetesDetached" xml:space="preserve">
+    <value>Den importerede Kubernetes-profil blev deaktiveret; administrerede legitimationsoplysninger og eksekverbar tillid blev frakoblet. Gennemgå den linkede fil, eksplicitte kontekst og legitimationshjælper, før du opretter forbindelse.</value>
+  </data>
+  <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
+    <value>Et ældre databasemål kan ikke kontrolleres for sikker eksport. Åbn og gentilslut det panel, før du eksporterer; der blev ikke oprettet nogen eksport.</value>
+  </data>
+  <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
+    <value>En linket lokal skærm blev indfanget som et separat snapshot. Dens databasesessioner kræver gentilslutning, og den følger ikke længere opdateringer til den oprindelige gemte skærm.</value>
+  </data>
+  <data name="DefinitionBundleMcpServerDisabled" xml:space="preserve">
+    <value>Den importerede MCP-server blev deaktiveret. Gennemgå dens program, argumenter, hemmeligheder og tilladte værktøjer i Indstillinger, før du slår den til.</value>
+  </data>
+  <data name="DefinitionBundleModeRefused" xml:space="preserve">
+    <value>Asura kan ikke importere filen på den måde.</value>
+  </data>
+  <data name="DefinitionBundleRouteDetached" xml:space="preserve">
+    <value>Den importerede rutes maskinlokale legitimationsbindinger blev frakoblet. Tilføj dens legitimationsoplysninger i Indstillinger, før du bruger den.</value>
+  </data>
+  <data name="DefinitionBundleSetupChanged" xml:space="preserve">
+    <value>Din opsætning ændrede sig, efter du havde gennemgået importen. Importer filen igen for at gennemgå ændringerne.</value>
+  </data>
+  <data name="DefinitionBundleTooManyScreens" xml:space="preserve">
+    <value>Importen ville oprette flere skærme, end Asura kan rumme. Importer færre arbejdsområder ad gangen.</value>
+  </data>
+  <data name="DefinitionBundleUnknownFormat" xml:space="preserve">
+    <value>Filen bruger et format, som denne version af Asura ikke kan læse.</value>
+  </data>
+  <data name="DefinitionBundleUnreadable" xml:space="preserve">
+    <value>Asura kunne ikke læse filen. Den kan være beskadiget.</value>
+  </data>
+  <data name="DefinitionBundleWorkspaceNetworkingDisabled" xml:space="preserve">
+    <value>Importeret arbejdsområdenetværk blev deaktiveret. Gennemgå den valgte forbindelse og legitimationsoplysninger i Indstillinger, før du aktiverer det.</value>
+  </data>
+  <data name="DefinitionBundlesUnavailable" xml:space="preserve">
+    <value>Eksport og import er ikke tilgængelige i denne version af Asura.</value>
+  </data>
+  <data name="DefinitionDeleteDismissName" xml:space="preserve">
+    <value>Luk meddelelse om sletning</value>
+  </data>
+  <data name="DefinitionDeleteUndoHelp" xml:space="preserve">
+    <value>Gendan præcis det, der lige blev slettet.</value>
+  </data>
+  <data name="DefinitionDeleteUndoName" xml:space="preserve">
+    <value>Fortryd sletning</value>
+  </data>
+  <data name="DefinitionDeleteUndoNoticeHelp" xml:space="preserve">
+    <value>Fortryd gendanner præcis det, der blev slettet.</value>
+  </data>
+  <data name="DefinitionExportBadLocation" xml:space="preserve">
+    <value>Asura kan ikke gemme på den placering. Vælg et andet filnavn eller en anden mappe.</value>
+  </data>
+  <data name="DefinitionExportCanceled" xml:space="preserve">
+    <value>Eksporten blev annulleret.</value>
+  </data>
+  <data name="DefinitionExportDone" xml:space="preserve">
+    <value>Eksporterede {count, plural, =0 {ingen elementer} one {# element} other {# elementer}} til “{file}”.</value>
+  </data>
+  <data name="DefinitionExportPrepareFailed" xml:space="preserve">
+    <value>Asura kunne ikke forberede eksporten. Prøv igen.</value>
+  </data>
+  <data name="DefinitionExportReconnectWarning" xml:space="preserve">
+    <value>{count, plural, one {# ældre databasepanel i denne eksport skal have valgt sin forbindelse igen} other {# ældre databasepaneler i denne eksport skal have valgt deres forbindelser igen}}, fordi deres gemte forbindelser indeholder legitimationsoplysninger. Dine gemte forbindelser på denne computer er uændrede.</value>
+  </data>
+  <data name="DefinitionExportUnwritableValue" xml:space="preserve">
+    <value>Din opsætning indeholder en værdi, Asura ikke kan skrive til en eksportfil.</value>
+  </data>
+  <data name="DefinitionExportWriteFailed" xml:space="preserve">
+    <value>Asura kunne ikke skrive eksportfilen. Kontroller, at du kan gemme i den mappe, og prøv derefter igen.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
+    <value>Agentindstillingerne for {item} bruger en AI-udbyder, der ikke længere findes. Vælg en anden AI-udbyder, og gem derefter igen.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
+    <value>Agentindstillingerne for {item} bruger AI-udbyderen “{provider}”, som er slået fra. Slå den til, eller vælg en anden AI-udbyder.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
+    <value>En gemt AI-udbyder er beskadiget og kan ikke læses. Fjern den i Indstillinger › AI-udbydere, og tilføj den derefter igen.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
+    <value>AI-udbyderne “{first}” og “{second}” har den samme plads på listen. Flyt en af dem, og gem derefter igen.</value>
+  </data>
+  <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
+    <value>{item} kræver en SSH-forbindelse, men bruger {connection}. Vælg en SSH-forbindelse, og gem derefter igen.</value>
+  </data>
+  <data name="DefinitionGraphHopNested" xml:space="preserve">
+    <value>{item}, som selv går gennem en anden vært</value>
+  </data>
+  <data name="DefinitionGraphHopNotSsh" xml:space="preserve">
+    <value>{item}, som ikke er en SSH-forbindelse</value>
+  </data>
+  <data name="DefinitionGraphHostHop" xml:space="preserve">
+    <value>{item} går gennem {hop}. Vælg en SSH-forbindelse, der opretter forbindelse direkte som vært.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseKind" xml:space="preserve">
+    <value>{item} kan kun baseres på et tastaturskema af samme type, og det er “{keymap}” ikke. Vælg et andet basistastaturskema.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseMissing" xml:space="preserve">
+    <value>{item} er baseret på et tastaturskema, der ikke længere findes. Vælg et andet basistastaturskema.</value>
+  </data>
+  <data name="DefinitionGraphKeymapCycle" xml:space="preserve">
+    <value>{item} kan ikke baseres på sig selv, direkte eller via et andet tastaturskema. Vælg et andet basistastaturskema.</value>
+  </data>
+  <data name="DefinitionGraphMissingConnection" xml:space="preserve">
+    <value>en forbindelse, der ikke længere findes</value>
+  </data>
+  <data name="DefinitionGraphMissingReference" xml:space="preserve">
+    <value>{item} bruger {target}, der ikke længere findes. Vælg et andet element ({noun}), og gem derefter igen.</value>
+  </data>
+  <data name="DefinitionGraphOwnerMissing" xml:space="preserve">
+    <value>Asura kunne ikke finde {item}, der bruger dette element. Prøv igen. Hvis det bliver ved med at ske, skal du genstarte Asura.</value>
+  </data>
+  <data name="DefinitionGraphScreenLayoutMissing" xml:space="preserve">
+    <value>{item} bruger et layout, der ikke længere findes. Vælg et andet layout.</value>
+  </data>
+  <data name="DefinitionGraphTabLayoutMissing" xml:space="preserve">
+    <value>Fanen “{tab}” i {workspace} bruger et layout, der ikke længere findes. Vælg et andet layout.</value>
+  </data>
+  <data name="DefinitionGraphTerminalNeedsKeymap" xml:space="preserve">
+    <value>{item} kræver et terminaltastaturskema. Vælg et, og gem derefter igen.</value>
+  </data>
+  <data name="DefinitionGraphTunnelHop" xml:space="preserve">
+    <value>{item} tunnelerer gennem {hop}. Vælg en SSH-forbindelse, der opretter forbindelse direkte som tunnel.</value>
+  </data>
+  <data name="DefinitionGraphUsesItself" xml:space="preserve">
+    <value>{item} kan ikke bruge sig selv.</value>
+  </data>
+  <data name="DefinitionGraphWouldBreak" xml:space="preserve">
+    <value>Denne ændring ville ødelægge {item}, som bruger det. {reason}</value>
+  </data>
+  <data name="DefinitionImportBadLayout" xml:space="preserve">
+    <value>Den valgte fil indeholder et layout, der er for stort eller beskadiget.</value>
+  </data>
+  <data name="DefinitionImportBadLocation" xml:space="preserve">
+    <value>Asura kan ikke åbne den placering. Vælg en anden fil.</value>
+  </data>
+  <data name="DefinitionImportBlockedHint" xml:space="preserve">
+    <value>Ret de blokerende problemer, eller vælg en anden fil. Denne fil kan ikke importeres.</value>
+  </data>
+  <data name="DefinitionImportCanceled" xml:space="preserve">
+    <value>Importen blev annulleret.</value>
+  </data>
+  <data name="DefinitionImportCanceledUnchanged" xml:space="preserve">
+    <value>Importen blev annulleret. Intet blev ændret.</value>
+  </data>
+  <data name="DefinitionImportChooseFile" xml:space="preserve">
+    <value>Vælg fil…</value>
+  </data>
+  <data name="DefinitionImportCloseWorkspaces" xml:space="preserve">
+    <value>Luk de arbejdsområder, denne import ændrer, og importer derefter igen.</value>
+  </data>
+  <data name="DefinitionImportCommandsHeading" xml:space="preserve">
+    <value>Kommandoer og forbindelser</value>
+  </data>
+  <data name="DefinitionImportDefaultFileName" xml:space="preserve">
+    <value>Asura-opsætning</value>
+  </data>
+  <data name="DefinitionImportModeSubtitle" xml:space="preserve">
+    <value>Vælg, hvad der sker med elementer, du allerede har. Asura kontrollerer filen, før noget ændres.</value>
+  </data>
+  <data name="DefinitionImportModeTitle" xml:space="preserve">
+    <value>Importer opsætning</value>
+  </data>
+  <data name="DefinitionImportNeedsReview" xml:space="preserve">
+    <value>Gennemgå og godkend kommandoerne og forbindelserne i denne import, før du importerer den.</value>
+  </data>
+  <data name="DefinitionImportNoIssues" xml:space="preserve">
+    <value>Der blev ikke fundet nogen konflikter eller kompatibilitetsproblemer.</value>
+  </data>
+  <data name="DefinitionImportNotAnExport" xml:space="preserve">
+    <value>Den valgte fil er ikke en Asura-opsætningseksport.</value>
+  </data>
+  <data name="DefinitionImportReadFailed" xml:space="preserve">
+    <value>Asura kunne ikke læse den valgte fil. Kontroller, at den stadig findes, og prøv derefter igen.</value>
+  </data>
+  <data name="DefinitionImportRefreshFailed" xml:space="preserve">
+    <value>Din opsætning blev importeret, men Asura kunne ikke opdatere sine lister.</value>
+  </data>
+  <data name="DefinitionImportReplaceHint" xml:space="preserve">
+    <value>Matchende elementer erstattes alle på én gang. Importer indeholder aldrig hemmelige værdier: AI-legitimationsoplysninger forbliver utildelte, og AI-udbydere og MCP-servere forbliver slået fra, indtil du gennemgår dem.</value>
+  </data>
+  <data name="DefinitionImportReplaceMatching" xml:space="preserve">
+    <value>Erstat matchende elementer</value>
+  </data>
+  <data name="DefinitionImportReplaceMatchingDescription" xml:space="preserve">
+    <value>Elementer, du allerede har, erstattes af de importerede, efter du har gennemgået importen.</value>
+  </data>
+  <data name="DefinitionImportResult" xml:space="preserve">
+    <value>{inserted, plural, =0 {{replaced, plural, =0 {Intet blev importeret} one {Erstattede # element} other {Erstattede # elementer}}} one {Importerede # nyt element{replaced, plural, =0 {} one { og erstattede # element} other { og erstattede # elementer}}} other {Importerede # nye elementer{replaced, plural, =0 {} one { og erstattede # element} other { og erstattede # elementer}}}}{outcome, select, reloaded {.} unavailable {, men Asura kunne ikke genindlæse sine indstillinger. Importerede arbejdsområder forbliver utilgængelige, indtil Asura genindlæser dem eller genstarter.} failed {, men Asura kunne ikke genindlæse sine indstillinger.} other {}}</value>
+  </data>
+  <data name="DefinitionImportReviewSubtitle" xml:space="preserve">
+    <value>Asura kontrollerede filen. Intet er blevet importeret endnu.</value>
+  </data>
+  <data name="DefinitionImportReviewTitle" xml:space="preserve">
+    <value>Gennemgå import</value>
+  </data>
+  <data name="DefinitionImportStopHint" xml:space="preserve">
+    <value>Alt importeres på én gang, og elementer, du allerede har, forbliver, som de er. AI-legitimationsoplysninger forbliver utildelte, og AI-udbydere og MCP-servere forbliver slået fra, indtil du gennemgår dem.</value>
+  </data>
+  <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
+    <value>Stop ved konflikter</value>
+  </data>
+  <data name="DefinitionImportStopOnConflictsDescription" xml:space="preserve">
+    <value>Sikrest. Elementer, du allerede har, erstattes aldrig.</value>
+  </data>
+  <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
+    <value>Jeg har gennemgået og stoler på disse kommandoer, images, værtsmonteringer og forbindelsesdestinationer. Åbning af et importeret arbejdsområde eller panel kan køre denne kode eller oprette forbindelse med disse indstillinger.</value>
+  </data>
+  <data name="DefinitionImportUnknownFormat" xml:space="preserve">
+    <value>Den valgte fil bruger et format, som denne version af Asura ikke kan læse.</value>
+  </data>
+  <data name="DefinitionImportWorkspacesAfterRestart" xml:space="preserve">
+    <value>{reason} De importerede arbejdsområder åbner, efter Asura genstarter.</value>
+  </data>
+  <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
+    <value>AI-udbyder deaktiveret til gennemgang</value>
+  </data>
+  <data name="DefinitionIssueBlocking" xml:space="preserve">
+    <value>Blokerende</value>
+  </data>
+  <data name="DefinitionIssueDamagedFile" xml:space="preserve">
+    <value>Beskadiget fil</value>
+  </data>
+  <data name="DefinitionIssueDuplicateIdentity" xml:space="preserve">
+    <value>Duplikeret element</value>
+  </data>
+  <data name="DefinitionIssueExistingIdentity" xml:space="preserve">
+    <value>Findes allerede</value>
+  </data>
+  <data name="DefinitionIssueInvalidPayload" xml:space="preserve">
+    <value>Beskadiget element</value>
+  </data>
+  <data name="DefinitionIssueMcpDisabled" xml:space="preserve">
+    <value>MCP-server deaktiveret til gennemgang</value>
+  </data>
+  <data name="DefinitionIssueMissingDependency" xml:space="preserve">
+    <value>Manglende afhængighed</value>
+  </data>
+  <data name="DefinitionIssueNotice" xml:space="preserve">
+    <value>Bemærkning</value>
+  </data>
+  <data name="DefinitionIssueUnsafePayload" xml:space="preserve">
+    <value>Usikkert indhold afvist</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedKind" xml:space="preserve">
+    <value>Ikke-understøttet elementtype</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedSchema" xml:space="preserve">
+    <value>Ikke-understøttet filversion</value>
+  </data>
+  <data name="DefinitionItemAgentPermissionsUnknown" xml:space="preserve">
+    <value>Agentindstillingerne bruger tilladelser, som denne version af Asura ikke genkender.</value>
+  </data>
+  <data name="DefinitionItemBrowserDefaultUnusable" xml:space="preserve">
+    <value>Standardbrowserprofilen har indstillinger, som denne version af Asura ikke kan bruge.</value>
+  </data>
+  <data name="DefinitionItemDamaged" xml:space="preserve">
+    <value>Et element er beskadiget og kan ikke læses.</value>
+  </data>
+  <data name="DefinitionItemEnterName" xml:space="preserve">
+    <value>Indtast et navn.</value>
+  </data>
+  <data name="DefinitionItemHasSecret" xml:space="preserve">
+    <value>Et element indeholder hemmelige data, som Asura aldrig importerer eller eksporterer.</value>
+  </data>
+  <data name="DefinitionItemKeymapUnusable" xml:space="preserve">
+    <value>Tastaturskemaet har en genvej eller et basistastaturskema, som denne version af Asura ikke kan bruge.</value>
+  </data>
+  <data name="DefinitionItemNamed" xml:space="preserve">
+    <value>{kind, select, connection {forbindelsen “{name}”} layout {layoutet “{name}”} screen {skærmen “{name}”} workspace {arbejdsområdet “{name}”} theme {temaet “{name}”} terminalProfile {terminalprofilen “{name}”} keymap {tastaturskemaet “{name}”} fileProvider {filudbyderen “{name}”} aiProvider {AI-udbyderen “{name}”} mcpServer {MCP-serveren “{name}”} browserProfile {browserprofilen “{name}”} kubernetesConnection {Kubernetes-forbindelsen “{name}”} databaseConnection {databaseforbindelsen “{name}”} quickTerminal {Hurtig terminal-indstillingen “{name}”} route {ruten “{name}”} networkSettings {netværksindstillingen “{name}”} other {elementet “{name}”}}</value>
+  </data>
+  <data name="DefinitionItemNamedAtStart" xml:space="preserve">
+    <value>{kind, select, connection {Forbindelsen “{name}”} layout {Layoutet “{name}”} screen {Skærmen “{name}”} workspace {Arbejdsområdet “{name}”} theme {Temaet “{name}”} terminalProfile {Terminalprofilen “{name}”} keymap {Tastaturskemaet “{name}”} fileProvider {Filudbyderen “{name}”} aiProvider {AI-udbyderen “{name}”} mcpServer {MCP-serveren “{name}”} browserProfile {Browserprofilen “{name}”} kubernetesConnection {Kubernetes-forbindelsen “{name}”} databaseConnection {Databaseforbindelsen “{name}”} quickTerminal {Hurtig terminal-indstillingen “{name}”} route {Ruten “{name}”} networkSettings {Netværksindstillingen “{name}”} other {Elementet “{name}”}}</value>
+  </data>
+  <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
+    <value>Denne version af Asura kan ikke læse et af elementerne. Opdater Asura, og prøv derefter igen.</value>
+  </data>
+  <data name="DefinitionItemNoun" xml:space="preserve">
+    <value>{kind, select, connection {forbindelse} layout {layout} screen {skærm} workspace {arbejdsområde} theme {tema} terminalProfile {terminalprofil} keymap {tastaturskema} fileProvider {filudbyder} aiProvider {AI-udbyder} mcpServer {MCP-server} browserProfile {browserprofil} kubernetesConnection {Kubernetes-forbindelse} databaseConnection {databaseforbindelse} quickTerminal {Hurtig terminal-indstilling} route {rute} networkSettings {netværksindstilling} other {element}}</value>
+  </data>
+  <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
+    <value>Skærmen bruger et layout, et panel eller en forbindelse, der ikke er tilgængelig.</value>
+  </data>
+  <data name="DefinitionItemSettingsConflict" xml:space="preserve">
+    <value>Nogle af dets indstillinger passer ikke sammen. Kontroller dem, og gem derefter igen.</value>
+  </data>
+  <data name="DefinitionItemTerminalNeedsKeymap" xml:space="preserve">
+    <value>Terminalprofilen kræver et tastaturskema. Vælg et, og gem derefter igen.</value>
+  </data>
+  <data name="DefinitionItemThis" xml:space="preserve">
+    <value>{kind, select, connection {Denne forbindelse} layout {Dette layout} screen {Denne skærm} workspace {Dette arbejdsområde} theme {Dette tema} terminalProfile {Denne terminalprofil} keymap {Dette tastaturskema} fileProvider {Denne filudbyder} aiProvider {Denne AI-udbyder} mcpServer {Denne MCP-server} browserProfile {Denne browserprofil} kubernetesConnection {Denne Kubernetes-forbindelse} databaseConnection {Denne databaseforbindelse} quickTerminal {Denne Hurtig terminal-indstilling} route {Denne rute} networkSettings {Denne netværksindstilling} other {Dette element}}</value>
+  </data>
+  <data name="DefinitionItemTooLarge" xml:space="preserve">
+    <value>Et element er for stort til at blive importeret eller eksporteret.</value>
+  </data>
+  <data name="DefinitionItemUnknownSetting" xml:space="preserve">
+    <value>Det bruger en indstilling, som denne version af Asura ikke genkender.</value>
+  </data>
+  <data name="DefinitionItemWithArticle" xml:space="preserve">
+    <value>{kind, select, connection {en forbindelse} layout {et layout} screen {en skærm} workspace {et arbejdsområde} theme {et tema} terminalProfile {en terminalprofil} keymap {et tastaturskema} fileProvider {en filudbyder} aiProvider {en AI-udbyder} mcpServer {en MCP-server} browserProfile {en browserprofil} kubernetesConnection {en Kubernetes-forbindelse} databaseConnection {en databaseforbindelse} quickTerminal {en Hurtig terminal-indstilling} route {en rute} networkSettings {en netværksindstilling} other {et element}}</value>
+  </data>
+  <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
+    <value>{kind, select, connection {En forbindelse} layout {Et layout} screen {En skærm} workspace {Et arbejdsområde} theme {Et tema} terminalProfile {En terminalprofil} keymap {Et tastaturskema} fileProvider {En filudbyder} aiProvider {En AI-udbyder} mcpServer {En MCP-server} browserProfile {En browserprofil} kubernetesConnection {En Kubernetes-forbindelse} databaseConnection {En databaseforbindelse} quickTerminal {En Hurtig terminal-indstilling} route {En rute} networkSettings {En netværksindstilling} other {Et element}}</value>
+  </data>
+  <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
+    <value>YOLO-tilstand gælder kun for en enkelt kørsel og kan ikke gemmes i en agentpolitik.</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationAgent" xml:space="preserve">
+    <value>værtens SSH-agent (kan godkende med indlæste nøgler)</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationKey" xml:space="preserve">
+    <value>gemt reference til privat nøgle {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationNone" xml:space="preserve">
+    <value>ingen gemt legitimationsoplysning</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationPassword" xml:space="preserve">
+    <value>gemt adgangskodereference {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationUnknown" xml:space="preserve">
+    <value>ukendt godkendelse</value>
+  </data>
+  <data name="DefinitionReviewBootsImage" xml:space="preserve">
+    <value>Åbning af dette arbejdsområde starter kode fra det image.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
+    <value>Panel: {panelId}; forbindelse: {connection}
+Destination: {address}
+Åbning af dette arbejdsområde eller denne skærm indlæser denne adresse automatisk, også i baggrundsfaner, før de vælges.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupHeading" xml:space="preserve">
+    <value>Browserstart — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewConnectionHeading" xml:space="preserve">
+    <value>Forbindelsesautoritet og opstart — {name}</value>
+  </data>
+  <data name="DefinitionReviewConnectionLine" xml:space="preserve">
+    <value>Forbindelse: {id}</value>
+  </data>
+  <data name="DefinitionReviewCredentialLine" xml:space="preserve">
+    <value>Reference til gemt legitimationsoplysning: {reference}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
+    <value>Mål/indstillinger: {target}
+Åbning af dette panel opretter forbindelse automatisk; integreret godkendelse kan bruge denne computers kontoautoritet.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
+    <value>Automatisk databaseforbindelse — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
+    <value>Åbning af et databasepanel kan oprette forbindelse automatisk. Integreret godkendelse bruger denne computers kontoautoritet, når det er konfigureret.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
+    <value>Databaseforbindelse — {name}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
+    <value>Det enhedslokale fortrolige mål importeres ikke. Vælg denne databaseforbindelse igen, efter du har åbnet arbejdsområdet. Dette importerede panel har ikke adgang til gemte database- eller SSH-legitimationsoplysninger.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
+    <value>Gentilslutning til database påkrævet — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDriverLine" xml:space="preserve">
+    <value>Driver: {driver}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLine" xml:space="preserve">
+    <value>Endpoint: {endpoint}; godkendelse: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLocal" xml:space="preserve">
+    <value>Lokal shell {shell}</value>
+  </data>
+  <data name="DefinitionReviewEnvironmentLine" xml:space="preserve">
+    <value>Miljø: {name}={value}</value>
+  </data>
+  <data name="DefinitionReviewGuestImageLine" xml:space="preserve">
+    <value>Gæste-image: {image}</value>
+  </data>
+  <data name="DefinitionReviewInlineSshEndpointLine" xml:space="preserve">
+    <value>Indlejret SSH-endpoint: {endpoint}; godkendelse: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewIsolatedHeading" xml:space="preserve">
+    <value>Isoleret arbejdsområde — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesDetails" xml:space="preserve">
+    <value>Kontekst: {context}
+Konfiguration: {configuration}
+Importerede profiler forbliver deaktiveret. Gennemgå eksekverbare legitimationsprogrammer og lokal filadgang, før du opretter forbindelse.</value>
+  </data>
+  <data name="DefinitionReviewKubernetesHeading" xml:space="preserve">
+    <value>Kubernetes-forbindelse — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesManagedConfiguration" xml:space="preserve">
+    <value>administreret konfiguration skal angives</value>
+  </data>
+  <data name="DefinitionReviewLocalConnection" xml:space="preserve">
+    <value>lokal</value>
+  </data>
+  <data name="DefinitionReviewMountReadOnly" xml:space="preserve">
+    <value>Skrivebeskyttet værtsmontering: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewMountWritable" xml:space="preserve">
+    <value>SKRIVBAR værtsmontering: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupDetails" xml:space="preserve">
+    <value>Panel: {panelId}; forbindelse: {connection}
+Kører automatisk:
+{commands}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupHeading" xml:space="preserve">
+    <value>Panelopstart — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewRunsLine" xml:space="preserve">
+    <value>Kører automatisk: {command}</value>
+  </data>
+  <data name="DefinitionReviewScreenCopyDetails" xml:space="preserve">
+    <value>Denne importerede post bruger en separat kopi af en gemt skærm, adskilt fra fremtidige opdateringer til den oprindelige skærm. Kopien bevarer sin skærmspecifikke agentpolitik og sit layout, men dens enhedslokale databasesessioner kræver gentilslutning; den oprindelige gemte skærm er uændret.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
+    <value>Denne importerede post bliver et arbejdsområdelokalt snapshot, adskilt fra fremtidige opdateringer til den linkede gemte skærm. Dens enhedslokale databasesessioner kræver gentilslutning; den oprindelige gemte skærm er uændret.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotHeading" xml:space="preserve">
+    <value>Lokalt skærmsnapshot — {workspace} / {screen}</value>
+  </data>
+  <data name="DefinitionReviewSshEndpointLine" xml:space="preserve">
+    <value>SSH-endpoint: {endpoint}; godkendelse: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewSshRouteLine" xml:space="preserve">
+    <value>Bruger gemt SSH-rute: {route}</value>
+  </data>
+  <data name="DefinitionReviewSystemDefaultShell" xml:space="preserve">
+    <value>(systemstandard)</value>
+  </data>
+  <data name="DefinitionReviewTargetLine" xml:space="preserve">
+    <value>Mål/indstillinger: {target}</value>
+  </data>
+  <data name="DefinitionStillUsedFrom" xml:space="preserve">
+    <value>“{target}” bruges stadig af {owner}. Fjern det fra “{ownerName}” først, og slet det derefter.</value>
+  </data>
+  <data name="DefinitionStillUsedThere" xml:space="preserve">
+    <value>“{target}” bruges stadig af {owner}. Fjern det derfra først, og slet det derefter.</value>
+  </data>
+  <data name="DefinitionStoreAlreadyExists" xml:space="preserve">
+    <value>Det findes allerede. Åbn det igen, og prøv på ny.</value>
+  </data>
+  <data name="DefinitionStoreDeleteCanceled" xml:space="preserve">
+    <value>Sletningen blev annulleret.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailed" xml:space="preserve">
+    <value>Asura kunne ikke slette det. Prøv igen.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailedReopen" xml:space="preserve">
+    <value>Asura kunne ikke slette det. Åbn det igen, og prøv på ny.</value>
+  </data>
+  <data name="DefinitionStoreDependenciesCorrupt" xml:space="preserve">
+    <value>Gemte afhængighedsmetadata er beskadigede.</value>
+  </data>
+  <data name="DefinitionStoreGraphSaveCanceled" xml:space="preserve">
+    <value>Lagring af layoutet og dets relaterede elementer blev annulleret og rullet tilbage.</value>
+  </data>
+  <data name="DefinitionStoreItemDamaged" xml:space="preserve">
+    <value>Et gemt element er beskadiget og kan ikke læses.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveCanceled" xml:space="preserve">
+    <value>Lagringen af layoutet blev annulleret og rullet tilbage.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveFailed" xml:space="preserve">
+    <value>Asura kunne ikke gemme layoutet. Prøv igen.</value>
+  </data>
+  <data name="DefinitionStoreLayoutUnwritable" xml:space="preserve">
+    <value>Denne version af Asura kan ikke gemme dette layout.</value>
+  </data>
+  <data name="DefinitionStoreLoadCanceled" xml:space="preserve">
+    <value>Indlæsningen blev annulleret.</value>
+  </data>
+  <data name="DefinitionStoreReadFailed" xml:space="preserve">
+    <value>Asura kunne ikke læse sine gemte indstillinger. Prøv igen.</value>
+  </data>
+  <data name="DefinitionStoreSaveCanceled" xml:space="preserve">
+    <value>Lagringen blev annulleret.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailed" xml:space="preserve">
+    <value>Asura kunne ikke gemme ændringen. Prøv igen.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailedReopen" xml:space="preserve">
+    <value>Asura kunne ikke gemme ændringen. Åbn det igen, og prøv på ny.</value>
+  </data>
+  <data name="DefinitionStoreScreenUnwritable" xml:space="preserve">
+    <value>Denne version af Asura kan ikke gemme en af skærmene, der bruger dette layout.</value>
+  </data>
+  <data name="DefinitionStoreUnsupportedKind" xml:space="preserve">
+    <value>Asura kan ikke gemme denne type element.</value>
+  </data>
+  <data name="DefinitionStoreVersionCantSave" xml:space="preserve">
+    <value>Denne version af Asura kan ikke gemme dette element.</value>
+  </data>
+  <data name="DefinitionThisStillUsedFrom" xml:space="preserve">
+    <value>{item} bruges stadig af {owner}. Fjern det fra “{ownerName}” først, og slet det derefter.</value>
+  </data>
+  <data name="DefinitionThisStillUsedThere" xml:space="preserve">
+    <value>{item} bruges stadig af {owner}. Fjern det derfra først, og slet det derefter.</value>
+  </data>
+  <data name="DeleteChangedMeanwhile" xml:space="preserve">
+    <value>“{name}” blev ændret, før det kunne slettes.</value>
+  </data>
+  <data name="DeleteUndoAlreadyRestoring" xml:space="preserve">
+    <value>Det slettede element er allerede ved at blive gendannet.</value>
+  </data>
+  <data name="DeleteUndoConnectionGone" xml:space="preserve">
+    <value>Den forbindelse findes ikke længere.</value>
+  </data>
+  <data name="DeleteUndoDeleted" xml:space="preserve">
+    <value>Slettede “{name}”.</value>
+  </data>
+  <data name="DeleteUndoIsolateKept" xml:space="preserve">
+    <value>Dets isolerede miljø og installerede pakker beholdes; fjern dem med platformens runtime.</value>
+  </data>
+  <data name="DeleteUndoNothing" xml:space="preserve">
+    <value>Der er ingen sletning at fortryde.</value>
+  </data>
+  <data name="DeleteUndoRestoreCanceled" xml:space="preserve">
+    <value>Gendannelse af “{name}” blev annulleret. Prøv igen, eller luk denne fortrydelse.</value>
+  </data>
+  <data name="DeleteUndoRestoreFailed" xml:space="preserve">
+    <value>Asura kunne ikke gendanne “{name}”. Prøv igen, eller luk denne fortrydelse.</value>
+  </data>
+  <data name="DeleteUndoRestored" xml:space="preserve">
+    <value>Gendannede “{name}”.</value>
+  </data>
+  <data name="DeleteUndoRestoring" xml:space="preserve">
+    <value>Gendanner “{name}”…</value>
+  </data>
+  <data name="DeleteUndoTabsKeepRunning" xml:space="preserve">
+    <value>Dets åbne faner fortsætter med at køre, indtil de lukkes.</value>
+  </data>
+  <data name="DeleteUndoWorkspaceGone" xml:space="preserve">
+    <value>Det arbejdsområde findes ikke længere.</value>
+  </data>
+  <data name="DeleteWaitForRestore" xml:space="preserve">
+    <value>Vent på, at det forrige element bliver gendannet, før du sletter et andet.</value>
+  </data>
+  <data name="DraggedItemName" xml:space="preserve">
+    <value>Trukket element</value>
+  </data>
+  <data name="EditSessionNotEditable" xml:space="preserve">
+    <value>Dette element kan ikke redigeres her.</value>
+  </data>
+  <data name="EditSessionNothingChosen" xml:space="preserve">
+    <value>Vælg et arbejdsområde eller en gemt skærm at redigere.</value>
+  </data>
+  <data name="EditSessionScreenGone" xml:space="preserve">
+    <value>Den gemte skærm findes ikke længere.</value>
+  </data>
+  <data name="EditorTitleEditSavedScreen" xml:space="preserve">
+    <value>Rediger gemt skærm</value>
+  </data>
+  <data name="EditorTitleLayout" xml:space="preserve">
+    <value>Layout</value>
+  </data>
+  <data name="EditorTitleLayoutDesigner" xml:space="preserve">
+    <value>Layoutdesigner</value>
+  </data>
+  <data name="EditorTitleNewLayout" xml:space="preserve">
+    <value>Nyt layout</value>
+  </data>
+  <data name="EditorTitleNewWorkspace" xml:space="preserve">
+    <value>Nyt arbejdsområde</value>
+  </data>
+  <data name="EditorTitleWorkspace" xml:space="preserve">
+    <value>Arbejdsområde</value>
+  </data>
+  <data name="EditorTitleWorkspaceSettings" xml:space="preserve">
+    <value>Indstillinger for arbejdsområde</value>
+  </data>
+  <data name="EncryptionChangeFailed" xml:space="preserve">
+    <value>Asura kunne ikke ændre programkryptering. Dine data er uændrede. Prøv igen.</value>
+  </data>
+  <data name="EncryptionDecrypting" xml:space="preserve">
+    <value>Dekrypterer konfigurationsdatabasen…</value>
+  </data>
+  <data name="EncryptionEncrypting" xml:space="preserve">
+    <value>Krypterer konfigurationsdatabasen…</value>
+  </data>
+  <data name="EncryptionKeysKeptIn" xml:space="preserve">
+    <value>Krypteringsnøglerne opbevares i {store}, aldrig ved siden af dataene.</value>
+  </data>
+  <data name="EncryptionNeedsPin" xml:space="preserve">
+    <value>Indtast din nuværende PIN-kode under Beskyt opstart først: de nye nøgler forsegles under den.</value>
+  </data>
+  <data name="EncryptionUnavailable" xml:space="preserve">
+    <value>Programkryptering er ikke tilgængelig i denne version af Asura.</value>
+  </data>
+  <data name="EncryptionVaultKeys" xml:space="preserve">
+    <value>Din adgangssætning til boksen beskytter krypteringsnøglerne. Opstartsbeskyttelse og kryptering er påkrævet for dette arbejdsområde.</value>
+  </data>
+  <data name="ErrorNoticeDismiss" xml:space="preserve">
+    <value>Luk fejl</value>
+  </data>
+  <data name="FailureAiProviderEditor" xml:space="preserve">
+    <value>Asura kunne ikke åbne eller gemme AI-udbyderen. Prøv igen.</value>
+  </data>
+  <data name="FailureBrowserNavigation" xml:space="preserve">
+    <value>Browseren kunne ikke gøre det lige nu. Vent på, at siden er færdig med at indlæse, og prøv derefter igen.</value>
+  </data>
+  <data name="FailureCommand" xml:space="preserve">
+    <value>Asura kunne ikke fuldføre kommandoen. Prøv igen.</value>
+  </data>
+  <data name="FailureConnectionEditor" xml:space="preserve">
+    <value>Asura kunne ikke fuldføre redigeringen af forbindelsen. Kontroller dens indstillinger, og prøv derefter igen.</value>
+  </data>
+  <data name="FailureFileGone" xml:space="preserve">
+    <value>Filen eller mappen findes ikke længere. Vælg den igen.</value>
+  </data>
+  <data name="FailureFileIo" xml:space="preserve">
+    <value>Filen kunne ikke læses eller skrives. Kontroller, at disken er tilgængelig, og prøv derefter igen.</value>
+  </data>
+  <data name="FailureFileTransfer" xml:space="preserve">
+    <value>Asura kunne ikke sætte overførslen i kø. Tjek destinationen, og prøv igen.</value>
+  </data>
+  <data name="FailureMcpServerEditor" xml:space="preserve">
+    <value>Asura kunne ikke åbne eller gemme MCP-serveren. Prøv igen.</value>
+  </data>
+  <data name="FailureNoPermission" xml:space="preserve">
+    <value>Asura har ikke tilladelse til at bruge den fil. Vælg en anden placering, eller tjek filens tilladelser.</value>
+  </data>
+  <data name="FailureNotUtf8" xml:space="preserve">
+    <value>Filen er ikke UTF-8-tekst.</value>
+  </data>
+  <data name="FailurePanelConnection" xml:space="preserve">
+    <value>Asura kunne ikke skifte panelet til den forbindelse. Vælg forbindelsen igen i panelets forbindelsesmenu.</value>
+  </data>
+  <data name="FailurePathTooLong" xml:space="preserve">
+    <value>Filens sti er for lang. Vælg en placering med en kortere sti.</value>
+  </data>
+  <data name="FailureSavedScreenEditor" xml:space="preserve">
+    <value>Asura kunne ikke åbne skærmen. Prøv igen.</value>
+  </data>
+  <data name="FailureUnexpected" xml:space="preserve">
+    <value>Noget uventet gik galt. Prøv igen.</value>
+  </data>
+  <data name="FailureWorkspaceSave" xml:space="preserve">
+    <value>Asura kunne ikke gemme arbejdsområdet. Tjek dets indstillinger, og gem derefter igen.</value>
+  </data>
+  <data name="HistoryChangeAlreadyRunning" xml:space="preserve">
+    <value>En anden ændring af sessionshistorikken kører allerede.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Eksport af sessionshistorik annulleret.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Sessionshistorikken blev ikke eksporteret, og en midlertidig fil blev efterladt i den valgte mappe. Slet den, og prøv igen.</value>
+  </data>
+  <data name="HistoryExportDamaged" xml:space="preserve">
+    <value>Sessionshistorikken kunne ikke eksporteres, fordi en post er beskadiget.</value>
+  </data>
+  <data name="HistoryExportDone" xml:space="preserve">
+    <value>Eksporterede {count, plural, =0 {ingen poster fra sessionshistorikken} one {# post fra sessionshistorikken} other {# poster fra sessionshistorikken}} til “{file}”.</value>
+  </data>
+  <data name="HistoryExportFailed" xml:space="preserve">
+    <value>Sessionshistorikken kunne ikke eksporteres. Vælg en anden destination, og prøv igen.</value>
+  </data>
+  <data name="HistoryExportLocalOnly" xml:space="preserve">
+    <value>Sessionshistorikken skal eksporteres til en lokal filsystemsti.</value>
+  </data>
+  <data name="HistoryExportNothing" xml:space="preserve">
+    <value>Der er ingen sessionshistorik at eksportere.</value>
+  </data>
+  <data name="HistoryExportPreparing" xml:space="preserve">
+    <value>Forbereder eksport af historik med kun metadata…</value>
+  </data>
+  <data name="HistoryExportPrivacyNote" xml:space="preserve">
+    <value>Historikeksporter indeholder kun navne, tidspunkter og lignende oplysninger. Terminalkommandoer og output udelades.</value>
+  </data>
+  <data name="HistoryExportTooMany" xml:space="preserve">
+    <value>Der er mere sessionshistorik, end én eksport kan rumme.</value>
+  </data>
+  <data name="HistoryExportUnavailable" xml:space="preserve">
+    <value>Eksport af sessionshistorik er ikke tilgængelig.</value>
+  </data>
+  <data name="HistoryFileCleanupFailed" xml:space="preserve">
+    <value>Eksporten blev ikke færdig, og Asura kunne ikke fjerne den midlertidige fil “{file}”. Slet den fra den valgte mappe, og prøv igen.</value>
+  </data>
+  <data name="HistoryFileExportCanceled" xml:space="preserve">
+    <value>Eksporten af sessionshistorik blev annulleret.</value>
+  </data>
+  <data name="HistoryFileSaveFailed" xml:space="preserve">
+    <value>Asura kunne ikke gemme historikfilen. Vælg en anden placering, og prøv igen.</value>
+  </data>
+  <data name="HistoryInProgress" xml:space="preserve">
+    <value>I gang</value>
+  </data>
+  <data name="HistoryOutcomeActive" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="HistoryOutcomeCanceled" xml:space="preserve">
+    <value>Annulleret</value>
+  </data>
+  <data name="HistoryOutcomeClosed" xml:space="preserve">
+    <value>Lukket</value>
+  </data>
+  <data name="HistoryOutcomeFailed" xml:space="preserve">
+    <value>Mislykket</value>
+  </data>
+  <data name="HistoryOutcomeForceTerminated" xml:space="preserve">
+    <value>Tvangsafsluttet</value>
+  </data>
+  <data name="HistoryOutcomeInterrupted" xml:space="preserve">
+    <value>Afbrudt</value>
+  </data>
+  <data name="HistoryPersistenceFailed" xml:space="preserve">
+    <value>Asura kunne ikke færdiggøre lagringen af den seneste historik. Prøv igen.</value>
+  </data>
+  <data name="HistoryPersistenceWaitCanceled" xml:space="preserve">
+    <value>Ventetiden på at gemme seneste sessioner blev annulleret.</value>
+  </data>
+  <data name="HistoryPickerFileType" xml:space="preserve">
+    <value>Asura-sessionshistorik</value>
+  </data>
+  <data name="HistoryReconcileCanceled" xml:space="preserve">
+    <value>Afstemningen af afbrudte seneste sessioner blev annulleret.</value>
+  </data>
+  <data name="HistoryReopenAvailable" xml:space="preserve">
+    <value>Genåbning åbner arbejdsområdet eller skærmen, som den er gemt nu. Historikken gemmer navne og tidspunkter, ikke hvad der var på skærmen.</value>
+  </data>
+  <data name="HistoryReopenUnavailable" xml:space="preserve">
+    <value>Arbejdsområdet eller skærmen, som sessionen kom fra, findes ikke længere eller er ikke tilgængelig på denne computer. Dens oplysninger bliver her til gennemsyn.</value>
+  </data>
+  <data name="HistoryResultCountMatched" xml:space="preserve">
+    <value>{count, number} matchede</value>
+  </data>
+  <data name="HistoryResultCountRetained" xml:space="preserve">
+    <value>{count, number} gemt</value>
+  </data>
+  <data name="HistoryRetentionChangedElsewhere" xml:space="preserve">
+    <value>Privatlivsindstillingerne for historik blev ændret et andet sted; den aktuelle politik blev genindlæst.</value>
+  </data>
+  <data name="HistoryRetentionCustom" xml:space="preserve">
+    <value>Tilpasset · {entries, number} / {days} dage</value>
+  </data>
+  <data name="HistoryRetentionCustomDescription" xml:space="preserve">
+    <value>Gem højst {entries, number} poster i op til {days} dage.</value>
+  </data>
+  <data name="HistoryRetentionDisabledSummary" xml:space="preserve">
+    <value>Sessionshistorik er deaktiveret; nyåbnede sessioner bliver ikke gemt.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Udvidet · 500 / 90 dage</value>
+  </data>
+  <data name="HistoryRetentionExtendedDescription" xml:space="preserve">
+    <value>Gem højst 500 poster i op til 90 dage.</value>
+  </data>
+  <data name="HistoryRetentionLoading" xml:space="preserve">
+    <value>Indlæser lokale privatlivsindstillinger for historik…</value>
+  </data>
+  <data name="HistoryRetentionMaximum" xml:space="preserve">
+    <value>Maksimum · 1.000 / 365 dage</value>
+  </data>
+  <data name="HistoryRetentionMaximumDescription" xml:space="preserve">
+    <value>Gem højst 1.000 poster i op til 365 dage.</value>
+  </data>
+  <data name="HistoryRetentionOffDescription" xml:space="preserve">
+    <value>Gem ikke sessionsmetadata. Eksisterende historik fjernes.</value>
+  </data>
+  <data name="HistoryRetentionPrivate" xml:space="preserve">
+    <value>Privat · 20 / 7 dage</value>
+  </data>
+  <data name="HistoryRetentionPrivateDescription" xml:space="preserve">
+    <value>Gem højst 20 poster i op til 7 dage.</value>
+  </data>
+  <data name="HistoryRetentionSaveCanceled" xml:space="preserve">
+    <value>Lagring af opbevaringstid for seneste sessioner blev annulleret.</value>
+  </data>
+  <data name="HistoryRetentionSaveFailed" xml:space="preserve">
+    <value>Asura kunne ikke gemme privatlivsindstillingerne for historik. Prøv igen.</value>
+  </data>
+  <data name="HistoryRetentionSaved" xml:space="preserve">
+    <value>Privatlivsindstillingerne for historik er gemt.</value>
+  </data>
+  <data name="HistoryRetentionSavedPruned" xml:space="preserve">
+    <value>Privatlivsindstillingerne for historik er gemt; {count, plural, one {# gemt post} other {# gemte poster}} fjernet.</value>
+  </data>
+  <data name="HistoryRetentionSettingsUnavailable" xml:space="preserve">
+    <value>Indstillinger for opbevaring af seneste sessioner er ikke tilgængelige.</value>
+  </data>
+  <data name="HistoryRetentionStandard" xml:space="preserve">
+    <value>Standard · 100 / 30 dage</value>
+  </data>
+  <data name="HistoryRetentionStandardDescription" xml:space="preserve">
+    <value>Gem højst 100 poster i op til 30 dage.</value>
+  </data>
+  <data name="HistoryRetentionSummary" xml:space="preserve">
+    <value>Lokal opbevaring af metadata: op til {entries, number} poster i {days} dage.</value>
+  </data>
+  <data name="HistoryRetentionUnavailable" xml:space="preserve">
+    <value>Privatlivsindstillingerne for historik er ikke tilgængelige ({code}).</value>
+  </data>
+  <data name="HistorySaveListFailed" xml:space="preserve">
+    <value>Asura kunne ikke gemme listen over seneste sessioner. {reason}</value>
+  </data>
+  <data name="HistorySearchNoMatch" xml:space="preserve">
+    <value>Ingen gemte sessioner matcher “{query}”.</value>
+  </data>
+  <data name="HistorySourceConnection" xml:space="preserve">
+    <value>Forbindelse</value>
+  </data>
+  <data name="HistorySourceScreen" xml:space="preserve">
+    <value>Skærm</value>
+  </data>
+  <data name="HistorySourceWorkspace" xml:space="preserve">
+    <value>Arbejdsområde</value>
+  </data>
+  <data name="HistoryStatusDisabled" xml:space="preserve">
+    <value>Sessionshistorik er deaktiveret i de lokale privatlivsindstillinger.</value>
+  </data>
+  <data name="HistoryStatusEmpty" xml:space="preserve">
+    <value>Sessioner, du åbner, vises her uden at gemme terminalindhold eller kommandoer.</value>
+  </data>
+  <data name="HistoryStatusListed" xml:space="preserve">
+    <value>Seneste sessioner gemmer kun navne, tidspunkter og lignende oplysninger. Terminalkommandoer og output gemmes ikke.</value>
+  </data>
+  <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
+    <value>Metadata for seneste sessioner er midlertidigt utilgængelig ({code}).</value>
+  </data>
+  <data name="HistoryUnavailable" xml:space="preserve">
+    <value>Metadata for seneste sessioner er ikke tilgængelig ({code}).</value>
+  </data>
+  <data name="HostRefusedCanceled" xml:space="preserve">
+    <value>Det blev annulleret.</value>
+  </data>
+  <data name="HostRefusedChangedMeanwhile" xml:space="preserve">
+    <value>Arbejdsområdet blev ændret, mens Asura arbejdede på det. Prøv igen.</value>
+  </data>
+  <data name="HostRefusedDeadline" xml:space="preserve">
+    <value>Det blev ikke færdigt i tide. Prøv igen.</value>
+  </data>
+  <data name="HostRefusedInUse" xml:space="preserve">
+    <value>Noget andet bruger den del af arbejdsområdet. Prøv igen om et øjeblik.</value>
+  </data>
+  <data name="HostRefusedNoLongerOpen" xml:space="preserve">
+    <value>En del af arbejdsområdet er ikke længere åben. Tjek, hvad der er åbent, og prøv derefter igen.</value>
+  </data>
+  <data name="HostRefusedUnsupported" xml:space="preserve">
+    <value>Arbejdsområdet kan ikke foretage den ændring.</value>
+  </data>
+  <data name="ImageFitName" xml:space="preserve">
+    <value>Tilpas billede til forhåndsvisningsområdet</value>
+  </data>
+  <data name="ImageFitTooltip" xml:space="preserve">
+    <value>Tilpas til forhåndsvisningsområdet</value>
+  </data>
+  <data name="ImageRotateLeft" xml:space="preserve">
+    <value>Roter til venstre</value>
+  </data>
+  <data name="ImageRotateRight" xml:space="preserve">
+    <value>Roter til højre</value>
+  </data>
+  <data name="ImageZoomIn" xml:space="preserve">
+    <value>Zoom ind</value>
+  </data>
+  <data name="ImageZoomOut" xml:space="preserve">
+    <value>Zoom ud</value>
+  </data>
+  <data name="KeySequenceSendFailed" xml:space="preserve">
+    <value>Asura kunne ikke sende den genvej til panelet. Prøv igen.</value>
+  </data>
+  <data name="KeySequenceStatusName" xml:space="preserve">
+    <value>Status for appens tastesekvens</value>
+  </data>
+  <data name="KeySequenceUnbound" xml:space="preserve">
+    <value>Den tast er ikke tildelt efter appens præfiks.</value>
+  </data>
+  <data name="KeySequenceWaiting" xml:space="preserve">
+    <value>{prefix} — venter på en kommando · {profile}</value>
+  </data>
+  <data name="KindBadgeLocal" xml:space="preserve">
+    <value>Lokal</value>
+  </data>
+  <data name="KindBadgeNewPanel" xml:space="preserve">
+    <value>Nyt panel</value>
+  </data>
+  <data name="KubernetesDiscardMessage" xml:space="preserve">
+    <value>{count, plural, one {Ikke-gemte manifestændringer i # Kubernetes-panel går tabt.} other {Ikke-gemte manifestændringer i # Kubernetes-paneler går tabt.}}</value>
+  </data>
+  <data name="KubernetesDiscardTitle" xml:space="preserve">
+    <value>Kasser ændringer i Kubernetes-manifest?</value>
+  </data>
+  <data name="LauncherAddConnection" xml:space="preserve">
+    <value>Tilføj forbindelse…</value>
+  </data>
+  <data name="LauncherCloseName" xml:space="preserve">
+    <value>Luk ny fane eller sessionsstarter</value>
+  </data>
+  <data name="LauncherCloseTooltip" xml:space="preserve">
+    <value>Luk starter</value>
+  </data>
+  <data name="LauncherDefaultTerminal" xml:space="preserve">
+    <value>Standardterminal</value>
+  </data>
+  <data name="LauncherGettingStartedName" xml:space="preserve">
+    <value>Kom i gang</value>
+  </data>
+  <data name="LauncherGettingStartedStatusName" xml:space="preserve">
+    <value>Status for Kom i gang</value>
+  </data>
+  <data name="LauncherHistoryFilterHelp" xml:space="preserve">
+    <value>Matcher titel, kilde, type, resultat eller sessions-ID.</value>
+  </data>
+  <data name="LauncherHistoryFilterName" xml:space="preserve">
+    <value>Filtrer sessionshistorik</value>
+  </data>
+  <data name="LauncherHistoryFilterTooltip" xml:space="preserve">
+    <value>Filtrer efter titel, kilde, type, resultat eller sessions-ID</value>
+  </data>
+  <data name="LauncherHistoryFilterWatermark" xml:space="preserve">
+    <value>Filtrer historik</value>
+  </data>
+  <data name="LauncherLayoutDesigner" xml:space="preserve">
+    <value>Layoutdesigner…</value>
+  </data>
+  <data name="LauncherManageConnections" xml:space="preserve">
+    <value>Administrer forbindelser…</value>
+  </data>
+  <data name="LauncherNoHistoryResults" xml:space="preserve">
+    <value>Ingen resultater i historikken</value>
+  </data>
+  <data name="LauncherNoSavedWorkspaces" xml:space="preserve">
+    <value>Ingen gemte arbejdsområder endnu.</value>
+  </data>
+  <data name="LauncherOpenSavedScreenName" xml:space="preserve">
+    <value>Åbn den gemte skærm {name} i en fane</value>
+  </data>
+  <data name="LauncherReopenSessionName" xml:space="preserve">
+    <value>Genåbn sessionen {title}</value>
+  </data>
+  <data name="LauncherSavedConnectionsHeading" xml:space="preserve">
+    <value>Gemte forbindelser</value>
+  </data>
+  <data name="LauncherSavedScreensHeading" xml:space="preserve">
+    <value>Gemte skærme</value>
+  </data>
+  <data name="LauncherSavedWorkspacesName" xml:space="preserve">
+    <value>Gemte arbejdsområder</value>
+  </data>
+  <data name="LauncherSearchName" xml:space="preserve">
+    <value>Søg i kommandoer, forbindelser, skærme, arbejdsområder og sessionshistorik</value>
+  </data>
+  <data name="LauncherSearchPrompt" xml:space="preserve">
+    <value>Søg…</value>
+  </data>
+  <data name="LauncherSecurePasswordStorage" xml:space="preserve">
+    <value>Sikker lagring af adgangskoder</value>
+  </data>
+  <data name="LauncherSetupCheckFailed" xml:space="preserve">
+    <value>Opsætningstjek mislykkedes</value>
+  </data>
+  <data name="LauncherStartSomethingNew" xml:space="preserve">
+    <value>Start noget nyt</value>
+  </data>
+  <data name="LauncherWorkspacesHeading" xml:space="preserve">
+    <value>Arbejdsområder</value>
+  </data>
+  <data name="LockBiometricReason" xml:space="preserve">
+    <value>låse Asura op</value>
+  </data>
+  <data name="LockEnrollAction" xml:space="preserve">
+    <value>Opret krypteret boks</value>
+  </data>
+  <data name="LockEnrollHeading" xml:space="preserve">
+    <value>Beskyt din lokale boks</value>
+  </data>
+  <data name="LockEnrollPrompt" xml:space="preserve">
+    <value>Asura kunne ikke få adgang til {store}. Vælg en adgangssætning på mindst {length, number} tegn til at kryptere dette arbejdsområdes legitimationsoplysninger. Hvis du mister den, kan de ikke gendannes.</value>
+  </data>
+  <data name="LockHeading" xml:space="preserve">
+    <value>Asura er låst</value>
+  </data>
+  <data name="LockPassphraseLabel" xml:space="preserve">
+    <value>Adgangssætning til boks</value>
+  </data>
+  <data name="LockPassphraseMismatch" xml:space="preserve">
+    <value>Adgangssætningerne stemmer ikke overens.</value>
+  </data>
+  <data name="LockPassphrasePrompt" xml:space="preserve">
+    <value>Indtast din adgangssætning for at låse den lokale boks op.</value>
+  </data>
+  <data name="LockPinLabel" xml:space="preserve">
+    <value>PIN-kode til oplåsning</value>
+  </data>
+  <data name="LockPinMismatch" xml:space="preserve">
+    <value>De to indtastede PIN-koder stemmer ikke overens.</value>
+  </data>
+  <data name="LockPinPrompt" xml:space="preserve">
+    <value>Indtast din PIN-kode for at fortsætte.</value>
+  </data>
+  <data name="LockPinRefused" xml:space="preserve">
+    <value>Den PIN-kode blev ikke godkendt.</value>
+  </data>
+  <data name="LockRepeatPassphraseName" xml:space="preserve">
+    <value>Gentag adgangssætning til boks</value>
+  </data>
+  <data name="LockRepeatPassphraseWatermark" xml:space="preserve">
+    <value>Gentag adgangssætning</value>
+  </data>
+  <data name="LockRetryWait" xml:space="preserve">
+    <value>Vent {seconds, number} s før næste forsøg.</value>
+  </data>
+  <data name="LockTimeoutFifteenMinutes" xml:space="preserve">
+    <value>Efter 15 minutter</value>
+  </data>
+  <data name="LockTimeoutFiveMinutes" xml:space="preserve">
+    <value>Efter 5 minutter</value>
+  </data>
+  <data name="LockTimeoutNever" xml:space="preserve">
+    <value>Aldrig</value>
+  </data>
+  <data name="LockTimeoutOneHour" xml:space="preserve">
+    <value>Efter 1 time</value>
+  </data>
+  <data name="LockTimeoutOneMinute" xml:space="preserve">
+    <value>Efter 1 minut</value>
+  </data>
+  <data name="LockUnlockAction" xml:space="preserve">
+    <value>Lås op</value>
+  </data>
+  <data name="LockUnlockBiometricsName" xml:space="preserve">
+    <value>Lås op med biometri</value>
+  </data>
+  <data name="LockUnlockName" xml:space="preserve">
+    <value>Lås Asura op</value>
+  </data>
+  <data name="LockUnlockWith" xml:space="preserve">
+    <value>Lås op med {method}</value>
+  </data>
+  <data name="LockVaultFileFailed" xml:space="preserve">
+    <value>Asura kunne ikke åbne eller gemme boksen. Tjek profilfilerne, og prøv igen.</value>
+  </data>
+  <data name="LockedDiscardMessage" xml:space="preserve">
+    <value>Ikke-gemte ændringer går tabt.</value>
+  </data>
+  <data name="LockedDiscardTitle" xml:space="preserve">
+    <value>Kasser ikke-gemte ændringer?</value>
+  </data>
+  <data name="LockedErrorHidden" xml:space="preserve">
+    <value>Lås Asura op for at se hvorfor.</value>
+  </data>
+  <data name="MainAgentChooseModels" xml:space="preserve">
+    <value>Vælg de modeller, agenten bruger, i AI-indstillinger, og send derefter igen.</value>
+  </data>
+  <data name="MainAgentFinishedBody" xml:space="preserve">
+    <value>Agenten i “{workspace}” har afsluttet sin kørsel og er klar til gennemsyn.</value>
+  </data>
+  <data name="MainAgentFinishedTitle" xml:space="preserve">
+    <value>Agent færdig</value>
+  </data>
+  <data name="MainAgentMixedPolicies" xml:space="preserve">
+    <value>Nogle faner her følger en gemt skærms egen agentpolitik, mens andre følger AI-indstillinger, så agenten kan ikke arbejde på tværs af dem samtidig. Luk de faner, du ikke har brug for den til, eller giv deres gemte skærme den samme agentpolitik.</value>
+  </data>
+  <data name="MainAgentNoTabs" xml:space="preserve">
+    <value>Der er ingen åbne faner, som agenten kan arbejde i. Åbn en fane, og send derefter igen.</value>
+  </data>
+  <data name="MainAgentPanelPinTip" xml:space="preserve">
+    <value>Fastgør til arbejdsområdets layout</value>
+  </data>
+  <data name="MainAgentPanelUnpinTip" xml:space="preserve">
+    <value>Frigør — flyd over arbejdsområdet</value>
+  </data>
+  <data name="MainAgentPanelsClosed" xml:space="preserve">
+    <value>Nogle paneler, som agenten var sat til at arbejde i, er blevet lukket. Vælg, hvor den skal arbejde, og send derefter igen.</value>
+  </data>
+  <data name="MainAgentPoliciesConflict" xml:space="preserve">
+    <value>Agentpolitikkerne for de gemte skærme, der er åbne her, kan ikke kombineres. Luk de faner, du ikke har brug for agenten til, eller rediger agentpolitikken for deres gemte skærme.</value>
+  </data>
+  <data name="MainAgentPolicyModelsDiffer" xml:space="preserve">
+    <value>Fanerne her stammer fra gemte skærme, hvis agentpolitikker bruger forskellige AI-udbydere eller -modeller. Luk de faner, du ikke har brug for agenten til, eller vælg den samme udbyder og model for de gemte skærme.</value>
+  </data>
+  <data name="MainAgentRunFailedBody" xml:space="preserve">
+    <value>Agenten i “{workspace}” stoppede med en fejl. Åbn agentpanelet for at se, hvad der gik galt.</value>
+  </data>
+  <data name="MainAgentRunFailedTitle" xml:space="preserve">
+    <value>Agentkørsel mislykkedes</value>
+  </data>
+  <data name="MainAgentRunning" xml:space="preserve">
+    <value>Kører</value>
+  </data>
+  <data name="MainAgentScreenAllowBeforeSending" xml:space="preserve">
+    <value>Åbn den gemte skærm i en fane, gennemse den, og giv agenten tilladelse til at bruge den, før du sender.</value>
+  </data>
+  <data name="MainAgentScreenAllowed" xml:space="preserve">
+    <value>Agenten kan bruge “{tab}” og dens {panels}. Senere ændringer af den gemte skærm ændrer ikke, hvilken fane agenten bruger.</value>
+  </data>
+  <data name="MainAgentScreenChanged" xml:space="preserve">
+    <value>Den gemte skærm blev ændret eller fjernet. Vælg den igen, og gennemse den derefter.</value>
+  </data>
+  <data name="MainAgentScreenChangedBeforeOpening" xml:space="preserve">
+    <value>Den gemte skærm blev ændret eller fjernet. Vælg den igen, før du åbner den i en fane.</value>
+  </data>
+  <data name="MainAgentScreenMismatch" xml:space="preserve">
+    <value>Den nye fane matcher ikke længere den gemte skærm, så agenten har ikke adgang. Vælg den gemte skærm igen.</value>
+  </data>
+  <data name="MainAgentScreenNoAccess" xml:space="preserve">
+    <value>At vælge en gemt skærm giver ikke agenten adgang. Åbn den i en fane, gennemse fanen, og giv derefter agenten tilladelse til at bruge den.</value>
+  </data>
+  <data name="MainAgentScreenOpenCanceled" xml:space="preserve">
+    <value>Åbning af den gemte skærm blev annulleret. Agenten har ikke adgang.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailed" xml:space="preserve">
+    <value>Asura kunne ikke åbne den gemte skærm i en fane, så agenten har ikke adgang. Prøv igen.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailedWithReason" xml:space="preserve">
+    <value>Asura kunne ikke åbne den gemte skærm i en fane, så agenten har ikke adgang. {reason}</value>
+  </data>
+  <data name="MainAgentScreenOpenFirst" xml:space="preserve">
+    <value>Åbn den gemte skærm i en fane, før du giver agenten tilladelse til at bruge den.</value>
+  </data>
+  <data name="MainAgentScreenOpened" xml:space="preserve">
+    <value>Åbnede “{tab}” med {panels}. Gennemse fanen, og giv derefter agenten tilladelse til at bruge den.</value>
+  </data>
+  <data name="MainAgentScreenOpening" xml:space="preserve">
+    <value>Åbner “{screen}” i en ny fane. Agenten har ikke adgang endnu.</value>
+  </data>
+  <data name="MainAgentScreenSelected" xml:space="preserve">
+    <value>Valgte “{screen}”. Agenten har ikke adgang endnu. Åbn den i en fane, gennemse fanen, og giv derefter agenten tilladelse til at bruge den.</value>
+  </data>
+  <data name="MainAgentScreenTabClosed" xml:space="preserve">
+    <value>Den fane, agenten havde tilladelse til at bruge, er ikke åben længere. Åbn den gemte skærm igen, og gennemse den.</value>
+  </data>
+  <data name="MainAgentScreenTabNotVisible" xml:space="preserve">
+    <value>Den fane, du gennemså, er ikke længere den synlige fane. Gå tilbage til den, eller åbn den gemte skærm igen.</value>
+  </data>
+  <data name="MainAgentScreenUnavailable" xml:space="preserve">
+    <value>Den gemte skærm er ikke tilgængelig længere. Vælg en anden.</value>
+  </data>
+  <data name="MainAgentTabClosed" xml:space="preserve">
+    <value>Den fane, som agenten var sat til at arbejde i, er blevet lukket. Vælg, hvor den skal arbejde, og send derefter igen.</value>
+  </data>
+  <data name="MainAgentWaitingForAnswer" xml:space="preserve">
+    <value>Venter på dit svar</value>
+  </data>
+  <data name="MainAgentWaitingForApproval" xml:space="preserve">
+    <value>Venter på godkendelse</value>
+  </data>
+  <data name="MainAgentWaitingForPermission" xml:space="preserve">
+    <value>Venter på systemtilladelse</value>
+  </data>
+  <data name="MainAgentWorkingInPanel" xml:space="preserve">
+    <value>AI-agent arbejder i dette panel</value>
+  </data>
+  <data name="MainAppearanceAppPreviewActive" xml:space="preserve">
+    <value>Forhåndsvisning af appens udseende er aktiv.</value>
+  </data>
+  <data name="MainAppearanceAppRestored" xml:space="preserve">
+    <value>Gemt udseende for appen er gendannet.</value>
+  </data>
+  <data name="MainAppearanceAppSaved" xml:space="preserve">
+    <value>Appens udseende er gemt.</value>
+  </data>
+  <data name="MainAppearanceAppSavedAutomatically" xml:space="preserve">
+    <value>Appens udseende blev gemt automatisk.</value>
+  </data>
+  <data name="MainAppearancePreviewIntro" xml:space="preserve">
+    <value>Forhåndsvis ændringer, og anvend eller annuller derefter hver sektion uafhængigt.</value>
+  </data>
+  <data name="MainAppearanceSavesAutomatically" xml:space="preserve">
+    <value>Udseende gemmes automatisk.</value>
+  </data>
+  <data name="MainAppearanceTerminalPreviewActive" xml:space="preserve">
+    <value>Forhåndsvisning af terminalens udseende er aktiv.</value>
+  </data>
+  <data name="MainAppearanceTerminalRestored" xml:space="preserve">
+    <value>Gemt udseende for terminalen er gendannet.</value>
+  </data>
+  <data name="MainBrowserConnectionNotInCatalog" xml:space="preserve">
+    <value>Browserforbindelsen findes ikke længere i kataloget. Reparer den gemte skærm med en lokal forbindelse eller SSH-forbindelse.</value>
+  </data>
+  <data name="MainBrowserEngineMissing" xml:space="preserve">
+    <value>Denne udgave af Asura indeholder ikke browsermotoren. Installer den fulde udgave for at tilføje browserpaneler.</value>
+  </data>
+  <data name="MainBrowserLinkFailed" xml:space="preserve">
+    <value>Browseren kunne ikke åbne linket. Prøv at åbne det igen.</value>
+  </data>
+  <data name="MainBrowserNeedsLocalOrSsh" xml:space="preserve">
+    <value>En browser kan kun bruge en lokal forbindelse eller en SSH-forbindelse.</value>
+  </data>
+  <data name="MainBrowserNeedsTab" xml:space="preserve">
+    <value>Åbn først en fane, og føj derefter et browserpanel til den.</value>
+  </data>
+  <data name="MainBrowserRouteGone" xml:space="preserve">
+    <value>Den browserrute, som denne side bruger, er ikke længere tilgængelig.</value>
+  </data>
+  <data name="MainBrowserRouteNotLocalOrSsh" xml:space="preserve">
+    <value>Denne browserrute er ikke en lokal forbindelse eller en SSH-forbindelse.</value>
+  </data>
+  <data name="MainBrowserStartFailedReopen" xml:space="preserve">
+    <value>Browseren kunne ikke starte. Luk panelet, og åbn det igen.</value>
+  </data>
+  <data name="MainBrowserStartFailedRestart" xml:space="preserve">
+    <value>Browseren kunne ikke starte. Genstart Asura, og prøv derefter igen.</value>
+  </data>
+  <data name="MainBrowserTitle" xml:space="preserve">
+    <value>Browser</value>
+  </data>
+  <data name="MainBrowserUnavailable" xml:space="preserve">
+    <value>Den indlejrede browser er ikke tilgængelig i denne udgave.</value>
+  </data>
+  <data name="MainBuildLacksDatabase" xml:space="preserve">
+    <value>Denne udgave af Asura indeholder ikke databasedriverne.</value>
+  </data>
+  <data name="MainBuildLacksDocker" xml:space="preserve">
+    <value>Denne udgave af Asura indeholder ikke Docker-understøttelse.</value>
+  </data>
+  <data name="MainBuildLacksGit" xml:space="preserve">
+    <value>Denne udgave af Asura indeholder ikke Git-understøttelse.</value>
+  </data>
+  <data name="MainChooseDatabaseConnection" xml:space="preserve">
+    <value>Vælg en databaseforbindelse fra panelvælgeren.</value>
+  </data>
+  <data name="MainChooseIsolatedWorkspace" xml:space="preserve">
+    <value>Vælg et gemt isoleret arbejdsområde for at genskabe dets miljø.</value>
+  </data>
+  <data name="MainCloseEditorBeforeSavedTab" xml:space="preserve">
+    <value>Luk den aktuelle editor, før du tilføjer en gemt fane.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeChangingTabs" xml:space="preserve">
+    <value>Luk det aktuelle overlay, før du skifter fane.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeCreatingTab" xml:space="preserve">
+    <value>Luk det aktuelle overlay, før du opretter en fane.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeTerminalTab" xml:space="preserve">
+    <value>Luk det aktuelle overlay, før du opretter en terminalfane.</value>
+  </data>
+  <data name="MainCommandNotAvailableHere" xml:space="preserve">
+    <value>Ikke tilgængelig her</value>
+  </data>
+  <data name="MainCommandPaletteAction" xml:space="preserve">
+    <value>{shortcut}  Søg</value>
+  </data>
+  <data name="MainCommandPaletteSettingsAction" xml:space="preserve">
+    <value>{shortcut}  Søg og kommandoer</value>
+  </data>
+  <data name="MainConfiguredRoot" xml:space="preserve">
+    <value>Konfigureret rod</value>
+  </data>
+  <data name="MainConnectionCannotOpenPanel" xml:space="preserve">
+    <value>“{connection}” kan ikke åbne {panel}. Vælg en anden forbindelse.</value>
+  </data>
+  <data name="MainConnectionCantOpenFiles" xml:space="preserve">
+    <value>Den forbindelse kan ikke åbne et Filer-panel. Vælg en filforbindelse fra panelvælgeren.</value>
+  </data>
+  <data name="MainConnectionMissing" xml:space="preserve">
+    <value>Den forbindelse findes ikke længere.</value>
+  </data>
+  <data name="MainConnectionStillStarting" xml:space="preserve">
+    <value>Forbindelsen starter stadig.</value>
+  </data>
+  <data name="MainConnectionUnavailableOnPlatform" xml:space="preserve">
+    <value>Den forbindelse er ikke tilgængelig på denne platform.</value>
+  </data>
+  <data name="MainDatabaseConnectionMissing" xml:space="preserve">
+    <value>Den databaseforbindelse findes ikke længere.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailable" xml:space="preserve">
+    <value>Databasedriverne er ikke tilgængelige i denne udgave.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailableStatus" xml:space="preserve">
+    <value>Databasedrivere er ikke tilgængelige i denne udgave</value>
+  </data>
+  <data name="MainDatabasePanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Databasepanelet blev ændret, før forbindelsen kunne skiftes.</value>
+  </data>
+  <data name="MainDatabasePanelClosed" xml:space="preserve">
+    <value>Det databasepanel er ikke længere åbent.</value>
+  </data>
+  <data name="MainDatabaseTitle" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="MainDefaultLocalShell" xml:space="preserve">
+    <value>Lokal standardshell</value>
+  </data>
+  <data name="MainDefinitionBundleIntro" xml:space="preserve">
+    <value>Eksporter inkluderer gemte indstillinger, men ikke legitimationsoplysninger eller terminalindhold.</value>
+  </data>
+  <data name="MainDockerContainerDetail" xml:space="preserve">
+    <value>Container {container}</value>
+  </data>
+  <data name="MainDockerNeedsLocalOrSsh" xml:space="preserve">
+    <value>Et Docker-panel kan kun bruge en lokal forbindelse eller en SSH-forbindelse.</value>
+  </data>
+  <data name="MainDockerPanelClosed" xml:space="preserve">
+    <value>Det Docker-panel er ikke længere åbent.</value>
+  </data>
+  <data name="MainDockerPanelConnectionUnavailable" xml:space="preserve">
+    <value>Docker-panelets forbindelse er ikke længere tilgængelig.</value>
+  </data>
+  <data name="MainDockerPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Docker-paneler kan kun bruge en lokal forbindelse eller en SSH-forbindelse.</value>
+  </data>
+  <data name="MainDockerUnavailable" xml:space="preserve">
+    <value>Docker-understøttelse er ikke tilgængelig i denne udgave.</value>
+  </data>
+  <data name="MainEnvironmentRecreateCanceled" xml:space="preserve">
+    <value>Genskabelse af arbejdsområdets miljø blev annulleret.</value>
+  </data>
+  <data name="MainEnvironmentRecreateFailed" xml:space="preserve">
+    <value>Asura kunne ikke opsætte arbejdsområdet igen. Luk arbejdsområdet, og åbn det igen.</value>
+  </data>
+  <data name="MainFileConnectionMissing" xml:space="preserve">
+    <value>Den filforbindelse findes ikke længere.</value>
+  </data>
+  <data name="MainFileConnectionNotReady" xml:space="preserve">
+    <value>Den filforbindelse er ikke klar endnu.</value>
+  </data>
+  <data name="MainFileConnectionsUnavailable" xml:space="preserve">
+    <value>Filforbindelser er ikke tilgængelige i denne udgave</value>
+  </data>
+  <data name="MainFilesNeedWorkspaceOrConnection" xml:space="preserve">
+    <value>Åbn et arbejdsområde, eller gem en forbindelse først.</value>
+  </data>
+  <data name="MainFilesPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Filer-panelet blev ændret, før forbindelsen kunne skiftes.</value>
+  </data>
+  <data name="MainFilesPanelClosed" xml:space="preserve">
+    <value>Det Filer-panel er ikke længere åbent.</value>
+  </data>
+  <data name="MainFilesPanelNoSession" xml:space="preserve">
+    <value>Dette Filer-panel har ingen hostet session at lukke.</value>
+  </data>
+  <data name="MainGitHostConnectionMissing" xml:space="preserve">
+    <value>Den gemte forbindelse, som denne Git-forbindelse bruger, findes ikke længere. Rediger Git-forbindelsen, og vælg dens SSH-forbindelse igen.</value>
+  </data>
+  <data name="MainGitNeedsLocalOrSsh" xml:space="preserve">
+    <value>Et Git-panel kan kun bruge en lokal forbindelse eller en SSH-forbindelse.</value>
+  </data>
+  <data name="MainGitPanelConnectionUnavailable" xml:space="preserve">
+    <value>Git-panelets forbindelse er ikke længere tilgængelig.</value>
+  </data>
+  <data name="MainGitPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Git-paneler kan kun bruge en lokal forbindelse eller en SSH-forbindelse.</value>
+  </data>
+  <data name="MainGitUnavailable" xml:space="preserve">
+    <value>Git-understøttelse er ikke tilgængelig i denne udgave.</value>
+  </data>
+  <data name="MainInvalidStartupLocation" xml:space="preserve">
+    <value>Dette panel har en ugyldig startplacering. Reparer den gemte skærm med en placering, der understøttes af dens filudbyder.</value>
+  </data>
+  <data name="MainInvalidStartupUrl" xml:space="preserve">
+    <value>Dette panel har en ugyldig start-URL. Reparer den gemte skærm med en fuldstændig HTTP- eller HTTPS-adresse.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpen" xml:space="preserve">
+    <value>Arbejdsområdets isolering blev ændret, mens dette arbejdsområde var åbent. Luk og genåbn det for at anvende den nye isoleringsindstilling.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpening" xml:space="preserve">
+    <value>Arbejdsområdets isolering eller værtsmonteringer blev ændret, mens arbejdsområdet åbnede. Åbn det igen for at bruge den gemte konfiguration.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRecovering" xml:space="preserve">
+    <value>Arbejdsområdets isolering eller værtsmonteringer blev ændret, mens gendannelsen blev forberedt. Kasser gendannelsessnapshottet, eller gendan det igen med den gemte konfiguration.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRestoring" xml:space="preserve">
+    <value>Arbejdsområdets isolering eller værtsmonteringer blev ændret, mens arbejdsområdet blev gendannet. Gendan det igen for at bruge den gemte konfiguration.</value>
+  </data>
+  <data name="MainIsolationRestartFailed" xml:space="preserve">
+    <value>Asura kunne ikke genstarte arbejdsområdet for at anvende dets nye isoleringsindstillinger. Luk arbejdsområdet, og åbn det igen.</value>
+  </data>
+  <data name="MainIsolationServicesUnavailable" xml:space="preserve">
+    <value>Tjenester til isolering af arbejdsområder er ikke tilgængelige i denne appudgave. Ingen proces blev startet på værten.</value>
+  </data>
+  <data name="MainIsolationUnavailableOnHost" xml:space="preserve">
+    <value>Isolering af arbejdsområder er ikke tilgængelig på denne vært.</value>
+  </data>
+  <data name="MainLauncherShortcutSummary" xml:space="preserve">
+    <value>{workspaces} arbejdsområder   {settings} indstillinger   {search} søg</value>
+  </data>
+  <data name="MainLayoutSaveFailed" xml:space="preserve">
+    <value>Asura kunne ikke gemme arbejdsområdets layout. Prøv igen.</value>
+  </data>
+  <data name="MainLocalConnectionMissing" xml:space="preserve">
+    <value>Den lokale forbindelse findes ikke længere.</value>
+  </data>
+  <data name="MainLocalSystemWorkspaceName" xml:space="preserve">
+    <value>Lokalt system</value>
+  </data>
+  <data name="MainMcpAddMissingCredentials" xml:space="preserve">
+    <value>{count, plural, one {Tilføj den manglende legitimationsoplysning.} other {Tilføj # manglende legitimationsoplysninger.}}</value>
+  </data>
+  <data name="MainMcpChangedBeforeTest" xml:space="preserve">
+    <value>MCP-serveren blev ændret, før testen kunne starte.</value>
+  </data>
+  <data name="MainMcpChooseTool" xml:space="preserve">
+    <value>Vælg mindst ét værktøj, før du aktiverer denne server.</value>
+  </data>
+  <data name="MainMcpCleanupUncertain" xml:space="preserve">
+    <value>Oprydning usikker</value>
+  </data>
+  <data name="MainMcpCleanupUncertainDetail" xml:space="preserve">
+    <value>En tidligere MCP-proces kører muligvis stadig. Genstart Asura, før du prøver igen.</value>
+  </data>
+  <data name="MainMcpCredentialMissing" xml:space="preserve">
+    <value>Legitimationsoplysning mangler</value>
+  </data>
+  <data name="MainMcpDegraded" xml:space="preserve">
+    <value>Forringet</value>
+  </data>
+  <data name="MainMcpEnabledForRuns" xml:space="preserve">
+    <value>Aktiveret til nye kørsler</value>
+  </data>
+  <data name="MainMcpFailed" xml:space="preserve">
+    <value>Mislykket</value>
+  </data>
+  <data name="MainMcpHealthy" xml:space="preserve">
+    <value>Sund</value>
+  </data>
+  <data name="MainMcpLastTestPassed" xml:space="preserve">
+    <value>Seneste test bestået</value>
+  </data>
+  <data name="MainMcpNoTools" xml:space="preserve">
+    <value>Ingen værktøjer aktiveret</value>
+  </data>
+  <data name="MainMcpReady" xml:space="preserve">
+    <value>Klar.</value>
+  </data>
+  <data name="MainMcpReviewSettings" xml:space="preserve">
+    <value>Gennemgå denne servers indstillinger, før du tester eller slår den til.</value>
+  </data>
+  <data name="MainMcpStarting" xml:space="preserve">
+    <value>Starter</value>
+  </data>
+  <data name="MainMcpStopped" xml:space="preserve">
+    <value>Stoppet</value>
+  </data>
+  <data name="MainMcpTestCanceled" xml:space="preserve">
+    <value>Testen af MCP-serveren blev annulleret.</value>
+  </data>
+  <data name="MainMcpTestFailed" xml:space="preserve">
+    <value>Asura kunne ikke færdiggøre testen af MCP-serveren. Prøv igen.</value>
+  </data>
+  <data name="MainMcpTestMismatch" xml:space="preserve">
+    <value>Testresultatet stemte ikke overens med de gemte serverindstillinger.</value>
+  </data>
+  <data name="MainMcpTestOnly" xml:space="preserve">
+    <value>Du kan teste denne server, men agenten kan ikke bruge den.</value>
+  </data>
+  <data name="MainMcpTestPassedDetail" xml:space="preserve">
+    <value>Testet {completed}. Fandt {discovered}; {enabled}</value>
+  </data>
+  <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
+    <value>Testet {completed}. Fandt {discovered}; {enabled} Ingen værktøjer er aktiveret til agentkørsler.</value>
+  </data>
+  <data name="MainMcpTestUnavailable" xml:space="preserve">
+    <value>Test ikke tilgængelig</value>
+  </data>
+  <data name="MainMcpTesting" xml:space="preserve">
+    <value>Tester</value>
+  </data>
+  <data name="MainMcpTestingDetail" xml:space="preserve">
+    <value>Tester forbindelsen og indlæser dens værktøjer…</value>
+  </data>
+  <data name="MainMcpTrustedDisabled" xml:space="preserve">
+    <value>Betroet · deaktiveret til kørsler</value>
+  </data>
+  <data name="MainMcpUntrusted" xml:space="preserve">
+    <value>Ikke betroet</value>
+  </data>
+  <data name="MainMonitoredConnectionNotInCatalog" xml:space="preserve">
+    <value>Den forbindelse, dette panel overvåger, findes ikke længere i kataloget. Reparer den gemte skærm med en forbindelse, der stadig findes, eller fjern den fra panelet for at overvåge den lokale vært.</value>
+  </data>
+  <data name="MainNewWorkspace" xml:space="preserve">
+    <value>Nyt arbejdsområde</value>
+  </data>
+  <data name="MainOpenDocker" xml:space="preserve">
+    <value>Åbn Docker</value>
+  </data>
+  <data name="MainOpenFiles" xml:space="preserve">
+    <value>Åbn Filer</value>
+  </data>
+  <data name="MainOpenGit" xml:space="preserve">
+    <value>Åbn Git</value>
+  </data>
+  <data name="MainOpenKubernetes" xml:space="preserve">
+    <value>Åbn Kubernetes</value>
+  </data>
+  <data name="MainOpenLocalWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Åbn et arbejdsområde med en lokal forbindelse, før du opretter en fane.</value>
+  </data>
+  <data name="MainOpenProcesses" xml:space="preserve">
+    <value>Åbn Processer</value>
+  </data>
+  <data name="MainOpenStatistics" xml:space="preserve">
+    <value>Åbn Statistik</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingBrowser" xml:space="preserve">
+    <value>Åbn en arbejdsområdefane, før du tilføjer et browserpanel.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDatabase" xml:space="preserve">
+    <value>Åbn en arbejdsområdefane, før du tilføjer et databasepanel.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDocker" xml:space="preserve">
+    <value>Åbn en arbejdsområdefane, før du tilføjer et Docker-panel.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingFiles" xml:space="preserve">
+    <value>Åbn en arbejdsområdefane, før du tilføjer et Filer-panel.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingGit" xml:space="preserve">
+    <value>Åbn en arbejdsområdefane, før du tilføjer et Git-panel.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingPanel" xml:space="preserve">
+    <value>Åbn en arbejdsområdefane, før du tilføjer et panel.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingProcesses" xml:space="preserve">
+    <value>Åbn en arbejdsområdefane, før du tilføjer et Processer-panel.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingStatistics" xml:space="preserve">
+    <value>Åbn en arbejdsområdefane, før du tilføjer et Statistik-panel.</value>
+  </data>
+  <data name="MainOpenTabBeforeSplittingPanel" xml:space="preserve">
+    <value>Åbn en arbejdsområdefane, før du opdeler et panel.</value>
+  </data>
+  <data name="MainOpenTerminal" xml:space="preserve">
+    <value>Åbn Terminal</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeAddingPanel" xml:space="preserve">
+    <value>Åbn et arbejdsområde, før du tilføjer et panel.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeConnectionTab" xml:space="preserve">
+    <value>Åbn et arbejdsområde, før du tilføjer en gemt forbindelse som en fane.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Åbn et arbejdsområde, før du opretter en fane.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeDatabaseTab" xml:space="preserve">
+    <value>Åbn et arbejdsområde, før du åbner en databasefane.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectPanel" xml:space="preserve">
+    <value>Åbn et arbejdsområde, før du åbner et objekt i et panel.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectTab" xml:space="preserve">
+    <value>Åbn et arbejdsområde, før du åbner et objekt i en fane.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
+    <value>Åbn et arbejdsområde, før du tilføjer en gemt skærm som en fane.</value>
+  </data>
+  <data name="MainPanelCantSwitchConnection" xml:space="preserve">
+    <value>Denne paneltype understøtter ikke skift af forbindelse.</value>
+  </data>
+  <data name="MainPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Panelet blev ændret, før forbindelsen kunne skiftes.</value>
+  </data>
+  <data name="MainPanelClosed" xml:space="preserve">
+    <value>Det panel er ikke længere åbent.</value>
+  </data>
+  <data name="MainPanelConnectionUnavailable" xml:space="preserve">
+    <value>Dette panel henviser til en forbindelse, der ikke er tilgængelig. Reparer den gemte skærm i Indstillinger.</value>
+  </data>
+  <data name="MainPanelFallbackTitle" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="MainPanelTypeUnavailableInBuild" xml:space="preserve">
+    <value>{panel}-paneler er ikke tilgængelige i denne version af Asura.</value>
+  </data>
+  <data name="MainRecentKindUnsupported" xml:space="preserve">
+    <value>Den type seneste session kan ikke genåbnes her.</value>
+  </data>
+  <data name="MainRecentSourceUnavailable" xml:space="preserve">
+    <value>Arbejdsområdet eller skærmen, som sessionen kom fra, findes ikke længere eller er ikke tilgængelig på denne computer.</value>
+  </data>
+  <data name="MainRecoveredBrowserAddressInvalid" xml:space="preserve">
+    <value>Den gendannede browseradresse er ugyldig.</value>
+  </data>
+  <data name="MainRecoveredBrowserConnectionUnavailable" xml:space="preserve">
+    <value>Den gendannede browserforbindelse er ikke længere tilgængelig.</value>
+  </data>
+  <data name="MainRecoveredBrowserProfileUnavailable" xml:space="preserve">
+    <value>Den gendannede browserprofil er ikke tilgængelig. {reason}</value>
+  </data>
+  <data name="MainRecoveredDockerUnavailable" xml:space="preserve">
+    <value>Den gendannede Docker-forbindelse er ikke længere tilgængelig.</value>
+  </data>
+  <data name="MainRecoveredGitUnavailable" xml:space="preserve">
+    <value>Den gendannede Git-forbindelse er ikke længere tilgængelig.</value>
+  </data>
+  <data name="MainRecoveredLayoutName" xml:space="preserve">
+    <value>Gendannet runtime-layout</value>
+  </data>
+  <data name="MainRecoveredMonitorUnavailable" xml:space="preserve">
+    <value>Den gendannede overvågningsforbindelse er ikke længere tilgængelig.</value>
+  </data>
+  <data name="MainRecoveredPanelTypeUnavailable" xml:space="preserve">
+    <value>Denne gendannede paneltype er ikke tilgængelig i den aktuelle udgave.</value>
+  </data>
+  <data name="MainRecoveredTerminalUnavailable" xml:space="preserve">
+    <value>Den gendannede terminalforbindelse er ikke længere tilgængelig. Reparer eller genskab forbindelsen, og genåbn derefter panelet.</value>
+  </data>
+  <data name="MainRecoveryInvalidTarget" xml:space="preserve">
+    <value>Gendannelsestilstanden indeholder et ugyldigt mål.</value>
+  </data>
+  <data name="MainRecoveryReopenFailed" xml:space="preserve">
+    <value>Asura kunne ikke genåbne det, der var åbent før. Åbn dine arbejdsområder igen fra sidepanelet.</value>
+  </data>
+  <data name="MainRedisUnavailable" xml:space="preserve">
+    <value>Redis-understøttelse er ikke tilgængelig i denne udgave.</value>
+  </data>
+  <data name="MainRestorePreferenceLoadFailed" xml:space="preserve">
+    <value>Asura kunne ikke indlæse indstillingen for gendannelse af vinduer. Tjek den i Indstillinger.</value>
+  </data>
+  <data name="MainRestorePreferenceSaveFailed" xml:space="preserve">
+    <value>Asura kunne ikke gemme indstillingen for gendannelse af vinduer. Prøv igen.</value>
+  </data>
+  <data name="MainRestoreReadFailed" xml:space="preserve">
+    <value>Asura kunne ikke læse, hvad der var åbent før. Åbn dine arbejdsområder igen fra sidepanelet.</value>
+  </data>
+  <data name="MainRestoreWindowsFailed" xml:space="preserve">
+    <value>Asura kunne ikke gendanne dine tidligere vinduer. Åbn dine arbejdsområder igen fra sidepanelet.</value>
+  </data>
+  <data name="MainRestoringWorkspace" xml:space="preserve">
+    <value>Gendanner arbejdsområdets paneler og forbindelser…</value>
+  </data>
+  <data name="MainRouteMissing" xml:space="preserve">
+    <value>Den rute findes ikke længere.</value>
+  </data>
+  <data name="MainSavedDatabaseConnectionMissing" xml:space="preserve">
+    <value>Den gemte databaseforbindelse findes ikke længere.</value>
+  </data>
+  <data name="MainScreenDefaultDescription" xml:space="preserve">
+    <value>Genbrugelig skærm</value>
+  </data>
+  <data name="MainScreenMissing" xml:space="preserve">
+    <value>Den gemte skærm findes ikke længere.</value>
+  </data>
+  <data name="MainScreenMissingLayout" xml:space="preserve">
+    <value>Manglende layout</value>
+  </data>
+  <data name="MainSearchConnectionCategory" xml:space="preserve">
+    <value>Forbindelse · {kind}</value>
+  </data>
+  <data name="MainSearchRecentCategory" xml:space="preserve">
+    <value>Seneste session · {kind}</value>
+  </data>
+  <data name="MainSearchScreenCategory" xml:space="preserve">
+    <value>Gemt skærm · {layout}</value>
+  </data>
+  <data name="MainSelectRunningContainer" xml:space="preserve">
+    <value>Vælg en kørende container, før du åbner en shell.</value>
+  </data>
+  <data name="MainSftpDetail" xml:space="preserve">
+    <value>SSH-forbindelse {connection} · {root}</value>
+  </data>
+  <data name="MainSshTunnelMissing" xml:space="preserve">
+    <value>Den SSH-tunnelforbindelse findes ikke længere.</value>
+  </data>
+  <data name="MainTabMoved" xml:space="preserve">
+    <value>Flyttede fanen “{tab}” til position {position, number} af {count, number}.</value>
+  </data>
+  <data name="MainTerminalAddNeedsLocal" xml:space="preserve">
+    <value>Åbn et arbejdsområde med en lokal forbindelse, før du tilføjer et terminalpanel.</value>
+  </data>
+  <data name="MainTerminalChangedBeforeSwitch" xml:space="preserve">
+    <value>Terminalen blev ændret, før forbindelsen kunne skiftes.</value>
+  </data>
+  <data name="MainTerminalPanelClosed" xml:space="preserve">
+    <value>Det terminalpanel er ikke længere åbent.</value>
+  </data>
+  <data name="MainTerminalSplitNeedsLocal" xml:space="preserve">
+    <value>Åbn et arbejdsområde med en lokal forbindelse, før du opdeler et terminalpanel.</value>
+  </data>
+  <data name="MainTerminalTitle" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="MainTunnelPasswordNeedsSave" xml:space="preserve">
+    <value>Adgangskoder til tunneler gemmes i {store}. Gem forbindelsen for at bruge en tunnel med adgangskode.</value>
+  </data>
+  <data name="MainTurnedOffInSettings" xml:space="preserve">
+    <value>Slået fra i Indstillinger</value>
+  </data>
+  <data name="MainUnavailableOnPlatform" xml:space="preserve">
+    <value>Ikke tilgængelig på denne platform</value>
+  </data>
+  <data name="MainUnknownPlatform" xml:space="preserve">
+    <value>Ukendt platform</value>
+  </data>
+  <data name="MainUnsupportedEndpoint" xml:space="preserve">
+    <value>Ikke-understøttet slutpunkt</value>
+  </data>
+  <data name="MainUnsupportedProvider" xml:space="preserve">
+    <value>Ikke-understøttet udbyder</value>
+  </data>
+  <data name="MainValidatedOnConnect" xml:space="preserve">
+    <value>Valideret ved forbindelse</value>
+  </data>
+  <data name="MainValidatedOnOpen" xml:space="preserve">
+    <value>Valideret ved åbning</value>
+  </data>
+  <data name="MainVersion" xml:space="preserve">
+    <value>Version {version}</value>
+  </data>
+  <data name="MainVersionWithBuild" xml:space="preserve">
+    <value>Version {version} ({build})</value>
+  </data>
+  <data name="MainWorkspaceBusyRestoreAgain" xml:space="preserve">
+    <value>Dette arbejdsområde er allerede ved at åbne i dette vindue, eller dets isoleringsindstillinger er ved at blive gemt. Vent på, at den handling er færdig, og gendan derefter igen.</value>
+  </data>
+  <data name="MainWorkspaceBusyTryAgain" xml:space="preserve">
+    <value>Dette arbejdsområde er allerede ved at åbne i dette vindue, eller dets isoleringsindstillinger er ved at blive gemt. Vent på, at den handling er færdig, og prøv derefter igen.</value>
+  </data>
+  <data name="MainWorkspaceConnectionName" xml:space="preserve">
+    <value>Arbejdsområde</value>
+  </data>
+  <data name="MainWorkspaceEnvironmentName" xml:space="preserve">
+    <value>Arbejdsområdemiljø</value>
+  </data>
+  <data name="MainWorkspaceMissing" xml:space="preserve">
+    <value>Det arbejdsområde findes ikke længere.</value>
+  </data>
+  <data name="MainWorkspaceNoDescription" xml:space="preserve">
+    <value>Ingen beskrivelse</value>
+  </data>
+  <data name="MainWorkspacePanelLimit" xml:space="preserve">
+    <value>{count, plural, one {Et arbejdsområde kan højst indeholde # panel.} other {Et arbejdsområde kan højst indeholde # paneler.}}</value>
+  </data>
+  <data name="MainWorkspacePositionUnavailable" xml:space="preserve">
+    <value>Arbejdsområdeposition {position, number} er ikke tilgængelig.</value>
+  </data>
+  <data name="MainWorkspaceSettingsChangedWhileOpening" xml:space="preserve">
+    <value>Arbejdsområdets indstillinger blev ændret, mens det åbnede. Prøv at åbne det igen.</value>
+  </data>
+  <data name="MainWorkspacesMenuName" xml:space="preserve">
+    <value>Arbejdsområder</value>
+  </data>
+  <data name="MainWslDistributionDetail" xml:space="preserve">
+    <value>Distribution {distribution}</value>
+  </data>
+  <data name="MarkdownCopyLink" xml:space="preserve">
+    <value>Kopier link</value>
+  </data>
+  <data name="MarkdownOpenLink" xml:space="preserve">
+    <value>Åbn link</value>
+  </data>
+  <data name="McpBindingEnvironment" xml:space="preserve">
+    <value>Miljø</value>
+  </data>
+  <data name="McpBindingHttpHeader" xml:space="preserve">
+    <value>HTTP-header</value>
+  </data>
+  <data name="McpTestButton" xml:space="preserve">
+    <value>Test</value>
+  </data>
+  <data name="McpTestingButton" xml:space="preserve">
+    <value>Tester…</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>Lokal stdio</value>
+  </data>
+  <data name="McpTransportStreamableHttp" xml:space="preserve">
+    <value>Streamable HTTP</value>
+  </data>
+  <data name="NeedsAttentionCount" xml:space="preserve">
+    <value>{count, plural, one {{name}, # kræver opmærksomhed} other {{name}, # kræver opmærksomhed}}</value>
+  </data>
+  <data name="OpenFolderAsFilesDescription" xml:space="preserve">
+    <value>Gennemse denne mappe</value>
+  </data>
+  <data name="OpenFolderAsListName" xml:space="preserve">
+    <value>Åbn mappen som</value>
+  </data>
+  <data name="OpenFolderAsNamedTitle" xml:space="preserve">
+    <value>Åbn “{name}” som</value>
+  </data>
+  <data name="OpenFolderAsNotRepository" xml:space="preserve">
+    <value>Ikke i et Git-arkiv</value>
+  </data>
+  <data name="OpenFolderAsRepositoryAt" xml:space="preserve">
+    <value>Arkivet på {path}</value>
+  </data>
+  <data name="OpenFolderAsTerminalDescription" xml:space="preserve">
+    <value>En shell i denne mappe</value>
+  </data>
+  <data name="OpenFolderAsTitle" xml:space="preserve">
+    <value>Åbn mappe som</value>
+  </data>
+  <data name="OpenFolderCreateWorkspace" xml:space="preserve">
+    <value>Opret et arbejdsområde, før du åbner en mappe.</value>
+  </data>
+  <data name="OpenFolderMissing" xml:space="preserve">
+    <value>Der findes ingen mappe på {path}.</value>
+  </data>
+  <data name="OpenFolderNoWorkspace" xml:space="preserve">
+    <value>Åbn et arbejdsområde, før du åbner en mappe.</value>
+  </data>
+  <data name="OpenFolderNotRepository" xml:space="preserve">
+    <value>{path} er ikke i et Git-arkiv.</value>
+  </data>
+  <data name="PaletteCloseName" xml:space="preserve">
+    <value>Luk kommandopalet</value>
+  </data>
+  <data name="PaletteDimmedResultsHint" xml:space="preserve">
+    <value>Nedtonede resultater kan ikke bruges lige nu.</value>
+  </data>
+  <data name="PaletteKeyHint" xml:space="preserve">
+    <value>{choose} for at vælge · {open} for at åbne · {close} for at lukke</value>
+  </data>
+  <data name="PaletteListName" xml:space="preserve">
+    <value>Kommandoer og startmål</value>
+  </data>
+  <data name="PaletteNoMatch" xml:space="preserve">
+    <value>Ingen kommandoer eller startmål matcher “{query}”.</value>
+  </data>
+  <data name="PaletteNoResults" xml:space="preserve">
+    <value>Ingen resultater</value>
+  </data>
+  <data name="PaletteNoResultsName" xml:space="preserve">
+    <value>Søgningen i starteren gav ingen resultater</value>
+  </data>
+  <data name="PaletteNoTargets" xml:space="preserve">
+    <value>Ingen kommandoer eller gemte startmål er tilgængelige.</value>
+  </data>
+  <data name="PaletteSearchName" xml:space="preserve">
+    <value>Søg efter kommandoer og startmål</value>
+  </data>
+  <data name="PaletteSearchWatermark" xml:space="preserve">
+    <value>Søg i kommandoer, forbindelser, skærme, arbejdsområder og sessioner</value>
+  </data>
+  <data name="PanelCloseName" xml:space="preserve">
+    <value>Luk panel</value>
+  </data>
+  <data name="PanelCollapseMenuItem" xml:space="preserve">
+    <value>Fold panel sammen</value>
+  </data>
+  <data name="PanelCollapseName" xml:space="preserve">
+    <value>Fold dette panel sammen</value>
+  </data>
+  <data name="PanelCollapseTooltip" xml:space="preserve">
+    <value>Fold panel sammen</value>
+  </data>
+  <data name="PanelDockBackMenuItem" xml:space="preserve">
+    <value>Sæt tilbage i arbejdsområdet</value>
+  </data>
+  <data name="PanelDockBackName" xml:space="preserve">
+    <value>Sæt dette panel tilbage i arbejdsområdet</value>
+  </data>
+  <data name="PanelDockBackTooltip" xml:space="preserve">
+    <value>Sæt tilbage i arbejdsområdet</value>
+  </data>
+  <data name="PanelDockHandleName" xml:space="preserve">
+    <value>Omarranger panel</value>
+  </data>
+  <data name="PanelDockHandleTooltip" xml:space="preserve">
+    <value>Træk for at omarrangere</value>
+  </data>
+  <data name="PanelExpandMenuItem" xml:space="preserve">
+    <value>Udvid panel</value>
+  </data>
+  <data name="PanelExpandName" xml:space="preserve">
+    <value>Udvid dette panel</value>
+  </data>
+  <data name="PanelMoreActions" xml:space="preserve">
+    <value>Flere panelhandlinger</value>
+  </data>
+  <data name="PanelMoveChangedMeanwhile" xml:space="preserve">
+    <value>Arbejdsområdet blev ændret, før panelet kunne flyttes. Prøv at trække det igen.</value>
+  </data>
+  <data name="PanelMoveToTabFailed" xml:space="preserve">
+    <value>Kunne ikke flytte panelet til den fane. Prøv igen.</value>
+  </data>
+  <data name="PanelPopOutMenuItem" xml:space="preserve">
+    <value>Flyt til eget vindue</value>
+  </data>
+  <data name="PanelPopOutName" xml:space="preserve">
+    <value>Flyt dette panel til sit eget vindue</value>
+  </data>
+  <data name="PanelPopOutTooltip" xml:space="preserve">
+    <value>Flyt til eget vindue</value>
+  </data>
+  <data name="PanelResizeName" xml:space="preserve">
+    <value>Tilpas størrelsen på dette panel</value>
+  </data>
+  <data name="PanelRestoreAllMenuItem" xml:space="preserve">
+    <value>Gendan alle paneler</value>
+  </data>
+  <data name="PanelRestoreAllName" xml:space="preserve">
+    <value>Gendan alle paneler</value>
+  </data>
+  <data name="PanelSplitHorizontalMenuItem" xml:space="preserve">
+    <value>Opdel til venstre og højre</value>
+  </data>
+  <data name="PanelSplitHorizontalName" xml:space="preserve">
+    <value>Opdel dette panel til venstre og højre</value>
+  </data>
+  <data name="PanelSplitHorizontalTooltip" xml:space="preserve">
+    <value>Opdel venstre/højre</value>
+  </data>
+  <data name="PanelSplitVerticalMenuItem" xml:space="preserve">
+    <value>Opdel øverst og nederst</value>
+  </data>
+  <data name="PanelSplitVerticalName" xml:space="preserve">
+    <value>Opdel dette panel øverst og nederst</value>
+  </data>
+  <data name="PanelSplitVerticalTooltip" xml:space="preserve">
+    <value>Opdel øverst/nederst</value>
+  </data>
+  <data name="PanelTypeBrowser" xml:space="preserve">
+    <value>Browser</value>
+  </data>
+  <data name="PanelTypeBrowserDescription" xml:space="preserve">
+    <value>Websider i et panel ved siden af dit arbejde</value>
+  </data>
+  <data name="PanelTypeDatabase" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="PanelTypeDatabaseDescription" xml:space="preserve">
+    <value>Forespørg SQLite, PostgreSQL eller MySQL</value>
+  </data>
+  <data name="PanelTypeDockerDescription" xml:space="preserve">
+    <value>Containere, images, volumes og netværk</value>
+  </data>
+  <data name="PanelTypeFiles" xml:space="preserve">
+    <value>Filer</value>
+  </data>
+  <data name="PanelTypeFilesDescription" xml:space="preserve">
+    <value>Gennemse filer her eller på en gemt forbindelse</value>
+  </data>
+  <data name="PanelTypeGitDescription" xml:space="preserve">
+    <value>Stage, commit og gennemse historik</value>
+  </data>
+  <data name="PanelTypeKubernetesDescription" xml:space="preserve">
+    <value>Klyngeressourcer, manifester og pod-logs</value>
+  </data>
+  <data name="PanelTypeProcesses" xml:space="preserve">
+    <value>Processer</value>
+  </data>
+  <data name="PanelTypeProcessesDescription" xml:space="preserve">
+    <value>Overvåg de processer, der kører på denne computer</value>
+  </data>
+  <data name="PanelTypeStatistics" xml:space="preserve">
+    <value>Statistik</value>
+  </data>
+  <data name="PanelTypeStatisticsDescription" xml:space="preserve">
+    <value>Live brug af CPU, hukommelse, disk og netværk</value>
+  </data>
+  <data name="PanelTypeTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="PanelTypeTerminalDescription" xml:space="preserve">
+    <value>Din standardshell på denne computer</value>
+  </data>
+  <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
+    <value>Dette panel har en ulæst notifikation</value>
+  </data>
+  <data name="PathFieldChooseFileName" xml:space="preserve">
+    <value>Vælg en fil</value>
+  </data>
+  <data name="PathFieldChooseFolderName" xml:space="preserve">
+    <value>Vælg en mappe</value>
+  </data>
+  <data name="PathFieldChooseNamed" xml:space="preserve">
+    <value>Vælg {name}</value>
+  </data>
+  <data name="PathFieldFilePickerTitle" xml:space="preserve">
+    <value>Vælg fil</value>
+  </data>
+  <data name="PathFieldFolderPickerTitle" xml:space="preserve">
+    <value>Vælg mappe</value>
+  </data>
+  <data name="PlaceholderPanelCloseName" xml:space="preserve">
+    <value>Luk nyt panel</value>
+  </data>
+  <data name="PlaceholderPanelName" xml:space="preserve">
+    <value>Nyt panel</value>
+  </data>
+  <data name="PortRequirement" xml:space="preserve">
+    <value>Porten skal være et tal fra 1 til 65535.</value>
+  </data>
+  <data name="RecentSessionGone" xml:space="preserve">
+    <value>Den seneste session er ikke længere tilgængelig.</value>
+  </data>
+  <data name="RecoveryAlreadyRemoved" xml:space="preserve">
+    <value>{subject, select, run {Den gemte gendannelse} other {De gemte gendannelsesdata}} var allerede blevet fjernet.</value>
+  </data>
+  <data name="RecoveryClearAllButton" xml:space="preserve">
+    <value>Ryd alle…</value>
+  </data>
+  <data name="RecoveryClearAllName" xml:space="preserve">
+    <value>Ryd alle tidligere gendannelsesdata efter nedbrud</value>
+  </data>
+  <data name="RecoveryClearFailed" xml:space="preserve">
+    <value>Asura kunne ikke rydde {subject, select, run {den gemte gendannelse} other {de gemte gendannelsesdata}}. Prøv igen.</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton" xml:space="preserve">
+    <value>Ryd…</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton2" xml:space="preserve">
+    <value>Ryd snapshot</value>
+  </data>
+  <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
+    <value>{count, plural, one {# snapshot fra én tidligere kørsel slettes permanent.} other {# snapshots fra én tidligere kørsel slettes permanent.}}</value>
+  </data>
+  <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
+    <value>Ryd dette gendannelsessnapshot?</value>
+  </data>
+  <data name="RecoveryClearedReloadFailed" xml:space="preserve">
+    <value>{status} Asura kunne ikke indlæse detaljer om de resterende gendannelsesdata. Opdater for at prøve igen.</value>
+  </data>
+  <data name="RecoveryClearedReloading" xml:space="preserve">
+    <value>{status} Indlæser de resterende gendannelsesmetadata…</value>
+  </data>
+  <data name="RecoveryClearing" xml:space="preserve">
+    <value>Rydder {subject, select, run {gemt gendannelse} other {gemte gendannelsesdata}}…</value>
+  </data>
+  <data name="RecoveryDescription" xml:space="preserve">
+    <value>Gennemgå gendannelsessnapshots fra tidligere kørsler.</value>
+  </data>
+  <data name="RecoveryEmptyBody" xml:space="preserve">
+    <value>Denne kørsels eget snapshot er beskyttet og vises derfor ikke på listen.</value>
+  </data>
+  <data name="RecoveryEmptyHeading" xml:space="preserve">
+    <value>Ingen snapshots fra tidligere kørsler</value>
+  </data>
+  <data name="RecoveryFootnote" xml:space="preserve">
+    <value>Asura gemmer disse for at genåbne dit arbejde efter et nedbrud. Denne kørsels eget snapshot vises ikke på listen.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Gendannelsesdata efter nedbrud</value>
+  </data>
+  <data name="RecoveryInventory" xml:space="preserve">
+    <value>{snapshots, plural, one {# snapshot} other {# snapshots}} fra {runs, plural, one {# tidligere kørsel} other {# tidligere kørsler}}.</value>
+  </data>
+  <data name="RecoveryInventoryPartial" xml:space="preserve">
+    <value>Viser {snapshots, plural, one {# snapshot} other {# snapshots}} fra {runs, plural, one {den nyeste tidligere kørsel} other {de # nyeste tidligere kørsler}}. Ældre gendannelseskørsler er også gemt.</value>
+  </data>
+  <data name="RecoveryLoadFailed" xml:space="preserve">
+    <value>Asura kunne ikke indlæse detaljer om sine gendannelsesdata efter nedbrud. Prøv igen.</value>
+  </data>
+  <data name="RecoveryLoadFailedBody" xml:space="preserve">
+    <value>Intet blev fjernet. Klik på Opdater for at prøve igen.</value>
+  </data>
+  <data name="RecoveryLoadFailedHeading" xml:space="preserve">
+    <value>Kunne ikke indlæse gendannelsessnapshots</value>
+  </data>
+  <data name="RecoveryLoadingBody" xml:space="preserve">
+    <value>Denne kørsels eget snapshot forbliver beskyttet, mens tidligere snapshots indlæses.</value>
+  </data>
+  <data name="RecoveryLoadingHeading" xml:space="preserve">
+    <value>Indlæser gendannelsessnapshots…</value>
+  </data>
+  <data name="RecoveryLoadingMetadata" xml:space="preserve">
+    <value>Indlæser gemte gendannelsesmetadata…</value>
+  </data>
+  <data name="RecoveryMetadataUnavailable" xml:space="preserve">
+    <value>Metadata for gendannelse efter nedbrud er ikke tilgængelige. Ingen gendannelsesdata blev ændret.</value>
+  </data>
+  <data name="RecoveryNoData" xml:space="preserve">
+    <value>Ingen gemte gendannelsesdata efter nedbrud fra tidligere kørsler.</value>
+  </data>
+  <data name="RecoveryOperationCanceled" xml:space="preserve">
+    <value>Handlingen for gendannelsesdata blev annulleret.</value>
+  </data>
+  <data name="RecoveryRefreshName" xml:space="preserve">
+    <value>Opdater gendannelsesdata efter nedbrud</value>
+  </data>
+  <data name="RecoveryRunClearName" xml:space="preserve">
+    <value>Ryd gemt gendannelse {number}</value>
+  </data>
+  <data name="RecoveryRunLastSaved" xml:space="preserve">
+    <value>Sidst gemt {date}</value>
+  </data>
+  <data name="RecoveryRunTitle" xml:space="preserve">
+    <value>Gemt gendannelse {number}</value>
+  </data>
+  <data name="RecoveryStatusName" xml:space="preserve">
+    <value>Status for gendannelsesdata efter nedbrud: {status}</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Direkte</value>
+  </data>
+  <data name="RouteKindMissing" xml:space="preserve">
+    <value>Mangler</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteMissingDetail" xml:space="preserve">
+    <value>Fjern denne utilgængelige rute, før du gemmer.</value>
+  </data>
+  <data name="RouteMissingName" xml:space="preserve">
+    <value>Manglende rute ({id})</value>
+  </data>
+  <data name="RouteOpenVpnSummary" xml:space="preserve">
+    <value>OpenVPN-profil fra {store}</value>
+  </data>
+  <data name="RouteRemoveMissingFirst" xml:space="preserve">
+    <value>Fjern de manglende ruter, og vælg derefter en tilgængelig rute, før du gemmer.</value>
+  </data>
+  <data name="RouteSummaryDirect" xml:space="preserve">
+    <value>Trafik forbindes direkte.</value>
+  </data>
+  <data name="RouteSummaryUses" xml:space="preserve">
+    <value>Trafik bruger {name}.</value>
+  </data>
+  <data name="RouteTailscaleSummary" xml:space="preserve">
+    <value>Exit node {node}</value>
+  </data>
+  <data name="RouteWireGuardSummary" xml:space="preserve">
+    <value>WireGuard-konfiguration fra {store}</value>
+  </data>
+  <data name="RunningInQuickTerminal" xml:space="preserve">
+    <value> i hurtigterminalen</value>
+  </data>
+  <data name="RunningInWindows" xml:space="preserve">
+    <value>{count, plural, one { i # vindue} other { i # vinduer}}</value>
+  </data>
+  <data name="RunningInWindowsAndQuickTerminal" xml:space="preserve">
+    <value>{count, plural, one { i # vindue og hurtigterminalen} other { i # vinduer og hurtigterminalen}}</value>
+  </data>
+  <data name="SaveChangesInvalidDetail" xml:space="preserve">
+    <value>Disse ændringer kan ikke gemmes endnu: {problems}</value>
+  </data>
+  <data name="SaveChangesLostDetail" xml:space="preserve">
+    <value>Dine ændringer går tabt, hvis du ikke gemmer dem.</value>
+  </data>
+  <data name="SaveFailureNoPermission" xml:space="preserve">
+    <value>Asura har ikke tilladelse til at gemme der. Vælg en anden mappe.</value>
+  </data>
+  <data name="SaveFailureUnsupportedLocation" xml:space="preserve">
+    <value>Asura kan ikke gemme på den placering. Vælg en mappe på denne computer.</value>
+  </data>
+  <data name="SaveFailureWriteFailed" xml:space="preserve">
+    <value>Kunne ikke skrive filen. Kontroller, at der er plads på disken, og prøv igen.</value>
+  </data>
+  <data name="SearchFieldClearName" xml:space="preserve">
+    <value>Ryd søgning</value>
+  </data>
+  <data name="SessionCloseFailed" xml:space="preserve">
+    <value>Kunne ikke lukke en session, så den er stadig åben. Prøv at lukke den igen.</value>
+  </data>
+  <data name="SessionCloseNeedsConfirmation" xml:space="preserve">
+    <value>En session har stadig kørende arbejde og blev derfor ikke lukket. Luk den igen for at bekræfte.</value>
+  </data>
+  <data name="SessionsStillRunning" xml:space="preserve">
+    <value>{count, plural, one {# session{place} kører stadig.} other {# sessioner{place} kører stadig.}}</value>
+  </data>
+  <data name="ShortcutsDiscardOnClose" xml:space="preserve">
+    <value>Ikke-gemte genveje, præfiks og konfliktløsninger går tabt, når {closing, select, quit {Asura afsluttes} other {dette vindue lukkes}}.</value>
+  </data>
+  <data name="ShortcutsDiscardTitle" xml:space="preserve">
+    <value>Kasser ændringer af tastaturgenveje?</value>
+  </data>
+  <data name="SingleInstanceActivationCanceled" xml:space="preserve">
+    <value>Aktivering af appen blev annulleret.</value>
+  </data>
+  <data name="SingleInstanceActivationUnavailable" xml:space="preserve">
+    <value>En anden Asura-proces har stadig din profil åben og svarer ikke. Afslut den i Aktivitetsovervågning, og prøv igen.</value>
+  </data>
+  <data name="SingleInstanceProfileUnavailable" xml:space="preserve">
+    <value>Asura kunne ikke åbne mappen, der indeholder din profil. Kontroller, at disken er tilgængelig, og prøv igen.</value>
+  </data>
+  <data name="SliderRangeHelp" xml:space="preserve">
+    <value>Fra {start} til {end}</value>
+  </data>
+  <data name="StartupAuditTrailUnavailable" xml:space="preserve">
+    <value>Den lokale agents revisionsspor er utilgængeligt eller ugyldigt.</value>
+  </data>
+  <data name="StartupCatalogUnavailable" xml:space="preserve">
+    <value>Gemte forbindelser og arbejdsområder er utilgængelige ({code}).</value>
+  </data>
+  <data name="StartupChooseRecoveryTitle" xml:space="preserve">
+    <value>Vælg et arbejdsområde at gendanne</value>
+  </data>
+  <data name="StartupLocalDataUnavailable" xml:space="preserve">
+    <value>Lokale appdata er utilgængelige ({code}).</value>
+  </data>
+  <data name="StartupLocalVaultUnreadable" xml:space="preserve">
+    <value>Asura kunne ikke læse denne lokale boks. Kontroller profilfilerne, eller gendan dem fra en sikkerhedskopi, og åbn derefter Asura igen.</value>
+  </data>
+  <data name="StartupOpenFolderFailed" xml:space="preserve">
+    <value>Kunne ikke starte Asura for at åbne mappen.</value>
+  </data>
+  <data name="StartupOpenRecoveryAutomationName" xml:space="preserve">
+    <value>Åbn et separat gendannelsesarbejdsområde</value>
+  </data>
+  <data name="StartupOpenRecoveryButton" xml:space="preserve">
+    <value>Åbn gendannelsesarbejdsområde</value>
+  </data>
+  <data name="StartupProfileFailedTitle" xml:space="preserve">
+    <value>Asura kunne ikke åbne denne profil</value>
+  </data>
+  <data name="StartupProfileKeptDetail" xml:space="preserve">
+    <value>Din gemte profil er bevaret. Du kan prøve igen eller bruge et separat gendannelsesarbejdsområde. Arbejde udført der gemmes separat.</value>
+  </data>
+  <data name="StartupQuitAutomationName" xml:space="preserve">
+    <value>Afslut Asura</value>
+  </data>
+  <data name="StartupRecoverTitle" xml:space="preserve">
+    <value>Asura skal gendannes</value>
+  </data>
+  <data name="StartupRecoveryLaunchFailed" xml:space="preserve">
+    <value>Asura kunne ikke starte endnu et vindue. Kontroller ledig diskplads og adgang til appen, og prøv igen.</value>
+  </data>
+  <data name="StartupRecoveryWindowQualifier" xml:space="preserve">
+    <value>Gendannelsesarbejdsområde</value>
+  </data>
+  <data name="StartupSavedDataFailed" xml:space="preserve">
+    <value>Kunne ikke åbne gemte data. Din profil er bevaret. Prøv igen, eller brug et separat gendannelsesarbejdsområde.</value>
+  </data>
+  <data name="StartupSelectedWorkspaceFailedDetail" xml:space="preserve">
+    <value>Kunne ikke åbne det valgte arbejdsområde. Dine gemte data er bevaret.</value>
+  </data>
+  <data name="StartupTryAgainAutomationName" xml:space="preserve">
+    <value>Prøv at åbne gemt profil igen</value>
+  </data>
+  <data name="StartupWorkspaceFailed" xml:space="preserve">
+    <value>Kunne ikke åbne arbejdsområdet. Prøv igen, eller brug et separat gendannelsesarbejdsområde.</value>
+  </data>
+  <data name="StartupWorkspaceHasSavedData" xml:space="preserve">
+    <value>Dette arbejdsområde har allerede gemte data. Gendan det oprindelige hemmelighedslager eller den lokale boksheader, og åbn derefter Asura igen.</value>
+  </data>
+  <data name="StartupWorkspaceStoppedDetail" xml:space="preserve">
+    <value>Arbejdsområdet stoppede uventet. Din gemte profil er bevaret.</value>
+  </data>
+  <data name="StateConflict" xml:space="preserve">
+    <value>Konflikt</value>
+  </data>
+  <data name="StateDestructive" xml:space="preserve">
+    <value>Destruktiv handling</value>
+  </data>
+  <data name="StateEmpty" xml:space="preserve">
+    <value>Tom</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Mislykkedes</value>
+  </data>
+  <data name="StateNoResults" xml:space="preserve">
+    <value>Ingen resultater</value>
+  </data>
+  <data name="StateOffline" xml:space="preserve">
+    <value>Offline</value>
+  </data>
+  <data name="StatePartial" xml:space="preserve">
+    <value>Delvist fuldført</value>
+  </data>
+  <data name="StatePermissionRequired" xml:space="preserve">
+    <value>Tilladelse påkrævet</value>
+  </data>
+  <data name="StateRetry" xml:space="preserve">
+    <value>Nyt forsøg tilgængeligt</value>
+  </data>
+  <data name="StateStale" xml:space="preserve">
+    <value>Forældet</value>
+  </data>
+  <data name="StateUnsupported" xml:space="preserve">
+    <value>Ikke understøttet</value>
+  </data>
+  <data name="SwatchPickerOtherColorGenericName" xml:space="preserve">
+    <value>Enhver anden farve</value>
+  </data>
+  <data name="SwatchPickerOtherColorTooltip" xml:space="preserve">
+    <value>Enhver anden farve</value>
+  </data>
+  <data name="SwatchPickerOtherWorkspaceColorName" xml:space="preserve">
+    <value>Enhver anden farve til arbejdsområdet</value>
+  </data>
+  <data name="SwatchPickerSampleColorGenericName" xml:space="preserve">
+    <value>Hent farven fra skærmen</value>
+  </data>
+  <data name="SwatchPickerSampleColorTooltip" xml:space="preserve">
+    <value>Hent en farve fra skærmen</value>
+  </data>
+  <data name="SwatchPickerSampleWorkspaceColorName" xml:space="preserve">
+    <value>Hent arbejdsområdets farve fra skærmen</value>
+  </data>
+  <data name="TabButtonHelp" xml:space="preserve">
+    <value>Træk for at ændre rækkefølgen, eller midterklik for at lukke. Åbn kontekstmenuen for at omdøbe, ændre ikon, flytte eller lukke fanen.</value>
+  </data>
+  <data name="TabCloseButtonHelp" xml:space="preserve">
+    <value>Lukker denne fane. En fane med kørende sessioner spørger først.</value>
+  </data>
+  <data name="TabCloseName" xml:space="preserve">
+    <value>Luk {title}</value>
+  </data>
+  <data name="TabDragGhostAction" xml:space="preserve">
+    <value>Flyt fane</value>
+  </data>
+  <data name="TabIconNeedsTabBar" xml:space="preserve">
+    <value>Vis fanelinjen for at ændre en fanes ikon.</value>
+  </data>
+  <data name="TabIconTooltip" xml:space="preserve">
+    <value>Dobbeltklik for at ændre ikon</value>
+  </data>
+  <data name="TabMenuChangeIcon" xml:space="preserve">
+    <value>Skift ikon…</value>
+  </data>
+  <data name="TabMenuClose" xml:space="preserve">
+    <value>Luk fane</value>
+  </data>
+  <data name="TabMenuCloseOthers" xml:space="preserve">
+    <value>Luk andre faner</value>
+  </data>
+  <data name="TabMenuLastTabHint" xml:space="preserve">
+    <value>Et arbejdsområde beholder sin sidste fane</value>
+  </data>
+  <data name="TabMenuLastTabTooltip" xml:space="preserve">
+    <value>Et arbejdsområde beholder sin sidste fane</value>
+  </data>
+  <data name="TabMenuMoveToNewWindow" xml:space="preserve">
+    <value>Flyt til nyt vindue</value>
+  </data>
+  <data name="TabMenuMoveToWorkspace" xml:space="preserve">
+    <value>Flyt til arbejdsområde</value>
+  </data>
+  <data name="TabMenuNoOtherWorkspaces" xml:space="preserve">
+    <value>Ingen andre åbne arbejdsområder</value>
+  </data>
+  <data name="TabMenuRename" xml:space="preserve">
+    <value>Omdøb fane…</value>
+  </data>
+  <data name="TabMoveFailed" xml:space="preserve">
+    <value>Kunne ikke flytte fanen dertil. Prøv igen.</value>
+  </data>
+  <data name="TabMoveToNewWindowFailed" xml:space="preserve">
+    <value>Asura kunne ikke flytte fanen til et nyt vindue. Prøv igen.</value>
+  </data>
+  <data name="TabNameEditorName" xml:space="preserve">
+    <value>Fanenavn</value>
+  </data>
+  <data name="TabStripOpenTabsName" xml:space="preserve">
+    <value>Åbne faner</value>
+  </data>
+  <data name="TabStripShowAllTabs" xml:space="preserve">
+    <value>Vis alle faner</value>
+  </data>
+  <data name="TabStripTabsName" xml:space="preserve">
+    <value>Faner</value>
+  </data>
+  <data name="TerminalTranslucencyEnabled" xml:space="preserve">
+    <value>Lad vinduets materiale skinne igennem terminaler med baggrundens uigennemsigtighed.</value>
+  </data>
+  <data name="TerminalTranslucencyHighContrast" xml:space="preserve">
+    <value>Ikke tilgængelig, mens Forøg kontrast er slået til.</value>
+  </data>
+  <data name="TerminalTranslucencyNotRequested" xml:space="preserve">
+    <value>Ikke tilgængelig, mens vinduesgennemsigtighed er slået fra.</value>
+  </data>
+  <data name="TerminalTranslucencyReducedTransparency" xml:space="preserve">
+    <value>Ikke tilgængelig, mens Reducer gennemsigtighed er slået til.</value>
+  </data>
+  <data name="TerminalTranslucencyUnsupported" xml:space="preserve">
+    <value>Ikke tilgængelig, fordi dette system ikke understøtter vinduesgennemsigtighed.</value>
+  </data>
+  <data name="WorkspaceCardAgentActive" xml:space="preserve">
+    <value>AI-agent aktiv i dette arbejdsområde</value>
+  </data>
+  <data name="WorkspaceCardIsolationEnabled" xml:space="preserve">
+    <value>Arbejdsområdeisolering aktiveret</value>
+  </data>
+  <data name="WorkspaceCardOpenName" xml:space="preserve">
+    <value>Åbn dette arbejdsområde</value>
+  </data>
+  <data name="WorkspaceCardSaveLayout" xml:space="preserve">
+    <value>Gem arbejdsområdets layout</value>
+  </data>
+  <data name="WorkspaceCardTerminateName" xml:space="preserve">
+    <value>Afslut dette arbejdsområde</value>
+  </data>
+  <data name="WorkspaceCardTerminateTooltip" xml:space="preserve">
+    <value>Afslut dette arbejdsområde og alt, der kører i det</value>
+  </data>
+  <data name="WorkspaceDiscardChangesMessage" xml:space="preserve">
+    <value>Ikke-gemt rækkefølge for arbejdsområder, faner, paneler og startindstillinger går tabt.</value>
+  </data>
+  <data name="WorkspaceDiscardChangesTitle" xml:space="preserve">
+    <value>Kasser ændringer i arbejdsområdet?</value>
+  </data>
+  <data name="WorkspaceDiscardInvalidChanges" xml:space="preserve">
+    <value>Disse ændringer kan ikke gemmes endnu, og de går tabt, hvis du skifter arbejdsområde.\n\n{problems}</value>
+  </data>
+  <data name="WorkspaceDiscardOnClose" xml:space="preserve">
+    <value>Ikke-gemt rækkefølge for arbejdsområder, faner, paneler og startindstillinger går tabt, når {closing, select, quit {Asura afsluttes} other {dette vindue lukkes}}.</value>
+  </data>
+  <data name="WorkspaceIsolationChangeCanceled" xml:space="preserve">
+    <value>Ændringen af arbejdsområdeisolering blev annulleret.</value>
+  </data>
+  <data name="WorkspaceSaveBeforeRecreate" xml:space="preserve">
+    <value>Gem ændringerne i arbejdsområdet, før dets miljø genskabes.</value>
+  </data>
+  <data name="WorkspaceStartCancelName" xml:space="preserve">
+    <value>Annuller start af arbejdsområdet</value>
+  </data>
+</root>

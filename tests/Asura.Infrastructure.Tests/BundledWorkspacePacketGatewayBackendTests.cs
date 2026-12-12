@@ -319,7 +319,7 @@ public sealed class BundledWorkspacePacketGatewayBackendTests
     [Theory]
     [InlineData("provider-channel-closed", "The VPN-to-workspace packet channel closed.")]
     [InlineData("provider-channel-failed", "The VPN-to-workspace packet channel failed.")]
-    [InlineData("provider-handshake-failed", "The VPN packet channel could not be established.")]
+    [InlineData("provider-handshake-failed", "Couldn't establish the VPN packet channel.")]
     [InlineData("workspace-nic-congestion", "The host workspace network interface ran out of buffer space.")]
     [InlineData("workspace-nic-failed", "The host workspace network interface failed.")]
     [InlineData("protocol-authentication", "The packet channel failed authentication.")]

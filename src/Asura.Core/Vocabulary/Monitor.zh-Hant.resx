@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CapturedAt" xml:space="preserve">
+    <value>擷取於 {time}</value>
+  </data>
+  <data name="ChartLastTwoMinutes" xml:space="preserve">
+    <value>過去 2 分鐘</value>
+  </data>
+  <data name="ChartNow" xml:space="preserve">
+    <value>現在</value>
+  </data>
+  <data name="CloseProcessesPanel" xml:space="preserve">
+    <value>關閉處理程序面板</value>
+  </data>
+  <data name="CloseStatisticsPanel" xml:space="preserve">
+    <value>關閉統計資料面板</value>
+  </data>
+  <data name="CollectingStatistics" xml:space="preserve">
+    <value>正在收集資源統計資料…</value>
+  </data>
+  <data name="CopyProcessId" xml:space="preserve">
+    <value>複製處理程序 ID</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>過去兩分鐘的 CPU 使用率歷史紀錄</value>
+  </data>
+  <data name="CpuUsageDescription" xml:space="preserve">
+    <value>已依邏輯處理器正規化</value>
+  </data>
+  <data name="CpuUsageHeading" xml:space="preserve">
+    <value>CPU 使用率</value>
+  </data>
+  <data name="HostUptimeLabel" xml:space="preserve">
+    <value>主機運作時間</value>
+  </data>
+  <data name="LiveStatus" xml:space="preserve">
+    <value>即時 · {connection}</value>
+  </data>
+  <data name="LogicalProcessorCount" xml:space="preserve">
+    <value>{count} 個邏輯處理器</value>
+  </data>
+  <data name="MonitorErrorAccessDenied" xml:space="preserve">
+    <value>作業系統拒絕監控存取權限。</value>
+  </data>
+  <data name="MonitorErrorCancelled" xml:space="preserve">
+    <value>已取消監控。</value>
+  </data>
+  <data name="MonitorErrorCaptureFailed" xml:space="preserve">
+    <value>無法擷取系統快照。</value>
+  </data>
+  <data name="MonitorErrorInvalidQuery" xml:space="preserve">
+    <value>監控查詢無效。</value>
+  </data>
+  <data name="MonitorErrorSessionClosed" xml:space="preserve">
+    <value>監控工作階段已關閉。</value>
+  </data>
+  <data name="MonitorErrorUnavailable" xml:space="preserve">
+    <value>系統監控無法使用。</value>
+  </data>
+  <data name="MonitoringStopped" xml:space="preserve">
+    <value>監控已停止</value>
+  </data>
+  <data name="NetworkAcrossInterfaces" xml:space="preserve">
+    <value>涵蓋所有非迴環介面</value>
+  </data>
+  <data name="NetworkReceiveHeading" xml:space="preserve">
+    <value>網路接收</value>
+  </data>
+  <data name="NetworkReceiveHistoryName" xml:space="preserve">
+    <value>過去兩分鐘的網路接收歷史紀錄</value>
+  </data>
+  <data name="NetworkSendHeading" xml:space="preserve">
+    <value>網路傳送</value>
+  </data>
+  <data name="NetworkSendHistoryName" xml:space="preserve">
+    <value>過去兩分鐘的網路傳送歷史紀錄</value>
+  </data>
+  <data name="NoProcesses" xml:space="preserve">
+    <value>沒有處理程序</value>
+  </data>
+  <data name="NoProcessesMatch" xml:space="preserve">
+    <value>沒有符合的處理程序</value>
+  </data>
+  <data name="NoProcessesMatchBody" xml:space="preserve">
+    <value>請檢查拼字，或改用其他名稱或處理程序 ID 搜尋。</value>
+  </data>
+  <data name="NoReadableProcesses" xml:space="preserve">
+    <value>主機未回報任何 Asura 可讀取的處理程序。</value>
+  </data>
+  <data name="NoSampleCaptured" xml:space="preserve">
+    <value>未擷取樣本</value>
+  </data>
+  <data name="PidColumn" xml:space="preserve">
+    <value>PID</value>
+  </data>
+  <data name="ProcessAccessibleSummary" xml:space="preserve">
+    <value>PID {pid}，{name}，CPU {cpu}，記憶體 {memory}，啟動時間 {started}。</value>
+  </data>
+  <data name="ProcessColumnSortedAscending" xml:space="preserve">
+    <value>{column}，遞增排序</value>
+  </data>
+  <data name="ProcessColumnSortedDescending" xml:space="preserve">
+    <value>{column}，遞減排序</value>
+  </data>
+  <data name="ProcessCount" xml:space="preserve">
+    <value>{count, plural, other {# 個處理程序}}</value>
+  </data>
+  <data name="ProcessDetailsUnavailable" xml:space="preserve">
+    <value>無法取得處理程序詳細資訊</value>
+  </data>
+  <data name="ProcessFilterName" xml:space="preserve">
+    <value>篩選處理程序</value>
+  </data>
+  <data name="ProcessFilterWatermark" xml:space="preserve">
+    <value>依名稱或 PID 篩選</value>
+  </data>
+  <data name="ProcessListName" xml:space="preserve">
+    <value>處理程序清單</value>
+  </data>
+  <data name="ProcessMemoryDescription" xml:space="preserve">
+    <value>Asura 可讀取之處理程序所使用的記憶體</value>
+  </data>
+  <data name="ProcessMemoryHeading" xml:space="preserve">
+    <value>處理程序記憶體</value>
+  </data>
+  <data name="ProcessMemoryHistoryName" xml:space="preserve">
+    <value>過去兩分鐘的處理程序記憶體歷史紀錄</value>
+  </data>
+  <data name="ProcessRefreshFailed" xml:space="preserve">
+    <value>重新整理處理程序失敗</value>
+  </data>
+  <data name="ProcessRefreshStatusName" xml:space="preserve">
+    <value>處理程序重新整理狀態</value>
+  </data>
+  <data name="ProcessesLoadFailed" xml:space="preserve">
+    <value>Asura 無法載入「{connection}」上的處理程序。請檢查連線，然後再試一次。</value>
+  </data>
+  <data name="ProcessesLoadingName" xml:space="preserve">
+    <value>正在載入處理程序</value>
+  </data>
+  <data name="ProcessesPanelName" xml:space="preserve">
+    <value>處理程序面板</value>
+  </data>
+  <data name="ProcessesPrivacyNote" xml:space="preserve">
+    <value>不會顯示命令列、使用者、環境與開啟的檔案。</value>
+  </data>
+  <data name="ProcessesStartFailed" xml:space="preserve">
+    <value>Asura 無法為「{connection}」啟動「處理程序」。請檢查連線，然後再試一次。</value>
+  </data>
+  <data name="ProcessesStateName" xml:space="preserve">
+    <value>處理程序狀態</value>
+  </data>
+  <data name="ProcessesStopped" xml:space="preserve">
+    <value>處理程序已停止</value>
+  </data>
+  <data name="ProcessesStoppedBody" xml:space="preserve">
+    <value>此面板在擷取第一個樣本前已停止。請開啟新的處理程序面板以重新開始。</value>
+  </data>
+  <data name="ProcessesUnavailableName" xml:space="preserve">
+    <value>處理程序無法使用</value>
+  </data>
+  <data name="ProcessesUnavailableTitle" xml:space="preserve">
+    <value>處理程序無法使用</value>
+  </data>
+  <data name="RefreshProcesses" xml:space="preserve">
+    <value>重新整理處理程序</value>
+  </data>
+  <data name="RefreshStatistics" xml:space="preserve">
+    <value>重新整理統計資料</value>
+  </data>
+  <data name="ResourceDetailsForAll" xml:space="preserve">
+    <value>所有處理程序皆有可用的資源詳細資訊</value>
+  </data>
+  <data name="ResourceDetailsForSome" xml:space="preserve">
+    <value>可取得 {total, number} 個處理程序中 {observed, number} 個的資源詳細資訊</value>
+  </data>
+  <data name="RetryProcessListName" xml:space="preserve">
+    <value>重試處理程序清單</value>
+  </data>
+  <data name="RetryStatisticsName" xml:space="preserve">
+    <value>重試統計資料</value>
+  </data>
+  <data name="RunningProcessesLabel" xml:space="preserve">
+    <value>執行中的處理程序</value>
+  </data>
+  <data name="SpokenUnavailable" xml:space="preserve">
+    <value>無法取得</value>
+  </data>
+  <data name="StaleStatus" xml:space="preserve">
+    <value>已過時 · 可重試</value>
+  </data>
+  <data name="StartedColumn" xml:space="preserve">
+    <value>啟動時間</value>
+  </data>
+  <data name="StartingProcesses" xml:space="preserve">
+    <value>正在啟動處理程序 · {connection}…</value>
+  </data>
+  <data name="StartingStatistics" xml:space="preserve">
+    <value>正在啟動統計資料 · {connection}…</value>
+  </data>
+  <data name="StatisticsLoadingName" xml:space="preserve">
+    <value>正在載入統計資料</value>
+  </data>
+  <data name="StatisticsPanelName" xml:space="preserve">
+    <value>統計資料面板</value>
+  </data>
+  <data name="StatisticsReadFailed" xml:space="preserve">
+    <value>Asura 無法從「{connection}」讀取統計資料。請檢查連線，然後再試一次。</value>
+  </data>
+  <data name="StatisticsRefreshFailed" xml:space="preserve">
+    <value>重新整理統計資料失敗</value>
+  </data>
+  <data name="StatisticsRefreshStatusName" xml:space="preserve">
+    <value>統計資料重新整理狀態</value>
+  </data>
+  <data name="StatisticsStartFailed" xml:space="preserve">
+    <value>Asura 無法為「{connection}」啟動「統計資料」。請檢查連線，然後再試一次。</value>
+  </data>
+  <data name="StatisticsStateName" xml:space="preserve">
+    <value>統計資料狀態</value>
+  </data>
+  <data name="StatisticsStopped" xml:space="preserve">
+    <value>統計資料已停止</value>
+  </data>
+  <data name="StatisticsStoppedBody" xml:space="preserve">
+    <value>此面板在擷取第一個樣本前已停止。請開啟新的統計資料面板以重新開始。</value>
+  </data>
+  <data name="StatisticsUnavailableName" xml:space="preserve">
+    <value>統計資料無法使用</value>
+  </data>
+  <data name="StatisticsUnavailableTitle" xml:space="preserve">
+    <value>統計資料無法使用</value>
+  </data>
+  <data name="WaitingForFirstSample" xml:space="preserve">
+    <value>正在等待第一個樣本…</value>
+  </data>
+</root>

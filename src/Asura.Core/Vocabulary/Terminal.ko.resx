@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AgentAnnouncementsName" xml:space="preserve">
+    <value>AI 에이전트 알림</value>
+  </data>
+  <data name="AgentChooseTerminals" xml:space="preserve">
+    <value>{max, plural, other {이 작업 공간에서 터미널을 1개에서 #개까지 선택하세요.}}</value>
+  </data>
+  <data name="AgentScopeActivePanel" xml:space="preserve">
+    <value>활성 패널</value>
+  </data>
+  <data name="AgentScopeCurrentTab" xml:space="preserve">
+    <value>현재 탭</value>
+  </data>
+  <data name="AgentScopeSelectedTerminals" xml:space="preserve">
+    <value>선택한 터미널</value>
+  </data>
+  <data name="AgentScopeUnavailable" xml:space="preserve">
+    <value>선택한 에이전트 범위를 사용할 수 없습니다.</value>
+  </data>
+  <data name="AgentScopeWorkspace" xml:space="preserve">
+    <value>작업 공간</value>
+  </data>
+  <data name="AgentSelectAtLeastOne" xml:space="preserve">
+    <value>보내기 전에 연결된 터미널을 하나 이상 선택하세요.</value>
+  </data>
+  <data name="AgentSelectNoMore" xml:space="preserve">
+    <value>{max, plural, other {터미널을 #개 이하로 선택하세요.}}</value>
+  </data>
+  <data name="AgentSelectedCount" xml:space="preserve">
+    <value>{count, plural, other {#개 선택됨}}</value>
+  </data>
+  <data name="AgentSelectionStale" xml:space="preserve">
+    <value>선택한 터미널의 연결이 끊어졌습니다. 보내기 전에 선택 항목을 확인하세요.</value>
+  </data>
+  <data name="AgentTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, other {터미널 #개가 선택되었습니다. 실행이 시작되면 선택이 잠깁니다.}}</value>
+  </data>
+  <data name="AgentWorkingInPanel" xml:space="preserve">
+    <value>이 패널에서 AI 에이전트 작업 중</value>
+  </data>
+  <data name="AnsiBlack" xml:space="preserve">
+    <value>검정</value>
+  </data>
+  <data name="AnsiBlue" xml:space="preserve">
+    <value>파랑</value>
+  </data>
+  <data name="AnsiCyan" xml:space="preserve">
+    <value>청록</value>
+  </data>
+  <data name="AnsiGreen" xml:space="preserve">
+    <value>초록</value>
+  </data>
+  <data name="AnsiMagenta" xml:space="preserve">
+    <value>자홍</value>
+  </data>
+  <data name="AnsiRed" xml:space="preserve">
+    <value>빨강</value>
+  </data>
+  <data name="AnsiWhite" xml:space="preserve">
+    <value>하양</value>
+  </data>
+  <data name="AnsiYellow" xml:space="preserve">
+    <value>노랑</value>
+  </data>
+  <data name="BackgroundColorInvalid" xml:space="preserve">
+    <value>배경색을 #1E1E2E와 같은 6자리 16진수로 입력하세요.</value>
+  </data>
+  <data name="BlankLine" xml:space="preserve">
+    <value>빈 줄</value>
+  </data>
+  <data name="CancelConnection" xml:space="preserve">
+    <value>연결 취소</value>
+  </data>
+  <data name="CancelReconnect" xml:space="preserve">
+    <value>다시 연결 취소</value>
+  </data>
+  <data name="CanceledDetail" xml:space="preserve">
+    <value>터미널이 아직 연결되어 있지 않습니다. 준비되면 다시 시도하세요.</value>
+  </data>
+  <data name="CannotClearScrollback" xml:space="preserve">
+    <value>이 터미널에서는 스크롤백을 지울 수 없습니다.</value>
+  </data>
+  <data name="CatalogKeymapMissing" xml:space="preserve">
+    <value>선택한 터미널 키맵이 더 이상 존재하지 않습니다. 다른 키맵을 선택하세요.</value>
+  </data>
+  <data name="ChooseConnectionToStart" xml:space="preserve">
+    <value>터미널을 시작할 연결을 선택하세요.</value>
+  </data>
+  <data name="ChooseFont" xml:space="preserve">
+    <value>글꼴을 선택하세요.</value>
+  </data>
+  <data name="ChooseSavedConnection" xml:space="preserve">
+    <value>이 탭을 시작하려면 선택기에서 저장된 연결을 고르세요.</value>
+  </data>
+  <data name="ClipboardAllow" xml:space="preserve">
+    <value>허용</value>
+  </data>
+  <data name="ClipboardDeny" xml:space="preserve">
+    <value>거부</value>
+  </data>
+  <data name="ClipboardEmptyOrOff" xml:space="preserve">
+    <value>클립보드가 비어 있거나 설정에서 이 터미널의 클립보드 읽기가 꺼져 있습니다.</value>
+  </data>
+  <data name="ClipboardWriteDetail" xml:space="preserve">
+    <value>실행 중인 터미널 프로그램이 클립보드의 텍스트를 바꾸려고 합니다.</value>
+  </data>
+  <data name="ClipboardWriteHeading" xml:space="preserve">
+    <value>클립보드 쓰기를 허용하시겠습니까?</value>
+  </data>
+  <data name="CloseFindTip" xml:space="preserve">
+    <value>찾기 막대 닫기({key})</value>
+  </data>
+  <data name="CommandNotAvailable" xml:space="preserve">
+    <value>이 버전의 Asura에서는 해당 명령을 사용할 수 없습니다.</value>
+  </data>
+  <data name="CommandNotInTerminal" xml:space="preserve">
+    <value>{command} 명령은 아직 터미널에서 사용할 수 없습니다.</value>
+  </data>
+  <data name="CommandStatusName" xml:space="preserve">
+    <value>터미널 명령 상태</value>
+  </data>
+  <data name="ConfigureAgentModels" xml:space="preserve">
+    <value>AI 설정에서 기본 모델, 압축 모델 및 제목 모델을 구성하세요.</value>
+  </data>
+  <data name="ConnectedDetail" xml:space="preserve">
+    <value>터미널 세션이 활성화되어 있습니다.</value>
+  </data>
+  <data name="ConnectedStatus" xml:space="preserve">
+    <value>연결됨</value>
+  </data>
+  <data name="ConnectionCanceledStatus" xml:space="preserve">
+    <value>연결 취소됨</value>
+  </data>
+  <data name="ConnectionFailedStatus" xml:space="preserve">
+    <value>연결 실패</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>터미널 연결 실패</value>
+  </data>
+  <data name="ConnectionUnavailableStatus" xml:space="preserve">
+    <value>연결을 사용할 수 없음</value>
+  </data>
+  <data name="ContainerShellName" xml:space="preserve">
+    <value>컨테이너 셸</value>
+  </data>
+  <data name="ContinuityCleanupPending" xml:space="preserve">
+    <value>정리 대기 중</value>
+  </data>
+  <data name="ContinuityConnectionUnavailable" xml:space="preserve">
+    <value>이 관리되는 원격 세션의 연결을 사용할 수 없습니다.</value>
+  </data>
+  <data name="ContinuityDetachedOrActive" xml:space="preserve">
+    <value>분리됨 또는 활성</value>
+  </data>
+  <data name="ContinuityEnabled" xml:space="preserve">
+    <value>연속성 사용됨</value>
+  </data>
+  <data name="ContinuityLoadFailed" xml:space="preserve">
+    <value>Asura에서 터미널 연속성 설정을 불러올 수 없습니다. 설정을 닫았다가 다시 여세요.</value>
+  </data>
+  <data name="ContinuitySaveFailed" xml:space="preserve">
+    <value>Asura에서 터미널 연속성 설정을 저장할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="ContinuityUnavailable" xml:space="preserve">
+    <value>터미널 연속성을 사용할 수 없음</value>
+  </data>
+  <data name="ContrastAnsi" xml:space="preserve">
+    <value>{count, plural, other {ANSI 색상 #개의 배경 대비가 4.5:1 미만임}}</value>
+  </data>
+  <data name="ContrastCursor" xml:space="preserve">
+    <value>커서 대비가 {ratio}:1임(권장: 3:1)</value>
+  </data>
+  <data name="ContrastSelectedText" xml:space="preserve">
+    <value>선택한 텍스트 대비가 {ratio}:1임(권장: 4.5:1)</value>
+  </data>
+  <data name="ContrastSelectionEdge" xml:space="preserve">
+    <value>선택 영역 테두리 대비가 {ratio}:1임(권장: 3:1)</value>
+  </data>
+  <data name="ContrastText" xml:space="preserve">
+    <value>텍스트 대비가 {ratio}:1임(권장: 4.5:1)</value>
+  </data>
+  <data name="ContrastWarning" xml:space="preserve">
+    <value>대비 경고: {warnings}.</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>복사됨</value>
+  </data>
+  <data name="CopyModeHint" xml:space="preserve">
+    <value>복사 모드: {up} {down} 이동  ·  {selectUp} {selectDown} 줄 선택  ·  {copyKey} 복사  ·  {exitKey} 종료</value>
+  </data>
+  <data name="CopyModeOff" xml:space="preserve">
+    <value>복사 모드 꺼짐</value>
+  </data>
+  <data name="CopyModeOn" xml:space="preserve">
+    <value>복사 모드. {line}</value>
+  </data>
+  <data name="CopyTurnedOff" xml:space="preserve">
+    <value>설정에서 이 터미널의 클립보드 복사가 꺼져 있습니다.</value>
+  </data>
+  <data name="CredentialDeliveryUnavailable" xml:space="preserve">
+    <value>자격 증명 전달을 사용할 수 없음</value>
+  </data>
+  <data name="CredentialDeliveryUnavailableDetail" xml:space="preserve">
+    <value>저장된 비밀번호가 준비되었지만, 이 버전의 Asura에서는 비밀번호를 노출하지 않고 SSH 터미널에 전달할 수 없습니다. 설정에서 연결을 테스트할 때는 해당 비밀번호로 로그인됩니다.</value>
+  </data>
+  <data name="CursorColorInvalid" xml:space="preserve">
+    <value>커서 색상을 #1E1E2E와 같은 6자리 16진수로 입력하세요.</value>
+  </data>
+  <data name="DismissWithEscape" xml:space="preserve">
+    <value>전역 단축키, {closeKey} 또는 Escape 키로 패널을 숨깁니다.</value>
+  </data>
+  <data name="DismissWithoutEscape" xml:space="preserve">
+    <value>전역 단축키 또는 {closeKey} 키로 패널을 숨깁니다. Escape 키는 터미널로 전달됩니다.</value>
+  </data>
+  <data name="DisplayActiveWindow" xml:space="preserve">
+    <value>활성 창</value>
+  </data>
+  <data name="DisplayAsuraWindow" xml:space="preserve">
+    <value>Asura 창</value>
+  </data>
+  <data name="DisplayPrimary" xml:space="preserve">
+    <value>주 디스플레이</value>
+  </data>
+  <data name="FindInTerminalName" xml:space="preserve">
+    <value>터미널에서 찾기</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{count, number}개 중 {ordinal, number}번째 일치</value>
+  </data>
+  <data name="FindMatchOrdinalTruncated" xml:space="preserve">
+    <value>{count, number}개 중 {ordinal, number}번째 일치(일부만 검색됨)</value>
+  </data>
+  <data name="FindNextTip" xml:space="preserve">
+    <value>다음 일치 항목({key} 또는 {returnKey})</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>일치 항목 없음</value>
+  </data>
+  <data name="FindNoMatchesInPart" xml:space="preserve">
+    <value>검색된 범위에서 일치 항목 없음</value>
+  </data>
+  <data name="FindNotAvailable" xml:space="preserve">
+    <value>이 터미널에서는 찾기를 사용할 수 없습니다.</value>
+  </data>
+  <data name="FindPreviousTip" xml:space="preserve">
+    <value>이전 일치 항목({key} 또는 {returnKey})</value>
+  </data>
+  <data name="FindQueryTooLong" xml:space="preserve">
+    <value>검색어는 최대 {count, plural, other {#자}}까지 입력할 수 있습니다.</value>
+  </data>
+  <data name="FindResultName" xml:space="preserve">
+    <value>찾기 결과</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>검색 중…</value>
+  </data>
+  <data name="FindUnavailable" xml:space="preserve">
+    <value>이 터미널에서는 찾기를 사용할 수 없습니다.</value>
+  </data>
+  <data name="FindWatermark" xml:space="preserve">
+    <value>찾기</value>
+  </data>
+  <data name="FontNameOneLine" xml:space="preserve">
+    <value>글꼴 이름은 한 줄에 입력해야 합니다. 글꼴을 다시 선택하세요.</value>
+  </data>
+  <data name="FontSizeRange" xml:space="preserve">
+    <value>글꼴 크기는 6~96pt 범위에서 선택하세요.</value>
+  </data>
+  <data name="HideQuickTerminal" xml:space="preserve">
+    <value>빠른 터미널 숨기기</value>
+  </data>
+  <data name="InteractiveTerminalHelp" xml:space="preserve">
+    <value>활성 패널의 터미널 입출력입니다. 터미널 상태 변경 사항은 작업 흐름을 방해하지 않고 안내됩니다.</value>
+  </data>
+  <data name="InteractiveTerminalName" xml:space="preserve">
+    <value>대화형 터미널</value>
+  </data>
+  <data name="KeySequenceUnassigned" xml:space="preserve">
+    <value>해당 키 시퀀스에 할당된 명령이 없습니다.</value>
+  </data>
+  <data name="KeymapMissing" xml:space="preserve">
+    <value>{name} (없음)</value>
+  </data>
+  <data name="LeaveCopyModeToType" xml:space="preserve">
+    <value>터미널에 입력하거나 붙여넣으려면 복사 모드를 종료하세요.</value>
+  </data>
+  <data name="LineHeightRange" xml:space="preserve">
+    <value>줄 높이는 0.8~3 범위에서 선택하세요.</value>
+  </data>
+  <data name="LinkAddressName" xml:space="preserve">
+    <value>링크 주소</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>스크롤백 지우기</value>
+  </data>
+  <data name="MenuFind" xml:space="preserve">
+    <value>찾기…</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>아래로 분할</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>오른쪽으로 분할</value>
+  </data>
+  <data name="MillisecondsUnit" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="MultiplexerAlreadyEnded" xml:space="preserve">
+    <value>원격 멀티플렉서 세션이 이미 종료되었습니다.</value>
+  </data>
+  <data name="MultiplexerSshOnly" xml:space="preserve">
+    <value>SSH 터미널에서만 관리되는 멀티플렉서 세션을 호스팅할 수 있습니다.</value>
+  </data>
+  <data name="MultiplexerTerminated" xml:space="preserve">
+    <value>원격 멀티플렉서 세션이 종료되었습니다.</value>
+  </data>
+  <data name="MultiplexerUnreachable" xml:space="preserve">
+    <value>원격 세션에 연결할 수 없습니다. Asura가 '관리되는 원격 세션'에서 정리를 다시 시도합니다.</value>
+  </data>
+  <data name="NewLinesEndingWith" xml:space="preserve">
+    <value>{count, plural, other {새 줄 #개, 마지막 내용: {text}}}</value>
+  </data>
+  <data name="NextMatch" xml:space="preserve">
+    <value>다음 일치 항목</value>
+  </data>
+  <data name="NoConnectedTerminals" xml:space="preserve">
+    <value>빠른 터미널에 연결된 터미널 세션이 없습니다.</value>
+  </data>
+  <data name="NoConnection" xml:space="preserve">
+    <value>연결 없음</value>
+  </data>
+  <data name="NoProfileToEdit" xml:space="preserve">
+    <value>편집할 수 있는 터미널 프로필이 없습니다.</value>
+  </data>
+  <data name="NoSelection" xml:space="preserve">
+    <value>선택된 터미널 텍스트가 없습니다.</value>
+  </data>
+  <data name="NoSelectionMouse" xml:space="preserve">
+    <value>선택된 터미널 텍스트가 없습니다. 실행 중인 앱이 마우스 입력을 처리할 때는 Shift 키를 누른 채 드래그하세요.</value>
+  </data>
+  <data name="NotReadyToSelect" xml:space="preserve">
+    <value>터미널이 아직 텍스트를 선택할 준비가 되지 않았습니다.</value>
+  </data>
+  <data name="NothingToCopy" xml:space="preserve">
+    <value>복사할 내용 없음</value>
+  </data>
+  <data name="OpenLinkName" xml:space="preserve">
+    <value>링크 열기</value>
+  </data>
+  <data name="OpenLinkPrompt" xml:space="preserve">
+    <value>이 링크를 여시겠습니까?</value>
+  </data>
+  <data name="OpenTerminalBeforeAgent" xml:space="preserve">
+    <value>에이전트에 요청을 보내기 전에 터미널을 여세요.</value>
+  </data>
+  <data name="OutputName" xml:space="preserve">
+    <value>터미널 출력</value>
+  </data>
+  <data name="OutputReadOnly" xml:space="preserve">
+    <value>터미널 출력은 읽기 전용입니다. 세션에 입력을 보내려면 키보드로 입력하세요.</value>
+  </data>
+  <data name="PaletteInvalid" xml:space="preserve">
+    <value>이 팔레트를 저장하기 전에 올바른 6자리 RGB 값을 입력하세요.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>터미널 세션: {status}</value>
+  </data>
+  <data name="PinAgentPanel" xml:space="preserve">
+    <value>빠른 터미널 레이아웃에 고정</value>
+  </data>
+  <data name="PlanReadyDetail" xml:space="preserve">
+    <value>연결 계획이 준비되었습니다.</value>
+  </data>
+  <data name="PlatformDefaults" xml:space="preserve">
+    <value>플랫폼 기본값</value>
+  </data>
+  <data name="PrepareFailedDetail" xml:space="preserve">
+    <value>Asura에서 연결을 준비할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="PreparingConnection" xml:space="preserve">
+    <value>연결을 준비하는 중…</value>
+  </data>
+  <data name="PreparingConnectionStatus" xml:space="preserve">
+    <value>연결 준비 중</value>
+  </data>
+  <data name="PreparingQuickTerminal" xml:space="preserve">
+    <value>빠른 터미널 준비 중</value>
+  </data>
+  <data name="PreviousMatch" xml:space="preserve">
+    <value>이전 일치 항목</value>
+  </data>
+  <data name="ProceedWithoutContinuity" xml:space="preserve">
+    <value>연속성 없이 계속</value>
+  </data>
+  <data name="ProfileSaveRefused" xml:space="preserve">
+    <value>Asura에서 이 설정으로 터미널 프로필을 저장할 수 없습니다. 글꼴, 크기 및 색상을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>터미널 준비 중</value>
+  </data>
+  <data name="ProgressCompleted" xml:space="preserve">
+    <value>연결 준비 완료</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>엔드포인트 테스트 중</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>연결 유효성 검사 중</value>
+  </data>
+  <data name="QuickTerminal" xml:space="preserve">
+    <value>빠른 터미널</value>
+  </data>
+  <data name="QuickTerminalActivationDescription" xml:space="preserve">
+    <value>어떤 앱에서든 빠른 터미널을 표시하거나 숨기는 단축키입니다.</value>
+  </data>
+  <data name="QuickTerminalActivationHeading" xml:space="preserve">
+    <value>활성화</value>
+  </data>
+  <data name="QuickTerminalAnimateDescription" xml:space="preserve">
+    <value>패널이 즉시 나타나고 사라지는 대신 슬라이드 애니메이션을 적용합니다.</value>
+  </data>
+  <data name="QuickTerminalAnimateLabel" xml:space="preserve">
+    <value>드롭다운 애니메이션</value>
+  </data>
+  <data name="QuickTerminalAnimateName" xml:space="preserve">
+    <value>빠른 터미널 애니메이션</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationDescription" xml:space="preserve">
+    <value>모션이 켜져 있을 때 슬라이드 지속 시간(밀리초)입니다.</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationLabel" xml:space="preserve">
+    <value>애니메이션 지속 시간</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationName" xml:space="preserve">
+    <value>빠른 터미널 애니메이션 지속 시간</value>
+  </data>
+  <data name="QuickTerminalBackgroundDescription" xml:space="preserve">
+    <value>빠른 터미널 뒤로 데스크톱이 비쳐 보이는 정도입니다.</value>
+  </data>
+  <data name="QuickTerminalBackgroundHeading" xml:space="preserve">
+    <value>배경</value>
+  </data>
+  <data name="QuickTerminalBlurNote" xml:space="preserve">
+    <value>일부 플랫폼에서는 흐림 효과를 켜기/끄기만 지원하므로, Asura가 저장된 반경을 가장 가까운 지원 수준으로 적용합니다.</value>
+  </data>
+  <data name="QuickTerminalConnectFailed" xml:space="preserve">
+    <value>Asura에서 빠른 터미널을 연결할 수 없습니다. 설정에서 연결을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="QuickTerminalDisplayDescription" xml:space="preserve">
+    <value>패널을 표시할 디스플레이와 작업 영역에서 차지하는 비율을 선택하세요.</value>
+  </data>
+  <data name="QuickTerminalDisplayHeading" xml:space="preserve">
+    <value>디스플레이 및 크기</value>
+  </data>
+  <data name="QuickTerminalDisplayName" xml:space="preserve">
+    <value>빠른 터미널 디스플레이</value>
+  </data>
+  <data name="QuickTerminalEscapeHides" xml:space="preserve">
+    <value>Escape 키로 빠른 터미널 숨기기</value>
+  </data>
+  <data name="QuickTerminalEscapeHidesDescription" xml:space="preserve">
+    <value>Escape 키로 패널을 닫습니다. 끄면 Escape 키가 vim이나 less 같은 터미널 내 프로그램으로 전달됩니다.</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutLabel" xml:space="preserve">
+    <value>전역 단축키</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutName" xml:space="preserve">
+    <value>빠른 터미널 전역 단축키</value>
+  </data>
+  <data name="QuickTerminalHeightDescription" xml:space="preserve">
+    <value>선택한 디스플레이 작업 영역의 백분율입니다.</value>
+  </data>
+  <data name="QuickTerminalHeightLabel" xml:space="preserve">
+    <value>패널 높이</value>
+  </data>
+  <data name="QuickTerminalHeightName" xml:space="preserve">
+    <value>빠른 터미널 패널 높이</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossDescription" xml:space="preserve">
+    <value>포커스가 다른 애플리케이션으로 이동하면 패널을 닫습니다.</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossLabel" xml:space="preserve">
+    <value>포커스를 잃으면 숨기기</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossName" xml:space="preserve">
+    <value>포커스를 잃으면 빠른 터미널 숨기기</value>
+  </data>
+  <data name="QuickTerminalKeepSessionDescription" xml:space="preserve">
+    <value>창을 닫았다가 다시 열어도 터미널과 스크롤백을 유지합니다. 끄면 다음에 새 셸로 시작합니다.</value>
+  </data>
+  <data name="QuickTerminalKeepSessionLabel" xml:space="preserve">
+    <value>터미널 세션 유지</value>
+  </data>
+  <data name="QuickTerminalKeepSessionName" xml:space="preserve">
+    <value>빠른 터미널 세션 유지</value>
+  </data>
+  <data name="QuickTerminalMotionDescription" xml:space="preserve">
+    <value>패널이 나타나고 사라지는 방식과 터미널 세션을 유지하는 방식을 제어합니다.</value>
+  </data>
+  <data name="QuickTerminalMotionHeading" xml:space="preserve">
+    <value>모션 및 동작</value>
+  </data>
+  <data name="QuickTerminalOpacityDescription" xml:space="preserve">
+    <value>터미널 배경의 불투명도입니다. 텍스트, 커서 및 컨트롤은 선명하게 유지됩니다.</value>
+  </data>
+  <data name="QuickTerminalOpacityLabel" xml:space="preserve">
+    <value>배경 불투명도</value>
+  </data>
+  <data name="QuickTerminalOpacityName" xml:space="preserve">
+    <value>빠른 터미널 배경 불투명도</value>
+  </data>
+  <data name="QuickTerminalPageDescription" xml:space="preserve">
+    <value>단축키 한 번으로 바로 열 수 있는 전역 드롭다운 터미널입니다. 표시 위치와 동작 방식을 설정하세요.</value>
+  </data>
+  <data name="QuickTerminalReduceMotionDescription" xml:space="preserve">
+    <value>애니메이션이 켜져 있어도 슬라이드 애니메이션을 비활성화합니다.</value>
+  </data>
+  <data name="QuickTerminalReduceMotionLabel" xml:space="preserve">
+    <value>모션 줄이기</value>
+  </data>
+  <data name="QuickTerminalReduceMotionName" xml:space="preserve">
+    <value>빠른 터미널 모션 줄이기</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartDescription" xml:space="preserve">
+    <value>기본 창 세션 복원과 마찬가지로 Asura를 시작할 때 빠른 터미널 탭과 연결을 다시 엽니다.</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartLabel" xml:space="preserve">
+    <value>시작 시 복원</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartName" xml:space="preserve">
+    <value>시작 시 빠른 터미널 복원</value>
+  </data>
+  <data name="QuickTerminalSaveRefused" xml:space="preserve">
+    <value>Asura에서 빠른 터미널 설정을 저장할 수 없습니다. 단축키, 높이 및 불투명도를 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="QuickTerminalSettingsUnavailable" xml:space="preserve">
+    <value>빠른 터미널 설정을 사용할 수 없습니다.</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayDescription" xml:space="preserve">
+    <value>'활성 창'은 맨 앞에 있는 앱을 따르며, 지원되지 않는 환경에서는 Asura를 따릅니다. 'Asura 창'은 Asura를 따릅니다. '주 디스플레이'는 항상 기본 디스플레이를 사용합니다.</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayLabel" xml:space="preserve">
+    <value>표시할 디스플레이</value>
+  </data>
+  <data name="QuickTerminalStartFailed" xml:space="preserve">
+    <value>빠른 터미널을 시작할 수 없습니다. 숨겼다가 다시 표시하세요.</value>
+  </data>
+  <data name="QuickTerminalTabsName" xml:space="preserve">
+    <value>빠른 터미널 탭</value>
+  </data>
+  <data name="QuickTerminalTranslucencyDescription" xml:space="preserve">
+    <value>시스템의 반투명 재질을 사용하여 터미널 뒤로 데스크톱이 비쳐 보이게 합니다. 흐림 정도는 플랫폼에서 제어합니다.</value>
+  </data>
+  <data name="QuickTerminalTranslucencyLabel" xml:space="preserve">
+    <value>반투명</value>
+  </data>
+  <data name="QuickTerminalTranslucencyName" xml:space="preserve">
+    <value>빠른 터미널 반투명</value>
+  </data>
+  <data name="QuickTerminalUnavailable" xml:space="preserve">
+    <value>빠른 터미널을 사용할 수 없음</value>
+  </data>
+  <data name="ReconnectAttempting" xml:space="preserve">
+    <value>다시 연결 중 ({attempt}/{maximum})</value>
+  </data>
+  <data name="ReconnectCanceled" xml:space="preserve">
+    <value>자동 다시 연결 취소됨</value>
+  </data>
+  <data name="ReconnectCanceledStatus" xml:space="preserve">
+    <value>다시 연결 취소됨</value>
+  </data>
+  <data name="ReconnectConnected" xml:space="preserve">
+    <value>연결 복원됨</value>
+  </data>
+  <data name="ReconnectExhausted" xml:space="preserve">
+    <value>자동 다시 연결 시도 횟수를 모두 사용함</value>
+  </data>
+  <data name="ReconnectExhaustedDetail" xml:space="preserve">
+    <value>모든 자동 다시 연결 시도가 실패했습니다.</value>
+  </data>
+  <data name="ReconnectWaiting" xml:space="preserve">
+    <value>{seconds}초 후 다시 연결 ({attempt}/{maximum})</value>
+  </data>
+  <data name="ReconnectWaitingForSession" xml:space="preserve">
+    <value>다시 연결된 터미널을 기다리는 중</value>
+  </data>
+  <data name="RecordQuickTerminalShortcutName" xml:space="preserve">
+    <value>빠른 터미널 전역 단축키 기록</value>
+  </data>
+  <data name="RecordShortcut" xml:space="preserve">
+    <value>기록…</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>이 연결에 필요한 프로그램을 설치한 후 다시 시도하세요.</value>
+  </data>
+  <data name="RecoveryMultiplexerMissing" xml:space="preserve">
+    <value>'연속성 없이 계속'을 눌러 일반 터미널을 열고 원격 호스트에 tmux 또는 GNU Screen을 설치하세요. 그런 다음 새 터미널을 열어 연속성을 사용하세요. '연속성 없이 계속'은 이 탭에만 적용되며 작업 공간 설정은 변경되지 않습니다.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>이 연결의 로그인 설정을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>실행 중인 컨테이너를 선택하려면 연결을 편집하세요.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>설치된 WSL 배포판을 선택하려면 연결을 편집하세요.</value>
+  </data>
+  <data name="RecoverySessionMissing" xml:space="preserve">
+    <value>새 세션을 시작하려면 실패한 이 탭을 닫고 연결을 다시 여세요. '연속성 없이 계속'은 이 탭에만 적용되며 작업 공간 설정은 변경되지 않습니다.</value>
+  </data>
+  <data name="ResizeQuickTerminalName" xml:space="preserve">
+    <value>빠른 터미널 크기 조절</value>
+  </data>
+  <data name="ResizeQuickTerminalTooltip" xml:space="preserve">
+    <value>드래그하여 빠른 터미널 크기 조절</value>
+  </data>
+  <data name="RestoredConnectionGone" xml:space="preserve">
+    <value>복원된 연결을 더 이상 사용할 수 없습니다. 다른 연결을 선택하세요.</value>
+  </data>
+  <data name="RetryConnection" xml:space="preserve">
+    <value>다시 연결</value>
+  </data>
+  <data name="SavedSessionUnavailable" xml:space="preserve">
+    <value>저장된 터미널 세션을 사용할 수 없음</value>
+  </data>
+  <data name="ScrollbackRange" xml:space="preserve">
+    <value>스크롤백 길이는 0~10,000,000줄 범위에서 선택하세요.</value>
+  </data>
+  <data name="SecretBrokerRequired" xml:space="preserve">
+    <value>이 연결에는 보안 비밀 전달이 필요하며, 보안 자격 증명 브로커가 설치될 때까지 사용할 수 없습니다.</value>
+  </data>
+  <data name="SelectionColorInvalid" xml:space="preserve">
+    <value>선택 영역 색상을 #1E1E2E와 같은 6자리 16진수로 입력하세요.</value>
+  </data>
+  <data name="SessionClosedStatus" xml:space="preserve">
+    <value>터미널 세션이 닫혔습니다.</value>
+  </data>
+  <data name="SessionEndedStatus" xml:space="preserve">
+    <value>세션 종료됨</value>
+  </data>
+  <data name="SessionInputFailed" xml:space="preserve">
+    <value>Asura에서 이 터미널로 입력을 보낼 수 없습니다. 다시 연결되지 않으면 탭을 닫고 새 터미널을 여세요.</value>
+  </data>
+  <data name="SessionIsClosed" xml:space="preserve">
+    <value>터미널 세션이 닫혀 있습니다.</value>
+  </data>
+  <data name="SessionOutputFailed" xml:space="preserve">
+    <value>Asura에서 이 터미널의 출력을 더 이상 받지 못합니다. 다시 연결되지 않으면 탭을 닫고 새 터미널을 여세요.</value>
+  </data>
+  <data name="SessionSshEnded" xml:space="preserve">
+    <value>SSH 세션이 종료되었습니다.</value>
+  </data>
+  <data name="SessionSshEndedNormally" xml:space="preserve">
+    <value>SSH 세션이 정상적으로 종료되었습니다.</value>
+  </data>
+  <data name="SessionSshExited" xml:space="preserve">
+    <value>OpenSSH 프로세스가 종료되었습니다.</value>
+  </data>
+  <data name="SessionSshExitedWithCode" xml:space="preserve">
+    <value>OpenSSH 프로세스가 코드 {code}(으)로 종료되었습니다.</value>
+  </data>
+  <data name="SessionTerminalExited" xml:space="preserve">
+    <value>터미널 프로세스가 종료되었습니다.</value>
+  </data>
+  <data name="SessionTerminalExitedWithCode" xml:space="preserve">
+    <value>터미널 프로세스가 코드 {code}(으)로 종료되었습니다.</value>
+  </data>
+  <data name="ShortcutBackendUnsupported" xml:space="preserve">
+    <value>이 데스크톱 백엔드에서는 빠른 터미널 전역 단축키를 사용할 수 없습니다.</value>
+  </data>
+  <data name="ShortcutEmpty" xml:space="preserve">
+    <value>빠른 터미널의 단축키를 입력하세요(예: {example}).</value>
+  </data>
+  <data name="ShortcutInUse" xml:space="preserve">
+    <value>다른 앱에서 이미 이 단축키를 사용하고 있습니다.</value>
+  </data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve">
+    <value>키와 함께 보조 키를 하나 이상 사용하세요(예: {example}).</value>
+  </data>
+  <data name="ShortcutNotChecked" xml:space="preserve">
+    <value>단축키 등록 여부를 아직 확인하지 않았습니다.</value>
+  </data>
+  <data name="ShortcutNotPassed" xml:space="preserve">
+    <value>단축키를 터미널에 안전하게 전달할 수 없습니다.</value>
+  </data>
+  <data name="ShortcutPending" xml:space="preserve">
+    <value>나머지 터미널 단축키 입력을 기다리는 중입니다.</value>
+  </data>
+  <data name="ShortcutRegistered" xml:space="preserve">
+    <value>{shortcut} 단축키가 전역으로 등록되었습니다.</value>
+  </data>
+  <data name="ShortcutRegistrationFailed" xml:space="preserve">
+    <value>Asura에서 {shortcut} 키를 전역 단축키로 설정할 수 없습니다. {reason} 다른 단축키를 선택할 때까지 빠른 터미널에 전역 단축키가 지정되지 않습니다. 그동안에는 보기 메뉴에서 빠른 터미널을 표시하세요.</value>
+  </data>
+  <data name="ShortcutReservedByMenu" xml:space="preserve">
+    <value>{shortcut} 키는 {owner}에 대한 Asura 메뉴 단축키입니다. 전역 단축키로 설정하면 메뉴 단축키를 대체하게 되므로 다른 단축키를 선택하세요.</value>
+  </data>
+  <data name="ShortcutReservedBySystem" xml:space="preserve">
+    <value>{shortcut} 키는 {owner}을(를) 위해 macOS에서 예약되어 있습니다. 전역 단축키로 설정하면 모든 앱에서 해당 단축키를 가로채므로 다른 단축키를 선택하세요.</value>
+  </data>
+  <data name="ShortcutTimedOut" xml:space="preserve">
+    <value>단축키 입력 시간이 초과되어 터미널에 안전하게 전달할 수 없습니다.</value>
+  </data>
+  <data name="ShortcutUnreadable" xml:space="preserve">
+    <value>보조 키 하나 이상과 함께 키 하나를 입력하세요(예: {example}).</value>
+  </data>
+  <data name="ShortcutWaylandUnsupported" xml:space="preserve">
+    <value>빠른 터미널 전역 단축키에는 X11 세션이 필요합니다. 이 Wayland 컴포지터는 Asura에 안전한 전역 단축키 프로토콜을 제공하지 않습니다.</value>
+  </data>
+  <data name="ShortcutWindowsNotGlobal" xml:space="preserve">
+    <value>Windows에서 이 단축키를 전역 단축키로 사용할 수 없습니다. 다른 단축키를 선택하세요.</value>
+  </data>
+  <data name="ShortcutWindowsRejected" xml:space="preserve">
+    <value>Windows에서 이 단축키를 허용하지 않았습니다. 다른 단축키를 선택하세요.</value>
+  </data>
+  <data name="ShortcutWindowsRejectedRetry" xml:space="preserve">
+    <value>Windows에서 이 단축키를 허용하지 않았습니다. 다시 시도하거나 다른 단축키를 선택하세요.</value>
+  </data>
+  <data name="ShortcutX11DisplayUnavailable" xml:space="preserve">
+    <value>빠른 터미널 전역 단축키에는 접근 가능한 X11 DISPLAY가 필요합니다.</value>
+  </data>
+  <data name="ShortcutX11NotGlobal" xml:space="preserve">
+    <value>창 시스템에서 이 단축키를 전역 단축키로 사용할 수 없습니다. 다른 단축키를 선택하세요.</value>
+  </data>
+  <data name="ShortcutX11Rejected" xml:space="preserve">
+    <value>창 시스템에서 이 단축키를 허용하지 않았습니다. 다른 단축키를 선택하세요.</value>
+  </data>
+  <data name="ShortcutX11RejectedRetry" xml:space="preserve">
+    <value>창 시스템에서 이 단축키를 허용하지 않았습니다. 다시 시도하거나 다른 단축키를 선택하세요.</value>
+  </data>
+  <data name="Starting" xml:space="preserve">
+    <value>터미널 시작 중</value>
+  </data>
+  <data name="StartingReconnected" xml:space="preserve">
+    <value>다시 연결된 터미널 시작 중</value>
+  </data>
+  <data name="StartingTerminal" xml:space="preserve">
+    <value>터미널 시작 중</value>
+  </data>
+  <data name="StartupCommandsAuditUnavailable" xml:space="preserve">
+    <value>감사 추적을 사용할 수 없어 시작 명령을 보내지 못했습니다.</value>
+  </data>
+  <data name="StartupCommandsCanceled" xml:space="preserve">
+    <value>저장된 시작 명령 전송이 취소되었습니다.</value>
+  </data>
+  <data name="StartupCommandsNotAcknowledged" xml:space="preserve">
+    <value>터미널이 저장된 시작 명령을 확인하지 못했습니다. Asura가 동일한 일괄 처리를 다시 시도합니다.</value>
+  </data>
+  <data name="StartupCommandsRejected" xml:space="preserve">
+    <value>활성 터미널이 저장된 시작 명령을 거부했습니다.</value>
+  </data>
+  <data name="StartupCommandsSentAuditFailed" xml:space="preserve">
+    <value>시작 명령을 보냈지만 감사 기록을 저장하지 못했습니다. 명령은 다시 전송되지 않습니다.</value>
+  </data>
+  <data name="StatusAlternateScreen" xml:space="preserve">
+    <value>대체 화면</value>
+  </data>
+  <data name="StatusCopyMode" xml:space="preserve">
+    <value>복사 모드</value>
+  </data>
+  <data name="StatusExited" xml:space="preserve">
+    <value>종료됨</value>
+  </data>
+  <data name="StatusFind" xml:space="preserve">
+    <value>검색어 ''{query}'', {status}</value>
+  </data>
+  <data name="StatusInputReady" xml:space="preserve">
+    <value>입력 준비됨</value>
+  </data>
+  <data name="StatusInputUnavailable" xml:space="preserve">
+    <value>입력할 수 없음</value>
+  </data>
+  <data name="StatusLive" xml:space="preserve">
+    <value>실행 중</value>
+  </data>
+  <data name="StatusNormalScreen" xml:space="preserve">
+    <value>일반 화면</value>
+  </data>
+  <data name="StatusSize" xml:space="preserve">
+    <value>{rows, plural, other {#행}} {columns, plural, other {#열}}</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>시작 중</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>중지됨</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>대기 중</value>
+  </data>
+  <data name="SurfaceHelp" xml:space="preserve">
+    <value>터미널의 텍스트가 값으로 제공됩니다. 새 출력이 도착하면 안내됩니다. 화살표 키로 출력을 한 줄씩 검토하려면 복사 모드로 전환하세요.</value>
+  </data>
+  <data name="TabOpenFailed" xml:space="preserve">
+    <value>빠른 터미널에서 이 탭을 열 수 없습니다. 탭을 닫고 다시 시도하세요.</value>
+  </data>
+  <data name="TerminalAccessibleName" xml:space="preserve">
+    <value>터미널</value>
+  </data>
+  <data name="TerminalBellModeDisabled" xml:space="preserve">
+    <value>사용 안 함</value>
+  </data>
+  <data name="TerminalBellModeSystem" xml:space="preserve">
+    <value>시스템</value>
+  </data>
+  <data name="TerminalBellModeSystemAndVisual" xml:space="preserve">
+    <value>시스템 및 시각적 알림</value>
+  </data>
+  <data name="TerminalBellModeVisual" xml:space="preserve">
+    <value>시각적 알림</value>
+  </data>
+  <data name="TerminalClipboardAccessAllow" xml:space="preserve">
+    <value>허용</value>
+  </data>
+  <data name="TerminalClipboardAccessAsk" xml:space="preserve">
+    <value>묻기</value>
+  </data>
+  <data name="TerminalClipboardAccessDeny" xml:space="preserve">
+    <value>거부</value>
+  </data>
+  <data name="TerminalCompatibilityProfileGhostty" xml:space="preserve">
+    <value>Ghostty</value>
+  </data>
+  <data name="TerminalCompatibilityProfileLegacy" xml:space="preserve">
+    <value>레거시</value>
+  </data>
+  <data name="TerminalCompatibilityProfileXterm256Color" xml:space="preserve">
+    <value>xterm-256color</value>
+  </data>
+  <data name="TerminalCouldNotStart" xml:space="preserve">
+    <value>터미널을 시작할 수 없습니다.</value>
+  </data>
+  <data name="TerminalCursorStyleBar" xml:space="preserve">
+    <value>세로 막대</value>
+  </data>
+  <data name="TerminalCursorStyleBlock" xml:space="preserve">
+    <value>블록</value>
+  </data>
+  <data name="TerminalCursorStyleUnderline" xml:space="preserve">
+    <value>밑줄</value>
+  </data>
+  <data name="TerminalDrawFailed" xml:space="preserve">
+    <value>터미널에서 텍스트 그리기를 시작할 수 없습니다.</value>
+  </data>
+  <data name="TerminalLinkPolicyConfirmBeforeOpen" xml:space="preserve">
+    <value>열기 전 확인</value>
+  </data>
+  <data name="TerminalLinkPolicyDisabled" xml:space="preserve">
+    <value>사용 안 함</value>
+  </data>
+  <data name="TerminalLinkPolicyOpen" xml:space="preserve">
+    <value>열기</value>
+  </data>
+  <data name="TerminalNotAvailable" xml:space="preserve">
+    <value>터미널을 사용할 수 없습니다.</value>
+  </data>
+  <data name="TerminalNotResponding" xml:space="preserve">
+    <value>터미널이 응답하지 않습니다. 이 패널을 닫고 새 터미널을 여세요.</value>
+  </data>
+  <data name="TerminalPanelTitle" xml:space="preserve">
+    <value>터미널</value>
+  </data>
+  <data name="TerminalSessionEnded" xml:space="preserve">
+    <value>터미널 세션이 종료되었습니다.</value>
+  </data>
+  <data name="TerminalShellIntegrationModeBash" xml:space="preserve">
+    <value>Bash</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDetect" xml:space="preserve">
+    <value>자동 감지</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDisabled" xml:space="preserve">
+    <value>사용 안 함</value>
+  </data>
+  <data name="TerminalShellIntegrationModeElvish" xml:space="preserve">
+    <value>Elvish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeFish" xml:space="preserve">
+    <value>Fish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeNushell" xml:space="preserve">
+    <value>Nushell</value>
+  </data>
+  <data name="TerminalShellIntegrationModeZsh" xml:space="preserve">
+    <value>Zsh</value>
+  </data>
+  <data name="TerminalStartFailedClose" xml:space="preserve">
+    <value>터미널을 시작할 수 없습니다. 이 패널을 닫고 새 터미널을 여세요.</value>
+  </data>
+  <data name="TextColorInvalid" xml:space="preserve">
+    <value>텍스트 색상을 #1E1E2E와 같은 6자리 16진수로 입력하세요.</value>
+  </data>
+  <data name="TextSizeNotReady" xml:space="preserve">
+    <value>터미널이 준비될 때까지 텍스트 크기를 변경할 수 없습니다.</value>
+  </data>
+  <data name="ToggleAgentPanel" xml:space="preserve">
+    <value>에이전트 패널 표시 또는 숨기기</value>
+  </data>
+  <data name="UnpinAgentPanel" xml:space="preserve">
+    <value>고정 해제 — 빠른 터미널 위에 띄우기</value>
+  </data>
+  <data name="UseDefaultQuickTerminalShortcutName" xml:space="preserve">
+    <value>기본 빠른 터미널 전역 단축키 사용</value>
+  </data>
+  <data name="UseDefaultShortcut" xml:space="preserve">
+    <value>기본값 사용</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>저장된 연결 프로필의 유효성을 검사하는 중…</value>
+  </data>
+  <data name="WaitForActiveTerminal" xml:space="preserve">
+    <value>활성 터미널이 연결될 때까지 기다리거나 더 넓은 범위를 선택하세요.</value>
+  </data>
+  <data name="WaitingToReconnect" xml:space="preserve">
+    <value>다시 연결 대기 중</value>
+  </data>
+  <data name="WarningHostKeyVerificationDisabled" xml:space="preserve">
+    <value>SSH 호스트 키 확인이 비활성화되어 있습니다.</value>
+  </data>
+  <data name="WarningRemoteEnvironment" xml:space="preserve">
+    <value>SSH 환경 변수 전달을 사용하려면 원격 서버에 일치하는 AcceptEnv 규칙이 필요합니다.</value>
+  </data>
+  <data name="WarningSecretBrokerRequired" xml:space="preserve">
+    <value>이 연결에는 보안 자격 증명 브로커가 필요합니다.</value>
+  </data>
+  <data name="WarningStartupDirectory" xml:space="preserve">
+    <value>SSH를 통해 작업 디렉터리에서 시작하려면 /bin/sh가 있는 호스트가 필요합니다. Windows OpenSSH를 실행하는 호스트에서는 이 옵션을 지원하지 않습니다.</value>
+  </data>
+  <data name="WorkspaceContextUnavailable" xml:space="preserve">
+    <value>빠른 터미널의 작업 공간 컨텍스트를 일시적으로 사용할 수 없습니다.</value>
+  </data>
+  <data name="WorkspaceReopenFailed" xml:space="preserve">
+    <value>빠른 터미널에서 작업 공간을 다시 열 수 없습니다. 빠른 터미널을 다시 여세요.</value>
+  </data>
+</root>

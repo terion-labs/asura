@@ -49,7 +49,7 @@ public sealed class KubernetesErrorTextTests
     [InlineData(KubernetesErrorCode.Unauthorized, "Sign in again")]
     [InlineData(KubernetesErrorCode.Forbidden, "allowed namespace")]
     [InlineData(KubernetesErrorCode.ConnectionFailed, "couldn’t reach the cluster")]
-    [InlineData(KubernetesErrorCode.Conflict, "Refresh, review it again")]
+    [InlineData(KubernetesErrorCode.Conflict, "Refresh, review it, and try again")]
     [InlineData(KubernetesErrorCode.ResponseTooLarge, "label selector")]
     [InlineData(KubernetesErrorCode.InvalidConfiguration, "Check the namespace and label selector")]
     public void A_request_failure_names_the_next_step_for_its_code(KubernetesErrorCode code, string expected)

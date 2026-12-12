@@ -1,0 +1,3152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AbortOperationConfirm" xml:space="preserve">
+    <value>Прервать операцию</value>
+  </data>
+  <data name="AbortOperationDetail" xml:space="preserve">
+    <value>Git восстановит состояние до начала этой операции. Правки разрешения конфликтов могут быть потеряны.</value>
+  </data>
+  <data name="AbortOperationHeading" xml:space="preserve">
+    <value>{kind, select, Merge {Прервать слияние?} Rebase {Прервать перебазирование?} CherryPick {Прервать cherry-pick?} Revert {Прервать откат?} Bisect {Прервать bisect?} other {Прервать операцию?}}</value>
+  </data>
+  <data name="ActivityFailureOutcome" xml:space="preserve">
+    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+  </data>
+  <data name="ActivityLogEmpty" xml:space="preserve">
+    <value>В этой панели пока нет операций.</value>
+  </data>
+  <data name="ActivityLogTitle" xml:space="preserve">
+    <value>Журнал Git</value>
+  </data>
+  <data name="ActivityRefreshed" xml:space="preserve">
+    <value>Состояние репозитория обновлено.</value>
+  </data>
+  <data name="ActivitySucceeded" xml:space="preserve">
+    <value>Успешно</value>
+  </data>
+  <data name="AddRemoteAction" xml:space="preserve">
+    <value>Добавить удалённый репозиторий</value>
+  </data>
+  <data name="AddRemoteTitle" xml:space="preserve">
+    <value>Добавить удалённый репозиторий</value>
+  </data>
+  <data name="AddWorktreeAction" xml:space="preserve">
+    <value>Добавить рабочее дерево</value>
+  </data>
+  <data name="AddWorktreeDetail" xml:space="preserve">
+    <value>Git создаст по этому пути связанное рабочее дерево и переключится в нём на начальную ревизию.</value>
+  </data>
+  <data name="AddWorktreeTitle" xml:space="preserve">
+    <value>Добавить рабочее дерево</value>
+  </data>
+  <data name="AuthorEmailField" xml:space="preserve">
+    <value>Email автора</value>
+  </data>
+  <data name="AuthorNameField" xml:space="preserve">
+    <value>Имя автора</value>
+  </data>
+  <data name="BaseRevisionField" xml:space="preserve">
+    <value>Базовая ревизия</value>
+  </data>
+  <data name="BisectBadRevisionField" xml:space="preserve">
+    <value>Заведомо плохая ревизия</value>
+  </data>
+  <data name="BisectCandidate" xml:space="preserve">
+    <value>Кандидат для bisect: {sha}</value>
+  </data>
+  <data name="BisectFirstBad" xml:space="preserve">
+    <value>Bisect нашёл первый плохой коммит: {sha}</value>
+  </data>
+  <data name="BisectGoodRevisionField" xml:space="preserve">
+    <value>Заведомо хорошая ревизия</value>
+  </data>
+  <data name="BranchNameField" xml:space="preserve">
+    <value>Имя ветки</value>
+  </data>
+  <data name="ChangeAccessibleSummary" xml:space="preserve">
+    <value>{kind, select, Modified {Изменён {path}} Added {Добавлен {path}} Deleted {Удалён {path}} Renamed {Переименован {path}} Copied {Скопирован {path}} TypeChanged {Изменён тип {path}} Untracked {Не отслеживается {path}} Conflicted {Конфликт {path}} other {Изменён {path}}}</value>
+  </data>
+  <data name="ChangeCount" xml:space="preserve">
+    <value>{count, plural, =0 {Изменений нет} one {# изменение} few {# изменения} many {# изменений} other {# изменений}}</value>
+  </data>
+  <data name="ChangeKindAdded" xml:space="preserve">
+    <value>Добавлен</value>
+  </data>
+  <data name="ChangeKindChanged" xml:space="preserve">
+    <value>Изменён</value>
+  </data>
+  <data name="ChangeKindConflicted" xml:space="preserve">
+    <value>Конфликт</value>
+  </data>
+  <data name="ChangeKindCopied" xml:space="preserve">
+    <value>Скопирован</value>
+  </data>
+  <data name="ChangeKindDeleted" xml:space="preserve">
+    <value>Удалён</value>
+  </data>
+  <data name="ChangeKindModified" xml:space="preserve">
+    <value>Изменён</value>
+  </data>
+  <data name="ChangeKindRenamed" xml:space="preserve">
+    <value>Переименован</value>
+  </data>
+  <data name="ChangeKindTypeChanged" xml:space="preserve">
+    <value>Изменён тип</value>
+  </data>
+  <data name="ChangeKindUntracked" xml:space="preserve">
+    <value>Не отслеживается</value>
+  </data>
+  <data name="ChangeOriginDetail" xml:space="preserve">
+    <value>из {path}</value>
+  </data>
+  <data name="CheckoutWorktreeAction" xml:space="preserve">
+    <value>Создать рабочее дерево</value>
+  </data>
+  <data name="CheckoutWorktreeDescription" xml:space="preserve">
+    <value>Ветка «{branch}» извлекается в новое связанное рабочее дерево по этому пути.</value>
+  </data>
+  <data name="CheckoutWorktreeTitle" xml:space="preserve">
+    <value>Извлечь как рабочее дерево</value>
+  </data>
+  <data name="ClientAuthenticationFailed" xml:space="preserve">
+    <value>Git не удалось выполнить операцию с аутентификацией. Проверьте учётные данные и права доступа к репозиторию.</value>
+  </data>
+  <data name="ClientCanceled" xml:space="preserve">
+    <value>Операция отменена.</value>
+  </data>
+  <data name="ClientComparisonCommitInvalid" xml:space="preserve">
+    <value>Git вернул некорректный коммит для сравнения.</value>
+  </data>
+  <data name="ClientConflictChanged" xml:space="preserve">
+    <value>Конфликт изменился после открытия редактора разрешения. Откройте его заново перед сохранением.</value>
+  </data>
+  <data name="ClientConflictResolved" xml:space="preserve">
+    <value>В этом файле больше нет неразрешённого конфликта.</value>
+  </data>
+  <data name="ClientConflictTooLarge" xml:space="preserve">
+    <value>Размер этого разрешения превышает ограничение в 1 МиБ для редактирования. Используйте внешний инструмент слияния.</value>
+  </data>
+  <data name="ClientConflictUnreadable" xml:space="preserve">
+    <value>Не удалось прочитать записи индекса о конфликте.</value>
+  </data>
+  <data name="ClientConnectionFailed" xml:space="preserve">
+    <value>Сбой подключения.</value>
+  </data>
+  <data name="ClientCredentialsNotSaved" xml:space="preserve">
+    <value>Операция Git выполнена успешно, но не удалось сохранить учётные данные.</value>
+  </data>
+  <data name="ClientExitCode" xml:space="preserve">
+    <value>Git завершился с кодом {code}.</value>
+  </data>
+  <data name="ClientFlowFinishPending" xml:space="preserve">
+    <value>В этом рабочем дереве уже выполняется отложенное завершение Git Flow. Сначала возобновите его или отмените сохранённый план.</value>
+  </data>
+  <data name="ClientFlowFinishStopped" xml:space="preserve">
+    <value>Завершение Git Flow остановлено после {count, plural, one {# выполненного шага} few {# выполненных шагов} many {# выполненных шагов} other {# выполненных шагов}}. Возобновите то же завершение после устранения проблемы. {reason}</value>
+  </data>
+  <data name="ClientFlowPlanInvalid" xml:space="preserve">
+    <value>Сохранённый план завершения Git Flow некорректен.</value>
+  </data>
+  <data name="ClientFlowPlanUnreadable" xml:space="preserve">
+    <value>Не удалось прочитать сохранённый план завершения Git Flow.</value>
+  </data>
+  <data name="ClientFlowRequestInvalid" xml:space="preserve">
+    <value>Сохранённый запрос завершения Git Flow некорректен.</value>
+  </data>
+  <data name="ClientFlowResolveFirst" xml:space="preserve">
+    <value>Разрешите конфликты и продолжите или прервите текущую операцию Git перед возобновлением этого завершения Git Flow.</value>
+  </data>
+  <data name="ClientFlowSourceInvalid" xml:space="preserve">
+    <value>Сохранённый исходный коммит Git Flow некорректен.</value>
+  </data>
+  <data name="ClientFlowSourceMoved" xml:space="preserve">
+    <value>Исходная ветка Git Flow сдвинулась после начала завершения. Она была сохранена.</value>
+  </data>
+  <data name="ClientFlowStopped" xml:space="preserve">
+    <value>Git Flow остановлен после {count, plural, one {# выполненного шага} few {# выполненных шагов} many {# выполненных шагов} other {# выполненных шагов}}. {reason}</value>
+  </data>
+  <data name="ClientFlowTagMoved" xml:space="preserve">
+    <value>Тег версии уже указывает на другой коммит. Он был сохранён.</value>
+  </data>
+  <data name="ClientFlowTargetInvalid" xml:space="preserve">
+    <value>Сохранённый целевой коммит Git Flow некорректен.</value>
+  </data>
+  <data name="ClientFlowTargetMoved" xml:space="preserve">
+    <value>Целевая ветка Git Flow сдвинулась вне ожидающего слияния. Отмените план завершения и проверьте новое завершение перед продолжением.</value>
+  </data>
+  <data name="ClientFlowTopicBranchSame" xml:space="preserve">
+    <value>Тематическая ветка Git Flow должна отличаться от основной ветки и ветки разработки.</value>
+  </data>
+  <data name="ClientFlowVersionTargetInvalid" xml:space="preserve">
+    <value>Сохранённая цель версии Git Flow некорректна.</value>
+  </data>
+  <data name="ClientFolderUnavailable" xml:space="preserve">
+    <value>Эту папку нельзя открыть при текущем подключении.</value>
+  </data>
+  <data name="ClientFolderUnreadable" xml:space="preserve">
+    <value>Asura не удалось прочитать эту папку. Повторите попытку.</value>
+  </data>
+  <data name="ClientForcePushNeedsBranch" xml:space="preserve">
+    <value>Выберите целевую ветку для принудительной отправки (force push).</value>
+  </data>
+  <data name="ClientForcePushNeedsReview" xml:space="preserve">
+    <value>Для принудительной отправки требуется целевая ветка и проверенный удалённый коммит. Сначала обновите данные и проверьте назначение.</value>
+  </data>
+  <data name="ClientHostingAccountNotSaved" xml:space="preserve">
+    <value>Вход выполнен успешно, но не удалось сохранить учётную запись.</value>
+  </data>
+  <data name="ClientHostingAccountUnavailable" xml:space="preserve">
+    <value>Эта учётная запись недоступна в данном рабочем пространстве.</value>
+  </data>
+  <data name="ClientHostingAccountsUnreadable" xml:space="preserve">
+    <value>Asura не удалось прочитать ваши учётные записи хостинга из {store}. Убедитесь, что хранилище разблокировано, и повторите попытку.</value>
+  </data>
+  <data name="ClientHostingApiAddress" xml:space="preserve">
+    <value>Используйте базовый HTTPS URL API без учётных данных, строки запроса и фрагмента.</value>
+  </data>
+  <data name="ClientHostingCloneMismatch" xml:space="preserve">
+    <value>Адрес клонирования не относится к выбранной учётной записи хостинга.</value>
+  </data>
+  <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
+    <value>Сохранённые учётные данные недействительны.</value>
+  </data>
+  <data name="ClientHostingHttpStatus" xml:space="preserve">
+    <value>Провайдер хостинга вернул HTTP {status}.</value>
+  </data>
+  <data name="ClientHostingListUnreadable" xml:space="preserve">
+    <value>Не удалось прочитать список репозиториев хостинга. Проверьте подключение и адрес API.</value>
+  </data>
+  <data name="ClientHostingRemoveFailed" xml:space="preserve">
+    <value>Не удалось удалить учётные данные хостинга.</value>
+  </data>
+  <data name="ClientHostingResponseTooLarge" xml:space="preserve">
+    <value>Ответ провайдера превышает ограничение обозревателя репозиториев.</value>
+  </data>
+  <data name="ClientHostingSignInCanceled" xml:space="preserve">
+    <value>Вход в хостинг отменён.</value>
+  </data>
+  <data name="ClientHostingSignInFailed" xml:space="preserve">
+    <value>Не удалось войти в хостинг.</value>
+  </data>
+  <data name="ClientHostingTokenRejected" xml:space="preserve">
+    <value>Провайдер хостинга отклонил этот токен. Проверьте его права на чтение репозиториев.</value>
+  </data>
+  <data name="ClientHostingUnavailable" xml:space="preserve">
+    <value>Доступ к хостингу недоступен при этом подключении.</value>
+  </data>
+  <data name="ClientIdentityPartlySaved" xml:space="preserve">
+    <value>Не удалось сохранить {setting}; предыдущие поля могли быть сохранены. {reason}</value>
+  </data>
+  <data name="ClientIdentityRequired" xml:space="preserve">
+    <value>Требуется указать имя и email.</value>
+  </data>
+  <data name="ClientImageIndex" xml:space="preserve">
+    <value>Индекс</value>
+  </data>
+  <data name="ClientImageTooLarge" xml:space="preserve">
+    <value>Размер изображения превышает ограничение предпросмотра в 16 МиБ.</value>
+  </data>
+  <data name="ClientImageWorkingTree" xml:space="preserve">
+    <value>Рабочее дерево</value>
+  </data>
+  <data name="ClientLfsForceReviewedOnly" xml:space="preserve">
+    <value>Принудительное действие применяется только к снятию проверенной блокировки.</value>
+  </data>
+  <data name="ClientLfsLockChanged" xml:space="preserve">
+    <value>Проверенная блокировка изменилась. Обновите список блокировок перед её снятием.</value>
+  </data>
+  <data name="ClientLfsLockOwned" xml:space="preserve">
+    <value>Блокировка принадлежит пользователю {owner}. Проверьте данные для принудительного снятия блокировки.</value>
+  </data>
+  <data name="ClientLfsLocksInvalid" xml:space="preserve">
+    <value>Git LFS вернул некорректный список блокировок.</value>
+  </data>
+  <data name="ClientLfsNoRemote" xml:space="preserve">
+    <value>Для LFS не настроен удалённый репозиторий Git. Добавьте удалённый репозиторий перед загрузкой объектов или управлением блокировками.</value>
+  </data>
+  <data name="ClientLfsRemoteAmbiguous" xml:space="preserve">
+    <value>Удалённый репозиторий LFS неоднозначен. Выберите удалённый репозиторий или настройте remote.lfsdefault.</value>
+  </data>
+  <data name="ClientLfsRemoteGone" xml:space="preserve">
+    <value>Выбранный удалённый репозиторий LFS больше не существует.</value>
+  </data>
+  <data name="ClientLfsReviewLock" xml:space="preserve">
+    <value>Выберите и проверьте текущую блокировку перед её снятием.</value>
+  </data>
+  <data name="ClientLfsStatusInvalid" xml:space="preserve">
+    <value>Git LFS вернул некорректный список состояний.</value>
+  </data>
+  <data name="ClientLfsUnknownOwner" xml:space="preserve">
+    <value>Неизвестный владелец</value>
+  </data>
+  <data name="ClientNotSigned" xml:space="preserve">
+    <value>Не подписан</value>
+  </data>
+  <data name="ClientOperationChanged" xml:space="preserve">
+    <value>Операция Git изменилась. Обновите состояние перед продолжением.</value>
+  </data>
+  <data name="ClientOperationUnreadable" xml:space="preserve">
+    <value>Не удалось прочитать состояние операции Git.</value>
+  </data>
+  <data name="ClientOutputTooLarge" xml:space="preserve">
+    <value>Git вывел больше данных, чем панель может прочитать.</value>
+  </data>
+  <data name="ClientOutputUnreadable" xml:space="preserve">
+    <value>Git вернул вывод, который Asura не смогла прочитать. Обновите и повторите попытку.</value>
+  </data>
+  <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
+    <value>Панели Git поддерживают локальные подключения и подключения по SSH.</value>
+  </data>
+  <data name="ClientPatchDiffChanged" xml:space="preserve">
+    <value>Diff изменился или не может быть применён частично. Обновите и выберите строки заново.</value>
+  </data>
+  <data name="ClientPatchNeedsCanonicalDiff" xml:space="preserve">
+    <value>Частичные действия требуют канонического рабочего diff. Сначала включите отображение изменений пробельных символов.</value>
+  </data>
+  <data name="ClientPatchTooLarge" xml:space="preserve">
+    <value>Размер выбранного патча превышает ограничение ввода в 1 МиБ. Используйте действия для всего файла.</value>
+  </data>
+  <data name="ClientPatchWrongSide" xml:space="preserve">
+    <value>Это действие неприменимо к выбранной стороне diff.</value>
+  </data>
+  <data name="ClientRebaseHeadChanged" xml:space="preserve">
+    <value>HEAD изменился после открытия плана перебазирования. Откройте план заново перед применением.</value>
+  </data>
+  <data name="ClientRebaseRangeChanged" xml:space="preserve">
+    <value>Диапазон перебазирования изменился после открытия плана. Откройте план заново перед применением.</value>
+  </data>
+  <data name="ClientReflogMalformed" xml:space="preserve">
+    <value>Повреждённая запись reflog.</value>
+  </data>
+  <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
+    <value>Для работы с репозиториями Git требуется локальное подключение или подключение по SSH.</value>
+  </data>
+  <data name="ClientSignInCanceled" xml:space="preserve">
+    <value>Вход в Git отменён.</value>
+  </data>
+  <data name="ClientSignatureExpired" xml:space="preserve">
+    <value>Срок действия подписи истёк</value>
+  </data>
+  <data name="ClientSignatureInvalid" xml:space="preserve">
+    <value>Подпись недействительна</value>
+  </data>
+  <data name="ClientSignatureUnavailable" xml:space="preserve">
+    <value>Статус подписи недоступен</value>
+  </data>
+  <data name="ClientSignatureUntrusted" xml:space="preserve">
+    <value>Подпись действительна; доверие к ключу неизвестно</value>
+  </data>
+  <data name="ClientSignatureUnverified" xml:space="preserve">
+    <value>Не удалось проверить подпись</value>
+  </data>
+  <data name="ClientSignatureValid" xml:space="preserve">
+    <value>Подпись действительна</value>
+  </data>
+  <data name="ClientSigningKeyExpired" xml:space="preserve">
+    <value>Срок действия ключа подписи истёк</value>
+  </data>
+  <data name="ClientSigningKeyRevoked" xml:space="preserve">
+    <value>Ключ подписи отозван</value>
+  </data>
+  <data name="ClientSubmoduleGone" xml:space="preserve">
+    <value>Выбранный путь больше не является зарегистрированным подмодулем.</value>
+  </data>
+  <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
+    <value>Git вернул некорректную запись индекса для подмодуля.</value>
+  </data>
+  <data name="ClientSubmoduleIndexTooLarge" xml:space="preserve">
+    <value>Индекс подмодуля превысил ограничение вывода.</value>
+  </data>
+  <data name="ClientSubmoduleNotInitialized" xml:space="preserve">
+    <value>Инициализируйте подмодуль перед открытием или сравнением его ревизий.</value>
+  </data>
+  <data name="ClientSubmoduleReplaced" xml:space="preserve">
+    <value>Папка подмодуля была заменена или является символической ссылкой. Обновите перед открытием.</value>
+  </data>
+  <data name="ClientTaskAuthenticated" xml:space="preserve">
+    <value>Git завершил операцию с аутентификацией.</value>
+  </data>
+  <data name="ClientTaskOneIgnorePattern" xml:space="preserve">
+    <value>Введите один шаблон игнорирования.</value>
+  </data>
+  <data name="ClientTaskPastePatch" xml:space="preserve">
+    <value>Сначала вставьте патч.</value>
+  </data>
+  <data name="ClientTaskPatchTooLarge" xml:space="preserve">
+    <value>Размер этого патча превышает ограничение ввода в 1 МиБ.</value>
+  </data>
+  <data name="ClientTaskStatusTiming" xml:space="preserve">
+    <value>Чтение состояния: {milliseconds} мс</value>
+  </data>
+  <data name="ClientTimedOut" xml:space="preserve">
+    <value>Git не ответил вовремя.</value>
+  </data>
+  <data name="ClientTreeEntryMalformed" xml:space="preserve">
+    <value>Повреждённая запись дерева.</value>
+  </data>
+  <data name="ClientUnavailable" xml:space="preserve">
+    <value>Не удалось запустить Git при этом подключении.</value>
+  </data>
+  <data name="CloneAction" xml:space="preserve">
+    <value>Клонировать</value>
+  </data>
+  <data name="CloneChooseFolderTitle" xml:space="preserve">
+    <value>Выберите папку для клонирования</value>
+  </data>
+  <data name="CloneDestinationField" xml:space="preserve">
+    <value>Путь назначения</value>
+  </data>
+  <data name="CloneDestinationNotEmpty" xml:space="preserve">
+    <value>Эта папка не пуста. Выберите пустую папку или имя новой папки.</value>
+  </data>
+  <data name="CloneDestinationNotEmptyUseFolder" xml:space="preserve">
+    <value>Эта папка не пуста. Чтобы клонировать в новую папку внутри неё, используйте {path}.</value>
+  </data>
+  <data name="CloneFormTitle" xml:space="preserve">
+    <value>Клонировать репозиторий</value>
+  </data>
+  <data name="CloneProtocolField" xml:space="preserve">
+    <value>Протокол</value>
+  </data>
+  <data name="CommitAccessibleSummary" xml:space="preserve">
+    <value>{subject}, автор: {author}, {date}, {sha}</value>
+  </data>
+  <data name="CommitCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {нет коммитов} one {# коммит} few {# коммита} many {# коммитов} other {# коммитов}}</value>
+  </data>
+  <data name="CommitNoSubject" xml:space="preserve">
+    <value>(без темы)</value>
+  </data>
+  <data name="CommitSpellingTitle" xml:space="preserve">
+    <value>Орфография коммита</value>
+  </data>
+  <data name="CommitSubjectGuide" xml:space="preserve">
+    <value>{length}/{guide} символов · рекомендация</value>
+  </data>
+  <data name="CompareAction" xml:space="preserve">
+    <value>Сравнить</value>
+  </data>
+  <data name="CompareFormDetail" xml:space="preserve">
+    <value>В представлении изменений будет показано сравнение цели с базовой ревизией.</value>
+  </data>
+  <data name="CompareFormTitle" xml:space="preserve">
+    <value>Сравнить ревизии</value>
+  </data>
+  <data name="ComparisonLabel" xml:space="preserve">
+    <value>Сравнение {baseRevision} → {target}</value>
+  </data>
+  <data name="ComparisonLocalChanges" xml:space="preserve">
+    <value>локальные изменения</value>
+  </data>
+  <data name="ConflictAcceptCurrentDeletionButton" xml:space="preserve">
+    <value>Принять текущее удаление</value>
+  </data>
+  <data name="ConflictAcceptIncomingDeletionButton" xml:space="preserve">
+    <value>Принять входящее удаление</value>
+  </data>
+  <data name="ConflictBaseIdentity" xml:space="preserve">
+    <value>Объект файла общего предка, этап 1: {fileObject}</value>
+  </data>
+  <data name="ConflictBaseMissing" xml:space="preserve">
+    <value>Этот файл не существовал у общего предка.</value>
+  </data>
+  <data name="ConflictBaseName" xml:space="preserve">
+    <value>Базовая</value>
+  </data>
+  <data name="ConflictBaseSegment" xml:space="preserve">
+    <value>Базовая</value>
+  </data>
+  <data name="ConflictBaseTab" xml:space="preserve">
+    <value>Базовая</value>
+  </data>
+  <data name="ConflictBinaryPath" xml:space="preserve">
+    <value>{path} · бинарный файл; оставьте одну версию или удалите файл</value>
+  </data>
+  <data name="ConflictCombineCurrentAndIncomingButton" xml:space="preserve">
+    <value>Объединить текущую и входящую</value>
+  </data>
+  <data name="ConflictCombineTooltip" xml:space="preserve">
+    <value>Заменить результат текущей версией, а затем входящей</value>
+  </data>
+  <data name="ConflictCommonAncestorFileObjectName" xml:space="preserve">
+    <value>Объект файла общего предка</value>
+  </data>
+  <data name="ConflictCommonAncestorName" xml:space="preserve">
+    <value>Общий предок</value>
+  </data>
+  <data name="ConflictConflictVersionName" xml:space="preserve">
+    <value>Версия конфликта</value>
+  </data>
+  <data name="ConflictCurrentDeleted" xml:space="preserve">
+    <value>Этот файл был удалён в текущей версии.</value>
+  </data>
+  <data name="ConflictCurrentIdentity" xml:space="preserve">
+    <value>Ревизия: {revision}
+Объект файла, этап 2: {fileObject}</value>
+  </data>
+  <data name="ConflictCurrentName" xml:space="preserve">
+    <value>Текущая</value>
+  </data>
+  <data name="ConflictCurrentRebaseTip" xml:space="preserve">
+    <value>Ветка, на которую перебазируется «{branch}»</value>
+  </data>
+  <data name="ConflictCurrentRebaseTipNoBranch" xml:space="preserve">
+    <value>Ветка, на которую перебазируется текущая ветка</value>
+  </data>
+  <data name="ConflictCurrentRevisionAndFileObjectName" xml:space="preserve">
+    <value>Текущая ревизия и объект файла</value>
+  </data>
+  <data name="ConflictCurrentSegment" xml:space="preserve">
+    <value>Текущая</value>
+  </data>
+  <data name="ConflictCurrentTab" xml:space="preserve">
+    <value>Текущая</value>
+  </data>
+  <data name="ConflictCurrentTip" xml:space="preserve">
+    <value>Версия в ветке «{branch}»</value>
+  </data>
+  <data name="ConflictCurrentTipNoBranch" xml:space="preserve">
+    <value>Версия в текущей ветке</value>
+  </data>
+  <data name="ConflictCurrentVersionName" xml:space="preserve">
+    <value>Текущая версия</value>
+  </data>
+  <data name="ConflictDeleteConfirm" xml:space="preserve">
+    <value>Удалить файл</value>
+  </data>
+  <data name="ConflictDeleteDetail" xml:space="preserve">
+    <value>Файл будет удалён из рабочего дерева, а удаление отмечено как разрешение конфликта.</value>
+  </data>
+  <data name="ConflictDeleteFileButton" xml:space="preserve">
+    <value>Удалить файл…</value>
+  </data>
+  <data name="ConflictDeleteHeading" xml:space="preserve">
+    <value>Удалить «{name}»?</value>
+  </data>
+  <data name="ConflictDeleteNotice" xml:space="preserve">
+    <value>Обе версии останутся в истории репозитория.</value>
+  </data>
+  <data name="ConflictIncomingDeleted" xml:space="preserve">
+    <value>Этот файл был удалён во входящей версии.</value>
+  </data>
+  <data name="ConflictIncomingIdentity" xml:space="preserve">
+    <value>Ревизия: {revision}
+Объект файла, этап 3: {fileObject}</value>
+  </data>
+  <data name="ConflictIncomingName" xml:space="preserve">
+    <value>Входящая</value>
+  </data>
+  <data name="ConflictIncomingRebaseTip" xml:space="preserve">
+    <value>Переносимый коммит</value>
+  </data>
+  <data name="ConflictIncomingRevisionAndFileObjectName" xml:space="preserve">
+    <value>Входящая ревизия и объект файла</value>
+  </data>
+  <data name="ConflictIncomingSegment" xml:space="preserve">
+    <value>Входящая</value>
+  </data>
+  <data name="ConflictIncomingTab" xml:space="preserve">
+    <value>Входящая</value>
+  </data>
+  <data name="ConflictIncomingTip" xml:space="preserve">
+    <value>Версия с другой стороны конфликта</value>
+  </data>
+  <data name="ConflictIncomingVersionName" xml:space="preserve">
+    <value>Входящая версия</value>
+  </data>
+  <data name="ConflictKeepCurrentButton" xml:space="preserve">
+    <value>Оставить текущую</value>
+  </data>
+  <data name="ConflictKeepIncomingButton" xml:space="preserve">
+    <value>Оставить входящую</value>
+  </data>
+  <data name="ConflictNoIncomingCommit" xml:space="preserve">
+    <value>не связан с известным входящим коммитом</value>
+  </data>
+  <data name="ConflictNotAvailable" xml:space="preserve">
+    <value>недоступно</value>
+  </data>
+  <data name="ConflictObjectAbsent" xml:space="preserve">
+    <value>отсутствует</value>
+  </data>
+  <data name="ConflictResolveConflictTitle" xml:space="preserve">
+    <value>Разрешение конфликта</value>
+  </data>
+  <data name="ConflictResolvedFileContentName" xml:space="preserve">
+    <value>Содержимое разрешённого файла</value>
+  </data>
+  <data name="ConflictResultName" xml:space="preserve">
+    <value>Результат</value>
+  </data>
+  <data name="ConflictResultSegment" xml:space="preserve">
+    <value>Результат</value>
+  </data>
+  <data name="ConflictResultTab" xml:space="preserve">
+    <value>Результат</value>
+  </data>
+  <data name="ConflictSaveAndMarkResolvedButton" xml:space="preserve">
+    <value>Сохранить и отметить разрешённым</value>
+  </data>
+  <data name="ConflictTheFileAsItWasWhereTooltip" xml:space="preserve">
+    <value>Файл в том виде, в каком он был в точке расхождения двух веток</value>
+  </data>
+  <data name="CreateBranchAction" xml:space="preserve">
+    <value>Создать ветку</value>
+  </data>
+  <data name="CreateBranchFormDetail" xml:space="preserve">
+    <value>Создать ветку на выбранной ревизии с возможностью переключения на неё.</value>
+  </data>
+  <data name="CreateBranchFormTitle" xml:space="preserve">
+    <value>Создать ветку на ревизии</value>
+  </data>
+  <data name="CreateRepositoryConnectionDetail" xml:space="preserve">
+    <value>Подключение: {name}</value>
+  </data>
+  <data name="CredentialGitPasswordOrAccessTokenName" xml:space="preserve">
+    <value>Пароль Git или токен доступа</value>
+  </data>
+  <data name="CredentialGitUsernameName" xml:space="preserve">
+    <value>Имя пользователя Git</value>
+  </data>
+  <data name="CredentialPasswordEmpty" xml:space="preserve">
+    <value>Введите пароль или токен.</value>
+  </data>
+  <data name="CredentialPasswordLineBreak" xml:space="preserve">
+    <value>Введите пароль или токен без переносов строк.</value>
+  </data>
+  <data name="CredentialPasswordOrAccessTokenLabel" xml:space="preserve">
+    <value>Пароль или токен доступа</value>
+  </data>
+  <data name="CredentialRejectedSubtitle" xml:space="preserve">
+    <value>Сохранённые учётные данные для {host} не подошли. Введите имя пользователя и пароль или токен доступа, чтобы повторить попытку.</value>
+  </data>
+  <data name="CredentialSignInButton" xml:space="preserve">
+    <value>Войти</value>
+  </data>
+  <data name="CredentialSignInToGitTitle" xml:space="preserve">
+    <value>Вход в Git</value>
+  </data>
+  <data name="CredentialSubtitle" xml:space="preserve">
+    <value>Введите имя пользователя и пароль или персональный токен доступа для {host}, чтобы продолжить.</value>
+  </data>
+  <data name="CredentialUsernameEmpty" xml:space="preserve">
+    <value>Введите имя пользователя.</value>
+  </data>
+  <data name="CredentialUsernameLineBreak" xml:space="preserve">
+    <value>Введите имя пользователя без переносов строк.</value>
+  </data>
+  <data name="CurrentRevisionField" xml:space="preserve">
+    <value>Текущая ревизия</value>
+  </data>
+  <data name="CustomCommandArgumentsField" xml:space="preserve">
+    <value>Аргументы, по одному на строке</value>
+  </data>
+  <data name="CustomCommandDeleteAction" xml:space="preserve">
+    <value>Удалить команду</value>
+  </data>
+  <data name="CustomCommandDeleteChoice" xml:space="preserve">
+    <value>Удалить сохранённую команду</value>
+  </data>
+  <data name="CustomCommandExecutableField" xml:space="preserve">
+    <value>Исполняемый файл</value>
+  </data>
+  <data name="CustomCommandField" xml:space="preserve">
+    <value>Команда</value>
+  </data>
+  <data name="CustomCommandFormDetail" xml:space="preserve">
+    <value>Подключение: {name}. Репозиторий: {path}. Каждый аргумент — на отдельной строке. Подстановки: '{repository}', '{path}', '{revision}'. Выполняется непосредственно в папке репозитория. Проверьте перед запуском.</value>
+  </data>
+  <data name="CustomCommandFormTitle" xml:space="preserve">
+    <value>Выполнить команду репозитория</value>
+  </data>
+  <data name="CustomCommandNewChoice" xml:space="preserve">
+    <value>Новая команда</value>
+  </data>
+  <data name="CustomCommandOutputTitle" xml:space="preserve">
+    <value>Вывод команды репозитория</value>
+  </data>
+  <data name="CustomCommandPickAction" xml:space="preserve">
+    <value>Продолжить…</value>
+  </data>
+  <data name="CustomCommandPickDetail" xml:space="preserve">
+    <value>Выберите сохранённую команду или настройте новую.</value>
+  </data>
+  <data name="CustomCommandPickTitle" xml:space="preserve">
+    <value>Команды репозитория</value>
+  </data>
+  <data name="CustomCommandRunAction" xml:space="preserve">
+    <value>Выполнить</value>
+  </data>
+  <data name="CustomCommandRunChoice" xml:space="preserve">
+    <value>Выполнить</value>
+  </data>
+  <data name="CustomCommandSaveAsField" xml:space="preserve">
+    <value>Сохранить как (необязательно)</value>
+  </data>
+  <data name="CustomCommandSaveChoice" xml:space="preserve">
+    <value>Сохранить без запуска</value>
+  </data>
+  <data name="CustomCommandWhenDoneField" xml:space="preserve">
+    <value>После завершения</value>
+  </data>
+  <data name="DiffAddedLineSummary" xml:space="preserve">
+    <value>Добавленная строка {line}: {text}</value>
+  </data>
+  <data name="DiffBinaryFileDetail" xml:space="preserve">
+    <value>Для этого изменения нет построчного сравнения.</value>
+  </data>
+  <data name="DiffBinaryFileTitle" xml:space="preserve">
+    <value>Бинарный файл</value>
+  </data>
+  <data name="DiffContextLineSummary" xml:space="preserve">
+    <value>Контекст, старая строка {oldLine}, новая строка {newLine}: {text}</value>
+  </data>
+  <data name="DiffDiffLinesName" xml:space="preserve">
+    <value>Строки diff</value>
+  </data>
+  <data name="DiffDiscardLinesConfirm" xml:space="preserve">
+    <value>Отменить выбранное</value>
+  </data>
+  <data name="DiffDiscardLinesDetail" xml:space="preserve">
+    <value>Выбранные правки в «{name}» вернутся к последнему проиндексированному или закоммиченному состоянию.</value>
+  </data>
+  <data name="DiffDiscardLinesDetailNoName" xml:space="preserve">
+    <value>Выбранные правки в этом файле вернутся к последнему проиндексированному или закоммиченному состоянию.</value>
+  </data>
+  <data name="DiffDiscardLinesHeading" xml:space="preserve">
+    <value>Отменить выбранные строки?</value>
+  </data>
+  <data name="DiffDiscardLinesNotice" xml:space="preserve">
+    <value>Это действие нельзя отменить.</value>
+  </data>
+  <data name="DiffDiscardSelectionButton" xml:space="preserve">
+    <value>Отменить выбранное…</value>
+  </data>
+  <data name="DiffFindInDiffName" xml:space="preserve">
+    <value>Найти в diff</value>
+  </data>
+  <data name="DiffFindInDiffWatermark" xml:space="preserve">
+    <value>Найти в diff</value>
+  </data>
+  <data name="DiffHighlightWordChangesMenu" xml:space="preserve">
+    <value>Подсвечивать изменения в словах</value>
+  </data>
+  <data name="DiffHowTheComparisonIsDrawnTooltip" xml:space="preserve">
+    <value>Способ отображения сравнения</value>
+  </data>
+  <data name="DiffHunkHeaderSummary" xml:space="preserve">
+    <value>Заголовок фрагмента: {text}</value>
+  </data>
+  <data name="DiffHunkSummary" xml:space="preserve">
+    <value>Фрагмент {number, number}: {text}</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesName" xml:space="preserve">
+    <value>Игнорировать изменения пробелов</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesTooltip" xml:space="preserve">
+    <value>Игнорировать изменения пробелов</value>
+  </data>
+  <data name="DiffNextChangeName" xml:space="preserve">
+    <value>Следующее изменение</value>
+  </data>
+  <data name="DiffNextFileName" xml:space="preserve">
+    <value>Следующий файл</value>
+  </data>
+  <data name="DiffNextMatchName" xml:space="preserve">
+    <value>Следующее совпадение</value>
+  </data>
+  <data name="DiffNoDiffSelectedBody" xml:space="preserve">
+    <value>Выберите изменение для сравнения его версий.</value>
+  </data>
+  <data name="DiffNoDiffSelectedHeading" xml:space="preserve">
+    <value>Diff не выбран</value>
+  </data>
+  <data name="DiffPreviousChangeName" xml:space="preserve">
+    <value>Предыдущее изменение</value>
+  </data>
+  <data name="DiffPreviousFileName" xml:space="preserve">
+    <value>Предыдущий файл</value>
+  </data>
+  <data name="DiffPreviousMatchName" xml:space="preserve">
+    <value>Предыдущее совпадение</value>
+  </data>
+  <data name="DiffReadingDiffHeading" xml:space="preserve">
+    <value>Чтение diff…</value>
+  </data>
+  <data name="DiffRemovedLineSummary" xml:space="preserve">
+    <value>Удалённая строка {line}: {text}</value>
+  </data>
+  <data name="DiffShowInvisibleCharactersMenu" xml:space="preserve">
+    <value>Показывать невидимые символы</value>
+  </data>
+  <data name="DiffShowWholeFileMenu" xml:space="preserve">
+    <value>Показывать файл целиком</value>
+  </data>
+  <data name="DiffSideAddedNewLine" xml:space="preserve">
+    <value>Добавленная новая строка {line}: {text}</value>
+  </data>
+  <data name="DiffSideBySideComparisonName" xml:space="preserve">
+    <value>Сравнение рядом</value>
+  </data>
+  <data name="DiffSideBySideComparisonTooltip" xml:space="preserve">
+    <value>Сравнение рядом</value>
+  </data>
+  <data name="DiffSideBySideDiffLinesName" xml:space="preserve">
+    <value>Строки сравнения рядом</value>
+  </data>
+  <data name="DiffSideContextNewLine" xml:space="preserve">
+    <value>Контекст, новая строка {line}: {text}</value>
+  </data>
+  <data name="DiffSideContextOldLine" xml:space="preserve">
+    <value>Контекст, старая строка {line}: {text}</value>
+  </data>
+  <data name="DiffSideRemovedOldLine" xml:space="preserve">
+    <value>Удалённая старая строка {line}: {text}</value>
+  </data>
+  <data name="DiffStageSelectionButton" xml:space="preserve">
+    <value>Индексировать выбранное</value>
+  </data>
+  <data name="DiffTruncatedChip" xml:space="preserve">
+    <value>Усечено</value>
+  </data>
+  <data name="DiffUnstageSelectionButton" xml:space="preserve">
+    <value>Убрать выбранное из индекса</value>
+  </data>
+  <data name="DiffViewLabel" xml:space="preserve">
+    <value>Вид</value>
+  </data>
+  <data name="DiffViewName" xml:space="preserve">
+    <value>Вид</value>
+  </data>
+  <data name="DiffWrapLinesMenu" xml:space="preserve">
+    <value>Переносить строки</value>
+  </data>
+  <data name="DiscardChangesButton" xml:space="preserve">
+    <value>{count, plural, one {Отменить изменение} few {Отменить изменения} many {Отменить изменения} other {Отменить изменения}}</value>
+  </data>
+  <data name="DiscardChangesDetail" xml:space="preserve">
+    <value>{count, plural, one {«{path}» вернётся к последнему проиндексированному или закоммиченному состоянию; неотслеживаемый файл будет удалён.} few {Выбранные файлы («{path}» и ещё {more, number}) вернутся к последнему проиндексированному или закоммиченному состоянию; неотслеживаемые файлы будут удалены.} many {Выбранные файлы («{path}» и ещё {more, number}) вернутся к последнему проиндексированному или закоммиченному состоянию; неотслеживаемые файлы будут удалены.} other {Выбранные файлы («{path}» и ещё {more, number}) вернутся к последнему проиндексированному или закоммиченному состоянию; неотслеживаемые файлы будут удалены.}}</value>
+  </data>
+  <data name="DiscardChangesHeading" xml:space="preserve">
+    <value>{count, plural, one {Отменить это изменение?} few {Отменить # изменения?} many {Отменить # изменений?} other {Отменить # изменений?}}</value>
+  </data>
+  <data name="DraftRestoreFailed" xml:space="preserve">
+    <value>Asura не удалось восстановить сообщение коммита, которое вы писали.</value>
+  </data>
+  <data name="DraftSaveFailed" xml:space="preserve">
+    <value>Ваше сообщение коммита всё ещё в этой панели, но Asura не удалось сохранить его копию. Создайте коммит или скопируйте текст перед закрытием панели.</value>
+  </data>
+  <data name="EditRemoteTitle" xml:space="preserve">
+    <value>Изменить удалённый репозиторий</value>
+  </data>
+  <data name="ExecutableEmpty" xml:space="preserve">
+    <value>Введите имя команды, например git, или полный путь.</value>
+  </data>
+  <data name="ExecutableHyphen" xml:space="preserve">
+    <value>Введите имя команды или путь. Значение не может начинаться с дефиса.</value>
+  </data>
+  <data name="ExecutableLineBreak" xml:space="preserve">
+    <value>Введите имя команды или путь в одной строке.</value>
+  </data>
+  <data name="FetchPruneOption" xml:space="preserve">
+    <value>Удалять ссылки на несуществующие удалённые ветки</value>
+  </data>
+  <data name="FileHistoryAction" xml:space="preserve">
+    <value>Показать историю</value>
+  </data>
+  <data name="FileHistoryBinary" xml:space="preserve">
+    <value>Бинарный файл. Используйте сравнение изображений или сохраните эту ревизию.</value>
+  </data>
+  <data name="FileHistoryBlameName" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameSegment" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameTab" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryChangesName" xml:space="preserve">
+    <value>Изменения</value>
+  </data>
+  <data name="FileHistoryChangesSegment" xml:space="preserve">
+    <value>Изменения</value>
+  </data>
+  <data name="FileHistoryChangesTab" xml:space="preserve">
+    <value>Изменения</value>
+  </data>
+  <data name="FileHistoryCopyPatchButton" xml:space="preserve">
+    <value>Копировать патч</value>
+  </data>
+  <data name="FileHistoryFileHistoryTitle" xml:space="preserve">
+    <value>История файла</value>
+  </data>
+  <data name="FileHistoryFileName" xml:space="preserve">
+    <value>Файл</value>
+  </data>
+  <data name="FileHistoryFileRevisionsName" xml:space="preserve">
+    <value>Ревизии файла</value>
+  </data>
+  <data name="FileHistoryFileSegment" xml:space="preserve">
+    <value>Файл</value>
+  </data>
+  <data name="FileHistoryFileTab" xml:space="preserve">
+    <value>Файл</value>
+  </data>
+  <data name="FileHistoryFolder" xml:space="preserve">
+    <value>История папки. Выберите файл в дереве Git, чтобы просмотреть его сохранённое содержимое или blame.</value>
+  </data>
+  <data name="FileHistoryFormDetail" xml:space="preserve">
+    <value>Отслеживать историю одного файла с учётом переименований.</value>
+  </data>
+  <data name="FileHistoryFormTitle" xml:space="preserve">
+    <value>История файла</value>
+  </data>
+  <data name="FileHistoryHistoryOfSelectedLinesButton" xml:space="preserve">
+    <value>История выбранных строк…</value>
+  </data>
+  <data name="FileHistoryLineAttributionName" xml:space="preserve">
+    <value>Авторство строк</value>
+  </data>
+  <data name="FileHistoryLoadMoreRevisionsButton" xml:space="preserve">
+    <value>Загрузить ещё ревизии</value>
+  </data>
+  <data name="FileHistoryOpenResponsibleCommitName" xml:space="preserve">
+    <value>Открыть соответствующий коммит</value>
+  </data>
+  <data name="FileHistoryRevisionViewName" xml:space="preserve">
+    <value>Просмотр ревизии</value>
+  </data>
+  <data name="FileHistorySaveRevisionButton" xml:space="preserve">
+    <value>Сохранить ревизию…</value>
+  </data>
+  <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
+    <value>Показать коммит на панели</value>
+  </data>
+  <data name="FileHistoryStartingRevisionName" xml:space="preserve">
+    <value>Начальная ревизия истории файла</value>
+  </data>
+  <data name="FileHistorySubtitle" xml:space="preserve">
+    <value>Просматривайте ревизии, сравнивайте изменения и отслеживайте строки до их коммитов.</value>
+  </data>
+  <data name="FilePathField" xml:space="preserve">
+    <value>Путь к файлу</value>
+  </data>
+  <data name="FirstLineField" xml:space="preserve">
+    <value>Первая строка</value>
+  </data>
+  <data name="FolderPickerChooseButton" xml:space="preserve">
+    <value>Выбрать</value>
+  </data>
+  <data name="FolderSummaryCollapsed" xml:space="preserve">
+    <value>Папка {path}, свёрнута</value>
+  </data>
+  <data name="FolderSummaryExpanded" xml:space="preserve">
+    <value>Папка {path}, развёрнута</value>
+  </data>
+  <data name="ForcePushConfirm" xml:space="preserve">
+    <value>Принудительно отправить</value>
+  </data>
+  <data name="ForcePushDetail" xml:space="preserve">
+    <value>{source} заменит удалённую ветку. Коммиты на сервере, которых в ней нет, будут удалены из ветки.</value>
+  </data>
+  <data name="ForcePushEllipsisAction" xml:space="preserve">
+    <value>Принудительно отправить…</value>
+  </data>
+  <data name="ForcePushExpectedNotice" xml:space="preserve">
+    <value>Ожидаемая удалённая ревизия: {sha}. Git отклонит отправку, если эта ревизия изменится.</value>
+  </data>
+  <data name="ForcePushHeading" xml:space="preserve">
+    <value>Принудительно отправить в «{remote}/{branch}»?</value>
+  </data>
+  <data name="ForcePushNeedsDestination" xml:space="preserve">
+    <value>Для force with lease требуется целевая ветка, чтобы можно было проверить ожидаемую удалённую ревизию.</value>
+  </data>
+  <data name="ForcePushNewBranchNotice" xml:space="preserve">
+    <value>Ветка ещё не существует в удалённом репозитории. Git отклонит отправку, если она появится там раньше.</value>
+  </data>
+  <data name="GitFlowActionContinue" xml:space="preserve">
+    <value>Продолжить</value>
+  </data>
+  <data name="GitFlowActionDiscardFinish" xml:space="preserve">
+    <value>Отменить завершение</value>
+  </data>
+  <data name="GitFlowActionFinish" xml:space="preserve">
+    <value>Завершить</value>
+  </data>
+  <data name="GitFlowActionHeading" xml:space="preserve">
+    <value>{action, select, Initialize {Инициализировать {topic}?} Start {Начать {topic}?} Finish {Завершить {topic}?} Publish {Опубликовать {topic}?} CancelFinish {Отменить завершение для {topic}?} other {Продолжить {topic}?}}</value>
+  </data>
+  <data name="GitFlowActionInitialize" xml:space="preserve">
+    <value>Инициализировать</value>
+  </data>
+  <data name="GitFlowActionPublish" xml:space="preserve">
+    <value>Опубликовать</value>
+  </data>
+  <data name="GitFlowActionStart" xml:space="preserve">
+    <value>Начать</value>
+  </data>
+  <data name="GitFlowBranchKindField" xml:space="preserve">
+    <value>Тип ветки</value>
+  </data>
+  <data name="GitFlowCompletedSteps" xml:space="preserve">
+    <value>{total, plural, one {Выполнено шагов: {completed, number} из #.} few {Выполнено шагов: {completed, number} из #.} many {Выполнено шагов: {completed, number} из #.} other {Выполнено шагов: {completed, number} из #.}}</value>
+  </data>
+  <data name="GitFlowDevelopBranchField" xml:space="preserve">
+    <value>Ветка разработки</value>
+  </data>
+  <data name="GitFlowDiscardPendingHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Отменить ожидающее завершение ветки feature «{name}»?} Release {Отменить ожидающее завершение ветки release «{name}»?} Hotfix {Отменить ожидающее завершение ветки hotfix «{name}»?} other {Отменить ожидающее завершение ветки «{name}»?}}</value>
+  </data>
+  <data name="GitFlowDiscardPendingNotice" xml:space="preserve">
+    <value>Сохранённый план завершения будет удалён. Выполненные слияния и теги останутся. Активную операцию Git следует прерывать отдельно.</value>
+  </data>
+  <data name="GitFlowDiscardPlanConfirm" xml:space="preserve">
+    <value>Отменить план</value>
+  </data>
+  <data name="GitFlowFeaturePrefixField" xml:space="preserve">
+    <value>Префикс feature</value>
+  </data>
+  <data name="GitFlowFormDetail" xml:space="preserve">
+    <value>Завершение сливает ветки feature в develop. Завершение release или hotfix также выполняет слияние в main и создаёт тег версии. При ошибке каждый шаг останавливается; разрешите конфликты перед продолжением.</value>
+  </data>
+  <data name="GitFlowFormTitle" xml:space="preserve">
+    <value>{action, select, Initialize {Git Flow · Инициализация} Start {Git Flow · Начало} Finish {Git Flow · Завершение} Publish {Git Flow · Публикация} CancelFinish {Git Flow · Отмена завершения} other {Git Flow · Продолжение}}</value>
+  </data>
+  <data name="GitFlowHotfixPrefixField" xml:space="preserve">
+    <value>Префикс hotfix</value>
+  </data>
+  <data name="GitFlowKindFeature" xml:space="preserve">
+    <value>Feature</value>
+  </data>
+  <data name="GitFlowKindHotfix" xml:space="preserve">
+    <value>Hotfix</value>
+  </data>
+  <data name="GitFlowKindRelease" xml:space="preserve">
+    <value>Release</value>
+  </data>
+  <data name="GitFlowMainBranchField" xml:space="preserve">
+    <value>Основная ветка</value>
+  </data>
+  <data name="GitFlowNameField" xml:space="preserve">
+    <value>Имя / версия</value>
+  </data>
+  <data name="GitFlowPendingLabel" xml:space="preserve">
+    <value>{kind, select, Feature {Завершение Git Flow · Feature {name} · выполнено шагов: {completed}/{total}} Release {Завершение Git Flow · Release {name} · выполнено шагов: {completed}/{total}} Hotfix {Завершение Git Flow · Hotfix {name} · выполнено шагов: {completed}/{total}} other {Завершение Git Flow · {identifier} {name} · выполнено шагов: {completed}/{total}}}</value>
+  </data>
+  <data name="GitFlowPendingReadFailed" xml:space="preserve">
+    <value>Не удалось прочитать завершение Git Flow</value>
+  </data>
+  <data name="GitFlowPreviewNotice" xml:space="preserve">
+    <value>Репозиторий: {path}
+Git Flow останавливается при ошибке. Разрешите конфликты и продолжите активное слияние перед возобновлением этого сохранённого плана.</value>
+  </data>
+  <data name="GitFlowReleasePrefixField" xml:space="preserve">
+    <value>Префикс release</value>
+  </data>
+  <data name="GitFlowRemoteField" xml:space="preserve">
+    <value>Удалённый репозиторий для публикации</value>
+  </data>
+  <data name="GitFlowResumeFinishConfirm" xml:space="preserve">
+    <value>Возобновить завершение</value>
+  </data>
+  <data name="GitFlowResumeHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Возобновить завершение ветки feature «{name}»?} Release {Возобновить завершение ветки release «{name}»?} Hotfix {Возобновить завершение ветки hotfix «{name}»?} other {Возобновить завершение ветки «{name}»?}}</value>
+  </data>
+  <data name="GitFlowReviewAction" xml:space="preserve">
+    <value>Просмотреть шаги…</value>
+  </data>
+  <data name="GitFlowReviewedSource" xml:space="preserve">
+    <value>Просмотренный источник: {revision}</value>
+  </data>
+  <data name="GitFlowStepCheckOut" xml:space="preserve">
+    <value>Переключиться на {branch}</value>
+  </data>
+  <data name="GitFlowStepCompleted" xml:space="preserve">
+    <value>Выполнено · {step}</value>
+  </data>
+  <data name="GitFlowStepConfigure" xml:space="preserve">
+    <value>Настроить Git Flow: основная — {main}, разработки — {develop}</value>
+  </data>
+  <data name="GitFlowStepCreateDevelop" xml:space="preserve">
+    <value>Создать {develop} от {main}, если она не существует</value>
+  </data>
+  <data name="GitFlowStepCreateTopic" xml:space="preserve">
+    <value>Создать {topic} от {start} и переключиться на неё</value>
+  </data>
+  <data name="GitFlowStepDeleteBranch" xml:space="preserve">
+    <value>Удалить локальную ветку {topic}</value>
+  </data>
+  <data name="GitFlowStepMerge" xml:space="preserve">
+    <value>Слить {topic} в {branch} с коммитом слияния</value>
+  </data>
+  <data name="GitFlowStepPublish" xml:space="preserve">
+    <value>Отправить {topic} в {remote} и настроить upstream</value>
+  </data>
+  <data name="GitFlowStepTag" xml:space="preserve">
+    <value>Создать аннотированный тег {name} на завершённом слиянии в основную ветку</value>
+  </data>
+  <data name="GitHostingProviderGitHub" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="GitHostingProviderGitLab" xml:space="preserve">
+    <value>GitLab</value>
+  </data>
+  <data name="GitRebaseActionDrop" xml:space="preserve">
+    <value>Отбросить</value>
+  </data>
+  <data name="GitRebaseActionEdit" xml:space="preserve">
+    <value>Редактировать</value>
+  </data>
+  <data name="GitRebaseActionFixup" xml:space="preserve">
+    <value>Объединить без сообщения</value>
+  </data>
+  <data name="GitRebaseActionPick" xml:space="preserve">
+    <value>Выбрать</value>
+  </data>
+  <data name="GitRebaseActionReword" xml:space="preserve">
+    <value>Изменить сообщение</value>
+  </data>
+  <data name="GitRebaseActionSquash" xml:space="preserve">
+    <value>Объединить</value>
+  </data>
+  <data name="HistoryActionNotice" xml:space="preserve">
+    <value>Это действие применяется к текущей рабочей копии ({branch}). Все конфликты останутся в панели для разрешения.</value>
+  </data>
+  <data name="HistoryConfirmHeading" xml:space="preserve">
+    <value>{action, select, SoftReset {{count, plural, =1 {Выполнить мягкий сброс до {sha}?} one {Выполнить мягкий сброс для # коммита?} few {Выполнить мягкий сброс для # коммитов?} many {Выполнить мягкий сброс для # коммитов?} other {Выполнить мягкий сброс для # коммитов?}}} MixedReset {{count, plural, =1 {Выполнить смешанный сброс до {sha}?} one {Выполнить смешанный сброс для # коммита?} few {Выполнить смешанный сброс для # коммитов?} many {Выполнить смешанный сброс для # коммитов?} other {Выполнить смешанный сброс для # коммитов?}}} HardReset {{count, plural, =1 {Выполнить жёсткий сброс до {sha}?} one {Выполнить жёсткий сброс для # коммита?} few {Выполнить жёсткий сброс для # коммитов?} many {Выполнить жёсткий сброс для # коммитов?} other {Выполнить жёсткий сброс для # коммитов?}}} CherryPick {{count, plural, =1 {Применить (cherry-pick) {sha}?} one {Применить (cherry-pick) # коммит?} few {Применить (cherry-pick) # коммита?} many {Применить (cherry-pick) # коммитов?} other {Применить (cherry-pick) # коммитов?}}} Checkout {{count, plural, =1 {Переключиться на {sha}?} one {Переключиться на # коммит?} few {Переключиться на # коммита?} many {Переключиться на # коммитов?} other {Переключиться на # коммитов?}}} other {{count, plural, =1 {Откатить {sha}?} one {Откатить # коммит?} few {Откатить # коммита?} many {Откатить # коммитов?} other {Откатить # коммитов?}}}}</value>
+  </data>
+  <data name="HistoryConfirmVerb" xml:space="preserve">
+    <value>{action, select, SoftReset {Мягкий сброс} MixedReset {Смешанный сброс} HardReset {Жёсткий сброс} CherryPick {Применить (cherry-pick)} Checkout {Переключиться} other {Откатить}}</value>
+  </data>
+  <data name="HostingAccountRemoved" xml:space="preserve">
+    <value>Учётная запись удалена из Asura.</value>
+  </data>
+  <data name="HostingCloneRepositoryButton" xml:space="preserve">
+    <value>Клонировать репозиторий…</value>
+  </data>
+  <data name="HostingCloneTitle" xml:space="preserve">
+    <value>Клонировать {name}</value>
+  </data>
+  <data name="HostingEnterApiAddress" xml:space="preserve">
+    <value>Введите базовый HTTPS URL API провайдера.</value>
+  </data>
+  <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
+    <value>Фильтровать репозитории хостинга</value>
+  </data>
+  <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
+    <value>Фильтр репозиториев</value>
+  </data>
+  <data name="HostingHostingAccountName" xml:space="preserve">
+    <value>Учётная запись хостинга</value>
+  </data>
+  <data name="HostingHostingProviderName" xml:space="preserve">
+    <value>Провайдер хостинга</value>
+  </data>
+  <data name="HostingHostingRepositoriesName" xml:space="preserve">
+    <value>Репозитории хостинга</value>
+  </data>
+  <data name="HostingLoadHint" xml:space="preserve">
+    <value>Нажмите «Загрузить репозитории», чтобы вывести список репозиториев этой учётной записи.</value>
+  </data>
+  <data name="HostingLoadMoreButton" xml:space="preserve">
+    <value>Загрузить ещё</value>
+  </data>
+  <data name="HostingLoadRepositoriesButton" xml:space="preserve">
+    <value>Загрузить репозитории</value>
+  </data>
+  <data name="HostingLoadStarredHint" xml:space="preserve">
+    <value>Нажмите «Загрузить репозитории», чтобы вывести список репозиториев со звёздочкой для этой учётной записи.</value>
+  </data>
+  <data name="HostingNoMatches" xml:space="preserve">
+    <value>Нет репозиториев, соответствующих «{filter}».</value>
+  </data>
+  <data name="HostingNoRepositories" xml:space="preserve">
+    <value>У этой учётной записи нет репозиториев.</value>
+  </data>
+  <data name="HostingNoStarred" xml:space="preserve">
+    <value>У этой учётной записи нет репозиториев со звёздочкой.</value>
+  </data>
+  <data name="HostingPrivateLabel" xml:space="preserve">
+    <value>Приватный</value>
+  </data>
+  <data name="HostingProviderAPIBaseURLName" xml:space="preserve">
+    <value>Базовый URL API провайдера</value>
+  </data>
+  <data name="HostingRemoveAccountButton" xml:space="preserve">
+    <value>Удалить учётную запись…</value>
+  </data>
+  <data name="HostingRemoveAccountConfirm" xml:space="preserve">
+    <value>Удалить учётную запись</value>
+  </data>
+  <data name="HostingRemoveAccountDetail" xml:space="preserve">
+    <value>Asura забудет эту учётную запись {provider} и удалит её токен из {store}.</value>
+  </data>
+  <data name="HostingRemoveAccountHeading" xml:space="preserve">
+    <value>Удалить «{username}» из Asura?</value>
+  </data>
+  <data name="HostingRemoveAccountNotice" xml:space="preserve">
+    <value>Учётная запись на хостинге не изменится. Войдите снова, чтобы добавить её обратно.</value>
+  </data>
+  <data name="HostingRepositoriesMoreAvailable" xml:space="preserve">
+    <value>{repositories} · доступно ещё</value>
+  </data>
+  <data name="HostingRequestCanceled" xml:space="preserve">
+    <value>Запрос репозиториев отменён или истекло время ожидания.</value>
+  </data>
+  <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
+    <value>Сохранённая учётная запись хостинга</value>
+  </data>
+  <data name="HostingSignInButton" xml:space="preserve">
+    <value>Войти…</value>
+  </data>
+  <data name="HostingSignInHint" xml:space="preserve">
+    <value>Войдите в учётную запись хостинга, чтобы просмотреть её репозитории.</value>
+  </data>
+  <data name="HostingStarredOnlyOption" xml:space="preserve">
+    <value>Только со звёздочкой</value>
+  </data>
+  <data name="HostingSubtitle" xml:space="preserve">
+    <value>Просматривайте репозитории и проекты со звёздочкой своей учётной записи. Учётные данные хранятся в {store}, а запросы используют сетевой маршрут подключения.</value>
+  </data>
+  <data name="HostingTitle" xml:space="preserve">
+    <value>Учётные записи хостинга и репозитории</value>
+  </data>
+  <data name="IdentityFormDetail" xml:space="preserve">
+    <value>Это действующие настройки Git, включая глобальные значения. Переопределения применяются только к этому репозиторию. Если подписание не удастся, сообщение коммита сохранится.</value>
+  </data>
+  <data name="IdentityFormTitle" xml:space="preserve">
+    <value>Идентификация и подпись репозитория</value>
+  </data>
+  <data name="IdentityInheritGlobal" xml:space="preserve">
+    <value>Наследовать глобальные настройки</value>
+  </data>
+  <data name="IdentityRepositoryOverrides" xml:space="preserve">
+    <value>Переопределения для репозитория</value>
+  </data>
+  <data name="IdentitySourceField" xml:space="preserve">
+    <value>Источник настроек</value>
+  </data>
+  <data name="IgnoreFilesAction" xml:space="preserve">
+    <value>Добавить в .gitignore</value>
+  </data>
+  <data name="IgnoreFilesFormDetail" xml:space="preserve">
+    <value>Добавить этот шаблон в .gitignore. Уже отслеживаемые файлы останутся отслеживаемыми.</value>
+  </data>
+  <data name="IgnoreFilesFormTitle" xml:space="preserve">
+    <value>Игнорировать рабочие файлы</value>
+  </data>
+  <data name="IgnorePatternField" xml:space="preserve">
+    <value>Шаблон игнорирования</value>
+  </data>
+  <data name="ImageDiffChangedPixels" xml:space="preserve">
+    <value>Изменившиеся пиксели на отображаемом предпросмотре, включая прозрачность</value>
+  </data>
+  <data name="ImageDiffComparing" xml:space="preserve">
+    <value>Сравнение пикселей предпросмотра…</value>
+  </data>
+  <data name="ImageDiffComparisonUnavailable" xml:space="preserve">
+    <value>Попиксельное сравнение требует одинаковых размеров и не более четырёх миллионов пикселей.</value>
+  </data>
+  <data name="ImageDiffDescription" xml:space="preserve">
+    <value>{width} × {height}, {bytes, plural, one {# байт} few {# байта} many {# байтов} other {# байтов}} · {format}</value>
+  </data>
+  <data name="ImageDiffDownloadLFSObjectsButton" xml:space="preserve">
+    <value>Скачать объекты LFS</value>
+  </data>
+  <data name="ImageDiffFormatFallback" xml:space="preserve">
+    <value>изображение</value>
+  </data>
+  <data name="ImageDiffImageComparisonModeName" xml:space="preserve">
+    <value>Режим сравнения изображений</value>
+  </data>
+  <data name="ImageDiffImageOverlayOpacityName" xml:space="preserve">
+    <value>Непрозрачность наложения изображения</value>
+  </data>
+  <data name="ImageDiffImageZoomName" xml:space="preserve">
+    <value>Масштаб изображения</value>
+  </data>
+  <data name="ImageDiffInfo" xml:space="preserve">
+    <value>До: {before} · После: {after}</value>
+  </data>
+  <data name="ImageDiffLfsPointer" xml:space="preserve">
+    <value>в Git LFS, не скачано</value>
+  </data>
+  <data name="ImageDiffModeOnionSkin" xml:space="preserve">
+    <value>Наложение</value>
+  </data>
+  <data name="ImageDiffModePixelDifference" xml:space="preserve">
+    <value>Разница пикселей</value>
+  </data>
+  <data name="ImageDiffModeSideBySide" xml:space="preserve">
+    <value>Рядом</value>
+  </data>
+  <data name="ImageDiffModeSwipe" xml:space="preserve">
+    <value>Шторка</value>
+  </data>
+  <data name="ImageDiffNoPreview" xml:space="preserve">
+    <value>слишком велико для предпросмотра или неподдерживаемый формат изображения</value>
+  </data>
+  <data name="ImageDiffNone" xml:space="preserve">
+    <value>нет</value>
+  </data>
+  <data name="ImageDiffUnreadable" xml:space="preserve">
+    <value>Этот файл нельзя отобразить как изображение. Если он хранится в Git LFS, скачайте его через Инструменты › Git LFS › Скачать объекты рабочей копии.</value>
+  </data>
+  <data name="IncomingRevisionField" xml:space="preserve">
+    <value>Входящая ревизия</value>
+  </data>
+  <data name="InitAction" xml:space="preserve">
+    <value>Инициализировать</value>
+  </data>
+  <data name="InitChooseFolderTitle" xml:space="preserve">
+    <value>Выберите папку для инициализации</value>
+  </data>
+  <data name="InitFormTitle" xml:space="preserve">
+    <value>Инициализировать репозиторий</value>
+  </data>
+  <data name="InitialBranchField" xml:space="preserve">
+    <value>Начальная ветка</value>
+  </data>
+  <data name="IssueActionNotStarted" xml:space="preserve">
+    <value>Действие Git не запущено</value>
+  </data>
+  <data name="IssueBrowseRepositories" xml:space="preserve">
+    <value>Не удалось просмотреть репозитории</value>
+  </data>
+  <data name="IssueChooseLines" xml:space="preserve">
+    <value>Выберите строки</value>
+  </data>
+  <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
+    <value>Репозиторий клонирован, но не удалось сохранить учётные данные</value>
+  </data>
+  <data name="IssueCloneRepository" xml:space="preserve">
+    <value>Не удалось клонировать репозиторий</value>
+  </data>
+  <data name="IssueCommitSavedPushFailed" xml:space="preserve">
+    <value>Коммит сохранён; отправка не удалась</value>
+  </data>
+  <data name="IssueCompareRevisions" xml:space="preserve">
+    <value>Не удалось сравнить ревизии</value>
+  </data>
+  <data name="IssueCreateRepository" xml:space="preserve">
+    <value>Не удалось создать репозиторий</value>
+  </data>
+  <data name="IssueDraftStorage" xml:space="preserve">
+    <value>Хранилище черновиков недоступно</value>
+  </data>
+  <data name="IssueExportStash" xml:space="preserve">
+    <value>Не удалось экспортировать стэш</value>
+  </data>
+  <data name="IssueFindCommit" xml:space="preserve">
+    <value>Не удалось найти коммит</value>
+  </data>
+  <data name="IssueGitUnavailable" xml:space="preserve">
+    <value>Git недоступен</value>
+  </data>
+  <data name="IssueInitializeRepository" xml:space="preserve">
+    <value>Не удалось инициализировать репозиторий</value>
+  </data>
+  <data name="IssueInspectStash" xml:space="preserve">
+    <value>Не удалось просмотреть стэш</value>
+  </data>
+  <data name="IssueOpenRepository" xml:space="preserve">
+    <value>Не удалось открыть репозиторий</value>
+  </data>
+  <data name="IssueOperationCanceled" xml:space="preserve">
+    <value>Операция Git отменена</value>
+  </data>
+  <data name="IssueOperationCanceledDetail" xml:space="preserve">
+    <value>Операция отменена. Репозиторий обновлён; проверьте его состояние перед повтором.</value>
+  </data>
+  <data name="IssueOperationFailed" xml:space="preserve">
+    <value>Сбой операции Git</value>
+  </data>
+  <data name="IssuePatchIncomplete" xml:space="preserve">
+    <value>Патч неполный</value>
+  </data>
+  <data name="IssuePlanRebase" xml:space="preserve">
+    <value>Не удалось спланировать перебазирование</value>
+  </data>
+  <data name="IssuePrepareRebase" xml:space="preserve">
+    <value>Не удаётся подготовить перебазирование</value>
+  </data>
+  <data name="IssueReadCommit" xml:space="preserve">
+    <value>Не удалось прочитать коммит</value>
+  </data>
+  <data name="IssueReadConflict" xml:space="preserve">
+    <value>Не удалось прочитать конфликт</value>
+  </data>
+  <data name="IssueReadDiff" xml:space="preserve">
+    <value>Не удалось прочитать diff</value>
+  </data>
+  <data name="IssueReadFile" xml:space="preserve">
+    <value>Не удалось прочитать файл</value>
+  </data>
+  <data name="IssueReadGitFlowSettings" xml:space="preserve">
+    <value>Не удалось прочитать настройки Git Flow</value>
+  </data>
+  <data name="IssueReadHistory" xml:space="preserve">
+    <value>Не удалось прочитать историю</value>
+  </data>
+  <data name="IssueReadIdentity" xml:space="preserve">
+    <value>Не удалось прочитать идентификацию Git</value>
+  </data>
+  <data name="IssueReadOperationState" xml:space="preserve">
+    <value>Не удалось прочитать состояние операции</value>
+  </data>
+  <data name="IssueReadPatch" xml:space="preserve">
+    <value>Не удалось прочитать патч</value>
+  </data>
+  <data name="IssueReadRebaseHead" xml:space="preserve">
+    <value>Не удалось прочитать HEAD перебазирования</value>
+  </data>
+  <data name="IssueReadRebaseMessage" xml:space="preserve">
+    <value>Не удалось прочитать сообщение коммита перебазирования</value>
+  </data>
+  <data name="IssueReadRebaseRange" xml:space="preserve">
+    <value>Не удалось прочитать диапазон перебазирования</value>
+  </data>
+  <data name="IssueReadReflog" xml:space="preserve">
+    <value>Не удалось прочитать reflog</value>
+  </data>
+  <data name="IssueReadStagedChanges" xml:space="preserve">
+    <value>Не удалось прочитать индексированные изменения</value>
+  </data>
+  <data name="IssueReadStatistics" xml:space="preserve">
+    <value>Не удалось прочитать статистику</value>
+  </data>
+  <data name="IssueReadTree" xml:space="preserve">
+    <value>Не удалось прочитать дерево</value>
+  </data>
+  <data name="IssueRecentRepositories" xml:space="preserve">
+    <value>Недавние репозитории недоступны</value>
+  </data>
+  <data name="IssueRepositoryCreationCanceled" xml:space="preserve">
+    <value>Создание репозитория отменено</value>
+  </data>
+  <data name="IssueSearchHistory" xml:space="preserve">
+    <value>Не удалось выполнить поиск по истории</value>
+  </data>
+  <data name="IssueStagedDiffTooLarge" xml:space="preserve">
+    <value>Индексированный diff слишком велик</value>
+  </data>
+  <data name="IssueStashNoNewFiles" xml:space="preserve">
+    <value>В этом стэше нет ревизии новых файлов</value>
+  </data>
+  <data name="IssueTrustRepository" xml:space="preserve">
+    <value>Не удалось добавить репозиторий в доверенные</value>
+  </data>
+  <data name="LastLineField" xml:space="preserve">
+    <value>Последняя строка</value>
+  </data>
+  <data name="LfsChangedFilesSegment" xml:space="preserve">
+    <value>Изменённые файлы</value>
+  </data>
+  <data name="LfsChangedLFSFilesName" xml:space="preserve">
+    <value>Изменённые файлы LFS</value>
+  </data>
+  <data name="LfsChangedLFSFilesTab" xml:space="preserve">
+    <value>Изменённые файлы LFS</value>
+  </data>
+  <data name="LfsEnterPath" xml:space="preserve">
+    <value>Введите путь к файлу для блокировки.</value>
+  </data>
+  <data name="LfsFilePathToLockName" xml:space="preserve">
+    <value>Путь к файлу для блокировки</value>
+  </data>
+  <data name="LfsFilePathToLockWatermark" xml:space="preserve">
+    <value>Путь к файлу для блокировки</value>
+  </data>
+  <data name="LfsForceUnlockConfirm" xml:space="preserve">
+    <value>Разблокировать принудительно</value>
+  </data>
+  <data name="LfsForceUnlockDetail" xml:space="preserve">
+    <value>Владелец: {owner}
+ID блокировки: {id}
+Удалённый репозиторий: {remote}</value>
+  </data>
+  <data name="LfsForceUnlockHeading" xml:space="preserve">
+    <value>Принудительно разблокировать «{path}»?</value>
+  </data>
+  <data name="LfsForceUnlockNotice" xml:space="preserve">
+    <value>Блокировка будет снята, даже если она принадлежит другой учётной записи, и работа другого пользователя над файлом перестанет быть защищённой.</value>
+  </data>
+  <data name="LfsForceUnlockSelectedButton" xml:space="preserve">
+    <value>Принудительно разблокировать выбранное…</value>
+  </data>
+  <data name="LfsLFSRemoteName" xml:space="preserve">
+    <value>Удалённый репозиторий LFS</value>
+  </data>
+  <data name="LfsLFSStatusAndPendingUploadsName" xml:space="preserve">
+    <value>Статус LFS и ожидающие отправки</value>
+  </data>
+  <data name="LfsLFSViewName" xml:space="preserve">
+    <value>Представление LFS</value>
+  </data>
+  <data name="LfsLockChangeFailed" xml:space="preserve">
+    <value>Не удалось изменить блокировку. Обновите данные и повторите попытку.</value>
+  </data>
+  <data name="LfsLockFileButton" xml:space="preserve">
+    <value>Заблокировать файл</value>
+  </data>
+  <data name="LfsLockIdTooltip" xml:space="preserve">
+    <value>ID блокировки {id}</value>
+  </data>
+  <data name="LfsLockOther" xml:space="preserve">
+    <value>Блокировка другой учётной записи</value>
+  </data>
+  <data name="LfsLockOwnerUnknown" xml:space="preserve">
+    <value>Владелец неизвестен</value>
+  </data>
+  <data name="LfsLockYours" xml:space="preserve">
+    <value>Ваша блокировка</value>
+  </data>
+  <data name="LfsLocksName" xml:space="preserve">
+    <value>Блокировки</value>
+  </data>
+  <data name="LfsLocksSegment" xml:space="preserve">
+    <value>Блокировки</value>
+  </data>
+  <data name="LfsLocksTab" xml:space="preserve">
+    <value>Блокировки</value>
+  </data>
+  <data name="LfsNoLocks" xml:space="preserve">
+    <value>В этом удалённом репозитории нет блокировок.</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryName" xml:space="preserve">
+    <value>Ожидающие отправки и сводка</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryTab" xml:space="preserve">
+    <value>Ожидающие отправки и сводка</value>
+  </data>
+  <data name="LfsSubtitle" xml:space="preserve">
+    <value>Блокировки проверяются на удалённом сервере. Вы можете разблокировать только файлы, принадлежащие вашей учётной записи.</value>
+  </data>
+  <data name="LfsSummarySegment" xml:space="preserve">
+    <value>Сводка</value>
+  </data>
+  <data name="LfsTitle" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="LfsUnlockSelectedButton" xml:space="preserve">
+    <value>Разблокировать выбранное</value>
+  </data>
+  <data name="LfsVerifiedLFSLocksName" xml:space="preserve">
+    <value>Подтверждённые блокировки LFS</value>
+  </data>
+  <data name="LineHistoryFormDetail" xml:space="preserve">
+    <value>Отследить эти строки в файле {path} начиная с выбранной ревизии.</value>
+  </data>
+  <data name="LineHistoryFormTitle" xml:space="preserve">
+    <value>История строк</value>
+  </data>
+  <data name="LineNumberTooSmall" xml:space="preserve">
+    <value>Введите номер строки от 1 и выше.</value>
+  </data>
+  <data name="LineRangePathEmpty" xml:space="preserve">
+    <value>Введите путь к файлу в репозитории.</value>
+  </data>
+  <data name="LineRangePathOutside" xml:space="preserve">
+    <value>Введите путь к файлу внутри репозитория, например src/app.cs.</value>
+  </data>
+  <data name="LineRangeReversed" xml:space="preserve">
+    <value>Номер последней строки должен быть больше или равен номеру первой строки.</value>
+  </data>
+  <data name="LinesNotSelectedDetail" xml:space="preserve">
+    <value>Сначала выберите изменённые строки или заголовок фрагмента.</value>
+  </data>
+  <data name="LocalBranchField" xml:space="preserve">
+    <value>Локальная ветка</value>
+  </data>
+  <data name="LocalConnectionName" xml:space="preserve">
+    <value>Локальное</value>
+  </data>
+  <data name="MainlineAction" xml:space="preserve">
+    <value>Выбрать родителя</value>
+  </data>
+  <data name="MainlineField" xml:space="preserve">
+    <value>Основной родитель</value>
+  </data>
+  <data name="MainlineFormDetail" xml:space="preserve">
+    <value>Изменения вычисляются относительно этого родителя каждого выбранного коммита слияния. Родитель 1 соответствует ветке, в которую выполнялось слияние. Выбранные коммиты применяются последовательно и останавливаются при конфликтах.</value>
+  </data>
+  <data name="MainlineFormTitle" xml:space="preserve">
+    <value>Выбор родителя слияния</value>
+  </data>
+  <data name="MainlineRootCommitDetail" xml:space="preserve">
+    <value>Корневой коммит и коммиты слияния не могут использовать общий выбор основного родителя. Примените корневой коммит отдельно.</value>
+  </data>
+  <data name="MainlineRootCommitTitle" xml:space="preserve">
+    <value>Выберите другую последовательность коммитов</value>
+  </data>
+  <data name="MergeAction" xml:space="preserve">
+    <value>Слить</value>
+  </data>
+  <data name="MergeBranchField" xml:space="preserve">
+    <value>Ветка для слияния</value>
+  </data>
+  <data name="MergeFormDetail" xml:space="preserve">
+    <value>Выполняется слияние в текущую ветку и обновление рабочего дерева. Файлы с конфликтами останутся помеченными как конфликтные, пока вы не разрешите их и не зафиксируете изменения.</value>
+  </data>
+  <data name="MergeFormTitle" xml:space="preserve">
+    <value>Слить в «{branch}»</value>
+  </data>
+  <data name="MessageField" xml:space="preserve">
+    <value>Сообщение</value>
+  </data>
+  <data name="NetworkAction" xml:space="preserve">
+    <value>{action, select, Fetch {Извлечь} Pull {Получить} other {Отправить}}</value>
+  </data>
+  <data name="NetworkFormDetail" xml:space="preserve">
+    <value>Репозиторий: {path}. Проверьте источник и назначение перед продолжением.</value>
+  </data>
+  <data name="NetworkIncludeTagsOption" xml:space="preserve">
+    <value>Включая теги</value>
+  </data>
+  <data name="NewBranchDescription" xml:space="preserve">
+    <value>Ветка создаётся на HEAD и сразу становится активной. Git проверит допустимость имени.</value>
+  </data>
+  <data name="NewBranchNameField" xml:space="preserve">
+    <value>Имя новой ветки (необязательно)</value>
+  </data>
+  <data name="NewBranchTitle" xml:space="preserve">
+    <value>Новая ветка</value>
+  </data>
+  <data name="NoLinkedWorktreesDetail" xml:space="preserve">
+    <value>В этом репозитории есть только основное рабочее дерево, которое Git не блокирует и не удаляет. Сначала добавьте рабочее дерево.</value>
+  </data>
+  <data name="NoLinkedWorktreesTitle" xml:space="preserve">
+    <value>Нет связанных рабочих деревьев</value>
+  </data>
+  <data name="OpenContextFileMissing" xml:space="preserve">
+    <value>Выбранный файл отсутствует в текущем рабочем дереве.</value>
+  </data>
+  <data name="OpenContextNoRepository" xml:space="preserve">
+    <value>Откройте репозиторий Git, прежде чем открывать его файлы или терминал.</value>
+  </data>
+  <data name="OpenRepositoryPickerTitle" xml:space="preserve">
+    <value>Открыть репозиторий</value>
+  </data>
+  <data name="OperationInProgress" xml:space="preserve">
+    <value>{kind, select, Normal {Выполняется Normal · {files}} Merge {Выполняется Merge · {files}} Rebase {Выполняется Rebase · {files}} CherryPick {Выполняется CherryPick · {files}} Revert {Выполняется Revert · {files}} other {Выполняется Bisect · {files}}}</value>
+  </data>
+  <data name="OutputGitOperationOutputName" xml:space="preserve">
+    <value>Вывод операции Git</value>
+  </data>
+  <data name="OutputSaveButton" xml:space="preserve">
+    <value>Сохранить…</value>
+  </data>
+  <data name="OutputSavePickerTitle" xml:space="preserve">
+    <value>Сохранить вывод Git</value>
+  </data>
+  <data name="PanelAbortButton" xml:space="preserve">
+    <value>Прервать…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesButton" xml:space="preserve">
+    <value>Учётные записи и репозитории…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesMenu" xml:space="preserve">
+    <value>Учётные записи и репозитории…</value>
+  </data>
+  <data name="PanelActivityLogMenu" xml:space="preserve">
+    <value>Журнал активности…</value>
+  </data>
+  <data name="PanelAddIgnorePatternMenu" xml:space="preserve">
+    <value>Добавить шаблон игнорирования…</value>
+  </data>
+  <data name="PanelAddRemoteName" xml:space="preserve">
+    <value>Добавить удалённый репозиторий</value>
+  </data>
+  <data name="PanelAddRemoteTooltip" xml:space="preserve">
+    <value>Добавить удалённый репозиторий…</value>
+  </data>
+  <data name="PanelAddSubmoduleMenu" xml:space="preserve">
+    <value>Добавить подмодуль…</value>
+  </data>
+  <data name="PanelAddWorktreeMenu" xml:space="preserve">
+    <value>Добавить рабочее дерево…</value>
+  </data>
+  <data name="PanelAllCommitsLabel" xml:space="preserve">
+    <value>Все коммиты</value>
+  </data>
+  <data name="PanelAllCommitsName" xml:space="preserve">
+    <value>Все коммиты</value>
+  </data>
+  <data name="PanelAllCommitsSegment" xml:space="preserve">
+    <value>Все коммиты</value>
+  </data>
+  <data name="PanelAmendOption" xml:space="preserve">
+    <value>Дополнить (amend)</value>
+  </data>
+  <data name="PanelApplyPatchMenu" xml:space="preserve">
+    <value>Применить патч…</value>
+  </data>
+  <data name="PanelAuthorLabel" xml:space="preserve">
+    <value>Автор</value>
+  </data>
+  <data name="PanelBadButton" xml:space="preserve">
+    <value>Плохой</value>
+  </data>
+  <data name="PanelBinaryFileDetail" xml:space="preserve">
+    <value>Для этого файла нет текстового предпросмотра.</value>
+  </data>
+  <data name="PanelBinaryFileTitle" xml:space="preserve">
+    <value>Бинарный файл</value>
+  </data>
+  <data name="PanelBranchLabel" xml:space="preserve">
+    <value>Ветка</value>
+  </data>
+  <data name="PanelBranchMenuTooltip" xml:space="preserve">
+    <value>Команды веток, истории и рабочих деревьев</value>
+  </data>
+  <data name="PanelBranchName" xml:space="preserve">
+    <value>Ветка</value>
+  </data>
+  <data name="PanelBranchesLabel" xml:space="preserve">
+    <value>Ветки</value>
+  </data>
+  <data name="PanelBranchesName" xml:space="preserve">
+    <value>Ветки</value>
+  </data>
+  <data name="PanelCancelOperationButton" xml:space="preserve">
+    <value>Отменить операцию</value>
+  </data>
+  <data name="PanelChangesSegment" xml:space="preserve">
+    <value>Изменения</value>
+  </data>
+  <data name="PanelChooseRepositoryFolderName" xml:space="preserve">
+    <value>Выбрать папку репозитория</value>
+  </data>
+  <data name="PanelCloneButton" xml:space="preserve">
+    <value>Клонировать…</value>
+  </data>
+  <data name="PanelCloseGitPanelCloseName" xml:space="preserve">
+    <value>Закрыть панель Git</value>
+  </data>
+  <data name="PanelCommitButton" xml:space="preserve">
+    <value>Зафиксировать</value>
+  </data>
+  <data name="PanelCommitChangesName" xml:space="preserve">
+    <value>Зафиксировать изменения</value>
+  </data>
+  <data name="PanelCommitDescriptionName" xml:space="preserve">
+    <value>Описание коммита</value>
+  </data>
+  <data name="PanelCommitDetailViewName" xml:space="preserve">
+    <value>Подробности коммита</value>
+  </data>
+  <data name="PanelCommitFileTreeName" xml:space="preserve">
+    <value>Дерево файлов коммита</value>
+  </data>
+  <data name="PanelCommitHistoryName" xml:space="preserve">
+    <value>История коммитов</value>
+  </data>
+  <data name="PanelCommitSegment" xml:space="preserve">
+    <value>Коммит</value>
+  </data>
+  <data name="PanelCommitSignatureMenu" xml:space="preserve">
+    <value>Подпись коммита…</value>
+  </data>
+  <data name="PanelCommitSubjectName" xml:space="preserve">
+    <value>Заголовок коммита</value>
+  </data>
+  <data name="PanelCommitSubjectWatermark" xml:space="preserve">
+    <value>Заголовок коммита</value>
+  </data>
+  <data name="PanelCompareRevisionsMenu" xml:space="preserve">
+    <value>Сравнить ревизии…</value>
+  </data>
+  <data name="PanelCopySelectedPatchMenu" xml:space="preserve">
+    <value>Копировать выбранный патч</value>
+  </data>
+  <data name="PanelCreateTagName" xml:space="preserve">
+    <value>Создать тег</value>
+  </data>
+  <data name="PanelCreateTagTooltip" xml:space="preserve">
+    <value>Создать тег…</value>
+  </data>
+  <data name="PanelCurrentBranchTooltip" xml:space="preserve">
+    <value>Текущая ветка</value>
+  </data>
+  <data name="PanelDescriptionOptionalWatermark" xml:space="preserve">
+    <value>Описание (необязательно)</value>
+  </data>
+  <data name="PanelDiffToolMenu" xml:space="preserve">
+    <value>Инструмент сравнения…</value>
+  </data>
+  <data name="PanelDiffToolTooltip" xml:space="preserve">
+    <value>Сравнить выбранное в настроенном инструменте сравнения</value>
+  </data>
+  <data name="PanelDiscardPendingFinishMenu" xml:space="preserve">
+    <value>Отменить отложенное завершение…</value>
+  </data>
+  <data name="PanelDiscardPendingPlanButton" xml:space="preserve">
+    <value>Отменить отложенный план…</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesName" xml:space="preserve">
+    <value>Отменить выбранные изменения</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesTooltip" xml:space="preserve">
+    <value>Отменить выбранные изменения</value>
+  </data>
+  <data name="PanelDownloadCheckoutObjectsMenu" xml:space="preserve">
+    <value>Скачать объекты рабочей копии</value>
+  </data>
+  <data name="PanelExpandFolderName" xml:space="preserve">
+    <value>Развернуть папку</value>
+  </data>
+  <data name="PanelExportPatchMenu" xml:space="preserve">
+    <value>Экспортировать патч…</value>
+  </data>
+  <data name="PanelFetchMenu" xml:space="preserve">
+    <value>Извлечь…</value>
+  </data>
+  <data name="PanelFetchObjectsMenu" xml:space="preserve">
+    <value>Извлечь объекты</value>
+  </data>
+  <data name="PanelFileHistoryAndBlameMenu" xml:space="preserve">
+    <value>История файла и blame…</value>
+  </data>
+  <data name="PanelFileTreeSegment" xml:space="preserve">
+    <value>Дерево файлов</value>
+  </data>
+  <data name="PanelFilesMenu" xml:space="preserve">
+    <value>Файлы</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsName" xml:space="preserve">
+    <value>Фильтровать ветки и теги</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsWatermark" xml:space="preserve">
+    <value>Фильтр веток и тегов</value>
+  </data>
+  <data name="PanelFinishMenu" xml:space="preserve">
+    <value>Завершить…</value>
+  </data>
+  <data name="PanelFooterConnection" xml:space="preserve">
+    <value>Подключение · {name}</value>
+  </data>
+  <data name="PanelFooterGitUser" xml:space="preserve">
+    <value>· git от имени {user}</value>
+  </data>
+  <data name="PanelGitFlowMenu" xml:space="preserve">
+    <value>Git Flow</value>
+  </data>
+  <data name="PanelGitLFSMenu" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="PanelGitPanelName" xml:space="preserve">
+    <value>Панель Git</value>
+  </data>
+  <data name="PanelGitSettingsMenu" xml:space="preserve">
+    <value>Настройки Git…</value>
+  </data>
+  <data name="PanelGitSettingsTooltip" xml:space="preserve">
+    <value>Настройки Git, общие для всех панелей Git</value>
+  </data>
+  <data name="PanelGoodButton" xml:space="preserve">
+    <value>Хороший</value>
+  </data>
+  <data name="PanelInitializeButton" xml:space="preserve">
+    <value>Инициализировать…</value>
+  </data>
+  <data name="PanelInitializeMenu" xml:space="preserve">
+    <value>Инициализировать…</value>
+  </data>
+  <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
+    <value>Инициализировать подмодули…</value>
+  </data>
+  <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
+    <value>Интерактивное перебазирование…</value>
+  </data>
+  <data name="PanelInvestigateMenu" xml:space="preserve">
+    <value>Исследовать</value>
+  </data>
+  <data name="PanelLineHistoryMenu" xml:space="preserve">
+    <value>История строк…</value>
+  </data>
+  <data name="PanelLoadMoreCommitsButton" xml:space="preserve">
+    <value>Загрузить ещё коммиты</value>
+  </data>
+  <data name="PanelLocalChangesLabel" xml:space="preserve">
+    <value>Локальные изменения</value>
+  </data>
+  <data name="PanelLocalChangesName" xml:space="preserve">
+    <value>Локальные изменения</value>
+  </data>
+  <data name="PanelLocalChangesSegment" xml:space="preserve">
+    <value>Локальные изменения</value>
+  </data>
+  <data name="PanelLockFileMenu" xml:space="preserve">
+    <value>Заблокировать файл…</value>
+  </data>
+  <data name="PanelLockWorktreeMenu" xml:space="preserve">
+    <value>Заблокировать рабочее дерево…</value>
+  </data>
+  <data name="PanelMeasureStatusReadTimeMenu" xml:space="preserve">
+    <value>Измерить время чтения статуса…</value>
+  </data>
+  <data name="PanelMergeToolMenu" xml:space="preserve">
+    <value>Инструмент слияния…</value>
+  </data>
+  <data name="PanelMergeToolTooltip" xml:space="preserve">
+    <value>Разрешить выбранный конфликт в настроенном инструменте слияния</value>
+  </data>
+  <data name="PanelNewBranchAtRevisionMenu" xml:space="preserve">
+    <value>Новая ветка от ревизии…</value>
+  </data>
+  <data name="PanelNextConflictName" xml:space="preserve">
+    <value>Следующий конфликт</value>
+  </data>
+  <data name="PanelNextConflictTooltip" xml:space="preserve">
+    <value>Следующий конфликт</value>
+  </data>
+  <data name="PanelNoFileSelectedBody" xml:space="preserve">
+    <value>Выберите файл для просмотра его содержимого в этом коммите.</value>
+  </data>
+  <data name="PanelNoFileSelectedHeading" xml:space="preserve">
+    <value>Файл не выбран</value>
+  </data>
+  <data name="PanelOpenARecentlyUsedRepositoryTooltip" xml:space="preserve">
+    <value>Открыть недавно использовавшийся репозиторий</value>
+  </data>
+  <data name="PanelOpenARepositoryLabel" xml:space="preserve">
+    <value>Открыть репозиторий</value>
+  </data>
+  <data name="PanelOpenCurrentBranchOnHostMenu" xml:space="preserve">
+    <value>Открыть текущую ветку на хостинге</value>
+  </data>
+  <data name="PanelOpenInMenu" xml:space="preserve">
+    <value>Открыть в</value>
+  </data>
+  <data name="PanelOpenNotificationsMenu" xml:space="preserve">
+    <value>Открыть уведомления</value>
+  </data>
+  <data name="PanelOpenPullRequestMenu" xml:space="preserve">
+    <value>Открыть Pull Request…</value>
+  </data>
+  <data name="PanelOpenRecentLabel" xml:space="preserve">
+    <value>Открыть недавние</value>
+  </data>
+  <data name="PanelOpenRecentName" xml:space="preserve">
+    <value>Открыть недавние</value>
+  </data>
+  <data name="PanelOpenRepositoryButton" xml:space="preserve">
+    <value>Открыть репозиторий</value>
+  </data>
+  <data name="PanelOpenRepositoryDescription" xml:space="preserve">
+    <value>Выберите папку репозитория для этого подключения. Asura будет использовать установленный там Git.</value>
+  </data>
+  <data name="PanelOpenRepositoryOnHostMenu" xml:space="preserve">
+    <value>Открыть репозиторий на хостинге</value>
+  </data>
+  <data name="PanelOpenSelectedCommitOnHostMenu" xml:space="preserve">
+    <value>Открыть выбранный коммит на хостинге</value>
+  </data>
+  <data name="PanelParentsLabel" xml:space="preserve">
+    <value>Родители</value>
+  </data>
+  <data name="PanelPatchesMenu" xml:space="preserve">
+    <value>Патчи</value>
+  </data>
+  <data name="PanelPreviewMergeConflictsMenu" xml:space="preserve">
+    <value>Предпросмотр конфликтов слияния…</value>
+  </data>
+  <data name="PanelPreviousConflictName" xml:space="preserve">
+    <value>Предыдущий конфликт</value>
+  </data>
+  <data name="PanelPreviousConflictTooltip" xml:space="preserve">
+    <value>Предыдущий конфликт</value>
+  </data>
+  <data name="PanelPruneStaleRemoteBranchesMenu" xml:space="preserve">
+    <value>Удалить устаревшие удалённые ветки…</value>
+  </data>
+  <data name="PanelPublishMenu" xml:space="preserve">
+    <value>Опубликовать…</value>
+  </data>
+  <data name="PanelPullMenu" xml:space="preserve">
+    <value>Получить…</value>
+  </data>
+  <data name="PanelPullName" xml:space="preserve">
+    <value>Получить</value>
+  </data>
+  <data name="PanelPullThenPushName" xml:space="preserve">
+    <value>Получить, затем отправить</value>
+  </data>
+  <data name="PanelPullThenPushTooltip" xml:space="preserve">
+    <value>Получить, затем отправить</value>
+  </data>
+  <data name="PanelPullTooltip" xml:space="preserve">
+    <value>Получить</value>
+  </data>
+  <data name="PanelPushMenu" xml:space="preserve">
+    <value>Отправить…</value>
+  </data>
+  <data name="PanelPushName" xml:space="preserve">
+    <value>Отправить</value>
+  </data>
+  <data name="PanelPushTooltip" xml:space="preserve">
+    <value>Отправить</value>
+  </data>
+  <data name="PanelReadingFileHeading" xml:space="preserve">
+    <value>Чтение файла…</value>
+  </data>
+  <data name="PanelRecoverFromReflogMenu" xml:space="preserve">
+    <value>Восстановить из reflog…</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateName" xml:space="preserve">
+    <value>Обновить состояние репозитория</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateTooltip" xml:space="preserve">
+    <value>Обновить состояние репозитория</value>
+  </data>
+  <data name="PanelRefsLabel" xml:space="preserve">
+    <value>Ссылки</value>
+  </data>
+  <data name="PanelRemoteLabel" xml:space="preserve">
+    <value>Удалённый репозиторий</value>
+  </data>
+  <data name="PanelRemoteMenuTooltip" xml:space="preserve">
+    <value>Команды удалённых репозиториев и хостинга</value>
+  </data>
+  <data name="PanelRemoteName" xml:space="preserve">
+    <value>Удалённый репозиторий</value>
+  </data>
+  <data name="PanelRemotesLabel" xml:space="preserve">
+    <value>Удалённые репозитории</value>
+  </data>
+  <data name="PanelRemotesName" xml:space="preserve">
+    <value>Удалённые репозитории</value>
+  </data>
+  <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
+    <value>Удалить подмодуль…</value>
+  </data>
+  <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
+    <value>Удалить upstream…</value>
+  </data>
+  <data name="PanelRemoveWorktreeMenu" xml:space="preserve">
+    <value>Удалить рабочее дерево…</value>
+  </data>
+  <data name="PanelRepositoryIdentityAndSigningMenu" xml:space="preserve">
+    <value>Идентификация и подпись репозитория…</value>
+  </data>
+  <data name="PanelRepositoryMenu" xml:space="preserve">
+    <value>Репозиторий</value>
+  </data>
+  <data name="PanelRepositoryPathLabel" xml:space="preserve">
+    <value>Путь к репозиторию</value>
+  </data>
+  <data name="PanelRepositoryPathName" xml:space="preserve">
+    <value>Путь к репозиторию</value>
+  </data>
+  <data name="PanelRepositoryPathPlaceholder" xml:space="preserve">
+    <value>/путь/к/репозиторию</value>
+  </data>
+  <data name="PanelRepositorySectionName" xml:space="preserve">
+    <value>Раздел репозитория</value>
+  </data>
+  <data name="PanelRepositorySectionsName" xml:space="preserve">
+    <value>Разделы репозитория</value>
+  </data>
+  <data name="PanelRepositoryStatisticsMenu" xml:space="preserve">
+    <value>Статистика репозитория…</value>
+  </data>
+  <data name="PanelResetBisectButton" xml:space="preserve">
+    <value>Сбросить bisect</value>
+  </data>
+  <data name="PanelResizeCommitDetailsName" xml:space="preserve">
+    <value>Изменить размер подробностей коммита</value>
+  </data>
+  <data name="PanelResizeCommitDiffName" xml:space="preserve">
+    <value>Изменить размер diff коммита</value>
+  </data>
+  <data name="PanelResizeDiffName" xml:space="preserve">
+    <value>Изменить размер diff</value>
+  </data>
+  <data name="PanelResizeRepositorySidebarName" xml:space="preserve">
+    <value>Изменить размер боковой панели репозитория</value>
+  </data>
+  <data name="PanelResolveConflictButton" xml:space="preserve">
+    <value>Разрешить конфликт…</value>
+  </data>
+  <data name="PanelRestoreFileFromRevisionMenu" xml:space="preserve">
+    <value>Восстановить файл из ревизии…</value>
+  </data>
+  <data name="PanelResumePendingFinishMenu" xml:space="preserve">
+    <value>Возобновить отложенное завершение…</value>
+  </data>
+  <data name="PanelReviewAndResumeFinishButton" xml:space="preserve">
+    <value>Просмотреть и возобновить завершение…</value>
+  </data>
+  <data name="PanelReviewSelectionWithAgentMenu" xml:space="preserve">
+    <value>Проверить выделение с помощью агента</value>
+  </data>
+  <data name="PanelRunCustomCommandMenu" xml:space="preserve">
+    <value>Выполнить пользовательскую команду…</value>
+  </data>
+  <data name="PanelSHALabel" xml:space="preserve">
+    <value>SHA</value>
+  </data>
+  <data name="PanelSaveSelectedPatchMenu" xml:space="preserve">
+    <value>Сохранить выбранный патч…</value>
+  </data>
+  <data name="PanelSelectedFileMenu" xml:space="preserve">
+    <value>Выбранный файл</value>
+  </data>
+  <data name="PanelSetUpForRepositoryMenu" xml:space="preserve">
+    <value>Настроить для репозитория</value>
+  </data>
+  <data name="PanelSetUpstreamMenu" xml:space="preserve">
+    <value>Задать upstream…</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersChangesTooltip" xml:space="preserve">
+    <value>Показать или скрыть изменения этой папки</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersFilesTooltip" xml:space="preserve">
+    <value>Показать или скрыть файлы этой папки</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersRefsTooltip" xml:space="preserve">
+    <value>Показать или скрыть ссылки этой папки</value>
+  </data>
+  <data name="PanelSkipButton" xml:space="preserve">
+    <value>Пропустить</value>
+  </data>
+  <data name="PanelSkipCandidateButton" xml:space="preserve">
+    <value>Пропустить кандидата</value>
+  </data>
+  <data name="PanelStageAllButton" xml:space="preserve">
+    <value>Индексировать всё</value>
+  </data>
+  <data name="PanelStageAllName" xml:space="preserve">
+    <value>Индексировать всё</value>
+  </data>
+  <data name="PanelStageButton" xml:space="preserve">
+    <value>Индексировать</value>
+  </data>
+  <data name="PanelStageEveryUnstagedChangeTooltip" xml:space="preserve">
+    <value>Индексировать все неиндексированные изменения</value>
+  </data>
+  <data name="PanelStageSelectedChangesName" xml:space="preserve">
+    <value>Индексировать выбранные изменения</value>
+  </data>
+  <data name="PanelStageSelectedChangesTooltip" xml:space="preserve">
+    <value>Индексировать выбранные изменения</value>
+  </data>
+  <data name="PanelStagedChangesName" xml:space="preserve">
+    <value>Индексированные изменения</value>
+  </data>
+  <data name="PanelStagedChangesTreeName" xml:space="preserve">
+    <value>Дерево индексированных изменений</value>
+  </data>
+  <data name="PanelStagedLabel" xml:space="preserve">
+    <value>В индексе</value>
+  </data>
+  <data name="PanelStartBisectMenu" xml:space="preserve">
+    <value>Начать bisect…</value>
+  </data>
+  <data name="PanelStartMenu" xml:space="preserve">
+    <value>Начать…</value>
+  </data>
+  <data name="PanelStashSelectedFilesMenu" xml:space="preserve">
+    <value>Отложить выбранные файлы…</value>
+  </data>
+  <data name="PanelStashWorkingChangesName" xml:space="preserve">
+    <value>Отложить рабочие изменения</value>
+  </data>
+  <data name="PanelStashWorkingChangesTooltip" xml:space="preserve">
+    <value>Отложить рабочие изменения</value>
+  </data>
+  <data name="PanelStashesLabel" xml:space="preserve">
+    <value>Stash</value>
+  </data>
+  <data name="PanelStashesName" xml:space="preserve">
+    <value>Stash</value>
+  </data>
+  <data name="PanelStatusAndLocksMenu" xml:space="preserve">
+    <value>Состояние и блокировки…</value>
+  </data>
+  <data name="PanelStatusNoRepository" xml:space="preserve">
+    <value>Откройте репозиторий</value>
+  </data>
+  <data name="PanelSubmodulesLabel" xml:space="preserve">
+    <value>Подмодули</value>
+  </data>
+  <data name="PanelSubmodulesMenu" xml:space="preserve">
+    <value>Подмодули</value>
+  </data>
+  <data name="PanelSubmodulesName" xml:space="preserve">
+    <value>Подмодули</value>
+  </data>
+  <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
+    <value>Синхронизировать подмодули…</value>
+  </data>
+  <data name="PanelTagsLabel" xml:space="preserve">
+    <value>Теги</value>
+  </data>
+  <data name="PanelTagsName" xml:space="preserve">
+    <value>Теги</value>
+  </data>
+  <data name="PanelTerminalMenu" xml:space="preserve">
+    <value>Терминал</value>
+  </data>
+  <data name="PanelToolsLabel" xml:space="preserve">
+    <value>Инструменты</value>
+  </data>
+  <data name="PanelToolsMenuTooltip" xml:space="preserve">
+    <value>Инструменты анализа, патчей и репозитория</value>
+  </data>
+  <data name="PanelToolsName" xml:space="preserve">
+    <value>Инструменты</value>
+  </data>
+  <data name="PanelTrackPatternMenu" xml:space="preserve">
+    <value>Отслеживать шаблон…</value>
+  </data>
+  <data name="PanelTrackingMenu" xml:space="preserve">
+    <value>Отслеживание</value>
+  </data>
+  <data name="PanelTrustRepositoryButton" xml:space="preserve">
+    <value>Доверять репозиторию…</value>
+  </data>
+  <data name="PanelUnlockFileMenu" xml:space="preserve">
+    <value>Разблокировать файл…</value>
+  </data>
+  <data name="PanelUnlockWorktreeMenu" xml:space="preserve">
+    <value>Разблокировать рабочее дерево…</value>
+  </data>
+  <data name="PanelUnstageAllButton" xml:space="preserve">
+    <value>Убрать всё из индекса</value>
+  </data>
+  <data name="PanelUnstageAllName" xml:space="preserve">
+    <value>Убрать всё из индекса</value>
+  </data>
+  <data name="PanelUnstageButton" xml:space="preserve">
+    <value>Убрать из индекса</value>
+  </data>
+  <data name="PanelUnstageEveryStagedChangeTooltip" xml:space="preserve">
+    <value>Убрать из индекса все индексированные изменения</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesName" xml:space="preserve">
+    <value>Убрать выбранные изменения из индекса</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesTooltip" xml:space="preserve">
+    <value>Убрать выбранные изменения из индекса</value>
+  </data>
+  <data name="PanelUnstagedChangesName" xml:space="preserve">
+    <value>Неиндексированные изменения</value>
+  </data>
+  <data name="PanelUnstagedChangesTreeName" xml:space="preserve">
+    <value>Дерево неиндексированных изменений</value>
+  </data>
+  <data name="PanelUnstagedLabel" xml:space="preserve">
+    <value>Не в индексе</value>
+  </data>
+  <data name="PanelUntrackPatternMenu" xml:space="preserve">
+    <value>Перестать отслеживать шаблон…</value>
+  </data>
+  <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
+    <value>Обновить подмодули…</value>
+  </data>
+  <data name="PanelWorktreesLabel" xml:space="preserve">
+    <value>Рабочие деревья</value>
+  </data>
+  <data name="PanelWorktreesMenu" xml:space="preserve">
+    <value>Рабочие деревья</value>
+  </data>
+  <data name="PanelWorktreesName" xml:space="preserve">
+    <value>Рабочие деревья</value>
+  </data>
+  <data name="PatchContentField" xml:space="preserve">
+    <value>Содержимое патча</value>
+  </data>
+  <data name="PatchTooLargeDetail" xml:space="preserve">
+    <value>Этот патч превышает лимит предпросмотра. Вместо этого экспортируйте диапазон коммитов.</value>
+  </data>
+  <data name="PathPatternField" xml:space="preserve">
+    <value>Шаблон пути</value>
+  </data>
+  <data name="PickerBrowsingConnection" xml:space="preserve">
+    <value>Просмотр «{name}».</value>
+  </data>
+  <data name="PickerBrowsingThisComputer" xml:space="preserve">
+    <value>Просмотр этого компьютера.</value>
+  </data>
+  <data name="PickerBrowsingThisMac" xml:space="preserve">
+    <value>Просмотр этого Mac.</value>
+  </data>
+  <data name="PickerFolderRow" xml:space="preserve">
+    <value>Папка {name}</value>
+  </data>
+  <data name="PickerNewFolderNote" xml:space="preserve">
+    <value>Внутри выбранной папки будет создана новая папка «{name}».</value>
+  </data>
+  <data name="PickerRepositoriesMarked" xml:space="preserve">
+    <value>Папки, содержащие репозиторий, отмечены.</value>
+  </data>
+  <data name="PickerRepositoryRow" xml:space="preserve">
+    <value>Репозиторий {name}</value>
+  </data>
+  <data name="PullAutostashOption" xml:space="preserve">
+    <value>Сначала отложить локальные правки и восстановить их после</value>
+  </data>
+  <data name="PullRequestAction" xml:space="preserve">
+    <value>Открыть pull request</value>
+  </data>
+  <data name="PullRequestFormDetail" xml:space="preserve">
+    <value>Откроется сайт хостинга с этими ветками. Проверьте изменения и отправьте pull request там.</value>
+  </data>
+  <data name="PullRequestFormTitle" xml:space="preserve">
+    <value>Открыть pull request</value>
+  </data>
+  <data name="PullRequestSourceField" xml:space="preserve">
+    <value>Исходная ветка</value>
+  </data>
+  <data name="PullRequestTargetField" xml:space="preserve">
+    <value>Целевая ветка</value>
+  </data>
+  <data name="PullSourceField" xml:space="preserve">
+    <value>Удалённая ветка (необязательно)</value>
+  </data>
+  <data name="PullStrategyFastForward" xml:space="preserve">
+    <value>Только fast-forward</value>
+  </data>
+  <data name="PullStrategyField" xml:space="preserve">
+    <value>Стратегия pull</value>
+  </data>
+  <data name="PullStrategyMerge" xml:space="preserve">
+    <value>Слияние</value>
+  </data>
+  <data name="PullStrategyRebase" xml:space="preserve">
+    <value>Перебазирование</value>
+  </data>
+  <data name="PushDestinationField" xml:space="preserve">
+    <value>Целевая ветка (необязательно)</value>
+  </data>
+  <data name="PushForceOption" xml:space="preserve">
+    <value>Принудительно (force-with-lease)</value>
+  </data>
+  <data name="PushSourceField" xml:space="preserve">
+    <value>Исходная ветка или ревизия (необязательно)</value>
+  </data>
+  <data name="RebaseAction" xml:space="preserve">
+    <value>Перебазировать</value>
+  </data>
+  <data name="RebaseDialogAutostashOption" xml:space="preserve">
+    <value>Отложить локальные правки и восстановить их после</value>
+  </data>
+  <data name="RebaseDialogBaseLabel" xml:space="preserve">
+    <value>Перебазировать на {revision}</value>
+  </data>
+  <data name="RebaseDialogCommitMessageName" xml:space="preserve">
+    <value>Сообщение коммита</value>
+  </data>
+  <data name="RebaseDialogDragHandleTooltip" xml:space="preserve">
+    <value>Перетащите, чтобы изменить порядок коммитов, или используйте кнопки со стрелками.</value>
+  </data>
+  <data name="RebaseDialogDragHint" xml:space="preserve">
+    <value>Переместить «{subject}» к «{target}». Отпустите, чтобы обновить план.</value>
+  </data>
+  <data name="RebaseDialogInteractiveRebaseTitle" xml:space="preserve">
+    <value>Интерактивное перебазирование</value>
+  </data>
+  <data name="RebaseDialogInvalidPlan" xml:space="preserve">
+    <value>Для squash и fixup нужен предыдущий коммит. Для reword нужно сообщение.</value>
+  </data>
+  <data name="RebaseDialogMoveEarlierTooltip" xml:space="preserve">
+    <value>Переместить раньше</value>
+  </data>
+  <data name="RebaseDialogMoveLaterTooltip" xml:space="preserve">
+    <value>Переместить позже</value>
+  </data>
+  <data name="RebaseDialogRebaseActionName" xml:space="preserve">
+    <value>Действие перебазирования</value>
+  </data>
+  <data name="RebaseDialogRebaseButton" xml:space="preserve">
+    <value>Перебазировать</value>
+  </data>
+  <data name="RebaseDialogRebaseStepsName" xml:space="preserve">
+    <value>Шаги перебазирования</value>
+  </data>
+  <data name="RebaseDialogSubtitle" xml:space="preserve">
+    <value>Коммиты применяются сверху вниз. Это перезаписывает историю; для опубликованных коммитов может потребоваться отправка с флагом force-with-lease.</value>
+  </data>
+  <data name="RebaseDialogUpdateAffectedBranchesOption" xml:space="preserve">
+    <value>Обновить затронутые ветки</value>
+  </data>
+  <data name="RebaseFormDetail" xml:space="preserve">
+    <value>Уникальные для «{branch}» коммиты будут повторно применены поверх выбранной ветки с перезаписью их идентификаторов. При возникновении конфликтов перебазирование прерывается, а ветка остаётся без изменений.</value>
+  </data>
+  <data name="RebaseFormTitle" xml:space="preserve">
+    <value>Перебазировать «{branch}»</value>
+  </data>
+  <data name="RebaseMoveEarlierName" xml:space="preserve">
+    <value>Переместить «{subject}» раньше</value>
+  </data>
+  <data name="RebaseMoveLaterName" xml:space="preserve">
+    <value>Переместить «{subject}» позже</value>
+  </data>
+  <data name="RebaseOntoField" xml:space="preserve">
+    <value>На ветку</value>
+  </data>
+  <data name="RebaseRangeAction" xml:space="preserve">
+    <value>Изменить план перебазирования…</value>
+  </data>
+  <data name="RebaseRangeDetail" xml:space="preserve">
+    <value>Коммиты после этой базы вплоть до HEAD откроются в редакторе плана перебазирования.</value>
+  </data>
+  <data name="RebaseRangeTitle" xml:space="preserve">
+    <value>Выбор диапазона перебазирования</value>
+  </data>
+  <data name="RebaseRangeUnsupported" xml:space="preserve">
+    <value>Выберите до 1 000 коммитов без коммитов слияния. Чтобы перебазировать коммиты слияния, выполните перебазирование в Терминале.</value>
+  </data>
+  <data name="RecoveryBranchField" xml:space="preserve">
+    <value>Имя ветки восстановления</value>
+  </data>
+  <data name="RefCurrentBranch" xml:space="preserve">
+    <value>Текущая ветка</value>
+  </data>
+  <data name="ReflogCreateBranchAction" xml:space="preserve">
+    <value>Создать ветку</value>
+  </data>
+  <data name="ReflogEntryField" xml:space="preserve">
+    <value>Запись reflog</value>
+  </data>
+  <data name="ReflogFormDetail" xml:space="preserve">
+    <value>Выберите запись, чтобы сохранить её в виде новой ветки.</value>
+  </data>
+  <data name="ReflogFormTitle" xml:space="preserve">
+    <value>Восстановление из reflog</value>
+  </data>
+  <data name="RefusalCommit" xml:space="preserve">
+    <value>Asura не может найти этот коммит. Проверьте его ID и повторите попытку.</value>
+  </data>
+  <data name="RefusalComparison" xml:space="preserve">
+    <value>Asura не может сравнить эти ревизии. Выберите их заново и повторите попытку.</value>
+  </data>
+  <data name="RefusalFileHistory" xml:space="preserve">
+    <value>Asura не может прочитать историю этого файла для указанной ревизии. Выберите другую ревизию и повторите попытку.</value>
+  </data>
+  <data name="RefusalHistoryFilter" xml:space="preserve">
+    <value>Asura не может выполнить поиск по истории с этим фильтром. Проверьте ветку, автора, путь и текст, затем повторите попытку.</value>
+  </data>
+  <data name="RefusalHostedRepositories" xml:space="preserve">
+    <value>Asura не удалось получить список репозиториев для этой учётной записи. Проверьте адрес HTTPS API и учётную запись, затем повторите попытку.</value>
+  </data>
+  <data name="RefusalOpenRepository" xml:space="preserve">
+    <value>Asura не может открыть репозиторий по этому пути. Выберите папку репозитория и повторите попытку.</value>
+  </data>
+  <data name="RefusalOperation" xml:space="preserve">
+    <value>Asura не запустила это действие Git, так как часть его параметров больше не соответствует состоянию репозитория. Обновите данные, проверьте выбранные ветки, коммиты или файлы и повторите попытку.</value>
+  </data>
+  <data name="RefusalRebaseRange" xml:space="preserve">
+    <value>Asura не может составить план перебазирования для этих коммитов. Выберите коммиты заново и повторите попытку.</value>
+  </data>
+  <data name="RefusalRecentRepositories" xml:space="preserve">
+    <value>Asura не удалось прочитать список недавних репозиториев. Откройте репозиторий, выбрав его папку вручную.</value>
+  </data>
+  <data name="RefusalRepositoryDestination" xml:space="preserve">
+    <value>Asura не может создать здесь репозиторий. Выберите пустую папку с правами на запись и корректное имя ветки, затем повторите попытку.</value>
+  </data>
+  <data name="RefusalSpecialist" xml:space="preserve">
+    <value>Asura не может загрузить это представление для текущего выбора. Обновите данные и выберите снова.</value>
+  </data>
+  <data name="RemoteEditorNameEmpty" xml:space="preserve">
+    <value>Введите имя удалённого репозитория.</value>
+  </data>
+  <data name="RemoteEditorNameName" xml:space="preserve">
+    <value>Имя удалённого репозитория</value>
+  </data>
+  <data name="RemoteEditorRemoteURLName" xml:space="preserve">
+    <value>URL удалённого репозитория</value>
+  </data>
+  <data name="RemoteEditorSubtitle" xml:space="preserve">
+    <value>Git проверит доступность URL удалённого репозитория при следующем использовании.</value>
+  </data>
+  <data name="RemoteEditorURLLabel" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="RemoteEditorUrlEmpty" xml:space="preserve">
+    <value>Введите URL удалённого репозитория.</value>
+  </data>
+  <data name="RemoteField" xml:space="preserve">
+    <value>Удалённый репозиторий</value>
+  </data>
+  <data name="RenameBranchAction" xml:space="preserve">
+    <value>Переименовать</value>
+  </data>
+  <data name="RenameBranchDescription" xml:space="preserve">
+    <value>Изменится только имя самой ветки; её отслеживаемая ветка (upstream) останется прежней.</value>
+  </data>
+  <data name="RenameBranchTitle" xml:space="preserve">
+    <value>Переименовать ветку</value>
+  </data>
+  <data name="RepositoryBrowserEmptyBody" xml:space="preserve">
+    <value>Откройте эту папку как репозиторий или перейдите на уровень выше.</value>
+  </data>
+  <data name="RepositoryBrowserFolderPathName" xml:space="preserve">
+    <value>Путь к папке</value>
+  </data>
+  <data name="RepositoryBrowserFoldersName" xml:space="preserve">
+    <value>Папки</value>
+  </data>
+  <data name="RepositoryBrowserGoToParentFolderName" xml:space="preserve">
+    <value>Перейти в родительскую папку</value>
+  </data>
+  <data name="RepositoryBrowserNoFoldersHereHeading" xml:space="preserve">
+    <value>Здесь нет папок</value>
+  </data>
+  <data name="RepositoryBrowserParentFolderTooltip" xml:space="preserve">
+    <value>Родительская папка</value>
+  </data>
+  <data name="RepositoryBrowserReadingFolderHeading" xml:space="preserve">
+    <value>Чтение папки…</value>
+  </data>
+  <data name="RepositoryBrowserRepositoryChip" xml:space="preserve">
+    <value>Репозиторий</value>
+  </data>
+  <data name="RepositoryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Нет репозиториев} one {# репозиторий} few {# репозитория} many {# репозиториев} other {# репозиториев}}</value>
+  </data>
+  <data name="RepositoryCreationCanceledDetail" xml:space="preserve">
+    <value>Создание репозитория отменено. Проверьте папку назначения перед повторной попыткой.</value>
+  </data>
+  <data name="RepositoryFilesTitle" xml:space="preserve">
+    <value>Файлы репозитория</value>
+  </data>
+  <data name="RepositoryPickerOpenGitRepositoryTitle" xml:space="preserve">
+    <value>Открыть Git-репозиторий</value>
+  </data>
+  <data name="RepositoryStatusAccessibleName" xml:space="preserve">
+    <value>Состояние репозитория: {status}</value>
+  </data>
+  <data name="RepositoryStatusConflicts" xml:space="preserve">
+    <value>Неразрешённые конфликты</value>
+  </data>
+  <data name="RepositoryStatusNone" xml:space="preserve">
+    <value>Репозиторий не открыт</value>
+  </data>
+  <data name="RepositoryStatusOpening" xml:space="preserve">
+    <value>Открытие репозитория</value>
+  </data>
+  <data name="RepositoryStatusReady" xml:space="preserve">
+    <value>Репозиторий готов</value>
+  </data>
+  <data name="RepositoryStatusRunning" xml:space="preserve">
+    <value>Выполняется операция Git</value>
+  </data>
+  <data name="RepositoryStatusUnavailable" xml:space="preserve">
+    <value>Репозиторий недоступен</value>
+  </data>
+  <data name="RepositoryTerminalTitle" xml:space="preserve">
+    <value>Терминал репозитория</value>
+  </data>
+  <data name="RepositoryUrlField" xml:space="preserve">
+    <value>URL репозитория</value>
+  </data>
+  <data name="ResetNotice" xml:space="preserve">
+    <value>{mode, select, Soft {Мягкий сброс (soft) перемещает {branch}. Жёсткий сброс (hard) также отменяет правки отслеживаемых файлов. Для опубликованной истории может потребоваться отправка с флагом force-with-lease.} Mixed {Смешанный сброс (mixed) перемещает {branch}. Жёсткий сброс (hard) также отменяет правки отслеживаемых файлов. Для опубликованной истории может потребоваться отправка с флагом force-with-lease.} other {Жёсткий сброс (hard) перемещает {branch} и отменяет правки отслеживаемых файлов. Для опубликованной истории может потребоваться отправка с флагом force-with-lease.}}</value>
+  </data>
+  <data name="RestoreFileAction" xml:space="preserve">
+    <value>Восстановить файл</value>
+  </data>
+  <data name="RestoreFileFormDetail" xml:space="preserve">
+    <value>Файл в рабочем дереве будет заменён сохранённой версией. Индекс не изменится.</value>
+  </data>
+  <data name="RestoreFileFormTitle" xml:space="preserve">
+    <value>Восстановить файл из ревизии</value>
+  </data>
+  <data name="RevisionCount" xml:space="preserve">
+    <value>{count, plural, =0 {Нет ревизий} one {# ревизия} few {# ревизии} many {# ревизий} other {# ревизий}}</value>
+  </data>
+  <data name="RevisionField" xml:space="preserve">
+    <value>Ревизия</value>
+  </data>
+  <data name="RevisionRangeField" xml:space="preserve">
+    <value>Диапазон ревизий</value>
+  </data>
+  <data name="RevisionsMoreAvailable" xml:space="preserve">
+    <value>{revisions} · есть ещё</value>
+  </data>
+  <data name="SavePatchFailed" xml:space="preserve">
+    <value>Не удалось сохранить патч</value>
+  </data>
+  <data name="SavePatchPickerTitle" xml:space="preserve">
+    <value>Сохранить патч</value>
+  </data>
+  <data name="SaveRevisionFailed" xml:space="preserve">
+    <value>Не удалось сохранить ревизию</value>
+  </data>
+  <data name="SaveRevisionPickerTitle" xml:space="preserve">
+    <value>Сохранить ревизию</value>
+  </data>
+  <data name="SaveStashAction" xml:space="preserve">
+    <value>Сохранить stash</value>
+  </data>
+  <data name="SaveStashDetail" xml:space="preserve">
+    <value>{count, plural, =0 {Отложить все рабочие изменения.} one {Отложить # выбранный файл.} few {Отложить # выбранных файла.} many {Отложить # выбранных файлов.} other {Отложить # выбранных файлов.}}</value>
+  </data>
+  <data name="SaveStashTitle" xml:space="preserve">
+    <value>Сохранить stash</value>
+  </data>
+  <data name="SettingsBackgroundFetchDescription" xml:space="preserve">
+    <value>Выполняет fetch из всех удалённых репозиториев каждые пять минут, пока открыт репозиторий.</value>
+  </data>
+  <data name="SettingsCharactersLabel" xml:space="preserve">
+    <value>символов</value>
+  </data>
+  <data name="SettingsChooseSpellingDictionaryFileName" xml:space="preserve">
+    <value>Выбрать файл словаря проверки орфографии</value>
+  </data>
+  <data name="SettingsCommitMessagesHeading" xml:space="preserve">
+    <value>Сообщения коммитов</value>
+  </data>
+  <data name="SettingsDeleteCommandTooltip" xml:space="preserve">
+    <value>Удалить команду</value>
+  </data>
+  <data name="SettingsDeleteSelectedCommandName" xml:space="preserve">
+    <value>Удалить выбранную команду</value>
+  </data>
+  <data name="SettingsDiffsDescription" xml:space="preserve">
+    <value>Как панели Git отображают изменения. Меню «Вид» на панели обновляет эти же настройки.</value>
+  </data>
+  <data name="SettingsDiffsHeading" xml:space="preserve">
+    <value>Diff</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundLabel" xml:space="preserve">
+    <value>Выполнять fetch в фоне</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundName" xml:space="preserve">
+    <value>Выполнять fetch в фоне</value>
+  </data>
+  <data name="SettingsGitCommandDescription" xml:space="preserve">
+    <value>Эти параметры применяются ко всем панелям Git. Данные автора и подписи для конкретного репозитория задаются на его панели в меню «Инструменты ▸ Репозиторий».</value>
+  </data>
+  <data name="SettingsGitCommandHeading" xml:space="preserve">
+    <value>Команда Git</value>
+  </data>
+  <data name="SettingsGitExecutableDescription" xml:space="preserve">
+    <value>Программа, которую запускает каждая панель Git на своём подключении: имя команды (например, git) или полный путь.</value>
+  </data>
+  <data name="SettingsGitExecutableLabel" xml:space="preserve">
+    <value>Исполняемый файл Git</value>
+  </data>
+  <data name="SettingsGitExecutableName" xml:space="preserve">
+    <value>Исполняемый файл Git</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsInDiffsName" xml:space="preserve">
+    <value>Подсвечивать изменённые слова в diff</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsLabel" xml:space="preserve">
+    <value>Подсвечивать изменённые слова</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesInDiffsName" xml:space="preserve">
+    <value>Игнорировать изменения пробелов в diff</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesLabel" xml:space="preserve">
+    <value>Игнорировать изменения пробелов</value>
+  </data>
+  <data name="SettingsNoSavedCommandsLabel" xml:space="preserve">
+    <value>Нет сохранённых команд.</value>
+  </data>
+  <data name="SettingsPageDescription" xml:space="preserve">
+    <value>Параметры, которые применяются ко всем панелям Git. Данные автора и подписи для конкретного репозитория задаются на его панели в меню «Инструменты ▸ Репозиторий».</value>
+  </data>
+  <data name="SettingsSavedCommandsDescription" xml:space="preserve">
+    <value>Команды, сохранённые через «Выполнить свою команду…» на панели Git. Они доступны на каждой панели Git.</value>
+  </data>
+  <data name="SettingsSavedCommandsHeading" xml:space="preserve">
+    <value>Сохранённые команды</value>
+  </data>
+  <data name="SettingsSavedCommandsName" xml:space="preserve">
+    <value>Сохранённые команды</value>
+  </data>
+  <data name="SettingsShowDiffsSideBySideName" xml:space="preserve">
+    <value>Показывать diff рядом</value>
+  </data>
+  <data name="SettingsShowSideBySideLabel" xml:space="preserve">
+    <value>Показывать рядом</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersInDiffsName" xml:space="preserve">
+    <value>Показывать пробельные символы в diff</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersLabel" xml:space="preserve">
+    <value>Показывать пробельные символы</value>
+  </data>
+  <data name="SettingsSpellingDictionaryDescription" xml:space="preserve">
+    <value>Текстовый файл в кодировке UTF-8 на этом компьютере (по одному слову в строке). «Проверить орфографию» ищет в нём слова из сообщения коммита.</value>
+  </data>
+  <data name="SettingsSpellingDictionaryFileName" xml:space="preserve">
+    <value>Файл словаря проверки орфографии</value>
+  </data>
+  <data name="SettingsSpellingDictionaryLabel" xml:space="preserve">
+    <value>Словарь проверки орфографии</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideDescription" xml:space="preserve">
+    <value>Ориентир, отображаемый при вводе заголовка. Это только подсказка — она никогда не блокирует коммит.</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideInCharactersName" xml:space="preserve">
+    <value>Ориентир длины заголовка в символах</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideLabel" xml:space="preserve">
+    <value>Ориентир длины заголовка</value>
+  </data>
+  <data name="SettingsWrapLongLinesInDiffsName" xml:space="preserve">
+    <value>Переносить длинные строки в diff</value>
+  </data>
+  <data name="SettingsWrapLongLinesLabel" xml:space="preserve">
+    <value>Переносить длинные строки</value>
+  </data>
+  <data name="SignCommitsOption" xml:space="preserve">
+    <value>Подписывать коммиты</value>
+  </data>
+  <data name="SignatureUnavailable" xml:space="preserve">
+    <value>Проверка подписи недоступна</value>
+  </data>
+  <data name="SigningKeyField" xml:space="preserve">
+    <value>Отпечаток или идентификатор ключа подписи</value>
+  </data>
+  <data name="SigningKeyManualChoice" xml:space="preserve">
+    <value>Ввести ключ ниже</value>
+  </data>
+  <data name="SigningKeysField" xml:space="preserve">
+    <value>Доступные ключи подписи</value>
+  </data>
+  <data name="SourceRevisionField" xml:space="preserve">
+    <value>Исходная ревизия</value>
+  </data>
+  <data name="SpecialistLoadingCanceled" xml:space="preserve">
+    <value>Загрузка отменена.</value>
+  </data>
+  <data name="SpecialistRepositoryChanged" xml:space="preserve">
+    <value>Репозиторий изменился во время загрузки. Обновите это представление.</value>
+  </data>
+  <data name="SpecialistRepositoryClosed" xml:space="preserve">
+    <value>Репозиторий больше не открыт.</value>
+  </data>
+  <data name="SpellingAllFound" xml:space="preserve">
+    <value>Все слова найдены в этом словаре.</value>
+  </data>
+  <data name="SpellingDictionaryMissing" xml:space="preserve">
+    <value>Не удалось найти файл по этому пути. Выберите текстовый файл UTF-8 с одним словом на строку.</value>
+  </data>
+  <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
+    <value>Выбор словаря проверки орфографии</value>
+  </data>
+  <data name="SpellingDictionaryTooLarge" xml:space="preserve">
+    <value>Выберите словарь проверки орфографии размером меньше 8 МиБ.</value>
+  </data>
+  <data name="SpellingNoDictionary" xml:space="preserve">
+    <value>Выберите словарь проверки орфографии в «Настройки ▸ Git». Используйте файл UTF-8 с одним словом на строку.</value>
+  </data>
+  <data name="SpellingReadFailed" xml:space="preserve">
+    <value>Asura не удалось прочитать словарь проверки орфографии. Убедитесь, что файл словаря существует, и повторите попытку.</value>
+  </data>
+  <data name="SpellingWordsToReview" xml:space="preserve">
+    <value>Слова для проверки (имена собственные и идентификаторы кода могут быть указаны намеренно):\n\n{words}</value>
+  </data>
+  <data name="StagedDiffTooLargeDetail" xml:space="preserve">
+    <value>Индексированные изменения превышают лимит помощника. Выберите меньший коммит.</value>
+  </data>
+  <data name="StagedShowListTooltip" xml:space="preserve">
+    <value>Показать индексированные изменения списком</value>
+  </data>
+  <data name="StagedShowTreeTooltip" xml:space="preserve">
+    <value>Показать индексированные изменения деревом</value>
+  </data>
+  <data name="StartingBranchField" xml:space="preserve">
+    <value>Начальная ветка или ревизия</value>
+  </data>
+  <data name="StartingRevisionField" xml:space="preserve">
+    <value>Начальная ревизия</value>
+  </data>
+  <data name="StashIncludeNewFilesOption" xml:space="preserve">
+    <value>Включить новые файлы</value>
+  </data>
+  <data name="StashKeepStagedOption" xml:space="preserve">
+    <value>Сохранить индексированные изменения</value>
+  </data>
+  <data name="StashPatchTitle" xml:space="preserve">
+    <value>Патч stash · {reference}</value>
+  </data>
+  <data name="StashPushMessageOptionalLabel" xml:space="preserve">
+    <value>Сообщение (необязательно)</value>
+  </data>
+  <data name="StashPushStashButton" xml:space="preserve">
+    <value>Отложить</value>
+  </data>
+  <data name="StashPushStashChangesTitle" xml:space="preserve">
+    <value>Отложить изменения</value>
+  </data>
+  <data name="StashPushStashMessageName" xml:space="preserve">
+    <value>Сообщение stash</value>
+  </data>
+  <data name="StashPushSubtitle" xml:space="preserve">
+    <value>Рабочие изменения перемещаются в список stash, а рабочее дерево возвращается к HEAD.</value>
+  </data>
+  <data name="StatisticsCommitsLabel" xml:space="preserve">
+    <value>Коммиты</value>
+  </data>
+  <data name="StatisticsContributorLabel" xml:space="preserve">
+    <value>Участник</value>
+  </data>
+  <data name="StatisticsContributorsByCommitCountName" xml:space="preserve">
+    <value>Участники по числу коммитов</value>
+  </data>
+  <data name="StatisticsNoCommitsYetLabel" xml:space="preserve">
+    <value>Коммитов пока нет.</value>
+  </data>
+  <data name="StatisticsRepositorySizeTreemapName" xml:space="preserve">
+    <value>Древовидная карта размера репозитория</value>
+  </data>
+  <data name="StatisticsRepositoryStatisticsTitle" xml:space="preserve">
+    <value>Статистика репозитория</value>
+  </data>
+  <data name="StatisticsSubtitle" xml:space="preserve">
+    <value>Размеры отслеживаемых объектов (blob) в HEAD. Каждый прямоугольник представляет папку верхнего уровня; содержимое подмодулей учитывается в их собственных репозиториях.</value>
+  </data>
+  <data name="SubjectGuideRange" xml:space="preserve">
+    <value>Введите целое число от {minimum} до {maximum}.</value>
+  </data>
+  <data name="SubmoduleAction" xml:space="preserve">
+    <value>{action, select, Add {Добавить} Initialize {Инициализировать} Update {Обновить} Sync {Синхронизировать} other {Удалить}}</value>
+  </data>
+  <data name="SubmoduleActionFailed" xml:space="preserve">
+    <value>Не удалось завершить действие с подмодулем. Обновите данные и повторите попытку.</value>
+  </data>
+  <data name="SubmoduleActionsLabel" xml:space="preserve">
+    <value>Действия</value>
+  </data>
+  <data name="SubmoduleActionsName" xml:space="preserve">
+    <value>Действия</value>
+  </data>
+  <data name="SubmoduleActionsTooltip" xml:space="preserve">
+    <value>Обновить или сравнить этот подмодуль</value>
+  </data>
+  <data name="SubmoduleCheckedOutRevisionLabel" xml:space="preserve">
+    <value>Извлечённая ревизия</value>
+  </data>
+  <data name="SubmoduleCheckoutRevisionName" xml:space="preserve">
+    <value>Извлечённая ревизия подмодуля</value>
+  </data>
+  <data name="SubmoduleCompareHint" xml:space="preserve">
+    <value>Выберите «Сравнить записанную и извлечённую» в меню «Действия», чтобы просмотреть различающиеся файлы.</value>
+  </data>
+  <data name="SubmoduleCompareRecordedAndCheckoutMenu" xml:space="preserve">
+    <value>Сравнить записанную и извлечённую</value>
+  </data>
+  <data name="SubmoduleComparisonNote" xml:space="preserve">
+    <value>Показано сравнение извлечённой ревизии с записанной. Локальные незакоммиченные правки отображаются в открытой панели подмодуля.</value>
+  </data>
+  <data name="SubmoduleConfirmHeading" xml:space="preserve">
+    <value>{action, select, Add {Добавить подмодуль «{path}»?} Initialize {Инициализировать подмодуль «{path}»?} Update {Обновить подмодуль «{path}»?} Sync {Синхронизировать подмодуль «{path}»?} other {Удалить подмодуль «{path}»?}}</value>
+  </data>
+  <data name="SubmoduleDialogTitle" xml:space="preserve">
+    <value>Подмодуль {path}</value>
+  </data>
+  <data name="SubmoduleDirtyNotice" xml:space="preserve">
+    <value>В этом подмодуле есть локальные правки. Git может отказаться переключать ревизию, пока они не сохранены.</value>
+  </data>
+  <data name="SubmoduleField" xml:space="preserve">
+    <value>Подмодуль</value>
+  </data>
+  <data name="SubmoduleFormDetail" xml:space="preserve">
+    <value>Обновление и инициализация выполняются рекурсивно. Удаление подмодуля добавляет его удаление в индекс родительского репозитория.</value>
+  </data>
+  <data name="SubmoduleFormTitle" xml:space="preserve">
+    <value>{action, select, Add {Добавить подмодуль} Initialize {Инициализировать подмодуль} Update {Обновить подмодуль} Sync {Синхронизировать подмодуль} other {Удалить подмодуль}}</value>
+  </data>
+  <data name="SubmoduleInitializeMenu" xml:space="preserve">
+    <value>Инициализировать…</value>
+  </data>
+  <data name="SubmoduleNoLongerRecorded" xml:space="preserve">
+    <value>Этот подмодуль больше не записан в репозитории.</value>
+  </data>
+  <data name="SubmoduleNotCheckedOut" xml:space="preserve">
+    <value>Не извлечён</value>
+  </data>
+  <data name="SubmoduleOpenFailed" xml:space="preserve">
+    <value>Не удалось открыть подмодуль</value>
+  </data>
+  <data name="SubmoduleOpenSubmoduleButton" xml:space="preserve">
+    <value>Открыть подмодуль</value>
+  </data>
+  <data name="SubmodulePathField" xml:space="preserve">
+    <value>Путь к подмодулю</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
+    <value>Записанная ревизия: {revision}</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionLabel" xml:space="preserve">
+    <value>Записанная ревизия</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionName" xml:space="preserve">
+    <value>Ревизия подмодуля, записанная в индексе родительского репозитория</value>
+  </data>
+  <data name="SubmoduleRecursiveNotice" xml:space="preserve">
+    <value>Действие применяется к этому подмодулю рекурсивно.</value>
+  </data>
+  <data name="SubmoduleSameFiles" xml:space="preserve">
+    <value>Записанная и извлечённая ревизии содержат одинаковые файлы.</value>
+  </data>
+  <data name="SubmoduleSelectFileHint" xml:space="preserve">
+    <value>Выберите файл, чтобы увидеть изменения.</value>
+  </data>
+  <data name="SubmoduleSelectedSubmoduleFilePatchName" xml:space="preserve">
+    <value>Патч выбранного файла подмодуля</value>
+  </data>
+  <data name="SubmoduleStateClean" xml:space="preserve">
+    <value>Инициализирован · без изменений</value>
+  </data>
+  <data name="SubmoduleStateCleanMoved" xml:space="preserve">
+    <value>Инициализирован · без изменений · извлечённая ревизия отличается от записанной</value>
+  </data>
+  <data name="SubmoduleStateDirty" xml:space="preserve">
+    <value>Инициализирован · есть локальные изменения</value>
+  </data>
+  <data name="SubmoduleStateDirtyMoved" xml:space="preserve">
+    <value>Инициализирован · есть локальные изменения · извлечённая ревизия отличается от записанной</value>
+  </data>
+  <data name="SubmoduleStateNotInitialized" xml:space="preserve">
+    <value>Не инициализирован</value>
+  </data>
+  <data name="SubmoduleSubmoduleRevisionChangesName" xml:space="preserve">
+    <value>Изменения ревизии подмодуля</value>
+  </data>
+  <data name="SubmoduleSubmoduleTitle" xml:space="preserve">
+    <value>Подмодуль</value>
+  </data>
+  <data name="SubmoduleSyncConfiguredURLMenu" xml:space="preserve">
+    <value>Синхронизировать настроенный URL…</value>
+  </data>
+  <data name="SubmoduleUpdateCheckoutMenu" xml:space="preserve">
+    <value>Обновить извлечённую версию…</value>
+  </data>
+  <data name="SwitchToNewBranchOption" xml:space="preserve">
+    <value>Переключиться на новую ветку</value>
+  </data>
+  <data name="TagCreateCreateTagButton" xml:space="preserve">
+    <value>Создать тег</value>
+  </data>
+  <data name="TagCreateCreateTagTitle" xml:space="preserve">
+    <value>Создать тег</value>
+  </data>
+  <data name="TagCreateMessageOptionalLabel" xml:space="preserve">
+    <value>Сообщение (необязательно)</value>
+  </data>
+  <data name="TagCreateNameEmpty" xml:space="preserve">
+    <value>Введите имя тега.</value>
+  </data>
+  <data name="TagCreateSubtitle" xml:space="preserve">
+    <value>Тег отмечает текущий коммит HEAD. При указании сообщения создаётся аннотированный тег.</value>
+  </data>
+  <data name="TagCreateTagMessageName" xml:space="preserve">
+    <value>Сообщение тега</value>
+  </data>
+  <data name="TagCreateTagNameName" xml:space="preserve">
+    <value>Имя тега</value>
+  </data>
+  <data name="TagDeleteAlsoDeleteTheTagOnRemotesName" xml:space="preserve">
+    <value>Также удалить тег в удалённых репозиториях</value>
+  </data>
+  <data name="TagDeleteConfirmDeleteTagName" xml:space="preserve">
+    <value>Подтвердить удаление тега</value>
+  </data>
+  <data name="TagDeleteDeleteTagButton" xml:space="preserve">
+    <value>Удалить тег</value>
+  </data>
+  <data name="TagDeleteDetail" xml:space="preserve">
+    <value>Удаляет тег из этого репозитория, не затрагивая коммиты, на которые он указывает.</value>
+  </data>
+  <data name="TagDeleteRemotesOption" xml:space="preserve">
+    <value>Также удалить в удалённых репозиториях ({remotes})</value>
+  </data>
+  <data name="TagDeleteTitle" xml:space="preserve">
+    <value>Удалить тег «{name}»?</value>
+  </data>
+  <data name="TargetRevisionField" xml:space="preserve">
+    <value>Целевая ревизия</value>
+  </data>
+  <data name="TaskAddPatternAction" xml:space="preserve">
+    <value>Добавить шаблон</value>
+  </data>
+  <data name="TaskApplyPatchAction" xml:space="preserve">
+    <value>Применить патч</value>
+  </data>
+  <data name="TaskApplyPatchDetail" xml:space="preserve">
+    <value>Применяет унифицированный патч к рабочему дереву. Git проверяет его контекст перед записью файлов.</value>
+  </data>
+  <data name="TaskApplyPatchTitle" xml:space="preserve">
+    <value>Применить патч</value>
+  </data>
+  <data name="TaskBenchmarkTitle" xml:space="preserve">
+    <value>Время чтения статуса</value>
+  </data>
+  <data name="TaskBisectStartAction" xml:space="preserve">
+    <value>Начать bisect</value>
+  </data>
+  <data name="TaskBisectStartDetail" xml:space="preserve">
+    <value>Git последовательно извлекает коммиты-кандидаты между этими ревизиями. Отмечайте каждый как хороший, плохой или пропущенный в панели управления операцией.</value>
+  </data>
+  <data name="TaskBisectStartTitle" xml:space="preserve">
+    <value>Начать bisect</value>
+  </data>
+  <data name="TaskBlameAction" xml:space="preserve">
+    <value>Показать blame</value>
+  </data>
+  <data name="TaskBlameTitle" xml:space="preserve">
+    <value>Blame файла</value>
+  </data>
+  <data name="TaskConflictForecastDetail" xml:space="preserve">
+    <value>Выполняет пробное слияние без перемещения веток и без изменения индекса или рабочего дерева.</value>
+  </data>
+  <data name="TaskConflictForecastTitle" xml:space="preserve">
+    <value>Предпросмотр конфликтов слияния</value>
+  </data>
+  <data name="TaskDefaultDetail" xml:space="preserve">
+    <value>Проверьте параметры этой операции перед запуском.</value>
+  </data>
+  <data name="TaskExportPatchAction" xml:space="preserve">
+    <value>Экспортировать патч</value>
+  </data>
+  <data name="TaskExportPatchTitle" xml:space="preserve">
+    <value>Экспортировать патч</value>
+  </data>
+  <data name="TaskExternalDiffAction" xml:space="preserve">
+    <value>Открыть инструмент diff</value>
+  </data>
+  <data name="TaskExternalDiffTitle" xml:space="preserve">
+    <value>Внешний инструмент diff</value>
+  </data>
+  <data name="TaskExternalMergeAction" xml:space="preserve">
+    <value>Открыть инструмент слияния</value>
+  </data>
+  <data name="TaskExternalMergeTitle" xml:space="preserve">
+    <value>Внешний инструмент слияния</value>
+  </data>
+  <data name="TaskIgnorePatternDetail" xml:space="preserve">
+    <value>Добавляет один шаблон в .gitignore. Отслеживаемые файлы остаются отслеживаемыми.</value>
+  </data>
+  <data name="TaskIgnorePatternTitle" xml:space="preserve">
+    <value>Добавить шаблон игнорирования</value>
+  </data>
+  <data name="TaskLfsLockAction" xml:space="preserve">
+    <value>Заблокировать</value>
+  </data>
+  <data name="TaskLfsTitle" xml:space="preserve">
+    <value>{task, select, LfsInstall {Git LFS · Установка} LfsFetch {Git LFS · Fetch} LfsPull {Git LFS · Pull} LfsTrack {Git LFS · Отслеживание} LfsUntrack {Git LFS · Прекращение отслеживания} LfsLock {Git LFS · Блокировка} LfsUnlock {Git LFS · Разблокировка} other {Git LFS · Состояние}}</value>
+  </data>
+  <data name="TaskLfsTrackAction" xml:space="preserve">
+    <value>Отслеживать</value>
+  </data>
+  <data name="TaskLfsUnlockAction" xml:space="preserve">
+    <value>Разблокировать</value>
+  </data>
+  <data name="TaskLfsUntrackAction" xml:space="preserve">
+    <value>Перестать отслеживать</value>
+  </data>
+  <data name="TaskPreviewAction" xml:space="preserve">
+    <value>Предпросмотр</value>
+  </data>
+  <data name="TaskPruneAction" xml:space="preserve">
+    <value>Очистить</value>
+  </data>
+  <data name="TaskPruneRemoteTitle" xml:space="preserve">
+    <value>Очистить удалённые ветки</value>
+  </data>
+  <data name="TaskRangeHistoryAction" xml:space="preserve">
+    <value>Показать историю</value>
+  </data>
+  <data name="TaskRangeHistoryTitle" xml:space="preserve">
+    <value>История строк</value>
+  </data>
+  <data name="TaskRunAction" xml:space="preserve">
+    <value>Выполнить</value>
+  </data>
+  <data name="TaskSetUpstreamAction" xml:space="preserve">
+    <value>Назначить отслеживаемую ветку</value>
+  </data>
+  <data name="TaskSetUpstreamTitle" xml:space="preserve">
+    <value>Назначить отслеживаемую ветку</value>
+  </data>
+  <data name="TaskSignatureAction" xml:space="preserve">
+    <value>Проверить подпись</value>
+  </data>
+  <data name="TaskSignatureTitle" xml:space="preserve">
+    <value>Подпись коммита</value>
+  </data>
+  <data name="TaskStatisticsTitle" xml:space="preserve">
+    <value>Статистика репозитория</value>
+  </data>
+  <data name="TaskUnsetUpstreamAction" xml:space="preserve">
+    <value>Удалить отслеживаемую ветку</value>
+  </data>
+  <data name="TaskUnsetUpstreamTitle" xml:space="preserve">
+    <value>Удалить отслеживаемую ветку</value>
+  </data>
+  <data name="TrackingBranchField" xml:space="preserve">
+    <value>Отслеживаемая ветка</value>
+  </data>
+  <data name="UnbornBranchStatus" xml:space="preserve">
+    <value>{branch} (нет коммитов)</value>
+  </data>
+  <data name="UnresolvedFileCount" xml:space="preserve">
+    <value>{count, plural, =0 {Нет неразрешённых файлов} one {# неразрешённый файл} few {# неразрешённых файла} many {# неразрешённых файлов} other {# неразрешённых файлов}}</value>
+  </data>
+  <data name="UnstagedShowListTooltip" xml:space="preserve">
+    <value>Показать неиндексированные изменения списком</value>
+  </data>
+  <data name="UnstagedShowTreeTooltip" xml:space="preserve">
+    <value>Показать неиндексированные изменения деревом</value>
+  </data>
+  <data name="WorkflowChooseFieldName" xml:space="preserve">
+    <value>Выбрать: {field}</value>
+  </data>
+  <data name="WorkflowValueRequired" xml:space="preserve">
+    <value>Введите значение, чтобы продолжить.</value>
+  </data>
+  <data name="WorktreeChooseFolderForBranchTitle" xml:space="preserve">
+    <value>Выбор папки для «{branch}»</value>
+  </data>
+  <data name="WorktreeChooseFolderTitle" xml:space="preserve">
+    <value>Выбор папки для рабочего дерева</value>
+  </data>
+  <data name="WorktreeField" xml:space="preserve">
+    <value>Рабочее дерево</value>
+  </data>
+  <data name="WorktreeFormTitle" xml:space="preserve">
+    <value>{action, select, Lock {Заблокировать рабочее дерево} Unlock {Разблокировать рабочее дерево} other {Удалить рабочее дерево}}</value>
+  </data>
+  <data name="WorktreeLockAction" xml:space="preserve">
+    <value>Заблокировать</value>
+  </data>
+  <data name="WorktreeLockDetail" xml:space="preserve">
+    <value>Заблокированное рабочее дерево остаётся зарегистрированным, даже если его папка находится на отключённом диске.</value>
+  </data>
+  <data name="WorktreePathField" xml:space="preserve">
+    <value>Путь к рабочему дереву</value>
+  </data>
+  <data name="WorktreeRemoveAction" xml:space="preserve">
+    <value>Удалить рабочее дерево</value>
+  </data>
+  <data name="WorktreeRemoveDetail" xml:space="preserve">
+    <value>Git удаляет только чистые рабочие деревья. Рабочие деревья с локальными правками или блокировкой не будут удалены.</value>
+  </data>
+  <data name="WorktreeRemoveVerb" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="WorktreeUnlockAction" xml:space="preserve">
+    <value>Разблокировать</value>
+  </data>
+</root>

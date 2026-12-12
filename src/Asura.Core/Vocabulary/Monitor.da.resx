@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CapturedAt" xml:space="preserve">
+    <value>Registreret {time}</value>
+  </data>
+  <data name="ChartLastTwoMinutes" xml:space="preserve">
+    <value>Seneste 2 min.</value>
+  </data>
+  <data name="ChartNow" xml:space="preserve">
+    <value>Nu</value>
+  </data>
+  <data name="CloseProcessesPanel" xml:space="preserve">
+    <value>Luk panelet Processer</value>
+  </data>
+  <data name="CloseStatisticsPanel" xml:space="preserve">
+    <value>Luk panelet Statistik</value>
+  </data>
+  <data name="CollectingStatistics" xml:space="preserve">
+    <value>Indsamler ressourcestatistik…</value>
+  </data>
+  <data name="CopyProcessId" xml:space="preserve">
+    <value>Kopiér proces-ID</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>Historik for CPU-forbrug over de seneste to minutter</value>
+  </data>
+  <data name="CpuUsageDescription" xml:space="preserve">
+    <value>Normaliseret på tværs af logiske processorer</value>
+  </data>
+  <data name="CpuUsageHeading" xml:space="preserve">
+    <value>CPU-forbrug</value>
+  </data>
+  <data name="HostUptimeLabel" xml:space="preserve">
+    <value>Værtens oppetid</value>
+  </data>
+  <data name="LiveStatus" xml:space="preserve">
+    <value>Live · {connection}</value>
+  </data>
+  <data name="LogicalProcessorCount" xml:space="preserve">
+    <value>{count} logiske processorer</value>
+  </data>
+  <data name="MonitorErrorAccessDenied" xml:space="preserve">
+    <value>Operativsystemet nægtede adgang til overvågning.</value>
+  </data>
+  <data name="MonitorErrorCancelled" xml:space="preserve">
+    <value>Overvågningen blev annulleret.</value>
+  </data>
+  <data name="MonitorErrorCaptureFailed" xml:space="preserve">
+    <value>Kunne ikke tage et øjebliksbillede af systemet.</value>
+  </data>
+  <data name="MonitorErrorInvalidQuery" xml:space="preserve">
+    <value>Overvågningsforespørgslen er ugyldig.</value>
+  </data>
+  <data name="MonitorErrorSessionClosed" xml:space="preserve">
+    <value>Overvågningssessionen er lukket.</value>
+  </data>
+  <data name="MonitorErrorUnavailable" xml:space="preserve">
+    <value>Systemovervågning er ikke tilgængelig.</value>
+  </data>
+  <data name="MonitoringStopped" xml:space="preserve">
+    <value>Overvågning stoppet</value>
+  </data>
+  <data name="NetworkAcrossInterfaces" xml:space="preserve">
+    <value>På tværs af ikke-loopback-grænseflader</value>
+  </data>
+  <data name="NetworkReceiveHeading" xml:space="preserve">
+    <value>Netværksmodtagelse</value>
+  </data>
+  <data name="NetworkReceiveHistoryName" xml:space="preserve">
+    <value>Historik for netværksmodtagelse over de seneste to minutter</value>
+  </data>
+  <data name="NetworkSendHeading" xml:space="preserve">
+    <value>Netværksafsendelse</value>
+  </data>
+  <data name="NetworkSendHistoryName" xml:space="preserve">
+    <value>Historik for netværksafsendelse over de seneste to minutter</value>
+  </data>
+  <data name="NoProcesses" xml:space="preserve">
+    <value>Ingen processer</value>
+  </data>
+  <data name="NoProcessesMatch" xml:space="preserve">
+    <value>Ingen matchende processer</value>
+  </data>
+  <data name="NoProcessesMatchBody" xml:space="preserve">
+    <value>Kontrollér stavningen, eller søg efter et andet navn eller proces-ID.</value>
+  </data>
+  <data name="NoReadableProcesses" xml:space="preserve">
+    <value>Værten rapporterede ingen processer, som Asura kan læse.</value>
+  </data>
+  <data name="NoSampleCaptured" xml:space="preserve">
+    <value>Ingen måling registreret</value>
+  </data>
+  <data name="PidColumn" xml:space="preserve">
+    <value>PID</value>
+  </data>
+  <data name="ProcessAccessibleSummary" xml:space="preserve">
+    <value>PID {pid}, {name}, CPU {cpu}, hukommelse {memory}, startet {started}.</value>
+  </data>
+  <data name="ProcessColumnSortedAscending" xml:space="preserve">
+    <value>{column}, sorteret stigende</value>
+  </data>
+  <data name="ProcessColumnSortedDescending" xml:space="preserve">
+    <value>{column}, sorteret faldende</value>
+  </data>
+  <data name="ProcessCount" xml:space="preserve">
+    <value>{count, plural, one {# proces} other {# processer}}</value>
+  </data>
+  <data name="ProcessDetailsUnavailable" xml:space="preserve">
+    <value>Procesdetaljer er ikke tilgængelige</value>
+  </data>
+  <data name="ProcessFilterName" xml:space="preserve">
+    <value>Filtrér processer</value>
+  </data>
+  <data name="ProcessFilterWatermark" xml:space="preserve">
+    <value>Filtrér efter navn eller PID</value>
+  </data>
+  <data name="ProcessListName" xml:space="preserve">
+    <value>Procesliste</value>
+  </data>
+  <data name="ProcessMemoryDescription" xml:space="preserve">
+    <value>Hukommelse i brug af de processer, som Asura kan læse</value>
+  </data>
+  <data name="ProcessMemoryHeading" xml:space="preserve">
+    <value>Proceshukommelse</value>
+  </data>
+  <data name="ProcessMemoryHistoryName" xml:space="preserve">
+    <value>Historik for proceshukommelse over de seneste to minutter</value>
+  </data>
+  <data name="ProcessRefreshFailed" xml:space="preserve">
+    <value>Opdatering af processer mislykkedes</value>
+  </data>
+  <data name="ProcessRefreshStatusName" xml:space="preserve">
+    <value>Status for opdatering af processer</value>
+  </data>
+  <data name="ProcessesLoadFailed" xml:space="preserve">
+    <value>Asura kunne ikke indlæse processerne på “{connection}”. Kontrollér forbindelsen, og prøv igen.</value>
+  </data>
+  <data name="ProcessesLoadingName" xml:space="preserve">
+    <value>Processer indlæses</value>
+  </data>
+  <data name="ProcessesPanelName" xml:space="preserve">
+    <value>Panelet Processer</value>
+  </data>
+  <data name="ProcessesPrivacyNote" xml:space="preserve">
+    <value>Kommandolinjer, brugere, miljøer og åbne filer vises ikke.</value>
+  </data>
+  <data name="ProcessesStartFailed" xml:space="preserve">
+    <value>Asura kunne ikke starte Processer for “{connection}”. Kontrollér forbindelsen, og prøv igen.</value>
+  </data>
+  <data name="ProcessesStateName" xml:space="preserve">
+    <value>Tilstand for Processer</value>
+  </data>
+  <data name="ProcessesStopped" xml:space="preserve">
+    <value>Processer stoppet</value>
+  </data>
+  <data name="ProcessesStoppedBody" xml:space="preserve">
+    <value>Dette panel stoppede før den første måling. Åbn et nyt Processer-panel for at starte igen.</value>
+  </data>
+  <data name="ProcessesUnavailableName" xml:space="preserve">
+    <value>Processer er ikke tilgængelige</value>
+  </data>
+  <data name="ProcessesUnavailableTitle" xml:space="preserve">
+    <value>Processer er ikke tilgængelige</value>
+  </data>
+  <data name="RefreshProcesses" xml:space="preserve">
+    <value>Opdatér processer</value>
+  </data>
+  <data name="RefreshStatistics" xml:space="preserve">
+    <value>Opdatér statistik</value>
+  </data>
+  <data name="ResourceDetailsForAll" xml:space="preserve">
+    <value>Ressourcedetaljer er tilgængelige for alle processer</value>
+  </data>
+  <data name="ResourceDetailsForSome" xml:space="preserve">
+    <value>Ressourcedetaljer er tilgængelige for {observed, number} af {total, number}</value>
+  </data>
+  <data name="RetryProcessListName" xml:space="preserve">
+    <value>Prøv proceslisten igen</value>
+  </data>
+  <data name="RetryStatisticsName" xml:space="preserve">
+    <value>Prøv statistik igen</value>
+  </data>
+  <data name="RunningProcessesLabel" xml:space="preserve">
+    <value>Kørende processer</value>
+  </data>
+  <data name="SpokenUnavailable" xml:space="preserve">
+    <value>utilgængelig</value>
+  </data>
+  <data name="StaleStatus" xml:space="preserve">
+    <value>Forældet · nyt forsøg muligt</value>
+  </data>
+  <data name="StartedColumn" xml:space="preserve">
+    <value>Startet</value>
+  </data>
+  <data name="StartingProcesses" xml:space="preserve">
+    <value>Starter processer · {connection}…</value>
+  </data>
+  <data name="StartingStatistics" xml:space="preserve">
+    <value>Starter statistik · {connection}…</value>
+  </data>
+  <data name="StatisticsLoadingName" xml:space="preserve">
+    <value>Statistik indlæses</value>
+  </data>
+  <data name="StatisticsPanelName" xml:space="preserve">
+    <value>Panelet Statistik</value>
+  </data>
+  <data name="StatisticsReadFailed" xml:space="preserve">
+    <value>Asura kunne ikke læse statistik fra “{connection}”. Kontrollér forbindelsen, og prøv igen.</value>
+  </data>
+  <data name="StatisticsRefreshFailed" xml:space="preserve">
+    <value>Opdatering af statistik mislykkedes</value>
+  </data>
+  <data name="StatisticsRefreshStatusName" xml:space="preserve">
+    <value>Status for opdatering af statistik</value>
+  </data>
+  <data name="StatisticsStartFailed" xml:space="preserve">
+    <value>Asura kunne ikke starte Statistik for “{connection}”. Kontrollér forbindelsen, og prøv igen.</value>
+  </data>
+  <data name="StatisticsStateName" xml:space="preserve">
+    <value>Tilstand for Statistik</value>
+  </data>
+  <data name="StatisticsStopped" xml:space="preserve">
+    <value>Statistik stoppet</value>
+  </data>
+  <data name="StatisticsStoppedBody" xml:space="preserve">
+    <value>Dette panel stoppede før den første måling. Åbn et nyt Statistik-panel for at starte igen.</value>
+  </data>
+  <data name="StatisticsUnavailableName" xml:space="preserve">
+    <value>Statistik er ikke tilgængelig</value>
+  </data>
+  <data name="StatisticsUnavailableTitle" xml:space="preserve">
+    <value>Statistik er ikke tilgængelige</value>
+  </data>
+  <data name="WaitingForFirstSample" xml:space="preserve">
+    <value>Venter på første måling…</value>
+  </data>
+</root>

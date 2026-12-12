@@ -1,0 +1,3531 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveToolName" xml:space="preserve">
+    <value>도구: {tool}</value>
+  </data>
+  <data name="ActiveToolRunningIn" xml:space="preserve">
+    <value>{target}에서 실행 중</value>
+  </data>
+  <data name="ActiveToolTarget" xml:space="preserve">
+    <value>대상: {target}</value>
+  </data>
+  <data name="AgentActivityName" xml:space="preserve">
+    <value>AI 에이전트 활동</value>
+  </data>
+  <data name="AgentHistoryLoading" xml:space="preserve">
+    <value>에이전트 기록 컨트롤을 불러오는 중…</value>
+  </data>
+  <data name="AgentPanelTitle" xml:space="preserve">
+    <value>AI 에이전트</value>
+  </data>
+  <data name="AgentProgressHeading" xml:space="preserve">
+    <value>에이전트 진행 상태</value>
+  </data>
+  <data name="AgentProgressHelp" xml:space="preserve">
+    <value>AI 모델의 실시간 상태</value>
+  </data>
+  <data name="AgentProgressName" xml:space="preserve">
+    <value>AI 에이전트 진행 상태</value>
+  </data>
+  <data name="AgentStateChipName" xml:space="preserve">
+    <value>AI 에이전트 상태</value>
+  </data>
+  <data name="AgentStatusName" xml:space="preserve">
+    <value>AI 에이전트 상태</value>
+  </data>
+  <data name="AgentWorkingName" xml:space="preserve">
+    <value>AI 에이전트 작업 중</value>
+  </data>
+  <data name="AgentWorkingStatusName" xml:space="preserve">
+    <value>AI 에이전트 작업 상태</value>
+  </data>
+  <data name="AiProviderKindAnthropic" xml:space="preserve">
+    <value>Anthropic</value>
+  </data>
+  <data name="AiProviderKindBedrock" xml:space="preserve">
+    <value>Bedrock</value>
+  </data>
+  <data name="AiProviderKindDeepSeek" xml:space="preserve">
+    <value>DeepSeek</value>
+  </data>
+  <data name="AiProviderKindGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderKindGoogle" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="AiProviderKindMoonshotAi" xml:space="preserve">
+    <value>Moonshot AI</value>
+  </data>
+  <data name="AiProviderKindOllama" xml:space="preserve">
+    <value>Ollama</value>
+  </data>
+  <data name="AiProviderKindOpenAi" xml:space="preserve">
+    <value>OpenAI</value>
+  </data>
+  <data name="AiProviderKindOpenAiCompatible" xml:space="preserve">
+    <value>OpenAI 호환</value>
+  </data>
+  <data name="AiProviderKindOpenRouter" xml:space="preserve">
+    <value>OpenRouter</value>
+  </data>
+  <data name="AiProviderKindXAi" xml:space="preserve">
+    <value>xAI</value>
+  </data>
+  <data name="AiProviderProtocolAmazonBedrockConverse" xml:space="preserve">
+    <value>Amazon Bedrock Converse</value>
+  </data>
+  <data name="AiProviderProtocolAnthropicMessages" xml:space="preserve">
+    <value>Anthropic Messages</value>
+  </data>
+  <data name="AiProviderProtocolGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderProtocolGoogleGenerativeAi" xml:space="preserve">
+    <value>Google Generative AI</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiChatCompletions" xml:space="preserve">
+    <value>OpenAI Chat Completions</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiResponses" xml:space="preserve">
+    <value>OpenAI Responses API</value>
+  </data>
+  <data name="AiSettingsButton" xml:space="preserve">
+    <value>AI 설정…</value>
+  </data>
+  <data name="AnnounceApproval" xml:space="preserve">
+    <value>승인 필요: {target}의 {tool}</value>
+  </data>
+  <data name="AnnouncePermission" xml:space="preserve">
+    <value>권한 요청됨: {title}</value>
+  </data>
+  <data name="AnnounceQuestion" xml:space="preserve">
+    <value>에이전트 질문: {question}</value>
+  </data>
+  <data name="AnnounceResponseComplete" xml:space="preserve">
+    <value>응답 완료</value>
+  </data>
+  <data name="AnnounceRunStarted" xml:space="preserve">
+    <value>에이전트 실행이 시작되었습니다</value>
+  </data>
+  <data name="AnnounceRunStopped" xml:space="preserve">
+    <value>실행이 중지되었습니다</value>
+  </data>
+  <data name="ApprovalApproveOnceButton" xml:space="preserve">
+    <value>한 번만 승인</value>
+  </data>
+  <data name="ApprovalApproveOnceName" xml:space="preserve">
+    <value>AI 에이전트 작업 한 번만 승인</value>
+  </data>
+  <data name="ApprovalArgumentChange" xml:space="preserve">
+    <value>변경 내용</value>
+  </data>
+  <data name="ApprovalArgumentDestination" xml:space="preserve">
+    <value>대상 위치</value>
+  </data>
+  <data name="ApprovalArgumentPanel" xml:space="preserve">
+    <value>패널</value>
+  </data>
+  <data name="ApprovalArgumentPreview" xml:space="preserve">
+    <value>미리 보기</value>
+  </data>
+  <data name="ApprovalArgumentResource" xml:space="preserve">
+    <value>리소스</value>
+  </data>
+  <data name="ApprovalArgumentReviewedJson" xml:space="preserve">
+    <value>검토된 변경 내용 (JSON)</value>
+  </data>
+  <data name="ApprovalArgumentSession" xml:space="preserve">
+    <value>세션</value>
+  </data>
+  <data name="ApprovalArgumentSplit" xml:space="preserve">
+    <value>분할</value>
+  </data>
+  <data name="ApprovalArgumentStartingAt" xml:space="preserve">
+    <value>시작 위치</value>
+  </data>
+  <data name="ApprovalArgumentTab" xml:space="preserve">
+    <value>탭</value>
+  </data>
+  <data name="ApprovalArgumentUrlPattern" xml:space="preserve">
+    <value>URL 패턴</value>
+  </data>
+  <data name="ApprovalArgumentWindow" xml:space="preserve">
+    <value>창</value>
+  </data>
+  <data name="ApprovalCardHeading" xml:space="preserve">
+    <value>승인 필요</value>
+  </data>
+  <data name="ApprovalCardHelp" xml:space="preserve">
+    <value>선택하기 전에 작업 내용, 실행 위치 및 인수를 검토하세요. 정확한 식별자는 '기술 세부 정보'에서 확인할 수 있습니다. 승인은 이 정확한 작업에 한 번만 적용됩니다.</value>
+  </data>
+  <data name="ApprovalCardName" xml:space="preserve">
+    <value>승인 필요 · {tool} · 위치: {target} · 위험 수준: {risk}</value>
+  </data>
+  <data name="ApprovalDenyButton" xml:space="preserve">
+    <value>거부</value>
+  </data>
+  <data name="ApprovalDenyName" xml:space="preserve">
+    <value>AI 에이전트 작업 거부</value>
+  </data>
+  <data name="ApprovalExactTargetLabel" xml:space="preserve">
+    <value>정확한 대상</value>
+  </data>
+  <data name="ApprovalExpiresLabel" xml:space="preserve">
+    <value>만료</value>
+  </data>
+  <data name="ApprovalModeAskMenu" xml:space="preserve">
+    <value>승인 요청</value>
+  </data>
+  <data name="ApprovalModeAskTooltip" xml:space="preserve">
+    <value>변경이 발생하는 각 에이전트 작업 전에 승인 요청</value>
+  </data>
+  <data name="ApprovalModeButtonName" xml:space="preserve">
+    <value>AI 작업 승인 방식 선택</value>
+  </data>
+  <data name="ApprovalModeFullAccessMenu" xml:space="preserve">
+    <value>전체 액세스</value>
+  </data>
+  <data name="ApprovalModeFullAccessTooltip" xml:space="preserve">
+    <value>이번 실행이 끝날 때까지 묻지 않고 에이전트가 작업하도록 허용</value>
+  </data>
+  <data name="ApprovalPermissionLabel" xml:space="preserve">
+    <value>권한</value>
+  </data>
+  <data name="ApprovalRiskLabel" xml:space="preserve">
+    <value>위험도</value>
+  </data>
+  <data name="ApprovalRuntimeTargetLabel" xml:space="preserve">
+    <value>런타임 대상</value>
+  </data>
+  <data name="ApprovalScopeNote" xml:space="preserve">
+    <value>승인은 이 작업에만 적용됩니다.</value>
+  </data>
+  <data name="ApprovalTargetFact" xml:space="preserve">
+    <value>대상</value>
+  </data>
+  <data name="ApprovalTargetIn" xml:space="preserve">
+    <value>{target}에서</value>
+  </data>
+  <data name="ApprovalTechnicalDetails" xml:space="preserve">
+    <value>기술 세부 정보</value>
+  </data>
+  <data name="ApprovalToolIdLabel" xml:space="preserve">
+    <value>도구 ID</value>
+  </data>
+  <data name="ArgumentCount" xml:space="preserve">
+    <value>{count, plural, other {인수 #개}}</value>
+  </data>
+  <data name="AttachFileName" xml:space="preserve">
+    <value>AI 에이전트 프롬프트에 파일 첨부</value>
+  </data>
+  <data name="AttachFileTooltip" xml:space="preserve">
+    <value>파일 첨부</value>
+  </data>
+  <data name="AttachFilesTitle" xml:space="preserve">
+    <value>파일 첨부</value>
+  </data>
+  <data name="AttachedFilesName" xml:space="preserve">
+    <value>다음 메시지에 첨부된 파일</value>
+  </data>
+  <data name="AttachedImagesName" xml:space="preserve">
+    <value>다음 메시지에 첨부된 이미지</value>
+  </data>
+  <data name="AttachmentBadName" xml:space="preserve">
+    <value>파일 중 하나의 이름 때문에 첨부할 수 없습니다. 255자 이하의 일반 파일 이름으로 변경한 후 다시 첨부하세요.</value>
+  </data>
+  <data name="AttachmentClipboardTimeout" xml:space="preserve">
+    <value>클립보드가 제시간에 응답하지 않았습니다. 항목을 다시 복사한 후 붙여넣으세요.</value>
+  </data>
+  <data name="AttachmentComposerChanged" xml:space="preserve">
+    <value>파일을 가져오는 동안 입력창 상태가 변경되었습니다. 다시 첨부하세요.</value>
+  </data>
+  <data name="AttachmentFailed" xml:space="preserve">
+    <value>Asura가 파일을 첨부할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="AttachmentFileGone" xml:space="preserve">
+    <value>파일 중 하나가 더 이상 해당 위치에 없습니다. 다시 선택하세요.</value>
+  </data>
+  <data name="AttachmentFilesNotFolders" xml:space="preserve">
+    <value>폴더가 아니라 파일을 선택하세요.</value>
+  </data>
+  <data name="AttachmentImageLimit" xml:space="preserve">
+    <value>하나의 프롬프트에 총 8 MiB 이하의 이미지를 최대 4개까지 첨부할 수 있습니다.</value>
+  </data>
+  <data name="AttachmentIoFailed" xml:space="preserve">
+    <value>파일 중 하나를 읽거나 저장할 수 없습니다. 파일이 존재하는지와 디스크에 여유 공간이 있는지 확인한 후 다시 첨부하세요.</value>
+  </data>
+  <data name="AttachmentLimit" xml:space="preserve">
+    <value>하나의 프롬프트에 첨부 파일을 최대 8개까지 추가할 수 있습니다.</value>
+  </data>
+  <data name="AttachmentNoPermission" xml:space="preserve">
+    <value>Asura에 파일 중 하나를 읽을 권한이 없습니다. 파일 권한을 확인한 후 다시 첨부하세요.</value>
+  </data>
+  <data name="AttachmentProviderNoImages" xml:space="preserve">
+    <value>선택한 제공자는 이미지를 지원하지 않습니다. 이미지를 지원하는 제공자를 선택하세요.</value>
+  </data>
+  <data name="AttachmentStorageFull" xml:space="preserve">
+    <value>이 작업 공간의 에이전트 대화가 첨부 파일 저장 공간 1 GiB를 모두 사용했습니다. 대화 기록에서 이전 대화를 삭제한 후 파일을 다시 첨부하세요.</value>
+  </data>
+  <data name="AttachmentTooLarge" xml:space="preserve">
+    <value>첨부 파일 크기는 50 MiB를 초과할 수 없습니다.</value>
+  </data>
+  <data name="AttachmentTotalTooLarge" xml:space="preserve">
+    <value>첨부 파일의 총 크기는 200 MiB를 초과할 수 없습니다. 일부를 제거한 후 다시 시도하세요.</value>
+  </data>
+  <data name="AttachmentWaitForRun" xml:space="preserve">
+    <value>파일을 첨부하려면 현재 실행이 끝날 때까지 기다리세요.</value>
+  </data>
+  <data name="AttachmentWaitForRunImages" xml:space="preserve">
+    <value>이미지를 첨부하려면 현재 실행이 끝나기를 기다리거나 실행을 중지하세요.</value>
+  </data>
+  <data name="AuditAccessEnds" xml:space="preserve">
+    <value>{time}에 액세스 종료</value>
+  </data>
+  <data name="AuditChanged" xml:space="preserve">
+    <value>기록된 작업이 변경되었습니다. 최신 내용을 보려면 새로 고치세요.</value>
+  </data>
+  <data name="AuditEmpty" xml:space="preserve">
+    <value>이 대화에는 아직 기록된 작업이 없습니다.</value>
+  </data>
+  <data name="AuditEntryCount" xml:space="preserve">
+    <value>{count, plural, =0 {작업 없음} other {항목 #개}}</value>
+  </data>
+  <data name="AuditEntryDetailsName" xml:space="preserve">
+    <value>{entry} 세부 정보</value>
+  </data>
+  <data name="AuditErrorCode" xml:space="preserve">
+    <value>오류 코드</value>
+  </data>
+  <data name="AuditExpandToLoad" xml:space="preserve">
+    <value>펼쳐서 이 대화에 기록된 작업을 불러옵니다.</value>
+  </data>
+  <data name="AuditExpanderHelp" xml:space="preserve">
+    <value>이 대화에 기록된 작업 표시</value>
+  </data>
+  <data name="AuditExpanderName" xml:space="preserve">
+    <value>AI 에이전트 활동 검토</value>
+  </data>
+  <data name="AuditHeading" xml:space="preserve">
+    <value>기록된 작업</value>
+  </data>
+  <data name="AuditKindAction" xml:space="preserve">
+    <value>작업</value>
+  </data>
+  <data name="AuditKindPermissions" xml:space="preserve">
+    <value>권한</value>
+  </data>
+  <data name="AuditLoadCanceled" xml:space="preserve">
+    <value>기록된 작업 불러오기가 취소되었습니다.</value>
+  </data>
+  <data name="AuditLoadOlderButton" xml:space="preserve">
+    <value>이전 항목 불러오기</value>
+  </data>
+  <data name="AuditLoadOlderName" xml:space="preserve">
+    <value>이전 에이전트 기록 작업 불러오기</value>
+  </data>
+  <data name="AuditLoading" xml:space="preserve">
+    <value>기록된 작업을 불러오는 중…</value>
+  </data>
+  <data name="AuditLoadingName" xml:space="preserve">
+    <value>에이전트 활동 불러오는 중</value>
+  </data>
+  <data name="AuditLoadingOlder" xml:space="preserve">
+    <value>이전 작업을 불러오는 중…</value>
+  </data>
+  <data name="AuditNotRun" xml:space="preserve">
+    <value>실행 안 됨 · {reason}</value>
+  </data>
+  <data name="AuditOutcomeApproved" xml:space="preserve">
+    <value>승인됨</value>
+  </data>
+  <data name="AuditOutcomeDenied" xml:space="preserve">
+    <value>거부됨</value>
+  </data>
+  <data name="AuditOutcomeFailed" xml:space="preserve">
+    <value>실패</value>
+  </data>
+  <data name="AuditOutcomeRequested" xml:space="preserve">
+    <value>요청됨</value>
+  </data>
+  <data name="AuditOutcomeStarted" xml:space="preserve">
+    <value>시작됨</value>
+  </data>
+  <data name="AuditOutcomeSucceeded" xml:space="preserve">
+    <value>성공</value>
+  </data>
+  <data name="AuditPolicyGeneration" xml:space="preserve">
+    <value>정책 세대</value>
+  </data>
+  <data name="AuditPrivacyNote" xml:space="preserve">
+    <value>작업 내역만 기록됩니다. 민감한 내용은 표시되지 않습니다.</value>
+  </data>
+  <data name="AuditReadFailed" xml:space="preserve">
+    <value>Asura가 이 실행의 기록된 작업을 읽을 수 없어 숨겨졌습니다.</value>
+  </data>
+  <data name="AuditRefreshName" xml:space="preserve">
+    <value>기록된 에이전트 작업 새로 고침</value>
+  </data>
+  <data name="AuditResultCode" xml:space="preserve">
+    <value>결과 코드</value>
+  </data>
+  <data name="AuditResultUnknown" xml:space="preserve">
+    <value>결과 알 수 없음 · 작업이 완료되기 전에 Asura가 종료되었습니다</value>
+  </data>
+  <data name="AuditSendToRecord" xml:space="preserve">
+    <value>에이전트 작업을 기록하려면 메시지를 보내세요.</value>
+  </data>
+  <data name="AuditShowingAll" xml:space="preserve">
+    <value>기록된 모든 작업을 표시하고 있습니다.</value>
+  </data>
+  <data name="AuditShowingNewest" xml:space="preserve">
+    <value>최신 작업을 표시하고 있습니다. 이전 항목을 불러올 수 있습니다.</value>
+  </data>
+  <data name="AuditStatusName" xml:space="preserve">
+    <value>기록된 에이전트 작업 상태</value>
+  </data>
+  <data name="AuditTook" xml:space="preserve">
+    <value>소요 시간: {duration}</value>
+  </data>
+  <data name="AuditUnavailable" xml:space="preserve">
+    <value>기록된 작업을 일시적으로 사용할 수 없습니다.</value>
+  </data>
+  <data name="AuditVerifiedTarget" xml:space="preserve">
+    <value>확인된 대상</value>
+  </data>
+  <data name="AuthorYou" xml:space="preserve">
+    <value>나</value>
+  </data>
+  <data name="AuthorizationErrorAlreadyCompleted" xml:space="preserve">
+    <value>이미 완료된 작업을 반복했습니다</value>
+  </data>
+  <data name="AuthorizationErrorApprovalActorMismatch" xml:space="preserve">
+    <value>응답이 이 대화 외부에서 왔습니다</value>
+  </data>
+  <data name="AuthorizationErrorApprovalDenied" xml:space="preserve">
+    <value>사용자가 거부했습니다</value>
+  </data>
+  <data name="AuthorizationErrorApprovalExpired" xml:space="preserve">
+    <value>승인이 만료되었습니다</value>
+  </data>
+  <data name="AuthorizationErrorApprovalNotFound" xml:space="preserve">
+    <value>승인이 더 이상 대기 중이 아닙니다</value>
+  </data>
+  <data name="AuthorizationErrorAuditUnavailable" xml:space="preserve">
+    <value>Asura가 기록할 수 없었습니다</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationExpired" xml:space="preserve">
+    <value>권한이 만료되었습니다</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationMismatch" xml:space="preserve">
+    <value>허용된 후 작업이 변경되었습니다</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationNotFound" xml:space="preserve">
+    <value>권한을 더 이상 사용할 수 없습니다</value>
+  </data>
+  <data name="AuthorizationErrorCancelled" xml:space="preserve">
+    <value>취소되었습니다</value>
+  </data>
+  <data name="AuthorizationErrorCapacityExceeded" xml:space="preserve">
+    <value>대기 중인 작업이 너무 많습니다</value>
+  </data>
+  <data name="AuthorizationErrorDuplicateAction" xml:space="preserve">
+    <value>동일한 작업이 이미 요청되었습니다</value>
+  </data>
+  <data name="AuthorizationErrorInvalidRequest" xml:space="preserve">
+    <value>요청을 읽을 수 없었습니다</value>
+  </data>
+  <data name="AuthorizationErrorPolicyChanged" xml:space="preserve">
+    <value>실행 전에 에이전트 권한이 변경되었습니다</value>
+  </data>
+  <data name="AuthorizationErrorPolicyDenied" xml:space="preserve">
+    <value>에이전트 권한으로 허용되지 않습니다</value>
+  </data>
+  <data name="AuthorizationErrorRunActorMismatch" xml:space="preserve">
+    <value>요청이 다른 대화에서 왔습니다</value>
+  </data>
+  <data name="AuthorizationErrorRunAlreadyRegistered" xml:space="preserve">
+    <value>대화가 두 번 시작되었습니다</value>
+  </data>
+  <data name="AuthorizationErrorRunCancelled" xml:space="preserve">
+    <value>대화가 중지되었습니다</value>
+  </data>
+  <data name="AuthorizationErrorRunNotFound" xml:space="preserve">
+    <value>대화가 종료되었습니다</value>
+  </data>
+  <data name="AuthorizationErrorRunSuspended" xml:space="preserve">
+    <value>대화가 일시 중지되었습니다</value>
+  </data>
+  <data name="AuthorizationErrorTargetOutsideRunScope" xml:space="preserve">
+    <value>에이전트가 사용할 수 있는 범위를 벗어났습니다</value>
+  </data>
+  <data name="AuthorizationErrorUnknownTool" xml:space="preserve">
+    <value>에이전트가 Asura에 없는 도구를 요청했습니다</value>
+  </data>
+  <data name="AuthorizationErrorYoloConfirmationRequired" xml:space="preserve">
+    <value>전체 액세스가 확인되지 않았습니다</value>
+  </data>
+  <data name="AuthorizedByAutoPolicy" xml:space="preserve">
+    <value>자동으로 허용됨</value>
+  </data>
+  <data name="AuthorizedByHumanApproval" xml:space="preserve">
+    <value>사용자가 승인함</value>
+  </data>
+  <data name="AuthorizedByYoloPolicy" xml:space="preserve">
+    <value>전체 액세스로 허용됨</value>
+  </data>
+  <data name="BrowserToolsAvailableNotice" xml:space="preserve">
+    <value>브라우저 도구를 사용할 수 있습니다.</value>
+  </data>
+  <data name="CancelAction" xml:space="preserve">
+    <value>작업 취소</value>
+  </data>
+  <data name="CancelActionName" xml:space="preserve">
+    <value>AI 에이전트 · {action}</value>
+  </data>
+  <data name="CancelTerminalActionHelp" xml:space="preserve">
+    <value>현재 터미널 작업 취소</value>
+  </data>
+  <data name="CancelingAction" xml:space="preserve">
+    <value>작업 취소 중…</value>
+  </data>
+  <data name="CapabilityArtifactTransfer" xml:space="preserve">
+    <value>아티팩트 전송</value>
+  </data>
+  <data name="CapabilityBrowserData" xml:space="preserve">
+    <value>브라우저 데이터</value>
+  </data>
+  <data name="CapabilityBrowserDiagnostics" xml:space="preserve">
+    <value>브라우저 진단</value>
+  </data>
+  <data name="CapabilityBrowserInteraction" xml:space="preserve">
+    <value>브라우저 상호 작용</value>
+  </data>
+  <data name="CapabilityBrowserNavigation" xml:space="preserve">
+    <value>브라우저 탐색</value>
+  </data>
+  <data name="CapabilityBrowserScripting" xml:space="preserve">
+    <value>브라우저 스크립팅</value>
+  </data>
+  <data name="CapabilityCheck" xml:space="preserve">
+    <value>기능 확인</value>
+  </data>
+  <data name="CapabilityDatabaseRead" xml:space="preserve">
+    <value>데이터베이스 읽기</value>
+  </data>
+  <data name="CapabilityDatabaseWrite" xml:space="preserve">
+    <value>데이터베이스 쓰기</value>
+  </data>
+  <data name="CapabilityDescriptionArtifactTransfer" xml:space="preserve">
+    <value>승인된 브라우저 및 패널 간 아티팩트를 전송합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserData" xml:space="preserve">
+    <value>브라우저 페이지 상태를 읽습니다.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserDiagnostics" xml:space="preserve">
+    <value>브라우저 콘솔, 네트워크 및 승인된 DevTools 진단을 사용합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserInteraction" xml:space="preserve">
+    <value>페이지 컨트롤과 상호 작용합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserNavigation" xml:space="preserve">
+    <value>브라우저 패널을 탐색합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserScripting" xml:space="preserve">
+    <value>지정된 브라우저 문서에서 JavaScript를 실행합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseRead" xml:space="preserve">
+    <value>제한된 범위의 관계형 데이터베이스 및 Redis 데이터를 읽습니다.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseWrite" xml:space="preserve">
+    <value>관계형 데이터베이스 및 Redis 데이터를 수정합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopControl" xml:space="preserve">
+    <value>다른 앱을 열거나 포커스 전환, 종료 및 키 입력을 수행합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopData" xml:space="preserve">
+    <value>손쉬운 사용 기능을 통해 이 컴퓨터에 있는 다른 앱의 컨트롤을 읽습니다.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopInteraction" xml:space="preserve">
+    <value>포인터를 이동하지 않고 다른 앱의 컨트롤을 클릭하거나 입력 및 스크롤합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionDestructiveTerminalActions" xml:space="preserve">
+    <value>파괴적인 작업으로 분류된 터미널 작업을 실행합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionDocker" xml:space="preserve">
+    <value>Docker 워크로드 수명 주기를 관리합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionDockerData" xml:space="preserve">
+    <value>수명 주기 제어 없이 Docker 워크로드를 검사합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionEditFiles" xml:space="preserve">
+    <value>파일을 생성, 수정 및 삭제합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionGit" xml:space="preserve">
+    <value>Git 리포지토리를 변경합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionGitData" xml:space="preserve">
+    <value>Git 리포지토리를 변경하지 않고 검사합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesControl" xml:space="preserve">
+    <value>검토된 리소스 변경 사항을 드라이 런하고 커밋합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesData" xml:space="preserve">
+    <value>클러스터를 변경하지 않고 Kubernetes 리소스 및 제한된 로그를 읽습니다.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesExec" xml:space="preserve">
+    <value>명시적으로 열린 Pod 터미널에 입력을 보냅니다.</value>
+  </data>
+  <data name="CapabilityDescriptionMcpTools" xml:space="preserve">
+    <value>구성된 MCP 서버가 제공하는 도구를 사용합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessControl" xml:space="preserve">
+    <value>변경 도구를 사용할 수 있을 때 로컬 프로세스를 제어합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessData" xml:space="preserve">
+    <value>제한된 로컬 프로세스 정보를 읽습니다.</value>
+  </data>
+  <data name="CapabilityDescriptionReadFiles" xml:space="preserve">
+    <value>파일을 읽고 폴더 목록을 조회합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionRunCommands" xml:space="preserve">
+    <value>터미널 세션에 명령을 보냅니다.</value>
+  </data>
+  <data name="CapabilityDescriptionSearch" xml:space="preserve">
+    <value>파일 내용과 경로를 검색합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionSecretUse" xml:space="preserve">
+    <value>도구용으로 승인된 시크릿 참조를 확인합니다.</value>
+  </data>
+  <data name="CapabilityDescriptionSystemData" xml:space="preserve">
+    <value>로컬 시스템 집계 통계를 읽습니다.</value>
+  </data>
+  <data name="CapabilityDescriptionTerminalRead" xml:space="preserve">
+    <value>화면에 표시된 터미널 출력을 읽습니다.</value>
+  </data>
+  <data name="CapabilityDescriptionWebFetch" xml:space="preserve">
+    <value>인터넷 리소스를 검색하고 가져옵니다.</value>
+  </data>
+  <data name="CapabilityDescriptionWorkspaceLayout" xml:space="preserve">
+    <value>이 작업 공간에서 탭과 패널을 생성, 분할 및 닫습니다.</value>
+  </data>
+  <data name="CapabilityDesktopControl" xml:space="preserve">
+    <value>데스크톱 앱 제어</value>
+  </data>
+  <data name="CapabilityDesktopData" xml:space="preserve">
+    <value>데스크톱 앱 데이터</value>
+  </data>
+  <data name="CapabilityDesktopInteraction" xml:space="preserve">
+    <value>데스크톱 앱 상호 작용</value>
+  </data>
+  <data name="CapabilityDestructiveTerminalActions" xml:space="preserve">
+    <value>파괴적인 터미널 작업</value>
+  </data>
+  <data name="CapabilityDockerData" xml:space="preserve">
+    <value>Docker 데이터</value>
+  </data>
+  <data name="CapabilityEditFiles" xml:space="preserve">
+    <value>파일 편집</value>
+  </data>
+  <data name="CapabilityEnableAskButton" xml:space="preserve">
+    <value>이번 실행에서 '묻기' 활성화</value>
+  </data>
+  <data name="CapabilityEnableAskHelp" xml:space="preserve">
+    <value>작업을 승인하지 않고 현재 실행 동안 이 기능을 '끔'에서 '묻기'로 변경합니다</value>
+  </data>
+  <data name="CapabilityEnableAskName" xml:space="preserve">
+    <value>이번 실행에서 이 기능에 대해 '묻기' 활성화</value>
+  </data>
+  <data name="CapabilityGitData" xml:space="preserve">
+    <value>Git 데이터</value>
+  </data>
+  <data name="CapabilityGrantWarning" xml:space="preserve">
+    <value>'묻기'를 활성화해도 작업이 바로 승인되지는 않습니다. 각 터미널, 파일, 브라우저 또는 프로세스 작업에는 여전히 개별 승인이 필요합니다.</value>
+  </data>
+  <data name="CapabilityKeepOffButton" xml:space="preserve">
+    <value>끔 유지</value>
+  </data>
+  <data name="CapabilityKeepOffHelp" xml:space="preserve">
+    <value>이 요청 거절</value>
+  </data>
+  <data name="CapabilityKeepOffName" xml:space="preserve">
+    <value>이 AI 에이전트 기능을 '끔'으로 유지</value>
+  </data>
+  <data name="CapabilityKubernetesControl" xml:space="preserve">
+    <value>Kubernetes 변경</value>
+  </data>
+  <data name="CapabilityKubernetesData" xml:space="preserve">
+    <value>Kubernetes 데이터</value>
+  </data>
+  <data name="CapabilityKubernetesExec" xml:space="preserve">
+    <value>Kubernetes Pod 명령</value>
+  </data>
+  <data name="CapabilityMcpTools" xml:space="preserve">
+    <value>MCP 도구</value>
+  </data>
+  <data name="CapabilityProcessControl" xml:space="preserve">
+    <value>프로세스 제어</value>
+  </data>
+  <data name="CapabilityProcessData" xml:space="preserve">
+    <value>프로세스 데이터</value>
+  </data>
+  <data name="CapabilityReadFiles" xml:space="preserve">
+    <value>파일 읽기</value>
+  </data>
+  <data name="CapabilityRequestAllowsLabel" xml:space="preserve">
+    <value>요청 허용 대상:</value>
+  </data>
+  <data name="CapabilityRequestChange" xml:space="preserve">
+    <value>끔 → 묻기</value>
+  </data>
+  <data name="CapabilityRequestDetailsName" xml:space="preserve">
+    <value>요청 세부 정보</value>
+  </data>
+  <data name="CapabilityRequestExpires" xml:space="preserve">
+    <value>{time}에 만료</value>
+  </data>
+  <data name="CapabilityRequestHeading" xml:space="preserve">
+    <value>권한 요청</value>
+  </data>
+  <data name="CapabilityRequestName" xml:space="preserve">
+    <value>AI 에이전트 기능 요청 · {title} · 이번 실행에서 끔 → 묻기 · 대상 {target} · 만료 {time}</value>
+  </data>
+  <data name="CapabilityRunCommands" xml:space="preserve">
+    <value>명령 실행</value>
+  </data>
+  <data name="CapabilitySearch" xml:space="preserve">
+    <value>검색</value>
+  </data>
+  <data name="CapabilitySecretUse" xml:space="preserve">
+    <value>시크릿 사용</value>
+  </data>
+  <data name="CapabilitySystemData" xml:space="preserve">
+    <value>시스템 데이터</value>
+  </data>
+  <data name="CapabilityTerminalAccess" xml:space="preserve">
+    <value>터미널 액세스</value>
+  </data>
+  <data name="CapabilityTerminalRead" xml:space="preserve">
+    <value>터미널 읽기</value>
+  </data>
+  <data name="CapabilityWebFetch" xml:space="preserve">
+    <value>웹 검색 및 가져오기</value>
+  </data>
+  <data name="CapabilityWorkspaceLayout" xml:space="preserve">
+    <value>작업 공간 레이아웃</value>
+  </data>
+  <data name="CatalogPolicyProviderMissing" xml:space="preserve">
+    <value>에이전트 설정에는 존재하고 켜져 있는 AI 제공자가 필요합니다.</value>
+  </data>
+  <data name="CatalogProviderInUseDelete" xml:space="preserve">
+    <value>저장된 화면 또는 작업 공간의 에이전트에서 이 AI 제공자를 사용 중이므로 삭제할 수 없습니다.</value>
+  </data>
+  <data name="CatalogProviderInUseDisable" xml:space="preserve">
+    <value>저장된 화면 또는 작업 공간의 에이전트에서 이 AI 제공자를 사용 중이므로 끌 수 없습니다.</value>
+  </data>
+  <data name="CatalogProviderOrderTaken" xml:space="preserve">
+    <value>각 AI 제공자는 목록에서 고유한 위치를 가져야 합니다.</value>
+  </data>
+  <data name="ChatSecretPlaceholder" xml:space="preserve">
+    <value>&lt;시크릿&gt;</value>
+  </data>
+  <data name="ChooseProviderStatus" xml:space="preserve">
+    <value>제공자 선택</value>
+  </data>
+  <data name="ClearAgentSessionButton" xml:space="preserve">
+    <value>에이전트 세션 지우기</value>
+  </data>
+  <data name="ClearAgentSessionName" xml:space="preserve">
+    <value>에이전트 세션 지우기</value>
+  </data>
+  <data name="ClearFailedRunButton" xml:space="preserve">
+    <value>실패한 실행 지우기</value>
+  </data>
+  <data name="ClearFailedRunHelp" xml:space="preserve">
+    <value>메시지를 다시 보낼 수 있도록 이 실행을 지웁니다.</value>
+  </data>
+  <data name="ClearFailedRunName" xml:space="preserve">
+    <value>실패한 AI 에이전트 실행 지우기</value>
+  </data>
+  <data name="ClearWhileWorking" xml:space="preserve">
+    <value>에이전트가 작업 중일 때는 실행을 지울 수 없습니다. 먼저 중지하세요.</value>
+  </data>
+  <data name="CloseImagePreview" xml:space="preserve">
+    <value>이미지 미리 보기 닫기</value>
+  </data>
+  <data name="CompactContextName" xml:space="preserve">
+    <value>지금 대화 컨텍스트 압축</value>
+  </data>
+  <data name="CompactContextTooltip" xml:space="preserve">
+    <value>최신 턴과 채팅 기록을 유지하면서 이전 컨텍스트를 요약합니다</value>
+  </data>
+  <data name="CompactNowLabel" xml:space="preserve">
+    <value>지금 압축</value>
+  </data>
+  <data name="CompactUnavailableBusy" xml:space="preserve">
+    <value>에이전트가 이 실행을 완료한 후 압축할 수 있습니다.</value>
+  </data>
+  <data name="CompactUnavailableTooShort" xml:space="preserve">
+    <value>아직 압축할 만큼 대화 내용이 충분하지 않습니다.</value>
+  </data>
+  <data name="CompactingLabel" xml:space="preserve">
+    <value>압축 중…</value>
+  </data>
+  <data name="CompactionCanceled" xml:space="preserve">
+    <value>압축이 취소되었습니다.</value>
+  </data>
+  <data name="CompactionFailed" xml:space="preserve">
+    <value>Asura가 대화를 줄일 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="CompactionSummarizing" xml:space="preserve">
+    <value>이전 컨텍스트를 요약하는 중입니다. 채팅 기록은 그대로 유지됩니다.</value>
+  </data>
+  <data name="ConnectProviderBody" xml:space="preserve">
+    <value>AI 에이전트를 사용하려면 모델 제공자를 추가하세요.</value>
+  </data>
+  <data name="ConnectProviderHeading" xml:space="preserve">
+    <value>AI 제공자 연결</value>
+  </data>
+  <data name="ContextActiveWork" xml:space="preserve">
+    <value>진행 중인 작업</value>
+  </data>
+  <data name="ContextBrowserAvailable" xml:space="preserve">
+    <value>브라우저 도구 사용 가능</value>
+  </data>
+  <data name="ContextFilesRoot" xml:space="preserve">
+    <value>{profile} · 신뢰할 수 있는 루트 {root}</value>
+  </data>
+  <data name="ContextInspectorName" xml:space="preserve">
+    <value>에이전트 컨텍스트 검사 · {summary}</value>
+  </data>
+  <data name="ContextItemName" xml:space="preserve">
+    <value>{title}; 탭 {tab}; {state}; 정확한 식별자 {identity}; 컨텍스트 {context}; 작업 {operations}</value>
+  </data>
+  <data name="ContextNoFiles" xml:space="preserve">
+    <value>사용 가능한 파일 패널이 없습니다</value>
+  </data>
+  <data name="ContextNoOperations" xml:space="preserve">
+    <value>{kind} 패널 작업 없음</value>
+  </data>
+  <data name="ContextNotReported" xml:space="preserve">
+    <value>연결 및 작업 디렉터리가 보고되지 않음</value>
+  </data>
+  <data name="ContextOverBudget" xml:space="preserve">
+    <value>{used} 토큰 사용됨. 작업 예산은 {budget}입니다.</value>
+  </data>
+  <data name="ContextProcessesAvailable" xml:space="preserve">
+    <value>로컬 프로세스 사용 가능</value>
+  </data>
+  <data name="ContextStatisticsAvailable" xml:space="preserve">
+    <value>로컬 리소스 통계 사용 가능</value>
+  </data>
+  <data name="ContextUsage" xml:space="preserve">
+    <value>{used} / {budget} 토큰 사용됨. 이전 컨텍스트는 자동으로 압축됩니다.</value>
+  </data>
+  <data name="ContextUsageLocalBudget" xml:space="preserve">
+    <value>{used} / {budget} 토큰 사용됨 · 로컬 작업 예산(모델 제한 정보 없음). 이전 컨텍스트는 자동으로 압축됩니다.</value>
+  </data>
+  <data name="ContextWindowLabel" xml:space="preserve">
+    <value>컨텍스트 창</value>
+  </data>
+  <data name="ContextWindowName" xml:space="preserve">
+    <value>컨텍스트: {percent} 사용됨</value>
+  </data>
+  <data name="ConversationDamaged" xml:space="preserve">
+    <value>손상됨 — 열거나 내보낼 수 없음 · {updated}</value>
+  </data>
+  <data name="ConversationDeleteHelp" xml:space="preserve">
+    <value>이 대화를 삭제하려면 Delete 키를 누르세요.</value>
+  </data>
+  <data name="ConversationDeleted" xml:space="preserve">
+    <value>대화 및 감사 기록을 삭제했습니다.</value>
+  </data>
+  <data name="ConversationFilterName" xml:space="preserve">
+    <value>저장된 AI 대화 필터링</value>
+  </data>
+  <data name="ConversationFilterWatermark" xml:space="preserve">
+    <value>대화 필터링</value>
+  </data>
+  <data name="ConversationPartial" xml:space="preserve">
+    <value>일부 메타데이터 · {updated}</value>
+  </data>
+  <data name="ConversationProviderDisabled" xml:space="preserve">
+    <value>이 대화의 제공자가 더 이상 활성화되어 있지 않습니다. 계속하려면 다른 제공자를 선택하세요.</value>
+  </data>
+  <data name="ConversationTemporarilyUnavailable" xml:space="preserve">
+    <value>일시적으로 사용할 수 없음 · {updated}</value>
+  </data>
+  <data name="ConversationUnavailable" xml:space="preserve">
+    <value>사용할 수 없음 · {updated}</value>
+  </data>
+  <data name="ConversationsButtonName" xml:space="preserve">
+    <value>저장된 AI 대화 열기</value>
+  </data>
+  <data name="ConversationsEmpty" xml:space="preserve">
+    <value>저장된 대화가 아직 없습니다</value>
+  </data>
+  <data name="ConversationsNoMatches" xml:space="preserve">
+    <value>일치하는 대화 없음</value>
+  </data>
+  <data name="ConversationsTooltip" xml:space="preserve">
+    <value>대화</value>
+  </data>
+  <data name="CopyConversationFailed" xml:space="preserve">
+    <value>Asura가 대화를 복사할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="CopyMessageName" xml:space="preserve">
+    <value>이 메시지 복사</value>
+  </data>
+  <data name="CopyMessageTooltip" xml:space="preserve">
+    <value>메시지 복사</value>
+  </data>
+  <data name="CopyQuestionName" xml:space="preserve">
+    <value>질문 복사</value>
+  </data>
+  <data name="CopyRevealedContent" xml:space="preserve">
+    <value>표시된 내용 복사</value>
+  </data>
+  <data name="CopyYourAnswerName" xml:space="preserve">
+    <value>내 답변 복사</value>
+  </data>
+  <data name="CurrentModelStatus" xml:space="preserve">
+    <value>현재 모델</value>
+  </data>
+  <data name="DefaultPolicyCannotTurnOff" xml:space="preserve">
+    <value>기본 AI 설정은 끌 수 없습니다. 먼저 다른 기본값을 선택하세요.</value>
+  </data>
+  <data name="DefaultPolicyLoadBusy" xml:space="preserve">
+    <value>설정 저장소가 사용 중이어서 Asura가 기본 AI 설정을 읽을 수 없으므로 에이전트 기능이 꺼졌습니다. Asura를 다시 시작하거나 설정을 검토하고 저장하여 에이전트 기능을 다시 켜세요.</value>
+  </data>
+  <data name="DefaultPolicyLoadFailed" xml:space="preserve">
+    <value>저장된 기본 AI 설정을 Asura가 읽을 수 없어 에이전트 기능이 꺼졌습니다. 설정을 검토하고 저장하여 에이전트 기능을 다시 켜세요.</value>
+  </data>
+  <data name="DefaultPolicySaveBusy" xml:space="preserve">
+    <value>설정 저장소가 사용 중이어서 Asura가 기본 AI 설정을 저장할 수 없습니다. 잠시 후 다시 시도하세요.</value>
+  </data>
+  <data name="DefaultPolicySaveCanceled" xml:space="preserve">
+    <value>기본 AI 설정 저장이 취소되었습니다. 변경 내용은 그대로 유지되어 있으므로 유지하려면 다시 저장하세요.</value>
+  </data>
+  <data name="DefaultPolicySaveFailed" xml:space="preserve">
+    <value>Asura가 기본 AI 설정을 저장할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="DefaultPolicySaveRefused" xml:space="preserve">
+    <value>사용 가능한 AI 제공자를 선택하고 모델을 입력한 후 다시 저장하세요.</value>
+  </data>
+  <data name="DefaultPolicyStorageUnavailable" xml:space="preserve">
+    <value>기본 AI 구성 저장소를 사용할 수 없습니다.</value>
+  </data>
+  <data name="DeleteConversationButton" xml:space="preserve">
+    <value>대화 삭제…</value>
+  </data>
+  <data name="DeleteConversationFailed" xml:space="preserve">
+    <value>Asura가 저장된 대화를 삭제할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="DeleteConversationHelp" xml:space="preserve">
+    <value>확인 후 실패한 실행과 함께 저장된 대화를 삭제합니다.</value>
+  </data>
+  <data name="DeleteConversationWithFailedRunName" xml:space="preserve">
+    <value>실패한 실행과 함께 “{title}” 대화 삭제</value>
+  </data>
+  <data name="DesktopAccessAccessNotGranted" xml:space="preserve">
+    <value>접근 권한 없음</value>
+  </data>
+  <data name="DesktopAccessChecking" xml:space="preserve">
+    <value>확인 중…</value>
+  </data>
+  <data name="DesktopAccessCheckingDetail" xml:space="preserve">
+    <value>Asura가 시스템의 손쉬운 사용 설정을 읽고 있습니다.</value>
+  </data>
+  <data name="DesktopAccessGrantedDetail" xml:space="preserve">
+    <value>시스템에서 Asura가 다른 앱을 제어할 수 있도록 허용했습니다. 에이전트에는 '도구 권한' 아래의 데스크톱 앱 권한도 필요합니다.</value>
+  </data>
+  <data name="DesktopAccessHeading" xml:space="preserve">
+    <value>시스템 권한</value>
+  </data>
+  <data name="DesktopAccessInstructionsMac" xml:space="preserve">
+    <value>에이전트가 다른 앱을 사용해야 합니다. 시스템 설정 › 개인정보 보호 및 보안 › {list}에서 Asura를 켜세요. 켜지면 에이전트가 즉시 계속 진행합니다.</value>
+  </data>
+  <data name="DesktopAccessInstructionsOther" xml:space="preserve">
+    <value>에이전트가 다른 앱을 사용해야 하지만 시스템에서 아직 Asura의 다른 앱 제어를 허용하지 않습니다. 데스크톱의 접근성 지원을 켜면 사용 가능해지는 즉시 에이전트가 계속 진행합니다.</value>
+  </data>
+  <data name="DesktopAccessNotGrantedDetail" xml:space="preserve">
+    <value>시스템이 아직 Asura에 손쉬운 사용 접근 권한을 부여하지 않았습니다. 에이전트가 다른 앱이 필요할 때 권한을 요청합니다.</value>
+  </data>
+  <data name="DesktopAccessNotNowButton" xml:space="preserve">
+    <value>나중에</value>
+  </data>
+  <data name="DesktopAccessNotNowHelp" xml:space="preserve">
+    <value>대기를 중지하며, 에이전트에게 접근 권한이 부여되지 않았음을 알립니다</value>
+  </data>
+  <data name="DesktopAccessNotNowName" xml:space="preserve">
+    <value>지금은 Asura가 다른 앱을 제어하지 못하도록 함</value>
+  </data>
+  <data name="DesktopAccessOpenListName" xml:space="preserve">
+    <value>시스템 설정에서 {list} 열기</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsButton" xml:space="preserve">
+    <value>시스템 설정 열기</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsHelp" xml:space="preserve">
+    <value>Asura를 켤 수 있는 시스템 설정 목록을 엽니다</value>
+  </data>
+  <data name="DesktopAccessReassurance" xml:space="preserve">
+    <value>이를 통해 Asura가 다른 앱을 보고 사용할 수 있습니다. 무언가를 변경하는 작업 전에는 에이전트가 여전히 매번 확인을 요청합니다.</value>
+  </data>
+  <data name="DesktopAccessSettingsDidNotOpen" xml:space="preserve">
+    <value>시스템 설정이 열리지 않았습니다. 직접 열어 '개인정보 보호 및 보안'으로 이동하세요.</value>
+  </data>
+  <data name="DesktopAccessSettingsFailedDetail" xml:space="preserve">
+    <value>Asura가 시스템 설정을 열 수 없습니다. 직접 열어 개인정보 보호 및 보안 › {list}로 이동한 후 Asura를 켜세요.</value>
+  </data>
+  <data name="DesktopAccessTitle" xml:space="preserve">
+    <value>Asura가 다른 앱을 제어하도록 허용</value>
+  </data>
+  <data name="DesktopAccessTurnOnDetail" xml:space="preserve">
+    <value>시스템 설정의 개인정보 보호 및 보안 › {list}에서 Asura를 켜세요. 그때까지 에이전트는 다른 앱이 필요할 때마다 권한을 요청합니다.</value>
+  </data>
+  <data name="DesktopAccessUnavailableDetail" xml:space="preserve">
+    <value>이 Asura 버전은 이 컴퓨터에서 다른 앱을 제어할 수 없으므로 에이전트에 데스크톱 앱 도구가 제공되지 않습니다.</value>
+  </data>
+  <data name="DesktopAccessWaitingChip" xml:space="preserve">
+    <value>대기 중</value>
+  </data>
+  <data name="EnabledToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {활성화된 도구 없음} other {활성화된 도구 #개}}</value>
+  </data>
+  <data name="ExportHistoryTitle" xml:space="preserve">
+    <value>에이전트 기록 내보내기</value>
+  </data>
+  <data name="FailureHeadingGeneric" xml:space="preserve">
+    <value>응답 실패</value>
+  </data>
+  <data name="FailureHeadingModel" xml:space="preserve">
+    <value>{model}이(가) 응답할 수 없음</value>
+  </data>
+  <data name="FavoriteAddName" xml:space="preserve">
+    <value>즐겨찾기 모델에 {model} 추가</value>
+  </data>
+  <data name="FavoriteRemoveName" xml:space="preserve">
+    <value>즐겨찾기 모델에서 {model} 제거</value>
+  </data>
+  <data name="FavoriteSaveFailed" xml:space="preserve">
+    <value>Asura가 즐겨찾기 모델을 저장할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="FileAttachmentsUnavailable" xml:space="preserve">
+    <value>이 작업 공간에서는 파일 첨부를 사용할 수 없습니다.</value>
+  </data>
+  <data name="FileToolsScopeNotice" xml:space="preserve">
+    <value>파일 도구는 선택한 파일 패널에 열려 있는 폴더에만 접근할 수 있습니다.</value>
+  </data>
+  <data name="ForkConversationName" xml:space="preserve">
+    <value>이 메시지에서 대화 분기</value>
+  </data>
+  <data name="ForkConversationTooltip" xml:space="preserve">
+    <value>여기에서 대화 분기</value>
+  </data>
+  <data name="HideRevealedContentName" xml:space="preserve">
+    <value>표시된 내용 숨기기</value>
+  </data>
+  <data name="HistoryControlsCorrupt" xml:space="preserve">
+    <value>보관된 메타데이터가 손상되어 에이전트 기록 컨트롤을 사용할 수 없습니다.</value>
+  </data>
+  <data name="HistoryControlsUnavailable" xml:space="preserve">
+    <value>에이전트 기록 컨트롤을 일시적으로 사용할 수 없습니다.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>에이전트 기록 내보내기가 취소되었습니다.</value>
+  </data>
+  <data name="HistoryExportChooseFolder" xml:space="preserve">
+    <value>내보낼 폴더를 선택하세요.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Asura가 에이전트 기록을 내보내지 못했으며 임시 파일도 제거할 수 없었습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="HistoryExportFailedNoFile" xml:space="preserve">
+    <value>에이전트 기록 내보내기에 실패했습니다. 파일이 생성되지 않았습니다.</value>
+  </data>
+  <data name="HistoryExportFailedPreserved" xml:space="preserve">
+    <value>에이전트 기록 내보내기에 실패했습니다. 기존 파일은 변경되지 않았습니다.</value>
+  </data>
+  <data name="HistoryExportSaveFailed" xml:space="preserve">
+    <value>Asura가 에이전트 기록 파일을 저장할 수 없습니다. 다른 위치를 선택한 후 다시 시도하세요.</value>
+  </data>
+  <data name="HistoryExportStoppedCorrupt" xml:space="preserve">
+    <value>내보내기가 중지되었습니다: 보관된 감사 추적이 불완전하거나 손상되었습니다.</value>
+  </data>
+  <data name="HistoryExported" xml:space="preserve">
+    <value>{count, plural, other {메타데이터만 포함된 에이전트 실행 #건을 내보냈습니다.}}</value>
+  </data>
+  <data name="HistoryFileType" xml:space="preserve">
+    <value>Asura 에이전트 기록</value>
+  </data>
+  <data name="HistoryOperationActive" xml:space="preserve">
+    <value>다른 에이전트 기록 작업이 진행 중입니다.</value>
+  </data>
+  <data name="HistoryRetentionApplied" xml:space="preserve">
+    <value>보관 정책이 적용되어 이전 실행 기록이 제거되었습니다.</value>
+  </data>
+  <data name="HistoryRetentionBalanced" xml:space="preserve">
+    <value>균형</value>
+  </data>
+  <data name="HistoryRetentionCompact" xml:space="preserve">
+    <value>간소화</value>
+  </data>
+  <data name="HistoryRetentionConflict" xml:space="preserve">
+    <value>에이전트 기록 보관 설정이 다른 곳에서 변경되었습니다. 새로 고친 후 다시 시도하세요.</value>
+  </data>
+  <data name="HistoryRetentionCorrupt" xml:space="preserve">
+    <value>에이전트 기록 보관 설정이 손상되어 변경되지 않았습니다.</value>
+  </data>
+  <data name="HistoryRetentionDescription" xml:space="preserve">
+    <value>{runs, plural, other {실행 #건}} · {days, plural, other {#일}}</value>
+  </data>
+  <data name="HistoryRetentionEffect" xml:space="preserve">
+    <value>이 설정을 적용하면 {runs, plural, other {실행 #건}} 또는 {days, plural, other {#일}} 범위를 벗어나는 이전 저장 대화가 즉시 삭제됩니다. 현재 활성 실행은 보호됩니다.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>확장</value>
+  </data>
+  <data name="HistoryRetentionFailed" xml:space="preserve">
+    <value>Asura가 에이전트 기록 보관 기간을 변경할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="HistoryRetentionKeeping" xml:space="preserve">
+    <value>{days, plural, other {#일}} 동안 최대 {runs, plural, other {실행 #건}}을 보관합니다.</value>
+  </data>
+  <data name="ImageDefaultName" xml:space="preserve">
+    <value>이미지</value>
+  </data>
+  <data name="ImageFallback" xml:space="preserve">
+    <value>이미지 · {name}</value>
+  </data>
+  <data name="ImageLimit" xml:space="preserve">
+    <value>하나의 프롬프트에 이미지를 최대 4개까지 첨부할 수 있습니다.</value>
+  </data>
+  <data name="ImageLoading" xml:space="preserve">
+    <value>이미지 불러오는 중…</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>이미지 미리 보기를 사용할 수 없음</value>
+  </data>
+  <data name="ImagePreviewUnavailableNamed" xml:space="preserve">
+    <value>이미지 미리 보기를 사용할 수 없음 · {name}</value>
+  </data>
+  <data name="ImageSizeLimit" xml:space="preserve">
+    <value>하나의 프롬프트에 첨부된 이미지가 8 MiB 제한을 초과합니다.</value>
+  </data>
+  <data name="InputYieldWarning" xml:space="preserve">
+    <value>승인하면 이 한 번의 작업 동안 터미널 입력이 일시적으로 에이전트에 양보됩니다. 사용자의 다음 물리적 입력이 발생하면 즉시 회수됩니다.</value>
+  </data>
+  <data name="LocalMcpAccepting" xml:space="preserve">
+    <value>이 컴퓨터의 에이전트 연결을 수락하고 있습니다.</value>
+  </data>
+  <data name="LocalMcpActionFailed" xml:space="preserve">
+    <value>Asura가 작업을 완료할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="LocalMcpApplyPortName" xml:space="preserve">
+    <value>Asura MCP 서버 포트 적용 또는 다시 시도</value>
+  </data>
+  <data name="LocalMcpApplying" xml:space="preserve">
+    <value>MCP 설정 적용 중…</value>
+  </data>
+  <data name="LocalMcpApplyingDetail" xml:space="preserve">
+    <value>설정을 적용하는 중…</value>
+  </data>
+  <data name="LocalMcpCopyTokenButton" xml:space="preserve">
+    <value>토큰 복사</value>
+  </data>
+  <data name="LocalMcpCopyTokenName" xml:space="preserve">
+    <value>Asura MCP 인증 토큰 복사</value>
+  </data>
+  <data name="LocalMcpCopyUrlName" xml:space="preserve">
+    <value>Asura MCP 서버 URL 복사</value>
+  </data>
+  <data name="LocalMcpCopyUrlTooltip" xml:space="preserve">
+    <value>서버 URL 복사</value>
+  </data>
+  <data name="LocalMcpDescription" xml:space="preserve">
+    <value>이 컴퓨터의 에이전트가 MCP를 통해 Asura의 도구를 호출하도록 허용합니다. 작업 공간 권한 및 승인 요청은 계속 적용됩니다.</value>
+  </data>
+  <data name="LocalMcpErrorTitle" xml:space="preserve">
+    <value>MCP 서버 오류</value>
+  </data>
+  <data name="LocalMcpHeading" xml:space="preserve">
+    <value>다른 에이전트에서 Asura 사용</value>
+  </data>
+  <data name="LocalMcpListenFailed" xml:space="preserve">
+    <value>MCP 서버를 시작할 수 없습니다. 포트가 이미 사용 중이거나 토큰을 읽을 수 없을 수 있습니다. 다른 포트를 선택하거나 토큰을 교체한 후 다시 시도하세요.</value>
+  </data>
+  <data name="LocalMcpMessageName" xml:space="preserve">
+    <value>Asura MCP 서버 메시지</value>
+  </data>
+  <data name="LocalMcpNotListening" xml:space="preserve">
+    <value>수신 대기 중이 아닙니다. 이 컴퓨터의 에이전트가 Asura의 도구를 호출할 수 있도록 하려면 켜세요.</value>
+  </data>
+  <data name="LocalMcpPortDescription" xml:space="preserve">
+    <value>이 컴퓨터에서만 수신 대기합니다. 포트를 변경하면 서버가 다시 시작됩니다.</value>
+  </data>
+  <data name="LocalMcpPortInvalid" xml:space="preserve">
+    <value>1024에서 65535 사이의 포트를 입력하세요.</value>
+  </data>
+  <data name="LocalMcpPortName" xml:space="preserve">
+    <value>Asura MCP 서버 포트</value>
+  </data>
+  <data name="LocalMcpReplaceTokenButton" xml:space="preserve">
+    <value>토큰 교체</value>
+  </data>
+  <data name="LocalMcpReplaceTokenName" xml:space="preserve">
+    <value>Asura MCP 인증 토큰 교체</value>
+  </data>
+  <data name="LocalMcpRunningStatus" xml:space="preserve">
+    <value>실행 중 · 이 컴퓨터에서 연결 수락</value>
+  </data>
+  <data name="LocalMcpServerLabel" xml:space="preserve">
+    <value>MCP 서버</value>
+  </data>
+  <data name="LocalMcpSettingsNotApplied" xml:space="preserve">
+    <value>MCP 설정을 적용할 수 없습니다. 포트를 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="LocalMcpStartFailed" xml:space="preserve">
+    <value>MCP 서버를 시작할 수 없습니다. 설정을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="LocalMcpStateApplying" xml:space="preserve">
+    <value>적용 중</value>
+  </data>
+  <data name="LocalMcpStateRunning" xml:space="preserve">
+    <value>실행 중</value>
+  </data>
+  <data name="LocalMcpStatusName" xml:space="preserve">
+    <value>Asura MCP 서버 상태</value>
+  </data>
+  <data name="LocalMcpToggleName" xml:space="preserve">
+    <value>Asura MCP 서버 활성화</value>
+  </data>
+  <data name="LocalMcpTokenCopied" xml:space="preserve">
+    <value>토큰이 복사되었습니다. 에이전트의 MCP 인증 설정에 붙여넣으세요.</value>
+  </data>
+  <data name="LocalMcpTokenDescription" xml:space="preserve">
+    <value>각 요청과 함께 Bearer 토큰으로 전송됩니다. 토큰을 교체하면 새 토큰을 사용할 때까지 연결된 모든 에이전트의 연결이 끊어집니다.</value>
+  </data>
+  <data name="LocalMcpTokenLabel" xml:space="preserve">
+    <value>액세스 토큰</value>
+  </data>
+  <data name="LocalMcpTokenNotReplaced" xml:space="preserve">
+    <value>MCP 토큰을 교체할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="LocalMcpTokenReplaced" xml:space="preserve">
+    <value>토큰이 교체되었습니다. 에이전트를 다시 연결하려면 새 토큰을 복사하세요.</value>
+  </data>
+  <data name="LocalMcpUnavailable" xml:space="preserve">
+    <value>MCP 서버를 사용할 수 없습니다.</value>
+  </data>
+  <data name="LocalMcpUrlCopied" xml:space="preserve">
+    <value>서버 URL이 복사되었습니다.</value>
+  </data>
+  <data name="LocalMcpUrlDescription" xml:space="preserve">
+    <value>에이전트의 MCP 설정에서 Streamable HTTP를 선택하고 이 주소를 붙여넣으세요.</value>
+  </data>
+  <data name="LocalMcpUrlLabel" xml:space="preserve">
+    <value>서버 URL</value>
+  </data>
+  <data name="LocalMcpUrlName" xml:space="preserve">
+    <value>Asura MCP 서버 URL</value>
+  </data>
+  <data name="MacAccessibilityListName" xml:space="preserve">
+    <value>손쉬운 사용</value>
+  </data>
+  <data name="MacDeviceControlListName" xml:space="preserve">
+    <value>기기 제어 및 데이터 접근</value>
+  </data>
+  <data name="McpAddArgumentButton" xml:space="preserve">
+    <value>인수 추가</value>
+  </data>
+  <data name="McpAddArgumentName" xml:space="preserve">
+    <value>MCP 서버 인수 추가</value>
+  </data>
+  <data name="McpAddBindingButton" xml:space="preserve">
+    <value>바인딩 추가</value>
+  </data>
+  <data name="McpAddBindingName" xml:space="preserve">
+    <value>MCP 환경 변수 바인딩 추가</value>
+  </data>
+  <data name="McpAddHeaderButton" xml:space="preserve">
+    <value>헤더 추가</value>
+  </data>
+  <data name="McpAddHeaderName" xml:space="preserve">
+    <value>MCP HTTP 헤더 바인딩 추가</value>
+  </data>
+  <data name="McpAddToolButton" xml:space="preserve">
+    <value>도구 추가</value>
+  </data>
+  <data name="McpAddToolName" xml:space="preserve">
+    <value>활성화된 MCP 도구 추가</value>
+  </data>
+  <data name="McpArgumentLimit" xml:space="preserve">
+    <value>{maximum, plural, other {MCP 서버에는 인수를 최대 #개까지만 추가할 수 있습니다. 새 인수를 추가하려면 먼저 기존 인수를 제거하세요.}}</value>
+  </data>
+  <data name="McpArgumentName" xml:space="preserve">
+    <value>인수 {position, number}</value>
+  </data>
+  <data name="McpArgumentWatermark" xml:space="preserve">
+    <value>인수 하나 입력</value>
+  </data>
+  <data name="McpArgumentsHeading" xml:space="preserve">
+    <value>순서 지정 인수</value>
+  </data>
+  <data name="McpArgumentsInvalid" xml:space="preserve">
+    <value>서버가 도구의 인수를 거부했습니다.</value>
+  </data>
+  <data name="McpArgumentsNote" xml:space="preserve">
+    <value>각 행은 작성된 그대로 하나의 인수로 서버에 전달됩니다. 행이 셸 명령으로 결합되지는 않습니다.</value>
+  </data>
+  <data name="McpChangeAddLocal" xml:space="preserve">
+    <value>새 로컬 MCP 서버 프로세스 추가</value>
+  </data>
+  <data name="McpChangeAddRemote" xml:space="preserve">
+    <value>새 원격 Streamable HTTP MCP 서버 추가</value>
+  </data>
+  <data name="McpChangeArguments" xml:space="preserve">
+    <value>순서 지정 인수 목록 변경</value>
+  </data>
+  <data name="McpChangeEnable" xml:space="preserve">
+    <value>이 서버 활성화</value>
+  </data>
+  <data name="McpChangeEnableTool" xml:space="preserve">
+    <value>MCP 도구 “{tool}” 활성화</value>
+  </data>
+  <data name="McpChangeEnableTools" xml:space="preserve">
+    <value>{count, plural, other {추가 MCP 도구 #개 활성화}}</value>
+  </data>
+  <data name="McpChangeEndpoint" xml:space="preserve">
+    <value>원격 엔드포인트 변경</value>
+  </data>
+  <data name="McpChangeEnvironment" xml:space="preserve">
+    <value>저장된 자격 증명을 사용하는 환경 변수 변경</value>
+  </data>
+  <data name="McpChangeExecutable" xml:space="preserve">
+    <value>실행 파일 변경</value>
+  </data>
+  <data name="McpChangeHeaders" xml:space="preserve">
+    <value>저장된 자격 증명을 사용하는 HTTP 헤더 변경</value>
+  </data>
+  <data name="McpChangeRefused" xml:space="preserve">
+    <value>Asura가 MCP 서버를 변경할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="McpChangeTransport" xml:space="preserve">
+    <value>MCP 서버 전송 방식 변경</value>
+  </data>
+  <data name="McpChangeTrustImported" xml:space="preserve">
+    <value>가져온 이 서버 신뢰</value>
+  </data>
+  <data name="McpChangeWorkingDirectory" xml:space="preserve">
+    <value>작업 디렉터리 변경</value>
+  </data>
+  <data name="McpCleanupUncertain" xml:space="preserve">
+    <value>Asura가 서버 프로세스가 종료되었는지 확인할 수 없습니다. 다시 시도하기 전에 Asura를 재시작하세요.</value>
+  </data>
+  <data name="McpConfirmTrustBeforeSaving" xml:space="preserve">
+    <value>이 프로필을 저장하기 전에 신뢰할 수 있는 MCP 전송 세부 정보를 확인하세요.</value>
+  </data>
+  <data name="McpConnectedLoadedTools" xml:space="preserve">
+    <value>연결되었으며 도구를 불러왔습니다.</value>
+  </data>
+  <data name="McpCredentialAutomationName" xml:space="preserve">
+    <value>{binding} 저장된 자격 증명: {metadata}; {state}</value>
+  </data>
+  <data name="McpCredentialAvailable" xml:space="preserve">
+    <value>이 MCP 서버 프로필에서 사용 가능</value>
+  </data>
+  <data name="McpCredentialIdWatermark" xml:space="preserve">
+    <value>저장된 자격 증명 ID</value>
+  </data>
+  <data name="McpCredentialMetadataNotFound" xml:space="preserve">
+    <value>자격 증명 메타데이터를 찾을 수 없음</value>
+  </data>
+  <data name="McpCredentialMissing" xml:space="preserve">
+    <value>자격 증명 누락</value>
+  </data>
+  <data name="McpCredentialNotFound" xml:space="preserve">
+    <value>찾을 수 없음</value>
+  </data>
+  <data name="McpCredentialWrongScope" xml:space="preserve">
+    <value>범위가 올바르지 않음 · 이 MCP 서버 프로필에서 사용할 수 없음</value>
+  </data>
+  <data name="McpDegraded" xml:space="preserve">
+    <value>도구 호출에 실패했습니다. 서버는 계속 실행 중입니다.</value>
+  </data>
+  <data name="McpDiscoveryFailed" xml:space="preserve">
+    <value>서버를 시작하거나 도구를 불러오는 중 오류가 발생했습니다.</value>
+  </data>
+  <data name="McpEditTitle" xml:space="preserve">
+    <value>MCP 서버 편집</value>
+  </data>
+  <data name="McpEditorCancelName" xml:space="preserve">
+    <value>MCP 서버 변경 사항 취소</value>
+  </data>
+  <data name="McpEditorErrorsName" xml:space="preserve">
+    <value>MCP 서버 유효성 검사 오류</value>
+  </data>
+  <data name="McpEditorFooterHint" xml:space="preserve">
+    <value>서버 설정과 저장된 자격 증명은 별도로 관리됩니다.</value>
+  </data>
+  <data name="McpEditorReviewAndSaveButton" xml:space="preserve">
+    <value>검토 후 저장…</value>
+  </data>
+  <data name="McpEditorReviewAndSaveName" xml:space="preserve">
+    <value>MCP 서버 검토 및 저장</value>
+  </data>
+  <data name="McpEmptyArgument" xml:space="preserve">
+    <value>(빈 인수)</value>
+  </data>
+  <data name="McpEnableCheckBox" xml:space="preserve">
+    <value>이 서버 활성화</value>
+  </data>
+  <data name="McpEnabledToolsHeading" xml:space="preserve">
+    <value>활성화된 도구</value>
+  </data>
+  <data name="McpEnabledToolsMatched" xml:space="preserve">
+    <value>{count, plural, =0 {일치하는 활성화된 도구가 없습니다.} other {활성화된 도구 #개가 일치합니다.}}</value>
+  </data>
+  <data name="McpEnabledToolsNote" xml:space="preserve">
+    <value>에이전트에게는 여기에 대소문자까지 정확히 일치하도록 지정된 도구만 제공됩니다.</value>
+  </data>
+  <data name="McpEndpointFieldName" xml:space="preserve">
+    <value>MCP Streamable HTTP 엔드포인트</value>
+  </data>
+  <data name="McpEndpointHint" xml:space="preserve">
+    <value>HTTPS를 사용하세요. 일반 텍스트 HTTP는 localhost 또는 정확한 루프백 IP 주소에만 허용됩니다.</value>
+  </data>
+  <data name="McpEndpointLabel" xml:space="preserve">
+    <value>Streamable HTTP 엔드포인트</value>
+  </data>
+  <data name="McpEndpointNotAbsolute" xml:space="preserve">
+    <value>Streamable HTTP 엔드포인트는 절대 HTTPS URI여야 합니다.</value>
+  </data>
+  <data name="McpEndpointNotHttps" xml:space="preserve">
+    <value>Streamable HTTP 엔드포인트는 HTTPS를 사용해야 합니다. 일반 텍스트 HTTP는 정확한 루프백 호스트에만 허용됩니다.</value>
+  </data>
+  <data name="McpEndpointRequired" xml:space="preserve">
+    <value>Streamable HTTP 엔드포인트는 필수입니다.</value>
+  </data>
+  <data name="McpEnvironmentCredentialHelp" xml:space="preserve">
+    <value>저장된 자격 증명을 선택하세요. 비밀 값을 직접 입력하지 마세요.</value>
+  </data>
+  <data name="McpEnvironmentHeading" xml:space="preserve">
+    <value>환경 바인딩</value>
+  </data>
+  <data name="McpEnvironmentLimit" xml:space="preserve">
+    <value>{maximum, plural, other {MCP 서버의 환경 바인딩은 #개를 초과할 수 없습니다. 새 항목을 추가하려면 기존 항목을 하나 제거하세요.}}</value>
+  </data>
+  <data name="McpEnvironmentNameField" xml:space="preserve">
+    <value>환경 바인딩 {position, number} 변수 이름</value>
+  </data>
+  <data name="McpEnvironmentNameRequired" xml:space="preserve">
+    <value>환경 변수 이름은 필수입니다.</value>
+  </data>
+  <data name="McpEnvironmentNote" xml:space="preserve">
+    <value>환경 변수 이름과 사용할 저장된 자격 증명을 선택하세요.</value>
+  </data>
+  <data name="McpEnvironmentReferenceField" xml:space="preserve">
+    <value>환경 바인딩 {position, number} 비밀 참조</value>
+  </data>
+  <data name="McpEnvironmentReferenceRequired" xml:space="preserve">
+    <value>환경 비밀 참조는 필수입니다.</value>
+  </data>
+  <data name="McpEnvironmentRemove" xml:space="preserve">
+    <value>환경 바인딩 {position, number} 제거</value>
+  </data>
+  <data name="McpEnvironmentVariableNamePlaceholder" xml:space="preserve">
+    <value>VARIABLE_NAME</value>
+  </data>
+  <data name="McpExecutableFieldName" xml:space="preserve">
+    <value>MCP 서버 실행 파일 경로</value>
+  </data>
+  <data name="McpExecutableHint" xml:space="preserve">
+    <value>정규화된 실행 파일 경로 하나를 입력하세요. Asura가 이를 직접 실행하며, 이 필드는 셸 명령이 아닙니다.</value>
+  </data>
+  <data name="McpExecutableLabel" xml:space="preserve">
+    <value>실행 파일</value>
+  </data>
+  <data name="McpExecutableNotFullPath" xml:space="preserve">
+    <value>실행 파일은 정규화된 로컬 경로여야 합니다.</value>
+  </data>
+  <data name="McpExecutableRequired" xml:space="preserve">
+    <value>실행 파일은 필수입니다.</value>
+  </data>
+  <data name="McpExecutableWatermark" xml:space="preserve">
+    <value>/absolute/path/to/server</value>
+  </data>
+  <data name="McpHeaderCredentialHelp" xml:space="preserve">
+    <value>저장된 자격 증명을 선택하세요. HTTP 헤더 값을 직접 입력하지 마세요.</value>
+  </data>
+  <data name="McpHeaderLimit" xml:space="preserve">
+    <value>{maximum, plural, other {MCP 서버의 HTTP 헤더 바인딩은 #개를 초과할 수 없습니다. 새 항목을 추가하려면 기존 항목을 하나 제거하세요.}}</value>
+  </data>
+  <data name="McpHeaderNameField" xml:space="preserve">
+    <value>HTTP 헤더 바인딩 {position, number} 이름</value>
+  </data>
+  <data name="McpHeaderNameRequired" xml:space="preserve">
+    <value>HTTP 헤더 이름은 필수입니다.</value>
+  </data>
+  <data name="McpHeaderReferenceField" xml:space="preserve">
+    <value>HTTP 헤더 바인딩 {position, number} 비밀 참조</value>
+  </data>
+  <data name="McpHeaderReferenceRequired" xml:space="preserve">
+    <value>HTTP 헤더 비밀 참조는 필수입니다.</value>
+  </data>
+  <data name="McpHeaderRemove" xml:space="preserve">
+    <value>HTTP 헤더 바인딩 {position, number} 제거</value>
+  </data>
+  <data name="McpHeadersHeading" xml:space="preserve">
+    <value>비밀 HTTP 헤더</value>
+  </data>
+  <data name="McpHeadersNote" xml:space="preserve">
+    <value>HTTP 헤더 이름과 사용할 저장된 자격 증명을 선택하세요.</value>
+  </data>
+  <data name="McpLaunchFailed" xml:space="preserve">
+    <value>서버를 시작할 수 없습니다. 명령과 인수를 확인하세요.</value>
+  </data>
+  <data name="McpLaunchPathInvalid" xml:space="preserve">
+    <value>서버의 명령과 작업 폴더는 전체 경로여야 합니다.</value>
+  </data>
+  <data name="McpLimitExceeded" xml:space="preserve">
+    <value>서버가 Asura에서 설정한 응답 제한을 초과했습니다.</value>
+  </data>
+  <data name="McpMessageInvalid" xml:space="preserve">
+    <value>서버가 Asura에서 읽을 수 없는 응답을 보냈습니다.</value>
+  </data>
+  <data name="McpMessageTooLarge" xml:space="preserve">
+    <value>서버가 Asura에서 허용하는 크기보다 큰 응답을 보냈습니다.</value>
+  </data>
+  <data name="McpMoveArgumentDownTooltip" xml:space="preserve">
+    <value>인수를 아래로 이동</value>
+  </data>
+  <data name="McpMoveArgumentUpTooltip" xml:space="preserve">
+    <value>인수를 위로 이동</value>
+  </data>
+  <data name="McpMoveRowDownName" xml:space="preserve">
+    <value>{row} 아래로 이동</value>
+  </data>
+  <data name="McpMoveRowUpName" xml:space="preserve">
+    <value>{row} 위로 이동</value>
+  </data>
+  <data name="McpNameFieldName" xml:space="preserve">
+    <value>MCP 서버 이름</value>
+  </data>
+  <data name="McpNameRequired" xml:space="preserve">
+    <value>서버 이름은 필수입니다.</value>
+  </data>
+  <data name="McpNameWatermark" xml:space="preserve">
+    <value>로컬 도구</value>
+  </data>
+  <data name="McpNetworkKillSwitch" xml:space="preserve">
+    <value>작업 공간의 네트워크 킬 스위치가 서버를 차단하고 있습니다.</value>
+  </data>
+  <data name="McpNewTitle" xml:space="preserve">
+    <value>새 MCP 서버</value>
+  </data>
+  <data name="McpProfileNotFound" xml:space="preserve">
+    <value>이 서버가 제거되었습니다.</value>
+  </data>
+  <data name="McpProfileRevisionMismatch" xml:space="preserve">
+    <value>테스트하는 동안 서버 설정이 변경되었습니다. 다시 테스트하세요.</value>
+  </data>
+  <data name="McpProgramFolder" xml:space="preserve">
+    <value>프로그램 폴더</value>
+  </data>
+  <data name="McpProtocolUnsupported" xml:space="preserve">
+    <value>서버가 Asura에서 지원하지 않는 MCP 버전을 사용합니다.</value>
+  </data>
+  <data name="McpRemoteError" xml:space="preserve">
+    <value>서버에서 오류를 보고했습니다.</value>
+  </data>
+  <data name="McpRemoveArgumentTooltip" xml:space="preserve">
+    <value>인수 제거</value>
+  </data>
+  <data name="McpRemoveBindingTooltip" xml:space="preserve">
+    <value>환경 바인딩 제거</value>
+  </data>
+  <data name="McpRemoveHeaderTooltip" xml:space="preserve">
+    <value>HTTP 헤더 바인딩 제거</value>
+  </data>
+  <data name="McpRemoveRowName" xml:space="preserve">
+    <value>{row} 제거</value>
+  </data>
+  <data name="McpRemoveToolTooltip" xml:space="preserve">
+    <value>활성화된 도구 제거</value>
+  </data>
+  <data name="McpRequestCanceled" xml:space="preserve">
+    <value>요청이 취소되었습니다.</value>
+  </data>
+  <data name="McpRunningForAgentRun" xml:space="preserve">
+    <value>에이전트 실행을 위해 실행 중입니다.</value>
+  </data>
+  <data name="McpSaveRefused" xml:space="preserve">
+    <value>이 설정으로는 MCP 서버를 저장할 수 없습니다. 각 값을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="McpSecretInvalid" xml:space="preserve">
+    <value>이 서버가 사용하는 자격 증명이 전송 가능한 형식이 아닙니다.</value>
+  </data>
+  <data name="McpSecretLimitExceeded" xml:space="preserve">
+    <value>이 서버의 자격 증명이 너무 커서 전송할 수 없습니다.</value>
+  </data>
+  <data name="McpSecretUnavailable" xml:space="preserve">
+    <value>이 서버가 사용하는 자격 증명을 사용할 수 없습니다.</value>
+  </data>
+  <data name="McpServerDisabled" xml:space="preserve">
+    <value>이 서버는 에이전트 실행에서 꺼져 있습니다.</value>
+  </data>
+  <data name="McpServerExited" xml:space="preserve">
+    <value>서버가 예기치 않게 종료되었습니다.</value>
+  </data>
+  <data name="McpServerFailed" xml:space="preserve">
+    <value>서버가 작동을 멈췄습니다. 다시 테스트하세요.</value>
+  </data>
+  <data name="McpServerNoLongerExists" xml:space="preserve">
+    <value>해당 MCP 서버가 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="McpServerPickerTitle" xml:space="preserve">
+    <value>MCP 서버 선택</value>
+  </data>
+  <data name="McpServerStillRunning" xml:space="preserve">
+    <value>서버가 계속 실행 중입니다.</value>
+  </data>
+  <data name="McpServerStopped" xml:space="preserve">
+    <value>서버가 중지되었습니다.</value>
+  </data>
+  <data name="McpServerStoppedWithErrors" xml:space="preserve">
+    <value>서버가 오류 출력을 기록한 후 중지되었습니다.</value>
+  </data>
+  <data name="McpStartingForAgentRun" xml:space="preserve">
+    <value>에이전트 실행을 위해 서버를 시작하는 중…</value>
+  </data>
+  <data name="McpStartingServer" xml:space="preserve">
+    <value>서버를 시작하는 중…</value>
+  </data>
+  <data name="McpTestCanceled" xml:space="preserve">
+    <value>테스트가 취소되었습니다.</value>
+  </data>
+  <data name="McpTestTimedOut" xml:space="preserve">
+    <value>서버가 제한 시간 내에 도구를 불러오지 못했습니다.</value>
+  </data>
+  <data name="McpTestUnfinished" xml:space="preserve">
+    <value>테스트가 완료되지 않았습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="McpTestingConnection" xml:space="preserve">
+    <value>연결을 테스트하고 도구를 불러오는 중…</value>
+  </data>
+  <data name="McpToolCallFailed" xml:space="preserve">
+    <value>도구 호출에 실패했습니다.</value>
+  </data>
+  <data name="McpToolCapacityExceeded" xml:space="preserve">
+    <value>한 번의 실행에 너무 많은 도구가 활성화되어 있습니다. 일부를 끄세요.</value>
+  </data>
+  <data name="McpToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {도구 없음} other {도구 #개}}</value>
+  </data>
+  <data name="McpToolLimit" xml:space="preserve">
+    <value>{maximum, plural, other {MCP 서버의 활성화된 도구는 #개를 초과할 수 없습니다. 새 도구를 추가하려면 기존 도구를 하나 제거하세요.}}</value>
+  </data>
+  <data name="McpToolNameField" xml:space="preserve">
+    <value>활성화된 MCP 도구 {position, number} 이름</value>
+  </data>
+  <data name="McpToolNamePlaceholder" xml:space="preserve">
+    <value>exact.tool.name</value>
+  </data>
+  <data name="McpToolNameRequired" xml:space="preserve">
+    <value>활성화된 도구 이름은 필수입니다.</value>
+  </data>
+  <data name="McpToolOutcomeUnknown" xml:space="preserve">
+    <value>Asura에서 마지막 도구 호출이 완료되었는지 확인할 수 없습니다.</value>
+  </data>
+  <data name="McpToolRemove" xml:space="preserve">
+    <value>활성화된 MCP 도구 {position, number} 제거</value>
+  </data>
+  <data name="McpToolsChanged" xml:space="preserve">
+    <value>서버의 도구가 변경되었습니다. 검토하려면 서버를 다시 테스트하세요.</value>
+  </data>
+  <data name="McpToolsUnsupported" xml:space="preserve">
+    <value>서버가 도구를 제공하지 않습니다.</value>
+  </data>
+  <data name="McpTransportClosed" xml:space="preserve">
+    <value>서버와의 연결이 끊어졌습니다.</value>
+  </data>
+  <data name="McpTransportComboName" xml:space="preserve">
+    <value>MCP 서버 전송 방식</value>
+  </data>
+  <data name="McpTransportHint" xml:space="preserve">
+    <value>직접 실행되는 로컬 프로세스 또는 원격 Streamable HTTP 엔드포인트 하나를 선택하세요.</value>
+  </data>
+  <data name="McpTransportHttp" xml:space="preserve">
+    <value>원격 서버(Streamable HTTP)</value>
+  </data>
+  <data name="McpTransportHttpDetail" xml:space="preserve">
+    <value>HTTPS 엔드포인트 하나에 연결합니다. 일반 텍스트는 루프백으로 제한됩니다.</value>
+  </data>
+  <data name="McpTransportLabel" xml:space="preserve">
+    <value>전송 방식</value>
+  </data>
+  <data name="McpTransportSecurityLocal" xml:space="preserve">
+    <value>로컬 프로세스</value>
+  </data>
+  <data name="McpTransportSecurityPlaintext" xml:space="preserve">
+    <value>일반 텍스트 루프백 · 명시적 승인됨</value>
+  </data>
+  <data name="McpTransportSecurityTls" xml:space="preserve">
+    <value>HTTPS · TLS 필수</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>로컬 프로세스(stdio)</value>
+  </data>
+  <data name="McpTransportStdioDetail" xml:space="preserve">
+    <value>정규화된 실행 파일 하나를 직접 실행합니다.</value>
+  </data>
+  <data name="McpTransportUnsupported" xml:space="preserve">
+    <value>Asura는 이러한 종류의 서버에 연결할 수 없습니다.</value>
+  </data>
+  <data name="McpTrustAcknowledgeHelp" xml:space="preserve">
+    <value>이 MCP 서버 변경 사항을 저장하기 전에 필요합니다</value>
+  </data>
+  <data name="McpTrustAcknowledgeName" xml:space="preserve">
+    <value>이 MCP 서버, 자격 증명 및 활성화된 도구를 검토했습니다</value>
+  </data>
+  <data name="McpTrustAcknowledgeText" xml:space="preserve">
+    <value>이 서버, 자격 증명 및 활성화된 도구를 검토했습니다.</value>
+  </data>
+  <data name="McpTrustBeforeTesting" xml:space="preserve">
+    <value>테스트하기 전에 이 서버를 신뢰하세요.</value>
+  </data>
+  <data name="McpTrustBeforeUsing" xml:space="preserve">
+    <value>사용하기 전에 이 서버를 신뢰하세요.</value>
+  </data>
+  <data name="McpTrustCancelName" xml:space="preserve">
+    <value>MCP 신뢰 확인 취소</value>
+  </data>
+  <data name="McpTrustChangesHeading" xml:space="preserve">
+    <value>변경 사항</value>
+  </data>
+  <data name="McpTrustCredentialReference" xml:space="preserve">
+    <value>자격 증명 · {reference}</value>
+  </data>
+  <data name="McpTrustCredentialValuesHidden" xml:space="preserve">
+    <value>자격 증명 값은 절대 표시되지 않습니다.</value>
+  </data>
+  <data name="McpTrustDirectLaunch" xml:space="preserve">
+    <value>직접 실행</value>
+  </data>
+  <data name="McpTrustEndpointLabel" xml:space="preserve">
+    <value>엔드포인트</value>
+  </data>
+  <data name="McpTrustEndpointName" xml:space="preserve">
+    <value>신뢰할 수 있는 MCP Streamable HTTP 엔드포인트</value>
+  </data>
+  <data name="McpTrustEnvironmentCredentials" xml:space="preserve">
+    <value>환경 자격 증명</value>
+  </data>
+  <data name="McpTrustExecutableName" xml:space="preserve">
+    <value>신뢰할 수 있는 MCP 실행 파일</value>
+  </data>
+  <data name="McpTrustHeaderCredentials" xml:space="preserve">
+    <value>HTTP 헤더 자격 증명</value>
+  </data>
+  <data name="McpTrustHeaderValuesHidden" xml:space="preserve">
+    <value>헤더 값은 절대 표시되지 않습니다.</value>
+  </data>
+  <data name="McpTrustLocalFootnote" xml:space="preserve">
+    <value>허용하기 전에 실행 파일, 인수 및 변수 이름을 검토하세요.</value>
+  </data>
+  <data name="McpTrustLocalText" xml:space="preserve">
+    <value>Asura가 이 실행 파일을 실행하고 선택한 환경 변수를 전달합니다.</value>
+  </data>
+  <data name="McpTrustLocalTitle" xml:space="preserve">
+    <value>로컬 서버 실행</value>
+  </data>
+  <data name="McpTrustNoArguments" xml:space="preserve">
+    <value>인수 없음</value>
+  </data>
+  <data name="McpTrustNoEnvironmentBindings" xml:space="preserve">
+    <value>환경 바인딩 없음</value>
+  </data>
+  <data name="McpTrustNoHeaders" xml:space="preserve">
+    <value>비밀 HTTP 헤더 없음</value>
+  </data>
+  <data name="McpTrustNoToolsEnabled" xml:space="preserve">
+    <value>활성화된 도구 없음</value>
+  </data>
+  <data name="McpTrustRemoteEndpoint" xml:space="preserve">
+    <value>원격 엔드포인트</value>
+  </data>
+  <data name="McpTrustRemoteFootnote" xml:space="preserve">
+    <value>허용하기 전에 주소와 헤더 이름을 검토하세요.</value>
+  </data>
+  <data name="McpTrustRemoteText" xml:space="preserve">
+    <value>Asura가 이 주소에 연결하고 선택한 HTTP 헤더를 전송합니다.</value>
+  </data>
+  <data name="McpTrustRemoteTitle" xml:space="preserve">
+    <value>원격 서버에 연결</value>
+  </data>
+  <data name="McpTrustSaveButton" xml:space="preserve">
+    <value>신뢰하고 저장</value>
+  </data>
+  <data name="McpTrustSaveName" xml:space="preserve">
+    <value>MCP 서버 변경 사항 신뢰 및 저장</value>
+  </data>
+  <data name="McpTrustSubtitle" xml:space="preserve">
+    <value>저장하기 전에 “{server}”의 변경 사항을 검토하세요.</value>
+  </data>
+  <data name="McpTrustTitle" xml:space="preserve">
+    <value>이 MCP 서버 변경 사항을 신뢰하시겠습니까?</value>
+  </data>
+  <data name="McpTrustTransportSecurityLabel" xml:space="preserve">
+    <value>전송 보안</value>
+  </data>
+  <data name="McpTrustTransportSecurityName" xml:space="preserve">
+    <value>신뢰할 수 있는 MCP 전송 보안</value>
+  </data>
+  <data name="McpTrustWorkingDirectoryName" xml:space="preserve">
+    <value>신뢰할 수 있는 MCP 작업 디렉터리</value>
+  </data>
+  <data name="McpWorkingDirectoryFieldName" xml:space="preserve">
+    <value>MCP 서버 작업 디렉터리</value>
+  </data>
+  <data name="McpWorkingDirectoryLabel" xml:space="preserve">
+    <value>작업 디렉터리</value>
+  </data>
+  <data name="McpWorkingDirectoryNotFullPath" xml:space="preserve">
+    <value>작업 디렉터리를 이 컴퓨터의 전체 경로로 입력하세요.</value>
+  </data>
+  <data name="McpWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>작업 디렉터리 선택</value>
+  </data>
+  <data name="McpWorkingDirectoryRequired" xml:space="preserve">
+    <value>작업 디렉터리는 필수입니다.</value>
+  </data>
+  <data name="McpWorkingDirectoryWatermark" xml:space="preserve">
+    <value>선택적 절대 경로</value>
+  </data>
+  <data name="McpWorkspaceRouteUnavailable" xml:space="preserve">
+    <value>서버가 작업 공간 환경에 연결할 수 없습니다.</value>
+  </data>
+  <data name="MessageFiles" xml:space="preserve">
+    <value>파일 · {files}</value>
+  </data>
+  <data name="ModelFilterName" xml:space="preserve">
+    <value>사용 가능한 AI 모델 필터링</value>
+  </data>
+  <data name="ModelFilterWatermark" xml:space="preserve">
+    <value>모델 필터링</value>
+  </data>
+  <data name="ModelListName" xml:space="preserve">
+    <value>모델</value>
+  </data>
+  <data name="ModelPickerButtonName" xml:space="preserve">
+    <value>AI 공급자 및 모델 선택</value>
+  </data>
+  <data name="ModelRowCurrentName" xml:space="preserve">
+    <value>{model}, {provider}, 현재 모델</value>
+  </data>
+  <data name="ModelUnavailable" xml:space="preserve">
+    <value>모델을 사용할 수 없음</value>
+  </data>
+  <data name="ModelsAvailable" xml:space="preserve">
+    <value>{count, plural, other {모델 #개를 사용할 수 있습니다.}}</value>
+  </data>
+  <data name="ModelsNoMatches" xml:space="preserve">
+    <value>일치하는 모델 없음</value>
+  </data>
+  <data name="NewConversationButton" xml:space="preserve">
+    <value>새 대화</value>
+  </data>
+  <data name="NewConversationButtonName" xml:space="preserve">
+    <value>새 AI 대화 시작</value>
+  </data>
+  <data name="NewConversationWhileWorking" xml:space="preserve">
+    <value>에이전트가 작업 중일 때는 새 대화를 시작할 수 없습니다. 먼저 작업을 중지하세요.</value>
+  </data>
+  <data name="NoModel" xml:space="preserve">
+    <value>모델 없음</value>
+  </data>
+  <data name="NoPanelSelected" xml:space="preserve">
+    <value>선택된 패널 없음</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>보고되지 않음</value>
+  </data>
+  <data name="OpenConversationFailed" xml:space="preserve">
+    <value>저장된 대화를 열 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="OpenConversationName" xml:space="preserve">
+    <value>{title} 대화 열기</value>
+  </data>
+  <data name="OpenImagePreviewName" xml:space="preserve">
+    <value>{name} 이미지 미리 보기 열기</value>
+  </data>
+  <data name="PastedImageTooBig" xml:space="preserve">
+    <value>붙여넣은 이미지가 4 MiB를 초과합니다. 크기를 조정하거나 파일로 첨부하세요.</value>
+  </data>
+  <data name="PastedImageTooLarge" xml:space="preserve">
+    <value>붙여넣은 이미지가 너무 큽니다. 크기를 조정한 후 다시 붙여넣으세요.</value>
+  </data>
+  <data name="PendingCapabilityNotice" xml:space="preserve">
+    <value>전송 시 선택한 패널 범위를 기준으로 기능이 확인됩니다.</value>
+  </data>
+  <data name="PendingImagesCount" xml:space="preserve">
+    <value>{count, plural, other {이미지 #개 첨부됨}}</value>
+  </data>
+  <data name="PermissionAsk" xml:space="preserve">
+    <value>묻기</value>
+  </data>
+  <data name="PermissionAuto" xml:space="preserve">
+    <value>자동</value>
+  </data>
+  <data name="PermissionOff" xml:space="preserve">
+    <value>끔</value>
+  </data>
+  <data name="PersistenceConversationNotSaved" xml:space="preserve">
+    <value>대화가 저장되지 않음</value>
+  </data>
+  <data name="PersistenceHiddenNotSaved" xml:space="preserve">
+    <value>숨겨진 콘텐츠가 저장되지 않음</value>
+  </data>
+  <data name="PinAgentPanelName" xml:space="preserve">
+    <value>AI 에이전트 패널 고정 또는 고정 해제</value>
+  </data>
+  <data name="PlaceAnotherWindow" xml:space="preserve">
+    <value>다른 창</value>
+  </data>
+  <data name="PlacePanel" xml:space="preserve">
+    <value>패널</value>
+  </data>
+  <data name="PlacePanels" xml:space="preserve">
+    <value>패널</value>
+  </data>
+  <data name="PlaceTab" xml:space="preserve">
+    <value>탭</value>
+  </data>
+  <data name="PlaceThisWindow" xml:space="preserve">
+    <value>현재 창</value>
+  </data>
+  <data name="PlaceUntitledPanel" xml:space="preserve">
+    <value>제목 없는 패널</value>
+  </data>
+  <data name="PlaceWindow" xml:space="preserve">
+    <value>창</value>
+  </data>
+  <data name="PolicyAppDefault" xml:space="preserve">
+    <value>앱 기본값: {permission}</value>
+  </data>
+  <data name="PolicyComparisonName" xml:space="preserve">
+    <value>{capability} · 기준 {baseline} · 실행 {run} · 적용 {effective}</value>
+  </data>
+  <data name="PolicyComparisonSummary" xml:space="preserve">
+    <value>기준 → 실행 → 적용 · 세대 {generation}</value>
+  </data>
+  <data name="PolicyModeFullAccess" xml:space="preserve">
+    <value>전체 액세스</value>
+  </data>
+  <data name="PolicyPermissionsDiffer" xml:space="preserve">
+    <value>{count, plural, =0 {모든 권한이 앱 기본값과 일치합니다.} other {권한 #개가 앱 기본값과 다르며 점으로 표시되어 있습니다.}}</value>
+  </data>
+  <data name="PolicyProviderDisabled" xml:space="preserve">
+    <value>비활성화됨 · {name}</value>
+  </data>
+  <data name="PolicyProviderUnavailable" xml:space="preserve">
+    <value>사용할 수 없음 · {id}</value>
+  </data>
+  <data name="PolicyTransitionUpdated" xml:space="preserve">
+    <value>권한 변경됨</value>
+  </data>
+  <data name="PolicyTransitionYoloDisabled" xml:space="preserve">
+    <value>전체 액세스 꺼짐</value>
+  </data>
+  <data name="PolicyTransitionYoloEnabled" xml:space="preserve">
+    <value>전체 액세스 켜짐</value>
+  </data>
+  <data name="PolicyTransitionYoloExpired" xml:space="preserve">
+    <value>전체 액세스 만료됨</value>
+  </data>
+  <data name="PresenceBackground" xml:space="preserve">
+    <value>백그라운드</value>
+  </data>
+  <data name="PresenceFocused" xml:space="preserve">
+    <value>포커스됨</value>
+  </data>
+  <data name="PresenceVisible" xml:space="preserve">
+    <value>표시됨</value>
+  </data>
+  <data name="ProcessAvailableNotice" xml:space="preserve">
+    <value>로컬 프로세스 정보를 사용할 수 있습니다.</value>
+  </data>
+  <data name="ProcessDisabledNotice" xml:space="preserve">
+    <value>이 작업 공간에서는 프로세스 도구가 비활성화되어 있습니다.</value>
+  </data>
+  <data name="ProgressNameInProgress" xml:space="preserve">
+    <value>AI 에이전트 진행 상태 · {message} · 진행 중</value>
+  </data>
+  <data name="ProgressNamePercent" xml:space="preserve">
+    <value>AI 에이전트 진행 상태 · {message} · {percent}</value>
+  </data>
+  <data name="PromptBoxName" xml:space="preserve">
+    <value>AI 에이전트 프롬프트</value>
+  </data>
+  <data name="PromptPlaceholder" xml:space="preserve">
+    <value>Asura에게 물어보세요…</value>
+  </data>
+  <data name="PromptPlaceholderFailed" xml:space="preserve">
+    <value>새 메시지를 작성하려면 실패한 실행을 지우세요</value>
+  </data>
+  <data name="ProviderAccessDenied" xml:space="preserve">
+    <value>AI 공급자가 이 작업에 대한 액세스를 거부했습니다.</value>
+  </data>
+  <data name="ProviderAddApiKeyBelow" xml:space="preserve">
+    <value>아래에 API 키 추가</value>
+  </data>
+  <data name="ProviderAddNewApiKeyBelow" xml:space="preserve">
+    <value>아래에 새 API 키 추가</value>
+  </data>
+  <data name="ProviderApiKeyWatermark" xml:space="preserve">
+    <value>API 키 붙여넣기</value>
+  </data>
+  <data name="ProviderAuthApiKey" xml:space="preserve">
+    <value>API 키</value>
+  </data>
+  <data name="ProviderAuthApiKeyDetail" xml:space="preserve">
+    <value>{store}에 저장된 API 키를 사용합니다.</value>
+  </data>
+  <data name="ProviderAuthAws" xml:space="preserve">
+    <value>AWS 자격 증명 체인</value>
+  </data>
+  <data name="ProviderAuthAwsDetail" xml:space="preserve">
+    <value>형식화된 구성만 지원됩니다. SigV4를 사용할 수 있을 때까지 Bedrock 요청은 안전하게 실패(fail closed) 처리됩니다.</value>
+  </data>
+  <data name="ProviderAuthBrowser" xml:space="preserve">
+    <value>브라우저 OAuth</value>
+  </data>
+  <data name="ProviderAuthBrowserDetail" xml:space="preserve">
+    <value>브라우저를 통해 로그인합니다. Asura는 세션을 {store}에 보관합니다.</value>
+  </data>
+  <data name="ProviderAuthDevice" xml:space="preserve">
+    <value>기기 인증</value>
+  </data>
+  <data name="ProviderAuthDeviceDetail" xml:space="preserve">
+    <value>공급자 브라우저 인증 과정에서 짧은 코드를 입력합니다.</value>
+  </data>
+  <data name="ProviderAuthNone" xml:space="preserve">
+    <value>인증 없음</value>
+  </data>
+  <data name="ProviderAuthNoneDetail" xml:space="preserve">
+    <value>정확한 루프백 엔드포인트에만 허용됩니다.</value>
+  </data>
+  <data name="ProviderAuthenticationCanceled" xml:space="preserve">
+    <value>인증이 취소되었습니다.</value>
+  </data>
+  <data name="ProviderAuthenticationDenied" xml:space="preserve">
+    <value>인증이 거부되었습니다.</value>
+  </data>
+  <data name="ProviderAuthenticationFailed" xml:space="preserve">
+    <value>인증에 실패했습니다.</value>
+  </data>
+  <data name="ProviderAuthenticationFlowUnsupported" xml:space="preserve">
+    <value>이 공급자는 선택한 인증 흐름을 지원하지 않습니다.</value>
+  </data>
+  <data name="ProviderAuthenticationLabel" xml:space="preserve">
+    <value>인증</value>
+  </data>
+  <data name="ProviderAuthenticationPrompt" xml:space="preserve">
+    <value>Asura가 이 공급자를 인증하는 방법을 선택하세요.</value>
+  </data>
+  <data name="ProviderAvailable" xml:space="preserve">
+    <value>이 공급자를 사용할 수 있습니다.</value>
+  </data>
+  <data name="ProviderCategoryDirect" xml:space="preserve">
+    <value>직접 연결</value>
+  </data>
+  <data name="ProviderCategoryGateway" xml:space="preserve">
+    <value>게이트웨이</value>
+  </data>
+  <data name="ProviderCategoryLocal" xml:space="preserve">
+    <value>로컬</value>
+  </data>
+  <data name="ProviderChatAlreadyRunning" xml:space="preserve">
+    <value>네이티브 에이전트가 이미 응답을 처리하고 있습니다.</value>
+  </data>
+  <data name="ProviderChatBusy" xml:space="preserve">
+    <value>현재 응답을 기다리거나 취소하세요.</value>
+  </data>
+  <data name="ProviderChatCanceledStatus" xml:space="preserve">
+    <value>응답이 취소되었습니다.</value>
+  </data>
+  <data name="ProviderChatCancelingStatus" xml:space="preserve">
+    <value>응답을 취소하는 중…</value>
+  </data>
+  <data name="ProviderChatChooseProvider" xml:space="preserve">
+    <value>채팅 전용 세션을 시작하려면 공급자를 선택하세요.</value>
+  </data>
+  <data name="ProviderChatClearBeforeSwitching" xml:space="preserve">
+    <value>공급자를 전환하기 전에 현재 채팅을 지우세요.</value>
+  </data>
+  <data name="ProviderChatInvalidStream" xml:space="preserve">
+    <value>공급자가 잘못된 스트리밍 응답을 반환했습니다.</value>
+  </data>
+  <data name="ProviderChatLimitExceeded" xml:space="preserve">
+    <value>응답이 네이티브 에이전트 안전 제한을 초과했습니다.</value>
+  </data>
+  <data name="ProviderChatNotCompleted" xml:space="preserve">
+    <value>네이티브 채팅 응답을 완료할 수 없습니다.</value>
+  </data>
+  <data name="ProviderChatPromptTooLarge" xml:space="preserve">
+    <value>프롬프트가 채팅 입력 제한을 초과합니다.</value>
+  </data>
+  <data name="ProviderChatReady" xml:space="preserve">
+    <value>준비됨 · {name}</value>
+  </data>
+  <data name="ProviderChatRequestFailed" xml:space="preserve">
+    <value>공급자 요청에 실패했습니다. 엔드포인트와 자격 증명을 확인하세요.</value>
+  </data>
+  <data name="ProviderChatResponseCanceled" xml:space="preserve">
+    <value>채팅 응답이 취소되었습니다.</value>
+  </data>
+  <data name="ProviderChatResponseCompleted" xml:space="preserve">
+    <value>응답이 완료되었습니다.</value>
+  </data>
+  <data name="ProviderChatWaiting" xml:space="preserve">
+    <value>{name} 대기 중…</value>
+  </data>
+  <data name="ProviderChooseAuthentication" xml:space="preserve">
+    <value>인증 방법을 선택하세요.</value>
+  </data>
+  <data name="ProviderCodexVersionUnavailable" xml:space="preserve">
+    <value>설치된 Codex 버전을 읽을 수 없습니다. Codex를 설치하고 PATH에 추가한 후 다시 시도하세요.</value>
+  </data>
+  <data name="ProviderComboName" xml:space="preserve">
+    <value>AI 공급자</value>
+  </data>
+  <data name="ProviderComingSoon" xml:space="preserve">
+    <value>{category} · 곧 지원 예정</value>
+  </data>
+  <data name="ProviderCompleteInBrowser" xml:space="preserve">
+    <value>브라우저에서 인증을 완료하세요.</value>
+  </data>
+  <data name="ProviderConfigurationInvalid" xml:space="preserve">
+    <value>AI 공급자 구성이 잘못되었습니다.</value>
+  </data>
+  <data name="ProviderConfigurationValid" xml:space="preserve">
+    <value>구성 유효함</value>
+  </data>
+  <data name="ProviderConnectBeforeSaving" xml:space="preserve">
+    <value>OAuth 인증 방법을 저장하기 전에 이 공급자를 연결하세요.</value>
+  </data>
+  <data name="ProviderConnectInBrowser" xml:space="preserve">
+    <value>브라우저에서 연결</value>
+  </data>
+  <data name="ProviderConnectWithDeviceCode" xml:space="preserve">
+    <value>기기 코드로 연결</value>
+  </data>
+  <data name="ProviderConnected" xml:space="preserve">
+    <value>공급자 연결됨</value>
+  </data>
+  <data name="ProviderConnectedModels" xml:space="preserve">
+    <value>{name}에 연결되었습니다. {count, plural, other {모델 #개를 사용할 수 있습니다.}}</value>
+  </data>
+  <data name="ProviderConnectionDropped" xml:space="preserve">
+    <value>응답이 완료되기 전에 AI 공급자와의 연결이 끊어졌습니다. 메시지를 다시 보내세요.</value>
+  </data>
+  <data name="ProviderCredentialLabel" xml:space="preserve">
+    <value>자격 증명</value>
+  </data>
+  <data name="ProviderCredentialMissing" xml:space="preserve">
+    <value>누락됨 · {reference}</value>
+  </data>
+  <data name="ProviderCredentialMissingStatus" xml:space="preserve">
+    <value>자격 증명 누락</value>
+  </data>
+  <data name="ProviderCredentialRejected" xml:space="preserve">
+    <value>AI 공급자가 자격 증명을 거부했습니다.</value>
+  </data>
+  <data name="ProviderCredentialUnavailable" xml:space="preserve">
+    <value>AI 공급자 자격 증명을 사용할 수 없습니다.</value>
+  </data>
+  <data name="ProviderDefaultModelLabel" xml:space="preserve">
+    <value>기본 모델</value>
+  </data>
+  <data name="ProviderDefaultModelNotReturned" xml:space="preserve">
+    <value>엔드포인트에 연결할 수 있지만 구성된 기본 모델을 반환하지 않았습니다.</value>
+  </data>
+  <data name="ProviderDefaultModelRequired" xml:space="preserve">
+    <value>기본 모델은 필수입니다.</value>
+  </data>
+  <data name="ProviderDefaultModelWatermark" xml:space="preserve">
+    <value>모델을 검색하려면 테스트를 실행하거나 모델 ID를 입력하세요</value>
+  </data>
+  <data name="ProviderDeviceCodeExpired" xml:space="preserve">
+    <value>기기 코드가 만료되었습니다.</value>
+  </data>
+  <data name="ProviderDeviceCodeLabel" xml:space="preserve">
+    <value>기기 코드</value>
+  </data>
+  <data name="ProviderDisabledDetail" xml:space="preserve">
+    <value>이 공급자는 비활성화되어 있습니다.</value>
+  </data>
+  <data name="ProviderDisplayOrderLabel" xml:space="preserve">
+    <value>표시 순서</value>
+  </data>
+  <data name="ProviderEditTitle" xml:space="preserve">
+    <value>AI 공급자 편집</value>
+  </data>
+  <data name="ProviderEditorFooterHint" xml:space="preserve">
+    <value>테스트를 실행하면 공급자의 모델 목록을 불러옵니다.</value>
+  </data>
+  <data name="ProviderEnableCheckBox" xml:space="preserve">
+    <value>이후 에이전트 선택에 이 공급자 사용</value>
+  </data>
+  <data name="ProviderEndedWithoutReason" xml:space="preserve">
+    <value>AI 공급자가 이유 없이 오류와 함께 응답을 종료했습니다. 메시지를 다시 보내세요.</value>
+  </data>
+  <data name="ProviderEndpointInvalid" xml:space="preserve">
+    <value>엔드포인트는 절대 HTTP(S) URI여야 합니다.</value>
+  </data>
+  <data name="ProviderEndpointLabel" xml:space="preserve">
+    <value>API 기본 엔드포인트</value>
+  </data>
+  <data name="ProviderEndpointPolicy" xml:space="preserve">
+    <value>정확한 루프백 엔드포인트를 제외하고는 HTTPS가 필수입니다. 리디렉션, 포함된 자격 증명, 쿼리 및 프래그먼트는 거부됩니다.</value>
+  </data>
+  <data name="ProviderEndpointPolicyOAuth" xml:space="preserve">
+    <value>OAuth 요청 대상은 공급자의 공식 엔드포인트로 고정됩니다.</value>
+  </data>
+  <data name="ProviderEndpointRequired" xml:space="preserve">
+    <value>엔드포인트는 필수입니다.</value>
+  </data>
+  <data name="ProviderEnterApiKeyFirst" xml:space="preserve">
+    <value>저장하기 전에 API 키를 입력하세요.</value>
+  </data>
+  <data name="ProviderEnterDeviceCode" xml:space="preserve">
+    <value>브라우저에 기기 코드를 입력한 후 여기로 돌아오세요.</value>
+  </data>
+  <data name="ProviderFieldLabel" xml:space="preserve">
+    <value>공급자</value>
+  </data>
+  <data name="ProviderInteractiveUnavailableBuild" xml:space="preserve">
+    <value>이 빌드에서는 대화형 인증을 사용할 수 없습니다.</value>
+  </data>
+  <data name="ProviderInvalidResponse" xml:space="preserve">
+    <value>AI 공급자가 지원되지 않거나 잘못된 응답을 반환했습니다.</value>
+  </data>
+  <data name="ProviderKeyStored" xml:space="preserve">
+    <value>API 키가 {store}에 저장되었으며 이 공급자에 대해 선택되었습니다.</value>
+  </data>
+  <data name="ProviderLastModelsLabel" xml:space="preserve">
+    <value>마지막으로 검색된 모델</value>
+  </data>
+  <data name="ProviderLimitReached" xml:space="preserve">
+    <value>Asura에 AI 공급자를 더 이상 추가할 수 없습니다. 사용하지 않는 공급자를 삭제한 후 새 공급자를 추가하세요.</value>
+  </data>
+  <data name="ProviderLoadingModels" xml:space="preserve">
+    <value>공급자의 모델 목록을 불러오는 중…</value>
+  </data>
+  <data name="ProviderMalformedResponse" xml:space="preserve">
+    <value>AI 공급자가 Asura에서 읽을 수 없는 응답을 반환했습니다({site}).</value>
+  </data>
+  <data name="ProviderMissingCredential" xml:space="preserve">
+    <value>자격 증명 누락</value>
+  </data>
+  <data name="ProviderModelUnavailable" xml:space="preserve">
+    <value>구성된 AI 모델을 사용할 수 없습니다.</value>
+  </data>
+  <data name="ProviderModelsNotLoaded" xml:space="preserve">
+    <value>이 공급자에서 모델을 불러올 수 없습니다.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>공급자 이름은 필수입니다.</value>
+  </data>
+  <data name="ProviderNameWatermark" xml:space="preserve">
+    <value>프로덕션 OpenAI</value>
+  </data>
+  <data name="ProviderNewApiKeyLabel" xml:space="preserve">
+    <value>새 API 키</value>
+  </data>
+  <data name="ProviderNewApiKeyName" xml:space="preserve">
+    <value>새 공급자 API 키</value>
+  </data>
+  <data name="ProviderNewTitle" xml:space="preserve">
+    <value>새 AI 공급자</value>
+  </data>
+  <data name="ProviderNoAuthenticationNotAllowed" xml:space="preserve">
+    <value>이 컴퓨터에서 실행 중인 OpenAI 호환 공급자만 인증 없이 작동할 수 있습니다. 인증 방법을 선택하세요.</value>
+  </data>
+  <data name="ProviderNoImageInput" xml:space="preserve">
+    <value>선택한 AI 공급자는 이미지 입력을 지원하지 않습니다.</value>
+  </data>
+  <data name="ProviderNoLongerExists" xml:space="preserve">
+    <value>해당 AI 공급자가 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="ProviderNotSupported" xml:space="preserve">
+    <value>Asura에서 아직 이 AI 공급자를 지원하지 않으므로 저장하거나 테스트할 수 없습니다.</value>
+  </data>
+  <data name="ProviderOAuthExchangeRejected" xml:space="preserve">
+    <value>OpenAI가 OAuth 토큰 교환을 거부했습니다. 인증을 다시 시작하세요.</value>
+  </data>
+  <data name="ProviderOAuthExchangeUnavailable" xml:space="preserve">
+    <value>OpenAI의 OAuth 토큰 교환을 일시적으로 사용할 수 없습니다.</value>
+  </data>
+  <data name="ProviderOAuthInvalidExpiry" xml:space="preserve">
+    <value>OpenAI의 OAuth 응답에 잘못된 토큰 만료 시간이 포함되어 있습니다.</value>
+  </data>
+  <data name="ProviderOAuthInvalidResponse" xml:space="preserve">
+    <value>OpenAI가 잘못된 OAuth 토큰 응답을 반환했습니다.</value>
+  </data>
+  <data name="ProviderOAuthMissingAccessToken" xml:space="preserve">
+    <value>OpenAI의 OAuth 응답에 유효한 액세스 토큰이 포함되어 있지 않습니다.</value>
+  </data>
+  <data name="ProviderOAuthMissingRefreshToken" xml:space="preserve">
+    <value>OpenAI의 OAuth 응답에 새로 고침 토큰이 포함되어 있지 않습니다.</value>
+  </data>
+  <data name="ProviderOAuthPageComplete" xml:space="preserve">
+    <value>인증이 완료되었습니다. Asura로 돌아가세요.</value>
+  </data>
+  <data name="ProviderOAuthPageFailed" xml:space="preserve">
+    <value>{reason} Asura로 돌아가세요.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingAccessToken" xml:space="preserve">
+    <value>OpenAI의 OAuth 응답에 유효한 액세스 토큰이 포함되어 있지 않습니다.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingRefreshToken" xml:space="preserve">
+    <value>OpenAI의 OAuth 응답에 새로 고침 토큰이 포함되어 있지 않습니다.</value>
+  </data>
+  <data name="ProviderOAuthSessionStored" xml:space="preserve">
+    <value>OAuth 세션이 {store}에 저장되었습니다.</value>
+  </data>
+  <data name="ProviderOAuthStoreFailed" xml:space="preserve">
+    <value>Asura가 OAuth 세션을 {store}에 저장할 수 없습니다. 잠금이 해제되어 있는지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="ProviderProfileDisabledNotSelected" xml:space="preserve">
+    <value>이 AI 공급자 프로필은 비활성화되어 있어 선택되지 않습니다.</value>
+  </data>
+  <data name="ProviderProtocolNotImplemented" xml:space="preserve">
+    <value>이 AI 공급자 프로토콜은 구현되지 않아 선택되지 않습니다.</value>
+  </data>
+  <data name="ProviderQuotaExceeded" xml:space="preserve">
+    <value>AI 공급자 계정에 사용 가능한 할당량이 없습니다.</value>
+  </data>
+  <data name="ProviderRateLimited" xml:space="preserve">
+    <value>AI 공급자가 요청의 속도 제한을 일시적으로 적용했습니다.</value>
+  </data>
+  <data name="ProviderReadyDetail" xml:space="preserve">
+    <value>준비됨.</value>
+  </data>
+  <data name="ProviderReadyToAuthenticate" xml:space="preserve">
+    <value>대화형 인증을 시작할 준비가 되었습니다.</value>
+  </data>
+  <data name="ProviderRejectedWithCode" xml:space="preserve">
+    <value>AI 공급자가 요청을 거부했습니다({code}).</value>
+  </data>
+  <data name="ProviderRequestCanceled" xml:space="preserve">
+    <value>AI 공급자 요청이 취소되었습니다.</value>
+  </data>
+  <data name="ProviderRequestRejected" xml:space="preserve">
+    <value>AI 공급자가 요청을 거부했습니다.</value>
+  </data>
+  <data name="ProviderRequestTimedOut" xml:space="preserve">
+    <value>AI 공급자 요청 시간이 초과되었습니다.</value>
+  </data>
+  <data name="ProviderRequestTooLarge" xml:space="preserve">
+    <value>대화와 첨부 파일이 너무 커서 전송할 수 없습니다. 새 채팅을 시작하거나 더 작은 첨부 파일을 사용하세요.</value>
+  </data>
+  <data name="ProviderResponseTooLarge" xml:space="preserve">
+    <value>AI 공급자 응답이 안전 제한을 초과했습니다.</value>
+  </data>
+  <data name="ProviderSaveButton" xml:space="preserve">
+    <value>공급자 저장</value>
+  </data>
+  <data name="ProviderSaveRefused" xml:space="preserve">
+    <value>이 설정으로는 공급자를 저장할 수 없습니다. 각 값을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="ProviderSecretKindApiKey" xml:space="preserve">
+    <value>API 키</value>
+  </data>
+  <data name="ProviderSelectedProfileUnavailable" xml:space="preserve">
+    <value>선택한 AI 공급자 프로필을 사용할 수 없습니다.</value>
+  </data>
+  <data name="ProviderSignInPageFailed" xml:space="preserve">
+    <value>로그인 페이지를 열 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="ProviderSignInSessionStored" xml:space="preserve">
+    <value>연결되었습니다. 로그인 세션이 {store}에 저장되었습니다.</value>
+  </data>
+  <data name="ProviderSignInStartFailed" xml:space="preserve">
+    <value>로그인을 시작할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="ProviderStartingAuthentication" xml:space="preserve">
+    <value>인증을 시작하는 중…</value>
+  </data>
+  <data name="ProviderStoreApiKeyButton" xml:space="preserve">
+    <value>API 키 저장</value>
+  </data>
+  <data name="ProviderStoreApiKeyName" xml:space="preserve">
+    <value>{store}에 API 키 저장</value>
+  </data>
+  <data name="ProviderStoreApiKeyNote" xml:space="preserve">
+    <value>API 키 저장, 테스트 또는 공급자 저장을 클릭하면 입력한 키가 {store}에 기록되고 여기에서 선택됩니다. 취소하더라도 저장된 키는 {store}에 유지되며 기존 키를 덮어쓰지 않습니다.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeSaving" xml:space="preserve">
+    <value>공급자를 저장하기 전에 입력한 API 키를 저장하세요.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeTesting" xml:space="preserve">
+    <value>테스트하기 전에 API 키를 {store}에 저장하세요.</value>
+  </data>
+  <data name="ProviderStoreKeyCanceled" xml:space="preserve">
+    <value>API 키 저장이 취소되었습니다.</value>
+  </data>
+  <data name="ProviderStoreKeyFailed" xml:space="preserve">
+    <value>API 키를 저장할 수 없습니다. 공급자 이름과 키를 입력한 후 다시 시도하세요.</value>
+  </data>
+  <data name="ProviderStoreKeyFailedLocked" xml:space="preserve">
+    <value>API 키를 저장할 수 없습니다. {store}의 잠금이 해제되어 있는지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="ProviderTestButton" xml:space="preserve">
+    <value>테스트</value>
+  </data>
+  <data name="ProviderTestCanceledDetail" xml:space="preserve">
+    <value>공급자 테스트가 취소되었습니다.</value>
+  </data>
+  <data name="ProviderTestCanceledStatus" xml:space="preserve">
+    <value>테스트 취소됨</value>
+  </data>
+  <data name="ProviderTestCannotStart" xml:space="preserve">
+    <value>이 설정으로는 공급자를 테스트할 수 없습니다. 엔드포인트와 인증 정보를 확인한 후 다시 테스트하세요.</value>
+  </data>
+  <data name="ProviderTestDetailInitial" xml:space="preserve">
+    <value>테스트에서는 저장된 자격 증명을 사용하여 공급자의 모델 목록을 불러옵니다.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>테스트 실패</value>
+  </data>
+  <data name="ProviderTestUnfinished" xml:space="preserve">
+    <value>AI 공급자 테스트를 완료할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="ProviderTesting" xml:space="preserve">
+    <value>공급자 테스트 중</value>
+  </data>
+  <data name="ProviderUnavailable" xml:space="preserve">
+    <value>AI 공급자를 사용할 수 없습니다.</value>
+  </data>
+  <data name="ProviderUnavailableName" xml:space="preserve">
+    <value>공급자를 사용할 수 없음</value>
+  </data>
+  <data name="ProviderUnavailableSend" xml:space="preserve">
+    <value>AI 공급자를 사용할 수 없습니다. 모델 선택기에서 활성화된 공급자를 선택한 후 다시 보내세요.</value>
+  </data>
+  <data name="ProviderUnavailableStatus" xml:space="preserve">
+    <value>공급자를 사용할 수 없음</value>
+  </data>
+  <data name="ProviderUnavailableWithCode" xml:space="preserve">
+    <value>AI 공급자를 사용할 수 없습니다({code}). 메시지를 다시 보내세요.</value>
+  </data>
+  <data name="ProviderUnreachable" xml:space="preserve">
+    <value>AI 공급자에 연결할 수 없습니다. 네트워크 연결을 확인한 후 다시 보내세요.</value>
+  </data>
+  <data name="ProviderUnsupportedResponsePart" xml:space="preserve">
+    <value>{kind, select, output {AI 공급자가 Asura에서 아직 읽을 수 없는 출력 유형(“{identifier}”)을 보냈습니다. Asura를 업데이트하거나 다른 모델을 선택하세요.} stop {AI 공급자가 Asura에서 아직 읽을 수 없는 조기 중지 사유(“{identifier}”)를 보냈습니다. Asura를 업데이트하거나 다른 모델을 선택하세요.} other {AI 공급자가 Asura에서 아직 읽을 수 없는 응답(“{identifier}”)을 보냈습니다. Asura를 업데이트하거나 다른 모델을 선택하세요.}}</value>
+  </data>
+  <data name="ProviderUsesProtocol" xml:space="preserve">
+    <value>{protocol}을(를) 사용합니다.</value>
+  </data>
+  <data name="ProvidersUnavailable" xml:space="preserve">
+    <value>이 버전의 Asura에서는 AI 공급자를 사용할 수 없습니다.</value>
+  </data>
+  <data name="ProvisionalThought" xml:space="preserve">
+    <value>생각 과정</value>
+  </data>
+  <data name="QuestionAnswerBoxName" xml:space="preserve">
+    <value>AI 에이전트 질문에 답변</value>
+  </data>
+  <data name="QuestionAnswerInvalid" xml:space="preserve">
+    <value>비밀번호, 토큰, 개인 키 또는 기타 자격 증명을 포함하지 않고 인쇄 가능한 한 줄 답변을 입력하세요.</value>
+  </data>
+  <data name="QuestionAnswerLabel" xml:space="preserve">
+    <value>내 답변</value>
+  </data>
+  <data name="QuestionCardHeading" xml:space="preserve">
+    <value>입력 필요</value>
+  </data>
+  <data name="QuestionCardName" xml:space="preserve">
+    <value>AI 에이전트 질문 · {question} · 만료 {time}</value>
+  </data>
+  <data name="QuestionExpires" xml:space="preserve">
+    <value>만료 · {time}</value>
+  </data>
+  <data name="QuestionLabel" xml:space="preserve">
+    <value>질문</value>
+  </data>
+  <data name="QuestionSendButton" xml:space="preserve">
+    <value>답변 보내기</value>
+  </data>
+  <data name="QuestionSendName" xml:space="preserve">
+    <value>AI 에이전트에게 답변 보내기</value>
+  </data>
+  <data name="QuestionSkipButton" xml:space="preserve">
+    <value>건너뛰기</value>
+  </data>
+  <data name="QuestionSkipHelp" xml:space="preserve">
+    <value>답변하지 않고 계속</value>
+  </data>
+  <data name="QuestionSkipName" xml:space="preserve">
+    <value>AI 에이전트 질문 건너뛰기</value>
+  </data>
+  <data name="QueueBlockedBySecrets" xml:space="preserve">
+    <value>대기열에 추가하려면 메시지 비밀을 잠그고 '원본 비밀 전송'을 끄거나, 에이전트가 완료될 때까지 기다린 후 전송하세요.</value>
+  </data>
+  <data name="QueueMessageButton" xml:space="preserve">
+    <value>메시지 대기열에 추가</value>
+  </data>
+  <data name="QueueMessageName" xml:space="preserve">
+    <value>AI 에이전트용 메시지 대기열에 추가</value>
+  </data>
+  <data name="QueuedFollowUps" xml:space="preserve">
+    <value>{count, plural, other {후속 메시지 #개 대기 중}}</value>
+  </data>
+  <data name="QueuedMessageDeleteName" xml:space="preserve">
+    <value>대기 중인 에이전트 메시지 삭제</value>
+  </data>
+  <data name="QueuedMessageDeleteTooltip" xml:space="preserve">
+    <value>대기 중인 메시지 삭제</value>
+  </data>
+  <data name="QueuedMessageDragName" xml:space="preserve">
+    <value>드래그하여 대기 중인 에이전트 메시지 순서 변경</value>
+  </data>
+  <data name="QueuedMessageDragTooltip" xml:space="preserve">
+    <value>드래그하여 순서 변경</value>
+  </data>
+  <data name="QueuedMessageEditMenu" xml:space="preserve">
+    <value>메시지 편집</value>
+  </data>
+  <data name="QueuedMessageEditName" xml:space="preserve">
+    <value>대기 중인 에이전트 메시지 편집</value>
+  </data>
+  <data name="QueuedMessageOptionsName" xml:space="preserve">
+    <value>대기 중인 에이전트 메시지 옵션</value>
+  </data>
+  <data name="QueuedMessageOptionsTooltip" xml:space="preserve">
+    <value>대기 중인 메시지 옵션</value>
+  </data>
+  <data name="QueuedMessageSendNextName" xml:space="preserve">
+    <value>다음 안전 경계에서 이 대기 중인 메시지 전송</value>
+  </data>
+  <data name="QueuedNextLabel" xml:space="preserve">
+    <value>다음</value>
+  </data>
+  <data name="QueuedSteerLabel" xml:space="preserve">
+    <value>방향 조정</value>
+  </data>
+  <data name="ReasonedEffort" xml:space="preserve">
+    <value>추론됨 · {effort}</value>
+  </data>
+  <data name="ReasonedTokens" xml:space="preserve">
+    <value>추론됨 · {tokens} 토큰</value>
+  </data>
+  <data name="ReasoningEffortAutomatic" xml:space="preserve">
+    <value>자동</value>
+  </data>
+  <data name="ReasoningEffortExtraHigh" xml:space="preserve">
+    <value>매우 높음</value>
+  </data>
+  <data name="ReasoningEffortHigh" xml:space="preserve">
+    <value>높음</value>
+  </data>
+  <data name="ReasoningEffortLow" xml:space="preserve">
+    <value>낮음</value>
+  </data>
+  <data name="ReasoningEffortMax" xml:space="preserve">
+    <value>최대</value>
+  </data>
+  <data name="ReasoningEffortMedium" xml:space="preserve">
+    <value>보통</value>
+  </data>
+  <data name="ReasoningEffortMinimal" xml:space="preserve">
+    <value>최소</value>
+  </data>
+  <data name="ReasoningEffortName" xml:space="preserve">
+    <value>AI 추론 강도</value>
+  </data>
+  <data name="ReasoningEffortOptionExtraHigh" xml:space="preserve">
+    <value>매우 높음</value>
+  </data>
+  <data name="ReasoningEffortTooltip" xml:space="preserve">
+    <value>추론 강도</value>
+  </data>
+  <data name="ReasoningInProgressName" xml:space="preserve">
+    <value>추론 진행 중</value>
+  </data>
+  <data name="ReasoningInProgressSummaryName" xml:space="preserve">
+    <value>AI 추론 요약 진행 중</value>
+  </data>
+  <data name="ReasoningInProgressToggleName" xml:space="preserve">
+    <value>진행 중인 추론 표시 또는 숨기기</value>
+  </data>
+  <data name="ReasoningOff" xml:space="preserve">
+    <value>추론 꺼짐</value>
+  </data>
+  <data name="ReasoningRequested" xml:space="preserve">
+    <value>{effort, select, automatic {자동 추론 요청됨} minimal {최소 추론 요청됨} low {낮은 추론 요청됨} medium {보통 추론 요청됨} high {높은 추론 요청됨} extraHigh {매우 높은 추론 요청됨} max {최대 추론 요청됨} other {추론 요청됨}}</value>
+  </data>
+  <data name="ReasoningRequestedReported" xml:space="preserve">
+    <value>{effort, select, automatic {자동 추론 요청됨} minimal {최소 추론 요청됨} low {낮은 추론 요청됨} medium {보통 추론 요청됨} high {높은 추론 요청됨} extraHigh {매우 높은 추론 요청됨} max {최대 추론 요청됨} other {추론 요청됨}} · 공급자가 추론 토큰 {tokens}개 보고함</value>
+  </data>
+  <data name="ReasoningStatusName" xml:space="preserve">
+    <value>추론 상태</value>
+  </data>
+  <data name="ReasoningSummaryName" xml:space="preserve">
+    <value>AI 추론 요약</value>
+  </data>
+  <data name="ReasoningSummaryToggleName" xml:space="preserve">
+    <value>AI 추론 요약 표시 또는 숨기기</value>
+  </data>
+  <data name="ReasoningTitle" xml:space="preserve">
+    <value>추론</value>
+  </data>
+  <data name="RefreshModelsTooltip" xml:space="preserve">
+    <value>공급자에서 모델 새로 고침</value>
+  </data>
+  <data name="RemoveAttachedFileName" xml:space="preserve">
+    <value>첨부 파일 {file} 제거</value>
+  </data>
+  <data name="RemoveAttachedImageName" xml:space="preserve">
+    <value>첨부 이미지 {file} 제거</value>
+  </data>
+  <data name="RemoveFileTooltip" xml:space="preserve">
+    <value>파일 제거</value>
+  </data>
+  <data name="RemoveImageTooltip" xml:space="preserve">
+    <value>이미지 제거</value>
+  </data>
+  <data name="ResizeFloatingPanelHeightName" xml:space="preserve">
+    <value>플로팅 에이전트 패널 높이 조절</value>
+  </data>
+  <data name="ResizePanelHeightTooltip" xml:space="preserve">
+    <value>높이 조절</value>
+  </data>
+  <data name="ResizePanelName" xml:space="preserve">
+    <value>에이전트 패널 크기 조절</value>
+  </data>
+  <data name="ResizePanelTooltip" xml:space="preserve">
+    <value>크기 조절</value>
+  </data>
+  <data name="ResponseInProgressName" xml:space="preserve">
+    <value>AI 응답 진행 중</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, other {결과 #개}}</value>
+  </data>
+  <data name="RevealHiddenContentName" xml:space="preserve">
+    <value>숨겨진 콘텐츠 {reference} 표시</value>
+  </data>
+  <data name="RiskDestructive" xml:space="preserve">
+    <value>데이터 삭제 가능</value>
+  </data>
+  <data name="RiskMutation" xml:space="preserve">
+    <value>변경 작업 수행</value>
+  </data>
+  <data name="RiskObservation" xml:space="preserve">
+    <value>읽기 전용</value>
+  </data>
+  <data name="RiskPrivileged" xml:space="preserve">
+    <value>승격된 권한 필요</value>
+  </data>
+  <data name="RiskRoutine" xml:space="preserve">
+    <value>일반 작업</value>
+  </data>
+  <data name="RuntimeActionApprovedOnce" xml:space="preserve">
+    <value>해당 정확한 작업이 1회 승인되었습니다.</value>
+  </data>
+  <data name="RuntimeActionDenied" xml:space="preserve">
+    <value>해당 정확한 작업이 거부되었습니다.</value>
+  </data>
+  <data name="RuntimeActionDeniedReturning" xml:space="preserve">
+    <value>작업이 거부되었습니다. 공급자에게 해당 결과를 반환하는 중…</value>
+  </data>
+  <data name="RuntimeActionStillNeedsApproval" xml:space="preserve">
+    <value>이 작업에는 여전히 승인이 필요합니다.</value>
+  </data>
+  <data name="RuntimeAlreadyClearing" xml:space="preserve">
+    <value>에이전트 실행을 이미 지우는 중입니다.</value>
+  </data>
+  <data name="RuntimeAnswerAccepted" xml:space="preserve">
+    <value>답변이 수락되었습니다. 에이전트가 작업을 계속합니다.</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedChecking" xml:space="preserve">
+    <value>답변이 수락되었습니다. 실행 대상을 확인하는 중…</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedReturning" xml:space="preserve">
+    <value>답변이 수락되었습니다. 공급자에게 반환하는 중…</value>
+  </data>
+  <data name="RuntimeApplyingQueuedSteering" xml:space="preserve">
+    <value>대기 중인 방향 조정을 적용하는 중…</value>
+  </data>
+  <data name="RuntimeApplyingSteering" xml:space="preserve">
+    <value>방향 조정을 적용하는 중…</value>
+  </data>
+  <data name="RuntimeApprovalAcceptedPreparing" xml:space="preserve">
+    <value>승인이 수락되었습니다. 해당 정확한 작업을 준비하는 중…</value>
+  </data>
+  <data name="RuntimeApprovalCanceled" xml:space="preserve">
+    <value>승인 결정이 취소되었습니다.</value>
+  </data>
+  <data name="RuntimeApprovalCouldNotApply" xml:space="preserve">
+    <value>승인을 적용할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeApprovalExpiredPreparing" xml:space="preserve">
+    <value>승인이 만료되었습니다. 새 요청을 준비하는 중…</value>
+  </data>
+  <data name="RuntimeApprovalInProgress" xml:space="preserve">
+    <value>승인 결정이 이미 적용되고 있습니다.</value>
+  </data>
+  <data name="RuntimeApprovalModeRetry" xml:space="preserve">
+    <value>승인 모드 변경을 확인할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="RuntimeApprovalNotApplied" xml:space="preserve">
+    <value>승인을 적용할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeApprovalNotPending" xml:space="preserve">
+    <value>해당 승인은 더 이상 대기 중이 아닙니다.</value>
+  </data>
+  <data name="RuntimeApprovalServiceUnavailable" xml:space="preserve">
+    <value>승인 서비스를 일시적으로 사용할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeAuditOutcomeUnresolved" xml:space="preserve">
+    <value>작업이 완료되었을 수 있으나 감사 결과가 확인되지 않았습니다. 실행이 격리되었으며 다시 사용하려면 먼저 지워야 합니다.</value>
+  </data>
+  <data name="RuntimeCancelAlreadyRequested" xml:space="preserve">
+    <value>이 에이전트 작업에 대한 취소가 이미 요청되었습니다.</value>
+  </data>
+  <data name="RuntimeCancelRequested" xml:space="preserve">
+    <value>이 에이전트 작업에 대한 취소가 요청되었습니다.</value>
+  </data>
+  <data name="RuntimeCancelingAction" xml:space="preserve">
+    <value>이 작업을 취소하는 중…</value>
+  </data>
+  <data name="RuntimeCapabilityAllowedContinuing" xml:space="preserve">
+    <value>이 실행에 대해 허용되었습니다. 각 작업 전에는 여전히 먼저 확인합니다. 계속 진행하는 중…</value>
+  </data>
+  <data name="RuntimeCapabilityArtifactTransfer" xml:space="preserve">
+    <value>아티팩트 전송</value>
+  </data>
+  <data name="RuntimeCapabilityAskGranted" xml:space="preserve">
+    <value>이 실행에서 해당 기능은 이제 일반 작업별 승인을 사용합니다.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditNotPersisted" xml:space="preserve">
+    <value>기능 요청 감사를 저장할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditUnconfirmed" xml:space="preserve">
+    <value>기능 결정 감사를 확인할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseRead" xml:space="preserve">
+    <value>데이터베이스 읽기</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseWrite" xml:space="preserve">
+    <value>데이터베이스 변경</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionChecking" xml:space="preserve">
+    <value>기능 결정이 수락되었습니다. 실행 대상과 정책을 확인하는 중…</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionDiscarded" xml:space="preserve">
+    <value>실행 대상이 변경되어 기능 결정이 폐기되었습니다.</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionInProgress" xml:space="preserve">
+    <value>해당 기능 요청에 대한 결정이 이미 적용 중입니다.</value>
+  </data>
+  <data name="RuntimeCapabilityDocker" xml:space="preserve">
+    <value>Docker 제어</value>
+  </data>
+  <data name="RuntimeCapabilityDockerData" xml:space="preserve">
+    <value>Docker 검사</value>
+  </data>
+  <data name="RuntimeCapabilityEditFiles" xml:space="preserve">
+    <value>파일 변경</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredBeforeDecision" xml:space="preserve">
+    <value>결정이 수락되기 전에 해당 기능 요청이 만료되었습니다.</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredReturning" xml:space="preserve">
+    <value>기능 요청이 만료되었습니다. 해당 결과를 공급자에게 반환하는 중…</value>
+  </data>
+  <data name="RuntimeCapabilityGit" xml:space="preserve">
+    <value>Git 변경</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffContinuing" xml:space="preserve">
+    <value>기능을 끈 상태로 유지합니다. 공급자 턴을 계속 진행하는 중…</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffReturning" xml:space="preserve">
+    <value>기능을 끈 상태로 유지합니다. 해당 결과를 공급자에게 반환하는 중…</value>
+  </data>
+  <data name="RuntimeCapabilityNoLongerAvailable" xml:space="preserve">
+    <value>이 실행에서는 해당 기능을 더 이상 사용할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChanged" xml:space="preserve">
+    <value>결정을 적용하기 전에 실행 정책이 변경되었습니다.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChangedDiscarded" xml:space="preserve">
+    <value>실행 정책이 변경되어 기능 결정이 폐기되었습니다.</value>
+  </data>
+  <data name="RuntimeCapabilityProcessData" xml:space="preserve">
+    <value>프로세스 검사</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantined" xml:space="preserve">
+    <value>기능 정책 업데이트가 안전 차단으로 실패했습니다. 실행이 격리되고 권한이 해지되었습니다.</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantinedClear" xml:space="preserve">
+    <value>기능 정책 업데이트가 안전 차단으로 실패했습니다. 계속하기 전에 격리된 실행을 지우세요.</value>
+  </data>
+  <data name="RuntimeCapabilityReadFiles" xml:space="preserve">
+    <value>파일 읽기</value>
+  </data>
+  <data name="RuntimeCapabilityRemainsOff" xml:space="preserve">
+    <value>기능이 꺼진 상태로 유지됩니다.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestCanceled" xml:space="preserve">
+    <value>기능 요청이 취소되었습니다.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestExpired" xml:space="preserve">
+    <value>해당 기능 요청이 만료되었습니다.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestNotPending" xml:space="preserve">
+    <value>해당 기능 요청은 더 이상 대기 중이 아닙니다.</value>
+  </data>
+  <data name="RuntimeCapabilityRunCommands" xml:space="preserve">
+    <value>터미널 명령</value>
+  </data>
+  <data name="RuntimeCapabilitySearch" xml:space="preserve">
+    <value>작업 공간 검색</value>
+  </data>
+  <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
+    <value>이 실행의 기능이 '항상 확인'으로 설정되었습니다. 이후 작업에도 승인이 필요합니다.</value>
+  </data>
+  <data name="RuntimeCapabilitySystemData" xml:space="preserve">
+    <value>시스템 통계</value>
+  </data>
+  <data name="RuntimeCapabilityTargetChanged" xml:space="preserve">
+    <value>결정을 적용하기 전에 실행 대상이 변경되었습니다.</value>
+  </data>
+  <data name="RuntimeCapabilityTerminalRead" xml:space="preserve">
+    <value>터미널 읽기</value>
+  </data>
+  <data name="RuntimeCapabilityUnavailableDiscarded" xml:space="preserve">
+    <value>해당 기능을 더 이상 사용할 수 없어 결정이 폐기되었습니다.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateFailedClosed" xml:space="preserve">
+    <value>기능 업데이트가 안전 차단으로 실패하여 실행이 중지되었습니다.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateUnconfirmed" xml:space="preserve">
+    <value>기능 정책 업데이트를 확인할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeCapabilityWebFetch" xml:space="preserve">
+    <value>웹 액세스</value>
+  </data>
+  <data name="RuntimeChooseProvider" xml:space="preserve">
+    <value>활성화된 AI 공급자 프로필을 선택하세요.</value>
+  </data>
+  <data name="RuntimeChooseProviderAndTerminal" xml:space="preserve">
+    <value>AI 공급자와 활성 터미널을 선택하세요.</value>
+  </data>
+  <data name="RuntimeClearBeforePolicyChange" xml:space="preserve">
+    <value>신뢰된 정책을 변경하기 전에 현재 실행을 지우세요.</value>
+  </data>
+  <data name="RuntimeClearBeforeScopeChange" xml:space="preserve">
+    <value>패널 범위를 변경하기 전에 현재 실행을 지우세요.</value>
+  </data>
+  <data name="RuntimeClearExternalRunFirst" xml:space="preserve">
+    <value>내부 에이전트를 시작하기 전에 외부 MCP 실행을 지우세요.</value>
+  </data>
+  <data name="RuntimeClearFailedRunFirst" xml:space="preserve">
+    <value>다른 실행을 시작하기 전에 실패한 실행을 지우세요.</value>
+  </data>
+  <data name="RuntimeCompactingStatus" xml:space="preserve">
+    <value>대화를 압축하는 중…</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestReasonRetry" xml:space="preserve">
+    <value>다음 공급자 요청 전에 대화를 압축할 수 없습니다. {reason} 다시 시도하세요.</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestRetry" xml:space="preserve">
+    <value>다음 공급자 요청 전에 대화를 압축할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="RuntimeCompactionCanceledUnchanged" xml:space="preserve">
+    <value>압축이 취소되었습니다. 대화 내용은 변경되지 않았습니다.</value>
+  </data>
+  <data name="RuntimeCompactionCompleted" xml:space="preserve">
+    <value>컨텍스트가 압축되었습니다. 채팅 기록은 그대로 유지됩니다.</value>
+  </data>
+  <data name="RuntimeCompactionFailedReasonUnchanged" xml:space="preserve">
+    <value>대화를 압축할 수 없습니다. {reason} 대화 내용은 변경되지 않았습니다.</value>
+  </data>
+  <data name="RuntimeCompactionFailedTryAgain" xml:space="preserve">
+    <value>대화를 압축할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="RuntimeCompactionFailedUnchanged" xml:space="preserve">
+    <value>대화를 압축할 수 없습니다. 대화 내용은 변경되지 않았습니다.</value>
+  </data>
+  <data name="RuntimeCompactionNeedsIdle" xml:space="preserve">
+    <value>압축하려면 요약할 기록이 있는 유휴 상태의 대화가 필요합니다.</value>
+  </data>
+  <data name="RuntimeCompactionSaveFailed" xml:space="preserve">
+    <value>컨텍스트가 압축되었지만 업데이트된 대화를 저장할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeCompactionToFitReasonStartNew" xml:space="preserve">
+    <value>모델에 맞게 대화를 압축할 수 없습니다. {reason} 새 채팅을 시작하세요.</value>
+  </data>
+  <data name="RuntimeCompactionToFitStartNew" xml:space="preserve">
+    <value>모델에 맞게 대화를 압축할 수 없습니다. 새 채팅을 시작하세요.</value>
+  </data>
+  <data name="RuntimeContextOverflowCompacting" xml:space="preserve">
+    <value>대화가 모델의 컨텍스트 한도를 초과했습니다. 이전 메시지를 압축하는 중…</value>
+  </data>
+  <data name="RuntimeContextTerminalConnections" xml:space="preserve">
+    <value>{count, plural, other {터미널 연결 #개}}</value>
+  </data>
+  <data name="RuntimeContextUnavailableRetry" xml:space="preserve">
+    <value>선택한 작업 공간 컨텍스트를 일시적으로 사용할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="RuntimeContextWorkingDirectories" xml:space="preserve">
+    <value>{count, plural, other {작업 디렉터리 #개}}</value>
+  </data>
+  <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
+    <value>이 에이전트 대화는 다른 작업 공간에 속해 있습니다.</value>
+  </data>
+  <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
+    <value>손상된 대화</value>
+  </data>
+  <data name="RuntimeConversationTitleCorruptMetadata" xml:space="preserve">
+    <value>손상된 대화 메타데이터</value>
+  </data>
+  <data name="RuntimeConversationTitleImage" xml:space="preserve">
+    <value>이미지 대화</value>
+  </data>
+  <data name="RuntimeConversationTitleUnavailable" xml:space="preserve">
+    <value>사용할 수 없는 대화</value>
+  </data>
+  <data name="RuntimeConversationTitleUntitled" xml:space="preserve">
+    <value>제목 없는 대화</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevocationUnconfirmed" xml:space="preserve">
+    <value>데스크톱 자동화에 내부 오류가 발생했습니다. 실행이 중지되었지만 에이전트 권한 해지를 확인할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevoked" xml:space="preserve">
+    <value>데스크톱 자동화에 내부 오류가 발생했습니다. 실행이 중지되고 권한이 해지되었습니다. 계속하기 전에 다른 앱을 확인하세요.</value>
+  </data>
+  <data name="RuntimeDisposed" xml:space="preserve">
+    <value>에이전트 런타임이 해제되었습니다.</value>
+  </data>
+  <data name="RuntimeDisposedAuthorityDiscarded" xml:space="preserve">
+    <value>에이전트 런타임이 해제되어 실행 로컬 권한이 폐기되었습니다.</value>
+  </data>
+  <data name="RuntimeExternalActionFinished" xml:space="preserve">
+    <value>외부 MCP 작업이 완료되었습니다.</value>
+  </data>
+  <data name="RuntimeExternalOutcomeUncertain" xml:space="preserve">
+    <value>외부 작업의 결과가 불확실합니다. 계속하기 전에 작업 공간을 점검하고 실행을 지우세요.</value>
+  </data>
+  <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
+    <value>외부 작업 정책을 새로 고칠 수 없습니다. 작업을 다시 시도하세요.</value>
+  </data>
+  <data name="RuntimeFailureRevocationUnconfirmed" xml:space="preserve">
+    <value>{message} 에이전트 권한 해지를 확인할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeFollowUpEditTooLarge" xml:space="preserve">
+    <value>편집한 메시지가 제한된 대기열 크기를 초과합니다.</value>
+  </data>
+  <data name="RuntimeFollowUpMoved" xml:space="preserve">
+    <value>대기열의 메시지가 이동되었습니다.</value>
+  </data>
+  <data name="RuntimeFollowUpNotFound" xml:space="preserve">
+    <value>대기열의 메시지를 더 이상 사용할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeFollowUpPositionUnavailable" xml:space="preserve">
+    <value>요청한 대기열 위치를 더 이상 사용할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeFollowUpQueueFull" xml:space="preserve">
+    <value>제한된 후속 메시지 대기열이 가득 찼습니다.</value>
+  </data>
+  <data name="RuntimeFollowUpQueued" xml:space="preserve">
+    <value>에이전트가 멈추는 시점에 후속 메시지가 실행됩니다.</value>
+  </data>
+  <data name="RuntimeFollowUpRemoved" xml:space="preserve">
+    <value>대기열의 메시지가 제거되었습니다.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringAhead" xml:space="preserve">
+    <value>방향 조정 메시지는 일반 후속 메시지보다 먼저 처리됩니다.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringQueued" xml:space="preserve">
+    <value>메시지는 다음 안전한 에이전트 전환 시점에 전송됩니다.</value>
+  </data>
+  <data name="RuntimeFollowUpTargetRefreshFailed" xml:space="preserve">
+    <value>대기 중인 후속 메시지 대상을 새로 고칠 수 없으며 에이전트 권한 해지도 확인할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeFollowUpUnavailable" xml:space="preserve">
+    <value>제어된 턴이 활성 상태일 때만 메시지를 대기열에 추가할 수 있습니다.</value>
+  </data>
+  <data name="RuntimeFollowUpUpdated" xml:space="preserve">
+    <value>대기열의 메시지가 업데이트되었습니다.</value>
+  </data>
+  <data name="RuntimeFullAccessAlreadyOn" xml:space="preserve">
+    <value>이 실행에는 이미 전체 액세스가 활성화되어 있습니다.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabled" xml:space="preserve">
+    <value>이 실행의 에이전트 작업에 전체 액세스가 활성화되었습니다.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabledStatus" xml:space="preserve">
+    <value>이 실행의 에이전트 작업에 전체 액세스가 활성화되었습니다. 언제든지 비활성화하거나 실행을 중지할 수 있습니다.</value>
+  </data>
+  <data name="RuntimeFullAccessExpiredRetry" xml:space="preserve">
+    <value>전체 액세스가 만료되었지만 정책 변경을 확인할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="RuntimeFullAccessRetry" xml:space="preserve">
+    <value>전체 액세스를 확인할 수 없습니다. 모드를 다시 변경해 보세요.</value>
+  </data>
+  <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
+    <value>전송하기 전에 이 작업 공간 대화에서 숨겨진 콘텐츠를 선택하세요.</value>
+  </data>
+  <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
+    <value>선택한 숨겨진 콘텐츠를 사용할 수 없습니다. {secretStore}의 잠금을 해제하거나 원본 없이 전송하세요.</value>
+  </data>
+  <data name="RuntimeHiddenOriginalsNotStored" xml:space="preserve">
+    <value>대화가 숨겨진 콘텐츠와 함께 저장되었지만 일부 원본을 {secretStore}에 저장할 수 없습니다. Asura를 다시 시작한 후에는 해당 원본을 사용할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeManifestNotFrozen" xml:space="preserve">
+    <value>구성된 MCP 도구 매니페스트를 안전하게 고정할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedQuarantined" xml:space="preserve">
+    <value>실행 중 MCP 매니페스트가 변경되었습니다. MCP 세션이 닫혔으며 지울 때까지 실행이 격리됩니다.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedRevocationUnconfirmed" xml:space="preserve">
+    <value>실행 중 MCP 매니페스트가 변경되었습니다. MCP 세션이 닫혔지만 에이전트 권한 해지를 확인할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeNamingConversation" xml:space="preserve">
+    <value>대화 이름을 지정하는 중…</value>
+  </data>
+  <data name="RuntimeNoActionToCancel" xml:space="preserve">
+    <value>취소할 에이전트 작업이 없습니다.</value>
+  </data>
+  <data name="RuntimeNoLiveRun" xml:space="preserve">
+    <value>업데이트할 활성 실행이 없습니다. 입력창에 선택된 모드는 다음 프롬프트에 적용됩니다.</value>
+  </data>
+  <data name="RuntimeNoRunToStop" xml:space="preserve">
+    <value>중지할 에이전트 실행이 없습니다.</value>
+  </data>
+  <data name="RuntimePanelMembershipChanged" xml:space="preserve">
+    <value>이 실행의 정확한 패널 구성이 변경되었습니다. 계속하기 전에 지우세요.</value>
+  </data>
+  <data name="RuntimePolicyAlreadyChanging" xml:space="preserve">
+    <value>다른 에이전트 정책 변경이 이미 진행 중입니다.</value>
+  </data>
+  <data name="RuntimePolicyChangeInProgress" xml:space="preserve">
+    <value>다른 에이전트 수명 주기 또는 정책 변경이 이미 진행 중입니다.</value>
+  </data>
+  <data name="RuntimePolicyProviderMismatch" xml:space="preserve">
+    <value>신뢰된 에이전트 정책이 사용 가능한 공급자 프로필 및 모델과 일치하지 않습니다.</value>
+  </data>
+  <data name="RuntimePreparingFollowUp" xml:space="preserve">
+    <value>대기 중인 후속 메시지를 준비하는 중…</value>
+  </data>
+  <data name="RuntimeProviderChangedSendAgain" xml:space="preserve">
+    <value>요청을 준비하는 동안 AI 공급자 프로필이 변경되었습니다. 다시 전송하세요.</value>
+  </data>
+  <data name="RuntimeProviderMismatch" xml:space="preserve">
+    <value>확인된 AI 공급자 프로필이 선택한 프로필과 일치하지 않습니다.</value>
+  </data>
+  <data name="RuntimeProviderNotPrepared" xml:space="preserve">
+    <value>선택한 AI 공급자 또는 모델을 준비할 수 없습니다. 선택 항목을 확인한 후 다시 전송하세요.</value>
+  </data>
+  <data name="RuntimeProviderRequestFailed" xml:space="preserve">
+    <value>응답이 완료되기 전에 공급자 요청이 실패했습니다.</value>
+  </data>
+  <data name="RuntimeQuestionCanceled" xml:space="preserve">
+    <value>에이전트 질문이 취소되었습니다.</value>
+  </data>
+  <data name="RuntimeQuestionExpired" xml:space="preserve">
+    <value>해당 에이전트 질문이 만료되었습니다.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredBeforeResponse" xml:space="preserve">
+    <value>응답이 수락되기 전에 해당 질문이 만료되었습니다.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredReturning" xml:space="preserve">
+    <value>질문이 만료되었습니다. 해당 결과를 공급자에게 반환하는 중…</value>
+  </data>
+  <data name="RuntimeQuestionNotPending" xml:space="preserve">
+    <value>해당 에이전트 질문은 더 이상 대기 중이 아닙니다.</value>
+  </data>
+  <data name="RuntimeQuestionResponseDiscarded" xml:space="preserve">
+    <value>실행 대상이 변경되어 응답이 폐기되었습니다.</value>
+  </data>
+  <data name="RuntimeQuestionResponseInProgress" xml:space="preserve">
+    <value>해당 에이전트 질문에 대한 응답이 이미 적용 중입니다.</value>
+  </data>
+  <data name="RuntimeQuestionSkipped" xml:space="preserve">
+    <value>질문을 건너뛰었습니다.</value>
+  </data>
+  <data name="RuntimeQuestionSkippedContinuing" xml:space="preserve">
+    <value>질문을 건너뛰었습니다. 공급자 턴을 계속 진행하는 중…</value>
+  </data>
+  <data name="RuntimeQuestionSkippedReturning" xml:space="preserve">
+    <value>질문을 건너뛰었습니다. 해당 결과를 공급자에게 반환하는 중…</value>
+  </data>
+  <data name="RuntimeQuestionTargetChanged" xml:space="preserve">
+    <value>응답을 적용하기 전에 실행 대상이 변경되었습니다.</value>
+  </data>
+  <data name="RuntimeRecentMessagesNotSaved" xml:space="preserve">
+    <value>최근 메시지를 저장할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeResolvingScope" xml:space="preserve">
+    <value>선택한 패널 범위를 확인하는 중…</value>
+  </data>
+  <data name="RuntimeResumingConversation" xml:space="preserve">
+    <value>대화를 재개하는 중…</value>
+  </data>
+  <data name="RuntimeReturningToolResult" xml:space="preserve">
+    <value>제어된 도구 결과를 공급자에게 반환하는 중…</value>
+  </data>
+  <data name="RuntimeReturningToolResults" xml:space="preserve">
+    <value>제어된 도구 결과를 공급자에게 반환하는 중…</value>
+  </data>
+  <data name="RuntimeRouteNotUpdated" xml:space="preserve">
+    <value>대화 경로를 안전하게 업데이트할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeRunNotRegistered" xml:space="preserve">
+    <value>제어된 에이전트 실행을 등록할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeRunningTool" xml:space="preserve">
+    <value>{tool} 실행 중…</value>
+  </data>
+  <data name="RuntimeSaveBlockedByCredentialFilter" xml:space="preserve">
+    <value>자격 증명 필터가 이 대화의 일부 저장을 차단했습니다.</value>
+  </data>
+  <data name="RuntimeSaveDataInvalid" xml:space="preserve">
+    <value>로컬 대화 데이터의 유효성을 검사할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeSaveDatabaseFailed" xml:space="preserve">
+    <value>로컬 데이터베이스에 이 대화를 저장할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
+    <value>{reason} 다시 시작하기 전에 이 작업 공간을 열어 두고 필요한 메시지를 복사하세요.</value>
+  </data>
+  <data name="RuntimeSaveFailedStatus" xml:space="preserve">
+    <value>이 대화를 로컬에 저장할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeSaveInterrupted" xml:space="preserve">
+    <value>대화 저장이 중단되었습니다.</value>
+  </data>
+  <data name="RuntimeSaveNotReady" xml:space="preserve">
+    <value>대화를 저장할 준비가 되지 않았습니다.</value>
+  </data>
+  <data name="RuntimeSaveOverLimits" xml:space="preserve">
+    <value>로컬 저장 제한 내에서 대화를 준비할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeSaveRevisionConflict" xml:space="preserve">
+    <value>저장된 버전이 충돌하여 이 대화를 업데이트할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeSavedContextNotRefreshed" xml:space="preserve">
+    <value>저장된 대화의 시스템 컨텍스트를 안전하게 새로 고칠 수 없습니다.</value>
+  </data>
+  <data name="RuntimeSavedNotResumable" xml:space="preserve">
+    <value>저장된 대화를 안전하게 재개할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeSetupConversationRetry" xml:space="preserve">
+    <value>이 턴을 위한 대화를 준비할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="RuntimeSetupManifestRetry" xml:space="preserve">
+    <value>에이전트가 도구 매니페스트를 초기화할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="RuntimeSetupProviderRetry" xml:space="preserve">
+    <value>선택한 AI 공급자를 초기화할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="RuntimeSetupRegisterRetry" xml:space="preserve">
+    <value>에이전트가 이 실행을 등록할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="RuntimeSetupTurnRetry" xml:space="preserve">
+    <value>에이전트가 이 턴을 시작할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="RuntimeSteeringAlreadyChecking" xml:space="preserve">
+    <value>다른 방향 조정 업데이트를 이미 확인 중입니다.</value>
+  </data>
+  <data name="RuntimeSteeringApplied" xml:space="preserve">
+    <value>방향 조정 업데이트가 이 공급자 응답에 적용되었습니다.</value>
+  </data>
+  <data name="RuntimeSteeringAppliedWaiting" xml:space="preserve">
+    <value>방향 조정 적용됨 · 수정된 공급자 응답을 기다리는 중…</value>
+  </data>
+  <data name="RuntimeSteeringCanceled" xml:space="preserve">
+    <value>방향 조정 업데이트가 취소되었습니다.</value>
+  </data>
+  <data name="RuntimeSteeringCannotRestart" xml:space="preserve">
+    <value>공급자가 수정된 응답을 시작할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeSteeringChecking" xml:space="preserve">
+    <value>현재 실행을 기준으로 방향 조정 업데이트를 확인하는 중…</value>
+  </data>
+  <data name="RuntimeSteeringEarlierResponse" xml:space="preserve">
+    <value>해당 방향 조정 업데이트는 이전 공급자 응답에 속합니다.</value>
+  </data>
+  <data name="RuntimeSteeringInputTooLarge" xml:space="preserve">
+    <value>결합된 사용자 입력이 공급자 턴 제한을 초과합니다.</value>
+  </data>
+  <data name="RuntimeSteeringLifecycleChanged" xml:space="preserve">
+    <value>방향 조정을 적용하기 전에 실행 수명 주기가 변경되었습니다.</value>
+  </data>
+  <data name="RuntimeSteeringOnlyWhileStreaming" xml:space="preserve">
+    <value>방향 조정은 초기 공급자 응답이 스트리밍되는 동안에만 사용할 수 있습니다.</value>
+  </data>
+  <data name="RuntimeSteeringPolicyChanged" xml:space="preserve">
+    <value>방향 조정을 적용하기 전에 제어된 실행 정책이 변경되었습니다.</value>
+  </data>
+  <data name="RuntimeSteeringProviderChanged" xml:space="preserve">
+    <value>방향 조정을 적용하기 전에 고정된 AI 공급자 프로필이 변경되었습니다.</value>
+  </data>
+  <data name="RuntimeSteeringResponseFinished" xml:space="preserve">
+    <value>방향 조정을 적용하기 전에 초기 공급자 응답이 완료되었습니다.</value>
+  </data>
+  <data name="RuntimeSteeringRunInactive" xml:space="preserve">
+    <value>해당 에이전트 실행은 더 이상 활성 상태가 아닙니다.</value>
+  </data>
+  <data name="RuntimeSteeringTargetChanged" xml:space="preserve">
+    <value>방향 조정을 적용하기 전에 에이전트 대상이 변경되었습니다.</value>
+  </data>
+  <data name="RuntimeSteeringTargetNotRechecked" xml:space="preserve">
+    <value>정확한 에이전트 대상을 다시 확인할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeSteeringTargetUnavailable" xml:space="preserve">
+    <value>정확한 에이전트 대상을 더 이상 사용할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeSteeringTranscriptChanged" xml:space="preserve">
+    <value>방향 조정을 적용하기 전에 실행 기록이 변경되었습니다.</value>
+  </data>
+  <data name="RuntimeStopped" xml:space="preserve">
+    <value>에이전트가 중지되었습니다.</value>
+  </data>
+  <data name="RuntimeStoppedBeforeYolo" xml:space="preserve">
+    <value>YOLO가 활성화되기 전에 실행이 중지되었습니다.</value>
+  </data>
+  <data name="RuntimeStoppedNotResumable" xml:space="preserve">
+    <value>중지된 대화를 안전하게 재개할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmed" xml:space="preserve">
+    <value>에이전트가 로컬에서 중지되었으나 권한 해지를 확인할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmedResult" xml:space="preserve">
+    <value>에이전트가 중지되었지만 권한 해지를 확인할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeStoppedRevoked" xml:space="preserve">
+    <value>에이전트가 중지되었습니다. 패널 권한이 해지되었습니다.</value>
+  </data>
+  <data name="RuntimeStopping" xml:space="preserve">
+    <value>에이전트를 중지하고 권한을 해지하는 중…</value>
+  </data>
+  <data name="RuntimeTerminalsPartlyWritable" xml:space="preserve">
+    <value>전체 {total, number}개 터미널 중 {available, number}개에서 제어된 입력을 사용할 수 있으며, 나머지는 읽기/대기 전용으로 유지됩니다.</value>
+  </data>
+  <data name="RuntimeTerminalsReadOnly" xml:space="preserve">
+    <value>{count, plural, other {현재 #개의 터미널은 제어된 읽기 및 대기만 지원합니다. 실제 사용자 입력이 안전하게 선점할 수 있을 때까지 에이전트 입력은 비활성화 상태로 유지됩니다.}}</value>
+  </data>
+  <data name="RuntimeTopologyRefreshFailed" xml:space="preserve">
+    <value>작업 공간 토폴로지를 새로 고칠 수 없으며 에이전트 권한 해지도 확인할 수 없습니다.</value>
+  </data>
+  <data name="RuntimeTurnCanceled" xml:space="preserve">
+    <value>제어된 에이전트 턴이 취소되었습니다.</value>
+  </data>
+  <data name="RuntimeTurnCompleted" xml:space="preserve">
+    <value>제어된 에이전트 턴이 완료되었습니다.</value>
+  </data>
+  <data name="RuntimeTurnStoppedInternally" xml:space="preserve">
+    <value>Asura 내부 문제로 인해 에이전트의 턴이 중지되었습니다. 메시지를 다시 전송해 보세요.</value>
+  </data>
+  <data name="RuntimeWaitForCurrentWork" xml:space="preserve">
+    <value>현재 진행 중인 공급자 작업, 패널 작업 또는 정책 변경이 완료될 때까지 기다리세요.</value>
+  </data>
+  <data name="RuntimeWaitingForApproval" xml:space="preserve">
+    <value>단일 작업 승인을 기다리는 중…</value>
+  </data>
+  <data name="RuntimeWaitingForCapability" xml:space="preserve">
+    <value>{title} 기능을 허용하거나 꺼짐으로 유지할지 선택을 기다리는 중…</value>
+  </data>
+  <data name="RuntimeWaitingForClarification" xml:space="preserve">
+    <value>민감하지 않은 추가 설명을 기다리는 중…</value>
+  </data>
+  <data name="RuntimeWaitingForDesktopAccess" xml:space="preserve">
+    <value>Asura가 다른 앱을 제어할 수 있도록 허용을 기다리는 중…</value>
+  </data>
+  <data name="RuntimeWorkspaceIdentityChanged" xml:space="preserve">
+    <value>이 실행의 작업 공간 ID가 변경되었습니다. 계속하기 전에 지우세요.</value>
+  </data>
+  <data name="RuntimeYoloDisabled" xml:space="preserve">
+    <value>YOLO가 비활성화되었습니다.</value>
+  </data>
+  <data name="RuntimeYoloDisabledStatus" xml:space="preserve">
+    <value>YOLO가 비활성화되었습니다. 작업별 터미널 정책이 다시 활성화되었습니다.</value>
+  </data>
+  <data name="RuntimeYoloExpired" xml:space="preserve">
+    <value>YOLO 허용 시간이 만료되었습니다.</value>
+  </data>
+  <data name="RuntimeYoloExpiredStatus" xml:space="preserve">
+    <value>YOLO가 만료되었습니다. 작업별 터미널 정책이 다시 활성화되었습니다.</value>
+  </data>
+  <data name="RuntimeYoloNotEnabled" xml:space="preserve">
+    <value>이 실행에는 YOLO가 활성화되어 있지 않습니다.</value>
+  </data>
+  <data name="RuntimeYoloNotExpired" xml:space="preserve">
+    <value>YOLO 허용 시간이 아직 만료되지 않았습니다.</value>
+  </data>
+  <data name="ScopeActingIn" xml:space="preserve">
+    <value>작업 대상 · {target}</value>
+  </data>
+  <data name="ScopeActivePanel" xml:space="preserve">
+    <value>활성 패널</value>
+  </data>
+  <data name="ScopeChooseTerminals" xml:space="preserve">
+    <value>{maximum, plural, other {이 작업 공간에서 활성 터미널을 1개 이상 #개 이하로 선택하세요.}}</value>
+  </data>
+  <data name="ScopeCurrentTab" xml:space="preserve">
+    <value>현재 탭</value>
+  </data>
+  <data name="ScopeNoLiveTerminals" xml:space="preserve">
+    <value>이 작업 공간에 사용 가능한 활성 터미널 세션이 없습니다.</value>
+  </data>
+  <data name="ScopeNoPanelOpen" xml:space="preserve">
+    <value>에이전트에 요청을 보내기 전에 터미널, 브라우저, 파일, 통계 또는 프로세스 패널을 여세요.</value>
+  </data>
+  <data name="ScopeSelectAtLeastOne" xml:space="preserve">
+    <value>전송하기 전에 활성 터미널을 하나 이상 선택하세요.</value>
+  </data>
+  <data name="ScopeSelectCapablePanel" xml:space="preserve">
+    <value>터미널, 브라우저, 파일, 통계 또는 프로세스 패널을 선택하거나 더 넓은 에이전트 범위를 선택하세요.</value>
+  </data>
+  <data name="ScopeSelectNoMore" xml:space="preserve">
+    <value>{maximum, plural, other {터미널은 최대 #개까지 선택하세요.}}</value>
+  </data>
+  <data name="ScopeSelectPanel" xml:space="preserve">
+    <value>활성 패널 선택</value>
+  </data>
+  <data name="ScopeSelectedCount" xml:space="preserve">
+    <value>{count, plural, other {#개 선택됨}}</value>
+  </data>
+  <data name="ScopeSelectedTerminals" xml:space="preserve">
+    <value>선택한 터미널</value>
+  </data>
+  <data name="ScopeTerminalNotLive" xml:space="preserve">
+    <value>선택한 터미널 중 하나가 더 이상 활성 상태가 아닙니다. 전송하기 전에 선택한 터미널을 확인하세요.</value>
+  </data>
+  <data name="ScopeTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, other {터미널 #개 선택됨. 실행이 시작되면 선택이 잠깁니다.}}</value>
+  </data>
+  <data name="SecretsPreviouslySent" xml:space="preserve">
+    <value>이전에 {destination}에 원시 비밀 값을 전송했습니다.</value>
+  </data>
+  <data name="SecretsWillBeSent" xml:space="preserve">
+    <value>다음 요청 시 이 메시지의 비밀 값이 {destination}에 전송됩니다. 숨긴 상태로 유지하려면 클릭하세요.</value>
+  </data>
+  <data name="SecretsWillStayHidden" xml:space="preserve">
+    <value>다음 요청 시 이 메시지의 비밀 값은 숨겨진 상태로 유지됩니다. 한 번 전송하려면 클릭하세요.</value>
+  </data>
+  <data name="SelectedProviderFallback" xml:space="preserve">
+    <value>선택한 공급자</value>
+  </data>
+  <data name="SendButton" xml:space="preserve">
+    <value>전송</value>
+  </data>
+  <data name="SendFailed" xml:space="preserve">
+    <value>Asura에서 이 메시지를 전송할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="SendPromptName" xml:space="preserve">
+    <value>AI 에이전트 프롬프트 전송</value>
+  </data>
+  <data name="SendRawSecretsCheckBox" xml:space="preserve">
+    <value>원시 비밀 값 전송</value>
+  </data>
+  <data name="SendRawSecretsExplanation" xml:space="preserve">
+    <value>이 새 메시지의 비밀 값을 {provider} / {model}에 전송합니다. 전송 후에는 꺼집니다. 다음 요청에서 메시지의 비밀 값을 전송하려면 해당 메시지의 잠금 버튼을 사용하세요. 비밀 값 표시는 로컬에서만 보여줍니다.</value>
+  </data>
+  <data name="SendRawSecretsHelpOff" xml:space="preserve">
+    <value>이 메시지의 비밀 값은 모델에 공개되지 않고 숨겨집니다.</value>
+  </data>
+  <data name="SendRawSecretsHelpOn" xml:space="preserve">
+    <value>이 메시지의 비밀 값이 {provider} / {model}에 전송됩니다. 전송 후에는 꺼집니다.</value>
+  </data>
+  <data name="ServiceTierComboName" xml:space="preserve">
+    <value>AI 서비스 등급</value>
+  </data>
+  <data name="ServiceTierFlex" xml:space="preserve">
+    <value>플렉스</value>
+  </data>
+  <data name="ServiceTierLabel" xml:space="preserve">
+    <value>속도</value>
+  </data>
+  <data name="ServiceTierPriority" xml:space="preserve">
+    <value>우선</value>
+  </data>
+  <data name="ServiceTierStandard" xml:space="preserve">
+    <value>표준</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>닫힘</value>
+  </data>
+  <data name="SessionClosing" xml:space="preserve">
+    <value>닫는 중</value>
+  </data>
+  <data name="SessionConnecting" xml:space="preserve">
+    <value>연결 중</value>
+  </data>
+  <data name="SessionDegraded" xml:space="preserve">
+    <value>성능 저하</value>
+  </data>
+  <data name="SessionEnded" xml:space="preserve">
+    <value>종료됨</value>
+  </data>
+  <data name="SessionFailed" xml:space="preserve">
+    <value>실패함</value>
+  </data>
+  <data name="SessionHealthy" xml:space="preserve">
+    <value>정상</value>
+  </data>
+  <data name="SessionNotResponding" xml:space="preserve">
+    <value>응답 없음</value>
+  </data>
+  <data name="SessionRunning" xml:space="preserve">
+    <value>실행 중</value>
+  </data>
+  <data name="SessionStarting" xml:space="preserve">
+    <value>시작 중</value>
+  </data>
+  <data name="SetupCredentialsHelp" xml:space="preserve">
+    <value>에이전트 기본값을 선택하고 AI 공급자를 연결하세요. 자격 증명은 {store}에 보관됩니다.</value>
+  </data>
+  <data name="SetupRequiredBody" xml:space="preserve">
+    <value>AI 설정에서 에이전트가 사용할 모델을 선택하세요.</value>
+  </data>
+  <data name="SetupRequiredHeading" xml:space="preserve">
+    <value>AI 설정 필요</value>
+  </data>
+  <data name="StateApproval" xml:space="preserve">
+    <value>승인 대기</value>
+  </data>
+  <data name="StateCapabilityRequest" xml:space="preserve">
+    <value>기능 요청</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>실패</value>
+  </data>
+  <data name="StateInputNeeded" xml:space="preserve">
+    <value>입력 필요</value>
+  </data>
+  <data name="StateStopped" xml:space="preserve">
+    <value>중지됨</value>
+  </data>
+  <data name="StateStopping" xml:space="preserve">
+    <value>중지 중</value>
+  </data>
+  <data name="StateThinking" xml:space="preserve">
+    <value>생각 중</value>
+  </data>
+  <data name="StateToolActive" xml:space="preserve">
+    <value>도구 실행 중</value>
+  </data>
+  <data name="StatisticsAvailableNotice" xml:space="preserve">
+    <value>로컬 리소스 통계를 사용할 수 있습니다.</value>
+  </data>
+  <data name="StatisticsDisabledNotice" xml:space="preserve">
+    <value>이 작업 공간에서는 로컬 리소스 통계가 비활성화되어 있습니다.</value>
+  </data>
+  <data name="StopRunName" xml:space="preserve">
+    <value>AI 에이전트 실행 중지</value>
+  </data>
+  <data name="StopRunTooltip" xml:space="preserve">
+    <value>모델을 변경하거나 새 메시지를 보내려면 이 실행을 중지하세요</value>
+  </data>
+  <data name="StoredCredentialCount" xml:space="preserve">
+    <value>{count, plural, other {저장된 자격 증명 #개}}</value>
+  </data>
+  <data name="TargetNounDatabase" xml:space="preserve">
+    <value>데이터베이스</value>
+  </data>
+  <data name="TargetNounGitRepository" xml:space="preserve">
+    <value>Git 저장소</value>
+  </data>
+  <data name="TargetNounWeb" xml:space="preserve">
+    <value>웹</value>
+  </data>
+  <data name="TargetSelectedPanels" xml:space="preserve">
+    <value>선택한 패널</value>
+  </data>
+  <data name="TargetSelectedPanelsIn" xml:space="preserve">
+    <value>{workspace}의 선택한 패널</value>
+  </data>
+  <data name="TargetThisConnection" xml:space="preserve">
+    <value>이 연결</value>
+  </data>
+  <data name="TargetThisPanel" xml:space="preserve">
+    <value>이 패널</value>
+  </data>
+  <data name="TargetThisTab" xml:space="preserve">
+    <value>이 탭</value>
+  </data>
+  <data name="TargetThisWorkspace" xml:space="preserve">
+    <value>이 작업 공간</value>
+  </data>
+  <data name="TerminalSelectionHelp" xml:space="preserve">
+    <value>터미널과 탭 레이블은 신뢰할 수 없습니다. 정확한 식별자: {identity}.</value>
+  </data>
+  <data name="TerminalSelectionName" xml:space="preserve">
+    <value>{tab} 탭의 {panel} 터미널을 AI 에이전트 범위에 포함</value>
+  </data>
+  <data name="TerminalToolsAvailableNotice" xml:space="preserve">
+    <value>터미널 도구를 사용할 수 있습니다.</value>
+  </data>
+  <data name="ThinkingEllipsis" xml:space="preserve">
+    <value>생각 중…</value>
+  </data>
+  <data name="TokenCount" xml:space="preserve">
+    <value>{count, plural, other {토큰 #개}}</value>
+  </data>
+  <data name="TokenUsageName" xml:space="preserve">
+    <value>AI 토큰 사용량 · {usage}</value>
+  </data>
+  <data name="ToolActivityName" xml:space="preserve">
+    <value>AI 에이전트 도구 활동</value>
+  </data>
+  <data name="ToolDetailsExpanderName" xml:space="preserve">
+    <value>AI 에이전트 도구 세부 정보 표시</value>
+  </data>
+  <data name="UntitledPanel" xml:space="preserve">
+    <value>제목 없는 {kind} 패널</value>
+  </data>
+  <data name="UntitledTab" xml:space="preserve">
+    <value>제목 없는 탭</value>
+  </data>
+  <data name="UsageCached" xml:space="preserve">
+    <value>캐시 {tokens}</value>
+  </data>
+  <data name="UsageReasoning" xml:space="preserve">
+    <value>추론 {tokens}</value>
+  </data>
+  <data name="UsageTotals" xml:space="preserve">
+    <value>{total} · 입력 {inputTokens} / 출력 {outputTokens}</value>
+  </data>
+  <data name="YoloMinutesWindow" xml:space="preserve">
+    <value>{minutes}분 동안</value>
+  </data>
+  <data name="YoloUntilChanged" xml:space="preserve">
+    <value>변경되거나 실행이 종료될 때까지</value>
+  </data>
+  <data name="YoloWarning" xml:space="preserve">
+    <value>에이전트 작업이 작업별 승인 없이 실행될 수 있습니다. 선택한 실행 범위, 유형별 호스트 가드, 사용자 선점, 중지 및 감사는 계속 활성 상태로 유지됩니다.</value>
+  </data>
+  <data name="YourAnswerLabel" xml:space="preserve">
+    <value>내 답변</value>
+  </data>
+</root>

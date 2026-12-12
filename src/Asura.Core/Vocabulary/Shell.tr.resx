@@ -1,0 +1,3134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutComponentChromium" xml:space="preserve">
+    <value>Paketle birlikte gelen gömülü Chromium çalışma zamanı</value>
+  </data>
+  <data name="AboutComponentChromiumBinding" xml:space="preserve">
+    <value>Avalonia ekran dışı Chromium bağlaması</value>
+  </data>
+  <data name="AboutComponentDesktopUi" xml:space="preserve">
+    <value>Platformlar arası masaüstü arayüzü</value>
+  </data>
+  <data name="AboutComponentIcons" xml:space="preserve">
+    <value>Arayüz simge seti</value>
+  </data>
+  <data name="AboutComponentRuntime" xml:space="preserve">
+    <value>Yönetilen çalışma zamanı</value>
+  </data>
+  <data name="AboutComponentSsh" xml:space="preserve">
+    <value>SSH ve SFTP bağlantısı</value>
+  </data>
+  <data name="AboutComponentStorage" xml:space="preserve">
+    <value>Şifrelenmiş yerel kalıcı depolama</value>
+  </data>
+  <data name="AboutComponentTerminal" xml:space="preserve">
+    <value>Yerel terminal işleme ve kabuk tümleştirmesi</value>
+  </data>
+  <data name="ActivePanelNotTerminal" xml:space="preserve">
+    <value>Etkin panel terminal girişini kabul etmiyor.</value>
+  </data>
+  <data name="ActivePanelNotTerminalShort" xml:space="preserve">
+    <value>Etkin panel bir terminal değil.</value>
+  </data>
+  <data name="AddPanelNoTab" xml:space="preserve">
+    <value>Panel eklemeden önce bir çalışma alanı sekmesi açın.</value>
+  </data>
+  <data name="AppMenuQuit" xml:space="preserve">
+    <value>{app} uygulamasından çık</value>
+  </data>
+  <data name="AppearanceMaterialWithTerminal" xml:space="preserve">
+    <value>{status}, terminal yarı saydam</value>
+  </data>
+  <data name="BrowserRecoveryName" xml:space="preserve">
+    <value>Tarayıcı kurtarma</value>
+  </data>
+  <data name="BundleExportLocalOnly" xml:space="preserve">
+    <value>Dışa aktarımı kaydetmek için bu bilgisayarda bir konum seçin.</value>
+  </data>
+  <data name="BundleExportPickerTitle" xml:space="preserve">
+    <value>Asura yapılandırmasını dışa aktar</value>
+  </data>
+  <data name="BundleImportLocalOnly" xml:space="preserve">
+    <value>İçe aktarmak için bu bilgisayarda bir dosya seçin.</value>
+  </data>
+  <data name="BundleImportPickerTitle" xml:space="preserve">
+    <value>Asura yapılandırmasını içe aktar</value>
+  </data>
+  <data name="BundlePickerFileType" xml:space="preserve">
+    <value>Asura Yapılandırması</value>
+  </data>
+  <data name="CatalogDeleteConflict" xml:space="preserve">
+    <value>Silinmeden önce başka bir yerde değiştirildi. Yeniden açıp tekrar deneyin.</value>
+  </data>
+  <data name="CatalogItemGone" xml:space="preserve">
+    <value>Bu öğe artık mevcut değil.</value>
+  </data>
+  <data name="CatalogItemUndeletable" xml:space="preserve">
+    <value>Bu öğe silinemez.</value>
+  </data>
+  <data name="CatalogNameTaken" xml:space="preserve">
+    <value>Bu ada sahip başka bir öğe zaten var. Başka bir ad seçin.</value>
+  </data>
+  <data name="CatalogSaveConflict" xml:space="preserve">
+    <value>Kaydedilmeden önce başka bir yerde değiştirildi. Yeniden açıp tekrar deneyin.</value>
+  </data>
+  <data name="CensusNothingRunning" xml:space="preserve">
+    <value>Çalışan bir şey yok.</value>
+  </data>
+  <data name="CensusQuitEnds" xml:space="preserve">
+    <value>{coverage, select, partial {Diğerleri kontrol edilemedi. } other {}}Çıkmak {target, select, it {onu} other {onları}} sonlandırır.</value>
+  </data>
+  <data name="CensusUnconfirmed" xml:space="preserve">
+    <value>Asura tüm oturumların boşta olduğunu doğrulayamadı. Çıkmak hâlâ çalışmakta olanları sonlandırır.</value>
+  </data>
+  <data name="ChartLatest" xml:space="preserve">
+    <value>En son {value}</value>
+  </data>
+  <data name="ChartNoSample" xml:space="preserve">
+    <value>Örnek yok</value>
+  </data>
+  <data name="ChartNoSamples" xml:space="preserve">
+    <value>Henüz örnek yok</value>
+  </data>
+  <data name="ChartReadoutAgo" xml:space="preserve">
+    <value>{value} · {age}</value>
+  </data>
+  <data name="ChartReadoutNow" xml:space="preserve">
+    <value>{value} · şimdi</value>
+  </data>
+  <data name="ChartScaleHelp" xml:space="preserve">
+    <value>0 ile {ceiling} arası ölçek</value>
+  </data>
+  <data name="ChartSummary" xml:space="preserve">
+    <value>En son {latest}, en düşük {lowest}, en yüksek {highest}, {trend, select, rising {yükseliyor} falling {düşüyor} other {sabit}}</value>
+  </data>
+  <data name="CliInstallFailedReason" xml:space="preserve">
+    <value>Komut satırı aracı yüklenemedi: {reason}</value>
+  </data>
+  <data name="CliInstallFailedTitle" xml:space="preserve">
+    <value>Komut satırı aracı yüklenemedi</value>
+  </data>
+  <data name="CliInstallMacOnly" xml:space="preserve">
+    <value>Komut satırı aracı yalnızca Mac üzerindeki Asura uygulamasından yüklenebilir.</value>
+  </data>
+  <data name="CliInstallNeedsAdministrator" xml:space="preserve">
+    <value>Komut satırı aracı yüklenmedi. /usr/local/bin konumuna yazmak için yönetici izni gerekiyor.</value>
+  </data>
+  <data name="CliInstalledDetail" xml:space="preserve">
+    <value>Bir klasörü Asura'da o konumda bir terminal olarak açmak için terminalde “{command}” komutunu çalıştırın veya “{filesOption}” ya da “{gitOption}” seçeneğini ekleyin.</value>
+  </data>
+  <data name="CliInstalledTitle" xml:space="preserve">
+    <value>Komut satırı aracı yüklendi</value>
+  </data>
+  <data name="CloseConfirmationSaveFailed" xml:space="preserve">
+    <value>Asura bu ayarı kaydedemedi, bu nedenle kapatmadan önce sormaya devam edecek.</value>
+  </data>
+  <data name="CloseFailedDeadline" xml:space="preserve">
+    <value>Bir oturum zamanında kapanmadığı için hâlâ açık. Yeniden kapatmayı deneyin.</value>
+  </data>
+  <data name="CloseFailedSessions" xml:space="preserve">
+    <value>Asura oturumları kapatamadığı için oturumlar hâlâ açık. Yeniden kapatmayı deneyin.</value>
+  </data>
+  <data name="CloseFailedUnconfirmed" xml:space="preserve">
+    <value>Asura her oturumun kapandığını doğrulayamadı. Yeniden kapatmayı deneyin.</value>
+  </data>
+  <data name="CloseNeedsConfirmation" xml:space="preserve">
+    <value>Bir oturumun kapanabilmesi için hâlâ onayınız gerekiyor.</value>
+  </data>
+  <data name="ClosedTabNone" xml:space="preserve">
+    <value>Bu çalışma alanında yeniden açılacak kapalı sekme yok.</value>
+  </data>
+  <data name="CodeEditorSqlDiagnosticsName" xml:space="preserve">
+    <value>SQL tanılamaları</value>
+  </data>
+  <data name="CommandCannotRunHere" xml:space="preserve">
+    <value>“{command}” buradan çalıştırılamaz.</value>
+  </data>
+  <data name="CommandCategoryAgent" xml:space="preserve">
+    <value>Ajan</value>
+  </data>
+  <data name="CommandCategoryApplication" xml:space="preserve">
+    <value>Uygulama</value>
+  </data>
+  <data name="CommandCategoryBrowser" xml:space="preserve">
+    <value>Tarayıcı</value>
+  </data>
+  <data name="CommandCategoryDatabase" xml:space="preserve">
+    <value>Veritabanı</value>
+  </data>
+  <data name="CommandCategoryDocker" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="CommandCategoryEdit" xml:space="preserve">
+    <value>Düzenle</value>
+  </data>
+  <data name="CommandCategoryFiles" xml:space="preserve">
+    <value>Dosyalar</value>
+  </data>
+  <data name="CommandCategoryGit" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="CommandCategoryHelp" xml:space="preserve">
+    <value>Yardım</value>
+  </data>
+  <data name="CommandCategoryKubernetes" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="CommandCategoryPanels" xml:space="preserve">
+    <value>Paneller</value>
+  </data>
+  <data name="CommandCategoryProcesses" xml:space="preserve">
+    <value>İşlemler</value>
+  </data>
+  <data name="CommandCategoryRedis" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="CommandCategoryTabs" xml:space="preserve">
+    <value>Sekmeler</value>
+  </data>
+  <data name="CommandCategoryTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="CommandCategoryView" xml:space="preserve">
+    <value>Görünüm</value>
+  </data>
+  <data name="CommandCategoryWindow" xml:space="preserve">
+    <value>Pencere</value>
+  </data>
+  <data name="CommandCategoryWorkspaces" xml:space="preserve">
+    <value>Çalışma Alanları</value>
+  </data>
+  <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
+    <value>Panel odak yönü desteklenmiyor.</value>
+  </data>
+  <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>Açık çalışma alanı konumu 0 ile 8 arasında olmalıdır.</value>
+  </data>
+  <data name="CommandResourceUnavailable" xml:space="preserve">
+    <value>Asura gereken bir dosya veya oturum kullanılamadığı için bu komutu tamamlayamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="CommandSplitOrientationUnsupported" xml:space="preserve">
+    <value>Bölme yönü desteklenmiyor.</value>
+  </data>
+  <data name="CommandTabNotOpen" xml:space="preserve">
+    <value>Sekme konumu {position} açık değil.</value>
+  </data>
+  <data name="CommandTabPositionOutOfRange" xml:space="preserve">
+    <value>Sekme konumu 0 ile 9 arasında olmalıdır.</value>
+  </data>
+  <data name="CommandUnavailable" xml:space="preserve">
+    <value>Bu komut kullanılamıyor.</value>
+  </data>
+  <data name="CommandUnavailableHere" xml:space="preserve">
+    <value>“{command}” burada kullanılamaz.</value>
+  </data>
+  <data name="CommandUnknown" xml:space="preserve">
+    <value>Asura'da böyle bir komut yok.</value>
+  </data>
+  <data name="CommandWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>Çalışma alanı konumu 0 ile 8 arasında olmalıdır.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Ajan konuşmasını silmeyi onayla</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteButton" xml:space="preserve">
+    <value>Konuşmayı sil</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteDetail" xml:space="preserve">
+    <value>“{title}” ve etkinlik kaydı silinecek.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteHeading" xml:space="preserve">
+    <value>Bu konuşma silinsin mi?</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteNotice" xml:space="preserve">
+    <value>Bir konuşma çalışırken silinemez. Asura silme işlemini geri alamaz.</value>
+  </data>
+  <data name="ConfirmAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Ajan geçmişi saklama değişikliğini onayla</value>
+  </data>
+  <data name="ConfirmAgentRetentionHeading" xml:space="preserve">
+    <value>Ajan geçmişi uygulanıp temizlensin mi?</value>
+  </data>
+  <data name="ConfirmAgentRetentionNotice" xml:space="preserve">
+    <value>Yeni sınırın dışındaki kayıtlı konuşmalar ve etkinlik kayıtları hemen kaldırılır. Devam eden çalıştırma korunur. Dışa aktarımlar hiçbir zaman istemleri veya araç içeriğini içermez.</value>
+  </data>
+  <data name="ConfirmAgentTabAccessibleName" xml:space="preserve">
+    <value>Ajanın bu açık sekmeyi kullanmasına izin ver</value>
+  </data>
+  <data name="ConfirmAgentTabButton" xml:space="preserve">
+    <value>Bu sekmeye izin ver</value>
+  </data>
+  <data name="ConfirmAgentTabDetail" xml:space="preserve">
+    <value>Bu açık sekme “{workspace}” içinde {panels} içeriyor. “{screen}” kayıtlı ekranından (sürüm {version}) açıldı.</value>
+  </data>
+  <data name="ConfirmAgentTabHeading" xml:space="preserve">
+    <value>Ajanın “{tab}” sekmesini kullanmasına izin verilsin mi?</value>
+  </data>
+  <data name="ConfirmAgentTabNotice" xml:space="preserve">
+    <value>Yalnızca bu açık sekmeye izin verilir. Kayıtlı ekran tek başına izin vermez ve sonradan üzerinde yapılan düzenlemeler bu izni başka bir sekmeye yönlendiremez.</value>
+  </data>
+  <data name="ConfirmApplyAndPruneButton" xml:space="preserve">
+    <value>Uygula ve temizle</value>
+  </data>
+  <data name="ConfirmCancelAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Ajan konuşmasını silmeyi iptal et</value>
+  </data>
+  <data name="ConfirmCancelAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Ajan geçmişi saklama değişikliğini iptal et</value>
+  </data>
+  <data name="ConfirmCancelAgentTabAccessibleName" xml:space="preserve">
+    <value>Ajanın bu sekmeyi kullanmasına henüz izin verme</value>
+  </data>
+  <data name="ConfirmCancelClearArtifactAccessibleName" xml:space="preserve">
+    <value>Uygulama tarafından yönetilen depolamayı temizlemeyi iptal et</value>
+  </data>
+  <data name="ConfirmCancelCloseAccessibleName" xml:space="preserve">
+    <value>Kapatmayı iptal et</value>
+  </data>
+  <data name="ConfirmCancelDeleteAccessibleName" xml:space="preserve">
+    <value>Silmeyi iptal et</value>
+  </data>
+  <data name="ConfirmCancelGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Dal silmeyi iptal et</value>
+  </data>
+  <data name="ConfirmCancelGitDiscardAccessibleName" xml:space="preserve">
+    <value>Değişikliği geri almayı iptal et</value>
+  </data>
+  <data name="ConfirmCancelGitDropStashAccessibleName" xml:space="preserve">
+    <value>Stash bırakmayı iptal et</value>
+  </data>
+  <data name="ConfirmCancelGitMergeAccessibleName" xml:space="preserve">
+    <value>Dal birleştirmeyi iptal et</value>
+  </data>
+  <data name="ConfirmCancelGitPushAccessibleName" xml:space="preserve">
+    <value>Dal göndermeyi iptal et</value>
+  </data>
+  <data name="ConfirmCancelGitRebaseAccessibleName" xml:space="preserve">
+    <value>Dal rebase işlemini iptal et</value>
+  </data>
+  <data name="ConfirmCancelGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Uzak depoyu kaldırmayı iptal et</value>
+  </data>
+  <data name="ConfirmCancelGitTrustAccessibleName" xml:space="preserve">
+    <value>Depoya güvenmeyi iptal et</value>
+  </data>
+  <data name="ConfirmCancelHistoryClearAccessibleName" xml:space="preserve">
+    <value>Geçmişi temizlemeyi iptal et</value>
+  </data>
+  <data name="ConfirmCancelHistoryResetAccessibleName" xml:space="preserve">
+    <value>Geçmişi sıfırlamayı iptal et</value>
+  </data>
+  <data name="ConfirmCancelHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Geçmiş saklama değişikliğini iptal et</value>
+  </data>
+  <data name="ConfirmCancelQuitAccessibleName" xml:space="preserve">
+    <value>Çıkmayı iptal et</value>
+  </data>
+  <data name="ConfirmCancelRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Çökme kurtarma verilerini temizlemeyi iptal et</value>
+  </data>
+  <data name="ConfirmCancelRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Çalışma alanı ortamını yeniden oluşturmayı iptal et</value>
+  </data>
+  <data name="ConfirmCancelTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Çalışma alanını sonlandırmayı iptal et</value>
+  </data>
+  <data name="ConfirmCancelWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Çalışma alanını yeniden başlatmayı iptal et</value>
+  </data>
+  <data name="ConfirmClearArtifactDetail" xml:space="preserve">
+    <value>Şu an: {files}, {size}. Temizleme başladığında bu kategorideki tüm dosyalar Asura'nın kendi depolama klasöründen kalıcı olarak silinecek.</value>
+  </data>
+  <data name="ConfirmClearArtifactNotice" xml:space="preserve">
+    <value>Kayıtlı çalışma alanları, ekranlar, bağlantılar, gizli anahtarlar, geçmiş, kurtarma anlık görüntüleri, terminal içeriği, sistem tarafından yönetilen veriler ve etkin oturumlar etkilenmez.</value>
+  </data>
+  <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
+    <value>Asura uygulaması tarafından yönetilen önbelleği temizlemeyi onayla</value>
+  </data>
+  <data name="ConfirmClearCacheHeading" xml:space="preserve">
+    <value>Uygulama tarafından yönetilen önbellek temizlensin mi?</value>
+  </data>
+  <data name="ConfirmClearFilesButton" xml:space="preserve">
+    <value>Dosyaları temizle</value>
+  </data>
+  <data name="ConfirmClearFilesHeading" xml:space="preserve">
+    <value>Bu dosyalar temizlensin mi?</value>
+  </data>
+  <data name="ConfirmClearLogsAccessibleName" xml:space="preserve">
+    <value>Etkin olmayan Asura uygulama günlüklerini temizlemeyi onayla</value>
+  </data>
+  <data name="ConfirmClearLogsHeading" xml:space="preserve">
+    <value>Etkin olmayan uygulama günlükleri temizlensin mi?</value>
+  </data>
+  <data name="ConfirmClearSelectedAccessibleName" xml:space="preserve">
+    <value>Uygulama tarafından yönetilen seçili dosyaları temizlemeyi onayla</value>
+  </data>
+  <data name="ConfirmClearSelectedDetail" xml:space="preserve">
+    <value>Seçili dosyalar kalıcı olarak kaldırılacak.</value>
+  </data>
+  <data name="ConfirmClearSelectedHeading" xml:space="preserve">
+    <value>Uygulama tarafından yönetilen seçili dosyalar temizlensin mi?</value>
+  </data>
+  <data name="ConfirmCloseAnywayButton" xml:space="preserve">
+    <value>Yine de kapat</value>
+  </data>
+  <data name="ConfirmCloseDetail" xml:space="preserve">
+    <value>{sessions, plural, =0 {Kapatmak etkin oturumları sonlandırır. Kaydedilmemiş çalışmalar kaybolabilir.} one {Asura bu oturumun boşta olduğunu doğrulayamadı. Kapatmak oturumu sonlandırır.} other {Asura # oturumun boşta olduğunu doğrulayamadı. Kapatmak oturumları sonlandırır.}}</value>
+  </data>
+  <data name="ConfirmCloseErrorHeading" xml:space="preserve">
+    <value>Kapatma tamamlanamadı</value>
+  </data>
+  <data name="ConfirmClosePanelHeading" xml:space="preserve">
+    <value>Bu panel kapatılsın mi?</value>
+  </data>
+  <data name="ConfirmCloseSessionHeading" xml:space="preserve">
+    <value>Bu oturum kapatılsın mı?</value>
+  </data>
+  <data name="ConfirmCloseSessionsHeading" xml:space="preserve">
+    <value>Etkin oturumlar kapatılsın mı?</value>
+  </data>
+  <data name="ConfirmCloseTabHeading" xml:space="preserve">
+    <value>Bu sekme kapatılsın mı?</value>
+  </data>
+  <data name="ConfirmCloseWindowButton" xml:space="preserve">
+    <value>Pencereyi kapat</value>
+  </data>
+  <data name="ConfirmCloseWindowHeading" xml:space="preserve">
+    <value>Bu pencere kapatılsın mı?</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteDetail" xml:space="preserve">
+    <value>“{name}” kalıcı olarak silinecek. Asura bu işlemi geri alamaz.</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteNotice" xml:space="preserve">
+    <value>Başka bir yerde hâlâ kullanılan öğeler korunur.</value>
+  </data>
+  <data name="ConfirmDeleteAccessibleName" xml:space="preserve">
+    <value>Silmeyi onayla</value>
+  </data>
+  <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı silinsin mi?</value>
+  </data>
+  <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
+    <value>Tarayıcı profili silinsin mi?</value>
+  </data>
+  <data name="ConfirmDeleteCredentialHeading" xml:space="preserve">
+    <value>Kimlik bilgisi silinsin mi?</value>
+  </data>
+  <data name="ConfirmDeleteFileHeading" xml:space="preserve">
+    <value>Dosya silinsin mi?</value>
+  </data>
+  <data name="ConfirmDeleteFolderHeading" xml:space="preserve">
+    <value>Klasör silinsin mi?</value>
+  </data>
+  <data name="ConfirmDeleteMcpServerHeading" xml:space="preserve">
+    <value>MCP sunucusu silinsin mi?</value>
+  </data>
+  <data name="ConfirmDeleteRouteHeading" xml:space="preserve">
+    <value>Rota silinsin mi?</value>
+  </data>
+  <data name="ConfirmDiscardAccessibleName" xml:space="preserve">
+    <value>Kaydedilmemiş değişiklikleri at</value>
+  </data>
+  <data name="ConfirmDiscardLayoutDetail" xml:space="preserve">
+    <value>Izgara, panel boyutları, sıralama ve minimum boyutlarda yapılan kaydedilmemiş değişiklikler kaybolacak.</value>
+  </data>
+  <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
+    <value>Düzen değişiklikleri atılsın mı?</value>
+  </data>
+  <data name="ConfirmDismissErrorAccessibleName" xml:space="preserve">
+    <value>Hatayı kapat</value>
+  </data>
+  <data name="ConfirmDontAskAgain" xml:space="preserve">
+    <value>Bir daha sorma</value>
+  </data>
+  <data name="ConfirmDontSave" xml:space="preserve">
+    <value>Kaydetme</value>
+  </data>
+  <data name="ConfirmFileDeleteButton" xml:space="preserve">
+    <value>Kalıcı olarak sil</value>
+  </data>
+  <data name="ConfirmFileDeleteDetail" xml:space="preserve">
+    <value>“{name}” {provider} konumundan kaldırılacak.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticePermanent" xml:space="preserve">
+    <value>Bu konumda Çöp Kutusu veya sürüm geçmişi yok, bu nedenle silme işlemi kalıcıdır. Asura bu işlemi geri alamaz.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticeVersioned" xml:space="preserve">
+    <value>Asura bu işlemi geri alamaz. Konum sürüm geçmişini sakladığı için bir yönetici daha eski bir sürümü kurtarabilir.</value>
+  </data>
+  <data name="ConfirmForceCloseAccessibleName" xml:space="preserve">
+    <value>Zorla kapatmayı onayla</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Dal silmeyi onayla</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchButton" xml:space="preserve">
+    <value>Dalı sil</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchDetail" xml:space="preserve">
+    <value>Dal birleştirilmemiş olsa bile silinir; yalnızca bu daldan erişilebilen commit'ler geride kalır.</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchHeading" xml:space="preserve">
+    <value>“{name}” dalı silinsin mi?</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchNotice" xml:space="preserve">
+    <value>Asura bu silme işlemini geri alamaz; birleştirilmemiş uç yalnızca Git onu temizleyene kadar reflog'da kalır.</value>
+  </data>
+  <data name="ConfirmGitDiscardAccessibleName" xml:space="preserve">
+    <value>Değişikliği atmayı onayla</value>
+  </data>
+  <data name="ConfirmGitDiscardNotice" xml:space="preserve">
+    <value>Asura çalışma ağacından atılan bir değişikliği geri alamaz.</value>
+  </data>
+  <data name="ConfirmGitDropStashAccessibleName" xml:space="preserve">
+    <value>Stash bırakmayı onayla</value>
+  </data>
+  <data name="ConfirmGitDropStashButton" xml:space="preserve">
+    <value>Stash'i bırak</value>
+  </data>
+  <data name="ConfirmGitDropStashDetail" xml:space="preserve">
+    <value>“{subject}”, uygulanmadan stash listesinden kaldırılır.</value>
+  </data>
+  <data name="ConfirmGitDropStashHeading" xml:space="preserve">
+    <value>Bu stash bırakılsın mı?</value>
+  </data>
+  <data name="ConfirmGitDropStashNotice" xml:space="preserve">
+    <value>Asura bırakılan bir stash'i geri alamaz; kaydı yalnızca Git onu temizleyene kadar kalır.</value>
+  </data>
+  <data name="ConfirmGitMergeAccessibleName" xml:space="preserve">
+    <value>Dal birleştirmeyi onayla</value>
+  </data>
+  <data name="ConfirmGitMergeButton" xml:space="preserve">
+    <value>Birleştir</value>
+  </data>
+  <data name="ConfirmGitMergeDetail" xml:space="preserve">
+    <value>Birleştirme geçerli dala işlenir ve çalışma ağacını yeniden yazar.</value>
+  </data>
+  <data name="ConfirmGitMergeHeading" xml:space="preserve">
+    <value>“{source}” dalı “{target}” ile birleştirilsin mi?</value>
+  </data>
+  <data name="ConfirmGitMergeNotice" xml:space="preserve">
+    <value>Çakışan dosyalar çözülüp commit edilene kadar çalışma kümesinde çakışmalı olarak işaretli kalır.</value>
+  </data>
+  <data name="ConfirmGitPushAccessibleName" xml:space="preserve">
+    <value>Dal göndermeyi onayla</value>
+  </data>
+  <data name="ConfirmGitPushButton" xml:space="preserve">
+    <value>Gönder</value>
+  </data>
+  <data name="ConfirmGitPushDetail" xml:space="preserve">
+    <value>Dalın yerel commit'leri uzak depoya yüklenir ve uzak izleme başvurusu da onlarla birlikte taşınır.</value>
+  </data>
+  <data name="ConfirmGitPushHeading" xml:space="preserve">
+    <value>“{branch}” dalı “{remote}” deposuna gönderilsin mi?</value>
+  </data>
+  <data name="ConfirmGitRebaseAccessibleName" xml:space="preserve">
+    <value>Dal rebase işlemini onayla</value>
+  </data>
+  <data name="ConfirmGitRebaseButton" xml:space="preserve">
+    <value>Rebase et</value>
+  </data>
+  <data name="ConfirmGitRebaseDetail" xml:space="preserve">
+    <value>“{current}” dalına özgü commit'ler “{onto}” üzerine yeniden uygulanır ve kimlikleri yeniden yazılır.</value>
+  </data>
+  <data name="ConfirmGitRebaseHeading" xml:space="preserve">
+    <value>“{current}” dalı “{onto}” üzerine rebase edilsin mi?</value>
+  </data>
+  <data name="ConfirmGitRebaseNotice" xml:space="preserve">
+    <value>Çakışmayla karşılaşan bir rebase işlemi otomatik olarak iptal edilir ve dal olduğu gibi bırakılır.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Uzak depoyu kaldırmayı onayla</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteButton" xml:space="preserve">
+    <value>Uzak depoyu kaldır</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
+    <value>Uzak depo ve uzak izleme dalları bu depodan kaldırılır.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
+    <value>“{name}” uzak deposu kaldırılsın mı?</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteNotice" xml:space="preserve">
+    <value>Uzak sunucunun kendisindeki hiçbir şeye dokunulmaz; uzak depoyu yeniden eklemek onu geri yükler.</value>
+  </data>
+  <data name="ConfirmGitTrustAccessibleName" xml:space="preserve">
+    <value>Depoya güvenmeyi onayla</value>
+  </data>
+  <data name="ConfirmGitTrustButton" xml:space="preserve">
+    <value>Depoya güven</value>
+  </data>
+  <data name="ConfirmGitTrustDetail" xml:space="preserve">
+    <value>“{path}” bu bağlantının oturum açtığı kullanıcıdan farklı bir kullanıcıya ait olduğu için Git bunu açmayı reddediyor. Asura, o makinede oturum açmış kullanıcı için git config --global --add safe.directory {path} komutunu çalıştırır.</value>
+  </data>
+  <data name="ConfirmGitTrustHeading" xml:space="preserve">
+    <value>Bu depoya güvenilsin mi?</value>
+  </data>
+  <data name="ConfirmGitTrustNotice" xml:space="preserve">
+    <value>Git bundan sonra deponun yerel yapılandırmasına güvenecektir. Yalnızca kontrolünüzdeki depolara güvenin.</value>
+  </data>
+  <data name="ConfirmHistoryClearAccessibleName" xml:space="preserve">
+    <value>Geçmişi temizlemeyi onayla</value>
+  </data>
+  <data name="ConfirmHistoryClearDetail" xml:space="preserve">
+    <value>Son açılan çalışma alanları, ekranlar ve bağlantılar listesi temizlenecek.</value>
+  </data>
+  <data name="ConfirmHistoryClearHeading" xml:space="preserve">
+    <value>Son oturumlar temizlensin mi?</value>
+  </data>
+  <data name="ConfirmHistoryClearNotice" xml:space="preserve">
+    <value>Bu işlem etkin oturumları kapatmaz veya kayıtlı bağlantıları, ekranları ya da çalışma alanlarını silmez. Terminal içeriği ve komutlar burada hiçbir zaman saklanmadı.</value>
+  </data>
+  <data name="ConfirmHistoryResetAccessibleName" xml:space="preserve">
+    <value>Okunamayan geçmişi sıfırlamayı onayla</value>
+  </data>
+  <data name="ConfirmHistoryResetButton" xml:space="preserve">
+    <value>Geçmişi sıfırla</value>
+  </data>
+  <data name="ConfirmHistoryResetDetail" xml:space="preserve">
+    <value>Asura kayıtlı oturum geçmişini okuyamadı. Sıfırlamak, geçmişin temiz bir başlangıç yapabilmesi için bozuk girişler dahil tümünü kaldırır.</value>
+  </data>
+  <data name="ConfirmHistoryResetHeading" xml:space="preserve">
+    <value>Okunamayan geçmiş sıfırlansın mı?</value>
+  </data>
+  <data name="ConfirmHistoryResetNotice" xml:space="preserve">
+    <value>Bu işlem etkin oturumları kapatmaz veya kayıtlı bağlantıları, ekranları ya da çalışma alanlarını silmez. Bozuk girişler gösterilemediği için yalnızca gösterilen girişlerle sınırlandırılamaz.</value>
+  </data>
+  <data name="ConfirmHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Geçmiş saklama değişikliğini onayla</value>
+  </data>
+  <data name="ConfirmHistoryRetentionHeading" xml:space="preserve">
+    <value>Daha sıkı geçmiş saklama uygulansın mı?</value>
+  </data>
+  <data name="ConfirmHistoryRetentionNotice" xml:space="preserve">
+    <value>Yeni sınırın dışındaki geçmiş hemen kaldırılır ve geri yüklenemez. Etkin oturumlar açık kalır; kayıtlı bağlantılar, ekranlar ve çalışma alanları değişmez.</value>
+  </data>
+  <data name="ConfirmKeepEditingAccessibleName" xml:space="preserve">
+    <value>Düzenlemeye devam et</value>
+  </data>
+  <data name="ConfirmQuitAccessibleName" xml:space="preserve">
+    <value>Asura'dan çık ve çalışan oturumları sonlandır</value>
+  </data>
+  <data name="ConfirmQuitButton" xml:space="preserve">
+    <value>Çık</value>
+  </data>
+  <data name="ConfirmQuitHeading" xml:space="preserve">
+    <value>Asura'dan çıkılsın mı?</value>
+  </data>
+  <data name="ConfirmRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Çökme kurtarma verilerini temizlemeyi onayla</value>
+  </data>
+  <data name="ConfirmRecoveryClearButton" xml:space="preserve">
+    <value>Kurtarma verilerini temizle</value>
+  </data>
+  <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
+    <value>Önceki çalıştırmalardan kalan kurtarma anlık görüntüleri kalıcı olarak silinecek.</value>
+  </data>
+  <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
+    <value>Kayıtlı çökme kurtarma verileri temizlensin mi?</value>
+  </data>
+  <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
+    <value>Kayıtlı bağlantılar, ekranlar, çalışma alanları, gizli anahtarlar, oturum geçmişi, etkin oturumlar ve bu çalıştırmanın kendi kurtarma anlık görüntüsü etkilenmez.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Çalışma alanı ortamını yeniden oluşturmayı onayla</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentButton" xml:space="preserve">
+    <value>Ortamı yeniden oluştur</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentDetail" xml:space="preserve">
+    <value>Çalışma alanı kapanacak ve yeni bir ortamda yeniden başlayacak.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentHeading" xml:space="preserve">
+    <value>“{workspace}” ortamı yeniden oluşturulsun mu?</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentNotice" xml:space="preserve">
+    <value>Yüklü paketler ve yalnızca konuk ortama ait dosyalar kalıcı olarak kaldırılacak. Ana makineden bağlanan dosyalar kaldırılmaz.</value>
+  </data>
+  <data name="ConfirmSaveChangesAccessibleName" xml:space="preserve">
+    <value>Değişiklikleri kaydet</value>
+  </data>
+  <data name="ConfirmSaveLayoutHeading" xml:space="preserve">
+    <value>“{name}” düzeninde yapılan değişiklikleri kaydetmek istiyor musunuz?</value>
+  </data>
+  <data name="ConfirmSaveNewLayoutHeading" xml:space="preserve">
+    <value>Yeni düzende yapılan değişiklikleri kaydetmek istiyor musunuz?</value>
+  </data>
+  <data name="ConfirmSaveNewWorkspaceHeading" xml:space="preserve">
+    <value>Yeni çalışma alanında yapılan değişiklikleri kaydetmek istiyor musunuz?</value>
+  </data>
+  <data name="ConfirmSaveWorkspaceHeading" xml:space="preserve">
+    <value>“{name}” çalışma alanında yapılan değişiklikleri kaydetmek istiyor musunuz?</value>
+  </data>
+  <data name="ConfirmTerminateButton" xml:space="preserve">
+    <value>Sonlandır</value>
+  </data>
+  <data name="ConfirmTerminateThisWorkspaceHeading" xml:space="preserve">
+    <value>Bu çalışma alanı sonlandırılsın mı?</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Çalışma alanını sonlandırmayı onayla</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceDetail" xml:space="preserve">
+    <value>{tabs, plural, =0 {Çalışma alanı durdurulur.} one {Sekmesi kapanır ve içinde çalışan her oturum sonlanır.} other {# sekmesi kapanır ve içlerinde çalışan her oturum sonlanır.}} Çalışma alanı kenar çubuğunda kalır ve yeniden açılabilir.</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceHeading" xml:space="preserve">
+    <value>“{workspace}” sonlandırılsın mı?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Çalışma alanını yeniden başlatmayı onayla</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartButton" xml:space="preserve">
+    <value>Çalışma alanını yeniden başlat</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartDetail" xml:space="preserve">
+    <value>Yeni yalıtım ayarlarını uygulamak için çalışma alanı yeniden başlatılır.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartHeading" xml:space="preserve">
+    <value>“{workspace}” yeniden başlatılsın mı?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNotice" xml:space="preserve">
+    <value>Bu çalışma alanında çalışan tüm bağlantılar ve yerel terminaller durdurulur. Çalışma alanı kayıtlı ayarlarıyla yeniden açılır.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNoticeRebuild" xml:space="preserve">
+    <value>Tüm çalışma alanı bağlantıları durdurulur. Çalışma zamanı görüntüsünü değiştirmek, çalışma alanı yeniden açılmadan önce yüklü paketleri ve yalnızca konuk ortama ait dosyaları kaldırır. Ana makineden bağlanan dosyalar kaldırılmaz.</value>
+  </data>
+  <data name="ConfirmationDefaultDetail" xml:space="preserve">
+    <value>Bu eylemin çalıştırılmadan önce ikinci bir kez gözden geçirilmesi gerekiyor.</value>
+  </data>
+  <data name="ConfirmationDefaultHeading" xml:space="preserve">
+    <value>Emin misiniz?</value>
+  </data>
+  <data name="DatabaseDiscardManyMessage" xml:space="preserve">
+    <value>{count, plural, one {# veritabanı panelindeki kaydedilmemiş satır değişiklikleri kaybolacak.} other {# veritabanı panelindeki kaydedilmemiş satır değişiklikleri kaybolacak.}}</value>
+  </data>
+  <data name="DatabaseDiscardOneMessage" xml:space="preserve">
+    <value>{name} içindeki kaydedilmemiş satır değişiklikleri kaybolacak.</value>
+  </data>
+  <data name="DatabaseDiscardTitle" xml:space="preserve">
+    <value>Veritabanı değişiklikleri atılsın mı?</value>
+  </data>
+  <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
+    <value>İçe aktarılan yapay zeka sağlayıcısı devre dışı bırakıldı ve API anahtarı ya da OAuth bağlaması ayrıldı. Etkinleştirmeden önce Ayarlar'da uç noktasını, modelini, yeteneklerini ve kimlik doğrulamasını gözden geçirin.</value>
+  </data>
+  <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
+    <value>İçe aktarılan uygulama ağı devre dışı bırakıldı. Etkinleştirmeden önce Ayarlar'da seçili bağlantıyı ve kimlik bilgilerini gözden geçirin.</value>
+  </data>
+  <data name="DefinitionBundleApprovalRequired" xml:space="preserve">
+    <value>Uygulamadan önce bu içe aktarmanın çalıştırılabilir içeriğini ve bağlantı yetkisini gözden geçirip açıkça onaylayın.</value>
+  </data>
+  <data name="DefinitionBundleBrowserProfileDetached" xml:space="preserve">
+    <value>İçe aktarılan tarayıcı profili devre dışı bırakıldı ve makineye yerel kimlik bilgisi bağlaması ayrıldı. Web içeriği hiçbir zaman yapılandırma dışa aktarımına dahil edilmez.</value>
+  </data>
+  <data name="DefinitionBundleCheckFailed" xml:space="preserve">
+    <value>Asura bu içe aktarmayı kontrol edemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
+    <value>Bu çalışma alanı cihaza yerel veritabanı oturumları içeriyor. Bunların gizli hedefleri ve kimlik bilgileri içe aktarılmaz; açtıktan sonra bu veritabanı bağlantılarını yeniden seçin.</value>
+  </data>
+  <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
+    <value>Dosya aynı öğeyi birden fazla kez içeriyor.</value>
+  </data>
+  <data name="DefinitionBundleEmptyItem" xml:space="preserve">
+    <value>Dosya boş bir öğe içeriyor.</value>
+  </data>
+  <data name="DefinitionBundleFileChanged" xml:space="preserve">
+    <value>Asura dosyayı okurken dosya değişti. Tekrar deneyin.</value>
+  </data>
+  <data name="DefinitionBundleImportFailed" xml:space="preserve">
+    <value>Asura içe aktarmayı tamamlayamadığı için hiçbir şey değiştirilmedi. Tekrar deneyin.</value>
+  </data>
+  <data name="DefinitionBundleItemCount" xml:space="preserve">
+    <value>Dosyada hiç öğe yok veya Asura'nın tek seferde içe aktarabileceğinden daha fazla öğe var.</value>
+  </data>
+  <data name="DefinitionBundleItemsExist" xml:space="preserve">
+    <value>Bazı öğeler zaten mevcut olduğundan hiçbir şey içe aktarılmadı.</value>
+  </data>
+  <data name="DefinitionBundleKubernetesDetached" xml:space="preserve">
+    <value>İçe aktarılan Kubernetes profili devre dışı bırakıldı; yönetilen kimlik bilgileri ve çalıştırılabilir dosya güveni ayrıldı. Bağlanmadan önce bağlı dosyayı, açık bağlamı ve kimlik bilgisi yardımcısını gözden geçirin.</value>
+  </data>
+  <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
+    <value>Eski bir veritabanı hedefi güvenli dışa aktarım için kontrol edilemiyor. Dışa aktarmadan önce o paneli açıp yeniden bağlayın; dışa aktarım oluşturulmadı.</value>
+  </data>
+  <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
+    <value>Bağlı bir yerel ekran ayrı bir anlık görüntü olarak yakalandı. Veritabanı oturumlarının yeniden bağlanması gerekir ve artık özgün kayıtlı ekrandaki güncellemeleri izlemez.</value>
+  </data>
+  <data name="DefinitionBundleMcpServerDisabled" xml:space="preserve">
+    <value>İçe aktarılan MCP sunucusu devre dışı bırakıldı. Açmadan önce Ayarlar'da programını, argümanlarını, gizli anahtarlarını ve izin verilen araçlarını gözden geçirin.</value>
+  </data>
+  <data name="DefinitionBundleModeRefused" xml:space="preserve">
+    <value>Asura dosyayı bu şekilde içe aktaramaz.</value>
+  </data>
+  <data name="DefinitionBundleRouteDetached" xml:space="preserve">
+    <value>İçe aktarılan rotanın makineye yerel kimlik bilgisi bağlamaları ayrıldı. Kullanmadan önce Ayarlar'da kimlik bilgilerini ekleyin.</value>
+  </data>
+  <data name="DefinitionBundleSetupChanged" xml:space="preserve">
+    <value>İçe aktarmayı inceledikten sonra yapılandırmanız değişti. Değişiklikleri gözden geçirmek için dosyayı yeniden içe aktarın.</value>
+  </data>
+  <data name="DefinitionBundleTooManyScreens" xml:space="preserve">
+    <value>İçe aktarma, Asura'nın tutabileceğinden daha fazla ekran oluşturacak. Tek seferde daha az çalışma alanı içe aktarın.</value>
+  </data>
+  <data name="DefinitionBundleUnknownFormat" xml:space="preserve">
+    <value>Dosya, Asura'nın bu sürümünün okuyamadığı bir biçim kullanıyor.</value>
+  </data>
+  <data name="DefinitionBundleUnreadable" xml:space="preserve">
+    <value>Asura dosyayı okuyamadı. Dosya bozuk olabilir.</value>
+  </data>
+  <data name="DefinitionBundleWorkspaceNetworkingDisabled" xml:space="preserve">
+    <value>İçe aktarılan çalışma alanı ağı devre dışı bırakıldı. Etkinleştirmeden önce Ayarlar'da seçili bağlantıyı ve kimlik bilgilerini gözden geçirin.</value>
+  </data>
+  <data name="DefinitionBundlesUnavailable" xml:space="preserve">
+    <value>Dışa ve içe aktarma Asura'nın bu sürümünde kullanılamıyor.</value>
+  </data>
+  <data name="DefinitionDeleteDismissName" xml:space="preserve">
+    <value>Silme bildirimini kapat</value>
+  </data>
+  <data name="DefinitionDeleteUndoHelp" xml:space="preserve">
+    <value>Az önce silineni tam olarak geri yükleyin.</value>
+  </data>
+  <data name="DefinitionDeleteUndoName" xml:space="preserve">
+    <value>Silmeyi geri al</value>
+  </data>
+  <data name="DefinitionDeleteUndoNoticeHelp" xml:space="preserve">
+    <value>Geri alma, silineni tam olarak geri yükler.</value>
+  </data>
+  <data name="DefinitionExportBadLocation" xml:space="preserve">
+    <value>Asura bu konuma kaydedemiyor. Başka bir dosya adı veya klasör seçin.</value>
+  </data>
+  <data name="DefinitionExportCanceled" xml:space="preserve">
+    <value>Dışa aktarma iptal edildi.</value>
+  </data>
+  <data name="DefinitionExportDone" xml:space="preserve">
+    <value>“{file}” dosyasına {count, plural, =0 {hiçbir öğe aktarılmadı} one {# öğe dışa aktarıldı} other {# öğe dışa aktarıldı}}.</value>
+  </data>
+  <data name="DefinitionExportPrepareFailed" xml:space="preserve">
+    <value>Asura dışa aktarımı hazırlayamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="DefinitionExportReconnectWarning" xml:space="preserve">
+    <value>{count, plural, one {Bu dışa aktarımdaki # eski veritabanı panelinin bağlantısının yeniden seçilmesi gerekiyor} other {Bu dışa aktarımdaki # eski veritabanı panelinin bağlantılarının yeniden seçilmesi gerekiyor}} çünkü kayıtlı bağlantıları kimlik bilgileri içeriyor. Bu bilgisayardaki kayıtlı bağlantılarınız değiştirilmedi.</value>
+  </data>
+  <data name="DefinitionExportUnwritableValue" xml:space="preserve">
+    <value>Yapılandırmanız Asura'nın dışa aktarma dosyasına yazamadığı bir değer içeriyor.</value>
+  </data>
+  <data name="DefinitionExportWriteFailed" xml:space="preserve">
+    <value>Asura dışa aktarma dosyasını yazamadı. Bu klasöre kaydedebildiğinizi kontrol edip tekrar deneyin.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
+    <value>{item} için ajan ayarları artık mevcut olmayan bir yapay zeka sağlayıcısı kullanıyor. Başka bir yapay zeka sağlayıcısı seçip yeniden kaydedin.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
+    <value>{item} için ajan ayarları kapalı olan “{provider}” yapay zeka sağlayıcısını kullanıyor. Sağlayıcıyı açın veya başka bir yapay zeka sağlayıcısı seçin.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
+    <value>Kayıtlı bir yapay zeka sağlayıcısı bozuk ve okunamıyor. Ayarlar › Yapay Zeka Sağlayıcıları bölümünden kaldırıp yeniden ekleyin.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
+    <value>“{first}” ve “{second}” yapay zeka sağlayıcıları listede aynı sırada yer alıyor. Birini taşıyıp yeniden kaydedin.</value>
+  </data>
+  <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
+    <value>{item} bir SSH bağlantısı gerektiriyor, ancak {connection} kullanıyor. Bir SSH bağlantısı seçip yeniden kaydedin.</value>
+  </data>
+  <data name="DefinitionGraphHopNested" xml:space="preserve">
+    <value>kendisi de başka bir ana bilgisayardan geçen {item}</value>
+  </data>
+  <data name="DefinitionGraphHopNotSsh" xml:space="preserve">
+    <value>bir SSH bağlantısı olmayan {item}</value>
+  </data>
+  <data name="DefinitionGraphHostHop" xml:space="preserve">
+    <value>{item}, {hop} üzerinden geçiyor. Ana bilgisayar olarak doğrudan bağlanan bir SSH bağlantısı seçin.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseKind" xml:space="preserve">
+    <value>{item} yalnızca aynı türde bir tuş eşlemesini temel alabilir ve “{keymap}” aynı türde değil. Başka bir temel tuş eşlemesi seçin.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseMissing" xml:space="preserve">
+    <value>{item} artık mevcut olmayan bir tuş eşlemesini temel alıyor. Başka bir temel tuş eşlemesi seçin.</value>
+  </data>
+  <data name="DefinitionGraphKeymapCycle" xml:space="preserve">
+    <value>{item} doğrudan veya başka bir tuş eşlemesi üzerinden kendisini temel alamaz. Başka bir temel tuş eşlemesi seçin.</value>
+  </data>
+  <data name="DefinitionGraphMissingConnection" xml:space="preserve">
+    <value>artık mevcut olmayan bir bağlantı</value>
+  </data>
+  <data name="DefinitionGraphMissingReference" xml:space="preserve">
+    <value>{item}, artık mevcut olmayan {target} kullanıyor. Başka bir {noun} seçip yeniden kaydedin.</value>
+  </data>
+  <data name="DefinitionGraphOwnerMissing" xml:space="preserve">
+    <value>Asura bu öğeyi kullanan {item} bulamadı. Tekrar deneyin. Sorun devam ederse Asura'yı yeniden başlatın.</value>
+  </data>
+  <data name="DefinitionGraphScreenLayoutMissing" xml:space="preserve">
+    <value>{item} artık mevcut olmayan bir düzen kullanıyor. Başka bir düzen seçin.</value>
+  </data>
+  <data name="DefinitionGraphTabLayoutMissing" xml:space="preserve">
+    <value>{workspace} içindeki “{tab}” sekmesi artık mevcut olmayan bir düzen kullanıyor. Başka bir düzen seçin.</value>
+  </data>
+  <data name="DefinitionGraphTerminalNeedsKeymap" xml:space="preserve">
+    <value>{item} bir terminal tuş eşlemesi gerektiriyor. Birini seçip yeniden kaydedin.</value>
+  </data>
+  <data name="DefinitionGraphTunnelHop" xml:space="preserve">
+    <value>{item}, {hop} üzerinden tünel kuruyor. Tünel olarak doğrudan bağlanan bir SSH bağlantısı seçin.</value>
+  </data>
+  <data name="DefinitionGraphUsesItself" xml:space="preserve">
+    <value>{item} kendisini kullanamaz.</value>
+  </data>
+  <data name="DefinitionGraphWouldBreak" xml:space="preserve">
+    <value>Bu değişiklik, bunu kullanan {item} bileşenini bozar. {reason}</value>
+  </data>
+  <data name="DefinitionImportBadLayout" xml:space="preserve">
+    <value>Seçilen dosya çok büyük veya bozuk bir düzen içeriyor.</value>
+  </data>
+  <data name="DefinitionImportBadLocation" xml:space="preserve">
+    <value>Asura bu konumu açamıyor. Başka bir dosya seçin.</value>
+  </data>
+  <data name="DefinitionImportBlockedHint" xml:space="preserve">
+    <value>Engelleyen sorunları düzeltin veya farklı bir dosya seçin. Bu dosya içe aktarılamaz.</value>
+  </data>
+  <data name="DefinitionImportCanceled" xml:space="preserve">
+    <value>İçe aktarma iptal edildi.</value>
+  </data>
+  <data name="DefinitionImportCanceledUnchanged" xml:space="preserve">
+    <value>İçe aktarma iptal edildi. Hiçbir şey değiştirilmedi.</value>
+  </data>
+  <data name="DefinitionImportChooseFile" xml:space="preserve">
+    <value>Dosya seç…</value>
+  </data>
+  <data name="DefinitionImportCloseWorkspaces" xml:space="preserve">
+    <value>Bu içe aktarmanın değiştirdiği çalışma alanlarını kapatın, ardından yeniden içe aktarın.</value>
+  </data>
+  <data name="DefinitionImportCommandsHeading" xml:space="preserve">
+    <value>Komutlar ve bağlantılar</value>
+  </data>
+  <data name="DefinitionImportDefaultFileName" xml:space="preserve">
+    <value>Asura yapılandırması</value>
+  </data>
+  <data name="DefinitionImportModeSubtitle" xml:space="preserve">
+    <value>Zaten sahip olduğunuz öğelere ne olacağını seçin. Asura herhangi bir değişiklik yapılmadan önce dosyayı kontrol eder.</value>
+  </data>
+  <data name="DefinitionImportModeTitle" xml:space="preserve">
+    <value>Yapılandırmayı içe aktar</value>
+  </data>
+  <data name="DefinitionImportNeedsReview" xml:space="preserve">
+    <value>İçe aktarmadan önce bu içe aktarmadaki komutları ve bağlantıları gözden geçirip onaylayın.</value>
+  </data>
+  <data name="DefinitionImportNoIssues" xml:space="preserve">
+    <value>Hiçbir çakışma veya uyumluluk sorunu bulunamadı.</value>
+  </data>
+  <data name="DefinitionImportNotAnExport" xml:space="preserve">
+    <value>Seçilen dosya bir Asura yapılandırma dışa aktarımı değil.</value>
+  </data>
+  <data name="DefinitionImportReadFailed" xml:space="preserve">
+    <value>Asura seçilen dosyayı okuyamadı. Hâlâ var olduğunu kontrol edip tekrar deneyin.</value>
+  </data>
+  <data name="DefinitionImportRefreshFailed" xml:space="preserve">
+    <value>Yapılandırmanız içe aktarıldı, ancak Asura listelerini yenileyemedi.</value>
+  </data>
+  <data name="DefinitionImportReplaceHint" xml:space="preserve">
+    <value>Eşleşen öğeler tek seferde değiştirilir. İçe aktarımlar hiçbir zaman gizli değerleri içermez: yapay zeka kimlik bilgileri atanmamış olarak bırakılır; yapay zeka sağlayıcıları ve MCP sunucuları siz gözden geçirene kadar kapalı kalır.</value>
+  </data>
+  <data name="DefinitionImportReplaceMatching" xml:space="preserve">
+    <value>Eşleşen öğeleri değiştir</value>
+  </data>
+  <data name="DefinitionImportReplaceMatchingDescription" xml:space="preserve">
+    <value>Zaten sahip olduğunuz öğeler, siz içe aktarmayı gözden geçirdikten sonra içe aktarılanlarla değiştirilir.</value>
+  </data>
+  <data name="DefinitionImportResult" xml:space="preserve">
+    <value>{inserted, plural, =0 {{replaced, plural, =0 {Hiçbir şey içe aktarılmadı} one {# öğe değiştirildi} other {# öğe değiştirildi}}} one {# yeni öğe içe aktarıldı{replaced, plural, =0 {} one { ve # öğe değiştirildi} other { ve # öğe değiştirildi}}} other {# yeni öğe içe aktarıldı{replaced, plural, =0 {} one { ve # öğe değiştirildi} other { ve # öğe değiştirildi}}}}{outcome, select, reloaded {.} unavailable {, ancak Asura ayarlarını yeniden yükleyemedi. İçe aktarılan çalışma alanları, Asura bunları yeniden yükleyene veya yeniden başlatılana kadar kullanılamaz durumda kalır.} failed {, ancak Asura ayarlarını yeniden yükleyemedi.} other {}}</value>
+  </data>
+  <data name="DefinitionImportReviewSubtitle" xml:space="preserve">
+    <value>Asura dosyayı kontrol etti. Henüz hiçbir şey içe aktarılmadı.</value>
+  </data>
+  <data name="DefinitionImportReviewTitle" xml:space="preserve">
+    <value>İçe aktarmayı gözden geçir</value>
+  </data>
+  <data name="DefinitionImportStopHint" xml:space="preserve">
+    <value>Her şey tek seferde içe aktarılır ve zaten sahip olduğunuz öğeler olduğu gibi kalır. Yapay zeka kimlik bilgileri atanmamış olarak bırakılır; yapay zeka sağlayıcıları ve MCP sunucuları siz gözden geçirene kadar kapalı kalır.</value>
+  </data>
+  <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
+    <value>Çakışmalarda durdur</value>
+  </data>
+  <data name="DefinitionImportStopOnConflictsDescription" xml:space="preserve">
+    <value>En güvenli seçenek. Zaten sahip olduğunuz öğeler hiçbir zaman değiştirilmez.</value>
+  </data>
+  <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
+    <value>Bu komutları, görüntüleri, ana makine bağlamalarını ve bağlantı hedeflerini inceledim ve bunlara güveniyorum. İçe aktarılan bir çalışma alanını veya paneli açmak bu kodu çalıştırabilir veya bu ayarlarla bağlanabilir.</value>
+  </data>
+  <data name="DefinitionImportUnknownFormat" xml:space="preserve">
+    <value>Seçilen dosya, Asura'nın bu sürümünün okuyamadığı bir biçim kullanıyor.</value>
+  </data>
+  <data name="DefinitionImportWorkspacesAfterRestart" xml:space="preserve">
+    <value>{reason} İçe aktarılan çalışma alanları Asura yeniden başlatıldıktan sonra açılır.</value>
+  </data>
+  <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı inceleme için devre dışı bırakıldı</value>
+  </data>
+  <data name="DefinitionIssueBlocking" xml:space="preserve">
+    <value>Engelleyici</value>
+  </data>
+  <data name="DefinitionIssueDamagedFile" xml:space="preserve">
+    <value>Bozuk dosya</value>
+  </data>
+  <data name="DefinitionIssueDuplicateIdentity" xml:space="preserve">
+    <value>Yinelenen öğe</value>
+  </data>
+  <data name="DefinitionIssueExistingIdentity" xml:space="preserve">
+    <value>Zaten mevcut</value>
+  </data>
+  <data name="DefinitionIssueInvalidPayload" xml:space="preserve">
+    <value>Bozuk öğe</value>
+  </data>
+  <data name="DefinitionIssueMcpDisabled" xml:space="preserve">
+    <value>MCP sunucusu inceleme için devre dışı bırakıldı</value>
+  </data>
+  <data name="DefinitionIssueMissingDependency" xml:space="preserve">
+    <value>Eksik bağımlılık</value>
+  </data>
+  <data name="DefinitionIssueNotice" xml:space="preserve">
+    <value>Bildirim</value>
+  </data>
+  <data name="DefinitionIssueUnsafePayload" xml:space="preserve">
+    <value>Güvenli olmayan içerik reddedildi</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedKind" xml:space="preserve">
+    <value>Desteklenmeyen öğe türü</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedSchema" xml:space="preserve">
+    <value>Desteklenmeyen dosya sürümü</value>
+  </data>
+  <data name="DefinitionItemAgentPermissionsUnknown" xml:space="preserve">
+    <value>Ajan ayarları Asura'nın bu sürümünün tanımadığı izinler kullanıyor.</value>
+  </data>
+  <data name="DefinitionItemBrowserDefaultUnusable" xml:space="preserve">
+    <value>Varsayılan tarayıcı profili Asura'nın bu sürümünün kullanamadığı ayarlar içeriyor.</value>
+  </data>
+  <data name="DefinitionItemDamaged" xml:space="preserve">
+    <value>Bir öğe bozuk ve okunamıyor.</value>
+  </data>
+  <data name="DefinitionItemEnterName" xml:space="preserve">
+    <value>Bir ad girin.</value>
+  </data>
+  <data name="DefinitionItemHasSecret" xml:space="preserve">
+    <value>Bir öğe Asura'nın hiçbir zaman içe veya dışa aktarmadığı gizli veriler içeriyor.</value>
+  </data>
+  <data name="DefinitionItemKeymapUnusable" xml:space="preserve">
+    <value>Tuş eşlemesi, Asura'nın bu sürümünün kullanamadığı bir kısayol veya temel tuş eşlemesi içeriyor.</value>
+  </data>
+  <data name="DefinitionItemNamed" xml:space="preserve">
+    <value>{kind, select, connection {“{name}” bağlantısı} layout {“{name}” düzeni} screen {“{name}” ekranı} workspace {“{name}” çalışma alanı} theme {“{name}” teması} terminalProfile {“{name}” terminal profili} keymap {“{name}” tuş eşlemesi} fileProvider {“{name}” dosya sağlayıcısı} aiProvider {“{name}” yapay zeka sağlayıcısı} mcpServer {“{name}” MCP sunucusu} browserProfile {“{name}” tarayıcı profili} kubernetesConnection {“{name}” Kubernetes bağlantısı} databaseConnection {“{name}” veritabanı bağlantısı} quickTerminal {“{name}” Hızlı Terminal ayarı} route {“{name}” rotası} networkSettings {“{name}” ağ ayarı} other {“{name}” öğesi}}</value>
+  </data>
+  <data name="DefinitionItemNamedAtStart" xml:space="preserve">
+    <value>{kind, select, connection {“{name}” bağlantısı} layout {“{name}” düzeni} screen {“{name}” ekranı} workspace {“{name}” çalışma alanı} theme {“{name}” teması} terminalProfile {“{name}” terminal profili} keymap {“{name}” tuş eşlemesi} fileProvider {“{name}” dosya sağlayıcısı} aiProvider {“{name}” yapay zeka sağlayıcısı} mcpServer {“{name}” MCP sunucusu} browserProfile {“{name}” tarayıcı profili} kubernetesConnection {“{name}” Kubernetes bağlantısı} databaseConnection {“{name}” veritabanı bağlantısı} quickTerminal {“{name}” Hızlı Terminal ayarı} route {“{name}” rotası} networkSettings {“{name}” ağ ayarı} other {“{name}” öğesi}}</value>
+  </data>
+  <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
+    <value>Asura'nın bu sürümü öğelerden birini okuyamıyor. Asura'yı güncelleyip tekrar deneyin.</value>
+  </data>
+  <data name="DefinitionItemNoun" xml:space="preserve">
+    <value>{kind, select, connection {bağlantı} layout {düzen} screen {ekran} workspace {çalışma alanı} theme {tema} terminalProfile {terminal profili} keymap {tuş eşlemesi} fileProvider {dosya sağlayıcısı} aiProvider {yapay zeka sağlayıcısı} mcpServer {MCP sunucusu} browserProfile {tarayıcı profili} kubernetesConnection {Kubernetes bağlantısı} databaseConnection {veritabanı bağlantısı} quickTerminal {Hızlı Terminal ayarı} route {rota} networkSettings {ağ ayarı} other {öğe}}</value>
+  </data>
+  <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
+    <value>Ekran kullanılamayan bir düzen, panel veya bağlantı kullanıyor.</value>
+  </data>
+  <data name="DefinitionItemSettingsConflict" xml:space="preserve">
+    <value>Bazı ayarları birbiriyle uyuşmuyor. Bunları kontrol edip yeniden kaydedin.</value>
+  </data>
+  <data name="DefinitionItemTerminalNeedsKeymap" xml:space="preserve">
+    <value>Terminal profili bir tuş eşlemesi gerektiriyor. Birini seçip yeniden kaydedin.</value>
+  </data>
+  <data name="DefinitionItemThis" xml:space="preserve">
+    <value>{kind, select, connection {Bu bağlantı} layout {Bu düzen} screen {Bu ekran} workspace {Bu çalışma alanı} theme {Bu tema} terminalProfile {Bu terminal profili} keymap {Bu tuş eşlemesi} fileProvider {Bu dosya sağlayıcısı} aiProvider {Bu yapay zeka sağlayıcısı} mcpServer {Bu MCP sunucusu} browserProfile {Bu tarayıcı profili} kubernetesConnection {Bu Kubernetes bağlantısı} databaseConnection {Bu veritabanı bağlantısı} quickTerminal {Bu Hızlı Terminal ayarı} route {Bu rota} networkSettings {Bu ağ ayarı} other {Bu öğe}}</value>
+  </data>
+  <data name="DefinitionItemTooLarge" xml:space="preserve">
+    <value>Bir öğe içe veya dışa aktarılamayacak kadar büyük.</value>
+  </data>
+  <data name="DefinitionItemUnknownSetting" xml:space="preserve">
+    <value>Asura'nın bu sürümünün tanımadığı bir ayar kullanıyor.</value>
+  </data>
+  <data name="DefinitionItemWithArticle" xml:space="preserve">
+    <value>{kind, select, connection {bir bağlantı} layout {bir düzen} screen {bir ekran} workspace {bir çalışma alanı} theme {bir tema} terminalProfile {bir terminal profili} keymap {bir tuş eşlemesi} fileProvider {bir dosya sağlayıcısı} aiProvider {bir yapay zeka sağlayıcısı} mcpServer {bir MCP sunucusu} browserProfile {bir tarayıcı profili} kubernetesConnection {bir Kubernetes bağlantısı} databaseConnection {bir veritabanı bağlantısı} quickTerminal {bir Hızlı Terminal ayarı} route {bir rota} networkSettings {bir ağ ayarı} other {bir öğe}}</value>
+  </data>
+  <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
+    <value>{kind, select, connection {Bir bağlantı} layout {Bir düzen} screen {Bir ekran} workspace {Bir çalışma alanı} theme {Bir tema} terminalProfile {Bir terminal profili} keymap {Bir tuş eşlemesi} fileProvider {Bir dosya sağlayıcısı} aiProvider {Bir yapay zeka sağlayıcısı} mcpServer {Bir MCP sunucusu} browserProfile {Bir tarayıcı profili} kubernetesConnection {Bir Kubernetes bağlantısı} databaseConnection {Bir veritabanı bağlantısı} quickTerminal {Bir Hızlı Terminal ayarı} route {Bir rota} networkSettings {Bir ağ ayarı} other {Bir öğe}}</value>
+  </data>
+  <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
+    <value>YOLO modu yalnızca tek bir çalıştırma için geçerlidir ve bir ajan ilkesine kaydedilemez.</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationAgent" xml:space="preserve">
+    <value>ana makine SSH aracısı (yüklü anahtarlarla kimlik doğrulaması yapabilir)</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationKey" xml:space="preserve">
+    <value>kayıtlı özel anahtar başvurusu {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationNone" xml:space="preserve">
+    <value>kayıtlı kimlik bilgisi yok</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationPassword" xml:space="preserve">
+    <value>kayıtlı parola başvurusu {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationUnknown" xml:space="preserve">
+    <value>bilinmeyen kimlik doğrulama</value>
+  </data>
+  <data name="DefinitionReviewBootsImage" xml:space="preserve">
+    <value>Bu çalışma alanını açmak bu görüntüden kod başlatır.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
+    <value>Panel: {panelId}; bağlantı: {connection}\nHedef: {address}\nBu çalışma alanını veya ekranı açmak, seçilmeden önce arka plan sekmeleri dahil olmak üzere bu adresi otomatik olarak yükler.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupHeading" xml:space="preserve">
+    <value>Tarayıcı başlangıcı — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewConnectionHeading" xml:space="preserve">
+    <value>Bağlantı yetkisi ve başlangıcı — {name}</value>
+  </data>
+  <data name="DefinitionReviewConnectionLine" xml:space="preserve">
+    <value>Bağlantı: {id}</value>
+  </data>
+  <data name="DefinitionReviewCredentialLine" xml:space="preserve">
+    <value>Kayıtlı kimlik bilgisi başvurusu: {reference}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
+    <value>Hedef/seçenekler: {target}\nBu paneli açmak otomatik olarak bağlanır; tümleşik kimlik doğrulama bu bilgisayarın hesap yetkisini kullanabilir.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
+    <value>Veritabanı otomatik bağlantısı — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
+    <value>Bir veritabanı panelini açmak otomatik olarak bağlanabilir. Tümleşik kimlik doğrulama, yapılandırıldığında bu bilgisayarın hesap yetkisini kullanır.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
+    <value>Veritabanı bağlantısı — {name}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
+    <value>Cihaza yerel gizli hedef içe aktarılmaz. Çalışma alanını açtıktan sonra bu veritabanı bağlantısını yeniden seçin. İçe aktarılan bu panel hiçbir kayıtlı veritabanı veya SSH kimlik bilgisine erişmez.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
+    <value>Veritabanı yeniden bağlantısı gerekli — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDriverLine" xml:space="preserve">
+    <value>Sürücü: {driver}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLine" xml:space="preserve">
+    <value>Uç nokta: {endpoint}; kimlik doğrulama: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLocal" xml:space="preserve">
+    <value>Yerel kabuk {shell}</value>
+  </data>
+  <data name="DefinitionReviewEnvironmentLine" xml:space="preserve">
+    <value>Ortam: {name}={value}</value>
+  </data>
+  <data name="DefinitionReviewGuestImageLine" xml:space="preserve">
+    <value>Konuk görüntüsü: {image}</value>
+  </data>
+  <data name="DefinitionReviewInlineSshEndpointLine" xml:space="preserve">
+    <value>Satır içi SSH uç noktası: {endpoint}; kimlik doğrulama: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewIsolatedHeading" xml:space="preserve">
+    <value>Yalıtılmış çalışma alanı — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesDetails" xml:space="preserve">
+    <value>Bağlam: {context}\nYapılandırma: {configuration}\nİçe aktarılan profiller devre dışı kalır. Bağlanmadan önce kimlik doğrulama çalıştırılabilir dosyalarını ve yerel dosya erişimini gözden geçirin.</value>
+  </data>
+  <data name="DefinitionReviewKubernetesHeading" xml:space="preserve">
+    <value>Kubernetes bağlantısı — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesManagedConfiguration" xml:space="preserve">
+    <value>yönetilen yapılandırma sağlanmalıdır</value>
+  </data>
+  <data name="DefinitionReviewLocalConnection" xml:space="preserve">
+    <value>yerel</value>
+  </data>
+  <data name="DefinitionReviewMountReadOnly" xml:space="preserve">
+    <value>Salt okunur ana makine bağlaması: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewMountWritable" xml:space="preserve">
+    <value>YAZILABİLİR ana makine bağlaması: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupDetails" xml:space="preserve">
+    <value>Panel: {panelId}; bağlantı: {connection}\nOtomatik olarak çalıştırılır:\n{commands}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupHeading" xml:space="preserve">
+    <value>Panel başlangıcı — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewRunsLine" xml:space="preserve">
+    <value>Otomatik olarak çalıştırır: {command}</value>
+  </data>
+  <data name="DefinitionReviewScreenCopyDetails" xml:space="preserve">
+    <value>İçe aktarılan bu giriş, özgün ekrandaki gelecek güncellemelerden ayrılmış ayrı bir kayıtlı ekran kopyası kullanır. Kopya ekrana özgü ajan ilkesini ve düzenini korur, ancak cihaza yerel veritabanı oturumlarının yeniden bağlanması gerekir; özgün kayıtlı ekran değişmez.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
+    <value>İçe aktarılan bu giriş, bağlı kayıtlı ekrandaki gelecek güncellemelerden ayrılmış çalışma alanına yerel bir anlık görüntüye dönüşür. Cihaza yerel veritabanı oturumlarının yeniden bağlanması gerekir; özgün kayıtlı ekran değişmez.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotHeading" xml:space="preserve">
+    <value>Yerel ekran anlık görüntüsü — {workspace} / {screen}</value>
+  </data>
+  <data name="DefinitionReviewSshEndpointLine" xml:space="preserve">
+    <value>SSH uç noktası: {endpoint}; kimlik doğrulama: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewSshRouteLine" xml:space="preserve">
+    <value>Kayıtlı SSH rotasını kullanır: {route}</value>
+  </data>
+  <data name="DefinitionReviewSystemDefaultShell" xml:space="preserve">
+    <value>(sistem varsayılanı)</value>
+  </data>
+  <data name="DefinitionReviewTargetLine" xml:space="preserve">
+    <value>Hedef/seçenekler: {target}</value>
+  </data>
+  <data name="DefinitionStillUsedFrom" xml:space="preserve">
+    <value>“{target}”, {owner} tarafından hâlâ kullanılıyor. Önce “{ownerName}” içinden kaldırın, ardından silin.</value>
+  </data>
+  <data name="DefinitionStillUsedThere" xml:space="preserve">
+    <value>“{target}”, {owner} tarafından hâlâ kullanılıyor. Önce oradan kaldırın, ardından silin.</value>
+  </data>
+  <data name="DefinitionStoreAlreadyExists" xml:space="preserve">
+    <value>Zaten mevcut. Yeniden açıp tekrar deneyin.</value>
+  </data>
+  <data name="DefinitionStoreDeleteCanceled" xml:space="preserve">
+    <value>Silme işlemi iptal edildi.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailed" xml:space="preserve">
+    <value>Asura bunu silemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailedReopen" xml:space="preserve">
+    <value>Asura bunu silemedi. Yeniden açıp tekrar deneyin.</value>
+  </data>
+  <data name="DefinitionStoreDependenciesCorrupt" xml:space="preserve">
+    <value>Kayıtlı bağımlılık meta verileri bozuk.</value>
+  </data>
+  <data name="DefinitionStoreGraphSaveCanceled" xml:space="preserve">
+    <value>Düzeni ve ilgili öğelerini kaydetme işlemi iptal edildi ve geri alındı.</value>
+  </data>
+  <data name="DefinitionStoreItemDamaged" xml:space="preserve">
+    <value>Kayıtlı bir öğe bozuk ve okunamıyor.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveCanceled" xml:space="preserve">
+    <value>Düzen kaydetme işlemi iptal edildi ve geri alındı.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveFailed" xml:space="preserve">
+    <value>Asura düzeni kaydedemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="DefinitionStoreLayoutUnwritable" xml:space="preserve">
+    <value>Asura'nın bu sürümü bu düzeni kaydedemiyor.</value>
+  </data>
+  <data name="DefinitionStoreLoadCanceled" xml:space="preserve">
+    <value>Yükleme işlemi iptal edildi.</value>
+  </data>
+  <data name="DefinitionStoreReadFailed" xml:space="preserve">
+    <value>Asura kayıtlı ayarlarını okuyamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="DefinitionStoreSaveCanceled" xml:space="preserve">
+    <value>Kaydetme işlemi iptal edildi.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailed" xml:space="preserve">
+    <value>Asura değişikliği kaydedemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailedReopen" xml:space="preserve">
+    <value>Asura değişikliği kaydedemedi. Yeniden açıp tekrar deneyin.</value>
+  </data>
+  <data name="DefinitionStoreScreenUnwritable" xml:space="preserve">
+    <value>Asura'nın bu sürümü bu düzeni kullanan ekranlardan birini kaydedemiyor.</value>
+  </data>
+  <data name="DefinitionStoreUnsupportedKind" xml:space="preserve">
+    <value>Asura bu tür bir öğeyi saklayamıyor.</value>
+  </data>
+  <data name="DefinitionStoreVersionCantSave" xml:space="preserve">
+    <value>Asura'nın bu sürümü bu öğeyi kaydedemiyor.</value>
+  </data>
+  <data name="DefinitionThisStillUsedFrom" xml:space="preserve">
+    <value>{item}, {owner} tarafından hâlâ kullanılıyor. Önce “{ownerName}” içinden kaldırın, ardından silin.</value>
+  </data>
+  <data name="DefinitionThisStillUsedThere" xml:space="preserve">
+    <value>{item}, {owner} tarafından hâlâ kullanılıyor. Önce oradan kaldırın, ardından silin.</value>
+  </data>
+  <data name="DeleteChangedMeanwhile" xml:space="preserve">
+    <value>“{name}” silinemeden önce değiştirildi.</value>
+  </data>
+  <data name="DeleteUndoAlreadyRestoring" xml:space="preserve">
+    <value>Silinen öğe zaten geri yükleniyor.</value>
+  </data>
+  <data name="DeleteUndoConnectionGone" xml:space="preserve">
+    <value>Bu bağlantı artık mevcut değil.</value>
+  </data>
+  <data name="DeleteUndoDeleted" xml:space="preserve">
+    <value>“{name}” silindi.</value>
+  </data>
+  <data name="DeleteUndoIsolateKept" xml:space="preserve">
+    <value>Yalıtım ortamı ve yüklü paketleri korunur; bunları platform çalışma zamanı ile kaldırın.</value>
+  </data>
+  <data name="DeleteUndoNothing" xml:space="preserve">
+    <value>Geri alınacak bir silme işlemi yok.</value>
+  </data>
+  <data name="DeleteUndoRestoreCanceled" xml:space="preserve">
+    <value>“{name}” geri yükleme işlemi iptal edildi. Tekrar deneyin veya bu geri almayı kapatın.</value>
+  </data>
+  <data name="DeleteUndoRestoreFailed" xml:space="preserve">
+    <value>Asura “{name}” öğesini geri yükleyemedi. Tekrar deneyin veya bu geri almayı kapatın.</value>
+  </data>
+  <data name="DeleteUndoRestored" xml:space="preserve">
+    <value>“{name}” geri yüklendi.</value>
+  </data>
+  <data name="DeleteUndoRestoring" xml:space="preserve">
+    <value>“{name}” geri yükleniyor…</value>
+  </data>
+  <data name="DeleteUndoTabsKeepRunning" xml:space="preserve">
+    <value>Açık sekmeleri kapanana kadar çalışmaya devam eder.</value>
+  </data>
+  <data name="DeleteUndoWorkspaceGone" xml:space="preserve">
+    <value>Bu çalışma alanı artık mevcut değil.</value>
+  </data>
+  <data name="DeleteWaitForRestore" xml:space="preserve">
+    <value>Başka bir öğeyi silmeden önce önceki öğenin geri yüklenmesini bekleyin.</value>
+  </data>
+  <data name="DraggedItemName" xml:space="preserve">
+    <value>Sürüklenen öğe</value>
+  </data>
+  <data name="EditSessionNotEditable" xml:space="preserve">
+    <value>Bu öğe burada düzenlenemez.</value>
+  </data>
+  <data name="EditSessionNothingChosen" xml:space="preserve">
+    <value>Düzenlemek için bir çalışma alanı veya kayıtlı ekran seçin.</value>
+  </data>
+  <data name="EditSessionScreenGone" xml:space="preserve">
+    <value>Bu kayıtlı ekran artık mevcut değil.</value>
+  </data>
+  <data name="EditorTitleEditSavedScreen" xml:space="preserve">
+    <value>Kayıtlı ekranı düzenle</value>
+  </data>
+  <data name="EditorTitleLayout" xml:space="preserve">
+    <value>Düzen</value>
+  </data>
+  <data name="EditorTitleLayoutDesigner" xml:space="preserve">
+    <value>Düzen Tasarımcısı</value>
+  </data>
+  <data name="EditorTitleNewLayout" xml:space="preserve">
+    <value>Yeni düzen</value>
+  </data>
+  <data name="EditorTitleNewWorkspace" xml:space="preserve">
+    <value>Yeni çalışma alanı</value>
+  </data>
+  <data name="EditorTitleWorkspace" xml:space="preserve">
+    <value>Çalışma alanı</value>
+  </data>
+  <data name="EditorTitleWorkspaceSettings" xml:space="preserve">
+    <value>Çalışma alanı ayarları</value>
+  </data>
+  <data name="EncryptionChangeFailed" xml:space="preserve">
+    <value>Asura uygulama şifrelemesini değiştiremedi. Verileriniz değişmedi. Tekrar deneyin.</value>
+  </data>
+  <data name="EncryptionDecrypting" xml:space="preserve">
+    <value>Yapılandırma veritabanının şifresi çözülüyor…</value>
+  </data>
+  <data name="EncryptionEncrypting" xml:space="preserve">
+    <value>Yapılandırma veritabanı şifreleniyor…</value>
+  </data>
+  <data name="EncryptionKeysKeptIn" xml:space="preserve">
+    <value>Şifreleme anahtarları hiçbir zaman verilerin yanında değil, {store} içinde saklanır.</value>
+  </data>
+  <data name="EncryptionNeedsPin" xml:space="preserve">
+    <value>Önce “Başlangıcı koru” altındaki mevcut PIN'inizi girin: yeni anahtarlar bunun altında mühürlenir.</value>
+  </data>
+  <data name="EncryptionUnavailable" xml:space="preserve">
+    <value>Uygulama şifrelemesi Asura'nın bu sürümünde kullanılamıyor.</value>
+  </data>
+  <data name="EncryptionVaultKeys" xml:space="preserve">
+    <value>Kasa parolanız şifreleme anahtarlarını korur. Bu çalışma alanı için başlangıç koruması ve şifreleme gereklidir.</value>
+  </data>
+  <data name="ErrorNoticeDismiss" xml:space="preserve">
+    <value>Hatayı kapat</value>
+  </data>
+  <data name="FailureAiProviderEditor" xml:space="preserve">
+    <value>Asura yapay zeka sağlayıcısını açamadı veya kaydedemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="FailureBrowserNavigation" xml:space="preserve">
+    <value>Tarayıcı şu anda bunu yapamadı. Sayfanın yüklenmesini bekleyip tekrar deneyin.</value>
+  </data>
+  <data name="FailureCommand" xml:space="preserve">
+    <value>Asura bu komutu tamamlayamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="FailureConnectionEditor" xml:space="preserve">
+    <value>Asura bağlantıyı düzenlemeyi tamamlayamadı. Ayarlarını kontrol edip tekrar deneyin.</value>
+  </data>
+  <data name="FailureFileGone" xml:space="preserve">
+    <value>Dosya veya klasör artık mevcut değil. Yeniden seçin.</value>
+  </data>
+  <data name="FailureFileIo" xml:space="preserve">
+    <value>Dosya okunamadı veya yazılamadı. Diskin kullanılabilir olduğunu kontrol edip tekrar deneyin.</value>
+  </data>
+  <data name="FailureFileTransfer" xml:space="preserve">
+    <value>Asura aktarımı sıraya alamadı. Hedefi kontrol edin, ardından tekrar deneyin.</value>
+  </data>
+  <data name="FailureMcpServerEditor" xml:space="preserve">
+    <value>Asura MCP sunucusunu açamadı veya kaydedemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="FailureNoPermission" xml:space="preserve">
+    <value>Asura’nın bu dosyayı kullanma izni yok. Başka bir konum seçin veya dosyanın izinlerini kontrol edin.</value>
+  </data>
+  <data name="FailureNotUtf8" xml:space="preserve">
+    <value>Dosya UTF-8 metni değil.</value>
+  </data>
+  <data name="FailurePanelConnection" xml:space="preserve">
+    <value>Asura paneli bu bağlantıya geçiremedi. Panelin bağlantı menüsünden bağlantıyı tekrar seçin.</value>
+  </data>
+  <data name="FailurePathTooLong" xml:space="preserve">
+    <value>Dosya yolu çok uzun. Daha kısa yola sahip bir konum seçin.</value>
+  </data>
+  <data name="FailureSavedScreenEditor" xml:space="preserve">
+    <value>Asura ekranı açamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="FailureUnexpected" xml:space="preserve">
+    <value>Beklenmeyen bir sorun oluştu. Tekrar deneyin.</value>
+  </data>
+  <data name="FailureWorkspaceSave" xml:space="preserve">
+    <value>Asura çalışma alanını kaydedemedi. Ayarlarını kontrol edin, ardından tekrar kaydedin.</value>
+  </data>
+  <data name="HistoryChangeAlreadyRunning" xml:space="preserve">
+    <value>Başka bir oturum geçmişi değişikliği zaten çalışıyor.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Oturum geçmişini dışa aktarma iptal edildi.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Oturum geçmişi dışa aktarılamadı ve seçtiğiniz klasörde geçici bir dosya kaldı. Dosyayı silip tekrar deneyin.</value>
+  </data>
+  <data name="HistoryExportDamaged" xml:space="preserve">
+    <value>Bir kayıt bozuk olduğu için oturum geçmişi dışa aktarılamadı.</value>
+  </data>
+  <data name="HistoryExportDone" xml:space="preserve">
+    <value>“{file}” dosyasına {count, plural, =0 {hiç oturum geçmişi kaydı aktarılmadı} one {# oturum geçmişi kaydı aktarıldı} other {# oturum geçmişi kaydı aktarıldı}}.</value>
+  </data>
+  <data name="HistoryExportFailed" xml:space="preserve">
+    <value>Oturum geçmişi dışa aktarılamadı. Farklı bir hedef seçip tekrar deneyin.</value>
+  </data>
+  <data name="HistoryExportLocalOnly" xml:space="preserve">
+    <value>Oturum geçmişi yerel bir dosya sistemi yoluna dışa aktarılmalıdır.</value>
+  </data>
+  <data name="HistoryExportNothing" xml:space="preserve">
+    <value>Dışa aktarılacak oturum geçmişi yok.</value>
+  </data>
+  <data name="HistoryExportPreparing" xml:space="preserve">
+    <value>Yalnızca üst veri içeren geçmiş dışa aktarımı hazırlanıyor…</value>
+  </data>
+  <data name="HistoryExportPrivacyNote" xml:space="preserve">
+    <value>Geçmiş dışa aktarımları yalnızca adları, zamanları ve benzeri ayrıntıları içerir. Terminal komutları ve çıktıları hariç tutulur.</value>
+  </data>
+  <data name="HistoryExportTooMany" xml:space="preserve">
+    <value>Tek bir dışa aktarımın alabileceğinden daha fazla oturum geçmişi var.</value>
+  </data>
+  <data name="HistoryExportUnavailable" xml:space="preserve">
+    <value>Oturum geçmişini dışa aktarma kullanılamıyor.</value>
+  </data>
+  <data name="HistoryFileCleanupFailed" xml:space="preserve">
+    <value>Dışa aktarım tamamlanamadı ve Asura “{file}” geçici dosyasını kaldıramadı. Seçtiğiniz klasörden dosyayı silin, ardından tekrar deneyin.</value>
+  </data>
+  <data name="HistoryFileExportCanceled" xml:space="preserve">
+    <value>Oturum geçmişi dışa aktarımı iptal edildi.</value>
+  </data>
+  <data name="HistoryFileSaveFailed" xml:space="preserve">
+    <value>Asura geçmiş dosyasını kaydedemedi. Başka bir konum seçin, ardından tekrar deneyin.</value>
+  </data>
+  <data name="HistoryInProgress" xml:space="preserve">
+    <value>Devam ediyor</value>
+  </data>
+  <data name="HistoryOutcomeActive" xml:space="preserve">
+    <value>Etkin</value>
+  </data>
+  <data name="HistoryOutcomeCanceled" xml:space="preserve">
+    <value>İptal edildi</value>
+  </data>
+  <data name="HistoryOutcomeClosed" xml:space="preserve">
+    <value>Kapatıldı</value>
+  </data>
+  <data name="HistoryOutcomeFailed" xml:space="preserve">
+    <value>Başarısız</value>
+  </data>
+  <data name="HistoryOutcomeForceTerminated" xml:space="preserve">
+    <value>Zorla sonlandırıldı</value>
+  </data>
+  <data name="HistoryOutcomeInterrupted" xml:space="preserve">
+    <value>Kesintiye uğradı</value>
+  </data>
+  <data name="HistoryPersistenceFailed" xml:space="preserve">
+    <value>Asura son geçmişi kaydetmeyi tamamlayamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="HistoryPersistenceWaitCanceled" xml:space="preserve">
+    <value>Son oturumların kaydedilmesi için bekleme iptal edildi.</value>
+  </data>
+  <data name="HistoryPickerFileType" xml:space="preserve">
+    <value>Asura oturum geçmişi</value>
+  </data>
+  <data name="HistoryReconcileCanceled" xml:space="preserve">
+    <value>Kesintiye uğrayan son oturumları uzlaştırma iptal edildi.</value>
+  </data>
+  <data name="HistoryReopenAvailable" xml:space="preserve">
+    <value>Yeniden açma işlemi, çalışma alanını veya ekranı şu anda kayıtlı olduğu şekliyle açar. Geçmiş, ekranda ne olduğunu değil adları ve zamanları tutar.</value>
+  </data>
+  <data name="HistoryReopenUnavailable" xml:space="preserve">
+    <value>Bu oturumun geldiği çalışma alanı veya ekran artık mevcut değil ya da bu bilgisayarda kullanılamıyor. Ayrıntıları incelemeniz için burada kalır.</value>
+  </data>
+  <data name="HistoryResultCountMatched" xml:space="preserve">
+    <value>{count, number} eşleşen</value>
+  </data>
+  <data name="HistoryResultCountRetained" xml:space="preserve">
+    <value>{count, number} saklanan</value>
+  </data>
+  <data name="HistoryRetentionChangedElsewhere" xml:space="preserve">
+    <value>Geçmiş gizlilik ayarları başka bir yerde değiştirildi; geçerli ilke yeniden yüklendi.</value>
+  </data>
+  <data name="HistoryRetentionCustom" xml:space="preserve">
+    <value>Özel · {entries, number} / {days} gün</value>
+  </data>
+  <data name="HistoryRetentionCustomDescription" xml:space="preserve">
+    <value>En fazla {entries, number} kaydı {days} güne kadar sakla.</value>
+  </data>
+  <data name="HistoryRetentionDisabledSummary" xml:space="preserve">
+    <value>Oturum geçmişi devre dışı; yeni açılan oturumlar saklanmayacak.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Genişletilmiş · 500 / 90 gün</value>
+  </data>
+  <data name="HistoryRetentionExtendedDescription" xml:space="preserve">
+    <value>En fazla 500 kaydı 90 güne kadar sakla.</value>
+  </data>
+  <data name="HistoryRetentionLoading" xml:space="preserve">
+    <value>Yerel geçmiş gizlilik ayarları yükleniyor…</value>
+  </data>
+  <data name="HistoryRetentionMaximum" xml:space="preserve">
+    <value>Maksimum · 1.000 / 365 gün</value>
+  </data>
+  <data name="HistoryRetentionMaximumDescription" xml:space="preserve">
+    <value>En fazla 1.000 kaydı 365 güne kadar sakla.</value>
+  </data>
+  <data name="HistoryRetentionOffDescription" xml:space="preserve">
+    <value>Oturum üst verilerini saklama. Mevcut geçmiş kaldırılır.</value>
+  </data>
+  <data name="HistoryRetentionPrivate" xml:space="preserve">
+    <value>Gizli · 20 / 7 gün</value>
+  </data>
+  <data name="HistoryRetentionPrivateDescription" xml:space="preserve">
+    <value>En fazla 20 kaydı 7 güne kadar sakla.</value>
+  </data>
+  <data name="HistoryRetentionSaveCanceled" xml:space="preserve">
+    <value>Son oturum saklama ayarlarını kaydetme iptal edildi.</value>
+  </data>
+  <data name="HistoryRetentionSaveFailed" xml:space="preserve">
+    <value>Asura geçmiş gizlilik ayarlarını kaydedemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="HistoryRetentionSaved" xml:space="preserve">
+    <value>Geçmiş gizlilik ayarları kaydedildi.</value>
+  </data>
+  <data name="HistoryRetentionSavedPruned" xml:space="preserve">
+    <value>Geçmiş gizlilik ayarları kaydedildi; {count, plural, one {# saklanan kayıt} other {# saklanan kayıt}} kaldırıldı.</value>
+  </data>
+  <data name="HistoryRetentionSettingsUnavailable" xml:space="preserve">
+    <value>Son oturum saklama ayarları kullanılamıyor.</value>
+  </data>
+  <data name="HistoryRetentionStandard" xml:space="preserve">
+    <value>Standart · 100 / 30 gün</value>
+  </data>
+  <data name="HistoryRetentionStandardDescription" xml:space="preserve">
+    <value>En fazla 100 kaydı 30 güne kadar sakla.</value>
+  </data>
+  <data name="HistoryRetentionSummary" xml:space="preserve">
+    <value>Yerel üst veri saklama: {days} gün boyunca en fazla {entries, number} kayıt.</value>
+  </data>
+  <data name="HistoryRetentionUnavailable" xml:space="preserve">
+    <value>Geçmiş gizlilik ayarları kullanılamıyor ({code}).</value>
+  </data>
+  <data name="HistorySaveListFailed" xml:space="preserve">
+    <value>Asura son oturum listesini kaydedemedi. {reason}</value>
+  </data>
+  <data name="HistorySearchNoMatch" xml:space="preserve">
+    <value>“{query}” ile eşleşen saklanmış oturum yok.</value>
+  </data>
+  <data name="HistorySourceConnection" xml:space="preserve">
+    <value>Bağlantı</value>
+  </data>
+  <data name="HistorySourceScreen" xml:space="preserve">
+    <value>Ekran</value>
+  </data>
+  <data name="HistorySourceWorkspace" xml:space="preserve">
+    <value>Çalışma alanı</value>
+  </data>
+  <data name="HistoryStatusDisabled" xml:space="preserve">
+    <value>Oturum geçmişi yerel gizlilik ayarlarında devre dışı bırakılmış.</value>
+  </data>
+  <data name="HistoryStatusEmpty" xml:space="preserve">
+    <value>Açtığınız oturumlar, terminal içeriği veya komutlar saklanmadan burada görünür.</value>
+  </data>
+  <data name="HistoryStatusListed" xml:space="preserve">
+    <value>Son oturumlar yalnızca adları, zamanları ve benzeri ayrıntıları tutar. Terminal komutları ve çıktıları saklanmaz.</value>
+  </data>
+  <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
+    <value>Son oturum üst verileri geçici olarak kullanılamıyor ({code}).</value>
+  </data>
+  <data name="HistoryUnavailable" xml:space="preserve">
+    <value>Son oturum üst verileri kullanılamıyor ({code}).</value>
+  </data>
+  <data name="HostRefusedCanceled" xml:space="preserve">
+    <value>İşlem iptal edildi.</value>
+  </data>
+  <data name="HostRefusedChangedMeanwhile" xml:space="preserve">
+    <value>Asura üzerinde çalışırken çalışma alanı değişti. Tekrar deneyin.</value>
+  </data>
+  <data name="HostRefusedDeadline" xml:space="preserve">
+    <value>İşlem zamanında tamamlanamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="HostRefusedInUse" xml:space="preserve">
+    <value>Çalışma alanının o bölümünü başka bir şey kullanıyor. Birazdan tekrar deneyin.</value>
+  </data>
+  <data name="HostRefusedNoLongerOpen" xml:space="preserve">
+    <value>Çalışma alanının bir bölümü artık açık değil. Nelerin açık olduğunu kontrol edin, ardından tekrar deneyin.</value>
+  </data>
+  <data name="HostRefusedUnsupported" xml:space="preserve">
+    <value>Çalışma alanı bu değişikliği yapamıyor.</value>
+  </data>
+  <data name="ImageFitName" xml:space="preserve">
+    <value>Görüntüyü önizleme alanına sığdır</value>
+  </data>
+  <data name="ImageFitTooltip" xml:space="preserve">
+    <value>Önizleme alanına sığdır</value>
+  </data>
+  <data name="ImageRotateLeft" xml:space="preserve">
+    <value>Sola döndür</value>
+  </data>
+  <data name="ImageRotateRight" xml:space="preserve">
+    <value>Sağa döndür</value>
+  </data>
+  <data name="ImageZoomIn" xml:space="preserve">
+    <value>Yakınlaştır</value>
+  </data>
+  <data name="ImageZoomOut" xml:space="preserve">
+    <value>Uzaklaştır</value>
+  </data>
+  <data name="KeySequenceSendFailed" xml:space="preserve">
+    <value>Asura bu kısayolu panele gönderemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="KeySequenceStatusName" xml:space="preserve">
+    <value>Uygulama tuş dizisi durumu</value>
+  </data>
+  <data name="KeySequenceUnbound" xml:space="preserve">
+    <value>Bu tuş uygulama ön ekinden sonra atanmamış.</value>
+  </data>
+  <data name="KeySequenceWaiting" xml:space="preserve">
+    <value>{prefix} — komut bekleniyor · {profile}</value>
+  </data>
+  <data name="KindBadgeLocal" xml:space="preserve">
+    <value>Yerel</value>
+  </data>
+  <data name="KindBadgeNewPanel" xml:space="preserve">
+    <value>Yeni panel</value>
+  </data>
+  <data name="KubernetesDiscardMessage" xml:space="preserve">
+    <value>{count, plural, one {# Kubernetes panelindeki kaydedilmemiş manifest düzenlemeleri kaybolacak.} other {# Kubernetes panelindeki kaydedilmemiş manifest düzenlemeleri kaybolacak.}}</value>
+  </data>
+  <data name="KubernetesDiscardTitle" xml:space="preserve">
+    <value>Kubernetes manifest düzenlemeleri atılsın mı?</value>
+  </data>
+  <data name="LauncherAddConnection" xml:space="preserve">
+    <value>Bağlantı ekle…</value>
+  </data>
+  <data name="LauncherCloseName" xml:space="preserve">
+    <value>Yeni sekme veya oturum başlatıcısını kapat</value>
+  </data>
+  <data name="LauncherCloseTooltip" xml:space="preserve">
+    <value>Başlatıcıyı kapat</value>
+  </data>
+  <data name="LauncherDefaultTerminal" xml:space="preserve">
+    <value>Varsayılan terminal</value>
+  </data>
+  <data name="LauncherGettingStartedName" xml:space="preserve">
+    <value>Başlarken</value>
+  </data>
+  <data name="LauncherGettingStartedStatusName" xml:space="preserve">
+    <value>Başlangıç durumu</value>
+  </data>
+  <data name="LauncherHistoryFilterHelp" xml:space="preserve">
+    <value>Başlık, kaynak, tür, sonuç veya oturum kimliğiyle eşleşir.</value>
+  </data>
+  <data name="LauncherHistoryFilterName" xml:space="preserve">
+    <value>Oturum geçmişini filtrele</value>
+  </data>
+  <data name="LauncherHistoryFilterTooltip" xml:space="preserve">
+    <value>Başlık, kaynak, tür, sonuç veya oturum kimliğine göre filtrele</value>
+  </data>
+  <data name="LauncherHistoryFilterWatermark" xml:space="preserve">
+    <value>Geçmişi filtrele</value>
+  </data>
+  <data name="LauncherLayoutDesigner" xml:space="preserve">
+    <value>Düzen tasarımcısı…</value>
+  </data>
+  <data name="LauncherManageConnections" xml:space="preserve">
+    <value>Bağlantıları yönet…</value>
+  </data>
+  <data name="LauncherNoHistoryResults" xml:space="preserve">
+    <value>Geçmiş sonucu yok</value>
+  </data>
+  <data name="LauncherNoSavedWorkspaces" xml:space="preserve">
+    <value>Henüz kayıtlı çalışma alanı yok.</value>
+  </data>
+  <data name="LauncherOpenSavedScreenName" xml:space="preserve">
+    <value>{name} kayıtlı ekranını bir sekmede aç</value>
+  </data>
+  <data name="LauncherReopenSessionName" xml:space="preserve">
+    <value>{title} oturumunu yeniden aç</value>
+  </data>
+  <data name="LauncherSavedConnectionsHeading" xml:space="preserve">
+    <value>Kayıtlı bağlantılar</value>
+  </data>
+  <data name="LauncherSavedScreensHeading" xml:space="preserve">
+    <value>Kayıtlı ekranlar</value>
+  </data>
+  <data name="LauncherSavedWorkspacesName" xml:space="preserve">
+    <value>Kayıtlı çalışma alanları</value>
+  </data>
+  <data name="LauncherSearchName" xml:space="preserve">
+    <value>Komutları, bağlantıları, ekranları, çalışma alanlarını ve oturum geçmişini ara</value>
+  </data>
+  <data name="LauncherSearchPrompt" xml:space="preserve">
+    <value>Ara…</value>
+  </data>
+  <data name="LauncherSecurePasswordStorage" xml:space="preserve">
+    <value>Güvenli parola depolama</value>
+  </data>
+  <data name="LauncherSetupCheckFailed" xml:space="preserve">
+    <value>Kurulum denetimi başarısız oldu</value>
+  </data>
+  <data name="LauncherStartSomethingNew" xml:space="preserve">
+    <value>Yeni bir şey başlat</value>
+  </data>
+  <data name="LauncherWorkspacesHeading" xml:space="preserve">
+    <value>Çalışma alanları</value>
+  </data>
+  <data name="LockBiometricReason" xml:space="preserve">
+    <value>Asura kilidini aç</value>
+  </data>
+  <data name="LockEnrollAction" xml:space="preserve">
+    <value>Şifreli kasa oluştur</value>
+  </data>
+  <data name="LockEnrollHeading" xml:space="preserve">
+    <value>Yerel kasanızı koruyun</value>
+  </data>
+  <data name="LockEnrollPrompt" xml:space="preserve">
+    <value>Asura {store} deposuna ulaşamadı. Bu çalışma alanının kimlik bilgilerini şifrelemek için en az {length, number} karakterlik bir parola belirleyin. Parolayı kaybederseniz kimlik bilgileri kurtarılamaz.</value>
+  </data>
+  <data name="LockHeading" xml:space="preserve">
+    <value>Asura kilitli</value>
+  </data>
+  <data name="LockPassphraseLabel" xml:space="preserve">
+    <value>Kasa parolası</value>
+  </data>
+  <data name="LockPassphraseMismatch" xml:space="preserve">
+    <value>Parolalar eşleşmiyor.</value>
+  </data>
+  <data name="LockPassphrasePrompt" xml:space="preserve">
+    <value>Yerel kasanın kilidini açmak için parolanızı girin.</value>
+  </data>
+  <data name="LockPinLabel" xml:space="preserve">
+    <value>Kilit açma PIN’i</value>
+  </data>
+  <data name="LockPinMismatch" xml:space="preserve">
+    <value>İki PIN girişi eşleşmiyor.</value>
+  </data>
+  <data name="LockPinPrompt" xml:space="preserve">
+    <value>Devam etmek için PIN’inizi girin.</value>
+  </data>
+  <data name="LockPinRefused" xml:space="preserve">
+    <value>Bu PIN kabul edilmedi.</value>
+  </data>
+  <data name="LockRepeatPassphraseName" xml:space="preserve">
+    <value>Kasa parolasını tekrarlayın</value>
+  </data>
+  <data name="LockRepeatPassphraseWatermark" xml:space="preserve">
+    <value>Parolayı tekrarlayın</value>
+  </data>
+  <data name="LockRetryWait" xml:space="preserve">
+    <value>Sonraki denemeden önce {seconds, number} sn bekleyin.</value>
+  </data>
+  <data name="LockTimeoutFifteenMinutes" xml:space="preserve">
+    <value>15 dakika sonra</value>
+  </data>
+  <data name="LockTimeoutFiveMinutes" xml:space="preserve">
+    <value>5 dakika sonra</value>
+  </data>
+  <data name="LockTimeoutNever" xml:space="preserve">
+    <value>Hiçbir zaman</value>
+  </data>
+  <data name="LockTimeoutOneHour" xml:space="preserve">
+    <value>1 saat sonra</value>
+  </data>
+  <data name="LockTimeoutOneMinute" xml:space="preserve">
+    <value>1 dakika sonra</value>
+  </data>
+  <data name="LockUnlockAction" xml:space="preserve">
+    <value>Kilidi aç</value>
+  </data>
+  <data name="LockUnlockBiometricsName" xml:space="preserve">
+    <value>Biyometri ile kilidi aç</value>
+  </data>
+  <data name="LockUnlockName" xml:space="preserve">
+    <value>Asura’nın kilidini aç</value>
+  </data>
+  <data name="LockUnlockWith" xml:space="preserve">
+    <value>{method} ile kilidi aç</value>
+  </data>
+  <data name="LockVaultFileFailed" xml:space="preserve">
+    <value>Asura kasayı açamadı veya kaydedemedi. Profil dosyalarını kontrol edin ve tekrar deneyin.</value>
+  </data>
+  <data name="LockedDiscardMessage" xml:space="preserve">
+    <value>Kaydedilmemiş değişiklikler kaybolacak.</value>
+  </data>
+  <data name="LockedDiscardTitle" xml:space="preserve">
+    <value>Kaydedilmemiş değişiklikler atılsın mı?</value>
+  </data>
+  <data name="LockedErrorHidden" xml:space="preserve">
+    <value>Nedenini görmek için Asura’nın kilidini açın.</value>
+  </data>
+  <data name="MainAgentChooseModels" xml:space="preserve">
+    <value>Yapay Zeka Ayarları’nda ajanın kullanacağı modelleri seçin, ardından tekrar gönderin.</value>
+  </data>
+  <data name="MainAgentFinishedBody" xml:space="preserve">
+    <value>“{workspace}” çalışma alanındaki ajan çalışmasını tamamladı ve incelemeye hazır.</value>
+  </data>
+  <data name="MainAgentFinishedTitle" xml:space="preserve">
+    <value>Ajan tamamlandı</value>
+  </data>
+  <data name="MainAgentMixedPolicies" xml:space="preserve">
+    <value>Buradaki bazı sekmeler kayıtlı bir ekranın kendi ajan ilkesini, diğerleri ise Yapay Zeka Ayarları’nı izlediğinden ajan hepsinde aynı anda çalışamıyor. İhtiyaç duymadığınız sekmeleri kapatın veya kayıtlı ekranlarına aynı ajan ilkesini verin.</value>
+  </data>
+  <data name="MainAgentNoTabs" xml:space="preserve">
+    <value>Ajanın çalışabileceği açık bir sekme yok. Bir sekme açın, ardından tekrar gönderin.</value>
+  </data>
+  <data name="MainAgentPanelPinTip" xml:space="preserve">
+    <value>Çalışma alanı düzenine sabitle</value>
+  </data>
+  <data name="MainAgentPanelUnpinTip" xml:space="preserve">
+    <value>Sabitlemeyi kaldır — çalışma alanı üzerinde yüzer konuma getir</value>
+  </data>
+  <data name="MainAgentPanelsClosed" xml:space="preserve">
+    <value>Ajanın çalışması için ayarlanan bazı paneller kapandı. Nerede çalışacağını seçin, ardından tekrar gönderin.</value>
+  </data>
+  <data name="MainAgentPoliciesConflict" xml:space="preserve">
+    <value>Burada açık olan kayıtlı ekranların ajan ilkeleri birleştirilemiyor. Ajanın gerekmediği sekmeleri kapatın veya ilgili kayıtlı ekranların ajan ilkesini düzenleyin.</value>
+  </data>
+  <data name="MainAgentPolicyModelsDiffer" xml:space="preserve">
+    <value>Buradaki sekmeler, ajan ilkeleri farklı yapay zeka sağlayıcıları veya modelleri kullanan kayıtlı ekranlardan geliyor. Ajanın gerekmediği sekmeleri kapatın veya bu kayıtlı ekranlar için aynı sağlayıcıyı ve modeli seçin.</value>
+  </data>
+  <data name="MainAgentRunFailedBody" xml:space="preserve">
+    <value>“{workspace}” çalışma alanındaki ajan bir hatayla durdu. Neyin ters gittiğini görmek için ajan panelini açın.</value>
+  </data>
+  <data name="MainAgentRunFailedTitle" xml:space="preserve">
+    <value>Ajan çalıştırılamadı</value>
+  </data>
+  <data name="MainAgentRunning" xml:space="preserve">
+    <value>Çalışıyor</value>
+  </data>
+  <data name="MainAgentScreenAllowBeforeSending" xml:space="preserve">
+    <value>Göndermeden önce kayıtlı ekranı bir sekmede açın, inceleyin ve ajanın kullanmasına izin verin.</value>
+  </data>
+  <data name="MainAgentScreenAllowed" xml:space="preserve">
+    <value>Ajan “{tab}” sekmesini ve {panels} öğesini kullanabilir. Kayıtlı ekranda daha sonra yapılacak değişiklikler ajanın hangi sekmeyi kullanacağını değiştirmez.</value>
+  </data>
+  <data name="MainAgentScreenChanged" xml:space="preserve">
+    <value>Kayıtlı ekran değişti veya kaldırıldı. Tekrar seçin, ardından inceleyin.</value>
+  </data>
+  <data name="MainAgentScreenChangedBeforeOpening" xml:space="preserve">
+    <value>Kayıtlı ekran değişti veya kaldırıldı. Bir sekmede açmadan önce tekrar seçin.</value>
+  </data>
+  <data name="MainAgentScreenMismatch" xml:space="preserve">
+    <value>Yeni sekme artık kayıtlı ekranla eşleşmiyor, bu nedenle ajanın erişimi yok. Kayıtlı ekranı tekrar seçin.</value>
+  </data>
+  <data name="MainAgentScreenNoAccess" xml:space="preserve">
+    <value>Kayıtlı bir ekran seçmek ajana erişim izni vermez. Ekranı bir sekmede açın, sekmeyi inceleyin, ardından ajanın kullanmasına izin verin.</value>
+  </data>
+  <data name="MainAgentScreenOpenCanceled" xml:space="preserve">
+    <value>Kayıtlı ekranı açma iptal edildi. Ajanın erişimi yok.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailed" xml:space="preserve">
+    <value>Asura kayıtlı ekranı bir sekmede açamadı, bu nedenle ajanın erişimi yok. Tekrar deneyin.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailedWithReason" xml:space="preserve">
+    <value>Asura kayıtlı ekranı bir sekmede açamadı, bu nedenle ajanın erişimi yok. {reason}</value>
+  </data>
+  <data name="MainAgentScreenOpenFirst" xml:space="preserve">
+    <value>Ajanın kullanmasına izin vermeden önce kayıtlı ekranı bir sekmede açın.</value>
+  </data>
+  <data name="MainAgentScreenOpened" xml:space="preserve">
+    <value>“{tab}” ({panels}) açıldı. Sekmeyi inceleyin, ardından ajanın kullanmasına izin verin.</value>
+  </data>
+  <data name="MainAgentScreenOpening" xml:space="preserve">
+    <value>“{screen}” yeni bir sekmede açılıyor. Ajanın henüz erişimi yok.</value>
+  </data>
+  <data name="MainAgentScreenSelected" xml:space="preserve">
+    <value>“{screen}” seçildi. Ajanın henüz erişimi yok. Bir sekmede açın, sekmeyi inceleyin, ardından ajanın kullanmasına izin verin.</value>
+  </data>
+  <data name="MainAgentScreenTabClosed" xml:space="preserve">
+    <value>Ajanın kullanmasına izin verilen sekme artık açık değil. Kayıtlı ekranı yeniden açın ve inceleyin.</value>
+  </data>
+  <data name="MainAgentScreenTabNotVisible" xml:space="preserve">
+    <value>İncelediğiniz sekme artık görünür sekme değil. Ona geri dönün veya kayıtlı ekranı yeniden açın.</value>
+  </data>
+  <data name="MainAgentScreenUnavailable" xml:space="preserve">
+    <value>Bu kayıtlı ekran artık kullanılamıyor. Başka bir tane seçin.</value>
+  </data>
+  <data name="MainAgentTabClosed" xml:space="preserve">
+    <value>Ajanın çalışması için ayarlanan sekme kapandı. Nerede çalışacağını seçin, ardından tekrar gönderin.</value>
+  </data>
+  <data name="MainAgentWaitingForAnswer" xml:space="preserve">
+    <value>Yanıtınız bekleniyor</value>
+  </data>
+  <data name="MainAgentWaitingForApproval" xml:space="preserve">
+    <value>Onay bekleniyor</value>
+  </data>
+  <data name="MainAgentWaitingForPermission" xml:space="preserve">
+    <value>Sistem izni bekleniyor</value>
+  </data>
+  <data name="MainAgentWorkingInPanel" xml:space="preserve">
+    <value>Bu panelde çalışan yapay zeka ajanı</value>
+  </data>
+  <data name="MainAppearanceAppPreviewActive" xml:space="preserve">
+    <value>Uygulama görünümü önizlemesi etkin.</value>
+  </data>
+  <data name="MainAppearanceAppRestored" xml:space="preserve">
+    <value>Kayıtlı uygulama görünümü geri yüklendi.</value>
+  </data>
+  <data name="MainAppearanceAppSaved" xml:space="preserve">
+    <value>Uygulama görünümü kaydedildi.</value>
+  </data>
+  <data name="MainAppearanceAppSavedAutomatically" xml:space="preserve">
+    <value>Uygulama görünümü otomatik olarak kaydedildi.</value>
+  </data>
+  <data name="MainAppearancePreviewIntro" xml:space="preserve">
+    <value>Değişiklikleri önizleyin, ardından her bölümü bağımsız olarak uygulayın veya iptal edin.</value>
+  </data>
+  <data name="MainAppearanceSavesAutomatically" xml:space="preserve">
+    <value>Görünüm otomatik olarak kaydedilir.</value>
+  </data>
+  <data name="MainAppearanceTerminalPreviewActive" xml:space="preserve">
+    <value>Terminal görünümü önizlemesi etkin.</value>
+  </data>
+  <data name="MainAppearanceTerminalRestored" xml:space="preserve">
+    <value>Kayıtlı terminal görünümü geri yüklendi.</value>
+  </data>
+  <data name="MainBrowserConnectionNotInCatalog" xml:space="preserve">
+    <value>Tarayıcı bağlantısı artık katalogda değil. Kayıtlı ekranı yerel veya SSH bağlantısı ile onarın.</value>
+  </data>
+  <data name="MainBrowserEngineMissing" xml:space="preserve">
+    <value>Asura’nın bu derlemesi tarayıcı motorunu içermiyor. Tarayıcı panelleri eklemek için tam derlemeyi yükleyin.</value>
+  </data>
+  <data name="MainBrowserLinkFailed" xml:space="preserve">
+    <value>Tarayıcı bağlantıyı açamadı. Tekrar açmayı deneyin.</value>
+  </data>
+  <data name="MainBrowserNeedsLocalOrSsh" xml:space="preserve">
+    <value>Tarayıcı yalnızca yerel veya SSH bağlantısı kullanabilir.</value>
+  </data>
+  <data name="MainBrowserNeedsTab" xml:space="preserve">
+    <value>Önce bir sekme açın, ardından içine bir tarayıcı paneli ekleyin.</value>
+  </data>
+  <data name="MainBrowserRouteGone" xml:space="preserve">
+    <value>Bu sayfanın kullandığı tarayıcı rotası artık kullanılamıyor.</value>
+  </data>
+  <data name="MainBrowserRouteNotLocalOrSsh" xml:space="preserve">
+    <value>Bu tarayıcı rotası yerel veya SSH bağlantısı değil.</value>
+  </data>
+  <data name="MainBrowserStartFailedReopen" xml:space="preserve">
+    <value>Tarayıcı başlatılamadı. Paneli kapatıp yeniden açın.</value>
+  </data>
+  <data name="MainBrowserStartFailedRestart" xml:space="preserve">
+    <value>Tarayıcı başlatılamadı. Asura’yı yeniden başlatın, ardından tekrar deneyin.</value>
+  </data>
+  <data name="MainBrowserTitle" xml:space="preserve">
+    <value>Tarayıcı</value>
+  </data>
+  <data name="MainBrowserUnavailable" xml:space="preserve">
+    <value>Yerleşik tarayıcı bu derlemede kullanılamıyor.</value>
+  </data>
+  <data name="MainBuildLacksDatabase" xml:space="preserve">
+    <value>Asura’nın bu derlemesi veritabanı sürücülerini içermiyor.</value>
+  </data>
+  <data name="MainBuildLacksDocker" xml:space="preserve">
+    <value>Asura’nın bu derlemesi Docker desteğini içermiyor.</value>
+  </data>
+  <data name="MainBuildLacksGit" xml:space="preserve">
+    <value>Asura’nın bu derlemesi Git desteğini içermiyor.</value>
+  </data>
+  <data name="MainChooseDatabaseConnection" xml:space="preserve">
+    <value>Panel seçiciden bir veritabanı bağlantısı seçin.</value>
+  </data>
+  <data name="MainChooseIsolatedWorkspace" xml:space="preserve">
+    <value>Ortamını yeniden oluşturmak için kayıtlı bir yalıtılmış çalışma alanı seçin.</value>
+  </data>
+  <data name="MainCloseEditorBeforeSavedTab" xml:space="preserve">
+    <value>Kayıtlı bir sekme eklemeden önce geçerli düzenleyiciyi kapatın.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeChangingTabs" xml:space="preserve">
+    <value>Sekmeleri değiştirmeden önce geçerli katmanı kapatın.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeCreatingTab" xml:space="preserve">
+    <value>Sekme oluşturmadan önce geçerli katmanı kapatın.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeTerminalTab" xml:space="preserve">
+    <value>Terminal sekmesi oluşturmadan önce geçerli katmanı kapatın.</value>
+  </data>
+  <data name="MainCommandNotAvailableHere" xml:space="preserve">
+    <value>Burada kullanılamaz</value>
+  </data>
+  <data name="MainCommandPaletteAction" xml:space="preserve">
+    <value>{shortcut}  Ara</value>
+  </data>
+  <data name="MainCommandPaletteSettingsAction" xml:space="preserve">
+    <value>{shortcut}  Arama ve komutlar</value>
+  </data>
+  <data name="MainConfiguredRoot" xml:space="preserve">
+    <value>Yapılandırılmış kök</value>
+  </data>
+  <data name="MainConnectionCannotOpenPanel" xml:space="preserve">
+    <value>“{connection}”, {panel} panelini açamıyor. Başka bir bağlantı seçin.</value>
+  </data>
+  <data name="MainConnectionCantOpenFiles" xml:space="preserve">
+    <value>Bu bağlantı bir Dosyalar paneli açamıyor. Panel seçiciden bir dosya bağlantısı seçin.</value>
+  </data>
+  <data name="MainConnectionMissing" xml:space="preserve">
+    <value>Bu bağlantı artık mevcut değil.</value>
+  </data>
+  <data name="MainConnectionStillStarting" xml:space="preserve">
+    <value>Bağlantı hâlâ başlatılıyor.</value>
+  </data>
+  <data name="MainConnectionUnavailableOnPlatform" xml:space="preserve">
+    <value>Bu bağlantı bu platformda kullanılamıyor.</value>
+  </data>
+  <data name="MainDatabaseConnectionMissing" xml:space="preserve">
+    <value>Bu veritabanı bağlantısı artık mevcut değil.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailable" xml:space="preserve">
+    <value>Veritabanı sürücüleri bu derlemede kullanılamıyor.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailableStatus" xml:space="preserve">
+    <value>Veritabanı sürücüleri bu derlemede kullanılamıyor</value>
+  </data>
+  <data name="MainDatabasePanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Bağlantısı değiştirilemeden önce veritabanı paneli değişti.</value>
+  </data>
+  <data name="MainDatabasePanelClosed" xml:space="preserve">
+    <value>Bu veritabanı paneli artık açık değil.</value>
+  </data>
+  <data name="MainDatabaseTitle" xml:space="preserve">
+    <value>Veritabanı</value>
+  </data>
+  <data name="MainDefaultLocalShell" xml:space="preserve">
+    <value>Varsayılan yerel kabuk</value>
+  </data>
+  <data name="MainDefinitionBundleIntro" xml:space="preserve">
+    <value>Dışa aktarımlar kayıtlı ayarları içerir ancak kimlik bilgilerini veya terminal içeriğini içermez.</value>
+  </data>
+  <data name="MainDockerContainerDetail" xml:space="preserve">
+    <value>Konteyner {container}</value>
+  </data>
+  <data name="MainDockerNeedsLocalOrSsh" xml:space="preserve">
+    <value>Docker paneli yalnızca yerel veya SSH bağlantısı kullanabilir.</value>
+  </data>
+  <data name="MainDockerPanelClosed" xml:space="preserve">
+    <value>Bu Docker paneli artık açık değil.</value>
+  </data>
+  <data name="MainDockerPanelConnectionUnavailable" xml:space="preserve">
+    <value>Docker panel bağlantısı artık kullanılamıyor.</value>
+  </data>
+  <data name="MainDockerPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Docker panelleri yalnızca yerel veya SSH bağlantısı kullanabilir.</value>
+  </data>
+  <data name="MainDockerUnavailable" xml:space="preserve">
+    <value>Docker desteği bu derlemede kullanılamıyor.</value>
+  </data>
+  <data name="MainEnvironmentRecreateCanceled" xml:space="preserve">
+    <value>Çalışma alanı ortamını yeniden oluşturma iptal edildi.</value>
+  </data>
+  <data name="MainEnvironmentRecreateFailed" xml:space="preserve">
+    <value>Asura çalışma alanını yeniden kuramadı. Çalışma alanını kapatıp yeniden açın.</value>
+  </data>
+  <data name="MainFileConnectionMissing" xml:space="preserve">
+    <value>Bu dosya bağlantısı artık mevcut değil.</value>
+  </data>
+  <data name="MainFileConnectionNotReady" xml:space="preserve">
+    <value>Bu dosya bağlantısı henüz hazır değil.</value>
+  </data>
+  <data name="MainFileConnectionsUnavailable" xml:space="preserve">
+    <value>Dosya bağlantıları bu derlemede kullanılamıyor</value>
+  </data>
+  <data name="MainFilesNeedWorkspaceOrConnection" xml:space="preserve">
+    <value>Önce bir çalışma alanı açın veya bir bağlantı kaydedin.</value>
+  </data>
+  <data name="MainFilesPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Bağlantısı değiştirilemeden önce Dosyalar paneli değişti.</value>
+  </data>
+  <data name="MainFilesPanelClosed" xml:space="preserve">
+    <value>Bu Dosyalar paneli artık açık değil.</value>
+  </data>
+  <data name="MainFilesPanelNoSession" xml:space="preserve">
+    <value>Bu Dosyalar panelinde kapatılacak barındırılan oturum yok.</value>
+  </data>
+  <data name="MainGitHostConnectionMissing" xml:space="preserve">
+    <value>Bu Git bağlantısının kullandığı kayıtlı bağlantı artık mevcut değil. Git bağlantısını düzenleyin ve SSH bağlantısını yeniden seçin.</value>
+  </data>
+  <data name="MainGitNeedsLocalOrSsh" xml:space="preserve">
+    <value>Git paneli yalnızca yerel veya SSH bağlantısı kullanabilir.</value>
+  </data>
+  <data name="MainGitPanelConnectionUnavailable" xml:space="preserve">
+    <value>Git panel bağlantısı artık kullanılamıyor.</value>
+  </data>
+  <data name="MainGitPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Git panelleri yalnızca yerel veya SSH bağlantısı kullanabilir.</value>
+  </data>
+  <data name="MainGitUnavailable" xml:space="preserve">
+    <value>Git desteği bu derlemede kullanılamıyor.</value>
+  </data>
+  <data name="MainInvalidStartupLocation" xml:space="preserve">
+    <value>Bu panelin başlangıç konumu geçersiz. Kayıtlı ekranı, dosya sağlayıcısının desteklediği bir konumla onarın.</value>
+  </data>
+  <data name="MainInvalidStartupUrl" xml:space="preserve">
+    <value>Bu panelin başlangıç URL’si geçersiz. Kayıtlı ekranı eksiksiz bir HTTP veya HTTPS adresiyle onarın.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpen" xml:space="preserve">
+    <value>Bu çalışma alanı açıkken çalışma alanı yalıtımı değişti. Yeni yalıtım ayarını uygulamak için kapatıp yeniden açın.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpening" xml:space="preserve">
+    <value>Çalışma alanı açılırken çalışma alanı yalıtımı veya ana makine bağlamaları değişti. Kayıtlı yapılandırmayı kullanmak için tekrar açın.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRecovering" xml:space="preserve">
+    <value>Kurtarma hazırlanırken çalışma alanı yalıtımı veya ana makine bağlamaları değişti. Kurtarma anlık görüntüsünü atın veya kayıtlı yapılandırmayla tekrar geri yükleyin.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRestoring" xml:space="preserve">
+    <value>Çalışma alanı geri yüklenirken çalışma alanı yalıtımı veya ana makine bağlamaları değişti. Kayıtlı yapılandırmayı kullanmak için tekrar geri yükleyin.</value>
+  </data>
+  <data name="MainIsolationRestartFailed" xml:space="preserve">
+    <value>Asura yeni yalıtım ayarlarını uygulamak için çalışma alanını yeniden başlatamadı. Çalışma alanını kapatıp yeniden açın.</value>
+  </data>
+  <data name="MainIsolationServicesUnavailable" xml:space="preserve">
+    <value>Çalışma alanı yalıtım hizmetleri bu uygulama derlemesinde kullanılamıyor. Ana makinede hiçbir işlem başlatılmadı.</value>
+  </data>
+  <data name="MainIsolationUnavailableOnHost" xml:space="preserve">
+    <value>Çalışma alanı yalıtımı bu ana makinede kullanılamıyor.</value>
+  </data>
+  <data name="MainLauncherShortcutSummary" xml:space="preserve">
+    <value>{workspaces} çalışma alanları   {settings} ayarlar   {search} arama</value>
+  </data>
+  <data name="MainLayoutSaveFailed" xml:space="preserve">
+    <value>Asura çalışma alanı düzenini kaydedemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="MainLocalConnectionMissing" xml:space="preserve">
+    <value>Yerel bağlantı artık mevcut değil.</value>
+  </data>
+  <data name="MainLocalSystemWorkspaceName" xml:space="preserve">
+    <value>Yerel sistem</value>
+  </data>
+  <data name="MainMcpAddMissingCredentials" xml:space="preserve">
+    <value>{count, plural, one {Eksik kimlik bilgisini ekleyin.} other {# eksik kimlik bilgisini ekleyin.}}</value>
+  </data>
+  <data name="MainMcpChangedBeforeTest" xml:space="preserve">
+    <value>Test başlamadan önce MCP sunucusu değişti.</value>
+  </data>
+  <data name="MainMcpChooseTool" xml:space="preserve">
+    <value>Bu sunucuyu etkinleştirmeden önce en az bir araç seçin.</value>
+  </data>
+  <data name="MainMcpCleanupUncertain" xml:space="preserve">
+    <value>Temizlik belirsiz</value>
+  </data>
+  <data name="MainMcpCleanupUncertainDetail" xml:space="preserve">
+    <value>Önceki bir MCP işlemi hâlâ çalışıyor olabilir. Tekrar denemeden önce Asura’yı yeniden başlatın.</value>
+  </data>
+  <data name="MainMcpCredentialMissing" xml:space="preserve">
+    <value>Kimlik bilgisi eksik</value>
+  </data>
+  <data name="MainMcpDegraded" xml:space="preserve">
+    <value>Kısıtlı</value>
+  </data>
+  <data name="MainMcpEnabledForRuns" xml:space="preserve">
+    <value>Yeni çalıştırmalar için etkin</value>
+  </data>
+  <data name="MainMcpFailed" xml:space="preserve">
+    <value>Başarısız</value>
+  </data>
+  <data name="MainMcpHealthy" xml:space="preserve">
+    <value>Sağlıklı</value>
+  </data>
+  <data name="MainMcpLastTestPassed" xml:space="preserve">
+    <value>Son test başarılı</value>
+  </data>
+  <data name="MainMcpNoTools" xml:space="preserve">
+    <value>Etkin araç yok</value>
+  </data>
+  <data name="MainMcpReady" xml:space="preserve">
+    <value>Hazır.</value>
+  </data>
+  <data name="MainMcpReviewSettings" xml:space="preserve">
+    <value>Test etmeden veya açmadan önce bu sunucunun ayarlarını gözden geçirin.</value>
+  </data>
+  <data name="MainMcpStarting" xml:space="preserve">
+    <value>Başlatılıyor</value>
+  </data>
+  <data name="MainMcpStopped" xml:space="preserve">
+    <value>Durduruldu</value>
+  </data>
+  <data name="MainMcpTestCanceled" xml:space="preserve">
+    <value>MCP sunucusu testi iptal edildi.</value>
+  </data>
+  <data name="MainMcpTestFailed" xml:space="preserve">
+    <value>Asura MCP sunucusunu test etmeyi tamamlayamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="MainMcpTestMismatch" xml:space="preserve">
+    <value>Test sonucu kayıtlı sunucu ayarlarıyla eşleşmedi.</value>
+  </data>
+  <data name="MainMcpTestOnly" xml:space="preserve">
+    <value>Bu sunucuyu test edebilirsiniz, ancak ajan onu kullanamaz.</value>
+  </data>
+  <data name="MainMcpTestPassedDetail" xml:space="preserve">
+    <value>Test edildi: {completed}. {discovered} bulundu; {enabled}</value>
+  </data>
+  <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
+    <value>Test edildi: {completed}. {discovered} bulundu; {enabled} Ajan çalıştırmaları için etkin araç yok.</value>
+  </data>
+  <data name="MainMcpTestUnavailable" xml:space="preserve">
+    <value>Test kullanılamıyor</value>
+  </data>
+  <data name="MainMcpTesting" xml:space="preserve">
+    <value>Test ediliyor</value>
+  </data>
+  <data name="MainMcpTestingDetail" xml:space="preserve">
+    <value>Bağlantı test ediliyor ve araçları yükleniyor…</value>
+  </data>
+  <data name="MainMcpTrustedDisabled" xml:space="preserve">
+    <value>Güvenilir · çalıştırmalar için devre dışı</value>
+  </data>
+  <data name="MainMcpUntrusted" xml:space="preserve">
+    <value>Güvenilmeyen</value>
+  </data>
+  <data name="MainMonitoredConnectionNotInCatalog" xml:space="preserve">
+    <value>Bu panelin izlediği bağlantı artık katalogda değil. Kayıtlı ekranı hâlâ mevcut olan bir bağlantıyla onarın veya yerel ana makineyi izlemek için bağlantıyı panelden kaldırın.</value>
+  </data>
+  <data name="MainNewWorkspace" xml:space="preserve">
+    <value>Yeni çalışma alanı</value>
+  </data>
+  <data name="MainOpenDocker" xml:space="preserve">
+    <value>Docker’ı aç</value>
+  </data>
+  <data name="MainOpenFiles" xml:space="preserve">
+    <value>Dosyaları aç</value>
+  </data>
+  <data name="MainOpenGit" xml:space="preserve">
+    <value>Git’i aç</value>
+  </data>
+  <data name="MainOpenKubernetes" xml:space="preserve">
+    <value>Kubernetes’i aç</value>
+  </data>
+  <data name="MainOpenLocalWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Sekme oluşturmadan önce yerel bağlantılı bir çalışma alanı açın.</value>
+  </data>
+  <data name="MainOpenProcesses" xml:space="preserve">
+    <value>İşlemleri aç</value>
+  </data>
+  <data name="MainOpenStatistics" xml:space="preserve">
+    <value>İstatistikleri aç</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingBrowser" xml:space="preserve">
+    <value>Tarayıcı paneli eklemeden önce bir çalışma alanı sekmesi açın.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDatabase" xml:space="preserve">
+    <value>Veritabanı paneli eklemeden önce bir çalışma alanı sekmesi açın.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDocker" xml:space="preserve">
+    <value>Docker paneli eklemeden önce bir çalışma alanı sekmesi açın.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingFiles" xml:space="preserve">
+    <value>Dosyalar paneli eklemeden önce bir çalışma alanı sekmesi açın.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingGit" xml:space="preserve">
+    <value>Git paneli eklemeden önce bir çalışma alanı sekmesi açın.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingPanel" xml:space="preserve">
+    <value>Panel eklemeden önce bir çalışma alanı sekmesi açın.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingProcesses" xml:space="preserve">
+    <value>İşlemler paneli eklemeden önce bir çalışma alanı sekmesi açın.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingStatistics" xml:space="preserve">
+    <value>İstatistikler paneli eklemeden önce bir çalışma alanı sekmesi açın.</value>
+  </data>
+  <data name="MainOpenTabBeforeSplittingPanel" xml:space="preserve">
+    <value>Bir paneli bölmeden önce bir çalışma alanı sekmesi açın.</value>
+  </data>
+  <data name="MainOpenTerminal" xml:space="preserve">
+    <value>Terminali aç</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeAddingPanel" xml:space="preserve">
+    <value>Panel eklemeden önce bir çalışma alanı açın.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeConnectionTab" xml:space="preserve">
+    <value>Kayıtlı bir bağlantıyı sekme olarak eklemeden önce bir çalışma alanı açın.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Sekme oluşturmadan önce bir çalışma alanı açın.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeDatabaseTab" xml:space="preserve">
+    <value>Veritabanı sekmesi açmadan önce bir çalışma alanı açın.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectPanel" xml:space="preserve">
+    <value>Bir nesneyi panelde açmadan önce bir çalışma alanı açın.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectTab" xml:space="preserve">
+    <value>Bir nesneyi sekmede açmadan önce bir çalışma alanı açın.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
+    <value>Kayıtlı bir ekranı sekme olarak eklemeden önce bir çalışma alanı açın.</value>
+  </data>
+  <data name="MainPanelCantSwitchConnection" xml:space="preserve">
+    <value>Bu panel türü bağlantı değiştirmeyi desteklemiyor.</value>
+  </data>
+  <data name="MainPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Bağlantısı değiştirilemeden önce panel değişti.</value>
+  </data>
+  <data name="MainPanelClosed" xml:space="preserve">
+    <value>Bu panel artık açık değil.</value>
+  </data>
+  <data name="MainPanelConnectionUnavailable" xml:space="preserve">
+    <value>Bu panel kullanılamayan bir bağlantıya başvuruyor. Kayıtlı ekranı Ayarlar’dan onarın.</value>
+  </data>
+  <data name="MainPanelFallbackTitle" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="MainPanelTypeUnavailableInBuild" xml:space="preserve">
+    <value>{panel} panelleri Asura’nın bu sürümünde kullanılamıyor.</value>
+  </data>
+  <data name="MainRecentKindUnsupported" xml:space="preserve">
+    <value>Bu tür bir son oturum burada yeniden açılamaz.</value>
+  </data>
+  <data name="MainRecentSourceUnavailable" xml:space="preserve">
+    <value>Bu oturumun geldiği çalışma alanı veya ekran artık mevcut değil ya da bu bilgisayarda kullanılamıyor.</value>
+  </data>
+  <data name="MainRecoveredBrowserAddressInvalid" xml:space="preserve">
+    <value>Kurtarılan tarayıcı adresi geçersiz.</value>
+  </data>
+  <data name="MainRecoveredBrowserConnectionUnavailable" xml:space="preserve">
+    <value>Kurtarılan tarayıcı bağlantısı artık kullanılamıyor.</value>
+  </data>
+  <data name="MainRecoveredBrowserProfileUnavailable" xml:space="preserve">
+    <value>Kurtarılan tarayıcı profili kullanılamıyor. {reason}</value>
+  </data>
+  <data name="MainRecoveredDockerUnavailable" xml:space="preserve">
+    <value>Kurtarılan Docker bağlantısı artık kullanılamıyor.</value>
+  </data>
+  <data name="MainRecoveredGitUnavailable" xml:space="preserve">
+    <value>Kurtarılan Git bağlantısı artık kullanılamıyor.</value>
+  </data>
+  <data name="MainRecoveredLayoutName" xml:space="preserve">
+    <value>Kurtarılan çalışma zamanı düzeni</value>
+  </data>
+  <data name="MainRecoveredMonitorUnavailable" xml:space="preserve">
+    <value>Kurtarılan izleme bağlantısı artık kullanılamıyor.</value>
+  </data>
+  <data name="MainRecoveredPanelTypeUnavailable" xml:space="preserve">
+    <value>Kurtarılan bu panel türü geçerli derlemede kullanılamıyor.</value>
+  </data>
+  <data name="MainRecoveredTerminalUnavailable" xml:space="preserve">
+    <value>Kurtarılan terminal bağlantısı artık kullanılamıyor. Bağlantıyı onarın veya yeniden oluşturun, ardından paneli tekrar açın.</value>
+  </data>
+  <data name="MainRecoveryInvalidTarget" xml:space="preserve">
+    <value>Kurtarma durumu geçersiz bir hedef içeriyor.</value>
+  </data>
+  <data name="MainRecoveryReopenFailed" xml:space="preserve">
+    <value>Asura daha önce açık olanları yeniden açamadı. Çalışma alanlarınızı kenar çubuğundan tekrar açın.</value>
+  </data>
+  <data name="MainRedisUnavailable" xml:space="preserve">
+    <value>Redis desteği bu derlemede kullanılamıyor.</value>
+  </data>
+  <data name="MainRestorePreferenceLoadFailed" xml:space="preserve">
+    <value>Asura pencereleri geri yükleme ayarını yükleyemedi. Ayarlar’dan kontrol edin.</value>
+  </data>
+  <data name="MainRestorePreferenceSaveFailed" xml:space="preserve">
+    <value>Asura pencereleri geri yükleme ayarını kaydedemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="MainRestoreReadFailed" xml:space="preserve">
+    <value>Asura daha önce nelerin açık olduğunu okuyamadı. Çalışma alanlarınızı kenar çubuğundan tekrar açın.</value>
+  </data>
+  <data name="MainRestoreWindowsFailed" xml:space="preserve">
+    <value>Asura önceki pencerelerinizi geri yükleyemedi. Çalışma alanlarınızı kenar çubuğundan tekrar açın.</value>
+  </data>
+  <data name="MainRestoringWorkspace" xml:space="preserve">
+    <value>Çalışma alanı panelleri ve bağlantıları geri yükleniyor…</value>
+  </data>
+  <data name="MainRouteMissing" xml:space="preserve">
+    <value>Bu rota artık mevcut değil.</value>
+  </data>
+  <data name="MainSavedDatabaseConnectionMissing" xml:space="preserve">
+    <value>Kayıtlı veritabanı bağlantısı artık mevcut değil.</value>
+  </data>
+  <data name="MainScreenDefaultDescription" xml:space="preserve">
+    <value>Yeniden kullanılabilir ekran</value>
+  </data>
+  <data name="MainScreenMissing" xml:space="preserve">
+    <value>Bu kayıtlı ekran artık mevcut değil.</value>
+  </data>
+  <data name="MainScreenMissingLayout" xml:space="preserve">
+    <value>Eksik düzen</value>
+  </data>
+  <data name="MainSearchConnectionCategory" xml:space="preserve">
+    <value>Bağlantı · {kind}</value>
+  </data>
+  <data name="MainSearchRecentCategory" xml:space="preserve">
+    <value>Son oturum · {kind}</value>
+  </data>
+  <data name="MainSearchScreenCategory" xml:space="preserve">
+    <value>Kayıtlı ekran · {layout}</value>
+  </data>
+  <data name="MainSelectRunningContainer" xml:space="preserve">
+    <value>Kabuk açmadan önce çalışan bir konteyner seçin.</value>
+  </data>
+  <data name="MainSftpDetail" xml:space="preserve">
+    <value>SSH bağlantısı {connection} · {root}</value>
+  </data>
+  <data name="MainSshTunnelMissing" xml:space="preserve">
+    <value>Bu SSH tünel bağlantısı artık mevcut değil.</value>
+  </data>
+  <data name="MainTabMoved" xml:space="preserve">
+    <value>“{tab}” sekmesi {count, number} sekme arasında {position, number}. konuma taşındı.</value>
+  </data>
+  <data name="MainTerminalAddNeedsLocal" xml:space="preserve">
+    <value>Terminal paneli eklemeden önce yerel bağlantılı bir çalışma alanı açın.</value>
+  </data>
+  <data name="MainTerminalChangedBeforeSwitch" xml:space="preserve">
+    <value>Bağlantısı değiştirilemeden önce terminal değişti.</value>
+  </data>
+  <data name="MainTerminalPanelClosed" xml:space="preserve">
+    <value>Bu terminal paneli artık açık değil.</value>
+  </data>
+  <data name="MainTerminalSplitNeedsLocal" xml:space="preserve">
+    <value>Bir terminal panelini bölmeden önce yerel bağlantılı bir çalışma alanı açın.</value>
+  </data>
+  <data name="MainTerminalTitle" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="MainTunnelPasswordNeedsSave" xml:space="preserve">
+    <value>Tünel parolaları {store} içinde saklanır. Parolalı tünel kullanmak için bağlantıyı kaydedin.</value>
+  </data>
+  <data name="MainTurnedOffInSettings" xml:space="preserve">
+    <value>Ayarlar’da kapatıldı</value>
+  </data>
+  <data name="MainUnavailableOnPlatform" xml:space="preserve">
+    <value>Bu platformda kullanılamıyor</value>
+  </data>
+  <data name="MainUnknownPlatform" xml:space="preserve">
+    <value>Bilinmeyen platform</value>
+  </data>
+  <data name="MainUnsupportedEndpoint" xml:space="preserve">
+    <value>Desteklenmeyen uç nokta</value>
+  </data>
+  <data name="MainUnsupportedProvider" xml:space="preserve">
+    <value>Desteklenmeyen sağlayıcı</value>
+  </data>
+  <data name="MainValidatedOnConnect" xml:space="preserve">
+    <value>Bağlanırken doğrulanır</value>
+  </data>
+  <data name="MainValidatedOnOpen" xml:space="preserve">
+    <value>Açılırken doğrulanır</value>
+  </data>
+  <data name="MainVersion" xml:space="preserve">
+    <value>Sürüm {version}</value>
+  </data>
+  <data name="MainVersionWithBuild" xml:space="preserve">
+    <value>Sürüm {version} ({build})</value>
+  </data>
+  <data name="MainWorkspaceBusyRestoreAgain" xml:space="preserve">
+    <value>Bu çalışma alanı zaten bu pencerede açılıyor veya yalıtım ayarları kaydediliyor. Bu işlemin bitmesini bekleyin, ardından tekrar geri yükleyin.</value>
+  </data>
+  <data name="MainWorkspaceBusyTryAgain" xml:space="preserve">
+    <value>Bu çalışma alanı zaten bu pencerede açılıyor veya yalıtım ayarları kaydediliyor. Bu işlemin bitmesini bekleyin, ardından tekrar deneyin.</value>
+  </data>
+  <data name="MainWorkspaceConnectionName" xml:space="preserve">
+    <value>Çalışma alanı</value>
+  </data>
+  <data name="MainWorkspaceEnvironmentName" xml:space="preserve">
+    <value>Çalışma alanı ortamı</value>
+  </data>
+  <data name="MainWorkspaceMissing" xml:space="preserve">
+    <value>Bu çalışma alanı artık mevcut değil.</value>
+  </data>
+  <data name="MainWorkspaceNoDescription" xml:space="preserve">
+    <value>Açıklama yok</value>
+  </data>
+  <data name="MainWorkspacePanelLimit" xml:space="preserve">
+    <value>{count, plural, one {Bir çalışma alanı en fazla # panel içerebilir.} other {Bir çalışma alanı en fazla # panel içerebilir.}}</value>
+  </data>
+  <data name="MainWorkspacePositionUnavailable" xml:space="preserve">
+    <value>{position, number}. çalışma alanı konumu kullanılamıyor.</value>
+  </data>
+  <data name="MainWorkspaceSettingsChangedWhileOpening" xml:space="preserve">
+    <value>Çalışma alanının ayarları açılırken değişti. Tekrar açmayı deneyin.</value>
+  </data>
+  <data name="MainWorkspacesMenuName" xml:space="preserve">
+    <value>Çalışma alanları</value>
+  </data>
+  <data name="MainWslDistributionDetail" xml:space="preserve">
+    <value>Dağıtım {distribution}</value>
+  </data>
+  <data name="MarkdownCopyLink" xml:space="preserve">
+    <value>Bağlantıyı kopyala</value>
+  </data>
+  <data name="MarkdownOpenLink" xml:space="preserve">
+    <value>Bağlantıyı aç</value>
+  </data>
+  <data name="McpBindingEnvironment" xml:space="preserve">
+    <value>Ortam</value>
+  </data>
+  <data name="McpBindingHttpHeader" xml:space="preserve">
+    <value>HTTP üst bilgisi</value>
+  </data>
+  <data name="McpTestButton" xml:space="preserve">
+    <value>Test et</value>
+  </data>
+  <data name="McpTestingButton" xml:space="preserve">
+    <value>Test ediliyor…</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>Yerel stdio</value>
+  </data>
+  <data name="McpTransportStreamableHttp" xml:space="preserve">
+    <value>Streamable HTTP</value>
+  </data>
+  <data name="NeedsAttentionCount" xml:space="preserve">
+    <value>{count, plural, one {{name}, # öğe dikkat gerektiriyor} other {{name}, # öğe dikkat gerektiriyor}}</value>
+  </data>
+  <data name="OpenFolderAsFilesDescription" xml:space="preserve">
+    <value>Bu klasöre göz at</value>
+  </data>
+  <data name="OpenFolderAsListName" xml:space="preserve">
+    <value>Klasörü şununla aç</value>
+  </data>
+  <data name="OpenFolderAsNamedTitle" xml:space="preserve">
+    <value>“{name}” klasörünü şununla aç</value>
+  </data>
+  <data name="OpenFolderAsNotRepository" xml:space="preserve">
+    <value>Bir Git deposunda değil</value>
+  </data>
+  <data name="OpenFolderAsRepositoryAt" xml:space="preserve">
+    <value>{path} konumundaki depo</value>
+  </data>
+  <data name="OpenFolderAsTerminalDescription" xml:space="preserve">
+    <value>Bu klasörde bir kabuk</value>
+  </data>
+  <data name="OpenFolderAsTitle" xml:space="preserve">
+    <value>Klasörü şununla aç</value>
+  </data>
+  <data name="OpenFolderCreateWorkspace" xml:space="preserve">
+    <value>Bir klasör açmadan önce çalışma alanı oluşturun.</value>
+  </data>
+  <data name="OpenFolderMissing" xml:space="preserve">
+    <value>{path} konumunda klasör yok.</value>
+  </data>
+  <data name="OpenFolderNoWorkspace" xml:space="preserve">
+    <value>Bir klasör açmadan önce çalışma alanı açın.</value>
+  </data>
+  <data name="OpenFolderNotRepository" xml:space="preserve">
+    <value>{path} bir Git deposunda değil.</value>
+  </data>
+  <data name="PaletteCloseName" xml:space="preserve">
+    <value>Komut paletini kapat</value>
+  </data>
+  <data name="PaletteDimmedResultsHint" xml:space="preserve">
+    <value>Soluk sonuçlar şu anda kullanılamaz.</value>
+  </data>
+  <data name="PaletteKeyHint" xml:space="preserve">
+    <value>Seçmek için {choose} · açmak için {open} · kapatmak için {close}</value>
+  </data>
+  <data name="PaletteListName" xml:space="preserve">
+    <value>Komutlar ve başlatma hedefleri</value>
+  </data>
+  <data name="PaletteNoMatch" xml:space="preserve">
+    <value>“{query}” ile eşleşen komut veya başlatma hedefi yok.</value>
+  </data>
+  <data name="PaletteNoResults" xml:space="preserve">
+    <value>Sonuç yok</value>
+  </data>
+  <data name="PaletteNoResultsName" xml:space="preserve">
+    <value>Başlatıcı aramasında sonuç yok</value>
+  </data>
+  <data name="PaletteNoTargets" xml:space="preserve">
+    <value>Kullanılabilir komut veya kayıtlı başlatma hedefi yok.</value>
+  </data>
+  <data name="PaletteSearchName" xml:space="preserve">
+    <value>Komutları ve başlatma hedeflerini ara</value>
+  </data>
+  <data name="PaletteSearchWatermark" xml:space="preserve">
+    <value>Komutları, bağlantıları, ekranları, çalışma alanlarını ve oturumları ara</value>
+  </data>
+  <data name="PanelCloseName" xml:space="preserve">
+    <value>Paneli kapat</value>
+  </data>
+  <data name="PanelCollapseMenuItem" xml:space="preserve">
+    <value>Paneli daralt</value>
+  </data>
+  <data name="PanelCollapseName" xml:space="preserve">
+    <value>Bu paneli daralt</value>
+  </data>
+  <data name="PanelCollapseTooltip" xml:space="preserve">
+    <value>Paneli daralt</value>
+  </data>
+  <data name="PanelDockBackMenuItem" xml:space="preserve">
+    <value>Çalışma alanına geri yerleştir</value>
+  </data>
+  <data name="PanelDockBackName" xml:space="preserve">
+    <value>Bu paneli çalışma alanına geri yerleştir</value>
+  </data>
+  <data name="PanelDockBackTooltip" xml:space="preserve">
+    <value>Çalışma alanına geri yerleştir</value>
+  </data>
+  <data name="PanelDockHandleName" xml:space="preserve">
+    <value>Paneli yeniden düzenle</value>
+  </data>
+  <data name="PanelDockHandleTooltip" xml:space="preserve">
+    <value>Yeniden düzenlemek için sürükleyin</value>
+  </data>
+  <data name="PanelExpandMenuItem" xml:space="preserve">
+    <value>Paneli genişlet</value>
+  </data>
+  <data name="PanelExpandName" xml:space="preserve">
+    <value>Bu paneli genişlet</value>
+  </data>
+  <data name="PanelMoreActions" xml:space="preserve">
+    <value>Diğer panel eylemleri</value>
+  </data>
+  <data name="PanelMoveChangedMeanwhile" xml:space="preserve">
+    <value>Panel taşınamadan önce çalışma alanı değişti. Tekrar sürüklemeyi deneyin.</value>
+  </data>
+  <data name="PanelMoveToTabFailed" xml:space="preserve">
+    <value>Panel bu sekmeye taşınamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="PanelPopOutMenuItem" xml:space="preserve">
+    <value>Ayrı pencereye taşı</value>
+  </data>
+  <data name="PanelPopOutName" xml:space="preserve">
+    <value>Bu paneli kendi penceresine taşı</value>
+  </data>
+  <data name="PanelPopOutTooltip" xml:space="preserve">
+    <value>Kendi penceresine taşı</value>
+  </data>
+  <data name="PanelResizeName" xml:space="preserve">
+    <value>Bu paneli yeniden boyutlandır</value>
+  </data>
+  <data name="PanelRestoreAllMenuItem" xml:space="preserve">
+    <value>Tüm panelleri geri yükle</value>
+  </data>
+  <data name="PanelRestoreAllName" xml:space="preserve">
+    <value>Tüm panelleri geri yükle</value>
+  </data>
+  <data name="PanelSplitHorizontalMenuItem" xml:space="preserve">
+    <value>Sağlı sollu böl</value>
+  </data>
+  <data name="PanelSplitHorizontalName" xml:space="preserve">
+    <value>Bu paneli sağlı sollu böl</value>
+  </data>
+  <data name="PanelSplitHorizontalTooltip" xml:space="preserve">
+    <value>Sağlı sollu böl</value>
+  </data>
+  <data name="PanelSplitVerticalMenuItem" xml:space="preserve">
+    <value>Üstlü altlı böl</value>
+  </data>
+  <data name="PanelSplitVerticalName" xml:space="preserve">
+    <value>Bu paneli üstlü altlı böl</value>
+  </data>
+  <data name="PanelSplitVerticalTooltip" xml:space="preserve">
+    <value>Üstlü altlı böl</value>
+  </data>
+  <data name="PanelTypeBrowser" xml:space="preserve">
+    <value>Tarayıcı</value>
+  </data>
+  <data name="PanelTypeBrowserDescription" xml:space="preserve">
+    <value>Çalışmanızın yanındaki bir panelde web sayfaları</value>
+  </data>
+  <data name="PanelTypeDatabase" xml:space="preserve">
+    <value>Veritabanı</value>
+  </data>
+  <data name="PanelTypeDatabaseDescription" xml:space="preserve">
+    <value>SQLite, PostgreSQL veya MySQL sorgulayın</value>
+  </data>
+  <data name="PanelTypeDockerDescription" xml:space="preserve">
+    <value>Konteynerler, imajlar, birimler ve ağlar</value>
+  </data>
+  <data name="PanelTypeFiles" xml:space="preserve">
+    <value>Dosyalar</value>
+  </data>
+  <data name="PanelTypeFilesDescription" xml:space="preserve">
+    <value>Buradaki veya kayıtlı bir bağlantıdaki dosyalara göz atın</value>
+  </data>
+  <data name="PanelTypeGitDescription" xml:space="preserve">
+    <value>Hazırlayın, commit atın ve geçmişe göz atın</value>
+  </data>
+  <data name="PanelTypeKubernetesDescription" xml:space="preserve">
+    <value>Küme kaynakları, manifestler ve pod günlükleri</value>
+  </data>
+  <data name="PanelTypeProcesses" xml:space="preserve">
+    <value>İşlemler</value>
+  </data>
+  <data name="PanelTypeProcessesDescription" xml:space="preserve">
+    <value>Bu bilgisayarda çalışan işlemleri izleyin</value>
+  </data>
+  <data name="PanelTypeStatistics" xml:space="preserve">
+    <value>İstatistikler</value>
+  </data>
+  <data name="PanelTypeStatisticsDescription" xml:space="preserve">
+    <value>Canlı CPU, bellek, disk ve ağ kullanımı</value>
+  </data>
+  <data name="PanelTypeTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="PanelTypeTerminalDescription" xml:space="preserve">
+    <value>Bu bilgisayardaki varsayılan kabuğunuz</value>
+  </data>
+  <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
+    <value>Bu panelde okunmamış bir bildirim var</value>
+  </data>
+  <data name="PathFieldChooseFileName" xml:space="preserve">
+    <value>Bir dosya seçin</value>
+  </data>
+  <data name="PathFieldChooseFolderName" xml:space="preserve">
+    <value>Bir klasör seçin</value>
+  </data>
+  <data name="PathFieldChooseNamed" xml:space="preserve">
+    <value>{name} seçin</value>
+  </data>
+  <data name="PathFieldFilePickerTitle" xml:space="preserve">
+    <value>Dosya seç</value>
+  </data>
+  <data name="PathFieldFolderPickerTitle" xml:space="preserve">
+    <value>Klasör seç</value>
+  </data>
+  <data name="PlaceholderPanelCloseName" xml:space="preserve">
+    <value>Yeni paneli kapat</value>
+  </data>
+  <data name="PlaceholderPanelName" xml:space="preserve">
+    <value>Yeni panel</value>
+  </data>
+  <data name="PortRequirement" xml:space="preserve">
+    <value>Bağlantı noktası 1 ile 65535 arasında bir sayı olmalıdır.</value>
+  </data>
+  <data name="RecentSessionGone" xml:space="preserve">
+    <value>Bu son oturum artık kullanılamıyor.</value>
+  </data>
+  <data name="RecoveryAlreadyRemoved" xml:space="preserve">
+    <value>{subject, select, run {Kayıtlı kurtarma} other {Kayıtlı kurtarma verileri}} zaten kaldırılmıştı.</value>
+  </data>
+  <data name="RecoveryClearAllButton" xml:space="preserve">
+    <value>Tümünü temizle…</value>
+  </data>
+  <data name="RecoveryClearAllName" xml:space="preserve">
+    <value>Önceki tüm çökme kurtarma verilerini temizle</value>
+  </data>
+  <data name="RecoveryClearFailed" xml:space="preserve">
+    <value>Asura {subject, select, run {kayıtlı kurtarmayı} other {kayıtlı kurtarma verilerini}} temizleyemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton" xml:space="preserve">
+    <value>Temizle…</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton2" xml:space="preserve">
+    <value>Anlık görüntüyü temizle</value>
+  </data>
+  <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
+    <value>{count, plural, one {Önceki bir çalıştırmaya ait # anlık görüntü kalıcı olarak silinecek.} other {Önceki bir çalıştırmaya ait # anlık görüntü kalıcı olarak silinecek.}}</value>
+  </data>
+  <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
+    <value>Bu kurtarma anlık görüntüsü temizlensin mi?</value>
+  </data>
+  <data name="RecoveryClearedReloadFailed" xml:space="preserve">
+    <value>{status} Asura kalan kurtarma verileriyle ilgili ayrıntıları yükleyemedi. Tekrar denemek için yenileyin.</value>
+  </data>
+  <data name="RecoveryClearedReloading" xml:space="preserve">
+    <value>{status} Kalan kurtarma meta verileri yükleniyor…</value>
+  </data>
+  <data name="RecoveryClearing" xml:space="preserve">
+    <value>{subject, select, run {Kayıtlı kurtarma} other {Kayıtlı kurtarma verileri}} temizleniyor…</value>
+  </data>
+  <data name="RecoveryDescription" xml:space="preserve">
+    <value>Önceki çalıştırmalardan kurtarma anlık görüntülerini inceleyin.</value>
+  </data>
+  <data name="RecoveryEmptyBody" xml:space="preserve">
+    <value>Bu çalıştırmanın kendi anlık görüntüsü korunur, bu nedenle listelenmez.</value>
+  </data>
+  <data name="RecoveryEmptyHeading" xml:space="preserve">
+    <value>Önceki çalıştırmalara ait anlık görüntü yok</value>
+  </data>
+  <data name="RecoveryFootnote" xml:space="preserve">
+    <value>Asura, bir çökmeden sonra çalışmanızı yeniden açmak için bunları saklar. Bu çalıştırmanın kendi anlık görüntüsü listelenmez.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Çökme kurtarma verileri</value>
+  </data>
+  <data name="RecoveryInventory" xml:space="preserve">
+    <value>Önceki {runs, plural, one {# çalıştırmadan} other {# çalıştırmadan}} {snapshots, plural, one {# anlık görüntü} other {# anlık görüntü}}.</value>
+  </data>
+  <data name="RecoveryInventoryPartial" xml:space="preserve">
+    <value>Önceki en yeni {runs, plural, one {# çalıştırmadan} other {# çalıştırmadan}} {snapshots, plural, one {# anlık görüntü} other {# anlık görüntü}} gösteriliyor. Daha eski kurtarma çalıştırmaları da saklanıyor.</value>
+  </data>
+  <data name="RecoveryLoadFailed" xml:space="preserve">
+    <value>Asura çökme kurtarma verileriyle ilgili ayrıntıları yükleyemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="RecoveryLoadFailedBody" xml:space="preserve">
+    <value>Hiçbir şey kaldırılmadı. Tekrar denemek için Yenile'ye tıklayın.</value>
+  </data>
+  <data name="RecoveryLoadFailedHeading" xml:space="preserve">
+    <value>Kurtarma anlık görüntüleri yüklenemedi</value>
+  </data>
+  <data name="RecoveryLoadingBody" xml:space="preserve">
+    <value>Öncekiler yüklenirken bu çalıştırmanın kendi anlık görüntüsü korunmaya devam eder.</value>
+  </data>
+  <data name="RecoveryLoadingHeading" xml:space="preserve">
+    <value>Kurtarma anlık görüntüleri yükleniyor…</value>
+  </data>
+  <data name="RecoveryLoadingMetadata" xml:space="preserve">
+    <value>Kayıtlı kurtarma meta verileri yükleniyor…</value>
+  </data>
+  <data name="RecoveryMetadataUnavailable" xml:space="preserve">
+    <value>Çökme kurtarma meta verileri kullanılamıyor. Hiçbir kurtarma verisi değiştirilmedi.</value>
+  </data>
+  <data name="RecoveryNoData" xml:space="preserve">
+    <value>Önceki çalıştırmalardan kayıtlı çökme kurtarma verisi yok.</value>
+  </data>
+  <data name="RecoveryOperationCanceled" xml:space="preserve">
+    <value>Kurtarma verileri işlemi iptal edildi.</value>
+  </data>
+  <data name="RecoveryRefreshName" xml:space="preserve">
+    <value>Çökme kurtarma verilerini yenile</value>
+  </data>
+  <data name="RecoveryRunClearName" xml:space="preserve">
+    <value>Kayıtlı kurtarma {number} verisini temizle</value>
+  </data>
+  <data name="RecoveryRunLastSaved" xml:space="preserve">
+    <value>Son kayıt: {date}</value>
+  </data>
+  <data name="RecoveryRunTitle" xml:space="preserve">
+    <value>Kayıtlı kurtarma {number}</value>
+  </data>
+  <data name="RecoveryStatusName" xml:space="preserve">
+    <value>Çökme kurtarma verileri durumu: {status}</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Doğrudan</value>
+  </data>
+  <data name="RouteKindMissing" xml:space="preserve">
+    <value>Eksik</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteMissingDetail" xml:space="preserve">
+    <value>Kaydetmeden önce bu kullanılamayan rotayı kaldırın.</value>
+  </data>
+  <data name="RouteMissingName" xml:space="preserve">
+    <value>Eksik rota ({id})</value>
+  </data>
+  <data name="RouteOpenVpnSummary" xml:space="preserve">
+    <value>{store} kaynağından OpenVPN profili</value>
+  </data>
+  <data name="RouteRemoveMissingFirst" xml:space="preserve">
+    <value>Eksik rotaları kaldırın, ardından kaydetmeden önce kullanılabilir bir rota seçin.</value>
+  </data>
+  <data name="RouteSummaryDirect" xml:space="preserve">
+    <value>Trafik doğrudan bağlanır.</value>
+  </data>
+  <data name="RouteSummaryUses" xml:space="preserve">
+    <value>Trafik {name} rotasını kullanır.</value>
+  </data>
+  <data name="RouteTailscaleSummary" xml:space="preserve">
+    <value>Çıkış düğümü: {node}</value>
+  </data>
+  <data name="RouteWireGuardSummary" xml:space="preserve">
+    <value>{store} kaynağından WireGuard yapılandırması</value>
+  </data>
+  <data name="RunningInQuickTerminal" xml:space="preserve">
+    <value>, Hızlı Terminal'de</value>
+  </data>
+  <data name="RunningInWindows" xml:space="preserve">
+    <value>{count, plural, one {, # pencerede} other {, # pencerede}}</value>
+  </data>
+  <data name="RunningInWindowsAndQuickTerminal" xml:space="preserve">
+    <value>{count, plural, one {, # pencerede ve Hızlı Terminal'de} other {, # pencerede ve Hızlı Terminal'de}}</value>
+  </data>
+  <data name="SaveChangesInvalidDetail" xml:space="preserve">
+    <value>Bu değişiklikler henüz kaydedilemiyor: {problems}</value>
+  </data>
+  <data name="SaveChangesLostDetail" xml:space="preserve">
+    <value>Kaydetmezseniz değişiklikleriniz kaybolacak.</value>
+  </data>
+  <data name="SaveFailureNoPermission" xml:space="preserve">
+    <value>Asura'nın oraya kaydetme izni yok. Başka bir klasör seçin.</value>
+  </data>
+  <data name="SaveFailureUnsupportedLocation" xml:space="preserve">
+    <value>Asura bu konuma kaydedemiyor. Bu bilgisayarda bir klasör seçin.</value>
+  </data>
+  <data name="SaveFailureWriteFailed" xml:space="preserve">
+    <value>Dosya yazılamadı. Diskte yer olup olmadığını kontrol edip tekrar deneyin.</value>
+  </data>
+  <data name="SearchFieldClearName" xml:space="preserve">
+    <value>Aramayı temizle</value>
+  </data>
+  <data name="SessionCloseFailed" xml:space="preserve">
+    <value>Bir oturum kapatılamadı ve hâlâ açık. Tekrar kapatmayı deneyin.</value>
+  </data>
+  <data name="SessionCloseNeedsConfirmation" xml:space="preserve">
+    <value>Bir oturumda hâlâ çalışan bir işlem var, bu yüzden kapatılmadı. Onaylamak için tekrar kapatın.</value>
+  </data>
+  <data name="SessionsStillRunning" xml:space="preserve">
+    <value>{count, plural, one {# oturum{place} hâlâ çalışıyor.} other {# oturum{place} hâlâ çalışıyor.}}</value>
+  </data>
+  <data name="ShortcutsDiscardOnClose" xml:space="preserve">
+    <value>Kaydedilmemiş kısayollar, ön ek ve çakışma çözümleri, {closing, select, quit {Asura'dan çıkıldığında} other {bu pencere kapatıldığında}} kaybolacak.</value>
+  </data>
+  <data name="ShortcutsDiscardTitle" xml:space="preserve">
+    <value>Klavye kısayolu değişiklikleri yoksayılsın mı?</value>
+  </data>
+  <data name="SingleInstanceActivationCanceled" xml:space="preserve">
+    <value>Uygulama etkinleştirme iptal edildi.</value>
+  </data>
+  <data name="SingleInstanceActivationUnavailable" xml:space="preserve">
+    <value>Başka bir Asura işlemi profilinizi hâlâ açık tutuyor ve yanıt vermiyor. Etkinlik Monitörü'nden işlemi sonlandırıp tekrar deneyin.</value>
+  </data>
+  <data name="SingleInstanceProfileUnavailable" xml:space="preserve">
+    <value>Asura profilinizi barındıran klasörü açamadı. Diskin kullanılabilir olup olmadığını kontrol edip tekrar deneyin.</value>
+  </data>
+  <data name="SliderRangeHelp" xml:space="preserve">
+    <value>{start} ile {end} arası</value>
+  </data>
+  <data name="StartupAuditTrailUnavailable" xml:space="preserve">
+    <value>Yerel aracı denetim kaydı kullanılamıyor veya geçersiz.</value>
+  </data>
+  <data name="StartupCatalogUnavailable" xml:space="preserve">
+    <value>Kayıtlı bağlantılar ve çalışma alanları kullanılamıyor ({code}).</value>
+  </data>
+  <data name="StartupChooseRecoveryTitle" xml:space="preserve">
+    <value>Kurtarılacak çalışma alanını seçin</value>
+  </data>
+  <data name="StartupLocalDataUnavailable" xml:space="preserve">
+    <value>Yerel uygulama verileri kullanılamıyor ({code}).</value>
+  </data>
+  <data name="StartupLocalVaultUnreadable" xml:space="preserve">
+    <value>Asura bu yerel kasayı okuyamadı. Profil dosyalarını kontrol edin veya yedekten geri yükleyin, ardından Asura'yı yeniden açın.</value>
+  </data>
+  <data name="StartupOpenFolderFailed" xml:space="preserve">
+    <value>Klasörü açmak için Asura başlatılamadı.</value>
+  </data>
+  <data name="StartupOpenRecoveryAutomationName" xml:space="preserve">
+    <value>Ayrı bir kurtarma çalışma alanı aç</value>
+  </data>
+  <data name="StartupOpenRecoveryButton" xml:space="preserve">
+    <value>Kurtarma çalışma alanını aç</value>
+  </data>
+  <data name="StartupProfileFailedTitle" xml:space="preserve">
+    <value>Asura bu profili açamadı</value>
+  </data>
+  <data name="StartupProfileKeptDetail" xml:space="preserve">
+    <value>Kayıtlı profiliniz korunur. Tekrar deneyebilir veya ayrı bir kurtarma çalışma alanı kullanabilirsiniz. Orada yapılan çalışmalar ayrı olarak kaydedilir.</value>
+  </data>
+  <data name="StartupQuitAutomationName" xml:space="preserve">
+    <value>Asura'dan çık</value>
+  </data>
+  <data name="StartupRecoverTitle" xml:space="preserve">
+    <value>Asura'nın kurtarılması gerekiyor</value>
+  </data>
+  <data name="StartupRecoveryLaunchFailed" xml:space="preserve">
+    <value>Asura başka bir pencere başlatamadı. Kullanılabilir disk alanını ve uygulamaya erişimi kontrol edip tekrar deneyin.</value>
+  </data>
+  <data name="StartupRecoveryWindowQualifier" xml:space="preserve">
+    <value>Kurtarma Çalışma Alanı</value>
+  </data>
+  <data name="StartupSavedDataFailed" xml:space="preserve">
+    <value>Kayıtlı veriler açılamadı. Profiliniz korunur. Tekrar deneyin veya ayrı bir kurtarma çalışma alanı kullanın.</value>
+  </data>
+  <data name="StartupSelectedWorkspaceFailedDetail" xml:space="preserve">
+    <value>Seçili çalışma alanı açılamadı. Kayıtlı verileriniz korunur.</value>
+  </data>
+  <data name="StartupTryAgainAutomationName" xml:space="preserve">
+    <value>Kayıtlı profili açmayı tekrar dene</value>
+  </data>
+  <data name="StartupWorkspaceFailed" xml:space="preserve">
+    <value>Çalışma alanı açılamadı. Tekrar deneyin veya ayrı bir kurtarma çalışma alanı kullanın.</value>
+  </data>
+  <data name="StartupWorkspaceHasSavedData" xml:space="preserve">
+    <value>Bu çalışma alanında zaten kayıtlı veriler var. Özgün gizli veri deposunu veya yerel kasa üst bilgisini geri yükleyin, ardından Asura'yı yeniden açın.</value>
+  </data>
+  <data name="StartupWorkspaceStoppedDetail" xml:space="preserve">
+    <value>Çalışma alanı beklenmedik şekilde durdu. Kayıtlı profiliniz korunur.</value>
+  </data>
+  <data name="StateConflict" xml:space="preserve">
+    <value>Çakışma</value>
+  </data>
+  <data name="StateDestructive" xml:space="preserve">
+    <value>Yıkıcı işlem</value>
+  </data>
+  <data name="StateEmpty" xml:space="preserve">
+    <value>Boş</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Başarısız</value>
+  </data>
+  <data name="StateNoResults" xml:space="preserve">
+    <value>Sonuç yok</value>
+  </data>
+  <data name="StateOffline" xml:space="preserve">
+    <value>Çevrimdışı</value>
+  </data>
+  <data name="StatePartial" xml:space="preserve">
+    <value>Kısmen tamamlandı</value>
+  </data>
+  <data name="StatePermissionRequired" xml:space="preserve">
+    <value>İzin gerekli</value>
+  </data>
+  <data name="StateRetry" xml:space="preserve">
+    <value>Yeniden denenebilir</value>
+  </data>
+  <data name="StateStale" xml:space="preserve">
+    <value>Güncel değil</value>
+  </data>
+  <data name="StateUnsupported" xml:space="preserve">
+    <value>Desteklenmiyor</value>
+  </data>
+  <data name="SwatchPickerOtherColorGenericName" xml:space="preserve">
+    <value>Başka bir renk</value>
+  </data>
+  <data name="SwatchPickerOtherColorTooltip" xml:space="preserve">
+    <value>Başka bir renk</value>
+  </data>
+  <data name="SwatchPickerOtherWorkspaceColorName" xml:space="preserve">
+    <value>Başka bir çalışma alanı rengi</value>
+  </data>
+  <data name="SwatchPickerSampleColorGenericName" xml:space="preserve">
+    <value>Ekrandan renk örneği al</value>
+  </data>
+  <data name="SwatchPickerSampleColorTooltip" xml:space="preserve">
+    <value>Ekrandan renk örneği al</value>
+  </data>
+  <data name="SwatchPickerSampleWorkspaceColorName" xml:space="preserve">
+    <value>Ekrandan çalışma alanı rengini örnekle</value>
+  </data>
+  <data name="TabButtonHelp" xml:space="preserve">
+    <value>Yeniden sıralamak için sürükleyin veya kapatmak için orta tuşla tıklayın. Sekmeyi yeniden adlandırmak, simgesini değiştirmek, taşımak veya kapatmak için bağlam menüsünü açın.</value>
+  </data>
+  <data name="TabCloseButtonHelp" xml:space="preserve">
+    <value>Bu sekmeyi kapatır. Çalışan oturumları olan bir sekme önce onay ister.</value>
+  </data>
+  <data name="TabCloseName" xml:space="preserve">
+    <value>{title} sekmesini kapat</value>
+  </data>
+  <data name="TabDragGhostAction" xml:space="preserve">
+    <value>Sekmeyi taşı</value>
+  </data>
+  <data name="TabIconNeedsTabBar" xml:space="preserve">
+    <value>Bir sekmenin simgesini değiştirmek için sekme çubuğunu gösterin.</value>
+  </data>
+  <data name="TabIconTooltip" xml:space="preserve">
+    <value>Simgeyi değiştirmek için çift tıklayın</value>
+  </data>
+  <data name="TabMenuChangeIcon" xml:space="preserve">
+    <value>Simgeyi değiştir…</value>
+  </data>
+  <data name="TabMenuClose" xml:space="preserve">
+    <value>Sekmeyi kapat</value>
+  </data>
+  <data name="TabMenuCloseOthers" xml:space="preserve">
+    <value>Diğer sekmeleri kapat</value>
+  </data>
+  <data name="TabMenuLastTabHint" xml:space="preserve">
+    <value>Çalışma alanı son sekmesini korur</value>
+  </data>
+  <data name="TabMenuLastTabTooltip" xml:space="preserve">
+    <value>Çalışma alanı son sekmesini korur</value>
+  </data>
+  <data name="TabMenuMoveToNewWindow" xml:space="preserve">
+    <value>Yeni pencereye taşı</value>
+  </data>
+  <data name="TabMenuMoveToWorkspace" xml:space="preserve">
+    <value>Çalışma alanına taşı</value>
+  </data>
+  <data name="TabMenuNoOtherWorkspaces" xml:space="preserve">
+    <value>Açık başka çalışma alanı yok</value>
+  </data>
+  <data name="TabMenuRename" xml:space="preserve">
+    <value>Sekmeyi yeniden adlandır…</value>
+  </data>
+  <data name="TabMoveFailed" xml:space="preserve">
+    <value>Sekme oraya taşınamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="TabMoveToNewWindowFailed" xml:space="preserve">
+    <value>Asura sekmeyi yeni bir pencereye taşıyamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="TabNameEditorName" xml:space="preserve">
+    <value>Sekme adı</value>
+  </data>
+  <data name="TabStripOpenTabsName" xml:space="preserve">
+    <value>Açık sekmeler</value>
+  </data>
+  <data name="TabStripShowAllTabs" xml:space="preserve">
+    <value>Tüm sekmeleri göster</value>
+  </data>
+  <data name="TabStripTabsName" xml:space="preserve">
+    <value>Sekmeler</value>
+  </data>
+  <data name="TerminalTranslucencyEnabled" xml:space="preserve">
+    <value>Pencere malzemesinin arka plan opaklığında terminallerin arkasından görünmesine izin verir.</value>
+  </data>
+  <data name="TerminalTranslucencyHighContrast" xml:space="preserve">
+    <value>Kontrastı Artır etkinken kullanılamaz.</value>
+  </data>
+  <data name="TerminalTranslucencyNotRequested" xml:space="preserve">
+    <value>Pencere yarı saydamlığı kapalıyken kullanılamaz.</value>
+  </data>
+  <data name="TerminalTranslucencyReducedTransparency" xml:space="preserve">
+    <value>Saydamlığı Azalt etkinken kullanılamaz.</value>
+  </data>
+  <data name="TerminalTranslucencyUnsupported" xml:space="preserve">
+    <value>Bu sistem pencere yarı saydamlığını desteklemediği için kullanılamaz.</value>
+  </data>
+  <data name="WorkspaceCardAgentActive" xml:space="preserve">
+    <value>Bu çalışma alanında yapay zeka aracısı etkin</value>
+  </data>
+  <data name="WorkspaceCardIsolationEnabled" xml:space="preserve">
+    <value>Çalışma alanı yalıtımı etkin</value>
+  </data>
+  <data name="WorkspaceCardOpenName" xml:space="preserve">
+    <value>Bu çalışma alanını aç</value>
+  </data>
+  <data name="WorkspaceCardSaveLayout" xml:space="preserve">
+    <value>Çalışma alanı düzenini kaydet</value>
+  </data>
+  <data name="WorkspaceCardTerminateName" xml:space="preserve">
+    <value>Bu çalışma alanını sonlandır</value>
+  </data>
+  <data name="WorkspaceCardTerminateTooltip" xml:space="preserve">
+    <value>Bu çalışma alanını ve içinde çalışan her şeyi sonlandır</value>
+  </data>
+  <data name="WorkspaceDiscardChangesMessage" xml:space="preserve">
+    <value>Kaydedilmemiş çalışma alanı sırası, sekmeler, paneller ve başlangıç ayarları kaybolacak.</value>
+  </data>
+  <data name="WorkspaceDiscardChangesTitle" xml:space="preserve">
+    <value>Çalışma alanı değişiklikleri yoksayılsın mı?</value>
+  </data>
+  <data name="WorkspaceDiscardInvalidChanges" xml:space="preserve">
+    <value>Bu değişiklikler henüz kaydedilemiyor ve çalışma alanı değiştirildiğinde kaybolacak.
+
+{problems}</value>
+  </data>
+  <data name="WorkspaceDiscardOnClose" xml:space="preserve">
+    <value>Kaydedilmemiş çalışma alanı sırası, sekmeler, paneller ve başlangıç ayarları, {closing, select, quit {Asura'dan çıkıldığında} other {bu pencere kapatıldığında}} kaybolacak.</value>
+  </data>
+  <data name="WorkspaceIsolationChangeCanceled" xml:space="preserve">
+    <value>Çalışma alanı yalıtımı değişikliği iptal edildi.</value>
+  </data>
+  <data name="WorkspaceSaveBeforeRecreate" xml:space="preserve">
+    <value>Ortamını yeniden oluşturmadan önce çalışma alanı değişikliklerini kaydedin.</value>
+  </data>
+  <data name="WorkspaceStartCancelName" xml:space="preserve">
+    <value>Çalışma alanını başlatmayı iptal et</value>
+  </data>
+</root>

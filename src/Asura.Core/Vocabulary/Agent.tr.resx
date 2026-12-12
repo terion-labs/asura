@@ -1,0 +1,3531 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveToolName" xml:space="preserve">
+    <value>Araç: {tool}</value>
+  </data>
+  <data name="ActiveToolRunningIn" xml:space="preserve">
+    <value>{target} içinde çalışıyor</value>
+  </data>
+  <data name="ActiveToolTarget" xml:space="preserve">
+    <value>Hedef: {target}</value>
+  </data>
+  <data name="AgentActivityName" xml:space="preserve">
+    <value>Yapay zeka ajanı etkinliği</value>
+  </data>
+  <data name="AgentHistoryLoading" xml:space="preserve">
+    <value>Ajan geçmişi denetimleri yükleniyor…</value>
+  </data>
+  <data name="AgentPanelTitle" xml:space="preserve">
+    <value>Yapay Zeka Ajanı</value>
+  </data>
+  <data name="AgentProgressHeading" xml:space="preserve">
+    <value>Ajan ilerlemesi</value>
+  </data>
+  <data name="AgentProgressHelp" xml:space="preserve">
+    <value>Yapay zeka modelinden canlı durum</value>
+  </data>
+  <data name="AgentProgressName" xml:space="preserve">
+    <value>Yapay zeka ajanı ilerlemesi</value>
+  </data>
+  <data name="AgentStateChipName" xml:space="preserve">
+    <value>Yapay zeka ajanı durumu</value>
+  </data>
+  <data name="AgentStatusName" xml:space="preserve">
+    <value>Yapay zeka ajanı durumu</value>
+  </data>
+  <data name="AgentWorkingName" xml:space="preserve">
+    <value>Yapay zeka ajanı çalışıyor</value>
+  </data>
+  <data name="AgentWorkingStatusName" xml:space="preserve">
+    <value>Yapay zeka ajanı çalışma durumu</value>
+  </data>
+  <data name="AiProviderKindAnthropic" xml:space="preserve">
+    <value>Anthropic</value>
+  </data>
+  <data name="AiProviderKindBedrock" xml:space="preserve">
+    <value>Bedrock</value>
+  </data>
+  <data name="AiProviderKindDeepSeek" xml:space="preserve">
+    <value>DeepSeek</value>
+  </data>
+  <data name="AiProviderKindGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderKindGoogle" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="AiProviderKindMoonshotAi" xml:space="preserve">
+    <value>Moonshot AI</value>
+  </data>
+  <data name="AiProviderKindOllama" xml:space="preserve">
+    <value>Ollama</value>
+  </data>
+  <data name="AiProviderKindOpenAi" xml:space="preserve">
+    <value>OpenAI</value>
+  </data>
+  <data name="AiProviderKindOpenAiCompatible" xml:space="preserve">
+    <value>OpenAI Uyumlu</value>
+  </data>
+  <data name="AiProviderKindOpenRouter" xml:space="preserve">
+    <value>OpenRouter</value>
+  </data>
+  <data name="AiProviderKindXAi" xml:space="preserve">
+    <value>xAI</value>
+  </data>
+  <data name="AiProviderProtocolAmazonBedrockConverse" xml:space="preserve">
+    <value>Amazon Bedrock Converse</value>
+  </data>
+  <data name="AiProviderProtocolAnthropicMessages" xml:space="preserve">
+    <value>Anthropic Messages</value>
+  </data>
+  <data name="AiProviderProtocolGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderProtocolGoogleGenerativeAi" xml:space="preserve">
+    <value>Google Generative AI</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiChatCompletions" xml:space="preserve">
+    <value>OpenAI Chat Completions</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiResponses" xml:space="preserve">
+    <value>OpenAI Responses API</value>
+  </data>
+  <data name="AiSettingsButton" xml:space="preserve">
+    <value>Yapay Zeka Ayarları…</value>
+  </data>
+  <data name="AnnounceApproval" xml:space="preserve">
+    <value>{target} içinde onay gerekiyor: {tool}</value>
+  </data>
+  <data name="AnnouncePermission" xml:space="preserve">
+    <value>İzin istendi: {title}</value>
+  </data>
+  <data name="AnnounceQuestion" xml:space="preserve">
+    <value>Ajan soruyor: {question}</value>
+  </data>
+  <data name="AnnounceResponseComplete" xml:space="preserve">
+    <value>Yanıt tamamlandı</value>
+  </data>
+  <data name="AnnounceRunStarted" xml:space="preserve">
+    <value>Ajan çalıştırması başlatıldı</value>
+  </data>
+  <data name="AnnounceRunStopped" xml:space="preserve">
+    <value>Çalıştırma durduruldu</value>
+  </data>
+  <data name="ApprovalApproveOnceButton" xml:space="preserve">
+    <value>Bir Kez Onayla</value>
+  </data>
+  <data name="ApprovalApproveOnceName" xml:space="preserve">
+    <value>Yapay zeka ajanı eylemini bir kez onayla</value>
+  </data>
+  <data name="ApprovalArgumentChange" xml:space="preserve">
+    <value>Değişiklik</value>
+  </data>
+  <data name="ApprovalArgumentDestination" xml:space="preserve">
+    <value>Hedef</value>
+  </data>
+  <data name="ApprovalArgumentPanel" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="ApprovalArgumentPreview" xml:space="preserve">
+    <value>Önizleme</value>
+  </data>
+  <data name="ApprovalArgumentResource" xml:space="preserve">
+    <value>Kaynak</value>
+  </data>
+  <data name="ApprovalArgumentReviewedJson" xml:space="preserve">
+    <value>İncelenen değişiklik (JSON)</value>
+  </data>
+  <data name="ApprovalArgumentSession" xml:space="preserve">
+    <value>Oturum</value>
+  </data>
+  <data name="ApprovalArgumentSplit" xml:space="preserve">
+    <value>Bölme</value>
+  </data>
+  <data name="ApprovalArgumentStartingAt" xml:space="preserve">
+    <value>Başlangıç konumu</value>
+  </data>
+  <data name="ApprovalArgumentTab" xml:space="preserve">
+    <value>Sekme</value>
+  </data>
+  <data name="ApprovalArgumentUrlPattern" xml:space="preserve">
+    <value>URL deseni</value>
+  </data>
+  <data name="ApprovalArgumentWindow" xml:space="preserve">
+    <value>Pencere</value>
+  </data>
+  <data name="ApprovalCardHeading" xml:space="preserve">
+    <value>Onay gerekiyor</value>
+  </data>
+  <data name="ApprovalCardHelp" xml:space="preserve">
+    <value>Seçim yapmadan önce eylemi, nerede çalışacağını ve argümanlarını inceleyin. Tam tanımlayıcılar Teknik Ayrıntılar altındadır. Onay yalnızca bu eylem için bir kez geçerlidir.</value>
+  </data>
+  <data name="ApprovalCardName" xml:space="preserve">
+    <value>Onay gerekiyor · {tool} · {target} içinde · {risk}</value>
+  </data>
+  <data name="ApprovalDenyButton" xml:space="preserve">
+    <value>Reddet</value>
+  </data>
+  <data name="ApprovalDenyName" xml:space="preserve">
+    <value>Yapay zeka ajanı eylemini reddet</value>
+  </data>
+  <data name="ApprovalExactTargetLabel" xml:space="preserve">
+    <value>Tam hedef</value>
+  </data>
+  <data name="ApprovalExpiresLabel" xml:space="preserve">
+    <value>Süre sonu</value>
+  </data>
+  <data name="ApprovalModeAskMenu" xml:space="preserve">
+    <value>Onay İste</value>
+  </data>
+  <data name="ApprovalModeAskTooltip" xml:space="preserve">
+    <value>Bir şeyi değiştiren her ajan eyleminden önce sor</value>
+  </data>
+  <data name="ApprovalModeButtonName" xml:space="preserve">
+    <value>Yapay zeka eylemlerinin nasıl onaylanacağını seçin</value>
+  </data>
+  <data name="ApprovalModeFullAccessMenu" xml:space="preserve">
+    <value>Tam Erişim</value>
+  </data>
+  <data name="ApprovalModeFullAccessTooltip" xml:space="preserve">
+    <value>Bu çalıştırmanın geri kalanında ajanın sormadan işlem yapmasına izin ver</value>
+  </data>
+  <data name="ApprovalPermissionLabel" xml:space="preserve">
+    <value>İzin</value>
+  </data>
+  <data name="ApprovalRiskLabel" xml:space="preserve">
+    <value>Risk</value>
+  </data>
+  <data name="ApprovalRuntimeTargetLabel" xml:space="preserve">
+    <value>Çalışma zamanı hedefi</value>
+  </data>
+  <data name="ApprovalScopeNote" xml:space="preserve">
+    <value>Onay yalnızca bu eylem için geçerlidir.</value>
+  </data>
+  <data name="ApprovalTargetFact" xml:space="preserve">
+    <value>Hedef</value>
+  </data>
+  <data name="ApprovalTargetIn" xml:space="preserve">
+    <value>{target} içinde</value>
+  </data>
+  <data name="ApprovalTechnicalDetails" xml:space="preserve">
+    <value>Teknik Ayrıntılar</value>
+  </data>
+  <data name="ApprovalToolIdLabel" xml:space="preserve">
+    <value>Araç Kimliği</value>
+  </data>
+  <data name="ArgumentCount" xml:space="preserve">
+    <value>{count, plural, one {# argüman} other {# argüman}}</value>
+  </data>
+  <data name="AttachFileName" xml:space="preserve">
+    <value>Yapay zeka ajanı istemine dosya ekle</value>
+  </data>
+  <data name="AttachFileTooltip" xml:space="preserve">
+    <value>Dosya ekle</value>
+  </data>
+  <data name="AttachFilesTitle" xml:space="preserve">
+    <value>Dosya Ekle</value>
+  </data>
+  <data name="AttachedFilesName" xml:space="preserve">
+    <value>Sonraki mesaja eklenen dosyalar</value>
+  </data>
+  <data name="AttachedImagesName" xml:space="preserve">
+    <value>Sonraki mesaja eklenen görseller</value>
+  </data>
+  <data name="AttachmentBadName" xml:space="preserve">
+    <value>Dosyalardan biri adı nedeniyle eklenemiyor. En fazla 255 karakterlik sade bir adla yeniden adlandırıp tekrar ekleyin.</value>
+  </data>
+  <data name="AttachmentClipboardTimeout" xml:space="preserve">
+    <value>Pano zamanında yanıt vermedi. Öğeleri yeniden kopyalayıp yapıştırın.</value>
+  </data>
+  <data name="AttachmentComposerChanged" xml:space="preserve">
+    <value>Dosyalar içe aktarılırken düzenleyici değişti. Dosyaları tekrar ekleyin.</value>
+  </data>
+  <data name="AttachmentFailed" xml:space="preserve">
+    <value>Asura dosyaları ekleyemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="AttachmentFileGone" xml:space="preserve">
+    <value>Dosyalardan biri artık orada değil. Tekrar seçin.</value>
+  </data>
+  <data name="AttachmentFilesNotFolders" xml:space="preserve">
+    <value>Klasör değil, dosya seçin.</value>
+  </data>
+  <data name="AttachmentImageLimit" xml:space="preserve">
+    <value>Tek bir isteme toplam 8 MiB’a kadar en fazla dört görsel ekleyebilirsiniz.</value>
+  </data>
+  <data name="AttachmentIoFailed" xml:space="preserve">
+    <value>Dosyalardan biri okunamadı veya kaydedilemedi. Dosyanın hâlâ var olduğunu ve diskte boş alan bulunduğunu doğrulayıp tekrar ekleyin.</value>
+  </data>
+  <data name="AttachmentLimit" xml:space="preserve">
+    <value>Tek bir isteme en fazla sekiz ek ekleyebilirsiniz.</value>
+  </data>
+  <data name="AttachmentNoPermission" xml:space="preserve">
+    <value>Asura’nın dosyalardan birini okuma izni yok. İzinlerini kontrol edip tekrar ekleyin.</value>
+  </data>
+  <data name="AttachmentProviderNoImages" xml:space="preserve">
+    <value>Seçilen sağlayıcı görselleri desteklemiyor. Görselleri destekleyen bir sağlayıcı seçin.</value>
+  </data>
+  <data name="AttachmentStorageFull" xml:space="preserve">
+    <value>Bu çalışma alanındaki ajan konuşmaları 1 GiB’lık ek depolama alanının tamamını doldurdu. Konuşma geçmişinden eski konuşmaları silin, ardından dosyaları tekrar ekleyin.</value>
+  </data>
+  <data name="AttachmentTooLarge" xml:space="preserve">
+    <value>Bir ek 50 MiB’tan büyük olamaz.</value>
+  </data>
+  <data name="AttachmentTotalTooLarge" xml:space="preserve">
+    <value>Eklerin toplam boyutu 200 MiB’tan büyük olamaz. Bazılarını kaldırıp tekrar deneyin.</value>
+  </data>
+  <data name="AttachmentWaitForRun" xml:space="preserve">
+    <value>Dosya eklemeden önce mevcut çalıştırmanın bitmesini bekleyin.</value>
+  </data>
+  <data name="AttachmentWaitForRunImages" xml:space="preserve">
+    <value>Görsel eklemeden önce mevcut çalıştırmanın bitmesini bekleyin veya durdurun.</value>
+  </data>
+  <data name="AuditAccessEnds" xml:space="preserve">
+    <value>Erişim bitişi: {time}</value>
+  </data>
+  <data name="AuditChanged" xml:space="preserve">
+    <value>Kaydedilen eylemler değişti. En son hâlini görmek için yenileyin.</value>
+  </data>
+  <data name="AuditEmpty" xml:space="preserve">
+    <value>Bu konuşmada henüz kaydedilmiş eylem yok.</value>
+  </data>
+  <data name="AuditEntryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Eylem yok} one {# kayıt} other {# kayıt}}</value>
+  </data>
+  <data name="AuditEntryDetailsName" xml:space="preserve">
+    <value>{entry} için ayrıntılar</value>
+  </data>
+  <data name="AuditErrorCode" xml:space="preserve">
+    <value>Hata kodu</value>
+  </data>
+  <data name="AuditExpandToLoad" xml:space="preserve">
+    <value>Bu konuşmanın kaydedilen eylemlerini yüklemek için genişletin.</value>
+  </data>
+  <data name="AuditExpanderHelp" xml:space="preserve">
+    <value>Bu konuşma için kaydedilen eylemleri göster</value>
+  </data>
+  <data name="AuditExpanderName" xml:space="preserve">
+    <value>Yapay zeka ajanı etkinliğini incele</value>
+  </data>
+  <data name="AuditHeading" xml:space="preserve">
+    <value>Kaydedilen eylemler</value>
+  </data>
+  <data name="AuditKindAction" xml:space="preserve">
+    <value>Eylem</value>
+  </data>
+  <data name="AuditKindPermissions" xml:space="preserve">
+    <value>İzinler</value>
+  </data>
+  <data name="AuditLoadCanceled" xml:space="preserve">
+    <value>Kaydedilen eylemleri yükleme işlemi iptal edildi.</value>
+  </data>
+  <data name="AuditLoadOlderButton" xml:space="preserve">
+    <value>Daha Eskileri Yükle</value>
+  </data>
+  <data name="AuditLoadOlderName" xml:space="preserve">
+    <value>Daha eski kaydedilen ajan eylemlerini yükle</value>
+  </data>
+  <data name="AuditLoading" xml:space="preserve">
+    <value>Kaydedilen eylemler yükleniyor…</value>
+  </data>
+  <data name="AuditLoadingName" xml:space="preserve">
+    <value>Ajan etkinliği yükleniyor</value>
+  </data>
+  <data name="AuditLoadingOlder" xml:space="preserve">
+    <value>Daha eski eylemler yükleniyor…</value>
+  </data>
+  <data name="AuditNotRun" xml:space="preserve">
+    <value>Çalıştırılmadı · {reason}</value>
+  </data>
+  <data name="AuditOutcomeApproved" xml:space="preserve">
+    <value>Onaylandı</value>
+  </data>
+  <data name="AuditOutcomeDenied" xml:space="preserve">
+    <value>Reddedildi</value>
+  </data>
+  <data name="AuditOutcomeFailed" xml:space="preserve">
+    <value>Başarısız</value>
+  </data>
+  <data name="AuditOutcomeRequested" xml:space="preserve">
+    <value>İstendi</value>
+  </data>
+  <data name="AuditOutcomeStarted" xml:space="preserve">
+    <value>Başlatıldı</value>
+  </data>
+  <data name="AuditOutcomeSucceeded" xml:space="preserve">
+    <value>Başarılı</value>
+  </data>
+  <data name="AuditPolicyGeneration" xml:space="preserve">
+    <value>İlke nesli</value>
+  </data>
+  <data name="AuditPrivacyNote" xml:space="preserve">
+    <value>Yalnızca eylemler kaydedilir. Hassas içerikler gösterilmez.</value>
+  </data>
+  <data name="AuditReadFailed" xml:space="preserve">
+    <value>Asura bu çalıştırmanın kaydedilen eylemlerini okuyamadı, bu nedenle gizlendi.</value>
+  </data>
+  <data name="AuditRefreshName" xml:space="preserve">
+    <value>Kaydedilen ajan eylemlerini yenile</value>
+  </data>
+  <data name="AuditResultCode" xml:space="preserve">
+    <value>Sonuç kodu</value>
+  </data>
+  <data name="AuditResultUnknown" xml:space="preserve">
+    <value>Sonuç bilinmiyor · Eylem tamamlanmadan Asura kapatıldı</value>
+  </data>
+  <data name="AuditSendToRecord" xml:space="preserve">
+    <value>Ajan eylemlerini kaydetmek için bir mesaj gönderin.</value>
+  </data>
+  <data name="AuditShowingAll" xml:space="preserve">
+    <value>Kaydedilen tüm eylemler gösteriliyor.</value>
+  </data>
+  <data name="AuditShowingNewest" xml:space="preserve">
+    <value>En yeni eylemler gösteriliyor. Daha eski kayıtlar mevcut.</value>
+  </data>
+  <data name="AuditStatusName" xml:space="preserve">
+    <value>Kaydedilen ajan eylemleri durumu</value>
+  </data>
+  <data name="AuditTook" xml:space="preserve">
+    <value>{duration} sürdü</value>
+  </data>
+  <data name="AuditUnavailable" xml:space="preserve">
+    <value>Kaydedilen eylemler geçici olarak kullanılamıyor.</value>
+  </data>
+  <data name="AuditVerifiedTarget" xml:space="preserve">
+    <value>Doğrulanan hedef</value>
+  </data>
+  <data name="AuthorYou" xml:space="preserve">
+    <value>Siz</value>
+  </data>
+  <data name="AuthorizationErrorAlreadyCompleted" xml:space="preserve">
+    <value>Zaten tamamlanmış bir eylemi tekrarladı</value>
+  </data>
+  <data name="AuthorizationErrorApprovalActorMismatch" xml:space="preserve">
+    <value>Yanıt bu konuşmanın dışından geldi</value>
+  </data>
+  <data name="AuthorizationErrorApprovalDenied" xml:space="preserve">
+    <value>Siz reddettiniz</value>
+  </data>
+  <data name="AuthorizationErrorApprovalExpired" xml:space="preserve">
+    <value>Onayın süresi doldu</value>
+  </data>
+  <data name="AuthorizationErrorApprovalNotFound" xml:space="preserve">
+    <value>Onay artık beklemede değildi</value>
+  </data>
+  <data name="AuthorizationErrorAuditUnavailable" xml:space="preserve">
+    <value>Asura kaydedemedi</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationExpired" xml:space="preserve">
+    <value>İzninin süresi doldu</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationMismatch" xml:space="preserve">
+    <value>Eylem izin verildikten sonra değişti</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationNotFound" xml:space="preserve">
+    <value>İzni artık kullanılabilir değildi</value>
+  </data>
+  <data name="AuthorizationErrorCancelled" xml:space="preserve">
+    <value>İptal edildi</value>
+  </data>
+  <data name="AuthorizationErrorCapacityExceeded" xml:space="preserve">
+    <value>Bekleyen çok fazla eylem vardı</value>
+  </data>
+  <data name="AuthorizationErrorDuplicateAction" xml:space="preserve">
+    <value>Aynı eylem zaten istenmişti</value>
+  </data>
+  <data name="AuthorizationErrorInvalidRequest" xml:space="preserve">
+    <value>İstek okunamadı</value>
+  </data>
+  <data name="AuthorizationErrorPolicyChanged" xml:space="preserve">
+    <value>Ajanın izinleri çalışmadan önce değişti</value>
+  </data>
+  <data name="AuthorizationErrorPolicyDenied" xml:space="preserve">
+    <value>Ajanın izinleri buna izin vermiyor</value>
+  </data>
+  <data name="AuthorizationErrorRunActorMismatch" xml:space="preserve">
+    <value>İstek başka bir konuşmadan geldi</value>
+  </data>
+  <data name="AuthorizationErrorRunAlreadyRegistered" xml:space="preserve">
+    <value>Konuşma iki kez başlatıldı</value>
+  </data>
+  <data name="AuthorizationErrorRunCancelled" xml:space="preserve">
+    <value>Konuşma durduruldu</value>
+  </data>
+  <data name="AuthorizationErrorRunNotFound" xml:space="preserve">
+    <value>Konuşma sona ermişti</value>
+  </data>
+  <data name="AuthorizationErrorRunSuspended" xml:space="preserve">
+    <value>Konuşma duraklatıldı</value>
+  </data>
+  <data name="AuthorizationErrorTargetOutsideRunScope" xml:space="preserve">
+    <value>Ajanın kullanabileceklerinin dışındaydı</value>
+  </data>
+  <data name="AuthorizationErrorUnknownTool" xml:space="preserve">
+    <value>Ajan, Asura’da bulunmayan bir araç istedi</value>
+  </data>
+  <data name="AuthorizationErrorYoloConfirmationRequired" xml:space="preserve">
+    <value>Tam erişim onaylanmamıştı</value>
+  </data>
+  <data name="AuthorizedByAutoPolicy" xml:space="preserve">
+    <value>Otomatik olarak izin verildi</value>
+  </data>
+  <data name="AuthorizedByHumanApproval" xml:space="preserve">
+    <value>Sizin tarafınızdan onaylandı</value>
+  </data>
+  <data name="AuthorizedByYoloPolicy" xml:space="preserve">
+    <value>Tam erişimle izin verildi</value>
+  </data>
+  <data name="BrowserToolsAvailableNotice" xml:space="preserve">
+    <value>Tarayıcı araçları kullanılabilir.</value>
+  </data>
+  <data name="CancelAction" xml:space="preserve">
+    <value>Eylemi İptal Et</value>
+  </data>
+  <data name="CancelActionName" xml:space="preserve">
+    <value>Yapay zeka ajanı · {action}</value>
+  </data>
+  <data name="CancelTerminalActionHelp" xml:space="preserve">
+    <value>Mevcut terminal eylemini iptal et</value>
+  </data>
+  <data name="CancelingAction" xml:space="preserve">
+    <value>Eylem İptal Ediliyor…</value>
+  </data>
+  <data name="CapabilityArtifactTransfer" xml:space="preserve">
+    <value>Yapıt aktarımı</value>
+  </data>
+  <data name="CapabilityBrowserData" xml:space="preserve">
+    <value>Tarayıcı verileri</value>
+  </data>
+  <data name="CapabilityBrowserDiagnostics" xml:space="preserve">
+    <value>Tarayıcı tanılama</value>
+  </data>
+  <data name="CapabilityBrowserInteraction" xml:space="preserve">
+    <value>Tarayıcı etkileşimi</value>
+  </data>
+  <data name="CapabilityBrowserNavigation" xml:space="preserve">
+    <value>Tarayıcı gezinmesi</value>
+  </data>
+  <data name="CapabilityBrowserScripting" xml:space="preserve">
+    <value>Tarayıcı betik çalıştırma</value>
+  </data>
+  <data name="CapabilityCheck" xml:space="preserve">
+    <value>Yetenek denetimi</value>
+  </data>
+  <data name="CapabilityDatabaseRead" xml:space="preserve">
+    <value>Veritabanı okuma</value>
+  </data>
+  <data name="CapabilityDatabaseWrite" xml:space="preserve">
+    <value>Veritabanı yazma</value>
+  </data>
+  <data name="CapabilityDescriptionArtifactTransfer" xml:space="preserve">
+    <value>Onaylı tarayıcı ve paneller arası yapıtları aktarın.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserData" xml:space="preserve">
+    <value>Tarayıcı sayfa durumunu okuyun.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserDiagnostics" xml:space="preserve">
+    <value>Tarayıcı konsolunu, ağ verilerini ve onaylı DevTools tanılamalarını kullanın.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserInteraction" xml:space="preserve">
+    <value>Sayfa denetimleriyle etkileşime geçin.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserNavigation" xml:space="preserve">
+    <value>Tarayıcı panellerinde gezinin.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserScripting" xml:space="preserve">
+    <value>Belirli bir tarayıcı belgesinde JavaScript çalıştırın.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseRead" xml:space="preserve">
+    <value>Sınırlı ilişkisel veritabanı ve Redis verilerini okuyun.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseWrite" xml:space="preserve">
+    <value>İlişkisel veritabanı ve Redis verilerini değiştirin.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopControl" xml:space="preserve">
+    <value>Diğer uygulamaları açın, odaklayın, kapatın ve bunlarda tuşlara basın.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopData" xml:space="preserve">
+    <value>Erişilebilirlik aracılığıyla bu bilgisayardaki diğer uygulamaların denetimlerini okuyun.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopInteraction" xml:space="preserve">
+    <value>İmlecinizi hareket ettirmeden diğer uygulamalardaki denetimlere tıklayın, yazın ve kaydırma yapın.</value>
+  </data>
+  <data name="CapabilityDescriptionDestructiveTerminalActions" xml:space="preserve">
+    <value>Yıkıcı olarak sınıflandırılan terminal eylemlerini çalıştırın.</value>
+  </data>
+  <data name="CapabilityDescriptionDocker" xml:space="preserve">
+    <value>Docker iş yükü yaşam döngüsünü yönetin.</value>
+  </data>
+  <data name="CapabilityDescriptionDockerData" xml:space="preserve">
+    <value>Yaşam döngüsü denetimi olmadan Docker iş yüklerini inceleyin.</value>
+  </data>
+  <data name="CapabilityDescriptionEditFiles" xml:space="preserve">
+    <value>Dosya oluşturun, değiştirin ve silin.</value>
+  </data>
+  <data name="CapabilityDescriptionGit" xml:space="preserve">
+    <value>Git depolarında değişiklik yapın.</value>
+  </data>
+  <data name="CapabilityDescriptionGitData" xml:space="preserve">
+    <value>Git depolarını değiştirmeden inceleyin.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesControl" xml:space="preserve">
+    <value>Deneme çalıştırması yapın ve incelenen kaynak değişikliklerini uygulayın.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesData" xml:space="preserve">
+    <value>Kümeyi değiştirmeden Kubernetes kaynaklarını ve sınırlı günlükleri okuyun.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesExec" xml:space="preserve">
+    <value>Açıkça açılmış pod terminallerine girdi gönderin.</value>
+  </data>
+  <data name="CapabilityDescriptionMcpTools" xml:space="preserve">
+    <value>Yapılandırılmış MCP sunucuları tarafından sunulan araçları kullanın.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessControl" xml:space="preserve">
+    <value>Değiştirme araçları kullanılabilir olduğunda yerel işlemleri denetleyin.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessData" xml:space="preserve">
+    <value>Sınırlı yerel işlem bilgilerini okuyun.</value>
+  </data>
+  <data name="CapabilityDescriptionReadFiles" xml:space="preserve">
+    <value>Dosyaları okuyun ve klasörleri listeleyin.</value>
+  </data>
+  <data name="CapabilityDescriptionRunCommands" xml:space="preserve">
+    <value>Terminal oturumlarına komut gönderin.</value>
+  </data>
+  <data name="CapabilityDescriptionSearch" xml:space="preserve">
+    <value>Dosya içeriklerinde ve yollarında arama yapın.</value>
+  </data>
+  <data name="CapabilityDescriptionSecretUse" xml:space="preserve">
+    <value>Araçlar için onaylı gizli bilgi başvurularını çözümleyin.</value>
+  </data>
+  <data name="CapabilityDescriptionSystemData" xml:space="preserve">
+    <value>Toplu yerel sistem istatistiklerini okuyun.</value>
+  </data>
+  <data name="CapabilityDescriptionTerminalRead" xml:space="preserve">
+    <value>Görünür terminal çıktısını okuyun.</value>
+  </data>
+  <data name="CapabilityDescriptionWebFetch" xml:space="preserve">
+    <value>İnternet kaynaklarını arayın ve getirin.</value>
+  </data>
+  <data name="CapabilityDescriptionWorkspaceLayout" xml:space="preserve">
+    <value>Bu çalışma alanında sekme ve paneller oluşturun, bölün ve kapatın.</value>
+  </data>
+  <data name="CapabilityDesktopControl" xml:space="preserve">
+    <value>Masaüstü uygulaması denetimi</value>
+  </data>
+  <data name="CapabilityDesktopData" xml:space="preserve">
+    <value>Masaüstü uygulaması verileri</value>
+  </data>
+  <data name="CapabilityDesktopInteraction" xml:space="preserve">
+    <value>Masaüstü uygulaması etkileşimi</value>
+  </data>
+  <data name="CapabilityDestructiveTerminalActions" xml:space="preserve">
+    <value>Yıkıcı terminal eylemleri</value>
+  </data>
+  <data name="CapabilityDockerData" xml:space="preserve">
+    <value>Docker verileri</value>
+  </data>
+  <data name="CapabilityEditFiles" xml:space="preserve">
+    <value>Dosya düzenleme</value>
+  </data>
+  <data name="CapabilityEnableAskButton" xml:space="preserve">
+    <value>Bu Çalıştırma İçin Sor’u Etkinleştir</value>
+  </data>
+  <data name="CapabilityEnableAskHelp" xml:space="preserve">
+    <value>Herhangi bir eylemi onaylamadan bu yeteneği mevcut çalıştırma için Kapalı durumundan Sor durumuna geçirir</value>
+  </data>
+  <data name="CapabilityEnableAskName" xml:space="preserve">
+    <value>Bu çalıştırma için bu yetenekte Sor’u etkinleştir</value>
+  </data>
+  <data name="CapabilityGitData" xml:space="preserve">
+    <value>Git verileri</value>
+  </data>
+  <data name="CapabilityGrantWarning" xml:space="preserve">
+    <value>Sor’u etkinleştirmek hiçbir eylemi onaylamaz. Her terminal, dosya, tarayıcı veya işlem eylemi yine kendi onayını gerektirir.</value>
+  </data>
+  <data name="CapabilityKeepOffButton" xml:space="preserve">
+    <value>Kapalı Tut</value>
+  </data>
+  <data name="CapabilityKeepOffHelp" xml:space="preserve">
+    <value>Bu isteği reddet</value>
+  </data>
+  <data name="CapabilityKeepOffName" xml:space="preserve">
+    <value>Bu yapay zeka ajanı yeteneğini Kapalı tut</value>
+  </data>
+  <data name="CapabilityKubernetesControl" xml:space="preserve">
+    <value>Kubernetes değişiklikleri</value>
+  </data>
+  <data name="CapabilityKubernetesData" xml:space="preserve">
+    <value>Kubernetes verileri</value>
+  </data>
+  <data name="CapabilityKubernetesExec" xml:space="preserve">
+    <value>Kubernetes pod komutları</value>
+  </data>
+  <data name="CapabilityMcpTools" xml:space="preserve">
+    <value>MCP araçları</value>
+  </data>
+  <data name="CapabilityProcessControl" xml:space="preserve">
+    <value>İşlem denetimi</value>
+  </data>
+  <data name="CapabilityProcessData" xml:space="preserve">
+    <value>İşlem verileri</value>
+  </data>
+  <data name="CapabilityReadFiles" xml:space="preserve">
+    <value>Dosya okuma</value>
+  </data>
+  <data name="CapabilityRequestAllowsLabel" xml:space="preserve">
+    <value>Şunun için sormaya izin verir:</value>
+  </data>
+  <data name="CapabilityRequestChange" xml:space="preserve">
+    <value>Kapalı → Sor</value>
+  </data>
+  <data name="CapabilityRequestDetailsName" xml:space="preserve">
+    <value>İstek ayrıntıları</value>
+  </data>
+  <data name="CapabilityRequestExpires" xml:space="preserve">
+    <value>Süre sonu: {time}</value>
+  </data>
+  <data name="CapabilityRequestHeading" xml:space="preserve">
+    <value>İzin isteği</value>
+  </data>
+  <data name="CapabilityRequestName" xml:space="preserve">
+    <value>Yapay zeka ajanı yetenek isteği · {title} · Bu çalıştırma için Kapalı’dan Sor’a · hedef {target} · süre sonu {time}</value>
+  </data>
+  <data name="CapabilityRunCommands" xml:space="preserve">
+    <value>Komut çalıştırma</value>
+  </data>
+  <data name="CapabilitySearch" xml:space="preserve">
+    <value>Arama</value>
+  </data>
+  <data name="CapabilitySecretUse" xml:space="preserve">
+    <value>Gizli bilgi kullanımı</value>
+  </data>
+  <data name="CapabilitySystemData" xml:space="preserve">
+    <value>Sistem verileri</value>
+  </data>
+  <data name="CapabilityTerminalAccess" xml:space="preserve">
+    <value>Terminal erişimi</value>
+  </data>
+  <data name="CapabilityTerminalRead" xml:space="preserve">
+    <value>Terminal okuma</value>
+  </data>
+  <data name="CapabilityWebFetch" xml:space="preserve">
+    <value>Web arama ve getirme</value>
+  </data>
+  <data name="CapabilityWorkspaceLayout" xml:space="preserve">
+    <value>Çalışma alanı düzeni</value>
+  </data>
+  <data name="CatalogPolicyProviderMissing" xml:space="preserve">
+    <value>Ajan ayarları, mevcut ve açık olan bir yapay zeka sağlayıcısı gerektirir.</value>
+  </data>
+  <data name="CatalogProviderInUseDelete" xml:space="preserve">
+    <value>Kayıtlı bir ekran veya çalışma alanı ajanı için bu yapay zeka sağlayıcısını kullanıyor, bu yüzden silinemez.</value>
+  </data>
+  <data name="CatalogProviderInUseDisable" xml:space="preserve">
+    <value>Kayıtlı bir ekran veya çalışma alanı ajanı için bu yapay zeka sağlayıcısını kullanıyor, bu yüzden kapatılamaz.</value>
+  </data>
+  <data name="CatalogProviderOrderTaken" xml:space="preserve">
+    <value>Her yapay zeka sağlayıcısının listede kendi yeri olmalıdır.</value>
+  </data>
+  <data name="ChatSecretPlaceholder" xml:space="preserve">
+    <value>&lt;gizli&gt;</value>
+  </data>
+  <data name="ChooseProviderStatus" xml:space="preserve">
+    <value>Bir sağlayıcı seçin</value>
+  </data>
+  <data name="ClearAgentSessionButton" xml:space="preserve">
+    <value>Ajan Oturumunu Temizle</value>
+  </data>
+  <data name="ClearAgentSessionName" xml:space="preserve">
+    <value>Ajan oturumunu temizle</value>
+  </data>
+  <data name="ClearFailedRunButton" xml:space="preserve">
+    <value>Başarısız Çalıştırmayı Temizle</value>
+  </data>
+  <data name="ClearFailedRunHelp" xml:space="preserve">
+    <value>Mesajı tekrar gönderebilmeniz için bu çalıştırmayı atar.</value>
+  </data>
+  <data name="ClearFailedRunName" xml:space="preserve">
+    <value>Başarısız yapay zeka ajanı çalıştırmasını temizle</value>
+  </data>
+  <data name="ClearWhileWorking" xml:space="preserve">
+    <value>Ajan çalışırken çalıştırmayı temizleyemezsiniz. Önce durdurun.</value>
+  </data>
+  <data name="CloseImagePreview" xml:space="preserve">
+    <value>Görsel önizlemesini kapat</value>
+  </data>
+  <data name="CompactContextName" xml:space="preserve">
+    <value>Konuşma bağlamını şimdi sıkıştır</value>
+  </data>
+  <data name="CompactContextTooltip" xml:space="preserve">
+    <value>En son turu ve sohbet geçmişinizi korurken eski bağlamı özetleyin</value>
+  </data>
+  <data name="CompactNowLabel" xml:space="preserve">
+    <value>Şimdi Sıkıştır</value>
+  </data>
+  <data name="CompactUnavailableBusy" xml:space="preserve">
+    <value>Ajan bu çalıştırmayı bitirdikten sonra sıkıştırabilirsiniz.</value>
+  </data>
+  <data name="CompactUnavailableTooShort" xml:space="preserve">
+    <value>Henüz sıkıştırılacak kadar uzun bir konuşma yok.</value>
+  </data>
+  <data name="CompactingLabel" xml:space="preserve">
+    <value>Sıkıştırılıyor…</value>
+  </data>
+  <data name="CompactionCanceled" xml:space="preserve">
+    <value>Sıkıştırma iptal edildi.</value>
+  </data>
+  <data name="CompactionFailed" xml:space="preserve">
+    <value>Asura konuşmayı kısaltamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="CompactionSummarizing" xml:space="preserve">
+    <value>Eski bağlam özetleniyor. Sohbet geçmişiniz erişilebilir kalır.</value>
+  </data>
+  <data name="ConnectProviderBody" xml:space="preserve">
+    <value>Yapay zeka ajanını kullanmaya başlamak için bir model sağlayıcısı ekleyin.</value>
+  </data>
+  <data name="ConnectProviderHeading" xml:space="preserve">
+    <value>Bir yapay zeka sağlayıcısı bağlayın</value>
+  </data>
+  <data name="ContextActiveWork" xml:space="preserve">
+    <value>etkin çalışma</value>
+  </data>
+  <data name="ContextBrowserAvailable" xml:space="preserve">
+    <value>Tarayıcı araçları kullanılabilir</value>
+  </data>
+  <data name="ContextFilesRoot" xml:space="preserve">
+    <value>{profile} · güvenilen kök {root}</value>
+  </data>
+  <data name="ContextInspectorName" xml:space="preserve">
+    <value>Ajan bağlamını incele · {summary}</value>
+  </data>
+  <data name="ContextItemName" xml:space="preserve">
+    <value>{title}; sekme {tab}; {state}; tam kimlik {identity}; bağlam {context}; işlemler {operations}</value>
+  </data>
+  <data name="ContextNoFiles" xml:space="preserve">
+    <value>Kullanılabilir Dosyalar paneli yok</value>
+  </data>
+  <data name="ContextNoOperations" xml:space="preserve">
+    <value>{kind} paneli işlemi yok</value>
+  </data>
+  <data name="ContextNotReported" xml:space="preserve">
+    <value>Bağlantı ve çalışma dizini bildirilmedi</value>
+  </data>
+  <data name="ContextOverBudget" xml:space="preserve">
+    <value>{used} token kullanıldı. Çalışma bütçesi {budget}.</value>
+  </data>
+  <data name="ContextProcessesAvailable" xml:space="preserve">
+    <value>Yerel işlemler kullanılabilir</value>
+  </data>
+  <data name="ContextStatisticsAvailable" xml:space="preserve">
+    <value>Yerel kaynak istatistikleri kullanılabilir</value>
+  </data>
+  <data name="ContextUsage" xml:space="preserve">
+    <value>{used} / {budget} token kullanıldı. Eski bağlam otomatik olarak sıkıştırılır.</value>
+  </data>
+  <data name="ContextUsageLocalBudget" xml:space="preserve">
+    <value>{used} / {budget} token kullanıldı · Yerel çalışma bütçesi; model sınırı kullanılamıyor. Eski bağlam otomatik olarak sıkıştırılır.</value>
+  </data>
+  <data name="ContextWindowLabel" xml:space="preserve">
+    <value>Bağlam penceresi</value>
+  </data>
+  <data name="ContextWindowName" xml:space="preserve">
+    <value>Bağlam: {percent} kullanıldı</value>
+  </data>
+  <data name="ConversationDamaged" xml:space="preserve">
+    <value>Hasarlı — açılamıyor veya dışa aktarılamıyor · {updated}</value>
+  </data>
+  <data name="ConversationDeleteHelp" xml:space="preserve">
+    <value>Bu konuşmayı silmek için Delete tuşuna basın.</value>
+  </data>
+  <data name="ConversationDeleted" xml:space="preserve">
+    <value>Konuşma ve denetim geçmişi silindi.</value>
+  </data>
+  <data name="ConversationFilterName" xml:space="preserve">
+    <value>Kayıtlı yapay zeka konuşmalarını filtrele</value>
+  </data>
+  <data name="ConversationFilterWatermark" xml:space="preserve">
+    <value>Konuşmaları filtrele</value>
+  </data>
+  <data name="ConversationPartial" xml:space="preserve">
+    <value>Kısmi üst veri · {updated}</value>
+  </data>
+  <data name="ConversationProviderDisabled" xml:space="preserve">
+    <value>Bu konuşmanın sağlayıcısı artık etkin değil. Devam etmek için başka bir sağlayıcı seçin.</value>
+  </data>
+  <data name="ConversationTemporarilyUnavailable" xml:space="preserve">
+    <value>Geçici olarak kullanılamıyor · {updated}</value>
+  </data>
+  <data name="ConversationUnavailable" xml:space="preserve">
+    <value>Kullanılamıyor · {updated}</value>
+  </data>
+  <data name="ConversationsButtonName" xml:space="preserve">
+    <value>Kayıtlı yapay zeka konuşmalarını aç</value>
+  </data>
+  <data name="ConversationsEmpty" xml:space="preserve">
+    <value>Henüz kayıtlı konuşma yok</value>
+  </data>
+  <data name="ConversationsNoMatches" xml:space="preserve">
+    <value>Eşleşen konuşma yok</value>
+  </data>
+  <data name="ConversationsTooltip" xml:space="preserve">
+    <value>Konuşmalar</value>
+  </data>
+  <data name="CopyConversationFailed" xml:space="preserve">
+    <value>Asura konuşmayı kopyalayamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="CopyMessageName" xml:space="preserve">
+    <value>Bu mesajı kopyala</value>
+  </data>
+  <data name="CopyMessageTooltip" xml:space="preserve">
+    <value>Mesajı kopyala</value>
+  </data>
+  <data name="CopyQuestionName" xml:space="preserve">
+    <value>Soruyu kopyala</value>
+  </data>
+  <data name="CopyRevealedContent" xml:space="preserve">
+    <value>Açığa Çıkarılan İçeriği Kopyala</value>
+  </data>
+  <data name="CopyYourAnswerName" xml:space="preserve">
+    <value>Yanıtınızı kopyalayın</value>
+  </data>
+  <data name="CurrentModelStatus" xml:space="preserve">
+    <value>Mevcut model</value>
+  </data>
+  <data name="DefaultPolicyCannotTurnOff" xml:space="preserve">
+    <value>Varsayılan yapay zeka ayarları kapatılamaz. Önce başka bir varsayılan seçin.</value>
+  </data>
+  <data name="DefaultPolicyLoadBusy" xml:space="preserve">
+    <value>Ayar depolaması meşgul olduğu için Asura varsayılan yapay zeka ayarlarını okuyamadı, bu yüzden ajan yetenekleri kapalı. Asura’yı yeniden başlatın veya ayarları inceleyip kaydederek ajan yeteneklerini yeniden açın.</value>
+  </data>
+  <data name="DefaultPolicyLoadFailed" xml:space="preserve">
+    <value>Asura kayıtlı varsayılan yapay zeka ayarlarını okuyamadı, bu yüzden ajan yetenekleri kapalı. Ajan yeteneklerini yeniden açmak için ayarları inceleyip kaydedin.</value>
+  </data>
+  <data name="DefaultPolicySaveBusy" xml:space="preserve">
+    <value>Ayar depolaması meşgul olduğu için Asura varsayılan yapay zeka ayarlarını kaydedemedi. Birazdan tekrar deneyin.</value>
+  </data>
+  <data name="DefaultPolicySaveCanceled" xml:space="preserve">
+    <value>Varsayılan yapay zeka ayarlarını kaydetme işlemi iptal edildi. Değişiklikleriniz hâlâ burada; korumak için tekrar kaydedin.</value>
+  </data>
+  <data name="DefaultPolicySaveFailed" xml:space="preserve">
+    <value>Asura varsayılan yapay zeka ayarlarını kaydedemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="DefaultPolicySaveRefused" xml:space="preserve">
+    <value>Kullanılabilir bir yapay zeka sağlayıcısı seçin ve bir model girin, ardından tekrar kaydedin.</value>
+  </data>
+  <data name="DefaultPolicyStorageUnavailable" xml:space="preserve">
+    <value>Varsayılan yapay zeka yapılandırma depolaması kullanılamıyor.</value>
+  </data>
+  <data name="DeleteConversationButton" xml:space="preserve">
+    <value>Konuşmayı Sil…</value>
+  </data>
+  <data name="DeleteConversationFailed" xml:space="preserve">
+    <value>Asura kayıtlı konuşmayı silemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="DeleteConversationHelp" xml:space="preserve">
+    <value>Onaylamanızın ardından kayıtlı konuşmayı başarısız çalıştırmasıyla birlikte siler.</value>
+  </data>
+  <data name="DeleteConversationWithFailedRunName" xml:space="preserve">
+    <value>“{title}” konuşmasını başarısız çalıştırmasıyla birlikte sil</value>
+  </data>
+  <data name="DesktopAccessAccessNotGranted" xml:space="preserve">
+    <value>Erişim verilmedi</value>
+  </data>
+  <data name="DesktopAccessChecking" xml:space="preserve">
+    <value>Denetleniyor…</value>
+  </data>
+  <data name="DesktopAccessCheckingDetail" xml:space="preserve">
+    <value>Asura sistemin erişilebilirlik ayarını okuyor.</value>
+  </data>
+  <data name="DesktopAccessGrantedDetail" xml:space="preserve">
+    <value>Sistem, Asura’nın diğer uygulamaları çalıştırmasına izin veriyor. Ajanın ayrıca Araç izinleri altındaki masaüstü uygulaması izinlerine de ihtiyacı var.</value>
+  </data>
+  <data name="DesktopAccessHeading" xml:space="preserve">
+    <value>Sistem izni</value>
+  </data>
+  <data name="DesktopAccessInstructionsMac" xml:space="preserve">
+    <value>Ajanın başka bir uygulamayı kullanması gerekiyor. Sistem Ayarları › Gizlilik ve Güvenlik › {list} içinde Asura’yı açın. Açılır açılmaz ajan devam edecektir.</value>
+  </data>
+  <data name="DesktopAccessInstructionsOther" xml:space="preserve">
+    <value>Ajanın başka bir uygulamayı kullanması gerekiyor, ancak sistem henüz Asura’nın diğer uygulamaları çalıştırmasına izin vermiyor. Masaüstünüzün erişilebilirlik desteğini açın; kullanılabilir olur olmaz ajan devam edecektir.</value>
+  </data>
+  <data name="DesktopAccessNotGrantedDetail" xml:space="preserve">
+    <value>Sistem henüz Asura’ya erişilebilirlik erişimi vermedi. Ajan başka bir uygulamaya ihtiyaç duyduğunda bunu sizden ister.</value>
+  </data>
+  <data name="DesktopAccessNotNowButton" xml:space="preserve">
+    <value>Şimdi Değil</value>
+  </data>
+  <data name="DesktopAccessNotNowHelp" xml:space="preserve">
+    <value>Beklemeyi durdurur; ajana erişim verilmediği bildirilir</value>
+  </data>
+  <data name="DesktopAccessNotNowName" xml:space="preserve">
+    <value>Asura’nın şimdi diğer uygulamaları çalıştırmasına izin verme</value>
+  </data>
+  <data name="DesktopAccessOpenListName" xml:space="preserve">
+    <value>Sistem Ayarları’nda {list} listesini aç</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsButton" xml:space="preserve">
+    <value>Sistem Ayarlarını Aç</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsHelp" xml:space="preserve">
+    <value>Sistem Ayarları’nda Asura’nın açıldığı listeyi açar</value>
+  </data>
+  <data name="DesktopAccessReassurance" xml:space="preserve">
+    <value>Bu, Asura’nın diğer uygulamaları görmesini ve kullanmasını sağlar. Ajan yine de herhangi bir değişiklik yapan her eylemden önce sorar.</value>
+  </data>
+  <data name="DesktopAccessSettingsDidNotOpen" xml:space="preserve">
+    <value>Sistem Ayarları açılmadı. Kendiniz açıp Gizlilik ve Güvenlik bölümüne gidin.</value>
+  </data>
+  <data name="DesktopAccessSettingsFailedDetail" xml:space="preserve">
+    <value>Asura Sistem Ayarları’nı açamadı. Açın, Gizlilik ve Güvenlik › {list} yoluna gidin ve Asura’yı açın.</value>
+  </data>
+  <data name="DesktopAccessTitle" xml:space="preserve">
+    <value>Asura’nın diğer uygulamaları çalıştırmasına izin verin</value>
+  </data>
+  <data name="DesktopAccessTurnOnDetail" xml:space="preserve">
+    <value>Sistem Ayarları’nda Gizlilik ve Güvenlik › {list} içinde Asura’yı açın. O zamana kadar ajan başka bir uygulamaya ihtiyaç duyduğunda bunu sizden ister.</value>
+  </data>
+  <data name="DesktopAccessUnavailableDetail" xml:space="preserve">
+    <value>Asura’nın bu kopyası bu bilgisayardaki diğer uygulamaları çalıştıramıyor, bu yüzden ajana masaüstü uygulaması araçları sunulmuyor.</value>
+  </data>
+  <data name="DesktopAccessWaitingChip" xml:space="preserve">
+    <value>Bekleniyor</value>
+  </data>
+  <data name="EnabledToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {Etkin araç yok} one {# etkin araç} other {# etkin araç}}</value>
+  </data>
+  <data name="ExportHistoryTitle" xml:space="preserve">
+    <value>Ajan Geçmişini Dışa Aktar</value>
+  </data>
+  <data name="FailureHeadingGeneric" xml:space="preserve">
+    <value>Yanıt başarısız oldu</value>
+  </data>
+  <data name="FailureHeadingModel" xml:space="preserve">
+    <value>{model} yanıt veremedi</value>
+  </data>
+  <data name="FavoriteAddName" xml:space="preserve">
+    <value>{model} modelini favori modellere ekle</value>
+  </data>
+  <data name="FavoriteRemoveName" xml:space="preserve">
+    <value>{model} modelini favori modellerden kaldır</value>
+  </data>
+  <data name="FavoriteSaveFailed" xml:space="preserve">
+    <value>Asura favori modeli kaydedemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="FileAttachmentsUnavailable" xml:space="preserve">
+    <value>Bu çalışma alanında dosya ekleri kullanılamıyor.</value>
+  </data>
+  <data name="FileToolsScopeNotice" xml:space="preserve">
+    <value>Dosya araçları yalnızca seçili Dosyalar panelinde açık olan klasöre erişebilir.</value>
+  </data>
+  <data name="ForkConversationName" xml:space="preserve">
+    <value>Konuşmayı bu mesajdan çatalla</value>
+  </data>
+  <data name="ForkConversationTooltip" xml:space="preserve">
+    <value>Konuşmayı buradan çatalla</value>
+  </data>
+  <data name="HideRevealedContentName" xml:space="preserve">
+    <value>Açığa çıkarılan içeriği gizle</value>
+  </data>
+  <data name="HistoryControlsCorrupt" xml:space="preserve">
+    <value>Saklanan üst veriler bozuk olduğundan ajan geçmişi denetimleri kullanılamıyor.</value>
+  </data>
+  <data name="HistoryControlsUnavailable" xml:space="preserve">
+    <value>Ajan geçmişi denetimleri geçici olarak kullanılamıyor.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Ajan geçmişi dışa aktarımı iptal edildi.</value>
+  </data>
+  <data name="HistoryExportChooseFolder" xml:space="preserve">
+    <value>Dışa aktarım için bir klasör seçin.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Asura ajan geçmişini dışa aktaramadı ve geçici dosyasını kaldıramadı. Tekrar deneyin.</value>
+  </data>
+  <data name="HistoryExportFailedNoFile" xml:space="preserve">
+    <value>Ajan geçmişi dışa aktarılamadı. Dosya oluşturulmadı.</value>
+  </data>
+  <data name="HistoryExportFailedPreserved" xml:space="preserve">
+    <value>Ajan geçmişi dışa aktarılamadı. Mevcut dosya değiştirilmedi.</value>
+  </data>
+  <data name="HistoryExportSaveFailed" xml:space="preserve">
+    <value>Asura ajan geçmişi dosyasını kaydedemedi. Başka bir konum seçip tekrar deneyin.</value>
+  </data>
+  <data name="HistoryExportStoppedCorrupt" xml:space="preserve">
+    <value>Dışa aktarım durduruldu: saklanan bir denetim izi eksik veya bozuk.</value>
+  </data>
+  <data name="HistoryExported" xml:space="preserve">
+    <value>{count, plural, other {Yalnızca üst veri içeren # ajan çalıştırması dışa aktarıldı.}}</value>
+  </data>
+  <data name="HistoryFileType" xml:space="preserve">
+    <value>Asura Ajan Geçmişi</value>
+  </data>
+  <data name="HistoryOperationActive" xml:space="preserve">
+    <value>Başka bir ajan geçmişi işlemi etkin.</value>
+  </data>
+  <data name="HistoryRetentionApplied" xml:space="preserve">
+    <value>Saklama ayarı uygulandı ve eski çalıştırmalar kaldırıldı.</value>
+  </data>
+  <data name="HistoryRetentionBalanced" xml:space="preserve">
+    <value>Dengeli</value>
+  </data>
+  <data name="HistoryRetentionCompact" xml:space="preserve">
+    <value>Kompakt</value>
+  </data>
+  <data name="HistoryRetentionConflict" xml:space="preserve">
+    <value>Ajan geçmişi saklama ayarı başka bir yerde değiştirildi. Yeniden yükleyip tekrar deneyin.</value>
+  </data>
+  <data name="HistoryRetentionCorrupt" xml:space="preserve">
+    <value>Ajan geçmişi saklama ayarı bozuk ve değiştirilmedi.</value>
+  </data>
+  <data name="HistoryRetentionDescription" xml:space="preserve">
+    <value>{runs, plural, other {# çalıştırma}} · {days, plural, other {# gün}}</value>
+  </data>
+  <data name="HistoryRetentionEffect" xml:space="preserve">
+    <value>Bu ayarı uygulamak {runs, plural, other {# çalıştırma}} veya {days, plural, other {# gün}} dışındaki eski kayıtlı konuşmaları hemen kaldırır. Mevcut etkin çalıştırma korunur.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Genişletilmiş</value>
+  </data>
+  <data name="HistoryRetentionFailed" xml:space="preserve">
+    <value>Asura ajan geçmişinin ne kadar süre saklanacağını değiştiremedi. Tekrar deneyin.</value>
+  </data>
+  <data name="HistoryRetentionKeeping" xml:space="preserve">
+    <value>{days, plural, other {# gün}} boyunca en fazla {runs, plural, other {# çalıştırma}} saklanır.</value>
+  </data>
+  <data name="ImageDefaultName" xml:space="preserve">
+    <value>Görsel</value>
+  </data>
+  <data name="ImageFallback" xml:space="preserve">
+    <value>Görsel · {name}</value>
+  </data>
+  <data name="ImageLimit" xml:space="preserve">
+    <value>Tek bir isteme en fazla dört görsel ekleyebilirsiniz.</value>
+  </data>
+  <data name="ImageLoading" xml:space="preserve">
+    <value>Görsel yükleniyor…</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>Görsel önizlemesi kullanılamıyor</value>
+  </data>
+  <data name="ImagePreviewUnavailableNamed" xml:space="preserve">
+    <value>Görsel önizlemesi kullanılamıyor · {name}</value>
+  </data>
+  <data name="ImageSizeLimit" xml:space="preserve">
+    <value>Tek bir isteme eklenen görseller 8 MiB sınırını aşıyor.</value>
+  </data>
+  <data name="InputYieldWarning" xml:space="preserve">
+    <value>Onaylamak, yalnızca bu eylem için terminal girdisini geçici olarak ajana bırakır. Sonraki fiziksel girdiniz öncelik alır.</value>
+  </data>
+  <data name="LocalMcpAccepting" xml:space="preserve">
+    <value>Bu bilgisayardaki ajanlardan bağlantılar kabul ediliyor.</value>
+  </data>
+  <data name="LocalMcpActionFailed" xml:space="preserve">
+    <value>Asura bunu tamamlayamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="LocalMcpApplyPortName" xml:space="preserve">
+    <value>Asura MCP sunucusu bağlantı noktasını uygula veya yeniden dene</value>
+  </data>
+  <data name="LocalMcpApplying" xml:space="preserve">
+    <value>MCP ayarları uygulanıyor…</value>
+  </data>
+  <data name="LocalMcpApplyingDetail" xml:space="preserve">
+    <value>Ayarlar uygulanıyor…</value>
+  </data>
+  <data name="LocalMcpCopyTokenButton" xml:space="preserve">
+    <value>Belirteci Kopyala</value>
+  </data>
+  <data name="LocalMcpCopyTokenName" xml:space="preserve">
+    <value>Asura MCP kimlik doğrulama belirtecini kopyala</value>
+  </data>
+  <data name="LocalMcpCopyUrlName" xml:space="preserve">
+    <value>Asura MCP sunucusu URL’sini kopyala</value>
+  </data>
+  <data name="LocalMcpCopyUrlTooltip" xml:space="preserve">
+    <value>Sunucu URL’sini kopyala</value>
+  </data>
+  <data name="LocalMcpDescription" xml:space="preserve">
+    <value>Bu bilgisayardaki bir ajanın MCP üzerinden Asura’nın araçlarını çağırmasına izin verin. Çalışma alanı izinleri ve onay istemleri yine geçerlidir.</value>
+  </data>
+  <data name="LocalMcpErrorTitle" xml:space="preserve">
+    <value>MCP sunucusu hatası</value>
+  </data>
+  <data name="LocalMcpHeading" xml:space="preserve">
+    <value>Asura’yı başka bir ajandan kullanın</value>
+  </data>
+  <data name="LocalMcpListenFailed" xml:space="preserve">
+    <value>MCP sunucusu başlatılamadı. Bağlantı noktası kullanımda veya belirteci okunamıyor olabilir. Başka bir bağlantı noktası seçin ya da belirteci değiştirin, ardından tekrar deneyin.</value>
+  </data>
+  <data name="LocalMcpMessageName" xml:space="preserve">
+    <value>Asura MCP sunucusu mesajı</value>
+  </data>
+  <data name="LocalMcpNotListening" xml:space="preserve">
+    <value>Dinlenmiyor. Bu bilgisayardaki bir ajanın Asura’nın araçlarını çağırmasına izin vermek için açın.</value>
+  </data>
+  <data name="LocalMcpPortDescription" xml:space="preserve">
+    <value>Yalnızca bu bilgisayarı dinler. Bağlantı noktasını değiştirmek sunucuyu yeniden başlatır.</value>
+  </data>
+  <data name="LocalMcpPortInvalid" xml:space="preserve">
+    <value>1024 ile 65535 arasında bir bağlantı noktası girin.</value>
+  </data>
+  <data name="LocalMcpPortName" xml:space="preserve">
+    <value>Asura MCP sunucusu bağlantı noktası</value>
+  </data>
+  <data name="LocalMcpReplaceTokenButton" xml:space="preserve">
+    <value>Belirteci Değiştir</value>
+  </data>
+  <data name="LocalMcpReplaceTokenName" xml:space="preserve">
+    <value>Asura MCP kimlik doğrulama belirtecini değiştir</value>
+  </data>
+  <data name="LocalMcpRunningStatus" xml:space="preserve">
+    <value>Çalışıyor · bu bilgisayardaki bağlantıları kabul ediyor</value>
+  </data>
+  <data name="LocalMcpServerLabel" xml:space="preserve">
+    <value>MCP sunucusu</value>
+  </data>
+  <data name="LocalMcpSettingsNotApplied" xml:space="preserve">
+    <value>MCP ayarları uygulanamadı. Bağlantı noktasını denetleyip tekrar deneyin.</value>
+  </data>
+  <data name="LocalMcpStartFailed" xml:space="preserve">
+    <value>MCP sunucusu başlatılamadı. Ayarlarını denetleyip tekrar deneyin.</value>
+  </data>
+  <data name="LocalMcpStateApplying" xml:space="preserve">
+    <value>Uygulanıyor</value>
+  </data>
+  <data name="LocalMcpStateRunning" xml:space="preserve">
+    <value>Çalışıyor</value>
+  </data>
+  <data name="LocalMcpStatusName" xml:space="preserve">
+    <value>Asura MCP sunucusu durumu</value>
+  </data>
+  <data name="LocalMcpToggleName" xml:space="preserve">
+    <value>Asura MCP sunucusunu etkinleştir</value>
+  </data>
+  <data name="LocalMcpTokenCopied" xml:space="preserve">
+    <value>Belirteç kopyalandı. Ajanınızın MCP kimlik doğrulama ayarlarına yapıştırın.</value>
+  </data>
+  <data name="LocalMcpTokenDescription" xml:space="preserve">
+    <value>Her istekle birlikte bearer belirteci olarak gönderilir. Değiştirilmesi, yeni belirteci kullanana kadar bağlı tüm ajanların bağlantısını keser.</value>
+  </data>
+  <data name="LocalMcpTokenLabel" xml:space="preserve">
+    <value>Erişim belirteci</value>
+  </data>
+  <data name="LocalMcpTokenNotReplaced" xml:space="preserve">
+    <value>MCP belirteci değiştirilemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="LocalMcpTokenReplaced" xml:space="preserve">
+    <value>Belirteç değiştirildi. Ajanlarınızı yeniden bağlamak için yeni belirteci kopyalayın.</value>
+  </data>
+  <data name="LocalMcpUnavailable" xml:space="preserve">
+    <value>MCP sunucusu kullanılamıyor.</value>
+  </data>
+  <data name="LocalMcpUrlCopied" xml:space="preserve">
+    <value>Sunucu URL’si kopyalandı.</value>
+  </data>
+  <data name="LocalMcpUrlDescription" xml:space="preserve">
+    <value>Ajanın MCP ayarlarında Streamable HTTP seçeneğini belirleyin ve bu adresi yapıştırın.</value>
+  </data>
+  <data name="LocalMcpUrlLabel" xml:space="preserve">
+    <value>Sunucu URL’si</value>
+  </data>
+  <data name="LocalMcpUrlName" xml:space="preserve">
+    <value>Asura MCP sunucusu URL’si</value>
+  </data>
+  <data name="MacAccessibilityListName" xml:space="preserve">
+    <value>Erişilebilirlik</value>
+  </data>
+  <data name="MacDeviceControlListName" xml:space="preserve">
+    <value>Aygıt Denetimi ve Veri Erişimi</value>
+  </data>
+  <data name="McpAddArgumentButton" xml:space="preserve">
+    <value>Argüman Ekle</value>
+  </data>
+  <data name="McpAddArgumentName" xml:space="preserve">
+    <value>MCP sunucusu argümanı ekle</value>
+  </data>
+  <data name="McpAddBindingButton" xml:space="preserve">
+    <value>Bağlama Ekle</value>
+  </data>
+  <data name="McpAddBindingName" xml:space="preserve">
+    <value>MCP ortam bağlaması ekle</value>
+  </data>
+  <data name="McpAddHeaderButton" xml:space="preserve">
+    <value>Üst Bilgi Ekle</value>
+  </data>
+  <data name="McpAddHeaderName" xml:space="preserve">
+    <value>MCP HTTP üst bilgi bağlaması ekle</value>
+  </data>
+  <data name="McpAddToolButton" xml:space="preserve">
+    <value>Araç Ekle</value>
+  </data>
+  <data name="McpAddToolName" xml:space="preserve">
+    <value>Etkin MCP aracı ekle</value>
+  </data>
+  <data name="McpArgumentLimit" xml:space="preserve">
+    <value>{maximum, plural, other {Bir MCP sunucusunda en fazla # argüman bulunabilir. Başka bir tane eklemeden önce birini kaldırın.}}</value>
+  </data>
+  <data name="McpArgumentName" xml:space="preserve">
+    <value>Argüman {position, number}</value>
+  </data>
+  <data name="McpArgumentWatermark" xml:space="preserve">
+    <value>Tek argüman</value>
+  </data>
+  <data name="McpArgumentsHeading" xml:space="preserve">
+    <value>Sıralı argümanlar</value>
+  </data>
+  <data name="McpArgumentsInvalid" xml:space="preserve">
+    <value>Sunucu bir aracın argümanlarını reddetti.</value>
+  </data>
+  <data name="McpArgumentsNote" xml:space="preserve">
+    <value>Her satır sunucuya yazıldığı şekliyle tek bir argüman olarak geçirilir. Satırlar hiçbir zaman bir kabuk komutunda birleştirilmez.</value>
+  </data>
+  <data name="McpChangeAddLocal" xml:space="preserve">
+    <value>Yeni bir yerel MCP sunucusu işlemi ekle</value>
+  </data>
+  <data name="McpChangeAddRemote" xml:space="preserve">
+    <value>Yeni bir uzak Streamable HTTP MCP sunucusu ekle</value>
+  </data>
+  <data name="McpChangeArguments" xml:space="preserve">
+    <value>Sıralı argüman listesini değiştir</value>
+  </data>
+  <data name="McpChangeEnable" xml:space="preserve">
+    <value>Bu sunucuyu etkinleştir</value>
+  </data>
+  <data name="McpChangeEnableTool" xml:space="preserve">
+    <value>“{tool}” MCP aracını etkinleştir</value>
+  </data>
+  <data name="McpChangeEnableTools" xml:space="preserve">
+    <value>{count, plural, other {# ek MCP aracını etkinleştir}}</value>
+  </data>
+  <data name="McpChangeEndpoint" xml:space="preserve">
+    <value>Uzak uç noktayı değiştir</value>
+  </data>
+  <data name="McpChangeEnvironment" xml:space="preserve">
+    <value>Saklı kimlik bilgilerini kullanan ortam değişkenlerini değiştir</value>
+  </data>
+  <data name="McpChangeExecutable" xml:space="preserve">
+    <value>Çalıştırılabilir dosyayı değiştir</value>
+  </data>
+  <data name="McpChangeHeaders" xml:space="preserve">
+    <value>Saklı kimlik bilgilerini kullanan HTTP üst bilgilerini değiştir</value>
+  </data>
+  <data name="McpChangeRefused" xml:space="preserve">
+    <value>Asura MCP sunucusunda bu değişikliği yapamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="McpChangeTransport" xml:space="preserve">
+    <value>MCP sunucusu aktarımını değiştir</value>
+  </data>
+  <data name="McpChangeTrustImported" xml:space="preserve">
+    <value>İçe aktarılan bu sunucuya güven</value>
+  </data>
+  <data name="McpChangeWorkingDirectory" xml:space="preserve">
+    <value>Çalışma dizinini değiştir</value>
+  </data>
+  <data name="McpCleanupUncertain" xml:space="preserve">
+    <value>Asura sunucunun işleminin sonlandığını doğrulayamadı. Tekrar denemeden önce Asura’yı yeniden başlatın.</value>
+  </data>
+  <data name="McpConfirmTrustBeforeSaving" xml:space="preserve">
+    <value>Bu profili kaydetmeden önce güvenilen MCP aktarım ayrıntılarını onaylayın.</value>
+  </data>
+  <data name="McpConnectedLoadedTools" xml:space="preserve">
+    <value>Bağlandı ve araçları yüklendi.</value>
+  </data>
+  <data name="McpCredentialAutomationName" xml:space="preserve">
+    <value>{binding} saklı kimlik bilgisi: {metadata}; {state}</value>
+  </data>
+  <data name="McpCredentialAvailable" xml:space="preserve">
+    <value>Bu MCP sunucusu profili için kullanılabilir</value>
+  </data>
+  <data name="McpCredentialIdWatermark" xml:space="preserve">
+    <value>Kayıtlı kimlik bilgisi kimliği</value>
+  </data>
+  <data name="McpCredentialMetadataNotFound" xml:space="preserve">
+    <value>Kimlik bilgisi üst verisi bulunamadı</value>
+  </data>
+  <data name="McpCredentialMissing" xml:space="preserve">
+    <value>Eksik kimlik bilgisi</value>
+  </data>
+  <data name="McpCredentialNotFound" xml:space="preserve">
+    <value>Bulunamadı</value>
+  </data>
+  <data name="McpCredentialWrongScope" xml:space="preserve">
+    <value>Yanlış kapsam · bu MCP sunucusu profili için kullanılamıyor</value>
+  </data>
+  <data name="McpDegraded" xml:space="preserve">
+    <value>Bir araç çağrısı başarısız oldu. Sunucu hâlâ çalışıyor.</value>
+  </data>
+  <data name="McpDiscoveryFailed" xml:space="preserve">
+    <value>Sunucu başlatılırken veya araçları yüklenirken başarısız oldu.</value>
+  </data>
+  <data name="McpEditTitle" xml:space="preserve">
+    <value>MCP sunucusunu düzenle</value>
+  </data>
+  <data name="McpEditorCancelName" xml:space="preserve">
+    <value>MCP sunucusu değişikliklerini iptal et</value>
+  </data>
+  <data name="McpEditorErrorsName" xml:space="preserve">
+    <value>MCP sunucusu doğrulama hataları</value>
+  </data>
+  <data name="McpEditorFooterHint" xml:space="preserve">
+    <value>Sunucu ayarları ve kayıtlı kimlik bilgileri ayrı yönetilir.</value>
+  </data>
+  <data name="McpEditorReviewAndSaveButton" xml:space="preserve">
+    <value>İncele ve kaydet…</value>
+  </data>
+  <data name="McpEditorReviewAndSaveName" xml:space="preserve">
+    <value>MCP sunucusunu incele ve kaydet</value>
+  </data>
+  <data name="McpEmptyArgument" xml:space="preserve">
+    <value>(boş argüman)</value>
+  </data>
+  <data name="McpEnableCheckBox" xml:space="preserve">
+    <value>Bu sunucuyu etkinleştir</value>
+  </data>
+  <data name="McpEnabledToolsHeading" xml:space="preserve">
+    <value>Etkin araçlar</value>
+  </data>
+  <data name="McpEnabledToolsMatched" xml:space="preserve">
+    <value>{count, plural, =0 {Eşleşen etkin araç yok.} one {# etkin araç eşleşti.} other {# etkin araç eşleşti.}}</value>
+  </data>
+  <data name="McpEnabledToolsNote" xml:space="preserve">
+    <value>Ajana yalnızca burada tam yazımıyla ve büyük/küçük harf duyarlı olarak belirtilen araçlar sunulur.</value>
+  </data>
+  <data name="McpEndpointFieldName" xml:space="preserve">
+    <value>MCP Streamable HTTP uç noktası</value>
+  </data>
+  <data name="McpEndpointHint" xml:space="preserve">
+    <value>HTTPS kullanın. Düz metin HTTP yalnızca localhost veya tam bir geri döngü IP adresi için kabul edilir.</value>
+  </data>
+  <data name="McpEndpointLabel" xml:space="preserve">
+    <value>Streamable HTTP uç noktası</value>
+  </data>
+  <data name="McpEndpointNotAbsolute" xml:space="preserve">
+    <value>Streamable HTTP uç noktası mutlak bir HTTPS URI'si olmalıdır.</value>
+  </data>
+  <data name="McpEndpointNotHttps" xml:space="preserve">
+    <value>Streamable HTTP uç noktası HTTPS kullanmalıdır; düz metin HTTP'ye yalnızca tam bir geri döngü ana bilgisayarı için izin verilir.</value>
+  </data>
+  <data name="McpEndpointRequired" xml:space="preserve">
+    <value>Streamable HTTP uç noktası gereklidir.</value>
+  </data>
+  <data name="McpEnvironmentCredentialHelp" xml:space="preserve">
+    <value>Kayıtlı bir kimlik bilgisi seçin. Gizli bilgi değerini girmeyin.</value>
+  </data>
+  <data name="McpEnvironmentHeading" xml:space="preserve">
+    <value>Ortam bağlamaları</value>
+  </data>
+  <data name="McpEnvironmentLimit" xml:space="preserve">
+    <value>{maximum, plural, other {Bir MCP sunucusunda en fazla # ortam bağlaması olabilir. Yenisini eklemeden önce birini kaldırın.}}</value>
+  </data>
+  <data name="McpEnvironmentNameField" xml:space="preserve">
+    <value>Ortam bağlaması {position, number} değişken adı</value>
+  </data>
+  <data name="McpEnvironmentNameRequired" xml:space="preserve">
+    <value>Ortam değişkeni adı gereklidir.</value>
+  </data>
+  <data name="McpEnvironmentNote" xml:space="preserve">
+    <value>Bir ortam değişkeni adı ve kullanacağı kayıtlı kimlik bilgisini seçin.</value>
+  </data>
+  <data name="McpEnvironmentReferenceField" xml:space="preserve">
+    <value>Ortam bağlaması {position, number} gizli bilgi referansı</value>
+  </data>
+  <data name="McpEnvironmentReferenceRequired" xml:space="preserve">
+    <value>Ortam gizli bilgi referansı gereklidir.</value>
+  </data>
+  <data name="McpEnvironmentRemove" xml:space="preserve">
+    <value>{position, number}. ortam bağlamasını kaldır</value>
+  </data>
+  <data name="McpEnvironmentVariableNamePlaceholder" xml:space="preserve">
+    <value>DEGISKEN_ADI</value>
+  </data>
+  <data name="McpExecutableFieldName" xml:space="preserve">
+    <value>MCP sunucusu çalıştırılabilir dosya yolu</value>
+  </data>
+  <data name="McpExecutableHint" xml:space="preserve">
+    <value>Tam nitelikli bir çalıştırılabilir dosya yolu girin. Asura bunu doğrudan başlatır; bu alan bir kabuk komutu değildir.</value>
+  </data>
+  <data name="McpExecutableLabel" xml:space="preserve">
+    <value>Çalıştırılabilir dosya</value>
+  </data>
+  <data name="McpExecutableNotFullPath" xml:space="preserve">
+    <value>Çalıştırılabilir dosya tam nitelikli bir yerel yol olmalıdır.</value>
+  </data>
+  <data name="McpExecutableRequired" xml:space="preserve">
+    <value>Çalıştırılabilir dosya gereklidir.</value>
+  </data>
+  <data name="McpExecutableWatermark" xml:space="preserve">
+    <value>/sunucunun/mutlak/yolu</value>
+  </data>
+  <data name="McpHeaderCredentialHelp" xml:space="preserve">
+    <value>Kayıtlı bir kimlik bilgisi seçin. HTTP başlık değerini girmeyin.</value>
+  </data>
+  <data name="McpHeaderLimit" xml:space="preserve">
+    <value>{maximum, plural, other {Bir MCP sunucusunda en fazla # HTTP başlığı bağlaması olabilir. Yenisini eklemeden önce birini kaldırın.}}</value>
+  </data>
+  <data name="McpHeaderNameField" xml:space="preserve">
+    <value>HTTP başlığı bağlaması {position, number} adı</value>
+  </data>
+  <data name="McpHeaderNameRequired" xml:space="preserve">
+    <value>HTTP başlık adı gereklidir.</value>
+  </data>
+  <data name="McpHeaderReferenceField" xml:space="preserve">
+    <value>HTTP başlığı bağlaması {position, number} gizli bilgi referansı</value>
+  </data>
+  <data name="McpHeaderReferenceRequired" xml:space="preserve">
+    <value>HTTP başlığı gizli bilgi referansı gereklidir.</value>
+  </data>
+  <data name="McpHeaderRemove" xml:space="preserve">
+    <value>{position, number}. HTTP başlığı bağlamasını kaldır</value>
+  </data>
+  <data name="McpHeadersHeading" xml:space="preserve">
+    <value>Gizli HTTP başlıkları</value>
+  </data>
+  <data name="McpHeadersNote" xml:space="preserve">
+    <value>Bir HTTP başlık adı ve kullanacağı kayıtlı kimlik bilgisini seçin.</value>
+  </data>
+  <data name="McpLaunchFailed" xml:space="preserve">
+    <value>Sunucu başlatılamadı. Komutunu ve argümanlarını kontrol edin.</value>
+  </data>
+  <data name="McpLaunchPathInvalid" xml:space="preserve">
+    <value>Sunucunun komutu ve çalışma klasörü tam yol olmalıdır.</value>
+  </data>
+  <data name="McpLimitExceeded" xml:space="preserve">
+    <value>Sunucu, Asura'nın yanıtlar için belirlediği sınırı aştı.</value>
+  </data>
+  <data name="McpMessageInvalid" xml:space="preserve">
+    <value>Sunucu, Asura'nın okuyamadığı bir yanıt gönderdi.</value>
+  </data>
+  <data name="McpMessageTooLarge" xml:space="preserve">
+    <value>Sunucu, Asura'nın kabul ettiğinden daha büyük bir yanıt gönderdi.</value>
+  </data>
+  <data name="McpMoveArgumentDownTooltip" xml:space="preserve">
+    <value>Argümanı aşağı taşı</value>
+  </data>
+  <data name="McpMoveArgumentUpTooltip" xml:space="preserve">
+    <value>Argümanı yukarı taşı</value>
+  </data>
+  <data name="McpMoveRowDownName" xml:space="preserve">
+    <value>{row} öğesini aşağı taşı</value>
+  </data>
+  <data name="McpMoveRowUpName" xml:space="preserve">
+    <value>{row} öğesini yukarı taşı</value>
+  </data>
+  <data name="McpNameFieldName" xml:space="preserve">
+    <value>MCP sunucusu adı</value>
+  </data>
+  <data name="McpNameRequired" xml:space="preserve">
+    <value>Sunucu adı gereklidir.</value>
+  </data>
+  <data name="McpNameWatermark" xml:space="preserve">
+    <value>Yerel araçlar</value>
+  </data>
+  <data name="McpNetworkKillSwitch" xml:space="preserve">
+    <value>Çalışma alanının ağ kesme anahtarı sunucuyu engelliyor.</value>
+  </data>
+  <data name="McpNewTitle" xml:space="preserve">
+    <value>Yeni MCP sunucusu</value>
+  </data>
+  <data name="McpProfileNotFound" xml:space="preserve">
+    <value>Bu sunucu kaldırıldı.</value>
+  </data>
+  <data name="McpProfileRevisionMismatch" xml:space="preserve">
+    <value>Test sırasında sunucu ayarları değişti. Yeniden test edin.</value>
+  </data>
+  <data name="McpProgramFolder" xml:space="preserve">
+    <value>Programın klasörü</value>
+  </data>
+  <data name="McpProtocolUnsupported" xml:space="preserve">
+    <value>Sunucu, Asura'nın desteklemediği bir MCP sürümü kullanıyor.</value>
+  </data>
+  <data name="McpRemoteError" xml:space="preserve">
+    <value>Sunucu bir hata bildirdi.</value>
+  </data>
+  <data name="McpRemoveArgumentTooltip" xml:space="preserve">
+    <value>Argümanı kaldır</value>
+  </data>
+  <data name="McpRemoveBindingTooltip" xml:space="preserve">
+    <value>Ortam bağlamasını kaldır</value>
+  </data>
+  <data name="McpRemoveHeaderTooltip" xml:space="preserve">
+    <value>HTTP başlığı bağlamasını kaldır</value>
+  </data>
+  <data name="McpRemoveRowName" xml:space="preserve">
+    <value>{row} öğesini kaldır</value>
+  </data>
+  <data name="McpRemoveToolTooltip" xml:space="preserve">
+    <value>Etkin aracı kaldır</value>
+  </data>
+  <data name="McpRequestCanceled" xml:space="preserve">
+    <value>İstek iptal edildi.</value>
+  </data>
+  <data name="McpRunningForAgentRun" xml:space="preserve">
+    <value>Bir ajan çalıştırması için çalışıyor.</value>
+  </data>
+  <data name="McpSaveRefused" xml:space="preserve">
+    <value>Asura, MCP sunucusunu bu ayarlarla kaydedemiyor. Her değeri kontrol edip yeniden deneyin.</value>
+  </data>
+  <data name="McpSecretInvalid" xml:space="preserve">
+    <value>Bu sunucunun kullandığı bir kimlik bilgisi gönderilebilecek biçimde değil.</value>
+  </data>
+  <data name="McpSecretLimitExceeded" xml:space="preserve">
+    <value>Bu sunucunun kimlik bilgileri gönderilemeyecek kadar büyük.</value>
+  </data>
+  <data name="McpSecretUnavailable" xml:space="preserve">
+    <value>Bu sunucunun kullandığı bir kimlik bilgisi kullanılamıyor.</value>
+  </data>
+  <data name="McpServerDisabled" xml:space="preserve">
+    <value>Bu sunucu ajan çalıştırmaları için kapalı.</value>
+  </data>
+  <data name="McpServerExited" xml:space="preserve">
+    <value>Sunucu beklenmedik şekilde sonlandı.</value>
+  </data>
+  <data name="McpServerFailed" xml:space="preserve">
+    <value>Sunucu çalışmayı durdurdu. Yeniden test edin.</value>
+  </data>
+  <data name="McpServerNoLongerExists" xml:space="preserve">
+    <value>Bu MCP sunucusu artık mevcut değil.</value>
+  </data>
+  <data name="McpServerPickerTitle" xml:space="preserve">
+    <value>MCP sunucusu seç</value>
+  </data>
+  <data name="McpServerStillRunning" xml:space="preserve">
+    <value>Sunucu hâlâ çalışıyor.</value>
+  </data>
+  <data name="McpServerStopped" xml:space="preserve">
+    <value>Sunucu durdu.</value>
+  </data>
+  <data name="McpServerStoppedWithErrors" xml:space="preserve">
+    <value>Sunucu hata çıktısına yazdıktan sonra durdu.</value>
+  </data>
+  <data name="McpStartingForAgentRun" xml:space="preserve">
+    <value>Sunucu ajan çalıştırması için başlatılıyor…</value>
+  </data>
+  <data name="McpStartingServer" xml:space="preserve">
+    <value>Sunucu başlatılıyor…</value>
+  </data>
+  <data name="McpTestCanceled" xml:space="preserve">
+    <value>Test iptal edildi.</value>
+  </data>
+  <data name="McpTestTimedOut" xml:space="preserve">
+    <value>Sunucu araçlarını zamanında yüklemeyi tamamlayamadı.</value>
+  </data>
+  <data name="McpTestUnfinished" xml:space="preserve">
+    <value>Test tamamlanmadı. Yeniden deneyin.</value>
+  </data>
+  <data name="McpTestingConnection" xml:space="preserve">
+    <value>Bağlantı test ediliyor ve araçları yükleniyor…</value>
+  </data>
+  <data name="McpToolCallFailed" xml:space="preserve">
+    <value>Bir araç çağrısı başarısız oldu.</value>
+  </data>
+  <data name="McpToolCapacityExceeded" xml:space="preserve">
+    <value>Tek bir çalıştırma için çok fazla araç etkin. Bazılarını kapatın.</value>
+  </data>
+  <data name="McpToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {Araç yok} one {# araç} other {# araç}}</value>
+  </data>
+  <data name="McpToolLimit" xml:space="preserve">
+    <value>{maximum, plural, other {Bir MCP sunucusunda en fazla # etkin araç olabilir. Yenisini eklemeden önce birini kaldırın.}}</value>
+  </data>
+  <data name="McpToolNameField" xml:space="preserve">
+    <value>Etkin MCP aracı {position, number} adı</value>
+  </data>
+  <data name="McpToolNamePlaceholder" xml:space="preserve">
+    <value>tam.arac.adi</value>
+  </data>
+  <data name="McpToolNameRequired" xml:space="preserve">
+    <value>Etkin araç adı gereklidir.</value>
+  </data>
+  <data name="McpToolOutcomeUnknown" xml:space="preserve">
+    <value>Asura, son araç çağrısının tamamlanıp tamamlanmadığını doğrulayamadı.</value>
+  </data>
+  <data name="McpToolRemove" xml:space="preserve">
+    <value>{position, number}. etkin MCP aracını kaldır</value>
+  </data>
+  <data name="McpToolsChanged" xml:space="preserve">
+    <value>Sunucunun araçları değişti. İncelemek için sunucuyu yeniden test edin.</value>
+  </data>
+  <data name="McpToolsUnsupported" xml:space="preserve">
+    <value>Sunucu herhangi bir araç sunmuyor.</value>
+  </data>
+  <data name="McpTransportClosed" xml:space="preserve">
+    <value>Sunucuyla bağlantı kesildi.</value>
+  </data>
+  <data name="McpTransportComboName" xml:space="preserve">
+    <value>MCP sunucusu aktarımı</value>
+  </data>
+  <data name="McpTransportHint" xml:space="preserve">
+    <value>Doğrudan başlatılan bir yerel işlem veya uzak bir Streamable HTTP uç noktası seçin.</value>
+  </data>
+  <data name="McpTransportHttp" xml:space="preserve">
+    <value>Uzak sunucu (Streamable HTTP)</value>
+  </data>
+  <data name="McpTransportHttpDetail" xml:space="preserve">
+    <value>Bir HTTPS uç noktasına bağlanın; düz metin yalnızca geri döngüyle sınırlıdır.</value>
+  </data>
+  <data name="McpTransportLabel" xml:space="preserve">
+    <value>Aktarım</value>
+  </data>
+  <data name="McpTransportSecurityLocal" xml:space="preserve">
+    <value>Yerel işlem</value>
+  </data>
+  <data name="McpTransportSecurityPlaintext" xml:space="preserve">
+    <value>Düz metin geri döngü · açıkça onaylandı</value>
+  </data>
+  <data name="McpTransportSecurityTls" xml:space="preserve">
+    <value>HTTPS · TLS gerekli</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>Yerel işlem (stdio)</value>
+  </data>
+  <data name="McpTransportStdioDetail" xml:space="preserve">
+    <value>Tam nitelikli bir çalıştırılabilir dosyayı doğrudan başlatın.</value>
+  </data>
+  <data name="McpTransportUnsupported" xml:space="preserve">
+    <value>Asura bu tür bir sunucuya bağlanamıyor.</value>
+  </data>
+  <data name="McpTrustAcknowledgeHelp" xml:space="preserve">
+    <value>Bu MCP sunucusu değişikliklerini kaydetmeden önce gereklidir</value>
+  </data>
+  <data name="McpTrustAcknowledgeName" xml:space="preserve">
+    <value>Bu MCP sunucusunu, kimlik bilgilerini ve etkin araçları inceledim</value>
+  </data>
+  <data name="McpTrustAcknowledgeText" xml:space="preserve">
+    <value>Bu MCP sunucusunu, kimlik bilgilerini ve etkin araçları inceledim.</value>
+  </data>
+  <data name="McpTrustBeforeTesting" xml:space="preserve">
+    <value>Test etmeden önce bu sunucuya güvenin.</value>
+  </data>
+  <data name="McpTrustBeforeUsing" xml:space="preserve">
+    <value>Kullanmadan önce bu sunucuya güvenin.</value>
+  </data>
+  <data name="McpTrustCancelName" xml:space="preserve">
+    <value>MCP güven onayını iptal et</value>
+  </data>
+  <data name="McpTrustChangesHeading" xml:space="preserve">
+    <value>Değişiklikler</value>
+  </data>
+  <data name="McpTrustCredentialReference" xml:space="preserve">
+    <value>Kimlik bilgisi · {reference}</value>
+  </data>
+  <data name="McpTrustCredentialValuesHidden" xml:space="preserve">
+    <value>Kimlik bilgisi değerleri hiçbir zaman gösterilmez.</value>
+  </data>
+  <data name="McpTrustDirectLaunch" xml:space="preserve">
+    <value>Doğrudan başlatma</value>
+  </data>
+  <data name="McpTrustEndpointLabel" xml:space="preserve">
+    <value>Uç nokta</value>
+  </data>
+  <data name="McpTrustEndpointName" xml:space="preserve">
+    <value>Güvenilen MCP Streamable HTTP uç noktası</value>
+  </data>
+  <data name="McpTrustEnvironmentCredentials" xml:space="preserve">
+    <value>Ortam kimlik bilgileri</value>
+  </data>
+  <data name="McpTrustExecutableName" xml:space="preserve">
+    <value>Güvenilen MCP çalıştırılabilir dosyası</value>
+  </data>
+  <data name="McpTrustHeaderCredentials" xml:space="preserve">
+    <value>HTTP başlığı kimlik bilgileri</value>
+  </data>
+  <data name="McpTrustHeaderValuesHidden" xml:space="preserve">
+    <value>Başlık değerleri hiçbir zaman gösterilmez.</value>
+  </data>
+  <data name="McpTrustLocalFootnote" xml:space="preserve">
+    <value>İzin vermeden önce çalıştırılabilir dosyayı, argümanları ve değişken adlarını inceleyin.</value>
+  </data>
+  <data name="McpTrustLocalText" xml:space="preserve">
+    <value>Asura bu çalıştırılabilir dosyayı çalıştıracak ve seçili ortam değişkenlerini aktaracaktır.</value>
+  </data>
+  <data name="McpTrustLocalTitle" xml:space="preserve">
+    <value>Yerel sunucu çalıştır</value>
+  </data>
+  <data name="McpTrustNoArguments" xml:space="preserve">
+    <value>Argüman yok</value>
+  </data>
+  <data name="McpTrustNoEnvironmentBindings" xml:space="preserve">
+    <value>Ortam bağlaması yok</value>
+  </data>
+  <data name="McpTrustNoHeaders" xml:space="preserve">
+    <value>Gizli HTTP başlığı yok</value>
+  </data>
+  <data name="McpTrustNoToolsEnabled" xml:space="preserve">
+    <value>Etkin araç yok</value>
+  </data>
+  <data name="McpTrustRemoteEndpoint" xml:space="preserve">
+    <value>Uzak uç nokta</value>
+  </data>
+  <data name="McpTrustRemoteFootnote" xml:space="preserve">
+    <value>İzin vermeden önce adresi ve başlık adlarını inceleyin.</value>
+  </data>
+  <data name="McpTrustRemoteText" xml:space="preserve">
+    <value>Asura bu adrese bağlanacak ve seçili HTTP başlıklarını gönderecektir.</value>
+  </data>
+  <data name="McpTrustRemoteTitle" xml:space="preserve">
+    <value>Uzak sunucuya bağlan</value>
+  </data>
+  <data name="McpTrustSaveButton" xml:space="preserve">
+    <value>Güven ve kaydet</value>
+  </data>
+  <data name="McpTrustSaveName" xml:space="preserve">
+    <value>Güven ve MCP sunucusu değişikliklerini kaydet</value>
+  </data>
+  <data name="McpTrustSubtitle" xml:space="preserve">
+    <value>Kaydetmeden önce “{server}” sunucusundaki değişiklikleri inceleyin.</value>
+  </data>
+  <data name="McpTrustTitle" xml:space="preserve">
+    <value>Bu MCP sunucusu değişikliklerine güvenilsin mi?</value>
+  </data>
+  <data name="McpTrustTransportSecurityLabel" xml:space="preserve">
+    <value>Aktarım güvenliği</value>
+  </data>
+  <data name="McpTrustTransportSecurityName" xml:space="preserve">
+    <value>Güvenilen MCP aktarım güvenliği</value>
+  </data>
+  <data name="McpTrustWorkingDirectoryName" xml:space="preserve">
+    <value>Güvenilen MCP çalışma dizini</value>
+  </data>
+  <data name="McpWorkingDirectoryFieldName" xml:space="preserve">
+    <value>MCP sunucusu çalışma dizini</value>
+  </data>
+  <data name="McpWorkingDirectoryLabel" xml:space="preserve">
+    <value>Çalışma dizini</value>
+  </data>
+  <data name="McpWorkingDirectoryNotFullPath" xml:space="preserve">
+    <value>Çalışma dizinini bu bilgisayardaki tam yol olarak girin.</value>
+  </data>
+  <data name="McpWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Çalışma dizini seç</value>
+  </data>
+  <data name="McpWorkingDirectoryRequired" xml:space="preserve">
+    <value>Çalışma dizini gereklidir.</value>
+  </data>
+  <data name="McpWorkingDirectoryWatermark" xml:space="preserve">
+    <value>İsteğe bağlı mutlak yol</value>
+  </data>
+  <data name="McpWorkspaceRouteUnavailable" xml:space="preserve">
+    <value>Sunucu çalışma alanı ortamına ulaşamadı.</value>
+  </data>
+  <data name="MessageFiles" xml:space="preserve">
+    <value>Dosyalar · {files}</value>
+  </data>
+  <data name="ModelFilterName" xml:space="preserve">
+    <value>Kullanılabilir yapay zeka modellerini filtrele</value>
+  </data>
+  <data name="ModelFilterWatermark" xml:space="preserve">
+    <value>Modelleri filtrele</value>
+  </data>
+  <data name="ModelListName" xml:space="preserve">
+    <value>Modeller</value>
+  </data>
+  <data name="ModelPickerButtonName" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı ve model seç</value>
+  </data>
+  <data name="ModelRowCurrentName" xml:space="preserve">
+    <value>{model}, {provider}, geçerli model</value>
+  </data>
+  <data name="ModelUnavailable" xml:space="preserve">
+    <value>Model kullanılamıyor</value>
+  </data>
+  <data name="ModelsAvailable" xml:space="preserve">
+    <value>{count, plural, one {# model kullanılabilir.} other {# model kullanılabilir.}}</value>
+  </data>
+  <data name="ModelsNoMatches" xml:space="preserve">
+    <value>Eşleşen model yok</value>
+  </data>
+  <data name="NewConversationButton" xml:space="preserve">
+    <value>Yeni konuşma</value>
+  </data>
+  <data name="NewConversationButtonName" xml:space="preserve">
+    <value>Yeni bir yapay zeka konuşması başlat</value>
+  </data>
+  <data name="NewConversationWhileWorking" xml:space="preserve">
+    <value>Ajan çalışırken yeni bir konuşma başlatılamaz. Önce durdurun.</value>
+  </data>
+  <data name="NoModel" xml:space="preserve">
+    <value>Model yok</value>
+  </data>
+  <data name="NoPanelSelected" xml:space="preserve">
+    <value>Seçili panel yok</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Bildirilmedi</value>
+  </data>
+  <data name="OpenConversationFailed" xml:space="preserve">
+    <value>Asura kayıtlı konuşmayı açamadı. Yeniden deneyin.</value>
+  </data>
+  <data name="OpenConversationName" xml:space="preserve">
+    <value>{title} konuşmasını aç</value>
+  </data>
+  <data name="OpenImagePreviewName" xml:space="preserve">
+    <value>{name} görsel önizlemesini aç</value>
+  </data>
+  <data name="PastedImageTooBig" xml:space="preserve">
+    <value>Yapıştırılan görsel 4 MiB sınırını aşıyor. Yeniden boyutlandırın veya dosya olarak ekleyin.</value>
+  </data>
+  <data name="PastedImageTooLarge" xml:space="preserve">
+    <value>Yapıştırılan görsel çok büyük. Yeniden yapıştırmadan önce boyutunu küçültün.</value>
+  </data>
+  <data name="PendingCapabilityNotice" xml:space="preserve">
+    <value>Gönderdiğinizde yetenekler seçili panel kapsamına göre doğrulanır.</value>
+  </data>
+  <data name="PendingImagesCount" xml:space="preserve">
+    <value>{count, plural, other {# görsel eklendi}}</value>
+  </data>
+  <data name="PermissionAsk" xml:space="preserve">
+    <value>Sor</value>
+  </data>
+  <data name="PermissionAuto" xml:space="preserve">
+    <value>Otomatik</value>
+  </data>
+  <data name="PermissionOff" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="PersistenceConversationNotSaved" xml:space="preserve">
+    <value>Konuşma kaydedilmedi</value>
+  </data>
+  <data name="PersistenceHiddenNotSaved" xml:space="preserve">
+    <value>Gizli içerik kaydedilmedi</value>
+  </data>
+  <data name="PinAgentPanelName" xml:space="preserve">
+    <value>Yapay zeka ajanı panelini sabitle veya sabitlemeyi kaldır</value>
+  </data>
+  <data name="PlaceAnotherWindow" xml:space="preserve">
+    <value>Başka bir pencere</value>
+  </data>
+  <data name="PlacePanel" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="PlacePanels" xml:space="preserve">
+    <value>Paneller</value>
+  </data>
+  <data name="PlaceTab" xml:space="preserve">
+    <value>Sekme</value>
+  </data>
+  <data name="PlaceThisWindow" xml:space="preserve">
+    <value>Bu pencere</value>
+  </data>
+  <data name="PlaceUntitledPanel" xml:space="preserve">
+    <value>Adsız panel</value>
+  </data>
+  <data name="PlaceWindow" xml:space="preserve">
+    <value>Pencere</value>
+  </data>
+  <data name="PolicyAppDefault" xml:space="preserve">
+    <value>Uygulama varsayılanı: {permission}</value>
+  </data>
+  <data name="PolicyComparisonName" xml:space="preserve">
+    <value>{capability} · temel {baseline} · çalıştırma {run} · etkin {effective}</value>
+  </data>
+  <data name="PolicyComparisonSummary" xml:space="preserve">
+    <value>Temel → çalıştırma → etkin · nesil {generation}</value>
+  </data>
+  <data name="PolicyModeFullAccess" xml:space="preserve">
+    <value>Tam erişim</value>
+  </data>
+  <data name="PolicyPermissionsDiffer" xml:space="preserve">
+    <value>{count, plural, =0 {Tüm izinler uygulama varsayılanıyla eşleşiyor.} one {# izin uygulama varsayılanından farklı ve noktayla işaretlendi.} other {# izin uygulama varsayılanından farklı ve noktayla işaretlendi.}}</value>
+  </data>
+  <data name="PolicyProviderDisabled" xml:space="preserve">
+    <value>Devre dışı · {name}</value>
+  </data>
+  <data name="PolicyProviderUnavailable" xml:space="preserve">
+    <value>Kullanılamıyor · {id}</value>
+  </data>
+  <data name="PolicyTransitionUpdated" xml:space="preserve">
+    <value>İzinler değiştirildi</value>
+  </data>
+  <data name="PolicyTransitionYoloDisabled" xml:space="preserve">
+    <value>Tam erişim kapatıldı</value>
+  </data>
+  <data name="PolicyTransitionYoloEnabled" xml:space="preserve">
+    <value>Tam erişim açıldı</value>
+  </data>
+  <data name="PolicyTransitionYoloExpired" xml:space="preserve">
+    <value>Tam erişim sona erdi</value>
+  </data>
+  <data name="PresenceBackground" xml:space="preserve">
+    <value>Arka plan</value>
+  </data>
+  <data name="PresenceFocused" xml:space="preserve">
+    <value>Odaklı</value>
+  </data>
+  <data name="PresenceVisible" xml:space="preserve">
+    <value>Görünür</value>
+  </data>
+  <data name="ProcessAvailableNotice" xml:space="preserve">
+    <value>Yerel işlem bilgileri kullanılabilir.</value>
+  </data>
+  <data name="ProcessDisabledNotice" xml:space="preserve">
+    <value>Bu çalışma alanında işlem araçları devre dışı.</value>
+  </data>
+  <data name="ProgressNameInProgress" xml:space="preserve">
+    <value>Yapay zeka ajanı ilerlemesi · {message} · sürüyor</value>
+  </data>
+  <data name="ProgressNamePercent" xml:space="preserve">
+    <value>Yapay zeka ajanı ilerlemesi · {message} · {percent}</value>
+  </data>
+  <data name="PromptBoxName" xml:space="preserve">
+    <value>Yapay zeka ajanı istemi</value>
+  </data>
+  <data name="PromptPlaceholder" xml:space="preserve">
+    <value>Asura'ya sor…</value>
+  </data>
+  <data name="PromptPlaceholderFailed" xml:space="preserve">
+    <value>Yeni bir mesaj yazmak için başarısız çalıştırmayı temizleyin</value>
+  </data>
+  <data name="ProviderAccessDenied" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı bu işleme erişimi reddetti.</value>
+  </data>
+  <data name="ProviderAddApiKeyBelow" xml:space="preserve">
+    <value>Aşağıya bir API anahtarı ekleyin</value>
+  </data>
+  <data name="ProviderAddNewApiKeyBelow" xml:space="preserve">
+    <value>Aşağıya yeni bir API anahtarı ekleyin</value>
+  </data>
+  <data name="ProviderApiKeyWatermark" xml:space="preserve">
+    <value>Bir API anahtarı yapıştırın</value>
+  </data>
+  <data name="ProviderAuthApiKey" xml:space="preserve">
+    <value>API anahtarı</value>
+  </data>
+  <data name="ProviderAuthApiKeyDetail" xml:space="preserve">
+    <value>{store} içinde saklanan bir API anahtarı kullanın.</value>
+  </data>
+  <data name="ProviderAuthAws" xml:space="preserve">
+    <value>AWS kimlik bilgisi zinciri</value>
+  </data>
+  <data name="ProviderAuthAwsDetail" xml:space="preserve">
+    <value>Yalnızca tür güvenli yapılandırma; SigV4 kullanılabilir olana kadar Bedrock istekleri güvenli şekilde reddedilir.</value>
+  </data>
+  <data name="ProviderAuthBrowser" xml:space="preserve">
+    <value>Tarayıcı OAuth</value>
+  </data>
+  <data name="ProviderAuthBrowserDetail" xml:space="preserve">
+    <value>Tarayıcınız üzerinden oturum açın. Asura oturumu {store} içinde saklar.</value>
+  </data>
+  <data name="ProviderAuthDevice" xml:space="preserve">
+    <value>Cihaz yetkilendirmesi</value>
+  </data>
+  <data name="ProviderAuthDeviceDetail" xml:space="preserve">
+    <value>Sağlayıcının tarayıcı akışında kısa bir kod girin.</value>
+  </data>
+  <data name="ProviderAuthNone" xml:space="preserve">
+    <value>Kimlik doğrulama yok</value>
+  </data>
+  <data name="ProviderAuthNoneDetail" xml:space="preserve">
+    <value>Yalnızca tam geri döngü uç noktaları için izin verilir.</value>
+  </data>
+  <data name="ProviderAuthenticationCanceled" xml:space="preserve">
+    <value>Kimlik doğrulama iptal edildi.</value>
+  </data>
+  <data name="ProviderAuthenticationDenied" xml:space="preserve">
+    <value>Kimlik doğrulama reddedildi.</value>
+  </data>
+  <data name="ProviderAuthenticationFailed" xml:space="preserve">
+    <value>Kimlik doğrulama başarısız oldu.</value>
+  </data>
+  <data name="ProviderAuthenticationFlowUnsupported" xml:space="preserve">
+    <value>Bu sağlayıcı seçilen kimlik doğrulama akışını desteklemiyor.</value>
+  </data>
+  <data name="ProviderAuthenticationLabel" xml:space="preserve">
+    <value>Kimlik doğrulama</value>
+  </data>
+  <data name="ProviderAuthenticationPrompt" xml:space="preserve">
+    <value>Asura'nın bu sağlayıcı için kimlik doğrulamayı nasıl yapacağını seçin.</value>
+  </data>
+  <data name="ProviderAvailable" xml:space="preserve">
+    <value>Bu sağlayıcı kullanılabilir.</value>
+  </data>
+  <data name="ProviderCategoryDirect" xml:space="preserve">
+    <value>Doğrudan</value>
+  </data>
+  <data name="ProviderCategoryGateway" xml:space="preserve">
+    <value>Ağ geçidi</value>
+  </data>
+  <data name="ProviderCategoryLocal" xml:space="preserve">
+    <value>Yerel</value>
+  </data>
+  <data name="ProviderChatAlreadyRunning" xml:space="preserve">
+    <value>Yerleşik ajan zaten bir yanıt işliyor.</value>
+  </data>
+  <data name="ProviderChatBusy" xml:space="preserve">
+    <value>Geçerli yanıtı bekleyin veya iptal edin.</value>
+  </data>
+  <data name="ProviderChatCanceledStatus" xml:space="preserve">
+    <value>Yanıt iptal edildi.</value>
+  </data>
+  <data name="ProviderChatCancelingStatus" xml:space="preserve">
+    <value>Yanıt iptal ediliyor…</value>
+  </data>
+  <data name="ProviderChatChooseProvider" xml:space="preserve">
+    <value>Yalnızca sohbet oturumu başlatmak için bir sağlayıcı seçin.</value>
+  </data>
+  <data name="ProviderChatClearBeforeSwitching" xml:space="preserve">
+    <value>Sağlayıcı değiştirmeden önce geçerli sohbeti temizleyin.</value>
+  </data>
+  <data name="ProviderChatInvalidStream" xml:space="preserve">
+    <value>Sağlayıcı geçersiz bir akış yanıtı döndürdü.</value>
+  </data>
+  <data name="ProviderChatLimitExceeded" xml:space="preserve">
+    <value>Yanıt, yerleşik ajanın güvenlik sınırlarını aştı.</value>
+  </data>
+  <data name="ProviderChatNotCompleted" xml:space="preserve">
+    <value>Yerleşik sohbet yanıtı tamamlanamadı.</value>
+  </data>
+  <data name="ProviderChatPromptTooLarge" xml:space="preserve">
+    <value>İstem, sohbet giriş sınırını aşıyor.</value>
+  </data>
+  <data name="ProviderChatReady" xml:space="preserve">
+    <value>Hazır · {name}</value>
+  </data>
+  <data name="ProviderChatRequestFailed" xml:space="preserve">
+    <value>Sağlayıcı isteği başarısız oldu. Uç noktasını ve kimlik bilgisini gözden geçirin.</value>
+  </data>
+  <data name="ProviderChatResponseCanceled" xml:space="preserve">
+    <value>Sohbet yanıtı iptal edildi.</value>
+  </data>
+  <data name="ProviderChatResponseCompleted" xml:space="preserve">
+    <value>Yanıt tamamlandı.</value>
+  </data>
+  <data name="ProviderChatWaiting" xml:space="preserve">
+    <value>{name} bekleniyor…</value>
+  </data>
+  <data name="ProviderChooseAuthentication" xml:space="preserve">
+    <value>Bir kimlik doğrulama yöntemi seçin.</value>
+  </data>
+  <data name="ProviderCodexVersionUnavailable" xml:space="preserve">
+    <value>Yüklü Codex sürümü okunamadı. Codex'i yükleyip PATH'e ekleyin ve yeniden deneyin.</value>
+  </data>
+  <data name="ProviderComboName" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı</value>
+  </data>
+  <data name="ProviderComingSoon" xml:space="preserve">
+    <value>{category} · Yakında</value>
+  </data>
+  <data name="ProviderCompleteInBrowser" xml:space="preserve">
+    <value>Kimlik doğrulamayı tarayıcıda tamamlayın.</value>
+  </data>
+  <data name="ProviderConfigurationInvalid" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı yapılandırması geçersiz.</value>
+  </data>
+  <data name="ProviderConfigurationValid" xml:space="preserve">
+    <value>Yapılandırma geçerli</value>
+  </data>
+  <data name="ProviderConnectBeforeSaving" xml:space="preserve">
+    <value>OAuth kimlik doğrulama yöntemini kaydetmeden önce bu sağlayıcıya bağlanın.</value>
+  </data>
+  <data name="ProviderConnectInBrowser" xml:space="preserve">
+    <value>Tarayıcıda bağlan</value>
+  </data>
+  <data name="ProviderConnectWithDeviceCode" xml:space="preserve">
+    <value>Cihaz koduyla bağlan</value>
+  </data>
+  <data name="ProviderConnected" xml:space="preserve">
+    <value>Sağlayıcı bağlandı</value>
+  </data>
+  <data name="ProviderConnectedModels" xml:space="preserve">
+    <value>{name} sağlayıcısına bağlanıldı. {count, plural, one {# model kullanılabilir.} other {# model kullanılabilir.}}</value>
+  </data>
+  <data name="ProviderConnectionDropped" xml:space="preserve">
+    <value>Yanıt tamamlanmadan önce yapay zeka sağlayıcısıyla bağlantı kesildi. Mesajı yeniden gönderin.</value>
+  </data>
+  <data name="ProviderCredentialLabel" xml:space="preserve">
+    <value>Kimlik bilgisi</value>
+  </data>
+  <data name="ProviderCredentialMissing" xml:space="preserve">
+    <value>Eksik · {reference}</value>
+  </data>
+  <data name="ProviderCredentialMissingStatus" xml:space="preserve">
+    <value>Kimlik bilgisi eksik</value>
+  </data>
+  <data name="ProviderCredentialRejected" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı kimlik bilgisini reddetti.</value>
+  </data>
+  <data name="ProviderCredentialUnavailable" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı kimlik bilgisi kullanılamıyor.</value>
+  </data>
+  <data name="ProviderDefaultModelLabel" xml:space="preserve">
+    <value>Varsayılan model</value>
+  </data>
+  <data name="ProviderDefaultModelNotReturned" xml:space="preserve">
+    <value>Uç noktaya ulaşılabiliyor, ancak yapılandırılan varsayılan modeli döndürmedi.</value>
+  </data>
+  <data name="ProviderDefaultModelRequired" xml:space="preserve">
+    <value>Varsayılan model gereklidir.</value>
+  </data>
+  <data name="ProviderDefaultModelWatermark" xml:space="preserve">
+    <value>Modelleri keşfetmek için Test et'i çalıştırın veya bir model kimliği girin</value>
+  </data>
+  <data name="ProviderDeviceCodeExpired" xml:space="preserve">
+    <value>Cihaz kodunun süresi doldu.</value>
+  </data>
+  <data name="ProviderDeviceCodeLabel" xml:space="preserve">
+    <value>Cihaz kodu</value>
+  </data>
+  <data name="ProviderDisabledDetail" xml:space="preserve">
+    <value>Bu sağlayıcı devre dışı.</value>
+  </data>
+  <data name="ProviderDisplayOrderLabel" xml:space="preserve">
+    <value>Görüntüleme sırası</value>
+  </data>
+  <data name="ProviderEditTitle" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısını düzenle</value>
+  </data>
+  <data name="ProviderEditorFooterHint" xml:space="preserve">
+    <value>Testler sağlayıcının model listesini yükler.</value>
+  </data>
+  <data name="ProviderEnableCheckBox" xml:space="preserve">
+    <value>Gelecekteki ajan seçimleri için bu sağlayıcıyı etkinleştir</value>
+  </data>
+  <data name="ProviderEndedWithoutReason" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı yanıtı bir hatayla sonlandırdı ve neden belirtmedi. Mesajı yeniden gönderin.</value>
+  </data>
+  <data name="ProviderEndpointInvalid" xml:space="preserve">
+    <value>Uç nokta mutlak bir HTTP(S) URI'si olmalıdır.</value>
+  </data>
+  <data name="ProviderEndpointLabel" xml:space="preserve">
+    <value>API temel uç noktası</value>
+  </data>
+  <data name="ProviderEndpointPolicy" xml:space="preserve">
+    <value>Tam bir geri döngü uç noktası dışında HTTPS gereklidir. Yönlendirmeler, gömülü kimlik bilgileri, sorgular ve parçalar reddedilir.</value>
+  </data>
+  <data name="ProviderEndpointPolicyOAuth" xml:space="preserve">
+    <value>OAuth istek hedefleri sağlayıcının resmi uç noktasına sabitlenmiştir.</value>
+  </data>
+  <data name="ProviderEndpointRequired" xml:space="preserve">
+    <value>Uç nokta gereklidir.</value>
+  </data>
+  <data name="ProviderEnterApiKeyFirst" xml:space="preserve">
+    <value>Saklamadan önce bir API anahtarı girin.</value>
+  </data>
+  <data name="ProviderEnterDeviceCode" xml:space="preserve">
+    <value>Cihaz kodunu tarayıcıda girin ve buraya dönün.</value>
+  </data>
+  <data name="ProviderFieldLabel" xml:space="preserve">
+    <value>Sağlayıcı</value>
+  </data>
+  <data name="ProviderInteractiveUnavailableBuild" xml:space="preserve">
+    <value>Etkileşimli kimlik doğrulama bu derlemede kullanılamıyor.</value>
+  </data>
+  <data name="ProviderInvalidResponse" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı desteklenmeyen veya geçersiz bir yanıt döndürdü.</value>
+  </data>
+  <data name="ProviderKeyStored" xml:space="preserve">
+    <value>API anahtarı {store} içinde saklandı ve bu sağlayıcı için seçildi.</value>
+  </data>
+  <data name="ProviderLastModelsLabel" xml:space="preserve">
+    <value>Son keşfedilen modeller</value>
+  </data>
+  <data name="ProviderLimitReached" xml:space="preserve">
+    <value>Asura daha fazla yapay zeka sağlayıcısı ekleyemiyor. Kullanmadığınız birini silip yenisini ekleyin.</value>
+  </data>
+  <data name="ProviderLoadingModels" xml:space="preserve">
+    <value>Sağlayıcının model listesi yükleniyor…</value>
+  </data>
+  <data name="ProviderMalformedResponse" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı Asura'nın okuyamadığı bir yanıt döndürdü ({site}).</value>
+  </data>
+  <data name="ProviderMissingCredential" xml:space="preserve">
+    <value>Eksik kimlik bilgisi</value>
+  </data>
+  <data name="ProviderModelUnavailable" xml:space="preserve">
+    <value>Yapılandırılan yapay zeka modeli kullanılamıyor.</value>
+  </data>
+  <data name="ProviderModelsNotLoaded" xml:space="preserve">
+    <value>Bu sağlayıcıdan modeller yüklenemedi.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>Sağlayıcı adı gereklidir.</value>
+  </data>
+  <data name="ProviderNameWatermark" xml:space="preserve">
+    <value>Üretim OpenAI</value>
+  </data>
+  <data name="ProviderNewApiKeyLabel" xml:space="preserve">
+    <value>Yeni API anahtarı</value>
+  </data>
+  <data name="ProviderNewApiKeyName" xml:space="preserve">
+    <value>Yeni sağlayıcı API anahtarı</value>
+  </data>
+  <data name="ProviderNewTitle" xml:space="preserve">
+    <value>Yeni yapay zeka sağlayıcısı</value>
+  </data>
+  <data name="ProviderNoAuthenticationNotAllowed" xml:space="preserve">
+    <value>Yalnızca bu bilgisayarda çalışan OpenAI uyumlu bir sağlayıcı kimlik doğrulaması olmadan çalışabilir. Bir kimlik doğrulama yöntemi seçin.</value>
+  </data>
+  <data name="ProviderNoImageInput" xml:space="preserve">
+    <value>Seçilen yapay zeka sağlayıcısı görsel girişini desteklemiyor.</value>
+  </data>
+  <data name="ProviderNoLongerExists" xml:space="preserve">
+    <value>Bu yapay zeka sağlayıcısı artık mevcut değil.</value>
+  </data>
+  <data name="ProviderNotSupported" xml:space="preserve">
+    <value>Asura bu yapay zeka sağlayıcısını henüz desteklemiyor, bu yüzden kaydedemez veya test edemezsiniz.</value>
+  </data>
+  <data name="ProviderOAuthExchangeRejected" xml:space="preserve">
+    <value>OpenAI, OAuth belirteç değişimini reddetti. Kimlik doğrulamayı yeniden başlatın.</value>
+  </data>
+  <data name="ProviderOAuthExchangeUnavailable" xml:space="preserve">
+    <value>OpenAI'ın OAuth belirteç değişimi geçici olarak kullanılamıyor.</value>
+  </data>
+  <data name="ProviderOAuthInvalidExpiry" xml:space="preserve">
+    <value>OpenAI'ın OAuth yanıtı geçersiz bir belirteç geçerlilik süresi içeriyordu.</value>
+  </data>
+  <data name="ProviderOAuthInvalidResponse" xml:space="preserve">
+    <value>OpenAI geçersiz bir OAuth belirteç yanıtı döndürdü.</value>
+  </data>
+  <data name="ProviderOAuthMissingAccessToken" xml:space="preserve">
+    <value>OpenAI'ın OAuth yanıtı geçerli bir erişim belirteci içermiyordu.</value>
+  </data>
+  <data name="ProviderOAuthMissingRefreshToken" xml:space="preserve">
+    <value>OpenAI'ın OAuth yanıtı bir yenileme belirteci içermiyordu.</value>
+  </data>
+  <data name="ProviderOAuthPageComplete" xml:space="preserve">
+    <value>Kimlik doğrulama tamamlandı. Asura'ya dönün.</value>
+  </data>
+  <data name="ProviderOAuthPageFailed" xml:space="preserve">
+    <value>{reason} Asura'ya dönün.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingAccessToken" xml:space="preserve">
+    <value>OpenAI'ın OAuth yanıtı geçerli bir erişim belirteci içermiyordu.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingRefreshToken" xml:space="preserve">
+    <value>OpenAI'ın OAuth yanıtı bir yenileme belirteci içermiyordu.</value>
+  </data>
+  <data name="ProviderOAuthSessionStored" xml:space="preserve">
+    <value>OAuth oturumu {store} içinde saklandı.</value>
+  </data>
+  <data name="ProviderOAuthStoreFailed" xml:space="preserve">
+    <value>Asura, OAuth oturumunu {store} içinde saklayamadı. Kilidinin açık olduğundan emin olup yeniden deneyin.</value>
+  </data>
+  <data name="ProviderProfileDisabledNotSelected" xml:space="preserve">
+    <value>Bu yapay zeka sağlayıcısı profili devre dışı ve seçilmeyecek.</value>
+  </data>
+  <data name="ProviderProtocolNotImplemented" xml:space="preserve">
+    <value>Bu yapay zeka sağlayıcısı protokolü uygulanmamış ve seçilmeyecek.</value>
+  </data>
+  <data name="ProviderQuotaExceeded" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı hesabında kullanılabilir kota yok.</value>
+  </data>
+  <data name="ProviderRateLimited" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı isteği geçici olarak hız sınırına tabi tuttu.</value>
+  </data>
+  <data name="ProviderReadyDetail" xml:space="preserve">
+    <value>Hazır.</value>
+  </data>
+  <data name="ProviderReadyToAuthenticate" xml:space="preserve">
+    <value>Etkileşimli kimlik doğrulamayı başlatmaya hazır.</value>
+  </data>
+  <data name="ProviderRejectedWithCode" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı isteği reddetti ({code}).</value>
+  </data>
+  <data name="ProviderRequestCanceled" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı isteği iptal edildi.</value>
+  </data>
+  <data name="ProviderRequestRejected" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı isteği reddetti.</value>
+  </data>
+  <data name="ProviderRequestTimedOut" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı isteği zaman aşımına uğradı.</value>
+  </data>
+  <data name="ProviderRequestTooLarge" xml:space="preserve">
+    <value>Konuşma ve ekler gönderilemeyecek kadar büyük. Yeni bir sohbet başlatın veya daha küçük ekler kullanın.</value>
+  </data>
+  <data name="ProviderResponseTooLarge" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı yanıtı güvenlik sınırını aştı.</value>
+  </data>
+  <data name="ProviderSaveButton" xml:space="preserve">
+    <value>Sağlayıcıyı kaydet</value>
+  </data>
+  <data name="ProviderSaveRefused" xml:space="preserve">
+    <value>Asura, sağlayıcıyı bu ayarlarla kaydedemiyor. Her değeri kontrol edip yeniden deneyin.</value>
+  </data>
+  <data name="ProviderSecretKindApiKey" xml:space="preserve">
+    <value>API anahtarı</value>
+  </data>
+  <data name="ProviderSelectedProfileUnavailable" xml:space="preserve">
+    <value>Seçilen yapay zeka sağlayıcısı profili kullanılamıyor.</value>
+  </data>
+  <data name="ProviderSignInPageFailed" xml:space="preserve">
+    <value>Oturum açma sayfası açılamadı. Yeniden deneyin.</value>
+  </data>
+  <data name="ProviderSignInSessionStored" xml:space="preserve">
+    <value>Bağlanıldı. Oturum açma bilgileri {store} içinde saklandı.</value>
+  </data>
+  <data name="ProviderSignInStartFailed" xml:space="preserve">
+    <value>Asura oturum açmayı başlatamadı. Yeniden deneyin.</value>
+  </data>
+  <data name="ProviderStartingAuthentication" xml:space="preserve">
+    <value>Kimlik doğrulama başlatılıyor…</value>
+  </data>
+  <data name="ProviderStoreApiKeyButton" xml:space="preserve">
+    <value>API anahtarını sakla</value>
+  </data>
+  <data name="ProviderStoreApiKeyName" xml:space="preserve">
+    <value>API anahtarını {store} içinde sakla</value>
+  </data>
+  <data name="ProviderStoreApiKeyNote" xml:space="preserve">
+    <value>Sakla, Test et veya Kaydet düğmeleri girilen anahtarı {store} içine yazar ve burada seçer. İptal etseniz bile saklanan anahtar {store} içinde kalır; mevcut anahtarların üzerine yazılmaz.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeSaving" xml:space="preserve">
+    <value>Sağlayıcıyı kaydetmeden önce girilen API anahtarını saklayın.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeTesting" xml:space="preserve">
+    <value>Test etmeden önce API anahtarını {store} içinde saklayın.</value>
+  </data>
+  <data name="ProviderStoreKeyCanceled" xml:space="preserve">
+    <value>API anahtarını saklama iptal edildi.</value>
+  </data>
+  <data name="ProviderStoreKeyFailed" xml:space="preserve">
+    <value>Asura API anahtarını saklayamadı. Bir sağlayıcı adı ve anahtar girip yeniden deneyin.</value>
+  </data>
+  <data name="ProviderStoreKeyFailedLocked" xml:space="preserve">
+    <value>Asura API anahtarını saklayamadı. {store} kilidinin açık olduğundan emin olup yeniden deneyin.</value>
+  </data>
+  <data name="ProviderTestButton" xml:space="preserve">
+    <value>Test et</value>
+  </data>
+  <data name="ProviderTestCanceledDetail" xml:space="preserve">
+    <value>Sağlayıcı testi iptal edildi.</value>
+  </data>
+  <data name="ProviderTestCanceledStatus" xml:space="preserve">
+    <value>Test iptal edildi</value>
+  </data>
+  <data name="ProviderTestCannotStart" xml:space="preserve">
+    <value>Asura, sağlayıcıyı bu ayarlarla test edemiyor. Uç noktayı ve kimlik doğrulamayı kontrol edip yeniden test edin.</value>
+  </data>
+  <data name="ProviderTestDetailInitial" xml:space="preserve">
+    <value>Testler, sağlayıcının model listesini yüklemek için kayıtlı kimlik bilgisini kullanır.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Test başarısız</value>
+  </data>
+  <data name="ProviderTestUnfinished" xml:space="preserve">
+    <value>Asura yapay zeka sağlayıcısını test etmeyi tamamlayamadı. Yeniden deneyin.</value>
+  </data>
+  <data name="ProviderTesting" xml:space="preserve">
+    <value>Sağlayıcı test ediliyor</value>
+  </data>
+  <data name="ProviderUnavailable" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı kullanılamıyor.</value>
+  </data>
+  <data name="ProviderUnavailableName" xml:space="preserve">
+    <value>Sağlayıcı kullanılamıyor</value>
+  </data>
+  <data name="ProviderUnavailableSend" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı kullanılamıyor. Model seçiciden etkin bir sağlayıcı seçip yeniden gönderin.</value>
+  </data>
+  <data name="ProviderUnavailableStatus" xml:space="preserve">
+    <value>Sağlayıcı kullanılamıyor</value>
+  </data>
+  <data name="ProviderUnavailableWithCode" xml:space="preserve">
+    <value>Yapay zeka sağlayıcısı kullanılamıyor ({code}). Mesajı yeniden gönderin.</value>
+  </data>
+  <data name="ProviderUnreachable" xml:space="preserve">
+    <value>Asura yapay zeka sağlayıcısına ulaşamadı. Ağ bağlantısını kontrol edip yeniden gönderin.</value>
+  </data>
+  <data name="ProviderUnsupportedResponsePart" xml:space="preserve">
+    <value>{kind, select, output {Yapay zeka sağlayıcısı Asura’nın henüz okuyamadığı bir çıktı türü gönderdi (“{identifier}”). Asura’yı güncelleyin veya başka bir model seçin.} stop {Yapay zeka sağlayıcısı Asura’nın henüz okuyamadığı bir erken durdurma nedeni gönderdi (“{identifier}”). Asura’yı güncelleyin veya başka bir model seçin.} other {Yapay zeka sağlayıcısı Asura’nın henüz okuyamadığı bir yanıt gönderdi (“{identifier}”). Asura’yı güncelleyin veya başka bir model seçin.}}</value>
+  </data>
+  <data name="ProviderUsesProtocol" xml:space="preserve">
+    <value>{protocol} kullanır.</value>
+  </data>
+  <data name="ProvidersUnavailable" xml:space="preserve">
+    <value>Yapay zeka sağlayıcıları Asura’nın bu sürümünde kullanılamıyor.</value>
+  </data>
+  <data name="ProvisionalThought" xml:space="preserve">
+    <value>Düşündü</value>
+  </data>
+  <data name="QuestionAnswerBoxName" xml:space="preserve">
+    <value>Yapay zeka ajanı sorusunu yanıtla</value>
+  </data>
+  <data name="QuestionAnswerInvalid" xml:space="preserve">
+    <value>Parolalar, belirteçler, özel anahtarlar veya diğer kimlik bilgileri içermeyen, yazdırılabilir tek satırlık bir yanıt girin.</value>
+  </data>
+  <data name="QuestionAnswerLabel" xml:space="preserve">
+    <value>Yanıtınız</value>
+  </data>
+  <data name="QuestionCardHeading" xml:space="preserve">
+    <value>Girdi gerekiyor</value>
+  </data>
+  <data name="QuestionCardName" xml:space="preserve">
+    <value>Yapay zeka ajanı sorusu · {question} · bitiş: {time}</value>
+  </data>
+  <data name="QuestionExpires" xml:space="preserve">
+    <value>Bitiş · {time}</value>
+  </data>
+  <data name="QuestionLabel" xml:space="preserve">
+    <value>Soru</value>
+  </data>
+  <data name="QuestionSendButton" xml:space="preserve">
+    <value>Yanıtı gönder</value>
+  </data>
+  <data name="QuestionSendName" xml:space="preserve">
+    <value>Yapay zeka ajanına yanıt gönder</value>
+  </data>
+  <data name="QuestionSkipButton" xml:space="preserve">
+    <value>Atla</value>
+  </data>
+  <data name="QuestionSkipHelp" xml:space="preserve">
+    <value>Yanıtlamadan devam et</value>
+  </data>
+  <data name="QuestionSkipName" xml:space="preserve">
+    <value>Yapay zeka ajanı sorusunu atla</value>
+  </data>
+  <data name="QueueBlockedBySecrets" xml:space="preserve">
+    <value>Kuyruğa almak için mesajdaki gizli bilgileri kilitleyip Ham gizli bilgileri gönder seçeneğini kapatın veya göndermeden önce ajanın bitirmesini bekleyin.</value>
+  </data>
+  <data name="QueueMessageButton" xml:space="preserve">
+    <value>Mesajı kuyruğa al</value>
+  </data>
+  <data name="QueueMessageName" xml:space="preserve">
+    <value>Yapay zeka ajanı için bir mesajı kuyruğa al</value>
+  </data>
+  <data name="QueuedFollowUps" xml:space="preserve">
+    <value>{count, plural, one {# takip mesajı kuyrukta} other {# takip mesajı kuyrukta}}</value>
+  </data>
+  <data name="QueuedMessageDeleteName" xml:space="preserve">
+    <value>Kuyruktaki ajan mesajını sil</value>
+  </data>
+  <data name="QueuedMessageDeleteTooltip" xml:space="preserve">
+    <value>Kuyruktaki mesajı sil</value>
+  </data>
+  <data name="QueuedMessageDragName" xml:space="preserve">
+    <value>Yeniden sıralamak için kuyruktaki ajan mesajını sürükleyin</value>
+  </data>
+  <data name="QueuedMessageDragTooltip" xml:space="preserve">
+    <value>Yeniden sıralamak için sürükleyin</value>
+  </data>
+  <data name="QueuedMessageEditMenu" xml:space="preserve">
+    <value>Mesajı düzenle</value>
+  </data>
+  <data name="QueuedMessageEditName" xml:space="preserve">
+    <value>Kuyruktaki ajan mesajını düzenle</value>
+  </data>
+  <data name="QueuedMessageOptionsName" xml:space="preserve">
+    <value>Kuyruktaki ajan mesajı seçenekleri</value>
+  </data>
+  <data name="QueuedMessageOptionsTooltip" xml:space="preserve">
+    <value>Kuyruktaki mesaj seçenekleri</value>
+  </data>
+  <data name="QueuedMessageSendNextName" xml:space="preserve">
+    <value>Kuyruktaki bu mesajı bir sonraki güvenli sınırda gönder</value>
+  </data>
+  <data name="QueuedNextLabel" xml:space="preserve">
+    <value>Sonraki</value>
+  </data>
+  <data name="QueuedSteerLabel" xml:space="preserve">
+    <value>Yönlendir</value>
+  </data>
+  <data name="ReasonedEffort" xml:space="preserve">
+    <value>Akıl yürütüldü · {effort}</value>
+  </data>
+  <data name="ReasonedTokens" xml:space="preserve">
+    <value>Akıl yürütüldü · {tokens} token</value>
+  </data>
+  <data name="ReasoningEffortAutomatic" xml:space="preserve">
+    <value>Otomatik</value>
+  </data>
+  <data name="ReasoningEffortExtraHigh" xml:space="preserve">
+    <value>Çok yüksek</value>
+  </data>
+  <data name="ReasoningEffortHigh" xml:space="preserve">
+    <value>Yüksek</value>
+  </data>
+  <data name="ReasoningEffortLow" xml:space="preserve">
+    <value>Düşük</value>
+  </data>
+  <data name="ReasoningEffortMax" xml:space="preserve">
+    <value>Maksimum</value>
+  </data>
+  <data name="ReasoningEffortMedium" xml:space="preserve">
+    <value>Orta</value>
+  </data>
+  <data name="ReasoningEffortMinimal" xml:space="preserve">
+    <value>Minimum</value>
+  </data>
+  <data name="ReasoningEffortName" xml:space="preserve">
+    <value>Yapay zeka akıl yürütme düzeyi</value>
+  </data>
+  <data name="ReasoningEffortOptionExtraHigh" xml:space="preserve">
+    <value>Çok yüksek</value>
+  </data>
+  <data name="ReasoningEffortTooltip" xml:space="preserve">
+    <value>Akıl yürütme düzeyi</value>
+  </data>
+  <data name="ReasoningInProgressName" xml:space="preserve">
+    <value>Akıl yürütme sürüyor</value>
+  </data>
+  <data name="ReasoningInProgressSummaryName" xml:space="preserve">
+    <value>Yapay zeka akıl yürütme özeti hazırlanıyor</value>
+  </data>
+  <data name="ReasoningInProgressToggleName" xml:space="preserve">
+    <value>Devam eden akıl yürütmeyi göster veya gizle</value>
+  </data>
+  <data name="ReasoningOff" xml:space="preserve">
+    <value>Akıl yürütme kapalı</value>
+  </data>
+  <data name="ReasoningRequested" xml:space="preserve">
+    <value>{effort, select, automatic {Otomatik akıl yürütme istendi} minimal {Minimum akıl yürütme istendi} low {Düşük akıl yürütme istendi} medium {Orta düzeyde akıl yürütme istendi} high {Yüksek akıl yürütme istendi} extraHigh {Çok yüksek akıl yürütme istendi} max {Maksimum akıl yürütme istendi} other {Akıl yürütme istendi}}</value>
+  </data>
+  <data name="ReasoningRequestedReported" xml:space="preserve">
+    <value>{effort, select, automatic {Otomatik akıl yürütme istendi} minimal {Minimum akıl yürütme istendi} low {Düşük akıl yürütme istendi} medium {Orta düzeyde akıl yürütme istendi} high {Yüksek akıl yürütme istendi} extraHigh {Çok yüksek akıl yürütme istendi} max {Maksimum akıl yürütme istendi} other {Akıl yürütme istendi}} · sağlayıcı {tokens} akıl yürütme token'ı bildirdi</value>
+  </data>
+  <data name="ReasoningStatusName" xml:space="preserve">
+    <value>Akıl yürütme durumu</value>
+  </data>
+  <data name="ReasoningSummaryName" xml:space="preserve">
+    <value>Yapay zeka akıl yürütme özeti</value>
+  </data>
+  <data name="ReasoningSummaryToggleName" xml:space="preserve">
+    <value>Yapay zeka akıl yürütme özetini göster veya gizle</value>
+  </data>
+  <data name="ReasoningTitle" xml:space="preserve">
+    <value>Akıl yürütme</value>
+  </data>
+  <data name="RefreshModelsTooltip" xml:space="preserve">
+    <value>Modelleri sağlayıcıdan yenile</value>
+  </data>
+  <data name="RemoveAttachedFileName" xml:space="preserve">
+    <value>Ekli {file} dosyasını kaldır</value>
+  </data>
+  <data name="RemoveAttachedImageName" xml:space="preserve">
+    <value>Ekli {file} görselini kaldır</value>
+  </data>
+  <data name="RemoveFileTooltip" xml:space="preserve">
+    <value>Dosyayı kaldır</value>
+  </data>
+  <data name="RemoveImageTooltip" xml:space="preserve">
+    <value>Görseli kaldır</value>
+  </data>
+  <data name="ResizeFloatingPanelHeightName" xml:space="preserve">
+    <value>Kayan ajan panelinin yüksekliğini yeniden boyutlandır</value>
+  </data>
+  <data name="ResizePanelHeightTooltip" xml:space="preserve">
+    <value>Yüksekliği yeniden boyutlandır</value>
+  </data>
+  <data name="ResizePanelName" xml:space="preserve">
+    <value>Ajan panelini yeniden boyutlandır</value>
+  </data>
+  <data name="ResizePanelTooltip" xml:space="preserve">
+    <value>Yeniden boyutlandır</value>
+  </data>
+  <data name="ResponseInProgressName" xml:space="preserve">
+    <value>Yapay zeka yanıtı sürüyor</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# sonuç} other {# sonuç}}</value>
+  </data>
+  <data name="RevealHiddenContentName" xml:space="preserve">
+    <value>Gizli içeriği göster: {reference}</value>
+  </data>
+  <data name="RiskDestructive" xml:space="preserve">
+    <value>Veri silebilir</value>
+  </data>
+  <data name="RiskMutation" xml:space="preserve">
+    <value>Değişiklik yapar</value>
+  </data>
+  <data name="RiskObservation" xml:space="preserve">
+    <value>Salt okunur</value>
+  </data>
+  <data name="RiskPrivileged" xml:space="preserve">
+    <value>Yükseltilmiş erişim gerektirir</value>
+  </data>
+  <data name="RiskRoutine" xml:space="preserve">
+    <value>Rutin</value>
+  </data>
+  <data name="RuntimeActionApprovedOnce" xml:space="preserve">
+    <value>Tam olarak bu eylem bir kez onaylandı.</value>
+  </data>
+  <data name="RuntimeActionDenied" xml:space="preserve">
+    <value>Tam olarak bu eylem reddedildi.</value>
+  </data>
+  <data name="RuntimeActionDeniedReturning" xml:space="preserve">
+    <value>Eylem reddedildi; sonuç sağlayıcıya döndürülüyor…</value>
+  </data>
+  <data name="RuntimeActionStillNeedsApproval" xml:space="preserve">
+    <value>Eylem hâlâ onay gerektiriyor.</value>
+  </data>
+  <data name="RuntimeAlreadyClearing" xml:space="preserve">
+    <value>Ajan çalıştırması zaten temizleniyor.</value>
+  </data>
+  <data name="RuntimeAnswerAccepted" xml:space="preserve">
+    <value>Yanıt kabul edildi; ajan devam ediyor.</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedChecking" xml:space="preserve">
+    <value>Yanıt kabul edildi; çalıştırma hedefi kontrol ediliyor…</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedReturning" xml:space="preserve">
+    <value>Yanıt kabul edildi; sağlayıcıya döndürülüyor…</value>
+  </data>
+  <data name="RuntimeApplyingQueuedSteering" xml:space="preserve">
+    <value>Kuyruktaki yönlendirme uygulanıyor…</value>
+  </data>
+  <data name="RuntimeApplyingSteering" xml:space="preserve">
+    <value>Yönlendirme uygulanıyor…</value>
+  </data>
+  <data name="RuntimeApprovalAcceptedPreparing" xml:space="preserve">
+    <value>Onay kabul edildi; tam eylem hazırlanıyor…</value>
+  </data>
+  <data name="RuntimeApprovalCanceled" xml:space="preserve">
+    <value>Onay kararı iptal edildi.</value>
+  </data>
+  <data name="RuntimeApprovalCouldNotApply" xml:space="preserve">
+    <value>Onay uygulanamadı.</value>
+  </data>
+  <data name="RuntimeApprovalExpiredPreparing" xml:space="preserve">
+    <value>Onayın süresi doldu; yeni bir istek hazırlanıyor…</value>
+  </data>
+  <data name="RuntimeApprovalInProgress" xml:space="preserve">
+    <value>Bir onay kararı zaten uygulanıyor.</value>
+  </data>
+  <data name="RuntimeApprovalModeRetry" xml:space="preserve">
+    <value>Onay modu değişikliği doğrulanamadı. Yeniden deneyin.</value>
+  </data>
+  <data name="RuntimeApprovalNotApplied" xml:space="preserve">
+    <value>Onay uygulanamadı.</value>
+  </data>
+  <data name="RuntimeApprovalNotPending" xml:space="preserve">
+    <value>Bu onay artık beklemede değil.</value>
+  </data>
+  <data name="RuntimeApprovalServiceUnavailable" xml:space="preserve">
+    <value>Onay hizmeti geçici olarak kullanılamıyor.</value>
+  </data>
+  <data name="RuntimeAuditOutcomeUnresolved" xml:space="preserve">
+    <value>Eylem tamamlanmış olabilir, ancak denetim sonucu çözümlenemedi. Çalıştırma karantinaya alındı ve yeniden kullanılmadan önce temizlenmelidir.</value>
+  </data>
+  <data name="RuntimeCancelAlreadyRequested" xml:space="preserve">
+    <value>Bu ajan eylemi için zaten iptal istendi.</value>
+  </data>
+  <data name="RuntimeCancelRequested" xml:space="preserve">
+    <value>Bu ajan eylemi için iptal istendi.</value>
+  </data>
+  <data name="RuntimeCancelingAction" xml:space="preserve">
+    <value>Bu eylem iptal ediliyor…</value>
+  </data>
+  <data name="RuntimeCapabilityAllowedContinuing" xml:space="preserve">
+    <value>Bu çalıştırma için izin verildi. Her eylem için yine de önce sorulacak. Devam ediliyor…</value>
+  </data>
+  <data name="RuntimeCapabilityArtifactTransfer" xml:space="preserve">
+    <value>Yapıt aktarımları</value>
+  </data>
+  <data name="RuntimeCapabilityAskGranted" xml:space="preserve">
+    <value>Bu yetenek artık bu çalıştırma için standart eylem başına onay kullanıyor.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditNotPersisted" xml:space="preserve">
+    <value>Yetenek isteği denetim kaydı kaydedilemedi.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditUnconfirmed" xml:space="preserve">
+    <value>Yetenek kararı denetim kaydı doğrulanamadı.</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseRead" xml:space="preserve">
+    <value>Veritabanı okuma</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseWrite" xml:space="preserve">
+    <value>Veritabanı değişiklikleri</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionChecking" xml:space="preserve">
+    <value>Yetenek kararı kabul edildi; çalıştırma hedefi ve ilke denetleniyor…</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionDiscarded" xml:space="preserve">
+    <value>Çalıştırma hedefi değişti; yetenek kararı yok sayıldı.</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionInProgress" xml:space="preserve">
+    <value>Bu yetenek isteğine ilişkin bir karar zaten uygulanıyor.</value>
+  </data>
+  <data name="RuntimeCapabilityDocker" xml:space="preserve">
+    <value>Docker kontrolü</value>
+  </data>
+  <data name="RuntimeCapabilityDockerData" xml:space="preserve">
+    <value>Docker incelemesi</value>
+  </data>
+  <data name="RuntimeCapabilityEditFiles" xml:space="preserve">
+    <value>Dosya değişiklikleri</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredBeforeDecision" xml:space="preserve">
+    <value>Karar kabul edilmeden önce bu yetenek isteğinin süresi doldu.</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredReturning" xml:space="preserve">
+    <value>Yetenek isteğinin süresi doldu; bu sonuç sağlayıcıya döndürülüyor…</value>
+  </data>
+  <data name="RuntimeCapabilityGit" xml:space="preserve">
+    <value>Git değişiklikleri</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffContinuing" xml:space="preserve">
+    <value>Yetenek kapalı tutuldu; sağlayıcı turuna devam ediliyor…</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffReturning" xml:space="preserve">
+    <value>Yetenek kapalı tutuldu; bu sonuç sağlayıcıya döndürülüyor…</value>
+  </data>
+  <data name="RuntimeCapabilityNoLongerAvailable" xml:space="preserve">
+    <value>Bu yetenek artık bu çalıştırma için kullanılabilir değil.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChanged" xml:space="preserve">
+    <value>Karar uygulanamadan çalıştırma ilkesi değişti.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChangedDiscarded" xml:space="preserve">
+    <value>Çalıştırma ilkesi değişti; yetenek kararı yok sayıldı.</value>
+  </data>
+  <data name="RuntimeCapabilityProcessData" xml:space="preserve">
+    <value>İşlem incelemesi</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantined" xml:space="preserve">
+    <value>Yetenek ilkesi güncellemesi erişimi kapatarak başarısız oldu. Çalıştırma karantinaya alındı ve yetkisi iptal edildi.</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantinedClear" xml:space="preserve">
+    <value>Yetenek ilkesi güncellemesi erişimi kapatarak başarısız oldu. Devam etmeden önce karantinadaki çalıştırmayı temizleyin.</value>
+  </data>
+  <data name="RuntimeCapabilityReadFiles" xml:space="preserve">
+    <value>Dosya okuma</value>
+  </data>
+  <data name="RuntimeCapabilityRemainsOff" xml:space="preserve">
+    <value>Yetenek kapalı kalmaya devam ediyor.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestCanceled" xml:space="preserve">
+    <value>Yetenek isteği iptal edildi.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestExpired" xml:space="preserve">
+    <value>Bu yetenek isteğinin süresi doldu.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestNotPending" xml:space="preserve">
+    <value>Bu yetenek isteği artık beklemede değil.</value>
+  </data>
+  <data name="RuntimeCapabilityRunCommands" xml:space="preserve">
+    <value>Terminal komutları</value>
+  </data>
+  <data name="RuntimeCapabilitySearch" xml:space="preserve">
+    <value>Çalışma alanı araması</value>
+  </data>
+  <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
+    <value>Yetenek bu çalıştırma için Sor olarak ayarlandı; sonraki eylemler yine onay gerektirir.</value>
+  </data>
+  <data name="RuntimeCapabilitySystemData" xml:space="preserve">
+    <value>Sistem istatistikleri</value>
+  </data>
+  <data name="RuntimeCapabilityTargetChanged" xml:space="preserve">
+    <value>Karar uygulanamadan çalıştırma hedefi değişti.</value>
+  </data>
+  <data name="RuntimeCapabilityTerminalRead" xml:space="preserve">
+    <value>Terminal okuma</value>
+  </data>
+  <data name="RuntimeCapabilityUnavailableDiscarded" xml:space="preserve">
+    <value>Yetenek artık kullanılabilir değil; karar yok sayıldı.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateFailedClosed" xml:space="preserve">
+    <value>Yetenek güncellemesi erişimi kapatarak başarısız oldu; çalıştırma durduruldu.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateUnconfirmed" xml:space="preserve">
+    <value>Yetenek ilkesi güncellemesi doğrulanamadı.</value>
+  </data>
+  <data name="RuntimeCapabilityWebFetch" xml:space="preserve">
+    <value>Web erişimi</value>
+  </data>
+  <data name="RuntimeChooseProvider" xml:space="preserve">
+    <value>Etkin bir yapay zekâ sağlayıcı profili seçin.</value>
+  </data>
+  <data name="RuntimeChooseProviderAndTerminal" xml:space="preserve">
+    <value>Bir yapay zekâ sağlayıcısı ve etkin bir terminal seçin.</value>
+  </data>
+  <data name="RuntimeClearBeforePolicyChange" xml:space="preserve">
+    <value>Güvenilen ilkesini değiştirmeden önce mevcut çalıştırmayı temizleyin.</value>
+  </data>
+  <data name="RuntimeClearBeforeScopeChange" xml:space="preserve">
+    <value>Panel kapsamını değiştirmeden önce mevcut çalıştırmayı temizleyin.</value>
+  </data>
+  <data name="RuntimeClearExternalRunFirst" xml:space="preserve">
+    <value>Dahili ajanı başlatmadan önce harici MCP çalıştırmasını temizleyin.</value>
+  </data>
+  <data name="RuntimeClearFailedRunFirst" xml:space="preserve">
+    <value>Başka bir çalıştırma başlatmadan önce başarısız çalıştırmayı temizleyin.</value>
+  </data>
+  <data name="RuntimeCompactingStatus" xml:space="preserve">
+    <value>Sohbet sıkıştırılıyor…</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestReasonRetry" xml:space="preserve">
+    <value>Bir sonraki sağlayıcı isteğinden önce sohbet sıkıştırılamadı. {reason} Tekrar deneyin.</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestRetry" xml:space="preserve">
+    <value>Bir sonraki sağlayıcı isteğinden önce sohbet sıkıştırılamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="RuntimeCompactionCanceledUnchanged" xml:space="preserve">
+    <value>Sıkıştırma iptal edildi. Sohbetiniz değiştirilmedi.</value>
+  </data>
+  <data name="RuntimeCompactionCompleted" xml:space="preserve">
+    <value>Bağlam sıkıştırıldı. Sohbet geçmişiniz korundu.</value>
+  </data>
+  <data name="RuntimeCompactionFailedReasonUnchanged" xml:space="preserve">
+    <value>Sohbet sıkıştırılamadı. {reason} Sohbetiniz değiştirilmedi.</value>
+  </data>
+  <data name="RuntimeCompactionFailedTryAgain" xml:space="preserve">
+    <value>Sohbet sıkıştırılamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="RuntimeCompactionFailedUnchanged" xml:space="preserve">
+    <value>Sohbet sıkıştırılamadı. Sohbetiniz değiştirilmedi.</value>
+  </data>
+  <data name="RuntimeCompactionNeedsIdle" xml:space="preserve">
+    <value>Sıkıştırma için özetlenecek geçmişe sahip boşta bir sohbet gerekir.</value>
+  </data>
+  <data name="RuntimeCompactionSaveFailed" xml:space="preserve">
+    <value>Bağlam sıkıştırıldı ancak güncellenen sohbet kaydedilemedi.</value>
+  </data>
+  <data name="RuntimeCompactionToFitReasonStartNew" xml:space="preserve">
+    <value>Sohbet modele sığacak şekilde sıkıştırılamadı. {reason} Yeni bir sohbet başlatın.</value>
+  </data>
+  <data name="RuntimeCompactionToFitStartNew" xml:space="preserve">
+    <value>Sohbet modele sığacak şekilde sıkıştırılamadı. Yeni bir sohbet başlatın.</value>
+  </data>
+  <data name="RuntimeContextOverflowCompacting" xml:space="preserve">
+    <value>Sohbet, modelin bağlam sınırını aştı. Eski mesajlar sıkıştırılıyor…</value>
+  </data>
+  <data name="RuntimeContextTerminalConnections" xml:space="preserve">
+    <value>{count, plural, one {# terminal bağlantısı} other {# terminal bağlantısı}}</value>
+  </data>
+  <data name="RuntimeContextUnavailableRetry" xml:space="preserve">
+    <value>Seçili çalışma alanı bağlamı geçici olarak kullanılamıyor. Tekrar deneyin.</value>
+  </data>
+  <data name="RuntimeContextWorkingDirectories" xml:space="preserve">
+    <value>{count, plural, one {# çalışma dizini} other {# çalışma dizini}}</value>
+  </data>
+  <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
+    <value>Ajan sohbeti farklı bir çalışma alanına ait.</value>
+  </data>
+  <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
+    <value>Bozuk sohbet</value>
+  </data>
+  <data name="RuntimeConversationTitleCorruptMetadata" xml:space="preserve">
+    <value>Bozuk sohbet üst verisi</value>
+  </data>
+  <data name="RuntimeConversationTitleImage" xml:space="preserve">
+    <value>Görselli sohbet</value>
+  </data>
+  <data name="RuntimeConversationTitleUnavailable" xml:space="preserve">
+    <value>Kullanılamayan sohbet</value>
+  </data>
+  <data name="RuntimeConversationTitleUntitled" xml:space="preserve">
+    <value>Adsız sohbet</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevocationUnconfirmed" xml:space="preserve">
+    <value>Masaüstü otomasyonu dahili bir hata verdi. Çalıştırma durduruldu ancak ajan yetkisinin iptali doğrulanamadı.</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevoked" xml:space="preserve">
+    <value>Masaüstü otomasyonu dahili bir hata verdi. Çalıştırma durduruldu ve yetkisi iptal edildi; devam etmeden önce diğer uygulamayı kontrol edin.</value>
+  </data>
+  <data name="RuntimeDisposed" xml:space="preserve">
+    <value>Ajan çalışma zamanı sonlandırıldı.</value>
+  </data>
+  <data name="RuntimeDisposedAuthorityDiscarded" xml:space="preserve">
+    <value>Ajan çalışma zamanı sonlandırıldı; çalıştırmaya yerel yetki yok sayıldı.</value>
+  </data>
+  <data name="RuntimeExternalActionFinished" xml:space="preserve">
+    <value>Harici MCP eylemi tamamlandı.</value>
+  </data>
+  <data name="RuntimeExternalOutcomeUncertain" xml:space="preserve">
+    <value>Harici bir eylemin sonucu belirsiz. Devam etmeden önce çalışma alanını inceleyin ve çalıştırmayı temizleyin.</value>
+  </data>
+  <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
+    <value>Harici eylem ilkesi yenilenemedi. Eylemi tekrar deneyin.</value>
+  </data>
+  <data name="RuntimeFailureRevocationUnconfirmed" xml:space="preserve">
+    <value>{message} Ajan yetkisinin iptali doğrulanamadı.</value>
+  </data>
+  <data name="RuntimeFollowUpEditTooLarge" xml:space="preserve">
+    <value>Düzenlenen mesaj sınırlı kuyruk boyutunu aşıyor.</value>
+  </data>
+  <data name="RuntimeFollowUpMoved" xml:space="preserve">
+    <value>Kuyruktaki mesaj taşındı.</value>
+  </data>
+  <data name="RuntimeFollowUpNotFound" xml:space="preserve">
+    <value>Kuyruktaki mesaj artık mevcut değil.</value>
+  </data>
+  <data name="RuntimeFollowUpPositionUnavailable" xml:space="preserve">
+    <value>İstenen kuyruk konumu artık kullanılabilir değil.</value>
+  </data>
+  <data name="RuntimeFollowUpQueueFull" xml:space="preserve">
+    <value>Sınırlı takip kuyruğu dolu.</value>
+  </data>
+  <data name="RuntimeFollowUpQueued" xml:space="preserve">
+    <value>Takip mesajı, ajan duracağı zaman çalıştırılacak.</value>
+  </data>
+  <data name="RuntimeFollowUpRemoved" xml:space="preserve">
+    <value>Kuyruktaki mesaj kaldırıldı.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringAhead" xml:space="preserve">
+    <value>Yönlendirme mesajları sıradan takip mesajlarının önünde kalır.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringQueued" xml:space="preserve">
+    <value>Mesaj bir sonraki güvenli ajan sınırında gönderilecek.</value>
+  </data>
+  <data name="RuntimeFollowUpTargetRefreshFailed" xml:space="preserve">
+    <value>Kuyruktaki takip hedefi yenilenemedi ve ajan yetkisinin iptali doğrulanamadı.</value>
+  </data>
+  <data name="RuntimeFollowUpUnavailable" xml:space="preserve">
+    <value>Mesajlar yalnızca denetimli bir tur etkinken kuyruğa eklenebilir.</value>
+  </data>
+  <data name="RuntimeFollowUpUpdated" xml:space="preserve">
+    <value>Kuyruktaki mesaj güncellendi.</value>
+  </data>
+  <data name="RuntimeFullAccessAlreadyOn" xml:space="preserve">
+    <value>Bu çalıştırma için tam erişim zaten etkin.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabled" xml:space="preserve">
+    <value>Bu çalıştırmadaki ajan eylemleri için tam erişim etkinleştirildi.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabledStatus" xml:space="preserve">
+    <value>Bu çalıştırmadaki ajan eylemleri için tam erişim etkin. İstediğiniz zaman devre dışı bırakın veya çalıştırmayı durdurun.</value>
+  </data>
+  <data name="RuntimeFullAccessExpiredRetry" xml:space="preserve">
+    <value>Tam erişimin süresi doldu ancak ilke değişikliği doğrulanamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="RuntimeFullAccessRetry" xml:space="preserve">
+    <value>Tam erişim doğrulanamadı. Modu yeniden değiştirmeyi deneyin.</value>
+  </data>
+  <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
+    <value>Göndermeden önce bu çalışma alanı sohbetinden gizli içerik seçin.</value>
+  </data>
+  <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
+    <value>Seçili gizli içerik kullanılamıyor. {secretStore} kilidini açın veya asılları olmadan gönderin.</value>
+  </data>
+  <data name="RuntimeHiddenOriginalsNotStored" xml:space="preserve">
+    <value>Sohbet gizli içerikle kaydedildi ancak bazı asıllar {secretStore} içinde saklanamadı. Asura yeniden başlatıldıktan sonra kullanılamayacaklar.</value>
+  </data>
+  <data name="RuntimeManifestNotFrozen" xml:space="preserve">
+    <value>Yapılandırılan MCP araç manifesti güvenli şekilde dondurulamadı.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedQuarantined" xml:space="preserve">
+    <value>Çalıştırma sırasında MCP manifesti değişti. MCP oturumu kapatıldı ve çalıştırma temizlenene kadar karantinaya alındı.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedRevocationUnconfirmed" xml:space="preserve">
+    <value>Çalıştırma sırasında MCP manifesti değişti. MCP oturumu kapatıldı ancak ajan yetkisinin iptali doğrulanamadı.</value>
+  </data>
+  <data name="RuntimeNamingConversation" xml:space="preserve">
+    <value>Sohbet adlandırılıyor…</value>
+  </data>
+  <data name="RuntimeNoActionToCancel" xml:space="preserve">
+    <value>İptal edilecek bir ajan eylemi yok.</value>
+  </data>
+  <data name="RuntimeNoLiveRun" xml:space="preserve">
+    <value>Güncellenecek etkin bir çalıştırma yok; oluşturucu seçili modunu bir sonraki isteme uygular.</value>
+  </data>
+  <data name="RuntimeNoRunToStop" xml:space="preserve">
+    <value>Durdurulacak bir ajan çalıştırması yok.</value>
+  </data>
+  <data name="RuntimePanelMembershipChanged" xml:space="preserve">
+    <value>Bu çalıştırmanın kesin panel üyeliği değişti. Devam etmeden önce çalıştırmayı temizleyin.</value>
+  </data>
+  <data name="RuntimePolicyAlreadyChanging" xml:space="preserve">
+    <value>Başka bir ajan ilkesi değişikliği zaten sürüyor.</value>
+  </data>
+  <data name="RuntimePolicyChangeInProgress" xml:space="preserve">
+    <value>Başka bir ajan yaşam döngüsü veya ilke değişikliği zaten sürüyor.</value>
+  </data>
+  <data name="RuntimePolicyProviderMismatch" xml:space="preserve">
+    <value>Güvenilen ajan ilkesi mevcut bir sağlayıcı profili ve modelle eşleşmiyor.</value>
+  </data>
+  <data name="RuntimePreparingFollowUp" xml:space="preserve">
+    <value>Kuyruktaki takip mesajı hazırlanıyor…</value>
+  </data>
+  <data name="RuntimeProviderChangedSendAgain" xml:space="preserve">
+    <value>İstek hazırlanırken yapay zekâ sağlayıcı profili değişti. Tekrar gönderin.</value>
+  </data>
+  <data name="RuntimeProviderMismatch" xml:space="preserve">
+    <value>Çözümlenen yapay zekâ sağlayıcı profili seçili profille eşleşmiyor.</value>
+  </data>
+  <data name="RuntimeProviderNotPrepared" xml:space="preserve">
+    <value>Seçili yapay zekâ sağlayıcısı veya modeli hazırlanamadı. Seçimi kontrol edip tekrar gönderin.</value>
+  </data>
+  <data name="RuntimeProviderRequestFailed" xml:space="preserve">
+    <value>Yanıt tamamlanmadan sağlayıcı isteği başarısız oldu.</value>
+  </data>
+  <data name="RuntimeQuestionCanceled" xml:space="preserve">
+    <value>Ajan sorusu iptal edildi.</value>
+  </data>
+  <data name="RuntimeQuestionExpired" xml:space="preserve">
+    <value>Bu ajan sorusunun süresi doldu.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredBeforeResponse" xml:space="preserve">
+    <value>Yanıt kabul edilmeden önce bu sorunun süresi doldu.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredReturning" xml:space="preserve">
+    <value>Sorunun süresi doldu; bu sonuç sağlayıcıya döndürülüyor…</value>
+  </data>
+  <data name="RuntimeQuestionNotPending" xml:space="preserve">
+    <value>Bu ajan sorusu artık beklemede değil.</value>
+  </data>
+  <data name="RuntimeQuestionResponseDiscarded" xml:space="preserve">
+    <value>Çalıştırma hedefi değişti; yanıt yok sayıldı.</value>
+  </data>
+  <data name="RuntimeQuestionResponseInProgress" xml:space="preserve">
+    <value>Bu ajan sorusuna verilen bir yanıt zaten uygulanıyor.</value>
+  </data>
+  <data name="RuntimeQuestionSkipped" xml:space="preserve">
+    <value>Soru atlandı.</value>
+  </data>
+  <data name="RuntimeQuestionSkippedContinuing" xml:space="preserve">
+    <value>Soru atlandı; sağlayıcı turuna devam ediliyor…</value>
+  </data>
+  <data name="RuntimeQuestionSkippedReturning" xml:space="preserve">
+    <value>Soru atlandı; bu sonuç sağlayıcıya döndürülüyor…</value>
+  </data>
+  <data name="RuntimeQuestionTargetChanged" xml:space="preserve">
+    <value>Yanıt uygulanamadan çalıştırma hedefi değişti.</value>
+  </data>
+  <data name="RuntimeRecentMessagesNotSaved" xml:space="preserve">
+    <value>Son mesajlar kaydedilemedi.</value>
+  </data>
+  <data name="RuntimeResolvingScope" xml:space="preserve">
+    <value>Seçili panel kapsamı çözümleniyor…</value>
+  </data>
+  <data name="RuntimeResumingConversation" xml:space="preserve">
+    <value>Sohbete devam ediliyor…</value>
+  </data>
+  <data name="RuntimeReturningToolResult" xml:space="preserve">
+    <value>Denetimli araç sonucu sağlayıcıya döndürülüyor…</value>
+  </data>
+  <data name="RuntimeReturningToolResults" xml:space="preserve">
+    <value>Denetimli araç sonuçları sağlayıcıya döndürülüyor…</value>
+  </data>
+  <data name="RuntimeRouteNotUpdated" xml:space="preserve">
+    <value>Sohbet rotası güvenli şekilde güncellenemedi.</value>
+  </data>
+  <data name="RuntimeRunNotRegistered" xml:space="preserve">
+    <value>Denetimli ajan çalıştırması kaydedilemedi.</value>
+  </data>
+  <data name="RuntimeRunningTool" xml:space="preserve">
+    <value>{tool} çalıştırılıyor…</value>
+  </data>
+  <data name="RuntimeSaveBlockedByCredentialFilter" xml:space="preserve">
+    <value>Kimlik bilgisi filtresi bu sohbetin bir bölümünün kaydedilmesini engelledi.</value>
+  </data>
+  <data name="RuntimeSaveDataInvalid" xml:space="preserve">
+    <value>Yerel sohbet verileri doğrulanamadı.</value>
+  </data>
+  <data name="RuntimeSaveDatabaseFailed" xml:space="preserve">
+    <value>Yerel veritabanı bu sohbeti kaydedemedi.</value>
+  </data>
+  <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
+    <value>{reason} Bu çalışma alanını açık tutun ve yeniden başlatmadan önce ihtiyacınız olan mesajları kopyalayın.</value>
+  </data>
+  <data name="RuntimeSaveFailedStatus" xml:space="preserve">
+    <value>Bu sohbet yerel olarak kaydedilemedi.</value>
+  </data>
+  <data name="RuntimeSaveInterrupted" xml:space="preserve">
+    <value>Sohbeti kaydetme işlemi kesintiye uğradı.</value>
+  </data>
+  <data name="RuntimeSaveNotReady" xml:space="preserve">
+    <value>Sohbet kaydedilmeye hazır değildi.</value>
+  </data>
+  <data name="RuntimeSaveOverLimits" xml:space="preserve">
+    <value>Sohbet yerel kaydetme sınırları içinde hazırlanamadı.</value>
+  </data>
+  <data name="RuntimeSaveRevisionConflict" xml:space="preserve">
+    <value>Çakışan bir kayıtlı sürüm bu sohbetin güncellenmesini engelledi.</value>
+  </data>
+  <data name="RuntimeSavedContextNotRefreshed" xml:space="preserve">
+    <value>Kayıtlı sohbet sistem bağlamı güvenli şekilde yenilenemedi.</value>
+  </data>
+  <data name="RuntimeSavedNotResumable" xml:space="preserve">
+    <value>Kayıtlı sohbete güvenli şekilde devam edilemedi.</value>
+  </data>
+  <data name="RuntimeSetupConversationRetry" xml:space="preserve">
+    <value>Sohbet bu tur için hazırlanamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="RuntimeSetupManifestRetry" xml:space="preserve">
+    <value>Ajan araç manifestini başlatamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="RuntimeSetupProviderRetry" xml:space="preserve">
+    <value>Seçili yapay zekâ sağlayıcısı başlatılamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="RuntimeSetupRegisterRetry" xml:space="preserve">
+    <value>Ajan bu çalıştırmayı kaydedemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="RuntimeSetupTurnRetry" xml:space="preserve">
+    <value>Ajan bu turu başlatamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="RuntimeSteeringAlreadyChecking" xml:space="preserve">
+    <value>Başka bir yönlendirme güncellemesi zaten denetleniyor.</value>
+  </data>
+  <data name="RuntimeSteeringApplied" xml:space="preserve">
+    <value>Yönlendirme güncellemesi bu sağlayıcı yanıtına uygulandı.</value>
+  </data>
+  <data name="RuntimeSteeringAppliedWaiting" xml:space="preserve">
+    <value>Yönlendirme uygulandı · güncellenmiş sağlayıcı yanıtı bekleniyor…</value>
+  </data>
+  <data name="RuntimeSteeringCanceled" xml:space="preserve">
+    <value>Yönlendirme güncellemesi iptal edildi.</value>
+  </data>
+  <data name="RuntimeSteeringCannotRestart" xml:space="preserve">
+    <value>Sağlayıcı güncellenmiş yanıtı başlatamıyor.</value>
+  </data>
+  <data name="RuntimeSteeringChecking" xml:space="preserve">
+    <value>Yönlendirme güncellemesi mevcut çalıştırmaya göre denetleniyor…</value>
+  </data>
+  <data name="RuntimeSteeringEarlierResponse" xml:space="preserve">
+    <value>Bu yönlendirme güncellemesi daha önceki bir sağlayıcı yanıtına ait.</value>
+  </data>
+  <data name="RuntimeSteeringInputTooLarge" xml:space="preserve">
+    <value>Birleştirilmiş kullanıcı girdisi sağlayıcı turu sınırını aşıyor.</value>
+  </data>
+  <data name="RuntimeSteeringLifecycleChanged" xml:space="preserve">
+    <value>Yönlendirme uygulanamadan çalıştırma yaşam döngüsü değişti.</value>
+  </data>
+  <data name="RuntimeSteeringOnlyWhileStreaming" xml:space="preserve">
+    <value>Yönlendirme yalnızca ilk sağlayıcı yanıtı akarken kullanılabilir.</value>
+  </data>
+  <data name="RuntimeSteeringPolicyChanged" xml:space="preserve">
+    <value>Yönlendirme uygulanamadan denetimli çalıştırma ilkesi değişti.</value>
+  </data>
+  <data name="RuntimeSteeringProviderChanged" xml:space="preserve">
+    <value>Yönlendirme uygulanamadan sabitlenen yapay zekâ sağlayıcı profili değişti.</value>
+  </data>
+  <data name="RuntimeSteeringResponseFinished" xml:space="preserve">
+    <value>Yönlendirme uygulanamadan ilk sağlayıcı yanıtı tamamlandı.</value>
+  </data>
+  <data name="RuntimeSteeringRunInactive" xml:space="preserve">
+    <value>Bu ajan çalıştırması artık etkin değil.</value>
+  </data>
+  <data name="RuntimeSteeringTargetChanged" xml:space="preserve">
+    <value>Yönlendirme uygulanamadan ajan hedefi değişti.</value>
+  </data>
+  <data name="RuntimeSteeringTargetNotRechecked" xml:space="preserve">
+    <value>Kesin ajan hedefi yeniden denetlenemedi.</value>
+  </data>
+  <data name="RuntimeSteeringTargetUnavailable" xml:space="preserve">
+    <value>Kesin ajan hedefi artık kullanılabilir değil.</value>
+  </data>
+  <data name="RuntimeSteeringTranscriptChanged" xml:space="preserve">
+    <value>Yönlendirme uygulanamadan çalıştırma dökümü değişti.</value>
+  </data>
+  <data name="RuntimeStopped" xml:space="preserve">
+    <value>Ajan durduruldu.</value>
+  </data>
+  <data name="RuntimeStoppedBeforeYolo" xml:space="preserve">
+    <value>YOLO etkinleşemeden çalıştırma durduruldu.</value>
+  </data>
+  <data name="RuntimeStoppedNotResumable" xml:space="preserve">
+    <value>Durdurulan sohbete güvenli şekilde devam edilemedi.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmed" xml:space="preserve">
+    <value>Ajan yerel olarak durduruldu; yetki iptali doğrulanamadı.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmedResult" xml:space="preserve">
+    <value>Ajan durduruldu ancak yetki iptali doğrulanamadı.</value>
+  </data>
+  <data name="RuntimeStoppedRevoked" xml:space="preserve">
+    <value>Ajan durduruldu. Panel yetkisi iptal edildi.</value>
+  </data>
+  <data name="RuntimeStopping" xml:space="preserve">
+    <value>Ajan durduruluyor ve yetkisi iptal ediliyor…</value>
+  </data>
+  <data name="RuntimeTerminalsPartlyWritable" xml:space="preserve">
+    <value>Denetimli girdi {total, number} terminalden {available, number} tanesinde kullanılabilir; diğerleri yalnızca okuma/bekleme modunda kalır.</value>
+  </data>
+  <data name="RuntimeTerminalsReadOnly" xml:space="preserve">
+    <value>{count, plural, =1 {Bu terminal görüntüleyici şu anda yalnızca denetimli okuma ve beklemeleri destekliyor. Fiziksel insan girdisi güvenli biçimde önceliği devralana kadar ajan girdisi devre dışı kalır.} other {Tüm # terminal şu anda yalnızca denetimli okuma ve beklemeleri destekliyor. Fiziksel insan girdisi güvenli biçimde önceliği devralana kadar ajan girdisi devre dışı kalır.}}</value>
+  </data>
+  <data name="RuntimeTopologyRefreshFailed" xml:space="preserve">
+    <value>Çalışma alanı topolojisi yenilenemedi ve ajan yetkisinin iptali doğrulanamadı.</value>
+  </data>
+  <data name="RuntimeTurnCanceled" xml:space="preserve">
+    <value>Denetimli ajan turu iptal edildi.</value>
+  </data>
+  <data name="RuntimeTurnCompleted" xml:space="preserve">
+    <value>Denetimli ajan turu tamamlandı.</value>
+  </data>
+  <data name="RuntimeTurnStoppedInternally" xml:space="preserve">
+    <value>Asura içindeki bir durum ajanın turunu durdurdu. Mesajı yeniden göndermeyi deneyin.</value>
+  </data>
+  <data name="RuntimeWaitForCurrentWork" xml:space="preserve">
+    <value>Mevcut sağlayıcı, panel eylemi veya ilke değişikliğinin bitmesini bekleyin.</value>
+  </data>
+  <data name="RuntimeWaitingForApproval" xml:space="preserve">
+    <value>Tek eylem onayınız bekleniyor…</value>
+  </data>
+  <data name="RuntimeWaitingForCapability" xml:space="preserve">
+    <value>{title} için izin vermeniz veya kapalı tutmanız bekleniyor…</value>
+  </data>
+  <data name="RuntimeWaitingForClarification" xml:space="preserve">
+    <value>Hassas olmayan açıklamanız bekleniyor…</value>
+  </data>
+  <data name="RuntimeWaitingForDesktopAccess" xml:space="preserve">
+    <value>Asura'nın diğer uygulamaları kontrol etmesine izin vermeniz bekleniyor…</value>
+  </data>
+  <data name="RuntimeWorkspaceIdentityChanged" xml:space="preserve">
+    <value>Bu çalıştırmanın çalışma alanı kimliği değişti. Devam etmeden önce çalıştırmayı temizleyin.</value>
+  </data>
+  <data name="RuntimeYoloDisabled" xml:space="preserve">
+    <value>YOLO devre dışı bırakıldı.</value>
+  </data>
+  <data name="RuntimeYoloDisabledStatus" xml:space="preserve">
+    <value>YOLO devre dışı. Eylem başına terminal ilkesi yeniden etkin.</value>
+  </data>
+  <data name="RuntimeYoloExpired" xml:space="preserve">
+    <value>YOLO penceresinin süresi doldu.</value>
+  </data>
+  <data name="RuntimeYoloExpiredStatus" xml:space="preserve">
+    <value>YOLO süresi doldu. Eylem başına terminal ilkesi yeniden etkin.</value>
+  </data>
+  <data name="RuntimeYoloNotEnabled" xml:space="preserve">
+    <value>Bu çalıştırma için YOLO etkin değil.</value>
+  </data>
+  <data name="RuntimeYoloNotExpired" xml:space="preserve">
+    <value>YOLO penceresinin süresi henüz dolmadı.</value>
+  </data>
+  <data name="ScopeActingIn" xml:space="preserve">
+    <value>eylem alanı · {target}</value>
+  </data>
+  <data name="ScopeActivePanel" xml:space="preserve">
+    <value>Etkin panel</value>
+  </data>
+  <data name="ScopeChooseTerminals" xml:space="preserve">
+    <value>{maximum, plural, other {Bu çalışma alanından 1 ile # arasında canlı terminal seçin.}}</value>
+  </data>
+  <data name="ScopeCurrentTab" xml:space="preserve">
+    <value>Geçerli sekme</value>
+  </data>
+  <data name="ScopeNoLiveTerminals" xml:space="preserve">
+    <value>Bu çalışma alanında kullanılabilir canlı terminal oturumu yok.</value>
+  </data>
+  <data name="ScopeNoPanelOpen" xml:space="preserve">
+    <value>Ajana bir istek göndermeden önce bir Terminal, Tarayıcı, Dosyalar, İstatistikler veya İşlemler paneli açın.</value>
+  </data>
+  <data name="ScopeSelectAtLeastOne" xml:space="preserve">
+    <value>Göndermeden önce en az bir canlı terminal seçin.</value>
+  </data>
+  <data name="ScopeSelectCapablePanel" xml:space="preserve">
+    <value>Bir Terminal, Tarayıcı, Dosyalar, İstatistikler veya İşlemler paneli seçin ya da daha geniş bir ajan kapsamı belirleyin.</value>
+  </data>
+  <data name="ScopeSelectNoMore" xml:space="preserve">
+    <value>{maximum, plural, other {En fazla # terminal seçin.}}</value>
+  </data>
+  <data name="ScopeSelectPanel" xml:space="preserve">
+    <value>Etkin bir panel seçin</value>
+  </data>
+  <data name="ScopeSelectedCount" xml:space="preserve">
+    <value>{count, plural, other {# seçildi}}</value>
+  </data>
+  <data name="ScopeSelectedTerminals" xml:space="preserve">
+    <value>Seçili terminaller</value>
+  </data>
+  <data name="ScopeTerminalNotLive" xml:space="preserve">
+    <value>Seçili bir terminal artık canlı değil. Göndermeden önce seçili terminalleri gözden geçirin.</value>
+  </data>
+  <data name="ScopeTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, one {# terminal seçildi. Çalıştırma başladığında seçim kilitlenir.} other {# terminal seçildi. Çalıştırma başladığında seçim kilitlenir.}}</value>
+  </data>
+  <data name="SecretsPreviouslySent" xml:space="preserve">
+    <value>Ham gizli bilgiler daha önce {destination} hedefine gönderildi.</value>
+  </data>
+  <data name="SecretsWillBeSent" xml:space="preserve">
+    <value>Bu mesajdaki gizli bilgiler bir sonraki istekte {destination} hedefine gönderilecek. Gizli tutmak için tıklayın.</value>
+  </data>
+  <data name="SecretsWillStayHidden" xml:space="preserve">
+    <value>Bu mesajdaki gizli bilgiler bir sonraki istekte gizli kalacak. Bir kez göndermek için tıklayın.</value>
+  </data>
+  <data name="SelectedProviderFallback" xml:space="preserve">
+    <value>seçili sağlayıcı</value>
+  </data>
+  <data name="SendButton" xml:space="preserve">
+    <value>Gönder</value>
+  </data>
+  <data name="SendFailed" xml:space="preserve">
+    <value>Asura bu mesajı gönderemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="SendPromptName" xml:space="preserve">
+    <value>Yapay zekâ ajanı istemini gönder</value>
+  </data>
+  <data name="SendRawSecretsCheckBox" xml:space="preserve">
+    <value>Ham gizli bilgileri gönder</value>
+  </data>
+  <data name="SendRawSecretsExplanation" xml:space="preserve">
+    <value>Bu yeni mesajdaki gizli bilgileri {provider} / {model} hedefine gönder. Gönderildikten sonra kapanır. Bir mesajın gizli bilgilerini bir sonraki istekte göndermek için mesajın kilit düğmesini kullanın. Bir gizli bilgiyi göstermek yalnızca yerel olarak görüntüler.</value>
+  </data>
+  <data name="SendRawSecretsHelpOff" xml:space="preserve">
+    <value>Bu mesajdaki gizli bilgiler modelden gizli kalır.</value>
+  </data>
+  <data name="SendRawSecretsHelpOn" xml:space="preserve">
+    <value>Bu mesajdaki gizli bilgiler {provider} / {model} hedefine gider. Gönderildikten sonra kapanır.</value>
+  </data>
+  <data name="ServiceTierComboName" xml:space="preserve">
+    <value>Yapay zekâ hizmet katmanı</value>
+  </data>
+  <data name="ServiceTierFlex" xml:space="preserve">
+    <value>Esnek</value>
+  </data>
+  <data name="ServiceTierLabel" xml:space="preserve">
+    <value>Hız</value>
+  </data>
+  <data name="ServiceTierPriority" xml:space="preserve">
+    <value>Öncelikli</value>
+  </data>
+  <data name="ServiceTierStandard" xml:space="preserve">
+    <value>Standart</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="SessionClosing" xml:space="preserve">
+    <value>Kapatılıyor</value>
+  </data>
+  <data name="SessionConnecting" xml:space="preserve">
+    <value>Bağlanıyor</value>
+  </data>
+  <data name="SessionDegraded" xml:space="preserve">
+    <value>Performans düşüşü</value>
+  </data>
+  <data name="SessionEnded" xml:space="preserve">
+    <value>Sonlandı</value>
+  </data>
+  <data name="SessionFailed" xml:space="preserve">
+    <value>Başarısız</value>
+  </data>
+  <data name="SessionHealthy" xml:space="preserve">
+    <value>Sağlıklı</value>
+  </data>
+  <data name="SessionNotResponding" xml:space="preserve">
+    <value>Yanıt vermiyor</value>
+  </data>
+  <data name="SessionRunning" xml:space="preserve">
+    <value>Çalışıyor</value>
+  </data>
+  <data name="SessionStarting" xml:space="preserve">
+    <value>Başlatılıyor</value>
+  </data>
+  <data name="SetupCredentialsHelp" xml:space="preserve">
+    <value>Ajan varsayılanlarını seçin ve yapay zekâ sağlayıcılarını bağlayın. Kimlik bilgileri {store} içinde saklanır.</value>
+  </data>
+  <data name="SetupRequiredBody" xml:space="preserve">
+    <value>Ajanın kullanacağı modelleri Yapay Zekâ Ayarları'ndan seçin.</value>
+  </data>
+  <data name="SetupRequiredHeading" xml:space="preserve">
+    <value>Yapay zekâ kurulumu gerekli</value>
+  </data>
+  <data name="StateApproval" xml:space="preserve">
+    <value>Onay</value>
+  </data>
+  <data name="StateCapabilityRequest" xml:space="preserve">
+    <value>Yetenek isteği</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Başarısız</value>
+  </data>
+  <data name="StateInputNeeded" xml:space="preserve">
+    <value>Girdi gerekli</value>
+  </data>
+  <data name="StateStopped" xml:space="preserve">
+    <value>Durduruldu</value>
+  </data>
+  <data name="StateStopping" xml:space="preserve">
+    <value>Durduruluyor</value>
+  </data>
+  <data name="StateThinking" xml:space="preserve">
+    <value>Düşünüyor</value>
+  </data>
+  <data name="StateToolActive" xml:space="preserve">
+    <value>Araç etkin</value>
+  </data>
+  <data name="StatisticsAvailableNotice" xml:space="preserve">
+    <value>Yerel kaynak istatistikleri kullanılabilir.</value>
+  </data>
+  <data name="StatisticsDisabledNotice" xml:space="preserve">
+    <value>Yerel kaynak istatistikleri bu çalışma alanında devre dışı.</value>
+  </data>
+  <data name="StopRunName" xml:space="preserve">
+    <value>Yapay zekâ ajanı çalıştırmasını durdur</value>
+  </data>
+  <data name="StopRunTooltip" xml:space="preserve">
+    <value>Modeli değiştirmek veya yeni bir mesaj göndermek için bu çalıştırmayı durdurun</value>
+  </data>
+  <data name="StoredCredentialCount" xml:space="preserve">
+    <value>{count, plural, one {# kayıtlı kimlik bilgisi} other {# kayıtlı kimlik bilgisi}}</value>
+  </data>
+  <data name="TargetNounDatabase" xml:space="preserve">
+    <value>Veritabanı</value>
+  </data>
+  <data name="TargetNounGitRepository" xml:space="preserve">
+    <value>Git deposu</value>
+  </data>
+  <data name="TargetNounWeb" xml:space="preserve">
+    <value>Web</value>
+  </data>
+  <data name="TargetSelectedPanels" xml:space="preserve">
+    <value>seçili paneller</value>
+  </data>
+  <data name="TargetSelectedPanelsIn" xml:space="preserve">
+    <value>{workspace} içindeki seçili paneller</value>
+  </data>
+  <data name="TargetThisConnection" xml:space="preserve">
+    <value>bu bağlantı</value>
+  </data>
+  <data name="TargetThisPanel" xml:space="preserve">
+    <value>bu panel</value>
+  </data>
+  <data name="TargetThisTab" xml:space="preserve">
+    <value>bu sekme</value>
+  </data>
+  <data name="TargetThisWorkspace" xml:space="preserve">
+    <value>bu çalışma alanı</value>
+  </data>
+  <data name="TerminalSelectionHelp" xml:space="preserve">
+    <value>Terminal ve sekme etiketleri güvenilir değildir. Kesin kimlik: {identity}.</value>
+  </data>
+  <data name="TerminalSelectionName" xml:space="preserve">
+    <value>{tab} sekmesindeki {panel} terminalini yapay zekâ ajanı kapsamına dahil et</value>
+  </data>
+  <data name="TerminalToolsAvailableNotice" xml:space="preserve">
+    <value>Terminal araçları kullanılabilir.</value>
+  </data>
+  <data name="ThinkingEllipsis" xml:space="preserve">
+    <value>Düşünüyor…</value>
+  </data>
+  <data name="TokenCount" xml:space="preserve">
+    <value>{count, plural, one {# token} other {# token}}</value>
+  </data>
+  <data name="TokenUsageName" xml:space="preserve">
+    <value>Yapay zekâ token kullanımı · {usage}</value>
+  </data>
+  <data name="ToolActivityName" xml:space="preserve">
+    <value>Yapay zekâ ajanı araç etkinliği</value>
+  </data>
+  <data name="ToolDetailsExpanderName" xml:space="preserve">
+    <value>Yapay zekâ ajanı araç ayrıntılarını göster</value>
+  </data>
+  <data name="UntitledPanel" xml:space="preserve">
+    <value>Adsız {kind} paneli</value>
+  </data>
+  <data name="UntitledTab" xml:space="preserve">
+    <value>Adsız sekme</value>
+  </data>
+  <data name="UsageCached" xml:space="preserve">
+    <value>{tokens} önbellekten</value>
+  </data>
+  <data name="UsageReasoning" xml:space="preserve">
+    <value>{tokens} akıl yürütme</value>
+  </data>
+  <data name="UsageTotals" xml:space="preserve">
+    <value>{total} · {inputTokens} giriş / {outputTokens} çıkış</value>
+  </data>
+  <data name="YoloMinutesWindow" xml:space="preserve">
+    <value>{minutes} dk pencere</value>
+  </data>
+  <data name="YoloUntilChanged" xml:space="preserve">
+    <value>Değiştirilene veya çalıştırma bitene kadar</value>
+  </data>
+  <data name="YoloWarning" xml:space="preserve">
+    <value>Ajan eylemleri eylem başına onay olmadan çalışabilir. Seçili çalıştırma kapsamı, tür denetimli ana bilgisayar korumaları, insan müdahalesi, durdurma ve denetim etkin kalır.</value>
+  </data>
+  <data name="YourAnswerLabel" xml:space="preserve">
+    <value>Yanıtınız</value>
+  </data>
+</root>

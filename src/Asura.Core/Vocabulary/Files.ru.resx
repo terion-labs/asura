@@ -1,0 +1,2691 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccessControlExecuteColumn" xml:space="preserve">
+    <value>Выполнение</value>
+  </data>
+  <data name="AccessControlPrivilegeColumn" xml:space="preserve">
+    <value>Право</value>
+  </data>
+  <data name="AccessListOn" xml:space="preserve">
+    <value>Список контроля доступа для {connection}</value>
+  </data>
+  <data name="AccessReadOnlyReason" xml:space="preserve">
+    <value>Это подключение показывает, у кого есть доступ, но не позволяет изменять права здесь.</value>
+  </data>
+  <data name="AccountCanRunName" xml:space="preserve">
+    <value>{name} может запускать это</value>
+  </data>
+  <data name="ActionCopyDescription" xml:space="preserve">
+    <value>Скопировать выбранные элементы для вставки в другую папку</value>
+  </data>
+  <data name="ActionCopyNameDescription" xml:space="preserve">
+    <value>Скопировать имя выбранного элемента</value>
+  </data>
+  <data name="ActionCopyPath" xml:space="preserve">
+    <value>Скопировать путь</value>
+  </data>
+  <data name="ActionCopyPathDescription" xml:space="preserve">
+    <value>Скопировать путь к выбранному элементу</value>
+  </data>
+  <data name="ActionCutDescription" xml:space="preserve">
+    <value>Вырезать выбранные элементы для перемещения в другую папку</value>
+  </data>
+  <data name="ActionDelete" xml:space="preserve">
+    <value>Удалить…</value>
+  </data>
+  <data name="ActionDeleteDescription" xml:space="preserve">
+    <value>Удалить выбранный элемент безвозвратно</value>
+  </data>
+  <data name="ActionDownload" xml:space="preserve">
+    <value>Скачать…</value>
+  </data>
+  <data name="ActionDownloadDescription" xml:space="preserve">
+    <value>Скачать выбранные элементы в папку</value>
+  </data>
+  <data name="ActionMoveToTrash" xml:space="preserve">
+    <value>Переместить в корзину</value>
+  </data>
+  <data name="ActionMoveToTrashDescription" xml:space="preserve">
+    <value>Переместить выбранные элементы в корзину</value>
+  </data>
+  <data name="ActionNewFolder" xml:space="preserve">
+    <value>Новая папка…</value>
+  </data>
+  <data name="ActionNewFolderDescription" xml:space="preserve">
+    <value>Создать папку здесь</value>
+  </data>
+  <data name="ActionOpenDescription" xml:space="preserve">
+    <value>Открыть выбранный элемент</value>
+  </data>
+  <data name="ActionOpenExternally" xml:space="preserve">
+    <value>Открыть в приложении по умолчанию</value>
+  </data>
+  <data name="ActionOpenExternallyDescription" xml:space="preserve">
+    <value>Открыть выбранный файл в приложении по умолчанию</value>
+  </data>
+  <data name="ActionPasteDescription" xml:space="preserve">
+    <value>Вставить скопированные или вырезанные элементы в эту папку</value>
+  </data>
+  <data name="ActionPermissions" xml:space="preserve">
+    <value>Права доступа…</value>
+  </data>
+  <data name="ActionPermissionsDescription" xml:space="preserve">
+    <value>Показать, кто может читать или изменять выбранный элемент</value>
+  </data>
+  <data name="ActionRefreshDescription" xml:space="preserve">
+    <value>Обновить содержимое этой папки</value>
+  </data>
+  <data name="ActionRename" xml:space="preserve">
+    <value>Переименовать…</value>
+  </data>
+  <data name="ActionRenameDescription" xml:space="preserve">
+    <value>Переименовать выбранный элемент</value>
+  </data>
+  <data name="ActionTransfer" xml:space="preserve">
+    <value>Передать…</value>
+  </data>
+  <data name="ActionTransferDescription" xml:space="preserve">
+    <value>Передать выбранный элемент</value>
+  </data>
+  <data name="ActionUpload" xml:space="preserve">
+    <value>Загрузить…</value>
+  </data>
+  <data name="ActionUploadDescription" xml:space="preserve">
+    <value>Загрузить файл с этого компьютера</value>
+  </data>
+  <data name="AdapterLoaded" xml:space="preserve">
+    <value>Адаптер загружен; учётные данные запрашиваются только при использовании провайдера.</value>
+  </data>
+  <data name="AddProviderFirst" xml:space="preserve">
+    <value>Добавьте профиль файлового провайдера перед открытием панели «Файлы».</value>
+  </data>
+  <data name="ApplyPermissionChangesName" xml:space="preserve">
+    <value>Применить изменения прав доступа</value>
+  </data>
+  <data name="ArchiveFileCount" xml:space="preserve">
+    <value>{count, plural, one {# файл} few {# файла} many {# файлов} other {# файлов}}</value>
+  </data>
+  <data name="ArchivePageSummary" xml:space="preserve">
+    <value>Страница {page, number} · {summary}</value>
+  </data>
+  <data name="ArchivePermissionDenied" xml:space="preserve">
+    <value>У вас нет прав на чтение этого архива.</value>
+  </data>
+  <data name="ArchivePreviewUnavailable" xml:space="preserve">
+    <value>Предпросмотр архивов недоступен на этом компьютере.</value>
+  </data>
+  <data name="ArchiveReadFailed" xml:space="preserve">
+    <value>Asura не удалось прочитать этот архив. Возможно, он повреждён или изменился. Повторите попытку.</value>
+  </data>
+  <data name="ArchiveSummaryUnpacked" xml:space="preserve">
+    <value>{files}, {size} в распакованном виде</value>
+  </data>
+  <data name="ArchiveUnreadable" xml:space="preserve">
+    <value>Asura не удалось прочитать этот файл как архив. Возможно, он повреждён или имеет неподдерживаемый формат.</value>
+  </data>
+  <data name="AutoPreviewName" xml:space="preserve">
+    <value>Автоматически показывать предпросмотр файлов меньше порогового размера</value>
+  </data>
+  <data name="AutoPreviewThreshold" xml:space="preserve">
+    <value>Автоматический предпросмотр файлов &lt; {size}</value>
+  </data>
+  <data name="BrowserPreviewFailed" xml:space="preserve">
+    <value>Не удалось запустить предпросмотр в браузере.</value>
+  </data>
+  <data name="BucketNameRequired" xml:space="preserve">
+    <value>Необходимо указать имя бакета.</value>
+  </data>
+  <data name="CannotCreateFolderHere" xml:space="preserve">
+    <value>Здесь нельзя создать папку. Выберите другое расположение.</value>
+  </data>
+  <data name="CannotUploadHere" xml:space="preserve">
+    <value>Сюда нельзя загружать файлы. Выберите другое расположение.</value>
+  </data>
+  <data name="CatalogPanelProviderMissing" xml:space="preserve">
+    <value>Панель использует файловый провайдер, которого больше нет. Выберите для неё другой провайдер.</value>
+  </data>
+  <data name="CatalogSftpNeedsSsh" xml:space="preserve">
+    <value>Для файлового провайдера SFTP требуется SSH-подключение. Выберите его и повторите сохранение.</value>
+  </data>
+  <data name="ChooseAnotherLocation" xml:space="preserve">
+    <value>Выберите другое расположение.</value>
+  </data>
+  <data name="ChooseDeletableItem" xml:space="preserve">
+    <value>Выберите элемент, который этот провайдер может удалить.</value>
+  </data>
+  <data name="ChooseProviderFirst" xml:space="preserve">
+    <value>Сначала выберите профиль файлового провайдера.</value>
+  </data>
+  <data name="ChooseRegularFileForDownload" xml:space="preserve">
+    <value>Выберите обычный файл перед запуском скачивания.</value>
+  </data>
+  <data name="ChooseRenamableItem" xml:space="preserve">
+    <value>Выберите элемент, который этот провайдер может переименовать.</value>
+  </data>
+  <data name="ChooseSftpConnection" xml:space="preserve">
+    <value>Выберите SSH-подключение для использования с SFTP.</value>
+  </data>
+  <data name="ChooseSmbCredential" xml:space="preserve">
+    <value>Выберите сохранённые учётные данные, содержащие пароль SMB.</value>
+  </data>
+  <data name="ChooseTransferSource" xml:space="preserve">
+    <value>Выберите файл или папку перед созданием передачи.</value>
+  </data>
+  <data name="ChooseTrashableItem" xml:space="preserve">
+    <value>Выберите элемент, который можно переместить в корзину.</value>
+  </data>
+  <data name="ClearFilterAction" xml:space="preserve">
+    <value>Очистите или измените фильтр, чтобы увидеть элементы этого расположения.</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Закрыть панель «Файлы»</value>
+  </data>
+  <data name="CompareFingerprints" xml:space="preserve">
+    <value>Сравните оба отпечатка, прежде чем явно заменить доверенный ключ.</value>
+  </data>
+  <data name="ConfirmFingerprint" xml:space="preserve">
+    <value>Подтвердите этот отпечаток по отдельному доверенному каналу, прежде чем принять его.</value>
+  </data>
+  <data name="ConflictKeepBoth" xml:space="preserve">
+    <value>Оставить оба</value>
+  </data>
+  <data name="ConflictReplace" xml:space="preserve">
+    <value>Заменить</value>
+  </data>
+  <data name="ConflictSkip" xml:space="preserve">
+    <value>Пропустить</value>
+  </data>
+  <data name="ConflictStop" xml:space="preserve">
+    <value>Остановить передачу</value>
+  </data>
+  <data name="ConnectedTo" xml:space="preserve">
+    <value>Подключено к {connection}</value>
+  </data>
+  <data name="ConnectingToStatus" xml:space="preserve">
+    <value>Подключение к {connection}</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Это файловое подключение больше не существует.</value>
+  </data>
+  <data name="ConnectionTrustChanged" xml:space="preserve">
+    <value>{detail} Параметры доверия подключения изменились; повторите проверку.</value>
+  </data>
+  <data name="ConnectionUnavailable" xml:space="preserve">
+    <value>{connection} недоступно</value>
+  </data>
+  <data name="ConnectionsUnavailable" xml:space="preserve">
+    <value>Файловые подключения недоступны в этой версии Asura.</value>
+  </data>
+  <data name="DatabaseOpenFailed" xml:space="preserve">
+    <value>Asura не удалось открыть базу данных. Возможно, она повреждена или используется другим процессом.</value>
+  </data>
+  <data name="DatabasePreviewReadOnly" xml:space="preserve">
+    <value>Предпросмотр файлов баз данных доступен только для чтения.</value>
+  </data>
+  <data name="DatabasePreviewUnavailable" xml:space="preserve">
+    <value>Предпросмотр баз данных недоступен в этой версии Asura.</value>
+  </data>
+  <data name="DestinationCannotHold" xml:space="preserve">
+    <value>Этот путь назначения не может содержать файлы или папки. Выберите другой.</value>
+  </data>
+  <data name="DestinationCannotHoldItem" xml:space="preserve">
+    <value>Указанный путь назначения не может содержать элементы этого типа. Выберите другой.</value>
+  </data>
+  <data name="DestinationIsItself" xml:space="preserve">
+    <value>Путь назначения совпадает с самим элементом. Выберите другое расположение.</value>
+  </data>
+  <data name="DownloadAndPreviewName" xml:space="preserve">
+    <value>Скачать этот файл и открыть предпросмотр</value>
+  </data>
+  <data name="DownloadAndPreviewTooltip" xml:space="preserve">
+    <value>Скачать и просмотреть (Пробел)</value>
+  </data>
+  <data name="DownloadItemsToFolder" xml:space="preserve">
+    <value>{count, plural, one {Скачать # элемент в папку} few {Скачать # элемента в папку} many {Скачать # элементов в папку} other {Скачать # элементов в папку}}</value>
+  </data>
+  <data name="DownloadNamedToFolder" xml:space="preserve">
+    <value>Скачать «{name}» в папку</value>
+  </data>
+  <data name="DownloadPickerTitle" xml:space="preserve">
+    <value>Скачать в папку</value>
+  </data>
+  <data name="DownloadSelectedItems" xml:space="preserve">
+    <value>Скачать выбранные элементы</value>
+  </data>
+  <data name="DragFrom" xml:space="preserve">
+    <value>Из {source}</value>
+  </data>
+  <data name="DropFolderOutsideDestination" xml:space="preserve">
+    <value>Целевая папка перетаскивания не относится к выбранному расположению назначения.</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Изменить файловое подключение</value>
+  </data>
+  <data name="EditableLocationName" xml:space="preserve">
+    <value>Редактируемое расположение файлов</value>
+  </data>
+  <data name="EmptyLocationBody" xml:space="preserve">
+    <value>Здесь нет файлов и папок.</value>
+  </data>
+  <data name="EmptyLocationCreateAction" xml:space="preserve">
+    <value>Создайте папку здесь или выберите другое расположение.</value>
+  </data>
+  <data name="EmptyLocationName" xml:space="preserve">
+    <value>Пустое расположение файлов</value>
+  </data>
+  <data name="EnterName" xml:space="preserve">
+    <value>Введите имя.</value>
+  </data>
+  <data name="EntriesCompactListName" xml:space="preserve">
+    <value>Файлы и папки, компактный список</value>
+  </data>
+  <data name="EntriesGridName" xml:space="preserve">
+    <value>Файлы и папки, сетка</value>
+  </data>
+  <data name="EntriesListName" xml:space="preserve">
+    <value>Файлы и папки</value>
+  </data>
+  <data name="EnvironmentCommandFailed" xml:space="preserve">
+    <value>Среде рабочего пространства не удалось выполнить файловую операцию.</value>
+  </data>
+  <data name="EnvironmentInvalidMetadata" xml:space="preserve">
+    <value>Среда вернула некорректные метаданные файла.</value>
+  </data>
+  <data name="EnvironmentOutsideLocation" xml:space="preserve">
+    <value>Это расположение не относится к среде рабочего пространства.</value>
+  </data>
+  <data name="EnvironmentPreviewFailed" xml:space="preserve">
+    <value>Не удалось прочитать файл из среды рабочего пространства.</value>
+  </data>
+  <data name="EnvironmentRootFixed" xml:space="preserve">
+    <value>Корневой каталог среды рабочего пространства нельзя изменить.</value>
+  </data>
+  <data name="FallbackThisProvider" xml:space="preserve">
+    <value>этот провайдер</value>
+  </data>
+  <data name="FileAccessControlUnsupported" xml:space="preserve">
+    <value>Это подключение не предоставляет сведений о том, кто может читать или изменять его файлы.</value>
+  </data>
+  <data name="FileBackendListingExpired" xml:space="preserve">
+    <value>Список файлов устарел после закрытия подключения. Обновите папку, чтобы продолжить.</value>
+  </data>
+  <data name="FileBackendListingStale" xml:space="preserve">
+    <value>Список файлов относится к предыдущему подключению. Обновите папку, чтобы продолжить.</value>
+  </data>
+  <data name="FileBackendMutationUnconfirmed" xml:space="preserve">
+    <value>Файловый бэкенд остановился до подтверждения изменения. Возможно, изменения уже применились. Обновите список и проверьте перед повторной попыткой.</value>
+  </data>
+  <data name="FileBackendReadFailed" xml:space="preserve">
+    <value>Файловому бэкенду не удалось завершить операцию чтения.</value>
+  </data>
+  <data name="FileBrowserViewModeDetails" xml:space="preserve">
+    <value>Таблица</value>
+  </data>
+  <data name="FileBrowserViewModeGrid" xml:space="preserve">
+    <value>Сетка</value>
+  </data>
+  <data name="FileBrowserViewModeList" xml:space="preserve">
+    <value>Список</value>
+  </data>
+  <data name="FileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Нет файлов} one {# файл} few {# файла} many {# файлов} other {# файлов}}</value>
+  </data>
+  <data name="FileEntrySortDirectionAscending" xml:space="preserve">
+    <value>По возрастанию</value>
+  </data>
+  <data name="FileEntrySortDirectionDescending" xml:space="preserve">
+    <value>По убыванию</value>
+  </data>
+  <data name="FileEntrySortFieldKind" xml:space="preserve">
+    <value>Тип</value>
+  </data>
+  <data name="FileEntrySortFieldModified" xml:space="preserve">
+    <value>Дата изменения</value>
+  </data>
+  <data name="FileEntrySortFieldName" xml:space="preserve">
+    <value>Имя</value>
+  </data>
+  <data name="FileEntrySortFieldSize" xml:space="preserve">
+    <value>Размер</value>
+  </data>
+  <data name="FileKindAacAudio" xml:space="preserve">
+    <value>Аудио AAC</value>
+  </data>
+  <data name="FileKindAiffAudio" xml:space="preserve">
+    <value>Аудио AIFF</value>
+  </data>
+  <data name="FileKindAviVideo" xml:space="preserve">
+    <value>Видео AVI</value>
+  </data>
+  <data name="FileKindBinaryData" xml:space="preserve">
+    <value>Двоичные данные</value>
+  </data>
+  <data name="FileKindBmpImage" xml:space="preserve">
+    <value>Изображение BMP</value>
+  </data>
+  <data name="FileKindByExtension" xml:space="preserve">
+    <value>Файл {extension}</value>
+  </data>
+  <data name="FileKindBzip2Archive" xml:space="preserve">
+    <value>Архив Bzip2</value>
+  </data>
+  <data name="FileKindCSharpSource" xml:space="preserve">
+    <value>Исходный код C#</value>
+  </data>
+  <data name="FileKindCSource" xml:space="preserve">
+    <value>Исходный код C</value>
+  </data>
+  <data name="FileKindCppSource" xml:space="preserve">
+    <value>Исходный код C++</value>
+  </data>
+  <data name="FileKindCssStyleSheet" xml:space="preserve">
+    <value>Таблица стилей CSS</value>
+  </data>
+  <data name="FileKindCsvDocument" xml:space="preserve">
+    <value>Документ CSV</value>
+  </data>
+  <data name="FileKindDiskImage" xml:space="preserve">
+    <value>Образ диска</value>
+  </data>
+  <data name="FileKindDocument" xml:space="preserve">
+    <value>Документ</value>
+  </data>
+  <data name="FileKindDynamicLibrary" xml:space="preserve">
+    <value>Динамическая библиотека</value>
+  </data>
+  <data name="FileKindExcelSpreadsheet" xml:space="preserve">
+    <value>Таблица Excel</value>
+  </data>
+  <data name="FileKindExecutable" xml:space="preserve">
+    <value>Исполняемый файл</value>
+  </data>
+  <data name="FileKindFigmaDocument" xml:space="preserve">
+    <value>Документ Figma</value>
+  </data>
+  <data name="FileKindFlacAudio" xml:space="preserve">
+    <value>Аудио FLAC</value>
+  </data>
+  <data name="FileKindGifImage" xml:space="preserve">
+    <value>Изображение GIF</value>
+  </data>
+  <data name="FileKindGimpImage" xml:space="preserve">
+    <value>Изображение GIMP</value>
+  </data>
+  <data name="FileKindGitPack" xml:space="preserve">
+    <value>Pack-файл Git</value>
+  </data>
+  <data name="FileKindGoSource" xml:space="preserve">
+    <value>Исходный код Go</value>
+  </data>
+  <data name="FileKindGzipArchive" xml:space="preserve">
+    <value>Архив Gzip</value>
+  </data>
+  <data name="FileKindGzippedTarArchive" xml:space="preserve">
+    <value>Архив Tar (Gzip)</value>
+  </data>
+  <data name="FileKindHeicImage" xml:space="preserve">
+    <value>Изображение HEIC</value>
+  </data>
+  <data name="FileKindHtmlDocument" xml:space="preserve">
+    <value>Документ HTML</value>
+  </data>
+  <data name="FileKindIcon" xml:space="preserve">
+    <value>Значок</value>
+  </data>
+  <data name="FileKindIllustratorDocument" xml:space="preserve">
+    <value>Документ Illustrator</value>
+  </data>
+  <data name="FileKindJavaArchive" xml:space="preserve">
+    <value>Архив Java</value>
+  </data>
+  <data name="FileKindJavaScript" xml:space="preserve">
+    <value>JavaScript</value>
+  </data>
+  <data name="FileKindJavaSource" xml:space="preserve">
+    <value>Исходный код Java</value>
+  </data>
+  <data name="FileKindJpegImage" xml:space="preserve">
+    <value>Изображение JPEG</value>
+  </data>
+  <data name="FileKindJsonDocument" xml:space="preserve">
+    <value>Документ JSON</value>
+  </data>
+  <data name="FileKindMSBuildProject" xml:space="preserve">
+    <value>Проект MSBuild</value>
+  </data>
+  <data name="FileKindMarkdownDocument" xml:space="preserve">
+    <value>Документ Markdown</value>
+  </data>
+  <data name="FileKindMatroskaVideo" xml:space="preserve">
+    <value>Видео Matroska</value>
+  </data>
+  <data name="FileKindMp3Audio" xml:space="preserve">
+    <value>Аудио MP3</value>
+  </data>
+  <data name="FileKindMpeg4Movie" xml:space="preserve">
+    <value>Видео MPEG-4</value>
+  </data>
+  <data name="FileKindObjectFile" xml:space="preserve">
+    <value>Объектный файл</value>
+  </data>
+  <data name="FileKindObjectiveCSource" xml:space="preserve">
+    <value>Исходный код Objective-C</value>
+  </data>
+  <data name="FileKindOggAudio" xml:space="preserve">
+    <value>Аудио Ogg</value>
+  </data>
+  <data name="FileKindOpenDocumentSpreadsheet" xml:space="preserve">
+    <value>Таблица OpenDocument</value>
+  </data>
+  <data name="FileKindOpenDocumentText" xml:space="preserve">
+    <value>Текстовый документ OpenDocument</value>
+  </data>
+  <data name="FileKindOpenTypeFont" xml:space="preserve">
+    <value>Шрифт OpenType</value>
+  </data>
+  <data name="FileKindPdfDocument" xml:space="preserve">
+    <value>Документ PDF</value>
+  </data>
+  <data name="FileKindPhotoshopDocument" xml:space="preserve">
+    <value>Документ Photoshop</value>
+  </data>
+  <data name="FileKindPlainTextDocument" xml:space="preserve">
+    <value>Простой текстовый документ</value>
+  </data>
+  <data name="FileKindPngImage" xml:space="preserve">
+    <value>Изображение PNG</value>
+  </data>
+  <data name="FileKindPowerPointPresentation" xml:space="preserve">
+    <value>Презентация PowerPoint</value>
+  </data>
+  <data name="FileKindPythonScript" xml:space="preserve">
+    <value>Скрипт Python</value>
+  </data>
+  <data name="FileKindQuickTimeMovie" xml:space="preserve">
+    <value>Видео QuickTime</value>
+  </data>
+  <data name="FileKindRarArchive" xml:space="preserve">
+    <value>Архив RAR</value>
+  </data>
+  <data name="FileKindRichTextDocument" xml:space="preserve">
+    <value>Документ с форматированным текстом</value>
+  </data>
+  <data name="FileKindRustSource" xml:space="preserve">
+    <value>Исходный код Rust</value>
+  </data>
+  <data name="FileKindSQLiteDatabase" xml:space="preserve">
+    <value>База данных SQLite</value>
+  </data>
+  <data name="FileKindSevenZipArchive" xml:space="preserve">
+    <value>Архив 7-Zip</value>
+  </data>
+  <data name="FileKindShellScript" xml:space="preserve">
+    <value>Shell-скрипт</value>
+  </data>
+  <data name="FileKindSketchDocument" xml:space="preserve">
+    <value>Документ Sketch</value>
+  </data>
+  <data name="FileKindSqlFile" xml:space="preserve">
+    <value>Файл SQL</value>
+  </data>
+  <data name="FileKindStaticLibrary" xml:space="preserve">
+    <value>Статическая библиотека</value>
+  </data>
+  <data name="FileKindSvgImage" xml:space="preserve">
+    <value>Изображение SVG</value>
+  </data>
+  <data name="FileKindSwiftSource" xml:space="preserve">
+    <value>Исходный код Swift</value>
+  </data>
+  <data name="FileKindTarArchive" xml:space="preserve">
+    <value>Архив Tar</value>
+  </data>
+  <data name="FileKindTiffImage" xml:space="preserve">
+    <value>Изображение TIFF</value>
+  </data>
+  <data name="FileKindTomlDocument" xml:space="preserve">
+    <value>Документ TOML</value>
+  </data>
+  <data name="FileKindTrueTypeFont" xml:space="preserve">
+    <value>Шрифт TrueType</value>
+  </data>
+  <data name="FileKindTsvDocument" xml:space="preserve">
+    <value>Документ TSV</value>
+  </data>
+  <data name="FileKindTypeScript" xml:space="preserve">
+    <value>TypeScript</value>
+  </data>
+  <data name="FileKindWavAudio" xml:space="preserve">
+    <value>Аудио WAV</value>
+  </data>
+  <data name="FileKindWebAssemblyModule" xml:space="preserve">
+    <value>Модуль WebAssembly</value>
+  </data>
+  <data name="FileKindWebFont" xml:space="preserve">
+    <value>Веб-шрифт</value>
+  </data>
+  <data name="FileKindWebMVideo" xml:space="preserve">
+    <value>Видео WebM</value>
+  </data>
+  <data name="FileKindWebPImage" xml:space="preserve">
+    <value>Изображение WebP</value>
+  </data>
+  <data name="FileKindWindowsMediaVideo" xml:space="preserve">
+    <value>Видео Windows Media</value>
+  </data>
+  <data name="FileKindWordDocument" xml:space="preserve">
+    <value>Документ Word</value>
+  </data>
+  <data name="FileKindXmlDocument" xml:space="preserve">
+    <value>Документ XML</value>
+  </data>
+  <data name="FileKindXzArchive" xml:space="preserve">
+    <value>Архив XZ</value>
+  </data>
+  <data name="FileKindYamlDocument" xml:space="preserve">
+    <value>Документ YAML</value>
+  </data>
+  <data name="FileKindZipArchive" xml:space="preserve">
+    <value>Архив ZIP</value>
+  </data>
+  <data name="FileListContinuationRepeated" xml:space="preserve">
+    <value>Файловый провайдер повторил токен продолжения при обходе расположения.</value>
+  </data>
+  <data name="FileMutationUnsupported" xml:space="preserve">
+    <value>Это подключение не поддерживает данную файловую операцию.</value>
+  </data>
+  <data name="FileNameDialogSubtitle" xml:space="preserve">
+    <value>Расположение проверяет имя до внесения любых изменений.</value>
+  </data>
+  <data name="FileOperationFailedTitle" xml:space="preserve">
+    <value>Не удалось выполнить файловую операцию</value>
+  </data>
+  <data name="FilePreviewBinaryFile" xml:space="preserve">
+    <value>Двоичный файл</value>
+  </data>
+  <data name="FilePreviewHexFirstPart" xml:space="preserve">
+    <value>Первые {size} файла</value>
+  </data>
+  <data name="FilePreviewNoPreview" xml:space="preserve">
+    <value>Предпросмотр недоступен для файлов этого типа</value>
+  </data>
+  <data name="FilterFolderName" xml:space="preserve">
+    <value>Фильтровать эту папку</value>
+  </data>
+  <data name="FilterWatermark" xml:space="preserve">
+    <value>Фильтр</value>
+  </data>
+  <data name="FolderIntoItself" xml:space="preserve">
+    <value>Папку нельзя скопировать или переместить в саму себя. Выберите другое расположение.</value>
+  </data>
+  <data name="FtpHostRequired" xml:space="preserve">
+    <value>Необходимо указать хост FTP.</value>
+  </data>
+  <data name="FtpSessionAdapterFailed" xml:space="preserve">
+    <value>Сбой адаптера FTP.</value>
+  </data>
+  <data name="FtpSessionAmbiguousRejection" xml:space="preserve">
+    <value>FTP-сервер неоднозначно отклонил файловую операцию.</value>
+  </data>
+  <data name="FtpSessionAuthenticationFailed" xml:space="preserve">
+    <value>Ошибка аутентификации FTP.</value>
+  </data>
+  <data name="FtpSessionAuthenticationRejected" xml:space="preserve">
+    <value>FTP-сервер отклонил аутентификацию.</value>
+  </data>
+  <data name="FtpSessionCertificateRejected" xml:space="preserve">
+    <value>Сертификат FTPS был отклонён.</value>
+  </data>
+  <data name="FtpSessionCreateFolderFailed" xml:space="preserve">
+    <value>Не удалось создать папку на FTP.</value>
+  </data>
+  <data name="FtpSessionCredentialEncoding" xml:space="preserve">
+    <value>Учётные данные FTP несовместимы с настроенной кодировкой управляющего канала.</value>
+  </data>
+  <data name="FtpSessionCredentialUnresolved" xml:space="preserve">
+    <value>Не удалось получить учётные данные FTP.</value>
+  </data>
+  <data name="FtpSessionHandshakeFailed" xml:space="preserve">
+    <value>Сбой рукопожатия FTPS.</value>
+  </data>
+  <data name="FtpSessionNetworkFailed" xml:space="preserve">
+    <value>Сбой сетевого подключения FTP.</value>
+  </data>
+  <data name="FtpSessionNoTls" xml:space="preserve">
+    <value>FTP-сервер не установил требуемый транспорт TLS.</value>
+  </data>
+  <data name="FtpSessionPathNotFound" xml:space="preserve">
+    <value>Путь на FTP не найден.</value>
+  </data>
+  <data name="FtpSessionRangeOffset" xml:space="preserve">
+    <value>FTP-сервер не может эффективно обработать запрошенное смещение диапазона.</value>
+  </data>
+  <data name="FtpSessionRejected" xml:space="preserve">
+    <value>FTP-сервер отклонил операцию.</value>
+  </data>
+  <data name="FtpSessionRemoveFolderRefused" xml:space="preserve">
+    <value>FTP-сервер отказался удалить пустую папку.</value>
+  </data>
+  <data name="FtpSessionScanLimit" xml:space="preserve">
+    <value>Папка FTP превышает ограничение на сканирование метаданных.</value>
+  </data>
+  <data name="FtpSessionStreamFailed" xml:space="preserve">
+    <value>Сбой потока FTP.</value>
+  </data>
+  <data name="FtpSessionTemporaryRejection" xml:space="preserve">
+    <value>FTP-сервер временно отклонил операцию.</value>
+  </data>
+  <data name="FtpSessionTimedOut" xml:space="preserve">
+    <value>Время ожидания операции FTP истекло.</value>
+  </data>
+  <data name="FtpSessionTlsModeUnsupported" xml:space="preserve">
+    <value>FTP-сервер не поддерживает требуемый режим TLS.</value>
+  </data>
+  <data name="FtpSessionUnsupported" xml:space="preserve">
+    <value>FTP-сервер не поддерживает эту операцию.</value>
+  </data>
+  <data name="HexBytesListName" xml:space="preserve">
+    <value>Байты файла</value>
+  </data>
+  <data name="HostActionUnsupported" xml:space="preserve">
+    <value>Это расположение не поддерживает данное действие.</value>
+  </data>
+  <data name="HostCanceled" xml:space="preserve">
+    <value>Файловая операция отменена.</value>
+  </data>
+  <data name="HostConnectionClosed" xml:space="preserve">
+    <value>Подключение к этим файлам закрыто.</value>
+  </data>
+  <data name="HostFailed" xml:space="preserve">
+    <value>Asura не удалось завершить работу с файлами.</value>
+  </data>
+  <data name="HostFilesChanged" xml:space="preserve">
+    <value>Файлы изменились во время работы с ними в Asura.</value>
+  </data>
+  <data name="HostInvalidLocation" xml:space="preserve">
+    <value>Asura не может открыть это расположение в данном подключении.</value>
+  </data>
+  <data name="HostKeyChangedTitle" xml:space="preserve">
+    <value>Ключ хоста SSH изменился</value>
+  </data>
+  <data name="HostKeyCheckFailed" xml:space="preserve">
+    <value>{detail} Asura не удалось проверить ключ хоста сервера. {reason}</value>
+  </data>
+  <data name="HostKeyReviewCanceled" xml:space="preserve">
+    <value>Ключ хоста не добавлен в доверенные, так как проверка была отменена.</value>
+  </data>
+  <data name="HostKeyReviewTitle" xml:space="preserve">
+    <value>Проверка ключа хоста SSH</value>
+  </data>
+  <data name="HostKeyTrustRefused" xml:space="preserve">
+    <value>Asura не может доверять ключу хоста, пока не заполнены все настройки провайдера. Проверьте каждое значение и повторите попытку.</value>
+  </data>
+  <data name="HostKeyTrusted" xml:space="preserve">
+    <value>Ключ хоста добавлен в доверенные</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>Ключ хоста сервера добавлен в доверенные. Повторная проверка расположения файлов…</value>
+  </data>
+  <data name="HostKeyUnknownTitle" xml:space="preserve">
+    <value>Неизвестный ключ хоста SSH</value>
+  </data>
+  <data name="HostNotAllowed" xml:space="preserve">
+    <value>У Asura сейчас нет разрешения на изменение этих файлов.</value>
+  </data>
+  <data name="HostTimedOut" xml:space="preserve">
+    <value>Файловая операция не завершилась вовремя.</value>
+  </data>
+  <data name="ImageOpenFailed" xml:space="preserve">
+    <value>Asura не удалось открыть изображение. Повторите попытку.</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>Предпросмотр изображений недоступен для этого расположения.</value>
+  </data>
+  <data name="ImageUnreadable" xml:space="preserve">
+    <value>Asura не удалось показать это изображение. Возможно, оно повреждено или имеет неподдерживаемый формат.</value>
+  </data>
+  <data name="IssueAlreadyExists" xml:space="preserve">
+    <value>Расположение назначения уже существует</value>
+  </data>
+  <data name="IssueAlreadyExistsAction" xml:space="preserve">
+    <value>Выберите «Пропустить», «Заменить» или «Оставить оба», затем повторите попытку.</value>
+  </data>
+  <data name="IssueAuthenticationFailed" xml:space="preserve">
+    <value>Ошибка аутентификации</value>
+  </data>
+  <data name="IssueAuthenticationFailedAction" xml:space="preserve">
+    <value>Проверьте способ входа для этого подключения и повторите попытку.</value>
+  </data>
+  <data name="IssueCanceledAction" xml:space="preserve">
+    <value>Повторите попытку, когда будете готовы.</value>
+  </data>
+  <data name="IssueChanged" xml:space="preserve">
+    <value>Элемент изменился</value>
+  </data>
+  <data name="IssueChangedAction" xml:space="preserve">
+    <value>Обновите список и повторите попытку.</value>
+  </data>
+  <data name="IssueConfiguration" xml:space="preserve">
+    <value>Расположение файлов недоступно</value>
+  </data>
+  <data name="IssueConfigurationAction" xml:space="preserve">
+    <value>Выберите расположение файлов или настройте его в разделе «Настройки».</value>
+  </data>
+  <data name="IssueConflict" xml:space="preserve">
+    <value>Конфликт файлов</value>
+  </data>
+  <data name="IssueConflictAction" xml:space="preserve">
+    <value>Обновите список, а затем выберите: заменить, переименовать или пропустить.</value>
+  </data>
+  <data name="IssueFolderNotEmpty" xml:space="preserve">
+    <value>Папка не пуста</value>
+  </data>
+  <data name="IssueFolderNotEmptyAction" xml:space="preserve">
+    <value>Сначала удалите содержимое папки или выберите рекурсивное удаление вместе с содержимым.</value>
+  </data>
+  <data name="IssueInUse" xml:space="preserve">
+    <value>Файл используется</value>
+  </data>
+  <data name="IssueInUseAction" xml:space="preserve">
+    <value>Закройте приложение или остановите процесс, использующий этот элемент, затем повторите попытку.</value>
+  </data>
+  <data name="IssueInvalidLocation" xml:space="preserve">
+    <value>Расположение недоступно</value>
+  </data>
+  <data name="IssueInvalidLocationAction" xml:space="preserve">
+    <value>Проверьте путь или перейдите в родительскую папку и выберите элемент там.</value>
+  </data>
+  <data name="IssueInvalidName" xml:space="preserve">
+    <value>Недопустимое имя</value>
+  </data>
+  <data name="IssueInvalidNameAction" xml:space="preserve">
+    <value>Выберите более короткое имя без косых черт и символов, которые не поддерживаются в этом расположении.</value>
+  </data>
+  <data name="IssueNotFound" xml:space="preserve">
+    <value>Элемент не найден</value>
+  </data>
+  <data name="IssueNotFoundAction" xml:space="preserve">
+    <value>Возможно, он был перемещён или удалён. Обновите список, чтобы увидеть актуальное содержимое папки.</value>
+  </data>
+  <data name="IssueOffline" xml:space="preserve">
+    <value>Подключение не в сети</value>
+  </data>
+  <data name="IssueOfflineAction" xml:space="preserve">
+    <value>Проверьте подключение и повторите попытку.</value>
+  </data>
+  <data name="IssueOutsideRoot" xml:space="preserve">
+    <value>За пределами этого подключения</value>
+  </data>
+  <data name="IssueOutsideRootAction" xml:space="preserve">
+    <value>Выберите расположение внутри корневой папки подключения или измените корневой путь подключения.</value>
+  </data>
+  <data name="IssuePartial" xml:space="preserve">
+    <value>Не завершено</value>
+  </data>
+  <data name="IssuePartialAction" xml:space="preserve">
+    <value>Повторите попытку, затем проверьте расположение назначения перед продолжением.</value>
+  </data>
+  <data name="IssuePermissionDenied" xml:space="preserve">
+    <value>Доступ запрещён</value>
+  </data>
+  <data name="IssuePermissionDeniedAction" xml:space="preserve">
+    <value>Проверьте права доступа к элементу или выберите другое расположение.</value>
+  </data>
+  <data name="IssueQuotaExceeded" xml:space="preserve">
+    <value>Достигнут предел хранилища</value>
+  </data>
+  <data name="IssueQuotaExceededAction" xml:space="preserve">
+    <value>Освободите место или выберите другое расположение назначения.</value>
+  </data>
+  <data name="IssueTooLarge" xml:space="preserve">
+    <value>Слишком большой размер</value>
+  </data>
+  <data name="IssueTooLargeAction" xml:space="preserve">
+    <value>Выберите меньше элементов или элементы меньшего размера и повторите попытку.</value>
+  </data>
+  <data name="IssueTrustRequired" xml:space="preserve">
+    <value>Требуется подтверждение доверия</value>
+  </data>
+  <data name="IssueTrustRequiredAction" xml:space="preserve">
+    <value>Проверьте сертификат подключения или ключ хоста и повторите попытку.</value>
+  </data>
+  <data name="IssueUnexpectedAction" xml:space="preserve">
+    <value>Проверьте подключение в разделе «Настройки» и повторите попытку.</value>
+  </data>
+  <data name="IssueUnexpectedRetryAction" xml:space="preserve">
+    <value>Повторите попытку. Если ошибка сохраняется, проверьте подключение в разделе «Настройки».</value>
+  </data>
+  <data name="IssueUnknownProfile" xml:space="preserve">
+    <value>Расположение файлов не найдено</value>
+  </data>
+  <data name="IssueUnknownProfileAction" xml:space="preserve">
+    <value>Выберите другое расположение файлов или настройте его в разделе «Настройки».</value>
+  </data>
+  <data name="IssueUnsupported" xml:space="preserve">
+    <value>Здесь не поддерживается</value>
+  </data>
+  <data name="IssueUnsupportedAction" xml:space="preserve">
+    <value>Попробуйте другое действие или расположение.</value>
+  </data>
+  <data name="IssueValidation" xml:space="preserve">
+    <value>Проверьте сведения о файле</value>
+  </data>
+  <data name="IssueValidationAction" xml:space="preserve">
+    <value>Исправьте выделенное значение и повторите попытку.</value>
+  </data>
+  <data name="ItemAlreadyInDestination" xml:space="preserve">
+    <value>Элемент уже находится в этом расположении назначения.</value>
+  </data>
+  <data name="ItemCountAtLeast" xml:space="preserve">
+    <value>{count, plural, one {#+ элемент} few {#+ элемента} many {#+ элементов} other {#+ элементов}}</value>
+  </data>
+  <data name="ItemCountName" xml:space="preserve">
+    <value>Количество элементов в файлах</value>
+  </data>
+  <data name="ItemsLoaded" xml:space="preserve">
+    <value>{count, plural, one {Загружен # элемент…} few {Загружено # элемента…} many {Загружено # элементов…} other {Загружено # элементов…}}</value>
+  </data>
+  <data name="ItemsLoadedSoFar" xml:space="preserve">
+    <value>{count, plural, one {Загружен # элемент} few {Загружено # элемента} many {Загружено # элементов} other {Загружено # элементов}}</value>
+  </data>
+  <data name="KindAlias" xml:space="preserve">
+    <value>Псевдоним</value>
+  </data>
+  <data name="LayoutLabel" xml:space="preserve">
+    <value>Вид</value>
+  </data>
+  <data name="ListingFailed" xml:space="preserve">
+    <value>Непредвиденный сбой файлового провайдера при получении списка элементов в этом расположении.</value>
+  </data>
+  <data name="LoadingFilesBody" xml:space="preserve">
+    <value>Чтение этого расположения у выбранного провайдера.</value>
+  </data>
+  <data name="LoadingFilesHeading" xml:space="preserve">
+    <value>Загрузка файлов</value>
+  </data>
+  <data name="LoadingFolder" xml:space="preserve">
+    <value>Загрузка папки…</value>
+  </data>
+  <data name="LoadingFolderName" xml:space="preserve">
+    <value>Загрузка папки файлов</value>
+  </data>
+  <data name="LoadingName" xml:space="preserve">
+    <value>Загрузка файлов</value>
+  </data>
+  <data name="LocalProviderAccessDenied" xml:space="preserve">
+    <value>У вас нет прав на выполнение этого действия с данным элементом.</value>
+  </data>
+  <data name="LocalProviderAtomicFolderReplace" xml:space="preserve">
+    <value>Атомарная замена папок не поддерживается.</value>
+  </data>
+  <data name="LocalProviderBufferTooLarge" xml:space="preserve">
+    <value>Запрошенный буфер превышает ограничение провайдера.</value>
+  </data>
+  <data name="LocalProviderCanceled" xml:space="preserve">
+    <value>Файловая операция отменена.</value>
+  </data>
+  <data name="LocalProviderChangePermissionsFailed" xml:space="preserve">
+    <value>Не удалось изменить права доступа.</value>
+  </data>
+  <data name="LocalProviderContinuationInvalid" xml:space="preserve">
+    <value>Недействительный токен продолжения списка.</value>
+  </data>
+  <data name="LocalProviderCreateFolderFailed" xml:space="preserve">
+    <value>Не удалось создать папку.</value>
+  </data>
+  <data name="LocalProviderDeleteFailed" xml:space="preserve">
+    <value>Не удалось удалить элемент.</value>
+  </data>
+  <data name="LocalProviderDestinationExists" xml:space="preserve">
+    <value>Расположение назначения уже существует.</value>
+  </data>
+  <data name="LocalProviderDestinationMissing" xml:space="preserve">
+    <value>Расположение назначения не существует.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionMissing" xml:space="preserve">
+    <value>Версия расположения назначения не может совпадать, так как оно не существует.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionStale" xml:space="preserve">
+    <value>Версия расположения назначения устарела.</value>
+  </data>
+  <data name="LocalProviderDiskFull" xml:space="preserve">
+    <value>Недостаточно свободного места.</value>
+  </data>
+  <data name="LocalProviderFolderGone" xml:space="preserve">
+    <value>Папка больше не существует. Возможно, она была перемещена или удалена.</value>
+  </data>
+  <data name="LocalProviderFolderNotEmpty" xml:space="preserve">
+    <value>Папка не пуста.</value>
+  </data>
+  <data name="LocalProviderFolderOverLink" xml:space="preserve">
+    <value>Папка не может заменить ссылку или точку повторной обработки.</value>
+  </data>
+  <data name="LocalProviderFolderReplaceFile" xml:space="preserve">
+    <value>Папку нельзя заменить файлом.</value>
+  </data>
+  <data name="LocalProviderIoFailed" xml:space="preserve">
+    <value>Asura не удалось завершить работу с этим элементом.</value>
+  </data>
+  <data name="LocalProviderItemGone" xml:space="preserve">
+    <value>Элемент больше не существует. Возможно, он был перемещён или удалён.</value>
+  </data>
+  <data name="LocalProviderLinksNotFollowed" xml:space="preserve">
+    <value>Этот провайдер не разрешает переходить по символическим ссылкам или точкам повторной обработки.</value>
+  </data>
+  <data name="LocalProviderListFoldersOnly" xml:space="preserve">
+    <value>Получить список содержимого можно только для папок.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>Элементы были скопированы в расположение назначения, но удаление исходных файлов отменено. Удалите исходные файлы вручную, если они больше не нужны.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteDenied" xml:space="preserve">
+    <value>Элементы были скопированы в расположение назначения, но у вас нет прав на удаление исходных файлов.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteFailed" xml:space="preserve">
+    <value>Элементы были скопированы в расположение назначения, но Asura не удалось удалить исходные файлы. Убедитесь, что они не открыты в другом приложении, а затем удалите их.</value>
+  </data>
+  <data name="LocalProviderNameExists" xml:space="preserve">
+    <value>Элемент с таким именем уже существует.</value>
+  </data>
+  <data name="LocalProviderNonFolderExists" xml:space="preserve">
+    <value>В расположении назначения уже существует элемент, не являющийся папкой.</value>
+  </data>
+  <data name="LocalProviderOpenParentFailed" xml:space="preserve">
+    <value>Не удалось открыть родительскую папку.</value>
+  </data>
+  <data name="LocalProviderOpenRootFailed" xml:space="preserve">
+    <value>Не удалось открыть корневую папку расположения.</value>
+  </data>
+  <data name="LocalProviderOtherProfile" xml:space="preserve">
+    <value>Расположение принадлежит другому профилю файлового провайдера или источнику.</value>
+  </data>
+  <data name="LocalProviderOutsideRoot" xml:space="preserve">
+    <value>Разрешённое расположение находится за пределами настроенного корневого каталога провайдера.</value>
+  </data>
+  <data name="LocalProviderPageTooLarge" xml:space="preserve">
+    <value>Запрошенный размер страницы превышает ограничение провайдера.</value>
+  </data>
+  <data name="LocalProviderParentNotFolder" xml:space="preserve">
+    <value>Родительский элемент назначения не является папкой.</value>
+  </data>
+  <data name="LocalProviderPathRequired" xml:space="preserve">
+    <value>Локальному файловому провайдеру требуется расположение с иерархическим путём.</value>
+  </data>
+  <data name="LocalProviderPathTooLong" xml:space="preserve">
+    <value>Путь слишком длинный. Используйте более короткое имя или папку ближе к корню.</value>
+  </data>
+  <data name="LocalProviderPermissionBitsOnly" xml:space="preserve">
+    <value>Локальная файловая система описывается битами прав доступа, а не списком разрешений.</value>
+  </data>
+  <data name="LocalProviderPermissionsDenied" xml:space="preserve">
+    <value>Этой учётной записи не разрешено изменять права доступа к этому элементу.</value>
+  </data>
+  <data name="LocalProviderPermissionsFailed" xml:space="preserve">
+    <value>Файловая система отклонила чтение или изменение прав доступа к этому элементу.</value>
+  </data>
+  <data name="LocalProviderPermissionsItemGone" xml:space="preserve">
+    <value>Этого элемента больше нет.</value>
+  </data>
+  <data name="LocalProviderPermissionsUnsupported" xml:space="preserve">
+    <value>Эта файловая система не хранит права доступа.</value>
+  </data>
+  <data name="LocalProviderReadFolder" xml:space="preserve">
+    <value>Папку нельзя прочитать как файл.</value>
+  </data>
+  <data name="LocalProviderReadOffset" xml:space="preserve">
+    <value>Запрошенное смещение чтения находится за пределами конца файла.</value>
+  </data>
+  <data name="LocalProviderReadSpecial" xml:space="preserve">
+    <value>Этот провайдер не может открывать ссылки или специальные файлы.</value>
+  </data>
+  <data name="LocalProviderReadTooLarge" xml:space="preserve">
+    <value>Запрошенный объём чтения превышает ограничение провайдера на чтение или размер буфера.</value>
+  </data>
+  <data name="LocalProviderRenameIntoDescendant" xml:space="preserve">
+    <value>Папку нельзя переименовать в одну из её дочерних папок.</value>
+  </data>
+  <data name="LocalProviderRenameOverLink" xml:space="preserve">
+    <value>Переименование не может заменить ссылку или точку повторной обработки.</value>
+  </data>
+  <data name="LocalProviderRenameSame" xml:space="preserve">
+    <value>Исходное и целевое расположения при переименовании совпадают.</value>
+  </data>
+  <data name="LocalProviderRootCreate" xml:space="preserve">
+    <value>Нельзя создать или заменить корневую папку провайдера.</value>
+  </data>
+  <data name="LocalProviderRootDelete" xml:space="preserve">
+    <value>Настроенную корневую папку провайдера нельзя удалить.</value>
+  </data>
+  <data name="LocalProviderRootRename" xml:space="preserve">
+    <value>Корневую папку провайдера нельзя переименовать или заменить.</value>
+  </data>
+  <data name="LocalProviderRootReplaceFile" xml:space="preserve">
+    <value>Корневую папку провайдера нельзя заменить файлом.</value>
+  </data>
+  <data name="LocalProviderRootUnchangeable" xml:space="preserve">
+    <value>Корневую папку этого расположения нельзя изменить.</value>
+  </data>
+  <data name="LocalProviderSharingViolation" xml:space="preserve">
+    <value>Этот объект используется другим приложением.</value>
+  </data>
+  <data name="LocalProviderSourceChanged" xml:space="preserve">
+    <value>Источник изменился во время чтения.</value>
+  </data>
+  <data name="LocalProviderSourceEnded" xml:space="preserve">
+    <value>Источник завершился раньше заявленной длины содержимого.</value>
+  </data>
+  <data name="LocalProviderTransferFolderWithLink" xml:space="preserve">
+    <value>Папку, содержащую ссылку или точку повторной обработки, нельзя передать.</value>
+  </data>
+  <data name="LocalProviderTransferIntoDescendant" xml:space="preserve">
+    <value>Папку нельзя передать в один из её дочерних элементов.</value>
+  </data>
+  <data name="LocalProviderTransferOverFolder" xml:space="preserve">
+    <value>Передача файла не может заменить папку.</value>
+  </data>
+  <data name="LocalProviderTransferOverLink" xml:space="preserve">
+    <value>Передача не может заменить ссылку или точку повторной обработки.</value>
+  </data>
+  <data name="LocalProviderTransferRoot" xml:space="preserve">
+    <value>Передача не может переместить или заменить настроенную корневую папку провайдера.</value>
+  </data>
+  <data name="LocalProviderTransferSame" xml:space="preserve">
+    <value>Источник и назначение передачи указывают на одно и то же расположение.</value>
+  </data>
+  <data name="LocalProviderTransferSizeChanged" xml:space="preserve">
+    <value>Размер источника изменился во время передачи.</value>
+  </data>
+  <data name="LocalProviderTransferSourceChanged" xml:space="preserve">
+    <value>Источник передачи изменился до фиксации назначения.</value>
+  </data>
+  <data name="LocalProviderTransferSpecial" xml:space="preserve">
+    <value>Ссылки, точки повторной обработки и специальные файлы нельзя передавать.</value>
+  </data>
+  <data name="LocalProviderVersionStale" xml:space="preserve">
+    <value>Запрошенная версия расположения устарела.</value>
+  </data>
+  <data name="LocalProviderVersionedDestination" xml:space="preserve">
+    <value>Для версионированного назначения требуется то же условие совпадения версии.</value>
+  </data>
+  <data name="LocalProviderWindowsInvalidName" xml:space="preserve">
+    <value>Расположение содержит имя, недопустимое в Windows.</value>
+  </data>
+  <data name="LocalProviderWriteOverLink" xml:space="preserve">
+    <value>Ссылку или точку повторной обработки нельзя заменить операцией записи.</value>
+  </data>
+  <data name="LocalProviderWriteOverSpecial" xml:space="preserve">
+    <value>Назначение является специальным файлом, который этот провайдер не может заменить.</value>
+  </data>
+  <data name="LocalRootRequired" xml:space="preserve">
+    <value>Требуется указать локальную корневую папку.</value>
+  </data>
+  <data name="LocationConnected" xml:space="preserve">
+    <value>Расположение файлов подключено</value>
+  </data>
+  <data name="LocationEmpty" xml:space="preserve">
+    <value>Это расположение пусто</value>
+  </data>
+  <data name="LocationNotTypeable" xml:space="preserve">
+    <value>Расположения для этого провайдера нельзя ввести вручную. Выберите папку в списке.</value>
+  </data>
+  <data name="LocationRefused" xml:space="preserve">
+    <value>Asura не может открыть это расположение. Имя папки не может быть «.» или «..» и не должно содержать нулевой символ. Проверьте расположение и повторите попытку.</value>
+  </data>
+  <data name="LocationUnavailableBody" xml:space="preserve">
+    <value>Нажмите «Повторить», чтобы снова прочитать это расположение.</value>
+  </data>
+  <data name="LocationUnavailableHeading" xml:space="preserve">
+    <value>Расположение недоступно</value>
+  </data>
+  <data name="LocationUnavailableStatus" xml:space="preserve">
+    <value>Расположение недоступно</value>
+  </data>
+  <data name="MarkdownCopyAll" xml:space="preserve">
+    <value>Копировать весь Markdown</value>
+  </data>
+  <data name="MarkdownDocumentName" xml:space="preserve">
+    <value>Документ Markdown, прокрутите, чтобы прочитать все блоки</value>
+  </data>
+  <data name="MarkdownLargeBlock" xml:space="preserve">
+    <value>Крупный блок показан как прокручиваемый исходный текст. Весь текст сохранён.</value>
+  </data>
+  <data name="MarkdownNextColumns" xml:space="preserve">
+    <value>Следующие столбцы</value>
+  </data>
+  <data name="MarkdownNextRows" xml:space="preserve">
+    <value>Следующие строки</value>
+  </data>
+  <data name="MarkdownPlainTextName" xml:space="preserve">
+    <value>Сообщение показано в виде обычного текста</value>
+  </data>
+  <data name="MarkdownPreviousColumns" xml:space="preserve">
+    <value>Предыдущие столбцы</value>
+  </data>
+  <data name="MarkdownPreviousRows" xml:space="preserve">
+    <value>Предыдущие строки</value>
+  </data>
+  <data name="MarkdownRendering" xml:space="preserve">
+    <value>Отрисовка сообщения…</value>
+  </data>
+  <data name="MarkdownRenderingName" xml:space="preserve">
+    <value>Отрисовка сообщения Markdown</value>
+  </data>
+  <data name="MarkdownTableHelp" xml:space="preserve">
+    <value>Прокрутите по горизонтали, чтобы прочитать все столбцы таблицы.</value>
+  </data>
+  <data name="MarkdownTableName" xml:space="preserve">
+    <value>Прокручиваемая таблица Markdown</value>
+  </data>
+  <data name="MarkdownTableRange" xml:space="preserve">
+    <value>Строки таблицы {firstRow, number}–{lastRow, number} из {rowCount, number}; столбцы {firstColumn, number}–{lastColumn, number} из {columnCount, number}.</value>
+  </data>
+  <data name="MermaidDiagramName" xml:space="preserve">
+    <value>Отрисованная диаграмма Mermaid</value>
+  </data>
+  <data name="MetadataFailed" xml:space="preserve">
+    <value>Непредвиденный сбой провайдера при чтении метаданных объекта.</value>
+  </data>
+  <data name="MissingCredential" xml:space="preserve">
+    <value>Отсутствуют учётные данные</value>
+  </data>
+  <data name="MissingReference" xml:space="preserve">
+    <value>Отсутствует · {reference}</value>
+  </data>
+  <data name="MoreActionsTooltip" xml:space="preserve">
+    <value>Дополнительные действия с файлами</value>
+  </data>
+  <data name="MoveToTrashDenied" xml:space="preserve">
+    <value>Не удалось переместить «{name}» в Корзину, так как у вас нет прав на изменение этого объекта.</value>
+  </data>
+  <data name="MoveToTrashFailed" xml:space="preserve">
+    <value>Не удалось переместить «{name}» в Корзину. Убедитесь, что объект не открыт в другом приложении, и повторите попытку.</value>
+  </data>
+  <data name="MoveToTrashFailedAction" xml:space="preserve">
+    <value>Убедитесь, что у вас есть права на изменение этой папки, и повторите попытку.</value>
+  </data>
+  <data name="MoveToTrashFailedTitle" xml:space="preserve">
+    <value>Не удалось переместить в Корзину</value>
+  </data>
+  <data name="MustBindStartupLocation" xml:space="preserve">
+    <value>Эта панель «Файлы» должна сначала привязать своё точное сохранённое начальное расположение, прежде чем переходить в другое место.</value>
+  </data>
+  <data name="NameRefused" xml:space="preserve">
+    <value>Это имя нельзя использовать. Имя не может быть «.» или «..», содержать символ «/» или нулевой символ. Выберите другое имя.</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Новое подключение к файлам</value>
+  </data>
+  <data name="NewFolderButton" xml:space="preserve">
+    <value>Создать</value>
+  </data>
+  <data name="NewFolderTitle" xml:space="preserve">
+    <value>Новая папка</value>
+  </data>
+  <data name="NextArchivePageName" xml:space="preserve">
+    <value>Следующая страница архива</value>
+  </data>
+  <data name="NextPage" xml:space="preserve">
+    <value>Следующая страница</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Следующая страница</value>
+  </data>
+  <data name="NextPdfPageName" xml:space="preserve">
+    <value>Следующая страница PDF</value>
+  </data>
+  <data name="NoHostedSession" xml:space="preserve">
+    <value>Для этой панели недоступна размещённая сессия файлового провайдера.</value>
+  </data>
+  <data name="NoItems" xml:space="preserve">
+    <value>Нет элементов</value>
+  </data>
+  <data name="NoLocalProviderForDownload" xml:space="preserve">
+    <value>В этой сессии нет локального провайдера для скачивания.</value>
+  </data>
+  <data name="NoLongerInTrash" xml:space="preserve">
+    <value>«{name}» больше не находится в Корзине.</value>
+  </data>
+  <data name="NoMatchesForFilter" xml:space="preserve">
+    <value>Нет файлов или папок, соответствующих фильтру «{filter}».</value>
+  </data>
+  <data name="NoMatchingItems" xml:space="preserve">
+    <value>Нет подходящих элементов</value>
+  </data>
+  <data name="NoProvidersConfigured" xml:space="preserve">
+    <value>Файловые провайдеры не настроены</value>
+  </data>
+  <data name="NoSearchResultsName" xml:space="preserve">
+    <value>Поиск файлов не дал результатов</value>
+  </data>
+  <data name="NoStoredCredential" xml:space="preserve">
+    <value>Нет сохранённых учётных данных</value>
+  </data>
+  <data name="OnlyRegularItemsTransfer" xml:space="preserve">
+    <value>Передавать можно только обычные файлы и папки.</value>
+  </data>
+  <data name="OpenExternallyFailed" xml:space="preserve">
+    <value>Не удалось открыть файл в приложении по умолчанию.</value>
+  </data>
+  <data name="OpenMoreActionsName" xml:space="preserve">
+    <value>Открыть дополнительные действия с файлами</value>
+  </data>
+  <data name="OpenSortAndViewOptionsName" xml:space="preserve">
+    <value>Открыть параметры сортировки и вида файлов</value>
+  </data>
+  <data name="OpenSshConnectionToReview" xml:space="preserve">
+    <value>{detail} Откройте указанное SSH-подключение, чтобы проверить ключ его хоста.</value>
+  </data>
+  <data name="OpeningSavedConnection" xml:space="preserve">
+    <value>Открытие сохранённого подключения…</value>
+  </data>
+  <data name="PanelAccessRequiredName" xml:space="preserve">
+    <value>Требуется доступ к панели «Файлы»</value>
+  </data>
+  <data name="PanelClientContainerRoot" xml:space="preserve">
+    <value>Корень контейнера</value>
+  </data>
+  <data name="PanelClientFileTooLargeToOpen" xml:space="preserve">
+    <value>Размер этого файла — {size} байт; здесь можно открывать файлы размером не более {limit} байт.</value>
+  </data>
+  <data name="PanelClientItem" xml:space="preserve">
+    <value>Элемент</value>
+  </data>
+  <data name="PanelClientLocationGone" xml:space="preserve">
+    <value>Это расположение файлов больше не существует.</value>
+  </data>
+  <data name="PanelClientLocationUnavailable" xml:space="preserve">
+    <value>Asura не может открыть это расположение в этом подключении.</value>
+  </data>
+  <data name="PanelClientLostPlace" xml:space="preserve">
+    <value>Asura потеряла текущую позицию в списке элементов папки.</value>
+  </data>
+  <data name="PanelClientOpenLimit" xml:space="preserve">
+    <value>Открытие этого файла здесь ограничено {limit} байтами.</value>
+  </data>
+  <data name="PanelClientPageTooLarge" xml:space="preserve">
+    <value>Запрошенный размер страницы превышает ограничение этого провайдера.</value>
+  </data>
+  <data name="PanelClientPreviewCacheFailed" xml:space="preserve">
+    <value>Не удалось сохранить файл в кэше предпросмотра.</value>
+  </data>
+  <data name="PanelClientPreviewTooLarge" xml:space="preserve">
+    <value>Размер предпросмотра превышает допустимый для этого расположения.</value>
+  </data>
+  <data name="PanelClientPreviewUnconfirmed" xml:space="preserve">
+    <value>Расположение вернуло предпросмотр, который Asura не смогла подтвердить.</value>
+  </data>
+  <data name="PanelClientRenameSameLocation" xml:space="preserve">
+    <value>Элемент можно переименовать только в пределах его собственного расположения.</value>
+  </data>
+  <data name="PanelClientVersionUnknown" xml:space="preserve">
+    <value>Asura не смогла определить, какую версию элемента нужно изменить.</value>
+  </data>
+  <data name="PanelContentsName" xml:space="preserve">
+    <value>Содержимое панели «Файлы»</value>
+  </data>
+  <data name="PanelEmptyLocationName" xml:space="preserve">
+    <value>Пустое расположение панели «Файлы»</value>
+  </data>
+  <data name="PanelLoadingName" xml:space="preserve">
+    <value>Загрузка панели «Файлы»</value>
+  </data>
+  <data name="PanelNoSearchResultsName" xml:space="preserve">
+    <value>Поиск на панели «Файлы» не дал результатов</value>
+  </data>
+  <data name="PanelRecoverableErrorName" xml:space="preserve">
+    <value>Устранимая ошибка панели «Файлы»</value>
+  </data>
+  <data name="PanelSessionClosed" xml:space="preserve">
+    <value>Сессия панели файлов закрыта.</value>
+  </data>
+  <data name="PanelSessionTransferNotOwned" xml:space="preserve">
+    <value>Эта передача не принадлежит данной сессии панели файлов.</value>
+  </data>
+  <data name="PanelUnavailableName" xml:space="preserve">
+    <value>Панель «Файлы» недоступна</value>
+  </data>
+  <data name="PanelUnsupportedName" xml:space="preserve">
+    <value>Расположение панели «Файлы» не поддерживается</value>
+  </data>
+  <data name="ParentFolder" xml:space="preserve">
+    <value>Родительская папка</value>
+  </data>
+  <data name="PartiesOn" xml:space="preserve">
+    <value>{parties} на {connection}</value>
+  </data>
+  <data name="PartyAuthenticatedUsers" xml:space="preserve">
+    <value>Аутентифицированные пользователи</value>
+  </data>
+  <data name="PartyEveryone" xml:space="preserve">
+    <value>Все</value>
+  </data>
+  <data name="PartyGroup" xml:space="preserve">
+    <value>Группа</value>
+  </data>
+  <data name="PartyLogDelivery" xml:space="preserve">
+    <value>Доставка журналов</value>
+  </data>
+  <data name="PartyOwner" xml:space="preserve">
+    <value>Владелец</value>
+  </data>
+  <data name="PasteNothing" xml:space="preserve">
+    <value>Сначала скопируйте или вырежьте файл или папку.</value>
+  </data>
+  <data name="PdfOpenFailed" xml:space="preserve">
+    <value>Asura не смогла открыть PDF. Повторите попытку.</value>
+  </data>
+  <data name="PdfPageFailed" xml:space="preserve">
+    <value>Asura не смогла показать эту страницу. Попробуйте другую страницу.</value>
+  </data>
+  <data name="PdfPageStatus" xml:space="preserve">
+    <value>Страница {page, number} из {count, number}</value>
+  </data>
+  <data name="PdfPreviewUnavailable" xml:space="preserve">
+    <value>Предпросмотр PDF недоступен в этой версии Asura.</value>
+  </data>
+  <data name="PdfUnreadable" xml:space="preserve">
+    <value>Asura не смогла открыть этот PDF. Возможно, файл повреждён или защищён паролем.</value>
+  </data>
+  <data name="PermissionBitsName" xml:space="preserve">
+    <value>Биты прав доступа</value>
+  </data>
+  <data name="PermissionBitsOn" xml:space="preserve">
+    <value>Биты прав доступа на {connection}</value>
+  </data>
+  <data name="PermissionsTitle" xml:space="preserve">
+    <value>Права доступа для «{name}»</value>
+  </data>
+  <data name="PreparingPreviewName" xml:space="preserve">
+    <value>Подготовка предпросмотра</value>
+  </data>
+  <data name="PreparingProvider" xml:space="preserve">
+    <value>Подготовка файлового провайдера</value>
+  </data>
+  <data name="PressSpaceToPreview" xml:space="preserve">
+    <value>Нажмите Пробел для предпросмотра</value>
+  </data>
+  <data name="PreviewCacheOnDisk" xml:space="preserve">
+    <value>Сейчас на диске: {size}.</value>
+  </data>
+  <data name="PreviewDownloadFile" xml:space="preserve">
+    <value>Для предпросмотра этот файл будет скачан во временное расположение.</value>
+  </data>
+  <data name="PreviewDownloadSize" xml:space="preserve">
+    <value>Для предпросмотра во временное расположение будет скачано {size}.</value>
+  </data>
+  <data name="PreviewFailed" xml:space="preserve">
+    <value>Непредвиденный сбой предпросмотра.</value>
+  </data>
+  <data name="PreviewHidden" xml:space="preserve">
+    <value>Предпросмотр скрыт</value>
+  </data>
+  <data name="PreviewOrHexName" xml:space="preserve">
+    <value>Показать предпросмотр или Hex</value>
+  </data>
+  <data name="PreviewOrOtherName" xml:space="preserve">
+    <value>Показать предпросмотр или {label}</value>
+  </data>
+  <data name="PreviewOrSourceName" xml:space="preserve">
+    <value>Показать предпросмотр или исходный код</value>
+  </data>
+  <data name="PreviewSegment" xml:space="preserve">
+    <value>Предпросмотр</value>
+  </data>
+  <data name="PreviewSegmentHex" xml:space="preserve">
+    <value>Hex</value>
+  </data>
+  <data name="PreviewSegmentSource" xml:space="preserve">
+    <value>Исходный код</value>
+  </data>
+  <data name="PreviewTableColumn" xml:space="preserve">
+    <value>Столбец {number, number}</value>
+  </data>
+  <data name="PreviewTableRowsName" xml:space="preserve">
+    <value>Строки</value>
+  </data>
+  <data name="PreviewTitle" xml:space="preserve">
+    <value>Предпросмотр</value>
+  </data>
+  <data name="PreviewVisible" xml:space="preserve">
+    <value>Предпросмотр показан</value>
+  </data>
+  <data name="PreviewsNotCached" xml:space="preserve">
+    <value>Предпросмотры не кэшируются.</value>
+  </data>
+  <data name="PreviousArchivePageName" xml:space="preserve">
+    <value>Предыдущая страница архива</value>
+  </data>
+  <data name="PreviousPage" xml:space="preserve">
+    <value>Предыдущая страница</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Предыдущая страница</value>
+  </data>
+  <data name="PreviousPdfPageName" xml:space="preserve">
+    <value>Предыдущая страница PDF</value>
+  </data>
+  <data name="PrivilegeFullControl" xml:space="preserve">
+    <value>Полный доступ</value>
+  </data>
+  <data name="PrivilegeNone" xml:space="preserve">
+    <value>Нет доступа</value>
+  </data>
+  <data name="PrivilegeOfParty" xml:space="preserve">
+    <value>Что разрешено для {name}</value>
+  </data>
+  <data name="PrivilegeReadOnly" xml:space="preserve">
+    <value>Только чтение</value>
+  </data>
+  <data name="PrivilegeReadWrite" xml:space="preserve">
+    <value>Чтение и запись</value>
+  </data>
+  <data name="PrivilegeWriteOnly" xml:space="preserve">
+    <value>Только запись</value>
+  </data>
+  <data name="ProviderAccessControlUnsupported" xml:space="preserve">
+    <value>Это подключение не содержит сведений о том, кто может читать или изменять его файлы.</value>
+  </data>
+  <data name="ProviderConfigCredentialEncoding" xml:space="preserve">
+    <value>Учётные данные провайдера должны содержать корректный текст UTF-8.</value>
+  </data>
+  <data name="ProviderConfigCredentialReadFailed" xml:space="preserve">
+    <value>Asura не смогла прочитать учётные данные провайдера из {store}. Убедитесь, что хранилище разблокировано, и повторите попытку.</value>
+  </data>
+  <data name="ProviderConfigFtpDataMode" xml:space="preserve">
+    <value>Недопустимый режим передачи данных FTP.</value>
+  </data>
+  <data name="ProviderConfigFtpSecurity" xml:space="preserve">
+    <value>Недопустимый режим защиты транспорта FTP.</value>
+  </data>
+  <data name="ProviderConfigKindUnsupported" xml:space="preserve">
+    <value>Этот тип файлового провайдера не поддерживается.</value>
+  </data>
+  <data name="ProviderConfigLocalRootAbsolute" xml:space="preserve">
+    <value>Корневой путь локального провайдера должен быть абсолютным.</value>
+  </data>
+  <data name="ProviderConfigS3CredentialMissing" xml:space="preserve">
+    <value>В учётных данных S3 отсутствует свойство «{property}».</value>
+  </data>
+  <data name="ProviderConfigS3CredentialShape" xml:space="preserve">
+    <value>Учётные данные S3 должны быть объектом JSON, содержащим accessKeyId и secretAccessKey.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixEmptySegment" xml:space="preserve">
+    <value>Начальный префикс S3 не может содержать пустых иерархических сегментов.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixSlash" xml:space="preserve">
+    <value>Начальный префикс S3 не может начинаться с «/»; ключи с начальной косой чертой не являются иерархическими корнями для обзора.</value>
+  </data>
+  <data name="ProviderConfigSftpConnection" xml:space="preserve">
+    <value>Провайдер SFTP ссылается на недоступный профиль подключения или профиль без SSH.</value>
+  </data>
+  <data name="ProviderConfigSmbAuthentication" xml:space="preserve">
+    <value>Недопустимый режим аутентификации SMB.</value>
+  </data>
+  <data name="ProviderDeferredCanceled" xml:space="preserve">
+    <value>Операция провайдера была отменена.</value>
+  </data>
+  <data name="ProviderDeferredInitFailed" xml:space="preserve">
+    <value>Не удалось инициализировать провайдер. Проверьте конечную точку и учётные данные.</value>
+  </data>
+  <data name="ProviderDeferredUnreachable" xml:space="preserve">
+    <value>Не удалось инициализировать провайдер или установить с ним связь.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>Требуется указать имя провайдера.</value>
+  </data>
+  <data name="ProviderProfileMissing" xml:space="preserve">
+    <value>Выбранный профиль файлового провайдера больше не существует.</value>
+  </data>
+  <data name="ProviderRepeatedToken" xml:space="preserve">
+    <value>Файловый провайдер вернул повторяющийся токен продолжения.</value>
+  </data>
+  <data name="ProviderRuntimeFtpPlaintext" xml:space="preserve">
+    <value>Учётные данные FTP и содержимое файлов передаются без TLS.</value>
+  </data>
+  <data name="ProviderRuntimeIdReserved" xml:space="preserve">
+    <value>Идентификатор профиля «builtin.files.home» зарезервирован для встроенного провайдера Home.</value>
+  </data>
+  <data name="ProviderRuntimeOpenFailed" xml:space="preserve">
+    <value>Asura не смогла открыть это расположение файлов. Проверьте его настройки и повторите попытку.</value>
+  </data>
+  <data name="ProviderRuntimeReloadFailed" xml:space="preserve">
+    <value>Asura не смогла перезагрузить сохранённые расположения файлов, поэтому продолжает использовать ранее загруженные.</value>
+  </data>
+  <data name="ProviderRuntimeRootDenied" xml:space="preserve">
+    <value>У Asura нет прав на открытие корневой папки расположения. Проверьте права доступа или выберите другую папку.</value>
+  </data>
+  <data name="ProviderRuntimeRootMissing" xml:space="preserve">
+    <value>Корневая папка расположения не существует. Выберите другую папку в Настройках.</value>
+  </data>
+  <data name="ProviderRuntimeS3Prefix" xml:space="preserve">
+    <value>Корневой префикс S3 задаёт начальное расположение в обозревателе; доступ на уровне бакета определяется политикой учётных данных.</value>
+  </data>
+  <data name="ProviderRuntimeSettingsInvalid" xml:space="preserve">
+    <value>Некоторые настройки этого расположения файлов неполны или некорректны. Проверьте их и повторите попытку.</value>
+  </data>
+  <data name="ProviderRuntimeTestCanceled" xml:space="preserve">
+    <value>Проверка была отменена.</value>
+  </data>
+  <data name="ProviderRuntimeTestSucceeded" xml:space="preserve">
+    <value>Выполнено подключение к {location} и получен список настроенной корневой папки.</value>
+  </data>
+  <data name="ProviderRuntimeUnreachable" xml:space="preserve">
+    <value>Asura не смогла подключиться к этому расположению файлов. Проверьте его адрес и данные для входа, затем повторите проверку.</value>
+  </data>
+  <data name="ProviderTestCanceled" xml:space="preserve">
+    <value>Проверка провайдера была отменена.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Asura не смогла завершить проверку файлового провайдера. Повторите попытку.</value>
+  </data>
+  <data name="ProviderTestHint" xml:space="preserve">
+    <value>Можно сохранить без проверки.</value>
+  </data>
+  <data name="ProviderTestRefused" xml:space="preserve">
+    <value>Asura не может проверить файловый провайдер с этими настройками. Проверьте каждое значение и повторите проверку.</value>
+  </data>
+  <data name="PutBackByHandAction" xml:space="preserve">
+    <value>Воспользуйтесь командой «Возвратить» в Корзине или переместите элемент обратно вручную.</value>
+  </data>
+  <data name="PutBackDenied" xml:space="preserve">
+    <value>Не удалось вернуть «{name}», так как у вас нет прав на изменение исходной папки. Проверьте права доступа к папке и снова выберите «Отменить».</value>
+  </data>
+  <data name="PutBackFailed" xml:space="preserve">
+    <value>Не удалось вернуть «{name}» из Корзины. Снова выберите «Отменить» либо откройте Корзину и верните элемент оттуда.</value>
+  </data>
+  <data name="PutBackFailedTitle" xml:space="preserve">
+    <value>Не удалось вернуть из Корзины</value>
+  </data>
+  <data name="PutBackNameTaken" xml:space="preserve">
+    <value>Не удалось вернуть «{name}», так как в исходной папке уже есть элемент с таким именем. Переименуйте или переместите его и снова выберите «Отменить».</value>
+  </data>
+  <data name="PutBackNotInTrash" xml:space="preserve">
+    <value>Не удалось вернуть «{name}», так как этого объекта больше нет в Корзине. Обновите папку, чтобы проверить, не вернулся ли он уже на место.</value>
+  </data>
+  <data name="PutBackRestAction" xml:space="preserve">
+    <value>Снова выберите «Отменить», чтобы вернуть остальное, или воспользуйтесь командой «Возвратить» в Корзине.</value>
+  </data>
+  <data name="QueueTransfer" xml:space="preserve">
+    <value>Добавить передачу в очередь</value>
+  </data>
+  <data name="ReadingPreviewHeading" xml:space="preserve">
+    <value>Чтение предпросмотра…</value>
+  </data>
+  <data name="RefreshFilesName" xml:space="preserve">
+    <value>Обновить файлы</value>
+  </data>
+  <data name="RefreshLocationTooltip" xml:space="preserve">
+    <value>Обновить расположение</value>
+  </data>
+  <data name="RemoteDatabasePreviewUnavailable" xml:space="preserve">
+    <value>Предпросмотр файлов баз данных на других компьютерах недоступен в этой версии Asura.</value>
+  </data>
+  <data name="RemoteProviderBufferLimit" xml:space="preserve">
+    <value>Запрошенный буфер превышает ограничение провайдера в {limit} байт.</value>
+  </data>
+  <data name="RemoteProviderCanceled" xml:space="preserve">
+    <value>Операция {protocol} была отменена.</value>
+  </data>
+  <data name="RemoteProviderCommittedFileMissing" xml:space="preserve">
+    <value>Удалённый сервер не отобразил зафиксированный файл.</value>
+  </data>
+  <data name="RemoteProviderComponentLink" xml:space="preserve">
+    <value>Компонент удалённого пути является символической ссылкой.</value>
+  </data>
+  <data name="RemoteProviderComponentMissing" xml:space="preserve">
+    <value>Компонент удалённого пути не найден.</value>
+  </data>
+  <data name="RemoteProviderComponentNotFolder" xml:space="preserve">
+    <value>Компонент удалённого пути не является папкой.</value>
+  </data>
+  <data name="RemoteProviderContinuationInvalid" xml:space="preserve">
+    <value>Токен продолжения {protocol} недействителен для этой папки.</value>
+  </data>
+  <data name="RemoteProviderCopyLink" xml:space="preserve">
+    <value>Символические ссылки нельзя копировать через границу файлового провайдера.</value>
+  </data>
+  <data name="RemoteProviderCopySpecial" xml:space="preserve">
+    <value>Специальные удалённые объекты нельзя копировать через границу файлового провайдера.</value>
+  </data>
+  <data name="RemoteProviderCreatedFolderMissing" xml:space="preserve">
+    <value>Удалённый сервер не отобразил созданную папку.</value>
+  </data>
+  <data name="RemoteProviderDeleteLink" xml:space="preserve">
+    <value>Этот провайдер не поддерживает удаление символических ссылок.</value>
+  </data>
+  <data name="RemoteProviderDeleteSpecial" xml:space="preserve">
+    <value>Этот провайдер не поддерживает удаление специальных удалённых объектов.</value>
+  </data>
+  <data name="RemoteProviderDestinationExists" xml:space="preserve">
+    <value>Удалённое назначение уже существует.</value>
+  </data>
+  <data name="RemoteProviderDestinationFolder" xml:space="preserve">
+    <value>Назначение является папкой.</value>
+  </data>
+  <data name="RemoteProviderDestinationMissing" xml:space="preserve">
+    <value>Удалённое назначение не существует.</value>
+  </data>
+  <data name="RemoteProviderDestinationNotWritable" xml:space="preserve">
+    <value>Поток назначения недоступен для записи.</value>
+  </data>
+  <data name="RemoteProviderDestinationVersionStale" xml:space="preserve">
+    <value>Версия удалённого назначения устарела.</value>
+  </data>
+  <data name="RemoteProviderEntryNotFound" xml:space="preserve">
+    <value>Удалённый объект не найден.</value>
+  </data>
+  <data name="RemoteProviderFileChanged" xml:space="preserve">
+    <value>Удалённый файл изменился или завершился во время ограниченного чтения.</value>
+  </data>
+  <data name="RemoteProviderFileNotFound" xml:space="preserve">
+    <value>Удалённый файл не найден.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootLink" xml:space="preserve">
+    <value>Корень удалённой файловой системы является символической ссылкой.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootMissing" xml:space="preserve">
+    <value>Корень удалённой файловой системы не найден.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootNotFolder" xml:space="preserve">
+    <value>Корень удалённой файловой системы не является папкой.</value>
+  </data>
+  <data name="RemoteProviderFolderNotEmpty" xml:space="preserve">
+    <value>Удалённая папка не пуста.</value>
+  </data>
+  <data name="RemoteProviderFolderNotFound" xml:space="preserve">
+    <value>Удалённая папка не найдена.</value>
+  </data>
+  <data name="RemoteProviderFolderTransfer" xml:space="preserve">
+    <value>Этот провайдер не поддерживает передачу папок.</value>
+  </data>
+  <data name="RemoteProviderInvalidRevision" xml:space="preserve">
+    <value>Сервер {protocol} вернул некорректную ревизию метаданных.</value>
+  </data>
+  <data name="RemoteProviderLocationIsFolder" xml:space="preserve">
+    <value>Удалённое расположение является папкой.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>Назначение зафиксировано, но удаление удалённого источника было отменено.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteFailed" xml:space="preserve">
+    <value>Назначение зафиксировано, но удалить удалённый источник не удалось.</value>
+  </data>
+  <data name="RemoteProviderNoFileSize" xml:space="preserve">
+    <value>Сервер {protocol} не сообщил ограниченный размер файла.</value>
+  </data>
+  <data name="RemoteProviderNoPermissions" xml:space="preserve">
+    <value>Сервер {protocol} не сообщил права доступа для этого элемента.</value>
+  </data>
+  <data name="RemoteProviderNoSourceSize" xml:space="preserve">
+    <value>Сервер {protocol} не сообщил ограниченный размер источника.</value>
+  </data>
+  <data name="RemoteProviderNonFolderExists" xml:space="preserve">
+    <value>В назначении уже существует объект, который не является папкой.</value>
+  </data>
+  <data name="RemoteProviderNotFolder" xml:space="preserve">
+    <value>Удалённое расположение не является папкой.</value>
+  </data>
+  <data name="RemoteProviderOffsetBeyondEnd" xml:space="preserve">
+    <value>Запрошенное смещение выходит за пределы удалённого файла.</value>
+  </data>
+  <data name="RemoteProviderOtherLocation" xml:space="preserve">
+    <value>Расположение не принадлежит этому провайдеру {protocol}.</value>
+  </data>
+  <data name="RemoteProviderPageTooLarge" xml:space="preserve">
+    <value>Запрошенная страница списка {protocol} слишком велика.</value>
+  </data>
+  <data name="RemoteProviderPermissionBitsOnly" xml:space="preserve">
+    <value>Файловая система {protocol} описывается битами прав доступа, а не списком разрешений.</value>
+  </data>
+  <data name="RemoteProviderReadLink" xml:space="preserve">
+    <value>Символические ссылки нельзя читать через границу файлового провайдера.</value>
+  </data>
+  <data name="RemoteProviderReadSpecial" xml:space="preserve">
+    <value>Специальные удалённые объекты нельзя читать через границу файлового провайдера.</value>
+  </data>
+  <data name="RemoteProviderReadTooLarge" xml:space="preserve">
+    <value>Запрошенное чтение превышает лимит ограниченного чтения провайдера.</value>
+  </data>
+  <data name="RemoteProviderRecursiveLink" xml:space="preserve">
+    <value>Рекурсивное удаление остановлено на символической ссылке.</value>
+  </data>
+  <data name="RemoteProviderRecursiveSpecial" xml:space="preserve">
+    <value>Рекурсивное удаление остановлено на специальном удалённом объекте.</value>
+  </data>
+  <data name="RemoteProviderRecursiveUnsafeName" xml:space="preserve">
+    <value>Удалённый сервер вернул небезопасное имя для рекурсивного удаления.</value>
+  </data>
+  <data name="RemoteProviderRenameIntoDescendant" xml:space="preserve">
+    <value>Удалённый объект нельзя переименовать с переносом в его собственный дочерний элемент.</value>
+  </data>
+  <data name="RemoteProviderRenameLink" xml:space="preserve">
+    <value>Символическую ссылку нельзя переименовать через этого провайдера.</value>
+  </data>
+  <data name="RemoteProviderRenameOverFolder" xml:space="preserve">
+    <value>Удалённую папку нельзя заменить переименованием.</value>
+  </data>
+  <data name="RemoteProviderRenameOverLink" xml:space="preserve">
+    <value>Символическую ссылку нельзя заменить переименованием.</value>
+  </data>
+  <data name="RemoteProviderRenameOverSpecial" xml:space="preserve">
+    <value>Специальный удалённый объект нельзя заменить переименованием.</value>
+  </data>
+  <data name="RemoteProviderRenameSame" xml:space="preserve">
+    <value>Источник и назначение удалённого переименования могут указывать на один и тот же объект.</value>
+  </data>
+  <data name="RemoteProviderRenameSpecial" xml:space="preserve">
+    <value>Специальный удалённый объект нельзя переименовать через этого провайдера.</value>
+  </data>
+  <data name="RemoteProviderRenamedEntryMissing" xml:space="preserve">
+    <value>Удалённый сервер не отобразил переименованный объект.</value>
+  </data>
+  <data name="RemoteProviderRootCreate" xml:space="preserve">
+    <value>Настроенную удалённую корневую папку нельзя создать или заменить.</value>
+  </data>
+  <data name="RemoteProviderRootDelete" xml:space="preserve">
+    <value>Настроенную удалённую корневую папку нельзя удалить.</value>
+  </data>
+  <data name="RemoteProviderRootMissing" xml:space="preserve">
+    <value>Настроенная удалённая корневая папка не найдена.</value>
+  </data>
+  <data name="RemoteProviderRootRename" xml:space="preserve">
+    <value>Настроенную удалённую корневую папку нельзя переименовать или заменить.</value>
+  </data>
+  <data name="RemoteProviderRootReplaceFile" xml:space="preserve">
+    <value>Настроенную удалённую корневую папку нельзя заменить файлом.</value>
+  </data>
+  <data name="RemoteProviderSnapshotLimit" xml:space="preserve">
+    <value>Удалённая папка превышает ограничение снимка: {entries} записей или {bytes} байт в именах UTF-8.</value>
+  </data>
+  <data name="RemoteProviderSourceChanged" xml:space="preserve">
+    <value>Удалённый источник изменился до фиксации назначения.</value>
+  </data>
+  <data name="RemoteProviderSourceNotFound" xml:space="preserve">
+    <value>Удалённый источник не найден.</value>
+  </data>
+  <data name="RemoteProviderSourceNotReadable" xml:space="preserve">
+    <value>Исходный поток недоступен для чтения.</value>
+  </data>
+  <data name="RemoteProviderStreamEnded" xml:space="preserve">
+    <value>Поток {protocol} завершился раньше заявленного числа байт.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLink" xml:space="preserve">
+    <value>Символическую ссылку нельзя заменить передачей.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLinkStream" xml:space="preserve">
+    <value>Символическую ссылку нельзя заменить передачей.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecial" xml:space="preserve">
+    <value>Специальный удалённый объект нельзя заменить передачей.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecialStream" xml:space="preserve">
+    <value>Специальный удалённый объект нельзя заменить передачей.</value>
+  </data>
+  <data name="RemoteProviderTransferRoot" xml:space="preserve">
+    <value>Настроенную удалённую корневую папку нельзя передать или заменить.</value>
+  </data>
+  <data name="RemoteProviderTransferSame" xml:space="preserve">
+    <value>Источник и назначение удалённой передачи должны быть разными путями.</value>
+  </data>
+  <data name="RemoteProviderTransportFailed" xml:space="preserve">
+    <value>Сбой транспорта {protocol}.</value>
+  </data>
+  <data name="RemoteProviderUnrepresentableName" xml:space="preserve">
+    <value>Сервер {protocol} вернул непредставимое имя файла.</value>
+  </data>
+  <data name="RemoteProviderUnsafeName" xml:space="preserve">
+    <value>Сервер {protocol} вернул небезопасное имя файла.</value>
+  </data>
+  <data name="RemoteProviderUnsupportedName" xml:space="preserve">
+    <value>Путь содержит имя, не поддерживаемое этим провайдером {protocol}.</value>
+  </data>
+  <data name="RemoteProviderVersionStale" xml:space="preserve">
+    <value>Версия удалённого расположения устарела.</value>
+  </data>
+  <data name="RemoteProviderVersionedDestination" xml:space="preserve">
+    <value>Для версионированного назначения требуется то же условие совпадения версии.</value>
+  </data>
+  <data name="RemoteProviderWriteOverLink" xml:space="preserve">
+    <value>Символическую ссылку нельзя заменить операцией записи.</value>
+  </data>
+  <data name="RemoteProviderWriteOverSpecial" xml:space="preserve">
+    <value>Специальный удалённый объект нельзя заменить операцией записи.</value>
+  </data>
+  <data name="RemoteRootRequired" xml:space="preserve">
+    <value>Требуется указать удалённую корневую папку.</value>
+  </data>
+  <data name="RemoteServiceBadRequest" xml:space="preserve">
+    <value>{service, select, s3 {Сервис S3 не принял это расположение или запрос.} other {Сервер WebDAV не принял это расположение или запрос.}}</value>
+  </data>
+  <data name="RemoteServiceBusy" xml:space="preserve">
+    <value>{service, select, s3 {Сервис S3 занят и попросил Asura подождать.} other {Сервер WebDAV занят и попросил Asura подождать.}}</value>
+  </data>
+  <data name="RemoteServiceClosedEarly" xml:space="preserve">
+    <value>{service, select, s3 {Подключение к сервису S3 закрылось до завершения передачи.} other {Подключение к серверу WebDAV закрылось до завершения передачи.}}</value>
+  </data>
+  <data name="RemoteServiceConflict" xml:space="preserve">
+    <value>{service, select, s3 {Сервис S3 не смог внести изменение, так как что-то ещё изменилось одновременно или отсутствует родительская папка.} other {Сервер WebDAV не смог внести изменение, так как что-то ещё изменилось одновременно или отсутствует родительская папка.}}</value>
+  </data>
+  <data name="RemoteServiceFailed" xml:space="preserve">
+    <value>{service, select, s3 {Сервис S3 не смог выполнить запрос.} other {Сервер WebDAV не смог выполнить запрос.}}</value>
+  </data>
+  <data name="RemoteServiceForbidden" xml:space="preserve">
+    <value>{service, select, s3 {Сервис S3 не разрешает это действие для данной учётной записи.} other {Сервер WebDAV не разрешает это действие для данной учётной записи.}}</value>
+  </data>
+  <data name="RemoteServiceInterrupted" xml:space="preserve">
+    <value>{service, select, s3 {Подключение к сервису S3 было прервано.} other {Подключение к серверу WebDAV было прервано.}}</value>
+  </data>
+  <data name="RemoteServiceItemChanged" xml:space="preserve">
+    <value>{service, select, s3 {Элемент изменился в сервисе S3 после того, как Asura прочитала его в последний раз.} other {Элемент изменился на сервере WebDAV после того, как Asura прочитала его в последний раз.}}</value>
+  </data>
+  <data name="RemoteServiceItemGone" xml:space="preserve">
+    <value>{service, select, s3 {Элемента больше нет в сервисе S3.} other {Элемента больше нет на сервере WebDAV.}}</value>
+  </data>
+  <data name="RemoteServiceItemLocked" xml:space="preserve">
+    <value>{service, select, s3 {Элемент заблокирован в сервисе S3.} other {Элемент заблокирован на сервере WebDAV.}}</value>
+  </data>
+  <data name="RemoteServiceNameExists" xml:space="preserve">
+    <value>{service, select, s3 {Элемент с таким именем уже существует в сервисе S3.} other {Элемент с таким именем уже существует на сервере WebDAV.}}</value>
+  </data>
+  <data name="RemoteServicePartial" xml:space="preserve">
+    <value>{service, select, s3 {Сервис S3 выполнил только часть изменения.} other {Сервер WebDAV выполнил только часть изменения.}}</value>
+  </data>
+  <data name="RemoteServiceRangeUnavailable" xml:space="preserve">
+    <value>{service, select, s3 {Сервис S3 не смог вернуть эту часть файла.} other {Сервер WebDAV не смог вернуть эту часть файла.}}</value>
+  </data>
+  <data name="RemoteServiceServerError" xml:space="preserve">
+    <value>{service, select, s3 {На сервисе S3 возникла проблема, и запрос не удалось выполнить.} other {На сервере WebDAV возникла проблема, и запрос не удалось выполнить.}}</value>
+  </data>
+  <data name="RemoteServiceSignInRejected" xml:space="preserve">
+    <value>{service, select, s3 {Сервис S3 не принял данные для входа.} other {Сервер WebDAV не принял данные для входа.}}</value>
+  </data>
+  <data name="RemoteServiceStorageFull" xml:space="preserve">
+    <value>{service, select, s3 {В сервисе S3 закончилось свободное место.} other {На сервере WebDAV закончилось свободное место.}}</value>
+  </data>
+  <data name="RemoteServiceTimedOut" xml:space="preserve">
+    <value>{service, select, s3 {Сервис S3 не ответил вовремя.} other {Сервер WebDAV не ответил вовремя.}}</value>
+  </data>
+  <data name="RemoteServiceUnreachable" xml:space="preserve">
+    <value>{service, select, s3 {Asura не смогла подключиться к сервису S3.} other {Asura не смогла подключиться к серверу WebDAV.}}</value>
+  </data>
+  <data name="RemoteServiceUnreadableReply" xml:space="preserve">
+    <value>{service, select, s3 {Сервис S3 отправил ответ, который Asura не смогла прочитать.} other {Сервер WebDAV отправил ответ, который Asura не смогла прочитать.}}</value>
+  </data>
+  <data name="RemoteServiceUnsupported" xml:space="preserve">
+    <value>{service, select, s3 {Сервис S3 не поддерживает это действие.} other {Сервер WebDAV не поддерживает это действие.}}</value>
+  </data>
+  <data name="RenameTitle" xml:space="preserve">
+    <value>Переименовать элемент</value>
+  </data>
+  <data name="ReplaceTrustedKey" xml:space="preserve">
+    <value>Заменить доверенный ключ…</value>
+  </data>
+  <data name="ReplacingHostKey" xml:space="preserve">
+    <value>Замена проверенного ключа хоста…</value>
+  </data>
+  <data name="ResizeNameSizeColumnsName" xml:space="preserve">
+    <value>Изменить ширину столбцов имени и размера файла</value>
+  </data>
+  <data name="ResizePreviewName" xml:space="preserve">
+    <value>Изменить размер области предпросмотра файла</value>
+  </data>
+  <data name="ResizeSizeModifiedColumnsName" xml:space="preserve">
+    <value>Изменить ширину столбцов размера и даты изменения файла</value>
+  </data>
+  <data name="RestoreNameTaken" xml:space="preserve">
+    <value>Элемент с именем «{name}» уже находится в этой папке.</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# результат} few {# результата} many {# результатов} other {# результатов}}</value>
+  </data>
+  <data name="ResultCountAtLeast" xml:space="preserve">
+    <value>{count, plural, one {#+ результат} few {#+ результата} many {#+ результатов} other {#+ результатов}}</value>
+  </data>
+  <data name="RetryLocationName" xml:space="preserve">
+    <value>Повторить чтение этого расположения</value>
+  </data>
+  <data name="S3ProviderBucketRoot" xml:space="preserve">
+    <value>Корень бакета S3 не является объектом.</value>
+  </data>
+  <data name="S3ProviderCanceled" xml:space="preserve">
+    <value>Операция S3 была отменена.</value>
+  </data>
+  <data name="S3ProviderContinuationInvalid" xml:space="preserve">
+    <value>Токен продолжения S3 недействителен для этого префикса.</value>
+  </data>
+  <data name="S3ProviderCopySame" xml:space="preserve">
+    <value>Источник и назначение копирования S3 указывают на один и тот же ключ объекта.</value>
+  </data>
+  <data name="S3ProviderDeleteExists" xml:space="preserve">
+    <value>Объект S3 существует, хотя для удаления требовалось его отсутствие.</value>
+  </data>
+  <data name="S3ProviderGrantsOnly" xml:space="preserve">
+    <value>Объектное хранилище описывается списком выданных разрешений, а не битами прав доступа.</value>
+  </data>
+  <data name="S3ProviderInvalidETag" xml:space="preserve">
+    <value>Сервис S3 вернул некорректный или пустой ETag.</value>
+  </data>
+  <data name="S3ProviderKeyEncoding" xml:space="preserve">
+    <value>Ключ объекта S3 должен быть корректным текстом Unicode с точным представлением в UTF-8.</value>
+  </data>
+  <data name="S3ProviderKeyLength" xml:space="preserve">
+    <value>Ключ объекта S3 должен содержать от 1 до 1024 байт в кодировке UTF-8.</value>
+  </data>
+  <data name="S3ProviderKeyNotPrefix" xml:space="preserve">
+    <value>Точный ключ объекта S3 не является префиксом для навигации.</value>
+  </data>
+  <data name="S3ProviderNoFolders" xml:space="preserve">
+    <value>Бакеты S3 не поддерживают создание папок.</value>
+  </data>
+  <data name="S3ProviderNoMove" xml:space="preserve">
+    <value>S3 не поддерживает прямое перемещение, так как операция копирования с последующим удалением может выполниться только частично.</value>
+  </data>
+  <data name="S3ProviderNoPrefixCopy" xml:space="preserve">
+    <value>Копирование префиксов S3 не поддерживается.</value>
+  </data>
+  <data name="S3ProviderNoPrefixDelete" xml:space="preserve">
+    <value>Удаление префикса S3 потребовало бы неограниченной операции над множеством объектов.</value>
+  </data>
+  <data name="S3ProviderNoRename" xml:space="preserve">
+    <value>Переносимое переименование в S3 недоступно для разных S3-совместимых сервисов.</value>
+  </data>
+  <data name="S3ProviderObjectChanged" xml:space="preserve">
+    <value>Объект S3 изменился до того, как был прочитан запрошенный диапазон.</value>
+  </data>
+  <data name="S3ProviderOtherLocation" xml:space="preserve">
+    <value>Расположение принадлежит другому профилю S3 или другому бакету.</value>
+  </data>
+  <data name="S3ProviderPageTooLarge" xml:space="preserve">
+    <value>Запрошенная страница списка S3 слишком велика.</value>
+  </data>
+  <data name="S3ProviderPrefixEmpty" xml:space="preserve">
+    <value>Префикс S3 не содержит объектов.</value>
+  </data>
+  <data name="S3ProviderPrefixVersionInvalid" xml:space="preserve">
+    <value>Недействительная версия расположения префикса S3.</value>
+  </data>
+  <data name="S3ProviderRangeEnded" xml:space="preserve">
+    <value>Ответ S3 с диапазоном завершился до получения всех заявленных байт.</value>
+  </data>
+  <data name="S3ProviderReadOffset" xml:space="preserve">
+    <value>Запрошенное смещение чтения выходит за пределы объекта S3.</value>
+  </data>
+  <data name="S3ProviderReadPrefix" xml:space="preserve">
+    <value>Префикс S3 нельзя прочитать как объект.</value>
+  </data>
+  <data name="S3ProviderReadTooLarge" xml:space="preserve">
+    <value>Запрошенное чтение превышает лимит ограниченного чтения провайдера.</value>
+  </data>
+  <data name="S3ProviderRepeatedToken" xml:space="preserve">
+    <value>Сервис S3 повторил токен продолжения при получении списка для этого префикса.</value>
+  </data>
+  <data name="S3ProviderTooLarge" xml:space="preserve">
+    <value>Сервис S3 отклонил запрос, так как объект слишком велик или запрос превышает ограничение сервиса.</value>
+  </data>
+  <data name="S3ProviderTooManyEntries" xml:space="preserve">
+    <value>Сервис S3 вернул больше записей, чем было запрошено.</value>
+  </data>
+  <data name="S3ProviderTruncatedList" xml:space="preserve">
+    <value>Сервис S3 усечённо вернул ответ со списком без токена продолжения.</value>
+  </data>
+  <data name="S3ProviderUploadIncomplete" xml:space="preserve">
+    <value>Транспорт S3 не принял весь заявленный объём содержимого объекта.</value>
+  </data>
+  <data name="S3ProviderVersionStale" xml:space="preserve">
+    <value>Запрошенная версия объекта S3 устарела.</value>
+  </data>
+  <data name="SavedProviderNotAvailableNow" xml:space="preserve">
+    <value>Файловый провайдер этой панели сейчас недоступен.</value>
+  </data>
+  <data name="SavedProviderUnavailable" xml:space="preserve">
+    <value>Сохранённый файловый провайдер недоступен</value>
+  </data>
+  <data name="SavedProviderUnavailableDetail" xml:space="preserve">
+    <value>Файловый провайдер этой панели недоступен. Выберите другой файловый провайдер для сохранённого экрана в Настройках или проверьте настройки провайдера.</value>
+  </data>
+  <data name="SavedStartupLocationInvalid" xml:space="preserve">
+    <value>Сохранённое начальное расположение недействительно</value>
+  </data>
+  <data name="SavedStartupLocationInvalidDetail" xml:space="preserve">
+    <value>Начальная папка этой панели не существует у её файлового провайдера. Выберите другую начальную папку для сохранённого экрана в Настройках и откройте его снова.</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>Непредвиденный сбой файлового провайдера при поиске в этом расположении.</value>
+  </data>
+  <data name="SearchLocationName" xml:space="preserve">
+    <value>Поиск в этом расположении</value>
+  </data>
+  <data name="SearchResultCount" xml:space="preserve">
+    <value>{count, plural, one {# результат поиска} few {# результата поиска} many {# результатов поиска} other {# результатов поиска}}</value>
+  </data>
+  <data name="SearchResultsFound" xml:space="preserve">
+    <value>{count, plural, one {Найден # результат поиска…} few {Найдено # результата поиска…} many {Найдено # результатов поиска…} other {Найдено # результатов поиска…}}</value>
+  </data>
+  <data name="SearchWatermark" xml:space="preserve">
+    <value>Поиск</value>
+  </data>
+  <data name="SelectFileToPreview" xml:space="preserve">
+    <value>Выберите файл для предпросмотра.</value>
+  </data>
+  <data name="SelectItemToDownload" xml:space="preserve">
+    <value>Выберите файл или папку для скачивания.</value>
+  </data>
+  <data name="SelectedFileGone" xml:space="preserve">
+    <value>Выбранный файл больше не существует. Выберите его снова.</value>
+  </data>
+  <data name="SelectionOutsideComputer" xml:space="preserve">
+    <value>Выбор включает элемент, находящийся за пределами файлов этого компьютера.</value>
+  </data>
+  <data name="ServiceUriAbsolute" xml:space="preserve">
+    <value>URI сервиса должен быть абсолютным.</value>
+  </data>
+  <data name="ServiceUriRequired" xml:space="preserve">
+    <value>Требуется указать URI сервиса.</value>
+  </data>
+  <data name="SftpEndpoint" xml:space="preserve">
+    <value>SSH-подключение {connection} · {root}</value>
+  </data>
+  <data name="SftpSessionAdapterFailed" xml:space="preserve">
+    <value>Сбой адаптера SFTP.</value>
+  </data>
+  <data name="SftpSessionAuthenticationFailed" xml:space="preserve">
+    <value>Ошибка аутентификации SFTP.</value>
+  </data>
+  <data name="SftpSessionConnectionFailed" xml:space="preserve">
+    <value>Ошибка подключения SFTP.</value>
+  </data>
+  <data name="SftpSessionCredentialUnresolved" xml:space="preserve">
+    <value>Не удалось получить учётные данные SFTP.</value>
+  </data>
+  <data name="SftpSessionDenied" xml:space="preserve">
+    <value>Сервер SFTP отклонил операцию.</value>
+  </data>
+  <data name="SftpSessionHostKeyChanged" xml:space="preserve">
+    <value>Ключ хоста SFTP-сервера изменился. Проверьте SFTP-провайдер перед повторным подключением.</value>
+  </data>
+  <data name="SftpSessionHostKeyStoreInvalid" xml:space="preserve">
+    <value>Хранилище доверенных ключей хостов SSH недоступно или повреждено.</value>
+  </data>
+  <data name="SftpSessionHostKeyUntrusted" xml:space="preserve">
+    <value>Ключ хоста SFTP-сервера не является доверенным. Проверьте SFTP-провайдер перед повторным подключением.</value>
+  </data>
+  <data name="SftpSessionIsFolder" xml:space="preserve">
+    <value>Этот элемент является папкой.</value>
+  </data>
+  <data name="SftpSessionNetworkFailed" xml:space="preserve">
+    <value>Сбой сетевого подключения SFTP.</value>
+  </data>
+  <data name="SftpSessionNoIdentity" xml:space="preserve">
+    <value>Для общего транспорта подключений нет доступных данных идентификации SSH.</value>
+  </data>
+  <data name="SftpSessionNotFolder" xml:space="preserve">
+    <value>Этот элемент не является папкой.</value>
+  </data>
+  <data name="SftpSessionPathNotFound" xml:space="preserve">
+    <value>Путь SFTP не найден.</value>
+  </data>
+  <data name="SftpSessionRejected" xml:space="preserve">
+    <value>SFTP-сервер отклонил операцию.</value>
+  </data>
+  <data name="SftpSessionStreamFailed" xml:space="preserve">
+    <value>Сбой потока SFTP.</value>
+  </data>
+  <data name="SftpSessionTimedOut" xml:space="preserve">
+    <value>Истекло время ожидания операции SFTP.</value>
+  </data>
+  <data name="SftpSessionTooManyItems" xml:space="preserve">
+    <value>В папке слишком много элементов для проверки в Asura.</value>
+  </data>
+  <data name="SftpSessionUnsupported" xml:space="preserve">
+    <value>SFTP-сервер не поддерживает эту операцию.</value>
+  </data>
+  <data name="SftpSessionUsernameRequired" xml:space="preserve">
+    <value>Для SFTP в профиле SSH требуется явно указать имя пользователя.</value>
+  </data>
+  <data name="ShowHiddenFiles" xml:space="preserve">
+    <value>Показывать скрытые файлы</value>
+  </data>
+  <data name="ShownOfTotal" xml:space="preserve">
+    <value>{shown, number} из {total}</value>
+  </data>
+  <data name="SmbServerRequired" xml:space="preserve">
+    <value>Необходимо указать SMB-сервер.</value>
+  </data>
+  <data name="SmbSessionAdapterFailed" xml:space="preserve">
+    <value>Сбой SMB-адаптера.</value>
+  </data>
+  <data name="SmbSessionAuthenticationRejected" xml:space="preserve">
+    <value>SMB-сервер отклонил аутентификацию.</value>
+  </data>
+  <data name="SmbSessionCredentialUnavailable" xml:space="preserve">
+    <value>Asura не удалось получить данные для входа для этого подключения SMB.</value>
+  </data>
+  <data name="SmbSessionExtraBytes" xml:space="preserve">
+    <value>SMB-сервер вернул больше байт, чем было запрошено.</value>
+  </data>
+  <data name="SmbSessionInvalidTransferSize" xml:space="preserve">
+    <value>SMB-сервер согласовал недопустимый размер передачи.</value>
+  </data>
+  <data name="SmbSessionInvalidWriteLength" xml:space="preserve">
+    <value>SMB-сервер сообщил недопустимую длину записи.</value>
+  </data>
+  <data name="SmbSessionNetworkFailed" xml:space="preserve">
+    <value>Сбой сетевого подключения SMB.</value>
+  </data>
+  <data name="SmbSessionOpenFailed" xml:space="preserve">
+    <value>SMB-адаптеру не удалось открыть сеанс.</value>
+  </data>
+  <data name="SmbSessionPasswordEncoding" xml:space="preserve">
+    <value>Пароль SMB должен быть сохранён в виде корректного текста UTF-8.</value>
+  </data>
+  <data name="SmbSessionPathInvalid" xml:space="preserve">
+    <value>Недопустимый путь SMB.</value>
+  </data>
+  <data name="SmbSessionPathTooLong" xml:space="preserve">
+    <value>Длина пути SMB превышает поддерживаемую.</value>
+  </data>
+  <data name="SmbSessionTransportFailed" xml:space="preserve">
+    <value>Сбой транспорта SMB.</value>
+  </data>
+  <data name="SmbSessionUnavailable" xml:space="preserve">
+    <value>Подключение SMB больше недоступно.</value>
+  </data>
+  <data name="SmbSessionUnreachable" xml:space="preserve">
+    <value>Asura не удалось связаться с SMB-сервером.</value>
+  </data>
+  <data name="SmbSessionUnsupportedIdentity" xml:space="preserve">
+    <value>SMB-сервер вернул неподдерживаемый идентификатор элемента.</value>
+  </data>
+  <data name="SmbSessionUnsupportedMetadata" xml:space="preserve">
+    <value>SMB-сервер вернул неподдерживаемые метаданные.</value>
+  </data>
+  <data name="SmbSessionUnsupportedName" xml:space="preserve">
+    <value>Путь SMB содержит неподдерживаемое имя.</value>
+  </data>
+  <data name="SmbShareRequired" xml:space="preserve">
+    <value>Необходимо указать общий ресурс SMB.</value>
+  </data>
+  <data name="SmbUsernameRequired" xml:space="preserve">
+    <value>Необходимо указать имя пользователя SMB.</value>
+  </data>
+  <data name="SortAndViewOptionsTooltip" xml:space="preserve">
+    <value>Параметры сортировки и отображения</value>
+  </data>
+  <data name="SortByLabel" xml:space="preserve">
+    <value>Сортировать по</value>
+  </data>
+  <data name="SortByModifiedName" xml:space="preserve">
+    <value>Сортировать файлы по дате изменения</value>
+  </data>
+  <data name="SortByNameName" xml:space="preserve">
+    <value>Сортировать файлы по имени</value>
+  </data>
+  <data name="SortBySizeName" xml:space="preserve">
+    <value>Сортировать файлы по размеру</value>
+  </data>
+  <data name="SortDirectionName" xml:space="preserve">
+    <value>Направление сортировки файлов</value>
+  </data>
+  <data name="SortFieldName" xml:space="preserve">
+    <value>Поле сортировки файлов</value>
+  </data>
+  <data name="SortOrderLabel" xml:space="preserve">
+    <value>Порядок</value>
+  </data>
+  <data name="SortedAscending" xml:space="preserve">
+    <value>Отсортировано по возрастанию</value>
+  </data>
+  <data name="SortedDescending" xml:space="preserve">
+    <value>Отсортировано по убыванию</value>
+  </data>
+  <data name="SshAgentUnavailable" xml:space="preserve">
+    <value>Системный SSH-агент недоступен.</value>
+  </data>
+  <data name="SshBridgeAuthenticationFailed" xml:space="preserve">
+    <value>Общему транспорту подключений не удалось выполнить аутентификацию этого SSH-подключения.</value>
+  </data>
+  <data name="SshBridgeHostKeyChanged" xml:space="preserve">
+    <value>Ключ хоста SSH-сервера изменился.</value>
+  </data>
+  <data name="SshBridgeHostKeyUntrusted" xml:space="preserve">
+    <value>Ключ хоста SSH-сервера не является доверенным.</value>
+  </data>
+  <data name="SshBridgeUnavailable" xml:space="preserve">
+    <value>Общий транспорт подключений SSH недоступен.</value>
+  </data>
+  <data name="SshBridgeUnreachable" xml:space="preserve">
+    <value>Общему транспорту подключений не удалось связаться с SSH-сервером.</value>
+  </data>
+  <data name="TestingLocation" xml:space="preserve">
+    <value>Проверка расположения файлов</value>
+  </data>
+  <data name="TestingLocationDetail" xml:space="preserve">
+    <value>Подключение и получение содержимого начальной папки…</value>
+  </data>
+  <data name="TogglePreviewName" xml:space="preserve">
+    <value>Показать или скрыть предпросмотр файла</value>
+  </data>
+  <data name="TogglePreviewTooltip" xml:space="preserve">
+    <value>Показать или скрыть предпросмотр</value>
+  </data>
+  <data name="TrackedFileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Нет отслеживаемых файлов} one {# отслеживаемый файл} few {# отслеживаемых файла} many {# отслеживаемых файлов} other {# отслеживаемых файлов}}</value>
+  </data>
+  <data name="TransferCompletedNotification" xml:space="preserve">
+    <value>Передача файлов завершена</value>
+  </data>
+  <data name="TransferConflictLabel" xml:space="preserve">
+    <value>Если объект назначения существует</value>
+  </data>
+  <data name="TransferCount" xml:space="preserve">
+    <value>{count, plural, one {# передача} few {# передачи} many {# передач} other {# передач}}</value>
+  </data>
+  <data name="TransferDestinationLocationHint" xml:space="preserve">
+    <value>Asura воспринимает это как расположение в пункте назначения, а не как часть команды.</value>
+  </data>
+  <data name="TransferDestinationLocationLabel" xml:space="preserve">
+    <value>Расположение назначения</value>
+  </data>
+  <data name="TransferDestinationProviderLabel" xml:space="preserve">
+    <value>Провайдер назначения</value>
+  </data>
+  <data name="TransferDialogSubtitle" xml:space="preserve">
+    <value>Просмотр передач файлов и управление ими.</value>
+  </data>
+  <data name="TransferDialogTitle" xml:space="preserve">
+    <value>Поставить передачу файлов в очередь</value>
+  </data>
+  <data name="TransferDropTargetName" xml:space="preserve">
+    <value>Область перетаскивания для передачи файлов</value>
+  </data>
+  <data name="TransferFailedNotification" xml:space="preserve">
+    <value>Ошибка передачи файлов</value>
+  </data>
+  <data name="TransferInProgress" xml:space="preserve">
+    <value>Выполняется передача</value>
+  </data>
+  <data name="TransferOperationCopy" xml:space="preserve">
+    <value>Копирование</value>
+  </data>
+  <data name="TransferOperationLabel" xml:space="preserve">
+    <value>Операция</value>
+  </data>
+  <data name="TransferOperationMove" xml:space="preserve">
+    <value>Перемещение</value>
+  </data>
+  <data name="TransferProgress" xml:space="preserve">
+    <value>Передача · {percent}</value>
+  </data>
+  <data name="TransferQueueAlreadyFinished" xml:space="preserve">
+    <value>Эта передача уже завершена.</value>
+  </data>
+  <data name="TransferQueueCanceled" xml:space="preserve">
+    <value>Передача отменена.</value>
+  </data>
+  <data name="TransferQueueDestinationFailed" xml:space="preserve">
+    <value>Сбой потока назначения до завершения передачи.</value>
+  </data>
+  <data name="TransferQueueFolderTooLarge" xml:space="preserve">
+    <value>Папка содержит слишком много элементов для одной передачи в очереди.</value>
+  </data>
+  <data name="TransferQueueFolderUnsupported" xml:space="preserve">
+    <value>Передача папок требует чтения и получения списка элементов в источнике, а также создания папок и потоковой записи в назначении.</value>
+  </data>
+  <data name="TransferQueueIncompatible" xml:space="preserve">
+    <value>Asura не может передавать файлы между этими двумя расположениями.</value>
+  </data>
+  <data name="TransferQueueIntoDescendant" xml:space="preserve">
+    <value>Нельзя передать папку в одну из её собственных подпапок.</value>
+  </data>
+  <data name="TransferQueueKeepBothExhausted" xml:space="preserve">
+    <value>Не удалось подобрать свободное имя, чтобы сохранить оба элемента.</value>
+  </data>
+  <data name="TransferQueueKeepBothUnavailable" xml:space="preserve">
+    <value>Это назначение не может сгенерировать безопасное имя, чтобы сохранить оба элемента.</value>
+  </data>
+  <data name="TransferQueueNameless" xml:space="preserve">
+    <value>Элемент в этой папке не имеет имени, пригодного для передачи.</value>
+  </data>
+  <data name="TransferQueueNoLongerActive" xml:space="preserve">
+    <value>Запрошенная передача больше не активна.</value>
+  </data>
+  <data name="TransferQueueNotInQueue" xml:space="preserve">
+    <value>Запрошенная передача больше не находится в очереди.</value>
+  </data>
+  <data name="TransferQueueNotRetryable" xml:space="preserve">
+    <value>Повторить можно только отменённые или завершившиеся сбоем передачи.</value>
+  </data>
+  <data name="TransferQueueOperationCanceled" xml:space="preserve">
+    <value>Файловая операция отменена.</value>
+  </data>
+  <data name="TransferQueueSizeMissing" xml:space="preserve">
+    <value>Источник не сообщил размер файла, поэтому Asura не может его передать.</value>
+  </data>
+  <data name="TransferQueueSizeRequired" xml:space="preserve">
+    <value>Между этими расположениями Asura может передавать только файлы с известным размером.</value>
+  </data>
+  <data name="TransferQueueSourceEnded" xml:space="preserve">
+    <value>Поток источника завершился до достижения указанного размера файла.</value>
+  </data>
+  <data name="TransferQueueSourceFailed" xml:space="preserve">
+    <value>Сбой потока источника до завершения передачи.</value>
+  </data>
+  <data name="TransferQueueSourceFolderNotDeleted" xml:space="preserve">
+    <value>Данные записаны в назначение, но исходную папку не удалось безопасно удалить.</value>
+  </data>
+  <data name="TransferQueueSourceNotDeleted" xml:space="preserve">
+    <value>Данные записаны в назначение, но источник не удалось безопасно удалить.</value>
+  </data>
+  <data name="TransferQueueSpecialEntries" xml:space="preserve">
+    <value>Передача папок поддерживает только обычные файлы и папки.</value>
+  </data>
+  <data name="TransferQueueUnavailable" xml:space="preserve">
+    <value>Очередь передачи недоступна.</value>
+  </data>
+  <data name="TransferQueueUnexpected" xml:space="preserve">
+    <value>Передача остановлена из-за непредвиденной ошибки.</value>
+  </data>
+  <data name="TransferQueueUnsupported" xml:space="preserve">
+    <value>Это расположение не поддерживает такую передачу.</value>
+  </data>
+  <data name="TransferQueued" xml:space="preserve">
+    <value>Передача поставлена в очередь</value>
+  </data>
+  <data name="TransferSkippedExists" xml:space="preserve">
+    <value>Передача пропущена, так как объект назначения уже существует</value>
+  </data>
+  <data name="TransferSourceHeading" xml:space="preserve">
+    <value>Источник</value>
+  </data>
+  <data name="TransferStageCanceled" xml:space="preserve">
+    <value>Отменено</value>
+  </data>
+  <data name="TransferStageCanceling" xml:space="preserve">
+    <value>Отмена</value>
+  </data>
+  <data name="TransferStageCompleted" xml:space="preserve">
+    <value>Завершено</value>
+  </data>
+  <data name="TransferStageCreatingFolders" xml:space="preserve">
+    <value>Создание папок</value>
+  </data>
+  <data name="TransferStageDeletingSource" xml:space="preserve">
+    <value>Удаление источника</value>
+  </data>
+  <data name="TransferStageFailed" xml:space="preserve">
+    <value>Сбой</value>
+  </data>
+  <data name="TransferStageFinishing" xml:space="preserve">
+    <value>Завершение</value>
+  </data>
+  <data name="TransferStagePreparing" xml:space="preserve">
+    <value>Подготовка передачи</value>
+  </data>
+  <data name="TransferStageQueued" xml:space="preserve">
+    <value>В очереди</value>
+  </data>
+  <data name="TransferStageReading" xml:space="preserve">
+    <value>Чтение источника</value>
+  </data>
+  <data name="TransferStageSkipped" xml:space="preserve">
+    <value>Пропущено (назначение уже существует)</value>
+  </data>
+  <data name="TransferStageWriting" xml:space="preserve">
+    <value>Запись в назначение</value>
+  </data>
+  <data name="TransferStateDone" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="TransferStateFailed" xml:space="preserve">
+    <value>Сбой</value>
+  </data>
+  <data name="TransferStateQueued" xml:space="preserve">
+    <value>В очереди</value>
+  </data>
+  <data name="TransferStateRunning" xml:space="preserve">
+    <value>Выполняется</value>
+  </data>
+  <data name="TransferStateSkipped" xml:space="preserve">
+    <value>Пропущено</value>
+  </data>
+  <data name="TransferredBytes" xml:space="preserve">
+    <value>{transferred, plural, one {# байт} few {# байта} many {# байт} other {# байт}}</value>
+  </data>
+  <data name="TransferredOfTotal" xml:space="preserve">
+    <value>{transferred, number} / {total, plural, one {# байт} few {# байта} many {# байт} other {# байт}}</value>
+  </data>
+  <data name="TransfersActive" xml:space="preserve">
+    <value>{count, plural, one {Выполняется # передача файлов.} few {Выполняются # передачи файлов.} many {Выполняется # передач файлов.} other {Выполняется # передач файлов.}}</value>
+  </data>
+  <data name="TransfersComplete" xml:space="preserve">
+    <value>Передачи завершены</value>
+  </data>
+  <data name="TransfersFailed" xml:space="preserve">
+    <value>{count, plural, one {# передача не удалась} few {# передачи не удались} many {# передач не удалось} other {# передач не удалось}}</value>
+  </data>
+  <data name="TrashFolderAction" xml:space="preserve">
+    <value>Сделайте папку корзины своей и доступной только вам, затем повторите попытку. Обычно она находится в .local/share в вашей домашней папке.</value>
+  </data>
+  <data name="TrashLostItem" xml:space="preserve">
+    <value>Корзина не сообщила, куда был перемещён элемент «{name}».</value>
+  </data>
+  <data name="TrashMoveFailed" xml:space="preserve">
+    <value>Не удалось переместить «{name}» в корзину. Повторите попытку.</value>
+  </data>
+  <data name="TrashNoFreeName" xml:space="preserve">
+    <value>В корзине нет свободного имени для «{name}».</value>
+  </data>
+  <data name="TrashOtherDisk" xml:space="preserve">
+    <value>«{name}» находится на другом диске, отличном от корзины, поэтому элемент не был перемещён. Вместо этого удалите его.</value>
+  </data>
+  <data name="TrashOwnedByOther" xml:space="preserve">
+    <value>Корзина принадлежит другому пользователю, поэтому ничего не было перемещено.</value>
+  </data>
+  <data name="TrashPermissionDenied" xml:space="preserve">
+    <value>Не удалось переместить «{name}» в корзину. Проверьте права доступа и повторите попытку.</value>
+  </data>
+  <data name="TrashRefused" xml:space="preserve">
+    <value>Корзина отклонила «{name}».</value>
+  </data>
+  <data name="TrashWritableByOthers" xml:space="preserve">
+    <value>Другие пользователи этого компьютера могут изменять корзину, поэтому ничего не было перемещено.</value>
+  </data>
+  <data name="TrustThisKey" xml:space="preserve">
+    <value>Доверять этому ключу…</value>
+  </data>
+  <data name="TrustingHostKey" xml:space="preserve">
+    <value>Добавление проверенного ключа хоста в доверенные…</value>
+  </data>
+  <data name="UnsupportedProvider" xml:space="preserve">
+    <value>Неподдерживаемый провайдер</value>
+  </data>
+  <data name="UploadPickerTitle" xml:space="preserve">
+    <value>Загрузить файл</value>
+  </data>
+  <data name="VersionHeader" xml:space="preserve">
+    <value>Версия</value>
+  </data>
+  <data name="ViewModeName" xml:space="preserve">
+    <value>Режим просмотра файлов</value>
+  </data>
+  <data name="ViewOptionsHeading" xml:space="preserve">
+    <value>Параметры отображения</value>
+  </data>
+  <data name="WaitForDestinationLoad" xml:space="preserve">
+    <value>Дождитесь завершения загрузки папки назначения.</value>
+  </data>
+  <data name="WaitingForSavedProvider" xml:space="preserve">
+    <value>Ожидание сохранённого файлового провайдера</value>
+  </data>
+  <data name="WaitingForSavedProviderDetail" xml:space="preserve">
+    <value>Эта панель «Файлы» всё ещё ожидает свой сохранённый файловый провайдер. Во время ожидания переключение на другой провайдер не выполняется.</value>
+  </data>
+  <data name="WatchStopped" xml:space="preserve">
+    <value>Автоматическое отслеживание изменений файлов неожиданно остановилось. Обновите расположение, чтобы повторить.</value>
+  </data>
+  <data name="WebDavProviderCanceled" xml:space="preserve">
+    <value>Операция WebDAV отменена.</value>
+  </data>
+  <data name="WebDavProviderCollectionMissing" xml:space="preserve">
+    <value>Коллекция WebDAV, требуемая предусловием, не существует.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMismatch" xml:space="preserve">
+    <value>Существующая коллекция WebDAV не соответствует запрошенной версии.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMissing" xml:space="preserve">
+    <value>Версия коллекции WebDAV не может совпадать, так как она не существует.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionStale" xml:space="preserve">
+    <value>Запрошенная версия коллекции WebDAV устарела.</value>
+  </data>
+  <data name="WebDavProviderContinuationInvalid" xml:space="preserve">
+    <value>Токен продолжения WebDAV недействителен для этой коллекции.</value>
+  </data>
+  <data name="WebDavProviderDeleteExists" xml:space="preserve">
+    <value>Ресурс WebDAV существует, но удаление требовало его отсутствия.</value>
+  </data>
+  <data name="WebDavProviderHrefBasePath" xml:space="preserve">
+    <value>Атрибут href в ответе WebDAV вышел за пределы настроенного базового пути.</value>
+  </data>
+  <data name="WebDavProviderHrefOrigin" xml:space="preserve">
+    <value>Атрибут href в ответе WebDAV вышел за пределы настроенного origin.</value>
+  </data>
+  <data name="WebDavProviderInvalidLength" xml:space="preserve">
+    <value>Файл WebDAV вернул недопустимую длину содержимого.</value>
+  </data>
+  <data name="WebDavProviderNoHref" xml:space="preserve">
+    <value>В ответе со свойствами WebDAV отсутствует href.</value>
+  </data>
+  <data name="WebDavProviderNoRecursiveTransfer" xml:space="preserve">
+    <value>Передачи WebDAV не поддерживают рекурсивные операции COPY или MOVE для коллекций.</value>
+  </data>
+  <data name="WebDavProviderNoSelfDescription" xml:space="preserve">
+    <value>Коллекция WebDAV не вернула описание самой себя.</value>
+  </data>
+  <data name="WebDavProviderNoShallowDelete" xml:space="preserve">
+    <value>Операция DELETE по RFC 4918 является рекурсивной для коллекций; поверхностное удаление без состояния гонки недоступно.</value>
+  </data>
+  <data name="WebDavProviderNoStrongETag" xml:space="preserve">
+    <value>Ресурс WebDAV не предоставил строгий ETag, необходимый для безопасных изменений.</value>
+  </data>
+  <data name="WebDavProviderNonCollectionExists" xml:space="preserve">
+    <value>В назначении WebDAV уже существует ресурс, не являющийся коллекцией.</value>
+  </data>
+  <data name="WebDavProviderNotCollection" xml:space="preserve">
+    <value>Расположение WebDAV не является коллекцией.</value>
+  </data>
+  <data name="WebDavProviderOtherLocation" xml:space="preserve">
+    <value>Расположение принадлежит другому профилю или authority WebDAV.</value>
+  </data>
+  <data name="WebDavProviderPageTooLarge" xml:space="preserve">
+    <value>Запрошенная страница списка WebDAV слишком велика.</value>
+  </data>
+  <data name="WebDavProviderPathRequired" xml:space="preserve">
+    <value>Для WebDAV требуется иерархический адрес расположения.</value>
+  </data>
+  <data name="WebDavProviderRangeIgnored" xml:space="preserve">
+    <value>Сервер WebDAV проигнорировал ненулевой диапазон байт; чтение полного префикса нарушило бы ограничение чтения.</value>
+  </data>
+  <data name="WebDavProviderRangeMismatch" xml:space="preserve">
+    <value>Сервер WebDAV вернул частичный ответ для другого диапазона байт.</value>
+  </data>
+  <data name="WebDavProviderReadCollection" xml:space="preserve">
+    <value>Коллекцию WebDAV нельзя прочитать как файл.</value>
+  </data>
+  <data name="WebDavProviderReadOffset" xml:space="preserve">
+    <value>Запрошенное смещение выходит за пределы конца ресурса WebDAV.</value>
+  </data>
+  <data name="WebDavProviderReadTooLarge" xml:space="preserve">
+    <value>Запрошенное чтение превышает установленное провайдером ограничение размера чтения.</value>
+  </data>
+  <data name="WebDavProviderRedirectBasePath" xml:space="preserve">
+    <value>Запрос WebDAV был перенаправлен за пределы настроенного базового пути.</value>
+  </data>
+  <data name="WebDavProviderRedirectOrigin" xml:space="preserve">
+    <value>Запрос WebDAV был перенаправлен за пределы настроенного origin.</value>
+  </data>
+  <data name="WebDavProviderRenameSame" xml:space="preserve">
+    <value>Источник и назначение при переименовании WebDAV совпадают.</value>
+  </data>
+  <data name="WebDavProviderResourceChanged" xml:space="preserve">
+    <value>Ресурс WebDAV изменился до того, как был прочитан запрошенный диапазон.</value>
+  </data>
+  <data name="WebDavProviderResourceMissing" xml:space="preserve">
+    <value>Ресурс WebDAV не найден в ответе с его свойствами.</value>
+  </data>
+  <data name="WebDavProviderResourceVersionStale" xml:space="preserve">
+    <value>Запрошенная версия ресурса WebDAV устарела.</value>
+  </data>
+  <data name="WebDavProviderResponseEnded" xml:space="preserve">
+    <value>Ответ WebDAV завершился до получения всех запрошенных байт.</value>
+  </data>
+  <data name="WebDavProviderResponseTooLarge" xml:space="preserve">
+    <value>Ответ со свойствами WebDAV превышает настроенный предел.</value>
+  </data>
+  <data name="WebDavProviderResponseTooManyEntries" xml:space="preserve">
+    <value>Ответ со свойствами WebDAV содержит слишком много записей.</value>
+  </data>
+  <data name="WebDavProviderRootCreate" xml:space="preserve">
+    <value>Нельзя создать или заменить корневой каталог провайдера WebDAV.</value>
+  </data>
+  <data name="WebDavProviderRootDelete" xml:space="preserve">
+    <value>Нельзя удалить корневой каталог провайдера WebDAV.</value>
+  </data>
+  <data name="WebDavProviderRootRename" xml:space="preserve">
+    <value>Нельзя переименовать или заменить корневой каталог провайдера WebDAV.</value>
+  </data>
+  <data name="WebDavProviderRootReplaceFile" xml:space="preserve">
+    <value>Нельзя заменить корневой каталог провайдера WebDAV файлом.</value>
+  </data>
+  <data name="WebDavProviderRootTransfer" xml:space="preserve">
+    <value>Нельзя передать или заменить корневой каталог провайдера WebDAV.</value>
+  </data>
+  <data name="WebDavProviderTooManyEntries" xml:space="preserve">
+    <value>Коллекция WebDAV содержит более {count} записей.</value>
+  </data>
+  <data name="WebDavProviderTransferSame" xml:space="preserve">
+    <value>Источник и назначение при передаче WebDAV совпадают.</value>
+  </data>
+  <data name="WebDavProviderUnencodablePath" xml:space="preserve">
+    <value>Путь WebDAV содержит текст, который невозможно закодировать как сегмент URI.</value>
+  </data>
+  <data name="WebDavProviderUnreadableVersion" xml:space="preserve">
+    <value>Сервер WebDAV отправил тег версии, который Asura не удалось прочитать. Обновите содержимое и повторите попытку.</value>
+  </data>
+  <data name="WebDavProviderUnsafeName" xml:space="preserve">
+    <value>Атрибут href в WebDAV содержит имя, которое невозможно безопасно представить.</value>
+  </data>
+  <data name="WebDavProviderUploadIncomplete" xml:space="preserve">
+    <value>Транспорт WebDAV не принял всё заявленное содержимое отправки.</value>
+  </data>
+  <data name="WebDavUriAbsolute" xml:space="preserve">
+    <value>Базовый URI WebDAV должен быть абсолютным URI.</value>
+  </data>
+  <data name="WebDavUriRequired" xml:space="preserve">
+    <value>Необходимо указать базовый URI WebDAV.</value>
+  </data>
+  <data name="WebPageOpenFailed" xml:space="preserve">
+    <value>Asura не удалось открыть веб-страницу. Повторите попытку.</value>
+  </data>
+  <data name="WebPagePreviewUnavailable" xml:space="preserve">
+    <value>Предпросмотр веб-страниц недоступен для этого расположения.</value>
+  </data>
+  <data name="WebPreviewUnavailable" xml:space="preserve">
+    <value>Предпросмотр веб-страниц недоступен на этом компьютере.</value>
+  </data>
+  <data name="WholeFileUnsupported" xml:space="preserve">
+    <value>Открытие файлов целиком недоступно из этого расположения.</value>
+  </data>
+</root>

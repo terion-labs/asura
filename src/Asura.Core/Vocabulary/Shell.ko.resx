@@ -1,0 +1,3141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutComponentChromium" xml:space="preserve">
+    <value>번들된 내장 Chromium 런타임</value>
+  </data>
+  <data name="AboutComponentChromiumBinding" xml:space="preserve">
+    <value>Avalonia 오프스크린 Chromium 바인딩</value>
+  </data>
+  <data name="AboutComponentDesktopUi" xml:space="preserve">
+    <value>크로스 플랫폼 데스크톱 UI</value>
+  </data>
+  <data name="AboutComponentIcons" xml:space="preserve">
+    <value>인터페이스 아이콘</value>
+  </data>
+  <data name="AboutComponentRuntime" xml:space="preserve">
+    <value>관리형 런타임</value>
+  </data>
+  <data name="AboutComponentSsh" xml:space="preserve">
+    <value>SSH 및 SFTP 연결</value>
+  </data>
+  <data name="AboutComponentStorage" xml:space="preserve">
+    <value>암호화된 로컬 영구 저장소</value>
+  </data>
+  <data name="AboutComponentTerminal" xml:space="preserve">
+    <value>네이티브 터미널 렌더링 및 셸 통합</value>
+  </data>
+  <data name="ActivePanelNotTerminal" xml:space="preserve">
+    <value>활성 패널이 터미널 입력을 받지 않습니다.</value>
+  </data>
+  <data name="ActivePanelNotTerminalShort" xml:space="preserve">
+    <value>활성 패널이 터미널이 아닙니다.</value>
+  </data>
+  <data name="AddPanelNoTab" xml:space="preserve">
+    <value>패널을 추가하기 전에 작업 공간 탭을 여세요.</value>
+  </data>
+  <data name="AppMenuQuit" xml:space="preserve">
+    <value>{app} 종료</value>
+  </data>
+  <data name="AppearanceMaterialWithTerminal" xml:space="preserve">
+    <value>{status}, 터미널 반투명</value>
+  </data>
+  <data name="BrowserRecoveryName" xml:space="preserve">
+    <value>브라우저 복구</value>
+  </data>
+  <data name="BundleExportLocalOnly" xml:space="preserve">
+    <value>내보내기 파일을 저장할 이 컴퓨터의 위치를 선택하세요.</value>
+  </data>
+  <data name="BundleExportPickerTitle" xml:space="preserve">
+    <value>Asura 설정 내보내기</value>
+  </data>
+  <data name="BundleImportLocalOnly" xml:space="preserve">
+    <value>이 컴퓨터에서 가져올 파일을 선택하세요.</value>
+  </data>
+  <data name="BundleImportPickerTitle" xml:space="preserve">
+    <value>Asura 설정 가져오기</value>
+  </data>
+  <data name="BundlePickerFileType" xml:space="preserve">
+    <value>Asura 설정</value>
+  </data>
+  <data name="CatalogDeleteConflict" xml:space="preserve">
+    <value>삭제하기 전에 다른 곳에서 변경되었습니다. 다시 연 다음 시도하세요.</value>
+  </data>
+  <data name="CatalogItemGone" xml:space="preserve">
+    <value>해당 항목이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="CatalogItemUndeletable" xml:space="preserve">
+    <value>이 항목은 삭제할 수 없습니다.</value>
+  </data>
+  <data name="CatalogNameTaken" xml:space="preserve">
+    <value>이 이름을 가진 항목이 이미 있습니다. 다른 이름을 선택하세요.</value>
+  </data>
+  <data name="CatalogSaveConflict" xml:space="preserve">
+    <value>저장하기 전에 다른 곳에서 변경되었습니다. 다시 연 다음 시도하세요.</value>
+  </data>
+  <data name="CensusNothingRunning" xml:space="preserve">
+    <value>실행 중인 항목이 없습니다.</value>
+  </data>
+  <data name="CensusQuitEnds" xml:space="preserve">
+    <value>{coverage, select, partial {나머지 창은 확인할 수 없었습니다. } other {}}종료하면 {target, select, it {해당 세션이} other {해당 세션들이}} 종료됩니다.</value>
+  </data>
+  <data name="CensusUnconfirmed" xml:space="preserve">
+    <value>Asura가 모든 세션이 유휴 상태인지 확인할 수 없었습니다. 종료하면 아직 실행 중인 세션이 모두 종료됩니다.</value>
+  </data>
+  <data name="ChartLatest" xml:space="preserve">
+    <value>최신 {value}</value>
+  </data>
+  <data name="ChartNoSample" xml:space="preserve">
+    <value>샘플 없음</value>
+  </data>
+  <data name="ChartNoSamples" xml:space="preserve">
+    <value>아직 샘플 없음</value>
+  </data>
+  <data name="ChartReadoutAgo" xml:space="preserve">
+    <value>{value} · {age}</value>
+  </data>
+  <data name="ChartReadoutNow" xml:space="preserve">
+    <value>{value} · 지금</value>
+  </data>
+  <data name="ChartScaleHelp" xml:space="preserve">
+    <value>0에서 {ceiling}까지의 눈금</value>
+  </data>
+  <data name="ChartSummary" xml:space="preserve">
+    <value>최신 {latest}, 최저 {lowest}, 최고 {highest}, {trend, select, rising {상승 추세} falling {하락 추세} other {변동 없음}}</value>
+  </data>
+  <data name="CliInstallFailedReason" xml:space="preserve">
+    <value>명령줄 도구를 설치할 수 없습니다: {reason}</value>
+  </data>
+  <data name="CliInstallFailedTitle" xml:space="preserve">
+    <value>명령줄 도구를 설치할 수 없음</value>
+  </data>
+  <data name="CliInstallMacOnly" xml:space="preserve">
+    <value>명령줄 도구는 Mac용 Asura 앱에서만 설치할 수 있습니다.</value>
+  </data>
+  <data name="CliInstallNeedsAdministrator" xml:space="preserve">
+    <value>명령줄 도구가 설치되지 않았습니다. /usr/local/bin에 쓰려면 관리자 권한이 필요합니다.</value>
+  </data>
+  <data name="CliInstalledDetail" xml:space="preserve">
+    <value>터미널에서 “{command}” 명령을 실행하면 해당 경로의 터미널로 Asura에서 폴더가 열립니다. 또는 “{filesOption}”이나 “{gitOption}” 옵션을 추가할 수 있습니다.</value>
+  </data>
+  <data name="CliInstalledTitle" xml:space="preserve">
+    <value>명령줄 도구 설치됨</value>
+  </data>
+  <data name="CloseConfirmationSaveFailed" xml:space="preserve">
+    <value>Asura가 해당 설정을 저장할 수 없었으므로 닫기 전에 계속 확인합니다.</value>
+  </data>
+  <data name="CloseFailedDeadline" xml:space="preserve">
+    <value>세션이 시간 내에 닫히지 않아 여전히 열려 있습니다. 다시 닫아 보세요.</value>
+  </data>
+  <data name="CloseFailedSessions" xml:space="preserve">
+    <value>Asura가 세션을 닫을 수 없어 아직 열려 있습니다. 다시 닫아 보세요.</value>
+  </data>
+  <data name="CloseFailedUnconfirmed" xml:space="preserve">
+    <value>Asura가 모든 세션이 닫혔는지 확인할 수 없었습니다. 다시 닫아 보세요.</value>
+  </data>
+  <data name="CloseNeedsConfirmation" xml:space="preserve">
+    <value>세션을 닫으려면 먼저 확인이 필요합니다.</value>
+  </data>
+  <data name="ClosedTabNone" xml:space="preserve">
+    <value>이 작업 공간에 다시 열 닫힌 탭이 없습니다.</value>
+  </data>
+  <data name="CodeEditorSqlDiagnosticsName" xml:space="preserve">
+    <value>SQL 진단</value>
+  </data>
+  <data name="CommandCannotRunHere" xml:space="preserve">
+    <value>여기서 “{command}” 명령을 실행할 수 없습니다.</value>
+  </data>
+  <data name="CommandCategoryAgent" xml:space="preserve">
+    <value>에이전트</value>
+  </data>
+  <data name="CommandCategoryApplication" xml:space="preserve">
+    <value>애플리케이션</value>
+  </data>
+  <data name="CommandCategoryBrowser" xml:space="preserve">
+    <value>브라우저</value>
+  </data>
+  <data name="CommandCategoryDatabase" xml:space="preserve">
+    <value>데이터베이스</value>
+  </data>
+  <data name="CommandCategoryDocker" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="CommandCategoryEdit" xml:space="preserve">
+    <value>편집</value>
+  </data>
+  <data name="CommandCategoryFiles" xml:space="preserve">
+    <value>파일</value>
+  </data>
+  <data name="CommandCategoryGit" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="CommandCategoryHelp" xml:space="preserve">
+    <value>도움말</value>
+  </data>
+  <data name="CommandCategoryKubernetes" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="CommandCategoryPanels" xml:space="preserve">
+    <value>패널</value>
+  </data>
+  <data name="CommandCategoryProcesses" xml:space="preserve">
+    <value>프로세스</value>
+  </data>
+  <data name="CommandCategoryRedis" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="CommandCategoryTabs" xml:space="preserve">
+    <value>탭</value>
+  </data>
+  <data name="CommandCategoryTerminal" xml:space="preserve">
+    <value>터미널</value>
+  </data>
+  <data name="CommandCategoryView" xml:space="preserve">
+    <value>보기</value>
+  </data>
+  <data name="CommandCategoryWindow" xml:space="preserve">
+    <value>창</value>
+  </data>
+  <data name="CommandCategoryWorkspaces" xml:space="preserve">
+    <value>작업 공간</value>
+  </data>
+  <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
+    <value>지원되지 않는 패널 포커스 방향입니다.</value>
+  </data>
+  <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>열린 작업 공간 위치는 0에서 8 사이여야 합니다.</value>
+  </data>
+  <data name="CommandResourceUnavailable" xml:space="preserve">
+    <value>필요한 파일이나 세션을 사용할 수 없어 Asura가 해당 명령을 완료하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="CommandSplitOrientationUnsupported" xml:space="preserve">
+    <value>지원되지 않는 분할 방향입니다.</value>
+  </data>
+  <data name="CommandTabNotOpen" xml:space="preserve">
+    <value>{position}번 탭 위치가 열려 있지 않습니다.</value>
+  </data>
+  <data name="CommandTabPositionOutOfRange" xml:space="preserve">
+    <value>탭 위치는 0에서 9 사이여야 합니다.</value>
+  </data>
+  <data name="CommandUnavailable" xml:space="preserve">
+    <value>해당 명령을 사용할 수 없습니다.</value>
+  </data>
+  <data name="CommandUnavailableHere" xml:space="preserve">
+    <value>여기서 “{command}” 명령을 사용할 수 없습니다.</value>
+  </data>
+  <data name="CommandUnknown" xml:space="preserve">
+    <value>Asura에 해당 명령이 없습니다.</value>
+  </data>
+  <data name="CommandWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>작업 공간 위치는 0에서 8 사이여야 합니다.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>에이전트 대화 삭제 확인</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteButton" xml:space="preserve">
+    <value>대화 삭제</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteDetail" xml:space="preserve">
+    <value>“{title}” 대화와 해당 활동 기록이 삭제됩니다.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteHeading" xml:space="preserve">
+    <value>이 대화를 삭제할까요?</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteNotice" xml:space="preserve">
+    <value>실행 중인 대화는 삭제할 수 없습니다. 삭제한 내용은 Asura에서 실행 취소할 수 없습니다.</value>
+  </data>
+  <data name="ConfirmAgentRetentionAccessibleName" xml:space="preserve">
+    <value>에이전트 기록 보관 변경 확인</value>
+  </data>
+  <data name="ConfirmAgentRetentionHeading" xml:space="preserve">
+    <value>적용하고 에이전트 기록을 정리할까요?</value>
+  </data>
+  <data name="ConfirmAgentRetentionNotice" xml:space="preserve">
+    <value>새 제한을 벗어나는 저장된 대화와 활동 기록은 즉시 제거됩니다. 진행 중인 실행은 유지됩니다. 내보내기에는 프롬프트나 도구 콘텐츠가 절대 포함되지 않습니다.</value>
+  </data>
+  <data name="ConfirmAgentTabAccessibleName" xml:space="preserve">
+    <value>에이전트가 이 열린 탭을 사용하도록 허용</value>
+  </data>
+  <data name="ConfirmAgentTabButton" xml:space="preserve">
+    <value>이 탭 허용</value>
+  </data>
+  <data name="ConfirmAgentTabDetail" xml:space="preserve">
+    <value>이 열린 탭({panels})은 “{workspace}”에 있으며 저장된 화면 “{screen}”(버전 {version})에서 열렸습니다.</value>
+  </data>
+  <data name="ConfirmAgentTabHeading" xml:space="preserve">
+    <value>에이전트가 “{tab}” 탭을 사용하도록 할까요?</value>
+  </data>
+  <data name="ConfirmAgentTabNotice" xml:space="preserve">
+    <value>이 열린 탭만 허용됩니다. 저장된 화면 자체로는 권한이 부여되지 않으며, 나중에 화면을 편집해도 이 권한이 다른 탭으로 이전되지 않습니다.</value>
+  </data>
+  <data name="ConfirmApplyAndPruneButton" xml:space="preserve">
+    <value>적용 및 정리</value>
+  </data>
+  <data name="ConfirmCancelAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>에이전트 대화 삭제 취소</value>
+  </data>
+  <data name="ConfirmCancelAgentRetentionAccessibleName" xml:space="preserve">
+    <value>에이전트 기록 보관 변경 취소</value>
+  </data>
+  <data name="ConfirmCancelAgentTabAccessibleName" xml:space="preserve">
+    <value>에이전트의 이 탭 사용 허용 취소</value>
+  </data>
+  <data name="ConfirmCancelClearArtifactAccessibleName" xml:space="preserve">
+    <value>앱 관리 저장소 지우기 취소</value>
+  </data>
+  <data name="ConfirmCancelCloseAccessibleName" xml:space="preserve">
+    <value>닫기 취소</value>
+  </data>
+  <data name="ConfirmCancelDeleteAccessibleName" xml:space="preserve">
+    <value>삭제 취소</value>
+  </data>
+  <data name="ConfirmCancelGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>브랜치 삭제 취소</value>
+  </data>
+  <data name="ConfirmCancelGitDiscardAccessibleName" xml:space="preserve">
+    <value>변경 사항 폐기 취소</value>
+  </data>
+  <data name="ConfirmCancelGitDropStashAccessibleName" xml:space="preserve">
+    <value>스태시 삭제 취소</value>
+  </data>
+  <data name="ConfirmCancelGitMergeAccessibleName" xml:space="preserve">
+    <value>브랜치 병합 취소</value>
+  </data>
+  <data name="ConfirmCancelGitPushAccessibleName" xml:space="preserve">
+    <value>브랜치 푸시 취소</value>
+  </data>
+  <data name="ConfirmCancelGitRebaseAccessibleName" xml:space="preserve">
+    <value>브랜치 리베이스 취소</value>
+  </data>
+  <data name="ConfirmCancelGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>원격 저장소 제거 취소</value>
+  </data>
+  <data name="ConfirmCancelGitTrustAccessibleName" xml:space="preserve">
+    <value>저장소 신뢰 취소</value>
+  </data>
+  <data name="ConfirmCancelHistoryClearAccessibleName" xml:space="preserve">
+    <value>기록 지우기 취소</value>
+  </data>
+  <data name="ConfirmCancelHistoryResetAccessibleName" xml:space="preserve">
+    <value>기록 초기화 취소</value>
+  </data>
+  <data name="ConfirmCancelHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>기록 보관 변경 취소</value>
+  </data>
+  <data name="ConfirmCancelQuitAccessibleName" xml:space="preserve">
+    <value>종료 취소</value>
+  </data>
+  <data name="ConfirmCancelRecoveryClearAccessibleName" xml:space="preserve">
+    <value>충돌 복구 데이터 지우기 취소</value>
+  </data>
+  <data name="ConfirmCancelRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>작업 공간 환경 다시 만들기 취소</value>
+  </data>
+  <data name="ConfirmCancelTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>작업 공간 종료 취소</value>
+  </data>
+  <data name="ConfirmCancelWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>작업 공간 다시 시작 취소</value>
+  </data>
+  <data name="ConfirmClearArtifactDetail" xml:space="preserve">
+    <value>현재: {files}, {size}. 정리를 시작할 때 이 범주에 있는 모든 파일은 Asura 자체 저장소 폴더에서 영구적으로 삭제됩니다.</value>
+  </data>
+  <data name="ConfirmClearArtifactNotice" xml:space="preserve">
+    <value>저장된 작업 공간, 화면, 연결, 보안 정보, 기록, 복구 스냅샷, 터미널 내용, 시스템 관리 데이터 및 활성 세션에는 영향을 주지 않습니다.</value>
+  </data>
+  <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
+    <value>Asura 앱 관리 캐시 지우기 확인</value>
+  </data>
+  <data name="ConfirmClearCacheHeading" xml:space="preserve">
+    <value>앱 관리 캐시를 지울까요?</value>
+  </data>
+  <data name="ConfirmClearFilesButton" xml:space="preserve">
+    <value>파일 지우기</value>
+  </data>
+  <data name="ConfirmClearFilesHeading" xml:space="preserve">
+    <value>이 파일들을 지울까요?</value>
+  </data>
+  <data name="ConfirmClearLogsAccessibleName" xml:space="preserve">
+    <value>비활성 Asura 애플리케이션 로그 지우기 확인</value>
+  </data>
+  <data name="ConfirmClearLogsHeading" xml:space="preserve">
+    <value>비활성 애플리케이션 로그를 지울까요?</value>
+  </data>
+  <data name="ConfirmClearSelectedAccessibleName" xml:space="preserve">
+    <value>선택한 앱 관리 파일 지우기 확인</value>
+  </data>
+  <data name="ConfirmClearSelectedDetail" xml:space="preserve">
+    <value>선택한 파일이 영구적으로 제거됩니다.</value>
+  </data>
+  <data name="ConfirmClearSelectedHeading" xml:space="preserve">
+    <value>선택한 앱 관리 파일을 지울까요?</value>
+  </data>
+  <data name="ConfirmCloseAnywayButton" xml:space="preserve">
+    <value>그래도 닫기</value>
+  </data>
+  <data name="ConfirmCloseDetail" xml:space="preserve">
+    <value>{sessions, plural, =0 {닫으면 활성 세션이 종료됩니다. 저장하지 않은 작업이 손실될 수 있습니다.} other {Asura가 #개의 세션이 유휴 상태인지 확인할 수 없었습니다. 닫으면 세션이 종료됩니다.}}</value>
+  </data>
+  <data name="ConfirmCloseErrorHeading" xml:space="preserve">
+    <value>닫기를 완료할 수 없음</value>
+  </data>
+  <data name="ConfirmClosePanelHeading" xml:space="preserve">
+    <value>이 패널을 닫을까요?</value>
+  </data>
+  <data name="ConfirmCloseSessionHeading" xml:space="preserve">
+    <value>이 세션을 닫을까요?</value>
+  </data>
+  <data name="ConfirmCloseSessionsHeading" xml:space="preserve">
+    <value>활성 세션을 닫을까요?</value>
+  </data>
+  <data name="ConfirmCloseTabHeading" xml:space="preserve">
+    <value>이 탭을 닫을까요?</value>
+  </data>
+  <data name="ConfirmCloseWindowButton" xml:space="preserve">
+    <value>창 닫기</value>
+  </data>
+  <data name="ConfirmCloseWindowHeading" xml:space="preserve">
+    <value>이 창을 닫을까요?</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteDetail" xml:space="preserve">
+    <value>“{name}” 항목이 영구적으로 삭제됩니다. Asura에서 실행 취소할 수 없습니다.</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteNotice" xml:space="preserve">
+    <value>다른 곳에서 아직 사용 중인 항목은 유지됩니다.</value>
+  </data>
+  <data name="ConfirmDeleteAccessibleName" xml:space="preserve">
+    <value>삭제 확인</value>
+  </data>
+  <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
+    <value>AI 공급자를 삭제할까요?</value>
+  </data>
+  <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
+    <value>브라우저 프로필을 삭제할까요?</value>
+  </data>
+  <data name="ConfirmDeleteCredentialHeading" xml:space="preserve">
+    <value>자격 증명을 삭제할까요?</value>
+  </data>
+  <data name="ConfirmDeleteFileHeading" xml:space="preserve">
+    <value>파일을 삭제할까요?</value>
+  </data>
+  <data name="ConfirmDeleteFolderHeading" xml:space="preserve">
+    <value>폴더를 삭제할까요?</value>
+  </data>
+  <data name="ConfirmDeleteMcpServerHeading" xml:space="preserve">
+    <value>MCP 서버를 삭제할까요?</value>
+  </data>
+  <data name="ConfirmDeleteRouteHeading" xml:space="preserve">
+    <value>라우트를 삭제할까요?</value>
+  </data>
+  <data name="ConfirmDiscardAccessibleName" xml:space="preserve">
+    <value>저장하지 않은 변경 사항 폐기</value>
+  </data>
+  <data name="ConfirmDiscardLayoutDetail" xml:space="preserve">
+    <value>그리드, 패널 크기, 순서 및 최소 크기에 대해 저장하지 않은 변경 사항이 손실됩니다.</value>
+  </data>
+  <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
+    <value>레이아웃 변경 사항을 폐기할까요?</value>
+  </data>
+  <data name="ConfirmDismissErrorAccessibleName" xml:space="preserve">
+    <value>오류 닫기</value>
+  </data>
+  <data name="ConfirmDontAskAgain" xml:space="preserve">
+    <value>다시 묻지 않기</value>
+  </data>
+  <data name="ConfirmDontSave" xml:space="preserve">
+    <value>저장 안 함</value>
+  </data>
+  <data name="ConfirmFileDeleteButton" xml:space="preserve">
+    <value>영구 삭제</value>
+  </data>
+  <data name="ConfirmFileDeleteDetail" xml:space="preserve">
+    <value>“{name}” 항목이 {provider}에서 제거됩니다.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticePermanent" xml:space="preserve">
+    <value>이 위치에는 휴지통이나 버전 기록이 없으므로 삭제가 영구적입니다. Asura에서 실행 취소할 수 없습니다.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticeVersioned" xml:space="preserve">
+    <value>Asura에서 실행 취소할 수 없습니다. 이 위치는 버전 기록을 보관하므로 관리자가 이전 버전을 복구할 수 있습니다.</value>
+  </data>
+  <data name="ConfirmForceCloseAccessibleName" xml:space="preserve">
+    <value>강제 닫기 확인</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>브랜치 삭제 확인</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchButton" xml:space="preserve">
+    <value>브랜치 삭제</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchDetail" xml:space="preserve">
+    <value>병합되지 않은 상태여도 브랜치가 삭제되므로 이 브랜치에서만 도달할 수 있는 커밋은 남게 됩니다.</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchHeading" xml:space="preserve">
+    <value>“{name}” 브랜치를 삭제할까요?</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchNotice" xml:space="preserve">
+    <value>Asura에서 이 삭제를 실행 취소할 수 없습니다. 병합되지 않은 끝부분(tip)은 Git이 정리하기 전까지 reflog에만 남습니다.</value>
+  </data>
+  <data name="ConfirmGitDiscardAccessibleName" xml:space="preserve">
+    <value>변경 사항 폐기 확인</value>
+  </data>
+  <data name="ConfirmGitDiscardNotice" xml:space="preserve">
+    <value>폐기된 작업 트리 변경 사항은 Asura에서 실행 취소할 수 없습니다.</value>
+  </data>
+  <data name="ConfirmGitDropStashAccessibleName" xml:space="preserve">
+    <value>스태시 삭제 확인</value>
+  </data>
+  <data name="ConfirmGitDropStashButton" xml:space="preserve">
+    <value>스태시 삭제</value>
+  </data>
+  <data name="ConfirmGitDropStashDetail" xml:space="preserve">
+    <value>“{subject}” 스태시가 적용되지 않고 스태시 목록에서 제거됩니다.</value>
+  </data>
+  <data name="ConfirmGitDropStashHeading" xml:space="preserve">
+    <value>이 스태시를 삭제할까요?</value>
+  </data>
+  <data name="ConfirmGitDropStashNotice" xml:space="preserve">
+    <value>삭제된 스태시는 Asura에서 실행 취소할 수 없으며, 해당 기록은 Git이 정리하기 전까지만 유지됩니다.</value>
+  </data>
+  <data name="ConfirmGitMergeAccessibleName" xml:space="preserve">
+    <value>브랜치 병합 확인</value>
+  </data>
+  <data name="ConfirmGitMergeButton" xml:space="preserve">
+    <value>병합</value>
+  </data>
+  <data name="ConfirmGitMergeDetail" xml:space="preserve">
+    <value>병합 내용이 현재 브랜치에 커밋되고 작업 트리가 다시 작성됩니다.</value>
+  </data>
+  <data name="ConfirmGitMergeHeading" xml:space="preserve">
+    <value>“{source}” 브랜치를 “{target}” 브랜치로 병합할까요?</value>
+  </data>
+  <data name="ConfirmGitMergeNotice" xml:space="preserve">
+    <value>충돌하는 파일은 해결하고 커밋할 때까지 충돌로 표시된 상태로 작업 집합에 남아 있습니다.</value>
+  </data>
+  <data name="ConfirmGitPushAccessibleName" xml:space="preserve">
+    <value>브랜치 푸시 확인</value>
+  </data>
+  <data name="ConfirmGitPushButton" xml:space="preserve">
+    <value>푸시</value>
+  </data>
+  <data name="ConfirmGitPushDetail" xml:space="preserve">
+    <value>브랜치의 로컬 커밋이 원격 저장소에 업로드되고 원격 추적 참조도 함께 이동합니다.</value>
+  </data>
+  <data name="ConfirmGitPushHeading" xml:space="preserve">
+    <value>“{branch}” 브랜치를 “{remote}”에 푸시할까요?</value>
+  </data>
+  <data name="ConfirmGitRebaseAccessibleName" xml:space="preserve">
+    <value>브랜치 리베이스 확인</value>
+  </data>
+  <data name="ConfirmGitRebaseButton" xml:space="preserve">
+    <value>리베이스</value>
+  </data>
+  <data name="ConfirmGitRebaseDetail" xml:space="preserve">
+    <value>“{current}” 브랜치에만 있는 커밋이 “{onto}” 위에 다시 적용되어 커밋 식별자가 새로 작성됩니다.</value>
+  </data>
+  <data name="ConfirmGitRebaseHeading" xml:space="preserve">
+    <value>“{current}” 브랜치를 “{onto}” 위로 리베이스할까요?</value>
+  </data>
+  <data name="ConfirmGitRebaseNotice" xml:space="preserve">
+    <value>충돌이 발생하는 리베이스는 자동으로 중단되어 브랜치가 원래 상태로 유지됩니다.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>원격 저장소 제거 확인</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteButton" xml:space="preserve">
+    <value>원격 저장소 제거</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
+    <value>이 저장소에서 원격 저장소와 해당 원격 추적 브랜치가 제거됩니다.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
+    <value>“{name}” 원격 저장소를 제거할까요?</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteNotice" xml:space="preserve">
+    <value>원격 서버 자체의 내용은 건드리지 않으며, 원격 저장소를 다시 추가하면 복원됩니다.</value>
+  </data>
+  <data name="ConfirmGitTrustAccessibleName" xml:space="preserve">
+    <value>저장소 신뢰 확인</value>
+  </data>
+  <data name="ConfirmGitTrustButton" xml:space="preserve">
+    <value>저장소 신뢰</value>
+  </data>
+  <data name="ConfirmGitTrustDetail" xml:space="preserve">
+    <value>“{path}” 경로는 이 연결이 로그인하는 사용자와 다른 사용자의 소유이므로 Git에서 열기를 거부합니다. Asura는 해당 머신에 로그인된 사용자에 대해 git config --global --add safe.directory {path} 명령을 실행합니다.</value>
+  </data>
+  <data name="ConfirmGitTrustHeading" xml:space="preserve">
+    <value>이 저장소를 신뢰할까요?</value>
+  </data>
+  <data name="ConfirmGitTrustNotice" xml:space="preserve">
+    <value>그러면 Git이 저장소의 로컬 구성을 신뢰하게 됩니다. 직접 관리하는 저장소만 신뢰하세요.</value>
+  </data>
+  <data name="ConfirmHistoryClearAccessibleName" xml:space="preserve">
+    <value>기록 지우기 확인</value>
+  </data>
+  <data name="ConfirmHistoryClearDetail" xml:space="preserve">
+    <value>최근에 연 작업 공간, 화면 및 연결 목록이 지워집니다.</value>
+  </data>
+  <data name="ConfirmHistoryClearHeading" xml:space="preserve">
+    <value>최근 세션을 지울까요?</value>
+  </data>
+  <data name="ConfirmHistoryClearNotice" xml:space="preserve">
+    <value>활성 세션을 닫거나 저장된 연결, 화면 또는 작업 공간을 삭제하지는 않습니다. 터미널 내용과 명령은 여기에 저장된 적이 없습니다.</value>
+  </data>
+  <data name="ConfirmHistoryResetAccessibleName" xml:space="preserve">
+    <value>읽을 수 없는 기록 초기화 확인</value>
+  </data>
+  <data name="ConfirmHistoryResetButton" xml:space="preserve">
+    <value>기록 초기화</value>
+  </data>
+  <data name="ConfirmHistoryResetDetail" xml:space="preserve">
+    <value>Asura가 저장된 세션 기록을 읽을 수 없었습니다. 초기화하면 손상된 항목을 포함하여 모든 기록이 제거되므로 새로 시작할 수 있습니다.</value>
+  </data>
+  <data name="ConfirmHistoryResetHeading" xml:space="preserve">
+    <value>읽을 수 없는 기록을 초기화할까요?</value>
+  </data>
+  <data name="ConfirmHistoryResetNotice" xml:space="preserve">
+    <value>활성 세션을 닫거나 저장된 연결, 화면 또는 작업 공간을 삭제하지는 않습니다. 손상된 항목은 표시할 수 없으므로 표시된 항목만 선택적으로 삭제할 수는 없습니다.</value>
+  </data>
+  <data name="ConfirmHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>기록 보관 변경 확인</value>
+  </data>
+  <data name="ConfirmHistoryRetentionHeading" xml:space="preserve">
+    <value>더 엄격한 기록 보관을 적용할까요?</value>
+  </data>
+  <data name="ConfirmHistoryRetentionNotice" xml:space="preserve">
+    <value>새 제한을 벗어나는 기록은 즉시 제거되며 복원할 수 없습니다. 활성 세션은 열려 있는 상태로 유지되며, 저장된 연결, 화면 및 작업 공간은 변경되지 않습니다.</value>
+  </data>
+  <data name="ConfirmKeepEditingAccessibleName" xml:space="preserve">
+    <value>계속 편집</value>
+  </data>
+  <data name="ConfirmQuitAccessibleName" xml:space="preserve">
+    <value>Asura 종료 및 실행 중인 세션 끝내기</value>
+  </data>
+  <data name="ConfirmQuitButton" xml:space="preserve">
+    <value>종료</value>
+  </data>
+  <data name="ConfirmQuitHeading" xml:space="preserve">
+    <value>Asura를 종료할까요?</value>
+  </data>
+  <data name="ConfirmRecoveryClearAccessibleName" xml:space="preserve">
+    <value>충돌 복구 데이터 지우기 확인</value>
+  </data>
+  <data name="ConfirmRecoveryClearButton" xml:space="preserve">
+    <value>복구 데이터 지우기</value>
+  </data>
+  <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
+    <value>이전 실행의 복구 스냅샷이 영구적으로 삭제됩니다.</value>
+  </data>
+  <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
+    <value>저장된 충돌 복구 데이터를 지울까요?</value>
+  </data>
+  <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
+    <value>저장된 연결, 화면, 작업 공간, 보안 정보, 세션 기록, 활성 세션 및 현재 실행의 복구 스냅샷에는 영향을 주지 않습니다.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>작업 공간 환경 다시 만들기 확인</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentButton" xml:space="preserve">
+    <value>환경 다시 만들기</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentDetail" xml:space="preserve">
+    <value>작업 공간이 닫히고 새 환경에서 다시 시작됩니다.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentHeading" xml:space="preserve">
+    <value>“{workspace}” 작업 공간의 환경을 다시 만들까요?</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentNotice" xml:space="preserve">
+    <value>설치된 패키지와 게스트 전용 파일은 영구적으로 제거됩니다. 호스트에 마운트된 파일은 제거되지 않습니다.</value>
+  </data>
+  <data name="ConfirmSaveChangesAccessibleName" xml:space="preserve">
+    <value>변경 사항 저장</value>
+  </data>
+  <data name="ConfirmSaveLayoutHeading" xml:space="preserve">
+    <value>“{name}” 레이아웃의 변경 사항을 저장할까요?</value>
+  </data>
+  <data name="ConfirmSaveNewLayoutHeading" xml:space="preserve">
+    <value>새 레이아웃의 변경 사항을 저장할까요?</value>
+  </data>
+  <data name="ConfirmSaveNewWorkspaceHeading" xml:space="preserve">
+    <value>새 작업 공간의 변경 사항을 저장할까요?</value>
+  </data>
+  <data name="ConfirmSaveWorkspaceHeading" xml:space="preserve">
+    <value>“{name}” 작업 공간의 변경 사항을 저장할까요?</value>
+  </data>
+  <data name="ConfirmTerminateButton" xml:space="preserve">
+    <value>종료</value>
+  </data>
+  <data name="ConfirmTerminateThisWorkspaceHeading" xml:space="preserve">
+    <value>이 작업 공간을 종료할까요?</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>작업 공간 종료 확인</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceDetail" xml:space="preserve">
+    <value>{tabs, plural, =0 {작업 공간이 중지됩니다.} other {열린 #개의 탭이 닫히고 그 안에서 실행 중인 모든 세션이 종료됩니다.}} 작업 공간은 사이드바에 유지되며 다시 열 수 있습니다.</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceHeading" xml:space="preserve">
+    <value>“{workspace}” 작업 공간을 종료할까요?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>작업 공간 다시 시작 확인</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartButton" xml:space="preserve">
+    <value>작업 공간 다시 시작</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartDetail" xml:space="preserve">
+    <value>새 격리 설정을 적용하기 위해 작업 공간이 다시 시작됩니다.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartHeading" xml:space="preserve">
+    <value>“{workspace}” 작업 공간을 다시 시작할까요?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNotice" xml:space="preserve">
+    <value>이 작업 공간에서 실행 중인 모든 연결과 로컬 터미널이 중지됩니다. 작업 공간이 저장된 설정으로 다시 열립니다.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNoticeRebuild" xml:space="preserve">
+    <value>모든 작업 공간 연결이 중지됩니다. 런타임 이미지를 변경하면 작업 공간이 다시 열리기 전에 설치된 패키지와 게스트 전용 파일이 제거됩니다. 호스트에 마운트된 파일은 제거되지 않습니다.</value>
+  </data>
+  <data name="ConfirmationDefaultDetail" xml:space="preserve">
+    <value>이 작업은 실행하기 전에 다시 한 번 확인이 필요합니다.</value>
+  </data>
+  <data name="ConfirmationDefaultHeading" xml:space="preserve">
+    <value>정말 진행할까요?</value>
+  </data>
+  <data name="DatabaseDiscardManyMessage" xml:space="preserve">
+    <value>{count, plural, other {#개의 데이터베이스 패널에서 저장하지 않은 행 변경 사항이 손실됩니다.}}</value>
+  </data>
+  <data name="DatabaseDiscardOneMessage" xml:space="preserve">
+    <value>{name}에서 저장하지 않은 행 변경 사항이 손실됩니다.</value>
+  </data>
+  <data name="DatabaseDiscardTitle" xml:space="preserve">
+    <value>데이터베이스 변경 사항을 폐기할까요?</value>
+  </data>
+  <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
+    <value>가져온 AI 공급자가 비활성화되었으며 API 키 또는 OAuth 바인딩이 분리되었습니다. 활성화하기 전에 설정에서 엔드포인트, 모델, 기능 및 인증을 검토하세요.</value>
+  </data>
+  <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
+    <value>가져온 애플리케이션 네트워킹이 비활성화되었습니다. 활성화하기 전에 설정에서 선택한 연결과 자격 증명을 검토하세요.</value>
+  </data>
+  <data name="DefinitionBundleApprovalRequired" xml:space="preserve">
+    <value>적용하기 전에 이 가져오기의 실행 가능한 콘텐츠와 연결 권한을 검토하고 명시적으로 승인하세요.</value>
+  </data>
+  <data name="DefinitionBundleBrowserProfileDetached" xml:space="preserve">
+    <value>가져온 브라우저 프로필이 비활성화되었으며 머신 로컬 자격 증명 바인딩이 분리되었습니다. 웹 콘텐츠는 설정 내보내기에 절대 포함되지 않습니다.</value>
+  </data>
+  <data name="DefinitionBundleCheckFailed" xml:space="preserve">
+    <value>Asura가 이 가져오기를 확인할 수 없었습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
+    <value>이 작업 공간에는 기기 로컬 데이터베이스 세션이 포함되어 있습니다. 기밀 대상과 자격 증명은 가져오지 않으므로, 작업 공간을 연 후 해당 데이터베이스 연결을 다시 선택하세요.</value>
+  </data>
+  <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
+    <value>파일에 동일한 항목이 두 번 이상 포함되어 있습니다.</value>
+  </data>
+  <data name="DefinitionBundleEmptyItem" xml:space="preserve">
+    <value>파일에 빈 항목이 포함되어 있습니다.</value>
+  </data>
+  <data name="DefinitionBundleFileChanged" xml:space="preserve">
+    <value>Asura가 파일을 읽는 동안 파일이 변경되었습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="DefinitionBundleImportFailed" xml:space="preserve">
+    <value>Asura가 가져오기를 완료할 수 없어 아무것도 변경되지 않았습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="DefinitionBundleItemCount" xml:space="preserve">
+    <value>파일에 항목이 없거나 Asura가 한 번에 가져올 수 있는 것보다 많은 항목이 들어 있습니다.</value>
+  </data>
+  <data name="DefinitionBundleItemsExist" xml:space="preserve">
+    <value>일부 항목이 이미 존재하므로 아무것도 가져오지 않았습니다.</value>
+  </data>
+  <data name="DefinitionBundleKubernetesDetached" xml:space="preserve">
+    <value>가져온 Kubernetes 프로필이 비활성화되었으며, 관리형 자격 증명 및 실행 파일 신뢰가 분리되었습니다. 연결하기 전에 연결된 파일, 명시적 컨텍스트 및 자격 증명 도우미를 검토하세요.</value>
+  </data>
+  <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
+    <value>레거시 데이터베이스 대상은 안전하게 내보낼 수 있는지 확인할 수 없습니다. 내보내기 전에 해당 패널을 열어 다시 연결하세요. 내보내기 파일이 생성되지 않았습니다.</value>
+  </data>
+  <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
+    <value>연결된 로컬 화면이 별도의 스냅샷으로 캡처되었습니다. 해당 데이터베이스 세션은 다시 연결해야 하며, 더 이상 원래 저장된 화면의 업데이트를 따르지 않습니다.</value>
+  </data>
+  <data name="DefinitionBundleMcpServerDisabled" xml:space="preserve">
+    <value>가져온 MCP 서버가 비활성화되었습니다. 켜기 전에 설정에서 프로그램, 인수, 보안 정보 및 허용된 도구를 검토하세요.</value>
+  </data>
+  <data name="DefinitionBundleModeRefused" xml:space="preserve">
+    <value>Asura가 해당 방식으로 파일을 가져올 수 없습니다.</value>
+  </data>
+  <data name="DefinitionBundleRouteDetached" xml:space="preserve">
+    <value>가져온 라우트의 머신 로컬 자격 증명 바인딩이 분리되었습니다. 사용하기 전에 설정에서 자격 증명을 추가하세요.</value>
+  </data>
+  <data name="DefinitionBundleSetupChanged" xml:space="preserve">
+    <value>가져오기를 검토한 후 설정이 변경되었습니다. 변경 사항을 검토하려면 파일을 다시 가져오세요.</value>
+  </data>
+  <data name="DefinitionBundleTooManyScreens" xml:space="preserve">
+    <value>이 가져오기를 실행하면 Asura가 보관할 수 있는 것보다 많은 화면이 생성됩니다. 한 번에 더 적은 작업 공간을 가져오세요.</value>
+  </data>
+  <data name="DefinitionBundleUnknownFormat" xml:space="preserve">
+    <value>이 버전의 Asura에서 읽을 수 없는 형식을 사용하는 파일입니다.</value>
+  </data>
+  <data name="DefinitionBundleUnreadable" xml:space="preserve">
+    <value>Asura가 파일을 읽을 수 없었습니다. 파일이 손상되었을 수 있습니다.</value>
+  </data>
+  <data name="DefinitionBundleWorkspaceNetworkingDisabled" xml:space="preserve">
+    <value>가져온 작업 공간 네트워킹이 비활성화되었습니다. 활성화하기 전에 설정에서 선택한 연결과 자격 증명을 검토하세요.</value>
+  </data>
+  <data name="DefinitionBundlesUnavailable" xml:space="preserve">
+    <value>이 버전의 Asura에서는 내보내기 및 가져오기를 사용할 수 없습니다.</value>
+  </data>
+  <data name="DefinitionDeleteDismissName" xml:space="preserve">
+    <value>삭제 알림 닫기</value>
+  </data>
+  <data name="DefinitionDeleteUndoHelp" xml:space="preserve">
+    <value>방금 삭제한 항목을 그대로 복원합니다.</value>
+  </data>
+  <data name="DefinitionDeleteUndoName" xml:space="preserve">
+    <value>삭제 실행 취소</value>
+  </data>
+  <data name="DefinitionDeleteUndoNoticeHelp" xml:space="preserve">
+    <value>실행 취소하면 삭제된 항목이 그대로 복원됩니다.</value>
+  </data>
+  <data name="DefinitionExportBadLocation" xml:space="preserve">
+    <value>Asura가 해당 위치에 저장할 수 없습니다. 다른 파일 이름이나 폴더를 선택하세요.</value>
+  </data>
+  <data name="DefinitionExportCanceled" xml:space="preserve">
+    <value>내보내기가 취소되었습니다.</value>
+  </data>
+  <data name="DefinitionExportDone" xml:space="preserve">
+    <value>{count, plural, =0 {“{file}”에 내보낸 항목이 없습니다.} other {“{file}”에 #개의 항목을 내보냈습니다.}}</value>
+  </data>
+  <data name="DefinitionExportPrepareFailed" xml:space="preserve">
+    <value>Asura가 내보내기를 준비할 수 없었습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="DefinitionExportReconnectWarning" xml:space="preserve">
+    <value>{count, plural, other {이 내보내기의 이전 데이터베이스 패널 #개는 저장된 연결에 자격 증명이 포함되어 있어 연결을 다시 선택해야 합니다.}} 이 컴퓨터에 저장된 연결은 변경되지 않습니다.</value>
+  </data>
+  <data name="DefinitionExportUnwritableValue" xml:space="preserve">
+    <value>설정에 Asura가 내보내기 파일에 쓸 수 없는 값이 포함되어 있습니다.</value>
+  </data>
+  <data name="DefinitionExportWriteFailed" xml:space="preserve">
+    <value>Asura가 내보내기 파일을 쓸 수 없었습니다. 해당 폴더에 저장할 수 있는지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
+    <value>{item}의 에이전트 설정에서 더 이상 존재하지 않는 AI 공급자를 사용하고 있습니다. 다른 AI 공급자를 선택한 후 다시 저장하세요.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
+    <value>{item}의 에이전트 설정에서 꺼져 있는 AI 공급자 “{provider}”를 사용하고 있습니다. 해당 공급자를 켜거나 다른 AI 공급자를 선택하세요.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
+    <value>저장된 AI 공급자가 손상되어 읽을 수 없습니다. 설정 › AI 공급자에서 제거한 후 다시 추가하세요.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
+    <value>AI 공급자 “{first}”와(과) “{second}”의 목록 내 위치가 같습니다. 둘 중 하나를 이동한 후 다시 저장하세요.</value>
+  </data>
+  <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
+    <value>{item}에는 SSH 연결이 필요하지만 현재 지정된 연결은 {connection}입니다. SSH 연결을 선택한 후 다시 저장하세요.</value>
+  </data>
+  <data name="DefinitionGraphHopNested" xml:space="preserve">
+    <value>다른 호스트를 경유하는 {item}</value>
+  </data>
+  <data name="DefinitionGraphHopNotSsh" xml:space="preserve">
+    <value>SSH 연결이 아닌 {item}</value>
+  </data>
+  <data name="DefinitionGraphHostHop" xml:space="preserve">
+    <value>{item}의 호스트 경유 대상이 {hop}입니다. 호스트로 직접 연결되는 SSH 연결을 선택하세요.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseKind" xml:space="preserve">
+    <value>{item}의 기본 키맵은 같은 종류의 키맵이어야 하지만 “{keymap}” 키맵은 그렇지 않습니다. 다른 기본 키맵을 선택하세요.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseMissing" xml:space="preserve">
+    <value>{item}의 기준이 되는 키맵이 더 이상 존재하지 않습니다. 다른 기본 키맵을 선택하세요.</value>
+  </data>
+  <data name="DefinitionGraphKeymapCycle" xml:space="preserve">
+    <value>{item}의 기본 키맵으로 자기 자신을 직접 또는 다른 키맵을 통해 지정할 수 없습니다. 다른 기본 키맵을 선택하세요.</value>
+  </data>
+  <data name="DefinitionGraphMissingConnection" xml:space="preserve">
+    <value>더 이상 존재하지 않는 연결</value>
+  </data>
+  <data name="DefinitionGraphMissingReference" xml:space="preserve">
+    <value>{item}에서 사용하는 {target}이(가) 더 이상 존재하지 않습니다. 다른 {noun}을(를) 선택한 후 다시 저장하세요.</value>
+  </data>
+  <data name="DefinitionGraphOwnerMissing" xml:space="preserve">
+    <value>Asura가 이 항목을 사용하는 {item}을(를) 찾을 수 없었습니다. 다시 시도하세요. 문제가 계속되면 Asura를 다시 시작하세요.</value>
+  </data>
+  <data name="DefinitionGraphScreenLayoutMissing" xml:space="preserve">
+    <value>{item}에서 더 이상 존재하지 않는 레이아웃을 사용하고 있습니다. 다른 레이아웃을 선택하세요.</value>
+  </data>
+  <data name="DefinitionGraphTabLayoutMissing" xml:space="preserve">
+    <value>{workspace}의 “{tab}” 탭에서 더 이상 존재하지 않는 레이아웃을 사용하고 있습니다. 다른 레이아웃을 선택하세요.</value>
+  </data>
+  <data name="DefinitionGraphTerminalNeedsKeymap" xml:space="preserve">
+    <value>{item}에는 터미널 키맵이 필요합니다. 하나를 선택한 후 다시 저장하세요.</value>
+  </data>
+  <data name="DefinitionGraphTunnelHop" xml:space="preserve">
+    <value>{item}의 터널 경유 대상이 {hop}입니다. 터널로 직접 연결되는 SSH 연결을 선택하세요.</value>
+  </data>
+  <data name="DefinitionGraphUsesItself" xml:space="preserve">
+    <value>{item}에서 자기 자신을 사용할 수 없습니다.</value>
+  </data>
+  <data name="DefinitionGraphWouldBreak" xml:space="preserve">
+    <value>이 변경 사항을 적용하면 이를 사용하는 {item}에 문제가 발생합니다. {reason}</value>
+  </data>
+  <data name="DefinitionImportBadLayout" xml:space="preserve">
+    <value>선택한 파일에 너무 크거나 손상된 레이아웃이 포함되어 있습니다.</value>
+  </data>
+  <data name="DefinitionImportBadLocation" xml:space="preserve">
+    <value>Asura가 해당 위치를 열 수 없습니다. 다른 파일을 선택하세요.</value>
+  </data>
+  <data name="DefinitionImportBlockedHint" xml:space="preserve">
+    <value>차단 문제를 해결하거나 다른 파일을 선택하세요. 이 파일은 가져올 수 없습니다.</value>
+  </data>
+  <data name="DefinitionImportCanceled" xml:space="preserve">
+    <value>가져오기가 취소되었습니다.</value>
+  </data>
+  <data name="DefinitionImportCanceledUnchanged" xml:space="preserve">
+    <value>가져오기가 취소되었습니다. 아무것도 변경되지 않았습니다.</value>
+  </data>
+  <data name="DefinitionImportChooseFile" xml:space="preserve">
+    <value>파일 선택…</value>
+  </data>
+  <data name="DefinitionImportCloseWorkspaces" xml:space="preserve">
+    <value>이 가져오기로 변경되는 작업 공간을 닫은 후 다시 가져오세요.</value>
+  </data>
+  <data name="DefinitionImportCommandsHeading" xml:space="preserve">
+    <value>명령 및 연결</value>
+  </data>
+  <data name="DefinitionImportDefaultFileName" xml:space="preserve">
+    <value>Asura 설정</value>
+  </data>
+  <data name="DefinitionImportModeSubtitle" xml:space="preserve">
+    <value>이미 가지고 있는 항목에 대해 수행할 작업을 선택하세요. Asura는 변경하기 전에 파일을 확인합니다.</value>
+  </data>
+  <data name="DefinitionImportModeTitle" xml:space="preserve">
+    <value>설정 가져오기</value>
+  </data>
+  <data name="DefinitionImportNeedsReview" xml:space="preserve">
+    <value>가져오기 전에 이 가져오기에 포함된 명령과 연결을 검토하고 승인하세요.</value>
+  </data>
+  <data name="DefinitionImportNoIssues" xml:space="preserve">
+    <value>충돌이나 호환성 문제가 발견되지 않았습니다.</value>
+  </data>
+  <data name="DefinitionImportNotAnExport" xml:space="preserve">
+    <value>선택한 파일은 Asura 설정 내보내기 파일이 아닙니다.</value>
+  </data>
+  <data name="DefinitionImportReadFailed" xml:space="preserve">
+    <value>Asura가 선택한 파일을 읽을 수 없었습니다. 파일이 여전히 존재하는지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="DefinitionImportRefreshFailed" xml:space="preserve">
+    <value>설정을 가져왔지만 Asura가 목록을 새로 고치지 못했습니다.</value>
+  </data>
+  <data name="DefinitionImportReplaceHint" xml:space="preserve">
+    <value>일치하는 항목이 한꺼번에 바뀝니다. 가져오기에는 보안 값이 절대 포함되지 않으므로 AI 자격 증명은 할당되지 않은 상태로 남고, AI 공급자와 MCP 서버는 검토하기 전까지 꺼져 있습니다.</value>
+  </data>
+  <data name="DefinitionImportReplaceMatching" xml:space="preserve">
+    <value>일치하는 항목 바꾸기</value>
+  </data>
+  <data name="DefinitionImportReplaceMatchingDescription" xml:space="preserve">
+    <value>가져오기를 검토한 후 이미 가지고 있는 항목을 가져온 항목으로 바꿉니다.</value>
+  </data>
+  <data name="DefinitionImportResult" xml:space="preserve">
+    <value>{inserted, plural, =0 {{replaced, plural, =0 {가져온 항목이 없습니다} other {항목 #개를 바꿨습니다}}} other {새 항목 #개를 {replaced, plural, =0 {가져왔습니다} other {가져오고 항목 #개를 바꿨습니다}}}}{outcome, select, reloaded {.} unavailable {. 하지만 Asura가 설정을 다시 불러올 수 없었습니다. 가져온 작업 공간은 Asura가 다시 불러오거나 다시 시작할 때까지 사용할 수 없습니다.} failed {. 하지만 Asura가 설정을 다시 불러올 수 없었습니다.} other {}}</value>
+  </data>
+  <data name="DefinitionImportReviewSubtitle" xml:space="preserve">
+    <value>Asura가 파일을 확인했습니다. 아직 아무것도 가져오지 않았습니다.</value>
+  </data>
+  <data name="DefinitionImportReviewTitle" xml:space="preserve">
+    <value>가져오기 검토</value>
+  </data>
+  <data name="DefinitionImportStopHint" xml:space="preserve">
+    <value>모든 항목을 한꺼번에 가져오며, 이미 가지고 있는 항목은 그대로 유지됩니다. AI 자격 증명은 할당되지 않은 상태로 남고, AI 공급자와 MCP 서버는 검토하기 전까지 꺼져 있습니다.</value>
+  </data>
+  <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
+    <value>충돌 시 중단</value>
+  </data>
+  <data name="DefinitionImportStopOnConflictsDescription" xml:space="preserve">
+    <value>가장 안전한 옵션입니다. 이미 가지고 있는 항목은 절대 바뀌지 않습니다.</value>
+  </data>
+  <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
+    <value>이 명령, 이미지, 호스트 마운트 및 연결 대상을 검토했으며 신뢰합니다. 가져온 작업 공간이나 패널을 열면 이 코드가 실행되거나 이 설정으로 연결될 수 있습니다.</value>
+  </data>
+  <data name="DefinitionImportUnknownFormat" xml:space="preserve">
+    <value>선택한 파일은 이 버전의 Asura에서 읽을 수 없는 형식을 사용합니다.</value>
+  </data>
+  <data name="DefinitionImportWorkspacesAfterRestart" xml:space="preserve">
+    <value>{reason} 가져온 작업 공간은 Asura를 다시 시작한 후에 열립니다.</value>
+  </data>
+  <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
+    <value>검토를 위해 AI 공급자 비활성화됨</value>
+  </data>
+  <data name="DefinitionIssueBlocking" xml:space="preserve">
+    <value>차단</value>
+  </data>
+  <data name="DefinitionIssueDamagedFile" xml:space="preserve">
+    <value>손상된 파일</value>
+  </data>
+  <data name="DefinitionIssueDuplicateIdentity" xml:space="preserve">
+    <value>중복 항목</value>
+  </data>
+  <data name="DefinitionIssueExistingIdentity" xml:space="preserve">
+    <value>이미 존재함</value>
+  </data>
+  <data name="DefinitionIssueInvalidPayload" xml:space="preserve">
+    <value>손상된 항목</value>
+  </data>
+  <data name="DefinitionIssueMcpDisabled" xml:space="preserve">
+    <value>검토를 위해 MCP 서버 비활성화됨</value>
+  </data>
+  <data name="DefinitionIssueMissingDependency" xml:space="preserve">
+    <value>누락된 종속성</value>
+  </data>
+  <data name="DefinitionIssueNotice" xml:space="preserve">
+    <value>알림</value>
+  </data>
+  <data name="DefinitionIssueUnsafePayload" xml:space="preserve">
+    <value>안전하지 않은 콘텐츠 거부됨</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedKind" xml:space="preserve">
+    <value>지원되지 않는 항목 유형</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedSchema" xml:space="preserve">
+    <value>지원되지 않는 파일 버전</value>
+  </data>
+  <data name="DefinitionItemAgentPermissionsUnknown" xml:space="preserve">
+    <value>에이전트 설정에 이 버전의 Asura가 인식하지 못하는 권한이 사용되었습니다.</value>
+  </data>
+  <data name="DefinitionItemBrowserDefaultUnusable" xml:space="preserve">
+    <value>기본 브라우저 프로필에 이 버전의 Asura에서 사용할 수 없는 설정이 있습니다.</value>
+  </data>
+  <data name="DefinitionItemDamaged" xml:space="preserve">
+    <value>항목이 손상되어 읽을 수 없습니다.</value>
+  </data>
+  <data name="DefinitionItemEnterName" xml:space="preserve">
+    <value>이름을 입력하세요.</value>
+  </data>
+  <data name="DefinitionItemHasSecret" xml:space="preserve">
+    <value>항목에 보안 데이터가 포함되어 있습니다. Asura는 보안 데이터를 가져오거나 내보내지 않습니다.</value>
+  </data>
+  <data name="DefinitionItemKeymapUnusable" xml:space="preserve">
+    <value>키맵에 이 버전의 Asura에서 사용할 수 없는 단축키 또는 기본 키맵이 포함되어 있습니다.</value>
+  </data>
+  <data name="DefinitionItemNamed" xml:space="preserve">
+    <value>{kind, select, connection {“{name}” 연결} layout {“{name}” 레이아웃} screen {“{name}” 화면} workspace {“{name}” 작업 공간} theme {“{name}” 테마} terminalProfile {“{name}” 터미널 프로필} keymap {“{name}” 키맵} fileProvider {“{name}” 파일 공급자} aiProvider {“{name}” AI 공급자} mcpServer {“{name}” MCP 서버} browserProfile {“{name}” 브라우저 프로필} kubernetesConnection {“{name}” Kubernetes 연결} databaseConnection {“{name}” 데이터베이스 연결} quickTerminal {“{name}” 빠른 터미널 설정} route {“{name}” 라우트} networkSettings {“{name}” 네트워크 설정} other {“{name}” 항목}}</value>
+  </data>
+  <data name="DefinitionItemNamedAtStart" xml:space="preserve">
+    <value>{kind, select, connection {“{name}” 연결} layout {“{name}” 레이아웃} screen {“{name}” 화면} workspace {“{name}” 작업 공간} theme {“{name}” 테마} terminalProfile {“{name}” 터미널 프로필} keymap {“{name}” 키맵} fileProvider {“{name}” 파일 공급자} aiProvider {“{name}” AI 공급자} mcpServer {“{name}” MCP 서버} browserProfile {“{name}” 브라우저 프로필} kubernetesConnection {“{name}” Kubernetes 연결} databaseConnection {“{name}” 데이터베이스 연결} quickTerminal {“{name}” 빠른 터미널 설정} route {“{name}” 라우트} networkSettings {“{name}” 네트워크 설정} other {“{name}” 항목}}</value>
+  </data>
+  <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
+    <value>이 버전의 Asura에서 항목 중 하나를 읽을 수 없습니다. Asura를 업데이트한 후 다시 시도하세요.</value>
+  </data>
+  <data name="DefinitionItemNoun" xml:space="preserve">
+    <value>{kind, select, connection {연결} layout {레이아웃} screen {화면} workspace {작업 공간} theme {테마} terminalProfile {터미널 프로필} keymap {키맵} fileProvider {파일 공급자} aiProvider {AI 공급자} mcpServer {MCP 서버} browserProfile {브라우저 프로필} kubernetesConnection {Kubernetes 연결} databaseConnection {데이터베이스 연결} quickTerminal {빠른 터미널 설정} route {라우트} networkSettings {네트워크 설정} other {항목}}</value>
+  </data>
+  <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
+    <value>화면에 사용할 수 없는 레이아웃, 패널 또는 연결이 포함되어 있습니다.</value>
+  </data>
+  <data name="DefinitionItemSettingsConflict" xml:space="preserve">
+    <value>일부 설정이 서로 맞지 않습니다. 설정을 확인한 후 다시 저장하세요.</value>
+  </data>
+  <data name="DefinitionItemTerminalNeedsKeymap" xml:space="preserve">
+    <value>터미널 프로필에 키맵이 필요합니다. 하나를 선택한 후 다시 저장하세요.</value>
+  </data>
+  <data name="DefinitionItemThis" xml:space="preserve">
+    <value>{kind, select, connection {이 연결} layout {이 레이아웃} screen {이 화면} workspace {이 작업 공간} theme {이 테마} terminalProfile {이 터미널 프로필} keymap {이 키맵} fileProvider {이 파일 공급자} aiProvider {이 AI 공급자} mcpServer {이 MCP 서버} browserProfile {이 브라우저 프로필} kubernetesConnection {이 Kubernetes 연결} databaseConnection {이 데이터베이스 연결} quickTerminal {이 빠른 터미널 설정} route {이 라우트} networkSettings {이 네트워크 설정} other {이 항목}}</value>
+  </data>
+  <data name="DefinitionItemTooLarge" xml:space="preserve">
+    <value>항목이 너무 커서 가져오거나 내보낼 수 없습니다.</value>
+  </data>
+  <data name="DefinitionItemUnknownSetting" xml:space="preserve">
+    <value>이 버전의 Asura에서 인식하지 못하는 설정을 사용합니다.</value>
+  </data>
+  <data name="DefinitionItemWithArticle" xml:space="preserve">
+    <value>{kind, select, connection {연결} layout {레이아웃} screen {화면} workspace {작업 공간} theme {테마} terminalProfile {터미널 프로필} keymap {키맵} fileProvider {파일 공급자} aiProvider {AI 공급자} mcpServer {MCP 서버} browserProfile {브라우저 프로필} kubernetesConnection {Kubernetes 연결} databaseConnection {데이터베이스 연결} quickTerminal {빠른 터미널 설정} route {라우트} networkSettings {네트워크 설정} other {항목}}</value>
+  </data>
+  <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
+    <value>{kind, select, connection {연결} layout {레이아웃} screen {화면} workspace {작업 공간} theme {테마} terminalProfile {터미널 프로필} keymap {키맵} fileProvider {파일 공급자} aiProvider {AI 공급자} mcpServer {MCP 서버} browserProfile {브라우저 프로필} kubernetesConnection {Kubernetes 연결} databaseConnection {데이터베이스 연결} quickTerminal {빠른 터미널 설정} route {라우트} networkSettings {네트워크 설정} other {항목}}</value>
+  </data>
+  <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
+    <value>YOLO 모드는 단일 실행에만 적용되며 에이전트 정책에 저장할 수 없습니다.</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationAgent" xml:space="preserve">
+    <value>호스트 SSH 에이전트(로드된 키로 인증할 수 있음)</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationKey" xml:space="preserve">
+    <value>저장된 개인 키 참조 {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationNone" xml:space="preserve">
+    <value>저장된 자격 증명 없음</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationPassword" xml:space="preserve">
+    <value>저장된 암호 참조 {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationUnknown" xml:space="preserve">
+    <value>알 수 없는 인증</value>
+  </data>
+  <data name="DefinitionReviewBootsImage" xml:space="preserve">
+    <value>이 작업 공간을 열면 해당 이미지의 코드가 부팅됩니다.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
+    <value>패널: {panelId}; 연결: {connection}
+대상: {address}
+이 작업 공간이나 화면을 열면 선택하기 전의 백그라운드 탭을 포함하여 이 주소가 자동으로 로드됩니다.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupHeading" xml:space="preserve">
+    <value>브라우저 시작 — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewConnectionHeading" xml:space="preserve">
+    <value>연결 권한 및 시작 — {name}</value>
+  </data>
+  <data name="DefinitionReviewConnectionLine" xml:space="preserve">
+    <value>연결: {id}</value>
+  </data>
+  <data name="DefinitionReviewCredentialLine" xml:space="preserve">
+    <value>저장된 자격 증명 참조: {reference}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
+    <value>대상/옵션: {target}
+이 패널을 열면 자동으로 연결됩니다. 통합 인증은 이 컴퓨터의 계정 권한을 사용할 수 있습니다.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
+    <value>데이터베이스 자동 연결 — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
+    <value>데이터베이스 패널을 열면 자동으로 연결될 수 있습니다. 통합 인증이 구성된 경우 이 컴퓨터의 계정 권한을 사용합니다.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
+    <value>데이터베이스 연결 — {name}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
+    <value>기기 로컬 기밀 대상은 가져오지 않습니다. 작업 공간을 연 후 이 데이터베이스 연결을 다시 선택하세요. 가져온 이 패널은 저장된 데이터베이스나 SSH 자격 증명에 액세스하지 않습니다.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
+    <value>데이터베이스 다시 연결 필요 — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDriverLine" xml:space="preserve">
+    <value>드라이버: {driver}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLine" xml:space="preserve">
+    <value>엔드포인트: {endpoint}; 인증: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLocal" xml:space="preserve">
+    <value>로컬 셸 {shell}</value>
+  </data>
+  <data name="DefinitionReviewEnvironmentLine" xml:space="preserve">
+    <value>환경 변수: {name}={value}</value>
+  </data>
+  <data name="DefinitionReviewGuestImageLine" xml:space="preserve">
+    <value>게스트 이미지: {image}</value>
+  </data>
+  <data name="DefinitionReviewInlineSshEndpointLine" xml:space="preserve">
+    <value>인라인 SSH 엔드포인트: {endpoint}; 인증: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewIsolatedHeading" xml:space="preserve">
+    <value>격리된 작업 공간 — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesDetails" xml:space="preserve">
+    <value>컨텍스트: {context}
+구성: {configuration}
+가져온 프로필은 비활성화 상태로 유지됩니다. 연결하기 전에 자격 증명 실행 파일 및 로컬 파일 액세스를 검토하세요.</value>
+  </data>
+  <data name="DefinitionReviewKubernetesHeading" xml:space="preserve">
+    <value>Kubernetes 연결 — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesManagedConfiguration" xml:space="preserve">
+    <value>관리형 구성을 제공해야 함</value>
+  </data>
+  <data name="DefinitionReviewLocalConnection" xml:space="preserve">
+    <value>로컬</value>
+  </data>
+  <data name="DefinitionReviewMountReadOnly" xml:space="preserve">
+    <value>읽기 전용 호스트 마운트: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewMountWritable" xml:space="preserve">
+    <value>[쓰기 가능] 호스트 마운트: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupDetails" xml:space="preserve">
+    <value>패널: {panelId}; 연결: {connection}
+자동 실행:
+{commands}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupHeading" xml:space="preserve">
+    <value>패널 시작 — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewRunsLine" xml:space="preserve">
+    <value>자동 실행: {command}</value>
+  </data>
+  <data name="DefinitionReviewScreenCopyDetails" xml:space="preserve">
+    <value>이 가져온 항목은 원래 화면의 향후 업데이트와 분리된 별도의 저장된 화면 복사본을 사용합니다. 복사본에는 화면별 에이전트 정책과 레이아웃이 유지되지만, 기기 로컬 데이터베이스 세션은 다시 연결해야 하며, 원래 저장된 화면은 변경되지 않습니다.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
+    <value>이 가져온 항목은 연결된 저장된 화면의 향후 업데이트와 분리된 작업 공간 로컬 스냅샷이 됩니다. 기기 로컬 데이터베이스 세션은 다시 연결해야 하며, 원래 저장된 화면은 변경되지 않습니다.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotHeading" xml:space="preserve">
+    <value>로컬 화면 스냅샷 — {workspace} / {screen}</value>
+  </data>
+  <data name="DefinitionReviewSshEndpointLine" xml:space="preserve">
+    <value>SSH 엔드포인트: {endpoint}; 인증: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewSshRouteLine" xml:space="preserve">
+    <value>저장된 SSH 라우트 사용: {route}</value>
+  </data>
+  <data name="DefinitionReviewSystemDefaultShell" xml:space="preserve">
+    <value>(시스템 기본값)</value>
+  </data>
+  <data name="DefinitionReviewTargetLine" xml:space="preserve">
+    <value>대상/옵션: {target}</value>
+  </data>
+  <data name="DefinitionStillUsedFrom" xml:space="preserve">
+    <value>“{target}” 항목은 {owner}에서 아직 사용 중입니다. 먼저 “{ownerName}”에서 제거한 후 삭제하세요.</value>
+  </data>
+  <data name="DefinitionStillUsedThere" xml:space="preserve">
+    <value>“{target}” 항목은 {owner}에서 아직 사용 중입니다. 먼저 해당 위치에서 제거한 후 삭제하세요.</value>
+  </data>
+  <data name="DefinitionStoreAlreadyExists" xml:space="preserve">
+    <value>이미 존재합니다. 다시 연 다음 시도하세요.</value>
+  </data>
+  <data name="DefinitionStoreDeleteCanceled" xml:space="preserve">
+    <value>삭제가 취소되었습니다.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailed" xml:space="preserve">
+    <value>Asura가 삭제할 수 없었습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailedReopen" xml:space="preserve">
+    <value>Asura가 삭제할 수 없었습니다. 다시 연 다음 시도하세요.</value>
+  </data>
+  <data name="DefinitionStoreDependenciesCorrupt" xml:space="preserve">
+    <value>저장된 종속성 메타데이터가 손상되었습니다.</value>
+  </data>
+  <data name="DefinitionStoreGraphSaveCanceled" xml:space="preserve">
+    <value>레이아웃 및 관련 항목 저장이 취소되어 롤백되었습니다.</value>
+  </data>
+  <data name="DefinitionStoreItemDamaged" xml:space="preserve">
+    <value>저장된 항목이 손상되어 읽을 수 없습니다.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveCanceled" xml:space="preserve">
+    <value>레이아웃 저장이 취소되어 롤백되었습니다.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveFailed" xml:space="preserve">
+    <value>Asura가 레이아웃을 저장할 수 없었습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="DefinitionStoreLayoutUnwritable" xml:space="preserve">
+    <value>이 버전의 Asura에서는 이 레이아웃을 저장할 수 없습니다.</value>
+  </data>
+  <data name="DefinitionStoreLoadCanceled" xml:space="preserve">
+    <value>불러오기가 취소되었습니다.</value>
+  </data>
+  <data name="DefinitionStoreReadFailed" xml:space="preserve">
+    <value>Asura가 저장된 설정을 읽을 수 없었습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="DefinitionStoreSaveCanceled" xml:space="preserve">
+    <value>저장이 취소되었습니다.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailed" xml:space="preserve">
+    <value>Asura가 변경 사항을 저장할 수 없었습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailedReopen" xml:space="preserve">
+    <value>Asura가 변경 사항을 저장할 수 없었습니다. 다시 연 다음 시도하세요.</value>
+  </data>
+  <data name="DefinitionStoreScreenUnwritable" xml:space="preserve">
+    <value>이 버전의 Asura에서는 이 레이아웃을 사용하는 화면 중 하나를 저장할 수 없습니다.</value>
+  </data>
+  <data name="DefinitionStoreUnsupportedKind" xml:space="preserve">
+    <value>Asura에 이 종류의 항목을 저장할 수 없습니다.</value>
+  </data>
+  <data name="DefinitionStoreVersionCantSave" xml:space="preserve">
+    <value>이 버전의 Asura에서는 이 항목을 저장할 수 없습니다.</value>
+  </data>
+  <data name="DefinitionThisStillUsedFrom" xml:space="preserve">
+    <value>{item}은(는) {owner}에서 아직 사용 중입니다. 먼저 “{ownerName}”에서 제거한 후 삭제하세요.</value>
+  </data>
+  <data name="DefinitionThisStillUsedThere" xml:space="preserve">
+    <value>{item}은(는) {owner}에서 아직 사용 중입니다. 먼저 해당 위치에서 제거한 후 삭제하세요.</value>
+  </data>
+  <data name="DeleteChangedMeanwhile" xml:space="preserve">
+    <value>삭제하기 전에 “{name}” 항목이 변경되었습니다.</value>
+  </data>
+  <data name="DeleteUndoAlreadyRestoring" xml:space="preserve">
+    <value>삭제된 항목이 이미 복원되는 중입니다.</value>
+  </data>
+  <data name="DeleteUndoConnectionGone" xml:space="preserve">
+    <value>해당 연결이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="DeleteUndoDeleted" xml:space="preserve">
+    <value>“{name}” 항목을 삭제했습니다.</value>
+  </data>
+  <data name="DeleteUndoIsolateKept" xml:space="preserve">
+    <value>격리 환경과 설치된 패키지는 유지됩니다. 플랫폼 런타임으로 제거하세요.</value>
+  </data>
+  <data name="DeleteUndoNothing" xml:space="preserve">
+    <value>실행 취소할 삭제 내역이 없습니다.</value>
+  </data>
+  <data name="DeleteUndoRestoreCanceled" xml:space="preserve">
+    <value>“{name}” 복원이 취소되었습니다. 다시 시도하거나 이 실행 취소를 닫으세요.</value>
+  </data>
+  <data name="DeleteUndoRestoreFailed" xml:space="preserve">
+    <value>Asura가 “{name}” 항목을 복원할 수 없었습니다. 다시 시도하거나 이 실행 취소를 닫으세요.</value>
+  </data>
+  <data name="DeleteUndoRestored" xml:space="preserve">
+    <value>“{name}” 항목을 복원했습니다.</value>
+  </data>
+  <data name="DeleteUndoRestoring" xml:space="preserve">
+    <value>“{name}” 복원 중…</value>
+  </data>
+  <data name="DeleteUndoTabsKeepRunning" xml:space="preserve">
+    <value>열린 탭은 닫힐 때까지 계속 실행됩니다.</value>
+  </data>
+  <data name="DeleteUndoWorkspaceGone" xml:space="preserve">
+    <value>해당 작업 공간이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="DeleteWaitForRestore" xml:space="preserve">
+    <value>다른 항목을 삭제하기 전에 이전 항목이 복원될 때까지 기다리세요.</value>
+  </data>
+  <data name="DraggedItemName" xml:space="preserve">
+    <value>드래그된 항목</value>
+  </data>
+  <data name="EditSessionNotEditable" xml:space="preserve">
+    <value>이 항목은 여기에서 편집할 수 없습니다.</value>
+  </data>
+  <data name="EditSessionNothingChosen" xml:space="preserve">
+    <value>편집할 작업 공간이나 저장된 화면을 선택하세요.</value>
+  </data>
+  <data name="EditSessionScreenGone" xml:space="preserve">
+    <value>해당 저장된 화면이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="EditorTitleEditSavedScreen" xml:space="preserve">
+    <value>저장된 화면 편집</value>
+  </data>
+  <data name="EditorTitleLayout" xml:space="preserve">
+    <value>레이아웃</value>
+  </data>
+  <data name="EditorTitleLayoutDesigner" xml:space="preserve">
+    <value>레이아웃 디자이너</value>
+  </data>
+  <data name="EditorTitleNewLayout" xml:space="preserve">
+    <value>새 레이아웃</value>
+  </data>
+  <data name="EditorTitleNewWorkspace" xml:space="preserve">
+    <value>새 작업 공간</value>
+  </data>
+  <data name="EditorTitleWorkspace" xml:space="preserve">
+    <value>작업 공간</value>
+  </data>
+  <data name="EditorTitleWorkspaceSettings" xml:space="preserve">
+    <value>작업 공간 설정</value>
+  </data>
+  <data name="EncryptionChangeFailed" xml:space="preserve">
+    <value>Asura가 애플리케이션 암호화를 변경할 수 없었습니다. 데이터는 변경되지 않았습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="EncryptionDecrypting" xml:space="preserve">
+    <value>구성 데이터베이스 복호화 중…</value>
+  </data>
+  <data name="EncryptionEncrypting" xml:space="preserve">
+    <value>구성 데이터베이스 암호화 중…</value>
+  </data>
+  <data name="EncryptionKeysKeptIn" xml:space="preserve">
+    <value>암호화 키는 데이터 옆이 아니라 {store}에 보관됩니다.</value>
+  </data>
+  <data name="EncryptionNeedsPin" xml:space="preserve">
+    <value>먼저 “시작 보호” 아래에 현재 PIN을 입력하세요. 새 키가 해당 PIN으로 봉인됩니다.</value>
+  </data>
+  <data name="EncryptionUnavailable" xml:space="preserve">
+    <value>이 버전의 Asura에서는 애플리케이션 암호화를 사용할 수 없습니다.</value>
+  </data>
+  <data name="EncryptionVaultKeys" xml:space="preserve">
+    <value>볼트 암호 문구가 암호화 키를 보호합니다. 이 작업 공간에는 시작 보호 및 암호화가 필요합니다.</value>
+  </data>
+  <data name="ErrorNoticeDismiss" xml:space="preserve">
+    <value>오류 닫기</value>
+  </data>
+  <data name="FailureAiProviderEditor" xml:space="preserve">
+    <value>Asura가 AI 공급자를 열거나 저장할 수 없었습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="FailureBrowserNavigation" xml:space="preserve">
+    <value>브라우저가 지금 해당 작업을 수행할 수 없었습니다. 페이지 로드가 완료될 때까지 기다린 후 다시 시도하세요.</value>
+  </data>
+  <data name="FailureCommand" xml:space="preserve">
+    <value>Asura가 해당 명령을 완료할 수 없었습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="FailureConnectionEditor" xml:space="preserve">
+    <value>Asura가 연결 편집을 완료할 수 없었습니다. 설정을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="FailureFileGone" xml:space="preserve">
+    <value>파일이나 폴더가 더 이상 존재하지 않습니다. 다시 선택하세요.</value>
+  </data>
+  <data name="FailureFileIo" xml:space="preserve">
+    <value>파일을 읽거나 쓸 수 없었습니다. 디스크를 사용할 수 있는지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="FailureFileTransfer" xml:space="preserve">
+    <value>Asura가 전송을 대기열에 추가할 수 없습니다. 대상을 확인한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="FailureMcpServerEditor" xml:space="preserve">
+    <value>Asura가 MCP 서버를 열거나 저장할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="FailureNoPermission" xml:space="preserve">
+    <value>Asura에 해당 파일을 사용할 권한이 없습니다. 다른 위치를 선택하거나 파일 권한을 확인하세요.</value>
+  </data>
+  <data name="FailureNotUtf8" xml:space="preserve">
+    <value>파일이 UTF-8 텍스트가 아닙니다.</value>
+  </data>
+  <data name="FailurePanelConnection" xml:space="preserve">
+    <value>Asura가 패널을 해당 연결로 전환할 수 없습니다. 패널의 연결 메뉴에서 연결을 다시 선택하세요.</value>
+  </data>
+  <data name="FailurePathTooLong" xml:space="preserve">
+    <value>파일 경로가 너무 깁니다. 경로가 더 짧은 위치를 선택하세요.</value>
+  </data>
+  <data name="FailureSavedScreenEditor" xml:space="preserve">
+    <value>Asura가 화면을 열 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="FailureUnexpected" xml:space="preserve">
+    <value>예기치 않은 문제가 발생했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="FailureWorkspaceSave" xml:space="preserve">
+    <value>Asura가 작업 공간을 저장할 수 없습니다. 설정을 확인한 다음 다시 저장하세요.</value>
+  </data>
+  <data name="HistoryChangeAlreadyRunning" xml:space="preserve">
+    <value>다른 세션 기록 변경 작업이 이미 실행 중입니다.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>세션 기록 내보내기가 취소되었습니다.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>세션 기록을 내보내지 못했으며 선택한 폴더에 임시 파일이 남아 있습니다. 해당 파일을 삭제한 후 다시 시도하세요.</value>
+  </data>
+  <data name="HistoryExportDamaged" xml:space="preserve">
+    <value>기록이 손상되어 세션 기록을 내보낼 수 없습니다.</value>
+  </data>
+  <data name="HistoryExportDone" xml:space="preserve">
+    <value>“{file}”에 {count, plural, =0 {내보낸 세션 기록이 없습니다.} other {세션 기록 #개를 내보냈습니다.}}</value>
+  </data>
+  <data name="HistoryExportFailed" xml:space="preserve">
+    <value>세션 기록을 내보낼 수 없습니다. 다른 대상을 선택하고 다시 시도하세요.</value>
+  </data>
+  <data name="HistoryExportLocalOnly" xml:space="preserve">
+    <value>세션 기록은 로컬 파일 시스템 경로로 내보내야 합니다.</value>
+  </data>
+  <data name="HistoryExportNothing" xml:space="preserve">
+    <value>내보낼 세션 기록이 없습니다.</value>
+  </data>
+  <data name="HistoryExportPreparing" xml:space="preserve">
+    <value>메타데이터 전용 기록 내보내기를 준비하는 중…</value>
+  </data>
+  <data name="HistoryExportPrivacyNote" xml:space="preserve">
+    <value>기록 내보내기에는 이름, 시간 및 유사한 세부 정보만 포함됩니다. 터미널 명령과 출력은 제외됩니다.</value>
+  </data>
+  <data name="HistoryExportTooMany" xml:space="preserve">
+    <value>한 번에 내보낼 수 있는 양보다 세션 기록이 더 많습니다.</value>
+  </data>
+  <data name="HistoryExportUnavailable" xml:space="preserve">
+    <value>세션 기록 내보내기를 사용할 수 없습니다.</value>
+  </data>
+  <data name="HistoryFileCleanupFailed" xml:space="preserve">
+    <value>내보내기가 완료되지 않았으며 Asura가 임시 파일 “{file}”을(를) 제거할 수 없습니다. 선택한 폴더에서 해당 파일을 삭제한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="HistoryFileExportCanceled" xml:space="preserve">
+    <value>세션 기록 내보내기가 취소되었습니다.</value>
+  </data>
+  <data name="HistoryFileSaveFailed" xml:space="preserve">
+    <value>Asura가 기록 파일을 저장할 수 없습니다. 다른 위치를 선택한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="HistoryInProgress" xml:space="preserve">
+    <value>진행 중</value>
+  </data>
+  <data name="HistoryOutcomeActive" xml:space="preserve">
+    <value>활성</value>
+  </data>
+  <data name="HistoryOutcomeCanceled" xml:space="preserve">
+    <value>취소됨</value>
+  </data>
+  <data name="HistoryOutcomeClosed" xml:space="preserve">
+    <value>닫힘</value>
+  </data>
+  <data name="HistoryOutcomeFailed" xml:space="preserve">
+    <value>실패</value>
+  </data>
+  <data name="HistoryOutcomeForceTerminated" xml:space="preserve">
+    <value>강제 종료됨</value>
+  </data>
+  <data name="HistoryOutcomeInterrupted" xml:space="preserve">
+    <value>중단됨</value>
+  </data>
+  <data name="HistoryPersistenceFailed" xml:space="preserve">
+    <value>Asura가 최근 기록 저장을 완료하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="HistoryPersistenceWaitCanceled" xml:space="preserve">
+    <value>최근 세션 저장 대기가 취소되었습니다.</value>
+  </data>
+  <data name="HistoryPickerFileType" xml:space="preserve">
+    <value>Asura 세션 기록</value>
+  </data>
+  <data name="HistoryReconcileCanceled" xml:space="preserve">
+    <value>중단된 최근 세션을 정리하는 작업이 취소되었습니다.</value>
+  </data>
+  <data name="HistoryReopenAvailable" xml:space="preserve">
+    <value>다시 열면 현재 저장된 상태의 작업 공간이나 화면이 열립니다. 기록에는 화면에 표시되었던 내용이 아니라 이름과 시간만 보관됩니다.</value>
+  </data>
+  <data name="HistoryReopenUnavailable" xml:space="preserve">
+    <value>해당 세션이 시작된 작업 공간이나 화면이 더 이상 존재하지 않거나 이 컴퓨터에서 사용할 수 없습니다. 세부 정보는 검토할 수 있도록 여기에 남아 있습니다.</value>
+  </data>
+  <data name="HistoryResultCountMatched" xml:space="preserve">
+    <value>{count, number}개 일치</value>
+  </data>
+  <data name="HistoryResultCountRetained" xml:space="preserve">
+    <value>{count, number}개 보관됨</value>
+  </data>
+  <data name="HistoryRetentionChangedElsewhere" xml:space="preserve">
+    <value>기록 개인정보 설정이 다른 곳에서 변경되어 현재 정책을 다시 불러왔습니다.</value>
+  </data>
+  <data name="HistoryRetentionCustom" xml:space="preserve">
+    <value>사용자 지정 · {entries, number}개 / {days}일</value>
+  </data>
+  <data name="HistoryRetentionCustomDescription" xml:space="preserve">
+    <value>최대 {entries, number}개의 기록을 최대 {days}일 동안 보관합니다.</value>
+  </data>
+  <data name="HistoryRetentionDisabledSummary" xml:space="preserve">
+    <value>세션 기록이 비활성화되어 있어 새로 여는 세션은 보관되지 않습니다.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>확장 · 500개 / 90일</value>
+  </data>
+  <data name="HistoryRetentionExtendedDescription" xml:space="preserve">
+    <value>최대 500개의 기록을 최대 90일 동안 보관합니다.</value>
+  </data>
+  <data name="HistoryRetentionLoading" xml:space="preserve">
+    <value>로컬 기록 개인정보 설정을 불러오는 중…</value>
+  </data>
+  <data name="HistoryRetentionMaximum" xml:space="preserve">
+    <value>최대 · 1,000개 / 365일</value>
+  </data>
+  <data name="HistoryRetentionMaximumDescription" xml:space="preserve">
+    <value>최대 1,000개의 기록을 최대 365일 동안 보관합니다.</value>
+  </data>
+  <data name="HistoryRetentionOffDescription" xml:space="preserve">
+    <value>세션 메타데이터를 보관하지 않습니다. 기존 기록은 제거됩니다.</value>
+  </data>
+  <data name="HistoryRetentionPrivate" xml:space="preserve">
+    <value>비공개 · 20개 / 7일</value>
+  </data>
+  <data name="HistoryRetentionPrivateDescription" xml:space="preserve">
+    <value>최대 20개의 기록을 최대 7일 동안 보관합니다.</value>
+  </data>
+  <data name="HistoryRetentionSaveCanceled" xml:space="preserve">
+    <value>최근 세션 보관 설정 저장이 취소되었습니다.</value>
+  </data>
+  <data name="HistoryRetentionSaveFailed" xml:space="preserve">
+    <value>Asura가 기록 개인정보 설정을 저장할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="HistoryRetentionSaved" xml:space="preserve">
+    <value>기록 개인정보 설정이 저장되었습니다.</value>
+  </data>
+  <data name="HistoryRetentionSavedPruned" xml:space="preserve">
+    <value>기록 개인정보 설정이 저장되었습니다. {count, plural, other {보관된 기록 #개}}가 제거되었습니다.</value>
+  </data>
+  <data name="HistoryRetentionSettingsUnavailable" xml:space="preserve">
+    <value>최근 세션 보관 설정을 사용할 수 없습니다.</value>
+  </data>
+  <data name="HistoryRetentionStandard" xml:space="preserve">
+    <value>표준 · 100개 / 30일</value>
+  </data>
+  <data name="HistoryRetentionStandardDescription" xml:space="preserve">
+    <value>최대 100개의 기록을 최대 30일 동안 보관합니다.</value>
+  </data>
+  <data name="HistoryRetentionSummary" xml:space="preserve">
+    <value>로컬 메타데이터 보관: 최대 {days}일 동안 최대 {entries, number}개 기록</value>
+  </data>
+  <data name="HistoryRetentionUnavailable" xml:space="preserve">
+    <value>기록 개인정보 설정을 사용할 수 없습니다({code}).</value>
+  </data>
+  <data name="HistorySaveListFailed" xml:space="preserve">
+    <value>Asura가 최근 세션 목록을 저장할 수 없습니다. {reason}</value>
+  </data>
+  <data name="HistorySearchNoMatch" xml:space="preserve">
+    <value>“{query}”에 일치하는 보관된 세션이 없습니다.</value>
+  </data>
+  <data name="HistorySourceConnection" xml:space="preserve">
+    <value>연결</value>
+  </data>
+  <data name="HistorySourceScreen" xml:space="preserve">
+    <value>화면</value>
+  </data>
+  <data name="HistorySourceWorkspace" xml:space="preserve">
+    <value>작업 공간</value>
+  </data>
+  <data name="HistoryStatusDisabled" xml:space="preserve">
+    <value>로컬 개인정보 설정에서 세션 기록이 비활성화되어 있습니다.</value>
+  </data>
+  <data name="HistoryStatusEmpty" xml:space="preserve">
+    <value>여는 세션이 터미널 내용이나 명령을 저장하지 않고 여기에 표시됩니다.</value>
+  </data>
+  <data name="HistoryStatusListed" xml:space="preserve">
+    <value>최근 세션에는 이름, 시간 및 유사한 세부 정보만 보관됩니다. 터미널 명령과 출력은 저장되지 않습니다.</value>
+  </data>
+  <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
+    <value>최근 세션 메타데이터를 일시적으로 사용할 수 없습니다({code}).</value>
+  </data>
+  <data name="HistoryUnavailable" xml:space="preserve">
+    <value>최근 세션 메타데이터를 사용할 수 없습니다({code}).</value>
+  </data>
+  <data name="HostRefusedCanceled" xml:space="preserve">
+    <value>작업이 취소되었습니다.</value>
+  </data>
+  <data name="HostRefusedChangedMeanwhile" xml:space="preserve">
+    <value>Asura가 작업하는 동안 작업 공간이 변경되었습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="HostRefusedDeadline" xml:space="preserve">
+    <value>제한 시간 내에 완료되지 않았습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="HostRefusedInUse" xml:space="preserve">
+    <value>다른 프로세스가 작업 공간의 해당 부분을 사용 중입니다. 잠시 후 다시 시도하세요.</value>
+  </data>
+  <data name="HostRefusedNoLongerOpen" xml:space="preserve">
+    <value>작업 공간의 일부가 더 이상 열려 있지 않습니다. 열려 있는 항목을 확인한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="HostRefusedUnsupported" xml:space="preserve">
+    <value>작업 공간에서 해당 변경을 수행할 수 없습니다.</value>
+  </data>
+  <data name="ImageFitName" xml:space="preserve">
+    <value>이미지를 미리 보기 영역에 맞추기</value>
+  </data>
+  <data name="ImageFitTooltip" xml:space="preserve">
+    <value>미리 보기 영역에 맞추기</value>
+  </data>
+  <data name="ImageRotateLeft" xml:space="preserve">
+    <value>왼쪽으로 회전</value>
+  </data>
+  <data name="ImageRotateRight" xml:space="preserve">
+    <value>오른쪽으로 회전</value>
+  </data>
+  <data name="ImageZoomIn" xml:space="preserve">
+    <value>확대</value>
+  </data>
+  <data name="ImageZoomOut" xml:space="preserve">
+    <value>축소</value>
+  </data>
+  <data name="KeySequenceSendFailed" xml:space="preserve">
+    <value>Asura가 해당 단축키를 패널로 보낼 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="KeySequenceStatusName" xml:space="preserve">
+    <value>애플리케이션 키 시퀀스 상태</value>
+  </data>
+  <data name="KeySequenceUnbound" xml:space="preserve">
+    <value>애플리케이션 접두사 뒤에 바인딩된 키가 아닙니다.</value>
+  </data>
+  <data name="KeySequenceWaiting" xml:space="preserve">
+    <value>{prefix} — 명령 대기 중 · {profile}</value>
+  </data>
+  <data name="KindBadgeLocal" xml:space="preserve">
+    <value>로컬</value>
+  </data>
+  <data name="KindBadgeNewPanel" xml:space="preserve">
+    <value>새 패널</value>
+  </data>
+  <data name="KubernetesDiscardMessage" xml:space="preserve">
+    <value>{count, plural, other {Kubernetes 패널 #개의 저장되지 않은 매니페스트 편집 내용이 손실됩니다.}}</value>
+  </data>
+  <data name="KubernetesDiscardTitle" xml:space="preserve">
+    <value>Kubernetes 매니페스트 편집 내용을 버리시겠습니까?</value>
+  </data>
+  <data name="LauncherAddConnection" xml:space="preserve">
+    <value>연결 추가…</value>
+  </data>
+  <data name="LauncherCloseName" xml:space="preserve">
+    <value>새 탭 또는 세션 런처 닫기</value>
+  </data>
+  <data name="LauncherCloseTooltip" xml:space="preserve">
+    <value>런처 닫기</value>
+  </data>
+  <data name="LauncherDefaultTerminal" xml:space="preserve">
+    <value>기본 터미널</value>
+  </data>
+  <data name="LauncherGettingStartedName" xml:space="preserve">
+    <value>시작하기</value>
+  </data>
+  <data name="LauncherGettingStartedStatusName" xml:space="preserve">
+    <value>시작하기 상태</value>
+  </data>
+  <data name="LauncherHistoryFilterHelp" xml:space="preserve">
+    <value>제목, 출처, 종류, 결과 또는 세션 ID와 일치합니다.</value>
+  </data>
+  <data name="LauncherHistoryFilterName" xml:space="preserve">
+    <value>세션 기록 필터링</value>
+  </data>
+  <data name="LauncherHistoryFilterTooltip" xml:space="preserve">
+    <value>제목, 출처, 종류, 결과 또는 세션 ID로 필터링</value>
+  </data>
+  <data name="LauncherHistoryFilterWatermark" xml:space="preserve">
+    <value>기록 필터링</value>
+  </data>
+  <data name="LauncherLayoutDesigner" xml:space="preserve">
+    <value>레이아웃 디자이너…</value>
+  </data>
+  <data name="LauncherManageConnections" xml:space="preserve">
+    <value>연결 관리…</value>
+  </data>
+  <data name="LauncherNoHistoryResults" xml:space="preserve">
+    <value>기록 결과 없음</value>
+  </data>
+  <data name="LauncherNoSavedWorkspaces" xml:space="preserve">
+    <value>저장된 작업 공간이 아직 없습니다.</value>
+  </data>
+  <data name="LauncherOpenSavedScreenName" xml:space="preserve">
+    <value>저장된 화면 {name}을(를) 탭에서 열기</value>
+  </data>
+  <data name="LauncherReopenSessionName" xml:space="preserve">
+    <value>세션 {title} 다시 열기</value>
+  </data>
+  <data name="LauncherSavedConnectionsHeading" xml:space="preserve">
+    <value>저장된 연결</value>
+  </data>
+  <data name="LauncherSavedScreensHeading" xml:space="preserve">
+    <value>저장된 화면</value>
+  </data>
+  <data name="LauncherSavedWorkspacesName" xml:space="preserve">
+    <value>저장된 작업 공간</value>
+  </data>
+  <data name="LauncherSearchName" xml:space="preserve">
+    <value>명령, 연결, 화면, 작업 공간 및 세션 기록 검색</value>
+  </data>
+  <data name="LauncherSearchPrompt" xml:space="preserve">
+    <value>검색…</value>
+  </data>
+  <data name="LauncherSecurePasswordStorage" xml:space="preserve">
+    <value>안전한 비밀번호 저장소</value>
+  </data>
+  <data name="LauncherSetupCheckFailed" xml:space="preserve">
+    <value>설정 확인 실패</value>
+  </data>
+  <data name="LauncherStartSomethingNew" xml:space="preserve">
+    <value>새로 시작하기</value>
+  </data>
+  <data name="LauncherWorkspacesHeading" xml:space="preserve">
+    <value>작업 공간</value>
+  </data>
+  <data name="LockBiometricReason" xml:space="preserve">
+    <value>Asura의 잠금을 해제</value>
+  </data>
+  <data name="LockEnrollAction" xml:space="preserve">
+    <value>암호화된 보관함 만들기</value>
+  </data>
+  <data name="LockEnrollHeading" xml:space="preserve">
+    <value>로컬 보관함 보호</value>
+  </data>
+  <data name="LockEnrollPrompt" xml:space="preserve">
+    <value>Asura가 {store}에 접근할 수 없습니다. 이 작업 공간의 자격 증명을 암호화하려면 {length, number}자 이상의 암호문을 선택하세요. 분실할 경우 자격 증명을 복구할 수 없습니다.</value>
+  </data>
+  <data name="LockHeading" xml:space="preserve">
+    <value>Asura가 잠겨 있음</value>
+  </data>
+  <data name="LockPassphraseLabel" xml:space="preserve">
+    <value>보관함 암호문</value>
+  </data>
+  <data name="LockPassphraseMismatch" xml:space="preserve">
+    <value>암호문이 일치하지 않습니다.</value>
+  </data>
+  <data name="LockPassphrasePrompt" xml:space="preserve">
+    <value>로컬 보관함의 잠금을 해제하려면 암호문을 입력하세요.</value>
+  </data>
+  <data name="LockPinLabel" xml:space="preserve">
+    <value>잠금 해제 PIN</value>
+  </data>
+  <data name="LockPinMismatch" xml:space="preserve">
+    <value>입력한 두 PIN이 일치하지 않습니다.</value>
+  </data>
+  <data name="LockPinPrompt" xml:space="preserve">
+    <value>계속하려면 PIN을 입력하세요.</value>
+  </data>
+  <data name="LockPinRefused" xml:space="preserve">
+    <value>해당 PIN이 승인되지 않았습니다.</value>
+  </data>
+  <data name="LockRepeatPassphraseName" xml:space="preserve">
+    <value>보관함 암호문 다시 입력</value>
+  </data>
+  <data name="LockRepeatPassphraseWatermark" xml:space="preserve">
+    <value>암호문 다시 입력</value>
+  </data>
+  <data name="LockRetryWait" xml:space="preserve">
+    <value>다음 시도까지 {seconds, number}초 기다리세요.</value>
+  </data>
+  <data name="LockTimeoutFifteenMinutes" xml:space="preserve">
+    <value>15분 후</value>
+  </data>
+  <data name="LockTimeoutFiveMinutes" xml:space="preserve">
+    <value>5분 후</value>
+  </data>
+  <data name="LockTimeoutNever" xml:space="preserve">
+    <value>사용 안 함</value>
+  </data>
+  <data name="LockTimeoutOneHour" xml:space="preserve">
+    <value>1시간 후</value>
+  </data>
+  <data name="LockTimeoutOneMinute" xml:space="preserve">
+    <value>1분 후</value>
+  </data>
+  <data name="LockUnlockAction" xml:space="preserve">
+    <value>잠금 해제</value>
+  </data>
+  <data name="LockUnlockBiometricsName" xml:space="preserve">
+    <value>생체 인식으로 잠금 해제</value>
+  </data>
+  <data name="LockUnlockName" xml:space="preserve">
+    <value>Asura 잠금 해제</value>
+  </data>
+  <data name="LockUnlockWith" xml:space="preserve">
+    <value>{method}(으)로 잠금 해제</value>
+  </data>
+  <data name="LockVaultFileFailed" xml:space="preserve">
+    <value>Asura가 보관함을 열거나 저장할 수 없습니다. 프로필 파일을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="LockedDiscardMessage" xml:space="preserve">
+    <value>저장하지 않은 변경 내용이 손실됩니다.</value>
+  </data>
+  <data name="LockedDiscardTitle" xml:space="preserve">
+    <value>저장하지 않은 변경 내용을 버리시겠습니까?</value>
+  </data>
+  <data name="LockedErrorHidden" xml:space="preserve">
+    <value>원인을 확인하려면 Asura 잠금을 해제하세요.</value>
+  </data>
+  <data name="MainAgentChooseModels" xml:space="preserve">
+    <value>AI 설정에서 에이전트가 사용할 모델을 선택한 다음 다시 전송하세요.</value>
+  </data>
+  <data name="MainAgentFinishedBody" xml:space="preserve">
+    <value>“{workspace}”의 에이전트가 실행을 완료했으며 검토할 준비가 되었습니다.</value>
+  </data>
+  <data name="MainAgentFinishedTitle" xml:space="preserve">
+    <value>에이전트 실행 완료</value>
+  </data>
+  <data name="MainAgentMixedPolicies" xml:space="preserve">
+    <value>여기의 일부 탭은 저장된 화면 자체의 에이전트 정책을 따르고 다른 탭은 AI 설정을 따르므로 에이전트가 동시에 작업할 수 없습니다. 에이전트가 필요하지 않은 탭을 닫거나 해당 저장된 화면에 동일한 에이전트 정책을 지정하세요.</value>
+  </data>
+  <data name="MainAgentNoTabs" xml:space="preserve">
+    <value>에이전트가 작업할 열린 탭이 없습니다. 탭을 연 다음 다시 전송하세요.</value>
+  </data>
+  <data name="MainAgentPanelPinTip" xml:space="preserve">
+    <value>작업 공간 레이아웃에 고정</value>
+  </data>
+  <data name="MainAgentPanelUnpinTip" xml:space="preserve">
+    <value>고정 해제 — 작업 공간 위에 띄우기</value>
+  </data>
+  <data name="MainAgentPanelsClosed" xml:space="preserve">
+    <value>에이전트가 작업하도록 설정된 일부 패널이 닫혔습니다. 작업할 위치를 선택한 다음 다시 전송하세요.</value>
+  </data>
+  <data name="MainAgentPoliciesConflict" xml:space="preserve">
+    <value>여기에 열려 있는 저장된 화면들의 에이전트 정책을 함께 사용할 수 없습니다. 에이전트가 필요하지 않은 탭을 닫거나 해당 저장된 화면의 에이전트 정책을 편집하세요.</value>
+  </data>
+  <data name="MainAgentPolicyModelsDiffer" xml:space="preserve">
+    <value>여기의 탭들은 에이전트 정책에서 서로 다른 AI 공급자 또는 모델을 사용하는 저장된 화면에서 열렸습니다. 에이전트가 필요하지 않은 탭을 닫거나 해당 저장된 화면에 동일한 공급자와 모델을 선택하세요.</value>
+  </data>
+  <data name="MainAgentRunFailedBody" xml:space="preserve">
+    <value>“{workspace}”의 에이전트가 오류로 인해 중지되었습니다. 에이전트 패널을 열어 원인을 확인하세요.</value>
+  </data>
+  <data name="MainAgentRunFailedTitle" xml:space="preserve">
+    <value>에이전트 실행 실패</value>
+  </data>
+  <data name="MainAgentRunning" xml:space="preserve">
+    <value>실행 중</value>
+  </data>
+  <data name="MainAgentScreenAllowBeforeSending" xml:space="preserve">
+    <value>전송하기 전에 탭에서 저장된 화면을 열고 검토한 뒤 에이전트가 사용할 수 있도록 허용하세요.</value>
+  </data>
+  <data name="MainAgentScreenAllowed" xml:space="preserve">
+    <value>에이전트가 “{tab}” 및 포함된 {panels}을(를) 사용할 수 있습니다. 나중에 저장된 화면을 변경해도 에이전트가 사용하는 탭은 바뀌지 않습니다.</value>
+  </data>
+  <data name="MainAgentScreenChanged" xml:space="preserve">
+    <value>저장된 화면이 변경되었거나 제거되었습니다. 다시 선택한 다음 검토하세요.</value>
+  </data>
+  <data name="MainAgentScreenChangedBeforeOpening" xml:space="preserve">
+    <value>저장된 화면이 변경되었거나 제거되었습니다. 탭에서 열기 전에 다시 선택하세요.</value>
+  </data>
+  <data name="MainAgentScreenMismatch" xml:space="preserve">
+    <value>새 탭이 더 이상 저장된 화면과 일치하지 않아 에이전트에 접근 권한이 없습니다. 저장된 화면을 다시 선택하세요.</value>
+  </data>
+  <data name="MainAgentScreenNoAccess" xml:space="preserve">
+    <value>저장된 화면을 선택하는 것만으로는 에이전트에 접근 권한이 부여되지 않습니다. 탭에서 열어 검토한 뒤 에이전트가 사용할 수 있도록 허용하세요.</value>
+  </data>
+  <data name="MainAgentScreenOpenCanceled" xml:space="preserve">
+    <value>저장된 화면 열기가 취소되었습니다. 에이전트에 접근 권한이 없습니다.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailed" xml:space="preserve">
+    <value>Asura가 저장된 화면을 탭에서 열지 못해 에이전트에 접근 권한이 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailedWithReason" xml:space="preserve">
+    <value>Asura가 저장된 화면을 탭에서 열지 못해 에이전트에 접근 권한이 없습니다. {reason}</value>
+  </data>
+  <data name="MainAgentScreenOpenFirst" xml:space="preserve">
+    <value>에이전트가 사용할 수 있도록 허용하기 전에 먼저 탭에서 저장된 화면을 여세요.</value>
+  </data>
+  <data name="MainAgentScreenOpened" xml:space="preserve">
+    <value>{panels}이(가) 포함된 “{tab}”을(를) 열었습니다. 탭을 검토한 뒤 에이전트가 사용할 수 있도록 허용하세요.</value>
+  </data>
+  <data name="MainAgentScreenOpening" xml:space="preserve">
+    <value>새 탭에서 “{screen}”을(를) 여는 중입니다. 에이전트에는 아직 접근 권한이 없습니다.</value>
+  </data>
+  <data name="MainAgentScreenSelected" xml:space="preserve">
+    <value>“{screen}”을(를) 선택했습니다. 에이전트에는 아직 접근 권한이 없습니다. 탭에서 열어 검토한 뒤 에이전트가 사용할 수 있도록 허용하세요.</value>
+  </data>
+  <data name="MainAgentScreenTabClosed" xml:space="preserve">
+    <value>에이전트에 사용이 허용된 탭이 더 이상 열려 있지 않습니다. 저장된 화면을 다시 열고 검토하세요.</value>
+  </data>
+  <data name="MainAgentScreenTabNotVisible" xml:space="preserve">
+    <value>검토한 탭이 더 이상 현재 표시되는 탭이 아닙니다. 해당 탭으로 돌아가거나 저장된 화면을 다시 여세요.</value>
+  </data>
+  <data name="MainAgentScreenUnavailable" xml:space="preserve">
+    <value>해당 저장된 화면을 더 이상 사용할 수 없습니다. 다른 화면을 선택하세요.</value>
+  </data>
+  <data name="MainAgentTabClosed" xml:space="preserve">
+    <value>에이전트가 작업하도록 설정된 탭이 닫혔습니다. 작업할 위치를 선택한 다음 다시 전송하세요.</value>
+  </data>
+  <data name="MainAgentWaitingForAnswer" xml:space="preserve">
+    <value>응답 대기 중</value>
+  </data>
+  <data name="MainAgentWaitingForApproval" xml:space="preserve">
+    <value>승인 대기 중</value>
+  </data>
+  <data name="MainAgentWaitingForPermission" xml:space="preserve">
+    <value>시스템 권한 대기 중</value>
+  </data>
+  <data name="MainAgentWorkingInPanel" xml:space="preserve">
+    <value>이 패널에서 AI 에이전트가 작업 중입니다</value>
+  </data>
+  <data name="MainAppearanceAppPreviewActive" xml:space="preserve">
+    <value>애플리케이션 모양 미리 보기가 활성화되었습니다.</value>
+  </data>
+  <data name="MainAppearanceAppRestored" xml:space="preserve">
+    <value>저장된 애플리케이션 모양을 복원했습니다.</value>
+  </data>
+  <data name="MainAppearanceAppSaved" xml:space="preserve">
+    <value>애플리케이션 모양을 저장했습니다.</value>
+  </data>
+  <data name="MainAppearanceAppSavedAutomatically" xml:space="preserve">
+    <value>애플리케이션 모양이 자동으로 저장되었습니다.</value>
+  </data>
+  <data name="MainAppearancePreviewIntro" xml:space="preserve">
+    <value>변경 사항을 미리 본 다음 각 섹션을 개별적으로 적용하거나 취소하세요.</value>
+  </data>
+  <data name="MainAppearanceSavesAutomatically" xml:space="preserve">
+    <value>모양이 자동으로 저장됩니다.</value>
+  </data>
+  <data name="MainAppearanceTerminalPreviewActive" xml:space="preserve">
+    <value>터미널 모양 미리 보기가 활성화되었습니다.</value>
+  </data>
+  <data name="MainAppearanceTerminalRestored" xml:space="preserve">
+    <value>저장된 터미널 모양을 복원했습니다.</value>
+  </data>
+  <data name="MainBrowserConnectionNotInCatalog" xml:space="preserve">
+    <value>브라우저 연결이 더 이상 카탈로그에 없습니다. 로컬 또는 SSH 연결로 저장된 화면을 복구하세요.</value>
+  </data>
+  <data name="MainBrowserEngineMissing" xml:space="preserve">
+    <value>이 Asura 빌드에는 브라우저 엔진이 포함되어 있지 않습니다. 브라우저 패널을 추가하려면 전체 빌드를 설치하세요.</value>
+  </data>
+  <data name="MainBrowserLinkFailed" xml:space="preserve">
+    <value>브라우저가 링크를 열 수 없습니다. 다시 열어 보세요.</value>
+  </data>
+  <data name="MainBrowserNeedsLocalOrSsh" xml:space="preserve">
+    <value>브라우저는 로컬 또는 SSH 연결만 사용할 수 있습니다.</value>
+  </data>
+  <data name="MainBrowserNeedsTab" xml:space="preserve">
+    <value>먼저 탭을 연 다음 브라우저 패널을 추가하세요.</value>
+  </data>
+  <data name="MainBrowserRouteGone" xml:space="preserve">
+    <value>이 페이지에서 사용하는 브라우저 경로를 더 이상 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainBrowserRouteNotLocalOrSsh" xml:space="preserve">
+    <value>이 브라우저 경로는 로컬 또는 SSH 연결이 아닙니다.</value>
+  </data>
+  <data name="MainBrowserStartFailedReopen" xml:space="preserve">
+    <value>브라우저를 시작할 수 없습니다. 패널을 닫고 다시 여세요.</value>
+  </data>
+  <data name="MainBrowserStartFailedRestart" xml:space="preserve">
+    <value>브라우저를 시작할 수 없습니다. Asura를 다시 시작한 다음 다시 시도하세요.</value>
+  </data>
+  <data name="MainBrowserTitle" xml:space="preserve">
+    <value>브라우저</value>
+  </data>
+  <data name="MainBrowserUnavailable" xml:space="preserve">
+    <value>이 빌드에서는 내장 브라우저를 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainBuildLacksDatabase" xml:space="preserve">
+    <value>이 Asura 빌드에는 데이터베이스 드라이버가 포함되어 있지 않습니다.</value>
+  </data>
+  <data name="MainBuildLacksDocker" xml:space="preserve">
+    <value>이 Asura 빌드에는 Docker 지원이 포함되어 있지 않습니다.</value>
+  </data>
+  <data name="MainBuildLacksGit" xml:space="preserve">
+    <value>이 Asura 빌드에는 Git 지원이 포함되어 있지 않습니다.</value>
+  </data>
+  <data name="MainChooseDatabaseConnection" xml:space="preserve">
+    <value>패널 선택기에서 데이터베이스 연결을 선택하세요.</value>
+  </data>
+  <data name="MainChooseIsolatedWorkspace" xml:space="preserve">
+    <value>환경을 다시 생성할 저장된 격리된 작업 공간을 선택하세요.</value>
+  </data>
+  <data name="MainCloseEditorBeforeSavedTab" xml:space="preserve">
+    <value>저장된 탭을 추가하기 전에 현재 편집기를 닫으세요.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeChangingTabs" xml:space="preserve">
+    <value>탭을 전환하기 전에 현재 오버레이를 닫으세요.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeCreatingTab" xml:space="preserve">
+    <value>탭을 만들기 전에 현재 오버레이를 닫으세요.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeTerminalTab" xml:space="preserve">
+    <value>터미널 탭을 만들기 전에 현재 오버레이를 닫으세요.</value>
+  </data>
+  <data name="MainCommandNotAvailableHere" xml:space="preserve">
+    <value>여기서는 사용할 수 없음</value>
+  </data>
+  <data name="MainCommandPaletteAction" xml:space="preserve">
+    <value>{shortcut}  검색</value>
+  </data>
+  <data name="MainCommandPaletteSettingsAction" xml:space="preserve">
+    <value>{shortcut}  검색 및 명령</value>
+  </data>
+  <data name="MainConfiguredRoot" xml:space="preserve">
+    <value>구성된 루트</value>
+  </data>
+  <data name="MainConnectionCannotOpenPanel" xml:space="preserve">
+    <value>“{connection}”에서는 {panel}을(를) 열 수 없습니다. 다른 연결을 선택하세요.</value>
+  </data>
+  <data name="MainConnectionCantOpenFiles" xml:space="preserve">
+    <value>해당 연결로는 파일 패널을 열 수 없습니다. 패널 선택기에서 파일 연결을 선택하세요.</value>
+  </data>
+  <data name="MainConnectionMissing" xml:space="preserve">
+    <value>해당 연결이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="MainConnectionStillStarting" xml:space="preserve">
+    <value>연결이 아직 시작 중입니다.</value>
+  </data>
+  <data name="MainConnectionUnavailableOnPlatform" xml:space="preserve">
+    <value>이 플랫폼에서는 해당 연결을 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainDatabaseConnectionMissing" xml:space="preserve">
+    <value>해당 데이터베이스 연결이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailable" xml:space="preserve">
+    <value>이 빌드에서는 데이터베이스 드라이버를 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailableStatus" xml:space="preserve">
+    <value>이 빌드에서는 데이터베이스 드라이버를 사용할 수 없음</value>
+  </data>
+  <data name="MainDatabasePanelChangedBeforeSwitch" xml:space="preserve">
+    <value>연결을 전환하기 전에 데이터베이스 패널이 변경되었습니다.</value>
+  </data>
+  <data name="MainDatabasePanelClosed" xml:space="preserve">
+    <value>해당 데이터베이스 패널이 더 이상 열려 있지 않습니다.</value>
+  </data>
+  <data name="MainDatabaseTitle" xml:space="preserve">
+    <value>데이터베이스</value>
+  </data>
+  <data name="MainDefaultLocalShell" xml:space="preserve">
+    <value>기본 로컬 셸</value>
+  </data>
+  <data name="MainDefinitionBundleIntro" xml:space="preserve">
+    <value>내보내기에는 저장된 설정만 포함되며 자격 증명이나 터미널 내용은 포함되지 않습니다.</value>
+  </data>
+  <data name="MainDockerContainerDetail" xml:space="preserve">
+    <value>컨테이너 {container}</value>
+  </data>
+  <data name="MainDockerNeedsLocalOrSsh" xml:space="preserve">
+    <value>Docker 패널은 로컬 또는 SSH 연결만 사용할 수 있습니다.</value>
+  </data>
+  <data name="MainDockerPanelClosed" xml:space="preserve">
+    <value>해당 Docker 패널이 더 이상 열려 있지 않습니다.</value>
+  </data>
+  <data name="MainDockerPanelConnectionUnavailable" xml:space="preserve">
+    <value>Docker 패널 연결을 더 이상 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainDockerPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Docker 패널은 로컬 또는 SSH 연결만 사용할 수 있습니다.</value>
+  </data>
+  <data name="MainDockerUnavailable" xml:space="preserve">
+    <value>이 빌드에서는 Docker 지원을 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainEnvironmentRecreateCanceled" xml:space="preserve">
+    <value>작업 공간 환경 다시 생성이 취소되었습니다.</value>
+  </data>
+  <data name="MainEnvironmentRecreateFailed" xml:space="preserve">
+    <value>Asura가 작업 공간을 다시 설정할 수 없습니다. 작업 공간을 닫았다가 다시 여세요.</value>
+  </data>
+  <data name="MainFileConnectionMissing" xml:space="preserve">
+    <value>해당 파일 연결이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="MainFileConnectionNotReady" xml:space="preserve">
+    <value>해당 파일 연결이 아직 준비되지 않았습니다.</value>
+  </data>
+  <data name="MainFileConnectionsUnavailable" xml:space="preserve">
+    <value>이 빌드에서는 파일 연결을 사용할 수 없음</value>
+  </data>
+  <data name="MainFilesNeedWorkspaceOrConnection" xml:space="preserve">
+    <value>먼저 작업 공간을 열거나 연결을 저장하세요.</value>
+  </data>
+  <data name="MainFilesPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>연결을 전환하기 전에 파일 패널이 변경되었습니다.</value>
+  </data>
+  <data name="MainFilesPanelClosed" xml:space="preserve">
+    <value>해당 파일 패널이 더 이상 열려 있지 않습니다.</value>
+  </data>
+  <data name="MainFilesPanelNoSession" xml:space="preserve">
+    <value>이 파일 패널에는 닫을 호스팅된 세션이 없습니다.</value>
+  </data>
+  <data name="MainGitHostConnectionMissing" xml:space="preserve">
+    <value>이 Git 연결이 사용하는 저장된 연결이 더 이상 존재하지 않습니다. Git 연결을 편집하여 SSH 연결을 다시 선택하세요.</value>
+  </data>
+  <data name="MainGitNeedsLocalOrSsh" xml:space="preserve">
+    <value>Git 패널은 로컬 또는 SSH 연결만 사용할 수 있습니다.</value>
+  </data>
+  <data name="MainGitPanelConnectionUnavailable" xml:space="preserve">
+    <value>Git 패널 연결을 더 이상 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainGitPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Git 패널은 로컬 또는 SSH 연결만 사용할 수 있습니다.</value>
+  </data>
+  <data name="MainGitUnavailable" xml:space="preserve">
+    <value>이 빌드에서는 Git 지원을 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainInvalidStartupLocation" xml:space="preserve">
+    <value>이 패널의 시작 위치가 올바르지 않습니다. 파일 공급자가 지원하는 위치로 저장된 화면을 복구하세요.</value>
+  </data>
+  <data name="MainInvalidStartupUrl" xml:space="preserve">
+    <value>이 패널의 시작 URL이 올바르지 않습니다. 전체 HTTP 또는 HTTPS 주소로 저장된 화면을 복구하세요.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpen" xml:space="preserve">
+    <value>이 작업 공간이 열려 있는 동안 작업 공간 격리 설정이 변경되었습니다. 새 격리 설정을 적용하려면 닫았다가 다시 여세요.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpening" xml:space="preserve">
+    <value>작업 공간을 여는 동안 작업 공간 격리 또는 호스트 마운트가 변경되었습니다. 저장된 구성을 사용하려면 다시 여세요.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRecovering" xml:space="preserve">
+    <value>복구를 준비하는 동안 작업 공간 격리 또는 호스트 마운트가 변경되었습니다. 복구 스냅샷을 버리거나 저장된 구성으로 다시 복원하세요.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRestoring" xml:space="preserve">
+    <value>작업 공간을 복원하는 동안 작업 공간 격리 또는 호스트 마운트가 변경되었습니다. 저장된 구성을 사용하려면 다시 복원하세요.</value>
+  </data>
+  <data name="MainIsolationRestartFailed" xml:space="preserve">
+    <value>Asura가 새 격리 설정을 적용하기 위해 작업 공간을 다시 시작할 수 없습니다. 작업 공간을 닫았다가 다시 여세요.</value>
+  </data>
+  <data name="MainIsolationServicesUnavailable" xml:space="preserve">
+    <value>이 앱 빌드에서는 작업 공간 격리 서비스를 사용할 수 없습니다. 호스트에서 프로세스가 시작되지 않았습니다.</value>
+  </data>
+  <data name="MainIsolationUnavailableOnHost" xml:space="preserve">
+    <value>이 호스트에서는 작업 공간 격리를 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainLauncherShortcutSummary" xml:space="preserve">
+    <value>{workspaces} 작업 공간   {settings} 설정   {search} 검색</value>
+  </data>
+  <data name="MainLayoutSaveFailed" xml:space="preserve">
+    <value>Asura가 작업 공간 레이아웃을 저장할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="MainLocalConnectionMissing" xml:space="preserve">
+    <value>로컬 연결이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="MainLocalSystemWorkspaceName" xml:space="preserve">
+    <value>로컬 시스템</value>
+  </data>
+  <data name="MainMcpAddMissingCredentials" xml:space="preserve">
+    <value>{count, plural, other {누락된 자격 증명 #개를 추가하세요.}}</value>
+  </data>
+  <data name="MainMcpChangedBeforeTest" xml:space="preserve">
+    <value>테스트를 시작하기 전에 MCP 서버가 변경되었습니다.</value>
+  </data>
+  <data name="MainMcpChooseTool" xml:space="preserve">
+    <value>이 서버를 활성화하기 전에 도구를 하나 이상 선택하세요.</value>
+  </data>
+  <data name="MainMcpCleanupUncertain" xml:space="preserve">
+    <value>정리 상태 불확실</value>
+  </data>
+  <data name="MainMcpCleanupUncertainDetail" xml:space="preserve">
+    <value>이전 MCP 프로세스가 아직 실행 중일 수 있습니다. 다시 시도하기 전에 Asura를 다시 시작하세요.</value>
+  </data>
+  <data name="MainMcpCredentialMissing" xml:space="preserve">
+    <value>자격 증명 누락</value>
+  </data>
+  <data name="MainMcpDegraded" xml:space="preserve">
+    <value>성능 저하</value>
+  </data>
+  <data name="MainMcpEnabledForRuns" xml:space="preserve">
+    <value>새 실행에 활성화됨</value>
+  </data>
+  <data name="MainMcpFailed" xml:space="preserve">
+    <value>실패</value>
+  </data>
+  <data name="MainMcpHealthy" xml:space="preserve">
+    <value>정상</value>
+  </data>
+  <data name="MainMcpLastTestPassed" xml:space="preserve">
+    <value>마지막 테스트 통과</value>
+  </data>
+  <data name="MainMcpNoTools" xml:space="preserve">
+    <value>활성화된 도구 없음</value>
+  </data>
+  <data name="MainMcpReady" xml:space="preserve">
+    <value>준비됨.</value>
+  </data>
+  <data name="MainMcpReviewSettings" xml:space="preserve">
+    <value>테스트하거나 켜기 전에 이 서버의 설정을 검토하세요.</value>
+  </data>
+  <data name="MainMcpStarting" xml:space="preserve">
+    <value>시작 중</value>
+  </data>
+  <data name="MainMcpStopped" xml:space="preserve">
+    <value>중지됨</value>
+  </data>
+  <data name="MainMcpTestCanceled" xml:space="preserve">
+    <value>MCP 서버 테스트가 취소되었습니다.</value>
+  </data>
+  <data name="MainMcpTestFailed" xml:space="preserve">
+    <value>Asura가 MCP 서버 테스트를 완료하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="MainMcpTestMismatch" xml:space="preserve">
+    <value>테스트 결과가 저장된 서버 설정과 일치하지 않습니다.</value>
+  </data>
+  <data name="MainMcpTestOnly" xml:space="preserve">
+    <value>이 서버를 테스트할 수는 있지만 에이전트는 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainMcpTestPassedDetail" xml:space="preserve">
+    <value>{completed}에 테스트함. {discovered} 발견됨; {enabled}</value>
+  </data>
+  <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
+    <value>{completed}에 테스트함. {discovered} 발견됨; {enabled} 에이전트 실행에 활성화된 도구가 없습니다.</value>
+  </data>
+  <data name="MainMcpTestUnavailable" xml:space="preserve">
+    <value>테스트 불가</value>
+  </data>
+  <data name="MainMcpTesting" xml:space="preserve">
+    <value>테스트 중</value>
+  </data>
+  <data name="MainMcpTestingDetail" xml:space="preserve">
+    <value>연결을 테스트하고 도구를 불러오는 중…</value>
+  </data>
+  <data name="MainMcpTrustedDisabled" xml:space="preserve">
+    <value>신뢰됨 · 실행에 비활성화됨</value>
+  </data>
+  <data name="MainMcpUntrusted" xml:space="preserve">
+    <value>신뢰하지 않음</value>
+  </data>
+  <data name="MainMonitoredConnectionNotInCatalog" xml:space="preserve">
+    <value>이 패널이 모니터링하는 연결이 더 이상 카탈로그에 없습니다. 여전히 존재하는 연결로 저장된 화면을 복구하거나, 로컬 호스트를 모니터링하려면 패널에서 연결을 제거하세요.</value>
+  </data>
+  <data name="MainNewWorkspace" xml:space="preserve">
+    <value>새 작업 공간</value>
+  </data>
+  <data name="MainOpenDocker" xml:space="preserve">
+    <value>Docker 열기</value>
+  </data>
+  <data name="MainOpenFiles" xml:space="preserve">
+    <value>파일 열기</value>
+  </data>
+  <data name="MainOpenGit" xml:space="preserve">
+    <value>Git 열기</value>
+  </data>
+  <data name="MainOpenKubernetes" xml:space="preserve">
+    <value>Kubernetes 열기</value>
+  </data>
+  <data name="MainOpenLocalWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>탭을 만들기 전에 로컬 연결이 있는 작업 공간을 여세요.</value>
+  </data>
+  <data name="MainOpenProcesses" xml:space="preserve">
+    <value>프로세스 열기</value>
+  </data>
+  <data name="MainOpenStatistics" xml:space="preserve">
+    <value>통계 열기</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingBrowser" xml:space="preserve">
+    <value>브라우저 패널을 추가하기 전에 작업 공간 탭을 여세요.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDatabase" xml:space="preserve">
+    <value>데이터베이스 패널을 추가하기 전에 작업 공간 탭을 여세요.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDocker" xml:space="preserve">
+    <value>Docker 패널을 추가하기 전에 작업 공간 탭을 여세요.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingFiles" xml:space="preserve">
+    <value>파일 패널을 추가하기 전에 작업 공간 탭을 여세요.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingGit" xml:space="preserve">
+    <value>Git 패널을 추가하기 전에 작업 공간 탭을 여세요.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingPanel" xml:space="preserve">
+    <value>패널을 추가하기 전에 작업 공간 탭을 여세요.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingProcesses" xml:space="preserve">
+    <value>프로세스 패널을 추가하기 전에 작업 공간 탭을 여세요.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingStatistics" xml:space="preserve">
+    <value>통계 패널을 추가하기 전에 작업 공간 탭을 여세요.</value>
+  </data>
+  <data name="MainOpenTabBeforeSplittingPanel" xml:space="preserve">
+    <value>패널을 분할하기 전에 작업 공간 탭을 여세요.</value>
+  </data>
+  <data name="MainOpenTerminal" xml:space="preserve">
+    <value>터미널 열기</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeAddingPanel" xml:space="preserve">
+    <value>패널을 추가하기 전에 작업 공간을 여세요.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeConnectionTab" xml:space="preserve">
+    <value>저장된 연결을 탭으로 추가하기 전에 작업 공간을 여세요.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>탭을 만들기 전에 작업 공간을 여세요.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeDatabaseTab" xml:space="preserve">
+    <value>데이터베이스 탭을 열기 전에 작업 공간을 여세요.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectPanel" xml:space="preserve">
+    <value>패널에서 개체를 열기 전에 작업 공간을 여세요.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectTab" xml:space="preserve">
+    <value>탭에서 개체를 열기 전에 작업 공간을 여세요.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
+    <value>저장된 화면을 탭으로 추가하기 전에 작업 공간을 여세요.</value>
+  </data>
+  <data name="MainPanelCantSwitchConnection" xml:space="preserve">
+    <value>이 패널 유형은 연결 전환을 지원하지 않습니다.</value>
+  </data>
+  <data name="MainPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>연결을 전환하기 전에 패널이 변경되었습니다.</value>
+  </data>
+  <data name="MainPanelClosed" xml:space="preserve">
+    <value>해당 패널이 더 이상 열려 있지 않습니다.</value>
+  </data>
+  <data name="MainPanelConnectionUnavailable" xml:space="preserve">
+    <value>이 패널이 참조하는 연결을 사용할 수 없습니다. 설정에서 저장된 화면을 복구하세요.</value>
+  </data>
+  <data name="MainPanelFallbackTitle" xml:space="preserve">
+    <value>패널</value>
+  </data>
+  <data name="MainPanelTypeUnavailableInBuild" xml:space="preserve">
+    <value>이 버전의 Asura에서는 {panel} 패널을 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainRecentKindUnsupported" xml:space="preserve">
+    <value>해당 종류의 최근 세션은 여기에서 다시 열 수 없습니다.</value>
+  </data>
+  <data name="MainRecentSourceUnavailable" xml:space="preserve">
+    <value>해당 세션이 시작된 작업 공간이나 화면이 더 이상 존재하지 않거나 이 컴퓨터에서 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainRecoveredBrowserAddressInvalid" xml:space="preserve">
+    <value>복구된 브라우저 주소가 올바르지 않습니다.</value>
+  </data>
+  <data name="MainRecoveredBrowserConnectionUnavailable" xml:space="preserve">
+    <value>복구된 브라우저 연결을 더 이상 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainRecoveredBrowserProfileUnavailable" xml:space="preserve">
+    <value>복구된 브라우저 프로필을 사용할 수 없습니다. {reason}</value>
+  </data>
+  <data name="MainRecoveredDockerUnavailable" xml:space="preserve">
+    <value>복구된 Docker 연결을 더 이상 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainRecoveredGitUnavailable" xml:space="preserve">
+    <value>복구된 Git 연결을 더 이상 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainRecoveredLayoutName" xml:space="preserve">
+    <value>복구된 런타임 레이아웃</value>
+  </data>
+  <data name="MainRecoveredMonitorUnavailable" xml:space="preserve">
+    <value>복구된 모니터링 연결을 더 이상 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainRecoveredPanelTypeUnavailable" xml:space="preserve">
+    <value>이 복구된 패널 유형은 현재 빌드에서 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainRecoveredTerminalUnavailable" xml:space="preserve">
+    <value>복구된 터미널 연결을 더 이상 사용할 수 없습니다. 연결을 복구하거나 다시 만든 다음 패널을 다시 여세요.</value>
+  </data>
+  <data name="MainRecoveryInvalidTarget" xml:space="preserve">
+    <value>복구 상태에 올바르지 않은 대상이 포함되어 있습니다.</value>
+  </data>
+  <data name="MainRecoveryReopenFailed" xml:space="preserve">
+    <value>Asura가 이전에 열려 있던 항목을 다시 열 수 없습니다. 사이드바에서 작업 공간을 다시 여세요.</value>
+  </data>
+  <data name="MainRedisUnavailable" xml:space="preserve">
+    <value>이 빌드에서는 Redis 지원을 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainRestorePreferenceLoadFailed" xml:space="preserve">
+    <value>Asura가 창 복원 설정을 불러올 수 없습니다. 설정에서 확인하세요.</value>
+  </data>
+  <data name="MainRestorePreferenceSaveFailed" xml:space="preserve">
+    <value>Asura가 창 복원 설정을 저장할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="MainRestoreReadFailed" xml:space="preserve">
+    <value>Asura가 이전에 열려 있던 항목을 읽을 수 없습니다. 사이드바에서 작업 공간을 다시 여세요.</value>
+  </data>
+  <data name="MainRestoreWindowsFailed" xml:space="preserve">
+    <value>Asura가 이전 창을 복원할 수 없습니다. 사이드바에서 작업 공간을 다시 여세요.</value>
+  </data>
+  <data name="MainRestoringWorkspace" xml:space="preserve">
+    <value>작업 공간 패널 및 연결 복원 중…</value>
+  </data>
+  <data name="MainRouteMissing" xml:space="preserve">
+    <value>해당 경로가 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="MainSavedDatabaseConnectionMissing" xml:space="preserve">
+    <value>저장된 데이터베이스 연결이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="MainScreenDefaultDescription" xml:space="preserve">
+    <value>재사용 가능한 화면</value>
+  </data>
+  <data name="MainScreenMissing" xml:space="preserve">
+    <value>해당 저장된 화면이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="MainScreenMissingLayout" xml:space="preserve">
+    <value>레이아웃 누락</value>
+  </data>
+  <data name="MainSearchConnectionCategory" xml:space="preserve">
+    <value>연결 · {kind}</value>
+  </data>
+  <data name="MainSearchRecentCategory" xml:space="preserve">
+    <value>최근 세션 · {kind}</value>
+  </data>
+  <data name="MainSearchScreenCategory" xml:space="preserve">
+    <value>저장된 화면 · {layout}</value>
+  </data>
+  <data name="MainSelectRunningContainer" xml:space="preserve">
+    <value>셸을 열기 전에 실행 중인 컨테이너를 선택하세요.</value>
+  </data>
+  <data name="MainSftpDetail" xml:space="preserve">
+    <value>SSH 연결 {connection} · {root}</value>
+  </data>
+  <data name="MainSshTunnelMissing" xml:space="preserve">
+    <value>해당 SSH 터널 연결이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="MainTabMoved" xml:space="preserve">
+    <value>“{tab}” 탭을 {count, number}개 중 {position, number}번째 위치로 이동했습니다.</value>
+  </data>
+  <data name="MainTerminalAddNeedsLocal" xml:space="preserve">
+    <value>터미널 패널을 추가하기 전에 로컬 연결이 있는 작업 공간을 여세요.</value>
+  </data>
+  <data name="MainTerminalChangedBeforeSwitch" xml:space="preserve">
+    <value>연결을 전환하기 전에 터미널이 변경되었습니다.</value>
+  </data>
+  <data name="MainTerminalPanelClosed" xml:space="preserve">
+    <value>해당 터미널 패널이 더 이상 열려 있지 않습니다.</value>
+  </data>
+  <data name="MainTerminalSplitNeedsLocal" xml:space="preserve">
+    <value>터미널 패널을 분할하기 전에 로컬 연결이 있는 작업 공간을 여세요.</value>
+  </data>
+  <data name="MainTerminalTitle" xml:space="preserve">
+    <value>터미널</value>
+  </data>
+  <data name="MainTunnelPasswordNeedsSave" xml:space="preserve">
+    <value>터널 비밀번호는 {store}에 저장됩니다. 비밀번호 터널을 사용하려면 연결을 저장하세요.</value>
+  </data>
+  <data name="MainTurnedOffInSettings" xml:space="preserve">
+    <value>설정에서 꺼짐</value>
+  </data>
+  <data name="MainUnavailableOnPlatform" xml:space="preserve">
+    <value>이 플랫폼에서 사용할 수 없음</value>
+  </data>
+  <data name="MainUnknownPlatform" xml:space="preserve">
+    <value>알 수 없는 플랫폼</value>
+  </data>
+  <data name="MainUnsupportedEndpoint" xml:space="preserve">
+    <value>지원되지 않는 엔드포인트</value>
+  </data>
+  <data name="MainUnsupportedProvider" xml:space="preserve">
+    <value>지원되지 않는 공급자</value>
+  </data>
+  <data name="MainValidatedOnConnect" xml:space="preserve">
+    <value>연결 시 검증됨</value>
+  </data>
+  <data name="MainValidatedOnOpen" xml:space="preserve">
+    <value>열 때 검증됨</value>
+  </data>
+  <data name="MainVersion" xml:space="preserve">
+    <value>버전 {version}</value>
+  </data>
+  <data name="MainVersionWithBuild" xml:space="preserve">
+    <value>버전 {version} ({build})</value>
+  </data>
+  <data name="MainWorkspaceBusyRestoreAgain" xml:space="preserve">
+    <value>이 작업 공간이 이미 이 창에서 열리고 있거나 격리 설정을 저장하는 중입니다. 해당 작업이 완료될 때까지 기다린 다음 다시 복원하세요.</value>
+  </data>
+  <data name="MainWorkspaceBusyTryAgain" xml:space="preserve">
+    <value>이 작업 공간이 이미 이 창에서 열리고 있거나 격리 설정을 저장하는 중입니다. 해당 작업이 완료될 때까지 기다린 다음 다시 시도하세요.</value>
+  </data>
+  <data name="MainWorkspaceConnectionName" xml:space="preserve">
+    <value>작업 공간</value>
+  </data>
+  <data name="MainWorkspaceEnvironmentName" xml:space="preserve">
+    <value>작업 공간 환경</value>
+  </data>
+  <data name="MainWorkspaceMissing" xml:space="preserve">
+    <value>해당 작업 공간이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="MainWorkspaceNoDescription" xml:space="preserve">
+    <value>설명 없음</value>
+  </data>
+  <data name="MainWorkspacePanelLimit" xml:space="preserve">
+    <value>{count, plural, other {작업 공간에는 패널을 최대 #개까지 포함할 수 있습니다.}}</value>
+  </data>
+  <data name="MainWorkspacePositionUnavailable" xml:space="preserve">
+    <value>작업 공간 {position, number}번째 위치를 사용할 수 없습니다.</value>
+  </data>
+  <data name="MainWorkspaceSettingsChangedWhileOpening" xml:space="preserve">
+    <value>작업 공간을 여는 동안 작업 공간 설정이 변경되었습니다. 다시 열어 보세요.</value>
+  </data>
+  <data name="MainWorkspacesMenuName" xml:space="preserve">
+    <value>작업 공간</value>
+  </data>
+  <data name="MainWslDistributionDetail" xml:space="preserve">
+    <value>배포판 {distribution}</value>
+  </data>
+  <data name="MarkdownCopyLink" xml:space="preserve">
+    <value>링크 복사</value>
+  </data>
+  <data name="MarkdownOpenLink" xml:space="preserve">
+    <value>링크 열기</value>
+  </data>
+  <data name="McpBindingEnvironment" xml:space="preserve">
+    <value>환경 변수</value>
+  </data>
+  <data name="McpBindingHttpHeader" xml:space="preserve">
+    <value>HTTP 헤더</value>
+  </data>
+  <data name="McpTestButton" xml:space="preserve">
+    <value>테스트</value>
+  </data>
+  <data name="McpTestingButton" xml:space="preserve">
+    <value>테스트 중…</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>로컬 stdio</value>
+  </data>
+  <data name="McpTransportStreamableHttp" xml:space="preserve">
+    <value>Streamable HTTP</value>
+  </data>
+  <data name="NeedsAttentionCount" xml:space="preserve">
+    <value>{count, plural, other {{name}, 확인 필요 #건}}</value>
+  </data>
+  <data name="OpenFolderAsFilesDescription" xml:space="preserve">
+    <value>이 폴더 탐색</value>
+  </data>
+  <data name="OpenFolderAsListName" xml:space="preserve">
+    <value>폴더를 다음으로 열기</value>
+  </data>
+  <data name="OpenFolderAsNamedTitle" xml:space="preserve">
+    <value>“{name}” 열기 방식 선택</value>
+  </data>
+  <data name="OpenFolderAsNotRepository" xml:space="preserve">
+    <value>Git 저장소가 아님</value>
+  </data>
+  <data name="OpenFolderAsRepositoryAt" xml:space="preserve">
+    <value>{path}의 저장소</value>
+  </data>
+  <data name="OpenFolderAsTerminalDescription" xml:space="preserve">
+    <value>이 폴더의 셸</value>
+  </data>
+  <data name="OpenFolderAsTitle" xml:space="preserve">
+    <value>폴더 열기 방식 선택</value>
+  </data>
+  <data name="OpenFolderCreateWorkspace" xml:space="preserve">
+    <value>폴더를 열기 전에 작업 공간을 만드세요.</value>
+  </data>
+  <data name="OpenFolderMissing" xml:space="preserve">
+    <value>{path}에 폴더가 없습니다.</value>
+  </data>
+  <data name="OpenFolderNoWorkspace" xml:space="preserve">
+    <value>폴더를 열기 전에 작업 공간을 여세요.</value>
+  </data>
+  <data name="OpenFolderNotRepository" xml:space="preserve">
+    <value>{path}은(는) Git 저장소 안에 있지 않습니다.</value>
+  </data>
+  <data name="PaletteCloseName" xml:space="preserve">
+    <value>명령 팔레트 닫기</value>
+  </data>
+  <data name="PaletteDimmedResultsHint" xml:space="preserve">
+    <value>흐리게 표시된 결과는 지금 사용할 수 없습니다.</value>
+  </data>
+  <data name="PaletteKeyHint" xml:space="preserve">
+    <value>{choose} 선택 · {open} 열기 · {close} 닫기</value>
+  </data>
+  <data name="PaletteListName" xml:space="preserve">
+    <value>명령 및 실행 대상</value>
+  </data>
+  <data name="PaletteNoMatch" xml:space="preserve">
+    <value>“{query}”에 일치하는 명령이나 실행 대상이 없습니다.</value>
+  </data>
+  <data name="PaletteNoResults" xml:space="preserve">
+    <value>결과 없음</value>
+  </data>
+  <data name="PaletteNoResultsName" xml:space="preserve">
+    <value>런처 검색 결과 없음</value>
+  </data>
+  <data name="PaletteNoTargets" xml:space="preserve">
+    <value>사용 가능한 명령이나 저장된 실행 대상이 없습니다.</value>
+  </data>
+  <data name="PaletteSearchName" xml:space="preserve">
+    <value>명령 및 실행 대상 검색</value>
+  </data>
+  <data name="PaletteSearchWatermark" xml:space="preserve">
+    <value>명령, 연결, 화면, 작업 공간 및 세션 검색</value>
+  </data>
+  <data name="PanelCloseName" xml:space="preserve">
+    <value>패널 닫기</value>
+  </data>
+  <data name="PanelCollapseMenuItem" xml:space="preserve">
+    <value>패널 접기</value>
+  </data>
+  <data name="PanelCollapseName" xml:space="preserve">
+    <value>이 패널 접기</value>
+  </data>
+  <data name="PanelCollapseTooltip" xml:space="preserve">
+    <value>패널 접기</value>
+  </data>
+  <data name="PanelDockBackMenuItem" xml:space="preserve">
+    <value>작업 공간으로 되돌리기</value>
+  </data>
+  <data name="PanelDockBackName" xml:space="preserve">
+    <value>이 패널을 작업 공간으로 되돌리기</value>
+  </data>
+  <data name="PanelDockBackTooltip" xml:space="preserve">
+    <value>작업 공간으로 되돌리기</value>
+  </data>
+  <data name="PanelDockHandleName" xml:space="preserve">
+    <value>패널 재정렬</value>
+  </data>
+  <data name="PanelDockHandleTooltip" xml:space="preserve">
+    <value>드래그하여 재정렬</value>
+  </data>
+  <data name="PanelExpandMenuItem" xml:space="preserve">
+    <value>패널 펼치기</value>
+  </data>
+  <data name="PanelExpandName" xml:space="preserve">
+    <value>이 패널 펼치기</value>
+  </data>
+  <data name="PanelMoreActions" xml:space="preserve">
+    <value>패널 추가 작업</value>
+  </data>
+  <data name="PanelMoveChangedMeanwhile" xml:space="preserve">
+    <value>패널을 이동하기 전에 작업 공간이 변경되었습니다. 다시 드래그해 보세요.</value>
+  </data>
+  <data name="PanelMoveToTabFailed" xml:space="preserve">
+    <value>패널을 해당 탭으로 이동할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="PanelPopOutMenuItem" xml:space="preserve">
+    <value>별도 창으로 이동</value>
+  </data>
+  <data name="PanelPopOutName" xml:space="preserve">
+    <value>이 패널을 별도 창으로 이동</value>
+  </data>
+  <data name="PanelPopOutTooltip" xml:space="preserve">
+    <value>별도 창으로 이동</value>
+  </data>
+  <data name="PanelResizeName" xml:space="preserve">
+    <value>이 패널 크기 조정</value>
+  </data>
+  <data name="PanelRestoreAllMenuItem" xml:space="preserve">
+    <value>모든 패널 복원</value>
+  </data>
+  <data name="PanelRestoreAllName" xml:space="preserve">
+    <value>모든 패널 복원</value>
+  </data>
+  <data name="PanelSplitHorizontalMenuItem" xml:space="preserve">
+    <value>좌우로 분할</value>
+  </data>
+  <data name="PanelSplitHorizontalName" xml:space="preserve">
+    <value>이 패널을 좌우로 분할</value>
+  </data>
+  <data name="PanelSplitHorizontalTooltip" xml:space="preserve">
+    <value>좌우 분할</value>
+  </data>
+  <data name="PanelSplitVerticalMenuItem" xml:space="preserve">
+    <value>상하로 분할</value>
+  </data>
+  <data name="PanelSplitVerticalName" xml:space="preserve">
+    <value>이 패널을 상하로 분할</value>
+  </data>
+  <data name="PanelSplitVerticalTooltip" xml:space="preserve">
+    <value>상하 분할</value>
+  </data>
+  <data name="PanelTypeBrowser" xml:space="preserve">
+    <value>브라우저</value>
+  </data>
+  <data name="PanelTypeBrowserDescription" xml:space="preserve">
+    <value>작업 옆 패널에서 웹 페이지 보기</value>
+  </data>
+  <data name="PanelTypeDatabase" xml:space="preserve">
+    <value>데이터베이스</value>
+  </data>
+  <data name="PanelTypeDatabaseDescription" xml:space="preserve">
+    <value>SQLite, PostgreSQL 또는 MySQL 쿼리</value>
+  </data>
+  <data name="PanelTypeDockerDescription" xml:space="preserve">
+    <value>컨테이너, 이미지, 볼륨 및 네트워크</value>
+  </data>
+  <data name="PanelTypeFiles" xml:space="preserve">
+    <value>파일</value>
+  </data>
+  <data name="PanelTypeFilesDescription" xml:space="preserve">
+    <value>이 컴퓨터 또는 저장된 연결의 파일 탐색</value>
+  </data>
+  <data name="PanelTypeGitDescription" xml:space="preserve">
+    <value>스테이징, 커밋 및 기록 탐색</value>
+  </data>
+  <data name="PanelTypeKubernetesDescription" xml:space="preserve">
+    <value>클러스터 리소스, 매니페스트 및 Pod 로그</value>
+  </data>
+  <data name="PanelTypeProcesses" xml:space="preserve">
+    <value>프로세스</value>
+  </data>
+  <data name="PanelTypeProcessesDescription" xml:space="preserve">
+    <value>이 컴퓨터에서 실행 중인 프로세스 모니터링</value>
+  </data>
+  <data name="PanelTypeStatistics" xml:space="preserve">
+    <value>통계</value>
+  </data>
+  <data name="PanelTypeStatisticsDescription" xml:space="preserve">
+    <value>실시간 CPU, 메모리, 디스크 및 네트워크 사용량</value>
+  </data>
+  <data name="PanelTypeTerminal" xml:space="preserve">
+    <value>터미널</value>
+  </data>
+  <data name="PanelTypeTerminalDescription" xml:space="preserve">
+    <value>이 컴퓨터의 기본 셸</value>
+  </data>
+  <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
+    <value>이 패널에 읽지 않은 알림이 있습니다</value>
+  </data>
+  <data name="PathFieldChooseFileName" xml:space="preserve">
+    <value>파일 선택</value>
+  </data>
+  <data name="PathFieldChooseFolderName" xml:space="preserve">
+    <value>폴더 선택</value>
+  </data>
+  <data name="PathFieldChooseNamed" xml:space="preserve">
+    <value>{name} 선택</value>
+  </data>
+  <data name="PathFieldFilePickerTitle" xml:space="preserve">
+    <value>파일 선택</value>
+  </data>
+  <data name="PathFieldFolderPickerTitle" xml:space="preserve">
+    <value>폴더 선택</value>
+  </data>
+  <data name="PlaceholderPanelCloseName" xml:space="preserve">
+    <value>새 패널 닫기</value>
+  </data>
+  <data name="PlaceholderPanelName" xml:space="preserve">
+    <value>새 패널</value>
+  </data>
+  <data name="PortRequirement" xml:space="preserve">
+    <value>포트는 1에서 65535 사이의 숫자여야 합니다.</value>
+  </data>
+  <data name="RecentSessionGone" xml:space="preserve">
+    <value>해당 최근 세션을 더 이상 사용할 수 없습니다.</value>
+  </data>
+  <data name="RecoveryAlreadyRemoved" xml:space="preserve">
+    <value>{subject, select, run {저장된 복구 항목이} other {저장된 복구 데이터가}} 이미 제거되었습니다.</value>
+  </data>
+  <data name="RecoveryClearAllButton" xml:space="preserve">
+    <value>모두 지우기…</value>
+  </data>
+  <data name="RecoveryClearAllName" xml:space="preserve">
+    <value>이전 충돌 복구 데이터 모두 지우기</value>
+  </data>
+  <data name="RecoveryClearFailed" xml:space="preserve">
+    <value>Asura에서 {subject, select, run {저장된 복구 항목을} other {저장된 복구 데이터를}} 지우지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton" xml:space="preserve">
+    <value>지우기…</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton2" xml:space="preserve">
+    <value>스냅샷 지우기</value>
+  </data>
+  <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
+    <value>{count, plural, other {이전 실행의 스냅샷 #개가 영구적으로 삭제됩니다.}}</value>
+  </data>
+  <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
+    <value>이 복구 스냅샷을 지우시겠습니까?</value>
+  </data>
+  <data name="RecoveryClearedReloadFailed" xml:space="preserve">
+    <value>{status} Asura에서 남은 복구 데이터의 세부 정보를 불러오지 못했습니다. 새로고침하여 다시 시도하세요.</value>
+  </data>
+  <data name="RecoveryClearedReloading" xml:space="preserve">
+    <value>{status} 남은 복구 메타데이터를 불러오는 중…</value>
+  </data>
+  <data name="RecoveryClearing" xml:space="preserve">
+    <value>{subject, select, run {저장된 복구 항목을} other {저장된 복구 데이터를}} 지우는 중…</value>
+  </data>
+  <data name="RecoveryDescription" xml:space="preserve">
+    <value>이전 실행의 복구 스냅샷을 검토합니다.</value>
+  </data>
+  <data name="RecoveryEmptyBody" xml:space="preserve">
+    <value>현재 실행의 스냅샷은 보호되므로 목록에 표시되지 않습니다.</value>
+  </data>
+  <data name="RecoveryEmptyHeading" xml:space="preserve">
+    <value>이전 실행의 스냅샷 없음</value>
+  </data>
+  <data name="RecoveryFootnote" xml:space="preserve">
+    <value>Asura는 충돌 후 작업을 다시 열 수 있도록 이 데이터를 보관합니다. 현재 실행의 스냅샷은 표시되지 않습니다.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>충돌 복구 데이터</value>
+  </data>
+  <data name="RecoveryInventory" xml:space="preserve">
+    <value>이전 실행 {runs, plural, other {#회}}의 스냅샷 {snapshots, plural, other {#개}}.</value>
+  </data>
+  <data name="RecoveryInventoryPartial" xml:space="preserve">
+    <value>가장 최근 이전 실행 {runs, plural, other {#회}}의 스냅샷 {snapshots, plural, other {#개}}를 표시합니다. 더 오래된 복구 실행도 저장되어 있습니다.</value>
+  </data>
+  <data name="RecoveryLoadFailed" xml:space="preserve">
+    <value>Asura에서 충돌 복구 데이터의 세부 정보를 불러오지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="RecoveryLoadFailedBody" xml:space="preserve">
+    <value>제거된 항목이 없습니다. 새로고침을 클릭하여 다시 시도하세요.</value>
+  </data>
+  <data name="RecoveryLoadFailedHeading" xml:space="preserve">
+    <value>복구 스냅샷을 불러올 수 없음</value>
+  </data>
+  <data name="RecoveryLoadingBody" xml:space="preserve">
+    <value>이전 스냅샷을 불러오는 동안 현재 실행의 스냅샷은 계속 보호됩니다.</value>
+  </data>
+  <data name="RecoveryLoadingHeading" xml:space="preserve">
+    <value>복구 스냅샷을 불러오는 중…</value>
+  </data>
+  <data name="RecoveryLoadingMetadata" xml:space="preserve">
+    <value>저장된 복구 메타데이터를 불러오는 중…</value>
+  </data>
+  <data name="RecoveryMetadataUnavailable" xml:space="preserve">
+    <value>충돌 복구 메타데이터를 사용할 수 없습니다. 복구 데이터는 변경되지 않았습니다.</value>
+  </data>
+  <data name="RecoveryNoData" xml:space="preserve">
+    <value>이전 실행에서 저장된 충돌 복구 데이터가 없습니다.</value>
+  </data>
+  <data name="RecoveryOperationCanceled" xml:space="preserve">
+    <value>복구 데이터 작업이 취소되었습니다.</value>
+  </data>
+  <data name="RecoveryRefreshName" xml:space="preserve">
+    <value>충돌 복구 데이터 새로고침</value>
+  </data>
+  <data name="RecoveryRunClearName" xml:space="preserve">
+    <value>저장된 복구 {number} 지우기</value>
+  </data>
+  <data name="RecoveryRunLastSaved" xml:space="preserve">
+    <value>마지막 저장: {date}</value>
+  </data>
+  <data name="RecoveryRunTitle" xml:space="preserve">
+    <value>저장된 복구 {number}</value>
+  </data>
+  <data name="RecoveryStatusName" xml:space="preserve">
+    <value>충돌 복구 데이터 상태: {status}</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>직접 연결</value>
+  </data>
+  <data name="RouteKindMissing" xml:space="preserve">
+    <value>누락됨</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>프록시</value>
+  </data>
+  <data name="RouteMissingDetail" xml:space="preserve">
+    <value>저장하기 전에 사용할 수 없는 이 경로를 제거하세요.</value>
+  </data>
+  <data name="RouteMissingName" xml:space="preserve">
+    <value>누락된 경로 ({id})</value>
+  </data>
+  <data name="RouteOpenVpnSummary" xml:space="preserve">
+    <value>{store}의 OpenVPN 프로필</value>
+  </data>
+  <data name="RouteRemoveMissingFirst" xml:space="preserve">
+    <value>누락된 경로를 제거한 다음, 저장하기 전에 사용 가능한 경로를 선택하세요.</value>
+  </data>
+  <data name="RouteSummaryDirect" xml:space="preserve">
+    <value>트래픽이 직접 연결됩니다.</value>
+  </data>
+  <data name="RouteSummaryUses" xml:space="preserve">
+    <value>트래픽이 {name}을(를) 사용합니다.</value>
+  </data>
+  <data name="RouteTailscaleSummary" xml:space="preserve">
+    <value>출구 노드 {node}</value>
+  </data>
+  <data name="RouteWireGuardSummary" xml:space="preserve">
+    <value>{store}의 WireGuard 구성</value>
+  </data>
+  <data name="RunningInQuickTerminal" xml:space="preserve">
+    <value> (퀵 터미널)</value>
+  </data>
+  <data name="RunningInWindows" xml:space="preserve">
+    <value>{count, plural, other { (창 #개)}}</value>
+  </data>
+  <data name="RunningInWindowsAndQuickTerminal" xml:space="preserve">
+    <value>{count, plural, other { (창 #개 및 퀵 터미널)}}</value>
+  </data>
+  <data name="SaveChangesInvalidDetail" xml:space="preserve">
+    <value>이 변경 사항을 아직 저장할 수 없습니다: {problems}</value>
+  </data>
+  <data name="SaveChangesLostDetail" xml:space="preserve">
+    <value>변경 사항을 저장하지 않으면 손실됩니다.</value>
+  </data>
+  <data name="SaveFailureNoPermission" xml:space="preserve">
+    <value>Asura에 해당 위치에 저장할 권한이 없습니다. 다른 폴더를 선택하세요.</value>
+  </data>
+  <data name="SaveFailureUnsupportedLocation" xml:space="preserve">
+    <value>Asura에서 해당 위치에 저장할 수 없습니다. 이 컴퓨터의 폴더를 선택하세요.</value>
+  </data>
+  <data name="SaveFailureWriteFailed" xml:space="preserve">
+    <value>파일을 쓸 수 없습니다. 디스크에 여유 공간이 있는지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="SearchFieldClearName" xml:space="preserve">
+    <value>검색 지우기</value>
+  </data>
+  <data name="SessionCloseFailed" xml:space="preserve">
+    <value>세션을 닫지 못해 아직 열려 있습니다. 다시 닫아 보세요.</value>
+  </data>
+  <data name="SessionCloseNeedsConfirmation" xml:space="preserve">
+    <value>세션에서 아직 작업이 실행 중이므로 닫히지 않았습니다. 확인하려면 다시 닫으세요.</value>
+  </data>
+  <data name="SessionsStillRunning" xml:space="preserve">
+    <value>{count, plural, other {아직 실행 중인 세션이 #개 있습니다{place}.}}</value>
+  </data>
+  <data name="ShortcutsDiscardOnClose" xml:space="preserve">
+    <value>{closing, select, quit {Asura를 종료하면} other {이 창을 닫으면}} 저장되지 않은 단축키, 접두사 및 충돌 해결 내용이 손실됩니다.</value>
+  </data>
+  <data name="ShortcutsDiscardTitle" xml:space="preserve">
+    <value>키보드 단축키 변경 사항을 버리시겠습니까?</value>
+  </data>
+  <data name="SingleInstanceActivationCanceled" xml:space="preserve">
+    <value>애플리케이션 활성화가 취소되었습니다.</value>
+  </data>
+  <data name="SingleInstanceActivationUnavailable" xml:space="preserve">
+    <value>다른 Asura 프로세스가 아직 프로필을 연 상태로 응답하지 않습니다. 활성 상태 보기에서 종료한 후 다시 시도하세요.</value>
+  </data>
+  <data name="SingleInstanceProfileUnavailable" xml:space="preserve">
+    <value>Asura에서 프로필이 저장된 폴더를 열 수 없습니다. 디스크를 사용할 수 있는지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="SliderRangeHelp" xml:space="preserve">
+    <value>{start}에서 {end}까지</value>
+  </data>
+  <data name="StartupAuditTrailUnavailable" xml:space="preserve">
+    <value>로컬 에이전트 감사 추적을 사용할 수 없거나 유효하지 않습니다.</value>
+  </data>
+  <data name="StartupCatalogUnavailable" xml:space="preserve">
+    <value>저장된 연결 및 작업 영역을 사용할 수 없습니다({code}).</value>
+  </data>
+  <data name="StartupChooseRecoveryTitle" xml:space="preserve">
+    <value>복구할 작업 영역 선택</value>
+  </data>
+  <data name="StartupLocalDataUnavailable" xml:space="preserve">
+    <value>로컬 애플리케이션 데이터를 사용할 수 없습니다({code}).</value>
+  </data>
+  <data name="StartupLocalVaultUnreadable" xml:space="preserve">
+    <value>Asura에서 이 로컬 보관함을 읽을 수 없습니다. 프로필 파일을 확인하거나 백업에서 복원한 후 Asura를 다시 여세요.</value>
+  </data>
+  <data name="StartupOpenFolderFailed" xml:space="preserve">
+    <value>폴더를 열기 위해 Asura를 시작할 수 없습니다.</value>
+  </data>
+  <data name="StartupOpenRecoveryAutomationName" xml:space="preserve">
+    <value>별도의 복구 작업 영역 열기</value>
+  </data>
+  <data name="StartupOpenRecoveryButton" xml:space="preserve">
+    <value>복구 작업 영역 열기</value>
+  </data>
+  <data name="StartupProfileFailedTitle" xml:space="preserve">
+    <value>Asura에서 이 프로필을 열 수 없습니다</value>
+  </data>
+  <data name="StartupProfileKeptDetail" xml:space="preserve">
+    <value>저장된 프로필은 유지됩니다. 다시 시도하거나 별도의 복구 작업 영역을 사용할 수 있습니다. 복구 작업 영역에서 수행한 작업은 별도로 저장됩니다.</value>
+  </data>
+  <data name="StartupQuitAutomationName" xml:space="preserve">
+    <value>Asura 종료</value>
+  </data>
+  <data name="StartupRecoverTitle" xml:space="preserve">
+    <value>Asura 복구가 필요합니다</value>
+  </data>
+  <data name="StartupRecoveryLaunchFailed" xml:space="preserve">
+    <value>Asura에서 새 창을 시작할 수 없습니다. 사용 가능한 디스크 공간과 앱 접근 권한을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="StartupRecoveryWindowQualifier" xml:space="preserve">
+    <value>복구 작업 영역</value>
+  </data>
+  <data name="StartupSavedDataFailed" xml:space="preserve">
+    <value>저장된 데이터를 열 수 없습니다. 프로필은 유지됩니다. 다시 시도하거나 별도의 복구 작업 영역을 사용하세요.</value>
+  </data>
+  <data name="StartupSelectedWorkspaceFailedDetail" xml:space="preserve">
+    <value>선택한 작업 영역을 열 수 없습니다. 저장된 데이터는 유지됩니다.</value>
+  </data>
+  <data name="StartupTryAgainAutomationName" xml:space="preserve">
+    <value>저장된 프로필 다시 열기 시도</value>
+  </data>
+  <data name="StartupWorkspaceFailed" xml:space="preserve">
+    <value>작업 영역을 열 수 없습니다. 다시 시도하거나 별도의 복구 작업 영역을 사용하세요.</value>
+  </data>
+  <data name="StartupWorkspaceHasSavedData" xml:space="preserve">
+    <value>이 작업 영역에는 이미 저장된 데이터가 있습니다. 원래 비밀 저장소 또는 로컬 보관함 헤더를 복원한 후 Asura를 다시 여세요.</value>
+  </data>
+  <data name="StartupWorkspaceStoppedDetail" xml:space="preserve">
+    <value>작업 영역이 예기치 않게 중지되었습니다. 저장된 프로필은 유지됩니다.</value>
+  </data>
+  <data name="StateConflict" xml:space="preserve">
+    <value>충돌</value>
+  </data>
+  <data name="StateDestructive" xml:space="preserve">
+    <value>파괴적 작업</value>
+  </data>
+  <data name="StateEmpty" xml:space="preserve">
+    <value>비어 있음</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>실패</value>
+  </data>
+  <data name="StateNoResults" xml:space="preserve">
+    <value>결과 없음</value>
+  </data>
+  <data name="StateOffline" xml:space="preserve">
+    <value>오프라인</value>
+  </data>
+  <data name="StatePartial" xml:space="preserve">
+    <value>부분 완료</value>
+  </data>
+  <data name="StatePermissionRequired" xml:space="preserve">
+    <value>권한 필요</value>
+  </data>
+  <data name="StateRetry" xml:space="preserve">
+    <value>다시 시도 가능</value>
+  </data>
+  <data name="StateStale" xml:space="preserve">
+    <value>최신이 아님</value>
+  </data>
+  <data name="StateUnsupported" xml:space="preserve">
+    <value>지원되지 않음</value>
+  </data>
+  <data name="SwatchPickerOtherColorGenericName" xml:space="preserve">
+    <value>다른 색상 선택</value>
+  </data>
+  <data name="SwatchPickerOtherColorTooltip" xml:space="preserve">
+    <value>다른 색상</value>
+  </data>
+  <data name="SwatchPickerOtherWorkspaceColorName" xml:space="preserve">
+    <value>다른 작업 영역 색상 선택</value>
+  </data>
+  <data name="SwatchPickerSampleColorGenericName" xml:space="preserve">
+    <value>화면에서 색상 추출</value>
+  </data>
+  <data name="SwatchPickerSampleColorTooltip" xml:space="preserve">
+    <value>화면에서 색상 추출</value>
+  </data>
+  <data name="SwatchPickerSampleWorkspaceColorName" xml:space="preserve">
+    <value>화면에서 작업 영역 색상 추출</value>
+  </data>
+  <data name="TabButtonHelp" xml:space="preserve">
+    <value>드래그하여 순서를 바꾸거나 가운데 클릭으로 닫을 수 있습니다. 컨텍스트 메뉴를 열어 탭 이름 변경, 아이콘 변경, 이동 또는 닫기를 실행하세요.</value>
+  </data>
+  <data name="TabCloseButtonHelp" xml:space="preserve">
+    <value>이 탭을 닫습니다. 실행 중인 세션이 있는 탭은 먼저 확인을 요청합니다.</value>
+  </data>
+  <data name="TabCloseName" xml:space="preserve">
+    <value>{title} 닫기</value>
+  </data>
+  <data name="TabDragGhostAction" xml:space="preserve">
+    <value>탭 이동</value>
+  </data>
+  <data name="TabIconNeedsTabBar" xml:space="preserve">
+    <value>탭 아이콘을 변경하려면 탭 막대를 표시하세요.</value>
+  </data>
+  <data name="TabIconTooltip" xml:space="preserve">
+    <value>아이콘을 변경하려면 두 번 클릭하세요</value>
+  </data>
+  <data name="TabMenuChangeIcon" xml:space="preserve">
+    <value>아이콘 변경…</value>
+  </data>
+  <data name="TabMenuClose" xml:space="preserve">
+    <value>탭 닫기</value>
+  </data>
+  <data name="TabMenuCloseOthers" xml:space="preserve">
+    <value>다른 탭 닫기</value>
+  </data>
+  <data name="TabMenuLastTabHint" xml:space="preserve">
+    <value>작업 영역의 마지막 탭은 유지됩니다</value>
+  </data>
+  <data name="TabMenuLastTabTooltip" xml:space="preserve">
+    <value>작업 영역의 마지막 탭은 유지됩니다</value>
+  </data>
+  <data name="TabMenuMoveToNewWindow" xml:space="preserve">
+    <value>새 창으로 이동</value>
+  </data>
+  <data name="TabMenuMoveToWorkspace" xml:space="preserve">
+    <value>작업 영역으로 이동</value>
+  </data>
+  <data name="TabMenuNoOtherWorkspaces" xml:space="preserve">
+    <value>열려 있는 다른 작업 영역 없음</value>
+  </data>
+  <data name="TabMenuRename" xml:space="preserve">
+    <value>탭 이름 변경…</value>
+  </data>
+  <data name="TabMoveFailed" xml:space="preserve">
+    <value>탭을 해당 위치로 이동하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="TabMoveToNewWindowFailed" xml:space="preserve">
+    <value>Asura에서 탭을 새 창으로 이동하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="TabNameEditorName" xml:space="preserve">
+    <value>탭 이름</value>
+  </data>
+  <data name="TabStripOpenTabsName" xml:space="preserve">
+    <value>열린 탭</value>
+  </data>
+  <data name="TabStripShowAllTabs" xml:space="preserve">
+    <value>모든 탭 표시</value>
+  </data>
+  <data name="TabStripTabsName" xml:space="preserve">
+    <value>탭</value>
+  </data>
+  <data name="TerminalTranslucencyEnabled" xml:space="preserve">
+    <value>배경 불투명도에 따라 창 재질이 터미널을 통해 비쳐 보이도록 합니다.</value>
+  </data>
+  <data name="TerminalTranslucencyHighContrast" xml:space="preserve">
+    <value>대비 증가가 켜져 있는 동안에는 사용할 수 없습니다.</value>
+  </data>
+  <data name="TerminalTranslucencyNotRequested" xml:space="preserve">
+    <value>창 반투명 효과가 꺼져 있는 동안에는 사용할 수 없습니다.</value>
+  </data>
+  <data name="TerminalTranslucencyReducedTransparency" xml:space="preserve">
+    <value>투명도 줄이기가 켜져 있는 동안에는 사용할 수 없습니다.</value>
+  </data>
+  <data name="TerminalTranslucencyUnsupported" xml:space="preserve">
+    <value>이 시스템은 창 반투명 효과를 지원하지 않으므로 사용할 수 없습니다.</value>
+  </data>
+  <data name="WorkspaceCardAgentActive" xml:space="preserve">
+    <value>이 작업 영역에서 AI 에이전트 활성 상태</value>
+  </data>
+  <data name="WorkspaceCardIsolationEnabled" xml:space="preserve">
+    <value>작업 영역 격리 사용됨</value>
+  </data>
+  <data name="WorkspaceCardOpenName" xml:space="preserve">
+    <value>이 작업 영역 열기</value>
+  </data>
+  <data name="WorkspaceCardSaveLayout" xml:space="preserve">
+    <value>작업 영역 레이아웃 저장</value>
+  </data>
+  <data name="WorkspaceCardTerminateName" xml:space="preserve">
+    <value>이 작업 영역 종료</value>
+  </data>
+  <data name="WorkspaceCardTerminateTooltip" xml:space="preserve">
+    <value>이 작업 영역과 그 안에서 실행 중인 모든 항목을 종료합니다</value>
+  </data>
+  <data name="WorkspaceDiscardChangesMessage" xml:space="preserve">
+    <value>저장되지 않은 작업 영역 순서, 탭, 패널 및 시작 설정이 손실됩니다.</value>
+  </data>
+  <data name="WorkspaceDiscardChangesTitle" xml:space="preserve">
+    <value>작업 영역 변경 사항을 버리시겠습니까?</value>
+  </data>
+  <data name="WorkspaceDiscardInvalidChanges" xml:space="preserve">
+    <value>이 변경 사항을 아직 저장할 수 없으며, 작업 영역을 전환하면 손실됩니다.
+
+{problems}</value>
+  </data>
+  <data name="WorkspaceDiscardOnClose" xml:space="preserve">
+    <value>{closing, select, quit {Asura를 종료하면} other {이 창을 닫으면}} 저장되지 않은 작업 영역 순서, 탭, 패널 및 시작 설정이 손실됩니다.</value>
+  </data>
+  <data name="WorkspaceIsolationChangeCanceled" xml:space="preserve">
+    <value>작업 영역 격리 변경이 취소되었습니다.</value>
+  </data>
+  <data name="WorkspaceSaveBeforeRecreate" xml:space="preserve">
+    <value>환경을 다시 생성하기 전에 작업 영역 변경 사항을 저장하세요.</value>
+  </data>
+  <data name="WorkspaceStartCancelName" xml:space="preserve">
+    <value>작업 영역 시작 취소</value>
+  </data>
+</root>

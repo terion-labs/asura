@@ -1,0 +1,2934 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutAboutAsuraTitle" xml:space="preserve">
+    <value>Asura について</value>
+  </data>
+  <data name="AboutAcknowledgmentsButton" xml:space="preserve">
+    <value>謝辞…</value>
+  </data>
+  <data name="AboutAcknowledgmentsMissing" xml:space="preserve">
+    <value>謝辞ファイルが見つかりませんでした。復元するには Asura を再インストールしてください。</value>
+  </data>
+  <data name="AboutAcknowledgmentsNoApp" xml:space="preserve">
+    <value>謝辞ファイルを開くアプリが見つかりませんでした。</value>
+  </data>
+  <data name="AboutApplicationUpdateStatusAccessibleName" xml:space="preserve">
+    <value>アプリケーションのアップデート状態</value>
+  </data>
+  <data name="AboutBundledText" xml:space="preserve">
+    <value>同梱</value>
+  </data>
+  <data name="AboutChannelDevelopment" xml:space="preserve">
+    <value>開発ビルド</value>
+  </data>
+  <data name="AboutChannelGitHub" xml:space="preserve">
+    <value>直接 · GitHub · {channel}</value>
+  </data>
+  <data name="AboutChannelLinuxPackageManager" xml:space="preserve">
+    <value>Linux パッケージマネージャー</value>
+  </data>
+  <data name="AboutChannelMacAppStore" xml:space="preserve">
+    <value>Mac App Store</value>
+  </data>
+  <data name="AboutChannelMicrosoftStore" xml:space="preserve">
+    <value>Microsoft Store</value>
+  </data>
+  <data name="AboutCheckApplicationUpdatesAccessibleName" xml:space="preserve">
+    <value>アプリケーションのアップデートを確認</value>
+  </data>
+  <data name="AboutCheckUpdatesButton" xml:space="preserve">
+    <value>アップデートを確認</value>
+  </data>
+  <data name="AboutDownloadApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>アプリケーションのアップデートをダウンロード</value>
+  </data>
+  <data name="AboutDownloadUpdateButton" xml:space="preserve">
+    <value>アップデートをダウンロード</value>
+  </data>
+  <data name="AboutOpenSourceComponentsHeading" xml:space="preserve">
+    <value>オープンソースコンポーネント</value>
+  </data>
+  <data name="AboutPreparingUpdateRestartAccessibleName" xml:space="preserve">
+    <value>アップデートの再起動を準備中</value>
+  </data>
+  <data name="AboutRestartApplyApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>再起動してアプリケーションのアップデートを適用</value>
+  </data>
+  <data name="AboutRestartUpdateButton" xml:space="preserve">
+    <value>再起動してアップデート</value>
+  </data>
+  <data name="AboutUpToDate" xml:space="preserve">
+    <value>Asura は最新です。</value>
+  </data>
+  <data name="AboutUpdateApplyFailed" xml:space="preserve">
+    <value>アップデートを完了するための再起動ができなかったため、適用されませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="AboutUpdateAvailable" xml:space="preserve">
+    <value>バージョン {version} が利用可能です。</value>
+  </data>
+  <data name="AboutUpdateCheckFailed" xml:space="preserve">
+    <value>アップデートの確認に失敗しました。接続を確認して、もう一度お試しください。</value>
+  </data>
+  <data name="AboutUpdateChecking" xml:space="preserve">
+    <value>アップデートを確認中…</value>
+  </data>
+  <data name="AboutUpdateDownloadFailed" xml:space="preserve">
+    <value>アップデートをダウンロードできませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="AboutUpdateDownloadProgressAccessibleName" xml:space="preserve">
+    <value>アップデートのダウンロード進行状況</value>
+  </data>
+  <data name="AboutUpdateDownloading" xml:space="preserve">
+    <value>バージョン {version} をダウンロード中 · {percent}</value>
+  </data>
+  <data name="AboutUpdateFailed" xml:space="preserve">
+    <value>Asura をアップデートできませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="AboutUpdateIdle" xml:space="preserve">
+    <value>Asura はまだアップデートを確認していません。起動直後に確認し、その後は数時間ごとに確認します。</value>
+  </data>
+  <data name="AboutUpdateManagedExternally" xml:space="preserve">
+    <value>アップデートはインストール元によって確認、ダウンロード、適用されます。</value>
+  </data>
+  <data name="AboutUpdateNotInstalledByInstaller" xml:space="preserve">
+    <value>この Asura は Asura インストーラーでインストールされていないため、自動アップデートできません。代わりに最新バージョンをダウンロードしてください。</value>
+  </data>
+  <data name="AboutUpdateNowTooltip" xml:space="preserve">
+    <value>バージョン {version} にアップデートして再起動</value>
+  </data>
+  <data name="AboutUpdatePreparingRestart" xml:space="preserve">
+    <value>再起動前にセッションを閉じてワークスペースの状態を保存しています…</value>
+  </data>
+  <data name="AboutUpdateReady" xml:space="preserve">
+    <value>バージョン {version} の準備ができました。再起動して適用してください。</value>
+  </data>
+  <data name="AboutUpdateUnavailable" xml:space="preserve">
+    <value>このビルドではアップデートを利用できません。</value>
+  </data>
+  <data name="AboutVersionUpdatesOpenSourceDescription" xml:space="preserve">
+    <value>バージョン、アップデート、および Asura に同梱されているオープンソースコンポーネントです。</value>
+  </data>
+  <data name="AiAIProvidersAccessibleName" xml:space="preserve">
+    <value>AI プロバイダー</value>
+  </data>
+  <data name="AiAPIKeyLabel" xml:space="preserve">
+    <value>API キー</value>
+  </data>
+  <data name="AiAddAIProviderAccessibleName" xml:space="preserve">
+    <value>AI プロバイダーを追加</value>
+  </data>
+  <data name="AiAddFirstAIProviderAccessibleName" xml:space="preserve">
+    <value>最初の AI プロバイダーを追加</value>
+  </data>
+  <data name="AiAddInstructionsHowAgentWatermark" xml:space="preserve">
+    <value>エージェントの動作方法に関する指示を追加…</value>
+  </data>
+  <data name="AiAddLocalRemoteMCPDescription" xml:space="preserve">
+    <value>ローカルまたはリモートの MCP サーバーを追加し、選択したツールをエージェントから利用できるようにします。</value>
+  </data>
+  <data name="AiAddMCPServerAccessibleName" xml:space="preserve">
+    <value>MCP サーバーを追加</value>
+  </data>
+  <data name="AiAddProviderBelowThenText" xml:space="preserve">
+    <value>下にプロバイダーを追加してから、ここでデフォルトのプロバイダーとモデルを選択してください。</value>
+  </data>
+  <data name="AiAddProviderButton" xml:space="preserve">
+    <value>プロバイダーを追加…</value>
+  </data>
+  <data name="AiAddProviderStartUsingDescription" xml:space="preserve">
+    <value>AI エージェントの使用を開始するにはプロバイダーを追加してください。</value>
+  </data>
+  <data name="AiAddProviderTooltip" xml:space="preserve">
+    <value>プロバイダーを追加…</value>
+  </data>
+  <data name="AiAddServerTooltip" xml:space="preserve">
+    <value>サーバーを追加…</value>
+  </data>
+  <data name="AiAgentCanReadOperateDescription" xml:space="preserve">
+    <value>システムで許可され、デスクトップアプリの権限をオンにすると、エージェントはアクセシビリティを通じて他のアプリを読み取り・操作できるようになります。</value>
+  </data>
+  <data name="AiAgentHistoryHeading" xml:space="preserve">
+    <value>エージェント履歴</value>
+  </data>
+  <data name="AiAgentHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>エージェント履歴の保持期間</value>
+  </data>
+  <data name="AiAgentHistoryStatusAccessibleName" xml:space="preserve">
+    <value>エージェント履歴の状態</value>
+  </data>
+  <data name="AiAskButton" xml:space="preserve">
+    <value>確認</value>
+  </data>
+  <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
+    <value>すべての新しいエージェントの会話に追加される基本指示です。ワークスペースまたは保存済み画面で上書きできます。</value>
+  </data>
+  <data name="AiCapabilityPermissionAccessibleName" xml:space="preserve">
+    <value>{name} の権限</value>
+  </data>
+  <data name="AiChooseAgentDefaultsConnectDescription" xml:space="preserve">
+    <value>エージェントのデフォルト設定の選択、モデルプロバイダーの接続、MCP サーバーの管理を行います。ワークスペースや保存済み画面でデフォルト設定を上書きできます。</value>
+  </data>
+  <data name="AiChooseAvailableProviderValidText" xml:space="preserve">
+    <value>利用可能なプロバイダーと有効なモデルを選択してください。両方を設定するとデフォルトとして保存されます。</value>
+  </data>
+  <data name="AiChooseCredentialBindingAboveText" xml:space="preserve">
+    <value>上で資格情報のバインディングを選択してください。</value>
+  </data>
+  <data name="AiChooseHowMuchAgentDescription" xml:space="preserve">
+    <value>保持するエージェント履歴の量を選択するか、過去の実行記録をエクスポートします。</value>
+  </data>
+  <data name="AiChooseProviderError" xml:space="preserve">
+    <value>この API キーの対象となるプロバイダーを選択してください。</value>
+  </data>
+  <data name="AiChooseProviderWatermark" xml:space="preserve">
+    <value>プロバイダーを選択</value>
+  </data>
+  <data name="AiChooseServerSettingError" xml:space="preserve">
+    <value>この資格情報を入力するサーバー設定を選択してください。</value>
+  </data>
+  <data name="AiChooseServerSettingWatermark" xml:space="preserve">
+    <value>サーバーと設定を選択</value>
+  </data>
+  <data name="AiClearHistoryButton" xml:space="preserve">
+    <value>履歴を消去</value>
+  </data>
+  <data name="AiClearMCPDiagnosticHistoryAccessibleName" xml:space="preserve">
+    <value>MCP 診断履歴を消去</value>
+  </data>
+  <data name="AiCompactionModelLabel" xml:space="preserve">
+    <value>圧縮モデル</value>
+  </data>
+  <data name="AiConnectLocalRemoteMCPText" xml:space="preserve">
+    <value>ローカルまたはリモートの MCP サーバーを接続して提供するツールを選択したり、このコンピューター上の別のエージェントに Asura のツールを使わせたりできます。</value>
+  </data>
+  <data name="AiConnectedMCPServersAccessibleName" xml:space="preserve">
+    <value>接続済みの MCP サーバー</value>
+  </data>
+  <data name="AiConnectedServersHeading" xml:space="preserve">
+    <value>接続済みサーバー</value>
+  </data>
+  <data name="AiCredentialBindingLabel" xml:space="preserve">
+    <value>資格情報のバインディング</value>
+  </data>
+  <data name="AiDefaultAIModelAccessibleName" xml:space="preserve">
+    <value>デフォルトの AI モデル</value>
+  </data>
+  <data name="AiDefaultAIProviderProfileAccessibleName" xml:space="preserve">
+    <value>デフォルトの AI プロバイダープロファイル</value>
+  </data>
+  <data name="AiDefaultAgentConfigurationHeading" xml:space="preserve">
+    <value>デフォルトのエージェント構成</value>
+  </data>
+  <data name="AiDefaultAgentSystemPromptAccessibleName" xml:space="preserve">
+    <value>デフォルトのエージェントシステムプロンプト</value>
+  </data>
+  <data name="AiDefaultAgentToolPermissionsAccessibleName" xml:space="preserve">
+    <value>デフォルトのエージェントツール権限</value>
+  </data>
+  <data name="AiDefaultEveryWorkspaceAgentDescription" xml:space="preserve">
+    <value>すべてのワークスペースのデフォルト設定です。現在のワークスペースまたは保存済み画面に独自の AI 設定がない限り、エージェントはこれを使用します。</value>
+  </data>
+  <data name="AiDefaultModelLabel" xml:space="preserve">
+    <value>デフォルトモデル</value>
+  </data>
+  <data name="AiDeleteProviderTooltip" xml:space="preserve">
+    <value>プロバイダーを削除…</value>
+  </data>
+  <data name="AiDeleteSelectedAIProviderAccessibleName" xml:space="preserve">
+    <value>選択した AI プロバイダーを削除</value>
+  </data>
+  <data name="AiDeleteSelectedMCPServerAccessibleName" xml:space="preserve">
+    <value>選択した MCP サーバーを削除</value>
+  </data>
+  <data name="AiDeleteServerTooltip" xml:space="preserve">
+    <value>サーバーを削除…</value>
+  </data>
+  <data name="AiDesktopAutomationHeading" xml:space="preserve">
+    <value>デスクトップ自動化</value>
+  </data>
+  <data name="AiEditMcpServerAccessibleName" xml:space="preserve">
+    <value>MCP サーバー {name} を編集</value>
+  </data>
+  <data name="AiEditProviderAccessibleName" xml:space="preserve">
+    <value>AI プロバイダー {name} を編集</value>
+  </data>
+  <data name="AiExpandEditOffAskHelpText" xml:space="preserve">
+    <value>展開して、各機能の「オフ」「確認」「自動」の権限を編集します。</value>
+  </data>
+  <data name="AiExportAgentHistoryAccessibleName" xml:space="preserve">
+    <value>エージェント履歴をエクスポート</value>
+  </data>
+  <data name="AiExportHistoryLabel" xml:space="preserve">
+    <value>履歴をエクスポート</value>
+  </data>
+  <data name="AiKeepHistoryLabel" xml:space="preserve">
+    <value>履歴を保持</value>
+  </data>
+  <data name="AiLongConversationsCompactAutomaticallyDescription" xml:space="preserve">
+    <value>長い会話はプロバイダーのコンテキスト上限に達する前に自動的に圧縮されます。</value>
+  </data>
+  <data name="AiMCPCredentialBindingAccessibleName" xml:space="preserve">
+    <value>MCP 資格情報のバインディング</value>
+  </data>
+  <data name="AiMCPCredentialKindAccessibleName" xml:space="preserve">
+    <value>MCP 資格情報の種類</value>
+  </data>
+  <data name="AiMCPCredentialLabelAccessibleName" xml:space="preserve">
+    <value>MCP 資格情報のラベル</value>
+  </data>
+  <data name="AiMCPCredentialValueAccessibleName" xml:space="preserve">
+    <value>MCP 資格情報の値</value>
+  </data>
+  <data name="AiMcpCredentialDescription" xml:space="preserve">
+    <value>保存済み MCP サーバーの資格情報を保存します。値は {store} に保管されます。</value>
+  </data>
+  <data name="AiMcpServerAccessibleName" xml:space="preserve">
+    <value>MCP サーバー {name}</value>
+  </data>
+  <data name="AiMcpServerStatusAccessibleName" xml:space="preserve">
+    <value>MCP サーバーの状態 · {status}</value>
+  </data>
+  <data name="AiModelProvidersSharedAllWorkspacesDescription" xml:space="preserve">
+    <value>すべてのワークスペースで共有されるモデルプロバイダーです。</value>
+  </data>
+  <data name="AiModelUsedCompactLongAccessibleName" xml:space="preserve">
+    <value>長い AI 会話の圧縮に使用するモデル</value>
+  </data>
+  <data name="AiModelUsedGenerateAIAccessibleName" xml:space="preserve">
+    <value>AI 会話のタイトル生成に使用するモデル</value>
+  </data>
+  <data name="AiNoMCPServerConfiguredHeading" xml:space="preserve">
+    <value>MCP サーバーが設定されていません</value>
+  </data>
+  <data name="AiNoProviderConfiguredHeading" xml:space="preserve">
+    <value>プロバイダーが設定されていません</value>
+  </data>
+  <data name="AiOpenSystemSettingsButton" xml:space="preserve">
+    <value>システム設定を開く…</value>
+  </data>
+  <data name="AiProviderAPIKeyHeading" xml:space="preserve">
+    <value>プロバイダーの API キー</value>
+  </data>
+  <data name="AiProviderApiKeyDescription" xml:space="preserve">
+    <value>保存済みプロバイダーの API キーを保存します。キーは {store} に保管されます。</value>
+  </data>
+  <data name="AiProviderDefaultModel" xml:space="preserve">
+    <value>デフォルトモデル: {model}</value>
+  </data>
+  <data name="AiProviderLabel" xml:space="preserve">
+    <value>プロバイダー</value>
+  </data>
+  <data name="AiProviderOrder" xml:space="preserve">
+    <value>順序 {order}</value>
+  </data>
+  <data name="AiProviderProfileLabel" xml:space="preserve">
+    <value>プロバイダープロファイル</value>
+  </data>
+  <data name="AiProvidersHeading" xml:space="preserve">
+    <value>プロバイダー</value>
+  </data>
+  <data name="AiRecordPastRunsOneFileDescription" xml:space="preserve">
+    <value>過去の実行記録を 1 つのファイルとして出力します。</value>
+  </data>
+  <data name="AiServerTokenWatermark" xml:space="preserve">
+    <value>サーバートークン</value>
+  </data>
+  <data name="AiServersAgentCanCallDescription" xml:space="preserve">
+    <value>エージェントが呼び出せるサーバーです。それぞれが提供するツール一覧から、必要なものだけを有効にしてください。</value>
+  </data>
+  <data name="AiStoreAIProviderCredentialAccessibleName" xml:space="preserve">
+    <value>AI プロバイダーの資格情報を保存</value>
+  </data>
+  <data name="AiStoreMCPCredentialHeading" xml:space="preserve">
+    <value>MCP 資格情報を保存</value>
+  </data>
+  <data name="AiSystemPromptHeading" xml:space="preserve">
+    <value>システムプロンプト</value>
+  </data>
+  <data name="AiTestMcpServerAccessibleName" xml:space="preserve">
+    <value>MCP サーバー {name} をテスト</value>
+  </data>
+  <data name="AiTheseKeepAISettingsDescription" xml:space="preserve">
+    <value>これらには独自の AI 設定があるため、ここでの変更は影響しません。</value>
+  </data>
+  <data name="AiTitleModelLabel" xml:space="preserve">
+    <value>タイトル生成モデル</value>
+  </data>
+  <data name="AiToolPermissionsMenuItem" xml:space="preserve">
+    <value>ツールの権限</value>
+  </data>
+  <data name="AiWhenConfiguredTitleGenerationDescription" xml:space="preserve">
+    <value>設定すると、最初の応答完了後にタイトル生成が 1 回実行されます。</value>
+  </data>
+  <data name="AiWorkspacesTheirOwnSettingsLabel" xml:space="preserve">
+    <value>独自の設定を持つワークスペース</value>
+  </data>
+  <data name="AppearanceAccentFollowSystem" xml:space="preserve">
+    <value>システムのアクセントに従う</value>
+  </data>
+  <data name="AppearanceAccentHeading" xml:space="preserve">
+    <value>アクセント</value>
+  </data>
+  <data name="AppearanceAccentModeAccessibleName" xml:space="preserve">
+    <value>アクセントモード</value>
+  </data>
+  <data name="AppearanceAccentSourceBrand" xml:space="preserve">
+    <value>Asura ブランドアクセント</value>
+  </data>
+  <data name="AppearanceAccentSourceCustom" xml:space="preserve">
+    <value>カスタムアクセント</value>
+  </data>
+  <data name="AppearanceAccentSourceHost" xml:space="preserve">
+    <value>ホストアクセント</value>
+  </data>
+  <data name="AppearanceAccentStatus" xml:space="preserve">
+    <value>アクセント: {source}</value>
+  </data>
+  <data name="AppearanceAccentStatusAdjusted" xml:space="preserve">
+    <value>アクセント: {source} · コントラスト調整済み</value>
+  </data>
+  <data name="AppearanceAppearanceValidationStatusAccessibleName" xml:space="preserve">
+    <value>外観の検証状態</value>
+  </data>
+  <data name="AppearanceApplicationSavesAutomatically" xml:space="preserve">
+    <value>アプリケーションの外観は自動的に保存されます。</value>
+  </data>
+  <data name="AppearanceApplicationTextSizeLabel" xml:space="preserve">
+    <value>アプリケーションの文字サイズ</value>
+  </data>
+  <data name="AppearanceAppliesOnlyWhenSourceCustomDescription" xml:space="preserve">
+    <value>ソースが「カスタム」の場合にのみ適用されます。</value>
+  </data>
+  <data name="AppearanceAsuraFollowsSystemsAppearanceDescription" xml:space="preserve">
+    <value>Asura はシステムの外観に従います。Asura に別の外観を適用したい場合のみ上書きしてください。</value>
+  </data>
+  <data name="AppearanceAsuraOrangeButton" xml:space="preserve">
+    <value>Asura オレンジ</value>
+  </data>
+  <data name="AppearanceBackgroundLabel" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityLabel" xml:space="preserve">
+    <value>背景の不透明度</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityRange" xml:space="preserve">
+    <value>背景の不透明度は {minimum}% から {maximum}% の間で指定してください。</value>
+  </data>
+  <data name="AppearanceBottomText" xml:space="preserve">
+    <value>下</value>
+  </data>
+  <data name="AppearanceColorFormatInvalid" xml:space="preserve">
+    <value>各色は #FF8800 のように 6 桁の 16 進数で入力してください。</value>
+  </data>
+  <data name="AppearanceColorModeDarkAccessibleName" xml:space="preserve">
+    <value>カラーモード: ダーク</value>
+  </data>
+  <data name="AppearanceColorModeLightAccessibleName" xml:space="preserve">
+    <value>カラーモード: ライト</value>
+  </data>
+  <data name="AppearanceColorModeSystemAccessibleName" xml:space="preserve">
+    <value>カラーモード: システム</value>
+  </data>
+  <data name="AppearanceColorsHeading" xml:space="preserve">
+    <value>カラー</value>
+  </data>
+  <data name="AppearanceCompactButton" xml:space="preserve">
+    <value>コンパクト</value>
+  </data>
+  <data name="AppearanceCompactDensityAccessibleName" xml:space="preserve">
+    <value>表示密度: コンパクト</value>
+  </data>
+  <data name="AppearanceContentGlass" xml:space="preserve">
+    <value>コンテンツはガラス</value>
+  </data>
+  <data name="AppearanceContentOpaque" xml:space="preserve">
+    <value>コンテンツは不透明</value>
+  </data>
+  <data name="AppearanceContrastAccentWarning" xml:space="preserve">
+    <value>カスタムアクセントはいずれかのカラーモードで識別しにくい可能性があります</value>
+  </data>
+  <data name="AppearanceContrastAnsiWarning" xml:space="preserve">
+    <value>{count, plural, other {ターミナル背景に対する ANSI カラー # 色のコントラスト比が 4.5:1 未満です}}</value>
+  </data>
+  <data name="AppearanceContrastCursorWarning" xml:space="preserve">
+    <value>ターミナルカーソルのコントラスト比が {ratio}:1 です（3:1 以上推奨）</value>
+  </data>
+  <data name="AppearanceContrastSelectedTextWarning" xml:space="preserve">
+    <value>選択中のターミナルテキストのコントラスト比が {ratio}:1 です（4.5:1 以上推奨）</value>
+  </data>
+  <data name="AppearanceContrastSelectionEdgeWarning" xml:space="preserve">
+    <value>ターミナル選択範囲の境界コントラスト比が {ratio}:1 です（3:1 以上推奨）</value>
+  </data>
+  <data name="AppearanceContrastTextWarning" xml:space="preserve">
+    <value>ターミナルテキストのコントラスト比が {ratio}:1 です（4.5:1 以上推奨）</value>
+  </data>
+  <data name="AppearanceContrastWarning" xml:space="preserve">
+    <value>コントラスト警告: {warnings}。</value>
+  </data>
+  <data name="AppearanceCornersUIHeading" xml:space="preserve">
+    <value>角丸と UI</value>
+  </data>
+  <data name="AppearanceCursorLabel" xml:space="preserve">
+    <value>カーソル</value>
+  </data>
+  <data name="AppearanceCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>カスタムアクセントカラー</value>
+  </data>
+  <data name="AppearanceCustomColorLabel" xml:space="preserve">
+    <value>カスタムカラー</value>
+  </data>
+  <data name="AppearanceCustomizeHowAppLooksDescription" xml:space="preserve">
+    <value>配色、アクセント、ウィンドウスタイルなど、アプリの外観をカスタマイズします。</value>
+  </data>
+  <data name="AppearanceDarkText" xml:space="preserve">
+    <value>ダーク</value>
+  </data>
+  <data name="AppearanceDensityLabel" xml:space="preserve">
+    <value>表示密度</value>
+  </data>
+  <data name="AppearanceDensityTranslucencyHasBeenTooltip" xml:space="preserve">
+    <value>表示密度または半透明の設定がこのプロファイルのデフォルトと異なります。</value>
+  </data>
+  <data name="AppearanceDiscardChangesButton" xml:space="preserve">
+    <value>変更を破棄</value>
+  </data>
+  <data name="AppearanceDiscardChangesDetail" xml:space="preserve">
+    <value>外観の変更の一部を保存できませんでした。破棄すると、最後に保存された外観に戻ります。</value>
+  </data>
+  <data name="AppearanceDiscardChangesHeading" xml:space="preserve">
+    <value>外観の変更を破棄しますか？</value>
+  </data>
+  <data name="AppearanceDiscardUnsavedAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>未保存の外観の変更を破棄</value>
+  </data>
+  <data name="AppearanceEffectiveAccentStatusAccessibleName" xml:space="preserve">
+    <value>適用中のアクセント状態</value>
+  </data>
+  <data name="AppearanceEffectiveAppearanceStatusAccessibleName" xml:space="preserve">
+    <value>適用中の外観状態</value>
+  </data>
+  <data name="AppearanceEffectiveMaterialStatusAccessibleName" xml:space="preserve">
+    <value>適用中のマテリアル状態</value>
+  </data>
+  <data name="AppearanceEffectiveStatus" xml:space="preserve">
+    <value>適用中: {profile} · {mode}</value>
+  </data>
+  <data name="AppearanceEffectiveStatusHighContrast" xml:space="preserve">
+    <value>適用中: {profile} · {mode} · ハイコントラスト</value>
+  </data>
+  <data name="AppearanceExportDialogTitle" xml:space="preserve">
+    <value>外観をエクスポート</value>
+  </data>
+  <data name="AppearanceExportFailed" xml:space="preserve">
+    <value>外観テーマをエクスポートできませんでした。</value>
+  </data>
+  <data name="AppearanceExportWaitForSave" xml:space="preserve">
+    <value>外観の保存が完了するまで待ってからエクスポートしてください。</value>
+  </data>
+  <data name="AppearanceExported" xml:space="preserve">
+    <value>ポータブル外観テーマをエクスポートしました。</value>
+  </data>
+  <data name="AppearanceFamilyLabel" xml:space="preserve">
+    <value>ファミリー</value>
+  </data>
+  <data name="AppearanceFileInvalid" xml:space="preserve">
+    <value>このファイルは Asura 外観テーマではないか、破損しています。</value>
+  </data>
+  <data name="AppearanceFileNoPermission" xml:space="preserve">
+    <value>Asura にはこのファイルを開く権限がありません。</value>
+  </data>
+  <data name="AppearanceFileUnreadable" xml:space="preserve">
+    <value>外観テーマを読み取れませんでした。ファイルが存在することを確認して、もう一度お試しください。</value>
+  </data>
+  <data name="AppearanceFineTuneTerminalPaletteDescription" xml:space="preserve">
+    <value>ターミナルパレットを微調整し、ANSI カラーを確認します。</value>
+  </data>
+  <data name="AppearanceFollowSystemButton" xml:space="preserve">
+    <value>システムに従う</value>
+  </data>
+  <data name="AppearanceFollowSystemUsesSystemsDescription" xml:space="preserve">
+    <value>「システムに従う」ではシステムの文字サイズが使用されます。変更はすぐに適用されます。</value>
+  </data>
+  <data name="AppearanceFontFamilyInvalid" xml:space="preserve">
+    <value>フォントファミリー名を 1 行で入力してください。</value>
+  </data>
+  <data name="AppearanceFontHeading" xml:space="preserve">
+    <value>フォント</value>
+  </data>
+  <data name="AppearanceFontSizeRange" xml:space="preserve">
+    <value>フォントサイズは 6 から 96 ポイントの間で指定してください。</value>
+  </data>
+  <data name="AppearanceForegroundLabel" xml:space="preserve">
+    <value>前景色</value>
+  </data>
+  <data name="AppearanceGlassPanelsLabel" xml:space="preserve">
+    <value>ガラスパネル</value>
+  </data>
+  <data name="AppearanceImportDialogTitle" xml:space="preserve">
+    <value>外観をインポート</value>
+  </data>
+  <data name="AppearanceLeftText" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="AppearanceLetDesktopShowThroughDescription" xml:space="preserve">
+    <value>サイドバーやタイトルバーだけでなく、パネルからもデスクトップが透けて見えるようにします。</value>
+  </data>
+  <data name="AppearanceLightText" xml:space="preserve">
+    <value>ライト</value>
+  </data>
+  <data name="AppearanceLineHeightLabel" xml:space="preserve">
+    <value>行の高さ</value>
+  </data>
+  <data name="AppearanceLineHeightLoose" xml:space="preserve">
+    <value>広い</value>
+  </data>
+  <data name="AppearanceLineHeightRange" xml:space="preserve">
+    <value>行の高さは 0.8 から 3 の間で指定してください。</value>
+  </data>
+  <data name="AppearanceLineHeightTight" xml:space="preserve">
+    <value>狭い</value>
+  </data>
+  <data name="AppearanceLiquidGlassUnavailable" xml:space="preserve">
+    <value>Liquid Glass は利用できないため、macOS Classic を使用します</value>
+  </data>
+  <data name="AppearanceMaterialActive" xml:space="preserve">
+    <value>ウィンドウマテリアル: 有効 · {content}</value>
+  </data>
+  <data name="AppearanceMaterialGlassSidebar" xml:space="preserve">
+    <value>ウィンドウマテリアル: ガラスサイドバーとレール · {content}</value>
+  </data>
+  <data name="AppearanceMaterialHighContrast" xml:space="preserve">
+    <value>ウィンドウマテリアル: 不透明フォールバック（ハイコントラスト）</value>
+  </data>
+  <data name="AppearanceMaterialOff" xml:space="preserve">
+    <value>ウィンドウマテリアル: オフ</value>
+  </data>
+  <data name="AppearanceMaterialReducedTransparency" xml:space="preserve">
+    <value>ウィンドウマテリアル: 不透明フォールバック（透明度を下げる）</value>
+  </data>
+  <data name="AppearanceMaterialUnsupported" xml:space="preserve">
+    <value>ウィンドウマテリアル: 不透明フォールバック（このホストでは未対応）</value>
+  </data>
+  <data name="AppearanceModeMatchSystem" xml:space="preserve">
+    <value>システムに合わせる</value>
+  </data>
+  <data name="AppearanceModeSummary" xml:space="preserve">
+    <value>モード: {mode}</value>
+  </data>
+  <data name="AppearanceNoTerminalProfile" xml:space="preserve">
+    <value>プレビューできるターミナルプロファイルがありません。</value>
+  </data>
+  <data name="AppearanceNormalButton" xml:space="preserve">
+    <value>標準</value>
+  </data>
+  <data name="AppearanceNormalDensityAccessibleName" xml:space="preserve">
+    <value>表示密度: 標準</value>
+  </data>
+  <data name="AppearanceOffLeavesMaterialsOwnDescription" xml:space="preserve">
+    <value>オフにするとマテリアル本来の半透明が維持されます。オンにするとその上にウィンドウの色が重ねられ、値が低いほどデスクトップが透けて見え、最大にするとガラスではなくパネルの枠のように見えます。</value>
+  </data>
+  <data name="AppearanceOpacityClear" xml:space="preserve">
+    <value>透明</value>
+  </data>
+  <data name="AppearanceOpacityOpaque" xml:space="preserve">
+    <value>不透明</value>
+  </data>
+  <data name="AppearanceOverrideBackgroundOpacityAccessibleName" xml:space="preserve">
+    <value>背景の不透明度を上書き</value>
+  </data>
+  <data name="AppearanceOverrideSystemAppearanceAccessibleName" xml:space="preserve">
+    <value>システムの外観を上書き</value>
+  </data>
+  <data name="AppearancePaddingSpacingCornerRoundingDescription" xml:space="preserve">
+    <value>インターフェース全体の余白、間隔、角丸を設定します。</value>
+  </data>
+  <data name="AppearancePaletteLabel" xml:space="preserve">
+    <value>パレット</value>
+  </data>
+  <data name="AppearancePickCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>カスタムアクセントカラーを選択</value>
+  </data>
+  <data name="AppearancePickPresetStartCustomDescription" xml:space="preserve">
+    <value>プリセットを選ぶか、カスタムパレットから始めます。変更はすべてのターミナルに即座に適用されます。</value>
+  </data>
+  <data name="AppearancePickTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>ターミナルの背景色を選択</value>
+  </data>
+  <data name="AppearancePickTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>ターミナルのカーソル色を選択</value>
+  </data>
+  <data name="AppearancePickTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>ターミナルの前景色を選択</value>
+  </data>
+  <data name="AppearancePickTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>ターミナルの選択色を選択</value>
+  </data>
+  <data name="AppearancePlatformProfileLabel" xml:space="preserve">
+    <value>プラットフォームプロファイル</value>
+  </data>
+  <data name="AppearancePlatformSummary" xml:space="preserve">
+    <value>プラットフォーム: {platform}</value>
+  </data>
+  <data name="AppearancePreviewFailed" xml:space="preserve">
+    <value>これらの設定をプレビューできません。値を確認して、もう一度お試しください。</value>
+  </data>
+  <data name="AppearancePreviewHeading" xml:space="preserve">
+    <value>プレビュー</value>
+  </data>
+  <data name="AppearancePreviewInUse" xml:space="preserve">
+    <value>別のウィンドウで外観が編集中です。ここで編集する前に、そのプレビューを適用またはキャンセルしてください。</value>
+  </data>
+  <data name="AppearanceProfileMacOsClassic" xml:space="preserve">
+    <value>macOS Classic</value>
+  </data>
+  <data name="AppearanceProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS Liquid Glass</value>
+  </data>
+  <data name="AppearanceProfileSettingsChangedAccessibleName" xml:space="preserve">
+    <value>プロファイル設定が変更されました</value>
+  </data>
+  <data name="AppearancePutsBackTerminalPaletteHelpText" xml:space="preserve">
+    <value>このページを開いた時点のターミナルパレットとフォントに戻します。</value>
+  </data>
+  <data name="AppearanceResetAppDefaultsButton" xml:space="preserve">
+    <value>アプリのデフォルトにリセット</value>
+  </data>
+  <data name="AppearanceResetApplicationAppearanceDefaultsAccessibleName" xml:space="preserve">
+    <value>アプリケーションの外観をデフォルトにリセット</value>
+  </data>
+  <data name="AppearanceRetrySavingAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>外観の変更の保存を再試行</value>
+  </data>
+  <data name="AppearanceRevertButton" xml:space="preserve">
+    <value>元に戻す</value>
+  </data>
+  <data name="AppearanceRevertTerminalPaletteFontAccessibleName" xml:space="preserve">
+    <value>ターミナルパレットとフォントを元に戻す</value>
+  </data>
+  <data name="AppearanceRightText" xml:space="preserve">
+    <value>右</value>
+  </data>
+  <data name="AppearanceSampleAccentColorScreenAccessibleName" xml:space="preserve">
+    <value>画面からアクセントカラーをサンプル</value>
+  </data>
+  <data name="AppearanceSampleColorHint" xml:space="preserve">
+    <value>任意の場所をクリックして{field}の色をサンプル · Esc でキャンセル</value>
+  </data>
+  <data name="AppearanceSampleColorScreenTooltip" xml:space="preserve">
+    <value>画面から色をサンプル</value>
+  </data>
+  <data name="AppearanceSampleColorWindowTooltip" xml:space="preserve">
+    <value>ウィンドウから色をサンプル</value>
+  </data>
+  <data name="AppearanceSampleTerminalBackgroundColorWindowAccessibleName" xml:space="preserve">
+    <value>ウィンドウからターミナルの背景色をサンプル</value>
+  </data>
+  <data name="AppearanceSampleTerminalCursorColorWindowAccessibleName" xml:space="preserve">
+    <value>ウィンドウからターミナルのカーソル色をサンプル</value>
+  </data>
+  <data name="AppearanceSampleTerminalForegroundColorWindowAccessibleName" xml:space="preserve">
+    <value>ウィンドウからターミナルの前景色をサンプル</value>
+  </data>
+  <data name="AppearanceSampleTerminalSelectionColorWindowAccessibleName" xml:space="preserve">
+    <value>ウィンドウからターミナルの選択色をサンプル</value>
+  </data>
+  <data name="AppearanceSaveCanceled" xml:space="preserve">
+    <value>外観の変更の保存をキャンセルしました。</value>
+  </data>
+  <data name="AppearanceSaveChangesFailed" xml:space="preserve">
+    <value>外観の変更を保存できませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="AppearanceSaveFailed" xml:space="preserve">
+    <value>外観を保存できません。値を確認して、もう一度お試しください。</value>
+  </data>
+  <data name="AppearanceSaved" xml:space="preserve">
+    <value>外観を保存しました。</value>
+  </data>
+  <data name="AppearanceSavedAppearanceHeading" xml:space="preserve">
+    <value>保存済みの外観</value>
+  </data>
+  <data name="AppearanceSavedConnectionsText" xml:space="preserve">
+    <value>保存済みの接続</value>
+  </data>
+  <data name="AppearanceSavedProfileShellRendersDescription" xml:space="preserve">
+    <value>現在のシェルで描画されている保存済みプロファイルです。</value>
+  </data>
+  <data name="AppearanceSavedRestored" xml:space="preserve">
+    <value>保存済みの外観を復元しました。</value>
+  </data>
+  <data name="AppearanceScaleApplicationTextAcrossDescription" xml:space="preserve">
+    <value>すべての Asura ウィンドウでアプリケーションの文字サイズを調整します。</value>
+  </data>
+  <data name="AppearanceScreensText" xml:space="preserve">
+    <value>画面</value>
+  </data>
+  <data name="AppearanceScrollbackRange" xml:space="preserve">
+    <value>スクロールバックは 0 から 10,000,000 行の間で指定してください。</value>
+  </data>
+  <data name="AppearanceSelectionLabel" xml:space="preserve">
+    <value>選択範囲</value>
+  </data>
+  <data name="AppearanceSetBackgroundOpacityLabel" xml:space="preserve">
+    <value>背景の不透明度を設定</value>
+  </data>
+  <data name="AppearanceSettingsText" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="AppearanceShowDesktopThroughWindowsDescription" xml:space="preserve">
+    <value>ウィンドウのサイドバーやタイトルバーからデスクトップが透けて見えるようにします。</value>
+  </data>
+  <data name="AppearanceShowTabBarLabel" xml:space="preserve">
+    <value>タブバーを表示</value>
+  </data>
+  <data name="AppearanceShowWorkspacesPanelLabel" xml:space="preserve">
+    <value>ワークスペースパネルを表示</value>
+  </data>
+  <data name="AppearanceSizeLabel" xml:space="preserve">
+    <value>サイズ</value>
+  </data>
+  <data name="AppearanceSourceLabel" xml:space="preserve">
+    <value>ソース</value>
+  </data>
+  <data name="AppearanceSpaciousButton" xml:space="preserve">
+    <value>広め</value>
+  </data>
+  <data name="AppearanceSpaciousDensityAccessibleName" xml:space="preserve">
+    <value>表示密度: 広め</value>
+  </data>
+  <data name="AppearanceSystemText" xml:space="preserve">
+    <value>システム</value>
+  </data>
+  <data name="AppearanceTabPlacementLabel" xml:space="preserve">
+    <value>タブの配置</value>
+  </data>
+  <data name="AppearanceTabStripBottomAccessibleName" xml:space="preserve">
+    <value>タブストリップを下部に配置</value>
+  </data>
+  <data name="AppearanceTabStripOnLeftAccessibleName" xml:space="preserve">
+    <value>タブストリップを左側に配置</value>
+  </data>
+  <data name="AppearanceTabStripOnRightAccessibleName" xml:space="preserve">
+    <value>タブストリップを右側に配置</value>
+  </data>
+  <data name="AppearanceTabStripTopAccessibleName" xml:space="preserve">
+    <value>タブストリップを上部に配置</value>
+  </data>
+  <data name="AppearanceTabsWorkspacesHeading" xml:space="preserve">
+    <value>タブとワークスペース</value>
+  </data>
+  <data name="AppearanceTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>ターミナルの背景色</value>
+  </data>
+  <data name="AppearanceTerminalContrastStatusAccessibleName" xml:space="preserve">
+    <value>ターミナルのコントラスト状態</value>
+  </data>
+  <data name="AppearanceTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>ターミナルのカーソル色</value>
+  </data>
+  <data name="AppearanceTerminalFontFamilyAccessibleName" xml:space="preserve">
+    <value>ターミナルのフォントファミリー</value>
+  </data>
+  <data name="AppearanceTerminalFontSizeAccessibleName" xml:space="preserve">
+    <value>ターミナルのフォントサイズ</value>
+  </data>
+  <data name="AppearanceTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>ターミナルの前景色</value>
+  </data>
+  <data name="AppearanceTerminalLineHeightAccessibleName" xml:space="preserve">
+    <value>ターミナルの行の高さ</value>
+  </data>
+  <data name="AppearanceTerminalPaletteHeading" xml:space="preserve">
+    <value>ターミナルパレット</value>
+  </data>
+  <data name="AppearanceTerminalProfilesTypefaceSizeDescription" xml:space="preserve">
+    <value>ターミナルプロファイルの書体、サイズ、行の高さです。</value>
+  </data>
+  <data name="AppearanceTerminalSaveFailed" xml:space="preserve">
+    <value>ターミナルの外観を保存できませんでした。</value>
+  </data>
+  <data name="AppearanceTerminalSaveRefused" xml:space="preserve">
+    <value>ターミナルの外観を保存できませんでした。フォント、サイズ、色を確認して、もう一度お試しください。</value>
+  </data>
+  <data name="AppearanceTerminalSavesAutomatically" xml:space="preserve">
+    <value>ターミナルの外観は自動的に保存されます。「元に戻す」を押すと、このページを開いた時点のパレットとフォントに戻ります。</value>
+  </data>
+  <data name="AppearanceTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>ターミナルの選択色</value>
+  </data>
+  <data name="AppearanceTextScaleFollowHost" xml:space="preserve">
+    <value>ホストに従う</value>
+  </data>
+  <data name="AppearanceTextSizeRange" xml:space="preserve">
+    <value>文字サイズは 50% から 400% の間で指定してください。</value>
+  </data>
+  <data name="AppearanceTextSizeSummary" xml:space="preserve">
+    <value>文字サイズ: {size}</value>
+  </data>
+  <data name="AppearanceThemeFileType" xml:space="preserve">
+    <value>Asura 外観テーマ</value>
+  </data>
+  <data name="AppearanceThemeHeading" xml:space="preserve">
+    <value>テーマ</value>
+  </data>
+  <data name="AppearanceTopText" xml:space="preserve">
+    <value>上</value>
+  </data>
+  <data name="AppearanceTranslucencyLabel" xml:space="preserve">
+    <value>半透明</value>
+  </data>
+  <data name="AppearanceTranslucentTerminalBackgroundLabel" xml:space="preserve">
+    <value>半透明のターミナル背景</value>
+  </data>
+  <data name="AppearanceTryAgainButton" xml:space="preserve">
+    <value>再試行</value>
+  </data>
+  <data name="AppearanceTypographyHeading" xml:space="preserve">
+    <value>タイポグラフィ</value>
+  </data>
+  <data name="AppearanceUsePaletteAccessibleName" xml:space="preserve">
+    <value>{name} パレットを使用</value>
+  </data>
+  <data name="AppearanceWhereInterfaceAccentComesDescription" xml:space="preserve">
+    <value>インターフェースのアクセントカラーの取得元です。</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription" xml:space="preserve">
+    <value>タブストリップの配置と、ワークスペースパネルのレイアウトです。</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription2" xml:space="preserve">
+    <value>タブストリップの配置場所</value>
+  </data>
+  <data name="AppearanceWhichEdgeWorkspacesPanelDescription" xml:space="preserve">
+    <value>ワークスペースパネルを配置する端</value>
+  </data>
+  <data name="AppearanceWhichSystemsLookMatchDescription" xml:space="preserve">
+    <value>ウィンドウコントロール、角丸、表示密度など、どのシステムの外観に合わせるかを設定します。</value>
+  </data>
+  <data name="AppearanceWindowCornersDensityInterfaceBehaviorDescription" xml:space="preserve">
+    <value>ウィンドウの角丸、表示密度、およびインターフェースの動作です。</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnLeftAccessibleName" xml:space="preserve">
+    <value>ワークスペースパネルを左側に配置</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnRightAccessibleName" xml:space="preserve">
+    <value>ワークスペースパネルを右側に配置</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelPlacementLabel" xml:space="preserve">
+    <value>ワークスペースパネルの配置</value>
+  </data>
+  <data name="ArtifactCount" xml:space="preserve">
+    <value>{count, plural, other {# 個のアーティファクト}}</value>
+  </data>
+  <data name="BrowserAddBrowserProfileAccessibleName" xml:space="preserve">
+    <value>ブラウザプロファイルを追加</value>
+  </data>
+  <data name="BrowserAddPersistentBrowserProfileAccessibleName" xml:space="preserve">
+    <value>永続ブラウザプロファイルを追加</value>
+  </data>
+  <data name="BrowserAddPersistentButton" xml:space="preserve">
+    <value>永続を追加</value>
+  </data>
+  <data name="BrowserAddPrivateButton" xml:space="preserve">
+    <value>プライベートを追加</value>
+  </data>
+  <data name="BrowserAddPrivateSessionBrowserProfileAccessibleName" xml:space="preserve">
+    <value>プライベートセッションのブラウザプロファイルを追加</value>
+  </data>
+  <data name="BrowserAddProfileTooltip" xml:space="preserve">
+    <value>プロファイルを追加…</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationHostAccessibleName" xml:space="preserve">
+    <value>ブラウザの HTTP 認証ホスト</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationNetworkRouteAccessibleName" xml:space="preserve">
+    <value>ブラウザの HTTP 認証ネットワーク経路</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPasswordAccessibleName" xml:space="preserve">
+    <value>ブラウザの HTTP 認証パスワード</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPortAccessibleName" xml:space="preserve">
+    <value>ブラウザの HTTP 認証ポート</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationProtocolAccessibleName" xml:space="preserve">
+    <value>ブラウザの HTTP 認証プロトコル</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationRealmAccessibleName" xml:space="preserve">
+    <value>ブラウザの HTTP 認証レルム</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationSchemeAccessibleName" xml:space="preserve">
+    <value>ブラウザの HTTP 認証スキーム</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationUsernameAccessibleName" xml:space="preserve">
+    <value>ブラウザの HTTP 認証ユーザー名</value>
+  </data>
+  <data name="BrowserBrowsingDataHeading" xml:space="preserve">
+    <value>閲覧データ</value>
+  </data>
+  <data name="BrowserCancelBrowserProfileClearingAccessibleName" xml:space="preserve">
+    <value>ブラウザプロファイルの消去をキャンセル</value>
+  </data>
+  <data name="BrowserClearCookiesButton" xml:space="preserve">
+    <value>Cookie を消去</value>
+  </data>
+  <data name="BrowserClearCookiesHTTPAuthenticationDescription" xml:space="preserve">
+    <value>選択したプロファイルの Cookie または HTTP 認証を個別に消去します。すべてのデータをリセットするには、まずそのプロファイルを使用しているすべてのブラウザパネルを閉じてください。ダウンロードはブロックされており、消去によってユーザー自身のファイルが変更されることはありません。</value>
+  </data>
+  <data name="BrowserClearCookiesSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>選択したブラウザプロファイルの Cookie を消去</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationButton" xml:space="preserve">
+    <value>HTTP 認証を消去</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationSelectedAccessibleName" xml:space="preserve">
+    <value>選択したブラウザプロファイルの HTTP 認証を消去</value>
+  </data>
+  <data name="BrowserConnectThroughLabel" xml:space="preserve">
+    <value>接続経路</value>
+  </data>
+  <data name="BrowserDefaultBrowserProfileSharingAccessibleName" xml:space="preserve">
+    <value>デフォルトのブラウザプロファイル共有</value>
+  </data>
+  <data name="BrowserDefaultNamedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>デフォルトの名前付きブラウザプロファイル</value>
+  </data>
+  <data name="BrowserDefaultNamedProfileLabel" xml:space="preserve">
+    <value>デフォルトの名前付きプロファイル</value>
+  </data>
+  <data name="BrowserDefaultProfileSharingLabel" xml:space="preserve">
+    <value>デフォルトのプロファイル共有</value>
+  </data>
+  <data name="BrowserDefaultsHeading" xml:space="preserve">
+    <value>デフォルト</value>
+  </data>
+  <data name="BrowserDeleteMenuItem" xml:space="preserve">
+    <value>削除…</value>
+  </data>
+  <data name="BrowserDeleteProfileTooltip" xml:space="preserve">
+    <value>プロファイルを削除…</value>
+  </data>
+  <data name="BrowserDeleteSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>選択したブラウザプロファイルを削除</value>
+  </data>
+  <data name="BrowserDetachButton" xml:space="preserve">
+    <value>解除</value>
+  </data>
+  <data name="BrowserDetachSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>選択したブラウザプロファイルの HTTP 認証を解除</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationDetail" xml:space="preserve">
+    <value>このブラウザプロファイルに入力した HTTP 認証はまだ保存されていません。破棄すると、以前の認証情報が維持されます。</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationHeading" xml:space="preserve">
+    <value>HTTP 認証の変更を破棄しますか？</value>
+  </data>
+  <data name="BrowserDiscardedWhenPanelClosesTooltip" xml:space="preserve">
+    <value>パネルを閉じると破棄されます</value>
+  </data>
+  <data name="BrowserEnableProfileAccessibleName" xml:space="preserve">
+    <value>ブラウザプロファイル {name} を有効化</value>
+  </data>
+  <data name="BrowserHTTPAuthenticationHeading" xml:space="preserve">
+    <value>HTTP 認証</value>
+  </data>
+  <data name="BrowserHttpAuthenticationDescription" xml:space="preserve">
+    <value>選択したプロファイルで、特定の接続経路からアクセスした 1 つのサイトからの Basic または Digest サインイン要求に応答します。パスワードは {store} に保管されます。</value>
+  </data>
+  <data name="BrowserKeptBetweenRunsEncryptedTooltip" xml:space="preserve">
+    <value>セッション間で保持され、Asura の終了時に暗号化されます</value>
+  </data>
+  <data name="BrowserLeavePasswordEmptyKeepText" xml:space="preserve">
+    <value>保存済みのパスワードを維持するには、パスワード欄を空のままにしてください。組み込みプロファイルには認証情報を保存できません。開いているブラウザパネルは、閉じるまで開始時のプロファイル設定を保持します。</value>
+  </data>
+  <data name="BrowserManageBrowserProfilesPersistentDescription" xml:space="preserve">
+    <value>ブラウザプロファイルを管理します。永続プロファイルでは、Cookie、サイトストレージ、キャッシュ、履歴がセッション間で暗号化ストレージに保持されます。権限要求とダウンロードはブロックされます。</value>
+  </data>
+  <data name="BrowserNamedBrowserProfilesAccessibleName" xml:space="preserve">
+    <value>名前付きブラウザプロファイル</value>
+  </data>
+  <data name="BrowserNamedProfilesHeading" xml:space="preserve">
+    <value>名前付きプロファイル</value>
+  </data>
+  <data name="BrowserNewBrowserProfileNameAccessibleName" xml:space="preserve">
+    <value>新しいブラウザプロファイル名</value>
+  </data>
+  <data name="BrowserNewProfileNameWatermark" xml:space="preserve">
+    <value>新しいプロファイル名</value>
+  </data>
+  <data name="BrowserOperationsWatermark" xml:space="preserve">
+    <value>オペレーション</value>
+  </data>
+  <data name="BrowserPersistentProfilesEncryptedWhenDescription" xml:space="preserve">
+    <value>永続プロファイルは Asura の終了時に暗号化され、次回起動時に復元されます。プライベートプロファイルはパネルを閉じると破棄されます。以下からプロファイルを選択して、認証や保存済みデータを管理できます。</value>
+  </data>
+  <data name="BrowserPersistentProfilesKeepCookiesDescription" xml:space="preserve">
+    <value>永続プロファイルは、起動をまたいで Cookie、サイトストレージ、キャッシュ、履歴を暗号化ストレージに保持します。権限のリクエストとダウンロードはブロックされます。</value>
+  </data>
+  <data name="BrowserProfileNameLabel" xml:space="preserve">
+    <value>プロファイル名</value>
+  </data>
+  <data name="BrowserProtocolLabel" xml:space="preserve">
+    <value>プロトコル</value>
+  </data>
+  <data name="BrowserRealmOptionalLabel" xml:space="preserve">
+    <value>レルム（任意）</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingLeaveHelpText" xml:space="preserve">
+    <value>アタッチ時に必要です。保存済みのパスワードを維持する場合は空のままにしてください。</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingWatermark" xml:space="preserve">
+    <value>アタッチ時に必要</value>
+  </data>
+  <data name="BrowserResetAllDataButton" xml:space="preserve">
+    <value>すべてのデータをリセット</value>
+  </data>
+  <data name="BrowserResetAllDataSelectedAccessibleName" xml:space="preserve">
+    <value>選択したブラウザプロファイルのすべてのデータをリセット</value>
+  </data>
+  <data name="BrowserSaveAuthenticationButton" xml:space="preserve">
+    <value>認証を保存</value>
+  </data>
+  <data name="BrowserSaveSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>選択したブラウザプロファイルの HTTP 認証を保存</value>
+  </data>
+  <data name="BrowserSavedDataLabel" xml:space="preserve">
+    <value>保存済みデータ</value>
+  </data>
+  <data name="BrowserSchemeLabel" xml:space="preserve">
+    <value>スキーム</value>
+  </data>
+  <data name="BrowserUsedNewBrowserPanelsDescription" xml:space="preserve">
+    <value>新しいブラウザパネルで使用されます。オフになっているか見つからない場合、別のプロファイルは使用せず、その旨がパネルに表示されます。</value>
+  </data>
+  <data name="BrowserWhetherBrowserPanelsUseDescription" xml:space="preserve">
+    <value>組み込みのデフォルトプロファイルを使用するブラウザパネルが、ワークスペース間で 1 つのセッションを共有するか、ワークスペースごとに保持するかを設定します。</value>
+  </data>
+  <data name="ClearedSnapshots" xml:space="preserve">
+    <value>{count, plural, other {# 件のスナップショットを削除しました。}}</value>
+  </data>
+  <data name="ConflictCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {競合なし} other {# 件の競合}}</value>
+  </data>
+  <data name="ConnectionsAddConnectionAccessibleName" xml:space="preserve">
+    <value>接続を追加</value>
+  </data>
+  <data name="ConnectionsAddConnectionReachServerDescription" xml:space="preserve">
+    <value>サーバー、クラスター、データベース、またはリモートファイルにアクセスするための接続を追加します。</value>
+  </data>
+  <data name="ConnectionsAddConnectionTooltip" xml:space="preserve">
+    <value>接続を追加…</value>
+  </data>
+  <data name="ConnectionsCredentialsStayIn" xml:space="preserve">
+    <value>保存した接続の資格情報は {store} に保管されます。</value>
+  </data>
+  <data name="ConnectionsDeleteConnectionTooltip" xml:space="preserve">
+    <value>接続を削除</value>
+  </data>
+  <data name="ConnectionsDeleteSelectedConnectionAccessibleName" xml:space="preserve">
+    <value>選択した接続を削除</value>
+  </data>
+  <data name="ConnectionsEditConnectionAccessibleName" xml:space="preserve">
+    <value>接続「{name}」を編集</value>
+  </data>
+  <data name="ConnectionsFilterConnectionsWatermark" xml:space="preserve">
+    <value>接続を絞り込む</value>
+  </data>
+  <data name="ConnectionsFilterSavedConnectionsAccessibleName" xml:space="preserve">
+    <value>保存済みの接続を絞り込む</value>
+  </data>
+  <data name="ConnectionsManageSavedTerminalFileDescription" xml:space="preserve">
+    <value>保存済みのターミナル、ファイル、データベース、Kubernetes の接続を管理します。</value>
+  </data>
+  <data name="ConnectionsMoveWorkspaceMenuItem" xml:space="preserve">
+    <value>ワークスペースに移動</value>
+  </data>
+  <data name="ConnectionsNoMatchesHeading" xml:space="preserve">
+    <value>一致する項目がありません</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionMatchesFilterDescription" xml:space="preserve">
+    <value>条件に一致する保存済みの接続はありません。</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionsHeading" xml:space="preserve">
+    <value>保存済みの接続はありません</value>
+  </data>
+  <data name="ConnectionsSavedConnectionsHeading" xml:space="preserve">
+    <value>保存済みの接続</value>
+  </data>
+  <data name="ConnectionsSharedAllWorkspacesAnyDescription" xml:space="preserve">
+    <value>すべてのワークスペースで共有：どのワークスペースでもタブやパネルで開くことができます。</value>
+  </data>
+  <data name="ConnectionsTheseKeepConnectionsOnlyDescription" xml:space="preserve">
+    <value>これらのワークスペースは独自の接続を保持しています。確認するにはワークスペースの設定を開いてください。</value>
+  </data>
+  <data name="ConnectionsWorkspacesTheirOwnConnectionsLabel" xml:space="preserve">
+    <value>独自の接続を持つワークスペース</value>
+  </data>
+  <data name="DataCurrentSessionHistoryPrivacyAccessibleName" xml:space="preserve">
+    <value>現在のセッション履歴のプライバシー</value>
+  </data>
+  <data name="DataExportSupportInformationWithoutDescription" xml:space="preserve">
+    <value>ターミナルの内容、コマンド、資格情報、環境変数の値を含めずにサポート情報をエクスポートします。</value>
+  </data>
+  <data name="DataGettingStartedLocalPrivacyLabel" xml:space="preserve">
+    <value>初期設定とローカルプライバシー</value>
+  </data>
+  <data name="DataOpenSessionHistoryPrivacyControlsAccessibleName" xml:space="preserve">
+    <value>セッション履歴のプライバシー設定を開く</value>
+  </data>
+  <data name="DataReviewGettingStartedSetupAccessibleName" xml:space="preserve">
+    <value>初期設定の確認</value>
+  </data>
+  <data name="DataReviewSetupButton" xml:space="preserve">
+    <value>セットアップを確認…</value>
+  </data>
+  <data name="DataReviewSetupImportExportDescription" xml:space="preserve">
+    <value>セットアップの確認、設定のインポート・エクスポート、セッション履歴の保持期間を管理します。</value>
+  </data>
+  <data name="DataSessionHistoryButton" xml:space="preserve">
+    <value>セッション履歴</value>
+  </data>
+  <data name="DataSetupPrivacyHeading" xml:space="preserve">
+    <value>セットアップとプライバシー</value>
+  </data>
+  <data name="DiagnosticsActionUnavailable" xml:space="preserve">
+    <value>このコンピュータでは利用できません。</value>
+  </data>
+  <data name="DiagnosticsBundleActionCanceled" xml:space="preserve">
+    <value>バンドルの操作がキャンセルされました。</value>
+  </data>
+  <data name="DiagnosticsBundleCreated" xml:space="preserve">
+    <value>診断バンドル「{name}」を作成しました。</value>
+  </data>
+  <data name="DiagnosticsBundleFileType" xml:space="preserve">
+    <value>Asura 診断バンドル</value>
+  </data>
+  <data name="DiagnosticsCancelDiagnosticsExportAccessibleName" xml:space="preserve">
+    <value>診断のエクスポートをキャンセル</value>
+  </data>
+  <data name="DiagnosticsChooseDetailMessage" xml:space="preserve">
+    <value>含める診断情報の詳細度を選択してください。機密情報のフィルタリングは常に適用されます。</value>
+  </data>
+  <data name="DiagnosticsCollecting" xml:space="preserve">
+    <value>選択した診断情報を収集しています。</value>
+  </data>
+  <data name="DiagnosticsCompleteSaveDialog" xml:space="preserve">
+    <value>続行するには、システムの保存ダイアログを完了するか閉じてください。</value>
+  </data>
+  <data name="DiagnosticsCreateBundleButton" xml:space="preserve">
+    <value>バンドルを作成…</value>
+  </data>
+  <data name="DiagnosticsCreateDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>診断バンドルを作成</value>
+  </data>
+  <data name="DiagnosticsCreateFailed" xml:space="preserve">
+    <value>診断ファイルを作成できませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="DiagnosticsCreateFailedNothingShared" xml:space="preserve">
+    <value>診断ファイルを作成できませんでした。診断情報は共有されていません。もう一度お試しください。</value>
+  </data>
+  <data name="DiagnosticsCreateSupportArchiveAfterDescription" xml:space="preserve">
+    <value>内容を確認してからサポート用アーカイブを作成します。</value>
+  </data>
+  <data name="DiagnosticsDestinationUnavailable" xml:space="preserve">
+    <value>選択した診断データの保存先は利用できないか、書き込み権限がありません。</value>
+  </data>
+  <data name="DiagnosticsDiagnosticDetailLabel" xml:space="preserve">
+    <value>診断の詳細度</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsBundleHeading" xml:space="preserve">
+    <value>診断バンドル</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsDetailRedactionLevelAccessibleName" xml:space="preserve">
+    <value>診断の詳細度とマスキングレベル</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsExportProgressAccessibleName" xml:space="preserve">
+    <value>診断エクスポートの進行状況</value>
+  </data>
+  <data name="DiagnosticsExportCanceled" xml:space="preserve">
+    <value>診断のエクスポートがキャンセルされました。</value>
+  </data>
+  <data name="DiagnosticsExportDialogTitle" xml:space="preserve">
+    <value>診断情報をエクスポート</value>
+  </data>
+  <data name="DiagnosticsFullDescription" xml:space="preserve">
+    <value>対象となるアプリケーションログとクラッシュレポートを含めます。必須の機密情報フィルタリングは引き続き適用されます。</value>
+  </data>
+  <data name="DiagnosticsFullOption" xml:space="preserve">
+    <value>完全な診断</value>
+  </data>
+  <data name="DiagnosticsInvalidRequest" xml:space="preserve">
+    <value>診断ソースから無効なエクスポートリクエストが生成されました。</value>
+  </data>
+  <data name="DiagnosticsLastExportedBundleHeading" xml:space="preserve">
+    <value>最後にエクスポートしたバンドル</value>
+  </data>
+  <data name="DiagnosticsOpenLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>最後の診断バンドルを開く</value>
+  </data>
+  <data name="DiagnosticsOpenedBundle" xml:space="preserve">
+    <value>最後の診断バンドルを開きました。</value>
+  </data>
+  <data name="DiagnosticsReceiptSummary" xml:space="preserve">
+    <value>{artifacts} · {size} のアーカイブ</value>
+  </data>
+  <data name="DiagnosticsRevealLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>最後の診断バンドルをファイルマネージャーで表示</value>
+  </data>
+  <data name="DiagnosticsRevealedBundle" xml:space="preserve">
+    <value>最後の診断バンドルをファイルマネージャーで表示しました。</value>
+  </data>
+  <data name="DiagnosticsSafeOnlyMessage" xml:space="preserve">
+    <value>このインストール環境では、安全なサマリーのエクスポートのみがサポートされています。機密情報のフィルタリングは常に適用されます。</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryDescription" xml:space="preserve">
+    <value>最小限の診断詳細でコンポーネントの状態とパフォーマンスのサマリーをエクスポートします。</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryOption" xml:space="preserve">
+    <value>安全なサマリー</value>
+  </data>
+  <data name="DiagnosticsSecretsNeverIncludedTitle" xml:space="preserve">
+    <value>機密情報は一切含まれません</value>
+  </data>
+  <data name="DiagnosticsShowFailed" xml:space="preserve">
+    <value>診断ファイルを表示できませんでした。選択したフォルダ内でご確認ください。</value>
+  </data>
+  <data name="DiagnosticsShowFolderButton" xml:space="preserve">
+    <value>フォルダに表示</value>
+  </data>
+  <data name="DiagnosticsStatusAccessibleName" xml:space="preserve">
+    <value>診断エクスポートの状態</value>
+  </data>
+  <data name="DiagnosticsStatusCanceled" xml:space="preserve">
+    <value>キャンセル済み</value>
+  </data>
+  <data name="DiagnosticsStatusChoosing" xml:space="preserve">
+    <value>選択中</value>
+  </data>
+  <data name="DiagnosticsStatusCollecting" xml:space="preserve">
+    <value>収集中</value>
+  </data>
+  <data name="DiagnosticsStatusCreated" xml:space="preserve">
+    <value>作成済み</value>
+  </data>
+  <data name="DiagnosticsStatusError" xml:space="preserve">
+    <value>エラー</value>
+  </data>
+  <data name="DiagnosticsStatusExporting" xml:space="preserve">
+    <value>エクスポート中</value>
+  </data>
+  <data name="DiagnosticsStatusWithMessageAccessibleName" xml:space="preserve">
+    <value>診断エクスポートの状態：{message}</value>
+  </data>
+  <data name="DiagnosticsTerminalContentsCommandsCredentialsFootnote" xml:space="preserve">
+    <value>ターミナルの内容、コマンド、資格情報、環境変数の値、その他のシークレットがバンドルに追加されることはありません。</value>
+  </data>
+  <data name="DiagnosticsTooLarge" xml:space="preserve">
+    <value>選択した診断情報が安全なエクスポートサイズの上限を超えています。</value>
+  </data>
+  <data name="DiagnosticsUnsafeContent" xml:space="preserve">
+    <value>診断情報が必須の安全性チェックを通過しなかったため、エクスポートを停止しました。</value>
+  </data>
+  <data name="DiagnosticsWritingBundle" xml:space="preserve">
+    <value>診断バンドルを確認して書き込んでいます。</value>
+  </data>
+  <data name="ExportSessionHistoryTitle" xml:space="preserve">
+    <value>{count, plural, other {セッション履歴をエクスポート（# セッション）}}</value>
+  </data>
+  <data name="FailedSequenceBehaviorDiscardAndShowHint" xml:space="preserve">
+    <value>破棄してヒントを表示</value>
+  </data>
+  <data name="FailedSequenceBehaviorPassThrough" xml:space="preserve">
+    <value>そのまま渡す</value>
+  </data>
+  <data name="FileCount" xml:space="preserve">
+    <value>{count, plural, other {# 個のファイル}}</value>
+  </data>
+  <data name="FilesAutoLoadPreviewThresholdMegabytesAccessibleName" xml:space="preserve">
+    <value>プレビュー自動読み込みのしきい値（MB）</value>
+  </data>
+  <data name="FilesAutoLoadPreviewsUpLabel" xml:space="preserve">
+    <value>プレビューを自動読み込みする上限</value>
+  </data>
+  <data name="FilesChooseHowRemoteFilesDescription" xml:space="preserve">
+    <value>リモートファイルのプレビューおよびキャッシュ方法を選択します。ファイル接続は「接続」ページにあります。</value>
+  </data>
+  <data name="FilesClearCacheButton" xml:space="preserve">
+    <value>キャッシュを消去</value>
+  </data>
+  <data name="FilesClearPreviewCacheAccessibleName" xml:space="preserve">
+    <value>プレビューキャッシュを消去</value>
+  </data>
+  <data name="FilesKeepDownloadedPreviewsBetweenRunsLabel" xml:space="preserve">
+    <value>起動をまたいでダウンロード済みプレビューを保持</value>
+  </data>
+  <data name="FilesMBText" xml:space="preserve">
+    <value>MB</value>
+  </data>
+  <data name="FilesMostDiskPreviewCacheDescription" xml:space="preserve">
+    <value>プレビューキャッシュが使用できる最大ディスク容量です。上限に達すると、最も長く閲覧されていないコピーから順に削除されます。これはキャッシュサイズを制限するものであり、プレビューの表示自体を妨げることはありません。</value>
+  </data>
+  <data name="FilesPreviewCacheLabel" xml:space="preserve">
+    <value>プレビューキャッシュ</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitLabel" xml:space="preserve">
+    <value>プレビューキャッシュのサイズ上限</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitMegabytesAccessibleName" xml:space="preserve">
+    <value>プレビューキャッシュのサイズ上限（MB）</value>
+  </data>
+  <data name="FilesRemotePreviewsHeading" xml:space="preserve">
+    <value>リモートプレビュー</value>
+  </data>
+  <data name="FilesSelectingRemoteFileDownloadsDescription" xml:space="preserve">
+    <value>リモートファイルを選択すると、プレビュー用にダウンロードされます。このサイズ以下のファイルは選択した瞬間に取得され、それより大きいファイルには代わりにダウンロードボタンが表示されるため、一覧をスクロールしただけで意図せず帯域幅を消費することはありません。ローカルファイルには影響せず、ダウンロードは行われません。</value>
+  </data>
+  <data name="FilesWhenOnDownloadedFilesDescription" xml:space="preserve">
+    <value>オンにすると、ダウンロードしたファイルがディスクに保存され、再起動後でもすぐに再び開けます。オフにすると、プレビューは Asura の実行中のみメモリまたは暗号化ファイルに保持され、終了時に削除されます。Asura が予期せず終了した場合に残ったコピーは読み取ることができません。</value>
+  </data>
+  <data name="FormatSample" xml:space="preserve">
+    <value>{date} · {time} · {number} · {size}</value>
+  </data>
+  <data name="FormatSampleName" xml:space="preserve">
+    <value>書式のサンプル</value>
+  </data>
+  <data name="IconPickerAllText" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="IconPickerFilterIconsWatermark" xml:space="preserve">
+    <value>アイコンを絞り込む</value>
+  </data>
+  <data name="IconPickerIconCount" xml:space="preserve">
+    <value>{count, plural, other {# 個のアイコン}}</value>
+  </data>
+  <data name="IconPickerNoMatches" xml:space="preserve">
+    <value>検索に一致するアイコンがありません。</value>
+  </data>
+  <data name="IconPickerPickOrNarrow" xml:space="preserve">
+    <value>1 つ選択するか、検索条件を絞り込んでください。</value>
+  </data>
+  <data name="IconPickerSearchForMore" xml:space="preserve">
+    <value>残りのアイコンを表示するには検索してください。</value>
+  </data>
+  <data name="IconPickerShowEveryIconTooltip" xml:space="preserve">
+    <value>すべてのアイコンを表示</value>
+  </data>
+  <data name="KeybindingConflictsBeforeSave" xml:space="preserve">
+    <value>{count, plural, other {保存する前に # 件のショートカット競合を解決してください。{issues}}}</value>
+  </data>
+  <data name="KeymapIssueExactBinding" xml:space="preserve">
+    <value>「{shortcut}」が {contexts} 内で複数回割り当てられています。</value>
+  </data>
+  <data name="KeymapIssueMenuShortcut" xml:space="preserve">
+    <value>「{shortcut}」は「{owner}」のメニューショートカットであるため、このコマンドの代わりにメニューが実行されます。</value>
+  </data>
+  <data name="KeymapIssueOverlappingContexts" xml:space="preserve">
+    <value>「{shortcut}」は同時にアクティブになり得るコンテキスト間で競合し、曖昧になっています。</value>
+  </data>
+  <data name="KeymapIssuePrefixCollision" xml:space="preserve">
+    <value>コンテキストが重複しているため、「{first}」と「{second}」の両方を解決できません。</value>
+  </data>
+  <data name="KeymapIssueShadowedBinding" xml:space="preserve">
+    <value>両方のコンテキストがアクティブな場合、優先度の低いコンテキストの「{shortcut}」は無効化（シャドウ）されます。</value>
+  </data>
+  <data name="KeymapIssueSystemShortcut" xml:space="preserve">
+    <value>「{shortcut}」は macOS によって「{owner}」用に予約されているため、Asura には届きません。</value>
+  </data>
+  <data name="KeymapIssueTerminalSequence" xml:space="preserve">
+    <value>ターミナルのショートカット「{shortcut}」は、1 回のキーストロークのみで構成する必要があります。複数ストロークのシーケンスはアプリケーションキーマップで利用できます。</value>
+  </data>
+  <data name="KeymapIssueUnknownCommand" xml:space="preserve">
+    <value>このバージョンの Asura にはコマンド「{command}」がありません。このショートカットは将来のバージョンのために保持されます。</value>
+  </data>
+  <data name="KeymapIssueUnsupportedTerminalKey" xml:space="preserve">
+    <value>ターミナルキー「{key}」は、すべてのデスクトップレンダラーでサポートされているわけではありません。</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="LanguageRegionDescription" xml:space="preserve">
+    <value>Asura の表示言語と、日付・時刻・数値の書式に従う地域を設定します。</value>
+  </data>
+  <data name="LanguageRegionHeading" xml:space="preserve">
+    <value>言語と地域</value>
+  </data>
+  <data name="NavAILabel" xml:space="preserve">
+    <value>AI</value>
+  </data>
+  <data name="NavAboutLabel" xml:space="preserve">
+    <value>このアプリについて</value>
+  </data>
+  <data name="NavAppearanceLabel" xml:space="preserve">
+    <value>外観</value>
+  </data>
+  <data name="NavBackToAccessibleName" xml:space="preserve">
+    <value>「{page}」に戻る</value>
+  </data>
+  <data name="NavBackToTooltip" xml:space="preserve">
+    <value>「{page}」に戻る (⌘[)</value>
+  </data>
+  <data name="NavBackTooltip" xml:space="preserve">
+    <value>戻る (⌘[)</value>
+  </data>
+  <data name="NavBrowserLabel" xml:space="preserve">
+    <value>ブラウザ</value>
+  </data>
+  <data name="NavConnectionsLabel" xml:space="preserve">
+    <value>接続</value>
+  </data>
+  <data name="NavDataDiagnosticsLabel" xml:space="preserve">
+    <value>データと診断</value>
+  </data>
+  <data name="NavFilesTransfersLabel" xml:space="preserve">
+    <value>ファイルと転送</value>
+  </data>
+  <data name="NavForwardAccessibleName" xml:space="preserve">
+    <value>進む</value>
+  </data>
+  <data name="NavForwardToTooltip" xml:space="preserve">
+    <value>「{page}」に進む (⌘])</value>
+  </data>
+  <data name="NavForwardTooltip" xml:space="preserve">
+    <value>進む (⌘])</value>
+  </data>
+  <data name="NavGeneralText" xml:space="preserve">
+    <value>一般</value>
+  </data>
+  <data name="NavKeyboardShortcutsLabel" xml:space="preserve">
+    <value>キーボードショートカット</value>
+  </data>
+  <data name="NavNetworkingLabel" xml:space="preserve">
+    <value>ネットワーク</value>
+  </data>
+  <data name="NavNoResultsOnPageText" xml:space="preserve">
+    <value>このページに結果はありません</value>
+  </data>
+  <data name="NavNoResultsText" xml:space="preserve">
+    <value>結果なし</value>
+  </data>
+  <data name="NavNotificationsLabel" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="NavPanelsText" xml:space="preserve">
+    <value>パネル</value>
+  </data>
+  <data name="NavQuickTerminalLabel" xml:space="preserve">
+    <value>クイックターミナル</value>
+  </data>
+  <data name="NavSearchSettingsAccessibleName" xml:space="preserve">
+    <value>設定を検索</value>
+  </data>
+  <data name="NavSecuritySecretsLabel" xml:space="preserve">
+    <value>セキュリティとシークレット</value>
+  </data>
+  <data name="NavSettingsPagesAccessibleName" xml:space="preserve">
+    <value>設定ページ</value>
+  </data>
+  <data name="NavSharedAllWorkspacesText" xml:space="preserve">
+    <value>すべてのワークスペースで共有</value>
+  </data>
+  <data name="NavTerminalLabel" xml:space="preserve">
+    <value>ターミナル</value>
+  </data>
+  <data name="NavWorkspacesScreensLabel" xml:space="preserve">
+    <value>ワークスペースと画面</value>
+  </data>
+  <data name="NetworkConnectionMovedToWorkspace" xml:space="preserve">
+    <value>「{connection}」はワークスペース「{workspace}」に属するようになりました。</value>
+  </data>
+  <data name="NetworkConnectionNowShared" xml:space="preserve">
+    <value>「{connection}」はすべてのワークスペースで共有されるようになりました。</value>
+  </data>
+  <data name="NetworkCredentialReady" xml:space="preserve">
+    <value>{credential}の準備が整いました。{store} に保存するにはルートを保存してください。</value>
+  </data>
+  <data name="NotificationsAgentCompletedBody" xml:space="preserve">
+    <value>エージェントが作業を完了しました。</value>
+  </data>
+  <data name="NotificationsAgentFailedBody" xml:space="preserve">
+    <value>エージェントの実行に失敗しました。</value>
+  </data>
+  <data name="NotificationsAgentRunFinishesFailsDescription" xml:space="preserve">
+    <value>パネルが表示されていない間にエージェントの実行が完了または失敗したとき。</value>
+  </data>
+  <data name="NotificationsAgentRunNotificationsAccessibleName" xml:space="preserve">
+    <value>エージェント実行の通知</value>
+  </data>
+  <data name="NotificationsAgentRunsLabel" xml:space="preserve">
+    <value>エージェントの実行</value>
+  </data>
+  <data name="NotificationsAllowed" xml:space="preserve">
+    <value>許可</value>
+  </data>
+  <data name="NotificationsAsuraPostsSystemsNotificationDescription" xml:space="preserve">
+    <value>他のアプリで作業している間、Asura はシステムの通知センターに通知を送信します。Asura が最前面にあるときは、バナーの代わりにパネル、タブ、ワークスペースに注意マークを表示します。</value>
+  </data>
+  <data name="NotificationsAuthorizedDetail" xml:space="preserve">
+    <value>システムは Asura の通知を表示します。表示方法はシステム設定で変更できます。</value>
+  </data>
+  <data name="NotificationsBackgroundWorkBody" xml:space="preserve">
+    <value>「{workspace}」での作業が完了しました。</value>
+  </data>
+  <data name="NotificationsBackgroundWorkTitle" xml:space="preserve">
+    <value>バックグラウンド作業が完了</value>
+  </data>
+  <data name="NotificationsBellBody" xml:space="preserve">
+    <value>ターミナルでベルが鳴りました。</value>
+  </data>
+  <data name="NotificationsChooseWhatAsuraPostsDescription" xml:space="preserve">
+    <value>他のアプリで作業している間、Asura がシステムの通知センターに送信する通知を選択します。Asura が最前面にあるときは、バナーの代わりにパネル、タブ、ワークスペースに注意マークを表示します。</value>
+  </data>
+  <data name="NotificationsDefaultBody" xml:space="preserve">
+    <value>新しい通知</value>
+  </data>
+  <data name="NotificationsDeniedDetail" xml:space="preserve">
+    <value>システム設定で Asura の通知がオフになっているため、以下のどのソースからも通知を送信できません。Asura 内の注意マークは引き続き表示されます。</value>
+  </data>
+  <data name="NotificationsEachSourcePostsOnDescription" xml:space="preserve">
+    <value>各ソースは個別に通知を送信します。オフにするとバナー表示が停止しますが、Asura 内の注意マークは残ります。</value>
+  </data>
+  <data name="NotificationsFileTransferFinishesFailsDescription" xml:space="preserve">
+    <value>ファイル転送が完了または失敗したとき。</value>
+  </data>
+  <data name="NotificationsFileTransferNotificationsAccessibleName" xml:space="preserve">
+    <value>ファイル転送の通知</value>
+  </data>
+  <data name="NotificationsFileTransfersLabel" xml:space="preserve">
+    <value>ファイル転送</value>
+  </data>
+  <data name="NotificationsNotDeterminedDetail" xml:space="preserve">
+    <value>Asura から初めて通知を送る際に、システムが許可を求めます。</value>
+  </data>
+  <data name="NotificationsNotYetAsked" xml:space="preserve">
+    <value>未確認</value>
+  </data>
+  <data name="NotificationsNotificationsAsuraLabel" xml:space="preserve">
+    <value>Asura の通知</value>
+  </data>
+  <data name="NotificationsNotificationsProgramsSendTerminalDescription" xml:space="preserve">
+    <value>プログラムがターミナルから送信する通知、ターミナルプロファイルからシステムに送信されるベル、およびバックグラウンドワークスペースで完了した作業。</value>
+  </data>
+  <data name="NotificationsOpenNotificationSettingsAsuraAccessibleName" xml:space="preserve">
+    <value>システム設定で Asura の通知設定を開く</value>
+  </data>
+  <data name="NotificationsSourcesHeading" xml:space="preserve">
+    <value>通知ソース</value>
+  </data>
+  <data name="NotificationsSystemPermissionHeading" xml:space="preserve">
+    <value>システムの権限</value>
+  </data>
+  <data name="NotificationsTerminalNotificationsAccessibleName" xml:space="preserve">
+    <value>ターミナルの通知</value>
+  </data>
+  <data name="NotificationsTransferCompletedBody" xml:space="preserve">
+    <value>ファイル転送が完了しました。</value>
+  </data>
+  <data name="NotificationsTransferFailedBody" xml:space="preserve">
+    <value>ファイル転送に失敗しました。</value>
+  </data>
+  <data name="NotificationsTurnedOff" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="NotificationsUnavailableDetail" xml:space="preserve">
+    <value>このシステムには Asura が通知を送信できる通知センターがありません。Asura 内の注意マークは引き続き表示されます。</value>
+  </data>
+  <data name="NotificationsUnknownDetail" xml:space="preserve">
+    <value>システムから Asura に通知の送信を許可するかどうかを取得できませんでした。</value>
+  </data>
+  <data name="OnboardingCheckFailed" xml:space="preserve">
+    <value>セットアップを確認できませんでした。変更は行われていません。</value>
+  </data>
+  <data name="OnboardingCheckingSetup" xml:space="preserve">
+    <value>セットアップを確認しています…</value>
+  </data>
+  <data name="OnboardingCheckingShell" xml:space="preserve">
+    <value>デフォルトシェルが利用可能かどうかを確認しています。</value>
+  </data>
+  <data name="OnboardingCheckingState" xml:space="preserve">
+    <value>確認中</value>
+  </data>
+  <data name="OnboardingCheckingVault" xml:space="preserve">
+    <value>安全なパスワードストレージが利用可能かどうかを確認しています。</value>
+  </data>
+  <data name="OnboardingLoadFailed" xml:space="preserve">
+    <value>セットアップ状況を読み込めませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="OnboardingNeedsAttention" xml:space="preserve">
+    <value>以下の項目に確認が必要なものがありますが、ランチャーは引き続き使用できます。</value>
+  </data>
+  <data name="OnboardingNoLocalTerminal" xml:space="preserve">
+    <value>ローカルターミナルが設定されていません。「接続」から追加してください。</value>
+  </data>
+  <data name="OnboardingNothingAccessed" xml:space="preserve">
+    <value>これらの確認中にターミナルが開かれたり、パスワードにアクセスされたりすることはありませんでした。</value>
+  </data>
+  <data name="OnboardingReviewIntroduction" xml:space="preserve">
+    <value>ターミナルと安全なパスワードストレージが使用できる状態であることを確認します。</value>
+  </data>
+  <data name="OnboardingReviewTitle" xml:space="preserve">
+    <value>セットアップの確認</value>
+  </data>
+  <data name="OnboardingSaveStepFailed" xml:space="preserve">
+    <value>この手順を保存できませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="OnboardingSaveStepFailedNothingChanged" xml:space="preserve">
+    <value>この手順を保存できませんでした。その他の設定は変更されていません。</value>
+  </data>
+  <data name="OnboardingSaving" xml:space="preserve">
+    <value>保存中…</value>
+  </data>
+  <data name="OnboardingSetupReady" xml:space="preserve">
+    <value>セットアップの準備が整いました。</value>
+  </data>
+  <data name="OnboardingShellAvailable" xml:space="preserve">
+    <value>デフォルトシェルは利用可能です。</value>
+  </data>
+  <data name="OnboardingShellFailed" xml:space="preserve">
+    <value>{error} 修正するには「接続」を開いてください。</value>
+  </data>
+  <data name="OnboardingStillLoading" xml:space="preserve">
+    <value>セットアップ状況を読み込んでいます。しばらくしてからもう一度お試しください。</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnly" xml:space="preserve">
+    <value>メモリのみ</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnlyDetail" xml:space="preserve">
+    <value>パスワードは Asura を閉じるまでのみ保持されます。</value>
+  </data>
+  <data name="OnboardingVaultPassphrase" xml:space="preserve">
+    <value>このワークスペースに保存されたパスワードはパスフレーズで保護されます。</value>
+  </data>
+  <data name="OnboardingVaultSystem" xml:space="preserve">
+    <value>パスワードは OS によって安全に保存できます。</value>
+  </data>
+  <data name="OnboardingVaultUnavailableDetail" xml:space="preserve">
+    <value>Asura はパスワードを安全に保存できません。保存済みパスワードを必要としないターミナルは引き続き動作します。</value>
+  </data>
+  <data name="OnboardingWelcomeIntroduction" xml:space="preserve">
+    <value>Asura は開始に必要な基本項目を確認しました。</value>
+  </data>
+  <data name="OnboardingWelcomeTitle" xml:space="preserve">
+    <value>Asura へようこそ</value>
+  </data>
+  <data name="OwnedNowShared" xml:space="preserve">
+    <value>{connections, plural, =0 {{routes, plural, other {所有していた # 件のルートはすべてのワークスペースで共有されるようになりました。}}} other {{routes, plural, =0 {所有していた {connectionTotal, number} 件の接続はすべてのワークスペースで共有されるようになりました。} other {所有していた {connectionTotal, number} 件の接続と # 件のルートはすべてのワークスペースで共有されるようになりました。}}}}</value>
+  </data>
+  <data name="PlatformProfileAsura" xml:space="preserve">
+    <value>Asura</value>
+  </data>
+  <data name="PlatformProfileAutomatic" xml:space="preserve">
+    <value>自動</value>
+  </data>
+  <data name="PlatformProfileCustom" xml:space="preserve">
+    <value>カスタム</value>
+  </data>
+  <data name="PlatformProfileGnome" xml:space="preserve">
+    <value>GNOME</value>
+  </data>
+  <data name="PlatformProfileKde" xml:space="preserve">
+    <value>KDE</value>
+  </data>
+  <data name="PlatformProfileMacOsClassic" xml:space="preserve">
+    <value>macOS Classic</value>
+  </data>
+  <data name="PlatformProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS Liquid Glass</value>
+  </data>
+  <data name="PlatformProfileWindows11" xml:space="preserve">
+    <value>Windows 11</value>
+  </data>
+  <data name="PseudoLanguageName" xml:space="preserve">
+    <value>疑似ローカライズ英語</value>
+  </data>
+  <data name="RecordStrokesSubtitle" xml:space="preserve">
+    <value>{maximum, plural, other {最大 # 回のキーストロークを記録します。プロファイルを保存する前に競合がチェックされます。}}</value>
+  </data>
+  <data name="RecorderAddNonModifierKey" xml:space="preserve">
+    <value>ストロークを完了するには、修飾キー以外のキーを追加してください。</value>
+  </data>
+  <data name="RecorderClickHereThenPressShortcutText" xml:space="preserve">
+    <value>ここをクリックしてショートカットキーを押してください</value>
+  </data>
+  <data name="RecorderConflictsCheckedBeforeProfileSubtitle" xml:space="preserve">
+    <value>プロファイルを保存する前に競合がチェックされます。</value>
+  </data>
+  <data name="RecorderMenuShortcut" xml:space="preserve">
+    <value>{shortcut} は「{owner}」のメニューショートカットです。</value>
+  </data>
+  <data name="RecorderNoKeysRecordedText" xml:space="preserve">
+    <value>キーが記録されていません</value>
+  </data>
+  <data name="RecorderPressKeys" xml:space="preserve">
+    <value>ショートカットのキーを押してください。Escape キーでキャンセルします。</value>
+  </data>
+  <data name="RecorderPressToAddStroke" xml:space="preserve">
+    <value>別のキーの組み合わせを押してストロークを追加するか、「ショートカットを使用」を選択してください。</value>
+  </data>
+  <data name="RecorderPressToReplace" xml:space="preserve">
+    <value>置き換える新しいショートカットを押すか、「ショートカットを使用」を選択してください。</value>
+  </data>
+  <data name="RecorderRecordShortcutTitle" xml:space="preserve">
+    <value>ショートカットを記録</value>
+  </data>
+  <data name="RecorderRemoveLastButton" xml:space="preserve">
+    <value>最後を削除</value>
+  </data>
+  <data name="RecorderReservedBySystem" xml:space="preserve">
+    <value>{shortcut} は macOS によって「{owner}」用に予約されています。Asura では受け取れません。</value>
+  </data>
+  <data name="RecorderShortcutCaptureAreaAccessibleName" xml:space="preserve">
+    <value>ショートカット入力エリア</value>
+  </data>
+  <data name="RecorderShortcutReady" xml:space="preserve">
+    <value>ショートカットを使用する準備ができました。</value>
+  </data>
+  <data name="RecorderTabMovesControlsEscapeCancelsText" xml:space="preserve">
+    <value>Tab キーでコントロールに移動、Escape キーでキャンセルします。</value>
+  </data>
+  <data name="RecorderTooManyStrokes" xml:space="preserve">
+    <value>ショートカットに設定できるストロークは最大 {maximum, number} 回までです。</value>
+  </data>
+  <data name="RecorderUseShortcutButton" xml:space="preserve">
+    <value>ショートカットを使用</value>
+  </data>
+  <data name="RegionLabel" xml:space="preserve">
+    <value>地域</value>
+  </data>
+  <data name="RemoveExtraStrokes" xml:space="preserve">
+    <value>{extra, plural, other {インポートしたショートカットのストローク数が多すぎます。修復するには # 回のストロークを削除してください。}}</value>
+  </data>
+  <data name="RestartNote" xml:space="preserve">
+    <value>言語と地域の変更は Asura の再起動後に適用されます。</value>
+  </data>
+  <data name="SecretKindApiKey" xml:space="preserve">
+    <value>API キー</value>
+  </data>
+  <data name="SecretKindCertificate" xml:space="preserve">
+    <value>証明書</value>
+  </data>
+  <data name="SecretKindOther" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="SecretKindPassphrase" xml:space="preserve">
+    <value>パスフレーズ</value>
+  </data>
+  <data name="SecretKindPassword" xml:space="preserve">
+    <value>パスワード</value>
+  </data>
+  <data name="SecretKindPrivateKey" xml:space="preserve">
+    <value>秘密鍵</value>
+  </data>
+  <data name="SecretKindToken" xml:space="preserve">
+    <value>トークン</value>
+  </data>
+  <data name="SecretVaultAccessDenied" xml:space="preserve">
+    <value>{store} によって資格情報へのアクセスが拒否されました。</value>
+  </data>
+  <data name="SecretVaultAlreadyExists" xml:space="preserve">
+    <value>その資格情報はすでに {store} に存在します。新しく追加する代わりに既存のものを選択してください。</value>
+  </data>
+  <data name="SecretVaultAuditFailed" xml:space="preserve">
+    <value>資格情報の変更は完了しましたが、Asura は監査ログに記録できませんでした。「設定」›「セキュリティとシークレット」で資格情報を確認してからもう一度お試しください。</value>
+  </data>
+  <data name="SecretVaultAuthenticationRequired" xml:space="preserve">
+    <value>続行するには {store} のロックを解除してください。</value>
+  </data>
+  <data name="SecretVaultCancelled" xml:space="preserve">
+    <value>資格情報のリクエストがキャンセルされました。</value>
+  </data>
+  <data name="SecretVaultCorruptEntry" xml:space="preserve">
+    <value>{store} に保存されている資格情報が破損しています。削除してからもう一度保存してください。</value>
+  </data>
+  <data name="SecretVaultInvalidRequest" xml:space="preserve">
+    <value>資格情報の一部の詳細が不足しています。確認してからもう一度お試しください。</value>
+  </data>
+  <data name="SecretVaultNotFound" xml:space="preserve">
+    <value>その資格情報は {store} に存在しません。もう一度保存してください。</value>
+  </data>
+  <data name="SecretVaultPlatformFailure" xml:space="preserve">
+    <value>{store} がリクエストを完了できませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="SecretVaultUnavailable" xml:space="preserve">
+    <value>{store} を利用できません。設定済みでロックが解除されていることを確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="SecurityApplicationSecurityHeading" xml:space="preserve">
+    <value>アプリケーションセキュリティ</value>
+  </data>
+  <data name="SecurityBackupKeyMissing" xml:space="preserve">
+    <value>暗号化された移行バックアップが存在しますが、その回復キーが {store} にありません。アプリケーション暗号化をオンにする前に回復キーを復元してください。</value>
+  </data>
+  <data name="SecurityBackupKeyNotKept" xml:space="preserve">
+    <value>暗号化された移行バックアップは引き続き現在の構成キーに依存していますが、{store} に保持されていませんでした。ロックが解除されていることを確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="SecurityCancelExportButton" xml:space="preserve">
+    <value>エクスポートをキャンセル</value>
+  </data>
+  <data name="SecurityCancelSessionHistoryExportAccessibleName" xml:space="preserve">
+    <value>セッション履歴のエクスポートをキャンセル</value>
+  </data>
+  <data name="SecurityChooseConnectionError" xml:space="preserve">
+    <value>この資格情報を使用する接続を選択してください。</value>
+  </data>
+  <data name="SecurityChooseConnectionWatermark" xml:space="preserve">
+    <value>接続を選択</value>
+  </data>
+  <data name="SecurityChooseFileProviderError" xml:space="preserve">
+    <value>この資格情報を使用するファイルプロバイダーを選択してください。</value>
+  </data>
+  <data name="SecurityChooseFileProviderWatermark" xml:space="preserve">
+    <value>ファイルプロバイダーを選択</value>
+  </data>
+  <data name="SecurityChooseKindError" xml:space="preserve">
+    <value>この資格情報の種類を選択してください。</value>
+  </data>
+  <data name="SecurityChoosePINLabel" xml:space="preserve">
+    <value>PIN を設定</value>
+  </data>
+  <data name="SecurityClearHistoryButton" xml:space="preserve">
+    <value>履歴を消去…</value>
+  </data>
+  <data name="SecurityClearSessionHistoryAccessibleName" xml:space="preserve">
+    <value>セッション履歴を消去</value>
+  </data>
+  <data name="SecurityConfigKeyUnavailable" xml:space="preserve">
+    <value>構成データベースのキーが利用できません。</value>
+  </data>
+  <data name="SecurityConfirmLockAppNowDescription" xml:space="preserve">
+    <value>今すぐアプリをロックするか、保護をオフにするには確認入力してください。</value>
+  </data>
+  <data name="SecurityConnectionsRoutesProvidersEveryDescription" xml:space="preserve">
+    <value>すべてのワークスペースで共有される接続、ルート、およびプロバイダー用です。</value>
+  </data>
+  <data name="SecurityCredentialIDAccessibleName" xml:space="preserve">
+    <value>資格情報 ID</value>
+  </data>
+  <data name="SecurityCredentialLastUsed" xml:space="preserve">
+    <value>最終使用：{time}</value>
+  </data>
+  <data name="SecurityCredentialsWorkspacesOwnConnectionsDescription" xml:space="preserve">
+    <value>ワークスペース独自の接続およびルートの資格情報は、そのワークスペースの設定に表示されます。</value>
+  </data>
+  <data name="SecurityCurrentPINLabel" xml:space="preserve">
+    <value>現在の PIN</value>
+  </data>
+  <data name="SecurityCurrentStartupPINAccessibleName" xml:space="preserve">
+    <value>現在の起動時 PIN</value>
+  </data>
+  <data name="SecurityDecryptFailed" xml:space="preserve">
+    <value>設定データベースを復号できませんでした。変更は行われていません。もう一度お試しください。</value>
+  </data>
+  <data name="SecurityDecryptFailedKeptKeys" xml:space="preserve">
+    <value>設定データベースを復号できなかったため、キーはそのまま保持されました。データベースが使用しているキーを確認するには、Asura を再起動してください。</value>
+  </data>
+  <data name="SecurityDeleteCredentialTooltip" xml:space="preserve">
+    <value>資格情報を削除…</value>
+  </data>
+  <data name="SecurityDeleteSelectedCredentialAccessibleName" xml:space="preserve">
+    <value>選択した資格情報を削除</value>
+  </data>
+  <data name="SecurityEditCredentialAccessibleName" xml:space="preserve">
+    <value>資格情報「{label}」を編集</value>
+  </data>
+  <data name="SecurityEnableAppEncryptionLabel" xml:space="preserve">
+    <value>アプリの暗号化を有効にする</value>
+  </data>
+  <data name="SecurityEncryptFailed" xml:space="preserve">
+    <value>設定データベースを暗号化できませんでした。変更は行われていません。もう一度お試しください。</value>
+  </data>
+  <data name="SecurityEncryptFailedKeptKeys" xml:space="preserve">
+    <value>設定データベースを暗号化できなかったため、キーはそのまま保持されました。データベースが使用しているキーを確認するには、Asura を再起動してください。</value>
+  </data>
+  <data name="SecurityEncryptionNeedsStore" xml:space="preserve">
+    <value>アプリケーションの暗号化には {store} が必要ですが、利用できません。{reason}</value>
+  </data>
+  <data name="SecurityEncryptionRequiredForVault" xml:space="preserve">
+    <value>ローカルボールトを使用するにはアプリケーションの暗号化が必要です。</value>
+  </data>
+  <data name="SecurityEncryptionUnverified" xml:space="preserve">
+    <value>前回の暗号化変更を検証できませんでした。データベースと保持されているキーを安全に照合するため、Asura を再起動してください。</value>
+  </data>
+  <data name="SecurityEncryptsConfigurationDatabasePreviewDescription" xml:space="preserve">
+    <value>構成データベース、プレビューキャッシュ、保存済みのブラウザセッションを暗号化します。暗号化をオフにすると、保存済みのブラウザセッションは削除されます。</value>
+  </data>
+  <data name="SecurityEnterTwiceTurnStartupDescription" xml:space="preserve">
+    <value>起動時保護をオンにするには、2 回入力してください。</value>
+  </data>
+  <data name="SecurityExportAllButton" xml:space="preserve">
+    <value>すべてエクスポート…</value>
+  </data>
+  <data name="SecurityExportAllSessionHistoryAccessibleName" xml:space="preserve">
+    <value>すべてのセッション履歴をエクスポート</value>
+  </data>
+  <data name="SecurityFileProviderLabel" xml:space="preserve">
+    <value>ファイルプロバイダー</value>
+  </data>
+  <data name="SecurityHistoryExportStatusAccessibleName" xml:space="preserve">
+    <value>履歴エクスポートの状態</value>
+  </data>
+  <data name="SecurityHistoryRetentionStatusAccessibleName" xml:space="preserve">
+    <value>履歴の保持状態</value>
+  </data>
+  <data name="SecurityHistorySettingsBecomeAvailableDescription" xml:space="preserve">
+    <value>保存済みの設定が読み込まれると、履歴設定が利用できるようになります。</value>
+  </data>
+  <data name="SecurityHowLongAppMayDescription" xml:space="preserve">
+    <value>操作がない状態が続いたときにアプリが自動的にロックされるまでの時間です。キー入力またはポインター操作があると操作中とみなされます。</value>
+  </data>
+  <data name="SecurityHowLongLauncherKeepsDescription" xml:space="preserve">
+    <value>開いた項目の記録をランチャーが保持する期間です。</value>
+  </data>
+  <data name="SecurityKeepSessionHistoryLabel" xml:space="preserve">
+    <value>セッション履歴を保持</value>
+  </data>
+  <data name="SecurityKeysNotAccepted" xml:space="preserve">
+    <value>{store} が暗号化キーを受け入れませんでした。ロックが解除されていることを確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="SecurityKeysNotSaved" xml:space="preserve">
+    <value>暗号化キーを保存できませんでした。プロファイルフォルダに書き込み権限があることを確認して、もう一度お試しください。</value>
+  </data>
+  <data name="SecurityKeysNotTakenBack" xml:space="preserve">
+    <value>{store} が暗号化キーを戻せなかったため、PIN 保護はオンのままになります。</value>
+  </data>
+  <data name="SecurityKeysProtectedCopiesRemain" xml:space="preserve">
+    <value>暗号化キーは保護されましたが、{store} が保護されていないコピーをすべて削除できませんでした。PIN 保護はまだ完了していません。{store} が利用可能なときにもう一度お試しください。</value>
+  </data>
+  <data name="SecurityLoadingSessionHistoryHeading" xml:space="preserve">
+    <value>セッション履歴を読み込んでいます…</value>
+  </data>
+  <data name="SecurityLocalVaultLabel" xml:space="preserve">
+    <value>ローカルボールト</value>
+  </data>
+  <data name="SecurityLockAsuraNowAccessibleName" xml:space="preserve">
+    <value>今すぐ Asura をロック</value>
+  </data>
+  <data name="SecurityLockLocalVaultAccessibleName" xml:space="preserve">
+    <value>ローカルボールトをロック</value>
+  </data>
+  <data name="SecurityLockNowButton" xml:space="preserve">
+    <value>今すぐロック</value>
+  </data>
+  <data name="SecurityLockTimeoutLabel" xml:space="preserve">
+    <value>ロックまでの時間</value>
+  </data>
+  <data name="SecurityLocksAsuraOnStartupDescription" xml:space="preserve">
+    <value>起動時および選択したアイドル時間が経過した後に Asura をロックします。</value>
+  </data>
+  <data name="SecurityManageAppEncryptionSavedCredentialsDescription" xml:space="preserve">
+    <value>アプリの暗号化と保存済みの資格情報を管理します。</value>
+  </data>
+  <data name="SecurityNeverDisplayedAgainWatermark" xml:space="preserve">
+    <value>再表示されません</value>
+  </data>
+  <data name="SecurityNewConnectionCredentialHeading" xml:space="preserve">
+    <value>新しい接続の資格情報</value>
+  </data>
+  <data name="SecurityNewFileProviderCredentialHeading" xml:space="preserve">
+    <value>新しいファイルプロバイダーの資格情報</value>
+  </data>
+  <data name="SecurityNewStartupPINAccessibleName" xml:space="preserve">
+    <value>新しい起動時 PIN</value>
+  </data>
+  <data name="SecurityNoStoredCredentialsHeading" xml:space="preserve">
+    <value>保存された資格情報はありません</value>
+  </data>
+  <data name="SecurityOffUnlessTurnOnDescription" xml:space="preserve">
+    <value>オンにしない限り無効です。オンにすると、ランチャーは開いた項目の名前と場所のみを記録します。コマンド、出力、環境変数の値、資格情報は一切記録されません。</value>
+  </data>
+  <data name="SecurityPassphraseRefused" xml:space="preserve">
+    <value>このパスフレーズではボールトのロックを解除できませんでした。</value>
+  </data>
+  <data name="SecurityPassphraseTooShort" xml:space="preserve">
+    <value>{count, plural, other {# 文字}}以上のパスフレーズを使用してください。</value>
+  </data>
+  <data name="SecurityPinKeyMissing" xml:space="preserve">
+    <value>{store} から PIN 保護キーが返されませんでした。ロックが解除されていることを確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="SecurityPinKeyNotAccepted" xml:space="preserve">
+    <value>{store} が PIN 保護キーを受け入れませんでした。ロックが解除されていることを確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="SecurityPinRefused" xml:space="preserve">
+    <value>PIN が正しくありません。</value>
+  </data>
+  <data name="SecurityPinRefusedRetry" xml:space="preserve">
+    <value>PIN が正しくありません。{seconds} 秒後にもう一度お試しください。</value>
+  </data>
+  <data name="SecurityPinSavedCopiesRemain" xml:space="preserve">
+    <value>PIN は保存されましたが、{store} が暗号化キーの保護されていないコピーをすべて削除できませんでした。PIN 保護はまだ完了していません。{store} が利用可能なときに、もう一度 PIN を保存してください。</value>
+  </data>
+  <data name="SecurityPinTooOld" xml:space="preserve">
+    <value>この PIN はシール済みキーの導入前に設定されたものです。保護を一度オフにしてから再度オンにし、更新してください。</value>
+  </data>
+  <data name="SecurityPinTooShort" xml:space="preserve">
+    <value>PIN は 4 文字以上にする必要があります。</value>
+  </data>
+  <data name="SecurityProductionPasswordWatermark" xml:space="preserve">
+    <value>本番用パスワード</value>
+  </data>
+  <data name="SecurityProductionProviderCredentialWatermark" xml:space="preserve">
+    <value>本番用プロバイダー資格情報</value>
+  </data>
+  <data name="SecurityProtectionNeedsStore" xml:space="preserve">
+    <value>起動時保護には {store} が必要ですが、利用できません。{reason}</value>
+  </data>
+  <data name="SecurityProtectionRequiredForVault" xml:space="preserve">
+    <value>ローカルボールトを使用するには起動時保護が必要です。</value>
+  </data>
+  <data name="SecurityRepeatPINWatermark" xml:space="preserve">
+    <value>PIN を再入力</value>
+  </data>
+  <data name="SecurityRepeatStartupPINAccessibleName" xml:space="preserve">
+    <value>起動時 PIN を再入力</value>
+  </data>
+  <data name="SecurityResetUnreadableHistoryButton" xml:space="preserve">
+    <value>読み取れない履歴をリセット…</value>
+  </data>
+  <data name="SecurityResetUnreadableSessionHistoryAccessibleName" xml:space="preserve">
+    <value>読み取れないセッション履歴をリセット</value>
+  </data>
+  <data name="SecuritySaveProviderFirstThenText" xml:space="preserve">
+    <value>最初にプロバイダーを保存してから、その資格情報を保管して選択してください。</value>
+  </data>
+  <data name="SecuritySavedCredentialsAppearHereDescription" xml:space="preserve">
+    <value>保存された資格情報がここに表示されます。</value>
+  </data>
+  <data name="SecuritySavedCredentialsHeading" xml:space="preserve">
+    <value>保存済みの資格情報</value>
+  </data>
+  <data name="SecuritySessionHistoryHeading" xml:space="preserve">
+    <value>セッション履歴</value>
+  </data>
+  <data name="SecuritySessionHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>セッション履歴の保持期間</value>
+  </data>
+  <data name="SecuritySessionHistoryUnavailableHeading" xml:space="preserve">
+    <value>セッション履歴を利用できません</value>
+  </data>
+  <data name="SecurityStartupCacheKeyUnreadable" xml:space="preserve">
+    <value>ローカル保管庫がキャッシュキーを読み取れませんでした。バックアップからプロファイルファイルを復元してください。</value>
+  </data>
+  <data name="SecurityStartupConfigKeyMissing" xml:space="preserve">
+    <value>構成データベースは暗号化されていますが、そのキーが {store} にありません。データは保持されています。もう一度お試しいただくか、別の復旧用ワークスペースを開いてください。</value>
+  </data>
+  <data name="SecurityStartupConfigKeyUnreadable" xml:space="preserve">
+    <value>ローカル保管庫が構成キーを読み取れませんでした。バックアップからプロファイルファイルを復元してください。</value>
+  </data>
+  <data name="SecurityStartupDatabaseTruncated" xml:space="preserve">
+    <value>構成データベースが切り詰められているため、安全に開くことができません。データは保持されています。もう一度お試しいただくか、別の復旧用ワークスペースを開いてください。</value>
+  </data>
+  <data name="SecurityStartupDatabaseUnencrypted" xml:space="preserve">
+    <value>ローカル保管庫の構成データベースが予期せず暗号化されていない状態です。続行するには暗号化されたプロファイルを復元してください。</value>
+  </data>
+  <data name="SecurityStartupProtectionHeading" xml:space="preserve">
+    <value>起動時保護</value>
+  </data>
+  <data name="SecurityStartupProtectionIsntAvailableText" xml:space="preserve">
+    <value>起動時保護は、このバージョンの Asura では利用できません。</value>
+  </data>
+  <data name="SecurityStartupProtectionOnText" xml:space="preserve">
+    <value>起動時保護はオンです。</value>
+  </data>
+  <data name="SecurityStoreConnectionCredentialAccessibleName" xml:space="preserve">
+    <value>接続の資格情報を保存</value>
+  </data>
+  <data name="SecurityStoreCredentialButton" xml:space="preserve">
+    <value>資格情報を保存</value>
+  </data>
+  <data name="SecurityStoreFileProviderCredentialAccessibleName" xml:space="preserve">
+    <value>ファイルプロバイダーの資格情報を保存</value>
+  </data>
+  <data name="SecurityStoredCredentialsAccessibleName" xml:space="preserve">
+    <value>保存済みの資格情報</value>
+  </data>
+  <data name="SecurityTurnOffButton" xml:space="preserve">
+    <value>オフにする</value>
+  </data>
+  <data name="SecurityTurnOffStartupProtectionAccessibleName" xml:space="preserve">
+    <value>起動時保護をオフにする</value>
+  </data>
+  <data name="SecurityTurnOnButton" xml:space="preserve">
+    <value>オンにする</value>
+  </data>
+  <data name="SecurityTurnOnStartupProtectionAccessibleName" xml:space="preserve">
+    <value>起動時保護をオンにする</value>
+  </data>
+  <data name="SecurityUseCredentialWhenEditingConnectionText" xml:space="preserve">
+    <value>接続を編集するときにこの資格情報を使用します。</value>
+  </data>
+  <data name="SecurityVaultAlreadyOpening" xml:space="preserve">
+    <value>保管庫はすでに開く処理中です。</value>
+  </data>
+  <data name="SecurityVaultLocked" xml:space="preserve">
+    <value>保管庫はロックされています。</value>
+  </data>
+  <data name="SecurityWorkspacesTheirOwnCredentialsLabel" xml:space="preserve">
+    <value>独自の資格情報を持つワークスペース</value>
+  </data>
+  <data name="SettingsWindowTitle" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="ShortcutContextBrowser" xml:space="preserve">
+    <value>ブラウザ</value>
+  </data>
+  <data name="ShortcutContextGlobal" xml:space="preserve">
+    <value>グローバル</value>
+  </data>
+  <data name="ShortcutContextModal" xml:space="preserve">
+    <value>モーダル</value>
+  </data>
+  <data name="ShortcutContextPanel" xml:space="preserve">
+    <value>パネル</value>
+  </data>
+  <data name="ShortcutContextQuickTerminal" xml:space="preserve">
+    <value>クイックターミナル</value>
+  </data>
+  <data name="ShortcutContextTab" xml:space="preserve">
+    <value>タブ</value>
+  </data>
+  <data name="ShortcutContextTerminal" xml:space="preserve">
+    <value>ターミナル</value>
+  </data>
+  <data name="ShortcutContextTextEditing" xml:space="preserve">
+    <value>テキスト編集</value>
+  </data>
+  <data name="ShortcutContextWindow" xml:space="preserve">
+    <value>ウィンドウ</value>
+  </data>
+  <data name="ShortcutContextWorkspace" xml:space="preserve">
+    <value>ワークスペース</value>
+  </data>
+  <data name="ShortcutOwnerApplicationWindows" xml:space="preserve">
+    <value>アプリケーションウインドウ</value>
+  </data>
+  <data name="ShortcutOwnerBrowserReload" xml:space="preserve">
+    <value>ブラウザパネルの「ページを再読み込み」</value>
+  </data>
+  <data name="ShortcutOwnerCharacterViewer" xml:space="preserve">
+    <value>文字ビューア</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseAddRow" xml:space="preserve">
+    <value>データベースパネルの「行を追加」</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseCellEditor" xml:space="preserve">
+    <value>データベースパネルの「セルエディターを開く…」</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseCopyCell" xml:space="preserve">
+    <value>データベースパネルの「セルの値をコピー」</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseRefresh" xml:space="preserve">
+    <value>データベースパネルの「更新」</value>
+  </data>
+  <data name="ShortcutOwnerDock" xml:space="preserve">
+    <value>Dock の表示/非表示を切り替え</value>
+  </data>
+  <data name="ShortcutOwnerFilesMoveToTrash" xml:space="preserve">
+    <value>ファイルパネルの「ゴミ箱に移動」</value>
+  </data>
+  <data name="ShortcutOwnerFilesNewFolder" xml:space="preserve">
+    <value>ファイルパネルの「新規フォルダ…」</value>
+  </data>
+  <data name="ShortcutOwnerFilesOpen" xml:space="preserve">
+    <value>ファイルパネルの「開く」</value>
+  </data>
+  <data name="ShortcutOwnerFocusDock" xml:space="preserve">
+    <value>Dock にフォーカスを移動</value>
+  </data>
+  <data name="ShortcutOwnerFocusMenuBar" xml:space="preserve">
+    <value>メニューバーにフォーカスを移動</value>
+  </data>
+  <data name="ShortcutOwnerFocusStatusMenus" xml:space="preserve">
+    <value>状況メニューにフォーカスを移動</value>
+  </data>
+  <data name="ShortcutOwnerFocusToolbar" xml:space="preserve">
+    <value>ウインドウのツールバーにフォーカスを移動</value>
+  </data>
+  <data name="ShortcutOwnerFocusWindow" xml:space="preserve">
+    <value>アクティブなウインドウまたは次のウインドウにフォーカスを移動</value>
+  </data>
+  <data name="ShortcutOwnerForceQuit" xml:space="preserve">
+    <value>強制終了</value>
+  </data>
+  <data name="ShortcutOwnerHelp" xml:space="preserve">
+    <value>ヘルプ</value>
+  </data>
+  <data name="ShortcutOwnerHideAsura" xml:space="preserve">
+    <value>Asura を非表示</value>
+  </data>
+  <data name="ShortcutOwnerHideOthers" xml:space="preserve">
+    <value>ほかを非表示</value>
+  </data>
+  <data name="ShortcutOwnerKeyboardAccess" xml:space="preserve">
+    <value>キーボードアクセスのオン/オフを切り替え</value>
+  </data>
+  <data name="ShortcutOwnerLockScreen" xml:space="preserve">
+    <value>画面をロック</value>
+  </data>
+  <data name="ShortcutOwnerLogOut" xml:space="preserve">
+    <value>ログアウト</value>
+  </data>
+  <data name="ShortcutOwnerLookUp" xml:space="preserve">
+    <value>調べる</value>
+  </data>
+  <data name="ShortcutOwnerMinimizeAll" xml:space="preserve">
+    <value>すべてをしまう</value>
+  </data>
+  <data name="ShortcutOwnerNextInputSource" xml:space="preserve">
+    <value>次の入力ソースを選択</value>
+  </data>
+  <data name="ShortcutOwnerNextWindow" xml:space="preserve">
+    <value>次のウインドウにフォーカスを移動</value>
+  </data>
+  <data name="ShortcutOwnerPreviousInputSource" xml:space="preserve">
+    <value>前の入力ソースを選択</value>
+  </data>
+  <data name="ShortcutOwnerPreviousWindow" xml:space="preserve">
+    <value>前のウインドウにフォーカスを移動</value>
+  </data>
+  <data name="ShortcutOwnerQuitAsura" xml:space="preserve">
+    <value>Asura を終了</value>
+  </data>
+  <data name="ShortcutOwnerScreenshot" xml:space="preserve">
+    <value>スクリーンショット</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotOptions" xml:space="preserve">
+    <value>スクリーンショットと収録のオプション</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotSelection" xml:space="preserve">
+    <value>選択部分のスクリーンショット</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotToClipboard" xml:space="preserve">
+    <value>スクリーンショットをクリップボードに保存</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotTouchBar" xml:space="preserve">
+    <value>Touch Bar のスクリーンショット</value>
+  </data>
+  <data name="ShortcutOwnerSelectionScreenshotToClipboard" xml:space="preserve">
+    <value>選択部分のスクリーンショットをクリップボードに保存</value>
+  </data>
+  <data name="ShortcutOwnerSpaceLeft" xml:space="preserve">
+    <value>左の操作スペースに移動</value>
+  </data>
+  <data name="ShortcutOwnerSpaceRight" xml:space="preserve">
+    <value>右の操作スペースに移動</value>
+  </data>
+  <data name="ShortcutOwnerSpotlightInFinder" xml:space="preserve">
+    <value>Finder の検索ウインドウを表示</value>
+  </data>
+  <data name="ShortcutOwnerSwitchApps" xml:space="preserve">
+    <value>App を切り替え</value>
+  </data>
+  <data name="ShortcutOwnerTabFocusMode" xml:space="preserve">
+    <value>Tab キーによるフォーカスの移動方法を変更</value>
+  </data>
+  <data name="ShortcutsActionsText" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="ShortcutsActiveApplicationProfile" xml:space="preserve">
+    <value>アクティブなアプリケーションプロファイル · {name}</value>
+  </data>
+  <data name="ShortcutsApplicationPrefixHeading" xml:space="preserve">
+    <value>アプリケーションプレフィックス</value>
+  </data>
+  <data name="ShortcutsCantSave" xml:space="preserve">
+    <value>ショートカットをまだ保存できません。競合をすべて解決してから、もう一度保存してください。</value>
+  </data>
+  <data name="ShortcutsCategoryText" xml:space="preserve">
+    <value>カテゴリ</value>
+  </data>
+  <data name="ShortcutsChangeSearchQueryChooseDescription" xml:space="preserve">
+    <value>検索クエリを変更するか、別のプロファイルを選択してください。</value>
+  </data>
+  <data name="ShortcutsClearApplicationPrefixAccessibleName" xml:space="preserve">
+    <value>アプリケーションプレフィックスを消去</value>
+  </data>
+  <data name="ShortcutsClonePresetButton" xml:space="preserve">
+    <value>プリセットを複製</value>
+  </data>
+  <data name="ShortcutsClonePresetToEdit" xml:space="preserve">
+    <value>組み込みショートカットのコピーを編集するには、「プリセットを複製」を選択してください。</value>
+  </data>
+  <data name="ShortcutsClonedProfileName" xml:space="preserve">
+    <value>{name} のコピー</value>
+  </data>
+  <data name="ShortcutsCommandText" xml:space="preserve">
+    <value>コマンド</value>
+  </data>
+  <data name="ShortcutsContextText" xml:space="preserve">
+    <value>コンテキスト</value>
+  </data>
+  <data name="ShortcutsDiscardChangesDetail" xml:space="preserve">
+    <value>未保存のショートカット、プレフィックス、および競合の解決内容が失われます。</value>
+  </data>
+  <data name="ShortcutsDiscardChangesHeading" xml:space="preserve">
+    <value>キーボードショートカットの変更を破棄しますか？</value>
+  </data>
+  <data name="ShortcutsFilterCommandsShortcutsWatermark" xml:space="preserve">
+    <value>コマンドまたはショートカットをフィルター</value>
+  </data>
+  <data name="ShortcutsFilterKeyboardShortcutsAccessibleName" xml:space="preserve">
+    <value>キーボードショートカットをフィルター</value>
+  </data>
+  <data name="ShortcutsKeyboardShortcutProfileAccessibleName" xml:space="preserve">
+    <value>キーボードショートカットプロファイル</value>
+  </data>
+  <data name="ShortcutsMsText" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="ShortcutsNewProfileUnsaved" xml:space="preserve">
+    <value>新しいショートカットプロファイルはまだ保存されていません。</value>
+  </data>
+  <data name="ShortcutsNewestCustomApplicationProfileText" xml:space="preserve">
+    <value>最新のカスタムアプリケーションプロファイルがアクティブになっています。tmux 風のプレフィックスを使用するには、そのプリセットを選択して複製してください。</value>
+  </data>
+  <data name="ShortcutsNoMatchingShortcutsHeading" xml:space="preserve">
+    <value>一致するショートカットがありません</value>
+  </data>
+  <data name="ShortcutsNoPrefix" xml:space="preserve">
+    <value>プレフィックスなし</value>
+  </data>
+  <data name="ShortcutsOnUnknownSequenceLabel" xml:space="preserve">
+    <value>不明なシーケンスの動作</value>
+  </data>
+  <data name="ShortcutsPrefixSingleKeystroke" xml:space="preserve">
+    <value>プレフィックスは 1 回のキーストロークにする必要があります。</value>
+  </data>
+  <data name="ShortcutsPrefixTimeoutMillisecondsAccessibleName" xml:space="preserve">
+    <value>プレフィックスのタイムアウト（ミリ秒）</value>
+  </data>
+  <data name="ShortcutsPresetMissing" xml:space="preserve">
+    <value>その組み込みショートカットプリセットはもう存在しません。</value>
+  </data>
+  <data name="ShortcutsPresetReadOnly" xml:space="preserve">
+    <value>組み込みプリセットは読み取り専用です。カスタマイズするには、このプリセットを複製してください。</value>
+  </data>
+  <data name="ShortcutsProfileHeading" xml:space="preserve">
+    <value>プロファイル</value>
+  </data>
+  <data name="ShortcutsProfileMissing" xml:space="preserve">
+    <value>そのショートカットプロファイルはもう存在しません。</value>
+  </data>
+  <data name="ShortcutsProfileSaved" xml:space="preserve">
+    <value>ショートカットプロファイルを保存しました。</value>
+  </data>
+  <data name="ShortcutsProfileStatePreset" xml:space="preserve">
+    <value>プリセット</value>
+  </data>
+  <data name="ShortcutsProfileStateUnsaved" xml:space="preserve">
+    <value>未保存</value>
+  </data>
+  <data name="ShortcutsRecordButton" xml:space="preserve">
+    <value>記録…</value>
+  </data>
+  <data name="ShortcutsRecordForCommandAccessibleName" xml:space="preserve">
+    <value>{command} のショートカットを記録</value>
+  </data>
+  <data name="ShortcutsRecordPrefixButton" xml:space="preserve">
+    <value>プレフィックスを記録…</value>
+  </data>
+  <data name="ShortcutsRecordUnbindResetCheckDescription" xml:space="preserve">
+    <value>アプリケーションおよびターミナルのショートカットを記録、割り当て解除、リセット、確認できます。保存を妨げる競合があるショートカットは保存できません。</value>
+  </data>
+  <data name="ShortcutsRepeatableLabel" xml:space="preserve">
+    <value>連続入力可能</value>
+  </data>
+  <data name="ShortcutsRepeatablePrefixAccessibleName" xml:space="preserve">
+    <value>連続入力可能なプレフィックス</value>
+  </data>
+  <data name="ShortcutsResetButton" xml:space="preserve">
+    <value>リセット</value>
+  </data>
+  <data name="ShortcutsResetProfileButton" xml:space="preserve">
+    <value>プロファイルをリセット</value>
+  </data>
+  <data name="ShortcutsResolveConflicts" xml:space="preserve">
+    <value>{count, plural, other {保存する前に # 件の競合を解決してください。}}</value>
+  </data>
+  <data name="ShortcutsRowStateActive" xml:space="preserve">
+    <value>有効</value>
+  </data>
+  <data name="ShortcutsRowStateConflict" xml:space="preserve">
+    <value>競合</value>
+  </data>
+  <data name="ShortcutsRowStateNeverFires" xml:space="preserve">
+    <value>動作しない</value>
+  </data>
+  <data name="ShortcutsRowStateUnbound" xml:space="preserve">
+    <value>未割り当て</value>
+  </data>
+  <data name="ShortcutsSaveShortcutsButton" xml:space="preserve">
+    <value>ショートカットを保存</value>
+  </data>
+  <data name="ShortcutsSelectPresetToClone" xml:space="preserve">
+    <value>複製する組み込みショートカットプリセットを選択してください。</value>
+  </data>
+  <data name="ShortcutsSelectProfileBeforeSaving" xml:space="preserve">
+    <value>保存する前にショートカットプロファイルを選択してください。</value>
+  </data>
+  <data name="ShortcutsShortcutConflictsBlockSavingHeading" xml:space="preserve">
+    <value>ショートカットの競合により保存できません</value>
+  </data>
+  <data name="ShortcutsShortcutProfileLabel" xml:space="preserve">
+    <value>ショートカットプロファイル</value>
+  </data>
+  <data name="ShortcutsShortcutText" xml:space="preserve">
+    <value>ショートカット</value>
+  </data>
+  <data name="ShortcutsShortcutsBlockingConflictsCantSavedDescription" xml:space="preserve">
+    <value>保存を妨げる競合があるショートカットは保存できません。</value>
+  </data>
+  <data name="ShortcutsShortcutsCommandsVersionDoesntText" xml:space="preserve">
+    <value>このバージョンで認識されないコマンドのショートカットも保持されるため、古いバージョンによって消去されることはありません。</value>
+  </data>
+  <data name="ShortcutsShortcutsText" xml:space="preserve">
+    <value>ショートカット</value>
+  </data>
+  <data name="ShortcutsStatusText" xml:space="preserve">
+    <value>状態</value>
+  </data>
+  <data name="ShortcutsTimeoutLabel" xml:space="preserve">
+    <value>タイムアウト</value>
+  </data>
+  <data name="ShortcutsUnbindButton" xml:space="preserve">
+    <value>割り当て解除</value>
+  </data>
+  <data name="ShortcutsUnsavedChanges" xml:space="preserve">
+    <value>未保存のショートカット変更があります。</value>
+  </data>
+  <data name="ShortcutsUnsavedShortcutsRemainEditorDescription" xml:space="preserve">
+    <value>未保存のショートカットはエディターに残っています。マークされた競合を解決してから、同じ下書きを保存してください。</value>
+  </data>
+  <data name="ShortcutsUntilTimeoutPassesFurtherDescription" xml:space="preserve">
+    <value>タイムアウトが経過するまでは、プレフィックスを押し直さなくても次のショートカットが機能します。</value>
+  </data>
+  <data name="SlotCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {スロットなし} other {# 個のスロット}}</value>
+  </data>
+  <data name="SnapshotCount" xml:space="preserve">
+    <value>{count, plural, other {# 件のスナップショット}}</value>
+  </data>
+  <data name="StorageAlreadyEmpty" xml:space="preserve">
+    <value>選択したアプリ管理ストレージはすでに空でした。</value>
+  </data>
+  <data name="StorageAppManagedCacheLogsHeading" xml:space="preserve">
+    <value>アプリ管理キャッシュとログ</value>
+  </data>
+  <data name="StorageCacheDescription" xml:space="preserve">
+    <value>Asura 専用のキャッシュ場所に保存されている一時ファイルです。</value>
+  </data>
+  <data name="StorageCacheTitle" xml:space="preserve">
+    <value>アプリ管理キャッシュ</value>
+  </data>
+  <data name="StorageCanceled" xml:space="preserve">
+    <value>アプリ管理ストレージの操作がキャンセルされました。</value>
+  </data>
+  <data name="StorageCanceledBeforeRemoval" xml:space="preserve">
+    <value>ファイルが削除される前に、アプリ管理ストレージの操作がキャンセルされました。</value>
+  </data>
+  <data name="StorageClearButton" xml:space="preserve">
+    <value>消去…</value>
+  </data>
+  <data name="StorageClearCacheAccessibleName" xml:space="preserve">
+    <value>Asura アプリ管理キャッシュを消去</value>
+  </data>
+  <data name="StorageClearFailed" xml:space="preserve">
+    <value>選択したファイルを消去できませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="StorageClearLogsAccessibleName" xml:space="preserve">
+    <value>非アクティブな Asura アプリケーションログを消去</value>
+  </data>
+  <data name="StorageCleared" xml:space="preserve">
+    <value>{files}（{size}）を消去しました。</value>
+  </data>
+  <data name="StorageClearedReloading" xml:space="preserve">
+    <value>{status} 現在のアプリ管理ストレージのメタデータを読み込んでいます…</value>
+  </data>
+  <data name="StorageClearing" xml:space="preserve">
+    <value>{name} を消去しています…</value>
+  </data>
+  <data name="StorageClickRefreshSeeWhatDescription" xml:space="preserve">
+    <value>Asura が保存している内容を確認するには、「更新」をクリックしてください。</value>
+  </data>
+  <data name="StorageFilesAsuraKeepsOwnDescription" xml:space="preserve">
+    <value>Asura が独自のキャッシュフォルダおよびログフォルダに保持しているファイルです。使用中のログは表示されません。</value>
+  </data>
+  <data name="StorageFilesTakeUp" xml:space="preserve">
+    <value>{count, plural, other {# 個のファイルが合計 {size} を使用しています。}}</value>
+  </data>
+  <data name="StorageLoadFailed" xml:space="preserve">
+    <value>キャッシュとログの詳細を読み込めませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="StorageLoading" xml:space="preserve">
+    <value>アプリ管理キャッシュとログのメタデータを読み込んでいます…</value>
+  </data>
+  <data name="StorageLoadingCacheLogDetailsHeading" xml:space="preserve">
+    <value>キャッシュとログの詳細を読み込んでいます…</value>
+  </data>
+  <data name="StorageLogsDescription" xml:space="preserve">
+    <value>過去の Asura 実行時に保存されたログです。このバージョンの Asura では現在の実行ログは保持されません。</value>
+  </data>
+  <data name="StorageLogsTitle" xml:space="preserve">
+    <value>非アクティブなアプリケーションログ</value>
+  </data>
+  <data name="StorageMetadataUnavailable" xml:space="preserve">
+    <value>アプリ管理キャッシュとログのメタデータを利用できません。それ以降のファイルは削除されませんでした。</value>
+  </data>
+  <data name="StorageNothingListedYetHeading" xml:space="preserve">
+    <value>まだ一覧はありません</value>
+  </data>
+  <data name="StorageNothingRemovedWhileAsuraDescription" xml:space="preserve">
+    <value>Asura がストレージを確認している間は何も削除されません。</value>
+  </data>
+  <data name="StorageNothingStored" xml:space="preserve">
+    <value>アプリ管理キャッシュファイルや非アクティブな永続ログは保存されていません。</value>
+  </data>
+  <data name="StorageNothingWasRemovedClickDescription" xml:space="preserve">
+    <value>何も削除されませんでした。もう一度試すには「更新」をクリックしてください。</value>
+  </data>
+  <data name="StoragePartialRemoval" xml:space="preserve">
+    <value>{files} を削除しましたが、クリーンアップが完了しませんでした。更新してからもう一度お試しください。</value>
+  </data>
+  <data name="StorageRefreshCacheLogListAccessibleName" xml:space="preserve">
+    <value>キャッシュとログの一覧を更新</value>
+  </data>
+  <data name="StorageReloadFailed" xml:space="preserve">
+    <value>{status} キャッシュとログの最新詳細を読み込めませんでした。更新してもう一度お試しください。</value>
+  </data>
+  <data name="StorageSavedWorkspacesScreensConnectionsText" xml:space="preserve">
+    <value>保存済みのワークスペース、画面、接続、シークレット、履歴、復旧用スナップショット、ターミナルの内容、システムキャッシュ、デバッグトレース、および使用中のログがここから消去されることはありません。</value>
+  </data>
+  <data name="StorageStatusAccessibleName" xml:space="preserve">
+    <value>アプリ管理ストレージの状態: {status}</value>
+  </data>
+  <data name="StorageStorageCouldntCheckedHeading" xml:space="preserve">
+    <value>ストレージを確認できませんでした</value>
+  </data>
+  <data name="StrokesOfMaximum" xml:space="preserve">
+    <value>{count, number} / {maximum, plural, other {# ストローク}}</value>
+  </data>
+  <data name="SystemDefault" xml:space="preserve">
+    <value>システムデフォルト</value>
+  </data>
+  <data name="SystemDefaultWithValue" xml:space="preserve">
+    <value>システムデフォルト（{value}）</value>
+  </data>
+  <data name="TabCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {タブなし} other {# 個のタブ}}</value>
+  </data>
+  <data name="TerminalAskBeforeClosingRunningSessionsLabel" xml:space="preserve">
+    <value>実行中のセッションを閉じる前に確認する</value>
+  </data>
+  <data name="TerminalBellLabel" xml:space="preserve">
+    <value>ベル</value>
+  </data>
+  <data name="TerminalBlinkCursorLabel" xml:space="preserve">
+    <value>カーソルを点滅させる</value>
+  </data>
+  <data name="TerminalClipboardReadLabel" xml:space="preserve">
+    <value>クリップボードの読み取り</value>
+  </data>
+  <data name="TerminalClipboardWriteLabel" xml:space="preserve">
+    <value>クリップボードへの書き込み</value>
+  </data>
+  <data name="TerminalCompatibilityLabel" xml:space="preserve">
+    <value>互換性</value>
+  </data>
+  <data name="TerminalConnectionStartupSettingsLiveText" xml:space="preserve">
+    <value>接続の起動時設定は、各保存済み接続または保存済み画面パネルに保持されます。このプロファイルではターミナルの動作と描画のみを制御します。</value>
+  </data>
+  <data name="TerminalContinuityHeading" xml:space="preserve">
+    <value>継続性</value>
+  </data>
+  <data name="TerminalCursorBufferHeading" xml:space="preserve">
+    <value>カーソルとバッファ</value>
+  </data>
+  <data name="TerminalCursorShapeLabel" xml:space="preserve">
+    <value>カーソルの形状</value>
+  </data>
+  <data name="TerminalCustomizeTerminalBehaviorAppearanceDescription" xml:space="preserve">
+    <value>ターミナルの動作と外観をカスタマイズします。変更は新しいセッションに適用されます。</value>
+  </data>
+  <data name="TerminalEnableIMEInputLabel" xml:space="preserve">
+    <value>IME 入力を有効にする</value>
+  </data>
+  <data name="TerminalEndManagedRemoteSessionAccessibleName" xml:space="preserve">
+    <value>管理対象のリモートセッションを終了</value>
+  </data>
+  <data name="TerminalEndSessionButton" xml:space="preserve">
+    <value>セッションを終了</value>
+  </data>
+  <data name="TerminalForgetButton" xml:space="preserve">
+    <value>記録を削除</value>
+  </data>
+  <data name="TerminalForgetManagedRemoteSessionRecordAccessibleName" xml:space="preserve">
+    <value>管理対象のリモートセッション記録を削除</value>
+  </data>
+  <data name="TerminalHowCaretDrawnHowDescription" xml:space="preserve">
+    <value>キャレットの描画方法と、各セッションが保持する履歴の量を設定します。</value>
+  </data>
+  <data name="TerminalInputSafetyHeading" xml:space="preserve">
+    <value>入力と安全性</value>
+  </data>
+  <data name="TerminalIntegrationCompatibilityHeading" xml:space="preserve">
+    <value>統合と互換性</value>
+  </data>
+  <data name="TerminalManagedRemoteSessionsHeading" xml:space="preserve">
+    <value>管理対象のリモートセッション</value>
+  </data>
+  <data name="TerminalMultiplexSSHTerminalsLabel" xml:space="preserve">
+    <value>SSH ターミナルを多重化する</value>
+  </data>
+  <data name="TerminalNewSSHTerminalsUseDescription" xml:space="preserve">
+    <value>新しい SSH ターミナルではアプリ管理の tmux セッションが使用され、フォールバックとして GNU Screen が使用されます。切断したり Asura を閉じたりしてもセッションは維持され、パネル、タブ、またはワークスペースを明示的に閉じると終了します。</value>
+  </data>
+  <data name="TerminalNoManagedRemoteSessionsText" xml:space="preserve">
+    <value>管理対象のリモートセッションはありません</value>
+  </data>
+  <data name="TerminalOpenTerminalLinksLabel" xml:space="preserve">
+    <value>ターミナル内のリンクを開く</value>
+  </data>
+  <data name="TerminalScrollbackLinesLabel" xml:space="preserve">
+    <value>スクロールバック行数</value>
+  </data>
+  <data name="TerminalSessionsCreatedAsuraRemainDescription" xml:space="preserve">
+    <value>Asura によって作成されたセッションは、終了するか記録を削除するまでここに残ります。</value>
+  </data>
+  <data name="TerminalShellIntegrationLabel" xml:space="preserve">
+    <value>シェル統合</value>
+  </data>
+  <data name="TerminalTerminalKeymapLabel" xml:space="preserve">
+    <value>ターミナルキーマップ</value>
+  </data>
+  <data name="TerminalTerminalSettingsApplyNewSessionsDescription" xml:space="preserve">
+    <value>ターミナル設定は新しいセッションに適用されます。</value>
+  </data>
+  <data name="TimeFormatLabel" xml:space="preserve">
+    <value>時刻の形式</value>
+  </data>
+  <data name="TipAddPanel" xml:space="preserve">
+    <value>パネルを追加</value>
+  </data>
+  <data name="TipCloseTab" xml:space="preserve">
+    <value>タブを閉じる</value>
+  </data>
+  <data name="TipNewTab" xml:space="preserve">
+    <value>新しいタブ</value>
+  </data>
+  <data name="TipRunStatement" xml:space="preserve">
+    <value>ステートメントを実行</value>
+  </data>
+  <data name="TipToggleAgentPanel" xml:space="preserve">
+    <value>エージェントパネルを表示または非表示</value>
+  </data>
+  <data name="TwelveHour" xml:space="preserve">
+    <value>12 時間制</value>
+  </data>
+  <data name="TwentyFourHour" xml:space="preserve">
+    <value>24 時間制</value>
+  </data>
+  <data name="VaultDpapiStatus" xml:space="preserve">
+    <value>資格情報は Windows ユーザーアカウント用に暗号化されています。</value>
+  </data>
+  <data name="VaultDpapiUnavailable" xml:space="preserve">
+    <value>Windows DPAPI 保管庫は Windows でのみ利用できます。</value>
+  </data>
+  <data name="VaultInstallSecretTool" xml:space="preserve">
+    <value>{store} にパスワードを保存するには、libsecret の secret-tool コマンドをインストールしてから Asura を再起動してください。</value>
+  </data>
+  <data name="VaultKeychainUnavailable" xml:space="preserve">
+    <value>Keychain Services は macOS でのみ利用できます。</value>
+  </data>
+  <data name="VaultMemoryOnlyStatus" xml:space="preserve">
+    <value>資格情報は現在のプロセスでのみ利用可能であり、再起動すると保持されません。</value>
+  </data>
+  <data name="VaultOpenFailed" xml:space="preserve">
+    <value>Asura は {store} を開けませんでした。Asura を再起動してから、もう一度お試しください。</value>
+  </data>
+  <data name="VaultPassphraseStatus" xml:space="preserve">
+    <value>資格情報は保管庫のパスフレーズで暗号化されています。</value>
+  </data>
+  <data name="VaultPlatformUnsupported" xml:space="preserve">
+    <value>Asura はこのオペレーティングシステムにパスワードやキーを保存できません。</value>
+  </data>
+  <data name="VaultSecretServiceUnavailable" xml:space="preserve">
+    <value>Secret Service を使用するには、Linux と利用可能な secret-tool 実行ファイルが必要です。</value>
+  </data>
+  <data name="VaultStoredInLoginStatus" xml:space="preserve">
+    <value>資格情報はログイン {store} に保存されています。</value>
+  </data>
+  <data name="VaultStoredInStatus" xml:space="preserve">
+    <value>資格情報は {store} に保存されています。</value>
+  </data>
+  <data name="VaultWindowsOnly" xml:space="preserve">
+    <value>{store} は Windows でのみ利用できます。</value>
+  </data>
+  <data name="WarningCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {警告なし} other {# 件の警告}}</value>
+  </data>
+  <data name="WorkspacesAsuraUsesAppleContainerText" xml:space="preserve">
+    <value>Asura はこの Mac で Apple container を使用して、分離された各ワークスペースを独自の永続環境で実行します。Apple container をインストールして起動してから、Asura を再起動してください。</value>
+  </data>
+  <data name="WorkspacesCustomAIButton" xml:space="preserve">
+    <value>カスタム AI</value>
+  </data>
+  <data name="WorkspacesCustomNetworkButton" xml:space="preserve">
+    <value>カスタムネットワーク</value>
+  </data>
+  <data name="WorkspacesDeleteSavedScreenTooltip" xml:space="preserve">
+    <value>保存済み画面を削除</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedSavedScreenAccessibleName" xml:space="preserve">
+    <value>選択した保存済み画面を削除</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedWorkspaceAccessibleName" xml:space="preserve">
+    <value>選択したワークスペースを削除</value>
+  </data>
+  <data name="WorkspacesDeleteWorkspaceTooltip" xml:space="preserve">
+    <value>ワークスペースを削除</value>
+  </data>
+  <data name="WorkspacesDismissButton" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="WorkspacesDismissSavedScreenDeleteNoticeAccessibleName" xml:space="preserve">
+    <value>保存済み画面の削除通知を閉じる</value>
+  </data>
+  <data name="WorkspacesEditLayoutAccessibleName" xml:space="preserve">
+    <value>レイアウト「{name}」を編集</value>
+  </data>
+  <data name="WorkspacesEditScreenAccessibleName" xml:space="preserve">
+    <value>保存済み画面「{name}」を編集</value>
+  </data>
+  <data name="WorkspacesEditWorkspaceAccessibleName" xml:space="preserve">
+    <value>ワークスペース「{name}」を編集</value>
+  </data>
+  <data name="WorkspacesExportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>Asura の設定をエクスポート</value>
+  </data>
+  <data name="WorkspacesExportButton" xml:space="preserve">
+    <value>エクスポート…</value>
+  </data>
+  <data name="WorkspacesExportImportConnectionsScreensDescription" xml:space="preserve">
+    <value>接続、画面、レイアウト、プロファイル、テーマ、およびキーボードショートカットを 1 つの JSON ファイルとしてエクスポートまたはインポートします。</value>
+  </data>
+  <data name="WorkspacesExportImportHeading" xml:space="preserve">
+    <value>エクスポートとインポート</value>
+  </data>
+  <data name="WorkspacesHasAISettingsOwnTooltip" xml:space="preserve">
+    <value>アプリのデフォルトではなく独自の AI 設定を使用します</value>
+  </data>
+  <data name="WorkspacesHasNetworkSettingsOwnTooltip" xml:space="preserve">
+    <value>アプリのデフォルトではなく独自のネットワーク設定を使用します</value>
+  </data>
+  <data name="WorkspacesImportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>Asura の設定をインポート</value>
+  </data>
+  <data name="WorkspacesImportButton" xml:space="preserve">
+    <value>インポート…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerButton" xml:space="preserve">
+    <value>Apple container をインストール…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerEnableTitle" xml:space="preserve">
+    <value>ワークスペース分離を有効にするには Apple container をインストールしてください</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerRuntimeAccessibleName" xml:space="preserve">
+    <value>Apple container ランタイムをインストール</value>
+  </data>
+  <data name="WorkspacesIsolatedText" xml:space="preserve">
+    <value>分離</value>
+  </data>
+  <data name="WorkspacesIsolatedWorkspaceAccessibleName" xml:space="preserve">
+    <value>{name} は分離されています</value>
+  </data>
+  <data name="WorkspacesLayoutCantSave" xml:space="preserve">
+    <value>レイアウトをまだ保存できません。すべてのスロットがグリッド内に配置されていることを確認してから、もう一度保存してください。</value>
+  </data>
+  <data name="WorkspacesLayoutChangesPending" xml:space="preserve">
+    <value>まず現在のレイアウト変更を保存または破棄してください。</value>
+  </data>
+  <data name="WorkspacesLayoutDefaultName" xml:space="preserve">
+    <value>レイアウト</value>
+  </data>
+  <data name="WorkspacesLayoutDesignerButton" xml:space="preserve">
+    <value>レイアウトデザイナー…</value>
+  </data>
+  <data name="WorkspacesLayoutGridRange" xml:space="preserve">
+    <value>レイアウトの行数と列数は 1 から 4 の間で指定する必要があります。</value>
+  </data>
+  <data name="WorkspacesLayoutMissing" xml:space="preserve">
+    <value>そのレイアウトはもう存在しません。</value>
+  </data>
+  <data name="WorkspacesLayoutsHeading" xml:space="preserve">
+    <value>レイアウト</value>
+  </data>
+  <data name="WorkspacesManageSavedWorkspacesScreensDescription" xml:space="preserve">
+    <value>保存済みワークスペース、開く画面、および起動レイアウトを管理します。</value>
+  </data>
+  <data name="WorkspacesMoveAsuraSetupLabel" xml:space="preserve">
+    <value>Asura の設定を移行</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenAccessibleName" xml:space="preserve">
+    <value>新しい保存済み画面</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenTooltip" xml:space="preserve">
+    <value>新しい保存済み画面…</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceAccessibleName" xml:space="preserve">
+    <value>新しいワークスペース</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceTooltip" xml:space="preserve">
+    <value>新しいワークスペース…</value>
+  </data>
+  <data name="WorkspacesNoLayoutsHeading" xml:space="preserve">
+    <value>レイアウトがありません</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerFirst" xml:space="preserve">
+    <value>レイアウトを保存する前に、レイアウトデザイナーを開いてください。</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerMakeOneDescription" xml:space="preserve">
+    <value>作成するにはレイアウトデザイナーを開いてください。</value>
+  </data>
+  <data name="WorkspacesOwnAiAccessibleName" xml:space="preserve">
+    <value>{name} には独自の AI 設定があります</value>
+  </data>
+  <data name="WorkspacesOwnNetworkAccessibleName" xml:space="preserve">
+    <value>{name} には独自のネットワーク設定があります</value>
+  </data>
+  <data name="WorkspacesReopenTabsPanelsConnectionsDescription" xml:space="preserve">
+    <value>前回のセッションのタブ、パネル、接続、および場所を再度開きます。</value>
+  </data>
+  <data name="WorkspacesRestoreSavedScreenJustDeletedHelpText" xml:space="preserve">
+    <value>直前に削除した保存済み画面を復元します。</value>
+  </data>
+  <data name="WorkspacesRestoreSessionsOnStartLabel" xml:space="preserve">
+    <value>起動時にセッションを復元する</value>
+  </data>
+  <data name="WorkspacesRunsOwnPersistentEnvironmentTooltip" xml:space="preserve">
+    <value>独自の永続環境で実行されます</value>
+  </data>
+  <data name="WorkspacesSavedScreensHeading" xml:space="preserve">
+    <value>保存済み画面</value>
+  </data>
+  <data name="WorkspacesStartupHeading" xml:space="preserve">
+    <value>起動時</value>
+  </data>
+  <data name="WorkspacesUndoBringsBackSavedHelpText" xml:space="preserve">
+    <value>元に戻すと、保存済み画面が削除前とまったく同じ状態で復元されます。すでにその画面を表示しているタブは変更されません。</value>
+  </data>
+  <data name="WorkspacesUndoButton" xml:space="preserve">
+    <value>元に戻す</value>
+  </data>
+  <data name="WorkspacesUndoDeletedSavedScreenAccessibleName" xml:space="preserve">
+    <value>保存済み画面の削除を元に戻す</value>
+  </data>
+  <data name="WorkspacesWorkspacesHeading" xml:space="preserve">
+    <value>ワークスペース</value>
+  </data>
+</root>

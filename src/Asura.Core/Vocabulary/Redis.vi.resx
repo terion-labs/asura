@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFields" xml:space="preserve">
+    <value>Thêm trường</value>
+  </data>
+  <data name="AddHeadingEntry" xml:space="preserve">
+    <value>Mục mới</value>
+  </data>
+  <data name="AddHeadingFields" xml:space="preserve">
+    <value>Các trường mới</value>
+  </data>
+  <data name="AddHeadingJson" xml:space="preserve">
+    <value>json mới</value>
+  </data>
+  <data name="AddHeadingMembers" xml:space="preserve">
+    <value>Các thành viên mới</value>
+  </data>
+  <data name="AddHeadingSample" xml:space="preserve">
+    <value>Mẫu mới</value>
+  </data>
+  <data name="AddHeadingValue" xml:space="preserve">
+    <value>Giá trị mới</value>
+  </data>
+  <data name="AddHeadingValues" xml:space="preserve">
+    <value>Các giá trị mới</value>
+  </data>
+  <data name="AddMembers" xml:space="preserve">
+    <value>Thêm thành viên</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Thêm hàng</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Thêm mục khác</value>
+  </data>
+  <data name="AddSample" xml:space="preserve">
+    <value>Thêm mẫu</value>
+  </data>
+  <data name="AddValueName" xml:space="preserve">
+    <value>Giá trị Redis cần thêm</value>
+  </data>
+  <data name="Append" xml:space="preserve">
+    <value>Nối thêm</value>
+  </data>
+  <data name="AppendEntry" xml:space="preserve">
+    <value>Nối thêm mục</value>
+  </data>
+  <data name="ApplyTtlName" xml:space="preserve">
+    <value>Áp dụng thời gian tồn tại Redis</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Đóng bảng Redis</value>
+  </data>
+  <data name="ClusterDatabaseZeroOnly" xml:space="preserve">
+    <value>Redis Cluster chỉ có cơ sở dữ liệu 0. Hãy chọn cơ sở dữ liệu 0 để tiếp tục.</value>
+  </data>
+  <data name="CommandFailed" xml:space="preserve">
+    <value>Asura không thể hoàn tất lệnh Redis đó. Hãy thử lại; nếu vẫn lỗi, hãy kết nối lại.</value>
+  </data>
+  <data name="CommandOutOfMemory" xml:space="preserve">
+    <value>Máy chủ Redis đã hết bộ nhớ và từ chối ghi. Hãy giải phóng bớt bộ nhớ trên máy chủ rồi thử lại.</value>
+  </data>
+  <data name="CommandPermission" xml:space="preserve">
+    <value>Người dùng Redis này không được phép chạy lệnh đó. Hãy yêu cầu quản trị viên máy chủ cấp quyền hoặc kết nối bằng người dùng khác.</value>
+  </data>
+  <data name="CommandReadOnly" xml:space="preserve">
+    <value>Máy chủ Redis này chỉ cho phép đọc. Hãy kết nối tới máy chủ chính (primary) để thực hiện thay đổi.</value>
+  </data>
+  <data name="CommandRefused" xml:space="preserve">
+    <value>Redis đã từ chối lệnh. Hãy kiểm tra các giá trị bạn đã nhập rồi thử lại.</value>
+  </data>
+  <data name="CommandTimedOut" xml:space="preserve">
+    <value>Máy chủ Redis không phản hồi kịp thời. Hãy thử lại hoặc thu hẹp phạm vi yêu cầu.</value>
+  </data>
+  <data name="CommandTls" xml:space="preserve">
+    <value>Kết nối bảo mật tới máy chủ Redis đã thất bại. Hãy kết nối lại rồi thử lại.</value>
+  </data>
+  <data name="CommandUnreachable" xml:space="preserve">
+    <value>Đã mất kết nối tới máy chủ Redis. Hãy kết nối lại rồi thử lại.</value>
+  </data>
+  <data name="CommandWrongType" xml:space="preserve">
+    <value>Khóa đó hiện chứa một kiểu giá trị khác. Hãy làm mới khóa rồi thử lại.</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>Xác nhận xóa</value>
+  </data>
+  <data name="ConnectDescription" xml:space="preserve">
+    <value>Kết nối tới Redis</value>
+  </data>
+  <data name="ConnectFailed" xml:space="preserve">
+    <value>Asura không thể kết nối tới máy chủ Redis. Hãy kiểm tra cài đặt kết nối rồi thử lại.</value>
+  </data>
+  <data name="ConnectPermission" xml:space="preserve">
+    <value>Người dùng Redis này không được phép kết nối. Hãy kiểm tra tên người dùng hoặc yêu cầu quản trị viên máy chủ cấp quyền.</value>
+  </data>
+  <data name="ConnectRefused" xml:space="preserve">
+    <value>Máy chủ Redis đã từ chối kết nối. Hãy kiểm tra cài đặt kết nối rồi thử lại.</value>
+  </data>
+  <data name="ConnectTimedOut" xml:space="preserve">
+    <value>Máy chủ Redis không phản hồi kịp thời. Hãy kiểm tra kết nối rồi thử lại.</value>
+  </data>
+  <data name="ConnectTls" xml:space="preserve">
+    <value>Asura không thể thiết lập kết nối bảo mật tới máy chủ Redis. Hãy kiểm tra cài đặt TLS của kết nối rồi thử lại.</value>
+  </data>
+  <data name="ConnectUnreachable" xml:space="preserve">
+    <value>Asura không thể kết nối tới máy chủ Redis. Hãy kiểm tra xem máy chủ có đang chạy và tên máy chủ cùng cổng đã đúng chưa, rồi thử lại.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Đã kết nối tới {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Đang kết nối tới {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Không thể kết nối tới {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Không có kết nối</value>
+  </data>
+  <data name="ConnectionStatusNotConnected" xml:space="preserve">
+    <value>Chưa kết nối</value>
+  </data>
+  <data name="ConnectionStatusPasswordRequired" xml:space="preserve">
+    <value>{name} cần mật khẩu</value>
+  </data>
+  <data name="CreateKey" xml:space="preserve">
+    <value>Tạo khóa</value>
+  </data>
+  <data name="CreateKeySubmitName" xml:space="preserve">
+    <value>Tạo khóa Redis</value>
+  </data>
+  <data name="DatabaseOutOfRange" xml:space="preserve">
+    <value>Máy chủ Redis này có các cơ sở dữ liệu từ 0 đến {last}. Hãy chọn một trong số đó để tiếp tục.</value>
+  </data>
+  <data name="DeleteKey" xml:space="preserve">
+    <value>Xóa khóa</value>
+  </data>
+  <data name="DeleteKeyName" xml:space="preserve">
+    <value>Xóa khóa Redis đã chọn</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Ngắt kết nối</value>
+  </data>
+  <data name="DisconnectDescription" xml:space="preserve">
+    <value>Ngắt kết nối khỏi Redis</value>
+  </data>
+  <data name="DriverDatabaseLabel" xml:space="preserve">
+    <value>Cơ sở dữ liệu logic</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Chỉnh sửa kết nối Redis</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Chỉnh sửa kết nối…</value>
+  </data>
+  <data name="EditJsonName" xml:space="preserve">
+    <value>Tài liệu JSON Redis cần ghi lại</value>
+  </data>
+  <data name="EditValueName" xml:space="preserve">
+    <value>Giá trị Redis cần ghi lại</value>
+  </data>
+  <data name="EnterAtLeastOneEntry" xml:space="preserve">
+    <value>Nhập ít nhất một mục.</value>
+  </data>
+  <data name="EnterConnectionString" xml:space="preserve">
+    <value>Nhập chuỗi kết nối hoặc URL Redis rồi kết nối lại.</value>
+  </data>
+  <data name="EnterDatabaseNumber" xml:space="preserve">
+    <value>Nhập số cơ sở dữ liệu từ 0 trở lên rồi kết nối lại.</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>Nhập tên trường.</value>
+  </data>
+  <data name="EnterFieldNameEveryRow" xml:space="preserve">
+    <value>Nhập tên trường cho mọi hàng.</value>
+  </data>
+  <data name="EnterHost" xml:space="preserve">
+    <value>Nhập tên máy chủ hoặc địa chỉ của máy chủ Redis rồi kết nối lại.</value>
+  </data>
+  <data name="EnterKeyName" xml:space="preserve">
+    <value>Nhập tên khóa.</value>
+  </data>
+  <data name="EnterNewKeyFieldName" xml:space="preserve">
+    <value>Nhập tên trường cho khóa mới.</value>
+  </data>
+  <data name="EnterSampleValue" xml:space="preserve">
+    <value>Nhập giá trị mẫu chuỗi thời gian hợp lệ.</value>
+  </data>
+  <data name="EnterScoreEveryRow" xml:space="preserve">
+    <value>Nhập điểm sorted set hợp lệ cho mọi hàng.</value>
+  </data>
+  <data name="EnterSortedSetScore" xml:space="preserve">
+    <value>Nhập điểm sorted set hợp lệ.</value>
+  </data>
+  <data name="EntriesFields" xml:space="preserve">
+    <value>Các trường</value>
+  </data>
+  <data name="EntriesMembers" xml:space="preserve">
+    <value>Các thành viên</value>
+  </data>
+  <data name="EntriesNotRemovable" xml:space="preserve">
+    <value>Không thể xóa từng mục thuộc kiểu này. Hãy xóa toàn bộ khóa.</value>
+  </data>
+  <data name="EntriesValues" xml:space="preserve">
+    <value>Các giá trị</value>
+  </data>
+  <data name="EntryChanged" xml:space="preserve">
+    <value>Mục Redis đã thay đổi sau khi được hiển thị. Asura đã làm mới giá trị thay vì xóa.</value>
+  </data>
+  <data name="EntryHeadingDocument" xml:space="preserve">
+    <value>Tài liệu</value>
+  </data>
+  <data name="EntryHeadingSelected" xml:space="preserve">
+    <value>Mục đã chọn</value>
+  </data>
+  <data name="EntryHeadingValue" xml:space="preserve">
+    <value>Giá trị</value>
+  </data>
+  <data name="EntryNotEditable" xml:space="preserve">
+    <value>Không thể sửa trực tiếp mục này. Hãy xóa đi và thêm lại.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Lỗi Redis</value>
+  </data>
+  <data name="ExpiryNotPositive" xml:space="preserve">
+    <value>Thời gian hết hạn phải là một số giây dương.</value>
+  </data>
+  <data name="FieldHeader" xml:space="preserve">
+    <value>Trường</value>
+  </data>
+  <data name="FormFieldLabel" xml:space="preserve">
+    <value>Trường</value>
+  </data>
+  <data name="FormMemberLabel" xml:space="preserve">
+    <value>Thành viên</value>
+  </data>
+  <data name="FormSampleLabel" xml:space="preserve">
+    <value>Mẫu</value>
+  </data>
+  <data name="FormScoreLabel" xml:space="preserve">
+    <value>Điểm</value>
+  </data>
+  <data name="FormValueLabel" xml:space="preserve">
+    <value>Giá trị</value>
+  </data>
+  <data name="IdentityEntry" xml:space="preserve">
+    <value>Mục</value>
+  </data>
+  <data name="IdentityField" xml:space="preserve">
+    <value>Trường</value>
+  </data>
+  <data name="IdentityHeader" xml:space="preserve">
+    <value>Định danh</value>
+  </data>
+  <data name="IdentityMember" xml:space="preserve">
+    <value>Thành viên</value>
+  </data>
+  <data name="IdentityPosition" xml:space="preserve">
+    <value>Vị trí</value>
+  </data>
+  <data name="KeyCount" xml:space="preserve">
+    <value>{count, plural, other {# khóa}}</value>
+  </data>
+  <data name="KeyFilterName" xml:space="preserve">
+    <value>Lọc khóa Redis</value>
+  </data>
+  <data name="KeyFilterTooltip" xml:space="preserve">
+    <value>Mẫu glob; nhấn Return để lọc danh sách khóa</value>
+  </data>
+  <data name="KeyFilterWatermark" xml:space="preserve">
+    <value>Lọc khóa, ví dụ: user:*</value>
+  </data>
+  <data name="KeyListSplitterName" xml:space="preserve">
+    <value>Thay đổi kích thước danh sách khóa Redis</value>
+  </data>
+  <data name="KeyPersistent" xml:space="preserve">
+    <value>vĩnh viễn</value>
+  </data>
+  <data name="KeyRowName" xml:space="preserve">
+    <value>Khóa Redis {name}</value>
+  </data>
+  <data name="KeySizeUnknown" xml:space="preserve">
+    <value>không rõ kích thước</value>
+  </data>
+  <data name="KeySnapshotGone" xml:space="preserve">
+    <value>Khóa không còn tồn tại.</value>
+  </data>
+  <data name="KeySnapshotJsonLimit" xml:space="preserve">
+    <value>Bản xem trước JSON được giới hạn ở {limit} ký tự.</value>
+  </data>
+  <data name="KeyTimeToLive" xml:space="preserve">
+    <value>TTL {remaining}</value>
+  </data>
+  <data name="KeyValueName" xml:space="preserve">
+    <value>Giá trị khóa Redis</value>
+  </data>
+  <data name="KeysListName" xml:space="preserve">
+    <value>Danh sách khóa Redis</value>
+  </data>
+  <data name="KeysView" xml:space="preserve">
+    <value>Khóa</value>
+  </data>
+  <data name="KeysViewName" xml:space="preserve">
+    <value>Duyệt khóa Redis</value>
+  </data>
+  <data name="ListElementByPosition" xml:space="preserve">
+    <value>Phần tử trong danh sách được định vị theo vị trí của nó.</value>
+  </data>
+  <data name="LoadMoreKeys" xml:space="preserve">
+    <value>Tải thêm khóa</value>
+  </data>
+  <data name="LoadMoreKeysName" xml:space="preserve">
+    <value>Tải thêm khóa Redis</value>
+  </data>
+  <data name="LogicalDatabaseName" xml:space="preserve">
+    <value>Cơ sở dữ liệu logic Redis</value>
+  </data>
+  <data name="LogicalDatabaseOption" xml:space="preserve">
+    <value>DB {index}</value>
+  </data>
+  <data name="MessageChannelHeader" xml:space="preserve">
+    <value>Kênh</value>
+  </data>
+  <data name="MessagePayloadHeader" xml:space="preserve">
+    <value>Payload</value>
+  </data>
+  <data name="MessageTimeHeader" xml:space="preserve">
+    <value>Thời gian</value>
+  </data>
+  <data name="MessagesListName" xml:space="preserve">
+    <value>Tin nhắn Redis</value>
+  </data>
+  <data name="NewKeyAddRowName" xml:space="preserve">
+    <value>Thêm mục khóa mới khác</value>
+  </data>
+  <data name="NewKeyJsonName" xml:space="preserve">
+    <value>Tài liệu JSON Redis mới</value>
+  </data>
+  <data name="NewKeyName" xml:space="preserve">
+    <value>Tạo khóa Redis</value>
+  </data>
+  <data name="NewKeyNameLabel" xml:space="preserve">
+    <value>Khóa</value>
+  </data>
+  <data name="NewKeyNameName" xml:space="preserve">
+    <value>Tên khóa Redis mới</value>
+  </data>
+  <data name="NewKeyRemoveRowName" xml:space="preserve">
+    <value>Xóa mục khóa mới này</value>
+  </data>
+  <data name="NewKeyTitle" xml:space="preserve">
+    <value>Khóa mới</value>
+  </data>
+  <data name="NewKeyTooltip" xml:space="preserve">
+    <value>Khóa mới…</value>
+  </data>
+  <data name="NewKeyTtlHint" xml:space="preserve">
+    <value>Để trống nếu không hết hạn.</value>
+  </data>
+  <data name="NewKeyTtlName" xml:space="preserve">
+    <value>Thời gian tồn tại khóa Redis mới tính bằng giây</value>
+  </data>
+  <data name="NewKeyTypeName" xml:space="preserve">
+    <value>Kiểu khóa Redis mới</value>
+  </data>
+  <data name="NewKeyValueName" xml:space="preserve">
+    <value>Giá trị khóa Redis mới</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Chưa có kết nối — hãy chọn một kết nối từ menu kết nối.</value>
+  </data>
+  <data name="NoEntriesBody" xml:space="preserve">
+    <value>Khóa này không có mục nào để hiển thị trên trang này.</value>
+  </data>
+  <data name="NoEntriesHeading" xml:space="preserve">
+    <value>Không có mục nào</value>
+  </data>
+  <data name="NoKeySelectedBody" xml:space="preserve">
+    <value>Giá trị được tải từng trang một, với trình chỉnh sửa phù hợp cho từng kiểu khóa.</value>
+  </data>
+  <data name="NoKeySelectedHeading" xml:space="preserve">
+    <value>Chọn một khóa Redis</value>
+  </data>
+  <data name="NoKeysBody" xml:space="preserve">
+    <value>Hãy kết nối rồi quét. Chỉ những khóa khớp với mẫu ở trên mới được đọc.</value>
+  </data>
+  <data name="NoKeysHeading" xml:space="preserve">
+    <value>Chưa có khóa nào</value>
+  </data>
+  <data name="NoMessagesBody" xml:space="preserve">
+    <value>Mới nhất trước. Bảng này giữ lại 500 tin nhắn gần nhất đã nhận.</value>
+  </data>
+  <data name="NoMessagesHeading" xml:space="preserve">
+    <value>Không có tin nhắn</value>
+  </data>
+  <data name="NoResultsBody" xml:space="preserve">
+    <value>Chọn một chỉ mục và chạy truy vấn.</value>
+  </data>
+  <data name="NoResultsHeading" xml:space="preserve">
+    <value>Không có kết quả</value>
+  </data>
+  <data name="NoSshTunnels" xml:space="preserve">
+    <value>Bản dựng Asura này không thể mở SSH tunnel. Hãy chọn kết nối trực tiếp tới máy chủ Redis.</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Bảng Redis</value>
+  </data>
+  <data name="PubSubDeliveryNote" xml:space="preserve">
+    <value>Giao tối đa một lần (at-most-once): tin nhắn được gửi khi chưa đăng ký sẽ bị mất.</value>
+  </data>
+  <data name="PubSubView" xml:space="preserve">
+    <value>Pub/Sub</value>
+  </data>
+  <data name="PubSubViewName" xml:space="preserve">
+    <value>Hiển thị publish và subscribe Redis</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>Xuất bản</value>
+  </data>
+  <data name="PublishChannelName" xml:space="preserve">
+    <value>Kênh Redis để xuất bản</value>
+  </data>
+  <data name="PublishChannelWatermark" xml:space="preserve">
+    <value>Kênh</value>
+  </data>
+  <data name="PublishHeading" xml:space="preserve">
+    <value>Xuất bản</value>
+  </data>
+  <data name="PublishName" xml:space="preserve">
+    <value>Xuất bản tin nhắn Redis</value>
+  </data>
+  <data name="PublishPayloadName" xml:space="preserve">
+    <value>Payload tin nhắn Redis</value>
+  </data>
+  <data name="PublishPayloadWatermark" xml:space="preserve">
+    <value>Payload</value>
+  </data>
+  <data name="PublishSharded" xml:space="preserve">
+    <value>Theo shard</value>
+  </data>
+  <data name="PublishShardedName" xml:space="preserve">
+    <value>Xuất bản tới kênh shard</value>
+  </data>
+  <data name="RedisSubscriptionKindChannel" xml:space="preserve">
+    <value>Kênh</value>
+  </data>
+  <data name="RedisSubscriptionKindPattern" xml:space="preserve">
+    <value>Mẫu</value>
+  </data>
+  <data name="RedisSubscriptionKindShard" xml:space="preserve">
+    <value>Shard</value>
+  </data>
+  <data name="RefreshIndexes" xml:space="preserve">
+    <value>Làm mới chỉ mục</value>
+  </data>
+  <data name="RefreshIndexesName" xml:space="preserve">
+    <value>Làm mới các chỉ mục tìm kiếm Redis</value>
+  </data>
+  <data name="RemoveEntry" xml:space="preserve">
+    <value>Xóa mục</value>
+  </data>
+  <data name="RemoveEntryName" xml:space="preserve">
+    <value>Xóa mục Redis đã chọn</value>
+  </data>
+  <data name="RemoveField" xml:space="preserve">
+    <value>Xóa trường</value>
+  </data>
+  <data name="RemoveMember" xml:space="preserve">
+    <value>Xóa thành viên</value>
+  </data>
+  <data name="RemoveRowName" xml:space="preserve">
+    <value>Xóa mục này</value>
+  </data>
+  <data name="RemoveRowTooltip" xml:space="preserve">
+    <value>Xóa hàng này</value>
+  </data>
+  <data name="RemoveValue" xml:space="preserve">
+    <value>Xóa giá trị</value>
+  </data>
+  <data name="ReplaceDocument" xml:space="preserve">
+    <value>Thay thế tài liệu</value>
+  </data>
+  <data name="ReplaceMember" xml:space="preserve">
+    <value>Thay thế thành viên</value>
+  </data>
+  <data name="RestartScanName" xml:space="preserve">
+    <value>Quét lại khóa Redis</value>
+  </data>
+  <data name="RestartScanTooltip" xml:space="preserve">
+    <value>Quét lại</value>
+  </data>
+  <data name="RunSearchName" xml:space="preserve">
+    <value>Chạy tìm kiếm Redis</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura không thể lưu kết nối vào {store}. Kết nối đã lưu trước đó vẫn giữ nguyên.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura không thể lưu kết nối vào {store}. Kết nối đã lưu trước đó vẫn giữ nguyên. Bạn có thể cần xóa thông tin xác thực khôi phục không còn dùng trong Bảo mật &amp; bí mật.</value>
+  </data>
+  <data name="SaveField" xml:space="preserve">
+    <value>Lưu trường</value>
+  </data>
+  <data name="SaveMember" xml:space="preserve">
+    <value>Lưu thành viên</value>
+  </data>
+  <data name="SaveValue" xml:space="preserve">
+    <value>Lưu giá trị</value>
+  </data>
+  <data name="ScanComplete" xml:space="preserve">
+    <value>{count, plural, other {Quét xong · đã tải # khóa}}</value>
+  </data>
+  <data name="ScanLive" xml:space="preserve">
+    <value>{count, plural, other {Đã tải # khóa · SCAN trực tiếp}}</value>
+  </data>
+  <data name="ScanProgressName" xml:space="preserve">
+    <value>Tiến trình quét khóa Redis</value>
+  </data>
+  <data name="ScoreHeader" xml:space="preserve">
+    <value>Điểm</value>
+  </data>
+  <data name="SearchDocumentHeader" xml:space="preserve">
+    <value>Tài liệu</value>
+  </data>
+  <data name="SearchIndexLabel" xml:space="preserve">
+    <value>Chỉ mục</value>
+  </data>
+  <data name="SearchIndexName" xml:space="preserve">
+    <value>Chỉ mục tìm kiếm Redis</value>
+  </data>
+  <data name="SearchMatched" xml:space="preserve">
+    <value>Tìm thấy {total, number} kết quả khớp</value>
+  </data>
+  <data name="SearchMatchedTruncated" xml:space="preserve">
+    <value>Tìm thấy {total, number} kết quả khớp; đang hiển thị 200 kết quả đầu</value>
+  </data>
+  <data name="SearchQueryLabel" xml:space="preserve">
+    <value>Truy vấn</value>
+  </data>
+  <data name="SearchQueryName" xml:space="preserve">
+    <value>Truy vấn tìm kiếm Redis</value>
+  </data>
+  <data name="SearchResultHeader" xml:space="preserve">
+    <value>Kết quả</value>
+  </data>
+  <data name="SearchResultsName" xml:space="preserve">
+    <value>Kết quả tìm kiếm Redis</value>
+  </data>
+  <data name="SearchUnavailableBody" xml:space="preserve">
+    <value>Máy chủ này không hỗ trợ FT.SEARCH, hoặc người dùng Redis của bạn không thể kiểm tra xem máy chủ hỗ trợ những lệnh nào.</value>
+  </data>
+  <data name="SearchUnavailableHeading" xml:space="preserve">
+    <value>Redis Search không khả dụng</value>
+  </data>
+  <data name="SearchView" xml:space="preserve">
+    <value>Tìm kiếm</value>
+  </data>
+  <data name="SearchViewName" xml:space="preserve">
+    <value>Truy vấn chỉ mục tìm kiếm Redis</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Chọn kết nối</value>
+  </data>
+  <data name="SelectKeyHint" xml:space="preserve">
+    <value>Chọn một khóa để xem giá trị của nó.</value>
+  </data>
+  <data name="SelectRowHint" xml:space="preserve">
+    <value>Chọn một hàng ở trên để chỉnh sửa.</value>
+  </data>
+  <data name="SelectedEntryName" xml:space="preserve">
+    <value>Mục Redis đã chọn</value>
+  </data>
+  <data name="SelectedKeyName" xml:space="preserve">
+    <value>Khóa Redis đã chọn</value>
+  </data>
+  <data name="ServerFacts" xml:space="preserve">
+    <value>Redis {version} · {topology} · DB {database}</value>
+  </data>
+  <data name="ServerSummaryName" xml:space="preserve">
+    <value>Tóm tắt máy chủ Redis</value>
+  </data>
+  <data name="SetValue" xml:space="preserve">
+    <value>Đặt giá trị</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Trạng thái Redis</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Đã kết nối</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Đang kết nối</value>
+  </data>
+  <data name="StatusConnectionFailed" xml:space="preserve">
+    <value>Kết nối thất bại</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>Đã ngắt kết nối</value>
+  </data>
+  <data name="StatusPasswordRequired" xml:space="preserve">
+    <value>Cần mật khẩu</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>Đăng ký</value>
+  </data>
+  <data name="SubscribeHeading" xml:space="preserve">
+    <value>Đăng ký</value>
+  </data>
+  <data name="SubscribeName" xml:space="preserve">
+    <value>Đăng ký một kênh Redis</value>
+  </data>
+  <data name="SubscribeTargetName" xml:space="preserve">
+    <value>Kênh hoặc mẫu Redis</value>
+  </data>
+  <data name="SubscribeTargetWatermark" xml:space="preserve">
+    <value>Kênh hoặc mẫu</value>
+  </data>
+  <data name="SubscriptionKindName" xml:space="preserve">
+    <value>Loại đăng ký Redis</value>
+  </data>
+  <data name="SubscriptionsListName" xml:space="preserve">
+    <value>Danh sách đăng ký Redis</value>
+  </data>
+  <data name="TcpOnly" xml:space="preserve">
+    <value>Asura chỉ kết nối tới Redis qua TCP. Hãy nhập tên máy chủ và cổng.</value>
+  </data>
+  <data name="TopologyCluster" xml:space="preserve">
+    <value>Cluster</value>
+  </data>
+  <data name="TopologySentinel" xml:space="preserve">
+    <value>Sentinel</value>
+  </data>
+  <data name="TopologyStandalone" xml:space="preserve">
+    <value>Độc lập</value>
+  </data>
+  <data name="TopologyUnknown" xml:space="preserve">
+    <value>Không rõ</value>
+  </data>
+  <data name="TtlName" xml:space="preserve">
+    <value>Thời gian tồn tại Redis tính bằng giây</value>
+  </data>
+  <data name="TtlSecondsLabel" xml:space="preserve">
+    <value>Số giây TTL</value>
+  </data>
+  <data name="TtlTooltip" xml:space="preserve">
+    <value>Số giây cho đến khi khóa hết hạn. Để trống để xóa thời hạn.</value>
+  </data>
+  <data name="UnknownVersion" xml:space="preserve">
+    <value>không rõ</value>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>Hủy đăng ký</value>
+  </data>
+  <data name="UnsubscribeName" xml:space="preserve">
+    <value>Hủy đăng ký khỏi mục đăng ký Redis đã chọn</value>
+  </data>
+  <data name="UnsupportedNewKeyType" xml:space="preserve">
+    <value>Asura không thể tạo khóa thuộc kiểu đó. Hãy chọn kiểu khác.</value>
+  </data>
+  <data name="ViewPickerName" xml:space="preserve">
+    <value>Chế độ xem Redis</value>
+  </data>
+  <data name="WithServerReply" xml:space="preserve">
+    <value>{message} Redis phản hồi: {reply}</value>
+  </data>
+  <data name="WriteBackName" xml:space="preserve">
+    <value>Ghi lại giá trị Redis đã chỉnh sửa</value>
+  </data>
+  <data name="WriteValueName" xml:space="preserve">
+    <value>Ghi giá trị Redis</value>
+  </data>
+</root>

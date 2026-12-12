@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFields" xml:space="preserve">
+    <value>Tambah bidang</value>
+  </data>
+  <data name="AddHeadingEntry" xml:space="preserve">
+    <value>Entri baru</value>
+  </data>
+  <data name="AddHeadingFields" xml:space="preserve">
+    <value>Bidang baru</value>
+  </data>
+  <data name="AddHeadingJson" xml:space="preserve">
+    <value>json baru</value>
+  </data>
+  <data name="AddHeadingMembers" xml:space="preserve">
+    <value>Anggota baru</value>
+  </data>
+  <data name="AddHeadingSample" xml:space="preserve">
+    <value>Sampel baru</value>
+  </data>
+  <data name="AddHeadingValue" xml:space="preserve">
+    <value>Nilai baru</value>
+  </data>
+  <data name="AddHeadingValues" xml:space="preserve">
+    <value>Nilai baru</value>
+  </data>
+  <data name="AddMembers" xml:space="preserve">
+    <value>Tambah anggota</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Tambah baris</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Tambah entri lain</value>
+  </data>
+  <data name="AddSample" xml:space="preserve">
+    <value>Tambah sampel</value>
+  </data>
+  <data name="AddValueName" xml:space="preserve">
+    <value>Nilai Redis yang akan ditambahkan</value>
+  </data>
+  <data name="Append" xml:space="preserve">
+    <value>Tambahkan</value>
+  </data>
+  <data name="AppendEntry" xml:space="preserve">
+    <value>Tambahkan entri</value>
+  </data>
+  <data name="ApplyTtlName" xml:space="preserve">
+    <value>Terapkan time to live Redis</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Tutup panel Redis</value>
+  </data>
+  <data name="ClusterDatabaseZeroOnly" xml:space="preserve">
+    <value>Redis Cluster hanya memiliki database 0. Pilih database 0 untuk melanjutkan.</value>
+  </data>
+  <data name="CommandFailed" xml:space="preserve">
+    <value>Asura tidak dapat menyelesaikan perintah Redis tersebut. Coba lagi; jika terus gagal, hubungkan ulang.</value>
+  </data>
+  <data name="CommandOutOfMemory" xml:space="preserve">
+    <value>Server Redis kehabisan memori dan menolak penulisan. Kosongkan sebagian memori di server, lalu coba lagi.</value>
+  </data>
+  <data name="CommandPermission" xml:space="preserve">
+    <value>Pengguna Redis ini tidak diizinkan menjalankan perintah tersebut. Minta akses kepada administrator server, atau hubungkan sebagai pengguna lain.</value>
+  </data>
+  <data name="CommandReadOnly" xml:space="preserve">
+    <value>Server Redis ini hanya-baca. Hubungkan ke primary untuk membuat perubahan.</value>
+  </data>
+  <data name="CommandRefused" xml:space="preserve">
+    <value>Redis menolak perintah tersebut. Periksa nilai yang Anda masukkan, lalu coba lagi.</value>
+  </data>
+  <data name="CommandTimedOut" xml:space="preserve">
+    <value>Server Redis tidak merespons tepat waktu. Coba lagi, atau persempit permintaan.</value>
+  </data>
+  <data name="CommandTls" xml:space="preserve">
+    <value>Koneksi aman ke server Redis gagal. Hubungkan ulang, lalu coba lagi.</value>
+  </data>
+  <data name="CommandUnreachable" xml:space="preserve">
+    <value>Koneksi ke server Redis terputus. Hubungkan ulang, lalu coba lagi.</value>
+  </data>
+  <data name="CommandWrongType" xml:space="preserve">
+    <value>Kunci tersebut sekarang menyimpan jenis nilai yang berbeda. Segarkan kunci, lalu coba lagi.</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>Konfirmasi hapus</value>
+  </data>
+  <data name="ConnectDescription" xml:space="preserve">
+    <value>Hubungkan ke Redis</value>
+  </data>
+  <data name="ConnectFailed" xml:space="preserve">
+    <value>Asura tidak dapat terhubung ke server Redis. Periksa pengaturan koneksi, lalu coba lagi.</value>
+  </data>
+  <data name="ConnectPermission" xml:space="preserve">
+    <value>Pengguna Redis ini tidak diizinkan terhubung. Periksa nama pengguna, atau minta akses kepada administrator server.</value>
+  </data>
+  <data name="ConnectRefused" xml:space="preserve">
+    <value>Server Redis menolak koneksi. Periksa pengaturan koneksi, lalu coba lagi.</value>
+  </data>
+  <data name="ConnectTimedOut" xml:space="preserve">
+    <value>Server Redis tidak merespons tepat waktu. Periksa koneksi dan coba lagi.</value>
+  </data>
+  <data name="ConnectTls" xml:space="preserve">
+    <value>Asura tidak dapat menyiapkan koneksi aman ke server Redis. Periksa pengaturan TLS koneksi, lalu coba lagi.</value>
+  </data>
+  <data name="ConnectUnreachable" xml:space="preserve">
+    <value>Asura tidak dapat menjangkau server Redis. Pastikan server berjalan dan host serta port sudah benar, lalu coba lagi.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Terhubung ke {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Menghubungkan ke {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Tidak dapat terhubung ke {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Tidak ada koneksi</value>
+  </data>
+  <data name="ConnectionStatusNotConnected" xml:space="preserve">
+    <value>Tidak terhubung</value>
+  </data>
+  <data name="ConnectionStatusPasswordRequired" xml:space="preserve">
+    <value>{name} memerlukan kata sandi</value>
+  </data>
+  <data name="CreateKey" xml:space="preserve">
+    <value>Buat kunci</value>
+  </data>
+  <data name="CreateKeySubmitName" xml:space="preserve">
+    <value>Buat kunci Redis</value>
+  </data>
+  <data name="DatabaseOutOfRange" xml:space="preserve">
+    <value>Server Redis ini memiliki database 0 hingga {last}. Pilih salah satunya untuk melanjutkan.</value>
+  </data>
+  <data name="DeleteKey" xml:space="preserve">
+    <value>Hapus kunci</value>
+  </data>
+  <data name="DeleteKeyName" xml:space="preserve">
+    <value>Hapus kunci Redis yang dipilih</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Putuskan koneksi</value>
+  </data>
+  <data name="DisconnectDescription" xml:space="preserve">
+    <value>Putuskan koneksi dari Redis</value>
+  </data>
+  <data name="DriverDatabaseLabel" xml:space="preserve">
+    <value>Database logis</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Edit koneksi Redis</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Edit koneksi…</value>
+  </data>
+  <data name="EditJsonName" xml:space="preserve">
+    <value>Dokumen JSON Redis untuk ditulis kembali</value>
+  </data>
+  <data name="EditValueName" xml:space="preserve">
+    <value>Nilai Redis untuk ditulis kembali</value>
+  </data>
+  <data name="EnterAtLeastOneEntry" xml:space="preserve">
+    <value>Masukkan minimal satu entri.</value>
+  </data>
+  <data name="EnterConnectionString" xml:space="preserve">
+    <value>Masukkan string koneksi atau URL Redis, lalu hubungkan kembali.</value>
+  </data>
+  <data name="EnterDatabaseNumber" xml:space="preserve">
+    <value>Masukkan nomor database 0 atau lebih, lalu hubungkan kembali.</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>Masukkan nama bidang.</value>
+  </data>
+  <data name="EnterFieldNameEveryRow" xml:space="preserve">
+    <value>Masukkan nama bidang untuk setiap baris.</value>
+  </data>
+  <data name="EnterHost" xml:space="preserve">
+    <value>Masukkan nama host atau alamat server Redis, lalu hubungkan kembali.</value>
+  </data>
+  <data name="EnterKeyName" xml:space="preserve">
+    <value>Masukkan nama kunci.</value>
+  </data>
+  <data name="EnterNewKeyFieldName" xml:space="preserve">
+    <value>Masukkan nama bidang untuk kunci baru.</value>
+  </data>
+  <data name="EnterSampleValue" xml:space="preserve">
+    <value>Masukkan nilai sampel time-series yang valid.</value>
+  </data>
+  <data name="EnterScoreEveryRow" xml:space="preserve">
+    <value>Masukkan skor sorted set yang valid untuk setiap baris.</value>
+  </data>
+  <data name="EnterSortedSetScore" xml:space="preserve">
+    <value>Masukkan skor sorted set yang valid.</value>
+  </data>
+  <data name="EntriesFields" xml:space="preserve">
+    <value>Bidang</value>
+  </data>
+  <data name="EntriesMembers" xml:space="preserve">
+    <value>Anggota</value>
+  </data>
+  <data name="EntriesNotRemovable" xml:space="preserve">
+    <value>Entri berjenis ini tidak dapat dihapus satu per satu. Hapus seluruh kunci saja.</value>
+  </data>
+  <data name="EntriesValues" xml:space="preserve">
+    <value>Nilai</value>
+  </data>
+  <data name="EntryChanged" xml:space="preserve">
+    <value>Entri Redis berubah setelah ditampilkan. Asura menyegarkan nilainya alih-alih menghapusnya.</value>
+  </data>
+  <data name="EntryHeadingDocument" xml:space="preserve">
+    <value>Dokumen</value>
+  </data>
+  <data name="EntryHeadingSelected" xml:space="preserve">
+    <value>Entri yang dipilih</value>
+  </data>
+  <data name="EntryHeadingValue" xml:space="preserve">
+    <value>Nilai</value>
+  </data>
+  <data name="EntryNotEditable" xml:space="preserve">
+    <value>Entri ini tidak dapat diubah secara langsung. Hapus lalu tambahkan lagi.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Kesalahan Redis</value>
+  </data>
+  <data name="ExpiryNotPositive" xml:space="preserve">
+    <value>Masa berlaku harus berupa angka detik yang positif.</value>
+  </data>
+  <data name="FieldHeader" xml:space="preserve">
+    <value>Bidang</value>
+  </data>
+  <data name="FormFieldLabel" xml:space="preserve">
+    <value>Bidang</value>
+  </data>
+  <data name="FormMemberLabel" xml:space="preserve">
+    <value>Anggota</value>
+  </data>
+  <data name="FormSampleLabel" xml:space="preserve">
+    <value>Sampel</value>
+  </data>
+  <data name="FormScoreLabel" xml:space="preserve">
+    <value>Skor</value>
+  </data>
+  <data name="FormValueLabel" xml:space="preserve">
+    <value>Nilai</value>
+  </data>
+  <data name="IdentityEntry" xml:space="preserve">
+    <value>Entri</value>
+  </data>
+  <data name="IdentityField" xml:space="preserve">
+    <value>Bidang</value>
+  </data>
+  <data name="IdentityHeader" xml:space="preserve">
+    <value>Identitas</value>
+  </data>
+  <data name="IdentityMember" xml:space="preserve">
+    <value>Anggota</value>
+  </data>
+  <data name="IdentityPosition" xml:space="preserve">
+    <value>Posisi</value>
+  </data>
+  <data name="KeyCount" xml:space="preserve">
+    <value>{count, plural, other {# kunci}}</value>
+  </data>
+  <data name="KeyFilterName" xml:space="preserve">
+    <value>Filter kunci Redis</value>
+  </data>
+  <data name="KeyFilterTooltip" xml:space="preserve">
+    <value>Pola glob; tekan Return untuk memfilter daftar kunci</value>
+  </data>
+  <data name="KeyFilterWatermark" xml:space="preserve">
+    <value>Filter kunci, mis. user:*</value>
+  </data>
+  <data name="KeyListSplitterName" xml:space="preserve">
+    <value>Ubah ukuran daftar kunci Redis</value>
+  </data>
+  <data name="KeyPersistent" xml:space="preserve">
+    <value>persisten</value>
+  </data>
+  <data name="KeyRowName" xml:space="preserve">
+    <value>Kunci Redis {name}</value>
+  </data>
+  <data name="KeySizeUnknown" xml:space="preserve">
+    <value>ukuran tidak diketahui</value>
+  </data>
+  <data name="KeySnapshotGone" xml:space="preserve">
+    <value>Kunci ini sudah tidak ada.</value>
+  </data>
+  <data name="KeySnapshotJsonLimit" xml:space="preserve">
+    <value>Pratinjau JSON dibatasi hingga {limit} karakter.</value>
+  </data>
+  <data name="KeyTimeToLive" xml:space="preserve">
+    <value>TTL {remaining}</value>
+  </data>
+  <data name="KeyValueName" xml:space="preserve">
+    <value>Nilai kunci Redis</value>
+  </data>
+  <data name="KeysListName" xml:space="preserve">
+    <value>Kunci Redis</value>
+  </data>
+  <data name="KeysView" xml:space="preserve">
+    <value>Kunci</value>
+  </data>
+  <data name="KeysViewName" xml:space="preserve">
+    <value>Telusuri kunci Redis</value>
+  </data>
+  <data name="ListElementByPosition" xml:space="preserve">
+    <value>Elemen list dirujuk berdasarkan posisinya.</value>
+  </data>
+  <data name="LoadMoreKeys" xml:space="preserve">
+    <value>Muat lebih banyak kunci</value>
+  </data>
+  <data name="LoadMoreKeysName" xml:space="preserve">
+    <value>Muat lebih banyak kunci Redis</value>
+  </data>
+  <data name="LogicalDatabaseName" xml:space="preserve">
+    <value>Database logis Redis</value>
+  </data>
+  <data name="LogicalDatabaseOption" xml:space="preserve">
+    <value>DB {index}</value>
+  </data>
+  <data name="MessageChannelHeader" xml:space="preserve">
+    <value>Saluran</value>
+  </data>
+  <data name="MessagePayloadHeader" xml:space="preserve">
+    <value>Payload</value>
+  </data>
+  <data name="MessageTimeHeader" xml:space="preserve">
+    <value>Waktu</value>
+  </data>
+  <data name="MessagesListName" xml:space="preserve">
+    <value>Pesan Redis</value>
+  </data>
+  <data name="NewKeyAddRowName" xml:space="preserve">
+    <value>Tambah entri kunci baru lainnya</value>
+  </data>
+  <data name="NewKeyJsonName" xml:space="preserve">
+    <value>Dokumen JSON Redis baru</value>
+  </data>
+  <data name="NewKeyName" xml:space="preserve">
+    <value>Buat kunci Redis</value>
+  </data>
+  <data name="NewKeyNameLabel" xml:space="preserve">
+    <value>Kunci</value>
+  </data>
+  <data name="NewKeyNameName" xml:space="preserve">
+    <value>Nama kunci Redis baru</value>
+  </data>
+  <data name="NewKeyRemoveRowName" xml:space="preserve">
+    <value>Hapus entri kunci baru ini</value>
+  </data>
+  <data name="NewKeyTitle" xml:space="preserve">
+    <value>Kunci baru</value>
+  </data>
+  <data name="NewKeyTooltip" xml:space="preserve">
+    <value>Kunci baru…</value>
+  </data>
+  <data name="NewKeyTtlHint" xml:space="preserve">
+    <value>Biarkan kosong jika tanpa masa berlaku.</value>
+  </data>
+  <data name="NewKeyTtlName" xml:space="preserve">
+    <value>Time to live kunci Redis baru dalam detik</value>
+  </data>
+  <data name="NewKeyTypeName" xml:space="preserve">
+    <value>Jenis kunci Redis baru</value>
+  </data>
+  <data name="NewKeyValueName" xml:space="preserve">
+    <value>Nilai kunci Redis baru</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Tidak ada koneksi — pilih salah satu dari menu koneksi.</value>
+  </data>
+  <data name="NoEntriesBody" xml:space="preserve">
+    <value>Kunci ini tidak memiliki entri untuk ditampilkan di halaman ini.</value>
+  </data>
+  <data name="NoEntriesHeading" xml:space="preserve">
+    <value>Tidak ada entri</value>
+  </data>
+  <data name="NoKeySelectedBody" xml:space="preserve">
+    <value>Nilai dimuat satu halaman setiap kalinya, dengan pengeditan yang disesuaikan untuk tiap jenis kunci.</value>
+  </data>
+  <data name="NoKeySelectedHeading" xml:space="preserve">
+    <value>Pilih kunci Redis</value>
+  </data>
+  <data name="NoKeysBody" xml:space="preserve">
+    <value>Hubungkan, lalu pindai. Hanya kunci yang cocok dengan pola di atas yang akan dibaca.</value>
+  </data>
+  <data name="NoKeysHeading" xml:space="preserve">
+    <value>Belum ada kunci</value>
+  </data>
+  <data name="NoMessagesBody" xml:space="preserve">
+    <value>Terbaru lebih dulu. Panel ini menyimpan 500 pesan terbaru yang diterima.</value>
+  </data>
+  <data name="NoMessagesHeading" xml:space="preserve">
+    <value>Tidak ada pesan</value>
+  </data>
+  <data name="NoResultsBody" xml:space="preserve">
+    <value>Pilih indeks lalu jalankan kueri.</value>
+  </data>
+  <data name="NoResultsHeading" xml:space="preserve">
+    <value>Tidak ada hasil</value>
+  </data>
+  <data name="NoSshTunnels" xml:space="preserve">
+    <value>Build Asura ini tidak dapat membuka tunnel SSH. Pilih koneksi langsung ke server Redis sebagai gantinya.</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Panel Redis</value>
+  </data>
+  <data name="PubSubDeliveryNote" xml:space="preserve">
+    <value>At-most-once: pesan yang dikirim saat tidak berlangganan akan hilang.</value>
+  </data>
+  <data name="PubSubView" xml:space="preserve">
+    <value>Pub/Sub</value>
+  </data>
+  <data name="PubSubViewName" xml:space="preserve">
+    <value>Tampilkan publikasi dan langganan Redis</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>Publikasikan</value>
+  </data>
+  <data name="PublishChannelName" xml:space="preserve">
+    <value>Saluran Redis tujuan publikasi</value>
+  </data>
+  <data name="PublishChannelWatermark" xml:space="preserve">
+    <value>Saluran</value>
+  </data>
+  <data name="PublishHeading" xml:space="preserve">
+    <value>Publikasikan</value>
+  </data>
+  <data name="PublishName" xml:space="preserve">
+    <value>Publikasikan pesan Redis</value>
+  </data>
+  <data name="PublishPayloadName" xml:space="preserve">
+    <value>Payload pesan Redis</value>
+  </data>
+  <data name="PublishPayloadWatermark" xml:space="preserve">
+    <value>Payload</value>
+  </data>
+  <data name="PublishSharded" xml:space="preserve">
+    <value>Sharded</value>
+  </data>
+  <data name="PublishShardedName" xml:space="preserve">
+    <value>Publikasikan ke saluran shard</value>
+  </data>
+  <data name="RedisSubscriptionKindChannel" xml:space="preserve">
+    <value>Saluran</value>
+  </data>
+  <data name="RedisSubscriptionKindPattern" xml:space="preserve">
+    <value>Pola</value>
+  </data>
+  <data name="RedisSubscriptionKindShard" xml:space="preserve">
+    <value>Shard</value>
+  </data>
+  <data name="RefreshIndexes" xml:space="preserve">
+    <value>Segarkan indeks</value>
+  </data>
+  <data name="RefreshIndexesName" xml:space="preserve">
+    <value>Segarkan indeks pencarian Redis</value>
+  </data>
+  <data name="RemoveEntry" xml:space="preserve">
+    <value>Hapus entri</value>
+  </data>
+  <data name="RemoveEntryName" xml:space="preserve">
+    <value>Hapus entri Redis yang dipilih</value>
+  </data>
+  <data name="RemoveField" xml:space="preserve">
+    <value>Hapus bidang</value>
+  </data>
+  <data name="RemoveMember" xml:space="preserve">
+    <value>Hapus anggota</value>
+  </data>
+  <data name="RemoveRowName" xml:space="preserve">
+    <value>Hapus entri ini</value>
+  </data>
+  <data name="RemoveRowTooltip" xml:space="preserve">
+    <value>Hapus baris ini</value>
+  </data>
+  <data name="RemoveValue" xml:space="preserve">
+    <value>Hapus nilai</value>
+  </data>
+  <data name="ReplaceDocument" xml:space="preserve">
+    <value>Ganti dokumen</value>
+  </data>
+  <data name="ReplaceMember" xml:space="preserve">
+    <value>Ganti anggota</value>
+  </data>
+  <data name="RestartScanName" xml:space="preserve">
+    <value>Mulai ulang pemindaian kunci Redis</value>
+  </data>
+  <data name="RestartScanTooltip" xml:space="preserve">
+    <value>Mulai ulang pemindaian</value>
+  </data>
+  <data name="RunSearchName" xml:space="preserve">
+    <value>Jalankan pencarian Redis</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan koneksi di {store}. Koneksi yang disimpan sebelumnya tidak berubah.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan koneksi di {store}. Koneksi yang disimpan sebelumnya tidak berubah. Anda mungkin perlu menghapus kredensial pemulihan yang tidak digunakan di Keamanan &amp; rahasia.</value>
+  </data>
+  <data name="SaveField" xml:space="preserve">
+    <value>Simpan bidang</value>
+  </data>
+  <data name="SaveMember" xml:space="preserve">
+    <value>Simpan anggota</value>
+  </data>
+  <data name="SaveValue" xml:space="preserve">
+    <value>Simpan nilai</value>
+  </data>
+  <data name="ScanComplete" xml:space="preserve">
+    <value>{count, plural, other {Pemindaian selesai · # kunci dimuat}}</value>
+  </data>
+  <data name="ScanLive" xml:space="preserve">
+    <value>{count, plural, other {# kunci dimuat · SCAN langsung}}</value>
+  </data>
+  <data name="ScanProgressName" xml:space="preserve">
+    <value>Progres pemindaian kunci Redis</value>
+  </data>
+  <data name="ScoreHeader" xml:space="preserve">
+    <value>Skor</value>
+  </data>
+  <data name="SearchDocumentHeader" xml:space="preserve">
+    <value>Dokumen</value>
+  </data>
+  <data name="SearchIndexLabel" xml:space="preserve">
+    <value>Indeks</value>
+  </data>
+  <data name="SearchIndexName" xml:space="preserve">
+    <value>Indeks pencarian Redis</value>
+  </data>
+  <data name="SearchMatched" xml:space="preserve">
+    <value>Ditemukan {total, number} hasil</value>
+  </data>
+  <data name="SearchMatchedTruncated" xml:space="preserve">
+    <value>Ditemukan {total, number} hasil; menampilkan 200 pertama</value>
+  </data>
+  <data name="SearchQueryLabel" xml:space="preserve">
+    <value>Kueri</value>
+  </data>
+  <data name="SearchQueryName" xml:space="preserve">
+    <value>Kueri pencarian Redis</value>
+  </data>
+  <data name="SearchResultHeader" xml:space="preserve">
+    <value>Hasil</value>
+  </data>
+  <data name="SearchResultsName" xml:space="preserve">
+    <value>Hasil pencarian Redis</value>
+  </data>
+  <data name="SearchUnavailableBody" xml:space="preserve">
+    <value>Server ini tidak mendukung FT.SEARCH, atau pengguna Redis Anda tidak dapat memeriksa perintah yang didukung.</value>
+  </data>
+  <data name="SearchUnavailableHeading" xml:space="preserve">
+    <value>Redis Search tidak tersedia</value>
+  </data>
+  <data name="SearchView" xml:space="preserve">
+    <value>Pencarian</value>
+  </data>
+  <data name="SearchViewName" xml:space="preserve">
+    <value>Kueri indeks pencarian Redis</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Pilih koneksi</value>
+  </data>
+  <data name="SelectKeyHint" xml:space="preserve">
+    <value>Pilih kunci untuk memeriksa nilainya.</value>
+  </data>
+  <data name="SelectRowHint" xml:space="preserve">
+    <value>Pilih baris di atas untuk mengeditnya.</value>
+  </data>
+  <data name="SelectedEntryName" xml:space="preserve">
+    <value>Entri Redis yang dipilih</value>
+  </data>
+  <data name="SelectedKeyName" xml:space="preserve">
+    <value>Kunci Redis yang dipilih</value>
+  </data>
+  <data name="ServerFacts" xml:space="preserve">
+    <value>Redis {version} · {topology} · DB {database}</value>
+  </data>
+  <data name="ServerSummaryName" xml:space="preserve">
+    <value>Ringkasan server Redis</value>
+  </data>
+  <data name="SetValue" xml:space="preserve">
+    <value>Atur nilai</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Status Redis</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Terhubung</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Menghubungkan</value>
+  </data>
+  <data name="StatusConnectionFailed" xml:space="preserve">
+    <value>Koneksi gagal</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>Terputus</value>
+  </data>
+  <data name="StatusPasswordRequired" xml:space="preserve">
+    <value>Kata sandi diperlukan</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>Berlangganan</value>
+  </data>
+  <data name="SubscribeHeading" xml:space="preserve">
+    <value>Berlangganan</value>
+  </data>
+  <data name="SubscribeName" xml:space="preserve">
+    <value>Berlangganan ke saluran Redis</value>
+  </data>
+  <data name="SubscribeTargetName" xml:space="preserve">
+    <value>Saluran atau pola Redis</value>
+  </data>
+  <data name="SubscribeTargetWatermark" xml:space="preserve">
+    <value>Saluran atau pola</value>
+  </data>
+  <data name="SubscriptionKindName" xml:space="preserve">
+    <value>Jenis langganan Redis</value>
+  </data>
+  <data name="SubscriptionsListName" xml:space="preserve">
+    <value>Langganan Redis</value>
+  </data>
+  <data name="TcpOnly" xml:space="preserve">
+    <value>Asura hanya terhubung ke Redis melalui TCP. Masukkan host dan port server.</value>
+  </data>
+  <data name="TopologyCluster" xml:space="preserve">
+    <value>Cluster</value>
+  </data>
+  <data name="TopologySentinel" xml:space="preserve">
+    <value>Sentinel</value>
+  </data>
+  <data name="TopologyStandalone" xml:space="preserve">
+    <value>Standalone</value>
+  </data>
+  <data name="TopologyUnknown" xml:space="preserve">
+    <value>Tidak diketahui</value>
+  </data>
+  <data name="TtlName" xml:space="preserve">
+    <value>Time to live Redis dalam detik</value>
+  </data>
+  <data name="TtlSecondsLabel" xml:space="preserve">
+    <value>TTL detik</value>
+  </data>
+  <data name="TtlTooltip" xml:space="preserve">
+    <value>Detik hingga kunci kedaluwarsa. Biarkan kosong untuk menghapus masa berlaku.</value>
+  </data>
+  <data name="UnknownVersion" xml:space="preserve">
+    <value>tidak diketahui</value>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>Berhenti berlangganan</value>
+  </data>
+  <data name="UnsubscribeName" xml:space="preserve">
+    <value>Berhenti berlangganan dari langganan Redis yang dipilih</value>
+  </data>
+  <data name="UnsupportedNewKeyType" xml:space="preserve">
+    <value>Asura tidak dapat membuat kunci berjenis tersebut. Pilih jenis lain.</value>
+  </data>
+  <data name="ViewPickerName" xml:space="preserve">
+    <value>Tampilan Redis</value>
+  </data>
+  <data name="WithServerReply" xml:space="preserve">
+    <value>{message} Redis membalas: {reply}</value>
+  </data>
+  <data name="WriteBackName" xml:space="preserve">
+    <value>Tulis kembali nilai Redis yang telah diedit</value>
+  </data>
+  <data name="WriteValueName" xml:space="preserve">
+    <value>Tulis nilai Redis</value>
+  </data>
+</root>

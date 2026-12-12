@@ -1,0 +1,3075 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccentAmber" xml:space="preserve">
+    <value>Bernstein</value>
+  </data>
+  <data name="AccentBlue" xml:space="preserve">
+    <value>Blau</value>
+  </data>
+  <data name="AccentBronze" xml:space="preserve">
+    <value>Bronze</value>
+  </data>
+  <data name="AccentGreen" xml:space="preserve">
+    <value>Grün</value>
+  </data>
+  <data name="AccentRose" xml:space="preserve">
+    <value>Rosé</value>
+  </data>
+  <data name="AccentSlate" xml:space="preserve">
+    <value>Schiefer</value>
+  </data>
+  <data name="AccentTeal" xml:space="preserve">
+    <value>Petrol</value>
+  </data>
+  <data name="AccentViolet" xml:space="preserve">
+    <value>Violett</value>
+  </data>
+  <data name="AddPanelAbove" xml:space="preserve">
+    <value>Darüber</value>
+  </data>
+  <data name="AddPanelBelow" xml:space="preserve">
+    <value>Darunter</value>
+  </data>
+  <data name="AddPanelConnections" xml:space="preserve">
+    <value>Verbindungen</value>
+  </data>
+  <data name="AddPanelLauncher" xml:space="preserve">
+    <value>Launcher</value>
+  </data>
+  <data name="AddPanelNeedsTabBrowser" xml:space="preserve">
+    <value>Öffnen Sie einen Arbeitsbereich oder eine Verbindung, bevor Sie ein Browser-Panel hinzufügen.</value>
+  </data>
+  <data name="AddPanelNeedsTabDatabase" xml:space="preserve">
+    <value>Öffnen Sie einen Arbeitsbereich oder eine Verbindung, bevor Sie ein Datenbank-Panel hinzufügen.</value>
+  </data>
+  <data name="AddPanelNeedsTabFiles" xml:space="preserve">
+    <value>Öffnen Sie einen Arbeitsbereich oder eine Verbindung, bevor Sie ein Dateien-Panel hinzufügen.</value>
+  </data>
+  <data name="AddPanelNeedsWorkspaceDocker" xml:space="preserve">
+    <value>Öffnen Sie einen Arbeitsbereich, bevor Sie ein Docker-Panel hinzufügen.</value>
+  </data>
+  <data name="AddPanelNeedsWorkspaceGit" xml:space="preserve">
+    <value>Öffnen Sie einen Arbeitsbereich, bevor Sie ein Git-Panel hinzufügen.</value>
+  </data>
+  <data name="AddPanelToTheLeft" xml:space="preserve">
+    <value>Links davon</value>
+  </data>
+  <data name="AddPanelToTheRight" xml:space="preserve">
+    <value>Rechts davon</value>
+  </data>
+  <data name="AddTabCopyScreen" xml:space="preserve">
+    <value>In diesen Arbeitsbereich kopieren</value>
+  </data>
+  <data name="AddTabCopyScreenAccessibleName" xml:space="preserve">
+    <value>Screen in diesen Arbeitsbereich kopieren, statt ihn zu verknüpfen</value>
+  </data>
+  <data name="AddTabCopyScreenNote" xml:space="preserve">
+    <value>Verknüpft bleibt der Screen geteilt und spätere Änderungen wirken sich auch hier aus. Kopiert behält dieser Arbeitsbereich eine eigene Version.</value>
+  </data>
+  <data name="AddTabFilter" xml:space="preserve">
+    <value>Verbindungen und Screens filtern</value>
+  </data>
+  <data name="AddTabListName" xml:space="preserve">
+    <value>Verbindungen und Screens</value>
+  </data>
+  <data name="AddTabNewScreenName" xml:space="preserve">
+    <value>Neuer Screen</value>
+  </data>
+  <data name="AddTabNewScreenRow" xml:space="preserve">
+    <value>Neuer Screen für diesen Arbeitsbereich</value>
+  </data>
+  <data name="AddTabNewScreenRowDetail" xml:space="preserve">
+    <value>Layout wählen und dann für jedes Panel eine Verbindung festlegen</value>
+  </data>
+  <data name="AddTabOwnScreenNote" xml:space="preserve">
+    <value>Dieser Screen gehört zu diesem Arbeitsbereich. Er wird nirgendwo sonst geöffnet und Änderungen wirken sich auf nichts anderes aus.</value>
+  </data>
+  <data name="AddTabScreenBadge" xml:space="preserve">
+    <value>Screen</value>
+  </data>
+  <data name="AddTabScreenLayoutAccessibleName" xml:space="preserve">
+    <value>Layout für den neuen Screen</value>
+  </data>
+  <data name="AddTabScreenNameAccessibleName" xml:space="preserve">
+    <value>Name für den neuen Screen</value>
+  </data>
+  <data name="AddTabSubtitle" xml:space="preserve">
+    <value>Ein Tab öffnet eine Verbindung oder einen Screen.</value>
+  </data>
+  <data name="AddTabTitle" xml:space="preserve">
+    <value>Tab hinzufügen</value>
+  </data>
+  <data name="AiModeCustomSummary" xml:space="preserve">
+    <value>Dieser Arbeitsbereich hat einen eigenen Anbieter, ein eigenes Modell sowie eigene Anweisungen und Tool-Berechtigungen.</value>
+  </data>
+  <data name="AutoSaveNotReady" xml:space="preserve">
+    <value>Das Arbeitsbereichs-Layout ist noch nicht bereit zum Speichern. Warten Sie, bis alle Panels vollständig geöffnet sind, und versuchen Sie es erneut.</value>
+  </data>
+  <data name="AutoSaveSecretStoreLocked" xml:space="preserve">
+    <value>Das Arbeitsbereichs-Layout wurde nicht gespeichert, da eine Datenbankverbindung nicht geschützt werden konnte. Entsperren Sie {store} oder stellen Sie die Verbindung wieder her und versuchen Sie es erneut. Der vorherige Arbeitsbereich bleibt unverändert.</value>
+  </data>
+  <data name="BrowserProfileDescription" xml:space="preserve">
+    <value>Cookies und Website-Speicher für diese App-Sitzung mit anderen Arbeitsbereichen teilen oder diesen Arbeitsbereich isoliert halten.</value>
+  </data>
+  <data name="BrowserProfileDescriptionDefaultIsolated" xml:space="preserve">
+    <value>Cookies und Website-Speicher für diese App-Sitzung mit anderen Arbeitsbereichen teilen oder diesen Arbeitsbereich isoliert halten. Standardmäßig isoliert die App jeden Arbeitsbereich.</value>
+  </data>
+  <data name="BrowserProfileDescriptionDefaultShared" xml:space="preserve">
+    <value>Cookies und Website-Speicher für diese App-Sitzung mit anderen Arbeitsbereichen teilen oder diesen Arbeitsbereich isoliert halten. Standardmäßig teilt die App ein gemeinsames Profil.</value>
+  </data>
+  <data name="BrowserProfileIsolatedOption" xml:space="preserve">
+    <value>Diesen Arbeitsbereich isolieren</value>
+  </data>
+  <data name="BrowserProfileSharedOption" xml:space="preserve">
+    <value>Globales Profil teilen</value>
+  </data>
+  <data name="CannotSaveLayoutYet" xml:space="preserve">
+    <value>Asura kann das Layout noch nicht speichern. {problems}</value>
+  </data>
+  <data name="CannotSaveYet" xml:space="preserve">
+    <value>Asura kann den Arbeitsbereich noch nicht speichern. {problems}</value>
+  </data>
+  <data name="CatalogDefaultWorkspaceUndeletable" xml:space="preserve">
+    <value>Der Arbeitsbereich „{name}“ existiert immer und kann nicht gelöscht werden.</value>
+  </data>
+  <data name="CatalogLayoutMissing" xml:space="preserve">
+    <value>Das ausgewählte Layout existiert nicht mehr.</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>Ein Panel verwendet eine Verbindung, die nicht mehr existiert. Wählen Sie eine andere Verbindung dafür aus.</value>
+  </data>
+  <data name="CatalogScreenWouldBreak" xml:space="preserve">
+    <value>Diese Änderung würde den gespeicherten Screen „{screen}“ beschädigen. Ändern Sie zuerst den Screen und speichern Sie das Layout dann erneut.</value>
+  </data>
+  <data name="CatalogWorkspaceDependencyMissing" xml:space="preserve">
+    <value>{kind, select, connection {Der Arbeitsbereich verwendet eine Verbindung, die nicht mehr existiert. Wählen Sie eine andere Verbindung oder entfernen Sie sie aus dem Arbeitsbereich.} screen {Der Arbeitsbereich verwendet einen gespeicherten Screen, der nicht mehr existiert. Wählen Sie einen anderen gespeicherten Screen oder entfernen Sie ihn aus dem Arbeitsbereich.} layout {Der Arbeitsbereich verwendet ein Layout, das nicht mehr existiert. Wählen Sie ein anderes Layout oder entfernen Sie es aus dem Arbeitsbereich.} fileProvider {Der Arbeitsbereich verwendet einen Dateianbieter, der nicht mehr existiert. Wählen Sie einen anderen Dateianbieter oder entfernen Sie ihn aus dem Arbeitsbereich.} other {Der Arbeitsbereich verwendet ein Element, das nicht mehr existiert. Entfernen Sie es aus dem Arbeitsbereich.}}</value>
+  </data>
+  <data name="CatalogWorkspaceGoneNothingAdded" xml:space="preserve">
+    <value>Dieser Arbeitsbereich existiert nicht mehr, daher kann ihm nichts hinzugefügt werden.</value>
+  </data>
+  <data name="CatalogWorkspaceOrderChanged" xml:space="preserve">
+    <value>Die Arbeitsbereichsliste hat sich geändert. Versuchen Sie erneut, den Arbeitsbereich zu ziehen.</value>
+  </data>
+  <data name="CatchUpFailed" xml:space="preserve">
+    <value>Asura konnte Änderungen am Arbeitsbereich nicht nachvollziehen. Schließen Sie das Fenster und öffnen Sie es erneut.</value>
+  </data>
+  <data name="ChooseWorkspaceBeforeSaving" xml:space="preserve">
+    <value>Wählen Sie vor dem Speichern einen Arbeitsbereich zum Bearbeiten aus.</value>
+  </data>
+  <data name="CloseBeforeIsolationChange" xml:space="preserve">
+    <value>Schließen Sie diesen Arbeitsbereich, bevor Sie Isolierung oder Host-Mounts ändern.</value>
+  </data>
+  <data name="CloseBeforeIsolationChangeDetail" xml:space="preserve">
+    <value>Schließen Sie diesen Arbeitsbereich, bevor Sie Isolierung oder Host-Mounts ändern. Bereits laufende Prozesse können nicht in die neuen Isolierungseinstellungen verschoben werden.</value>
+  </data>
+  <data name="CommandClearScreen" xml:space="preserve">
+    <value>Bildschirminhalt löschen</value>
+  </data>
+  <data name="CommandDeleteNextWord" xml:space="preserve">
+    <value>Nächstes Wort löschen</value>
+  </data>
+  <data name="CommandDeletePreviousWord" xml:space="preserve">
+    <value>Vorheriges Wort löschen</value>
+  </data>
+  <data name="CommandFocusPanel" xml:space="preserve">
+    <value>Panel fokussieren</value>
+  </data>
+  <data name="CommandGoToTabAt" xml:space="preserve">
+    <value>Zu Tab {position} wechseln</value>
+  </data>
+  <data name="CommandGoToTabByPosition" xml:space="preserve">
+    <value>Nach Position zu Tab wechseln</value>
+  </data>
+  <data name="CommandGoToWorkspaceByPosition" xml:space="preserve">
+    <value>Nach Position zu Arbeitsbereich wechseln</value>
+  </data>
+  <data name="CommandMovePanelToOpenWorkspace" xml:space="preserve">
+    <value>Panel in offenen Arbeitsbereich verschieben</value>
+  </data>
+  <data name="CommandMovePanelToWorkspaceAt" xml:space="preserve">
+    <value>Panel in Arbeitsbereich {position} verschieben</value>
+  </data>
+  <data name="CommandMoveTabToOpenWorkspace" xml:space="preserve">
+    <value>Tab in offenen Arbeitsbereich verschieben</value>
+  </data>
+  <data name="CommandMoveTabToWorkspaceAt" xml:space="preserve">
+    <value>Tab in Arbeitsbereich {position} verschieben</value>
+  </data>
+  <data name="CommandMoveToLineEnd" xml:space="preserve">
+    <value>Zum Zeilenende bewegen</value>
+  </data>
+  <data name="CommandMoveToLineStart" xml:space="preserve">
+    <value>Zum Zeilenanfang bewegen</value>
+  </data>
+  <data name="CommandMoveWordLeft" xml:space="preserve">
+    <value>Ein Wort nach links bewegen</value>
+  </data>
+  <data name="CommandMoveWordRight" xml:space="preserve">
+    <value>Ein Wort nach rechts bewegen</value>
+  </data>
+  <data name="CommandSelectVisibleTerminalContent" xml:space="preserve">
+    <value>Sichtbaren Terminalinhalt auswählen</value>
+  </data>
+  <data name="CommandSendEndOfFile" xml:space="preserve">
+    <value>Dateiende senden</value>
+  </data>
+  <data name="CommandSendInterrupt" xml:space="preserve">
+    <value>Unterbrechung senden</value>
+  </data>
+  <data name="CommandSendLiteralPrefix" xml:space="preserve">
+    <value>Literales Präfix senden</value>
+  </data>
+  <data name="CommandSplitPanel" xml:space="preserve">
+    <value>Panel teilen</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Diese Verbindung ist nicht mehr verfügbar. Wählen Sie eine andere Verbindung.</value>
+  </data>
+  <data name="DefaultRouteDirect" xml:space="preserve">
+    <value>Direkt. Der Datenverkehr des Arbeitsbereichs nutzt das eigene Netzwerk dieses Computers.</value>
+  </data>
+  <data name="DefaultRouteGone" xml:space="preserve">
+    <value>Die Standardroute ist nicht mehr verfügbar.</value>
+  </data>
+  <data name="DefaultRouteWithKillSwitch" xml:space="preserve">
+    <value>{name}, mit aktiviertem Kill-Switch.</value>
+  </data>
+  <data name="DefaultWorkspaceDescription" xml:space="preserve">
+    <value>Ein Asura-Arbeitsbereich.</value>
+  </data>
+  <data name="DefaultWorkspaceName" xml:space="preserve">
+    <value>Arbeitsbereich</value>
+  </data>
+  <data name="DeliveryFailureRetryWhileLive" xml:space="preserve">
+    <value>Erneut versuchen, solange aktiv</value>
+  </data>
+  <data name="DeliveryFailureStopAfterFirst" xml:space="preserve">
+    <value>Nach erstem Zustellungsfehler stoppen</value>
+  </data>
+  <data name="DesignerAddPanel" xml:space="preserve">
+    <value>Panel hinzufügen</value>
+  </data>
+  <data name="DesignerAddPanelAccessibleName" xml:space="preserve">
+    <value>Panel hinzufügen</value>
+  </data>
+  <data name="DesignerCanvasName" xml:space="preserve">
+    <value>Bearbeitbare Layout-Arbeitsfläche</value>
+  </data>
+  <data name="DesignerGridHint" xml:space="preserve">
+    <value>Über den Panel-Kopf teilen · Trennlinie zum Anpassen der Größe ziehen · Panel auf ein anderes ziehen, um es neu anzuordnen</value>
+  </data>
+  <data name="DesignerLayoutName" xml:space="preserve">
+    <value>Layoutname</value>
+  </data>
+  <data name="DesignerLayoutNameWatermark" xml:space="preserve">
+    <value>Mein Layout</value>
+  </data>
+  <data name="DesignerNeedsOnePanel" xml:space="preserve">
+    <value>Ein Layout muss mindestens ein Panel enthalten.</value>
+  </data>
+  <data name="DesignerNothingToSplit" xml:space="preserve">
+    <value>Das Layout enthält kein Panel zum Teilen.</value>
+  </data>
+  <data name="DesignerPanelGone" xml:space="preserve">
+    <value>Dieses Panel befindet sich nicht mehr im Layout.</value>
+  </data>
+  <data name="DesignerPanelLabel" xml:space="preserve">
+    <value>Panel {order}</value>
+  </data>
+  <data name="DesignerPanelTitle" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="DesignerPanelsNote" xml:space="preserve">
+    <value>Die Panels eines Layouts starten leer. Legen Sie fest, was jedes Panel öffnet, wenn Sie das Layout in einem Screen verwenden.</value>
+  </data>
+  <data name="DesignerRemovePanelAccessibleName" xml:space="preserve">
+    <value>{panel} entfernen</value>
+  </data>
+  <data name="DesignerResetLayout" xml:space="preserve">
+    <value>Layout zurücksetzen</value>
+  </data>
+  <data name="DesignerResetLayoutTooltip" xml:space="preserve">
+    <value>Gespeichertes Layout wiederherstellen</value>
+  </data>
+  <data name="DesignerSavedLayoutsHeading" xml:space="preserve">
+    <value>Gespeicherte Layouts</value>
+  </data>
+  <data name="DesignerSelectPanelFirst" xml:space="preserve">
+    <value>Wählen Sie zuerst ein Panel aus.</value>
+  </data>
+  <data name="DesignerSplitLeftRight" xml:space="preserve">
+    <value>Links/rechts teilen</value>
+  </data>
+  <data name="DesignerSplitLeftRightAccessibleName" xml:space="preserve">
+    <value>{panel} links und rechts teilen</value>
+  </data>
+  <data name="DesignerSplitTopBottom" xml:space="preserve">
+    <value>Oben/unten teilen</value>
+  </data>
+  <data name="DesignerSplitTopBottomAccessibleName" xml:space="preserve">
+    <value>{panel} oben und unten teilen</value>
+  </data>
+  <data name="DesignerTitle" xml:space="preserve">
+    <value>Layout-Designer</value>
+  </data>
+  <data name="DirtyStatusNew" xml:space="preserve">
+    <value>Ungespeicherter neuer Arbeitsbereich</value>
+  </data>
+  <data name="DirtyStatusNewLayout" xml:space="preserve">
+    <value>Ungespeichertes neues Layout</value>
+  </data>
+  <data name="DirtyStatusNewScreen" xml:space="preserve">
+    <value>Ungespeicherter neuer Screen</value>
+  </data>
+  <data name="DirtyStatusSaving" xml:space="preserve">
+    <value>Wird gespeichert</value>
+  </data>
+  <data name="DirtyStatusUnsaved" xml:space="preserve">
+    <value>Ungespeicherte Änderungen</value>
+  </data>
+  <data name="DockEmptyPanelTitle" xml:space="preserve">
+    <value>Leeres Panel</value>
+  </data>
+  <data name="DockRootTitle" xml:space="preserve">
+    <value>Asura-Arbeitsbereich</value>
+  </data>
+  <data name="DockerGuideOpenFailed" xml:space="preserve">
+    <value>Die Docker-Installationsanleitung konnte nicht geöffnet werden.</value>
+  </data>
+  <data name="DuplicateName" xml:space="preserve">
+    <value>{name} Kopie</value>
+  </data>
+  <data name="DuplicateScreenName" xml:space="preserve">
+    <value>Kopie des gespeicherten Screens</value>
+  </data>
+  <data name="EditorAddBrowser" xml:space="preserve">
+    <value>Browser hinzufügen</value>
+  </data>
+  <data name="EditorAddConnectionAccessibleName" xml:space="preserve">
+    <value>Verbindung zu diesem Arbeitsbereich hinzufügen</value>
+  </data>
+  <data name="EditorAddConnectionTooltip" xml:space="preserve">
+    <value>Verbindung hinzufügen…</value>
+  </data>
+  <data name="EditorAddDatabase" xml:space="preserve">
+    <value>Datenbank hinzufügen</value>
+  </data>
+  <data name="EditorAddDocker" xml:space="preserve">
+    <value>Docker hinzufügen</value>
+  </data>
+  <data name="EditorAddFiles" xml:space="preserve">
+    <value>Dateien hinzufügen</value>
+  </data>
+  <data name="EditorAddFolderAccessibleName" xml:space="preserve">
+    <value>Freigegebenen Ordner hinzufügen</value>
+  </data>
+  <data name="EditorAddFolderButton" xml:space="preserve">
+    <value>Ordner hinzufügen</value>
+  </data>
+  <data name="EditorAddGit" xml:space="preserve">
+    <value>Git hinzufügen</value>
+  </data>
+  <data name="EditorAddKubernetes" xml:space="preserve">
+    <value>Kubernetes hinzufügen</value>
+  </data>
+  <data name="EditorAddProcesses" xml:space="preserve">
+    <value>Prozesse hinzufügen</value>
+  </data>
+  <data name="EditorAddRouteAccessibleName" xml:space="preserve">
+    <value>Route nur für diesen Arbeitsbereich hinzufügen</value>
+  </data>
+  <data name="EditorAddRouteButton" xml:space="preserve">
+    <value>Route zu diesem Arbeitsbereich hinzufügen…</value>
+  </data>
+  <data name="EditorAddStatistics" xml:space="preserve">
+    <value>Statistiken hinzufügen</value>
+  </data>
+  <data name="EditorAddTabAccessibleName" xml:space="preserve">
+    <value>Tab zu diesem Arbeitsbereich hinzufügen</value>
+  </data>
+  <data name="EditorAddTabButton" xml:space="preserve">
+    <value>Tab hinzufügen…</value>
+  </data>
+  <data name="EditorAddTabHint" xml:space="preserve">
+    <value>Eine gespeicherte Verbindung oder ein gespeicherter Screen oder ein Screen, der nur zu diesem Arbeitsbereich gehört.</value>
+  </data>
+  <data name="EditorAddTerminal" xml:space="preserve">
+    <value>Terminal hinzufügen</value>
+  </data>
+  <data name="EditorAgentInEnvironmentDescription" xml:space="preserve">
+    <value>Wenn aktiviert, wird der Anbieter über die Route dieses Arbeitsbereichs erreicht, und Anbieter, die nur auf diesem Computer verfügbar sind, können nicht ausgewählt werden. Wenn deaktiviert, wird der Anbieter über das Netzwerk dieses Computers erreicht.</value>
+  </data>
+  <data name="EditorAgentInEnvironmentLabel" xml:space="preserve">
+    <value>KI-Agent in der Arbeitsbereichsumgebung ausführen</value>
+  </data>
+  <data name="EditorAiDescription" xml:space="preserve">
+    <value>Anbieter, Modell, Anweisungen und Tool-Berechtigungen, die der Agent in diesem Arbeitsbereich verwendet.</value>
+  </data>
+  <data name="EditorAiIncomplete" xml:space="preserve">
+    <value>Wählen Sie einen verfügbaren und aktivierten KI-Anbieter und geben Sie einen Modellnamen ein.</value>
+  </data>
+  <data name="EditorAiIncompleteAccessibleName" xml:space="preserve">
+    <value>Verfügbaren und aktivierten KI-Anbieter auswählen und einen Modellnamen eingeben</value>
+  </data>
+  <data name="EditorAiSettingsLabel" xml:space="preserve">
+    <value>KI-Einstellungen</value>
+  </data>
+  <data name="EditorAiTab" xml:space="preserve">
+    <value>KI</value>
+  </data>
+  <data name="EditorAppearanceDescription" xml:space="preserve">
+    <value>Woran dieser Arbeitsbereich erkannt wird — auf seinem Tab, in der Seitenleiste und im Launcher.</value>
+  </data>
+  <data name="EditorAppearanceHeading" xml:space="preserve">
+    <value>Darstellung</value>
+  </data>
+  <data name="EditorAutosaveAccessibleName" xml:space="preserve">
+    <value>Änderungen am Arbeitsbereich automatisch speichern</value>
+  </data>
+  <data name="EditorAutosaveDescription" xml:space="preserve">
+    <value>Tab- und Panel-Änderungen während der Arbeit wieder in diesem Arbeitsbereich speichern.</value>
+  </data>
+  <data name="EditorAutosaveLabel" xml:space="preserve">
+    <value>Automatisch speichern</value>
+  </data>
+  <data name="EditorBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Browserprofil des Arbeitsbereichs</value>
+  </data>
+  <data name="EditorBrowserProfileLabel" xml:space="preserve">
+    <value>Browserprofil</value>
+  </data>
+  <data name="EditorChangeDefaultAiAccessibleName" xml:space="preserve">
+    <value>Standard in den KI-Einstellungen ändern</value>
+  </data>
+  <data name="EditorChangeDefaultButton" xml:space="preserve">
+    <value>Standard ändern…</value>
+  </data>
+  <data name="EditorChangeDefaultRouteAccessibleName" xml:space="preserve">
+    <value>Standardroute in den Netzwerkeinstellungen ändern</value>
+  </data>
+  <data name="EditorChangedBeforeSave" xml:space="preserve">
+    <value>Der Arbeitsbereichs-Editor wurde geändert, bevor das Speichern beginnen konnte.</value>
+  </data>
+  <data name="EditorChooseHostFolder" xml:space="preserve">
+    <value>Host-Ordner auswählen</value>
+  </data>
+  <data name="EditorColorDescription" xml:space="preserve">
+    <value>Die Kennzeichnung, die dieser Arbeitsbereich überall trägt.</value>
+  </data>
+  <data name="EditorColorLabel" xml:space="preserve">
+    <value>Farbe</value>
+  </data>
+  <data name="EditorCompactionModelAccessibleName" xml:space="preserve">
+    <value>Konversations-Komprimierungsmodell des Arbeitsbereichs</value>
+  </data>
+  <data name="EditorCompactionModelLabel" xml:space="preserve">
+    <value>Komprimierungsmodell</value>
+  </data>
+  <data name="EditorConnectionsTab" xml:space="preserve">
+    <value>Verbindungen</value>
+  </data>
+  <data name="EditorCredentialsDescription" xml:space="preserve">
+    <value>In {store} für die eigenen Verbindungen und Routen dieses Arbeitsbereichs gespeichert.</value>
+  </data>
+  <data name="EditorCredentialsHeading" xml:space="preserve">
+    <value>Zugangsdaten</value>
+  </data>
+  <data name="EditorDefaultProviderLabel" xml:space="preserve">
+    <value>Standardanbieter und -modell</value>
+  </data>
+  <data name="EditorDefaultRouteLabel" xml:space="preserve">
+    <value>Standardroute</value>
+  </data>
+  <data name="EditorDeleteConnectionAccessibleName" xml:space="preserve">
+    <value>Ausgewählte Verbindung löschen</value>
+  </data>
+  <data name="EditorDeleteConnectionTooltip" xml:space="preserve">
+    <value>Verbindung löschen</value>
+  </data>
+  <data name="EditorDeleteCredentialAccessibleName" xml:space="preserve">
+    <value>Ausgewählte Zugangsdaten löschen</value>
+  </data>
+  <data name="EditorDeleteCredentialTooltip" xml:space="preserve">
+    <value>Zugangsdaten löschen…</value>
+  </data>
+  <data name="EditorDeleteEllipsis" xml:space="preserve">
+    <value>Löschen…</value>
+  </data>
+  <data name="EditorDeliveryFailureAccessibleName" xml:space="preserve">
+    <value>Bei Zustellungsfehler für das Panel „{kind}“</value>
+  </data>
+  <data name="EditorDeliveryFailureHint" xml:space="preserve">
+    <value>Was passiert, wenn ein Startbefehl nicht an das laufende Terminal zugestellt werden kann oder seine Zustellung nicht bestätigt wird. Der eigene Exit-Status eines Befehls zählt nicht.</value>
+  </data>
+  <data name="EditorDeliveryFailureLabel" xml:space="preserve">
+    <value>Bei Zustellungsfehler</value>
+  </data>
+  <data name="EditorDescriptionAccessibleName" xml:space="preserve">
+    <value>Beschreibung des Arbeitsbereichs</value>
+  </data>
+  <data name="EditorDescriptionDescription" xml:space="preserve">
+    <value>Wofür dieser Arbeitsbereich gedacht ist. Wird im Launcher und in den Einstellungen angezeigt.</value>
+  </data>
+  <data name="EditorDescriptionWatermark" xml:space="preserve">
+    <value>Release-Überwachung für die Produktions-API</value>
+  </data>
+  <data name="EditorDragToReorderTooltip" xml:space="preserve">
+    <value>Zum Neuanordnen ziehen</value>
+  </data>
+  <data name="EditorEditRouteAccessibleName" xml:space="preserve">
+    <value>Route {name} bearbeiten</value>
+  </data>
+  <data name="EditorEntryConnectionAccessibleName" xml:space="preserve">
+    <value>Einstiegsverbindung des Arbeitsbereichs</value>
+  </data>
+  <data name="EditorEntryConnectionHint" xml:space="preserve">
+    <value>Wählen Sie eine verfügbare Verbindung, um eine fehlende Referenz zu reparieren.</value>
+  </data>
+  <data name="EditorFileProviderLabel" xml:space="preserve">
+    <value>Dateianbieter</value>
+  </data>
+  <data name="EditorGeneralTab" xml:space="preserve">
+    <value>Allgemein</value>
+  </data>
+  <data name="EditorGuestPathAccessibleName" xml:space="preserve">
+    <value>Pfad innerhalb der Umgebung</value>
+  </data>
+  <data name="EditorGuestPathWatermark" xml:space="preserve">
+    <value>Pfad innen, z. B. /workspace</value>
+  </data>
+  <data name="EditorHostFolderAccessibleName" xml:space="preserve">
+    <value>Host-Ordner</value>
+  </data>
+  <data name="EditorHostFolderWatermark" xml:space="preserve">
+    <value>Ordner auf diesem Computer, z. B. /Users/me/projects</value>
+  </data>
+  <data name="EditorIconDescription" xml:space="preserve">
+    <value>Der gesamte Symbolsatz ist durchsuchbar; die Vorauswahl deckt ab, wonach Arbeitsbereiche meist benannt sind.</value>
+  </data>
+  <data name="EditorIconLabel" xml:space="preserve">
+    <value>Symbol</value>
+  </data>
+  <data name="EditorInstructionsAccessibleName" xml:space="preserve">
+    <value>System-Prompt des Arbeitsbereichs-Agenten</value>
+  </data>
+  <data name="EditorInstructionsDescription" xml:space="preserve">
+    <value>Wird für jeden Tab in diesem Arbeitsbereich hinzugefügt, sofern ein gespeicherter Bildschirm keine eigenen Anweisungen hat.</value>
+  </data>
+  <data name="EditorInstructionsLabel" xml:space="preserve">
+    <value>Anweisungen</value>
+  </data>
+  <data name="EditorInstructionsWatermark" xml:space="preserve">
+    <value>Leer lassen, um die Anweisungen der App zu verwenden.</value>
+  </data>
+  <data name="EditorIsolateDescription" xml:space="preserve">
+    <value>Dieser Arbeitsbereich läuft in einer eigenen Linux-Umgebung, die Ihre Installationen beibehält. Seine Panels, Verbindungen und Terminals laufen dort und greifen von dort auf das Netzwerk zu.</value>
+  </data>
+  <data name="EditorIsolateLabel" xml:space="preserve">
+    <value>Arbeitsbereich isolieren</value>
+  </data>
+  <data name="EditorIsolationDescription" xml:space="preserve">
+    <value>Durch die Isolation läuft dieser Arbeitsbereich in einer eigenen persistenten Umgebung, getrennt vom Host und anderen Arbeitsbereichen.</value>
+  </data>
+  <data name="EditorIsolationHeading" xml:space="preserve">
+    <value>Isolation</value>
+  </data>
+  <data name="EditorKillSwitchAccessibleName" xml:space="preserve">
+    <value>Kill-Switch des Arbeitsbereichs</value>
+  </data>
+  <data name="EditorKillSwitchDescription" xml:space="preserve">
+    <value>Geleiteten Datenverkehr bei Ausfall der Route blockieren, statt direkt zu verbinden. Ein isolierter Arbeitsbereich zwingt jedes Programm dazu; andere Programme können Proxy-Einstellungen ignorieren.</value>
+  </data>
+  <data name="EditorKillSwitchLabel" xml:space="preserve">
+    <value>Kill-Switch</value>
+  </data>
+  <data name="EditorKubernetesConnectionLabel" xml:space="preserve">
+    <value>Kubernetes-Verbindung</value>
+  </data>
+  <data name="EditorKubernetesNamespaceAccessibleName" xml:space="preserve">
+    <value>Kubernetes-Namespace</value>
+  </data>
+  <data name="EditorLayoutLabel" xml:space="preserve">
+    <value>Layout</value>
+  </data>
+  <data name="EditorLayoutMissing" xml:space="preserve">
+    <value>Das gespeicherte Layout oder eines seiner Panels fehlt.</value>
+  </data>
+  <data name="EditorLayoutSlotLabel" xml:space="preserve">
+    <value>Layout-Slot</value>
+  </data>
+  <data name="EditorManageButton" xml:space="preserve">
+    <value>Verwalten…</value>
+  </data>
+  <data name="EditorManageConnectionsAccessibleName" xml:space="preserve">
+    <value>Freigegebene Verbindungen in den Einstellungen verwalten</value>
+  </data>
+  <data name="EditorManageRoutesAccessibleName" xml:space="preserve">
+    <value>Freigegebene Routen in den Netzwerkeinstellungen verwalten</value>
+  </data>
+  <data name="EditorManageRoutesButton" xml:space="preserve">
+    <value>Freigegebene Routen verwalten…</value>
+  </data>
+  <data name="EditorMissingReferences" xml:space="preserve">
+    <value>Wählen Sie einen Ersatz für das, was in {count, plural, one {# Tab} other {# Tabs}} fehlt. Wählen Sie jeden mit einer Warnung markierten Tab aus, um ihn zu korrigieren.</value>
+  </data>
+  <data name="EditorMissingRoutes" xml:space="preserve">
+    <value>Heben Sie die Auswahl der fehlenden Routen auf, bevor Sie diesen Arbeitsbereich speichern.</value>
+  </data>
+  <data name="EditorModelAccessibleName" xml:space="preserve">
+    <value>KI-Modell des Arbeitsbereichs</value>
+  </data>
+  <data name="EditorModelLabel" xml:space="preserve">
+    <value>Modell</value>
+  </data>
+  <data name="EditorMountAccessAccessibleName" xml:space="preserve">
+    <value>Zugriff auf den Host-Ordner</value>
+  </data>
+  <data name="EditorMountReadOnly" xml:space="preserve">
+    <value>Nur Lesen</value>
+  </data>
+  <data name="EditorMountReadOnlyAccessibleName" xml:space="preserve">
+    <value>Host-Pfad nur zum Lesen einbinden</value>
+  </data>
+  <data name="EditorMountReadWrite" xml:space="preserve">
+    <value>Lesen &amp; Schreiben</value>
+  </data>
+  <data name="EditorMountReadWriteAccessibleName" xml:space="preserve">
+    <value>Host-Pfad zum Lesen und Schreiben einbinden</value>
+  </data>
+  <data name="EditorMovePanelEarlier" xml:space="preserve">
+    <value>Panel nach vorne verschieben</value>
+  </data>
+  <data name="EditorMovePanelLater" xml:space="preserve">
+    <value>Panel nach hinten verschieben</value>
+  </data>
+  <data name="EditorNameAccessibleName" xml:space="preserve">
+    <value>Name des Arbeitsbereichs</value>
+  </data>
+  <data name="EditorNameWatermark" xml:space="preserve">
+    <value>Betrieb</value>
+  </data>
+  <data name="EditorNamespaceWatermark" xml:space="preserve">
+    <value>Alle zulässigen Namespaces</value>
+  </data>
+  <data name="EditorNetworkDescription" xml:space="preserve">
+    <value>Die Proxy- oder VPN-Route, die von den Panels, Verbindungen und Terminals dieses Arbeitsbereichs verwendet wird.</value>
+  </data>
+  <data name="EditorNetworkSettingsLabel" xml:space="preserve">
+    <value>Netzwerkeinstellungen</value>
+  </data>
+  <data name="EditorNetworkTab" xml:space="preserve">
+    <value>Netzwerk</value>
+  </data>
+  <data name="EditorNoOwnConnectionsBody" xml:space="preserve">
+    <value>Fügen Sie hier eine hinzu oder klicken Sie mit der rechten Maustaste auf eine freigegebene Verbindung unter „Einstellungen › Verbindungen“ und wählen Sie „In Arbeitsbereich verschieben“.</value>
+  </data>
+  <data name="EditorNoOwnConnectionsHeading" xml:space="preserve">
+    <value>Keine eigenen Verbindungen</value>
+  </data>
+  <data name="EditorNoProviders" xml:space="preserve">
+    <value>Keine in den KI-Einstellungen eingerichtet</value>
+  </data>
+  <data name="EditorNoRoutes" xml:space="preserve">
+    <value>Es sind noch keine Routen gespeichert.</value>
+  </data>
+  <data name="EditorNoSharedFolders" xml:space="preserve">
+    <value>Es sind keine Ordner freigegeben. Die Umgebung behält ihre Dateien für sich, bis Sie einen hinzufügen.</value>
+  </data>
+  <data name="EditorNoTabSelected" xml:space="preserve">
+    <value>Wählen Sie oben einen Tab aus, um seinen Namen, sein Ziel und seine Panels festzulegen.</value>
+  </data>
+  <data name="EditorNoTabs" xml:space="preserve">
+    <value>Dieser Arbeitsbereich öffnet leer. Fügen Sie unten eine Verbindung oder eine Ansicht hinzu.</value>
+  </data>
+  <data name="EditorOfferRouteAccessibleName" xml:space="preserve">
+    <value>{name} in diesem Arbeitsbereich anbieten</value>
+  </data>
+  <data name="EditorOfferedRoutesDescription" xml:space="preserve">
+    <value>Die Routen, zwischen denen dieser Arbeitsbereich wechseln kann: die freigegebenen Routen sowie alle, die hier nur für diesen Arbeitsbereich hinzugefügt wurden.</value>
+  </data>
+  <data name="EditorOfferedRoutesLabel" xml:space="preserve">
+    <value>In diesem Arbeitsbereich angebotene Routen</value>
+  </data>
+  <data name="EditorOwnAiTooltip" xml:space="preserve">
+    <value>Dieser Arbeitsbereich hat eigene KI-Einstellungen</value>
+  </data>
+  <data name="EditorOwnConnectionsDescription" xml:space="preserve">
+    <value>Verbindungen, die nur dieser Arbeitsbereich auflistet. Jede wird beim Hinzufügen oder Ändern gespeichert, unabhängig von den anderen Tabs.</value>
+  </data>
+  <data name="EditorOwnConnectionsListName" xml:space="preserve">
+    <value>Verbindungen dieses Arbeitsbereichs</value>
+  </data>
+  <data name="EditorOwnConnectionsTooltip" xml:space="preserve">
+    <value>Dieser Arbeitsbereich hat eigene Verbindungen</value>
+  </data>
+  <data name="EditorOwnCredentialsListName" xml:space="preserve">
+    <value>Zugangsdaten dieses Arbeitsbereichs</value>
+  </data>
+  <data name="EditorOwnNetworkTooltip" xml:space="preserve">
+    <value>Dieser Arbeitsbereich hat eigene Netzwerkeinstellungen</value>
+  </data>
+  <data name="EditorOwnScreenDescription" xml:space="preserve">
+    <value>Diese Ansicht gehört zu diesem Arbeitsbereich. Sie wird nirgendwo sonst geöffnet.</value>
+  </data>
+  <data name="EditorOwnScreenHeading" xml:space="preserve">
+    <value>Arbeitsbereichseigene Ansicht</value>
+  </data>
+  <data name="EditorPanelIncomplete" xml:space="preserve">
+    <value>Wählen Sie vor dem Speichern einen verfügbaren Slot und legen Sie fest, was das Panel öffnet.</value>
+  </data>
+  <data name="EditorPanelTitleLabel" xml:space="preserve">
+    <value>Titel</value>
+  </data>
+  <data name="EditorPanelsHeading" xml:space="preserve">
+    <value>Panels</value>
+  </data>
+  <data name="EditorProviderProfileAccessibleName" xml:space="preserve">
+    <value>KI-Anbieterprofil des Arbeitsbereichs</value>
+  </data>
+  <data name="EditorProviderProfileLabel" xml:space="preserve">
+    <value>Anbieterprofil</value>
+  </data>
+  <data name="EditorReadWriteNote" xml:space="preserve">
+    <value>„Lesen &amp; Schreiben“ erlaubt es Programmen in der Umgebung, diese Dateien zu ändern.</value>
+  </data>
+  <data name="EditorRecreateAccessibleName" xml:space="preserve">
+    <value>Arbeitsbereichsumgebung neu erstellen</value>
+  </data>
+  <data name="EditorRecreateButton" xml:space="preserve">
+    <value>Umgebung neu erstellen…</value>
+  </data>
+  <data name="EditorRecreateDescription" xml:space="preserve">
+    <value>Vom obigen Image neu starten. Alles, was nur innerhalb der Umgebung installiert oder gespeichert wurde, wird entfernt; Ihre Ordner auf diesem Computer bleiben erhalten.</value>
+  </data>
+  <data name="EditorRecreateLabel" xml:space="preserve">
+    <value>Umgebung neu erstellen</value>
+  </data>
+  <data name="EditorRemovePanel" xml:space="preserve">
+    <value>Panel entfernen</value>
+  </data>
+  <data name="EditorRemoveSharedFolderTooltip" xml:space="preserve">
+    <value>Diesen freigegebenen Ordner entfernen</value>
+  </data>
+  <data name="EditorRemoveTabAccessibleName" xml:space="preserve">
+    <value>Diesen Tab aus dem Arbeitsbereich entfernen</value>
+  </data>
+  <data name="EditorRemoveTabTooltip" xml:space="preserve">
+    <value>Aus diesem Arbeitsbereich entfernen</value>
+  </data>
+  <data name="EditorReorderTabAccessibleName" xml:space="preserve">
+    <value>Diesen Tab neu anordnen</value>
+  </data>
+  <data name="EditorRepairRequired" xml:space="preserve">
+    <value>Reparatur erforderlich</value>
+  </data>
+  <data name="EditorRouteAccessibleName" xml:space="preserve">
+    <value>Route des Arbeitsbereichs</value>
+  </data>
+  <data name="EditorRouteDescription" xml:space="preserve">
+    <value>Direkt oder eine der unten angebotenen Routen. Über die Titelleiste des Arbeitsbereichs können Sie zwischen ihnen wechseln, ohne die Einstellungen zu öffnen.</value>
+  </data>
+  <data name="EditorRouteLabel" xml:space="preserve">
+    <value>Route</value>
+  </data>
+  <data name="EditorRuntimeImageAccessibleName" xml:space="preserve">
+    <value>Umgebungs-Image des Arbeitsbereichs</value>
+  </data>
+  <data name="EditorRuntimeImageLabel" xml:space="preserve">
+    <value>Laufzeit-Image</value>
+  </data>
+  <data name="EditorSaveFirstBody" xml:space="preserve">
+    <value>Sobald der Arbeitsbereich gespeichert ist, kann er eigene Verbindungen haben.</value>
+  </data>
+  <data name="EditorSaveFirstHeading" xml:space="preserve">
+    <value>Arbeitsbereich zuerst speichern</value>
+  </data>
+  <data name="EditorSavedScreenAccessibleName" xml:space="preserve">
+    <value>Gespeicherter Bildschirm des Arbeitsbereich-Eintrags</value>
+  </data>
+  <data name="EditorSavedScreenHint" xml:space="preserve">
+    <value>Die verknüpfte Ansicht bleibt wiederverwendbar; künftige Änderungen an der Ansicht werden beim Öffnen dieses Arbeitsbereichs übernommen.</value>
+  </data>
+  <data name="EditorSavedScreenLabel" xml:space="preserve">
+    <value>Gespeicherter Bildschirm</value>
+  </data>
+  <data name="EditorScreenNameLabel" xml:space="preserve">
+    <value>Name der Ansicht</value>
+  </data>
+  <data name="EditorSectionsName" xml:space="preserve">
+    <value>Arbeitsbereichseinstellungen</value>
+  </data>
+  <data name="EditorShareWithAll" xml:space="preserve">
+    <value>Für alle Arbeitsbereiche freigeben</value>
+  </data>
+  <data name="EditorSharedByAllHeading" xml:space="preserve">
+    <value>Von allen Arbeitsbereichen gemeinsam genutzt</value>
+  </data>
+  <data name="EditorSharedConnectionsLabel" xml:space="preserve">
+    <value>Freigegebene Verbindungen</value>
+  </data>
+  <data name="EditorSharedFoldersDescription" xml:space="preserve">
+    <value>Nur diese Ordner auf diesem Computer sind in der Umgebung unter dem jeweils angegebenen Pfad sichtbar. Das Speichern von Änderungen hier startet einen geöffneten Arbeitsbereich nach Rückfrage neu.</value>
+  </data>
+  <data name="EditorSharedFoldersLabel" xml:space="preserve">
+    <value>Freigegebene Ordner</value>
+  </data>
+  <data name="EditorStartupCommandsAccessibleName" xml:space="preserve">
+    <value>Startbefehle für das {kind}-Panel</value>
+  </data>
+  <data name="EditorStartupCommandsLabel" xml:space="preserve">
+    <value>Startbefehle</value>
+  </data>
+  <data name="EditorStartupCommandsWatermark" xml:space="preserve">
+    <value>Ein Befehl pro Zeile</value>
+  </data>
+  <data name="EditorStartupLocationLabel" xml:space="preserve">
+    <value>Startort</value>
+  </data>
+  <data name="EditorStartupLocationWatermark" xml:space="preserve">
+    <value>Optionales Arbeitsverzeichnis oder URL</value>
+  </data>
+  <data name="EditorTabNameLabel" xml:space="preserve">
+    <value>Tab-Name in diesem Arbeitsbereich</value>
+  </data>
+  <data name="EditorTabNameWatermark" xml:space="preserve">
+    <value>Optionale Bezeichnung, nur in diesem Arbeitsbereich verwendet</value>
+  </data>
+  <data name="EditorTabsDescription" xml:space="preserve">
+    <value>Jeder Tab öffnet eine gespeicherte Verbindung oder Ansicht oder eine, die nur für diesen Arbeitsbereich erstellt wurde. Sie werden in dieser Reihenfolge geöffnet.</value>
+  </data>
+  <data name="EditorTabsListName" xml:space="preserve">
+    <value>Arbeitsbereichs-Tabs</value>
+  </data>
+  <data name="EditorTabsTab" xml:space="preserve">
+    <value>Tabs</value>
+  </data>
+  <data name="EditorTerminalContinuityAccessibleName" xml:space="preserve">
+    <value>Terminal-Kontinuität des Arbeitsbereichs</value>
+  </data>
+  <data name="EditorTerminalContinuityLabel" xml:space="preserve">
+    <value>Terminal-Kontinuität</value>
+  </data>
+  <data name="EditorTerminalsBrowserDescription" xml:space="preserve">
+    <value>„App-Standard verwenden“ folgt der appweiten Einstellung in den Einstellungen.</value>
+  </data>
+  <data name="EditorTerminalsBrowserHeading" xml:space="preserve">
+    <value>Terminals und Browser</value>
+  </data>
+  <data name="EditorThisWorkspaceOnly" xml:space="preserve">
+    <value>Nur dieser Arbeitsbereich</value>
+  </data>
+  <data name="EditorTitleModelAccessibleName" xml:space="preserve">
+    <value>Unterhaltungstitel-Modell des Arbeitsbereichs</value>
+  </data>
+  <data name="EditorTitleModelLabel" xml:space="preserve">
+    <value>Titelmodell</value>
+  </data>
+  <data name="EditorToolPermissionsHeading" xml:space="preserve">
+    <value>Tool-Berechtigungen</value>
+  </data>
+  <data name="EditorUseAppDefault" xml:space="preserve">
+    <value>App-Standard verwenden</value>
+  </data>
+  <data name="EntryAddFailed" xml:space="preserve">
+    <value>Das Element konnte nicht zum Arbeitsbereich hinzugefügt werden.</value>
+  </data>
+  <data name="EntryAlreadyFirst" xml:space="preserve">
+    <value>Der Eintrag steht bereits an erster Stelle oder ist nicht mehr verfügbar.</value>
+  </data>
+  <data name="EntryAlreadyLast" xml:space="preserve">
+    <value>Der Eintrag steht bereits an letzter Stelle oder ist nicht mehr verfügbar.</value>
+  </data>
+  <data name="EntryAvailable" xml:space="preserve">
+    <value>Verfügbar</value>
+  </data>
+  <data name="EntryBadgeSaved" xml:space="preserve">
+    <value>Gespeichert</value>
+  </data>
+  <data name="EntryBadgeWorkspaceOnly" xml:space="preserve">
+    <value>Arbeitsbereichseigen</value>
+  </data>
+  <data name="EntryDestinationOutside" xml:space="preserve">
+    <value>Das Ziel liegt außerhalb der Eintragsreihenfolge des Arbeitsbereichs.</value>
+  </data>
+  <data name="EntryGone" xml:space="preserve">
+    <value>Dieses Element befindet sich nicht mehr im Arbeitsbereich.</value>
+  </data>
+  <data name="EntryMissingConnection" xml:space="preserve">
+    <value>Fehlende Verbindung</value>
+  </data>
+  <data name="EntryMissingReference" xml:space="preserve">
+    <value>„{name}“ verwendet eine Ansicht oder ein Layout, das nicht mehr existiert. Wählen Sie eine andere Option oder entfernen Sie den Eintrag.</value>
+  </data>
+  <data name="EntryMissingScreen" xml:space="preserve">
+    <value>Fehlender gespeicherter Bildschirm</value>
+  </data>
+  <data name="EntryRemoveFailed" xml:space="preserve">
+    <value>Das Element konnte nicht aus dem Arbeitsbereich entfernt werden.</value>
+  </data>
+  <data name="EntrySelectConnection" xml:space="preserve">
+    <value>Verbindung auswählen</value>
+  </data>
+  <data name="EntrySelectScreen" xml:space="preserve">
+    <value>Gespeicherten Bildschirm auswählen</value>
+  </data>
+  <data name="EntryTabUnavailable" xml:space="preserve">
+    <value>Tab nicht verfügbar</value>
+  </data>
+  <data name="EntryWorkspaceScreen" xml:space="preserve">
+    <value>Arbeitsbereichsansicht</value>
+  </data>
+  <data name="FallbackThisConnection" xml:space="preserve">
+    <value>dieser Verbindung</value>
+  </data>
+  <data name="FollowsDefaultSummary" xml:space="preserve">
+    <value>Dieser Arbeitsbereich folgt dem Standard für alle Arbeitsbereiche.</value>
+  </data>
+  <data name="GraphOperationAgentPanelCreation" xml:space="preserve">
+    <value>Erstellung des Agent-Panels</value>
+  </data>
+  <data name="GraphOperationAgentPanelReadiness" xml:space="preserve">
+    <value>Einrichtung des Agent-Panels</value>
+  </data>
+  <data name="GraphOperationAgentPanelSplit" xml:space="preserve">
+    <value>Teilung des Agent-Panels</value>
+  </data>
+  <data name="GraphOperationAgentTabCreation" xml:space="preserve">
+    <value>Erstellung des Agent-Tabs</value>
+  </data>
+  <data name="GraphOperationBrowserCreation" xml:space="preserve">
+    <value>Erstellung des Browsers</value>
+  </data>
+  <data name="GraphOperationBrowserLinkPanelSplit" xml:space="preserve">
+    <value>Teilung des Browser-Link-Panels</value>
+  </data>
+  <data name="GraphOperationBrowserNewTabCreation" xml:space="preserve">
+    <value>Erstellung eines neuen Browser-Tabs</value>
+  </data>
+  <data name="GraphOperationChangedBeforeRetry" xml:space="preserve">
+    <value>Der Arbeitsbereich hat sich geändert, bevor der Vorgang „{operation}“ erneut versucht werden konnte. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="GraphOperationChangedBeforeStart" xml:space="preserve">
+    <value>Der Arbeitsbereich hat sich geändert, bevor der Vorgang „{operation}“ gestartet werden konnte. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="GraphOperationChangedDuring" xml:space="preserve">
+    <value>Der Arbeitsbereich hat sich während des Vorgangs „{operation}“ geändert. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="GraphOperationClosedTabReopen" xml:space="preserve">
+    <value>Wiedereröffnung des geschlossenen Tabs</value>
+  </data>
+  <data name="GraphOperationConnectionPanelTabCreation" xml:space="preserve">
+    <value>Erstellung des {panel}-Verbindungstabs</value>
+  </data>
+  <data name="GraphOperationConnectionTabCreation" xml:space="preserve">
+    <value>Erstellung des Verbindungstabs</value>
+  </data>
+  <data name="GraphOperationContainerShellTabCreation" xml:space="preserve">
+    <value>Erstellung des Container-Shell-Tabs</value>
+  </data>
+  <data name="GraphOperationDatabaseConnectionTabCreation" xml:space="preserve">
+    <value>Erstellung des Datenbank-Verbindungstabs</value>
+  </data>
+  <data name="GraphOperationDatabaseObjectTabCreation" xml:space="preserve">
+    <value>Erstellung des Datenbankobjekt-Tabs</value>
+  </data>
+  <data name="GraphOperationDatabasePanelCreation" xml:space="preserve">
+    <value>Erstellung des Datenbank-Panels</value>
+  </data>
+  <data name="GraphOperationDatabaseViewerTabCreation" xml:space="preserve">
+    <value>Erstellung des Datenbank-Viewer-Tabs</value>
+  </data>
+  <data name="GraphOperationDockerPanelCreation" xml:space="preserve">
+    <value>Erstellung des Docker-Panels</value>
+  </data>
+  <data name="GraphOperationFailed" xml:space="preserve">
+    <value>Asura konnte den Vorgang „{operation}“ nicht abschließen. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="GraphOperationFailedWithReason" xml:space="preserve">
+    <value>Asura konnte den Vorgang „{operation}“ nicht abschließen. {reason}</value>
+  </data>
+  <data name="GraphOperationFileConnectionTabCreation" xml:space="preserve">
+    <value>Erstellung des Dateiverbindungs-Tabs</value>
+  </data>
+  <data name="GraphOperationFilesPanelCreation" xml:space="preserve">
+    <value>Erstellung des Dateien-Panels</value>
+  </data>
+  <data name="GraphOperationFolderTabCreation" xml:space="preserve">
+    <value>Erstellung des Ordner-Tabs</value>
+  </data>
+  <data name="GraphOperationGitPanelCreation" xml:space="preserve">
+    <value>Erstellung des Git-Panels</value>
+  </data>
+  <data name="GraphOperationKubernetesConnectionTabCreation" xml:space="preserve">
+    <value>Erstellung des Kubernetes-Verbindungstabs</value>
+  </data>
+  <data name="GraphOperationKubernetesContainerFiles" xml:space="preserve">
+    <value>Erstellung der Kubernetes-Containerdateien</value>
+  </data>
+  <data name="GraphOperationKubernetesForwardBrowser" xml:space="preserve">
+    <value>Erstellung des weitergeleiteten Kubernetes-Browsers</value>
+  </data>
+  <data name="GraphOperationKubernetesForwardDatabase" xml:space="preserve">
+    <value>Erstellung der weitergeleiteten Kubernetes-Datenbank</value>
+  </data>
+  <data name="GraphOperationKubernetesPanelCreation" xml:space="preserve">
+    <value>Erstellung des Kubernetes-Panels</value>
+  </data>
+  <data name="GraphOperationKubernetesPodTerminal" xml:space="preserve">
+    <value>Erstellung des Kubernetes-Pod-Terminals</value>
+  </data>
+  <data name="GraphOperationLastTabRemoval" xml:space="preserve">
+    <value>Entfernung des letzten Tabs</value>
+  </data>
+  <data name="GraphOperationLauncherTabCreation" xml:space="preserve">
+    <value>Erstellung des Launcher-Tabs</value>
+  </data>
+  <data name="GraphOperationNamedPanelCreation" xml:space="preserve">
+    <value>Erstellung des {panel}-Panels</value>
+  </data>
+  <data name="GraphOperationNotConfirmed" xml:space="preserve">
+    <value>Asura konnte den Vorgang „{operation}“ nicht bestätigen. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="GraphOperationPanelActivation" xml:space="preserve">
+    <value>Aktivierung des Panels</value>
+  </data>
+  <data name="GraphOperationPanelAddition" xml:space="preserve">
+    <value>Hinzufügen des Panels</value>
+  </data>
+  <data name="GraphOperationPanelCreation" xml:space="preserve">
+    <value>Erstellung des Panels</value>
+  </data>
+  <data name="GraphOperationPanelPlacement" xml:space="preserve">
+    <value>Platzierung des Panels</value>
+  </data>
+  <data name="GraphOperationPanelRemoval" xml:space="preserve">
+    <value>Entfernung des Panels</value>
+  </data>
+  <data name="GraphOperationPanelSplit" xml:space="preserve">
+    <value>Teilung des Panels</value>
+  </data>
+  <data name="GraphOperationPanelTransfer" xml:space="preserve">
+    <value>Übertragung des Panels</value>
+  </data>
+  <data name="GraphOperationPanelTypeCreation" xml:space="preserve">
+    <value>Erstellung von {panel}</value>
+  </data>
+  <data name="GraphOperationReconciliation" xml:space="preserve">
+    <value>Abgleich für {operation}</value>
+  </data>
+  <data name="GraphOperationRepositoryFilesCreation" xml:space="preserve">
+    <value>Erstellung der Repository-Dateien</value>
+  </data>
+  <data name="GraphOperationRepositoryTerminalCreation" xml:space="preserve">
+    <value>Erstellung des Repository-Terminals</value>
+  </data>
+  <data name="GraphOperationResultNotShown" xml:space="preserve">
+    <value>Asura hat den Vorgang „{operation}“ abgeschlossen, konnte das Ergebnis aber nicht anzeigen. Schließen Sie den Arbeitsbereich und öffnen Sie ihn erneut.</value>
+  </data>
+  <data name="GraphOperationSavedScreenTabCreation" xml:space="preserve">
+    <value>Erstellung des Tabs für den gespeicherten Bildschirm</value>
+  </data>
+  <data name="GraphOperationSinglePanelTabCreation" xml:space="preserve">
+    <value>Erstellung des {panel}-Tabs</value>
+  </data>
+  <data name="GraphOperationTabActivation" xml:space="preserve">
+    <value>Aktivierung des Tabs</value>
+  </data>
+  <data name="GraphOperationTabCreation" xml:space="preserve">
+    <value>Erstellung des Tabs</value>
+  </data>
+  <data name="GraphOperationTabIdentityUpdate" xml:space="preserve">
+    <value>Aktualisierung der Tab-Identität</value>
+  </data>
+  <data name="GraphOperationTabRemoval" xml:space="preserve">
+    <value>Tab-Entfernung</value>
+  </data>
+  <data name="GraphOperationTabReorder" xml:space="preserve">
+    <value>Tab-Neuanordnung</value>
+  </data>
+  <data name="GraphOperationTabTransfer" xml:space="preserve">
+    <value>Tab-Übertragung</value>
+  </data>
+  <data name="GraphOperationWorkspaceEvent" xml:space="preserve">
+    <value>Arbeitsbereichsereignis</value>
+  </data>
+  <data name="GraphOperationWorkspaceRefresh" xml:space="preserve">
+    <value>Arbeitsbereichsaktualisierung</value>
+  </data>
+  <data name="GraphOperationWorkspaceRegistration" xml:space="preserve">
+    <value>Arbeitsbereichsregistrierung</value>
+  </data>
+  <data name="GraphOperationWorkspaceResynchronization" xml:space="preserve">
+    <value>Arbeitsbereichs-Neusynchronisierung</value>
+  </data>
+  <data name="HomeProviderBadge" xml:space="preserve">
+    <value>LOKAL</value>
+  </data>
+  <data name="HostFolderPickerTitle" xml:space="preserve">
+    <value>Host-Ordner auswählen</value>
+  </data>
+  <data name="IconArchive" xml:space="preserve">
+    <value>Archiv</value>
+  </data>
+  <data name="IconBeaker" xml:space="preserve">
+    <value>Experimente</value>
+  </data>
+  <data name="IconBook" xml:space="preserve">
+    <value>Dokumentation</value>
+  </data>
+  <data name="IconBookmark" xml:space="preserve">
+    <value>Gespeichert</value>
+  </data>
+  <data name="IconBot" xml:space="preserve">
+    <value>Agent</value>
+  </data>
+  <data name="IconBox" xml:space="preserve">
+    <value>Container</value>
+  </data>
+  <data name="IconBranch" xml:space="preserve">
+    <value>Branch</value>
+  </data>
+  <data name="IconBug" xml:space="preserve">
+    <value>Debugging</value>
+  </data>
+  <data name="IconBuilding" xml:space="preserve">
+    <value>Organisation</value>
+  </data>
+  <data name="IconCalendar" xml:space="preserve">
+    <value>Zeitplan</value>
+  </data>
+  <data name="IconCloud" xml:space="preserve">
+    <value>Cloud</value>
+  </data>
+  <data name="IconCode" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="IconDatabase" xml:space="preserve">
+    <value>Datenbank</value>
+  </data>
+  <data name="IconDesktop" xml:space="preserve">
+    <value>Lokal</value>
+  </data>
+  <data name="IconFire" xml:space="preserve">
+    <value>Vorfälle</value>
+  </data>
+  <data name="IconFlag" xml:space="preserve">
+    <value>Meilensteine</value>
+  </data>
+  <data name="IconFlash" xml:space="preserve">
+    <value>Automatisierung</value>
+  </data>
+  <data name="IconFolder" xml:space="preserve">
+    <value>Ordner</value>
+  </data>
+  <data name="IconGauge" xml:space="preserve">
+    <value>Leistung</value>
+  </data>
+  <data name="IconGlobe" xml:space="preserve">
+    <value>Globus</value>
+  </data>
+  <data name="IconGrid" xml:space="preserve">
+    <value>Bildschirme</value>
+  </data>
+  <data name="IconHeart" xml:space="preserve">
+    <value>Favoriten</value>
+  </data>
+  <data name="IconHome" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="IconKey" xml:space="preserve">
+    <value>Zugangsdaten</value>
+  </data>
+  <data name="IconLayers" xml:space="preserve">
+    <value>Stack</value>
+  </data>
+  <data name="IconPeople" xml:space="preserve">
+    <value>Team</value>
+  </data>
+  <data name="IconPulse" xml:space="preserve">
+    <value>Monitoring</value>
+  </data>
+  <data name="IconRocket" xml:space="preserve">
+    <value>Rakete</value>
+  </data>
+  <data name="IconServer" xml:space="preserve">
+    <value>Server</value>
+  </data>
+  <data name="IconShield" xml:space="preserve">
+    <value>Sicherheit</value>
+  </data>
+  <data name="IconStar" xml:space="preserve">
+    <value>Stern</value>
+  </data>
+  <data name="IconStorage" xml:space="preserve">
+    <value>Speicher</value>
+  </data>
+  <data name="IconTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="IconTimer" xml:space="preserve">
+    <value>Timer</value>
+  </data>
+  <data name="IconWorkspace" xml:space="preserve">
+    <value>Arbeitsbereich</value>
+  </data>
+  <data name="IconWrench" xml:space="preserve">
+    <value>Wartung</value>
+  </data>
+  <data name="InvalidAgentPolicy" xml:space="preserve">
+    <value>Wählen Sie einen aktivierten KI-Anbieter und ein gültiges Standardmodell für diesen Arbeitsbereich aus.</value>
+  </data>
+  <data name="InvalidColor" xml:space="preserve">
+    <value>Die Arbeitsbereichsfarbe muss sechs Hexadezimalziffern enthalten.</value>
+  </data>
+  <data name="IsolationCancelled" xml:space="preserve">
+    <value>Das Starten der Arbeitsbereichsumgebung wurde abgebrochen.</value>
+  </data>
+  <data name="IsolationDefault" xml:space="preserve">
+    <value>Asura konnte die Arbeitsbereichsumgebung nicht starten.</value>
+  </data>
+  <data name="IsolationDefaultWithStep" xml:space="preserve">
+    <value>Asura konnte die Arbeitsbereichsumgebung nicht starten. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="IsolationExecutableMappingUnavailable" xml:space="preserve">
+    <value>Dieses Programm ist in der Arbeitsbereichsumgebung nicht verfügbar.</value>
+  </data>
+  <data name="IsolationExecutableMappingUnavailableWithStep" xml:space="preserve">
+    <value>Dieses Programm ist in der Arbeitsbereichsumgebung nicht verfügbar. Deaktivieren Sie die Isolation für diesen Arbeitsbereich, um es auszuführen.</value>
+  </data>
+  <data name="IsolationHostCredentialBrokerUnavailable" xml:space="preserve">
+    <value>Diese Verbindung meldet sich über ein Hilfsprogramm auf diesem Computer an, das die Arbeitsbereichsumgebung nicht verwenden kann.</value>
+  </data>
+  <data name="IsolationHostCredentialBrokerUnavailableWithStep" xml:space="preserve">
+    <value>Diese Verbindung meldet sich über ein Hilfsprogramm auf diesem Computer an, das die Arbeitsbereichsumgebung nicht verwenden kann. Deaktivieren Sie die Isolation für diesen Arbeitsbereich, um sie zu verwenden.</value>
+  </data>
+  <data name="IsolationImageDescription" xml:space="preserve">
+    <value>Das System-Image, mit dem die Umgebung startet; es muss eigenständig starten können. Der Standard ist {image}. Wenn Sie es ändern, wird die Umgebung neu erstellt und alles entfernt, was nur darin installiert oder gespeichert wurde.</value>
+  </data>
+  <data name="IsolationImageNotBootable" xml:space="preserve">
+    <value>Das ausgewählte Image kann nicht als Arbeitsbereichsumgebung gestartet werden.</value>
+  </data>
+  <data name="IsolationImageNotBootableWithStep" xml:space="preserve">
+    <value>Das ausgewählte Image kann nicht als Arbeitsbereichsumgebung gestartet werden. Wählen Sie ein Image aus, das ein vollständiges Linux-System startet.</value>
+  </data>
+  <data name="IsolationInstallNamedRuntimeAccessibleName" xml:space="preserve">
+    <value>{runtime}-Laufzeitumgebung installieren</value>
+  </data>
+  <data name="IsolationInstallNamedRuntimeButton" xml:space="preserve">
+    <value>{runtime} installieren…</value>
+  </data>
+  <data name="IsolationInstallRuntimeAccessibleName" xml:space="preserve">
+    <value>Laufzeitumgebung für Arbeitsbereichsisolation installieren</value>
+  </data>
+  <data name="IsolationInstallRuntimeButton" xml:space="preserve">
+    <value>Isolations-Laufzeitumgebung installieren…</value>
+  </data>
+  <data name="IsolationInstallRuntimeDescription" xml:space="preserve">
+    <value>Asura verwendet {runtime}, um die persistente isolierte Umgebung dieses Arbeitsbereichs zu erstellen. Installieren und starten Sie es und starten Sie Asura anschließend neu.</value>
+  </data>
+  <data name="IsolationInstallRuntimeLabel" xml:space="preserve">
+    <value>{runtime} installieren, um Isolation zu aktivieren</value>
+  </data>
+  <data name="IsolationNeedsRuntime" xml:space="preserve">
+    <value>Installieren Sie eine unterstützte Laufzeitumgebung für die Arbeitsbereichsisolation, bevor Sie die Isolation aktivieren.</value>
+  </data>
+  <data name="IsolationNoInstaller" xml:space="preserve">
+    <value>Auf diesem Host ist kein Installationsprogramm für die Laufzeitumgebung der Arbeitsbereichsisolation verfügbar.</value>
+  </data>
+  <data name="IsolationNoRuntimeDescription" xml:space="preserve">
+    <value>Für diese Plattform ist keine Laufzeitumgebung für die Arbeitsbereichsisolation verfügbar.</value>
+  </data>
+  <data name="IsolationOpenCanceled" xml:space="preserve">
+    <value>Das Öffnen des isolierten Arbeitsbereichs wurde abgebrochen.</value>
+  </data>
+  <data name="IsolationPersistentEnvironmentResetRequired" xml:space="preserve">
+    <value>Die Arbeitsbereichsumgebung wurde mit älteren Einstellungen erstellt.</value>
+  </data>
+  <data name="IsolationPersistentEnvironmentResetRequiredWithStep" xml:space="preserve">
+    <value>Die Arbeitsbereichsumgebung wurde mit älteren Einstellungen erstellt. Wählen Sie in den Einstellungen des Arbeitsbereichs „Umgebung neu erstellen“. Beim Neuerstellen werden Pakete und Dateien entfernt, die in der Umgebung installiert wurden, jedoch keine von diesem Computer freigegebenen Ordner.</value>
+  </data>
+  <data name="IsolationPrepareFailed" xml:space="preserve">
+    <value>Asura konnte die Arbeitsbereichsumgebung nicht vorbereiten.</value>
+  </data>
+  <data name="IsolationPrepareFailedWithStep" xml:space="preserve">
+    <value>Asura konnte die Arbeitsbereichsumgebung nicht vorbereiten. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="IsolationPreparing" xml:space="preserve">
+    <value>Die isolierte Umgebung des Arbeitsbereichs wird vorbereitet.</value>
+  </data>
+  <data name="IsolationPreparingNamed" xml:space="preserve">
+    <value>Die isolierte Umgebung für „{name}“ wird vorbereitet.</value>
+  </data>
+  <data name="IsolationProgressBuildingPreservedImage" xml:space="preserve">
+    <value>Gesichertes Arbeitsbereichs-Image wird erstellt…</value>
+  </data>
+  <data name="IsolationProgressCheckingAppleMachine" xml:space="preserve">
+    <value>Apple-Container-Maschinendienst wird überprüft…</value>
+  </data>
+  <data name="IsolationProgressCheckingAppleRuntime" xml:space="preserve">
+    <value>Apple-Container-Laufzeitumgebung wird überprüft…</value>
+  </data>
+  <data name="IsolationProgressCheckingIsolate" xml:space="preserve">
+    <value>Arbeitsbereichsisolat wird überprüft…</value>
+  </data>
+  <data name="IsolationProgressCheckingPreparedImage" xml:space="preserve">
+    <value>Vorbereitetes Arbeitsbereichs-Image {image} wird überprüft…</value>
+  </data>
+  <data name="IsolationProgressCopySavedFilesFailed" xml:space="preserve">
+    <value>Gespeicherte Arbeitsbereichsdateien konnten nicht kopiert werden: {detail}</value>
+  </data>
+  <data name="IsolationProgressCopyingSavedFiles" xml:space="preserve">
+    <value>Gespeicherte Arbeitsbereichsdateien werden kopiert…</value>
+  </data>
+  <data name="IsolationProgressCreatingIsolate" xml:space="preserve">
+    <value>Persistentes Arbeitsbereichsisolat wird erstellt…</value>
+  </data>
+  <data name="IsolationProgressDownloadingBootImages" xml:space="preserve">
+    <value>Arbeitsbereichs-Boot-Images werden für die erste Verwendung heruntergeladen…</value>
+  </data>
+  <data name="IsolationProgressDownloadingBootImagesPercent" xml:space="preserve">
+    <value>Arbeitsbereichs-Boot-Images werden heruntergeladen… {percent} %</value>
+  </data>
+  <data name="IsolationProgressDownloadingImage" xml:space="preserve">
+    <value>Arbeitsbereichs-Image wird heruntergeladen…</value>
+  </data>
+  <data name="IsolationProgressDownloadingImagePercent" xml:space="preserve">
+    <value>Arbeitsbereichs-Image wird heruntergeladen… {percent} %</value>
+  </data>
+  <data name="IsolationProgressDownloadingKernel" xml:space="preserve">
+    <value>Linux-Kernel für Apple-Container wird heruntergeladen…</value>
+  </data>
+  <data name="IsolationProgressDownloadingKernelPercent" xml:space="preserve">
+    <value>Linux-Kernel für Apple-Container wird heruntergeladen… {percent} %</value>
+  </data>
+  <data name="IsolationProgressDownloadingSelectedImage" xml:space="preserve">
+    <value>Ausgewähltes Arbeitsbereichs-Image wird heruntergeladen…</value>
+  </data>
+  <data name="IsolationProgressInstallingBaseTools" xml:space="preserve">
+    <value>Basiswerkzeuge des Arbeitsbereichs werden über das Host-Gateway installiert…</value>
+  </data>
+  <data name="IsolationProgressInstallingBootImages" xml:space="preserve">
+    <value>Verifizierte Arbeitsbereichs-Boot-Images werden installiert…</value>
+  </data>
+  <data name="IsolationProgressInstallingKernel" xml:space="preserve">
+    <value>Linux-Kernel für Apple-Container wird heruntergeladen und installiert…</value>
+  </data>
+  <data name="IsolationProgressPreparingBootableImage" xml:space="preserve">
+    <value>Bootfähiges Arbeitsbereichs-Image wird aus {image} vorbereitet…</value>
+  </data>
+  <data name="IsolationProgressPreparingHostOnlyNetwork" xml:space="preserve">
+    <value>Host-Only-Netzwerk des Arbeitsbereichs wird vorbereitet…</value>
+  </data>
+  <data name="IsolationProgressPreparingSdkDisk" xml:space="preserve">
+    <value>Datenträger des SDK-Arbeitsbereichs wird vorbereitet…</value>
+  </data>
+  <data name="IsolationProgressPreviousDiskRetained" xml:space="preserve">
+    <value>Vorheriger Arbeitsbereichsdatenträger wurde unter {path} beibehalten</value>
+  </data>
+  <data name="IsolationProgressRebuildingIsolate" xml:space="preserve">
+    <value>Arbeitsbereichsisolat wird mit dem ausgewählten Image neu erstellt…</value>
+  </data>
+  <data name="IsolationProgressRemovingEnvironment" xml:space="preserve">
+    <value>Vorhandene Arbeitsbereichsumgebung wird entfernt…</value>
+  </data>
+  <data name="IsolationProgressReplacingIsolate" xml:space="preserve">
+    <value>Arbeitsbereichsisolat wird mit der aktualisierten Konfiguration ersetzt…</value>
+  </data>
+  <data name="IsolationProgressSaveFilesFailed" xml:space="preserve">
+    <value>Arbeitsbereichsdateien konnten nicht gespeichert werden: {detail}</value>
+  </data>
+  <data name="IsolationProgressSavingFiles" xml:space="preserve">
+    <value>Installierte Pakete und Gastdateien werden gespeichert…</value>
+  </data>
+  <data name="IsolationProgressStartingAppleServices" xml:space="preserve">
+    <value>Apple-Containerdienste werden gestartet…</value>
+  </data>
+  <data name="IsolationProgressStartingAppleServicesKernel" xml:space="preserve">
+    <value>Apple-Containerdienste werden gestartet und der Linux-Kernel wird überprüft…</value>
+  </data>
+  <data name="IsolationProgressStartingIsolate" xml:space="preserve">
+    <value>Persistentes Arbeitsbereichsisolat wird gestartet…</value>
+  </data>
+  <data name="IsolationProgressStartingSdk" xml:space="preserve">
+    <value>SDK-Arbeitsbereich wird gestartet…</value>
+  </data>
+  <data name="IsolationProgressStartingToSave" xml:space="preserve">
+    <value>Arbeitsbereichsisolat wird gestartet, um seine Dateien zu speichern…</value>
+  </data>
+  <data name="IsolationProgressStoppingToApply" xml:space="preserve">
+    <value>Arbeitsbereichsisolat wird vor dem Anwenden der Konfiguration gestoppt…</value>
+  </data>
+  <data name="IsolationProgressStoppingToChangeImage" xml:space="preserve">
+    <value>Arbeitsbereichsisolat wird vor dem Ändern des Laufzeit-Images gestoppt…</value>
+  </data>
+  <data name="IsolationProgressUnpackingKernel" xml:space="preserve">
+    <value>Linux-Kernel für Apple-Container wird entpackt…</value>
+  </data>
+  <data name="IsolationProgressVerifyingCachedBootImages" xml:space="preserve">
+    <value>Zwischengespeicherte Arbeitsbereichs-Boot-Images werden überprüft…</value>
+  </data>
+  <data name="IsolationProgressVerifyingKernel" xml:space="preserve">
+    <value>Linux-Kernel für Apple-Container wird überprüft…</value>
+  </data>
+  <data name="IsolationProgressVerifyingSavedBootImages" xml:space="preserve">
+    <value>Gespeicherte Boot-Images dieses Arbeitsbereichs werden überprüft…</value>
+  </data>
+  <data name="IsolationProgressWaitingAppleServices" xml:space="preserve">
+    <value>Warten auf Apple-Containerdienste…</value>
+  </data>
+  <data name="IsolationProviderContainerRelay" xml:space="preserve">
+    <value>Container-Relay</value>
+  </data>
+  <data name="IsolationRefusalBaseToolsInstallFailed" xml:space="preserve">
+    <value>Asura konnte die Basiswerkzeuge des Arbeitsbereichs nicht installieren. Überprüfen Sie Ihre Internetverbindung und versuchen Sie es erneut. Asura fährt mit dem bereits vorbereiteten Datenträger fort.</value>
+  </data>
+  <data name="IsolationRefusalBaseToolsNetworkStopped" xml:space="preserve">
+    <value>Die Netzwerkverbindung, über die Asura die Basiswerkzeuge des Arbeitsbereichs installiert, wurde unterbrochen. Versuchen Sie es erneut. Asura fährt mit dem bereits vorbereiteten Datenträger fort.</value>
+  </data>
+  <data name="IsolationRefusalBootIdentityInvalid" xml:space="preserve">
+    <value>Die gespeicherte Boot-Image-Identität dieses Arbeitsbereichs ist ungültig. Stellen Sie sie aus einem Backup wieder her oder wählen Sie in den Einstellungen des Arbeitsbereichs „Umgebung neu erstellen“.</value>
+  </data>
+  <data name="IsolationRefusalBootIdentityMissing" xml:space="preserve">
+    <value>Die gespeicherte Boot-Image-Identität dieses Arbeitsbereichs fehlt. Stellen Sie sie aus einem Backup wieder her oder wählen Sie in den Einstellungen des Arbeitsbereichs „Umgebung neu erstellen“.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesChanged" xml:space="preserve">
+    <value>Die gespeicherten Boot-Images dieses Arbeitsbereichs wurden geändert. Stellen Sie sie aus einem Backup wieder her oder wählen Sie in den Einstellungen des Arbeitsbereichs „Umgebung neu erstellen“.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesDownloadFailed" xml:space="preserve">
+    <value>Asura konnte die Boot-Images des Arbeitsbereichs nicht herunterladen. Stellen Sie eine Internetverbindung her und versuchen Sie es erneut. Nach dem Herunterladen funktionieren sie offline.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesDownloadInterrupted" xml:space="preserve">
+    <value>Der Download der Boot-Images des Arbeitsbereichs wurde unterbrochen. Versuchen Sie es erneut, um eine neue Kopie herunterzuladen.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesIntegrity" xml:space="preserve">
+    <value>Die Boot-Images des Arbeitsbereichs haben die Integritätsprüfung nach dem Herunterladen nicht bestanden. Versuchen Sie es erneut, um eine neue Kopie herunterzuladen.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesInvalid" xml:space="preserve">
+    <value>Die gespeicherten Boot-Images dieses Arbeitsbereichs fehlen oder sind ungültig. Stellen Sie sie aus einem Backup wieder her oder wählen Sie in den Einstellungen des Arbeitsbereichs „Umgebung neu erstellen“.</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsDamaged" xml:space="preserve">
+    <value>Die Arbeitsbereichs-Boot-Einstellungen von Asura sind beschädigt. Installieren Sie Asura neu und versuchen Sie es erneut.</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsIncomplete" xml:space="preserve">
+    <value>Die gespeicherten Boot-Einstellungen dieses Arbeitsbereichs sind unvollständig. Stellen Sie sie aus einem Backup wieder her oder wählen Sie in den Einstellungen des Arbeitsbereichs „Umgebung neu erstellen“.</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsMismatch" xml:space="preserve">
+    <value>Die gespeicherten Boot-Einstellungen dieses Arbeitsbereichs stimmen nicht mit seiner Umgebung überein. Stellen Sie sie aus einem Backup wieder her oder wählen Sie in den Einstellungen des Arbeitsbereichs „Umgebung neu erstellen“.</value>
+  </data>
+  <data name="IsolationRefusalDiskMissing" xml:space="preserve">
+    <value>Der persistente Arbeitsbereichsdatenträger fehlt. Stellen Sie ihn aus einem Backup wieder her oder wählen Sie in den Einstellungen des Arbeitsbereichs „Umgebung neu erstellen“.</value>
+  </data>
+  <data name="IsolationRefusalDiskWithoutImageIdentity" xml:space="preserve">
+    <value>Der Arbeitsbereichsdatenträger hat keine verifizierte Image-Identität. Wählen Sie in den Einstellungen des Arbeitsbereichs „Umgebung neu erstellen“, um mit einem neuen Datenträger zu starten.</value>
+  </data>
+  <data name="IsolationRefusalExistingBootIdentityMissing" xml:space="preserve">
+    <value>Die Boot-Image-Identität des vorhandenen Arbeitsbereichs fehlt. Stellen Sie die gespeicherten Boot-Dateien aus einem Backup wieder her oder wählen Sie in den Einstellungen des Arbeitsbereichs „Umgebung neu erstellen“.</value>
+  </data>
+  <data name="IsolationRefusalImageChangeWhileRunning" xml:space="preserve">
+    <value>Stoppen Sie den Arbeitsbereich, bevor Sie sein Image oder seine Einbindungen ändern.</value>
+  </data>
+  <data name="IsolationRefusalImageUnpackFailed" xml:space="preserve">
+    <value>Asura konnte das Image des Arbeitsbereichs nicht entpacken, und der vorhandene Arbeitsbereichsdatenträger wurde nicht verändert. Überprüfen Sie das Image in den Einstellungen des Arbeitsbereichs und versuchen Sie es erneut.</value>
+  </data>
+  <data name="IsolationRefusalMadeFromAnotherImage" xml:space="preserve">
+    <value>Diese Arbeitsbereichsumgebung wurde aus einem anderen Image erstellt. Um das Image zu ändern, wählen Sie in den Einstellungen des Arbeitsbereichs „Umgebung neu erstellen“.</value>
+  </data>
+  <data name="IsolationRefusalServiceCleanupFailed" xml:space="preserve">
+    <value>Der Verbindungsdienst konnte nicht gestartet werden und Asura konnte seine privaten Dateien nicht entfernen. Starten Sie Asura neu und versuchen Sie es erneut.</value>
+  </data>
+  <data name="IsolationRuntimeAsuraName" xml:space="preserve">
+    <value>Asura-Arbeitsbereichs-Laufzeitumgebung</value>
+  </data>
+  <data name="IsolationRuntimeDownloadPageFailed" xml:space="preserve">
+    <value>Asura konnte die Download-Seite der Anwendung nicht öffnen.</value>
+  </data>
+  <data name="IsolationRuntimeMissing" xml:space="preserve">
+    <value>Isolierte Arbeitsbereiche benötigen eine Laufzeitumgebung, die nicht installiert ist.</value>
+  </data>
+  <data name="IsolationRuntimeMissingWithStep" xml:space="preserve">
+    <value>Isolierte Arbeitsbereiche benötigen eine Laufzeitumgebung, die nicht installiert ist. Installieren Sie sie über die Einstellungen des Arbeitsbereichs und versuchen Sie es erneut.</value>
+  </data>
+  <data name="IsolationRuntimeUnavailable" xml:space="preserve">
+    <value>Die Laufzeitumgebung für isolierte Arbeitsbereiche läuft nicht.</value>
+  </data>
+  <data name="IsolationRuntimeUnavailableWithStep" xml:space="preserve">
+    <value>Die Laufzeitumgebung für isolierte Arbeitsbereiche läuft nicht. Starten Sie sie und versuchen Sie es erneut.</value>
+  </data>
+  <data name="IsolationRuntimeVersionTooOld" xml:space="preserve">
+    <value>Die Laufzeitumgebung für isolierte Arbeitsbereiche ist veraltet.</value>
+  </data>
+  <data name="IsolationRuntimeVersionTooOldWithStep" xml:space="preserve">
+    <value>Die Laufzeitumgebung für isolierte Arbeitsbereiche ist veraltet. Aktualisieren Sie sie über die Einstellungen des Arbeitsbereichs und versuchen Sie es erneut.</value>
+  </data>
+  <data name="IsolationSetupFailed" xml:space="preserve">
+    <value>Asura konnte den isolierten Arbeitsbereich nicht einrichten. Überprüfen Sie die Isolationseinstellungen des Arbeitsbereichs und versuchen Sie es erneut.</value>
+  </data>
+  <data name="IsolationSshHostKeyTrustUnavailable" xml:space="preserve">
+    <value>SSH-Verbindungen, die den Host-Schlüssel des Servers überprüfen, können in einem isolierten Arbeitsbereich noch nicht ausgeführt werden.</value>
+  </data>
+  <data name="IsolationSshHostKeyTrustUnavailableWithStep" xml:space="preserve">
+    <value>SSH-Verbindungen, die den Host-Schlüssel des Servers überprüfen, können in einem isolierten Arbeitsbereich noch nicht ausgeführt werden. Deaktivieren Sie die Isolation für diesen Arbeitsbereich, um diese Verbindung zu verwenden.</value>
+  </data>
+  <data name="IsolationStartFailed" xml:space="preserve">
+    <value>Asura konnte den isolierten Arbeitsbereich nicht starten. Schließen Sie den Arbeitsbereich und öffnen Sie ihn erneut.</value>
+  </data>
+  <data name="IsolationStartingDefaultRuntime" xml:space="preserve">
+    <value>Laufzeitumgebung für Arbeitsbereichsisolation wird gestartet…</value>
+  </data>
+  <data name="IsolationStartingRuntime" xml:space="preserve">
+    <value>{runtime} wird gestartet…</value>
+  </data>
+  <data name="IsolationStopFailed" xml:space="preserve">
+    <value>Asura konnte die Arbeitsbereichsumgebung nicht stoppen.</value>
+  </data>
+  <data name="IsolationStopFailedWithStep" xml:space="preserve">
+    <value>Asura konnte die Arbeitsbereichsumgebung nicht stoppen. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="IsolationTimeout" xml:space="preserve">
+    <value>Die Arbeitsbereichsumgebung hat nicht rechtzeitig geantwortet.</value>
+  </data>
+  <data name="IsolationTimeoutWithStep" xml:space="preserve">
+    <value>Die Arbeitsbereichsumgebung hat nicht rechtzeitig geantwortet. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="IsolationUnavailableLabel" xml:space="preserve">
+    <value>Arbeitsbereichsisolation nicht verfügbar</value>
+  </data>
+  <data name="IsolationUnavailableOnPlatform" xml:space="preserve">
+    <value>Arbeitsbereichsisolation ist auf dieser Plattform nicht verfügbar.</value>
+  </data>
+  <data name="IsolationUnsupportedConnectionKind" xml:space="preserve">
+    <value>Dieser Verbindungstyp kann in einem isolierten Arbeitsbereich nicht ausgeführt werden.</value>
+  </data>
+  <data name="IsolationUnsupportedConnectionKindWithStep" xml:space="preserve">
+    <value>Dieser Verbindungstyp kann in einem isolierten Arbeitsbereich nicht ausgeführt werden. Deaktivieren Sie die Isolation für diesen Arbeitsbereich, um ihn zu verwenden.</value>
+  </data>
+  <data name="IsolationWorkingDirectoryNotMounted" xml:space="preserve">
+    <value>Dieser Ordner ist nicht für die Arbeitsbereichsumgebung freigegeben.</value>
+  </data>
+  <data name="IsolationWorkingDirectoryNotMountedWithStep" xml:space="preserve">
+    <value>Dieser Ordner ist nicht für die Arbeitsbereichsumgebung freigegeben. Wählen Sie einen freigegebenen Ordner aus oder fügen Sie diesen in den Einstellungen des Arbeitsbereichs unter „Freigegebene Ordner“ hinzu.</value>
+  </data>
+  <data name="LauncherTabTitle" xml:space="preserve">
+    <value>Neuer Tab</value>
+  </data>
+  <data name="LayoutGone" xml:space="preserve">
+    <value>Dieses Layout ist nicht mehr verfügbar. Wählen Sie ein anderes Layout aus.</value>
+  </data>
+  <data name="LayoutGridSummary" xml:space="preserve">
+    <value>{columns} × {rows}-Raster · {count, plural, one {# Panel} other {# Panels}}</value>
+  </data>
+  <data name="LayoutNameRequired" xml:space="preserve">
+    <value>Ein Layoutname ist erforderlich.</value>
+  </data>
+  <data name="LayoutPositionBottom" xml:space="preserve">
+    <value>Unten</value>
+  </data>
+  <data name="LayoutPositionBottomLeft" xml:space="preserve">
+    <value>Unten links</value>
+  </data>
+  <data name="LayoutPositionBottomMiddle" xml:space="preserve">
+    <value>Unten Mitte</value>
+  </data>
+  <data name="LayoutPositionBottomRight" xml:space="preserve">
+    <value>Unten rechts</value>
+  </data>
+  <data name="LayoutPositionCenter" xml:space="preserve">
+    <value>Mitte</value>
+  </data>
+  <data name="LayoutPositionLeft" xml:space="preserve">
+    <value>Links</value>
+  </data>
+  <data name="LayoutPositionMiddleColumn" xml:space="preserve">
+    <value>Mitte</value>
+  </data>
+  <data name="LayoutPositionMiddleLeft" xml:space="preserve">
+    <value>Mitte links</value>
+  </data>
+  <data name="LayoutPositionMiddleRight" xml:space="preserve">
+    <value>Mitte rechts</value>
+  </data>
+  <data name="LayoutPositionMiddleRow" xml:space="preserve">
+    <value>Mitte</value>
+  </data>
+  <data name="LayoutPositionRight" xml:space="preserve">
+    <value>Rechts</value>
+  </data>
+  <data name="LayoutPositionTop" xml:space="preserve">
+    <value>Oben</value>
+  </data>
+  <data name="LayoutPositionTopLeft" xml:space="preserve">
+    <value>Oben links</value>
+  </data>
+  <data name="LayoutPositionTopMiddle" xml:space="preserve">
+    <value>Oben Mitte</value>
+  </data>
+  <data name="LayoutPositionTopRight" xml:space="preserve">
+    <value>Oben rechts</value>
+  </data>
+  <data name="LayoutPositionWholeScreen" xml:space="preserve">
+    <value>Ganzer Bildschirm</value>
+  </data>
+  <data name="LayoutSlotOption" xml:space="preserve">
+    <value>Panel {number} · {slot}</value>
+  </data>
+  <data name="LayoutSlotsInvalid" xml:space="preserve">
+    <value>Einige Panels überlappen sich oder liegen außerhalb des Rasters. Verschieben Sie sie oder ändern Sie ihre Größe, sodass jedes passt.</value>
+  </data>
+  <data name="LayoutValid" xml:space="preserve">
+    <value>Layout ist gültig.</value>
+  </data>
+  <data name="LayoutValidationGridEmpty" xml:space="preserve">
+    <value>Ein Layoutraster muss mindestens eine Spalte und eine Zeile haben.</value>
+  </data>
+  <data name="LayoutValidationIdRequired" xml:space="preserve">
+    <value>Eine Layout-ID ist erforderlich.</value>
+  </data>
+  <data name="LayoutValidationNoSlots" xml:space="preserve">
+    <value>Ein Layout muss mindestens einen Slot enthalten.</value>
+  </data>
+  <data name="LayoutValidationSchemaVersion" xml:space="preserve">
+    <value>Eine Layout-Schemaversion muss mindestens 1 betragen.</value>
+  </data>
+  <data name="LayoutValidationSlotBounds" xml:space="preserve">
+    <value>Slot-Grenzen erfordern nicht-negative Ursprünge und positive Spannen.</value>
+  </data>
+  <data name="LayoutValidationSlotIdsUnique" xml:space="preserve">
+    <value>Layout-Slot-IDs müssen vorhanden und eindeutig sein.</value>
+  </data>
+  <data name="LayoutValidationSlotMinimumSize" xml:space="preserve">
+    <value>Die Mindestgröße eines Layout-Slots muss endlich und positiv sein.</value>
+  </data>
+  <data name="LayoutValidationSlotOutsideGrid" xml:space="preserve">
+    <value>Ein Layout-Slot ragt über das logische Raster hinaus.</value>
+  </data>
+  <data name="LayoutValidationSlotsOverlap" xml:space="preserve">
+    <value>Die Slots „{first}“ und „{second}“ überschneiden sich.</value>
+  </data>
+  <data name="LiveUpdatesUnavailable" xml:space="preserve">
+    <value>Live-Aktualisierungen des Arbeitsbereichs sind vorübergehend nicht verfügbar.</value>
+  </data>
+  <data name="LostTrackOfPanels" xml:space="preserve">
+    <value>Asura hat den Überblick über die Panels in diesem Arbeitsbereich verloren. Schließen Sie den Arbeitsbereich und öffnen Sie ihn erneut.</value>
+  </data>
+  <data name="MenuAboutAsura" xml:space="preserve">
+    <value>Über Asura</value>
+  </data>
+  <data name="MenuActualSize" xml:space="preserve">
+    <value>Originalgröße</value>
+  </data>
+  <data name="MenuAddPanelEllipsis" xml:space="preserve">
+    <value>Panel hinzufügen…</value>
+  </data>
+  <data name="MenuAddRow" xml:space="preserve">
+    <value>Zeile hinzufügen</value>
+  </data>
+  <data name="MenuApplyStash" xml:space="preserve">
+    <value>Stash anwenden</value>
+  </data>
+  <data name="MenuAsuraHelp" xml:space="preserve">
+    <value>Asura-Hilfe</value>
+  </data>
+  <data name="MenuBigger" xml:space="preserve">
+    <value>Größer</value>
+  </data>
+  <data name="MenuBranchMenu" xml:space="preserve">
+    <value>Branch</value>
+  </data>
+  <data name="MenuBringAllToFront" xml:space="preserve">
+    <value>Alle nach vorne bringen</value>
+  </data>
+  <data name="MenuBrowseFiles" xml:space="preserve">
+    <value>Dateien durchsuchen</value>
+  </data>
+  <data name="MenuBrowserMenu" xml:space="preserve">
+    <value>Browser</value>
+  </data>
+  <data name="MenuChangeTabIconEllipsis" xml:space="preserve">
+    <value>Tab-Symbol ändern…</value>
+  </data>
+  <data name="MenuCheckForUpdatesEllipsis" xml:space="preserve">
+    <value>Nach Updates suchen…</value>
+  </data>
+  <data name="MenuCheckOutBranch" xml:space="preserve">
+    <value>Branch auschecken</value>
+  </data>
+  <data name="MenuCheckOutBranchAsWorktreeEllipsis" xml:space="preserve">
+    <value>Branch als Worktree auschecken…</value>
+  </data>
+  <data name="MenuCheckOutCommitEllipsis" xml:space="preserve">
+    <value>Commit auschecken…</value>
+  </data>
+  <data name="MenuCherryPickCommitEllipsis" xml:space="preserve">
+    <value>Cherry-Pick für Commit…</value>
+  </data>
+  <data name="MenuCherryPickCommitsEllipsis" xml:space="preserve">
+    <value>Cherry-Pick für Commits…</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>Scrollback löschen</value>
+  </data>
+  <data name="MenuCloseOtherTabs" xml:space="preserve">
+    <value>Andere Tabs schließen</value>
+  </data>
+  <data name="MenuClosePanel" xml:space="preserve">
+    <value>Panel schließen</value>
+  </data>
+  <data name="MenuCloseTab" xml:space="preserve">
+    <value>Tab schließen</value>
+  </data>
+  <data name="MenuCloseWindow" xml:space="preserve">
+    <value>Fenster schließen</value>
+  </data>
+  <data name="MenuCollapseStack" xml:space="preserve">
+    <value>Stapel einklappen</value>
+  </data>
+  <data name="MenuCommandPaletteEllipsis" xml:space="preserve">
+    <value>Befehlspalette…</value>
+  </data>
+  <data name="MenuCommitMenu" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="MenuCommitStagedChanges" xml:space="preserve">
+    <value>Vorgemerkte Änderungen committen</value>
+  </data>
+  <data name="MenuCompareInExternalDiffToolEllipsis" xml:space="preserve">
+    <value>In externem Diff-Tool vergleichen…</value>
+  </data>
+  <data name="MenuCompareRevisionsEllipsis" xml:space="preserve">
+    <value>Revisionen vergleichen…</value>
+  </data>
+  <data name="MenuCompareWithLocalChanges" xml:space="preserve">
+    <value>Mit lokalen Änderungen vergleichen</value>
+  </data>
+  <data name="MenuCopyAllColumnValues" xml:space="preserve">
+    <value>Alle Spaltenwerte kopieren</value>
+  </data>
+  <data name="MenuCopyBranchName" xml:space="preserve">
+    <value>Branch-Namen kopieren</value>
+  </data>
+  <data name="MenuCopyCellValue" xml:space="preserve">
+    <value>Zellenwert kopieren</value>
+  </data>
+  <data name="MenuCopyCommitSha" xml:space="preserve">
+    <value>Commit-SHA kopieren</value>
+  </data>
+  <data name="MenuCopyId" xml:space="preserve">
+    <value>ID kopieren</value>
+  </data>
+  <data name="MenuCopyNames" xml:space="preserve">
+    <value>Namen kopieren</value>
+  </data>
+  <data name="MenuCopyPatch" xml:space="preserve">
+    <value>Patch kopieren</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>Pfad kopieren</value>
+  </data>
+  <data name="MenuCopyProcessId" xml:space="preserve">
+    <value>Prozess-ID kopieren</value>
+  </data>
+  <data name="MenuCopyRow" xml:space="preserve">
+    <value>Zeile kopieren</value>
+  </data>
+  <data name="MenuCopyRowAsCsv" xml:space="preserve">
+    <value>Zeile als CSV kopieren</value>
+  </data>
+  <data name="MenuCopyRowAsJson" xml:space="preserve">
+    <value>Zeile als JSON kopieren</value>
+  </data>
+  <data name="MenuCopyRowAsSqlInsert" xml:space="preserve">
+    <value>Zeile als SQL INSERT kopieren</value>
+  </data>
+  <data name="MenuCopyTagName" xml:space="preserve">
+    <value>Tag-Namen kopieren</value>
+  </data>
+  <data name="MenuDatabaseMenu" xml:space="preserve">
+    <value>Datenbank</value>
+  </data>
+  <data name="MenuDeleteBranchEllipsis" xml:space="preserve">
+    <value>Branch löschen…</value>
+  </data>
+  <data name="MenuDeleteConversationEllipsis" xml:space="preserve">
+    <value>Konversation löschen…</value>
+  </data>
+  <data name="MenuDeleteEllipsis" xml:space="preserve">
+    <value>Löschen…</value>
+  </data>
+  <data name="MenuDeleteRow" xml:space="preserve">
+    <value>Zeile löschen</value>
+  </data>
+  <data name="MenuDeleteRows" xml:space="preserve">
+    <value>Zeilen löschen</value>
+  </data>
+  <data name="MenuDeleteTagEllipsis" xml:space="preserve">
+    <value>Tag löschen…</value>
+  </data>
+  <data name="MenuDockerMenu" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="MenuDownloadEllipsis" xml:space="preserve">
+    <value>Herunterladen…</value>
+  </data>
+  <data name="MenuDropStashEllipsis" xml:space="preserve">
+    <value>Stash verwerfen…</value>
+  </data>
+  <data name="MenuDuplicateRow" xml:space="preserve">
+    <value>Zeile duplizieren</value>
+  </data>
+  <data name="MenuEditManifestEllipsis" xml:space="preserve">
+    <value>Manifest bearbeiten…</value>
+  </data>
+  <data name="MenuEditMenu" xml:space="preserve">
+    <value>Bearbeiten</value>
+  </data>
+  <data name="MenuEditRemoteEllipsis" xml:space="preserve">
+    <value>Remote bearbeiten…</value>
+  </data>
+  <data name="MenuEnterCopyMode" xml:space="preserve">
+    <value>Kopiermodus aktivieren</value>
+  </data>
+  <data name="MenuEnterFullScreen" xml:space="preserve">
+    <value>Vollbildmodus aktivieren</value>
+  </data>
+  <data name="MenuExitFullScreen" xml:space="preserve">
+    <value>Vollbildmodus beenden</value>
+  </data>
+  <data name="MenuExpandStack" xml:space="preserve">
+    <value>Stapel ausklappen</value>
+  </data>
+  <data name="MenuExportPageEllipsis" xml:space="preserve">
+    <value>Seite exportieren…</value>
+  </data>
+  <data name="MenuFastForwardToUpstream" xml:space="preserve">
+    <value>Fast-Forward auf Upstream</value>
+  </data>
+  <data name="MenuFetchEllipsis" xml:space="preserve">
+    <value>Fetch…</value>
+  </data>
+  <data name="MenuFetchRemote" xml:space="preserve">
+    <value>Remote fetchen</value>
+  </data>
+  <data name="MenuFileHistoryAndBlameEllipsis" xml:space="preserve">
+    <value>Dateiverlauf und Blame…</value>
+  </data>
+  <data name="MenuFileMenu" xml:space="preserve">
+    <value>Ablage</value>
+  </data>
+  <data name="MenuFilesMenu" xml:space="preserve">
+    <value>Dateien</value>
+  </data>
+  <data name="MenuFilterByCellValue" xml:space="preserve">
+    <value>Nach Zellenwert filtern</value>
+  </data>
+  <data name="MenuFilterContainingCellValue" xml:space="preserve">
+    <value>Filtern: enthält Zellenwert</value>
+  </data>
+  <data name="MenuFilterEndingWithCellValue" xml:space="preserve">
+    <value>Filtern: endet mit Zellenwert</value>
+  </data>
+  <data name="MenuFilterExcludingCellValue" xml:space="preserve">
+    <value>Filtern: Zellenwert ausschließen</value>
+  </data>
+  <data name="MenuFilterGreaterThanCellValue" xml:space="preserve">
+    <value>Filtern: größer als Zellenwert</value>
+  </data>
+  <data name="MenuFilterGreaterThanOrEqualToCellValue" xml:space="preserve">
+    <value>Filtern: größer oder gleich Zellenwert</value>
+  </data>
+  <data name="MenuFilterLessThanCellValue" xml:space="preserve">
+    <value>Filtern: kleiner als Zellenwert</value>
+  </data>
+  <data name="MenuFilterLessThanOrEqualToCellValue" xml:space="preserve">
+    <value>Filtern: kleiner oder gleich Zellenwert</value>
+  </data>
+  <data name="MenuFilterNotContainingCellValue" xml:space="preserve">
+    <value>Filtern: enthält nicht Zellenwert</value>
+  </data>
+  <data name="MenuFilterStartingWithCellValue" xml:space="preserve">
+    <value>Filtern: beginnt mit Zellenwert</value>
+  </data>
+  <data name="MenuFilterWhereColumnInCellValue" xml:space="preserve">
+    <value>Filtern: Spalte IN Zellenwert</value>
+  </data>
+  <data name="MenuFilterWhereColumnIsNotNull" xml:space="preserve">
+    <value>Filtern: Spalte ist nicht NULL</value>
+  </data>
+  <data name="MenuFilterWhereColumnIsNull" xml:space="preserve">
+    <value>Filtern: Spalte ist NULL</value>
+  </data>
+  <data name="MenuFilterWhereColumnNotInCellValue" xml:space="preserve">
+    <value>Filtern: Spalte NOT IN Zellenwert</value>
+  </data>
+  <data name="MenuFindEllipsis" xml:space="preserve">
+    <value>Suchen…</value>
+  </data>
+  <data name="MenuFindMenu" xml:space="preserve">
+    <value>Suchen</value>
+  </data>
+  <data name="MenuFindNext" xml:space="preserve">
+    <value>Weitersuchen</value>
+  </data>
+  <data name="MenuFindPrevious" xml:space="preserve">
+    <value>Rückwärts suchen</value>
+  </data>
+  <data name="MenuFocusNextPanel" xml:space="preserve">
+    <value>Nächstes Panel fokussieren</value>
+  </data>
+  <data name="MenuFocusPanelDown" xml:space="preserve">
+    <value>Unteres Panel fokussieren</value>
+  </data>
+  <data name="MenuFocusPanelLeft" xml:space="preserve">
+    <value>Linkes Panel fokussieren</value>
+  </data>
+  <data name="MenuFocusPanelRight" xml:space="preserve">
+    <value>Rechtes Panel fokussieren</value>
+  </data>
+  <data name="MenuFocusPanelUp" xml:space="preserve">
+    <value>Oberes Panel fokussieren</value>
+  </data>
+  <data name="MenuFocusPreviousPanel" xml:space="preserve">
+    <value>Vorheriges Panel fokussieren</value>
+  </data>
+  <data name="MenuGitMenu" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="MenuGoToTabMenu" xml:space="preserve">
+    <value>Zu Tab wechseln</value>
+  </data>
+  <data name="MenuGoToWorkspace" xml:space="preserve">
+    <value>Zu Arbeitsbereich {position} wechseln</value>
+  </data>
+  <data name="MenuHelpMenu" xml:space="preserve">
+    <value>Hilfe</value>
+  </data>
+  <data name="MenuHideAgentPanel" xml:space="preserve">
+    <value>Agent-Panel ausblenden</value>
+  </data>
+  <data name="MenuHideQuickTerminal" xml:space="preserve">
+    <value>Schnellterminal ausblenden</value>
+  </data>
+  <data name="MenuHideSidebar" xml:space="preserve">
+    <value>Seitenleiste ausblenden</value>
+  </data>
+  <data name="MenuIgnoreExtensionEllipsis" xml:space="preserve">
+    <value>Erweiterung ignorieren…</value>
+  </data>
+  <data name="MenuIgnoreFileEllipsis" xml:space="preserve">
+    <value>Datei ignorieren…</value>
+  </data>
+  <data name="MenuImportCsvEllipsis" xml:space="preserve">
+    <value>CSV importieren…</value>
+  </data>
+  <data name="MenuInstallCommandLineToolEllipsis" xml:space="preserve">
+    <value>Befehlszeilentool installieren…</value>
+  </data>
+  <data name="MenuInteractiveRebaseEllipsis" xml:space="preserve">
+    <value>Interaktives Rebase…</value>
+  </data>
+  <data name="MenuJumpToSelection" xml:space="preserve">
+    <value>Auswahl anzeigen</value>
+  </data>
+  <data name="MenuKeyboardShortcuts" xml:space="preserve">
+    <value>Tastaturkurzbefehle</value>
+  </data>
+  <data name="MenuKubernetesMenu" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="MenuLayoutDesignerEllipsis" xml:space="preserve">
+    <value>Layout-Designer…</value>
+  </data>
+  <data name="MenuLockWorktreeEllipsis" xml:space="preserve">
+    <value>Worktree sperren…</value>
+  </data>
+  <data name="MenuMergeBranchEllipsis" xml:space="preserve">
+    <value>Branch mergen…</value>
+  </data>
+  <data name="MenuMergeIntoCurrentBranchEllipsis" xml:space="preserve">
+    <value>In aktuellen Branch mergen…</value>
+  </data>
+  <data name="MenuMinimize" xml:space="preserve">
+    <value>Minimieren</value>
+  </data>
+  <data name="MenuMoveFocusToNextArea" xml:space="preserve">
+    <value>Fokus auf nächsten Bereich bewegen</value>
+  </data>
+  <data name="MenuMoveFocusToPreviousArea" xml:space="preserve">
+    <value>Fokus auf vorherigen Bereich bewegen</value>
+  </data>
+  <data name="MenuMovePanelToWorkspaceMenu" xml:space="preserve">
+    <value>Panel in Arbeitsbereich verschieben</value>
+  </data>
+  <data name="MenuMoveTabLeft" xml:space="preserve">
+    <value>Tab nach links verschieben</value>
+  </data>
+  <data name="MenuMoveTabRight" xml:space="preserve">
+    <value>Tab nach rechts verschieben</value>
+  </data>
+  <data name="MenuMoveTabToNewWindow" xml:space="preserve">
+    <value>Tab in neues Fenster verschieben</value>
+  </data>
+  <data name="MenuMoveTabToWorkspaceMenu" xml:space="preserve">
+    <value>Tab in Arbeitsbereich verschieben</value>
+  </data>
+  <data name="MenuMoveToTrash" xml:space="preserve">
+    <value>In den Papierkorb legen</value>
+  </data>
+  <data name="MenuNewBranchAtCommitEllipsis" xml:space="preserve">
+    <value>Neuer Branch bei Commit…</value>
+  </data>
+  <data name="MenuNewBranchEllipsis" xml:space="preserve">
+    <value>Neuer Branch…</value>
+  </data>
+  <data name="MenuNewFolderEllipsis" xml:space="preserve">
+    <value>Neuer Ordner…</value>
+  </data>
+  <data name="MenuNewTabEllipsis" xml:space="preserve">
+    <value>Neuer Tab…</value>
+  </data>
+  <data name="MenuNewTagAtBranchEllipsis" xml:space="preserve">
+    <value>Neuer Tag bei Branch…</value>
+  </data>
+  <data name="MenuNewTagAtCommitEllipsis" xml:space="preserve">
+    <value>Neuer Tag bei Commit…</value>
+  </data>
+  <data name="MenuNewTerminalTab" xml:space="preserve">
+    <value>Neuer Terminal-Tab</value>
+  </data>
+  <data name="MenuOpenCellEditorEllipsis" xml:space="preserve">
+    <value>Zelleneditor öffnen…</value>
+  </data>
+  <data name="MenuOpenCommitOnHost" xml:space="preserve">
+    <value>Commit auf Host öffnen</value>
+  </data>
+  <data name="MenuOpenInNewPanel" xml:space="preserve">
+    <value>In neuem Panel öffnen</value>
+  </data>
+  <data name="MenuOpenInNewTab" xml:space="preserve">
+    <value>In neuem Tab öffnen</value>
+  </data>
+  <data name="MenuOpenPodTerminal" xml:space="preserve">
+    <value>Pod-Terminal öffnen</value>
+  </data>
+  <data name="MenuOpenShellInNewTab" xml:space="preserve">
+    <value>Shell in neuem Tab öffnen</value>
+  </data>
+  <data name="MenuOpenStructure" xml:space="preserve">
+    <value>Struktur öffnen</value>
+  </data>
+  <data name="MenuOpenSubmodule" xml:space="preserve">
+    <value>Submodul öffnen</value>
+  </data>
+  <data name="MenuOpenWithDefaultApp" xml:space="preserve">
+    <value>Mit Standard-App öffnen</value>
+  </data>
+  <data name="MenuOpenWorktree" xml:space="preserve">
+    <value>Worktree öffnen</value>
+  </data>
+  <data name="MenuPanelMenu" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="MenuPasteAndMatchStyle" xml:space="preserve">
+    <value>Einsetzen und Stil anpassen</value>
+  </data>
+  <data name="MenuPause" xml:space="preserve">
+    <value>Pausieren</value>
+  </data>
+  <data name="MenuPauseRunning" xml:space="preserve">
+    <value>Laufende pausieren</value>
+  </data>
+  <data name="MenuPermissionsEllipsis" xml:space="preserve">
+    <value>Berechtigungen…</value>
+  </data>
+  <data name="MenuPopStash" xml:space="preserve">
+    <value>Stash anwenden und entfernen</value>
+  </data>
+  <data name="MenuPortForwardEllipsis" xml:space="preserve">
+    <value>Portweiterleitung…</value>
+  </data>
+  <data name="MenuProcessesMenu" xml:space="preserve">
+    <value>Prozesse</value>
+  </data>
+  <data name="MenuPull" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="MenuPush" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="MenuPushBranchEllipsis" xml:space="preserve">
+    <value>Branch pushen…</value>
+  </data>
+  <data name="MenuRebaseBranchEllipsis" xml:space="preserve">
+    <value>Branch rebasen…</value>
+  </data>
+  <data name="MenuRebaseCurrentBranchOntoBranchEllipsis" xml:space="preserve">
+    <value>Aktuellen Branch auf Branch rebasen…</value>
+  </data>
+  <data name="MenuReconnect" xml:space="preserve">
+    <value>Erneut verbinden</value>
+  </data>
+  <data name="MenuRedisMenu" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="MenuRedo" xml:space="preserve">
+    <value>Wiederholen</value>
+  </data>
+  <data name="MenuRefreshRepository" xml:space="preserve">
+    <value>Repository aktualisieren</value>
+  </data>
+  <data name="MenuReleaseNotes" xml:space="preserve">
+    <value>Versionshinweise</value>
+  </data>
+  <data name="MenuReloadPage" xml:space="preserve">
+    <value>Seite neu laden</value>
+  </data>
+  <data name="MenuRemoteMenu" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="MenuRemoveEntry" xml:space="preserve">
+    <value>Eintrag entfernen</value>
+  </data>
+  <data name="MenuRemoveRemoteEllipsis" xml:space="preserve">
+    <value>Remote entfernen…</value>
+  </data>
+  <data name="MenuRemoveSubmoduleEllipsis" xml:space="preserve">
+    <value>Submodul entfernen…</value>
+  </data>
+  <data name="MenuRemoveWorktreeEllipsis" xml:space="preserve">
+    <value>Worktree entfernen…</value>
+  </data>
+  <data name="MenuRenameBranchEllipsis" xml:space="preserve">
+    <value>Branch umbenennen…</value>
+  </data>
+  <data name="MenuRenameEllipsis" xml:space="preserve">
+    <value>Umbenennen…</value>
+  </data>
+  <data name="MenuRenameTabEllipsis" xml:space="preserve">
+    <value>Tab umbenennen…</value>
+  </data>
+  <data name="MenuReopenClosedTab" xml:space="preserve">
+    <value>Geschlossenen Tab erneut öffnen</value>
+  </data>
+  <data name="MenuReportAnIssueEllipsis" xml:space="preserve">
+    <value>Problem melden…</value>
+  </data>
+  <data name="MenuResetBranchToCommitDiscardingTrackedChangesEllipsis" xml:space="preserve">
+    <value>Branch auf Commit zurücksetzen, verfolgte Änderungen verwerfen…</value>
+  </data>
+  <data name="MenuResetBranchToCommitKeepingStagedChangesEllipsis" xml:space="preserve">
+    <value>Branch auf Commit zurücksetzen, vorgemerkte Änderungen behalten…</value>
+  </data>
+  <data name="MenuResetBranchToCommitKeepingWorkingChangesEllipsis" xml:space="preserve">
+    <value>Branch auf Commit zurücksetzen, Arbeitsänderungen behalten…</value>
+  </data>
+  <data name="MenuRestartRunning" xml:space="preserve">
+    <value>Laufende neu starten</value>
+  </data>
+  <data name="MenuResume" xml:space="preserve">
+    <value>Fortsetzen</value>
+  </data>
+  <data name="MenuResumePaused" xml:space="preserve">
+    <value>Pausierte fortsetzen</value>
+  </data>
+  <data name="MenuRevertCommitEllipsis" xml:space="preserve">
+    <value>Commit rückgängig machen…</value>
+  </data>
+  <data name="MenuRevertCommitsEllipsis" xml:space="preserve">
+    <value>Commits rückgängig machen…</value>
+  </data>
+  <data name="MenuSaveCommitAsPatchEllipsis" xml:space="preserve">
+    <value>Commit als Patch speichern…</value>
+  </data>
+  <data name="MenuSavePatchEllipsis" xml:space="preserve">
+    <value>Patch speichern…</value>
+  </data>
+  <data name="MenuSaveWorkspaceLayout" xml:space="preserve">
+    <value>Arbeitsbereichslayout speichern</value>
+  </data>
+  <data name="MenuSearchInPanel" xml:space="preserve">
+    <value>Im Panel suchen</value>
+  </data>
+  <data name="MenuSetValueFromFileEllipsis" xml:space="preserve">
+    <value>Wert aus Datei festlegen…</value>
+  </data>
+  <data name="MenuSetValueToDefault" xml:space="preserve">
+    <value>Wert auf DEFAULT setzen</value>
+  </data>
+  <data name="MenuSetValueToEmpty" xml:space="preserve">
+    <value>Wert auf leer setzen</value>
+  </data>
+  <data name="MenuSetValueToNull" xml:space="preserve">
+    <value>Wert auf NULL setzen</value>
+  </data>
+  <data name="MenuSettingsEllipsis" xml:space="preserve">
+    <value>Einstellungen…</value>
+  </data>
+  <data name="MenuShowAgentPanel" xml:space="preserve">
+    <value>Agenten-Panel anzeigen</value>
+  </data>
+  <data name="MenuShowJson" xml:space="preserve">
+    <value>JSON anzeigen</value>
+  </data>
+  <data name="MenuShowLastActiveTab" xml:space="preserve">
+    <value>Zuletzt aktiven Tab anzeigen</value>
+  </data>
+  <data name="MenuShowLogs" xml:space="preserve">
+    <value>Logs anzeigen</value>
+  </data>
+  <data name="MenuShowNextTab" xml:space="preserve">
+    <value>Nächsten Tab anzeigen</value>
+  </data>
+  <data name="MenuShowNextWorkspace" xml:space="preserve">
+    <value>Nächsten Arbeitsbereich anzeigen</value>
+  </data>
+  <data name="MenuShowPreviousTab" xml:space="preserve">
+    <value>Vorherigen Tab anzeigen</value>
+  </data>
+  <data name="MenuShowPreviousWorkspace" xml:space="preserve">
+    <value>Vorherigen Arbeitsbereich anzeigen</value>
+  </data>
+  <data name="MenuShowQuickTerminal" xml:space="preserve">
+    <value>Schnellterminal anzeigen</value>
+  </data>
+  <data name="MenuShowSidebar" xml:space="preserve">
+    <value>Seitenleiste anzeigen</value>
+  </data>
+  <data name="MenuShowStashPatchEllipsis" xml:space="preserve">
+    <value>Stash-Patch anzeigen…</value>
+  </data>
+  <data name="MenuSmaller" xml:space="preserve">
+    <value>Kleiner</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>Nach unten teilen</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>Nach rechts teilen</value>
+  </data>
+  <data name="MenuStageAllChanges" xml:space="preserve">
+    <value>Alle Änderungen stagen</value>
+  </data>
+  <data name="MenuStageHunk" xml:space="preserve">
+    <value>Hunk stagen</value>
+  </data>
+  <data name="MenuStartAll" xml:space="preserve">
+    <value>Alle starten</value>
+  </data>
+  <data name="MenuStashChangesEllipsis" xml:space="preserve">
+    <value>Änderungen stashen…</value>
+  </data>
+  <data name="MenuStashMenu" xml:space="preserve">
+    <value>Stash</value>
+  </data>
+  <data name="MenuStopAll" xml:space="preserve">
+    <value>Alle stoppen</value>
+  </data>
+  <data name="MenuSubmoduleDetailsEllipsis" xml:space="preserve">
+    <value>Submodul-Details…</value>
+  </data>
+  <data name="MenuSubmoduleMenu" xml:space="preserve">
+    <value>Submodul</value>
+  </data>
+  <data name="MenuSyncSubmoduleEllipsis" xml:space="preserve">
+    <value>Submodul synchronisieren…</value>
+  </data>
+  <data name="MenuSyncWithRemote" xml:space="preserve">
+    <value>Mit Remote synchronisieren</value>
+  </data>
+  <data name="MenuTabAtPosition" xml:space="preserve">
+    <value>Tab {position}</value>
+  </data>
+  <data name="MenuTagMenu" xml:space="preserve">
+    <value>Tag</value>
+  </data>
+  <data name="MenuTerminalMenu" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="MenuTerminateWorkspaceEllipsis" xml:space="preserve">
+    <value>Arbeitsbereich beenden…</value>
+  </data>
+  <data name="MenuTransferEllipsis" xml:space="preserve">
+    <value>Übertragen…</value>
+  </data>
+  <data name="MenuUnlockWorktreeEllipsis" xml:space="preserve">
+    <value>Worktree entsperren…</value>
+  </data>
+  <data name="MenuUnstageAllChanges" xml:space="preserve">
+    <value>Staging für alle Änderungen aufheben</value>
+  </data>
+  <data name="MenuUnstageHunk" xml:space="preserve">
+    <value>Staging für Hunk aufheben</value>
+  </data>
+  <data name="MenuUpdateSubmoduleEllipsis" xml:space="preserve">
+    <value>Submodul aktualisieren…</value>
+  </data>
+  <data name="MenuUploadEllipsis" xml:space="preserve">
+    <value>Hochladen…</value>
+  </data>
+  <data name="MenuUseSelectionForFind" xml:space="preserve">
+    <value>Auswahl für Suche verwenden</value>
+  </data>
+  <data name="MenuViewMenu" xml:space="preserve">
+    <value>Darstellung</value>
+  </data>
+  <data name="MenuWindowMenu" xml:space="preserve">
+    <value>Fenster</value>
+  </data>
+  <data name="MenuWorkspaceAtPosition" xml:space="preserve">
+    <value>Arbeitsbereich {position}</value>
+  </data>
+  <data name="MenuWorkspaceMenu" xml:space="preserve">
+    <value>Arbeitsbereich</value>
+  </data>
+  <data name="MenuWorkspaceSettingsEllipsis" xml:space="preserve">
+    <value>Arbeitsbereichseinstellungen…</value>
+  </data>
+  <data name="MenuWorktreeMenu" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="MenuZoom" xml:space="preserve">
+    <value>Zoomen</value>
+  </data>
+  <data name="MenuZoomPanel" xml:space="preserve">
+    <value>Panel zoomen</value>
+  </data>
+  <data name="MissingChoiceConnection" xml:space="preserve">
+    <value>eine Verbindung</value>
+  </data>
+  <data name="MissingChoiceFileProvider" xml:space="preserve">
+    <value>einen Dateianbieter</value>
+  </data>
+  <data name="MissingChoiceKubernetes" xml:space="preserve">
+    <value>eine Kubernetes-Verbindung</value>
+  </data>
+  <data name="MissingChoicesOr" xml:space="preserve">
+    <value>{first} oder {rest}</value>
+  </data>
+  <data name="MissingOption" xml:space="preserve">
+    <value>Fehlt · {name}</value>
+  </data>
+  <data name="MissingRoutes" xml:space="preserve">
+    <value>Entfernen Sie die fehlenden Routen und wählen Sie dann eine verfügbare aus.</value>
+  </data>
+  <data name="MissingSetup" xml:space="preserve">
+    <value>{count, plural, one {Wählen Sie {choices} für das Panel, bei dem eine Angabe fehlt, und speichern Sie erneut.} other {Wählen Sie {choices} für jedes der # Panels, bei denen eine Angabe fehlt, und speichern Sie erneut.}}</value>
+  </data>
+  <data name="MountRemoveAccessibleName" xml:space="preserve">
+    <value>Host-Mount entfernen</value>
+  </data>
+  <data name="MountRemoveAtAccessibleName" xml:space="preserve">
+    <value>Host-Mount unter {path} entfernen</value>
+  </data>
+  <data name="NetworkApplying" xml:space="preserve">
+    <value>{route} wird angewendet.</value>
+  </data>
+  <data name="NetworkAutomationLabel" xml:space="preserve">
+    <value>Arbeitsbereichsnetzwerk. {state}. {status}</value>
+  </data>
+  <data name="NetworkBlocked" xml:space="preserve">
+    <value>Der Datenverkehr des Arbeitsbereichs ist blockiert.</value>
+  </data>
+  <data name="NetworkBlockedBecause" xml:space="preserve">
+    <value>Der Datenverkehr des Arbeitsbereichs ist blockiert. {reason}</value>
+  </data>
+  <data name="NetworkBrowserSignInResetFailed" xml:space="preserve">
+    <value>Der Datenverkehr bleibt blockiert, da Asura die gespeicherte Browser-Anmeldung für die neue Route nicht löschen konnte. Wählen Sie die Route erneut aus, um es noch einmal zu versuchen.</value>
+  </data>
+  <data name="NetworkCompactBlocked" xml:space="preserve">
+    <value>Datenverkehr blockiert</value>
+  </data>
+  <data name="NetworkCompactConnected" xml:space="preserve">
+    <value>{route} · Verbunden</value>
+  </data>
+  <data name="NetworkCompactConnecting" xml:space="preserve">
+    <value>{route} · Verbindet</value>
+  </data>
+  <data name="NetworkCompactFailed" xml:space="preserve">
+    <value>{route} · Fehlgeschlagen</value>
+  </data>
+  <data name="NetworkConnectedAll" xml:space="preserve">
+    <value>Der Datenverkehr des Arbeitsbereichs nutzt {route}.</value>
+  </data>
+  <data name="NetworkConnectedTcpDns" xml:space="preserve">
+    <value>Der TCP-Datenverkehr und DNS des Arbeitsbereichs nutzen {route}. Diese Route unterstützt keinen anderen UDP-Datenverkehr und kein Ping.</value>
+  </data>
+  <data name="NetworkConnectedTcpUdp" xml:space="preserve">
+    <value>Der TCP- und UDP-Datenverkehr des Arbeitsbereichs nutzen {route}. Diese Route unterstützt kein Ping und keine anderen IP-Protokolle.</value>
+  </data>
+  <data name="NetworkConnectingTo" xml:space="preserve">
+    <value>Verbindung mit {route} wird hergestellt.</value>
+  </data>
+  <data name="NetworkDirect" xml:space="preserve">
+    <value>Direkt</value>
+  </data>
+  <data name="NetworkFallbackName" xml:space="preserve">
+    <value>Netzwerk</value>
+  </data>
+  <data name="NetworkModeCustomSummary" xml:space="preserve">
+    <value>Dieser Arbeitsbereich behält seine eigene Route, seinen Kill-Switch und seine Liste angebotener Routen.</value>
+  </data>
+  <data name="NetworkModeDefaultSummary" xml:space="preserve">
+    <value>{count, plural, =0 {Dieser Arbeitsbereich übernimmt den Standard für alle Arbeitsbereiche.} one {Dieser Arbeitsbereich übernimmt den Standard für alle Arbeitsbereiche. Er hat eine eigene Route; wählen Sie „Benutzerdefiniert“, um sie zu verwenden.} other {Dieser Arbeitsbereich übernimmt den Standard für alle Arbeitsbereiche. Er hat # eigene Routen; wählen Sie „Benutzerdefiniert“, um sie zu verwenden.}}</value>
+  </data>
+  <data name="NetworkRouteFailed" xml:space="preserve">
+    <value>Die Route ist fehlgeschlagen.</value>
+  </data>
+  <data name="NetworkStateBlocked" xml:space="preserve">
+    <value>Blockiert</value>
+  </data>
+  <data name="NetworkStateConnected" xml:space="preserve">
+    <value>Verbunden</value>
+  </data>
+  <data name="NetworkStateConnecting" xml:space="preserve">
+    <value>Verbindung wird hergestellt</value>
+  </data>
+  <data name="NetworkStateFailed" xml:space="preserve">
+    <value>Fehlgeschlagen</value>
+  </data>
+  <data name="NetworkStatusDirect" xml:space="preserve">
+    <value>Es wird keine Route verwendet. Der Datenverkehr des Arbeitsbereichs wird direkt verbunden.</value>
+  </data>
+  <data name="NetworkSwitchingToDirect" xml:space="preserve">
+    <value>Es wird zu einer direkten Verbindung gewechselt.</value>
+  </data>
+  <data name="NetworkUnavailableInBuild" xml:space="preserve">
+    <value>Arbeitsbereichsnetzwerke sind in diesem Build nicht verfügbar.</value>
+  </data>
+  <data name="NewScreenDescription" xml:space="preserve">
+    <value>Ein wiederverwendbares Panel-Layout.</value>
+  </data>
+  <data name="NewScreenName" xml:space="preserve">
+    <value>Gespeicherter Bildschirm</value>
+  </data>
+  <data name="NewWindowWorkspaceFailed" xml:space="preserve">
+    <value>Das neue Fenster konnte keinen Arbeitsbereich für den Tab öffnen. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="NewWorkspaceName" xml:space="preserve">
+    <value>Neuer Arbeitsbereich</value>
+  </data>
+  <data name="NoAiDefault" xml:space="preserve">
+    <value>Es ist noch kein Standard eingerichtet. Wählen Sie in den KI-Einstellungen einen Anbieter und ein Modell aus.</value>
+  </data>
+  <data name="OpenFailed" xml:space="preserve">
+    <value>Asura konnte den Arbeitsbereich nicht öffnen. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="OpenFailedBecause" xml:space="preserve">
+    <value>Asura konnte den Arbeitsbereich nicht öffnen. {reason}</value>
+  </data>
+  <data name="OpenNotConfirmed" xml:space="preserve">
+    <value>Asura konnte nicht bestätigen, dass der Arbeitsbereich geöffnet wurde. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="PanelAlreadyFirst" xml:space="preserve">
+    <value>Das Panel ist bereits an erster Stelle.</value>
+  </data>
+  <data name="PanelAlreadyLast" xml:space="preserve">
+    <value>Das Panel ist bereits an letzter Stelle.</value>
+  </data>
+  <data name="PanelGoneFromTab" xml:space="preserve">
+    <value>Das Panel gehört nicht mehr zu diesem Tab.</value>
+  </data>
+  <data name="PanelMovedBetweenWorkspaces" xml:space="preserve">
+    <value>Panel „{panel}“ von „{source}“ nach „{destination}“ verschoben.</value>
+  </data>
+  <data name="PanelNoFreeSlot" xml:space="preserve">
+    <value>Das ausgewählte Layout hat keinen freien Platz für ein weiteres Panel.</value>
+  </data>
+  <data name="PanelTransferWorkspacesChanged" xml:space="preserve">
+    <value>Die Laufzeit-Arbeitsbereiche haben sich geändert, bevor die Panel-Übertragung gestartet werden konnte.</value>
+  </data>
+  <data name="PanelUnavailableHeading" xml:space="preserve">
+    <value>Panel nicht verfügbar</value>
+  </data>
+  <data name="PlaceholderPanelKindLabel" xml:space="preserve">
+    <value>WÄHLEN</value>
+  </data>
+  <data name="RailOpenThisWorkspace" xml:space="preserve">
+    <value>Diesen Arbeitsbereich öffnen</value>
+  </data>
+  <data name="RailOpenWorkspace" xml:space="preserve">
+    <value>{name} öffnen</value>
+  </data>
+  <data name="RailSaveThisWorkspaceLayout" xml:space="preserve">
+    <value>Layout dieses Arbeitsbereichs speichern</value>
+  </data>
+  <data name="RailSaveWorkspaceLayout" xml:space="preserve">
+    <value>Layout von {name} speichern</value>
+  </data>
+  <data name="RailStatusAgentWorking" xml:space="preserve">
+    <value>Agent arbeitet</value>
+  </data>
+  <data name="RailStatusCurrent" xml:space="preserve">
+    <value>Aktuell</value>
+  </data>
+  <data name="RailStatusIsolated" xml:space="preserve">
+    <value>Isoliert</value>
+  </data>
+  <data name="RailStatusRunning" xml:space="preserve">
+    <value>Wird ausgeführt</value>
+  </data>
+  <data name="RailTerminateThisWorkspace" xml:space="preserve">
+    <value>Diesen Arbeitsbereich beenden</value>
+  </data>
+  <data name="RailTerminateWorkspace" xml:space="preserve">
+    <value>{name} beenden</value>
+  </data>
+  <data name="RailTileHelp" xml:space="preserve">
+    <value>Zum Neuordnen der Arbeitsbereiche ziehen. {up} oder {down} verschiebt den fokussierten Arbeitsbereich. {menu} öffnet das Menü.</value>
+  </data>
+  <data name="RecoveryImageChanged" xml:space="preserve">
+    <value>Das Laufzeit-Image des Arbeitsbereichs hat sich geändert, seit dieser Wiederherstellungs-Snapshot erstellt wurde. Verwerfen Sie den Snapshot und öffnen Sie den Arbeitsbereich erneut.</value>
+  </data>
+  <data name="RecoveryIsolationChanged" xml:space="preserve">
+    <value>Die Isolation des Arbeitsbereichs hat sich geändert, seit dieser Wiederherstellungs-Snapshot erstellt wurde. Verwerfen Sie den Snapshot und öffnen Sie den Arbeitsbereich erneut.</value>
+  </data>
+  <data name="RecoveryIsolationNoIdentity" xml:space="preserve">
+    <value>Der wiederhergestellte isolierte Arbeitsbereich hat keine gespeicherte Arbeitsbereichsidentität. Die Wiederherstellung wurde gestoppt, um eine Ausführung auf dem Host zu verhindern.</value>
+  </data>
+  <data name="RecoveryIsolationSettingsMissing" xml:space="preserve">
+    <value>Asura konnte die gespeicherten Einstellungen für diesen isolierten Arbeitsbereich nicht finden und hat ihn daher nicht wiederhergestellt. Eine Wiederherstellung ohne diese Einstellungen würde seine Befehle außerhalb der isolierten Umgebung ausführen.</value>
+  </data>
+  <data name="RecoveryMountsChanged" xml:space="preserve">
+    <value>Die Mounts des Arbeitsbereichs haben sich geändert, seit dieser Wiederherstellungs-Snapshot erstellt wurde. Verwerfen Sie den Snapshot und öffnen Sie den Arbeitsbereich erneut.</value>
+  </data>
+  <data name="RecoveryNoticeMessage" xml:space="preserve">
+    <value>Ihre Arbeitsbereiche sind sicher in Ihrem Profil gespeichert, das Asura gerade nicht öffnen konnte. Was Sie hier tun, wird separat gespeichert.</value>
+  </data>
+  <data name="RecoveryNoticeOnPurpose" xml:space="preserve">
+    <value>Dieser Wiederherstellungs-Arbeitsbereich wurde absichtlich geöffnet.</value>
+  </data>
+  <data name="RecoveryNoticeOpenProfile" xml:space="preserve">
+    <value>Meine Arbeitsbereiche öffnen</value>
+  </data>
+  <data name="RecoveryNoticeTitle" xml:space="preserve">
+    <value>Sie befinden sich in einem Wiederherstellungs-Arbeitsbereich</value>
+  </data>
+  <data name="RecoverySaveFailed" xml:space="preserve">
+    <value>Asura konnte nicht speichern, was zum erneuten Öffnen Ihrer Tabs nach einem Neustart benötigt wird. Ihre Arbeit ist davon nicht betroffen.</value>
+  </data>
+  <data name="RecoveryUnavailable" xml:space="preserve">
+    <value>Laufzeit-Wiederherstellung ist nicht verfügbar ({code}).</value>
+  </data>
+  <data name="RefreshFailed" xml:space="preserve">
+    <value>Asura konnte den Arbeitsbereich nicht aktualisieren. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="RefreshFailedBecause" xml:space="preserve">
+    <value>Asura konnte den Arbeitsbereich nicht aktualisieren. {reason}</value>
+  </data>
+  <data name="RefreshNotConfirmed" xml:space="preserve">
+    <value>Asura konnte die Aktualisierung des Arbeitsbereichs nicht bestätigen. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="RemovalUpdateFailed" xml:space="preserve">
+    <value>Asura konnte das Fenster nach dem Schließen eines Arbeitsbereichs nicht aktualisieren. Schließen Sie das Fenster und öffnen Sie es erneut.</value>
+  </data>
+  <data name="RenameTabDescription" xml:space="preserve">
+    <value>Dies benennt nur den geöffneten Tab um. Der gespeicherte Bildschirm behält seinen Namen.</value>
+  </data>
+  <data name="RenameTabTitle" xml:space="preserve">
+    <value>Tab umbenennen</value>
+  </data>
+  <data name="RouteFallbackName" xml:space="preserve">
+    <value>Route</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="SaveBeforeCreatingAnother" xml:space="preserve">
+    <value>Speichern oder verwerfen Sie die aktuellen Änderungen am Arbeitsbereich, bevor Sie einen weiteren Arbeitsbereich erstellen.</value>
+  </data>
+  <data name="SaveBeforeEditingAnother" xml:space="preserve">
+    <value>Speichern oder verwerfen Sie die aktuellen Änderungen am Arbeitsbereich, bevor Sie einen anderen Arbeitsbereich bearbeiten.</value>
+  </data>
+  <data name="SaveCanceledDraftOpen" xml:space="preserve">
+    <value>Das Speichern wurde abgebrochen. Der Entwurf bleibt geöffnet.</value>
+  </data>
+  <data name="SaveErrorCanceled" xml:space="preserve">
+    <value>Speichern abgebrochen</value>
+  </data>
+  <data name="SaveErrorFailed" xml:space="preserve">
+    <value>Speichern fehlgeschlagen</value>
+  </data>
+  <data name="SaveErrorMissingDependency" xml:space="preserve">
+    <value>Fehlende Abhängigkeit</value>
+  </data>
+  <data name="SaveErrorRevisionConflict" xml:space="preserve">
+    <value>Revisionskonflikt</value>
+  </data>
+  <data name="SaveErrorStorageFailure" xml:space="preserve">
+    <value>Speicherfehler</value>
+  </data>
+  <data name="SaveErrorStorageUnavailable" xml:space="preserve">
+    <value>Speicher nicht verfügbar</value>
+  </data>
+  <data name="SavedScreenUndoWrongKind" xml:space="preserve">
+    <value>Nur ein gespeicherter Bildschirm kann mit dem Rückgängigmachen für gespeicherte Bildschirme gelöscht werden.</value>
+  </data>
+  <data name="ScreenChangedBeforeDelete" xml:space="preserve">
+    <value>Dieser gespeicherte Bildschirm wurde geändert, bevor er gelöscht werden konnte.</value>
+  </data>
+  <data name="ScreenEditorAgentPolicyHeading" xml:space="preserve">
+    <value>Agentenrichtlinie</value>
+  </data>
+  <data name="ScreenEditorBrowserAddress" xml:space="preserve">
+    <value>Geben Sie eine vollständige HTTP- oder HTTPS-URL ein oder lassen Sie dieses Feld für about:blank leer.</value>
+  </data>
+  <data name="ScreenEditorBrowserAddresses" xml:space="preserve">
+    <value>Geben Sie jede Browser-Startadresse als vollständige HTTP- oder HTTPS-URL ein, z. B. https://example.com.</value>
+  </data>
+  <data name="ScreenEditorBrowserAddressesAccessibleName" xml:space="preserve">
+    <value>Geben Sie jede Browser-Startadresse als vollständige HTTP- oder HTTPS-URL ein</value>
+  </data>
+  <data name="ScreenEditorCancelAccessibleName" xml:space="preserve">
+    <value>Bearbeitung des gespeicherten Bildschirms abbrechen</value>
+  </data>
+  <data name="ScreenEditorCompactionModelAccessibleName" xml:space="preserve">
+    <value>Modell für die Konversationskomprimierung des gespeicherten Bildschirms</value>
+  </data>
+  <data name="ScreenEditorConnectionAccessibleName" xml:space="preserve">
+    <value>Verbindung für {panel}</value>
+  </data>
+  <data name="ScreenEditorCreateButton" xml:space="preserve">
+    <value>Ansicht erstellen</value>
+  </data>
+  <data name="ScreenEditorDeliveryFailureAccessibleName" xml:space="preserve">
+    <value>Bei Zustellungsfehler für {panel}</value>
+  </data>
+  <data name="ScreenEditorDescriptionAccessibleName" xml:space="preserve">
+    <value>Beschreibung des gespeicherten Bildschirms</value>
+  </data>
+  <data name="ScreenEditorDiscardDetail" xml:space="preserve">
+    <value>Der ungespeicherte Name, die Beschreibung, die Panel-Zuweisungen und die Starteinstellungen gehen verloren.</value>
+  </data>
+  <data name="ScreenEditorDiscardTitle" xml:space="preserve">
+    <value>Änderungen am gespeicherten Bildschirm verwerfen?</value>
+  </data>
+  <data name="ScreenEditorDuplicateAccessibleName" xml:space="preserve">
+    <value>Gespeicherten Bildschirm duplizieren</value>
+  </data>
+  <data name="ScreenEditorEditTitle" xml:space="preserve">
+    <value>Gespeicherten Bildschirm bearbeiten</value>
+  </data>
+  <data name="ScreenEditorFileProviderAccessibleName" xml:space="preserve">
+    <value>Dateianbieter für {panel}</value>
+  </data>
+  <data name="ScreenEditorFooterHint" xml:space="preserve">
+    <value>Änderungen werden beim nächsten Öffnen der Ansicht wirksam. Bereits geöffnete Tabs ändern sich nicht.</value>
+  </data>
+  <data name="ScreenEditorLayoutAccessibleName" xml:space="preserve">
+    <value>Layout für gespeicherten Bildschirm</value>
+  </data>
+  <data name="ScreenEditorLayoutUnavailable" xml:space="preserve">
+    <value>Das vorherige Layout ist nicht verfügbar. Wählen Sie vor dem Speichern ein verfügbares Layout aus.</value>
+  </data>
+  <data name="ScreenEditorLayoutUnavailableAccessibleName" xml:space="preserve">
+    <value>Das Layout des gespeicherten Bildschirms ist nicht verfügbar</value>
+  </data>
+  <data name="ScreenEditorLiveStructure" xml:space="preserve">
+    <value>Live-Struktur</value>
+  </data>
+  <data name="ScreenEditorMissingDefinitions" xml:space="preserve">
+    <value>{count, plural, one {Wählen Sie vor dem Speichern einen Ersatz für das, was in # Panel fehlt.} other {Wählen Sie vor dem Speichern einen Ersatz für das, was in # Panels fehlt.}}</value>
+  </data>
+  <data name="ScreenEditorMissingDefinitionsAccessibleName" xml:space="preserve">
+    <value>{count, plural, one {Wählen Sie einen Ersatz für das, was in # Panel fehlt} other {Wählen Sie einen Ersatz für das, was in # Panels fehlt}}</value>
+  </data>
+  <data name="ScreenEditorNameAccessibleName" xml:space="preserve">
+    <value>Name des gespeicherten Bildschirms</value>
+  </data>
+  <data name="ScreenEditorNewTitle" xml:space="preserve">
+    <value>Neuer gespeicherter Bildschirm</value>
+  </data>
+  <data name="ScreenEditorOverridePolicy" xml:space="preserve">
+    <value>Agentenrichtlinie für diesen gespeicherten Bildschirm überschreiben</value>
+  </data>
+  <data name="ScreenEditorOverridePolicyAccessibleName" xml:space="preserve">
+    <value>KI-Agentenrichtlinie für diesen gespeicherten Bildschirm überschreiben</value>
+  </data>
+  <data name="ScreenEditorPanelTitleAccessibleName" xml:space="preserve">
+    <value>Titel für {panel}</value>
+  </data>
+  <data name="ScreenEditorPanelTitleLabel" xml:space="preserve">
+    <value>Paneltitel</value>
+  </data>
+  <data name="ScreenEditorPanelTypeAccessibleName" xml:space="preserve">
+    <value>Paneltyp für {panel}</value>
+  </data>
+  <data name="ScreenEditorPanelTypeLabel" xml:space="preserve">
+    <value>Paneltyp</value>
+  </data>
+  <data name="ScreenEditorPanelsHeading" xml:space="preserve">
+    <value>Panels &amp; Verbindungen</value>
+  </data>
+  <data name="ScreenEditorPolicyModelAccessibleName" xml:space="preserve">
+    <value>Modell der Agentenrichtlinie für gespeicherten Bildschirm</value>
+  </data>
+  <data name="ScreenEditorPolicyModelLabel" xml:space="preserve">
+    <value>Richtlinienmodell</value>
+  </data>
+  <data name="ScreenEditorPolicyNote" xml:space="preserve">
+    <value>„Aus“, „Nachfragen“ und „Automatisch“ werden mit dieser Ansicht gespeichert. „Vollzugriff“ kann über den Agenten geändert werden.</value>
+  </data>
+  <data name="ScreenEditorProviderProfileAccessibleName" xml:space="preserve">
+    <value>Anbieterprofil für die Agent-Richtlinie des gespeicherten Bildschirms</value>
+  </data>
+  <data name="ScreenEditorSaveButton" xml:space="preserve">
+    <value>Ansicht speichern</value>
+  </data>
+  <data name="ScreenEditorSaveRefused" xml:space="preserve">
+    <value>Asura konnte die Ansicht nicht speichern. Überprüfen Sie das Layout und die Panels und speichern Sie erneut.</value>
+  </data>
+  <data name="ScreenEditorSavedLayoutLabel" xml:space="preserve">
+    <value>Gespeichertes Layout</value>
+  </data>
+  <data name="ScreenEditorStartupCommandsAccessibleName" xml:space="preserve">
+    <value>Startbefehle für {panel}</value>
+  </data>
+  <data name="ScreenEditorStartupLocationAccessibleName" xml:space="preserve">
+    <value>Startort für {panel}</value>
+  </data>
+  <data name="ScreenEditorStartupLocationWatermark" xml:space="preserve">
+    <value>Arbeitsverzeichnis, URL oder Anbieterpfad</value>
+  </data>
+  <data name="ScreenEditorStatusAccessibleName" xml:space="preserve">
+    <value>Editorstatus des gespeicherten Bildschirms: {status}</value>
+  </data>
+  <data name="ScreenEditorSubtitle" xml:space="preserve">
+    <value>Wählen Sie ein Layout und richten Sie anschließend jedes Panel ein.</value>
+  </data>
+  <data name="ScreenEditorSystemPromptAccessibleName" xml:space="preserve">
+    <value>System-Prompt des Agenten des gespeicherten Bildschirms</value>
+  </data>
+  <data name="ScreenEditorSystemPromptLabel" xml:space="preserve">
+    <value>Abweichender System-Prompt</value>
+  </data>
+  <data name="ScreenEditorSystemPromptWatermark" xml:space="preserve">
+    <value>Leer lassen, um Arbeitsbereichs- oder globale Anweisungen zu übernehmen.</value>
+  </data>
+  <data name="ScreenEditorTitleModelAccessibleName" xml:space="preserve">
+    <value>Modell für den Unterhaltungstitel des gespeicherten Bildschirms</value>
+  </data>
+  <data name="ScreenGone" xml:space="preserve">
+    <value>Dieser gespeicherte Bildschirm ist nicht mehr verfügbar. Wählen Sie einen anderen Bildschirm.</value>
+  </data>
+  <data name="ScreenGoneFromSettings" xml:space="preserve">
+    <value>Dieser gespeicherte Bildschirm existiert nicht mehr.</value>
+  </data>
+  <data name="ScreenInvalidAgentPolicy" xml:space="preserve">
+    <value>Wählen Sie einen verfügbaren KI-Anbieter und geben Sie ein Modell für den Agenten der Ansicht ein, oder deaktivieren Sie den Agenten.</value>
+  </data>
+  <data name="ScreenInvalidBrowserAddress" xml:space="preserve">
+    <value>Geben Sie für jedes Browser-Panel eine vollständige HTTP- oder HTTPS-Startadresse ein, oder lassen Sie die Adresse leer.</value>
+  </data>
+  <data name="ScreenLayoutRequired" xml:space="preserve">
+    <value>Wählen Sie vor dem Speichern ein verfügbares Layout.</value>
+  </data>
+  <data name="ScreenNameRequired" xml:space="preserve">
+    <value>Geben Sie einen Namen für die Ansicht ein.</value>
+  </data>
+  <data name="ScreenNeedsLayout" xml:space="preserve">
+    <value>Erstellen Sie ein Layout, bevor Sie einen gespeicherten Bildschirm anlegen.</value>
+  </data>
+  <data name="ScreenSaveFailed" xml:space="preserve">
+    <value>Asura konnte die Ansicht nicht speichern. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="ScreenUndoCanceled" xml:space="preserve">
+    <value>Das Wiederherstellen von „{name}“ wurde abgebrochen. Versuchen Sie es erneut oder verwerfen Sie diese Rückgängigmachung.</value>
+  </data>
+  <data name="ScreenUndoDeleted" xml:space="preserve">
+    <value>„{name}“ wurde gelöscht. Laufende Instanzen wurden nicht geändert. Über „Rückgängig“ wird dieser gespeicherte Bildschirm wiederhergestellt.</value>
+  </data>
+  <data name="ScreenUndoDismissed" xml:space="preserve">
+    <value>Rückgängigmachen des Löschens der gespeicherten Ansicht verworfen.</value>
+  </data>
+  <data name="ScreenUndoFailed" xml:space="preserve">
+    <value>Asura konnte „{name}“ nicht wiederherstellen. Versuchen Sie es erneut oder verwerfen Sie diese Rückgängigmachung.</value>
+  </data>
+  <data name="ScreenUndoInProgress" xml:space="preserve">
+    <value>Der gespeicherte Bildschirm wird bereits wiederhergestellt.</value>
+  </data>
+  <data name="ScreenUndoNothing" xml:space="preserve">
+    <value>Es gibt keinen gelöschten Bildschirm zum Wiederherstellen. Das Löschen eines gespeicherten Bildschirms ändert bereits geöffnete Tabs nicht.</value>
+  </data>
+  <data name="ScreenUndoRestored" xml:space="preserve">
+    <value>„{name}“ wiederhergestellt.</value>
+  </data>
+  <data name="ScreenUndoRestoring" xml:space="preserve">
+    <value>„{name}“ wird wiederhergestellt…</value>
+  </data>
+  <data name="ScreenUndoUnavailable" xml:space="preserve">
+    <value>Es liegt kein Löschen einer gespeicherten Ansicht zum Rückgängigmachen vor.</value>
+  </data>
+  <data name="ScreenValidationAgentPolicy" xml:space="preserve">
+    <value>Die Agent-Richtlinie eines gespeicherten Bildschirms muss gültig sein. YOLO gilt nur für den aktuellen Lauf und kann nicht gespeichert werden.</value>
+  </data>
+  <data name="ScreenValidationConnectionEmpty" xml:space="preserve">
+    <value>Die Verbindungsreferenz eines Panels darf nicht leer sein.</value>
+  </data>
+  <data name="ScreenValidationDeliveryPolicyKind" xml:space="preserve">
+    <value>Nur Terminal-Panels unterstützen eine vom Standard abweichende Richtlinie bei fehlgeschlagener Startbefehlsübermittlung.</value>
+  </data>
+  <data name="ScreenValidationFileProviderEmpty" xml:space="preserve">
+    <value>Die Dateianbieter-Profilreferenz eines Panels darf nicht leer sein.</value>
+  </data>
+  <data name="ScreenValidationFileProviderKind" xml:space="preserve">
+    <value>Nur Dateien-Panels können ein Dateianbieter-Profil binden.</value>
+  </data>
+  <data name="ScreenValidationIdRequired" xml:space="preserve">
+    <value>Eine Ansichts-ID ist erforderlich.</value>
+  </data>
+  <data name="ScreenValidationKubernetesTarget" xml:space="preserve">
+    <value>Nur Kubernetes-Panels können ein Kubernetes-Ziel binden und erfordern ein gültiges Ziel ohne Shell-Verbindung.</value>
+  </data>
+  <data name="ScreenValidationLayoutMismatch" xml:space="preserve">
+    <value>Das angegebene Layout stimmt nicht mit der Layout-ID der Ansicht überein.</value>
+  </data>
+  <data name="ScreenValidationLayoutRequired" xml:space="preserve">
+    <value>Eine Ansicht erfordert eine Layout-Referenz.</value>
+  </data>
+  <data name="ScreenValidationNameRequired" xml:space="preserve">
+    <value>Ein Ansichtsname ist erforderlich.</value>
+  </data>
+  <data name="ScreenValidationPanelIdentity" xml:space="preserve">
+    <value>Ein Ansichtspanel erfordert sowohl eine Panel-ID als auch eine Layout-Slot-ID.</value>
+  </data>
+  <data name="ScreenValidationPanelIdsUnique" xml:space="preserve">
+    <value>Panel-IDs einer Ansicht müssen vorhanden und eindeutig sein.</value>
+  </data>
+  <data name="ScreenValidationPanelKindUnknown" xml:space="preserve">
+    <value>Ein Paneltyp der Ansicht wird nicht erkannt.</value>
+  </data>
+  <data name="ScreenValidationSchemaVersion" xml:space="preserve">
+    <value>Die Schemaversion einer Ansicht muss mindestens eins betragen.</value>
+  </data>
+  <data name="ScreenValidationSlotMappedOnce" xml:space="preserve">
+    <value>Jeder Layout-Slot darf nur genau einem Ansichtspanel zugeordnet sein.</value>
+  </data>
+  <data name="ScreenValidationSlotNotInLayout" xml:space="preserve">
+    <value>Ein Panel verwendet einen Slot, der im ausgewählten Layout nicht vorhanden ist.</value>
+  </data>
+  <data name="ScreenValidationSlotUnmapped" xml:space="preserve">
+    <value>Jedem Layout-Slot muss ein Ansichtspanel zugeordnet sein.</value>
+  </data>
+  <data name="ScreenValidationStartupCommandsEmpty" xml:space="preserve">
+    <value>Startbefehle eines Panels dürfen nicht leer sein.</value>
+  </data>
+  <data name="ScreenValidationStartupCommandsKind" xml:space="preserve">
+    <value>Nur Terminal-Panels unterstützen Startbefehle.</value>
+  </data>
+  <data name="ScreenValidationStartupLocationKind" xml:space="preserve">
+    <value>Dieser Paneltyp unterstützt keinen Startort.</value>
+  </data>
+  <data name="ScreenValidationStartupRequired" xml:space="preserve">
+    <value>Ein Ansichtspanel erfordert ein Startverhalten.</value>
+  </data>
+  <data name="ScreenValidationTagsUnique" xml:space="preserve">
+    <value>Ansichts-Tags dürfen nicht leer sein und müssen eindeutig sein.</value>
+  </data>
+  <data name="SelectedLayoutGone" xml:space="preserve">
+    <value>Das ausgewählte Layout ist nicht mehr verfügbar.</value>
+  </data>
+  <data name="SettingsLinkAccessibleName" xml:space="preserve">
+    <value>Einstellungen für „{section}“ von „{name}“ öffnen</value>
+  </data>
+  <data name="SharedConnectionsSummary" xml:space="preserve">
+    <value>{count, plural, =0 {Es sind noch keine Verbindungen freigegeben.} one {# Verbindung wird von allen Arbeitsbereichen gemeinsam genutzt, einschließlich diesem.} other {# Verbindungen werden von allen Arbeitsbereichen gemeinsam genutzt, einschließlich diesem.}}</value>
+  </data>
+  <data name="ShowProblemIn" xml:space="preserve">
+    <value>In „{section}“ anzeigen</value>
+  </data>
+  <data name="StartupCommandAuditUnavailable" xml:space="preserve">
+    <value>Startbefehl-Audit nicht verfügbar</value>
+  </data>
+  <data name="StartupCommandsNotConfirmed" xml:space="preserve">
+    <value>Startbefehle nicht bestätigt</value>
+  </data>
+  <data name="StartupCommandsRetrying" xml:space="preserve">
+    <value>{message} Es wird erneut versucht, solange diese Sitzung aktiv bleibt.</value>
+  </data>
+  <data name="StartupCommandsStopped" xml:space="preserve">
+    <value>{message} Die gespeicherten Startbefehle werden nicht automatisch erneut versucht. Das Terminal bleibt geöffnet.</value>
+  </data>
+  <data name="TabMovedBetweenWorkspaces" xml:space="preserve">
+    <value>Tab „{tab}“ von „{source}“ nach „{destination}“ verschoben.</value>
+  </data>
+  <data name="TabMovedToNewWindow" xml:space="preserve">
+    <value>Tab „{tab}“ von „{source}“ in ein neues Fenster verschoben.</value>
+  </data>
+  <data name="TabStayedWorkspacesChanged" xml:space="preserve">
+    <value>Die Arbeitsbereiche haben sich während des Verschiebens geändert, daher blieb der Tab an seinem bisherigen Ort. Versuchen Sie erneut, ihn zu verschieben.</value>
+  </data>
+  <data name="TabTransferWorkspacesChanged" xml:space="preserve">
+    <value>Die Arbeitsbereiche haben sich geändert, bevor die Tab-Übertragung beginnen konnte.</value>
+  </data>
+  <data name="TabWindowWorkspaceChanged" xml:space="preserve">
+    <value>Der Arbeitsbereich hat sich geändert, bevor der Tab in das neue Fenster verschoben werden konnte.</value>
+  </data>
+  <data name="TerminalContinuityAutomaticOption" xml:space="preserve">
+    <value>tmux mit Screen als Fallback</value>
+  </data>
+  <data name="TerminalContinuityDescription" xml:space="preserve">
+    <value>Wählen Sie, ob SSH-Terminals in diesem Arbeitsbereich von der App verwaltetes tmux mit GNU Screen als Fallback verwenden.</value>
+  </data>
+  <data name="TerminalContinuityDescriptionDefaultAutomatic" xml:space="preserve">
+    <value>Wählen Sie, ob SSH-Terminals in diesem Arbeitsbereich von der App verwaltetes tmux mit GNU Screen als Fallback verwenden. Die App-Vorgabe ist tmux mit Screen als Fallback.</value>
+  </data>
+  <data name="TerminalContinuityDescriptionDefaultOff" xml:space="preserve">
+    <value>Wählen Sie, ob SSH-Terminals in diesem Arbeitsbereich von der App verwaltetes tmux mit GNU Screen als Fallback verwenden. Die App-Vorgabe ist „Aus“.</value>
+  </data>
+  <data name="TerminalContinuityOffOption" xml:space="preserve">
+    <value>Für diesen Arbeitsbereich aus</value>
+  </data>
+  <data name="TerminalNeedsConnection" xml:space="preserve">
+    <value>Erstellen Sie eine Verbindung, bevor Sie ein Terminal öffnen.</value>
+  </data>
+  <data name="TooManyPanels" xml:space="preserve">
+    <value>{count, plural, one {Ein Arbeitsbereich darf höchstens # Panel enthalten.} other {Ein Arbeitsbereich darf höchstens # Panels enthalten.}}</value>
+  </data>
+  <data name="TooManySharedFolders" xml:space="preserve">
+    <value>Ein Arbeitsbereich darf nicht mehr als {count, plural, one {# freigegebenen Ordner} other {# freigegebene Ordner}} haben. Entfernen Sie einen und fügen Sie diesen dann hinzu.</value>
+  </data>
+  <data name="TransferIsolationMismatch" xml:space="preserve">
+    <value>Geöffnete Tabs und Panels können nicht zwischen unterschiedlich isolierten Arbeitsbereichen verschoben werden. Öffnen Sie das Element erneut im anderen Arbeitsbereich.</value>
+  </data>
+  <data name="UntitledLayoutName" xml:space="preserve">
+    <value>Unbenanntes Layout</value>
+  </data>
+  <data name="UntitledWorkspaceName" xml:space="preserve">
+    <value>Unbenannter Arbeitsbereich</value>
+  </data>
+  <data name="ViewAddPanel" xml:space="preserve">
+    <value>Panel hinzufügen</value>
+  </data>
+  <data name="ViewAgentAnnouncements" xml:space="preserve">
+    <value>Ankündigungen des KI-Agenten</value>
+  </data>
+  <data name="ViewCancelTransferAccessibleName" xml:space="preserve">
+    <value>Übertragung abbrechen</value>
+  </data>
+  <data name="ViewCancelTransferTooltip" xml:space="preserve">
+    <value>Übertragung abbrechen</value>
+  </data>
+  <data name="ViewCloseTransfers" xml:space="preserve">
+    <value>Übertragungs-Manager schließen</value>
+  </data>
+  <data name="ViewLockAsura" xml:space="preserve">
+    <value>Asura sperren</value>
+  </data>
+  <data name="ViewNewWorkspaceAccessibleName" xml:space="preserve">
+    <value>Neuen Arbeitsbereich erstellen</value>
+  </data>
+  <data name="ViewNewWorkspaceTooltip" xml:space="preserve">
+    <value>Neuer Arbeitsbereich…</value>
+  </data>
+  <data name="ViewNoWorkspace" xml:space="preserve">
+    <value>Öffnen Sie einen Arbeitsbereich über den Launcher.</value>
+  </data>
+  <data name="ViewOpenLauncher" xml:space="preserve">
+    <value>Launcher öffnen</value>
+  </data>
+  <data name="ViewOpenTransfers" xml:space="preserve">
+    <value>Übertragungs-Manager öffnen</value>
+  </data>
+  <data name="ViewRetryTransferAccessibleName" xml:space="preserve">
+    <value>Übertragung erneut versuchen</value>
+  </data>
+  <data name="ViewRetryTransferTooltip" xml:space="preserve">
+    <value>Übertragung erneut versuchen</value>
+  </data>
+  <data name="ViewTabOrderStatusAccessibleName" xml:space="preserve">
+    <value>Tab-Reihenfolgestatus · {status}</value>
+  </data>
+  <data name="ViewToggleAgentPanel" xml:space="preserve">
+    <value>Agenten-Panel ein- oder ausblenden</value>
+  </data>
+  <data name="ViewTransferStatusAccessibleName" xml:space="preserve">
+    <value>Übertragungsstatus des Arbeitsbereichs · {status}</value>
+  </data>
+  <data name="ViewTransfersDescription" xml:space="preserve">
+    <value>Übertragungen laufen als Stream über diesen Computer zwischen Dateianbietern.</value>
+  </data>
+  <data name="ViewTransfersHeading" xml:space="preserve">
+    <value>Dateiübertragungen</value>
+  </data>
+  <data name="ViewTransfersName" xml:space="preserve">
+    <value>Dateiübertragungs-Manager</value>
+  </data>
+  <data name="ViewWorkspacesTooltip" xml:space="preserve">
+    <value>Arbeitsbereiche</value>
+  </data>
+  <data name="WindowClosingCannotOpen" xml:space="preserve">
+    <value>Dieses Fenster wird geschlossen, daher kann der Arbeitsbereich hier nicht geöffnet werden. Öffnen Sie ihn in einem anderen Fenster.</value>
+  </data>
+  <data name="WorkspaceGone" xml:space="preserve">
+    <value>Dieser Arbeitsbereich existiert nicht mehr.</value>
+  </data>
+  <data name="WorkspaceValid" xml:space="preserve">
+    <value>Arbeitsbereich ist gültig.</value>
+  </data>
+  <data name="WorkspaceValidationAgentIsolation" xml:space="preserve">
+    <value>Der KI-Agent kann die Arbeitsbereichsisolierung nur verwenden, wenn der Arbeitsbereich isoliert ist.</value>
+  </data>
+  <data name="WorkspaceValidationAgentPolicy" xml:space="preserve">
+    <value>Die gespeicherte Agent-Richtlinie eines Arbeitsbereichs muss gültig sein. YOLO gilt nur für den aktuellen Lauf und kann nicht gespeichert werden.</value>
+  </data>
+  <data name="WorkspaceValidationConnectionEntry" xml:space="preserve">
+    <value>Ein Verbindungseintrag des Arbeitsbereichs erfordert eine Verbindungs-ID.</value>
+  </data>
+  <data name="WorkspaceValidationEntryIdsUnique" xml:space="preserve">
+    <value>Eintrags-IDs des Arbeitsbereichs müssen vorhanden und eindeutig sein.</value>
+  </data>
+  <data name="WorkspaceValidationIconIdentifier" xml:space="preserve">
+    <value>Ein Arbeitsbereichssymbol muss ein semantischer Bezeichner in Kleinbuchstaben sein.</value>
+  </data>
+  <data name="WorkspaceValidationIdRequired" xml:space="preserve">
+    <value>Eine Arbeitsbereichs-ID ist erforderlich.</value>
+  </data>
+  <data name="WorkspaceValidationIsolationImage" xml:space="preserve">
+    <value>Das Isolierungs-Image des Arbeitsbereichs muss eine gültige OCI-Image-Referenz ohne Leer- oder Steuerzeichen sein.</value>
+  </data>
+  <data name="WorkspaceValidationMountCount" xml:space="preserve">
+    <value>Ein Arbeitsbereich darf höchstens {count, plural, one {# Host-Mount} other {# Host-Mounts}} haben.</value>
+  </data>
+  <data name="WorkspaceValidationMountGuestPath" xml:space="preserve">
+    <value>Jeder Host-Mount benötigt einen absoluten Gastpfad außerhalb der Systemordner des Gasts.</value>
+  </data>
+  <data name="WorkspaceValidationMountGuestPathDuplicate" xml:space="preserve">
+    <value>Mehr als ein Host-Mount verwendet den Gastpfad „{path}“.</value>
+  </data>
+  <data name="WorkspaceValidationMountHostPath" xml:space="preserve">
+    <value>Jeder Host-Mount benötigt einen absoluten Hostpfad.</value>
+  </data>
+  <data name="WorkspaceValidationNameRequired" xml:space="preserve">
+    <value>Ein Arbeitsbereichsname ist erforderlich.</value>
+  </data>
+  <data name="WorkspaceValidationSchemaVersion" xml:space="preserve">
+    <value>Die Schemaversion eines Arbeitsbereichs muss mindestens eins betragen.</value>
+  </data>
+  <data name="WorkspaceValidationScreenEntry" xml:space="preserve">
+    <value>Ein Ansichtseintrag des Arbeitsbereichs erfordert eine Ansichts-ID.</value>
+  </data>
+  <data name="WorkspaceValidationTabIdsUnique" xml:space="preserve">
+    <value>Panel- und Slot-IDs von Tabs, die nur zu diesem Arbeitsbereich gehören, müssen eindeutig sein.</value>
+  </data>
+  <data name="WorkspaceValidationTabIncomplete" xml:space="preserve">
+    <value>Ein arbeitsbereichsspezifischer Tab erfordert einen Namen, ein Layout und mindestens ein Panel.</value>
+  </data>
+  <data name="WorkspacesMenuAgentWorking" xml:space="preserve">
+    <value>Agent arbeitet</value>
+  </data>
+  <data name="WorkspacesMenuTerminate" xml:space="preserve">
+    <value>Arbeitsbereich beenden</value>
+  </data>
+  <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
+    <value>{name} beenden…</value>
+  </data>
+</root>

@@ -1,0 +1,3154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AbortOperationConfirm" xml:space="preserve">
+    <value>Hủy thao tác</value>
+  </data>
+  <data name="AbortOperationDetail" xml:space="preserve">
+    <value>Git sẽ khôi phục trạng thái trước thao tác này. Các chỉnh sửa khi giải quyết xung đột có thể bị mất.</value>
+  </data>
+  <data name="AbortOperationHeading" xml:space="preserve">
+    <value>{kind, select, Merge {Hủy merge?} Rebase {Hủy rebase?} CherryPick {Hủy cherry-pick?} Revert {Hủy revert?} Bisect {Hủy bisect?} other {Hủy thao tác?}}</value>
+  </data>
+  <data name="ActivityFailureOutcome" xml:space="preserve">
+    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+  </data>
+  <data name="ActivityLogEmpty" xml:space="preserve">
+    <value>Chưa có thao tác nào trong bảng này.</value>
+  </data>
+  <data name="ActivityLogTitle" xml:space="preserve">
+    <value>Hoạt động Git</value>
+  </data>
+  <data name="ActivityRefreshed" xml:space="preserve">
+    <value>Đã làm mới trạng thái kho lưu trữ.</value>
+  </data>
+  <data name="ActivitySucceeded" xml:space="preserve">
+    <value>Thành công</value>
+  </data>
+  <data name="AddRemoteAction" xml:space="preserve">
+    <value>Thêm remote</value>
+  </data>
+  <data name="AddRemoteTitle" xml:space="preserve">
+    <value>Thêm remote</value>
+  </data>
+  <data name="AddWorktreeAction" xml:space="preserve">
+    <value>Thêm worktree</value>
+  </data>
+  <data name="AddWorktreeDetail" xml:space="preserve">
+    <value>Git sẽ tạo một worktree liên kết tại đường dẫn này và check out phiên bản bắt đầu tại đó.</value>
+  </data>
+  <data name="AddWorktreeTitle" xml:space="preserve">
+    <value>Thêm worktree</value>
+  </data>
+  <data name="AuthorEmailField" xml:space="preserve">
+    <value>Email tác giả</value>
+  </data>
+  <data name="AuthorNameField" xml:space="preserve">
+    <value>Tên tác giả</value>
+  </data>
+  <data name="BaseRevisionField" xml:space="preserve">
+    <value>Phiên bản gốc</value>
+  </data>
+  <data name="BisectBadRevisionField" xml:space="preserve">
+    <value>Phiên bản đã biết bị lỗi</value>
+  </data>
+  <data name="BisectCandidate" xml:space="preserve">
+    <value>Ứng viên bisect: {sha}</value>
+  </data>
+  <data name="BisectFirstBad" xml:space="preserve">
+    <value>Bisect đã tìm thấy commit lỗi đầu tiên: {sha}</value>
+  </data>
+  <data name="BisectGoodRevisionField" xml:space="preserve">
+    <value>Phiên bản đã biết hoạt động tốt</value>
+  </data>
+  <data name="BranchNameField" xml:space="preserve">
+    <value>Tên nhánh</value>
+  </data>
+  <data name="ChangeAccessibleSummary" xml:space="preserve">
+    <value>{kind, select, Modified {Đã sửa đổi {path}} Added {Đã thêm {path}} Deleted {Đã xóa {path}} Renamed {Đã đổi tên {path}} Copied {Đã sao chép {path}} TypeChanged {Đã đổi loại {path}} Untracked {Chưa theo dõi {path}} Conflicted {Bị xung đột {path}} other {Đã thay đổi {path}}}</value>
+  </data>
+  <data name="ChangeCount" xml:space="preserve">
+    <value>{count, plural, =0 {Không có thay đổi} other {# thay đổi}}</value>
+  </data>
+  <data name="ChangeKindAdded" xml:space="preserve">
+    <value>Đã thêm</value>
+  </data>
+  <data name="ChangeKindChanged" xml:space="preserve">
+    <value>Đã thay đổi</value>
+  </data>
+  <data name="ChangeKindConflicted" xml:space="preserve">
+    <value>Bị xung đột</value>
+  </data>
+  <data name="ChangeKindCopied" xml:space="preserve">
+    <value>Đã sao chép</value>
+  </data>
+  <data name="ChangeKindDeleted" xml:space="preserve">
+    <value>Đã xóa</value>
+  </data>
+  <data name="ChangeKindModified" xml:space="preserve">
+    <value>Đã sửa đổi</value>
+  </data>
+  <data name="ChangeKindRenamed" xml:space="preserve">
+    <value>Đã đổi tên</value>
+  </data>
+  <data name="ChangeKindTypeChanged" xml:space="preserve">
+    <value>Đã đổi loại</value>
+  </data>
+  <data name="ChangeKindUntracked" xml:space="preserve">
+    <value>Chưa theo dõi</value>
+  </data>
+  <data name="ChangeOriginDetail" xml:space="preserve">
+    <value>từ {path}</value>
+  </data>
+  <data name="CheckoutWorktreeAction" xml:space="preserve">
+    <value>Tạo worktree</value>
+  </data>
+  <data name="CheckoutWorktreeDescription" xml:space="preserve">
+    <value>“{branch}” được check out vào một worktree liên kết mới tại đường dẫn này.</value>
+  </data>
+  <data name="CheckoutWorktreeTitle" xml:space="preserve">
+    <value>Check out thành worktree</value>
+  </data>
+  <data name="ClientAuthenticationFailed" xml:space="preserve">
+    <value>Git không thể hoàn tất thao tác cần xác thực. Hãy kiểm tra thông tin đăng nhập và quyền truy cập kho lưu trữ.</value>
+  </data>
+  <data name="ClientCanceled" xml:space="preserve">
+    <value>Thao tác đã bị hủy.</value>
+  </data>
+  <data name="ClientComparisonCommitInvalid" xml:space="preserve">
+    <value>Git đã trả về một commit so sánh không hợp lệ.</value>
+  </data>
+  <data name="ClientConflictChanged" xml:space="preserve">
+    <value>Xung đột đã thay đổi sau khi trình giải quyết được mở. Hãy mở lại trước khi lưu kết quả giải quyết.</value>
+  </data>
+  <data name="ClientConflictResolved" xml:space="preserve">
+    <value>Tệp này không còn xung đột chưa được giải quyết.</value>
+  </data>
+  <data name="ClientConflictTooLarge" xml:space="preserve">
+    <value>Bản giải quyết này vượt quá giới hạn nội dung có thể chỉnh sửa 1 MiB. Hãy dùng công cụ merge bên ngoài.</value>
+  </data>
+  <data name="ClientConflictUnreadable" xml:space="preserve">
+    <value>Không thể đọc các mục index bị xung đột.</value>
+  </data>
+  <data name="ClientConnectionFailed" xml:space="preserve">
+    <value>Kết nối thất bại.</value>
+  </data>
+  <data name="ClientCredentialsNotSaved" xml:space="preserve">
+    <value>Thao tác Git đã thành công, nhưng không thể lưu thông tin đăng nhập.</value>
+  </data>
+  <data name="ClientExitCode" xml:space="preserve">
+    <value>Git đã thoát với mã {code}.</value>
+  </data>
+  <data name="ClientFlowFinishPending" xml:space="preserve">
+    <value>Một thao tác hoàn tất Git Flow khác đang chờ xử lý trong worktree này. Hãy tiếp tục thao tác đó hoặc hủy bỏ kế hoạch hoàn tất trước.</value>
+  </data>
+  <data name="ClientFlowFinishStopped" xml:space="preserve">
+    <value>Thao tác hoàn tất Git Flow đã dừng sau {count, plural, other {# bước đã hoàn thành}}. Hãy tiếp tục lại sau khi khắc phục sự cố. {reason}</value>
+  </data>
+  <data name="ClientFlowPlanInvalid" xml:space="preserve">
+    <value>Kế hoạch hoàn tất Git Flow đã lưu không hợp lệ.</value>
+  </data>
+  <data name="ClientFlowPlanUnreadable" xml:space="preserve">
+    <value>Không thể đọc kế hoạch hoàn tất Git Flow đã lưu.</value>
+  </data>
+  <data name="ClientFlowRequestInvalid" xml:space="preserve">
+    <value>Yêu cầu hoàn tất Git Flow đã lưu không hợp lệ.</value>
+  </data>
+  <data name="ClientFlowResolveFirst" xml:space="preserve">
+    <value>Hãy giải quyết và tiếp tục hoặc hủy thao tác Git hiện tại trước khi tiếp tục hoàn tất Git Flow này.</value>
+  </data>
+  <data name="ClientFlowSourceInvalid" xml:space="preserve">
+    <value>Commit nguồn Git Flow đã lưu không hợp lệ.</value>
+  </data>
+  <data name="ClientFlowSourceMoved" xml:space="preserve">
+    <value>Nhánh nguồn Git Flow đã di chuyển sau khi bắt đầu hoàn tất. Nhánh đã được giữ nguyên.</value>
+  </data>
+  <data name="ClientFlowStopped" xml:space="preserve">
+    <value>Git Flow đã dừng sau {count, plural, other {# bước đã hoàn thành}}. {reason}</value>
+  </data>
+  <data name="ClientFlowTagMoved" xml:space="preserve">
+    <value>Thẻ phiên bản đã trỏ đến một commit khác. Thẻ đã được giữ nguyên.</value>
+  </data>
+  <data name="ClientFlowTargetInvalid" xml:space="preserve">
+    <value>Commit đích Git Flow đã lưu không hợp lệ.</value>
+  </data>
+  <data name="ClientFlowTargetMoved" xml:space="preserve">
+    <value>Nhánh đích Git Flow đã di chuyển bên ngoài lượt merge đang chờ. Hãy hủy bỏ kế hoạch hoàn tất và xem lại một kế hoạch mới trước khi tiếp tục.</value>
+  </data>
+  <data name="ClientFlowTopicBranchSame" xml:space="preserve">
+    <value>Nhánh chủ đề Git Flow phải khác với nhánh chính và nhánh phát triển.</value>
+  </data>
+  <data name="ClientFlowVersionTargetInvalid" xml:space="preserve">
+    <value>Phiên bản đích Git Flow đã lưu không hợp lệ.</value>
+  </data>
+  <data name="ClientFolderUnavailable" xml:space="preserve">
+    <value>Không thể mở thư mục đó trên kết nối này.</value>
+  </data>
+  <data name="ClientFolderUnreadable" xml:space="preserve">
+    <value>Asura không thể đọc thư mục đó. Hãy thử lại.</value>
+  </data>
+  <data name="ClientForcePushNeedsBranch" xml:space="preserve">
+    <value>Chọn nhánh đích để đẩy bắt buộc.</value>
+  </data>
+  <data name="ClientForcePushNeedsReview" xml:space="preserve">
+    <value>Thao tác đẩy bắt buộc cần có nhánh đích và commit remote đã được kiểm tra. Hãy làm mới và xem xét nhánh đích trước.</value>
+  </data>
+  <data name="ClientHostingAccountNotSaved" xml:space="preserve">
+    <value>Đăng nhập thành công, nhưng không thể lưu tài khoản.</value>
+  </data>
+  <data name="ClientHostingAccountUnavailable" xml:space="preserve">
+    <value>Tài khoản này không khả dụng trong không gian làm việc này.</value>
+  </data>
+  <data name="ClientHostingAccountsUnreadable" xml:space="preserve">
+    <value>Asura không thể đọc các tài khoản lưu trữ của bạn từ {store}. Hãy kiểm tra xem kho đã được mở khóa chưa rồi thử lại.</value>
+  </data>
+  <data name="ClientHostingApiAddress" xml:space="preserve">
+    <value>Sử dụng URL gốc API HTTPS không chứa thông tin đăng nhập, chuỗi truy vấn hoặc phân đoạn.</value>
+  </data>
+  <data name="ClientHostingCloneMismatch" xml:space="preserve">
+    <value>Địa chỉ clone không thuộc về tài khoản lưu trữ đã chọn.</value>
+  </data>
+  <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
+    <value>Thông tin đăng nhập tài khoản đã lưu không hợp lệ.</value>
+  </data>
+  <data name="ClientHostingHttpStatus" xml:space="preserve">
+    <value>Nhà cung cấp lưu trữ đã trả về HTTP {status}.</value>
+  </data>
+  <data name="ClientHostingListUnreadable" xml:space="preserve">
+    <value>Không thể đọc danh sách kho lưu trữ từ dịch vụ lưu trữ. Hãy kiểm tra kết nối và địa chỉ API.</value>
+  </data>
+  <data name="ClientHostingRemoveFailed" xml:space="preserve">
+    <value>Không thể xóa thông tin đăng nhập của dịch vụ lưu trữ.</value>
+  </data>
+  <data name="ClientHostingResponseTooLarge" xml:space="preserve">
+    <value>Phản hồi từ nhà cung cấp vượt quá giới hạn của trình duyệt kho lưu trữ.</value>
+  </data>
+  <data name="ClientHostingSignInCanceled" xml:space="preserve">
+    <value>Đã hủy đăng nhập vào dịch vụ lưu trữ.</value>
+  </data>
+  <data name="ClientHostingSignInFailed" xml:space="preserve">
+    <value>Đăng nhập vào dịch vụ lưu trữ thất bại.</value>
+  </data>
+  <data name="ClientHostingTokenRejected" xml:space="preserve">
+    <value>Nhà cung cấp lưu trữ đã từ chối token này. Hãy kiểm tra quyền đọc kho lưu trữ của token.</value>
+  </data>
+  <data name="ClientHostingUnavailable" xml:space="preserve">
+    <value>Quyền truy cập dịch vụ lưu trữ không khả dụng trên kết nối này.</value>
+  </data>
+  <data name="ClientIdentityPartlySaved" xml:space="preserve">
+    <value>Không thể lưu {setting}; các trường trước đó có thể đã được lưu. {reason}</value>
+  </data>
+  <data name="ClientIdentityRequired" xml:space="preserve">
+    <value>Tên và email là bắt buộc.</value>
+  </data>
+  <data name="ClientImageIndex" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="ClientImageTooLarge" xml:space="preserve">
+    <value>Hình ảnh vượt quá giới hạn xem trước 16 MiB.</value>
+  </data>
+  <data name="ClientImageWorkingTree" xml:space="preserve">
+    <value>Cây làm việc</value>
+  </data>
+  <data name="ClientLfsForceReviewedOnly" xml:space="preserve">
+    <value>Tùy chọn bắt buộc chỉ áp dụng khi mở khóa một khóa đã được xem xét.</value>
+  </data>
+  <data name="ClientLfsLockChanged" xml:space="preserve">
+    <value>Khóa đã xem xét đã thay đổi. Hãy làm mới danh sách khóa trước khi mở khóa.</value>
+  </data>
+  <data name="ClientLfsLockOwned" xml:space="preserve">
+    <value>Khóa này thuộc về {owner}. Hãy xem xét mở khóa bắt buộc để gỡ bỏ.</value>
+  </data>
+  <data name="ClientLfsLocksInvalid" xml:space="preserve">
+    <value>Git LFS đã trả về danh sách khóa không hợp lệ.</value>
+  </data>
+  <data name="ClientLfsNoRemote" xml:space="preserve">
+    <value>Chưa cấu hình remote Git nào cho LFS. Hãy thêm một remote trước khi tải đối tượng hoặc quản lý khóa.</value>
+  </data>
+  <data name="ClientLfsRemoteAmbiguous" xml:space="preserve">
+    <value>Remote LFS không rõ ràng. Hãy chọn một remote hoặc cấu hình remote.lfsdefault.</value>
+  </data>
+  <data name="ClientLfsRemoteGone" xml:space="preserve">
+    <value>Remote LFS đã chọn không còn tồn tại.</value>
+  </data>
+  <data name="ClientLfsReviewLock" xml:space="preserve">
+    <value>Hãy chọn và xem xét khóa hiện tại trước khi mở khóa.</value>
+  </data>
+  <data name="ClientLfsStatusInvalid" xml:space="preserve">
+    <value>Git LFS đã trả về danh sách trạng thái không hợp lệ.</value>
+  </data>
+  <data name="ClientLfsUnknownOwner" xml:space="preserve">
+    <value>Chủ sở hữu không xác định</value>
+  </data>
+  <data name="ClientNotSigned" xml:space="preserve">
+    <value>Chưa ký</value>
+  </data>
+  <data name="ClientOperationChanged" xml:space="preserve">
+    <value>Thao tác Git đã thay đổi. Hãy làm mới trước khi tiếp tục.</value>
+  </data>
+  <data name="ClientOperationUnreadable" xml:space="preserve">
+    <value>Không thể đọc trạng thái thao tác Git.</value>
+  </data>
+  <data name="ClientOutputTooLarge" xml:space="preserve">
+    <value>Git tạo ra nhiều đầu ra hơn mức bảng điều khiển có thể đọc.</value>
+  </data>
+  <data name="ClientOutputUnreadable" xml:space="preserve">
+    <value>Git trả về đầu ra mà Asura không thể đọc được. Hãy làm mới rồi thử lại.</value>
+  </data>
+  <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
+    <value>Bảng Git hỗ trợ kết nối cục bộ và SSH.</value>
+  </data>
+  <data name="ClientPatchDiffChanged" xml:space="preserve">
+    <value>Bản diff đã thay đổi hoặc không thể áp dụng từng phần. Hãy làm mới và chọn lại các dòng.</value>
+  </data>
+  <data name="ClientPatchNeedsCanonicalDiff" xml:space="preserve">
+    <value>Các thao tác từng phần yêu cầu bản diff làm việc chuẩn. Hãy hiển thị thay đổi khoảng trắng trước.</value>
+  </data>
+  <data name="ClientPatchTooLarge" xml:space="preserve">
+    <value>Bản vá đã chọn vượt quá giới hạn đầu vào 1 MiB. Hãy dùng thao tác cho toàn bộ tệp đối với thay đổi này.</value>
+  </data>
+  <data name="ClientPatchWrongSide" xml:space="preserve">
+    <value>Thao tác này không áp dụng cho phía đã chọn của bản diff.</value>
+  </data>
+  <data name="ClientRebaseHeadChanged" xml:space="preserve">
+    <value>HEAD đã thay đổi sau khi kế hoạch rebase được mở. Hãy mở lại kế hoạch trước khi áp dụng.</value>
+  </data>
+  <data name="ClientRebaseRangeChanged" xml:space="preserve">
+    <value>Phạm vi rebase đã thay đổi sau khi kế hoạch được mở. Hãy mở lại kế hoạch trước khi áp dụng.</value>
+  </data>
+  <data name="ClientReflogMalformed" xml:space="preserve">
+    <value>Mục reflog sai định dạng.</value>
+  </data>
+  <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
+    <value>Kho lưu trữ Git yêu cầu kết nối cục bộ hoặc SSH.</value>
+  </data>
+  <data name="ClientSignInCanceled" xml:space="preserve">
+    <value>Đã hủy đăng nhập Git.</value>
+  </data>
+  <data name="ClientSignatureExpired" xml:space="preserve">
+    <value>Chữ ký đã hết hạn</value>
+  </data>
+  <data name="ClientSignatureInvalid" xml:space="preserve">
+    <value>Chữ ký không hợp lệ</value>
+  </data>
+  <data name="ClientSignatureUnavailable" xml:space="preserve">
+    <value>Trạng thái chữ ký không khả dụng</value>
+  </data>
+  <data name="ClientSignatureUntrusted" xml:space="preserve">
+    <value>Chữ ký hợp lệ; chưa rõ độ tin cậy của khóa</value>
+  </data>
+  <data name="ClientSignatureUnverified" xml:space="preserve">
+    <value>Không thể xác minh chữ ký</value>
+  </data>
+  <data name="ClientSignatureValid" xml:space="preserve">
+    <value>Chữ ký hợp lệ</value>
+  </data>
+  <data name="ClientSigningKeyExpired" xml:space="preserve">
+    <value>Khóa ký đã hết hạn</value>
+  </data>
+  <data name="ClientSigningKeyRevoked" xml:space="preserve">
+    <value>Khóa ký đã bị thu hồi</value>
+  </data>
+  <data name="ClientSubmoduleGone" xml:space="preserve">
+    <value>Đường dẫn đã chọn không còn là một submodule được ghi nhận.</value>
+  </data>
+  <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
+    <value>Git đã trả về một mục index submodule không hợp lệ.</value>
+  </data>
+  <data name="ClientSubmoduleIndexTooLarge" xml:space="preserve">
+    <value>Index submodule đã vượt quá giới hạn đầu ra.</value>
+  </data>
+  <data name="ClientSubmoduleNotInitialized" xml:space="preserve">
+    <value>Hãy khởi tạo submodule trước khi mở hoặc so sánh các phiên bản của nó.</value>
+  </data>
+  <data name="ClientSubmoduleReplaced" xml:space="preserve">
+    <value>Thư mục submodule đã bị thay thế hoặc là một liên kết tượng trưng. Hãy làm mới trước khi mở.</value>
+  </data>
+  <data name="ClientTaskAuthenticated" xml:space="preserve">
+    <value>Git đã hoàn tất thao tác được xác thực.</value>
+  </data>
+  <data name="ClientTaskOneIgnorePattern" xml:space="preserve">
+    <value>Nhập một mẫu bỏ qua.</value>
+  </data>
+  <data name="ClientTaskPastePatch" xml:space="preserve">
+    <value>Hãy dán một bản vá trước.</value>
+  </data>
+  <data name="ClientTaskPatchTooLarge" xml:space="preserve">
+    <value>Bản vá này vượt quá giới hạn đầu vào 1 MiB.</value>
+  </data>
+  <data name="ClientTaskStatusTiming" xml:space="preserve">
+    <value>Thời gian đọc trạng thái: {milliseconds} ms</value>
+  </data>
+  <data name="ClientTimedOut" xml:space="preserve">
+    <value>Git đã không phản hồi kịp thời.</value>
+  </data>
+  <data name="ClientTreeEntryMalformed" xml:space="preserve">
+    <value>Mục cây sai định dạng.</value>
+  </data>
+  <data name="ClientUnavailable" xml:space="preserve">
+    <value>Không thể khởi chạy Git trên kết nối này.</value>
+  </data>
+  <data name="CloneAction" xml:space="preserve">
+    <value>Clone</value>
+  </data>
+  <data name="CloneChooseFolderTitle" xml:space="preserve">
+    <value>Chọn thư mục để clone</value>
+  </data>
+  <data name="CloneDestinationField" xml:space="preserve">
+    <value>Đường dẫn đích</value>
+  </data>
+  <data name="CloneDestinationNotEmpty" xml:space="preserve">
+    <value>Thư mục này không trống. Hãy chọn một thư mục trống hoặc tên thư mục mới.</value>
+  </data>
+  <data name="CloneDestinationNotEmptyUseFolder" xml:space="preserve">
+    <value>Thư mục này không trống. Để clone vào một thư mục mới bên trong, hãy dùng {path}.</value>
+  </data>
+  <data name="CloneFormTitle" xml:space="preserve">
+    <value>Clone kho lưu trữ</value>
+  </data>
+  <data name="CloneProtocolField" xml:space="preserve">
+    <value>Giao thức</value>
+  </data>
+  <data name="CommitAccessibleSummary" xml:space="preserve">
+    <value>{subject} bởi {author}, {date}, {sha}</value>
+  </data>
+  <data name="CommitCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {không có commit nào} other {# commit}}</value>
+  </data>
+  <data name="CommitNoSubject" xml:space="preserve">
+    <value>(không có tiêu đề)</value>
+  </data>
+  <data name="CommitSpellingTitle" xml:space="preserve">
+    <value>Chính tả commit</value>
+  </data>
+  <data name="CommitSubjectGuide" xml:space="preserve">
+    <value>{length}/{guide} ký tự · chỉ mang tính tham khảo</value>
+  </data>
+  <data name="CompareAction" xml:space="preserve">
+    <value>So sánh</value>
+  </data>
+  <data name="CompareFormDetail" xml:space="preserve">
+    <value>Chế độ xem thay đổi sẽ hiển thị đích so với gốc.</value>
+  </data>
+  <data name="CompareFormTitle" xml:space="preserve">
+    <value>So sánh phiên bản</value>
+  </data>
+  <data name="ComparisonLabel" xml:space="preserve">
+    <value>Đang so sánh {baseRevision} → {target}</value>
+  </data>
+  <data name="ComparisonLocalChanges" xml:space="preserve">
+    <value>thay đổi cục bộ</value>
+  </data>
+  <data name="ConflictAcceptCurrentDeletionButton" xml:space="preserve">
+    <value>Chấp nhận xóa ở bản hiện tại</value>
+  </data>
+  <data name="ConflictAcceptIncomingDeletionButton" xml:space="preserve">
+    <value>Chấp nhận xóa ở bản đến</value>
+  </data>
+  <data name="ConflictBaseIdentity" xml:space="preserve">
+    <value>Đối tượng tệp tổ tiên chung, stage 1: {fileObject}</value>
+  </data>
+  <data name="ConflictBaseMissing" xml:space="preserve">
+    <value>Tệp này không tồn tại trong tổ tiên chung.</value>
+  </data>
+  <data name="ConflictBaseName" xml:space="preserve">
+    <value>Gốc</value>
+  </data>
+  <data name="ConflictBaseSegment" xml:space="preserve">
+    <value>Gốc</value>
+  </data>
+  <data name="ConflictBaseTab" xml:space="preserve">
+    <value>Gốc</value>
+  </data>
+  <data name="ConflictBinaryPath" xml:space="preserve">
+    <value>{path} · tệp nhị phân; giữ lại một phiên bản hoặc xóa đi</value>
+  </data>
+  <data name="ConflictCombineCurrentAndIncomingButton" xml:space="preserve">
+    <value>Kết hợp bản hiện tại và bản đến</value>
+  </data>
+  <data name="ConflictCombineTooltip" xml:space="preserve">
+    <value>Thay thế kết quả bằng phiên bản hiện tại theo sau là phiên bản đến</value>
+  </data>
+  <data name="ConflictCommonAncestorFileObjectName" xml:space="preserve">
+    <value>Đối tượng tệp tổ tiên chung</value>
+  </data>
+  <data name="ConflictCommonAncestorName" xml:space="preserve">
+    <value>Tổ tiên chung</value>
+  </data>
+  <data name="ConflictConflictVersionName" xml:space="preserve">
+    <value>Phiên bản xung đột</value>
+  </data>
+  <data name="ConflictCurrentDeleted" xml:space="preserve">
+    <value>Tệp này đã bị xóa trong phiên bản hiện tại.</value>
+  </data>
+  <data name="ConflictCurrentIdentity" xml:space="preserve">
+    <value>Phiên bản: {revision}
+Đối tượng tệp, stage 2: {fileObject}</value>
+  </data>
+  <data name="ConflictCurrentName" xml:space="preserve">
+    <value>Hiện tại</value>
+  </data>
+  <data name="ConflictCurrentRebaseTip" xml:space="preserve">
+    <value>Nhánh mà “{branch}” đang được rebase lên</value>
+  </data>
+  <data name="ConflictCurrentRebaseTipNoBranch" xml:space="preserve">
+    <value>Nhánh mà nhánh đang check out được rebase lên</value>
+  </data>
+  <data name="ConflictCurrentRevisionAndFileObjectName" xml:space="preserve">
+    <value>Phiên bản và đối tượng tệp hiện tại</value>
+  </data>
+  <data name="ConflictCurrentSegment" xml:space="preserve">
+    <value>Hiện tại</value>
+  </data>
+  <data name="ConflictCurrentTab" xml:space="preserve">
+    <value>Hiện tại</value>
+  </data>
+  <data name="ConflictCurrentTip" xml:space="preserve">
+    <value>Phiên bản trên “{branch}”</value>
+  </data>
+  <data name="ConflictCurrentTipNoBranch" xml:space="preserve">
+    <value>Phiên bản trên nhánh đang check out</value>
+  </data>
+  <data name="ConflictCurrentVersionName" xml:space="preserve">
+    <value>Phiên bản hiện tại</value>
+  </data>
+  <data name="ConflictDeleteConfirm" xml:space="preserve">
+    <value>Xóa tệp</value>
+  </data>
+  <data name="ConflictDeleteDetail" xml:space="preserve">
+    <value>Tệp sẽ bị xóa khỏi cây làm việc và thao tác xóa này được đánh dấu là cách giải quyết.</value>
+  </data>
+  <data name="ConflictDeleteFileButton" xml:space="preserve">
+    <value>Xóa tệp…</value>
+  </data>
+  <data name="ConflictDeleteHeading" xml:space="preserve">
+    <value>Xóa “{name}”?</value>
+  </data>
+  <data name="ConflictDeleteNotice" xml:space="preserve">
+    <value>Cả hai phiên bản vẫn được giữ trong lịch sử kho lưu trữ.</value>
+  </data>
+  <data name="ConflictIncomingDeleted" xml:space="preserve">
+    <value>Tệp này đã bị xóa trong phiên bản đến.</value>
+  </data>
+  <data name="ConflictIncomingIdentity" xml:space="preserve">
+    <value>Phiên bản: {revision}
+Đối tượng tệp, stage 3: {fileObject}</value>
+  </data>
+  <data name="ConflictIncomingName" xml:space="preserve">
+    <value>Bản đến</value>
+  </data>
+  <data name="ConflictIncomingRebaseTip" xml:space="preserve">
+    <value>Commit đang được áp dụng lại</value>
+  </data>
+  <data name="ConflictIncomingRevisionAndFileObjectName" xml:space="preserve">
+    <value>Phiên bản và đối tượng tệp đến</value>
+  </data>
+  <data name="ConflictIncomingSegment" xml:space="preserve">
+    <value>Bản đến</value>
+  </data>
+  <data name="ConflictIncomingTab" xml:space="preserve">
+    <value>Bản đến</value>
+  </data>
+  <data name="ConflictIncomingTip" xml:space="preserve">
+    <value>Phiên bản từ phía kia của xung đột</value>
+  </data>
+  <data name="ConflictIncomingVersionName" xml:space="preserve">
+    <value>Phiên bản đến</value>
+  </data>
+  <data name="ConflictKeepCurrentButton" xml:space="preserve">
+    <value>Giữ bản hiện tại</value>
+  </data>
+  <data name="ConflictKeepIncomingButton" xml:space="preserve">
+    <value>Giữ bản đến</value>
+  </data>
+  <data name="ConflictNoIncomingCommit" xml:space="preserve">
+    <value>không gắn với commit đến đã biết nào</value>
+  </data>
+  <data name="ConflictNotAvailable" xml:space="preserve">
+    <value>không khả dụng</value>
+  </data>
+  <data name="ConflictObjectAbsent" xml:space="preserve">
+    <value>không có</value>
+  </data>
+  <data name="ConflictResolveConflictTitle" xml:space="preserve">
+    <value>Giải quyết xung đột</value>
+  </data>
+  <data name="ConflictResolvedFileContentName" xml:space="preserve">
+    <value>Nội dung tệp đã giải quyết</value>
+  </data>
+  <data name="ConflictResultName" xml:space="preserve">
+    <value>Kết quả</value>
+  </data>
+  <data name="ConflictResultSegment" xml:space="preserve">
+    <value>Kết quả</value>
+  </data>
+  <data name="ConflictResultTab" xml:space="preserve">
+    <value>Kết quả</value>
+  </data>
+  <data name="ConflictSaveAndMarkResolvedButton" xml:space="preserve">
+    <value>Lưu và đánh dấu đã giải quyết</value>
+  </data>
+  <data name="ConflictTheFileAsItWasWhereTooltip" xml:space="preserve">
+    <value>Tệp tại thời điểm hai nhánh tách ra</value>
+  </data>
+  <data name="CreateBranchAction" xml:space="preserve">
+    <value>Tạo nhánh</value>
+  </data>
+  <data name="CreateBranchFormDetail" xml:space="preserve">
+    <value>Tạo một nhánh tại phiên bản đã chọn, có thể tùy chọn check out.</value>
+  </data>
+  <data name="CreateBranchFormTitle" xml:space="preserve">
+    <value>Tạo nhánh tại phiên bản</value>
+  </data>
+  <data name="CreateRepositoryConnectionDetail" xml:space="preserve">
+    <value>Kết nối: {name}</value>
+  </data>
+  <data name="CredentialGitPasswordOrAccessTokenName" xml:space="preserve">
+    <value>Mật khẩu hoặc access token Git</value>
+  </data>
+  <data name="CredentialGitUsernameName" xml:space="preserve">
+    <value>Tên người dùng Git</value>
+  </data>
+  <data name="CredentialPasswordEmpty" xml:space="preserve">
+    <value>Nhập mật khẩu hoặc token.</value>
+  </data>
+  <data name="CredentialPasswordLineBreak" xml:space="preserve">
+    <value>Nhập mật khẩu hoặc token không chứa dấu xuống dòng.</value>
+  </data>
+  <data name="CredentialPasswordOrAccessTokenLabel" xml:space="preserve">
+    <value>Mật khẩu hoặc access token</value>
+  </data>
+  <data name="CredentialRejectedSubtitle" xml:space="preserve">
+    <value>Thông tin đăng nhập đã lưu cho {host} không hoạt động. Hãy nhập tên người dùng và mật khẩu hoặc access token để thử lại.</value>
+  </data>
+  <data name="CredentialSignInButton" xml:space="preserve">
+    <value>Đăng nhập</value>
+  </data>
+  <data name="CredentialSignInToGitTitle" xml:space="preserve">
+    <value>Đăng nhập vào Git</value>
+  </data>
+  <data name="CredentialSubtitle" xml:space="preserve">
+    <value>Nhập tên người dùng và mật khẩu hoặc personal access token của bạn cho {host} để tiếp tục.</value>
+  </data>
+  <data name="CredentialUsernameEmpty" xml:space="preserve">
+    <value>Nhập tên người dùng.</value>
+  </data>
+  <data name="CredentialUsernameLineBreak" xml:space="preserve">
+    <value>Nhập tên người dùng không chứa dấu xuống dòng.</value>
+  </data>
+  <data name="CurrentRevisionField" xml:space="preserve">
+    <value>Phiên bản hiện tại</value>
+  </data>
+  <data name="CustomCommandArgumentsField" xml:space="preserve">
+    <value>Tham số, mỗi tham số một dòng</value>
+  </data>
+  <data name="CustomCommandDeleteAction" xml:space="preserve">
+    <value>Xóa lệnh</value>
+  </data>
+  <data name="CustomCommandDeleteChoice" xml:space="preserve">
+    <value>Xóa lệnh đã lưu</value>
+  </data>
+  <data name="CustomCommandExecutableField" xml:space="preserve">
+    <value>Tệp thực thi</value>
+  </data>
+  <data name="CustomCommandField" xml:space="preserve">
+    <value>Lệnh</value>
+  </data>
+  <data name="CustomCommandFormDetail" xml:space="preserve">
+    <value>Kết nối: {name}. Kho lưu trữ: {path}. Mỗi tham số nằm trên một dòng riêng. Phần giữ chỗ: '{repository}', '{path}', '{revision}'. Chạy trực tiếp trong thư mục kho lưu trữ. Hãy kiểm tra kỹ trước khi chạy.</value>
+  </data>
+  <data name="CustomCommandFormTitle" xml:space="preserve">
+    <value>Chạy lệnh kho lưu trữ</value>
+  </data>
+  <data name="CustomCommandNewChoice" xml:space="preserve">
+    <value>Lệnh mới</value>
+  </data>
+  <data name="CustomCommandOutputTitle" xml:space="preserve">
+    <value>Đầu ra lệnh kho lưu trữ</value>
+  </data>
+  <data name="CustomCommandPickAction" xml:space="preserve">
+    <value>Tiếp tục…</value>
+  </data>
+  <data name="CustomCommandPickDetail" xml:space="preserve">
+    <value>Chọn một lệnh đã lưu hoặc cấu hình lệnh mới.</value>
+  </data>
+  <data name="CustomCommandPickTitle" xml:space="preserve">
+    <value>Lệnh kho lưu trữ</value>
+  </data>
+  <data name="CustomCommandRunAction" xml:space="preserve">
+    <value>Chạy</value>
+  </data>
+  <data name="CustomCommandRunChoice" xml:space="preserve">
+    <value>Chạy</value>
+  </data>
+  <data name="CustomCommandSaveAsField" xml:space="preserve">
+    <value>Lưu thành (tùy chọn)</value>
+  </data>
+  <data name="CustomCommandSaveChoice" xml:space="preserve">
+    <value>Lưu mà không chạy</value>
+  </data>
+  <data name="CustomCommandWhenDoneField" xml:space="preserve">
+    <value>Khi hoàn tất</value>
+  </data>
+  <data name="DiffAddedLineSummary" xml:space="preserve">
+    <value>Dòng đã thêm {line}: {text}</value>
+  </data>
+  <data name="DiffBinaryFileDetail" xml:space="preserve">
+    <value>Thay đổi này không có so sánh theo từng dòng.</value>
+  </data>
+  <data name="DiffBinaryFileTitle" xml:space="preserve">
+    <value>Tệp nhị phân</value>
+  </data>
+  <data name="DiffContextLineSummary" xml:space="preserve">
+    <value>Ngữ cảnh, dòng cũ {oldLine}, dòng mới {newLine}: {text}</value>
+  </data>
+  <data name="DiffDiffLinesName" xml:space="preserve">
+    <value>Các dòng diff</value>
+  </data>
+  <data name="DiffDiscardLinesConfirm" xml:space="preserve">
+    <value>Hủy vùng chọn</value>
+  </data>
+  <data name="DiffDiscardLinesDetail" xml:space="preserve">
+    <value>Các chỉnh sửa đã chọn trong “{name}” sẽ trở về nội dung đã stage hoặc commit gần nhất.</value>
+  </data>
+  <data name="DiffDiscardLinesDetailNoName" xml:space="preserve">
+    <value>Các chỉnh sửa đã chọn trong tệp này sẽ trở về nội dung đã stage hoặc commit gần nhất.</value>
+  </data>
+  <data name="DiffDiscardLinesHeading" xml:space="preserve">
+    <value>Hủy các dòng đã chọn?</value>
+  </data>
+  <data name="DiffDiscardLinesNotice" xml:space="preserve">
+    <value>Bạn không thể hoàn tác thao tác này.</value>
+  </data>
+  <data name="DiffDiscardSelectionButton" xml:space="preserve">
+    <value>Hủy vùng chọn…</value>
+  </data>
+  <data name="DiffFindInDiffName" xml:space="preserve">
+    <value>Tìm trong diff</value>
+  </data>
+  <data name="DiffFindInDiffWatermark" xml:space="preserve">
+    <value>Tìm trong diff</value>
+  </data>
+  <data name="DiffHighlightWordChangesMenu" xml:space="preserve">
+    <value>Tô sáng thay đổi theo từ</value>
+  </data>
+  <data name="DiffHowTheComparisonIsDrawnTooltip" xml:space="preserve">
+    <value>Cách hiển thị so sánh</value>
+  </data>
+  <data name="DiffHunkHeaderSummary" xml:space="preserve">
+    <value>Tiêu đề hunk: {text}</value>
+  </data>
+  <data name="DiffHunkSummary" xml:space="preserve">
+    <value>Hunk {number, number}: {text}</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesName" xml:space="preserve">
+    <value>Bỏ qua thay đổi khoảng trắng</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesTooltip" xml:space="preserve">
+    <value>Bỏ qua thay đổi khoảng trắng</value>
+  </data>
+  <data name="DiffNextChangeName" xml:space="preserve">
+    <value>Thay đổi tiếp theo</value>
+  </data>
+  <data name="DiffNextFileName" xml:space="preserve">
+    <value>Tệp tiếp theo</value>
+  </data>
+  <data name="DiffNextMatchName" xml:space="preserve">
+    <value>Kết quả khớp tiếp theo</value>
+  </data>
+  <data name="DiffNoDiffSelectedBody" xml:space="preserve">
+    <value>Chọn một thay đổi để so sánh các phiên bản.</value>
+  </data>
+  <data name="DiffNoDiffSelectedHeading" xml:space="preserve">
+    <value>Chưa chọn diff</value>
+  </data>
+  <data name="DiffPreviousChangeName" xml:space="preserve">
+    <value>Thay đổi trước</value>
+  </data>
+  <data name="DiffPreviousFileName" xml:space="preserve">
+    <value>Tệp trước</value>
+  </data>
+  <data name="DiffPreviousMatchName" xml:space="preserve">
+    <value>Kết quả khớp trước</value>
+  </data>
+  <data name="DiffReadingDiffHeading" xml:space="preserve">
+    <value>Đang đọc diff…</value>
+  </data>
+  <data name="DiffRemovedLineSummary" xml:space="preserve">
+    <value>Dòng đã xóa {line}: {text}</value>
+  </data>
+  <data name="DiffShowInvisibleCharactersMenu" xml:space="preserve">
+    <value>Hiển thị ký tự ẩn</value>
+  </data>
+  <data name="DiffShowWholeFileMenu" xml:space="preserve">
+    <value>Hiển thị toàn bộ tệp</value>
+  </data>
+  <data name="DiffSideAddedNewLine" xml:space="preserve">
+    <value>Dòng mới đã thêm {line}: {text}</value>
+  </data>
+  <data name="DiffSideBySideComparisonName" xml:space="preserve">
+    <value>So sánh song song</value>
+  </data>
+  <data name="DiffSideBySideComparisonTooltip" xml:space="preserve">
+    <value>So sánh song song</value>
+  </data>
+  <data name="DiffSideBySideDiffLinesName" xml:space="preserve">
+    <value>Các dòng diff song song</value>
+  </data>
+  <data name="DiffSideContextNewLine" xml:space="preserve">
+    <value>Ngữ cảnh dòng mới {line}: {text}</value>
+  </data>
+  <data name="DiffSideContextOldLine" xml:space="preserve">
+    <value>Ngữ cảnh dòng cũ {line}: {text}</value>
+  </data>
+  <data name="DiffSideRemovedOldLine" xml:space="preserve">
+    <value>Dòng cũ đã xóa {line}: {text}</value>
+  </data>
+  <data name="DiffStageSelectionButton" xml:space="preserve">
+    <value>Stage vùng chọn</value>
+  </data>
+  <data name="DiffTruncatedChip" xml:space="preserve">
+    <value>Đã rút gọn</value>
+  </data>
+  <data name="DiffUnstageSelectionButton" xml:space="preserve">
+    <value>Bỏ stage vùng chọn</value>
+  </data>
+  <data name="DiffViewLabel" xml:space="preserve">
+    <value>Hiển thị</value>
+  </data>
+  <data name="DiffViewName" xml:space="preserve">
+    <value>Hiển thị</value>
+  </data>
+  <data name="DiffWrapLinesMenu" xml:space="preserve">
+    <value>Ngắt dòng</value>
+  </data>
+  <data name="DiscardChangesButton" xml:space="preserve">
+    <value>{count, plural, other {Hủy thay đổi}}</value>
+  </data>
+  <data name="DiscardChangesDetail" xml:space="preserve">
+    <value>{count, plural, =1 {“{path}” trở về nội dung đã stage hoặc commit gần nhất; tệp chưa theo dõi sẽ bị xóa.} other {“{path}” và {more, number} tệp khác trở về nội dung đã stage hoặc commit gần nhất; các tệp chưa theo dõi sẽ bị xóa.}}</value>
+  </data>
+  <data name="DiscardChangesHeading" xml:space="preserve">
+    <value>{count, plural, other {Hủy # thay đổi?}}</value>
+  </data>
+  <data name="DraftRestoreFailed" xml:space="preserve">
+    <value>Asura không thể khôi phục thông điệp commit bạn đang viết.</value>
+  </data>
+  <data name="DraftSaveFailed" xml:space="preserve">
+    <value>Thông điệp commit của bạn vẫn còn trong bảng này, nhưng Asura không thể lưu bản sao. Hãy commit hoặc sao chép trước khi đóng bảng.</value>
+  </data>
+  <data name="EditRemoteTitle" xml:space="preserve">
+    <value>Chỉnh sửa remote</value>
+  </data>
+  <data name="ExecutableEmpty" xml:space="preserve">
+    <value>Nhập tên lệnh, chẳng hạn như git, hoặc đường dẫn đầy đủ.</value>
+  </data>
+  <data name="ExecutableHyphen" xml:space="preserve">
+    <value>Nhập tên lệnh hoặc đường dẫn. Giá trị không được bắt đầu bằng dấu gạch nối.</value>
+  </data>
+  <data name="ExecutableLineBreak" xml:space="preserve">
+    <value>Nhập tên lệnh hoặc đường dẫn trên một dòng.</value>
+  </data>
+  <data name="FetchPruneOption" xml:space="preserve">
+    <value>Dọn dẹp các nhánh remote đã bị xóa</value>
+  </data>
+  <data name="FileHistoryAction" xml:space="preserve">
+    <value>Hiển thị lịch sử</value>
+  </data>
+  <data name="FileHistoryBinary" xml:space="preserve">
+    <value>Tệp nhị phân. Hãy dùng chế độ so sánh hình ảnh hoặc lưu phiên bản này.</value>
+  </data>
+  <data name="FileHistoryBlameName" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameSegment" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameTab" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryChangesName" xml:space="preserve">
+    <value>Thay đổi</value>
+  </data>
+  <data name="FileHistoryChangesSegment" xml:space="preserve">
+    <value>Thay đổi</value>
+  </data>
+  <data name="FileHistoryChangesTab" xml:space="preserve">
+    <value>Thay đổi</value>
+  </data>
+  <data name="FileHistoryCopyPatchButton" xml:space="preserve">
+    <value>Sao chép bản vá</value>
+  </data>
+  <data name="FileHistoryFileHistoryTitle" xml:space="preserve">
+    <value>Lịch sử tệp</value>
+  </data>
+  <data name="FileHistoryFileName" xml:space="preserve">
+    <value>Tệp</value>
+  </data>
+  <data name="FileHistoryFileRevisionsName" xml:space="preserve">
+    <value>Các phiên bản tệp</value>
+  </data>
+  <data name="FileHistoryFileSegment" xml:space="preserve">
+    <value>Tệp</value>
+  </data>
+  <data name="FileHistoryFileTab" xml:space="preserve">
+    <value>Tệp</value>
+  </data>
+  <data name="FileHistoryFolder" xml:space="preserve">
+    <value>Lịch sử thư mục. Chọn một tệp trong cây Git để xem nội dung đã ghi lại hoặc blame.</value>
+  </data>
+  <data name="FileHistoryFormDetail" xml:space="preserve">
+    <value>Theo dõi một tệp đang được theo dõi qua các lần đổi tên.</value>
+  </data>
+  <data name="FileHistoryFormTitle" xml:space="preserve">
+    <value>Lịch sử tệp</value>
+  </data>
+  <data name="FileHistoryHistoryOfSelectedLinesButton" xml:space="preserve">
+    <value>Lịch sử các dòng đã chọn…</value>
+  </data>
+  <data name="FileHistoryLineAttributionName" xml:space="preserve">
+    <value>Truy vết dòng</value>
+  </data>
+  <data name="FileHistoryLoadMoreRevisionsButton" xml:space="preserve">
+    <value>Tải thêm phiên bản</value>
+  </data>
+  <data name="FileHistoryOpenResponsibleCommitName" xml:space="preserve">
+    <value>Mở commit liên quan</value>
+  </data>
+  <data name="FileHistoryRevisionViewName" xml:space="preserve">
+    <value>Chế độ xem phiên bản</value>
+  </data>
+  <data name="FileHistorySaveRevisionButton" xml:space="preserve">
+    <value>Lưu phiên bản…</value>
+  </data>
+  <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
+    <value>Hiển thị commit trong bảng</value>
+  </data>
+  <data name="FileHistoryStartingRevisionName" xml:space="preserve">
+    <value>Phiên bản bắt đầu lịch sử tệp</value>
+  </data>
+  <data name="FileHistorySubtitle" xml:space="preserve">
+    <value>Theo dõi các phiên bản, so sánh thay đổi và truy vết các dòng về commit của chúng.</value>
+  </data>
+  <data name="FilePathField" xml:space="preserve">
+    <value>Đường dẫn tệp</value>
+  </data>
+  <data name="FirstLineField" xml:space="preserve">
+    <value>Dòng đầu tiên</value>
+  </data>
+  <data name="FolderPickerChooseButton" xml:space="preserve">
+    <value>Chọn</value>
+  </data>
+  <data name="FolderSummaryCollapsed" xml:space="preserve">
+    <value>Thư mục {path}, đã thu gọn</value>
+  </data>
+  <data name="FolderSummaryExpanded" xml:space="preserve">
+    <value>Thư mục {path}, đã mở rộng</value>
+  </data>
+  <data name="ForcePushConfirm" xml:space="preserve">
+    <value>Đẩy bắt buộc</value>
+  </data>
+  <data name="ForcePushDetail" xml:space="preserve">
+    <value>{source} sẽ thay thế nhánh remote. Các commit trên remote không có trong đó sẽ bị loại khỏi nhánh.</value>
+  </data>
+  <data name="ForcePushEllipsisAction" xml:space="preserve">
+    <value>Đẩy bắt buộc…</value>
+  </data>
+  <data name="ForcePushExpectedNotice" xml:space="preserve">
+    <value>Phiên bản remote dự kiến: {sha}. Git sẽ từ chối lượt đẩy nếu phiên bản đó thay đổi.</value>
+  </data>
+  <data name="ForcePushHeading" xml:space="preserve">
+    <value>Đẩy bắt buộc lên “{remote}/{branch}”?</value>
+  </data>
+  <data name="ForcePushNeedsDestination" xml:space="preserve">
+    <value>Đẩy bắt buộc có kiểm tra (force with lease) cần một nhánh đích để bạn có thể xem xét phiên bản remote dự kiến.</value>
+  </data>
+  <data name="ForcePushNewBranchNotice" xml:space="preserve">
+    <value>Nhánh này chưa tồn tại trên remote. Git sẽ từ chối lượt đẩy nếu nhánh xuất hiện trước thời điểm đó.</value>
+  </data>
+  <data name="GitFlowActionContinue" xml:space="preserve">
+    <value>Tiếp tục</value>
+  </data>
+  <data name="GitFlowActionDiscardFinish" xml:space="preserve">
+    <value>Hủy bỏ hoàn tất</value>
+  </data>
+  <data name="GitFlowActionFinish" xml:space="preserve">
+    <value>Hoàn tất</value>
+  </data>
+  <data name="GitFlowActionHeading" xml:space="preserve">
+    <value>{action, select, Initialize {Khởi tạo {topic}?} Start {Bắt đầu {topic}?} Finish {Hoàn tất {topic}?} Publish {Xuất bản {topic}?} CancelFinish {Hủy bỏ hoàn tất cho {topic}?} other {Tiếp tục {topic}?}}</value>
+  </data>
+  <data name="GitFlowActionInitialize" xml:space="preserve">
+    <value>Khởi tạo</value>
+  </data>
+  <data name="GitFlowActionPublish" xml:space="preserve">
+    <value>Xuất bản</value>
+  </data>
+  <data name="GitFlowActionStart" xml:space="preserve">
+    <value>Bắt đầu</value>
+  </data>
+  <data name="GitFlowBranchKindField" xml:space="preserve">
+    <value>Loại nhánh</value>
+  </data>
+  <data name="GitFlowCompletedSteps" xml:space="preserve">
+    <value>{total, plural, other {Đã hoàn thành {completed, number} trên # bước.}}</value>
+  </data>
+  <data name="GitFlowDevelopBranchField" xml:space="preserve">
+    <value>Nhánh phát triển</value>
+  </data>
+  <data name="GitFlowDiscardPendingHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Hủy bỏ lượt hoàn tất đang chờ của nhánh feature “{name}”?} Release {Hủy bỏ lượt hoàn tất đang chờ của nhánh release “{name}”?} Hotfix {Hủy bỏ lượt hoàn tất đang chờ của nhánh hotfix “{name}”?} other {Hủy bỏ lượt hoàn tất đang chờ của nhánh “{name}”?}}</value>
+  </data>
+  <data name="GitFlowDiscardPendingNotice" xml:space="preserve">
+    <value>Thao tác này sẽ hủy bỏ kế hoạch hoàn tất đã lưu. Các lượt merge và thẻ đã hoàn thành vẫn được giữ nguyên. Hãy hủy riêng mọi thao tác Git đang chạy.</value>
+  </data>
+  <data name="GitFlowDiscardPlanConfirm" xml:space="preserve">
+    <value>Hủy bỏ kế hoạch</value>
+  </data>
+  <data name="GitFlowFeaturePrefixField" xml:space="preserve">
+    <value>Tiền tố feature</value>
+  </data>
+  <data name="GitFlowFormDetail" xml:space="preserve">
+    <value>Hoàn tất sẽ merge các nhánh feature vào develop. Hoàn tất release hoặc hotfix cũng sẽ merge vào main và tạo một thẻ phiên bản. Mỗi bước sẽ dừng nếu gặp lỗi; hãy giải quyết xung đột trước khi tiếp tục.</value>
+  </data>
+  <data name="GitFlowFormTitle" xml:space="preserve">
+    <value>{action, select, Initialize {Git Flow · Khởi tạo} Start {Git Flow · Bắt đầu} Finish {Git Flow · Hoàn tất} Publish {Git Flow · Xuất bản} CancelFinish {Git Flow · Hủy bỏ hoàn tất} other {Git Flow · Tiếp tục}}</value>
+  </data>
+  <data name="GitFlowHotfixPrefixField" xml:space="preserve">
+    <value>Tiền tố hotfix</value>
+  </data>
+  <data name="GitFlowKindFeature" xml:space="preserve">
+    <value>Feature</value>
+  </data>
+  <data name="GitFlowKindHotfix" xml:space="preserve">
+    <value>Hotfix</value>
+  </data>
+  <data name="GitFlowKindRelease" xml:space="preserve">
+    <value>Release</value>
+  </data>
+  <data name="GitFlowMainBranchField" xml:space="preserve">
+    <value>Nhánh chính</value>
+  </data>
+  <data name="GitFlowNameField" xml:space="preserve">
+    <value>Tên / phiên bản</value>
+  </data>
+  <data name="GitFlowPendingLabel" xml:space="preserve">
+    <value>{kind, select, Feature {Hoàn tất Git Flow · Feature {name} · đã xong {completed}/{total} bước} Release {Hoàn tất Git Flow · Release {name} · đã xong {completed}/{total} bước} Hotfix {Hoàn tất Git Flow · Hotfix {name} · đã xong {completed}/{total} bước} other {Hoàn tất Git Flow · {identifier} {name} · đã xong {completed}/{total} bước}}</value>
+  </data>
+  <data name="GitFlowPendingReadFailed" xml:space="preserve">
+    <value>Không thể đọc thao tác hoàn tất Git Flow</value>
+  </data>
+  <data name="GitFlowPreviewNotice" xml:space="preserve">
+    <value>Kho lưu trữ: {path}
+Git Flow sẽ dừng nếu gặp lỗi. Hãy giải quyết và tiếp tục lượt merge đang hoạt động trước khi tiếp tục kế hoạch đã lưu này.</value>
+  </data>
+  <data name="GitFlowReleasePrefixField" xml:space="preserve">
+    <value>Tiền tố release</value>
+  </data>
+  <data name="GitFlowRemoteField" xml:space="preserve">
+    <value>Remote xuất bản</value>
+  </data>
+  <data name="GitFlowResumeFinishConfirm" xml:space="preserve">
+    <value>Tiếp tục hoàn tất</value>
+  </data>
+  <data name="GitFlowResumeHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Tiếp tục hoàn tất nhánh feature “{name}”?} Release {Tiếp tục hoàn tất nhánh release “{name}”?} Hotfix {Tiếp tục hoàn tất nhánh hotfix “{name}”?} other {Tiếp tục hoàn tất nhánh “{name}”?}}</value>
+  </data>
+  <data name="GitFlowReviewAction" xml:space="preserve">
+    <value>Xem lại các bước…</value>
+  </data>
+  <data name="GitFlowReviewedSource" xml:space="preserve">
+    <value>Nguồn đã kiểm tra: {revision}</value>
+  </data>
+  <data name="GitFlowStepCheckOut" xml:space="preserve">
+    <value>Check out {branch}</value>
+  </data>
+  <data name="GitFlowStepCompleted" xml:space="preserve">
+    <value>Đã hoàn thành · {step}</value>
+  </data>
+  <data name="GitFlowStepConfigure" xml:space="preserve">
+    <value>Cấu hình Git Flow: nhánh chính {main}, nhánh phát triển {develop}</value>
+  </data>
+  <data name="GitFlowStepCreateDevelop" xml:space="preserve">
+    <value>Tạo {develop} từ {main} nếu chưa tồn tại</value>
+  </data>
+  <data name="GitFlowStepCreateTopic" xml:space="preserve">
+    <value>Tạo và check out {topic} từ {start}</value>
+  </data>
+  <data name="GitFlowStepDeleteBranch" xml:space="preserve">
+    <value>Xóa nhánh cục bộ {topic}</value>
+  </data>
+  <data name="GitFlowStepMerge" xml:space="preserve">
+    <value>Merge {topic} vào {branch} bằng một merge commit</value>
+  </data>
+  <data name="GitFlowStepPublish" xml:space="preserve">
+    <value>Đẩy {topic} lên {remote} và thiết lập upstream</value>
+  </data>
+  <data name="GitFlowStepTag" xml:space="preserve">
+    <value>Tạo thẻ chú thích {name} tại lượt merge hoàn tất trên nhánh chính</value>
+  </data>
+  <data name="GitHostingProviderGitHub" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="GitHostingProviderGitLab" xml:space="preserve">
+    <value>GitLab</value>
+  </data>
+  <data name="GitRebaseActionDrop" xml:space="preserve">
+    <value>Bỏ</value>
+  </data>
+  <data name="GitRebaseActionEdit" xml:space="preserve">
+    <value>Chỉnh sửa</value>
+  </data>
+  <data name="GitRebaseActionFixup" xml:space="preserve">
+    <value>Fixup</value>
+  </data>
+  <data name="GitRebaseActionPick" xml:space="preserve">
+    <value>Giữ lại</value>
+  </data>
+  <data name="GitRebaseActionReword" xml:space="preserve">
+    <value>Sửa thông điệp</value>
+  </data>
+  <data name="GitRebaseActionSquash" xml:space="preserve">
+    <value>Gộp</value>
+  </data>
+  <data name="HistoryActionNotice" xml:space="preserve">
+    <value>Thao tác này áp dụng cho bản check out hiện tại, {branch}. Mọi xung đột sẽ được giữ lại trong bảng để bạn giải quyết.</value>
+  </data>
+  <data name="HistoryConfirmHeading" xml:space="preserve">
+    <value>{action, select, SoftReset {{count, plural, =1 {Soft Reset {sha}?} other {Soft Reset # commit?}}} MixedReset {{count, plural, =1 {Mixed Reset {sha}?} other {Mixed Reset # commit?}}} HardReset {{count, plural, =1 {Hard Reset {sha}?} other {Hard Reset # commit?}}} CherryPick {{count, plural, =1 {Cherry-Pick {sha}?} other {Cherry-Pick # commit?}}} Checkout {{count, plural, =1 {Check out {sha}?} other {Check out # commit?}}} other {{count, plural, =1 {Revert {sha}?} other {Revert # commit?}}}}</value>
+  </data>
+  <data name="HistoryConfirmVerb" xml:space="preserve">
+    <value>{action, select, SoftReset {Soft Reset} MixedReset {Mixed Reset} HardReset {Hard Reset} CherryPick {Cherry-Pick} Checkout {Check out} other {Revert}}</value>
+  </data>
+  <data name="HostingAccountRemoved" xml:space="preserve">
+    <value>Đã xóa tài khoản khỏi Asura.</value>
+  </data>
+  <data name="HostingCloneRepositoryButton" xml:space="preserve">
+    <value>Clone kho lưu trữ…</value>
+  </data>
+  <data name="HostingCloneTitle" xml:space="preserve">
+    <value>Clone {name}</value>
+  </data>
+  <data name="HostingEnterApiAddress" xml:space="preserve">
+    <value>Nhập URL gốc API HTTPS của nhà cung cấp.</value>
+  </data>
+  <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
+    <value>Lọc kho lưu trữ trên dịch vụ lưu trữ</value>
+  </data>
+  <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
+    <value>Lọc kho lưu trữ</value>
+  </data>
+  <data name="HostingHostingAccountName" xml:space="preserve">
+    <value>Tài khoản lưu trữ</value>
+  </data>
+  <data name="HostingHostingProviderName" xml:space="preserve">
+    <value>Nhà cung cấp lưu trữ</value>
+  </data>
+  <data name="HostingHostingRepositoriesName" xml:space="preserve">
+    <value>Kho lưu trữ trên dịch vụ lưu trữ</value>
+  </data>
+  <data name="HostingLoadHint" xml:space="preserve">
+    <value>Chọn Tải kho lưu trữ để liệt kê các kho lưu trữ của tài khoản này.</value>
+  </data>
+  <data name="HostingLoadMoreButton" xml:space="preserve">
+    <value>Tải thêm</value>
+  </data>
+  <data name="HostingLoadRepositoriesButton" xml:space="preserve">
+    <value>Tải kho lưu trữ</value>
+  </data>
+  <data name="HostingLoadStarredHint" xml:space="preserve">
+    <value>Chọn Tải kho lưu trữ để liệt kê các kho lưu trữ đã gắn sao của tài khoản này.</value>
+  </data>
+  <data name="HostingNoMatches" xml:space="preserve">
+    <value>Không có kho lưu trữ nào khớp với “{filter}”.</value>
+  </data>
+  <data name="HostingNoRepositories" xml:space="preserve">
+    <value>Tài khoản này chưa có kho lưu trữ nào.</value>
+  </data>
+  <data name="HostingNoStarred" xml:space="preserve">
+    <value>Tài khoản này chưa gắn sao kho lưu trữ nào.</value>
+  </data>
+  <data name="HostingPrivateLabel" xml:space="preserve">
+    <value>Riêng tư</value>
+  </data>
+  <data name="HostingProviderAPIBaseURLName" xml:space="preserve">
+    <value>URL gốc API của nhà cung cấp</value>
+  </data>
+  <data name="HostingRemoveAccountButton" xml:space="preserve">
+    <value>Xóa tài khoản…</value>
+  </data>
+  <data name="HostingRemoveAccountConfirm" xml:space="preserve">
+    <value>Xóa tài khoản</value>
+  </data>
+  <data name="HostingRemoveAccountDetail" xml:space="preserve">
+    <value>Asura sẽ quên tài khoản {provider} này và xóa token của tài khoản khỏi {store}.</value>
+  </data>
+  <data name="HostingRemoveAccountHeading" xml:space="preserve">
+    <value>Xóa “{username}” khỏi Asura?</value>
+  </data>
+  <data name="HostingRemoveAccountNotice" xml:space="preserve">
+    <value>Tài khoản trên dịch vụ lưu trữ không bị thay đổi. Hãy đăng nhập lại để thêm lại tài khoản.</value>
+  </data>
+  <data name="HostingRepositoriesMoreAvailable" xml:space="preserve">
+    <value>{repositories} · còn thêm</value>
+  </data>
+  <data name="HostingRequestCanceled" xml:space="preserve">
+    <value>Yêu cầu kho lưu trữ đã bị hủy hoặc hết thời gian chờ.</value>
+  </data>
+  <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
+    <value>Tài khoản lưu trữ đã lưu</value>
+  </data>
+  <data name="HostingSignInButton" xml:space="preserve">
+    <value>Đăng nhập…</value>
+  </data>
+  <data name="HostingSignInHint" xml:space="preserve">
+    <value>Đăng nhập vào một tài khoản lưu trữ để liệt kê các kho lưu trữ của tài khoản đó.</value>
+  </data>
+  <data name="HostingStarredOnlyOption" xml:space="preserve">
+    <value>Chỉ mục đã gắn sao</value>
+  </data>
+  <data name="HostingSubtitle" xml:space="preserve">
+    <value>Duyệt các kho lưu trữ và dự án đã gắn sao của tài khoản. Thông tin đăng nhập được giữ trong {store}, và các yêu cầu sử dụng tuyến mạng của kết nối.</value>
+  </data>
+  <data name="HostingTitle" xml:space="preserve">
+    <value>Tài khoản và kho lưu trữ</value>
+  </data>
+  <data name="IdentityFormDetail" xml:space="preserve">
+    <value>Đây là các cài đặt Git đang có hiệu lực, bao gồm cả giá trị toàn cục. Các ghi đè của kho lưu trữ chỉ áp dụng cho kho lưu trữ này. Nếu ký thất bại, thông điệp commit của bạn vẫn được giữ lại.</value>
+  </data>
+  <data name="IdentityFormTitle" xml:space="preserve">
+    <value>Danh tính và ký commit của kho lưu trữ</value>
+  </data>
+  <data name="IdentityInheritGlobal" xml:space="preserve">
+    <value>Kế thừa cài đặt toàn cục</value>
+  </data>
+  <data name="IdentityRepositoryOverrides" xml:space="preserve">
+    <value>Ghi đè của kho lưu trữ</value>
+  </data>
+  <data name="IdentitySourceField" xml:space="preserve">
+    <value>Nguồn cài đặt</value>
+  </data>
+  <data name="IgnoreFilesAction" xml:space="preserve">
+    <value>Thêm vào .gitignore</value>
+  </data>
+  <data name="IgnoreFilesFormDetail" xml:space="preserve">
+    <value>Thêm mẫu này vào cuối .gitignore. Các tệp đã được theo dõi vẫn tiếp tục được theo dõi.</value>
+  </data>
+  <data name="IgnoreFilesFormTitle" xml:space="preserve">
+    <value>Bỏ qua tệp làm việc</value>
+  </data>
+  <data name="IgnorePatternField" xml:space="preserve">
+    <value>Mẫu bỏ qua</value>
+  </data>
+  <data name="ImageDiffChangedPixels" xml:space="preserve">
+    <value>Các điểm ảnh thay đổi trong bản xem trước hiển thị, bao gồm cả độ trong suốt</value>
+  </data>
+  <data name="ImageDiffComparing" xml:space="preserve">
+    <value>Đang so sánh điểm ảnh xem trước…</value>
+  </data>
+  <data name="ImageDiffComparisonUnavailable" xml:space="preserve">
+    <value>So sánh điểm ảnh yêu cầu kích thước khớp nhau và tối đa bốn triệu điểm ảnh.</value>
+  </data>
+  <data name="ImageDiffDescription" xml:space="preserve">
+    <value>{width} × {height}, {bytes, plural, other {# byte}} · {format}</value>
+  </data>
+  <data name="ImageDiffDownloadLFSObjectsButton" xml:space="preserve">
+    <value>Tải đối tượng LFS</value>
+  </data>
+  <data name="ImageDiffFormatFallback" xml:space="preserve">
+    <value>hình ảnh</value>
+  </data>
+  <data name="ImageDiffImageComparisonModeName" xml:space="preserve">
+    <value>Chế độ so sánh hình ảnh</value>
+  </data>
+  <data name="ImageDiffImageOverlayOpacityName" xml:space="preserve">
+    <value>Độ mờ lớp phủ hình ảnh</value>
+  </data>
+  <data name="ImageDiffImageZoomName" xml:space="preserve">
+    <value>Thu phóng hình ảnh</value>
+  </data>
+  <data name="ImageDiffInfo" xml:space="preserve">
+    <value>Trước: {before} · Sau: {after}</value>
+  </data>
+  <data name="ImageDiffLfsPointer" xml:space="preserve">
+    <value>trong Git LFS, chưa tải xuống</value>
+  </data>
+  <data name="ImageDiffModeOnionSkin" xml:space="preserve">
+    <value>Lớp phủ mờ</value>
+  </data>
+  <data name="ImageDiffModePixelDifference" xml:space="preserve">
+    <value>Khác biệt điểm ảnh</value>
+  </data>
+  <data name="ImageDiffModeSideBySide" xml:space="preserve">
+    <value>Song song</value>
+  </data>
+  <data name="ImageDiffModeSwipe" xml:space="preserve">
+    <value>Kéo trượt</value>
+  </data>
+  <data name="ImageDiffNoPreview" xml:space="preserve">
+    <value>quá lớn để xem trước, hoặc không phải định dạng ảnh được hỗ trợ</value>
+  </data>
+  <data name="ImageDiffNone" xml:space="preserve">
+    <value>không có</value>
+  </data>
+  <data name="ImageDiffUnreadable" xml:space="preserve">
+    <value>Không thể hiển thị tệp này dưới dạng hình ảnh. Nếu tệp được lưu trong Git LFS, hãy tải xuống bằng Công cụ › Git LFS › Tải đối tượng checkout.</value>
+  </data>
+  <data name="IncomingRevisionField" xml:space="preserve">
+    <value>Phiên bản đến</value>
+  </data>
+  <data name="InitAction" xml:space="preserve">
+    <value>Khởi tạo</value>
+  </data>
+  <data name="InitChooseFolderTitle" xml:space="preserve">
+    <value>Chọn thư mục để khởi tạo</value>
+  </data>
+  <data name="InitFormTitle" xml:space="preserve">
+    <value>Khởi tạo kho lưu trữ</value>
+  </data>
+  <data name="InitialBranchField" xml:space="preserve">
+    <value>Nhánh ban đầu</value>
+  </data>
+  <data name="IssueActionNotStarted" xml:space="preserve">
+    <value>Chưa bắt đầu thao tác Git</value>
+  </data>
+  <data name="IssueBrowseRepositories" xml:space="preserve">
+    <value>Không thể duyệt kho lưu trữ</value>
+  </data>
+  <data name="IssueChooseLines" xml:space="preserve">
+    <value>Chọn dòng</value>
+  </data>
+  <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
+    <value>Đã clone kho lưu trữ, nhưng không thể lưu thông tin đăng nhập</value>
+  </data>
+  <data name="IssueCloneRepository" xml:space="preserve">
+    <value>Không thể clone kho lưu trữ</value>
+  </data>
+  <data name="IssueCommitSavedPushFailed" xml:space="preserve">
+    <value>Đã lưu commit; đẩy thất bại</value>
+  </data>
+  <data name="IssueCompareRevisions" xml:space="preserve">
+    <value>Không thể so sánh các phiên bản</value>
+  </data>
+  <data name="IssueCreateRepository" xml:space="preserve">
+    <value>Không thể tạo kho lưu trữ</value>
+  </data>
+  <data name="IssueDraftStorage" xml:space="preserve">
+    <value>Bộ nhớ nháp không khả dụng</value>
+  </data>
+  <data name="IssueExportStash" xml:space="preserve">
+    <value>Không thể xuất stash</value>
+  </data>
+  <data name="IssueFindCommit" xml:space="preserve">
+    <value>Không thể tìm thấy commit</value>
+  </data>
+  <data name="IssueGitUnavailable" xml:space="preserve">
+    <value>Git không khả dụng</value>
+  </data>
+  <data name="IssueInitializeRepository" xml:space="preserve">
+    <value>Không thể khởi tạo kho lưu trữ</value>
+  </data>
+  <data name="IssueInspectStash" xml:space="preserve">
+    <value>Không thể kiểm tra stash</value>
+  </data>
+  <data name="IssueOpenRepository" xml:space="preserve">
+    <value>Không thể mở kho lưu trữ</value>
+  </data>
+  <data name="IssueOperationCanceled" xml:space="preserve">
+    <value>Đã hủy thao tác Git</value>
+  </data>
+  <data name="IssueOperationCanceledDetail" xml:space="preserve">
+    <value>Thao tác đã bị hủy. Kho lưu trữ đã được làm mới; hãy kiểm tra trạng thái trước khi thử lại.</value>
+  </data>
+  <data name="IssueOperationFailed" xml:space="preserve">
+    <value>Thao tác Git thất bại</value>
+  </data>
+  <data name="IssuePatchIncomplete" xml:space="preserve">
+    <value>Bản vá chưa hoàn chỉnh</value>
+  </data>
+  <data name="IssuePlanRebase" xml:space="preserve">
+    <value>Không thể lập kế hoạch rebase</value>
+  </data>
+  <data name="IssuePrepareRebase" xml:space="preserve">
+    <value>Không thể chuẩn bị rebase</value>
+  </data>
+  <data name="IssueReadCommit" xml:space="preserve">
+    <value>Không thể đọc commit</value>
+  </data>
+  <data name="IssueReadConflict" xml:space="preserve">
+    <value>Không thể đọc xung đột</value>
+  </data>
+  <data name="IssueReadDiff" xml:space="preserve">
+    <value>Không thể đọc diff</value>
+  </data>
+  <data name="IssueReadFile" xml:space="preserve">
+    <value>Không thể đọc tệp</value>
+  </data>
+  <data name="IssueReadGitFlowSettings" xml:space="preserve">
+    <value>Không thể đọc cài đặt Git Flow</value>
+  </data>
+  <data name="IssueReadHistory" xml:space="preserve">
+    <value>Không thể đọc lịch sử</value>
+  </data>
+  <data name="IssueReadIdentity" xml:space="preserve">
+    <value>Không thể đọc danh tính Git</value>
+  </data>
+  <data name="IssueReadOperationState" xml:space="preserve">
+    <value>Không thể đọc trạng thái thao tác</value>
+  </data>
+  <data name="IssueReadPatch" xml:space="preserve">
+    <value>Không thể đọc bản vá</value>
+  </data>
+  <data name="IssueReadRebaseHead" xml:space="preserve">
+    <value>Không thể đọc HEAD của rebase</value>
+  </data>
+  <data name="IssueReadRebaseMessage" xml:space="preserve">
+    <value>Không thể đọc thông điệp commit rebase</value>
+  </data>
+  <data name="IssueReadRebaseRange" xml:space="preserve">
+    <value>Không thể đọc phạm vi rebase</value>
+  </data>
+  <data name="IssueReadReflog" xml:space="preserve">
+    <value>Không thể đọc reflog</value>
+  </data>
+  <data name="IssueReadStagedChanges" xml:space="preserve">
+    <value>Không thể đọc các thay đổi đã stage</value>
+  </data>
+  <data name="IssueReadStatistics" xml:space="preserve">
+    <value>Không thể đọc thống kê</value>
+  </data>
+  <data name="IssueReadTree" xml:space="preserve">
+    <value>Không thể đọc cây tệp</value>
+  </data>
+  <data name="IssueRecentRepositories" xml:space="preserve">
+    <value>Kho lưu trữ gần đây không khả dụng</value>
+  </data>
+  <data name="IssueRepositoryCreationCanceled" xml:space="preserve">
+    <value>Đã hủy tạo kho lưu trữ</value>
+  </data>
+  <data name="IssueSearchHistory" xml:space="preserve">
+    <value>Không thể tìm kiếm lịch sử</value>
+  </data>
+  <data name="IssueStagedDiffTooLarge" xml:space="preserve">
+    <value>Diff đã stage quá lớn</value>
+  </data>
+  <data name="IssueStashNoNewFiles" xml:space="preserve">
+    <value>Stash này không có phiên bản tệp mới</value>
+  </data>
+  <data name="IssueTrustRepository" xml:space="preserve">
+    <value>Không thể tin cậy kho lưu trữ</value>
+  </data>
+  <data name="LastLineField" xml:space="preserve">
+    <value>Dòng cuối</value>
+  </data>
+  <data name="LfsChangedFilesSegment" xml:space="preserve">
+    <value>Tệp đã thay đổi</value>
+  </data>
+  <data name="LfsChangedLFSFilesName" xml:space="preserve">
+    <value>Tệp LFS đã thay đổi</value>
+  </data>
+  <data name="LfsChangedLFSFilesTab" xml:space="preserve">
+    <value>Tệp LFS đã thay đổi</value>
+  </data>
+  <data name="LfsEnterPath" xml:space="preserve">
+    <value>Nhập đường dẫn tệp cần khóa.</value>
+  </data>
+  <data name="LfsFilePathToLockName" xml:space="preserve">
+    <value>Đường dẫn tệp cần khóa</value>
+  </data>
+  <data name="LfsFilePathToLockWatermark" xml:space="preserve">
+    <value>Đường dẫn tệp cần khóa</value>
+  </data>
+  <data name="LfsForceUnlockConfirm" xml:space="preserve">
+    <value>Buộc mở khóa</value>
+  </data>
+  <data name="LfsForceUnlockDetail" xml:space="preserve">
+    <value>Chủ sở hữu: {owner}
+ID khóa: {id}
+Remote: {remote}</value>
+  </data>
+  <data name="LfsForceUnlockHeading" xml:space="preserve">
+    <value>Buộc mở khóa “{path}”?</value>
+  </data>
+  <data name="LfsForceUnlockNotice" xml:space="preserve">
+    <value>Thao tác này sẽ gỡ bỏ khóa ngay cả khi thuộc sở hữu của tài khoản khác, và công việc của người đó trên tệp sẽ không còn được bảo vệ.</value>
+  </data>
+  <data name="LfsForceUnlockSelectedButton" xml:space="preserve">
+    <value>Buộc mở khóa mục đã chọn…</value>
+  </data>
+  <data name="LfsLFSRemoteName" xml:space="preserve">
+    <value>Remote LFS</value>
+  </data>
+  <data name="LfsLFSStatusAndPendingUploadsName" xml:space="preserve">
+    <value>Trạng thái LFS và các tệp chờ tải lên</value>
+  </data>
+  <data name="LfsLFSViewName" xml:space="preserve">
+    <value>Chế độ xem LFS</value>
+  </data>
+  <data name="LfsLockChangeFailed" xml:space="preserve">
+    <value>Không thể thay đổi khóa. Hãy làm mới rồi thử lại.</value>
+  </data>
+  <data name="LfsLockFileButton" xml:space="preserve">
+    <value>Khóa tệp</value>
+  </data>
+  <data name="LfsLockIdTooltip" xml:space="preserve">
+    <value>ID khóa {id}</value>
+  </data>
+  <data name="LfsLockOther" xml:space="preserve">
+    <value>Khóa của tài khoản khác</value>
+  </data>
+  <data name="LfsLockOwnerUnknown" xml:space="preserve">
+    <value>Không rõ chủ sở hữu</value>
+  </data>
+  <data name="LfsLockYours" xml:space="preserve">
+    <value>Khóa của bạn</value>
+  </data>
+  <data name="LfsLocksName" xml:space="preserve">
+    <value>Khóa</value>
+  </data>
+  <data name="LfsLocksSegment" xml:space="preserve">
+    <value>Khóa</value>
+  </data>
+  <data name="LfsLocksTab" xml:space="preserve">
+    <value>Khóa</value>
+  </data>
+  <data name="LfsNoLocks" xml:space="preserve">
+    <value>Không có khóa nào trên remote này.</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryName" xml:space="preserve">
+    <value>Tệp chờ tải lên và tóm tắt</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryTab" xml:space="preserve">
+    <value>Tệp chờ tải lên và tóm tắt</value>
+  </data>
+  <data name="LfsSubtitle" xml:space="preserve">
+    <value>Các khóa được xác minh với remote. Bạn chỉ có thể mở khóa các tệp thuộc sở hữu của tài khoản mình.</value>
+  </data>
+  <data name="LfsSummarySegment" xml:space="preserve">
+    <value>Tóm tắt</value>
+  </data>
+  <data name="LfsTitle" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="LfsUnlockSelectedButton" xml:space="preserve">
+    <value>Mở khóa mục đã chọn</value>
+  </data>
+  <data name="LfsVerifiedLFSLocksName" xml:space="preserve">
+    <value>Khóa LFS đã xác minh</value>
+  </data>
+  <data name="LineHistoryFormDetail" xml:space="preserve">
+    <value>Theo dõi các dòng này trong {path} từ phiên bản đã chọn.</value>
+  </data>
+  <data name="LineHistoryFormTitle" xml:space="preserve">
+    <value>Lịch sử dòng</value>
+  </data>
+  <data name="LineNumberTooSmall" xml:space="preserve">
+    <value>Nhập số dòng từ 1 trở lên.</value>
+  </data>
+  <data name="LineRangePathEmpty" xml:space="preserve">
+    <value>Nhập đường dẫn của một tệp trong kho lưu trữ.</value>
+  </data>
+  <data name="LineRangePathOutside" xml:space="preserve">
+    <value>Nhập đường dẫn của tệp bên trong kho lưu trữ, chẳng hạn như src/app.cs.</value>
+  </data>
+  <data name="LineRangeReversed" xml:space="preserve">
+    <value>Nhập dòng cuối lớn hơn hoặc bằng dòng đầu.</value>
+  </data>
+  <data name="LinesNotSelectedDetail" xml:space="preserve">
+    <value>Hãy chọn các dòng đã thay đổi hoặc tiêu đề hunk trước.</value>
+  </data>
+  <data name="LocalBranchField" xml:space="preserve">
+    <value>Nhánh cục bộ</value>
+  </data>
+  <data name="LocalConnectionName" xml:space="preserve">
+    <value>Cục bộ</value>
+  </data>
+  <data name="MainlineAction" xml:space="preserve">
+    <value>Dùng commit cha</value>
+  </data>
+  <data name="MainlineField" xml:space="preserve">
+    <value>Commit cha chính (mainline)</value>
+  </data>
+  <data name="MainlineFormDetail" xml:space="preserve">
+    <value>Các thay đổi được tính toán dựa trên commit cha này của từng merge commit đã chọn. Commit cha 1 đi theo nhánh nhận merge. Các commit đã chọn sẽ chạy theo một chuỗi và dừng lại nếu có xung đột.</value>
+  </data>
+  <data name="MainlineFormTitle" xml:space="preserve">
+    <value>Chọn commit cha merge</value>
+  </data>
+  <data name="MainlineRootCommitDetail" xml:space="preserve">
+    <value>Commit gốc và merge commit không thể dùng chung lựa chọn commit cha chính. Hãy áp dụng riêng commit gốc.</value>
+  </data>
+  <data name="MainlineRootCommitTitle" xml:space="preserve">
+    <value>Chọn chuỗi commit khác</value>
+  </data>
+  <data name="MergeAction" xml:space="preserve">
+    <value>Merge</value>
+  </data>
+  <data name="MergeBranchField" xml:space="preserve">
+    <value>Nhánh cần merge</value>
+  </data>
+  <data name="MergeFormDetail" xml:space="preserve">
+    <value>Thao tác này sẽ merge vào nhánh hiện tại và ghi lại cây làm việc. Các tệp xung đột vẫn được đánh dấu là xung đột cho đến khi bạn giải quyết và commit chúng.</value>
+  </data>
+  <data name="MergeFormTitle" xml:space="preserve">
+    <value>Merge vào “{branch}”</value>
+  </data>
+  <data name="MessageField" xml:space="preserve">
+    <value>Thông điệp</value>
+  </data>
+  <data name="NetworkAction" xml:space="preserve">
+    <value>{action, select, Fetch {Fetch} Pull {Pull} other {Push}}</value>
+  </data>
+  <data name="NetworkFormDetail" xml:space="preserve">
+    <value>Kho lưu trữ: {path}. Kiểm tra nguồn và đích trước khi tiếp tục.</value>
+  </data>
+  <data name="NetworkIncludeTagsOption" xml:space="preserve">
+    <value>Bao gồm tag</value>
+  </data>
+  <data name="NewBranchDescription" xml:space="preserve">
+    <value>Nhánh được tạo tại HEAD và được checkout ngay. Git sẽ kiểm tra tính hợp lệ của tên nhánh.</value>
+  </data>
+  <data name="NewBranchNameField" xml:space="preserve">
+    <value>Tên nhánh mới (tùy chọn)</value>
+  </data>
+  <data name="NewBranchTitle" xml:space="preserve">
+    <value>Nhánh mới</value>
+  </data>
+  <data name="NoLinkedWorktreesDetail" xml:space="preserve">
+    <value>Kho lưu trữ này chỉ có worktree chính, vốn không thể khóa hoặc xóa bằng Git. Hãy thêm một worktree trước.</value>
+  </data>
+  <data name="NoLinkedWorktreesTitle" xml:space="preserve">
+    <value>Không có worktree liên kết nào</value>
+  </data>
+  <data name="OpenContextFileMissing" xml:space="preserve">
+    <value>Tệp đã chọn không có trong cây làm việc hiện tại.</value>
+  </data>
+  <data name="OpenContextNoRepository" xml:space="preserve">
+    <value>Hãy mở một kho lưu trữ Git trước khi mở tệp hoặc terminal của kho đó.</value>
+  </data>
+  <data name="OpenRepositoryPickerTitle" xml:space="preserve">
+    <value>Mở kho lưu trữ</value>
+  </data>
+  <data name="OperationInProgress" xml:space="preserve">
+    <value>{kind, select, Normal {Đang tiến hành Normal · {files}} Merge {Đang tiến hành Merge · {files}} Rebase {Đang tiến hành Rebase · {files}} CherryPick {Đang tiến hành CherryPick · {files}} Revert {Đang tiến hành Revert · {files}} other {Đang tiến hành Bisect · {files}}}</value>
+  </data>
+  <data name="OutputGitOperationOutputName" xml:space="preserve">
+    <value>Kết quả thao tác Git</value>
+  </data>
+  <data name="OutputSaveButton" xml:space="preserve">
+    <value>Lưu…</value>
+  </data>
+  <data name="OutputSavePickerTitle" xml:space="preserve">
+    <value>Lưu kết quả Git</value>
+  </data>
+  <data name="PanelAbortButton" xml:space="preserve">
+    <value>Hủy bỏ…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesButton" xml:space="preserve">
+    <value>Tài khoản và kho lưu trữ…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesMenu" xml:space="preserve">
+    <value>Tài khoản và kho lưu trữ…</value>
+  </data>
+  <data name="PanelActivityLogMenu" xml:space="preserve">
+    <value>Nhật ký hoạt động…</value>
+  </data>
+  <data name="PanelAddIgnorePatternMenu" xml:space="preserve">
+    <value>Thêm mẫu bỏ qua…</value>
+  </data>
+  <data name="PanelAddRemoteName" xml:space="preserve">
+    <value>Thêm remote</value>
+  </data>
+  <data name="PanelAddRemoteTooltip" xml:space="preserve">
+    <value>Thêm remote…</value>
+  </data>
+  <data name="PanelAddSubmoduleMenu" xml:space="preserve">
+    <value>Thêm submodule…</value>
+  </data>
+  <data name="PanelAddWorktreeMenu" xml:space="preserve">
+    <value>Thêm worktree…</value>
+  </data>
+  <data name="PanelAllCommitsLabel" xml:space="preserve">
+    <value>Tất cả commit</value>
+  </data>
+  <data name="PanelAllCommitsName" xml:space="preserve">
+    <value>Tất cả commit</value>
+  </data>
+  <data name="PanelAllCommitsSegment" xml:space="preserve">
+    <value>Tất cả commit</value>
+  </data>
+  <data name="PanelAmendOption" xml:space="preserve">
+    <value>Amend</value>
+  </data>
+  <data name="PanelApplyPatchMenu" xml:space="preserve">
+    <value>Áp dụng bản vá…</value>
+  </data>
+  <data name="PanelAuthorLabel" xml:space="preserve">
+    <value>Tác giả</value>
+  </data>
+  <data name="PanelBadButton" xml:space="preserve">
+    <value>Lỗi</value>
+  </data>
+  <data name="PanelBinaryFileDetail" xml:space="preserve">
+    <value>Tệp này không có bản xem trước dạng văn bản.</value>
+  </data>
+  <data name="PanelBinaryFileTitle" xml:space="preserve">
+    <value>Tệp nhị phân</value>
+  </data>
+  <data name="PanelBranchLabel" xml:space="preserve">
+    <value>Nhánh</value>
+  </data>
+  <data name="PanelBranchMenuTooltip" xml:space="preserve">
+    <value>Các lệnh nhánh, lịch sử và worktree</value>
+  </data>
+  <data name="PanelBranchName" xml:space="preserve">
+    <value>Nhánh</value>
+  </data>
+  <data name="PanelBranchesLabel" xml:space="preserve">
+    <value>Nhánh</value>
+  </data>
+  <data name="PanelBranchesName" xml:space="preserve">
+    <value>Nhánh</value>
+  </data>
+  <data name="PanelCancelOperationButton" xml:space="preserve">
+    <value>Hủy thao tác</value>
+  </data>
+  <data name="PanelChangesSegment" xml:space="preserve">
+    <value>Thay đổi</value>
+  </data>
+  <data name="PanelChooseRepositoryFolderName" xml:space="preserve">
+    <value>Chọn thư mục kho lưu trữ</value>
+  </data>
+  <data name="PanelCloneButton" xml:space="preserve">
+    <value>Clone…</value>
+  </data>
+  <data name="PanelCloseGitPanelCloseName" xml:space="preserve">
+    <value>Đóng bảng Git</value>
+  </data>
+  <data name="PanelCommitButton" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="PanelCommitChangesName" xml:space="preserve">
+    <value>Commit thay đổi</value>
+  </data>
+  <data name="PanelCommitDescriptionName" xml:space="preserve">
+    <value>Mô tả commit</value>
+  </data>
+  <data name="PanelCommitDetailViewName" xml:space="preserve">
+    <value>Chi tiết commit</value>
+  </data>
+  <data name="PanelCommitFileTreeName" xml:space="preserve">
+    <value>Cây tệp của commit</value>
+  </data>
+  <data name="PanelCommitHistoryName" xml:space="preserve">
+    <value>Lịch sử commit</value>
+  </data>
+  <data name="PanelCommitSegment" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="PanelCommitSignatureMenu" xml:space="preserve">
+    <value>Chữ ký commit…</value>
+  </data>
+  <data name="PanelCommitSubjectName" xml:space="preserve">
+    <value>Tiêu đề commit</value>
+  </data>
+  <data name="PanelCommitSubjectWatermark" xml:space="preserve">
+    <value>Tiêu đề commit</value>
+  </data>
+  <data name="PanelCompareRevisionsMenu" xml:space="preserve">
+    <value>So sánh các phiên bản…</value>
+  </data>
+  <data name="PanelCopySelectedPatchMenu" xml:space="preserve">
+    <value>Sao chép bản vá đã chọn</value>
+  </data>
+  <data name="PanelCreateTagName" xml:space="preserve">
+    <value>Tạo tag</value>
+  </data>
+  <data name="PanelCreateTagTooltip" xml:space="preserve">
+    <value>Tạo tag…</value>
+  </data>
+  <data name="PanelCurrentBranchTooltip" xml:space="preserve">
+    <value>Nhánh hiện tại</value>
+  </data>
+  <data name="PanelDescriptionOptionalWatermark" xml:space="preserve">
+    <value>Mô tả (tùy chọn)</value>
+  </data>
+  <data name="PanelDiffToolMenu" xml:space="preserve">
+    <value>Công cụ diff…</value>
+  </data>
+  <data name="PanelDiffToolTooltip" xml:space="preserve">
+    <value>So sánh mục đã chọn bằng công cụ diff đã cấu hình</value>
+  </data>
+  <data name="PanelDiscardPendingFinishMenu" xml:space="preserve">
+    <value>Hủy thao tác hoàn tất đang chờ…</value>
+  </data>
+  <data name="PanelDiscardPendingPlanButton" xml:space="preserve">
+    <value>Hủy bỏ kế hoạch đang chờ…</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesName" xml:space="preserve">
+    <value>Hủy bỏ các thay đổi đã chọn</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesTooltip" xml:space="preserve">
+    <value>Hủy bỏ các thay đổi đã chọn</value>
+  </data>
+  <data name="PanelDownloadCheckoutObjectsMenu" xml:space="preserve">
+    <value>Tải xuống đối tượng checkout</value>
+  </data>
+  <data name="PanelExpandFolderName" xml:space="preserve">
+    <value>Mở rộng thư mục</value>
+  </data>
+  <data name="PanelExportPatchMenu" xml:space="preserve">
+    <value>Xuất bản vá…</value>
+  </data>
+  <data name="PanelFetchMenu" xml:space="preserve">
+    <value>Fetch…</value>
+  </data>
+  <data name="PanelFetchObjectsMenu" xml:space="preserve">
+    <value>Fetch đối tượng</value>
+  </data>
+  <data name="PanelFileHistoryAndBlameMenu" xml:space="preserve">
+    <value>Lịch sử tệp và blame…</value>
+  </data>
+  <data name="PanelFileTreeSegment" xml:space="preserve">
+    <value>Cây tệp</value>
+  </data>
+  <data name="PanelFilesMenu" xml:space="preserve">
+    <value>Tệp</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsName" xml:space="preserve">
+    <value>Lọc nhánh và tag</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsWatermark" xml:space="preserve">
+    <value>Lọc nhánh và tag</value>
+  </data>
+  <data name="PanelFinishMenu" xml:space="preserve">
+    <value>Hoàn tất…</value>
+  </data>
+  <data name="PanelFooterConnection" xml:space="preserve">
+    <value>Kết nối · {name}</value>
+  </data>
+  <data name="PanelFooterGitUser" xml:space="preserve">
+    <value>· git với tư cách {user}</value>
+  </data>
+  <data name="PanelGitFlowMenu" xml:space="preserve">
+    <value>Git Flow</value>
+  </data>
+  <data name="PanelGitLFSMenu" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="PanelGitPanelName" xml:space="preserve">
+    <value>Bảng Git</value>
+  </data>
+  <data name="PanelGitSettingsMenu" xml:space="preserve">
+    <value>Cài đặt Git…</value>
+  </data>
+  <data name="PanelGitSettingsTooltip" xml:space="preserve">
+    <value>Cài đặt Git dùng chung cho tất cả bảng Git</value>
+  </data>
+  <data name="PanelGoodButton" xml:space="preserve">
+    <value>Tốt</value>
+  </data>
+  <data name="PanelInitializeButton" xml:space="preserve">
+    <value>Khởi tạo…</value>
+  </data>
+  <data name="PanelInitializeMenu" xml:space="preserve">
+    <value>Khởi tạo…</value>
+  </data>
+  <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
+    <value>Khởi tạo submodule…</value>
+  </data>
+  <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
+    <value>Rebase tương tác…</value>
+  </data>
+  <data name="PanelInvestigateMenu" xml:space="preserve">
+    <value>Điều tra</value>
+  </data>
+  <data name="PanelLineHistoryMenu" xml:space="preserve">
+    <value>Lịch sử dòng…</value>
+  </data>
+  <data name="PanelLoadMoreCommitsButton" xml:space="preserve">
+    <value>Tải thêm commit</value>
+  </data>
+  <data name="PanelLocalChangesLabel" xml:space="preserve">
+    <value>Thay đổi cục bộ</value>
+  </data>
+  <data name="PanelLocalChangesName" xml:space="preserve">
+    <value>Thay đổi cục bộ</value>
+  </data>
+  <data name="PanelLocalChangesSegment" xml:space="preserve">
+    <value>Thay đổi cục bộ</value>
+  </data>
+  <data name="PanelLockFileMenu" xml:space="preserve">
+    <value>Khóa tệp…</value>
+  </data>
+  <data name="PanelLockWorktreeMenu" xml:space="preserve">
+    <value>Khóa worktree…</value>
+  </data>
+  <data name="PanelMeasureStatusReadTimeMenu" xml:space="preserve">
+    <value>Đo thời gian đọc trạng thái…</value>
+  </data>
+  <data name="PanelMergeToolMenu" xml:space="preserve">
+    <value>Công cụ merge…</value>
+  </data>
+  <data name="PanelMergeToolTooltip" xml:space="preserve">
+    <value>Giải quyết xung đột đã chọn bằng công cụ merge đã cấu hình</value>
+  </data>
+  <data name="PanelNewBranchAtRevisionMenu" xml:space="preserve">
+    <value>Nhánh mới tại phiên bản…</value>
+  </data>
+  <data name="PanelNextConflictName" xml:space="preserve">
+    <value>Xung đột tiếp theo</value>
+  </data>
+  <data name="PanelNextConflictTooltip" xml:space="preserve">
+    <value>Xung đột tiếp theo</value>
+  </data>
+  <data name="PanelNoFileSelectedBody" xml:space="preserve">
+    <value>Chọn một tệp để xem nội dung tại commit này.</value>
+  </data>
+  <data name="PanelNoFileSelectedHeading" xml:space="preserve">
+    <value>Chưa chọn tệp nào</value>
+  </data>
+  <data name="PanelOpenARecentlyUsedRepositoryTooltip" xml:space="preserve">
+    <value>Mở kho lưu trữ đã dùng gần đây</value>
+  </data>
+  <data name="PanelOpenARepositoryLabel" xml:space="preserve">
+    <value>Mở kho lưu trữ</value>
+  </data>
+  <data name="PanelOpenCurrentBranchOnHostMenu" xml:space="preserve">
+    <value>Mở nhánh hiện tại trên host</value>
+  </data>
+  <data name="PanelOpenInMenu" xml:space="preserve">
+    <value>Mở trong</value>
+  </data>
+  <data name="PanelOpenNotificationsMenu" xml:space="preserve">
+    <value>Mở thông báo</value>
+  </data>
+  <data name="PanelOpenPullRequestMenu" xml:space="preserve">
+    <value>Mở pull request…</value>
+  </data>
+  <data name="PanelOpenRecentLabel" xml:space="preserve">
+    <value>Mở gần đây</value>
+  </data>
+  <data name="PanelOpenRecentName" xml:space="preserve">
+    <value>Mở gần đây</value>
+  </data>
+  <data name="PanelOpenRepositoryButton" xml:space="preserve">
+    <value>Mở kho lưu trữ</value>
+  </data>
+  <data name="PanelOpenRepositoryDescription" xml:space="preserve">
+    <value>Chọn một thư mục kho lưu trữ trên kết nối này. Asura sẽ dùng Git được cài đặt tại đó.</value>
+  </data>
+  <data name="PanelOpenRepositoryOnHostMenu" xml:space="preserve">
+    <value>Mở kho lưu trữ trên host</value>
+  </data>
+  <data name="PanelOpenSelectedCommitOnHostMenu" xml:space="preserve">
+    <value>Mở commit đã chọn trên host</value>
+  </data>
+  <data name="PanelParentsLabel" xml:space="preserve">
+    <value>Commit cha</value>
+  </data>
+  <data name="PanelPatchesMenu" xml:space="preserve">
+    <value>Bản vá</value>
+  </data>
+  <data name="PanelPreviewMergeConflictsMenu" xml:space="preserve">
+    <value>Xem trước xung đột merge…</value>
+  </data>
+  <data name="PanelPreviousConflictName" xml:space="preserve">
+    <value>Xung đột trước</value>
+  </data>
+  <data name="PanelPreviousConflictTooltip" xml:space="preserve">
+    <value>Xung đột trước</value>
+  </data>
+  <data name="PanelPruneStaleRemoteBranchesMenu" xml:space="preserve">
+    <value>Dọn dẹp nhánh remote cũ…</value>
+  </data>
+  <data name="PanelPublishMenu" xml:space="preserve">
+    <value>Xuất bản…</value>
+  </data>
+  <data name="PanelPullMenu" xml:space="preserve">
+    <value>Pull…</value>
+  </data>
+  <data name="PanelPullName" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="PanelPullThenPushName" xml:space="preserve">
+    <value>Pull rồi push</value>
+  </data>
+  <data name="PanelPullThenPushTooltip" xml:space="preserve">
+    <value>Pull rồi push</value>
+  </data>
+  <data name="PanelPullTooltip" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="PanelPushMenu" xml:space="preserve">
+    <value>Push…</value>
+  </data>
+  <data name="PanelPushName" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="PanelPushTooltip" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="PanelReadingFileHeading" xml:space="preserve">
+    <value>Đang đọc tệp…</value>
+  </data>
+  <data name="PanelRecoverFromReflogMenu" xml:space="preserve">
+    <value>Khôi phục từ reflog…</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateName" xml:space="preserve">
+    <value>Làm mới trạng thái kho lưu trữ</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateTooltip" xml:space="preserve">
+    <value>Làm mới trạng thái kho lưu trữ</value>
+  </data>
+  <data name="PanelRefsLabel" xml:space="preserve">
+    <value>Refs</value>
+  </data>
+  <data name="PanelRemoteLabel" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="PanelRemoteMenuTooltip" xml:space="preserve">
+    <value>Các lệnh remote và host</value>
+  </data>
+  <data name="PanelRemoteName" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="PanelRemotesLabel" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="PanelRemotesName" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
+    <value>Xóa submodule…</value>
+  </data>
+  <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
+    <value>Xóa upstream…</value>
+  </data>
+  <data name="PanelRemoveWorktreeMenu" xml:space="preserve">
+    <value>Xóa worktree…</value>
+  </data>
+  <data name="PanelRepositoryIdentityAndSigningMenu" xml:space="preserve">
+    <value>Danh tính và chữ ký kho lưu trữ…</value>
+  </data>
+  <data name="PanelRepositoryMenu" xml:space="preserve">
+    <value>Kho lưu trữ</value>
+  </data>
+  <data name="PanelRepositoryPathLabel" xml:space="preserve">
+    <value>Đường dẫn kho lưu trữ</value>
+  </data>
+  <data name="PanelRepositoryPathName" xml:space="preserve">
+    <value>Đường dẫn kho lưu trữ</value>
+  </data>
+  <data name="PanelRepositoryPathPlaceholder" xml:space="preserve">
+    <value>/đường/dẫn/tới/kho-lưu-trữ</value>
+  </data>
+  <data name="PanelRepositorySectionName" xml:space="preserve">
+    <value>Mục kho lưu trữ</value>
+  </data>
+  <data name="PanelRepositorySectionsName" xml:space="preserve">
+    <value>Các mục kho lưu trữ</value>
+  </data>
+  <data name="PanelRepositoryStatisticsMenu" xml:space="preserve">
+    <value>Thống kê kho lưu trữ…</value>
+  </data>
+  <data name="PanelResetBisectButton" xml:space="preserve">
+    <value>Đặt lại bisect</value>
+  </data>
+  <data name="PanelResizeCommitDetailsName" xml:space="preserve">
+    <value>Thay đổi kích thước chi tiết commit</value>
+  </data>
+  <data name="PanelResizeCommitDiffName" xml:space="preserve">
+    <value>Thay đổi kích thước diff commit</value>
+  </data>
+  <data name="PanelResizeDiffName" xml:space="preserve">
+    <value>Thay đổi kích thước diff</value>
+  </data>
+  <data name="PanelResizeRepositorySidebarName" xml:space="preserve">
+    <value>Thay đổi kích thước thanh bên kho lưu trữ</value>
+  </data>
+  <data name="PanelResolveConflictButton" xml:space="preserve">
+    <value>Giải quyết xung đột…</value>
+  </data>
+  <data name="PanelRestoreFileFromRevisionMenu" xml:space="preserve">
+    <value>Khôi phục tệp từ phiên bản…</value>
+  </data>
+  <data name="PanelResumePendingFinishMenu" xml:space="preserve">
+    <value>Tiếp tục hoàn tất đang chờ…</value>
+  </data>
+  <data name="PanelReviewAndResumeFinishButton" xml:space="preserve">
+    <value>Xem lại và tiếp tục hoàn tất…</value>
+  </data>
+  <data name="PanelReviewSelectionWithAgentMenu" xml:space="preserve">
+    <value>Đánh giá mục đã chọn với Agent</value>
+  </data>
+  <data name="PanelRunCustomCommandMenu" xml:space="preserve">
+    <value>Chạy lệnh tùy chỉnh…</value>
+  </data>
+  <data name="PanelSHALabel" xml:space="preserve">
+    <value>SHA</value>
+  </data>
+  <data name="PanelSaveSelectedPatchMenu" xml:space="preserve">
+    <value>Lưu bản vá đã chọn…</value>
+  </data>
+  <data name="PanelSelectedFileMenu" xml:space="preserve">
+    <value>Tệp đã chọn</value>
+  </data>
+  <data name="PanelSetUpForRepositoryMenu" xml:space="preserve">
+    <value>Thiết lập cho kho lưu trữ</value>
+  </data>
+  <data name="PanelSetUpstreamMenu" xml:space="preserve">
+    <value>Đặt upstream…</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersChangesTooltip" xml:space="preserve">
+    <value>Hiện hoặc ẩn các thay đổi của thư mục này</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersFilesTooltip" xml:space="preserve">
+    <value>Hiện hoặc ẩn các tệp của thư mục này</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersRefsTooltip" xml:space="preserve">
+    <value>Hiện hoặc ẩn các refs của thư mục này</value>
+  </data>
+  <data name="PanelSkipButton" xml:space="preserve">
+    <value>Bỏ qua</value>
+  </data>
+  <data name="PanelSkipCandidateButton" xml:space="preserve">
+    <value>Bỏ qua ứng viên</value>
+  </data>
+  <data name="PanelStageAllButton" xml:space="preserve">
+    <value>Stage tất cả</value>
+  </data>
+  <data name="PanelStageAllName" xml:space="preserve">
+    <value>Stage tất cả</value>
+  </data>
+  <data name="PanelStageButton" xml:space="preserve">
+    <value>Stage</value>
+  </data>
+  <data name="PanelStageEveryUnstagedChangeTooltip" xml:space="preserve">
+    <value>Stage mọi thay đổi chưa stage</value>
+  </data>
+  <data name="PanelStageSelectedChangesName" xml:space="preserve">
+    <value>Stage các thay đổi đã chọn</value>
+  </data>
+  <data name="PanelStageSelectedChangesTooltip" xml:space="preserve">
+    <value>Stage các thay đổi đã chọn</value>
+  </data>
+  <data name="PanelStagedChangesName" xml:space="preserve">
+    <value>Thay đổi đã stage</value>
+  </data>
+  <data name="PanelStagedChangesTreeName" xml:space="preserve">
+    <value>Cây thay đổi đã stage</value>
+  </data>
+  <data name="PanelStagedLabel" xml:space="preserve">
+    <value>Đã stage</value>
+  </data>
+  <data name="PanelStartBisectMenu" xml:space="preserve">
+    <value>Bắt đầu bisect…</value>
+  </data>
+  <data name="PanelStartMenu" xml:space="preserve">
+    <value>Bắt đầu…</value>
+  </data>
+  <data name="PanelStashSelectedFilesMenu" xml:space="preserve">
+    <value>Stash các tệp đã chọn…</value>
+  </data>
+  <data name="PanelStashWorkingChangesName" xml:space="preserve">
+    <value>Stash các thay đổi đang làm việc</value>
+  </data>
+  <data name="PanelStashWorkingChangesTooltip" xml:space="preserve">
+    <value>Stash các thay đổi đang làm việc</value>
+  </data>
+  <data name="PanelStashesLabel" xml:space="preserve">
+    <value>Stash</value>
+  </data>
+  <data name="PanelStashesName" xml:space="preserve">
+    <value>Stash</value>
+  </data>
+  <data name="PanelStatusAndLocksMenu" xml:space="preserve">
+    <value>Trạng thái và khóa…</value>
+  </data>
+  <data name="PanelStatusNoRepository" xml:space="preserve">
+    <value>Mở kho lưu trữ</value>
+  </data>
+  <data name="PanelSubmodulesLabel" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="PanelSubmodulesMenu" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="PanelSubmodulesName" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
+    <value>Đồng bộ submodule…</value>
+  </data>
+  <data name="PanelTagsLabel" xml:space="preserve">
+    <value>Tag</value>
+  </data>
+  <data name="PanelTagsName" xml:space="preserve">
+    <value>Tag</value>
+  </data>
+  <data name="PanelTerminalMenu" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="PanelToolsLabel" xml:space="preserve">
+    <value>Công cụ</value>
+  </data>
+  <data name="PanelToolsMenuTooltip" xml:space="preserve">
+    <value>Công cụ kiểm tra, bản vá và kho lưu trữ</value>
+  </data>
+  <data name="PanelToolsName" xml:space="preserve">
+    <value>Công cụ</value>
+  </data>
+  <data name="PanelTrackPatternMenu" xml:space="preserve">
+    <value>Theo dõi mẫu…</value>
+  </data>
+  <data name="PanelTrackingMenu" xml:space="preserve">
+    <value>Theo dõi</value>
+  </data>
+  <data name="PanelTrustRepositoryButton" xml:space="preserve">
+    <value>Tin cậy kho lưu trữ…</value>
+  </data>
+  <data name="PanelUnlockFileMenu" xml:space="preserve">
+    <value>Mở khóa tệp…</value>
+  </data>
+  <data name="PanelUnlockWorktreeMenu" xml:space="preserve">
+    <value>Mở khóa worktree…</value>
+  </data>
+  <data name="PanelUnstageAllButton" xml:space="preserve">
+    <value>Unstage tất cả</value>
+  </data>
+  <data name="PanelUnstageAllName" xml:space="preserve">
+    <value>Unstage tất cả</value>
+  </data>
+  <data name="PanelUnstageButton" xml:space="preserve">
+    <value>Unstage</value>
+  </data>
+  <data name="PanelUnstageEveryStagedChangeTooltip" xml:space="preserve">
+    <value>Unstage mọi thay đổi đã stage</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesName" xml:space="preserve">
+    <value>Unstage các thay đổi đã chọn</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesTooltip" xml:space="preserve">
+    <value>Unstage các thay đổi đã chọn</value>
+  </data>
+  <data name="PanelUnstagedChangesName" xml:space="preserve">
+    <value>Thay đổi chưa stage</value>
+  </data>
+  <data name="PanelUnstagedChangesTreeName" xml:space="preserve">
+    <value>Cây thay đổi chưa stage</value>
+  </data>
+  <data name="PanelUnstagedLabel" xml:space="preserve">
+    <value>Chưa stage</value>
+  </data>
+  <data name="PanelUntrackPatternMenu" xml:space="preserve">
+    <value>Ngừng theo dõi mẫu…</value>
+  </data>
+  <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
+    <value>Cập nhật submodule…</value>
+  </data>
+  <data name="PanelWorktreesLabel" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="PanelWorktreesMenu" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="PanelWorktreesName" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="PatchContentField" xml:space="preserve">
+    <value>Nội dung bản vá</value>
+  </data>
+  <data name="PatchTooLargeDetail" xml:space="preserve">
+    <value>Bản vá này vượt quá giới hạn xem trước. Hãy xuất phạm vi commit thay thế.</value>
+  </data>
+  <data name="PathPatternField" xml:space="preserve">
+    <value>Mẫu đường dẫn</value>
+  </data>
+  <data name="PickerBrowsingConnection" xml:space="preserve">
+    <value>Đang duyệt “{name}”.</value>
+  </data>
+  <data name="PickerBrowsingThisComputer" xml:space="preserve">
+    <value>Đang duyệt máy tính này.</value>
+  </data>
+  <data name="PickerBrowsingThisMac" xml:space="preserve">
+    <value>Đang duyệt máy Mac này.</value>
+  </data>
+  <data name="PickerFolderRow" xml:space="preserve">
+    <value>Thư mục {name}</value>
+  </data>
+  <data name="PickerNewFolderNote" xml:space="preserve">
+    <value>Một thư mục mới có tên “{name}” sẽ được tạo bên trong thư mục bạn chọn.</value>
+  </data>
+  <data name="PickerRepositoriesMarked" xml:space="preserve">
+    <value>Các thư mục chứa kho lưu trữ được đánh dấu.</value>
+  </data>
+  <data name="PickerRepositoryRow" xml:space="preserve">
+    <value>Kho lưu trữ {name}</value>
+  </data>
+  <data name="PullAutostashOption" xml:space="preserve">
+    <value>Stash các chỉnh sửa cục bộ trước và khôi phục lại sau</value>
+  </data>
+  <data name="PullRequestAction" xml:space="preserve">
+    <value>Mở pull request</value>
+  </data>
+  <data name="PullRequestFormDetail" xml:space="preserve">
+    <value>Trang lưu trữ sẽ mở cùng các nhánh này. Hãy xem lại và gửi pull request tại đó.</value>
+  </data>
+  <data name="PullRequestFormTitle" xml:space="preserve">
+    <value>Mở pull request</value>
+  </data>
+  <data name="PullRequestSourceField" xml:space="preserve">
+    <value>Nhánh nguồn</value>
+  </data>
+  <data name="PullRequestTargetField" xml:space="preserve">
+    <value>Nhánh đích</value>
+  </data>
+  <data name="PullSourceField" xml:space="preserve">
+    <value>Nhánh remote (tùy chọn)</value>
+  </data>
+  <data name="PullStrategyFastForward" xml:space="preserve">
+    <value>Chỉ Fast-Forward</value>
+  </data>
+  <data name="PullStrategyField" xml:space="preserve">
+    <value>Chiến lược pull</value>
+  </data>
+  <data name="PullStrategyMerge" xml:space="preserve">
+    <value>Merge</value>
+  </data>
+  <data name="PullStrategyRebase" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="PushDestinationField" xml:space="preserve">
+    <value>Nhánh đích (tùy chọn)</value>
+  </data>
+  <data name="PushForceOption" xml:space="preserve">
+    <value>Force with lease</value>
+  </data>
+  <data name="PushSourceField" xml:space="preserve">
+    <value>Nhánh nguồn hoặc phiên bản (tùy chọn)</value>
+  </data>
+  <data name="RebaseAction" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="RebaseDialogAutostashOption" xml:space="preserve">
+    <value>Stash các chỉnh sửa cục bộ và khôi phục sau</value>
+  </data>
+  <data name="RebaseDialogBaseLabel" xml:space="preserve">
+    <value>Rebase lên {revision}</value>
+  </data>
+  <data name="RebaseDialogCommitMessageName" xml:space="preserve">
+    <value>Thông điệp commit</value>
+  </data>
+  <data name="RebaseDialogDragHandleTooltip" xml:space="preserve">
+    <value>Kéo để sắp xếp lại commit này, hoặc dùng các nút mũi tên.</value>
+  </data>
+  <data name="RebaseDialogDragHint" xml:space="preserve">
+    <value>Di chuyển “{subject}” đến “{target}”. Thả để cập nhật kế hoạch.</value>
+  </data>
+  <data name="RebaseDialogInteractiveRebaseTitle" xml:space="preserve">
+    <value>Rebase tương tác</value>
+  </data>
+  <data name="RebaseDialogInvalidPlan" xml:space="preserve">
+    <value>Squash và fixup cần một commit đứng trước. Reword cần có thông điệp.</value>
+  </data>
+  <data name="RebaseDialogMoveEarlierTooltip" xml:space="preserve">
+    <value>Chuyển lên trước</value>
+  </data>
+  <data name="RebaseDialogMoveLaterTooltip" xml:space="preserve">
+    <value>Chuyển xuống sau</value>
+  </data>
+  <data name="RebaseDialogRebaseActionName" xml:space="preserve">
+    <value>Hành động rebase</value>
+  </data>
+  <data name="RebaseDialogRebaseButton" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="RebaseDialogRebaseStepsName" xml:space="preserve">
+    <value>Các bước rebase</value>
+  </data>
+  <data name="RebaseDialogSubtitle" xml:space="preserve">
+    <value>Các commit chạy từ trên xuống dưới. Thao tác này sẽ viết lại lịch sử; các commit đã xuất bản có thể cần push dạng force-with-lease.</value>
+  </data>
+  <data name="RebaseDialogUpdateAffectedBranchesOption" xml:space="preserve">
+    <value>Cập nhật các nhánh bị ảnh hưởng</value>
+  </data>
+  <data name="RebaseFormDetail" xml:space="preserve">
+    <value>Các commit riêng của “{branch}” sẽ được áp dụng lại lên trên nhánh đã chọn và viết lại định danh của chúng. Nếu rebase gặp xung đột, thao tác sẽ bị hủy và giữ nguyên nhánh như ban đầu.</value>
+  </data>
+  <data name="RebaseFormTitle" xml:space="preserve">
+    <value>Rebase “{branch}”</value>
+  </data>
+  <data name="RebaseMoveEarlierName" xml:space="preserve">
+    <value>Chuyển “{subject}” lên trước</value>
+  </data>
+  <data name="RebaseMoveLaterName" xml:space="preserve">
+    <value>Chuyển “{subject}” xuống sau</value>
+  </data>
+  <data name="RebaseOntoField" xml:space="preserve">
+    <value>Nhánh đích</value>
+  </data>
+  <data name="RebaseRangeAction" xml:space="preserve">
+    <value>Chỉnh sửa kế hoạch rebase…</value>
+  </data>
+  <data name="RebaseRangeDetail" xml:space="preserve">
+    <value>Các commit sau điểm gốc này cho đến HEAD sẽ mở trong trình chỉnh sửa kế hoạch rebase.</value>
+  </data>
+  <data name="RebaseRangeTitle" xml:space="preserve">
+    <value>Chọn phạm vi rebase</value>
+  </data>
+  <data name="RebaseRangeUnsupported" xml:space="preserve">
+    <value>Chọn tối đa 1.000 commit và không có merge commit nào ở giữa. Để rebase merge commit, hãy chạy rebase trong Terminal.</value>
+  </data>
+  <data name="RecoveryBranchField" xml:space="preserve">
+    <value>Tên nhánh khôi phục</value>
+  </data>
+  <data name="RefCurrentBranch" xml:space="preserve">
+    <value>Nhánh hiện tại</value>
+  </data>
+  <data name="ReflogCreateBranchAction" xml:space="preserve">
+    <value>Tạo nhánh</value>
+  </data>
+  <data name="ReflogEntryField" xml:space="preserve">
+    <value>Mục reflog</value>
+  </data>
+  <data name="ReflogFormDetail" xml:space="preserve">
+    <value>Chọn một mục để lưu giữ thành nhánh mới.</value>
+  </data>
+  <data name="ReflogFormTitle" xml:space="preserve">
+    <value>Khôi phục từ reflog</value>
+  </data>
+  <data name="RefusalCommit" xml:space="preserve">
+    <value>Asura không tìm thấy commit đó. Hãy kiểm tra lại ID rồi thử lại.</value>
+  </data>
+  <data name="RefusalComparison" xml:space="preserve">
+    <value>Asura không thể so sánh các phiên bản đó. Hãy chọn lại rồi thử lại.</value>
+  </data>
+  <data name="RefusalFileHistory" xml:space="preserve">
+    <value>Asura không thể đọc lịch sử của tệp này tại phiên bản đó. Hãy chọn một phiên bản khác rồi thử lại.</value>
+  </data>
+  <data name="RefusalHistoryFilter" xml:space="preserve">
+    <value>Asura không thể tìm kiếm lịch sử với bộ lọc đó. Hãy kiểm tra nhánh, tác giả, đường dẫn và văn bản rồi thử lại.</value>
+  </data>
+  <data name="RefusalHostedRepositories" xml:space="preserve">
+    <value>Asura không thể liệt kê các kho lưu trữ cho tài khoản này. Hãy kiểm tra địa chỉ HTTPS API và tài khoản rồi thử lại.</value>
+  </data>
+  <data name="RefusalOpenRepository" xml:space="preserve">
+    <value>Asura không thể mở kho lưu trữ tại đường dẫn đó. Hãy chọn thư mục của kho lưu trữ rồi thử lại.</value>
+  </data>
+  <data name="RefusalOperation" xml:space="preserve">
+    <value>Asura đã không bắt đầu thao tác Git đó vì một phần của nó không còn khớp với kho lưu trữ. Hãy làm mới, kiểm tra các nhánh, commit hoặc tệp bạn đã chọn rồi thử lại.</value>
+  </data>
+  <data name="RefusalRebaseRange" xml:space="preserve">
+    <value>Asura không thể lập kế hoạch rebase cho các commit đó. Hãy chọn lại các commit rồi thử lại.</value>
+  </data>
+  <data name="RefusalRecentRepositories" xml:space="preserve">
+    <value>Asura không thể đọc danh sách kho lưu trữ gần đây. Hãy mở kho lưu trữ bằng cách chọn thư mục của nó.</value>
+  </data>
+  <data name="RefusalRepositoryDestination" xml:space="preserve">
+    <value>Asura không thể tạo kho lưu trữ tại đó. Hãy chọn một thư mục trống có quyền ghi và tên nhánh hợp lệ, rồi thử lại.</value>
+  </data>
+  <data name="RefusalSpecialist" xml:space="preserve">
+    <value>Asura không thể tải chế độ xem này cho mục đang chọn. Hãy làm mới rồi chọn lại.</value>
+  </data>
+  <data name="RemoteEditorNameEmpty" xml:space="preserve">
+    <value>Nhập tên cho remote.</value>
+  </data>
+  <data name="RemoteEditorNameName" xml:space="preserve">
+    <value>Tên remote</value>
+  </data>
+  <data name="RemoteEditorRemoteURLName" xml:space="preserve">
+    <value>URL remote</value>
+  </data>
+  <data name="RemoteEditorSubtitle" xml:space="preserve">
+    <value>Git của remote sẽ kiểm tra xem URL có thể truy cập được hay không vào lần sử dụng tiếp theo.</value>
+  </data>
+  <data name="RemoteEditorURLLabel" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="RemoteEditorUrlEmpty" xml:space="preserve">
+    <value>Nhập URL của remote.</value>
+  </data>
+  <data name="RemoteField" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="RenameBranchAction" xml:space="preserve">
+    <value>Đổi tên</value>
+  </data>
+  <data name="RenameBranchDescription" xml:space="preserve">
+    <value>Chỉ tên của chính nhánh này thay đổi; upstream của nó vẫn trỏ đến vị trí cũ.</value>
+  </data>
+  <data name="RenameBranchTitle" xml:space="preserve">
+    <value>Đổi tên nhánh</value>
+  </data>
+  <data name="RepositoryBrowserEmptyBody" xml:space="preserve">
+    <value>Mở thư mục này làm kho lưu trữ, hoặc lên một cấp.</value>
+  </data>
+  <data name="RepositoryBrowserFolderPathName" xml:space="preserve">
+    <value>Đường dẫn thư mục</value>
+  </data>
+  <data name="RepositoryBrowserFoldersName" xml:space="preserve">
+    <value>Thư mục</value>
+  </data>
+  <data name="RepositoryBrowserGoToParentFolderName" xml:space="preserve">
+    <value>Lên thư mục cha</value>
+  </data>
+  <data name="RepositoryBrowserNoFoldersHereHeading" xml:space="preserve">
+    <value>Không có thư mục nào ở đây</value>
+  </data>
+  <data name="RepositoryBrowserParentFolderTooltip" xml:space="preserve">
+    <value>Thư mục cha</value>
+  </data>
+  <data name="RepositoryBrowserReadingFolderHeading" xml:space="preserve">
+    <value>Đang đọc thư mục…</value>
+  </data>
+  <data name="RepositoryBrowserRepositoryChip" xml:space="preserve">
+    <value>Kho lưu trữ</value>
+  </data>
+  <data name="RepositoryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Không có kho lưu trữ nào} other {# kho lưu trữ}}</value>
+  </data>
+  <data name="RepositoryCreationCanceledDetail" xml:space="preserve">
+    <value>Việc tạo kho lưu trữ đã bị hủy. Hãy kiểm tra thư mục đích trước khi thử lại.</value>
+  </data>
+  <data name="RepositoryFilesTitle" xml:space="preserve">
+    <value>Tệp kho lưu trữ</value>
+  </data>
+  <data name="RepositoryPickerOpenGitRepositoryTitle" xml:space="preserve">
+    <value>Mở kho lưu trữ Git</value>
+  </data>
+  <data name="RepositoryStatusAccessibleName" xml:space="preserve">
+    <value>Trạng thái kho lưu trữ: {status}</value>
+  </data>
+  <data name="RepositoryStatusConflicts" xml:space="preserve">
+    <value>Xung đột chưa giải quyết</value>
+  </data>
+  <data name="RepositoryStatusNone" xml:space="preserve">
+    <value>Chưa mở kho lưu trữ nào</value>
+  </data>
+  <data name="RepositoryStatusOpening" xml:space="preserve">
+    <value>Đang mở kho lưu trữ</value>
+  </data>
+  <data name="RepositoryStatusReady" xml:space="preserve">
+    <value>Kho lưu trữ đã sẵn sàng</value>
+  </data>
+  <data name="RepositoryStatusRunning" xml:space="preserve">
+    <value>Đang chạy thao tác Git</value>
+  </data>
+  <data name="RepositoryStatusUnavailable" xml:space="preserve">
+    <value>Kho lưu trữ không khả dụng</value>
+  </data>
+  <data name="RepositoryTerminalTitle" xml:space="preserve">
+    <value>Terminal kho lưu trữ</value>
+  </data>
+  <data name="RepositoryUrlField" xml:space="preserve">
+    <value>URL kho lưu trữ</value>
+  </data>
+  <data name="ResetNotice" xml:space="preserve">
+    <value>{mode, select, Soft {Soft reset sẽ di chuyển {branch}. Hard reset cũng sẽ hủy bỏ các chỉnh sửa trên tệp đang theo dõi. Lịch sử đã xuất bản có thể cần push dạng force-with-lease.} Mixed {Mixed reset sẽ di chuyển {branch}. Hard reset cũng sẽ hủy bỏ các chỉnh sửa trên tệp đang theo dõi. Lịch sử đã xuất bản có thể cần push dạng force-with-lease.} other {Hard reset sẽ di chuyển {branch} và hủy bỏ các chỉnh sửa trên tệp đang theo dõi. Lịch sử đã xuất bản có thể cần push dạng force-with-lease.}}</value>
+  </data>
+  <data name="RestoreFileAction" xml:space="preserve">
+    <value>Khôi phục tệp</value>
+  </data>
+  <data name="RestoreFileFormDetail" xml:space="preserve">
+    <value>Thao tác này sẽ thay thế tệp trong cây làm việc bằng phiên bản đã ghi nhận của nó. Vùng index không thay đổi.</value>
+  </data>
+  <data name="RestoreFileFormTitle" xml:space="preserve">
+    <value>Khôi phục tệp từ phiên bản</value>
+  </data>
+  <data name="RevisionCount" xml:space="preserve">
+    <value>{count, plural, =0 {Không có phiên bản nào} other {# phiên bản}}</value>
+  </data>
+  <data name="RevisionField" xml:space="preserve">
+    <value>Phiên bản</value>
+  </data>
+  <data name="RevisionRangeField" xml:space="preserve">
+    <value>Phạm vi phiên bản</value>
+  </data>
+  <data name="RevisionsMoreAvailable" xml:space="preserve">
+    <value>{revisions} · còn nữa</value>
+  </data>
+  <data name="SavePatchFailed" xml:space="preserve">
+    <value>Không thể lưu bản vá</value>
+  </data>
+  <data name="SavePatchPickerTitle" xml:space="preserve">
+    <value>Lưu bản vá</value>
+  </data>
+  <data name="SaveRevisionFailed" xml:space="preserve">
+    <value>Không thể lưu phiên bản</value>
+  </data>
+  <data name="SaveRevisionPickerTitle" xml:space="preserve">
+    <value>Lưu phiên bản</value>
+  </data>
+  <data name="SaveStashAction" xml:space="preserve">
+    <value>Lưu stash</value>
+  </data>
+  <data name="SaveStashDetail" xml:space="preserve">
+    <value>{count, plural, =0 {Stash tất cả thay đổi đang làm việc.} other {Stash # tệp đã chọn.}}</value>
+  </data>
+  <data name="SaveStashTitle" xml:space="preserve">
+    <value>Lưu stash</value>
+  </data>
+  <data name="SettingsBackgroundFetchDescription" xml:space="preserve">
+    <value>Fetch từ mọi remote mỗi năm phút khi kho lưu trữ đang mở.</value>
+  </data>
+  <data name="SettingsCharactersLabel" xml:space="preserve">
+    <value>ký tự</value>
+  </data>
+  <data name="SettingsChooseSpellingDictionaryFileName" xml:space="preserve">
+    <value>Chọn tệp từ điển chính tả</value>
+  </data>
+  <data name="SettingsCommitMessagesHeading" xml:space="preserve">
+    <value>Thông điệp commit</value>
+  </data>
+  <data name="SettingsDeleteCommandTooltip" xml:space="preserve">
+    <value>Xóa lệnh</value>
+  </data>
+  <data name="SettingsDeleteSelectedCommandName" xml:space="preserve">
+    <value>Xóa lệnh đã chọn</value>
+  </data>
+  <data name="SettingsDiffsDescription" xml:space="preserve">
+    <value>Cách các bảng Git hiển thị thay đổi. Menu Xem của bảng cũng cập nhật các cài đặt tương tự.</value>
+  </data>
+  <data name="SettingsDiffsHeading" xml:space="preserve">
+    <value>Diff</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundLabel" xml:space="preserve">
+    <value>Fetch trong nền</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundName" xml:space="preserve">
+    <value>Fetch trong nền</value>
+  </data>
+  <data name="SettingsGitCommandDescription" xml:space="preserve">
+    <value>Các lựa chọn tại đây áp dụng cho mọi bảng Git. Danh tính và chữ ký của kho lưu trữ được thiết lập trong bảng của kho đó, từ Công cụ ▸ Kho lưu trữ.</value>
+  </data>
+  <data name="SettingsGitCommandHeading" xml:space="preserve">
+    <value>Lệnh Git</value>
+  </data>
+  <data name="SettingsGitExecutableDescription" xml:space="preserve">
+    <value>Chương trình mà mỗi bảng Git chạy trên kết nối riêng của bảng đó: tên lệnh như git hoặc đường dẫn đầy đủ.</value>
+  </data>
+  <data name="SettingsGitExecutableLabel" xml:space="preserve">
+    <value>Tệp thực thi Git</value>
+  </data>
+  <data name="SettingsGitExecutableName" xml:space="preserve">
+    <value>Tệp thực thi Git</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsInDiffsName" xml:space="preserve">
+    <value>Làm nổi bật các từ đã thay đổi trong diff</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsLabel" xml:space="preserve">
+    <value>Làm nổi bật từ đã thay đổi</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesInDiffsName" xml:space="preserve">
+    <value>Bỏ qua các thay đổi khoảng trắng trong diff</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesLabel" xml:space="preserve">
+    <value>Bỏ qua thay đổi khoảng trắng</value>
+  </data>
+  <data name="SettingsNoSavedCommandsLabel" xml:space="preserve">
+    <value>Chưa có lệnh nào được lưu.</value>
+  </data>
+  <data name="SettingsPageDescription" xml:space="preserve">
+    <value>Các lựa chọn áp dụng cho mọi bảng Git. Danh tính và chữ ký của kho lưu trữ được thiết lập trong bảng của kho đó, từ Công cụ ▸ Kho lưu trữ.</value>
+  </data>
+  <data name="SettingsSavedCommandsDescription" xml:space="preserve">
+    <value>Các lệnh được lưu từ Chạy lệnh tùy chỉnh… trong bảng Git. Mọi bảng Git đều cung cấp chúng.</value>
+  </data>
+  <data name="SettingsSavedCommandsHeading" xml:space="preserve">
+    <value>Lệnh đã lưu</value>
+  </data>
+  <data name="SettingsSavedCommandsName" xml:space="preserve">
+    <value>Lệnh đã lưu</value>
+  </data>
+  <data name="SettingsShowDiffsSideBySideName" xml:space="preserve">
+    <value>Hiển thị diff song song</value>
+  </data>
+  <data name="SettingsShowSideBySideLabel" xml:space="preserve">
+    <value>Hiển thị song song</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersInDiffsName" xml:space="preserve">
+    <value>Hiển thị ký tự khoảng trắng trong diff</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersLabel" xml:space="preserve">
+    <value>Hiển thị ký tự khoảng trắng</value>
+  </data>
+  <data name="SettingsSpellingDictionaryDescription" xml:space="preserve">
+    <value>Một tệp văn bản UTF-8 trên máy tính này, mỗi dòng một từ. Tính năng Kiểm tra chính tả sẽ tra cứu các từ trong thông điệp commit tại đây.</value>
+  </data>
+  <data name="SettingsSpellingDictionaryFileName" xml:space="preserve">
+    <value>Tệp từ điển chính tả</value>
+  </data>
+  <data name="SettingsSpellingDictionaryLabel" xml:space="preserve">
+    <value>Từ điển chính tả</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideDescription" xml:space="preserve">
+    <value>Số ký tự hiển thị khi bạn nhập tiêu đề. Chỉ mang tính hướng dẫn; không bao giờ chặn commit.</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideInCharactersName" xml:space="preserve">
+    <value>Hướng dẫn độ dài tiêu đề theo ký tự</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideLabel" xml:space="preserve">
+    <value>Hướng dẫn độ dài tiêu đề</value>
+  </data>
+  <data name="SettingsWrapLongLinesInDiffsName" xml:space="preserve">
+    <value>Xuống dòng các dòng dài trong diff</value>
+  </data>
+  <data name="SettingsWrapLongLinesLabel" xml:space="preserve">
+    <value>Xuống dòng các dòng dài</value>
+  </data>
+  <data name="SignCommitsOption" xml:space="preserve">
+    <value>Ký các commit</value>
+  </data>
+  <data name="SignatureUnavailable" xml:space="preserve">
+    <value>Không thể xác minh chữ ký</value>
+  </data>
+  <data name="SigningKeyField" xml:space="preserve">
+    <value>Dấu vân tay hoặc định danh khóa ký</value>
+  </data>
+  <data name="SigningKeyManualChoice" xml:space="preserve">
+    <value>Nhập khóa bên dưới</value>
+  </data>
+  <data name="SigningKeysField" xml:space="preserve">
+    <value>Các khóa ký hiện có</value>
+  </data>
+  <data name="SourceRevisionField" xml:space="preserve">
+    <value>Bản sửa đổi nguồn</value>
+  </data>
+  <data name="SpecialistLoadingCanceled" xml:space="preserve">
+    <value>Đã hủy tải.</value>
+  </data>
+  <data name="SpecialistRepositoryChanged" xml:space="preserve">
+    <value>Kho lưu trữ đã thay đổi trong khi tải. Hãy làm mới chế độ xem này.</value>
+  </data>
+  <data name="SpecialistRepositoryClosed" xml:space="preserve">
+    <value>Kho lưu trữ không còn mở nữa.</value>
+  </data>
+  <data name="SpellingAllFound" xml:space="preserve">
+    <value>Mọi từ đều có trong từ điển này.</value>
+  </data>
+  <data name="SpellingDictionaryMissing" xml:space="preserve">
+    <value>Không tìm thấy tệp tại đường dẫn này. Hãy chọn một tệp văn bản UTF-8 có một từ trên mỗi dòng.</value>
+  </data>
+  <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
+    <value>Chọn từ điển chính tả</value>
+  </data>
+  <data name="SpellingDictionaryTooLarge" xml:space="preserve">
+    <value>Hãy chọn từ điển chính tả nhỏ hơn 8 MiB.</value>
+  </data>
+  <data name="SpellingNoDictionary" xml:space="preserve">
+    <value>Hãy chọn từ điển chính tả trong Cài đặt ▸ Git. Dùng một tệp UTF-8 có một từ trên mỗi dòng.</value>
+  </data>
+  <data name="SpellingReadFailed" xml:space="preserve">
+    <value>Asura không thể đọc từ điển chính tả. Hãy kiểm tra xem tệp từ điển còn tồn tại không, rồi thử lại.</value>
+  </data>
+  <data name="SpellingWordsToReview" xml:space="preserve">
+    <value>Các từ cần xem xét (tên riêng và định danh mã nguồn có thể là chủ ý):
+
+{words}</value>
+  </data>
+  <data name="StagedDiffTooLargeDetail" xml:space="preserve">
+    <value>Các thay đổi đã stage vượt quá giới hạn hỗ trợ. Hãy chọn một commit nhỏ hơn.</value>
+  </data>
+  <data name="StagedShowListTooltip" xml:space="preserve">
+    <value>Xem thay đổi đã stage dạng danh sách</value>
+  </data>
+  <data name="StagedShowTreeTooltip" xml:space="preserve">
+    <value>Xem thay đổi đã stage dạng cây</value>
+  </data>
+  <data name="StartingBranchField" xml:space="preserve">
+    <value>Nhánh hoặc bản sửa đổi bắt đầu</value>
+  </data>
+  <data name="StartingRevisionField" xml:space="preserve">
+    <value>Bản sửa đổi bắt đầu</value>
+  </data>
+  <data name="StashIncludeNewFilesOption" xml:space="preserve">
+    <value>Bao gồm các tệp mới</value>
+  </data>
+  <data name="StashKeepStagedOption" xml:space="preserve">
+    <value>Giữ lại các thay đổi đã stage</value>
+  </data>
+  <data name="StashPatchTitle" xml:space="preserve">
+    <value>Bản vá Stash · {reference}</value>
+  </data>
+  <data name="StashPushMessageOptionalLabel" xml:space="preserve">
+    <value>Thông điệp (tùy chọn)</value>
+  </data>
+  <data name="StashPushStashButton" xml:space="preserve">
+    <value>Stash</value>
+  </data>
+  <data name="StashPushStashChangesTitle" xml:space="preserve">
+    <value>Stash các thay đổi</value>
+  </data>
+  <data name="StashPushStashMessageName" xml:space="preserve">
+    <value>Thông điệp stash</value>
+  </data>
+  <data name="StashPushSubtitle" xml:space="preserve">
+    <value>Các thay đổi đang làm việc sẽ chuyển vào danh sách stash và cây làm việc quay về HEAD.</value>
+  </data>
+  <data name="StatisticsCommitsLabel" xml:space="preserve">
+    <value>Số commit</value>
+  </data>
+  <data name="StatisticsContributorLabel" xml:space="preserve">
+    <value>Người đóng góp</value>
+  </data>
+  <data name="StatisticsContributorsByCommitCountName" xml:space="preserve">
+    <value>Người đóng góp theo số commit</value>
+  </data>
+  <data name="StatisticsNoCommitsYetLabel" xml:space="preserve">
+    <value>Chưa có commit nào.</value>
+  </data>
+  <data name="StatisticsRepositorySizeTreemapName" xml:space="preserve">
+    <value>Biểu đồ cây kích thước kho lưu trữ</value>
+  </data>
+  <data name="StatisticsRepositoryStatisticsTitle" xml:space="preserve">
+    <value>Thống kê kho lưu trữ</value>
+  </data>
+  <data name="StatisticsSubtitle" xml:space="preserve">
+    <value>Kích thước blob được theo dõi tại HEAD. Mỗi hình chữ nhật biểu thị một thư mục cấp cao nhất; nội dung submodule được tính trong kho lưu trữ riêng của nó.</value>
+  </data>
+  <data name="SubjectGuideRange" xml:space="preserve">
+    <value>Nhập một số nguyên từ {minimum} đến {maximum}.</value>
+  </data>
+  <data name="SubmoduleAction" xml:space="preserve">
+    <value>{action, select, Add {Thêm} Initialize {Khởi tạo} Update {Cập nhật} Sync {Đồng bộ} other {Gỡ bỏ}}</value>
+  </data>
+  <data name="SubmoduleActionFailed" xml:space="preserve">
+    <value>Không thể hoàn tất thao tác submodule. Hãy làm mới rồi thử lại.</value>
+  </data>
+  <data name="SubmoduleActionsLabel" xml:space="preserve">
+    <value>Thao tác</value>
+  </data>
+  <data name="SubmoduleActionsName" xml:space="preserve">
+    <value>Thao tác</value>
+  </data>
+  <data name="SubmoduleActionsTooltip" xml:space="preserve">
+    <value>Làm mới, cập nhật hoặc so sánh submodule này</value>
+  </data>
+  <data name="SubmoduleCheckedOutRevisionLabel" xml:space="preserve">
+    <value>Bản sửa đổi đã checkout</value>
+  </data>
+  <data name="SubmoduleCheckoutRevisionName" xml:space="preserve">
+    <value>Bản sửa đổi đã checkout của submodule</value>
+  </data>
+  <data name="SubmoduleCompareHint" xml:space="preserve">
+    <value>Chọn So sánh bản đã ghi và bản checkout từ Thao tác để liệt kê các tệp khác nhau.</value>
+  </data>
+  <data name="SubmoduleCompareRecordedAndCheckoutMenu" xml:space="preserve">
+    <value>So sánh bản đã ghi và bản checkout</value>
+  </data>
+  <data name="SubmoduleComparisonNote" xml:space="preserve">
+    <value>Đang hiển thị bản sửa đổi đã checkout so với bản sửa đổi đã ghi. Các chỉnh sửa cục bộ chưa commit được hiển thị trong bảng điều khiển submodule đã mở.</value>
+  </data>
+  <data name="SubmoduleConfirmHeading" xml:space="preserve">
+    <value>{action, select, Add {Thêm submodule “{path}”?} Initialize {Khởi tạo submodule “{path}”?} Update {Cập nhật submodule “{path}”?} Sync {Đồng bộ submodule “{path}”?} other {Gỡ bỏ submodule “{path}”?}}</value>
+  </data>
+  <data name="SubmoduleDialogTitle" xml:space="preserve">
+    <value>Submodule {path}</value>
+  </data>
+  <data name="SubmoduleDirtyNotice" xml:space="preserve">
+    <value>Submodule này có chỉnh sửa cục bộ. Git có thể từ chối chuyển checkout cho đến khi chúng được lưu.</value>
+  </data>
+  <data name="SubmoduleField" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="SubmoduleFormDetail" xml:space="preserve">
+    <value>Cập nhật và khởi tạo chạy đệ quy. Gỡ bỏ một submodule sẽ stage việc xóa nó trong kho lưu trữ cha.</value>
+  </data>
+  <data name="SubmoduleFormTitle" xml:space="preserve">
+    <value>{action, select, Add {Thêm submodule} Initialize {Khởi tạo submodule} Update {Cập nhật submodule} Sync {Đồng bộ submodule} other {Gỡ bỏ submodule}}</value>
+  </data>
+  <data name="SubmoduleInitializeMenu" xml:space="preserve">
+    <value>Khởi tạo…</value>
+  </data>
+  <data name="SubmoduleNoLongerRecorded" xml:space="preserve">
+    <value>Submodule này không còn được ghi nhận trong kho lưu trữ.</value>
+  </data>
+  <data name="SubmoduleNotCheckedOut" xml:space="preserve">
+    <value>Chưa checkout</value>
+  </data>
+  <data name="SubmoduleOpenFailed" xml:space="preserve">
+    <value>Không thể mở submodule</value>
+  </data>
+  <data name="SubmoduleOpenSubmoduleButton" xml:space="preserve">
+    <value>Mở submodule</value>
+  </data>
+  <data name="SubmodulePathField" xml:space="preserve">
+    <value>Đường dẫn submodule</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
+    <value>Bản sửa đổi đã ghi: {revision}</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionLabel" xml:space="preserve">
+    <value>Bản sửa đổi đã ghi</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionName" xml:space="preserve">
+    <value>Bản sửa đổi submodule được ghi trong index cha</value>
+  </data>
+  <data name="SubmoduleRecursiveNotice" xml:space="preserve">
+    <value>Thao tác được áp dụng đệ quy cho submodule này.</value>
+  </data>
+  <data name="SubmoduleSameFiles" xml:space="preserve">
+    <value>Bản sửa đổi đã ghi và bản sửa đổi đã checkout chứa cùng các tệp.</value>
+  </data>
+  <data name="SubmoduleSelectFileHint" xml:space="preserve">
+    <value>Chọn một tệp để xem tệp đó đã thay đổi như thế nào.</value>
+  </data>
+  <data name="SubmoduleSelectedSubmoduleFilePatchName" xml:space="preserve">
+    <value>Bản vá tệp submodule đã chọn</value>
+  </data>
+  <data name="SubmoduleStateClean" xml:space="preserve">
+    <value>Đã khởi tạo · sạch</value>
+  </data>
+  <data name="SubmoduleStateCleanMoved" xml:space="preserve">
+    <value>Đã khởi tạo · sạch · checkout khác với bản sửa đổi đã ghi</value>
+  </data>
+  <data name="SubmoduleStateDirty" xml:space="preserve">
+    <value>Đã khởi tạo · có thay đổi cục bộ</value>
+  </data>
+  <data name="SubmoduleStateDirtyMoved" xml:space="preserve">
+    <value>Đã khởi tạo · có thay đổi cục bộ · checkout khác với bản sửa đổi đã ghi</value>
+  </data>
+  <data name="SubmoduleStateNotInitialized" xml:space="preserve">
+    <value>Chưa khởi tạo</value>
+  </data>
+  <data name="SubmoduleSubmoduleRevisionChangesName" xml:space="preserve">
+    <value>Thay đổi bản sửa đổi submodule</value>
+  </data>
+  <data name="SubmoduleSubmoduleTitle" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="SubmoduleSyncConfiguredURLMenu" xml:space="preserve">
+    <value>Đồng bộ URL đã cấu hình…</value>
+  </data>
+  <data name="SubmoduleUpdateCheckoutMenu" xml:space="preserve">
+    <value>Cập nhật checkout…</value>
+  </data>
+  <data name="SwitchToNewBranchOption" xml:space="preserve">
+    <value>Chuyển sang nhánh mới</value>
+  </data>
+  <data name="TagCreateCreateTagButton" xml:space="preserve">
+    <value>Tạo thẻ</value>
+  </data>
+  <data name="TagCreateCreateTagTitle" xml:space="preserve">
+    <value>Tạo thẻ</value>
+  </data>
+  <data name="TagCreateMessageOptionalLabel" xml:space="preserve">
+    <value>Thông điệp (tùy chọn)</value>
+  </data>
+  <data name="TagCreateNameEmpty" xml:space="preserve">
+    <value>Nhập tên cho thẻ.</value>
+  </data>
+  <data name="TagCreateSubtitle" xml:space="preserve">
+    <value>Thẻ đánh dấu commit HEAD hiện tại. Thêm thông điệp sẽ tạo thành thẻ có chú thích.</value>
+  </data>
+  <data name="TagCreateTagMessageName" xml:space="preserve">
+    <value>Thông điệp thẻ</value>
+  </data>
+  <data name="TagCreateTagNameName" xml:space="preserve">
+    <value>Tên thẻ</value>
+  </data>
+  <data name="TagDeleteAlsoDeleteTheTagOnRemotesName" xml:space="preserve">
+    <value>Đồng thời xóa thẻ trên các remote</value>
+  </data>
+  <data name="TagDeleteConfirmDeleteTagName" xml:space="preserve">
+    <value>Xác nhận xóa thẻ</value>
+  </data>
+  <data name="TagDeleteDeleteTagButton" xml:space="preserve">
+    <value>Xóa thẻ</value>
+  </data>
+  <data name="TagDeleteDetail" xml:space="preserve">
+    <value>Xóa thẻ khỏi kho lưu trữ này mà không ảnh hưởng đến các commit mà nó trỏ tới.</value>
+  </data>
+  <data name="TagDeleteRemotesOption" xml:space="preserve">
+    <value>Đồng thời xóa trên các remote ({remotes})</value>
+  </data>
+  <data name="TagDeleteTitle" xml:space="preserve">
+    <value>Xóa thẻ “{name}”?</value>
+  </data>
+  <data name="TargetRevisionField" xml:space="preserve">
+    <value>Bản sửa đổi đích</value>
+  </data>
+  <data name="TaskAddPatternAction" xml:space="preserve">
+    <value>Thêm mẫu</value>
+  </data>
+  <data name="TaskApplyPatchAction" xml:space="preserve">
+    <value>Áp dụng bản vá</value>
+  </data>
+  <data name="TaskApplyPatchDetail" xml:space="preserve">
+    <value>Áp dụng bản vá dạng unified lên cây làm việc. Git sẽ kiểm tra ngữ cảnh của bản vá trước khi ghi tệp.</value>
+  </data>
+  <data name="TaskApplyPatchTitle" xml:space="preserve">
+    <value>Áp dụng bản vá</value>
+  </data>
+  <data name="TaskBenchmarkTitle" xml:space="preserve">
+    <value>Thời gian đọc trạng thái</value>
+  </data>
+  <data name="TaskBisectStartAction" xml:space="preserve">
+    <value>Bắt đầu Bisect</value>
+  </data>
+  <data name="TaskBisectStartDetail" xml:space="preserve">
+    <value>Git sẽ checkout các commit ứng viên giữa các bản sửa đổi này. Đánh dấu từng mục là tốt, lỗi hoặc bỏ qua trong bảng điều khiển thao tác.</value>
+  </data>
+  <data name="TaskBisectStartTitle" xml:space="preserve">
+    <value>Bắt đầu Bisect</value>
+  </data>
+  <data name="TaskBlameAction" xml:space="preserve">
+    <value>Hiển thị Blame</value>
+  </data>
+  <data name="TaskBlameTitle" xml:space="preserve">
+    <value>Blame tệp</value>
+  </data>
+  <data name="TaskConflictForecastDetail" xml:space="preserve">
+    <value>Chạy thử một lượt merge mà không di chuyển nhánh hay làm thay đổi index hoặc cây làm việc.</value>
+  </data>
+  <data name="TaskConflictForecastTitle" xml:space="preserve">
+    <value>Xem trước xung đột merge</value>
+  </data>
+  <data name="TaskDefaultDetail" xml:space="preserve">
+    <value>Xem lại phạm vi của thao tác này trước khi chạy.</value>
+  </data>
+  <data name="TaskExportPatchAction" xml:space="preserve">
+    <value>Xuất bản vá</value>
+  </data>
+  <data name="TaskExportPatchTitle" xml:space="preserve">
+    <value>Xuất bản vá</value>
+  </data>
+  <data name="TaskExternalDiffAction" xml:space="preserve">
+    <value>Mở công cụ Diff</value>
+  </data>
+  <data name="TaskExternalDiffTitle" xml:space="preserve">
+    <value>Công cụ Diff ngoài</value>
+  </data>
+  <data name="TaskExternalMergeAction" xml:space="preserve">
+    <value>Mở công cụ Merge</value>
+  </data>
+  <data name="TaskExternalMergeTitle" xml:space="preserve">
+    <value>Công cụ Merge ngoài</value>
+  </data>
+  <data name="TaskIgnorePatternDetail" xml:space="preserve">
+    <value>Thêm một mẫu vào cuối tệp .gitignore. Các tệp đang được theo dõi vẫn tiếp tục được theo dõi.</value>
+  </data>
+  <data name="TaskIgnorePatternTitle" xml:space="preserve">
+    <value>Thêm mẫu bỏ qua</value>
+  </data>
+  <data name="TaskLfsLockAction" xml:space="preserve">
+    <value>Khóa</value>
+  </data>
+  <data name="TaskLfsTitle" xml:space="preserve">
+    <value>{task, select, LfsInstall {Git LFS · Cài đặt} LfsFetch {Git LFS · Fetch} LfsPull {Git LFS · Pull} LfsTrack {Git LFS · Theo dõi} LfsUntrack {Git LFS · Ngừng theo dõi} LfsLock {Git LFS · Khóa} LfsUnlock {Git LFS · Mở khóa} other {Git LFS · Trạng thái}}</value>
+  </data>
+  <data name="TaskLfsTrackAction" xml:space="preserve">
+    <value>Theo dõi</value>
+  </data>
+  <data name="TaskLfsUnlockAction" xml:space="preserve">
+    <value>Mở khóa</value>
+  </data>
+  <data name="TaskLfsUntrackAction" xml:space="preserve">
+    <value>Ngừng theo dõi</value>
+  </data>
+  <data name="TaskPreviewAction" xml:space="preserve">
+    <value>Xem trước</value>
+  </data>
+  <data name="TaskPruneAction" xml:space="preserve">
+    <value>Dọn dẹp</value>
+  </data>
+  <data name="TaskPruneRemoteTitle" xml:space="preserve">
+    <value>Dọn dẹp nhánh remote</value>
+  </data>
+  <data name="TaskRangeHistoryAction" xml:space="preserve">
+    <value>Hiển thị lịch sử</value>
+  </data>
+  <data name="TaskRangeHistoryTitle" xml:space="preserve">
+    <value>Lịch sử dòng</value>
+  </data>
+  <data name="TaskRunAction" xml:space="preserve">
+    <value>Chạy</value>
+  </data>
+  <data name="TaskSetUpstreamAction" xml:space="preserve">
+    <value>Đặt nhánh theo dõi</value>
+  </data>
+  <data name="TaskSetUpstreamTitle" xml:space="preserve">
+    <value>Đặt nhánh theo dõi</value>
+  </data>
+  <data name="TaskSignatureAction" xml:space="preserve">
+    <value>Xác minh chữ ký</value>
+  </data>
+  <data name="TaskSignatureTitle" xml:space="preserve">
+    <value>Chữ ký commit</value>
+  </data>
+  <data name="TaskStatisticsTitle" xml:space="preserve">
+    <value>Thống kê kho lưu trữ</value>
+  </data>
+  <data name="TaskUnsetUpstreamAction" xml:space="preserve">
+    <value>Gỡ bỏ nhánh theo dõi</value>
+  </data>
+  <data name="TaskUnsetUpstreamTitle" xml:space="preserve">
+    <value>Gỡ bỏ nhánh theo dõi</value>
+  </data>
+  <data name="TrackingBranchField" xml:space="preserve">
+    <value>Nhánh theo dõi</value>
+  </data>
+  <data name="UnbornBranchStatus" xml:space="preserve">
+    <value>{branch} (chưa có commit)</value>
+  </data>
+  <data name="UnresolvedFileCount" xml:space="preserve">
+    <value>{count, plural, =0 {Không có tệp chưa giải quyết} other {# tệp chưa giải quyết}}</value>
+  </data>
+  <data name="UnstagedShowListTooltip" xml:space="preserve">
+    <value>Xem thay đổi chưa stage dạng danh sách</value>
+  </data>
+  <data name="UnstagedShowTreeTooltip" xml:space="preserve">
+    <value>Xem thay đổi chưa stage dạng cây</value>
+  </data>
+  <data name="WorkflowChooseFieldName" xml:space="preserve">
+    <value>Chọn {field}</value>
+  </data>
+  <data name="WorkflowValueRequired" xml:space="preserve">
+    <value>Nhập một giá trị để tiếp tục.</value>
+  </data>
+  <data name="WorktreeChooseFolderForBranchTitle" xml:space="preserve">
+    <value>Chọn thư mục cho “{branch}”</value>
+  </data>
+  <data name="WorktreeChooseFolderTitle" xml:space="preserve">
+    <value>Chọn thư mục cho worktree</value>
+  </data>
+  <data name="WorktreeField" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="WorktreeFormTitle" xml:space="preserve">
+    <value>{action, select, Lock {Khóa worktree} Unlock {Mở khóa worktree} other {Gỡ bỏ worktree}}</value>
+  </data>
+  <data name="WorktreeLockAction" xml:space="preserve">
+    <value>Khóa</value>
+  </data>
+  <data name="WorktreeLockDetail" xml:space="preserve">
+    <value>Worktree đã khóa vẫn được đăng ký ngay cả khi thư mục của nó nằm trên ổ đĩa chưa kết nối.</value>
+  </data>
+  <data name="WorktreePathField" xml:space="preserve">
+    <value>Đường dẫn worktree</value>
+  </data>
+  <data name="WorktreeRemoveAction" xml:space="preserve">
+    <value>Gỡ bỏ worktree</value>
+  </data>
+  <data name="WorktreeRemoveDetail" xml:space="preserve">
+    <value>Git chỉ gỡ bỏ các worktree sạch. Các worktree có chỉnh sửa cục bộ hoặc đang bị khóa sẽ không bị gỡ bỏ.</value>
+  </data>
+  <data name="WorktreeRemoveVerb" xml:space="preserve">
+    <value>Gỡ bỏ</value>
+  </data>
+  <data name="WorktreeUnlockAction" xml:space="preserve">
+    <value>Mở khóa</value>
+  </data>
+</root>

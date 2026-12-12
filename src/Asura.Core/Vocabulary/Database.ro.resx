@@ -1,0 +1,1377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFileFailed" xml:space="preserve">
+    <value>Asura nu a putut adăuga fișierul selectat. {reason}</value>
+  </data>
+  <data name="AddFilterConditionName" xml:space="preserve">
+    <value>Adaugă o condiție de filtrare</value>
+  </data>
+  <data name="AddFilterConditionTooltip" xml:space="preserve">
+    <value>Adaugă o condiție</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Adaugă rând</value>
+  </data>
+  <data name="AddRowMenuName" xml:space="preserve">
+    <value>Adaugă un rând în baza de date din meniul contextual</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Adaugă un rând în baza de date</value>
+  </data>
+  <data name="AddRowTooltip" xml:space="preserve">
+    <value>Adaugă un rând</value>
+  </data>
+  <data name="ApplyCellEditorName" xml:space="preserve">
+    <value>Aplică valoarea din editorul de celulă al bazei de date</value>
+  </data>
+  <data name="ApplyFilterName" xml:space="preserve">
+    <value>Aplică filtrul tabelului</value>
+  </data>
+  <data name="CatalogExtractionTimedOut" xml:space="preserve">
+    <value>Extragerea catalogului s-a oprit după {seconds} secunde.</value>
+  </data>
+  <data name="CatalogFirstObjectsOnly" xml:space="preserve">
+    <value>Au fost încărcate doar primele {loaded} din {total} obiecte.</value>
+  </data>
+  <data name="CatalogIntrinsicLimit" xml:space="preserve">
+    <value>Catalogul de simboluri intrinseci a atins limita de siguranță pentru metadate.</value>
+  </data>
+  <data name="CatalogIntrinsicTimedOut" xml:space="preserve">
+    <value>Extragerea simbolurilor intrinseci s-a oprit după {seconds} secunde.</value>
+  </data>
+  <data name="CatalogIntrinsicUnavailable" xml:space="preserve">
+    <value>Metadatele SQL intrinseci nu au fost disponibile pentru această conexiune.</value>
+  </data>
+  <data name="CatalogParameterCountLimit" xml:space="preserve">
+    <value>Catalogul de rutine a atins limita de siguranță pentru numărul de parametri.</value>
+  </data>
+  <data name="CatalogRoutineArityContradicts" xml:space="preserve">
+    <value>Lista de rutine omite „{routine}” deoarece numărul de argumente contrazice parametrii săi.</value>
+  </data>
+  <data name="CatalogRoutineArityInvalid" xml:space="preserve">
+    <value>Lista de rutine omite „{routine}” deoarece metadatele privind numărul de argumente nu sunt valide.</value>
+  </data>
+  <data name="CatalogRoutineArityTooLarge" xml:space="preserve">
+    <value>Lista de rutine omite „{routine}” deoarece numărul de argumente depășește limita de siguranță.</value>
+  </data>
+  <data name="CatalogRoutineBudgetSpent" xml:space="preserve">
+    <value>Catalogul de rutine nu a mai avut buget disponibil pentru metadate.</value>
+  </data>
+  <data name="CatalogRoutineCountLimit" xml:space="preserve">
+    <value>Catalogul de rutine a atins limita de siguranță pentru numărul de rutine.</value>
+  </data>
+  <data name="CatalogRoutineLimit" xml:space="preserve">
+    <value>Catalogul de rutine a atins limita de siguranță pentru metadate.</value>
+  </data>
+  <data name="CatalogRoutineParametersInconsistent" xml:space="preserve">
+    <value>Lista de rutine omite „{routine}” deoarece metadatele parametrilor săi sunt inconsistente.</value>
+  </data>
+  <data name="CatalogRoutineSizeLimit" xml:space="preserve">
+    <value>Catalogul de rutine a atins limita de siguranță pentru dimensiunea metadatelor.</value>
+  </data>
+  <data name="CatalogRoutineTimedOut" xml:space="preserve">
+    <value>Extragerea rutinelor s-a oprit după {seconds} secunde.</value>
+  </data>
+  <data name="CatalogRoutinesUnavailable" xml:space="preserve">
+    <value>Metadatele rutinelor nu au fost disponibile pentru această conexiune.</value>
+  </data>
+  <data name="CatalogSizeLimit" xml:space="preserve">
+    <value>Catalogul a atins limita de siguranță pentru dimensiunea metadatelor.</value>
+  </data>
+  <data name="CellEditorDialogName" xml:space="preserve">
+    <value>Fereastra editorului de celulă al bazei de date</value>
+  </data>
+  <data name="CellEditorTitle" xml:space="preserve">
+    <value>Editor de celulă</value>
+  </data>
+  <data name="CellEditorValueName" xml:space="preserve">
+    <value>Valoarea din editorul de celulă pentru {column}</value>
+  </data>
+  <data name="ChooseFileForColumnTitle" xml:space="preserve">
+    <value>Alege un fișier pentru „{column}”</value>
+  </data>
+  <data name="ChooseFilterColumnAndOperator" xml:space="preserve">
+    <value>Alege mai întâi o coloană și un operator.</value>
+  </data>
+  <data name="ClearFilterName" xml:space="preserve">
+    <value>Golește filtrul tabelului</value>
+  </data>
+  <data name="ClipboardCopyTooLarge" xml:space="preserve">
+    <value>Datele sunt prea mari pentru clipboard. Exportă pagina curentă într-un fișier.</value>
+  </data>
+  <data name="ClipboardNoText" xml:space="preserve">
+    <value>Clipboardul nu conține text.</value>
+  </data>
+  <data name="ClipboardValueTooLarge" xml:space="preserve">
+    <value>Valoarea din clipboard depășește 16 MiB.</value>
+  </data>
+  <data name="ClipboardWriteFailed" xml:space="preserve">
+    <value>Asura nu a putut copia în clipboard. {reason}</value>
+  </data>
+  <data name="CloseCellEditorName" xml:space="preserve">
+    <value>Închide editorul de celulă al bazei de date</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Închide panoul Bază de date</value>
+  </data>
+  <data name="CloseRowInspectorName" xml:space="preserve">
+    <value>Închide inspectorul de rând</value>
+  </data>
+  <data name="CloseRowInspectorTooltip" xml:space="preserve">
+    <value>Închide inspectorul de rând</value>
+  </data>
+  <data name="ColumnNotEditable" xml:space="preserve">
+    <value>{column} necesită o valoare care nu poate fi editată în siguranță aici. Editeaz-o prin SQL.</value>
+  </data>
+  <data name="ColumnNotNullable" xml:space="preserve">
+    <value>{column} nu permite NULL.</value>
+  </data>
+  <data name="ColumnRequiresBoolean" xml:space="preserve">
+    <value>{column} necesită true sau false.</value>
+  </data>
+  <data name="ColumnRequiresFile" xml:space="preserve">
+    <value>{column} necesită o valoare de tip fișier.</value>
+  </data>
+  <data name="ColumnRequiresValue" xml:space="preserve">
+    <value>{column} necesită o valoare.</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Numele conexiunii este obligatoriu.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Conectat la {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Se conectează la {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Nu s-a putut conecta la {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Fără conexiune</value>
+  </data>
+  <data name="ConnectionStringUnreadable" xml:space="preserve">
+    <value>Asura nu poate citi acest șir de conexiune pentru {driver}. Verifică formatul sau alege Parametri și completează câmpurile.</value>
+  </data>
+  <data name="ConnectionSummaryName" xml:space="preserve">
+    <value>Rezumatul conexiunii</value>
+  </data>
+  <data name="CopyCellValue" xml:space="preserve">
+    <value>Copiază valoarea celulei</value>
+  </data>
+  <data name="CopyCellValueName" xml:space="preserve">
+    <value>Copiază valoarea celulei active din baza de date</value>
+  </data>
+  <data name="CopyColumnValues" xml:space="preserve">
+    <value>Copiază toate valorile coloanei</value>
+  </data>
+  <data name="CopyColumnValuesName" xml:space="preserve">
+    <value>Copiază toate valorile din coloana activă a bazei de date</value>
+  </data>
+  <data name="CopyObjectNameName" xml:space="preserve">
+    <value>Copiază numele acestui obiect</value>
+  </data>
+  <data name="CopyRow" xml:space="preserve">
+    <value>Copiază rândul</value>
+  </data>
+  <data name="CopyRowAs" xml:space="preserve">
+    <value>Copiază rândul ca</value>
+  </data>
+  <data name="CopyRowAsCsvName" xml:space="preserve">
+    <value>Copiază rândul selectat din baza de date ca CSV</value>
+  </data>
+  <data name="CopyRowAsInsertName" xml:space="preserve">
+    <value>Copiază rândul selectat din baza de date ca instrucțiune SQL INSERT</value>
+  </data>
+  <data name="CopyRowAsInsertTooltip" xml:space="preserve">
+    <value>Copiază un INSERT executabil pentru baza de date activă.</value>
+  </data>
+  <data name="CopyRowAsInsertUnavailable" xml:space="preserve">
+    <value>Copierea ca INSERT necesită rânduri dintr-un singur tabel.</value>
+  </data>
+  <data name="CopyRowAsJsonName" xml:space="preserve">
+    <value>Copiază rândul selectat din baza de date ca JSON</value>
+  </data>
+  <data name="CopyRowAsName" xml:space="preserve">
+    <value>Copiază rândul selectat din baza de date ca</value>
+  </data>
+  <data name="CopyRowFailed" xml:space="preserve">
+    <value>Asura nu a putut copia rândul selectat. {reason}</value>
+  </data>
+  <data name="CopyRowName" xml:space="preserve">
+    <value>Copiază rândul selectat din baza de date</value>
+  </data>
+  <data name="CopyValueFailed" xml:space="preserve">
+    <value>Asura nu a putut copia valoarea selectată. {reason}</value>
+  </data>
+  <data name="CsvColumnNameTooLong" xml:space="preserve">
+    <value>Numele unei coloane din primul rând al fișierului CSV depășește {limit} de caractere. Scurtează-l, apoi importă din nou.</value>
+  </data>
+  <data name="CsvColumnNotText" xml:space="preserve">
+    <value>Coloana „{column}” nu poate stoca text, deci nu poate fi importată din CSV.</value>
+  </data>
+  <data name="CsvDuplicateColumns" xml:space="preserve">
+    <value>{count, plural, one {Numele coloanelor dintr-un fișier CSV trebuie să fie unice, dar {names} apare de mai multe ori. Redenumește coloanele repetate, apoi importă din nou.} few {Numele coloanelor dintr-un fișier CSV trebuie să fie unice, dar {names} apar de mai multe ori. Redenumește coloanele repetate, apoi importă din nou.} other {Numele coloanelor dintr-un fișier CSV trebuie să fie unice, dar {names} apar de mai multe ori. Redenumește coloanele repetate, apoi importă din nou.}}</value>
+  </data>
+  <data name="CsvEmpty" xml:space="preserve">
+    <value>Fișierul CSV este gol. Alege un fișier al cărui prim rând conține numele coloanelor.</value>
+  </data>
+  <data name="CsvFileTooLarge" xml:space="preserve">
+    <value>Fișierul CSV este prea mare pentru import. Importă un fișier de cel mult 16 MB sau împarte-l în fișiere mai mici.</value>
+  </data>
+  <data name="CsvGeneratedColumn" xml:space="preserve">
+    <value>Coloana CSV „{column}” este completată automat de baza de date, deci nu poate fi importată.</value>
+  </data>
+  <data name="CsvMissingColumnName" xml:space="preserve">
+    <value>Fiecare coloană trebuie să aibă un nume în primul rând al fișierului CSV. Adaugă numele lipsă, apoi importă din nou.</value>
+  </data>
+  <data name="CsvNoRows" xml:space="preserve">
+    <value>Fișierul CSV nu are rânduri de date.</value>
+  </data>
+  <data name="CsvQuoteInsideValue" xml:space="preserve">
+    <value>Fișierul CSV are ghilimele în interiorul unei valori neîncadrate între ghilimele, la caracterul {position, number}. Încadrează valoarea între ghilimele și dublează ghilimelele din interior, apoi importă din nou.</value>
+  </data>
+  <data name="CsvReadFailed" xml:space="preserve">
+    <value>Asura nu a putut citi fișierul CSV. Verifică dacă este text separat prin virgulă cu numele coloanelor pe primul rând, apoi importă din nou.</value>
+  </data>
+  <data name="CsvRowError" xml:space="preserve">
+    <value>Rând CSV {row, number}: {error}</value>
+  </data>
+  <data name="CsvRowWidthMismatch" xml:space="preserve">
+    <value>Rândul {row, number} al fișierului CSV are {values, plural, one {# valoare} few {# valori} other {# de valori}}, dar antetul are {columns, plural, one {# coloană} few {# coloane} other {# de coloane}}. Corectează acel rând, apoi importă din nou.</value>
+  </data>
+  <data name="CsvTextAfterQuote" xml:space="preserve">
+    <value>Fișierul CSV conține text după ghilimelele de închidere, la caracterul {position, number}. Corectează încadrarea între ghilimele, apoi importă din nou.</value>
+  </data>
+  <data name="CsvTooLargeToStage" xml:space="preserve">
+    <value>Importul este prea mare pentru a fi pregătit dintr-o dată. Importă mai puține rânduri o dată.</value>
+  </data>
+  <data name="CsvTooManyCells" xml:space="preserve">
+    <value>Importul ar modifica mai mult de {limit} de celule. Importă mai puține rânduri o dată.</value>
+  </data>
+  <data name="CsvTooManyColumns" xml:space="preserve">
+    <value>Un rând al fișierului CSV are mai mult de {count, plural, one {# coloană} few {# coloane} other {# de coloane}}. Elimină coloanele suplimentare, apoi importă din nou.</value>
+  </data>
+  <data name="CsvTooManyRows" xml:space="preserve">
+    <value>Fișierul CSV are mai mult de {limit} de rânduri. Împarte-l în fișiere cu cel mult acest număr de rânduri, apoi importă-le pe rând.</value>
+  </data>
+  <data name="CsvUnclosedQuote" xml:space="preserve">
+    <value>Fișierul CSV se termină în interiorul unei valori între ghilimele. Adaugă ghilimelele de închidere lipsă, apoi importă din nou.</value>
+  </data>
+  <data name="CsvUnknownColumn" xml:space="preserve">
+    <value>Coloana CSV „{column}” nu există în acest tabel.</value>
+  </data>
+  <data name="CurrentDatabaseName" xml:space="preserve">
+    <value>Baza de date curentă</value>
+  </data>
+  <data name="DatabasePerspectiveDiagram" xml:space="preserve">
+    <value>Diagramă ER</value>
+  </data>
+  <data name="DatabasePerspectiveDiagramName" xml:space="preserve">
+    <value>Afișează diagrama ER Mermaid a bazei de date</value>
+  </data>
+  <data name="DatabasePerspectiveName" xml:space="preserve">
+    <value>Vizualizare bază de date</value>
+  </data>
+  <data name="DatabasePerspectiveObjects" xml:space="preserve">
+    <value>Obiecte</value>
+  </data>
+  <data name="DatabasePerspectiveObjectsName" xml:space="preserve">
+    <value>Afișează obiectele bazei de date</value>
+  </data>
+  <data name="DatabaseProfileValidationConnectionString" xml:space="preserve">
+    <value>O conexiune salvată la baza de date necesită un șir de conexiune.</value>
+  </data>
+  <data name="DatabaseProfileValidationInlineTunnel" xml:space="preserve">
+    <value>Un tunel integrat pentru baza de date trebuie să fie un endpoint SSH.</value>
+  </data>
+  <data name="DatabaseProfileValidationTunnelBoth" xml:space="preserve">
+    <value>O conexiune la baza de date poate folosi un tunel printr-o conexiune salvată sau propriul tunel, nu ambele.</value>
+  </data>
+  <data name="DeleteRow" xml:space="preserve">
+    <value>Șterge rândul</value>
+  </data>
+  <data name="DeleteRowMenuName" xml:space="preserve">
+    <value>Șterge rândul selectat din baza de date din meniul contextual</value>
+  </data>
+  <data name="DeleteRowsMenu" xml:space="preserve">
+    <value>{count, plural, one {Șterge # rând} few {Șterge # rânduri} other {Șterge # de rânduri}}</value>
+  </data>
+  <data name="DeleteRowsName" xml:space="preserve">
+    <value>Șterge rândurile selectate din baza de date</value>
+  </data>
+  <data name="DeleteRowsTooltip" xml:space="preserve">
+    <value>Șterge rândurile selectate</value>
+  </data>
+  <data name="DiagramChangedWhileSaving" xml:space="preserve">
+    <value>Diagrama bazei de date s-a modificat cât timp fereastra de salvare a fost deschisă. Salveaz-o din nou.</value>
+  </data>
+  <data name="DiagramCopyFailed" xml:space="preserve">
+    <value>Asura nu a putut copia diagrama. {reason}</value>
+  </data>
+  <data name="DiagramCopySource" xml:space="preserve">
+    <value>Copiază sursa</value>
+  </data>
+  <data name="DiagramCopySourceName" xml:space="preserve">
+    <value>Copiază sursa diagramei ER Mermaid</value>
+  </data>
+  <data name="DiagramCopySvg" xml:space="preserve">
+    <value>Copiază SVG</value>
+  </data>
+  <data name="DiagramCopySvgName" xml:space="preserve">
+    <value>Copiază SVG-ul randat al diagramei ER Mermaid</value>
+  </data>
+  <data name="DiagramFit" xml:space="preserve">
+    <value>Încadrează</value>
+  </data>
+  <data name="DiagramFitName" xml:space="preserve">
+    <value>Încadrează diagrama ER</value>
+  </data>
+  <data name="DiagramFitTooltip" xml:space="preserve">
+    <value>Încadrează întreaga diagramă</value>
+  </data>
+  <data name="DiagramMustRenderForSvg" xml:space="preserve">
+    <value>Diagrama trebuie să termine randarea înainte de a o putea exporta ca SVG. Alege Mermaid Markdown pentru a exporta schema completă fără randare.</value>
+  </data>
+  <data name="DiagramName" xml:space="preserve">
+    <value>Diagramă ER Mermaid randată</value>
+  </data>
+  <data name="DiagramRenderFailed" xml:space="preserve">
+    <value>Asura nu a putut desena diagrama ER. {reason}</value>
+  </data>
+  <data name="DiagramSave" xml:space="preserve">
+    <value>Salvează…</value>
+  </data>
+  <data name="DiagramSaveFailed" xml:space="preserve">
+    <value>Asura nu a putut salva diagrama. {reason}</value>
+  </data>
+  <data name="DiagramSaveName" xml:space="preserve">
+    <value>Salvează diagrama ER Mermaid</value>
+  </data>
+  <data name="DiagramStoppedResponding" xml:space="preserve">
+    <value>Diagrama nu mai răspunde. Redeschide-o pentru a o desena din nou.</value>
+  </data>
+  <data name="DiagramTooLargeForClipboard" xml:space="preserve">
+    <value>Această diagramă este prea mare pentru clipboard. Salveaz-o într-un fișier pentru a păstra diagrama completă.</value>
+  </data>
+  <data name="DiagramZoomInName" xml:space="preserve">
+    <value>Mărește diagrama ER</value>
+  </data>
+  <data name="DiagramZoomInTooltip" xml:space="preserve">
+    <value>Mărește</value>
+  </data>
+  <data name="DiagramZoomOutName" xml:space="preserve">
+    <value>Micșorează diagrama ER</value>
+  </data>
+  <data name="DiagramZoomOutTooltip" xml:space="preserve">
+    <value>Micșorează</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Deconectează</value>
+  </data>
+  <data name="DriverDatabasePathLabel" xml:space="preserve">
+    <value>Calea bazei de date</value>
+  </data>
+  <data name="DriverServiceLabel" xml:space="preserve">
+    <value>Serviciu</value>
+  </data>
+  <data name="DuplicateRow" xml:space="preserve">
+    <value>Duplică rândul</value>
+  </data>
+  <data name="DuplicateRowName" xml:space="preserve">
+    <value>Duplică rândul selectat din baza de date</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Editează această conexiune la baza de date</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Editează conexiunea…</value>
+  </data>
+  <data name="EditingInnoDbOnly" xml:space="preserve">
+    <value>Doar tabelele tranzacționale InnoDB permit editarea în siguranță a rândurilor.</value>
+  </data>
+  <data name="EditingKeyNotParameterizable" xml:space="preserve">
+    <value>Acest tip de cheie primară nu poate fi parametrizat în siguranță.</value>
+  </data>
+  <data name="EditingNeedsPrimaryKey" xml:space="preserve">
+    <value>Pentru editarea în siguranță a rândurilor este necesară o cheie primară.</value>
+  </data>
+  <data name="EditingNotAdvertised" xml:space="preserve">
+    <value>Această bază de date nu declară suport pentru editarea în siguranță a rândurilor.</value>
+  </data>
+  <data name="EditingRowChanged" xml:space="preserve">
+    <value>Rândul s-a modificat de când a fost încărcat.</value>
+  </data>
+  <data name="EditingViewsReadOnly" xml:space="preserve">
+    <value>Vizualizările sunt doar pentru citire.</value>
+  </data>
+  <data name="EmptyResultHint" xml:space="preserve">
+    <value>Conectează-te, apoi rulează o instrucțiune sau alege un obiect pentru a-i previzualiza rândurile.</value>
+  </data>
+  <data name="EnterConnectionStringFirst" xml:space="preserve">
+    <value>Introdu mai întâi un șir de conexiune.</value>
+  </data>
+  <data name="EnterConnectionStringOrUrl" xml:space="preserve">
+    <value>Introdu mai întâi un șir de conexiune sau un URL.</value>
+  </data>
+  <data name="EnterStatement" xml:space="preserve">
+    <value>Introdu o instrucțiune de rulat.</value>
+  </data>
+  <data name="ErrorConnectionLost" xml:space="preserve">
+    <value>Conexiunea la baza de date s-a pierdut.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Eroare de bază de date</value>
+  </data>
+  <data name="ErrorOutcomeUnknown" xml:space="preserve">
+    <value>Asura a pierdut legătura cu baza de date înainte ca aceasta să confirme rezultatul, așa că modificarea s-ar putea să fi fost aplicată sau nu. Reîncarcă datele și verifică înainte de a încerca din nou.</value>
+  </data>
+  <data name="ErrorReconnectNextStep" xml:space="preserve">
+    <value>Reconectează-te, apoi încearcă din nou.</value>
+  </data>
+  <data name="ErrorSecureConnection" xml:space="preserve">
+    <value>Asura nu a putut stabili o conexiune securizată. Verifică setările TLS ale conexiunii, apoi încearcă din nou.</value>
+  </data>
+  <data name="ErrorServerSaid" xml:space="preserve">
+    <value>Baza de date a răspuns: {reason}</value>
+  </data>
+  <data name="ErrorServerUnreachable" xml:space="preserve">
+    <value>Asura nu a putut contacta serverul bazei de date. Verifică gazda, portul și faptul că serverul rulează, apoi conectează-te din nou.</value>
+  </data>
+  <data name="ErrorStatementsMayHaveRun" xml:space="preserve">
+    <value>Este posibil ca instrucțiunile anterioare să fi rulat deja. Verifică baza de date înainte de a rula din nou.</value>
+  </data>
+  <data name="ErrorTimedOut" xml:space="preserve">
+    <value>Baza de date nu a răspuns la timp.</value>
+  </data>
+  <data name="ErrorTimedOutNextStep" xml:space="preserve">
+    <value>Verifică conexiunea, apoi încearcă din nou.</value>
+  </data>
+  <data name="ExpandedCellEditorName" xml:space="preserve">
+    <value>Editor de celulă extins</value>
+  </data>
+  <data name="ExportChooseFolder" xml:space="preserve">
+    <value>Alege un dosar în care să exporți pagina.</value>
+  </data>
+  <data name="ExportLocationUnsafe" xml:space="preserve">
+    <value>Această locație nu poate fi înlocuită în siguranță. Alege un dosar de pe acest computer, astfel încât un export întrerupt să nu deterioreze un fișier existent.</value>
+  </data>
+  <data name="ExportPage" xml:space="preserve">
+    <value>Exportă pagina…</value>
+  </data>
+  <data name="ExportPageChanged" xml:space="preserve">
+    <value>Pagina bazei de date s-a modificat cât timp fereastra de salvare a fost deschisă. Pornește din nou exportul.</value>
+  </data>
+  <data name="ExportPageDialogTitle" xml:space="preserve">
+    <value>Exportă pagina</value>
+  </data>
+  <data name="ExportPageFailed" xml:space="preserve">
+    <value>Asura nu a putut exporta pagina. {reason}</value>
+  </data>
+  <data name="ExportPageName" xml:space="preserve">
+    <value>Exportă pagina curentă a bazei de date</value>
+  </data>
+  <data name="ExportUnsupportedExtension" xml:space="preserve">
+    <value>Asura nu poate exporta o pagină ca fișier „{extension}”. Folosește un nume care se termină în .csv sau .json.</value>
+  </data>
+  <data name="FailedConnect" xml:space="preserve">
+    <value>Asura nu s-a putut conecta la baza de date.</value>
+  </data>
+  <data name="FailedLoadRows" xml:space="preserve">
+    <value>Asura nu a putut încărca rândurile.</value>
+  </data>
+  <data name="FailedOpenDiagram" xml:space="preserve">
+    <value>Asura nu a putut deschide diagrama.</value>
+  </data>
+  <data name="FailedOpenValue" xml:space="preserve">
+    <value>Asura nu a putut deschide valoarea completă.</value>
+  </data>
+  <data name="FailedReloadAfterSave" xml:space="preserve">
+    <value>Modificările au fost salvate, dar Asura nu a putut reîncărca rândurile.</value>
+  </data>
+  <data name="FailedRunStatement" xml:space="preserve">
+    <value>Asura nu a putut rula instrucțiunea.</value>
+  </data>
+  <data name="FailedSaveChanges" xml:space="preserve">
+    <value>Asura nu a putut salva modificările.</value>
+  </data>
+  <data name="FieldDatabaseLabel" xml:space="preserve">
+    <value>Bază de date</value>
+  </data>
+  <data name="FilePathRequired" xml:space="preserve">
+    <value>Calea fișierului bazei de date este obligatorie.</value>
+  </data>
+  <data name="FileTypeCsv" xml:space="preserve">
+    <value>Date CSV</value>
+  </data>
+  <data name="FileTypeJson" xml:space="preserve">
+    <value>Date JSON</value>
+  </data>
+  <data name="FileTypeMermaidMarkdown" xml:space="preserve">
+    <value>Mermaid Markdown</value>
+  </data>
+  <data name="FileTypeSvgDiagram" xml:space="preserve">
+    <value>Diagramă SVG</value>
+  </data>
+  <data name="FilterColumnGone" xml:space="preserve">
+    <value>Coloana „{column}” nu mai este disponibilă.</value>
+  </data>
+  <data name="FilterColumnName" xml:space="preserve">
+    <value>Coloană filtru</value>
+  </data>
+  <data name="FilterColumnWatermark" xml:space="preserve">
+    <value>Coloană</value>
+  </data>
+  <data name="FilterConditionEnabledName" xml:space="preserve">
+    <value>Include această condiție de filtrare</value>
+  </data>
+  <data name="FilterConditionEnabledTooltip" xml:space="preserve">
+    <value>Include această condiție când se aplică filtrul</value>
+  </data>
+  <data name="FilterListCount" xml:space="preserve">
+    <value>Filtrele IN necesită între 1 și {max} valori separate prin virgulă.</value>
+  </data>
+  <data name="FilterListTooLong" xml:space="preserve">
+    <value>Listele de filtrare sunt limitate la 64 KiB de text.</value>
+  </data>
+  <data name="FilterOperatorAtLeast" xml:space="preserve">
+    <value>Cel puțin</value>
+  </data>
+  <data name="FilterOperatorAtMost" xml:space="preserve">
+    <value>Cel mult</value>
+  </data>
+  <data name="FilterOperatorContains" xml:space="preserve">
+    <value>Conține</value>
+  </data>
+  <data name="FilterOperatorEndsWith" xml:space="preserve">
+    <value>Se termină cu</value>
+  </data>
+  <data name="FilterOperatorEqual" xml:space="preserve">
+    <value>Este egal cu</value>
+  </data>
+  <data name="FilterOperatorGreaterThan" xml:space="preserve">
+    <value>Mai mare decât</value>
+  </data>
+  <data name="FilterOperatorIn" xml:space="preserve">
+    <value>În</value>
+  </data>
+  <data name="FilterOperatorIsNotNull" xml:space="preserve">
+    <value>Nu este NULL</value>
+  </data>
+  <data name="FilterOperatorIsNull" xml:space="preserve">
+    <value>Este NULL</value>
+  </data>
+  <data name="FilterOperatorLessThan" xml:space="preserve">
+    <value>Mai mic decât</value>
+  </data>
+  <data name="FilterOperatorName" xml:space="preserve">
+    <value>Operator filtru</value>
+  </data>
+  <data name="FilterOperatorNotContains" xml:space="preserve">
+    <value>Nu conține</value>
+  </data>
+  <data name="FilterOperatorNotEqual" xml:space="preserve">
+    <value>Nu este egal cu</value>
+  </data>
+  <data name="FilterOperatorNotIn" xml:space="preserve">
+    <value>Nu este în</value>
+  </data>
+  <data name="FilterOperatorStartsWith" xml:space="preserve">
+    <value>Începe cu</value>
+  </data>
+  <data name="FilterOperatorWatermark" xml:space="preserve">
+    <value>Operator</value>
+  </data>
+  <data name="FilterToggle" xml:space="preserve">
+    <value>Filtru</value>
+  </data>
+  <data name="FilterValueName" xml:space="preserve">
+    <value>Valoare filtru</value>
+  </data>
+  <data name="ImportBusy" xml:space="preserve">
+    <value>Rândurile nu pot fi importate acum. Încearcă din nou după ce se termină modificarea curentă.</value>
+  </data>
+  <data name="ImportCsv" xml:space="preserve">
+    <value>Importă CSV…</value>
+  </data>
+  <data name="ImportCsvDialogTitle" xml:space="preserve">
+    <value>Importă rânduri CSV</value>
+  </data>
+  <data name="ImportCsvFailed" xml:space="preserve">
+    <value>Asura nu a putut importa fișierul CSV. {reason}</value>
+  </data>
+  <data name="ImportCsvName" xml:space="preserve">
+    <value>Importă rânduri în baza de date din CSV</value>
+  </data>
+  <data name="ImportPageChangedWhileOpen" xml:space="preserve">
+    <value>Pagina bazei de date s-a modificat cât timp fișierul CSV a fost deschis. Pornește din nou importul.</value>
+  </data>
+  <data name="ImportPageChangedWhileReading" xml:space="preserve">
+    <value>Pagina bazei de date s-a modificat în timp ce fișierul CSV era citit. Pornește din nou importul.</value>
+  </data>
+  <data name="ImportedPanelNeedsConnection" xml:space="preserve">
+    <value>Acest panou de bază de date importat necesită o conexiune. Ținta locală a dispozitivului și datele de autentificare nu au fost importate.</value>
+  </data>
+  <data name="IndexesColumnsHeader" xml:space="preserve">
+    <value>Coloane</value>
+  </data>
+  <data name="IndexesGridName" xml:space="preserve">
+    <value>Indecșii obiectului din baza de date</value>
+  </data>
+  <data name="IndexesNameHeader" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="IndexesPredicateHeader" xml:space="preserve">
+    <value>Predicat sau expresie</value>
+  </data>
+  <data name="IndexesStatusHeader" xml:space="preserve">
+    <value>Stare</value>
+  </data>
+  <data name="IndexesUniqueHeader" xml:space="preserve">
+    <value>Unic</value>
+  </data>
+  <data name="InsertValueUnsafe" xml:space="preserve">
+    <value>Valoarea din „{column}” nu poate fi scrisă în siguranță într-un script INSERT. Copiază rândurile în alt mod, de exemplu ca CSV.</value>
+  </data>
+  <data name="InspectorApplyFieldName" xml:space="preserve">
+    <value>Aplică {name}</value>
+  </data>
+  <data name="InspectorApplyValueTooltip" xml:space="preserve">
+    <value>Aplică (pune modificarea în așteptare; Salvează confirmă rândul)</value>
+  </data>
+  <data name="InspectorCopyAsCsvName" xml:space="preserve">
+    <value>Copiază rândul ca CSV</value>
+  </data>
+  <data name="InspectorCopyAsInsertName" xml:space="preserve">
+    <value>Copiază rândul ca instrucțiune SQL INSERT</value>
+  </data>
+  <data name="InspectorCopyAsInsertTooltip" xml:space="preserve">
+    <value>Un INSERT executabil pentru baza de date activă</value>
+  </data>
+  <data name="InspectorCopyAsJsonName" xml:space="preserve">
+    <value>Copiază rândul ca JSON</value>
+  </data>
+  <data name="InspectorCopyAsLabel" xml:space="preserve">
+    <value>Copiază ca</value>
+  </data>
+  <data name="InspectorCopyAsName" xml:space="preserve">
+    <value>Copiază rândul în alt format</value>
+  </data>
+  <data name="InspectorCopyAsTooltip" xml:space="preserve">
+    <value>Copiază acest rând în alt format</value>
+  </data>
+  <data name="InspectorDraftValueName" xml:space="preserve">
+    <value>Valoare provizorie pentru {name}</value>
+  </data>
+  <data name="InspectorEditFieldName" xml:space="preserve">
+    <value>Editează {name}</value>
+  </data>
+  <data name="InspectorEditValueTooltip" xml:space="preserve">
+    <value>Editează această valoare</value>
+  </data>
+  <data name="InspectorRevertFieldName" xml:space="preserve">
+    <value>Revocă {name}</value>
+  </data>
+  <data name="InspectorRevertValueTooltip" xml:space="preserve">
+    <value>Revocă această editare</value>
+  </data>
+  <data name="InvalidValueBoolean" xml:space="preserve">
+    <value>„{value}” nu este true sau false.</value>
+  </data>
+  <data name="InvalidValueDate" xml:space="preserve">
+    <value>„{value}” nu este o dată, de exemplu 2026-10-08.</value>
+  </data>
+  <data name="InvalidValueDuration" xml:space="preserve">
+    <value>„{value}” nu este o durată, de exemplu 01:30:00.</value>
+  </data>
+  <data name="InvalidValueGuid" xml:space="preserve">
+    <value>„{value}” nu este un UUID.</value>
+  </data>
+  <data name="InvalidValueInteger" xml:space="preserve">
+    <value>„{value}” nu este un număr întreg.</value>
+  </data>
+  <data name="InvalidValueJson" xml:space="preserve">
+    <value>„{value}” nu este un JSON valid.</value>
+  </data>
+  <data name="InvalidValueNumber" xml:space="preserve">
+    <value>„{value}” nu este un număr.</value>
+  </data>
+  <data name="InvalidValueOther" xml:space="preserve">
+    <value>„{value}” nu este o valoare acceptată de această coloană.</value>
+  </data>
+  <data name="InvalidValueTime" xml:space="preserve">
+    <value>„{value}” nu este o oră, de exemplu 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestamp" xml:space="preserve">
+    <value>„{value}” nu este o dată și oră, de exemplu 2026-10-08 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestampWithZone" xml:space="preserve">
+    <value>„{value}” nu este o dată și oră cu fus orar, de exemplu 2026-10-08 14:30:00+02:00.</value>
+  </data>
+  <data name="InvalidValueUnsignedInteger" xml:space="preserve">
+    <value>„{value}” nu este un număr întreg mai mare sau egal cu 0.</value>
+  </data>
+  <data name="JsonExportDuplicateColumn" xml:space="preserve">
+    <value>Exportul JSON necesită nume unice de coloane, iar „{column}” apare de mai multe ori. Exportă ca CSV.</value>
+  </data>
+  <data name="KillSwitchBlocking" xml:space="preserve">
+    <value>Ruta spațiului de lucru este căzută, iar kill switch-ul său blochează traficul până la revenire. Reconectează rețeaua spațiului de lucru sau dezactivează kill switch-ul din Setările spațiului de lucru, apoi încearcă din nou.</value>
+  </data>
+  <data name="NextPageName" xml:space="preserve">
+    <value>Afișează pagina următoare a bazei de date</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Pagina următoare</value>
+  </data>
+  <data name="NextStepCheckConnection" xml:space="preserve">
+    <value>Verifică setările conexiunii, apoi conectează-te din nou.</value>
+  </data>
+  <data name="NextStepCheckFilters" xml:space="preserve">
+    <value>Verifică filtrele și sortarea, apoi încearcă din nou.</value>
+  </data>
+  <data name="NextStepCorrectValues" xml:space="preserve">
+    <value>Modificările tale sunt păstrate. Corectează valorile, apoi salvează din nou.</value>
+  </data>
+  <data name="NextStepReloadTable" xml:space="preserve">
+    <value>Reîncarcă tabelul pentru a le vedea.</value>
+  </data>
+  <data name="NextStepSaveAgain" xml:space="preserve">
+    <value>Modificările tale sunt păstrate. Salvează din nou; dacă eșuează în continuare, reconectează-te.</value>
+  </data>
+  <data name="NextStepTryAgain" xml:space="preserve">
+    <value>Încearcă din nou; dacă eșuează în continuare, reconectează-te.</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Fără conexiune — alege una din meniul de conexiuni.</value>
+  </data>
+  <data name="ObjectActionsName" xml:space="preserve">
+    <value>Acțiuni obiect bază de date</value>
+  </data>
+  <data name="ObjectCount" xml:space="preserve">
+    <value>{count, plural, =0 {Niciun obiect} one {# obiect} few {# obiecte} other {# de obiecte}}</value>
+  </data>
+  <data name="ObjectFilterName" xml:space="preserve">
+    <value>Filtrează obiectele bazei de date</value>
+  </data>
+  <data name="ObjectFilterWatermark" xml:space="preserve">
+    <value>Filtrează obiecte</value>
+  </data>
+  <data name="ObjectKindTable" xml:space="preserve">
+    <value>Tabel</value>
+  </data>
+  <data name="ObjectKindView" xml:space="preserve">
+    <value>Vizualizare</value>
+  </data>
+  <data name="ObjectListSplitterName" xml:space="preserve">
+    <value>Redimensionează lista de obiecte ale bazei de date</value>
+  </data>
+  <data name="ObjectPerspectiveData" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="ObjectPerspectiveDataName" xml:space="preserve">
+    <value>Afișează datele tabelului</value>
+  </data>
+  <data name="ObjectPerspectiveIndexes" xml:space="preserve">
+    <value>Indecși</value>
+  </data>
+  <data name="ObjectPerspectiveIndexesName" xml:space="preserve">
+    <value>Afișează indecșii tabelului</value>
+  </data>
+  <data name="ObjectPerspectiveName" xml:space="preserve">
+    <value>Vizualizare obiect</value>
+  </data>
+  <data name="ObjectPerspectiveStructure" xml:space="preserve">
+    <value>Structură</value>
+  </data>
+  <data name="ObjectPerspectiveStructureName" xml:space="preserve">
+    <value>Afișează structura tabelului</value>
+  </data>
+  <data name="ObjectPickerName" xml:space="preserve">
+    <value>Alege un obiect din baza de date</value>
+  </data>
+  <data name="ObjectPickerPlaceholder" xml:space="preserve">
+    <value>Obiecte</value>
+  </data>
+  <data name="OpenCellEditor" xml:space="preserve">
+    <value>Deschide editorul de celulă…</value>
+  </data>
+  <data name="OpenCellEditorName" xml:space="preserve">
+    <value>Deschide celula activă din baza de date în editorul de celulă</value>
+  </data>
+  <data name="OpenInNewPanel" xml:space="preserve">
+    <value>Deschide în panou nou</value>
+  </data>
+  <data name="OpenInNewPanelName" xml:space="preserve">
+    <value>Deschide acest obiect într-un panou nou lângă acesta</value>
+  </data>
+  <data name="OpenInNewTab" xml:space="preserve">
+    <value>Deschide în filă nouă</value>
+  </data>
+  <data name="OpenInNewTabName" xml:space="preserve">
+    <value>Deschide acest obiect într-o filă nouă</value>
+  </data>
+  <data name="OpenInViewer" xml:space="preserve">
+    <value>Deschide în vizualizator</value>
+  </data>
+  <data name="OpenInViewerName" xml:space="preserve">
+    <value>Deschide această bază de date într-o filă Bază de date</value>
+  </data>
+  <data name="OpenInViewerTooltip" xml:space="preserve">
+    <value>Deschide această bază de date într-o filă completă de vizualizator</value>
+  </data>
+  <data name="OpenObjectName" xml:space="preserve">
+    <value>Deschide {name}</value>
+  </data>
+  <data name="OpenStructure" xml:space="preserve">
+    <value>Deschide structura</value>
+  </data>
+  <data name="OpenStructureName" xml:space="preserve">
+    <value>Deschide structura acestui obiect</value>
+  </data>
+  <data name="OracleEmptyText" xml:space="preserve">
+    <value>Oracle stochează textul gol ca NULL. Introdu o valoare pentru „{column}” sau seteaz-o la NULL.</value>
+  </data>
+  <data name="OtherCount" xml:space="preserve">
+    <value>{count, plural, one {# altul} few {# altele} other {# de altele}}</value>
+  </data>
+  <data name="OverviewSchemaHeader" xml:space="preserve">
+    <value>Schemă</value>
+  </data>
+  <data name="PageEmptySummary" xml:space="preserve">
+    <value>Niciun rând · {elapsed} ms</value>
+  </data>
+  <data name="PagePosition" xml:space="preserve">
+    <value>Pagina {page, number}</value>
+  </data>
+  <data name="PagePositionName" xml:space="preserve">
+    <value>Poziția paginii bazei de date</value>
+  </data>
+  <data name="PagePositionOfTotal" xml:space="preserve">
+    <value>Pagina {page, number} din {pages, number}</value>
+  </data>
+  <data name="PageSizeOutOfRange" xml:space="preserve">
+    <value>Dimensiunea paginii trebuie să fie între 1 și {max}.</value>
+  </data>
+  <data name="PageSummary" xml:space="preserve">
+    <value>Rândurile {first, number}–{last, number} · {elapsed} ms</value>
+  </data>
+  <data name="PageTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {Primul # rând · paginarea necesită o cheie primară · {elapsed} ms} few {Primele # rânduri · paginarea necesită o cheie primară · {elapsed} ms} other {Primele # de rânduri · paginarea necesită o cheie primară · {elapsed} ms}}</value>
+  </data>
+  <data name="PanelKindLabel" xml:space="preserve">
+    <value>Bază de date</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Panou bază de date</value>
+  </data>
+  <data name="PasswordPromptBody" xml:space="preserve">
+    <value>Această conexiune este salvată fără parolă. Parola pe care o introduci este folosită doar pentru această sesiune.</value>
+  </data>
+  <data name="PasswordPromptCancelName" xml:space="preserve">
+    <value>Anulează solicitarea parolei</value>
+  </data>
+  <data name="PasswordPromptConnectName" xml:space="preserve">
+    <value>Conectează-te cu această parolă</value>
+  </data>
+  <data name="PasswordPromptFallbackName" xml:space="preserve">
+    <value>Bază de date</value>
+  </data>
+  <data name="PasswordPromptFieldName" xml:space="preserve">
+    <value>Parolă bază de date</value>
+  </data>
+  <data name="PasswordPromptFieldNameFor" xml:space="preserve">
+    <value>Parolă {name}</value>
+  </data>
+  <data name="PasswordPromptSaveBody" xml:space="preserve">
+    <value>Folosește această parolă pentru sesiunea curentă sau salveaz-o în siguranță pentru conexiunile viitoare.</value>
+  </data>
+  <data name="PasswordPromptSavePasswordName" xml:space="preserve">
+    <value>Salvează parola în {store}</value>
+  </data>
+  <data name="PasswordPromptTitle" xml:space="preserve">
+    <value>Parolă bază de date</value>
+  </data>
+  <data name="PasswordPromptTitleFor" xml:space="preserve">
+    <value>Parolă {name}</value>
+  </data>
+  <data name="PasteCell" xml:space="preserve">
+    <value>Lipește</value>
+  </data>
+  <data name="PasteCellName" xml:space="preserve">
+    <value>Lipește o valoare de celulă a bazei de date din clipboard</value>
+  </data>
+  <data name="PasteFailed" xml:space="preserve">
+    <value>Asura nu a putut lipi din clipboard. {reason}</value>
+  </data>
+  <data name="PendingChangesBeforeConnectionChange" xml:space="preserve">
+    <value>Salvează sau revocă modificările în așteptare ale rândurilor înainte de a schimba conexiunea.</value>
+  </data>
+  <data name="PendingChangesBeforeDatabaseSwitch" xml:space="preserve">
+    <value>Salvează sau revocă modificările în așteptare ale rândurilor înainte de a schimba baza de date.</value>
+  </data>
+  <data name="PendingChangesBeforeDisconnect" xml:space="preserve">
+    <value>Salvează sau revocă modificările în așteptare ale rândurilor înainte de deconectare.</value>
+  </data>
+  <data name="PendingChangesBeforeDriverChange" xml:space="preserve">
+    <value>Salvează sau revocă modificările în așteptare ale rândurilor înainte de a schimba driverul bazei de date.</value>
+  </data>
+  <data name="PendingChangesBeforeLeavingObject" xml:space="preserve">
+    <value>Salvează sau revocă modificările în așteptare ale rândurilor înainte de a părăsi acest obiect.</value>
+  </data>
+  <data name="PendingChangesBeforeOpeningObject" xml:space="preserve">
+    <value>Salvează sau revocă modificările în așteptare ale rândurilor înainte de a deschide alt obiect.</value>
+  </data>
+  <data name="PendingChangesBeforeReconnect" xml:space="preserve">
+    <value>Salvează sau revocă modificările în așteptare ale rândurilor înainte de reconectare.</value>
+  </data>
+  <data name="PendingChangesBeforeRouteChange" xml:space="preserve">
+    <value>Salvează sau revocă modificările în așteptare ale rândurilor înainte de a schimba ruta conexiunii.</value>
+  </data>
+  <data name="PendingChangesBeforeRunningSql" xml:space="preserve">
+    <value>Salvează sau revocă modificările în așteptare ale rândurilor înainte de a rula SQL.</value>
+  </data>
+  <data name="PendingChangesFirst" xml:space="preserve">
+    <value>Salvează sau revocă mai întâi modificările în așteptare ale rândurilor.</value>
+  </data>
+  <data name="PortOutOfRange" xml:space="preserve">
+    <value>Portul trebuie să fie un număr între 1 și 65535.</value>
+  </data>
+  <data name="PreviousPageName" xml:space="preserve">
+    <value>Afișează pagina anterioară a bazei de date</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Pagina anterioară</value>
+  </data>
+  <data name="QueryResultsTitle" xml:space="preserve">
+    <value>Rezultatele interogării</value>
+  </data>
+  <data name="QuerySummary" xml:space="preserve">
+    <value>{count, plural, =0 {Niciun rând · {elapsed} ms} one {# rând · {elapsed} ms} few {# rânduri · {elapsed} ms} other {# de rânduri · {elapsed} ms}}</value>
+  </data>
+  <data name="QueryTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {Primul # rând (trunchiat) · {elapsed} ms} few {Primele # rânduri (trunchiate) · {elapsed} ms} other {Primele # de rânduri (trunchiate) · {elapsed} ms}}</value>
+  </data>
+  <data name="QuickFilter" xml:space="preserve">
+    <value>Filtru rapid</value>
+  </data>
+  <data name="QuickFilterContains" xml:space="preserve">
+    <value>{column} conține {value}</value>
+  </data>
+  <data name="QuickFilterHasPrefix" xml:space="preserve">
+    <value>{column} începe cu {value}</value>
+  </data>
+  <data name="QuickFilterHasSuffix" xml:space="preserve">
+    <value>{column} se termină cu {value}</value>
+  </data>
+  <data name="QuickFilterItemName" xml:space="preserve">
+    <value>Filtrează rapid {column} folosind {filterOperator}</value>
+  </data>
+  <data name="QuickFilterName" xml:space="preserve">
+    <value>Filtrează rapid celula activă din baza de date</value>
+  </data>
+  <data name="QuickFilterNoValue" xml:space="preserve">
+    <value>{column} nu conține o valoare validă pentru filtrare.</value>
+  </data>
+  <data name="QuickFilterNotContains" xml:space="preserve">
+    <value>{column} nu conține {value}</value>
+  </data>
+  <data name="QuickFilterUnavailable" xml:space="preserve">
+    <value>{filterOperator} nu este disponibil pentru {column}.</value>
+  </data>
+  <data name="ReadOnlyDisplayOnlyKey" xml:space="preserve">
+    <value>Această valoare a cheii primare nu poate fi editată în siguranță aici. Editeaz-o prin SQL.</value>
+  </data>
+  <data name="ReadOnlyQueryNotOneTable" xml:space="preserve">
+    <value>Rezultatul acestei interogări nu corespunde exact unui singur tabel editabil.</value>
+  </data>
+  <data name="ReadOnlyReasonName" xml:space="preserve">
+    <value>Motivul modului doar pentru citire al bazei de date</value>
+  </data>
+  <data name="ReadOnlyRunPreview" xml:space="preserve">
+    <value>Rulează o previzualizare de tabel pentru a edita rânduri.</value>
+  </data>
+  <data name="ReadOnlyStatementResult" xml:space="preserve">
+    <value>Rezultatul acestei instrucțiuni poate fi copiat sau exportat, dar nu poate fi rerulat, filtrat, sortat sau editat în siguranță.</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>Reconectează</value>
+  </data>
+  <data name="RecoveryError" xml:space="preserve">
+    <value>Asura nu a putut restaura conexiunea la baza de date. Deblochează {store} și încearcă din nou sau alege din nou conexiunea.</value>
+  </data>
+  <data name="RecoveryFailed" xml:space="preserve">
+    <value>Asura nu a putut restaura această conexiune la baza de date din {store}. Deblochează {store} și încearcă din nou sau alege din nou conexiunea.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Conexiune la baza de date</value>
+  </data>
+  <data name="RecoveryRestoring" xml:space="preserve">
+    <value>Se restaurează conexiunea la baza de date din {store}…</value>
+  </data>
+  <data name="RefreshPageName" xml:space="preserve">
+    <value>Reîmprospătează pagina curentă a bazei de date</value>
+  </data>
+  <data name="RemoveFilterConditionName" xml:space="preserve">
+    <value>Elimină această condiție de filtrare</value>
+  </data>
+  <data name="RemoveFilterConditionTooltip" xml:space="preserve">
+    <value>Elimină această condiție</value>
+  </data>
+  <data name="RevertChanges" xml:space="preserve">
+    <value>Revocă</value>
+  </data>
+  <data name="RevertChangesName" xml:space="preserve">
+    <value>Revocă modificările nesalvate din baza de date</value>
+  </data>
+  <data name="RevertChangesTooltip" xml:space="preserve">
+    <value>Revocă modificările nesalvate</value>
+  </data>
+  <data name="RowCountPlain" xml:space="preserve">
+    <value>{count, plural, one {# rând} few {# rânduri} other {# de rânduri}}</value>
+  </data>
+  <data name="RowsAffectedSummary" xml:space="preserve">
+    <value>{count, plural, one {# rând afectat · {elapsed} ms} few {# rânduri afectate · {elapsed} ms} other {# de rânduri afectate · {elapsed} ms}}</value>
+  </data>
+  <data name="RowsContextMenuName" xml:space="preserve">
+    <value>Meniul contextual al rândurilor din baza de date</value>
+  </data>
+  <data name="RowsGridName" xml:space="preserve">
+    <value>Rânduri din baza de date</value>
+  </data>
+  <data name="RowsPerPageHelp" xml:space="preserve">
+    <value>Introdu o valoare între 1 și 5000, apoi apasă Enter</value>
+  </data>
+  <data name="RowsPerPageLabel" xml:space="preserve">
+    <value>Rânduri pe pagină:</value>
+  </data>
+  <data name="RowsPerPageName" xml:space="preserve">
+    <value>Limita de rânduri pe pagină a bazei de date</value>
+  </data>
+  <data name="RowsPerPageTooltip" xml:space="preserve">
+    <value>Rânduri pe pagină, de la 1 la 5000</value>
+  </data>
+  <data name="RunSqlName" xml:space="preserve">
+    <value>Rulează instrucțiunea SQL</value>
+  </data>
+  <data name="SaveChangesName" xml:space="preserve">
+    <value>Salvează modificările din baza de date</value>
+  </data>
+  <data name="SaveChangesTooltip" xml:space="preserve">
+    <value>Salvează modificările</value>
+  </data>
+  <data name="SaveConflict" xml:space="preserve">
+    <value>Rândul s-a modificat în baza de date. Reîncarcă-l înainte de a salva din nou.</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura nu a putut salva conexiunea în {store}. Conexiunea salvată anterior a rămas neschimbată.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura nu a putut salva conexiunea în {store}. Conexiunea salvată anterior a rămas neschimbată. Este posibil să trebuiască să elimini o credențială de recuperare nefolosită din Securitate și secrete.</value>
+  </data>
+  <data name="SaveDiagramDialogTitle" xml:space="preserve">
+    <value>Salvează diagrama ER</value>
+  </data>
+  <data name="SavedChanges" xml:space="preserve">
+    <value>{count, plural, one {S-a salvat # modificare} few {S-au salvat # modificări} other {S-au salvat # de modificări}}</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Selectează conexiunea</value>
+  </data>
+  <data name="SelectedFileTooLarge" xml:space="preserve">
+    <value>Fișierul selectat depășește 16 MiB.</value>
+  </data>
+  <data name="SelectedRowTitle" xml:space="preserve">
+    <value>Rândul {row, number}</value>
+  </data>
+  <data name="SelectedRowsTitle" xml:space="preserve">
+    <value>Rândul {row, number} · {count, number} selectate</value>
+  </data>
+  <data name="ServerReasonLine" xml:space="preserve">
+    <value>linia {line}</value>
+  </data>
+  <data name="ServerReasonPosition" xml:space="preserve">
+    <value>poziția {position}</value>
+  </data>
+  <data name="SetCellDefaultName" xml:space="preserve">
+    <value>Setează celula activă din baza de date la DEFAULT din meniul contextual</value>
+  </data>
+  <data name="SetCellEmpty" xml:space="preserve">
+    <value>Gol</value>
+  </data>
+  <data name="SetCellEmptyName" xml:space="preserve">
+    <value>Setează celula activă din baza de date la text gol</value>
+  </data>
+  <data name="SetCellFromFile" xml:space="preserve">
+    <value>Alege fișier…</value>
+  </data>
+  <data name="SetCellFromFileName" xml:space="preserve">
+    <value>Setează celula activă din baza de date dintr-un fișier</value>
+  </data>
+  <data name="SetCellNullName" xml:space="preserve">
+    <value>Setează celula activă din baza de date la NULL din meniul contextual</value>
+  </data>
+  <data name="SetCellValue" xml:space="preserve">
+    <value>Setează valoarea</value>
+  </data>
+  <data name="SetCellValueName" xml:space="preserve">
+    <value>Setează valoarea celulei active din baza de date</value>
+  </data>
+  <data name="SettingsConnectionGone" xml:space="preserve">
+    <value>Acea conexiune la baza de date nu mai există.</value>
+  </data>
+  <data name="SettingsConnectionNameRequired" xml:space="preserve">
+    <value>O conexiune salvată la baza de date necesită un nume.</value>
+  </data>
+  <data name="SettingsDraftAlreadySaved" xml:space="preserve">
+    <value>Acea ciornă de bază de date a fost deja salvată. Redeschide-o înainte de editare.</value>
+  </data>
+  <data name="SettingsEnterPasswordFirst" xml:space="preserve">
+    <value>Introdu o parolă înainte de a o salva.</value>
+  </data>
+  <data name="SettingsUnusedPasswordNotRemoved" xml:space="preserve">
+    <value>Asura nu a putut elimina o parolă nefolosită de bază de date din {store}. Șterge-o din Setări › Securitate și secrete.</value>
+  </data>
+  <data name="ShowObjectsTooltip" xml:space="preserve">
+    <value>Afișează obiectele bazei de date</value>
+  </data>
+  <data name="ShowOverviewName" xml:space="preserve">
+    <value>Afișează prezentarea generală a bazei de date</value>
+  </data>
+  <data name="SingleRowOnly" xml:space="preserve">
+    <value>Selectează un singur rând pentru a folosi această acțiune.</value>
+  </data>
+  <data name="SortHeaderHelp" xml:space="preserve">
+    <value>{state, select, ascending {{type}; crescător} descending {{type}; descrescător} other {{type}; nesortat}}</value>
+  </data>
+  <data name="SortHeaderName" xml:space="preserve">
+    <value>{state, select, ascending {Sortează coloana {column} din baza de date, crescător} descending {Sortează coloana {column} din baza de date, descrescător} other {Sortează coloana {column} din baza de date, nesortată}}</value>
+  </data>
+  <data name="SpreadsheetRiskName" xml:space="preserve">
+    <value>Risc de formulă de calcul tabelar</value>
+  </data>
+  <data name="SpreadsheetRiskNotice" xml:space="preserve">
+    <value>Aceste date conțin celule sau anteturi care seamănă cu formule. Aplicațiile de calcul tabelar le pot executa la lipire sau import. Valorile sunt neschimbate; verifică-le înainte de a le deschide într-o foaie de calcul.</value>
+  </data>
+  <data name="SqlCompletionUnavailable" xml:space="preserve">
+    <value>Completarea SQL nu este disponibilă.</value>
+  </data>
+  <data name="SqlCoverageNoFunctions" xml:space="preserve">
+    <value>Metadatele funcțiilor de server nu sunt disponibile; funcțiile integrate neverificate sunt omise.</value>
+  </data>
+  <data name="SqlCoverageNoIntrinsics" xml:space="preserve">
+    <value>Metadatele operatorilor intrinseci nu sunt disponibile; elementele integrate simple neverificate sunt omise.</value>
+  </data>
+  <data name="SqlCoveragePartial" xml:space="preserve">
+    <value>Metadatele funcțiilor de server sunt incomplete; funcțiile integrate neverificate sunt omise.</value>
+  </data>
+  <data name="SqlCoverageUserRoutinesOnly" xml:space="preserve">
+    <value>Metadatele de server acoperă doar rutinele definite de utilizator; funcțiile integrate neverificate sunt omise.</value>
+  </data>
+  <data name="SqlEditorName" xml:space="preserve">
+    <value>Instrucțiune SQL</value>
+  </data>
+  <data name="SqlErrorCount" xml:space="preserve">
+    <value>{count, plural, one {# eroare} few {# erori} other {# de erori}}</value>
+  </data>
+  <data name="SqlLanguageAvailable" xml:space="preserve">
+    <value>Completarea și validarea SQL sunt disponibile.</value>
+  </data>
+  <data name="SqlLanguageConnectFirst" xml:space="preserve">
+    <value>Conectează-te la o bază de date pentru a activa completarea și validarea SQL.</value>
+  </data>
+  <data name="SqlLanguageFailed" xml:space="preserve">
+    <value>Completarea și validarea SQL nu sunt disponibile pentru această conexiune. Reconectează-te pentru a încerca din nou.</value>
+  </data>
+  <data name="SqlLanguageKnows" xml:space="preserve">
+    <value>Completarea și validarea SQL cunosc {objects, plural, one {# obiect din baza de date} few {# obiecte din baza de date} other {# de obiecte din baza de date}} și {routines, plural, one {# rutină de server} few {# rutine de server} other {# de rutine de server}}. {coverage}</value>
+  </data>
+  <data name="SqlLanguageKnowsPartial" xml:space="preserve">
+    <value>Completarea și validarea SQL cunosc {objects, plural, one {# obiect din baza de date} few {# obiecte din baza de date} other {# de obiecte din baza de date}} și {routines, plural, one {# rutină de server} few {# rutine de server} other {# de rutine de server}} dintr-un catalog limitat. {limitation} {coverage}</value>
+  </data>
+  <data name="SqlLanguageLoading" xml:space="preserve">
+    <value>Se încarcă catalogul bazei de date pentru completarea SQL…</value>
+  </data>
+  <data name="SqlLanguageNotInVersion" xml:space="preserve">
+    <value>Completarea și validarea SQL nu sunt disponibile în această versiune de Asura.</value>
+  </data>
+  <data name="SqlLanguageNotInstalled" xml:space="preserve">
+    <value>Completarea și validarea SQL nu sunt instalate cu această copie de Asura.</value>
+  </data>
+  <data name="SqlLanguageUnavailable" xml:space="preserve">
+    <value>Completarea și validarea SQL nu sunt disponibile.</value>
+  </data>
+  <data name="SqlLanguageWorkerRefused" xml:space="preserve">
+    <value>Completarea și validarea SQL nu sunt disponibile pentru această conexiune.</value>
+  </data>
+  <data name="SqlLanguageWorkerStartFailed" xml:space="preserve">
+    <value>Completarea și validarea SQL nu au putut porni. Asura va încerca din nou în curând.</value>
+  </data>
+  <data name="SqlLanguageWorkerStopped" xml:space="preserve">
+    <value>Completarea și validarea SQL nu mai funcționează. Asura le va reporni în curând.</value>
+  </data>
+  <data name="SqlLanguageWorkerTimedOut" xml:space="preserve">
+    <value>Completarea și validarea SQL au întârziat prea mult să răspundă. Asura va încerca din nou în curând.</value>
+  </data>
+  <data name="SqlNoteCount" xml:space="preserve">
+    <value>{count, plural, one {# notă} few {# note} other {# de note}}</value>
+  </data>
+  <data name="SqlWarningCount" xml:space="preserve">
+    <value>{count, plural, one {# avertisment} few {# avertismente} other {# de avertismente}}</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Starea bazei de date</value>
+  </data>
+  <data name="StatusConnectedObjects" xml:space="preserve">
+    <value>{count, plural, one {Conectat · # obiect} few {Conectat · # obiecte} other {Conectat · # de obiecte}}</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Neconectat</value>
+  </data>
+  <data name="StatusWorking" xml:space="preserve">
+    <value>Se lucrează…</value>
+  </data>
+  <data name="StructureColumnHeader" xml:space="preserve">
+    <value>Coloană</value>
+  </data>
+  <data name="StructureDefaultHeader" xml:space="preserve">
+    <value>Implicit</value>
+  </data>
+  <data name="StructureFlagsHeader" xml:space="preserve">
+    <value>Indicatori</value>
+  </data>
+  <data name="StructureGridName" xml:space="preserve">
+    <value>Structura obiectului din baza de date</value>
+  </data>
+  <data name="StructureKeyHeader" xml:space="preserve">
+    <value>Cheie</value>
+  </data>
+  <data name="StructureNullableHeader" xml:space="preserve">
+    <value>Permite NULL</value>
+  </data>
+  <data name="TestCantOpenTunnel" xml:space="preserve">
+    <value>Asura nu poate deschide tunelul SSH pentru acest test. Verifică setările tunelului, apoi testează din nou.</value>
+  </data>
+  <data name="TestCantTestSettings" xml:space="preserve">
+    <value>Asura nu poate testa conexiunea cu aceste setări. Verifică fiecare valoare, apoi testează din nou.</value>
+  </data>
+  <data name="TestConnectFailed" xml:space="preserve">
+    <value>Asura nu s-a putut conecta la baza de date. Verifică setările conexiunii, apoi testează din nou.</value>
+  </data>
+  <data name="TestConnected" xml:space="preserve">
+    <value>Conectat</value>
+  </data>
+  <data name="TestFactNoTls" xml:space="preserve">
+    <value>fără TLS</value>
+  </data>
+  <data name="TestFactViaSsh" xml:space="preserve">
+    <value>prin SSH ({name})</value>
+  </data>
+  <data name="TestFileUnavailable" xml:space="preserve">
+    <value>Asura nu a putut deschide fișierul bazei de date. Verifică-i calea și permisiunile, apoi testează din nou.</value>
+  </data>
+  <data name="TestHostKeyNotTrusted" xml:space="preserve">
+    <value>Cheia de gazdă nu este de încredere</value>
+  </data>
+  <data name="TestHostKeyUnavailable" xml:space="preserve">
+    <value>Cheia de gazdă nu este disponibilă</value>
+  </data>
+  <data name="TestNotTested" xml:space="preserve">
+    <value>Netestat</value>
+  </data>
+  <data name="TestOpening" xml:space="preserve">
+    <value>Se deschide o conexiune și se citesc detaliile serverului…</value>
+  </data>
+  <data name="TestRefused" xml:space="preserve">
+    <value>Serverul a refuzat conexiunea. Verifică numele de utilizator, parola și baza de date, apoi testează din nou.</value>
+  </data>
+  <data name="TestReviewHostKey" xml:space="preserve">
+    <value>Verifică cheia de gazdă SSH</value>
+  </data>
+  <data name="TestSaveWithoutTesting" xml:space="preserve">
+    <value>Poți salva fără testare.</value>
+  </data>
+  <data name="TestSecureConnection" xml:space="preserve">
+    <value>Asura nu a putut stabili o conexiune securizată. Verifică setările TLS ale serverului, apoi testează din nou.</value>
+  </data>
+  <data name="TestServerTimedOut" xml:space="preserve">
+    <value>Serverul nu a răspuns la timp. Verifică gazda și portul, apoi testează din nou.</value>
+  </data>
+  <data name="TestServerUnreachable" xml:space="preserve">
+    <value>Asura nu a putut contacta serverul. Verifică gazda și portul, asigură-te că serverul rulează, apoi testează din nou.</value>
+  </data>
+  <data name="TestTesting" xml:space="preserve">
+    <value>Se testează conexiunea</value>
+  </data>
+  <data name="TestUnavailable" xml:space="preserve">
+    <value>Test indisponibil</value>
+  </data>
+  <data name="TestValidating" xml:space="preserve">
+    <value>Se validează parametrii conexiunii…</value>
+  </data>
+  <data name="TestVerifyFingerprint" xml:space="preserve">
+    <value>Verifică amprenta printr-un canal de încredere înainte de conectare.</value>
+  </data>
+  <data name="TotalRowsName" xml:space="preserve">
+    <value>Total rânduri corespunzătoare din baza de date</value>
+  </data>
+  <data name="TunnelConnectionGone" xml:space="preserve">
+    <value>Conexiunea SSH aleasă pentru tunel nu mai există. Alege alta, apoi testează din nou.</value>
+  </data>
+  <data name="TunnelCustom" xml:space="preserve">
+    <value>Personalizat — doar pentru această conexiune</value>
+  </data>
+  <data name="TunnelHostRequired" xml:space="preserve">
+    <value>Tunelul SSH necesită o gazdă.</value>
+  </data>
+  <data name="TunnelMissing" xml:space="preserve">
+    <value>Lipsește · {id}</value>
+  </data>
+  <data name="TunnelNoStoredPassword" xml:space="preserve">
+    <value>Tunelul SSH nu are o parolă stocată pentru testare. Introdu parola acestuia, salvează conexiunea, apoi testeaz-o.</value>
+  </data>
+  <data name="TunnelNone" xml:space="preserve">
+    <value>Fără tunel</value>
+  </data>
+  <data name="TunnelPasswordRequired" xml:space="preserve">
+    <value>Introdu o parolă pentru tunelul SSH sau comută-l pe agentul SSH.</value>
+  </data>
+  <data name="TunnelPasswordSavedOnSave" xml:space="preserve">
+    <value>Parola tunelului este stocată în {store} la salvare. Salvează conexiunea, apoi testeaz-o.</value>
+  </data>
+  <data name="TunnelPortOutOfRange" xml:space="preserve">
+    <value>Portul tunelului trebuie să fie un număr între 1 și 65535.</value>
+  </data>
+  <data name="UnsupportedParameter" xml:space="preserve">
+    <value>{engine} nu poate folosi parametrul {list} din URL-ul de conexiune. Elimină-l din URL sau scrie conexiunea ca perechi keyword=value.</value>
+  </data>
+  <data name="UnsupportedParameterUnnamed" xml:space="preserve">
+    <value>{engine} nu poate folosi unul dintre parametrii URL-ului de conexiune. Scrie conexiunea ca perechi keyword=value.</value>
+  </data>
+  <data name="UnsupportedParameters" xml:space="preserve">
+    <value>{engine} nu poate folosi parametrii {list} din URL-ul de conexiune. Elimină-i din URL sau scrie conexiunea ca perechi keyword=value.</value>
+  </data>
+  <data name="UnsupportedParametersAndOthers" xml:space="preserve">
+    <value>{engine} nu poate folosi unii parametri ai URL-ului de conexiune ({list} și alții). Eliminați-i din URL sau scrieți conexiunea sub formă de perechi keyword=value.</value>
+  </data>
+  <data name="ValueBinaryTooLarge" xml:space="preserve">
+    <value>Valoarea binară depășește limita de dimensiune de {limit} octeți.</value>
+  </data>
+  <data name="ValueBinaryTooLargeSized" xml:space="preserve">
+    <value>Valoarea binară depășește limita de dimensiune de {limit} octeți ({size} octeți).</value>
+  </data>
+  <data name="ValueTooLargeForEditor" xml:space="preserve">
+    <value>Nu există suficientă memorie pentru a deschide această valoare în întregime în editorul de text. Exportați valoarea completă într-un fișier sau eliberați memorie și încercați din nou.</value>
+  </data>
+</root>

@@ -208,7 +208,7 @@ public sealed class DatabaseSqlLanguageViewModelTests
 
         Assert.Null(panel.SqlLanguageSession);
         Assert.DoesNotContain("stale catalog failure", panel.SqlLanguageStatus, StringComparison.Ordinal);
-        Assert.Contains("Connect a database", panel.SqlLanguageStatus, StringComparison.Ordinal);
+        Assert.Contains("Connect to a database", panel.SqlLanguageStatus, StringComparison.Ordinal);
     }
 
     [Fact]

@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BlockIo" xml:space="preserve">
+    <value>I/O μπλοκ</value>
+  </data>
+  <data name="ChooseViewTooltip" xml:space="preserve">
+    <value>Επιλογή προβολής</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Κλείσιμο πίνακα Docker</value>
+  </data>
+  <data name="CollapseStack" xml:space="preserve">
+    <value>Σύμπτυξη {name}</value>
+  </data>
+  <data name="ConnectionLabel" xml:space="preserve">
+    <value>Σύνδεση · {name}</value>
+  </data>
+  <data name="ConnectionLocal" xml:space="preserve">
+    <value>Τοπική</value>
+  </data>
+  <data name="ContainerActionDone" xml:space="preserve">
+    <value>{action, select, start {Το κοντέινερ ξεκίνησε} stop {Το κοντέινερ σταμάτησε} restart {Το κοντέινερ επανεκκινήθηκε} pause {Το κοντέινερ τέθηκε σε παύση} resume {Η εκτέλεση του κοντέινερ συνεχίστηκε} other {Το κοντέινερ ενημερώθηκε}}</value>
+  </data>
+  <data name="ContainerActionFailed" xml:space="preserve">
+    <value>{action, select, start {Δεν ήταν δυνατή η εκκίνηση του κοντέινερ} stop {Δεν ήταν δυνατή η διακοπή του κοντέινερ} restart {Δεν ήταν δυνατή η επανεκκίνηση του κοντέινερ} pause {Δεν ήταν δυνατή η παύση του κοντέινερ} resume {Δεν ήταν δυνατή η συνέχιση του κοντέινερ} other {Δεν ήταν δυνατή η ενημέρωση του κοντέινερ}}</value>
+  </data>
+  <data name="ContainersNavName" xml:space="preserve">
+    <value>Κοντέινερ, {count, number}</value>
+  </data>
+  <data name="ContainersSection" xml:space="preserve">
+    <value>Κοντέινερ</value>
+  </data>
+  <data name="DownloadLogs" xml:space="preserve">
+    <value>Λήψη όλων των αρχείων καταγραφής κοντέινερ</value>
+  </data>
+  <data name="DownloadLogsNoSelection" xml:space="preserve">
+    <value>Επιλέξτε ένα κοντέινερ πριν από τη λήψη των αρχείων καταγραφής.</value>
+  </data>
+  <data name="EmptySectionBody" xml:space="preserve">
+    <value>Επιλέξτε έναν άλλο τύπο πόρου ή ανανεώστε τη μηχανή.</value>
+  </data>
+  <data name="EmptySectionHeading" xml:space="preserve">
+    <value>Δεν υπάρχουν πόροι σε αυτή την ενότητα</value>
+  </data>
+  <data name="EngineCanceled" xml:space="preserve">
+    <value>Η λειτουργία Docker ακυρώθηκε.</value>
+  </data>
+  <data name="EngineCommandFailed" xml:space="preserve">
+    <value>Το Docker δεν μπόρεσε να ολοκληρώσει αυτή τη λειτουργία.</value>
+  </data>
+  <data name="EngineConnectFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να συνδεθεί σε αυτόν τον προορισμό.</value>
+  </data>
+  <data name="EngineConnectedStatus" xml:space="preserve">
+    <value>Μηχανή Docker συνδεδεμένη · {name}</value>
+  </data>
+  <data name="EngineConnectingStatus" xml:space="preserve">
+    <value>Σύνδεση στη μηχανή Docker · {name}</value>
+  </data>
+  <data name="EngineConnectionUnsupported" xml:space="preserve">
+    <value>Οι πίνακες Docker υποστηρίζουν τοπικές συνδέσεις και συνδέσεις SSH.</value>
+  </data>
+  <data name="EngineFileProbeInvalid" xml:space="preserve">
+    <value>Ο έλεγχος του συστήματος αρχείων του κοντέινερ επέστρεψε μη έγκυρη απόκριση.</value>
+  </data>
+  <data name="EngineHeading" xml:space="preserve">
+    <value>Μηχανή</value>
+  </data>
+  <data name="EngineLogSliceTooLarge" xml:space="preserve">
+    <value>Το επιλεγμένο τμήμα καταγραφής υπερβαίνει το όριο εμφάνισης των 16 MB. Περιορίστε την αναζήτηση ή κατεβάστε το πλήρες αρχείο καταγραφής.</value>
+  </data>
+  <data name="EngineNetworkNoFilesystem" xml:space="preserve">
+    <value>Τα δίκτυα Docker δεν διαθέτουν σύστημα αρχείων.</value>
+  </data>
+  <data name="EngineNoBrowseShell" xml:space="preserve">
+    <value>Αυτός ο πόρος Docker δεν διαθέτει υποστηριζόμενο κέλυφος POSIX για βασική περιήγηση στο σύστημα αρχείων.</value>
+  </data>
+  <data name="EngineNoShell" xml:space="preserve">
+    <value>Το κοντέινερ δεν διαθέτει κανένα από τα υποστηριζόμενα διαδραστικά κελύφη: {shells}.</value>
+  </data>
+  <data name="EngineNotConnectedStatus" xml:space="preserve">
+    <value>Μηχανή Docker μη συνδεδεμένη · {name}</value>
+  </data>
+  <data name="EngineOutputTooLarge" xml:space="preserve">
+    <value>Το Docker επέστρεψε περισσότερα από {megabytes} MB δεδομένων.</value>
+  </data>
+  <data name="EnginePlatformUnknown" xml:space="preserve">
+    <value>Μηχανή Docker</value>
+  </data>
+  <data name="EngineResponseUnreadable" xml:space="preserve">
+    <value>Το Docker επέστρεψε μια απόκριση που το Asura δεν μπόρεσε να διαβάσει.</value>
+  </data>
+  <data name="EngineRunningStatus" xml:space="preserve">
+    <value>{count, number} σε εκτέλεση · Docker {version}</value>
+  </data>
+  <data name="EngineRuntimeUnavailable" xml:space="preserve">
+    <value>Το Docker δεν είναι εγκατεστημένο σε αυτό το περιβάλλον ή ο δαίμονάς του δεν εκτελείται. Εγκαταστήστε ή ξεκινήστε το Docker και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="EngineTimedOut" xml:space="preserve">
+    <value>Το Docker δεν ανταποκρίθηκε πριν λήξει το χρονικό όριο της λειτουργίας.</value>
+  </data>
+  <data name="EngineUnavailableStatus" xml:space="preserve">
+    <value>Μηχανή Docker μη διαθέσιμη · {name}</value>
+  </data>
+  <data name="EngineVersionLabel" xml:space="preserve">
+    <value>Docker {version}</value>
+  </data>
+  <data name="EngineVolumeNeedsImage" xml:space="preserve">
+    <value>Η περιήγηση σε έναν τόμο απαιτεί μια τοπική εικόνα Docker για την προσάρτησή του. Ανακτήστε ή δημιουργήστε μια εικόνα και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
+    <value>Η περιήγηση σε έναν τόμο απαιτεί μια τοπική εικόνα με υποστηριζόμενο κέλυφος POSIX.</value>
+  </data>
+  <data name="ExpandStack" xml:space="preserve">
+    <value>Ανάπτυξη {name}</value>
+  </data>
+  <data name="FilesBrowserTitle" xml:space="preserve">
+    <value>Αρχεία {name}</value>
+  </data>
+  <data name="FilesContinuationInvalid" xml:space="preserve">
+    <value>Το διακριτικό συνέχισης αρχείων Docker δεν είναι έγκυρο.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Αυτή η τοποθεσία δεν ανήκει στον επιλεγμένο πόρο Docker.</value>
+  </data>
+  <data name="FilesNeedResume" xml:space="preserve">
+    <value>Συνεχίστε την εκτέλεση του κοντέινερ για να περιηγηθείτε στα αρχεία του</value>
+  </data>
+  <data name="FilesNeedStart" xml:space="preserve">
+    <value>Ξεκινήστε το κοντέινερ για να περιηγηθείτε στα αρχεία του</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Η περιήγηση σε πόρους Docker είναι μόνο για ανάγνωση.</value>
+  </data>
+  <data name="FilesView" xml:space="preserve">
+    <value>Αρχεία</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Παρακολούθηση</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Παρακολούθηση αρχείων καταγραφής κοντέινερ</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Συνεχής εμφάνιση νέων γραμμών καταγραφής καθώς φτάνουν</value>
+  </data>
+  <data name="ImagesNavName" xml:space="preserve">
+    <value>Εικόνες, {count, number}</value>
+  </data>
+  <data name="ImagesSection" xml:space="preserve">
+    <value>Εικόνες</value>
+  </data>
+  <data name="InfoView" xml:space="preserve">
+    <value>Πληροφορίες</value>
+  </data>
+  <data name="InlineShellMessage" xml:space="preserve">
+    <value>Αυτό το κέλυφος παραμένει στον πίνακα Docker. Για να το διατηρήσετε δίπλα σε άλλες εργασίες, χρησιμοποιήστε το «Άνοιγμα κελύφους σε νέα καρτέλα» στη γραμμή εργαλείων.</value>
+  </data>
+  <data name="InspectCommand" xml:space="preserve">
+    <value>Εντολή</value>
+  </data>
+  <data name="InspectCreated" xml:space="preserve">
+    <value>Δημιουργήθηκε</value>
+  </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>Πρόγραμμα οδήγησης</value>
+  </data>
+  <data name="InspectEntrypoint" xml:space="preserve">
+    <value>Σημείο εισόδου</value>
+  </data>
+  <data name="InspectFailedTitle" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η επιθεώρηση του πόρου</value>
+  </data>
+  <data name="InspectHostName" xml:space="preserve">
+    <value>Όνομα κεντρικού υπολογιστή</value>
+  </data>
+  <data name="InspectId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="InspectImage" xml:space="preserve">
+    <value>Εικόνα</value>
+  </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>Εσωτερικό</value>
+  </data>
+  <data name="InspectIpAddress" xml:space="preserve">
+    <value>Διεύθυνση IP</value>
+  </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>Ετικέτες</value>
+  </data>
+  <data name="InspectMountPoint" xml:space="preserve">
+    <value>Σημείο προσάρτησης</value>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>Όνομα</value>
+  </data>
+  <data name="InspectNetworkMode" xml:space="preserve">
+    <value>Λειτουργία δικτύου</value>
+  </data>
+  <data name="InspectOs" xml:space="preserve">
+    <value>ΛΣ</value>
+  </data>
+  <data name="InspectRunning" xml:space="preserve">
+    <value>Σε εκτέλεση</value>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>Εμβέλεια</value>
+  </data>
+  <data name="InspectStarted" xml:space="preserve">
+    <value>Ξεκίνησε</value>
+  </data>
+  <data name="InspectState" xml:space="preserve">
+    <value>Κατάσταση</value>
+  </data>
+  <data name="InspectSubnets" xml:space="preserve">
+    <value>Υποδίκτυα</value>
+  </data>
+  <data name="InspectTimeNeverSet" xml:space="preserve">
+    <value>Ποτέ</value>
+  </data>
+  <data name="InspectWorkingDirectory" xml:space="preserve">
+    <value>Κατάλογος εργασίας</value>
+  </data>
+  <data name="InstallDocker" xml:space="preserve">
+    <value>Εγκατάσταση Docker</value>
+  </data>
+  <data name="InstallGuideName" xml:space="preserve">
+    <value>Άνοιγμα του οδηγού εγκατάστασης Docker</value>
+  </data>
+  <data name="LoadedRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Καμία φορτωμένη γραμμή} one {# φορτωμένη γραμμή} other {# φορτωμένες γραμμές}}</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Φόρτωση πόρων Docker</value>
+  </data>
+  <data name="LogFileTypeName" xml:space="preserve">
+    <value>Αρχεία καταγραφής κοντέινερ</value>
+  </data>
+  <data name="LogSearchContextLabel" xml:space="preserve">
+    <value>Πλαίσιο</value>
+  </data>
+  <data name="LogSearchContextName" xml:space="preserve">
+    <value>Γραμμές πλαισίου αναζήτησης</value>
+  </data>
+  <data name="LogSearchTooltip" xml:space="preserve">
+    <value>Αναζήτηση στα αρχεία καταγραφής αυτού του κοντέινερ στον κεντρικό υπολογιστή Docker. Πατήστε Return για αναζήτηση.</value>
+  </data>
+  <data name="LogSearchWatermark" xml:space="preserve">
+    <value>Αναζήτηση στα αρχεία καταγραφής αυτού του κοντέινερ</value>
+  </data>
+  <data name="LogsErrorTitle" xml:space="preserve">
+    <value>Αρχεία καταγραφής Docker</value>
+  </data>
+  <data name="LogsView" xml:space="preserve">
+    <value>Αρχεία καταγραφής</value>
+  </data>
+  <data name="MatchingRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Καμία γραμμή που να ταιριάζει} one {# γραμμή που ταιριάζει} other {# γραμμές που ταιριάζουν}}</value>
+  </data>
+  <data name="NetworkIo" xml:space="preserve">
+    <value>I/O δικτύου</value>
+  </data>
+  <data name="NetworksNavName" xml:space="preserve">
+    <value>Δίκτυα, {count, number}</value>
+  </data>
+  <data name="NetworksSection" xml:space="preserve">
+    <value>Δίκτυα</value>
+  </data>
+  <data name="NoLogRowsBody" xml:space="preserve">
+    <value>Αυτό το κοντέινερ δεν έχει αρχεία καταγραφής για την τρέχουσα προβολή.</value>
+  </data>
+  <data name="NoLogRowsHeading" xml:space="preserve">
+    <value>Δεν υπάρχουν γραμμές καταγραφής</value>
+  </data>
+  <data name="OpenShellInNewTab" xml:space="preserve">
+    <value>Άνοιγμα κελύφους σε νέα καρτέλα</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Πίνακας Docker</value>
+  </data>
+  <data name="PauseContainer" xml:space="preserve">
+    <value>Παύση κοντέινερ</value>
+  </data>
+  <data name="PauseStackName" xml:space="preserve">
+    <value>Παύση {stack}</value>
+  </data>
+  <data name="PauseStackTooltip" xml:space="preserve">
+    <value>Παύση των εκτελούμενων κοντέινερ στο {stack}</value>
+  </data>
+  <data name="ReadingResourcesBody" xml:space="preserve">
+    <value>Το Docker λειτουργεί με τον ίδιο τρόπο σε αυτόν τον υπολογιστή και μέσω μιας αποθηκευμένης σύνδεσης SSH.</value>
+  </data>
+  <data name="ReadingResourcesHeading" xml:space="preserve">
+    <value>Ανάγνωση πόρων Docker…</value>
+  </data>
+  <data name="RefreshResources" xml:space="preserve">
+    <value>Ανανέωση πόρων Docker</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Κανένας πόρος} one {# πόρος} other {# πόροι}}</value>
+  </data>
+  <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
+    <value>{count, plural, =0 {Κανένας πόρος} one {# πόρος} other {# πόροι}} · Φόρτωση μεγεθών…</value>
+  </data>
+  <data name="ResourceTypesName" xml:space="preserve">
+    <value>Τύποι πόρων Docker</value>
+  </data>
+  <data name="ResourceViewName" xml:space="preserve">
+    <value>Προβολή πόρου</value>
+  </data>
+  <data name="RestartContainer" xml:space="preserve">
+    <value>Επανεκκίνηση κοντέινερ</value>
+  </data>
+  <data name="RestartStackName" xml:space="preserve">
+    <value>Επανεκκίνηση {stack}</value>
+  </data>
+  <data name="RestartStackTooltip" xml:space="preserve">
+    <value>Επανεκκίνηση των εκτελούμενων κοντέινερ στο {stack}</value>
+  </data>
+  <data name="ResumeContainer" xml:space="preserve">
+    <value>Συνέχιση κοντέινερ</value>
+  </data>
+  <data name="ResumeStackName" xml:space="preserve">
+    <value>Συνέχιση {stack}</value>
+  </data>
+  <data name="ResumeStackTooltip" xml:space="preserve">
+    <value>Συνέχιση των κοντέινερ σε παύση στο {stack}</value>
+  </data>
+  <data name="RunningContainerCount" xml:space="preserve">
+    <value>{count, number} σε εκτέλεση</value>
+  </data>
+  <data name="SaveLogsDialogTitle" xml:space="preserve">
+    <value>Αποθήκευση αρχείων καταγραφής κοντέινερ</value>
+  </data>
+  <data name="SectionListName" xml:space="preserve">
+    <value>{section, select, Containers {Κοντέινερ Docker} Images {Εικόνες Docker} Volumes {Τόμοι Docker} Networks {Δίκτυα Docker} other {Docker}}</value>
+  </data>
+  <data name="ShellFindingMessage" xml:space="preserve">
+    <value>Έλεγχος συνήθων διαδρομών διαδραστικού κελύφους μέσα σε αυτό το κοντέινερ.</value>
+  </data>
+  <data name="ShellFindingTitle" xml:space="preserve">
+    <value>Εύρεση κελύφους κοντέινερ…</value>
+  </data>
+  <data name="ShellNeedsResume" xml:space="preserve">
+    <value>Συνεχίστε την εκτέλεση του κοντέινερ για να ανοίξετε ένα κέλυφος</value>
+  </data>
+  <data name="ShellNeedsStart" xml:space="preserve">
+    <value>Ξεκινήστε το κοντέινερ για να ανοίξετε ένα κέλυφος</value>
+  </data>
+  <data name="ShellNotFoundTitle" xml:space="preserve">
+    <value>Δεν βρέθηκε διαδραστικό κέλυφος</value>
+  </data>
+  <data name="ShellNotRunningMessage" xml:space="preserve">
+    <value>Ξεκινήστε αυτό το κοντέινερ για να ανοίξετε ένα κέλυφος σε αυτό.</value>
+  </data>
+  <data name="ShellNotRunningTitle" xml:space="preserve">
+    <value>Το κοντέινερ δεν εκτελείται</value>
+  </data>
+  <data name="ShellOpeningTitle" xml:space="preserve">
+    <value>Άνοιγμα κελύφους κοντέινερ…</value>
+  </data>
+  <data name="ShellUnavailableTitle" xml:space="preserve">
+    <value>Το κέλυφος κοντέινερ δεν είναι διαθέσιμο</value>
+  </data>
+  <data name="ShellView" xml:space="preserve">
+    <value>Κέλυφος</value>
+  </data>
+  <data name="StackActionDone" xml:space="preserve">
+    <value>{action, select, start {Το {stack} ξεκίνησε · {count, plural, one {# κοντέινερ} other {# κοντέινερ}}} stop {Το {stack} σταμάτησε · {count, plural, one {# κοντέινερ} other {# κοντέινερ}}} restart {Το {stack} επανεκκινήθηκε · {count, plural, one {# κοντέινερ} other {# κοντέινερ}}} pause {Το {stack} τέθηκε σε παύση · {count, plural, one {# κοντέινερ} other {# κοντέινερ}}} resume {Η εκτέλεση του {stack} συνεχίστηκε · {count, plural, one {# κοντέινερ} other {# κοντέινερ}}} other {Το {stack} ενημερώθηκε · {count, plural, one {# κοντέινερ} other {# κοντέινερ}}}}</value>
+  </data>
+  <data name="StackActionFailed" xml:space="preserve">
+    <value>{action, select, start {Δεν ήταν δυνατή η εκκίνηση όλων των κοντέινερ στο {stack}} stop {Δεν ήταν δυνατή η διακοπή όλων των κοντέινερ στο {stack}} restart {Δεν ήταν δυνατή η επανεκκίνηση όλων των κοντέινερ στο {stack}} pause {Δεν ήταν δυνατή η παύση όλων των κοντέινερ στο {stack}} resume {Δεν ήταν δυνατή η συνέχιση όλων των κοντέινερ στο {stack}} other {Δεν ήταν δυνατή η ενημέρωση όλων των κοντέινερ στο {stack}}}</value>
+  </data>
+  <data name="StackRunningSummary" xml:space="preserve">
+    <value>{running, number}/{count, number} σε εκτέλεση</value>
+  </data>
+  <data name="StackStandaloneContainers" xml:space="preserve">
+    <value>Αυτόνομα κοντέινερ</value>
+  </data>
+  <data name="StackStoppedSummary" xml:space="preserve">
+    <value>{count, number} σε διακοπή</value>
+  </data>
+  <data name="StartContainer" xml:space="preserve">
+    <value>Εκκίνηση κοντέινερ</value>
+  </data>
+  <data name="StartStackName" xml:space="preserve">
+    <value>Εκκίνηση {stack}</value>
+  </data>
+  <data name="StartStackTooltip" xml:space="preserve">
+    <value>Εκκίνηση όλων των κοντέινερ στο {stack}</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Σύνδεση στο Docker…</value>
+  </data>
+  <data name="StatusRetryAvailable" xml:space="preserve">
+    <value>Διαθέσιμη επανάληψη</value>
+  </data>
+  <data name="StopContainer" xml:space="preserve">
+    <value>Διακοπή κοντέινερ</value>
+  </data>
+  <data name="StopStackName" xml:space="preserve">
+    <value>Διακοπή {stack}</value>
+  </data>
+  <data name="StopStackTooltip" xml:space="preserve">
+    <value>Διακοπή όλων των κοντέινερ στο {stack}</value>
+  </data>
+  <data name="UnavailableBody" xml:space="preserve">
+    <value>Χρησιμοποιήστε την «Επανάληψη» για να ελέγξετε ξανά.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Οι πόροι Docker δεν είναι διαθέσιμοι</value>
+  </data>
+  <data name="UnavailableTitle" xml:space="preserve">
+    <value>Το Docker δεν είναι διαθέσιμο</value>
+  </data>
+  <data name="VolumesNavName" xml:space="preserve">
+    <value>Τόμοι, {count, number}</value>
+  </data>
+  <data name="VolumesSection" xml:space="preserve">
+    <value>Τόμοι</value>
+  </data>
+</root>

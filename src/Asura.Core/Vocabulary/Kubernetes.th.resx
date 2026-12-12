@@ -1,0 +1,1608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionsTab" xml:space="preserve">
+    <value>การดำเนินการ</value>
+  </data>
+  <data name="AddConnection" xml:space="preserve">
+    <value>เพิ่มการเชื่อมต่อ Kubernetes…</value>
+  </data>
+  <data name="AgeColumn" xml:space="preserve">
+    <value>อายุ</value>
+  </data>
+  <data name="AgeJustNow" xml:space="preserve">
+    <value>เมื่อสักครู่</value>
+  </data>
+  <data name="AllNamespaces" xml:space="preserve">
+    <value>ทุก namespace</value>
+  </data>
+  <data name="AllowEmptyDirDeletion" xml:space="preserve">
+    <value>อนุญาตให้ลบข้อมูล emptyDir</value>
+  </data>
+  <data name="AllowUnmanagedPods" xml:space="preserve">
+    <value>อนุญาต Pod ที่ไม่ได้รับการจัดการ</value>
+  </data>
+  <data name="AnnotationsToggle" xml:space="preserve">
+    <value>Annotations</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNamespace" xml:space="preserve">
+    <value>ใช้หรือละทิ้งการแก้ไข manifest ก่อนเปลี่ยน namespace</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNavigating" xml:space="preserve">
+    <value>ใช้หรือละทิ้งการแก้ไข manifest ก่อนนำทางไปหน้าอื่น</value>
+  </data>
+  <data name="BackToResources" xml:space="preserve">
+    <value>กลับไปยังทรัพยากร</value>
+  </data>
+  <data name="BrowseContainerFiles" xml:space="preserve">
+    <value>เรียกดูไฟล์ในคอนเทนเนอร์</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>มีพาเนลที่ใช้การเชื่อมต่อ Kubernetes ซึ่งไม่มีอยู่อีกต่อไป โปรดเลือกการเชื่อมต่ออื่น</value>
+  </data>
+  <data name="CatalogTunnelInvalid" xml:space="preserve">
+    <value>SSH tunnel สำหรับ Kubernetes ต้องเป็นการเชื่อมต่อ SSH ที่ไม่ได้ผ่านโฮสต์อื่น</value>
+  </data>
+  <data name="ChangeReleaseTab" xml:space="preserve">
+    <value>เปลี่ยน Release</value>
+  </data>
+  <data name="ChartReferenceHint" xml:space="preserve">
+    <value>การอ้างอิง OCI ที่ปักหมุดด้วย @sha256:…</value>
+  </data>
+  <data name="ChartReferenceLabel" xml:space="preserve">
+    <value>การอ้างอิง Chart</value>
+  </data>
+  <data name="ChartReferenceName" xml:space="preserve">
+    <value>Helm OCI chart ที่ปักหมุดไว้</value>
+  </data>
+  <data name="ChartVersionHint" xml:space="preserve">
+    <value>เวอร์ชันที่ต้องการติดตั้งอย่างเจาะจง</value>
+  </data>
+  <data name="ChartVersionLabel" xml:space="preserve">
+    <value>เวอร์ชัน Chart</value>
+  </data>
+  <data name="ChartVersionName" xml:space="preserve">
+    <value>เวอร์ชัน Helm chart</value>
+  </data>
+  <data name="ChooseContainerWatermark" xml:space="preserve">
+    <value>เลือกคอนเทนเนอร์</value>
+  </data>
+  <data name="ChooseNamespaceTooltip" xml:space="preserve">
+    <value>เลือก namespace</value>
+  </data>
+  <data name="CloseDetailsName" xml:space="preserve">
+    <value>ปิดรายละเอียดทรัพยากร</value>
+  </data>
+  <data name="CloseDetailsTooltip" xml:space="preserve">
+    <value>ปิดรายละเอียด</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>ปิดพาเนล Kubernetes</value>
+  </data>
+  <data name="ConditionsHeading" xml:space="preserve">
+    <value>เงื่อนไข</value>
+  </data>
+  <data name="ConfirmHelmChange" xml:space="preserve">
+    <value>ยืนยันการเปลี่ยนแปลง Helm</value>
+  </data>
+  <data name="ConfirmNodeButton" xml:space="preserve">
+    <value>ยืนยัน</value>
+  </data>
+  <data name="ConfirmOperationButton" xml:space="preserve">
+    <value>ยืนยัน</value>
+  </data>
+  <data name="ConflictError" xml:space="preserve">
+    <value>ทรัพยากรมีการเปลี่ยนแปลงบนคลัสเตอร์หลังจากที่คุณโหลดข้อมูล รีเฟรช ตรวจสอบ แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="ConnectBody" xml:space="preserve">
+    <value>เลือกการเชื่อมต่อที่บันทึกไว้จากเมนูการเชื่อมต่อ หรือเพิ่ม kubeconfig context แบบระบุชัดเจน โดย kubectl context ปัจจุบันของคุณจะไม่ถูกเปลี่ยนแปลง</value>
+  </data>
+  <data name="ConnectHeading" xml:space="preserve">
+    <value>เชื่อมต่อคลัสเตอร์ Kubernetes</value>
+  </data>
+  <data name="ConnectSettingsError" xml:space="preserve">
+    <value>Asura ไม่สามารถเชื่อมต่อด้วยการตั้งค่า Kubernetes ของการเชื่อมต่อนี้ได้ แก้ไขการเชื่อมต่อเพื่อตรวจสอบ context ข้อมูลรับรอง และเซิร์ฟเวอร์ แล้วรีเฟรช</value>
+  </data>
+  <data name="ConnectionFailedError" xml:space="preserve">
+    <value>Asura ไม่สามารถเข้าถึงคลัสเตอร์ได้ ตรวจสอบการเชื่อมต่อเครือข่ายของพื้นที่ทำงานและที่อยู่ของคลัสเตอร์ แล้วรีเฟรช</value>
+  </data>
+  <data name="ConnectionFieldsInvalid" xml:space="preserve">
+    <value>ป้อนชื่อ พาธ kubeconfig, context แบบระบุชัดเจน และ namespace ที่ถูกต้อง</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>การเชื่อมต่อ Kubernetes ดังกล่าวไม่มีอยู่อีกต่อไป</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>คอนเทนเนอร์</value>
+  </data>
+  <data name="ContainerNotReady" xml:space="preserve">
+    <value>ไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="ContainerReady" xml:space="preserve">
+    <value>พร้อมใช้งาน</value>
+  </data>
+  <data name="ContainerRestarts" xml:space="preserve">
+    <value>รีสตาร์ท: {count}</value>
+  </data>
+  <data name="ContainerStateExit" xml:space="preserve">
+    <value>{state} · Exit {code}</value>
+  </data>
+  <data name="ContainersHeading" xml:space="preserve">
+    <value>คอนเทนเนอร์</value>
+  </data>
+  <data name="ContextDescriptionInsecure" xml:space="preserve">
+    <value>{server} · {authentication} · ปิดการตรวจสอบ TLS ในการกำหนดค่า</value>
+  </data>
+  <data name="ContextName" xml:space="preserve">
+    <value>Kubernetes context</value>
+  </data>
+  <data name="ControlledByColumn" xml:space="preserve">
+    <value>ควบคุมโดย</value>
+  </data>
+  <data name="CordonNodeButton" xml:space="preserve">
+    <value>Cordon โหนด</value>
+  </data>
+  <data name="CordonReviewed" xml:space="preserve">
+    <value>Cordon {node} · server dry run สำเร็จ</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>ประวัติการใช้ CPU ของคอนเทนเนอร์ {container} ในช่วงชั่วโมงที่ผ่านมา</value>
+  </data>
+  <data name="CredentialCommandDetails" xml:space="preserve">
+    <value>{command}
+ชื่อตัวแปรสภาพแวดล้อม: {names}
+ลายนิ้วมือ: {fingerprint}</value>
+  </data>
+  <data name="CredentialFilesList" xml:space="preserve">
+    <value>ไฟล์ข้อมูลรับรองที่อ่านเมื่อเชื่อมต่อ:
+{paths}</value>
+  </data>
+  <data name="CurrentResourceHeading" xml:space="preserve">
+    <value>ทรัพยากรปัจจุบัน</value>
+  </data>
+  <data name="CurrentResourceName" xml:space="preserve">
+    <value>ทรัพยากร Kubernetes ปัจจุบัน</value>
+  </data>
+  <data name="CurrentUsageUnavailable" xml:space="preserve">
+    <value>ไม่พบข้อมูลการใช้งานปัจจุบัน {reason}</value>
+  </data>
+  <data name="DeclaredPorts" xml:space="preserve">
+    <value>พอร์ตที่ประกาศไว้: {ports}</value>
+  </data>
+  <data name="DefaultContainer" xml:space="preserve">
+    <value>คอนเทนเนอร์เริ่มต้น</value>
+  </data>
+  <data name="DeleteDescription" xml:space="preserve">
+    <value>ลบ</value>
+  </data>
+  <data name="DetailsSecretHidden" xml:space="preserve">
+    <value>ซ่อนค่า Secret อยู่</value>
+  </data>
+  <data name="DetailsSelectPrompt" xml:space="preserve">
+    <value>เลือกทรัพยากรเพื่อตรวจสอบคุณสมบัติ</value>
+  </data>
+  <data name="DetailsTooLarge" xml:space="preserve">
+    <value>ทรัพยากรมีขนาดใหญ่เกินไปสำหรับมุมมองคุณสมบัติ</value>
+  </data>
+  <data name="DetailsUnavailable" xml:space="preserve">
+    <value>ไม่มีคุณสมบัติแบบมีโครงสร้างสำหรับทรัพยากรนี้</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>ละทิ้ง</value>
+  </data>
+  <data name="DiscardBeforeNamespaceChange" xml:space="preserve">
+    <value>ละทิ้งหรือใช้การแก้ไข manifest ก่อนเปลี่ยน namespace</value>
+  </data>
+  <data name="DiscardBeforeResourceChange" xml:space="preserve">
+    <value>ละทิ้งหรือใช้การแก้ไข manifest ก่อนเปลี่ยนทรัพยากร</value>
+  </data>
+  <data name="DiscardBeforeTypeChange" xml:space="preserve">
+    <value>ละทิ้งหรือใช้การแก้ไข manifest ก่อนเปลี่ยนประเภททรัพยากร</value>
+  </data>
+  <data name="DiskColumn" xml:space="preserve">
+    <value>ดิสก์</value>
+  </data>
+  <data name="DiskRootFilesystem" xml:space="preserve">
+    <value>ดิสก์ · ระบบไฟล์รูท (/)</value>
+  </data>
+  <data name="DiskUsageDetail" xml:space="preserve">
+    <value>ใช้ไป {used} / {capacity} · ระบบไฟล์รูท (/)</value>
+  </data>
+  <data name="DiskUsageUnavailable" xml:space="preserve">
+    <value>ไม่พบข้อมูลการใช้งานระบบไฟล์รูท (/)</value>
+  </data>
+  <data name="DrainBlockEmptyDir" xml:space="preserve">
+    <value>ถูกบล็อก: ใช้ข้อมูล emptyDir</value>
+  </data>
+  <data name="DrainBlockUnmanaged" xml:space="preserve">
+    <value>ถูกบล็อก: ไม่ได้จัดการโดย controller</value>
+  </data>
+  <data name="DrainBlocked" xml:space="preserve">
+    <value>ไม่เริ่มการ Drain: มี Pod บางตัวบล็อกอยู่</value>
+  </data>
+  <data name="DrainCompleted" xml:space="preserve">
+    <value>Drain เสร็จสมบูรณ์ Pod ทุกตัวถูก Evict หรือถูกข้ามแล้ว</value>
+  </data>
+  <data name="DrainHeading" xml:space="preserve">
+    <value>Drain</value>
+  </data>
+  <data name="DrainNodeButton" xml:space="preserve">
+    <value>Drain โหนด</value>
+  </data>
+  <data name="DrainNotDispatched" xml:space="preserve">
+    <value>ไม่เริ่มการ Drain: ไม่สามารถ Cordon โหนดได้</value>
+  </data>
+  <data name="DrainOutcomeUnknown" xml:space="preserve">
+    <value>ไม่ทราบผลลัพธ์การ Drain โปรดตรวจสอบโหนดก่อนลองอีกครั้ง</value>
+  </data>
+  <data name="DrainPartial" xml:space="preserve">
+    <value>การ Drain หยุดลงกลางคัน โปรดตรวจสอบแต่ละ Pod ด้านล่างก่อนเริ่มการดำเนินการอื่น</value>
+  </data>
+  <data name="DrainPodBlocked" xml:space="preserve">
+    <value>ถูกบล็อก</value>
+  </data>
+  <data name="DrainPodEvicted" xml:space="preserve">
+    <value>ถูก Evict</value>
+  </data>
+  <data name="DrainPodEvictionAccepted" xml:space="preserve">
+    <value>ยอมรับการ Evict แล้ว</value>
+  </data>
+  <data name="DrainPodNotEvicted" xml:space="preserve">
+    <value>ไม่ถูก Evict</value>
+  </data>
+  <data name="DrainPodOutcomeUnknown" xml:space="preserve">
+    <value>ไม่ทราบผลลัพธ์</value>
+  </data>
+  <data name="DrainPodOutcomeWithReason" xml:space="preserve">
+    <value>{outcome}: {reason}</value>
+  </data>
+  <data name="DrainPodSkipped" xml:space="preserve">
+    <value>ถูกข้าม</value>
+  </data>
+  <data name="DrainReasonBlockers" xml:space="preserve">
+    <value>ตัวอย่างแสดงผลมี Pod ที่บล็อกการ Drain</value>
+  </data>
+  <data name="DrainReasonBudget" xml:space="preserve">
+    <value>disruption budget หรือการจำกัดอัตราปฏิเสธการ Evict</value>
+  </data>
+  <data name="DrainReasonCanceled" xml:space="preserve">
+    <value>การ Drain ถูกยกเลิกหรือหมดเวลา</value>
+  </data>
+  <data name="DrainReasonConflict" xml:space="preserve">
+    <value>มีการเปลี่ยนแปลงบนเซิร์ฟเวอร์</value>
+  </data>
+  <data name="DrainReasonFinalCheck" xml:space="preserve">
+    <value>ไม่สามารถตรวจสอบโหนดขั้นสุดท้ายได้</value>
+  </data>
+  <data name="DrainReasonForbidden" xml:space="preserve">
+    <value>การเข้าถึงถูกปฏิเสธ</value>
+  </data>
+  <data name="DrainReasonNoAnswer" xml:space="preserve">
+    <value>การเชื่อมต่อสิ้นสุดลงก่อนที่คลัสเตอร์จะตอบกลับ</value>
+  </data>
+  <data name="DrainReasonNotFound" xml:space="preserve">
+    <value>ไม่มีอยู่อีกต่อไป</value>
+  </data>
+  <data name="DrainReasonOther" xml:space="preserve">
+    <value>คลัสเตอร์รายงานข้อผิดพลาด</value>
+  </data>
+  <data name="DrainReasonRateLimited" xml:space="preserve">
+    <value>คลัสเตอร์กำลังจำกัดอัตราคำขอ</value>
+  </data>
+  <data name="DrainReasonStillOnNode" xml:space="preserve">
+    <value>ยังคงทำงานอยู่บนโหนด</value>
+  </data>
+  <data name="DrainReasonUncordoned" xml:space="preserve">
+    <value>โหนดถูก Uncordon ระหว่างการ Drain</value>
+  </data>
+  <data name="DrainReasonUnreachable" xml:space="preserve">
+    <value>ไม่สามารถเข้าถึงคลัสเตอร์ได้</value>
+  </data>
+  <data name="DrainResultWithReason" xml:space="preserve">
+    <value>{result} เหตุผล: {reason}</value>
+  </data>
+  <data name="DrainReviewed" xml:space="preserve">
+    <value>Drain {node} · ตัวอย่างหมดอายุเวลา {time} · การ Drain จะ Cordon โหนดและ Evict Pod อาจเสร็จสิ้นเพียงบางส่วนและปฏิบัติตาม disruption budget</value>
+  </data>
+  <data name="DrainSkipCompleted" xml:space="preserve">
+    <value>ถูกข้าม (ทำงานเสร็จสิ้นแล้ว)</value>
+  </data>
+  <data name="DrainSkipDaemonSet" xml:space="preserve">
+    <value>ถูกข้าม (DaemonSet)</value>
+  </data>
+  <data name="DrainSkipStaticPod" xml:space="preserve">
+    <value>ถูกข้าม (Static Pod)</value>
+  </data>
+  <data name="DrainSummaryWithCordon" xml:space="preserve">
+    <value>{summary} {cordon}</value>
+  </data>
+  <data name="DrainWillEvict" xml:space="preserve">
+    <value>จะถูก Evict</value>
+  </data>
+  <data name="DryRun" xml:space="preserve">
+    <value>Dry Run</value>
+  </data>
+  <data name="DryRunResultHeading" xml:space="preserve">
+    <value>ผลลัพธ์ server dry run</value>
+  </data>
+  <data name="EmptyScopeBody" xml:space="preserve">
+    <value>เลือก namespace อื่นหรือล้างตัวกรอง</value>
+  </data>
+  <data name="EmptyScopeHeading" xml:space="preserve">
+    <value>ไม่มีทรัพยากรในขอบเขตนี้</value>
+  </data>
+  <data name="EphemeralContainerName" xml:space="preserve">
+    <value>Ephemeral · {name}</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>ข้อผิดพลาด Kubernetes</value>
+  </data>
+  <data name="ErrorStatusBusy" xml:space="preserve">
+    <value>คลัสเตอร์กำลังทำงานหนัก</value>
+  </data>
+  <data name="ErrorStatusConfiguration" xml:space="preserve">
+    <value>ต้องตรวจสอบการตั้งค่าการเชื่อมต่อ</value>
+  </data>
+  <data name="ErrorStatusConflict" xml:space="preserve">
+    <value>มีการเปลี่ยนแปลงบนเซิร์ฟเวอร์</value>
+  </data>
+  <data name="ErrorStatusConnectionFailed" xml:space="preserve">
+    <value>ไม่สามารถเชื่อมต่อกับคลัสเตอร์ได้</value>
+  </data>
+  <data name="ErrorStatusExpired" xml:space="preserve">
+    <value>ข้อมูลล้าสมัย</value>
+  </data>
+  <data name="ErrorStatusFailed" xml:space="preserve">
+    <value>คำขอล้มเหลว</value>
+  </data>
+  <data name="ErrorStatusForbidden" xml:space="preserve">
+    <value>การเข้าถึงถูกปฏิเสธ</value>
+  </data>
+  <data name="ErrorStatusInvalidResponse" xml:space="preserve">
+    <value>การตอบกลับที่ไม่คาดคิดจากคลัสเตอร์</value>
+  </data>
+  <data name="ErrorStatusNotFound" xml:space="preserve">
+    <value>ไม่พบ</value>
+  </data>
+  <data name="ErrorStatusTargetChanged" xml:space="preserve">
+    <value>คลัสเตอร์มีการเปลี่ยนแปลง</value>
+  </data>
+  <data name="ErrorStatusTooLarge" xml:space="preserve">
+    <value>การตอบกลับมีขนาดใหญ่เกินไป</value>
+  </data>
+  <data name="ErrorStatusUnauthorized" xml:space="preserve">
+    <value>ต้องลงชื่อเข้าใช้</value>
+  </data>
+  <data name="ErrorStatusUnavailable" xml:space="preserve">
+    <value>คลัสเตอร์ไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="ErrorStatusUnsupported" xml:space="preserve">
+    <value>ไม่รองรับโดยคลัสเตอร์นี้</value>
+  </data>
+  <data name="EventsFirstHundred" xml:space="preserve">
+    <value>กำลังแสดงเหตุการณ์ที่เกี่ยวข้อง 100 รายการแรก</value>
+  </data>
+  <data name="EventsForbidden" xml:space="preserve">
+    <value>คุณไม่มีสิทธิ์อ่านเหตุการณ์ใน namespace นี้</value>
+  </data>
+  <data name="EventsHeading" xml:space="preserve">
+    <value>เหตุการณ์</value>
+  </data>
+  <data name="EventsLoading" xml:space="preserve">
+    <value>กำลังโหลดเหตุการณ์ที่เกี่ยวข้อง…</value>
+  </data>
+  <data name="EventsNeedIdentity" xml:space="preserve">
+    <value>เหตุการณ์ต้องมีข้อมูลระบุตัวตนของทรัพยากรที่ถูกต้อง</value>
+  </data>
+  <data name="EventsNotDiscovered" xml:space="preserve">
+    <value>ไม่พบเหตุการณ์ในการค้นหา API (API discovery)</value>
+  </data>
+  <data name="EventsSelectPrompt" xml:space="preserve">
+    <value>เลือกทรัพยากรเพื่อตรวจสอบเหตุการณ์</value>
+  </data>
+  <data name="EventsUnavailable" xml:space="preserve">
+    <value>ไม่มีเหตุการณ์ที่เกี่ยวข้อง รีเฟรชทรัพยากรเพื่อลองอีกครั้ง</value>
+  </data>
+  <data name="FilesAccessDenied" xml:space="preserve">
+    <value>ผู้ใช้ของคอนเทนเนอร์ไม่สามารถอ่านตำแหน่งนี้ได้</value>
+  </data>
+  <data name="FilesCommandFailed" xml:space="preserve">
+    <value>คำสั่งจัดการไฟล์ในคอนเทนเนอร์ล้มเหลว ตรวจสอบพาธและเครื่องมือที่จำเป็นในคอนเทนเนอร์</value>
+  </data>
+  <data name="FilesExecUnavailable" xml:space="preserve">
+    <value>Asura ไม่สามารถอ่านคอนเทนเนอร์นี้ได้ ตรวจสอบว่า Pod ยังคงอยู่ คุณได้รับอนุญาตให้รันคำสั่งใน Pod และพื้นที่ทำงานเชื่อมต่ออยู่</value>
+  </data>
+  <data name="FilesFolderTooLarge" xml:space="preserve">
+    <value>โฟลเดอร์นี้เกินขีดจำกัดการเรียกดู 10,000 รายการ</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>ตำแหน่งไฟล์หรือการตอบกลับไม่ได้อยู่ในคอนเทนเนอร์นี้</value>
+  </data>
+  <data name="FilesPathMissing" xml:space="preserve">
+    <value>ไม่พบพาธหรือไม่ใช่ไฟล์หรือโฟลเดอร์ปกติ</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>การเรียกดูไฟล์ในคอนเทนเนอร์ Kubernetes เป็นแบบอ่านอย่างเดียว</value>
+  </data>
+  <data name="FilesReadTimedOut" xml:space="preserve">
+    <value>การอ่านไฟล์ในคอนเทนเนอร์หมดเวลา ตรวจสอบคอนเทนเนอร์แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="FilesStreamFailed" xml:space="preserve">
+    <value>สตรีมไฟล์ในคอนเทนเนอร์ล้มเหลวหรือเกินขีดจำกัดขนาด</value>
+  </data>
+  <data name="FilesToolsMissing" xml:space="preserve">
+    <value>การดูไฟล์ในคอนเทนเนอร์ต้องมี /bin/sh และ head ในคอนเทนเนอร์ที่เลือก</value>
+  </data>
+  <data name="FindBackingPods" xml:space="preserve">
+    <value>ค้นหา Pod เบื้องหลังที่พร้อมใช้งาน</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>ติดตาม</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>ติดตามบันทึกของ Pod</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>แสดงบรรทัดบันทึกใหม่ต่อไปเมื่อเข้ามา</value>
+  </data>
+  <data name="ForbiddenError" xml:space="preserve">
+    <value>การเข้าถึงถูกปฏิเสธสำหรับขอบเขตนี้ ป้อน namespace ที่ได้รับอนุญาตแล้วรีเฟรช หรือตรวจสอบสิทธิ์ Kubernetes ของคุณ</value>
+  </data>
+  <data name="ForceOwnership" xml:space="preserve">
+    <value>บังคับความเป็นเจ้าของฟิลด์</value>
+  </data>
+  <data name="ForceOwnershipTooltip" xml:space="preserve">
+    <value>แทนที่ความเป็นเจ้าของฟิลด์ที่ขัดแย้งกันอย่างชัดเจน จำเป็นต้องทำ dry run ใหม่</value>
+  </data>
+  <data name="ForwardAddressName" xml:space="preserve">
+    <value>ที่อยู่ภายในเครื่องสำหรับ port forward</value>
+  </data>
+  <data name="ForwardConnectionLostError" xml:space="preserve">
+    <value>การทำ port forward หยุดลงเนื่องจากการเชื่อมต่อกับคลัสเตอร์ขาดหาย โปรดเริ่มใหม่อีกครั้ง</value>
+  </data>
+  <data name="ForwardDatabaseCredentialsInvalid" xml:space="preserve">
+    <value>ตรวจสอบชื่อฐานข้อมูลและชื่อผู้ใช้สำหรับไดรเวอร์นี้</value>
+  </data>
+  <data name="ForwardDatabaseDriverName" xml:space="preserve">
+    <value>ไดรเวอร์ฐานข้อมูลที่ทำ port forward</value>
+  </data>
+  <data name="ForwardDatabaseName" xml:space="preserve">
+    <value>ชื่อฐานข้อมูลที่ทำ port forward</value>
+  </data>
+  <data name="ForwardDatabaseNote" xml:space="preserve">
+    <value>การเชื่อมต่อชั่วคราว โปรดเปิดการทำ port forward ใหม่หลังจากรีสตาร์ท Asura ข้อมูลรับรองจะไม่ถูกบันทึก</value>
+  </data>
+  <data name="ForwardDatabaseWatermark" xml:space="preserve">
+    <value>ฐานข้อมูล</value>
+  </data>
+  <data name="ForwardDestinationInvalid" xml:space="preserve">
+    <value>เลือกปลายทาง Service ที่ระบุ หรือป้อนพอร์ตของ Pod ระหว่าง 1 ถึง 65535</value>
+  </data>
+  <data name="ForwardForbiddenError" xml:space="preserve">
+    <value>การทำ port forward หยุดลงเนื่องจากคลัสเตอร์ปฏิเสธการเข้าถึง Pod ตรวจสอบสิทธิ์ของคุณ แล้วเริ่มใหม่อีกครั้ง</value>
+  </data>
+  <data name="ForwardHint" xml:space="preserve">
+    <value>Asura จะเลือกพอร์ตภายในเครื่องที่ว่างอยู่ การทำ port forward จะทำงานต่อไปจนกว่าคุณจะหยุดหรือปิดพื้นที่ทำงาน</value>
+  </data>
+  <data name="ForwardOpenFailed" xml:space="preserve">
+    <value>เครือข่ายของพื้นที่ทำงานไม่สามารถเปิดการทำ port forward นี้ได้ ตรวจสอบการเชื่อมต่อเครือข่ายของพื้นที่ทำงาน แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="ForwardPasswordName" xml:space="preserve">
+    <value>รหัสผ่านเซสชันฐานข้อมูลที่ทำ port forward</value>
+  </data>
+  <data name="ForwardPasswordWatermark" xml:space="preserve">
+    <value>รหัสผ่านเซสชัน</value>
+  </data>
+  <data name="ForwardStatusActive" xml:space="preserve">
+    <value>ทำงานอยู่</value>
+  </data>
+  <data name="ForwardStatusConnectionClosed" xml:space="preserve">
+    <value>ปิดการเชื่อมต่อแล้ว</value>
+  </data>
+  <data name="ForwardStatusEnded" xml:space="preserve">
+    <value>การเชื่อมต่อ port forward สิ้นสุดลง</value>
+  </data>
+  <data name="ForwardStatusStopped" xml:space="preserve">
+    <value>หยุดแล้ว</value>
+  </data>
+  <data name="ForwardStoppedError" xml:space="preserve">
+    <value>การทำ port forward หยุดลง โปรดเริ่มใหม่อีกครั้ง</value>
+  </data>
+  <data name="ForwardTargetGoneError" xml:space="preserve">
+    <value>การทำ port forward หยุดลงเนื่องจาก Pod ถูกแทนที่หรือถูกลบ โปรดเริ่มการทำ port forward ใหม่</value>
+  </data>
+  <data name="ForwardUsernameName" xml:space="preserve">
+    <value>ชื่อผู้ใช้ฐานข้อมูลที่ทำ port forward</value>
+  </data>
+  <data name="ForwardedDatabaseTitle" xml:space="preserve">
+    <value>ฐานข้อมูลที่ทำ Port Forward</value>
+  </data>
+  <data name="GroupAccessControl" xml:space="preserve">
+    <value>การควบคุมการเข้าถึง</value>
+  </data>
+  <data name="GroupCluster" xml:space="preserve">
+    <value>คลัสเตอร์</value>
+  </data>
+  <data name="GroupConfig" xml:space="preserve">
+    <value>การกำหนดค่า</value>
+  </data>
+  <data name="GroupCustomResources" xml:space="preserve">
+    <value>ทรัพยากรแบบกำหนดเอง</value>
+  </data>
+  <data name="GroupNetwork" xml:space="preserve">
+    <value>เครือข่าย</value>
+  </data>
+  <data name="GroupStorage" xml:space="preserve">
+    <value>พื้นที่จัดเก็บข้อมูล</value>
+  </data>
+  <data name="GroupWorkloads" xml:space="preserve">
+    <value>เวิร์กโหลด</value>
+  </data>
+  <data name="HelmApplied" xml:space="preserve">
+    <value>ใช้การเปลี่ยนแปลง Helm แล้ว โหลดรายการ release ใหม่เพื่อตรวจสอบผลลัพธ์</value>
+  </data>
+  <data name="HelmChangeInputError" xml:space="preserve">
+    <value>Asura ไม่สามารถเตรียมการเปลี่ยนแปลง Helm นี้ได้ สำหรับการอัปเกรด ให้ป้อนการอ้างอิง OCI chart ที่ปักหมุดด้วย @sha256 พร้อม digest แบบเต็ม เวอร์ชัน chart ที่เจาะจง และค่า (values) เป็นการจับคู่แบบ YAML หรือ JSON หนึ่งชุด จากนั้นตรวจสอบการเปลี่ยนแปลงอีกครั้ง</value>
+  </data>
+  <data name="HelmChangeLabel" xml:space="preserve">
+    <value>การเปลี่ยนแปลง</value>
+  </data>
+  <data name="HelmChangeName" xml:space="preserve">
+    <value>การเปลี่ยนแปลง Helm</value>
+  </data>
+  <data name="HelmChangeOther" xml:space="preserve">
+    <value>การเปลี่ยนแปลง Helm</value>
+  </data>
+  <data name="HelmChangeRollBack" xml:space="preserve">
+    <value>ย้อนกลับ</value>
+  </data>
+  <data name="HelmChangeStatusInitial" xml:space="preserve">
+    <value>ตรวจสอบรายละเอียดการเปลี่ยนแปลง release ก่อนยืนยัน</value>
+  </data>
+  <data name="HelmChangeUninstall" xml:space="preserve">
+    <value>ถอนการติดตั้ง</value>
+  </data>
+  <data name="HelmChangeUpgrade" xml:space="preserve">
+    <value>อัปเกรด</value>
+  </data>
+  <data name="HelmCheckedNotApplied" xml:space="preserve">
+    <value>การเปลี่ยนแปลง Helm ถูกตรวจสอบแล้วแต่ยังไม่ได้นำไปใช้ โปรดตรวจสอบอีกครั้งเพื่อนำไปใช้</value>
+  </data>
+  <data name="HelmForbiddenError" xml:space="preserve">
+    <value>คุณไม่มีสิทธิ์อ่าน Helm release ใน namespace นี้ เลือก namespace อื่น หรือตรวจสอบสิทธิ์ Kubernetes ของคุณ</value>
+  </data>
+  <data name="HelmHooksRun" xml:space="preserve">
+    <value>รัน hooks</value>
+  </data>
+  <data name="HelmHooksSkipped" xml:space="preserve">
+    <value>ข้าม hooks</value>
+  </data>
+  <data name="HelmInputError" xml:space="preserve">
+    <value>Asura ไม่สามารถอ่าน Helm release นี้ได้ ตรวจสอบ namespace ที่คุณป้อน แล้วรีเฟรช</value>
+  </data>
+  <data name="HelmNoValues" xml:space="preserve">
+    <value>ไม่มี</value>
+  </data>
+  <data name="HelmNotDispatched" xml:space="preserve">
+    <value>ไม่ได้ส่งการเปลี่ยนแปลง Helm ไปยังคลัสเตอร์ ตรวจสอบอีกครั้งเพื่อลองใหม่</value>
+  </data>
+  <data name="HelmOutcomeUnknown" xml:space="preserve">
+    <value>ไม่ทราบผลลัพธ์ของ Helm โหลดประวัติ release ใหม่ก่อนลองอีกครั้ง</value>
+  </data>
+  <data name="HelmReleaseCount" xml:space="preserve">
+    <value>{count, plural, =0 {ไม่มี Helm release} other {# Helm release}}</value>
+  </data>
+  <data name="HelmReleasesTitle" xml:space="preserve">
+    <value>Helm Releases</value>
+  </data>
+  <data name="HelmReviewChart" xml:space="preserve">
+    <value>Chart: {chart} · เวอร์ชัน {version}</value>
+  </data>
+  <data name="HelmReviewChartRollback" xml:space="preserve">
+    <value>Chart: {chart} · เวอร์ชัน {version} · ย้อนกลับไปยัง revision {revision}</value>
+  </data>
+  <data name="HelmReviewFooter" xml:space="preserve">
+    <value>{hooks} · {values} · หมดอายุ {time} · Helm จะตรวจสอบ revision ก่อนส่ง การเปลี่ยนแปลง release พร้อมกันอาจยังเกิด race condition ได้</value>
+  </data>
+  <data name="HelmReviewHeader" xml:space="preserve">
+    <value>{change}: {release} · revision {revision}</value>
+  </data>
+  <data name="HelmRevisionNumber" xml:space="preserve">
+    <value>Revision {number}</value>
+  </data>
+  <data name="HelmRollbackRevisionInvalid" xml:space="preserve">
+    <value>ป้อนหมายเลข revision ที่เป็นค่าบวกจากประวัติ release นี้เพื่อย้อนกลับ</value>
+  </data>
+  <data name="HelmUnavailableError" xml:space="preserve">
+    <value>ไม่พบ Helm ในสภาพแวดล้อมที่พื้นที่ทำงานนี้ใช้รันคำสั่ง ติดตั้ง Helm ที่นั่น แล้วรีเฟรช</value>
+  </data>
+  <data name="HelmUnchanged" xml:space="preserve">
+    <value>ไม่เปลี่ยนแปลง</value>
+  </data>
+  <data name="HelmValuesHash" xml:space="preserve">
+    <value>Values SHA256: {hash}</value>
+  </data>
+  <data name="HelmValuesKept" xml:space="preserve">
+    <value>คงค่าปัจจุบันไว้</value>
+  </data>
+  <data name="HelmValuesReplaced" xml:space="preserve">
+    <value>แทนที่ค่าปัจจุบัน</value>
+  </data>
+  <data name="HelmViewName" xml:space="preserve">
+    <value>มุมมอง Helm release</value>
+  </data>
+  <data name="HistoryCanceled" xml:space="preserve">
+    <value>คำขอประวัติถูกยกเลิกหรือหมดเวลา</value>
+  </data>
+  <data name="HistoryExpiredFinishEdits" xml:space="preserve">
+    <value>ประวัติทรัพยากรหมดอายุแล้ว แก้ไข manifest ให้เสร็จสิ้น แล้วรีเฟรช</value>
+  </data>
+  <data name="HistoryExpiredReloading" xml:space="preserve">
+    <value>ประวัติทรัพยากรหมดอายุแล้ว กำลังโหลดใหม่…</value>
+  </data>
+  <data name="HistoryForbidden" xml:space="preserve">
+    <value>การเข้าถึงประวัติถูกปฏิเสธสำหรับ service นี้</value>
+  </data>
+  <data name="HistoryLoading" xml:space="preserve">
+    <value>กำลังโหลดข้อมูลชั่วโมงที่ผ่านมา…</value>
+  </data>
+  <data name="HistoryNone" xml:space="preserve">
+    <value>ไม่มีประวัติจาก service นี้สำหรับ Pod นี้</value>
+  </data>
+  <data name="HistoryRange" xml:space="preserve">
+    <value>{start}–{end} · สุ่มตัวอย่างทุก 1 นาที · อาจรวม Pod ก่อนหน้าที่มีชื่อนี้</value>
+  </data>
+  <data name="HistoryStatusInitial" xml:space="preserve">
+    <value>เลือก Prometheus service ในคลัสเตอร์ ประวัติจะครอบคลุมชื่อ Pod นี้ รวมถึง Pod ที่มาแทนที่</value>
+  </data>
+  <data name="InitContainerName" xml:space="preserve">
+    <value>Init · {name}</value>
+  </data>
+  <data name="InspectorViewName" xml:space="preserve">
+    <value>มุมมองรายละเอียดทรัพยากร</value>
+  </data>
+  <data name="InvalidResponseError" xml:space="preserve">
+    <value>คลัสเตอร์ส่งการตอบกลับที่ Asura ไม่สามารถอ่านได้ รีเฟรชเพื่อลองอีกครั้ง</value>
+  </data>
+  <data name="KubeconfigReviewFailedError" xml:space="preserve">
+    <value>Asura ไม่สามารถตรวจสอบไฟล์ kubeconfig นั้นได้ โปรดลองอีกครั้ง</value>
+  </data>
+  <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
+    <value>ไม่รองรับการตรวจสอบไฟล์ kubeconfig ในสภาพแวดล้อมที่พื้นที่ทำงานนี้ใช้รันคำสั่ง</value>
+  </data>
+  <data name="KubeconfigUnreadableError" xml:space="preserve">
+    <value>Asura ไม่สามารถอ่านไฟล์ kubeconfig นั้นได้ ตรวจสอบว่าพาธชี้ไปยังไฟล์ kubeconfig ที่อ่านได้ แล้วตรวจสอบอีกครั้ง</value>
+  </data>
+  <data name="KubernetesProfileValidationConfigurationTrust" xml:space="preserve">
+    <value>ค่าความน่าเชื่อถือของการกำหนดค่า Kubernetes ต้องเป็นลายนิ้วมือ SHA-256</value>
+  </data>
+  <data name="KubernetesProfileValidationCredentialTrust" xml:space="preserve">
+    <value>ค่าความน่าเชื่อถือของโปรแกรมที่สร้างข้อมูลรับรองต้องเป็นลายนิ้วมือ SHA-256</value>
+  </data>
+  <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
+    <value>โปรไฟล์ Kubernetes ต้องระบุตัวตน ชื่อ และ context แบบระบุชัดเจน</value>
+  </data>
+  <data name="KubernetesProfileValidationKubeconfigPath" xml:space="preserve">
+    <value>พาธ kubeconfig ที่เชื่อมโยงไม่ถูกต้อง</value>
+  </data>
+  <data name="KubernetesProfileValidationManagedReference" xml:space="preserve">
+    <value>การอ้างอิงการกำหนดค่าที่มีการจัดการไม่ถูกต้อง</value>
+  </data>
+  <data name="KubernetesProfileValidationNamespace" xml:space="preserve">
+    <value>namespace เริ่มต้นของ Kubernetes ไม่ถูกต้อง</value>
+  </data>
+  <data name="KubernetesProfileValidationSchema" xml:space="preserve">
+    <value>ไม่รองรับ schema ของโปรไฟล์ Kubernetes</value>
+  </data>
+  <data name="KubernetesProfileValidationSource" xml:space="preserve">
+    <value>โปรไฟล์ Kubernetes ที่เปิดใช้งานต้องมีแหล่งการกำหนดค่าที่เชื่อมโยงหรือมีการจัดการเพียงหนึ่งแหล่งเท่านั้น</value>
+  </data>
+  <data name="KubernetesProfileValidationSshHop" xml:space="preserve">
+    <value>การอ้างอิง SSH hop ของ Kubernetes ไม่ถูกต้อง</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationAnonymous" xml:space="preserve">
+    <value>ไม่ระบุตัวตน</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationCertificate" xml:space="preserve">
+    <value>ใบรับรองไคลเอนต์</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationExec" xml:space="preserve">
+    <value>โปรแกรมสร้างข้อมูลรับรอง</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationToken" xml:space="preserve">
+    <value>Bearer token</value>
+  </data>
+  <data name="LabelsToggle" xml:space="preserve">
+    <value>Labels</value>
+  </data>
+  <data name="LiveUpdatesStopped" xml:space="preserve">
+    <value>การอัปเดตแบบเรียลไทม์หยุดลง รีเฟรชเพื่อเชื่อมต่อใหม่</value>
+  </data>
+  <data name="LoadMore" xml:space="preserve">
+    <value>โหลดเพิ่มเติม</value>
+  </data>
+  <data name="LoadMoreResources" xml:space="preserve">
+    <value>โหลดทรัพยากรเพิ่มเติม</value>
+  </data>
+  <data name="LoadRecentLogs" xml:space="preserve">
+    <value>โหลดล่าสุด</value>
+  </data>
+  <data name="LoadReleases" xml:space="preserve">
+    <value>โหลด Releases</value>
+  </data>
+  <data name="LoadingMetricHistoryName" xml:space="preserve">
+    <value>กำลังโหลดประวัติเมตริก</value>
+  </data>
+  <data name="LoadingMetricsName" xml:space="preserve">
+    <value>กำลังโหลดเมตริกทรัพยากร</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>กำลังโหลดทรัพยากร Kubernetes</value>
+  </data>
+  <data name="LogContainerHint" xml:space="preserve">
+    <value>ไม่จำเป็นสำหรับ Pod ที่มีคอนเทนเนอร์เดียว</value>
+  </data>
+  <data name="LogContainerName" xml:space="preserve">
+    <value>คอนเทนเนอร์ของบันทึก Pod</value>
+  </data>
+  <data name="LogsName" xml:space="preserve">
+    <value>บันทึกของ Pod</value>
+  </data>
+  <data name="LogsRecent" xml:space="preserve">
+    <value>กำลังแสดงบรรทัดบันทึกล่าสุด</value>
+  </data>
+  <data name="LogsRecentTruncated" xml:space="preserve">
+    <value>กำลังแสดงบรรทัดบันทึกล่าสุด · ละเว้นบรรทัดที่เก่ากว่า</value>
+  </data>
+  <data name="LogsTab" xml:space="preserve">
+    <value>บันทึก</value>
+  </data>
+  <data name="ManifestEditMode" xml:space="preserve">
+    <value>แก้ไข</value>
+  </data>
+  <data name="ManifestEditingUnsupported" xml:space="preserve">
+    <value>ไม่รองรับการแก้ไข manifest สำหรับการเชื่อมต่อนี้</value>
+  </data>
+  <data name="ManifestEditorName" xml:space="preserve">
+    <value>Manifest ของทรัพยากร Kubernetes แบบ YAML หรือ JSON</value>
+  </data>
+  <data name="ManifestInputError" xml:space="preserve">
+    <value>Asura ไม่สามารถใช้ manifest นี้ได้ ตรวจสอบว่าเป็นเอกสาร YAML หรือ JSON เดียวสำหรับทรัพยากรที่เลือก โดยมี kind ชื่อ และเวอร์ชัน API เดียวกัน ใส่เครื่องหมายคำพูดครอบค่าอย่าง 0123 หรือ yes ที่ YAML อาจตีความว่าเป็นตัวเลขหรือ true/false จากนั้นตรวจสอบอีกครั้ง</value>
+  </data>
+  <data name="ManifestReviewMode" xml:space="preserve">
+    <value>ตรวจสอบ</value>
+  </data>
+  <data name="ManifestReviewTooltip" xml:space="preserve">
+    <value>เปรียบเทียบผล server dry run ข้างทรัพยากรปัจจุบัน</value>
+  </data>
+  <data name="ManifestTab" xml:space="preserve">
+    <value>Manifest</value>
+  </data>
+  <data name="ManifestTabTooltip" xml:space="preserve">
+    <value>ทรัพยากรในรูปแบบ YAML หรือ JSON</value>
+  </data>
+  <data name="ManifestViewName" xml:space="preserve">
+    <value>มุมมอง Manifest</value>
+  </data>
+  <data name="MemoryHistoryName" xml:space="preserve">
+    <value>ประวัติการใช้หน่วยความจำของคอนเทนเนอร์ {container} ในช่วงชั่วโมงที่ผ่านมา</value>
+  </data>
+  <data name="MetricHistoryName" xml:space="preserve">
+    <value>ชุดข้อมูลประวัติเมตริก</value>
+  </data>
+  <data name="MetricsCanceled" xml:space="preserve">
+    <value>คำขอเมตริกถูกยกเลิกหรือหมดเวลา</value>
+  </data>
+  <data name="MetricsForbidden" xml:space="preserve">
+    <value>การเข้าถึงเมตริกถูกปฏิเสธ แต่ยังคงเรียกดูทรัพยากรได้ตามปกติ</value>
+  </data>
+  <data name="MetricsForbiddenError" xml:space="preserve">
+    <value>คุณไม่มีสิทธิ์อ่านข้อมูลการใช้ทรัพยากร แต่ยังคงเรียกดูทรัพยากรได้ตามปกติ</value>
+  </data>
+  <data name="MetricsHeading" xml:space="preserve">
+    <value>เมตริก</value>
+  </data>
+  <data name="MetricsInputError" xml:space="preserve">
+    <value>Asura ไม่สามารถอ่านข้อมูลการใช้งานจาก service เมตริกที่เลือกได้ เลือก service เมตริกอื่น แล้วรีเฟรช</value>
+  </data>
+  <data name="MetricsLoading" xml:space="preserve">
+    <value>กำลังโหลดการใช้งานปัจจุบัน…</value>
+  </data>
+  <data name="MetricsProviderName" xml:space="preserve">
+    <value>ผู้ให้บริการเมตริก Kubernetes</value>
+  </data>
+  <data name="MetricsProviderWatermark" xml:space="preserve">
+    <value>เลือกผู้ให้บริการเมตริก</value>
+  </data>
+  <data name="MetricsStatusInitial" xml:space="preserve">
+    <value>โหลดการใช้งานปัจจุบันจาก API เมตริกของคลัสเตอร์</value>
+  </data>
+  <data name="MetricsTimeUnknown" xml:space="preserve">
+    <value>ไม่ทราบเวลา</value>
+  </data>
+  <data name="MetricsTimedOut" xml:space="preserve">
+    <value>คลัสเตอร์ไม่ได้รายงานการใช้งานภายในเวลาที่กำหนด รีเฟรชเพื่อลองอีกครั้ง</value>
+  </data>
+  <data name="MetricsUnavailableError" xml:space="preserve">
+    <value>คลัสเตอร์นี้ไม่ได้ให้ข้อมูลการใช้ทรัพยากร ติดตั้ง metrics server บนคลัสเตอร์ หรือเลือก service เมตริก แล้วรีเฟรช</value>
+  </data>
+  <data name="MutationApplied" xml:space="preserve">
+    <value>ใช้การเปลี่ยนแปลงแล้ว</value>
+  </data>
+  <data name="MutationDryRunSucceeded" xml:space="preserve">
+    <value>Server dry run สำเร็จ การกดใช้จะส่งการแก้ไขนี้ไปยัง context นี้โดยตรง</value>
+  </data>
+  <data name="MutationNotDispatched" xml:space="preserve">
+    <value>ไม่ได้ส่งการเปลี่ยนแปลง ตรวจสอบข้อผิดพลาดแล้วลองอีกครั้ง</value>
+  </data>
+  <data name="MutationOutcomeUnknown" xml:space="preserve">
+    <value>การเชื่อมต่อสิ้นสุดลงหลังจากส่งการเปลี่ยนแปลงแล้ว ตรวจสอบทรัพยากรก่อนทำการเปลี่ยนแปลงอื่น</value>
+  </data>
+  <data name="MutationStatusInitial" xml:space="preserve">
+    <value>แก้ไข YAML หรือ JSON ตรวจสอบ server dry run ก่อนนำไปใช้</value>
+  </data>
+  <data name="NamespaceButtonName" xml:space="preserve">
+    <value>Kubernetes namespace</value>
+  </data>
+  <data name="NamespaceFilterName" xml:space="preserve">
+    <value>กรอง Kubernetes namespace</value>
+  </data>
+  <data name="NamespaceFilterWatermark" xml:space="preserve">
+    <value>กรอง namespace</value>
+  </data>
+  <data name="NamespaceListName" xml:space="preserve">
+    <value>รายการ Kubernetes namespace</value>
+  </data>
+  <data name="NewForwardHeading" xml:space="preserve">
+    <value>Port forward ใหม่</value>
+  </data>
+  <data name="NoContextSelected" xml:space="preserve">
+    <value>ยังไม่ได้เลือก context</value>
+  </data>
+  <data name="NoCredentialFiles" xml:space="preserve">
+    <value>ไม่มีไฟล์ข้อมูลรับรองภายนอก</value>
+  </data>
+  <data name="NoListableTypes" xml:space="preserve">
+    <value>ไม่พบประเภททรัพยากรที่สามารถแสดงรายการได้</value>
+  </data>
+  <data name="NoResourceTypesMatch" xml:space="preserve">
+    <value>ไม่มีประเภททรัพยากรที่ตรงกัน</value>
+  </data>
+  <data name="NodeAllocatable" xml:space="preserve">
+    <value>จัดสรรได้ · {resource}</value>
+  </data>
+  <data name="NodeCapacity" xml:space="preserve">
+    <value>ความจุ · {resource}</value>
+  </data>
+  <data name="NodeChangeInputError" xml:space="preserve">
+    <value>Asura ไม่สามารถเตรียมการเปลี่ยนแปลงโหนดนี้ได้ รีเฟรช เลือกโหนด แล้วตรวจสอบการเปลี่ยนแปลงอีกครั้ง</value>
+  </data>
+  <data name="NodeChangeNotSent" xml:space="preserve">
+    <value>ไม่ได้ส่งการเปลี่ยนแปลง ตรวจสอบอีกครั้งเพื่อลองใหม่</value>
+  </data>
+  <data name="NodeColumn" xml:space="preserve">
+    <value>โหนด</value>
+  </data>
+  <data name="NodeCordoned" xml:space="preserve">
+    <value>Cordon แล้ว</value>
+  </data>
+  <data name="NodeCordonedNote" xml:space="preserve">
+    <value>โหนดถูก Cordon อยู่</value>
+  </data>
+  <data name="NodeCordonedResult" xml:space="preserve">
+    <value>Cordon โหนดแล้ว Pod ใหม่จะไม่ถูกจัดตารางมาทำงานบนโหนดนี้</value>
+  </data>
+  <data name="NodeHintAllowEmptyDir" xml:space="preserve">
+    <value>อนุญาตให้ลบข้อมูล emptyDir เพื่อดำเนินการต่อ</value>
+  </data>
+  <data name="NodeHintAllowUnmanaged" xml:space="preserve">
+    <value>อนุญาต Pod ที่ไม่ได้รับการจัดการเพื่อดำเนินการต่อ</value>
+  </data>
+  <data name="NodeHintCordonOrDrain" xml:space="preserve">
+    <value>ตรวจสอบ Cordon หรือดูตัวอย่าง Drain เพื่อดำเนินการต่อ</value>
+  </data>
+  <data name="NodeHintPreviewExpired" xml:space="preserve">
+    <value>ตัวอย่างหมดอายุแล้ว ดูตัวอย่างการ Drain อีกครั้งเพื่อดำเนินการต่อ</value>
+  </data>
+  <data name="NodeHintUncordonOrDrain" xml:space="preserve">
+    <value>ตรวจสอบ Uncordon หรือดูตัวอย่าง Drain เพื่อดำเนินการต่อ</value>
+  </data>
+  <data name="NodeNotCordonedNote" xml:space="preserve">
+    <value>โหนดไม่ได้ถูก Cordon</value>
+  </data>
+  <data name="NodeReady" xml:space="preserve">
+    <value>พร้อมใช้งาน</value>
+  </data>
+  <data name="NodeReadyCordoned" xml:space="preserve">
+    <value>พร้อมใช้งาน / Cordon แล้ว</value>
+  </data>
+  <data name="NodeSchedulable" xml:space="preserve">
+    <value>จัดตารางได้</value>
+  </data>
+  <data name="NodeStatusInitial" xml:space="preserve">
+    <value>ดูตัวอย่างการดำเนินการกับโหนดก่อนยืนยัน</value>
+  </data>
+  <data name="NodeUncordonedResult" xml:space="preserve">
+    <value>Uncordon โหนดแล้ว Pod ใหม่สามารถถูกจัดตารางมาทำงานบนโหนดนี้ได้</value>
+  </data>
+  <data name="NodeUsageUnavailable" xml:space="preserve">
+    <value>ไม่พบข้อมูลการใช้งานโหนด service เมตริกต้องการข้อมูลตัวอย่าง node-exporter ที่เชื่อมโยงกับโหนด Kubernetes</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="NotFoundError" xml:space="preserve">
+    <value>ทรัพยากรนี้ไม่มีอยู่บนคลัสเตอร์อีกต่อไป รีเฟรชเพื่อดูรายการปัจจุบัน</value>
+  </data>
+  <data name="NotReadyStatus" xml:space="preserve">
+    <value>ไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>ไม่ได้รายงาน</value>
+  </data>
+  <data name="OpenDatabase" xml:space="preserve">
+    <value>เปิดฐานข้อมูล</value>
+  </data>
+  <data name="OpenDatabaseThroughForward" xml:space="preserve">
+    <value>เปิดฐานข้อมูลผ่าน Port Forward นี้</value>
+  </data>
+  <data name="OpenInBrowser" xml:space="preserve">
+    <value>เปิดในเบราว์เซอร์</value>
+  </data>
+  <data name="OpenPodTerminal" xml:space="preserve">
+    <value>เปิดเทอร์มินัล Pod</value>
+  </data>
+  <data name="OpenTabFirst" xml:space="preserve">
+    <value>เปิดแท็บพื้นที่ทำงานก่อนเพิ่มพาเนล Kubernetes</value>
+  </data>
+  <data name="OperationCompleted" xml:space="preserve">
+    <value>ดำเนินการเสร็จสิ้น รีเฟรชเพื่อตรวจสอบทรัพยากรปัจจุบัน</value>
+  </data>
+  <data name="OperationNotDispatched" xml:space="preserve">
+    <value>ไม่ได้ส่งการดำเนินการ</value>
+  </data>
+  <data name="OperationOutcomeUnknown" xml:space="preserve">
+    <value>การเชื่อมต่อสิ้นสุดลงหลังจากส่งการดำเนินการแล้ว ตรวจสอบทรัพยากรก่อนลองดำเนินการอื่น</value>
+  </data>
+  <data name="OperationReviewFailed" xml:space="preserve">
+    <value>Asura ไม่สามารถเตรียมการตรวจสอบการเปลี่ยนแปลงนี้ได้ จึงไม่สามารถยืนยันได้ โปรดลองอีกครั้ง</value>
+  </data>
+  <data name="OperationReviewed" xml:space="preserve">
+    <value>{operation}: {resource} · server dry run สำเร็จ</value>
+  </data>
+  <data name="OperationsHeading" xml:space="preserve">
+    <value>การดำเนินการ</value>
+  </data>
+  <data name="OperationsHint" xml:space="preserve">
+    <value>การดำเนินการแต่ละอย่างจะรัน server dry run ก่อนยืนยัน</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>ไม่บังคับ</value>
+  </data>
+  <data name="OverviewTab" xml:space="preserve">
+    <value>ภาพรวม</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>พาเนล Kubernetes</value>
+  </data>
+  <data name="PanelOrConnectionGone" xml:space="preserve">
+    <value>พาเนลหรือการเชื่อมต่อ Kubernetes ไม่พร้อมใช้งานอีกต่อไป</value>
+  </data>
+  <data name="PodFilesTitle" xml:space="preserve">
+    <value>ไฟล์ของ {name}</value>
+  </data>
+  <data name="PodForwardTitle" xml:space="preserve">
+    <value>Port forward ของ Pod</value>
+  </data>
+  <data name="PodRunningNotReady" xml:space="preserve">
+    <value>กำลังทำงาน / ไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="PortsTab" xml:space="preserve">
+    <value>พอร์ต</value>
+  </data>
+  <data name="PreviewDrain" xml:space="preserve">
+    <value>ดูตัวอย่าง Drain</value>
+  </data>
+  <data name="PreviousContainerLogs" xml:space="preserve">
+    <value>คอนเทนเนอร์ก่อนหน้า</value>
+  </data>
+  <data name="PrometheusUsageWindow" xml:space="preserve">
+    <value>อัตราการใช้ CPU ในช่วง 5 นาที; หน่วยความจำปัจจุบัน</value>
+  </data>
+  <data name="PropertiesHeading" xml:space="preserve">
+    <value>คุณสมบัติ</value>
+  </data>
+  <data name="PropertyArchitecture" xml:space="preserve">
+    <value>สถาปัตยกรรม</value>
+  </data>
+  <data name="PropertyAvailableReplicas" xml:space="preserve">
+    <value>Replicas ที่พร้อมใช้งาน</value>
+  </data>
+  <data name="PropertyClusterIP" xml:space="preserve">
+    <value>Cluster IP</value>
+  </data>
+  <data name="PropertyContainerRuntime" xml:space="preserve">
+    <value>Container runtime</value>
+  </data>
+  <data name="PropertyControlledBy" xml:space="preserve">
+    <value>ควบคุมโดย</value>
+  </data>
+  <data name="PropertyCreated" xml:space="preserve">
+    <value>สร้างเมื่อ</value>
+  </data>
+  <data name="PropertyDesiredReplicas" xml:space="preserve">
+    <value>Replicas ที่ต้องการ</value>
+  </data>
+  <data name="PropertyDesiredScheduled" xml:space="preserve">
+    <value>จำนวนที่ต้องการจัดตาราง</value>
+  </data>
+  <data name="PropertyExternalIPs" xml:space="preserve">
+    <value>External IPs</value>
+  </data>
+  <data name="PropertyExternalName" xml:space="preserve">
+    <value>ชื่อภายนอก</value>
+  </data>
+  <data name="PropertyExternalTrafficPolicy" xml:space="preserve">
+    <value>นโยบายทราฟฟิกภายนอก</value>
+  </data>
+  <data name="PropertyHostIP" xml:space="preserve">
+    <value>Host IP</value>
+  </data>
+  <data name="PropertyKernel" xml:space="preserve">
+    <value>เคอร์เนล</value>
+  </data>
+  <data name="PropertyLoadBalancer" xml:space="preserve">
+    <value>Load balancer</value>
+  </data>
+  <data name="PropertyNode" xml:space="preserve">
+    <value>โหนด</value>
+  </data>
+  <data name="PropertyNodeSelector" xml:space="preserve">
+    <value>ตัวเลือกโหนด</value>
+  </data>
+  <data name="PropertyOperatingSystem" xml:space="preserve">
+    <value>ระบบปฏิบัติการ</value>
+  </data>
+  <data name="PropertyOwner" xml:space="preserve">
+    <value>เจ้าของ</value>
+  </data>
+  <data name="PropertyPodCIDR" xml:space="preserve">
+    <value>Pod CIDR</value>
+  </data>
+  <data name="PropertyPodIP" xml:space="preserve">
+    <value>Pod IP</value>
+  </data>
+  <data name="PropertyPodIPs" xml:space="preserve">
+    <value>Pod IPs</value>
+  </data>
+  <data name="PropertyPorts" xml:space="preserve">
+    <value>พอร์ต</value>
+  </data>
+  <data name="PropertyPriority" xml:space="preserve">
+    <value>ลำดับความสำคัญ</value>
+  </data>
+  <data name="PropertyQoSClass" xml:space="preserve">
+    <value>คลาส QoS</value>
+  </data>
+  <data name="PropertyReady" xml:space="preserve">
+    <value>พร้อมใช้งาน</value>
+  </data>
+  <data name="PropertyReadyReplicas" xml:space="preserve">
+    <value>Replicas ที่พร้อม</value>
+  </data>
+  <data name="PropertyResourceVersion" xml:space="preserve">
+    <value>เวอร์ชันทรัพยากร</value>
+  </data>
+  <data name="PropertyRestartPolicy" xml:space="preserve">
+    <value>นโยบายการรีสตาร์ท</value>
+  </data>
+  <data name="PropertyScheduling" xml:space="preserve">
+    <value>การจัดตาราง</value>
+  </data>
+  <data name="PropertySelector" xml:space="preserve">
+    <value>ตัวเลือก</value>
+  </data>
+  <data name="PropertyServiceAccount" xml:space="preserve">
+    <value>Service account</value>
+  </data>
+  <data name="PropertySessionAffinity" xml:space="preserve">
+    <value>Session affinity</value>
+  </data>
+  <data name="PropertyStatus" xml:space="preserve">
+    <value>สถานะ</value>
+  </data>
+  <data name="PropertyStrategy" xml:space="preserve">
+    <value>กลยุทธ์</value>
+  </data>
+  <data name="PropertyTaints" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="PropertyTolerations" xml:space="preserve">
+    <value>Tolerations</value>
+  </data>
+  <data name="PropertyUpdatedReplicas" xml:space="preserve">
+    <value>Replicas ที่อัปเดตแล้ว</value>
+  </data>
+  <data name="ProviderChoose" xml:space="preserve">
+    <value>เลือก service เมตริกเพื่ออนุญาตให้สืบค้นข้อมูลการใช้งานและประวัติ</value>
+  </data>
+  <data name="ProviderDiscoveryCanceled" xml:space="preserve">
+    <value>การค้นหาผู้ให้บริการเมตริกถูกยกเลิกหรือหมดเวลา</value>
+  </data>
+  <data name="ProviderDiscoveryForbidden" xml:space="preserve">
+    <value>การค้นหาเมตริกต้องมีสิทธิ์แสดงรายการ service และเข้าถึง proxy</value>
+  </data>
+  <data name="ProviderDiscoveryUnavailable" xml:space="preserve">
+    <value>ไม่พร้อมใช้งานสำหรับการค้นหา service เมตริก รีเฟรชเพื่อลองใหม่</value>
+  </data>
+  <data name="ProviderLooking" xml:space="preserve">
+    <value>กำลังค้นหา service เมตริกในคลัสเตอร์</value>
+  </data>
+  <data name="ProviderNoneFound" xml:space="preserve">
+    <value>ไม่พบ service สำหรับสืบค้นของ Prometheus หรือ VictoriaMetrics</value>
+  </data>
+  <data name="ProviderWithTenant" xml:space="preserve">
+    <value>{service} · tenant {tenant}</value>
+  </data>
+  <data name="QosColumn" xml:space="preserve">
+    <value>QoS</value>
+  </data>
+  <data name="ReadyColumn" xml:space="preserve">
+    <value>พร้อม</value>
+  </data>
+  <data name="RedactedValue" xml:space="preserve">
+    <value>[ปกปิดข้อมูล]</value>
+  </data>
+  <data name="RefreshResourcesName" xml:space="preserve">
+    <value>รีเฟรชทรัพยากร Kubernetes</value>
+  </data>
+  <data name="RefreshResourcesTooltip" xml:space="preserve">
+    <value>รีเฟรชทรัพยากร</value>
+  </data>
+  <data name="RelatedEventCount" xml:space="preserve">
+    <value>{count, plural, =0 {ไม่มีเหตุการณ์ที่รายงานสำหรับทรัพยากรนี้} other {# เหตุการณ์ที่เกี่ยวข้อง}}</value>
+  </data>
+  <data name="RelatedResourceReplaced" xml:space="preserve">
+    <value>ทรัพยากรที่เกี่ยวข้องถูกแทนที่แล้ว รีเฟรชก่อนเปิด</value>
+  </data>
+  <data name="RemotePortName" xml:space="preserve">
+    <value>พอร์ต Pod ปลายทาง</value>
+  </data>
+  <data name="RemotePortWatermark" xml:space="preserve">
+    <value>พอร์ต Pod ปลายทาง, 1–65535</value>
+  </data>
+  <data name="ReplicaCountInvalid" xml:space="preserve">
+    <value>ป้อนจำนวน replica ที่ไม่เป็นค่าลบ</value>
+  </data>
+  <data name="ReplicasLabel" xml:space="preserve">
+    <value>Replicas</value>
+  </data>
+  <data name="ReplicasName" xml:space="preserve">
+    <value>จำนวน replica ที่ต้องการ</value>
+  </data>
+  <data name="RequestFailedError" xml:space="preserve">
+    <value>คำขอไปยังคลัสเตอร์ไม่เสร็จสมบูรณ์ รีเฟรชเพื่อลองอีกครั้ง</value>
+  </data>
+  <data name="RequestInputError" xml:space="preserve">
+    <value>Asura ไม่สามารถส่งคำขอนี้ได้ ตรวจสอบ namespace และตัวเลือก label ที่คุณป้อน แล้วรีเฟรช</value>
+  </data>
+  <data name="ResizeNavigatorName" xml:space="preserve">
+    <value>ปรับขนาดตัวนำทาง Kubernetes</value>
+  </data>
+  <data name="ResourceApiUnavailable" xml:space="preserve">
+    <value>API ของทรัพยากรนี้ไม่พร้อมใช้งานในคลัสเตอร์ปัจจุบัน</value>
+  </data>
+  <data name="ResourceChangeInputError" xml:space="preserve">
+    <value>Asura ไม่สามารถเตรียมการเปลี่ยนแปลงนี้สำหรับทรัพยากรที่เลือกได้ รีเฟรช เลือกทรัพยากร แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="ResourceChangedDraftKept" xml:space="preserve">
+    <value>ทรัพยากรมีการเปลี่ยนแปลงบนเซิร์ฟเวอร์ ฉบับร่างของคุณยังคงเป็นเวอร์ชันเดิม คัดลอกไว้หากจำเป็น จากนั้นละทิ้งการแก้ไขเพื่อโหลดทรัพยากรปัจจุบัน</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {ไม่มีทรัพยากร} other {# ทรัพยากร}}</value>
+  </data>
+  <data name="ResourceCountMore" xml:space="preserve">
+    <value>{count, plural, other {#+ ทรัพยากร}}</value>
+  </data>
+  <data name="ResourceCountOf" xml:space="preserve">
+    <value>{shown, number} จาก {total, plural, other {# ทรัพยากร}}</value>
+  </data>
+  <data name="ResourceDetailsTitle" xml:space="preserve">
+    <value>รายละเอียดทรัพยากร</value>
+  </data>
+  <data name="ResourceExpiredError" xml:space="preserve">
+    <value>รายการล้าสมัยแล้ว รีเฟรชเพื่อโหลดใหม่อีกครั้ง</value>
+  </data>
+  <data name="ResourceFilterName" xml:space="preserve">
+    <value>กรองทรัพยากร Kubernetes</value>
+  </data>
+  <data name="ResourceFilterWatermark" xml:space="preserve">
+    <value>กรองทรัพยากร</value>
+  </data>
+  <data name="ResourceGridName" xml:space="preserve">
+    <value>ทรัพยากร Kubernetes</value>
+  </data>
+  <data name="ResourceLimitReached" xml:space="preserve">
+    <value>จำกัด namespace หรือประเภททรัพยากรให้แคบลงเพื่อดูเพิ่มเติม</value>
+  </data>
+  <data name="ResourceTypeCSIDrivers" xml:space="preserve">
+    <value>CSI Drivers</value>
+  </data>
+  <data name="ResourceTypeCSINodes" xml:space="preserve">
+    <value>CSI Nodes</value>
+  </data>
+  <data name="ResourceTypeClusterRoleBindings" xml:space="preserve">
+    <value>Cluster Role Bindings</value>
+  </data>
+  <data name="ResourceTypeClusterRoles" xml:space="preserve">
+    <value>Cluster Roles</value>
+  </data>
+  <data name="ResourceTypeConfigMaps" xml:space="preserve">
+    <value>Config Maps</value>
+  </data>
+  <data name="ResourceTypeCronJobs" xml:space="preserve">
+    <value>Cron Jobs</value>
+  </data>
+  <data name="ResourceTypeDaemonSets" xml:space="preserve">
+    <value>Daemon Sets</value>
+  </data>
+  <data name="ResourceTypeDeployments" xml:space="preserve">
+    <value>Deployments</value>
+  </data>
+  <data name="ResourceTypeEndpointSlices" xml:space="preserve">
+    <value>Endpoint Slices</value>
+  </data>
+  <data name="ResourceTypeEndpoints" xml:space="preserve">
+    <value>Endpoints</value>
+  </data>
+  <data name="ResourceTypeEvents" xml:space="preserve">
+    <value>Events</value>
+  </data>
+  <data name="ResourceTypeFilterName" xml:space="preserve">
+    <value>กรองประเภททรัพยากร Kubernetes</value>
+  </data>
+  <data name="ResourceTypeFilterWatermark" xml:space="preserve">
+    <value>กรองประเภททรัพยากร</value>
+  </data>
+  <data name="ResourceTypeHorizontalPodAutoscalers" xml:space="preserve">
+    <value>Horizontal Pod Autoscalers</value>
+  </data>
+  <data name="ResourceTypeIngressClasses" xml:space="preserve">
+    <value>Ingress Classes</value>
+  </data>
+  <data name="ResourceTypeIngresses" xml:space="preserve">
+    <value>Ingresses</value>
+  </data>
+  <data name="ResourceTypeJobs" xml:space="preserve">
+    <value>Jobs</value>
+  </data>
+  <data name="ResourceTypeLimitRanges" xml:space="preserve">
+    <value>Limit Ranges</value>
+  </data>
+  <data name="ResourceTypeNamespaces" xml:space="preserve">
+    <value>Namespaces</value>
+  </data>
+  <data name="ResourceTypeNetworkPolicies" xml:space="preserve">
+    <value>Network Policies</value>
+  </data>
+  <data name="ResourceTypeNodes" xml:space="preserve">
+    <value>Nodes</value>
+  </data>
+  <data name="ResourceTypePersistentVolumeClaims" xml:space="preserve">
+    <value>Persistent Volume Claims</value>
+  </data>
+  <data name="ResourceTypePersistentVolumes" xml:space="preserve">
+    <value>Persistent Volumes</value>
+  </data>
+  <data name="ResourceTypePodDisruptionBudgets" xml:space="preserve">
+    <value>Pod Disruption Budgets</value>
+  </data>
+  <data name="ResourceTypePods" xml:space="preserve">
+    <value>Pods</value>
+  </data>
+  <data name="ResourceTypeReplicaSets" xml:space="preserve">
+    <value>Replica Sets</value>
+  </data>
+  <data name="ResourceTypeReplicationControllers" xml:space="preserve">
+    <value>Replication Controllers</value>
+  </data>
+  <data name="ResourceTypeResourceQuotas" xml:space="preserve">
+    <value>Resource Quotas</value>
+  </data>
+  <data name="ResourceTypeRoleBindings" xml:space="preserve">
+    <value>Role Bindings</value>
+  </data>
+  <data name="ResourceTypeRoles" xml:space="preserve">
+    <value>Roles</value>
+  </data>
+  <data name="ResourceTypeSecrets" xml:space="preserve">
+    <value>Secrets</value>
+  </data>
+  <data name="ResourceTypeServiceAccounts" xml:space="preserve">
+    <value>Service Accounts</value>
+  </data>
+  <data name="ResourceTypeServices" xml:space="preserve">
+    <value>Services</value>
+  </data>
+  <data name="ResourceTypeStatefulSets" xml:space="preserve">
+    <value>Stateful Sets</value>
+  </data>
+  <data name="ResourceTypeStorageClasses" xml:space="preserve">
+    <value>Storage Classes</value>
+  </data>
+  <data name="ResourceTypeVolumeAttachments" xml:space="preserve">
+    <value>Volume Attachments</value>
+  </data>
+  <data name="ResourcesTitle" xml:space="preserve">
+    <value>ทรัพยากร</value>
+  </data>
+  <data name="ResponseTooLargeError" xml:space="preserve">
+    <value>การตอบกลับจากคลัสเตอร์มีขนาดใหญ่เกินกว่าจะแสดงได้ จำกัดให้แคบลงด้วย namespace หรือตัวเลือก label แล้วรีเฟรช</value>
+  </data>
+  <data name="RestartRolloutButton" xml:space="preserve">
+    <value>รีสตาร์ท Rollout</value>
+  </data>
+  <data name="RestartRolloutDescription" xml:space="preserve">
+    <value>รีสตาร์ท rollout</value>
+  </data>
+  <data name="RestartsColumn" xml:space="preserve">
+    <value>การรีสตาร์ท</value>
+  </data>
+  <data name="ResultsLimited" xml:space="preserve">
+    <value>ผลลัพธ์ถูกจำกัด</value>
+  </data>
+  <data name="ReuseValues" xml:space="preserve">
+    <value>ใช้ค่าของ release เดิมซ้ำ</value>
+  </data>
+  <data name="ReviewCordon" xml:space="preserve">
+    <value>ตรวจสอบ Cordon</value>
+  </data>
+  <data name="ReviewDelete" xml:space="preserve">
+    <value>ตรวจสอบการลบ</value>
+  </data>
+  <data name="ReviewHelmChange" xml:space="preserve">
+    <value>ตรวจสอบการเปลี่ยนแปลง Helm</value>
+  </data>
+  <data name="ReviewRolloutRestart" xml:space="preserve">
+    <value>ตรวจสอบการรีสตาร์ท Rollout</value>
+  </data>
+  <data name="ReviewScale" xml:space="preserve">
+    <value>ตรวจสอบการปรับสเกล</value>
+  </data>
+  <data name="ReviewStatusChanged" xml:space="preserve">
+    <value>การกำหนดค่าเปลี่ยนแปลงแล้ว โปรดตรวจสอบ endpoint, การตั้งค่า TLS และแหล่งที่มาของข้อมูลรับรองก่อนเชื่อมต่อ</value>
+  </data>
+  <data name="ReviewStatusContextsFound" xml:space="preserve">
+    <value>{count, plural, =0 {ไม่พบ context} other {พบ # context}} การตรวจสอบจะไม่รันคำสั่งข้อมูลรับรองหรือเชื่อมต่อ</value>
+  </data>
+  <data name="ReviewStatusInitial" xml:space="preserve">
+    <value>ตรวจสอบไฟล์เพื่อเลือก context และดูรายละเอียดการยืนยันตัวตน</value>
+  </data>
+  <data name="ReviewUnavailable" xml:space="preserve">
+    <value>การตรวจสอบการกำหนดค่าไม่พร้อมใช้งานในสภาพแวดล้อมการทำงานนี้</value>
+  </data>
+  <data name="ReviewUncordon" xml:space="preserve">
+    <value>ตรวจสอบ Uncordon</value>
+  </data>
+  <data name="RolesColumn" xml:space="preserve">
+    <value>บทบาท</value>
+  </data>
+  <data name="RollbackRevisionLabel" xml:space="preserve">
+    <value>Revision สำหรับย้อนกลับ</value>
+  </data>
+  <data name="RollbackRevisionName" xml:space="preserve">
+    <value>Revision สำหรับย้อนกลับ Helm</value>
+  </data>
+  <data name="RunChartHooks" xml:space="preserve">
+    <value>รัน chart hooks</value>
+  </data>
+  <data name="SampleLine" xml:space="preserve">
+    <value>{time} · ช่วงเวลา {window}</value>
+  </data>
+  <data name="SavedConnectionUnavailable" xml:space="preserve">
+    <value>การเชื่อมต่อ Kubernetes ที่บันทึกไว้ไม่พร้อมใช้งานอีกต่อไป</value>
+  </data>
+  <data name="ScaleToReplicas" xml:space="preserve">
+    <value>{count, plural, other {ปรับสเกลเป็น # replica}}</value>
+  </data>
+  <data name="ScaleToReplicasTitle" xml:space="preserve">
+    <value>{count, plural, other {ปรับสเกลเป็น # replica}}</value>
+  </data>
+  <data name="SchedulingHeading" xml:space="preserve">
+    <value>การจัดตารางงาน</value>
+  </data>
+  <data name="SchedulingOutcomeUnknown" xml:space="preserve">
+    <value>ไม่ทราบผลลัพธ์การจัดตารางงาน โปรดตรวจสอบโหนดก่อนลองอีกครั้ง</value>
+  </data>
+  <data name="ScreenConnectionMissing" xml:space="preserve">
+    <value>ไม่พบหรือปิดใช้งานอยู่ · {name}</value>
+  </data>
+  <data name="SelectConnectionLabel" xml:space="preserve">
+    <value>เลือกการเชื่อมต่อ</value>
+  </data>
+  <data name="SelectResourcePrompt" xml:space="preserve">
+    <value>เลือกทรัพยากรเพื่อตรวจสอบ</value>
+  </data>
+  <data name="SelectedResourceDeleted" xml:space="preserve">
+    <value>ทรัพยากรที่เลือกถูกลบไปแล้ว ระบบยังคงเก็บฉบับร่าง manifest ของคุณไว้เพื่อให้คัดลอกได้</value>
+  </data>
+  <data name="ServerUnavailableError" xml:space="preserve">
+    <value>API server ของคลัสเตอร์ไม่ตอบสนอง โปรดตรวจสอบว่าคลัสเตอร์กำลังทำงานอยู่ แล้วรีเฟรช</value>
+  </data>
+  <data name="ServiceForwardChoiceLabel" xml:space="preserve">
+    <value>{pod} · Service {servicePort} → Pod {targetPort}</value>
+  </data>
+  <data name="ServiceForwardChoices" xml:space="preserve">
+    <value>{count, plural, other {ตัวเลือก Pod/พอร์ตที่พร้อมใช้งาน # รายการ}} โปรดเลือกปลายทางที่ต้องการ</value>
+  </data>
+  <data name="ServiceForwardChoicesFirstPage" xml:space="preserve">
+    <value>{count, plural, other {ตัวเลือก Pod/พอร์ตที่พร้อมใช้งาน # รายการ}} · เฉพาะหน้าแรก โปรดเลือกปลายทางที่ต้องการ</value>
+  </data>
+  <data name="ServiceForwardName" xml:space="preserve">
+    <value>ปลายทางการส่งต่อของ Service</value>
+  </data>
+  <data name="ServiceForwardWatermark" xml:space="preserve">
+    <value>เลือก Pod และพอร์ตปลายทาง</value>
+  </data>
+  <data name="ServiceNoPorts" xml:space="preserve">
+    <value>Service นี้ไม่ได้ประกาศพอร์ตไว้</value>
+  </data>
+  <data name="ServiceNoReadyPods" xml:space="preserve">
+    <value>ไม่มี Pod ที่พร้อมใช้งานซึ่งเปิดพอร์ตปลายทาง TCP ที่ตรงกันสำหรับ Service นี้</value>
+  </data>
+  <data name="ServiceNoSelector" xml:space="preserve">
+    <value>Service นี้ไม่มี pod selector โปรดเลือก Pod ที่รองรับโดยตรงเพื่อส่งต่อพอร์ต</value>
+  </data>
+  <data name="ServicePortWithNodePort" xml:space="preserve">
+    <value>{port} → {target}/{protocol} · โหนด {nodePort}</value>
+  </data>
+  <data name="ShellLabel" xml:space="preserve">
+    <value>Shell</value>
+  </data>
+  <data name="ShellName" xml:space="preserve">
+    <value>โปรแกรม Shell ของ Pod</value>
+  </data>
+  <data name="ShowDryRunResult" xml:space="preserve">
+    <value>แสดงผล Dry Run</value>
+  </data>
+  <data name="ShowForwardsName" xml:space="preserve">
+    <value>แสดงการส่งต่อพอร์ต Kubernetes ที่ใช้งานอยู่</value>
+  </data>
+  <data name="ShowForwardsTooltip" xml:space="preserve">
+    <value>แสดงการส่งต่อพอร์ตที่ใช้งานอยู่</value>
+  </data>
+  <data name="ShowNamespaceTooltip" xml:space="preserve">
+    <value>แสดง namespace {name}</value>
+  </data>
+  <data name="ShowNodeTooltip" xml:space="preserve">
+    <value>แสดงโหนด {name}</value>
+  </data>
+  <data name="ShowOwnerTooltip" xml:space="preserve">
+    <value>แสดง {owner}</value>
+  </data>
+  <data name="SomeKindsUnlisted" xml:space="preserve">
+    <value>Asura ไม่สามารถแสดงรายการชนิดทรัพยากรบางประเภทได้ กำลังแสดงเฉพาะรายการที่พร้อมใช้งาน</value>
+  </data>
+  <data name="StartForward" xml:space="preserve">
+    <value>เริ่มส่งต่อพอร์ต</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>สถานะ Kubernetes</value>
+  </data>
+  <data name="StatusColumn" xml:space="preserve">
+    <value>สถานะ</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>เชื่อมต่อกับ {context} แล้ว</value>
+  </data>
+  <data name="StatusConnectedWithProblem" xml:space="preserve">
+    <value>เชื่อมต่อกับ {context} แล้วแต่พบปัญหา</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>กำลังเชื่อมต่อ…</value>
+  </data>
+  <data name="StatusConnectingTo" xml:space="preserve">
+    <value>กำลังเชื่อมต่อกับ {context}…</value>
+  </data>
+  <data name="StatusLoadingKind" xml:space="preserve">
+    <value>กำลังโหลด {kind}…</value>
+  </data>
+  <data name="StatusNoConnection" xml:space="preserve">
+    <value>ไม่มีการเชื่อมต่อ Kubernetes</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>ไม่ได้เชื่อมต่อกับ {context}</value>
+  </data>
+  <data name="StatusRequestNotSent" xml:space="preserve">
+    <value>ยังไม่ได้ส่งคำขอ</value>
+  </data>
+  <data name="StatusSelectConnection" xml:space="preserve">
+    <value>เลือกการเชื่อมต่อ Kubernetes ที่บันทึกไว้</value>
+  </data>
+  <data name="StatusUnreachable" xml:space="preserve">
+    <value>ไม่สามารถเข้าถึง “{context}”</value>
+  </data>
+  <data name="StopForward" xml:space="preserve">
+    <value>หยุดส่งต่อพอร์ต</value>
+  </data>
+  <data name="TableStatusAllNamespaces" xml:space="preserve">
+    <value>{resources} ในทุก namespace</value>
+  </data>
+  <data name="TableStatusCluster" xml:space="preserve">
+    <value>{resources} ทั่วทั้งคลัสเตอร์</value>
+  </data>
+  <data name="TableStatusInNamespace" xml:space="preserve">
+    <value>{resources} ใน {namespaceName}</value>
+  </data>
+  <data name="TableStatusLive" xml:space="preserve">
+    <value>เรียลไทม์</value>
+  </data>
+  <data name="TaintsColumn" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="TargetChangedError" xml:space="preserve">
+    <value>ทรัพยากรถูกแทนที่บนคลัสเตอร์แล้ว โปรดเลือกใหม่อีกครั้งก่อนดำเนินการต่อ</value>
+  </data>
+  <data name="TerminalContainerName" xml:space="preserve">
+    <value>คอนเทนเนอร์เทอร์มินัลของ Pod</value>
+  </data>
+  <data name="TerminalHeading" xml:space="preserve">
+    <value>เทอร์มินัล</value>
+  </data>
+  <data name="TerminalHint" xml:space="preserve">
+    <value>เปิดเทอร์มินัลใน Pod นี้ คำสั่งจะรันในคอนเทนเนอร์ที่เลือก</value>
+  </data>
+  <data name="TimestampUnavailable" xml:space="preserve">
+    <value>ไม่มีข้อมูลเวลา</value>
+  </data>
+  <data name="ToggleNavigatorName" xml:space="preserve">
+    <value>แสดงหรือซ่อนตัวนำทาง Kubernetes</value>
+  </data>
+  <data name="ToggleNavigatorTooltip" xml:space="preserve">
+    <value>แสดงหรือซ่อนตัวนำทาง</value>
+  </data>
+  <data name="TooManyRequestsError" xml:space="preserve">
+    <value>คลัสเตอร์กำลังยุ่งและขอให้ Asura ชะลอคำขอ รอสักครู่แล้วรีเฟรช</value>
+  </data>
+  <data name="UnauthorizedError" xml:space="preserve">
+    <value>คลัสเตอร์ไม่ยอมรับข้อมูลรับรองของการเชื่อมต่อ โปรดลงชื่อเข้าใช้อีกครั้งด้วยเครื่องมือบรรทัดคำสั่งของคลัสเตอร์ในสภาพแวดล้อมที่พื้นที่ทำงานนี้รันคำสั่ง แล้วรีเฟรช</value>
+  </data>
+  <data name="UnavailableInEnvironment" xml:space="preserve">
+    <value>Kubernetes ไม่พร้อมใช้งานในสภาพแวดล้อมการทำงานของพื้นที่ทำงานนี้</value>
+  </data>
+  <data name="UncordonNodeButton" xml:space="preserve">
+    <value>Uncordon โหนด</value>
+  </data>
+  <data name="UncordonReviewed" xml:space="preserve">
+    <value>Uncordon {node} การทำ Server dry run สำเร็จ</value>
+  </data>
+  <data name="UnsupportedError" xml:space="preserve">
+    <value>คลัสเตอร์หรือการเชื่อมต่อนี้ไม่รองรับการดำเนินการดังกล่าว</value>
+  </data>
+  <data name="UsageLine" xml:space="preserve">
+    <value>CPU {cpu} · หน่วยความจำ {memory}</value>
+  </data>
+  <data name="UsageValueUnavailable" xml:space="preserve">
+    <value>ไม่มีข้อมูล</value>
+  </data>
+  <data name="ValuesYamlLabel" xml:space="preserve">
+    <value>Values YAML</value>
+  </data>
+  <data name="ValuesYamlName" xml:space="preserve">
+    <value>Values YAML ของ Helm</value>
+  </data>
+  <data name="VersionColumn" xml:space="preserve">
+    <value>เวอร์ชัน</value>
+  </data>
+</root>

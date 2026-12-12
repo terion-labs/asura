@@ -1,0 +1,1377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFileFailed" xml:space="preserve">
+    <value>Asura konnte die ausgewählte Datei nicht hinzufügen. {reason}</value>
+  </data>
+  <data name="AddFilterConditionName" xml:space="preserve">
+    <value>Filterbedingung hinzufügen</value>
+  </data>
+  <data name="AddFilterConditionTooltip" xml:space="preserve">
+    <value>Bedingung hinzufügen</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Zeile hinzufügen</value>
+  </data>
+  <data name="AddRowMenuName" xml:space="preserve">
+    <value>Datenbankzeile über das Kontextmenü hinzufügen</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Datenbankzeile hinzufügen</value>
+  </data>
+  <data name="AddRowTooltip" xml:space="preserve">
+    <value>Zeile hinzufügen</value>
+  </data>
+  <data name="ApplyCellEditorName" xml:space="preserve">
+    <value>Wert aus dem Datenbank-Zelleneditor übernehmen</value>
+  </data>
+  <data name="ApplyFilterName" xml:space="preserve">
+    <value>Tabellenfilter anwenden</value>
+  </data>
+  <data name="CatalogExtractionTimedOut" xml:space="preserve">
+    <value>Die Katalogextraktion wurde nach {seconds} Sekunden gestoppt.</value>
+  </data>
+  <data name="CatalogFirstObjectsOnly" xml:space="preserve">
+    <value>Es wurden nur die ersten {loaded} von {total} Objekten geladen.</value>
+  </data>
+  <data name="CatalogIntrinsicLimit" xml:space="preserve">
+    <value>Der Katalog für intrinsische Symbole hat sein sicheres Metadatenlimit erreicht.</value>
+  </data>
+  <data name="CatalogIntrinsicTimedOut" xml:space="preserve">
+    <value>Die Extraktion intrinsischer Symbole wurde nach {seconds} Sekunden gestoppt.</value>
+  </data>
+  <data name="CatalogIntrinsicUnavailable" xml:space="preserve">
+    <value>Für diese Verbindung waren keine intrinsischen SQL-Metadaten verfügbar.</value>
+  </data>
+  <data name="CatalogParameterCountLimit" xml:space="preserve">
+    <value>Der Routinenkatalog hat sein sicheres Limit für die Parameteranzahl erreicht.</value>
+  </data>
+  <data name="CatalogRoutineArityContradicts" xml:space="preserve">
+    <value>Die Routinenliste lässt „{routine}“ aus, da die Argumentanzahl den Parametern widerspricht.</value>
+  </data>
+  <data name="CatalogRoutineArityInvalid" xml:space="preserve">
+    <value>Die Routinenliste lässt „{routine}“ aus, da die Metadaten zur Argumentanzahl ungültig sind.</value>
+  </data>
+  <data name="CatalogRoutineArityTooLarge" xml:space="preserve">
+    <value>Die Routinenliste lässt „{routine}“ aus, da die Argumentanzahl den Sicherheitsgrenzwert überschreitet.</value>
+  </data>
+  <data name="CatalogRoutineBudgetSpent" xml:space="preserve">
+    <value>Der Routinenkatalog hatte kein verbleibendes Metadatenbudget mehr.</value>
+  </data>
+  <data name="CatalogRoutineCountLimit" xml:space="preserve">
+    <value>Der Routinenkatalog hat sein sicheres Limit für die Routinenanzahl erreicht.</value>
+  </data>
+  <data name="CatalogRoutineLimit" xml:space="preserve">
+    <value>Der Routinenkatalog hat sein sicheres Metadatenlimit erreicht.</value>
+  </data>
+  <data name="CatalogRoutineParametersInconsistent" xml:space="preserve">
+    <value>Die Routinenliste lässt „{routine}“ aus, da die Parametermetadaten inkonsistent sind.</value>
+  </data>
+  <data name="CatalogRoutineSizeLimit" xml:space="preserve">
+    <value>Der Routinenkatalog hat sein sicheres Größenlimit für Metadaten erreicht.</value>
+  </data>
+  <data name="CatalogRoutineTimedOut" xml:space="preserve">
+    <value>Die Routinenextraktion wurde nach {seconds} Sekunden gestoppt.</value>
+  </data>
+  <data name="CatalogRoutinesUnavailable" xml:space="preserve">
+    <value>Für diese Verbindung waren keine Routinenmetadaten verfügbar.</value>
+  </data>
+  <data name="CatalogSizeLimit" xml:space="preserve">
+    <value>Der Katalog hat sein sicheres Größenlimit für Metadaten erreicht.</value>
+  </data>
+  <data name="CellEditorDialogName" xml:space="preserve">
+    <value>Dialogfeld für den Datenbank-Zelleneditor</value>
+  </data>
+  <data name="CellEditorTitle" xml:space="preserve">
+    <value>Zelleneditor</value>
+  </data>
+  <data name="CellEditorValueName" xml:space="preserve">
+    <value>Zelleneditor-Wert für {column}</value>
+  </data>
+  <data name="ChooseFileForColumnTitle" xml:space="preserve">
+    <value>Datei für „{column}“ auswählen</value>
+  </data>
+  <data name="ChooseFilterColumnAndOperator" xml:space="preserve">
+    <value>Wählen Sie zuerst eine Spalte und einen Operator aus.</value>
+  </data>
+  <data name="ClearFilterName" xml:space="preserve">
+    <value>Tabellenfilter zurücksetzen</value>
+  </data>
+  <data name="ClipboardCopyTooLarge" xml:space="preserve">
+    <value>Die Daten sind zu groß für die Zwischenablage. Exportieren Sie stattdessen die aktuelle Seite in eine Datei.</value>
+  </data>
+  <data name="ClipboardNoText" xml:space="preserve">
+    <value>Die Zwischenablage enthält keinen Text.</value>
+  </data>
+  <data name="ClipboardValueTooLarge" xml:space="preserve">
+    <value>Der Wert in der Zwischenablage ist größer als 16 MiB.</value>
+  </data>
+  <data name="ClipboardWriteFailed" xml:space="preserve">
+    <value>Asura konnte nicht in die Zwischenablage kopieren. {reason}</value>
+  </data>
+  <data name="CloseCellEditorName" xml:space="preserve">
+    <value>Datenbank-Zelleneditor schließen</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Datenbankbereich schließen</value>
+  </data>
+  <data name="CloseRowInspectorName" xml:space="preserve">
+    <value>Zeileninspektor schließen</value>
+  </data>
+  <data name="CloseRowInspectorTooltip" xml:space="preserve">
+    <value>Zeileninspektor schließen</value>
+  </data>
+  <data name="ColumnNotEditable" xml:space="preserve">
+    <value>{column} erfordert einen Wert, der hier nicht sicher bearbeitet werden kann. Bearbeiten Sie ihn stattdessen mit SQL.</value>
+  </data>
+  <data name="ColumnNotNullable" xml:space="preserve">
+    <value>{column} lässt NULL nicht zu.</value>
+  </data>
+  <data name="ColumnRequiresBoolean" xml:space="preserve">
+    <value>{column} erfordert true oder false.</value>
+  </data>
+  <data name="ColumnRequiresFile" xml:space="preserve">
+    <value>{column} erfordert einen Dateiwert.</value>
+  </data>
+  <data name="ColumnRequiresValue" xml:space="preserve">
+    <value>{column} erfordert einen Wert.</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Der Verbindungsname ist erforderlich.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Verbunden mit {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Verbindung mit {name} wird hergestellt</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Verbindung mit {name} konnte nicht hergestellt werden</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Keine Verbindung</value>
+  </data>
+  <data name="ConnectionStringUnreadable" xml:space="preserve">
+    <value>Asura kann diese Verbindungszeichenfolge für {driver} nicht lesen. Überprüfen Sie das Format oder wählen Sie stattdessen „Parameter“ und füllen Sie die Felder aus.</value>
+  </data>
+  <data name="ConnectionSummaryName" xml:space="preserve">
+    <value>Verbindungsübersicht</value>
+  </data>
+  <data name="CopyCellValue" xml:space="preserve">
+    <value>Zellenwert kopieren</value>
+  </data>
+  <data name="CopyCellValueName" xml:space="preserve">
+    <value>Wert der aktiven Datenbankzelle kopieren</value>
+  </data>
+  <data name="CopyColumnValues" xml:space="preserve">
+    <value>Alle Spaltenwerte kopieren</value>
+  </data>
+  <data name="CopyColumnValuesName" xml:space="preserve">
+    <value>Alle Werte in der aktiven Datenbankspalte kopieren</value>
+  </data>
+  <data name="CopyObjectNameName" xml:space="preserve">
+    <value>Namen dieses Objekts kopieren</value>
+  </data>
+  <data name="CopyRow" xml:space="preserve">
+    <value>Zeile kopieren</value>
+  </data>
+  <data name="CopyRowAs" xml:space="preserve">
+    <value>Zeile kopieren als</value>
+  </data>
+  <data name="CopyRowAsCsvName" xml:space="preserve">
+    <value>Ausgewählte Datenbankzeile als CSV kopieren</value>
+  </data>
+  <data name="CopyRowAsInsertName" xml:space="preserve">
+    <value>Ausgewählte Datenbankzeile als SQL-INSERT-Anweisung kopieren</value>
+  </data>
+  <data name="CopyRowAsInsertTooltip" xml:space="preserve">
+    <value>Ausführbare INSERT-Anweisung für die aktive Datenbank kopieren.</value>
+  </data>
+  <data name="CopyRowAsInsertUnavailable" xml:space="preserve">
+    <value>Das Kopieren als INSERT erfordert Zeilen aus einer einzigen Tabelle.</value>
+  </data>
+  <data name="CopyRowAsJsonName" xml:space="preserve">
+    <value>Ausgewählte Datenbankzeile als JSON kopieren</value>
+  </data>
+  <data name="CopyRowAsName" xml:space="preserve">
+    <value>Ausgewählte Datenbankzeile kopieren als</value>
+  </data>
+  <data name="CopyRowFailed" xml:space="preserve">
+    <value>Asura konnte die ausgewählte Zeile nicht kopieren. {reason}</value>
+  </data>
+  <data name="CopyRowName" xml:space="preserve">
+    <value>Ausgewählte Datenbankzeile kopieren</value>
+  </data>
+  <data name="CopyValueFailed" xml:space="preserve">
+    <value>Asura konnte den ausgewählten Wert nicht kopieren. {reason}</value>
+  </data>
+  <data name="CsvColumnNameTooLong" xml:space="preserve">
+    <value>Ein Spaltenname in der ersten Zeile der CSV-Datei ist länger als {limit} Zeichen. Kürzen Sie ihn und importieren Sie die Datei erneut.</value>
+  </data>
+  <data name="CsvColumnNotText" xml:space="preserve">
+    <value>Die Spalte „{column}“ kann keinen Text speichern und daher nicht aus CSV importiert werden.</value>
+  </data>
+  <data name="CsvDuplicateColumns" xml:space="preserve">
+    <value>{count, plural, one {Spaltennamen in einer CSV-Datei müssen eindeutig sein, aber {names} kommt mehrfach vor. Benennen Sie die doppelten Spalten um und importieren Sie erneut.} other {Spaltennamen in einer CSV-Datei müssen eindeutig sein, aber {names} kommen mehrfach vor. Benennen Sie die doppelten Spalten um und importieren Sie erneut.}}</value>
+  </data>
+  <data name="CsvEmpty" xml:space="preserve">
+    <value>Die CSV-Datei ist leer. Wählen Sie eine Datei aus, deren erste Zeile die Spaltennamen enthält.</value>
+  </data>
+  <data name="CsvFileTooLarge" xml:space="preserve">
+    <value>Die CSV-Datei ist für den Import zu groß. Importieren Sie eine Datei mit maximal 16 MB oder teilen Sie sie in kleinere Dateien auf.</value>
+  </data>
+  <data name="CsvGeneratedColumn" xml:space="preserve">
+    <value>Die CSV-Spalte „{column}“ wird von der Datenbank automatisch gefüllt und kann daher nicht importiert werden.</value>
+  </data>
+  <data name="CsvMissingColumnName" xml:space="preserve">
+    <value>Jede Spalte benötigt einen Namen in der ersten Zeile der CSV-Datei. Fügen Sie die fehlenden Namen hinzu und importieren Sie erneut.</value>
+  </data>
+  <data name="CsvNoRows" xml:space="preserve">
+    <value>Die CSV-Datei enthält keine Datenzeilen.</value>
+  </data>
+  <data name="CsvQuoteInsideValue" xml:space="preserve">
+    <value>Die CSV-Datei enthält an Zeichen {position, number} ein Anführungszeichen innerhalb eines Werts ohne Anführungszeichen. Setzen Sie den Wert in Anführungszeichen, verdoppeln Sie das Anführungszeichen darin und importieren Sie erneut.</value>
+  </data>
+  <data name="CsvReadFailed" xml:space="preserve">
+    <value>Asura konnte die CSV-Datei nicht lesen. Stellen Sie sicher, dass es sich um kommagetrennten Text mit den Spaltennamen in der ersten Zeile handelt, und importieren Sie erneut.</value>
+  </data>
+  <data name="CsvRowError" xml:space="preserve">
+    <value>CSV-Zeile {row, number}: {error}</value>
+  </data>
+  <data name="CsvRowWidthMismatch" xml:space="preserve">
+    <value>Zeile {row, number} der CSV-Datei hat {values, plural, one {# Wert} other {# Werte}}, die Kopfzeile hat jedoch {columns, plural, one {# Spalte} other {# Spalten}}. Korrigieren Sie diese Zeile und importieren Sie erneut.</value>
+  </data>
+  <data name="CsvTextAfterQuote" xml:space="preserve">
+    <value>Die CSV-Datei enthält an Zeichen {position, number} Text nach einem schließenden Anführungszeichen. Korrigieren Sie die Anführungszeichen und importieren Sie erneut.</value>
+  </data>
+  <data name="CsvTooLargeToStage" xml:space="preserve">
+    <value>Der Import ist zu groß, um auf einmal bereitgestellt zu werden. Importieren Sie jeweils weniger Zeilen.</value>
+  </data>
+  <data name="CsvTooManyCells" xml:space="preserve">
+    <value>Der Import würde mehr als {limit} Zellen ändern. Importieren Sie jeweils weniger Zeilen.</value>
+  </data>
+  <data name="CsvTooManyColumns" xml:space="preserve">
+    <value>Eine Zeile der CSV-Datei hat mehr als {count, plural, one {# Spalte} other {# Spalten}}. Entfernen Sie die zusätzlichen Spalten und importieren Sie erneut.</value>
+  </data>
+  <data name="CsvTooManyRows" xml:space="preserve">
+    <value>Die CSV-Datei hat mehr als {limit} Zeilen. Teilen Sie sie in Dateien mit höchstens so vielen Zeilen auf und importieren Sie jede einzeln.</value>
+  </data>
+  <data name="CsvUnclosedQuote" xml:space="preserve">
+    <value>Die CSV-Datei endet innerhalb eines Werts in Anführungszeichen. Fügen Sie das fehlende schließende Anführungszeichen hinzu und importieren Sie erneut.</value>
+  </data>
+  <data name="CsvUnknownColumn" xml:space="preserve">
+    <value>Die CSV-Spalte „{column}“ ist in dieser Tabelle nicht vorhanden.</value>
+  </data>
+  <data name="CurrentDatabaseName" xml:space="preserve">
+    <value>Aktuelle Datenbank</value>
+  </data>
+  <data name="DatabasePerspectiveDiagram" xml:space="preserve">
+    <value>ER-Diagramm</value>
+  </data>
+  <data name="DatabasePerspectiveDiagramName" xml:space="preserve">
+    <value>Mermaid-ER-Diagramm der Datenbank anzeigen</value>
+  </data>
+  <data name="DatabasePerspectiveName" xml:space="preserve">
+    <value>Datenbankansicht</value>
+  </data>
+  <data name="DatabasePerspectiveObjects" xml:space="preserve">
+    <value>Objekte</value>
+  </data>
+  <data name="DatabasePerspectiveObjectsName" xml:space="preserve">
+    <value>Datenbankobjekte anzeigen</value>
+  </data>
+  <data name="DatabaseProfileValidationConnectionString" xml:space="preserve">
+    <value>Eine gespeicherte Datenbankverbindung erfordert eine Verbindungszeichenfolge.</value>
+  </data>
+  <data name="DatabaseProfileValidationInlineTunnel" xml:space="preserve">
+    <value>Ein Inline-Datenbanktunnel muss ein SSH-Endpunkt sein.</value>
+  </data>
+  <data name="DatabaseProfileValidationTunnelBoth" xml:space="preserve">
+    <value>Eine Datenbankverbindung kann über eine gespeicherte Verbindung oder einen eigenen Tunnel getunnelt werden, nicht über beides.</value>
+  </data>
+  <data name="DeleteRow" xml:space="preserve">
+    <value>Zeile löschen</value>
+  </data>
+  <data name="DeleteRowMenuName" xml:space="preserve">
+    <value>Ausgewählte Datenbankzeile über das Kontextmenü löschen</value>
+  </data>
+  <data name="DeleteRowsMenu" xml:space="preserve">
+    <value>{count, plural, one {# Zeile löschen} other {# Zeilen löschen}}</value>
+  </data>
+  <data name="DeleteRowsName" xml:space="preserve">
+    <value>Ausgewählte Datenbankzeilen löschen</value>
+  </data>
+  <data name="DeleteRowsTooltip" xml:space="preserve">
+    <value>Ausgewählte Zeilen löschen</value>
+  </data>
+  <data name="DiagramChangedWhileSaving" xml:space="preserve">
+    <value>Das Datenbankdiagramm hat sich geändert, während der Speicherdialog geöffnet war. Speichern Sie es erneut.</value>
+  </data>
+  <data name="DiagramCopyFailed" xml:space="preserve">
+    <value>Asura konnte das Diagramm nicht kopieren. {reason}</value>
+  </data>
+  <data name="DiagramCopySource" xml:space="preserve">
+    <value>Quelltext kopieren</value>
+  </data>
+  <data name="DiagramCopySourceName" xml:space="preserve">
+    <value>Quelltext des Mermaid-ER-Diagramms kopieren</value>
+  </data>
+  <data name="DiagramCopySvg" xml:space="preserve">
+    <value>SVG kopieren</value>
+  </data>
+  <data name="DiagramCopySvgName" xml:space="preserve">
+    <value>Gerendertes SVG des Mermaid-ER-Diagramms kopieren</value>
+  </data>
+  <data name="DiagramFit" xml:space="preserve">
+    <value>Einpassen</value>
+  </data>
+  <data name="DiagramFitName" xml:space="preserve">
+    <value>ER-Diagramm einpassen</value>
+  </data>
+  <data name="DiagramFitTooltip" xml:space="preserve">
+    <value>Gesamtes Diagramm einpassen</value>
+  </data>
+  <data name="DiagramMustRenderForSvg" xml:space="preserve">
+    <value>Das Diagramm muss vollständig gerendert sein, bevor es als SVG exportiert werden kann. Wählen Sie „Mermaid Markdown“, um das vollständige Schema ohne Rendern zu exportieren.</value>
+  </data>
+  <data name="DiagramName" xml:space="preserve">
+    <value>Gerendertes Mermaid-ER-Diagramm</value>
+  </data>
+  <data name="DiagramRenderFailed" xml:space="preserve">
+    <value>Asura konnte das ER-Diagramm nicht zeichnen. {reason}</value>
+  </data>
+  <data name="DiagramSave" xml:space="preserve">
+    <value>Speichern …</value>
+  </data>
+  <data name="DiagramSaveFailed" xml:space="preserve">
+    <value>Asura konnte das Diagramm nicht speichern. {reason}</value>
+  </data>
+  <data name="DiagramSaveName" xml:space="preserve">
+    <value>Mermaid-ER-Diagramm speichern</value>
+  </data>
+  <data name="DiagramStoppedResponding" xml:space="preserve">
+    <value>Das Diagramm reagiert nicht mehr. Öffnen Sie es erneut, um es neu zu zeichnen.</value>
+  </data>
+  <data name="DiagramTooLargeForClipboard" xml:space="preserve">
+    <value>Dieses Diagramm ist zu groß für die Zwischenablage. Speichern Sie es in einer Datei, um das vollständige Diagramm zu behalten.</value>
+  </data>
+  <data name="DiagramZoomInName" xml:space="preserve">
+    <value>ER-Diagramm vergrößern</value>
+  </data>
+  <data name="DiagramZoomInTooltip" xml:space="preserve">
+    <value>Vergrößern</value>
+  </data>
+  <data name="DiagramZoomOutName" xml:space="preserve">
+    <value>ER-Diagramm verkleinern</value>
+  </data>
+  <data name="DiagramZoomOutTooltip" xml:space="preserve">
+    <value>Verkleinern</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Trennen</value>
+  </data>
+  <data name="DriverDatabasePathLabel" xml:space="preserve">
+    <value>Datenbankpfad</value>
+  </data>
+  <data name="DriverServiceLabel" xml:space="preserve">
+    <value>Service</value>
+  </data>
+  <data name="DuplicateRow" xml:space="preserve">
+    <value>Zeile duplizieren</value>
+  </data>
+  <data name="DuplicateRowName" xml:space="preserve">
+    <value>Ausgewählte Datenbankzeile duplizieren</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Diese Datenbankverbindung bearbeiten</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Verbindung bearbeiten …</value>
+  </data>
+  <data name="EditingInnoDbOnly" xml:space="preserve">
+    <value>Nur transaktionale InnoDB-Tabellen unterstützen sichere Zeilenbearbeitung.</value>
+  </data>
+  <data name="EditingKeyNotParameterizable" xml:space="preserve">
+    <value>Dieser Primärschlüsseltyp kann nicht sicher parametrisiert werden.</value>
+  </data>
+  <data name="EditingNeedsPrimaryKey" xml:space="preserve">
+    <value>Für die sichere Zeilenbearbeitung ist ein Primärschlüssel erforderlich.</value>
+  </data>
+  <data name="EditingNotAdvertised" xml:space="preserve">
+    <value>Diese Datenbank meldet keine Unterstützung für sichere Zeilenbearbeitung.</value>
+  </data>
+  <data name="EditingRowChanged" xml:space="preserve">
+    <value>Die Zeile hat sich seit dem Laden geändert.</value>
+  </data>
+  <data name="EditingViewsReadOnly" xml:space="preserve">
+    <value>Views sind schreibgeschützt.</value>
+  </data>
+  <data name="EmptyResultHint" xml:space="preserve">
+    <value>Stellen Sie eine Verbindung her und führen Sie dann eine Anweisung aus oder wählen Sie ein Objekt aus, um eine Vorschau der Zeilen anzuzeigen.</value>
+  </data>
+  <data name="EnterConnectionStringFirst" xml:space="preserve">
+    <value>Geben Sie zuerst eine Verbindungszeichenfolge ein.</value>
+  </data>
+  <data name="EnterConnectionStringOrUrl" xml:space="preserve">
+    <value>Geben Sie zuerst eine Verbindungszeichenfolge oder URL ein.</value>
+  </data>
+  <data name="EnterStatement" xml:space="preserve">
+    <value>Geben Sie eine Anweisung zum Ausführen ein.</value>
+  </data>
+  <data name="ErrorConnectionLost" xml:space="preserve">
+    <value>Die Verbindung zur Datenbank wurde unterbrochen.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Datenbankfehler</value>
+  </data>
+  <data name="ErrorOutcomeUnknown" xml:space="preserve">
+    <value>Asura hat den Kontakt zur Datenbank verloren, bevor das Ergebnis bestätigt wurde; die Änderung wurde daher möglicherweise vorgenommen oder nicht. Laden Sie die Daten neu und prüfen Sie sie, bevor Sie es erneut versuchen.</value>
+  </data>
+  <data name="ErrorReconnectNextStep" xml:space="preserve">
+    <value>Stellen Sie die Verbindung erneut her und versuchen Sie es dann noch einmal.</value>
+  </data>
+  <data name="ErrorSecureConnection" xml:space="preserve">
+    <value>Asura konnte keine sichere Verbindung herstellen. Überprüfen Sie die TLS-Einstellungen der Verbindung und versuchen Sie es erneut.</value>
+  </data>
+  <data name="ErrorServerSaid" xml:space="preserve">
+    <value>Die Datenbank meldete: {reason}</value>
+  </data>
+  <data name="ErrorServerUnreachable" xml:space="preserve">
+    <value>Asura konnte den Datenbankserver nicht erreichen. Überprüfen Sie Host und Port sowie ob der Server läuft, und verbinden Sie sich erneut.</value>
+  </data>
+  <data name="ErrorStatementsMayHaveRun" xml:space="preserve">
+    <value>Vorherige Anweisungen wurden möglicherweise bereits ausgeführt. Überprüfen Sie die Datenbank, bevor Sie das Skript erneut ausführen.</value>
+  </data>
+  <data name="ErrorTimedOut" xml:space="preserve">
+    <value>Die Datenbank hat nicht rechtzeitig geantwortet.</value>
+  </data>
+  <data name="ErrorTimedOutNextStep" xml:space="preserve">
+    <value>Überprüfen Sie die Verbindung und versuchen Sie es erneut.</value>
+  </data>
+  <data name="ExpandedCellEditorName" xml:space="preserve">
+    <value>Erweiterter Zelleneditor</value>
+  </data>
+  <data name="ExportChooseFolder" xml:space="preserve">
+    <value>Wählen Sie einen Ordner aus, in den die Seite exportiert werden soll.</value>
+  </data>
+  <data name="ExportLocationUnsafe" xml:space="preserve">
+    <value>Dieser Speicherort kann nicht sicher ersetzt werden. Wählen Sie einen Ordner auf diesem Computer, damit ein unterbrochener Export keine vorhandene Datei beschädigt.</value>
+  </data>
+  <data name="ExportPage" xml:space="preserve">
+    <value>Seite exportieren …</value>
+  </data>
+  <data name="ExportPageChanged" xml:space="preserve">
+    <value>Die Datenbankseite hat sich geändert, während der Speicherdialog geöffnet war. Starten Sie den Export erneut.</value>
+  </data>
+  <data name="ExportPageDialogTitle" xml:space="preserve">
+    <value>Seite exportieren</value>
+  </data>
+  <data name="ExportPageFailed" xml:space="preserve">
+    <value>Asura konnte die Seite nicht exportieren. {reason}</value>
+  </data>
+  <data name="ExportPageName" xml:space="preserve">
+    <value>Aktuelle Datenbankseite exportieren</value>
+  </data>
+  <data name="ExportUnsupportedExtension" xml:space="preserve">
+    <value>Asura kann eine Seite nicht als „{extension}“-Datei exportieren. Verwenden Sie einen Namen, der auf .csv oder .json endet.</value>
+  </data>
+  <data name="FailedConnect" xml:space="preserve">
+    <value>Asura konnte keine Verbindung zur Datenbank herstellen.</value>
+  </data>
+  <data name="FailedLoadRows" xml:space="preserve">
+    <value>Asura konnte die Zeilen nicht laden.</value>
+  </data>
+  <data name="FailedOpenDiagram" xml:space="preserve">
+    <value>Asura konnte das Diagramm nicht öffnen.</value>
+  </data>
+  <data name="FailedOpenValue" xml:space="preserve">
+    <value>Asura konnte den vollständigen Wert nicht öffnen.</value>
+  </data>
+  <data name="FailedReloadAfterSave" xml:space="preserve">
+    <value>Die Änderungen wurden gespeichert, aber Asura konnte die Zeilen nicht neu laden.</value>
+  </data>
+  <data name="FailedRunStatement" xml:space="preserve">
+    <value>Asura konnte die Anweisung nicht ausführen.</value>
+  </data>
+  <data name="FailedSaveChanges" xml:space="preserve">
+    <value>Asura konnte die Änderungen nicht speichern.</value>
+  </data>
+  <data name="FieldDatabaseLabel" xml:space="preserve">
+    <value>Datenbank</value>
+  </data>
+  <data name="FilePathRequired" xml:space="preserve">
+    <value>Der Pfad zur Datenbankdatei ist erforderlich.</value>
+  </data>
+  <data name="FileTypeCsv" xml:space="preserve">
+    <value>CSV-Daten</value>
+  </data>
+  <data name="FileTypeJson" xml:space="preserve">
+    <value>JSON-Daten</value>
+  </data>
+  <data name="FileTypeMermaidMarkdown" xml:space="preserve">
+    <value>Mermaid Markdown</value>
+  </data>
+  <data name="FileTypeSvgDiagram" xml:space="preserve">
+    <value>SVG-Diagramm</value>
+  </data>
+  <data name="FilterColumnGone" xml:space="preserve">
+    <value>Die Spalte „{column}“ ist nicht mehr verfügbar.</value>
+  </data>
+  <data name="FilterColumnName" xml:space="preserve">
+    <value>Filterspalte</value>
+  </data>
+  <data name="FilterColumnWatermark" xml:space="preserve">
+    <value>Spalte</value>
+  </data>
+  <data name="FilterConditionEnabledName" xml:space="preserve">
+    <value>Diese Filterbedingung einbeziehen</value>
+  </data>
+  <data name="FilterConditionEnabledTooltip" xml:space="preserve">
+    <value>Diese Bedingung beim Anwenden des Filters einbeziehen</value>
+  </data>
+  <data name="FilterListCount" xml:space="preserve">
+    <value>IN-Filter erfordern zwischen 1 und {max} kommagetrennte Werte.</value>
+  </data>
+  <data name="FilterListTooLong" xml:space="preserve">
+    <value>Filterlisten sind auf 64 KiB Text begrenzt.</value>
+  </data>
+  <data name="FilterOperatorAtLeast" xml:space="preserve">
+    <value>Mindestens</value>
+  </data>
+  <data name="FilterOperatorAtMost" xml:space="preserve">
+    <value>Höchstens</value>
+  </data>
+  <data name="FilterOperatorContains" xml:space="preserve">
+    <value>Enthält</value>
+  </data>
+  <data name="FilterOperatorEndsWith" xml:space="preserve">
+    <value>Endet mit</value>
+  </data>
+  <data name="FilterOperatorEqual" xml:space="preserve">
+    <value>Ist gleich</value>
+  </data>
+  <data name="FilterOperatorGreaterThan" xml:space="preserve">
+    <value>Größer als</value>
+  </data>
+  <data name="FilterOperatorIn" xml:space="preserve">
+    <value>In</value>
+  </data>
+  <data name="FilterOperatorIsNotNull" xml:space="preserve">
+    <value>Ist nicht NULL</value>
+  </data>
+  <data name="FilterOperatorIsNull" xml:space="preserve">
+    <value>Ist NULL</value>
+  </data>
+  <data name="FilterOperatorLessThan" xml:space="preserve">
+    <value>Kleiner als</value>
+  </data>
+  <data name="FilterOperatorName" xml:space="preserve">
+    <value>Filteroperator</value>
+  </data>
+  <data name="FilterOperatorNotContains" xml:space="preserve">
+    <value>Enthält nicht</value>
+  </data>
+  <data name="FilterOperatorNotEqual" xml:space="preserve">
+    <value>Ist nicht gleich</value>
+  </data>
+  <data name="FilterOperatorNotIn" xml:space="preserve">
+    <value>Nicht in</value>
+  </data>
+  <data name="FilterOperatorStartsWith" xml:space="preserve">
+    <value>Beginnt mit</value>
+  </data>
+  <data name="FilterOperatorWatermark" xml:space="preserve">
+    <value>Operator</value>
+  </data>
+  <data name="FilterToggle" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="FilterValueName" xml:space="preserve">
+    <value>Filterwert</value>
+  </data>
+  <data name="ImportBusy" xml:space="preserve">
+    <value>Zeilen können derzeit nicht importiert werden. Versuchen Sie es erneut, wenn die aktuelle Änderung abgeschlossen ist.</value>
+  </data>
+  <data name="ImportCsv" xml:space="preserve">
+    <value>CSV importieren…</value>
+  </data>
+  <data name="ImportCsvDialogTitle" xml:space="preserve">
+    <value>CSV-Zeilen importieren</value>
+  </data>
+  <data name="ImportCsvFailed" xml:space="preserve">
+    <value>Asura konnte die CSV-Datei nicht importieren. {reason}</value>
+  </data>
+  <data name="ImportCsvName" xml:space="preserve">
+    <value>Datenbankzeilen aus CSV importieren</value>
+  </data>
+  <data name="ImportPageChangedWhileOpen" xml:space="preserve">
+    <value>Die Datenbankseite hat sich geändert, während die CSV-Datei geöffnet war. Starten Sie den Import erneut.</value>
+  </data>
+  <data name="ImportPageChangedWhileReading" xml:space="preserve">
+    <value>Die Datenbankseite hat sich geändert, während die CSV-Datei gelesen wurde. Starten Sie den Import erneut.</value>
+  </data>
+  <data name="ImportedPanelNeedsConnection" xml:space="preserve">
+    <value>Dieses importierte Datenbankpanel benötigt eine Verbindung. Das gerätelokale Ziel und die Zugangsdaten wurden nicht importiert.</value>
+  </data>
+  <data name="IndexesColumnsHeader" xml:space="preserve">
+    <value>Spalten</value>
+  </data>
+  <data name="IndexesGridName" xml:space="preserve">
+    <value>Indizes des Datenbankobjekts</value>
+  </data>
+  <data name="IndexesNameHeader" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="IndexesPredicateHeader" xml:space="preserve">
+    <value>Prädikat oder Ausdruck</value>
+  </data>
+  <data name="IndexesStatusHeader" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="IndexesUniqueHeader" xml:space="preserve">
+    <value>Eindeutig</value>
+  </data>
+  <data name="InsertValueUnsafe" xml:space="preserve">
+    <value>Der Wert in „{column}“ kann nicht sicher in ein INSERT-Skript geschrieben werden. Kopieren Sie die Zeilen auf andere Weise, z. B. als CSV.</value>
+  </data>
+  <data name="InspectorApplyFieldName" xml:space="preserve">
+    <value>{name} anwenden</value>
+  </data>
+  <data name="InspectorApplyValueTooltip" xml:space="preserve">
+    <value>Anwenden (merkt die Änderung vor; Speichern übernimmt die Zeile)</value>
+  </data>
+  <data name="InspectorCopyAsCsvName" xml:space="preserve">
+    <value>Zeile als CSV kopieren</value>
+  </data>
+  <data name="InspectorCopyAsInsertName" xml:space="preserve">
+    <value>Zeile als SQL-INSERT-Anweisung kopieren</value>
+  </data>
+  <data name="InspectorCopyAsInsertTooltip" xml:space="preserve">
+    <value>Ein ausführbares INSERT für die aktive Datenbank</value>
+  </data>
+  <data name="InspectorCopyAsJsonName" xml:space="preserve">
+    <value>Zeile als JSON kopieren</value>
+  </data>
+  <data name="InspectorCopyAsLabel" xml:space="preserve">
+    <value>Kopieren als</value>
+  </data>
+  <data name="InspectorCopyAsName" xml:space="preserve">
+    <value>Zeile in einem anderen Format kopieren</value>
+  </data>
+  <data name="InspectorCopyAsTooltip" xml:space="preserve">
+    <value>Diese Zeile in einem anderen Format kopieren</value>
+  </data>
+  <data name="InspectorDraftValueName" xml:space="preserve">
+    <value>Entwurfswert für {name}</value>
+  </data>
+  <data name="InspectorEditFieldName" xml:space="preserve">
+    <value>{name} bearbeiten</value>
+  </data>
+  <data name="InspectorEditValueTooltip" xml:space="preserve">
+    <value>Diesen Wert bearbeiten</value>
+  </data>
+  <data name="InspectorRevertFieldName" xml:space="preserve">
+    <value>{name} zurücksetzen</value>
+  </data>
+  <data name="InspectorRevertValueTooltip" xml:space="preserve">
+    <value>Diese Bearbeitung zurücksetzen</value>
+  </data>
+  <data name="InvalidValueBoolean" xml:space="preserve">
+    <value>„{value}“ ist weder true noch false.</value>
+  </data>
+  <data name="InvalidValueDate" xml:space="preserve">
+    <value>„{value}“ ist kein Datum wie z. B. 2026-10-08.</value>
+  </data>
+  <data name="InvalidValueDuration" xml:space="preserve">
+    <value>„{value}“ ist keine Dauer wie z. B. 01:30:00.</value>
+  </data>
+  <data name="InvalidValueGuid" xml:space="preserve">
+    <value>„{value}“ ist keine UUID.</value>
+  </data>
+  <data name="InvalidValueInteger" xml:space="preserve">
+    <value>„{value}“ ist keine ganze Zahl.</value>
+  </data>
+  <data name="InvalidValueJson" xml:space="preserve">
+    <value>„{value}“ ist kein gültiges JSON.</value>
+  </data>
+  <data name="InvalidValueNumber" xml:space="preserve">
+    <value>„{value}“ ist keine Zahl.</value>
+  </data>
+  <data name="InvalidValueOther" xml:space="preserve">
+    <value>„{value}“ ist kein Wert, den diese Spalte akzeptiert.</value>
+  </data>
+  <data name="InvalidValueTime" xml:space="preserve">
+    <value>„{value}“ ist keine Uhrzeit wie z. B. 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestamp" xml:space="preserve">
+    <value>„{value}“ ist kein Datum mit Uhrzeit wie z. B. 2026-10-08 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestampWithZone" xml:space="preserve">
+    <value>„{value}“ ist kein Datum mit Uhrzeit und Zeitzone wie z. B. 2026-10-08 14:30:00+02:00.</value>
+  </data>
+  <data name="InvalidValueUnsignedInteger" xml:space="preserve">
+    <value>„{value}“ ist keine ganze Zahl größer oder gleich 0.</value>
+  </data>
+  <data name="JsonExportDuplicateColumn" xml:space="preserve">
+    <value>Der JSON-Export erfordert eindeutige Spaltennamen, aber „{column}“ kommt mehrfach vor. Exportieren Sie stattdessen als CSV.</value>
+  </data>
+  <data name="KillSwitchBlocking" xml:space="preserve">
+    <value>Die Route des Arbeitsbereichs ist ausgefallen, und der Kill-Switch blockiert den Datenverkehr, bis sie wiederhergestellt ist. Verbinden Sie das Netzwerk des Arbeitsbereichs erneut oder deaktivieren Sie den Kill-Switch in den Arbeitsbereichseinstellungen und versuchen Sie es dann erneut.</value>
+  </data>
+  <data name="NextPageName" xml:space="preserve">
+    <value>Nächste Datenbankseite anzeigen</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Nächste Seite</value>
+  </data>
+  <data name="NextStepCheckConnection" xml:space="preserve">
+    <value>Überprüfen Sie die Verbindungseinstellungen und stellen Sie die Verbindung erneut her.</value>
+  </data>
+  <data name="NextStepCheckFilters" xml:space="preserve">
+    <value>Überprüfen Sie die Filter und Sortierung und versuchen Sie es erneut.</value>
+  </data>
+  <data name="NextStepCorrectValues" xml:space="preserve">
+    <value>Ihre Änderungen bleiben erhalten. Korrigieren Sie die Werte und speichern Sie erneut.</value>
+  </data>
+  <data name="NextStepReloadTable" xml:space="preserve">
+    <value>Laden Sie die Tabelle neu, um sie anzuzeigen.</value>
+  </data>
+  <data name="NextStepSaveAgain" xml:space="preserve">
+    <value>Ihre Änderungen bleiben erhalten. Speichern Sie erneut; falls es weiterhin fehlschlägt, stellen Sie die Verbindung neu her.</value>
+  </data>
+  <data name="NextStepTryAgain" xml:space="preserve">
+    <value>Versuchen Sie es erneut; falls es weiterhin fehlschlägt, stellen Sie die Verbindung neu her.</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Keine Verbindung – wählen Sie eine im Verbindungsmenü aus.</value>
+  </data>
+  <data name="ObjectActionsName" xml:space="preserve">
+    <value>Datenbankobjekt-Aktionen</value>
+  </data>
+  <data name="ObjectCount" xml:space="preserve">
+    <value>{count, plural, =0 {Keine Objekte} one {# Objekt} other {# Objekte}}</value>
+  </data>
+  <data name="ObjectFilterName" xml:space="preserve">
+    <value>Datenbankobjekte filtern</value>
+  </data>
+  <data name="ObjectFilterWatermark" xml:space="preserve">
+    <value>Objekte filtern</value>
+  </data>
+  <data name="ObjectKindTable" xml:space="preserve">
+    <value>Tabelle</value>
+  </data>
+  <data name="ObjectKindView" xml:space="preserve">
+    <value>Ansicht</value>
+  </data>
+  <data name="ObjectListSplitterName" xml:space="preserve">
+    <value>Größe der Datenbankobjektliste ändern</value>
+  </data>
+  <data name="ObjectPerspectiveData" xml:space="preserve">
+    <value>Daten</value>
+  </data>
+  <data name="ObjectPerspectiveDataName" xml:space="preserve">
+    <value>Tabellendaten anzeigen</value>
+  </data>
+  <data name="ObjectPerspectiveIndexes" xml:space="preserve">
+    <value>Indizes</value>
+  </data>
+  <data name="ObjectPerspectiveIndexesName" xml:space="preserve">
+    <value>Tabellenindizes anzeigen</value>
+  </data>
+  <data name="ObjectPerspectiveName" xml:space="preserve">
+    <value>Objektansicht</value>
+  </data>
+  <data name="ObjectPerspectiveStructure" xml:space="preserve">
+    <value>Struktur</value>
+  </data>
+  <data name="ObjectPerspectiveStructureName" xml:space="preserve">
+    <value>Tabellenstruktur anzeigen</value>
+  </data>
+  <data name="ObjectPickerName" xml:space="preserve">
+    <value>Datenbankobjekt auswählen</value>
+  </data>
+  <data name="ObjectPickerPlaceholder" xml:space="preserve">
+    <value>Objekte</value>
+  </data>
+  <data name="OpenCellEditor" xml:space="preserve">
+    <value>Zelleneditor öffnen…</value>
+  </data>
+  <data name="OpenCellEditorName" xml:space="preserve">
+    <value>Aktive Datenbankzelle im Zelleneditor öffnen</value>
+  </data>
+  <data name="OpenInNewPanel" xml:space="preserve">
+    <value>In neuem Panel öffnen</value>
+  </data>
+  <data name="OpenInNewPanelName" xml:space="preserve">
+    <value>Dieses Objekt in einem neuen Panel daneben öffnen</value>
+  </data>
+  <data name="OpenInNewTab" xml:space="preserve">
+    <value>In neuem Tab öffnen</value>
+  </data>
+  <data name="OpenInNewTabName" xml:space="preserve">
+    <value>Dieses Objekt in einem neuen Tab öffnen</value>
+  </data>
+  <data name="OpenInViewer" xml:space="preserve">
+    <value>Im Viewer öffnen</value>
+  </data>
+  <data name="OpenInViewerName" xml:space="preserve">
+    <value>Diese Datenbank in einem Datenbank-Tab öffnen</value>
+  </data>
+  <data name="OpenInViewerTooltip" xml:space="preserve">
+    <value>Diese Datenbank in einem vollständigen Viewer-Tab öffnen</value>
+  </data>
+  <data name="OpenObjectName" xml:space="preserve">
+    <value>{name} öffnen</value>
+  </data>
+  <data name="OpenStructure" xml:space="preserve">
+    <value>Struktur öffnen</value>
+  </data>
+  <data name="OpenStructureName" xml:space="preserve">
+    <value>Struktur dieses Objekts öffnen</value>
+  </data>
+  <data name="OracleEmptyText" xml:space="preserve">
+    <value>Oracle speichert leeren Text als NULL. Geben Sie einen Wert für „{column}“ ein oder setzen Sie ihn auf NULL.</value>
+  </data>
+  <data name="OtherCount" xml:space="preserve">
+    <value>{count, plural, one {# weiteres} other {# weitere}}</value>
+  </data>
+  <data name="OverviewSchemaHeader" xml:space="preserve">
+    <value>Schema</value>
+  </data>
+  <data name="PageEmptySummary" xml:space="preserve">
+    <value>Keine Zeilen · {elapsed} ms</value>
+  </data>
+  <data name="PagePosition" xml:space="preserve">
+    <value>Seite {page, number}</value>
+  </data>
+  <data name="PagePositionName" xml:space="preserve">
+    <value>Datenbank-Seitenposition</value>
+  </data>
+  <data name="PagePositionOfTotal" xml:space="preserve">
+    <value>Seite {page, number} von {pages, number}</value>
+  </data>
+  <data name="PageSizeOutOfRange" xml:space="preserve">
+    <value>Die Seitengröße muss zwischen 1 und {max} liegen.</value>
+  </data>
+  <data name="PageSummary" xml:space="preserve">
+    <value>Zeilen {first, number}–{last, number} · {elapsed} ms</value>
+  </data>
+  <data name="PageTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {Erste # Zeile · Seitenumbruch erfordert einen Primärschlüssel · {elapsed} ms} other {Erste # Zeilen · Seitenumbruch erfordert einen Primärschlüssel · {elapsed} ms}}</value>
+  </data>
+  <data name="PanelKindLabel" xml:space="preserve">
+    <value>Datenbank</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Datenbankpanel</value>
+  </data>
+  <data name="PasswordPromptBody" xml:space="preserve">
+    <value>Diese Verbindung ist ohne Passwort gespeichert. Das eingegebene Passwort wird nur für diese Sitzung verwendet.</value>
+  </data>
+  <data name="PasswordPromptCancelName" xml:space="preserve">
+    <value>Passwortabfrage abbrechen</value>
+  </data>
+  <data name="PasswordPromptConnectName" xml:space="preserve">
+    <value>Mit diesem Passwort verbinden</value>
+  </data>
+  <data name="PasswordPromptFallbackName" xml:space="preserve">
+    <value>Datenbank</value>
+  </data>
+  <data name="PasswordPromptFieldName" xml:space="preserve">
+    <value>Datenbankpasswort</value>
+  </data>
+  <data name="PasswordPromptFieldNameFor" xml:space="preserve">
+    <value>Passwort für {name}</value>
+  </data>
+  <data name="PasswordPromptSaveBody" xml:space="preserve">
+    <value>Verwenden Sie dieses Passwort für die aktuelle Sitzung oder speichern Sie es sicher für zukünftige Verbindungen.</value>
+  </data>
+  <data name="PasswordPromptSavePasswordName" xml:space="preserve">
+    <value>Passwort in {store} speichern</value>
+  </data>
+  <data name="PasswordPromptTitle" xml:space="preserve">
+    <value>Datenbankpasswort</value>
+  </data>
+  <data name="PasswordPromptTitleFor" xml:space="preserve">
+    <value>Passwort für {name}</value>
+  </data>
+  <data name="PasteCell" xml:space="preserve">
+    <value>Einsetzen</value>
+  </data>
+  <data name="PasteCellName" xml:space="preserve">
+    <value>Datenbankzellenwert aus der Zwischenablage einsetzen</value>
+  </data>
+  <data name="PasteFailed" xml:space="preserve">
+    <value>Asura konnte nicht aus der Zwischenablage einsetzen. {reason}</value>
+  </data>
+  <data name="PendingChangesBeforeConnectionChange" xml:space="preserve">
+    <value>Speichern oder verwerfen Sie die ausstehenden Zeilenänderungen, bevor Sie die Verbindung ändern.</value>
+  </data>
+  <data name="PendingChangesBeforeDatabaseSwitch" xml:space="preserve">
+    <value>Speichern oder verwerfen Sie die ausstehenden Zeilenänderungen, bevor Sie die Datenbank wechseln.</value>
+  </data>
+  <data name="PendingChangesBeforeDisconnect" xml:space="preserve">
+    <value>Speichern oder verwerfen Sie die ausstehenden Zeilenänderungen, bevor Sie die Verbindung trennen.</value>
+  </data>
+  <data name="PendingChangesBeforeDriverChange" xml:space="preserve">
+    <value>Speichern oder verwerfen Sie die ausstehenden Zeilenänderungen, bevor Sie den Datenbanktreiber ändern.</value>
+  </data>
+  <data name="PendingChangesBeforeLeavingObject" xml:space="preserve">
+    <value>Speichern oder verwerfen Sie die ausstehenden Zeilenänderungen, bevor Sie dieses Objekt verlassen.</value>
+  </data>
+  <data name="PendingChangesBeforeOpeningObject" xml:space="preserve">
+    <value>Speichern oder verwerfen Sie die ausstehenden Zeilenänderungen, bevor Sie ein anderes Objekt öffnen.</value>
+  </data>
+  <data name="PendingChangesBeforeReconnect" xml:space="preserve">
+    <value>Speichern oder verwerfen Sie die ausstehenden Zeilenänderungen, bevor Sie die Verbindung neu herstellen.</value>
+  </data>
+  <data name="PendingChangesBeforeRouteChange" xml:space="preserve">
+    <value>Speichern oder verwerfen Sie die ausstehenden Zeilenänderungen, bevor Sie die Verbindungsroute ändern.</value>
+  </data>
+  <data name="PendingChangesBeforeRunningSql" xml:space="preserve">
+    <value>Speichern oder verwerfen Sie die ausstehenden Zeilenänderungen, bevor Sie SQL ausführen.</value>
+  </data>
+  <data name="PendingChangesFirst" xml:space="preserve">
+    <value>Speichern oder verwerfen Sie zuerst die ausstehenden Zeilenänderungen.</value>
+  </data>
+  <data name="PortOutOfRange" xml:space="preserve">
+    <value>Der Port muss eine Zahl zwischen 1 und 65535 sein.</value>
+  </data>
+  <data name="PreviousPageName" xml:space="preserve">
+    <value>Vorherige Datenbankseite anzeigen</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Vorherige Seite</value>
+  </data>
+  <data name="QueryResultsTitle" xml:space="preserve">
+    <value>Abfrageergebnisse</value>
+  </data>
+  <data name="QuerySummary" xml:space="preserve">
+    <value>{count, plural, =0 {Keine Zeilen · {elapsed} ms} one {# Zeile · {elapsed} ms} other {# Zeilen · {elapsed} ms}}</value>
+  </data>
+  <data name="QueryTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {Erste # Zeile (gekürzt) · {elapsed} ms} other {Erste # Zeilen (gekürzt) · {elapsed} ms}}</value>
+  </data>
+  <data name="QuickFilter" xml:space="preserve">
+    <value>Schnellfilter</value>
+  </data>
+  <data name="QuickFilterContains" xml:space="preserve">
+    <value>{column} enthält {value}</value>
+  </data>
+  <data name="QuickFilterHasPrefix" xml:space="preserve">
+    <value>{column} beginnt mit {value}</value>
+  </data>
+  <data name="QuickFilterHasSuffix" xml:space="preserve">
+    <value>{column} endet mit {value}</value>
+  </data>
+  <data name="QuickFilterItemName" xml:space="preserve">
+    <value>{column} mit {filterOperator} schnellfiltern</value>
+  </data>
+  <data name="QuickFilterName" xml:space="preserve">
+    <value>Aktive Datenbankzelle schnellfiltern</value>
+  </data>
+  <data name="QuickFilterNoValue" xml:space="preserve">
+    <value>{column} enthält keinen gültigen Filterwert.</value>
+  </data>
+  <data name="QuickFilterNotContains" xml:space="preserve">
+    <value>{column} enthält nicht {value}</value>
+  </data>
+  <data name="QuickFilterUnavailable" xml:space="preserve">
+    <value>{filterOperator} ist für {column} nicht verfügbar.</value>
+  </data>
+  <data name="ReadOnlyDisplayOnlyKey" xml:space="preserve">
+    <value>Dieser Primärschlüsselwert kann hier nicht sicher bearbeitet werden. Bearbeiten Sie ihn stattdessen per SQL.</value>
+  </data>
+  <data name="ReadOnlyQueryNotOneTable" xml:space="preserve">
+    <value>Dieses Abfrageergebnis lässt sich nicht eindeutig einer bearbeitbaren Tabelle zuordnen.</value>
+  </data>
+  <data name="ReadOnlyReasonName" xml:space="preserve">
+    <value>Grund für Schreibschutz der Datenbank</value>
+  </data>
+  <data name="ReadOnlyRunPreview" xml:space="preserve">
+    <value>Führen Sie eine Tabellenvorschau aus, um Zeilen zu bearbeiten.</value>
+  </data>
+  <data name="ReadOnlyStatementResult" xml:space="preserve">
+    <value>Dieses Anweisungsergebnis kann kopiert oder exportiert, aber nicht sicher erneut ausgeführt, gefiltert, sortiert oder bearbeitet werden.</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>Erneut verbinden</value>
+  </data>
+  <data name="RecoveryError" xml:space="preserve">
+    <value>Asura konnte die Datenbankverbindung nicht wiederherstellen. Entsperren Sie {store} und versuchen Sie es erneut, oder wählen Sie die Verbindung erneut aus.</value>
+  </data>
+  <data name="RecoveryFailed" xml:space="preserve">
+    <value>Asura konnte diese Datenbankverbindung nicht aus {store} wiederherstellen. Entsperren Sie {store} und versuchen Sie es erneut, oder wählen Sie die Verbindung erneut aus.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Datenbankverbindung</value>
+  </data>
+  <data name="RecoveryRestoring" xml:space="preserve">
+    <value>Datenbankverbindung wird aus {store} wiederhergestellt…</value>
+  </data>
+  <data name="RefreshPageName" xml:space="preserve">
+    <value>Aktuelle Datenbankseite aktualisieren</value>
+  </data>
+  <data name="RemoveFilterConditionName" xml:space="preserve">
+    <value>Diese Filterbedingung entfernen</value>
+  </data>
+  <data name="RemoveFilterConditionTooltip" xml:space="preserve">
+    <value>Diese Bedingung entfernen</value>
+  </data>
+  <data name="RevertChanges" xml:space="preserve">
+    <value>Verwerfen</value>
+  </data>
+  <data name="RevertChangesName" xml:space="preserve">
+    <value>Nicht gespeicherte Datenbankänderungen verwerfen</value>
+  </data>
+  <data name="RevertChangesTooltip" xml:space="preserve">
+    <value>Nicht gespeicherte Änderungen verwerfen</value>
+  </data>
+  <data name="RowCountPlain" xml:space="preserve">
+    <value>{count, plural, one {# Zeile} other {# Zeilen}}</value>
+  </data>
+  <data name="RowsAffectedSummary" xml:space="preserve">
+    <value>{count, plural, one {# Zeile betroffen · {elapsed} ms} other {# Zeilen betroffen · {elapsed} ms}}</value>
+  </data>
+  <data name="RowsContextMenuName" xml:space="preserve">
+    <value>Kontextmenü für Datenbankzeilen</value>
+  </data>
+  <data name="RowsGridName" xml:space="preserve">
+    <value>Datenbankzeilen</value>
+  </data>
+  <data name="RowsPerPageHelp" xml:space="preserve">
+    <value>Geben Sie einen Wert von 1 bis 5000 ein und drücken Sie die Eingabetaste</value>
+  </data>
+  <data name="RowsPerPageLabel" xml:space="preserve">
+    <value>Zeilen pro Seite:</value>
+  </data>
+  <data name="RowsPerPageName" xml:space="preserve">
+    <value>Zeilenlimit pro Datenbankseite</value>
+  </data>
+  <data name="RowsPerPageTooltip" xml:space="preserve">
+    <value>Zeilen pro Seite, von 1 bis 5000</value>
+  </data>
+  <data name="RunSqlName" xml:space="preserve">
+    <value>SQL-Anweisung ausführen</value>
+  </data>
+  <data name="SaveChangesName" xml:space="preserve">
+    <value>Datenbankänderungen speichern</value>
+  </data>
+  <data name="SaveChangesTooltip" xml:space="preserve">
+    <value>Änderungen speichern</value>
+  </data>
+  <data name="SaveConflict" xml:space="preserve">
+    <value>Die Zeile wurde in der Datenbank geändert. Laden Sie sie neu, bevor Sie erneut speichern.</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura konnte die Verbindung nicht in {store} speichern. Die zuvor gespeicherte Verbindung bleibt unverändert.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura konnte die Verbindung nicht in {store} speichern. Die zuvor gespeicherte Verbindung bleibt unverändert. Möglicherweise müssen Sie nicht verwendete Wiederherstellungs-Zugangsdaten unter „Sicherheit &amp; Geheimnisse“ entfernen.</value>
+  </data>
+  <data name="SaveDiagramDialogTitle" xml:space="preserve">
+    <value>ER-Diagramm speichern</value>
+  </data>
+  <data name="SavedChanges" xml:space="preserve">
+    <value>{count, plural, one {# Änderung gespeichert} other {# Änderungen gespeichert}}</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Verbindung auswählen</value>
+  </data>
+  <data name="SelectedFileTooLarge" xml:space="preserve">
+    <value>Die ausgewählte Datei ist größer als 16 MiB.</value>
+  </data>
+  <data name="SelectedRowTitle" xml:space="preserve">
+    <value>Zeile {row, number}</value>
+  </data>
+  <data name="SelectedRowsTitle" xml:space="preserve">
+    <value>Zeile {row, number} · {count, number} ausgewählt</value>
+  </data>
+  <data name="ServerReasonLine" xml:space="preserve">
+    <value>Zeile {line}</value>
+  </data>
+  <data name="ServerReasonPosition" xml:space="preserve">
+    <value>Position {position}</value>
+  </data>
+  <data name="SetCellDefaultName" xml:space="preserve">
+    <value>Aktive Datenbankzelle über das Kontextmenü auf DEFAULT setzen</value>
+  </data>
+  <data name="SetCellEmpty" xml:space="preserve">
+    <value>Leer</value>
+  </data>
+  <data name="SetCellEmptyName" xml:space="preserve">
+    <value>Aktive Datenbankzelle auf leeren Text setzen</value>
+  </data>
+  <data name="SetCellFromFile" xml:space="preserve">
+    <value>Datei auswählen…</value>
+  </data>
+  <data name="SetCellFromFileName" xml:space="preserve">
+    <value>Aktive Datenbankzelle aus einer Datei festlegen</value>
+  </data>
+  <data name="SetCellNullName" xml:space="preserve">
+    <value>Aktive Datenbankzelle über das Kontextmenü auf NULL setzen</value>
+  </data>
+  <data name="SetCellValue" xml:space="preserve">
+    <value>Wert festlegen</value>
+  </data>
+  <data name="SetCellValueName" xml:space="preserve">
+    <value>Wert der aktiven Datenbankzelle festlegen</value>
+  </data>
+  <data name="SettingsConnectionGone" xml:space="preserve">
+    <value>Diese Datenbankverbindung existiert nicht mehr.</value>
+  </data>
+  <data name="SettingsConnectionNameRequired" xml:space="preserve">
+    <value>Eine gespeicherte Datenbankverbindung benötigt einen Namen.</value>
+  </data>
+  <data name="SettingsDraftAlreadySaved" xml:space="preserve">
+    <value>Dieser Datenbankentwurf wurde bereits gespeichert. Öffnen Sie ihn vor dem Bearbeiten erneut.</value>
+  </data>
+  <data name="SettingsEnterPasswordFirst" xml:space="preserve">
+    <value>Geben Sie ein Passwort ein, bevor Sie es speichern.</value>
+  </data>
+  <data name="SettingsUnusedPasswordNotRemoved" xml:space="preserve">
+    <value>Asura konnte ein nicht mehr verwendetes Datenbankpasswort nicht aus {store} entfernen. Löschen Sie es unter Einstellungen › Sicherheit &amp; Geheimnisse.</value>
+  </data>
+  <data name="ShowObjectsTooltip" xml:space="preserve">
+    <value>Datenbankobjekte anzeigen</value>
+  </data>
+  <data name="ShowOverviewName" xml:space="preserve">
+    <value>Datenbankübersicht anzeigen</value>
+  </data>
+  <data name="SingleRowOnly" xml:space="preserve">
+    <value>Wählen Sie eine einzelne Zeile aus, um diese Funktion zu nutzen.</value>
+  </data>
+  <data name="SortHeaderHelp" xml:space="preserve">
+    <value>{state, select, ascending {{type}; aufsteigend} descending {{type}; absteigend} other {{type}; nicht sortiert}}</value>
+  </data>
+  <data name="SortHeaderName" xml:space="preserve">
+    <value>{state, select, ascending {Datenbankspalte {column} sortieren, aufsteigend} descending {Datenbankspalte {column} sortieren, absteigend} other {Datenbankspalte {column} sortieren, nicht sortiert}}</value>
+  </data>
+  <data name="SpreadsheetRiskName" xml:space="preserve">
+    <value>Risiko durch Tabellenkalkulationsformeln</value>
+  </data>
+  <data name="SpreadsheetRiskNotice" xml:space="preserve">
+    <value>Diese Daten enthalten formelähnliche Zellen oder Überschriften. Tabellenkalkulationsprogramme könnten diese beim Einfügen oder Importieren ausführen. Die Werte sind unverändert; prüfen Sie sie, bevor Sie sie in einer Tabellenkalkulation öffnen.</value>
+  </data>
+  <data name="SqlCompletionUnavailable" xml:space="preserve">
+    <value>SQL-Vervollständigung ist nicht verfügbar.</value>
+  </data>
+  <data name="SqlCoverageNoFunctions" xml:space="preserve">
+    <value>Metadaten zu Serverfunktionen sind nicht verfügbar; nicht verifizierte integrierte Funktionen werden ausgelassen.</value>
+  </data>
+  <data name="SqlCoverageNoIntrinsics" xml:space="preserve">
+    <value>Metadaten zu intrinsischen Operatoren sind nicht verfügbar; nicht verifizierte einfache integrierte Elemente werden ausgelassen.</value>
+  </data>
+  <data name="SqlCoveragePartial" xml:space="preserve">
+    <value>Metadaten zu Serverfunktionen sind unvollständig; nicht verifizierte integrierte Funktionen werden ausgelassen.</value>
+  </data>
+  <data name="SqlCoverageUserRoutinesOnly" xml:space="preserve">
+    <value>Die Server-Metadaten decken nur benutzerdefinierte Routinen ab; nicht verifizierte integrierte Funktionen werden ausgelassen.</value>
+  </data>
+  <data name="SqlEditorName" xml:space="preserve">
+    <value>SQL-Anweisung</value>
+  </data>
+  <data name="SqlErrorCount" xml:space="preserve">
+    <value>{count, plural, one {# Fehler} other {# Fehler}}</value>
+  </data>
+  <data name="SqlLanguageAvailable" xml:space="preserve">
+    <value>SQL-Vervollständigung und -Validierung sind verfügbar.</value>
+  </data>
+  <data name="SqlLanguageConnectFirst" xml:space="preserve">
+    <value>Stellen Sie eine Verbindung zu einer Datenbank her, um SQL-Vervollständigung und -Validierung zu aktivieren.</value>
+  </data>
+  <data name="SqlLanguageFailed" xml:space="preserve">
+    <value>SQL-Vervollständigung und -Validierung sind für diese Verbindung nicht verfügbar. Stellen Sie die Verbindung erneut her, um es noch einmal zu versuchen.</value>
+  </data>
+  <data name="SqlLanguageKnows" xml:space="preserve">
+    <value>SQL-Vervollständigung und -Validierung kennen {objects, plural, one {# Datenbankobjekt} other {# Datenbankobjekte}} und {routines, plural, one {# Serverroutine} other {# Serverroutinen}}. {coverage}</value>
+  </data>
+  <data name="SqlLanguageKnowsPartial" xml:space="preserve">
+    <value>SQL-Vervollständigung und -Validierung kennen {objects, plural, one {# Datenbankobjekt} other {# Datenbankobjekte}} und {routines, plural, one {# Serverroutine} other {# Serverroutinen}} aus einem eingeschränkten Katalog. {limitation} {coverage}</value>
+  </data>
+  <data name="SqlLanguageLoading" xml:space="preserve">
+    <value>Datenbankkatalog für die SQL-Vervollständigung wird geladen…</value>
+  </data>
+  <data name="SqlLanguageNotInVersion" xml:space="preserve">
+    <value>SQL-Vervollständigung und -Validierung sind in dieser Version von Asura nicht verfügbar.</value>
+  </data>
+  <data name="SqlLanguageNotInstalled" xml:space="preserve">
+    <value>SQL-Vervollständigung und -Validierung sind in dieser Installation von Asura nicht enthalten.</value>
+  </data>
+  <data name="SqlLanguageUnavailable" xml:space="preserve">
+    <value>SQL-Vervollständigung und -Validierung sind nicht verfügbar.</value>
+  </data>
+  <data name="SqlLanguageWorkerRefused" xml:space="preserve">
+    <value>SQL-Vervollständigung und -Validierung sind für diese Verbindung nicht verfügbar.</value>
+  </data>
+  <data name="SqlLanguageWorkerStartFailed" xml:space="preserve">
+    <value>SQL-Vervollständigung und -Validierung konnten nicht gestartet werden. Asura versucht es in Kürze erneut.</value>
+  </data>
+  <data name="SqlLanguageWorkerStopped" xml:space="preserve">
+    <value>SQL-Vervollständigung und -Validierung wurden unerwartet beendet. Asura startet sie in Kürze neu.</value>
+  </data>
+  <data name="SqlLanguageWorkerTimedOut" xml:space="preserve">
+    <value>SQL-Vervollständigung und -Validierung haben nicht rechtzeitig geantwortet. Asura versucht es in Kürze erneut.</value>
+  </data>
+  <data name="SqlNoteCount" xml:space="preserve">
+    <value>{count, plural, one {# Hinweis} other {# Hinweise}}</value>
+  </data>
+  <data name="SqlWarningCount" xml:space="preserve">
+    <value>{count, plural, one {# Warnung} other {# Warnungen}}</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Datenbankstatus</value>
+  </data>
+  <data name="StatusConnectedObjects" xml:space="preserve">
+    <value>{count, plural, one {Verbunden · # Objekt} other {Verbunden · # Objekte}}</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Nicht verbunden</value>
+  </data>
+  <data name="StatusWorking" xml:space="preserve">
+    <value>Wird ausgeführt…</value>
+  </data>
+  <data name="StructureColumnHeader" xml:space="preserve">
+    <value>Spalte</value>
+  </data>
+  <data name="StructureDefaultHeader" xml:space="preserve">
+    <value>Standardwert</value>
+  </data>
+  <data name="StructureFlagsHeader" xml:space="preserve">
+    <value>Flags</value>
+  </data>
+  <data name="StructureGridName" xml:space="preserve">
+    <value>Struktur des Datenbankobjekts</value>
+  </data>
+  <data name="StructureKeyHeader" xml:space="preserve">
+    <value>Schlüssel</value>
+  </data>
+  <data name="StructureNullableHeader" xml:space="preserve">
+    <value>NULL zulässig</value>
+  </data>
+  <data name="TestCantOpenTunnel" xml:space="preserve">
+    <value>Asura kann den SSH-Tunnel für diesen Test nicht öffnen. Prüfen Sie die Tunneleinstellungen und testen Sie dann erneut.</value>
+  </data>
+  <data name="TestCantTestSettings" xml:space="preserve">
+    <value>Asura kann die Verbindung mit diesen Einstellungen nicht testen. Prüfen Sie jeden Wert und testen Sie dann erneut.</value>
+  </data>
+  <data name="TestConnectFailed" xml:space="preserve">
+    <value>Asura konnte keine Verbindung zur Datenbank herstellen. Prüfen Sie die Verbindungseinstellungen und testen Sie dann erneut.</value>
+  </data>
+  <data name="TestConnected" xml:space="preserve">
+    <value>Verbunden</value>
+  </data>
+  <data name="TestFactNoTls" xml:space="preserve">
+    <value>kein TLS</value>
+  </data>
+  <data name="TestFactViaSsh" xml:space="preserve">
+    <value>über SSH ({name})</value>
+  </data>
+  <data name="TestFileUnavailable" xml:space="preserve">
+    <value>Asura konnte die Datenbankdatei nicht öffnen. Prüfen Sie Pfad und Berechtigungen und testen Sie dann erneut.</value>
+  </data>
+  <data name="TestHostKeyNotTrusted" xml:space="preserve">
+    <value>Hostschlüssel nicht vertrauenswürdig</value>
+  </data>
+  <data name="TestHostKeyUnavailable" xml:space="preserve">
+    <value>Hostschlüssel nicht verfügbar</value>
+  </data>
+  <data name="TestNotTested" xml:space="preserve">
+    <value>Nicht getestet</value>
+  </data>
+  <data name="TestOpening" xml:space="preserve">
+    <value>Verbindung wird geöffnet und Serverdetails werden gelesen…</value>
+  </data>
+  <data name="TestRefused" xml:space="preserve">
+    <value>Der Server hat die Verbindung abgelehnt. Prüfen Sie Benutzername, Passwort und Datenbank und testen Sie dann erneut.</value>
+  </data>
+  <data name="TestReviewHostKey" xml:space="preserve">
+    <value>SSH-Hostschlüssel prüfen</value>
+  </data>
+  <data name="TestSaveWithoutTesting" xml:space="preserve">
+    <value>Sie können auch ohne Test speichern.</value>
+  </data>
+  <data name="TestSecureConnection" xml:space="preserve">
+    <value>Asura konnte keine sichere Verbindung aufbauen. Prüfen Sie die TLS-Einstellungen des Servers und testen Sie dann erneut.</value>
+  </data>
+  <data name="TestServerTimedOut" xml:space="preserve">
+    <value>Der Server hat nicht rechtzeitig geantwortet. Prüfen Sie Host und Port und testen Sie dann erneut.</value>
+  </data>
+  <data name="TestServerUnreachable" xml:space="preserve">
+    <value>Asura konnte den Server nicht erreichen. Prüfen Sie Host und Port, stellen Sie sicher, dass der Server läuft, und testen Sie dann erneut.</value>
+  </data>
+  <data name="TestTesting" xml:space="preserve">
+    <value>Verbindung wird getestet</value>
+  </data>
+  <data name="TestUnavailable" xml:space="preserve">
+    <value>Test nicht verfügbar</value>
+  </data>
+  <data name="TestValidating" xml:space="preserve">
+    <value>Verbindungsparameter werden überprüft…</value>
+  </data>
+  <data name="TestVerifyFingerprint" xml:space="preserve">
+    <value>Überprüfen Sie den Fingerabdruck vor dem Verbinden über einen vertrauenswürdigen Kanal.</value>
+  </data>
+  <data name="TotalRowsName" xml:space="preserve">
+    <value>Gesamtzahl passender Datenbankzeilen</value>
+  </data>
+  <data name="TunnelConnectionGone" xml:space="preserve">
+    <value>Die für den Tunnel ausgewählte SSH-Verbindung existiert nicht mehr. Wählen Sie eine andere aus und testen Sie dann erneut.</value>
+  </data>
+  <data name="TunnelCustom" xml:space="preserve">
+    <value>Benutzerdefiniert — nur für diese Verbindung</value>
+  </data>
+  <data name="TunnelHostRequired" xml:space="preserve">
+    <value>Der SSH-Tunnel benötigt einen Host.</value>
+  </data>
+  <data name="TunnelMissing" xml:space="preserve">
+    <value>Fehlt · {id}</value>
+  </data>
+  <data name="TunnelNoStoredPassword" xml:space="preserve">
+    <value>Für den SSH-Tunnel ist kein Passwort zum Testen gespeichert. Geben Sie das Passwort ein, speichern Sie die Verbindung und testen Sie sie dann.</value>
+  </data>
+  <data name="TunnelNone" xml:space="preserve">
+    <value>Kein Tunnel</value>
+  </data>
+  <data name="TunnelPasswordRequired" xml:space="preserve">
+    <value>Geben Sie ein Passwort für den SSH-Tunnel ein oder stellen Sie ihn auf den SSH-Agent um.</value>
+  </data>
+  <data name="TunnelPasswordSavedOnSave" xml:space="preserve">
+    <value>Das Tunnelpasswort wird beim Speichern in {store} abgelegt. Speichern Sie die Verbindung und testen Sie sie dann.</value>
+  </data>
+  <data name="TunnelPortOutOfRange" xml:space="preserve">
+    <value>Der Tunnelport muss eine Zahl zwischen 1 und 65535 sein.</value>
+  </data>
+  <data name="UnsupportedParameter" xml:space="preserve">
+    <value>{engine} kann den Parameter {list} der Verbindungs-URL nicht verwenden. Entfernen Sie ihn aus der URL oder geben Sie die Verbindung stattdessen als keyword=value-Paare an.</value>
+  </data>
+  <data name="UnsupportedParameterUnnamed" xml:space="preserve">
+    <value>{engine} kann einen der Parameter der Verbindungs-URL nicht verwenden. Geben Sie die Verbindung stattdessen als keyword=value-Paare an.</value>
+  </data>
+  <data name="UnsupportedParameters" xml:space="preserve">
+    <value>{engine} kann die Parameter {list} der Verbindungs-URL nicht verwenden. Entfernen Sie sie aus der URL oder geben Sie die Verbindung stattdessen als keyword=value-Paare an.</value>
+  </data>
+  <data name="UnsupportedParametersAndOthers" xml:space="preserve">
+    <value>{engine} kann einige Parameter der Verbindungs-URL ({list} und weitere) nicht verwenden. Entfernen Sie sie aus der URL oder geben Sie die Verbindung stattdessen als keyword=value-Paare an.</value>
+  </data>
+  <data name="ValueBinaryTooLarge" xml:space="preserve">
+    <value>Der Binärwert überschreitet die Größenbeschränkung von {limit} Byte.</value>
+  </data>
+  <data name="ValueBinaryTooLargeSized" xml:space="preserve">
+    <value>Der Binärwert überschreitet die Größenbeschränkung von {limit} Byte ({size} Byte).</value>
+  </data>
+  <data name="ValueTooLargeForEditor" xml:space="preserve">
+    <value>Es ist nicht genügend Arbeitsspeicher vorhanden, um diesen vollständigen Wert im Texteditor zu öffnen. Exportieren Sie den vollständigen Wert in eine Datei oder geben Sie Arbeitsspeicher frei und versuchen Sie es erneut.</value>
+  </data>
+</root>

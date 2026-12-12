@@ -1,0 +1,2286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddAnyConnectPasswordTitle" xml:space="preserve">
+    <value>Adaugă parolă AnyConnect</value>
+  </data>
+  <data name="AddClientCertificateTitle" xml:space="preserve">
+    <value>Adaugă certificat de client</value>
+  </data>
+  <data name="AddCredentialTitle" xml:space="preserve">
+    <value>Adaugă acreditare</value>
+  </data>
+  <data name="AddCredentialToRouteButton" xml:space="preserve">
+    <value>Adaugă la rută</value>
+  </data>
+  <data name="AddCredentialToRouteButtonName" xml:space="preserve">
+    <value>Adaugă acreditarea la rută</value>
+  </data>
+  <data name="AddEllipsis" xml:space="preserve">
+    <value>Adaugă…</value>
+  </data>
+  <data name="AddNewCredentialName" xml:space="preserve">
+    <value>Adaugă o intrare nouă: {label}</value>
+  </data>
+  <data name="AddOpenVpnPasswordTitle" xml:space="preserve">
+    <value>Adaugă parolă OpenVPN</value>
+  </data>
+  <data name="AddOpenVpnProfileTitle" xml:space="preserve">
+    <value>Adaugă profil OpenVPN</value>
+  </data>
+  <data name="AddPrivateKeyTitle" xml:space="preserve">
+    <value>Adaugă cheie privată</value>
+  </data>
+  <data name="AddProxyPasswordTitle" xml:space="preserve">
+    <value>Adaugă parolă proxy</value>
+  </data>
+  <data name="AddTailscaleAuthKeyTitle" xml:space="preserve">
+    <value>Adaugă cheie de autentificare Tailscale</value>
+  </data>
+  <data name="AddWireGuardConfigurationTitle" xml:space="preserve">
+    <value>Adaugă configurație WireGuard</value>
+  </data>
+  <data name="AiProviderUnauthenticated" xml:space="preserve">
+    <value>Acest furnizor este configurat pentru acces local fără autentificare.</value>
+  </data>
+  <data name="AllowUnencryptedHttpCheckBox" xml:space="preserve">
+    <value>Permite HTTP necriptat</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupFieldName" xml:space="preserve">
+    <value>Grup de autentificare AnyConnect</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupHint" xml:space="preserve">
+    <value>Grup opțional pentru gateway.</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupLabel" xml:space="preserve">
+    <value>Grup de autentificare</value>
+  </data>
+  <data name="AnyConnectClientCertificateLabel" xml:space="preserve">
+    <value>Certificat de client</value>
+  </data>
+  <data name="AnyConnectGatewayFieldName" xml:space="preserve">
+    <value>Gateway AnyConnect</value>
+  </data>
+  <data name="AnyConnectGatewayHint" xml:space="preserve">
+    <value>URL HTTPS absolut.</value>
+  </data>
+  <data name="AnyConnectGatewayLabel" xml:space="preserve">
+    <value>Gateway</value>
+  </data>
+  <data name="AnyConnectUsernameFieldName" xml:space="preserve">
+    <value>Nume de utilizator AnyConnect</value>
+  </data>
+  <data name="AuthenticationLabel" xml:space="preserve">
+    <value>Autentificare</value>
+  </data>
+  <data name="CancelCredentialDraftButtonName" xml:space="preserve">
+    <value>Anulează adăugarea unei acreditări</value>
+  </data>
+  <data name="CancelTestBeforeAddingRoute" xml:space="preserve">
+    <value>Anulează testul înainte de a adăuga o altă rută.</value>
+  </data>
+  <data name="CancelTestBeforeChangingCredentials" xml:space="preserve">
+    <value>Anulează testul înainte de a schimba acreditările.</value>
+  </data>
+  <data name="CancelTestBeforeDeletingRoute" xml:space="preserve">
+    <value>Anulează testul înainte de a șterge o rută.</value>
+  </data>
+  <data name="CancelTestBeforeEditingRoute" xml:space="preserve">
+    <value>Anulează testul înainte de a edita o altă rută.</value>
+  </data>
+  <data name="CancelTestBeforeSavingRoute" xml:space="preserve">
+    <value>Anulează testul înainte de a salva ruta.</value>
+  </data>
+  <data name="CancelTestButton" xml:space="preserve">
+    <value>Anulează testul</value>
+  </data>
+  <data name="CatalogConnectsThroughOwned" xml:space="preserve">
+    <value>Aceasta se conectează prin „{connection}”, pe care doar spațiul de lucru „{workspace}” o poate folosi. Mută mai întâi „{connection}” sau alege altă conexiune.</value>
+  </data>
+  <data name="CatalogNetworkRouteMissing" xml:space="preserve">
+    <value>Setările de rețea folosesc o rută care nu mai există. Alege altă rută.</value>
+  </data>
+  <data name="CatalogNetworkSettingsDamaged" xml:space="preserve">
+    <value>Setările de rețea ale Asura sunt deteriorate și nu pot fi citite.</value>
+  </data>
+  <data name="CatalogNetworkSettingsUndeletable" xml:space="preserve">
+    <value>Setările de rețea ale Asura există întotdeauna și nu pot fi șterse.</value>
+  </data>
+  <data name="CatalogOnlyConnectionsAndRoutes" xml:space="preserve">
+    <value>Doar conexiunile și rutele pot aparține unui spațiu de lucru.</value>
+  </data>
+  <data name="CatalogRouteInUse" xml:space="preserve">
+    <value>Ruta implicită sau setările de rețea ale unui spațiu de lucru folosesc această rută, deci nu poate fi ștearsă.</value>
+  </data>
+  <data name="CatalogRouteOfferedElsewhere" xml:space="preserve">
+    <value>Spațiul de lucru „{workspace}” oferă ruta „{route}”. Deselecteaz-o mai întâi în setările de rețea ale acelui spațiu de lucru.</value>
+  </data>
+  <data name="CatalogRouteOwnedElsewhere" xml:space="preserve">
+    <value>Doar spațiul de lucru „{workspace}” poate folosi ruta „{route}”. Alege altă rută sau partajează „{route}” cu toate spațiile de lucru.</value>
+  </data>
+  <data name="CatalogTunnelMissing" xml:space="preserve">
+    <value>Conexiunea de tunel nu mai există. Alege altă conexiune.</value>
+  </data>
+  <data name="CheckingSecretStore" xml:space="preserve">
+    <value>Se verifică {store}…</value>
+  </data>
+  <data name="CheckingStoredCredentialOption" xml:space="preserve">
+    <value>Se verifică acreditarea stocată…</value>
+  </data>
+  <data name="ChooseCredentialOption" xml:space="preserve">
+    <value>Alege o acreditare</value>
+  </data>
+  <data name="ChooseDatabaseFileButtonName" xml:space="preserve">
+    <value>Alege un fișier de bază de date</value>
+  </data>
+  <data name="ChooseDatabaseFilePickerTitle" xml:space="preserve">
+    <value>Alege baza de date {driver}</value>
+  </data>
+  <data name="ChooseExistingAiProviderForCredential" xml:space="preserve">
+    <value>Alege un profil existent de furnizor AI pentru această acreditare.</value>
+  </data>
+  <data name="ChooseExistingConnectionForCredential" xml:space="preserve">
+    <value>Alege o conexiune existentă pentru această acreditare.</value>
+  </data>
+  <data name="ChooseExistingFileProviderForCredential" xml:space="preserve">
+    <value>Alege un profil existent de furnizor de fișiere pentru această acreditare.</value>
+  </data>
+  <data name="ChooseKubeconfigFilePickerTitle" xml:space="preserve">
+    <value>Alege fișierul kubeconfig</value>
+  </data>
+  <data name="ChooseRepositoryPickerTitle" xml:space="preserve">
+    <value>Alege depozitul</value>
+  </data>
+  <data name="ChooseRouteOrDirect" xml:space="preserve">
+    <value>Alege o rută sau alege Direct.</value>
+  </data>
+  <data name="ChooseShellPickerTitle" xml:space="preserve">
+    <value>Alege shell-ul</value>
+  </data>
+  <data name="ChooseWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Alege directorul de lucru</value>
+  </data>
+  <data name="CloseFolderBrowserButtonName" xml:space="preserve">
+    <value>Închide navigatorul de dosare</value>
+  </data>
+  <data name="ConfigurationValidatedStatus" xml:space="preserve">
+    <value>Configurație validată</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstDetail" xml:space="preserve">
+    <value>Niciun spațiu de lucru nu este conectat printr-o rută cu aceste setări. Salvează ruta și conectează-te dintr-un spațiu de lucru pentru a te autentifica, apoi testează aici. Testarea nu va crea un alt dispozitiv Tailscale.</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstStatus" xml:space="preserve">
+    <value>Conectează-te mai întâi într-un spațiu de lucru</value>
+  </data>
+  <data name="ConnectWorkspaceRouteName" xml:space="preserve">
+    <value>Conectează ruta spațiului de lucru</value>
+  </data>
+  <data name="ConnectionActionsName" xml:space="preserve">
+    <value>Acțiuni pentru {name}</value>
+  </data>
+  <data name="ConnectionActionsTooltip" xml:space="preserve">
+    <value>Acțiuni pentru conexiune</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePassword" xml:space="preserve">
+    <value>Parolă</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePrivateKey" xml:space="preserve">
+    <value>Cheie privată</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>Agent SSH</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSystemConfiguration" xml:space="preserve">
+    <value>Configurația sistemului</value>
+  </data>
+  <data name="ConnectionCredentialPickerName" xml:space="preserve">
+    <value>Acreditare pentru conexiune</value>
+  </data>
+  <data name="ConnectionCredentialStorageHint" xml:space="preserve">
+    <value>Acreditările salvate rămân în {store} dacă anulezi conexiunea. Gestionează-le în Setări › Securitate și secrete sau în setările spațiului de lucru atunci când conexiunea aparține unuia.</value>
+  </data>
+  <data name="ConnectionEditorSubtitle" xml:space="preserve">
+    <value>Configurează conexiunea și acreditările acesteia.</value>
+  </data>
+  <data name="ConnectionErrorAdapterUnavailable" xml:space="preserve">
+    <value>Asura nu poate deschide acest tip de conexiune. Alege un alt tip de conexiune.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationFailed" xml:space="preserve">
+    <value>Serverul nu a acceptat numele de utilizator, parola sau cheia.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationRequired" xml:space="preserve">
+    <value>Această conexiune necesită autentificare.</value>
+  </data>
+  <data name="ConnectionErrorCancelled" xml:space="preserve">
+    <value>Conexiunea a fost anulată.</value>
+  </data>
+  <data name="ConnectionErrorContainerNotFound" xml:space="preserve">
+    <value>Containerul ales nu există sau nu rulează.</value>
+  </data>
+  <data name="ConnectionErrorDistributionNotFound" xml:space="preserve">
+    <value>Distribuția WSL aleasă nu este instalată.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyChanged" xml:space="preserve">
+    <value>Cheia de gazdă a serverului s-a schimbat de la ultima conexiune.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyReviewExpired" xml:space="preserve">
+    <value>Verificarea cheii de gazdă a expirat.</value>
+  </data>
+  <data name="ConnectionErrorInvalidProfile" xml:space="preserve">
+    <value>Unele setări ale acestei conexiuni sunt incomplete sau invalide.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerMissing" xml:space="preserve">
+    <value>Conexiunea SSH a fost realizată, dar continuitatea terminalului necesită tmux sau GNU Screen pe gazda la distanță.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerSessionMissing" xml:space="preserve">
+    <value>Conexiunea SSH a fost realizată, dar Asura nu a găsit sesiunea salvată tmux sau GNU Screen. Este posibil să se fi încheiat sau ca serverul să fi repornit.</value>
+  </data>
+  <data name="ConnectionErrorOffline" xml:space="preserve">
+    <value>Asura nu a putut contacta serverul. Este posibil să fie offline sau adresa să fie greșită.</value>
+  </data>
+  <data name="ConnectionErrorPermissionDenied" xml:space="preserve">
+    <value>Asura nu are permisiunea de a deschide această conexiune.</value>
+  </data>
+  <data name="ConnectionErrorProcessFailed" xml:space="preserve">
+    <value>Conexiunea s-a oprit neașteptat.</value>
+  </data>
+  <data name="ConnectionErrorRuntimeMissing" xml:space="preserve">
+    <value>Un program necesar acestei conexiuni nu este instalat sau nu poate rula.</value>
+  </data>
+  <data name="ConnectionErrorSecretAccessDenied" xml:space="preserve">
+    <value>{store} nu i-a permis aplicației Asura să citească o parolă sau o cheie necesară acestei conexiuni.</value>
+  </data>
+  <data name="ConnectionErrorSecretInvalid" xml:space="preserve">
+    <value>O parolă sau o cheie necesară acestei conexiuni este deteriorată sau are un format greșit.</value>
+  </data>
+  <data name="ConnectionErrorSecretNotFound" xml:space="preserve">
+    <value>Lipsește o parolă sau o cheie necesară acestei conexiuni.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreFailure" xml:space="preserve">
+    <value>{store} nu a putut finaliza solicitarea.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreUnavailable" xml:space="preserve">
+    <value>Asura nu a putut accesa {store}.</value>
+  </data>
+  <data name="ConnectionErrorTimeout" xml:space="preserve">
+    <value>Serverul nu a răspuns la timp.</value>
+  </data>
+  <data name="ConnectionErrorUnknownHostKey" xml:space="preserve">
+    <value>Asura nu recunoaște încă cheia de gazdă a serverului.</value>
+  </data>
+  <data name="ConnectionErrorUnsupportedPlatform" xml:space="preserve">
+    <value>Acest tip de conexiune nu este disponibil pe acest computer. Alege un alt tip de conexiune.</value>
+  </data>
+  <data name="ConnectionFamilyDatabase" xml:space="preserve">
+    <value>Bază de date</value>
+  </data>
+  <data name="ConnectionFamilyFiles" xml:space="preserve">
+    <value>Fișiere</value>
+  </data>
+  <data name="ConnectionFamilyTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="ConnectionNameFieldName" xml:space="preserve">
+    <value>Numele conexiunii</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Numele conexiunii este obligatoriu.</value>
+  </data>
+  <data name="ConnectionNoLongerExists" xml:space="preserve">
+    <value>Acea conexiune nu mai există.</value>
+  </data>
+  <data name="ConnectionProgressAuthenticating" xml:space="preserve">
+    <value>Se autentifică cu endpointul.</value>
+  </data>
+  <data name="ConnectionProgressBuildingPlan" xml:space="preserve">
+    <value>Se pregătește conexiunea.</value>
+  </data>
+  <data name="ConnectionProgressCompleted" xml:space="preserve">
+    <value>Conectat.</value>
+  </data>
+  <data name="ConnectionProgressDetectingRuntime" xml:space="preserve">
+    <value>Se detectează mediul de execuție al conexiunii.</value>
+  </data>
+  <data name="ConnectionProgressInspectingHostKey" xml:space="preserve">
+    <value>Se inspectează cheia de gazdă SSH la distanță.</value>
+  </data>
+  <data name="ConnectionProgressProbing" xml:space="preserve">
+    <value>Se testează endpointul conexiunii.</value>
+  </data>
+  <data name="ConnectionProgressReconnecting" xml:space="preserve">
+    <value>Se reconectează la endpoint.</value>
+  </data>
+  <data name="ConnectionProgressResolvingCredentials" xml:space="preserve">
+    <value>Se obțin acreditările.</value>
+  </data>
+  <data name="ConnectionProgressValidating" xml:space="preserve">
+    <value>Se validează profilul conexiunii.</value>
+  </data>
+  <data name="ConnectionSaveRefusedFallback" xml:space="preserve">
+    <value>Asura nu poate salva conexiunea cu aceste setări. Verifică fiecare valoare, apoi încearcă din nou.</value>
+  </data>
+  <data name="ConnectionSucceededStatus" xml:space="preserve">
+    <value>Conexiune reușită</value>
+  </data>
+  <data name="ConnectionTestCanceledDetail" xml:space="preserve">
+    <value>Testul de conexiune a fost anulat.</value>
+  </data>
+  <data name="ConnectionTestCouldNotFinish" xml:space="preserve">
+    <value>Asura nu a putut finaliza testarea conexiunii. Încearcă din nou.</value>
+  </data>
+  <data name="ConnectionTestCredentialsAvailable" xml:space="preserve">
+    <value>Toate acreditările necesare sunt disponibile pentru această conexiune.</value>
+  </data>
+  <data name="ConnectionTestHostKeyCheckOff" xml:space="preserve">
+    <value>Verificarea cheii de gazdă este dezactivată explicit pentru acest profil.</value>
+  </data>
+  <data name="ConnectionTestHostKeyTrusted" xml:space="preserve">
+    <value>Cheia de gazdă SSH de încredere este fixată și impusă pentru această conexiune.</value>
+  </data>
+  <data name="ConnectionTestNoCredentialNeeded" xml:space="preserve">
+    <value>Acest profil nu necesită o acreditare stocată.</value>
+  </data>
+  <data name="ConnectionTestNotTestedDetail" xml:space="preserve">
+    <value>Poți salva fără a testa.</value>
+  </data>
+  <data name="ConnectionTestProfileValid" xml:space="preserve">
+    <value>Profilul conexiunii este valid.</value>
+  </data>
+  <data name="ConnectionTestRefusedFallback" xml:space="preserve">
+    <value>Asura nu poate testa conexiunea cu aceste setări. Verifică fiecare valoare, apoi testează din nou.</value>
+  </data>
+  <data name="ConnectionTestRuntimeAvailable" xml:space="preserve">
+    <value>Mediul de execuție necesar pentru conexiune este disponibil.</value>
+  </data>
+  <data name="ConnectionTestVerifiedConfiguration" xml:space="preserve">
+    <value>Configurația conexiunii este validă.</value>
+  </data>
+  <data name="ConnectionTestVerifiedDocker" xml:space="preserve">
+    <value>Containerul Docker poate fi contactat.</value>
+  </data>
+  <data name="ConnectionTestVerifiedRuntime" xml:space="preserve">
+    <value>Mediul de execuție necesar este disponibil.</value>
+  </data>
+  <data name="ConnectionTestVerifiedSsh" xml:space="preserve">
+    <value>Endpointul SSH a acceptat autentificarea.</value>
+  </data>
+  <data name="ConnectionTestVerifiedWsl" xml:space="preserve">
+    <value>Distribuția WSL poate fi contactată.</value>
+  </data>
+  <data name="ConnectionTypeKubeconfigContext" xml:space="preserve">
+    <value>Context kubeconfig</value>
+  </data>
+  <data name="ConnectionTypeLocal" xml:space="preserve">
+    <value>Local</value>
+  </data>
+  <data name="ConnectionTypeLocalFolder" xml:space="preserve">
+    <value>Dosar local</value>
+  </data>
+  <data name="ConnectionTypeLocalRepository" xml:space="preserve">
+    <value>Depozit local</value>
+  </data>
+  <data name="ControlServerInvalid" xml:space="preserve">
+    <value>Introdu serverul de control ca o adresă HTTPS completă, cum ar fi https://login.example.com, sau lasă câmpul gol.</value>
+  </data>
+  <data name="CredentialAvailableDetail" xml:space="preserve">
+    <value>{kind} · {storage} · Actualizat: {updated}</value>
+  </data>
+  <data name="CredentialDependentAiProvider" xml:space="preserve">
+    <value>furnizorul AI {name}</value>
+  </data>
+  <data name="CredentialDependentBrowserProfile" xml:space="preserve">
+    <value>profilul de browser {name}</value>
+  </data>
+  <data name="CredentialDependentConnection" xml:space="preserve">
+    <value>conexiunea {name}</value>
+  </data>
+  <data name="CredentialDependentDatabase" xml:space="preserve">
+    <value>baza de date {name}</value>
+  </data>
+  <data name="CredentialDependentFileProvider" xml:space="preserve">
+    <value>furnizorul de fișiere {name}</value>
+  </data>
+  <data name="CredentialDependentKubernetesConnection" xml:space="preserve">
+    <value>conexiunea Kubernetes {name}</value>
+  </data>
+  <data name="CredentialDependentMcpServer" xml:space="preserve">
+    <value>serverul MCP {name}</value>
+  </data>
+  <data name="CredentialDependentRoute" xml:space="preserve">
+    <value>ruta {name}</value>
+  </data>
+  <data name="CredentialDetailsUnavailableDetail" xml:space="preserve">
+    <value>Detalii indisponibile</value>
+  </data>
+  <data name="CredentialDetailsUnavailableProblem" xml:space="preserve">
+    <value>{store} nu a putut furniza detalii pentru această acreditare.</value>
+  </data>
+  <data name="CredentialDraftCancelButtonName" xml:space="preserve">
+    <value>Anulează noua acreditare</value>
+  </data>
+  <data name="CredentialDraftDescription" xml:space="preserve">
+    <value>Valoarea rămâne în memorie până când salvezi conexiunea, apoi este mutată în {store} și ștearsă din acest formular.</value>
+  </data>
+  <data name="CredentialDraftDocumentFieldName" xml:space="preserve">
+    <value>Documentul acreditării</value>
+  </data>
+  <data name="CredentialDraftDocumentPlaceholder" xml:space="preserve">
+    <value>Lipește conținutul fișierului</value>
+  </data>
+  <data name="CredentialDraftIncomplete" xml:space="preserve">
+    <value>Alege un tip de acreditare, dă-i o etichetă și introdu valoarea.</value>
+  </data>
+  <data name="CredentialDraftLabelFieldName" xml:space="preserve">
+    <value>Eticheta acreditării</value>
+  </data>
+  <data name="CredentialDraftLabelHint" xml:space="preserve">
+    <value>Modul în care această acreditare apare aici și în Setări › Securitate și secrete.</value>
+  </data>
+  <data name="CredentialDraftLabelPlaceholder" xml:space="preserve">
+    <value>Parolă VPN birou</value>
+  </data>
+  <data name="CredentialDraftNewValueFieldName" xml:space="preserve">
+    <value>Valoarea noii acreditări</value>
+  </data>
+  <data name="CredentialDraftSecretValueLabel" xml:space="preserve">
+    <value>Valoare secretă</value>
+  </data>
+  <data name="CredentialDraftValueFieldName" xml:space="preserve">
+    <value>Valoarea acreditării</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Alege o acreditare salvată pentru această conexiune sau adaugă una nouă.</value>
+  </data>
+  <data name="CredentialKindApiKey" xml:space="preserve">
+    <value>Cheie API</value>
+  </data>
+  <data name="CredentialKindCertificate" xml:space="preserve">
+    <value>Certificat</value>
+  </data>
+  <data name="CredentialKindConfiguration" xml:space="preserve">
+    <value>Configurație</value>
+  </data>
+  <data name="CredentialKindCredential" xml:space="preserve">
+    <value>Acreditare</value>
+  </data>
+  <data name="CredentialKindOther" xml:space="preserve">
+    <value>Altul</value>
+  </data>
+  <data name="CredentialKindPassphrase" xml:space="preserve">
+    <value>Frază de acces</value>
+  </data>
+  <data name="CredentialKindPrivateKey" xml:space="preserve">
+    <value>Cheie privată</value>
+  </data>
+  <data name="CredentialKindToken" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="CredentialLabel" xml:space="preserve">
+    <value>Acreditare</value>
+  </data>
+  <data name="CredentialLabelAndValueRequired" xml:space="preserve">
+    <value>Introdu o etichetă și o valoare pentru acreditare.</value>
+  </data>
+  <data name="CredentialLabelAndValueRequiredShort" xml:space="preserve">
+    <value>Eticheta și valoarea acreditării sunt obligatorii.</value>
+  </data>
+  <data name="CredentialLabelRequired" xml:space="preserve">
+    <value>Introdu o etichetă pentru acreditare.</value>
+  </data>
+  <data name="CredentialLabelRequiredTryAgain" xml:space="preserve">
+    <value>Introdu o etichetă pentru acreditare, apoi încearcă din nou.</value>
+  </data>
+  <data name="CredentialLabelTooLong" xml:space="preserve">
+    <value>Acea etichetă este prea lungă. Folosește cel mult 256 de caractere, apoi încearcă din nou.</value>
+  </data>
+  <data name="CredentialMetadataUnavailableOption" xml:space="preserve">
+    <value>Metadatele acreditării sunt indisponibile</value>
+  </data>
+  <data name="CredentialMissingDetail" xml:space="preserve">
+    <value>Lipsă</value>
+  </data>
+  <data name="CredentialNeverUsed" xml:space="preserve">
+    <value>Niciodată</value>
+  </data>
+  <data name="CredentialNoLongerInStore" xml:space="preserve">
+    <value>Această acreditare nu se mai află în {store}. Alege alta sau adaugă una nouă.</value>
+  </data>
+  <data name="CredentialNotAddedDetail" xml:space="preserve">
+    <value>Adaugă acreditarea introdusă la ciorna rutei înainte de testare.</value>
+  </data>
+  <data name="CredentialNotAddedStatus" xml:space="preserve">
+    <value>Acreditare neadăugată</value>
+  </data>
+  <data name="CredentialNotUsedBySavedItem" xml:space="preserve">
+    <value>Nefolosită de niciun element salvat</value>
+  </data>
+  <data name="CredentialOptionPending" xml:space="preserve">
+    <value>{label} · Pregătită pentru stocare</value>
+  </data>
+  <data name="CredentialPendingDetail" xml:space="preserve">
+    <value>{kind} · Se stochează la salvarea rutei</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Asura nu a putut salva acreditarea. Verifică dacă {store} este deblocat, apoi încearcă din nou.</value>
+  </data>
+  <data name="CredentialScopeAiProvider" xml:space="preserve">
+    <value>Pentru un furnizor AI</value>
+  </data>
+  <data name="CredentialScopeBrowserProfile" xml:space="preserve">
+    <value>Pentru un profil de browser</value>
+  </data>
+  <data name="CredentialScopeConnection" xml:space="preserve">
+    <value>Pentru o conexiune</value>
+  </data>
+  <data name="CredentialScopeDatabaseConnection" xml:space="preserve">
+    <value>Pentru o conexiune la o bază de date</value>
+  </data>
+  <data name="CredentialScopeDatabaseRecovery" xml:space="preserve">
+    <value>Pentru recuperarea bazei de date</value>
+  </data>
+  <data name="CredentialScopeFileProvider" xml:space="preserve">
+    <value>Pentru o conexiune la fișiere</value>
+  </data>
+  <data name="CredentialScopeGlobal" xml:space="preserve">
+    <value>Global</value>
+  </data>
+  <data name="CredentialScopeKubernetesConnection" xml:space="preserve">
+    <value>Pentru o conexiune Kubernetes</value>
+  </data>
+  <data name="CredentialScopeMcpServer" xml:space="preserve">
+    <value>Pentru un server MCP</value>
+  </data>
+  <data name="CredentialScopeNetworkConnection" xml:space="preserve">
+    <value>Pentru o rută</value>
+  </data>
+  <data name="CredentialScopeOther" xml:space="preserve">
+    <value>Pentru alt element</value>
+  </data>
+  <data name="CredentialScopeWorkspaceChat" xml:space="preserve">
+    <value>Pentru un chat al spațiului de lucru</value>
+  </data>
+  <data name="CredentialStillReferenced" xml:space="preserve">
+    <value>Această acreditare este încă folosită de: {items}. Înlocuiește-o înainte de a o șterge.</value>
+  </data>
+  <data name="CredentialStoragePassphraseVault" xml:space="preserve">
+    <value>Seif protejat cu frază de acces</value>
+  </data>
+  <data name="CredentialStorageThisSession" xml:space="preserve">
+    <value>Această sesiune</value>
+  </data>
+  <data name="CredentialStorageUnavailable" xml:space="preserve">
+    <value>Stocare indisponibilă</value>
+  </data>
+  <data name="CredentialStoreUnavailableFallback" xml:space="preserve">
+    <value>Asura nu poate stoca acum o acreditare pentru această conexiune. Încearcă din nou.</value>
+  </data>
+  <data name="CredentialTargetAnyConnectPassword" xml:space="preserve">
+    <value>Parolă AnyConnect</value>
+  </data>
+  <data name="CredentialTargetOpenVpnPassword" xml:space="preserve">
+    <value>Parolă OpenVPN</value>
+  </data>
+  <data name="CredentialTargetOpenVpnProfile" xml:space="preserve">
+    <value>Profil OpenVPN</value>
+  </data>
+  <data name="CredentialTargetProxyPassword" xml:space="preserve">
+    <value>Parolă proxy</value>
+  </data>
+  <data name="CredentialTargetTailscaleAuthKey" xml:space="preserve">
+    <value>Cheie de autentificare Tailscale</value>
+  </data>
+  <data name="CredentialTargetWireGuardConfiguration" xml:space="preserve">
+    <value>Configurație WireGuard</value>
+  </data>
+  <data name="CredentialUnavailableOption" xml:space="preserve">
+    <value>Acreditare indisponibilă</value>
+  </data>
+  <data name="CredentialUnavailableStatus" xml:space="preserve">
+    <value>Acreditare indisponibilă</value>
+  </data>
+  <data name="CredentialUpdateRefusedFallback" xml:space="preserve">
+    <value>Asura nu a putut actualiza acreditarea. Verifică eticheta și valoarea, apoi încearcă din nou.</value>
+  </data>
+  <data name="CredentialUpdatedUnknown" xml:space="preserve">
+    <value>necunoscut</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Folosită de: {items}</value>
+  </data>
+  <data name="CurrentLocalUserPlaceholder" xml:space="preserve">
+    <value>Utilizatorul local curent</value>
+  </data>
+  <data name="DatabaseConnectionStringFieldName" xml:space="preserve">
+    <value>Șir de conexiune sau URL al bazei de date</value>
+  </data>
+  <data name="DatabaseConnectionStringHint" xml:space="preserve">
+    <value>Un URL (postgresql://…, mysql://…) sau un șir cu cuvinte-cheie. Când îl stochezi, parola din șir ajunge în {store}, niciodată în conexiunea salvată.</value>
+  </data>
+  <data name="DatabaseFilePathFieldName" xml:space="preserve">
+    <value>Calea fișierului bazei de date</value>
+  </data>
+  <data name="DatabaseFileType" xml:space="preserve">
+    <value>Baze de date {driver}</value>
+  </data>
+  <data name="DatabaseHostFieldName" xml:space="preserve">
+    <value>Gazda bazei de date</value>
+  </data>
+  <data name="DatabaseInputModeConnectionString" xml:space="preserve">
+    <value>Șir de conexiune</value>
+  </data>
+  <data name="DatabaseInputModeConnectionStringName" xml:space="preserve">
+    <value>Descrie conexiunea printr-un singur șir</value>
+  </data>
+  <data name="DatabaseInputModeParameters" xml:space="preserve">
+    <value>Parametri</value>
+  </data>
+  <data name="DatabaseInputModeParametersName" xml:space="preserve">
+    <value>Descrie conexiunea prin câmpuri</value>
+  </data>
+  <data name="DatabaseNameFieldName" xml:space="preserve">
+    <value>Numele bazei de date</value>
+  </data>
+  <data name="DatabaseNamePlaceholder" xml:space="preserve">
+    <value>Numele bazei de date</value>
+  </data>
+  <data name="DatabaseOptionsFieldName" xml:space="preserve">
+    <value>Opțiuni suplimentare de conexiune</value>
+  </data>
+  <data name="DatabaseOptionsLabel" xml:space="preserve">
+    <value>Opțiuni</value>
+  </data>
+  <data name="DatabasePasswordFieldName" xml:space="preserve">
+    <value>Parola bazei de date</value>
+  </data>
+  <data name="DatabasePasswordNote" xml:space="preserve">
+    <value>Conexiunea salvată nu conține niciodată parola. Dacă nu este stocată, Asura o solicită de fiecare dată când te conectezi.</value>
+  </data>
+  <data name="DatabasePortFieldName" xml:space="preserve">
+    <value>Portul bazei de date</value>
+  </data>
+  <data name="DatabaseUsernameFieldName" xml:space="preserve">
+    <value>Numele de utilizator al bazei de date</value>
+  </data>
+  <data name="DefaultRouteDeleted" xml:space="preserve">
+    <value>Ruta implicită a fost ștearsă. Alege altă rută sau alege Direct.</value>
+  </data>
+  <data name="DefaultRouteSaved" xml:space="preserve">
+    <value>Ruta implicită a fost salvată.</value>
+  </data>
+  <data name="DeleteConnectionMenuItem" xml:space="preserve">
+    <value>Șterge conexiunea</value>
+  </data>
+  <data name="DeleteEllipsis" xml:space="preserve">
+    <value>Șterge…</value>
+  </data>
+  <data name="DockerContainerLabel" xml:space="preserve">
+    <value>Container</value>
+  </data>
+  <data name="DockerContainerRequired" xml:space="preserve">
+    <value>Containerul Docker este obligatoriu.</value>
+  </data>
+  <data name="DockerContextOptionalLabel" xml:space="preserve">
+    <value>Context Docker (opțional)</value>
+  </data>
+  <data name="EditConnectionMenuItem" xml:space="preserve">
+    <value>Editează conexiunea…</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Editează conexiunea</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Editează conexiunea…</value>
+  </data>
+  <data name="EditNamedItemName" xml:space="preserve">
+    <value>Editează {name}</value>
+  </data>
+  <data name="EditRouteTitle" xml:space="preserve">
+    <value>Editează ruta</value>
+  </data>
+  <data name="EditorEndpointSummary" xml:space="preserve">
+    <value>{endpoint} · port {port}</value>
+  </data>
+  <data name="ExitNodeRequired" xml:space="preserve">
+    <value>Introdu numele sau adresa nodului de ieșire.</value>
+  </data>
+  <data name="FailureAuthenticationFailed" xml:space="preserve">
+    <value>Autentificare eșuată</value>
+  </data>
+  <data name="FailureAuthenticationRequired" xml:space="preserve">
+    <value>Autentificare necesară</value>
+  </data>
+  <data name="FailureHostKeyChanged" xml:space="preserve">
+    <value>Cheia de gazdă s-a schimbat</value>
+  </data>
+  <data name="FailureOffline" xml:space="preserve">
+    <value>Conexiune indisponibilă</value>
+  </data>
+  <data name="FailureOther" xml:space="preserve">
+    <value>Testul a găsit o problemă</value>
+  </data>
+  <data name="FailurePermissionDenied" xml:space="preserve">
+    <value>Permisiune refuzată</value>
+  </data>
+  <data name="FailureTimeout" xml:space="preserve">
+    <value>Conexiunea a expirat</value>
+  </data>
+  <data name="FailureUnknownHostKey" xml:space="preserve">
+    <value>Cheie de gazdă necunoscută</value>
+  </data>
+  <data name="FileCredentialDescription" xml:space="preserve">
+    <value>Alege o acreditare salvată pentru această conexiune. O acreditare S3 este un JSON cu accessKeyId, secretAccessKey și opțional sessionToken.</value>
+  </data>
+  <data name="FileTransferFailedTitle" xml:space="preserve">
+    <value>Transferul fișierului a eșuat</value>
+  </data>
+  <data name="FinishRouteBeforeAdding" xml:space="preserve">
+    <value>Salvează sau anulează ruta deschisă înainte de a adăuga alta.</value>
+  </data>
+  <data name="FinishRouteBeforeEditing" xml:space="preserve">
+    <value>Salvează sau anulează ruta deschisă înainte de a edita alta.</value>
+  </data>
+  <data name="FromSavedConnectionLabel" xml:space="preserve">
+    <value>Din conexiunea salvată</value>
+  </data>
+  <data name="FtpAllowPlaintextCheckBox" xml:space="preserve">
+    <value>Înțeleg că FTP în text clar expune acreditările și fișierele</value>
+  </data>
+  <data name="FtpConnectionModeActive" xml:space="preserve">
+    <value>Activ</value>
+  </data>
+  <data name="FtpConnectionModeAutoPassive" xml:space="preserve">
+    <value>Pasiv automat</value>
+  </data>
+  <data name="FtpConnectionModePassive" xml:space="preserve">
+    <value>Pasiv</value>
+  </data>
+  <data name="FtpDataConnectionLabel" xml:space="preserve">
+    <value>Conexiune de date</value>
+  </data>
+  <data name="FtpSecurityModeExplicitTls" xml:space="preserve">
+    <value>TLS explicit</value>
+  </data>
+  <data name="FtpSecurityModeImplicitTls" xml:space="preserve">
+    <value>TLS implicit</value>
+  </data>
+  <data name="FtpSecurityModePlaintext" xml:space="preserve">
+    <value>Text clar</value>
+  </data>
+  <data name="FtpTlsModeLabel" xml:space="preserve">
+    <value>Mod TLS</value>
+  </data>
+  <data name="FtpUsernamePlaceholder" xml:space="preserve">
+    <value>Gol pentru anonim</value>
+  </data>
+  <data name="GatewayInvalid" xml:space="preserve">
+    <value>Introdu gateway-ul ca o adresă HTTPS completă, cum ar fi https://vpn.example.com.</value>
+  </data>
+  <data name="GitUnavailableForBrowsing" xml:space="preserve">
+    <value>Git nu este disponibil în această versiune de Asura, așa că depozitele nu pot fi răsfoite.</value>
+  </data>
+  <data name="HostKeyAlgorithmHeading" xml:space="preserve">
+    <value>Algoritm</value>
+  </data>
+  <data name="HostKeyChangedDialogTitle" xml:space="preserve">
+    <value>Cheia de gazdă SSH s-a schimbat</value>
+  </data>
+  <data name="HostKeyChangedExplanation" xml:space="preserve">
+    <value>Serverul a prezentat o identitate diferită față de cea în care ai avut încredere anterior. Acest lucru poate indica un server reconstruit, o schimbare de endpoint sau o tentativă de interceptare.</value>
+  </data>
+  <data name="HostKeyCurrentlyTrustedHeading" xml:space="preserve">
+    <value>De încredere în prezent</value>
+  </data>
+  <data name="HostKeyFirstSeenExplanation" xml:space="preserve">
+    <value>Aceasta este prima cheie de gazdă pe care Asura a văzut-o pentru această conexiune salvată.</value>
+  </data>
+  <data name="HostKeyNotTrustedStatus" xml:space="preserve">
+    <value>Cheia de gazdă nu este de încredere</value>
+  </data>
+  <data name="HostKeyPolicyLabel" xml:space="preserve">
+    <value>Politică cheie de gazdă</value>
+  </data>
+  <data name="HostKeyPresentedHeading" xml:space="preserve">
+    <value>Prezentată</value>
+  </data>
+  <data name="HostKeyPreviousHeading" xml:space="preserve">
+    <value>Anterioară</value>
+  </data>
+  <data name="HostKeyReviewCanceledDetail" xml:space="preserve">
+    <value>Cheia de gazdă de încredere nu a fost schimbată.</value>
+  </data>
+  <data name="HostKeyReviewCanceledStatus" xml:space="preserve">
+    <value>Verificarea cheii de gazdă a fost anulată</value>
+  </data>
+  <data name="HostKeyReviewChangedTitle" xml:space="preserve">
+    <value>Cheia de gazdă SSH s-a schimbat</value>
+  </data>
+  <data name="HostKeyReviewEndpointLabel" xml:space="preserve">
+    <value>Endpoint</value>
+  </data>
+  <data name="HostKeyReviewPresentedLabel" xml:space="preserve">
+    <value>Cheia de gazdă prezentată</value>
+  </data>
+  <data name="HostKeyReviewPreviouslyTrustedLabel" xml:space="preserve">
+    <value>De încredere anterior</value>
+  </data>
+  <data name="HostKeyReviewTrustedTitle" xml:space="preserve">
+    <value>Cheie de gazdă SSH de încredere</value>
+  </data>
+  <data name="HostKeyReviewUnknownTitle" xml:space="preserve">
+    <value>Cheie de gazdă SSH necunoscută</value>
+  </data>
+  <data name="HostKeyReviewVerificationDisabledTitle" xml:space="preserve">
+    <value>Verificarea cheii de gazdă SSH dezactivată</value>
+  </data>
+  <data name="HostKeyReviewVerifyNotice" xml:space="preserve">
+    <value>Verifică această amprentă printr-un canal separat de încredere înainte de a continua. Asura nu va înlocui niciodată automat o cheie schimbată.</value>
+  </data>
+  <data name="HostKeyTrustCouldNotSave" xml:space="preserve">
+    <value>Asura nu a putut salva alegerea de a avea încredere în această cheie de gazdă. Încearcă din nou.</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>Cheia de gazdă este de încredere. Testează din nou pentru a verifica conexiunea.</value>
+  </data>
+  <data name="HostKeyTrustedStatus" xml:space="preserve">
+    <value>Cheie de gazdă de încredere</value>
+  </data>
+  <data name="HostProviderReadyStatus" xml:space="preserve">
+    <value>Furnizorul gazdei este pregătit</value>
+  </data>
+  <data name="HostVpnReadyDetail" xml:space="preserve">
+    <value>Sesiunea VPN a gazdei este pregătită. Atașarea spațiului de lucru izolat este verificată atunci când ruta este selectată într-un spațiu de lucru.</value>
+  </data>
+  <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
+    <value>Conexiunea {kind} nu poate rula în acest spațiu de lucru izolat. Deschide-o dintr-un spațiu de lucru fără izolare.</value>
+  </data>
+  <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
+    <value>Testele de conexiune sunt indisponibile până când pot rula în spațiul de lucru izolat.</value>
+  </data>
+  <data name="IsolationBindingMissing" xml:space="preserve">
+    <value>Asocierea de izolare a spațiului de lucru este indisponibilă. Închide și redeschide spațiul de lucru înainte de a porni alt terminal.</value>
+  </data>
+  <data name="IsolationScopeChanged" xml:space="preserve">
+    <value>Izolarea spațiului de lucru s-a schimbat cât timp acest spațiu de lucru era deschis. Închide-l și redeschide-l înainte de a porni alt terminal.</value>
+  </data>
+  <data name="KeepAliveCheckBox" xml:space="preserve">
+    <value>Menține conexiunea activă</value>
+  </data>
+  <data name="KeepAliveDescription" xml:space="preserve">
+    <value>Asura verifică conexiunea la acest interval și se deconectează după acest număr de verificări fără răspuns.</value>
+  </data>
+  <data name="KeepAliveIntervalLabel" xml:space="preserve">
+    <value>Interval (secunde)</value>
+  </data>
+  <data name="KeepAliveMaxFailuresLabel" xml:space="preserve">
+    <value>Număr maxim de eșecuri</value>
+  </data>
+  <data name="KillSwitchBlockingTraffic" xml:space="preserve">
+    <value>Kill switch-ul de rețea al spațiului de lucru blochează traficul.</value>
+  </data>
+  <data name="KillSwitchOnMenuItem" xml:space="preserve">
+    <value>Kill switch activat</value>
+  </data>
+  <data name="KillSwitchOnTooltip" xml:space="preserve">
+    <value>Traficul rămâne blocat dacă ruta eșuează.</value>
+  </data>
+  <data name="KubeconfigFileLabel" xml:space="preserve">
+    <value>Fișier kubeconfig</value>
+  </data>
+  <data name="KubernetesContextFieldName" xml:space="preserve">
+    <value>Context Kubernetes</value>
+  </data>
+  <data name="KubernetesContextLabel" xml:space="preserve">
+    <value>Context</value>
+  </data>
+  <data name="KubernetesContextPlaceholder" xml:space="preserve">
+    <value>Numele exact al contextului kubeconfig</value>
+  </data>
+  <data name="KubernetesContextsPickerName" xml:space="preserve">
+    <value>Contexte Kubernetes descoperite</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceFieldName" xml:space="preserve">
+    <value>Namespace Kubernetes implicit</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceLabel" xml:space="preserve">
+    <value>Namespace implicit</value>
+  </data>
+  <data name="KubernetesReviewConfigurationButton" xml:space="preserve">
+    <value>Verifică configurația</value>
+  </data>
+  <data name="KubernetesSavingDescription" xml:space="preserve">
+    <value>Salvarea nu conectează și nu rulează pluginuri de acreditare. Contextul selectat este asociat acestei conexiuni; kubectl current-context rămâne neschimbat.</value>
+  </data>
+  <data name="KubernetesTrustConfigurationCheckBox" xml:space="preserve">
+    <value>Acordă încredere acestui endpoint, configurației TLS și surselor de acreditare</value>
+  </data>
+  <data name="KubernetesTrustConfigurationDescription" xml:space="preserve">
+    <value>Fără izolarea spațiului de lucru, fișierele și comenzile de acreditare folosesc acest computer. Spațiile de lucru izolate obțin acreditările în interiorul spațiului de lucru.</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandCheckBox" xml:space="preserve">
+    <value>Acordă încredere acestei comenzi exacte de acreditare la conectare</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandDescription" xml:space="preserve">
+    <value>Fără izolarea spațiului de lucru, autentificarea rulează pe acest computer folosind instrumentele instalate, fișierele de conectare și rețeaua acestuia. Traficul Kubernetes folosește conexiunea de rețea a spațiului de lucru. În spațiile de lucru izolate, autentificarea rulează în interiorul spațiului de lucru.</value>
+  </data>
+  <data name="LocalFolderHint" xml:space="preserve">
+    <value>Asura rămâne în acest dosar și nu urmărește legăturile care duc în afara lui.</value>
+  </data>
+  <data name="McpCredentialBindingChanged" xml:space="preserve">
+    <value>Asocierea acelei acreditări MCP s-a schimbat. Redeschide setările serverului.</value>
+  </data>
+  <data name="NamePlaceholderDevelopmentContainer" xml:space="preserve">
+    <value>Container de dezvoltare</value>
+  </data>
+  <data name="NamePlaceholderLocalShell" xml:space="preserve">
+    <value>Shell local</value>
+  </data>
+  <data name="NamePlaceholderProductionCluster" xml:space="preserve">
+    <value>Cluster de producție</value>
+  </data>
+  <data name="NamePlaceholderProductionDatabase" xml:space="preserve">
+    <value>Bază de date de producție</value>
+  </data>
+  <data name="NamePlaceholderProductionServer" xml:space="preserve">
+    <value>Server de producție</value>
+  </data>
+  <data name="NamePlaceholderProjectFiles" xml:space="preserve">
+    <value>Fișiere proiect</value>
+  </data>
+  <data name="NamePlaceholderProjectRepository" xml:space="preserve">
+    <value>Depozitul proiectului</value>
+  </data>
+  <data name="NamePlaceholderSharedFiles" xml:space="preserve">
+    <value>Fișiere partajate</value>
+  </data>
+  <data name="NetworkAnyConnectConnectingProgress" xml:space="preserve">
+    <value>Se conectează Cisco AnyConnect printr-un proxy SOCKS5 la nivel de aplicație…</value>
+  </data>
+  <data name="NetworkAnyConnectEngineMissing" xml:space="preserve">
+    <value>Motorul integrat de conexiune Cisco AnyConnect lipsește sau este invalid. Reinstalează sau actualizează Asura pentru a-l restaura.</value>
+  </data>
+  <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
+    <value>Ruta izolată Cisco AnyConnect necesită OpenConnect și utilitarul de rețea al spațiului de lucru integrat pe gazdă.</value>
+  </data>
+  <data name="NetworkAnyConnectWindowsUnavailable" xml:space="preserve">
+    <value>Cisco AnyConnect la nivel de aplicație necesită OpenConnect script-tun și utilitarul de pachete integrat, al cărui transport prin socket în spațiul utilizatorului este indisponibil pe Windows.</value>
+  </data>
+  <data name="NetworkGatewayAlreadyActive" xml:space="preserve">
+    <value>Acest mediu al spațiului de lucru are deja un gateway activ de pachete al gazdei.</value>
+  </data>
+  <data name="NetworkGatewayAnyConnectAdapterMissing" xml:space="preserve">
+    <value>Cisco AnyConnect expune momentan doar o rută SOCKS pe gazdă. Spațiile de lucru izolate necesită adaptorul de pachete brute OpenConnect, pe care această versiune nu îl include.</value>
+  </data>
+  <data name="NetworkGatewayConnectingProgress" xml:space="preserve">
+    <value>Se conectează gateway-ul de pachete al gazdei…</value>
+  </data>
+  <data name="NetworkGatewayHelperFailed" xml:space="preserve">
+    <value>Ruta de rețea a spațiului de lucru nu a putut porni. Repornește spațiul de lucru, apoi încearcă din nou.</value>
+  </data>
+  <data name="NetworkGatewayHelperFailedWithGuest" xml:space="preserve">
+    <value>Ruta de rețea a spațiului de lucru nu a putut porni. Repornește spațiul de lucru, apoi încearcă din nou. Router guest: {detail}</value>
+  </data>
+  <data name="NetworkGatewayHelperMissing" xml:space="preserve">
+    <value>Utilitarul de rețea al spațiului de lucru lipsește din această instalare Asura.</value>
+  </data>
+  <data name="NetworkGatewayHostDnsMissing" xml:space="preserve">
+    <value>Asura nu a putut citi setările DNS ale gazdei pentru spațiul de lucru izolat.</value>
+  </data>
+  <data name="NetworkGatewayHostOnlyMissing" xml:space="preserve">
+    <value>Mediul spațiului de lucru nu are o rețea host-only pentru gateway-ul său de pachete.</value>
+  </data>
+  <data name="NetworkGatewayProcessStopped" xml:space="preserve">
+    <value>{component, select, router {Routerul de pachete al spațiului de lucru s-a oprit neașteptat.} anyconnect {Cisco AnyConnect s-a oprit neașteptat.} other {Gateway-ul de pachete al gazdei s-a oprit neașteptat.}}</value>
+  </data>
+  <data name="NetworkGatewayProcessStoppedExitCode" xml:space="preserve">
+    <value>{component, select, router {Routerul de pachete al spațiului de lucru s-a oprit neașteptat. Cod de ieșire: {exitCode}.} anyconnect {Cisco AnyConnect s-a oprit neașteptat. Cod de ieșire: {exitCode}.} other {Gateway-ul de pachete al gazdei s-a oprit neașteptat. Cod de ieșire: {exitCode}.}}</value>
+  </data>
+  <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
+    <value>Conexiunea selectată nu a furnizat setări DNS pentru spațiul de lucru izolat.</value>
+  </data>
+  <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
+    <value>Conexiunea selectată nu expune o rută a gazdei pe care să o poată folosi gateway-ul spațiului de lucru.</value>
+  </data>
+  <data name="NetworkGatewayProviderStopped" xml:space="preserve">
+    <value>Conexiunea de rețea selectată a spațiului de lucru s-a oprit neașteptat.</value>
+  </data>
+  <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
+    <value>Furnizorul de rețea {kind} este indisponibil.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelAuthentication" xml:space="preserve">
+    <value>Canalul de pachete a eșuat autentificarea.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelMalformed" xml:space="preserve">
+    <value>Canalul de pachete a primit un pachet malformat.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelSequence" xml:space="preserve">
+    <value>Canalul de pachete a pierdut ordinea pachetelor.</value>
+  </data>
+  <data name="NetworkGatewayReasonGatewayCrashed" xml:space="preserve">
+    <value>Gateway-ul Ethernet al gazdei s-a blocat.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestNicUnresponsive" xml:space="preserve">
+    <value>Interfața de rețea guest nu mai răspunde.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestRejectedPacket" xml:space="preserve">
+    <value>Mediul guest a respins un pachet de rețea primit.</value>
+  </data>
+  <data name="NetworkGatewayReasonHostChannelClosed" xml:space="preserve">
+    <value>Canalul de pachete dintre gazdă și spațiul de lucru s-a închis.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicCongestion" xml:space="preserve">
+    <value>Interfața de rețea a spațiului de lucru de pe gazdă a rămas fără spațiu de buffer.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicFailed" xml:space="preserve">
+    <value>Interfața de rețea a spațiului de lucru de pe gazdă a eșuat.</value>
+  </data>
+  <data name="NetworkGatewayReasonShortBuffer" xml:space="preserve">
+    <value>Un pachet de rețea a depășit dimensiunea bufferului rutei.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelClosed" xml:space="preserve">
+    <value>Canalul de pachete dintre VPN și spațiul de lucru s-a închis.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelFailed" xml:space="preserve">
+    <value>Canalul de pachete dintre VPN și spațiul de lucru a eșuat.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnHandshakeFailed" xml:space="preserve">
+    <value>Nu s-a putut stabili canalul de pachete VPN.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketCongestion" xml:space="preserve">
+    <value>Socketul de pachete VPN a rămas fără spațiu de buffer.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketUnresponsive" xml:space="preserve">
+    <value>Socketul de pachete VPN nu mai răspunde.</value>
+  </data>
+  <data name="NetworkGatewayRouteIncomplete" xml:space="preserve">
+    <value>Ruta gazdei trebuie să transporte trafic TCP pentru fiecare familie de adrese negociată a spațiului de lucru.</value>
+  </data>
+  <data name="NetworkGatewayRouteStartCanceled" xml:space="preserve">
+    <value>Pornirea rutei de pachete a spațiului de lucru a fost anulată.</value>
+  </data>
+  <data name="NetworkGatewaySocketMissing" xml:space="preserve">
+    <value>Mediul spațiului de lucru nu își expune socketul pentru gateway-ul de pachete.</value>
+  </data>
+  <data name="NetworkGatewayStartCanceled" xml:space="preserve">
+    <value>Pornirea gateway-ului de pachete al gazdei a fost anulată.</value>
+  </data>
+  <data name="NetworkGatewayStartFailed" xml:space="preserve">
+    <value>Nu s-a putut porni gateway-ul de pachete al gazdei. Nu a fost deschisă nicio rută de pachete.</value>
+  </data>
+  <data name="NetworkGatewayStartRace" xml:space="preserve">
+    <value>Ruta de pachete a spațiului de lucru s-a oprit în timp ce pornea.</value>
+  </data>
+  <data name="NetworkGatewayStartingProgress" xml:space="preserve">
+    <value>Se pornește gateway-ul de pachete al gazdei…</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyHostInvalid" xml:space="preserve">
+    <value>Un proxy HTTPS folosit de un spațiu de lucru izolat trebuie să aibă un nume DNS sau o adresă IPv4.</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyToolsMissing" xml:space="preserve">
+    <value>Imaginea spațiului de lucru necesită iproute2, nftables, procps, redsocks, socat și ca-certificates pentru a impune acest proxy HTTPS.</value>
+  </data>
+  <data name="NetworkGuardProxyCanceled" xml:space="preserve">
+    <value>Activarea proxy-ului pentru spațiul de lucru izolat a fost anulată după lansare. Ieșirea directă este tratată ca blocată deoarece starea de protecție nu a putut fi confirmată.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
+    <value>Traficul DNS nu a putut trece prin proxy. Proxy-ul trebuie să permită conexiuni TCP către un resolver DNS pe portul 53. Ieșirea directă rămâne blocată.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
+    <value>Spațiul de lucru izolat nu a putut configura DNS prin proxy. Ieșirea directă rămâne blocată.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordControlCharacters" xml:space="preserve">
+    <value>Parola proxy-ului nu poate conține caractere de control.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordNotUtf8" xml:space="preserve">
+    <value>Parola proxy-ului trebuie să fie text UTF-8 valid.</value>
+  </data>
+  <data name="NetworkGuardProxyPrivilegesMissing" xml:space="preserve">
+    <value>Utilizatorul spațiului de lucru nu poate administra limita de rețea izolată necesară rutei proxy.</value>
+  </data>
+  <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
+    <value>Spațiul de lucru izolat nu a putut rezolva serverul proxy la o adresă IPv4. Ieșirea directă rămâne blocată.</value>
+  </data>
+  <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
+    <value>Spațiul de lucru izolat nu a putut impune ruta proxy. Ieșirea directă rămâne blocată.</value>
+  </data>
+  <data name="NetworkGuardProxyServiceFailed" xml:space="preserve">
+    <value>Spațiul de lucru izolat nu a putut porni serviciul său de proxy transparent. Ieșirea directă rămâne blocată.</value>
+  </data>
+  <data name="NetworkGuardProxyStartUnconfirmed" xml:space="preserve">
+    <value>Proxy-ul spațiului de lucru izolat nu a terminat pornirea. Ieșirea directă este tratată ca blocată deoarece starea de protecție nu a putut fi confirmată.</value>
+  </data>
+  <data name="NetworkGuardProxyToolsMissing" xml:space="preserve">
+    <value>Imaginea spațiului de lucru necesită iproute2, nftables, procps și redsocks pentru a impune acest proxy.</value>
+  </data>
+  <data name="NetworkGuardStateUnconfirmed" xml:space="preserve">
+    <value>{reason} Ieșirea directă este tratată ca blocată deoarece starea de protecție nu a putut fi confirmată.</value>
+  </data>
+  <data name="NetworkKillSwitchArmFailed" xml:space="preserve">
+    <value>Nu s-a putut activa kill switch-ul de rețea al spațiului de lucru în interiorul mediului izolat.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceled" xml:space="preserve">
+    <value>Modificarea kill switch-ului de rețea al spațiului de lucru a fost anulată.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceledAfterLaunch" xml:space="preserve">
+    <value>Modificarea kill switch-ului de rețea al spațiului de lucru a fost anulată după lansare. Ieșirea directă este tratată ca blocată deoarece starea de protecție nu a putut fi confirmată.</value>
+  </data>
+  <data name="NetworkKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Kill switch-ul de rețea al spațiului de lucru nu a putut restabili ieșirea directă din mediul izolat.</value>
+  </data>
+  <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
+    <value>Un kill switch VPN necesită izolarea spațiului de lucru; rutarea la nivel de gazdă nu este modificată niciodată.</value>
+  </data>
+  <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
+    <value>Utilizatorul spațiului de lucru nu poate administra namespace-ul de rețea izolat necesar pentru kill switch.</value>
+  </data>
+  <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
+    <value>Spațiul de lucru izolat necesită iproute2, nftables și procps pentru a impune kill switch-ul de rețea.</value>
+  </data>
+  <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
+    <value>Acest mediu de izolare al spațiului de lucru nu poate impune kill switch-ul VPN.</value>
+  </data>
+  <data name="NetworkPasswordNeeded" xml:space="preserve">
+    <value>{name} necesită o parolă pentru conectare.</value>
+  </data>
+  <data name="NetworkProxyAdapterStartFailed" xml:space="preserve">
+    <value>Nu s-a putut porni adaptorul proxy local.</value>
+  </data>
+  <data name="NetworkProxyConfigurationInvalid" xml:space="preserve">
+    <value>Conexiunea de rețea selectată nu este o configurație proxy.</value>
+  </data>
+  <data name="NetworkProxyCredentialAuthenticationRequired" xml:space="preserve">
+    <value>Este necesară autentificarea pentru a accesa acreditarea proxy.</value>
+  </data>
+  <data name="NetworkProxyCredentialCanceled" xml:space="preserve">
+    <value>Accesul la acreditarea proxy a fost anulat.</value>
+  </data>
+  <data name="NetworkProxyCredentialUnavailable" xml:space="preserve">
+    <value>Acreditarea proxy este indisponibilă.</value>
+  </data>
+  <data name="NetworkProxyEnabledStatus" xml:space="preserve">
+    <value>Proxy activat</value>
+  </data>
+  <data name="NetworkProxyEnforcedInWorkspace" xml:space="preserve">
+    <value>Proxy-ul este impus în interiorul mediului spațiului de lucru.</value>
+  </data>
+  <data name="NetworkProxyIsolatedUnavailable" xml:space="preserve">
+    <value>Rutarea prin proxy nu poate acoperi încă tot traficul dintr-un spațiu de lucru izolat.</value>
+  </data>
+  <data name="NetworkProxyPasswordRejected" xml:space="preserve">
+    <value>Proxy-ul a respins parola furnizată.</value>
+  </data>
+  <data name="NetworkProxyPreparingProgress" xml:space="preserve">
+    <value>Se pregătește adaptorul proxy…</value>
+  </data>
+  <data name="NetworkProxyProbeDestinationRejected" xml:space="preserve">
+    <value>Proxy-ul a respins conexiunile către nodurile publice de verificare a stării. Verifică destinațiile permise și politica de acces.</value>
+  </data>
+  <data name="NetworkProxyProbeFailed" xml:space="preserve">
+    <value>Proxy-ul nu a putut efectua verificarea publică a stării. Verifică adresa, acreditările, destinațiile permise și firewall-ul.</value>
+  </data>
+  <data name="NetworkProxyProbeHandshakeRejected" xml:space="preserve">
+    <value>Proxy-ul a respins verificarea de stare SOCKS5 a Asura.</value>
+  </data>
+  <data name="NetworkProxyProbeInvalidResponse" xml:space="preserve">
+    <value>Traficul a trecut prin proxy, dar nodul public de verificare a stării a returnat un răspuns invalid.</value>
+  </data>
+  <data name="NetworkProxyProbeListenerUnavailable" xml:space="preserve">
+    <value>Adaptorul proxy local s-a oprit înainte ca Asura să îl poată testa.</value>
+  </data>
+  <data name="NetworkProxyProbeTimedOut" xml:space="preserve">
+    <value>Proxy-ul a expirat încercând să contacteze nodurile publice de verificare a stării. Verifică adresa, firewall-ul și politica de acces.</value>
+  </data>
+  <data name="NetworkProxyProbeTlsRejected" xml:space="preserve">
+    <value>Traficul a trecut prin proxy, dar validarea TLS a eșuat. Verifică dacă există interceptare TLS pe rută.</value>
+  </data>
+  <data name="NetworkProxyTestCanceled" xml:space="preserve">
+    <value>Testarea rutei proxy a fost anulată.</value>
+  </data>
+  <data name="NetworkProxyVerifyingProgress" xml:space="preserve">
+    <value>Se verifică accesibilitatea rutei proxy…</value>
+  </data>
+  <data name="NetworkReconnectingAutomatically" xml:space="preserve">
+    <value>{reason} Se reconectează automat.</value>
+  </data>
+  <data name="NetworkRouteCleanupFailed" xml:space="preserve">
+    <value>Nu s-a putut închide ruta anterioară în siguranță.</value>
+  </data>
+  <data name="NetworkRouteConnectCanceled" xml:space="preserve">
+    <value>Conectarea rutei a fost anulată.</value>
+  </data>
+  <data name="NetworkRouteConnectionLost" xml:space="preserve">
+    <value>Ruta și-a pierdut conexiunea.</value>
+  </data>
+  <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
+    <value>Gateway-ul de rețea al spațiului de lucru izolat nu a devenit pregătit.</value>
+  </data>
+  <data name="NetworkRouteGatewayUnavailable" xml:space="preserve">
+    <value>Această instalare nu poate porni gateway-ul de rețea al spațiului de lucru izolat.</value>
+  </data>
+  <data name="NetworkRoutePasswordRejectedWaiting" xml:space="preserve">
+    <value>Parola stocată a fost respinsă. Se așteaptă o înlocuire…</value>
+  </data>
+  <data name="NetworkRouteProviderNotAvailable" xml:space="preserve">
+    <value>Furnizorul de rețea {kind} nu este disponibil.</value>
+  </data>
+  <data name="NetworkRouteProviderUnusable" xml:space="preserve">
+    <value>Furnizorul de rețea nu a returnat o rută utilizabilă pentru spațiul de lucru.</value>
+  </data>
+  <data name="NetworkRouteReconnectStopped" xml:space="preserve">
+    <value>Reconectarea automată la rețea s-a oprit neașteptat. Selectează ruta din nou pentru a reîncerca.</value>
+  </data>
+  <data name="NetworkRouteWaitingForPassword" xml:space="preserve">
+    <value>Se așteaptă parola…</value>
+  </data>
+  <data name="NetworkRouterHelperMissing" xml:space="preserve">
+    <value>Nu s-a putut porni routerul de pachete al spațiului de lucru deoarece lipsește un utilitar necesar.</value>
+  </data>
+  <data name="NetworkRouterStartingProgress" xml:space="preserve">
+    <value>Se pornește routerul de pachete al spațiului de lucru…</value>
+  </data>
+  <data name="NetworkSecretAccessCanceled" xml:space="preserve">
+    <value>Accesul la {secret} a fost anulat.</value>
+  </data>
+  <data name="NetworkSecretAnyConnectCertificate" xml:space="preserve">
+    <value>certificatul de client Cisco AnyConnect</value>
+  </data>
+  <data name="NetworkSecretAnyConnectPassword" xml:space="preserve">
+    <value>parola Cisco AnyConnect</value>
+  </data>
+  <data name="NetworkSecretAuthenticationRequired" xml:space="preserve">
+    <value>Este necesară autentificarea pentru a accesa {secret}.</value>
+  </data>
+  <data name="NetworkSecretOpenVpnPassword" xml:space="preserve">
+    <value>parola OpenVPN</value>
+  </data>
+  <data name="NetworkSecretTailscaleAuthKey" xml:space="preserve">
+    <value>cheia de autentificare Tailscale</value>
+  </data>
+  <data name="NetworkSecretUnavailable" xml:space="preserve">
+    <value>Valoarea pentru {secret} este indisponibilă sau invalidă.</value>
+  </data>
+  <data name="NetworkSecretVpnConfiguration" xml:space="preserve">
+    <value>configurația {name}</value>
+  </data>
+  <data name="NetworkSelectRouteToReconnect" xml:space="preserve">
+    <value>{reason} Selectează ruta din nou pentru a reconecta.</value>
+  </data>
+  <data name="NetworkSettingsMenuItem" xml:space="preserve">
+    <value>Setări de rețea…</value>
+  </data>
+  <data name="NetworkSettingsSaveFailed" xml:space="preserve">
+    <value>Asura nu a putut salva setările de rețea. Încearcă din nou.</value>
+  </data>
+  <data name="NetworkSettingsSaveRefusedFallback" xml:space="preserve">
+    <value>Asura nu poate salva încă setările de rețea. Alege o rută disponibilă, apoi încearcă din nou.</value>
+  </data>
+  <data name="NetworkTailscaleApprovalTimedOut" xml:space="preserve">
+    <value>Tailscale nu a aprobat acest dispozitiv în cinci minute. Verifică dacă pagina de conectare a folosit contul acestui tailnet și dacă planul tailnetului este activ, apoi conectează-te din nou. O cheie de autentificare în setările conexiunii permite conectarea fără browser.</value>
+  </data>
+  <data name="NetworkTailscaleAuthenticatingProgress" xml:space="preserve">
+    <value>Se autentifică rețeaua privată Tailscale…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingApproval" xml:space="preserve">
+    <value>Aprobă acest dispozitiv în consola de administrare Tailscale. Se așteaptă aprobarea dispozitivului…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingSignIn" xml:space="preserve">
+    <value>Finalizează conectarea Tailscale în browser. Se așteaptă autentificarea…</value>
+  </data>
+  <data name="NetworkTailscaleBrowserUnavailable" xml:space="preserve">
+    <value>Asura nu a putut deschide pagina de conectare Tailscale. Verifică browserul implicit și reîncearcă sau adaugă o cheie de autentificare în setările conexiunii.</value>
+  </data>
+  <data name="NetworkTailscaleControlSocketMissing" xml:space="preserve">
+    <value>Daemonul privat Tailscale nu și-a creat socketul local de control.</value>
+  </data>
+  <data name="NetworkTailscaleEngineMissing" xml:space="preserve">
+    <value>Motorul integrat de conexiune Tailscale lipsește sau este invalid. Reinstalează sau actualizează Asura pentru a-l restaura.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeAmbiguous" xml:space="preserve">
+    <value>Mai multe dispozitive vizibile corespund acestui nume de nod de ieșire. Folosește adresa IP Tailscale sau numele complet MagicDNS.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeCheckName" xml:space="preserve">
+    <value>Verifică dacă numele corespunde unui nod de ieșire vizibil și aprobat în tailnetul acestui client.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeFailed" xml:space="preserve">
+    <value>Tailscale s-a conectat, dar nu a putut selecta nodul de ieșire (cod de ieșire {exitCode}). {reason}</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeIsSelf" xml:space="preserve">
+    <value>Adresa selectată aparține chiar clientului privat Tailscale al Asura. Selectează un alt dispozitiv Tailscale ca nod de ieșire.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotAdvertised" xml:space="preserve">
+    <value>Tailscale a găsit dispozitivul, dar acesta nu oferă un nod de ieșire acestui client. Verifică anunțarea nodului de ieșire și aprobarea rutei.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotVisible" xml:space="preserve">
+    <value>Numele sau adresa IP selectată nu se află în harta de noduri a acestui client. Verifică vizibilitatea dispozitivului și accesul la nodul de ieșire în politica tailnetului sau încearcă adresa IP Tailscale a nodului.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeTimedOut" xml:space="preserve">
+    <value>Selectarea nodului de ieșire Tailscale nu a finalizat pasul curent de conectare la timp.</value>
+  </data>
+  <data name="NetworkTailscaleLoginFailed" xml:space="preserve">
+    <value>Clientul privat Tailscale nu s-a putut conecta (cod de ieșire {exitCode}). Verifică cheia de autentificare, serverul de control și aprobarea dispozitivului.</value>
+  </data>
+  <data name="NetworkTailscaleNotRunning" xml:space="preserve">
+    <value>Tailscale nu a raportat o sesiune activă. Verifică aprobarea dispozitivului în consola de administrare a tailnetului, apoi reîncearcă.</value>
+  </data>
+  <data name="NetworkTailscaleSelectingExitNodeProgress" xml:space="preserve">
+    <value>Se selectează nodul de ieșire Tailscale…</value>
+  </data>
+  <data name="NetworkTailscaleSignInLinkInvalid" xml:space="preserve">
+    <value>Tailscale a returnat un link de conectare invalid. Verifică serverul de control în setările rutei.</value>
+  </data>
+  <data name="NetworkTailscaleSignInProcessFailed" xml:space="preserve">
+    <value>Procesul de conectare Tailscale nu a putut rula. Încearcă să te conectezi din nou.</value>
+  </data>
+  <data name="NetworkTailscaleSignedIn" xml:space="preserve">
+    <value>Conectat la tailnetul „{tailnet}”.</value>
+  </data>
+  <data name="NetworkTailscaleSignedInDifferent" xml:space="preserve">
+    <value>Conectat la tailnetul „{tailnet}”, nu la „{previous}”, pe care această rută îl folosea anterior.</value>
+  </data>
+  <data name="NetworkTailscaleSocksUnavailable" xml:space="preserve">
+    <value>Tailscale raportează o sesiune activă, dar ascultătorul său local SOCKS este indisponibil.</value>
+  </data>
+  <data name="NetworkTailscaleStartingProgress" xml:space="preserve">
+    <value>Se pornește o rețea privată Tailscale în spațiul utilizatorului…</value>
+  </data>
+  <data name="NetworkTailscaleStatusUnreadable" xml:space="preserve">
+    <value>Configurarea Tailscale s-a finalizat, dar starea sa locală nu a putut fi citită.</value>
+  </data>
+  <data name="NetworkTailscaleStillAwaitingSignIn" xml:space="preserve">
+    <value>Încă se așteaptă aprobarea acestui dispozitiv de către Tailscale. Dacă pagina de conectare a folosit un alt cont Tailscale sau un tailnet al cărui plan s-a încheiat, Tailscale nu îl va aproba. Schimbă contul pe pagină, apoi conectează-te din nou.</value>
+  </data>
+  <data name="NetworkTailscaleWindowsUnavailable" xml:space="preserve">
+    <value>Un socket de control tailscaled privat, la nivel de aplicație, nu este încă disponibil pe Windows în această versiune. Asura nu va reutiliza serviciul Tailscale la nivel de sistem.</value>
+  </data>
+  <data name="NetworkVpnAuthenticationRejected" xml:space="preserve">
+    <value>{name} a respins autentificarea furnizată.</value>
+  </data>
+  <data name="NetworkVpnConfigurationMissing" xml:space="preserve">
+    <value>Conexiunea selectată nu conține o configurație {name}.</value>
+  </data>
+  <data name="NetworkVpnConnectCanceled" xml:space="preserve">
+    <value>Conectarea {name} a fost anulată.</value>
+  </data>
+  <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
+    <value>Se conectează {name} la ruta de pachete a spațiului de lucru…</value>
+  </data>
+  <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
+    <value>Se conectează {name} prin rețeaua userspace a aplicației…</value>
+  </data>
+  <data name="NetworkVpnEngineMissing" xml:space="preserve">
+    <value>Motorul {name} inclus lipsește. Reinstalează sau actualizează Asura.</value>
+  </data>
+  <data name="NetworkVpnEngineMissingOrInvalid" xml:space="preserve">
+    <value>Motorul {name} inclus lipsește sau nu este valid. Reinstalează sau actualizează Asura.</value>
+  </data>
+  <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
+    <value>Conexiunile spațiilor de lucru izolate trebuie să folosească gateway-ul de pachete al gazdei. Nu este necesar niciun software VPN în interiorul imaginii spațiului de lucru.</value>
+  </data>
+  <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Kill switch-ul VPN al spațiului de lucru nu a putut restabili traficul direct de ieșire al izolării.</value>
+  </data>
+  <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
+    <value>{name} nu a putut stabili ruta de pachete a spațiului de lucru.</value>
+  </data>
+  <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
+    <value>Nu s-a putut porni procesul userspace {name}.</value>
+  </data>
+  <data name="NetworkVpnProcessStopped" xml:space="preserve">
+    <value>Procesul VPN al aplicației s-a oprit neașteptat. Cod de ieșire: {exitCode}.</value>
+  </data>
+  <data name="NetworkVpnProcessStoppedRejected" xml:space="preserve">
+    <value>Procesul VPN al aplicației s-a oprit neașteptat. Cod de ieșire: {exitCode}. Serverul VPN a respins autentificarea.</value>
+  </data>
+  <data name="NetworkVpnProcessUnmonitored" xml:space="preserve">
+    <value>Procesul VPN al aplicației nu a mai putut fi monitorizat.</value>
+  </data>
+  <data name="NetworkVpnSessionEstablished" xml:space="preserve">
+    <value>{name} și-a stabilit sesiunea VPN la nivel de aplicație.</value>
+  </data>
+  <data name="NetworkVpnSocksRouteNotReady" xml:space="preserve">
+    <value>{name} nu a expus o rută SOCKS5 pregătită la nivel de aplicație.</value>
+  </data>
+  <data name="NetworkVpnStepTimedOut" xml:space="preserve">
+    <value>{name} nu a finalizat la timp pasul curent de conectare.</value>
+  </data>
+  <data name="NetworkingAddRouteButtonName" xml:space="preserve">
+    <value>Adaugă o rută</value>
+  </data>
+  <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
+    <value>Fiecare spațiu de lucru folosește această setare, dacă nu este înlocuită de propriile setări.</value>
+  </data>
+  <data name="NetworkingDefaultGroupHeading" xml:space="preserve">
+    <value>Implicit pentru spațiile de lucru</value>
+  </data>
+  <data name="NetworkingDefaultRouteDescription" xml:space="preserve">
+    <value>„Direct” folosește rețeaua proprie a acestui computer.</value>
+  </data>
+  <data name="NetworkingDefaultRouteLabel" xml:space="preserve">
+    <value>Rută</value>
+  </data>
+  <data name="NetworkingDefaultRouteName" xml:space="preserve">
+    <value>Rută implicită</value>
+  </data>
+  <data name="NetworkingDefaultRouteProblemName" xml:space="preserve">
+    <value>Problemă cu ruta implicită</value>
+  </data>
+  <data name="NetworkingDeleteRouteButtonName" xml:space="preserve">
+    <value>Șterge ruta selectată</value>
+  </data>
+  <data name="NetworkingDeleteRouteTooltip" xml:space="preserve">
+    <value>Șterge ruta…</value>
+  </data>
+  <data name="NetworkingDescription" xml:space="preserve">
+    <value>Trimite traficul spațiilor de lucru printr-un proxy sau VPN salvat. Fiecare spațiu de lucru urmează setarea implicită de mai jos sau își alege propria rută.</value>
+  </data>
+  <data name="NetworkingHeading" xml:space="preserve">
+    <value>Rețea</value>
+  </data>
+  <data name="NetworkingKillSwitchDescription" xml:space="preserve">
+    <value>Blochează traficul rutat atunci când ruta eșuează, în loc să se conecteze direct. Programele care ignoră setările de proxy nu sunt oprite; izolează un spațiu de lucru atunci când fiecare proces trebuie restricționat.</value>
+  </data>
+  <data name="NetworkingKillSwitchLabel" xml:space="preserve">
+    <value>Kill switch</value>
+  </data>
+  <data name="NetworkingKillSwitchName" xml:space="preserve">
+    <value>Kill switch implicit</value>
+  </data>
+  <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
+    <value>Mută în spațiul de lucru</value>
+  </data>
+  <data name="NetworkingNewRouteTooltip" xml:space="preserve">
+    <value>Rută nouă…</value>
+  </data>
+  <data name="NetworkingNoRoutesText" xml:space="preserve">
+    <value>Adaugă un proxy sau un VPN, apoi alege-l ca rută implicită sau pune-l la dispoziția unui spațiu de lucru.</value>
+  </data>
+  <data name="NetworkingNoRoutesTitle" xml:space="preserve">
+    <value>Încă nu există rute</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
+    <value>Acestea păstrează rute pe care numai ele le pot folosi. Deschide setările de rețea ale unui spațiu de lucru pentru a le vedea.</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
+    <value>Spații de lucru cu propriile rute</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
+    <value>Acestea au propriile setări de rețea, așa că modificările de aici nu se aplică asupra lor.</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesLabel" xml:space="preserve">
+    <value>Spații de lucru cu propriile setări</value>
+  </data>
+  <data name="NetworkingRoutesDescription" xml:space="preserve">
+    <value>Proxy-uri și VPN-uri salvate care pot fi puse la dispoziția fiecărui spațiu de lucru. Acreditările rămân în {store}.</value>
+  </data>
+  <data name="NetworkingRoutesHeading" xml:space="preserve">
+    <value>Rute</value>
+  </data>
+  <data name="NewConnectionCredentialButtonName" xml:space="preserve">
+    <value>Acreditare nouă pentru conexiune</value>
+  </data>
+  <data name="NewConnectionEllipsis" xml:space="preserve">
+    <value>Conexiune nouă…</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Conexiune nouă</value>
+  </data>
+  <data name="NewCredentialButton" xml:space="preserve">
+    <value>Acreditare nouă…</value>
+  </data>
+  <data name="NewFileCredentialButtonName" xml:space="preserve">
+    <value>Acreditare nouă pentru conexiune de fișiere</value>
+  </data>
+  <data name="NewPassphraseButton" xml:space="preserve">
+    <value>Frază de acces nouă…</value>
+  </data>
+  <data name="NewPassphraseButtonName" xml:space="preserve">
+    <value>Frază de acces nouă pentru cheia privată</value>
+  </data>
+  <data name="NewRouteDefaultName" xml:space="preserve">
+    <value>Rută nouă</value>
+  </data>
+  <data name="NewRouteTitle" xml:space="preserve">
+    <value>Rută nouă</value>
+  </data>
+  <data name="NoCredentialDetail" xml:space="preserve">
+    <value>Nu folosi o acreditare pentru acest câmp.</value>
+  </data>
+  <data name="NoPassphraseOption" xml:space="preserve">
+    <value>Fără frază de acces</value>
+  </data>
+  <data name="NoPreviouslyTrustedKey" xml:space="preserve">
+    <value>Nicio cheie de încredere anterioară</value>
+  </data>
+  <data name="NoRoutesOfferedMenuItem" xml:space="preserve">
+    <value>Nicio rută oferită</value>
+  </data>
+  <data name="NoStoredCredentialOption" xml:space="preserve">
+    <value>Nicio acreditare stocată</value>
+  </data>
+  <data name="OpenNetworkingSettingsName" xml:space="preserve">
+    <value>Deschide setările de rețea</value>
+  </data>
+  <data name="OpenRouteBeforeSaving" xml:space="preserve">
+    <value>Deschide o rută înainte de a o salva.</value>
+  </data>
+  <data name="OpenRouteBeforeTesting" xml:space="preserve">
+    <value>Deschide o rută înainte de a o testa.</value>
+  </data>
+  <data name="OpenVpnConfigurationHint" xml:space="preserve">
+    <value>Fișierul de configurare al clientului, stocat în {store}.</value>
+  </data>
+  <data name="OpenVpnPasswordHint" xml:space="preserve">
+    <value>Opțional. Fără o parolă stocată, vei fi întrebat de fiecare dată când ruta se conectează.</value>
+  </data>
+  <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
+    <value>Acreditare profil OpenVPN</value>
+  </data>
+  <data name="OpenVpnProfileReferenceRequired" xml:space="preserve">
+    <value>Introdu referința acreditării pentru profilul OpenVPN.</value>
+  </data>
+  <data name="OpenVpnUsernameFieldName" xml:space="preserve">
+    <value>Nume de utilizator OpenVPN</value>
+  </data>
+  <data name="OpenVpnUsernameHint" xml:space="preserve">
+    <value>Pentru autentificarea cu parolă, cum ar fi Proton VPN. Lasă gol pentru profilurile doar cu certificat.</value>
+  </data>
+  <data name="OpeningRepositoryStatus" xml:space="preserve">
+    <value>Se deschide repository-ul</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Opțional.</value>
+  </data>
+  <data name="OptionalPlaceholder" xml:space="preserve">
+    <value>Opțional</value>
+  </data>
+  <data name="PanelConnectionFilterName" xml:space="preserve">
+    <value>Filtrează conexiunile salvate</value>
+  </data>
+  <data name="PanelConnectionFilterPlaceholder" xml:space="preserve">
+    <value>Filtrează conexiunile</value>
+  </data>
+  <data name="PanelConnectionNewButtonName" xml:space="preserve">
+    <value>Creează și conectează o conexiune nouă</value>
+  </data>
+  <data name="PanelConnectionNoMatches" xml:space="preserve">
+    <value>Nicio conexiune salvată potrivită.</value>
+  </data>
+  <data name="PanelConnectionSelectorName" xml:space="preserve">
+    <value>Conexiune: {name}</value>
+  </data>
+  <data name="PassphraseOptionalLabel" xml:space="preserve">
+    <value>Frază de acces (opțional)</value>
+  </data>
+  <data name="PassphraseValueHint" xml:space="preserve">
+    <value>Introdu fraza de acces care deblochează cheia privată.</value>
+  </data>
+  <data name="PasswordNeedsUsername" xml:space="preserve">
+    <value>O parolă necesită un nume de utilizator. Introdu numele de utilizator sau elimină parola.</value>
+  </data>
+  <data name="PasswordPromptCanceled" xml:space="preserve">
+    <value>Solicitarea parolei a fost anulată.</value>
+  </data>
+  <data name="PasswordPromptFailed" xml:space="preserve">
+    <value>Asura nu a putut afișa solicitarea parolei. Încearcă să te conectezi din nou.</value>
+  </data>
+  <data name="PasswordPromptNoWindow" xml:space="preserve">
+    <value>„{name}” necesită o parolă, dar nu este deschisă nicio fereastră Asura pentru a o cere. Deschide o fereastră, apoi conectează-te din nou.</value>
+  </data>
+  <data name="PasswordRequiredToConnect" xml:space="preserve">
+    <value>Introdu o parolă pentru a te conecta la „{name}”.</value>
+  </data>
+  <data name="PasswordSecretReferenceRequired" xml:space="preserve">
+    <value>Referința secretului pentru parolă este obligatorie.</value>
+  </data>
+  <data name="PasswordValueHint" xml:space="preserve">
+    <value>Introdu parola pentru această conexiune.</value>
+  </data>
+  <data name="PreparingCredentialsDetail" xml:space="preserve">
+    <value>Se pregătesc acreditările…</value>
+  </data>
+  <data name="PreviousCredentialNotReplaced" xml:space="preserve">
+    <value>Acreditarea anterioară nu a putut fi înlocuită deoarece {store} nu a eliminat-o. Încearcă din nou.</value>
+  </data>
+  <data name="PrivateKeyPassphrasePickerName" xml:space="preserve">
+    <value>Frază de acces a cheii private</value>
+  </data>
+  <data name="PrivateKeySecretReferenceRequired" xml:space="preserve">
+    <value>Referința secretului pentru cheia privată este obligatorie.</value>
+  </data>
+  <data name="PrivateKeyValueHint" xml:space="preserve">
+    <value>Lipește cheia privată completă, inclusiv liniile BEGIN și END.</value>
+  </data>
+  <data name="ProgressAuthenticating" xml:space="preserve">
+    <value>Se autentifică</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Se construiește planul de lansare</value>
+  </data>
+  <data name="ProgressCheckingCredentials" xml:space="preserve">
+    <value>Se verifică acreditările</value>
+  </data>
+  <data name="ProgressDetectingRuntime" xml:space="preserve">
+    <value>Se detectează runtime-ul</value>
+  </data>
+  <data name="ProgressInspectingHostKey" xml:space="preserve">
+    <value>Se inspectează cheia gazdei</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Se sondează endpoint-ul</value>
+  </data>
+  <data name="ProgressReconnecting" xml:space="preserve">
+    <value>Se reconectează</value>
+  </data>
+  <data name="ProgressTestComplete" xml:space="preserve">
+    <value>Test finalizat</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Se validează profilul</value>
+  </data>
+  <data name="PromptCredentialDetail" xml:space="preserve">
+    <value>Parola este folosită doar pentru acea conexiune și nu este stocată.</value>
+  </data>
+  <data name="PromptOnEachConnectionOption" xml:space="preserve">
+    <value>Întreabă la fiecare conectare</value>
+  </data>
+  <data name="ProxyHostFieldName" xml:space="preserve">
+    <value>Gazdă proxy</value>
+  </data>
+  <data name="ProxyHostInvalid" xml:space="preserve">
+    <value>Introdu numele de gazdă sau adresa IP a proxy-ului, fără spații, bare oblice sau o schemă precum http://.</value>
+  </data>
+  <data name="ProxyPortFieldName" xml:space="preserve">
+    <value>Port proxy</value>
+  </data>
+  <data name="ProxyPortInvalid" xml:space="preserve">
+    <value>Introdu un port proxy între 1 și 65535.</value>
+  </data>
+  <data name="ProxyProtocolLabel" xml:space="preserve">
+    <value>Protocol</value>
+  </data>
+  <data name="ProxyProtocolPickerName" xml:space="preserve">
+    <value>Protocol proxy</value>
+  </data>
+  <data name="ProxyReadyDetail" xml:space="preserve">
+    <value>Proxy-ul a trecut verificarea pe acest computer. Atașarea la spațiul de lucru izolat este verificată atunci când ruta este selectată într-un spațiu de lucru.</value>
+  </data>
+  <data name="ProxyUsernameFieldName" xml:space="preserve">
+    <value>Nume de utilizator proxy</value>
+  </data>
+  <data name="ProxyUsernameHint" xml:space="preserve">
+    <value>Necesar atunci când folosești o parolă.</value>
+  </data>
+  <data name="ReadingRouteCredentialsDetail" xml:space="preserve">
+    <value>Se citesc acreditările acestei rute din {store}…</value>
+  </data>
+  <data name="RecoveryEditProfile" xml:space="preserve">
+    <value>Editează conexiunea, apoi încearcă din nou.</value>
+  </data>
+  <data name="RecoveryGrantPermission" xml:space="preserve">
+    <value>Permite accesul în setările sistemului, apoi încearcă din nou.</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Instalează-l, apoi încearcă din nou.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Verifică setările de autentificare, apoi încearcă din nou.</value>
+  </data>
+  <data name="RecoveryReviewHostKey" xml:space="preserve">
+    <value>Verifică cheia gazdei, apoi conectează-te din nou.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Alege un container care rulează, apoi încearcă din nou.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Alege o distribuție WSL instalată, apoi încearcă din nou.</value>
+  </data>
+  <data name="RecoveryUnlockSecretStore" xml:space="preserve">
+    <value>Deblochează {store}, apoi încearcă din nou.</value>
+  </data>
+  <data name="ReferencedConnectionMissingDetail" xml:space="preserve">
+    <value>Conexiunea SSH salvată la care făcea referire acest profil nu mai există. Introdu endpoint-ul manual sau alege altă conexiune salvată.</value>
+  </data>
+  <data name="ReferencedConnectionMissingStatus" xml:space="preserve">
+    <value>Conexiunea referențiată lipsește</value>
+  </data>
+  <data name="ReferencedConnectionNoLongerExists" xml:space="preserve">
+    <value>Conexiunea referențiată nu mai există.</value>
+  </data>
+  <data name="RemoteRootLabel" xml:space="preserve">
+    <value>Rădăcină la distanță</value>
+  </data>
+  <data name="ReopenSignInMenuItem" xml:space="preserve">
+    <value>Deschide din nou pagina de conectare</value>
+  </data>
+  <data name="ReopenSignInName" xml:space="preserve">
+    <value>Deschide din nou pagina de conectare la rețea</value>
+  </data>
+  <data name="ReplaceTrustedKeyButton" xml:space="preserve">
+    <value>Înlocuiește cheia de încredere…</value>
+  </data>
+  <data name="ReplaceTrustedKeyConfirm" xml:space="preserve">
+    <value>Înlocuiește cheia de încredere</value>
+  </data>
+  <data name="ReplacementValueRequired" xml:space="preserve">
+    <value>Introdu o valoare de înlocuire înainte de a roti acreditarea.</value>
+  </data>
+  <data name="RepositoryBrowseRefusedFallback" xml:space="preserve">
+    <value>Asura nu poate răsfoi după un repository cu aceste setări. Verifică valorile pentru gazdă și autentificare, apoi încearcă din nou.</value>
+  </data>
+  <data name="RepositoryNotOpenedStatus" xml:space="preserve">
+    <value>Repository-ul nu a fost deschis</value>
+  </data>
+  <data name="RepositoryOpenedDetail" xml:space="preserve">
+    <value>Repository Git la {path}.</value>
+  </data>
+  <data name="RepositoryOpenedStatus" xml:space="preserve">
+    <value>Repository deschis</value>
+  </data>
+  <data name="RepositoryPathFieldName" xml:space="preserve">
+    <value>Cale repository Git</value>
+  </data>
+  <data name="RepositoryPathHint" xml:space="preserve">
+    <value>Conexiunea se deschide în acest repository.</value>
+  </data>
+  <data name="RepositoryPathLabel" xml:space="preserve">
+    <value>Cale repository</value>
+  </data>
+  <data name="RepositoryPathRequired" xml:space="preserve">
+    <value>Calea repository-ului este obligatorie.</value>
+  </data>
+  <data name="ResolvingRepositoryDetail" xml:space="preserve">
+    <value>Se rezolvă {path} pe țintă…</value>
+  </data>
+  <data name="ReviewHostKeyButton" xml:space="preserve">
+    <value>Verifică cheia gazdei…</value>
+  </data>
+  <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
+    <value>Un spațiu de lucru este conectat cu aceste setări Tailscale. Sesiunea sa autentificată este activă; nu este necesară o conectare suplimentară.</value>
+  </data>
+  <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
+    <value>Rută deja conectată</value>
+  </data>
+  <data name="RouteConnectFailed" xml:space="preserve">
+    <value>Asura nu s-a putut conecta. Verifică setările rutei, apoi încearcă din nou.</value>
+  </data>
+  <data name="RouteConnectionTestUnavailable" xml:space="preserve">
+    <value>Testele de conexiune sunt indisponibile până când pot folosi ruta de rețea activă a spațiului de lucru.</value>
+  </data>
+  <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
+    <value>{store} nu a putut furniza detaliile acreditării pentru această rută.</value>
+  </data>
+  <data name="RouteDeleteFailed" xml:space="preserve">
+    <value>Asura nu a putut șterge ruta. Încearcă din nou.</value>
+  </data>
+  <data name="RouteDeleted" xml:space="preserve">
+    <value>S-a șters {name}.</value>
+  </data>
+  <data name="RouteDeletedCredentialNotRemoved" xml:space="preserve">
+    <value>S-a șters „{name}”, dar o acreditare nu a putut fi eliminată din {store}. Șterge-o din Setări › Securitate și secrete.</value>
+  </data>
+  <data name="RouteDraftDiscardedCredentialNotRemoved" xml:space="preserve">
+    <value>Ciorna rutei a fost abandonată, dar o acreditare nefolosită nu a putut fi eliminată din {store}. Șterge-o din Setări › Securitate și secrete.</value>
+  </data>
+  <data name="RouteEditorSubtitle" xml:space="preserve">
+    <value>Conexiunea stochează referințe către acreditări; valorile rămân în {store}.</value>
+  </data>
+  <data name="RouteKindAnyConnectDescription" xml:space="preserve">
+    <value>Gateway compatibil Cisco AnyConnect prin OpenConnect.</value>
+  </data>
+  <data name="RouteKindOpenVpnDescription" xml:space="preserve">
+    <value>Profil de client OpenVPN stocat în {store}.</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteKindProxyDescription" xml:space="preserve">
+    <value>Proxy SOCKS5, HTTP sau HTTPS.</value>
+  </data>
+  <data name="RouteKindTailscaleDescription" xml:space="preserve">
+    <value>Nod de ieșire Tailscale pentru traficul spațiului de lucru.</value>
+  </data>
+  <data name="RouteKindWireGuardDescription" xml:space="preserve">
+    <value>Configurație de client WireGuard stocată în {store}.</value>
+  </data>
+  <data name="RouteNameFieldName" xml:space="preserve">
+    <value>Numele rutei</value>
+  </data>
+  <data name="RouteNamePlaceholder" xml:space="preserve">
+    <value>VPN birou</value>
+  </data>
+  <data name="RouteNameRequired" xml:space="preserve">
+    <value>Introdu un nume pentru această rută.</value>
+  </data>
+  <data name="RouteNoLongerExists" xml:space="preserve">
+    <value>Acea rută nu mai există.</value>
+  </data>
+  <data name="RoutePasswordHint" xml:space="preserve">
+    <value>O parolă stocată sau o solicitare de fiecare dată când ruta se conectează.</value>
+  </data>
+  <data name="RouteSaveFailed" xml:space="preserve">
+    <value>Asura nu a putut salva ruta. Încearcă din nou.</value>
+  </data>
+  <data name="RouteSaveFailedCredentialNotRemoved" xml:space="preserve">
+    <value>{message} O acreditare nefolosită nu a putut fi eliminată din {store}.</value>
+  </data>
+  <data name="RouteSaveRefusedFallback" xml:space="preserve">
+    <value>Asura nu poate salva ruta cu aceste setări. Verifică fiecare valoare, apoi salvează din nou.</value>
+  </data>
+  <data name="RouteSaved" xml:space="preserve">
+    <value>S-a salvat {name}.</value>
+  </data>
+  <data name="RouteSavedCredentialNotRemoved" xml:space="preserve">
+    <value>S-a salvat „{name}”, dar o acreditare veche nu a putut fi eliminată din {store}. Șterge-o din Setări › Securitate și secrete.</value>
+  </data>
+  <data name="RouteSettingsControlCharacters" xml:space="preserve">
+    <value>Elimină întreruperile de linie și celelalte caractere de control din setările rutei.</value>
+  </data>
+  <data name="RouteSettingsNeedAttentionStatus" xml:space="preserve">
+    <value>Setările necesită atenție</value>
+  </data>
+  <data name="RouteSettingsUnusable" xml:space="preserve">
+    <value>Asura nu poate folosi aceste setări ale rutei. Verifică fiecare câmp, apoi încearcă din nou.</value>
+  </data>
+  <data name="RouteSettingsValid" xml:space="preserve">
+    <value>Setările rutei sunt valide.</value>
+  </data>
+  <data name="RouteStatusValid" xml:space="preserve">
+    <value>Valid</value>
+  </data>
+  <data name="RouteTestCanceledDetail" xml:space="preserve">
+    <value>Testul a fost anulat și conexiunea sa temporară a fost închisă.</value>
+  </data>
+  <data name="RouteTestCleanupFailedDetail" xml:space="preserve">
+    <value>Asura nu a putut închide complet conexiunea de test. Repornește Asura înainte de a folosi această rută.</value>
+  </data>
+  <data name="RouteTestCleanupFailedStatus" xml:space="preserve">
+    <value>Curățarea a eșuat</value>
+  </data>
+  <data name="RouteTestCouldNotFinish" xml:space="preserve">
+    <value>Asura nu a putut finaliza testarea rutei. Încearcă din nou.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedDetail" xml:space="preserve">
+    <value>O acreditare temporară de test nu a putut fi eliminată din {store}. Anulează ciorna pentru a încerca din nou.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedStatus" xml:space="preserve">
+    <value>Curățarea acreditării a eșuat</value>
+  </data>
+  <data name="RouteTestNotTestedDetail" xml:space="preserve">
+    <value>Testează ciorna curentă fără a o salva.</value>
+  </data>
+  <data name="RouteTestRefusedFallback" xml:space="preserve">
+    <value>Asura nu poate testa ruta cu aceste setări. Verifică fiecare valoare, apoi testează din nou.</value>
+  </data>
+  <data name="RouteTestResultName" xml:space="preserve">
+    <value>Rezultatul testului rutei</value>
+  </data>
+  <data name="RouteTestUnavailableDetail" xml:space="preserve">
+    <value>Testarea unei rute nu este disponibilă în această versiune de Asura.</value>
+  </data>
+  <data name="RouteTestUnavailableStatus" xml:space="preserve">
+    <value>Test indisponibil</value>
+  </data>
+  <data name="RouteTypePickerName" xml:space="preserve">
+    <value>Tip de rută</value>
+  </data>
+  <data name="RouteUsageDefaultRoute" xml:space="preserve">
+    <value>Rută implicită</value>
+  </data>
+  <data name="RouteUsageUsedBy" xml:space="preserve">
+    <value>Folosită de {names}</value>
+  </data>
+  <data name="S3BucketLabel" xml:space="preserve">
+    <value>Bucket</value>
+  </data>
+  <data name="S3CredentialValueHint" xml:space="preserve">
+    <value>Pentru S3, introdu JSON cu accessKeyId, secretAccessKey și, opțional, sessionToken.</value>
+  </data>
+  <data name="S3ForcePathStyleCheckBox" xml:space="preserve">
+    <value>Forțează cererile de tip path-style</value>
+  </data>
+  <data name="S3Heading" xml:space="preserve">
+    <value>S3 / compatibil S3</value>
+  </data>
+  <data name="S3InitialPrefixLabel" xml:space="preserve">
+    <value>Prefix inițial</value>
+  </data>
+  <data name="S3InitialPrefixPlaceholder" xml:space="preserve">
+    <value>Opțional/cale/prefix</value>
+  </data>
+  <data name="S3RegionLabel" xml:space="preserve">
+    <value>Regiune</value>
+  </data>
+  <data name="S3ServiceUriLabel" xml:space="preserve">
+    <value>URI serviciu</value>
+  </data>
+  <data name="S3ServiceUriPlaceholder" xml:space="preserve">
+    <value>Endpoint HTTPS opțional pentru servicii compatibile</value>
+  </data>
+  <data name="SaveConnectionCheckBox" xml:space="preserve">
+    <value>Salvează conexiunea</value>
+  </data>
+  <data name="SaveConnectionCheckBoxName" xml:space="preserve">
+    <value>Salvează această conexiune pentru mai târziu</value>
+  </data>
+  <data name="SaveRouteButton" xml:space="preserve">
+    <value>Salvează ruta</value>
+  </data>
+  <data name="SavedCredentialHeading" xml:space="preserve">
+    <value>Acreditare salvată</value>
+  </data>
+  <data name="SavedCredentialUnavailableOption" xml:space="preserve">
+    <value>Acreditarea salvată nu este disponibilă</value>
+  </data>
+  <data name="SavedSshConnectionPickerName" xml:space="preserve">
+    <value>Folosește o conexiune SSH salvată</value>
+  </data>
+  <data name="SavedSshSourceManual" xml:space="preserve">
+    <value>Introdu manual</value>
+  </data>
+  <data name="SavedSshSourceManualHint" xml:space="preserve">
+    <value>Introdu gazda și acreditările mai jos.</value>
+  </data>
+  <data name="SavedSshSourceReferenceHint" xml:space="preserve">
+    <value>Folosește gazda și acreditările acestei conexiuni. Modificările aduse acesteia se aplică și aici.</value>
+  </data>
+  <data name="SecretEditorCredentialIdLabel" xml:space="preserve">
+    <value>ID acreditare</value>
+  </data>
+  <data name="SecretEditorLabelHint" xml:space="preserve">
+    <value>Modificarea etichetei nu schimbă locurile în care este folosită această acreditare.</value>
+  </data>
+  <data name="SecretEditorReplacementValueHint" xml:space="preserve">
+    <value>Rotația înlocuiește valoarea stocată pe loc, astfel încât dependențele nu trebuie editate.</value>
+  </data>
+  <data name="SecretEditorReplacementValueLabel" xml:space="preserve">
+    <value>Valoare de înlocuire</value>
+  </data>
+  <data name="SecretEditorReplacementValuePlaceholder" xml:space="preserve">
+    <value>Introdu o valoare nouă pentru rotație</value>
+  </data>
+  <data name="SecretEditorRotateValueButton" xml:space="preserve">
+    <value>Rotește valoarea</value>
+  </data>
+  <data name="SecretEditorSaveLabelButton" xml:space="preserve">
+    <value>Salvează eticheta</value>
+  </data>
+  <data name="SecretEditorSubtitle" xml:space="preserve">
+    <value>Valorile rămân în {store} și nu sunt afișate niciodată.</value>
+  </data>
+  <data name="SecretEditorTitle" xml:space="preserve">
+    <value>Gestionează acreditarea</value>
+  </data>
+  <data name="SecretStoreLocalVault" xml:space="preserve">
+    <value>seiful local</value>
+  </data>
+  <data name="SecretStoreReadFailed" xml:space="preserve">
+    <value>Asura nu a putut citi {store}. Verifică dacă este deblocat, apoi încearcă din nou.</value>
+  </data>
+  <data name="SecretStoreSaveIn" xml:space="preserve">
+    <value>Salvează în {store}</value>
+  </data>
+  <data name="SecretStoreStoredIn" xml:space="preserve">
+    <value>Stocat în {store}</value>
+  </data>
+  <data name="SecretStoreUnreachable" xml:space="preserve">
+    <value>Asura nu poate accesa {store}, așa că nu poate stoca acreditarea. Încearcă din nou mai târziu.</value>
+  </data>
+  <data name="SftpDescription" xml:space="preserve">
+    <value>SFTP folosește aceeași conexiune SSH și aceleași acreditări ca terminalul.</value>
+  </data>
+  <data name="ShellExecutableHint" xml:space="preserve">
+    <value>Lasă gol pentru a folosi shell-ul implicit al gazdei.</value>
+  </data>
+  <data name="ShellExecutableLabel" xml:space="preserve">
+    <value>Executabil shell</value>
+  </data>
+  <data name="SmbCredentialModeGuest" xml:space="preserve">
+    <value>Vizitator</value>
+  </data>
+  <data name="SmbCredentialModeUsernamePassword" xml:space="preserve">
+    <value>Nume de utilizator și parolă</value>
+  </data>
+  <data name="SmbDomainLabel" xml:space="preserve">
+    <value>Domeniu</value>
+  </data>
+  <data name="SmbServerLabel" xml:space="preserve">
+    <value>Server</value>
+  </data>
+  <data name="SmbShareLabel" xml:space="preserve">
+    <value>Partajare</value>
+  </data>
+  <data name="SshConnectionLabel" xml:space="preserve">
+    <value>Conexiune SSH</value>
+  </data>
+  <data name="SshHostKeyPolicyAcceptNew" xml:space="preserve">
+    <value>Acceptă cheile noi</value>
+  </data>
+  <data name="SshHostKeyPolicyInsecureIgnore" xml:space="preserve">
+    <value>Ignoră (nesigur)</value>
+  </data>
+  <data name="SshHostKeyPolicyNotApplicable" xml:space="preserve">
+    <value>Nu se aplică</value>
+  </data>
+  <data name="SshHostKeyPolicyStrict" xml:space="preserve">
+    <value>Strict</value>
+  </data>
+  <data name="SshHostRequired" xml:space="preserve">
+    <value>Gazda SSH este obligatorie.</value>
+  </data>
+  <data name="SshServerIdentityNeedsReview" xml:space="preserve">
+    <value>Identitatea serverului SSH necesită verificare</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyChanged" xml:space="preserve">
+    <value>Cheia de gazdă a serverului SSH s-a schimbat. Verifică conexiunea înainte de a ruta browserul.</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyUntrusted" xml:space="preserve">
+    <value>Cheia de gazdă a serverului SSH nu este de încredere. Verifică conexiunea înainte de a ruta browserul.</value>
+  </data>
+  <data name="SshTunnelBrowserIdentityUnverified" xml:space="preserve">
+    <value>Identitatea serverului SSH nu a fost verificată.</value>
+  </data>
+  <data name="SshTunnelBrowserNoIdentity" xml:space="preserve">
+    <value>Nu există nicio identitate SSH disponibilă pentru a ruta browserul.</value>
+  </data>
+  <data name="SshTunnelBrowserNotSsh" xml:space="preserve">
+    <value>„{connection}” nu este o conexiune SSH, așa că browserul nu poate trece prin ea.</value>
+  </data>
+  <data name="SshTunnelBrowserUsernameRequired" xml:space="preserve">
+    <value>Profilul SSH necesită un nume de utilizator explicit pentru a ruta un browser.</value>
+  </data>
+  <data name="SshTunnelCredentialReadFailed" xml:space="preserve">
+    <value>Asura nu a putut citi acreditarea SSH din {store}. Verifică dacă este deblocat, apoi încearcă din nou.</value>
+  </data>
+  <data name="SshTunnelCredentialsRejected" xml:space="preserve">
+    <value>Serverul nu a acceptat acreditările. Verifică numele de utilizator și parola sau cheia din conexiune, apoi încearcă din nou.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyChanged" xml:space="preserve">
+    <value>Cheia de gazdă a serverului SSH s-a schimbat. Verifică conexiunea înainte de tunelare.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyUntrusted" xml:space="preserve">
+    <value>Cheia de gazdă a serverului SSH nu este de încredere. Verifică conexiunea înainte de tunelare.</value>
+  </data>
+  <data name="SshTunnelDatabaseNoIdentity" xml:space="preserve">
+    <value>Nu există nicio identitate SSH disponibilă pentru a tunela această conexiune.</value>
+  </data>
+  <data name="SshTunnelDatabaseUsernameRequired" xml:space="preserve">
+    <value>Profilul SSH necesită un nume de utilizator explicit pentru a tunela o bază de date.</value>
+  </data>
+  <data name="SshTunnelHostKeyStoreInvalid" xml:space="preserve">
+    <value>Depozitul de chei de gazdă SSH de încredere este indisponibil sau are format greșit.</value>
+  </data>
+  <data name="SshTunnelLabel" xml:space="preserve">
+    <value>Tunel SSH</value>
+  </data>
+  <data name="SshTunnelNoResponse" xml:space="preserve">
+    <value>Serverul nu a răspuns. Verifică dacă gazda este accesibilă, apoi încearcă din nou.</value>
+  </data>
+  <data name="SshTunnelOpenFailed" xml:space="preserve">
+    <value>{target, select, browser {Asura nu a putut deschide ruta de browser prin „{connection}”.} other {Asura nu a putut deschide tunelul SSH prin „{connection}”.}}</value>
+  </data>
+  <data name="SshTunnelPickerName" xml:space="preserve">
+    <value>Conexiune tunel SSH</value>
+  </data>
+  <data name="SshTunnelRetry" xml:space="preserve">
+    <value>Încearcă din nou. Dacă continuă să eșueze, testează conexiunea în Setări.</value>
+  </data>
+  <data name="StartupCommandLabel" xml:space="preserve">
+    <value>Comandă de pornire</value>
+  </data>
+  <data name="StartupCommandPlaceholder" xml:space="preserve">
+    <value>Comandă opțională rulată în shell</value>
+  </data>
+  <data name="StartupCommandSingleLine" xml:space="preserve">
+    <value>Comanda de pornire trebuie să fie pe o singură linie. Elimină întreruperile de linie și taburile din ea.</value>
+  </data>
+  <data name="StorePasswordInSecretStore" xml:space="preserve">
+    <value>Stochează parola în {store}</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedDetail" xml:space="preserve">
+    <value>Asura nu a putut actualiza parola pentru „{name}”. Este posibil ca ruta să se fi schimbat cât timp această fereastră a fost deschisă sau ca {store} să fie blocat.</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedHeading" xml:space="preserve">
+    <value>Parola stocată nu a fost actualizată</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedNotice" xml:space="preserve">
+    <value>Ruta rămâne conectată. Poți înlocui parola stocată în Setări › Rețea.</value>
+  </data>
+  <data name="StoredPasswordNote" xml:space="preserve">
+    <value>Pentru această conexiune este stocată o parolă. Dacă lași câmpul gol, aceasta se păstrează; stocarea uneia noi o înlocuiește.</value>
+  </data>
+  <data name="StoredPasswordRejected" xml:space="preserve">
+    <value>Parola stocată a fost respinsă. Introdu o parolă de înlocuire pentru a reîncerca. După ce funcționează, poți alege dacă actualizezi parola stocată.</value>
+  </data>
+  <data name="StoredTunnelPasswordNote" xml:space="preserve">
+    <value>Pentru această conexiune este stocată o parolă de tunel. Dacă lași câmpul gol, aceasta se păstrează; stocarea uneia noi o înlocuiește.</value>
+  </data>
+  <data name="TailscaleAuthKeyHint" xml:space="preserve">
+    <value>Opțional. Fără o cheie stocată, autentifică-te folosind browserul implicit la conectare.</value>
+  </data>
+  <data name="TailscaleAuthKeyLabel" xml:space="preserve">
+    <value>Cheie de autentificare</value>
+  </data>
+  <data name="TailscaleControlServerFieldName" xml:space="preserve">
+    <value>Server de control Tailscale</value>
+  </data>
+  <data name="TailscaleControlServerHint" xml:space="preserve">
+    <value>URL HTTPS opțional pentru Headscale sau alt server de control.</value>
+  </data>
+  <data name="TailscaleControlServerLabel" xml:space="preserve">
+    <value>Server de control</value>
+  </data>
+  <data name="TailscaleExitNodeFieldName" xml:space="preserve">
+    <value>Nod de ieșire Tailscale</value>
+  </data>
+  <data name="TailscaleExitNodeLabel" xml:space="preserve">
+    <value>Nod de ieșire</value>
+  </data>
+  <data name="TailscaleExitNodePlaceholder" xml:space="preserve">
+    <value>nume-nod-iesire</value>
+  </data>
+  <data name="TestButton" xml:space="preserve">
+    <value>Testează</value>
+  </data>
+  <data name="TestFailureDetailsName" xml:space="preserve">
+    <value>Detaliile eșecului testului</value>
+  </data>
+  <data name="TestPassedStatus" xml:space="preserve">
+    <value>Test reușit</value>
+  </data>
+  <data name="TestRouteButton" xml:space="preserve">
+    <value>Testează ruta</value>
+  </data>
+  <data name="TestRouteButtonName" xml:space="preserve">
+    <value>Testează ruta</value>
+  </data>
+  <data name="TestingConnectionStatus" xml:space="preserve">
+    <value>Se testează conexiunea</value>
+  </data>
+  <data name="TestingEllipsis" xml:space="preserve">
+    <value>Se testează…</value>
+  </data>
+  <data name="TestingRouteStatus" xml:space="preserve">
+    <value>Se testează ruta</value>
+  </data>
+  <data name="TrustHostKeyButton" xml:space="preserve">
+    <value>Acordă încredere cheii gazdei…</value>
+  </data>
+  <data name="TrustHostKeyConfirm" xml:space="preserve">
+    <value>Acordă încredere cheii gazdei</value>
+  </data>
+  <data name="TrustHostKeyDialogTitle" xml:space="preserve">
+    <value>Ai încredere în această cheie de gazdă SSH?</value>
+  </data>
+  <data name="TunnelAuthenticationChoicePassword" xml:space="preserve">
+    <value>Parolă</value>
+  </data>
+  <data name="TunnelAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>Agent SSH</value>
+  </data>
+  <data name="TunnelAuthenticationPickerName" xml:space="preserve">
+    <value>Autentificare tunel</value>
+  </data>
+  <data name="TunnelHostFieldName" xml:space="preserve">
+    <value>Gazdă tunel</value>
+  </data>
+  <data name="TunnelPasswordFieldName" xml:space="preserve">
+    <value>Parolă tunel</value>
+  </data>
+  <data name="TunnelPortFieldName" xml:space="preserve">
+    <value>Port tunel</value>
+  </data>
+  <data name="TunnelUsernameFieldName" xml:space="preserve">
+    <value>Nume de utilizator tunel</value>
+  </data>
+  <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
+    <value>Dezactivează ruta spațiului de lucru</value>
+  </data>
+  <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
+    <value>Driverul {engine} din această versiune nu poate folosi un parametru în URL. Scrie conexiunea sub formă de perechi cheie=valoare.</value>
+  </data>
+  <data name="UnsupportedUrlParameters" xml:space="preserve">
+    <value>Driverul {engine} din această versiune nu recunoaște {names}. {count, plural, one {Elimină-l} few {Elimină-le} other {Elimină-le}} din URL sau scrie conexiunea sub formă de perechi cheie=valoare.</value>
+  </data>
+  <data name="UpdatePasswordButton" xml:space="preserve">
+    <value>Actualizează parola</value>
+  </data>
+  <data name="UpdateStoredPasswordDetail" xml:space="preserve">
+    <value>Parola de înlocuire a funcționat.</value>
+  </data>
+  <data name="UpdateStoredPasswordHeading" xml:space="preserve">
+    <value>Actualizezi parola stocată pentru „{name}”?</value>
+  </data>
+  <data name="UpdateStoredPasswordNotice" xml:space="preserve">
+    <value>În caz contrar, parola stocată rămâne neschimbată, iar această rută folosește parola de înlocuire până la deconectare.</value>
+  </data>
+  <data name="UseConnectionName" xml:space="preserve">
+    <value>Folosește conexiunea {name}</value>
+  </data>
+  <data name="UseFolderButton" xml:space="preserve">
+    <value>Folosește folderul</value>
+  </data>
+  <data name="UseRouteName" xml:space="preserve">
+    <value>Folosește ruta {name}</value>
+  </data>
+  <data name="UsernameOptionalLabel" xml:space="preserve">
+    <value>Nume de utilizator (opțional)</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>Se validează profilul…</value>
+  </data>
+  <data name="VerificationAllChecksPassed" xml:space="preserve">
+    <value>Toate verificările finalizate au reușit.</value>
+  </data>
+  <data name="VerificationConfigurationValid" xml:space="preserve">
+    <value>Configurația conexiunii este validă.</value>
+  </data>
+  <data name="VerificationConfigurationValidatedTerminal" xml:space="preserve">
+    <value>Referințele de runtime și de acreditare sunt valide. Acreditarea stocată este preluată doar la pornirea unui terminal.</value>
+  </data>
+  <data name="VerificationContainerReachable" xml:space="preserve">
+    <value>Containerul Docker este accesibil.</value>
+  </data>
+  <data name="VerificationDistributionReachable" xml:space="preserve">
+    <value>Distribuția WSL este accesibilă.</value>
+  </data>
+  <data name="VerificationEndpointAuthenticated" xml:space="preserve">
+    <value>Endpoint-ul SSH a acceptat autentificarea.</value>
+  </data>
+  <data name="VerificationRuntimeAvailable" xml:space="preserve">
+    <value>Runtime-ul local necesar este disponibil.</value>
+  </data>
+  <data name="WebDavBaseUriLabel" xml:space="preserve">
+    <value>URI de bază</value>
+  </data>
+  <data name="WebDavUsernamePlaceholder" xml:space="preserve">
+    <value>Gol când autentificarea nu este necesară</value>
+  </data>
+  <data name="WireGuardConfigurationCredentialLabel" xml:space="preserve">
+    <value>Acreditare configurație WireGuard</value>
+  </data>
+  <data name="WireGuardConfigurationReferenceRequired" xml:space="preserve">
+    <value>Introdu referința acreditării pentru configurația WireGuard.</value>
+  </data>
+  <data name="WorkingDirectoryLabel" xml:space="preserve">
+    <value>Director de lucru</value>
+  </data>
+  <data name="WorkspaceNetworkStatusName" xml:space="preserve">
+    <value>Starea rețelei spațiului de lucru: {status}</value>
+  </data>
+  <data name="WslDistributionLabel" xml:space="preserve">
+    <value>Distribuție</value>
+  </data>
+  <data name="WslDistributionRequired" xml:space="preserve">
+    <value>Distribuția WSL este obligatorie.</value>
+  </data>
+</root>

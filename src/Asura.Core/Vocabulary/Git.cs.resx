@@ -1,0 +1,3154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AbortOperationConfirm" xml:space="preserve">
+    <value>Přerušit operaci</value>
+  </data>
+  <data name="AbortOperationDetail" xml:space="preserve">
+    <value>Git obnoví stav před touto operací. Úpravy provedené při řešení konfliktů mohou být ztraceny.</value>
+  </data>
+  <data name="AbortOperationHeading" xml:space="preserve">
+    <value>{kind, select, Merge {Přerušit sloučení?} Rebase {Přerušit rebase?} CherryPick {Přerušit cherry-pick?} Revert {Přerušit revert?} Bisect {Přerušit bisect?} other {Přerušit operaci?}}</value>
+  </data>
+  <data name="ActivityFailureOutcome" xml:space="preserve">
+    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+  </data>
+  <data name="ActivityLogEmpty" xml:space="preserve">
+    <value>V tomto panelu zatím nejsou žádné operace.</value>
+  </data>
+  <data name="ActivityLogTitle" xml:space="preserve">
+    <value>Aktivita Gitu</value>
+  </data>
+  <data name="ActivityRefreshed" xml:space="preserve">
+    <value>Stav repozitáře aktualizován.</value>
+  </data>
+  <data name="ActivitySucceeded" xml:space="preserve">
+    <value>Úspěšné</value>
+  </data>
+  <data name="AddRemoteAction" xml:space="preserve">
+    <value>Přidat vzdálený repozitář</value>
+  </data>
+  <data name="AddRemoteTitle" xml:space="preserve">
+    <value>Přidat vzdálený repozitář</value>
+  </data>
+  <data name="AddWorktreeAction" xml:space="preserve">
+    <value>Přidat worktree</value>
+  </data>
+  <data name="AddWorktreeDetail" xml:space="preserve">
+    <value>Git na této cestě vytvoří propojený worktree a přepne v něm na počáteční revizi.</value>
+  </data>
+  <data name="AddWorktreeTitle" xml:space="preserve">
+    <value>Přidat worktree</value>
+  </data>
+  <data name="AuthorEmailField" xml:space="preserve">
+    <value>E-mail autora</value>
+  </data>
+  <data name="AuthorNameField" xml:space="preserve">
+    <value>Jméno autora</value>
+  </data>
+  <data name="BaseRevisionField" xml:space="preserve">
+    <value>Základní revize</value>
+  </data>
+  <data name="BisectBadRevisionField" xml:space="preserve">
+    <value>Známá chybná revize</value>
+  </data>
+  <data name="BisectCandidate" xml:space="preserve">
+    <value>Kandidát pro bisect: {sha}</value>
+  </data>
+  <data name="BisectFirstBad" xml:space="preserve">
+    <value>Bisect našel první chybný commit: {sha}</value>
+  </data>
+  <data name="BisectGoodRevisionField" xml:space="preserve">
+    <value>Známá správná revize</value>
+  </data>
+  <data name="BranchNameField" xml:space="preserve">
+    <value>Název větve</value>
+  </data>
+  <data name="ChangeAccessibleSummary" xml:space="preserve">
+    <value>{kind, select, Modified {Upraveno: {path}} Added {Přidáno: {path}} Deleted {Smazáno: {path}} Renamed {Přejmenováno: {path}} Copied {Zkopírováno: {path}} TypeChanged {Změněn typ: {path}} Untracked {Nesledováno: {path}} Conflicted {V konfliktu: {path}} other {Změněno: {path}}}</value>
+  </data>
+  <data name="ChangeCount" xml:space="preserve">
+    <value>{count, plural, =0 {Žádné změny} one {# změna} few {# změny} other {# změn}}</value>
+  </data>
+  <data name="ChangeKindAdded" xml:space="preserve">
+    <value>Přidáno</value>
+  </data>
+  <data name="ChangeKindChanged" xml:space="preserve">
+    <value>Změněno</value>
+  </data>
+  <data name="ChangeKindConflicted" xml:space="preserve">
+    <value>V konfliktu</value>
+  </data>
+  <data name="ChangeKindCopied" xml:space="preserve">
+    <value>Zkopírováno</value>
+  </data>
+  <data name="ChangeKindDeleted" xml:space="preserve">
+    <value>Smazáno</value>
+  </data>
+  <data name="ChangeKindModified" xml:space="preserve">
+    <value>Upraveno</value>
+  </data>
+  <data name="ChangeKindRenamed" xml:space="preserve">
+    <value>Přejmenováno</value>
+  </data>
+  <data name="ChangeKindTypeChanged" xml:space="preserve">
+    <value>Změněn typ</value>
+  </data>
+  <data name="ChangeKindUntracked" xml:space="preserve">
+    <value>Nesledováno</value>
+  </data>
+  <data name="ChangeOriginDetail" xml:space="preserve">
+    <value>z {path}</value>
+  </data>
+  <data name="CheckoutWorktreeAction" xml:space="preserve">
+    <value>Vytvořit worktree</value>
+  </data>
+  <data name="CheckoutWorktreeDescription" xml:space="preserve">
+    <value>Větev „{branch}“ bude přepnuta do nového propojeného worktree na této cestě.</value>
+  </data>
+  <data name="CheckoutWorktreeTitle" xml:space="preserve">
+    <value>Přepnout jako worktree</value>
+  </data>
+  <data name="ClientAuthenticationFailed" xml:space="preserve">
+    <value>Gitu se nepodařilo dokončit ověřenou operaci. Zkontrolujte své přihlašovací údaje a přístup k repozitáři.</value>
+  </data>
+  <data name="ClientCanceled" xml:space="preserve">
+    <value>Operace byla zrušena.</value>
+  </data>
+  <data name="ClientComparisonCommitInvalid" xml:space="preserve">
+    <value>Git vrátil neplatný commit pro porovnání.</value>
+  </data>
+  <data name="ClientConflictChanged" xml:space="preserve">
+    <value>Konflikt se po otevření nástroje pro řešení změnil. Před uložením řešení jej znovu otevřete.</value>
+  </data>
+  <data name="ClientConflictResolved" xml:space="preserve">
+    <value>Tento soubor již nemá nevyřešený konflikt.</value>
+  </data>
+  <data name="ClientConflictTooLarge" xml:space="preserve">
+    <value>Toto řešení překračuje limit 1 MiB pro upravitelný obsah. Použijte externí nástroj pro sloučení.</value>
+  </data>
+  <data name="ClientConflictUnreadable" xml:space="preserve">
+    <value>Nepodařilo se přečíst položky konfliktu v indexu.</value>
+  </data>
+  <data name="ClientConnectionFailed" xml:space="preserve">
+    <value>Připojení se nezdařilo.</value>
+  </data>
+  <data name="ClientCredentialsNotSaved" xml:space="preserve">
+    <value>Operace Gitu byla úspěšná, ale přihlašovací údaje se nepodařilo uložit.</value>
+  </data>
+  <data name="ClientExitCode" xml:space="preserve">
+    <value>Git skončil s návratovým kódem {code}.</value>
+  </data>
+  <data name="ClientFlowFinishPending" xml:space="preserve">
+    <value>V tomto worktree čeká na dokončení jiný proces Git Flow. Nejprve v něm pokračujte nebo jeho plán dokončení zahoďte.</value>
+  </data>
+  <data name="ClientFlowFinishStopped" xml:space="preserve">
+    <value>Dokončení Git Flow se zastavilo po {count, plural, one {# dokončeném kroku} few {# dokončených krocích} other {# dokončených krocích}}. Po vyřešení problému pokračujte ve stejném dokončení. {reason}</value>
+  </data>
+  <data name="ClientFlowPlanInvalid" xml:space="preserve">
+    <value>Uložený plán dokončení Git Flow je neplatný.</value>
+  </data>
+  <data name="ClientFlowPlanUnreadable" xml:space="preserve">
+    <value>Nepodařilo se přečíst uložený plán dokončení Git Flow.</value>
+  </data>
+  <data name="ClientFlowRequestInvalid" xml:space="preserve">
+    <value>Uložený požadavek na dokončení Git Flow je neplatný.</value>
+  </data>
+  <data name="ClientFlowResolveFirst" xml:space="preserve">
+    <value>Před pokračováním v tomto dokončení Git Flow nejprve vyřešte konflikty a pokračujte v aktuální operaci Gitu, nebo ji přerušte.</value>
+  </data>
+  <data name="ClientFlowSourceInvalid" xml:space="preserve">
+    <value>Uložený zdrojový commit Git Flow je neplatný.</value>
+  </data>
+  <data name="ClientFlowSourceMoved" xml:space="preserve">
+    <value>Zdrojová větev Git Flow se po zahájení dokončení posunula. Byla zachována.</value>
+  </data>
+  <data name="ClientFlowStopped" xml:space="preserve">
+    <value>Git Flow se zastavil po {count, plural, one {# dokončeném kroku} few {# dokončených krocích} other {# dokončených krocích}}. {reason}</value>
+  </data>
+  <data name="ClientFlowTagMoved" xml:space="preserve">
+    <value>Značka verze již ukazuje na jiný commit. Byla zachována.</value>
+  </data>
+  <data name="ClientFlowTargetInvalid" xml:space="preserve">
+    <value>Uložený cílový commit Git Flow je neplatný.</value>
+  </data>
+  <data name="ClientFlowTargetMoved" xml:space="preserve">
+    <value>Cílová větev Git Flow se posunula mimo probíhající sloučení. Před pokračováním zahoďte plán dokončení a zkontrolujte nový.</value>
+  </data>
+  <data name="ClientFlowTopicBranchSame" xml:space="preserve">
+    <value>Tematická větev Git Flow se musí lišit od hlavní i vývojové větve.</value>
+  </data>
+  <data name="ClientFlowVersionTargetInvalid" xml:space="preserve">
+    <value>Uložený cíl verze Git Flow je neplatný.</value>
+  </data>
+  <data name="ClientFolderUnavailable" xml:space="preserve">
+    <value>Tuto složku nelze na tomto připojení otevřít.</value>
+  </data>
+  <data name="ClientFolderUnreadable" xml:space="preserve">
+    <value>Asura nemohla tuto složku přečíst. Zkuste to znovu.</value>
+  </data>
+  <data name="ClientForcePushNeedsBranch" xml:space="preserve">
+    <value>Vyberte cílovou větev pro force push.</value>
+  </data>
+  <data name="ClientForcePushNeedsReview" xml:space="preserve">
+    <value>Force push vyžaduje cílovou větev a kontrolu jejího vzdáleného commitu. Nejprve cíl aktualizujte a zkontrolujte.</value>
+  </data>
+  <data name="ClientHostingAccountNotSaved" xml:space="preserve">
+    <value>Přihlášení bylo úspěšné, ale účet se nepodařilo uložit.</value>
+  </data>
+  <data name="ClientHostingAccountUnavailable" xml:space="preserve">
+    <value>Tento účet není v tomto pracovním prostoru k dispozici.</value>
+  </data>
+  <data name="ClientHostingAccountsUnreadable" xml:space="preserve">
+    <value>Asura nemohla přečíst vaše účty hostingu z úložiště {store}. Zkontrolujte, zda je odemčené, a zkuste to znovu.</value>
+  </data>
+  <data name="ClientHostingApiAddress" xml:space="preserve">
+    <value>Použijte základní adresu URL rozhraní HTTPS API bez přihlašovacích údajů, dotazu nebo fragmentu.</value>
+  </data>
+  <data name="ClientHostingCloneMismatch" xml:space="preserve">
+    <value>Adresa pro klonování nepatří k vybranému účtu hostingu.</value>
+  </data>
+  <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
+    <value>Uložené přihlašovací údaje účtu jsou neplatné.</value>
+  </data>
+  <data name="ClientHostingHttpStatus" xml:space="preserve">
+    <value>Poskytovatel hostingu vrátil stav HTTP {status}.</value>
+  </data>
+  <data name="ClientHostingListUnreadable" xml:space="preserve">
+    <value>Nepodařilo se přečíst seznam repozitářů hostingu. Zkontrolujte připojení a adresu API.</value>
+  </data>
+  <data name="ClientHostingRemoveFailed" xml:space="preserve">
+    <value>Nepodařilo se odebrat přihlašovací údaje hostingu.</value>
+  </data>
+  <data name="ClientHostingResponseTooLarge" xml:space="preserve">
+    <value>Odpověď poskytovatele překračuje limit prohlížeče repozitářů.</value>
+  </data>
+  <data name="ClientHostingSignInCanceled" xml:space="preserve">
+    <value>Přihlášení k hostingu bylo zrušeno.</value>
+  </data>
+  <data name="ClientHostingSignInFailed" xml:space="preserve">
+    <value>Přihlášení k hostingu se nezdařilo.</value>
+  </data>
+  <data name="ClientHostingTokenRejected" xml:space="preserve">
+    <value>Poskytovatel hostingu tento token odmítl. Zkontrolujte jeho oprávnění ke čtení repozitářů.</value>
+  </data>
+  <data name="ClientHostingUnavailable" xml:space="preserve">
+    <value>Přístup k hostingu není na tomto připojení k dispozici.</value>
+  </data>
+  <data name="ClientIdentityPartlySaved" xml:space="preserve">
+    <value>Nepodařilo se uložit {setting}; dřívější pole mohla být uložena. {reason}</value>
+  </data>
+  <data name="ClientIdentityRequired" xml:space="preserve">
+    <value>Jméno a e-mail jsou povinné.</value>
+  </data>
+  <data name="ClientImageIndex" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="ClientImageTooLarge" xml:space="preserve">
+    <value>Obrázek překračuje limit 16 MiB pro náhled.</value>
+  </data>
+  <data name="ClientImageWorkingTree" xml:space="preserve">
+    <value>Pracovní strom</value>
+  </data>
+  <data name="ClientLfsForceReviewedOnly" xml:space="preserve">
+    <value>Vynucení platí pouze pro odemčení zkontrolovaného zámku.</value>
+  </data>
+  <data name="ClientLfsLockChanged" xml:space="preserve">
+    <value>Zkontrolovaný zámek se změnil. Před odemčením zámky aktualizujte.</value>
+  </data>
+  <data name="ClientLfsLockOwned" xml:space="preserve">
+    <value>Zámek patří uživateli {owner}. Chcete-li jej odebrat, zkontrolujte vynucené odemčení.</value>
+  </data>
+  <data name="ClientLfsLocksInvalid" xml:space="preserve">
+    <value>Git LFS vrátil neplatný seznam zámků.</value>
+  </data>
+  <data name="ClientLfsNoRemote" xml:space="preserve">
+    <value>Pro LFS není nakonfigurován žádný vzdálený repozitář Gitu. Před stahováním objektů nebo správou zámků jej nejprve přidejte.</value>
+  </data>
+  <data name="ClientLfsRemoteAmbiguous" xml:space="preserve">
+    <value>Vzdálený repozitář LFS je nejednoznačný. Vyberte jej nebo nastavte remote.lfsdefault.</value>
+  </data>
+  <data name="ClientLfsRemoteGone" xml:space="preserve">
+    <value>Vybraný vzdálený repozitář LFS již neexistuje.</value>
+  </data>
+  <data name="ClientLfsReviewLock" xml:space="preserve">
+    <value>Před odemčením vyberte a zkontrolujte aktuální zámek.</value>
+  </data>
+  <data name="ClientLfsStatusInvalid" xml:space="preserve">
+    <value>Git LFS vrátil neplatný výpis stavu.</value>
+  </data>
+  <data name="ClientLfsUnknownOwner" xml:space="preserve">
+    <value>Neznámý vlastník</value>
+  </data>
+  <data name="ClientNotSigned" xml:space="preserve">
+    <value>Nepodepsáno</value>
+  </data>
+  <data name="ClientOperationChanged" xml:space="preserve">
+    <value>Operace Gitu se změnila. Před pokračováním stav aktualizujte.</value>
+  </data>
+  <data name="ClientOperationUnreadable" xml:space="preserve">
+    <value>Nepodařilo se přečíst stav operace Gitu.</value>
+  </data>
+  <data name="ClientOutputTooLarge" xml:space="preserve">
+    <value>Git vytvořil více výstupu, než dokáže panel přečíst.</value>
+  </data>
+  <data name="ClientOutputUnreadable" xml:space="preserve">
+    <value>Git vrátil výstup, který Asura nedokázala přečíst. Aktualizujte stav a zkuste to znovu.</value>
+  </data>
+  <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
+    <value>Panely Gitu podporují místní připojení a připojení přes SSH.</value>
+  </data>
+  <data name="ClientPatchDiffChanged" xml:space="preserve">
+    <value>Diff se změnil nebo jej nelze použít částečně. Aktualizujte jej a vyberte řádky znovu.</value>
+  </data>
+  <data name="ClientPatchNeedsCanonicalDiff" xml:space="preserve">
+    <value>Částečné akce vyžadují kanonický pracovní diff. Nejprve zobrazte změny bílých znaků.</value>
+  </data>
+  <data name="ClientPatchTooLarge" xml:space="preserve">
+    <value>Vybraný patch překračuje vstupní limit 1 MiB. Pro tuto změnu použijte akce pro celý soubor.</value>
+  </data>
+  <data name="ClientPatchWrongSide" xml:space="preserve">
+    <value>Tato akce se nevztahuje na vybranou stranu diffu.</value>
+  </data>
+  <data name="ClientRebaseHeadChanged" xml:space="preserve">
+    <value>HEAD se po otevření plánu rebase změnil. Před použitím plán znovu otevřete.</value>
+  </data>
+  <data name="ClientRebaseRangeChanged" xml:space="preserve">
+    <value>Rozsah rebase se po otevření plánu změnil. Před použitím plán znovu otevřete.</value>
+  </data>
+  <data name="ClientReflogMalformed" xml:space="preserve">
+    <value>Poškozená položka reflogu.</value>
+  </data>
+  <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
+    <value>Repozitáře Gitu vyžadují místní připojení nebo připojení přes SSH.</value>
+  </data>
+  <data name="ClientSignInCanceled" xml:space="preserve">
+    <value>Přihlášení ke Gitu bylo zrušeno.</value>
+  </data>
+  <data name="ClientSignatureExpired" xml:space="preserve">
+    <value>Platnost podpisu vypršela</value>
+  </data>
+  <data name="ClientSignatureInvalid" xml:space="preserve">
+    <value>Neplatný podpis</value>
+  </data>
+  <data name="ClientSignatureUnavailable" xml:space="preserve">
+    <value>Stav podpisu není k dispozici</value>
+  </data>
+  <data name="ClientSignatureUntrusted" xml:space="preserve">
+    <value>Podpis je platný; důvěryhodnost klíče je neznámá</value>
+  </data>
+  <data name="ClientSignatureUnverified" xml:space="preserve">
+    <value>Podpis se nepodařilo ověřit</value>
+  </data>
+  <data name="ClientSignatureValid" xml:space="preserve">
+    <value>Platný podpis</value>
+  </data>
+  <data name="ClientSigningKeyExpired" xml:space="preserve">
+    <value>Platnost podpisového klíče vypršela</value>
+  </data>
+  <data name="ClientSigningKeyRevoked" xml:space="preserve">
+    <value>Podpisový klíč byl odvolán</value>
+  </data>
+  <data name="ClientSubmoduleGone" xml:space="preserve">
+    <value>Vybraná cesta již není evidovaným submodulem.</value>
+  </data>
+  <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
+    <value>Git vrátil neplatnou položku indexu submodulu.</value>
+  </data>
+  <data name="ClientSubmoduleIndexTooLarge" xml:space="preserve">
+    <value>Index submodulu překročil svůj výstupní limit.</value>
+  </data>
+  <data name="ClientSubmoduleNotInitialized" xml:space="preserve">
+    <value>Před otevřením nebo porovnáním revizí submodul inicializujte.</value>
+  </data>
+  <data name="ClientSubmoduleReplaced" xml:space="preserve">
+    <value>Složka submodulu byla nahrazena nebo je symbolickým odkazem. Před otevřením ji aktualizujte.</value>
+  </data>
+  <data name="ClientTaskAuthenticated" xml:space="preserve">
+    <value>Git dokončil ověřenou operaci.</value>
+  </data>
+  <data name="ClientTaskOneIgnorePattern" xml:space="preserve">
+    <value>Zadejte jeden vzor pro ignorování.</value>
+  </data>
+  <data name="ClientTaskPastePatch" xml:space="preserve">
+    <value>Nejprve vložte patch.</value>
+  </data>
+  <data name="ClientTaskPatchTooLarge" xml:space="preserve">
+    <value>Tento patch překračuje vstupní limit 1 MiB.</value>
+  </data>
+  <data name="ClientTaskStatusTiming" xml:space="preserve">
+    <value>Načtení stavu: {milliseconds} ms</value>
+  </data>
+  <data name="ClientTimedOut" xml:space="preserve">
+    <value>Git neodpověděl včas.</value>
+  </data>
+  <data name="ClientTreeEntryMalformed" xml:space="preserve">
+    <value>Poškozená položka stromu.</value>
+  </data>
+  <data name="ClientUnavailable" xml:space="preserve">
+    <value>Na tomto připojení se nepodařilo spustit Git.</value>
+  </data>
+  <data name="CloneAction" xml:space="preserve">
+    <value>Klonovat</value>
+  </data>
+  <data name="CloneChooseFolderTitle" xml:space="preserve">
+    <value>Vyberte složku pro klon</value>
+  </data>
+  <data name="CloneDestinationField" xml:space="preserve">
+    <value>Cílová cesta</value>
+  </data>
+  <data name="CloneDestinationNotEmpty" xml:space="preserve">
+    <value>Tato složka není prázdná. Vyberte prázdnou složku nebo název nové složky.</value>
+  </data>
+  <data name="CloneDestinationNotEmptyUseFolder" xml:space="preserve">
+    <value>Tato složka není prázdná. Chcete-li klonovat do nové složky uvnitř, použijte cestu {path}.</value>
+  </data>
+  <data name="CloneFormTitle" xml:space="preserve">
+    <value>Klonovat repozitář</value>
+  </data>
+  <data name="CloneProtocolField" xml:space="preserve">
+    <value>Protokol</value>
+  </data>
+  <data name="CommitAccessibleSummary" xml:space="preserve">
+    <value>{subject}, autor: {author}, {date}, {sha}</value>
+  </data>
+  <data name="CommitCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {žádné commity} one {# commit} few {# commity} other {# commitů}}</value>
+  </data>
+  <data name="CommitNoSubject" xml:space="preserve">
+    <value>(bez předmětu)</value>
+  </data>
+  <data name="CommitSpellingTitle" xml:space="preserve">
+    <value>Kontrola pravopisu commitu</value>
+  </data>
+  <data name="CommitSubjectGuide" xml:space="preserve">
+    <value>{length}/{guide} znaků · pouze orientační</value>
+  </data>
+  <data name="CompareAction" xml:space="preserve">
+    <value>Porovnat</value>
+  </data>
+  <data name="CompareFormDetail" xml:space="preserve">
+    <value>Zobrazení změn ukáže cíl oproti základu.</value>
+  </data>
+  <data name="CompareFormTitle" xml:space="preserve">
+    <value>Porovnat revize</value>
+  </data>
+  <data name="ComparisonLabel" xml:space="preserve">
+    <value>Porovnání {baseRevision} → {target}</value>
+  </data>
+  <data name="ComparisonLocalChanges" xml:space="preserve">
+    <value>místní změny</value>
+  </data>
+  <data name="ConflictAcceptCurrentDeletionButton" xml:space="preserve">
+    <value>Přijmout aktuální smazání</value>
+  </data>
+  <data name="ConflictAcceptIncomingDeletionButton" xml:space="preserve">
+    <value>Přijmout příchozí smazání</value>
+  </data>
+  <data name="ConflictBaseIdentity" xml:space="preserve">
+    <value>Objekt souboru společného předka, fáze 1: {fileObject}</value>
+  </data>
+  <data name="ConflictBaseMissing" xml:space="preserve">
+    <value>Tento soubor u společného předka neexistoval.</value>
+  </data>
+  <data name="ConflictBaseName" xml:space="preserve">
+    <value>Základ</value>
+  </data>
+  <data name="ConflictBaseSegment" xml:space="preserve">
+    <value>Základ</value>
+  </data>
+  <data name="ConflictBaseTab" xml:space="preserve">
+    <value>Základ</value>
+  </data>
+  <data name="ConflictBinaryPath" xml:space="preserve">
+    <value>{path} · binární soubor; ponechte jednu verzi nebo jej smažte</value>
+  </data>
+  <data name="ConflictCombineCurrentAndIncomingButton" xml:space="preserve">
+    <value>Spojit aktuální a příchozí</value>
+  </data>
+  <data name="ConflictCombineTooltip" xml:space="preserve">
+    <value>Nahradit výsledek aktuální verzí následovanou příchozí</value>
+  </data>
+  <data name="ConflictCommonAncestorFileObjectName" xml:space="preserve">
+    <value>Objekt souboru společného předka</value>
+  </data>
+  <data name="ConflictCommonAncestorName" xml:space="preserve">
+    <value>Společný předek</value>
+  </data>
+  <data name="ConflictConflictVersionName" xml:space="preserve">
+    <value>Verze konfliktu</value>
+  </data>
+  <data name="ConflictCurrentDeleted" xml:space="preserve">
+    <value>Tento soubor byl v aktuální verzi smazán.</value>
+  </data>
+  <data name="ConflictCurrentIdentity" xml:space="preserve">
+    <value>Revize: {revision}
+Objekt souboru, fáze 2: {fileObject}</value>
+  </data>
+  <data name="ConflictCurrentName" xml:space="preserve">
+    <value>Aktuální</value>
+  </data>
+  <data name="ConflictCurrentRebaseTip" xml:space="preserve">
+    <value>Větev, na kterou se provádí rebase větve „{branch}“</value>
+  </data>
+  <data name="ConflictCurrentRebaseTipNoBranch" xml:space="preserve">
+    <value>Větev, na kterou se provádí rebase přepnuté větve</value>
+  </data>
+  <data name="ConflictCurrentRevisionAndFileObjectName" xml:space="preserve">
+    <value>Aktuální revize a objekt souboru</value>
+  </data>
+  <data name="ConflictCurrentSegment" xml:space="preserve">
+    <value>Aktuální</value>
+  </data>
+  <data name="ConflictCurrentTab" xml:space="preserve">
+    <value>Aktuální</value>
+  </data>
+  <data name="ConflictCurrentTip" xml:space="preserve">
+    <value>Verze na větvi „{branch}“</value>
+  </data>
+  <data name="ConflictCurrentTipNoBranch" xml:space="preserve">
+    <value>Verze na přepnuté větvi</value>
+  </data>
+  <data name="ConflictCurrentVersionName" xml:space="preserve">
+    <value>Aktuální verze</value>
+  </data>
+  <data name="ConflictDeleteConfirm" xml:space="preserve">
+    <value>Smazat soubor</value>
+  </data>
+  <data name="ConflictDeleteDetail" xml:space="preserve">
+    <value>Soubor bude odebrán z pracovního stromu a smazání bude označeno jako řešení.</value>
+  </data>
+  <data name="ConflictDeleteFileButton" xml:space="preserve">
+    <value>Smazat soubor…</value>
+  </data>
+  <data name="ConflictDeleteHeading" xml:space="preserve">
+    <value>Smazat „{name}“?</value>
+  </data>
+  <data name="ConflictDeleteNotice" xml:space="preserve">
+    <value>Obě verze zůstanou v historii repozitáře.</value>
+  </data>
+  <data name="ConflictIncomingDeleted" xml:space="preserve">
+    <value>Tento soubor byl v příchozí verzi smazán.</value>
+  </data>
+  <data name="ConflictIncomingIdentity" xml:space="preserve">
+    <value>Revize: {revision}
+Objekt souboru, fáze 3: {fileObject}</value>
+  </data>
+  <data name="ConflictIncomingName" xml:space="preserve">
+    <value>Příchozí</value>
+  </data>
+  <data name="ConflictIncomingRebaseTip" xml:space="preserve">
+    <value>Znovu aplikovaný commit</value>
+  </data>
+  <data name="ConflictIncomingRevisionAndFileObjectName" xml:space="preserve">
+    <value>Příchozí revize a objekt souboru</value>
+  </data>
+  <data name="ConflictIncomingSegment" xml:space="preserve">
+    <value>Příchozí</value>
+  </data>
+  <data name="ConflictIncomingTab" xml:space="preserve">
+    <value>Příchozí</value>
+  </data>
+  <data name="ConflictIncomingTip" xml:space="preserve">
+    <value>Verze z druhé strany konfliktu</value>
+  </data>
+  <data name="ConflictIncomingVersionName" xml:space="preserve">
+    <value>Příchozí verze</value>
+  </data>
+  <data name="ConflictKeepCurrentButton" xml:space="preserve">
+    <value>Ponechat aktuální</value>
+  </data>
+  <data name="ConflictKeepIncomingButton" xml:space="preserve">
+    <value>Ponechat příchozí</value>
+  </data>
+  <data name="ConflictNoIncomingCommit" xml:space="preserve">
+    <value>nepřidruženo ke známému příchozímu commitu</value>
+  </data>
+  <data name="ConflictNotAvailable" xml:space="preserve">
+    <value>není k dispozici</value>
+  </data>
+  <data name="ConflictObjectAbsent" xml:space="preserve">
+    <value>chybí</value>
+  </data>
+  <data name="ConflictResolveConflictTitle" xml:space="preserve">
+    <value>Vyřešit konflikt</value>
+  </data>
+  <data name="ConflictResolvedFileContentName" xml:space="preserve">
+    <value>Vyřešený obsah souboru</value>
+  </data>
+  <data name="ConflictResultName" xml:space="preserve">
+    <value>Výsledek</value>
+  </data>
+  <data name="ConflictResultSegment" xml:space="preserve">
+    <value>Výsledek</value>
+  </data>
+  <data name="ConflictResultTab" xml:space="preserve">
+    <value>Výsledek</value>
+  </data>
+  <data name="ConflictSaveAndMarkResolvedButton" xml:space="preserve">
+    <value>Uložit a označit jako vyřešené</value>
+  </data>
+  <data name="ConflictTheFileAsItWasWhereTooltip" xml:space="preserve">
+    <value>Soubor v podobě, v jaké byl v místě rozdělení obou stran</value>
+  </data>
+  <data name="CreateBranchAction" xml:space="preserve">
+    <value>Vytvořit větev</value>
+  </data>
+  <data name="CreateBranchFormDetail" xml:space="preserve">
+    <value>Vytvořte větev u vybrané revize s možností přepnutí.</value>
+  </data>
+  <data name="CreateBranchFormTitle" xml:space="preserve">
+    <value>Vytvořit větev u revize</value>
+  </data>
+  <data name="CreateRepositoryConnectionDetail" xml:space="preserve">
+    <value>Připojení: {name}</value>
+  </data>
+  <data name="CredentialGitPasswordOrAccessTokenName" xml:space="preserve">
+    <value>Heslo Gitu nebo přístupový token</value>
+  </data>
+  <data name="CredentialGitUsernameName" xml:space="preserve">
+    <value>Uživatelské jméno pro Git</value>
+  </data>
+  <data name="CredentialPasswordEmpty" xml:space="preserve">
+    <value>Zadejte heslo nebo token.</value>
+  </data>
+  <data name="CredentialPasswordLineBreak" xml:space="preserve">
+    <value>Zadejte heslo nebo token bez zalomení řádků.</value>
+  </data>
+  <data name="CredentialPasswordOrAccessTokenLabel" xml:space="preserve">
+    <value>Heslo nebo přístupový token</value>
+  </data>
+  <data name="CredentialRejectedSubtitle" xml:space="preserve">
+    <value>Uložené přihlašovací údaje pro {host} nefungovaly. Zadejte uživatelské jméno a heslo nebo přístupový token a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialSignInButton" xml:space="preserve">
+    <value>Přihlásit se</value>
+  </data>
+  <data name="CredentialSignInToGitTitle" xml:space="preserve">
+    <value>Přihlásit se ke Gitu</value>
+  </data>
+  <data name="CredentialSubtitle" xml:space="preserve">
+    <value>Pro pokračování zadejte své uživatelské jméno a heslo nebo osobní přístupový token pro {host}.</value>
+  </data>
+  <data name="CredentialUsernameEmpty" xml:space="preserve">
+    <value>Zadejte uživatelské jméno.</value>
+  </data>
+  <data name="CredentialUsernameLineBreak" xml:space="preserve">
+    <value>Zadejte uživatelské jméno bez zalomení řádků.</value>
+  </data>
+  <data name="CurrentRevisionField" xml:space="preserve">
+    <value>Aktuální revize</value>
+  </data>
+  <data name="CustomCommandArgumentsField" xml:space="preserve">
+    <value>Argumenty, jeden na řádek</value>
+  </data>
+  <data name="CustomCommandDeleteAction" xml:space="preserve">
+    <value>Smazat příkaz</value>
+  </data>
+  <data name="CustomCommandDeleteChoice" xml:space="preserve">
+    <value>Smazat uložený příkaz</value>
+  </data>
+  <data name="CustomCommandExecutableField" xml:space="preserve">
+    <value>Spustitelný soubor</value>
+  </data>
+  <data name="CustomCommandField" xml:space="preserve">
+    <value>Příkaz</value>
+  </data>
+  <data name="CustomCommandFormDetail" xml:space="preserve">
+    <value>Připojení: {name}. Repozitář: {path}. Každý argument je na samostatném řádku. Zástupné symboly: '{repository}', '{path}', '{revision}'. Spouští se přímo ve složce repozitáře. Před spuštěním zkontrolujte.</value>
+  </data>
+  <data name="CustomCommandFormTitle" xml:space="preserve">
+    <value>Spustit příkaz repozitáře</value>
+  </data>
+  <data name="CustomCommandNewChoice" xml:space="preserve">
+    <value>Nový příkaz</value>
+  </data>
+  <data name="CustomCommandOutputTitle" xml:space="preserve">
+    <value>Výstup příkazu repozitáře</value>
+  </data>
+  <data name="CustomCommandPickAction" xml:space="preserve">
+    <value>Pokračovat…</value>
+  </data>
+  <data name="CustomCommandPickDetail" xml:space="preserve">
+    <value>Vyberte uložený příkaz nebo nakonfigurujte nový.</value>
+  </data>
+  <data name="CustomCommandPickTitle" xml:space="preserve">
+    <value>Příkazy repozitáře</value>
+  </data>
+  <data name="CustomCommandRunAction" xml:space="preserve">
+    <value>Spustit</value>
+  </data>
+  <data name="CustomCommandRunChoice" xml:space="preserve">
+    <value>Spustit</value>
+  </data>
+  <data name="CustomCommandSaveAsField" xml:space="preserve">
+    <value>Uložit jako (volitelné)</value>
+  </data>
+  <data name="CustomCommandSaveChoice" xml:space="preserve">
+    <value>Uložit bez spuštění</value>
+  </data>
+  <data name="CustomCommandWhenDoneField" xml:space="preserve">
+    <value>Po dokončení</value>
+  </data>
+  <data name="DiffAddedLineSummary" xml:space="preserve">
+    <value>Přidaný řádek {line}: {text}</value>
+  </data>
+  <data name="DiffBinaryFileDetail" xml:space="preserve">
+    <value>Tato změna nemá porovnání po řádcích.</value>
+  </data>
+  <data name="DiffBinaryFileTitle" xml:space="preserve">
+    <value>Binární soubor</value>
+  </data>
+  <data name="DiffContextLineSummary" xml:space="preserve">
+    <value>Kontext, starý řádek {oldLine}, nový řádek {newLine}: {text}</value>
+  </data>
+  <data name="DiffDiffLinesName" xml:space="preserve">
+    <value>Řádky diffu</value>
+  </data>
+  <data name="DiffDiscardLinesConfirm" xml:space="preserve">
+    <value>Zahodit výběr</value>
+  </data>
+  <data name="DiffDiscardLinesDetail" xml:space="preserve">
+    <value>Vybrané úpravy v souboru „{name}“ se vrátí k poslednímu připravenému nebo commitnutému obsahu.</value>
+  </data>
+  <data name="DiffDiscardLinesDetailNoName" xml:space="preserve">
+    <value>Vybrané úpravy v tomto souboru se vrátí k poslednímu připravenému nebo commitnutému obsahu.</value>
+  </data>
+  <data name="DiffDiscardLinesHeading" xml:space="preserve">
+    <value>Zahodit vybrané řádky?</value>
+  </data>
+  <data name="DiffDiscardLinesNotice" xml:space="preserve">
+    <value>Tuto akci nelze vrátit zpět.</value>
+  </data>
+  <data name="DiffDiscardSelectionButton" xml:space="preserve">
+    <value>Zahodit výběr…</value>
+  </data>
+  <data name="DiffFindInDiffName" xml:space="preserve">
+    <value>Hledat v diffu</value>
+  </data>
+  <data name="DiffFindInDiffWatermark" xml:space="preserve">
+    <value>Hledat v diffu</value>
+  </data>
+  <data name="DiffHighlightWordChangesMenu" xml:space="preserve">
+    <value>Zvýraznit změny slov</value>
+  </data>
+  <data name="DiffHowTheComparisonIsDrawnTooltip" xml:space="preserve">
+    <value>Způsob vykreslení porovnání</value>
+  </data>
+  <data name="DiffHunkHeaderSummary" xml:space="preserve">
+    <value>Záhlaví bloku změn: {text}</value>
+  </data>
+  <data name="DiffHunkSummary" xml:space="preserve">
+    <value>Blok změn {number, number}: {text}</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesName" xml:space="preserve">
+    <value>Ignorovat změny bílých znaků</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesTooltip" xml:space="preserve">
+    <value>Ignorovat změny bílých znaků</value>
+  </data>
+  <data name="DiffNextChangeName" xml:space="preserve">
+    <value>Další změna</value>
+  </data>
+  <data name="DiffNextFileName" xml:space="preserve">
+    <value>Další soubor</value>
+  </data>
+  <data name="DiffNextMatchName" xml:space="preserve">
+    <value>Další shoda</value>
+  </data>
+  <data name="DiffNoDiffSelectedBody" xml:space="preserve">
+    <value>Vyberte změnu pro porovnání jejích verzí.</value>
+  </data>
+  <data name="DiffNoDiffSelectedHeading" xml:space="preserve">
+    <value>Není vybrán žádný diff</value>
+  </data>
+  <data name="DiffPreviousChangeName" xml:space="preserve">
+    <value>Předchozí změna</value>
+  </data>
+  <data name="DiffPreviousFileName" xml:space="preserve">
+    <value>Předchozí soubor</value>
+  </data>
+  <data name="DiffPreviousMatchName" xml:space="preserve">
+    <value>Předchozí shoda</value>
+  </data>
+  <data name="DiffReadingDiffHeading" xml:space="preserve">
+    <value>Načítání diffu…</value>
+  </data>
+  <data name="DiffRemovedLineSummary" xml:space="preserve">
+    <value>Odebraný řádek {line}: {text}</value>
+  </data>
+  <data name="DiffShowInvisibleCharactersMenu" xml:space="preserve">
+    <value>Zobrazit neviditelné znaky</value>
+  </data>
+  <data name="DiffShowWholeFileMenu" xml:space="preserve">
+    <value>Zobrazit celý soubor</value>
+  </data>
+  <data name="DiffSideAddedNewLine" xml:space="preserve">
+    <value>Přidaný nový řádek {line}: {text}</value>
+  </data>
+  <data name="DiffSideBySideComparisonName" xml:space="preserve">
+    <value>Porovnání vedle sebe</value>
+  </data>
+  <data name="DiffSideBySideComparisonTooltip" xml:space="preserve">
+    <value>Porovnání vedle sebe</value>
+  </data>
+  <data name="DiffSideBySideDiffLinesName" xml:space="preserve">
+    <value>Řádky porovnání vedle sebe</value>
+  </data>
+  <data name="DiffSideContextNewLine" xml:space="preserve">
+    <value>Kontext, nový řádek {line}: {text}</value>
+  </data>
+  <data name="DiffSideContextOldLine" xml:space="preserve">
+    <value>Kontext, starý řádek {line}: {text}</value>
+  </data>
+  <data name="DiffSideRemovedOldLine" xml:space="preserve">
+    <value>Odebraný starý řádek {line}: {text}</value>
+  </data>
+  <data name="DiffStageSelectionButton" xml:space="preserve">
+    <value>Připravit výběr</value>
+  </data>
+  <data name="DiffTruncatedChip" xml:space="preserve">
+    <value>Zkráceno</value>
+  </data>
+  <data name="DiffUnstageSelectionButton" xml:space="preserve">
+    <value>Zrušit přípravu výběru</value>
+  </data>
+  <data name="DiffViewLabel" xml:space="preserve">
+    <value>Zobrazení</value>
+  </data>
+  <data name="DiffViewName" xml:space="preserve">
+    <value>Zobrazení</value>
+  </data>
+  <data name="DiffWrapLinesMenu" xml:space="preserve">
+    <value>Zalamovat řádky</value>
+  </data>
+  <data name="DiscardChangesButton" xml:space="preserve">
+    <value>{count, plural, one {Zahodit změnu} few {Zahodit změny} other {Zahodit změny}}</value>
+  </data>
+  <data name="DiscardChangesDetail" xml:space="preserve">
+    <value>{count, plural, one {„{path}“ se vrátí k poslednímu připravenému nebo commitnutému obsahu; nesledovaný soubor bude smazán.} few {„{path}“ a další ({more, number}) se vrátí k poslednímu připravenému nebo commitnutému obsahu; nesledované soubory budou smazány.} other {„{path}“ a další ({more, number}) se vrátí k poslednímu připravenému nebo commitnutému obsahu; nesledované soubory budou smazány.}}</value>
+  </data>
+  <data name="DiscardChangesHeading" xml:space="preserve">
+    <value>{count, plural, one {Zahodit tuto změnu?} few {Zahodit # změny?} other {Zahodit # změn?}}</value>
+  </data>
+  <data name="DraftRestoreFailed" xml:space="preserve">
+    <value>Asura nemohla obnovit zprávu commitu, kterou jste psali.</value>
+  </data>
+  <data name="DraftSaveFailed" xml:space="preserve">
+    <value>Zpráva commitu je stále v tomto panelu, ale Asura nemohla uložit její kopii. Před zavřením panelu změny commitněte nebo zprávu zkopírujte.</value>
+  </data>
+  <data name="EditRemoteTitle" xml:space="preserve">
+    <value>Upravit vzdálený repozitář</value>
+  </data>
+  <data name="ExecutableEmpty" xml:space="preserve">
+    <value>Zadejte název příkazu, například git, nebo úplnou cestu.</value>
+  </data>
+  <data name="ExecutableHyphen" xml:space="preserve">
+    <value>Zadejte název příkazu nebo cestu. Nesmí začínat spojovníkem.</value>
+  </data>
+  <data name="ExecutableLineBreak" xml:space="preserve">
+    <value>Zadejte název příkazu nebo cestu na jeden řádek.</value>
+  </data>
+  <data name="FetchPruneOption" xml:space="preserve">
+    <value>Odstranit smazané vzdálené větve</value>
+  </data>
+  <data name="FileHistoryAction" xml:space="preserve">
+    <value>Zobrazit historii</value>
+  </data>
+  <data name="FileHistoryBinary" xml:space="preserve">
+    <value>Binární soubor. Použijte porovnání obrázků nebo tuto revizi uložte.</value>
+  </data>
+  <data name="FileHistoryBlameName" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameSegment" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameTab" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryChangesName" xml:space="preserve">
+    <value>Změny</value>
+  </data>
+  <data name="FileHistoryChangesSegment" xml:space="preserve">
+    <value>Změny</value>
+  </data>
+  <data name="FileHistoryChangesTab" xml:space="preserve">
+    <value>Změny</value>
+  </data>
+  <data name="FileHistoryCopyPatchButton" xml:space="preserve">
+    <value>Kopírovat patch</value>
+  </data>
+  <data name="FileHistoryFileHistoryTitle" xml:space="preserve">
+    <value>Historie souboru</value>
+  </data>
+  <data name="FileHistoryFileName" xml:space="preserve">
+    <value>Soubor</value>
+  </data>
+  <data name="FileHistoryFileRevisionsName" xml:space="preserve">
+    <value>Revize souboru</value>
+  </data>
+  <data name="FileHistoryFileSegment" xml:space="preserve">
+    <value>Soubor</value>
+  </data>
+  <data name="FileHistoryFileTab" xml:space="preserve">
+    <value>Soubor</value>
+  </data>
+  <data name="FileHistoryFolder" xml:space="preserve">
+    <value>Historie složky. Vyberte soubor ve stromu Gitu pro zobrazení jeho uloženého obsahu nebo zobrazení blame.</value>
+  </data>
+  <data name="FileHistoryFormDetail" xml:space="preserve">
+    <value>Sledovat jeden sledovaný soubor i přes přejmenování.</value>
+  </data>
+  <data name="FileHistoryFormTitle" xml:space="preserve">
+    <value>Historie souboru</value>
+  </data>
+  <data name="FileHistoryHistoryOfSelectedLinesButton" xml:space="preserve">
+    <value>Historie vybraných řádků…</value>
+  </data>
+  <data name="FileHistoryLineAttributionName" xml:space="preserve">
+    <value>Původ řádků</value>
+  </data>
+  <data name="FileHistoryLoadMoreRevisionsButton" xml:space="preserve">
+    <value>Načíst další revize</value>
+  </data>
+  <data name="FileHistoryOpenResponsibleCommitName" xml:space="preserve">
+    <value>Otevřít odpovídající commit</value>
+  </data>
+  <data name="FileHistoryRevisionViewName" xml:space="preserve">
+    <value>Zobrazení revize</value>
+  </data>
+  <data name="FileHistorySaveRevisionButton" xml:space="preserve">
+    <value>Uložit revizi…</value>
+  </data>
+  <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
+    <value>Zobrazit commit v panelu</value>
+  </data>
+  <data name="FileHistoryStartingRevisionName" xml:space="preserve">
+    <value>Počáteční revize historie souboru</value>
+  </data>
+  <data name="FileHistorySubtitle" xml:space="preserve">
+    <value>Sledujte revize, porovnávejte změny a dohledejte řádky k jejich commitům.</value>
+  </data>
+  <data name="FilePathField" xml:space="preserve">
+    <value>Cesta k souboru</value>
+  </data>
+  <data name="FirstLineField" xml:space="preserve">
+    <value>První řádek</value>
+  </data>
+  <data name="FolderPickerChooseButton" xml:space="preserve">
+    <value>Vybrat</value>
+  </data>
+  <data name="FolderSummaryCollapsed" xml:space="preserve">
+    <value>Složka {path}, sbaleno</value>
+  </data>
+  <data name="FolderSummaryExpanded" xml:space="preserve">
+    <value>Složka {path}, rozbaleno</value>
+  </data>
+  <data name="ForcePushConfirm" xml:space="preserve">
+    <value>Vynutit push</value>
+  </data>
+  <data name="ForcePushDetail" xml:space="preserve">
+    <value>{source} nahradí vzdálenou větev. Commity na vzdáleném repozitáři, které v něm nejsou, budou z větve odstraněny.</value>
+  </data>
+  <data name="ForcePushEllipsisAction" xml:space="preserve">
+    <value>Vynutit push…</value>
+  </data>
+  <data name="ForcePushExpectedNotice" xml:space="preserve">
+    <value>Očekávaná vzdálená revize: {sha}. Pokud se tato revize změní, Git push odmítne.</value>
+  </data>
+  <data name="ForcePushHeading" xml:space="preserve">
+    <value>Vynutit push do „{remote}/{branch}“?</value>
+  </data>
+  <data name="ForcePushNeedsDestination" xml:space="preserve">
+    <value>Force with lease vyžaduje cílovou větev, abyste mohli zkontrolovat očekávanou vzdálenou revizi.</value>
+  </data>
+  <data name="ForcePushNewBranchNotice" xml:space="preserve">
+    <value>Větev na vzdáleném repozitáři zatím neexistuje. Pokud se tam objeví dříve, Git push odmítne.</value>
+  </data>
+  <data name="GitFlowActionContinue" xml:space="preserve">
+    <value>Pokračovat</value>
+  </data>
+  <data name="GitFlowActionDiscardFinish" xml:space="preserve">
+    <value>Zahodit dokončení</value>
+  </data>
+  <data name="GitFlowActionFinish" xml:space="preserve">
+    <value>Dokončit</value>
+  </data>
+  <data name="GitFlowActionHeading" xml:space="preserve">
+    <value>{action, select, Initialize {Inicializovat {topic}?} Start {Zahájit {topic}?} Finish {Dokončit {topic}?} Publish {Publikovat {topic}?} CancelFinish {Zahodit dokončení pro {topic}?} other {Pokračovat v {topic}?}}</value>
+  </data>
+  <data name="GitFlowActionInitialize" xml:space="preserve">
+    <value>Inicializovat</value>
+  </data>
+  <data name="GitFlowActionPublish" xml:space="preserve">
+    <value>Publikovat</value>
+  </data>
+  <data name="GitFlowActionStart" xml:space="preserve">
+    <value>Zahájit</value>
+  </data>
+  <data name="GitFlowBranchKindField" xml:space="preserve">
+    <value>Typ větve</value>
+  </data>
+  <data name="GitFlowCompletedSteps" xml:space="preserve">
+    <value>{total, plural, one {Již je dokončeno {completed, number} z # kroku.} few {Již je dokončeno {completed, number} z celkem # kroků.} other {Již je dokončeno {completed, number} z celkem # kroků.}}</value>
+  </data>
+  <data name="GitFlowDevelopBranchField" xml:space="preserve">
+    <value>Vývojová větev</value>
+  </data>
+  <data name="GitFlowDiscardPendingHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Zahodit rozpracované dokončení funkce „{name}“?} Release {Zahodit rozpracované dokončení vydání „{name}“?} Hotfix {Zahodit rozpracované dokončení opravy hotfix „{name}“?} other {Zahodit rozpracované dokončení větve „{name}“?}}</value>
+  </data>
+  <data name="GitFlowDiscardPendingNotice" xml:space="preserve">
+    <value>Tím se zahodí uložený plán dokončení. Dokončená sloučení a značky zůstanou zachovány. Případnou aktivní operaci Gitu přerušte samostatně.</value>
+  </data>
+  <data name="GitFlowDiscardPlanConfirm" xml:space="preserve">
+    <value>Zahodit plán</value>
+  </data>
+  <data name="GitFlowFeaturePrefixField" xml:space="preserve">
+    <value>Předpona pro feature</value>
+  </data>
+  <data name="GitFlowFormDetail" xml:space="preserve">
+    <value>Dokončení sloučí větve feature do develop. Dokončení release nebo hotfixu také sloučí změny do main a vytvoří značku verze. Každý krok se při chybě zastaví; před pokračováním vyřešte konflikty.</value>
+  </data>
+  <data name="GitFlowFormTitle" xml:space="preserve">
+    <value>{action, select, Initialize {Git Flow · Inicializace} Start {Git Flow · Zahájení} Finish {Git Flow · Dokončení} Publish {Git Flow · Publikování} CancelFinish {Git Flow · Zahození dokončení} other {Git Flow · Pokračování}}</value>
+  </data>
+  <data name="GitFlowHotfixPrefixField" xml:space="preserve">
+    <value>Předpona pro hotfix</value>
+  </data>
+  <data name="GitFlowKindFeature" xml:space="preserve">
+    <value>Feature</value>
+  </data>
+  <data name="GitFlowKindHotfix" xml:space="preserve">
+    <value>Hotfix</value>
+  </data>
+  <data name="GitFlowKindRelease" xml:space="preserve">
+    <value>Release</value>
+  </data>
+  <data name="GitFlowMainBranchField" xml:space="preserve">
+    <value>Hlavní větev</value>
+  </data>
+  <data name="GitFlowNameField" xml:space="preserve">
+    <value>Název / verze</value>
+  </data>
+  <data name="GitFlowPendingLabel" xml:space="preserve">
+    <value>{kind, select, Feature {Dokončení Git Flow · Feature {name} · dokončeno {completed}/{total} kroků} Release {Dokončení Git Flow · Release {name} · dokončeno {completed}/{total} kroků} Hotfix {Dokončení Git Flow · Hotfix {name} · dokončeno {completed}/{total} kroků} other {Dokončení Git Flow · {identifier} {name} · dokončeno {completed}/{total} kroků}}</value>
+  </data>
+  <data name="GitFlowPendingReadFailed" xml:space="preserve">
+    <value>Nepodařilo se přečíst dokončení Git Flow</value>
+  </data>
+  <data name="GitFlowPreviewNotice" xml:space="preserve">
+    <value>Repozitář: {path}
+Git Flow se při chybě zastaví. Před pokračováním v tomto uloženém plánu vyřešte konflikty a dokončete probíhající sloučení.</value>
+  </data>
+  <data name="GitFlowReleasePrefixField" xml:space="preserve">
+    <value>Předpona pro release</value>
+  </data>
+  <data name="GitFlowRemoteField" xml:space="preserve">
+    <value>Vzdálený repozitář pro publikování</value>
+  </data>
+  <data name="GitFlowResumeFinishConfirm" xml:space="preserve">
+    <value>Pokračovat v dokončení</value>
+  </data>
+  <data name="GitFlowResumeHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Pokračovat v dokončení větve feature „{name}“?} Release {Pokračovat v dokončení vydání „{name}“?} Hotfix {Pokračovat v dokončení opravy hotfix „{name}“?} other {Pokračovat v dokončení větve „{name}“?}}</value>
+  </data>
+  <data name="GitFlowReviewAction" xml:space="preserve">
+    <value>Zkontrolovat kroky…</value>
+  </data>
+  <data name="GitFlowReviewedSource" xml:space="preserve">
+    <value>Zkontrolovaný zdroj: {revision}</value>
+  </data>
+  <data name="GitFlowStepCheckOut" xml:space="preserve">
+    <value>Přepnout na {branch}</value>
+  </data>
+  <data name="GitFlowStepCompleted" xml:space="preserve">
+    <value>Dokončeno · {step}</value>
+  </data>
+  <data name="GitFlowStepConfigure" xml:space="preserve">
+    <value>Nastavit Git Flow: hlavní {main}, vývojová {develop}</value>
+  </data>
+  <data name="GitFlowStepCreateDevelop" xml:space="preserve">
+    <value>Vytvořit {develop} z {main}, pokud neexistuje</value>
+  </data>
+  <data name="GitFlowStepCreateTopic" xml:space="preserve">
+    <value>Vytvořit a přepnout na {topic} z {start}</value>
+  </data>
+  <data name="GitFlowStepDeleteBranch" xml:space="preserve">
+    <value>Smazat místní větev {topic}</value>
+  </data>
+  <data name="GitFlowStepMerge" xml:space="preserve">
+    <value>Sloučit {topic} do {branch} pomocí merge commitu</value>
+  </data>
+  <data name="GitFlowStepPublish" xml:space="preserve">
+    <value>Odeslat {topic} do {remote} a nastavit upstream</value>
+  </data>
+  <data name="GitFlowStepTag" xml:space="preserve">
+    <value>Vytvořit anotovanou značku {name} u dokončeného sloučení do main</value>
+  </data>
+  <data name="GitHostingProviderGitHub" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="GitHostingProviderGitLab" xml:space="preserve">
+    <value>GitLab</value>
+  </data>
+  <data name="GitRebaseActionDrop" xml:space="preserve">
+    <value>Drop</value>
+  </data>
+  <data name="GitRebaseActionEdit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="GitRebaseActionFixup" xml:space="preserve">
+    <value>Fixup</value>
+  </data>
+  <data name="GitRebaseActionPick" xml:space="preserve">
+    <value>Pick</value>
+  </data>
+  <data name="GitRebaseActionReword" xml:space="preserve">
+    <value>Reword</value>
+  </data>
+  <data name="GitRebaseActionSquash" xml:space="preserve">
+    <value>Squash</value>
+  </data>
+  <data name="HistoryActionNotice" xml:space="preserve">
+    <value>Tato akce se použije na aktuální větev {branch}. Případné konflikty zůstanou v panelu k vyřešení.</value>
+  </data>
+  <data name="HistoryConfirmHeading" xml:space="preserve">
+    <value>{action, select, SoftReset {{count, plural, =1 {Provést soft reset {sha}?} one {Provést soft reset # commitu?} few {Provést soft reset # commitů?} other {Provést soft reset # commitů?}}} MixedReset {{count, plural, =1 {Provést mixed reset {sha}?} one {Provést mixed reset # commitu?} few {Provést mixed reset # commitů?} other {Provést mixed reset # commitů?}}} HardReset {{count, plural, =1 {Provést hard reset {sha}?} one {Provést hard reset # commitu?} few {Provést hard reset # commitů?} other {Provést hard reset # commitů?}}} CherryPick {{count, plural, =1 {Provést cherry-pick {sha}?} one {Provést cherry-pick # commitu?} few {Provést cherry-pick # commitů?} other {Provést cherry-pick # commitů?}}} Checkout {{count, plural, =1 {Přepnout na {sha}?} one {Přepnout na # commit?} few {Přepnout na # commity?} other {Přepnout na # commitů?}}} other {{count, plural, =1 {Revertovat {sha}?} one {Revertovat # commit?} few {Revertovat # commity?} other {Revertovat # commitů?}}}}</value>
+  </data>
+  <data name="HistoryConfirmVerb" xml:space="preserve">
+    <value>{action, select, SoftReset {Soft reset} MixedReset {Mixed reset} HardReset {Hard reset} CherryPick {Cherry-pick} Checkout {Přepnout} other {Revertovat}}</value>
+  </data>
+  <data name="HostingAccountRemoved" xml:space="preserve">
+    <value>Účet byl z Asury odebrán.</value>
+  </data>
+  <data name="HostingCloneRepositoryButton" xml:space="preserve">
+    <value>Klonovat repozitář…</value>
+  </data>
+  <data name="HostingCloneTitle" xml:space="preserve">
+    <value>Klonovat {name}</value>
+  </data>
+  <data name="HostingEnterApiAddress" xml:space="preserve">
+    <value>Zadejte základní adresu URL rozhraní HTTPS API poskytovatele.</value>
+  </data>
+  <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
+    <value>Filtrovat repozitáře hostingu</value>
+  </data>
+  <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
+    <value>Filtrovat repozitáře</value>
+  </data>
+  <data name="HostingHostingAccountName" xml:space="preserve">
+    <value>Účet hostingu</value>
+  </data>
+  <data name="HostingHostingProviderName" xml:space="preserve">
+    <value>Poskytovatel hostingu</value>
+  </data>
+  <data name="HostingHostingRepositoriesName" xml:space="preserve">
+    <value>Repozitáře hostingu</value>
+  </data>
+  <data name="HostingLoadHint" xml:space="preserve">
+    <value>Chcete-li vypsat repozitáře tohoto účtu, zvolte Načíst repozitáře.</value>
+  </data>
+  <data name="HostingLoadMoreButton" xml:space="preserve">
+    <value>Načíst další</value>
+  </data>
+  <data name="HostingLoadRepositoriesButton" xml:space="preserve">
+    <value>Načíst repozitáře</value>
+  </data>
+  <data name="HostingLoadStarredHint" xml:space="preserve">
+    <value>Chcete-li vypsat repozitáře označené hvězdičkou pro tento účet, zvolte Načíst repozitáře.</value>
+  </data>
+  <data name="HostingNoMatches" xml:space="preserve">
+    <value>Žádné repozitáře neodpovídají filtru „{filter}“.</value>
+  </data>
+  <data name="HostingNoRepositories" xml:space="preserve">
+    <value>Tento účet nemá žádné repozitáře.</value>
+  </data>
+  <data name="HostingNoStarred" xml:space="preserve">
+    <value>Tento účet nemá žádné repozitáře označené hvězdičkou.</value>
+  </data>
+  <data name="HostingPrivateLabel" xml:space="preserve">
+    <value>Soukromý</value>
+  </data>
+  <data name="HostingProviderAPIBaseURLName" xml:space="preserve">
+    <value>Základní adresa URL rozhraní API poskytovatele</value>
+  </data>
+  <data name="HostingRemoveAccountButton" xml:space="preserve">
+    <value>Odebrat účet…</value>
+  </data>
+  <data name="HostingRemoveAccountConfirm" xml:space="preserve">
+    <value>Odebrat účet</value>
+  </data>
+  <data name="HostingRemoveAccountDetail" xml:space="preserve">
+    <value>Asura zapomene tento účet {provider} a odstraní jeho token z úložiště {store}.</value>
+  </data>
+  <data name="HostingRemoveAccountHeading" xml:space="preserve">
+    <value>Odebrat „{username}“ z Asury?</value>
+  </data>
+  <data name="HostingRemoveAccountNotice" xml:space="preserve">
+    <value>Účet u poskytovatele zůstane beze změny. Chcete-li jej přidat zpět, přihlaste se znovu.</value>
+  </data>
+  <data name="HostingRepositoriesMoreAvailable" xml:space="preserve">
+    <value>{repositories} · k dispozici jsou další</value>
+  </data>
+  <data name="HostingRequestCanceled" xml:space="preserve">
+    <value>Požadavek na repozitář byl zrušen nebo vypršel jeho časový limit.</value>
+  </data>
+  <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
+    <value>Uložený účet hostingu</value>
+  </data>
+  <data name="HostingSignInButton" xml:space="preserve">
+    <value>Přihlásit se…</value>
+  </data>
+  <data name="HostingSignInHint" xml:space="preserve">
+    <value>Přihlaste se k účtu hostingu, aby se zobrazily jeho repozitáře.</value>
+  </data>
+  <data name="HostingStarredOnlyOption" xml:space="preserve">
+    <value>Pouze s hvězdičkou</value>
+  </data>
+  <data name="HostingSubtitle" xml:space="preserve">
+    <value>Procházejte repozitáře svého účtu a projekty s hvězdičkou. Přihlašovací údaje zůstávají v úložišti {store} a požadavky využívají síťovou trasu připojení.</value>
+  </data>
+  <data name="HostingTitle" xml:space="preserve">
+    <value>Účty hostingu a repozitáře</value>
+  </data>
+  <data name="IdentityFormDetail" xml:space="preserve">
+    <value>Toto jsou platná nastavení Gitu včetně globálních hodnot. Přepsání v repozitáři platí pouze pro tento repozitář. Pokud podepisování selže, zpráva commitu zůstane zachována.</value>
+  </data>
+  <data name="IdentityFormTitle" xml:space="preserve">
+    <value>Identita a podepisování repozitáře</value>
+  </data>
+  <data name="IdentityInheritGlobal" xml:space="preserve">
+    <value>Zdědit globální nastavení</value>
+  </data>
+  <data name="IdentityRepositoryOverrides" xml:space="preserve">
+    <value>Přepsání pro repozitář</value>
+  </data>
+  <data name="IdentitySourceField" xml:space="preserve">
+    <value>Zdroj nastavení</value>
+  </data>
+  <data name="IgnoreFilesAction" xml:space="preserve">
+    <value>Přidat do .gitignore</value>
+  </data>
+  <data name="IgnoreFilesFormDetail" xml:space="preserve">
+    <value>Připojí tento vzor do souboru .gitignore. Již sledované soubory zůstanou sledované.</value>
+  </data>
+  <data name="IgnoreFilesFormTitle" xml:space="preserve">
+    <value>Ignorovat pracovní soubory</value>
+  </data>
+  <data name="IgnorePatternField" xml:space="preserve">
+    <value>Vzor pro ignorování</value>
+  </data>
+  <data name="ImageDiffChangedPixels" xml:space="preserve">
+    <value>Změněné pixely v zobrazeném náhledu včetně průhlednosti</value>
+  </data>
+  <data name="ImageDiffComparing" xml:space="preserve">
+    <value>Porovnávání pixelů náhledu…</value>
+  </data>
+  <data name="ImageDiffComparisonUnavailable" xml:space="preserve">
+    <value>Porovnání pixelů vyžaduje shodné rozměry a nejvýše čtyři miliony pixelů.</value>
+  </data>
+  <data name="ImageDiffDescription" xml:space="preserve">
+    <value>{width} × {height}, {bytes, plural, one {# bajt} few {# bajty} other {# bajtů}} · {format}</value>
+  </data>
+  <data name="ImageDiffDownloadLFSObjectsButton" xml:space="preserve">
+    <value>Stáhnout objekty LFS</value>
+  </data>
+  <data name="ImageDiffFormatFallback" xml:space="preserve">
+    <value>obrázek</value>
+  </data>
+  <data name="ImageDiffImageComparisonModeName" xml:space="preserve">
+    <value>Režim porovnání obrázků</value>
+  </data>
+  <data name="ImageDiffImageOverlayOpacityName" xml:space="preserve">
+    <value>Průhlednost překrytí obrázku</value>
+  </data>
+  <data name="ImageDiffImageZoomName" xml:space="preserve">
+    <value>Přiblížení obrázku</value>
+  </data>
+  <data name="ImageDiffInfo" xml:space="preserve">
+    <value>Před: {before} · Po: {after}</value>
+  </data>
+  <data name="ImageDiffLfsPointer" xml:space="preserve">
+    <value>v Git LFS, nestaženo</value>
+  </data>
+  <data name="ImageDiffModeOnionSkin" xml:space="preserve">
+    <value>Průsvitné vrstvy</value>
+  </data>
+  <data name="ImageDiffModePixelDifference" xml:space="preserve">
+    <value>Rozdíl pixelů</value>
+  </data>
+  <data name="ImageDiffModeSideBySide" xml:space="preserve">
+    <value>Vedle sebe</value>
+  </data>
+  <data name="ImageDiffModeSwipe" xml:space="preserve">
+    <value>Posuvník</value>
+  </data>
+  <data name="ImageDiffNoPreview" xml:space="preserve">
+    <value>příliš velký pro náhled nebo nepodporovaný obrázek</value>
+  </data>
+  <data name="ImageDiffNone" xml:space="preserve">
+    <value>žádný</value>
+  </data>
+  <data name="ImageDiffUnreadable" xml:space="preserve">
+    <value>Tento soubor nelze zobrazit jako obrázek. Pokud je uložen v Git LFS, stáhněte jej pomocí Nástroje › Git LFS › Stáhnout objekty pro checkout.</value>
+  </data>
+  <data name="IncomingRevisionField" xml:space="preserve">
+    <value>Příchozí revize</value>
+  </data>
+  <data name="InitAction" xml:space="preserve">
+    <value>Inicializovat</value>
+  </data>
+  <data name="InitChooseFolderTitle" xml:space="preserve">
+    <value>Vyberte složku pro inicializaci</value>
+  </data>
+  <data name="InitFormTitle" xml:space="preserve">
+    <value>Inicializovat repozitář</value>
+  </data>
+  <data name="InitialBranchField" xml:space="preserve">
+    <value>Počáteční větev</value>
+  </data>
+  <data name="IssueActionNotStarted" xml:space="preserve">
+    <value>Akce Gitu nebyla spuštěna</value>
+  </data>
+  <data name="IssueBrowseRepositories" xml:space="preserve">
+    <value>Nepodařilo se procházet repozitáře</value>
+  </data>
+  <data name="IssueChooseLines" xml:space="preserve">
+    <value>Vyberte řádky</value>
+  </data>
+  <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
+    <value>Repozitář byl naklonován, ale přihlašovací údaje se nepodařilo uložit</value>
+  </data>
+  <data name="IssueCloneRepository" xml:space="preserve">
+    <value>Nepodařilo se naklonovat repozitář</value>
+  </data>
+  <data name="IssueCommitSavedPushFailed" xml:space="preserve">
+    <value>Commit byl uložen; push se nezdařil</value>
+  </data>
+  <data name="IssueCompareRevisions" xml:space="preserve">
+    <value>Nepodařilo se porovnat revize</value>
+  </data>
+  <data name="IssueCreateRepository" xml:space="preserve">
+    <value>Nepodařilo se vytvořit repozitář</value>
+  </data>
+  <data name="IssueDraftStorage" xml:space="preserve">
+    <value>Úložiště konceptů není k dispozici</value>
+  </data>
+  <data name="IssueExportStash" xml:space="preserve">
+    <value>Nepodařilo se exportovat stash</value>
+  </data>
+  <data name="IssueFindCommit" xml:space="preserve">
+    <value>Nepodařilo se najít commit</value>
+  </data>
+  <data name="IssueGitUnavailable" xml:space="preserve">
+    <value>Git není k dispozici</value>
+  </data>
+  <data name="IssueInitializeRepository" xml:space="preserve">
+    <value>Nepodařilo se inicializovat repozitář</value>
+  </data>
+  <data name="IssueInspectStash" xml:space="preserve">
+    <value>Nepodařilo se zkontrolovat stash</value>
+  </data>
+  <data name="IssueOpenRepository" xml:space="preserve">
+    <value>Nepodařilo se otevřít repozitář</value>
+  </data>
+  <data name="IssueOperationCanceled" xml:space="preserve">
+    <value>Operace Gitu zrušena</value>
+  </data>
+  <data name="IssueOperationCanceledDetail" xml:space="preserve">
+    <value>Operace byla zrušena. Repozitář byl obnoven; před dalším pokusem zkontrolujte jeho stav.</value>
+  </data>
+  <data name="IssueOperationFailed" xml:space="preserve">
+    <value>Operace Gitu selhala</value>
+  </data>
+  <data name="IssuePatchIncomplete" xml:space="preserve">
+    <value>Patch je neúplný</value>
+  </data>
+  <data name="IssuePlanRebase" xml:space="preserve">
+    <value>Nepodařilo se naplánovat rebase</value>
+  </data>
+  <data name="IssuePrepareRebase" xml:space="preserve">
+    <value>Nelze připravit rebase</value>
+  </data>
+  <data name="IssueReadCommit" xml:space="preserve">
+    <value>Nepodařilo se načíst commit</value>
+  </data>
+  <data name="IssueReadConflict" xml:space="preserve">
+    <value>Nepodařilo se načíst konflikt</value>
+  </data>
+  <data name="IssueReadDiff" xml:space="preserve">
+    <value>Nepodařilo se načíst diff</value>
+  </data>
+  <data name="IssueReadFile" xml:space="preserve">
+    <value>Nepodařilo se načíst soubor</value>
+  </data>
+  <data name="IssueReadGitFlowSettings" xml:space="preserve">
+    <value>Nepodařilo se načíst nastavení Git Flow</value>
+  </data>
+  <data name="IssueReadHistory" xml:space="preserve">
+    <value>Nepodařilo se načíst historii</value>
+  </data>
+  <data name="IssueReadIdentity" xml:space="preserve">
+    <value>Nepodařilo se načíst identitu Gitu</value>
+  </data>
+  <data name="IssueReadOperationState" xml:space="preserve">
+    <value>Nepodařilo se načíst stav operace</value>
+  </data>
+  <data name="IssueReadPatch" xml:space="preserve">
+    <value>Nepodařilo se načíst patch</value>
+  </data>
+  <data name="IssueReadRebaseHead" xml:space="preserve">
+    <value>Nepodařilo se načíst HEAD pro rebase</value>
+  </data>
+  <data name="IssueReadRebaseMessage" xml:space="preserve">
+    <value>Nepodařilo se načíst zprávu commitu pro rebase</value>
+  </data>
+  <data name="IssueReadRebaseRange" xml:space="preserve">
+    <value>Nepodařilo se načíst rozsah rebase</value>
+  </data>
+  <data name="IssueReadReflog" xml:space="preserve">
+    <value>Nepodařilo se načíst reflog</value>
+  </data>
+  <data name="IssueReadStagedChanges" xml:space="preserve">
+    <value>Nepodařilo se načíst připravené změny</value>
+  </data>
+  <data name="IssueReadStatistics" xml:space="preserve">
+    <value>Nepodařilo se načíst statistiky</value>
+  </data>
+  <data name="IssueReadTree" xml:space="preserve">
+    <value>Nepodařilo se načíst strom</value>
+  </data>
+  <data name="IssueRecentRepositories" xml:space="preserve">
+    <value>Nedávné repozitáře jsou nedostupné</value>
+  </data>
+  <data name="IssueRepositoryCreationCanceled" xml:space="preserve">
+    <value>Vytváření repozitáře zrušeno</value>
+  </data>
+  <data name="IssueSearchHistory" xml:space="preserve">
+    <value>Nepodařilo se prohledat historii</value>
+  </data>
+  <data name="IssueStagedDiffTooLarge" xml:space="preserve">
+    <value>Připravený diff je příliš velký</value>
+  </data>
+  <data name="IssueStashNoNewFiles" xml:space="preserve">
+    <value>Tento stash nemá revizi pro nové soubory</value>
+  </data>
+  <data name="IssueTrustRepository" xml:space="preserve">
+    <value>Nepodařilo se nastavit repozitář jako důvěryhodný</value>
+  </data>
+  <data name="LastLineField" xml:space="preserve">
+    <value>Poslední řádek</value>
+  </data>
+  <data name="LfsChangedFilesSegment" xml:space="preserve">
+    <value>Změněné soubory</value>
+  </data>
+  <data name="LfsChangedLFSFilesName" xml:space="preserve">
+    <value>Změněné soubory LFS</value>
+  </data>
+  <data name="LfsChangedLFSFilesTab" xml:space="preserve">
+    <value>Změněné soubory LFS</value>
+  </data>
+  <data name="LfsEnterPath" xml:space="preserve">
+    <value>Zadejte cestu k souboru, který chcete zamknout.</value>
+  </data>
+  <data name="LfsFilePathToLockName" xml:space="preserve">
+    <value>Cesta k souboru k zamknutí</value>
+  </data>
+  <data name="LfsFilePathToLockWatermark" xml:space="preserve">
+    <value>Cesta k souboru k zamknutí</value>
+  </data>
+  <data name="LfsForceUnlockConfirm" xml:space="preserve">
+    <value>Vynutit odemknutí</value>
+  </data>
+  <data name="LfsForceUnlockDetail" xml:space="preserve">
+    <value>Vlastník: {owner}
+ID zámku: {id}
+Vzdálený repozitář: {remote}</value>
+  </data>
+  <data name="LfsForceUnlockHeading" xml:space="preserve">
+    <value>Vynutit odemknutí „{path}“?</value>
+  </data>
+  <data name="LfsForceUnlockNotice" xml:space="preserve">
+    <value>Tímto odstraníte zámek, i když patří jinému účtu, a práce dané osoby na souboru přestane být chráněna.</value>
+  </data>
+  <data name="LfsForceUnlockSelectedButton" xml:space="preserve">
+    <value>Vynutit odemknutí vybraných…</value>
+  </data>
+  <data name="LfsLFSRemoteName" xml:space="preserve">
+    <value>Vzdálený repozitář LFS</value>
+  </data>
+  <data name="LfsLFSStatusAndPendingUploadsName" xml:space="preserve">
+    <value>Stav LFS a čekající nahrání</value>
+  </data>
+  <data name="LfsLFSViewName" xml:space="preserve">
+    <value>Zobrazení LFS</value>
+  </data>
+  <data name="LfsLockChangeFailed" xml:space="preserve">
+    <value>Zámek se nepodařilo změnit. Obnovte zobrazení a zkuste to znovu.</value>
+  </data>
+  <data name="LfsLockFileButton" xml:space="preserve">
+    <value>Zamknout soubor</value>
+  </data>
+  <data name="LfsLockIdTooltip" xml:space="preserve">
+    <value>ID zámku {id}</value>
+  </data>
+  <data name="LfsLockOther" xml:space="preserve">
+    <value>Zámek jiného účtu</value>
+  </data>
+  <data name="LfsLockOwnerUnknown" xml:space="preserve">
+    <value>Neznámý vlastník</value>
+  </data>
+  <data name="LfsLockYours" xml:space="preserve">
+    <value>Váš zámek</value>
+  </data>
+  <data name="LfsLocksName" xml:space="preserve">
+    <value>Zámky</value>
+  </data>
+  <data name="LfsLocksSegment" xml:space="preserve">
+    <value>Zámky</value>
+  </data>
+  <data name="LfsLocksTab" xml:space="preserve">
+    <value>Zámky</value>
+  </data>
+  <data name="LfsNoLocks" xml:space="preserve">
+    <value>Na tomto vzdáleném repozitáři nejsou žádné zámky.</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryName" xml:space="preserve">
+    <value>Čekající nahrání a souhrn</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryTab" xml:space="preserve">
+    <value>Čekající nahrání a souhrn</value>
+  </data>
+  <data name="LfsSubtitle" xml:space="preserve">
+    <value>Zámky se ověřují vůči vzdálenému repozitáři. Odemknout můžete pouze soubory vlastněné vaším účtem.</value>
+  </data>
+  <data name="LfsSummarySegment" xml:space="preserve">
+    <value>Souhrn</value>
+  </data>
+  <data name="LfsTitle" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="LfsUnlockSelectedButton" xml:space="preserve">
+    <value>Odemknout vybrané</value>
+  </data>
+  <data name="LfsVerifiedLFSLocksName" xml:space="preserve">
+    <value>Ověřené zámky LFS</value>
+  </data>
+  <data name="LineHistoryFormDetail" xml:space="preserve">
+    <value>Sledovat tyto řádky v souboru {path} od vybrané revize.</value>
+  </data>
+  <data name="LineHistoryFormTitle" xml:space="preserve">
+    <value>Historie řádků</value>
+  </data>
+  <data name="LineNumberTooSmall" xml:space="preserve">
+    <value>Zadejte číslo řádku 1 nebo vyšší.</value>
+  </data>
+  <data name="LineRangePathEmpty" xml:space="preserve">
+    <value>Zadejte cestu k souboru v repozitáři.</value>
+  </data>
+  <data name="LineRangePathOutside" xml:space="preserve">
+    <value>Zadejte cestu k souboru uvnitř repozitáře, například src/app.cs.</value>
+  </data>
+  <data name="LineRangeReversed" xml:space="preserve">
+    <value>Zadejte poslední řádek na úrovni prvního řádku nebo za ním.</value>
+  </data>
+  <data name="LinesNotSelectedDetail" xml:space="preserve">
+    <value>Nejprve vyberte změněné řádky nebo hlavičku bloku změn.</value>
+  </data>
+  <data name="LocalBranchField" xml:space="preserve">
+    <value>Místní větev</value>
+  </data>
+  <data name="LocalConnectionName" xml:space="preserve">
+    <value>Místní</value>
+  </data>
+  <data name="MainlineAction" xml:space="preserve">
+    <value>Použít rodiče</value>
+  </data>
+  <data name="MainlineField" xml:space="preserve">
+    <value>Hlavní rodič</value>
+  </data>
+  <data name="MainlineFormDetail" xml:space="preserve">
+    <value>Změny se vypočítávají oproti tomuto rodiči každého vybraného merge commitu. Rodič 1 sleduje větev, do které bylo sloučení provedeno. Vybrané commity proběhnou jako jedna posloupnost a při konfliktech se zastaví.</value>
+  </data>
+  <data name="MainlineFormTitle" xml:space="preserve">
+    <value>Vybrat rodiče sloučení</value>
+  </data>
+  <data name="MainlineRootCommitDetail" xml:space="preserve">
+    <value>Kořenový commit a merge commity nemohou sdílet stejnou volbu hlavního rodiče. Použijte kořenový commit samostatně.</value>
+  </data>
+  <data name="MainlineRootCommitTitle" xml:space="preserve">
+    <value>Vyberte jinou posloupnost commitů</value>
+  </data>
+  <data name="MergeAction" xml:space="preserve">
+    <value>Sloučit</value>
+  </data>
+  <data name="MergeBranchField" xml:space="preserve">
+    <value>Větev ke sloučení</value>
+  </data>
+  <data name="MergeFormDetail" xml:space="preserve">
+    <value>Sloučí větev do aktuální větve a přepíše pracovní strom. Konfliktní soubory zůstanou označeny jako konflikty, dokud je nevyřešíte a necommitnete.</value>
+  </data>
+  <data name="MergeFormTitle" xml:space="preserve">
+    <value>Sloučit do „{branch}“</value>
+  </data>
+  <data name="MessageField" xml:space="preserve">
+    <value>Zpráva</value>
+  </data>
+  <data name="NetworkAction" xml:space="preserve">
+    <value>{action, select, Fetch {Načíst} Pull {Stáhnout} other {Odeslat}}</value>
+  </data>
+  <data name="NetworkFormDetail" xml:space="preserve">
+    <value>Repozitář: {path}. Před pokračováním zkontrolujte zdroj a cíl.</value>
+  </data>
+  <data name="NetworkIncludeTagsOption" xml:space="preserve">
+    <value>Zahrnout tagy</value>
+  </data>
+  <data name="NewBranchDescription" xml:space="preserve">
+    <value>Větev se vytvoří na HEAD a přepne se na ni. Git název ověří.</value>
+  </data>
+  <data name="NewBranchNameField" xml:space="preserve">
+    <value>Název nové větve (volitelné)</value>
+  </data>
+  <data name="NewBranchTitle" xml:space="preserve">
+    <value>Nová větev</value>
+  </data>
+  <data name="NoLinkedWorktreesDetail" xml:space="preserve">
+    <value>Tento repozitář má pouze hlavní worktree, které Git nezamyká ani neodstraňuje. Nejprve přidejte další worktree.</value>
+  </data>
+  <data name="NoLinkedWorktreesTitle" xml:space="preserve">
+    <value>Žádné připojené worktree</value>
+  </data>
+  <data name="OpenContextFileMissing" xml:space="preserve">
+    <value>Vybraný soubor není v aktuálním pracovním stromu.</value>
+  </data>
+  <data name="OpenContextNoRepository" xml:space="preserve">
+    <value>Před otevřením souborů nebo terminálu otevřete repozitář Gitu.</value>
+  </data>
+  <data name="OpenRepositoryPickerTitle" xml:space="preserve">
+    <value>Otevřít repozitář</value>
+  </data>
+  <data name="OperationInProgress" xml:space="preserve">
+    <value>{kind, select, Normal {Probíhá Normal · {files}} Merge {Probíhá Merge · {files}} Rebase {Probíhá Rebase · {files}} CherryPick {Probíhá CherryPick · {files}} Revert {Probíhá Revert · {files}} other {Probíhá Bisect · {files}}}</value>
+  </data>
+  <data name="OutputGitOperationOutputName" xml:space="preserve">
+    <value>Výstup operace Gitu</value>
+  </data>
+  <data name="OutputSaveButton" xml:space="preserve">
+    <value>Uložit…</value>
+  </data>
+  <data name="OutputSavePickerTitle" xml:space="preserve">
+    <value>Uložit výstup Gitu</value>
+  </data>
+  <data name="PanelAbortButton" xml:space="preserve">
+    <value>Přerušit…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesButton" xml:space="preserve">
+    <value>Účty a repozitáře…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesMenu" xml:space="preserve">
+    <value>Účty a repozitáře…</value>
+  </data>
+  <data name="PanelActivityLogMenu" xml:space="preserve">
+    <value>Protokol aktivit…</value>
+  </data>
+  <data name="PanelAddIgnorePatternMenu" xml:space="preserve">
+    <value>Přidat vzor ignorování…</value>
+  </data>
+  <data name="PanelAddRemoteName" xml:space="preserve">
+    <value>Přidat vzdálený repozitář</value>
+  </data>
+  <data name="PanelAddRemoteTooltip" xml:space="preserve">
+    <value>Přidat vzdálený repozitář…</value>
+  </data>
+  <data name="PanelAddSubmoduleMenu" xml:space="preserve">
+    <value>Přidat submodul…</value>
+  </data>
+  <data name="PanelAddWorktreeMenu" xml:space="preserve">
+    <value>Přidat worktree…</value>
+  </data>
+  <data name="PanelAllCommitsLabel" xml:space="preserve">
+    <value>Všechny commity</value>
+  </data>
+  <data name="PanelAllCommitsName" xml:space="preserve">
+    <value>Všechny commity</value>
+  </data>
+  <data name="PanelAllCommitsSegment" xml:space="preserve">
+    <value>Všechny commity</value>
+  </data>
+  <data name="PanelAmendOption" xml:space="preserve">
+    <value>Upravit předchozí (Amend)</value>
+  </data>
+  <data name="PanelApplyPatchMenu" xml:space="preserve">
+    <value>Použít patch…</value>
+  </data>
+  <data name="PanelAuthorLabel" xml:space="preserve">
+    <value>Autor</value>
+  </data>
+  <data name="PanelBadButton" xml:space="preserve">
+    <value>Špatný</value>
+  </data>
+  <data name="PanelBinaryFileDetail" xml:space="preserve">
+    <value>Tento soubor nemá textový náhled.</value>
+  </data>
+  <data name="PanelBinaryFileTitle" xml:space="preserve">
+    <value>Binární soubor</value>
+  </data>
+  <data name="PanelBranchLabel" xml:space="preserve">
+    <value>Větev</value>
+  </data>
+  <data name="PanelBranchMenuTooltip" xml:space="preserve">
+    <value>Příkazy pro větve, historii a worktree</value>
+  </data>
+  <data name="PanelBranchName" xml:space="preserve">
+    <value>Větev</value>
+  </data>
+  <data name="PanelBranchesLabel" xml:space="preserve">
+    <value>Větve</value>
+  </data>
+  <data name="PanelBranchesName" xml:space="preserve">
+    <value>Větve</value>
+  </data>
+  <data name="PanelCancelOperationButton" xml:space="preserve">
+    <value>Zrušit operaci</value>
+  </data>
+  <data name="PanelChangesSegment" xml:space="preserve">
+    <value>Změny</value>
+  </data>
+  <data name="PanelChooseRepositoryFolderName" xml:space="preserve">
+    <value>Vybrat složku repozitáře</value>
+  </data>
+  <data name="PanelCloneButton" xml:space="preserve">
+    <value>Klonovat…</value>
+  </data>
+  <data name="PanelCloseGitPanelCloseName" xml:space="preserve">
+    <value>Zavřít panel Git</value>
+  </data>
+  <data name="PanelCommitButton" xml:space="preserve">
+    <value>Vytvořit commit</value>
+  </data>
+  <data name="PanelCommitChangesName" xml:space="preserve">
+    <value>Změny commitu</value>
+  </data>
+  <data name="PanelCommitDescriptionName" xml:space="preserve">
+    <value>Popis commitu</value>
+  </data>
+  <data name="PanelCommitDetailViewName" xml:space="preserve">
+    <value>Detail commitu</value>
+  </data>
+  <data name="PanelCommitFileTreeName" xml:space="preserve">
+    <value>Strom souborů commitu</value>
+  </data>
+  <data name="PanelCommitHistoryName" xml:space="preserve">
+    <value>Historie commitů</value>
+  </data>
+  <data name="PanelCommitSegment" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="PanelCommitSignatureMenu" xml:space="preserve">
+    <value>Podpis commitu…</value>
+  </data>
+  <data name="PanelCommitSubjectName" xml:space="preserve">
+    <value>Předmět commitu</value>
+  </data>
+  <data name="PanelCommitSubjectWatermark" xml:space="preserve">
+    <value>Předmět commitu</value>
+  </data>
+  <data name="PanelCompareRevisionsMenu" xml:space="preserve">
+    <value>Porovnat revize…</value>
+  </data>
+  <data name="PanelCopySelectedPatchMenu" xml:space="preserve">
+    <value>Kopírovat vybraný patch</value>
+  </data>
+  <data name="PanelCreateTagName" xml:space="preserve">
+    <value>Vytvořit tag</value>
+  </data>
+  <data name="PanelCreateTagTooltip" xml:space="preserve">
+    <value>Vytvořit tag…</value>
+  </data>
+  <data name="PanelCurrentBranchTooltip" xml:space="preserve">
+    <value>Aktuální větev</value>
+  </data>
+  <data name="PanelDescriptionOptionalWatermark" xml:space="preserve">
+    <value>Popis (volitelné)</value>
+  </data>
+  <data name="PanelDiffToolMenu" xml:space="preserve">
+    <value>Nástroj pro diff…</value>
+  </data>
+  <data name="PanelDiffToolTooltip" xml:space="preserve">
+    <value>Porovnat výběr v nakonfigurovaném nástroji pro diff</value>
+  </data>
+  <data name="PanelDiscardPendingFinishMenu" xml:space="preserve">
+    <value>Zahodit čekající dokončení…</value>
+  </data>
+  <data name="PanelDiscardPendingPlanButton" xml:space="preserve">
+    <value>Zahodit čekající plán…</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesName" xml:space="preserve">
+    <value>Zahodit vybrané změny</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesTooltip" xml:space="preserve">
+    <value>Zahodit vybrané změny</value>
+  </data>
+  <data name="PanelDownloadCheckoutObjectsMenu" xml:space="preserve">
+    <value>Stáhnout objekty pro checkout</value>
+  </data>
+  <data name="PanelExpandFolderName" xml:space="preserve">
+    <value>Rozbalit složku</value>
+  </data>
+  <data name="PanelExportPatchMenu" xml:space="preserve">
+    <value>Exportovat patch…</value>
+  </data>
+  <data name="PanelFetchMenu" xml:space="preserve">
+    <value>Načíst…</value>
+  </data>
+  <data name="PanelFetchObjectsMenu" xml:space="preserve">
+    <value>Načíst objekty</value>
+  </data>
+  <data name="PanelFileHistoryAndBlameMenu" xml:space="preserve">
+    <value>Historie souboru a blame…</value>
+  </data>
+  <data name="PanelFileTreeSegment" xml:space="preserve">
+    <value>Strom souborů</value>
+  </data>
+  <data name="PanelFilesMenu" xml:space="preserve">
+    <value>Soubory</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsName" xml:space="preserve">
+    <value>Filtrovat větve a tagy</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsWatermark" xml:space="preserve">
+    <value>Filtrovat větve a tagy</value>
+  </data>
+  <data name="PanelFinishMenu" xml:space="preserve">
+    <value>Dokončit…</value>
+  </data>
+  <data name="PanelFooterConnection" xml:space="preserve">
+    <value>Připojení · {name}</value>
+  </data>
+  <data name="PanelFooterGitUser" xml:space="preserve">
+    <value>· git jako {user}</value>
+  </data>
+  <data name="PanelGitFlowMenu" xml:space="preserve">
+    <value>Git Flow</value>
+  </data>
+  <data name="PanelGitLFSMenu" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="PanelGitPanelName" xml:space="preserve">
+    <value>Panel Git</value>
+  </data>
+  <data name="PanelGitSettingsMenu" xml:space="preserve">
+    <value>Nastavení Gitu…</value>
+  </data>
+  <data name="PanelGitSettingsTooltip" xml:space="preserve">
+    <value>Nastavení Gitu sdílená všemi panely Git</value>
+  </data>
+  <data name="PanelGoodButton" xml:space="preserve">
+    <value>Dobrý</value>
+  </data>
+  <data name="PanelInitializeButton" xml:space="preserve">
+    <value>Inicializovat…</value>
+  </data>
+  <data name="PanelInitializeMenu" xml:space="preserve">
+    <value>Inicializovat…</value>
+  </data>
+  <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
+    <value>Inicializovat submoduly…</value>
+  </data>
+  <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
+    <value>Interaktivní rebase…</value>
+  </data>
+  <data name="PanelInvestigateMenu" xml:space="preserve">
+    <value>Prozkoumat</value>
+  </data>
+  <data name="PanelLineHistoryMenu" xml:space="preserve">
+    <value>Historie řádků…</value>
+  </data>
+  <data name="PanelLoadMoreCommitsButton" xml:space="preserve">
+    <value>Načíst další commity</value>
+  </data>
+  <data name="PanelLocalChangesLabel" xml:space="preserve">
+    <value>Místní změny</value>
+  </data>
+  <data name="PanelLocalChangesName" xml:space="preserve">
+    <value>Místní změny</value>
+  </data>
+  <data name="PanelLocalChangesSegment" xml:space="preserve">
+    <value>Místní změny</value>
+  </data>
+  <data name="PanelLockFileMenu" xml:space="preserve">
+    <value>Zamknout soubor…</value>
+  </data>
+  <data name="PanelLockWorktreeMenu" xml:space="preserve">
+    <value>Zamknout worktree…</value>
+  </data>
+  <data name="PanelMeasureStatusReadTimeMenu" xml:space="preserve">
+    <value>Změřit dobu čtení stavu…</value>
+  </data>
+  <data name="PanelMergeToolMenu" xml:space="preserve">
+    <value>Nástroj pro sloučení…</value>
+  </data>
+  <data name="PanelMergeToolTooltip" xml:space="preserve">
+    <value>Vyřešit vybraný konflikt v nakonfigurovaném nástroji pro sloučení</value>
+  </data>
+  <data name="PanelNewBranchAtRevisionMenu" xml:space="preserve">
+    <value>Nová větev na revizi…</value>
+  </data>
+  <data name="PanelNextConflictName" xml:space="preserve">
+    <value>Další konflikt</value>
+  </data>
+  <data name="PanelNextConflictTooltip" xml:space="preserve">
+    <value>Další konflikt</value>
+  </data>
+  <data name="PanelNoFileSelectedBody" xml:space="preserve">
+    <value>Vyberte soubor, jehož obsah chcete v tomto commitu zobrazit.</value>
+  </data>
+  <data name="PanelNoFileSelectedHeading" xml:space="preserve">
+    <value>Není vybrán žádný soubor</value>
+  </data>
+  <data name="PanelOpenARecentlyUsedRepositoryTooltip" xml:space="preserve">
+    <value>Otevřít nedávno použitý repozitář</value>
+  </data>
+  <data name="PanelOpenARepositoryLabel" xml:space="preserve">
+    <value>Otevřít repozitář</value>
+  </data>
+  <data name="PanelOpenCurrentBranchOnHostMenu" xml:space="preserve">
+    <value>Otevřít aktuální větev na hostingu</value>
+  </data>
+  <data name="PanelOpenInMenu" xml:space="preserve">
+    <value>Otevřít v</value>
+  </data>
+  <data name="PanelOpenNotificationsMenu" xml:space="preserve">
+    <value>Otevřít oznámení</value>
+  </data>
+  <data name="PanelOpenPullRequestMenu" xml:space="preserve">
+    <value>Otevřít pull request…</value>
+  </data>
+  <data name="PanelOpenRecentLabel" xml:space="preserve">
+    <value>Otevřít nedávné</value>
+  </data>
+  <data name="PanelOpenRecentName" xml:space="preserve">
+    <value>Otevřít nedávné</value>
+  </data>
+  <data name="PanelOpenRepositoryButton" xml:space="preserve">
+    <value>Otevřít repozitář</value>
+  </data>
+  <data name="PanelOpenRepositoryDescription" xml:space="preserve">
+    <value>Vyberte složku repozitáře na tomto připojení. Asura použije Git, který je na něm nainstalován.</value>
+  </data>
+  <data name="PanelOpenRepositoryOnHostMenu" xml:space="preserve">
+    <value>Otevřít repozitář na hostingu</value>
+  </data>
+  <data name="PanelOpenSelectedCommitOnHostMenu" xml:space="preserve">
+    <value>Otevřít vybraný commit na hostingu</value>
+  </data>
+  <data name="PanelParentsLabel" xml:space="preserve">
+    <value>Rodiče</value>
+  </data>
+  <data name="PanelPatchesMenu" xml:space="preserve">
+    <value>Patche</value>
+  </data>
+  <data name="PanelPreviewMergeConflictsMenu" xml:space="preserve">
+    <value>Náhled konfliktů sloučení…</value>
+  </data>
+  <data name="PanelPreviousConflictName" xml:space="preserve">
+    <value>Předchozí konflikt</value>
+  </data>
+  <data name="PanelPreviousConflictTooltip" xml:space="preserve">
+    <value>Předchozí konflikt</value>
+  </data>
+  <data name="PanelPruneStaleRemoteBranchesMenu" xml:space="preserve">
+    <value>Odstranit neaktuální vzdálené větve…</value>
+  </data>
+  <data name="PanelPublishMenu" xml:space="preserve">
+    <value>Publikovat…</value>
+  </data>
+  <data name="PanelPullMenu" xml:space="preserve">
+    <value>Stáhnout…</value>
+  </data>
+  <data name="PanelPullName" xml:space="preserve">
+    <value>Stáhnout</value>
+  </data>
+  <data name="PanelPullThenPushName" xml:space="preserve">
+    <value>Stáhnout a poté odeslat</value>
+  </data>
+  <data name="PanelPullThenPushTooltip" xml:space="preserve">
+    <value>Stáhnout a poté odeslat</value>
+  </data>
+  <data name="PanelPullTooltip" xml:space="preserve">
+    <value>Stáhnout</value>
+  </data>
+  <data name="PanelPushMenu" xml:space="preserve">
+    <value>Odeslat…</value>
+  </data>
+  <data name="PanelPushName" xml:space="preserve">
+    <value>Odeslat</value>
+  </data>
+  <data name="PanelPushTooltip" xml:space="preserve">
+    <value>Odeslat</value>
+  </data>
+  <data name="PanelReadingFileHeading" xml:space="preserve">
+    <value>Načítání souboru…</value>
+  </data>
+  <data name="PanelRecoverFromReflogMenu" xml:space="preserve">
+    <value>Obnovit z reflogu…</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateName" xml:space="preserve">
+    <value>Obnovit stav repozitáře</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateTooltip" xml:space="preserve">
+    <value>Obnovit stav repozitáře</value>
+  </data>
+  <data name="PanelRefsLabel" xml:space="preserve">
+    <value>Reference</value>
+  </data>
+  <data name="PanelRemoteLabel" xml:space="preserve">
+    <value>Vzdálený repozitář</value>
+  </data>
+  <data name="PanelRemoteMenuTooltip" xml:space="preserve">
+    <value>Příkazy vzdáleného repozitáře a hostingu</value>
+  </data>
+  <data name="PanelRemoteName" xml:space="preserve">
+    <value>Vzdálený repozitář</value>
+  </data>
+  <data name="PanelRemotesLabel" xml:space="preserve">
+    <value>Vzdálené repozitáře</value>
+  </data>
+  <data name="PanelRemotesName" xml:space="preserve">
+    <value>Vzdálené repozitáře</value>
+  </data>
+  <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
+    <value>Odebrat submodul…</value>
+  </data>
+  <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
+    <value>Odebrat upstream…</value>
+  </data>
+  <data name="PanelRemoveWorktreeMenu" xml:space="preserve">
+    <value>Odebrat worktree…</value>
+  </data>
+  <data name="PanelRepositoryIdentityAndSigningMenu" xml:space="preserve">
+    <value>Identita a podepisování repozitáře…</value>
+  </data>
+  <data name="PanelRepositoryMenu" xml:space="preserve">
+    <value>Repozitář</value>
+  </data>
+  <data name="PanelRepositoryPathLabel" xml:space="preserve">
+    <value>Cesta k repozitáři</value>
+  </data>
+  <data name="PanelRepositoryPathName" xml:space="preserve">
+    <value>Cesta k repozitáři</value>
+  </data>
+  <data name="PanelRepositoryPathPlaceholder" xml:space="preserve">
+    <value>/cesta/k/repozitari</value>
+  </data>
+  <data name="PanelRepositorySectionName" xml:space="preserve">
+    <value>Sekce repozitáře</value>
+  </data>
+  <data name="PanelRepositorySectionsName" xml:space="preserve">
+    <value>Sekce repozitáře</value>
+  </data>
+  <data name="PanelRepositoryStatisticsMenu" xml:space="preserve">
+    <value>Statistiky repozitáře…</value>
+  </data>
+  <data name="PanelResetBisectButton" xml:space="preserve">
+    <value>Resetovat bisect</value>
+  </data>
+  <data name="PanelResizeCommitDetailsName" xml:space="preserve">
+    <value>Změnit velikost detailů commitu</value>
+  </data>
+  <data name="PanelResizeCommitDiffName" xml:space="preserve">
+    <value>Změnit velikost diffu commitu</value>
+  </data>
+  <data name="PanelResizeDiffName" xml:space="preserve">
+    <value>Změnit velikost diffu</value>
+  </data>
+  <data name="PanelResizeRepositorySidebarName" xml:space="preserve">
+    <value>Změnit velikost postranního panelu repozitáře</value>
+  </data>
+  <data name="PanelResolveConflictButton" xml:space="preserve">
+    <value>Vyřešit konflikt…</value>
+  </data>
+  <data name="PanelRestoreFileFromRevisionMenu" xml:space="preserve">
+    <value>Obnovit soubor z revize…</value>
+  </data>
+  <data name="PanelResumePendingFinishMenu" xml:space="preserve">
+    <value>Obnovit čekající dokončení…</value>
+  </data>
+  <data name="PanelReviewAndResumeFinishButton" xml:space="preserve">
+    <value>Zkontrolovat a obnovit dokončení…</value>
+  </data>
+  <data name="PanelReviewSelectionWithAgentMenu" xml:space="preserve">
+    <value>Zkontrolovat výběr pomocí agenta</value>
+  </data>
+  <data name="PanelRunCustomCommandMenu" xml:space="preserve">
+    <value>Spustit vlastní příkaz…</value>
+  </data>
+  <data name="PanelSHALabel" xml:space="preserve">
+    <value>SHA</value>
+  </data>
+  <data name="PanelSaveSelectedPatchMenu" xml:space="preserve">
+    <value>Uložit vybraný patch…</value>
+  </data>
+  <data name="PanelSelectedFileMenu" xml:space="preserve">
+    <value>Vybraný soubor</value>
+  </data>
+  <data name="PanelSetUpForRepositoryMenu" xml:space="preserve">
+    <value>Nastavit pro repozitář</value>
+  </data>
+  <data name="PanelSetUpstreamMenu" xml:space="preserve">
+    <value>Nastavit upstream…</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersChangesTooltip" xml:space="preserve">
+    <value>Zobrazit nebo skrýt změny této složky</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersFilesTooltip" xml:space="preserve">
+    <value>Zobrazit nebo skrýt soubory této složky</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersRefsTooltip" xml:space="preserve">
+    <value>Zobrazit nebo skrýt reference této složky</value>
+  </data>
+  <data name="PanelSkipButton" xml:space="preserve">
+    <value>Přeskočit</value>
+  </data>
+  <data name="PanelSkipCandidateButton" xml:space="preserve">
+    <value>Přeskočit kandidáta</value>
+  </data>
+  <data name="PanelStageAllButton" xml:space="preserve">
+    <value>Připravit vše</value>
+  </data>
+  <data name="PanelStageAllName" xml:space="preserve">
+    <value>Připravit vše</value>
+  </data>
+  <data name="PanelStageButton" xml:space="preserve">
+    <value>Připravit</value>
+  </data>
+  <data name="PanelStageEveryUnstagedChangeTooltip" xml:space="preserve">
+    <value>Připravit všechny nepřipravené změny</value>
+  </data>
+  <data name="PanelStageSelectedChangesName" xml:space="preserve">
+    <value>Připravit vybrané změny</value>
+  </data>
+  <data name="PanelStageSelectedChangesTooltip" xml:space="preserve">
+    <value>Připravit vybrané změny</value>
+  </data>
+  <data name="PanelStagedChangesName" xml:space="preserve">
+    <value>Připravené změny</value>
+  </data>
+  <data name="PanelStagedChangesTreeName" xml:space="preserve">
+    <value>Strom připravených změn</value>
+  </data>
+  <data name="PanelStagedLabel" xml:space="preserve">
+    <value>Připravené</value>
+  </data>
+  <data name="PanelStartBisectMenu" xml:space="preserve">
+    <value>Spustit bisect…</value>
+  </data>
+  <data name="PanelStartMenu" xml:space="preserve">
+    <value>Spustit…</value>
+  </data>
+  <data name="PanelStashSelectedFilesMenu" xml:space="preserve">
+    <value>Uložit vybrané soubory do stashe…</value>
+  </data>
+  <data name="PanelStashWorkingChangesName" xml:space="preserve">
+    <value>Uložit pracovní změny do stashe</value>
+  </data>
+  <data name="PanelStashWorkingChangesTooltip" xml:space="preserve">
+    <value>Uložit pracovní změny do stashe</value>
+  </data>
+  <data name="PanelStashesLabel" xml:space="preserve">
+    <value>Stashe</value>
+  </data>
+  <data name="PanelStashesName" xml:space="preserve">
+    <value>Stashe</value>
+  </data>
+  <data name="PanelStatusAndLocksMenu" xml:space="preserve">
+    <value>Stav a zámky…</value>
+  </data>
+  <data name="PanelStatusNoRepository" xml:space="preserve">
+    <value>Otevřete repozitář</value>
+  </data>
+  <data name="PanelSubmodulesLabel" xml:space="preserve">
+    <value>Submoduly</value>
+  </data>
+  <data name="PanelSubmodulesMenu" xml:space="preserve">
+    <value>Submoduly</value>
+  </data>
+  <data name="PanelSubmodulesName" xml:space="preserve">
+    <value>Submoduly</value>
+  </data>
+  <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
+    <value>Synchronizovat submoduly…</value>
+  </data>
+  <data name="PanelTagsLabel" xml:space="preserve">
+    <value>Tagy</value>
+  </data>
+  <data name="PanelTagsName" xml:space="preserve">
+    <value>Tagy</value>
+  </data>
+  <data name="PanelTerminalMenu" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="PanelToolsLabel" xml:space="preserve">
+    <value>Nástroje</value>
+  </data>
+  <data name="PanelToolsMenuTooltip" xml:space="preserve">
+    <value>Nástroje pro kontrolu, patche a repozitář</value>
+  </data>
+  <data name="PanelToolsName" xml:space="preserve">
+    <value>Nástroje</value>
+  </data>
+  <data name="PanelTrackPatternMenu" xml:space="preserve">
+    <value>Sledovat vzor…</value>
+  </data>
+  <data name="PanelTrackingMenu" xml:space="preserve">
+    <value>Sledování</value>
+  </data>
+  <data name="PanelTrustRepositoryButton" xml:space="preserve">
+    <value>Důvěřovat repozitáři…</value>
+  </data>
+  <data name="PanelUnlockFileMenu" xml:space="preserve">
+    <value>Odemknout soubor…</value>
+  </data>
+  <data name="PanelUnlockWorktreeMenu" xml:space="preserve">
+    <value>Odemknout worktree…</value>
+  </data>
+  <data name="PanelUnstageAllButton" xml:space="preserve">
+    <value>Odebrat vše</value>
+  </data>
+  <data name="PanelUnstageAllName" xml:space="preserve">
+    <value>Odebrat vše</value>
+  </data>
+  <data name="PanelUnstageButton" xml:space="preserve">
+    <value>Odebrat</value>
+  </data>
+  <data name="PanelUnstageEveryStagedChangeTooltip" xml:space="preserve">
+    <value>Odebrat všechny připravené změny</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesName" xml:space="preserve">
+    <value>Odebrat vybrané změny</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesTooltip" xml:space="preserve">
+    <value>Odebrat vybrané změny</value>
+  </data>
+  <data name="PanelUnstagedChangesName" xml:space="preserve">
+    <value>Nepřipravené změny</value>
+  </data>
+  <data name="PanelUnstagedChangesTreeName" xml:space="preserve">
+    <value>Strom nepřipravených změn</value>
+  </data>
+  <data name="PanelUnstagedLabel" xml:space="preserve">
+    <value>Nepřipravené</value>
+  </data>
+  <data name="PanelUntrackPatternMenu" xml:space="preserve">
+    <value>Přestat sledovat vzor…</value>
+  </data>
+  <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
+    <value>Aktualizovat submoduly…</value>
+  </data>
+  <data name="PanelWorktreesLabel" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="PanelWorktreesMenu" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="PanelWorktreesName" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="PatchContentField" xml:space="preserve">
+    <value>Obsah patche</value>
+  </data>
+  <data name="PatchTooLargeDetail" xml:space="preserve">
+    <value>Tento patch překračuje limit náhledu. Místo toho exportujte rozsah commitů.</value>
+  </data>
+  <data name="PathPatternField" xml:space="preserve">
+    <value>Vzor cesty</value>
+  </data>
+  <data name="PickerBrowsingConnection" xml:space="preserve">
+    <value>Procházení „{name}“.</value>
+  </data>
+  <data name="PickerBrowsingThisComputer" xml:space="preserve">
+    <value>Procházení tohoto počítače.</value>
+  </data>
+  <data name="PickerBrowsingThisMac" xml:space="preserve">
+    <value>Procházení tohoto Macu.</value>
+  </data>
+  <data name="PickerFolderRow" xml:space="preserve">
+    <value>Složka {name}</value>
+  </data>
+  <data name="PickerNewFolderNote" xml:space="preserve">
+    <value>Ve vybrané složce se vytvoří nová složka s názvem „{name}“.</value>
+  </data>
+  <data name="PickerRepositoriesMarked" xml:space="preserve">
+    <value>Složky obsahující repozitář jsou označené.</value>
+  </data>
+  <data name="PickerRepositoryRow" xml:space="preserve">
+    <value>Repozitář {name}</value>
+  </data>
+  <data name="PullAutostashOption" xml:space="preserve">
+    <value>Nejprve uložit místní úpravy do stashe a poté je obnovit</value>
+  </data>
+  <data name="PullRequestAction" xml:space="preserve">
+    <value>Otevřít pull request</value>
+  </data>
+  <data name="PullRequestFormDetail" xml:space="preserve">
+    <value>Hostingová stránka se otevře s těmito větvemi. Tam pull request zkontrolujte a odešlete.</value>
+  </data>
+  <data name="PullRequestFormTitle" xml:space="preserve">
+    <value>Otevřít pull request</value>
+  </data>
+  <data name="PullRequestSourceField" xml:space="preserve">
+    <value>Zdrojová větev</value>
+  </data>
+  <data name="PullRequestTargetField" xml:space="preserve">
+    <value>Cílová větev</value>
+  </data>
+  <data name="PullSourceField" xml:space="preserve">
+    <value>Vzdálená větev (volitelné)</value>
+  </data>
+  <data name="PullStrategyFastForward" xml:space="preserve">
+    <value>Pouze rychlé posunutí (Fast-Forward)</value>
+  </data>
+  <data name="PullStrategyField" xml:space="preserve">
+    <value>Strategie stažení</value>
+  </data>
+  <data name="PullStrategyMerge" xml:space="preserve">
+    <value>Sloučení</value>
+  </data>
+  <data name="PullStrategyRebase" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="PushDestinationField" xml:space="preserve">
+    <value>Cílová větev (volitelné)</value>
+  </data>
+  <data name="PushForceOption" xml:space="preserve">
+    <value>Force with lease</value>
+  </data>
+  <data name="PushSourceField" xml:space="preserve">
+    <value>Zdrojová větev nebo revize (volitelné)</value>
+  </data>
+  <data name="RebaseAction" xml:space="preserve">
+    <value>Provést rebase</value>
+  </data>
+  <data name="RebaseDialogAutostashOption" xml:space="preserve">
+    <value>Uložit místní úpravy do stashe a poté je obnovit</value>
+  </data>
+  <data name="RebaseDialogBaseLabel" xml:space="preserve">
+    <value>Rebase na {revision}</value>
+  </data>
+  <data name="RebaseDialogCommitMessageName" xml:space="preserve">
+    <value>Zpráva commitu</value>
+  </data>
+  <data name="RebaseDialogDragHandleTooltip" xml:space="preserve">
+    <value>Přetažením změňte pořadí tohoto commitu, nebo použijte tlačítka se šipkami.</value>
+  </data>
+  <data name="RebaseDialogDragHint" xml:space="preserve">
+    <value>Přesunout „{subject}“ na „{target}“. Uvolněním aktualizujete plán.</value>
+  </data>
+  <data name="RebaseDialogInteractiveRebaseTitle" xml:space="preserve">
+    <value>Interaktivní rebase</value>
+  </data>
+  <data name="RebaseDialogInvalidPlan" xml:space="preserve">
+    <value>Akce squash a fixup vyžadují předchozí commit. Reword vyžaduje zprávu.</value>
+  </data>
+  <data name="RebaseDialogMoveEarlierTooltip" xml:space="preserve">
+    <value>Posunout dříve</value>
+  </data>
+  <data name="RebaseDialogMoveLaterTooltip" xml:space="preserve">
+    <value>Posunout později</value>
+  </data>
+  <data name="RebaseDialogRebaseActionName" xml:space="preserve">
+    <value>Akce rebase</value>
+  </data>
+  <data name="RebaseDialogRebaseButton" xml:space="preserve">
+    <value>Provést rebase</value>
+  </data>
+  <data name="RebaseDialogRebaseStepsName" xml:space="preserve">
+    <value>Kroky rebase</value>
+  </data>
+  <data name="RebaseDialogSubtitle" xml:space="preserve">
+    <value>Commity se spouštějí shora dolů. Tím se přepisuje historie; publikované commity mohou vyžadovat odeslání s force-with-lease.</value>
+  </data>
+  <data name="RebaseDialogUpdateAffectedBranchesOption" xml:space="preserve">
+    <value>Aktualizovat dotčené větve</value>
+  </data>
+  <data name="RebaseFormDetail" xml:space="preserve">
+    <value>Commity specifické pro větev „{branch}“ se znovu aplikují na zvolenou větev, čímž se změní jejich identifikátory. Pokud rebase narazí na konflikty, přeruší se a větev zůstane v původním stavu.</value>
+  </data>
+  <data name="RebaseFormTitle" xml:space="preserve">
+    <value>Rebase větve „{branch}“</value>
+  </data>
+  <data name="RebaseMoveEarlierName" xml:space="preserve">
+    <value>Posunout „{subject}“ dříve</value>
+  </data>
+  <data name="RebaseMoveLaterName" xml:space="preserve">
+    <value>Posunout „{subject}“ později</value>
+  </data>
+  <data name="RebaseOntoField" xml:space="preserve">
+    <value>Na větev</value>
+  </data>
+  <data name="RebaseRangeAction" xml:space="preserve">
+    <value>Upravit plán rebase…</value>
+  </data>
+  <data name="RebaseRangeDetail" xml:space="preserve">
+    <value>Commity po této základně až po HEAD se otevřou v editoru plánu rebase.</value>
+  </data>
+  <data name="RebaseRangeTitle" xml:space="preserve">
+    <value>Vybrat rozsah rebase</value>
+  </data>
+  <data name="RebaseRangeUnsupported" xml:space="preserve">
+    <value>Vyberte nejvýše 1 000 commitů bez merge commitů. Chcete-li provést rebase merge commitů, spusťte rebase v Terminálu.</value>
+  </data>
+  <data name="RecoveryBranchField" xml:space="preserve">
+    <value>Název větve pro obnovení</value>
+  </data>
+  <data name="RefCurrentBranch" xml:space="preserve">
+    <value>Aktuální větev</value>
+  </data>
+  <data name="ReflogCreateBranchAction" xml:space="preserve">
+    <value>Vytvořit větev</value>
+  </data>
+  <data name="ReflogEntryField" xml:space="preserve">
+    <value>Položka reflogu</value>
+  </data>
+  <data name="ReflogFormDetail" xml:space="preserve">
+    <value>Vyberte položku, kterou chcete zachovat jako novou větev.</value>
+  </data>
+  <data name="ReflogFormTitle" xml:space="preserve">
+    <value>Obnovit z reflogu</value>
+  </data>
+  <data name="RefusalCommit" xml:space="preserve">
+    <value>Asura nemůže tento commit najít. Zkontrolujte jeho ID a zkuste to znovu.</value>
+  </data>
+  <data name="RefusalComparison" xml:space="preserve">
+    <value>Asura nemůže tyto revize porovnat. Vyberte je znovu a akci opakujte.</value>
+  </data>
+  <data name="RefusalFileHistory" xml:space="preserve">
+    <value>Asura nemůže načíst historii tohoto souboru v dané revizi. Vyberte jinou revizi a zkuste to znovu.</value>
+  </data>
+  <data name="RefusalHistoryFilter" xml:space="preserve">
+    <value>Asura nemůže prohledat historii s tímto filtrem. Zkontrolujte větev, autora, cestu i text a zkuste to znovu.</value>
+  </data>
+  <data name="RefusalHostedRepositories" xml:space="preserve">
+    <value>Asura nemohla načíst seznam repozitářů tohoto účtu. Zkontrolujte adresu HTTPS API a účet a zkuste to znovu.</value>
+  </data>
+  <data name="RefusalOpenRepository" xml:space="preserve">
+    <value>Asura nemůže otevřít repozitář na této cestě. Vyberte složku repozitáře a zkuste to znovu.</value>
+  </data>
+  <data name="RefusalOperation" xml:space="preserve">
+    <value>Asura tuto akci Gitu nespustila, protože její část už neodpovídá stavu repozitáře. Obnovte zobrazení, zkontrolujte vybrané větve, commity nebo soubory a zkuste to znovu.</value>
+  </data>
+  <data name="RefusalRebaseRange" xml:space="preserve">
+    <value>Asura nemůže naplánovat rebase pro tyto commity. Vyberte commity znovu a akci opakujte.</value>
+  </data>
+  <data name="RefusalRecentRepositories" xml:space="preserve">
+    <value>Asura nemohla načíst seznam nedávných repozitářů. Otevřete repozitář výběrem jeho složky.</value>
+  </data>
+  <data name="RefusalRepositoryDestination" xml:space="preserve">
+    <value>Asura tam nemůže vytvořit repozitář. Vyberte prázdnou složku, do které můžete zapisovat, a platný název větve a zkuste to znovu.</value>
+  </data>
+  <data name="RefusalSpecialist" xml:space="preserve">
+    <value>Asura nemůže načíst toto zobrazení pro aktuální výběr. Obnovte zobrazení a vyberte jej znovu.</value>
+  </data>
+  <data name="RemoteEditorNameEmpty" xml:space="preserve">
+    <value>Zadejte název vzdáleného repozitáře.</value>
+  </data>
+  <data name="RemoteEditorNameName" xml:space="preserve">
+    <value>Název vzdáleného repozitáře</value>
+  </data>
+  <data name="RemoteEditorRemoteURLName" xml:space="preserve">
+    <value>URL vzdáleného repozitáře</value>
+  </data>
+  <data name="RemoteEditorSubtitle" xml:space="preserve">
+    <value>Git při příštím použití vzdáleného repozitáře zkontroluje, zda je jeho URL dostupné.</value>
+  </data>
+  <data name="RemoteEditorURLLabel" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="RemoteEditorUrlEmpty" xml:space="preserve">
+    <value>Zadejte URL vzdáleného repozitáře.</value>
+  </data>
+  <data name="RemoteField" xml:space="preserve">
+    <value>Vzdálený repozitář</value>
+  </data>
+  <data name="RenameBranchAction" xml:space="preserve">
+    <value>Přejmenovat</value>
+  </data>
+  <data name="RenameBranchDescription" xml:space="preserve">
+    <value>Změní se pouze vlastní název větve; její upstream zůstane směřovat tam, kam dosud.</value>
+  </data>
+  <data name="RenameBranchTitle" xml:space="preserve">
+    <value>Přejmenovat větev</value>
+  </data>
+  <data name="RepositoryBrowserEmptyBody" xml:space="preserve">
+    <value>Otevřete tuto složku jako repozitář, nebo přejděte o úroveň výše.</value>
+  </data>
+  <data name="RepositoryBrowserFolderPathName" xml:space="preserve">
+    <value>Cesta ke složce</value>
+  </data>
+  <data name="RepositoryBrowserFoldersName" xml:space="preserve">
+    <value>Složky</value>
+  </data>
+  <data name="RepositoryBrowserGoToParentFolderName" xml:space="preserve">
+    <value>Přejít do nadřazené složky</value>
+  </data>
+  <data name="RepositoryBrowserNoFoldersHereHeading" xml:space="preserve">
+    <value>Žádné složky</value>
+  </data>
+  <data name="RepositoryBrowserParentFolderTooltip" xml:space="preserve">
+    <value>Nadřazená složka</value>
+  </data>
+  <data name="RepositoryBrowserReadingFolderHeading" xml:space="preserve">
+    <value>Načítání složky…</value>
+  </data>
+  <data name="RepositoryBrowserRepositoryChip" xml:space="preserve">
+    <value>Repozitář</value>
+  </data>
+  <data name="RepositoryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Žádné repozitáře} one {# repozitář} few {# repozitáře} other {# repozitářů}}</value>
+  </data>
+  <data name="RepositoryCreationCanceledDetail" xml:space="preserve">
+    <value>Vytváření repozitáře bylo zrušeno. Před dalším pokusem zkontrolujte cíl.</value>
+  </data>
+  <data name="RepositoryFilesTitle" xml:space="preserve">
+    <value>Soubory repozitáře</value>
+  </data>
+  <data name="RepositoryPickerOpenGitRepositoryTitle" xml:space="preserve">
+    <value>Otevřít repozitář Gitu</value>
+  </data>
+  <data name="RepositoryStatusAccessibleName" xml:space="preserve">
+    <value>Stav repozitáře: {status}</value>
+  </data>
+  <data name="RepositoryStatusConflicts" xml:space="preserve">
+    <value>Nevyřešené konflikty</value>
+  </data>
+  <data name="RepositoryStatusNone" xml:space="preserve">
+    <value>Není otevřen žádný repozitář</value>
+  </data>
+  <data name="RepositoryStatusOpening" xml:space="preserve">
+    <value>Otevírání repozitáře</value>
+  </data>
+  <data name="RepositoryStatusReady" xml:space="preserve">
+    <value>Repozitář je připraven</value>
+  </data>
+  <data name="RepositoryStatusRunning" xml:space="preserve">
+    <value>Probíhá operace Gitu</value>
+  </data>
+  <data name="RepositoryStatusUnavailable" xml:space="preserve">
+    <value>Repozitář je nedostupný</value>
+  </data>
+  <data name="RepositoryTerminalTitle" xml:space="preserve">
+    <value>Terminál repozitáře</value>
+  </data>
+  <data name="RepositoryUrlField" xml:space="preserve">
+    <value>URL repozitáře</value>
+  </data>
+  <data name="ResetNotice" xml:space="preserve">
+    <value>{mode, select, Soft {Soft reset přesune větev {branch}. Hard reset navíc zahodí úpravy sledovaných souborů. Publikovaná historie může vyžadovat odeslání s force-with-lease.} Mixed {Mixed reset přesune větev {branch}. Hard reset navíc zahodí úpravy sledovaných souborů. Publikovaná historie může vyžadovat odeslání s force-with-lease.} other {Hard reset přesune větev {branch} a zahodí úpravy sledovaných souborů. Publikovaná historie může vyžadovat odeslání s force-with-lease.}}</value>
+  </data>
+  <data name="RestoreFileAction" xml:space="preserve">
+    <value>Obnovit soubor</value>
+  </data>
+  <data name="RestoreFileFormDetail" xml:space="preserve">
+    <value>Nahradí soubor v pracovním stromu jeho uloženou verzí. Index se nezmění.</value>
+  </data>
+  <data name="RestoreFileFormTitle" xml:space="preserve">
+    <value>Obnovit soubor z revize</value>
+  </data>
+  <data name="RevisionCount" xml:space="preserve">
+    <value>{count, plural, =0 {Žádné revize} one {# revize} few {# revize} other {# revizí}}</value>
+  </data>
+  <data name="RevisionField" xml:space="preserve">
+    <value>Revize</value>
+  </data>
+  <data name="RevisionRangeField" xml:space="preserve">
+    <value>Rozsah revizí</value>
+  </data>
+  <data name="RevisionsMoreAvailable" xml:space="preserve">
+    <value>{revisions} · k dispozici jsou další</value>
+  </data>
+  <data name="SavePatchFailed" xml:space="preserve">
+    <value>Patch se nepodařilo uložit</value>
+  </data>
+  <data name="SavePatchPickerTitle" xml:space="preserve">
+    <value>Uložit patch</value>
+  </data>
+  <data name="SaveRevisionFailed" xml:space="preserve">
+    <value>Revizi se nepodařilo uložit</value>
+  </data>
+  <data name="SaveRevisionPickerTitle" xml:space="preserve">
+    <value>Uložit revizi</value>
+  </data>
+  <data name="SaveStashAction" xml:space="preserve">
+    <value>Uložit stash</value>
+  </data>
+  <data name="SaveStashDetail" xml:space="preserve">
+    <value>{count, plural, =0 {Uložit všechny pracovní změny do stashe.} one {Uložit # vybraný soubor do stashe.} few {Uložit # vybrané soubory do stashe.} other {Uložit # vybraných souborů do stashe.}}</value>
+  </data>
+  <data name="SaveStashTitle" xml:space="preserve">
+    <value>Uložit stash</value>
+  </data>
+  <data name="SettingsBackgroundFetchDescription" xml:space="preserve">
+    <value>Každých pět minut načítá změny ze všech vzdálených repozitářů, dokud je repozitář otevřený.</value>
+  </data>
+  <data name="SettingsCharactersLabel" xml:space="preserve">
+    <value>znaků</value>
+  </data>
+  <data name="SettingsChooseSpellingDictionaryFileName" xml:space="preserve">
+    <value>Vybrat soubor slovníku pravopisu</value>
+  </data>
+  <data name="SettingsCommitMessagesHeading" xml:space="preserve">
+    <value>Zprávy commitů</value>
+  </data>
+  <data name="SettingsDeleteCommandTooltip" xml:space="preserve">
+    <value>Smazat příkaz</value>
+  </data>
+  <data name="SettingsDeleteSelectedCommandName" xml:space="preserve">
+    <value>Smazat vybraný příkaz</value>
+  </data>
+  <data name="SettingsDiffsDescription" xml:space="preserve">
+    <value>Jak panely Git zobrazují změny. Nabídka Zobrazení v panelu aktualizuje stejná nastavení.</value>
+  </data>
+  <data name="SettingsDiffsHeading" xml:space="preserve">
+    <value>Diffy</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundLabel" xml:space="preserve">
+    <value>Načítat na pozadí</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundName" xml:space="preserve">
+    <value>Načítat na pozadí</value>
+  </data>
+  <data name="SettingsGitCommandDescription" xml:space="preserve">
+    <value>Zdejší volby platí pro každý panel Git. Identita a podepisování repozitáře se nastavují v jeho panelu přes Nástroje ▸ Repozitář.</value>
+  </data>
+  <data name="SettingsGitCommandHeading" xml:space="preserve">
+    <value>Příkaz Git</value>
+  </data>
+  <data name="SettingsGitExecutableDescription" xml:space="preserve">
+    <value>Program, který každý panel Git spouští na vlastním připojení: název příkazu, například git, nebo úplná cesta.</value>
+  </data>
+  <data name="SettingsGitExecutableLabel" xml:space="preserve">
+    <value>Spustitelný soubor Gitu</value>
+  </data>
+  <data name="SettingsGitExecutableName" xml:space="preserve">
+    <value>Spustitelný soubor Gitu</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsInDiffsName" xml:space="preserve">
+    <value>Zvýrazňovat změněná slova v diffech</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsLabel" xml:space="preserve">
+    <value>Zvýrazňovat změněná slova</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesInDiffsName" xml:space="preserve">
+    <value>Ignorovat změny bílých znaků v diffech</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesLabel" xml:space="preserve">
+    <value>Ignorovat změny bílých znaků</value>
+  </data>
+  <data name="SettingsNoSavedCommandsLabel" xml:space="preserve">
+    <value>Žádné uložené příkazy.</value>
+  </data>
+  <data name="SettingsPageDescription" xml:space="preserve">
+    <value>Volby, které platí pro každý panel Git. Identita a podepisování repozitáře se nastavují v jeho panelu přes Nástroje ▸ Repozitář.</value>
+  </data>
+  <data name="SettingsSavedCommandsDescription" xml:space="preserve">
+    <value>Příkazy uložené pomocí Spustit vlastní příkaz… v panelu Git. Nabízí je každý panel Git.</value>
+  </data>
+  <data name="SettingsSavedCommandsHeading" xml:space="preserve">
+    <value>Uložené příkazy</value>
+  </data>
+  <data name="SettingsSavedCommandsName" xml:space="preserve">
+    <value>Uložené příkazy</value>
+  </data>
+  <data name="SettingsShowDiffsSideBySideName" xml:space="preserve">
+    <value>Zobrazovat diffy vedle sebe</value>
+  </data>
+  <data name="SettingsShowSideBySideLabel" xml:space="preserve">
+    <value>Zobrazit vedle sebe</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersInDiffsName" xml:space="preserve">
+    <value>Zobrazovat bílé znaky v diffech</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersLabel" xml:space="preserve">
+    <value>Zobrazovat bílé znaky</value>
+  </data>
+  <data name="SettingsSpellingDictionaryDescription" xml:space="preserve">
+    <value>Textový soubor UTF-8 na tomto počítači s jedním slovem na řádek. Kontrola pravopisu v něm vyhledává slova ze zprávy commitu.</value>
+  </data>
+  <data name="SettingsSpellingDictionaryFileName" xml:space="preserve">
+    <value>Soubor slovníku pravopisu</value>
+  </data>
+  <data name="SettingsSpellingDictionaryLabel" xml:space="preserve">
+    <value>Slovník pravopisu</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideDescription" xml:space="preserve">
+    <value>Počet zobrazovaný při psaní předmětu. Slouží jen jako vodítko; nikdy neblokuje commit.</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideInCharactersName" xml:space="preserve">
+    <value>Vodítko délky předmětu ve znacích</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideLabel" xml:space="preserve">
+    <value>Vodítko délky předmětu</value>
+  </data>
+  <data name="SettingsWrapLongLinesInDiffsName" xml:space="preserve">
+    <value>Zalamovat dlouhé řádky v diffech</value>
+  </data>
+  <data name="SettingsWrapLongLinesLabel" xml:space="preserve">
+    <value>Zalamovat dlouhé řádky</value>
+  </data>
+  <data name="SignCommitsOption" xml:space="preserve">
+    <value>Podepisovat commity</value>
+  </data>
+  <data name="SignatureUnavailable" xml:space="preserve">
+    <value>Ověření podpisu je nedostupné</value>
+  </data>
+  <data name="SigningKeyField" xml:space="preserve">
+    <value>Otisk nebo identifikátor podpisového klíče</value>
+  </data>
+  <data name="SigningKeyManualChoice" xml:space="preserve">
+    <value>Zadat klíč níže</value>
+  </data>
+  <data name="SigningKeysField" xml:space="preserve">
+    <value>Dostupné podpisové klíče</value>
+  </data>
+  <data name="SourceRevisionField" xml:space="preserve">
+    <value>Zdrojová revize</value>
+  </data>
+  <data name="SpecialistLoadingCanceled" xml:space="preserve">
+    <value>Načítání zrušeno.</value>
+  </data>
+  <data name="SpecialistRepositoryChanged" xml:space="preserve">
+    <value>Repozitář se během načítání změnil. Obnovte toto zobrazení.</value>
+  </data>
+  <data name="SpecialistRepositoryClosed" xml:space="preserve">
+    <value>Repozitář již není otevřený.</value>
+  </data>
+  <data name="SpellingAllFound" xml:space="preserve">
+    <value>Všechna slova byla nalezena v tomto slovníku.</value>
+  </data>
+  <data name="SpellingDictionaryMissing" xml:space="preserve">
+    <value>Na této cestě se nepodařilo najít soubor. Vyberte textový soubor UTF-8 s jedním slovem na řádek.</value>
+  </data>
+  <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
+    <value>Vybrat slovník pravopisu</value>
+  </data>
+  <data name="SpellingDictionaryTooLarge" xml:space="preserve">
+    <value>Vyberte slovník pravopisu menší než 8 MiB.</value>
+  </data>
+  <data name="SpellingNoDictionary" xml:space="preserve">
+    <value>Vyberte slovník pravopisu v Nastavení ▸ Git. Použijte soubor UTF-8 s jedním slovem na řádek.</value>
+  </data>
+  <data name="SpellingReadFailed" xml:space="preserve">
+    <value>Asura nemohla přečíst slovník pravopisu. Zkontrolujte, zda soubor slovníku stále existuje, a zkuste to znovu.</value>
+  </data>
+  <data name="SpellingWordsToReview" xml:space="preserve">
+    <value>Slova ke kontrole (vlastní jména a identifikátory kódu mohou být záměrné):
+
+{words}</value>
+  </data>
+  <data name="StagedDiffTooLargeDetail" xml:space="preserve">
+    <value>Připravené změny překračují limit asistence. Vyberte menší commit.</value>
+  </data>
+  <data name="StagedShowListTooltip" xml:space="preserve">
+    <value>Zobrazit připravené změny jako seznam</value>
+  </data>
+  <data name="StagedShowTreeTooltip" xml:space="preserve">
+    <value>Zobrazit připravené změny jako strom</value>
+  </data>
+  <data name="StartingBranchField" xml:space="preserve">
+    <value>Výchozí větev nebo revize</value>
+  </data>
+  <data name="StartingRevisionField" xml:space="preserve">
+    <value>Výchozí revize</value>
+  </data>
+  <data name="StashIncludeNewFilesOption" xml:space="preserve">
+    <value>Zahrnout nové soubory</value>
+  </data>
+  <data name="StashKeepStagedOption" xml:space="preserve">
+    <value>Ponechat připravené změny</value>
+  </data>
+  <data name="StashPatchTitle" xml:space="preserve">
+    <value>Patch stashe · {reference}</value>
+  </data>
+  <data name="StashPushMessageOptionalLabel" xml:space="preserve">
+    <value>Zpráva (volitelné)</value>
+  </data>
+  <data name="StashPushStashButton" xml:space="preserve">
+    <value>Uložit do stashe</value>
+  </data>
+  <data name="StashPushStashChangesTitle" xml:space="preserve">
+    <value>Uložit změny do stashe</value>
+  </data>
+  <data name="StashPushStashMessageName" xml:space="preserve">
+    <value>Zpráva stashe</value>
+  </data>
+  <data name="StashPushSubtitle" xml:space="preserve">
+    <value>Pracovní změny se přesunou do seznamu stashe a pracovní strom se vrátí do stavu HEAD.</value>
+  </data>
+  <data name="StatisticsCommitsLabel" xml:space="preserve">
+    <value>Commity</value>
+  </data>
+  <data name="StatisticsContributorLabel" xml:space="preserve">
+    <value>Přispěvatel</value>
+  </data>
+  <data name="StatisticsContributorsByCommitCountName" xml:space="preserve">
+    <value>Přispěvatelé podle počtu commitů</value>
+  </data>
+  <data name="StatisticsNoCommitsYetLabel" xml:space="preserve">
+    <value>Zatím žádné commity.</value>
+  </data>
+  <data name="StatisticsRepositorySizeTreemapName" xml:space="preserve">
+    <value>Stromová mapa velikosti repozitáře</value>
+  </data>
+  <data name="StatisticsRepositoryStatisticsTitle" xml:space="preserve">
+    <value>Statistiky repozitáře</value>
+  </data>
+  <data name="StatisticsSubtitle" xml:space="preserve">
+    <value>Velikosti sledovaných objektů (blob) v HEAD. Každý obdélník představuje složku nejvyšší úrovně; obsah submodulů se počítá v jejich vlastním repozitáři.</value>
+  </data>
+  <data name="SubjectGuideRange" xml:space="preserve">
+    <value>Zadejte celé číslo od {minimum} do {maximum}.</value>
+  </data>
+  <data name="SubmoduleAction" xml:space="preserve">
+    <value>{action, select, Add {Přidat} Initialize {Inicializovat} Update {Aktualizovat} Sync {Synchronizovat} other {Odebrat}}</value>
+  </data>
+  <data name="SubmoduleActionFailed" xml:space="preserve">
+    <value>Akci submodulu se nepodařilo dokončit. Obnovte zobrazení a zkuste to znovu.</value>
+  </data>
+  <data name="SubmoduleActionsLabel" xml:space="preserve">
+    <value>Akce</value>
+  </data>
+  <data name="SubmoduleActionsName" xml:space="preserve">
+    <value>Akce</value>
+  </data>
+  <data name="SubmoduleActionsTooltip" xml:space="preserve">
+    <value>Obnovit, aktualizovat nebo porovnat tento submodul</value>
+  </data>
+  <data name="SubmoduleCheckedOutRevisionLabel" xml:space="preserve">
+    <value>Revize checkoutu</value>
+  </data>
+  <data name="SubmoduleCheckoutRevisionName" xml:space="preserve">
+    <value>Revize checkoutu submodulu</value>
+  </data>
+  <data name="SubmoduleCompareHint" xml:space="preserve">
+    <value>Vyberte Porovnat zaznamenanou revizi a checkout v nabídce Akce pro zobrazení seznamu rozdílných souborů.</value>
+  </data>
+  <data name="SubmoduleCompareRecordedAndCheckoutMenu" xml:space="preserve">
+    <value>Porovnat zaznamenanou revizi a checkout</value>
+  </data>
+  <data name="SubmoduleComparisonNote" xml:space="preserve">
+    <value>Zobrazuje se revize checkoutu oproti zaznamenané revizi. Místní necommitnuté úpravy se zobrazují v otevřeném panelu submodulu.</value>
+  </data>
+  <data name="SubmoduleConfirmHeading" xml:space="preserve">
+    <value>{action, select, Add {Přidat submodul „{path}“?} Initialize {Inicializovat submodul „{path}“?} Update {Aktualizovat submodul „{path}“?} Sync {Synchronizovat submodul „{path}“?} other {Odebrat submodul „{path}“?}}</value>
+  </data>
+  <data name="SubmoduleDialogTitle" xml:space="preserve">
+    <value>Submodul {path}</value>
+  </data>
+  <data name="SubmoduleDirtyNotice" xml:space="preserve">
+    <value>Tento submodul obsahuje místní úpravy. Git může odmítnout přesunout checkout, dokud nebudou uloženy.</value>
+  </data>
+  <data name="SubmoduleField" xml:space="preserve">
+    <value>Submodul</value>
+  </data>
+  <data name="SubmoduleFormDetail" xml:space="preserve">
+    <value>Aktualizace a inicializace probíhají rekurzivně. Odebrání submodulu připraví jeho smazání ke commitu v nadřazeném repozitáři.</value>
+  </data>
+  <data name="SubmoduleFormTitle" xml:space="preserve">
+    <value>{action, select, Add {Přidat submodul} Initialize {Inicializovat submodul} Update {Aktualizovat submodul} Sync {Synchronizovat submodul} other {Odebrat submodul}}</value>
+  </data>
+  <data name="SubmoduleInitializeMenu" xml:space="preserve">
+    <value>Inicializovat…</value>
+  </data>
+  <data name="SubmoduleNoLongerRecorded" xml:space="preserve">
+    <value>Tento submodul již není v repozitáři zaznamenán.</value>
+  </data>
+  <data name="SubmoduleNotCheckedOut" xml:space="preserve">
+    <value>Neproveden checkout</value>
+  </data>
+  <data name="SubmoduleOpenFailed" xml:space="preserve">
+    <value>Nepodařilo se otevřít submodul</value>
+  </data>
+  <data name="SubmoduleOpenSubmoduleButton" xml:space="preserve">
+    <value>Otevřít submodul</value>
+  </data>
+  <data name="SubmodulePathField" xml:space="preserve">
+    <value>Cesta submodulu</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
+    <value>Zaznamenaná revize: {revision}</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionLabel" xml:space="preserve">
+    <value>Zaznamenaná revize</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionName" xml:space="preserve">
+    <value>Revize submodulu zaznamenaná v indexu nadřazeného repozitáře</value>
+  </data>
+  <data name="SubmoduleRecursiveNotice" xml:space="preserve">
+    <value>Akce se na tento submodul použije rekurzivně.</value>
+  </data>
+  <data name="SubmoduleSameFiles" xml:space="preserve">
+    <value>Zaznamenaná revize a revize checkoutu obsahují stejné soubory.</value>
+  </data>
+  <data name="SubmoduleSelectFileHint" xml:space="preserve">
+    <value>Vyberte soubor, abyste viděli, jak se změnil.</value>
+  </data>
+  <data name="SubmoduleSelectedSubmoduleFilePatchName" xml:space="preserve">
+    <value>Patch vybraného souboru submodulu</value>
+  </data>
+  <data name="SubmoduleStateClean" xml:space="preserve">
+    <value>Inicializován · čistý</value>
+  </data>
+  <data name="SubmoduleStateCleanMoved" xml:space="preserve">
+    <value>Inicializován · čistý · checkout se liší od zaznamenané revize</value>
+  </data>
+  <data name="SubmoduleStateDirty" xml:space="preserve">
+    <value>Inicializován · obsahuje místní změny</value>
+  </data>
+  <data name="SubmoduleStateDirtyMoved" xml:space="preserve">
+    <value>Inicializován · obsahuje místní změny · checkout se liší od zaznamenané revize</value>
+  </data>
+  <data name="SubmoduleStateNotInitialized" xml:space="preserve">
+    <value>Neinicializován</value>
+  </data>
+  <data name="SubmoduleSubmoduleRevisionChangesName" xml:space="preserve">
+    <value>Změny revize submodulu</value>
+  </data>
+  <data name="SubmoduleSubmoduleTitle" xml:space="preserve">
+    <value>Submodul</value>
+  </data>
+  <data name="SubmoduleSyncConfiguredURLMenu" xml:space="preserve">
+    <value>Synchronizovat nastavenou URL…</value>
+  </data>
+  <data name="SubmoduleUpdateCheckoutMenu" xml:space="preserve">
+    <value>Aktualizovat checkout…</value>
+  </data>
+  <data name="SwitchToNewBranchOption" xml:space="preserve">
+    <value>Přepnout na novou větev</value>
+  </data>
+  <data name="TagCreateCreateTagButton" xml:space="preserve">
+    <value>Vytvořit tag</value>
+  </data>
+  <data name="TagCreateCreateTagTitle" xml:space="preserve">
+    <value>Vytvořit tag</value>
+  </data>
+  <data name="TagCreateMessageOptionalLabel" xml:space="preserve">
+    <value>Zpráva (volitelné)</value>
+  </data>
+  <data name="TagCreateNameEmpty" xml:space="preserve">
+    <value>Zadejte název tagu.</value>
+  </data>
+  <data name="TagCreateSubtitle" xml:space="preserve">
+    <value>Tag označí aktuální commit HEAD. Přidáním zprávy vznikne anotovaný tag.</value>
+  </data>
+  <data name="TagCreateTagMessageName" xml:space="preserve">
+    <value>Zpráva tagu</value>
+  </data>
+  <data name="TagCreateTagNameName" xml:space="preserve">
+    <value>Název tagu</value>
+  </data>
+  <data name="TagDeleteAlsoDeleteTheTagOnRemotesName" xml:space="preserve">
+    <value>Smazat tag také na vzdálených repozitářích</value>
+  </data>
+  <data name="TagDeleteConfirmDeleteTagName" xml:space="preserve">
+    <value>Potvrdit smazání tagu</value>
+  </data>
+  <data name="TagDeleteDeleteTagButton" xml:space="preserve">
+    <value>Smazat tag</value>
+  </data>
+  <data name="TagDeleteDetail" xml:space="preserve">
+    <value>Odebere tag z tohoto repozitáře bez ovlivnění commitů, na které ukazuje.</value>
+  </data>
+  <data name="TagDeleteRemotesOption" xml:space="preserve">
+    <value>Smazat také na vzdálených repozitářích ({remotes})</value>
+  </data>
+  <data name="TagDeleteTitle" xml:space="preserve">
+    <value>Smazat tag „{name}“?</value>
+  </data>
+  <data name="TargetRevisionField" xml:space="preserve">
+    <value>Cílová revize</value>
+  </data>
+  <data name="TaskAddPatternAction" xml:space="preserve">
+    <value>Přidat vzor</value>
+  </data>
+  <data name="TaskApplyPatchAction" xml:space="preserve">
+    <value>Použít patch</value>
+  </data>
+  <data name="TaskApplyPatchDetail" xml:space="preserve">
+    <value>Použije unifikovaný patch na pracovní strom. Git před zápisem souborů zkontroluje kontext.</value>
+  </data>
+  <data name="TaskApplyPatchTitle" xml:space="preserve">
+    <value>Použít patch</value>
+  </data>
+  <data name="TaskBenchmarkTitle" xml:space="preserve">
+    <value>Doba načtení stavu</value>
+  </data>
+  <data name="TaskBisectStartAction" xml:space="preserve">
+    <value>Spustit bisect</value>
+  </data>
+  <data name="TaskBisectStartDetail" xml:space="preserve">
+    <value>Git postupně přepíná kandidáty mezi těmito revizemi. Každého označte jako dobrý, špatný nebo přeskočený v ovládacích prvcích operace.</value>
+  </data>
+  <data name="TaskBisectStartTitle" xml:space="preserve">
+    <value>Spustit bisect</value>
+  </data>
+  <data name="TaskBlameAction" xml:space="preserve">
+    <value>Zobrazit blame</value>
+  </data>
+  <data name="TaskBlameTitle" xml:space="preserve">
+    <value>Blame souboru</value>
+  </data>
+  <data name="TaskConflictForecastDetail" xml:space="preserve">
+    <value>Spustí zkušební sloučení bez posunu větví a bez změny indexu nebo pracovního stromu.</value>
+  </data>
+  <data name="TaskConflictForecastTitle" xml:space="preserve">
+    <value>Náhled konfliktů sloučení</value>
+  </data>
+  <data name="TaskDefaultDetail" xml:space="preserve">
+    <value>Před spuštěním zkontrolujte rozsah této operace.</value>
+  </data>
+  <data name="TaskExportPatchAction" xml:space="preserve">
+    <value>Exportovat patch</value>
+  </data>
+  <data name="TaskExportPatchTitle" xml:space="preserve">
+    <value>Exportovat patch</value>
+  </data>
+  <data name="TaskExternalDiffAction" xml:space="preserve">
+    <value>Otevřít nástroj pro diff</value>
+  </data>
+  <data name="TaskExternalDiffTitle" xml:space="preserve">
+    <value>Externí nástroj pro diff</value>
+  </data>
+  <data name="TaskExternalMergeAction" xml:space="preserve">
+    <value>Otevřít nástroj pro sloučení</value>
+  </data>
+  <data name="TaskExternalMergeTitle" xml:space="preserve">
+    <value>Externí nástroj pro sloučení</value>
+  </data>
+  <data name="TaskIgnorePatternDetail" xml:space="preserve">
+    <value>Připojí jeden vzor do souboru .gitignore. Sledované soubory zůstanou nadále sledované.</value>
+  </data>
+  <data name="TaskIgnorePatternTitle" xml:space="preserve">
+    <value>Přidat vzor do ignorovaných</value>
+  </data>
+  <data name="TaskLfsLockAction" xml:space="preserve">
+    <value>Zamknout</value>
+  </data>
+  <data name="TaskLfsTitle" xml:space="preserve">
+    <value>{task, select, LfsInstall {Git LFS · Instalace} LfsFetch {Git LFS · Fetch} LfsPull {Git LFS · Pull} LfsTrack {Git LFS · Sledovat} LfsUntrack {Git LFS · Přestat sledovat} LfsLock {Git LFS · Zamknout} LfsUnlock {Git LFS · Odemknout} other {Git LFS · Stav}}</value>
+  </data>
+  <data name="TaskLfsTrackAction" xml:space="preserve">
+    <value>Sledovat</value>
+  </data>
+  <data name="TaskLfsUnlockAction" xml:space="preserve">
+    <value>Odemknout</value>
+  </data>
+  <data name="TaskLfsUntrackAction" xml:space="preserve">
+    <value>Přestat sledovat</value>
+  </data>
+  <data name="TaskPreviewAction" xml:space="preserve">
+    <value>Náhled</value>
+  </data>
+  <data name="TaskPruneAction" xml:space="preserve">
+    <value>Vyčistit</value>
+  </data>
+  <data name="TaskPruneRemoteTitle" xml:space="preserve">
+    <value>Vyčistit vzdálené větve</value>
+  </data>
+  <data name="TaskRangeHistoryAction" xml:space="preserve">
+    <value>Zobrazit historii</value>
+  </data>
+  <data name="TaskRangeHistoryTitle" xml:space="preserve">
+    <value>Historie řádků</value>
+  </data>
+  <data name="TaskRunAction" xml:space="preserve">
+    <value>Spustit</value>
+  </data>
+  <data name="TaskSetUpstreamAction" xml:space="preserve">
+    <value>Nastavit sledovanou větev</value>
+  </data>
+  <data name="TaskSetUpstreamTitle" xml:space="preserve">
+    <value>Nastavit sledovanou větev</value>
+  </data>
+  <data name="TaskSignatureAction" xml:space="preserve">
+    <value>Ověřit podpis</value>
+  </data>
+  <data name="TaskSignatureTitle" xml:space="preserve">
+    <value>Podpis commitu</value>
+  </data>
+  <data name="TaskStatisticsTitle" xml:space="preserve">
+    <value>Statistiky repozitáře</value>
+  </data>
+  <data name="TaskUnsetUpstreamAction" xml:space="preserve">
+    <value>Odebrat sledovanou větev</value>
+  </data>
+  <data name="TaskUnsetUpstreamTitle" xml:space="preserve">
+    <value>Odebrat sledovanou větev</value>
+  </data>
+  <data name="TrackingBranchField" xml:space="preserve">
+    <value>Sledovaná větev</value>
+  </data>
+  <data name="UnbornBranchStatus" xml:space="preserve">
+    <value>{branch} (žádné commity)</value>
+  </data>
+  <data name="UnresolvedFileCount" xml:space="preserve">
+    <value>{count, plural, =0 {Žádné nevyřešené soubory} one {# nevyřešený soubor} few {# nevyřešené soubory} other {# nevyřešených souborů}}</value>
+  </data>
+  <data name="UnstagedShowListTooltip" xml:space="preserve">
+    <value>Zobrazit nepřipravené změny jako seznam</value>
+  </data>
+  <data name="UnstagedShowTreeTooltip" xml:space="preserve">
+    <value>Zobrazit nepřipravené změny jako strom</value>
+  </data>
+  <data name="WorkflowChooseFieldName" xml:space="preserve">
+    <value>Vybrat: {field}</value>
+  </data>
+  <data name="WorkflowValueRequired" xml:space="preserve">
+    <value>Pro pokračování zadejte hodnotu.</value>
+  </data>
+  <data name="WorktreeChooseFolderForBranchTitle" xml:space="preserve">
+    <value>Vybrat složku pro „{branch}“</value>
+  </data>
+  <data name="WorktreeChooseFolderTitle" xml:space="preserve">
+    <value>Vybrat složku pro worktree</value>
+  </data>
+  <data name="WorktreeField" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="WorktreeFormTitle" xml:space="preserve">
+    <value>{action, select, Lock {Zamknout worktree} Unlock {Odemknout worktree} other {Odebrat worktree}}</value>
+  </data>
+  <data name="WorktreeLockAction" xml:space="preserve">
+    <value>Zamknout</value>
+  </data>
+  <data name="WorktreeLockDetail" xml:space="preserve">
+    <value>Zamknutý worktree zůstane registrovaný, i když se jeho složka nachází na nepřipojeném disku.</value>
+  </data>
+  <data name="WorktreePathField" xml:space="preserve">
+    <value>Cesta k worktree</value>
+  </data>
+  <data name="WorktreeRemoveAction" xml:space="preserve">
+    <value>Odebrat worktree</value>
+  </data>
+  <data name="WorktreeRemoveDetail" xml:space="preserve">
+    <value>Git odebere pouze čisté worktree. Worktree s místními úpravami nebo zámkem nebudou odebrány.</value>
+  </data>
+  <data name="WorktreeRemoveVerb" xml:space="preserve">
+    <value>Odebrat</value>
+  </data>
+  <data name="WorktreeUnlockAction" xml:space="preserve">
+    <value>Odemknout</value>
+  </data>
+</root>

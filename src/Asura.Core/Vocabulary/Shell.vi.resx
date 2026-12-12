@@ -1,0 +1,3139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutComponentChromium" xml:space="preserve">
+    <value>Runtime Chromium nhúng đi kèm</value>
+  </data>
+  <data name="AboutComponentChromiumBinding" xml:space="preserve">
+    <value>Liên kết Chromium ngoài màn hình cho Avalonia</value>
+  </data>
+  <data name="AboutComponentDesktopUi" xml:space="preserve">
+    <value>Giao diện máy tính đa nền tảng</value>
+  </data>
+  <data name="AboutComponentIcons" xml:space="preserve">
+    <value>Hệ thống biểu tượng giao diện</value>
+  </data>
+  <data name="AboutComponentRuntime" xml:space="preserve">
+    <value>Runtime được quản lý</value>
+  </data>
+  <data name="AboutComponentSsh" xml:space="preserve">
+    <value>Kết nối SSH và SFTP</value>
+  </data>
+  <data name="AboutComponentStorage" xml:space="preserve">
+    <value>Lưu trữ cục bộ bền vững được mã hóa</value>
+  </data>
+  <data name="AboutComponentTerminal" xml:space="preserve">
+    <value>Kết xuất terminal gốc và tích hợp shell</value>
+  </data>
+  <data name="ActivePanelNotTerminal" xml:space="preserve">
+    <value>Khung đang hoạt động không nhận đầu vào terminal.</value>
+  </data>
+  <data name="ActivePanelNotTerminalShort" xml:space="preserve">
+    <value>Khung đang hoạt động không phải là terminal.</value>
+  </data>
+  <data name="AddPanelNoTab" xml:space="preserve">
+    <value>Hãy mở một tab không gian làm việc trước khi thêm khung.</value>
+  </data>
+  <data name="AppMenuQuit" xml:space="preserve">
+    <value>Thoát {app}</value>
+  </data>
+  <data name="AppearanceMaterialWithTerminal" xml:space="preserve">
+    <value>{status}, terminal trong mờ</value>
+  </data>
+  <data name="BrowserRecoveryName" xml:space="preserve">
+    <value>Khôi phục trình duyệt</value>
+  </data>
+  <data name="BundleExportLocalOnly" xml:space="preserve">
+    <value>Chọn một vị trí trên máy tính này để lưu bản xuất.</value>
+  </data>
+  <data name="BundleExportPickerTitle" xml:space="preserve">
+    <value>Xuất thiết lập Asura</value>
+  </data>
+  <data name="BundleImportLocalOnly" xml:space="preserve">
+    <value>Chọn một tệp trên máy tính này để nhập.</value>
+  </data>
+  <data name="BundleImportPickerTitle" xml:space="preserve">
+    <value>Nhập thiết lập Asura</value>
+  </data>
+  <data name="BundlePickerFileType" xml:space="preserve">
+    <value>Thiết lập Asura</value>
+  </data>
+  <data name="CatalogDeleteConflict" xml:space="preserve">
+    <value>Mục này đã thay đổi ở nơi khác trước khi kịp xóa. Hãy mở lại và thử lại.</value>
+  </data>
+  <data name="CatalogItemGone" xml:space="preserve">
+    <value>Mục đó không còn tồn tại.</value>
+  </data>
+  <data name="CatalogItemUndeletable" xml:space="preserve">
+    <value>Không thể xóa mục này.</value>
+  </data>
+  <data name="CatalogNameTaken" xml:space="preserve">
+    <value>Đã có mục khác trùng tên này. Hãy chọn tên khác.</value>
+  </data>
+  <data name="CatalogSaveConflict" xml:space="preserve">
+    <value>Mục này đã thay đổi ở nơi khác trước khi kịp lưu. Hãy mở lại và thử lại.</value>
+  </data>
+  <data name="CensusNothingRunning" xml:space="preserve">
+    <value>Không có gì đang chạy.</value>
+  </data>
+  <data name="CensusQuitEnds" xml:space="preserve">
+    <value>{coverage, select, partial {Không thể kiểm tra các cửa sổ khác. } other {}}Thoát sẽ kết thúc {target, select, it {phiên đó} other {chúng}}.</value>
+  </data>
+  <data name="CensusUnconfirmed" xml:space="preserve">
+    <value>Asura không thể xác nhận rằng mọi phiên đều đang rảnh. Thoát sẽ kết thúc bất kỳ phiên nào vẫn đang chạy.</value>
+  </data>
+  <data name="ChartLatest" xml:space="preserve">
+    <value>Mới nhất {value}</value>
+  </data>
+  <data name="ChartNoSample" xml:space="preserve">
+    <value>Không có mẫu</value>
+  </data>
+  <data name="ChartNoSamples" xml:space="preserve">
+    <value>Chưa có mẫu nào</value>
+  </data>
+  <data name="ChartReadoutAgo" xml:space="preserve">
+    <value>{value} · {age}</value>
+  </data>
+  <data name="ChartReadoutNow" xml:space="preserve">
+    <value>{value} · bây giờ</value>
+  </data>
+  <data name="ChartScaleHelp" xml:space="preserve">
+    <value>Thang đo từ 0 đến {ceiling}</value>
+  </data>
+  <data name="ChartSummary" xml:space="preserve">
+    <value>Mới nhất {latest}, thấp nhất {lowest}, cao nhất {highest}, {trend, select, rising {đang tăng} falling {đang giảm} other {ổn định}}</value>
+  </data>
+  <data name="CliInstallFailedReason" xml:space="preserve">
+    <value>Không thể cài đặt công cụ dòng lệnh: {reason}</value>
+  </data>
+  <data name="CliInstallFailedTitle" xml:space="preserve">
+    <value>Không thể cài đặt công cụ dòng lệnh</value>
+  </data>
+  <data name="CliInstallMacOnly" xml:space="preserve">
+    <value>Chỉ có thể cài đặt công cụ dòng lệnh từ ứng dụng Asura trên máy Mac.</value>
+  </data>
+  <data name="CliInstallNeedsAdministrator" xml:space="preserve">
+    <value>Chưa cài đặt được công cụ dòng lệnh. Cần quyền quản trị viên để ghi vào /usr/local/bin.</value>
+  </data>
+  <data name="CliInstalledDetail" xml:space="preserve">
+    <value>Chạy “{command}” trong terminal để mở một thư mục trong Asura dưới dạng terminal tại đó, hoặc thêm “{filesOption}” hay “{gitOption}”.</value>
+  </data>
+  <data name="CliInstalledTitle" xml:space="preserve">
+    <value>Đã cài đặt công cụ dòng lệnh</value>
+  </data>
+  <data name="CloseConfirmationSaveFailed" xml:space="preserve">
+    <value>Asura không thể lưu thiết lập đó nên sẽ tiếp tục hỏi trước khi đóng.</value>
+  </data>
+  <data name="CloseFailedDeadline" xml:space="preserve">
+    <value>Một phiên không đóng kịp thời hạn nên vẫn đang mở. Hãy thử đóng lại.</value>
+  </data>
+  <data name="CloseFailedSessions" xml:space="preserve">
+    <value>Asura không thể đóng các phiên nên chúng vẫn đang mở. Hãy thử đóng lại.</value>
+  </data>
+  <data name="CloseFailedUnconfirmed" xml:space="preserve">
+    <value>Asura không thể xác nhận rằng mọi phiên đã đóng. Hãy thử đóng lại.</value>
+  </data>
+  <data name="CloseNeedsConfirmation" xml:space="preserve">
+    <value>Một phiên vẫn cần bạn xác nhận trước khi có thể đóng.</value>
+  </data>
+  <data name="ClosedTabNone" xml:space="preserve">
+    <value>Không có tab đã đóng nào để mở lại trong không gian làm việc này.</value>
+  </data>
+  <data name="CodeEditorSqlDiagnosticsName" xml:space="preserve">
+    <value>Chẩn đoán SQL</value>
+  </data>
+  <data name="CommandCannotRunHere" xml:space="preserve">
+    <value>Không thể chạy “{command}” từ đây.</value>
+  </data>
+  <data name="CommandCategoryAgent" xml:space="preserve">
+    <value>Agent</value>
+  </data>
+  <data name="CommandCategoryApplication" xml:space="preserve">
+    <value>Ứng dụng</value>
+  </data>
+  <data name="CommandCategoryBrowser" xml:space="preserve">
+    <value>Trình duyệt</value>
+  </data>
+  <data name="CommandCategoryDatabase" xml:space="preserve">
+    <value>Cơ sở dữ liệu</value>
+  </data>
+  <data name="CommandCategoryDocker" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="CommandCategoryEdit" xml:space="preserve">
+    <value>Chỉnh sửa</value>
+  </data>
+  <data name="CommandCategoryFiles" xml:space="preserve">
+    <value>Tệp</value>
+  </data>
+  <data name="CommandCategoryGit" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="CommandCategoryHelp" xml:space="preserve">
+    <value>Trợ giúp</value>
+  </data>
+  <data name="CommandCategoryKubernetes" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="CommandCategoryPanels" xml:space="preserve">
+    <value>Khung</value>
+  </data>
+  <data name="CommandCategoryProcesses" xml:space="preserve">
+    <value>Tiến trình</value>
+  </data>
+  <data name="CommandCategoryRedis" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="CommandCategoryTabs" xml:space="preserve">
+    <value>Tab</value>
+  </data>
+  <data name="CommandCategoryTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="CommandCategoryView" xml:space="preserve">
+    <value>Xem</value>
+  </data>
+  <data name="CommandCategoryWindow" xml:space="preserve">
+    <value>Cửa sổ</value>
+  </data>
+  <data name="CommandCategoryWorkspaces" xml:space="preserve">
+    <value>Không gian làm việc</value>
+  </data>
+  <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
+    <value>Hướng chuyển tiêu điểm khung không được hỗ trợ.</value>
+  </data>
+  <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>Vị trí không gian làm việc đang mở phải nằm trong khoảng từ 0 đến 8.</value>
+  </data>
+  <data name="CommandResourceUnavailable" xml:space="preserve">
+    <value>Asura không thể hoàn tất lệnh đó vì một tệp hoặc phiên cần thiết không khả dụng. Hãy thử lại.</value>
+  </data>
+  <data name="CommandSplitOrientationUnsupported" xml:space="preserve">
+    <value>Hướng chia tách không được hỗ trợ.</value>
+  </data>
+  <data name="CommandTabNotOpen" xml:space="preserve">
+    <value>Vị trí tab {position} hiện không mở.</value>
+  </data>
+  <data name="CommandTabPositionOutOfRange" xml:space="preserve">
+    <value>Vị trí tab phải nằm trong khoảng từ 0 đến 9.</value>
+  </data>
+  <data name="CommandUnavailable" xml:space="preserve">
+    <value>Lệnh đó không khả dụng.</value>
+  </data>
+  <data name="CommandUnavailableHere" xml:space="preserve">
+    <value>“{command}” không khả dụng tại đây.</value>
+  </data>
+  <data name="CommandUnknown" xml:space="preserve">
+    <value>Asura không có lệnh đó.</value>
+  </data>
+  <data name="CommandWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>Vị trí không gian làm việc phải nằm trong khoảng từ 0 đến 8.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Xác nhận xóa cuộc trò chuyện của Agent</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteButton" xml:space="preserve">
+    <value>Xóa cuộc trò chuyện</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteDetail" xml:space="preserve">
+    <value>“{title}” và nhật ký hoạt động của nó sẽ bị xóa.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteHeading" xml:space="preserve">
+    <value>Xóa cuộc trò chuyện này?</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteNotice" xml:space="preserve">
+    <value>Không thể xóa cuộc trò chuyện khi nó đang chạy. Asura không thể hoàn tác thao tác xóa này.</value>
+  </data>
+  <data name="ConfirmAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Xác nhận thay đổi thời gian lưu giữ lịch sử Agent</value>
+  </data>
+  <data name="ConfirmAgentRetentionHeading" xml:space="preserve">
+    <value>Áp dụng và cắt bớt lịch sử Agent?</value>
+  </data>
+  <data name="ConfirmAgentRetentionNotice" xml:space="preserve">
+    <value>Các cuộc trò chuyện đã lưu và nhật ký hoạt động nằm ngoài giới hạn mới sẽ bị xóa ngay lập tức. Lượt chạy đang tiến hành vẫn được giữ lại. Bản xuất không bao giờ bao gồm prompt hoặc nội dung công cụ.</value>
+  </data>
+  <data name="ConfirmAgentTabAccessibleName" xml:space="preserve">
+    <value>Cho phép Agent sử dụng tab đang mở này</value>
+  </data>
+  <data name="ConfirmAgentTabButton" xml:space="preserve">
+    <value>Cho phép tab này</value>
+  </data>
+  <data name="ConfirmAgentTabDetail" xml:space="preserve">
+    <value>Tab đang mở này có {panels} trong “{workspace}”. Nó được mở từ màn hình đã lưu “{screen}” (phiên bản {version}).</value>
+  </data>
+  <data name="ConfirmAgentTabHeading" xml:space="preserve">
+    <value>Cho phép Agent sử dụng tab “{tab}”?</value>
+  </data>
+  <data name="ConfirmAgentTabNotice" xml:space="preserve">
+    <value>Chỉ tab đang mở này được cấp phép. Màn hình đã lưu tự thân không cấp quyền, và các chỉnh sửa sau đó đối với nó cũng không thể chuyển quyền này sang tab khác.</value>
+  </data>
+  <data name="ConfirmApplyAndPruneButton" xml:space="preserve">
+    <value>Áp dụng và cắt bớt</value>
+  </data>
+  <data name="ConfirmCancelAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Hủy xóa cuộc trò chuyện của Agent</value>
+  </data>
+  <data name="ConfirmCancelAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Hủy thay đổi lưu giữ lịch sử Agent</value>
+  </data>
+  <data name="ConfirmCancelAgentTabAccessibleName" xml:space="preserve">
+    <value>Chưa cho phép Agent sử dụng tab này</value>
+  </data>
+  <data name="ConfirmCancelClearArtifactAccessibleName" xml:space="preserve">
+    <value>Hủy xóa bộ nhớ do ứng dụng quản lý</value>
+  </data>
+  <data name="ConfirmCancelCloseAccessibleName" xml:space="preserve">
+    <value>Hủy đóng</value>
+  </data>
+  <data name="ConfirmCancelDeleteAccessibleName" xml:space="preserve">
+    <value>Hủy xóa</value>
+  </data>
+  <data name="ConfirmCancelGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Hủy xóa nhánh</value>
+  </data>
+  <data name="ConfirmCancelGitDiscardAccessibleName" xml:space="preserve">
+    <value>Hủy việc hủy thay đổi</value>
+  </data>
+  <data name="ConfirmCancelGitDropStashAccessibleName" xml:space="preserve">
+    <value>Hủy xóa stash</value>
+  </data>
+  <data name="ConfirmCancelGitMergeAccessibleName" xml:space="preserve">
+    <value>Hủy hợp nhất nhánh</value>
+  </data>
+  <data name="ConfirmCancelGitPushAccessibleName" xml:space="preserve">
+    <value>Hủy đẩy nhánh</value>
+  </data>
+  <data name="ConfirmCancelGitRebaseAccessibleName" xml:space="preserve">
+    <value>Hủy rebase nhánh</value>
+  </data>
+  <data name="ConfirmCancelGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Hủy xóa remote</value>
+  </data>
+  <data name="ConfirmCancelGitTrustAccessibleName" xml:space="preserve">
+    <value>Hủy tin cậy kho lưu trữ</value>
+  </data>
+  <data name="ConfirmCancelHistoryClearAccessibleName" xml:space="preserve">
+    <value>Hủy xóa lịch sử</value>
+  </data>
+  <data name="ConfirmCancelHistoryResetAccessibleName" xml:space="preserve">
+    <value>Hủy đặt lại lịch sử</value>
+  </data>
+  <data name="ConfirmCancelHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Hủy thay đổi lưu giữ lịch sử</value>
+  </data>
+  <data name="ConfirmCancelQuitAccessibleName" xml:space="preserve">
+    <value>Hủy thoát</value>
+  </data>
+  <data name="ConfirmCancelRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Hủy xóa dữ liệu khôi phục sau sự cố</value>
+  </data>
+  <data name="ConfirmCancelRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Hủy tạo lại môi trường không gian làm việc</value>
+  </data>
+  <data name="ConfirmCancelTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Hủy chấm dứt không gian làm việc</value>
+  </data>
+  <data name="ConfirmCancelWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Hủy khởi động lại không gian làm việc</value>
+  </data>
+  <data name="ConfirmClearArtifactDetail" xml:space="preserve">
+    <value>Hiện tại: {files}, {size}. Mọi tệp trong danh mục này khi bắt đầu xóa sẽ bị xóa vĩnh viễn khỏi thư mục lưu trữ riêng của Asura.</value>
+  </data>
+  <data name="ConfirmClearArtifactNotice" xml:space="preserve">
+    <value>Các không gian làm việc, màn hình, kết nối, dữ liệu bí mật, lịch sử, bản chụp khôi phục đã lưu, nội dung terminal, dữ liệu do hệ thống quản lý và các phiên đang hoạt động sẽ không bị ảnh hưởng.</value>
+  </data>
+  <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
+    <value>Xác nhận xóa bộ nhớ đệm do ứng dụng Asura quản lý</value>
+  </data>
+  <data name="ConfirmClearCacheHeading" xml:space="preserve">
+    <value>Xóa bộ nhớ đệm do ứng dụng quản lý?</value>
+  </data>
+  <data name="ConfirmClearFilesButton" xml:space="preserve">
+    <value>Xóa tệp</value>
+  </data>
+  <data name="ConfirmClearFilesHeading" xml:space="preserve">
+    <value>Xóa các tệp này?</value>
+  </data>
+  <data name="ConfirmClearLogsAccessibleName" xml:space="preserve">
+    <value>Xác nhận xóa nhật ký ứng dụng Asura không hoạt động</value>
+  </data>
+  <data name="ConfirmClearLogsHeading" xml:space="preserve">
+    <value>Xóa nhật ký ứng dụng không hoạt động?</value>
+  </data>
+  <data name="ConfirmClearSelectedAccessibleName" xml:space="preserve">
+    <value>Xác nhận xóa các tệp đã chọn do ứng dụng quản lý</value>
+  </data>
+  <data name="ConfirmClearSelectedDetail" xml:space="preserve">
+    <value>Các tệp đã chọn sẽ bị xóa vĩnh viễn.</value>
+  </data>
+  <data name="ConfirmClearSelectedHeading" xml:space="preserve">
+    <value>Xóa các tệp đã chọn do ứng dụng quản lý?</value>
+  </data>
+  <data name="ConfirmCloseAnywayButton" xml:space="preserve">
+    <value>Vẫn đóng</value>
+  </data>
+  <data name="ConfirmCloseDetail" xml:space="preserve">
+    <value>{sessions, plural, =0 {Đóng sẽ kết thúc các phiên đang hoạt động. Công việc chưa lưu có thể bị mất.} other {Asura không thể xác nhận rằng # phiên đang rảnh. Đóng sẽ kết thúc các phiên này.}}</value>
+  </data>
+  <data name="ConfirmCloseErrorHeading" xml:space="preserve">
+    <value>Không thể hoàn tất việc đóng</value>
+  </data>
+  <data name="ConfirmClosePanelHeading" xml:space="preserve">
+    <value>Đóng khung này?</value>
+  </data>
+  <data name="ConfirmCloseSessionHeading" xml:space="preserve">
+    <value>Đóng phiên này?</value>
+  </data>
+  <data name="ConfirmCloseSessionsHeading" xml:space="preserve">
+    <value>Đóng các phiên đang hoạt động?</value>
+  </data>
+  <data name="ConfirmCloseTabHeading" xml:space="preserve">
+    <value>Đóng tab này?</value>
+  </data>
+  <data name="ConfirmCloseWindowButton" xml:space="preserve">
+    <value>Đóng cửa sổ</value>
+  </data>
+  <data name="ConfirmCloseWindowHeading" xml:space="preserve">
+    <value>Đóng cửa sổ này?</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteDetail" xml:space="preserve">
+    <value>“{name}” sẽ bị xóa vĩnh viễn. Asura không thể hoàn tác thao tác này.</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteNotice" xml:space="preserve">
+    <value>Bất kỳ mục nào vẫn đang được sử dụng ở nơi khác sẽ được giữ lại.</value>
+  </data>
+  <data name="ConfirmDeleteAccessibleName" xml:space="preserve">
+    <value>Xác nhận xóa</value>
+  </data>
+  <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
+    <value>Xóa nhà cung cấp AI?</value>
+  </data>
+  <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
+    <value>Xóa hồ sơ trình duyệt?</value>
+  </data>
+  <data name="ConfirmDeleteCredentialHeading" xml:space="preserve">
+    <value>Xóa thông tin xác thực?</value>
+  </data>
+  <data name="ConfirmDeleteFileHeading" xml:space="preserve">
+    <value>Xóa tệp?</value>
+  </data>
+  <data name="ConfirmDeleteFolderHeading" xml:space="preserve">
+    <value>Xóa thư mục?</value>
+  </data>
+  <data name="ConfirmDeleteMcpServerHeading" xml:space="preserve">
+    <value>Xóa máy chủ MCP?</value>
+  </data>
+  <data name="ConfirmDeleteRouteHeading" xml:space="preserve">
+    <value>Xóa tuyến?</value>
+  </data>
+  <data name="ConfirmDiscardAccessibleName" xml:space="preserve">
+    <value>Hủy các thay đổi chưa lưu</value>
+  </data>
+  <data name="ConfirmDiscardLayoutDetail" xml:space="preserve">
+    <value>Các thay đổi chưa lưu đối với lưới, kích thước khung, thứ tự và kích thước tối thiểu sẽ bị mất.</value>
+  </data>
+  <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
+    <value>Hủy các thay đổi bố cục?</value>
+  </data>
+  <data name="ConfirmDismissErrorAccessibleName" xml:space="preserve">
+    <value>Bỏ qua lỗi</value>
+  </data>
+  <data name="ConfirmDontAskAgain" xml:space="preserve">
+    <value>Không hỏi lại</value>
+  </data>
+  <data name="ConfirmDontSave" xml:space="preserve">
+    <value>Không lưu</value>
+  </data>
+  <data name="ConfirmFileDeleteButton" xml:space="preserve">
+    <value>Xóa vĩnh viễn</value>
+  </data>
+  <data name="ConfirmFileDeleteDetail" xml:space="preserve">
+    <value>“{name}” sẽ bị xóa khỏi {provider}.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticePermanent" xml:space="preserve">
+    <value>Vị trí này không có Thùng rác hay lịch sử phiên bản nên việc xóa là vĩnh viễn. Asura không thể hoàn tác.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticeVersioned" xml:space="preserve">
+    <value>Asura không thể hoàn tác thao tác này. Vị trí này có lưu lịch sử phiên bản nên quản trị viên có thể khôi phục phiên bản cũ hơn.</value>
+  </data>
+  <data name="ConfirmForceCloseAccessibleName" xml:space="preserve">
+    <value>Xác nhận buộc đóng</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Xác nhận xóa nhánh</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchButton" xml:space="preserve">
+    <value>Xóa nhánh</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchDetail" xml:space="preserve">
+    <value>Nhánh này sẽ bị xóa ngay cả khi chưa hợp nhất, nên các commit chỉ đi tới được từ nhánh đó sẽ bị bỏ lại.</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchHeading" xml:space="preserve">
+    <value>Xóa nhánh “{name}”?</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchNotice" xml:space="preserve">
+    <value>Asura không thể hoàn tác việc xóa này; đầu nhánh chưa hợp nhất chỉ tồn tại trong reflog cho đến khi Git dọn bỏ.</value>
+  </data>
+  <data name="ConfirmGitDiscardAccessibleName" xml:space="preserve">
+    <value>Xác nhận hủy thay đổi</value>
+  </data>
+  <data name="ConfirmGitDiscardNotice" xml:space="preserve">
+    <value>Asura không thể hoàn tác thay đổi trên cây làm việc đã bị hủy.</value>
+  </data>
+  <data name="ConfirmGitDropStashAccessibleName" xml:space="preserve">
+    <value>Xác nhận xóa stash</value>
+  </data>
+  <data name="ConfirmGitDropStashButton" xml:space="preserve">
+    <value>Xóa stash</value>
+  </data>
+  <data name="ConfirmGitDropStashDetail" xml:space="preserve">
+    <value>“{subject}” sẽ bị xóa khỏi danh sách stash mà không được áp dụng.</value>
+  </data>
+  <data name="ConfirmGitDropStashHeading" xml:space="preserve">
+    <value>Xóa stash này?</value>
+  </data>
+  <data name="ConfirmGitDropStashNotice" xml:space="preserve">
+    <value>Asura không thể hoàn tác một stash đã xóa; bản ghi của nó chỉ tồn tại cho đến khi Git dọn bỏ.</value>
+  </data>
+  <data name="ConfirmGitMergeAccessibleName" xml:space="preserve">
+    <value>Xác nhận hợp nhất nhánh</value>
+  </data>
+  <data name="ConfirmGitMergeButton" xml:space="preserve">
+    <value>Hợp nhất</value>
+  </data>
+  <data name="ConfirmGitMergeDetail" xml:space="preserve">
+    <value>Thao tác hợp nhất sẽ commit vào nhánh hiện tại và ghi lại cây làm việc.</value>
+  </data>
+  <data name="ConfirmGitMergeHeading" xml:space="preserve">
+    <value>Hợp nhất “{source}” vào “{target}”?</value>
+  </data>
+  <data name="ConfirmGitMergeNotice" xml:space="preserve">
+    <value>Các tệp xung đột vẫn ở trong tập làm việc với đánh dấu xung đột cho đến khi được giải quyết và commit.</value>
+  </data>
+  <data name="ConfirmGitPushAccessibleName" xml:space="preserve">
+    <value>Xác nhận đẩy nhánh</value>
+  </data>
+  <data name="ConfirmGitPushButton" xml:space="preserve">
+    <value>Đẩy</value>
+  </data>
+  <data name="ConfirmGitPushDetail" xml:space="preserve">
+    <value>Các commit cục bộ của nhánh sẽ được tải lên remote và tham chiếu theo dõi từ xa của nó cũng di chuyển theo.</value>
+  </data>
+  <data name="ConfirmGitPushHeading" xml:space="preserve">
+    <value>Đẩy “{branch}” lên “{remote}”?</value>
+  </data>
+  <data name="ConfirmGitRebaseAccessibleName" xml:space="preserve">
+    <value>Xác nhận rebase nhánh</value>
+  </data>
+  <data name="ConfirmGitRebaseButton" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="ConfirmGitRebaseDetail" xml:space="preserve">
+    <value>Các commit chỉ có ở “{current}” sẽ được áp dụng lại lên trên “{onto}”, tạo lại định danh mới cho chúng.</value>
+  </data>
+  <data name="ConfirmGitRebaseHeading" xml:space="preserve">
+    <value>Rebase “{current}” lên “{onto}”?</value>
+  </data>
+  <data name="ConfirmGitRebaseNotice" xml:space="preserve">
+    <value>Quá trình rebase gặp xung đột sẽ tự động hủy bỏ, giữ nguyên nhánh như ban đầu.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Xác nhận xóa remote</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteButton" xml:space="preserve">
+    <value>Xóa remote</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
+    <value>Remote và các nhánh theo dõi từ xa của nó sẽ bị xóa khỏi kho lưu trữ này.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
+    <value>Xóa remote “{name}”?</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteNotice" xml:space="preserve">
+    <value>Không có gì trên máy chủ từ xa bị tác động; thêm lại remote sẽ khôi phục nó.</value>
+  </data>
+  <data name="ConfirmGitTrustAccessibleName" xml:space="preserve">
+    <value>Xác nhận tin cậy kho lưu trữ</value>
+  </data>
+  <data name="ConfirmGitTrustButton" xml:space="preserve">
+    <value>Tin cậy kho lưu trữ</value>
+  </data>
+  <data name="ConfirmGitTrustDetail" xml:space="preserve">
+    <value>“{path}” thuộc về một người dùng khác với người dùng mà kết nối này đăng nhập, nên Git từ chối mở nó. Asura sẽ chạy git config --global --add safe.directory {path} cho người dùng đã đăng nhập trên máy đó.</value>
+  </data>
+  <data name="ConfirmGitTrustHeading" xml:space="preserve">
+    <value>Tin cậy kho lưu trữ này?</value>
+  </data>
+  <data name="ConfirmGitTrustNotice" xml:space="preserve">
+    <value>Sau đó Git sẽ tin cậy cấu hình cục bộ của kho lưu trữ. Chỉ tin cậy các kho lưu trữ do bạn kiểm soát.</value>
+  </data>
+  <data name="ConfirmHistoryClearAccessibleName" xml:space="preserve">
+    <value>Xác nhận xóa lịch sử</value>
+  </data>
+  <data name="ConfirmHistoryClearDetail" xml:space="preserve">
+    <value>Danh sách các không gian làm việc, màn hình và kết nối đã mở gần đây sẽ bị xóa.</value>
+  </data>
+  <data name="ConfirmHistoryClearHeading" xml:space="preserve">
+    <value>Xóa các phiên gần đây?</value>
+  </data>
+  <data name="ConfirmHistoryClearNotice" xml:space="preserve">
+    <value>Thao tác này không đóng các phiên đang hoạt động hoặc xóa các kết nối, màn hình hay không gian làm việc đã lưu. Nội dung terminal và các lệnh chưa bao giờ được lưu ở đây.</value>
+  </data>
+  <data name="ConfirmHistoryResetAccessibleName" xml:space="preserve">
+    <value>Xác nhận đặt lại lịch sử không đọc được</value>
+  </data>
+  <data name="ConfirmHistoryResetButton" xml:space="preserve">
+    <value>Đặt lại lịch sử</value>
+  </data>
+  <data name="ConfirmHistoryResetDetail" xml:space="preserve">
+    <value>Asura không thể đọc lịch sử phiên đã lưu. Đặt lại sẽ xóa toàn bộ lịch sử, bao gồm cả các mục bị hỏng, để bắt đầu lại từ đầu.</value>
+  </data>
+  <data name="ConfirmHistoryResetHeading" xml:space="preserve">
+    <value>Đặt lại lịch sử không đọc được?</value>
+  </data>
+  <data name="ConfirmHistoryResetNotice" xml:space="preserve">
+    <value>Thao tác này không đóng các phiên đang hoạt động hoặc xóa các kết nối, màn hình hay không gian làm việc đã lưu. Không thể chỉ giới hạn ở các mục đang hiển thị vì không thể hiển thị các mục bị hỏng.</value>
+  </data>
+  <data name="ConfirmHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Xác nhận thay đổi thời gian lưu giữ lịch sử</value>
+  </data>
+  <data name="ConfirmHistoryRetentionHeading" xml:space="preserve">
+    <value>Áp dụng giới hạn lưu giữ lịch sử chặt hơn?</value>
+  </data>
+  <data name="ConfirmHistoryRetentionNotice" xml:space="preserve">
+    <value>Lịch sử nằm ngoài giới hạn mới sẽ bị xóa ngay lập tức và không thể khôi phục. Các phiên đang hoạt động vẫn mở, còn các kết nối, màn hình và không gian làm việc đã lưu không thay đổi.</value>
+  </data>
+  <data name="ConfirmKeepEditingAccessibleName" xml:space="preserve">
+    <value>Tiếp tục chỉnh sửa</value>
+  </data>
+  <data name="ConfirmQuitAccessibleName" xml:space="preserve">
+    <value>Thoát Asura và kết thúc các phiên đang chạy</value>
+  </data>
+  <data name="ConfirmQuitButton" xml:space="preserve">
+    <value>Thoát</value>
+  </data>
+  <data name="ConfirmQuitHeading" xml:space="preserve">
+    <value>Thoát Asura?</value>
+  </data>
+  <data name="ConfirmRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Xác nhận xóa dữ liệu khôi phục sau sự cố</value>
+  </data>
+  <data name="ConfirmRecoveryClearButton" xml:space="preserve">
+    <value>Xóa dữ liệu khôi phục</value>
+  </data>
+  <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
+    <value>Các bản chụp khôi phục từ những lần chạy trước sẽ bị xóa vĩnh viễn.</value>
+  </data>
+  <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
+    <value>Xóa dữ liệu khôi phục sau sự cố đã lưu?</value>
+  </data>
+  <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
+    <value>Các kết nối, màn hình, không gian làm việc đã lưu, dữ liệu bí mật, lịch sử phiên, các phiên đang hoạt động và bản chụp khôi phục của lần chạy này không bị ảnh hưởng.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Xác nhận tạo lại môi trường không gian làm việc</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentButton" xml:space="preserve">
+    <value>Tạo lại môi trường</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentDetail" xml:space="preserve">
+    <value>Không gian làm việc sẽ đóng lại và khởi động lại trong một môi trường mới.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentHeading" xml:space="preserve">
+    <value>Tạo lại môi trường “{workspace}”?</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentNotice" xml:space="preserve">
+    <value>Các gói đã cài đặt và tệp chỉ có trong môi trường khách sẽ bị xóa vĩnh viễn. Các tệp gắn kết từ máy chủ không bị xóa.</value>
+  </data>
+  <data name="ConfirmSaveChangesAccessibleName" xml:space="preserve">
+    <value>Lưu thay đổi</value>
+  </data>
+  <data name="ConfirmSaveLayoutHeading" xml:space="preserve">
+    <value>Bạn có muốn lưu các thay đổi đối với bố cục “{name}” không?</value>
+  </data>
+  <data name="ConfirmSaveNewLayoutHeading" xml:space="preserve">
+    <value>Bạn có muốn lưu các thay đổi đối với bố cục mới không?</value>
+  </data>
+  <data name="ConfirmSaveNewWorkspaceHeading" xml:space="preserve">
+    <value>Bạn có muốn lưu các thay đổi đối với không gian làm việc mới không?</value>
+  </data>
+  <data name="ConfirmSaveWorkspaceHeading" xml:space="preserve">
+    <value>Bạn có muốn lưu các thay đổi đối với không gian làm việc “{name}” không?</value>
+  </data>
+  <data name="ConfirmTerminateButton" xml:space="preserve">
+    <value>Chấm dứt</value>
+  </data>
+  <data name="ConfirmTerminateThisWorkspaceHeading" xml:space="preserve">
+    <value>Chấm dứt không gian làm việc này?</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Xác nhận chấm dứt không gian làm việc</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceDetail" xml:space="preserve">
+    <value>{tabs, plural, =0 {Không gian làm việc sẽ dừng.} other {# tab của không gian làm việc sẽ đóng và mọi phiên đang chạy trong đó sẽ kết thúc.}} Không gian làm việc vẫn nằm trong thanh bên và có thể mở lại.</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceHeading" xml:space="preserve">
+    <value>Chấm dứt “{workspace}”?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Xác nhận khởi động lại không gian làm việc</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartButton" xml:space="preserve">
+    <value>Khởi động lại không gian làm việc</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartDetail" xml:space="preserve">
+    <value>Không gian làm việc sẽ khởi động lại để áp dụng các thiết lập cô lập mới.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartHeading" xml:space="preserve">
+    <value>Khởi động lại “{workspace}”?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNotice" xml:space="preserve">
+    <value>Tất cả kết nối và terminal cục bộ đang chạy trong không gian làm việc này sẽ dừng lại. Không gian làm việc sẽ mở lại với các thiết lập đã lưu.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNoticeRebuild" xml:space="preserve">
+    <value>Tất cả kết nối trong không gian làm việc sẽ dừng lại. Việc thay đổi image runtime sẽ xóa các gói đã cài đặt và tệp chỉ có trong môi trường khách trước khi không gian làm việc mở lại. Các tệp gắn kết từ máy chủ không bị xóa.</value>
+  </data>
+  <data name="ConfirmationDefaultDetail" xml:space="preserve">
+    <value>Hành động này cần được xem xét kỹ trước khi chạy.</value>
+  </data>
+  <data name="ConfirmationDefaultHeading" xml:space="preserve">
+    <value>Bạn có chắc chắn không?</value>
+  </data>
+  <data name="DatabaseDiscardManyMessage" xml:space="preserve">
+    <value>{count, plural, other {Các thay đổi hàng chưa lưu trong # khung cơ sở dữ liệu sẽ bị mất.}}</value>
+  </data>
+  <data name="DatabaseDiscardOneMessage" xml:space="preserve">
+    <value>Các thay đổi hàng chưa lưu trong {name} sẽ bị mất.</value>
+  </data>
+  <data name="DatabaseDiscardTitle" xml:space="preserve">
+    <value>Hủy các thay đổi cơ sở dữ liệu?</value>
+  </data>
+  <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
+    <value>Nhà cung cấp AI đã nhập đã bị tắt và liên kết khóa API hoặc OAuth của nó đã được tách ra. Hãy kiểm tra điểm cuối, mô hình, khả năng và xác thực trong Cài đặt trước khi bật lại.</value>
+  </data>
+  <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
+    <value>Cấu hình mạng ứng dụng đã nhập đã bị tắt. Hãy kiểm tra kết nối và thông tin xác thực đã chọn trong Cài đặt trước khi bật lại.</value>
+  </data>
+  <data name="DefinitionBundleApprovalRequired" xml:space="preserve">
+    <value>Hãy xem xét và phê duyệt rõ ràng nội dung thực thi cũng như quyền kết nối của bản nhập này trước khi áp dụng.</value>
+  </data>
+  <data name="DefinitionBundleBrowserProfileDetached" xml:space="preserve">
+    <value>Hồ sơ trình duyệt đã nhập đã bị tắt và liên kết thông tin xác thực cục bộ trên máy đã được tách ra. Nội dung web không bao giờ được đưa vào bản xuất thiết lập.</value>
+  </data>
+  <data name="DefinitionBundleCheckFailed" xml:space="preserve">
+    <value>Asura không thể kiểm tra bản nhập này. Hãy thử lại.</value>
+  </data>
+  <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
+    <value>Không gian làm việc này chứa các phiên cơ sở dữ liệu cục bộ trên thiết bị. Các đích bảo mật và thông tin xác thực của chúng không được nhập; hãy chọn lại các kết nối cơ sở dữ liệu đó sau khi mở.</value>
+  </data>
+  <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
+    <value>Tệp chứa cùng một mục nhiều hơn một lần.</value>
+  </data>
+  <data name="DefinitionBundleEmptyItem" xml:space="preserve">
+    <value>Tệp chứa một mục trống.</value>
+  </data>
+  <data name="DefinitionBundleFileChanged" xml:space="preserve">
+    <value>Tệp đã thay đổi trong khi Asura đang đọc. Hãy thử lại.</value>
+  </data>
+  <data name="DefinitionBundleImportFailed" xml:space="preserve">
+    <value>Asura không thể hoàn tất việc nhập nên không có gì bị thay đổi. Hãy thử lại.</value>
+  </data>
+  <data name="DefinitionBundleItemCount" xml:space="preserve">
+    <value>Tệp không có mục nào hoặc có nhiều mục hơn mức Asura có thể nhập cùng lúc.</value>
+  </data>
+  <data name="DefinitionBundleItemsExist" xml:space="preserve">
+    <value>Một số mục đã tồn tại nên không có gì được nhập.</value>
+  </data>
+  <data name="DefinitionBundleKubernetesDetached" xml:space="preserve">
+    <value>Hồ sơ Kubernetes đã nhập đã bị tắt; thông tin xác thực được quản lý và độ tin cậy thực thi đã được tách ra. Hãy xem lại tệp được liên kết, context chỉ định và trình trợ giúp xác thực trước khi kết nối.</value>
+  </data>
+  <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
+    <value>Không thể kiểm tra mức độ an toàn khi xuất đối với một đích cơ sở dữ liệu kiểu cũ. Hãy mở và kết nối lại khung đó trước khi xuất; chưa có bản xuất nào được tạo.</value>
+  </data>
+  <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
+    <value>Một màn hình cục bộ được liên kết đã được lưu thành bản chụp riêng biệt. Các phiên cơ sở dữ liệu của nó cần kết nối lại và không còn nhận cập nhật từ màn hình đã lưu gốc.</value>
+  </data>
+  <data name="DefinitionBundleMcpServerDisabled" xml:space="preserve">
+    <value>Máy chủ MCP đã nhập đã bị tắt. Hãy xem lại chương trình, đối số, dữ liệu bí mật và các công cụ được phép trong Cài đặt trước khi bật lên.</value>
+  </data>
+  <data name="DefinitionBundleModeRefused" xml:space="preserve">
+    <value>Asura không thể nhập tệp theo cách đó.</value>
+  </data>
+  <data name="DefinitionBundleRouteDetached" xml:space="preserve">
+    <value>Các liên kết thông tin xác thực cục bộ trên máy của tuyến đã nhập đã được tách ra. Hãy thêm thông tin xác thực của tuyến trong Cài đặt trước khi sử dụng.</value>
+  </data>
+  <data name="DefinitionBundleSetupChanged" xml:space="preserve">
+    <value>Thiết lập của bạn đã thay đổi sau khi bạn xem lại bản nhập. Hãy nhập lại tệp để xem xét các thay đổi.</value>
+  </data>
+  <data name="DefinitionBundleTooManyScreens" xml:space="preserve">
+    <value>Bản nhập sẽ tạo nhiều màn hình hơn mức Asura có thể chứa. Hãy nhập ít không gian làm việc hơn mỗi lần.</value>
+  </data>
+  <data name="DefinitionBundleUnknownFormat" xml:space="preserve">
+    <value>Tệp sử dụng định dạng mà phiên bản Asura này không đọc được.</value>
+  </data>
+  <data name="DefinitionBundleUnreadable" xml:space="preserve">
+    <value>Asura không thể đọc tệp. Tệp có thể đã bị hỏng.</value>
+  </data>
+  <data name="DefinitionBundleWorkspaceNetworkingDisabled" xml:space="preserve">
+    <value>Cấu hình mạng của không gian làm việc đã nhập đã bị tắt. Hãy kiểm tra kết nối và thông tin xác thực đã chọn trong Cài đặt trước khi bật lại.</value>
+  </data>
+  <data name="DefinitionBundlesUnavailable" xml:space="preserve">
+    <value>Tính năng xuất và nhập không khả dụng trong phiên bản Asura này.</value>
+  </data>
+  <data name="DefinitionDeleteDismissName" xml:space="preserve">
+    <value>Đóng thông báo xóa</value>
+  </data>
+  <data name="DefinitionDeleteUndoHelp" xml:space="preserve">
+    <value>Khôi phục chính xác những gì vừa bị xóa.</value>
+  </data>
+  <data name="DefinitionDeleteUndoName" xml:space="preserve">
+    <value>Hoàn tác xóa</value>
+  </data>
+  <data name="DefinitionDeleteUndoNoticeHelp" xml:space="preserve">
+    <value>Hoàn tác sẽ khôi phục chính xác những gì đã bị xóa.</value>
+  </data>
+  <data name="DefinitionExportBadLocation" xml:space="preserve">
+    <value>Asura không thể lưu vào vị trí đó. Hãy chọn tên tệp hoặc thư mục khác.</value>
+  </data>
+  <data name="DefinitionExportCanceled" xml:space="preserve">
+    <value>Đã hủy việc xuất.</value>
+  </data>
+  <data name="DefinitionExportDone" xml:space="preserve">
+    <value>Đã xuất {count, plural, =0 {0 mục} other {# mục}} ra “{file}”.</value>
+  </data>
+  <data name="DefinitionExportPrepareFailed" xml:space="preserve">
+    <value>Asura không thể chuẩn bị bản xuất. Hãy thử lại.</value>
+  </data>
+  <data name="DefinitionExportReconnectWarning" xml:space="preserve">
+    <value>{count, plural, other {# khung cơ sở dữ liệu cũ hơn trong bản xuất này cần chọn lại kết nối}} vì các kết nối đã lưu của chúng chứa thông tin xác thực. Các kết nối đã lưu trên máy tính này không bị thay đổi.</value>
+  </data>
+  <data name="DefinitionExportUnwritableValue" xml:space="preserve">
+    <value>Thiết lập của bạn chứa một giá trị mà Asura không thể ghi vào tệp xuất.</value>
+  </data>
+  <data name="DefinitionExportWriteFailed" xml:space="preserve">
+    <value>Asura không thể ghi tệp xuất. Hãy kiểm tra xem bạn có thể lưu vào thư mục đó không rồi thử lại.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
+    <value>Thiết lập Agent cho {item} đang dùng một nhà cung cấp AI không còn tồn tại. Hãy chọn nhà cung cấp AI khác rồi lưu lại.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
+    <value>Thiết lập Agent cho {item} đang dùng nhà cung cấp AI “{provider}” hiện đang tắt. Hãy bật nhà cung cấp đó hoặc chọn nhà cung cấp AI khác.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
+    <value>Một nhà cung cấp AI đã lưu bị hỏng và không thể đọc được. Hãy xóa mục đó trong Cài đặt › Nhà cung cấp AI rồi thêm lại.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
+    <value>Hai nhà cung cấp AI “{first}” và “{second}” đang ở cùng một vị trí trong danh sách. Hãy di chuyển một trong hai rồi lưu lại.</value>
+  </data>
+  <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
+    <value>{item} cần một kết nối SSH, nhưng đang dùng {connection}. Hãy chọn một kết nối SSH rồi lưu lại.</value>
+  </data>
+  <data name="DefinitionGraphHopNested" xml:space="preserve">
+    <value>{item}, bản thân nó cũng đi qua một máy chủ khác</value>
+  </data>
+  <data name="DefinitionGraphHopNotSsh" xml:space="preserve">
+    <value>{item}, không phải là kết nối SSH</value>
+  </data>
+  <data name="DefinitionGraphHostHop" xml:space="preserve">
+    <value>{item} đi qua {hop}. Hãy chọn một kết nối SSH kết nối trực tiếp làm máy chủ.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseKind" xml:space="preserve">
+    <value>{item} chỉ có thể dựa trên một bộ phím tắt cùng loại, và “{keymap}” không phải vậy. Hãy chọn bộ phím tắt cơ sở khác.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseMissing" xml:space="preserve">
+    <value>{item} dựa trên một bộ phím tắt không còn tồn tại. Hãy chọn bộ phím tắt cơ sở khác.</value>
+  </data>
+  <data name="DefinitionGraphKeymapCycle" xml:space="preserve">
+    <value>{item} không thể tự dựa trên chính nó, dù trực tiếp hay qua bộ phím tắt khác. Hãy chọn bộ phím tắt cơ sở khác.</value>
+  </data>
+  <data name="DefinitionGraphMissingConnection" xml:space="preserve">
+    <value>một kết nối không còn tồn tại</value>
+  </data>
+  <data name="DefinitionGraphMissingReference" xml:space="preserve">
+    <value>{item} đang sử dụng {target} không còn tồn tại. Hãy chọn một {noun} khác rồi lưu lại.</value>
+  </data>
+  <data name="DefinitionGraphOwnerMissing" xml:space="preserve">
+    <value>Asura không tìm thấy {item} đang sử dụng mục này. Hãy thử lại. Nếu lỗi vẫn tiếp diễn, hãy khởi động lại Asura.</value>
+  </data>
+  <data name="DefinitionGraphScreenLayoutMissing" xml:space="preserve">
+    <value>{item} đang sử dụng một bố cục không còn tồn tại. Hãy chọn bố cục khác.</value>
+  </data>
+  <data name="DefinitionGraphTabLayoutMissing" xml:space="preserve">
+    <value>Tab “{tab}” trong {workspace} đang sử dụng một bố cục không còn tồn tại. Hãy chọn bố cục khác.</value>
+  </data>
+  <data name="DefinitionGraphTerminalNeedsKeymap" xml:space="preserve">
+    <value>{item} cần một bộ phím tắt terminal. Hãy chọn một bộ rồi lưu lại.</value>
+  </data>
+  <data name="DefinitionGraphTunnelHop" xml:space="preserve">
+    <value>{item} tạo đường hầm qua {hop}. Hãy chọn một kết nối SSH kết nối trực tiếp làm đường hầm.</value>
+  </data>
+  <data name="DefinitionGraphUsesItself" xml:space="preserve">
+    <value>{item} không thể tự sử dụng chính nó.</value>
+  </data>
+  <data name="DefinitionGraphWouldBreak" xml:space="preserve">
+    <value>Thay đổi này sẽ làm hỏng {item} đang sử dụng nó. {reason}</value>
+  </data>
+  <data name="DefinitionImportBadLayout" xml:space="preserve">
+    <value>Tệp đã chọn chứa một bố cục quá lớn hoặc bị hỏng.</value>
+  </data>
+  <data name="DefinitionImportBadLocation" xml:space="preserve">
+    <value>Asura không thể mở vị trí đó. Hãy chọn tệp khác.</value>
+  </data>
+  <data name="DefinitionImportBlockedHint" xml:space="preserve">
+    <value>Hãy khắc phục các lỗi chặn hoặc chọn tệp khác. Không thể nhập tệp này.</value>
+  </data>
+  <data name="DefinitionImportCanceled" xml:space="preserve">
+    <value>Đã hủy việc nhập.</value>
+  </data>
+  <data name="DefinitionImportCanceledUnchanged" xml:space="preserve">
+    <value>Đã hủy việc nhập. Không có gì thay đổi.</value>
+  </data>
+  <data name="DefinitionImportChooseFile" xml:space="preserve">
+    <value>Chọn tệp…</value>
+  </data>
+  <data name="DefinitionImportCloseWorkspaces" xml:space="preserve">
+    <value>Hãy đóng các không gian làm việc mà bản nhập này thay đổi, rồi nhập lại.</value>
+  </data>
+  <data name="DefinitionImportCommandsHeading" xml:space="preserve">
+    <value>Lệnh và kết nối</value>
+  </data>
+  <data name="DefinitionImportDefaultFileName" xml:space="preserve">
+    <value>Thiết lập Asura</value>
+  </data>
+  <data name="DefinitionImportModeSubtitle" xml:space="preserve">
+    <value>Chọn cách xử lý đối với các mục bạn đã có. Asura sẽ kiểm tra tệp trước khi bất kỳ thay đổi nào diễn ra.</value>
+  </data>
+  <data name="DefinitionImportModeTitle" xml:space="preserve">
+    <value>Nhập thiết lập</value>
+  </data>
+  <data name="DefinitionImportNeedsReview" xml:space="preserve">
+    <value>Hãy xem xét và phê duyệt các lệnh và kết nối trong bản nhập này trước khi nhập.</value>
+  </data>
+  <data name="DefinitionImportNoIssues" xml:space="preserve">
+    <value>Không tìm thấy xung đột hoặc sự cố tương thích nào.</value>
+  </data>
+  <data name="DefinitionImportNotAnExport" xml:space="preserve">
+    <value>Tệp đã chọn không phải là bản xuất thiết lập Asura.</value>
+  </data>
+  <data name="DefinitionImportReadFailed" xml:space="preserve">
+    <value>Asura không thể đọc tệp đã chọn. Hãy kiểm tra xem tệp còn tồn tại không rồi thử lại.</value>
+  </data>
+  <data name="DefinitionImportRefreshFailed" xml:space="preserve">
+    <value>Thiết lập của bạn đã được nhập, nhưng Asura không thể làm mới các danh sách của mình.</value>
+  </data>
+  <data name="DefinitionImportReplaceHint" xml:space="preserve">
+    <value>Các mục trùng khớp sẽ được thay thế cùng lúc. Bản nhập không bao giờ chứa giá trị bí mật: thông tin xác thực AI sẽ để trống chưa gán, còn các nhà cung cấp AI và máy chủ MCP sẽ vẫn tắt cho đến khi bạn xem xét chúng.</value>
+  </data>
+  <data name="DefinitionImportReplaceMatching" xml:space="preserve">
+    <value>Thay thế các mục trùng khớp</value>
+  </data>
+  <data name="DefinitionImportReplaceMatchingDescription" xml:space="preserve">
+    <value>Các mục bạn đã có sẽ được thay thế bằng các mục đã nhập sau khi bạn xem xét bản nhập.</value>
+  </data>
+  <data name="DefinitionImportResult" xml:space="preserve">
+    <value>{inserted, plural, =0 {{replaced, plural, =0 {Không có mục nào được nhập} other {Đã thay thế # mục}}} other {Đã nhập # mục mới{replaced, plural, =0 {} other { và thay thế # mục}}}}{outcome, select, reloaded {.} unavailable {, nhưng Asura không thể tải lại cài đặt. Các không gian làm việc đã nhập sẽ chưa khả dụng cho đến khi Asura tải lại chúng hoặc khởi động lại.} failed {, nhưng Asura không thể tải lại cài đặt.} other {}}</value>
+  </data>
+  <data name="DefinitionImportReviewSubtitle" xml:space="preserve">
+    <value>Asura đã kiểm tra tệp. Chưa có gì được nhập.</value>
+  </data>
+  <data name="DefinitionImportReviewTitle" xml:space="preserve">
+    <value>Xem xét bản nhập</value>
+  </data>
+  <data name="DefinitionImportStopHint" xml:space="preserve">
+    <value>Mọi thứ được nhập cùng lúc và các mục bạn đã có sẽ giữ nguyên. Thông tin xác thực AI sẽ để trống chưa gán, còn các nhà cung cấp AI và máy chủ MCP sẽ vẫn tắt cho đến khi bạn xem xét chúng.</value>
+  </data>
+  <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
+    <value>Dừng khi có xung đột</value>
+  </data>
+  <data name="DefinitionImportStopOnConflictsDescription" xml:space="preserve">
+    <value>An toàn nhất. Các mục bạn đã có sẽ không bao giờ bị thay thế.</value>
+  </data>
+  <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
+    <value>Tôi đã xem xét và tin cậy các lệnh, image, thư mục gắn kết từ máy chủ và đích kết nối này. Mở một không gian làm việc hoặc khung đã nhập có thể chạy mã này hoặc kết nối với các thiết lập này.</value>
+  </data>
+  <data name="DefinitionImportUnknownFormat" xml:space="preserve">
+    <value>Tệp đã chọn sử dụng định dạng mà phiên bản Asura này không đọc được.</value>
+  </data>
+  <data name="DefinitionImportWorkspacesAfterRestart" xml:space="preserve">
+    <value>{reason} Các không gian làm việc đã nhập sẽ mở sau khi Asura khởi động lại.</value>
+  </data>
+  <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
+    <value>Nhà cung cấp AI đã bị tắt để xem xét</value>
+  </data>
+  <data name="DefinitionIssueBlocking" xml:space="preserve">
+    <value>Lỗi chặn</value>
+  </data>
+  <data name="DefinitionIssueDamagedFile" xml:space="preserve">
+    <value>Tệp bị hỏng</value>
+  </data>
+  <data name="DefinitionIssueDuplicateIdentity" xml:space="preserve">
+    <value>Mục trùng lặp</value>
+  </data>
+  <data name="DefinitionIssueExistingIdentity" xml:space="preserve">
+    <value>Đã tồn tại</value>
+  </data>
+  <data name="DefinitionIssueInvalidPayload" xml:space="preserve">
+    <value>Mục bị hỏng</value>
+  </data>
+  <data name="DefinitionIssueMcpDisabled" xml:space="preserve">
+    <value>Máy chủ MCP đã bị tắt để xem xét</value>
+  </data>
+  <data name="DefinitionIssueMissingDependency" xml:space="preserve">
+    <value>Thiếu phần phụ thuộc</value>
+  </data>
+  <data name="DefinitionIssueNotice" xml:space="preserve">
+    <value>Lưu ý</value>
+  </data>
+  <data name="DefinitionIssueUnsafePayload" xml:space="preserve">
+    <value>Đã từ chối nội dung không an toàn</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedKind" xml:space="preserve">
+    <value>Loại mục không được hỗ trợ</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedSchema" xml:space="preserve">
+    <value>Phiên bản tệp không được hỗ trợ</value>
+  </data>
+  <data name="DefinitionItemAgentPermissionsUnknown" xml:space="preserve">
+    <value>Thiết lập Agent sử dụng các quyền mà phiên bản Asura này không nhận dạng được.</value>
+  </data>
+  <data name="DefinitionItemBrowserDefaultUnusable" xml:space="preserve">
+    <value>Hồ sơ trình duyệt mặc định có các thiết lập mà phiên bản Asura này không sử dụng được.</value>
+  </data>
+  <data name="DefinitionItemDamaged" xml:space="preserve">
+    <value>Một mục bị hỏng và không thể đọc được.</value>
+  </data>
+  <data name="DefinitionItemEnterName" xml:space="preserve">
+    <value>Hãy nhập tên.</value>
+  </data>
+  <data name="DefinitionItemHasSecret" xml:space="preserve">
+    <value>Một mục chứa dữ liệu bí mật mà Asura không bao giờ nhập hoặc xuất.</value>
+  </data>
+  <data name="DefinitionItemKeymapUnusable" xml:space="preserve">
+    <value>Bộ phím tắt có phím tắt hoặc bộ phím tắt cơ sở mà phiên bản Asura này không sử dụng được.</value>
+  </data>
+  <data name="DefinitionItemNamed" xml:space="preserve">
+    <value>{kind, select, connection {kết nối “{name}”} layout {bố cục “{name}”} screen {màn hình “{name}”} workspace {không gian làm việc “{name}”} theme {chủ đề “{name}”} terminalProfile {hồ sơ terminal “{name}”} keymap {bộ phím tắt “{name}”} fileProvider {nhà cung cấp tệp “{name}”} aiProvider {nhà cung cấp AI “{name}”} mcpServer {máy chủ MCP “{name}”} browserProfile {hồ sơ trình duyệt “{name}”} kubernetesConnection {kết nối Kubernetes “{name}”} databaseConnection {kết nối cơ sở dữ liệu “{name}”} quickTerminal {thiết lập Quick Terminal “{name}”} route {tuyến “{name}”} networkSettings {thiết lập mạng “{name}”} other {mục “{name}”}}</value>
+  </data>
+  <data name="DefinitionItemNamedAtStart" xml:space="preserve">
+    <value>{kind, select, connection {Kết nối “{name}”} layout {Bố cục “{name}”} screen {Màn hình “{name}”} workspace {Không gian làm việc “{name}”} theme {Chủ đề “{name}”} terminalProfile {Hồ sơ terminal “{name}”} keymap {Bộ phím tắt “{name}”} fileProvider {Nhà cung cấp tệp “{name}”} aiProvider {Nhà cung cấp AI “{name}”} mcpServer {Máy chủ MCP “{name}”} browserProfile {Hồ sơ trình duyệt “{name}”} kubernetesConnection {Kết nối Kubernetes “{name}”} databaseConnection {Kết nối cơ sở dữ liệu “{name}”} quickTerminal {Thiết lập Quick Terminal “{name}”} route {Tuyến “{name}”} networkSettings {Thiết lập mạng “{name}”} other {Mục “{name}”}}</value>
+  </data>
+  <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
+    <value>Phiên bản Asura này không đọc được một trong các mục. Hãy cập nhật Asura rồi thử lại.</value>
+  </data>
+  <data name="DefinitionItemNoun" xml:space="preserve">
+    <value>{kind, select, connection {kết nối} layout {bố cục} screen {màn hình} workspace {không gian làm việc} theme {chủ đề} terminalProfile {hồ sơ terminal} keymap {bộ phím tắt} fileProvider {nhà cung cấp tệp} aiProvider {nhà cung cấp AI} mcpServer {máy chủ MCP} browserProfile {hồ sơ trình duyệt} kubernetesConnection {kết nối Kubernetes} databaseConnection {kết nối cơ sở dữ liệu} quickTerminal {thiết lập Quick Terminal} route {tuyến} networkSettings {thiết lập mạng} other {mục}}</value>
+  </data>
+  <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
+    <value>Màn hình đang sử dụng một bố cục, khung hoặc kết nối không khả dụng.</value>
+  </data>
+  <data name="DefinitionItemSettingsConflict" xml:space="preserve">
+    <value>Một số thiết lập của mục này không tương thích với nhau. Hãy kiểm tra lại rồi lưu.</value>
+  </data>
+  <data name="DefinitionItemTerminalNeedsKeymap" xml:space="preserve">
+    <value>Hồ sơ terminal cần một bộ phím tắt. Hãy chọn một bộ rồi lưu lại.</value>
+  </data>
+  <data name="DefinitionItemThis" xml:space="preserve">
+    <value>{kind, select, connection {Kết nối này} layout {Bố cục này} screen {Màn hình này} workspace {Không gian làm việc này} theme {Chủ đề này} terminalProfile {Hồ sơ terminal này} keymap {Bộ phím tắt này} fileProvider {Nhà cung cấp tệp này} aiProvider {Nhà cung cấp AI này} mcpServer {Máy chủ MCP này} browserProfile {Hồ sơ trình duyệt này} kubernetesConnection {Kết nối Kubernetes này} databaseConnection {Kết nối cơ sở dữ liệu này} quickTerminal {Thiết lập Quick Terminal này} route {Tuyến này} networkSettings {Thiết lập mạng này} other {Mục này}}</value>
+  </data>
+  <data name="DefinitionItemTooLarge" xml:space="preserve">
+    <value>Một mục quá lớn để nhập hoặc xuất.</value>
+  </data>
+  <data name="DefinitionItemUnknownSetting" xml:space="preserve">
+    <value>Mục này sử dụng một thiết lập mà phiên bản Asura này không nhận dạng được.</value>
+  </data>
+  <data name="DefinitionItemWithArticle" xml:space="preserve">
+    <value>{kind, select, connection {một kết nối} layout {một bố cục} screen {một màn hình} workspace {một không gian làm việc} theme {một chủ đề} terminalProfile {một hồ sơ terminal} keymap {một bộ phím tắt} fileProvider {một nhà cung cấp tệp} aiProvider {một nhà cung cấp AI} mcpServer {một máy chủ MCP} browserProfile {một hồ sơ trình duyệt} kubernetesConnection {một kết nối Kubernetes} databaseConnection {một kết nối cơ sở dữ liệu} quickTerminal {một thiết lập Quick Terminal} route {một tuyến} networkSettings {một thiết lập mạng} other {một mục}}</value>
+  </data>
+  <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
+    <value>{kind, select, connection {Một kết nối} layout {Một bố cục} screen {Một màn hình} workspace {Một không gian làm việc} theme {Một chủ đề} terminalProfile {Một hồ sơ terminal} keymap {Một bộ phím tắt} fileProvider {Một nhà cung cấp tệp} aiProvider {Một nhà cung cấp AI} mcpServer {Một máy chủ MCP} browserProfile {Một hồ sơ trình duyệt} kubernetesConnection {Một kết nối Kubernetes} databaseConnection {Một kết nối cơ sở dữ liệu} quickTerminal {Một thiết lập Quick Terminal} route {Một tuyến} networkSettings {Một thiết lập mạng} other {Một mục}}</value>
+  </data>
+  <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
+    <value>Chế độ YOLO chỉ áp dụng cho một lượt chạy duy nhất và không thể lưu trong chính sách Agent.</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationAgent" xml:space="preserve">
+    <value>SSH agent của máy chủ (có thể xác thực bằng các khóa đã nạp)</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationKey" xml:space="preserve">
+    <value>tham chiếu khóa riêng tư đã lưu {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationNone" xml:space="preserve">
+    <value>không có thông tin xác thực đã lưu</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationPassword" xml:space="preserve">
+    <value>tham chiếu mật khẩu đã lưu {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationUnknown" xml:space="preserve">
+    <value>xác thực không xác định</value>
+  </data>
+  <data name="DefinitionReviewBootsImage" xml:space="preserve">
+    <value>Mở không gian làm việc này sẽ khởi chạy mã từ image đó.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
+    <value>Khung: {panelId}; kết nối: {connection}
+Đích: {address}
+Mở không gian làm việc hoặc màn hình này sẽ tự động tải địa chỉ này, kể cả trong các tab nền trước khi chúng được chọn.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupHeading" xml:space="preserve">
+    <value>Khởi chạy trình duyệt — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewConnectionHeading" xml:space="preserve">
+    <value>Quyền kết nối và khởi chạy — {name}</value>
+  </data>
+  <data name="DefinitionReviewConnectionLine" xml:space="preserve">
+    <value>Kết nối: {id}</value>
+  </data>
+  <data name="DefinitionReviewCredentialLine" xml:space="preserve">
+    <value>Tham chiếu thông tin xác thực đã lưu: {reference}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
+    <value>Đích/tùy chọn: {target}
+Mở khung này sẽ tự động kết nối; xác thực tích hợp có thể sử dụng quyền tài khoản của máy tính này.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
+    <value>Tự động kết nối cơ sở dữ liệu — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
+    <value>Mở khung cơ sở dữ liệu có thể tự động kết nối. Xác thực tích hợp sẽ sử dụng quyền tài khoản của máy tính này khi được cấu hình.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
+    <value>Kết nối cơ sở dữ liệu — {name}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
+    <value>Đích bảo mật cục bộ trên thiết bị không được nhập. Hãy chọn lại kết nối cơ sở dữ liệu này sau khi mở không gian làm việc. Khung đã nhập này không truy cập bất kỳ thông tin xác thực cơ sở dữ liệu hoặc SSH nào đã lưu.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
+    <value>Cần kết nối lại cơ sở dữ liệu — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDriverLine" xml:space="preserve">
+    <value>Trình điều khiển: {driver}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLine" xml:space="preserve">
+    <value>Điểm cuối: {endpoint}; xác thực: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLocal" xml:space="preserve">
+    <value>Shell cục bộ {shell}</value>
+  </data>
+  <data name="DefinitionReviewEnvironmentLine" xml:space="preserve">
+    <value>Môi trường: {name}={value}</value>
+  </data>
+  <data name="DefinitionReviewGuestImageLine" xml:space="preserve">
+    <value>Image khách: {image}</value>
+  </data>
+  <data name="DefinitionReviewInlineSshEndpointLine" xml:space="preserve">
+    <value>Điểm cuối SSH nội tuyến: {endpoint}; xác thực: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewIsolatedHeading" xml:space="preserve">
+    <value>Không gian làm việc cô lập — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesDetails" xml:space="preserve">
+    <value>Context: {context}
+Cấu hình: {configuration}
+Các hồ sơ đã nhập vẫn bị tắt. Hãy xem xét các tệp thực thi xác thực và quyền truy cập tệp cục bộ trước khi kết nối.</value>
+  </data>
+  <data name="DefinitionReviewKubernetesHeading" xml:space="preserve">
+    <value>Kết nối Kubernetes — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesManagedConfiguration" xml:space="preserve">
+    <value>cần cung cấp cấu hình được quản lý</value>
+  </data>
+  <data name="DefinitionReviewLocalConnection" xml:space="preserve">
+    <value>cục bộ</value>
+  </data>
+  <data name="DefinitionReviewMountReadOnly" xml:space="preserve">
+    <value>Gắn kết máy chủ chỉ đọc: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewMountWritable" xml:space="preserve">
+    <value>Gắn kết máy chủ CÓ THỂ GHI: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupDetails" xml:space="preserve">
+    <value>Khung: {panelId}; kết nối: {connection}
+Tự động chạy:
+{commands}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupHeading" xml:space="preserve">
+    <value>Khởi chạy khung — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewRunsLine" xml:space="preserve">
+    <value>Tự động chạy: {command}</value>
+  </data>
+  <data name="DefinitionReviewScreenCopyDetails" xml:space="preserve">
+    <value>Mục đã nhập này sử dụng một bản sao màn hình đã lưu riêng biệt, tách khỏi các bản cập nhật sau này của màn hình gốc. Bản sao vẫn giữ chính sách Agent và bố cục riêng của màn hình đó, nhưng các phiên cơ sở dữ liệu cục bộ trên thiết bị cần kết nối lại; màn hình đã lưu gốc không thay đổi.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
+    <value>Mục đã nhập này trở thành một bản chụp cục bộ trong không gian làm việc, tách khỏi các bản cập nhật sau này của màn hình đã lưu được liên kết. Các phiên cơ sở dữ liệu cục bộ trên thiết bị của nó cần kết nối lại; màn hình đã lưu gốc không thay đổi.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotHeading" xml:space="preserve">
+    <value>Bản chụp màn hình cục bộ — {workspace} / {screen}</value>
+  </data>
+  <data name="DefinitionReviewSshEndpointLine" xml:space="preserve">
+    <value>Điểm cuối SSH: {endpoint}; xác thực: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewSshRouteLine" xml:space="preserve">
+    <value>Sử dụng tuyến SSH đã lưu: {route}</value>
+  </data>
+  <data name="DefinitionReviewSystemDefaultShell" xml:space="preserve">
+    <value>(mặc định hệ thống)</value>
+  </data>
+  <data name="DefinitionReviewTargetLine" xml:space="preserve">
+    <value>Đích/tùy chọn: {target}</value>
+  </data>
+  <data name="DefinitionStillUsedFrom" xml:space="preserve">
+    <value>“{target}” vẫn đang được {owner} sử dụng. Hãy gỡ bỏ mục này khỏi “{ownerName}” trước rồi mới xóa.</value>
+  </data>
+  <data name="DefinitionStillUsedThere" xml:space="preserve">
+    <value>“{target}” vẫn đang được {owner} sử dụng. Hãy gỡ bỏ mục này ở đó trước rồi mới xóa.</value>
+  </data>
+  <data name="DefinitionStoreAlreadyExists" xml:space="preserve">
+    <value>Mục này đã tồn tại. Hãy mở lại và thử lại.</value>
+  </data>
+  <data name="DefinitionStoreDeleteCanceled" xml:space="preserve">
+    <value>Đã hủy việc xóa.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailed" xml:space="preserve">
+    <value>Asura không thể xóa mục này. Hãy thử lại.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailedReopen" xml:space="preserve">
+    <value>Asura không thể xóa mục này. Hãy mở lại và thử lại.</value>
+  </data>
+  <data name="DefinitionStoreDependenciesCorrupt" xml:space="preserve">
+    <value>Siêu dữ liệu phụ thuộc đã lưu bị hỏng.</value>
+  </data>
+  <data name="DefinitionStoreGraphSaveCanceled" xml:space="preserve">
+    <value>Việc lưu bố cục và các mục liên quan đã bị hủy và hoàn nguyên.</value>
+  </data>
+  <data name="DefinitionStoreItemDamaged" xml:space="preserve">
+    <value>Một mục đã lưu bị hỏng và không thể đọc được.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveCanceled" xml:space="preserve">
+    <value>Việc lưu bố cục đã bị hủy và hoàn nguyên.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveFailed" xml:space="preserve">
+    <value>Asura không thể lưu bố cục. Hãy thử lại.</value>
+  </data>
+  <data name="DefinitionStoreLayoutUnwritable" xml:space="preserve">
+    <value>Phiên bản Asura này không thể lưu bố cục này.</value>
+  </data>
+  <data name="DefinitionStoreLoadCanceled" xml:space="preserve">
+    <value>Đã hủy việc tải.</value>
+  </data>
+  <data name="DefinitionStoreReadFailed" xml:space="preserve">
+    <value>Asura không thể đọc các thiết lập đã lưu. Hãy thử lại.</value>
+  </data>
+  <data name="DefinitionStoreSaveCanceled" xml:space="preserve">
+    <value>Đã hủy việc lưu.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailed" xml:space="preserve">
+    <value>Asura không thể lưu thay đổi. Hãy thử lại.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailedReopen" xml:space="preserve">
+    <value>Asura không thể lưu thay đổi. Hãy mở lại và thử lại.</value>
+  </data>
+  <data name="DefinitionStoreScreenUnwritable" xml:space="preserve">
+    <value>Phiên bản Asura này không thể lưu một trong các màn hình đang sử dụng bố cục này.</value>
+  </data>
+  <data name="DefinitionStoreUnsupportedKind" xml:space="preserve">
+    <value>Asura không thể lưu trữ loại mục này.</value>
+  </data>
+  <data name="DefinitionStoreVersionCantSave" xml:space="preserve">
+    <value>Phiên bản Asura này không thể lưu mục này.</value>
+  </data>
+  <data name="DefinitionThisStillUsedFrom" xml:space="preserve">
+    <value>{item} vẫn đang được {owner} sử dụng. Hãy gỡ bỏ mục này khỏi “{ownerName}” trước rồi mới xóa.</value>
+  </data>
+  <data name="DefinitionThisStillUsedThere" xml:space="preserve">
+    <value>{item} vẫn đang được {owner} sử dụng. Hãy gỡ bỏ mục này ở đó trước rồi mới xóa.</value>
+  </data>
+  <data name="DeleteChangedMeanwhile" xml:space="preserve">
+    <value>“{name}” đã thay đổi trước khi kịp xóa.</value>
+  </data>
+  <data name="DeleteUndoAlreadyRestoring" xml:space="preserve">
+    <value>Mục đã xóa đang được khôi phục rồi.</value>
+  </data>
+  <data name="DeleteUndoConnectionGone" xml:space="preserve">
+    <value>Kết nối đó không còn tồn tại.</value>
+  </data>
+  <data name="DeleteUndoDeleted" xml:space="preserve">
+    <value>Đã xóa “{name}”.</value>
+  </data>
+  <data name="DeleteUndoIsolateKept" xml:space="preserve">
+    <value>Môi trường cô lập và các gói đã cài đặt của nó vẫn được giữ lại; hãy xóa chúng bằng runtime của nền tảng.</value>
+  </data>
+  <data name="DeleteUndoNothing" xml:space="preserve">
+    <value>Không có thao tác xóa nào để hoàn tác.</value>
+  </data>
+  <data name="DeleteUndoRestoreCanceled" xml:space="preserve">
+    <value>Đã hủy việc khôi phục “{name}”. Hãy thử lại hoặc đóng thông báo hoàn tác này.</value>
+  </data>
+  <data name="DeleteUndoRestoreFailed" xml:space="preserve">
+    <value>Asura không thể khôi phục “{name}”. Hãy thử lại hoặc đóng thông báo hoàn tác này.</value>
+  </data>
+  <data name="DeleteUndoRestored" xml:space="preserve">
+    <value>Đã khôi phục “{name}”.</value>
+  </data>
+  <data name="DeleteUndoRestoring" xml:space="preserve">
+    <value>Đang khôi phục “{name}”…</value>
+  </data>
+  <data name="DeleteUndoTabsKeepRunning" xml:space="preserve">
+    <value>Các tab đang mở của nó vẫn tiếp tục chạy cho đến khi đóng lại.</value>
+  </data>
+  <data name="DeleteUndoWorkspaceGone" xml:space="preserve">
+    <value>Không gian làm việc đó không còn tồn tại.</value>
+  </data>
+  <data name="DeleteWaitForRestore" xml:space="preserve">
+    <value>Hãy đợi mục trước được khôi phục xong trước khi xóa mục khác.</value>
+  </data>
+  <data name="DraggedItemName" xml:space="preserve">
+    <value>Mục đang kéo</value>
+  </data>
+  <data name="EditSessionNotEditable" xml:space="preserve">
+    <value>Không thể chỉnh sửa mục này tại đây.</value>
+  </data>
+  <data name="EditSessionNothingChosen" xml:space="preserve">
+    <value>Hãy chọn một không gian làm việc hoặc màn hình đã lưu để chỉnh sửa.</value>
+  </data>
+  <data name="EditSessionScreenGone" xml:space="preserve">
+    <value>Màn hình đã lưu đó không còn tồn tại.</value>
+  </data>
+  <data name="EditorTitleEditSavedScreen" xml:space="preserve">
+    <value>Chỉnh sửa màn hình đã lưu</value>
+  </data>
+  <data name="EditorTitleLayout" xml:space="preserve">
+    <value>Bố cục</value>
+  </data>
+  <data name="EditorTitleLayoutDesigner" xml:space="preserve">
+    <value>Trình thiết kế bố cục</value>
+  </data>
+  <data name="EditorTitleNewLayout" xml:space="preserve">
+    <value>Bố cục mới</value>
+  </data>
+  <data name="EditorTitleNewWorkspace" xml:space="preserve">
+    <value>Không gian làm việc mới</value>
+  </data>
+  <data name="EditorTitleWorkspace" xml:space="preserve">
+    <value>Không gian làm việc</value>
+  </data>
+  <data name="EditorTitleWorkspaceSettings" xml:space="preserve">
+    <value>Cài đặt không gian làm việc</value>
+  </data>
+  <data name="EncryptionChangeFailed" xml:space="preserve">
+    <value>Asura không thể thay đổi thiết lập mã hóa ứng dụng. Dữ liệu của bạn không bị thay đổi. Hãy thử lại.</value>
+  </data>
+  <data name="EncryptionDecrypting" xml:space="preserve">
+    <value>Đang giải mã cơ sở dữ liệu cấu hình…</value>
+  </data>
+  <data name="EncryptionEncrypting" xml:space="preserve">
+    <value>Đang mã hóa cơ sở dữ liệu cấu hình…</value>
+  </data>
+  <data name="EncryptionKeysKeptIn" xml:space="preserve">
+    <value>Các khóa mã hóa được lưu giữ trong {store}, không bao giờ đặt cạnh dữ liệu.</value>
+  </data>
+  <data name="EncryptionNeedsPin" xml:space="preserve">
+    <value>Hãy nhập mã PIN hiện tại trong mục Bảo vệ khởi động trước: các khóa mới sẽ được niêm phong bằng mã này.</value>
+  </data>
+  <data name="EncryptionUnavailable" xml:space="preserve">
+    <value>Mã hóa ứng dụng không khả dụng trong phiên bản Asura này.</value>
+  </data>
+  <data name="EncryptionVaultKeys" xml:space="preserve">
+    <value>Cụm mật khẩu kho khóa của bạn bảo vệ các khóa mã hóa. Cần bật bảo vệ khởi động và mã hóa cho không gian làm việc này.</value>
+  </data>
+  <data name="ErrorNoticeDismiss" xml:space="preserve">
+    <value>Bỏ qua lỗi</value>
+  </data>
+  <data name="FailureAiProviderEditor" xml:space="preserve">
+    <value>Asura không thể mở hoặc lưu nhà cung cấp AI. Hãy thử lại.</value>
+  </data>
+  <data name="FailureBrowserNavigation" xml:space="preserve">
+    <value>Trình duyệt không thể thực hiện thao tác đó ngay lúc này. Hãy đợi trang tải xong rồi thử lại.</value>
+  </data>
+  <data name="FailureCommand" xml:space="preserve">
+    <value>Asura không thể hoàn tất lệnh đó. Hãy thử lại.</value>
+  </data>
+  <data name="FailureConnectionEditor" xml:space="preserve">
+    <value>Asura không thể hoàn tất chỉnh sửa kết nối. Hãy kiểm tra các thiết lập của kết nối rồi thử lại.</value>
+  </data>
+  <data name="FailureFileGone" xml:space="preserve">
+    <value>Tệp hoặc thư mục không còn tồn tại. Hãy chọn lại.</value>
+  </data>
+  <data name="FailureFileIo" xml:space="preserve">
+    <value>Không thể đọc hoặc ghi tệp. Hãy kiểm tra xem ổ đĩa có khả dụng không rồi thử lại.</value>
+  </data>
+  <data name="FailureFileTransfer" xml:space="preserve">
+    <value>Asura không thể đưa quá trình truyền vào hàng đợi. Hãy kiểm tra đích đến rồi thử lại.</value>
+  </data>
+  <data name="FailureMcpServerEditor" xml:space="preserve">
+    <value>Asura không thể mở hoặc lưu máy chủ MCP. Hãy thử lại.</value>
+  </data>
+  <data name="FailureNoPermission" xml:space="preserve">
+    <value>Asura không có quyền sử dụng tệp đó. Hãy chọn vị trí khác hoặc kiểm tra quyền của tệp.</value>
+  </data>
+  <data name="FailureNotUtf8" xml:space="preserve">
+    <value>Tệp không phải là văn bản UTF-8.</value>
+  </data>
+  <data name="FailurePanelConnection" xml:space="preserve">
+    <value>Asura không thể chuyển bảng sang kết nối đó. Hãy chọn lại kết nối từ menu kết nối của bảng.</value>
+  </data>
+  <data name="FailurePathTooLong" xml:space="preserve">
+    <value>Đường dẫn của tệp quá dài. Hãy chọn vị trí có đường dẫn ngắn hơn.</value>
+  </data>
+  <data name="FailureSavedScreenEditor" xml:space="preserve">
+    <value>Asura không thể mở màn hình. Hãy thử lại.</value>
+  </data>
+  <data name="FailureUnexpected" xml:space="preserve">
+    <value>Đã xảy ra sự cố ngoài ý muốn. Hãy thử lại.</value>
+  </data>
+  <data name="FailureWorkspaceSave" xml:space="preserve">
+    <value>Asura không thể lưu không gian làm việc. Hãy kiểm tra cài đặt của không gian làm việc rồi lưu lại.</value>
+  </data>
+  <data name="HistoryChangeAlreadyRunning" xml:space="preserve">
+    <value>Một thay đổi khác đối với lịch sử phiên đang được thực hiện.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Đã hủy xuất lịch sử phiên.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Không thể xuất lịch sử phiên và một tệp tạm vẫn còn trong thư mục bạn đã chọn. Hãy xóa tệp đó rồi thử lại.</value>
+  </data>
+  <data name="HistoryExportDamaged" xml:space="preserve">
+    <value>Không thể xuất lịch sử phiên vì có bản ghi bị hỏng.</value>
+  </data>
+  <data name="HistoryExportDone" xml:space="preserve">
+    <value>Đã xuất {count, plural, =0 {không có bản ghi lịch sử phiên nào} other {# bản ghi lịch sử phiên}} sang “{file}”.</value>
+  </data>
+  <data name="HistoryExportFailed" xml:space="preserve">
+    <value>Không thể xuất lịch sử phiên. Hãy chọn đích đến khác rồi thử lại.</value>
+  </data>
+  <data name="HistoryExportLocalOnly" xml:space="preserve">
+    <value>Lịch sử phiên phải được xuất ra một đường dẫn hệ thống tệp cục bộ.</value>
+  </data>
+  <data name="HistoryExportNothing" xml:space="preserve">
+    <value>Không có lịch sử phiên nào để xuất.</value>
+  </data>
+  <data name="HistoryExportPreparing" xml:space="preserve">
+    <value>Đang chuẩn bị xuất lịch sử chỉ gồm siêu dữ liệu…</value>
+  </data>
+  <data name="HistoryExportPrivacyNote" xml:space="preserve">
+    <value>Bản xuất lịch sử chỉ chứa tên, thời gian và các chi tiết tương tự. Các lệnh và kết quả trên terminal được loại bỏ.</value>
+  </data>
+  <data name="HistoryExportTooMany" xml:space="preserve">
+    <value>Lịch sử phiên vượt quá giới hạn mà một lần xuất có thể chứa.</value>
+  </data>
+  <data name="HistoryExportUnavailable" xml:space="preserve">
+    <value>Tính năng xuất lịch sử phiên hiện không khả dụng.</value>
+  </data>
+  <data name="HistoryFileCleanupFailed" xml:space="preserve">
+    <value>Quá trình xuất chưa hoàn tất và Asura không thể xóa tệp tạm “{file}”. Hãy xóa tệp khỏi thư mục bạn đã chọn rồi thử lại.</value>
+  </data>
+  <data name="HistoryFileExportCanceled" xml:space="preserve">
+    <value>Quá trình xuất lịch sử phiên đã bị hủy.</value>
+  </data>
+  <data name="HistoryFileSaveFailed" xml:space="preserve">
+    <value>Asura không thể lưu tệp lịch sử. Hãy chọn vị trí khác rồi thử lại.</value>
+  </data>
+  <data name="HistoryInProgress" xml:space="preserve">
+    <value>Đang diễn ra</value>
+  </data>
+  <data name="HistoryOutcomeActive" xml:space="preserve">
+    <value>Đang hoạt động</value>
+  </data>
+  <data name="HistoryOutcomeCanceled" xml:space="preserve">
+    <value>Đã hủy</value>
+  </data>
+  <data name="HistoryOutcomeClosed" xml:space="preserve">
+    <value>Đã đóng</value>
+  </data>
+  <data name="HistoryOutcomeFailed" xml:space="preserve">
+    <value>Thất bại</value>
+  </data>
+  <data name="HistoryOutcomeForceTerminated" xml:space="preserve">
+    <value>Đã buộc dừng</value>
+  </data>
+  <data name="HistoryOutcomeInterrupted" xml:space="preserve">
+    <value>Bị gián đoạn</value>
+  </data>
+  <data name="HistoryPersistenceFailed" xml:space="preserve">
+    <value>Asura không thể hoàn tất việc lưu lịch sử gần đây. Hãy thử lại.</value>
+  </data>
+  <data name="HistoryPersistenceWaitCanceled" xml:space="preserve">
+    <value>Đã hủy việc chờ lưu các phiên gần đây.</value>
+  </data>
+  <data name="HistoryPickerFileType" xml:space="preserve">
+    <value>Lịch sử phiên Asura</value>
+  </data>
+  <data name="HistoryReconcileCanceled" xml:space="preserve">
+    <value>Đã hủy việc đối soát các phiên gần đây bị gián đoạn.</value>
+  </data>
+  <data name="HistoryReopenAvailable" xml:space="preserve">
+    <value>Thao tác mở lại sẽ mở không gian làm việc hoặc màn hình theo trạng thái đã lưu hiện tại. Lịch sử chỉ lưu tên và thời gian, không lưu nội dung hiển thị trên màn hình.</value>
+  </data>
+  <data name="HistoryReopenUnavailable" xml:space="preserve">
+    <value>Không gian làm việc hoặc màn hình nguồn của phiên đó không còn tồn tại hoặc không khả dụng trên máy tính này. Chi tiết của phiên vẫn được giữ lại đây để bạn xem.</value>
+  </data>
+  <data name="HistoryResultCountMatched" xml:space="preserve">
+    <value>{count, number} kết quả khớp</value>
+  </data>
+  <data name="HistoryResultCountRetained" xml:space="preserve">
+    <value>{count, number} được lưu giữ</value>
+  </data>
+  <data name="HistoryRetentionChangedElsewhere" xml:space="preserve">
+    <value>Cài đặt quyền riêng tư lịch sử đã thay đổi ở nơi khác; chính sách hiện tại đã được tải lại.</value>
+  </data>
+  <data name="HistoryRetentionCustom" xml:space="preserve">
+    <value>Tùy chỉnh · {entries, number} / {days} ngày</value>
+  </data>
+  <data name="HistoryRetentionCustomDescription" xml:space="preserve">
+    <value>Lưu giữ tối đa {entries, number} bản ghi trong tối đa {days} ngày.</value>
+  </data>
+  <data name="HistoryRetentionDisabledSummary" xml:space="preserve">
+    <value>Lịch sử phiên đang tắt; các phiên mới mở sẽ không được lưu giữ.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Mở rộng · 500 / 90 ngày</value>
+  </data>
+  <data name="HistoryRetentionExtendedDescription" xml:space="preserve">
+    <value>Lưu giữ tối đa 500 bản ghi trong tối đa 90 ngày.</value>
+  </data>
+  <data name="HistoryRetentionLoading" xml:space="preserve">
+    <value>Đang tải cài đặt quyền riêng tư lịch sử cục bộ…</value>
+  </data>
+  <data name="HistoryRetentionMaximum" xml:space="preserve">
+    <value>Tối đa · 1.000 / 365 ngày</value>
+  </data>
+  <data name="HistoryRetentionMaximumDescription" xml:space="preserve">
+    <value>Lưu giữ tối đa 1.000 bản ghi trong tối đa 365 ngày.</value>
+  </data>
+  <data name="HistoryRetentionOffDescription" xml:space="preserve">
+    <value>Không lưu giữ siêu dữ liệu phiên. Lịch sử hiện có sẽ bị xóa.</value>
+  </data>
+  <data name="HistoryRetentionPrivate" xml:space="preserve">
+    <value>Riêng tư · 20 / 7 ngày</value>
+  </data>
+  <data name="HistoryRetentionPrivateDescription" xml:space="preserve">
+    <value>Lưu giữ tối đa 20 bản ghi trong tối đa 7 ngày.</value>
+  </data>
+  <data name="HistoryRetentionSaveCanceled" xml:space="preserve">
+    <value>Đã hủy việc lưu cài đặt lưu giữ phiên gần đây.</value>
+  </data>
+  <data name="HistoryRetentionSaveFailed" xml:space="preserve">
+    <value>Asura không thể lưu cài đặt quyền riêng tư lịch sử. Hãy thử lại.</value>
+  </data>
+  <data name="HistoryRetentionSaved" xml:space="preserve">
+    <value>Đã lưu cài đặt quyền riêng tư lịch sử.</value>
+  </data>
+  <data name="HistoryRetentionSavedPruned" xml:space="preserve">
+    <value>Đã lưu cài đặt quyền riêng tư lịch sử; đã xóa {count, plural, other {# bản ghi được lưu giữ}}.</value>
+  </data>
+  <data name="HistoryRetentionSettingsUnavailable" xml:space="preserve">
+    <value>Cài đặt lưu giữ phiên gần đây không khả dụng.</value>
+  </data>
+  <data name="HistoryRetentionStandard" xml:space="preserve">
+    <value>Tiêu chuẩn · 100 / 30 ngày</value>
+  </data>
+  <data name="HistoryRetentionStandardDescription" xml:space="preserve">
+    <value>Lưu giữ tối đa 100 bản ghi trong tối đa 30 ngày.</value>
+  </data>
+  <data name="HistoryRetentionSummary" xml:space="preserve">
+    <value>Lưu giữ siêu dữ liệu cục bộ: tối đa {entries, number} bản ghi trong {days} ngày.</value>
+  </data>
+  <data name="HistoryRetentionUnavailable" xml:space="preserve">
+    <value>Cài đặt quyền riêng tư lịch sử không khả dụng ({code}).</value>
+  </data>
+  <data name="HistorySaveListFailed" xml:space="preserve">
+    <value>Asura không thể lưu danh sách các phiên gần đây. {reason}</value>
+  </data>
+  <data name="HistorySearchNoMatch" xml:space="preserve">
+    <value>Không có phiên được lưu giữ nào khớp với “{query}”.</value>
+  </data>
+  <data name="HistorySourceConnection" xml:space="preserve">
+    <value>Kết nối</value>
+  </data>
+  <data name="HistorySourceScreen" xml:space="preserve">
+    <value>Màn hình</value>
+  </data>
+  <data name="HistorySourceWorkspace" xml:space="preserve">
+    <value>Không gian làm việc</value>
+  </data>
+  <data name="HistoryStatusDisabled" xml:space="preserve">
+    <value>Lịch sử phiên đã bị tắt trong cài đặt quyền riêng tư cục bộ.</value>
+  </data>
+  <data name="HistoryStatusEmpty" xml:space="preserve">
+    <value>Các phiên bạn mở sẽ xuất hiện tại đây mà không lưu trữ nội dung hay lệnh terminal.</value>
+  </data>
+  <data name="HistoryStatusListed" xml:space="preserve">
+    <value>Các phiên gần đây chỉ giữ lại tên, thời gian và các chi tiết tương tự. Các lệnh và kết quả trên terminal không được lưu trữ.</value>
+  </data>
+  <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
+    <value>Siêu dữ liệu phiên gần đây tạm thời không khả dụng ({code}).</value>
+  </data>
+  <data name="HistoryUnavailable" xml:space="preserve">
+    <value>Siêu dữ liệu phiên gần đây không khả dụng ({code}).</value>
+  </data>
+  <data name="HostRefusedCanceled" xml:space="preserve">
+    <value>Thao tác đã bị hủy.</value>
+  </data>
+  <data name="HostRefusedChangedMeanwhile" xml:space="preserve">
+    <value>Không gian làm việc đã thay đổi trong khi Asura đang xử lý. Hãy thử lại.</value>
+  </data>
+  <data name="HostRefusedDeadline" xml:space="preserve">
+    <value>Thao tác không hoàn tất kịp thời. Hãy thử lại.</value>
+  </data>
+  <data name="HostRefusedInUse" xml:space="preserve">
+    <value>Một tác vụ khác đang sử dụng phần đó của không gian làm việc. Hãy thử lại sau giây lát.</value>
+  </data>
+  <data name="HostRefusedNoLongerOpen" xml:space="preserve">
+    <value>Một phần của không gian làm việc không còn mở nữa. Hãy kiểm tra những gì đang mở rồi thử lại.</value>
+  </data>
+  <data name="HostRefusedUnsupported" xml:space="preserve">
+    <value>Không gian làm việc không thể thực hiện thay đổi đó.</value>
+  </data>
+  <data name="ImageFitName" xml:space="preserve">
+    <value>Vừa ảnh với vùng xem trước</value>
+  </data>
+  <data name="ImageFitTooltip" xml:space="preserve">
+    <value>Vừa với vùng xem trước</value>
+  </data>
+  <data name="ImageRotateLeft" xml:space="preserve">
+    <value>Xoay trái</value>
+  </data>
+  <data name="ImageRotateRight" xml:space="preserve">
+    <value>Xoay phải</value>
+  </data>
+  <data name="ImageZoomIn" xml:space="preserve">
+    <value>Phóng to</value>
+  </data>
+  <data name="ImageZoomOut" xml:space="preserve">
+    <value>Thu nhỏ</value>
+  </data>
+  <data name="KeySequenceSendFailed" xml:space="preserve">
+    <value>Asura không thể gửi phím tắt đó tới bảng. Hãy thử lại.</value>
+  </data>
+  <data name="KeySequenceStatusName" xml:space="preserve">
+    <value>Trạng thái chuỗi phím ứng dụng</value>
+  </data>
+  <data name="KeySequenceUnbound" xml:space="preserve">
+    <value>Phím đó chưa được gán sau phím tiền tố ứng dụng.</value>
+  </data>
+  <data name="KeySequenceWaiting" xml:space="preserve">
+    <value>{prefix} — đang chờ lệnh · {profile}</value>
+  </data>
+  <data name="KindBadgeLocal" xml:space="preserve">
+    <value>Cục bộ</value>
+  </data>
+  <data name="KindBadgeNewPanel" xml:space="preserve">
+    <value>Bảng mới</value>
+  </data>
+  <data name="KubernetesDiscardMessage" xml:space="preserve">
+    <value>{count, plural, other {Các chỉnh sửa manifest chưa lưu trong # bảng Kubernetes sẽ bị mất.}}</value>
+  </data>
+  <data name="KubernetesDiscardTitle" xml:space="preserve">
+    <value>Hủy các chỉnh sửa manifest Kubernetes?</value>
+  </data>
+  <data name="LauncherAddConnection" xml:space="preserve">
+    <value>Thêm kết nối…</value>
+  </data>
+  <data name="LauncherCloseName" xml:space="preserve">
+    <value>Đóng trình khởi chạy thẻ mới hoặc phiên</value>
+  </data>
+  <data name="LauncherCloseTooltip" xml:space="preserve">
+    <value>Đóng trình khởi chạy</value>
+  </data>
+  <data name="LauncherDefaultTerminal" xml:space="preserve">
+    <value>Terminal mặc định</value>
+  </data>
+  <data name="LauncherGettingStartedName" xml:space="preserve">
+    <value>Bắt đầu</value>
+  </data>
+  <data name="LauncherGettingStartedStatusName" xml:space="preserve">
+    <value>Trạng thái bắt đầu</value>
+  </data>
+  <data name="LauncherHistoryFilterHelp" xml:space="preserve">
+    <value>Khớp với tiêu đề, nguồn, loại, kết quả hoặc ID phiên.</value>
+  </data>
+  <data name="LauncherHistoryFilterName" xml:space="preserve">
+    <value>Lọc lịch sử phiên</value>
+  </data>
+  <data name="LauncherHistoryFilterTooltip" xml:space="preserve">
+    <value>Lọc theo tiêu đề, nguồn, loại, kết quả hoặc ID phiên</value>
+  </data>
+  <data name="LauncherHistoryFilterWatermark" xml:space="preserve">
+    <value>Lọc lịch sử</value>
+  </data>
+  <data name="LauncherLayoutDesigner" xml:space="preserve">
+    <value>Trình thiết kế bố cục…</value>
+  </data>
+  <data name="LauncherManageConnections" xml:space="preserve">
+    <value>Quản lý kết nối…</value>
+  </data>
+  <data name="LauncherNoHistoryResults" xml:space="preserve">
+    <value>Không có kết quả lịch sử</value>
+  </data>
+  <data name="LauncherNoSavedWorkspaces" xml:space="preserve">
+    <value>Chưa có không gian làm việc nào được lưu.</value>
+  </data>
+  <data name="LauncherOpenSavedScreenName" xml:space="preserve">
+    <value>Mở màn hình đã lưu {name} trong một thẻ</value>
+  </data>
+  <data name="LauncherReopenSessionName" xml:space="preserve">
+    <value>Mở lại phiên {title}</value>
+  </data>
+  <data name="LauncherSavedConnectionsHeading" xml:space="preserve">
+    <value>Kết nối đã lưu</value>
+  </data>
+  <data name="LauncherSavedScreensHeading" xml:space="preserve">
+    <value>Màn hình đã lưu</value>
+  </data>
+  <data name="LauncherSavedWorkspacesName" xml:space="preserve">
+    <value>Không gian làm việc đã lưu</value>
+  </data>
+  <data name="LauncherSearchName" xml:space="preserve">
+    <value>Tìm kiếm lệnh, kết nối, màn hình, không gian làm việc và lịch sử phiên</value>
+  </data>
+  <data name="LauncherSearchPrompt" xml:space="preserve">
+    <value>Tìm kiếm…</value>
+  </data>
+  <data name="LauncherSecurePasswordStorage" xml:space="preserve">
+    <value>Lưu trữ mật khẩu an toàn</value>
+  </data>
+  <data name="LauncherSetupCheckFailed" xml:space="preserve">
+    <value>Kiểm tra thiết lập thất bại</value>
+  </data>
+  <data name="LauncherStartSomethingNew" xml:space="preserve">
+    <value>Bắt đầu mới</value>
+  </data>
+  <data name="LauncherWorkspacesHeading" xml:space="preserve">
+    <value>Không gian làm việc</value>
+  </data>
+  <data name="LockBiometricReason" xml:space="preserve">
+    <value>mở khóa Asura</value>
+  </data>
+  <data name="LockEnrollAction" xml:space="preserve">
+    <value>Tạo kho bảo mật được mã hóa</value>
+  </data>
+  <data name="LockEnrollHeading" xml:space="preserve">
+    <value>Bảo vệ kho bảo mật cục bộ của bạn</value>
+  </data>
+  <data name="LockEnrollPrompt" xml:space="preserve">
+    <value>Asura không thể kết nối tới {store}. Hãy chọn một cụm mật khẩu dài tối thiểu {length, number} ký tự để mã hóa thông tin xác thực của không gian làm việc này. Nếu bạn làm mất, chúng sẽ không thể khôi phục được.</value>
+  </data>
+  <data name="LockHeading" xml:space="preserve">
+    <value>Asura đang bị khóa</value>
+  </data>
+  <data name="LockPassphraseLabel" xml:space="preserve">
+    <value>Cụm mật khẩu kho bảo mật</value>
+  </data>
+  <data name="LockPassphraseMismatch" xml:space="preserve">
+    <value>Các cụm mật khẩu không khớp.</value>
+  </data>
+  <data name="LockPassphrasePrompt" xml:space="preserve">
+    <value>Nhập cụm mật khẩu của bạn để mở khóa kho bảo mật cục bộ.</value>
+  </data>
+  <data name="LockPinLabel" xml:space="preserve">
+    <value>Mã PIN mở khóa</value>
+  </data>
+  <data name="LockPinMismatch" xml:space="preserve">
+    <value>Hai mã PIN đã nhập không khớp.</value>
+  </data>
+  <data name="LockPinPrompt" xml:space="preserve">
+    <value>Nhập mã PIN của bạn để tiếp tục.</value>
+  </data>
+  <data name="LockPinRefused" xml:space="preserve">
+    <value>Mã PIN đó không được chấp nhận.</value>
+  </data>
+  <data name="LockRepeatPassphraseName" xml:space="preserve">
+    <value>Nhập lại cụm mật khẩu kho bảo mật</value>
+  </data>
+  <data name="LockRepeatPassphraseWatermark" xml:space="preserve">
+    <value>Nhập lại cụm mật khẩu</value>
+  </data>
+  <data name="LockRetryWait" xml:space="preserve">
+    <value>Đợi {seconds, number} giây trước lần thử tiếp theo.</value>
+  </data>
+  <data name="LockTimeoutFifteenMinutes" xml:space="preserve">
+    <value>Sau 15 phút</value>
+  </data>
+  <data name="LockTimeoutFiveMinutes" xml:space="preserve">
+    <value>Sau 5 phút</value>
+  </data>
+  <data name="LockTimeoutNever" xml:space="preserve">
+    <value>Không bao giờ</value>
+  </data>
+  <data name="LockTimeoutOneHour" xml:space="preserve">
+    <value>Sau 1 giờ</value>
+  </data>
+  <data name="LockTimeoutOneMinute" xml:space="preserve">
+    <value>Sau 1 phút</value>
+  </data>
+  <data name="LockUnlockAction" xml:space="preserve">
+    <value>Mở khóa</value>
+  </data>
+  <data name="LockUnlockBiometricsName" xml:space="preserve">
+    <value>Mở khóa bằng sinh trắc học</value>
+  </data>
+  <data name="LockUnlockName" xml:space="preserve">
+    <value>Mở khóa Asura</value>
+  </data>
+  <data name="LockUnlockWith" xml:space="preserve">
+    <value>Mở khóa bằng {method}</value>
+  </data>
+  <data name="LockVaultFileFailed" xml:space="preserve">
+    <value>Asura không thể mở hoặc lưu kho bảo mật. Hãy kiểm tra các tệp hồ sơ rồi thử lại.</value>
+  </data>
+  <data name="LockedDiscardMessage" xml:space="preserve">
+    <value>Các thay đổi chưa lưu sẽ bị mất.</value>
+  </data>
+  <data name="LockedDiscardTitle" xml:space="preserve">
+    <value>Hủy các thay đổi chưa lưu?</value>
+  </data>
+  <data name="LockedErrorHidden" xml:space="preserve">
+    <value>Mở khóa Asura để xem lý do.</value>
+  </data>
+  <data name="MainAgentChooseModels" xml:space="preserve">
+    <value>Hãy chọn các mô hình mà tác nhân sử dụng trong Cài đặt AI rồi gửi lại.</value>
+  </data>
+  <data name="MainAgentFinishedBody" xml:space="preserve">
+    <value>Tác nhân trong “{workspace}” đã chạy xong và sẵn sàng để bạn xem lại.</value>
+  </data>
+  <data name="MainAgentFinishedTitle" xml:space="preserve">
+    <value>Tác nhân đã hoàn tất</value>
+  </data>
+  <data name="MainAgentMixedPolicies" xml:space="preserve">
+    <value>Một số thẻ ở đây tuân theo chính sách tác nhân riêng của màn hình đã lưu và một số khác tuân theo Cài đặt AI, nên tác nhân không thể làm việc trên tất cả cùng lúc. Hãy đóng các thẻ không cần đến hoặc đặt cùng một chính sách tác nhân cho các màn hình đã lưu đó.</value>
+  </data>
+  <data name="MainAgentNoTabs" xml:space="preserve">
+    <value>Không có thẻ nào đang mở để tác nhân làm việc. Hãy mở một thẻ rồi gửi lại.</value>
+  </data>
+  <data name="MainAgentPanelPinTip" xml:space="preserve">
+    <value>Ghim vào bố cục không gian làm việc</value>
+  </data>
+  <data name="MainAgentPanelUnpinTip" xml:space="preserve">
+    <value>Bỏ ghim — thả nổi trên không gian làm việc</value>
+  </data>
+  <data name="MainAgentPanelsClosed" xml:space="preserve">
+    <value>Một số bảng mà tác nhân được chỉ định làm việc đã bị đóng. Hãy chọn nơi tác nhân sẽ làm việc rồi gửi lại.</value>
+  </data>
+  <data name="MainAgentPoliciesConflict" xml:space="preserve">
+    <value>Chính sách tác nhân của các màn hình đã lưu đang mở tại đây không thể kết hợp với nhau. Hãy đóng các thẻ bạn không cần tác nhân hoặc chỉnh sửa chính sách tác nhân của các màn hình đã lưu đó.</value>
+  </data>
+  <data name="MainAgentPolicyModelsDiffer" xml:space="preserve">
+    <value>Các thẻ ở đây đến từ những màn hình đã lưu có chính sách tác nhân dùng nhà cung cấp hoặc mô hình AI khác nhau. Hãy đóng các thẻ bạn không cần tác nhân hoặc chọn cùng nhà cung cấp và mô hình cho các màn hình đã lưu đó.</value>
+  </data>
+  <data name="MainAgentRunFailedBody" xml:space="preserve">
+    <value>Tác nhân trong “{workspace}” đã dừng do gặp lỗi. Hãy mở bảng tác nhân để xem sự cố.</value>
+  </data>
+  <data name="MainAgentRunFailedTitle" xml:space="preserve">
+    <value>Lượt chạy tác nhân thất bại</value>
+  </data>
+  <data name="MainAgentRunning" xml:space="preserve">
+    <value>Đang chạy</value>
+  </data>
+  <data name="MainAgentScreenAllowBeforeSending" xml:space="preserve">
+    <value>Hãy mở màn hình đã lưu trong một thẻ, kiểm tra và cho phép tác nhân sử dụng trước khi gửi.</value>
+  </data>
+  <data name="MainAgentScreenAllowed" xml:space="preserve">
+    <value>Tác nhân có thể sử dụng “{tab}” cùng {panels} của thẻ đó. Các thay đổi sau này đối với màn hình đã lưu không làm thay đổi thẻ mà tác nhân sử dụng.</value>
+  </data>
+  <data name="MainAgentScreenChanged" xml:space="preserve">
+    <value>Màn hình đã lưu đã thay đổi hoặc bị xóa. Hãy chọn lại rồi kiểm tra.</value>
+  </data>
+  <data name="MainAgentScreenChangedBeforeOpening" xml:space="preserve">
+    <value>Màn hình đã lưu đã thay đổi hoặc bị xóa. Hãy chọn lại trước khi mở trong một thẻ.</value>
+  </data>
+  <data name="MainAgentScreenMismatch" xml:space="preserve">
+    <value>Thẻ mới không còn khớp với màn hình đã lưu nữa, nên tác nhân không có quyền truy cập. Hãy chọn lại màn hình đã lưu.</value>
+  </data>
+  <data name="MainAgentScreenNoAccess" xml:space="preserve">
+    <value>Việc chọn một màn hình đã lưu chưa cấp quyền truy cập cho tác nhân. Hãy mở màn hình trong một thẻ, kiểm tra thẻ đó rồi cho phép tác nhân sử dụng.</value>
+  </data>
+  <data name="MainAgentScreenOpenCanceled" xml:space="preserve">
+    <value>Đã hủy mở màn hình đã lưu. Tác nhân không có quyền truy cập.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailed" xml:space="preserve">
+    <value>Asura không thể mở màn hình đã lưu trong một thẻ, nên tác nhân không có quyền truy cập. Hãy thử lại.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailedWithReason" xml:space="preserve">
+    <value>Asura không thể mở màn hình đã lưu trong một thẻ, nên tác nhân không có quyền truy cập. {reason}</value>
+  </data>
+  <data name="MainAgentScreenOpenFirst" xml:space="preserve">
+    <value>Hãy mở màn hình đã lưu trong một thẻ trước khi cho phép tác nhân sử dụng.</value>
+  </data>
+  <data name="MainAgentScreenOpened" xml:space="preserve">
+    <value>Đã mở “{tab}” với {panels}. Hãy kiểm tra thẻ rồi cho phép tác nhân sử dụng.</value>
+  </data>
+  <data name="MainAgentScreenOpening" xml:space="preserve">
+    <value>Đang mở “{screen}” trong một thẻ mới. Tác nhân chưa có quyền truy cập.</value>
+  </data>
+  <data name="MainAgentScreenSelected" xml:space="preserve">
+    <value>Đã chọn “{screen}”. Tác nhân chưa có quyền truy cập. Hãy mở trong một thẻ, kiểm tra thẻ đó rồi cho phép tác nhân sử dụng.</value>
+  </data>
+  <data name="MainAgentScreenTabClosed" xml:space="preserve">
+    <value>Thẻ mà tác nhân được phép sử dụng không còn mở nữa. Hãy mở lại màn hình đã lưu và kiểm tra.</value>
+  </data>
+  <data name="MainAgentScreenTabNotVisible" xml:space="preserve">
+    <value>Thẻ bạn đã kiểm tra không còn là thẻ đang hiển thị nữa. Hãy quay lại thẻ đó hoặc mở lại màn hình đã lưu.</value>
+  </data>
+  <data name="MainAgentScreenUnavailable" xml:space="preserve">
+    <value>Màn hình đã lưu đó không còn khả dụng nữa. Hãy chọn màn hình khác.</value>
+  </data>
+  <data name="MainAgentTabClosed" xml:space="preserve">
+    <value>Thẻ mà tác nhân được chỉ định làm việc đã đóng. Hãy chọn nơi tác nhân sẽ làm việc rồi gửi lại.</value>
+  </data>
+  <data name="MainAgentWaitingForAnswer" xml:space="preserve">
+    <value>Đang chờ câu trả lời của bạn</value>
+  </data>
+  <data name="MainAgentWaitingForApproval" xml:space="preserve">
+    <value>Đang chờ phê duyệt</value>
+  </data>
+  <data name="MainAgentWaitingForPermission" xml:space="preserve">
+    <value>Đang chờ quyền hệ thống</value>
+  </data>
+  <data name="MainAgentWorkingInPanel" xml:space="preserve">
+    <value>Tác nhân AI đang làm việc trong bảng này</value>
+  </data>
+  <data name="MainAppearanceAppPreviewActive" xml:space="preserve">
+    <value>Đang bật xem trước giao diện ứng dụng.</value>
+  </data>
+  <data name="MainAppearanceAppRestored" xml:space="preserve">
+    <value>Đã khôi phục giao diện ứng dụng đã lưu.</value>
+  </data>
+  <data name="MainAppearanceAppSaved" xml:space="preserve">
+    <value>Đã lưu giao diện ứng dụng.</value>
+  </data>
+  <data name="MainAppearanceAppSavedAutomatically" xml:space="preserve">
+    <value>Giao diện ứng dụng đã được tự động lưu.</value>
+  </data>
+  <data name="MainAppearancePreviewIntro" xml:space="preserve">
+    <value>Xem trước các thay đổi, sau đó áp dụng hoặc hủy từng mục riêng biệt.</value>
+  </data>
+  <data name="MainAppearanceSavesAutomatically" xml:space="preserve">
+    <value>Giao diện được tự động lưu.</value>
+  </data>
+  <data name="MainAppearanceTerminalPreviewActive" xml:space="preserve">
+    <value>Đang bật xem trước giao diện terminal.</value>
+  </data>
+  <data name="MainAppearanceTerminalRestored" xml:space="preserve">
+    <value>Đã khôi phục giao diện terminal đã lưu.</value>
+  </data>
+  <data name="MainBrowserConnectionNotInCatalog" xml:space="preserve">
+    <value>Kết nối trình duyệt không còn trong danh mục nữa. Hãy sửa màn hình đã lưu bằng một kết nối cục bộ hoặc SSH.</value>
+  </data>
+  <data name="MainBrowserEngineMissing" xml:space="preserve">
+    <value>Bản dựng Asura này không bao gồm engine trình duyệt. Hãy cài đặt bản dựng đầy đủ để thêm các bảng trình duyệt.</value>
+  </data>
+  <data name="MainBrowserLinkFailed" xml:space="preserve">
+    <value>Trình duyệt không thể mở liên kết. Hãy thử mở lại.</value>
+  </data>
+  <data name="MainBrowserNeedsLocalOrSsh" xml:space="preserve">
+    <value>Trình duyệt chỉ có thể sử dụng kết nối cục bộ hoặc SSH.</value>
+  </data>
+  <data name="MainBrowserNeedsTab" xml:space="preserve">
+    <value>Hãy mở một thẻ trước, sau đó thêm bảng trình duyệt vào thẻ đó.</value>
+  </data>
+  <data name="MainBrowserRouteGone" xml:space="preserve">
+    <value>Tuyến trình duyệt mà trang này sử dụng không còn khả dụng.</value>
+  </data>
+  <data name="MainBrowserRouteNotLocalOrSsh" xml:space="preserve">
+    <value>Tuyến trình duyệt này không phải là kết nối cục bộ hoặc SSH.</value>
+  </data>
+  <data name="MainBrowserStartFailedReopen" xml:space="preserve">
+    <value>Trình duyệt không thể khởi động. Hãy đóng bảng và mở lại.</value>
+  </data>
+  <data name="MainBrowserStartFailedRestart" xml:space="preserve">
+    <value>Trình duyệt không thể khởi động. Hãy khởi động lại Asura rồi thử lại.</value>
+  </data>
+  <data name="MainBrowserTitle" xml:space="preserve">
+    <value>Trình duyệt</value>
+  </data>
+  <data name="MainBrowserUnavailable" xml:space="preserve">
+    <value>Trình duyệt nhúng không khả dụng trong bản dựng này.</value>
+  </data>
+  <data name="MainBuildLacksDatabase" xml:space="preserve">
+    <value>Bản dựng Asura này không bao gồm các trình điều khiển cơ sở dữ liệu.</value>
+  </data>
+  <data name="MainBuildLacksDocker" xml:space="preserve">
+    <value>Bản dựng Asura này không bao gồm hỗ trợ Docker.</value>
+  </data>
+  <data name="MainBuildLacksGit" xml:space="preserve">
+    <value>Bản dựng Asura này không bao gồm hỗ trợ Git.</value>
+  </data>
+  <data name="MainChooseDatabaseConnection" xml:space="preserve">
+    <value>Hãy chọn một kết nối cơ sở dữ liệu từ bộ chọn của bảng.</value>
+  </data>
+  <data name="MainChooseIsolatedWorkspace" xml:space="preserve">
+    <value>Hãy chọn một không gian làm việc cô lập đã lưu để tạo lại môi trường của nó.</value>
+  </data>
+  <data name="MainCloseEditorBeforeSavedTab" xml:space="preserve">
+    <value>Hãy đóng trình chỉnh sửa hiện tại trước khi thêm thẻ đã lưu.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeChangingTabs" xml:space="preserve">
+    <value>Hãy đóng lớp phủ hiện tại trước khi chuyển thẻ.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeCreatingTab" xml:space="preserve">
+    <value>Hãy đóng lớp phủ hiện tại trước khi tạo thẻ.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeTerminalTab" xml:space="preserve">
+    <value>Hãy đóng lớp phủ hiện tại trước khi tạo thẻ terminal.</value>
+  </data>
+  <data name="MainCommandNotAvailableHere" xml:space="preserve">
+    <value>Không khả dụng tại đây</value>
+  </data>
+  <data name="MainCommandPaletteAction" xml:space="preserve">
+    <value>{shortcut}  Tìm kiếm</value>
+  </data>
+  <data name="MainCommandPaletteSettingsAction" xml:space="preserve">
+    <value>{shortcut}  Tìm kiếm &amp; lệnh</value>
+  </data>
+  <data name="MainConfiguredRoot" xml:space="preserve">
+    <value>Thư mục gốc đã cấu hình</value>
+  </data>
+  <data name="MainConnectionCannotOpenPanel" xml:space="preserve">
+    <value>“{connection}” không thể mở {panel}. Hãy chọn kết nối khác.</value>
+  </data>
+  <data name="MainConnectionCantOpenFiles" xml:space="preserve">
+    <value>Kết nối đó không thể mở bảng Tệp. Hãy chọn một kết nối tệp từ bộ chọn của bảng.</value>
+  </data>
+  <data name="MainConnectionMissing" xml:space="preserve">
+    <value>Kết nối đó không còn tồn tại.</value>
+  </data>
+  <data name="MainConnectionStillStarting" xml:space="preserve">
+    <value>Kết nối vẫn đang khởi động.</value>
+  </data>
+  <data name="MainConnectionUnavailableOnPlatform" xml:space="preserve">
+    <value>Kết nối đó không khả dụng trên nền tảng này.</value>
+  </data>
+  <data name="MainDatabaseConnectionMissing" xml:space="preserve">
+    <value>Kết nối cơ sở dữ liệu đó không còn tồn tại.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailable" xml:space="preserve">
+    <value>Các trình điều khiển cơ sở dữ liệu không khả dụng trong bản dựng này.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailableStatus" xml:space="preserve">
+    <value>Trình điều khiển cơ sở dữ liệu không khả dụng trong bản dựng này</value>
+  </data>
+  <data name="MainDatabasePanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Bảng cơ sở dữ liệu đã thay đổi trước khi có thể chuyển kết nối.</value>
+  </data>
+  <data name="MainDatabasePanelClosed" xml:space="preserve">
+    <value>Bảng cơ sở dữ liệu đó không còn mở nữa.</value>
+  </data>
+  <data name="MainDatabaseTitle" xml:space="preserve">
+    <value>Cơ sở dữ liệu</value>
+  </data>
+  <data name="MainDefaultLocalShell" xml:space="preserve">
+    <value>Shell cục bộ mặc định</value>
+  </data>
+  <data name="MainDefinitionBundleIntro" xml:space="preserve">
+    <value>Bản xuất bao gồm các cài đặt đã lưu nhưng không bao gồm thông tin xác thực hay nội dung terminal.</value>
+  </data>
+  <data name="MainDockerContainerDetail" xml:space="preserve">
+    <value>Container {container}</value>
+  </data>
+  <data name="MainDockerNeedsLocalOrSsh" xml:space="preserve">
+    <value>Bảng Docker chỉ có thể sử dụng kết nối cục bộ hoặc SSH.</value>
+  </data>
+  <data name="MainDockerPanelClosed" xml:space="preserve">
+    <value>Bảng Docker đó không còn mở nữa.</value>
+  </data>
+  <data name="MainDockerPanelConnectionUnavailable" xml:space="preserve">
+    <value>Kết nối của bảng Docker không còn khả dụng.</value>
+  </data>
+  <data name="MainDockerPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Các bảng Docker chỉ có thể sử dụng kết nối cục bộ hoặc SSH.</value>
+  </data>
+  <data name="MainDockerUnavailable" xml:space="preserve">
+    <value>Hỗ trợ Docker không khả dụng trong bản dựng này.</value>
+  </data>
+  <data name="MainEnvironmentRecreateCanceled" xml:space="preserve">
+    <value>Đã hủy việc tạo lại môi trường không gian làm việc.</value>
+  </data>
+  <data name="MainEnvironmentRecreateFailed" xml:space="preserve">
+    <value>Asura không thể thiết lập lại không gian làm việc. Hãy đóng không gian làm việc và mở lại.</value>
+  </data>
+  <data name="MainFileConnectionMissing" xml:space="preserve">
+    <value>Kết nối tệp đó không còn tồn tại.</value>
+  </data>
+  <data name="MainFileConnectionNotReady" xml:space="preserve">
+    <value>Kết nối tệp đó chưa sẵn sàng.</value>
+  </data>
+  <data name="MainFileConnectionsUnavailable" xml:space="preserve">
+    <value>Kết nối tệp không khả dụng trong bản dựng này</value>
+  </data>
+  <data name="MainFilesNeedWorkspaceOrConnection" xml:space="preserve">
+    <value>Hãy mở một không gian làm việc hoặc lưu một kết nối trước.</value>
+  </data>
+  <data name="MainFilesPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Bảng Tệp đã thay đổi trước khi có thể chuyển kết nối.</value>
+  </data>
+  <data name="MainFilesPanelClosed" xml:space="preserve">
+    <value>Bảng Tệp đó không còn mở nữa.</value>
+  </data>
+  <data name="MainFilesPanelNoSession" xml:space="preserve">
+    <value>Bảng Tệp này không có phiên đang chạy nào để đóng.</value>
+  </data>
+  <data name="MainGitHostConnectionMissing" xml:space="preserve">
+    <value>Kết nối đã lưu mà kết nối Git này sử dụng không còn tồn tại. Hãy chỉnh sửa kết nối Git và chọn lại kết nối SSH của nó.</value>
+  </data>
+  <data name="MainGitNeedsLocalOrSsh" xml:space="preserve">
+    <value>Bảng Git chỉ có thể sử dụng kết nối cục bộ hoặc SSH.</value>
+  </data>
+  <data name="MainGitPanelConnectionUnavailable" xml:space="preserve">
+    <value>Kết nối của bảng Git không còn khả dụng.</value>
+  </data>
+  <data name="MainGitPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Các bảng Git chỉ có thể sử dụng kết nối cục bộ hoặc SSH.</value>
+  </data>
+  <data name="MainGitUnavailable" xml:space="preserve">
+    <value>Hỗ trợ Git không khả dụng trong bản dựng này.</value>
+  </data>
+  <data name="MainInvalidStartupLocation" xml:space="preserve">
+    <value>Bảng này có vị trí khởi động không hợp lệ. Hãy sửa màn hình đã lưu bằng một vị trí được nhà cung cấp tệp của nó hỗ trợ.</value>
+  </data>
+  <data name="MainInvalidStartupUrl" xml:space="preserve">
+    <value>Bảng này có URL khởi động không hợp lệ. Hãy sửa màn hình đã lưu bằng một địa chỉ HTTP hoặc HTTPS đầy đủ.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpen" xml:space="preserve">
+    <value>Chế độ cô lập không gian làm việc đã thay đổi trong khi không gian làm việc này đang mở. Hãy đóng và mở lại để áp dụng cài đặt cô lập mới.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpening" xml:space="preserve">
+    <value>Chế độ cô lập không gian làm việc hoặc các điểm gắn kết từ máy gốc đã thay đổi trong khi đang mở không gian làm việc. Hãy mở lại để sử dụng cấu hình đã lưu.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRecovering" xml:space="preserve">
+    <value>Chế độ cô lập không gian làm việc hoặc các điểm gắn kết từ máy gốc đã thay đổi trong khi đang chuẩn bị khôi phục. Hãy hủy bản chụp khôi phục hoặc khôi phục lại bằng cấu hình đã lưu.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRestoring" xml:space="preserve">
+    <value>Chế độ cô lập không gian làm việc hoặc các điểm gắn kết từ máy gốc đã thay đổi trong khi đang khôi phục không gian làm việc. Hãy khôi phục lại để sử dụng cấu hình đã lưu.</value>
+  </data>
+  <data name="MainIsolationRestartFailed" xml:space="preserve">
+    <value>Asura không thể khởi động lại không gian làm việc để áp dụng cài đặt cô lập mới. Hãy đóng không gian làm việc và mở lại.</value>
+  </data>
+  <data name="MainIsolationServicesUnavailable" xml:space="preserve">
+    <value>Dịch vụ cô lập không gian làm việc không khả dụng trong bản dựng ứng dụng này. Không có tiến trình nào được khởi chạy trên máy gốc.</value>
+  </data>
+  <data name="MainIsolationUnavailableOnHost" xml:space="preserve">
+    <value>Tính năng cô lập không gian làm việc không khả dụng trên máy này.</value>
+  </data>
+  <data name="MainLauncherShortcutSummary" xml:space="preserve">
+    <value>{workspaces} không gian làm việc   {settings} cài đặt   {search} tìm kiếm</value>
+  </data>
+  <data name="MainLayoutSaveFailed" xml:space="preserve">
+    <value>Asura không thể lưu bố cục không gian làm việc. Hãy thử lại.</value>
+  </data>
+  <data name="MainLocalConnectionMissing" xml:space="preserve">
+    <value>Kết nối cục bộ không còn tồn tại.</value>
+  </data>
+  <data name="MainLocalSystemWorkspaceName" xml:space="preserve">
+    <value>Hệ thống cục bộ</value>
+  </data>
+  <data name="MainMcpAddMissingCredentials" xml:space="preserve">
+    <value>{count, plural, other {Thêm # thông tin xác thực còn thiếu.}}</value>
+  </data>
+  <data name="MainMcpChangedBeforeTest" xml:space="preserve">
+    <value>Máy chủ MCP đã thay đổi trước khi có thể bắt đầu kiểm tra.</value>
+  </data>
+  <data name="MainMcpChooseTool" xml:space="preserve">
+    <value>Hãy chọn ít nhất một công cụ trước khi bật máy chủ này.</value>
+  </data>
+  <data name="MainMcpCleanupUncertain" xml:space="preserve">
+    <value>Dọn dẹp chưa chắc chắn</value>
+  </data>
+  <data name="MainMcpCleanupUncertainDetail" xml:space="preserve">
+    <value>Một tiến trình MCP trước đó có thể vẫn đang chạy. Hãy khởi động lại Asura trước khi thử lại.</value>
+  </data>
+  <data name="MainMcpCredentialMissing" xml:space="preserve">
+    <value>Thiếu thông tin xác thực</value>
+  </data>
+  <data name="MainMcpDegraded" xml:space="preserve">
+    <value>Suy giảm</value>
+  </data>
+  <data name="MainMcpEnabledForRuns" xml:space="preserve">
+    <value>Đã bật cho các lượt chạy mới</value>
+  </data>
+  <data name="MainMcpFailed" xml:space="preserve">
+    <value>Thất bại</value>
+  </data>
+  <data name="MainMcpHealthy" xml:space="preserve">
+    <value>Hoạt động tốt</value>
+  </data>
+  <data name="MainMcpLastTestPassed" xml:space="preserve">
+    <value>Lần kiểm tra cuối đạt</value>
+  </data>
+  <data name="MainMcpNoTools" xml:space="preserve">
+    <value>Chưa bật công cụ nào</value>
+  </data>
+  <data name="MainMcpReady" xml:space="preserve">
+    <value>Sẵn sàng.</value>
+  </data>
+  <data name="MainMcpReviewSettings" xml:space="preserve">
+    <value>Hãy xem lại cài đặt của máy chủ này trước khi kiểm tra hoặc bật lên.</value>
+  </data>
+  <data name="MainMcpStarting" xml:space="preserve">
+    <value>Đang khởi động</value>
+  </data>
+  <data name="MainMcpStopped" xml:space="preserve">
+    <value>Đã dừng</value>
+  </data>
+  <data name="MainMcpTestCanceled" xml:space="preserve">
+    <value>Đã hủy kiểm tra máy chủ MCP.</value>
+  </data>
+  <data name="MainMcpTestFailed" xml:space="preserve">
+    <value>Asura không thể hoàn tất việc kiểm tra máy chủ MCP. Hãy thử lại.</value>
+  </data>
+  <data name="MainMcpTestMismatch" xml:space="preserve">
+    <value>Kết quả kiểm tra không khớp với cài đặt máy chủ đã lưu.</value>
+  </data>
+  <data name="MainMcpTestOnly" xml:space="preserve">
+    <value>Bạn có thể kiểm tra máy chủ này, nhưng tác nhân không thể sử dụng nó.</value>
+  </data>
+  <data name="MainMcpTestPassedDetail" xml:space="preserve">
+    <value>Đã kiểm tra vào {completed}. Tìm thấy {discovered}; {enabled}</value>
+  </data>
+  <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
+    <value>Đã kiểm tra vào {completed}. Tìm thấy {discovered}; {enabled} Không có công cụ nào được bật cho các lượt chạy của tác nhân.</value>
+  </data>
+  <data name="MainMcpTestUnavailable" xml:space="preserve">
+    <value>Kiểm tra không khả dụng</value>
+  </data>
+  <data name="MainMcpTesting" xml:space="preserve">
+    <value>Đang kiểm tra</value>
+  </data>
+  <data name="MainMcpTestingDetail" xml:space="preserve">
+    <value>Đang kiểm tra kết nối và tải các công cụ…</value>
+  </data>
+  <data name="MainMcpTrustedDisabled" xml:space="preserve">
+    <value>Đáng tin cậy · đã tắt cho các lượt chạy</value>
+  </data>
+  <data name="MainMcpUntrusted" xml:space="preserve">
+    <value>Chưa tin cậy</value>
+  </data>
+  <data name="MainMonitoredConnectionNotInCatalog" xml:space="preserve">
+    <value>Kết nối mà bảng này giám sát không còn trong danh mục nữa. Hãy sửa màn hình đã lưu bằng một kết nối vẫn còn tồn tại, hoặc xóa kết nối đó khỏi bảng để giám sát máy cục bộ.</value>
+  </data>
+  <data name="MainNewWorkspace" xml:space="preserve">
+    <value>Không gian làm việc mới</value>
+  </data>
+  <data name="MainOpenDocker" xml:space="preserve">
+    <value>Mở Docker</value>
+  </data>
+  <data name="MainOpenFiles" xml:space="preserve">
+    <value>Mở Tệp</value>
+  </data>
+  <data name="MainOpenGit" xml:space="preserve">
+    <value>Mở Git</value>
+  </data>
+  <data name="MainOpenKubernetes" xml:space="preserve">
+    <value>Mở Kubernetes</value>
+  </data>
+  <data name="MainOpenLocalWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Hãy mở một không gian làm việc có kết nối cục bộ trước khi tạo thẻ.</value>
+  </data>
+  <data name="MainOpenProcesses" xml:space="preserve">
+    <value>Mở Tiến trình</value>
+  </data>
+  <data name="MainOpenStatistics" xml:space="preserve">
+    <value>Mở Thống kê</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingBrowser" xml:space="preserve">
+    <value>Hãy mở một thẻ không gian làm việc trước khi thêm bảng trình duyệt.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDatabase" xml:space="preserve">
+    <value>Hãy mở một thẻ không gian làm việc trước khi thêm bảng cơ sở dữ liệu.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDocker" xml:space="preserve">
+    <value>Hãy mở một thẻ không gian làm việc trước khi thêm bảng Docker.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingFiles" xml:space="preserve">
+    <value>Hãy mở một thẻ không gian làm việc trước khi thêm bảng Tệp.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingGit" xml:space="preserve">
+    <value>Hãy mở một thẻ không gian làm việc trước khi thêm bảng Git.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingPanel" xml:space="preserve">
+    <value>Hãy mở một thẻ không gian làm việc trước khi thêm bảng.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingProcesses" xml:space="preserve">
+    <value>Hãy mở một thẻ không gian làm việc trước khi thêm bảng Tiến trình.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingStatistics" xml:space="preserve">
+    <value>Hãy mở một thẻ không gian làm việc trước khi thêm bảng Thống kê.</value>
+  </data>
+  <data name="MainOpenTabBeforeSplittingPanel" xml:space="preserve">
+    <value>Hãy mở một thẻ không gian làm việc trước khi chia bảng.</value>
+  </data>
+  <data name="MainOpenTerminal" xml:space="preserve">
+    <value>Mở Terminal</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeAddingPanel" xml:space="preserve">
+    <value>Hãy mở một không gian làm việc trước khi thêm bảng.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeConnectionTab" xml:space="preserve">
+    <value>Hãy mở một không gian làm việc trước khi thêm kết nối đã lưu làm một thẻ.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Hãy mở một không gian làm việc trước khi tạo thẻ.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeDatabaseTab" xml:space="preserve">
+    <value>Hãy mở một không gian làm việc trước khi mở thẻ cơ sở dữ liệu.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectPanel" xml:space="preserve">
+    <value>Hãy mở một không gian làm việc trước khi mở một đối tượng trong bảng.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectTab" xml:space="preserve">
+    <value>Hãy mở một không gian làm việc trước khi mở một đối tượng trong thẻ.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
+    <value>Hãy mở một không gian làm việc trước khi thêm màn hình đã lưu làm một thẻ.</value>
+  </data>
+  <data name="MainPanelCantSwitchConnection" xml:space="preserve">
+    <value>Loại bảng này không hỗ trợ chuyển đổi kết nối.</value>
+  </data>
+  <data name="MainPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Bảng đã thay đổi trước khi có thể chuyển kết nối.</value>
+  </data>
+  <data name="MainPanelClosed" xml:space="preserve">
+    <value>Bảng đó không còn mở nữa.</value>
+  </data>
+  <data name="MainPanelConnectionUnavailable" xml:space="preserve">
+    <value>Bảng này tham chiếu đến một kết nối không khả dụng. Hãy sửa màn hình đã lưu trong Cài đặt.</value>
+  </data>
+  <data name="MainPanelFallbackTitle" xml:space="preserve">
+    <value>Bảng</value>
+  </data>
+  <data name="MainPanelTypeUnavailableInBuild" xml:space="preserve">
+    <value>Các bảng {panel} không khả dụng trong phiên bản Asura này.</value>
+  </data>
+  <data name="MainRecentKindUnsupported" xml:space="preserve">
+    <value>Không thể mở lại loại phiên gần đây đó tại đây.</value>
+  </data>
+  <data name="MainRecentSourceUnavailable" xml:space="preserve">
+    <value>Không gian làm việc hoặc màn hình nguồn của phiên đó không còn tồn tại hoặc không khả dụng trên máy tính này.</value>
+  </data>
+  <data name="MainRecoveredBrowserAddressInvalid" xml:space="preserve">
+    <value>Địa chỉ trình duyệt được khôi phục không hợp lệ.</value>
+  </data>
+  <data name="MainRecoveredBrowserConnectionUnavailable" xml:space="preserve">
+    <value>Kết nối trình duyệt được khôi phục không còn khả dụng.</value>
+  </data>
+  <data name="MainRecoveredBrowserProfileUnavailable" xml:space="preserve">
+    <value>Hồ sơ trình duyệt được khôi phục không khả dụng. {reason}</value>
+  </data>
+  <data name="MainRecoveredDockerUnavailable" xml:space="preserve">
+    <value>Kết nối Docker được khôi phục không còn khả dụng.</value>
+  </data>
+  <data name="MainRecoveredGitUnavailable" xml:space="preserve">
+    <value>Kết nối Git được khôi phục không còn khả dụng.</value>
+  </data>
+  <data name="MainRecoveredLayoutName" xml:space="preserve">
+    <value>Bố cục thời gian chạy được khôi phục</value>
+  </data>
+  <data name="MainRecoveredMonitorUnavailable" xml:space="preserve">
+    <value>Kết nối giám sát được khôi phục không còn khả dụng.</value>
+  </data>
+  <data name="MainRecoveredPanelTypeUnavailable" xml:space="preserve">
+    <value>Loại bảng được khôi phục này không khả dụng trong bản dựng hiện tại.</value>
+  </data>
+  <data name="MainRecoveredTerminalUnavailable" xml:space="preserve">
+    <value>Kết nối terminal được khôi phục không còn khả dụng. Hãy sửa hoặc tạo lại kết nối rồi mở lại bảng.</value>
+  </data>
+  <data name="MainRecoveryInvalidTarget" xml:space="preserve">
+    <value>Trạng thái khôi phục chứa một đích đến không hợp lệ.</value>
+  </data>
+  <data name="MainRecoveryReopenFailed" xml:space="preserve">
+    <value>Asura không thể mở lại những gì đã mở trước đó. Hãy mở lại các không gian làm việc của bạn từ thanh bên.</value>
+  </data>
+  <data name="MainRedisUnavailable" xml:space="preserve">
+    <value>Hỗ trợ Redis không khả dụng trong bản dựng này.</value>
+  </data>
+  <data name="MainRestorePreferenceLoadFailed" xml:space="preserve">
+    <value>Asura không thể tải cài đặt khôi phục cửa sổ. Hãy kiểm tra trong Cài đặt.</value>
+  </data>
+  <data name="MainRestorePreferenceSaveFailed" xml:space="preserve">
+    <value>Asura không thể lưu cài đặt khôi phục cửa sổ. Hãy thử lại.</value>
+  </data>
+  <data name="MainRestoreReadFailed" xml:space="preserve">
+    <value>Asura không thể đọc những gì đã mở trước đó. Hãy mở lại các không gian làm việc của bạn từ thanh bên.</value>
+  </data>
+  <data name="MainRestoreWindowsFailed" xml:space="preserve">
+    <value>Asura không thể khôi phục các cửa sổ trước đó của bạn. Hãy mở lại các không gian làm việc từ thanh bên.</value>
+  </data>
+  <data name="MainRestoringWorkspace" xml:space="preserve">
+    <value>Đang khôi phục các bảng và kết nối của không gian làm việc…</value>
+  </data>
+  <data name="MainRouteMissing" xml:space="preserve">
+    <value>Tuyến đó không còn tồn tại.</value>
+  </data>
+  <data name="MainSavedDatabaseConnectionMissing" xml:space="preserve">
+    <value>Kết nối cơ sở dữ liệu đã lưu không còn tồn tại.</value>
+  </data>
+  <data name="MainScreenDefaultDescription" xml:space="preserve">
+    <value>Màn hình có thể tái sử dụng</value>
+  </data>
+  <data name="MainScreenMissing" xml:space="preserve">
+    <value>Màn hình đã lưu đó không còn tồn tại.</value>
+  </data>
+  <data name="MainScreenMissingLayout" xml:space="preserve">
+    <value>Thiếu bố cục</value>
+  </data>
+  <data name="MainSearchConnectionCategory" xml:space="preserve">
+    <value>Kết nối · {kind}</value>
+  </data>
+  <data name="MainSearchRecentCategory" xml:space="preserve">
+    <value>Phiên gần đây · {kind}</value>
+  </data>
+  <data name="MainSearchScreenCategory" xml:space="preserve">
+    <value>Màn hình đã lưu · {layout}</value>
+  </data>
+  <data name="MainSelectRunningContainer" xml:space="preserve">
+    <value>Hãy chọn một container đang chạy trước khi mở shell.</value>
+  </data>
+  <data name="MainSftpDetail" xml:space="preserve">
+    <value>Kết nối SSH {connection} · {root}</value>
+  </data>
+  <data name="MainSshTunnelMissing" xml:space="preserve">
+    <value>Kết nối đường hầm SSH đó không còn tồn tại.</value>
+  </data>
+  <data name="MainTabMoved" xml:space="preserve">
+    <value>Đã chuyển thẻ “{tab}” đến vị trí {position, number} trên {count, number}.</value>
+  </data>
+  <data name="MainTerminalAddNeedsLocal" xml:space="preserve">
+    <value>Hãy mở một không gian làm việc có kết nối cục bộ trước khi thêm bảng terminal.</value>
+  </data>
+  <data name="MainTerminalChangedBeforeSwitch" xml:space="preserve">
+    <value>Terminal đã thay đổi trước khi có thể chuyển kết nối.</value>
+  </data>
+  <data name="MainTerminalPanelClosed" xml:space="preserve">
+    <value>Bảng terminal đó không còn mở nữa.</value>
+  </data>
+  <data name="MainTerminalSplitNeedsLocal" xml:space="preserve">
+    <value>Hãy mở một không gian làm việc có kết nối cục bộ trước khi chia bảng terminal.</value>
+  </data>
+  <data name="MainTerminalTitle" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="MainTunnelPasswordNeedsSave" xml:space="preserve">
+    <value>Mật khẩu đường hầm được lưu trong {store}. Hãy lưu kết nối để sử dụng đường hầm có mật khẩu.</value>
+  </data>
+  <data name="MainTurnedOffInSettings" xml:space="preserve">
+    <value>Đã tắt trong Cài đặt</value>
+  </data>
+  <data name="MainUnavailableOnPlatform" xml:space="preserve">
+    <value>Không khả dụng trên nền tảng này</value>
+  </data>
+  <data name="MainUnknownPlatform" xml:space="preserve">
+    <value>Nền tảng không xác định</value>
+  </data>
+  <data name="MainUnsupportedEndpoint" xml:space="preserve">
+    <value>Điểm cuối không được hỗ trợ</value>
+  </data>
+  <data name="MainUnsupportedProvider" xml:space="preserve">
+    <value>Nhà cung cấp không được hỗ trợ</value>
+  </data>
+  <data name="MainValidatedOnConnect" xml:space="preserve">
+    <value>Được kiểm tra khi kết nối</value>
+  </data>
+  <data name="MainValidatedOnOpen" xml:space="preserve">
+    <value>Được kiểm tra khi mở</value>
+  </data>
+  <data name="MainVersion" xml:space="preserve">
+    <value>Phiên bản {version}</value>
+  </data>
+  <data name="MainVersionWithBuild" xml:space="preserve">
+    <value>Phiên bản {version} ({build})</value>
+  </data>
+  <data name="MainWorkspaceBusyRestoreAgain" xml:space="preserve">
+    <value>Không gian làm việc này đang được mở trong cửa sổ này, hoặc cài đặt cô lập của nó đang được lưu. Hãy đợi thao tác đó hoàn tất rồi khôi phục lại.</value>
+  </data>
+  <data name="MainWorkspaceBusyTryAgain" xml:space="preserve">
+    <value>Không gian làm việc này đang được mở trong cửa sổ này, hoặc cài đặt cô lập của nó đang được lưu. Hãy đợi thao tác đó hoàn tất rồi thử lại.</value>
+  </data>
+  <data name="MainWorkspaceConnectionName" xml:space="preserve">
+    <value>Không gian làm việc</value>
+  </data>
+  <data name="MainWorkspaceEnvironmentName" xml:space="preserve">
+    <value>Môi trường không gian làm việc</value>
+  </data>
+  <data name="MainWorkspaceMissing" xml:space="preserve">
+    <value>Không gian làm việc đó không còn tồn tại.</value>
+  </data>
+  <data name="MainWorkspaceNoDescription" xml:space="preserve">
+    <value>Không có mô tả</value>
+  </data>
+  <data name="MainWorkspacePanelLimit" xml:space="preserve">
+    <value>{count, plural, other {Một không gian làm việc có thể chứa tối đa # bảng.}}</value>
+  </data>
+  <data name="MainWorkspacePositionUnavailable" xml:space="preserve">
+    <value>Vị trí không gian làm việc {position, number} không khả dụng.</value>
+  </data>
+  <data name="MainWorkspaceSettingsChangedWhileOpening" xml:space="preserve">
+    <value>Cài đặt của không gian làm việc đã thay đổi trong khi đang mở. Hãy thử mở lại.</value>
+  </data>
+  <data name="MainWorkspacesMenuName" xml:space="preserve">
+    <value>Không gian làm việc</value>
+  </data>
+  <data name="MainWslDistributionDetail" xml:space="preserve">
+    <value>Bản phân phối {distribution}</value>
+  </data>
+  <data name="MarkdownCopyLink" xml:space="preserve">
+    <value>Sao chép liên kết</value>
+  </data>
+  <data name="MarkdownOpenLink" xml:space="preserve">
+    <value>Mở liên kết</value>
+  </data>
+  <data name="McpBindingEnvironment" xml:space="preserve">
+    <value>Biến môi trường</value>
+  </data>
+  <data name="McpBindingHttpHeader" xml:space="preserve">
+    <value>Tiêu đề HTTP</value>
+  </data>
+  <data name="McpTestButton" xml:space="preserve">
+    <value>Kiểm tra</value>
+  </data>
+  <data name="McpTestingButton" xml:space="preserve">
+    <value>Đang kiểm tra…</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>stdio cục bộ</value>
+  </data>
+  <data name="McpTransportStreamableHttp" xml:space="preserve">
+    <value>Streamable HTTP</value>
+  </data>
+  <data name="NeedsAttentionCount" xml:space="preserve">
+    <value>{count, plural, other {{name}, # mục cần chú ý}}</value>
+  </data>
+  <data name="OpenFolderAsFilesDescription" xml:space="preserve">
+    <value>Duyệt thư mục này</value>
+  </data>
+  <data name="OpenFolderAsListName" xml:space="preserve">
+    <value>Mở thư mục dưới dạng</value>
+  </data>
+  <data name="OpenFolderAsNamedTitle" xml:space="preserve">
+    <value>Mở “{name}” dưới dạng</value>
+  </data>
+  <data name="OpenFolderAsNotRepository" xml:space="preserve">
+    <value>Không nằm trong kho lưu trữ Git</value>
+  </data>
+  <data name="OpenFolderAsRepositoryAt" xml:space="preserve">
+    <value>Kho lưu trữ tại {path}</value>
+  </data>
+  <data name="OpenFolderAsTerminalDescription" xml:space="preserve">
+    <value>Mở shell trong thư mục này</value>
+  </data>
+  <data name="OpenFolderAsTitle" xml:space="preserve">
+    <value>Mở thư mục dưới dạng</value>
+  </data>
+  <data name="OpenFolderCreateWorkspace" xml:space="preserve">
+    <value>Hãy tạo một không gian làm việc trước khi mở thư mục.</value>
+  </data>
+  <data name="OpenFolderMissing" xml:space="preserve">
+    <value>Không có thư mục nào tại {path}.</value>
+  </data>
+  <data name="OpenFolderNoWorkspace" xml:space="preserve">
+    <value>Hãy mở một không gian làm việc trước khi mở thư mục.</value>
+  </data>
+  <data name="OpenFolderNotRepository" xml:space="preserve">
+    <value>{path} không nằm trong kho lưu trữ Git.</value>
+  </data>
+  <data name="PaletteCloseName" xml:space="preserve">
+    <value>Đóng bảng lệnh</value>
+  </data>
+  <data name="PaletteDimmedResultsHint" xml:space="preserve">
+    <value>Các kết quả bị làm mờ hiện không thể sử dụng.</value>
+  </data>
+  <data name="PaletteKeyHint" xml:space="preserve">
+    <value>{choose} để chọn · {open} để mở · {close} để đóng</value>
+  </data>
+  <data name="PaletteListName" xml:space="preserve">
+    <value>Lệnh và mục tiêu khởi chạy</value>
+  </data>
+  <data name="PaletteNoMatch" xml:space="preserve">
+    <value>Không có lệnh hoặc mục tiêu khởi chạy nào khớp với “{query}”.</value>
+  </data>
+  <data name="PaletteNoResults" xml:space="preserve">
+    <value>Không có kết quả</value>
+  </data>
+  <data name="PaletteNoResultsName" xml:space="preserve">
+    <value>Tìm kiếm trên trình khởi chạy không có kết quả</value>
+  </data>
+  <data name="PaletteNoTargets" xml:space="preserve">
+    <value>Không có lệnh hoặc mục tiêu khởi chạy đã lưu nào khả dụng.</value>
+  </data>
+  <data name="PaletteSearchName" xml:space="preserve">
+    <value>Tìm kiếm lệnh và mục tiêu khởi chạy</value>
+  </data>
+  <data name="PaletteSearchWatermark" xml:space="preserve">
+    <value>Tìm kiếm lệnh, kết nối, màn hình, không gian làm việc và phiên</value>
+  </data>
+  <data name="PanelCloseName" xml:space="preserve">
+    <value>Đóng bảng</value>
+  </data>
+  <data name="PanelCollapseMenuItem" xml:space="preserve">
+    <value>Thu gọn bảng</value>
+  </data>
+  <data name="PanelCollapseName" xml:space="preserve">
+    <value>Thu gọn bảng này</value>
+  </data>
+  <data name="PanelCollapseTooltip" xml:space="preserve">
+    <value>Thu gọn bảng</value>
+  </data>
+  <data name="PanelDockBackMenuItem" xml:space="preserve">
+    <value>Đưa lại vào không gian làm việc</value>
+  </data>
+  <data name="PanelDockBackName" xml:space="preserve">
+    <value>Đưa bảng này lại vào không gian làm việc</value>
+  </data>
+  <data name="PanelDockBackTooltip" xml:space="preserve">
+    <value>Đưa lại vào không gian làm việc</value>
+  </data>
+  <data name="PanelDockHandleName" xml:space="preserve">
+    <value>Sắp xếp lại bảng</value>
+  </data>
+  <data name="PanelDockHandleTooltip" xml:space="preserve">
+    <value>Kéo để sắp xếp lại</value>
+  </data>
+  <data name="PanelExpandMenuItem" xml:space="preserve">
+    <value>Mở rộng bảng</value>
+  </data>
+  <data name="PanelExpandName" xml:space="preserve">
+    <value>Mở rộng bảng này</value>
+  </data>
+  <data name="PanelMoreActions" xml:space="preserve">
+    <value>Thêm thao tác cho bảng</value>
+  </data>
+  <data name="PanelMoveChangedMeanwhile" xml:space="preserve">
+    <value>Không gian làm việc đã thay đổi trước khi có thể di chuyển bảng. Hãy thử kéo lại.</value>
+  </data>
+  <data name="PanelMoveToTabFailed" xml:space="preserve">
+    <value>Không thể chuyển bảng sang thẻ đó. Hãy thử lại.</value>
+  </data>
+  <data name="PanelPopOutMenuItem" xml:space="preserve">
+    <value>Chuyển sang cửa sổ riêng</value>
+  </data>
+  <data name="PanelPopOutName" xml:space="preserve">
+    <value>Chuyển bảng này sang cửa sổ riêng</value>
+  </data>
+  <data name="PanelPopOutTooltip" xml:space="preserve">
+    <value>Chuyển sang cửa sổ riêng</value>
+  </data>
+  <data name="PanelResizeName" xml:space="preserve">
+    <value>Đổi kích thước bảng này</value>
+  </data>
+  <data name="PanelRestoreAllMenuItem" xml:space="preserve">
+    <value>Khôi phục tất cả bảng</value>
+  </data>
+  <data name="PanelRestoreAllName" xml:space="preserve">
+    <value>Khôi phục tất cả bảng</value>
+  </data>
+  <data name="PanelSplitHorizontalMenuItem" xml:space="preserve">
+    <value>Chia trái và phải</value>
+  </data>
+  <data name="PanelSplitHorizontalName" xml:space="preserve">
+    <value>Chia bảng này theo chiều trái và phải</value>
+  </data>
+  <data name="PanelSplitHorizontalTooltip" xml:space="preserve">
+    <value>Chia trái/phải</value>
+  </data>
+  <data name="PanelSplitVerticalMenuItem" xml:space="preserve">
+    <value>Chia trên và dưới</value>
+  </data>
+  <data name="PanelSplitVerticalName" xml:space="preserve">
+    <value>Chia bảng này theo chiều trên và dưới</value>
+  </data>
+  <data name="PanelSplitVerticalTooltip" xml:space="preserve">
+    <value>Chia trên/dưới</value>
+  </data>
+  <data name="PanelTypeBrowser" xml:space="preserve">
+    <value>Trình duyệt</value>
+  </data>
+  <data name="PanelTypeBrowserDescription" xml:space="preserve">
+    <value>Các trang web trong một bảng ngay cạnh công việc của bạn</value>
+  </data>
+  <data name="PanelTypeDatabase" xml:space="preserve">
+    <value>Cơ sở dữ liệu</value>
+  </data>
+  <data name="PanelTypeDatabaseDescription" xml:space="preserve">
+    <value>Truy vấn SQLite, PostgreSQL hoặc MySQL</value>
+  </data>
+  <data name="PanelTypeDockerDescription" xml:space="preserve">
+    <value>Container, image, volume và mạng</value>
+  </data>
+  <data name="PanelTypeFiles" xml:space="preserve">
+    <value>Tệp</value>
+  </data>
+  <data name="PanelTypeFilesDescription" xml:space="preserve">
+    <value>Duyệt tệp tại đây hoặc trên một kết nối đã lưu</value>
+  </data>
+  <data name="PanelTypeGitDescription" xml:space="preserve">
+    <value>Stage, commit và duyệt lịch sử</value>
+  </data>
+  <data name="PanelTypeKubernetesDescription" xml:space="preserve">
+    <value>Tài nguyên cụm, manifest và nhật ký pod</value>
+  </data>
+  <data name="PanelTypeProcesses" xml:space="preserve">
+    <value>Tiến trình</value>
+  </data>
+  <data name="PanelTypeProcessesDescription" xml:space="preserve">
+    <value>Theo dõi các tiến trình đang chạy trên máy tính này</value>
+  </data>
+  <data name="PanelTypeStatistics" xml:space="preserve">
+    <value>Thống kê</value>
+  </data>
+  <data name="PanelTypeStatisticsDescription" xml:space="preserve">
+    <value>Mức sử dụng CPU, bộ nhớ, ổ đĩa và mạng theo thời gian thực</value>
+  </data>
+  <data name="PanelTypeTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="PanelTypeTerminalDescription" xml:space="preserve">
+    <value>Shell mặc định của bạn trên máy tính này</value>
+  </data>
+  <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
+    <value>Bảng này có thông báo chưa đọc</value>
+  </data>
+  <data name="PathFieldChooseFileName" xml:space="preserve">
+    <value>Chọn một tệp</value>
+  </data>
+  <data name="PathFieldChooseFolderName" xml:space="preserve">
+    <value>Chọn một thư mục</value>
+  </data>
+  <data name="PathFieldChooseNamed" xml:space="preserve">
+    <value>Chọn {name}</value>
+  </data>
+  <data name="PathFieldFilePickerTitle" xml:space="preserve">
+    <value>Chọn tệp</value>
+  </data>
+  <data name="PathFieldFolderPickerTitle" xml:space="preserve">
+    <value>Chọn thư mục</value>
+  </data>
+  <data name="PlaceholderPanelCloseName" xml:space="preserve">
+    <value>Đóng bảng mới</value>
+  </data>
+  <data name="PlaceholderPanelName" xml:space="preserve">
+    <value>Bảng mới</value>
+  </data>
+  <data name="PortRequirement" xml:space="preserve">
+    <value>Cổng phải là một số từ 1 đến 65535.</value>
+  </data>
+  <data name="RecentSessionGone" xml:space="preserve">
+    <value>Phiên gần đây đó không còn khả dụng nữa.</value>
+  </data>
+  <data name="RecoveryAlreadyRemoved" xml:space="preserve">
+    <value>{subject, select, run {Bản khôi phục đã lưu} other {Dữ liệu khôi phục đã lưu}} đã được xóa trước đó.</value>
+  </data>
+  <data name="RecoveryClearAllButton" xml:space="preserve">
+    <value>Xóa tất cả…</value>
+  </data>
+  <data name="RecoveryClearAllName" xml:space="preserve">
+    <value>Xóa toàn bộ dữ liệu khôi phục sự cố trước đó</value>
+  </data>
+  <data name="RecoveryClearFailed" xml:space="preserve">
+    <value>Asura không thể xóa {subject, select, run {bản khôi phục đã lưu} other {dữ liệu khôi phục đã lưu}}. Hãy thử lại.</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton" xml:space="preserve">
+    <value>Xóa…</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton2" xml:space="preserve">
+    <value>Xóa snapshot</value>
+  </data>
+  <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
+    <value>{count, plural, other {# snapshot từ một lần chạy trước sẽ bị xóa vĩnh viễn.}}</value>
+  </data>
+  <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
+    <value>Xóa snapshot khôi phục này?</value>
+  </data>
+  <data name="RecoveryClearedReloadFailed" xml:space="preserve">
+    <value>{status} Asura không thể tải chi tiết về dữ liệu khôi phục còn lại. Hãy làm mới để thử lại.</value>
+  </data>
+  <data name="RecoveryClearedReloading" xml:space="preserve">
+    <value>{status} Đang tải siêu dữ liệu khôi phục còn lại…</value>
+  </data>
+  <data name="RecoveryClearing" xml:space="preserve">
+    <value>Đang xóa {subject, select, run {bản khôi phục đã lưu} other {dữ liệu khôi phục đã lưu}}…</value>
+  </data>
+  <data name="RecoveryDescription" xml:space="preserve">
+    <value>Xem lại các snapshot khôi phục từ những lần chạy trước.</value>
+  </data>
+  <data name="RecoveryEmptyBody" xml:space="preserve">
+    <value>Snapshot của lần chạy hiện tại được bảo vệ nên không có trong danh sách.</value>
+  </data>
+  <data name="RecoveryEmptyHeading" xml:space="preserve">
+    <value>Không có snapshot nào từ các lần chạy trước</value>
+  </data>
+  <data name="RecoveryFootnote" xml:space="preserve">
+    <value>Asura lưu giữ các dữ liệu này để mở lại công việc của bạn sau sự cố. Snapshot của lần chạy hiện tại không có trong danh sách.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Dữ liệu khôi phục sự cố</value>
+  </data>
+  <data name="RecoveryInventory" xml:space="preserve">
+    <value>{snapshots, plural, other {# snapshot}} từ {runs, plural, other {# lần chạy trước}}.</value>
+  </data>
+  <data name="RecoveryInventoryPartial" xml:space="preserve">
+    <value>Đang hiển thị {snapshots, plural, other {# snapshot}} từ {runs, plural, other {# lần chạy trước gần nhất}}. Các lần chạy khôi phục cũ hơn cũng vẫn được lưu trữ.</value>
+  </data>
+  <data name="RecoveryLoadFailed" xml:space="preserve">
+    <value>Asura không thể tải chi tiết về dữ liệu khôi phục sự cố. Hãy thử lại.</value>
+  </data>
+  <data name="RecoveryLoadFailedBody" xml:space="preserve">
+    <value>Chưa có gì bị xóa. Nhấp vào Làm mới để thử lại.</value>
+  </data>
+  <data name="RecoveryLoadFailedHeading" xml:space="preserve">
+    <value>Không thể tải các snapshot khôi phục</value>
+  </data>
+  <data name="RecoveryLoadingBody" xml:space="preserve">
+    <value>Snapshot của lần chạy hiện tại vẫn được bảo vệ trong khi các snapshot trước đó đang tải.</value>
+  </data>
+  <data name="RecoveryLoadingHeading" xml:space="preserve">
+    <value>Đang tải các snapshot khôi phục…</value>
+  </data>
+  <data name="RecoveryLoadingMetadata" xml:space="preserve">
+    <value>Đang tải siêu dữ liệu khôi phục đã lưu…</value>
+  </data>
+  <data name="RecoveryMetadataUnavailable" xml:space="preserve">
+    <value>Siêu dữ liệu khôi phục sự cố không khả dụng. Chưa có dữ liệu khôi phục nào bị thay đổi.</value>
+  </data>
+  <data name="RecoveryNoData" xml:space="preserve">
+    <value>Không có dữ liệu khôi phục sự cố đã lưu từ các lần chạy trước.</value>
+  </data>
+  <data name="RecoveryOperationCanceled" xml:space="preserve">
+    <value>Thao tác với dữ liệu khôi phục đã bị hủy.</value>
+  </data>
+  <data name="RecoveryRefreshName" xml:space="preserve">
+    <value>Làm mới dữ liệu khôi phục sự cố</value>
+  </data>
+  <data name="RecoveryRunClearName" xml:space="preserve">
+    <value>Xóa bản khôi phục đã lưu {number}</value>
+  </data>
+  <data name="RecoveryRunLastSaved" xml:space="preserve">
+    <value>Lưu lần cuối {date}</value>
+  </data>
+  <data name="RecoveryRunTitle" xml:space="preserve">
+    <value>Bản khôi phục đã lưu {number}</value>
+  </data>
+  <data name="RecoveryStatusName" xml:space="preserve">
+    <value>Trạng thái dữ liệu khôi phục sự cố: {status}</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Trực tiếp</value>
+  </data>
+  <data name="RouteKindMissing" xml:space="preserve">
+    <value>Bị thiếu</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteMissingDetail" xml:space="preserve">
+    <value>Hãy xóa tuyến không khả dụng này trước khi lưu.</value>
+  </data>
+  <data name="RouteMissingName" xml:space="preserve">
+    <value>Tuyến bị thiếu ({id})</value>
+  </data>
+  <data name="RouteOpenVpnSummary" xml:space="preserve">
+    <value>Hồ sơ OpenVPN từ {store}</value>
+  </data>
+  <data name="RouteRemoveMissingFirst" xml:space="preserve">
+    <value>Hãy xóa các tuyến bị thiếu, sau đó chọn một tuyến khả dụng trước khi lưu.</value>
+  </data>
+  <data name="RouteSummaryDirect" xml:space="preserve">
+    <value>Lưu lượng kết nối trực tiếp.</value>
+  </data>
+  <data name="RouteSummaryUses" xml:space="preserve">
+    <value>Lưu lượng sử dụng {name}.</value>
+  </data>
+  <data name="RouteTailscaleSummary" xml:space="preserve">
+    <value>Exit node {node}</value>
+  </data>
+  <data name="RouteWireGuardSummary" xml:space="preserve">
+    <value>Cấu hình WireGuard từ {store}</value>
+  </data>
+  <data name="RunningInQuickTerminal" xml:space="preserve">
+    <value> trong Quick Terminal</value>
+  </data>
+  <data name="RunningInWindows" xml:space="preserve">
+    <value>{count, plural, other { trong # cửa sổ}}</value>
+  </data>
+  <data name="RunningInWindowsAndQuickTerminal" xml:space="preserve">
+    <value>{count, plural, other { trong # cửa sổ và Quick Terminal}}</value>
+  </data>
+  <data name="SaveChangesInvalidDetail" xml:space="preserve">
+    <value>Chưa thể lưu các thay đổi này: {problems}</value>
+  </data>
+  <data name="SaveChangesLostDetail" xml:space="preserve">
+    <value>Các thay đổi của bạn sẽ bị mất nếu bạn không lưu.</value>
+  </data>
+  <data name="SaveFailureNoPermission" xml:space="preserve">
+    <value>Asura không có quyền lưu vào vị trí đó. Hãy chọn thư mục khác.</value>
+  </data>
+  <data name="SaveFailureUnsupportedLocation" xml:space="preserve">
+    <value>Asura không thể lưu vào vị trí đó. Hãy chọn một thư mục trên máy tính này.</value>
+  </data>
+  <data name="SaveFailureWriteFailed" xml:space="preserve">
+    <value>Không thể ghi tệp. Hãy kiểm tra xem ổ đĩa còn dung lượng trống không rồi thử lại.</value>
+  </data>
+  <data name="SearchFieldClearName" xml:space="preserve">
+    <value>Xóa tìm kiếm</value>
+  </data>
+  <data name="SessionCloseFailed" xml:space="preserve">
+    <value>Không thể đóng một phiên nên phiên đó vẫn đang mở. Hãy thử đóng lại.</value>
+  </data>
+  <data name="SessionCloseNeedsConfirmation" xml:space="preserve">
+    <value>Một phiên vẫn đang có tác vụ chạy nên chưa được đóng. Hãy đóng lại lần nữa để xác nhận.</value>
+  </data>
+  <data name="SessionsStillRunning" xml:space="preserve">
+    <value>{count, plural, other {# phiên{place} vẫn đang chạy.}}</value>
+  </data>
+  <data name="ShortcutsDiscardOnClose" xml:space="preserve">
+    <value>Các phím tắt, tiền tố và cách xử lý xung đột chưa lưu sẽ bị mất khi {closing, select, quit {Asura thoát} other {cửa sổ này đóng}}.</value>
+  </data>
+  <data name="ShortcutsDiscardTitle" xml:space="preserve">
+    <value>Hủy các thay đổi phím tắt?</value>
+  </data>
+  <data name="SingleInstanceActivationCanceled" xml:space="preserve">
+    <value>Quá trình kích hoạt ứng dụng đã bị hủy.</value>
+  </data>
+  <data name="SingleInstanceActivationUnavailable" xml:space="preserve">
+    <value>Một tiến trình Asura khác vẫn đang mở hồ sơ của bạn và không phản hồi. Hãy thoát tiến trình đó trong Activity Monitor rồi thử lại.</value>
+  </data>
+  <data name="SingleInstanceProfileUnavailable" xml:space="preserve">
+    <value>Asura không thể mở thư mục chứa hồ sơ của bạn. Hãy kiểm tra xem ổ đĩa có khả dụng không rồi thử lại.</value>
+  </data>
+  <data name="SliderRangeHelp" xml:space="preserve">
+    <value>Từ {start} đến {end}</value>
+  </data>
+  <data name="StartupAuditTrailUnavailable" xml:space="preserve">
+    <value>Nhật ký kiểm toán agent cục bộ không khả dụng hoặc không hợp lệ.</value>
+  </data>
+  <data name="StartupCatalogUnavailable" xml:space="preserve">
+    <value>Các kết nối và không gian làm việc đã lưu không khả dụng ({code}).</value>
+  </data>
+  <data name="StartupChooseRecoveryTitle" xml:space="preserve">
+    <value>Chọn không gian làm việc để khôi phục</value>
+  </data>
+  <data name="StartupLocalDataUnavailable" xml:space="preserve">
+    <value>Dữ liệu ứng dụng cục bộ không khả dụng ({code}).</value>
+  </data>
+  <data name="StartupLocalVaultUnreadable" xml:space="preserve">
+    <value>Asura không thể đọc kho lưu trữ cục bộ này. Hãy kiểm tra các tệp hồ sơ hoặc khôi phục từ bản sao lưu rồi mở lại Asura.</value>
+  </data>
+  <data name="StartupOpenFolderFailed" xml:space="preserve">
+    <value>Không thể khởi chạy Asura để mở thư mục.</value>
+  </data>
+  <data name="StartupOpenRecoveryAutomationName" xml:space="preserve">
+    <value>Mở một không gian làm việc khôi phục riêng</value>
+  </data>
+  <data name="StartupOpenRecoveryButton" xml:space="preserve">
+    <value>Mở không gian làm việc khôi phục</value>
+  </data>
+  <data name="StartupProfileFailedTitle" xml:space="preserve">
+    <value>Asura không thể mở hồ sơ này</value>
+  </data>
+  <data name="StartupProfileKeptDetail" xml:space="preserve">
+    <value>Hồ sơ đã lưu của bạn vẫn được giữ nguyên. Bạn có thể thử lại hoặc dùng một không gian làm việc khôi phục riêng. Công việc thực hiện ở đó sẽ được lưu riêng.</value>
+  </data>
+  <data name="StartupQuitAutomationName" xml:space="preserve">
+    <value>Thoát Asura</value>
+  </data>
+  <data name="StartupRecoverTitle" xml:space="preserve">
+    <value>Asura cần khôi phục</value>
+  </data>
+  <data name="StartupRecoveryLaunchFailed" xml:space="preserve">
+    <value>Asura không thể mở thêm cửa sổ khác. Hãy kiểm tra dung lượng ổ đĩa trống và quyền truy cập ứng dụng rồi thử lại.</value>
+  </data>
+  <data name="StartupRecoveryWindowQualifier" xml:space="preserve">
+    <value>Không gian làm việc khôi phục</value>
+  </data>
+  <data name="StartupSavedDataFailed" xml:space="preserve">
+    <value>Không thể mở dữ liệu đã lưu. Hồ sơ của bạn vẫn được giữ nguyên. Hãy thử lại hoặc dùng một không gian làm việc khôi phục riêng.</value>
+  </data>
+  <data name="StartupSelectedWorkspaceFailedDetail" xml:space="preserve">
+    <value>Không thể mở không gian làm việc đã chọn. Dữ liệu đã lưu của bạn vẫn được giữ nguyên.</value>
+  </data>
+  <data name="StartupTryAgainAutomationName" xml:space="preserve">
+    <value>Thử mở lại hồ sơ đã lưu</value>
+  </data>
+  <data name="StartupWorkspaceFailed" xml:space="preserve">
+    <value>Không thể mở không gian làm việc. Hãy thử lại hoặc dùng một không gian làm việc khôi phục riêng.</value>
+  </data>
+  <data name="StartupWorkspaceHasSavedData" xml:space="preserve">
+    <value>Không gian làm việc này đã có dữ liệu được lưu. Hãy khôi phục kho bí mật gốc hoặc tiêu đề kho lưu trữ cục bộ của nó rồi mở lại Asura.</value>
+  </data>
+  <data name="StartupWorkspaceStoppedDetail" xml:space="preserve">
+    <value>Không gian làm việc đã dừng đột ngột. Hồ sơ đã lưu của bạn vẫn được giữ nguyên.</value>
+  </data>
+  <data name="StateConflict" xml:space="preserve">
+    <value>Xung đột</value>
+  </data>
+  <data name="StateDestructive" xml:space="preserve">
+    <value>Hành động phá hủy</value>
+  </data>
+  <data name="StateEmpty" xml:space="preserve">
+    <value>Trống</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Thất bại</value>
+  </data>
+  <data name="StateNoResults" xml:space="preserve">
+    <value>Không có kết quả</value>
+  </data>
+  <data name="StateOffline" xml:space="preserve">
+    <value>Ngoại tuyến</value>
+  </data>
+  <data name="StatePartial" xml:space="preserve">
+    <value>Hoàn thành một phần</value>
+  </data>
+  <data name="StatePermissionRequired" xml:space="preserve">
+    <value>Yêu cầu quyền</value>
+  </data>
+  <data name="StateRetry" xml:space="preserve">
+    <value>Có thể thử lại</value>
+  </data>
+  <data name="StateStale" xml:space="preserve">
+    <value>Đã cũ</value>
+  </data>
+  <data name="StateUnsupported" xml:space="preserve">
+    <value>Không được hỗ trợ</value>
+  </data>
+  <data name="SwatchPickerOtherColorGenericName" xml:space="preserve">
+    <value>Màu khác bất kỳ</value>
+  </data>
+  <data name="SwatchPickerOtherColorTooltip" xml:space="preserve">
+    <value>Màu khác bất kỳ</value>
+  </data>
+  <data name="SwatchPickerOtherWorkspaceColorName" xml:space="preserve">
+    <value>Màu không gian làm việc khác bất kỳ</value>
+  </data>
+  <data name="SwatchPickerSampleColorGenericName" xml:space="preserve">
+    <value>Lấy mẫu màu từ màn hình</value>
+  </data>
+  <data name="SwatchPickerSampleColorTooltip" xml:space="preserve">
+    <value>Lấy mẫu màu từ màn hình</value>
+  </data>
+  <data name="SwatchPickerSampleWorkspaceColorName" xml:space="preserve">
+    <value>Lấy mẫu màu không gian làm việc từ màn hình</value>
+  </data>
+  <data name="TabButtonHelp" xml:space="preserve">
+    <value>Kéo để sắp xếp lại hoặc nhấp chuột giữa để đóng. Mở menu ngữ cảnh để đổi tên, đổi biểu tượng, di chuyển hoặc đóng tab.</value>
+  </data>
+  <data name="TabCloseButtonHelp" xml:space="preserve">
+    <value>Đóng tab này. Tab có phiên đang chạy sẽ hỏi xác nhận trước.</value>
+  </data>
+  <data name="TabCloseName" xml:space="preserve">
+    <value>Đóng {title}</value>
+  </data>
+  <data name="TabDragGhostAction" xml:space="preserve">
+    <value>Di chuyển tab</value>
+  </data>
+  <data name="TabIconNeedsTabBar" xml:space="preserve">
+    <value>Hiển thị thanh tab để đổi biểu tượng của tab.</value>
+  </data>
+  <data name="TabIconTooltip" xml:space="preserve">
+    <value>Nhấp đúp để đổi biểu tượng</value>
+  </data>
+  <data name="TabMenuChangeIcon" xml:space="preserve">
+    <value>Đổi biểu tượng…</value>
+  </data>
+  <data name="TabMenuClose" xml:space="preserve">
+    <value>Đóng tab</value>
+  </data>
+  <data name="TabMenuCloseOthers" xml:space="preserve">
+    <value>Đóng các tab khác</value>
+  </data>
+  <data name="TabMenuLastTabHint" xml:space="preserve">
+    <value>Không gian làm việc giữ lại tab cuối cùng</value>
+  </data>
+  <data name="TabMenuLastTabTooltip" xml:space="preserve">
+    <value>Không gian làm việc giữ lại tab cuối cùng</value>
+  </data>
+  <data name="TabMenuMoveToNewWindow" xml:space="preserve">
+    <value>Chuyển sang cửa sổ mới</value>
+  </data>
+  <data name="TabMenuMoveToWorkspace" xml:space="preserve">
+    <value>Chuyển sang không gian làm việc</value>
+  </data>
+  <data name="TabMenuNoOtherWorkspaces" xml:space="preserve">
+    <value>Không có không gian làm việc nào khác đang mở</value>
+  </data>
+  <data name="TabMenuRename" xml:space="preserve">
+    <value>Đổi tên tab…</value>
+  </data>
+  <data name="TabMoveFailed" xml:space="preserve">
+    <value>Không thể chuyển tab đến đó. Hãy thử lại.</value>
+  </data>
+  <data name="TabMoveToNewWindowFailed" xml:space="preserve">
+    <value>Asura không thể chuyển tab sang cửa sổ mới. Hãy thử lại.</value>
+  </data>
+  <data name="TabNameEditorName" xml:space="preserve">
+    <value>Tên tab</value>
+  </data>
+  <data name="TabStripOpenTabsName" xml:space="preserve">
+    <value>Các tab đang mở</value>
+  </data>
+  <data name="TabStripShowAllTabs" xml:space="preserve">
+    <value>Hiển thị tất cả tab</value>
+  </data>
+  <data name="TabStripTabsName" xml:space="preserve">
+    <value>Các tab</value>
+  </data>
+  <data name="TerminalTranslucencyEnabled" xml:space="preserve">
+    <value>Cho phép chất liệu của cửa sổ hiển thị xuyên qua terminal theo độ mờ của nền.</value>
+  </data>
+  <data name="TerminalTranslucencyHighContrast" xml:space="preserve">
+    <value>Không khả dụng khi Tăng độ tương phản đang bật.</value>
+  </data>
+  <data name="TerminalTranslucencyNotRequested" xml:space="preserve">
+    <value>Không khả dụng khi độ trong mờ cửa sổ đang tắt.</value>
+  </data>
+  <data name="TerminalTranslucencyReducedTransparency" xml:space="preserve">
+    <value>Không khả dụng khi Giảm độ trong suốt đang bật.</value>
+  </data>
+  <data name="TerminalTranslucencyUnsupported" xml:space="preserve">
+    <value>Không khả dụng vì hệ thống này không hỗ trợ độ trong mờ cửa sổ.</value>
+  </data>
+  <data name="WorkspaceCardAgentActive" xml:space="preserve">
+    <value>AI agent đang hoạt động trong không gian làm việc này</value>
+  </data>
+  <data name="WorkspaceCardIsolationEnabled" xml:space="preserve">
+    <value>Đã bật cô lập không gian làm việc</value>
+  </data>
+  <data name="WorkspaceCardOpenName" xml:space="preserve">
+    <value>Mở không gian làm việc này</value>
+  </data>
+  <data name="WorkspaceCardSaveLayout" xml:space="preserve">
+    <value>Lưu bố cục không gian làm việc</value>
+  </data>
+  <data name="WorkspaceCardTerminateName" xml:space="preserve">
+    <value>Chấm dứt không gian làm việc này</value>
+  </data>
+  <data name="WorkspaceCardTerminateTooltip" xml:space="preserve">
+    <value>Chấm dứt không gian làm việc này và mọi thứ đang chạy bên trong</value>
+  </data>
+  <data name="WorkspaceDiscardChangesMessage" xml:space="preserve">
+    <value>Thứ tự không gian làm việc, tab, bảng điều khiển và cài đặt khởi động chưa lưu sẽ bị mất.</value>
+  </data>
+  <data name="WorkspaceDiscardChangesTitle" xml:space="preserve">
+    <value>Hủy các thay đổi không gian làm việc?</value>
+  </data>
+  <data name="WorkspaceDiscardInvalidChanges" xml:space="preserve">
+    <value>Chưa thể lưu các thay đổi này và việc chuyển không gian làm việc sẽ làm mất chúng.\n\n{problems}</value>
+  </data>
+  <data name="WorkspaceDiscardOnClose" xml:space="preserve">
+    <value>Thứ tự không gian làm việc, tab, bảng điều khiển và cài đặt khởi động chưa lưu sẽ bị mất khi {closing, select, quit {Asura thoát} other {cửa sổ này đóng}}.</value>
+  </data>
+  <data name="WorkspaceIsolationChangeCanceled" xml:space="preserve">
+    <value>Thay đổi cô lập không gian làm việc đã bị hủy.</value>
+  </data>
+  <data name="WorkspaceSaveBeforeRecreate" xml:space="preserve">
+    <value>Hãy lưu các thay đổi của không gian làm việc trước khi tạo lại môi trường của nó.</value>
+  </data>
+  <data name="WorkspaceStartCancelName" xml:space="preserve">
+    <value>Hủy khởi chạy không gian làm việc</value>
+  </data>
+</root>

@@ -1,0 +1,1377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFileFailed" xml:space="preserve">
+    <value>Asura tidak dapat menambahkan file yang dipilih. {reason}</value>
+  </data>
+  <data name="AddFilterConditionName" xml:space="preserve">
+    <value>Tambahkan kondisi filter</value>
+  </data>
+  <data name="AddFilterConditionTooltip" xml:space="preserve">
+    <value>Tambahkan kondisi</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Tambah baris</value>
+  </data>
+  <data name="AddRowMenuName" xml:space="preserve">
+    <value>Tambahkan baris database dari menu konteks</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Tambahkan baris database</value>
+  </data>
+  <data name="AddRowTooltip" xml:space="preserve">
+    <value>Tambahkan baris</value>
+  </data>
+  <data name="ApplyCellEditorName" xml:space="preserve">
+    <value>Terapkan nilai editor sel database</value>
+  </data>
+  <data name="ApplyFilterName" xml:space="preserve">
+    <value>Terapkan filter tabel</value>
+  </data>
+  <data name="CatalogExtractionTimedOut" xml:space="preserve">
+    <value>Ekstraksi katalog berhenti setelah {seconds} detik.</value>
+  </data>
+  <data name="CatalogFirstObjectsOnly" xml:space="preserve">
+    <value>Hanya {loaded} dari {total} objek pertama yang dimuat.</value>
+  </data>
+  <data name="CatalogIntrinsicLimit" xml:space="preserve">
+    <value>Katalog simbol intrinsik mencapai batas aman metadata.</value>
+  </data>
+  <data name="CatalogIntrinsicTimedOut" xml:space="preserve">
+    <value>Ekstraksi simbol intrinsik berhenti setelah {seconds} detik.</value>
+  </data>
+  <data name="CatalogIntrinsicUnavailable" xml:space="preserve">
+    <value>Metadata SQL intrinsik tidak tersedia untuk koneksi ini.</value>
+  </data>
+  <data name="CatalogParameterCountLimit" xml:space="preserve">
+    <value>Katalog routine mencapai batas aman jumlah parameter.</value>
+  </data>
+  <data name="CatalogRoutineArityContradicts" xml:space="preserve">
+    <value>Daftar routine mengecualikan “{routine}” karena jumlah argumennya bertentangan dengan parameternya.</value>
+  </data>
+  <data name="CatalogRoutineArityInvalid" xml:space="preserve">
+    <value>Daftar routine mengecualikan “{routine}” karena metadata jumlah argumennya tidak valid.</value>
+  </data>
+  <data name="CatalogRoutineArityTooLarge" xml:space="preserve">
+    <value>Daftar routine mengecualikan “{routine}” karena jumlah argumennya melampaui batas aman.</value>
+  </data>
+  <data name="CatalogRoutineBudgetSpent" xml:space="preserve">
+    <value>Katalog routine tidak lagi memiliki sisa anggaran metadata.</value>
+  </data>
+  <data name="CatalogRoutineCountLimit" xml:space="preserve">
+    <value>Katalog routine mencapai batas aman jumlah routine.</value>
+  </data>
+  <data name="CatalogRoutineLimit" xml:space="preserve">
+    <value>Katalog routine mencapai batas aman metadata.</value>
+  </data>
+  <data name="CatalogRoutineParametersInconsistent" xml:space="preserve">
+    <value>Daftar routine mengecualikan “{routine}” karena metadata parameternya tidak konsisten.</value>
+  </data>
+  <data name="CatalogRoutineSizeLimit" xml:space="preserve">
+    <value>Katalog routine mencapai batas aman ukuran metadata.</value>
+  </data>
+  <data name="CatalogRoutineTimedOut" xml:space="preserve">
+    <value>Ekstraksi routine berhenti setelah {seconds} detik.</value>
+  </data>
+  <data name="CatalogRoutinesUnavailable" xml:space="preserve">
+    <value>Metadata routine tidak tersedia untuk koneksi ini.</value>
+  </data>
+  <data name="CatalogSizeLimit" xml:space="preserve">
+    <value>Katalog mencapai batas aman ukuran metadata.</value>
+  </data>
+  <data name="CellEditorDialogName" xml:space="preserve">
+    <value>Dialog editor sel database</value>
+  </data>
+  <data name="CellEditorTitle" xml:space="preserve">
+    <value>Editor sel</value>
+  </data>
+  <data name="CellEditorValueName" xml:space="preserve">
+    <value>Nilai editor sel untuk {column}</value>
+  </data>
+  <data name="ChooseFileForColumnTitle" xml:space="preserve">
+    <value>Pilih file untuk “{column}”</value>
+  </data>
+  <data name="ChooseFilterColumnAndOperator" xml:space="preserve">
+    <value>Pilih kolom dan operator terlebih dahulu.</value>
+  </data>
+  <data name="ClearFilterName" xml:space="preserve">
+    <value>Hapus filter tabel</value>
+  </data>
+  <data name="ClipboardCopyTooLarge" xml:space="preserve">
+    <value>Data terlalu besar untuk papan klip. Ekspor halaman saat ini ke file sebagai gantinya.</value>
+  </data>
+  <data name="ClipboardNoText" xml:space="preserve">
+    <value>Papan klip tidak berisi teks.</value>
+  </data>
+  <data name="ClipboardValueTooLarge" xml:space="preserve">
+    <value>Nilai papan klip lebih besar dari 16 MiB.</value>
+  </data>
+  <data name="ClipboardWriteFailed" xml:space="preserve">
+    <value>Asura tidak dapat menyalin ke papan klip. {reason}</value>
+  </data>
+  <data name="CloseCellEditorName" xml:space="preserve">
+    <value>Tutup editor sel database</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Tutup panel Database</value>
+  </data>
+  <data name="CloseRowInspectorName" xml:space="preserve">
+    <value>Tutup inspektor baris</value>
+  </data>
+  <data name="CloseRowInspectorTooltip" xml:space="preserve">
+    <value>Tutup inspektor baris</value>
+  </data>
+  <data name="ColumnNotEditable" xml:space="preserve">
+    <value>{column} memerlukan nilai yang tidak dapat disunting dengan aman di sini. Sunting menggunakan SQL sebagai gantinya.</value>
+  </data>
+  <data name="ColumnNotNullable" xml:space="preserve">
+    <value>{column} tidak mengizinkan NULL.</value>
+  </data>
+  <data name="ColumnRequiresBoolean" xml:space="preserve">
+    <value>{column} memerlukan nilai true atau false.</value>
+  </data>
+  <data name="ColumnRequiresFile" xml:space="preserve">
+    <value>{column} memerlukan nilai file.</value>
+  </data>
+  <data name="ColumnRequiresValue" xml:space="preserve">
+    <value>{column} memerlukan sebuah nilai.</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Nama koneksi wajib diisi.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Terhubung ke {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Menghubungkan ke {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Tidak dapat terhubung ke {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Tidak ada koneksi</value>
+  </data>
+  <data name="ConnectionStringUnreadable" xml:space="preserve">
+    <value>Asura tidak dapat membaca string koneksi ini untuk {driver}. Periksa formatnya, atau pilih Parameter lalu isi kolom yang tersedia.</value>
+  </data>
+  <data name="ConnectionSummaryName" xml:space="preserve">
+    <value>Ringkasan koneksi</value>
+  </data>
+  <data name="CopyCellValue" xml:space="preserve">
+    <value>Salin nilai sel</value>
+  </data>
+  <data name="CopyCellValueName" xml:space="preserve">
+    <value>Salin nilai sel database yang aktif</value>
+  </data>
+  <data name="CopyColumnValues" xml:space="preserve">
+    <value>Salin semua nilai kolom</value>
+  </data>
+  <data name="CopyColumnValuesName" xml:space="preserve">
+    <value>Salin semua nilai di kolom database yang aktif</value>
+  </data>
+  <data name="CopyObjectNameName" xml:space="preserve">
+    <value>Salin nama objek ini</value>
+  </data>
+  <data name="CopyRow" xml:space="preserve">
+    <value>Salin baris</value>
+  </data>
+  <data name="CopyRowAs" xml:space="preserve">
+    <value>Salin baris sebagai</value>
+  </data>
+  <data name="CopyRowAsCsvName" xml:space="preserve">
+    <value>Salin baris database yang dipilih sebagai CSV</value>
+  </data>
+  <data name="CopyRowAsInsertName" xml:space="preserve">
+    <value>Salin baris database yang dipilih sebagai pernyataan SQL INSERT</value>
+  </data>
+  <data name="CopyRowAsInsertTooltip" xml:space="preserve">
+    <value>Salin INSERT yang dapat dijalankan untuk database aktif.</value>
+  </data>
+  <data name="CopyRowAsInsertUnavailable" xml:space="preserve">
+    <value>Menyalin sebagai INSERT memerlukan baris dari satu tabel saja.</value>
+  </data>
+  <data name="CopyRowAsJsonName" xml:space="preserve">
+    <value>Salin baris database yang dipilih sebagai JSON</value>
+  </data>
+  <data name="CopyRowAsName" xml:space="preserve">
+    <value>Salin baris database yang dipilih sebagai</value>
+  </data>
+  <data name="CopyRowFailed" xml:space="preserve">
+    <value>Asura tidak dapat menyalin baris yang dipilih. {reason}</value>
+  </data>
+  <data name="CopyRowName" xml:space="preserve">
+    <value>Salin baris database yang dipilih</value>
+  </data>
+  <data name="CopyValueFailed" xml:space="preserve">
+    <value>Asura tidak dapat menyalin nilai yang dipilih. {reason}</value>
+  </data>
+  <data name="CsvColumnNameTooLong" xml:space="preserve">
+    <value>Nama kolom di baris pertama file CSV lebih panjang dari {limit} karakter. Perpendek namanya, lalu impor lagi.</value>
+  </data>
+  <data name="CsvColumnNotText" xml:space="preserve">
+    <value>Kolom “{column}” tidak dapat menampung teks, sehingga tidak dapat diimpor dari CSV.</value>
+  </data>
+  <data name="CsvDuplicateColumns" xml:space="preserve">
+    <value>{count, plural, other {Nama kolom dalam file CSV harus unik, tetapi {names} muncul lebih dari satu kali. Ganti nama kolom yang berulang, lalu impor lagi.}}</value>
+  </data>
+  <data name="CsvEmpty" xml:space="preserve">
+    <value>File CSV kosong. Pilih file yang baris pertamanya berisi nama kolom.</value>
+  </data>
+  <data name="CsvFileTooLarge" xml:space="preserve">
+    <value>File CSV terlalu besar untuk diimpor. Impor file hingga 16 MB, atau pisahkan menjadi beberapa file yang lebih kecil.</value>
+  </data>
+  <data name="CsvGeneratedColumn" xml:space="preserve">
+    <value>Kolom CSV “{column}” diisi oleh database, sehingga tidak dapat diimpor.</value>
+  </data>
+  <data name="CsvMissingColumnName" xml:space="preserve">
+    <value>Setiap kolom memerlukan nama di baris pertama file CSV. Tambahkan nama yang belum ada, lalu impor lagi.</value>
+  </data>
+  <data name="CsvNoRows" xml:space="preserve">
+    <value>File CSV tidak memiliki baris data.</value>
+  </data>
+  <data name="CsvQuoteInsideValue" xml:space="preserve">
+    <value>File CSV memiliki tanda kutip di dalam nilai tanpa tanda kutip pada karakter ke-{position, number}. Apit nilai dengan tanda kutip dan gandakan tanda kutip di dalamnya, lalu impor lagi.</value>
+  </data>
+  <data name="CsvReadFailed" xml:space="preserve">
+    <value>Asura tidak dapat membaca file CSV. Pastikan file tersebut berupa teks yang dipisahkan koma dengan nama kolom di baris pertama, lalu impor lagi.</value>
+  </data>
+  <data name="CsvRowError" xml:space="preserve">
+    <value>Baris CSV {row, number}: {error}</value>
+  </data>
+  <data name="CsvRowWidthMismatch" xml:space="preserve">
+    <value>Baris {row, number} pada file CSV memiliki {values, plural, other {# nilai}}, sedangkan header memiliki {columns, plural, other {# kolom}}. Perbaiki baris tersebut, lalu impor lagi.</value>
+  </data>
+  <data name="CsvTextAfterQuote" xml:space="preserve">
+    <value>File CSV memiliki teks setelah tanda kutip penutup pada karakter ke-{position, number}. Perbaiki tanda kutipnya, lalu impor lagi.</value>
+  </data>
+  <data name="CsvTooLargeToStage" xml:space="preserve">
+    <value>Impor terlalu besar untuk disiapkan sekaligus. Impor lebih sedikit baris dalam satu waktu.</value>
+  </data>
+  <data name="CsvTooManyCells" xml:space="preserve">
+    <value>Impor akan mengubah lebih dari {limit} sel. Impor lebih sedikit baris dalam satu waktu.</value>
+  </data>
+  <data name="CsvTooManyColumns" xml:space="preserve">
+    <value>Satu baris pada file CSV memiliki lebih dari {count, plural, other {# kolom}}. Hapus kolom tambahan, lalu impor lagi.</value>
+  </data>
+  <data name="CsvTooManyRows" xml:space="preserve">
+    <value>File CSV memiliki lebih dari {limit} baris. Pisahkan menjadi beberapa file dengan jumlah baris maksimal tersebut, lalu impor satu per satu.</value>
+  </data>
+  <data name="CsvUnclosedQuote" xml:space="preserve">
+    <value>File CSV berakhir di dalam nilai yang dikutip. Tambahkan tanda kutip penutup yang hilang, lalu impor lagi.</value>
+  </data>
+  <data name="CsvUnknownColumn" xml:space="preserve">
+    <value>Kolom CSV “{column}” tidak ada di tabel ini.</value>
+  </data>
+  <data name="CurrentDatabaseName" xml:space="preserve">
+    <value>Database saat ini</value>
+  </data>
+  <data name="DatabasePerspectiveDiagram" xml:space="preserve">
+    <value>Diagram ER</value>
+  </data>
+  <data name="DatabasePerspectiveDiagramName" xml:space="preserve">
+    <value>Tampilkan diagram ER Mermaid database</value>
+  </data>
+  <data name="DatabasePerspectiveName" xml:space="preserve">
+    <value>Tampilan database</value>
+  </data>
+  <data name="DatabasePerspectiveObjects" xml:space="preserve">
+    <value>Objek</value>
+  </data>
+  <data name="DatabasePerspectiveObjectsName" xml:space="preserve">
+    <value>Tampilkan objek database</value>
+  </data>
+  <data name="DatabaseProfileValidationConnectionString" xml:space="preserve">
+    <value>Koneksi database yang disimpan memerlukan string koneksi.</value>
+  </data>
+  <data name="DatabaseProfileValidationInlineTunnel" xml:space="preserve">
+    <value>Tunnel database sebaris harus berupa endpoint SSH.</value>
+  </data>
+  <data name="DatabaseProfileValidationTunnelBoth" xml:space="preserve">
+    <value>Koneksi database dapat menggunakan tunnel melalui koneksi tersimpan atau tunnel miliknya sendiri, bukan keduanya.</value>
+  </data>
+  <data name="DeleteRow" xml:space="preserve">
+    <value>Hapus baris</value>
+  </data>
+  <data name="DeleteRowMenuName" xml:space="preserve">
+    <value>Hapus baris database yang dipilih dari menu konteks</value>
+  </data>
+  <data name="DeleteRowsMenu" xml:space="preserve">
+    <value>{count, plural, other {Hapus # baris}}</value>
+  </data>
+  <data name="DeleteRowsName" xml:space="preserve">
+    <value>Hapus baris database yang dipilih</value>
+  </data>
+  <data name="DeleteRowsTooltip" xml:space="preserve">
+    <value>Hapus baris yang dipilih</value>
+  </data>
+  <data name="DiagramChangedWhileSaving" xml:space="preserve">
+    <value>Diagram database berubah saat dialog simpan terbuka. Simpan lagi.</value>
+  </data>
+  <data name="DiagramCopyFailed" xml:space="preserve">
+    <value>Asura tidak dapat menyalin diagram. {reason}</value>
+  </data>
+  <data name="DiagramCopySource" xml:space="preserve">
+    <value>Salin sumber</value>
+  </data>
+  <data name="DiagramCopySourceName" xml:space="preserve">
+    <value>Salin sumber diagram ER Mermaid</value>
+  </data>
+  <data name="DiagramCopySvg" xml:space="preserve">
+    <value>Salin SVG</value>
+  </data>
+  <data name="DiagramCopySvgName" xml:space="preserve">
+    <value>Salin SVG diagram ER Mermaid yang telah dirender</value>
+  </data>
+  <data name="DiagramFit" xml:space="preserve">
+    <value>Sesuaikan</value>
+  </data>
+  <data name="DiagramFitName" xml:space="preserve">
+    <value>Sesuaikan ukuran diagram ER</value>
+  </data>
+  <data name="DiagramFitTooltip" xml:space="preserve">
+    <value>Sesuaikan seluruh diagram</value>
+  </data>
+  <data name="DiagramMustRenderForSvg" xml:space="preserve">
+    <value>Diagram harus selesai dirender sebelum dapat diekspor sebagai SVG. Pilih Mermaid Markdown untuk mengekspor skema lengkap tanpa merender.</value>
+  </data>
+  <data name="DiagramName" xml:space="preserve">
+    <value>Diagram ER Mermaid yang dirender</value>
+  </data>
+  <data name="DiagramRenderFailed" xml:space="preserve">
+    <value>Asura tidak dapat menggambar diagram ER. {reason}</value>
+  </data>
+  <data name="DiagramSave" xml:space="preserve">
+    <value>Simpan…</value>
+  </data>
+  <data name="DiagramSaveFailed" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan diagram. {reason}</value>
+  </data>
+  <data name="DiagramSaveName" xml:space="preserve">
+    <value>Simpan diagram ER Mermaid</value>
+  </data>
+  <data name="DiagramStoppedResponding" xml:space="preserve">
+    <value>Diagram berhenti merespons. Buka kembali untuk menggambarnya lagi.</value>
+  </data>
+  <data name="DiagramTooLargeForClipboard" xml:space="preserve">
+    <value>Diagram ini terlalu besar untuk papan klip. Simpan ke file untuk menyimpan seluruh diagram.</value>
+  </data>
+  <data name="DiagramZoomInName" xml:space="preserve">
+    <value>Perbesar diagram ER</value>
+  </data>
+  <data name="DiagramZoomInTooltip" xml:space="preserve">
+    <value>Perbesar</value>
+  </data>
+  <data name="DiagramZoomOutName" xml:space="preserve">
+    <value>Perkecil diagram ER</value>
+  </data>
+  <data name="DiagramZoomOutTooltip" xml:space="preserve">
+    <value>Perkecil</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Putuskan</value>
+  </data>
+  <data name="DriverDatabasePathLabel" xml:space="preserve">
+    <value>Jalur database</value>
+  </data>
+  <data name="DriverServiceLabel" xml:space="preserve">
+    <value>Layanan</value>
+  </data>
+  <data name="DuplicateRow" xml:space="preserve">
+    <value>Duplikatkan baris</value>
+  </data>
+  <data name="DuplicateRowName" xml:space="preserve">
+    <value>Duplikatkan baris database yang dipilih</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Sunting koneksi database ini</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Sunting koneksi…</value>
+  </data>
+  <data name="EditingInnoDbOnly" xml:space="preserve">
+    <value>Hanya tabel InnoDB transaksional yang mendukung penyuntingan baris yang aman.</value>
+  </data>
+  <data name="EditingKeyNotParameterizable" xml:space="preserve">
+    <value>Tipe primary key ini tidak dapat diparameterisasi dengan aman.</value>
+  </data>
+  <data name="EditingNeedsPrimaryKey" xml:space="preserve">
+    <value>Primary key diperlukan untuk penyuntingan baris yang aman.</value>
+  </data>
+  <data name="EditingNotAdvertised" xml:space="preserve">
+    <value>Database ini tidak menyatakan dukungan untuk penyuntingan baris yang aman.</value>
+  </data>
+  <data name="EditingRowChanged" xml:space="preserve">
+    <value>Baris telah berubah sejak dimuat.</value>
+  </data>
+  <data name="EditingViewsReadOnly" xml:space="preserve">
+    <value>View bersifat hanya baca.</value>
+  </data>
+  <data name="EmptyResultHint" xml:space="preserve">
+    <value>Hubungkan, lalu jalankan pernyataan atau pilih objek untuk melihat pratinjau barisnya.</value>
+  </data>
+  <data name="EnterConnectionStringFirst" xml:space="preserve">
+    <value>Masukkan string koneksi terlebih dahulu.</value>
+  </data>
+  <data name="EnterConnectionStringOrUrl" xml:space="preserve">
+    <value>Masukkan string koneksi atau URL terlebih dahulu.</value>
+  </data>
+  <data name="EnterStatement" xml:space="preserve">
+    <value>Masukkan pernyataan untuk dijalankan.</value>
+  </data>
+  <data name="ErrorConnectionLost" xml:space="preserve">
+    <value>Koneksi ke database terputus.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Kesalahan database</value>
+  </data>
+  <data name="ErrorOutcomeUnknown" xml:space="preserve">
+    <value>Asura kehilangan kontak dengan database sebelum hasilnya dikonfirmasi, sehingga perubahan mungkin sudah atau belum dilakukan. Muat ulang data dan periksa sebelum mencoba lagi.</value>
+  </data>
+  <data name="ErrorReconnectNextStep" xml:space="preserve">
+    <value>Hubungkan ulang, lalu coba lagi.</value>
+  </data>
+  <data name="ErrorSecureConnection" xml:space="preserve">
+    <value>Asura tidak dapat menyiapkan koneksi aman. Periksa pengaturan TLS koneksi, lalu coba lagi.</value>
+  </data>
+  <data name="ErrorServerSaid" xml:space="preserve">
+    <value>Database menjawab: {reason}</value>
+  </data>
+  <data name="ErrorServerUnreachable" xml:space="preserve">
+    <value>Asura tidak dapat menjangkau server database. Periksa host dan port serta pastikan server sedang berjalan, lalu hubungkan kembali.</value>
+  </data>
+  <data name="ErrorStatementsMayHaveRun" xml:space="preserve">
+    <value>Pernyataan sebelumnya mungkin sudah dijalankan. Periksa database sebelum menjalankannya lagi.</value>
+  </data>
+  <data name="ErrorTimedOut" xml:space="preserve">
+    <value>Database tidak merespons tepat waktu.</value>
+  </data>
+  <data name="ErrorTimedOutNextStep" xml:space="preserve">
+    <value>Periksa koneksi, lalu coba lagi.</value>
+  </data>
+  <data name="ExpandedCellEditorName" xml:space="preserve">
+    <value>Editor sel diperluas</value>
+  </data>
+  <data name="ExportChooseFolder" xml:space="preserve">
+    <value>Pilih folder tujuan ekspor halaman.</value>
+  </data>
+  <data name="ExportLocationUnsafe" xml:space="preserve">
+    <value>Lokasi ini tidak dapat diganti dengan aman. Pilih folder di komputer ini agar ekspor yang terhenti tidak merusak file yang sudah ada.</value>
+  </data>
+  <data name="ExportPage" xml:space="preserve">
+    <value>Ekspor halaman…</value>
+  </data>
+  <data name="ExportPageChanged" xml:space="preserve">
+    <value>Halaman database berubah saat dialog simpan terbuka. Mulai ekspor lagi.</value>
+  </data>
+  <data name="ExportPageDialogTitle" xml:space="preserve">
+    <value>Ekspor halaman</value>
+  </data>
+  <data name="ExportPageFailed" xml:space="preserve">
+    <value>Asura tidak dapat mengekspor halaman. {reason}</value>
+  </data>
+  <data name="ExportPageName" xml:space="preserve">
+    <value>Ekspor halaman database saat ini</value>
+  </data>
+  <data name="ExportUnsupportedExtension" xml:space="preserve">
+    <value>Asura tidak dapat mengekspor halaman sebagai file “{extension}”. Gunakan nama yang berakhiran .csv atau .json.</value>
+  </data>
+  <data name="FailedConnect" xml:space="preserve">
+    <value>Asura tidak dapat terhubung ke database.</value>
+  </data>
+  <data name="FailedLoadRows" xml:space="preserve">
+    <value>Asura tidak dapat memuat baris.</value>
+  </data>
+  <data name="FailedOpenDiagram" xml:space="preserve">
+    <value>Asura tidak dapat membuka diagram.</value>
+  </data>
+  <data name="FailedOpenValue" xml:space="preserve">
+    <value>Asura tidak dapat membuka nilai lengkapnya.</value>
+  </data>
+  <data name="FailedReloadAfterSave" xml:space="preserve">
+    <value>Perubahan telah disimpan, tetapi Asura tidak dapat memuat ulang baris.</value>
+  </data>
+  <data name="FailedRunStatement" xml:space="preserve">
+    <value>Asura tidak dapat menjalankan pernyataan.</value>
+  </data>
+  <data name="FailedSaveChanges" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan perubahan.</value>
+  </data>
+  <data name="FieldDatabaseLabel" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="FilePathRequired" xml:space="preserve">
+    <value>Jalur file database wajib diisi.</value>
+  </data>
+  <data name="FileTypeCsv" xml:space="preserve">
+    <value>Data CSV</value>
+  </data>
+  <data name="FileTypeJson" xml:space="preserve">
+    <value>Data JSON</value>
+  </data>
+  <data name="FileTypeMermaidMarkdown" xml:space="preserve">
+    <value>Mermaid Markdown</value>
+  </data>
+  <data name="FileTypeSvgDiagram" xml:space="preserve">
+    <value>Diagram SVG</value>
+  </data>
+  <data name="FilterColumnGone" xml:space="preserve">
+    <value>Kolom “{column}” tidak lagi tersedia.</value>
+  </data>
+  <data name="FilterColumnName" xml:space="preserve">
+    <value>Kolom filter</value>
+  </data>
+  <data name="FilterColumnWatermark" xml:space="preserve">
+    <value>Kolom</value>
+  </data>
+  <data name="FilterConditionEnabledName" xml:space="preserve">
+    <value>Sertakan kondisi filter ini</value>
+  </data>
+  <data name="FilterConditionEnabledTooltip" xml:space="preserve">
+    <value>Sertakan kondisi ini saat filter diterapkan</value>
+  </data>
+  <data name="FilterListCount" xml:space="preserve">
+    <value>Filter IN memerlukan antara 1 hingga {max} nilai yang dipisahkan koma.</value>
+  </data>
+  <data name="FilterListTooLong" xml:space="preserve">
+    <value>Daftar filter dibatasi hingga 64 KiB teks.</value>
+  </data>
+  <data name="FilterOperatorAtLeast" xml:space="preserve">
+    <value>Minimal</value>
+  </data>
+  <data name="FilterOperatorAtMost" xml:space="preserve">
+    <value>Maksimal</value>
+  </data>
+  <data name="FilterOperatorContains" xml:space="preserve">
+    <value>Berisi</value>
+  </data>
+  <data name="FilterOperatorEndsWith" xml:space="preserve">
+    <value>Berakhiran</value>
+  </data>
+  <data name="FilterOperatorEqual" xml:space="preserve">
+    <value>Sama dengan</value>
+  </data>
+  <data name="FilterOperatorGreaterThan" xml:space="preserve">
+    <value>Lebih besar dari</value>
+  </data>
+  <data name="FilterOperatorIn" xml:space="preserve">
+    <value>Termasuk dalam</value>
+  </data>
+  <data name="FilterOperatorIsNotNull" xml:space="preserve">
+    <value>Bukan NULL</value>
+  </data>
+  <data name="FilterOperatorIsNull" xml:space="preserve">
+    <value>Adalah NULL</value>
+  </data>
+  <data name="FilterOperatorLessThan" xml:space="preserve">
+    <value>Lebih kecil dari</value>
+  </data>
+  <data name="FilterOperatorName" xml:space="preserve">
+    <value>Operator filter</value>
+  </data>
+  <data name="FilterOperatorNotContains" xml:space="preserve">
+    <value>Tidak berisi</value>
+  </data>
+  <data name="FilterOperatorNotEqual" xml:space="preserve">
+    <value>Tidak sama dengan</value>
+  </data>
+  <data name="FilterOperatorNotIn" xml:space="preserve">
+    <value>Tidak termasuk dalam</value>
+  </data>
+  <data name="FilterOperatorStartsWith" xml:space="preserve">
+    <value>Berawalan</value>
+  </data>
+  <data name="FilterOperatorWatermark" xml:space="preserve">
+    <value>Operator</value>
+  </data>
+  <data name="FilterToggle" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="FilterValueName" xml:space="preserve">
+    <value>Nilai filter</value>
+  </data>
+  <data name="ImportBusy" xml:space="preserve">
+    <value>Baris belum dapat diimpor saat ini. Coba lagi setelah perubahan saat ini selesai.</value>
+  </data>
+  <data name="ImportCsv" xml:space="preserve">
+    <value>Impor CSV…</value>
+  </data>
+  <data name="ImportCsvDialogTitle" xml:space="preserve">
+    <value>Impor baris CSV</value>
+  </data>
+  <data name="ImportCsvFailed" xml:space="preserve">
+    <value>Asura tidak dapat mengimpor file CSV. {reason}</value>
+  </data>
+  <data name="ImportCsvName" xml:space="preserve">
+    <value>Impor baris database dari CSV</value>
+  </data>
+  <data name="ImportPageChangedWhileOpen" xml:space="preserve">
+    <value>Halaman database berubah saat file CSV terbuka. Mulai impor lagi.</value>
+  </data>
+  <data name="ImportPageChangedWhileReading" xml:space="preserve">
+    <value>Halaman database berubah saat file CSV sedang dibaca. Mulai impor lagi.</value>
+  </data>
+  <data name="ImportedPanelNeedsConnection" xml:space="preserve">
+    <value>Panel database yang diimpor ini memerlukan koneksi. Target lokal perangkat dan kredensialnya tidak ikut diimpor.</value>
+  </data>
+  <data name="IndexesColumnsHeader" xml:space="preserve">
+    <value>Kolom</value>
+  </data>
+  <data name="IndexesGridName" xml:space="preserve">
+    <value>Indeks objek database</value>
+  </data>
+  <data name="IndexesNameHeader" xml:space="preserve">
+    <value>Indeks</value>
+  </data>
+  <data name="IndexesPredicateHeader" xml:space="preserve">
+    <value>Predikat atau ekspresi</value>
+  </data>
+  <data name="IndexesStatusHeader" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="IndexesUniqueHeader" xml:space="preserve">
+    <value>Unik</value>
+  </data>
+  <data name="InsertValueUnsafe" xml:space="preserve">
+    <value>Nilai pada “{column}” tidak dapat ditulis dengan aman ke dalam skrip INSERT. Salin baris dengan cara lain, misalnya CSV.</value>
+  </data>
+  <data name="InspectorApplyFieldName" xml:space="preserve">
+    <value>Terapkan {name}</value>
+  </data>
+  <data name="InspectorApplyValueTooltip" xml:space="preserve">
+    <value>Terapkan (menyiapkan perubahan; Simpan untuk menerapkan ke baris)</value>
+  </data>
+  <data name="InspectorCopyAsCsvName" xml:space="preserve">
+    <value>Salin baris sebagai CSV</value>
+  </data>
+  <data name="InspectorCopyAsInsertName" xml:space="preserve">
+    <value>Salin baris sebagai pernyataan SQL INSERT</value>
+  </data>
+  <data name="InspectorCopyAsInsertTooltip" xml:space="preserve">
+    <value>INSERT yang dapat dijalankan untuk database aktif</value>
+  </data>
+  <data name="InspectorCopyAsJsonName" xml:space="preserve">
+    <value>Salin baris sebagai JSON</value>
+  </data>
+  <data name="InspectorCopyAsLabel" xml:space="preserve">
+    <value>Salin sebagai</value>
+  </data>
+  <data name="InspectorCopyAsName" xml:space="preserve">
+    <value>Salin baris dalam format lain</value>
+  </data>
+  <data name="InspectorCopyAsTooltip" xml:space="preserve">
+    <value>Salin baris ini dalam format lain</value>
+  </data>
+  <data name="InspectorDraftValueName" xml:space="preserve">
+    <value>Nilai draf untuk {name}</value>
+  </data>
+  <data name="InspectorEditFieldName" xml:space="preserve">
+    <value>Sunting {name}</value>
+  </data>
+  <data name="InspectorEditValueTooltip" xml:space="preserve">
+    <value>Sunting nilai ini</value>
+  </data>
+  <data name="InspectorRevertFieldName" xml:space="preserve">
+    <value>Kembalikan {name}</value>
+  </data>
+  <data name="InspectorRevertValueTooltip" xml:space="preserve">
+    <value>Kembalikan suntingan ini</value>
+  </data>
+  <data name="InvalidValueBoolean" xml:space="preserve">
+    <value>“{value}” bukan true atau false.</value>
+  </data>
+  <data name="InvalidValueDate" xml:space="preserve">
+    <value>“{value}” bukan tanggal yang valid, seperti 2026-10-08.</value>
+  </data>
+  <data name="InvalidValueDuration" xml:space="preserve">
+    <value>“{value}” bukan durasi yang valid, seperti 01:30:00.</value>
+  </data>
+  <data name="InvalidValueGuid" xml:space="preserve">
+    <value>“{value}” bukan UUID yang valid.</value>
+  </data>
+  <data name="InvalidValueInteger" xml:space="preserve">
+    <value>“{value}” bukan bilangan bulat.</value>
+  </data>
+  <data name="InvalidValueJson" xml:space="preserve">
+    <value>“{value}” bukan JSON yang valid.</value>
+  </data>
+  <data name="InvalidValueNumber" xml:space="preserve">
+    <value>“{value}” bukan angka yang valid.</value>
+  </data>
+  <data name="InvalidValueOther" xml:space="preserve">
+    <value>“{value}” bukan nilai yang diterima oleh kolom ini.</value>
+  </data>
+  <data name="InvalidValueTime" xml:space="preserve">
+    <value>“{value}” bukan waktu yang valid, seperti 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestamp" xml:space="preserve">
+    <value>“{value}” bukan tanggal dan waktu yang valid, seperti 2026-10-08 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestampWithZone" xml:space="preserve">
+    <value>“{value}” bukan tanggal dan waktu dengan zona waktu yang valid, seperti 2026-10-08 14:30:00+02:00.</value>
+  </data>
+  <data name="InvalidValueUnsignedInteger" xml:space="preserve">
+    <value>“{value}” bukan bilangan bulat bernilai 0 atau lebih.</value>
+  </data>
+  <data name="JsonExportDuplicateColumn" xml:space="preserve">
+    <value>Ekspor JSON memerlukan nama kolom yang unik, sedangkan “{column}” muncul lebih dari satu kali. Ekspor sebagai CSV sebagai gantinya.</value>
+  </data>
+  <data name="KillSwitchBlocking" xml:space="preserve">
+    <value>Rute ruang kerja sedang terputus, dan kill switch memblokir lalu lintas hingga kembali normal. Hubungkan ulang jaringan ruang kerja, atau matikan kill switch di Pengaturan Ruang Kerja, lalu coba lagi.</value>
+  </data>
+  <data name="NextPageName" xml:space="preserve">
+    <value>Tampilkan halaman database berikutnya</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Halaman berikutnya</value>
+  </data>
+  <data name="NextStepCheckConnection" xml:space="preserve">
+    <value>Periksa pengaturan koneksi, lalu hubungkan kembali.</value>
+  </data>
+  <data name="NextStepCheckFilters" xml:space="preserve">
+    <value>Periksa filter dan pengurutan, lalu coba lagi.</value>
+  </data>
+  <data name="NextStepCorrectValues" xml:space="preserve">
+    <value>Suntingan Anda tetap disimpan. Perbaiki nilainya, lalu simpan lagi.</value>
+  </data>
+  <data name="NextStepReloadTable" xml:space="preserve">
+    <value>Muat ulang tabel untuk melihatnya.</value>
+  </data>
+  <data name="NextStepSaveAgain" xml:space="preserve">
+    <value>Suntingan Anda tetap disimpan. Simpan lagi; jika terus gagal, hubungkan ulang.</value>
+  </data>
+  <data name="NextStepTryAgain" xml:space="preserve">
+    <value>Coba lagi; jika terus gagal, hubungkan ulang.</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Tidak ada koneksi — pilih salah satu dari menu koneksi.</value>
+  </data>
+  <data name="ObjectActionsName" xml:space="preserve">
+    <value>Tindakan objek database</value>
+  </data>
+  <data name="ObjectCount" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada objek} other {# objek}}</value>
+  </data>
+  <data name="ObjectFilterName" xml:space="preserve">
+    <value>Filter objek database</value>
+  </data>
+  <data name="ObjectFilterWatermark" xml:space="preserve">
+    <value>Filter objek</value>
+  </data>
+  <data name="ObjectKindTable" xml:space="preserve">
+    <value>Tabel</value>
+  </data>
+  <data name="ObjectKindView" xml:space="preserve">
+    <value>View</value>
+  </data>
+  <data name="ObjectListSplitterName" xml:space="preserve">
+    <value>Ubah ukuran daftar objek database</value>
+  </data>
+  <data name="ObjectPerspectiveData" xml:space="preserve">
+    <value>Data</value>
+  </data>
+  <data name="ObjectPerspectiveDataName" xml:space="preserve">
+    <value>Tampilkan data tabel</value>
+  </data>
+  <data name="ObjectPerspectiveIndexes" xml:space="preserve">
+    <value>Indeks</value>
+  </data>
+  <data name="ObjectPerspectiveIndexesName" xml:space="preserve">
+    <value>Tampilkan indeks tabel</value>
+  </data>
+  <data name="ObjectPerspectiveName" xml:space="preserve">
+    <value>Tampilan objek</value>
+  </data>
+  <data name="ObjectPerspectiveStructure" xml:space="preserve">
+    <value>Struktur</value>
+  </data>
+  <data name="ObjectPerspectiveStructureName" xml:space="preserve">
+    <value>Tampilkan struktur tabel</value>
+  </data>
+  <data name="ObjectPickerName" xml:space="preserve">
+    <value>Pilih objek database</value>
+  </data>
+  <data name="ObjectPickerPlaceholder" xml:space="preserve">
+    <value>Objek</value>
+  </data>
+  <data name="OpenCellEditor" xml:space="preserve">
+    <value>Buka editor sel…</value>
+  </data>
+  <data name="OpenCellEditorName" xml:space="preserve">
+    <value>Buka sel database aktif di editor sel</value>
+  </data>
+  <data name="OpenInNewPanel" xml:space="preserve">
+    <value>Buka di panel baru</value>
+  </data>
+  <data name="OpenInNewPanelName" xml:space="preserve">
+    <value>Buka objek ini di panel baru di samping panel ini</value>
+  </data>
+  <data name="OpenInNewTab" xml:space="preserve">
+    <value>Buka di tab baru</value>
+  </data>
+  <data name="OpenInNewTabName" xml:space="preserve">
+    <value>Buka objek ini di tab baru</value>
+  </data>
+  <data name="OpenInViewer" xml:space="preserve">
+    <value>Buka di penampil</value>
+  </data>
+  <data name="OpenInViewerName" xml:space="preserve">
+    <value>Buka database ini di tab Database</value>
+  </data>
+  <data name="OpenInViewerTooltip" xml:space="preserve">
+    <value>Buka database ini di tab penampil penuh</value>
+  </data>
+  <data name="OpenObjectName" xml:space="preserve">
+    <value>Buka {name}</value>
+  </data>
+  <data name="OpenStructure" xml:space="preserve">
+    <value>Buka struktur</value>
+  </data>
+  <data name="OpenStructureName" xml:space="preserve">
+    <value>Buka struktur objek ini</value>
+  </data>
+  <data name="OracleEmptyText" xml:space="preserve">
+    <value>Oracle menyimpan teks kosong sebagai NULL. Masukkan nilai untuk “{column}”, atau atur ke NULL.</value>
+  </data>
+  <data name="OtherCount" xml:space="preserve">
+    <value>{count, plural, other {# lainnya}}</value>
+  </data>
+  <data name="OverviewSchemaHeader" xml:space="preserve">
+    <value>Skema</value>
+  </data>
+  <data name="PageEmptySummary" xml:space="preserve">
+    <value>Tidak ada baris · {elapsed} ms</value>
+  </data>
+  <data name="PagePosition" xml:space="preserve">
+    <value>Halaman {page, number}</value>
+  </data>
+  <data name="PagePositionName" xml:space="preserve">
+    <value>Posisi halaman database</value>
+  </data>
+  <data name="PagePositionOfTotal" xml:space="preserve">
+    <value>Halaman {page, number} dari {pages, number}</value>
+  </data>
+  <data name="PageSizeOutOfRange" xml:space="preserve">
+    <value>Ukuran halaman harus antara 1 dan {max}.</value>
+  </data>
+  <data name="PageSummary" xml:space="preserve">
+    <value>Baris {first, number}–{last, number} · {elapsed} ms</value>
+  </data>
+  <data name="PageTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, other {# baris pertama · paginasi memerlukan primary key · {elapsed} ms}}</value>
+  </data>
+  <data name="PanelKindLabel" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Panel database</value>
+  </data>
+  <data name="PasswordPromptBody" xml:space="preserve">
+    <value>Koneksi ini disimpan tanpa kata sandi. Kata sandi yang Anda masukkan hanya digunakan untuk sesi ini.</value>
+  </data>
+  <data name="PasswordPromptCancelName" xml:space="preserve">
+    <value>Batalkan permintaan kata sandi</value>
+  </data>
+  <data name="PasswordPromptConnectName" xml:space="preserve">
+    <value>Hubungkan dengan kata sandi ini</value>
+  </data>
+  <data name="PasswordPromptFallbackName" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="PasswordPromptFieldName" xml:space="preserve">
+    <value>Kata sandi database</value>
+  </data>
+  <data name="PasswordPromptFieldNameFor" xml:space="preserve">
+    <value>Kata sandi {name}</value>
+  </data>
+  <data name="PasswordPromptSaveBody" xml:space="preserve">
+    <value>Gunakan kata sandi ini untuk sesi saat ini, atau simpan secara aman untuk koneksi mendatang.</value>
+  </data>
+  <data name="PasswordPromptSavePasswordName" xml:space="preserve">
+    <value>Simpan kata sandi di {store}</value>
+  </data>
+  <data name="PasswordPromptTitle" xml:space="preserve">
+    <value>Kata sandi database</value>
+  </data>
+  <data name="PasswordPromptTitleFor" xml:space="preserve">
+    <value>Kata sandi {name}</value>
+  </data>
+  <data name="PasteCell" xml:space="preserve">
+    <value>Tempel</value>
+  </data>
+  <data name="PasteCellName" xml:space="preserve">
+    <value>Tempel nilai sel database dari papan klip</value>
+  </data>
+  <data name="PasteFailed" xml:space="preserve">
+    <value>Asura tidak dapat menempel dari papan klip. {reason}</value>
+  </data>
+  <data name="PendingChangesBeforeConnectionChange" xml:space="preserve">
+    <value>Simpan atau kembalikan perubahan baris yang tertunda sebelum mengubah koneksi.</value>
+  </data>
+  <data name="PendingChangesBeforeDatabaseSwitch" xml:space="preserve">
+    <value>Simpan atau kembalikan perubahan baris yang tertunda sebelum beralih database.</value>
+  </data>
+  <data name="PendingChangesBeforeDisconnect" xml:space="preserve">
+    <value>Simpan atau kembalikan perubahan baris yang tertunda sebelum memutuskan koneksi.</value>
+  </data>
+  <data name="PendingChangesBeforeDriverChange" xml:space="preserve">
+    <value>Simpan atau kembalikan perubahan baris yang tertunda sebelum mengubah driver database.</value>
+  </data>
+  <data name="PendingChangesBeforeLeavingObject" xml:space="preserve">
+    <value>Simpan atau kembalikan perubahan baris yang tertunda sebelum meninggalkan objek ini.</value>
+  </data>
+  <data name="PendingChangesBeforeOpeningObject" xml:space="preserve">
+    <value>Simpan atau kembalikan perubahan baris yang tertunda sebelum membuka objek lain.</value>
+  </data>
+  <data name="PendingChangesBeforeReconnect" xml:space="preserve">
+    <value>Simpan atau kembalikan perubahan baris yang tertunda sebelum menghubungkan ulang.</value>
+  </data>
+  <data name="PendingChangesBeforeRouteChange" xml:space="preserve">
+    <value>Simpan atau kembalikan perubahan baris yang tertunda sebelum mengubah rute koneksi.</value>
+  </data>
+  <data name="PendingChangesBeforeRunningSql" xml:space="preserve">
+    <value>Simpan atau kembalikan perubahan baris yang tertunda sebelum menjalankan SQL.</value>
+  </data>
+  <data name="PendingChangesFirst" xml:space="preserve">
+    <value>Simpan atau kembalikan perubahan baris yang tertunda terlebih dahulu.</value>
+  </data>
+  <data name="PortOutOfRange" xml:space="preserve">
+    <value>Port harus berupa angka antara 1 dan 65535.</value>
+  </data>
+  <data name="PreviousPageName" xml:space="preserve">
+    <value>Tampilkan halaman database sebelumnya</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Halaman sebelumnya</value>
+  </data>
+  <data name="QueryResultsTitle" xml:space="preserve">
+    <value>Hasil kueri</value>
+  </data>
+  <data name="QuerySummary" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada baris · {elapsed} ms} other {# baris · {elapsed} ms}}</value>
+  </data>
+  <data name="QueryTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, other {# baris pertama (terpotong) · {elapsed} ms}}</value>
+  </data>
+  <data name="QuickFilter" xml:space="preserve">
+    <value>Filter cepat</value>
+  </data>
+  <data name="QuickFilterContains" xml:space="preserve">
+    <value>{column} berisi {value}</value>
+  </data>
+  <data name="QuickFilterHasPrefix" xml:space="preserve">
+    <value>{column} berawalan {value}</value>
+  </data>
+  <data name="QuickFilterHasSuffix" xml:space="preserve">
+    <value>{column} berakhiran {value}</value>
+  </data>
+  <data name="QuickFilterItemName" xml:space="preserve">
+    <value>Filter cepat {column} menggunakan {filterOperator}</value>
+  </data>
+  <data name="QuickFilterName" xml:space="preserve">
+    <value>Filter cepat sel database yang aktif</value>
+  </data>
+  <data name="QuickFilterNoValue" xml:space="preserve">
+    <value>{column} tidak berisi nilai filter yang valid.</value>
+  </data>
+  <data name="QuickFilterNotContains" xml:space="preserve">
+    <value>{column} tidak berisi {value}</value>
+  </data>
+  <data name="QuickFilterUnavailable" xml:space="preserve">
+    <value>{filterOperator} tidak tersedia untuk {column}.</value>
+  </data>
+  <data name="ReadOnlyDisplayOnlyKey" xml:space="preserve">
+    <value>Nilai primary key ini tidak dapat disunting dengan aman di sini. Sunting menggunakan SQL sebagai gantinya.</value>
+  </data>
+  <data name="ReadOnlyQueryNotOneTable" xml:space="preserve">
+    <value>Hasil kueri ini tidak memetakan tepat ke satu tabel yang dapat disunting.</value>
+  </data>
+  <data name="ReadOnlyReasonName" xml:space="preserve">
+    <value>Alasan database hanya baca</value>
+  </data>
+  <data name="ReadOnlyRunPreview" xml:space="preserve">
+    <value>Jalankan pratinjau tabel untuk menyunting baris.</value>
+  </data>
+  <data name="ReadOnlyStatementResult" xml:space="preserve">
+    <value>Hasil pernyataan ini dapat disalin atau diekspor, tetapi tidak dapat dijalankan ulang, difilter, diurutkan, atau disunting dengan aman.</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>Hubungkan ulang</value>
+  </data>
+  <data name="RecoveryError" xml:space="preserve">
+    <value>Asura tidak dapat memulihkan koneksi database. Buka kunci {store} dan coba lagi, atau pilih koneksi lagi.</value>
+  </data>
+  <data name="RecoveryFailed" xml:space="preserve">
+    <value>Asura tidak dapat memulihkan koneksi database ini dari {store}. Buka kunci {store} dan coba lagi, atau pilih koneksi lagi.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Koneksi database</value>
+  </data>
+  <data name="RecoveryRestoring" xml:space="preserve">
+    <value>Memulihkan koneksi database dari {store}…</value>
+  </data>
+  <data name="RefreshPageName" xml:space="preserve">
+    <value>Muat ulang halaman database saat ini</value>
+  </data>
+  <data name="RemoveFilterConditionName" xml:space="preserve">
+    <value>Hapus kondisi filter ini</value>
+  </data>
+  <data name="RemoveFilterConditionTooltip" xml:space="preserve">
+    <value>Hapus kondisi ini</value>
+  </data>
+  <data name="RevertChanges" xml:space="preserve">
+    <value>Kembalikan</value>
+  </data>
+  <data name="RevertChangesName" xml:space="preserve">
+    <value>Kembalikan perubahan database yang belum disimpan</value>
+  </data>
+  <data name="RevertChangesTooltip" xml:space="preserve">
+    <value>Kembalikan perubahan yang belum disimpan</value>
+  </data>
+  <data name="RowCountPlain" xml:space="preserve">
+    <value>{count, plural, other {# baris}}</value>
+  </data>
+  <data name="RowsAffectedSummary" xml:space="preserve">
+    <value>{count, plural, other {# baris terpengaruh · {elapsed} ms}}</value>
+  </data>
+  <data name="RowsContextMenuName" xml:space="preserve">
+    <value>Menu konteks baris database</value>
+  </data>
+  <data name="RowsGridName" xml:space="preserve">
+    <value>Baris database</value>
+  </data>
+  <data name="RowsPerPageHelp" xml:space="preserve">
+    <value>Masukkan nilai dari 1 hingga 5000, lalu tekan Enter</value>
+  </data>
+  <data name="RowsPerPageLabel" xml:space="preserve">
+    <value>Baris per halaman:</value>
+  </data>
+  <data name="RowsPerPageName" xml:space="preserve">
+    <value>Batas baris halaman database</value>
+  </data>
+  <data name="RowsPerPageTooltip" xml:space="preserve">
+    <value>Baris per halaman, dari 1 hingga 5000</value>
+  </data>
+  <data name="RunSqlName" xml:space="preserve">
+    <value>Jalankan pernyataan SQL</value>
+  </data>
+  <data name="SaveChangesName" xml:space="preserve">
+    <value>Simpan perubahan database</value>
+  </data>
+  <data name="SaveChangesTooltip" xml:space="preserve">
+    <value>Simpan perubahan</value>
+  </data>
+  <data name="SaveConflict" xml:space="preserve">
+    <value>Baris telah berubah di database. Muat ulang sebelum menyimpan lagi.</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan koneksi di {store}. Koneksi yang tersimpan sebelumnya tidak berubah.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan koneksi di {store}. Koneksi yang tersimpan sebelumnya tidak berubah. Anda mungkin perlu menghapus kredensial pemulihan yang tidak terpakai di Keamanan &amp; Rahasia.</value>
+  </data>
+  <data name="SaveDiagramDialogTitle" xml:space="preserve">
+    <value>Simpan diagram ER</value>
+  </data>
+  <data name="SavedChanges" xml:space="preserve">
+    <value>{count, plural, other {# perubahan disimpan}}</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Pilih koneksi</value>
+  </data>
+  <data name="SelectedFileTooLarge" xml:space="preserve">
+    <value>File yang dipilih lebih besar dari 16 MiB.</value>
+  </data>
+  <data name="SelectedRowTitle" xml:space="preserve">
+    <value>Baris {row, number}</value>
+  </data>
+  <data name="SelectedRowsTitle" xml:space="preserve">
+    <value>Baris {row, number} · {count, number} dipilih</value>
+  </data>
+  <data name="ServerReasonLine" xml:space="preserve">
+    <value>baris {line}</value>
+  </data>
+  <data name="ServerReasonPosition" xml:space="preserve">
+    <value>posisi {position}</value>
+  </data>
+  <data name="SetCellDefaultName" xml:space="preserve">
+    <value>Atur sel database aktif ke DEFAULT dari menu konteks</value>
+  </data>
+  <data name="SetCellEmpty" xml:space="preserve">
+    <value>Kosong</value>
+  </data>
+  <data name="SetCellEmptyName" xml:space="preserve">
+    <value>Atur sel database aktif ke teks kosong</value>
+  </data>
+  <data name="SetCellFromFile" xml:space="preserve">
+    <value>Pilih file…</value>
+  </data>
+  <data name="SetCellFromFileName" xml:space="preserve">
+    <value>Atur sel database aktif dari file</value>
+  </data>
+  <data name="SetCellNullName" xml:space="preserve">
+    <value>Atur sel database aktif ke NULL dari menu konteks</value>
+  </data>
+  <data name="SetCellValue" xml:space="preserve">
+    <value>Atur nilai</value>
+  </data>
+  <data name="SetCellValueName" xml:space="preserve">
+    <value>Atur nilai sel database aktif</value>
+  </data>
+  <data name="SettingsConnectionGone" xml:space="preserve">
+    <value>Koneksi database tersebut tidak ada lagi.</value>
+  </data>
+  <data name="SettingsConnectionNameRequired" xml:space="preserve">
+    <value>Koneksi database yang disimpan memerlukan nama.</value>
+  </data>
+  <data name="SettingsDraftAlreadySaved" xml:space="preserve">
+    <value>Draf database tersebut sudah disimpan. Buka kembali sebelum menyunting.</value>
+  </data>
+  <data name="SettingsEnterPasswordFirst" xml:space="preserve">
+    <value>Masukkan kata sandi sebelum menyimpannya.</value>
+  </data>
+  <data name="SettingsUnusedPasswordNotRemoved" xml:space="preserve">
+    <value>Asura tidak dapat menghapus kata sandi database yang tidak terpakai dari {store}. Hapus di Pengaturan › Keamanan &amp; Rahasia.</value>
+  </data>
+  <data name="ShowObjectsTooltip" xml:space="preserve">
+    <value>Tampilkan objek database</value>
+  </data>
+  <data name="ShowOverviewName" xml:space="preserve">
+    <value>Tampilkan ringkasan database</value>
+  </data>
+  <data name="SingleRowOnly" xml:space="preserve">
+    <value>Pilih satu baris saja untuk menggunakan ini.</value>
+  </data>
+  <data name="SortHeaderHelp" xml:space="preserve">
+    <value>{state, select, ascending {{type}; menaik} descending {{type}; menurun} other {{type}; tidak diurutkan}}</value>
+  </data>
+  <data name="SortHeaderName" xml:space="preserve">
+    <value>{state, select, ascending {Urutkan kolom database {column}, menaik} descending {Urutkan kolom database {column}, menurun} other {Urutkan kolom database {column}, tidak diurutkan}}</value>
+  </data>
+  <data name="SpreadsheetRiskName" xml:space="preserve">
+    <value>Risiko rumus spreadsheet</value>
+  </data>
+  <data name="SpreadsheetRiskNotice" xml:space="preserve">
+    <value>Data ini berisi sel atau judul yang menyerupai rumus. Aplikasi spreadsheet dapat mengeksekusinya saat ditempel atau diimpor. Nilainya tidak diubah; tinjau terlebih dahulu sebelum dibuka di spreadsheet.</value>
+  </data>
+  <data name="SqlCompletionUnavailable" xml:space="preserve">
+    <value>Pelengkapan SQL tidak tersedia.</value>
+  </data>
+  <data name="SqlCoverageNoFunctions" xml:space="preserve">
+    <value>Metadata fungsi server tidak tersedia; fungsi bawaan yang belum terverifikasi dihilangkan.</value>
+  </data>
+  <data name="SqlCoverageNoIntrinsics" xml:space="preserve">
+    <value>Metadata operator intrinsik tidak tersedia; fungsi bawaan tanpa kualifikasi yang belum terverifikasi dihilangkan.</value>
+  </data>
+  <data name="SqlCoveragePartial" xml:space="preserve">
+    <value>Metadata fungsi server tidak lengkap; fungsi bawaan yang belum terverifikasi dihilangkan.</value>
+  </data>
+  <data name="SqlCoverageUserRoutinesOnly" xml:space="preserve">
+    <value>Metadata server hanya mencakup routine buatan pengguna; fungsi bawaan yang belum terverifikasi dihilangkan.</value>
+  </data>
+  <data name="SqlEditorName" xml:space="preserve">
+    <value>Pernyataan SQL</value>
+  </data>
+  <data name="SqlErrorCount" xml:space="preserve">
+    <value>{count, plural, other {# kesalahan}}</value>
+  </data>
+  <data name="SqlLanguageAvailable" xml:space="preserve">
+    <value>Pelengkapan dan validasi SQL tersedia.</value>
+  </data>
+  <data name="SqlLanguageConnectFirst" xml:space="preserve">
+    <value>Hubungkan ke database untuk mengaktifkan pelengkapan dan validasi SQL.</value>
+  </data>
+  <data name="SqlLanguageFailed" xml:space="preserve">
+    <value>Pelengkapan dan validasi SQL tidak tersedia untuk koneksi ini. Hubungkan ulang untuk mencoba lagi.</value>
+  </data>
+  <data name="SqlLanguageKnows" xml:space="preserve">
+    <value>Pelengkapan dan validasi SQL mengenali {objects, plural, other {# objek database}} dan {routines, plural, other {# routine server}}. {coverage}</value>
+  </data>
+  <data name="SqlLanguageKnowsPartial" xml:space="preserve">
+    <value>Pelengkapan dan validasi SQL mengenali {objects, plural, other {# objek database}} dan {routines, plural, other {# routine server}} dari katalog terbatas. {limitation} {coverage}</value>
+  </data>
+  <data name="SqlLanguageLoading" xml:space="preserve">
+    <value>Memuat katalog database untuk pelengkapan SQL…</value>
+  </data>
+  <data name="SqlLanguageNotInVersion" xml:space="preserve">
+    <value>Pelengkapan dan validasi SQL tidak tersedia di versi Asura ini.</value>
+  </data>
+  <data name="SqlLanguageNotInstalled" xml:space="preserve">
+    <value>Pelengkapan dan validasi SQL tidak terpasang bersama salinan Asura ini.</value>
+  </data>
+  <data name="SqlLanguageUnavailable" xml:space="preserve">
+    <value>Pelengkapan dan validasi SQL tidak tersedia.</value>
+  </data>
+  <data name="SqlLanguageWorkerRefused" xml:space="preserve">
+    <value>Pelengkapan dan validasi SQL tidak tersedia untuk koneksi ini.</value>
+  </data>
+  <data name="SqlLanguageWorkerStartFailed" xml:space="preserve">
+    <value>Pelengkapan dan validasi SQL tidak dapat dimulai. Asura akan mencoba lagi sebentar lagi.</value>
+  </data>
+  <data name="SqlLanguageWorkerStopped" xml:space="preserve">
+    <value>Pelengkapan dan validasi SQL berhenti bekerja. Asura akan memulainya ulang sebentar lagi.</value>
+  </data>
+  <data name="SqlLanguageWorkerTimedOut" xml:space="preserve">
+    <value>Pelengkapan dan validasi SQL terlalu lama merespons. Asura akan mencoba lagi sebentar lagi.</value>
+  </data>
+  <data name="SqlNoteCount" xml:space="preserve">
+    <value>{count, plural, other {# catatan}}</value>
+  </data>
+  <data name="SqlWarningCount" xml:space="preserve">
+    <value>{count, plural, other {# peringatan}}</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Status database</value>
+  </data>
+  <data name="StatusConnectedObjects" xml:space="preserve">
+    <value>{count, plural, other {Terhubung · # objek}}</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Tidak terhubung</value>
+  </data>
+  <data name="StatusWorking" xml:space="preserve">
+    <value>Memproses…</value>
+  </data>
+  <data name="StructureColumnHeader" xml:space="preserve">
+    <value>Kolom</value>
+  </data>
+  <data name="StructureDefaultHeader" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="StructureFlagsHeader" xml:space="preserve">
+    <value>Penanda</value>
+  </data>
+  <data name="StructureGridName" xml:space="preserve">
+    <value>Struktur objek database</value>
+  </data>
+  <data name="StructureKeyHeader" xml:space="preserve">
+    <value>Kunci</value>
+  </data>
+  <data name="StructureNullableHeader" xml:space="preserve">
+    <value>Boleh NULL</value>
+  </data>
+  <data name="TestCantOpenTunnel" xml:space="preserve">
+    <value>Asura tidak dapat membuka tunnel SSH untuk pengujian ini. Periksa pengaturan tunnel, lalu uji lagi.</value>
+  </data>
+  <data name="TestCantTestSettings" xml:space="preserve">
+    <value>Asura tidak dapat menguji koneksi dengan pengaturan ini. Periksa setiap nilai, lalu uji lagi.</value>
+  </data>
+  <data name="TestConnectFailed" xml:space="preserve">
+    <value>Asura tidak dapat terhubung ke database. Periksa pengaturan koneksi, lalu uji lagi.</value>
+  </data>
+  <data name="TestConnected" xml:space="preserve">
+    <value>Terhubung</value>
+  </data>
+  <data name="TestFactNoTls" xml:space="preserve">
+    <value>tanpa TLS</value>
+  </data>
+  <data name="TestFactViaSsh" xml:space="preserve">
+    <value>melalui SSH ({name})</value>
+  </data>
+  <data name="TestFileUnavailable" xml:space="preserve">
+    <value>Asura tidak dapat membuka file database. Periksa jalur dan izinnya, lalu uji lagi.</value>
+  </data>
+  <data name="TestHostKeyNotTrusted" xml:space="preserve">
+    <value>Kunci host tidak dipercaya</value>
+  </data>
+  <data name="TestHostKeyUnavailable" xml:space="preserve">
+    <value>Kunci host tidak tersedia</value>
+  </data>
+  <data name="TestNotTested" xml:space="preserve">
+    <value>Belum diuji</value>
+  </data>
+  <data name="TestOpening" xml:space="preserve">
+    <value>Membuka koneksi dan membaca detail server…</value>
+  </data>
+  <data name="TestRefused" xml:space="preserve">
+    <value>Server menolak koneksi. Periksa nama pengguna, kata sandi, dan database, lalu uji lagi.</value>
+  </data>
+  <data name="TestReviewHostKey" xml:space="preserve">
+    <value>Tinjau kunci host SSH</value>
+  </data>
+  <data name="TestSaveWithoutTesting" xml:space="preserve">
+    <value>Anda dapat menyimpan tanpa menguji.</value>
+  </data>
+  <data name="TestSecureConnection" xml:space="preserve">
+    <value>Asura tidak dapat menyiapkan koneksi aman. Periksa pengaturan TLS server, lalu uji lagi.</value>
+  </data>
+  <data name="TestServerTimedOut" xml:space="preserve">
+    <value>Server tidak merespons tepat waktu. Periksa host dan port, lalu uji lagi.</value>
+  </data>
+  <data name="TestServerUnreachable" xml:space="preserve">
+    <value>Asura tidak dapat menjangkau server. Periksa host dan port, pastikan server berjalan, lalu uji lagi.</value>
+  </data>
+  <data name="TestTesting" xml:space="preserve">
+    <value>Menguji koneksi</value>
+  </data>
+  <data name="TestUnavailable" xml:space="preserve">
+    <value>Pengujian tidak tersedia</value>
+  </data>
+  <data name="TestValidating" xml:space="preserve">
+    <value>Memvalidasi parameter koneksi…</value>
+  </data>
+  <data name="TestVerifyFingerprint" xml:space="preserve">
+    <value>Verifikasi sidik jari melalui saluran tepercaya sebelum menghubungkan.</value>
+  </data>
+  <data name="TotalRowsName" xml:space="preserve">
+    <value>Total baris database yang cocok</value>
+  </data>
+  <data name="TunnelConnectionGone" xml:space="preserve">
+    <value>Koneksi SSH yang dipilih untuk tunnel tidak ada lagi. Pilih koneksi lain, lalu uji lagi.</value>
+  </data>
+  <data name="TunnelCustom" xml:space="preserve">
+    <value>Kustom — hanya untuk koneksi ini</value>
+  </data>
+  <data name="TunnelHostRequired" xml:space="preserve">
+    <value>Tunnel SSH memerlukan host.</value>
+  </data>
+  <data name="TunnelMissing" xml:space="preserve">
+    <value>Hilang · {id}</value>
+  </data>
+  <data name="TunnelNoStoredPassword" xml:space="preserve">
+    <value>Tunnel SSH tidak memiliki kata sandi tersimpan untuk diuji. Masukkan kata sandinya, simpan koneksi, lalu uji.</value>
+  </data>
+  <data name="TunnelNone" xml:space="preserve">
+    <value>Tanpa tunnel</value>
+  </data>
+  <data name="TunnelPasswordRequired" xml:space="preserve">
+    <value>Masukkan kata sandi untuk tunnel SSH, atau alihkan ke agen SSH.</value>
+  </data>
+  <data name="TunnelPasswordSavedOnSave" xml:space="preserve">
+    <value>Kata sandi tunnel disimpan di {store} saat Anda menyimpan. Simpan koneksi, lalu uji.</value>
+  </data>
+  <data name="TunnelPortOutOfRange" xml:space="preserve">
+    <value>Port tunnel harus berupa angka antara 1 dan 65535.</value>
+  </data>
+  <data name="UnsupportedParameter" xml:space="preserve">
+    <value>{engine} tidak dapat menggunakan parameter {list} dari URL koneksi. Hapus parameter tersebut dari URL, atau tulis koneksi sebagai pasangan keyword=value sebagai gantinya.</value>
+  </data>
+  <data name="UnsupportedParameterUnnamed" xml:space="preserve">
+    <value>{engine} tidak dapat menggunakan salah satu parameter URL koneksi. Tulis koneksi sebagai pasangan keyword=value sebagai gantinya.</value>
+  </data>
+  <data name="UnsupportedParameters" xml:space="preserve">
+    <value>{engine} tidak dapat menggunakan parameter {list} dari URL koneksi. Hapus parameter tersebut dari URL, atau tulis koneksi sebagai pasangan keyword=value sebagai gantinya.</value>
+  </data>
+  <data name="UnsupportedParametersAndOthers" xml:space="preserve">
+    <value>{engine} tidak dapat menggunakan beberapa parameter URL koneksi ({list}, dan lainnya). Hapus parameter tersebut dari URL, atau tulis koneksi sebagai pasangan keyword=value.</value>
+  </data>
+  <data name="ValueBinaryTooLarge" xml:space="preserve">
+    <value>Nilai biner melebihi batas ukuran {limit} byte.</value>
+  </data>
+  <data name="ValueBinaryTooLargeSized" xml:space="preserve">
+    <value>Nilai biner melebihi batas ukuran {limit} byte ({size} byte).</value>
+  </data>
+  <data name="ValueTooLargeForEditor" xml:space="preserve">
+    <value>Memori tidak cukup untuk membuka nilai lengkap ini di editor teks. Ekspor nilai lengkap ke file, atau bebaskan sebagian memori dan coba lagi.</value>
+  </data>
+</root>

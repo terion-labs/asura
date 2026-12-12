@@ -1,0 +1,3075 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccentAmber" xml:space="preserve">
+    <value>Jantarová</value>
+  </data>
+  <data name="AccentBlue" xml:space="preserve">
+    <value>Modrá</value>
+  </data>
+  <data name="AccentBronze" xml:space="preserve">
+    <value>Bronzová</value>
+  </data>
+  <data name="AccentGreen" xml:space="preserve">
+    <value>Zelená</value>
+  </data>
+  <data name="AccentRose" xml:space="preserve">
+    <value>Růžová</value>
+  </data>
+  <data name="AccentSlate" xml:space="preserve">
+    <value>Břidlicová</value>
+  </data>
+  <data name="AccentTeal" xml:space="preserve">
+    <value>Tyrkysová</value>
+  </data>
+  <data name="AccentViolet" xml:space="preserve">
+    <value>Fialová</value>
+  </data>
+  <data name="AddPanelAbove" xml:space="preserve">
+    <value>Nahoře</value>
+  </data>
+  <data name="AddPanelBelow" xml:space="preserve">
+    <value>Dole</value>
+  </data>
+  <data name="AddPanelConnections" xml:space="preserve">
+    <value>Připojení</value>
+  </data>
+  <data name="AddPanelLauncher" xml:space="preserve">
+    <value>Spouštěč</value>
+  </data>
+  <data name="AddPanelNeedsTabBrowser" xml:space="preserve">
+    <value>Před přidáním panelu Prohlížeč otevřete pracovní prostor nebo připojení.</value>
+  </data>
+  <data name="AddPanelNeedsTabDatabase" xml:space="preserve">
+    <value>Před přidáním panelu Databáze otevřete pracovní prostor nebo připojení.</value>
+  </data>
+  <data name="AddPanelNeedsTabFiles" xml:space="preserve">
+    <value>Před přidáním panelu Soubory otevřete pracovní prostor nebo připojení.</value>
+  </data>
+  <data name="AddPanelNeedsWorkspaceDocker" xml:space="preserve">
+    <value>Před přidáním panelu Docker otevřete pracovní prostor.</value>
+  </data>
+  <data name="AddPanelNeedsWorkspaceGit" xml:space="preserve">
+    <value>Před přidáním panelu Git otevřete pracovní prostor.</value>
+  </data>
+  <data name="AddPanelToTheLeft" xml:space="preserve">
+    <value>Vlevo</value>
+  </data>
+  <data name="AddPanelToTheRight" xml:space="preserve">
+    <value>Vpravo</value>
+  </data>
+  <data name="AddTabCopyScreen" xml:space="preserve">
+    <value>Zkopírovat do tohoto pracovního prostoru</value>
+  </data>
+  <data name="AddTabCopyScreenAccessibleName" xml:space="preserve">
+    <value>Zkopírovat obrazovku do tohoto pracovního prostoru místo jejího propojení</value>
+  </data>
+  <data name="AddTabCopyScreenNote" xml:space="preserve">
+    <value>Pokud je obrazovka propojená, zůstává sdílená a její pozdější úpravy se projeví i zde. Pokud ji zkopírujete, tento pracovní prostor si ponechá vlastní kopii.</value>
+  </data>
+  <data name="AddTabFilter" xml:space="preserve">
+    <value>Filtrovat připojení a obrazovky</value>
+  </data>
+  <data name="AddTabListName" xml:space="preserve">
+    <value>Připojení a obrazovky</value>
+  </data>
+  <data name="AddTabNewScreenName" xml:space="preserve">
+    <value>Nová obrazovka</value>
+  </data>
+  <data name="AddTabNewScreenRow" xml:space="preserve">
+    <value>Nová obrazovka pro tento pracovní prostor</value>
+  </data>
+  <data name="AddTabNewScreenRowDetail" xml:space="preserve">
+    <value>Vyberte rozvržení a poté zvolte připojení pro každý panel</value>
+  </data>
+  <data name="AddTabOwnScreenNote" xml:space="preserve">
+    <value>Tato obrazovka patří tomuto pracovnímu prostoru. Nic jiného ji neotevírá a její úpravy nic jiného neovlivní.</value>
+  </data>
+  <data name="AddTabScreenBadge" xml:space="preserve">
+    <value>Obrazovka</value>
+  </data>
+  <data name="AddTabScreenLayoutAccessibleName" xml:space="preserve">
+    <value>Rozvržení pro novou obrazovku</value>
+  </data>
+  <data name="AddTabScreenNameAccessibleName" xml:space="preserve">
+    <value>Název nové obrazovky</value>
+  </data>
+  <data name="AddTabSubtitle" xml:space="preserve">
+    <value>Karta otevírá jedno připojení nebo jednu obrazovku.</value>
+  </data>
+  <data name="AddTabTitle" xml:space="preserve">
+    <value>Přidat kartu</value>
+  </data>
+  <data name="AiModeCustomSummary" xml:space="preserve">
+    <value>Tento pracovní prostor má vlastního poskytovatele, model, pokyny a oprávnění nástrojů.</value>
+  </data>
+  <data name="AutoSaveNotReady" xml:space="preserve">
+    <value>Rozvržení pracovního prostoru ještě není připraveno k uložení. Počkejte, až se dokončí otevírání jeho panelů, a zkuste to znovu.</value>
+  </data>
+  <data name="AutoSaveSecretStoreLocked" xml:space="preserve">
+    <value>Rozvržení pracovního prostoru nebylo uloženo, protože databázové připojení se nepodařilo zabezpečit. Odemkněte úložiště {store} nebo obnovte připojení a zkuste to znovu. Předchozí pracovní prostor zůstal beze změny.</value>
+  </data>
+  <data name="BrowserProfileDescription" xml:space="preserve">
+    <value>Sdílejte soubory cookie a úložiště webů s ostatními pracovními prostory v této relaci aplikace, nebo tento pracovní prostor izolujte.</value>
+  </data>
+  <data name="BrowserProfileDescriptionDefaultIsolated" xml:space="preserve">
+    <value>Sdílejte soubory cookie a úložiště webů s ostatními pracovními prostory v této relaci aplikace, nebo tento pracovní prostor izolujte. Výchozí nastavení aplikace izoluje každý pracovní prostor.</value>
+  </data>
+  <data name="BrowserProfileDescriptionDefaultShared" xml:space="preserve">
+    <value>Sdílejte soubory cookie a úložiště webů s ostatními pracovními prostory v této relaci aplikace, nebo tento pracovní prostor izolujte. Výchozí nastavení aplikace sdílí jeden profil.</value>
+  </data>
+  <data name="BrowserProfileIsolatedOption" xml:space="preserve">
+    <value>Izolovat tento pracovní prostor</value>
+  </data>
+  <data name="BrowserProfileSharedOption" xml:space="preserve">
+    <value>Sdílet globální profil</value>
+  </data>
+  <data name="CannotSaveLayoutYet" xml:space="preserve">
+    <value>Asura ještě nemůže rozvržení uložit. {problems}</value>
+  </data>
+  <data name="CannotSaveYet" xml:space="preserve">
+    <value>Asura ještě nemůže pracovní prostor uložit. {problems}</value>
+  </data>
+  <data name="CatalogDefaultWorkspaceUndeletable" xml:space="preserve">
+    <value>Pracovní prostor {name} existuje vždy a nelze ho smazat.</value>
+  </data>
+  <data name="CatalogLayoutMissing" xml:space="preserve">
+    <value>Vybrané rozvržení již neexistuje.</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>Panel používá připojení, které již neexistuje. Vyberte pro něj jiné připojení.</value>
+  </data>
+  <data name="CatalogScreenWouldBreak" xml:space="preserve">
+    <value>Tato změna by porušila uloženou obrazovku „{screen}“. Nejprve změňte obrazovku a poté rozvržení znovu uložte.</value>
+  </data>
+  <data name="CatalogWorkspaceDependencyMissing" xml:space="preserve">
+    <value>{kind, select, connection {Pracovní prostor používá připojení, které již neexistuje. Vyberte jiné připojení nebo ho z pracovního prostoru odeberte.} screen {Pracovní prostor používá uloženou obrazovku, která již neexistuje. Vyberte jinou uloženou obrazovku nebo ji z pracovního prostoru odeberte.} layout {Pracovní prostor používá rozvržení, které již neexistuje. Vyberte jiné rozvržení nebo ho z pracovního prostoru odeberte.} fileProvider {Pracovní prostor používá poskytovatele souborů, který již neexistuje. Vyberte jiného poskytovatele souborů nebo ho z pracovního prostoru odeberte.} other {Pracovní prostor používá položku, která již neexistuje. Odeberte ji z pracovního prostoru.}}</value>
+  </data>
+  <data name="CatalogWorkspaceGoneNothingAdded" xml:space="preserve">
+    <value>Tento pracovní prostor již neexistuje, takže do něj nelze nic přidat.</value>
+  </data>
+  <data name="CatalogWorkspaceOrderChanged" xml:space="preserve">
+    <value>Seznam pracovních prostorů se změnil. Zkuste pracovní prostor přetáhnout znovu.</value>
+  </data>
+  <data name="CatchUpFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo zpracovat změny pracovního prostoru. Zavřete okno a znovu ho otevřete.</value>
+  </data>
+  <data name="ChooseWorkspaceBeforeSaving" xml:space="preserve">
+    <value>Před uložením vyberte pracovní prostor, který chcete upravit.</value>
+  </data>
+  <data name="CloseBeforeIsolationChange" xml:space="preserve">
+    <value>Před změnou izolace nebo připojení hostitele tento pracovní prostor zavřete.</value>
+  </data>
+  <data name="CloseBeforeIsolationChangeDetail" xml:space="preserve">
+    <value>Před změnou izolace nebo připojení hostitele tento pracovní prostor zavřete. Již spuštěné procesy nelze přesunout do nového nastavení izolace.</value>
+  </data>
+  <data name="CommandClearScreen" xml:space="preserve">
+    <value>Vymazat obrazovku</value>
+  </data>
+  <data name="CommandDeleteNextWord" xml:space="preserve">
+    <value>Smazat následující slovo</value>
+  </data>
+  <data name="CommandDeletePreviousWord" xml:space="preserve">
+    <value>Smazat předchozí slovo</value>
+  </data>
+  <data name="CommandFocusPanel" xml:space="preserve">
+    <value>Zaměřit panel</value>
+  </data>
+  <data name="CommandGoToTabAt" xml:space="preserve">
+    <value>Přejít na kartu {position}</value>
+  </data>
+  <data name="CommandGoToTabByPosition" xml:space="preserve">
+    <value>Přejít na kartu podle pozice</value>
+  </data>
+  <data name="CommandGoToWorkspaceByPosition" xml:space="preserve">
+    <value>Přejít na pracovní prostor podle pozice</value>
+  </data>
+  <data name="CommandMovePanelToOpenWorkspace" xml:space="preserve">
+    <value>Přesunout panel do otevřeného pracovního prostoru</value>
+  </data>
+  <data name="CommandMovePanelToWorkspaceAt" xml:space="preserve">
+    <value>Přesunout panel do pracovního prostoru {position}</value>
+  </data>
+  <data name="CommandMoveTabToOpenWorkspace" xml:space="preserve">
+    <value>Přesunout kartu do otevřeného pracovního prostoru</value>
+  </data>
+  <data name="CommandMoveTabToWorkspaceAt" xml:space="preserve">
+    <value>Přesunout kartu do pracovního prostoru {position}</value>
+  </data>
+  <data name="CommandMoveToLineEnd" xml:space="preserve">
+    <value>Přejít na konec řádku</value>
+  </data>
+  <data name="CommandMoveToLineStart" xml:space="preserve">
+    <value>Přejít na začátek řádku</value>
+  </data>
+  <data name="CommandMoveWordLeft" xml:space="preserve">
+    <value>Posunout o jedno slovo doleva</value>
+  </data>
+  <data name="CommandMoveWordRight" xml:space="preserve">
+    <value>Posunout o jedno slovo doprava</value>
+  </data>
+  <data name="CommandSelectVisibleTerminalContent" xml:space="preserve">
+    <value>Vybrat viditelný obsah terminálu</value>
+  </data>
+  <data name="CommandSendEndOfFile" xml:space="preserve">
+    <value>Odeslat konec souboru</value>
+  </data>
+  <data name="CommandSendInterrupt" xml:space="preserve">
+    <value>Odeslat přerušení</value>
+  </data>
+  <data name="CommandSendLiteralPrefix" xml:space="preserve">
+    <value>Odeslat doslovný prefix</value>
+  </data>
+  <data name="CommandSplitPanel" xml:space="preserve">
+    <value>Rozdělit panel</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Toto připojení již není k dispozici. Vyberte jiné připojení.</value>
+  </data>
+  <data name="DefaultRouteDirect" xml:space="preserve">
+    <value>Přímá. Provoz pracovního prostoru využívá vlastní síť tohoto počítače.</value>
+  </data>
+  <data name="DefaultRouteGone" xml:space="preserve">
+    <value>Výchozí trasa již není k dispozici.</value>
+  </data>
+  <data name="DefaultRouteWithKillSwitch" xml:space="preserve">
+    <value>{name}, se zapnutým kill switchem.</value>
+  </data>
+  <data name="DefaultWorkspaceDescription" xml:space="preserve">
+    <value>Pracovní prostor Asura.</value>
+  </data>
+  <data name="DefaultWorkspaceName" xml:space="preserve">
+    <value>Pracovní prostor</value>
+  </data>
+  <data name="DeliveryFailureRetryWhileLive" xml:space="preserve">
+    <value>Opakovat, dokud běží</value>
+  </data>
+  <data name="DeliveryFailureStopAfterFirst" xml:space="preserve">
+    <value>Zastavit po prvním selhání doručení</value>
+  </data>
+  <data name="DesignerAddPanel" xml:space="preserve">
+    <value>Přidat panel</value>
+  </data>
+  <data name="DesignerAddPanelAccessibleName" xml:space="preserve">
+    <value>Přidat panel</value>
+  </data>
+  <data name="DesignerCanvasName" xml:space="preserve">
+    <value>Upravitelné plátno rozvržení</value>
+  </data>
+  <data name="DesignerGridHint" xml:space="preserve">
+    <value>Rozdělujte z hlavičky panelu · přetažením oddělovače změníte velikost · přetažením panelu na jiný změníte uspořádání</value>
+  </data>
+  <data name="DesignerLayoutName" xml:space="preserve">
+    <value>Název rozvržení</value>
+  </data>
+  <data name="DesignerLayoutNameWatermark" xml:space="preserve">
+    <value>Moje rozvržení</value>
+  </data>
+  <data name="DesignerNeedsOnePanel" xml:space="preserve">
+    <value>Rozvržení musí obsahovat alespoň jeden panel.</value>
+  </data>
+  <data name="DesignerNothingToSplit" xml:space="preserve">
+    <value>Rozvržení nemá žádný panel k rozdělení.</value>
+  </data>
+  <data name="DesignerPanelGone" xml:space="preserve">
+    <value>Tento panel již v rozvržení není.</value>
+  </data>
+  <data name="DesignerPanelLabel" xml:space="preserve">
+    <value>Panel {order}</value>
+  </data>
+  <data name="DesignerPanelTitle" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="DesignerPanelsNote" xml:space="preserve">
+    <value>Panely rozvržení začínají jako prázdné. Co každý z nich otevře, vyberete při použití rozvržení na obrazovce.</value>
+  </data>
+  <data name="DesignerRemovePanelAccessibleName" xml:space="preserve">
+    <value>Odebrat {panel}</value>
+  </data>
+  <data name="DesignerResetLayout" xml:space="preserve">
+    <value>Obnovit rozvržení</value>
+  </data>
+  <data name="DesignerResetLayoutTooltip" xml:space="preserve">
+    <value>Obnovit uložené rozvržení</value>
+  </data>
+  <data name="DesignerSavedLayoutsHeading" xml:space="preserve">
+    <value>Uložená rozvržení</value>
+  </data>
+  <data name="DesignerSelectPanelFirst" xml:space="preserve">
+    <value>Nejprve vyberte panel.</value>
+  </data>
+  <data name="DesignerSplitLeftRight" xml:space="preserve">
+    <value>Rozdělit vlevo/vpravo</value>
+  </data>
+  <data name="DesignerSplitLeftRightAccessibleName" xml:space="preserve">
+    <value>Rozdělit {panel} vlevo a vpravo</value>
+  </data>
+  <data name="DesignerSplitTopBottom" xml:space="preserve">
+    <value>Rozdělit nahoře/dole</value>
+  </data>
+  <data name="DesignerSplitTopBottomAccessibleName" xml:space="preserve">
+    <value>Rozdělit {panel} nahoře a dole</value>
+  </data>
+  <data name="DesignerTitle" xml:space="preserve">
+    <value>Návrhář rozvržení</value>
+  </data>
+  <data name="DirtyStatusNew" xml:space="preserve">
+    <value>Neuložený nový pracovní prostor</value>
+  </data>
+  <data name="DirtyStatusNewLayout" xml:space="preserve">
+    <value>Neuložené nové rozvržení</value>
+  </data>
+  <data name="DirtyStatusNewScreen" xml:space="preserve">
+    <value>Neuložená nová obrazovka</value>
+  </data>
+  <data name="DirtyStatusSaving" xml:space="preserve">
+    <value>Ukládání</value>
+  </data>
+  <data name="DirtyStatusUnsaved" xml:space="preserve">
+    <value>Neuložené změny</value>
+  </data>
+  <data name="DockEmptyPanelTitle" xml:space="preserve">
+    <value>Prázdný panel</value>
+  </data>
+  <data name="DockRootTitle" xml:space="preserve">
+    <value>Pracovní prostor Asura</value>
+  </data>
+  <data name="DockerGuideOpenFailed" xml:space="preserve">
+    <value>Nepodařilo se otevřít průvodce instalací Dockeru.</value>
+  </data>
+  <data name="DuplicateName" xml:space="preserve">
+    <value>{name} – kopie</value>
+  </data>
+  <data name="DuplicateScreenName" xml:space="preserve">
+    <value>Kopie uložené obrazovky</value>
+  </data>
+  <data name="EditorAddBrowser" xml:space="preserve">
+    <value>Přidat prohlížeč</value>
+  </data>
+  <data name="EditorAddConnectionAccessibleName" xml:space="preserve">
+    <value>Přidat připojení do tohoto pracovního prostoru</value>
+  </data>
+  <data name="EditorAddConnectionTooltip" xml:space="preserve">
+    <value>Přidat připojení…</value>
+  </data>
+  <data name="EditorAddDatabase" xml:space="preserve">
+    <value>Přidat databázi</value>
+  </data>
+  <data name="EditorAddDocker" xml:space="preserve">
+    <value>Přidat Docker</value>
+  </data>
+  <data name="EditorAddFiles" xml:space="preserve">
+    <value>Přidat soubory</value>
+  </data>
+  <data name="EditorAddFolderAccessibleName" xml:space="preserve">
+    <value>Přidat sdílenou složku</value>
+  </data>
+  <data name="EditorAddFolderButton" xml:space="preserve">
+    <value>Přidat složku</value>
+  </data>
+  <data name="EditorAddGit" xml:space="preserve">
+    <value>Přidat Git</value>
+  </data>
+  <data name="EditorAddKubernetes" xml:space="preserve">
+    <value>Přidat Kubernetes</value>
+  </data>
+  <data name="EditorAddProcesses" xml:space="preserve">
+    <value>Přidat procesy</value>
+  </data>
+  <data name="EditorAddRouteAccessibleName" xml:space="preserve">
+    <value>Přidat trasu pouze pro tento pracovní prostor</value>
+  </data>
+  <data name="EditorAddRouteButton" xml:space="preserve">
+    <value>Přidat trasu do tohoto pracovního prostoru…</value>
+  </data>
+  <data name="EditorAddStatistics" xml:space="preserve">
+    <value>Přidat statistiky</value>
+  </data>
+  <data name="EditorAddTabAccessibleName" xml:space="preserve">
+    <value>Přidat kartu do tohoto pracovního prostoru</value>
+  </data>
+  <data name="EditorAddTabButton" xml:space="preserve">
+    <value>Přidat kartu…</value>
+  </data>
+  <data name="EditorAddTabHint" xml:space="preserve">
+    <value>Uložené připojení nebo obrazovka, případně obrazovka, která patří pouze tomuto pracovnímu prostoru.</value>
+  </data>
+  <data name="EditorAddTerminal" xml:space="preserve">
+    <value>Přidat terminál</value>
+  </data>
+  <data name="EditorAgentInEnvironmentDescription" xml:space="preserve">
+    <value>Když je tato možnost zapnutá, k poskytovateli se přistupuje přes trasu tohoto pracovního prostoru a poskytovatele dostupné pouze na tomto počítači nelze vybrat. Když je vypnutá, k poskytovateli se přistupuje přes síť tohoto počítače.</value>
+  </data>
+  <data name="EditorAgentInEnvironmentLabel" xml:space="preserve">
+    <value>Spustit AI agenta v prostředí pracovního prostoru</value>
+  </data>
+  <data name="EditorAiDescription" xml:space="preserve">
+    <value>Poskytovatel, model, pokyny a oprávnění nástrojů, které agent používá v tomto pracovním prostoru.</value>
+  </data>
+  <data name="EditorAiIncomplete" xml:space="preserve">
+    <value>Vyberte dostupného a zapnutého poskytovatele AI a zadejte název modelu.</value>
+  </data>
+  <data name="EditorAiIncompleteAccessibleName" xml:space="preserve">
+    <value>Vyberte dostupného a zapnutého poskytovatele AI a zadejte název modelu</value>
+  </data>
+  <data name="EditorAiSettingsLabel" xml:space="preserve">
+    <value>Nastavení AI</value>
+  </data>
+  <data name="EditorAiTab" xml:space="preserve">
+    <value>AI</value>
+  </data>
+  <data name="EditorAppearanceDescription" xml:space="preserve">
+    <value>Jak je tento pracovní prostor označen – na své kartě, v postranním pruhu a ve spouštěči.</value>
+  </data>
+  <data name="EditorAppearanceHeading" xml:space="preserve">
+    <value>Vzhled</value>
+  </data>
+  <data name="EditorAutosaveAccessibleName" xml:space="preserve">
+    <value>Automaticky ukládat změny pracovního prostoru</value>
+  </data>
+  <data name="EditorAutosaveDescription" xml:space="preserve">
+    <value>Ukládejte změny karet a panelů zpět do tohoto pracovního prostoru během práce.</value>
+  </data>
+  <data name="EditorAutosaveLabel" xml:space="preserve">
+    <value>Automatické ukládání</value>
+  </data>
+  <data name="EditorBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Profil prohlížeče pracovního prostoru</value>
+  </data>
+  <data name="EditorBrowserProfileLabel" xml:space="preserve">
+    <value>Profil prohlížeče</value>
+  </data>
+  <data name="EditorChangeDefaultAiAccessibleName" xml:space="preserve">
+    <value>Změnit výchozí nastavení v nastavení AI</value>
+  </data>
+  <data name="EditorChangeDefaultButton" xml:space="preserve">
+    <value>Změnit výchozí…</value>
+  </data>
+  <data name="EditorChangeDefaultRouteAccessibleName" xml:space="preserve">
+    <value>Změnit výchozí trasu v nastavení sítě</value>
+  </data>
+  <data name="EditorChangedBeforeSave" xml:space="preserve">
+    <value>Editor pracovního prostoru se změnil před zahájením ukládání.</value>
+  </data>
+  <data name="EditorChooseHostFolder" xml:space="preserve">
+    <value>Vyberte složku hostitele</value>
+  </data>
+  <data name="EditorColorDescription" xml:space="preserve">
+    <value>Barevné označení tohoto pracovního prostoru všude, kde se zobrazuje.</value>
+  </data>
+  <data name="EditorColorLabel" xml:space="preserve">
+    <value>Barva</value>
+  </data>
+  <data name="EditorCompactionModelAccessibleName" xml:space="preserve">
+    <value>Model pro zhušťování konverzace pracovního prostoru</value>
+  </data>
+  <data name="EditorCompactionModelLabel" xml:space="preserve">
+    <value>Model pro zhušťování</value>
+  </data>
+  <data name="EditorConnectionsTab" xml:space="preserve">
+    <value>Připojení</value>
+  </data>
+  <data name="EditorCredentialsDescription" xml:space="preserve">
+    <value>Uloženo v úložišti {store} pro vlastní připojení a trasy tohoto pracovního prostoru.</value>
+  </data>
+  <data name="EditorCredentialsHeading" xml:space="preserve">
+    <value>Přihlašovací údaje</value>
+  </data>
+  <data name="EditorDefaultProviderLabel" xml:space="preserve">
+    <value>Výchozí poskytovatel a model</value>
+  </data>
+  <data name="EditorDefaultRouteLabel" xml:space="preserve">
+    <value>Výchozí trasa</value>
+  </data>
+  <data name="EditorDeleteConnectionAccessibleName" xml:space="preserve">
+    <value>Smazat vybrané připojení</value>
+  </data>
+  <data name="EditorDeleteConnectionTooltip" xml:space="preserve">
+    <value>Smazat připojení</value>
+  </data>
+  <data name="EditorDeleteCredentialAccessibleName" xml:space="preserve">
+    <value>Smazat vybrané přihlašovací údaje</value>
+  </data>
+  <data name="EditorDeleteCredentialTooltip" xml:space="preserve">
+    <value>Smazat přihlašovací údaje…</value>
+  </data>
+  <data name="EditorDeleteEllipsis" xml:space="preserve">
+    <value>Smazat…</value>
+  </data>
+  <data name="EditorDeliveryFailureAccessibleName" xml:space="preserve">
+    <value>Při selhání doručení pro panel {kind}</value>
+  </data>
+  <data name="EditorDeliveryFailureHint" xml:space="preserve">
+    <value>Co se stane, když se úvodní příkaz nepodaří doručit do spuštěného terminálu nebo jeho doručení není potvrzeno. Samotný návratový kód příkazu se nepočítá.</value>
+  </data>
+  <data name="EditorDeliveryFailureLabel" xml:space="preserve">
+    <value>Při selhání doručení</value>
+  </data>
+  <data name="EditorDescriptionAccessibleName" xml:space="preserve">
+    <value>Popis pracovního prostoru</value>
+  </data>
+  <data name="EditorDescriptionDescription" xml:space="preserve">
+    <value>K čemu tento pracovní prostor slouží. Zobrazuje se ve spouštěči a v nastavení.</value>
+  </data>
+  <data name="EditorDescriptionWatermark" xml:space="preserve">
+    <value>Sledování vydání produkčního API</value>
+  </data>
+  <data name="EditorDragToReorderTooltip" xml:space="preserve">
+    <value>Přetažením změňte pořadí</value>
+  </data>
+  <data name="EditorEditRouteAccessibleName" xml:space="preserve">
+    <value>Upravit trasu {name}</value>
+  </data>
+  <data name="EditorEntryConnectionAccessibleName" xml:space="preserve">
+    <value>Připojení položky pracovního prostoru</value>
+  </data>
+  <data name="EditorEntryConnectionHint" xml:space="preserve">
+    <value>Vyberte libovolné dostupné připojení a opravte chybějící odkaz.</value>
+  </data>
+  <data name="EditorFileProviderLabel" xml:space="preserve">
+    <value>Poskytovatel souborů</value>
+  </data>
+  <data name="EditorGeneralTab" xml:space="preserve">
+    <value>Obecné</value>
+  </data>
+  <data name="EditorGuestPathAccessibleName" xml:space="preserve">
+    <value>Cesta uvnitř prostředí</value>
+  </data>
+  <data name="EditorGuestPathWatermark" xml:space="preserve">
+    <value>Cesta uvnitř, například /workspace</value>
+  </data>
+  <data name="EditorHostFolderAccessibleName" xml:space="preserve">
+    <value>Složka hostitele</value>
+  </data>
+  <data name="EditorHostFolderWatermark" xml:space="preserve">
+    <value>Složka v tomto počítači, například /Users/me/projects</value>
+  </data>
+  <data name="EditorIconDescription" xml:space="preserve">
+    <value>Lze vyhledávat v celé sadě; užší výběr pokrývá to, podle čeho se pracovní prostory obvykle pojmenovávají.</value>
+  </data>
+  <data name="EditorIconLabel" xml:space="preserve">
+    <value>Ikona</value>
+  </data>
+  <data name="EditorInstructionsAccessibleName" xml:space="preserve">
+    <value>Systémový prompt agenta pracovního prostoru</value>
+  </data>
+  <data name="EditorInstructionsDescription" xml:space="preserve">
+    <value>Přidáno pro každou kartu v tomto pracovního prostoru, pokud uložená obrazovka nemá vlastní pokyny.</value>
+  </data>
+  <data name="EditorInstructionsLabel" xml:space="preserve">
+    <value>Pokyny</value>
+  </data>
+  <data name="EditorInstructionsWatermark" xml:space="preserve">
+    <value>Ponechte prázdné, chcete-li použít pokyny aplikace.</value>
+  </data>
+  <data name="EditorIsolateDescription" xml:space="preserve">
+    <value>Tento pracovní prostor běží ve vlastním linuxovém prostředí, které uchovává vše, co nainstalujete. Jeho panely, připojení a terminály běží tam a odtud se také připojují k síti.</value>
+  </data>
+  <data name="EditorIsolateLabel" xml:space="preserve">
+    <value>Izolovat pracovní prostor</value>
+  </data>
+  <data name="EditorIsolationDescription" xml:space="preserve">
+    <value>Izolace spouští tento pracovní prostor ve vlastním trvalém prostředí, odděleném od hostitele a ostatních pracovních prostorů.</value>
+  </data>
+  <data name="EditorIsolationHeading" xml:space="preserve">
+    <value>Izolace</value>
+  </data>
+  <data name="EditorKillSwitchAccessibleName" xml:space="preserve">
+    <value>Kill switch pracovního prostoru</value>
+  </data>
+  <data name="EditorKillSwitchDescription" xml:space="preserve">
+    <value>Zablokovat směrovaný provoz při selhání trasy místo přímého připojení. Izolovaný pracovní prostor tím řídí každý program; ostatní programy mohou nastavení proxy ignorovat.</value>
+  </data>
+  <data name="EditorKillSwitchLabel" xml:space="preserve">
+    <value>Kill switch</value>
+  </data>
+  <data name="EditorKubernetesConnectionLabel" xml:space="preserve">
+    <value>Připojení Kubernetes</value>
+  </data>
+  <data name="EditorKubernetesNamespaceAccessibleName" xml:space="preserve">
+    <value>Jmenný prostor Kubernetes</value>
+  </data>
+  <data name="EditorLayoutLabel" xml:space="preserve">
+    <value>Rozvržení</value>
+  </data>
+  <data name="EditorLayoutMissing" xml:space="preserve">
+    <value>Uložené rozvržení nebo jeden z jeho panelů chybí.</value>
+  </data>
+  <data name="EditorLayoutSlotLabel" xml:space="preserve">
+    <value>Slot rozvržení</value>
+  </data>
+  <data name="EditorManageButton" xml:space="preserve">
+    <value>Spravovat…</value>
+  </data>
+  <data name="EditorManageConnectionsAccessibleName" xml:space="preserve">
+    <value>Spravovat sdílená připojení v Nastavení</value>
+  </data>
+  <data name="EditorManageRoutesAccessibleName" xml:space="preserve">
+    <value>Spravovat sdílené trasy v nastavení sítě</value>
+  </data>
+  <data name="EditorManageRoutesButton" xml:space="preserve">
+    <value>Spravovat sdílené trasy…</value>
+  </data>
+  <data name="EditorMissingReferences" xml:space="preserve">
+    <value>Vyberte náhradu za chybějící položky pro {count, plural, one {# kartu} few {# karty} other {# karet}}. Pro opravu vyberte každou kartu označenou varováním.</value>
+  </data>
+  <data name="EditorMissingRoutes" xml:space="preserve">
+    <value>Před uložením tohoto pracovního prostoru zrušte výběr chybějících tras.</value>
+  </data>
+  <data name="EditorModelAccessibleName" xml:space="preserve">
+    <value>AI model pracovního prostoru</value>
+  </data>
+  <data name="EditorModelLabel" xml:space="preserve">
+    <value>Model</value>
+  </data>
+  <data name="EditorMountAccessAccessibleName" xml:space="preserve">
+    <value>Přístup ke složce hostitele</value>
+  </data>
+  <data name="EditorMountReadOnly" xml:space="preserve">
+    <value>Jen pro čtení</value>
+  </data>
+  <data name="EditorMountReadOnlyAccessibleName" xml:space="preserve">
+    <value>Připojit cestu hostitele jen pro čtení</value>
+  </data>
+  <data name="EditorMountReadWrite" xml:space="preserve">
+    <value>Čtení a zápis</value>
+  </data>
+  <data name="EditorMountReadWriteAccessibleName" xml:space="preserve">
+    <value>Připojit cestu hostitele pro čtení a zápis</value>
+  </data>
+  <data name="EditorMovePanelEarlier" xml:space="preserve">
+    <value>Posunout panel dříve</value>
+  </data>
+  <data name="EditorMovePanelLater" xml:space="preserve">
+    <value>Posunout panel později</value>
+  </data>
+  <data name="EditorNameAccessibleName" xml:space="preserve">
+    <value>Název pracovního prostoru</value>
+  </data>
+  <data name="EditorNameWatermark" xml:space="preserve">
+    <value>Provoz</value>
+  </data>
+  <data name="EditorNamespaceWatermark" xml:space="preserve">
+    <value>Všechny povolené jmenné prostory</value>
+  </data>
+  <data name="EditorNetworkDescription" xml:space="preserve">
+    <value>Proxy nebo VPN trasa, kterou používají panely, připojení a terminály tohoto pracovního prostoru.</value>
+  </data>
+  <data name="EditorNetworkSettingsLabel" xml:space="preserve">
+    <value>Nastavení sítě</value>
+  </data>
+  <data name="EditorNetworkTab" xml:space="preserve">
+    <value>Síť</value>
+  </data>
+  <data name="EditorNoOwnConnectionsBody" xml:space="preserve">
+    <value>Přidejte ho zde, nebo klikněte pravým tlačítkem na sdílené připojení v Nastavení › Připojení a vyberte Přesunout do pracovního prostoru.</value>
+  </data>
+  <data name="EditorNoOwnConnectionsHeading" xml:space="preserve">
+    <value>Žádná vlastní připojení</value>
+  </data>
+  <data name="EditorNoProviders" xml:space="preserve">
+    <value>V nastavení AI není nastaven žádný poskytovatel</value>
+  </data>
+  <data name="EditorNoRoutes" xml:space="preserve">
+    <value>Zatím nejsou uloženy žádné trasy.</value>
+  </data>
+  <data name="EditorNoSharedFolders" xml:space="preserve">
+    <value>Žádné složky nejsou sdílené. Dokud nějakou nepřidáte, prostředí si své soubory uchovává odděleně.</value>
+  </data>
+  <data name="EditorNoTabSelected" xml:space="preserve">
+    <value>Vyberte kartu výše a nastavte její název, co otevírá a její panely.</value>
+  </data>
+  <data name="EditorNoTabs" xml:space="preserve">
+    <value>Tento pracovní prostor se otevírá prázdný. Níže přidejte připojení nebo obrazovku.</value>
+  </data>
+  <data name="EditorOfferRouteAccessibleName" xml:space="preserve">
+    <value>Nabízet trasu {name} v tomto pracovním prostoru</value>
+  </data>
+  <data name="EditorOfferedRoutesDescription" xml:space="preserve">
+    <value>Trasy, mezi kterými může tento pracovní prostor přepínat: sdílené trasy a trasy přidané zde pouze pro tento pracovní prostor.</value>
+  </data>
+  <data name="EditorOfferedRoutesLabel" xml:space="preserve">
+    <value>Trasy nabízené v tomto pracovním prostoru</value>
+  </data>
+  <data name="EditorOwnAiTooltip" xml:space="preserve">
+    <value>Tento pracovní prostor má vlastní nastavení AI</value>
+  </data>
+  <data name="EditorOwnConnectionsDescription" xml:space="preserve">
+    <value>Připojení, která zobrazuje pouze tento pracovní prostor. Každé se ukládá při přidání nebo změně, odděleně od ostatních karet.</value>
+  </data>
+  <data name="EditorOwnConnectionsListName" xml:space="preserve">
+    <value>Připojení tohoto pracovního prostoru</value>
+  </data>
+  <data name="EditorOwnConnectionsTooltip" xml:space="preserve">
+    <value>Tento pracovní prostor má vlastní připojení</value>
+  </data>
+  <data name="EditorOwnCredentialsListName" xml:space="preserve">
+    <value>Přihlašovací údaje tohoto pracovního prostoru</value>
+  </data>
+  <data name="EditorOwnNetworkTooltip" xml:space="preserve">
+    <value>Tento pracovní prostor má vlastní nastavení sítě</value>
+  </data>
+  <data name="EditorOwnScreenDescription" xml:space="preserve">
+    <value>Tato obrazovka patří tomuto pracovnímu prostoru. Nic jiného ji neotevírá.</value>
+  </data>
+  <data name="EditorOwnScreenHeading" xml:space="preserve">
+    <value>Obrazovka pouze pro pracovní prostor</value>
+  </data>
+  <data name="EditorPanelIncomplete" xml:space="preserve">
+    <value>Před uložením vyberte dostupný slot a určete, co má panel otevřít.</value>
+  </data>
+  <data name="EditorPanelTitleLabel" xml:space="preserve">
+    <value>Název</value>
+  </data>
+  <data name="EditorPanelsHeading" xml:space="preserve">
+    <value>Panely</value>
+  </data>
+  <data name="EditorProviderProfileAccessibleName" xml:space="preserve">
+    <value>Profil poskytovatele AI pracovního prostoru</value>
+  </data>
+  <data name="EditorProviderProfileLabel" xml:space="preserve">
+    <value>Profil poskytovatele</value>
+  </data>
+  <data name="EditorReadWriteNote" xml:space="preserve">
+    <value>Čtení a zápis umožní programům v prostředí tyto soubory měnit.</value>
+  </data>
+  <data name="EditorRecreateAccessibleName" xml:space="preserve">
+    <value>Znovu vytvořit prostředí pracovního prostoru</value>
+  </data>
+  <data name="EditorRecreateButton" xml:space="preserve">
+    <value>Znovu vytvořit prostředí…</value>
+  </data>
+  <data name="EditorRecreateDescription" xml:space="preserve">
+    <value>Začít znovu z výše uvedeného obrazu. Vše nainstalované nebo uložené pouze uvnitř prostředí bude odstraněno; vaše složky v tomto počítači zůstanou zachovány.</value>
+  </data>
+  <data name="EditorRecreateLabel" xml:space="preserve">
+    <value>Znovu vytvořit prostředí</value>
+  </data>
+  <data name="EditorRemovePanel" xml:space="preserve">
+    <value>Odebrat panel</value>
+  </data>
+  <data name="EditorRemoveSharedFolderTooltip" xml:space="preserve">
+    <value>Odebrat tuto sdílenou složku</value>
+  </data>
+  <data name="EditorRemoveTabAccessibleName" xml:space="preserve">
+    <value>Odebrat tuto kartu z pracovního prostoru</value>
+  </data>
+  <data name="EditorRemoveTabTooltip" xml:space="preserve">
+    <value>Odebrat z tohoto pracovního prostoru</value>
+  </data>
+  <data name="EditorReorderTabAccessibleName" xml:space="preserve">
+    <value>Změnit pořadí této karty</value>
+  </data>
+  <data name="EditorRepairRequired" xml:space="preserve">
+    <value>Vyžadována oprava</value>
+  </data>
+  <data name="EditorRouteAccessibleName" xml:space="preserve">
+    <value>Trasa pracovního prostoru</value>
+  </data>
+  <data name="EditorRouteDescription" xml:space="preserve">
+    <value>Přímá, nebo jedna z tras nabízených níže. Záhlaví pracovního prostoru mezi nimi přepíná bez nutnosti otevírat nastavení.</value>
+  </data>
+  <data name="EditorRouteLabel" xml:space="preserve">
+    <value>Trasa</value>
+  </data>
+  <data name="EditorRuntimeImageAccessibleName" xml:space="preserve">
+    <value>Obraz prostředí pracovního prostoru</value>
+  </data>
+  <data name="EditorRuntimeImageLabel" xml:space="preserve">
+    <value>Obraz běhového prostředí</value>
+  </data>
+  <data name="EditorSaveFirstBody" xml:space="preserve">
+    <value>Jakmile ho uložíte, může mít tento pracovní prostor vlastní připojení.</value>
+  </data>
+  <data name="EditorSaveFirstHeading" xml:space="preserve">
+    <value>Nejprve uložte pracovní prostor</value>
+  </data>
+  <data name="EditorSavedScreenAccessibleName" xml:space="preserve">
+    <value>Uložená obrazovka položky pracovního prostoru</value>
+  </data>
+  <data name="EditorSavedScreenHint" xml:space="preserve">
+    <value>Propojená obrazovka zůstává opakovaně použitelná; budoucí úpravy obrazovky se použijí při otevření tohoto pracovního prostoru.</value>
+  </data>
+  <data name="EditorSavedScreenLabel" xml:space="preserve">
+    <value>Uložená obrazovka</value>
+  </data>
+  <data name="EditorScreenNameLabel" xml:space="preserve">
+    <value>Název obrazovky</value>
+  </data>
+  <data name="EditorSectionsName" xml:space="preserve">
+    <value>Nastavení pracovního prostoru</value>
+  </data>
+  <data name="EditorShareWithAll" xml:space="preserve">
+    <value>Sdílet se všemi pracovními prostory</value>
+  </data>
+  <data name="EditorSharedByAllHeading" xml:space="preserve">
+    <value>Sdíleno všemi pracovními prostory</value>
+  </data>
+  <data name="EditorSharedConnectionsLabel" xml:space="preserve">
+    <value>Sdílená připojení</value>
+  </data>
+  <data name="EditorSharedFoldersDescription" xml:space="preserve">
+    <value>Uvnitř prostředí jsou viditelné pouze tyto složky v tomto počítači, každá na zadané cestě. Uložení změn zde po potvrzení restartuje otevřený pracovní prostor.</value>
+  </data>
+  <data name="EditorSharedFoldersLabel" xml:space="preserve">
+    <value>Sdílené složky</value>
+  </data>
+  <data name="EditorStartupCommandsAccessibleName" xml:space="preserve">
+    <value>Úvodní příkazy pro panel {kind}</value>
+  </data>
+  <data name="EditorStartupCommandsLabel" xml:space="preserve">
+    <value>Úvodní příkazy</value>
+  </data>
+  <data name="EditorStartupCommandsWatermark" xml:space="preserve">
+    <value>Jeden příkaz na řádek</value>
+  </data>
+  <data name="EditorStartupLocationLabel" xml:space="preserve">
+    <value>Počáteční umístění</value>
+  </data>
+  <data name="EditorStartupLocationWatermark" xml:space="preserve">
+    <value>Volitelný pracovní adresář nebo URL</value>
+  </data>
+  <data name="EditorTabNameLabel" xml:space="preserve">
+    <value>Název karty v tomto pracovním prostoru</value>
+  </data>
+  <data name="EditorTabNameWatermark" xml:space="preserve">
+    <value>Volitelný popisek použitý pouze v tomto pracovním prostoru</value>
+  </data>
+  <data name="EditorTabsDescription" xml:space="preserve">
+    <value>Každá karta otevírá uložené připojení nebo obrazovku, případně obrazovku vytvořenou pouze pro tento pracovní prostor. Otevírají se v tomto pořadí.</value>
+  </data>
+  <data name="EditorTabsListName" xml:space="preserve">
+    <value>Karty pracovního prostoru</value>
+  </data>
+  <data name="EditorTabsTab" xml:space="preserve">
+    <value>Karty</value>
+  </data>
+  <data name="EditorTerminalContinuityAccessibleName" xml:space="preserve">
+    <value>Kontinuita terminálu pracovního prostoru</value>
+  </data>
+  <data name="EditorTerminalContinuityLabel" xml:space="preserve">
+    <value>Kontinuita terminálu</value>
+  </data>
+  <data name="EditorTerminalsBrowserDescription" xml:space="preserve">
+    <value>Možnost Použít výchozí nastavení aplikace se řídí celkovým nastavením v Nastavení.</value>
+  </data>
+  <data name="EditorTerminalsBrowserHeading" xml:space="preserve">
+    <value>Terminály a prohlížeč</value>
+  </data>
+  <data name="EditorThisWorkspaceOnly" xml:space="preserve">
+    <value>Pouze tento pracovní prostor</value>
+  </data>
+  <data name="EditorTitleModelAccessibleName" xml:space="preserve">
+    <value>Model pro pojmenování konverzací pracovního prostoru</value>
+  </data>
+  <data name="EditorTitleModelLabel" xml:space="preserve">
+    <value>Model pro názvy</value>
+  </data>
+  <data name="EditorToolPermissionsHeading" xml:space="preserve">
+    <value>Oprávnění nástrojů</value>
+  </data>
+  <data name="EditorUseAppDefault" xml:space="preserve">
+    <value>Použít výchozí nastavení aplikace</value>
+  </data>
+  <data name="EntryAddFailed" xml:space="preserve">
+    <value>Položku se nepodařilo přidat do pracovního prostoru.</value>
+  </data>
+  <data name="EntryAlreadyFirst" xml:space="preserve">
+    <value>Položka je již první, nebo již není k dispozici.</value>
+  </data>
+  <data name="EntryAlreadyLast" xml:space="preserve">
+    <value>Položka je již poslední, nebo již není k dispozici.</value>
+  </data>
+  <data name="EntryAvailable" xml:space="preserve">
+    <value>Dostupné</value>
+  </data>
+  <data name="EntryBadgeSaved" xml:space="preserve">
+    <value>Uloženo</value>
+  </data>
+  <data name="EntryBadgeWorkspaceOnly" xml:space="preserve">
+    <value>Pouze pro pracovní prostor</value>
+  </data>
+  <data name="EntryDestinationOutside" xml:space="preserve">
+    <value>Cíl je mimo pořadí položek pracovního prostoru.</value>
+  </data>
+  <data name="EntryGone" xml:space="preserve">
+    <value>Tato položka již není v pracovním prostoru.</value>
+  </data>
+  <data name="EntryMissingConnection" xml:space="preserve">
+    <value>Chybějící připojení</value>
+  </data>
+  <data name="EntryMissingReference" xml:space="preserve">
+    <value>„{name}“ používá obrazovku nebo rozvržení, které již neexistuje. Vyberte jiné nebo položku odeberte.</value>
+  </data>
+  <data name="EntryMissingScreen" xml:space="preserve">
+    <value>Chybějící uložená obrazovka</value>
+  </data>
+  <data name="EntryRemoveFailed" xml:space="preserve">
+    <value>Položku se nepodařilo odebrat z pracovního prostoru.</value>
+  </data>
+  <data name="EntrySelectConnection" xml:space="preserve">
+    <value>Vyberte připojení</value>
+  </data>
+  <data name="EntrySelectScreen" xml:space="preserve">
+    <value>Vyberte uloženou obrazovku</value>
+  </data>
+  <data name="EntryTabUnavailable" xml:space="preserve">
+    <value>Karta není k dispozici</value>
+  </data>
+  <data name="EntryWorkspaceScreen" xml:space="preserve">
+    <value>Obrazovka pracovního prostoru</value>
+  </data>
+  <data name="FallbackThisConnection" xml:space="preserve">
+    <value>toto připojení</value>
+  </data>
+  <data name="FollowsDefaultSummary" xml:space="preserve">
+    <value>Tento pracovní prostor se řídí výchozím nastavením pro všechny pracovní prostory.</value>
+  </data>
+  <data name="GraphOperationAgentPanelCreation" xml:space="preserve">
+    <value>vytvoření panelu agenta</value>
+  </data>
+  <data name="GraphOperationAgentPanelReadiness" xml:space="preserve">
+    <value>nastavení panelu agenta</value>
+  </data>
+  <data name="GraphOperationAgentPanelSplit" xml:space="preserve">
+    <value>rozdělení panelu agenta</value>
+  </data>
+  <data name="GraphOperationAgentTabCreation" xml:space="preserve">
+    <value>vytvoření karty agenta</value>
+  </data>
+  <data name="GraphOperationBrowserCreation" xml:space="preserve">
+    <value>vytvoření prohlížeče</value>
+  </data>
+  <data name="GraphOperationBrowserLinkPanelSplit" xml:space="preserve">
+    <value>rozdělení panelu odkazu prohlížeče</value>
+  </data>
+  <data name="GraphOperationBrowserNewTabCreation" xml:space="preserve">
+    <value>vytvoření nové karty prohlížeče</value>
+  </data>
+  <data name="GraphOperationChangedBeforeRetry" xml:space="preserve">
+    <value>Pracovní prostor se změnil dříve, než bylo možné operaci „{operation}“ zopakovat. Zkuste to znovu.</value>
+  </data>
+  <data name="GraphOperationChangedBeforeStart" xml:space="preserve">
+    <value>Pracovní prostor se změnil dříve, než mohla operace „{operation}“ začít. Zkuste to znovu.</value>
+  </data>
+  <data name="GraphOperationChangedDuring" xml:space="preserve">
+    <value>Pracovní prostor se změnil během operace „{operation}“. Zkuste to znovu.</value>
+  </data>
+  <data name="GraphOperationClosedTabReopen" xml:space="preserve">
+    <value>znovuotevření zavřené karty</value>
+  </data>
+  <data name="GraphOperationConnectionPanelTabCreation" xml:space="preserve">
+    <value>vytvoření karty připojení {panel}</value>
+  </data>
+  <data name="GraphOperationConnectionTabCreation" xml:space="preserve">
+    <value>vytvoření karty připojení</value>
+  </data>
+  <data name="GraphOperationContainerShellTabCreation" xml:space="preserve">
+    <value>vytvoření karty shellu kontejneru</value>
+  </data>
+  <data name="GraphOperationDatabaseConnectionTabCreation" xml:space="preserve">
+    <value>vytvoření karty databázového připojení</value>
+  </data>
+  <data name="GraphOperationDatabaseObjectTabCreation" xml:space="preserve">
+    <value>vytvoření karty databázového objektu</value>
+  </data>
+  <data name="GraphOperationDatabasePanelCreation" xml:space="preserve">
+    <value>vytvoření panelu Databáze</value>
+  </data>
+  <data name="GraphOperationDatabaseViewerTabCreation" xml:space="preserve">
+    <value>vytvoření karty prohlížeče databáze</value>
+  </data>
+  <data name="GraphOperationDockerPanelCreation" xml:space="preserve">
+    <value>vytvoření panelu Docker</value>
+  </data>
+  <data name="GraphOperationFailed" xml:space="preserve">
+    <value>Asura nemohla dokončit operaci „{operation}“. Zkuste to znovu.</value>
+  </data>
+  <data name="GraphOperationFailedWithReason" xml:space="preserve">
+    <value>Asura nemohla dokončit operaci „{operation}“. {reason}</value>
+  </data>
+  <data name="GraphOperationFileConnectionTabCreation" xml:space="preserve">
+    <value>vytvoření karty souborového připojení</value>
+  </data>
+  <data name="GraphOperationFilesPanelCreation" xml:space="preserve">
+    <value>vytvoření panelu Soubory</value>
+  </data>
+  <data name="GraphOperationFolderTabCreation" xml:space="preserve">
+    <value>vytvoření karty složky</value>
+  </data>
+  <data name="GraphOperationGitPanelCreation" xml:space="preserve">
+    <value>vytvoření panelu Git</value>
+  </data>
+  <data name="GraphOperationKubernetesConnectionTabCreation" xml:space="preserve">
+    <value>vytvoření karty připojení Kubernetes</value>
+  </data>
+  <data name="GraphOperationKubernetesContainerFiles" xml:space="preserve">
+    <value>vytvoření souborů kontejneru Kubernetes</value>
+  </data>
+  <data name="GraphOperationKubernetesForwardBrowser" xml:space="preserve">
+    <value>vytvoření přesměrovaného prohlížeče Kubernetes</value>
+  </data>
+  <data name="GraphOperationKubernetesForwardDatabase" xml:space="preserve">
+    <value>vytvoření přesměrované databáze Kubernetes</value>
+  </data>
+  <data name="GraphOperationKubernetesPanelCreation" xml:space="preserve">
+    <value>vytvoření panelu Kubernetes</value>
+  </data>
+  <data name="GraphOperationKubernetesPodTerminal" xml:space="preserve">
+    <value>vytvoření terminálu podu Kubernetes</value>
+  </data>
+  <data name="GraphOperationLastTabRemoval" xml:space="preserve">
+    <value>odebrání poslední karty</value>
+  </data>
+  <data name="GraphOperationLauncherTabCreation" xml:space="preserve">
+    <value>vytvoření karty spouštěče</value>
+  </data>
+  <data name="GraphOperationNamedPanelCreation" xml:space="preserve">
+    <value>vytvoření panelu {panel}</value>
+  </data>
+  <data name="GraphOperationNotConfirmed" xml:space="preserve">
+    <value>Asura nemohla potvrdit operaci „{operation}“. Zkuste to znovu.</value>
+  </data>
+  <data name="GraphOperationPanelActivation" xml:space="preserve">
+    <value>aktivování panelu</value>
+  </data>
+  <data name="GraphOperationPanelAddition" xml:space="preserve">
+    <value>přidání panelu</value>
+  </data>
+  <data name="GraphOperationPanelCreation" xml:space="preserve">
+    <value>vytvoření panelu</value>
+  </data>
+  <data name="GraphOperationPanelPlacement" xml:space="preserve">
+    <value>umístění panelu</value>
+  </data>
+  <data name="GraphOperationPanelRemoval" xml:space="preserve">
+    <value>odebrání panelu</value>
+  </data>
+  <data name="GraphOperationPanelSplit" xml:space="preserve">
+    <value>rozdělení panelu</value>
+  </data>
+  <data name="GraphOperationPanelTransfer" xml:space="preserve">
+    <value>přenesení panelu</value>
+  </data>
+  <data name="GraphOperationPanelTypeCreation" xml:space="preserve">
+    <value>vytvoření zobrazení {panel}</value>
+  </data>
+  <data name="GraphOperationReconciliation" xml:space="preserve">
+    <value>ověření operace „{operation}“</value>
+  </data>
+  <data name="GraphOperationRepositoryFilesCreation" xml:space="preserve">
+    <value>vytvoření souborů repozitáře</value>
+  </data>
+  <data name="GraphOperationRepositoryTerminalCreation" xml:space="preserve">
+    <value>vytvoření terminálu repozitáře</value>
+  </data>
+  <data name="GraphOperationResultNotShown" xml:space="preserve">
+    <value>Asura dokončila operaci „{operation}“, ale nemohla zobrazit výsledek. Zavřete pracovní prostor a znovu ho otevřete.</value>
+  </data>
+  <data name="GraphOperationSavedScreenTabCreation" xml:space="preserve">
+    <value>vytvoření karty uložené obrazovky</value>
+  </data>
+  <data name="GraphOperationSinglePanelTabCreation" xml:space="preserve">
+    <value>vytvoření karty {panel}</value>
+  </data>
+  <data name="GraphOperationTabActivation" xml:space="preserve">
+    <value>aktivování karty</value>
+  </data>
+  <data name="GraphOperationTabCreation" xml:space="preserve">
+    <value>vytvoření karty</value>
+  </data>
+  <data name="GraphOperationTabIdentityUpdate" xml:space="preserve">
+    <value>aktualizování identity karty</value>
+  </data>
+  <data name="GraphOperationTabRemoval" xml:space="preserve">
+    <value>odebrání karty</value>
+  </data>
+  <data name="GraphOperationTabReorder" xml:space="preserve">
+    <value>přeuspořádání karet</value>
+  </data>
+  <data name="GraphOperationTabTransfer" xml:space="preserve">
+    <value>přenesení karty</value>
+  </data>
+  <data name="GraphOperationWorkspaceEvent" xml:space="preserve">
+    <value>zpracování události pracovního prostoru</value>
+  </data>
+  <data name="GraphOperationWorkspaceRefresh" xml:space="preserve">
+    <value>obnovení pracovního prostoru</value>
+  </data>
+  <data name="GraphOperationWorkspaceRegistration" xml:space="preserve">
+    <value>zaregistrování pracovního prostoru</value>
+  </data>
+  <data name="GraphOperationWorkspaceResynchronization" xml:space="preserve">
+    <value>resynchronizování pracovního prostoru</value>
+  </data>
+  <data name="HomeProviderBadge" xml:space="preserve">
+    <value>MÍSTNÍ</value>
+  </data>
+  <data name="HostFolderPickerTitle" xml:space="preserve">
+    <value>Vyberte složku hostitele</value>
+  </data>
+  <data name="IconArchive" xml:space="preserve">
+    <value>Archiv</value>
+  </data>
+  <data name="IconBeaker" xml:space="preserve">
+    <value>Experimenty</value>
+  </data>
+  <data name="IconBook" xml:space="preserve">
+    <value>Dokumentace</value>
+  </data>
+  <data name="IconBookmark" xml:space="preserve">
+    <value>Uložené</value>
+  </data>
+  <data name="IconBot" xml:space="preserve">
+    <value>Agent</value>
+  </data>
+  <data name="IconBox" xml:space="preserve">
+    <value>Kontejnery</value>
+  </data>
+  <data name="IconBranch" xml:space="preserve">
+    <value>Větev</value>
+  </data>
+  <data name="IconBug" xml:space="preserve">
+    <value>Ladění</value>
+  </data>
+  <data name="IconBuilding" xml:space="preserve">
+    <value>Organizace</value>
+  </data>
+  <data name="IconCalendar" xml:space="preserve">
+    <value>Plán</value>
+  </data>
+  <data name="IconCloud" xml:space="preserve">
+    <value>Cloud</value>
+  </data>
+  <data name="IconCode" xml:space="preserve">
+    <value>Kód</value>
+  </data>
+  <data name="IconDatabase" xml:space="preserve">
+    <value>Databáze</value>
+  </data>
+  <data name="IconDesktop" xml:space="preserve">
+    <value>Místní</value>
+  </data>
+  <data name="IconFire" xml:space="preserve">
+    <value>Incidenty</value>
+  </data>
+  <data name="IconFlag" xml:space="preserve">
+    <value>Milníky</value>
+  </data>
+  <data name="IconFlash" xml:space="preserve">
+    <value>Automatizace</value>
+  </data>
+  <data name="IconFolder" xml:space="preserve">
+    <value>Složka</value>
+  </data>
+  <data name="IconGauge" xml:space="preserve">
+    <value>Výkon</value>
+  </data>
+  <data name="IconGlobe" xml:space="preserve">
+    <value>Glóbus</value>
+  </data>
+  <data name="IconGrid" xml:space="preserve">
+    <value>Obrazovky</value>
+  </data>
+  <data name="IconHeart" xml:space="preserve">
+    <value>Oblíbené</value>
+  </data>
+  <data name="IconHome" xml:space="preserve">
+    <value>Domů</value>
+  </data>
+  <data name="IconKey" xml:space="preserve">
+    <value>Přihlašovací údaje</value>
+  </data>
+  <data name="IconLayers" xml:space="preserve">
+    <value>Stack</value>
+  </data>
+  <data name="IconPeople" xml:space="preserve">
+    <value>Tým</value>
+  </data>
+  <data name="IconPulse" xml:space="preserve">
+    <value>Monitoring</value>
+  </data>
+  <data name="IconRocket" xml:space="preserve">
+    <value>Raketa</value>
+  </data>
+  <data name="IconServer" xml:space="preserve">
+    <value>Server</value>
+  </data>
+  <data name="IconShield" xml:space="preserve">
+    <value>Zabezpečení</value>
+  </data>
+  <data name="IconStar" xml:space="preserve">
+    <value>Hvězdička</value>
+  </data>
+  <data name="IconStorage" xml:space="preserve">
+    <value>Úložiště</value>
+  </data>
+  <data name="IconTerminal" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="IconTimer" xml:space="preserve">
+    <value>Časovače</value>
+  </data>
+  <data name="IconWorkspace" xml:space="preserve">
+    <value>Pracovní prostor</value>
+  </data>
+  <data name="IconWrench" xml:space="preserve">
+    <value>Údržba</value>
+  </data>
+  <data name="InvalidAgentPolicy" xml:space="preserve">
+    <value>Vyberte zapnutého poskytovatele AI a platný výchozí model pro tento pracovní prostor.</value>
+  </data>
+  <data name="InvalidColor" xml:space="preserve">
+    <value>Barva pracovního prostoru musí obsahovat šest hexadecimálních číslic.</value>
+  </data>
+  <data name="IsolationCancelled" xml:space="preserve">
+    <value>Spouštění prostředí pracovního prostoru bylo zrušeno.</value>
+  </data>
+  <data name="IsolationDefault" xml:space="preserve">
+    <value>Asura nemohla spustit prostředí pracovního prostoru.</value>
+  </data>
+  <data name="IsolationDefaultWithStep" xml:space="preserve">
+    <value>Asura nemohla spustit prostředí pracovního prostoru. Zkuste to znovu.</value>
+  </data>
+  <data name="IsolationExecutableMappingUnavailable" xml:space="preserve">
+    <value>Tento program není v prostředí pracovního prostoru k dispozici.</value>
+  </data>
+  <data name="IsolationExecutableMappingUnavailableWithStep" xml:space="preserve">
+    <value>Tento program není v prostředí pracovního prostoru k dispozici. Chcete-li ho spustit, vypněte izolaci tohoto pracovního prostoru.</value>
+  </data>
+  <data name="IsolationHostCredentialBrokerUnavailable" xml:space="preserve">
+    <value>Toto připojení se přihlašuje pomocí pomocného nástroje v tomto počítači, který prostředí pracovního prostoru nemůže použít.</value>
+  </data>
+  <data name="IsolationHostCredentialBrokerUnavailableWithStep" xml:space="preserve">
+    <value>Toto připojení se přihlašuje pomocí pomocného nástroje v tomto počítači, který prostředí pracovního prostoru nemůže použít. Chcete-li ho použít, vypněte izolaci tohoto pracovního prostoru.</value>
+  </data>
+  <data name="IsolationImageDescription" xml:space="preserve">
+    <value>Systémový obraz, ze kterého prostředí startuje; musí se umět spustit samostatně. Výchozí je {image}. Jeho změnou se prostředí sestaví znovu a odstraní se vše, co bylo nainstalováno nebo uloženo pouze uvnitř.</value>
+  </data>
+  <data name="IsolationImageNotBootable" xml:space="preserve">
+    <value>Vybraný obraz se nemůže spustit jako prostředí pracovního prostoru.</value>
+  </data>
+  <data name="IsolationImageNotBootableWithStep" xml:space="preserve">
+    <value>Vybraný obraz se nemůže spustit jako prostředí pracovního prostoru. Vyberte obraz, který spouští úplný linuxový systém.</value>
+  </data>
+  <data name="IsolationInstallNamedRuntimeAccessibleName" xml:space="preserve">
+    <value>Nainstalovat běhové prostředí {runtime}</value>
+  </data>
+  <data name="IsolationInstallNamedRuntimeButton" xml:space="preserve">
+    <value>Nainstalovat {runtime}…</value>
+  </data>
+  <data name="IsolationInstallRuntimeAccessibleName" xml:space="preserve">
+    <value>Nainstalovat běhové prostředí pro izolaci pracovního prostoru</value>
+  </data>
+  <data name="IsolationInstallRuntimeButton" xml:space="preserve">
+    <value>Nainstalovat izolační běhové prostředí…</value>
+  </data>
+  <data name="IsolationInstallRuntimeDescription" xml:space="preserve">
+    <value>Asura používá {runtime} k vytvoření trvalého izolovaného prostředí tohoto pracovního prostoru. Nainstalujte a spusťte ho a poté restartujte aplikaci Asura.</value>
+  </data>
+  <data name="IsolationInstallRuntimeLabel" xml:space="preserve">
+    <value>Pro zapnutí izolace nainstalujte {runtime}</value>
+  </data>
+  <data name="IsolationNeedsRuntime" xml:space="preserve">
+    <value>Před zapnutím izolace nainstalujte podporované běhové prostředí pro izolaci pracovního prostoru.</value>
+  </data>
+  <data name="IsolationNoInstaller" xml:space="preserve">
+    <value>Na tomto hostiteli není k dispozici žádný instalátor běhového prostředí pro izolaci pracovního prostoru.</value>
+  </data>
+  <data name="IsolationNoRuntimeDescription" xml:space="preserve">
+    <value>Pro tuto platformu není k dispozici žádné běhové prostředí pro izolaci pracovního prostoru.</value>
+  </data>
+  <data name="IsolationOpenCanceled" xml:space="preserve">
+    <value>Otevření izolovaného pracovního prostoru bylo zrušeno.</value>
+  </data>
+  <data name="IsolationPersistentEnvironmentResetRequired" xml:space="preserve">
+    <value>Prostředí pracovního prostoru bylo vytvořeno se starším nastavením.</value>
+  </data>
+  <data name="IsolationPersistentEnvironmentResetRequiredWithStep" xml:space="preserve">
+    <value>Prostředí pracovního prostoru bylo vytvořeno se starším nastavením. V nastavení pracovního prostoru vyberte Znovu vytvořit prostředí. Opětovné vytvoření odstraní balíčky a soubory nainstalované v prostředí, nikoli však složky sdílené z tohoto počítače.</value>
+  </data>
+  <data name="IsolationPrepareFailed" xml:space="preserve">
+    <value>Asura nemohla připravit prostředí pracovního prostoru.</value>
+  </data>
+  <data name="IsolationPrepareFailedWithStep" xml:space="preserve">
+    <value>Asura nemohla připravit prostředí pracovního prostoru. Zkuste to znovu.</value>
+  </data>
+  <data name="IsolationPreparing" xml:space="preserve">
+    <value>Příprava izolovaného prostředí pracovního prostoru.</value>
+  </data>
+  <data name="IsolationPreparingNamed" xml:space="preserve">
+    <value>Příprava izolovaného prostředí pro „{name}“.</value>
+  </data>
+  <data name="IsolationProgressBuildingPreservedImage" xml:space="preserve">
+    <value>Sestavování zachovaného obrazu pracovního prostoru…</value>
+  </data>
+  <data name="IsolationProgressCheckingAppleMachine" xml:space="preserve">
+    <value>Kontrola služby Apple container machine…</value>
+  </data>
+  <data name="IsolationProgressCheckingAppleRuntime" xml:space="preserve">
+    <value>Kontrola kontejnerového běhového prostředí Apple…</value>
+  </data>
+  <data name="IsolationProgressCheckingIsolate" xml:space="preserve">
+    <value>Kontrola izolovaného prostředí pracovního prostoru…</value>
+  </data>
+  <data name="IsolationProgressCheckingPreparedImage" xml:space="preserve">
+    <value>Kontrola připraveného obrazu pracovního prostoru {image}…</value>
+  </data>
+  <data name="IsolationProgressCopySavedFilesFailed" xml:space="preserve">
+    <value>Nepodařilo se zkopírovat uložené soubory pracovního prostoru: {detail}</value>
+  </data>
+  <data name="IsolationProgressCopyingSavedFiles" xml:space="preserve">
+    <value>Kopírování uložených souborů pracovního prostoru…</value>
+  </data>
+  <data name="IsolationProgressCreatingIsolate" xml:space="preserve">
+    <value>Vytváření trvalého izolovaného prostředí pracovního prostoru…</value>
+  </data>
+  <data name="IsolationProgressDownloadingBootImages" xml:space="preserve">
+    <value>Stahování spouštěcích obrazů pracovního prostoru pro první použití…</value>
+  </data>
+  <data name="IsolationProgressDownloadingBootImagesPercent" xml:space="preserve">
+    <value>Stahování spouštěcích obrazů pracovního prostoru… {percent} %</value>
+  </data>
+  <data name="IsolationProgressDownloadingImage" xml:space="preserve">
+    <value>Stahování obrazu pracovního prostoru…</value>
+  </data>
+  <data name="IsolationProgressDownloadingImagePercent" xml:space="preserve">
+    <value>Stahování obrazu pracovního prostoru… {percent} %</value>
+  </data>
+  <data name="IsolationProgressDownloadingKernel" xml:space="preserve">
+    <value>Stahování linuxového jádra kontejneru Apple…</value>
+  </data>
+  <data name="IsolationProgressDownloadingKernelPercent" xml:space="preserve">
+    <value>Stahování linuxového jádra kontejneru Apple… {percent} %</value>
+  </data>
+  <data name="IsolationProgressDownloadingSelectedImage" xml:space="preserve">
+    <value>Stahování vybraného obrazu pracovního prostoru…</value>
+  </data>
+  <data name="IsolationProgressInstallingBaseTools" xml:space="preserve">
+    <value>Instalace základních nástrojů pracovního prostoru přes bránu hostitele…</value>
+  </data>
+  <data name="IsolationProgressInstallingBootImages" xml:space="preserve">
+    <value>Instalace ověřených spouštěcích obrazů pracovního prostoru…</value>
+  </data>
+  <data name="IsolationProgressInstallingKernel" xml:space="preserve">
+    <value>Stahování a instalace linuxového jádra Apple container…</value>
+  </data>
+  <data name="IsolationProgressPreparingBootableImage" xml:space="preserve">
+    <value>Příprava spustitelného obrazu pracovního prostoru z {image}…</value>
+  </data>
+  <data name="IsolationProgressPreparingHostOnlyNetwork" xml:space="preserve">
+    <value>Příprava sítě host-only pracovního prostoru…</value>
+  </data>
+  <data name="IsolationProgressPreparingSdkDisk" xml:space="preserve">
+    <value>Příprava disku pracovního prostoru SDK…</value>
+  </data>
+  <data name="IsolationProgressPreviousDiskRetained" xml:space="preserve">
+    <value>Předchozí disk pracovního prostoru byl ponechán v {path}</value>
+  </data>
+  <data name="IsolationProgressRebuildingIsolate" xml:space="preserve">
+    <value>Opětovné sestavování izolátu pracovního prostoru s vybraným obrazem…</value>
+  </data>
+  <data name="IsolationProgressRemovingEnvironment" xml:space="preserve">
+    <value>Odebírání stávajícího prostředí pracovního prostoru…</value>
+  </data>
+  <data name="IsolationProgressReplacingIsolate" xml:space="preserve">
+    <value>Nahrazování izolátu pracovního prostoru aktualizovanou konfigurací…</value>
+  </data>
+  <data name="IsolationProgressSaveFilesFailed" xml:space="preserve">
+    <value>Nepodařilo se uložit soubory pracovního prostoru: {detail}</value>
+  </data>
+  <data name="IsolationProgressSavingFiles" xml:space="preserve">
+    <value>Ukládání nainstalovaných balíčků a souborů hosta…</value>
+  </data>
+  <data name="IsolationProgressStartingAppleServices" xml:space="preserve">
+    <value>Spouštění služeb Apple container…</value>
+  </data>
+  <data name="IsolationProgressStartingAppleServicesKernel" xml:space="preserve">
+    <value>Spouštění služeb Apple container a kontrola linuxového jádra…</value>
+  </data>
+  <data name="IsolationProgressStartingIsolate" xml:space="preserve">
+    <value>Spouštění trvalého izolátu pracovního prostoru…</value>
+  </data>
+  <data name="IsolationProgressStartingSdk" xml:space="preserve">
+    <value>Spouštění pracovního prostoru SDK…</value>
+  </data>
+  <data name="IsolationProgressStartingToSave" xml:space="preserve">
+    <value>Spouštění izolátu pracovního prostoru pro uložení jeho souborů…</value>
+  </data>
+  <data name="IsolationProgressStoppingToApply" xml:space="preserve">
+    <value>Zastavování izolátu pracovního prostoru před použitím jeho konfigurace…</value>
+  </data>
+  <data name="IsolationProgressStoppingToChangeImage" xml:space="preserve">
+    <value>Zastavování izolátu pracovního prostoru před změnou jeho běhového obrazu…</value>
+  </data>
+  <data name="IsolationProgressUnpackingKernel" xml:space="preserve">
+    <value>Rozbalování linuxového jádra Apple container…</value>
+  </data>
+  <data name="IsolationProgressVerifyingCachedBootImages" xml:space="preserve">
+    <value>Ověřování spouštěcích obrazů pracovního prostoru v mezipaměti…</value>
+  </data>
+  <data name="IsolationProgressVerifyingKernel" xml:space="preserve">
+    <value>Ověřování linuxového jádra Apple container…</value>
+  </data>
+  <data name="IsolationProgressVerifyingSavedBootImages" xml:space="preserve">
+    <value>Ověřování uložených spouštěcích obrazů tohoto pracovního prostoru…</value>
+  </data>
+  <data name="IsolationProgressWaitingAppleServices" xml:space="preserve">
+    <value>Čekání na služby Apple container…</value>
+  </data>
+  <data name="IsolationProviderContainerRelay" xml:space="preserve">
+    <value>Kontejnerový relay</value>
+  </data>
+  <data name="IsolationRefusalBaseToolsInstallFailed" xml:space="preserve">
+    <value>Asura nemohla nainstalovat základní nástroje pracovního prostoru. Zkontrolujte připojení k internetu a zkuste to znovu. Asura bude pokračovat z již připraveného disku.</value>
+  </data>
+  <data name="IsolationRefusalBaseToolsNetworkStopped" xml:space="preserve">
+    <value>Síťové připojení, které Asura používá k instalaci základních nástrojů pracovního prostoru, se přerušilo. Zkuste to znovu. Asura bude pokračovat z již připraveného disku.</value>
+  </data>
+  <data name="IsolationRefusalBootIdentityInvalid" xml:space="preserve">
+    <value>Uložená identita spouštěcího obrazu tohoto pracovního prostoru je neplatná. Obnovte ji ze zálohy nebo v nastavení pracovního prostoru vyberte Znovu vytvořit prostředí.</value>
+  </data>
+  <data name="IsolationRefusalBootIdentityMissing" xml:space="preserve">
+    <value>Uložená identita spouštěcího obrazu tohoto pracovního prostoru chybí. Obnovte ji ze zálohy nebo v nastavení pracovního prostoru vyberte Znovu vytvořit prostředí.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesChanged" xml:space="preserve">
+    <value>Uložené spouštěcí obrazy tohoto pracovního prostoru se změnily. Obnovte je ze zálohy nebo v nastavení pracovního prostoru vyberte Znovu vytvořit prostředí.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesDownloadFailed" xml:space="preserve">
+    <value>Asura nemohla stáhnout spouštěcí obrazy pracovního prostoru. Připojte se k internetu a zkuste to znovu. Po stažení fungují offline.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesDownloadInterrupted" xml:space="preserve">
+    <value>Stahování spouštěcích obrazů pracovního prostoru bylo přerušeno. Zkuste znovu stáhnout novou kopii.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesIntegrity" xml:space="preserve">
+    <value>Spouštěcí obrazy pracovního prostoru po stažení neprošly kontrolou integrity. Zkuste znovu stáhnout novou kopii.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesInvalid" xml:space="preserve">
+    <value>Uložené spouštěcí obrazy tohoto pracovního prostoru chybí nebo jsou neplatné. Obnovte je ze zálohy nebo v nastavení pracovního prostoru vyberte Znovu vytvořit prostředí.</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsDamaged" xml:space="preserve">
+    <value>Nastavení spouštění pracovního prostoru aplikace Asura je poškozeno. Přeinstalujte aplikaci Asura a zkuste to znovu.</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsIncomplete" xml:space="preserve">
+    <value>Uložená nastavení spouštění tohoto pracovního prostoru jsou neúplná. Obnovte je ze zálohy nebo v nastavení pracovního prostoru vyberte Znovu vytvořit prostředí.</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsMismatch" xml:space="preserve">
+    <value>Uložená nastavení spouštění tohoto pracovního prostoru neodpovídají jeho prostředí. Obnovte je ze zálohy nebo v nastavení pracovního prostoru vyberte Znovu vytvořit prostředí.</value>
+  </data>
+  <data name="IsolationRefusalDiskMissing" xml:space="preserve">
+    <value>Trvalý disk pracovního prostoru chybí. Obnovte jej ze zálohy nebo v nastavení pracovního prostoru vyberte Znovu vytvořit prostředí.</value>
+  </data>
+  <data name="IsolationRefusalDiskWithoutImageIdentity" xml:space="preserve">
+    <value>Disk pracovního prostoru nemá ověřenou identitu obrazu. Pokud chcete začít s novým diskem, vyberte v nastavení pracovního prostoru Znovu vytvořit prostředí.</value>
+  </data>
+  <data name="IsolationRefusalExistingBootIdentityMissing" xml:space="preserve">
+    <value>Identita spouštěcího obrazu stávajícího pracovního prostoru chybí. Obnovte jeho uložené spouštěcí soubory ze zálohy nebo v nastavení pracovního prostoru vyberte Znovu vytvořit prostředí.</value>
+  </data>
+  <data name="IsolationRefusalImageChangeWhileRunning" xml:space="preserve">
+    <value>Před změnou obrazu nebo připojení zastavte pracovní prostor.</value>
+  </data>
+  <data name="IsolationRefusalImageUnpackFailed" xml:space="preserve">
+    <value>Asura nemohla rozbalit obraz pracovního prostoru a stávající disk pracovního prostoru nebyl změněn. Zkontrolujte obraz v nastavení pracovního prostoru a zkuste to znovu.</value>
+  </data>
+  <data name="IsolationRefusalMadeFromAnotherImage" xml:space="preserve">
+    <value>Toto prostředí pracovního prostoru bylo vytvořeno z jiného obrazu. Chcete-li jeho obraz změnit, vyberte v nastavení pracovního prostoru Znovu vytvořit prostředí.</value>
+  </data>
+  <data name="IsolationRefusalServiceCleanupFailed" xml:space="preserve">
+    <value>Službu připojení se nepodařilo spustit a Asura nemohla odebrat její soukromé soubory. Restartujte aplikaci Asura a zkuste to znovu.</value>
+  </data>
+  <data name="IsolationRuntimeAsuraName" xml:space="preserve">
+    <value>Runtime pracovního prostoru Asura</value>
+  </data>
+  <data name="IsolationRuntimeDownloadPageFailed" xml:space="preserve">
+    <value>Asura nemohla otevřít stránku pro stažení aplikace.</value>
+  </data>
+  <data name="IsolationRuntimeMissing" xml:space="preserve">
+    <value>Izolované pracovní prostory vyžadují runtime, který není nainstalován.</value>
+  </data>
+  <data name="IsolationRuntimeMissingWithStep" xml:space="preserve">
+    <value>Izolované pracovní prostory vyžadují runtime, který není nainstalován. Nainstalujte jej v nastavení pracovního prostoru a zkuste to znovu.</value>
+  </data>
+  <data name="IsolationRuntimeUnavailable" xml:space="preserve">
+    <value>Runtime pro izolované pracovní prostory není spuštěn.</value>
+  </data>
+  <data name="IsolationRuntimeUnavailableWithStep" xml:space="preserve">
+    <value>Runtime pro izolované pracovní prostory není spuštěn. Spusťte jej a zkuste to znovu.</value>
+  </data>
+  <data name="IsolationRuntimeVersionTooOld" xml:space="preserve">
+    <value>Runtime pro izolované pracovní prostory je zastaralý.</value>
+  </data>
+  <data name="IsolationRuntimeVersionTooOldWithStep" xml:space="preserve">
+    <value>Runtime pro izolované pracovní prostory je zastaralý. Aktualizujte jej v nastavení pracovního prostoru a zkuste to znovu.</value>
+  </data>
+  <data name="IsolationSetupFailed" xml:space="preserve">
+    <value>Asura nemohla nastavit izolovaný pracovní prostor. Zkontrolujte nastavení izolace pracovního prostoru a zkuste to znovu.</value>
+  </data>
+  <data name="IsolationSshHostKeyTrustUnavailable" xml:space="preserve">
+    <value>Připojení SSH, která kontrolují hostitelský klíč serveru, zatím nelze spustit v izolovaném pracovním prostoru.</value>
+  </data>
+  <data name="IsolationSshHostKeyTrustUnavailableWithStep" xml:space="preserve">
+    <value>Připojení SSH, která kontrolují hostitelský klíč serveru, zatím nelze spustit v izolovaném pracovním prostoru. Chcete-li toto připojení použít, vypněte izolaci tohoto pracovního prostoru.</value>
+  </data>
+  <data name="IsolationStartFailed" xml:space="preserve">
+    <value>Asura nemohla spustit izolovaný pracovní prostor. Zavřete pracovní prostor a znovu jej otevřete.</value>
+  </data>
+  <data name="IsolationStartingDefaultRuntime" xml:space="preserve">
+    <value>Spouštění runtime pro izolaci pracovních prostorů…</value>
+  </data>
+  <data name="IsolationStartingRuntime" xml:space="preserve">
+    <value>Spouštění {runtime}…</value>
+  </data>
+  <data name="IsolationStopFailed" xml:space="preserve">
+    <value>Asura nemohla zastavit prostředí pracovního prostoru.</value>
+  </data>
+  <data name="IsolationStopFailedWithStep" xml:space="preserve">
+    <value>Asura nemohla zastavit prostředí pracovního prostoru. Zkuste to znovu.</value>
+  </data>
+  <data name="IsolationTimeout" xml:space="preserve">
+    <value>Prostředí pracovního prostoru neodpovědělo včas.</value>
+  </data>
+  <data name="IsolationTimeoutWithStep" xml:space="preserve">
+    <value>Prostředí pracovního prostoru neodpovědělo včas. Zkuste to znovu.</value>
+  </data>
+  <data name="IsolationUnavailableLabel" xml:space="preserve">
+    <value>Izolace pracovního prostoru není k dispozici</value>
+  </data>
+  <data name="IsolationUnavailableOnPlatform" xml:space="preserve">
+    <value>Izolace pracovního prostoru není na této platformě k dispozici.</value>
+  </data>
+  <data name="IsolationUnsupportedConnectionKind" xml:space="preserve">
+    <value>Tento typ připojení nelze spustit v izolovaném pracovním prostoru.</value>
+  </data>
+  <data name="IsolationUnsupportedConnectionKindWithStep" xml:space="preserve">
+    <value>Tento typ připojení nelze spustit v izolovaném pracovním prostoru. Chcete-li jej použít, vypněte izolaci tohoto pracovního prostoru.</value>
+  </data>
+  <data name="IsolationWorkingDirectoryNotMounted" xml:space="preserve">
+    <value>Tato složka není sdílena s prostředím pracovního prostoru.</value>
+  </data>
+  <data name="IsolationWorkingDirectoryNotMountedWithStep" xml:space="preserve">
+    <value>Tato složka není sdílena s prostředím pracovního prostoru. Vyberte sdílenou složku nebo tuto složku přidejte v části Sdílené složky v nastavení pracovního prostoru.</value>
+  </data>
+  <data name="LauncherTabTitle" xml:space="preserve">
+    <value>Nová karta</value>
+  </data>
+  <data name="LayoutGone" xml:space="preserve">
+    <value>Toto rozvržení již není k dispozici. Vyberte jiné rozvržení.</value>
+  </data>
+  <data name="LayoutGridSummary" xml:space="preserve">
+    <value>Mřížka {columns} × {rows} · {count, plural, one {# panel} few {# panely} other {# panelů}}</value>
+  </data>
+  <data name="LayoutNameRequired" xml:space="preserve">
+    <value>Název rozvržení je povinný.</value>
+  </data>
+  <data name="LayoutPositionBottom" xml:space="preserve">
+    <value>Dole</value>
+  </data>
+  <data name="LayoutPositionBottomLeft" xml:space="preserve">
+    <value>Vlevo dole</value>
+  </data>
+  <data name="LayoutPositionBottomMiddle" xml:space="preserve">
+    <value>Dole uprostřed</value>
+  </data>
+  <data name="LayoutPositionBottomRight" xml:space="preserve">
+    <value>Vpravo dole</value>
+  </data>
+  <data name="LayoutPositionCenter" xml:space="preserve">
+    <value>Uprostřed</value>
+  </data>
+  <data name="LayoutPositionLeft" xml:space="preserve">
+    <value>Vlevo</value>
+  </data>
+  <data name="LayoutPositionMiddleColumn" xml:space="preserve">
+    <value>Uprostřed</value>
+  </data>
+  <data name="LayoutPositionMiddleLeft" xml:space="preserve">
+    <value>Vlevo uprostřed</value>
+  </data>
+  <data name="LayoutPositionMiddleRight" xml:space="preserve">
+    <value>Vpravo uprostřed</value>
+  </data>
+  <data name="LayoutPositionMiddleRow" xml:space="preserve">
+    <value>Uprostřed</value>
+  </data>
+  <data name="LayoutPositionRight" xml:space="preserve">
+    <value>Vpravo</value>
+  </data>
+  <data name="LayoutPositionTop" xml:space="preserve">
+    <value>Nahoře</value>
+  </data>
+  <data name="LayoutPositionTopLeft" xml:space="preserve">
+    <value>Vlevo nahoře</value>
+  </data>
+  <data name="LayoutPositionTopMiddle" xml:space="preserve">
+    <value>Nahoře uprostřed</value>
+  </data>
+  <data name="LayoutPositionTopRight" xml:space="preserve">
+    <value>Vpravo nahoře</value>
+  </data>
+  <data name="LayoutPositionWholeScreen" xml:space="preserve">
+    <value>Celá obrazovka</value>
+  </data>
+  <data name="LayoutSlotOption" xml:space="preserve">
+    <value>Panel {number} · {slot}</value>
+  </data>
+  <data name="LayoutSlotsInvalid" xml:space="preserve">
+    <value>Některé panely se překrývají nebo přesahují mimo mřížku. Přesuňte je nebo změňte jejich velikost tak, aby se všechny vešly.</value>
+  </data>
+  <data name="LayoutValid" xml:space="preserve">
+    <value>Rozvržení je platné.</value>
+  </data>
+  <data name="LayoutValidationGridEmpty" xml:space="preserve">
+    <value>Mřížka rozvržení musí mít alespoň jeden sloupec a jeden řádek.</value>
+  </data>
+  <data name="LayoutValidationIdRequired" xml:space="preserve">
+    <value>ID rozvržení je povinné.</value>
+  </data>
+  <data name="LayoutValidationNoSlots" xml:space="preserve">
+    <value>Rozvržení musí obsahovat alespoň jeden slot.</value>
+  </data>
+  <data name="LayoutValidationSchemaVersion" xml:space="preserve">
+    <value>Verze schématu rozvržení musí být alespoň jedna.</value>
+  </data>
+  <data name="LayoutValidationSlotBounds" xml:space="preserve">
+    <value>Hranice slotu vyžadují nezáporné počátky a kladné rozsahy.</value>
+  </data>
+  <data name="LayoutValidationSlotIdsUnique" xml:space="preserve">
+    <value>ID slotů rozvržení musí být uvedena a jedinečná.</value>
+  </data>
+  <data name="LayoutValidationSlotMinimumSize" xml:space="preserve">
+    <value>Minimální velikost slotu rozvržení musí být konečná a kladná.</value>
+  </data>
+  <data name="LayoutValidationSlotOutsideGrid" xml:space="preserve">
+    <value>Slot rozvržení přesahuje logickou mřížku.</value>
+  </data>
+  <data name="LayoutValidationSlotsOverlap" xml:space="preserve">
+    <value>Sloty „{first}“ a „{second}“ se překrývají.</value>
+  </data>
+  <data name="LiveUpdatesUnavailable" xml:space="preserve">
+    <value>Živé aktualizace pracovního prostoru jsou dočasně nedostupné.</value>
+  </data>
+  <data name="LostTrackOfPanels" xml:space="preserve">
+    <value>Asura ztratila přehled o panelech v tomto pracovním prostoru. Zavřete pracovní prostor a znovu jej otevřete.</value>
+  </data>
+  <data name="MenuAboutAsura" xml:space="preserve">
+    <value>O aplikaci Asura</value>
+  </data>
+  <data name="MenuActualSize" xml:space="preserve">
+    <value>Skutečná velikost</value>
+  </data>
+  <data name="MenuAddPanelEllipsis" xml:space="preserve">
+    <value>Přidat panel…</value>
+  </data>
+  <data name="MenuAddRow" xml:space="preserve">
+    <value>Přidat řádek</value>
+  </data>
+  <data name="MenuApplyStash" xml:space="preserve">
+    <value>Použít stash</value>
+  </data>
+  <data name="MenuAsuraHelp" xml:space="preserve">
+    <value>Nápověda k aplikaci Asura</value>
+  </data>
+  <data name="MenuBigger" xml:space="preserve">
+    <value>Zvětšit</value>
+  </data>
+  <data name="MenuBranchMenu" xml:space="preserve">
+    <value>Větev</value>
+  </data>
+  <data name="MenuBringAllToFront" xml:space="preserve">
+    <value>Přenést vše do popředí</value>
+  </data>
+  <data name="MenuBrowseFiles" xml:space="preserve">
+    <value>Procházet soubory</value>
+  </data>
+  <data name="MenuBrowserMenu" xml:space="preserve">
+    <value>Prohlížeč</value>
+  </data>
+  <data name="MenuChangeTabIconEllipsis" xml:space="preserve">
+    <value>Změnit ikonu karty…</value>
+  </data>
+  <data name="MenuCheckForUpdatesEllipsis" xml:space="preserve">
+    <value>Zkontrolovat aktualizace…</value>
+  </data>
+  <data name="MenuCheckOutBranch" xml:space="preserve">
+    <value>Přepnout na větev</value>
+  </data>
+  <data name="MenuCheckOutBranchAsWorktreeEllipsis" xml:space="preserve">
+    <value>Otevřít větev jako worktree…</value>
+  </data>
+  <data name="MenuCheckOutCommitEllipsis" xml:space="preserve">
+    <value>Přepnout na commit…</value>
+  </data>
+  <data name="MenuCherryPickCommitEllipsis" xml:space="preserve">
+    <value>Přenést commit (cherry-pick)…</value>
+  </data>
+  <data name="MenuCherryPickCommitsEllipsis" xml:space="preserve">
+    <value>Přenést commity (cherry-pick)…</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>Vymazat historii výstupu</value>
+  </data>
+  <data name="MenuCloseOtherTabs" xml:space="preserve">
+    <value>Zavřít ostatní karty</value>
+  </data>
+  <data name="MenuClosePanel" xml:space="preserve">
+    <value>Zavřít panel</value>
+  </data>
+  <data name="MenuCloseTab" xml:space="preserve">
+    <value>Zavřít kartu</value>
+  </data>
+  <data name="MenuCloseWindow" xml:space="preserve">
+    <value>Zavřít okno</value>
+  </data>
+  <data name="MenuCollapseStack" xml:space="preserve">
+    <value>Sbalit stack</value>
+  </data>
+  <data name="MenuCommandPaletteEllipsis" xml:space="preserve">
+    <value>Paleta příkazů…</value>
+  </data>
+  <data name="MenuCommitMenu" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="MenuCommitStagedChanges" xml:space="preserve">
+    <value>Commitnout připravené změny</value>
+  </data>
+  <data name="MenuCompareInExternalDiffToolEllipsis" xml:space="preserve">
+    <value>Porovnat v externím diff nástroji…</value>
+  </data>
+  <data name="MenuCompareRevisionsEllipsis" xml:space="preserve">
+    <value>Porovnat revize…</value>
+  </data>
+  <data name="MenuCompareWithLocalChanges" xml:space="preserve">
+    <value>Porovnat s místními změnami</value>
+  </data>
+  <data name="MenuCopyAllColumnValues" xml:space="preserve">
+    <value>Kopírovat všechny hodnoty sloupce</value>
+  </data>
+  <data name="MenuCopyBranchName" xml:space="preserve">
+    <value>Kopírovat název větve</value>
+  </data>
+  <data name="MenuCopyCellValue" xml:space="preserve">
+    <value>Kopírovat hodnotu buňky</value>
+  </data>
+  <data name="MenuCopyCommitSha" xml:space="preserve">
+    <value>Kopírovat SHA commitu</value>
+  </data>
+  <data name="MenuCopyId" xml:space="preserve">
+    <value>Kopírovat ID</value>
+  </data>
+  <data name="MenuCopyNames" xml:space="preserve">
+    <value>Kopírovat názvy</value>
+  </data>
+  <data name="MenuCopyPatch" xml:space="preserve">
+    <value>Kopírovat patch</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>Kopírovat cestu</value>
+  </data>
+  <data name="MenuCopyProcessId" xml:space="preserve">
+    <value>Kopírovat ID procesu</value>
+  </data>
+  <data name="MenuCopyRow" xml:space="preserve">
+    <value>Kopírovat řádek</value>
+  </data>
+  <data name="MenuCopyRowAsCsv" xml:space="preserve">
+    <value>Kopírovat řádek jako CSV</value>
+  </data>
+  <data name="MenuCopyRowAsJson" xml:space="preserve">
+    <value>Kopírovat řádek jako JSON</value>
+  </data>
+  <data name="MenuCopyRowAsSqlInsert" xml:space="preserve">
+    <value>Kopírovat řádek jako SQL INSERT</value>
+  </data>
+  <data name="MenuCopyTagName" xml:space="preserve">
+    <value>Kopírovat název tagu</value>
+  </data>
+  <data name="MenuDatabaseMenu" xml:space="preserve">
+    <value>Databáze</value>
+  </data>
+  <data name="MenuDeleteBranchEllipsis" xml:space="preserve">
+    <value>Smazat větev…</value>
+  </data>
+  <data name="MenuDeleteConversationEllipsis" xml:space="preserve">
+    <value>Smazat konverzaci…</value>
+  </data>
+  <data name="MenuDeleteEllipsis" xml:space="preserve">
+    <value>Smazat…</value>
+  </data>
+  <data name="MenuDeleteRow" xml:space="preserve">
+    <value>Smazat řádek</value>
+  </data>
+  <data name="MenuDeleteRows" xml:space="preserve">
+    <value>Smazat řádky</value>
+  </data>
+  <data name="MenuDeleteTagEllipsis" xml:space="preserve">
+    <value>Smazat tag…</value>
+  </data>
+  <data name="MenuDockerMenu" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="MenuDownloadEllipsis" xml:space="preserve">
+    <value>Stáhnout…</value>
+  </data>
+  <data name="MenuDropStashEllipsis" xml:space="preserve">
+    <value>Zahodit stash…</value>
+  </data>
+  <data name="MenuDuplicateRow" xml:space="preserve">
+    <value>Duplikovat řádek</value>
+  </data>
+  <data name="MenuEditManifestEllipsis" xml:space="preserve">
+    <value>Upravit manifest…</value>
+  </data>
+  <data name="MenuEditMenu" xml:space="preserve">
+    <value>Úpravy</value>
+  </data>
+  <data name="MenuEditRemoteEllipsis" xml:space="preserve">
+    <value>Upravit vzdálený repozitář…</value>
+  </data>
+  <data name="MenuEnterCopyMode" xml:space="preserve">
+    <value>Přejít do režimu kopírování</value>
+  </data>
+  <data name="MenuEnterFullScreen" xml:space="preserve">
+    <value>Spustit režim celé obrazovky</value>
+  </data>
+  <data name="MenuExitFullScreen" xml:space="preserve">
+    <value>Ukončit režim celé obrazovky</value>
+  </data>
+  <data name="MenuExpandStack" xml:space="preserve">
+    <value>Rozbalit stack</value>
+  </data>
+  <data name="MenuExportPageEllipsis" xml:space="preserve">
+    <value>Exportovat stránku…</value>
+  </data>
+  <data name="MenuFastForwardToUpstream" xml:space="preserve">
+    <value>Posunout (fast-forward) na upstream</value>
+  </data>
+  <data name="MenuFetchEllipsis" xml:space="preserve">
+    <value>Načíst (Fetch)…</value>
+  </data>
+  <data name="MenuFetchRemote" xml:space="preserve">
+    <value>Načíst vzdálený repozitář</value>
+  </data>
+  <data name="MenuFileHistoryAndBlameEllipsis" xml:space="preserve">
+    <value>Historie souboru a Blame…</value>
+  </data>
+  <data name="MenuFileMenu" xml:space="preserve">
+    <value>Soubor</value>
+  </data>
+  <data name="MenuFilesMenu" xml:space="preserve">
+    <value>Soubory</value>
+  </data>
+  <data name="MenuFilterByCellValue" xml:space="preserve">
+    <value>Filtrovat podle hodnoty buňky</value>
+  </data>
+  <data name="MenuFilterContainingCellValue" xml:space="preserve">
+    <value>Filtrovat obsahující hodnotu buňky</value>
+  </data>
+  <data name="MenuFilterEndingWithCellValue" xml:space="preserve">
+    <value>Filtrovat končící hodnotou buňky</value>
+  </data>
+  <data name="MenuFilterExcludingCellValue" xml:space="preserve">
+    <value>Filtrovat kromě hodnoty buňky</value>
+  </data>
+  <data name="MenuFilterGreaterThanCellValue" xml:space="preserve">
+    <value>Filtrovat větší než hodnota buňky</value>
+  </data>
+  <data name="MenuFilterGreaterThanOrEqualToCellValue" xml:space="preserve">
+    <value>Filtrovat větší nebo rovno hodnotě buňky</value>
+  </data>
+  <data name="MenuFilterLessThanCellValue" xml:space="preserve">
+    <value>Filtrovat menší než hodnota buňky</value>
+  </data>
+  <data name="MenuFilterLessThanOrEqualToCellValue" xml:space="preserve">
+    <value>Filtrovat menší nebo rovno hodnotě buňky</value>
+  </data>
+  <data name="MenuFilterNotContainingCellValue" xml:space="preserve">
+    <value>Filtrovat neobsahující hodnotu buňky</value>
+  </data>
+  <data name="MenuFilterStartingWithCellValue" xml:space="preserve">
+    <value>Filtrovat začínající hodnotou buňky</value>
+  </data>
+  <data name="MenuFilterWhereColumnInCellValue" xml:space="preserve">
+    <value>Filtrovat, kde sloupec IN hodnota buňky</value>
+  </data>
+  <data name="MenuFilterWhereColumnIsNotNull" xml:space="preserve">
+    <value>Filtrovat, kde sloupec není NULL</value>
+  </data>
+  <data name="MenuFilterWhereColumnIsNull" xml:space="preserve">
+    <value>Filtrovat, kde sloupec je NULL</value>
+  </data>
+  <data name="MenuFilterWhereColumnNotInCellValue" xml:space="preserve">
+    <value>Filtrovat, kde sloupec NOT IN hodnota buňky</value>
+  </data>
+  <data name="MenuFindEllipsis" xml:space="preserve">
+    <value>Najít…</value>
+  </data>
+  <data name="MenuFindMenu" xml:space="preserve">
+    <value>Hledat</value>
+  </data>
+  <data name="MenuFindNext" xml:space="preserve">
+    <value>Najít další</value>
+  </data>
+  <data name="MenuFindPrevious" xml:space="preserve">
+    <value>Najít předchozí</value>
+  </data>
+  <data name="MenuFocusNextPanel" xml:space="preserve">
+    <value>Zaměřit další panel</value>
+  </data>
+  <data name="MenuFocusPanelDown" xml:space="preserve">
+    <value>Zaměřit panel dolů</value>
+  </data>
+  <data name="MenuFocusPanelLeft" xml:space="preserve">
+    <value>Zaměřit panel vlevo</value>
+  </data>
+  <data name="MenuFocusPanelRight" xml:space="preserve">
+    <value>Zaměřit panel vpravo</value>
+  </data>
+  <data name="MenuFocusPanelUp" xml:space="preserve">
+    <value>Zaměřit panel nahoru</value>
+  </data>
+  <data name="MenuFocusPreviousPanel" xml:space="preserve">
+    <value>Zaměřit předchozí panel</value>
+  </data>
+  <data name="MenuGitMenu" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="MenuGoToTabMenu" xml:space="preserve">
+    <value>Přejít na kartu</value>
+  </data>
+  <data name="MenuGoToWorkspace" xml:space="preserve">
+    <value>Přejít na pracovní prostor {position}</value>
+  </data>
+  <data name="MenuHelpMenu" xml:space="preserve">
+    <value>Nápověda</value>
+  </data>
+  <data name="MenuHideAgentPanel" xml:space="preserve">
+    <value>Skrýt panel agenta</value>
+  </data>
+  <data name="MenuHideQuickTerminal" xml:space="preserve">
+    <value>Skrýt rychlý terminál</value>
+  </data>
+  <data name="MenuHideSidebar" xml:space="preserve">
+    <value>Skrýt boční panel</value>
+  </data>
+  <data name="MenuIgnoreExtensionEllipsis" xml:space="preserve">
+    <value>Ignorovat příponu…</value>
+  </data>
+  <data name="MenuIgnoreFileEllipsis" xml:space="preserve">
+    <value>Ignorovat soubor…</value>
+  </data>
+  <data name="MenuImportCsvEllipsis" xml:space="preserve">
+    <value>Importovat CSV…</value>
+  </data>
+  <data name="MenuInstallCommandLineToolEllipsis" xml:space="preserve">
+    <value>Nainstalovat nástroj příkazového řádku…</value>
+  </data>
+  <data name="MenuInteractiveRebaseEllipsis" xml:space="preserve">
+    <value>Interaktivní rebase…</value>
+  </data>
+  <data name="MenuJumpToSelection" xml:space="preserve">
+    <value>Přejít na výběr</value>
+  </data>
+  <data name="MenuKeyboardShortcuts" xml:space="preserve">
+    <value>Klávesové zkratky</value>
+  </data>
+  <data name="MenuKubernetesMenu" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="MenuLayoutDesignerEllipsis" xml:space="preserve">
+    <value>Návrhář rozvržení…</value>
+  </data>
+  <data name="MenuLockWorktreeEllipsis" xml:space="preserve">
+    <value>Uzamknout worktree…</value>
+  </data>
+  <data name="MenuMergeBranchEllipsis" xml:space="preserve">
+    <value>Sloučit větev…</value>
+  </data>
+  <data name="MenuMergeIntoCurrentBranchEllipsis" xml:space="preserve">
+    <value>Sloučit do aktuální větve…</value>
+  </data>
+  <data name="MenuMinimize" xml:space="preserve">
+    <value>Minimalizovat</value>
+  </data>
+  <data name="MenuMoveFocusToNextArea" xml:space="preserve">
+    <value>Přesunout zaměření do další oblasti</value>
+  </data>
+  <data name="MenuMoveFocusToPreviousArea" xml:space="preserve">
+    <value>Přesunout zaměření do předchozí oblasti</value>
+  </data>
+  <data name="MenuMovePanelToWorkspaceMenu" xml:space="preserve">
+    <value>Přesunout panel do pracovního prostoru</value>
+  </data>
+  <data name="MenuMoveTabLeft" xml:space="preserve">
+    <value>Přesunout kartu doleva</value>
+  </data>
+  <data name="MenuMoveTabRight" xml:space="preserve">
+    <value>Přesunout kartu doprava</value>
+  </data>
+  <data name="MenuMoveTabToNewWindow" xml:space="preserve">
+    <value>Přesunout kartu do nového okna</value>
+  </data>
+  <data name="MenuMoveTabToWorkspaceMenu" xml:space="preserve">
+    <value>Přesunout kartu do pracovního prostoru</value>
+  </data>
+  <data name="MenuMoveToTrash" xml:space="preserve">
+    <value>Přesunout do koše</value>
+  </data>
+  <data name="MenuNewBranchAtCommitEllipsis" xml:space="preserve">
+    <value>Nová větev na commitu…</value>
+  </data>
+  <data name="MenuNewBranchEllipsis" xml:space="preserve">
+    <value>Nová větev…</value>
+  </data>
+  <data name="MenuNewFolderEllipsis" xml:space="preserve">
+    <value>Nová složka…</value>
+  </data>
+  <data name="MenuNewTabEllipsis" xml:space="preserve">
+    <value>Nová karta…</value>
+  </data>
+  <data name="MenuNewTagAtBranchEllipsis" xml:space="preserve">
+    <value>Nový tag na větvi…</value>
+  </data>
+  <data name="MenuNewTagAtCommitEllipsis" xml:space="preserve">
+    <value>Nový tag na commitu…</value>
+  </data>
+  <data name="MenuNewTerminalTab" xml:space="preserve">
+    <value>Nová karta terminálu</value>
+  </data>
+  <data name="MenuOpenCellEditorEllipsis" xml:space="preserve">
+    <value>Otevřít editor buňky…</value>
+  </data>
+  <data name="MenuOpenCommitOnHost" xml:space="preserve">
+    <value>Otevřít commit na hostiteli</value>
+  </data>
+  <data name="MenuOpenInNewPanel" xml:space="preserve">
+    <value>Otevřít v novém panelu</value>
+  </data>
+  <data name="MenuOpenInNewTab" xml:space="preserve">
+    <value>Otevřít na nové kartě</value>
+  </data>
+  <data name="MenuOpenPodTerminal" xml:space="preserve">
+    <value>Otevřít terminál podu</value>
+  </data>
+  <data name="MenuOpenShellInNewTab" xml:space="preserve">
+    <value>Otevřít shell na nové kartě</value>
+  </data>
+  <data name="MenuOpenStructure" xml:space="preserve">
+    <value>Otevřít strukturu</value>
+  </data>
+  <data name="MenuOpenSubmodule" xml:space="preserve">
+    <value>Otevřít submodul</value>
+  </data>
+  <data name="MenuOpenWithDefaultApp" xml:space="preserve">
+    <value>Otevřít ve výchozí aplikaci</value>
+  </data>
+  <data name="MenuOpenWorktree" xml:space="preserve">
+    <value>Otevřít worktree</value>
+  </data>
+  <data name="MenuPanelMenu" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="MenuPasteAndMatchStyle" xml:space="preserve">
+    <value>Vložit a přizpůsobit styl</value>
+  </data>
+  <data name="MenuPause" xml:space="preserve">
+    <value>Pozastavit</value>
+  </data>
+  <data name="MenuPauseRunning" xml:space="preserve">
+    <value>Pozastavit spuštěné</value>
+  </data>
+  <data name="MenuPermissionsEllipsis" xml:space="preserve">
+    <value>Oprávnění…</value>
+  </data>
+  <data name="MenuPopStash" xml:space="preserve">
+    <value>Použít a odebrat stash</value>
+  </data>
+  <data name="MenuPortForwardEllipsis" xml:space="preserve">
+    <value>Přesměrování portu…</value>
+  </data>
+  <data name="MenuProcessesMenu" xml:space="preserve">
+    <value>Procesy</value>
+  </data>
+  <data name="MenuPull" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="MenuPush" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="MenuPushBranchEllipsis" xml:space="preserve">
+    <value>Odeslat větev (Push)…</value>
+  </data>
+  <data name="MenuRebaseBranchEllipsis" xml:space="preserve">
+    <value>Rebase větve…</value>
+  </data>
+  <data name="MenuRebaseCurrentBranchOntoBranchEllipsis" xml:space="preserve">
+    <value>Rebase aktuální větve na větev…</value>
+  </data>
+  <data name="MenuReconnect" xml:space="preserve">
+    <value>Znovu připojit</value>
+  </data>
+  <data name="MenuRedisMenu" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="MenuRedo" xml:space="preserve">
+    <value>Znovu</value>
+  </data>
+  <data name="MenuRefreshRepository" xml:space="preserve">
+    <value>Obnovit repozitář</value>
+  </data>
+  <data name="MenuReleaseNotes" xml:space="preserve">
+    <value>Poznámky k vydání</value>
+  </data>
+  <data name="MenuReloadPage" xml:space="preserve">
+    <value>Znovu načíst stránku</value>
+  </data>
+  <data name="MenuRemoteMenu" xml:space="preserve">
+    <value>Vzdálený repozitář</value>
+  </data>
+  <data name="MenuRemoveEntry" xml:space="preserve">
+    <value>Odebrat položku</value>
+  </data>
+  <data name="MenuRemoveRemoteEllipsis" xml:space="preserve">
+    <value>Odebrat vzdálený repozitář…</value>
+  </data>
+  <data name="MenuRemoveSubmoduleEllipsis" xml:space="preserve">
+    <value>Odebrat submodul…</value>
+  </data>
+  <data name="MenuRemoveWorktreeEllipsis" xml:space="preserve">
+    <value>Odebrat worktree…</value>
+  </data>
+  <data name="MenuRenameBranchEllipsis" xml:space="preserve">
+    <value>Přejmenovat větev…</value>
+  </data>
+  <data name="MenuRenameEllipsis" xml:space="preserve">
+    <value>Přejmenovat…</value>
+  </data>
+  <data name="MenuRenameTabEllipsis" xml:space="preserve">
+    <value>Přejmenovat kartu…</value>
+  </data>
+  <data name="MenuReopenClosedTab" xml:space="preserve">
+    <value>Znovu otevřít zavřenou kartu</value>
+  </data>
+  <data name="MenuReportAnIssueEllipsis" xml:space="preserve">
+    <value>Nahlásit problém…</value>
+  </data>
+  <data name="MenuResetBranchToCommitDiscardingTrackedChangesEllipsis" xml:space="preserve">
+    <value>Resetovat větev na commit a zahodit sledované změny…</value>
+  </data>
+  <data name="MenuResetBranchToCommitKeepingStagedChangesEllipsis" xml:space="preserve">
+    <value>Resetovat větev na commit a ponechat připravené změny…</value>
+  </data>
+  <data name="MenuResetBranchToCommitKeepingWorkingChangesEllipsis" xml:space="preserve">
+    <value>Resetovat větev na commit a ponechat pracovní změny…</value>
+  </data>
+  <data name="MenuRestartRunning" xml:space="preserve">
+    <value>Restartovat spuštěné</value>
+  </data>
+  <data name="MenuResume" xml:space="preserve">
+    <value>Pokračovat</value>
+  </data>
+  <data name="MenuResumePaused" xml:space="preserve">
+    <value>Obnovit pozastavené</value>
+  </data>
+  <data name="MenuRevertCommitEllipsis" xml:space="preserve">
+    <value>Vrátit commit (Revert)…</value>
+  </data>
+  <data name="MenuRevertCommitsEllipsis" xml:space="preserve">
+    <value>Vrátit commity (Revert)…</value>
+  </data>
+  <data name="MenuSaveCommitAsPatchEllipsis" xml:space="preserve">
+    <value>Uložit commit jako patch…</value>
+  </data>
+  <data name="MenuSavePatchEllipsis" xml:space="preserve">
+    <value>Uložit patch…</value>
+  </data>
+  <data name="MenuSaveWorkspaceLayout" xml:space="preserve">
+    <value>Uložit rozvržení pracovního prostoru</value>
+  </data>
+  <data name="MenuSearchInPanel" xml:space="preserve">
+    <value>Hledat v panelu</value>
+  </data>
+  <data name="MenuSetValueFromFileEllipsis" xml:space="preserve">
+    <value>Nastavit hodnotu ze souboru…</value>
+  </data>
+  <data name="MenuSetValueToDefault" xml:space="preserve">
+    <value>Nastavit hodnotu na DEFAULT</value>
+  </data>
+  <data name="MenuSetValueToEmpty" xml:space="preserve">
+    <value>Nastavit prázdnou hodnotu</value>
+  </data>
+  <data name="MenuSetValueToNull" xml:space="preserve">
+    <value>Nastavit hodnotu na NULL</value>
+  </data>
+  <data name="MenuSettingsEllipsis" xml:space="preserve">
+    <value>Nastavení…</value>
+  </data>
+  <data name="MenuShowAgentPanel" xml:space="preserve">
+    <value>Zobrazit panel agenta</value>
+  </data>
+  <data name="MenuShowJson" xml:space="preserve">
+    <value>Zobrazit JSON</value>
+  </data>
+  <data name="MenuShowLastActiveTab" xml:space="preserve">
+    <value>Zobrazit naposledy aktivní kartu</value>
+  </data>
+  <data name="MenuShowLogs" xml:space="preserve">
+    <value>Zobrazit protokoly</value>
+  </data>
+  <data name="MenuShowNextTab" xml:space="preserve">
+    <value>Zobrazit další kartu</value>
+  </data>
+  <data name="MenuShowNextWorkspace" xml:space="preserve">
+    <value>Zobrazit další pracovní prostor</value>
+  </data>
+  <data name="MenuShowPreviousTab" xml:space="preserve">
+    <value>Zobrazit předchozí kartu</value>
+  </data>
+  <data name="MenuShowPreviousWorkspace" xml:space="preserve">
+    <value>Zobrazit předchozí pracovní prostor</value>
+  </data>
+  <data name="MenuShowQuickTerminal" xml:space="preserve">
+    <value>Zobrazit rychlý terminál</value>
+  </data>
+  <data name="MenuShowSidebar" xml:space="preserve">
+    <value>Zobrazit boční panel</value>
+  </data>
+  <data name="MenuShowStashPatchEllipsis" xml:space="preserve">
+    <value>Zobrazit patch stashe…</value>
+  </data>
+  <data name="MenuSmaller" xml:space="preserve">
+    <value>Zmenšit</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>Rozdělit dolů</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>Rozdělit doprava</value>
+  </data>
+  <data name="MenuStageAllChanges" xml:space="preserve">
+    <value>Připravit všechny změny (Stage)</value>
+  </data>
+  <data name="MenuStageHunk" xml:space="preserve">
+    <value>Připravit blok změn (Stage)</value>
+  </data>
+  <data name="MenuStartAll" xml:space="preserve">
+    <value>Spustit vše</value>
+  </data>
+  <data name="MenuStashChangesEllipsis" xml:space="preserve">
+    <value>Uložit změny do stashe…</value>
+  </data>
+  <data name="MenuStashMenu" xml:space="preserve">
+    <value>Stash</value>
+  </data>
+  <data name="MenuStopAll" xml:space="preserve">
+    <value>Zastavit vše</value>
+  </data>
+  <data name="MenuSubmoduleDetailsEllipsis" xml:space="preserve">
+    <value>Podrobnosti submodulu…</value>
+  </data>
+  <data name="MenuSubmoduleMenu" xml:space="preserve">
+    <value>Submodul</value>
+  </data>
+  <data name="MenuSyncSubmoduleEllipsis" xml:space="preserve">
+    <value>Synchronizovat submodul…</value>
+  </data>
+  <data name="MenuSyncWithRemote" xml:space="preserve">
+    <value>Synchronizovat se vzdáleným repozitářem</value>
+  </data>
+  <data name="MenuTabAtPosition" xml:space="preserve">
+    <value>Karta {position}</value>
+  </data>
+  <data name="MenuTagMenu" xml:space="preserve">
+    <value>Tag</value>
+  </data>
+  <data name="MenuTerminalMenu" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="MenuTerminateWorkspaceEllipsis" xml:space="preserve">
+    <value>Ukončit pracovní prostor…</value>
+  </data>
+  <data name="MenuTransferEllipsis" xml:space="preserve">
+    <value>Přenos…</value>
+  </data>
+  <data name="MenuUnlockWorktreeEllipsis" xml:space="preserve">
+    <value>Odemknout worktree…</value>
+  </data>
+  <data name="MenuUnstageAllChanges" xml:space="preserve">
+    <value>Odebrat všechny změny z přípravy</value>
+  </data>
+  <data name="MenuUnstageHunk" xml:space="preserve">
+    <value>Odebrat blok změn z přípravy</value>
+  </data>
+  <data name="MenuUpdateSubmoduleEllipsis" xml:space="preserve">
+    <value>Aktualizovat submodul…</value>
+  </data>
+  <data name="MenuUploadEllipsis" xml:space="preserve">
+    <value>Nahrát…</value>
+  </data>
+  <data name="MenuUseSelectionForFind" xml:space="preserve">
+    <value>Použít výběr pro hledání</value>
+  </data>
+  <data name="MenuViewMenu" xml:space="preserve">
+    <value>Zobrazení</value>
+  </data>
+  <data name="MenuWindowMenu" xml:space="preserve">
+    <value>Okno</value>
+  </data>
+  <data name="MenuWorkspaceAtPosition" xml:space="preserve">
+    <value>Pracovní prostor {position}</value>
+  </data>
+  <data name="MenuWorkspaceMenu" xml:space="preserve">
+    <value>Pracovní prostor</value>
+  </data>
+  <data name="MenuWorkspaceSettingsEllipsis" xml:space="preserve">
+    <value>Nastavení pracovního prostoru…</value>
+  </data>
+  <data name="MenuWorktreeMenu" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="MenuZoom" xml:space="preserve">
+    <value>Zvětšit okno</value>
+  </data>
+  <data name="MenuZoomPanel" xml:space="preserve">
+    <value>Zvětšit panel</value>
+  </data>
+  <data name="MissingChoiceConnection" xml:space="preserve">
+    <value>připojení</value>
+  </data>
+  <data name="MissingChoiceFileProvider" xml:space="preserve">
+    <value>poskytovatele souborů</value>
+  </data>
+  <data name="MissingChoiceKubernetes" xml:space="preserve">
+    <value>připojení Kubernetes</value>
+  </data>
+  <data name="MissingChoicesOr" xml:space="preserve">
+    <value>{first} nebo {rest}</value>
+  </data>
+  <data name="MissingOption" xml:space="preserve">
+    <value>Chybí · {name}</value>
+  </data>
+  <data name="MissingRoutes" xml:space="preserve">
+    <value>Odeberte chybějící trasy a poté vyberte dostupnou.</value>
+  </data>
+  <data name="MissingSetup" xml:space="preserve">
+    <value>{count, plural, one {Vyberte {choices} pro panel, kterému chybí, a poté znovu uložte.} few {Vyberte {choices} pro všechny # panely, kterým chybí, a poté znovu uložte.} other {Vyberte {choices} pro všech # panelů, kterým chybí, a poté znovu uložte.}}</value>
+  </data>
+  <data name="MountRemoveAccessibleName" xml:space="preserve">
+    <value>Odebrat připojení hostitele</value>
+  </data>
+  <data name="MountRemoveAtAccessibleName" xml:space="preserve">
+    <value>Odebrat připojení hostitele v {path}</value>
+  </data>
+  <data name="NetworkApplying" xml:space="preserve">
+    <value>Používání trasy {route}.</value>
+  </data>
+  <data name="NetworkAutomationLabel" xml:space="preserve">
+    <value>Síť pracovního prostoru. {state}. {status}</value>
+  </data>
+  <data name="NetworkBlocked" xml:space="preserve">
+    <value>Provoz pracovního prostoru je blokován.</value>
+  </data>
+  <data name="NetworkBlockedBecause" xml:space="preserve">
+    <value>Provoz pracovního prostoru je blokován. {reason}</value>
+  </data>
+  <data name="NetworkBrowserSignInResetFailed" xml:space="preserve">
+    <value>Provoz zůstává blokován, protože Asura nemohla vymazat uložené přihlášení prohlížeče pro novou trasu. Chcete-li akci zopakovat, vyberte trasu znovu.</value>
+  </data>
+  <data name="NetworkCompactBlocked" xml:space="preserve">
+    <value>Provoz blokován</value>
+  </data>
+  <data name="NetworkCompactConnected" xml:space="preserve">
+    <value>{route} · Připojeno</value>
+  </data>
+  <data name="NetworkCompactConnecting" xml:space="preserve">
+    <value>{route} · Připojování</value>
+  </data>
+  <data name="NetworkCompactFailed" xml:space="preserve">
+    <value>{route} · Selhalo</value>
+  </data>
+  <data name="NetworkConnectedAll" xml:space="preserve">
+    <value>Provoz pracovního prostoru používá trasu {route}.</value>
+  </data>
+  <data name="NetworkConnectedTcpDns" xml:space="preserve">
+    <value>TCP provoz a DNS pracovního prostoru používají trasu {route}. Tato trasa nepodporuje jiný UDP provoz ani ping.</value>
+  </data>
+  <data name="NetworkConnectedTcpUdp" xml:space="preserve">
+    <value>TCP a UDP provoz pracovního prostoru používá trasu {route}. Tato trasa nepodporuje ping ani jiné IP protokoly.</value>
+  </data>
+  <data name="NetworkConnectingTo" xml:space="preserve">
+    <value>Připojování k {route}.</value>
+  </data>
+  <data name="NetworkDirect" xml:space="preserve">
+    <value>Přímé</value>
+  </data>
+  <data name="NetworkFallbackName" xml:space="preserve">
+    <value>Síť</value>
+  </data>
+  <data name="NetworkModeCustomSummary" xml:space="preserve">
+    <value>Tento pracovní prostor si uchovává vlastní trasu, kill switch a seznam nabízených tras.</value>
+  </data>
+  <data name="NetworkModeDefaultSummary" xml:space="preserve">
+    <value>{count, plural, =0 {Tento pracovní prostor se řídí výchozím nastavením pro všechny pracovní prostory.} one {Tento pracovní prostor se řídí výchozím nastavením pro všechny pracovní prostory. Má vlastní trasu; pokud ji chcete použít, vyberte Vlastní.} few {Tento pracovní prostor se řídí výchozím nastavením pro všechny pracovní prostory. Má # vlastní trasy; pokud je chcete použít, vyberte Vlastní.} other {Tento pracovní prostor se řídí výchozím nastavením pro všechny pracovní prostory. Má # vlastních tras; pokud je chcete použít, vyberte Vlastní.}}</value>
+  </data>
+  <data name="NetworkRouteFailed" xml:space="preserve">
+    <value>Trasa selhala.</value>
+  </data>
+  <data name="NetworkStateBlocked" xml:space="preserve">
+    <value>Blokováno</value>
+  </data>
+  <data name="NetworkStateConnected" xml:space="preserve">
+    <value>Připojeno</value>
+  </data>
+  <data name="NetworkStateConnecting" xml:space="preserve">
+    <value>Připojování</value>
+  </data>
+  <data name="NetworkStateFailed" xml:space="preserve">
+    <value>Selhalo</value>
+  </data>
+  <data name="NetworkStatusDirect" xml:space="preserve">
+    <value>Nepoužívá se žádná trasa. Provoz pracovního prostoru se připojuje přímo.</value>
+  </data>
+  <data name="NetworkSwitchingToDirect" xml:space="preserve">
+    <value>Přepínání na přímé připojení.</value>
+  </data>
+  <data name="NetworkUnavailableInBuild" xml:space="preserve">
+    <value>Síťové funkce pracovního prostoru nejsou v tomto sestavení k dispozici.</value>
+  </data>
+  <data name="NewScreenDescription" xml:space="preserve">
+    <value>Opakovaně použitelné rozvržení panelů.</value>
+  </data>
+  <data name="NewScreenName" xml:space="preserve">
+    <value>Uložená obrazovka</value>
+  </data>
+  <data name="NewWindowWorkspaceFailed" xml:space="preserve">
+    <value>Novému oknu se nepodařilo otevřít pracovní prostor pro kartu. Zkuste to znovu.</value>
+  </data>
+  <data name="NewWorkspaceName" xml:space="preserve">
+    <value>Nový pracovní prostor</value>
+  </data>
+  <data name="NoAiDefault" xml:space="preserve">
+    <value>Výchozí nastavení ještě není vybráno. Vyberte poskytovatele a model v nastavení AI.</value>
+  </data>
+  <data name="OpenFailed" xml:space="preserve">
+    <value>Asura nemohla otevřít pracovní prostor. Zkuste to znovu.</value>
+  </data>
+  <data name="OpenFailedBecause" xml:space="preserve">
+    <value>Asura nemohla otevřít pracovní prostor. {reason}</value>
+  </data>
+  <data name="OpenNotConfirmed" xml:space="preserve">
+    <value>Asura nemohla potvrdit, že se pracovní prostor otevřel. Zkuste to znovu.</value>
+  </data>
+  <data name="PanelAlreadyFirst" xml:space="preserve">
+    <value>Panel je již první.</value>
+  </data>
+  <data name="PanelAlreadyLast" xml:space="preserve">
+    <value>Panel je již poslední.</value>
+  </data>
+  <data name="PanelGoneFromTab" xml:space="preserve">
+    <value>Panel již není součástí této karty.</value>
+  </data>
+  <data name="PanelMovedBetweenWorkspaces" xml:space="preserve">
+    <value>Panel „{panel}“ byl přesunut z „{source}“ do „{destination}“.</value>
+  </data>
+  <data name="PanelNoFreeSlot" xml:space="preserve">
+    <value>Vybrané rozvržení nemá žádný volný slot pro další panel.</value>
+  </data>
+  <data name="PanelTransferWorkspacesChanged" xml:space="preserve">
+    <value>Běžící pracovní prostory se změnily dříve, než mohl přesun panelu začít.</value>
+  </data>
+  <data name="PanelUnavailableHeading" xml:space="preserve">
+    <value>Panel není k dispozici</value>
+  </data>
+  <data name="PlaceholderPanelKindLabel" xml:space="preserve">
+    <value>VYBRAT</value>
+  </data>
+  <data name="RailOpenThisWorkspace" xml:space="preserve">
+    <value>Otevřít tento pracovní prostor</value>
+  </data>
+  <data name="RailOpenWorkspace" xml:space="preserve">
+    <value>Otevřít {name}</value>
+  </data>
+  <data name="RailSaveThisWorkspaceLayout" xml:space="preserve">
+    <value>Uložit rozvržení tohoto pracovního prostoru</value>
+  </data>
+  <data name="RailSaveWorkspaceLayout" xml:space="preserve">
+    <value>Uložit rozvržení pracovního prostoru {name}</value>
+  </data>
+  <data name="RailStatusAgentWorking" xml:space="preserve">
+    <value>Agent pracuje</value>
+  </data>
+  <data name="RailStatusCurrent" xml:space="preserve">
+    <value>Aktuální</value>
+  </data>
+  <data name="RailStatusIsolated" xml:space="preserve">
+    <value>Izolovaný</value>
+  </data>
+  <data name="RailStatusRunning" xml:space="preserve">
+    <value>Spuštěný</value>
+  </data>
+  <data name="RailTerminateThisWorkspace" xml:space="preserve">
+    <value>Ukončit tento pracovní prostor</value>
+  </data>
+  <data name="RailTerminateWorkspace" xml:space="preserve">
+    <value>Ukončit {name}</value>
+  </data>
+  <data name="RailTileHelp" xml:space="preserve">
+    <value>Přetažením změníte pořadí pracovních prostorů. {up} nebo {down} přesune vybraný pracovní prostor. {menu} otevře jeho nabídku.</value>
+  </data>
+  <data name="RecoveryImageChanged" xml:space="preserve">
+    <value>Běhový obraz pracovního prostoru se od zapsání tohoto snímku pro obnovení změnil. Zahoďte snímek a znovu otevřete pracovní prostor.</value>
+  </data>
+  <data name="RecoveryIsolationChanged" xml:space="preserve">
+    <value>Izolace pracovního prostoru se od zapsání tohoto snímku pro obnovení změnila. Zahoďte snímek a znovu otevřete pracovní prostor.</value>
+  </data>
+  <data name="RecoveryIsolationNoIdentity" xml:space="preserve">
+    <value>Obnovený izolovaný pracovní prostor nemá uloženou identitu pracovního prostoru. Obnovení bylo zastaveno, aby se zabránilo spuštění na hostiteli.</value>
+  </data>
+  <data name="RecoveryIsolationSettingsMissing" xml:space="preserve">
+    <value>Asura nemohla najít uložená nastavení pro tento izolovaný pracovní prostor, proto jej neobnovila. Obnovení bez nich by spustilo jeho příkazy mimo izolované prostředí.</value>
+  </data>
+  <data name="RecoveryMountsChanged" xml:space="preserve">
+    <value>Připojení pracovního prostoru se od zapsání tohoto snímku pro obnovení změnila. Zahoďte snímek a znovu otevřete pracovní prostor.</value>
+  </data>
+  <data name="RecoveryNoticeMessage" xml:space="preserve">
+    <value>Vaše pracovní prostory jsou v bezpečí ve vašem profilu, který aplikace Asura právě nemohla otevřít. Vše, co zde uděláte, se ukládá odděleně.</value>
+  </data>
+  <data name="RecoveryNoticeOnPurpose" xml:space="preserve">
+    <value>Tento pracovní prostor pro obnovení byl otevřen záměrně.</value>
+  </data>
+  <data name="RecoveryNoticeOpenProfile" xml:space="preserve">
+    <value>Otevřít Moje pracovní prostory</value>
+  </data>
+  <data name="RecoveryNoticeTitle" xml:space="preserve">
+    <value>Nacházíte se v pracovním prostoru pro obnovení</value>
+  </data>
+  <data name="RecoverySaveFailed" xml:space="preserve">
+    <value>Asura nemohla uložit data potřebná k opětovnému otevření karet po restartu. Vaše práce není ovlivněna.</value>
+  </data>
+  <data name="RecoveryUnavailable" xml:space="preserve">
+    <value>Obnovení runtime není k dispozici ({code}).</value>
+  </data>
+  <data name="RefreshFailed" xml:space="preserve">
+    <value>Asura nemohla obnovit pracovní prostor. Zkuste to znovu.</value>
+  </data>
+  <data name="RefreshFailedBecause" xml:space="preserve">
+    <value>Asura nemohla obnovit pracovní prostor. {reason}</value>
+  </data>
+  <data name="RefreshNotConfirmed" xml:space="preserve">
+    <value>Asura nemohla potvrdit obnovení pracovního prostoru. Zkuste to znovu.</value>
+  </data>
+  <data name="RemovalUpdateFailed" xml:space="preserve">
+    <value>Asura nemohla aktualizovat okno po zavření pracovního prostoru. Zavřete okno a znovu jej otevřete.</value>
+  </data>
+  <data name="RenameTabDescription" xml:space="preserve">
+    <value>Tímto přejmenujete pouze otevřenou kartu. Uložená obrazovka si ponechá svůj název.</value>
+  </data>
+  <data name="RenameTabTitle" xml:space="preserve">
+    <value>Přejmenovat kartu</value>
+  </data>
+  <data name="RouteFallbackName" xml:space="preserve">
+    <value>trasa</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="SaveBeforeCreatingAnother" xml:space="preserve">
+    <value>Před vytvořením dalšího pracovního prostoru uložte nebo zahoďte aktuální změny pracovního prostoru.</value>
+  </data>
+  <data name="SaveBeforeEditingAnother" xml:space="preserve">
+    <value>Před úpravou dalšího pracovního prostoru uložte nebo zahoďte aktuální změny pracovního prostoru.</value>
+  </data>
+  <data name="SaveCanceledDraftOpen" xml:space="preserve">
+    <value>Ukládání bylo zrušeno. Koncept zůstává otevřený.</value>
+  </data>
+  <data name="SaveErrorCanceled" xml:space="preserve">
+    <value>Ukládání zrušeno</value>
+  </data>
+  <data name="SaveErrorFailed" xml:space="preserve">
+    <value>Ukládání selhalo</value>
+  </data>
+  <data name="SaveErrorMissingDependency" xml:space="preserve">
+    <value>Chybějící závislost</value>
+  </data>
+  <data name="SaveErrorRevisionConflict" xml:space="preserve">
+    <value>Konflikt revizí</value>
+  </data>
+  <data name="SaveErrorStorageFailure" xml:space="preserve">
+    <value>Selhání úložiště</value>
+  </data>
+  <data name="SaveErrorStorageUnavailable" xml:space="preserve">
+    <value>Úložiště není k dispozici</value>
+  </data>
+  <data name="SavedScreenUndoWrongKind" xml:space="preserve">
+    <value>Pomocí vrácení smazání uložené obrazovky lze smazat pouze uloženou obrazovku.</value>
+  </data>
+  <data name="ScreenChangedBeforeDelete" xml:space="preserve">
+    <value>Tato uložená obrazovka se změnila dříve, než mohla být smazána.</value>
+  </data>
+  <data name="ScreenEditorAgentPolicyHeading" xml:space="preserve">
+    <value>Zásady agenta</value>
+  </data>
+  <data name="ScreenEditorBrowserAddress" xml:space="preserve">
+    <value>Zadejte úplnou adresu URL HTTP nebo HTTPS, nebo ponechte pole prázdné pro about:blank.</value>
+  </data>
+  <data name="ScreenEditorBrowserAddresses" xml:space="preserve">
+    <value>Každou počáteční adresu prohlížeče zadejte jako úplnou adresu URL HTTP nebo HTTPS, například https://example.com.</value>
+  </data>
+  <data name="ScreenEditorBrowserAddressesAccessibleName" xml:space="preserve">
+    <value>Zadejte každou počáteční adresu prohlížeče jako úplnou adresu URL HTTP nebo HTTPS</value>
+  </data>
+  <data name="ScreenEditorCancelAccessibleName" xml:space="preserve">
+    <value>Zrušit úpravy uložené obrazovky</value>
+  </data>
+  <data name="ScreenEditorCompactionModelAccessibleName" xml:space="preserve">
+    <value>Model komprese konverzace uložené obrazovky</value>
+  </data>
+  <data name="ScreenEditorConnectionAccessibleName" xml:space="preserve">
+    <value>Připojení pro {panel}</value>
+  </data>
+  <data name="ScreenEditorCreateButton" xml:space="preserve">
+    <value>Vytvořit obrazovku</value>
+  </data>
+  <data name="ScreenEditorDeliveryFailureAccessibleName" xml:space="preserve">
+    <value>Při selhání doručení pro {panel}</value>
+  </data>
+  <data name="ScreenEditorDescriptionAccessibleName" xml:space="preserve">
+    <value>Popis uložené obrazovky</value>
+  </data>
+  <data name="ScreenEditorDiscardDetail" xml:space="preserve">
+    <value>Neuložený název, popis, přiřazení panelů a nastavení spouštění budou ztraceny.</value>
+  </data>
+  <data name="ScreenEditorDiscardTitle" xml:space="preserve">
+    <value>Zahodit změny uložené obrazovky?</value>
+  </data>
+  <data name="ScreenEditorDuplicateAccessibleName" xml:space="preserve">
+    <value>Duplikovat uloženou obrazovku</value>
+  </data>
+  <data name="ScreenEditorEditTitle" xml:space="preserve">
+    <value>Upravit uloženou obrazovku</value>
+  </data>
+  <data name="ScreenEditorFileProviderAccessibleName" xml:space="preserve">
+    <value>Poskytovatel souborů pro {panel}</value>
+  </data>
+  <data name="ScreenEditorFooterHint" xml:space="preserve">
+    <value>Změny se projeví při příštím otevření obrazovky. Již otevřené karty se nezmění.</value>
+  </data>
+  <data name="ScreenEditorLayoutAccessibleName" xml:space="preserve">
+    <value>Rozvržení uložené obrazovky</value>
+  </data>
+  <data name="ScreenEditorLayoutUnavailable" xml:space="preserve">
+    <value>Předchozí rozvržení není k dispozici. Před uložením vyberte dostupné rozvržení.</value>
+  </data>
+  <data name="ScreenEditorLayoutUnavailableAccessibleName" xml:space="preserve">
+    <value>Rozvržení uložené obrazovky není k dispozici</value>
+  </data>
+  <data name="ScreenEditorLiveStructure" xml:space="preserve">
+    <value>Živá struktura</value>
+  </data>
+  <data name="ScreenEditorMissingDefinitions" xml:space="preserve">
+    <value>Před uložením vyberte náhradu za to, co chybí u {count, plural, one {# panelu} few {# panelů} other {# panelů}}.</value>
+  </data>
+  <data name="ScreenEditorMissingDefinitionsAccessibleName" xml:space="preserve">
+    <value>Vyberte náhradu za to, co chybí u {count, plural, one {# panelu} few {# panelů} other {# panelů}}</value>
+  </data>
+  <data name="ScreenEditorNameAccessibleName" xml:space="preserve">
+    <value>Název uložené obrazovky</value>
+  </data>
+  <data name="ScreenEditorNewTitle" xml:space="preserve">
+    <value>Nová uložená obrazovka</value>
+  </data>
+  <data name="ScreenEditorOverridePolicy" xml:space="preserve">
+    <value>Přepsat zásady agenta pro tuto uloženou obrazovku</value>
+  </data>
+  <data name="ScreenEditorOverridePolicyAccessibleName" xml:space="preserve">
+    <value>Přepsat zásady AI agenta pro tuto uloženou obrazovku</value>
+  </data>
+  <data name="ScreenEditorPanelTitleAccessibleName" xml:space="preserve">
+    <value>Název pro {panel}</value>
+  </data>
+  <data name="ScreenEditorPanelTitleLabel" xml:space="preserve">
+    <value>Název panelu</value>
+  </data>
+  <data name="ScreenEditorPanelTypeAccessibleName" xml:space="preserve">
+    <value>Typ panelu pro {panel}</value>
+  </data>
+  <data name="ScreenEditorPanelTypeLabel" xml:space="preserve">
+    <value>Typ panelu</value>
+  </data>
+  <data name="ScreenEditorPanelsHeading" xml:space="preserve">
+    <value>Panely a připojení</value>
+  </data>
+  <data name="ScreenEditorPolicyModelAccessibleName" xml:space="preserve">
+    <value>Model zásad agenta uložené obrazovky</value>
+  </data>
+  <data name="ScreenEditorPolicyModelLabel" xml:space="preserve">
+    <value>Model zásad</value>
+  </data>
+  <data name="ScreenEditorPolicyNote" xml:space="preserve">
+    <value>Možnosti Vypnuto, Dotázat se a Automaticky se ukládají s touto obrazovkou. Plný přístup lze změnit u agenta.</value>
+  </data>
+  <data name="ScreenEditorProviderProfileAccessibleName" xml:space="preserve">
+    <value>Profil poskytovatele zásad agenta uložené obrazovky</value>
+  </data>
+  <data name="ScreenEditorSaveButton" xml:space="preserve">
+    <value>Uložit obrazovku</value>
+  </data>
+  <data name="ScreenEditorSaveRefused" xml:space="preserve">
+    <value>Asura nemohla obrazovku uložit. Zkontrolujte její rozvržení a panely a uložte ji znovu.</value>
+  </data>
+  <data name="ScreenEditorSavedLayoutLabel" xml:space="preserve">
+    <value>Uložené rozvržení</value>
+  </data>
+  <data name="ScreenEditorStartupCommandsAccessibleName" xml:space="preserve">
+    <value>Spouštěcí příkazy pro {panel}</value>
+  </data>
+  <data name="ScreenEditorStartupLocationAccessibleName" xml:space="preserve">
+    <value>Počáteční umístění pro {panel}</value>
+  </data>
+  <data name="ScreenEditorStartupLocationWatermark" xml:space="preserve">
+    <value>Pracovní adresář, URL nebo cesta poskytovatele</value>
+  </data>
+  <data name="ScreenEditorStatusAccessibleName" xml:space="preserve">
+    <value>Stav editoru uložené obrazovky: {status}</value>
+  </data>
+  <data name="ScreenEditorSubtitle" xml:space="preserve">
+    <value>Vyberte rozvržení a nastavte jednotlivé panely.</value>
+  </data>
+  <data name="ScreenEditorSystemPromptAccessibleName" xml:space="preserve">
+    <value>Systémový prompt agenta uložené obrazovky</value>
+  </data>
+  <data name="ScreenEditorSystemPromptLabel" xml:space="preserve">
+    <value>Přepsání systémového promptu</value>
+  </data>
+  <data name="ScreenEditorSystemPromptWatermark" xml:space="preserve">
+    <value>Ponechte prázdné pro převzetí instrukcí pracovního prostoru nebo globálních instrukcí.</value>
+  </data>
+  <data name="ScreenEditorTitleModelAccessibleName" xml:space="preserve">
+    <value>Model pro názvy konverzací uložené obrazovky</value>
+  </data>
+  <data name="ScreenGone" xml:space="preserve">
+    <value>Tato uložená obrazovka již není k dispozici. Vyberte jinou obrazovku.</value>
+  </data>
+  <data name="ScreenGoneFromSettings" xml:space="preserve">
+    <value>Tato uložená obrazovka již neexistuje.</value>
+  </data>
+  <data name="ScreenInvalidAgentPolicy" xml:space="preserve">
+    <value>Vyberte dostupného poskytovatele AI a zadejte model pro agenta obrazovky, nebo agenta vypněte.</value>
+  </data>
+  <data name="ScreenInvalidBrowserAddress" xml:space="preserve">
+    <value>Pro každý panel prohlížeče zadejte úplnou počáteční adresu HTTP nebo HTTPS, nebo adresu ponechte prázdnou.</value>
+  </data>
+  <data name="ScreenLayoutRequired" xml:space="preserve">
+    <value>Před uložením vyberte dostupné rozvržení.</value>
+  </data>
+  <data name="ScreenNameRequired" xml:space="preserve">
+    <value>Zadejte název obrazovky.</value>
+  </data>
+  <data name="ScreenNeedsLayout" xml:space="preserve">
+    <value>Před vytvořením uložené obrazovky vytvořte rozvržení.</value>
+  </data>
+  <data name="ScreenSaveFailed" xml:space="preserve">
+    <value>Asura nemohla obrazovku uložit. Zkuste to znovu.</value>
+  </data>
+  <data name="ScreenUndoCanceled" xml:space="preserve">
+    <value>Obnovení obrazovky „{name}“ bylo zrušeno. Zkuste to znovu, nebo toto vrácení zpět zahoďte.</value>
+  </data>
+  <data name="ScreenUndoDeleted" xml:space="preserve">
+    <value>Obrazovka „{name}“ byla smazána. Spuštěné instance zůstaly beze změny. Funkce Zpět tuto uloženou obrazovku obnoví.</value>
+  </data>
+  <data name="ScreenUndoDismissed" xml:space="preserve">
+    <value>Vrácení smazání uložené obrazovky bylo zahozeno.</value>
+  </data>
+  <data name="ScreenUndoFailed" xml:space="preserve">
+    <value>Asura nemohla obrazovku „{name}“ obnovit. Zkuste to znovu, nebo toto vrácení zpět zahoďte.</value>
+  </data>
+  <data name="ScreenUndoInProgress" xml:space="preserve">
+    <value>Uložená obrazovka se již obnovuje.</value>
+  </data>
+  <data name="ScreenUndoNothing" xml:space="preserve">
+    <value>Není zde žádná smazaná obrazovka k obnovení. Smazání uložené obrazovky nezmění již otevřené karty.</value>
+  </data>
+  <data name="ScreenUndoRestored" xml:space="preserve">
+    <value>Obrazovka „{name}“ byla obnovena.</value>
+  </data>
+  <data name="ScreenUndoRestoring" xml:space="preserve">
+    <value>Obnovování obrazovky „{name}“…</value>
+  </data>
+  <data name="ScreenUndoUnavailable" xml:space="preserve">
+    <value>Žádné smazání uložené obrazovky nelze vrátit zpět.</value>
+  </data>
+  <data name="ScreenValidationAgentPolicy" xml:space="preserve">
+    <value>Zásady agenta uložené obrazovky musí být platné. Režim YOLO platí pouze pro aktuální spuštění a nelze jej uložit.</value>
+  </data>
+  <data name="ScreenValidationConnectionEmpty" xml:space="preserve">
+    <value>Odkaz na připojení panelu nemůže být prázdný.</value>
+  </data>
+  <data name="ScreenValidationDeliveryPolicyKind" xml:space="preserve">
+    <value>Nevýchozí zásady při selhání doručení spouštěcích příkazů podporují pouze panely terminálu.</value>
+  </data>
+  <data name="ScreenValidationFileProviderEmpty" xml:space="preserve">
+    <value>Odkaz na profil poskytovatele souborů panelu nemůže být prázdný.</value>
+  </data>
+  <data name="ScreenValidationFileProviderKind" xml:space="preserve">
+    <value>Profil poskytovatele souborů mohou vázat pouze panely Soubory.</value>
+  </data>
+  <data name="ScreenValidationIdRequired" xml:space="preserve">
+    <value>ID obrazovky je povinné.</value>
+  </data>
+  <data name="ScreenValidationKubernetesTarget" xml:space="preserve">
+    <value>Cíl Kubernetes mohou vázat pouze panely Kubernetes a vyžadují platný cíl bez připojení k shellu.</value>
+  </data>
+  <data name="ScreenValidationLayoutMismatch" xml:space="preserve">
+    <value>Zadané rozvržení neodpovídá ID rozvržení obrazovky.</value>
+  </data>
+  <data name="ScreenValidationLayoutRequired" xml:space="preserve">
+    <value>Obrazovka vyžaduje odkaz na rozvržení.</value>
+  </data>
+  <data name="ScreenValidationNameRequired" xml:space="preserve">
+    <value>Název obrazovky je povinný.</value>
+  </data>
+  <data name="ScreenValidationPanelIdentity" xml:space="preserve">
+    <value>Panel obrazovky vyžaduje jak ID panelu, tak ID slotu rozvržení.</value>
+  </data>
+  <data name="ScreenValidationPanelIdsUnique" xml:space="preserve">
+    <value>ID panelů obrazovky musí být uvedena a jedinečná.</value>
+  </data>
+  <data name="ScreenValidationPanelKindUnknown" xml:space="preserve">
+    <value>Typ panelu obrazovky nebyl rozpoznán.</value>
+  </data>
+  <data name="ScreenValidationSchemaVersion" xml:space="preserve">
+    <value>Verze schématu obrazovky musí být alespoň 1.</value>
+  </data>
+  <data name="ScreenValidationSlotMappedOnce" xml:space="preserve">
+    <value>Každý slot rozvržení může být namapován pouze jedním panelem obrazovky.</value>
+  </data>
+  <data name="ScreenValidationSlotNotInLayout" xml:space="preserve">
+    <value>Panel používá slot, který není ve vybraném rozvržení.</value>
+  </data>
+  <data name="ScreenValidationSlotUnmapped" xml:space="preserve">
+    <value>Každý slot rozvržení musí mít přiřazený panel obrazovky.</value>
+  </data>
+  <data name="ScreenValidationStartupCommandsEmpty" xml:space="preserve">
+    <value>Spouštěcí příkazy panelu nemohou být prázdné.</value>
+  </data>
+  <data name="ScreenValidationStartupCommandsKind" xml:space="preserve">
+    <value>Spouštěcí příkazy podporují pouze panely terminálu.</value>
+  </data>
+  <data name="ScreenValidationStartupLocationKind" xml:space="preserve">
+    <value>Tento typ panelu nepodporuje počáteční umístění.</value>
+  </data>
+  <data name="ScreenValidationStartupRequired" xml:space="preserve">
+    <value>Panel obrazovky vyžaduje chování při spuštění.</value>
+  </data>
+  <data name="ScreenValidationTagsUnique" xml:space="preserve">
+    <value>Štítky obrazovky musí být neprázdné a jedinečné.</value>
+  </data>
+  <data name="SelectedLayoutGone" xml:space="preserve">
+    <value>Vybrané rozvržení již není k dispozici.</value>
+  </data>
+  <data name="SettingsLinkAccessibleName" xml:space="preserve">
+    <value>Otevřít nastavení sekce {section} pracovního prostoru {name}</value>
+  </data>
+  <data name="SharedConnectionsSummary" xml:space="preserve">
+    <value>{count, plural, =0 {Zatím nejsou sdílena žádná připojení.} one {# připojení je sdíleno všemi pracovními prostory, včetně tohoto.} few {# připojení jsou sdílena všemi pracovními prostory, včetně tohoto.} other {# připojení je sdíleno všemi pracovními prostory, včetně tohoto.}}</value>
+  </data>
+  <data name="ShowProblemIn" xml:space="preserve">
+    <value>Zobrazit v sekci {section}</value>
+  </data>
+  <data name="StartupCommandAuditUnavailable" xml:space="preserve">
+    <value>Audit spouštěcích příkazů není k dispozici</value>
+  </data>
+  <data name="StartupCommandsNotConfirmed" xml:space="preserve">
+    <value>Spouštěcí příkazy nebyly potvrzeny</value>
+  </data>
+  <data name="StartupCommandsRetrying" xml:space="preserve">
+    <value>{message} Pokus se bude opakovat, dokud zůstane tato relace aktivní.</value>
+  </data>
+  <data name="StartupCommandsStopped" xml:space="preserve">
+    <value>{message} Uložené spouštěcí příkazy se nebudou automaticky opakovat. Terminál zůstává otevřený.</value>
+  </data>
+  <data name="TabMovedBetweenWorkspaces" xml:space="preserve">
+    <value>Karta „{tab}“ byla přesunuta z „{source}“ do „{destination}“.</value>
+  </data>
+  <data name="TabMovedToNewWindow" xml:space="preserve">
+    <value>Karta „{tab}“ byla přesunuta z „{source}“ do nového okna.</value>
+  </data>
+  <data name="TabStayedWorkspacesChanged" xml:space="preserve">
+    <value>Během přesunu karty se pracovní prostory změnily, takže zůstala na původním místě. Zkuste ji přesunout znovu.</value>
+  </data>
+  <data name="TabTransferWorkspacesChanged" xml:space="preserve">
+    <value>Pracovní prostory se změnily dříve, než mohl přesun karty začít.</value>
+  </data>
+  <data name="TabWindowWorkspaceChanged" xml:space="preserve">
+    <value>Pracovní prostor se změnil dříve, než se karta mohla přesunout do nového okna.</value>
+  </data>
+  <data name="TerminalContinuityAutomaticOption" xml:space="preserve">
+    <value>tmux se záložním programem Screen</value>
+  </data>
+  <data name="TerminalContinuityDescription" xml:space="preserve">
+    <value>Vyberte, zda terminály SSH v tomto pracovním prostoru používají tmux spravovaný aplikací s GNU Screen jako zálohou.</value>
+  </data>
+  <data name="TerminalContinuityDescriptionDefaultAutomatic" xml:space="preserve">
+    <value>Vyberte, zda terminály SSH v tomto pracovním prostoru používají tmux spravovaný aplikací s GNU Screen jako zálohou. Výchozí nastavení aplikace je tmux se záložním programem Screen.</value>
+  </data>
+  <data name="TerminalContinuityDescriptionDefaultOff" xml:space="preserve">
+    <value>Vyberte, zda terminály SSH v tomto pracovním prostoru používají tmux spravovaný aplikací s GNU Screen jako zálohou. Výchozí nastavení aplikace je vypnuto.</value>
+  </data>
+  <data name="TerminalContinuityOffOption" xml:space="preserve">
+    <value>Vypnuto pro tento pracovní prostor</value>
+  </data>
+  <data name="TerminalNeedsConnection" xml:space="preserve">
+    <value>Před otevřením terminálu vytvořte připojení.</value>
+  </data>
+  <data name="TooManyPanels" xml:space="preserve">
+    <value>{count, plural, one {Pracovní prostor může obsahovat nejvýše # panel.} few {Pracovní prostor může obsahovat nejvýše # panely.} other {Pracovní prostor může obsahovat nejvýše # panelů.}}</value>
+  </data>
+  <data name="TooManySharedFolders" xml:space="preserve">
+    <value>Pracovní prostor nemůže mít více než {count, plural, one {# sdílenou složku} few {# sdílené složky} other {# sdílených složek}}. Jednu odeberte a poté přidejte tuto.</value>
+  </data>
+  <data name="TransferIsolationMismatch" xml:space="preserve">
+    <value>Otevřené karty a panely nelze přesouvat mezi pracovními prostory s odlišnou izolací. Otevřete položku znovu v druhém pracovním prostoru.</value>
+  </data>
+  <data name="UntitledLayoutName" xml:space="preserve">
+    <value>Nepojmenované rozvržení</value>
+  </data>
+  <data name="UntitledWorkspaceName" xml:space="preserve">
+    <value>Nepojmenovaný pracovní prostor</value>
+  </data>
+  <data name="ViewAddPanel" xml:space="preserve">
+    <value>Přidat panel</value>
+  </data>
+  <data name="ViewAgentAnnouncements" xml:space="preserve">
+    <value>Oznámení AI agenta</value>
+  </data>
+  <data name="ViewCancelTransferAccessibleName" xml:space="preserve">
+    <value>Zrušit přenos</value>
+  </data>
+  <data name="ViewCancelTransferTooltip" xml:space="preserve">
+    <value>Zrušit přenos</value>
+  </data>
+  <data name="ViewCloseTransfers" xml:space="preserve">
+    <value>Zavřít správce přenosů</value>
+  </data>
+  <data name="ViewLockAsura" xml:space="preserve">
+    <value>Zamknout Asuru</value>
+  </data>
+  <data name="ViewNewWorkspaceAccessibleName" xml:space="preserve">
+    <value>Vytvořit nový pracovní prostor</value>
+  </data>
+  <data name="ViewNewWorkspaceTooltip" xml:space="preserve">
+    <value>Nový pracovní prostor…</value>
+  </data>
+  <data name="ViewNoWorkspace" xml:space="preserve">
+    <value>Otevřete pracovní prostor ze spouštěče.</value>
+  </data>
+  <data name="ViewOpenLauncher" xml:space="preserve">
+    <value>Otevřít spouštěč</value>
+  </data>
+  <data name="ViewOpenTransfers" xml:space="preserve">
+    <value>Otevřít správce přenosů</value>
+  </data>
+  <data name="ViewRetryTransferAccessibleName" xml:space="preserve">
+    <value>Opakovat přenos</value>
+  </data>
+  <data name="ViewRetryTransferTooltip" xml:space="preserve">
+    <value>Opakovat přenos</value>
+  </data>
+  <data name="ViewTabOrderStatusAccessibleName" xml:space="preserve">
+    <value>Stav pořadí karet · {status}</value>
+  </data>
+  <data name="ViewToggleAgentPanel" xml:space="preserve">
+    <value>Zobrazit nebo skrýt panel agenta</value>
+  </data>
+  <data name="ViewTransferStatusAccessibleName" xml:space="preserve">
+    <value>Stav přenosu pracovního prostoru · {status}</value>
+  </data>
+  <data name="ViewTransfersDescription" xml:space="preserve">
+    <value>Přenosy procházejí přes tento počítač mezi poskytovateli souborů.</value>
+  </data>
+  <data name="ViewTransfersHeading" xml:space="preserve">
+    <value>Přenosy souborů</value>
+  </data>
+  <data name="ViewTransfersName" xml:space="preserve">
+    <value>Správce přenosů souborů</value>
+  </data>
+  <data name="ViewWorkspacesTooltip" xml:space="preserve">
+    <value>Pracovní prostory</value>
+  </data>
+  <data name="WindowClosingCannotOpen" xml:space="preserve">
+    <value>Toto okno se zavírá, takže zde nelze pracovní prostor otevřít. Otevřete jej v jiném okně.</value>
+  </data>
+  <data name="WorkspaceGone" xml:space="preserve">
+    <value>Tento pracovní prostor již neexistuje.</value>
+  </data>
+  <data name="WorkspaceValid" xml:space="preserve">
+    <value>Pracovní prostor je platný.</value>
+  </data>
+  <data name="WorkspaceValidationAgentIsolation" xml:space="preserve">
+    <value>AI agent může používat izolaci pracovního prostoru pouze tehdy, když je pracovní prostor izolovaný.</value>
+  </data>
+  <data name="WorkspaceValidationAgentPolicy" xml:space="preserve">
+    <value>Uložené zásady agenta pracovního prostoru musí být platné. Režim YOLO platí pouze pro aktuální spuštění a nelze jej uložit.</value>
+  </data>
+  <data name="WorkspaceValidationConnectionEntry" xml:space="preserve">
+    <value>Položka připojení pracovního prostoru vyžaduje ID připojení.</value>
+  </data>
+  <data name="WorkspaceValidationEntryIdsUnique" xml:space="preserve">
+    <value>ID položek pracovního prostoru musí být uvedena a jedinečná.</value>
+  </data>
+  <data name="WorkspaceValidationIconIdentifier" xml:space="preserve">
+    <value>Ikona pracovního prostoru musí být sémantický identifikátor malými písmeny.</value>
+  </data>
+  <data name="WorkspaceValidationIdRequired" xml:space="preserve">
+    <value>ID pracovního prostoru je povinné.</value>
+  </data>
+  <data name="WorkspaceValidationIsolationImage" xml:space="preserve">
+    <value>Obraz izolace pracovního prostoru musí být platný odkaz na obraz OCI bez bílých a řídicích znaků.</value>
+  </data>
+  <data name="WorkspaceValidationMountCount" xml:space="preserve">
+    <value>Pracovní prostor může mít nejvýše {count, plural, one {# připojení hostitele} few {# připojení hostitele} other {# připojení hostitele}}.</value>
+  </data>
+  <data name="WorkspaceValidationMountGuestPath" xml:space="preserve">
+    <value>Každé připojení hostitele vyžaduje absolutní cestu v hostovaném prostředí mimo jeho systémové složky.</value>
+  </data>
+  <data name="WorkspaceValidationMountGuestPathDuplicate" xml:space="preserve">
+    <value>Cestu v hostovaném prostředí „{path}“ používá více než jedno připojení hostitele.</value>
+  </data>
+  <data name="WorkspaceValidationMountHostPath" xml:space="preserve">
+    <value>Každé připojení hostitele vyžaduje absolutní cestu na hostiteli.</value>
+  </data>
+  <data name="WorkspaceValidationNameRequired" xml:space="preserve">
+    <value>Název pracovního prostoru je povinný.</value>
+  </data>
+  <data name="WorkspaceValidationSchemaVersion" xml:space="preserve">
+    <value>Verze schématu pracovního prostoru musí být alespoň 1.</value>
+  </data>
+  <data name="WorkspaceValidationScreenEntry" xml:space="preserve">
+    <value>Položka obrazovky pracovního prostoru vyžaduje ID obrazovky.</value>
+  </data>
+  <data name="WorkspaceValidationTabIdsUnique" xml:space="preserve">
+    <value>ID panelů a slotů karet určených pouze pro pracovní prostor musí být jedinečná.</value>
+  </data>
+  <data name="WorkspaceValidationTabIncomplete" xml:space="preserve">
+    <value>Karta určená pouze pro pracovní prostor vyžaduje název, rozvržení a alespoň jeden panel.</value>
+  </data>
+  <data name="WorkspacesMenuAgentWorking" xml:space="preserve">
+    <value>agent pracuje</value>
+  </data>
+  <data name="WorkspacesMenuTerminate" xml:space="preserve">
+    <value>Ukončit pracovní prostor</value>
+  </data>
+  <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
+    <value>Ukončit {name}…</value>
+  </data>
+</root>

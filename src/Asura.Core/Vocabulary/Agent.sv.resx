@@ -1,0 +1,3531 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveToolName" xml:space="preserve">
+    <value>Verktyg: {tool}</value>
+  </data>
+  <data name="ActiveToolRunningIn" xml:space="preserve">
+    <value>Körs i {target}</value>
+  </data>
+  <data name="ActiveToolTarget" xml:space="preserve">
+    <value>Mål: {target}</value>
+  </data>
+  <data name="AgentActivityName" xml:space="preserve">
+    <value>AI-agentaktivitet</value>
+  </data>
+  <data name="AgentHistoryLoading" xml:space="preserve">
+    <value>Läser in kontroller för agenthistorik…</value>
+  </data>
+  <data name="AgentPanelTitle" xml:space="preserve">
+    <value>AI-agent</value>
+  </data>
+  <data name="AgentProgressHeading" xml:space="preserve">
+    <value>Agentförlopp</value>
+  </data>
+  <data name="AgentProgressHelp" xml:space="preserve">
+    <value>Direktstatus från AI-modellen</value>
+  </data>
+  <data name="AgentProgressName" xml:space="preserve">
+    <value>AI-agentens förlopp</value>
+  </data>
+  <data name="AgentStateChipName" xml:space="preserve">
+    <value>AI-agentens tillstånd</value>
+  </data>
+  <data name="AgentStatusName" xml:space="preserve">
+    <value>AI-agentens status</value>
+  </data>
+  <data name="AgentWorkingName" xml:space="preserve">
+    <value>AI-agenten arbetar</value>
+  </data>
+  <data name="AgentWorkingStatusName" xml:space="preserve">
+    <value>AI-agentens arbetsstatus</value>
+  </data>
+  <data name="AiProviderKindAnthropic" xml:space="preserve">
+    <value>Anthropic</value>
+  </data>
+  <data name="AiProviderKindBedrock" xml:space="preserve">
+    <value>Bedrock</value>
+  </data>
+  <data name="AiProviderKindDeepSeek" xml:space="preserve">
+    <value>DeepSeek</value>
+  </data>
+  <data name="AiProviderKindGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderKindGoogle" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="AiProviderKindMoonshotAi" xml:space="preserve">
+    <value>Moonshot AI</value>
+  </data>
+  <data name="AiProviderKindOllama" xml:space="preserve">
+    <value>Ollama</value>
+  </data>
+  <data name="AiProviderKindOpenAi" xml:space="preserve">
+    <value>OpenAI</value>
+  </data>
+  <data name="AiProviderKindOpenAiCompatible" xml:space="preserve">
+    <value>OpenAI-kompatibel</value>
+  </data>
+  <data name="AiProviderKindOpenRouter" xml:space="preserve">
+    <value>OpenRouter</value>
+  </data>
+  <data name="AiProviderKindXAi" xml:space="preserve">
+    <value>xAI</value>
+  </data>
+  <data name="AiProviderProtocolAmazonBedrockConverse" xml:space="preserve">
+    <value>Amazon Bedrock Converse</value>
+  </data>
+  <data name="AiProviderProtocolAnthropicMessages" xml:space="preserve">
+    <value>Anthropic Messages</value>
+  </data>
+  <data name="AiProviderProtocolGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderProtocolGoogleGenerativeAi" xml:space="preserve">
+    <value>Google Generative AI</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiChatCompletions" xml:space="preserve">
+    <value>OpenAI Chat Completions</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiResponses" xml:space="preserve">
+    <value>OpenAI Responses API</value>
+  </data>
+  <data name="AiSettingsButton" xml:space="preserve">
+    <value>AI-inställningar…</value>
+  </data>
+  <data name="AnnounceApproval" xml:space="preserve">
+    <value>Godkännande krävs: {tool} i {target}</value>
+  </data>
+  <data name="AnnouncePermission" xml:space="preserve">
+    <value>Behörighet begärd: {title}</value>
+  </data>
+  <data name="AnnounceQuestion" xml:space="preserve">
+    <value>Agenten frågar: {question}</value>
+  </data>
+  <data name="AnnounceResponseComplete" xml:space="preserve">
+    <value>Svar klart</value>
+  </data>
+  <data name="AnnounceRunStarted" xml:space="preserve">
+    <value>Agentkörning startad</value>
+  </data>
+  <data name="AnnounceRunStopped" xml:space="preserve">
+    <value>Körning stoppad</value>
+  </data>
+  <data name="ApprovalApproveOnceButton" xml:space="preserve">
+    <value>Godkänn en gång</value>
+  </data>
+  <data name="ApprovalApproveOnceName" xml:space="preserve">
+    <value>Godkänn AI-agentåtgärd en gång</value>
+  </data>
+  <data name="ApprovalArgumentChange" xml:space="preserve">
+    <value>Ändring</value>
+  </data>
+  <data name="ApprovalArgumentDestination" xml:space="preserve">
+    <value>Destination</value>
+  </data>
+  <data name="ApprovalArgumentPanel" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="ApprovalArgumentPreview" xml:space="preserve">
+    <value>Förhandsgranskning</value>
+  </data>
+  <data name="ApprovalArgumentResource" xml:space="preserve">
+    <value>Resurs</value>
+  </data>
+  <data name="ApprovalArgumentReviewedJson" xml:space="preserve">
+    <value>Granskad ändring (JSON)</value>
+  </data>
+  <data name="ApprovalArgumentSession" xml:space="preserve">
+    <value>Session</value>
+  </data>
+  <data name="ApprovalArgumentSplit" xml:space="preserve">
+    <value>Delning</value>
+  </data>
+  <data name="ApprovalArgumentStartingAt" xml:space="preserve">
+    <value>Börjar vid</value>
+  </data>
+  <data name="ApprovalArgumentTab" xml:space="preserve">
+    <value>Flik</value>
+  </data>
+  <data name="ApprovalArgumentUrlPattern" xml:space="preserve">
+    <value>URL-mönster</value>
+  </data>
+  <data name="ApprovalArgumentWindow" xml:space="preserve">
+    <value>Fönster</value>
+  </data>
+  <data name="ApprovalCardHeading" xml:space="preserve">
+    <value>Godkännande krävs</value>
+  </data>
+  <data name="ApprovalCardHelp" xml:space="preserve">
+    <value>Granska åtgärden, var den körs och dess argument innan du väljer. Exakta identifierare finns under Tekniska detaljer. Godkännandet gäller en gång för just den här åtgärden.</value>
+  </data>
+  <data name="ApprovalCardName" xml:space="preserve">
+    <value>Godkännande krävs · {tool} · i {target} · {risk}</value>
+  </data>
+  <data name="ApprovalDenyButton" xml:space="preserve">
+    <value>Neka</value>
+  </data>
+  <data name="ApprovalDenyName" xml:space="preserve">
+    <value>Neka AI-agentåtgärd</value>
+  </data>
+  <data name="ApprovalExactTargetLabel" xml:space="preserve">
+    <value>Exakt mål</value>
+  </data>
+  <data name="ApprovalExpiresLabel" xml:space="preserve">
+    <value>Upphör</value>
+  </data>
+  <data name="ApprovalModeAskMenu" xml:space="preserve">
+    <value>Be om godkännande</value>
+  </data>
+  <data name="ApprovalModeAskTooltip" xml:space="preserve">
+    <value>Fråga före varje agentåtgärd som ändrar något</value>
+  </data>
+  <data name="ApprovalModeButtonName" xml:space="preserve">
+    <value>Välj hur AI-åtgärder godkänns</value>
+  </data>
+  <data name="ApprovalModeFullAccessMenu" xml:space="preserve">
+    <value>Full åtkomst</value>
+  </data>
+  <data name="ApprovalModeFullAccessTooltip" xml:space="preserve">
+    <value>Låt agenten agera utan att fråga under resten av den här körningen</value>
+  </data>
+  <data name="ApprovalPermissionLabel" xml:space="preserve">
+    <value>Behörighet</value>
+  </data>
+  <data name="ApprovalRiskLabel" xml:space="preserve">
+    <value>Risk</value>
+  </data>
+  <data name="ApprovalRuntimeTargetLabel" xml:space="preserve">
+    <value>Körningsmål</value>
+  </data>
+  <data name="ApprovalScopeNote" xml:space="preserve">
+    <value>Godkännandet gäller endast den här åtgärden.</value>
+  </data>
+  <data name="ApprovalTargetFact" xml:space="preserve">
+    <value>Mål</value>
+  </data>
+  <data name="ApprovalTargetIn" xml:space="preserve">
+    <value>I {target}</value>
+  </data>
+  <data name="ApprovalTechnicalDetails" xml:space="preserve">
+    <value>Tekniska detaljer</value>
+  </data>
+  <data name="ApprovalToolIdLabel" xml:space="preserve">
+    <value>Verktygs-ID</value>
+  </data>
+  <data name="ArgumentCount" xml:space="preserve">
+    <value>{count, plural, one {# argument} other {# argument}}</value>
+  </data>
+  <data name="AttachFileName" xml:space="preserve">
+    <value>Bifoga en fil till AI-agentens prompt</value>
+  </data>
+  <data name="AttachFileTooltip" xml:space="preserve">
+    <value>Bifoga fil</value>
+  </data>
+  <data name="AttachFilesTitle" xml:space="preserve">
+    <value>Bifoga filer</value>
+  </data>
+  <data name="AttachedFilesName" xml:space="preserve">
+    <value>Filer bifogade till nästa meddelande</value>
+  </data>
+  <data name="AttachedImagesName" xml:space="preserve">
+    <value>Bilder bifogade till nästa meddelande</value>
+  </data>
+  <data name="AttachmentBadName" xml:space="preserve">
+    <value>En av filerna kan inte bifogas på grund av sitt namn. Byt namn på den till ett enkelt namn på högst 255 tecken och bifoga den igen.</value>
+  </data>
+  <data name="AttachmentClipboardTimeout" xml:space="preserve">
+    <value>Urklipp svarade inte i tid. Kopiera objekten igen och klistra sedan in.</value>
+  </data>
+  <data name="AttachmentComposerChanged" xml:space="preserve">
+    <value>Inmatningsfältet ändrades medan filerna importerades. Bifoga dem igen.</value>
+  </data>
+  <data name="AttachmentFailed" xml:space="preserve">
+    <value>Asura kunde inte bifoga filerna. Försök igen.</value>
+  </data>
+  <data name="AttachmentFileGone" xml:space="preserve">
+    <value>En av filerna finns inte längre kvar. Välj den igen.</value>
+  </data>
+  <data name="AttachmentFilesNotFolders" xml:space="preserve">
+    <value>Välj filer, inte mappar.</value>
+  </data>
+  <data name="AttachmentImageLimit" xml:space="preserve">
+    <value>Du kan bifoga upp till fyra bilder på totalt 8 MiB till en prompt.</value>
+  </data>
+  <data name="AttachmentIoFailed" xml:space="preserve">
+    <value>Det gick inte att läsa eller spara en av filerna. Kontrollera att den fortfarande finns och att det finns ledigt utrymme på disken och bifoga den sedan igen.</value>
+  </data>
+  <data name="AttachmentLimit" xml:space="preserve">
+    <value>Du kan lägga till upp till åtta bilagor till en prompt.</value>
+  </data>
+  <data name="AttachmentNoPermission" xml:space="preserve">
+    <value>Asura saknar behörighet att läsa en av filerna. Kontrollera filens behörigheter och bifoga den igen.</value>
+  </data>
+  <data name="AttachmentProviderNoImages" xml:space="preserve">
+    <value>Den valda leverantören stöder inte bilder. Välj en leverantör som stöder bilder.</value>
+  </data>
+  <data name="AttachmentStorageFull" xml:space="preserve">
+    <value>Agentkonversationerna i den här arbetsytan har använt hela lagringsutrymmet på 1 GiB för bilagor. Ta bort äldre konversationer från konversationshistoriken och bifoga sedan filerna igen.</value>
+  </data>
+  <data name="AttachmentTooLarge" xml:space="preserve">
+    <value>En bilaga kan inte vara större än 50 MiB.</value>
+  </data>
+  <data name="AttachmentTotalTooLarge" xml:space="preserve">
+    <value>Bilagorna får tillsammans inte vara större än 200 MiB. Ta bort några och försök igen.</value>
+  </data>
+  <data name="AttachmentWaitForRun" xml:space="preserve">
+    <value>Vänta tills den aktuella körningen är klar innan du bifogar filer.</value>
+  </data>
+  <data name="AttachmentWaitForRunImages" xml:space="preserve">
+    <value>Vänta tills den aktuella körningen är klar eller stoppa den innan du bifogar bilder.</value>
+  </data>
+  <data name="AuditAccessEnds" xml:space="preserve">
+    <value>Åtkomsten upphör {time}</value>
+  </data>
+  <data name="AuditChanged" xml:space="preserve">
+    <value>Registrerade åtgärder har ändrats. Uppdatera för att se de senaste.</value>
+  </data>
+  <data name="AuditEmpty" xml:space="preserve">
+    <value>Inga registrerade åtgärder i den här konversationen ännu.</value>
+  </data>
+  <data name="AuditEntryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Inga åtgärder} one {# post} other {# poster}}</value>
+  </data>
+  <data name="AuditEntryDetailsName" xml:space="preserve">
+    <value>Detaljer för {entry}</value>
+  </data>
+  <data name="AuditErrorCode" xml:space="preserve">
+    <value>Felkod</value>
+  </data>
+  <data name="AuditExpandToLoad" xml:space="preserve">
+    <value>Expandera för att läsa in registrerade åtgärder för den här konversationen.</value>
+  </data>
+  <data name="AuditExpanderHelp" xml:space="preserve">
+    <value>Visa registrerade åtgärder för den här konversationen</value>
+  </data>
+  <data name="AuditExpanderName" xml:space="preserve">
+    <value>Granska AI-agentens aktivitet</value>
+  </data>
+  <data name="AuditHeading" xml:space="preserve">
+    <value>Registrerade åtgärder</value>
+  </data>
+  <data name="AuditKindAction" xml:space="preserve">
+    <value>Åtgärd</value>
+  </data>
+  <data name="AuditKindPermissions" xml:space="preserve">
+    <value>Behörigheter</value>
+  </data>
+  <data name="AuditLoadCanceled" xml:space="preserve">
+    <value>Inläsningen av registrerade åtgärder avbröts.</value>
+  </data>
+  <data name="AuditLoadOlderButton" xml:space="preserve">
+    <value>Läs in äldre</value>
+  </data>
+  <data name="AuditLoadOlderName" xml:space="preserve">
+    <value>Läs in äldre registrerade agentåtgärder</value>
+  </data>
+  <data name="AuditLoading" xml:space="preserve">
+    <value>Läser in registrerade åtgärder…</value>
+  </data>
+  <data name="AuditLoadingName" xml:space="preserve">
+    <value>Läser in agentaktivitet</value>
+  </data>
+  <data name="AuditLoadingOlder" xml:space="preserve">
+    <value>Läser in äldre åtgärder…</value>
+  </data>
+  <data name="AuditNotRun" xml:space="preserve">
+    <value>Inte körd · {reason}</value>
+  </data>
+  <data name="AuditOutcomeApproved" xml:space="preserve">
+    <value>Godkänd</value>
+  </data>
+  <data name="AuditOutcomeDenied" xml:space="preserve">
+    <value>Nekad</value>
+  </data>
+  <data name="AuditOutcomeFailed" xml:space="preserve">
+    <value>Misslyckades</value>
+  </data>
+  <data name="AuditOutcomeRequested" xml:space="preserve">
+    <value>Begärd</value>
+  </data>
+  <data name="AuditOutcomeStarted" xml:space="preserve">
+    <value>Startad</value>
+  </data>
+  <data name="AuditOutcomeSucceeded" xml:space="preserve">
+    <value>Lyckades</value>
+  </data>
+  <data name="AuditPolicyGeneration" xml:space="preserve">
+    <value>Policygeneration</value>
+  </data>
+  <data name="AuditPrivacyNote" xml:space="preserve">
+    <value>Endast åtgärderna registreras. Känsligt innehåll visas inte.</value>
+  </data>
+  <data name="AuditReadFailed" xml:space="preserve">
+    <value>Asura kunde inte läsa den här körningens registrerade åtgärder, så de döljs.</value>
+  </data>
+  <data name="AuditRefreshName" xml:space="preserve">
+    <value>Uppdatera registrerade agentåtgärder</value>
+  </data>
+  <data name="AuditResultCode" xml:space="preserve">
+    <value>Resultatkod</value>
+  </data>
+  <data name="AuditResultUnknown" xml:space="preserve">
+    <value>Okänt resultat · Asura avslutades innan åtgärden slutfördes</value>
+  </data>
+  <data name="AuditSendToRecord" xml:space="preserve">
+    <value>Skicka ett meddelande för att registrera agentåtgärder.</value>
+  </data>
+  <data name="AuditShowingAll" xml:space="preserve">
+    <value>Visar alla registrerade åtgärder.</value>
+  </data>
+  <data name="AuditShowingNewest" xml:space="preserve">
+    <value>Visar de senaste åtgärderna. Äldre poster är tillgängliga.</value>
+  </data>
+  <data name="AuditStatusName" xml:space="preserve">
+    <value>Status för registrerade agentåtgärder</value>
+  </data>
+  <data name="AuditTook" xml:space="preserve">
+    <value>Tog {duration}</value>
+  </data>
+  <data name="AuditUnavailable" xml:space="preserve">
+    <value>Registrerade åtgärder är tillfälligt otillgängliga.</value>
+  </data>
+  <data name="AuditVerifiedTarget" xml:space="preserve">
+    <value>Verifierat mål</value>
+  </data>
+  <data name="AuthorYou" xml:space="preserve">
+    <value>Du</value>
+  </data>
+  <data name="AuthorizationErrorAlreadyCompleted" xml:space="preserve">
+    <value>Den upprepade en åtgärd som redan var slutförd</value>
+  </data>
+  <data name="AuthorizationErrorApprovalActorMismatch" xml:space="preserve">
+    <value>Svaret kom utanför den här konversationen</value>
+  </data>
+  <data name="AuthorizationErrorApprovalDenied" xml:space="preserve">
+    <value>Du nekade den</value>
+  </data>
+  <data name="AuthorizationErrorApprovalExpired" xml:space="preserve">
+    <value>Godkännandet löpte ut</value>
+  </data>
+  <data name="AuthorizationErrorApprovalNotFound" xml:space="preserve">
+    <value>Godkännandet väntade inte längre</value>
+  </data>
+  <data name="AuthorizationErrorAuditUnavailable" xml:space="preserve">
+    <value>Asura kunde inte registrera den</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationExpired" xml:space="preserve">
+    <value>Dess behörighet löpte ut</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationMismatch" xml:space="preserve">
+    <value>Åtgärden ändrades efter att den tilläts</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationNotFound" xml:space="preserve">
+    <value>Dess behörighet var inte längre tillgänglig</value>
+  </data>
+  <data name="AuthorizationErrorCancelled" xml:space="preserve">
+    <value>Den avbröts</value>
+  </data>
+  <data name="AuthorizationErrorCapacityExceeded" xml:space="preserve">
+    <value>För många åtgärder väntade</value>
+  </data>
+  <data name="AuthorizationErrorDuplicateAction" xml:space="preserve">
+    <value>Samma åtgärd var redan begärd</value>
+  </data>
+  <data name="AuthorizationErrorInvalidRequest" xml:space="preserve">
+    <value>Begäran kunde inte läsas</value>
+  </data>
+  <data name="AuthorizationErrorPolicyChanged" xml:space="preserve">
+    <value>Agentens behörigheter ändrades innan den kördes</value>
+  </data>
+  <data name="AuthorizationErrorPolicyDenied" xml:space="preserve">
+    <value>Agentens behörigheter tillåter det inte</value>
+  </data>
+  <data name="AuthorizationErrorRunActorMismatch" xml:space="preserve">
+    <value>Begäran kom från en annan konversation</value>
+  </data>
+  <data name="AuthorizationErrorRunAlreadyRegistered" xml:space="preserve">
+    <value>Konversationen startades två gånger</value>
+  </data>
+  <data name="AuthorizationErrorRunCancelled" xml:space="preserve">
+    <value>Konversationen stoppades</value>
+  </data>
+  <data name="AuthorizationErrorRunNotFound" xml:space="preserve">
+    <value>Konversationen hade avslutats</value>
+  </data>
+  <data name="AuthorizationErrorRunSuspended" xml:space="preserve">
+    <value>Konversationen pausades</value>
+  </data>
+  <data name="AuthorizationErrorTargetOutsideRunScope" xml:space="preserve">
+    <value>Den låg utanför det som agenten kan använda</value>
+  </data>
+  <data name="AuthorizationErrorUnknownTool" xml:space="preserve">
+    <value>Agenten bad om ett verktyg som Asura inte har</value>
+  </data>
+  <data name="AuthorizationErrorYoloConfirmationRequired" xml:space="preserve">
+    <value>Full åtkomst bekräftades inte</value>
+  </data>
+  <data name="AuthorizedByAutoPolicy" xml:space="preserve">
+    <value>Tillåten automatiskt</value>
+  </data>
+  <data name="AuthorizedByHumanApproval" xml:space="preserve">
+    <value>Godkänd av dig</value>
+  </data>
+  <data name="AuthorizedByYoloPolicy" xml:space="preserve">
+    <value>Tillåten via full åtkomst</value>
+  </data>
+  <data name="BrowserToolsAvailableNotice" xml:space="preserve">
+    <value>Webbläsarverktyg är tillgängliga.</value>
+  </data>
+  <data name="CancelAction" xml:space="preserve">
+    <value>Avbryt åtgärd</value>
+  </data>
+  <data name="CancelActionName" xml:space="preserve">
+    <value>AI-agent · {action}</value>
+  </data>
+  <data name="CancelTerminalActionHelp" xml:space="preserve">
+    <value>Avbryt den aktuella terminalåtgärden</value>
+  </data>
+  <data name="CancelingAction" xml:space="preserve">
+    <value>Avbryter åtgärd…</value>
+  </data>
+  <data name="CapabilityArtifactTransfer" xml:space="preserve">
+    <value>Artefaktöverföring</value>
+  </data>
+  <data name="CapabilityBrowserData" xml:space="preserve">
+    <value>Webbläsardata</value>
+  </data>
+  <data name="CapabilityBrowserDiagnostics" xml:space="preserve">
+    <value>Webbläsardiagnostik</value>
+  </data>
+  <data name="CapabilityBrowserInteraction" xml:space="preserve">
+    <value>Webbläsarinteraktion</value>
+  </data>
+  <data name="CapabilityBrowserNavigation" xml:space="preserve">
+    <value>Webbläsarnavigering</value>
+  </data>
+  <data name="CapabilityBrowserScripting" xml:space="preserve">
+    <value>Webbläsarskript</value>
+  </data>
+  <data name="CapabilityCheck" xml:space="preserve">
+    <value>Behörighetskontroll</value>
+  </data>
+  <data name="CapabilityDatabaseRead" xml:space="preserve">
+    <value>Databasläsning</value>
+  </data>
+  <data name="CapabilityDatabaseWrite" xml:space="preserve">
+    <value>Databasskrivning</value>
+  </data>
+  <data name="CapabilityDescriptionArtifactTransfer" xml:space="preserve">
+    <value>Överför godkända webbläsarartefakter och artefakter mellan paneler.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserData" xml:space="preserve">
+    <value>Läs webbläsarsidans tillstånd.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserDiagnostics" xml:space="preserve">
+    <value>Använd webbläsarkonsol, nätverk och godkänd DevTools-diagnostik.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserInteraction" xml:space="preserve">
+    <value>Interagera med sidkontroller.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserNavigation" xml:space="preserve">
+    <value>Navigera i webbläsarpaneler.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserScripting" xml:space="preserve">
+    <value>Kör JavaScript i ett exakt webbläsardokument.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseRead" xml:space="preserve">
+    <value>Läs avgränsade relationsdatabas- och Redis-data.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseWrite" xml:space="preserve">
+    <value>Ändra relationsdatabas- och Redis-data.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopControl" xml:space="preserve">
+    <value>Öppna, fokusera, avsluta och tryck på tangenter i andra appar.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopData" xml:space="preserve">
+    <value>Läs kontroller i andra appar på den här datorn via hjälpmedelsfunktioner.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopInteraction" xml:space="preserve">
+    <value>Klicka, skriv i och rulla kontroller i andra appar utan att flytta pekaren.</value>
+  </data>
+  <data name="CapabilityDescriptionDestructiveTerminalActions" xml:space="preserve">
+    <value>Kör terminalåtgärder som klassificeras som destruktiva.</value>
+  </data>
+  <data name="CapabilityDescriptionDocker" xml:space="preserve">
+    <value>Hantera livscykeln för Docker-arbetsbelastningar.</value>
+  </data>
+  <data name="CapabilityDescriptionDockerData" xml:space="preserve">
+    <value>Inspektera Docker-arbetsbelastningar utan livscykelkontroll.</value>
+  </data>
+  <data name="CapabilityDescriptionEditFiles" xml:space="preserve">
+    <value>Skapa, ändra och ta bort filer.</value>
+  </data>
+  <data name="CapabilityDescriptionGit" xml:space="preserve">
+    <value>Ändra Git-arkiv.</value>
+  </data>
+  <data name="CapabilityDescriptionGitData" xml:space="preserve">
+    <value>Inspektera Git-arkiv utan att ändra dem.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesControl" xml:space="preserve">
+    <value>Testkör och verkställ granskade resursändringar.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesData" xml:space="preserve">
+    <value>Läs Kubernetes-resurser och avgränsade loggar utan att ändra klustret.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesExec" xml:space="preserve">
+    <value>Skicka indata till uttryckligen öppnade poddterminaler.</value>
+  </data>
+  <data name="CapabilityDescriptionMcpTools" xml:space="preserve">
+    <value>Använd verktyg som exponeras av konfigurerade MCP-servrar.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessControl" xml:space="preserve">
+    <value>Styr lokala processer när ändringsverktyg är tillgängliga.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessData" xml:space="preserve">
+    <value>Läs avgränsad information om lokala processer.</value>
+  </data>
+  <data name="CapabilityDescriptionReadFiles" xml:space="preserve">
+    <value>Läs filer och lista mappar.</value>
+  </data>
+  <data name="CapabilityDescriptionRunCommands" xml:space="preserve">
+    <value>Skicka kommandon till terminalsessioner.</value>
+  </data>
+  <data name="CapabilityDescriptionSearch" xml:space="preserve">
+    <value>Sök i filinnehåll och sökvägar.</value>
+  </data>
+  <data name="CapabilityDescriptionSecretUse" xml:space="preserve">
+    <value>Slå upp godkända hemlighetsreferenser för verktyg.</value>
+  </data>
+  <data name="CapabilityDescriptionSystemData" xml:space="preserve">
+    <value>Läs sammanställd lokal systemstatistik.</value>
+  </data>
+  <data name="CapabilityDescriptionTerminalRead" xml:space="preserve">
+    <value>Läs synliga terminalutdata.</value>
+  </data>
+  <data name="CapabilityDescriptionWebFetch" xml:space="preserve">
+    <value>Sök efter och hämta internetresurser.</value>
+  </data>
+  <data name="CapabilityDescriptionWorkspaceLayout" xml:space="preserve">
+    <value>Skapa, dela och stäng flikar och paneler i den här arbetsytan.</value>
+  </data>
+  <data name="CapabilityDesktopControl" xml:space="preserve">
+    <value>Styrning av skrivbordsappar</value>
+  </data>
+  <data name="CapabilityDesktopData" xml:space="preserve">
+    <value>Data för skrivbordsappar</value>
+  </data>
+  <data name="CapabilityDesktopInteraction" xml:space="preserve">
+    <value>Interaktion med skrivbordsappar</value>
+  </data>
+  <data name="CapabilityDestructiveTerminalActions" xml:space="preserve">
+    <value>Destruktiva terminalåtgärder</value>
+  </data>
+  <data name="CapabilityDockerData" xml:space="preserve">
+    <value>Docker-data</value>
+  </data>
+  <data name="CapabilityEditFiles" xml:space="preserve">
+    <value>Redigera filer</value>
+  </data>
+  <data name="CapabilityEnableAskButton" xml:space="preserve">
+    <value>Aktivera Fråga för den här körningen</value>
+  </data>
+  <data name="CapabilityEnableAskHelp" xml:space="preserve">
+    <value>Ändrar den här behörigheten från Av till Fråga för den aktuella körningen utan att godkänna någon åtgärd</value>
+  </data>
+  <data name="CapabilityEnableAskName" xml:space="preserve">
+    <value>Aktivera Fråga för den här behörigheten under den här körningen</value>
+  </data>
+  <data name="CapabilityGitData" xml:space="preserve">
+    <value>Git-data</value>
+  </data>
+  <data name="CapabilityGrantWarning" xml:space="preserve">
+    <value>Att aktivera Fråga godkänner ingen åtgärd. Varje terminal-, fil-, webbläsar- eller processåtgärd kräver fortfarande sitt eget godkännande.</value>
+  </data>
+  <data name="CapabilityKeepOffButton" xml:space="preserve">
+    <value>Behåll Av</value>
+  </data>
+  <data name="CapabilityKeepOffHelp" xml:space="preserve">
+    <value>Avböj den här begäran</value>
+  </data>
+  <data name="CapabilityKeepOffName" xml:space="preserve">
+    <value>Behåll den här AI-agentbehörigheten på Av</value>
+  </data>
+  <data name="CapabilityKubernetesControl" xml:space="preserve">
+    <value>Kubernetes-ändringar</value>
+  </data>
+  <data name="CapabilityKubernetesData" xml:space="preserve">
+    <value>Kubernetes-data</value>
+  </data>
+  <data name="CapabilityKubernetesExec" xml:space="preserve">
+    <value>Kubernetes-poddkommandon</value>
+  </data>
+  <data name="CapabilityMcpTools" xml:space="preserve">
+    <value>MCP-verktyg</value>
+  </data>
+  <data name="CapabilityProcessControl" xml:space="preserve">
+    <value>Processtyrning</value>
+  </data>
+  <data name="CapabilityProcessData" xml:space="preserve">
+    <value>Processdata</value>
+  </data>
+  <data name="CapabilityReadFiles" xml:space="preserve">
+    <value>Läs filer</value>
+  </data>
+  <data name="CapabilityRequestAllowsLabel" xml:space="preserve">
+    <value>Tillåter att fråga om:</value>
+  </data>
+  <data name="CapabilityRequestChange" xml:space="preserve">
+    <value>Av → Fråga</value>
+  </data>
+  <data name="CapabilityRequestDetailsName" xml:space="preserve">
+    <value>Detaljer om begäran</value>
+  </data>
+  <data name="CapabilityRequestExpires" xml:space="preserve">
+    <value>Upphör {time}</value>
+  </data>
+  <data name="CapabilityRequestHeading" xml:space="preserve">
+    <value>Behörighetsbegäran</value>
+  </data>
+  <data name="CapabilityRequestName" xml:space="preserve">
+    <value>Begäran om AI-agentbehörighet · {title} · Av till Fråga för den här körningen · mål {target} · upphör {time}</value>
+  </data>
+  <data name="CapabilityRunCommands" xml:space="preserve">
+    <value>Kör kommandon</value>
+  </data>
+  <data name="CapabilitySearch" xml:space="preserve">
+    <value>Sök</value>
+  </data>
+  <data name="CapabilitySecretUse" xml:space="preserve">
+    <value>Användning av hemligheter</value>
+  </data>
+  <data name="CapabilitySystemData" xml:space="preserve">
+    <value>Systemdata</value>
+  </data>
+  <data name="CapabilityTerminalAccess" xml:space="preserve">
+    <value>Terminalåtkomst</value>
+  </data>
+  <data name="CapabilityTerminalRead" xml:space="preserve">
+    <value>Terminalläsning</value>
+  </data>
+  <data name="CapabilityWebFetch" xml:space="preserve">
+    <value>Webbsökning och hämtning</value>
+  </data>
+  <data name="CapabilityWorkspaceLayout" xml:space="preserve">
+    <value>Arbetsytans layout</value>
+  </data>
+  <data name="CatalogPolicyProviderMissing" xml:space="preserve">
+    <value>Agentinställningarna kräver en AI-leverantör som finns och är aktiverad.</value>
+  </data>
+  <data name="CatalogProviderInUseDelete" xml:space="preserve">
+    <value>En sparad skärm eller arbetsyta använder den här AI-leverantören för sin agent, så den kan inte tas bort.</value>
+  </data>
+  <data name="CatalogProviderInUseDisable" xml:space="preserve">
+    <value>En sparad skärm eller arbetsyta använder den här AI-leverantören för sin agent, så den kan inte stängas av.</value>
+  </data>
+  <data name="CatalogProviderOrderTaken" xml:space="preserve">
+    <value>Varje AI-leverantör måste ha sin egen plats i listan.</value>
+  </data>
+  <data name="ChatSecretPlaceholder" xml:space="preserve">
+    <value>&lt;hemlighet&gt;</value>
+  </data>
+  <data name="ChooseProviderStatus" xml:space="preserve">
+    <value>Välj en leverantör</value>
+  </data>
+  <data name="ClearAgentSessionButton" xml:space="preserve">
+    <value>Rensa agentsession</value>
+  </data>
+  <data name="ClearAgentSessionName" xml:space="preserve">
+    <value>Rensa agentsession</value>
+  </data>
+  <data name="ClearFailedRunButton" xml:space="preserve">
+    <value>Rensa misslyckad körning</value>
+  </data>
+  <data name="ClearFailedRunHelp" xml:space="preserve">
+    <value>Kastar den här körningen så att du kan skicka meddelandet igen.</value>
+  </data>
+  <data name="ClearFailedRunName" xml:space="preserve">
+    <value>Rensa den misslyckade AI-agentkörningen</value>
+  </data>
+  <data name="ClearWhileWorking" xml:space="preserve">
+    <value>Du kan inte rensa körningen medan agenten arbetar. Stoppa den först.</value>
+  </data>
+  <data name="CloseImagePreview" xml:space="preserve">
+    <value>Stäng bildförhandsvisning</value>
+  </data>
+  <data name="CompactContextName" xml:space="preserve">
+    <value>Komprimera konversationskontext nu</value>
+  </data>
+  <data name="CompactContextTooltip" xml:space="preserve">
+    <value>Sammanfatta äldre kontext samtidigt som det senaste steget och din chatthistorik bevaras</value>
+  </data>
+  <data name="CompactNowLabel" xml:space="preserve">
+    <value>Komprimera nu</value>
+  </data>
+  <data name="CompactUnavailableBusy" xml:space="preserve">
+    <value>Du kan komprimera när agenten har slutfört den här körningen.</value>
+  </data>
+  <data name="CompactUnavailableTooShort" xml:space="preserve">
+    <value>Konversationen är inte tillräckligt lång för att komprimeras ännu.</value>
+  </data>
+  <data name="CompactingLabel" xml:space="preserve">
+    <value>Komprimerar…</value>
+  </data>
+  <data name="CompactionCanceled" xml:space="preserve">
+    <value>Komprimering avbruten.</value>
+  </data>
+  <data name="CompactionFailed" xml:space="preserve">
+    <value>Asura kunde inte förkorta konversationen. Försök igen.</value>
+  </data>
+  <data name="CompactionSummarizing" xml:space="preserve">
+    <value>Sammanfattar äldre kontext. Din chatthistorik förblir tillgänglig.</value>
+  </data>
+  <data name="ConnectProviderBody" xml:space="preserve">
+    <value>Lägg till en modellleverantör för att börja använda AI-agenten.</value>
+  </data>
+  <data name="ConnectProviderHeading" xml:space="preserve">
+    <value>Anslut en AI-leverantör</value>
+  </data>
+  <data name="ContextActiveWork" xml:space="preserve">
+    <value>aktivt arbete</value>
+  </data>
+  <data name="ContextBrowserAvailable" xml:space="preserve">
+    <value>Webbläsarverktyg är tillgängliga</value>
+  </data>
+  <data name="ContextFilesRoot" xml:space="preserve">
+    <value>{profile} · betrodd rot {root}</value>
+  </data>
+  <data name="ContextInspectorName" xml:space="preserve">
+    <value>Inspektera agentkontext · {summary}</value>
+  </data>
+  <data name="ContextItemName" xml:space="preserve">
+    <value>{title}; flik {tab}; {state}; exakt identitet {identity}; kontext {context}; åtgärder {operations}</value>
+  </data>
+  <data name="ContextNoFiles" xml:space="preserve">
+    <value>Ingen Filer-panel är tillgänglig</value>
+  </data>
+  <data name="ContextNoOperations" xml:space="preserve">
+    <value>Inga åtgärder för {kind}-panel</value>
+  </data>
+  <data name="ContextNotReported" xml:space="preserve">
+    <value>Anslutning och arbetskatalog har inte rapporterats</value>
+  </data>
+  <data name="ContextOverBudget" xml:space="preserve">
+    <value>{used} token använda. Arbetsbudgeten är {budget}.</value>
+  </data>
+  <data name="ContextProcessesAvailable" xml:space="preserve">
+    <value>Lokala processer är tillgängliga</value>
+  </data>
+  <data name="ContextStatisticsAvailable" xml:space="preserve">
+    <value>Lokal resursstatistik är tillgänglig</value>
+  </data>
+  <data name="ContextUsage" xml:space="preserve">
+    <value>{used} / {budget} token använda. Äldre kontext komprimeras automatiskt.</value>
+  </data>
+  <data name="ContextUsageLocalBudget" xml:space="preserve">
+    <value>{used} / {budget} token använda · Lokal arbetsbudget; modellgräns otillgänglig. Äldre kontext komprimeras automatiskt.</value>
+  </data>
+  <data name="ContextWindowLabel" xml:space="preserve">
+    <value>Kontextfönster</value>
+  </data>
+  <data name="ContextWindowName" xml:space="preserve">
+    <value>Kontext: {percent} använt</value>
+  </data>
+  <data name="ConversationDamaged" xml:space="preserve">
+    <value>Skadad — kan inte öppnas eller exporteras · {updated}</value>
+  </data>
+  <data name="ConversationDeleteHelp" xml:space="preserve">
+    <value>Tryck på Delete för att ta bort den här konversationen.</value>
+  </data>
+  <data name="ConversationDeleted" xml:space="preserve">
+    <value>Konversationen och dess granskningshistorik har tagits bort.</value>
+  </data>
+  <data name="ConversationFilterName" xml:space="preserve">
+    <value>Filtrera sparade AI-konversationer</value>
+  </data>
+  <data name="ConversationFilterWatermark" xml:space="preserve">
+    <value>Filtrera konversationer</value>
+  </data>
+  <data name="ConversationPartial" xml:space="preserve">
+    <value>Partiell metadata · {updated}</value>
+  </data>
+  <data name="ConversationProviderDisabled" xml:space="preserve">
+    <value>Den här konversationens leverantör är inte längre aktiverad. Välj en annan leverantör för att fortsätta.</value>
+  </data>
+  <data name="ConversationTemporarilyUnavailable" xml:space="preserve">
+    <value>Tillfälligt otillgänglig · {updated}</value>
+  </data>
+  <data name="ConversationUnavailable" xml:space="preserve">
+    <value>Otillgänglig · {updated}</value>
+  </data>
+  <data name="ConversationsButtonName" xml:space="preserve">
+    <value>Öppna sparade AI-konversationer</value>
+  </data>
+  <data name="ConversationsEmpty" xml:space="preserve">
+    <value>Inga sparade konversationer ännu</value>
+  </data>
+  <data name="ConversationsNoMatches" xml:space="preserve">
+    <value>Inga matchande konversationer</value>
+  </data>
+  <data name="ConversationsTooltip" xml:space="preserve">
+    <value>Konversationer</value>
+  </data>
+  <data name="CopyConversationFailed" xml:space="preserve">
+    <value>Asura kunde inte kopiera konversationen. Försök igen.</value>
+  </data>
+  <data name="CopyMessageName" xml:space="preserve">
+    <value>Kopiera det här meddelandet</value>
+  </data>
+  <data name="CopyMessageTooltip" xml:space="preserve">
+    <value>Kopiera meddelande</value>
+  </data>
+  <data name="CopyQuestionName" xml:space="preserve">
+    <value>Kopiera fråga</value>
+  </data>
+  <data name="CopyRevealedContent" xml:space="preserve">
+    <value>Kopiera visat innehåll</value>
+  </data>
+  <data name="CopyYourAnswerName" xml:space="preserve">
+    <value>Kopiera ditt svar</value>
+  </data>
+  <data name="CurrentModelStatus" xml:space="preserve">
+    <value>Aktuell modell</value>
+  </data>
+  <data name="DefaultPolicyCannotTurnOff" xml:space="preserve">
+    <value>Standardinställningarna för AI kan inte stängas av. Välj en annan standard först.</value>
+  </data>
+  <data name="DefaultPolicyLoadBusy" xml:space="preserve">
+    <value>Asura kunde inte läsa standardinställningarna för AI eftersom lagringen för inställningar är upptagen, så agentbehörigheterna är avstängda. Starta om Asura, eller granska inställningarna och spara dem för att slå på agentbehörigheterna igen.</value>
+  </data>
+  <data name="DefaultPolicyLoadFailed" xml:space="preserve">
+    <value>Asura kunde inte läsa de sparade standardinställningarna för AI, så agentbehörigheterna är avstängda. Granska inställningarna och spara dem för att slå på agentbehörigheterna igen.</value>
+  </data>
+  <data name="DefaultPolicySaveBusy" xml:space="preserve">
+    <value>Asura kunde inte spara standardinställningarna för AI eftersom lagringen för inställningar är upptagen. Försök igen om en stund.</value>
+  </data>
+  <data name="DefaultPolicySaveCanceled" xml:space="preserve">
+    <value>Sparningen av standardinställningarna för AI avbröts. Dina ändringar finns kvar; spara igen för att behålla dem.</value>
+  </data>
+  <data name="DefaultPolicySaveFailed" xml:space="preserve">
+    <value>Asura kunde inte spara standardinställningarna för AI. Försök igen.</value>
+  </data>
+  <data name="DefaultPolicySaveRefused" xml:space="preserve">
+    <value>Välj en tillgänglig AI-leverantör och ange en modell, och spara sedan igen.</value>
+  </data>
+  <data name="DefaultPolicyStorageUnavailable" xml:space="preserve">
+    <value>Lagringen för standardkonfiguration av AI är otillgänglig.</value>
+  </data>
+  <data name="DeleteConversationButton" xml:space="preserve">
+    <value>Ta bort konversation…</value>
+  </data>
+  <data name="DeleteConversationFailed" xml:space="preserve">
+    <value>Asura kunde inte ta bort den sparade konversationen. Försök igen.</value>
+  </data>
+  <data name="DeleteConversationHelp" xml:space="preserve">
+    <value>Tar bort den sparade konversationen med dess misslyckade körning efter att du har bekräftat.</value>
+  </data>
+  <data name="DeleteConversationWithFailedRunName" xml:space="preserve">
+    <value>Ta bort konversationen ”{title}” med dess misslyckade körning</value>
+  </data>
+  <data name="DesktopAccessAccessNotGranted" xml:space="preserve">
+    <value>Åtkomst ej beviljad</value>
+  </data>
+  <data name="DesktopAccessChecking" xml:space="preserve">
+    <value>Kontrollerar…</value>
+  </data>
+  <data name="DesktopAccessCheckingDetail" xml:space="preserve">
+    <value>Asura läser systemets hjälpmedelsinställning.</value>
+  </data>
+  <data name="DesktopAccessGrantedDetail" xml:space="preserve">
+    <value>Systemet låter Asura styra andra appar. Agenten behöver också behörigheterna för skrivbordsappar under Verktygsbehörigheter.</value>
+  </data>
+  <data name="DesktopAccessHeading" xml:space="preserve">
+    <value>Systembehörighet</value>
+  </data>
+  <data name="DesktopAccessInstructionsMac" xml:space="preserve">
+    <value>Agenten behöver använda en annan app. Slå på Asura i Systeminställningar › Integritet och säkerhet › {list}. Agenten fortsätter så snart det är påslaget.</value>
+  </data>
+  <data name="DesktopAccessInstructionsOther" xml:space="preserve">
+    <value>Agenten behöver använda en annan app, men systemet låter inte Asura styra andra appar ännu. Slå på skrivbordets hjälpmedelsstöd så fortsätter agenten så snart det är tillgängligt.</value>
+  </data>
+  <data name="DesktopAccessNotGrantedDetail" xml:space="preserve">
+    <value>Systemet har inte gett Asura hjälpmedelsåtkomst ännu. Agenten ber dig om det när den behöver en annan app.</value>
+  </data>
+  <data name="DesktopAccessNotNowButton" xml:space="preserve">
+    <value>Inte nu</value>
+  </data>
+  <data name="DesktopAccessNotNowHelp" xml:space="preserve">
+    <value>Slutar vänta; agenten får besked om att åtkomst inte beviljades</value>
+  </data>
+  <data name="DesktopAccessNotNowName" xml:space="preserve">
+    <value>Låt inte Asura styra andra appar nu</value>
+  </data>
+  <data name="DesktopAccessOpenListName" xml:space="preserve">
+    <value>Öppna {list} i Systeminställningar</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsButton" xml:space="preserve">
+    <value>Öppna Systeminställningar</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsHelp" xml:space="preserve">
+    <value>Öppnar listan i Systeminställningar där Asura slås på</value>
+  </data>
+  <data name="DesktopAccessReassurance" xml:space="preserve">
+    <value>Detta låter Asura se och använda andra appar. Agenten frågar fortfarande före varje åtgärd som ändrar något.</value>
+  </data>
+  <data name="DesktopAccessSettingsDidNotOpen" xml:space="preserve">
+    <value>Systeminställningar öppnades inte. Öppna det själv och gå till Integritet och säkerhet.</value>
+  </data>
+  <data name="DesktopAccessSettingsFailedDetail" xml:space="preserve">
+    <value>Asura kunde inte öppna Systeminställningar. Öppna det, gå till Integritet och säkerhet › {list} och slå på Asura.</value>
+  </data>
+  <data name="DesktopAccessTitle" xml:space="preserve">
+    <value>Låt Asura styra andra appar</value>
+  </data>
+  <data name="DesktopAccessTurnOnDetail" xml:space="preserve">
+    <value>Slå på Asura i Integritet och säkerhet › {list} i Systeminställningar. Fram till dess ber agenten dig om det när den behöver en annan app.</value>
+  </data>
+  <data name="DesktopAccessUnavailableDetail" xml:space="preserve">
+    <value>Den här kopian av Asura kan inte styra andra appar på den här datorn, så agenten erbjuds inte verktygen för skrivbordsappar.</value>
+  </data>
+  <data name="DesktopAccessWaitingChip" xml:space="preserve">
+    <value>Väntar</value>
+  </data>
+  <data name="EnabledToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {Inga aktiverade verktyg} one {# aktiverat verktyg} other {# aktiverade verktyg}}</value>
+  </data>
+  <data name="ExportHistoryTitle" xml:space="preserve">
+    <value>Exportera agenthistorik</value>
+  </data>
+  <data name="FailureHeadingGeneric" xml:space="preserve">
+    <value>Svaret misslyckades</value>
+  </data>
+  <data name="FailureHeadingModel" xml:space="preserve">
+    <value>{model} kunde inte svara</value>
+  </data>
+  <data name="FavoriteAddName" xml:space="preserve">
+    <value>Lägg till {model} i favoritmodeller</value>
+  </data>
+  <data name="FavoriteRemoveName" xml:space="preserve">
+    <value>Ta bort {model} från favoritmodeller</value>
+  </data>
+  <data name="FavoriteSaveFailed" xml:space="preserve">
+    <value>Asura kunde inte spara favoritmodellen. Försök igen.</value>
+  </data>
+  <data name="FileAttachmentsUnavailable" xml:space="preserve">
+    <value>Filbilagor är inte tillgängliga i den här arbetsytan.</value>
+  </data>
+  <data name="FileToolsScopeNotice" xml:space="preserve">
+    <value>Filverktyg kommer endast åt mappen som är öppen i den valda Filer-panelen.</value>
+  </data>
+  <data name="ForkConversationName" xml:space="preserve">
+    <value>Förgrena konversation från det här meddelandet</value>
+  </data>
+  <data name="ForkConversationTooltip" xml:space="preserve">
+    <value>Förgrena konversation här</value>
+  </data>
+  <data name="HideRevealedContentName" xml:space="preserve">
+    <value>Dölj visat innehåll</value>
+  </data>
+  <data name="HistoryControlsCorrupt" xml:space="preserve">
+    <value>Kontroller för agenthistorik är otillgängliga eftersom sparad metadata är skadad.</value>
+  </data>
+  <data name="HistoryControlsUnavailable" xml:space="preserve">
+    <value>Kontroller för agenthistorik är tillfälligt otillgängliga.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Export av agenthistorik avbröts.</value>
+  </data>
+  <data name="HistoryExportChooseFolder" xml:space="preserve">
+    <value>Välj en mapp för exporten.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Asura kunde inte exportera agenthistoriken och kunde inte ta bort sin temporära fil. Försök igen.</value>
+  </data>
+  <data name="HistoryExportFailedNoFile" xml:space="preserve">
+    <value>Export av agenthistorik misslyckades. Ingen fil skapades.</value>
+  </data>
+  <data name="HistoryExportFailedPreserved" xml:space="preserve">
+    <value>Export av agenthistorik misslyckades. Den befintliga filen ändrades inte.</value>
+  </data>
+  <data name="HistoryExportSaveFailed" xml:space="preserve">
+    <value>Asura kunde inte spara filen med agenthistorik. Välj en annan plats och försök igen.</value>
+  </data>
+  <data name="HistoryExportStoppedCorrupt" xml:space="preserve">
+    <value>Exporten stoppades: ett sparat granskningsspår är ofullständigt eller skadat.</value>
+  </data>
+  <data name="HistoryExported" xml:space="preserve">
+    <value>{count, plural, one {Exporterade # agentkörning med endast metadata.} other {Exporterade # agentkörningar med endast metadata.}}</value>
+  </data>
+  <data name="HistoryFileType" xml:space="preserve">
+    <value>Asura-agenthistorik</value>
+  </data>
+  <data name="HistoryOperationActive" xml:space="preserve">
+    <value>En annan åtgärd för agenthistorik pågår.</value>
+  </data>
+  <data name="HistoryRetentionApplied" xml:space="preserve">
+    <value>Lagringsregeln tillämpades och äldre körningar togs bort.</value>
+  </data>
+  <data name="HistoryRetentionBalanced" xml:space="preserve">
+    <value>Balanserad</value>
+  </data>
+  <data name="HistoryRetentionCompact" xml:space="preserve">
+    <value>Kompakt</value>
+  </data>
+  <data name="HistoryRetentionConflict" xml:space="preserve">
+    <value>Lagringstiden för agenthistorik ändrades någon annanstans. Läs in igen och försök på nytt.</value>
+  </data>
+  <data name="HistoryRetentionCorrupt" xml:space="preserve">
+    <value>Lagringsinställningen för agenthistorik är skadad och ändrades inte.</value>
+  </data>
+  <data name="HistoryRetentionDescription" xml:space="preserve">
+    <value>{runs, plural, one {# körning} other {# körningar}} · {days, plural, one {# dag} other {# dagar}}</value>
+  </data>
+  <data name="HistoryRetentionEffect" xml:space="preserve">
+    <value>Om du tillämpar den här inställningen tas äldre sparade konversationer utanför {runs, plural, one {# körning} other {# körningar}} eller {days, plural, one {# dag} other {# dagar}} bort omedelbart. Den aktuella aktiva körningen skyddas.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Utökad</value>
+  </data>
+  <data name="HistoryRetentionFailed" xml:space="preserve">
+    <value>Asura kunde inte ändra hur länge agenthistoriken sparas. Försök igen.</value>
+  </data>
+  <data name="HistoryRetentionKeeping" xml:space="preserve">
+    <value>Sparar upp till {runs, plural, one {# körning} other {# körningar}} i {days, plural, one {# dag} other {# dagar}}.</value>
+  </data>
+  <data name="ImageDefaultName" xml:space="preserve">
+    <value>Bild</value>
+  </data>
+  <data name="ImageFallback" xml:space="preserve">
+    <value>Bild · {name}</value>
+  </data>
+  <data name="ImageLimit" xml:space="preserve">
+    <value>Du kan bifoga upp till fyra bilder till en prompt.</value>
+  </data>
+  <data name="ImageLoading" xml:space="preserve">
+    <value>Läser in bild…</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>Förhandsvisning av bild är inte tillgänglig</value>
+  </data>
+  <data name="ImagePreviewUnavailableNamed" xml:space="preserve">
+    <value>Förhandsvisning av bild är inte tillgänglig · {name}</value>
+  </data>
+  <data name="ImageSizeLimit" xml:space="preserve">
+    <value>Bilderna som bifogas till en prompt överskrider gränsen på 8 MiB.</value>
+  </data>
+  <data name="InputYieldWarning" xml:space="preserve">
+    <value>Godkännande överlåter tillfälligt terminalinmatningen till agenten för just den här åtgärden. Din nästa fysiska inmatning tar tillbaka kontrollen.</value>
+  </data>
+  <data name="LocalMcpAccepting" xml:space="preserve">
+    <value>Tar emot anslutningar från agenter på den här datorn.</value>
+  </data>
+  <data name="LocalMcpActionFailed" xml:space="preserve">
+    <value>Asura kunde inte slutföra det. Försök igen.</value>
+  </data>
+  <data name="LocalMcpApplyPortName" xml:space="preserve">
+    <value>Tillämpa port för Asuras MCP-server eller försök igen</value>
+  </data>
+  <data name="LocalMcpApplying" xml:space="preserve">
+    <value>Tillämpar MCP-inställningar…</value>
+  </data>
+  <data name="LocalMcpApplyingDetail" xml:space="preserve">
+    <value>Tillämpar inställningarna…</value>
+  </data>
+  <data name="LocalMcpCopyTokenButton" xml:space="preserve">
+    <value>Kopiera token</value>
+  </data>
+  <data name="LocalMcpCopyTokenName" xml:space="preserve">
+    <value>Kopiera autentiseringstoken för Asuras MCP</value>
+  </data>
+  <data name="LocalMcpCopyUrlName" xml:space="preserve">
+    <value>Kopiera URL för Asuras MCP-server</value>
+  </data>
+  <data name="LocalMcpCopyUrlTooltip" xml:space="preserve">
+    <value>Kopiera server-URL</value>
+  </data>
+  <data name="LocalMcpDescription" xml:space="preserve">
+    <value>Låt en agent på den här datorn anropa Asuras verktyg via MCP. Arbetsytans behörigheter och godkännandefrågor gäller fortfarande.</value>
+  </data>
+  <data name="LocalMcpErrorTitle" xml:space="preserve">
+    <value>MCP-serverfel</value>
+  </data>
+  <data name="LocalMcpHeading" xml:space="preserve">
+    <value>Använd Asura från en annan agent</value>
+  </data>
+  <data name="LocalMcpListenFailed" xml:space="preserve">
+    <value>Kunde inte starta MCP-servern. Porten kan redan användas eller så kan dess token vara oläsbar. Välj en annan port eller ersätt token och försök igen.</value>
+  </data>
+  <data name="LocalMcpMessageName" xml:space="preserve">
+    <value>Meddelande från Asuras MCP-server</value>
+  </data>
+  <data name="LocalMcpNotListening" xml:space="preserve">
+    <value>Lyssnar inte. Slå på den för att låta en agent på den här datorn anropa Asuras verktyg.</value>
+  </data>
+  <data name="LocalMcpPortDescription" xml:space="preserve">
+    <value>Lyssnar endast på den här datorn. Att ändra porten startar om servern.</value>
+  </data>
+  <data name="LocalMcpPortInvalid" xml:space="preserve">
+    <value>Ange en port från 1024 till 65535.</value>
+  </data>
+  <data name="LocalMcpPortName" xml:space="preserve">
+    <value>Port för Asuras MCP-server</value>
+  </data>
+  <data name="LocalMcpReplaceTokenButton" xml:space="preserve">
+    <value>Ersätt token</value>
+  </data>
+  <data name="LocalMcpReplaceTokenName" xml:space="preserve">
+    <value>Ersätt autentiseringstoken för Asuras MCP</value>
+  </data>
+  <data name="LocalMcpRunningStatus" xml:space="preserve">
+    <value>Körs · tar emot anslutningar på den här datorn</value>
+  </data>
+  <data name="LocalMcpServerLabel" xml:space="preserve">
+    <value>MCP-server</value>
+  </data>
+  <data name="LocalMcpSettingsNotApplied" xml:space="preserve">
+    <value>Kunde inte tillämpa MCP-inställningarna. Kontrollera porten och försök igen.</value>
+  </data>
+  <data name="LocalMcpStartFailed" xml:space="preserve">
+    <value>Kunde inte starta MCP-servern. Kontrollera dess inställningar och försök igen.</value>
+  </data>
+  <data name="LocalMcpStateApplying" xml:space="preserve">
+    <value>Tillämpar</value>
+  </data>
+  <data name="LocalMcpStateRunning" xml:space="preserve">
+    <value>Körs</value>
+  </data>
+  <data name="LocalMcpStatusName" xml:space="preserve">
+    <value>Status för Asuras MCP-server</value>
+  </data>
+  <data name="LocalMcpToggleName" xml:space="preserve">
+    <value>Aktivera Asuras MCP-server</value>
+  </data>
+  <data name="LocalMcpTokenCopied" xml:space="preserve">
+    <value>Token kopierad. Klistra in den i din agents autentiseringsinställningar för MCP.</value>
+  </data>
+  <data name="LocalMcpTokenDescription" xml:space="preserve">
+    <value>Skickas med varje begäran som en bearer-token. Om du ersätter den kopplas alla anslutna agenter från tills de använder den nya.</value>
+  </data>
+  <data name="LocalMcpTokenLabel" xml:space="preserve">
+    <value>Åtkomsttoken</value>
+  </data>
+  <data name="LocalMcpTokenNotReplaced" xml:space="preserve">
+    <value>Kunde inte ersätta MCP-token. Försök igen.</value>
+  </data>
+  <data name="LocalMcpTokenReplaced" xml:space="preserve">
+    <value>Token ersatt. Kopiera den nya token för att återansluta dina agenter.</value>
+  </data>
+  <data name="LocalMcpUnavailable" xml:space="preserve">
+    <value>MCP-servern är inte tillgänglig.</value>
+  </data>
+  <data name="LocalMcpUrlCopied" xml:space="preserve">
+    <value>Server-URL kopierad.</value>
+  </data>
+  <data name="LocalMcpUrlDescription" xml:space="preserve">
+    <value>I agentens MCP-inställningar väljer du Streamable HTTP och klistrar in den här adressen.</value>
+  </data>
+  <data name="LocalMcpUrlLabel" xml:space="preserve">
+    <value>Server-URL</value>
+  </data>
+  <data name="LocalMcpUrlName" xml:space="preserve">
+    <value>URL för Asuras MCP-server</value>
+  </data>
+  <data name="MacAccessibilityListName" xml:space="preserve">
+    <value>Hjälpmedel</value>
+  </data>
+  <data name="MacDeviceControlListName" xml:space="preserve">
+    <value>Enhetskontroll och dataåtkomst</value>
+  </data>
+  <data name="McpAddArgumentButton" xml:space="preserve">
+    <value>Lägg till argument</value>
+  </data>
+  <data name="McpAddArgumentName" xml:space="preserve">
+    <value>Lägg till MCP-serverargument</value>
+  </data>
+  <data name="McpAddBindingButton" xml:space="preserve">
+    <value>Lägg till bindning</value>
+  </data>
+  <data name="McpAddBindingName" xml:space="preserve">
+    <value>Lägg till MCP-miljöbindning</value>
+  </data>
+  <data name="McpAddHeaderButton" xml:space="preserve">
+    <value>Lägg till header</value>
+  </data>
+  <data name="McpAddHeaderName" xml:space="preserve">
+    <value>Lägg till HTTP-headerbindning för MCP</value>
+  </data>
+  <data name="McpAddToolButton" xml:space="preserve">
+    <value>Lägg till verktyg</value>
+  </data>
+  <data name="McpAddToolName" xml:space="preserve">
+    <value>Lägg till aktiverat MCP-verktyg</value>
+  </data>
+  <data name="McpArgumentLimit" xml:space="preserve">
+    <value>{maximum, plural, one {En MCP-server kan inte ha fler än # argument. Ta bort ett innan du lägger till ett annat.} other {En MCP-server kan inte ha fler än # argument. Ta bort ett innan du lägger till ett annat.}}</value>
+  </data>
+  <data name="McpArgumentName" xml:space="preserve">
+    <value>Argument {position, number}</value>
+  </data>
+  <data name="McpArgumentWatermark" xml:space="preserve">
+    <value>Ett argument</value>
+  </data>
+  <data name="McpArgumentsHeading" xml:space="preserve">
+    <value>Ordnade argument</value>
+  </data>
+  <data name="McpArgumentsInvalid" xml:space="preserve">
+    <value>Servern avvisade ett verktygs argument.</value>
+  </data>
+  <data name="McpArgumentsNote" xml:space="preserve">
+    <value>Varje rad skickas till servern som ett argument, exakt som den är skriven. Rader slås aldrig ihop till ett skalkommando.</value>
+  </data>
+  <data name="McpChangeAddLocal" xml:space="preserve">
+    <value>Lägg till en ny lokal MCP-serverprocess</value>
+  </data>
+  <data name="McpChangeAddRemote" xml:space="preserve">
+    <value>Lägg till en ny fjärransluten Streamable HTTP MCP-server</value>
+  </data>
+  <data name="McpChangeArguments" xml:space="preserve">
+    <value>Ändra den ordnade argumentlistan</value>
+  </data>
+  <data name="McpChangeEnable" xml:space="preserve">
+    <value>Aktivera den här servern</value>
+  </data>
+  <data name="McpChangeEnableTool" xml:space="preserve">
+    <value>Aktivera MCP-verktyget ”{tool}”</value>
+  </data>
+  <data name="McpChangeEnableTools" xml:space="preserve">
+    <value>{count, plural, one {Aktivera # ytterligare MCP-verktyg} other {Aktivera # ytterligare MCP-verktyg}}</value>
+  </data>
+  <data name="McpChangeEndpoint" xml:space="preserve">
+    <value>Ändra fjärrslutpunkten</value>
+  </data>
+  <data name="McpChangeEnvironment" xml:space="preserve">
+    <value>Ändra miljövariabler som använder lagrade inloggningsuppgifter</value>
+  </data>
+  <data name="McpChangeExecutable" xml:space="preserve">
+    <value>Ändra den körbara filen</value>
+  </data>
+  <data name="McpChangeHeaders" xml:space="preserve">
+    <value>Ändra HTTP-headers som använder lagrade inloggningsuppgifter</value>
+  </data>
+  <data name="McpChangeRefused" xml:space="preserve">
+    <value>Asura kunde inte göra den ändringen i MCP-servern. Försök igen.</value>
+  </data>
+  <data name="McpChangeTransport" xml:space="preserve">
+    <value>Ändra MCP-serverns transport</value>
+  </data>
+  <data name="McpChangeTrustImported" xml:space="preserve">
+    <value>Lita på den här importerade servern</value>
+  </data>
+  <data name="McpChangeWorkingDirectory" xml:space="preserve">
+    <value>Ändra arbetskatalogen</value>
+  </data>
+  <data name="McpCleanupUncertain" xml:space="preserve">
+    <value>Asura kunde inte bekräfta att serverns process avslutades. Starta om Asura innan du försöker igen.</value>
+  </data>
+  <data name="McpConfirmTrustBeforeSaving" xml:space="preserve">
+    <value>Bekräfta de betrodda MCP-transportdetaljerna innan du sparar den här profilen.</value>
+  </data>
+  <data name="McpConnectedLoadedTools" xml:space="preserve">
+    <value>Ansluten och dess verktyg har lästs in.</value>
+  </data>
+  <data name="McpCredentialAutomationName" xml:space="preserve">
+    <value>{binding} lagrad inloggningsuppgift: {metadata}; {state}</value>
+  </data>
+  <data name="McpCredentialAvailable" xml:space="preserve">
+    <value>Tillgänglig för den här MCP-serverprofilen</value>
+  </data>
+  <data name="McpCredentialIdWatermark" xml:space="preserve">
+    <value>ID för sparad inloggningsuppgift</value>
+  </data>
+  <data name="McpCredentialMetadataNotFound" xml:space="preserve">
+    <value>Metadata för inloggningsuppgift hittades inte</value>
+  </data>
+  <data name="McpCredentialMissing" xml:space="preserve">
+    <value>Inloggningsuppgift saknas</value>
+  </data>
+  <data name="McpCredentialNotFound" xml:space="preserve">
+    <value>Hittades inte</value>
+  </data>
+  <data name="McpCredentialWrongScope" xml:space="preserve">
+    <value>Fel omfattning · otillgänglig för den här MCP-serverprofilen</value>
+  </data>
+  <data name="McpDegraded" xml:space="preserve">
+    <value>Ett verktygsanrop misslyckades. Servern körs fortfarande.</value>
+  </data>
+  <data name="McpDiscoveryFailed" xml:space="preserve">
+    <value>Servern misslyckades när den startade eller läste in sina verktyg.</value>
+  </data>
+  <data name="McpEditTitle" xml:space="preserve">
+    <value>Redigera MCP-server</value>
+  </data>
+  <data name="McpEditorCancelName" xml:space="preserve">
+    <value>Avbryt ändringar av MCP-servern</value>
+  </data>
+  <data name="McpEditorErrorsName" xml:space="preserve">
+    <value>Valideringsfel för MCP-server</value>
+  </data>
+  <data name="McpEditorFooterHint" xml:space="preserve">
+    <value>Serverinställningar och sparade inloggningsuppgifter hanteras separat.</value>
+  </data>
+  <data name="McpEditorReviewAndSaveButton" xml:space="preserve">
+    <value>Granska och spara…</value>
+  </data>
+  <data name="McpEditorReviewAndSaveName" xml:space="preserve">
+    <value>Granska och spara MCP-server</value>
+  </data>
+  <data name="McpEmptyArgument" xml:space="preserve">
+    <value>(tomt argument)</value>
+  </data>
+  <data name="McpEnableCheckBox" xml:space="preserve">
+    <value>Aktivera den här servern</value>
+  </data>
+  <data name="McpEnabledToolsHeading" xml:space="preserve">
+    <value>Aktiverade verktyg</value>
+  </data>
+  <data name="McpEnabledToolsMatched" xml:space="preserve">
+    <value>{count, plural, =0 {Inga aktiverade verktyg matchade.} one {# aktiverat verktyg matchade.} other {# aktiverade verktyg matchade.}}</value>
+  </data>
+  <data name="McpEnabledToolsNote" xml:space="preserve">
+    <value>Agenten erbjuds endast de verktyg som anges här, exakt stavade och med matchande skiftläge.</value>
+  </data>
+  <data name="McpEndpointFieldName" xml:space="preserve">
+    <value>Slutpunkt för MCP Streamable HTTP</value>
+  </data>
+  <data name="McpEndpointHint" xml:space="preserve">
+    <value>Använd HTTPS. Okrypterad HTTP accepteras endast för localhost eller en exakt loopback-IP-adress.</value>
+  </data>
+  <data name="McpEndpointLabel" xml:space="preserve">
+    <value>Streamable HTTP-slutpunkt</value>
+  </data>
+  <data name="McpEndpointNotAbsolute" xml:space="preserve">
+    <value>Streamable HTTP-slutpunkten måste vara en absolut HTTPS-URI.</value>
+  </data>
+  <data name="McpEndpointNotHttps" xml:space="preserve">
+    <value>Streamable HTTP-slutpunkten måste använda HTTPS; okrypterad HTTP är endast tillåtet för en exakt loopback-värd.</value>
+  </data>
+  <data name="McpEndpointRequired" xml:space="preserve">
+    <value>Streamable HTTP-slutpunkt krävs.</value>
+  </data>
+  <data name="McpEnvironmentCredentialHelp" xml:space="preserve">
+    <value>Välj en sparad inloggningsuppgift. Ange inte det hemliga värdet.</value>
+  </data>
+  <data name="McpEnvironmentHeading" xml:space="preserve">
+    <value>Miljöbindningar</value>
+  </data>
+  <data name="McpEnvironmentLimit" xml:space="preserve">
+    <value>{maximum, plural, other {En MCP-server kan inte ha fler än # miljöbindningar. Ta bort en innan du lägger till en ny.}}</value>
+  </data>
+  <data name="McpEnvironmentNameField" xml:space="preserve">
+    <value>Variabelnamn för miljöbindning {position, number}</value>
+  </data>
+  <data name="McpEnvironmentNameRequired" xml:space="preserve">
+    <value>Miljövariabelns namn krävs.</value>
+  </data>
+  <data name="McpEnvironmentNote" xml:space="preserve">
+    <value>Välj ett miljövariabelnamn och den sparade inloggningsuppgift som ska användas.</value>
+  </data>
+  <data name="McpEnvironmentReferenceField" xml:space="preserve">
+    <value>Hemlighetsreferens för miljöbindning {position, number}</value>
+  </data>
+  <data name="McpEnvironmentReferenceRequired" xml:space="preserve">
+    <value>Hemlighetsreferens för miljö krävs.</value>
+  </data>
+  <data name="McpEnvironmentRemove" xml:space="preserve">
+    <value>Ta bort miljöbindning {position, number}</value>
+  </data>
+  <data name="McpEnvironmentVariableNamePlaceholder" xml:space="preserve">
+    <value>VARIABEL_NAMN</value>
+  </data>
+  <data name="McpExecutableFieldName" xml:space="preserve">
+    <value>Sökväg till körbar fil för MCP-server</value>
+  </data>
+  <data name="McpExecutableHint" xml:space="preserve">
+    <value>Ange en fullständigt kvalificerad sökväg till en körbar fil. Asura startar den direkt; det här fältet är inte ett skalkommando.</value>
+  </data>
+  <data name="McpExecutableLabel" xml:space="preserve">
+    <value>Körbar fil</value>
+  </data>
+  <data name="McpExecutableNotFullPath" xml:space="preserve">
+    <value>Den körbara filen måste vara en fullständigt kvalificerad lokal sökväg.</value>
+  </data>
+  <data name="McpExecutableRequired" xml:space="preserve">
+    <value>Körbar fil krävs.</value>
+  </data>
+  <data name="McpExecutableWatermark" xml:space="preserve">
+    <value>/absolut/sökväg/till/server</value>
+  </data>
+  <data name="McpHeaderCredentialHelp" xml:space="preserve">
+    <value>Välj en sparad inloggningsuppgift. Ange inte HTTP-huvudets värde.</value>
+  </data>
+  <data name="McpHeaderLimit" xml:space="preserve">
+    <value>{maximum, plural, other {En MCP-server kan inte ha fler än # HTTP-huvudbindningar. Ta bort en innan du lägger till en ny.}}</value>
+  </data>
+  <data name="McpHeaderNameField" xml:space="preserve">
+    <value>Namn för HTTP-huvudbindning {position, number}</value>
+  </data>
+  <data name="McpHeaderNameRequired" xml:space="preserve">
+    <value>Namn på HTTP-huvud krävs.</value>
+  </data>
+  <data name="McpHeaderReferenceField" xml:space="preserve">
+    <value>Hemlighetsreferens för HTTP-huvudbindning {position, number}</value>
+  </data>
+  <data name="McpHeaderReferenceRequired" xml:space="preserve">
+    <value>Hemlighetsreferens för HTTP-huvud krävs.</value>
+  </data>
+  <data name="McpHeaderRemove" xml:space="preserve">
+    <value>Ta bort HTTP-huvudbindning {position, number}</value>
+  </data>
+  <data name="McpHeadersHeading" xml:space="preserve">
+    <value>Hemliga HTTP-huvuden</value>
+  </data>
+  <data name="McpHeadersNote" xml:space="preserve">
+    <value>Välj ett namn på HTTP-huvud och den sparade inloggningsuppgift som ska användas.</value>
+  </data>
+  <data name="McpLaunchFailed" xml:space="preserve">
+    <value>Servern kunde inte starta. Kontrollera dess kommando och argument.</value>
+  </data>
+  <data name="McpLaunchPathInvalid" xml:space="preserve">
+    <value>Serverns kommando och arbetsmapp måste vara fullständiga sökvägar.</value>
+  </data>
+  <data name="McpLimitExceeded" xml:space="preserve">
+    <value>Servern överskred en gräns som Asura har angett för dess svar.</value>
+  </data>
+  <data name="McpMessageInvalid" xml:space="preserve">
+    <value>Servern skickade ett svar som Asura inte kunde läsa.</value>
+  </data>
+  <data name="McpMessageTooLarge" xml:space="preserve">
+    <value>Servern skickade ett svar som är större än vad Asura godtar.</value>
+  </data>
+  <data name="McpMoveArgumentDownTooltip" xml:space="preserve">
+    <value>Flytta ned argument</value>
+  </data>
+  <data name="McpMoveArgumentUpTooltip" xml:space="preserve">
+    <value>Flytta upp argument</value>
+  </data>
+  <data name="McpMoveRowDownName" xml:space="preserve">
+    <value>Flytta ned {row}</value>
+  </data>
+  <data name="McpMoveRowUpName" xml:space="preserve">
+    <value>Flytta upp {row}</value>
+  </data>
+  <data name="McpNameFieldName" xml:space="preserve">
+    <value>Namn på MCP-server</value>
+  </data>
+  <data name="McpNameRequired" xml:space="preserve">
+    <value>Servernamn krävs.</value>
+  </data>
+  <data name="McpNameWatermark" xml:space="preserve">
+    <value>Lokala verktyg</value>
+  </data>
+  <data name="McpNetworkKillSwitch" xml:space="preserve">
+    <value>Arbetsytans nätverksnödstopp blockerar servern.</value>
+  </data>
+  <data name="McpNewTitle" xml:space="preserve">
+    <value>Ny MCP-server</value>
+  </data>
+  <data name="McpProfileNotFound" xml:space="preserve">
+    <value>Den här servern har tagits bort.</value>
+  </data>
+  <data name="McpProfileRevisionMismatch" xml:space="preserve">
+    <value>Serverns inställningar ändrades under testet. Testa den igen.</value>
+  </data>
+  <data name="McpProgramFolder" xml:space="preserve">
+    <value>Programmets mapp</value>
+  </data>
+  <data name="McpProtocolUnsupported" xml:space="preserve">
+    <value>Servern använder en version av MCP som Asura inte stöder.</value>
+  </data>
+  <data name="McpRemoteError" xml:space="preserve">
+    <value>Servern rapporterade ett fel.</value>
+  </data>
+  <data name="McpRemoveArgumentTooltip" xml:space="preserve">
+    <value>Ta bort argument</value>
+  </data>
+  <data name="McpRemoveBindingTooltip" xml:space="preserve">
+    <value>Ta bort miljöbindning</value>
+  </data>
+  <data name="McpRemoveHeaderTooltip" xml:space="preserve">
+    <value>Ta bort HTTP-huvudbindning</value>
+  </data>
+  <data name="McpRemoveRowName" xml:space="preserve">
+    <value>Ta bort {row}</value>
+  </data>
+  <data name="McpRemoveToolTooltip" xml:space="preserve">
+    <value>Ta bort aktiverat verktyg</value>
+  </data>
+  <data name="McpRequestCanceled" xml:space="preserve">
+    <value>Begäran avbröts.</value>
+  </data>
+  <data name="McpRunningForAgentRun" xml:space="preserve">
+    <value>Körs för en agentkörning.</value>
+  </data>
+  <data name="McpSaveRefused" xml:space="preserve">
+    <value>Asura kan inte spara MCP-servern med dessa inställningar. Kontrollera varje värde och försök igen.</value>
+  </data>
+  <data name="McpSecretInvalid" xml:space="preserve">
+    <value>En inloggningsuppgift som servern använder är inte i ett format som kan skickas.</value>
+  </data>
+  <data name="McpSecretLimitExceeded" xml:space="preserve">
+    <value>Den här serverns inloggningsuppgifter är för stora för att skickas.</value>
+  </data>
+  <data name="McpSecretUnavailable" xml:space="preserve">
+    <value>En inloggningsuppgift som den här servern använder är inte tillgänglig.</value>
+  </data>
+  <data name="McpServerDisabled" xml:space="preserve">
+    <value>Den här servern är avstängd för agentkörningar.</value>
+  </data>
+  <data name="McpServerExited" xml:space="preserve">
+    <value>Servern avslutades oväntat.</value>
+  </data>
+  <data name="McpServerFailed" xml:space="preserve">
+    <value>Servern slutade fungera. Testa den igen.</value>
+  </data>
+  <data name="McpServerNoLongerExists" xml:space="preserve">
+    <value>Den MCP-servern finns inte längre.</value>
+  </data>
+  <data name="McpServerPickerTitle" xml:space="preserve">
+    <value>Välj MCP-server</value>
+  </data>
+  <data name="McpServerStillRunning" xml:space="preserve">
+    <value>Servern körs fortfarande.</value>
+  </data>
+  <data name="McpServerStopped" xml:space="preserve">
+    <value>Servern har stoppats.</value>
+  </data>
+  <data name="McpServerStoppedWithErrors" xml:space="preserve">
+    <value>Servern stoppades efter att ha skrivit till sin felutdata.</value>
+  </data>
+  <data name="McpStartingForAgentRun" xml:space="preserve">
+    <value>Startar servern för en agentkörning…</value>
+  </data>
+  <data name="McpStartingServer" xml:space="preserve">
+    <value>Startar servern…</value>
+  </data>
+  <data name="McpTestCanceled" xml:space="preserve">
+    <value>Testet avbröts.</value>
+  </data>
+  <data name="McpTestTimedOut" xml:space="preserve">
+    <value>Servern hann inte läsa in sina verktyg i tid.</value>
+  </data>
+  <data name="McpTestUnfinished" xml:space="preserve">
+    <value>Testet slutfördes inte. Försök igen.</value>
+  </data>
+  <data name="McpTestingConnection" xml:space="preserve">
+    <value>Testar anslutningen och läser in verktyg…</value>
+  </data>
+  <data name="McpToolCallFailed" xml:space="preserve">
+    <value>Ett verktygsanrop misslyckades.</value>
+  </data>
+  <data name="McpToolCapacityExceeded" xml:space="preserve">
+    <value>För många verktyg är aktiverade för en körning. Stäng av några.</value>
+  </data>
+  <data name="McpToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {Inga verktyg} one {# verktyg} other {# verktyg}}</value>
+  </data>
+  <data name="McpToolLimit" xml:space="preserve">
+    <value>{maximum, plural, other {En MCP-server kan inte ha fler än # aktiverade verktyg. Ta bort ett innan du lägger till ett nytt.}}</value>
+  </data>
+  <data name="McpToolNameField" xml:space="preserve">
+    <value>Namn på aktiverat MCP-verktyg {position, number}</value>
+  </data>
+  <data name="McpToolNamePlaceholder" xml:space="preserve">
+    <value>exakt.verktygs.namn</value>
+  </data>
+  <data name="McpToolNameRequired" xml:space="preserve">
+    <value>Namn på aktiverat verktyg krävs.</value>
+  </data>
+  <data name="McpToolOutcomeUnknown" xml:space="preserve">
+    <value>Asura kunde inte bekräfta om det senaste verktygsanropet slutfördes.</value>
+  </data>
+  <data name="McpToolRemove" xml:space="preserve">
+    <value>Ta bort aktiverat MCP-verktyg {position, number}</value>
+  </data>
+  <data name="McpToolsChanged" xml:space="preserve">
+    <value>Serverns verktyg har ändrats. Testa servern igen för att granska dem.</value>
+  </data>
+  <data name="McpToolsUnsupported" xml:space="preserve">
+    <value>Servern erbjuder inga verktyg.</value>
+  </data>
+  <data name="McpTransportClosed" xml:space="preserve">
+    <value>Anslutningen till servern bröts.</value>
+  </data>
+  <data name="McpTransportComboName" xml:space="preserve">
+    <value>Transport för MCP-server</value>
+  </data>
+  <data name="McpTransportHint" xml:space="preserve">
+    <value>Välj en direktstartad lokal process eller en fjärransluten Streamable HTTP-slutpunkt.</value>
+  </data>
+  <data name="McpTransportHttp" xml:space="preserve">
+    <value>Fjärrserver (Streamable HTTP)</value>
+  </data>
+  <data name="McpTransportHttpDetail" xml:space="preserve">
+    <value>Anslut till en HTTPS-slutpunkt; okrypterad trafik är begränsad till loopback.</value>
+  </data>
+  <data name="McpTransportLabel" xml:space="preserve">
+    <value>Transport</value>
+  </data>
+  <data name="McpTransportSecurityLocal" xml:space="preserve">
+    <value>Lokal process</value>
+  </data>
+  <data name="McpTransportSecurityPlaintext" xml:space="preserve">
+    <value>Okrypterad loopback · uttryckligen godkänd</value>
+  </data>
+  <data name="McpTransportSecurityTls" xml:space="preserve">
+    <value>HTTPS · TLS krävs</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>Lokal process (stdio)</value>
+  </data>
+  <data name="McpTransportStdioDetail" xml:space="preserve">
+    <value>Starta en fullständigt kvalificerad körbar fil direkt.</value>
+  </data>
+  <data name="McpTransportUnsupported" xml:space="preserve">
+    <value>Asura kan inte ansluta till den här typen av server.</value>
+  </data>
+  <data name="McpTrustAcknowledgeHelp" xml:space="preserve">
+    <value>Krävs innan du sparar dessa ändringar av MCP-servern</value>
+  </data>
+  <data name="McpTrustAcknowledgeName" xml:space="preserve">
+    <value>Jag har granskat den här MCP-servern, dess inloggningsuppgifter och aktiverade verktyg</value>
+  </data>
+  <data name="McpTrustAcknowledgeText" xml:space="preserve">
+    <value>Jag har granskat den här MCP-servern, dess inloggningsuppgifter och aktiverade verktyg.</value>
+  </data>
+  <data name="McpTrustBeforeTesting" xml:space="preserve">
+    <value>Lita på den här servern innan du testar den.</value>
+  </data>
+  <data name="McpTrustBeforeUsing" xml:space="preserve">
+    <value>Lita på den här servern innan du använder den.</value>
+  </data>
+  <data name="McpTrustCancelName" xml:space="preserve">
+    <value>Avbryt förtroendebekräftelse för MCP</value>
+  </data>
+  <data name="McpTrustChangesHeading" xml:space="preserve">
+    <value>Ändringar</value>
+  </data>
+  <data name="McpTrustCredentialReference" xml:space="preserve">
+    <value>Inloggningsuppgift · {reference}</value>
+  </data>
+  <data name="McpTrustCredentialValuesHidden" xml:space="preserve">
+    <value>Värden för inloggningsuppgifter visas aldrig.</value>
+  </data>
+  <data name="McpTrustDirectLaunch" xml:space="preserve">
+    <value>Direktstart</value>
+  </data>
+  <data name="McpTrustEndpointLabel" xml:space="preserve">
+    <value>Slutpunkt</value>
+  </data>
+  <data name="McpTrustEndpointName" xml:space="preserve">
+    <value>Betrodd MCP Streamable HTTP-slutpunkt</value>
+  </data>
+  <data name="McpTrustEnvironmentCredentials" xml:space="preserve">
+    <value>Inloggningsuppgifter för miljö</value>
+  </data>
+  <data name="McpTrustExecutableName" xml:space="preserve">
+    <value>Betrodd körbar MCP-fil</value>
+  </data>
+  <data name="McpTrustHeaderCredentials" xml:space="preserve">
+    <value>Inloggningsuppgifter för HTTP-huvud</value>
+  </data>
+  <data name="McpTrustHeaderValuesHidden" xml:space="preserve">
+    <value>Huvudvärden visas aldrig.</value>
+  </data>
+  <data name="McpTrustLocalFootnote" xml:space="preserve">
+    <value>Granska den körbara filen, argumenten och variabelnamnen innan du tillåter den.</value>
+  </data>
+  <data name="McpTrustLocalText" xml:space="preserve">
+    <value>Asura kommer att köra den här körbara filen och skicka vidare de valda miljövariablerna.</value>
+  </data>
+  <data name="McpTrustLocalTitle" xml:space="preserve">
+    <value>Kör en lokal server</value>
+  </data>
+  <data name="McpTrustNoArguments" xml:space="preserve">
+    <value>Inga argument</value>
+  </data>
+  <data name="McpTrustNoEnvironmentBindings" xml:space="preserve">
+    <value>Inga miljöbindningar</value>
+  </data>
+  <data name="McpTrustNoHeaders" xml:space="preserve">
+    <value>Inga hemliga HTTP-huvuden</value>
+  </data>
+  <data name="McpTrustNoToolsEnabled" xml:space="preserve">
+    <value>Inga verktyg aktiverade</value>
+  </data>
+  <data name="McpTrustRemoteEndpoint" xml:space="preserve">
+    <value>Fjärrslutpunkt</value>
+  </data>
+  <data name="McpTrustRemoteFootnote" xml:space="preserve">
+    <value>Granska adressen och huvudnamnen innan du tillåter den.</value>
+  </data>
+  <data name="McpTrustRemoteText" xml:space="preserve">
+    <value>Asura kommer att ansluta till den här adressen och skicka de valda HTTP-huvudena.</value>
+  </data>
+  <data name="McpTrustRemoteTitle" xml:space="preserve">
+    <value>Anslut till en fjärrserver</value>
+  </data>
+  <data name="McpTrustSaveButton" xml:space="preserve">
+    <value>Lita på och spara</value>
+  </data>
+  <data name="McpTrustSaveName" xml:space="preserve">
+    <value>Lita på och spara ändringar av MCP-servern</value>
+  </data>
+  <data name="McpTrustSubtitle" xml:space="preserve">
+    <value>Granska ändringarna av ”{server}” innan du sparar.</value>
+  </data>
+  <data name="McpTrustTitle" xml:space="preserve">
+    <value>Lita på dessa ändringar av MCP-servern?</value>
+  </data>
+  <data name="McpTrustTransportSecurityLabel" xml:space="preserve">
+    <value>Transportsäkerhet</value>
+  </data>
+  <data name="McpTrustTransportSecurityName" xml:space="preserve">
+    <value>Betrodd MCP-transportsäkerhet</value>
+  </data>
+  <data name="McpTrustWorkingDirectoryName" xml:space="preserve">
+    <value>Betrodd MCP-arbetskatalog</value>
+  </data>
+  <data name="McpWorkingDirectoryFieldName" xml:space="preserve">
+    <value>Arbetskatalog för MCP-server</value>
+  </data>
+  <data name="McpWorkingDirectoryLabel" xml:space="preserve">
+    <value>Arbetskatalog</value>
+  </data>
+  <data name="McpWorkingDirectoryNotFullPath" xml:space="preserve">
+    <value>Ange arbetskatalogen som en fullständig sökväg på den här datorn.</value>
+  </data>
+  <data name="McpWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Välj arbetskatalog</value>
+  </data>
+  <data name="McpWorkingDirectoryRequired" xml:space="preserve">
+    <value>Arbetskatalog krävs.</value>
+  </data>
+  <data name="McpWorkingDirectoryWatermark" xml:space="preserve">
+    <value>Valfri absolut sökväg</value>
+  </data>
+  <data name="McpWorkspaceRouteUnavailable" xml:space="preserve">
+    <value>Servern kunde inte nå arbetsytans miljö.</value>
+  </data>
+  <data name="MessageFiles" xml:space="preserve">
+    <value>Filer · {files}</value>
+  </data>
+  <data name="ModelFilterName" xml:space="preserve">
+    <value>Filtrera tillgängliga AI-modeller</value>
+  </data>
+  <data name="ModelFilterWatermark" xml:space="preserve">
+    <value>Filtrera modeller</value>
+  </data>
+  <data name="ModelListName" xml:space="preserve">
+    <value>Modeller</value>
+  </data>
+  <data name="ModelPickerButtonName" xml:space="preserve">
+    <value>Välj AI-leverantör och modell</value>
+  </data>
+  <data name="ModelRowCurrentName" xml:space="preserve">
+    <value>{model}, {provider}, aktuell modell</value>
+  </data>
+  <data name="ModelUnavailable" xml:space="preserve">
+    <value>Modellen är inte tillgänglig</value>
+  </data>
+  <data name="ModelsAvailable" xml:space="preserve">
+    <value>{count, plural, one {# modell är tillgänglig.} other {# modeller är tillgängliga.}}</value>
+  </data>
+  <data name="ModelsNoMatches" xml:space="preserve">
+    <value>Inga matchande modeller</value>
+  </data>
+  <data name="NewConversationButton" xml:space="preserve">
+    <value>Ny konversation</value>
+  </data>
+  <data name="NewConversationButtonName" xml:space="preserve">
+    <value>Starta en ny AI-konversation</value>
+  </data>
+  <data name="NewConversationWhileWorking" xml:space="preserve">
+    <value>Det går inte att starta en ny konversation medan agenten arbetar. Stoppa den först.</value>
+  </data>
+  <data name="NoModel" xml:space="preserve">
+    <value>Ingen modell</value>
+  </data>
+  <data name="NoPanelSelected" xml:space="preserve">
+    <value>Ingen panel vald</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Inte rapporterad</value>
+  </data>
+  <data name="OpenConversationFailed" xml:space="preserve">
+    <value>Asura kunde inte öppna den sparade konversationen. Försök igen.</value>
+  </data>
+  <data name="OpenConversationName" xml:space="preserve">
+    <value>Öppna konversation {title}</value>
+  </data>
+  <data name="OpenImagePreviewName" xml:space="preserve">
+    <value>Öppna förhandsgranskning av bild {name}</value>
+  </data>
+  <data name="PastedImageTooBig" xml:space="preserve">
+    <value>Den inklistrade bilden överskrider 4 MiB. Ändra storlek på den eller bifoga den som en fil.</value>
+  </data>
+  <data name="PastedImageTooLarge" xml:space="preserve">
+    <value>Den inklistrade bilden är för stor. Ändra storlek på den innan du klistrar in igen.</value>
+  </data>
+  <data name="PendingCapabilityNotice" xml:space="preserve">
+    <value>Funktioner verifieras mot det valda panelomfånget när du skickar.</value>
+  </data>
+  <data name="PendingImagesCount" xml:space="preserve">
+    <value>{count, plural, other {# bifogade bilder}}</value>
+  </data>
+  <data name="PermissionAsk" xml:space="preserve">
+    <value>Fråga</value>
+  </data>
+  <data name="PermissionAuto" xml:space="preserve">
+    <value>Automatisk</value>
+  </data>
+  <data name="PermissionOff" xml:space="preserve">
+    <value>Av</value>
+  </data>
+  <data name="PersistenceConversationNotSaved" xml:space="preserve">
+    <value>Konversationen sparades inte</value>
+  </data>
+  <data name="PersistenceHiddenNotSaved" xml:space="preserve">
+    <value>Dolt innehåll sparades inte</value>
+  </data>
+  <data name="PinAgentPanelName" xml:space="preserve">
+    <value>Fäst eller lossa AI-agentpanelen</value>
+  </data>
+  <data name="PlaceAnotherWindow" xml:space="preserve">
+    <value>Ett annat fönster</value>
+  </data>
+  <data name="PlacePanel" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="PlacePanels" xml:space="preserve">
+    <value>Paneler</value>
+  </data>
+  <data name="PlaceTab" xml:space="preserve">
+    <value>Flik</value>
+  </data>
+  <data name="PlaceThisWindow" xml:space="preserve">
+    <value>Det här fönstret</value>
+  </data>
+  <data name="PlaceUntitledPanel" xml:space="preserve">
+    <value>Namnlös panel</value>
+  </data>
+  <data name="PlaceWindow" xml:space="preserve">
+    <value>Fönster</value>
+  </data>
+  <data name="PolicyAppDefault" xml:space="preserve">
+    <value>Appstandard: {permission}</value>
+  </data>
+  <data name="PolicyComparisonName" xml:space="preserve">
+    <value>{capability} · baslinje {baseline} · körning {run} · gällande {effective}</value>
+  </data>
+  <data name="PolicyComparisonSummary" xml:space="preserve">
+    <value>Baslinje → körning → gällande · generation {generation}</value>
+  </data>
+  <data name="PolicyModeFullAccess" xml:space="preserve">
+    <value>Full åtkomst</value>
+  </data>
+  <data name="PolicyPermissionsDiffer" xml:space="preserve">
+    <value>{count, plural, =0 {Alla behörigheter matchar appstandarden.} one {# behörighet skiljer sig från appstandarden, markerad med en punkt.} other {# behörigheter skiljer sig från appstandarden, markerade med en punkt.}}</value>
+  </data>
+  <data name="PolicyProviderDisabled" xml:space="preserve">
+    <value>Inaktiverad · {name}</value>
+  </data>
+  <data name="PolicyProviderUnavailable" xml:space="preserve">
+    <value>Inte tillgänglig · {id}</value>
+  </data>
+  <data name="PolicyTransitionUpdated" xml:space="preserve">
+    <value>Behörigheter ändrade</value>
+  </data>
+  <data name="PolicyTransitionYoloDisabled" xml:space="preserve">
+    <value>Full åtkomst avstängd</value>
+  </data>
+  <data name="PolicyTransitionYoloEnabled" xml:space="preserve">
+    <value>Full åtkomst påslagen</value>
+  </data>
+  <data name="PolicyTransitionYoloExpired" xml:space="preserve">
+    <value>Full åtkomst upphörde</value>
+  </data>
+  <data name="PresenceBackground" xml:space="preserve">
+    <value>Bakgrund</value>
+  </data>
+  <data name="PresenceFocused" xml:space="preserve">
+    <value>Fokuserad</value>
+  </data>
+  <data name="PresenceVisible" xml:space="preserve">
+    <value>Synlig</value>
+  </data>
+  <data name="ProcessAvailableNotice" xml:space="preserve">
+    <value>Lokal processinformation är tillgänglig.</value>
+  </data>
+  <data name="ProcessDisabledNotice" xml:space="preserve">
+    <value>Processverktyg är inaktiverade i den här arbetsytan.</value>
+  </data>
+  <data name="ProgressNameInProgress" xml:space="preserve">
+    <value>AI-agentförlopp · {message} · pågår</value>
+  </data>
+  <data name="ProgressNamePercent" xml:space="preserve">
+    <value>AI-agentförlopp · {message} · {percent}</value>
+  </data>
+  <data name="PromptBoxName" xml:space="preserve">
+    <value>Prompt för AI-agent</value>
+  </data>
+  <data name="PromptPlaceholder" xml:space="preserve">
+    <value>Fråga Asura…</value>
+  </data>
+  <data name="PromptPlaceholderFailed" xml:space="preserve">
+    <value>Rensa den misslyckade körningen för att skriva ett nytt meddelande</value>
+  </data>
+  <data name="ProviderAccessDenied" xml:space="preserve">
+    <value>AI-leverantören nekade åtkomst till den här åtgärden.</value>
+  </data>
+  <data name="ProviderAddApiKeyBelow" xml:space="preserve">
+    <value>Lägg till en API-nyckel nedan</value>
+  </data>
+  <data name="ProviderAddNewApiKeyBelow" xml:space="preserve">
+    <value>Lägg till en ny API-nyckel nedan</value>
+  </data>
+  <data name="ProviderApiKeyWatermark" xml:space="preserve">
+    <value>Klistra in en API-nyckel</value>
+  </data>
+  <data name="ProviderAuthApiKey" xml:space="preserve">
+    <value>API-nyckel</value>
+  </data>
+  <data name="ProviderAuthApiKeyDetail" xml:space="preserve">
+    <value>Använd en API-nyckel som är lagrad i {store}.</value>
+  </data>
+  <data name="ProviderAuthAws" xml:space="preserve">
+    <value>AWS-autentiseringskedja</value>
+  </data>
+  <data name="ProviderAuthAwsDetail" xml:space="preserve">
+    <value>Endast typad konfiguration; Bedrock-begäranden nekas automatiskt tills SigV4 blir tillgängligt.</value>
+  </data>
+  <data name="ProviderAuthBrowser" xml:space="preserve">
+    <value>OAuth i webbläsare</value>
+  </data>
+  <data name="ProviderAuthBrowserDetail" xml:space="preserve">
+    <value>Logga in via din webbläsare. Asura sparar sessionen i {store}.</value>
+  </data>
+  <data name="ProviderAuthDevice" xml:space="preserve">
+    <value>Enhetsauktorisering</value>
+  </data>
+  <data name="ProviderAuthDeviceDetail" xml:space="preserve">
+    <value>Ange en kort kod i leverantörens webbläsarflöde.</value>
+  </data>
+  <data name="ProviderAuthNone" xml:space="preserve">
+    <value>Ingen autentisering</value>
+  </data>
+  <data name="ProviderAuthNoneDetail" xml:space="preserve">
+    <value>Endast tillåtet för exakta loopback-slutpunkter.</value>
+  </data>
+  <data name="ProviderAuthenticationCanceled" xml:space="preserve">
+    <value>Autentiseringen avbröts.</value>
+  </data>
+  <data name="ProviderAuthenticationDenied" xml:space="preserve">
+    <value>Autentiseringen nekades.</value>
+  </data>
+  <data name="ProviderAuthenticationFailed" xml:space="preserve">
+    <value>Autentiseringen misslyckades.</value>
+  </data>
+  <data name="ProviderAuthenticationFlowUnsupported" xml:space="preserve">
+    <value>Den här leverantören stöder inte det valda autentiseringsflödet.</value>
+  </data>
+  <data name="ProviderAuthenticationLabel" xml:space="preserve">
+    <value>Autentisering</value>
+  </data>
+  <data name="ProviderAuthenticationPrompt" xml:space="preserve">
+    <value>Välj hur Asura autentiserar den här leverantören.</value>
+  </data>
+  <data name="ProviderAvailable" xml:space="preserve">
+    <value>Den här leverantören är tillgänglig.</value>
+  </data>
+  <data name="ProviderCategoryDirect" xml:space="preserve">
+    <value>Direkt</value>
+  </data>
+  <data name="ProviderCategoryGateway" xml:space="preserve">
+    <value>Gateway</value>
+  </data>
+  <data name="ProviderCategoryLocal" xml:space="preserve">
+    <value>Lokal</value>
+  </data>
+  <data name="ProviderChatAlreadyRunning" xml:space="preserve">
+    <value>Den inbyggda agenten bearbetar redan ett svar.</value>
+  </data>
+  <data name="ProviderChatBusy" xml:space="preserve">
+    <value>Vänta på det aktuella svaret eller avbryt det.</value>
+  </data>
+  <data name="ProviderChatCanceledStatus" xml:space="preserve">
+    <value>Svaret avbröts.</value>
+  </data>
+  <data name="ProviderChatCancelingStatus" xml:space="preserve">
+    <value>Avbryter svar…</value>
+  </data>
+  <data name="ProviderChatChooseProvider" xml:space="preserve">
+    <value>Välj en leverantör för att starta en ren chattsession.</value>
+  </data>
+  <data name="ProviderChatClearBeforeSwitching" xml:space="preserve">
+    <value>Rensa den aktuella chatten innan du byter leverantör.</value>
+  </data>
+  <data name="ProviderChatInvalidStream" xml:space="preserve">
+    <value>Leverantören returnerade ett ogiltigt strömmande svar.</value>
+  </data>
+  <data name="ProviderChatLimitExceeded" xml:space="preserve">
+    <value>Svaret överskred säkerhetsgränserna för den inbyggda agenten.</value>
+  </data>
+  <data name="ProviderChatNotCompleted" xml:space="preserve">
+    <value>Det gick inte att slutföra det inbyggda chattsvaret.</value>
+  </data>
+  <data name="ProviderChatPromptTooLarge" xml:space="preserve">
+    <value>Prompten överskrider gränsen för chattinmatning.</value>
+  </data>
+  <data name="ProviderChatReady" xml:space="preserve">
+    <value>Redo · {name}</value>
+  </data>
+  <data name="ProviderChatRequestFailed" xml:space="preserve">
+    <value>Begäran till leverantören misslyckades. Kontrollera dess slutpunkt och inloggningsuppgift.</value>
+  </data>
+  <data name="ProviderChatResponseCanceled" xml:space="preserve">
+    <value>Chattsvaret avbröts.</value>
+  </data>
+  <data name="ProviderChatResponseCompleted" xml:space="preserve">
+    <value>Svaret slutfördes.</value>
+  </data>
+  <data name="ProviderChatWaiting" xml:space="preserve">
+    <value>Väntar på {name}…</value>
+  </data>
+  <data name="ProviderChooseAuthentication" xml:space="preserve">
+    <value>Välj en autentiseringsmetod.</value>
+  </data>
+  <data name="ProviderCodexVersionUnavailable" xml:space="preserve">
+    <value>Det gick inte att läsa den installerade Codex-versionen. Installera Codex, lägg till det i PATH och försök igen.</value>
+  </data>
+  <data name="ProviderComboName" xml:space="preserve">
+    <value>AI-leverantör</value>
+  </data>
+  <data name="ProviderComingSoon" xml:space="preserve">
+    <value>{category} · Kommer snart</value>
+  </data>
+  <data name="ProviderCompleteInBrowser" xml:space="preserve">
+    <value>Slutför autentiseringen i webbläsaren.</value>
+  </data>
+  <data name="ProviderConfigurationInvalid" xml:space="preserve">
+    <value>AI-leverantörens konfiguration är ogiltig.</value>
+  </data>
+  <data name="ProviderConfigurationValid" xml:space="preserve">
+    <value>Konfigurationen är giltig</value>
+  </data>
+  <data name="ProviderConnectBeforeSaving" xml:space="preserve">
+    <value>Anslut den här leverantören innan du sparar dess OAuth-autentiseringsmetod.</value>
+  </data>
+  <data name="ProviderConnectInBrowser" xml:space="preserve">
+    <value>Anslut i webbläsare</value>
+  </data>
+  <data name="ProviderConnectWithDeviceCode" xml:space="preserve">
+    <value>Anslut med enhetskod</value>
+  </data>
+  <data name="ProviderConnected" xml:space="preserve">
+    <value>Leverantör ansluten</value>
+  </data>
+  <data name="ProviderConnectedModels" xml:space="preserve">
+    <value>Ansluten till {name}. {count, plural, one {# modell är tillgänglig.} other {# modeller är tillgängliga.}}</value>
+  </data>
+  <data name="ProviderConnectionDropped" xml:space="preserve">
+    <value>Anslutningen till AI-leverantören bröts innan svaret blev klart. Skicka meddelandet igen.</value>
+  </data>
+  <data name="ProviderCredentialLabel" xml:space="preserve">
+    <value>Inloggningsuppgift</value>
+  </data>
+  <data name="ProviderCredentialMissing" xml:space="preserve">
+    <value>Saknas · {reference}</value>
+  </data>
+  <data name="ProviderCredentialMissingStatus" xml:space="preserve">
+    <value>Inloggningsuppgift saknas</value>
+  </data>
+  <data name="ProviderCredentialRejected" xml:space="preserve">
+    <value>AI-leverantören avvisade sin inloggningsuppgift.</value>
+  </data>
+  <data name="ProviderCredentialUnavailable" xml:space="preserve">
+    <value>AI-leverantörens inloggningsuppgift är inte tillgänglig.</value>
+  </data>
+  <data name="ProviderDefaultModelLabel" xml:space="preserve">
+    <value>Standardmodell</value>
+  </data>
+  <data name="ProviderDefaultModelNotReturned" xml:space="preserve">
+    <value>Slutpunkten kan nås, men den returnerade inte den konfigurerade standardmodellen.</value>
+  </data>
+  <data name="ProviderDefaultModelRequired" xml:space="preserve">
+    <value>Standardmodell krävs.</value>
+  </data>
+  <data name="ProviderDefaultModelWatermark" xml:space="preserve">
+    <value>Kör Testa för att identifiera modeller, eller ange ett modell-ID</value>
+  </data>
+  <data name="ProviderDeviceCodeExpired" xml:space="preserve">
+    <value>Enhetskoden har upphört att gälla.</value>
+  </data>
+  <data name="ProviderDeviceCodeLabel" xml:space="preserve">
+    <value>Enhetskod</value>
+  </data>
+  <data name="ProviderDisabledDetail" xml:space="preserve">
+    <value>Den här leverantören är inaktiverad.</value>
+  </data>
+  <data name="ProviderDisplayOrderLabel" xml:space="preserve">
+    <value>Visningsordning</value>
+  </data>
+  <data name="ProviderEditTitle" xml:space="preserve">
+    <value>Redigera AI-leverantör</value>
+  </data>
+  <data name="ProviderEditorFooterHint" xml:space="preserve">
+    <value>Tester läser in leverantörens modellista.</value>
+  </data>
+  <data name="ProviderEnableCheckBox" xml:space="preserve">
+    <value>Aktivera den här leverantören för framtida agentval</value>
+  </data>
+  <data name="ProviderEndedWithoutReason" xml:space="preserve">
+    <value>AI-leverantören avslutade svaret med ett fel utan att ange någon orsak. Skicka meddelandet igen.</value>
+  </data>
+  <data name="ProviderEndpointInvalid" xml:space="preserve">
+    <value>Slutpunkten måste vara en absolut HTTP(S)-URI.</value>
+  </data>
+  <data name="ProviderEndpointLabel" xml:space="preserve">
+    <value>API-basslutpunkt</value>
+  </data>
+  <data name="ProviderEndpointPolicy" xml:space="preserve">
+    <value>HTTPS krävs förutom för en exakt loopback-slutpunkt. Omdirigeringar, inbäddade inloggningsuppgifter, frågesträngar och fragment avvisas.</value>
+  </data>
+  <data name="ProviderEndpointPolicyOAuth" xml:space="preserve">
+    <value>Mål för OAuth-begäranden är låsta till leverantörens officiella slutpunkt.</value>
+  </data>
+  <data name="ProviderEndpointRequired" xml:space="preserve">
+    <value>Slutpunkt krävs.</value>
+  </data>
+  <data name="ProviderEnterApiKeyFirst" xml:space="preserve">
+    <value>Ange en API-nyckel innan du lagrar den.</value>
+  </data>
+  <data name="ProviderEnterDeviceCode" xml:space="preserve">
+    <value>Ange enhetskoden i webbläsaren och återvänd sedan hit.</value>
+  </data>
+  <data name="ProviderFieldLabel" xml:space="preserve">
+    <value>Leverantör</value>
+  </data>
+  <data name="ProviderInteractiveUnavailableBuild" xml:space="preserve">
+    <value>Interaktiv autentisering är inte tillgänglig i den här versionen.</value>
+  </data>
+  <data name="ProviderInvalidResponse" xml:space="preserve">
+    <value>AI-leverantören returnerade ett ogiltigt svar eller ett svar som inte stöds.</value>
+  </data>
+  <data name="ProviderKeyStored" xml:space="preserve">
+    <value>API-nyckeln har lagrats i {store} och valts för den här leverantören.</value>
+  </data>
+  <data name="ProviderLastModelsLabel" xml:space="preserve">
+    <value>Senast identifierade modeller</value>
+  </data>
+  <data name="ProviderLimitReached" xml:space="preserve">
+    <value>Asura kan inte lägga till fler AI-leverantörer. Ta bort en som du inte använder och lägg sedan till den nya.</value>
+  </data>
+  <data name="ProviderLoadingModels" xml:space="preserve">
+    <value>Läser in leverantörens modellista…</value>
+  </data>
+  <data name="ProviderMalformedResponse" xml:space="preserve">
+    <value>AI-leverantören returnerade ett svar som Asura inte kunde läsa ({site}).</value>
+  </data>
+  <data name="ProviderMissingCredential" xml:space="preserve">
+    <value>Inloggningsuppgift saknas</value>
+  </data>
+  <data name="ProviderModelUnavailable" xml:space="preserve">
+    <value>Den konfigurerade AI-modellen är inte tillgänglig.</value>
+  </data>
+  <data name="ProviderModelsNotLoaded" xml:space="preserve">
+    <value>Det gick inte att läsa in modeller från den här leverantören.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>Leverantörsnamn krävs.</value>
+  </data>
+  <data name="ProviderNameWatermark" xml:space="preserve">
+    <value>Produktion OpenAI</value>
+  </data>
+  <data name="ProviderNewApiKeyLabel" xml:space="preserve">
+    <value>Ny API-nyckel</value>
+  </data>
+  <data name="ProviderNewApiKeyName" xml:space="preserve">
+    <value>Ny API-nyckel för leverantör</value>
+  </data>
+  <data name="ProviderNewTitle" xml:space="preserve">
+    <value>Ny AI-leverantör</value>
+  </data>
+  <data name="ProviderNoAuthenticationNotAllowed" xml:space="preserve">
+    <value>Endast en OpenAI-kompatibel leverantör som körs på den här datorn kan fungera utan autentisering. Välj en autentiseringsmetod.</value>
+  </data>
+  <data name="ProviderNoImageInput" xml:space="preserve">
+    <value>Den valda AI-leverantören stöder inte bildinmatning.</value>
+  </data>
+  <data name="ProviderNoLongerExists" xml:space="preserve">
+    <value>Den AI-leverantören finns inte längre.</value>
+  </data>
+  <data name="ProviderNotSupported" xml:space="preserve">
+    <value>Asura stöder inte den här AI-leverantören ännu, så du kan inte spara eller testa den.</value>
+  </data>
+  <data name="ProviderOAuthExchangeRejected" xml:space="preserve">
+    <value>OpenAI avvisade OAuth-tokenutbytet. Starta autentiseringen igen.</value>
+  </data>
+  <data name="ProviderOAuthExchangeUnavailable" xml:space="preserve">
+    <value>OpenAI:s OAuth-tokenutbyte är tillfälligt otillgängligt.</value>
+  </data>
+  <data name="ProviderOAuthInvalidExpiry" xml:space="preserve">
+    <value>OpenAI:s OAuth-svar innehöll en ogiltig giltighetstid för token.</value>
+  </data>
+  <data name="ProviderOAuthInvalidResponse" xml:space="preserve">
+    <value>OpenAI returnerade ett ogiltigt OAuth-tokensvar.</value>
+  </data>
+  <data name="ProviderOAuthMissingAccessToken" xml:space="preserve">
+    <value>OpenAI:s OAuth-svar innehöll inte någon giltig åtkomsttoken.</value>
+  </data>
+  <data name="ProviderOAuthMissingRefreshToken" xml:space="preserve">
+    <value>OpenAI:s OAuth-svar innehöll inte någon uppdateringstoken.</value>
+  </data>
+  <data name="ProviderOAuthPageComplete" xml:space="preserve">
+    <value>Autentisering slutförd. Återvänd till Asura.</value>
+  </data>
+  <data name="ProviderOAuthPageFailed" xml:space="preserve">
+    <value>{reason} Återvänd till Asura.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingAccessToken" xml:space="preserve">
+    <value>OpenAI:s OAuth-svar innehöll inte någon giltig åtkomsttoken.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingRefreshToken" xml:space="preserve">
+    <value>OpenAI:s OAuth-svar innehöll inte någon uppdateringstoken.</value>
+  </data>
+  <data name="ProviderOAuthSessionStored" xml:space="preserve">
+    <value>OAuth-sessionen är lagrad i {store}.</value>
+  </data>
+  <data name="ProviderOAuthStoreFailed" xml:space="preserve">
+    <value>Asura kunde inte lagra OAuth-sessionen i {store}. Kontrollera att den är upplåst och försök igen.</value>
+  </data>
+  <data name="ProviderProfileDisabledNotSelected" xml:space="preserve">
+    <value>Den här AI-leverantörsprofilen är inaktiverad och kommer inte att väljas.</value>
+  </data>
+  <data name="ProviderProtocolNotImplemented" xml:space="preserve">
+    <value>Det här AI-leverantörsprotokollet är inte implementerat och kommer inte att väljas.</value>
+  </data>
+  <data name="ProviderQuotaExceeded" xml:space="preserve">
+    <value>AI-leverantörskontot har ingen tillgänglig kvot.</value>
+  </data>
+  <data name="ProviderRateLimited" xml:space="preserve">
+    <value>AI-leverantören begränsade tillfälligt antalet begäranden.</value>
+  </data>
+  <data name="ProviderReadyDetail" xml:space="preserve">
+    <value>Redo.</value>
+  </data>
+  <data name="ProviderReadyToAuthenticate" xml:space="preserve">
+    <value>Redo att starta interaktiv autentisering.</value>
+  </data>
+  <data name="ProviderRejectedWithCode" xml:space="preserve">
+    <value>AI-leverantören avvisade begäran ({code}).</value>
+  </data>
+  <data name="ProviderRequestCanceled" xml:space="preserve">
+    <value>Begäran till AI-leverantören avbröts.</value>
+  </data>
+  <data name="ProviderRequestRejected" xml:space="preserve">
+    <value>AI-leverantören avvisade begäran.</value>
+  </data>
+  <data name="ProviderRequestTimedOut" xml:space="preserve">
+    <value>Begäran till AI-leverantören överskred tidsgränsen.</value>
+  </data>
+  <data name="ProviderRequestTooLarge" xml:space="preserve">
+    <value>Konversationen och bilagorna är för stora för att skickas. Starta en ny chatt eller använd mindre bilagor.</value>
+  </data>
+  <data name="ProviderResponseTooLarge" xml:space="preserve">
+    <value>Svaret från AI-leverantören överskred sin säkerhetsgräns.</value>
+  </data>
+  <data name="ProviderSaveButton" xml:space="preserve">
+    <value>Spara leverantör</value>
+  </data>
+  <data name="ProviderSaveRefused" xml:space="preserve">
+    <value>Asura kan inte spara leverantören med dessa inställningar. Kontrollera varje värde och försök igen.</value>
+  </data>
+  <data name="ProviderSecretKindApiKey" xml:space="preserve">
+    <value>API-nyckel</value>
+  </data>
+  <data name="ProviderSelectedProfileUnavailable" xml:space="preserve">
+    <value>Den valda AI-leverantörsprofilen är inte tillgänglig.</value>
+  </data>
+  <data name="ProviderSignInPageFailed" xml:space="preserve">
+    <value>Det gick inte att öppna inloggningssidan. Försök igen.</value>
+  </data>
+  <data name="ProviderSignInSessionStored" xml:space="preserve">
+    <value>Ansluten. Inloggningssessionen är lagrad i {store}.</value>
+  </data>
+  <data name="ProviderSignInStartFailed" xml:space="preserve">
+    <value>Asura kunde inte påbörja inloggningen. Försök igen.</value>
+  </data>
+  <data name="ProviderStartingAuthentication" xml:space="preserve">
+    <value>Startar autentisering…</value>
+  </data>
+  <data name="ProviderStoreApiKeyButton" xml:space="preserve">
+    <value>Lagra API-nyckel</value>
+  </data>
+  <data name="ProviderStoreApiKeyName" xml:space="preserve">
+    <value>Lagra API-nyckeln i {store}</value>
+  </data>
+  <data name="ProviderStoreApiKeyNote" xml:space="preserve">
+    <value>Lagra, Testa eller Spara skriver den angivna nyckeln till {store} och väljer den här. En lagrad nyckel finns kvar i {store} om du avbryter; befintliga nycklar skrivs inte över.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeSaving" xml:space="preserve">
+    <value>Lagra den angivna API-nyckeln innan du sparar leverantören.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeTesting" xml:space="preserve">
+    <value>Lagra API-nyckeln i {store} innan du testar.</value>
+  </data>
+  <data name="ProviderStoreKeyCanceled" xml:space="preserve">
+    <value>Lagringen av API-nyckeln avbröts.</value>
+  </data>
+  <data name="ProviderStoreKeyFailed" xml:space="preserve">
+    <value>Asura kunde inte lagra API-nyckeln. Ange ett leverantörsnamn och en nyckel och försök igen.</value>
+  </data>
+  <data name="ProviderStoreKeyFailedLocked" xml:space="preserve">
+    <value>Asura kunde inte lagra API-nyckeln. Kontrollera att {store} är upplåst och försök igen.</value>
+  </data>
+  <data name="ProviderTestButton" xml:space="preserve">
+    <value>Testa</value>
+  </data>
+  <data name="ProviderTestCanceledDetail" xml:space="preserve">
+    <value>Leverantörstestet avbröts.</value>
+  </data>
+  <data name="ProviderTestCanceledStatus" xml:space="preserve">
+    <value>Test avbrutet</value>
+  </data>
+  <data name="ProviderTestCannotStart" xml:space="preserve">
+    <value>Asura kan inte testa leverantören med dessa inställningar. Kontrollera slutpunkt och autentisering och testa sedan igen.</value>
+  </data>
+  <data name="ProviderTestDetailInitial" xml:space="preserve">
+    <value>Tester använder den sparade inloggningsuppgiften för att läsa in leverantörens modellista.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Test misslyckades</value>
+  </data>
+  <data name="ProviderTestUnfinished" xml:space="preserve">
+    <value>Asura kunde inte slutföra testet av AI-leverantören. Försök igen.</value>
+  </data>
+  <data name="ProviderTesting" xml:space="preserve">
+    <value>Testar leverantör</value>
+  </data>
+  <data name="ProviderUnavailable" xml:space="preserve">
+    <value>AI-leverantören är inte tillgänglig.</value>
+  </data>
+  <data name="ProviderUnavailableName" xml:space="preserve">
+    <value>Leverantör inte tillgänglig</value>
+  </data>
+  <data name="ProviderUnavailableSend" xml:space="preserve">
+    <value>AI-leverantören är inte tillgänglig. Välj en aktiverad leverantör i modellväljaren och skicka sedan igen.</value>
+  </data>
+  <data name="ProviderUnavailableStatus" xml:space="preserve">
+    <value>Leverantör inte tillgänglig</value>
+  </data>
+  <data name="ProviderUnavailableWithCode" xml:space="preserve">
+    <value>AI-leverantören är inte tillgänglig ({code}). Skicka meddelandet igen.</value>
+  </data>
+  <data name="ProviderUnreachable" xml:space="preserve">
+    <value>Asura kunde inte nå AI-leverantören. Kontrollera nätverksanslutningen och skicka sedan igen.</value>
+  </data>
+  <data name="ProviderUnsupportedResponsePart" xml:space="preserve">
+    <value>{kind, select, output {AI-leverantören skickade en typ av utdata som Asura inte kan läsa ännu (”{identifier}”). Uppdatera Asura eller välj en annan modell.} stop {AI-leverantören skickade en orsak till tidigt stopp som Asura inte kan läsa ännu (”{identifier}”). Uppdatera Asura eller välj en annan modell.} other {AI-leverantören skickade ett svar som Asura inte kan läsa ännu (”{identifier}”). Uppdatera Asura eller välj en annan modell.}}</value>
+  </data>
+  <data name="ProviderUsesProtocol" xml:space="preserve">
+    <value>Använder {protocol}.</value>
+  </data>
+  <data name="ProvidersUnavailable" xml:space="preserve">
+    <value>AI-leverantörer är inte tillgängliga i den här versionen av Asura.</value>
+  </data>
+  <data name="ProvisionalThought" xml:space="preserve">
+    <value>Tänkte</value>
+  </data>
+  <data name="QuestionAnswerBoxName" xml:space="preserve">
+    <value>Svara på AI-agentens fråga</value>
+  </data>
+  <data name="QuestionAnswerInvalid" xml:space="preserve">
+    <value>Ange ett utskrivbart enradigt svar utan lösenord, token, privata nycklar eller andra inloggningsuppgifter.</value>
+  </data>
+  <data name="QuestionAnswerLabel" xml:space="preserve">
+    <value>Ditt svar</value>
+  </data>
+  <data name="QuestionCardHeading" xml:space="preserve">
+    <value>Indata krävs</value>
+  </data>
+  <data name="QuestionCardName" xml:space="preserve">
+    <value>AI-agentfråga · {question} · upphör {time}</value>
+  </data>
+  <data name="QuestionExpires" xml:space="preserve">
+    <value>Upphör · {time}</value>
+  </data>
+  <data name="QuestionLabel" xml:space="preserve">
+    <value>Fråga</value>
+  </data>
+  <data name="QuestionSendButton" xml:space="preserve">
+    <value>Skicka svar</value>
+  </data>
+  <data name="QuestionSendName" xml:space="preserve">
+    <value>Skicka svar till AI-agenten</value>
+  </data>
+  <data name="QuestionSkipButton" xml:space="preserve">
+    <value>Hoppa över</value>
+  </data>
+  <data name="QuestionSkipHelp" xml:space="preserve">
+    <value>Fortsätt utan att svara</value>
+  </data>
+  <data name="QuestionSkipName" xml:space="preserve">
+    <value>Hoppa över AI-agentens fråga</value>
+  </data>
+  <data name="QueueBlockedBySecrets" xml:space="preserve">
+    <value>Lås meddelandehemligheter och stäng av Skicka råa hemligheter för att köa, eller vänta tills agenten är klar innan du skickar.</value>
+  </data>
+  <data name="QueueMessageButton" xml:space="preserve">
+    <value>Lägg meddelande i kö</value>
+  </data>
+  <data name="QueueMessageName" xml:space="preserve">
+    <value>Lägg ett meddelande i kö för AI-agenten</value>
+  </data>
+  <data name="QueuedFollowUps" xml:space="preserve">
+    <value>{count, plural, one {# uppföljning i kö} other {# uppföljningar i kö}}</value>
+  </data>
+  <data name="QueuedMessageDeleteName" xml:space="preserve">
+    <value>Ta bort köat agentmeddelande</value>
+  </data>
+  <data name="QueuedMessageDeleteTooltip" xml:space="preserve">
+    <value>Ta bort köat meddelande</value>
+  </data>
+  <data name="QueuedMessageDragName" xml:space="preserve">
+    <value>Dra köat agentmeddelande för att ändra ordning</value>
+  </data>
+  <data name="QueuedMessageDragTooltip" xml:space="preserve">
+    <value>Dra för att ändra ordning</value>
+  </data>
+  <data name="QueuedMessageEditMenu" xml:space="preserve">
+    <value>Redigera meddelande</value>
+  </data>
+  <data name="QueuedMessageEditName" xml:space="preserve">
+    <value>Redigera köat agentmeddelande</value>
+  </data>
+  <data name="QueuedMessageOptionsName" xml:space="preserve">
+    <value>Alternativ för köat agentmeddelande</value>
+  </data>
+  <data name="QueuedMessageOptionsTooltip" xml:space="preserve">
+    <value>Alternativ för köat meddelande</value>
+  </data>
+  <data name="QueuedMessageSendNextName" xml:space="preserve">
+    <value>Skicka detta köade meddelande vid nästa säkra gräns</value>
+  </data>
+  <data name="QueuedNextLabel" xml:space="preserve">
+    <value>Nästa</value>
+  </data>
+  <data name="QueuedSteerLabel" xml:space="preserve">
+    <value>Styr</value>
+  </data>
+  <data name="ReasonedEffort" xml:space="preserve">
+    <value>Resonerade · {effort}</value>
+  </data>
+  <data name="ReasonedTokens" xml:space="preserve">
+    <value>Resonerade · {tokens} tokens</value>
+  </data>
+  <data name="ReasoningEffortAutomatic" xml:space="preserve">
+    <value>Automatisk</value>
+  </data>
+  <data name="ReasoningEffortExtraHigh" xml:space="preserve">
+    <value>Extra hög</value>
+  </data>
+  <data name="ReasoningEffortHigh" xml:space="preserve">
+    <value>Hög</value>
+  </data>
+  <data name="ReasoningEffortLow" xml:space="preserve">
+    <value>Låg</value>
+  </data>
+  <data name="ReasoningEffortMax" xml:space="preserve">
+    <value>Max</value>
+  </data>
+  <data name="ReasoningEffortMedium" xml:space="preserve">
+    <value>Medel</value>
+  </data>
+  <data name="ReasoningEffortMinimal" xml:space="preserve">
+    <value>Minimal</value>
+  </data>
+  <data name="ReasoningEffortName" xml:space="preserve">
+    <value>Resonemangsnivå för AI</value>
+  </data>
+  <data name="ReasoningEffortOptionExtraHigh" xml:space="preserve">
+    <value>Extra hög</value>
+  </data>
+  <data name="ReasoningEffortTooltip" xml:space="preserve">
+    <value>Resonemangsnivå</value>
+  </data>
+  <data name="ReasoningInProgressName" xml:space="preserve">
+    <value>Resonemang pågår</value>
+  </data>
+  <data name="ReasoningInProgressSummaryName" xml:space="preserve">
+    <value>Sammanfattning av AI-resonemang pågår</value>
+  </data>
+  <data name="ReasoningInProgressToggleName" xml:space="preserve">
+    <value>Visa eller dölj pågående resonemang</value>
+  </data>
+  <data name="ReasoningOff" xml:space="preserve">
+    <value>Resonemang av</value>
+  </data>
+  <data name="ReasoningRequested" xml:space="preserve">
+    <value>{effort, select, automatic {Automatiskt resonemang begärt} minimal {Minimalt resonemang begärt} low {Lågt resonemang begärt} medium {Medelhögt resonemang begärt} high {Högt resonemang begärt} extraHigh {Extra högt resonemang begärt} max {Maximalt resonemang begärt} other {Resonemang begärt}}</value>
+  </data>
+  <data name="ReasoningRequestedReported" xml:space="preserve">
+    <value>{effort, select, automatic {Automatiskt resonemang begärt} minimal {Minimalt resonemang begärt} low {Lågt resonemang begärt} medium {Medelhögt resonemang begärt} high {Högt resonemang begärt} extraHigh {Extra högt resonemang begärt} max {Maximalt resonemang begärt} other {Resonemang begärt}} · leverantören rapporterade {tokens} resonemangstokens</value>
+  </data>
+  <data name="ReasoningStatusName" xml:space="preserve">
+    <value>Resonemangsstatus</value>
+  </data>
+  <data name="ReasoningSummaryName" xml:space="preserve">
+    <value>Sammanfattning av AI-resonemang</value>
+  </data>
+  <data name="ReasoningSummaryToggleName" xml:space="preserve">
+    <value>Visa eller dölj sammanfattning av AI-resonemang</value>
+  </data>
+  <data name="ReasoningTitle" xml:space="preserve">
+    <value>Resonemang</value>
+  </data>
+  <data name="RefreshModelsTooltip" xml:space="preserve">
+    <value>Uppdatera modeller från leverantör</value>
+  </data>
+  <data name="RemoveAttachedFileName" xml:space="preserve">
+    <value>Ta bort bifogad fil {file}</value>
+  </data>
+  <data name="RemoveAttachedImageName" xml:space="preserve">
+    <value>Ta bort bifogad bild {file}</value>
+  </data>
+  <data name="RemoveFileTooltip" xml:space="preserve">
+    <value>Ta bort fil</value>
+  </data>
+  <data name="RemoveImageTooltip" xml:space="preserve">
+    <value>Ta bort bild</value>
+  </data>
+  <data name="ResizeFloatingPanelHeightName" xml:space="preserve">
+    <value>Ändra höjd på den flytande agentpanelen</value>
+  </data>
+  <data name="ResizePanelHeightTooltip" xml:space="preserve">
+    <value>Ändra höjd</value>
+  </data>
+  <data name="ResizePanelName" xml:space="preserve">
+    <value>Ändra storlek på agentpanelen</value>
+  </data>
+  <data name="ResizePanelTooltip" xml:space="preserve">
+    <value>Ändra storlek</value>
+  </data>
+  <data name="ResponseInProgressName" xml:space="preserve">
+    <value>AI-svar pågår</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# resultat} other {# resultat}}</value>
+  </data>
+  <data name="RevealHiddenContentName" xml:space="preserve">
+    <value>Visa dolt innehåll {reference}</value>
+  </data>
+  <data name="RiskDestructive" xml:space="preserve">
+    <value>Kan ta bort data</value>
+  </data>
+  <data name="RiskMutation" xml:space="preserve">
+    <value>Gör ändringar</value>
+  </data>
+  <data name="RiskObservation" xml:space="preserve">
+    <value>Endast läsning</value>
+  </data>
+  <data name="RiskPrivileged" xml:space="preserve">
+    <value>Kräver förhöjd åtkomst</value>
+  </data>
+  <data name="RiskRoutine" xml:space="preserve">
+    <value>Rutin</value>
+  </data>
+  <data name="RuntimeActionApprovedOnce" xml:space="preserve">
+    <value>Den exakta åtgärden godkändes en gång.</value>
+  </data>
+  <data name="RuntimeActionDenied" xml:space="preserve">
+    <value>Den exakta åtgärden nekades.</value>
+  </data>
+  <data name="RuntimeActionDeniedReturning" xml:space="preserve">
+    <value>Åtgärden nekades; returnerar det resultatet till leverantören…</value>
+  </data>
+  <data name="RuntimeActionStillNeedsApproval" xml:space="preserve">
+    <value>Åtgärden kräver fortfarande godkännande.</value>
+  </data>
+  <data name="RuntimeAlreadyClearing" xml:space="preserve">
+    <value>Agentkörningen rensas redan.</value>
+  </data>
+  <data name="RuntimeAnswerAccepted" xml:space="preserve">
+    <value>Svaret godkändes; agenten fortsätter.</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedChecking" xml:space="preserve">
+    <value>Svaret godkändes; kontrollerar körningsmålet…</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedReturning" xml:space="preserve">
+    <value>Svaret godkändes; returnerar det till leverantören…</value>
+  </data>
+  <data name="RuntimeApplyingQueuedSteering" xml:space="preserve">
+    <value>Tillämpar köad styrning…</value>
+  </data>
+  <data name="RuntimeApplyingSteering" xml:space="preserve">
+    <value>Tillämpar styrning…</value>
+  </data>
+  <data name="RuntimeApprovalAcceptedPreparing" xml:space="preserve">
+    <value>Godkännandet accepterades; förbereder den exakta åtgärden…</value>
+  </data>
+  <data name="RuntimeApprovalCanceled" xml:space="preserve">
+    <value>Godkännandebeslutet avbröts.</value>
+  </data>
+  <data name="RuntimeApprovalCouldNotApply" xml:space="preserve">
+    <value>Det gick inte att tillämpa godkännandet.</value>
+  </data>
+  <data name="RuntimeApprovalExpiredPreparing" xml:space="preserve">
+    <value>Godkännandet upphörde att gälla; förbereder en ny begäran…</value>
+  </data>
+  <data name="RuntimeApprovalInProgress" xml:space="preserve">
+    <value>Ett godkännandebeslut håller redan på att tillämpas.</value>
+  </data>
+  <data name="RuntimeApprovalModeRetry" xml:space="preserve">
+    <value>Det gick inte att bekräfta ändringen av godkännandeläge. Försök igen.</value>
+  </data>
+  <data name="RuntimeApprovalNotApplied" xml:space="preserve">
+    <value>Det gick inte att tillämpa godkännandet.</value>
+  </data>
+  <data name="RuntimeApprovalNotPending" xml:space="preserve">
+    <value>Det godkännandet väntar inte längre.</value>
+  </data>
+  <data name="RuntimeApprovalServiceUnavailable" xml:space="preserve">
+    <value>Godkännandetjänsten är tillfälligt otillgänglig.</value>
+  </data>
+  <data name="RuntimeAuditOutcomeUnresolved" xml:space="preserve">
+    <value>Åtgärden kan ha slutförts, men dess granskningsresultat är olöst. Körningen sattes i karantän och måste rensas innan den kan användas igen.</value>
+  </data>
+  <data name="RuntimeCancelAlreadyRequested" xml:space="preserve">
+    <value>Avbrytande har redan begärts för den här agentåtgärden.</value>
+  </data>
+  <data name="RuntimeCancelRequested" xml:space="preserve">
+    <value>Avbrytande har begärts för den här agentåtgärden.</value>
+  </data>
+  <data name="RuntimeCancelingAction" xml:space="preserve">
+    <value>Avbryter den här åtgärden…</value>
+  </data>
+  <data name="RuntimeCapabilityAllowedContinuing" xml:space="preserve">
+    <value>Tillåtet för den här körningen. Varje åtgärd frågar fortfarande först. Fortsätter…</value>
+  </data>
+  <data name="RuntimeCapabilityArtifactTransfer" xml:space="preserve">
+    <value>Artefaktöverföringar</value>
+  </data>
+  <data name="RuntimeCapabilityAskGranted" xml:space="preserve">
+    <value>Behörigheten använder nu vanligt godkännande per åtgärd för den här körningen.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditNotPersisted" xml:space="preserve">
+    <value>Det gick inte att spara granskningsloggen för behörighetsbegäran.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditUnconfirmed" xml:space="preserve">
+    <value>Det gick inte att bekräfta granskningsloggen för behörighetsbeslutet.</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseRead" xml:space="preserve">
+    <value>Databasläsning</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseWrite" xml:space="preserve">
+    <value>Databasändringar</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionChecking" xml:space="preserve">
+    <value>Behörighetsbeslut godkänt; kontrollerar körningsmål och policy…</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionDiscarded" xml:space="preserve">
+    <value>Körningsmålet ändrades; behörighetsbeslutet kasserades.</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionInProgress" xml:space="preserve">
+    <value>Ett beslut för den behörighetsbegäran tillämpas redan.</value>
+  </data>
+  <data name="RuntimeCapabilityDocker" xml:space="preserve">
+    <value>Docker-styrning</value>
+  </data>
+  <data name="RuntimeCapabilityDockerData" xml:space="preserve">
+    <value>Docker-inspektion</value>
+  </data>
+  <data name="RuntimeCapabilityEditFiles" xml:space="preserve">
+    <value>Filändringar</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredBeforeDecision" xml:space="preserve">
+    <value>Den behörighetsbegäran löpte ut innan beslutet togs emot.</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredReturning" xml:space="preserve">
+    <value>Behörighetsbegäran löpte ut; returnerar det resultatet till leverantören…</value>
+  </data>
+  <data name="RuntimeCapabilityGit" xml:space="preserve">
+    <value>Git-ändringar</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffContinuing" xml:space="preserve">
+    <value>Behörigheten hålls avstängd; fortsätter leverantörsomgången…</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffReturning" xml:space="preserve">
+    <value>Behörigheten hålls avstängd; returnerar det resultatet till leverantören…</value>
+  </data>
+  <data name="RuntimeCapabilityNoLongerAvailable" xml:space="preserve">
+    <value>Den behörigheten är inte längre tillgänglig för den här körningen.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChanged" xml:space="preserve">
+    <value>Körningspolicyn ändrades innan beslutet kunde tillämpas.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChangedDiscarded" xml:space="preserve">
+    <value>Körningspolicyn ändrades; behörighetsbeslutet kasserades.</value>
+  </data>
+  <data name="RuntimeCapabilityProcessData" xml:space="preserve">
+    <value>Processinspektion</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantined" xml:space="preserve">
+    <value>Uppdateringen av behörighetspolicyn misslyckades i fail-closed-läge. Körningen sattes i karantän och dess befogenhet återkallades.</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantinedClear" xml:space="preserve">
+    <value>Uppdateringen av behörighetspolicyn misslyckades i fail-closed-läge. Rensa den karantänsatta körningen innan du fortsätter.</value>
+  </data>
+  <data name="RuntimeCapabilityReadFiles" xml:space="preserve">
+    <value>Filläsning</value>
+  </data>
+  <data name="RuntimeCapabilityRemainsOff" xml:space="preserve">
+    <value>Behörigheten förblir avstängd.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestCanceled" xml:space="preserve">
+    <value>Behörighetsbegäran avbröts.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestExpired" xml:space="preserve">
+    <value>Den behörighetsbegäran löpte ut.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestNotPending" xml:space="preserve">
+    <value>Den behörighetsbegäran väntar inte längre på svar.</value>
+  </data>
+  <data name="RuntimeCapabilityRunCommands" xml:space="preserve">
+    <value>Terminalkommandon</value>
+  </data>
+  <data name="RuntimeCapabilitySearch" xml:space="preserve">
+    <value>Sökning i arbetsyta</value>
+  </data>
+  <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
+    <value>Behörigheten har ställts in på Fråga för den här körningen; senare åtgärder kräver fortfarande godkännande.</value>
+  </data>
+  <data name="RuntimeCapabilitySystemData" xml:space="preserve">
+    <value>Systemstatistik</value>
+  </data>
+  <data name="RuntimeCapabilityTargetChanged" xml:space="preserve">
+    <value>Körningsmålet ändrades innan beslutet kunde tillämpas.</value>
+  </data>
+  <data name="RuntimeCapabilityTerminalRead" xml:space="preserve">
+    <value>Terminalläsning</value>
+  </data>
+  <data name="RuntimeCapabilityUnavailableDiscarded" xml:space="preserve">
+    <value>Behörigheten är inte längre tillgänglig; beslutet kasserades.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateFailedClosed" xml:space="preserve">
+    <value>Behörighetsuppdateringen misslyckades i fail-closed-läge; körningen stoppades.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateUnconfirmed" xml:space="preserve">
+    <value>Det gick inte att bekräfta uppdateringen av behörighetspolicyn.</value>
+  </data>
+  <data name="RuntimeCapabilityWebFetch" xml:space="preserve">
+    <value>Webbåtkomst</value>
+  </data>
+  <data name="RuntimeChooseProvider" xml:space="preserve">
+    <value>Välj en aktiverad AI-leverantörsprofil.</value>
+  </data>
+  <data name="RuntimeChooseProviderAndTerminal" xml:space="preserve">
+    <value>Välj en AI-leverantör och en aktiv terminal.</value>
+  </data>
+  <data name="RuntimeClearBeforePolicyChange" xml:space="preserve">
+    <value>Rensa den aktuella körningen innan du ändrar dess betrodda policy.</value>
+  </data>
+  <data name="RuntimeClearBeforeScopeChange" xml:space="preserve">
+    <value>Rensa den aktuella körningen innan du ändrar dess panelomfång.</value>
+  </data>
+  <data name="RuntimeClearExternalRunFirst" xml:space="preserve">
+    <value>Rensa den externa MCP-körningen innan du startar den interna agenten.</value>
+  </data>
+  <data name="RuntimeClearFailedRunFirst" xml:space="preserve">
+    <value>Rensa den misslyckade körningen innan du startar en ny.</value>
+  </data>
+  <data name="RuntimeCompactingStatus" xml:space="preserve">
+    <value>Komprimerar konversationen…</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestReasonRetry" xml:space="preserve">
+    <value>Det gick inte att komprimera konversationen före nästa leverantörsbegäran. {reason} Försök igen.</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestRetry" xml:space="preserve">
+    <value>Det gick inte att komprimera konversationen före nästa leverantörsbegäran. Försök igen.</value>
+  </data>
+  <data name="RuntimeCompactionCanceledUnchanged" xml:space="preserve">
+    <value>Komprimeringen avbröts. Din konversation är oförändrad.</value>
+  </data>
+  <data name="RuntimeCompactionCompleted" xml:space="preserve">
+    <value>Kontexten komprimerades. Din chatthistorik har bevarats.</value>
+  </data>
+  <data name="RuntimeCompactionFailedReasonUnchanged" xml:space="preserve">
+    <value>Det gick inte att komprimera konversationen. {reason} Din konversation är oförändrad.</value>
+  </data>
+  <data name="RuntimeCompactionFailedTryAgain" xml:space="preserve">
+    <value>Det gick inte att komprimera konversationen. Försök igen.</value>
+  </data>
+  <data name="RuntimeCompactionFailedUnchanged" xml:space="preserve">
+    <value>Det gick inte att komprimera konversationen. Din konversation är oförändrad.</value>
+  </data>
+  <data name="RuntimeCompactionNeedsIdle" xml:space="preserve">
+    <value>Komprimering kräver en inaktiv konversation med historik att sammanfatta.</value>
+  </data>
+  <data name="RuntimeCompactionSaveFailed" xml:space="preserve">
+    <value>Kontexten komprimerades, men den uppdaterade konversationen kunde inte sparas.</value>
+  </data>
+  <data name="RuntimeCompactionToFitReasonStartNew" xml:space="preserve">
+    <value>Det gick inte att komprimera konversationen så att den ryms i modellen. {reason} Starta en ny chatt.</value>
+  </data>
+  <data name="RuntimeCompactionToFitStartNew" xml:space="preserve">
+    <value>Det gick inte att komprimera konversationen så att den ryms i modellen. Starta en ny chatt.</value>
+  </data>
+  <data name="RuntimeContextOverflowCompacting" xml:space="preserve">
+    <value>Konversationen överskred modellens kontextgräns. Komprimerar äldre meddelanden…</value>
+  </data>
+  <data name="RuntimeContextTerminalConnections" xml:space="preserve">
+    <value>{count, plural, one {# terminalanslutning} other {# terminalanslutningar}}</value>
+  </data>
+  <data name="RuntimeContextUnavailableRetry" xml:space="preserve">
+    <value>Den valda arbetsytekontexten är tillfälligt otillgänglig. Försök igen.</value>
+  </data>
+  <data name="RuntimeContextWorkingDirectories" xml:space="preserve">
+    <value>{count, plural, one {# arbetskatalog} other {# arbetskataloger}}</value>
+  </data>
+  <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
+    <value>Agentkonversationen tillhör en annan arbetsyta.</value>
+  </data>
+  <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
+    <value>Skadad konversation</value>
+  </data>
+  <data name="RuntimeConversationTitleCorruptMetadata" xml:space="preserve">
+    <value>Skadade konversationsmetadata</value>
+  </data>
+  <data name="RuntimeConversationTitleImage" xml:space="preserve">
+    <value>Bildkonversation</value>
+  </data>
+  <data name="RuntimeConversationTitleUnavailable" xml:space="preserve">
+    <value>Otillgänglig konversation</value>
+  </data>
+  <data name="RuntimeConversationTitleUntitled" xml:space="preserve">
+    <value>Namnlös konversation</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevocationUnconfirmed" xml:space="preserve">
+    <value>Skrivbordsautomatiseringen fick ett internt fel. Körningen stoppades, men återkallelsen av agentens befogenhet kunde inte bekräftas.</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevoked" xml:space="preserve">
+    <value>Skrivbordsautomatiseringen fick ett internt fel. Körningen stoppades och dess befogenhet återkallades; kontrollera det andra programmet innan du fortsätter.</value>
+  </data>
+  <data name="RuntimeDisposed" xml:space="preserve">
+    <value>Agentkörtiden har frigjorts.</value>
+  </data>
+  <data name="RuntimeDisposedAuthorityDiscarded" xml:space="preserve">
+    <value>Agentkörtiden har frigjorts; körningslokal befogenhet kasserades.</value>
+  </data>
+  <data name="RuntimeExternalActionFinished" xml:space="preserve">
+    <value>Extern MCP-åtgärd slutfördes.</value>
+  </data>
+  <data name="RuntimeExternalOutcomeUncertain" xml:space="preserve">
+    <value>En extern åtgärd har ett osäkert utfall. Inspektera arbetsytan och rensa körningen innan du fortsätter.</value>
+  </data>
+  <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
+    <value>Det gick inte att uppdatera policyn för externa åtgärder. Försök med åtgärden igen.</value>
+  </data>
+  <data name="RuntimeFailureRevocationUnconfirmed" xml:space="preserve">
+    <value>{message} Återkallelsen av agentens befogenhet kunde inte bekräftas.</value>
+  </data>
+  <data name="RuntimeFollowUpEditTooLarge" xml:space="preserve">
+    <value>Det redigerade meddelandet överskrider den begränsade köstorleken.</value>
+  </data>
+  <data name="RuntimeFollowUpMoved" xml:space="preserve">
+    <value>Det köade meddelandet flyttades.</value>
+  </data>
+  <data name="RuntimeFollowUpNotFound" xml:space="preserve">
+    <value>Det köade meddelandet är inte längre tillgängligt.</value>
+  </data>
+  <data name="RuntimeFollowUpPositionUnavailable" xml:space="preserve">
+    <value>Den begärda köpositionen är inte längre tillgänglig.</value>
+  </data>
+  <data name="RuntimeFollowUpQueueFull" xml:space="preserve">
+    <value>Den begränsade uppföljningskön är full.</value>
+  </data>
+  <data name="RuntimeFollowUpQueued" xml:space="preserve">
+    <value>Uppföljningen körs när agenten annars skulle stanna.</value>
+  </data>
+  <data name="RuntimeFollowUpRemoved" xml:space="preserve">
+    <value>Det köade meddelandet togs bort.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringAhead" xml:space="preserve">
+    <value>Styrningsmeddelanden ligger fortsatt före vanliga uppföljningar.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringQueued" xml:space="preserve">
+    <value>Meddelandet skickas vid nästa säkra agentgräns.</value>
+  </data>
+  <data name="RuntimeFollowUpTargetRefreshFailed" xml:space="preserve">
+    <value>Det gick inte att uppdatera målet för den köade uppföljningen, och återkallelsen av agentens befogenhet kunde inte bekräftas.</value>
+  </data>
+  <data name="RuntimeFollowUpUnavailable" xml:space="preserve">
+    <value>Meddelanden kan bara köas medan en kontrollerad omgång är aktiv.</value>
+  </data>
+  <data name="RuntimeFollowUpUpdated" xml:space="preserve">
+    <value>Det köade meddelandet uppdaterades.</value>
+  </data>
+  <data name="RuntimeFullAccessAlreadyOn" xml:space="preserve">
+    <value>Full åtkomst är redan aktiverad för den här körningen.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabled" xml:space="preserve">
+    <value>Full åtkomst är aktiverad för agentåtgärder i den här körningen.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabledStatus" xml:space="preserve">
+    <value>Full åtkomst aktiverad för agentåtgärder i den här körningen. Inaktivera när som helst eller stoppa körningen.</value>
+  </data>
+  <data name="RuntimeFullAccessExpiredRetry" xml:space="preserve">
+    <value>Full åtkomst löpte ut, men policyändringen kunde inte bekräftas. Försök igen.</value>
+  </data>
+  <data name="RuntimeFullAccessRetry" xml:space="preserve">
+    <value>Det gick inte att bekräfta full åtkomst. Försök byta läge igen.</value>
+  </data>
+  <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
+    <value>Välj dolt innehåll från den här arbetsytekonversationen innan du skickar det.</value>
+  </data>
+  <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
+    <value>Det valda dolda innehållet är inte tillgängligt. Lås upp {secretStore}, eller skicka utan originalen.</value>
+  </data>
+  <data name="RuntimeHiddenOriginalsNotStored" xml:space="preserve">
+    <value>Konversationen sparades med dolt innehåll, men vissa original kunde inte lagras i {secretStore}. De kommer inte att vara tillgängliga efter att Asura startats om.</value>
+  </data>
+  <data name="RuntimeManifestNotFrozen" xml:space="preserve">
+    <value>Det gick inte att låsa det konfigurerade MCP-verktygsmanifestet på ett säkert sätt.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedQuarantined" xml:space="preserve">
+    <value>MCP-manifestet ändrades under körningen. MCP-sessionen stängdes och körningen sattes i karantän tills den rensas.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedRevocationUnconfirmed" xml:space="preserve">
+    <value>MCP-manifestet ändrades under körningen. MCP-sessionen stängdes, men återkallelsen av agentens befogenhet kunde inte bekräftas.</value>
+  </data>
+  <data name="RuntimeNamingConversation" xml:space="preserve">
+    <value>Namnger konversationen…</value>
+  </data>
+  <data name="RuntimeNoActionToCancel" xml:space="preserve">
+    <value>Det finns ingen agentåtgärd att avbryta.</value>
+  </data>
+  <data name="RuntimeNoLiveRun" xml:space="preserve">
+    <value>Det finns ingen aktiv körning att uppdatera; skrivfältet tillämpar det valda läget på nästa prompt.</value>
+  </data>
+  <data name="RuntimeNoRunToStop" xml:space="preserve">
+    <value>Det finns ingen agentkörning att stoppa.</value>
+  </data>
+  <data name="RuntimePanelMembershipChanged" xml:space="preserve">
+    <value>Den exakta paneltillhörigheten för den här körningen har ändrats. Rensa den innan du fortsätter.</value>
+  </data>
+  <data name="RuntimePolicyAlreadyChanging" xml:space="preserve">
+    <value>En annan ändring av agentpolicyn pågår redan.</value>
+  </data>
+  <data name="RuntimePolicyChangeInProgress" xml:space="preserve">
+    <value>En annan ändring av agentens livscykel eller policy pågår redan.</value>
+  </data>
+  <data name="RuntimePolicyProviderMismatch" xml:space="preserve">
+    <value>Den betrodda agentpolicyn matchar ingen tillgänglig leverantörsprofil och modell.</value>
+  </data>
+  <data name="RuntimePreparingFollowUp" xml:space="preserve">
+    <value>Förbereder den köade uppföljningen…</value>
+  </data>
+  <data name="RuntimeProviderChangedSendAgain" xml:space="preserve">
+    <value>AI-leverantörsprofilen ändrades medan begäran förbereddes. Skicka igen.</value>
+  </data>
+  <data name="RuntimeProviderMismatch" xml:space="preserve">
+    <value>Den matchade AI-leverantörsprofilen stämmer inte överens med den valda profilen.</value>
+  </data>
+  <data name="RuntimeProviderNotPrepared" xml:space="preserve">
+    <value>Det gick inte att förbereda den valda AI-leverantören eller modellen. Kontrollera valet och skicka igen.</value>
+  </data>
+  <data name="RuntimeProviderRequestFailed" xml:space="preserve">
+    <value>Leverantörsbegäran misslyckades innan ett svar hann slutföras.</value>
+  </data>
+  <data name="RuntimeQuestionCanceled" xml:space="preserve">
+    <value>Agentens fråga avbröts.</value>
+  </data>
+  <data name="RuntimeQuestionExpired" xml:space="preserve">
+    <value>Den frågan från agenten löpte ut.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredBeforeResponse" xml:space="preserve">
+    <value>Den frågan löpte ut innan svaret togs emot.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredReturning" xml:space="preserve">
+    <value>Frågan löpte ut; returnerar det resultatet till leverantören…</value>
+  </data>
+  <data name="RuntimeQuestionNotPending" xml:space="preserve">
+    <value>Den frågan från agenten väntar inte längre på svar.</value>
+  </data>
+  <data name="RuntimeQuestionResponseDiscarded" xml:space="preserve">
+    <value>Körningsmålet ändrades; svaret kasserades.</value>
+  </data>
+  <data name="RuntimeQuestionResponseInProgress" xml:space="preserve">
+    <value>Ett svar på den frågan från agenten tillämpas redan.</value>
+  </data>
+  <data name="RuntimeQuestionSkipped" xml:space="preserve">
+    <value>Frågan hoppades över.</value>
+  </data>
+  <data name="RuntimeQuestionSkippedContinuing" xml:space="preserve">
+    <value>Frågan hoppades över; fortsätter leverantörsomgången…</value>
+  </data>
+  <data name="RuntimeQuestionSkippedReturning" xml:space="preserve">
+    <value>Frågan hoppades över; returnerar det resultatet till leverantören…</value>
+  </data>
+  <data name="RuntimeQuestionTargetChanged" xml:space="preserve">
+    <value>Körningsmålet ändrades innan svaret kunde tillämpas.</value>
+  </data>
+  <data name="RuntimeRecentMessagesNotSaved" xml:space="preserve">
+    <value>Det gick inte att spara de senaste meddelandena.</value>
+  </data>
+  <data name="RuntimeResolvingScope" xml:space="preserve">
+    <value>Fastställer det valda panelomfånget…</value>
+  </data>
+  <data name="RuntimeResumingConversation" xml:space="preserve">
+    <value>Återupptar konversationen…</value>
+  </data>
+  <data name="RuntimeReturningToolResult" xml:space="preserve">
+    <value>Returnerar det kontrollerade verktygsresultatet till leverantören…</value>
+  </data>
+  <data name="RuntimeReturningToolResults" xml:space="preserve">
+    <value>Returnerar de kontrollerade verktygsresultaten till leverantören…</value>
+  </data>
+  <data name="RuntimeRouteNotUpdated" xml:space="preserve">
+    <value>Det gick inte att uppdatera konversationsrutten på ett säkert sätt.</value>
+  </data>
+  <data name="RuntimeRunNotRegistered" xml:space="preserve">
+    <value>Det gick inte att registrera den kontrollerade agentkörningen.</value>
+  </data>
+  <data name="RuntimeRunningTool" xml:space="preserve">
+    <value>Kör {tool}…</value>
+  </data>
+  <data name="RuntimeSaveBlockedByCredentialFilter" xml:space="preserve">
+    <value>Filtret för inloggningsuppgifter blockerade sparandet av en del av den här konversationen.</value>
+  </data>
+  <data name="RuntimeSaveDataInvalid" xml:space="preserve">
+    <value>Det gick inte att validera lokal konversationsdata.</value>
+  </data>
+  <data name="RuntimeSaveDatabaseFailed" xml:space="preserve">
+    <value>Den lokala databasen kunde inte spara den här konversationen.</value>
+  </data>
+  <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
+    <value>{reason} Lämna den här arbetsytan öppen och kopiera de meddelanden du behöver innan du startar om.</value>
+  </data>
+  <data name="RuntimeSaveFailedStatus" xml:space="preserve">
+    <value>Det gick inte att spara den här konversationen lokalt.</value>
+  </data>
+  <data name="RuntimeSaveInterrupted" xml:space="preserve">
+    <value>Sparandet av konversationen avbröts.</value>
+  </data>
+  <data name="RuntimeSaveNotReady" xml:space="preserve">
+    <value>Konversationen var inte redo att sparas.</value>
+  </data>
+  <data name="RuntimeSaveOverLimits" xml:space="preserve">
+    <value>Det gick inte att förbereda konversationen inom de lokala spargränserna.</value>
+  </data>
+  <data name="RuntimeSaveRevisionConflict" xml:space="preserve">
+    <value>En motstridig sparad version förhindrade att den här konversationen uppdaterades.</value>
+  </data>
+  <data name="RuntimeSavedContextNotRefreshed" xml:space="preserve">
+    <value>Det gick inte att uppdatera den sparade konversationens systemkontext på ett säkert sätt.</value>
+  </data>
+  <data name="RuntimeSavedNotResumable" xml:space="preserve">
+    <value>Det gick inte att återuppta den sparade konversationen på ett säkert sätt.</value>
+  </data>
+  <data name="RuntimeSetupConversationRetry" xml:space="preserve">
+    <value>Det gick inte att förbereda konversationen för den här omgången. Försök igen.</value>
+  </data>
+  <data name="RuntimeSetupManifestRetry" xml:space="preserve">
+    <value>Agenten kunde inte initiera sitt verktygsmanifest. Försök igen.</value>
+  </data>
+  <data name="RuntimeSetupProviderRetry" xml:space="preserve">
+    <value>Det gick inte att initiera den valda AI-leverantören. Försök igen.</value>
+  </data>
+  <data name="RuntimeSetupRegisterRetry" xml:space="preserve">
+    <value>Agenten kunde inte registrera den här körningen. Försök igen.</value>
+  </data>
+  <data name="RuntimeSetupTurnRetry" xml:space="preserve">
+    <value>Agenten kunde inte starta den här omgången. Försök igen.</value>
+  </data>
+  <data name="RuntimeSteeringAlreadyChecking" xml:space="preserve">
+    <value>En annan styrningsuppdatering kontrolleras redan.</value>
+  </data>
+  <data name="RuntimeSteeringApplied" xml:space="preserve">
+    <value>Styrningsuppdateringen tillämpades på det här leverantörssvaret.</value>
+  </data>
+  <data name="RuntimeSteeringAppliedWaiting" xml:space="preserve">
+    <value>Styrning tillämpad · väntar på det reviderade leverantörssvaret…</value>
+  </data>
+  <data name="RuntimeSteeringCanceled" xml:space="preserve">
+    <value>Styrningsuppdateringen avbröts.</value>
+  </data>
+  <data name="RuntimeSteeringCannotRestart" xml:space="preserve">
+    <value>Leverantören kan inte starta det reviderade svaret.</value>
+  </data>
+  <data name="RuntimeSteeringChecking" xml:space="preserve">
+    <value>Kontrollerar styrningsuppdateringen mot den aktuella körningen…</value>
+  </data>
+  <data name="RuntimeSteeringEarlierResponse" xml:space="preserve">
+    <value>Den styrningsuppdateringen tillhör ett tidigare leverantörssvar.</value>
+  </data>
+  <data name="RuntimeSteeringInputTooLarge" xml:space="preserve">
+    <value>Den kombinerade användarinmatningen överskrider gränsen för leverantörsomgången.</value>
+  </data>
+  <data name="RuntimeSteeringLifecycleChanged" xml:space="preserve">
+    <value>Körningens livscykel ändrades innan styrningen kunde tillämpas.</value>
+  </data>
+  <data name="RuntimeSteeringOnlyWhileStreaming" xml:space="preserve">
+    <value>Styrning är bara tillgänglig medan det första leverantörssvaret strömmas.</value>
+  </data>
+  <data name="RuntimeSteeringPolicyChanged" xml:space="preserve">
+    <value>Den kontrollerade körningspolicyn ändrades innan styrningen kunde tillämpas.</value>
+  </data>
+  <data name="RuntimeSteeringProviderChanged" xml:space="preserve">
+    <value>Den fästa AI-leverantörsprofilen ändrades innan styrningen kunde tillämpas.</value>
+  </data>
+  <data name="RuntimeSteeringResponseFinished" xml:space="preserve">
+    <value>Det första leverantörssvaret slutfördes innan styrningen kunde tillämpas.</value>
+  </data>
+  <data name="RuntimeSteeringRunInactive" xml:space="preserve">
+    <value>Den agentkörningen är inte längre aktiv.</value>
+  </data>
+  <data name="RuntimeSteeringTargetChanged" xml:space="preserve">
+    <value>Agentmålet ändrades innan styrningen kunde tillämpas.</value>
+  </data>
+  <data name="RuntimeSteeringTargetNotRechecked" xml:space="preserve">
+    <value>Det gick inte att kontrollera det exakta agentmålet igen.</value>
+  </data>
+  <data name="RuntimeSteeringTargetUnavailable" xml:space="preserve">
+    <value>Det exakta agentmålet är inte längre tillgängligt.</value>
+  </data>
+  <data name="RuntimeSteeringTranscriptChanged" xml:space="preserve">
+    <value>Körningens transkript ändrades innan styrningen kunde tillämpas.</value>
+  </data>
+  <data name="RuntimeStopped" xml:space="preserve">
+    <value>Agenten stoppades.</value>
+  </data>
+  <data name="RuntimeStoppedBeforeYolo" xml:space="preserve">
+    <value>Körningen stoppades innan YOLO hann bli aktivt.</value>
+  </data>
+  <data name="RuntimeStoppedNotResumable" xml:space="preserve">
+    <value>Det gick inte att återuppta den stoppade konversationen på ett säkert sätt.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmed" xml:space="preserve">
+    <value>Agenten stoppades lokalt; återkallelsen av befogenhet kunde inte bekräftas.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmedResult" xml:space="preserve">
+    <value>Agenten stoppades, men återkallelsen av befogenhet kunde inte bekräftas.</value>
+  </data>
+  <data name="RuntimeStoppedRevoked" xml:space="preserve">
+    <value>Agenten stoppades. Dess panelbefogenhet återkallades.</value>
+  </data>
+  <data name="RuntimeStopping" xml:space="preserve">
+    <value>Stoppar agenten och återkallar dess befogenhet…</value>
+  </data>
+  <data name="RuntimeTerminalsPartlyWritable" xml:space="preserve">
+    <value>Kontrollerad inmatning är tillgänglig i {available, number} av {total, number} terminaler; övriga är fortfarande begränsade till läsning och väntan.</value>
+  </data>
+  <data name="RuntimeTerminalsReadOnly" xml:space="preserve">
+    <value>{count, plural, =1 {Den här terminalrenderaren stöder för närvarande endast kontrollerad läsning och väntan. Agentinmatning förblir inaktiverad tills fysisk mänsklig inmatning kan avbryta den på ett säkert sätt.} other {Alla # terminaler stöder för närvarande endast kontrollerad läsning och väntan. Agentinmatning förblir inaktiverad tills fysisk mänsklig inmatning kan avbryta den på ett säkert sätt.}}</value>
+  </data>
+  <data name="RuntimeTopologyRefreshFailed" xml:space="preserve">
+    <value>Det gick inte att uppdatera arbetsytans topologi, och återkallelsen av agentens befogenhet kunde inte bekräftas.</value>
+  </data>
+  <data name="RuntimeTurnCanceled" xml:space="preserve">
+    <value>Den kontrollerade agentomgången avbröts.</value>
+  </data>
+  <data name="RuntimeTurnCompleted" xml:space="preserve">
+    <value>Den kontrollerade agentomgången slutfördes.</value>
+  </data>
+  <data name="RuntimeTurnStoppedInternally" xml:space="preserve">
+    <value>Något inuti Asura stoppade agentens omgång. Försök skicka meddelandet igen.</value>
+  </data>
+  <data name="RuntimeWaitForCurrentWork" xml:space="preserve">
+    <value>Vänta tills den aktuella leverantörsbegäran, panelåtgärden eller policyändringen är klar.</value>
+  </data>
+  <data name="RuntimeWaitingForApproval" xml:space="preserve">
+    <value>Väntar på ditt godkännande för en enskild åtgärd…</value>
+  </data>
+  <data name="RuntimeWaitingForCapability" xml:space="preserve">
+    <value>Väntar på att du ska tillåta eller hålla {title} avstängd…</value>
+  </data>
+  <data name="RuntimeWaitingForClarification" xml:space="preserve">
+    <value>Väntar på ditt icke-känsliga förtydligande…</value>
+  </data>
+  <data name="RuntimeWaitingForDesktopAccess" xml:space="preserve">
+    <value>Väntar på att du ska låta Asura styra andra appar…</value>
+  </data>
+  <data name="RuntimeWorkspaceIdentityChanged" xml:space="preserve">
+    <value>Arbetsytans identitet för den här körningen har ändrats. Rensa den innan du fortsätter.</value>
+  </data>
+  <data name="RuntimeYoloDisabled" xml:space="preserve">
+    <value>YOLO inaktiverades.</value>
+  </data>
+  <data name="RuntimeYoloDisabledStatus" xml:space="preserve">
+    <value>YOLO inaktiverat. Terminalpolicyn per åtgärd är aktiv igen.</value>
+  </data>
+  <data name="RuntimeYoloExpired" xml:space="preserve">
+    <value>YOLO-tidsfönstret löpte ut.</value>
+  </data>
+  <data name="RuntimeYoloExpiredStatus" xml:space="preserve">
+    <value>YOLO löpte ut. Terminalpolicyn per åtgärd är aktiv igen.</value>
+  </data>
+  <data name="RuntimeYoloNotEnabled" xml:space="preserve">
+    <value>YOLO är inte aktiverat för den här körningen.</value>
+  </data>
+  <data name="RuntimeYoloNotExpired" xml:space="preserve">
+    <value>YOLO-tidsfönstret har inte löpt ut.</value>
+  </data>
+  <data name="ScopeActingIn" xml:space="preserve">
+    <value>agerar i · {target}</value>
+  </data>
+  <data name="ScopeActivePanel" xml:space="preserve">
+    <value>Aktiv panel</value>
+  </data>
+  <data name="ScopeChooseTerminals" xml:space="preserve">
+    <value>{maximum, plural, one {Välj mellan 1 och # aktiv terminal från den här arbetsytan.} other {Välj mellan 1 och # aktiva terminaler från den här arbetsytan.}}</value>
+  </data>
+  <data name="ScopeCurrentTab" xml:space="preserve">
+    <value>Aktuell flik</value>
+  </data>
+  <data name="ScopeNoLiveTerminals" xml:space="preserve">
+    <value>Inga aktiva terminalsessioner är tillgängliga i den här arbetsytan.</value>
+  </data>
+  <data name="ScopeNoPanelOpen" xml:space="preserve">
+    <value>Öppna en panel av typen Terminal, Webbläsare, Filer, Statistik eller Processer innan du skickar en begäran till agenten.</value>
+  </data>
+  <data name="ScopeSelectAtLeastOne" xml:space="preserve">
+    <value>Välj minst en aktiv terminal innan du skickar.</value>
+  </data>
+  <data name="ScopeSelectCapablePanel" xml:space="preserve">
+    <value>Välj en panel av typen Terminal, Webbläsare, Filer, Statistik eller Processer, eller välj ett bredare agentomfång.</value>
+  </data>
+  <data name="ScopeSelectNoMore" xml:space="preserve">
+    <value>{maximum, plural, one {Välj högst # terminal.} other {Välj högst # terminaler.}}</value>
+  </data>
+  <data name="ScopeSelectPanel" xml:space="preserve">
+    <value>Välj en aktiv panel</value>
+  </data>
+  <data name="ScopeSelectedCount" xml:space="preserve">
+    <value>{count, plural, one {# vald} other {# valda}}</value>
+  </data>
+  <data name="ScopeSelectedTerminals" xml:space="preserve">
+    <value>Valda terminaler</value>
+  </data>
+  <data name="ScopeTerminalNotLive" xml:space="preserve">
+    <value>En vald terminal är inte längre aktiv. Granska de valda terminalerna innan du skickar.</value>
+  </data>
+  <data name="ScopeTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, one {# terminal vald. Valet låses när körningen startar.} other {# terminaler valda. Valet låses när körningen startar.}}</value>
+  </data>
+  <data name="SecretsPreviouslySent" xml:space="preserve">
+    <value>Hemligheter i klartext har tidigare skickats till {destination}.</value>
+  </data>
+  <data name="SecretsWillBeSent" xml:space="preserve">
+    <value>Det här meddelandets hemligheter skickas till {destination} vid nästa begäran. Klicka för att hålla dem dolda.</value>
+  </data>
+  <data name="SecretsWillStayHidden" xml:space="preserve">
+    <value>Det här meddelandets hemligheter förblir dolda vid nästa begäran. Klicka för att skicka dem en gång.</value>
+  </data>
+  <data name="SelectedProviderFallback" xml:space="preserve">
+    <value>den valda leverantören</value>
+  </data>
+  <data name="SendButton" xml:space="preserve">
+    <value>Skicka</value>
+  </data>
+  <data name="SendFailed" xml:space="preserve">
+    <value>Asura kunde inte skicka det här meddelandet. Försök igen.</value>
+  </data>
+  <data name="SendPromptName" xml:space="preserve">
+    <value>Skicka prompt till AI-agent</value>
+  </data>
+  <data name="SendRawSecretsCheckBox" xml:space="preserve">
+    <value>Skicka hemligheter i klartext</value>
+  </data>
+  <data name="SendRawSecretsExplanation" xml:space="preserve">
+    <value>Skicka hemligheter i det här nya meddelandet till {provider} / {model}. Stängs av efter sändning. Använd ett meddelandes låsknapp för att skicka dess hemligheter vid nästa begäran. Att visa en hemlighet visar den bara lokalt.</value>
+  </data>
+  <data name="SendRawSecretsHelpOff" xml:space="preserve">
+    <value>Hemligheter i det här meddelandet förblir dolda för modellen.</value>
+  </data>
+  <data name="SendRawSecretsHelpOn" xml:space="preserve">
+    <value>Hemligheter i det här meddelandet skickas till {provider} / {model}. Stängs av efter sändning.</value>
+  </data>
+  <data name="ServiceTierComboName" xml:space="preserve">
+    <value>AI-servicenivå</value>
+  </data>
+  <data name="ServiceTierFlex" xml:space="preserve">
+    <value>Flex</value>
+  </data>
+  <data name="ServiceTierLabel" xml:space="preserve">
+    <value>Hastighet</value>
+  </data>
+  <data name="ServiceTierPriority" xml:space="preserve">
+    <value>Prioritet</value>
+  </data>
+  <data name="ServiceTierStandard" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Stängd</value>
+  </data>
+  <data name="SessionClosing" xml:space="preserve">
+    <value>Stängs</value>
+  </data>
+  <data name="SessionConnecting" xml:space="preserve">
+    <value>Ansluter</value>
+  </data>
+  <data name="SessionDegraded" xml:space="preserve">
+    <value>Försämrad</value>
+  </data>
+  <data name="SessionEnded" xml:space="preserve">
+    <value>Avslutad</value>
+  </data>
+  <data name="SessionFailed" xml:space="preserve">
+    <value>Misslyckades</value>
+  </data>
+  <data name="SessionHealthy" xml:space="preserve">
+    <value>Felfri</value>
+  </data>
+  <data name="SessionNotResponding" xml:space="preserve">
+    <value>Svarar inte</value>
+  </data>
+  <data name="SessionRunning" xml:space="preserve">
+    <value>Körs</value>
+  </data>
+  <data name="SessionStarting" xml:space="preserve">
+    <value>Startar</value>
+  </data>
+  <data name="SetupCredentialsHelp" xml:space="preserve">
+    <value>Välj standardinställningar för agenten och anslut AI-leverantörer. Inloggningsuppgifter stannar i {store}.</value>
+  </data>
+  <data name="SetupRequiredBody" xml:space="preserve">
+    <value>Välj vilka modeller agenten ska använda i AI-inställningar.</value>
+  </data>
+  <data name="SetupRequiredHeading" xml:space="preserve">
+    <value>AI-konfiguration krävs</value>
+  </data>
+  <data name="StateApproval" xml:space="preserve">
+    <value>Godkännande</value>
+  </data>
+  <data name="StateCapabilityRequest" xml:space="preserve">
+    <value>Behörighetsbegäran</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Misslyckades</value>
+  </data>
+  <data name="StateInputNeeded" xml:space="preserve">
+    <value>Inmatning krävs</value>
+  </data>
+  <data name="StateStopped" xml:space="preserve">
+    <value>Stoppad</value>
+  </data>
+  <data name="StateStopping" xml:space="preserve">
+    <value>Stoppas</value>
+  </data>
+  <data name="StateThinking" xml:space="preserve">
+    <value>Tänker</value>
+  </data>
+  <data name="StateToolActive" xml:space="preserve">
+    <value>Verktyg aktivt</value>
+  </data>
+  <data name="StatisticsAvailableNotice" xml:space="preserve">
+    <value>Lokal resursstatistik är tillgänglig.</value>
+  </data>
+  <data name="StatisticsDisabledNotice" xml:space="preserve">
+    <value>Lokal resursstatistik är inaktiverad i den här arbetsytan.</value>
+  </data>
+  <data name="StopRunName" xml:space="preserve">
+    <value>Stoppa AI-agentkörning</value>
+  </data>
+  <data name="StopRunTooltip" xml:space="preserve">
+    <value>Stoppa den här körningen för att byta modell eller skicka ett nytt meddelande</value>
+  </data>
+  <data name="StoredCredentialCount" xml:space="preserve">
+    <value>{count, plural, one {# lagrad inloggningsuppgift} other {# lagrade inloggningsuppgifter}}</value>
+  </data>
+  <data name="TargetNounDatabase" xml:space="preserve">
+    <value>Databas</value>
+  </data>
+  <data name="TargetNounGitRepository" xml:space="preserve">
+    <value>Git-arkiv</value>
+  </data>
+  <data name="TargetNounWeb" xml:space="preserve">
+    <value>Webb</value>
+  </data>
+  <data name="TargetSelectedPanels" xml:space="preserve">
+    <value>valda paneler</value>
+  </data>
+  <data name="TargetSelectedPanelsIn" xml:space="preserve">
+    <value>valda paneler i {workspace}</value>
+  </data>
+  <data name="TargetThisConnection" xml:space="preserve">
+    <value>den här anslutningen</value>
+  </data>
+  <data name="TargetThisPanel" xml:space="preserve">
+    <value>den här panelen</value>
+  </data>
+  <data name="TargetThisTab" xml:space="preserve">
+    <value>den här fliken</value>
+  </data>
+  <data name="TargetThisWorkspace" xml:space="preserve">
+    <value>den här arbetsytan</value>
+  </data>
+  <data name="TerminalSelectionHelp" xml:space="preserve">
+    <value>Terminal- och fliketiketter är inte betrodda. Exakt identitet: {identity}.</value>
+  </data>
+  <data name="TerminalSelectionName" xml:space="preserve">
+    <value>Inkludera terminalen {panel} från fliken {tab} i AI-agentens omfång</value>
+  </data>
+  <data name="TerminalToolsAvailableNotice" xml:space="preserve">
+    <value>Terminalverktyg är tillgängliga.</value>
+  </data>
+  <data name="ThinkingEllipsis" xml:space="preserve">
+    <value>Tänker…</value>
+  </data>
+  <data name="TokenCount" xml:space="preserve">
+    <value>{count, plural, one {# token} other {# tokens}}</value>
+  </data>
+  <data name="TokenUsageName" xml:space="preserve">
+    <value>AI-tokenanvändning · {usage}</value>
+  </data>
+  <data name="ToolActivityName" xml:space="preserve">
+    <value>Verktygsaktivitet för AI-agent</value>
+  </data>
+  <data name="ToolDetailsExpanderName" xml:space="preserve">
+    <value>Visa verktygsdetaljer för AI-agent</value>
+  </data>
+  <data name="UntitledPanel" xml:space="preserve">
+    <value>Namnlös {kind}-panel</value>
+  </data>
+  <data name="UntitledTab" xml:space="preserve">
+    <value>Namnlös flik</value>
+  </data>
+  <data name="UsageCached" xml:space="preserve">
+    <value>{tokens} cachelagrade</value>
+  </data>
+  <data name="UsageReasoning" xml:space="preserve">
+    <value>{tokens} resonemang</value>
+  </data>
+  <data name="UsageTotals" xml:space="preserve">
+    <value>{total} · {inputTokens} in / {outputTokens} ut</value>
+  </data>
+  <data name="YoloMinutesWindow" xml:space="preserve">
+    <value>Tidsfönster på {minutes} min</value>
+  </data>
+  <data name="YoloUntilChanged" xml:space="preserve">
+    <value>Tills det ändras eller körningen avslutas</value>
+  </data>
+  <data name="YoloWarning" xml:space="preserve">
+    <value>Agentåtgärder kan köras utan godkännande per åtgärd. Det valda körningsomfånget, typade värdskydd, mänskligt företräde, stopp och granskningslogg förblir aktiva.</value>
+  </data>
+  <data name="YourAnswerLabel" xml:space="preserve">
+    <value>Ditt svar</value>
+  </data>
+</root>

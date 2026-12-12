@@ -1,0 +1,3151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AbortOperationConfirm" xml:space="preserve">
+    <value>Keskeytä toiminto</value>
+  </data>
+  <data name="AbortOperationDetail" xml:space="preserve">
+    <value>Git palauttaa tilan, joka oli ennen tätä toimintoa. Ristiriitojen ratkaisuun tehdyt muokkaukset saattavat kadota.</value>
+  </data>
+  <data name="AbortOperationHeading" xml:space="preserve">
+    <value>{kind, select, Merge {Keskeytetäänkö yhdistäminen?} Rebase {Keskeytetäänkö rebase?} CherryPick {Keskeytetäänkö cherry-pick?} Revert {Keskeytetäänkö palautus?} Bisect {Keskeytetäänkö bisect?} other {Keskeytetäänkö toiminto?}}</value>
+  </data>
+  <data name="ActivityFailureOutcome" xml:space="preserve">
+    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+  </data>
+  <data name="ActivityLogEmpty" xml:space="preserve">
+    <value>Tässä paneelissa ei ole vielä toimintoja.</value>
+  </data>
+  <data name="ActivityLogTitle" xml:space="preserve">
+    <value>Git-toiminta</value>
+  </data>
+  <data name="ActivityRefreshed" xml:space="preserve">
+    <value>Tietovaraston tila päivitetty.</value>
+  </data>
+  <data name="ActivitySucceeded" xml:space="preserve">
+    <value>Onnistui</value>
+  </data>
+  <data name="AddRemoteAction" xml:space="preserve">
+    <value>Lisää etätietovarasto</value>
+  </data>
+  <data name="AddRemoteTitle" xml:space="preserve">
+    <value>Lisää etätietovarasto</value>
+  </data>
+  <data name="AddWorktreeAction" xml:space="preserve">
+    <value>Lisää työpuu</value>
+  </data>
+  <data name="AddWorktreeDetail" xml:space="preserve">
+    <value>Git luo linkitetyn työpuun tähän polkuun ja ottaa siinä käyttöön aloitusrevision.</value>
+  </data>
+  <data name="AddWorktreeTitle" xml:space="preserve">
+    <value>Lisää työpuu</value>
+  </data>
+  <data name="AuthorEmailField" xml:space="preserve">
+    <value>Tekijän sähköpostiosoite</value>
+  </data>
+  <data name="AuthorNameField" xml:space="preserve">
+    <value>Tekijän nimi</value>
+  </data>
+  <data name="BaseRevisionField" xml:space="preserve">
+    <value>Perusrevisio</value>
+  </data>
+  <data name="BisectBadRevisionField" xml:space="preserve">
+    <value>Tunnettu viallinen revisio</value>
+  </data>
+  <data name="BisectCandidate" xml:space="preserve">
+    <value>Bisect-ehdokas: {sha}</value>
+  </data>
+  <data name="BisectFirstBad" xml:space="preserve">
+    <value>Bisect löysi ensimmäisen viallisen commitin: {sha}</value>
+  </data>
+  <data name="BisectGoodRevisionField" xml:space="preserve">
+    <value>Tunnettu toimiva revisio</value>
+  </data>
+  <data name="BranchNameField" xml:space="preserve">
+    <value>Haaran nimi</value>
+  </data>
+  <data name="ChangeAccessibleSummary" xml:space="preserve">
+    <value>{kind, select, Modified {Muokattu {path}} Added {Lisätty {path}} Deleted {Poistettu {path}} Renamed {Nimetty uudelleen {path}} Copied {Kopioitu {path}} TypeChanged {Tyyppi muuttunut {path}} Untracked {Seuraamaton {path}} Conflicted {Ristiriitainen {path}} other {Muuttunut {path}}}</value>
+  </data>
+  <data name="ChangeCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ei muutoksia} one {# muutos} other {# muutosta}}</value>
+  </data>
+  <data name="ChangeKindAdded" xml:space="preserve">
+    <value>Lisätty</value>
+  </data>
+  <data name="ChangeKindChanged" xml:space="preserve">
+    <value>Muuttunut</value>
+  </data>
+  <data name="ChangeKindConflicted" xml:space="preserve">
+    <value>Ristiriitainen</value>
+  </data>
+  <data name="ChangeKindCopied" xml:space="preserve">
+    <value>Kopioitu</value>
+  </data>
+  <data name="ChangeKindDeleted" xml:space="preserve">
+    <value>Poistettu</value>
+  </data>
+  <data name="ChangeKindModified" xml:space="preserve">
+    <value>Muokattu</value>
+  </data>
+  <data name="ChangeKindRenamed" xml:space="preserve">
+    <value>Nimetty uudelleen</value>
+  </data>
+  <data name="ChangeKindTypeChanged" xml:space="preserve">
+    <value>Tyyppi muuttunut</value>
+  </data>
+  <data name="ChangeKindUntracked" xml:space="preserve">
+    <value>Seuraamaton</value>
+  </data>
+  <data name="ChangeOriginDetail" xml:space="preserve">
+    <value>polusta {path}</value>
+  </data>
+  <data name="CheckoutWorktreeAction" xml:space="preserve">
+    <value>Luo työpuu</value>
+  </data>
+  <data name="CheckoutWorktreeDescription" xml:space="preserve">
+    <value>”{branch}” otetaan käyttöön uuteen linkitettyyn työpuuhun tässä polussa.</value>
+  </data>
+  <data name="CheckoutWorktreeTitle" xml:space="preserve">
+    <value>Ota käyttöön työpuuna</value>
+  </data>
+  <data name="ClientAuthenticationFailed" xml:space="preserve">
+    <value>Git ei voinut suorittaa todennettua toimintoa loppuun. Tarkista tunnistetietosi ja tietovaraston käyttöoikeudet.</value>
+  </data>
+  <data name="ClientCanceled" xml:space="preserve">
+    <value>Toiminto peruutettiin.</value>
+  </data>
+  <data name="ClientComparisonCommitInvalid" xml:space="preserve">
+    <value>Git palautti virheellisen vertailucommitin.</value>
+  </data>
+  <data name="ClientConflictChanged" xml:space="preserve">
+    <value>Ristiriita muuttui ratkaisijan avaamisen jälkeen. Avaa se uudelleen ennen ratkaisun tallentamista.</value>
+  </data>
+  <data name="ClientConflictResolved" xml:space="preserve">
+    <value>Tässä tiedostossa ei ole enää ratkaisematonta ristiriitaa.</value>
+  </data>
+  <data name="ClientConflictTooLarge" xml:space="preserve">
+    <value>Tämä ratkaisu ylittää 1 MiB:n muokattavan sisällön rajan. Käytä ulkoista yhdistämistyökalua.</value>
+  </data>
+  <data name="ClientConflictUnreadable" xml:space="preserve">
+    <value>Ristiriidan indeksimerkintöjä ei voitu lukea.</value>
+  </data>
+  <data name="ClientConnectionFailed" xml:space="preserve">
+    <value>Yhteys epäonnistui.</value>
+  </data>
+  <data name="ClientCredentialsNotSaved" xml:space="preserve">
+    <value>Git-toiminto onnistui, mutta tunnistetietoja ei voitu tallentaa.</value>
+  </data>
+  <data name="ClientExitCode" xml:space="preserve">
+    <value>Git päättyi paluukoodilla {code}.</value>
+  </data>
+  <data name="ClientFlowFinishPending" xml:space="preserve">
+    <value>Tässä työpuussa on kesken toinen Git Flow -viimeistely. Jatka kyseistä viimeistelyä tai hylkää sen viimeistelysuunnitelma ensin.</value>
+  </data>
+  <data name="ClientFlowFinishStopped" xml:space="preserve">
+    <value>Git Flow -viimeistely pysähtyi, kun {count, plural, one {# vaihe oli suoritettu} other {# vaihetta oli suoritettu}}. Jatka samaa viimeistelyä ongelman ratkaisemisen jälkeen. {reason}</value>
+  </data>
+  <data name="ClientFlowPlanInvalid" xml:space="preserve">
+    <value>Tallennettu Git Flow -viimeistelysuunnitelma on virheellinen.</value>
+  </data>
+  <data name="ClientFlowPlanUnreadable" xml:space="preserve">
+    <value>Tallennettua Git Flow -viimeistelysuunnitelmaa ei voitu lukea.</value>
+  </data>
+  <data name="ClientFlowRequestInvalid" xml:space="preserve">
+    <value>Tallennettu Git Flow -viimeistelypyyntö on virheellinen.</value>
+  </data>
+  <data name="ClientFlowResolveFirst" xml:space="preserve">
+    <value>Ratkaise ja jatka tai keskeytä nykyinen Git-toiminto ennen tämän Git Flow -viimeistelyn jatkamista.</value>
+  </data>
+  <data name="ClientFlowSourceInvalid" xml:space="preserve">
+    <value>Tallennettu Git Flow -lähdecommit on virheellinen.</value>
+  </data>
+  <data name="ClientFlowSourceMoved" xml:space="preserve">
+    <value>Git Flow -lähdehaara siirtyi viimeistelyn alkamisen jälkeen. Se säilytettiin.</value>
+  </data>
+  <data name="ClientFlowStopped" xml:space="preserve">
+    <value>Git Flow pysähtyi, kun {count, plural, one {# vaihe oli suoritettu} other {# vaihetta oli suoritettu}}. {reason}</value>
+  </data>
+  <data name="ClientFlowTagMoved" xml:space="preserve">
+    <value>Versiotagi osoittaa jo toiseen commitiin. Se säilytettiin.</value>
+  </data>
+  <data name="ClientFlowTargetInvalid" xml:space="preserve">
+    <value>Tallennettu Git Flow -kohdecommit on virheellinen.</value>
+  </data>
+  <data name="ClientFlowTargetMoved" xml:space="preserve">
+    <value>Git Flow -kohdehaara siirtyi odottavan yhdistämisen ulkopuolelle. Hylkää viimeistelysuunnitelma ja tarkista uusi viimeistely ennen jatkamista.</value>
+  </data>
+  <data name="ClientFlowTopicBranchSame" xml:space="preserve">
+    <value>Git Flow -aihehaaran täytyy olla eri kuin päähaara ja kehityshaara.</value>
+  </data>
+  <data name="ClientFlowVersionTargetInvalid" xml:space="preserve">
+    <value>Tallennettu Git Flow -versiokohde on virheellinen.</value>
+  </data>
+  <data name="ClientFolderUnavailable" xml:space="preserve">
+    <value>Tätä kansiota ei voi avata tässä yhteydessä.</value>
+  </data>
+  <data name="ClientFolderUnreadable" xml:space="preserve">
+    <value>Asura ei voinut lukea tätä kansiota. Yritä uudelleen.</value>
+  </data>
+  <data name="ClientForcePushNeedsBranch" xml:space="preserve">
+    <value>Valitse kohdehaara pakotetulle pushille.</value>
+  </data>
+  <data name="ClientForcePushNeedsReview" xml:space="preserve">
+    <value>Pakotettu push edellyttää kohdehaaraa ja sen tarkistettua etäcommitia. Päivitä ja tarkista kohde ensin.</value>
+  </data>
+  <data name="ClientHostingAccountNotSaved" xml:space="preserve">
+    <value>Kirjautuminen onnistui, mutta tiliä ei voitu tallentaa.</value>
+  </data>
+  <data name="ClientHostingAccountUnavailable" xml:space="preserve">
+    <value>Tämä tili ei ole käytettävissä tässä työtilassa.</value>
+  </data>
+  <data name="ClientHostingAccountsUnreadable" xml:space="preserve">
+    <value>Asura ei voinut lukea palvelutilejäsi kohteesta {store}. Tarkista, että lukitus on avattu, ja yritä uudelleen.</value>
+  </data>
+  <data name="ClientHostingApiAddress" xml:space="preserve">
+    <value>Käytä HTTPS-pohjaista API-perus-URL-osoitetta ilman tunnistetietoja, kyselyosaa tai fragmenttia.</value>
+  </data>
+  <data name="ClientHostingCloneMismatch" xml:space="preserve">
+    <value>Kloonausosoite ei kuulu valitulle palvelutilille.</value>
+  </data>
+  <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
+    <value>Tallennetut tilin tunnistetiedot ovat virheelliset.</value>
+  </data>
+  <data name="ClientHostingHttpStatus" xml:space="preserve">
+    <value>Palveluntarjoaja palautti HTTP-tilakoodin {status}.</value>
+  </data>
+  <data name="ClientHostingListUnreadable" xml:space="preserve">
+    <value>Palvelun tietovarastoluetteloa ei voitu lukea. Tarkista yhteys ja API-osoite.</value>
+  </data>
+  <data name="ClientHostingRemoveFailed" xml:space="preserve">
+    <value>Palvelutilin tunnistetietoja ei voitu poistaa.</value>
+  </data>
+  <data name="ClientHostingResponseTooLarge" xml:space="preserve">
+    <value>Palveluntarjoajan vastaus ylittää tietovarastoselaimen rajan.</value>
+  </data>
+  <data name="ClientHostingSignInCanceled" xml:space="preserve">
+    <value>Kirjautuminen palvelutilille peruutettiin.</value>
+  </data>
+  <data name="ClientHostingSignInFailed" xml:space="preserve">
+    <value>Kirjautuminen palvelutilille epäonnistui.</value>
+  </data>
+  <data name="ClientHostingTokenRejected" xml:space="preserve">
+    <value>Palveluntarjoaja hylkäsi tämän tokenin. Tarkista sen tietovarastojen lukuoikeudet.</value>
+  </data>
+  <data name="ClientHostingUnavailable" xml:space="preserve">
+    <value>Palvelutilien käyttö ei ole käytettävissä tässä yhteydessä.</value>
+  </data>
+  <data name="ClientIdentityPartlySaved" xml:space="preserve">
+    <value>Asetusta {setting} ei voitu tallentaa; aiemmat kentät on saatettu tallentaa. {reason}</value>
+  </data>
+  <data name="ClientIdentityRequired" xml:space="preserve">
+    <value>Nimi ja sähköpostiosoite vaaditaan.</value>
+  </data>
+  <data name="ClientImageIndex" xml:space="preserve">
+    <value>Indeksi</value>
+  </data>
+  <data name="ClientImageTooLarge" xml:space="preserve">
+    <value>Kuva ylittää 16 MiB:n esikatselurajan.</value>
+  </data>
+  <data name="ClientImageWorkingTree" xml:space="preserve">
+    <value>Työpuu</value>
+  </data>
+  <data name="ClientLfsForceReviewedOnly" xml:space="preserve">
+    <value>Pakotus koskee vain tarkistetun lukituksen avaamista.</value>
+  </data>
+  <data name="ClientLfsLockChanged" xml:space="preserve">
+    <value>Tarkistettu lukitus muuttui. Päivitä lukitukset ennen sen avaamista.</value>
+  </data>
+  <data name="ClientLfsLockOwned" xml:space="preserve">
+    <value>Lukitus kuuluu käyttäjälle {owner}. Poista se tarkistamalla pakotettu lukituksen avaus.</value>
+  </data>
+  <data name="ClientLfsLocksInvalid" xml:space="preserve">
+    <value>Git LFS palautti virheellisen lukitusluettelon.</value>
+  </data>
+  <data name="ClientLfsNoRemote" xml:space="preserve">
+    <value>LFS:lle ei ole määritetty Git-etätietovarastoa. Lisää etätietovarasto ennen objektien lataamista tai lukitusten hallintaa.</value>
+  </data>
+  <data name="ClientLfsRemoteAmbiguous" xml:space="preserve">
+    <value>LFS-etätietovarasto on moniselitteinen. Valitse etätietovarasto tai määritä asetus remote.lfsdefault.</value>
+  </data>
+  <data name="ClientLfsRemoteGone" xml:space="preserve">
+    <value>Valittua LFS-etätietovarastoa ei enää ole.</value>
+  </data>
+  <data name="ClientLfsReviewLock" xml:space="preserve">
+    <value>Valitse ja tarkista nykyinen lukitus ennen sen avaamista.</value>
+  </data>
+  <data name="ClientLfsStatusInvalid" xml:space="preserve">
+    <value>Git LFS palautti virheellisen tilaluettelon.</value>
+  </data>
+  <data name="ClientLfsUnknownOwner" xml:space="preserve">
+    <value>Tuntematon omistaja</value>
+  </data>
+  <data name="ClientNotSigned" xml:space="preserve">
+    <value>Ei allekirjoitettu</value>
+  </data>
+  <data name="ClientOperationChanged" xml:space="preserve">
+    <value>Git-toiminto muuttui. Päivitä ennen jatkamista.</value>
+  </data>
+  <data name="ClientOperationUnreadable" xml:space="preserve">
+    <value>Git-toiminnon tilaa ei voitu lukea.</value>
+  </data>
+  <data name="ClientOutputTooLarge" xml:space="preserve">
+    <value>Git tuotti enemmän tulostetta kuin paneeli pystyy lukemaan.</value>
+  </data>
+  <data name="ClientOutputUnreadable" xml:space="preserve">
+    <value>Git vastasi tulosteella, jota Asura ei voinut lukea. Päivitä ja yritä uudelleen.</value>
+  </data>
+  <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
+    <value>Git-paneelit tukevat paikallisia yhteyksiä ja SSH-yhteyksiä.</value>
+  </data>
+  <data name="ClientPatchDiffChanged" xml:space="preserve">
+    <value>Diff muuttui tai sitä ei voi ottaa käyttöön osittain. Päivitä ja valitse rivit uudelleen.</value>
+  </data>
+  <data name="ClientPatchNeedsCanonicalDiff" xml:space="preserve">
+    <value>Osittaiset toiminnot edellyttävät kanonista työ-diffiä. Näytä tyhjämerkkimuutokset ensin.</value>
+  </data>
+  <data name="ClientPatchTooLarge" xml:space="preserve">
+    <value>Valittu patch ylittää 1 MiB:n syöterajan. Käytä tälle muutokselle koko tiedoston toimintoja.</value>
+  </data>
+  <data name="ClientPatchWrongSide" xml:space="preserve">
+    <value>Tämä toiminto ei koske diffin valittua puolta.</value>
+  </data>
+  <data name="ClientRebaseHeadChanged" xml:space="preserve">
+    <value>HEAD muuttui rebase-suunnitelman avaamisen jälkeen. Avaa suunnitelma uudelleen ennen sen käyttöönottoa.</value>
+  </data>
+  <data name="ClientRebaseRangeChanged" xml:space="preserve">
+    <value>Rebase-alue muuttui suunnitelman avaamisen jälkeen. Avaa suunnitelma uudelleen ennen sen käyttöönottoa.</value>
+  </data>
+  <data name="ClientReflogMalformed" xml:space="preserve">
+    <value>Virheellisesti muotoiltu reflog-merkintä.</value>
+  </data>
+  <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
+    <value>Git-tietovarastot edellyttävät paikallista yhteyttä tai SSH-yhteyttä.</value>
+  </data>
+  <data name="ClientSignInCanceled" xml:space="preserve">
+    <value>Git-kirjautuminen peruutettiin.</value>
+  </data>
+  <data name="ClientSignatureExpired" xml:space="preserve">
+    <value>Allekirjoitus vanhentunut</value>
+  </data>
+  <data name="ClientSignatureInvalid" xml:space="preserve">
+    <value>Virheellinen allekirjoitus</value>
+  </data>
+  <data name="ClientSignatureUnavailable" xml:space="preserve">
+    <value>Allekirjoituksen tila ei ole saatavilla</value>
+  </data>
+  <data name="ClientSignatureUntrusted" xml:space="preserve">
+    <value>Allekirjoitus kelvollinen; avaimen luottamus tuntematon</value>
+  </data>
+  <data name="ClientSignatureUnverified" xml:space="preserve">
+    <value>Allekirjoitusta ei voitu vahvistaa</value>
+  </data>
+  <data name="ClientSignatureValid" xml:space="preserve">
+    <value>Allekirjoitus kelvollinen</value>
+  </data>
+  <data name="ClientSigningKeyExpired" xml:space="preserve">
+    <value>Allekirjoitusavain vanhentunut</value>
+  </data>
+  <data name="ClientSigningKeyRevoked" xml:space="preserve">
+    <value>Allekirjoitusavain kumottu</value>
+  </data>
+  <data name="ClientSubmoduleGone" xml:space="preserve">
+    <value>Valittu polku ei ole enää rekisteröity alimoduuli.</value>
+  </data>
+  <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
+    <value>Git palautti virheellisen alimoduulin indeksimerkinnän.</value>
+  </data>
+  <data name="ClientSubmoduleIndexTooLarge" xml:space="preserve">
+    <value>Alimoduulin indeksi ylitti tulosterajansa.</value>
+  </data>
+  <data name="ClientSubmoduleNotInitialized" xml:space="preserve">
+    <value>Alusta alimoduuli ennen sen avaamista tai revisioiden vertailua.</value>
+  </data>
+  <data name="ClientSubmoduleReplaced" xml:space="preserve">
+    <value>Alimoduulin kansio on korvattu tai se on symbolinen linkki. Päivitä ennen sen avaamista.</value>
+  </data>
+  <data name="ClientTaskAuthenticated" xml:space="preserve">
+    <value>Git suoritti todennetun toiminnon loppuun.</value>
+  </data>
+  <data name="ClientTaskOneIgnorePattern" xml:space="preserve">
+    <value>Anna yksi ohituskuvio.</value>
+  </data>
+  <data name="ClientTaskPastePatch" xml:space="preserve">
+    <value>Liitä patch ensin.</value>
+  </data>
+  <data name="ClientTaskPatchTooLarge" xml:space="preserve">
+    <value>Tämä patch ylittää 1 MiB:n syöterajan.</value>
+  </data>
+  <data name="ClientTaskStatusTiming" xml:space="preserve">
+    <value>Tila luettu: {milliseconds} ms</value>
+  </data>
+  <data name="ClientTimedOut" xml:space="preserve">
+    <value>Git ei vastannut ajoissa.</value>
+  </data>
+  <data name="ClientTreeEntryMalformed" xml:space="preserve">
+    <value>Virheellisesti muotoiltu puumerkintä.</value>
+  </data>
+  <data name="ClientUnavailable" xml:space="preserve">
+    <value>Gitiä ei voitu käynnistää tässä yhteydessä.</value>
+  </data>
+  <data name="CloneAction" xml:space="preserve">
+    <value>Kloonaa</value>
+  </data>
+  <data name="CloneChooseFolderTitle" xml:space="preserve">
+    <value>Valitse kansio kloonille</value>
+  </data>
+  <data name="CloneDestinationField" xml:space="preserve">
+    <value>Kohdepolku</value>
+  </data>
+  <data name="CloneDestinationNotEmpty" xml:space="preserve">
+    <value>Tämä kansio ei ole tyhjä. Valitse tyhjä kansio tai uusi kansion nimi.</value>
+  </data>
+  <data name="CloneDestinationNotEmptyUseFolder" xml:space="preserve">
+    <value>Tämä kansio ei ole tyhjä. Jos haluat kloonata sen sisälle uuteen kansioon, käytä polkua {path}.</value>
+  </data>
+  <data name="CloneFormTitle" xml:space="preserve">
+    <value>Kloonaa tietovarasto</value>
+  </data>
+  <data name="CloneProtocolField" xml:space="preserve">
+    <value>Protokolla</value>
+  </data>
+  <data name="CommitAccessibleSummary" xml:space="preserve">
+    <value>{subject}, tekijä {author}, {date}, {sha}</value>
+  </data>
+  <data name="CommitCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {ei committeja} one {# commit} other {# committia}}</value>
+  </data>
+  <data name="CommitNoSubject" xml:space="preserve">
+    <value>(ei otsikkoa)</value>
+  </data>
+  <data name="CommitSpellingTitle" xml:space="preserve">
+    <value>Commitin oikeinkirjoitus</value>
+  </data>
+  <data name="CommitSubjectGuide" xml:space="preserve">
+    <value>{length}/{guide} merkkiä · vain suositus</value>
+  </data>
+  <data name="CompareAction" xml:space="preserve">
+    <value>Vertaa</value>
+  </data>
+  <data name="CompareFormDetail" xml:space="preserve">
+    <value>Muutosnäkymä näyttää kohteen perusrevisiota vasten.</value>
+  </data>
+  <data name="CompareFormTitle" xml:space="preserve">
+    <value>Vertaa revisioita</value>
+  </data>
+  <data name="ComparisonLabel" xml:space="preserve">
+    <value>Verrataan: {baseRevision} → {target}</value>
+  </data>
+  <data name="ComparisonLocalChanges" xml:space="preserve">
+    <value>paikalliset muutokset</value>
+  </data>
+  <data name="ConflictAcceptCurrentDeletionButton" xml:space="preserve">
+    <value>Hyväksy nykyinen poisto</value>
+  </data>
+  <data name="ConflictAcceptIncomingDeletionButton" xml:space="preserve">
+    <value>Hyväksy saapuva poisto</value>
+  </data>
+  <data name="ConflictBaseIdentity" xml:space="preserve">
+    <value>Yhteisen kantaversion tiedosto-objekti, vaihe 1: {fileObject}</value>
+  </data>
+  <data name="ConflictBaseMissing" xml:space="preserve">
+    <value>Tätä tiedostoa ei ollut olemassa yhteisessä kantaversiossa.</value>
+  </data>
+  <data name="ConflictBaseName" xml:space="preserve">
+    <value>Perusversio</value>
+  </data>
+  <data name="ConflictBaseSegment" xml:space="preserve">
+    <value>Perusversio</value>
+  </data>
+  <data name="ConflictBaseTab" xml:space="preserve">
+    <value>Perusversio</value>
+  </data>
+  <data name="ConflictBinaryPath" xml:space="preserve">
+    <value>{path} · binääritiedosto; säilytä toinen versio tai poista se</value>
+  </data>
+  <data name="ConflictCombineCurrentAndIncomingButton" xml:space="preserve">
+    <value>Yhdistä nykyinen ja saapuva</value>
+  </data>
+  <data name="ConflictCombineTooltip" xml:space="preserve">
+    <value>Korvaa tulos nykyisellä versiolla ja sen perään tulevalla saapuvalla versiolla</value>
+  </data>
+  <data name="ConflictCommonAncestorFileObjectName" xml:space="preserve">
+    <value>Yhteisen kantaversion tiedosto-objekti</value>
+  </data>
+  <data name="ConflictCommonAncestorName" xml:space="preserve">
+    <value>Yhteinen kantaversio</value>
+  </data>
+  <data name="ConflictConflictVersionName" xml:space="preserve">
+    <value>Ristiriitaversio</value>
+  </data>
+  <data name="ConflictCurrentDeleted" xml:space="preserve">
+    <value>Tämä tiedosto poistettiin nykyisessä versiossa.</value>
+  </data>
+  <data name="ConflictCurrentIdentity" xml:space="preserve">
+    <value>Revisio: {revision}\nTiedosto-objekti, vaihe 2: {fileObject}</value>
+  </data>
+  <data name="ConflictCurrentName" xml:space="preserve">
+    <value>Nykyinen</value>
+  </data>
+  <data name="ConflictCurrentRebaseTip" xml:space="preserve">
+    <value>Haara, jonka päälle ”{branch}” rebase-siirretään</value>
+  </data>
+  <data name="ConflictCurrentRebaseTipNoBranch" xml:space="preserve">
+    <value>Haara, jonka päälle käytössä oleva haara rebase-siirretään</value>
+  </data>
+  <data name="ConflictCurrentRevisionAndFileObjectName" xml:space="preserve">
+    <value>Nykyinen revisio ja tiedosto-objekti</value>
+  </data>
+  <data name="ConflictCurrentSegment" xml:space="preserve">
+    <value>Nykyinen</value>
+  </data>
+  <data name="ConflictCurrentTab" xml:space="preserve">
+    <value>Nykyinen</value>
+  </data>
+  <data name="ConflictCurrentTip" xml:space="preserve">
+    <value>Haarassa ”{branch}” oleva versio</value>
+  </data>
+  <data name="ConflictCurrentTipNoBranch" xml:space="preserve">
+    <value>Käytössä olevassa haarassa oleva versio</value>
+  </data>
+  <data name="ConflictCurrentVersionName" xml:space="preserve">
+    <value>Nykyinen versio</value>
+  </data>
+  <data name="ConflictDeleteConfirm" xml:space="preserve">
+    <value>Poista tiedosto</value>
+  </data>
+  <data name="ConflictDeleteDetail" xml:space="preserve">
+    <value>Tiedosto poistetaan työpuusta ja poisto merkitään ratkaisuksi.</value>
+  </data>
+  <data name="ConflictDeleteFileButton" xml:space="preserve">
+    <value>Poista tiedosto…</value>
+  </data>
+  <data name="ConflictDeleteHeading" xml:space="preserve">
+    <value>Poistetaanko ”{name}”?</value>
+  </data>
+  <data name="ConflictDeleteNotice" xml:space="preserve">
+    <value>Molemmat versiot säilyvät tietovaraston historiassa.</value>
+  </data>
+  <data name="ConflictIncomingDeleted" xml:space="preserve">
+    <value>Tämä tiedosto poistettiin saapuvassa versiossa.</value>
+  </data>
+  <data name="ConflictIncomingIdentity" xml:space="preserve">
+    <value>Revisio: {revision}\nTiedosto-objekti, vaihe 3: {fileObject}</value>
+  </data>
+  <data name="ConflictIncomingName" xml:space="preserve">
+    <value>Saapuva</value>
+  </data>
+  <data name="ConflictIncomingRebaseTip" xml:space="preserve">
+    <value>Uudelleentoistettava commit</value>
+  </data>
+  <data name="ConflictIncomingRevisionAndFileObjectName" xml:space="preserve">
+    <value>Saapuva revisio ja tiedosto-objekti</value>
+  </data>
+  <data name="ConflictIncomingSegment" xml:space="preserve">
+    <value>Saapuva</value>
+  </data>
+  <data name="ConflictIncomingTab" xml:space="preserve">
+    <value>Saapuva</value>
+  </data>
+  <data name="ConflictIncomingTip" xml:space="preserve">
+    <value>Ristiriidan toiselta puolelta tuleva versio</value>
+  </data>
+  <data name="ConflictIncomingVersionName" xml:space="preserve">
+    <value>Saapuva versio</value>
+  </data>
+  <data name="ConflictKeepCurrentButton" xml:space="preserve">
+    <value>Säilytä nykyinen</value>
+  </data>
+  <data name="ConflictKeepIncomingButton" xml:space="preserve">
+    <value>Säilytä saapuva</value>
+  </data>
+  <data name="ConflictNoIncomingCommit" xml:space="preserve">
+    <value>ei liity tunnettuun saapuvaan commitiin</value>
+  </data>
+  <data name="ConflictNotAvailable" xml:space="preserve">
+    <value>ei saatavilla</value>
+  </data>
+  <data name="ConflictObjectAbsent" xml:space="preserve">
+    <value>puuttuu</value>
+  </data>
+  <data name="ConflictResolveConflictTitle" xml:space="preserve">
+    <value>Ratkaise ristiriita</value>
+  </data>
+  <data name="ConflictResolvedFileContentName" xml:space="preserve">
+    <value>Ratkaistun tiedoston sisältö</value>
+  </data>
+  <data name="ConflictResultName" xml:space="preserve">
+    <value>Tulos</value>
+  </data>
+  <data name="ConflictResultSegment" xml:space="preserve">
+    <value>Tulos</value>
+  </data>
+  <data name="ConflictResultTab" xml:space="preserve">
+    <value>Tulos</value>
+  </data>
+  <data name="ConflictSaveAndMarkResolvedButton" xml:space="preserve">
+    <value>Tallenna ja merkitse ratkaistuksi</value>
+  </data>
+  <data name="ConflictTheFileAsItWasWhereTooltip" xml:space="preserve">
+    <value>Tiedosto sellaisena kuin se oli kohdassa, jossa haarat erkanivat</value>
+  </data>
+  <data name="CreateBranchAction" xml:space="preserve">
+    <value>Luo haara</value>
+  </data>
+  <data name="CreateBranchFormDetail" xml:space="preserve">
+    <value>Luo haara valitun revision kohdalle ja ota se halutessasi käyttöön.</value>
+  </data>
+  <data name="CreateBranchFormTitle" xml:space="preserve">
+    <value>Luo haara revisioon</value>
+  </data>
+  <data name="CreateRepositoryConnectionDetail" xml:space="preserve">
+    <value>Yhteys: {name}</value>
+  </data>
+  <data name="CredentialGitPasswordOrAccessTokenName" xml:space="preserve">
+    <value>Git-salasana tai käyttöoikeustunnus</value>
+  </data>
+  <data name="CredentialGitUsernameName" xml:space="preserve">
+    <value>Git-käyttäjänimi</value>
+  </data>
+  <data name="CredentialPasswordEmpty" xml:space="preserve">
+    <value>Anna salasana tai tunnus.</value>
+  </data>
+  <data name="CredentialPasswordLineBreak" xml:space="preserve">
+    <value>Anna salasana tai tunnus ilman rivinvaihtoja.</value>
+  </data>
+  <data name="CredentialPasswordOrAccessTokenLabel" xml:space="preserve">
+    <value>Salasana tai käyttöoikeustunnus</value>
+  </data>
+  <data name="CredentialRejectedSubtitle" xml:space="preserve">
+    <value>Tallennetut tunnistetiedot kohteelle {host} eivät toimineet. Yritä uudelleen antamalla käyttäjänimi ja salasana tai käyttöoikeustunnus.</value>
+  </data>
+  <data name="CredentialSignInButton" xml:space="preserve">
+    <value>Kirjaudu sisään</value>
+  </data>
+  <data name="CredentialSignInToGitTitle" xml:space="preserve">
+    <value>Kirjaudu Gitiin</value>
+  </data>
+  <data name="CredentialSubtitle" xml:space="preserve">
+    <value>Jatka antamalla käyttäjänimesi ja salasanasi tai henkilökohtainen käyttöoikeustunnuksesi kohteelle {host}.</value>
+  </data>
+  <data name="CredentialUsernameEmpty" xml:space="preserve">
+    <value>Anna käyttäjänimi.</value>
+  </data>
+  <data name="CredentialUsernameLineBreak" xml:space="preserve">
+    <value>Anna käyttäjänimi ilman rivinvaihtoja.</value>
+  </data>
+  <data name="CurrentRevisionField" xml:space="preserve">
+    <value>Nykyinen revisio</value>
+  </data>
+  <data name="CustomCommandArgumentsField" xml:space="preserve">
+    <value>Argumentit, yksi riviä kohti</value>
+  </data>
+  <data name="CustomCommandDeleteAction" xml:space="preserve">
+    <value>Poista komento</value>
+  </data>
+  <data name="CustomCommandDeleteChoice" xml:space="preserve">
+    <value>Poista tallennettu komento</value>
+  </data>
+  <data name="CustomCommandExecutableField" xml:space="preserve">
+    <value>Suoritettava ohjelma</value>
+  </data>
+  <data name="CustomCommandField" xml:space="preserve">
+    <value>Komento</value>
+  </data>
+  <data name="CustomCommandFormDetail" xml:space="preserve">
+    <value>Yhteys: {name}. Tietovarasto: {path}. Kukin argumentti on omalla rivillään. Paikkamerkit: '{repository}', '{path}', '{revision}'. Suoritetaan suoraan tietovaraston kansiossa. Tarkista ennen suorittamista.</value>
+  </data>
+  <data name="CustomCommandFormTitle" xml:space="preserve">
+    <value>Suorita tietovarastokomento</value>
+  </data>
+  <data name="CustomCommandNewChoice" xml:space="preserve">
+    <value>Uusi komento</value>
+  </data>
+  <data name="CustomCommandOutputTitle" xml:space="preserve">
+    <value>Tietovarastokomennon tuloste</value>
+  </data>
+  <data name="CustomCommandPickAction" xml:space="preserve">
+    <value>Jatka…</value>
+  </data>
+  <data name="CustomCommandPickDetail" xml:space="preserve">
+    <value>Valitse tallennettu komento tai määritä uusi.</value>
+  </data>
+  <data name="CustomCommandPickTitle" xml:space="preserve">
+    <value>Tietovarastokomennot</value>
+  </data>
+  <data name="CustomCommandRunAction" xml:space="preserve">
+    <value>Suorita</value>
+  </data>
+  <data name="CustomCommandRunChoice" xml:space="preserve">
+    <value>Suorita</value>
+  </data>
+  <data name="CustomCommandSaveAsField" xml:space="preserve">
+    <value>Tallenna nimellä (valinnainen)</value>
+  </data>
+  <data name="CustomCommandSaveChoice" xml:space="preserve">
+    <value>Tallenna suorittamatta</value>
+  </data>
+  <data name="CustomCommandWhenDoneField" xml:space="preserve">
+    <value>Kun valmis</value>
+  </data>
+  <data name="DiffAddedLineSummary" xml:space="preserve">
+    <value>Lisätty rivi {line}: {text}</value>
+  </data>
+  <data name="DiffBinaryFileDetail" xml:space="preserve">
+    <value>Tällä muutoksella ei ole rivikohtaista vertailua.</value>
+  </data>
+  <data name="DiffBinaryFileTitle" xml:space="preserve">
+    <value>Binääritiedosto</value>
+  </data>
+  <data name="DiffContextLineSummary" xml:space="preserve">
+    <value>Konteksti, vanha rivi {oldLine}, uusi rivi {newLine}: {text}</value>
+  </data>
+  <data name="DiffDiffLinesName" xml:space="preserve">
+    <value>Diff-rivit</value>
+  </data>
+  <data name="DiffDiscardLinesConfirm" xml:space="preserve">
+    <value>Hylkää valinta</value>
+  </data>
+  <data name="DiffDiscardLinesDetail" xml:space="preserve">
+    <value>Tiedoston ”{name}” valitut muokkaukset palautuvat viimeksi valmisteltuun tai commitoituun sisältöönsä.</value>
+  </data>
+  <data name="DiffDiscardLinesDetailNoName" xml:space="preserve">
+    <value>Tämän tiedoston valitut muokkaukset palautuvat viimeksi valmisteltuun tai commitoituun sisältöönsä.</value>
+  </data>
+  <data name="DiffDiscardLinesHeading" xml:space="preserve">
+    <value>Hylätäänkö valitut rivit?</value>
+  </data>
+  <data name="DiffDiscardLinesNotice" xml:space="preserve">
+    <value>Tätä toimintoa ei voi kumota.</value>
+  </data>
+  <data name="DiffDiscardSelectionButton" xml:space="preserve">
+    <value>Hylkää valinta…</value>
+  </data>
+  <data name="DiffFindInDiffName" xml:space="preserve">
+    <value>Etsi diffistä</value>
+  </data>
+  <data name="DiffFindInDiffWatermark" xml:space="preserve">
+    <value>Etsi diffistä</value>
+  </data>
+  <data name="DiffHighlightWordChangesMenu" xml:space="preserve">
+    <value>Korosta sanamuutokset</value>
+  </data>
+  <data name="DiffHowTheComparisonIsDrawnTooltip" xml:space="preserve">
+    <value>Miten vertailu esitetään</value>
+  </data>
+  <data name="DiffHunkHeaderSummary" xml:space="preserve">
+    <value>Hunk-otsikko: {text}</value>
+  </data>
+  <data name="DiffHunkSummary" xml:space="preserve">
+    <value>Hunk {number, number}: {text}</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesName" xml:space="preserve">
+    <value>Ohita tyhjämerkkimuutokset</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesTooltip" xml:space="preserve">
+    <value>Ohita tyhjämerkkimuutokset</value>
+  </data>
+  <data name="DiffNextChangeName" xml:space="preserve">
+    <value>Seuraava muutos</value>
+  </data>
+  <data name="DiffNextFileName" xml:space="preserve">
+    <value>Seuraava tiedosto</value>
+  </data>
+  <data name="DiffNextMatchName" xml:space="preserve">
+    <value>Seuraava osuma</value>
+  </data>
+  <data name="DiffNoDiffSelectedBody" xml:space="preserve">
+    <value>Valitse muutos vertaillaksesi sen versioita.</value>
+  </data>
+  <data name="DiffNoDiffSelectedHeading" xml:space="preserve">
+    <value>Diffiä ei ole valittu</value>
+  </data>
+  <data name="DiffPreviousChangeName" xml:space="preserve">
+    <value>Edellinen muutos</value>
+  </data>
+  <data name="DiffPreviousFileName" xml:space="preserve">
+    <value>Edellinen tiedosto</value>
+  </data>
+  <data name="DiffPreviousMatchName" xml:space="preserve">
+    <value>Edellinen osuma</value>
+  </data>
+  <data name="DiffReadingDiffHeading" xml:space="preserve">
+    <value>Luetaan diffiä…</value>
+  </data>
+  <data name="DiffRemovedLineSummary" xml:space="preserve">
+    <value>Poistettu rivi {line}: {text}</value>
+  </data>
+  <data name="DiffShowInvisibleCharactersMenu" xml:space="preserve">
+    <value>Näytä näkymättömät merkit</value>
+  </data>
+  <data name="DiffShowWholeFileMenu" xml:space="preserve">
+    <value>Näytä koko tiedosto</value>
+  </data>
+  <data name="DiffSideAddedNewLine" xml:space="preserve">
+    <value>Lisätty uusi rivi {line}: {text}</value>
+  </data>
+  <data name="DiffSideBySideComparisonName" xml:space="preserve">
+    <value>Rinnakkaisvertailu</value>
+  </data>
+  <data name="DiffSideBySideComparisonTooltip" xml:space="preserve">
+    <value>Rinnakkaisvertailu</value>
+  </data>
+  <data name="DiffSideBySideDiffLinesName" xml:space="preserve">
+    <value>Rinnakkaiset diff-rivit</value>
+  </data>
+  <data name="DiffSideContextNewLine" xml:space="preserve">
+    <value>Kontekstin uusi rivi {line}: {text}</value>
+  </data>
+  <data name="DiffSideContextOldLine" xml:space="preserve">
+    <value>Kontekstin vanha rivi {line}: {text}</value>
+  </data>
+  <data name="DiffSideRemovedOldLine" xml:space="preserve">
+    <value>Poistettu vanha rivi {line}: {text}</value>
+  </data>
+  <data name="DiffStageSelectionButton" xml:space="preserve">
+    <value>Valmistele valinta</value>
+  </data>
+  <data name="DiffTruncatedChip" xml:space="preserve">
+    <value>Katkaistu</value>
+  </data>
+  <data name="DiffUnstageSelectionButton" xml:space="preserve">
+    <value>Poista valinta valmistelusta</value>
+  </data>
+  <data name="DiffViewLabel" xml:space="preserve">
+    <value>Näkymä</value>
+  </data>
+  <data name="DiffViewName" xml:space="preserve">
+    <value>Näkymä</value>
+  </data>
+  <data name="DiffWrapLinesMenu" xml:space="preserve">
+    <value>Rivitä rivit</value>
+  </data>
+  <data name="DiscardChangesButton" xml:space="preserve">
+    <value>{count, plural, one {Hylkää muutos} other {Hylkää muutokset}}</value>
+  </data>
+  <data name="DiscardChangesDetail" xml:space="preserve">
+    <value>{count, plural, one {”{path}” palautuu viimeksi valmisteltuun tai commitoituun sisältöönsä; seuraamaton tiedosto poistetaan.} other {”{path}” ja {more, number} muuta palautuvat viimeksi valmisteltuun tai commitoituun sisältöönsä; seuraamattomat tiedostot poistetaan.}}</value>
+  </data>
+  <data name="DiscardChangesHeading" xml:space="preserve">
+    <value>{count, plural, one {Hylätäänkö tämä muutos?} other {Hylätäänkö # muutosta?}}</value>
+  </data>
+  <data name="DraftRestoreFailed" xml:space="preserve">
+    <value>Asura ei voinut palauttaa kirjoittamaasi commit-viestiä.</value>
+  </data>
+  <data name="DraftSaveFailed" xml:space="preserve">
+    <value>Commit-viestisi on edelleen tässä paneelissa, mutta Asura ei voinut tallentaa siitä kopiota. Tee commit tai kopioi viesti ennen kuin suljet paneelin.</value>
+  </data>
+  <data name="EditRemoteTitle" xml:space="preserve">
+    <value>Muokkaa etätietovarastoa</value>
+  </data>
+  <data name="ExecutableEmpty" xml:space="preserve">
+    <value>Anna komennon nimi, kuten git, tai täydellinen polku.</value>
+  </data>
+  <data name="ExecutableHyphen" xml:space="preserve">
+    <value>Anna komennon nimi tai polku. Se ei voi alkaa yhdysmerkillä.</value>
+  </data>
+  <data name="ExecutableLineBreak" xml:space="preserve">
+    <value>Anna komennon nimi tai polku yhdellä rivillä.</value>
+  </data>
+  <data name="FetchPruneOption" xml:space="preserve">
+    <value>Siivoa poistetut etähaarat</value>
+  </data>
+  <data name="FileHistoryAction" xml:space="preserve">
+    <value>Näytä historia</value>
+  </data>
+  <data name="FileHistoryBinary" xml:space="preserve">
+    <value>Binääritiedosto. Käytä kuvavertailua tai tallenna tämä revisio.</value>
+  </data>
+  <data name="FileHistoryBlameName" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameSegment" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameTab" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryChangesName" xml:space="preserve">
+    <value>Muutokset</value>
+  </data>
+  <data name="FileHistoryChangesSegment" xml:space="preserve">
+    <value>Muutokset</value>
+  </data>
+  <data name="FileHistoryChangesTab" xml:space="preserve">
+    <value>Muutokset</value>
+  </data>
+  <data name="FileHistoryCopyPatchButton" xml:space="preserve">
+    <value>Kopioi patch</value>
+  </data>
+  <data name="FileHistoryFileHistoryTitle" xml:space="preserve">
+    <value>Tiedostohistoria</value>
+  </data>
+  <data name="FileHistoryFileName" xml:space="preserve">
+    <value>Tiedosto</value>
+  </data>
+  <data name="FileHistoryFileRevisionsName" xml:space="preserve">
+    <value>Tiedoston revisiot</value>
+  </data>
+  <data name="FileHistoryFileSegment" xml:space="preserve">
+    <value>Tiedosto</value>
+  </data>
+  <data name="FileHistoryFileTab" xml:space="preserve">
+    <value>Tiedosto</value>
+  </data>
+  <data name="FileHistoryFolder" xml:space="preserve">
+    <value>Kansion historia. Tarkastele tiedoston tallennettua sisältöä tai blame-tietoja valitsemalla tiedosto Git-puusta.</value>
+  </data>
+  <data name="FileHistoryFormDetail" xml:space="preserve">
+    <value>Seuraa yhtä seurattua tiedostoa uudelleennimeämisten yli.</value>
+  </data>
+  <data name="FileHistoryFormTitle" xml:space="preserve">
+    <value>Tiedostohistoria</value>
+  </data>
+  <data name="FileHistoryHistoryOfSelectedLinesButton" xml:space="preserve">
+    <value>Valittujen rivien historia…</value>
+  </data>
+  <data name="FileHistoryLineAttributionName" xml:space="preserve">
+    <value>Rivien tekijätiedot</value>
+  </data>
+  <data name="FileHistoryLoadMoreRevisionsButton" xml:space="preserve">
+    <value>Lataa lisää revisioita</value>
+  </data>
+  <data name="FileHistoryOpenResponsibleCommitName" xml:space="preserve">
+    <value>Avaa vastaava commit</value>
+  </data>
+  <data name="FileHistoryRevisionViewName" xml:space="preserve">
+    <value>Revisionäkymä</value>
+  </data>
+  <data name="FileHistorySaveRevisionButton" xml:space="preserve">
+    <value>Tallenna revisio…</value>
+  </data>
+  <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
+    <value>Näytä commit paneelissa</value>
+  </data>
+  <data name="FileHistoryStartingRevisionName" xml:space="preserve">
+    <value>Tiedostohistorian aloitusrevisio</value>
+  </data>
+  <data name="FileHistorySubtitle" xml:space="preserve">
+    <value>Seuraa revisioita, vertaa muutoksia ja jäljitä rivit niiden committeihin.</value>
+  </data>
+  <data name="FilePathField" xml:space="preserve">
+    <value>Tiedostopolku</value>
+  </data>
+  <data name="FirstLineField" xml:space="preserve">
+    <value>Ensimmäinen rivi</value>
+  </data>
+  <data name="FolderPickerChooseButton" xml:space="preserve">
+    <value>Valitse</value>
+  </data>
+  <data name="FolderSummaryCollapsed" xml:space="preserve">
+    <value>Kansio {path}, tiivistetty</value>
+  </data>
+  <data name="FolderSummaryExpanded" xml:space="preserve">
+    <value>Kansio {path}, laajennettu</value>
+  </data>
+  <data name="ForcePushConfirm" xml:space="preserve">
+    <value>Pakota push</value>
+  </data>
+  <data name="ForcePushDetail" xml:space="preserve">
+    <value>{source} korvaa etähaaran. Etätietovarastossa olevat commitit, jotka eivät sisälly siihen, poistuvat haarasta.</value>
+  </data>
+  <data name="ForcePushEllipsisAction" xml:space="preserve">
+    <value>Pakota push…</value>
+  </data>
+  <data name="ForcePushExpectedNotice" xml:space="preserve">
+    <value>Odotettu etärevisio: {sha}. Git hylkää pushin, jos kyseinen revisio muuttuu.</value>
+  </data>
+  <data name="ForcePushHeading" xml:space="preserve">
+    <value>Pakotetaanko push kohteeseen ”{remote}/{branch}”?</value>
+  </data>
+  <data name="ForcePushNeedsDestination" xml:space="preserve">
+    <value>Pakotettu push (force with lease) edellyttää kohdehaaraa, jotta voit tarkistaa odotetun etärevision.</value>
+  </data>
+  <data name="ForcePushNewBranchNotice" xml:space="preserve">
+    <value>Haaraa ei ole vielä etätietovarastossa. Git hylkää pushin, jos se ilmestyy sinne ennen sitä.</value>
+  </data>
+  <data name="GitFlowActionContinue" xml:space="preserve">
+    <value>Jatka</value>
+  </data>
+  <data name="GitFlowActionDiscardFinish" xml:space="preserve">
+    <value>Hylkää viimeistely</value>
+  </data>
+  <data name="GitFlowActionFinish" xml:space="preserve">
+    <value>Viimeistele</value>
+  </data>
+  <data name="GitFlowActionHeading" xml:space="preserve">
+    <value>{action, select, Initialize {Alustetaanko {topic}?} Start {Aloitetaanko {topic}?} Finish {Viimeistelläänkö {topic}?} Publish {Julkaistaanko {topic}?} CancelFinish {Hylätäänkö viimeistely kohteelle {topic}?} other {Jatketaanko kohdetta {topic}?}}</value>
+  </data>
+  <data name="GitFlowActionInitialize" xml:space="preserve">
+    <value>Alusta</value>
+  </data>
+  <data name="GitFlowActionPublish" xml:space="preserve">
+    <value>Julkaise</value>
+  </data>
+  <data name="GitFlowActionStart" xml:space="preserve">
+    <value>Aloita</value>
+  </data>
+  <data name="GitFlowBranchKindField" xml:space="preserve">
+    <value>Haaran tyyppi</value>
+  </data>
+  <data name="GitFlowCompletedSteps" xml:space="preserve">
+    <value>{total, plural, one {{completed, number} / # vaiheesta on jo suoritettu.} other {{completed, number} / # vaiheesta on jo suoritettu.}}</value>
+  </data>
+  <data name="GitFlowDevelopBranchField" xml:space="preserve">
+    <value>Kehityshaara</value>
+  </data>
+  <data name="GitFlowDiscardPendingHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Hylätäänkö feature-haaran ”{name}” keskeneräinen viimeistely?} Release {Hylätäänkö release-haaran ”{name}” keskeneräinen viimeistely?} Hotfix {Hylätäänkö hotfix-haaran ”{name}” keskeneräinen viimeistely?} other {Hylätäänkö haaran ”{name}” keskeneräinen viimeistely?}}</value>
+  </data>
+  <data name="GitFlowDiscardPendingNotice" xml:space="preserve">
+    <value>Tämä hylkää tallennetun viimeistelysuunnitelman. Valmiit yhdistämiset ja tagit säilyvät. Keskeytä mahdolliset käynnissä olevat Git-toiminnot erikseen.</value>
+  </data>
+  <data name="GitFlowDiscardPlanConfirm" xml:space="preserve">
+    <value>Hylkää suunnitelma</value>
+  </data>
+  <data name="GitFlowFeaturePrefixField" xml:space="preserve">
+    <value>Feature-etuliite</value>
+  </data>
+  <data name="GitFlowFormDetail" xml:space="preserve">
+    <value>Viimeistely yhdistää feature-haarat develop-haaraan. Release- tai hotfix-haaran viimeistely yhdistää myös main-haaraan ja luo versiotagin. Kukin vaihe pysähtyy virheeseen; ratkaise ristiriidat ennen jatkamista.</value>
+  </data>
+  <data name="GitFlowFormTitle" xml:space="preserve">
+    <value>{action, select, Initialize {Git Flow · Alusta} Start {Git Flow · Aloita} Finish {Git Flow · Viimeistele} Publish {Git Flow · Julkaise} CancelFinish {Git Flow · Hylkää viimeistely} other {Git Flow · Jatka}}</value>
+  </data>
+  <data name="GitFlowHotfixPrefixField" xml:space="preserve">
+    <value>Hotfix-etuliite</value>
+  </data>
+  <data name="GitFlowKindFeature" xml:space="preserve">
+    <value>Feature</value>
+  </data>
+  <data name="GitFlowKindHotfix" xml:space="preserve">
+    <value>Hotfix</value>
+  </data>
+  <data name="GitFlowKindRelease" xml:space="preserve">
+    <value>Release</value>
+  </data>
+  <data name="GitFlowMainBranchField" xml:space="preserve">
+    <value>Päähaara</value>
+  </data>
+  <data name="GitFlowNameField" xml:space="preserve">
+    <value>Nimi / versio</value>
+  </data>
+  <data name="GitFlowPendingLabel" xml:space="preserve">
+    <value>{kind, select, Feature {Git Flow -viimeistely · Feature {name} · {completed}/{total} vaihetta suoritettu} Release {Git Flow -viimeistely · Release {name} · {completed}/{total} vaihetta suoritettu} Hotfix {Git Flow -viimeistely · Hotfix {name} · {completed}/{total} vaihetta suoritettu} other {Git Flow -viimeistely · {identifier} {name} · {completed}/{total} vaihetta suoritettu}}</value>
+  </data>
+  <data name="GitFlowPendingReadFailed" xml:space="preserve">
+    <value>Git Flow -viimeistelyä ei voitu lukea</value>
+  </data>
+  <data name="GitFlowPreviewNotice" xml:space="preserve">
+    <value>Tietovarasto: {path}\nGit Flow pysähtyy virheeseen. Ratkaise ja jatka käynnissä olevaa yhdistämistä ennen tämän tallennetun suunnitelman jatkamista.</value>
+  </data>
+  <data name="GitFlowReleasePrefixField" xml:space="preserve">
+    <value>Release-etuliite</value>
+  </data>
+  <data name="GitFlowRemoteField" xml:space="preserve">
+    <value>Julkaisun etätietovarasto</value>
+  </data>
+  <data name="GitFlowResumeFinishConfirm" xml:space="preserve">
+    <value>Jatka viimeistelyä</value>
+  </data>
+  <data name="GitFlowResumeHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Jatketaanko feature-haaran ”{name}” viimeistelyä?} Release {Jatketaanko release-haaran ”{name}” viimeistelyä?} Hotfix {Jatketaanko hotfix-haaran ”{name}” viimeistelyä?} other {Jatketaanko haaran ”{name}” viimeistelyä?}}</value>
+  </data>
+  <data name="GitFlowReviewAction" xml:space="preserve">
+    <value>Tarkista vaiheet…</value>
+  </data>
+  <data name="GitFlowReviewedSource" xml:space="preserve">
+    <value>Tarkistettu lähde: {revision}</value>
+  </data>
+  <data name="GitFlowStepCheckOut" xml:space="preserve">
+    <value>Siirry haaraan {branch}</value>
+  </data>
+  <data name="GitFlowStepCompleted" xml:space="preserve">
+    <value>Suoritettu · {step}</value>
+  </data>
+  <data name="GitFlowStepConfigure" xml:space="preserve">
+    <value>Määritä Git Flow: päähaara {main}, kehityshaara {develop}</value>
+  </data>
+  <data name="GitFlowStepCreateDevelop" xml:space="preserve">
+    <value>Luo {develop} haarasta {main}, jos sitä ei ole olemassa</value>
+  </data>
+  <data name="GitFlowStepCreateTopic" xml:space="preserve">
+    <value>Luo {topic} haarasta {start} ja ota se käyttöön</value>
+  </data>
+  <data name="GitFlowStepDeleteBranch" xml:space="preserve">
+    <value>Poista paikallinen haara {topic}</value>
+  </data>
+  <data name="GitFlowStepMerge" xml:space="preserve">
+    <value>Yhdistä {topic} haaraan {branch} yhdistämiscommitilla</value>
+  </data>
+  <data name="GitFlowStepPublish" xml:space="preserve">
+    <value>Pushaa {topic} kohteeseen {remote} ja aseta sen upstream-haara</value>
+  </data>
+  <data name="GitFlowStepTag" xml:space="preserve">
+    <value>Luo annotoitu tagi {name} valmiiseen main-yhdistämiseen</value>
+  </data>
+  <data name="GitHostingProviderGitHub" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="GitHostingProviderGitLab" xml:space="preserve">
+    <value>GitLab</value>
+  </data>
+  <data name="GitRebaseActionDrop" xml:space="preserve">
+    <value>Hylkää</value>
+  </data>
+  <data name="GitRebaseActionEdit" xml:space="preserve">
+    <value>Muokkaa</value>
+  </data>
+  <data name="GitRebaseActionFixup" xml:space="preserve">
+    <value>Fixup</value>
+  </data>
+  <data name="GitRebaseActionPick" xml:space="preserve">
+    <value>Valitse</value>
+  </data>
+  <data name="GitRebaseActionReword" xml:space="preserve">
+    <value>Muuta viestiä</value>
+  </data>
+  <data name="GitRebaseActionSquash" xml:space="preserve">
+    <value>Yhdistä</value>
+  </data>
+  <data name="HistoryActionNotice" xml:space="preserve">
+    <value>Tämä toiminto koskee nykyistä käytössä olevaa haaraa {branch}. Mahdolliset ristiriidat jäävät paneeliin ratkaistaviksi.</value>
+  </data>
+  <data name="HistoryConfirmHeading" xml:space="preserve">
+    <value>{action, select, SoftReset {{count, plural, =1 {Pehmeä reset kohteelle {sha}?} other {Pehmeä reset # commitille?}}} MixedReset {{count, plural, =1 {Mixed reset kohteelle {sha}?} other {Mixed reset # commitille?}}} HardReset {{count, plural, =1 {Kova reset kohteelle {sha}?} other {Kova reset # commitille?}}} CherryPick {{count, plural, =1 {Cherry-pick kohteelle {sha}?} other {Cherry-pick # commitille?}}} Checkout {{count, plural, =1 {Otetaanko {sha} käyttöön?} other {Otetaanko # committia käyttöön?}}} other {{count, plural, =1 {Kumotaanko {sha}?} other {Kumotaanko # committia?}}}}</value>
+  </data>
+  <data name="HistoryConfirmVerb" xml:space="preserve">
+    <value>{action, select, SoftReset {Pehmeä reset} MixedReset {Mixed reset} HardReset {Kova reset} CherryPick {Cherry-pick} Checkout {Ota käyttöön} other {Kumoa}}</value>
+  </data>
+  <data name="HostingAccountRemoved" xml:space="preserve">
+    <value>Tili poistettu Asurasta.</value>
+  </data>
+  <data name="HostingCloneRepositoryButton" xml:space="preserve">
+    <value>Kloonaa tietovarasto…</value>
+  </data>
+  <data name="HostingCloneTitle" xml:space="preserve">
+    <value>Kloonaa {name}</value>
+  </data>
+  <data name="HostingEnterApiAddress" xml:space="preserve">
+    <value>Anna palveluntarjoajan HTTPS-pohjainen API-perus-URL.</value>
+  </data>
+  <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
+    <value>Suodata palvelun tietovarastoja</value>
+  </data>
+  <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
+    <value>Suodata tietovarastoja</value>
+  </data>
+  <data name="HostingHostingAccountName" xml:space="preserve">
+    <value>Palvelutili</value>
+  </data>
+  <data name="HostingHostingProviderName" xml:space="preserve">
+    <value>Palveluntarjoaja</value>
+  </data>
+  <data name="HostingHostingRepositoriesName" xml:space="preserve">
+    <value>Palvelun tietovarastot</value>
+  </data>
+  <data name="HostingLoadHint" xml:space="preserve">
+    <value>Luettele tämän tilin tietovarastot valitsemalla Lataa tietovarastot.</value>
+  </data>
+  <data name="HostingLoadMoreButton" xml:space="preserve">
+    <value>Lataa lisää</value>
+  </data>
+  <data name="HostingLoadRepositoriesButton" xml:space="preserve">
+    <value>Lataa tietovarastot</value>
+  </data>
+  <data name="HostingLoadStarredHint" xml:space="preserve">
+    <value>Luettele tämän tilin tähdellä merkityt tietovarastot valitsemalla Lataa tietovarastot.</value>
+  </data>
+  <data name="HostingNoMatches" xml:space="preserve">
+    <value>Mikään tietovarasto ei vastaa hakua ”{filter}”.</value>
+  </data>
+  <data name="HostingNoRepositories" xml:space="preserve">
+    <value>Tällä tilillä ei ole tietovarastoja.</value>
+  </data>
+  <data name="HostingNoStarred" xml:space="preserve">
+    <value>Tämä tili ei ole merkinnyt yhtään tietovarastoa tähdellä.</value>
+  </data>
+  <data name="HostingPrivateLabel" xml:space="preserve">
+    <value>Yksityinen</value>
+  </data>
+  <data name="HostingProviderAPIBaseURLName" xml:space="preserve">
+    <value>Palveluntarjoajan API-perus-URL</value>
+  </data>
+  <data name="HostingRemoveAccountButton" xml:space="preserve">
+    <value>Poista tili…</value>
+  </data>
+  <data name="HostingRemoveAccountConfirm" xml:space="preserve">
+    <value>Poista tili</value>
+  </data>
+  <data name="HostingRemoveAccountDetail" xml:space="preserve">
+    <value>Asura unohtaa tämän {provider}-tilin ja poistaa sen tokenin kohteesta {store}.</value>
+  </data>
+  <data name="HostingRemoveAccountHeading" xml:space="preserve">
+    <value>Poistetaanko ”{username}” Asurasta?</value>
+  </data>
+  <data name="HostingRemoveAccountNotice" xml:space="preserve">
+    <value>Palvelussa olevaa tiliä ei muuteta. Lisää se takaisin kirjautumalla uudelleen.</value>
+  </data>
+  <data name="HostingRepositoriesMoreAvailable" xml:space="preserve">
+    <value>{repositories} · lisää saatavilla</value>
+  </data>
+  <data name="HostingRequestCanceled" xml:space="preserve">
+    <value>Tietovarastopyyntö peruutettiin tai aikakatkaistiin.</value>
+  </data>
+  <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
+    <value>Tallennettu palvelutili</value>
+  </data>
+  <data name="HostingSignInButton" xml:space="preserve">
+    <value>Kirjaudu sisään…</value>
+  </data>
+  <data name="HostingSignInHint" xml:space="preserve">
+    <value>Luettele tietovarastot kirjautumalla palvelutilille.</value>
+  </data>
+  <data name="HostingStarredOnlyOption" xml:space="preserve">
+    <value>Vain tähdellä merkityt</value>
+  </data>
+  <data name="HostingSubtitle" xml:space="preserve">
+    <value>Selaa tilisi tietovarastoja ja tähdellä merkittyjä projekteja. Tunnistetiedot säilyvät kohteessa {store}, ja pyynnöt käyttävät yhteyden verkkoreittiä.</value>
+  </data>
+  <data name="HostingTitle" xml:space="preserve">
+    <value>Palvelutilit ja tietovarastot</value>
+  </data>
+  <data name="IdentityFormDetail" xml:space="preserve">
+    <value>Nämä ovat voimassa olevat Git-asetukset, mukaan lukien yleiset arvot. Tietovaraston ohitukset koskevat vain tätä tietovarastoa. Jos allekirjoitus epäonnistuu, commit-viestisi säilytetään.</value>
+  </data>
+  <data name="IdentityFormTitle" xml:space="preserve">
+    <value>Tietovaraston identiteetti ja allekirjoitus</value>
+  </data>
+  <data name="IdentityInheritGlobal" xml:space="preserve">
+    <value>Peri yleiset asetukset</value>
+  </data>
+  <data name="IdentityRepositoryOverrides" xml:space="preserve">
+    <value>Tietovaraston ohitukset</value>
+  </data>
+  <data name="IdentitySourceField" xml:space="preserve">
+    <value>Asetusten lähde</value>
+  </data>
+  <data name="IgnoreFilesAction" xml:space="preserve">
+    <value>Lisää .gitignore-tiedostoon</value>
+  </data>
+  <data name="IgnoreFilesFormDetail" xml:space="preserve">
+    <value>Lisää tämä kuvio .gitignore-tiedoston loppuun. Jo seurannassa olevat tiedostot pysyvät seurattuina.</value>
+  </data>
+  <data name="IgnoreFilesFormTitle" xml:space="preserve">
+    <value>Ohita työtiedostot</value>
+  </data>
+  <data name="IgnorePatternField" xml:space="preserve">
+    <value>Ohituskuvio</value>
+  </data>
+  <data name="ImageDiffChangedPixels" xml:space="preserve">
+    <value>Muuttuneet pikselit näytetyssä esikatselussa, mukaan lukien läpinäkyvyys</value>
+  </data>
+  <data name="ImageDiffComparing" xml:space="preserve">
+    <value>Verrataan esikatselun pikseleitä…</value>
+  </data>
+  <data name="ImageDiffComparisonUnavailable" xml:space="preserve">
+    <value>Pikselivertailu edellyttää samoja mittoja ja enintään neljää miljoonaa pikseliä.</value>
+  </data>
+  <data name="ImageDiffDescription" xml:space="preserve">
+    <value>{width} × {height}, {bytes, plural, one {# tavu} other {# tavua}} · {format}</value>
+  </data>
+  <data name="ImageDiffDownloadLFSObjectsButton" xml:space="preserve">
+    <value>Lataa LFS-objektit</value>
+  </data>
+  <data name="ImageDiffFormatFallback" xml:space="preserve">
+    <value>kuva</value>
+  </data>
+  <data name="ImageDiffImageComparisonModeName" xml:space="preserve">
+    <value>Kuvavertailutila</value>
+  </data>
+  <data name="ImageDiffImageOverlayOpacityName" xml:space="preserve">
+    <value>Päällekkäiskuvan peittävyys</value>
+  </data>
+  <data name="ImageDiffImageZoomName" xml:space="preserve">
+    <value>Kuvan zoomaus</value>
+  </data>
+  <data name="ImageDiffInfo" xml:space="preserve">
+    <value>Ennen: {before} · Jälkeen: {after}</value>
+  </data>
+  <data name="ImageDiffLfsPointer" xml:space="preserve">
+    <value>Git LFS:ssä, ei ladattu</value>
+  </data>
+  <data name="ImageDiffModeOnionSkin" xml:space="preserve">
+    <value>Sipulikalvo</value>
+  </data>
+  <data name="ImageDiffModePixelDifference" xml:space="preserve">
+    <value>Pikseliero</value>
+  </data>
+  <data name="ImageDiffModeSideBySide" xml:space="preserve">
+    <value>Rinnakkain</value>
+  </data>
+  <data name="ImageDiffModeSwipe" xml:space="preserve">
+    <value>Pyyhkäisy</value>
+  </data>
+  <data name="ImageDiffNoPreview" xml:space="preserve">
+    <value>liian suuri esikatseltavaksi tai ei ole tuettu kuva</value>
+  </data>
+  <data name="ImageDiffNone" xml:space="preserve">
+    <value>ei mitään</value>
+  </data>
+  <data name="ImageDiffUnreadable" xml:space="preserve">
+    <value>Tätä tiedostoa ei voi näyttää kuvana. Jos se on tallennettu Git LFS:ään, lataa se valinnalla Työkalut › Git LFS › Lataa käytössä olevat objektit.</value>
+  </data>
+  <data name="IncomingRevisionField" xml:space="preserve">
+    <value>Saapuva revisio</value>
+  </data>
+  <data name="InitAction" xml:space="preserve">
+    <value>Alusta</value>
+  </data>
+  <data name="InitChooseFolderTitle" xml:space="preserve">
+    <value>Valitse alustettava kansio</value>
+  </data>
+  <data name="InitFormTitle" xml:space="preserve">
+    <value>Alusta tietovarasto</value>
+  </data>
+  <data name="InitialBranchField" xml:space="preserve">
+    <value>Aloitushaara</value>
+  </data>
+  <data name="IssueActionNotStarted" xml:space="preserve">
+    <value>Git-toimintoa ei aloitettu</value>
+  </data>
+  <data name="IssueBrowseRepositories" xml:space="preserve">
+    <value>Tietovarastoja ei voitu selata</value>
+  </data>
+  <data name="IssueChooseLines" xml:space="preserve">
+    <value>Valitse rivit</value>
+  </data>
+  <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
+    <value>Tietovarasto kloonattiin, mutta tunnistetietoja ei voitu tallentaa</value>
+  </data>
+  <data name="IssueCloneRepository" xml:space="preserve">
+    <value>Tietovarastoa ei voitu kloonata</value>
+  </data>
+  <data name="IssueCommitSavedPushFailed" xml:space="preserve">
+    <value>Commit tallennettu; push epäonnistui</value>
+  </data>
+  <data name="IssueCompareRevisions" xml:space="preserve">
+    <value>Revisioita ei voitu vertailla</value>
+  </data>
+  <data name="IssueCreateRepository" xml:space="preserve">
+    <value>Tietovarastoa ei voitu luoda</value>
+  </data>
+  <data name="IssueDraftStorage" xml:space="preserve">
+    <value>Luonnostallennus ei ole käytettävissä</value>
+  </data>
+  <data name="IssueExportStash" xml:space="preserve">
+    <value>Stashia ei voitu viedä</value>
+  </data>
+  <data name="IssueFindCommit" xml:space="preserve">
+    <value>Commitia ei löytynyt</value>
+  </data>
+  <data name="IssueGitUnavailable" xml:space="preserve">
+    <value>Git ei ole käytettävissä</value>
+  </data>
+  <data name="IssueInitializeRepository" xml:space="preserve">
+    <value>Tietovarastoa ei voitu alustaa</value>
+  </data>
+  <data name="IssueInspectStash" xml:space="preserve">
+    <value>Stashia ei voitu tarkastella</value>
+  </data>
+  <data name="IssueOpenRepository" xml:space="preserve">
+    <value>Tietovarastoa ei voitu avata</value>
+  </data>
+  <data name="IssueOperationCanceled" xml:space="preserve">
+    <value>Git-toiminto peruttiin</value>
+  </data>
+  <data name="IssueOperationCanceledDetail" xml:space="preserve">
+    <value>Toiminto peruttiin. Arkisto on päivitetty; tarkista sen tila ennen uutta yritystä.</value>
+  </data>
+  <data name="IssueOperationFailed" xml:space="preserve">
+    <value>Git-toiminto epäonnistui</value>
+  </data>
+  <data name="IssuePatchIncomplete" xml:space="preserve">
+    <value>Patch on epätäydellinen</value>
+  </data>
+  <data name="IssuePlanRebase" xml:space="preserve">
+    <value>Rebasea ei voitu suunnitella</value>
+  </data>
+  <data name="IssuePrepareRebase" xml:space="preserve">
+    <value>Rebasea ei voi valmistella</value>
+  </data>
+  <data name="IssueReadCommit" xml:space="preserve">
+    <value>Commitia ei voitu lukea</value>
+  </data>
+  <data name="IssueReadConflict" xml:space="preserve">
+    <value>Ristiriitaa ei voitu lukea</value>
+  </data>
+  <data name="IssueReadDiff" xml:space="preserve">
+    <value>Diffiä ei voitu lukea</value>
+  </data>
+  <data name="IssueReadFile" xml:space="preserve">
+    <value>Tiedostoa ei voitu lukea</value>
+  </data>
+  <data name="IssueReadGitFlowSettings" xml:space="preserve">
+    <value>Git Flow -asetuksia ei voitu lukea</value>
+  </data>
+  <data name="IssueReadHistory" xml:space="preserve">
+    <value>Historiaa ei voitu lukea</value>
+  </data>
+  <data name="IssueReadIdentity" xml:space="preserve">
+    <value>Git-identiteettiä ei voitu lukea</value>
+  </data>
+  <data name="IssueReadOperationState" xml:space="preserve">
+    <value>Toiminnon tilaa ei voitu lukea</value>
+  </data>
+  <data name="IssueReadPatch" xml:space="preserve">
+    <value>Patchia ei voitu lukea</value>
+  </data>
+  <data name="IssueReadRebaseHead" xml:space="preserve">
+    <value>Rebasen HEAD-tietoa ei voitu lukea</value>
+  </data>
+  <data name="IssueReadRebaseMessage" xml:space="preserve">
+    <value>Rebasen commit-viestiä ei voitu lukea</value>
+  </data>
+  <data name="IssueReadRebaseRange" xml:space="preserve">
+    <value>Rebase-aluetta ei voitu lukea</value>
+  </data>
+  <data name="IssueReadReflog" xml:space="preserve">
+    <value>Reflogia ei voitu lukea</value>
+  </data>
+  <data name="IssueReadStagedChanges" xml:space="preserve">
+    <value>Vaiheistettuja muutoksia ei voitu lukea</value>
+  </data>
+  <data name="IssueReadStatistics" xml:space="preserve">
+    <value>Tilastoja ei voitu lukea</value>
+  </data>
+  <data name="IssueReadTree" xml:space="preserve">
+    <value>Puuta ei voitu lukea</value>
+  </data>
+  <data name="IssueRecentRepositories" xml:space="preserve">
+    <value>Viimeisimmät arkistot eivät ole käytettävissä</value>
+  </data>
+  <data name="IssueRepositoryCreationCanceled" xml:space="preserve">
+    <value>Arkiston luonti peruttiin</value>
+  </data>
+  <data name="IssueSearchHistory" xml:space="preserve">
+    <value>Historiasta ei voitu hakea</value>
+  </data>
+  <data name="IssueStagedDiffTooLarge" xml:space="preserve">
+    <value>Vaiheistettu diff on liian suuri</value>
+  </data>
+  <data name="IssueStashNoNewFiles" xml:space="preserve">
+    <value>Tässä stashissa ei ole uusien tiedostojen versiota</value>
+  </data>
+  <data name="IssueTrustRepository" xml:space="preserve">
+    <value>Arkistoon ei voitu luottaa</value>
+  </data>
+  <data name="LastLineField" xml:space="preserve">
+    <value>Viimeinen rivi</value>
+  </data>
+  <data name="LfsChangedFilesSegment" xml:space="preserve">
+    <value>Muutetut tiedostot</value>
+  </data>
+  <data name="LfsChangedLFSFilesName" xml:space="preserve">
+    <value>Muutetut LFS-tiedostot</value>
+  </data>
+  <data name="LfsChangedLFSFilesTab" xml:space="preserve">
+    <value>Muutetut LFS-tiedostot</value>
+  </data>
+  <data name="LfsEnterPath" xml:space="preserve">
+    <value>Anna lukittavan tiedoston polku.</value>
+  </data>
+  <data name="LfsFilePathToLockName" xml:space="preserve">
+    <value>Lukittavan tiedoston polku</value>
+  </data>
+  <data name="LfsFilePathToLockWatermark" xml:space="preserve">
+    <value>Lukittavan tiedoston polku</value>
+  </data>
+  <data name="LfsForceUnlockConfirm" xml:space="preserve">
+    <value>Pakota lukituksen avaus</value>
+  </data>
+  <data name="LfsForceUnlockDetail" xml:space="preserve">
+    <value>Omistaja: {owner}
+Lukitustunnus: {id}
+Etäarkisto: {remote}</value>
+  </data>
+  <data name="LfsForceUnlockHeading" xml:space="preserve">
+    <value>Pakotetaanko kohteen ”{path}” lukituksen avaus?</value>
+  </data>
+  <data name="LfsForceUnlockNotice" xml:space="preserve">
+    <value>Tämä poistaa lukituksen, vaikka sen omistaisi toinen tili, eikä kyseisen henkilön työ tiedoston parissa ole enää suojattu.</value>
+  </data>
+  <data name="LfsForceUnlockSelectedButton" xml:space="preserve">
+    <value>Pakota valittujen lukituksen avaus…</value>
+  </data>
+  <data name="LfsLFSRemoteName" xml:space="preserve">
+    <value>LFS-etäarkisto</value>
+  </data>
+  <data name="LfsLFSStatusAndPendingUploadsName" xml:space="preserve">
+    <value>LFS-tila ja odottavat lähetykset</value>
+  </data>
+  <data name="LfsLFSViewName" xml:space="preserve">
+    <value>LFS-näkymä</value>
+  </data>
+  <data name="LfsLockChangeFailed" xml:space="preserve">
+    <value>Lukitusta ei voitu muuttaa. Päivitä ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="LfsLockFileButton" xml:space="preserve">
+    <value>Lukitse tiedosto</value>
+  </data>
+  <data name="LfsLockIdTooltip" xml:space="preserve">
+    <value>Lukitustunnus {id}</value>
+  </data>
+  <data name="LfsLockOther" xml:space="preserve">
+    <value>Toisen tilin lukitus</value>
+  </data>
+  <data name="LfsLockOwnerUnknown" xml:space="preserve">
+    <value>Omistaja tuntematon</value>
+  </data>
+  <data name="LfsLockYours" xml:space="preserve">
+    <value>Oma lukituksesi</value>
+  </data>
+  <data name="LfsLocksName" xml:space="preserve">
+    <value>Lukitukset</value>
+  </data>
+  <data name="LfsLocksSegment" xml:space="preserve">
+    <value>Lukitukset</value>
+  </data>
+  <data name="LfsLocksTab" xml:space="preserve">
+    <value>Lukitukset</value>
+  </data>
+  <data name="LfsNoLocks" xml:space="preserve">
+    <value>Ei lukituksia tässä etäarkistossa.</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryName" xml:space="preserve">
+    <value>Odottavat lähetykset ja yhteenveto</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryTab" xml:space="preserve">
+    <value>Odottavat lähetykset ja yhteenveto</value>
+  </data>
+  <data name="LfsSubtitle" xml:space="preserve">
+    <value>Lukitukset tarkistetaan etäarkistosta. Voit avata vain oman tilisi omistamien tiedostojen lukituksen.</value>
+  </data>
+  <data name="LfsSummarySegment" xml:space="preserve">
+    <value>Yhteenveto</value>
+  </data>
+  <data name="LfsTitle" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="LfsUnlockSelectedButton" xml:space="preserve">
+    <value>Avaa valittujen lukitus</value>
+  </data>
+  <data name="LfsVerifiedLFSLocksName" xml:space="preserve">
+    <value>Vahvistetut LFS-lukitukset</value>
+  </data>
+  <data name="LineHistoryFormDetail" xml:space="preserve">
+    <value>Jäljitä nämä rivit tiedostossa {path} valitusta versiosta.</value>
+  </data>
+  <data name="LineHistoryFormTitle" xml:space="preserve">
+    <value>Rivihistoria</value>
+  </data>
+  <data name="LineNumberTooSmall" xml:space="preserve">
+    <value>Anna rivinumero, joka on vähintään 1.</value>
+  </data>
+  <data name="LineRangePathEmpty" xml:space="preserve">
+    <value>Anna arkistossa olevan tiedoston polku.</value>
+  </data>
+  <data name="LineRangePathOutside" xml:space="preserve">
+    <value>Anna tiedoston polku arkiston sisällä, esimerkiksi src/app.cs.</value>
+  </data>
+  <data name="LineRangeReversed" xml:space="preserve">
+    <value>Anna viimeinen rivi, joka on sama tai suurempi kuin ensimmäinen rivi.</value>
+  </data>
+  <data name="LinesNotSelectedDetail" xml:space="preserve">
+    <value>Valitse ensin muutetut rivit tai hunk-otsikko.</value>
+  </data>
+  <data name="LocalBranchField" xml:space="preserve">
+    <value>Paikallinen haara</value>
+  </data>
+  <data name="LocalConnectionName" xml:space="preserve">
+    <value>Paikallinen</value>
+  </data>
+  <data name="MainlineAction" xml:space="preserve">
+    <value>Käytä vanhempaa</value>
+  </data>
+  <data name="MainlineField" xml:space="preserve">
+    <value>Päälinjan vanhempi</value>
+  </data>
+  <data name="MainlineFormDetail" xml:space="preserve">
+    <value>Muutokset lasketaan suhteessa tähän kunkin valitun yhdistämiscommitin vanhempaan. Vanhempi 1 seuraa haaraa, johon yhdistäminen tehtiin. Valitut commitit suoritetaan yhtenä sarjana, ja suoritus pysähtyy ristiriitoihin.</value>
+  </data>
+  <data name="MainlineFormTitle" xml:space="preserve">
+    <value>Valitse yhdistämisen vanhempi</value>
+  </data>
+  <data name="MainlineRootCommitDetail" xml:space="preserve">
+    <value>Juuricommit ja yhdistämiscommitit eivät voi käyttää samaa päälinjavalintaa. Käytä juuricommitia erikseen.</value>
+  </data>
+  <data name="MainlineRootCommitTitle" xml:space="preserve">
+    <value>Valitse toinen commit-sarja</value>
+  </data>
+  <data name="MergeAction" xml:space="preserve">
+    <value>Yhdistä</value>
+  </data>
+  <data name="MergeBranchField" xml:space="preserve">
+    <value>Yhdistettävä haara</value>
+  </data>
+  <data name="MergeFormDetail" xml:space="preserve">
+    <value>Tämä yhdistää nykyiseen haaraan ja kirjoittaa työpuun uudelleen. Ristiriitaiset tiedostot pysyvät merkittyinä ristiriitoina, kunnes ratkaiset ja commitoit ne.</value>
+  </data>
+  <data name="MergeFormTitle" xml:space="preserve">
+    <value>Yhdistä haaraan ”{branch}”</value>
+  </data>
+  <data name="MessageField" xml:space="preserve">
+    <value>Viesti</value>
+  </data>
+  <data name="NetworkAction" xml:space="preserve">
+    <value>{action, select, Fetch {Nouda} Pull {Vedä} other {Työnnä}}</value>
+  </data>
+  <data name="NetworkFormDetail" xml:space="preserve">
+    <value>Arkisto: {path}. Tarkista lähde ja kohde ennen jatkamista.</value>
+  </data>
+  <data name="NetworkIncludeTagsOption" xml:space="preserve">
+    <value>Sisällytä tagit</value>
+  </data>
+  <data name="NewBranchDescription" xml:space="preserve">
+    <value>Haara luodaan kohtaan HEAD ja otetaan käyttöön. Git tarkistaa nimen.</value>
+  </data>
+  <data name="NewBranchNameField" xml:space="preserve">
+    <value>Uuden haaran nimi (valinnainen)</value>
+  </data>
+  <data name="NewBranchTitle" xml:space="preserve">
+    <value>Uusi haara</value>
+  </data>
+  <data name="NoLinkedWorktreesDetail" xml:space="preserve">
+    <value>Tässä arkistossa on vain sen päätyöpuu, jota Git ei lukitse tai poista. Lisää ensin työpuu.</value>
+  </data>
+  <data name="NoLinkedWorktreesTitle" xml:space="preserve">
+    <value>Ei linkitettyjä työpuita</value>
+  </data>
+  <data name="OpenContextFileMissing" xml:space="preserve">
+    <value>Valittua tiedostoa ei ole nykyisessä työpuussa.</value>
+  </data>
+  <data name="OpenContextNoRepository" xml:space="preserve">
+    <value>Avaa Git-arkisto ennen sen tiedostojen tai päätteen avaamista.</value>
+  </data>
+  <data name="OpenRepositoryPickerTitle" xml:space="preserve">
+    <value>Avaa arkisto</value>
+  </data>
+  <data name="OperationInProgress" xml:space="preserve">
+    <value>{kind, select, Normal {Normal käynnissä · {files}} Merge {Merge käynnissä · {files}} Rebase {Rebase käynnissä · {files}} CherryPick {CherryPick käynnissä · {files}} Revert {Revert käynnissä · {files}} other {Bisect käynnissä · {files}}}</value>
+  </data>
+  <data name="OutputGitOperationOutputName" xml:space="preserve">
+    <value>Git-toiminnon tuloste</value>
+  </data>
+  <data name="OutputSaveButton" xml:space="preserve">
+    <value>Tallenna…</value>
+  </data>
+  <data name="OutputSavePickerTitle" xml:space="preserve">
+    <value>Tallenna Git-tuloste</value>
+  </data>
+  <data name="PanelAbortButton" xml:space="preserve">
+    <value>Keskeytä…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesButton" xml:space="preserve">
+    <value>Tilit ja arkistot…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesMenu" xml:space="preserve">
+    <value>Tilit ja arkistot…</value>
+  </data>
+  <data name="PanelActivityLogMenu" xml:space="preserve">
+    <value>Toimintaloki…</value>
+  </data>
+  <data name="PanelAddIgnorePatternMenu" xml:space="preserve">
+    <value>Lisää ohitusmalli…</value>
+  </data>
+  <data name="PanelAddRemoteName" xml:space="preserve">
+    <value>Lisää etäarkisto</value>
+  </data>
+  <data name="PanelAddRemoteTooltip" xml:space="preserve">
+    <value>Lisää etäarkisto…</value>
+  </data>
+  <data name="PanelAddSubmoduleMenu" xml:space="preserve">
+    <value>Lisää alimoduuli…</value>
+  </data>
+  <data name="PanelAddWorktreeMenu" xml:space="preserve">
+    <value>Lisää työpuu…</value>
+  </data>
+  <data name="PanelAllCommitsLabel" xml:space="preserve">
+    <value>Kaikki commitit</value>
+  </data>
+  <data name="PanelAllCommitsName" xml:space="preserve">
+    <value>Kaikki commitit</value>
+  </data>
+  <data name="PanelAllCommitsSegment" xml:space="preserve">
+    <value>Kaikki commitit</value>
+  </data>
+  <data name="PanelAmendOption" xml:space="preserve">
+    <value>Muokkaa edellistä</value>
+  </data>
+  <data name="PanelApplyPatchMenu" xml:space="preserve">
+    <value>Käytä patchia…</value>
+  </data>
+  <data name="PanelAuthorLabel" xml:space="preserve">
+    <value>Tekijä</value>
+  </data>
+  <data name="PanelBadButton" xml:space="preserve">
+    <value>Huono</value>
+  </data>
+  <data name="PanelBinaryFileDetail" xml:space="preserve">
+    <value>Tällä tiedostolla ei ole tekstiesikatselua.</value>
+  </data>
+  <data name="PanelBinaryFileTitle" xml:space="preserve">
+    <value>Binääritiedosto</value>
+  </data>
+  <data name="PanelBranchLabel" xml:space="preserve">
+    <value>Haara</value>
+  </data>
+  <data name="PanelBranchMenuTooltip" xml:space="preserve">
+    <value>Haara-, historia- ja työpuukomennot</value>
+  </data>
+  <data name="PanelBranchName" xml:space="preserve">
+    <value>Haara</value>
+  </data>
+  <data name="PanelBranchesLabel" xml:space="preserve">
+    <value>Haarat</value>
+  </data>
+  <data name="PanelBranchesName" xml:space="preserve">
+    <value>Haarat</value>
+  </data>
+  <data name="PanelCancelOperationButton" xml:space="preserve">
+    <value>Peru toiminto</value>
+  </data>
+  <data name="PanelChangesSegment" xml:space="preserve">
+    <value>Muutokset</value>
+  </data>
+  <data name="PanelChooseRepositoryFolderName" xml:space="preserve">
+    <value>Valitse arkistokansio</value>
+  </data>
+  <data name="PanelCloneButton" xml:space="preserve">
+    <value>Kloonaa…</value>
+  </data>
+  <data name="PanelCloseGitPanelCloseName" xml:space="preserve">
+    <value>Sulje Git-paneeli</value>
+  </data>
+  <data name="PanelCommitButton" xml:space="preserve">
+    <value>Commitoi</value>
+  </data>
+  <data name="PanelCommitChangesName" xml:space="preserve">
+    <value>Commitoi muutokset</value>
+  </data>
+  <data name="PanelCommitDescriptionName" xml:space="preserve">
+    <value>Commitin kuvaus</value>
+  </data>
+  <data name="PanelCommitDetailViewName" xml:space="preserve">
+    <value>Commitin tietonäkymä</value>
+  </data>
+  <data name="PanelCommitFileTreeName" xml:space="preserve">
+    <value>Commitin tiedostopuu</value>
+  </data>
+  <data name="PanelCommitHistoryName" xml:space="preserve">
+    <value>Commit-historia</value>
+  </data>
+  <data name="PanelCommitSegment" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="PanelCommitSignatureMenu" xml:space="preserve">
+    <value>Commitin allekirjoitus…</value>
+  </data>
+  <data name="PanelCommitSubjectName" xml:space="preserve">
+    <value>Commitin otsikko</value>
+  </data>
+  <data name="PanelCommitSubjectWatermark" xml:space="preserve">
+    <value>Commitin otsikko</value>
+  </data>
+  <data name="PanelCompareRevisionsMenu" xml:space="preserve">
+    <value>Vertaile versioita…</value>
+  </data>
+  <data name="PanelCopySelectedPatchMenu" xml:space="preserve">
+    <value>Kopioi valittu patch</value>
+  </data>
+  <data name="PanelCreateTagName" xml:space="preserve">
+    <value>Luo tagi</value>
+  </data>
+  <data name="PanelCreateTagTooltip" xml:space="preserve">
+    <value>Luo tagi…</value>
+  </data>
+  <data name="PanelCurrentBranchTooltip" xml:space="preserve">
+    <value>Nykyinen haara</value>
+  </data>
+  <data name="PanelDescriptionOptionalWatermark" xml:space="preserve">
+    <value>Kuvaus (valinnainen)</value>
+  </data>
+  <data name="PanelDiffToolMenu" xml:space="preserve">
+    <value>Diff-työkalu…</value>
+  </data>
+  <data name="PanelDiffToolTooltip" xml:space="preserve">
+    <value>Vertaile valintaa määritetyssä diff-työkalussa</value>
+  </data>
+  <data name="PanelDiscardPendingFinishMenu" xml:space="preserve">
+    <value>Hylkää odottava viimeistely…</value>
+  </data>
+  <data name="PanelDiscardPendingPlanButton" xml:space="preserve">
+    <value>Hylkää odottava suunnitelma…</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesName" xml:space="preserve">
+    <value>Hylkää valitut muutokset</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesTooltip" xml:space="preserve">
+    <value>Hylkää valitut muutokset</value>
+  </data>
+  <data name="PanelDownloadCheckoutObjectsMenu" xml:space="preserve">
+    <value>Lataa checkout-objektit</value>
+  </data>
+  <data name="PanelExpandFolderName" xml:space="preserve">
+    <value>Laajenna kansio</value>
+  </data>
+  <data name="PanelExportPatchMenu" xml:space="preserve">
+    <value>Vie patch…</value>
+  </data>
+  <data name="PanelFetchMenu" xml:space="preserve">
+    <value>Nouda…</value>
+  </data>
+  <data name="PanelFetchObjectsMenu" xml:space="preserve">
+    <value>Nouda objektit</value>
+  </data>
+  <data name="PanelFileHistoryAndBlameMenu" xml:space="preserve">
+    <value>Tiedostohistoria ja blame…</value>
+  </data>
+  <data name="PanelFileTreeSegment" xml:space="preserve">
+    <value>Tiedostopuu</value>
+  </data>
+  <data name="PanelFilesMenu" xml:space="preserve">
+    <value>Tiedostot</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsName" xml:space="preserve">
+    <value>Suodata haaroja ja tageja</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsWatermark" xml:space="preserve">
+    <value>Suodata haaroja ja tageja</value>
+  </data>
+  <data name="PanelFinishMenu" xml:space="preserve">
+    <value>Viimeistele…</value>
+  </data>
+  <data name="PanelFooterConnection" xml:space="preserve">
+    <value>Yhteys · {name}</value>
+  </data>
+  <data name="PanelFooterGitUser" xml:space="preserve">
+    <value>· git käyttäjänä {user}</value>
+  </data>
+  <data name="PanelGitFlowMenu" xml:space="preserve">
+    <value>Git Flow</value>
+  </data>
+  <data name="PanelGitLFSMenu" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="PanelGitPanelName" xml:space="preserve">
+    <value>Git-paneeli</value>
+  </data>
+  <data name="PanelGitSettingsMenu" xml:space="preserve">
+    <value>Git-asetukset…</value>
+  </data>
+  <data name="PanelGitSettingsTooltip" xml:space="preserve">
+    <value>Kaikkien Git-paneelien jakamat Git-asetukset</value>
+  </data>
+  <data name="PanelGoodButton" xml:space="preserve">
+    <value>Hyvä</value>
+  </data>
+  <data name="PanelInitializeButton" xml:space="preserve">
+    <value>Alusta…</value>
+  </data>
+  <data name="PanelInitializeMenu" xml:space="preserve">
+    <value>Alusta…</value>
+  </data>
+  <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
+    <value>Alusta alimoduulit…</value>
+  </data>
+  <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
+    <value>Interaktiivinen rebase…</value>
+  </data>
+  <data name="PanelInvestigateMenu" xml:space="preserve">
+    <value>Tutki</value>
+  </data>
+  <data name="PanelLineHistoryMenu" xml:space="preserve">
+    <value>Rivihistoria…</value>
+  </data>
+  <data name="PanelLoadMoreCommitsButton" xml:space="preserve">
+    <value>Lataa lisää commiteja</value>
+  </data>
+  <data name="PanelLocalChangesLabel" xml:space="preserve">
+    <value>Paikalliset muutokset</value>
+  </data>
+  <data name="PanelLocalChangesName" xml:space="preserve">
+    <value>Paikalliset muutokset</value>
+  </data>
+  <data name="PanelLocalChangesSegment" xml:space="preserve">
+    <value>Paikalliset muutokset</value>
+  </data>
+  <data name="PanelLockFileMenu" xml:space="preserve">
+    <value>Lukitse tiedosto…</value>
+  </data>
+  <data name="PanelLockWorktreeMenu" xml:space="preserve">
+    <value>Lukitse työpuu…</value>
+  </data>
+  <data name="PanelMeasureStatusReadTimeMenu" xml:space="preserve">
+    <value>Mittaa tilan lukuaika…</value>
+  </data>
+  <data name="PanelMergeToolMenu" xml:space="preserve">
+    <value>Yhdistämistyökalu…</value>
+  </data>
+  <data name="PanelMergeToolTooltip" xml:space="preserve">
+    <value>Ratkaise valittu ristiriita määritetyssä yhdistämistyökalussa</value>
+  </data>
+  <data name="PanelNewBranchAtRevisionMenu" xml:space="preserve">
+    <value>Uusi haara versiosta…</value>
+  </data>
+  <data name="PanelNextConflictName" xml:space="preserve">
+    <value>Seuraava ristiriita</value>
+  </data>
+  <data name="PanelNextConflictTooltip" xml:space="preserve">
+    <value>Seuraava ristiriita</value>
+  </data>
+  <data name="PanelNoFileSelectedBody" xml:space="preserve">
+    <value>Valitse tiedosto nähdäksesi sen sisällön tässä commitissa.</value>
+  </data>
+  <data name="PanelNoFileSelectedHeading" xml:space="preserve">
+    <value>Tiedostoa ei ole valittu</value>
+  </data>
+  <data name="PanelOpenARecentlyUsedRepositoryTooltip" xml:space="preserve">
+    <value>Avaa äskettäin käytetty arkisto</value>
+  </data>
+  <data name="PanelOpenARepositoryLabel" xml:space="preserve">
+    <value>Avaa arkisto</value>
+  </data>
+  <data name="PanelOpenCurrentBranchOnHostMenu" xml:space="preserve">
+    <value>Avaa nykyinen haara palvelussa</value>
+  </data>
+  <data name="PanelOpenInMenu" xml:space="preserve">
+    <value>Avaa kohteessa</value>
+  </data>
+  <data name="PanelOpenNotificationsMenu" xml:space="preserve">
+    <value>Avaa ilmoitukset</value>
+  </data>
+  <data name="PanelOpenPullRequestMenu" xml:space="preserve">
+    <value>Avaa pull request…</value>
+  </data>
+  <data name="PanelOpenRecentLabel" xml:space="preserve">
+    <value>Avaa viimeisin</value>
+  </data>
+  <data name="PanelOpenRecentName" xml:space="preserve">
+    <value>Avaa viimeisin</value>
+  </data>
+  <data name="PanelOpenRepositoryButton" xml:space="preserve">
+    <value>Avaa arkisto</value>
+  </data>
+  <data name="PanelOpenRepositoryDescription" xml:space="preserve">
+    <value>Valitse arkistokansio tässä yhteydessä. Asura käyttää sinne asennettua Gitiä.</value>
+  </data>
+  <data name="PanelOpenRepositoryOnHostMenu" xml:space="preserve">
+    <value>Avaa arkisto palvelussa</value>
+  </data>
+  <data name="PanelOpenSelectedCommitOnHostMenu" xml:space="preserve">
+    <value>Avaa valittu commit palvelussa</value>
+  </data>
+  <data name="PanelParentsLabel" xml:space="preserve">
+    <value>Vanhemmat</value>
+  </data>
+  <data name="PanelPatchesMenu" xml:space="preserve">
+    <value>Patchit</value>
+  </data>
+  <data name="PanelPreviewMergeConflictsMenu" xml:space="preserve">
+    <value>Esikatsele yhdistämisristiriidat…</value>
+  </data>
+  <data name="PanelPreviousConflictName" xml:space="preserve">
+    <value>Edellinen ristiriita</value>
+  </data>
+  <data name="PanelPreviousConflictTooltip" xml:space="preserve">
+    <value>Edellinen ristiriita</value>
+  </data>
+  <data name="PanelPruneStaleRemoteBranchesMenu" xml:space="preserve">
+    <value>Siivoa vanhentuneet etähaarat…</value>
+  </data>
+  <data name="PanelPublishMenu" xml:space="preserve">
+    <value>Julkaise…</value>
+  </data>
+  <data name="PanelPullMenu" xml:space="preserve">
+    <value>Vedä…</value>
+  </data>
+  <data name="PanelPullName" xml:space="preserve">
+    <value>Vedä</value>
+  </data>
+  <data name="PanelPullThenPushName" xml:space="preserve">
+    <value>Vedä ja työnnä</value>
+  </data>
+  <data name="PanelPullThenPushTooltip" xml:space="preserve">
+    <value>Vedä ja työnnä</value>
+  </data>
+  <data name="PanelPullTooltip" xml:space="preserve">
+    <value>Vedä</value>
+  </data>
+  <data name="PanelPushMenu" xml:space="preserve">
+    <value>Työnnä…</value>
+  </data>
+  <data name="PanelPushName" xml:space="preserve">
+    <value>Työnnä</value>
+  </data>
+  <data name="PanelPushTooltip" xml:space="preserve">
+    <value>Työnnä</value>
+  </data>
+  <data name="PanelReadingFileHeading" xml:space="preserve">
+    <value>Luetaan tiedostoa…</value>
+  </data>
+  <data name="PanelRecoverFromReflogMenu" xml:space="preserve">
+    <value>Palauta reflogista…</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateName" xml:space="preserve">
+    <value>Päivitä arkiston tila</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateTooltip" xml:space="preserve">
+    <value>Päivitä arkiston tila</value>
+  </data>
+  <data name="PanelRefsLabel" xml:space="preserve">
+    <value>Viittaukset</value>
+  </data>
+  <data name="PanelRemoteLabel" xml:space="preserve">
+    <value>Etäarkisto</value>
+  </data>
+  <data name="PanelRemoteMenuTooltip" xml:space="preserve">
+    <value>Etäarkisto- ja isännöintikomennot</value>
+  </data>
+  <data name="PanelRemoteName" xml:space="preserve">
+    <value>Etäarkisto</value>
+  </data>
+  <data name="PanelRemotesLabel" xml:space="preserve">
+    <value>Etäarkistot</value>
+  </data>
+  <data name="PanelRemotesName" xml:space="preserve">
+    <value>Etäarkistot</value>
+  </data>
+  <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
+    <value>Poista alimoduuli…</value>
+  </data>
+  <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
+    <value>Poista upstream…</value>
+  </data>
+  <data name="PanelRemoveWorktreeMenu" xml:space="preserve">
+    <value>Poista työpuu…</value>
+  </data>
+  <data name="PanelRepositoryIdentityAndSigningMenu" xml:space="preserve">
+    <value>Arkiston identiteetti ja allekirjoitus…</value>
+  </data>
+  <data name="PanelRepositoryMenu" xml:space="preserve">
+    <value>Arkisto</value>
+  </data>
+  <data name="PanelRepositoryPathLabel" xml:space="preserve">
+    <value>Arkiston polku</value>
+  </data>
+  <data name="PanelRepositoryPathName" xml:space="preserve">
+    <value>Arkiston polku</value>
+  </data>
+  <data name="PanelRepositoryPathPlaceholder" xml:space="preserve">
+    <value>/polku/arkistoon</value>
+  </data>
+  <data name="PanelRepositorySectionName" xml:space="preserve">
+    <value>Arkisto-osio</value>
+  </data>
+  <data name="PanelRepositorySectionsName" xml:space="preserve">
+    <value>Arkisto-osiot</value>
+  </data>
+  <data name="PanelRepositoryStatisticsMenu" xml:space="preserve">
+    <value>Arkiston tilastot…</value>
+  </data>
+  <data name="PanelResetBisectButton" xml:space="preserve">
+    <value>Nollaa bisect</value>
+  </data>
+  <data name="PanelResizeCommitDetailsName" xml:space="preserve">
+    <value>Muuta commitin tietojen kokoa</value>
+  </data>
+  <data name="PanelResizeCommitDiffName" xml:space="preserve">
+    <value>Muuta commitin diffin kokoa</value>
+  </data>
+  <data name="PanelResizeDiffName" xml:space="preserve">
+    <value>Muuta diffin kokoa</value>
+  </data>
+  <data name="PanelResizeRepositorySidebarName" xml:space="preserve">
+    <value>Muuta arkiston sivupalkin kokoa</value>
+  </data>
+  <data name="PanelResolveConflictButton" xml:space="preserve">
+    <value>Ratkaise ristiriita…</value>
+  </data>
+  <data name="PanelRestoreFileFromRevisionMenu" xml:space="preserve">
+    <value>Palauta tiedosto versiosta…</value>
+  </data>
+  <data name="PanelResumePendingFinishMenu" xml:space="preserve">
+    <value>Jatka odottavaa viimeistelyä…</value>
+  </data>
+  <data name="PanelReviewAndResumeFinishButton" xml:space="preserve">
+    <value>Tarkista ja jatka viimeistelyä…</value>
+  </data>
+  <data name="PanelReviewSelectionWithAgentMenu" xml:space="preserve">
+    <value>Tarkista valinta agentilla</value>
+  </data>
+  <data name="PanelRunCustomCommandMenu" xml:space="preserve">
+    <value>Suorita mukautettu komento…</value>
+  </data>
+  <data name="PanelSHALabel" xml:space="preserve">
+    <value>SHA</value>
+  </data>
+  <data name="PanelSaveSelectedPatchMenu" xml:space="preserve">
+    <value>Tallenna valittu patch…</value>
+  </data>
+  <data name="PanelSelectedFileMenu" xml:space="preserve">
+    <value>Valittu tiedosto</value>
+  </data>
+  <data name="PanelSetUpForRepositoryMenu" xml:space="preserve">
+    <value>Määritä arkistolle</value>
+  </data>
+  <data name="PanelSetUpstreamMenu" xml:space="preserve">
+    <value>Aseta upstream…</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersChangesTooltip" xml:space="preserve">
+    <value>Näytä tai piilota tämän kansion muutokset</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersFilesTooltip" xml:space="preserve">
+    <value>Näytä tai piilota tämän kansion tiedostot</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersRefsTooltip" xml:space="preserve">
+    <value>Näytä tai piilota tämän kansion viittaukset</value>
+  </data>
+  <data name="PanelSkipButton" xml:space="preserve">
+    <value>Ohita</value>
+  </data>
+  <data name="PanelSkipCandidateButton" xml:space="preserve">
+    <value>Ohita ehdokas</value>
+  </data>
+  <data name="PanelStageAllButton" xml:space="preserve">
+    <value>Vaiheista kaikki</value>
+  </data>
+  <data name="PanelStageAllName" xml:space="preserve">
+    <value>Vaiheista kaikki</value>
+  </data>
+  <data name="PanelStageButton" xml:space="preserve">
+    <value>Vaiheista</value>
+  </data>
+  <data name="PanelStageEveryUnstagedChangeTooltip" xml:space="preserve">
+    <value>Vaiheista kaikki vaiheistamattomat muutokset</value>
+  </data>
+  <data name="PanelStageSelectedChangesName" xml:space="preserve">
+    <value>Vaiheista valitut muutokset</value>
+  </data>
+  <data name="PanelStageSelectedChangesTooltip" xml:space="preserve">
+    <value>Vaiheista valitut muutokset</value>
+  </data>
+  <data name="PanelStagedChangesName" xml:space="preserve">
+    <value>Vaiheistetut muutokset</value>
+  </data>
+  <data name="PanelStagedChangesTreeName" xml:space="preserve">
+    <value>Vaiheistettujen muutosten puu</value>
+  </data>
+  <data name="PanelStagedLabel" xml:space="preserve">
+    <value>Vaiheistetut</value>
+  </data>
+  <data name="PanelStartBisectMenu" xml:space="preserve">
+    <value>Aloita bisect…</value>
+  </data>
+  <data name="PanelStartMenu" xml:space="preserve">
+    <value>Aloita…</value>
+  </data>
+  <data name="PanelStashSelectedFilesMenu" xml:space="preserve">
+    <value>Siirrä valitut tiedostot stashiin…</value>
+  </data>
+  <data name="PanelStashWorkingChangesName" xml:space="preserve">
+    <value>Siirrä työmuutokset stashiin</value>
+  </data>
+  <data name="PanelStashWorkingChangesTooltip" xml:space="preserve">
+    <value>Siirrä työmuutokset stashiin</value>
+  </data>
+  <data name="PanelStashesLabel" xml:space="preserve">
+    <value>Stashit</value>
+  </data>
+  <data name="PanelStashesName" xml:space="preserve">
+    <value>Stashit</value>
+  </data>
+  <data name="PanelStatusAndLocksMenu" xml:space="preserve">
+    <value>Tila ja lukitukset…</value>
+  </data>
+  <data name="PanelStatusNoRepository" xml:space="preserve">
+    <value>Avaa arkisto</value>
+  </data>
+  <data name="PanelSubmodulesLabel" xml:space="preserve">
+    <value>Alimoduulit</value>
+  </data>
+  <data name="PanelSubmodulesMenu" xml:space="preserve">
+    <value>Alimoduulit</value>
+  </data>
+  <data name="PanelSubmodulesName" xml:space="preserve">
+    <value>Alimoduulit</value>
+  </data>
+  <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
+    <value>Synkronoi alimoduulit…</value>
+  </data>
+  <data name="PanelTagsLabel" xml:space="preserve">
+    <value>Tagit</value>
+  </data>
+  <data name="PanelTagsName" xml:space="preserve">
+    <value>Tagit</value>
+  </data>
+  <data name="PanelTerminalMenu" xml:space="preserve">
+    <value>Pääte</value>
+  </data>
+  <data name="PanelToolsLabel" xml:space="preserve">
+    <value>Työkalut</value>
+  </data>
+  <data name="PanelToolsMenuTooltip" xml:space="preserve">
+    <value>Tarkastus-, patch- ja arkistotyökalut</value>
+  </data>
+  <data name="PanelToolsName" xml:space="preserve">
+    <value>Työkalut</value>
+  </data>
+  <data name="PanelTrackPatternMenu" xml:space="preserve">
+    <value>Seuraa mallia…</value>
+  </data>
+  <data name="PanelTrackingMenu" xml:space="preserve">
+    <value>Seuranta</value>
+  </data>
+  <data name="PanelTrustRepositoryButton" xml:space="preserve">
+    <value>Luota arkistoon…</value>
+  </data>
+  <data name="PanelUnlockFileMenu" xml:space="preserve">
+    <value>Avaa tiedoston lukitus…</value>
+  </data>
+  <data name="PanelUnlockWorktreeMenu" xml:space="preserve">
+    <value>Avaa työpuun lukitus…</value>
+  </data>
+  <data name="PanelUnstageAllButton" xml:space="preserve">
+    <value>Poista kaikki vaiheistuksesta</value>
+  </data>
+  <data name="PanelUnstageAllName" xml:space="preserve">
+    <value>Poista kaikki vaiheistuksesta</value>
+  </data>
+  <data name="PanelUnstageButton" xml:space="preserve">
+    <value>Poista vaiheistuksesta</value>
+  </data>
+  <data name="PanelUnstageEveryStagedChangeTooltip" xml:space="preserve">
+    <value>Poista kaikki vaiheistetut muutokset vaiheistuksesta</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesName" xml:space="preserve">
+    <value>Poista valitut muutokset vaiheistuksesta</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesTooltip" xml:space="preserve">
+    <value>Poista valitut muutokset vaiheistuksesta</value>
+  </data>
+  <data name="PanelUnstagedChangesName" xml:space="preserve">
+    <value>Vaiheistamattomat muutokset</value>
+  </data>
+  <data name="PanelUnstagedChangesTreeName" xml:space="preserve">
+    <value>Vaiheistamattomien muutosten puu</value>
+  </data>
+  <data name="PanelUnstagedLabel" xml:space="preserve">
+    <value>Vaiheistamattomat</value>
+  </data>
+  <data name="PanelUntrackPatternMenu" xml:space="preserve">
+    <value>Lopeta mallin seuranta…</value>
+  </data>
+  <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
+    <value>Päivitä alimoduulit…</value>
+  </data>
+  <data name="PanelWorktreesLabel" xml:space="preserve">
+    <value>Työpuut</value>
+  </data>
+  <data name="PanelWorktreesMenu" xml:space="preserve">
+    <value>Työpuut</value>
+  </data>
+  <data name="PanelWorktreesName" xml:space="preserve">
+    <value>Työpuut</value>
+  </data>
+  <data name="PatchContentField" xml:space="preserve">
+    <value>Patchin sisältö</value>
+  </data>
+  <data name="PatchTooLargeDetail" xml:space="preserve">
+    <value>Tämä patch ylittää esikatselurajan. Vie sen sijaan commit-alue.</value>
+  </data>
+  <data name="PathPatternField" xml:space="preserve">
+    <value>Polkumalli</value>
+  </data>
+  <data name="PickerBrowsingConnection" xml:space="preserve">
+    <value>Selataan yhteyttä ”{name}”.</value>
+  </data>
+  <data name="PickerBrowsingThisComputer" xml:space="preserve">
+    <value>Selataan tätä tietokonetta.</value>
+  </data>
+  <data name="PickerBrowsingThisMac" xml:space="preserve">
+    <value>Selataan tätä Macia.</value>
+  </data>
+  <data name="PickerFolderRow" xml:space="preserve">
+    <value>Kansio {name}</value>
+  </data>
+  <data name="PickerNewFolderNote" xml:space="preserve">
+    <value>Valitsemasi kansion sisälle luodaan uusi kansio nimeltä ”{name}”.</value>
+  </data>
+  <data name="PickerRepositoriesMarked" xml:space="preserve">
+    <value>Arkiston sisältävät kansiot on merkitty.</value>
+  </data>
+  <data name="PickerRepositoryRow" xml:space="preserve">
+    <value>Arkisto {name}</value>
+  </data>
+  <data name="PullAutostashOption" xml:space="preserve">
+    <value>Siirrä paikalliset muokkaukset ensin stashiin ja palauta ne jälkeenpäin</value>
+  </data>
+  <data name="PullRequestAction" xml:space="preserve">
+    <value>Avaa pull request</value>
+  </data>
+  <data name="PullRequestFormDetail" xml:space="preserve">
+    <value>Isännöintisivusto avautuu näillä haaroilla. Tarkista ja lähetä pull request siellä.</value>
+  </data>
+  <data name="PullRequestFormTitle" xml:space="preserve">
+    <value>Avaa pull request</value>
+  </data>
+  <data name="PullRequestSourceField" xml:space="preserve">
+    <value>Lähdehaara</value>
+  </data>
+  <data name="PullRequestTargetField" xml:space="preserve">
+    <value>Kohdehaara</value>
+  </data>
+  <data name="PullSourceField" xml:space="preserve">
+    <value>Etähaara (valinnainen)</value>
+  </data>
+  <data name="PullStrategyFastForward" xml:space="preserve">
+    <value>Vain pikasiirto (Fast-Forward)</value>
+  </data>
+  <data name="PullStrategyField" xml:space="preserve">
+    <value>Pull-strategia</value>
+  </data>
+  <data name="PullStrategyMerge" xml:space="preserve">
+    <value>Yhdistä</value>
+  </data>
+  <data name="PullStrategyRebase" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="PushDestinationField" xml:space="preserve">
+    <value>Kohdehaara (valinnainen)</value>
+  </data>
+  <data name="PushForceOption" xml:space="preserve">
+    <value>Pakota ehdollisesti (force-with-lease)</value>
+  </data>
+  <data name="PushSourceField" xml:space="preserve">
+    <value>Lähdehaara tai -versio (valinnainen)</value>
+  </data>
+  <data name="RebaseAction" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="RebaseDialogAutostashOption" xml:space="preserve">
+    <value>Siirrä paikalliset muokkaukset stashiin ja palauta jälkeenpäin</value>
+  </data>
+  <data name="RebaseDialogBaseLabel" xml:space="preserve">
+    <value>Rebase pohjaan {revision}</value>
+  </data>
+  <data name="RebaseDialogCommitMessageName" xml:space="preserve">
+    <value>Commit-viesti</value>
+  </data>
+  <data name="RebaseDialogDragHandleTooltip" xml:space="preserve">
+    <value>Järjestä tämä commit uudelleen vetämällä tai nuolipainikkeilla.</value>
+  </data>
+  <data name="RebaseDialogDragHint" xml:space="preserve">
+    <value>Siirrä ”{subject}” kohtaan ”{target}”. Päivitä suunnitelma vapauttamalla.</value>
+  </data>
+  <data name="RebaseDialogInteractiveRebaseTitle" xml:space="preserve">
+    <value>Interaktiivinen rebase</value>
+  </data>
+  <data name="RebaseDialogInvalidPlan" xml:space="preserve">
+    <value>Squash ja fixup vaativat edeltävän commitin. Reword vaatii viestin.</value>
+  </data>
+  <data name="RebaseDialogMoveEarlierTooltip" xml:space="preserve">
+    <value>Siirrä aiemmaksi</value>
+  </data>
+  <data name="RebaseDialogMoveLaterTooltip" xml:space="preserve">
+    <value>Siirrä myöhemmäksi</value>
+  </data>
+  <data name="RebaseDialogRebaseActionName" xml:space="preserve">
+    <value>Rebase-toiminto</value>
+  </data>
+  <data name="RebaseDialogRebaseButton" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="RebaseDialogRebaseStepsName" xml:space="preserve">
+    <value>Rebase-vaiheet</value>
+  </data>
+  <data name="RebaseDialogSubtitle" xml:space="preserve">
+    <value>Commitit suoritetaan ylhäältä alas. Tämä kirjoittaa historian uudelleen; julkaistut commitit voivat vaatia force-with-lease-työnnön.</value>
+  </data>
+  <data name="RebaseDialogUpdateAffectedBranchesOption" xml:space="preserve">
+    <value>Päivitä haarat, joihin tämä vaikuttaa</value>
+  </data>
+  <data name="RebaseFormDetail" xml:space="preserve">
+    <value>Haaran ”{branch}” omat commitit suoritetaan uudelleen valitun haaran päälle, mikä muuttaa niiden tunnisteet. Ristiriitoihin osuva rebase keskeytetään, ja haara jää ennalleen.</value>
+  </data>
+  <data name="RebaseFormTitle" xml:space="preserve">
+    <value>Suorita rebase haaralle ”{branch}”</value>
+  </data>
+  <data name="RebaseMoveEarlierName" xml:space="preserve">
+    <value>Siirrä ”{subject}” aiemmaksi</value>
+  </data>
+  <data name="RebaseMoveLaterName" xml:space="preserve">
+    <value>Siirrä ”{subject}” myöhemmäksi</value>
+  </data>
+  <data name="RebaseOntoField" xml:space="preserve">
+    <value>Pohjahaara</value>
+  </data>
+  <data name="RebaseRangeAction" xml:space="preserve">
+    <value>Muokkaa rebase-suunnitelmaa…</value>
+  </data>
+  <data name="RebaseRangeDetail" xml:space="preserve">
+    <value>Tämän pohjan jälkeiset commitit kohtaan HEAD saakka avautuvat rebase-suunnitelman muokkaimessa.</value>
+  </data>
+  <data name="RebaseRangeTitle" xml:space="preserve">
+    <value>Valitse rebase-alue</value>
+  </data>
+  <data name="RebaseRangeUnsupported" xml:space="preserve">
+    <value>Valitse enintään 1 000 committia ilman yhdistämiscommiteja. Jos haluat suorittaa rebasen yhdistämiscommiteille, tee rebase päätteessä.</value>
+  </data>
+  <data name="RecoveryBranchField" xml:space="preserve">
+    <value>Palautushaaran nimi</value>
+  </data>
+  <data name="RefCurrentBranch" xml:space="preserve">
+    <value>Nykyinen haara</value>
+  </data>
+  <data name="ReflogCreateBranchAction" xml:space="preserve">
+    <value>Luo haara</value>
+  </data>
+  <data name="ReflogEntryField" xml:space="preserve">
+    <value>Reflog-merkintä</value>
+  </data>
+  <data name="ReflogFormDetail" xml:space="preserve">
+    <value>Valitse merkintä, joka säilytetään uutena haarana.</value>
+  </data>
+  <data name="ReflogFormTitle" xml:space="preserve">
+    <value>Palauta reflogista</value>
+  </data>
+  <data name="RefusalCommit" xml:space="preserve">
+    <value>Asura ei löydä kyseistä commitia. Tarkista sen tunnus ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RefusalComparison" xml:space="preserve">
+    <value>Asura ei voi vertailla noita versioita. Valitse ne uudelleen ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RefusalFileHistory" xml:space="preserve">
+    <value>Asura ei voi lukea tämän tiedoston historiaa kyseisessä versiossa. Valitse toinen versio ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RefusalHistoryFilter" xml:space="preserve">
+    <value>Asura ei voi hakea historiasta tuolla suodattimella. Tarkista haara, tekijä, polku ja teksti ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RefusalHostedRepositories" xml:space="preserve">
+    <value>Asura ei voinut luetella tämän tilin arkistoja. Tarkista HTTPS-API-osoite ja tili ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RefusalOpenRepository" xml:space="preserve">
+    <value>Asura ei voi avata arkistoa kyseisestä polusta. Valitse arkiston kansio ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RefusalOperation" xml:space="preserve">
+    <value>Asura ei käynnistänyt kyseistä Git-toimintoa, koska osa siitä ei enää vastaa arkistoa. Päivitä, tarkista valitsemasi haarat, commitit tai tiedostot ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RefusalRebaseRange" xml:space="preserve">
+    <value>Asura ei voi suunnitella rebasea noille commiteille. Valitse commitit uudelleen ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RefusalRecentRepositories" xml:space="preserve">
+    <value>Asura ei voinut lukea viimeisimpien arkistojen luetteloa. Avaa arkisto valitsemalla sen kansio.</value>
+  </data>
+  <data name="RefusalRepositoryDestination" xml:space="preserve">
+    <value>Asura ei voi luoda arkistoa sinne. Valitse tyhjä kansio, johon sinulla on kirjoitusoikeus, ja kelvollinen haaran nimi, ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RefusalSpecialist" xml:space="preserve">
+    <value>Asura ei voi ladata tätä näkymää nykyiselle valinnalle. Päivitä ja valitse se sitten uudelleen.</value>
+  </data>
+  <data name="RemoteEditorNameEmpty" xml:space="preserve">
+    <value>Anna etäarkiston nimi.</value>
+  </data>
+  <data name="RemoteEditorNameName" xml:space="preserve">
+    <value>Etäarkiston nimi</value>
+  </data>
+  <data name="RemoteEditorRemoteURLName" xml:space="preserve">
+    <value>Etäarkiston URL</value>
+  </data>
+  <data name="RemoteEditorSubtitle" xml:space="preserve">
+    <value>Etäarkiston Git tarkistaa, onko URL tavoitettavissa, kun sitä käytetään seuraavan kerran.</value>
+  </data>
+  <data name="RemoteEditorURLLabel" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="RemoteEditorUrlEmpty" xml:space="preserve">
+    <value>Anna etäarkiston URL.</value>
+  </data>
+  <data name="RemoteField" xml:space="preserve">
+    <value>Etäarkisto</value>
+  </data>
+  <data name="RenameBranchAction" xml:space="preserve">
+    <value>Nimeä uudelleen</value>
+  </data>
+  <data name="RenameBranchDescription" xml:space="preserve">
+    <value>Vain haaran oma nimi muuttuu; sen upstream osoittaa edelleen samaan kohteeseen.</value>
+  </data>
+  <data name="RenameBranchTitle" xml:space="preserve">
+    <value>Nimeä haara uudelleen</value>
+  </data>
+  <data name="RepositoryBrowserEmptyBody" xml:space="preserve">
+    <value>Avaa tämä kansio arkistona tai siirry taso ylöspäin.</value>
+  </data>
+  <data name="RepositoryBrowserFolderPathName" xml:space="preserve">
+    <value>Kansion polku</value>
+  </data>
+  <data name="RepositoryBrowserFoldersName" xml:space="preserve">
+    <value>Kansiot</value>
+  </data>
+  <data name="RepositoryBrowserGoToParentFolderName" xml:space="preserve">
+    <value>Siirry yläkansioon</value>
+  </data>
+  <data name="RepositoryBrowserNoFoldersHereHeading" xml:space="preserve">
+    <value>Täällä ei ole kansioita</value>
+  </data>
+  <data name="RepositoryBrowserParentFolderTooltip" xml:space="preserve">
+    <value>Yläkansio</value>
+  </data>
+  <data name="RepositoryBrowserReadingFolderHeading" xml:space="preserve">
+    <value>Luetaan kansiota…</value>
+  </data>
+  <data name="RepositoryBrowserRepositoryChip" xml:space="preserve">
+    <value>Arkisto</value>
+  </data>
+  <data name="RepositoryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ei arkistoja} one {# arkisto} other {# arkistoa}}</value>
+  </data>
+  <data name="RepositoryCreationCanceledDetail" xml:space="preserve">
+    <value>Arkiston luonti peruttiin. Tarkista kohde ennen uutta yritystä.</value>
+  </data>
+  <data name="RepositoryFilesTitle" xml:space="preserve">
+    <value>Arkiston tiedostot</value>
+  </data>
+  <data name="RepositoryPickerOpenGitRepositoryTitle" xml:space="preserve">
+    <value>Avaa Git-arkisto</value>
+  </data>
+  <data name="RepositoryStatusAccessibleName" xml:space="preserve">
+    <value>Arkiston tila: {status}</value>
+  </data>
+  <data name="RepositoryStatusConflicts" xml:space="preserve">
+    <value>Ratkaisemattomia ristiriitoja</value>
+  </data>
+  <data name="RepositoryStatusNone" xml:space="preserve">
+    <value>Arkistoa ei ole avattu</value>
+  </data>
+  <data name="RepositoryStatusOpening" xml:space="preserve">
+    <value>Avataan arkistoa</value>
+  </data>
+  <data name="RepositoryStatusReady" xml:space="preserve">
+    <value>Arkisto valmis</value>
+  </data>
+  <data name="RepositoryStatusRunning" xml:space="preserve">
+    <value>Git-toiminto käynnissä</value>
+  </data>
+  <data name="RepositoryStatusUnavailable" xml:space="preserve">
+    <value>Arkisto ei ole käytettävissä</value>
+  </data>
+  <data name="RepositoryTerminalTitle" xml:space="preserve">
+    <value>Arkiston pääte</value>
+  </data>
+  <data name="RepositoryUrlField" xml:space="preserve">
+    <value>Arkiston URL</value>
+  </data>
+  <data name="ResetNotice" xml:space="preserve">
+    <value>{mode, select, Soft {Soft-nollaus siirtää haaraa {branch}. Hard-nollaus hylkää myös seurattujen tiedostojen muokkaukset. Julkaistu historia voi vaatia force-with-lease-työnnön.} Mixed {Mixed-nollaus siirtää haaraa {branch}. Hard-nollaus hylkää myös seurattujen tiedostojen muokkaukset. Julkaistu historia voi vaatia force-with-lease-työnnön.} other {Hard-nollaus siirtää haaraa {branch} ja hylkää seurattujen tiedostojen muokkaukset. Julkaistu historia voi vaatia force-with-lease-työnnön.}}</value>
+  </data>
+  <data name="RestoreFileAction" xml:space="preserve">
+    <value>Palauta tiedosto</value>
+  </data>
+  <data name="RestoreFileFormDetail" xml:space="preserve">
+    <value>Tämä korvaa työpuussasi olevan tiedoston sen tallennetulla versiolla. Indeksi ei muutu.</value>
+  </data>
+  <data name="RestoreFileFormTitle" xml:space="preserve">
+    <value>Palauta tiedosto versiosta</value>
+  </data>
+  <data name="RevisionCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ei versioita} one {# versio} other {# versiota}}</value>
+  </data>
+  <data name="RevisionField" xml:space="preserve">
+    <value>Versio</value>
+  </data>
+  <data name="RevisionRangeField" xml:space="preserve">
+    <value>Versioalue</value>
+  </data>
+  <data name="RevisionsMoreAvailable" xml:space="preserve">
+    <value>{revisions} · lisää saatavilla</value>
+  </data>
+  <data name="SavePatchFailed" xml:space="preserve">
+    <value>Patchia ei voitu tallentaa</value>
+  </data>
+  <data name="SavePatchPickerTitle" xml:space="preserve">
+    <value>Tallenna patch</value>
+  </data>
+  <data name="SaveRevisionFailed" xml:space="preserve">
+    <value>Versiota ei voitu tallentaa</value>
+  </data>
+  <data name="SaveRevisionPickerTitle" xml:space="preserve">
+    <value>Tallenna versio</value>
+  </data>
+  <data name="SaveStashAction" xml:space="preserve">
+    <value>Tallenna stash</value>
+  </data>
+  <data name="SaveStashDetail" xml:space="preserve">
+    <value>{count, plural, =0 {Siirrä kaikki työmuutokset stashiin.} one {Siirrä # valittu tiedosto stashiin.} other {Siirrä # valittua tiedostoa stashiin.}}</value>
+  </data>
+  <data name="SaveStashTitle" xml:space="preserve">
+    <value>Tallenna stash</value>
+  </data>
+  <data name="SettingsBackgroundFetchDescription" xml:space="preserve">
+    <value>Noutaa kaikista etäarkistoista viiden minuutin välein, kun arkisto on avoinna.</value>
+  </data>
+  <data name="SettingsCharactersLabel" xml:space="preserve">
+    <value>merkkiä</value>
+  </data>
+  <data name="SettingsChooseSpellingDictionaryFileName" xml:space="preserve">
+    <value>Valitse oikolukusanastotiedosto</value>
+  </data>
+  <data name="SettingsCommitMessagesHeading" xml:space="preserve">
+    <value>Commit-viestit</value>
+  </data>
+  <data name="SettingsDeleteCommandTooltip" xml:space="preserve">
+    <value>Poista komento</value>
+  </data>
+  <data name="SettingsDeleteSelectedCommandName" xml:space="preserve">
+    <value>Poista valittu komento</value>
+  </data>
+  <data name="SettingsDiffsDescription" xml:space="preserve">
+    <value>Miten Git-paneelit näyttävät muutokset. Paneelin Näkymä-valikko päivittää samat asetukset.</value>
+  </data>
+  <data name="SettingsDiffsHeading" xml:space="preserve">
+    <value>Diffit</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundLabel" xml:space="preserve">
+    <value>Nouda taustalla</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundName" xml:space="preserve">
+    <value>Nouda taustalla</value>
+  </data>
+  <data name="SettingsGitCommandDescription" xml:space="preserve">
+    <value>Nämä valinnat koskevat jokaista Git-paneelia. Arkiston identiteetti ja allekirjoitus asetetaan sen omassa paneelissa valikosta Työkalut ▸ Arkisto.</value>
+  </data>
+  <data name="SettingsGitCommandHeading" xml:space="preserve">
+    <value>Git-komento</value>
+  </data>
+  <data name="SettingsGitExecutableDescription" xml:space="preserve">
+    <value>Ohjelma, jonka kukin Git-paneeli suorittaa omassa yhteydessään: komennon nimi, kuten git, tai koko polku.</value>
+  </data>
+  <data name="SettingsGitExecutableLabel" xml:space="preserve">
+    <value>Git-ohjelmatiedosto</value>
+  </data>
+  <data name="SettingsGitExecutableName" xml:space="preserve">
+    <value>Git-ohjelmatiedosto</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsInDiffsName" xml:space="preserve">
+    <value>Korosta muuttuneet sanat diffeissä</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsLabel" xml:space="preserve">
+    <value>Korosta muuttuneet sanat</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesInDiffsName" xml:space="preserve">
+    <value>Ohita tyhjätilamuutokset diffeissä</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesLabel" xml:space="preserve">
+    <value>Ohita tyhjätilamuutokset</value>
+  </data>
+  <data name="SettingsNoSavedCommandsLabel" xml:space="preserve">
+    <value>Ei tallennettuja komentoja.</value>
+  </data>
+  <data name="SettingsPageDescription" xml:space="preserve">
+    <value>Valinnat, jotka koskevat jokaista Git-paneelia. Arkiston identiteetti ja allekirjoitus asetetaan sen omassa paneelissa valikosta Työkalut ▸ Arkisto.</value>
+  </data>
+  <data name="SettingsSavedCommandsDescription" xml:space="preserve">
+    <value>Komennot, jotka on tallennettu Git-paneelin toiminnosta Suorita mukautettu komento…. Ne ovat käytettävissä kaikissa Git-paneeleissa.</value>
+  </data>
+  <data name="SettingsSavedCommandsHeading" xml:space="preserve">
+    <value>Tallennetut komennot</value>
+  </data>
+  <data name="SettingsSavedCommandsName" xml:space="preserve">
+    <value>Tallennetut komennot</value>
+  </data>
+  <data name="SettingsShowDiffsSideBySideName" xml:space="preserve">
+    <value>Näytä diffit rinnakkain</value>
+  </data>
+  <data name="SettingsShowSideBySideLabel" xml:space="preserve">
+    <value>Näytä rinnakkain</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersInDiffsName" xml:space="preserve">
+    <value>Näytä tyhjätilamerkit diffeissä</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersLabel" xml:space="preserve">
+    <value>Näytä tyhjätilamerkit</value>
+  </data>
+  <data name="SettingsSpellingDictionaryDescription" xml:space="preserve">
+    <value>Tällä tietokoneella oleva UTF-8-tekstitiedosto, jossa on yksi sana riviä kohden. Oikoluku tarkistaa commit-viestin sanat siitä.</value>
+  </data>
+  <data name="SettingsSpellingDictionaryFileName" xml:space="preserve">
+    <value>Oikolukusanastotiedosto</value>
+  </data>
+  <data name="SettingsSpellingDictionaryLabel" xml:space="preserve">
+    <value>Oikolukusanasto</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideDescription" xml:space="preserve">
+    <value>Otsikkoa kirjoitettaessa näytettävä merkkimäärä. Vain ohjeellinen; ei koskaan estä commitia.</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideInCharactersName" xml:space="preserve">
+    <value>Otsikon pituusohje merkkeinä</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideLabel" xml:space="preserve">
+    <value>Otsikon pituusohje</value>
+  </data>
+  <data name="SettingsWrapLongLinesInDiffsName" xml:space="preserve">
+    <value>Rivitä pitkät rivit diffeissä</value>
+  </data>
+  <data name="SettingsWrapLongLinesLabel" xml:space="preserve">
+    <value>Rivitä pitkät rivit</value>
+  </data>
+  <data name="SignCommitsOption" xml:space="preserve">
+    <value>Allekirjoita commitit</value>
+  </data>
+  <data name="SignatureUnavailable" xml:space="preserve">
+    <value>Allekirjoituksen vahvistus ei ole käytettävissä</value>
+  </data>
+  <data name="SigningKeyField" xml:space="preserve">
+    <value>Allekirjoitusavaimen sormenjälki tai tunniste</value>
+  </data>
+  <data name="SigningKeyManualChoice" xml:space="preserve">
+    <value>Syötä avain alle</value>
+  </data>
+  <data name="SigningKeysField" xml:space="preserve">
+    <value>Saatavilla olevat allekirjoitusavaimet</value>
+  </data>
+  <data name="SourceRevisionField" xml:space="preserve">
+    <value>Lähderevisio</value>
+  </data>
+  <data name="SpecialistLoadingCanceled" xml:space="preserve">
+    <value>Lataus peruutettu.</value>
+  </data>
+  <data name="SpecialistRepositoryChanged" xml:space="preserve">
+    <value>Repositorio muuttui latauksen aikana. Päivitä tämä näkymä.</value>
+  </data>
+  <data name="SpecialistRepositoryClosed" xml:space="preserve">
+    <value>Repositorio ei ole enää auki.</value>
+  </data>
+  <data name="SpellingAllFound" xml:space="preserve">
+    <value>Kaikki sanat löytyivät tästä sanakirjasta.</value>
+  </data>
+  <data name="SpellingDictionaryMissing" xml:space="preserve">
+    <value>Tästä polusta ei löytynyt tiedostoa. Valitse UTF-8-tekstitiedosto, jossa on yksi sana riviä kohden.</value>
+  </data>
+  <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
+    <value>Valitse oikolukusanakirja</value>
+  </data>
+  <data name="SpellingDictionaryTooLarge" xml:space="preserve">
+    <value>Valitse alle 8 MiB:n oikolukusanakirja.</value>
+  </data>
+  <data name="SpellingNoDictionary" xml:space="preserve">
+    <value>Valitse oikolukusanakirja kohdasta Asetukset ▸ Git. Käytä UTF-8-tiedostoa, jossa on yksi sana riviä kohden.</value>
+  </data>
+  <data name="SpellingReadFailed" xml:space="preserve">
+    <value>Asura ei voinut lukea oikolukusanakirjaa. Tarkista, että sanakirjatiedosto on edelleen olemassa, ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="SpellingWordsToReview" xml:space="preserve">
+    <value>Tarkistettavat sanat (erisnimet ja kooditunnisteet voivat olla tarkoituksellisia):
+
+{words}</value>
+  </data>
+  <data name="StagedDiffTooLargeDetail" xml:space="preserve">
+    <value>Valmistellut muutokset ylittävät avustusrajan. Valitse pienempi commit.</value>
+  </data>
+  <data name="StagedShowListTooltip" xml:space="preserve">
+    <value>Näytä valmistellut luettelona</value>
+  </data>
+  <data name="StagedShowTreeTooltip" xml:space="preserve">
+    <value>Näytä valmistellut puuna</value>
+  </data>
+  <data name="StartingBranchField" xml:space="preserve">
+    <value>Lähtöhaara tai -revisio</value>
+  </data>
+  <data name="StartingRevisionField" xml:space="preserve">
+    <value>Lähtörevisio</value>
+  </data>
+  <data name="StashIncludeNewFilesOption" xml:space="preserve">
+    <value>Sisällytä uudet tiedostot</value>
+  </data>
+  <data name="StashKeepStagedOption" xml:space="preserve">
+    <value>Säilytä valmistellut muutokset</value>
+  </data>
+  <data name="StashPatchTitle" xml:space="preserve">
+    <value>Stash-patch · {reference}</value>
+  </data>
+  <data name="StashPushMessageOptionalLabel" xml:space="preserve">
+    <value>Viesti (valinnainen)</value>
+  </data>
+  <data name="StashPushStashButton" xml:space="preserve">
+    <value>Siirrä stashiin</value>
+  </data>
+  <data name="StashPushStashChangesTitle" xml:space="preserve">
+    <value>Siirrä muutokset stashiin</value>
+  </data>
+  <data name="StashPushStashMessageName" xml:space="preserve">
+    <value>Stash-viesti</value>
+  </data>
+  <data name="StashPushSubtitle" xml:space="preserve">
+    <value>Työmuutokset siirtyvät stash-luetteloon ja työhakemisto palautuu HEAD-tilaan.</value>
+  </data>
+  <data name="StatisticsCommitsLabel" xml:space="preserve">
+    <value>Commitit</value>
+  </data>
+  <data name="StatisticsContributorLabel" xml:space="preserve">
+    <value>Osallistuja</value>
+  </data>
+  <data name="StatisticsContributorsByCommitCountName" xml:space="preserve">
+    <value>Osallistujat committien määrän mukaan</value>
+  </data>
+  <data name="StatisticsNoCommitsYetLabel" xml:space="preserve">
+    <value>Ei vielä committeja.</value>
+  </data>
+  <data name="StatisticsRepositorySizeTreemapName" xml:space="preserve">
+    <value>Repositorion koon puukartta</value>
+  </data>
+  <data name="StatisticsRepositoryStatisticsTitle" xml:space="preserve">
+    <value>Repositorion tilastot</value>
+  </data>
+  <data name="StatisticsSubtitle" xml:space="preserve">
+    <value>Seurattujen blobien koot HEAD-tilassa. Kukin suorakulmio kuvaa ylätason kansiota; alimoduulien sisältö lasketaan niiden omassa repositoriossa.</value>
+  </data>
+  <data name="SubjectGuideRange" xml:space="preserve">
+    <value>Syötä kokonaisluku väliltä {minimum}–{maximum}.</value>
+  </data>
+  <data name="SubmoduleAction" xml:space="preserve">
+    <value>{action, select, Add {Lisää} Initialize {Alusta} Update {Päivitä} Sync {Synkronoi} other {Poista}}</value>
+  </data>
+  <data name="SubmoduleActionFailed" xml:space="preserve">
+    <value>Alimoduulin toimintoa ei voitu suorittaa loppuun. Päivitä ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="SubmoduleActionsLabel" xml:space="preserve">
+    <value>Toiminnot</value>
+  </data>
+  <data name="SubmoduleActionsName" xml:space="preserve">
+    <value>Toiminnot</value>
+  </data>
+  <data name="SubmoduleActionsTooltip" xml:space="preserve">
+    <value>Virkistä, päivitä tai vertaa tätä alimoduulia</value>
+  </data>
+  <data name="SubmoduleCheckedOutRevisionLabel" xml:space="preserve">
+    <value>Uloskirjattu revisio</value>
+  </data>
+  <data name="SubmoduleCheckoutRevisionName" xml:space="preserve">
+    <value>Alimoduulin uloskirjattu revisio</value>
+  </data>
+  <data name="SubmoduleCompareHint" xml:space="preserve">
+    <value>Valitse Toiminnot-valikosta Vertaa tallennettua ja uloskirjattua listataksesi eroavat tiedostot.</value>
+  </data>
+  <data name="SubmoduleCompareRecordedAndCheckoutMenu" xml:space="preserve">
+    <value>Vertaa tallennettua ja uloskirjattua</value>
+  </data>
+  <data name="SubmoduleComparisonNote" xml:space="preserve">
+    <value>Näytetään uloskirjattu revisio verrattuna tallennettuun revisioon. Paikalliset commitoimattomat muokkaukset näkyvät avatussa alimoduulipaneelissa.</value>
+  </data>
+  <data name="SubmoduleConfirmHeading" xml:space="preserve">
+    <value>{action, select, Add {Lisätäänkö alimoduuli ”{path}”?} Initialize {Alustetaanko alimoduuli ”{path}”?} Update {Päivitetäänkö alimoduuli ”{path}”?} Sync {Synkronoidaanko alimoduuli ”{path}”?} other {Poistetaanko alimoduuli ”{path}”?}}</value>
+  </data>
+  <data name="SubmoduleDialogTitle" xml:space="preserve">
+    <value>Alimoduuli {path}</value>
+  </data>
+  <data name="SubmoduleDirtyNotice" xml:space="preserve">
+    <value>Tässä alimoduulissa on paikallisia muokkauksia. Git voi kieltäytyä siirtämästä uloskirjausta, ennen kuin ne on tallennettu.</value>
+  </data>
+  <data name="SubmoduleField" xml:space="preserve">
+    <value>Alimoduuli</value>
+  </data>
+  <data name="SubmoduleFormDetail" xml:space="preserve">
+    <value>Päivitys ja alustus suoritetaan rekursiivisesti. Alimoduulin poistaminen valmistelee sen poiston päärepositoriossa.</value>
+  </data>
+  <data name="SubmoduleFormTitle" xml:space="preserve">
+    <value>{action, select, Add {Lisää alimoduuli} Initialize {Alusta alimoduuli} Update {Päivitä alimoduuli} Sync {Synkronoi alimoduuli} other {Poista alimoduuli}}</value>
+  </data>
+  <data name="SubmoduleInitializeMenu" xml:space="preserve">
+    <value>Alusta…</value>
+  </data>
+  <data name="SubmoduleNoLongerRecorded" xml:space="preserve">
+    <value>Tätä alimoduulia ei ole enää tallennettu repositorioon.</value>
+  </data>
+  <data name="SubmoduleNotCheckedOut" xml:space="preserve">
+    <value>Ei uloskirjattu</value>
+  </data>
+  <data name="SubmoduleOpenFailed" xml:space="preserve">
+    <value>Alimoduulia ei voitu avata</value>
+  </data>
+  <data name="SubmoduleOpenSubmoduleButton" xml:space="preserve">
+    <value>Avaa alimoduuli</value>
+  </data>
+  <data name="SubmodulePathField" xml:space="preserve">
+    <value>Alimoduulin polku</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
+    <value>Tallennettu revisio: {revision}</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionLabel" xml:space="preserve">
+    <value>Tallennettu revisio</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionName" xml:space="preserve">
+    <value>Pääindeksiin tallennettu alimoduulin revisio</value>
+  </data>
+  <data name="SubmoduleRecursiveNotice" xml:space="preserve">
+    <value>Toiminto koskee tätä alimoduulia rekursiivisesti.</value>
+  </data>
+  <data name="SubmoduleSameFiles" xml:space="preserve">
+    <value>Tallennettu ja uloskirjattu revisio sisältävät samat tiedostot.</value>
+  </data>
+  <data name="SubmoduleSelectFileHint" xml:space="preserve">
+    <value>Valitse tiedosto nähdäksesi, miten se muuttui.</value>
+  </data>
+  <data name="SubmoduleSelectedSubmoduleFilePatchName" xml:space="preserve">
+    <value>Valitun alimoduulitiedoston patch</value>
+  </data>
+  <data name="SubmoduleStateClean" xml:space="preserve">
+    <value>Alustettu · puhdas</value>
+  </data>
+  <data name="SubmoduleStateCleanMoved" xml:space="preserve">
+    <value>Alustettu · puhdas · uloskirjaus poikkeaa tallennetusta revisiosta</value>
+  </data>
+  <data name="SubmoduleStateDirty" xml:space="preserve">
+    <value>Alustettu · paikallisia muutoksia</value>
+  </data>
+  <data name="SubmoduleStateDirtyMoved" xml:space="preserve">
+    <value>Alustettu · paikallisia muutoksia · uloskirjaus poikkeaa tallennetusta revisiosta</value>
+  </data>
+  <data name="SubmoduleStateNotInitialized" xml:space="preserve">
+    <value>Ei alustettu</value>
+  </data>
+  <data name="SubmoduleSubmoduleRevisionChangesName" xml:space="preserve">
+    <value>Alimoduulin revision muutokset</value>
+  </data>
+  <data name="SubmoduleSubmoduleTitle" xml:space="preserve">
+    <value>Alimoduuli</value>
+  </data>
+  <data name="SubmoduleSyncConfiguredURLMenu" xml:space="preserve">
+    <value>Synkronoi määritetty URL…</value>
+  </data>
+  <data name="SubmoduleUpdateCheckoutMenu" xml:space="preserve">
+    <value>Päivitä uloskirjaus…</value>
+  </data>
+  <data name="SwitchToNewBranchOption" xml:space="preserve">
+    <value>Vaihda uuteen haaraan</value>
+  </data>
+  <data name="TagCreateCreateTagButton" xml:space="preserve">
+    <value>Luo tagi</value>
+  </data>
+  <data name="TagCreateCreateTagTitle" xml:space="preserve">
+    <value>Luo tagi</value>
+  </data>
+  <data name="TagCreateMessageOptionalLabel" xml:space="preserve">
+    <value>Viesti (valinnainen)</value>
+  </data>
+  <data name="TagCreateNameEmpty" xml:space="preserve">
+    <value>Syötä tagille nimi.</value>
+  </data>
+  <data name="TagCreateSubtitle" xml:space="preserve">
+    <value>Tagi merkitsee nykyisen HEAD-commitin. Viesti tekee siitä annotoidun tagin.</value>
+  </data>
+  <data name="TagCreateTagMessageName" xml:space="preserve">
+    <value>Tagin viesti</value>
+  </data>
+  <data name="TagCreateTagNameName" xml:space="preserve">
+    <value>Tagin nimi</value>
+  </data>
+  <data name="TagDeleteAlsoDeleteTheTagOnRemotesName" xml:space="preserve">
+    <value>Poista tagi myös etärepositorioista</value>
+  </data>
+  <data name="TagDeleteConfirmDeleteTagName" xml:space="preserve">
+    <value>Vahvista tagin poisto</value>
+  </data>
+  <data name="TagDeleteDeleteTagButton" xml:space="preserve">
+    <value>Poista tagi</value>
+  </data>
+  <data name="TagDeleteDetail" xml:space="preserve">
+    <value>Poistaa tagin tästä repositoriosta vaikuttamatta committeihin, joihin se osoittaa.</value>
+  </data>
+  <data name="TagDeleteRemotesOption" xml:space="preserve">
+    <value>Poista myös etärepositorioista ({remotes})</value>
+  </data>
+  <data name="TagDeleteTitle" xml:space="preserve">
+    <value>Poistetaanko tagi ”{name}”?</value>
+  </data>
+  <data name="TargetRevisionField" xml:space="preserve">
+    <value>Kohderevisio</value>
+  </data>
+  <data name="TaskAddPatternAction" xml:space="preserve">
+    <value>Lisää malli</value>
+  </data>
+  <data name="TaskApplyPatchAction" xml:space="preserve">
+    <value>Käytä patchia</value>
+  </data>
+  <data name="TaskApplyPatchDetail" xml:space="preserve">
+    <value>Käytä unified-patchia työhakemistoon. Git tarkistaa sen kontekstin ennen tiedostojen kirjoittamista.</value>
+  </data>
+  <data name="TaskApplyPatchTitle" xml:space="preserve">
+    <value>Käytä patchia</value>
+  </data>
+  <data name="TaskBenchmarkTitle" xml:space="preserve">
+    <value>Tilan lukuaika</value>
+  </data>
+  <data name="TaskBisectStartAction" xml:space="preserve">
+    <value>Aloita bisect</value>
+  </data>
+  <data name="TaskBisectStartDetail" xml:space="preserve">
+    <value>Git kirjaa ulos ehdokkaat näiden revisioiden väliltä. Merkitse kukin toiminnon ohjauspainikkeista hyväksi, huonoksi tai ohitetuksi.</value>
+  </data>
+  <data name="TaskBisectStartTitle" xml:space="preserve">
+    <value>Aloita bisect</value>
+  </data>
+  <data name="TaskBlameAction" xml:space="preserve">
+    <value>Näytä blame</value>
+  </data>
+  <data name="TaskBlameTitle" xml:space="preserve">
+    <value>Tiedoston blame</value>
+  </data>
+  <data name="TaskConflictForecastDetail" xml:space="preserve">
+    <value>Suorita koeyhdistäminen siirtämättä haaroja tai muuttamatta indeksiä tai työhakemistoa.</value>
+  </data>
+  <data name="TaskConflictForecastTitle" xml:space="preserve">
+    <value>Esikatsele yhdistämisristiriidat</value>
+  </data>
+  <data name="TaskDefaultDetail" xml:space="preserve">
+    <value>Tarkista tämän toiminnon laajuus ennen sen suorittamista.</value>
+  </data>
+  <data name="TaskExportPatchAction" xml:space="preserve">
+    <value>Vie patch</value>
+  </data>
+  <data name="TaskExportPatchTitle" xml:space="preserve">
+    <value>Vie patch</value>
+  </data>
+  <data name="TaskExternalDiffAction" xml:space="preserve">
+    <value>Avaa diff-työkalu</value>
+  </data>
+  <data name="TaskExternalDiffTitle" xml:space="preserve">
+    <value>Ulkoinen diff-työkalu</value>
+  </data>
+  <data name="TaskExternalMergeAction" xml:space="preserve">
+    <value>Avaa yhdistämistyökalu</value>
+  </data>
+  <data name="TaskExternalMergeTitle" xml:space="preserve">
+    <value>Ulkoinen yhdistämistyökalu</value>
+  </data>
+  <data name="TaskIgnorePatternDetail" xml:space="preserve">
+    <value>Lisää yksi malli .gitignore-tiedostoon. Seuratut tiedostot pysyvät seurattuina.</value>
+  </data>
+  <data name="TaskIgnorePatternTitle" xml:space="preserve">
+    <value>Lisää ohitusmalli</value>
+  </data>
+  <data name="TaskLfsLockAction" xml:space="preserve">
+    <value>Lukitse</value>
+  </data>
+  <data name="TaskLfsTitle" xml:space="preserve">
+    <value>{task, select, LfsInstall {Git LFS · Asenna} LfsFetch {Git LFS · Nouda} LfsPull {Git LFS · Vedä} LfsTrack {Git LFS · Seuraa} LfsUntrack {Git LFS · Lopeta seuranta} LfsLock {Git LFS · Lukitse} LfsUnlock {Git LFS · Poista lukitus} other {Git LFS · Tila}}</value>
+  </data>
+  <data name="TaskLfsTrackAction" xml:space="preserve">
+    <value>Seuraa</value>
+  </data>
+  <data name="TaskLfsUnlockAction" xml:space="preserve">
+    <value>Poista lukitus</value>
+  </data>
+  <data name="TaskLfsUntrackAction" xml:space="preserve">
+    <value>Lopeta seuranta</value>
+  </data>
+  <data name="TaskPreviewAction" xml:space="preserve">
+    <value>Esikatsele</value>
+  </data>
+  <data name="TaskPruneAction" xml:space="preserve">
+    <value>Siivoa</value>
+  </data>
+  <data name="TaskPruneRemoteTitle" xml:space="preserve">
+    <value>Siivoa etähaarat</value>
+  </data>
+  <data name="TaskRangeHistoryAction" xml:space="preserve">
+    <value>Näytä historia</value>
+  </data>
+  <data name="TaskRangeHistoryTitle" xml:space="preserve">
+    <value>Rivihistoria</value>
+  </data>
+  <data name="TaskRunAction" xml:space="preserve">
+    <value>Suorita</value>
+  </data>
+  <data name="TaskSetUpstreamAction" xml:space="preserve">
+    <value>Aseta seurantahaara</value>
+  </data>
+  <data name="TaskSetUpstreamTitle" xml:space="preserve">
+    <value>Aseta seurantahaara</value>
+  </data>
+  <data name="TaskSignatureAction" xml:space="preserve">
+    <value>Vahvista allekirjoitus</value>
+  </data>
+  <data name="TaskSignatureTitle" xml:space="preserve">
+    <value>Commitin allekirjoitus</value>
+  </data>
+  <data name="TaskStatisticsTitle" xml:space="preserve">
+    <value>Repositorion tilastot</value>
+  </data>
+  <data name="TaskUnsetUpstreamAction" xml:space="preserve">
+    <value>Poista seurantahaara</value>
+  </data>
+  <data name="TaskUnsetUpstreamTitle" xml:space="preserve">
+    <value>Poista seurantahaara</value>
+  </data>
+  <data name="TrackingBranchField" xml:space="preserve">
+    <value>Seurantahaara</value>
+  </data>
+  <data name="UnbornBranchStatus" xml:space="preserve">
+    <value>{branch} (ei committeja)</value>
+  </data>
+  <data name="UnresolvedFileCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ei ratkaisemattomia tiedostoja} one {# ratkaisematon tiedosto} other {# ratkaisematonta tiedostoa}}</value>
+  </data>
+  <data name="UnstagedShowListTooltip" xml:space="preserve">
+    <value>Näytä valmistelemattomat muutokset luettelona</value>
+  </data>
+  <data name="UnstagedShowTreeTooltip" xml:space="preserve">
+    <value>Näytä valmistelemattomat muutokset puuna</value>
+  </data>
+  <data name="WorkflowChooseFieldName" xml:space="preserve">
+    <value>Valitse {field}</value>
+  </data>
+  <data name="WorkflowValueRequired" xml:space="preserve">
+    <value>Jatka syöttämällä arvo.</value>
+  </data>
+  <data name="WorktreeChooseFolderForBranchTitle" xml:space="preserve">
+    <value>Valitse kansio haaralle ”{branch}”</value>
+  </data>
+  <data name="WorktreeChooseFolderTitle" xml:space="preserve">
+    <value>Valitse kansio työpuulle</value>
+  </data>
+  <data name="WorktreeField" xml:space="preserve">
+    <value>Työpuu</value>
+  </data>
+  <data name="WorktreeFormTitle" xml:space="preserve">
+    <value>{action, select, Lock {Lukitse työpuu} Unlock {Poista työpuun lukitus} other {Poista työpuu}}</value>
+  </data>
+  <data name="WorktreeLockAction" xml:space="preserve">
+    <value>Lukitse</value>
+  </data>
+  <data name="WorktreeLockDetail" xml:space="preserve">
+    <value>Lukittu työpuu pysyy rekisteröitynä, vaikka sen kansio olisi asemalla, jota ei ole liitetty.</value>
+  </data>
+  <data name="WorktreePathField" xml:space="preserve">
+    <value>Työpuun polku</value>
+  </data>
+  <data name="WorktreeRemoveAction" xml:space="preserve">
+    <value>Poista työpuu</value>
+  </data>
+  <data name="WorktreeRemoveDetail" xml:space="preserve">
+    <value>Git poistaa vain puhtaat työpuut. Työpuita, joissa on paikallisia muokkauksia tai lukitus, ei poisteta.</value>
+  </data>
+  <data name="WorktreeRemoveVerb" xml:space="preserve">
+    <value>Poista</value>
+  </data>
+  <data name="WorktreeUnlockAction" xml:space="preserve">
+    <value>Poista lukitus</value>
+  </data>
+</root>

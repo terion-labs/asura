@@ -39,7 +39,7 @@ public sealed class DefinitionExecutionReviewTests
 
         Assert.True(reviewed.CanCommit);
         Assert.Contains(reviewed.ExecutionReview, item => item.Details.Contains(panel.Startup.Location!, StringComparison.Ordinal)
-            && item.Details.Contains("background tabs before they are selected", StringComparison.Ordinal));
+            && item.Details.Contains("background tabs before they're selected", StringComparison.Ordinal));
         Assert.Equal(DefinitionStoreErrorCode.InvalidDefinition,
             (await store.CommitImportAsync(reviewed, CancellationToken.None)).Error?.Code);
         Assert.True((await store.CommitImportAsync(reviewed, CancellationToken.None,
@@ -213,7 +213,7 @@ public sealed class DefinitionExecutionReviewTests
             [DurableDefinitionFixtures.Document(layout), DurableDefinitionFixtures.Document(screen)]);
         var preflight = (await store.PreflightImportAsync(bundle, DefinitionImportMode.ReplaceExisting, CancellationToken.None)).Value!;
         Assert.Contains(preflight.Issues, issue => issue.Code == DefinitionImportIssueCode.ImportedDatabaseRecoveryDetached);
-        Assert.Contains(preflight.ExecutionReview, item => item.Details.Contains("not imported", StringComparison.Ordinal));
+        Assert.Contains(preflight.ExecutionReview, item => item.Details.Contains("isn't imported", StringComparison.Ordinal));
         Assert.True((await store.CommitImportAsync(preflight, CancellationToken.None, preflight.AcknowledgeExecutionReview())).IsSuccess);
         var restored = (await new SqliteDefinitionRepository<ScreenDefinition>(temporary.Database, TimeProvider.System)
             .GetAsync(screen.Key, CancellationToken.None)).Value!.Value;

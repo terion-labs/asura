@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BlockIo" xml:space="preserve">
+    <value>I/O bloc</value>
+  </data>
+  <data name="ChooseViewTooltip" xml:space="preserve">
+    <value>Alege o vizualizare</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Închide panoul Docker</value>
+  </data>
+  <data name="CollapseStack" xml:space="preserve">
+    <value>Restrânge {name}</value>
+  </data>
+  <data name="ConnectionLabel" xml:space="preserve">
+    <value>Conexiune · {name}</value>
+  </data>
+  <data name="ConnectionLocal" xml:space="preserve">
+    <value>Local</value>
+  </data>
+  <data name="ContainerActionDone" xml:space="preserve">
+    <value>{action, select, start {Container pornit} stop {Container oprit} restart {Container repornit} pause {Container pus în pauză} resume {Container reluat} other {Container actualizat}}</value>
+  </data>
+  <data name="ContainerActionFailed" xml:space="preserve">
+    <value>{action, select, start {Nu s-a putut porni containerul} stop {Nu s-a putut opri containerul} restart {Nu s-a putut reporni containerul} pause {Nu s-a putut pune containerul în pauză} resume {Nu s-a putut relua containerul} other {Nu s-a putut actualiza containerul}}</value>
+  </data>
+  <data name="ContainersNavName" xml:space="preserve">
+    <value>Containere, {count, number}</value>
+  </data>
+  <data name="ContainersSection" xml:space="preserve">
+    <value>Containere</value>
+  </data>
+  <data name="DownloadLogs" xml:space="preserve">
+    <value>Descarcă toate jurnalele containerului</value>
+  </data>
+  <data name="DownloadLogsNoSelection" xml:space="preserve">
+    <value>Selectează un container înainte de a descărca jurnalele.</value>
+  </data>
+  <data name="EmptySectionBody" xml:space="preserve">
+    <value>Alege un alt tip de resursă sau reîmprospătează motorul.</value>
+  </data>
+  <data name="EmptySectionHeading" xml:space="preserve">
+    <value>Nicio resursă în această secțiune</value>
+  </data>
+  <data name="EngineCanceled" xml:space="preserve">
+    <value>Operațiunea Docker a fost anulată.</value>
+  </data>
+  <data name="EngineCommandFailed" xml:space="preserve">
+    <value>Docker nu a putut finaliza această operațiune.</value>
+  </data>
+  <data name="EngineConnectFailed" xml:space="preserve">
+    <value>Asura nu s-a putut conecta la această țintă.</value>
+  </data>
+  <data name="EngineConnectedStatus" xml:space="preserve">
+    <value>Motor Docker conectat · {name}</value>
+  </data>
+  <data name="EngineConnectingStatus" xml:space="preserve">
+    <value>Se conectează la motorul Docker · {name}</value>
+  </data>
+  <data name="EngineConnectionUnsupported" xml:space="preserve">
+    <value>Panourile Docker acceptă conexiuni locale și SSH.</value>
+  </data>
+  <data name="EngineFileProbeInvalid" xml:space="preserve">
+    <value>Sondarea sistemului de fișiere al containerului a returnat un răspuns nevalid.</value>
+  </data>
+  <data name="EngineHeading" xml:space="preserve">
+    <value>Motor</value>
+  </data>
+  <data name="EngineLogSliceTooLarge" xml:space="preserve">
+    <value>Porțiunea de jurnal selectată depășește limita de afișare de 16 MB. Restrânge căutarea sau descarcă jurnalul complet.</value>
+  </data>
+  <data name="EngineNetworkNoFilesystem" xml:space="preserve">
+    <value>Rețelele Docker nu au un sistem de fișiere.</value>
+  </data>
+  <data name="EngineNoBrowseShell" xml:space="preserve">
+    <value>Această resursă Docker nu are un shell POSIX compatibil pentru navigarea superficială a sistemului de fișiere.</value>
+  </data>
+  <data name="EngineNoShell" xml:space="preserve">
+    <value>Containerul nu are niciunul dintre shell-urile interactive compatibile: {shells}.</value>
+  </data>
+  <data name="EngineNotConnectedStatus" xml:space="preserve">
+    <value>Motor Docker neconectat · {name}</value>
+  </data>
+  <data name="EngineOutputTooLarge" xml:space="preserve">
+    <value>Docker a returnat mai mult de {megabytes} MB de date.</value>
+  </data>
+  <data name="EnginePlatformUnknown" xml:space="preserve">
+    <value>Motor Docker</value>
+  </data>
+  <data name="EngineResponseUnreadable" xml:space="preserve">
+    <value>Docker a returnat un răspuns pe care Asura nu l-a putut citi.</value>
+  </data>
+  <data name="EngineRunningStatus" xml:space="preserve">
+    <value>{count, number} în execuție · Docker {version}</value>
+  </data>
+  <data name="EngineRuntimeUnavailable" xml:space="preserve">
+    <value>Docker nu este instalat în acest mediu sau daemonul său nu rulează. Instalează sau pornește Docker, apoi reîncearcă.</value>
+  </data>
+  <data name="EngineTimedOut" xml:space="preserve">
+    <value>Docker nu a răspuns înainte de expirarea timpului operațiunii.</value>
+  </data>
+  <data name="EngineUnavailableStatus" xml:space="preserve">
+    <value>Motor Docker indisponibil · {name}</value>
+  </data>
+  <data name="EngineVersionLabel" xml:space="preserve">
+    <value>Docker {version}</value>
+  </data>
+  <data name="EngineVolumeNeedsImage" xml:space="preserve">
+    <value>Navigarea într-un volum necesită o imagine Docker locală pentru a-l monta. Descarcă sau construiește o imagine, apoi reîncearcă.</value>
+  </data>
+  <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
+    <value>Navigarea într-un volum necesită o imagine locală cu un shell POSIX compatibil.</value>
+  </data>
+  <data name="ExpandStack" xml:space="preserve">
+    <value>Extinde {name}</value>
+  </data>
+  <data name="FilesBrowserTitle" xml:space="preserve">
+    <value>Fișiere {name}</value>
+  </data>
+  <data name="FilesContinuationInvalid" xml:space="preserve">
+    <value>Tokenul de continuare pentru fișierele Docker este nevalid.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Această locație nu aparține resursei Docker selectate.</value>
+  </data>
+  <data name="FilesNeedResume" xml:space="preserve">
+    <value>Reia containerul pentru a-i răsfoi fișierele</value>
+  </data>
+  <data name="FilesNeedStart" xml:space="preserve">
+    <value>Pornește containerul pentru a-i răsfoi fișierele</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Răsfoirea resurselor Docker este doar în citire.</value>
+  </data>
+  <data name="FilesView" xml:space="preserve">
+    <value>Fișiere</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Urmărește</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Urmărește jurnalele containerului</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Continuă afișarea liniilor noi de jurnal pe măsură ce sosesc</value>
+  </data>
+  <data name="ImagesNavName" xml:space="preserve">
+    <value>Imagini, {count, number}</value>
+  </data>
+  <data name="ImagesSection" xml:space="preserve">
+    <value>Imagini</value>
+  </data>
+  <data name="InfoView" xml:space="preserve">
+    <value>Informații</value>
+  </data>
+  <data name="InlineShellMessage" xml:space="preserve">
+    <value>Acest shell rămâne în panoul Docker. Pentru a-l păstra lângă alte activități, folosește „Deschide shell în filă nouă” din bara de instrumente.</value>
+  </data>
+  <data name="InspectCommand" xml:space="preserve">
+    <value>Comandă</value>
+  </data>
+  <data name="InspectCreated" xml:space="preserve">
+    <value>Creat</value>
+  </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>Driver</value>
+  </data>
+  <data name="InspectEntrypoint" xml:space="preserve">
+    <value>Entrypoint</value>
+  </data>
+  <data name="InspectFailedTitle" xml:space="preserve">
+    <value>Nu s-a putut inspecta resursa</value>
+  </data>
+  <data name="InspectHostName" xml:space="preserve">
+    <value>Nume gazdă</value>
+  </data>
+  <data name="InspectId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="InspectImage" xml:space="preserve">
+    <value>Imagine</value>
+  </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>Internă</value>
+  </data>
+  <data name="InspectIpAddress" xml:space="preserve">
+    <value>Adresă IP</value>
+  </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>Etichete</value>
+  </data>
+  <data name="InspectMountPoint" xml:space="preserve">
+    <value>Punct de montare</value>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>Nume</value>
+  </data>
+  <data name="InspectNetworkMode" xml:space="preserve">
+    <value>Mod rețea</value>
+  </data>
+  <data name="InspectOs" xml:space="preserve">
+    <value>SO</value>
+  </data>
+  <data name="InspectRunning" xml:space="preserve">
+    <value>În execuție</value>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>Domeniu</value>
+  </data>
+  <data name="InspectStarted" xml:space="preserve">
+    <value>Pornit</value>
+  </data>
+  <data name="InspectState" xml:space="preserve">
+    <value>Stare</value>
+  </data>
+  <data name="InspectSubnets" xml:space="preserve">
+    <value>Subrețele</value>
+  </data>
+  <data name="InspectTimeNeverSet" xml:space="preserve">
+    <value>Niciodată</value>
+  </data>
+  <data name="InspectWorkingDirectory" xml:space="preserve">
+    <value>Director de lucru</value>
+  </data>
+  <data name="InstallDocker" xml:space="preserve">
+    <value>Instalează Docker</value>
+  </data>
+  <data name="InstallGuideName" xml:space="preserve">
+    <value>Deschide ghidul de instalare Docker</value>
+  </data>
+  <data name="LoadedRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Niciun rând încărcat} one {# rând încărcat} few {# rânduri încărcate} other {# de rânduri încărcate}}</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Se încarcă resursele Docker</value>
+  </data>
+  <data name="LogFileTypeName" xml:space="preserve">
+    <value>Jurnale container</value>
+  </data>
+  <data name="LogSearchContextLabel" xml:space="preserve">
+    <value>Context</value>
+  </data>
+  <data name="LogSearchContextName" xml:space="preserve">
+    <value>Linii de context pentru căutare</value>
+  </data>
+  <data name="LogSearchTooltip" xml:space="preserve">
+    <value>Caută în jurnalele acestui container pe gazda Docker. Apasă Return pentru a căuta.</value>
+  </data>
+  <data name="LogSearchWatermark" xml:space="preserve">
+    <value>Caută în jurnalele acestui container</value>
+  </data>
+  <data name="LogsErrorTitle" xml:space="preserve">
+    <value>Jurnale Docker</value>
+  </data>
+  <data name="LogsView" xml:space="preserve">
+    <value>Jurnale</value>
+  </data>
+  <data name="MatchingRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Niciun rând potrivit} one {# rând potrivit} few {# rânduri potrivite} other {# de rânduri potrivite}}</value>
+  </data>
+  <data name="NetworkIo" xml:space="preserve">
+    <value>I/O rețea</value>
+  </data>
+  <data name="NetworksNavName" xml:space="preserve">
+    <value>Rețele, {count, number}</value>
+  </data>
+  <data name="NetworksSection" xml:space="preserve">
+    <value>Rețele</value>
+  </data>
+  <data name="NoLogRowsBody" xml:space="preserve">
+    <value>Acest container nu are jurnale pentru vizualizarea curentă.</value>
+  </data>
+  <data name="NoLogRowsHeading" xml:space="preserve">
+    <value>Niciun rând de jurnal</value>
+  </data>
+  <data name="OpenShellInNewTab" xml:space="preserve">
+    <value>Deschide shell în filă nouă</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Panou Docker</value>
+  </data>
+  <data name="PauseContainer" xml:space="preserve">
+    <value>Pune containerul în pauză</value>
+  </data>
+  <data name="PauseStackName" xml:space="preserve">
+    <value>Pune {stack} în pauză</value>
+  </data>
+  <data name="PauseStackTooltip" xml:space="preserve">
+    <value>Pune în pauză containerele în execuție din {stack}</value>
+  </data>
+  <data name="ReadingResourcesBody" xml:space="preserve">
+    <value>Docker funcționează în același mod pe acest computer și printr-o conexiune SSH salvată.</value>
+  </data>
+  <data name="ReadingResourcesHeading" xml:space="preserve">
+    <value>Se citesc resursele Docker…</value>
+  </data>
+  <data name="RefreshResources" xml:space="preserve">
+    <value>Reîmprospătează resursele Docker</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nicio resursă} one {# resursă} few {# resurse} other {# de resurse}}</value>
+  </data>
+  <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
+    <value>{count, plural, =0 {Nicio resursă} one {# resursă} few {# resurse} other {# de resurse}} · Se încarcă dimensiunile…</value>
+  </data>
+  <data name="ResourceTypesName" xml:space="preserve">
+    <value>Tipuri de resurse Docker</value>
+  </data>
+  <data name="ResourceViewName" xml:space="preserve">
+    <value>Vizualizare resursă</value>
+  </data>
+  <data name="RestartContainer" xml:space="preserve">
+    <value>Repornește containerul</value>
+  </data>
+  <data name="RestartStackName" xml:space="preserve">
+    <value>Repornește {stack}</value>
+  </data>
+  <data name="RestartStackTooltip" xml:space="preserve">
+    <value>Repornește containerele în execuție din {stack}</value>
+  </data>
+  <data name="ResumeContainer" xml:space="preserve">
+    <value>Reia containerul</value>
+  </data>
+  <data name="ResumeStackName" xml:space="preserve">
+    <value>Reia {stack}</value>
+  </data>
+  <data name="ResumeStackTooltip" xml:space="preserve">
+    <value>Reia containerele în pauză din {stack}</value>
+  </data>
+  <data name="RunningContainerCount" xml:space="preserve">
+    <value>{count, number} în execuție</value>
+  </data>
+  <data name="SaveLogsDialogTitle" xml:space="preserve">
+    <value>Salvare jurnale container</value>
+  </data>
+  <data name="SectionListName" xml:space="preserve">
+    <value>{section, select, Containers {Containere Docker} Images {Imagini Docker} Volumes {Volume Docker} Networks {Rețele Docker} other {Docker}}</value>
+  </data>
+  <data name="ShellFindingMessage" xml:space="preserve">
+    <value>Se verifică căile comune de shell interactiv din acest container.</value>
+  </data>
+  <data name="ShellFindingTitle" xml:space="preserve">
+    <value>Se caută un shell în container…</value>
+  </data>
+  <data name="ShellNeedsResume" xml:space="preserve">
+    <value>Reia containerul pentru a deschide un shell</value>
+  </data>
+  <data name="ShellNeedsStart" xml:space="preserve">
+    <value>Pornește containerul pentru a deschide un shell</value>
+  </data>
+  <data name="ShellNotFoundTitle" xml:space="preserve">
+    <value>Nu s-a găsit niciun shell interactiv</value>
+  </data>
+  <data name="ShellNotRunningMessage" xml:space="preserve">
+    <value>Pornește acest container pentru a deschide un shell în el.</value>
+  </data>
+  <data name="ShellNotRunningTitle" xml:space="preserve">
+    <value>Containerul nu rulează</value>
+  </data>
+  <data name="ShellOpeningTitle" xml:space="preserve">
+    <value>Se deschide shell-ul containerului…</value>
+  </data>
+  <data name="ShellUnavailableTitle" xml:space="preserve">
+    <value>Shell-ul containerului este indisponibil</value>
+  </data>
+  <data name="ShellView" xml:space="preserve">
+    <value>Shell</value>
+  </data>
+  <data name="StackActionDone" xml:space="preserve">
+    <value>{action, select, start {{stack} pornit · {count, plural, one {# container} few {# containere} other {# de containere}}} stop {{stack} oprit · {count, plural, one {# container} few {# containere} other {# de containere}}} restart {{stack} repornit · {count, plural, one {# container} few {# containere} other {# de containere}}} pause {{stack} pus în pauză · {count, plural, one {# container} few {# containere} other {# de containere}}} resume {{stack} reluat · {count, plural, one {# container} few {# containere} other {# de containere}}} other {{stack} actualizat · {count, plural, one {# container} few {# containere} other {# de containere}}}}</value>
+  </data>
+  <data name="StackActionFailed" xml:space="preserve">
+    <value>{action, select, start {Nu s-au putut porni toate containerele din {stack}} stop {Nu s-au putut opri toate containerele din {stack}} restart {Nu s-au putut reporni toate containerele din {stack}} pause {Nu s-au putut pune în pauză toate containerele din {stack}} resume {Nu s-au putut relua toate containerele din {stack}} other {Nu s-au putut actualiza toate containerele din {stack}}}</value>
+  </data>
+  <data name="StackRunningSummary" xml:space="preserve">
+    <value>{running, number}/{count, number} în execuție</value>
+  </data>
+  <data name="StackStandaloneContainers" xml:space="preserve">
+    <value>Containere independente</value>
+  </data>
+  <data name="StackStoppedSummary" xml:space="preserve">
+    <value>Oprite: {count, number}</value>
+  </data>
+  <data name="StartContainer" xml:space="preserve">
+    <value>Pornește containerul</value>
+  </data>
+  <data name="StartStackName" xml:space="preserve">
+    <value>Pornește {stack}</value>
+  </data>
+  <data name="StartStackTooltip" xml:space="preserve">
+    <value>Pornește toate containerele din {stack}</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Se conectează la Docker…</value>
+  </data>
+  <data name="StatusRetryAvailable" xml:space="preserve">
+    <value>Reîncercare disponibilă</value>
+  </data>
+  <data name="StopContainer" xml:space="preserve">
+    <value>Oprește containerul</value>
+  </data>
+  <data name="StopStackName" xml:space="preserve">
+    <value>Oprește {stack}</value>
+  </data>
+  <data name="StopStackTooltip" xml:space="preserve">
+    <value>Oprește toate containerele din {stack}</value>
+  </data>
+  <data name="UnavailableBody" xml:space="preserve">
+    <value>Folosește Reîncearcă pentru a verifica din nou.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Resurse Docker indisponibile</value>
+  </data>
+  <data name="UnavailableTitle" xml:space="preserve">
+    <value>Docker indisponibil</value>
+  </data>
+  <data name="VolumesNavName" xml:space="preserve">
+    <value>Volume, {count, number}</value>
+  </data>
+  <data name="VolumesSection" xml:space="preserve">
+    <value>Volume</value>
+  </data>
+</root>

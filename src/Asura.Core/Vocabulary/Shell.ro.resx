@@ -1,0 +1,3141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutComponentChromium" xml:space="preserve">
+    <value>Mediu de execuție Chromium încorporat</value>
+  </data>
+  <data name="AboutComponentChromiumBinding" xml:space="preserve">
+    <value>Interfață Chromium off-screen pentru Avalonia</value>
+  </data>
+  <data name="AboutComponentDesktopUi" xml:space="preserve">
+    <value>Interfață desktop multiplatformă</value>
+  </data>
+  <data name="AboutComponentIcons" xml:space="preserve">
+    <value>Iconografie a interfeței</value>
+  </data>
+  <data name="AboutComponentRuntime" xml:space="preserve">
+    <value>Mediu de execuție gestionat</value>
+  </data>
+  <data name="AboutComponentSsh" xml:space="preserve">
+    <value>Conectivitate SSH și SFTP</value>
+  </data>
+  <data name="AboutComponentStorage" xml:space="preserve">
+    <value>Stocare locală durabilă și criptată</value>
+  </data>
+  <data name="AboutComponentTerminal" xml:space="preserve">
+    <value>Redare nativă a terminalului și integrare cu shell-ul</value>
+  </data>
+  <data name="ActivePanelNotTerminal" xml:space="preserve">
+    <value>Panoul activ nu acceptă intrare de terminal.</value>
+  </data>
+  <data name="ActivePanelNotTerminalShort" xml:space="preserve">
+    <value>Panoul activ nu este un terminal.</value>
+  </data>
+  <data name="AddPanelNoTab" xml:space="preserve">
+    <value>Deschide o filă în spațiul de lucru înainte de a adăuga un panou.</value>
+  </data>
+  <data name="AppMenuQuit" xml:space="preserve">
+    <value>Ieși din {app}</value>
+  </data>
+  <data name="AppearanceMaterialWithTerminal" xml:space="preserve">
+    <value>{status}, terminal translucid</value>
+  </data>
+  <data name="BrowserRecoveryName" xml:space="preserve">
+    <value>Recuperare browser</value>
+  </data>
+  <data name="BundleExportLocalOnly" xml:space="preserve">
+    <value>Alege o locație pe acest computer pentru a salva exportul.</value>
+  </data>
+  <data name="BundleExportPickerTitle" xml:space="preserve">
+    <value>Exportă configurația Asura</value>
+  </data>
+  <data name="BundleImportLocalOnly" xml:space="preserve">
+    <value>Alege un fișier de pe acest computer pentru import.</value>
+  </data>
+  <data name="BundleImportPickerTitle" xml:space="preserve">
+    <value>Importă configurația Asura</value>
+  </data>
+  <data name="BundlePickerFileType" xml:space="preserve">
+    <value>Configurație Asura</value>
+  </data>
+  <data name="CatalogDeleteConflict" xml:space="preserve">
+    <value>S-a modificat în altă parte înainte de a putea fi șters. Redeschide-l și încearcă din nou.</value>
+  </data>
+  <data name="CatalogItemGone" xml:space="preserve">
+    <value>Acel element nu mai există.</value>
+  </data>
+  <data name="CatalogItemUndeletable" xml:space="preserve">
+    <value>Acest element nu poate fi șters.</value>
+  </data>
+  <data name="CatalogNameTaken" xml:space="preserve">
+    <value>Există deja un element cu acest nume. Alege alt nume.</value>
+  </data>
+  <data name="CatalogSaveConflict" xml:space="preserve">
+    <value>S-a modificat în altă parte înainte de a putea fi salvat. Redeschide-l și încearcă din nou.</value>
+  </data>
+  <data name="CensusNothingRunning" xml:space="preserve">
+    <value>Nu rulează nimic.</value>
+  </data>
+  <data name="CensusQuitEnds" xml:space="preserve">
+    <value>{coverage, select, partial {Altele nu au putut fi verificate. } other {}}Ieșirea {target, select, it {o oprește} other {le oprește}}.</value>
+  </data>
+  <data name="CensusUnconfirmed" xml:space="preserve">
+    <value>Asura nu a putut confirma că toate sesiunile sunt inactive. Ieșirea oprește orice sesiune care încă rulează.</value>
+  </data>
+  <data name="ChartLatest" xml:space="preserve">
+    <value>Ultima {value}</value>
+  </data>
+  <data name="ChartNoSample" xml:space="preserve">
+    <value>Fără eșantion</value>
+  </data>
+  <data name="ChartNoSamples" xml:space="preserve">
+    <value>Încă nu există eșantioane</value>
+  </data>
+  <data name="ChartReadoutAgo" xml:space="preserve">
+    <value>{value} · {age}</value>
+  </data>
+  <data name="ChartReadoutNow" xml:space="preserve">
+    <value>{value} · acum</value>
+  </data>
+  <data name="ChartScaleHelp" xml:space="preserve">
+    <value>Scară de la 0 la {ceiling}</value>
+  </data>
+  <data name="ChartSummary" xml:space="preserve">
+    <value>Ultima valoare {latest}, minim {lowest}, maxim {highest}, {trend, select, rising {în creștere} falling {în scădere} other {stabilă}}</value>
+  </data>
+  <data name="CliInstallFailedReason" xml:space="preserve">
+    <value>Nu s-a putut instala instrumentul de linie de comandă: {reason}</value>
+  </data>
+  <data name="CliInstallFailedTitle" xml:space="preserve">
+    <value>Nu s-a putut instala instrumentul de linie de comandă</value>
+  </data>
+  <data name="CliInstallMacOnly" xml:space="preserve">
+    <value>Instrumentul de linie de comandă poate fi instalat doar din aplicația Asura pe Mac.</value>
+  </data>
+  <data name="CliInstallNeedsAdministrator" xml:space="preserve">
+    <value>Instrumentul de linie de comandă nu a fost instalat. Este necesară permisiunea de administrator pentru a scrie în /usr/local/bin.</value>
+  </data>
+  <data name="CliInstalledDetail" xml:space="preserve">
+    <value>Rulează „{command}” într-un terminal pentru a deschide un dosar în Asura ca terminal acolo, sau adaugă „{filesOption}” ori „{gitOption}”.</value>
+  </data>
+  <data name="CliInstalledTitle" xml:space="preserve">
+    <value>Instrumentul de linie de comandă a fost instalat</value>
+  </data>
+  <data name="CloseConfirmationSaveFailed" xml:space="preserve">
+    <value>Asura nu a putut salva această setare, așa că va continua să întrebe înainte de închidere.</value>
+  </data>
+  <data name="CloseFailedDeadline" xml:space="preserve">
+    <value>O sesiune nu s-a închis la timp, așa că este încă deschisă. Încearcă să o închizi din nou.</value>
+  </data>
+  <data name="CloseFailedSessions" xml:space="preserve">
+    <value>Asura nu a putut închide sesiunile, așa că sunt încă deschise. Încearcă să le închizi din nou.</value>
+  </data>
+  <data name="CloseFailedUnconfirmed" xml:space="preserve">
+    <value>Asura nu a putut confirma că toate sesiunile s-au închis. Încearcă să închizi din nou.</value>
+  </data>
+  <data name="CloseNeedsConfirmation" xml:space="preserve">
+    <value>O sesiune încă necesită confirmarea ta înainte de a se putea închide.</value>
+  </data>
+  <data name="ClosedTabNone" xml:space="preserve">
+    <value>Nu există nicio filă închisă de redeschis în acest spațiu de lucru.</value>
+  </data>
+  <data name="CodeEditorSqlDiagnosticsName" xml:space="preserve">
+    <value>Diagnosticare SQL</value>
+  </data>
+  <data name="CommandCannotRunHere" xml:space="preserve">
+    <value>„{command}” nu poate rula de aici.</value>
+  </data>
+  <data name="CommandCategoryAgent" xml:space="preserve">
+    <value>Agent</value>
+  </data>
+  <data name="CommandCategoryApplication" xml:space="preserve">
+    <value>Aplicație</value>
+  </data>
+  <data name="CommandCategoryBrowser" xml:space="preserve">
+    <value>Browser</value>
+  </data>
+  <data name="CommandCategoryDatabase" xml:space="preserve">
+    <value>Bază de date</value>
+  </data>
+  <data name="CommandCategoryDocker" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="CommandCategoryEdit" xml:space="preserve">
+    <value>Editare</value>
+  </data>
+  <data name="CommandCategoryFiles" xml:space="preserve">
+    <value>Fișiere</value>
+  </data>
+  <data name="CommandCategoryGit" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="CommandCategoryHelp" xml:space="preserve">
+    <value>Ajutor</value>
+  </data>
+  <data name="CommandCategoryKubernetes" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="CommandCategoryPanels" xml:space="preserve">
+    <value>Panouri</value>
+  </data>
+  <data name="CommandCategoryProcesses" xml:space="preserve">
+    <value>Procese</value>
+  </data>
+  <data name="CommandCategoryRedis" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="CommandCategoryTabs" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="CommandCategoryTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="CommandCategoryView" xml:space="preserve">
+    <value>Vizualizare</value>
+  </data>
+  <data name="CommandCategoryWindow" xml:space="preserve">
+    <value>Fereastră</value>
+  </data>
+  <data name="CommandCategoryWorkspaces" xml:space="preserve">
+    <value>Spații de lucru</value>
+  </data>
+  <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
+    <value>Direcția de focalizare a panoului nu este acceptată.</value>
+  </data>
+  <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>Poziția spațiului de lucru deschis trebuie să fie între 0 și 8.</value>
+  </data>
+  <data name="CommandResourceUnavailable" xml:space="preserve">
+    <value>Asura nu a putut finaliza acea comandă, deoarece un fișier sau o sesiune necesară nu a fost disponibilă. Încearcă din nou.</value>
+  </data>
+  <data name="CommandSplitOrientationUnsupported" xml:space="preserve">
+    <value>Orientarea împărțirii nu este acceptată.</value>
+  </data>
+  <data name="CommandTabNotOpen" xml:space="preserve">
+    <value>Fila de la poziția {position} nu este deschisă.</value>
+  </data>
+  <data name="CommandTabPositionOutOfRange" xml:space="preserve">
+    <value>Poziția filei trebuie să fie între 0 și 9.</value>
+  </data>
+  <data name="CommandUnavailable" xml:space="preserve">
+    <value>Acea comandă este indisponibilă.</value>
+  </data>
+  <data name="CommandUnavailableHere" xml:space="preserve">
+    <value>„{command}” nu este disponibilă aici.</value>
+  </data>
+  <data name="CommandUnknown" xml:space="preserve">
+    <value>Asura nu are acea comandă.</value>
+  </data>
+  <data name="CommandWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>Poziția spațiului de lucru trebuie să fie între 0 și 8.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Confirmă ștergerea conversației agentului</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteButton" xml:space="preserve">
+    <value>Șterge conversația</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteDetail" xml:space="preserve">
+    <value>„{title}” și jurnalul său de activitate vor fi șterse.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteHeading" xml:space="preserve">
+    <value>Ștergi această conversație?</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteNotice" xml:space="preserve">
+    <value>O conversație nu poate fi ștearsă cât timp rulează. Asura nu poate anula ștergerea.</value>
+  </data>
+  <data name="ConfirmAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Confirmă modificarea păstrării istoricului agentului</value>
+  </data>
+  <data name="ConfirmAgentRetentionHeading" xml:space="preserve">
+    <value>Aplici și cureți istoricul agentului?</value>
+  </data>
+  <data name="ConfirmAgentRetentionNotice" xml:space="preserve">
+    <value>Conversațiile salvate și jurnalele lor de activitate din afara noii limite sunt eliminate imediat. Execuția în curs este păstrată. Exporturile nu includ niciodată prompturi sau conținutul instrumentelor.</value>
+  </data>
+  <data name="ConfirmAgentTabAccessibleName" xml:space="preserve">
+    <value>Permite agentului să folosească această filă deschisă</value>
+  </data>
+  <data name="ConfirmAgentTabButton" xml:space="preserve">
+    <value>Permite această filă</value>
+  </data>
+  <data name="ConfirmAgentTabDetail" xml:space="preserve">
+    <value>Această filă deschisă are {panels} în „{workspace}”. A fost deschisă din ecranul salvat „{screen}” (versiunea {version}).</value>
+  </data>
+  <data name="ConfirmAgentTabHeading" xml:space="preserve">
+    <value>Permiți agentului să folosească fila „{tab}”?</value>
+  </data>
+  <data name="ConfirmAgentTabNotice" xml:space="preserve">
+    <value>Doar această filă deschisă este permisă. Ecranul salvat nu acordă permisiunea de la sine, iar modificările ulterioare ale acestuia nu pot redirecționa permisiunea către altă filă.</value>
+  </data>
+  <data name="ConfirmApplyAndPruneButton" xml:space="preserve">
+    <value>Aplică și curăță</value>
+  </data>
+  <data name="ConfirmCancelAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Anulează ștergerea conversației agentului</value>
+  </data>
+  <data name="ConfirmCancelAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Anulează modificarea păstrării istoricului agentului</value>
+  </data>
+  <data name="ConfirmCancelAgentTabAccessibleName" xml:space="preserve">
+    <value>Nu permite încă agentului să folosească această filă</value>
+  </data>
+  <data name="ConfirmCancelClearArtifactAccessibleName" xml:space="preserve">
+    <value>Anulează curățarea stocării gestionate de aplicație</value>
+  </data>
+  <data name="ConfirmCancelCloseAccessibleName" xml:space="preserve">
+    <value>Anulează închiderea</value>
+  </data>
+  <data name="ConfirmCancelDeleteAccessibleName" xml:space="preserve">
+    <value>Anulează ștergerea</value>
+  </data>
+  <data name="ConfirmCancelGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Anulează ștergerea ramurii</value>
+  </data>
+  <data name="ConfirmCancelGitDiscardAccessibleName" xml:space="preserve">
+    <value>Anulează renunțarea la modificare</value>
+  </data>
+  <data name="ConfirmCancelGitDropStashAccessibleName" xml:space="preserve">
+    <value>Anulează eliminarea stash-ului</value>
+  </data>
+  <data name="ConfirmCancelGitMergeAccessibleName" xml:space="preserve">
+    <value>Anulează îmbinarea ramurii</value>
+  </data>
+  <data name="ConfirmCancelGitPushAccessibleName" xml:space="preserve">
+    <value>Anulează trimiterea ramurii</value>
+  </data>
+  <data name="ConfirmCancelGitRebaseAccessibleName" xml:space="preserve">
+    <value>Anulează rebazarea ramurii</value>
+  </data>
+  <data name="ConfirmCancelGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Anulează eliminarea remote-ului</value>
+  </data>
+  <data name="ConfirmCancelGitTrustAccessibleName" xml:space="preserve">
+    <value>Anulează acordarea încrederii depozitului</value>
+  </data>
+  <data name="ConfirmCancelHistoryClearAccessibleName" xml:space="preserve">
+    <value>Anulează ștergerea istoricului</value>
+  </data>
+  <data name="ConfirmCancelHistoryResetAccessibleName" xml:space="preserve">
+    <value>Anulează resetarea istoricului</value>
+  </data>
+  <data name="ConfirmCancelHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Anulează modificarea păstrării istoricului</value>
+  </data>
+  <data name="ConfirmCancelQuitAccessibleName" xml:space="preserve">
+    <value>Anulează ieșirea</value>
+  </data>
+  <data name="ConfirmCancelRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Anulează ștergerea datelor de recuperare după blocare</value>
+  </data>
+  <data name="ConfirmCancelRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Anulează recrearea mediului spațiului de lucru</value>
+  </data>
+  <data name="ConfirmCancelTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Anulează încheierea spațiului de lucru</value>
+  </data>
+  <data name="ConfirmCancelWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Anulează repornirea spațiului de lucru</value>
+  </data>
+  <data name="ConfirmClearArtifactDetail" xml:space="preserve">
+    <value>Acum: {files}, {size}. Toate fișierele din această categorie la începutul curățării vor fi șterse definitiv din dosarul de stocare al Asura.</value>
+  </data>
+  <data name="ConfirmClearArtifactNotice" xml:space="preserve">
+    <value>Spațiile de lucru salvate, ecranele, conexiunile, secretele, istoricul, instantaneele de recuperare, conținutul terminalului, datele gestionate de sistem și sesiunile active nu sunt afectate.</value>
+  </data>
+  <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
+    <value>Confirmă golirea cache-ului gestionat de aplicația Asura</value>
+  </data>
+  <data name="ConfirmClearCacheHeading" xml:space="preserve">
+    <value>Golești cache-ul gestionat de aplicație?</value>
+  </data>
+  <data name="ConfirmClearFilesButton" xml:space="preserve">
+    <value>Șterge fișierele</value>
+  </data>
+  <data name="ConfirmClearFilesHeading" xml:space="preserve">
+    <value>Ștergi aceste fișiere?</value>
+  </data>
+  <data name="ConfirmClearLogsAccessibleName" xml:space="preserve">
+    <value>Confirmă ștergerea jurnalelor inactive ale aplicației Asura</value>
+  </data>
+  <data name="ConfirmClearLogsHeading" xml:space="preserve">
+    <value>Ștergi jurnalele inactive ale aplicației?</value>
+  </data>
+  <data name="ConfirmClearSelectedAccessibleName" xml:space="preserve">
+    <value>Confirmă ștergerea fișierelor selectate gestionate de aplicație</value>
+  </data>
+  <data name="ConfirmClearSelectedDetail" xml:space="preserve">
+    <value>Fișierele selectate vor fi șterse definitiv.</value>
+  </data>
+  <data name="ConfirmClearSelectedHeading" xml:space="preserve">
+    <value>Ștergi fișierele selectate gestionate de aplicație?</value>
+  </data>
+  <data name="ConfirmCloseAnywayButton" xml:space="preserve">
+    <value>Închide oricum</value>
+  </data>
+  <data name="ConfirmCloseDetail" xml:space="preserve">
+    <value>{sessions, plural, =0 {Închiderea oprește sesiunile active. Modificările nesalvate se pot pierde.} one {Asura nu a putut confirma că această sesiune este inactivă. Închiderea o oprește.} few {Asura nu a putut confirma că # sesiuni sunt inactive. Închiderea le oprește.} other {Asura nu a putut confirma că # de sesiuni sunt inactive. Închiderea le oprește.}}</value>
+  </data>
+  <data name="ConfirmCloseErrorHeading" xml:space="preserve">
+    <value>Nu s-a putut finaliza închiderea</value>
+  </data>
+  <data name="ConfirmClosePanelHeading" xml:space="preserve">
+    <value>Închizi acest panou?</value>
+  </data>
+  <data name="ConfirmCloseSessionHeading" xml:space="preserve">
+    <value>Închizi această sesiune?</value>
+  </data>
+  <data name="ConfirmCloseSessionsHeading" xml:space="preserve">
+    <value>Închizi sesiunile active?</value>
+  </data>
+  <data name="ConfirmCloseTabHeading" xml:space="preserve">
+    <value>Închizi această filă?</value>
+  </data>
+  <data name="ConfirmCloseWindowButton" xml:space="preserve">
+    <value>Închide fereastra</value>
+  </data>
+  <data name="ConfirmCloseWindowHeading" xml:space="preserve">
+    <value>Închizi această fereastră?</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteDetail" xml:space="preserve">
+    <value>„{name}” va fi șters definitiv. Asura nu poate anula această acțiune.</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteNotice" xml:space="preserve">
+    <value>Tot ce este încă folosit în altă parte este păstrat.</value>
+  </data>
+  <data name="ConfirmDeleteAccessibleName" xml:space="preserve">
+    <value>Confirmă ștergerea</value>
+  </data>
+  <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
+    <value>Ștergi furnizorul AI?</value>
+  </data>
+  <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
+    <value>Ștergi profilul de browser?</value>
+  </data>
+  <data name="ConfirmDeleteCredentialHeading" xml:space="preserve">
+    <value>Ștergi datele de autentificare?</value>
+  </data>
+  <data name="ConfirmDeleteFileHeading" xml:space="preserve">
+    <value>Ștergi fișierul?</value>
+  </data>
+  <data name="ConfirmDeleteFolderHeading" xml:space="preserve">
+    <value>Ștergi dosarul?</value>
+  </data>
+  <data name="ConfirmDeleteMcpServerHeading" xml:space="preserve">
+    <value>Ștergi serverul MCP?</value>
+  </data>
+  <data name="ConfirmDeleteRouteHeading" xml:space="preserve">
+    <value>Ștergi ruta?</value>
+  </data>
+  <data name="ConfirmDiscardAccessibleName" xml:space="preserve">
+    <value>Renunță la modificările nesalvate</value>
+  </data>
+  <data name="ConfirmDiscardLayoutDetail" xml:space="preserve">
+    <value>Modificările nesalvate ale grilei, dimensiunilor panourilor, ordinii și dimensiunilor minime se vor pierde.</value>
+  </data>
+  <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
+    <value>Renunți la modificările de dispunere?</value>
+  </data>
+  <data name="ConfirmDismissErrorAccessibleName" xml:space="preserve">
+    <value>Închide eroarea</value>
+  </data>
+  <data name="ConfirmDontAskAgain" xml:space="preserve">
+    <value>Nu mai întreba</value>
+  </data>
+  <data name="ConfirmDontSave" xml:space="preserve">
+    <value>Nu salva</value>
+  </data>
+  <data name="ConfirmFileDeleteButton" xml:space="preserve">
+    <value>Șterge definitiv</value>
+  </data>
+  <data name="ConfirmFileDeleteDetail" xml:space="preserve">
+    <value>„{name}” va fi eliminat din {provider}.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticePermanent" xml:space="preserve">
+    <value>Această locație nu are Coș de gunoi sau istoric de versiuni, deci ștergerea este definitivă. Asura nu o poate anula.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticeVersioned" xml:space="preserve">
+    <value>Asura nu poate anula această acțiune. Locația păstrează istoricul versiunilor, așa că un administrator ar putea recupera o versiune mai veche.</value>
+  </data>
+  <data name="ConfirmForceCloseAccessibleName" xml:space="preserve">
+    <value>Confirmă închiderea forțată</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Confirmă ștergerea ramurii</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchButton" xml:space="preserve">
+    <value>Șterge ramura</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchDetail" xml:space="preserve">
+    <value>Ramura este ștearsă chiar dacă nu este îmbinată, astfel încât commit-urile accesibile doar din ea rămân în urmă.</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchHeading" xml:space="preserve">
+    <value>Ștergi ramura „{name}”?</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchNotice" xml:space="preserve">
+    <value>Asura nu poate anula această ștergere; un vârf neîmbinat supraviețuiește doar în reflog până când Git îl curăță.</value>
+  </data>
+  <data name="ConfirmGitDiscardAccessibleName" xml:space="preserve">
+    <value>Confirmă renunțarea la modificare</value>
+  </data>
+  <data name="ConfirmGitDiscardNotice" xml:space="preserve">
+    <value>Asura nu poate anula o modificare din arborele de lucru la care s-a renunțat.</value>
+  </data>
+  <data name="ConfirmGitDropStashAccessibleName" xml:space="preserve">
+    <value>Confirmă eliminarea stash-ului</value>
+  </data>
+  <data name="ConfirmGitDropStashButton" xml:space="preserve">
+    <value>Elimină stash-ul</value>
+  </data>
+  <data name="ConfirmGitDropStashDetail" xml:space="preserve">
+    <value>„{subject}” este eliminat din lista de stash-uri fără a fi aplicat.</value>
+  </data>
+  <data name="ConfirmGitDropStashHeading" xml:space="preserve">
+    <value>Elimini acest stash?</value>
+  </data>
+  <data name="ConfirmGitDropStashNotice" xml:space="preserve">
+    <value>Asura nu poate anula eliminarea unui stash; înregistrarea lui supraviețuiește doar până când Git o curăță.</value>
+  </data>
+  <data name="ConfirmGitMergeAccessibleName" xml:space="preserve">
+    <value>Confirmă îmbinarea ramurii</value>
+  </data>
+  <data name="ConfirmGitMergeButton" xml:space="preserve">
+    <value>Îmbină</value>
+  </data>
+  <data name="ConfirmGitMergeDetail" xml:space="preserve">
+    <value>Îmbinarea face commit în ramura curentă și rescrie arborele de lucru.</value>
+  </data>
+  <data name="ConfirmGitMergeHeading" xml:space="preserve">
+    <value>Îmbini „{source}” în „{target}”?</value>
+  </data>
+  <data name="ConfirmGitMergeNotice" xml:space="preserve">
+    <value>Fișierele cu conflicte rămân în setul de lucru marcate ca având conflicte până când sunt rezolvate și comise.</value>
+  </data>
+  <data name="ConfirmGitPushAccessibleName" xml:space="preserve">
+    <value>Confirmă trimiterea ramurii</value>
+  </data>
+  <data name="ConfirmGitPushButton" xml:space="preserve">
+    <value>Trimite</value>
+  </data>
+  <data name="ConfirmGitPushDetail" xml:space="preserve">
+    <value>Commit-urile locale ale ramurii sunt încărcate pe remote, iar referința sa de urmărire la distanță se mută odată cu ele.</value>
+  </data>
+  <data name="ConfirmGitPushHeading" xml:space="preserve">
+    <value>Trimiți „{branch}” către „{remote}”?</value>
+  </data>
+  <data name="ConfirmGitRebaseAccessibleName" xml:space="preserve">
+    <value>Confirmă rebazarea ramurii</value>
+  </data>
+  <data name="ConfirmGitRebaseButton" xml:space="preserve">
+    <value>Rebazează</value>
+  </data>
+  <data name="ConfirmGitRebaseDetail" xml:space="preserve">
+    <value>Commit-urile specifice ramurii „{current}” sunt reaplicate peste „{onto}”, rescriindu-le identitățile.</value>
+  </data>
+  <data name="ConfirmGitRebaseHeading" xml:space="preserve">
+    <value>Rebazezi „{current}” pe „{onto}”?</value>
+  </data>
+  <data name="ConfirmGitRebaseNotice" xml:space="preserve">
+    <value>O rebazare care întâmpină conflicte este anulată automat, lăsând ramura așa cum era.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Confirmă eliminarea remote-ului</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteButton" xml:space="preserve">
+    <value>Elimină remote-ul</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
+    <value>Remote-ul și ramurile sale de urmărire la distanță sunt eliminate din acest depozit.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
+    <value>Elimini remote-ul „{name}”?</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteNotice" xml:space="preserve">
+    <value>Nimic de pe serverul remote în sine nu este atins; adăugarea din nou a remote-ului îl restaurează.</value>
+  </data>
+  <data name="ConfirmGitTrustAccessibleName" xml:space="preserve">
+    <value>Confirmă acordarea încrederii depozitului</value>
+  </data>
+  <data name="ConfirmGitTrustButton" xml:space="preserve">
+    <value>Acordă încredere depozitului</value>
+  </data>
+  <data name="ConfirmGitTrustDetail" xml:space="preserve">
+    <value>„{path}” aparține unui alt utilizator decât cel cu care se conectează această conexiune, așa că Git refuză să îl deschidă. Asura rulează git config --global --add safe.directory {path} pentru utilizatorul conectat pe acea mașină.</value>
+  </data>
+  <data name="ConfirmGitTrustHeading" xml:space="preserve">
+    <value>Ai încredere în acest depozit?</value>
+  </data>
+  <data name="ConfirmGitTrustNotice" xml:space="preserve">
+    <value>Git va avea apoi încredere în configurația locală a depozitului. Acordă încredere doar depozitelor pe care le controlezi.</value>
+  </data>
+  <data name="ConfirmHistoryClearAccessibleName" xml:space="preserve">
+    <value>Confirmă ștergerea istoricului</value>
+  </data>
+  <data name="ConfirmHistoryClearDetail" xml:space="preserve">
+    <value>Lista spațiilor de lucru, ecranelor și conexiunilor deschise recent va fi ștearsă.</value>
+  </data>
+  <data name="ConfirmHistoryClearHeading" xml:space="preserve">
+    <value>Ștergi sesiunile recente?</value>
+  </data>
+  <data name="ConfirmHistoryClearNotice" xml:space="preserve">
+    <value>Aceasta nu închide sesiunile active și nu șterge conexiunile, ecranele sau spațiile de lucru salvate. Conținutul terminalului și comenzile nu au fost stocate niciodată aici.</value>
+  </data>
+  <data name="ConfirmHistoryResetAccessibleName" xml:space="preserve">
+    <value>Confirmă resetarea istoricului ilizibil</value>
+  </data>
+  <data name="ConfirmHistoryResetButton" xml:space="preserve">
+    <value>Resetează istoricul</value>
+  </data>
+  <data name="ConfirmHistoryResetDetail" xml:space="preserve">
+    <value>Asura nu a putut citi istoricul salvat al sesiunilor. Resetarea îl elimină complet, inclusiv intrările deteriorate, pentru ca istoricul să poată porni de la zero.</value>
+  </data>
+  <data name="ConfirmHistoryResetHeading" xml:space="preserve">
+    <value>Resetezi istoricul ilizibil?</value>
+  </data>
+  <data name="ConfirmHistoryResetNotice" xml:space="preserve">
+    <value>Aceasta nu închide sesiunile active și nu șterge conexiunile, ecranele sau spațiile de lucru salvate. Nu poate fi limitată la intrările afișate, deoarece intrările deteriorate nu pot fi afișate.</value>
+  </data>
+  <data name="ConfirmHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Confirmă modificarea păstrării istoricului</value>
+  </data>
+  <data name="ConfirmHistoryRetentionHeading" xml:space="preserve">
+    <value>Aplici o păstrare mai strictă a istoricului?</value>
+  </data>
+  <data name="ConfirmHistoryRetentionNotice" xml:space="preserve">
+    <value>Istoricul din afara noii limite este eliminat imediat și nu poate fi restaurat. Sesiunile active rămân deschise, iar conexiunile, ecranele și spațiile de lucru salvate nu se modifică.</value>
+  </data>
+  <data name="ConfirmKeepEditingAccessibleName" xml:space="preserve">
+    <value>Continuă editarea</value>
+  </data>
+  <data name="ConfirmQuitAccessibleName" xml:space="preserve">
+    <value>Ieși din Asura și oprește sesiunile care rulează</value>
+  </data>
+  <data name="ConfirmQuitButton" xml:space="preserve">
+    <value>Ieși</value>
+  </data>
+  <data name="ConfirmQuitHeading" xml:space="preserve">
+    <value>Ieși din Asura?</value>
+  </data>
+  <data name="ConfirmRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Confirmă ștergerea datelor de recuperare după blocare</value>
+  </data>
+  <data name="ConfirmRecoveryClearButton" xml:space="preserve">
+    <value>Șterge datele de recuperare</value>
+  </data>
+  <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
+    <value>Instantaneele de recuperare din execuțiile anterioare vor fi șterse definitiv.</value>
+  </data>
+  <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
+    <value>Ștergi datele salvate de recuperare după blocare?</value>
+  </data>
+  <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
+    <value>Conexiunile salvate, ecranele, spațiile de lucru, secretele, istoricul sesiunilor, sesiunile active și propriul instantaneu de recuperare al acestei execuții nu sunt afectate.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Confirmă recrearea mediului spațiului de lucru</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentButton" xml:space="preserve">
+    <value>Recreează mediul</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentDetail" xml:space="preserve">
+    <value>Spațiul de lucru se va închide și va porni din nou într-un mediu nou.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentHeading" xml:space="preserve">
+    <value>Recreezi mediul „{workspace}”?</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentNotice" xml:space="preserve">
+    <value>Pachetele instalate și fișierele existente doar în mediul guest vor fi eliminate definitiv. Fișierele montate de pe gazdă nu sunt eliminate.</value>
+  </data>
+  <data name="ConfirmSaveChangesAccessibleName" xml:space="preserve">
+    <value>Salvează modificările</value>
+  </data>
+  <data name="ConfirmSaveLayoutHeading" xml:space="preserve">
+    <value>Dorești să salvezi modificările aduse dispunerii „{name}”?</value>
+  </data>
+  <data name="ConfirmSaveNewLayoutHeading" xml:space="preserve">
+    <value>Dorești să salvezi modificările aduse noii dispuneri?</value>
+  </data>
+  <data name="ConfirmSaveNewWorkspaceHeading" xml:space="preserve">
+    <value>Dorești să salvezi modificările aduse noului spațiu de lucru?</value>
+  </data>
+  <data name="ConfirmSaveWorkspaceHeading" xml:space="preserve">
+    <value>Dorești să salvezi modificările aduse spațiului de lucru „{name}”?</value>
+  </data>
+  <data name="ConfirmTerminateButton" xml:space="preserve">
+    <value>Încheie</value>
+  </data>
+  <data name="ConfirmTerminateThisWorkspaceHeading" xml:space="preserve">
+    <value>Închei acest spațiu de lucru?</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Confirmă încheierea spațiului de lucru</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceDetail" xml:space="preserve">
+    <value>{tabs, plural, =0 {Spațiul de lucru se oprește.} one {Fila sa se închide și toate sesiunile care rulează în ea se opresc.} few {Cele # file ale sale se închid și toate sesiunile care rulează în ele se opresc.} other {Cele # de file ale sale se închid și toate sesiunile care rulează în ele se opresc.}} Spațiul de lucru rămâne în bara laterală și poate fi deschis din nou.</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceHeading" xml:space="preserve">
+    <value>Închei „{workspace}”?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Confirmă repornirea spațiului de lucru</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartButton" xml:space="preserve">
+    <value>Repornește spațiul de lucru</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartDetail" xml:space="preserve">
+    <value>Spațiul de lucru repornește pentru a aplica noile setări de izolare.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartHeading" xml:space="preserve">
+    <value>Repornești „{workspace}”?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNotice" xml:space="preserve">
+    <value>Toate conexiunile și terminalele locale care rulează în acest spațiu de lucru se vor opri. Spațiul de lucru se redeschide cu setările sale salvate.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNoticeRebuild" xml:space="preserve">
+    <value>Toate conexiunile spațiului de lucru se vor opri. Schimbarea imaginii de execuție elimină pachetele instalate și fișierele existente doar în mediul guest înainte ca spațiul de lucru să se redeschidă. Fișierele montate de pe gazdă nu sunt eliminate.</value>
+  </data>
+  <data name="ConfirmationDefaultDetail" xml:space="preserve">
+    <value>Această acțiune necesită o verificare suplimentară înainte de a rula.</value>
+  </data>
+  <data name="ConfirmationDefaultHeading" xml:space="preserve">
+    <value>Ești sigur?</value>
+  </data>
+  <data name="DatabaseDiscardManyMessage" xml:space="preserve">
+    <value>{count, plural, one {Modificările nesalvate ale rândurilor din # panou de baze de date se vor pierde.} few {Modificările nesalvate ale rândurilor din # panouri de baze de date se vor pierde.} other {Modificările nesalvate ale rândurilor din # de panouri de baze de date se vor pierde.}}</value>
+  </data>
+  <data name="DatabaseDiscardOneMessage" xml:space="preserve">
+    <value>Modificările nesalvate ale rândurilor din {name} se vor pierde.</value>
+  </data>
+  <data name="DatabaseDiscardTitle" xml:space="preserve">
+    <value>Renunți la modificările bazei de date?</value>
+  </data>
+  <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
+    <value>Furnizorul AI importat a fost dezactivat, iar asocierea sa cu cheia API sau OAuth a fost detașată. Verifică endpoint-ul, modelul, capabilitățile și autentificarea în Setări înainte de a-l activa.</value>
+  </data>
+  <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
+    <value>Rețelistica importată a aplicației a fost dezactivată. Verifică conexiunea selectată și datele de autentificare în Setări înainte de a o activa.</value>
+  </data>
+  <data name="DefinitionBundleApprovalRequired" xml:space="preserve">
+    <value>Verifică și aprobă explicit conținutul executabil și autoritatea de conectare ale acestui import înainte de a-l aplica.</value>
+  </data>
+  <data name="DefinitionBundleBrowserProfileDetached" xml:space="preserve">
+    <value>Profilul de browser importat a fost dezactivat, iar asocierea sa locală cu datele de autentificare a fost detașată. Conținutul web nu este inclus niciodată într-un export de configurație.</value>
+  </data>
+  <data name="DefinitionBundleCheckFailed" xml:space="preserve">
+    <value>Asura nu a putut verifica acest import. Încearcă din nou.</value>
+  </data>
+  <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
+    <value>Acest spațiu de lucru conține sesiuni de baze de date locale dispozitivului. Țintele lor confidențiale și datele de autentificare nu sunt importate; alege din nou acele conexiuni la baze de date după deschidere.</value>
+  </data>
+  <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
+    <value>Fișierul conține același element de mai multe ori.</value>
+  </data>
+  <data name="DefinitionBundleEmptyItem" xml:space="preserve">
+    <value>Fișierul conține un element gol.</value>
+  </data>
+  <data name="DefinitionBundleFileChanged" xml:space="preserve">
+    <value>Fișierul s-a modificat în timp ce Asura îl citea. Încearcă din nou.</value>
+  </data>
+  <data name="DefinitionBundleImportFailed" xml:space="preserve">
+    <value>Asura nu a putut finaliza importul, așa că nu s-a modificat nimic. Încearcă din nou.</value>
+  </data>
+  <data name="DefinitionBundleItemCount" xml:space="preserve">
+    <value>Fișierul nu are niciun element sau are mai multe elemente decât poate importa Asura odată.</value>
+  </data>
+  <data name="DefinitionBundleItemsExist" xml:space="preserve">
+    <value>Unele elemente există deja, așa că nu s-a importat nimic.</value>
+  </data>
+  <data name="DefinitionBundleKubernetesDetached" xml:space="preserve">
+    <value>Profilul Kubernetes importat a fost dezactivat; datele de autentificare gestionate și încrederea în executabile au fost detașate. Verifică fișierul asociat, contextul explicit și programul auxiliar de autentificare înainte de conectare.</value>
+  </data>
+  <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
+    <value>O țintă de bază de date moștenită nu poate fi verificată pentru un export sigur. Deschide și reconectează acel panou înainte de export; nu a fost creat niciun export.</value>
+  </data>
+  <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
+    <value>Un ecran local asociat a fost capturat ca un instantaneu separat. Sesiunile sale de baze de date necesită reconectare și nu mai urmărește actualizările ecranului salvat original.</value>
+  </data>
+  <data name="DefinitionBundleMcpServerDisabled" xml:space="preserve">
+    <value>Serverul MCP importat a fost dezactivat. Verifică programul, argumentele, secretele și instrumentele permise în Setări înainte de a-l activa.</value>
+  </data>
+  <data name="DefinitionBundleModeRefused" xml:space="preserve">
+    <value>Asura nu poate importa fișierul în acest mod.</value>
+  </data>
+  <data name="DefinitionBundleRouteDetached" xml:space="preserve">
+    <value>Asocierile locale cu datele de autentificare ale rutei importate au fost detașate. Adaugă datele de autentificare în Setări înainte de a o folosi.</value>
+  </data>
+  <data name="DefinitionBundleSetupChanged" xml:space="preserve">
+    <value>Configurația ta s-a modificat după ce ai verificat importul. Importă fișierul din nou pentru a verifica modificările.</value>
+  </data>
+  <data name="DefinitionBundleTooManyScreens" xml:space="preserve">
+    <value>Importul ar crea mai multe ecrane decât poate păstra Asura. Importă mai puține spații de lucru odată.</value>
+  </data>
+  <data name="DefinitionBundleUnknownFormat" xml:space="preserve">
+    <value>Fișierul folosește un format pe care această versiune de Asura nu îl poate citi.</value>
+  </data>
+  <data name="DefinitionBundleUnreadable" xml:space="preserve">
+    <value>Asura nu a putut citi fișierul. Este posibil să fie deteriorat.</value>
+  </data>
+  <data name="DefinitionBundleWorkspaceNetworkingDisabled" xml:space="preserve">
+    <value>Rețelistica importată a spațiului de lucru a fost dezactivată. Verifică conexiunea selectată și datele de autentificare în Setări înainte de a o activa.</value>
+  </data>
+  <data name="DefinitionBundlesUnavailable" xml:space="preserve">
+    <value>Exportul și importul nu sunt disponibile în această versiune de Asura.</value>
+  </data>
+  <data name="DefinitionDeleteDismissName" xml:space="preserve">
+    <value>Închide notificarea de ștergere</value>
+  </data>
+  <data name="DefinitionDeleteUndoHelp" xml:space="preserve">
+    <value>Restaurează exact ce tocmai a fost șters.</value>
+  </data>
+  <data name="DefinitionDeleteUndoName" xml:space="preserve">
+    <value>Anulează ștergerea</value>
+  </data>
+  <data name="DefinitionDeleteUndoNoticeHelp" xml:space="preserve">
+    <value>Anularea restaurează exact ce a fost șters.</value>
+  </data>
+  <data name="DefinitionExportBadLocation" xml:space="preserve">
+    <value>Asura nu poate salva în acea locație. Alege alt nume de fișier sau alt dosar.</value>
+  </data>
+  <data name="DefinitionExportCanceled" xml:space="preserve">
+    <value>Exportul a fost anulat.</value>
+  </data>
+  <data name="DefinitionExportDone" xml:space="preserve">
+    <value>{count, plural, =0 {Nu s-a exportat niciun element} one {S-a exportat # element} few {S-au exportat # elemente} other {S-au exportat # de elemente}} în „{file}”.</value>
+  </data>
+  <data name="DefinitionExportPrepareFailed" xml:space="preserve">
+    <value>Asura nu a putut pregăti exportul. Încearcă din nou.</value>
+  </data>
+  <data name="DefinitionExportReconnectWarning" xml:space="preserve">
+    <value>{count, plural, one {Pentru # panou de baze de date mai vechi din acest export trebuie aleasă din nou conexiunea} few {Pentru # panouri de baze de date mai vechi din acest export trebuie alese din nou conexiunile} other {Pentru # de panouri de baze de date mai vechi din acest export trebuie alese din nou conexiunile}}, deoarece conexiunile lor salvate conțin date de autentificare. Conexiunile salvate pe acest computer rămân neschimbate.</value>
+  </data>
+  <data name="DefinitionExportUnwritableValue" xml:space="preserve">
+    <value>Configurația ta conține o valoare pe care Asura nu o poate scrie într-un fișier de export.</value>
+  </data>
+  <data name="DefinitionExportWriteFailed" xml:space="preserve">
+    <value>Asura nu a putut scrie fișierul de export. Verifică dacă poți salva în acel dosar, apoi încearcă din nou.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
+    <value>Setările agentului pentru {item} folosesc un furnizor AI care nu mai există. Alege alt furnizor AI, apoi salvează din nou.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
+    <value>Setările agentului pentru {item} folosesc furnizorul AI „{provider}”, care este dezactivat. Activează-l sau alege alt furnizor AI.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
+    <value>Un furnizor AI salvat este deteriorat și nu poate fi citit. Elimină-l din Setări › Furnizori AI, apoi adaugă-l din nou.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
+    <value>Furnizorii AI „{first}” și „{second}” au același loc în listă. Mută unul dintre ei, apoi salvează din nou.</value>
+  </data>
+  <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
+    <value>{item} are nevoie de o conexiune SSH, dar folosește {connection}. Alege o conexiune SSH, apoi salvează din nou.</value>
+  </data>
+  <data name="DefinitionGraphHopNested" xml:space="preserve">
+    <value>{item}, care trece deja prin altă gazdă</value>
+  </data>
+  <data name="DefinitionGraphHopNotSsh" xml:space="preserve">
+    <value>{item}, care nu este o conexiune SSH</value>
+  </data>
+  <data name="DefinitionGraphHostHop" xml:space="preserve">
+    <value>{item} trece prin {hop}. Alege o conexiune SSH care se conectează direct ca gazdă.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseKind" xml:space="preserve">
+    <value>{item} se poate baza doar pe o schemă de taste de același tip, iar „{keymap}” nu este. Alege altă schemă de taste de bază.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseMissing" xml:space="preserve">
+    <value>{item} se bazează pe o schemă de taste care nu mai există. Alege altă schemă de taste de bază.</value>
+  </data>
+  <data name="DefinitionGraphKeymapCycle" xml:space="preserve">
+    <value>{item} nu se poate baza pe sine, nici direct, nici printr-o altă schemă de taste. Alege altă schemă de taste de bază.</value>
+  </data>
+  <data name="DefinitionGraphMissingConnection" xml:space="preserve">
+    <value>o conexiune care nu mai există</value>
+  </data>
+  <data name="DefinitionGraphMissingReference" xml:space="preserve">
+    <value>{item} folosește {target} care nu mai există. Alege o altă opțiune ({noun}), apoi salvează din nou.</value>
+  </data>
+  <data name="DefinitionGraphOwnerMissing" xml:space="preserve">
+    <value>Asura nu a putut găsi {item} care folosește acest element. Încearcă din nou. Dacă problema persistă, repornește Asura.</value>
+  </data>
+  <data name="DefinitionGraphScreenLayoutMissing" xml:space="preserve">
+    <value>{item} folosește o dispunere care nu mai există. Alege altă dispunere.</value>
+  </data>
+  <data name="DefinitionGraphTabLayoutMissing" xml:space="preserve">
+    <value>Fila „{tab}” din {workspace} folosește o dispunere care nu mai există. Alege altă dispunere.</value>
+  </data>
+  <data name="DefinitionGraphTerminalNeedsKeymap" xml:space="preserve">
+    <value>{item} are nevoie de o schemă de taste pentru terminal. Alege una, apoi salvează din nou.</value>
+  </data>
+  <data name="DefinitionGraphTunnelHop" xml:space="preserve">
+    <value>{item} face tunel prin {hop}. Alege o conexiune SSH care se conectează direct ca tunel.</value>
+  </data>
+  <data name="DefinitionGraphUsesItself" xml:space="preserve">
+    <value>{item} nu se poate folosi pe sine.</value>
+  </data>
+  <data name="DefinitionGraphWouldBreak" xml:space="preserve">
+    <value>Această modificare ar afecta {item}, care depinde de acest element. {reason}</value>
+  </data>
+  <data name="DefinitionImportBadLayout" xml:space="preserve">
+    <value>Fișierul selectat conține o dispunere prea mare sau deteriorată.</value>
+  </data>
+  <data name="DefinitionImportBadLocation" xml:space="preserve">
+    <value>Asura nu poate deschide acea locație. Alege alt fișier.</value>
+  </data>
+  <data name="DefinitionImportBlockedHint" xml:space="preserve">
+    <value>Remediază problemele blocante sau alege alt fișier. Acest fișier nu poate fi importat.</value>
+  </data>
+  <data name="DefinitionImportCanceled" xml:space="preserve">
+    <value>Importul a fost anulat.</value>
+  </data>
+  <data name="DefinitionImportCanceledUnchanged" xml:space="preserve">
+    <value>Importul a fost anulat. Nu s-a modificat nimic.</value>
+  </data>
+  <data name="DefinitionImportChooseFile" xml:space="preserve">
+    <value>Alege fișierul…</value>
+  </data>
+  <data name="DefinitionImportCloseWorkspaces" xml:space="preserve">
+    <value>Închide spațiile de lucru modificate de acest import, apoi importă din nou.</value>
+  </data>
+  <data name="DefinitionImportCommandsHeading" xml:space="preserve">
+    <value>Comenzi și conexiuni</value>
+  </data>
+  <data name="DefinitionImportDefaultFileName" xml:space="preserve">
+    <value>Configurație Asura</value>
+  </data>
+  <data name="DefinitionImportModeSubtitle" xml:space="preserve">
+    <value>Alege ce se întâmplă cu elementele pe care le ai deja. Asura verifică fișierul înainte ca ceva să se modifice.</value>
+  </data>
+  <data name="DefinitionImportModeTitle" xml:space="preserve">
+    <value>Importă configurația</value>
+  </data>
+  <data name="DefinitionImportNeedsReview" xml:space="preserve">
+    <value>Verifică și aprobă comenzile și conexiunile din acest import înainte de a-l importa.</value>
+  </data>
+  <data name="DefinitionImportNoIssues" xml:space="preserve">
+    <value>Nu s-au găsit conflicte sau probleme de compatibilitate.</value>
+  </data>
+  <data name="DefinitionImportNotAnExport" xml:space="preserve">
+    <value>Fișierul selectat nu este un export de configurație Asura.</value>
+  </data>
+  <data name="DefinitionImportReadFailed" xml:space="preserve">
+    <value>Asura nu a putut citi fișierul selectat. Verifică dacă încă există, apoi încearcă din nou.</value>
+  </data>
+  <data name="DefinitionImportRefreshFailed" xml:space="preserve">
+    <value>Configurația ta a fost importată, dar Asura nu și-a putut reîmprospăta listele.</value>
+  </data>
+  <data name="DefinitionImportReplaceHint" xml:space="preserve">
+    <value>Elementele corespunzătoare sunt înlocuite toate odată. Importurile nu includ niciodată valori secrete: datele de autentificare AI rămân neatribuite, iar furnizorii AI și serverele MCP rămân dezactivate până când le verifici.</value>
+  </data>
+  <data name="DefinitionImportReplaceMatching" xml:space="preserve">
+    <value>Înlocuiește elementele corespunzătoare</value>
+  </data>
+  <data name="DefinitionImportReplaceMatchingDescription" xml:space="preserve">
+    <value>Elementele pe care le ai deja sunt înlocuite cu cele importate după ce verifici importul.</value>
+  </data>
+  <data name="DefinitionImportResult" xml:space="preserve">
+    <value>{inserted, plural, =0 {{replaced, plural, =0 {Nu s-a importat nimic} one {S-a înlocuit # element} few {S-au înlocuit # elemente} other {S-au înlocuit # de elemente}}} one {S-a importat # element nou{replaced, plural, =0 {} one { și s-a înlocuit # element} few { și s-au înlocuit # elemente} other { și s-au înlocuit # de elemente}}} few {S-au importat # elemente noi{replaced, plural, =0 {} one { și s-a înlocuit # element} few { și s-au înlocuit # elemente} other { și s-au înlocuit # de elemente}}} other {S-au importat # de elemente noi{replaced, plural, =0 {} one { și s-a înlocuit # element} few { și s-au înlocuit # elemente} other { și s-au înlocuit # de elemente}}}}{outcome, select, reloaded {.} unavailable {, dar Asura nu și-a putut reîncărca setările. Spațiile de lucru importate rămân indisponibile până când Asura le reîncarcă sau repornește.} failed {, dar Asura nu și-a putut reîncărca setările.} other {}}</value>
+  </data>
+  <data name="DefinitionImportReviewSubtitle" xml:space="preserve">
+    <value>Asura a verificat fișierul. Nimic nu a fost importat încă.</value>
+  </data>
+  <data name="DefinitionImportReviewTitle" xml:space="preserve">
+    <value>Verifică importul</value>
+  </data>
+  <data name="DefinitionImportStopHint" xml:space="preserve">
+    <value>Totul este importat odată, iar elementele pe care le ai deja rămân așa cum sunt. Datele de autentificare AI rămân neatribuite, iar furnizorii AI și serverele MCP rămân dezactivate până când le verifici.</value>
+  </data>
+  <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
+    <value>Oprește la conflicte</value>
+  </data>
+  <data name="DefinitionImportStopOnConflictsDescription" xml:space="preserve">
+    <value>Cea mai sigură opțiune. Elementele pe care le ai deja nu sunt înlocuite niciodată.</value>
+  </data>
+  <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
+    <value>Am verificat și am încredere în aceste comenzi, imagini, montări de pe gazdă și destinații de conexiune. Deschiderea unui spațiu de lucru sau a unui panou importat poate rula acest cod sau se poate conecta cu aceste setări.</value>
+  </data>
+  <data name="DefinitionImportUnknownFormat" xml:space="preserve">
+    <value>Fișierul selectat folosește un format pe care această versiune de Asura nu îl poate citi.</value>
+  </data>
+  <data name="DefinitionImportWorkspacesAfterRestart" xml:space="preserve">
+    <value>{reason} Spațiile de lucru importate se vor deschide după repornirea Asura.</value>
+  </data>
+  <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
+    <value>Furnizor AI dezactivat pentru verificare</value>
+  </data>
+  <data name="DefinitionIssueBlocking" xml:space="preserve">
+    <value>Blocant</value>
+  </data>
+  <data name="DefinitionIssueDamagedFile" xml:space="preserve">
+    <value>Fișier deteriorat</value>
+  </data>
+  <data name="DefinitionIssueDuplicateIdentity" xml:space="preserve">
+    <value>Element duplicat</value>
+  </data>
+  <data name="DefinitionIssueExistingIdentity" xml:space="preserve">
+    <value>Există deja</value>
+  </data>
+  <data name="DefinitionIssueInvalidPayload" xml:space="preserve">
+    <value>Element deteriorat</value>
+  </data>
+  <data name="DefinitionIssueMcpDisabled" xml:space="preserve">
+    <value>Server MCP dezactivat pentru verificare</value>
+  </data>
+  <data name="DefinitionIssueMissingDependency" xml:space="preserve">
+    <value>Dependență lipsă</value>
+  </data>
+  <data name="DefinitionIssueNotice" xml:space="preserve">
+    <value>Notă</value>
+  </data>
+  <data name="DefinitionIssueUnsafePayload" xml:space="preserve">
+    <value>Conținut nesigur respins</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedKind" xml:space="preserve">
+    <value>Tip de element neacceptat</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedSchema" xml:space="preserve">
+    <value>Versiune de fișier neacceptată</value>
+  </data>
+  <data name="DefinitionItemAgentPermissionsUnknown" xml:space="preserve">
+    <value>Setările agentului folosesc permisiuni pe care această versiune de Asura nu le recunoaște.</value>
+  </data>
+  <data name="DefinitionItemBrowserDefaultUnusable" xml:space="preserve">
+    <value>Profilul implicit de browser are setări pe care această versiune de Asura nu le poate folosi.</value>
+  </data>
+  <data name="DefinitionItemDamaged" xml:space="preserve">
+    <value>Un element este deteriorat și nu poate fi citit.</value>
+  </data>
+  <data name="DefinitionItemEnterName" xml:space="preserve">
+    <value>Introdu un nume.</value>
+  </data>
+  <data name="DefinitionItemHasSecret" xml:space="preserve">
+    <value>Un element conține date secrete, pe care Asura nu le importă și nu le exportă niciodată.</value>
+  </data>
+  <data name="DefinitionItemKeymapUnusable" xml:space="preserve">
+    <value>Schema de taste are o comandă rapidă sau o schemă de bază pe care această versiune de Asura nu o poate folosi.</value>
+  </data>
+  <data name="DefinitionItemNamed" xml:space="preserve">
+    <value>{kind, select, connection {conexiunea „{name}”} layout {dispunerea „{name}”} screen {ecranul „{name}”} workspace {spațiul de lucru „{name}”} theme {tema „{name}”} terminalProfile {profilul de terminal „{name}”} keymap {schema de taste „{name}”} fileProvider {furnizorul de fișiere „{name}”} aiProvider {furnizorul AI „{name}”} mcpServer {serverul MCP „{name}”} browserProfile {profilul de browser „{name}”} kubernetesConnection {conexiunea Kubernetes „{name}”} databaseConnection {conexiunea la baza de date „{name}”} quickTerminal {setarea Quick Terminal „{name}”} route {ruta „{name}”} networkSettings {setarea de rețea „{name}”} other {elementul „{name}”}}</value>
+  </data>
+  <data name="DefinitionItemNamedAtStart" xml:space="preserve">
+    <value>{kind, select, connection {Conexiunea „{name}”} layout {Dispunerea „{name}”} screen {Ecranul „{name}”} workspace {Spațiul de lucru „{name}”} theme {Tema „{name}”} terminalProfile {Profilul de terminal „{name}”} keymap {Schema de taste „{name}”} fileProvider {Furnizorul de fișiere „{name}”} aiProvider {Furnizorul AI „{name}”} mcpServer {Serverul MCP „{name}”} browserProfile {Profilul de browser „{name}”} kubernetesConnection {Conexiunea Kubernetes „{name}”} databaseConnection {Conexiunea la baza de date „{name}”} quickTerminal {Setarea Quick Terminal „{name}”} route {Ruta „{name}”} networkSettings {Setarea de rețea „{name}”} other {Elementul „{name}”}}</value>
+  </data>
+  <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
+    <value>Această versiune de Asura nu poate citi unul dintre elemente. Actualizează Asura, apoi încearcă din nou.</value>
+  </data>
+  <data name="DefinitionItemNoun" xml:space="preserve">
+    <value>{kind, select, connection {conexiune} layout {dispunere} screen {ecran} workspace {spațiu de lucru} theme {temă} terminalProfile {profil de terminal} keymap {schemă de taste} fileProvider {furnizor de fișiere} aiProvider {furnizor AI} mcpServer {server MCP} browserProfile {profil de browser} kubernetesConnection {conexiune Kubernetes} databaseConnection {conexiune la baza de date} quickTerminal {setare Quick Terminal} route {rută} networkSettings {setare de rețea} other {element}}</value>
+  </data>
+  <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
+    <value>Ecranul folosește o dispunere, un panou sau o conexiune care nu este disponibilă.</value>
+  </data>
+  <data name="DefinitionItemSettingsConflict" xml:space="preserve">
+    <value>Unele dintre setările sale nu sunt compatibile între ele. Verifică-le, apoi salvează din nou.</value>
+  </data>
+  <data name="DefinitionItemTerminalNeedsKeymap" xml:space="preserve">
+    <value>Profilul de terminal are nevoie de o schemă de taste. Alege una, apoi salvează din nou.</value>
+  </data>
+  <data name="DefinitionItemThis" xml:space="preserve">
+    <value>{kind, select, connection {Această conexiune} layout {Această dispunere} screen {Acest ecran} workspace {Acest spațiu de lucru} theme {Această temă} terminalProfile {Acest profil de terminal} keymap {Această schemă de taste} fileProvider {Acest furnizor de fișiere} aiProvider {Acest furnizor AI} mcpServer {Acest server MCP} browserProfile {Acest profil de browser} kubernetesConnection {Această conexiune Kubernetes} databaseConnection {Această conexiune la baza de date} quickTerminal {Această setare Quick Terminal} route {Această rută} networkSettings {Această setare de rețea} other {Acest element}}</value>
+  </data>
+  <data name="DefinitionItemTooLarge" xml:space="preserve">
+    <value>Un element este prea mare pentru a fi importat sau exportat.</value>
+  </data>
+  <data name="DefinitionItemUnknownSetting" xml:space="preserve">
+    <value>Folosește o setare pe care această versiune de Asura nu o recunoaște.</value>
+  </data>
+  <data name="DefinitionItemWithArticle" xml:space="preserve">
+    <value>{kind, select, connection {o conexiune} layout {o dispunere} screen {un ecran} workspace {un spațiu de lucru} theme {o temă} terminalProfile {un profil de terminal} keymap {o schemă de taste} fileProvider {un furnizor de fișiere} aiProvider {un furnizor AI} mcpServer {un server MCP} browserProfile {un profil de browser} kubernetesConnection {o conexiune Kubernetes} databaseConnection {o conexiune la baza de date} quickTerminal {o setare Quick Terminal} route {o rută} networkSettings {o setare de rețea} other {un element}}</value>
+  </data>
+  <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
+    <value>{kind, select, connection {O conexiune} layout {O dispunere} screen {Un ecran} workspace {Un spațiu de lucru} theme {O temă} terminalProfile {Un profil de terminal} keymap {O schemă de taste} fileProvider {Un furnizor de fișiere} aiProvider {Un furnizor AI} mcpServer {Un server MCP} browserProfile {Un profil de browser} kubernetesConnection {O conexiune Kubernetes} databaseConnection {O conexiune la baza de date} quickTerminal {O setare Quick Terminal} route {O rută} networkSettings {O setare de rețea} other {Un element}}</value>
+  </data>
+  <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
+    <value>Modul YOLO se aplică doar unei singure execuții și nu poate fi salvat într-o politică a agentului.</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationAgent" xml:space="preserve">
+    <value>agent SSH gazdă (se poate autentifica cu cheile încărcate)</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationKey" xml:space="preserve">
+    <value>referință la cheia privată stocată {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationNone" xml:space="preserve">
+    <value>fără date de autentificare stocate</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationPassword" xml:space="preserve">
+    <value>referință la parola stocată {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationUnknown" xml:space="preserve">
+    <value>autentificare necunoscută</value>
+  </data>
+  <data name="DefinitionReviewBootsImage" xml:space="preserve">
+    <value>Deschiderea acestui spațiu de lucru pornește cod din acea imagine.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
+    <value>Panou: {panelId}; conexiune: {connection}
+Destinație: {address}
+Deschiderea acestui spațiu de lucru sau ecran încarcă automat această adresă, inclusiv în filele de fundal înainte ca acestea să fie selectate.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupHeading" xml:space="preserve">
+    <value>Pornire browser — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewConnectionHeading" xml:space="preserve">
+    <value>Autoritate de conectare și pornire — {name}</value>
+  </data>
+  <data name="DefinitionReviewConnectionLine" xml:space="preserve">
+    <value>Conexiune: {id}</value>
+  </data>
+  <data name="DefinitionReviewCredentialLine" xml:space="preserve">
+    <value>Referință la datele de autentificare stocate: {reference}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
+    <value>Țintă/opțiuni: {target}
+Deschiderea acestui panou se conectează automat; autentificarea integrată poate folosi autoritatea contului de pe acest computer.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
+    <value>Conectare automată la baza de date — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
+    <value>Deschiderea unui panou de bază de date se poate conecta automat. Autentificarea integrată folosește autoritatea contului de pe acest computer atunci când este configurată.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
+    <value>Conexiune la baza de date — {name}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
+    <value>Ținta confidențială locală dispozitivului nu este importată. Alege din nou această conexiune la baza de date după deschiderea spațiului de lucru. Acest panou importat nu accesează nicio dată de autentificare stocată pentru baze de date sau SSH.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
+    <value>Reconectare necesară la baza de date — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDriverLine" xml:space="preserve">
+    <value>Driver: {driver}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLine" xml:space="preserve">
+    <value>Endpoint: {endpoint}; autentificare: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLocal" xml:space="preserve">
+    <value>Shell local {shell}</value>
+  </data>
+  <data name="DefinitionReviewEnvironmentLine" xml:space="preserve">
+    <value>Mediu: {name}={value}</value>
+  </data>
+  <data name="DefinitionReviewGuestImageLine" xml:space="preserve">
+    <value>Imagine guest: {image}</value>
+  </data>
+  <data name="DefinitionReviewInlineSshEndpointLine" xml:space="preserve">
+    <value>Endpoint SSH integrat: {endpoint}; autentificare: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewIsolatedHeading" xml:space="preserve">
+    <value>Spațiu de lucru izolat — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesDetails" xml:space="preserve">
+    <value>Context: {context}
+Configurație: {configuration}
+Profilurile importate rămân dezactivate. Verifică executabilele de autentificare și accesul la fișierele locale înainte de conectare.</value>
+  </data>
+  <data name="DefinitionReviewKubernetesHeading" xml:space="preserve">
+    <value>Conexiune Kubernetes — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesManagedConfiguration" xml:space="preserve">
+    <value>trebuie furnizată configurația gestionată</value>
+  </data>
+  <data name="DefinitionReviewLocalConnection" xml:space="preserve">
+    <value>locală</value>
+  </data>
+  <data name="DefinitionReviewMountReadOnly" xml:space="preserve">
+    <value>Montare de pe gazdă doar pentru citire: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewMountWritable" xml:space="preserve">
+    <value>Montare de pe gazdă CU DREPT DE SCRIERE: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupDetails" xml:space="preserve">
+    <value>Panou: {panelId}; conexiune: {connection}
+Rulează automat:
+{commands}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupHeading" xml:space="preserve">
+    <value>Pornire panou — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewRunsLine" xml:space="preserve">
+    <value>Rulează automat: {command}</value>
+  </data>
+  <data name="DefinitionReviewScreenCopyDetails" xml:space="preserve">
+    <value>Această intrare importată folosește o copie separată a ecranului salvat, detașată de actualizările viitoare ale ecranului original. Copia își păstrează politica de agent și dispunerea specifice ecranului, dar sesiunile sale de baze de date locale dispozitivului necesită reconectare; ecranul salvat original rămâne neschimbat.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
+    <value>Această intrare importată devine un instantaneu local al spațiului de lucru, detașat de actualizările viitoare ale ecranului salvat asociat. Sesiunile sale de baze de date locale dispozitivului necesită reconectare; ecranul salvat original rămâne neschimbat.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotHeading" xml:space="preserve">
+    <value>Instantaneu local de ecran — {workspace} / {screen}</value>
+  </data>
+  <data name="DefinitionReviewSshEndpointLine" xml:space="preserve">
+    <value>Endpoint SSH: {endpoint}; autentificare: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewSshRouteLine" xml:space="preserve">
+    <value>Folosește ruta SSH salvată: {route}</value>
+  </data>
+  <data name="DefinitionReviewSystemDefaultShell" xml:space="preserve">
+    <value>(implicit al sistemului)</value>
+  </data>
+  <data name="DefinitionReviewTargetLine" xml:space="preserve">
+    <value>Țintă/opțiuni: {target}</value>
+  </data>
+  <data name="DefinitionStillUsedFrom" xml:space="preserve">
+    <value>„{target}” este încă folosit de {owner}. Elimină-l mai întâi din „{ownerName}”, apoi șterge-l.</value>
+  </data>
+  <data name="DefinitionStillUsedThere" xml:space="preserve">
+    <value>„{target}” este încă folosit de {owner}. Elimină-l mai întâi de acolo, apoi șterge-l.</value>
+  </data>
+  <data name="DefinitionStoreAlreadyExists" xml:space="preserve">
+    <value>Există deja. Redeschide-l și încearcă din nou.</value>
+  </data>
+  <data name="DefinitionStoreDeleteCanceled" xml:space="preserve">
+    <value>Ștergerea a fost anulată.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailed" xml:space="preserve">
+    <value>Asura nu l-a putut șterge. Încearcă din nou.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailedReopen" xml:space="preserve">
+    <value>Asura nu l-a putut șterge. Redeschide-l și încearcă din nou.</value>
+  </data>
+  <data name="DefinitionStoreDependenciesCorrupt" xml:space="preserve">
+    <value>Metadatele stocate privind dependențele sunt corupte.</value>
+  </data>
+  <data name="DefinitionStoreGraphSaveCanceled" xml:space="preserve">
+    <value>Salvarea dispunerii și a elementelor asociate a fost anulată și s-a revenit la starea anterioară.</value>
+  </data>
+  <data name="DefinitionStoreItemDamaged" xml:space="preserve">
+    <value>Un element salvat este deteriorat și nu poate fi citit.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveCanceled" xml:space="preserve">
+    <value>Salvarea dispunerii a fost anulată și s-a revenit la starea anterioară.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveFailed" xml:space="preserve">
+    <value>Asura nu a putut salva dispunerea. Încearcă din nou.</value>
+  </data>
+  <data name="DefinitionStoreLayoutUnwritable" xml:space="preserve">
+    <value>Această versiune de Asura nu poate salva această dispunere.</value>
+  </data>
+  <data name="DefinitionStoreLoadCanceled" xml:space="preserve">
+    <value>Încărcarea a fost anulată.</value>
+  </data>
+  <data name="DefinitionStoreReadFailed" xml:space="preserve">
+    <value>Asura nu și-a putut citi setările salvate. Încearcă din nou.</value>
+  </data>
+  <data name="DefinitionStoreSaveCanceled" xml:space="preserve">
+    <value>Salvarea a fost anulată.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailed" xml:space="preserve">
+    <value>Asura nu a putut salva modificarea. Încearcă din nou.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailedReopen" xml:space="preserve">
+    <value>Asura nu a putut salva modificarea. Redeschide-l și încearcă din nou.</value>
+  </data>
+  <data name="DefinitionStoreScreenUnwritable" xml:space="preserve">
+    <value>Această versiune de Asura nu poate salva unul dintre ecranele care folosesc această dispunere.</value>
+  </data>
+  <data name="DefinitionStoreUnsupportedKind" xml:space="preserve">
+    <value>Asura nu poate stoca acest tip de element.</value>
+  </data>
+  <data name="DefinitionStoreVersionCantSave" xml:space="preserve">
+    <value>Această versiune de Asura nu poate salva acest element.</value>
+  </data>
+  <data name="DefinitionThisStillUsedFrom" xml:space="preserve">
+    <value>{item} se folosește încă de către {owner}. Elimină asocierea din „{ownerName}” mai întâi, apoi șterge.</value>
+  </data>
+  <data name="DefinitionThisStillUsedThere" xml:space="preserve">
+    <value>{item} se folosește încă de către {owner}. Elimină asocierea de acolo mai întâi, apoi șterge.</value>
+  </data>
+  <data name="DeleteChangedMeanwhile" xml:space="preserve">
+    <value>„{name}” s-a modificat înainte de a putea fi șters.</value>
+  </data>
+  <data name="DeleteUndoAlreadyRestoring" xml:space="preserve">
+    <value>Elementul șters este deja în curs de restaurare.</value>
+  </data>
+  <data name="DeleteUndoConnectionGone" xml:space="preserve">
+    <value>Acea conexiune nu mai există.</value>
+  </data>
+  <data name="DeleteUndoDeleted" xml:space="preserve">
+    <value>S-a șters „{name}”.</value>
+  </data>
+  <data name="DeleteUndoIsolateKept" xml:space="preserve">
+    <value>Mediul său izolat și pachetele instalate sunt păstrate; elimină-le prin mediul de execuție al platformei.</value>
+  </data>
+  <data name="DeleteUndoNothing" xml:space="preserve">
+    <value>Nu există nicio ștergere de anulat.</value>
+  </data>
+  <data name="DeleteUndoRestoreCanceled" xml:space="preserve">
+    <value>Restaurarea „{name}” a fost anulată. Încearcă din nou sau închide această opțiune de anulare.</value>
+  </data>
+  <data name="DeleteUndoRestoreFailed" xml:space="preserve">
+    <value>Asura nu a putut restaura „{name}”. Încearcă din nou sau închide această opțiune de anulare.</value>
+  </data>
+  <data name="DeleteUndoRestored" xml:space="preserve">
+    <value>S-a restaurat „{name}”.</value>
+  </data>
+  <data name="DeleteUndoRestoring" xml:space="preserve">
+    <value>Se restaurează „{name}”…</value>
+  </data>
+  <data name="DeleteUndoTabsKeepRunning" xml:space="preserve">
+    <value>Filele sale deschise continuă să ruleze până când sunt închise.</value>
+  </data>
+  <data name="DeleteUndoWorkspaceGone" xml:space="preserve">
+    <value>Acel spațiu de lucru nu mai există.</value>
+  </data>
+  <data name="DeleteWaitForRestore" xml:space="preserve">
+    <value>Așteaptă restaurarea elementului anterior înainte de a șterge altul.</value>
+  </data>
+  <data name="DraggedItemName" xml:space="preserve">
+    <value>Element tras</value>
+  </data>
+  <data name="EditSessionNotEditable" xml:space="preserve">
+    <value>Acest element nu poate fi editat aici.</value>
+  </data>
+  <data name="EditSessionNothingChosen" xml:space="preserve">
+    <value>Alege un spațiu de lucru sau un ecran salvat de editat.</value>
+  </data>
+  <data name="EditSessionScreenGone" xml:space="preserve">
+    <value>Acel ecran salvat nu mai există.</value>
+  </data>
+  <data name="EditorTitleEditSavedScreen" xml:space="preserve">
+    <value>Editează ecranul salvat</value>
+  </data>
+  <data name="EditorTitleLayout" xml:space="preserve">
+    <value>Dispunere</value>
+  </data>
+  <data name="EditorTitleLayoutDesigner" xml:space="preserve">
+    <value>Editor de dispunere</value>
+  </data>
+  <data name="EditorTitleNewLayout" xml:space="preserve">
+    <value>Dispunere nouă</value>
+  </data>
+  <data name="EditorTitleNewWorkspace" xml:space="preserve">
+    <value>Spațiu de lucru nou</value>
+  </data>
+  <data name="EditorTitleWorkspace" xml:space="preserve">
+    <value>Spațiu de lucru</value>
+  </data>
+  <data name="EditorTitleWorkspaceSettings" xml:space="preserve">
+    <value>Setări spațiu de lucru</value>
+  </data>
+  <data name="EncryptionChangeFailed" xml:space="preserve">
+    <value>Asura nu a putut modifica criptarea aplicației. Datele tale sunt neschimbate. Încearcă din nou.</value>
+  </data>
+  <data name="EncryptionDecrypting" xml:space="preserve">
+    <value>Se decriptează baza de date de configurare…</value>
+  </data>
+  <data name="EncryptionEncrypting" xml:space="preserve">
+    <value>Se criptează baza de date de configurare…</value>
+  </data>
+  <data name="EncryptionKeysKeptIn" xml:space="preserve">
+    <value>Cheile de criptare sunt păstrate în {store}, niciodată lângă date.</value>
+  </data>
+  <data name="EncryptionNeedsPin" xml:space="preserve">
+    <value>Introdu mai întâi PIN-ul curent la Protejează pornirea: noile chei sunt sigilate cu acesta.</value>
+  </data>
+  <data name="EncryptionUnavailable" xml:space="preserve">
+    <value>Criptarea aplicației nu este disponibilă în această versiune de Asura.</value>
+  </data>
+  <data name="EncryptionVaultKeys" xml:space="preserve">
+    <value>Fraza de acces a seifului protejează cheile de criptare. Protecția la pornire și criptarea sunt necesare pentru acest spațiu de lucru.</value>
+  </data>
+  <data name="ErrorNoticeDismiss" xml:space="preserve">
+    <value>Închide eroarea</value>
+  </data>
+  <data name="FailureAiProviderEditor" xml:space="preserve">
+    <value>Asura nu a putut deschide sau salva furnizorul AI. Încearcă din nou.</value>
+  </data>
+  <data name="FailureBrowserNavigation" xml:space="preserve">
+    <value>Browserul nu a putut face acest lucru acum. Așteaptă ca pagina să se termine de încărcat, apoi încearcă din nou.</value>
+  </data>
+  <data name="FailureCommand" xml:space="preserve">
+    <value>Asura nu a putut finaliza acea comandă. Încearcă din nou.</value>
+  </data>
+  <data name="FailureConnectionEditor" xml:space="preserve">
+    <value>Asura nu a putut finaliza editarea conexiunii. Verifică setările acesteia, apoi încearcă din nou.</value>
+  </data>
+  <data name="FailureFileGone" xml:space="preserve">
+    <value>Fișierul sau dosarul nu mai există. Alege-l din nou.</value>
+  </data>
+  <data name="FailureFileIo" xml:space="preserve">
+    <value>Fișierul nu a putut fi citit sau scris. Verifică dacă discul este disponibil, apoi încearcă din nou.</value>
+  </data>
+  <data name="FailureFileTransfer" xml:space="preserve">
+    <value>Asura nu a putut pune transferul în coadă. Verificați destinația, apoi încercați din nou.</value>
+  </data>
+  <data name="FailureMcpServerEditor" xml:space="preserve">
+    <value>Asura nu a putut deschide sau salva serverul MCP. Încercați din nou.</value>
+  </data>
+  <data name="FailureNoPermission" xml:space="preserve">
+    <value>Asura nu are permisiunea de a folosi acel fișier. Alegeți altă locație sau verificați permisiunile fișierului.</value>
+  </data>
+  <data name="FailureNotUtf8" xml:space="preserve">
+    <value>Fișierul nu este text UTF-8.</value>
+  </data>
+  <data name="FailurePanelConnection" xml:space="preserve">
+    <value>Asura nu a putut comuta panoul la acea conexiune. Alegeți din nou conexiunea din meniul de conexiuni al panoului.</value>
+  </data>
+  <data name="FailurePathTooLong" xml:space="preserve">
+    <value>Calea fișierului este prea lungă. Alegeți o locație cu o cale mai scurtă.</value>
+  </data>
+  <data name="FailureSavedScreenEditor" xml:space="preserve">
+    <value>Asura nu a putut deschide ecranul. Încercați din nou.</value>
+  </data>
+  <data name="FailureUnexpected" xml:space="preserve">
+    <value>A apărut o eroare neașteptată. Încercați din nou.</value>
+  </data>
+  <data name="FailureWorkspaceSave" xml:space="preserve">
+    <value>Asura nu a putut salva spațiul de lucru. Verificați setările acestuia, apoi salvați din nou.</value>
+  </data>
+  <data name="HistoryChangeAlreadyRunning" xml:space="preserve">
+    <value>O altă modificare a istoricului sesiunilor este deja în desfășurare.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Exportul istoricului sesiunilor a fost anulat.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Istoricul sesiunilor nu a fost exportat și a rămas un fișier temporar în dosarul ales. Ștergeți-l și încercați din nou.</value>
+  </data>
+  <data name="HistoryExportDamaged" xml:space="preserve">
+    <value>Istoricul sesiunilor nu a putut fi exportat deoarece o înregistrare este deteriorată.</value>
+  </data>
+  <data name="HistoryExportDone" xml:space="preserve">
+    <value>{count, plural, =0 {Nu s-a exportat nicio înregistrare din istoricul sesiunilor} one {S-a exportat # înregistrare din istoricul sesiunilor} few {S-au exportat # înregistrări din istoricul sesiunilor} other {S-au exportat # de înregistrări din istoricul sesiunilor}} în „{file}”.</value>
+  </data>
+  <data name="HistoryExportFailed" xml:space="preserve">
+    <value>Istoricul sesiunilor nu a putut fi exportat. Alegeți o altă destinație și încercați din nou.</value>
+  </data>
+  <data name="HistoryExportLocalOnly" xml:space="preserve">
+    <value>Istoricul sesiunilor trebuie exportat într-o cale din sistemul de fișiere local.</value>
+  </data>
+  <data name="HistoryExportNothing" xml:space="preserve">
+    <value>Nu există istoric al sesiunilor de exportat.</value>
+  </data>
+  <data name="HistoryExportPreparing" xml:space="preserve">
+    <value>Se pregătește exportul istoricului doar cu metadate…</value>
+  </data>
+  <data name="HistoryExportPrivacyNote" xml:space="preserve">
+    <value>Exporturile istoricului conțin doar nume, ore și detalii similare. Comenzile și rezultatele din terminal sunt excluse.</value>
+  </data>
+  <data name="HistoryExportTooMany" xml:space="preserve">
+    <value>Istoricul sesiunilor depășește capacitatea unui singur export.</value>
+  </data>
+  <data name="HistoryExportUnavailable" xml:space="preserve">
+    <value>Exportul istoricului sesiunilor nu este disponibil.</value>
+  </data>
+  <data name="HistoryFileCleanupFailed" xml:space="preserve">
+    <value>Exportul nu s-a finalizat, iar Asura nu a putut elimina fișierul temporar „{file}”. Ștergeți-l din dosarul ales, apoi încercați din nou.</value>
+  </data>
+  <data name="HistoryFileExportCanceled" xml:space="preserve">
+    <value>Exportul istoricului sesiunilor a fost anulat.</value>
+  </data>
+  <data name="HistoryFileSaveFailed" xml:space="preserve">
+    <value>Asura nu a putut salva fișierul de istoric. Alegeți altă locație, apoi încercați din nou.</value>
+  </data>
+  <data name="HistoryInProgress" xml:space="preserve">
+    <value>În desfășurare</value>
+  </data>
+  <data name="HistoryOutcomeActive" xml:space="preserve">
+    <value>Activă</value>
+  </data>
+  <data name="HistoryOutcomeCanceled" xml:space="preserve">
+    <value>Anulată</value>
+  </data>
+  <data name="HistoryOutcomeClosed" xml:space="preserve">
+    <value>Închisă</value>
+  </data>
+  <data name="HistoryOutcomeFailed" xml:space="preserve">
+    <value>Eșuată</value>
+  </data>
+  <data name="HistoryOutcomeForceTerminated" xml:space="preserve">
+    <value>Încheiată forțat</value>
+  </data>
+  <data name="HistoryOutcomeInterrupted" xml:space="preserve">
+    <value>Întreruptă</value>
+  </data>
+  <data name="HistoryPersistenceFailed" xml:space="preserve">
+    <value>Asura nu a putut finaliza salvarea istoricului recent. Încercați din nou.</value>
+  </data>
+  <data name="HistoryPersistenceWaitCanceled" xml:space="preserve">
+    <value>Așteptarea pentru salvarea sesiunilor recente a fost anulată.</value>
+  </data>
+  <data name="HistoryPickerFileType" xml:space="preserve">
+    <value>Istoric sesiuni Asura</value>
+  </data>
+  <data name="HistoryReconcileCanceled" xml:space="preserve">
+    <value>Reconcilierea sesiunilor recente întrerupte a fost anulată.</value>
+  </data>
+  <data name="HistoryReopenAvailable" xml:space="preserve">
+    <value>Redeschiderea deschide spațiul de lucru sau ecranul așa cum este salvat acum. Istoricul păstrează numele și orele, nu conținutul de pe ecran.</value>
+  </data>
+  <data name="HistoryReopenUnavailable" xml:space="preserve">
+    <value>Spațiul de lucru sau ecranul din care provine acea sesiune nu mai există sau nu este disponibil pe acest computer. Detaliile sale rămân aici pentru consultare.</value>
+  </data>
+  <data name="HistoryResultCountMatched" xml:space="preserve">
+    <value>{count, number} potrivite</value>
+  </data>
+  <data name="HistoryResultCountRetained" xml:space="preserve">
+    <value>{count, number} păstrate</value>
+  </data>
+  <data name="HistoryRetentionChangedElsewhere" xml:space="preserve">
+    <value>Setările de confidențialitate ale istoricului au fost modificate în altă parte; politica actuală a fost reîncărcată.</value>
+  </data>
+  <data name="HistoryRetentionCustom" xml:space="preserve">
+    <value>Personalizat · {entries, number} / {days} zile</value>
+  </data>
+  <data name="HistoryRetentionCustomDescription" xml:space="preserve">
+    <value>Păstrați cel mult {entries, number} înregistrări timp de până la {days} zile.</value>
+  </data>
+  <data name="HistoryRetentionDisabledSummary" xml:space="preserve">
+    <value>Istoricul sesiunilor este dezactivat; sesiunile nou deschise nu vor fi păstrate.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Extins · 500 / 90 de zile</value>
+  </data>
+  <data name="HistoryRetentionExtendedDescription" xml:space="preserve">
+    <value>Păstrați cel mult 500 de înregistrări timp de până la 90 de zile.</value>
+  </data>
+  <data name="HistoryRetentionLoading" xml:space="preserve">
+    <value>Se încarcă setările de confidențialitate ale istoricului local…</value>
+  </data>
+  <data name="HistoryRetentionMaximum" xml:space="preserve">
+    <value>Maxim · 1.000 / 365 de zile</value>
+  </data>
+  <data name="HistoryRetentionMaximumDescription" xml:space="preserve">
+    <value>Păstrați cel mult 1.000 de înregistrări timp de până la 365 de zile.</value>
+  </data>
+  <data name="HistoryRetentionOffDescription" xml:space="preserve">
+    <value>Nu păstrați metadatele sesiunilor. Istoricul existent este eliminat.</value>
+  </data>
+  <data name="HistoryRetentionPrivate" xml:space="preserve">
+    <value>Privat · 20 / 7 zile</value>
+  </data>
+  <data name="HistoryRetentionPrivateDescription" xml:space="preserve">
+    <value>Păstrați cel mult 20 de înregistrări timp de până la 7 zile.</value>
+  </data>
+  <data name="HistoryRetentionSaveCanceled" xml:space="preserve">
+    <value>Salvarea setării de păstrare a sesiunilor recente a fost anulată.</value>
+  </data>
+  <data name="HistoryRetentionSaveFailed" xml:space="preserve">
+    <value>Asura nu a putut salva setările de confidențialitate ale istoricului. Încercați din nou.</value>
+  </data>
+  <data name="HistoryRetentionSaved" xml:space="preserve">
+    <value>Setările de confidențialitate ale istoricului au fost salvate.</value>
+  </data>
+  <data name="HistoryRetentionSavedPruned" xml:space="preserve">
+    <value>Setările de confidențialitate ale istoricului au fost salvate; {count, plural, one {# înregistrare păstrată a fost eliminată} few {# înregistrări păstrate au fost eliminate} other {# de înregistrări păstrate au fost eliminate}}.</value>
+  </data>
+  <data name="HistoryRetentionSettingsUnavailable" xml:space="preserve">
+    <value>Setările de păstrare a sesiunilor recente nu sunt disponibile.</value>
+  </data>
+  <data name="HistoryRetentionStandard" xml:space="preserve">
+    <value>Standard · 100 / 30 de zile</value>
+  </data>
+  <data name="HistoryRetentionStandardDescription" xml:space="preserve">
+    <value>Păstrați cel mult 100 de înregistrări timp de până la 30 de zile.</value>
+  </data>
+  <data name="HistoryRetentionSummary" xml:space="preserve">
+    <value>Păstrarea metadatelor locale: până la {entries, number} înregistrări timp de {days} zile.</value>
+  </data>
+  <data name="HistoryRetentionUnavailable" xml:space="preserve">
+    <value>Setările de confidențialitate ale istoricului nu sunt disponibile ({code}).</value>
+  </data>
+  <data name="HistorySaveListFailed" xml:space="preserve">
+    <value>Asura nu a putut salva lista sesiunilor recente. {reason}</value>
+  </data>
+  <data name="HistorySearchNoMatch" xml:space="preserve">
+    <value>Nicio sesiune păstrată nu corespunde căutării „{query}”.</value>
+  </data>
+  <data name="HistorySourceConnection" xml:space="preserve">
+    <value>Conexiune</value>
+  </data>
+  <data name="HistorySourceScreen" xml:space="preserve">
+    <value>Ecran</value>
+  </data>
+  <data name="HistorySourceWorkspace" xml:space="preserve">
+    <value>Spațiu de lucru</value>
+  </data>
+  <data name="HistoryStatusDisabled" xml:space="preserve">
+    <value>Istoricul sesiunilor este dezactivat în setările locale de confidențialitate.</value>
+  </data>
+  <data name="HistoryStatusEmpty" xml:space="preserve">
+    <value>Sesiunile pe care le deschideți vor apărea aici fără a stoca conținutul sau comenzile din terminal.</value>
+  </data>
+  <data name="HistoryStatusListed" xml:space="preserve">
+    <value>Sesiunile recente păstrează doar numele, orele și detalii similare. Comenzile și rezultatele din terminal nu sunt stocate.</value>
+  </data>
+  <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
+    <value>Metadatele sesiunilor recente sunt temporar indisponibile ({code}).</value>
+  </data>
+  <data name="HistoryUnavailable" xml:space="preserve">
+    <value>Metadatele sesiunilor recente nu sunt disponibile ({code}).</value>
+  </data>
+  <data name="HostRefusedCanceled" xml:space="preserve">
+    <value>Operațiunea a fost anulată.</value>
+  </data>
+  <data name="HostRefusedChangedMeanwhile" xml:space="preserve">
+    <value>Spațiul de lucru s-a modificat în timp ce Asura lucra la el. Încercați din nou.</value>
+  </data>
+  <data name="HostRefusedDeadline" xml:space="preserve">
+    <value>Nu s-a finalizat la timp. Încercați din nou.</value>
+  </data>
+  <data name="HostRefusedInUse" xml:space="preserve">
+    <value>Altceva folosește acea parte a spațiului de lucru. Încercați din nou peste câteva momente.</value>
+  </data>
+  <data name="HostRefusedNoLongerOpen" xml:space="preserve">
+    <value>O parte a spațiului de lucru nu mai este deschisă. Verificați ce este deschis, apoi încercați din nou.</value>
+  </data>
+  <data name="HostRefusedUnsupported" xml:space="preserve">
+    <value>Spațiul de lucru nu poate efectua această modificare.</value>
+  </data>
+  <data name="ImageFitName" xml:space="preserve">
+    <value>Potrivire imagine în zona de previzualizare</value>
+  </data>
+  <data name="ImageFitTooltip" xml:space="preserve">
+    <value>Potrivire în zona de previzualizare</value>
+  </data>
+  <data name="ImageRotateLeft" xml:space="preserve">
+    <value>Rotire la stânga</value>
+  </data>
+  <data name="ImageRotateRight" xml:space="preserve">
+    <value>Rotire la dreapta</value>
+  </data>
+  <data name="ImageZoomIn" xml:space="preserve">
+    <value>Mărire</value>
+  </data>
+  <data name="ImageZoomOut" xml:space="preserve">
+    <value>Micșorare</value>
+  </data>
+  <data name="KeySequenceSendFailed" xml:space="preserve">
+    <value>Asura nu a putut trimite acea comandă rapidă către panou. Încercați din nou.</value>
+  </data>
+  <data name="KeySequenceStatusName" xml:space="preserve">
+    <value>Starea secvenței de taste a aplicației</value>
+  </data>
+  <data name="KeySequenceUnbound" xml:space="preserve">
+    <value>Acea tastă nu este asociată după prefixul aplicației.</value>
+  </data>
+  <data name="KeySequenceWaiting" xml:space="preserve">
+    <value>{prefix} — se așteaptă o comandă · {profile}</value>
+  </data>
+  <data name="KindBadgeLocal" xml:space="preserve">
+    <value>Local</value>
+  </data>
+  <data name="KindBadgeNewPanel" xml:space="preserve">
+    <value>Panou nou</value>
+  </data>
+  <data name="KubernetesDiscardMessage" xml:space="preserve">
+    <value>{count, plural, one {Modificările nesalvate de manifest din # panou Kubernetes se vor pierde.} few {Modificările nesalvate de manifest din # panouri Kubernetes se vor pierde.} other {Modificările nesalvate de manifest din # de panouri Kubernetes se vor pierde.}}</value>
+  </data>
+  <data name="KubernetesDiscardTitle" xml:space="preserve">
+    <value>Renunțați la modificările manifestului Kubernetes?</value>
+  </data>
+  <data name="LauncherAddConnection" xml:space="preserve">
+    <value>Adăugare conexiune…</value>
+  </data>
+  <data name="LauncherCloseName" xml:space="preserve">
+    <value>Închideți lansatorul de file noi sau sesiuni</value>
+  </data>
+  <data name="LauncherCloseTooltip" xml:space="preserve">
+    <value>Închideți lansatorul</value>
+  </data>
+  <data name="LauncherDefaultTerminal" xml:space="preserve">
+    <value>Terminal implicit</value>
+  </data>
+  <data name="LauncherGettingStartedName" xml:space="preserve">
+    <value>Primii pași</value>
+  </data>
+  <data name="LauncherGettingStartedStatusName" xml:space="preserve">
+    <value>Starea ghidului de inițiere</value>
+  </data>
+  <data name="LauncherHistoryFilterHelp" xml:space="preserve">
+    <value>Caută după titlu, sursă, tip, rezultat sau ID sesiune.</value>
+  </data>
+  <data name="LauncherHistoryFilterName" xml:space="preserve">
+    <value>Filtrare istoric sesiuni</value>
+  </data>
+  <data name="LauncherHistoryFilterTooltip" xml:space="preserve">
+    <value>Filtrare după titlu, sursă, tip, rezultat sau ID sesiune</value>
+  </data>
+  <data name="LauncherHistoryFilterWatermark" xml:space="preserve">
+    <value>Filtrare istoric</value>
+  </data>
+  <data name="LauncherLayoutDesigner" xml:space="preserve">
+    <value>Editor de aranjamente…</value>
+  </data>
+  <data name="LauncherManageConnections" xml:space="preserve">
+    <value>Gestionare conexiuni…</value>
+  </data>
+  <data name="LauncherNoHistoryResults" xml:space="preserve">
+    <value>Niciun rezultat în istoric</value>
+  </data>
+  <data name="LauncherNoSavedWorkspaces" xml:space="preserve">
+    <value>Nu există încă spații de lucru salvate.</value>
+  </data>
+  <data name="LauncherOpenSavedScreenName" xml:space="preserve">
+    <value>Deschideți ecranul salvat {name} într-o filă</value>
+  </data>
+  <data name="LauncherReopenSessionName" xml:space="preserve">
+    <value>Redeschideți sesiunea {title}</value>
+  </data>
+  <data name="LauncherSavedConnectionsHeading" xml:space="preserve">
+    <value>Conexiuni salvate</value>
+  </data>
+  <data name="LauncherSavedScreensHeading" xml:space="preserve">
+    <value>Ecrane salvate</value>
+  </data>
+  <data name="LauncherSavedWorkspacesName" xml:space="preserve">
+    <value>Spații de lucru salvate</value>
+  </data>
+  <data name="LauncherSearchName" xml:space="preserve">
+    <value>Căutați comenzi, conexiuni, ecrane, spații de lucru și istoricul sesiunilor</value>
+  </data>
+  <data name="LauncherSearchPrompt" xml:space="preserve">
+    <value>Căutare…</value>
+  </data>
+  <data name="LauncherSecurePasswordStorage" xml:space="preserve">
+    <value>Stocare securizată a parolelor</value>
+  </data>
+  <data name="LauncherSetupCheckFailed" xml:space="preserve">
+    <value>Verificarea configurării a eșuat</value>
+  </data>
+  <data name="LauncherStartSomethingNew" xml:space="preserve">
+    <value>Începeți ceva nou</value>
+  </data>
+  <data name="LauncherWorkspacesHeading" xml:space="preserve">
+    <value>Spații de lucru</value>
+  </data>
+  <data name="LockBiometricReason" xml:space="preserve">
+    <value>să deblocheze Asura</value>
+  </data>
+  <data name="LockEnrollAction" xml:space="preserve">
+    <value>Creați un seif criptat</value>
+  </data>
+  <data name="LockEnrollHeading" xml:space="preserve">
+    <value>Protejați-vă seiful local</value>
+  </data>
+  <data name="LockEnrollPrompt" xml:space="preserve">
+    <value>Asura nu a putut accesa {store}. Alegeți o frază de acces de cel puțin {length, number} caractere pentru a cripta datele de autentificare ale acestui spațiu de lucru. Dacă o pierdeți, acestea nu pot fi recuperate.</value>
+  </data>
+  <data name="LockHeading" xml:space="preserve">
+    <value>Asura este blocată</value>
+  </data>
+  <data name="LockPassphraseLabel" xml:space="preserve">
+    <value>Fraza de acces a seifului</value>
+  </data>
+  <data name="LockPassphraseMismatch" xml:space="preserve">
+    <value>Frazele de acces nu se potrivesc.</value>
+  </data>
+  <data name="LockPassphrasePrompt" xml:space="preserve">
+    <value>Introduceți fraza de acces pentru a debloca seiful local.</value>
+  </data>
+  <data name="LockPinLabel" xml:space="preserve">
+    <value>PIN de deblocare</value>
+  </data>
+  <data name="LockPinMismatch" xml:space="preserve">
+    <value>Cele două coduri PIN introduse nu se potrivesc.</value>
+  </data>
+  <data name="LockPinPrompt" xml:space="preserve">
+    <value>Introduceți codul PIN pentru a continua.</value>
+  </data>
+  <data name="LockPinRefused" xml:space="preserve">
+    <value>Acel cod PIN nu a fost acceptat.</value>
+  </data>
+  <data name="LockRepeatPassphraseName" xml:space="preserve">
+    <value>Repetați fraza de acces a seifului</value>
+  </data>
+  <data name="LockRepeatPassphraseWatermark" xml:space="preserve">
+    <value>Repetați fraza de acces</value>
+  </data>
+  <data name="LockRetryWait" xml:space="preserve">
+    <value>Așteptați {seconds, number}s înainte de următoarea încercare.</value>
+  </data>
+  <data name="LockTimeoutFifteenMinutes" xml:space="preserve">
+    <value>După 15 minute</value>
+  </data>
+  <data name="LockTimeoutFiveMinutes" xml:space="preserve">
+    <value>După 5 minute</value>
+  </data>
+  <data name="LockTimeoutNever" xml:space="preserve">
+    <value>Niciodată</value>
+  </data>
+  <data name="LockTimeoutOneHour" xml:space="preserve">
+    <value>După 1 oră</value>
+  </data>
+  <data name="LockTimeoutOneMinute" xml:space="preserve">
+    <value>După 1 minut</value>
+  </data>
+  <data name="LockUnlockAction" xml:space="preserve">
+    <value>Deblocare</value>
+  </data>
+  <data name="LockUnlockBiometricsName" xml:space="preserve">
+    <value>Deblocați cu date biometrice</value>
+  </data>
+  <data name="LockUnlockName" xml:space="preserve">
+    <value>Deblocați Asura</value>
+  </data>
+  <data name="LockUnlockWith" xml:space="preserve">
+    <value>Deblocați cu {method}</value>
+  </data>
+  <data name="LockVaultFileFailed" xml:space="preserve">
+    <value>Asura nu a putut deschide sau salva seiful. Verificați fișierele de profil și încercați din nou.</value>
+  </data>
+  <data name="LockedDiscardMessage" xml:space="preserve">
+    <value>Modificările nesalvate se vor pierde.</value>
+  </data>
+  <data name="LockedDiscardTitle" xml:space="preserve">
+    <value>Renunțați la modificările nesalvate?</value>
+  </data>
+  <data name="LockedErrorHidden" xml:space="preserve">
+    <value>Deblocați Asura pentru a vedea motivul.</value>
+  </data>
+  <data name="MainAgentChooseModels" xml:space="preserve">
+    <value>Alegeți modelele utilizate de agent în Setări AI, apoi trimiteți din nou.</value>
+  </data>
+  <data name="MainAgentFinishedBody" xml:space="preserve">
+    <value>Agentul din „{workspace}” și-a încheiat rularea și este gata pentru verificare.</value>
+  </data>
+  <data name="MainAgentFinishedTitle" xml:space="preserve">
+    <value>Agent finalizat</value>
+  </data>
+  <data name="MainAgentMixedPolicies" xml:space="preserve">
+    <value>Unele file de aici urmează politica proprie de agent a unui ecran salvat, iar altele urmează Setări AI, astfel că agentul nu poate lucra în toate simultan. Închideți filele în care nu aveți nevoie de el sau atribuiți ecranelor lor salvate aceeași politică a agentului.</value>
+  </data>
+  <data name="MainAgentNoTabs" xml:space="preserve">
+    <value>Nu există file deschise în care să poată lucra agentul. Deschideți o filă, apoi trimiteți din nou.</value>
+  </data>
+  <data name="MainAgentPanelPinTip" xml:space="preserve">
+    <value>Fixare în aranjamentul spațiului de lucru</value>
+  </data>
+  <data name="MainAgentPanelUnpinTip" xml:space="preserve">
+    <value>Anulare fixare — plutire peste spațiul de lucru</value>
+  </data>
+  <data name="MainAgentPanelsClosed" xml:space="preserve">
+    <value>Unele panouri în care agentul era configurat să lucreze s-au închis. Alegeți unde să lucreze, apoi trimiteți din nou.</value>
+  </data>
+  <data name="MainAgentPoliciesConflict" xml:space="preserve">
+    <value>Politicile agentului ale ecranelor salvate deschise aici nu pot fi combinate. Închideți filele pentru care nu aveți nevoie de agent sau editați politica agentului a ecranelor salvate.</value>
+  </data>
+  <data name="MainAgentPolicyModelsDiffer" xml:space="preserve">
+    <value>Filele de aici provin din ecrane salvate ale căror politici ale agentului folosesc furnizori sau modele AI diferite. Închideți filele pentru care nu aveți nevoie de agent sau alegeți același furnizor și același model pentru acele ecrane salvate.</value>
+  </data>
+  <data name="MainAgentRunFailedBody" xml:space="preserve">
+    <value>Agentul din „{workspace}” s-a oprit cu o eroare. Deschideți panoul agentului pentru a vedea ce nu a mers.</value>
+  </data>
+  <data name="MainAgentRunFailedTitle" xml:space="preserve">
+    <value>Rularea agentului a eșuat</value>
+  </data>
+  <data name="MainAgentRunning" xml:space="preserve">
+    <value>În execuție</value>
+  </data>
+  <data name="MainAgentScreenAllowBeforeSending" xml:space="preserve">
+    <value>Deschideți ecranul salvat într-o filă, verificați-l și permiteți agentului să îl folosească înainte de trimitere.</value>
+  </data>
+  <data name="MainAgentScreenAllowed" xml:space="preserve">
+    <value>Agentul poate folosi „{tab}” și {panels}. Modificările ulterioare ale ecranului salvat nu schimbă fila folosită de agent.</value>
+  </data>
+  <data name="MainAgentScreenChanged" xml:space="preserve">
+    <value>Ecranul salvat s-a modificat sau a fost eliminat. Alegeți-l din nou, apoi verificați-l.</value>
+  </data>
+  <data name="MainAgentScreenChangedBeforeOpening" xml:space="preserve">
+    <value>Ecranul salvat s-a modificat sau a fost eliminat. Alegeți-l din nou înainte de a-l deschide într-o filă.</value>
+  </data>
+  <data name="MainAgentScreenMismatch" xml:space="preserve">
+    <value>Noua filă nu se mai potrivește cu ecranul salvat, așa că agentul nu are acces. Alegeți din nou ecranul salvat.</value>
+  </data>
+  <data name="MainAgentScreenNoAccess" xml:space="preserve">
+    <value>Alegerea unui ecran salvat nu oferă acces agentului. Deschideți-l într-o filă, verificați fila, apoi permiteți agentului să o folosească.</value>
+  </data>
+  <data name="MainAgentScreenOpenCanceled" xml:space="preserve">
+    <value>Deschiderea ecranului salvat a fost anulată. Agentul nu are acces.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailed" xml:space="preserve">
+    <value>Asura nu a putut deschide ecranul salvat într-o filă, așa că agentul nu are acces. Încercați din nou.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailedWithReason" xml:space="preserve">
+    <value>Asura nu a putut deschide ecranul salvat într-o filă, așa că agentul nu are acces. {reason}</value>
+  </data>
+  <data name="MainAgentScreenOpenFirst" xml:space="preserve">
+    <value>Deschideți ecranul salvat într-o filă înainte de a permite agentului să îl folosească.</value>
+  </data>
+  <data name="MainAgentScreenOpened" xml:space="preserve">
+    <value>S-a deschis „{tab}” cu {panels}. Verificați fila, apoi permiteți agentului să o folosească.</value>
+  </data>
+  <data name="MainAgentScreenOpening" xml:space="preserve">
+    <value>Se deschide „{screen}” într-o filă nouă. Agentul nu are încă acces.</value>
+  </data>
+  <data name="MainAgentScreenSelected" xml:space="preserve">
+    <value>A fost selectat „{screen}”. Agentul nu are încă acces. Deschideți-l într-o filă, verificați fila, apoi permiteți agentului să o folosească.</value>
+  </data>
+  <data name="MainAgentScreenTabClosed" xml:space="preserve">
+    <value>Fila pe care agentul avea permisiunea să o folosească nu mai este deschisă. Deschideți din nou ecranul salvat și verificați-l.</value>
+  </data>
+  <data name="MainAgentScreenTabNotVisible" xml:space="preserve">
+    <value>Fila pe care ați verificat-o nu mai este fila vizibilă. Reveniți la ea sau deschideți din nou ecranul salvat.</value>
+  </data>
+  <data name="MainAgentScreenUnavailable" xml:space="preserve">
+    <value>Acel ecran salvat nu mai este disponibil. Alegeți altul.</value>
+  </data>
+  <data name="MainAgentTabClosed" xml:space="preserve">
+    <value>Fila în care agentul era configurat să lucreze s-a închis. Alegeți unde să lucreze, apoi trimiteți din nou.</value>
+  </data>
+  <data name="MainAgentWaitingForAnswer" xml:space="preserve">
+    <value>Se așteaptă răspunsul dvs.</value>
+  </data>
+  <data name="MainAgentWaitingForApproval" xml:space="preserve">
+    <value>Se așteaptă aprobarea</value>
+  </data>
+  <data name="MainAgentWaitingForPermission" xml:space="preserve">
+    <value>Se așteaptă permisiunea de sistem</value>
+  </data>
+  <data name="MainAgentWorkingInPanel" xml:space="preserve">
+    <value>Agentul AI lucrează în acest panou</value>
+  </data>
+  <data name="MainAppearanceAppPreviewActive" xml:space="preserve">
+    <value>Previzualizarea aspectului aplicației este activă.</value>
+  </data>
+  <data name="MainAppearanceAppRestored" xml:space="preserve">
+    <value>Aspectul salvat al aplicației a fost restabilit.</value>
+  </data>
+  <data name="MainAppearanceAppSaved" xml:space="preserve">
+    <value>Aspectul aplicației a fost salvat.</value>
+  </data>
+  <data name="MainAppearanceAppSavedAutomatically" xml:space="preserve">
+    <value>Aspectul aplicației a fost salvat automat.</value>
+  </data>
+  <data name="MainAppearancePreviewIntro" xml:space="preserve">
+    <value>Previzualizați modificările, apoi aplicați sau anulați fiecare secțiune independent.</value>
+  </data>
+  <data name="MainAppearanceSavesAutomatically" xml:space="preserve">
+    <value>Aspectul se salvează automat.</value>
+  </data>
+  <data name="MainAppearanceTerminalPreviewActive" xml:space="preserve">
+    <value>Previzualizarea aspectului terminalului este activă.</value>
+  </data>
+  <data name="MainAppearanceTerminalRestored" xml:space="preserve">
+    <value>Aspectul salvat al terminalului a fost restabilit.</value>
+  </data>
+  <data name="MainBrowserConnectionNotInCatalog" xml:space="preserve">
+    <value>Conexiunea de browser nu se mai află în catalog. Reparați ecranul salvat cu o conexiune locală sau SSH.</value>
+  </data>
+  <data name="MainBrowserEngineMissing" xml:space="preserve">
+    <value>Această versiune de Asura nu include motorul de browser. Instalați versiunea completă pentru a adăuga panouri de browser.</value>
+  </data>
+  <data name="MainBrowserLinkFailed" xml:space="preserve">
+    <value>Browserul nu a putut deschide linkul. Încercați să îl deschideți din nou.</value>
+  </data>
+  <data name="MainBrowserNeedsLocalOrSsh" xml:space="preserve">
+    <value>Un browser poate folosi doar o conexiune locală sau SSH.</value>
+  </data>
+  <data name="MainBrowserNeedsTab" xml:space="preserve">
+    <value>Deschideți mai întâi o filă, apoi adăugați un panou de browser în ea.</value>
+  </data>
+  <data name="MainBrowserRouteGone" xml:space="preserve">
+    <value>Ruta de browser folosită de această pagină nu mai este disponibilă.</value>
+  </data>
+  <data name="MainBrowserRouteNotLocalOrSsh" xml:space="preserve">
+    <value>Această rută de browser nu este o conexiune locală sau SSH.</value>
+  </data>
+  <data name="MainBrowserStartFailedReopen" xml:space="preserve">
+    <value>Browserul nu a putut porni. Închideți panoul și deschideți-l din nou.</value>
+  </data>
+  <data name="MainBrowserStartFailedRestart" xml:space="preserve">
+    <value>Browserul nu a putut porni. Reporniți Asura, apoi încercați din nou.</value>
+  </data>
+  <data name="MainBrowserTitle" xml:space="preserve">
+    <value>Browser</value>
+  </data>
+  <data name="MainBrowserUnavailable" xml:space="preserve">
+    <value>Browserul încorporat nu este disponibil în această versiune.</value>
+  </data>
+  <data name="MainBuildLacksDatabase" xml:space="preserve">
+    <value>Această versiune de Asura nu include driverele pentru baze de date.</value>
+  </data>
+  <data name="MainBuildLacksDocker" xml:space="preserve">
+    <value>Această versiune de Asura nu include suport pentru Docker.</value>
+  </data>
+  <data name="MainBuildLacksGit" xml:space="preserve">
+    <value>Această versiune de Asura nu include suport pentru Git.</value>
+  </data>
+  <data name="MainChooseDatabaseConnection" xml:space="preserve">
+    <value>Alegeți o conexiune la baza de date din selectorul panoului.</value>
+  </data>
+  <data name="MainChooseIsolatedWorkspace" xml:space="preserve">
+    <value>Alegeți un spațiu de lucru izolat salvat pentru a-i recrea mediul.</value>
+  </data>
+  <data name="MainCloseEditorBeforeSavedTab" xml:space="preserve">
+    <value>Închideți editorul curent înainte de a adăuga o filă salvată.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeChangingTabs" xml:space="preserve">
+    <value>Închideți suprapunerea curentă înainte de a schimba filele.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeCreatingTab" xml:space="preserve">
+    <value>Închideți suprapunerea curentă înainte de a crea o filă.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeTerminalTab" xml:space="preserve">
+    <value>Închideți suprapunerea curentă înainte de a crea o filă de terminal.</value>
+  </data>
+  <data name="MainCommandNotAvailableHere" xml:space="preserve">
+    <value>Indisponibil aici</value>
+  </data>
+  <data name="MainCommandPaletteAction" xml:space="preserve">
+    <value>{shortcut}  Căutare</value>
+  </data>
+  <data name="MainCommandPaletteSettingsAction" xml:space="preserve">
+    <value>{shortcut}  Căutare și comenzi</value>
+  </data>
+  <data name="MainConfiguredRoot" xml:space="preserve">
+    <value>Rădăcină configurată</value>
+  </data>
+  <data name="MainConnectionCannotOpenPanel" xml:space="preserve">
+    <value>„{connection}” nu poate deschide {panel}. Alegeți o altă conexiune.</value>
+  </data>
+  <data name="MainConnectionCantOpenFiles" xml:space="preserve">
+    <value>Acea conexiune nu poate deschide un panou Fișiere. Alegeți o conexiune de fișiere din selectorul panoului.</value>
+  </data>
+  <data name="MainConnectionMissing" xml:space="preserve">
+    <value>Acea conexiune nu mai există.</value>
+  </data>
+  <data name="MainConnectionStillStarting" xml:space="preserve">
+    <value>Conexiunea încă pornește.</value>
+  </data>
+  <data name="MainConnectionUnavailableOnPlatform" xml:space="preserve">
+    <value>Acea conexiune nu este disponibilă pe această platformă.</value>
+  </data>
+  <data name="MainDatabaseConnectionMissing" xml:space="preserve">
+    <value>Acea conexiune la baza de date nu mai există.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailable" xml:space="preserve">
+    <value>Driverele pentru baze de date nu sunt disponibile în această versiune.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailableStatus" xml:space="preserve">
+    <value>Driverele pentru baze de date nu sunt disponibile în această versiune</value>
+  </data>
+  <data name="MainDatabasePanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Panoul de bază de date s-a modificat înainte ca conexiunea sa să poată fi comutată.</value>
+  </data>
+  <data name="MainDatabasePanelClosed" xml:space="preserve">
+    <value>Acel panou de bază de date nu mai este deschis.</value>
+  </data>
+  <data name="MainDatabaseTitle" xml:space="preserve">
+    <value>Bază de date</value>
+  </data>
+  <data name="MainDefaultLocalShell" xml:space="preserve">
+    <value>Shell local implicit</value>
+  </data>
+  <data name="MainDefinitionBundleIntro" xml:space="preserve">
+    <value>Exporturile includ setările salvate, dar nu și datele de autentificare sau conținutul terminalului.</value>
+  </data>
+  <data name="MainDockerContainerDetail" xml:space="preserve">
+    <value>Container {container}</value>
+  </data>
+  <data name="MainDockerNeedsLocalOrSsh" xml:space="preserve">
+    <value>Un panou Docker poate folosi doar o conexiune locală sau SSH.</value>
+  </data>
+  <data name="MainDockerPanelClosed" xml:space="preserve">
+    <value>Acel panou Docker nu mai este deschis.</value>
+  </data>
+  <data name="MainDockerPanelConnectionUnavailable" xml:space="preserve">
+    <value>Conexiunea panoului Docker nu mai este disponibilă.</value>
+  </data>
+  <data name="MainDockerPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Panourile Docker pot folosi doar o conexiune locală sau SSH.</value>
+  </data>
+  <data name="MainDockerUnavailable" xml:space="preserve">
+    <value>Suportul pentru Docker nu este disponibil în această versiune.</value>
+  </data>
+  <data name="MainEnvironmentRecreateCanceled" xml:space="preserve">
+    <value>Recrearea mediului spațiului de lucru a fost anulată.</value>
+  </data>
+  <data name="MainEnvironmentRecreateFailed" xml:space="preserve">
+    <value>Asura nu a putut configura din nou spațiul de lucru. Închideți spațiul de lucru și deschideți-l din nou.</value>
+  </data>
+  <data name="MainFileConnectionMissing" xml:space="preserve">
+    <value>Acea conexiune de fișiere nu mai există.</value>
+  </data>
+  <data name="MainFileConnectionNotReady" xml:space="preserve">
+    <value>Acea conexiune de fișiere nu este încă pregătită.</value>
+  </data>
+  <data name="MainFileConnectionsUnavailable" xml:space="preserve">
+    <value>Conexiunile de fișiere nu sunt disponibile în această versiune</value>
+  </data>
+  <data name="MainFilesNeedWorkspaceOrConnection" xml:space="preserve">
+    <value>Deschideți mai întâi un spațiu de lucru sau salvați o conexiune.</value>
+  </data>
+  <data name="MainFilesPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Panoul Fișiere s-a modificat înainte ca conexiunea sa să poată fi comutată.</value>
+  </data>
+  <data name="MainFilesPanelClosed" xml:space="preserve">
+    <value>Acel panou Fișiere nu mai este deschis.</value>
+  </data>
+  <data name="MainFilesPanelNoSession" xml:space="preserve">
+    <value>Acest panou Fișiere nu are nicio sesiune găzduită de închis.</value>
+  </data>
+  <data name="MainGitHostConnectionMissing" xml:space="preserve">
+    <value>Conexiunea salvată folosită de această conexiune Git nu mai există. Editați conexiunea Git și alegeți din nou conexiunea SSH.</value>
+  </data>
+  <data name="MainGitNeedsLocalOrSsh" xml:space="preserve">
+    <value>Un panou Git poate folosi doar o conexiune locală sau SSH.</value>
+  </data>
+  <data name="MainGitPanelConnectionUnavailable" xml:space="preserve">
+    <value>Conexiunea panoului Git nu mai este disponibilă.</value>
+  </data>
+  <data name="MainGitPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Panourile Git pot folosi doar o conexiune locală sau SSH.</value>
+  </data>
+  <data name="MainGitUnavailable" xml:space="preserve">
+    <value>Suportul pentru Git nu este disponibil în această versiune.</value>
+  </data>
+  <data name="MainInvalidStartupLocation" xml:space="preserve">
+    <value>Acest panou are o locație de pornire nevalidă. Reparați ecranul salvat cu o locație acceptată de furnizorul său de fișiere.</value>
+  </data>
+  <data name="MainInvalidStartupUrl" xml:space="preserve">
+    <value>Acest panou are un URL de pornire nevalid. Reparați ecranul salvat cu o adresă HTTP sau HTTPS completă.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpen" xml:space="preserve">
+    <value>Izolarea spațiului de lucru s-a modificat cât timp acest spațiu de lucru era deschis. Închideți-l și redeschideți-l pentru a aplica noua setare de izolare.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpening" xml:space="preserve">
+    <value>Izolarea spațiului de lucru sau montările gazdei s-au modificat în timpul deschiderii spațiului de lucru. Deschideți-l din nou pentru a utiliza configurația salvată.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRecovering" xml:space="preserve">
+    <value>Izolarea spațiului de lucru sau montările gazdei s-au modificat în timp ce se pregătea recuperarea. Eliminați instantaneul de recuperare sau restaurați-l din nou cu configurația salvată.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRestoring" xml:space="preserve">
+    <value>Izolarea spațiului de lucru sau montările gazdei s-au modificat în timp ce spațiul de lucru era restaurat. Restaurați-l din nou pentru a utiliza configurația salvată.</value>
+  </data>
+  <data name="MainIsolationRestartFailed" xml:space="preserve">
+    <value>Asura nu a putut reporni spațiul de lucru pentru a aplica noile setări de izolare. Închideți spațiul de lucru și deschideți-l din nou.</value>
+  </data>
+  <data name="MainIsolationServicesUnavailable" xml:space="preserve">
+    <value>Serviciile de izolare a spațiului de lucru nu sunt disponibile în această versiune a aplicației. Nu a fost pornit niciun proces pe gazdă.</value>
+  </data>
+  <data name="MainIsolationUnavailableOnHost" xml:space="preserve">
+    <value>Izolarea spațiului de lucru nu este disponibilă pe această gazdă.</value>
+  </data>
+  <data name="MainLauncherShortcutSummary" xml:space="preserve">
+    <value>{workspaces} spații de lucru   {settings} setări   {search} căutare</value>
+  </data>
+  <data name="MainLayoutSaveFailed" xml:space="preserve">
+    <value>Asura nu a putut salva aranjamentul spațiului de lucru. Încercați din nou.</value>
+  </data>
+  <data name="MainLocalConnectionMissing" xml:space="preserve">
+    <value>Conexiunea locală nu mai există.</value>
+  </data>
+  <data name="MainLocalSystemWorkspaceName" xml:space="preserve">
+    <value>Sistem local</value>
+  </data>
+  <data name="MainMcpAddMissingCredentials" xml:space="preserve">
+    <value>{count, plural, one {Adăugați credențiala lipsă.} few {Adăugați # credențiale lipsă.} other {Adăugați # de credențiale lipsă.}}</value>
+  </data>
+  <data name="MainMcpChangedBeforeTest" xml:space="preserve">
+    <value>Serverul MCP s-a modificat înainte ca testul să poată începe.</value>
+  </data>
+  <data name="MainMcpChooseTool" xml:space="preserve">
+    <value>Alegeți cel puțin un instrument înainte de a activa acest server.</value>
+  </data>
+  <data name="MainMcpCleanupUncertain" xml:space="preserve">
+    <value>Curățare incertă</value>
+  </data>
+  <data name="MainMcpCleanupUncertainDetail" xml:space="preserve">
+    <value>Un proces MCP anterior poate încă să ruleze. Reporniți Asura înainte de a încerca din nou.</value>
+  </data>
+  <data name="MainMcpCredentialMissing" xml:space="preserve">
+    <value>Date de autentificare lipsă</value>
+  </data>
+  <data name="MainMcpDegraded" xml:space="preserve">
+    <value>Degradat</value>
+  </data>
+  <data name="MainMcpEnabledForRuns" xml:space="preserve">
+    <value>Activat pentru rulări noi</value>
+  </data>
+  <data name="MainMcpFailed" xml:space="preserve">
+    <value>Eșuat</value>
+  </data>
+  <data name="MainMcpHealthy" xml:space="preserve">
+    <value>Funcțional</value>
+  </data>
+  <data name="MainMcpLastTestPassed" xml:space="preserve">
+    <value>Ultimul test a reușit</value>
+  </data>
+  <data name="MainMcpNoTools" xml:space="preserve">
+    <value>Niciun instrument activat</value>
+  </data>
+  <data name="MainMcpReady" xml:space="preserve">
+    <value>Pregătit.</value>
+  </data>
+  <data name="MainMcpReviewSettings" xml:space="preserve">
+    <value>Verificați setările acestui server înainte de a-l testa sau porni.</value>
+  </data>
+  <data name="MainMcpStarting" xml:space="preserve">
+    <value>Se pornește</value>
+  </data>
+  <data name="MainMcpStopped" xml:space="preserve">
+    <value>Oprit</value>
+  </data>
+  <data name="MainMcpTestCanceled" xml:space="preserve">
+    <value>Testul serverului MCP a fost anulat.</value>
+  </data>
+  <data name="MainMcpTestFailed" xml:space="preserve">
+    <value>Asura nu a putut finaliza testarea serverului MCP. Încercați din nou.</value>
+  </data>
+  <data name="MainMcpTestMismatch" xml:space="preserve">
+    <value>Rezultatul testului nu a corespuns setărilor salvate ale serverului.</value>
+  </data>
+  <data name="MainMcpTestOnly" xml:space="preserve">
+    <value>Puteți testa acest server, dar agentul nu îl poate folosi.</value>
+  </data>
+  <data name="MainMcpTestPassedDetail" xml:space="preserve">
+    <value>Testat {completed}. Găsite: {discovered}; {enabled}</value>
+  </data>
+  <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
+    <value>Testat {completed}. Găsite: {discovered}; {enabled} Niciun instrument nu este activat pentru rulările agentului.</value>
+  </data>
+  <data name="MainMcpTestUnavailable" xml:space="preserve">
+    <value>Test indisponibil</value>
+  </data>
+  <data name="MainMcpTesting" xml:space="preserve">
+    <value>În curs de testare</value>
+  </data>
+  <data name="MainMcpTestingDetail" xml:space="preserve">
+    <value>Se testează conexiunea și se încarcă instrumentele…</value>
+  </data>
+  <data name="MainMcpTrustedDisabled" xml:space="preserve">
+    <value>De încredere · dezactivat pentru rulări</value>
+  </data>
+  <data name="MainMcpUntrusted" xml:space="preserve">
+    <value>Fără încredere</value>
+  </data>
+  <data name="MainMonitoredConnectionNotInCatalog" xml:space="preserve">
+    <value>Conexiunea monitorizată de acest panou nu se mai află în catalog. Reparați ecranul salvat cu o conexiune care încă există sau eliminați-o din panou pentru a monitoriza gazda locală.</value>
+  </data>
+  <data name="MainNewWorkspace" xml:space="preserve">
+    <value>Spațiu de lucru nou</value>
+  </data>
+  <data name="MainOpenDocker" xml:space="preserve">
+    <value>Deschidere Docker</value>
+  </data>
+  <data name="MainOpenFiles" xml:space="preserve">
+    <value>Deschidere Fișiere</value>
+  </data>
+  <data name="MainOpenGit" xml:space="preserve">
+    <value>Deschidere Git</value>
+  </data>
+  <data name="MainOpenKubernetes" xml:space="preserve">
+    <value>Deschidere Kubernetes</value>
+  </data>
+  <data name="MainOpenLocalWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Deschideți un spațiu de lucru cu o conexiune locală înainte de a crea o filă.</value>
+  </data>
+  <data name="MainOpenProcesses" xml:space="preserve">
+    <value>Deschidere Procese</value>
+  </data>
+  <data name="MainOpenStatistics" xml:space="preserve">
+    <value>Deschidere Statistici</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingBrowser" xml:space="preserve">
+    <value>Deschideți o filă a spațiului de lucru înainte de a adăuga un panou de browser.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDatabase" xml:space="preserve">
+    <value>Deschideți o filă a spațiului de lucru înainte de a adăuga un panou de bază de date.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDocker" xml:space="preserve">
+    <value>Deschideți o filă a spațiului de lucru înainte de a adăuga un panou Docker.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingFiles" xml:space="preserve">
+    <value>Deschideți o filă a spațiului de lucru înainte de a adăuga un panou Fișiere.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingGit" xml:space="preserve">
+    <value>Deschideți o filă a spațiului de lucru înainte de a adăuga un panou Git.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingPanel" xml:space="preserve">
+    <value>Deschideți o filă a spațiului de lucru înainte de a adăuga un panou.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingProcesses" xml:space="preserve">
+    <value>Deschideți o filă a spațiului de lucru înainte de a adăuga un panou Procese.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingStatistics" xml:space="preserve">
+    <value>Deschideți o filă a spațiului de lucru înainte de a adăuga un panou Statistici.</value>
+  </data>
+  <data name="MainOpenTabBeforeSplittingPanel" xml:space="preserve">
+    <value>Deschideți o filă a spațiului de lucru înainte de a împărți un panou.</value>
+  </data>
+  <data name="MainOpenTerminal" xml:space="preserve">
+    <value>Deschidere Terminal</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeAddingPanel" xml:space="preserve">
+    <value>Deschideți un spațiu de lucru înainte de a adăuga un panou.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeConnectionTab" xml:space="preserve">
+    <value>Deschideți un spațiu de lucru înainte de a adăuga o conexiune salvată ca filă.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Deschideți un spațiu de lucru înainte de a crea o filă.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeDatabaseTab" xml:space="preserve">
+    <value>Deschideți un spațiu de lucru înainte de a deschide o filă de bază de date.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectPanel" xml:space="preserve">
+    <value>Deschideți un spațiu de lucru înainte de a deschide un obiect într-un panou.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectTab" xml:space="preserve">
+    <value>Deschideți un spațiu de lucru înainte de a deschide un obiect într-o filă.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
+    <value>Deschideți un spațiu de lucru înainte de a adăuga un ecran salvat ca filă.</value>
+  </data>
+  <data name="MainPanelCantSwitchConnection" xml:space="preserve">
+    <value>Acest tip de panou nu permite comutarea conexiunii.</value>
+  </data>
+  <data name="MainPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Panoul s-a modificat înainte ca conexiunea sa să poată fi comutată.</value>
+  </data>
+  <data name="MainPanelClosed" xml:space="preserve">
+    <value>Acel panou nu mai este deschis.</value>
+  </data>
+  <data name="MainPanelConnectionUnavailable" xml:space="preserve">
+    <value>Acest panou face referire la o conexiune care nu este disponibilă. Reparați ecranul salvat în Setări.</value>
+  </data>
+  <data name="MainPanelFallbackTitle" xml:space="preserve">
+    <value>Panou</value>
+  </data>
+  <data name="MainPanelTypeUnavailableInBuild" xml:space="preserve">
+    <value>Panourile {panel} nu sunt disponibile în această versiune de Asura.</value>
+  </data>
+  <data name="MainRecentKindUnsupported" xml:space="preserve">
+    <value>Acel tip de sesiune recentă nu poate fi redeschis aici.</value>
+  </data>
+  <data name="MainRecentSourceUnavailable" xml:space="preserve">
+    <value>Spațiul de lucru sau ecranul din care provine acea sesiune nu mai există sau nu este disponibil pe acest computer.</value>
+  </data>
+  <data name="MainRecoveredBrowserAddressInvalid" xml:space="preserve">
+    <value>Adresa de browser recuperată nu este validă.</value>
+  </data>
+  <data name="MainRecoveredBrowserConnectionUnavailable" xml:space="preserve">
+    <value>Conexiunea de browser recuperată nu mai este disponibilă.</value>
+  </data>
+  <data name="MainRecoveredBrowserProfileUnavailable" xml:space="preserve">
+    <value>Profilul de browser recuperat nu este disponibil. {reason}</value>
+  </data>
+  <data name="MainRecoveredDockerUnavailable" xml:space="preserve">
+    <value>Conexiunea Docker recuperată nu mai este disponibilă.</value>
+  </data>
+  <data name="MainRecoveredGitUnavailable" xml:space="preserve">
+    <value>Conexiunea Git recuperată nu mai este disponibilă.</value>
+  </data>
+  <data name="MainRecoveredLayoutName" xml:space="preserve">
+    <value>Aranjament de rulare recuperat</value>
+  </data>
+  <data name="MainRecoveredMonitorUnavailable" xml:space="preserve">
+    <value>Conexiunea de monitorizare recuperată nu mai este disponibilă.</value>
+  </data>
+  <data name="MainRecoveredPanelTypeUnavailable" xml:space="preserve">
+    <value>Acest tip de panou recuperat nu este disponibil în versiunea curentă.</value>
+  </data>
+  <data name="MainRecoveredTerminalUnavailable" xml:space="preserve">
+    <value>Conexiunea de terminal recuperată nu mai este disponibilă. Reparați sau recreați conexiunea, apoi redeschideți panoul.</value>
+  </data>
+  <data name="MainRecoveryInvalidTarget" xml:space="preserve">
+    <value>Starea de recuperare conține o țintă nevalidă.</value>
+  </data>
+  <data name="MainRecoveryReopenFailed" xml:space="preserve">
+    <value>Asura nu a putut redeschide ce era deschis anterior. Deschideți din nou spațiile de lucru din bara laterală.</value>
+  </data>
+  <data name="MainRedisUnavailable" xml:space="preserve">
+    <value>Suportul pentru Redis nu este disponibil în această versiune.</value>
+  </data>
+  <data name="MainRestorePreferenceLoadFailed" xml:space="preserve">
+    <value>Asura nu a putut încărca setarea pentru restaurarea ferestrelor. Verificați-o în Setări.</value>
+  </data>
+  <data name="MainRestorePreferenceSaveFailed" xml:space="preserve">
+    <value>Asura nu a putut salva setarea pentru restaurarea ferestrelor. Încercați din nou.</value>
+  </data>
+  <data name="MainRestoreReadFailed" xml:space="preserve">
+    <value>Asura nu a putut citi ce era deschis anterior. Deschideți din nou spațiile de lucru din bara laterală.</value>
+  </data>
+  <data name="MainRestoreWindowsFailed" xml:space="preserve">
+    <value>Asura nu a putut restaura ferestrele anterioare. Deschideți din nou spațiile de lucru din bara laterală.</value>
+  </data>
+  <data name="MainRestoringWorkspace" xml:space="preserve">
+    <value>Se restaurează panourile și conexiunile spațiului de lucru…</value>
+  </data>
+  <data name="MainRouteMissing" xml:space="preserve">
+    <value>Acea rută nu mai există.</value>
+  </data>
+  <data name="MainSavedDatabaseConnectionMissing" xml:space="preserve">
+    <value>Conexiunea salvată la baza de date nu mai există.</value>
+  </data>
+  <data name="MainScreenDefaultDescription" xml:space="preserve">
+    <value>Ecran reutilizabil</value>
+  </data>
+  <data name="MainScreenMissing" xml:space="preserve">
+    <value>Acel ecran salvat nu mai există.</value>
+  </data>
+  <data name="MainScreenMissingLayout" xml:space="preserve">
+    <value>Aranjament lipsă</value>
+  </data>
+  <data name="MainSearchConnectionCategory" xml:space="preserve">
+    <value>Conexiune · {kind}</value>
+  </data>
+  <data name="MainSearchRecentCategory" xml:space="preserve">
+    <value>Sesiune recentă · {kind}</value>
+  </data>
+  <data name="MainSearchScreenCategory" xml:space="preserve">
+    <value>Ecran salvat · {layout}</value>
+  </data>
+  <data name="MainSelectRunningContainer" xml:space="preserve">
+    <value>Selectați un container care rulează înainte de a deschide un shell.</value>
+  </data>
+  <data name="MainSftpDetail" xml:space="preserve">
+    <value>Conexiune SSH {connection} · {root}</value>
+  </data>
+  <data name="MainSshTunnelMissing" xml:space="preserve">
+    <value>Acea conexiune prin tunel SSH nu mai există.</value>
+  </data>
+  <data name="MainTabMoved" xml:space="preserve">
+    <value>Fila „{tab}” a fost mutată la poziția {position, number} din {count, number}.</value>
+  </data>
+  <data name="MainTerminalAddNeedsLocal" xml:space="preserve">
+    <value>Deschideți un spațiu de lucru cu o conexiune locală înainte de a adăuga un panou de terminal.</value>
+  </data>
+  <data name="MainTerminalChangedBeforeSwitch" xml:space="preserve">
+    <value>Terminalul s-a modificat înainte ca conexiunea sa să poată fi comutată.</value>
+  </data>
+  <data name="MainTerminalPanelClosed" xml:space="preserve">
+    <value>Acel panou de terminal nu mai este deschis.</value>
+  </data>
+  <data name="MainTerminalSplitNeedsLocal" xml:space="preserve">
+    <value>Deschideți un spațiu de lucru cu o conexiune locală înainte de a împărți un panou de terminal.</value>
+  </data>
+  <data name="MainTerminalTitle" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="MainTunnelPasswordNeedsSave" xml:space="preserve">
+    <value>Parolele de tunel sunt păstrate în {store}. Salvați conexiunea pentru a folosi un tunel cu parolă.</value>
+  </data>
+  <data name="MainTurnedOffInSettings" xml:space="preserve">
+    <value>Dezactivat în Setări</value>
+  </data>
+  <data name="MainUnavailableOnPlatform" xml:space="preserve">
+    <value>Indisponibil pe această platformă</value>
+  </data>
+  <data name="MainUnknownPlatform" xml:space="preserve">
+    <value>Platformă necunoscută</value>
+  </data>
+  <data name="MainUnsupportedEndpoint" xml:space="preserve">
+    <value>Endpoint neacceptat</value>
+  </data>
+  <data name="MainUnsupportedProvider" xml:space="preserve">
+    <value>Furnizor neacceptat</value>
+  </data>
+  <data name="MainValidatedOnConnect" xml:space="preserve">
+    <value>Validat la conectare</value>
+  </data>
+  <data name="MainValidatedOnOpen" xml:space="preserve">
+    <value>Validat la deschidere</value>
+  </data>
+  <data name="MainVersion" xml:space="preserve">
+    <value>Versiunea {version}</value>
+  </data>
+  <data name="MainVersionWithBuild" xml:space="preserve">
+    <value>Versiunea {version} ({build})</value>
+  </data>
+  <data name="MainWorkspaceBusyRestoreAgain" xml:space="preserve">
+    <value>Acest spațiu de lucru se deschide deja în această fereastră sau setările sale de izolare sunt în curs de salvare. Așteptați finalizarea operațiunii, apoi restaurați din nou.</value>
+  </data>
+  <data name="MainWorkspaceBusyTryAgain" xml:space="preserve">
+    <value>Acest spațiu de lucru se deschide deja în această fereastră sau setările sale de izolare sunt în curs de salvare. Așteptați finalizarea operațiunii, apoi încercați din nou.</value>
+  </data>
+  <data name="MainWorkspaceConnectionName" xml:space="preserve">
+    <value>Spațiu de lucru</value>
+  </data>
+  <data name="MainWorkspaceEnvironmentName" xml:space="preserve">
+    <value>Mediul spațiului de lucru</value>
+  </data>
+  <data name="MainWorkspaceMissing" xml:space="preserve">
+    <value>Acel spațiu de lucru nu mai există.</value>
+  </data>
+  <data name="MainWorkspaceNoDescription" xml:space="preserve">
+    <value>Fără descriere</value>
+  </data>
+  <data name="MainWorkspacePanelLimit" xml:space="preserve">
+    <value>{count, plural, one {Un spațiu de lucru poate conține cel mult # panou.} few {Un spațiu de lucru poate conține cel mult # panouri.} other {Un spațiu de lucru poate conține cel mult # de panouri.}}</value>
+  </data>
+  <data name="MainWorkspacePositionUnavailable" xml:space="preserve">
+    <value>Poziția {position, number} a spațiului de lucru nu este disponibilă.</value>
+  </data>
+  <data name="MainWorkspaceSettingsChangedWhileOpening" xml:space="preserve">
+    <value>Setările spațiului de lucru s-au modificat în timpul deschiderii. Încercați să îl deschideți din nou.</value>
+  </data>
+  <data name="MainWorkspacesMenuName" xml:space="preserve">
+    <value>Spații de lucru</value>
+  </data>
+  <data name="MainWslDistributionDetail" xml:space="preserve">
+    <value>Distribuția {distribution}</value>
+  </data>
+  <data name="MarkdownCopyLink" xml:space="preserve">
+    <value>Copiere link</value>
+  </data>
+  <data name="MarkdownOpenLink" xml:space="preserve">
+    <value>Deschidere link</value>
+  </data>
+  <data name="McpBindingEnvironment" xml:space="preserve">
+    <value>Mediu</value>
+  </data>
+  <data name="McpBindingHttpHeader" xml:space="preserve">
+    <value>Antet HTTP</value>
+  </data>
+  <data name="McpTestButton" xml:space="preserve">
+    <value>Testați</value>
+  </data>
+  <data name="McpTestingButton" xml:space="preserve">
+    <value>Se testează…</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>Stdio local</value>
+  </data>
+  <data name="McpTransportStreamableHttp" xml:space="preserve">
+    <value>Streamable HTTP</value>
+  </data>
+  <data name="NeedsAttentionCount" xml:space="preserve">
+    <value>{count, plural, one {{name}, # necesită atenție} few {{name}, # necesită atenție} other {{name}, # necesită atenție}}</value>
+  </data>
+  <data name="OpenFolderAsFilesDescription" xml:space="preserve">
+    <value>Răsfoiți acest dosar</value>
+  </data>
+  <data name="OpenFolderAsListName" xml:space="preserve">
+    <value>Deschideți dosarul ca</value>
+  </data>
+  <data name="OpenFolderAsNamedTitle" xml:space="preserve">
+    <value>Deschideți „{name}” ca</value>
+  </data>
+  <data name="OpenFolderAsNotRepository" xml:space="preserve">
+    <value>Nu se află într-un depozit Git</value>
+  </data>
+  <data name="OpenFolderAsRepositoryAt" xml:space="preserve">
+    <value>Depozitul de la {path}</value>
+  </data>
+  <data name="OpenFolderAsTerminalDescription" xml:space="preserve">
+    <value>Un shell în acest dosar</value>
+  </data>
+  <data name="OpenFolderAsTitle" xml:space="preserve">
+    <value>Deschideți dosarul ca</value>
+  </data>
+  <data name="OpenFolderCreateWorkspace" xml:space="preserve">
+    <value>Creați un spațiu de lucru înainte de a deschide un dosar.</value>
+  </data>
+  <data name="OpenFolderMissing" xml:space="preserve">
+    <value>Nu există niciun dosar la {path}.</value>
+  </data>
+  <data name="OpenFolderNoWorkspace" xml:space="preserve">
+    <value>Deschideți un spațiu de lucru înainte de a deschide un dosar.</value>
+  </data>
+  <data name="OpenFolderNotRepository" xml:space="preserve">
+    <value>{path} nu se află într-un depozit Git.</value>
+  </data>
+  <data name="PaletteCloseName" xml:space="preserve">
+    <value>Închideți paleta de comenzi</value>
+  </data>
+  <data name="PaletteDimmedResultsHint" xml:space="preserve">
+    <value>Rezultatele estompate nu pot fi folosite momentan.</value>
+  </data>
+  <data name="PaletteKeyHint" xml:space="preserve">
+    <value>{choose} pentru a alege · {open} pentru a deschide · {close} pentru a închide</value>
+  </data>
+  <data name="PaletteListName" xml:space="preserve">
+    <value>Comenzi și ținte de lansare</value>
+  </data>
+  <data name="PaletteNoMatch" xml:space="preserve">
+    <value>Nicio comandă și nicio țintă de lansare nu corespunde căutării „{query}”.</value>
+  </data>
+  <data name="PaletteNoResults" xml:space="preserve">
+    <value>Niciun rezultat</value>
+  </data>
+  <data name="PaletteNoResultsName" xml:space="preserve">
+    <value>Căutarea din lansator nu are rezultate</value>
+  </data>
+  <data name="PaletteNoTargets" xml:space="preserve">
+    <value>Nu sunt disponibile comenzi sau ținte de lansare salvate.</value>
+  </data>
+  <data name="PaletteSearchName" xml:space="preserve">
+    <value>Căutați comenzi și ținte de lansare</value>
+  </data>
+  <data name="PaletteSearchWatermark" xml:space="preserve">
+    <value>Căutați comenzi, conexiuni, ecrane, spații de lucru și sesiuni</value>
+  </data>
+  <data name="PanelCloseName" xml:space="preserve">
+    <value>Închidere panou</value>
+  </data>
+  <data name="PanelCollapseMenuItem" xml:space="preserve">
+    <value>Restrângere panou</value>
+  </data>
+  <data name="PanelCollapseName" xml:space="preserve">
+    <value>Restrângeți acest panou</value>
+  </data>
+  <data name="PanelCollapseTooltip" xml:space="preserve">
+    <value>Restrângere panou</value>
+  </data>
+  <data name="PanelDockBackMenuItem" xml:space="preserve">
+    <value>Readucere în spațiul de lucru</value>
+  </data>
+  <data name="PanelDockBackName" xml:space="preserve">
+    <value>Readuceți acest panou în spațiul de lucru</value>
+  </data>
+  <data name="PanelDockBackTooltip" xml:space="preserve">
+    <value>Readucere în spațiul de lucru</value>
+  </data>
+  <data name="PanelDockHandleName" xml:space="preserve">
+    <value>Rearanjare panou</value>
+  </data>
+  <data name="PanelDockHandleTooltip" xml:space="preserve">
+    <value>Trageți pentru a rearanja</value>
+  </data>
+  <data name="PanelExpandMenuItem" xml:space="preserve">
+    <value>Extindere panou</value>
+  </data>
+  <data name="PanelExpandName" xml:space="preserve">
+    <value>Extindeți acest panou</value>
+  </data>
+  <data name="PanelMoreActions" xml:space="preserve">
+    <value>Mai multe acțiuni ale panoului</value>
+  </data>
+  <data name="PanelMoveChangedMeanwhile" xml:space="preserve">
+    <value>Spațiul de lucru s-a modificat înainte ca panoul să poată fi mutat. Încercați să îl trageți din nou.</value>
+  </data>
+  <data name="PanelMoveToTabFailed" xml:space="preserve">
+    <value>Panoul nu a putut fi mutat în acea filă. Încercați din nou.</value>
+  </data>
+  <data name="PanelPopOutMenuItem" xml:space="preserve">
+    <value>Mutare în fereastră proprie</value>
+  </data>
+  <data name="PanelPopOutName" xml:space="preserve">
+    <value>Mutați acest panou în propria fereastră</value>
+  </data>
+  <data name="PanelPopOutTooltip" xml:space="preserve">
+    <value>Mutare în fereastră proprie</value>
+  </data>
+  <data name="PanelResizeName" xml:space="preserve">
+    <value>Redimensionați acest panou</value>
+  </data>
+  <data name="PanelRestoreAllMenuItem" xml:space="preserve">
+    <value>Restabilire toate panourile</value>
+  </data>
+  <data name="PanelRestoreAllName" xml:space="preserve">
+    <value>Restabiliți toate panourile</value>
+  </data>
+  <data name="PanelSplitHorizontalMenuItem" xml:space="preserve">
+    <value>Împărțire stânga-dreapta</value>
+  </data>
+  <data name="PanelSplitHorizontalName" xml:space="preserve">
+    <value>Împărțiți acest panou stânga-dreapta</value>
+  </data>
+  <data name="PanelSplitHorizontalTooltip" xml:space="preserve">
+    <value>Împărțire stânga/dreapta</value>
+  </data>
+  <data name="PanelSplitVerticalMenuItem" xml:space="preserve">
+    <value>Împărțire sus-jos</value>
+  </data>
+  <data name="PanelSplitVerticalName" xml:space="preserve">
+    <value>Împărțiți acest panou sus-jos</value>
+  </data>
+  <data name="PanelSplitVerticalTooltip" xml:space="preserve">
+    <value>Împărțire sus/jos</value>
+  </data>
+  <data name="PanelTypeBrowser" xml:space="preserve">
+    <value>Browser</value>
+  </data>
+  <data name="PanelTypeBrowserDescription" xml:space="preserve">
+    <value>Pagini web într-un panou lângă zona de lucru</value>
+  </data>
+  <data name="PanelTypeDatabase" xml:space="preserve">
+    <value>Bază de date</value>
+  </data>
+  <data name="PanelTypeDatabaseDescription" xml:space="preserve">
+    <value>Interogați SQLite, PostgreSQL sau MySQL</value>
+  </data>
+  <data name="PanelTypeDockerDescription" xml:space="preserve">
+    <value>Containere, imagini, volume și rețele</value>
+  </data>
+  <data name="PanelTypeFiles" xml:space="preserve">
+    <value>Fișiere</value>
+  </data>
+  <data name="PanelTypeFilesDescription" xml:space="preserve">
+    <value>Răsfoiți fișiere aici sau pe o conexiune salvată</value>
+  </data>
+  <data name="PanelTypeGitDescription" xml:space="preserve">
+    <value>Faceți stage, commit și răsfoiți istoricul</value>
+  </data>
+  <data name="PanelTypeKubernetesDescription" xml:space="preserve">
+    <value>Resurse de cluster, manifeste și jurnale de poduri</value>
+  </data>
+  <data name="PanelTypeProcesses" xml:space="preserve">
+    <value>Procese</value>
+  </data>
+  <data name="PanelTypeProcessesDescription" xml:space="preserve">
+    <value>Urmăriți procesele care rulează pe acest computer</value>
+  </data>
+  <data name="PanelTypeStatistics" xml:space="preserve">
+    <value>Statistici</value>
+  </data>
+  <data name="PanelTypeStatisticsDescription" xml:space="preserve">
+    <value>Utilizare live pentru CPU, memorie, disc și rețea</value>
+  </data>
+  <data name="PanelTypeTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="PanelTypeTerminalDescription" xml:space="preserve">
+    <value>Shell-ul dvs. implicit pe acest computer</value>
+  </data>
+  <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
+    <value>Acest panou are o notificare necitită</value>
+  </data>
+  <data name="PathFieldChooseFileName" xml:space="preserve">
+    <value>Alegeți un fișier</value>
+  </data>
+  <data name="PathFieldChooseFolderName" xml:space="preserve">
+    <value>Alegeți un dosar</value>
+  </data>
+  <data name="PathFieldChooseNamed" xml:space="preserve">
+    <value>Alegeți {name}</value>
+  </data>
+  <data name="PathFieldFilePickerTitle" xml:space="preserve">
+    <value>Alegere fișier</value>
+  </data>
+  <data name="PathFieldFolderPickerTitle" xml:space="preserve">
+    <value>Alegere dosar</value>
+  </data>
+  <data name="PlaceholderPanelCloseName" xml:space="preserve">
+    <value>Închidere panou nou</value>
+  </data>
+  <data name="PlaceholderPanelName" xml:space="preserve">
+    <value>Panou nou</value>
+  </data>
+  <data name="PortRequirement" xml:space="preserve">
+    <value>Portul trebuie să fie un număr de la 1 la 65535.</value>
+  </data>
+  <data name="RecentSessionGone" xml:space="preserve">
+    <value>Acea sesiune recentă nu mai este disponibilă.</value>
+  </data>
+  <data name="RecoveryAlreadyRemoved" xml:space="preserve">
+    <value>{subject, select, run {Recuperarea salvată fusese deja eliminată.} other {Datele de recuperare salvate fuseseră deja eliminate.}}</value>
+  </data>
+  <data name="RecoveryClearAllButton" xml:space="preserve">
+    <value>Șterge tot…</value>
+  </data>
+  <data name="RecoveryClearAllName" xml:space="preserve">
+    <value>Șterge toate datele anterioare de recuperare după blocare</value>
+  </data>
+  <data name="RecoveryClearFailed" xml:space="preserve">
+    <value>Asura nu a putut șterge {subject, select, run {recuperarea salvată} other {datele de recuperare salvate}}. Încearcă din nou.</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton" xml:space="preserve">
+    <value>Șterge…</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton2" xml:space="preserve">
+    <value>Șterge instantaneul</value>
+  </data>
+  <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
+    <value>{count, plural, one {# instantaneu dintr-o rulare anterioară va fi șters definitiv.} few {# instantanee dintr-o rulare anterioară vor fi șterse definitiv.} other {# de instantanee dintr-o rulare anterioară vor fi șterse definitiv.}}</value>
+  </data>
+  <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
+    <value>Ștergi acest instantaneu de recuperare?</value>
+  </data>
+  <data name="RecoveryClearedReloadFailed" xml:space="preserve">
+    <value>{status} Asura nu a putut încărca detaliile despre datele de recuperare rămase. Reîmprospătează pentru a încerca din nou.</value>
+  </data>
+  <data name="RecoveryClearedReloading" xml:space="preserve">
+    <value>{status} Se încarcă metadatele de recuperare rămase…</value>
+  </data>
+  <data name="RecoveryClearing" xml:space="preserve">
+    <value>Se {subject, select, run {șterge recuperarea salvată} other {șterg datele de recuperare salvate}}…</value>
+  </data>
+  <data name="RecoveryDescription" xml:space="preserve">
+    <value>Examinează instantaneele de recuperare din rulările anterioare.</value>
+  </data>
+  <data name="RecoveryEmptyBody" xml:space="preserve">
+    <value>Instantaneul propriu al acestei rulări este protejat, așa că nu este afișat în listă.</value>
+  </data>
+  <data name="RecoveryEmptyHeading" xml:space="preserve">
+    <value>Niciun instantaneu din rulările anterioare</value>
+  </data>
+  <data name="RecoveryFootnote" xml:space="preserve">
+    <value>Asura le păstrează pentru a-ți redeschide activitatea după o blocare. Instantaneul propriu al acestei rulări nu este afișat în listă.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Date de recuperare după blocare</value>
+  </data>
+  <data name="RecoveryInventory" xml:space="preserve">
+    <value>{snapshots, plural, one {# instantaneu} few {# instantanee} other {# de instantanee}} din {runs, plural, one {# rulare anterioară} few {# rulări anterioare} other {# de rulări anterioare}}.</value>
+  </data>
+  <data name="RecoveryInventoryPartial" xml:space="preserve">
+    <value>Se afișează {snapshots, plural, one {# instantaneu} few {# instantanee} other {# de instantanee}} din {runs, plural, one {# rulare anterioară (cea mai recentă)} few {cele mai recente # rulări anterioare} other {cele mai recente # de rulări anterioare}}. Sunt stocate și rulări de recuperare mai vechi.</value>
+  </data>
+  <data name="RecoveryLoadFailed" xml:space="preserve">
+    <value>Asura nu a putut încărca detaliile despre datele de recuperare după blocare. Încearcă din nou.</value>
+  </data>
+  <data name="RecoveryLoadFailedBody" xml:space="preserve">
+    <value>Nimic nu a fost eliminat. Dă clic pe Reîmprospătează pentru a încerca din nou.</value>
+  </data>
+  <data name="RecoveryLoadFailedHeading" xml:space="preserve">
+    <value>Nu s-au putut încărca instantaneele de recuperare</value>
+  </data>
+  <data name="RecoveryLoadingBody" xml:space="preserve">
+    <value>Instantaneul propriu al acestei rulări rămâne protejat cât timp se încarcă cele anterioare.</value>
+  </data>
+  <data name="RecoveryLoadingHeading" xml:space="preserve">
+    <value>Se încarcă instantaneele de recuperare…</value>
+  </data>
+  <data name="RecoveryLoadingMetadata" xml:space="preserve">
+    <value>Se încarcă metadatele de recuperare salvate…</value>
+  </data>
+  <data name="RecoveryMetadataUnavailable" xml:space="preserve">
+    <value>Metadatele de recuperare după blocare nu sunt disponibile. Nu au fost modificate date de recuperare.</value>
+  </data>
+  <data name="RecoveryNoData" xml:space="preserve">
+    <value>Nu există date de recuperare după blocare salvate din rulările anterioare.</value>
+  </data>
+  <data name="RecoveryOperationCanceled" xml:space="preserve">
+    <value>Operațiunea asupra datelor de recuperare a fost anulată.</value>
+  </data>
+  <data name="RecoveryRefreshName" xml:space="preserve">
+    <value>Reîmprospătează datele de recuperare după blocare</value>
+  </data>
+  <data name="RecoveryRunClearName" xml:space="preserve">
+    <value>Șterge recuperarea salvată {number}</value>
+  </data>
+  <data name="RecoveryRunLastSaved" xml:space="preserve">
+    <value>Ultima salvare: {date}</value>
+  </data>
+  <data name="RecoveryRunTitle" xml:space="preserve">
+    <value>Recuperare salvată {number}</value>
+  </data>
+  <data name="RecoveryStatusName" xml:space="preserve">
+    <value>Stare date de recuperare după blocare: {status}</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Direct</value>
+  </data>
+  <data name="RouteKindMissing" xml:space="preserve">
+    <value>Lipsă</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteMissingDetail" xml:space="preserve">
+    <value>Elimină această rută indisponibilă înainte de salvare.</value>
+  </data>
+  <data name="RouteMissingName" xml:space="preserve">
+    <value>Rută lipsă ({id})</value>
+  </data>
+  <data name="RouteOpenVpnSummary" xml:space="preserve">
+    <value>Profil OpenVPN din {store}</value>
+  </data>
+  <data name="RouteRemoveMissingFirst" xml:space="preserve">
+    <value>Elimină rutele lipsă, apoi alege o rută disponibilă înainte de salvare.</value>
+  </data>
+  <data name="RouteSummaryDirect" xml:space="preserve">
+    <value>Traficul se conectează direct.</value>
+  </data>
+  <data name="RouteSummaryUses" xml:space="preserve">
+    <value>Traficul folosește {name}.</value>
+  </data>
+  <data name="RouteTailscaleSummary" xml:space="preserve">
+    <value>Nod de ieșire {node}</value>
+  </data>
+  <data name="RouteWireGuardSummary" xml:space="preserve">
+    <value>Configurație WireGuard din {store}</value>
+  </data>
+  <data name="RunningInQuickTerminal" xml:space="preserve">
+    <value> în Terminalul rapid</value>
+  </data>
+  <data name="RunningInWindows" xml:space="preserve">
+    <value>{count, plural, one { în # fereastră} few { în # ferestre} other { în # de ferestre}}</value>
+  </data>
+  <data name="RunningInWindowsAndQuickTerminal" xml:space="preserve">
+    <value>{count, plural, one { în # fereastră și în Terminalul rapid} few { în # ferestre și în Terminalul rapid} other { în # de ferestre și în Terminalul rapid}}</value>
+  </data>
+  <data name="SaveChangesInvalidDetail" xml:space="preserve">
+    <value>Aceste modificări nu pot fi salvate încă: {problems}</value>
+  </data>
+  <data name="SaveChangesLostDetail" xml:space="preserve">
+    <value>Modificările tale se vor pierde dacă nu le salvezi.</value>
+  </data>
+  <data name="SaveFailureNoPermission" xml:space="preserve">
+    <value>Asura nu are permisiunea de a salva acolo. Alege alt dosar.</value>
+  </data>
+  <data name="SaveFailureUnsupportedLocation" xml:space="preserve">
+    <value>Asura nu poate salva în acea locație. Alege un dosar de pe acest computer.</value>
+  </data>
+  <data name="SaveFailureWriteFailed" xml:space="preserve">
+    <value>Nu s-a putut scrie fișierul. Verifică dacă există spațiu liber pe disc, apoi încearcă din nou.</value>
+  </data>
+  <data name="SearchFieldClearName" xml:space="preserve">
+    <value>Șterge căutarea</value>
+  </data>
+  <data name="SessionCloseFailed" xml:space="preserve">
+    <value>Nu s-a putut închide o sesiune, așa că a rămas deschisă. Încearcă să o închizi din nou.</value>
+  </data>
+  <data name="SessionCloseNeedsConfirmation" xml:space="preserve">
+    <value>O sesiune are încă procese în execuție, așa că nu a fost închisă. Închide-o din nou pentru a confirma.</value>
+  </data>
+  <data name="SessionsStillRunning" xml:space="preserve">
+    <value>{count, plural, one {# sesiune{place} încă rulează.} few {# sesiuni{place} încă rulează.} other {# de sesiuni{place} încă rulează.}}</value>
+  </data>
+  <data name="ShortcutsDiscardOnClose" xml:space="preserve">
+    <value>Comenzile rapide, prefixul și rezolvările de conflicte nesalvate se vor pierde când {closing, select, quit {Asura se închide} other {această fereastră se închide}}.</value>
+  </data>
+  <data name="ShortcutsDiscardTitle" xml:space="preserve">
+    <value>Renunți la modificările comenzilor rapide de la tastatură?</value>
+  </data>
+  <data name="SingleInstanceActivationCanceled" xml:space="preserve">
+    <value>Activarea aplicației a fost anulată.</value>
+  </data>
+  <data name="SingleInstanceActivationUnavailable" xml:space="preserve">
+    <value>Un alt proces Asura ține încă profilul tău deschis și nu răspunde. Închide-l din Monitor de activitate, apoi încearcă din nou.</value>
+  </data>
+  <data name="SingleInstanceProfileUnavailable" xml:space="preserve">
+    <value>Asura nu a putut deschide dosarul care conține profilul tău. Verifică dacă discul acestuia este disponibil, apoi încearcă din nou.</value>
+  </data>
+  <data name="SliderRangeHelp" xml:space="preserve">
+    <value>De la {start} la {end}</value>
+  </data>
+  <data name="StartupAuditTrailUnavailable" xml:space="preserve">
+    <value>Jurnalul de audit local al agentului este indisponibil sau invalid.</value>
+  </data>
+  <data name="StartupCatalogUnavailable" xml:space="preserve">
+    <value>Conexiunile și spațiile de lucru salvate sunt indisponibile ({code}).</value>
+  </data>
+  <data name="StartupChooseRecoveryTitle" xml:space="preserve">
+    <value>Alege un spațiu de lucru de recuperat</value>
+  </data>
+  <data name="StartupLocalDataUnavailable" xml:space="preserve">
+    <value>Datele locale ale aplicației sunt indisponibile ({code}).</value>
+  </data>
+  <data name="StartupLocalVaultUnreadable" xml:space="preserve">
+    <value>Asura nu a putut citi acest seif local. Verifică fișierele profilului sau restaurează-le dintr-un backup, apoi redeschide Asura.</value>
+  </data>
+  <data name="StartupOpenFolderFailed" xml:space="preserve">
+    <value>Nu s-a putut porni Asura pentru a deschide dosarul.</value>
+  </data>
+  <data name="StartupOpenRecoveryAutomationName" xml:space="preserve">
+    <value>Deschide un spațiu de lucru de recuperare separat</value>
+  </data>
+  <data name="StartupOpenRecoveryButton" xml:space="preserve">
+    <value>Deschide spațiul de lucru de recuperare</value>
+  </data>
+  <data name="StartupProfileFailedTitle" xml:space="preserve">
+    <value>Asura nu a putut deschide acest profil</value>
+  </data>
+  <data name="StartupProfileKeptDetail" xml:space="preserve">
+    <value>Profilul tău salvat este păstrat. Poți încerca din nou sau poți folosi un spațiu de lucru de recuperare separat. Activitatea efectuată acolo este salvată separat.</value>
+  </data>
+  <data name="StartupQuitAutomationName" xml:space="preserve">
+    <value>Ieși din Asura</value>
+  </data>
+  <data name="StartupRecoverTitle" xml:space="preserve">
+    <value>Asura necesită recuperare</value>
+  </data>
+  <data name="StartupRecoveryLaunchFailed" xml:space="preserve">
+    <value>Asura nu a putut porni o altă fereastră. Verifică spațiul disponibil pe disc și accesul la aplicație, apoi încearcă din nou.</value>
+  </data>
+  <data name="StartupRecoveryWindowQualifier" xml:space="preserve">
+    <value>Spațiu de lucru de recuperare</value>
+  </data>
+  <data name="StartupSavedDataFailed" xml:space="preserve">
+    <value>Nu s-au putut deschide datele salvate. Profilul tău este păstrat. Încearcă din nou sau folosește un spațiu de lucru de recuperare separat.</value>
+  </data>
+  <data name="StartupSelectedWorkspaceFailedDetail" xml:space="preserve">
+    <value>Nu s-a putut deschide spațiul de lucru selectat. Datele tale salvate sunt păstrate.</value>
+  </data>
+  <data name="StartupTryAgainAutomationName" xml:space="preserve">
+    <value>Încearcă din nou să deschizi profilul salvat</value>
+  </data>
+  <data name="StartupWorkspaceFailed" xml:space="preserve">
+    <value>Nu s-a putut deschide spațiul de lucru. Încearcă din nou sau folosește un spațiu de lucru de recuperare separat.</value>
+  </data>
+  <data name="StartupWorkspaceHasSavedData" xml:space="preserve">
+    <value>Acest spațiu de lucru are deja date salvate. Restaurează depozitul original de secrete sau antetul seifului local, apoi redeschide Asura.</value>
+  </data>
+  <data name="StartupWorkspaceStoppedDetail" xml:space="preserve">
+    <value>Spațiul de lucru s-a oprit neașteptat. Profilul tău salvat este păstrat.</value>
+  </data>
+  <data name="StateConflict" xml:space="preserve">
+    <value>Conflict</value>
+  </data>
+  <data name="StateDestructive" xml:space="preserve">
+    <value>Acțiune distructivă</value>
+  </data>
+  <data name="StateEmpty" xml:space="preserve">
+    <value>Gol</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Eșuat</value>
+  </data>
+  <data name="StateNoResults" xml:space="preserve">
+    <value>Niciun rezultat</value>
+  </data>
+  <data name="StateOffline" xml:space="preserve">
+    <value>Offline</value>
+  </data>
+  <data name="StatePartial" xml:space="preserve">
+    <value>Finalizat parțial</value>
+  </data>
+  <data name="StatePermissionRequired" xml:space="preserve">
+    <value>Permisiune necesară</value>
+  </data>
+  <data name="StateRetry" xml:space="preserve">
+    <value>Reîncercare disponibilă</value>
+  </data>
+  <data name="StateStale" xml:space="preserve">
+    <value>Învechit</value>
+  </data>
+  <data name="StateUnsupported" xml:space="preserve">
+    <value>Neacceptat</value>
+  </data>
+  <data name="SwatchPickerOtherColorGenericName" xml:space="preserve">
+    <value>Orice altă culoare</value>
+  </data>
+  <data name="SwatchPickerOtherColorTooltip" xml:space="preserve">
+    <value>Orice altă culoare</value>
+  </data>
+  <data name="SwatchPickerOtherWorkspaceColorName" xml:space="preserve">
+    <value>Orice altă culoare pentru spațiul de lucru</value>
+  </data>
+  <data name="SwatchPickerSampleColorGenericName" xml:space="preserve">
+    <value>Prelevă culoarea de pe ecran</value>
+  </data>
+  <data name="SwatchPickerSampleColorTooltip" xml:space="preserve">
+    <value>Prelevă o culoare de pe ecran</value>
+  </data>
+  <data name="SwatchPickerSampleWorkspaceColorName" xml:space="preserve">
+    <value>Prelevă culoarea spațiului de lucru de pe ecran</value>
+  </data>
+  <data name="TabButtonHelp" xml:space="preserve">
+    <value>Trage pentru a reordona sau dă clic cu butonul din mijloc pentru a închide. Deschide meniul contextual pentru a redenumi, a schimba pictograma, a muta sau a închide fila.</value>
+  </data>
+  <data name="TabCloseButtonHelp" xml:space="preserve">
+    <value>Închide această filă. O filă cu sesiuni active cere confirmare mai întâi.</value>
+  </data>
+  <data name="TabCloseName" xml:space="preserve">
+    <value>Închide {title}</value>
+  </data>
+  <data name="TabDragGhostAction" xml:space="preserve">
+    <value>Mută fila</value>
+  </data>
+  <data name="TabIconNeedsTabBar" xml:space="preserve">
+    <value>Afișează bara de file pentru a schimba pictograma unei file.</value>
+  </data>
+  <data name="TabIconTooltip" xml:space="preserve">
+    <value>Dă dublu clic pentru a schimba pictograma</value>
+  </data>
+  <data name="TabMenuChangeIcon" xml:space="preserve">
+    <value>Schimbă pictograma…</value>
+  </data>
+  <data name="TabMenuClose" xml:space="preserve">
+    <value>Închide fila</value>
+  </data>
+  <data name="TabMenuCloseOthers" xml:space="preserve">
+    <value>Închide celelalte file</value>
+  </data>
+  <data name="TabMenuLastTabHint" xml:space="preserve">
+    <value>Un spațiu de lucru își păstrează ultima filă</value>
+  </data>
+  <data name="TabMenuLastTabTooltip" xml:space="preserve">
+    <value>Un spațiu de lucru își păstrează ultima filă</value>
+  </data>
+  <data name="TabMenuMoveToNewWindow" xml:space="preserve">
+    <value>Mută într-o fereastră nouă</value>
+  </data>
+  <data name="TabMenuMoveToWorkspace" xml:space="preserve">
+    <value>Mută în spațiul de lucru</value>
+  </data>
+  <data name="TabMenuNoOtherWorkspaces" xml:space="preserve">
+    <value>Niciun alt spațiu de lucru deschis</value>
+  </data>
+  <data name="TabMenuRename" xml:space="preserve">
+    <value>Redenumește fila…</value>
+  </data>
+  <data name="TabMoveFailed" xml:space="preserve">
+    <value>Nu s-a putut muta fila acolo. Încearcă din nou.</value>
+  </data>
+  <data name="TabMoveToNewWindowFailed" xml:space="preserve">
+    <value>Asura nu a putut muta fila într-o fereastră nouă. Încearcă din nou.</value>
+  </data>
+  <data name="TabNameEditorName" xml:space="preserve">
+    <value>Numele filei</value>
+  </data>
+  <data name="TabStripOpenTabsName" xml:space="preserve">
+    <value>File deschise</value>
+  </data>
+  <data name="TabStripShowAllTabs" xml:space="preserve">
+    <value>Afișează toate filele</value>
+  </data>
+  <data name="TabStripTabsName" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="TerminalTranslucencyEnabled" xml:space="preserve">
+    <value>Permite ca materialul ferestrei să se întrevadă prin terminale, la opacitatea fundalului.</value>
+  </data>
+  <data name="TerminalTranslucencyHighContrast" xml:space="preserve">
+    <value>Indisponibil cât timp opțiunea Creștere contrast este activată.</value>
+  </data>
+  <data name="TerminalTranslucencyNotRequested" xml:space="preserve">
+    <value>Indisponibil cât timp transluciditatea ferestrei este dezactivată.</value>
+  </data>
+  <data name="TerminalTranslucencyReducedTransparency" xml:space="preserve">
+    <value>Indisponibil cât timp opțiunea Reducere transparență este activată.</value>
+  </data>
+  <data name="TerminalTranslucencyUnsupported" xml:space="preserve">
+    <value>Indisponibil deoarece acest sistem nu acceptă transluciditatea ferestrei.</value>
+  </data>
+  <data name="WorkspaceCardAgentActive" xml:space="preserve">
+    <value>Agent AI activ în acest spațiu de lucru</value>
+  </data>
+  <data name="WorkspaceCardIsolationEnabled" xml:space="preserve">
+    <value>Izolarea spațiului de lucru activată</value>
+  </data>
+  <data name="WorkspaceCardOpenName" xml:space="preserve">
+    <value>Deschide acest spațiu de lucru</value>
+  </data>
+  <data name="WorkspaceCardSaveLayout" xml:space="preserve">
+    <value>Salvează aspectul spațiului de lucru</value>
+  </data>
+  <data name="WorkspaceCardTerminateName" xml:space="preserve">
+    <value>Termină acest spațiu de lucru</value>
+  </data>
+  <data name="WorkspaceCardTerminateTooltip" xml:space="preserve">
+    <value>Termină acest spațiu de lucru și tot ce rulează în el</value>
+  </data>
+  <data name="WorkspaceDiscardChangesMessage" xml:space="preserve">
+    <value>Ordinea spațiilor de lucru, filele, panourile și setările de pornire nesalvate se vor pierde.</value>
+  </data>
+  <data name="WorkspaceDiscardChangesTitle" xml:space="preserve">
+    <value>Renunți la modificările spațiului de lucru?</value>
+  </data>
+  <data name="WorkspaceDiscardInvalidChanges" xml:space="preserve">
+    <value>Aceste modificări nu pot fi salvate încă și se vor pierde dacă schimbi spațiul de lucru.
+
+{problems}</value>
+  </data>
+  <data name="WorkspaceDiscardOnClose" xml:space="preserve">
+    <value>Ordinea spațiilor de lucru, filele, panourile și setările de pornire nesalvate se vor pierde când {closing, select, quit {Asura se închide} other {această fereastră se închide}}.</value>
+  </data>
+  <data name="WorkspaceIsolationChangeCanceled" xml:space="preserve">
+    <value>Modificarea izolării spațiului de lucru a fost anulată.</value>
+  </data>
+  <data name="WorkspaceSaveBeforeRecreate" xml:space="preserve">
+    <value>Salvează modificările spațiului de lucru înainte de a-i recrea mediul.</value>
+  </data>
+  <data name="WorkspaceStartCancelName" xml:space="preserve">
+    <value>Anulează pornirea spațiului de lucru</value>
+  </data>
+</root>

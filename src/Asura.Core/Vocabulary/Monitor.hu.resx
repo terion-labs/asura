@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CapturedAt" xml:space="preserve">
+    <value>Rögzítve: {time}</value>
+  </data>
+  <data name="ChartLastTwoMinutes" xml:space="preserve">
+    <value>Elmúlt 2 perc</value>
+  </data>
+  <data name="ChartNow" xml:space="preserve">
+    <value>Most</value>
+  </data>
+  <data name="CloseProcessesPanel" xml:space="preserve">
+    <value>Folyamatok panel bezárása</value>
+  </data>
+  <data name="CloseStatisticsPanel" xml:space="preserve">
+    <value>Statisztika panel bezárása</value>
+  </data>
+  <data name="CollectingStatistics" xml:space="preserve">
+    <value>Erőforrás-statisztikák gyűjtése…</value>
+  </data>
+  <data name="CopyProcessId" xml:space="preserve">
+    <value>Folyamatazonosító másolása</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>CPU-használat előzményei az elmúlt két percben</value>
+  </data>
+  <data name="CpuUsageDescription" xml:space="preserve">
+    <value>Logikai processzorokra normalizálva</value>
+  </data>
+  <data name="CpuUsageHeading" xml:space="preserve">
+    <value>CPU-használat</value>
+  </data>
+  <data name="HostUptimeLabel" xml:space="preserve">
+    <value>Gazdagép üzemideje</value>
+  </data>
+  <data name="LiveStatus" xml:space="preserve">
+    <value>Élő · {connection}</value>
+  </data>
+  <data name="LogicalProcessorCount" xml:space="preserve">
+    <value>{count} logikai processzor</value>
+  </data>
+  <data name="MonitorErrorAccessDenied" xml:space="preserve">
+    <value>Az operációs rendszer megtagadta a monitorozási hozzáférést.</value>
+  </data>
+  <data name="MonitorErrorCancelled" xml:space="preserve">
+    <value>A monitorozást megszakították.</value>
+  </data>
+  <data name="MonitorErrorCaptureFailed" xml:space="preserve">
+    <value>Nem sikerült rögzíteni a rendszerpillanatképet.</value>
+  </data>
+  <data name="MonitorErrorInvalidQuery" xml:space="preserve">
+    <value>A monitorozási lekérdezés érvénytelen.</value>
+  </data>
+  <data name="MonitorErrorSessionClosed" xml:space="preserve">
+    <value>A monitorozási munkamenet le van zárva.</value>
+  </data>
+  <data name="MonitorErrorUnavailable" xml:space="preserve">
+    <value>A rendszermonitorozás nem érhető el.</value>
+  </data>
+  <data name="MonitoringStopped" xml:space="preserve">
+    <value>Monitorozás leállítva</value>
+  </data>
+  <data name="NetworkAcrossInterfaces" xml:space="preserve">
+    <value>Nem loopback interfészeken</value>
+  </data>
+  <data name="NetworkReceiveHeading" xml:space="preserve">
+    <value>Hálózati fogadás</value>
+  </data>
+  <data name="NetworkReceiveHistoryName" xml:space="preserve">
+    <value>Hálózati fogadás előzményei az elmúlt két percben</value>
+  </data>
+  <data name="NetworkSendHeading" xml:space="preserve">
+    <value>Hálózati küldés</value>
+  </data>
+  <data name="NetworkSendHistoryName" xml:space="preserve">
+    <value>Hálózati küldés előzményei az elmúlt két percben</value>
+  </data>
+  <data name="NoProcesses" xml:space="preserve">
+    <value>Nincsenek folyamatok</value>
+  </data>
+  <data name="NoProcessesMatch" xml:space="preserve">
+    <value>Nincs egyező folyamat</value>
+  </data>
+  <data name="NoProcessesMatchBody" xml:space="preserve">
+    <value>Ellenőrizze a helyesírást, vagy keressen másik névre vagy folyamatazonosítóra.</value>
+  </data>
+  <data name="NoReadableProcesses" xml:space="preserve">
+    <value>A gazdagép nem jelentett olyan folyamatot, amelyet az Asura olvasni tudna.</value>
+  </data>
+  <data name="NoSampleCaptured" xml:space="preserve">
+    <value>Nincs rögzített minta</value>
+  </data>
+  <data name="PidColumn" xml:space="preserve">
+    <value>PID</value>
+  </data>
+  <data name="ProcessAccessibleSummary" xml:space="preserve">
+    <value>PID {pid}, {name}, CPU {cpu}, memória {memory}, indítva: {started}.</value>
+  </data>
+  <data name="ProcessColumnSortedAscending" xml:space="preserve">
+    <value>{column}, növekvő sorrendben</value>
+  </data>
+  <data name="ProcessColumnSortedDescending" xml:space="preserve">
+    <value>{column}, csökkenő sorrendben</value>
+  </data>
+  <data name="ProcessCount" xml:space="preserve">
+    <value>{count, plural, one {# folyamat} other {# folyamat}}</value>
+  </data>
+  <data name="ProcessDetailsUnavailable" xml:space="preserve">
+    <value>A folyamat részletei nem érhetők el</value>
+  </data>
+  <data name="ProcessFilterName" xml:space="preserve">
+    <value>Folyamatok szűrése</value>
+  </data>
+  <data name="ProcessFilterWatermark" xml:space="preserve">
+    <value>Szűrés név vagy PID alapján</value>
+  </data>
+  <data name="ProcessListName" xml:space="preserve">
+    <value>Folyamatlista</value>
+  </data>
+  <data name="ProcessMemoryDescription" xml:space="preserve">
+    <value>Az Asura által olvasható folyamatok által használt memória</value>
+  </data>
+  <data name="ProcessMemoryHeading" xml:space="preserve">
+    <value>Folyamatmemória</value>
+  </data>
+  <data name="ProcessMemoryHistoryName" xml:space="preserve">
+    <value>Folyamatmemória előzményei az elmúlt két percben</value>
+  </data>
+  <data name="ProcessRefreshFailed" xml:space="preserve">
+    <value>A folyamatok frissítése sikertelen</value>
+  </data>
+  <data name="ProcessRefreshStatusName" xml:space="preserve">
+    <value>Folyamatfrissítés állapota</value>
+  </data>
+  <data name="ProcessesLoadFailed" xml:space="preserve">
+    <value>Az Asura nem tudta betölteni a folyamatokat a következőn: „{connection}”. Ellenőrizze a kapcsolatot, majd próbálja újra.</value>
+  </data>
+  <data name="ProcessesLoadingName" xml:space="preserve">
+    <value>Folyamatok betöltése</value>
+  </data>
+  <data name="ProcessesPanelName" xml:space="preserve">
+    <value>Folyamatok panel</value>
+  </data>
+  <data name="ProcessesPrivacyNote" xml:space="preserve">
+    <value>A parancssorok, felhasználók, környezetek és nyitott fájlok nem jelennek meg.</value>
+  </data>
+  <data name="ProcessesStartFailed" xml:space="preserve">
+    <value>Az Asura nem tudta elindítani a Folyamatok panelt a következőhöz: „{connection}”. Ellenőrizze a kapcsolatot, majd próbálja újra.</value>
+  </data>
+  <data name="ProcessesStateName" xml:space="preserve">
+    <value>Folyamatok állapota</value>
+  </data>
+  <data name="ProcessesStopped" xml:space="preserve">
+    <value>Folyamatok leállítva</value>
+  </data>
+  <data name="ProcessesStoppedBody" xml:space="preserve">
+    <value>Ez a panel az első minta előtt leállt. Nyisson egy új Folyamatok panelt az újrakezdéshez.</value>
+  </data>
+  <data name="ProcessesUnavailableName" xml:space="preserve">
+    <value>A folyamatok nem érhetők el</value>
+  </data>
+  <data name="ProcessesUnavailableTitle" xml:space="preserve">
+    <value>A folyamatok nem érhetők el</value>
+  </data>
+  <data name="RefreshProcesses" xml:space="preserve">
+    <value>Folyamatok frissítése</value>
+  </data>
+  <data name="RefreshStatistics" xml:space="preserve">
+    <value>Statisztikák frissítése</value>
+  </data>
+  <data name="ResourceDetailsForAll" xml:space="preserve">
+    <value>Minden folyamathoz elérhetők az erőforrás-részletek</value>
+  </data>
+  <data name="ResourceDetailsForSome" xml:space="preserve">
+    <value>Erőforrás-részletek elérhetők: {observed, number} / {total, number}</value>
+  </data>
+  <data name="RetryProcessListName" xml:space="preserve">
+    <value>Folyamatlista újrapróbálása</value>
+  </data>
+  <data name="RetryStatisticsName" xml:space="preserve">
+    <value>Statisztikák újrapróbálása</value>
+  </data>
+  <data name="RunningProcessesLabel" xml:space="preserve">
+    <value>Futó folyamatok</value>
+  </data>
+  <data name="SpokenUnavailable" xml:space="preserve">
+    <value>nem elérhető</value>
+  </data>
+  <data name="StaleStatus" xml:space="preserve">
+    <value>Elavult · újrapróbálás elérhető</value>
+  </data>
+  <data name="StartedColumn" xml:space="preserve">
+    <value>Indítva</value>
+  </data>
+  <data name="StartingProcesses" xml:space="preserve">
+    <value>Folyamatok indítása · {connection}…</value>
+  </data>
+  <data name="StartingStatistics" xml:space="preserve">
+    <value>Statisztikák indítása · {connection}…</value>
+  </data>
+  <data name="StatisticsLoadingName" xml:space="preserve">
+    <value>Statisztikák betöltése</value>
+  </data>
+  <data name="StatisticsPanelName" xml:space="preserve">
+    <value>Statisztika panel</value>
+  </data>
+  <data name="StatisticsReadFailed" xml:space="preserve">
+    <value>Az Asura nem tudta beolvasni a statisztikákat a következőből: „{connection}”. Ellenőrizze a kapcsolatot, majd próbálja újra.</value>
+  </data>
+  <data name="StatisticsRefreshFailed" xml:space="preserve">
+    <value>A statisztikák frissítése sikertelen</value>
+  </data>
+  <data name="StatisticsRefreshStatusName" xml:space="preserve">
+    <value>Statisztikafrissítés állapota</value>
+  </data>
+  <data name="StatisticsStartFailed" xml:space="preserve">
+    <value>Az Asura nem tudta elindítani a Statisztika panelt a következőhöz: „{connection}”. Ellenőrizze a kapcsolatot, majd próbálja újra.</value>
+  </data>
+  <data name="StatisticsStateName" xml:space="preserve">
+    <value>Statisztikák állapota</value>
+  </data>
+  <data name="StatisticsStopped" xml:space="preserve">
+    <value>Statisztikák leállítva</value>
+  </data>
+  <data name="StatisticsStoppedBody" xml:space="preserve">
+    <value>Ez a panel az első minta előtt leállt. Nyisson egy új Statisztika panelt az újrakezdéshez.</value>
+  </data>
+  <data name="StatisticsUnavailableName" xml:space="preserve">
+    <value>A statisztikák nem érhetők el</value>
+  </data>
+  <data name="StatisticsUnavailableTitle" xml:space="preserve">
+    <value>A statisztikák nem érhetők el</value>
+  </data>
+  <data name="WaitingForFirstSample" xml:space="preserve">
+    <value>Várakozás az első mintára…</value>
+  </data>
+</root>

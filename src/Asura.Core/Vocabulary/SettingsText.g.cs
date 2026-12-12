@@ -70,7 +70,7 @@ public static partial class SettingsText
     /// <summary>Asura is up to date.</summary>
     public static string AboutUpToDate => Catalog.Get(nameof(AboutUpToDate));
 
-    /// <summary>Asura couldn't restart to finish the update, so the update wasn't applied. Try again.</summary>
+    /// <summary>Asura couldn't restart to finish the update, so it wasn't applied. Try again.</summary>
     public static string AboutUpdateApplyFailed => Catalog.Get(nameof(AboutUpdateApplyFailed));
 
     /// <summary>Version {version} is available.</summary>
@@ -82,7 +82,7 @@ public static partial class SettingsText
     /// <summary>Checking for updates…</summary>
     public static string AboutUpdateChecking => Catalog.Get(nameof(AboutUpdateChecking));
 
-    /// <summary>The update download failed. Try the download again.</summary>
+    /// <summary>Couldn't download the update. Try again.</summary>
     public static string AboutUpdateDownloadFailed => Catalog.Get(nameof(AboutUpdateDownloadFailed));
 
     /// <summary>Update download progress</summary>
@@ -94,7 +94,7 @@ public static partial class SettingsText
     /// <summary>Asura couldn't update. Try again.</summary>
     public static string AboutUpdateFailed => Catalog.Get(nameof(AboutUpdateFailed));
 
-    /// <summary>No check has run yet. Asura checks shortly after it starts, then every few hours.</summary>
+    /// <summary>Asura hasn't checked for updates yet. It checks shortly after starting, then every few hours.</summary>
     public static string AboutUpdateIdle => Catalog.Get(nameof(AboutUpdateIdle));
 
     /// <summary>Your install source checks, downloads, and applies updates.</summary>
@@ -178,7 +178,7 @@ public static partial class SettingsText
     /// <summary>Choose agent defaults, connect model providers, and manage MCP servers. Workspaces and saved screens can override agent defaults.</summary>
     public static string AiChooseAgentDefaultsConnectDescription => Catalog.Get(nameof(AiChooseAgentDefaultsConnectDescription));
 
-    /// <summary>Choose an available provider and a valid model. The default is saved once it is complete.</summary>
+    /// <summary>Choose an available provider and a valid model. The default saves once both are set.</summary>
     public static string AiChooseAvailableProviderValidText => Catalog.Get(nameof(AiChooseAvailableProviderValidText));
 
     /// <summary>Choose a credential binding above.</summary>
@@ -274,7 +274,7 @@ public static partial class SettingsText
     /// <summary>Keep history</summary>
     public static string AiKeepHistoryLabel => Catalog.Get(nameof(AiKeepHistoryLabel));
 
-    /// <summary>Long conversations compact automatically before the provider context limit.</summary>
+    /// <summary>Long conversations compact automatically before reaching the provider's context limit.</summary>
     public static string AiLongConversationsCompactAutomaticallyDescription => Catalog.Get(nameof(AiLongConversationsCompactAutomaticallyDescription));
 
     /// <summary>MCP credential binding</summary>
@@ -358,7 +358,7 @@ public static partial class SettingsText
     /// <summary>Test MCP server {name}</summary>
     public static string AiTestMcpServerAccessibleName(string name) => Catalog.Format(nameof(AiTestMcpServerAccessibleName), MessageArgument.Of(name));
 
-    /// <summary>These keep AI settings of their own, so changes here don’t reach them.</summary>
+    /// <summary>These have their own AI settings, so changes here don't affect them.</summary>
     public static string AiTheseKeepAISettingsDescription => Catalog.Get(nameof(AiTheseKeepAISettingsDescription));
 
     /// <summary>Title model</summary>
@@ -409,7 +409,7 @@ public static partial class SettingsText
     /// <summary>Applies only when the source is Custom.</summary>
     public static string AppearanceAppliesOnlyWhenSourceCustomDescription => Catalog.Get(nameof(AppearanceAppliesOnlyWhenSourceCustomDescription));
 
-    /// <summary>Asura follows the system's appearance. Override it only when this app has to differ.</summary>
+    /// <summary>Asura follows the system's appearance. Override it only when you want Asura to look different.</summary>
     public static string AppearanceAsuraFollowsSystemsAppearanceDescription => Catalog.Get(nameof(AppearanceAsuraFollowsSystemsAppearanceDescription));
 
     /// <summary>Asura Orange</summary>
@@ -496,13 +496,13 @@ public static partial class SettingsText
     /// <summary>Density</summary>
     public static string AppearanceDensityLabel => Catalog.Get(nameof(AppearanceDensityLabel));
 
-    /// <summary>Density or translucency has been changed from what this profile arrives with.</summary>
+    /// <summary>Density or translucency differs from this profile's defaults.</summary>
     public static string AppearanceDensityTranslucencyHasBeenTooltip => Catalog.Get(nameof(AppearanceDensityTranslucencyHasBeenTooltip));
 
     /// <summary>Discard Changes</summary>
     public static string AppearanceDiscardChangesButton => Catalog.Get(nameof(AppearanceDiscardChangesButton));
 
-    /// <summary>Some appearance changes couldn't be saved. If you discard them, the appearance goes back to how it was last saved.</summary>
+    /// <summary>Some appearance changes couldn't be saved. Discarding them restores the last saved appearance.</summary>
     public static string AppearanceDiscardChangesDetail => Catalog.Get(nameof(AppearanceDiscardChangesDetail));
 
     /// <summary>Discard Appearance Changes?</summary>
@@ -529,7 +529,7 @@ public static partial class SettingsText
     /// <summary>Export Appearance</summary>
     public static string AppearanceExportDialogTitle => Catalog.Get(nameof(AppearanceExportDialogTitle));
 
-    /// <summary>The appearance theme couldn’t be exported.</summary>
+    /// <summary>Couldn't export the appearance theme.</summary>
     public static string AppearanceExportFailed => Catalog.Get(nameof(AppearanceExportFailed));
 
     /// <summary>Wait for the appearance to finish saving, then export it.</summary>
@@ -547,7 +547,7 @@ public static partial class SettingsText
     /// <summary>Asura doesn’t have permission to open that file.</summary>
     public static string AppearanceFileNoPermission => Catalog.Get(nameof(AppearanceFileNoPermission));
 
-    /// <summary>The appearance theme couldn’t be read. Check that the file is still there, then try again.</summary>
+    /// <summary>Couldn't read the appearance theme. Check that the file is still there, then try again.</summary>
     public static string AppearanceFileUnreadable => Catalog.Get(nameof(AppearanceFileUnreadable));
 
     /// <summary>Fine-tune the terminal palette and review its ANSI colors.</summary>
@@ -658,7 +658,7 @@ public static partial class SettingsText
     /// <summary>Pick a custom accent color</summary>
     public static string AppearancePickCustomAccentColorAccessibleName => Catalog.Get(nameof(AppearancePickCustomAccentColorAccessibleName));
 
-    /// <summary>Pick a preset or start from a custom palette. Every terminal shows a change as it’s made.</summary>
+    /// <summary>Pick a preset or start from a custom palette. Changes apply to all terminals immediately.</summary>
     public static string AppearancePickPresetStartCustomDescription => Catalog.Get(nameof(AppearancePickPresetStartCustomDescription));
 
     /// <summary>Pick the terminal background color</summary>
@@ -697,7 +697,7 @@ public static partial class SettingsText
     /// <summary>Profile settings changed</summary>
     public static string AppearanceProfileSettingsChangedAccessibleName => Catalog.Get(nameof(AppearanceProfileSettingsChangedAccessibleName));
 
-    /// <summary>Puts back the terminal palette and font as they were when this page opened.</summary>
+    /// <summary>Restores the terminal palette and font from when this page opened.</summary>
     public static string AppearancePutsBackTerminalPaletteHelpText => Catalog.Get(nameof(AppearancePutsBackTerminalPaletteHelpText));
 
     /// <summary>Reset App Defaults</summary>
@@ -742,7 +742,7 @@ public static partial class SettingsText
     /// <summary>Sample the terminal selection color from the window</summary>
     public static string AppearanceSampleTerminalSelectionColorWindowAccessibleName => Catalog.Get(nameof(AppearanceSampleTerminalSelectionColorWindowAccessibleName));
 
-    /// <summary>Appearance changes weren't saved because saving was canceled.</summary>
+    /// <summary>Canceled saving appearance changes.</summary>
     public static string AppearanceSaveCanceled => Catalog.Get(nameof(AppearanceSaveCanceled));
 
     /// <summary>Asura couldn't save the appearance changes. Try again.</summary>
@@ -823,7 +823,7 @@ public static partial class SettingsText
     /// <summary>Tab strip at the top</summary>
     public static string AppearanceTabStripTopAccessibleName => Catalog.Get(nameof(AppearanceTabStripTopAccessibleName));
 
-    /// <summary>Tabs &amp; Workspaces</summary>
+    /// <summary>Tabs &amp; workspaces</summary>
     public static string AppearanceTabsWorkspacesHeading => Catalog.Get(nameof(AppearanceTabsWorkspacesHeading));
 
     /// <summary>Terminal background color</summary>
@@ -853,13 +853,13 @@ public static partial class SettingsText
     /// <summary>The terminal profile's typeface, size, and line height.</summary>
     public static string AppearanceTerminalProfilesTypefaceSizeDescription => Catalog.Get(nameof(AppearanceTerminalProfilesTypefaceSizeDescription));
 
-    /// <summary>The terminal appearance couldn’t be saved.</summary>
+    /// <summary>Couldn't save the terminal appearance.</summary>
     public static string AppearanceTerminalSaveFailed => Catalog.Get(nameof(AppearanceTerminalSaveFailed));
 
     /// <summary>Asura couldn’t save the terminal’s appearance. Check the font, sizes, and colors, then try again.</summary>
     public static string AppearanceTerminalSaveRefused => Catalog.Get(nameof(AppearanceTerminalSaveRefused));
 
-    /// <summary>Terminal appearance saves automatically. Revert puts back the palette and font this page opened with.</summary>
+    /// <summary>Terminal appearance saves automatically. Revert restores the palette and font from when this page opened.</summary>
     public static string AppearanceTerminalSavesAutomatically => Catalog.Get(nameof(AppearanceTerminalSavesAutomatically));
 
     /// <summary>Terminal selection color</summary>
@@ -1117,7 +1117,7 @@ public static partial class SettingsText
     /// <summary>{count, plural, =0 {No conflicts} one {# conflict} other {# conflicts}}</summary>
     public static string ConflictCountOrNone(long count) => Catalog.Format(nameof(ConflictCountOrNone), MessageArgument.Of(count));
 
-    /// <summary>Add Connection…</summary>
+    /// <summary>Add connection</summary>
     public static string ConnectionsAddConnectionAccessibleName => Catalog.Get(nameof(ConnectionsAddConnectionAccessibleName));
 
     /// <summary>Add a connection to reach a server, a cluster, a database, or remote files.</summary>
@@ -1165,7 +1165,7 @@ public static partial class SettingsText
     /// <summary>Shared by all workspaces: any workspace can open one in a tab or a panel.</summary>
     public static string ConnectionsSharedAllWorkspacesAnyDescription => Catalog.Get(nameof(ConnectionsSharedAllWorkspacesAnyDescription));
 
-    /// <summary>These keep connections only they list. Open a workspace’s settings to see them.</summary>
+    /// <summary>These workspaces keep their own connections. Open a workspace's settings to see them.</summary>
     public static string ConnectionsTheseKeepConnectionsOnlyDescription => Catalog.Get(nameof(ConnectionsTheseKeepConnectionsOnlyDescription));
 
     /// <summary>Workspaces with their own connections</summary>
@@ -1372,7 +1372,7 @@ public static partial class SettingsText
     /// <summary>MB</summary>
     public static string FilesMBText => Catalog.Get(nameof(FilesMBText));
 
-    /// <summary>The most disk the preview cache may hold. When it fills, the copies you haven't looked at longest are removed first. This bounds the cache; it never fails a preview.</summary>
+    /// <summary>Maximum disk space the preview cache can use. When it fills up, the least recently viewed copies are removed first. This limits cache size and never prevents a preview.</summary>
     public static string FilesMostDiskPreviewCacheDescription => Catalog.Get(nameof(FilesMostDiskPreviewCacheDescription));
 
     /// <summary>Preview cache</summary>
@@ -1432,7 +1432,7 @@ public static partial class SettingsText
     /// <summary>“{shortcut}” is ambiguous in contexts that can be active together.</summary>
     public static string KeymapIssueOverlappingContexts(string shortcut) => Catalog.Format(nameof(KeymapIssueOverlappingContexts), MessageArgument.Of(shortcut));
 
-    /// <summary>“{first}” and “{second}” cannot both resolve while their contexts overlap.</summary>
+    /// <summary>“{first}” and “{second}” can't both resolve while their contexts overlap.</summary>
     public static string KeymapIssuePrefixCollision(string first, string second) => Catalog.Format(nameof(KeymapIssuePrefixCollision), MessageArgument.Of(first), MessageArgument.Of(second));
 
     /// <summary>“{shortcut}” in the lower-priority context is shadowed whenever both contexts are active.</summary>
@@ -1441,13 +1441,13 @@ public static partial class SettingsText
     /// <summary>“{shortcut}” is reserved by macOS for {owner}, so this shortcut never reaches Asura.</summary>
     public static string KeymapIssueSystemShortcut(string shortcut, string owner) => Catalog.Format(nameof(KeymapIssueSystemShortcut), MessageArgument.Of(shortcut), MessageArgument.Of(owner));
 
-    /// <summary>Terminal shortcut “{shortcut}” must contain exactly one key stroke. Multi-stroke sequences are available in application keymaps.</summary>
+    /// <summary>Terminal shortcut “{shortcut}” must contain exactly one keystroke. Multi-stroke sequences are available in application keymaps.</summary>
     public static string KeymapIssueTerminalSequence(string shortcut) => Catalog.Format(nameof(KeymapIssueTerminalSequence), MessageArgument.Of(shortcut));
 
     /// <summary>This version of Asura doesn't have the command “{command}”. Its shortcut is kept for later versions.</summary>
     public static string KeymapIssueUnknownCommand(string command) => Catalog.Format(nameof(KeymapIssueUnknownCommand), MessageArgument.Of(command));
 
-    /// <summary>Terminal key “{key}” is not supported by every desktop renderer.</summary>
+    /// <summary>Terminal key “{key}” isn't supported by every desktop renderer.</summary>
     public static string KeymapIssueUnsupportedTerminalKey(string key) => Catalog.Format(nameof(KeymapIssueUnsupportedTerminalKey), MessageArgument.Of(key));
 
     /// <summary>Language</summary>
@@ -1567,7 +1567,7 @@ public static partial class SettingsText
     /// <summary>Allowed</summary>
     public static string NotificationsAllowed => Catalog.Get(nameof(NotificationsAllowed));
 
-    /// <summary>Asura posts to the system's notification center while you work in another app. While Asura is in front, it shows the same news as attention marks on the panel, tab, and workspace instead of a banner.</summary>
+    /// <summary>Asura posts to the system's notification center while you work in another app. While Asura is in front, it shows attention marks on the panel, tab, and workspace instead of a banner.</summary>
     public static string NotificationsAsuraPostsSystemsNotificationDescription => Catalog.Get(nameof(NotificationsAsuraPostsSystemsNotificationDescription));
 
     /// <summary>The system shows Asura's notifications. How they look is set in System Settings.</summary>
@@ -1582,7 +1582,7 @@ public static partial class SettingsText
     /// <summary>The terminal rang its bell.</summary>
     public static string NotificationsBellBody => Catalog.Get(nameof(NotificationsBellBody));
 
-    /// <summary>Choose what Asura posts to the system's notification center while you work in another app. While Asura is in front, it shows the same news as attention marks on the panel, tab, and workspace instead of a banner.</summary>
+    /// <summary>Choose what Asura posts to the system's notification center while you work in another app. While Asura is in front, it shows attention marks on the panel, tab, and workspace instead of a banner.</summary>
     public static string NotificationsChooseWhatAsuraPostsDescription => Catalog.Get(nameof(NotificationsChooseWhatAsuraPostsDescription));
 
     /// <summary>New notification</summary>
@@ -1612,7 +1612,7 @@ public static partial class SettingsText
     /// <summary>Notifications for Asura</summary>
     public static string NotificationsNotificationsAsuraLabel => Catalog.Get(nameof(NotificationsNotificationsAsuraLabel));
 
-    /// <summary>Notifications that programs send from the terminal, the bell when the terminal profile sends it to the system, and work that finishes in a workspace behind the one on show.</summary>
+    /// <summary>Notifications that programs send from the terminal, the bell when the terminal profile sends it to the system, and work that finishes in a background workspace.</summary>
     public static string NotificationsNotificationsProgramsSendTerminalDescription => Catalog.Get(nameof(NotificationsNotificationsProgramsSendTerminalDescription));
 
     /// <summary>Open notification settings for Asura in System Settings</summary>
@@ -1729,19 +1729,19 @@ public static partial class SettingsText
     /// <summary>Custom</summary>
     public static string PlatformProfileCustom => Catalog.Get(nameof(PlatformProfileCustom));
 
-    /// <summary>Gnome</summary>
+    /// <summary>GNOME</summary>
     public static string PlatformProfileGnome => Catalog.Get(nameof(PlatformProfileGnome));
 
-    /// <summary>Kde</summary>
+    /// <summary>KDE</summary>
     public static string PlatformProfileKde => Catalog.Get(nameof(PlatformProfileKde));
 
-    /// <summary>Mac OS Classic</summary>
+    /// <summary>macOS Classic</summary>
     public static string PlatformProfileMacOsClassic => Catalog.Get(nameof(PlatformProfileMacOsClassic));
 
-    /// <summary>Mac OS Liquid Glass</summary>
+    /// <summary>macOS Liquid Glass</summary>
     public static string PlatformProfileMacOsLiquidGlass => Catalog.Get(nameof(PlatformProfileMacOsLiquidGlass));
 
-    /// <summary>Windows11</summary>
+    /// <summary>Windows 11</summary>
     public static string PlatformProfileWindows11 => Catalog.Get(nameof(PlatformProfileWindows11));
 
     /// <summary>Pseudolocalized English</summary>
@@ -1834,7 +1834,7 @@ public static partial class SettingsText
     /// <summary>That credential is already in {store}. Choose it instead of adding it again.</summary>
     public static string SecretVaultAlreadyExists(string store) => Catalog.Format(nameof(SecretVaultAlreadyExists), MessageArgument.Of(store));
 
-    /// <summary>The credential change happened, but Asura couldn't record it in the audit log. Check the credential in Settings › Security &amp; Secrets before trying again.</summary>
+    /// <summary>The credential change succeeded, but Asura couldn't record it in the audit log. Check the credential in Settings › Security &amp; Secrets before trying again.</summary>
     public static string SecretVaultAuditFailed => Catalog.Get(nameof(SecretVaultAuditFailed));
 
     /// <summary>Unlock {store} to continue.</summary>
@@ -1864,7 +1864,7 @@ public static partial class SettingsText
     /// <summary>Encrypted migration backups exist, but their recovery key is missing from {store}. Restore that key before turning on application encryption.</summary>
     public static string SecurityBackupKeyMissing(string store) => Catalog.Format(nameof(SecurityBackupKeyMissing), MessageArgument.Of(store));
 
-    /// <summary>Encrypted migration backups still depend on the active configuration key, and {store} didn't keep it. Check that it is unlocked, then try again.</summary>
+    /// <summary>Encrypted migration backups still depend on the active configuration key, and {store} didn't keep it. Check that it's unlocked, then try again.</summary>
     public static string SecurityBackupKeyNotKept(string store) => Catalog.Format(nameof(SecurityBackupKeyNotKept), MessageArgument.Of(store));
 
     /// <summary>Cancel Export</summary>
@@ -1897,13 +1897,13 @@ public static partial class SettingsText
     /// <summary>Clear session history</summary>
     public static string SecurityClearSessionHistoryAccessibleName => Catalog.Get(nameof(SecurityClearSessionHistoryAccessibleName));
 
-    /// <summary>The configuration database key is not available.</summary>
+    /// <summary>The configuration database key isn't available.</summary>
     public static string SecurityConfigKeyUnavailable => Catalog.Get(nameof(SecurityConfigKeyUnavailable));
 
     /// <summary>Confirm it to lock the app now or to turn protection off.</summary>
     public static string SecurityConfirmLockAppNowDescription => Catalog.Get(nameof(SecurityConfirmLockAppNowDescription));
 
-    /// <summary>For the connections, routes and providers every workspace shares.</summary>
+    /// <summary>For the connections, routes, and providers every workspace shares.</summary>
     public static string SecurityConnectionsRoutesProvidersEveryDescription => Catalog.Get(nameof(SecurityConnectionsRoutesProvidersEveryDescription));
 
     /// <summary>Credential ID</summary>
@@ -1951,7 +1951,7 @@ public static partial class SettingsText
     /// <summary>Application encryption is required for a local vault.</summary>
     public static string SecurityEncryptionRequiredForVault => Catalog.Get(nameof(SecurityEncryptionRequiredForVault));
 
-    /// <summary>The previous encryption change could not be verified. Restart Asura so the database and retained keys can be reconciled safely.</summary>
+    /// <summary>Asura couldn't verify the previous encryption change. Restart Asura to safely reconcile the database and retained keys.</summary>
     public static string SecurityEncryptionUnverified => Catalog.Get(nameof(SecurityEncryptionUnverified));
 
     /// <summary>Encrypts the configuration database, preview cache, and saved browser sessions. Turning encryption off removes saved browser sessions.</summary>
@@ -1987,7 +1987,7 @@ public static partial class SettingsText
     /// <summary>Keep session history</summary>
     public static string SecurityKeepSessionHistoryLabel => Catalog.Get(nameof(SecurityKeepSessionHistoryLabel));
 
-    /// <summary>{store} didn't accept the encryption keys. Check that it is unlocked, then try again.</summary>
+    /// <summary>{store} didn't accept the encryption keys. Check that it's unlocked, then try again.</summary>
     public static string SecurityKeysNotAccepted(string store) => Catalog.Format(nameof(SecurityKeysNotAccepted), MessageArgument.Of(store));
 
     /// <summary>Asura couldn’t save the encryption keys. Check that the profile folder is writable and try again.</summary>
@@ -2041,22 +2041,22 @@ public static partial class SettingsText
     /// <summary>Off unless you turn it on. When on, the launcher remembers what you opened: names and locations only, never commands, output, environment values, or credentials.</summary>
     public static string SecurityOffUnlessTurnOnDescription => Catalog.Get(nameof(SecurityOffUnlessTurnOnDescription));
 
-    /// <summary>The passphrase could not unlock this vault.</summary>
+    /// <summary>The passphrase couldn't unlock this vault.</summary>
     public static string SecurityPassphraseRefused => Catalog.Get(nameof(SecurityPassphraseRefused));
 
     /// <summary>Use a passphrase of at least {count, plural, one {# character} other {# characters}}.</summary>
     public static string SecurityPassphraseTooShort(long count) => Catalog.Format(nameof(SecurityPassphraseTooShort), MessageArgument.Of(count));
 
-    /// <summary>{store} didn't return the PIN protection key. Check that it is unlocked, then try again.</summary>
+    /// <summary>{store} didn't return the PIN protection key. Check that it's unlocked, then try again.</summary>
     public static string SecurityPinKeyMissing(string store) => Catalog.Format(nameof(SecurityPinKeyMissing), MessageArgument.Of(store));
 
-    /// <summary>{store} didn't accept the PIN protection key. Check that it is unlocked, then try again.</summary>
+    /// <summary>{store} didn't accept the PIN protection key. Check that it's unlocked, then try again.</summary>
     public static string SecurityPinKeyNotAccepted(string store) => Catalog.Format(nameof(SecurityPinKeyNotAccepted), MessageArgument.Of(store));
 
-    /// <summary>That PIN was refused.</summary>
+    /// <summary>Incorrect PIN.</summary>
     public static string SecurityPinRefused => Catalog.Get(nameof(SecurityPinRefused));
 
-    /// <summary>That PIN was refused; the next attempt can be made in {seconds}s.</summary>
+    /// <summary>Incorrect PIN. Try again in {seconds}s.</summary>
     public static string SecurityPinRefusedRetry(string seconds) => Catalog.Format(nameof(SecurityPinRefusedRetry), MessageArgument.Of(seconds));
 
     /// <summary>The PIN was saved, but {store} couldn't remove every unprotected copy of the encryption keys. PIN protection isn't complete yet. Save the PIN again when {store} is available.</summary>
@@ -2119,7 +2119,7 @@ public static partial class SettingsText
     /// <summary>The local vault couldn’t read the configuration key. Restore the profile files from a backup.</summary>
     public static string SecurityStartupConfigKeyUnreadable => Catalog.Get(nameof(SecurityStartupConfigKeyUnreadable));
 
-    /// <summary>The configuration database is truncated and cannot be opened safely. Your data is kept. Try again or open a separate recovery workspace.</summary>
+    /// <summary>The configuration database is truncated and can't be opened safely. Your data is kept. Try again, or open a separate recovery workspace.</summary>
     public static string SecurityStartupDatabaseTruncated => Catalog.Get(nameof(SecurityStartupDatabaseTruncated));
 
     /// <summary>The local vault configuration database is unexpectedly unencrypted. Restore the encrypted profile to continue.</summary>
@@ -2599,13 +2599,13 @@ public static partial class SettingsText
     /// <summary>{status} Asura couldn't load the current details about its caches and logs. Refresh to try again.</summary>
     public static string StorageReloadFailed(string status) => Catalog.Format(nameof(StorageReloadFailed), MessageArgument.Of(status));
 
-    /// <summary>Saved workspaces, screens, and connections, secrets, history, recovery snapshots, terminal content, system caches, debug traces, and the log in use are never cleared here.</summary>
+    /// <summary>Saved workspaces, screens, connections, secrets, history, recovery snapshots, terminal content, system caches, debug traces, and the log in use are never cleared here.</summary>
     public static string StorageSavedWorkspacesScreensConnectionsText => Catalog.Get(nameof(StorageSavedWorkspacesScreensConnectionsText));
 
     /// <summary>App-managed storage status: {status}</summary>
     public static string StorageStatusAccessibleName(string status) => Catalog.Format(nameof(StorageStatusAccessibleName), MessageArgument.Of(status));
 
-    /// <summary>Storage couldn’t be checked</summary>
+    /// <summary>Couldn't check storage</summary>
     public static string StorageStorageCouldntCheckedHeading => Catalog.Get(nameof(StorageStorageCouldntCheckedHeading));
 
     /// <summary>{count, number} of {maximum, plural, one {# stroke} other {# strokes}}</summary>
@@ -2695,7 +2695,7 @@ public static partial class SettingsText
     /// <summary>Scrollback lines</summary>
     public static string TerminalScrollbackLinesLabel => Catalog.Get(nameof(TerminalScrollbackLinesLabel));
 
-    /// <summary>Sessions created by Asura remain here until they are ended or deliberately forgotten.</summary>
+    /// <summary>Sessions created by Asura remain here until you end or forget them.</summary>
     public static string TerminalSessionsCreatedAsuraRemainDescription => Catalog.Get(nameof(TerminalSessionsCreatedAsuraRemainDescription));
 
     /// <summary>Shell integration</summary>
@@ -2743,7 +2743,7 @@ public static partial class SettingsText
     /// <summary>Keychain Services is available only on macOS.</summary>
     public static string VaultKeychainUnavailable => Catalog.Get(nameof(VaultKeychainUnavailable));
 
-    /// <summary>Credentials are available only for the current process and will not survive restart.</summary>
+    /// <summary>Credentials are available only for the current process and won't survive a restart.</summary>
     public static string VaultMemoryOnlyStatus => Catalog.Get(nameof(VaultMemoryOnlyStatus));
 
     /// <summary>Asura couldn't open {store}. Restart Asura, then try again.</summary>
@@ -2818,10 +2818,10 @@ public static partial class SettingsText
     /// <summary>Export and import</summary>
     public static string WorkspacesExportImportHeading => Catalog.Get(nameof(WorkspacesExportImportHeading));
 
-    /// <summary>Has AI settings of its own instead of the app default</summary>
+    /// <summary>Uses its own AI settings instead of the app default</summary>
     public static string WorkspacesHasAISettingsOwnTooltip => Catalog.Get(nameof(WorkspacesHasAISettingsOwnTooltip));
 
-    /// <summary>Has network settings of its own instead of the app default</summary>
+    /// <summary>Uses its own network settings instead of the app default</summary>
     public static string WorkspacesHasNetworkSettingsOwnTooltip => Catalog.Get(nameof(WorkspacesHasNetworkSettingsOwnTooltip));
 
     /// <summary>Import an Asura setup</summary>
@@ -2872,13 +2872,13 @@ public static partial class SettingsText
     /// <summary>Move your Asura setup</summary>
     public static string WorkspacesMoveAsuraSetupLabel => Catalog.Get(nameof(WorkspacesMoveAsuraSetupLabel));
 
-    /// <summary>New Saved Screen…</summary>
+    /// <summary>New saved screen</summary>
     public static string WorkspacesNewSavedScreenAccessibleName => Catalog.Get(nameof(WorkspacesNewSavedScreenAccessibleName));
 
     /// <summary>New saved screen…</summary>
     public static string WorkspacesNewSavedScreenTooltip => Catalog.Get(nameof(WorkspacesNewSavedScreenTooltip));
 
-    /// <summary>New Workspace…</summary>
+    /// <summary>New workspace</summary>
     public static string WorkspacesNewWorkspaceAccessibleName => Catalog.Get(nameof(WorkspacesNewWorkspaceAccessibleName));
 
     /// <summary>New workspace…</summary>
@@ -2917,13 +2917,13 @@ public static partial class SettingsText
     /// <summary>Startup</summary>
     public static string WorkspacesStartupHeading => Catalog.Get(nameof(WorkspacesStartupHeading));
 
-    /// <summary>Undo brings back the saved screen exactly as it was. Tabs that already show it are not changed.</summary>
+    /// <summary>Undo brings back the saved screen exactly as it was. Tabs that already show it aren't changed.</summary>
     public static string WorkspacesUndoBringsBackSavedHelpText => Catalog.Get(nameof(WorkspacesUndoBringsBackSavedHelpText));
 
     /// <summary>Undo</summary>
     public static string WorkspacesUndoButton => Catalog.Get(nameof(WorkspacesUndoButton));
 
-    /// <summary>Undo deleted saved screen</summary>
+    /// <summary>Undo deleting saved screen</summary>
     public static string WorkspacesUndoDeletedSavedScreenAccessibleName => Catalog.Get(nameof(WorkspacesUndoDeletedSavedScreenAccessibleName));
 
     /// <summary>Workspaces</summary>

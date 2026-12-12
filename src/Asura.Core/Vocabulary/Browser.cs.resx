@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>Akce prohlížeče byla zrušena.</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>Prohlížeč nemohl tuto akci dokončit.</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>Prohlížeč nemohl tuto akci dokončit. Zkuste to znovu.</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>Prohlížeč tuto akci nedokončil včas. Zkuste to znovu.</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>Akce prohlížeče</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>Adresa prohlížeče</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>Návrhy adres prohlížeče</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>HTTP ověření bylo přidáno. Heslo je uloženo pouze v úložišti {store}.</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>HTTP ověření bylo od tohoto profilu odpojeno.</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>Před připojením HTTP ověření zadejte heslo.</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, one {Heslo pro HTTP ověření nemůže být delší než # bajt UTF-8.} few {Heslo pro HTTP ověření nemůže být delší než # bajty UTF-8.} other {Heslo pro HTTP ověření nemůže být delší než # bajtů UTF-8.}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>Port pro HTTP ověření musí být prázdný nebo číslo od 1 do 65535.</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Asura nemůže uložit přihlašovací údaje s těmito hodnotami. Zkontrolujte hostitele, port, oblast (realm) a uživatelské jméno a poté uložení zopakujte.</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>HTTP ověření bylo odebráno, ale jeho heslo se nepodařilo odstranit z úložiště {store}. Odstraňte jej v nabídce Nastavení › Zabezpečení a tajné údaje.</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>Vyberte síťovou trasu oprávněnou používat toto heslo.</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>HTTP ověření bylo aktualizováno. Otevřené panely prohlížeče si ponechávají svou připnutou revizi profilu.</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>HTTP ověření bylo aktualizováno, ale předchozí heslo se nepodařilo odstranit z úložiště {store}. Odstraňte jej v nabídce Nastavení › Zabezpečení a tajné údaje.</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>Automatizace prohlížeče je po nejisté nebo nepovolené akci pozastavena. Stránka zůstala zachována; pro pokračování v automatizaci otevřete novou kartu.</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>Prohlížeč se nepodařilo spustit.</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>Stav prohlížeče není k dispozici.</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>Prohlížeč se zastavil.</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>Vestavěný profil má jednu šifrovanou relaci prohlížeče pro každý pracovní prostor. Nastavení nevymaže data napříč pracovními prostory.</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>Výchozí profil prohlížeče musí zůstat zapnutý a nemůže používat uložené přihlašovací údaje.</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>Výchozí profil prohlížeče nelze odstranit.</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Asura nedůvěřuje certifikátu pro {address}.</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>Certifikát odmítnut</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>Vyberte, kam se má soubor {fileName} uložit. Uložený soubor se nachází mimo šifrovaný profil prohlížeče.</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>Vyberte umístění pro stažení</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>Vybrané kategorie dat prohlížeče byly z této konkrétní revize profilu vymazány.</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>Zavřete karty prohlížeče používající tento konkrétní profil a poté resetujte jeho uložený webový obsah.</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>Soubory cookie byly z této konkrétní revize profilu prohlížeče vymazány.</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>Vymazání dat prohlížeče bylo zrušeno.</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>Uložená data prohlížeče zůstanou zachována, dokud čeká obnovení. Před vymazáním nejprve zopakujte obnovení.</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>Vymazání dat prohlížeče není v této verzi aplikace Asura k dispozici.</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>Šifrovaný stav prohlížeče vybraného profilu byl odstraněn.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Vymazat historii prohlížení</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>Data prohlížeče byla vymazána; vymazání historie prohlížení bylo zrušeno.</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>Data prohlížeče byla vymazána, ale aplikaci Asura se nepodařilo vymazat historii prohlížení. Zkuste ji vymazat znovu.</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>HTTP ověření bylo z této konkrétní revize profilu prohlížeče vymazáno.</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>Tato konkrétní revize profilu nemá žádná data prohlížeče.</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>Vestavěný prohlížeč nepotvrdil vymazání dat profilu.</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>Otevřený prohlížeč stále používá jinou revizi tohoto profilu. Před vymazáním dat jej zavřete.</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>Vymazání profilu prohlížeče bylo zrušeno.</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>Šifrovaný profil prohlížeče se nepodařilo otevřít pro vymazání.</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>Vestavěnému prohlížeči se nepodařilo vymazat tuto konkrétní revizi profilu.</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>Zavřít hledání na stránce</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>Zavřít hledání</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Zavřít panel prohlížeče</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Připojení prohlížeče selhalo</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>Zkopírovat adresu obrázku</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>Zkopírovat adresu odkazu</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>Nástroje pro vývojáře</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>Otevřít obrázek na nové kartě</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>Otevřít odkaz v novém panelu</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>Uložená data prohlížeče zůstanou zachována, dokud prohlížeč není k dispozici. Pro jejich obnovení použijte možnost Zkusit prohlížeč znovu.</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>Nástroje pro vývojáře</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>Nástroje pro vývojáře nejsou k dispozici, dokud prohlížeč není připraven.</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>Tato stránka se pokusila přerušit prohlížeč dialogovým oknem.</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>Dialogové okno stránky zablokováno</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>Zavřít oznámení o události prohlížeče</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>Dokument prohlížeče se po autorizaci navigace změnil.</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>Nebyl uložen žádný soubor.</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>Stahování zrušeno</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>Soubor byl uložen do vybraného umístění.</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>Soubor {fileName} byl uložen do vybraného umístění.</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>Stahování dokončeno</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>Průběh stahování</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>Staženo {received}.</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>Staženo {received} z {total}.</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>Stahování souboru {fileName}</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>Trvalá data relace prohlížeče jsou mezi spuštěními aplikace šifrována.</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>Jádro vestavěného prohlížeče selhalo.</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>Zadejte úplnou adresu HTTP nebo HTTPS, například https://example.com.</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>Oznámení o události prohlížeče</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>Zvuk</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>Videa</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>Hledat na stránce</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>Hledat na stránce</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number} z {count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Žádné shody</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>Počet výsledků hledání</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Hledání…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>Hledat text na stránce</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>Vpřed</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>Přejít zpět</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>Přejít vpřed</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo vymazat historii prohlížení. Zkuste to znovu.</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>V historii prohlížeče není žádná další položka.</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>V historii prohlížeče není žádná předchozí položka.</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>Historie prohlížení není momentálně k dispozici. Navštívené stránky se do ní neukládají.</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>Historie prohlížeče není momentálně k dispozici. Zkuste to znovu.</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>Prohlížeč nemůže přejít na adresu, dokud není připraveno jeho nativní vykreslovací jádro.</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>Prohlížeč nenahlásil dokončenou adresu nejvyšší úrovně.</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>V prohlížeči již probíhá navigace nejvyšší úrovně.</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>Stránka byla zablokována, protože jejímu certifikátu nelze důvěřovat.</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>Prohlížeč nemohl načíst požadovanou stránku.</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>Stránka není k dispozici, protože síť je nedostupná.</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>Prohlížeč zablokoval navigaci nejvyšší úrovně mimo schválené zásady cílových adres.</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>Odezva stránky trvala příliš dlouho.</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>Prohlížeč zablokoval nepodporovanou adresu nejvyšší úrovně.</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>Další shoda hledání</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>Další shoda</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>Pro tento profil nejsou k dispozici žádná uložená ani aktivní webová data.</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>Otevřít nástroje pro vývojáře prohlížeče</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>Otevřít aktuální stránku v systémovém prohlížeči</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>Otevřít v systémovém prohlížeči pro přihlášení</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>Operace prohlížeče byla zrušena.</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>Hledat na stránce…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>Otevřít v systémovém prohlížeči</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>Stránka se neočekávaně zastavila a byla restartována. Soubory cookie a uložená data webu zůstala zachována, ale neuložené údaje ve formulářích a další stav stránky byly ztraceny.</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>Stránka restartována</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>Prohlížeč nemohl stránku restartovat. Neuložený stav stránky byl ztracen.</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>Stránka zastavena</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>Tento panel prohlížeče se zavřel. Otevřete nový panel prohlížeče a zkuste to znovu.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Prohlížeč: {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>oprávnění prohlížeče</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>kameru</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>schránku</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>Stránka {origin} požádala o možnost použít {permissions}. Asura to nepovolila.</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>Oprávnění odepřeno</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>připojené zařízení</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>soubory v tomto počítači</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>vaši polohu</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>mikrofon</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>oznámení</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>jinou funkci prohlížeče</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>záznam obrazovky</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>úložiště webu</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>Šifrovaná relace, obnovená mezi spuštěními</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>Soukromá relace, zahozená po zavření panelu</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>Nepodporovaná zásada</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>Profil: {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>Připnutý profil prohlížeče</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>Zavřít vyskakovací okno</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>Vyskakovací okno · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>Předchozí shoda hledání</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>Předchozí shoda</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>Každý soukromý panel používá vlastní relaci v paměti. Zavřením panelu vymažete jeho soubory cookie, mezipaměť a data webu.</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>Soukromý profil prohlížeče byl vytvořen. Jeho relace se po zavření panelu zahodí.</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>Proces vestavěného prohlížeče se neočekávaně zastavil.</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>Šifrovaná relace obnovená mezi spuštěními</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>Soukromý pouze pro tento nový panel prohlížeče</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>Nepodporovaná zásada prohlížeče</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>Profil prohlížeče byl vytvořen. Jeho relace bude obnovena ze šifrovaného úložiště.</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, one {# otevřená relace prohlížeče} few {# otevřené relace prohlížeče} other {# otevřených relací prohlížeče}}, {panels, plural, one {# používající panel} few {# používající panely} other {# používajících panelů}}, {bytes, plural, one {# šifrovaný bajt uložený mezi spuštěními} few {# šifrované bajty uložené mezi spuštěními} other {# šifrovaných bajtů uložených mezi spuštěními}}.</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>Metadata profilu prohlížeče byla odstraněna. Otevřené panely si ponechávají svou připnutou revizi, dokud se nezavřou.</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>Profil prohlížeče byl odstraněn, ale jeho staré heslo se nepodařilo odebrat z úložiště {store}. Odstraňte jej v nabídce Nastavení › Zabezpečení a tajné údaje.</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>Profil prohlížeče byl zakázán. Otevřené panely si ponechávají svou připnutou revizi.</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>Profil prohlížeče byl povolen pro nové panely.</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>Tento profil prohlížeče již neexistuje.</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · Izolovaný pracovní prostor</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, one {Zadejte název profilu dlouhý nejvýše # znak bez zalomení řádků a vytvořte jej znovu.} few {Zadejte název profilu dlouhý nejvýše # znaky bez zalomení řádků a vytvořte jej znovu.} other {Zadejte název profilu dlouhý nejvýše # znaků bez zalomení řádků a vytvořte jej znovu.}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>Profil prohlížeče „{name}“ je vypnutý. Zapněte jej nebo vyberte jiný profil a poté tento panel znovu otevřete.</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>Vybraný profil prohlížeče již neexistuje. Vyberte jiný profil v nastavení prohlížeče a poté tento panel znovu otevřete.</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>Vykreslovací jádro vestavěného prohlížeče se zotavuje z vypršeného snímku dokumentu.</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>Prohlížeč nemůže stránku znovu načíst, dokud není připraveno jeho nativní vykreslovací jádro.</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>Znovu načíst stránku</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>Znovu načíst stránku</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>Znovu načíst</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>Vykreslovací jádro prohlížeče je odpojeno.</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>Vykreslovací jádro prohlížeče selhalo.</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>Restartovat aplikaci Asura</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>Opakování pokusu…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Přímo</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>Síť pracovního prostoru · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>Spustit akci obnovení prohlížeče</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>Pomocný program sandboxu prohlížeče není nastaven a tento systém nepovoluje neprivilegované uživatelské jmenné prostory. Nastavte vlastníka souboru {path} na root s oprávněními 4755, nebo povolte uživatelské jmenné prostory pro aplikaci Asura; oba postupy najdete v sekci Linux v souboru README.</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>Prohlížeč vyžaduje neprivilegované uživatelské jmenné prostory, které tento systém nepovoluje. Nainstalujte místo toho balíček .deb nebo .rpm, nebo povolte uživatelské jmenné prostory pro aplikaci Asura; oba postupy najdete v sekci Linux v souboru README.</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>Prohlížeč nemůže běžet, dokud je aplikace Asura spuštěna jako root. Spusťte aplikaci Asura jako běžný uživatel.</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Relace prohlížeče je uzavřena.</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>Stav relace prohlížeče</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>Odděleně podle pracovního prostoru</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>Starší výchozí panely uchovávají pro každý pracovní prostor samostatnou šifrovanou relaci prohlížeče.</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>Sdíleno mezi pracovními prostory</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>Starší výchozí panely sdílejí jednu šifrovanou relaci prohlížeče.</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>Tento prohlížeč nemůže používat SOCKS proxy. Vyberte jinou trasu.</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo spustit prohlížeč na tomto připojení. Zkuste to znovu, nebo vyberte jiné připojení z nabídky připojení.</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>Prohlížeč se nespustil včas. Zkuste to znovu, nebo vyberte jiné připojení z nabídky připojení.</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>Spouštění prohlížeče…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>Prohlížeč se zavírá.</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>Prohlížeč se nepodařilo spustit.</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>Prohlížeč se nepodařilo spustit. Můžete používat ostatní nástroje a restartovat aplikaci Asura, abyste prohlížeč zkusili spustit znovu.</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>Spuštění prohlížeče selhalo</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>Obnovení profilu prohlížeče ještě neskončilo.</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>Uložená data prohlížeče nejsou k dispozici.</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>Uložené relace prohlížeče vyžadují obnovení. Po dokončení otevírání tohoto pracovního prostoru zkuste prohlížeč spustit znovu.</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>Prohlížeč se spouští. Zkuste tento panel otevřít znovu.</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>Prohlížeč stále není k dispozici. Můžete používat ostatní nástroje a zkusit to znovu.</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>Prohlížeč není k dispozici. Můžete používat ostatní nástroje a po kontrole volného místa na disku to zkusit znovu.</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>Nepodařilo se obnovit uložená data webových stránek. Možná se budete muset znovu přihlásit.</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>Zablokováno</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>Selhalo</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>Offline</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>Proces zastaven</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Spouští se</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Zastaveno</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>Vypršel časový limit</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Čeká se</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>Zastavit načítání stránky</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>Zastavit načítání</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>Prohlížeč se nemůže zastavit, dokud není připraveno jeho nativní vykreslovací jádro.</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>Plocha vestavěného prohlížeče byla uvolněna před dokončením navigace.</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>Vestavěný obsah Chromium pro aktivní panel prohlížeče.</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>Systémový prohlížeč se nepodařilo otevřít.</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>Před otevřením v systémovém prohlížeči přejděte v tomto panelu na stránku HTTP nebo HTTPS.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Prohlížeč není k dispozici</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>Čekání na spuštění prohlížeče…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>Webový obsah tohoto panelu prohlížeče.</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>Webový prohlížeč</value>
+  </data>
+</root>

@@ -1518,7 +1518,7 @@ public sealed partial class GovernedAgentRuntimeTests
             "Completed.",
             fixture.Runtime.Snapshot.Messages[^1].Content);
         Assert.Equal(
-            "This conversation could not be saved locally.",
+            "Couldn't save this conversation locally.",
             fixture.Runtime.Snapshot.Status);
     }
 

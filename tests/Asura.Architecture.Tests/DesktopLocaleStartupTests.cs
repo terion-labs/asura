@@ -91,7 +91,7 @@ public sealed class DesktopLocaleStartupTests
             });
 
         Assert.Equal(AsuraDataPaths.CreateDefault().DataDirectory, readFrom);
-        Assert.Equal(new ResolvedLocale("en", "de-DE", ClockPreference.TwelveHour), startup.Resolved);
+        Assert.Equal(new ResolvedLocale("de", "de-DE", ClockPreference.TwelveHour), startup.Resolved);
         Assert.Equal(German, startup.System);
     }
 
@@ -100,7 +100,7 @@ public sealed class DesktopLocaleStartupTests
     {
         var stored = new LocalePreferences("qps-Ploc", null, ClockPreference.System);
 
-        Assert.Equal("en", DesktopLocaleStartup.Resolve([], null, Production, true, () => German, _ => stored).Resolved.Language);
+        Assert.Equal("de", DesktopLocaleStartup.Resolve([], null, Production, true, () => German, _ => stored).Resolved.Language);
         Assert.Equal("qps-Ploc", DesktopLocaleStartup.Resolve([], null, Development, false, () => German, _ => stored).Resolved.Language);
         Assert.Null(ProcessLocale.Decode("qps-Ploc|de-DE|", Production));
     }

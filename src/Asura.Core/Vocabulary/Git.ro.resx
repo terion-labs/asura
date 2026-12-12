@@ -1,0 +1,3154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AbortOperationConfirm" xml:space="preserve">
+    <value>Întrerupe operațiunea</value>
+  </data>
+  <data name="AbortOperationDetail" xml:space="preserve">
+    <value>Git va restaura starea de dinaintea acestei operațiuni. Modificările de rezolvare se pot pierde.</value>
+  </data>
+  <data name="AbortOperationHeading" xml:space="preserve">
+    <value>{kind, select, Merge {Întrerupeți îmbinarea?} Rebase {Întrerupeți operațiunea rebase?} CherryPick {Întrerupeți operațiunea cherry-pick?} Revert {Întrerupeți operațiunea revert?} Bisect {Întrerupeți operațiunea bisect?} other {Întrerupeți operațiunea?}}</value>
+  </data>
+  <data name="ActivityFailureOutcome" xml:space="preserve">
+    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+  </data>
+  <data name="ActivityLogEmpty" xml:space="preserve">
+    <value>Încă nu există operațiuni în acest panou.</value>
+  </data>
+  <data name="ActivityLogTitle" xml:space="preserve">
+    <value>Activitate Git</value>
+  </data>
+  <data name="ActivityRefreshed" xml:space="preserve">
+    <value>Starea depozitului a fost reîmprospătată.</value>
+  </data>
+  <data name="ActivitySucceeded" xml:space="preserve">
+    <value>Reușit</value>
+  </data>
+  <data name="AddRemoteAction" xml:space="preserve">
+    <value>Adaugă remote</value>
+  </data>
+  <data name="AddRemoteTitle" xml:space="preserve">
+    <value>Adăugare remote</value>
+  </data>
+  <data name="AddWorktreeAction" xml:space="preserve">
+    <value>Adaugă worktree</value>
+  </data>
+  <data name="AddWorktreeDetail" xml:space="preserve">
+    <value>Git creează un worktree asociat la această cale și face check out acolo pentru revizia inițială.</value>
+  </data>
+  <data name="AddWorktreeTitle" xml:space="preserve">
+    <value>Adăugare worktree</value>
+  </data>
+  <data name="AuthorEmailField" xml:space="preserve">
+    <value>E-mail autor</value>
+  </data>
+  <data name="AuthorNameField" xml:space="preserve">
+    <value>Nume autor</value>
+  </data>
+  <data name="BaseRevisionField" xml:space="preserve">
+    <value>Revizie de bază</value>
+  </data>
+  <data name="BisectBadRevisionField" xml:space="preserve">
+    <value>Revizie defectă cunoscută</value>
+  </data>
+  <data name="BisectCandidate" xml:space="preserve">
+    <value>Candidat bisect: {sha}</value>
+  </data>
+  <data name="BisectFirstBad" xml:space="preserve">
+    <value>Bisect a găsit primul commit defect: {sha}</value>
+  </data>
+  <data name="BisectGoodRevisionField" xml:space="preserve">
+    <value>Revizie bună cunoscută</value>
+  </data>
+  <data name="BranchNameField" xml:space="preserve">
+    <value>Nume ramură</value>
+  </data>
+  <data name="ChangeAccessibleSummary" xml:space="preserve">
+    <value>{kind, select, Modified {Modificat {path}} Added {Adăugat {path}} Deleted {Șters {path}} Renamed {Redenumit {path}} Copied {Copiat {path}} TypeChanged {Tip schimbat {path}} Untracked {Neurmărit {path}} Conflicted {În conflict {path}} other {Schimbat {path}}}</value>
+  </data>
+  <data name="ChangeCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nicio modificare} one {# modificare} few {# modificări} other {# de modificări}}</value>
+  </data>
+  <data name="ChangeKindAdded" xml:space="preserve">
+    <value>Adăugat</value>
+  </data>
+  <data name="ChangeKindChanged" xml:space="preserve">
+    <value>Schimbat</value>
+  </data>
+  <data name="ChangeKindConflicted" xml:space="preserve">
+    <value>În conflict</value>
+  </data>
+  <data name="ChangeKindCopied" xml:space="preserve">
+    <value>Copiat</value>
+  </data>
+  <data name="ChangeKindDeleted" xml:space="preserve">
+    <value>Șters</value>
+  </data>
+  <data name="ChangeKindModified" xml:space="preserve">
+    <value>Modificat</value>
+  </data>
+  <data name="ChangeKindRenamed" xml:space="preserve">
+    <value>Redenumit</value>
+  </data>
+  <data name="ChangeKindTypeChanged" xml:space="preserve">
+    <value>Tip schimbat</value>
+  </data>
+  <data name="ChangeKindUntracked" xml:space="preserve">
+    <value>Neurmărit</value>
+  </data>
+  <data name="ChangeOriginDetail" xml:space="preserve">
+    <value>din {path}</value>
+  </data>
+  <data name="CheckoutWorktreeAction" xml:space="preserve">
+    <value>Creează worktree</value>
+  </data>
+  <data name="CheckoutWorktreeDescription" xml:space="preserve">
+    <value>Ramura „{branch}” este extrasă (check out) într-un nou worktree asociat la această cale.</value>
+  </data>
+  <data name="CheckoutWorktreeTitle" xml:space="preserve">
+    <value>Check out ca worktree</value>
+  </data>
+  <data name="ClientAuthenticationFailed" xml:space="preserve">
+    <value>Git nu a putut finaliza operațiunea autentificată. Verificați datele de autentificare și accesul la depozit.</value>
+  </data>
+  <data name="ClientCanceled" xml:space="preserve">
+    <value>Operațiunea a fost anulată.</value>
+  </data>
+  <data name="ClientComparisonCommitInvalid" xml:space="preserve">
+    <value>Git a returnat un commit de comparație nevalid.</value>
+  </data>
+  <data name="ClientConflictChanged" xml:space="preserve">
+    <value>Conflictul s-a modificat după deschiderea instrumentului de rezolvare. Redeschideți-l înainte de a salva o rezolvare.</value>
+  </data>
+  <data name="ClientConflictResolved" xml:space="preserve">
+    <value>Acest fișier nu mai are un conflict nerezolvat.</value>
+  </data>
+  <data name="ClientConflictTooLarge" xml:space="preserve">
+    <value>Această rezolvare depășește limita de conținut editabil de 1 MiB. Folosiți un instrument extern de îmbinare.</value>
+  </data>
+  <data name="ClientConflictUnreadable" xml:space="preserve">
+    <value>Nu s-au putut citi intrările de conflict din index.</value>
+  </data>
+  <data name="ClientConnectionFailed" xml:space="preserve">
+    <value>Conexiunea a eșuat.</value>
+  </data>
+  <data name="ClientCredentialsNotSaved" xml:space="preserve">
+    <value>Operațiunea Git a reușit, dar datele de autentificare nu au putut fi salvate.</value>
+  </data>
+  <data name="ClientExitCode" xml:space="preserve">
+    <value>Git s-a încheiat cu codul {code}.</value>
+  </data>
+  <data name="ClientFlowFinishPending" xml:space="preserve">
+    <value>O altă finalizare Git Flow este în așteptare în acest worktree. Reluați acea finalizare sau renunțați mai întâi la planul ei de finalizare.</value>
+  </data>
+  <data name="ClientFlowFinishStopped" xml:space="preserve">
+    <value>Finalizarea Git Flow s-a oprit după {count, plural, one {# pas finalizat} few {# pași finalizați} other {# de pași finalizați}}. Reluați aceeași finalizare după rezolvarea problemei. {reason}</value>
+  </data>
+  <data name="ClientFlowPlanInvalid" xml:space="preserve">
+    <value>Planul salvat de finalizare Git Flow nu este valid.</value>
+  </data>
+  <data name="ClientFlowPlanUnreadable" xml:space="preserve">
+    <value>Nu s-a putut citi planul salvat de finalizare Git Flow.</value>
+  </data>
+  <data name="ClientFlowRequestInvalid" xml:space="preserve">
+    <value>Solicitarea salvată de finalizare Git Flow nu este validă.</value>
+  </data>
+  <data name="ClientFlowResolveFirst" xml:space="preserve">
+    <value>Rezolvați și continuați sau întrerupeți operațiunea Git curentă înainte de a relua această finalizare Git Flow.</value>
+  </data>
+  <data name="ClientFlowSourceInvalid" xml:space="preserve">
+    <value>Commitul sursă Git Flow salvat nu este valid.</value>
+  </data>
+  <data name="ClientFlowSourceMoved" xml:space="preserve">
+    <value>Ramura sursă Git Flow s-a mutat după începerea finalizării. Aceasta a fost păstrată.</value>
+  </data>
+  <data name="ClientFlowStopped" xml:space="preserve">
+    <value>Git Flow s-a oprit după {count, plural, one {# pas finalizat} few {# pași finalizați} other {# de pași finalizați}}. {reason}</value>
+  </data>
+  <data name="ClientFlowTagMoved" xml:space="preserve">
+    <value>Eticheta de versiune indică deja către un alt commit. Aceasta a fost păstrată.</value>
+  </data>
+  <data name="ClientFlowTargetInvalid" xml:space="preserve">
+    <value>Commitul țintă Git Flow salvat nu este valid.</value>
+  </data>
+  <data name="ClientFlowTargetMoved" xml:space="preserve">
+    <value>Ramura țintă Git Flow s-a mutat în afara îmbinării în așteptare. Renunțați la planul de finalizare și verificați o nouă finalizare înainte de a continua.</value>
+  </data>
+  <data name="ClientFlowTopicBranchSame" xml:space="preserve">
+    <value>O ramură de tip topic Git Flow trebuie să fie diferită de ramura principală și de cea de dezvoltare.</value>
+  </data>
+  <data name="ClientFlowVersionTargetInvalid" xml:space="preserve">
+    <value>Ținta de versiune Git Flow salvată nu este validă.</value>
+  </data>
+  <data name="ClientFolderUnavailable" xml:space="preserve">
+    <value>Acel folder nu poate fi deschis pe această conexiune.</value>
+  </data>
+  <data name="ClientFolderUnreadable" xml:space="preserve">
+    <value>Asura nu a putut citi acel folder. Încercați din nou.</value>
+  </data>
+  <data name="ClientForcePushNeedsBranch" xml:space="preserve">
+    <value>Alegeți o ramură de destinație pentru force push.</value>
+  </data>
+  <data name="ClientForcePushNeedsReview" xml:space="preserve">
+    <value>Un force push necesită o ramură de destinație și commitul său remote verificat. Reîmprospătați și verificați mai întâi destinația.</value>
+  </data>
+  <data name="ClientHostingAccountNotSaved" xml:space="preserve">
+    <value>Conectarea a reușit, dar contul nu a putut fi salvat.</value>
+  </data>
+  <data name="ClientHostingAccountUnavailable" xml:space="preserve">
+    <value>Acest cont nu este disponibil în acest spațiu de lucru.</value>
+  </data>
+  <data name="ClientHostingAccountsUnreadable" xml:space="preserve">
+    <value>Asura nu a putut citi conturile de găzduire din {store}. Verificați dacă este deblocat, apoi încercați din nou.</value>
+  </data>
+  <data name="ClientHostingApiAddress" xml:space="preserve">
+    <value>Folosiți un URL de bază API HTTPS fără date de autentificare, interogare sau fragment.</value>
+  </data>
+  <data name="ClientHostingCloneMismatch" xml:space="preserve">
+    <value>Adresa de clonare nu aparține contului de găzduire selectat.</value>
+  </data>
+  <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
+    <value>Datele de autentificare stocate ale contului nu sunt valide.</value>
+  </data>
+  <data name="ClientHostingHttpStatus" xml:space="preserve">
+    <value>Furnizorul de găzduire a returnat HTTP {status}.</value>
+  </data>
+  <data name="ClientHostingListUnreadable" xml:space="preserve">
+    <value>Nu s-a putut citi lista de depozite de găzduire. Verificați conexiunea și adresa API.</value>
+  </data>
+  <data name="ClientHostingRemoveFailed" xml:space="preserve">
+    <value>Nu s-au putut elimina datele de autentificare pentru găzduire.</value>
+  </data>
+  <data name="ClientHostingResponseTooLarge" xml:space="preserve">
+    <value>Răspunsul furnizorului depășește limita browserului de depozite.</value>
+  </data>
+  <data name="ClientHostingSignInCanceled" xml:space="preserve">
+    <value>Conectarea la serviciul de găzduire a fost anulată.</value>
+  </data>
+  <data name="ClientHostingSignInFailed" xml:space="preserve">
+    <value>Conectarea la serviciul de găzduire a eșuat.</value>
+  </data>
+  <data name="ClientHostingTokenRejected" xml:space="preserve">
+    <value>Furnizorul de găzduire a respins acest token. Verificați permisiunile sale de citire a depozitelor.</value>
+  </data>
+  <data name="ClientHostingUnavailable" xml:space="preserve">
+    <value>Accesul la găzduire nu este disponibil pe această conexiune.</value>
+  </data>
+  <data name="ClientIdentityPartlySaved" xml:space="preserve">
+    <value>Nu s-a putut salva {setting}; câmpurile anterioare ar fi putut fi salvate. {reason}</value>
+  </data>
+  <data name="ClientIdentityRequired" xml:space="preserve">
+    <value>Numele și adresa de e-mail sunt obligatorii.</value>
+  </data>
+  <data name="ClientImageIndex" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="ClientImageTooLarge" xml:space="preserve">
+    <value>Imaginea depășește limita de previzualizare de 16 MiB.</value>
+  </data>
+  <data name="ClientImageWorkingTree" xml:space="preserve">
+    <value>Arbore de lucru</value>
+  </data>
+  <data name="ClientLfsForceReviewedOnly" xml:space="preserve">
+    <value>Forțarea se aplică numai deblocării unui blocaj verificat.</value>
+  </data>
+  <data name="ClientLfsLockChanged" xml:space="preserve">
+    <value>Blocajul verificat s-a modificat. Reîmprospătați blocajele înainte de a-l debloca.</value>
+  </data>
+  <data name="ClientLfsLockOwned" xml:space="preserve">
+    <value>Blocajul aparține utilizatorului {owner}. Verificați o deblocare forțată pentru a-l elimina.</value>
+  </data>
+  <data name="ClientLfsLocksInvalid" xml:space="preserve">
+    <value>Git LFS a returnat o listă de blocaje nevalidă.</value>
+  </data>
+  <data name="ClientLfsNoRemote" xml:space="preserve">
+    <value>Nu este configurat niciun remote Git pentru LFS. Adăugați un remote înainte de a descărca obiecte sau de a gestiona blocaje.</value>
+  </data>
+  <data name="ClientLfsRemoteAmbiguous" xml:space="preserve">
+    <value>Remote-ul LFS este ambiguu. Selectați un remote sau configurați remote.lfsdefault.</value>
+  </data>
+  <data name="ClientLfsRemoteGone" xml:space="preserve">
+    <value>Remote-ul LFS selectat nu mai există.</value>
+  </data>
+  <data name="ClientLfsReviewLock" xml:space="preserve">
+    <value>Selectați și verificați blocajul curent înainte de a-l debloca.</value>
+  </data>
+  <data name="ClientLfsStatusInvalid" xml:space="preserve">
+    <value>Git LFS a returnat o listă de stare nevalidă.</value>
+  </data>
+  <data name="ClientLfsUnknownOwner" xml:space="preserve">
+    <value>Proprietar necunoscut</value>
+  </data>
+  <data name="ClientNotSigned" xml:space="preserve">
+    <value>Nesemnat</value>
+  </data>
+  <data name="ClientOperationChanged" xml:space="preserve">
+    <value>Operațiunea Git s-a schimbat. Reîmprospătați înainte de a continua.</value>
+  </data>
+  <data name="ClientOperationUnreadable" xml:space="preserve">
+    <value>Nu s-a putut citi starea operațiunii Git.</value>
+  </data>
+  <data name="ClientOutputTooLarge" xml:space="preserve">
+    <value>Git a produs mai multe date de ieșire decât poate citi panoul.</value>
+  </data>
+  <data name="ClientOutputUnreadable" xml:space="preserve">
+    <value>Git a răspuns cu date de ieșire pe care Asura nu le-a putut citi. Reîmprospătați, apoi încercați din nou.</value>
+  </data>
+  <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
+    <value>Panourile Git acceptă conexiuni locale și SSH.</value>
+  </data>
+  <data name="ClientPatchDiffChanged" xml:space="preserve">
+    <value>Diff-ul s-a modificat sau nu poate fi aplicat parțial. Reîmprospătați și selectați din nou liniile.</value>
+  </data>
+  <data name="ClientPatchNeedsCanonicalDiff" xml:space="preserve">
+    <value>Acțiunile parțiale necesită diff-ul canonic de lucru. Afișați mai întâi modificările spațiilor albe.</value>
+  </data>
+  <data name="ClientPatchTooLarge" xml:space="preserve">
+    <value>Patch-ul selectat depășește limita de intrare de 1 MiB. Folosiți acțiuni pentru întregul fișier pentru această modificare.</value>
+  </data>
+  <data name="ClientPatchWrongSide" xml:space="preserve">
+    <value>Această acțiune nu se aplică părții selectate din diff.</value>
+  </data>
+  <data name="ClientRebaseHeadChanged" xml:space="preserve">
+    <value>HEAD s-a modificat după deschiderea planului de rebase. Redeschideți planul înainte de a-l aplica.</value>
+  </data>
+  <data name="ClientRebaseRangeChanged" xml:space="preserve">
+    <value>Intervalul de rebase s-a modificat după deschiderea planului. Redeschideți planul înainte de a-l aplica.</value>
+  </data>
+  <data name="ClientReflogMalformed" xml:space="preserve">
+    <value>Intrare reflog incorect formată.</value>
+  </data>
+  <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
+    <value>Depozitele Git necesită o conexiune locală sau SSH.</value>
+  </data>
+  <data name="ClientSignInCanceled" xml:space="preserve">
+    <value>Conectarea la Git a fost anulată.</value>
+  </data>
+  <data name="ClientSignatureExpired" xml:space="preserve">
+    <value>Semnătură expirată</value>
+  </data>
+  <data name="ClientSignatureInvalid" xml:space="preserve">
+    <value>Semnătură nevalidă</value>
+  </data>
+  <data name="ClientSignatureUnavailable" xml:space="preserve">
+    <value>Starea semnăturii este indisponibilă</value>
+  </data>
+  <data name="ClientSignatureUntrusted" xml:space="preserve">
+    <value>Semnătură validă; încrederea cheii este necunoscută</value>
+  </data>
+  <data name="ClientSignatureUnverified" xml:space="preserve">
+    <value>Semnătura nu a putut fi verificată</value>
+  </data>
+  <data name="ClientSignatureValid" xml:space="preserve">
+    <value>Semnătură validă</value>
+  </data>
+  <data name="ClientSigningKeyExpired" xml:space="preserve">
+    <value>Cheia de semnare a expirat</value>
+  </data>
+  <data name="ClientSigningKeyRevoked" xml:space="preserve">
+    <value>Cheia de semnare a fost revocată</value>
+  </data>
+  <data name="ClientSubmoduleGone" xml:space="preserve">
+    <value>Calea selectată nu mai este un submodul înregistrat.</value>
+  </data>
+  <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
+    <value>Git a returnat o intrare de index nevalidă pentru submodul.</value>
+  </data>
+  <data name="ClientSubmoduleIndexTooLarge" xml:space="preserve">
+    <value>Indexul submodulului a depășit limita de ieșire.</value>
+  </data>
+  <data name="ClientSubmoduleNotInitialized" xml:space="preserve">
+    <value>Inițializați submodulul înainte de a deschide sau compara reviziile sale.</value>
+  </data>
+  <data name="ClientSubmoduleReplaced" xml:space="preserve">
+    <value>Folderul submodulului a fost înlocuit sau este o legătură simbolică. Reîmprospătați înainte de a-l deschide.</value>
+  </data>
+  <data name="ClientTaskAuthenticated" xml:space="preserve">
+    <value>Git a finalizat operațiunea autentificată.</value>
+  </data>
+  <data name="ClientTaskOneIgnorePattern" xml:space="preserve">
+    <value>Introduceți un model de ignorare.</value>
+  </data>
+  <data name="ClientTaskPastePatch" xml:space="preserve">
+    <value>Lipiți mai întâi un patch.</value>
+  </data>
+  <data name="ClientTaskPatchTooLarge" xml:space="preserve">
+    <value>Acest patch depășește limita de intrare de 1 MiB.</value>
+  </data>
+  <data name="ClientTaskStatusTiming" xml:space="preserve">
+    <value>Citire stare: {milliseconds} ms</value>
+  </data>
+  <data name="ClientTimedOut" xml:space="preserve">
+    <value>Git nu a răspuns la timp.</value>
+  </data>
+  <data name="ClientTreeEntryMalformed" xml:space="preserve">
+    <value>Intrare de arbore incorect formată.</value>
+  </data>
+  <data name="ClientUnavailable" xml:space="preserve">
+    <value>Nu s-a putut porni Git pe această conexiune.</value>
+  </data>
+  <data name="CloneAction" xml:space="preserve">
+    <value>Clonează</value>
+  </data>
+  <data name="CloneChooseFolderTitle" xml:space="preserve">
+    <value>Alegeți un folder pentru clonare</value>
+  </data>
+  <data name="CloneDestinationField" xml:space="preserve">
+    <value>Cale de destinație</value>
+  </data>
+  <data name="CloneDestinationNotEmpty" xml:space="preserve">
+    <value>Acest folder nu este gol. Alegeți un folder gol sau un nume nou de folder.</value>
+  </data>
+  <data name="CloneDestinationNotEmptyUseFolder" xml:space="preserve">
+    <value>Acest folder nu este gol. Pentru a clona într-un folder nou din interiorul său, folosiți {path}.</value>
+  </data>
+  <data name="CloneFormTitle" xml:space="preserve">
+    <value>Clonare depozit</value>
+  </data>
+  <data name="CloneProtocolField" xml:space="preserve">
+    <value>Protocol</value>
+  </data>
+  <data name="CommitAccessibleSummary" xml:space="preserve">
+    <value>{subject} de {author}, {date}, {sha}</value>
+  </data>
+  <data name="CommitCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {niciun commit} one {# commit} few {# commituri} other {# de commituri}}</value>
+  </data>
+  <data name="CommitNoSubject" xml:space="preserve">
+    <value>(fără subiect)</value>
+  </data>
+  <data name="CommitSpellingTitle" xml:space="preserve">
+    <value>Ortografie commit</value>
+  </data>
+  <data name="CommitSubjectGuide" xml:space="preserve">
+    <value>{length}/{guide} caractere · doar orientativ</value>
+  </data>
+  <data name="CompareAction" xml:space="preserve">
+    <value>Compară</value>
+  </data>
+  <data name="CompareFormDetail" xml:space="preserve">
+    <value>Vizualizarea modificărilor va afișa ținta în raport cu baza.</value>
+  </data>
+  <data name="CompareFormTitle" xml:space="preserve">
+    <value>Comparare revizii</value>
+  </data>
+  <data name="ComparisonLabel" xml:space="preserve">
+    <value>Comparare {baseRevision} → {target}</value>
+  </data>
+  <data name="ComparisonLocalChanges" xml:space="preserve">
+    <value>modificări locale</value>
+  </data>
+  <data name="ConflictAcceptCurrentDeletionButton" xml:space="preserve">
+    <value>Acceptă ștergerea curentă</value>
+  </data>
+  <data name="ConflictAcceptIncomingDeletionButton" xml:space="preserve">
+    <value>Acceptă ștergerea primită</value>
+  </data>
+  <data name="ConflictBaseIdentity" xml:space="preserve">
+    <value>Obiect fișier al strămoșului comun, etapa 1: {fileObject}</value>
+  </data>
+  <data name="ConflictBaseMissing" xml:space="preserve">
+    <value>Acest fișier nu exista în strămoșul comun.</value>
+  </data>
+  <data name="ConflictBaseName" xml:space="preserve">
+    <value>Bază</value>
+  </data>
+  <data name="ConflictBaseSegment" xml:space="preserve">
+    <value>Bază</value>
+  </data>
+  <data name="ConflictBaseTab" xml:space="preserve">
+    <value>Bază</value>
+  </data>
+  <data name="ConflictBinaryPath" xml:space="preserve">
+    <value>{path} · fișier binar; păstrați o versiune sau ștergeți-l</value>
+  </data>
+  <data name="ConflictCombineCurrentAndIncomingButton" xml:space="preserve">
+    <value>Combină curentă și primită</value>
+  </data>
+  <data name="ConflictCombineTooltip" xml:space="preserve">
+    <value>Înlocuiește rezultatul cu versiunea curentă urmată de cea primită</value>
+  </data>
+  <data name="ConflictCommonAncestorFileObjectName" xml:space="preserve">
+    <value>Obiect fișier strămoș comun</value>
+  </data>
+  <data name="ConflictCommonAncestorName" xml:space="preserve">
+    <value>Strămoș comun</value>
+  </data>
+  <data name="ConflictConflictVersionName" xml:space="preserve">
+    <value>Versiune în conflict</value>
+  </data>
+  <data name="ConflictCurrentDeleted" xml:space="preserve">
+    <value>Acest fișier a fost șters în versiunea curentă.</value>
+  </data>
+  <data name="ConflictCurrentIdentity" xml:space="preserve">
+    <value>Revizie: {revision}
+Obiect fișier, etapa 2: {fileObject}</value>
+  </data>
+  <data name="ConflictCurrentName" xml:space="preserve">
+    <value>Curentă</value>
+  </data>
+  <data name="ConflictCurrentRebaseTip" xml:space="preserve">
+    <value>Ramura pe care se aplică rebase pentru „{branch}”</value>
+  </data>
+  <data name="ConflictCurrentRebaseTipNoBranch" xml:space="preserve">
+    <value>Ramura pe care se aplică rebase pentru ramura extrasă</value>
+  </data>
+  <data name="ConflictCurrentRevisionAndFileObjectName" xml:space="preserve">
+    <value>Revizia curentă și obiectul fișier</value>
+  </data>
+  <data name="ConflictCurrentSegment" xml:space="preserve">
+    <value>Curentă</value>
+  </data>
+  <data name="ConflictCurrentTab" xml:space="preserve">
+    <value>Curentă</value>
+  </data>
+  <data name="ConflictCurrentTip" xml:space="preserve">
+    <value>Versiunea de pe „{branch}”</value>
+  </data>
+  <data name="ConflictCurrentTipNoBranch" xml:space="preserve">
+    <value>Versiunea de pe ramura extrasă</value>
+  </data>
+  <data name="ConflictCurrentVersionName" xml:space="preserve">
+    <value>Versiunea curentă</value>
+  </data>
+  <data name="ConflictDeleteConfirm" xml:space="preserve">
+    <value>Șterge fișierul</value>
+  </data>
+  <data name="ConflictDeleteDetail" xml:space="preserve">
+    <value>Fișierul este eliminat din arborele de lucru, iar ștergerea este marcată ca rezolvare.</value>
+  </data>
+  <data name="ConflictDeleteFileButton" xml:space="preserve">
+    <value>Șterge fișierul…</value>
+  </data>
+  <data name="ConflictDeleteHeading" xml:space="preserve">
+    <value>Ștergeți „{name}”?</value>
+  </data>
+  <data name="ConflictDeleteNotice" xml:space="preserve">
+    <value>Ambele versiuni rămân în istoricul depozitului.</value>
+  </data>
+  <data name="ConflictIncomingDeleted" xml:space="preserve">
+    <value>Acest fișier a fost șters în versiunea primită.</value>
+  </data>
+  <data name="ConflictIncomingIdentity" xml:space="preserve">
+    <value>Revizie: {revision}
+Obiect fișier, etapa 3: {fileObject}</value>
+  </data>
+  <data name="ConflictIncomingName" xml:space="preserve">
+    <value>Primită</value>
+  </data>
+  <data name="ConflictIncomingRebaseTip" xml:space="preserve">
+    <value>Commitul care este aplicat din nou</value>
+  </data>
+  <data name="ConflictIncomingRevisionAndFileObjectName" xml:space="preserve">
+    <value>Revizia primită și obiectul fișier</value>
+  </data>
+  <data name="ConflictIncomingSegment" xml:space="preserve">
+    <value>Primită</value>
+  </data>
+  <data name="ConflictIncomingTab" xml:space="preserve">
+    <value>Primită</value>
+  </data>
+  <data name="ConflictIncomingTip" xml:space="preserve">
+    <value>Versiunea din cealaltă parte a conflictului</value>
+  </data>
+  <data name="ConflictIncomingVersionName" xml:space="preserve">
+    <value>Versiunea primită</value>
+  </data>
+  <data name="ConflictKeepCurrentButton" xml:space="preserve">
+    <value>Păstrează versiunea curentă</value>
+  </data>
+  <data name="ConflictKeepIncomingButton" xml:space="preserve">
+    <value>Păstrează versiunea primită</value>
+  </data>
+  <data name="ConflictNoIncomingCommit" xml:space="preserve">
+    <value>neasociată cu un commit primit cunoscut</value>
+  </data>
+  <data name="ConflictNotAvailable" xml:space="preserve">
+    <value>indisponibil</value>
+  </data>
+  <data name="ConflictObjectAbsent" xml:space="preserve">
+    <value>absent</value>
+  </data>
+  <data name="ConflictResolveConflictTitle" xml:space="preserve">
+    <value>Rezolvare conflict</value>
+  </data>
+  <data name="ConflictResolvedFileContentName" xml:space="preserve">
+    <value>Conținut fișier rezolvat</value>
+  </data>
+  <data name="ConflictResultName" xml:space="preserve">
+    <value>Rezultat</value>
+  </data>
+  <data name="ConflictResultSegment" xml:space="preserve">
+    <value>Rezultat</value>
+  </data>
+  <data name="ConflictResultTab" xml:space="preserve">
+    <value>Rezultat</value>
+  </data>
+  <data name="ConflictSaveAndMarkResolvedButton" xml:space="preserve">
+    <value>Salvează și marchează ca rezolvat</value>
+  </data>
+  <data name="ConflictTheFileAsItWasWhereTooltip" xml:space="preserve">
+    <value>Fișierul așa cum era în punctul în care s-au despărțit cele două părți</value>
+  </data>
+  <data name="CreateBranchAction" xml:space="preserve">
+    <value>Creează ramură</value>
+  </data>
+  <data name="CreateBranchFormDetail" xml:space="preserve">
+    <value>Creați o ramură la revizia selectată, cu check out opțional.</value>
+  </data>
+  <data name="CreateBranchFormTitle" xml:space="preserve">
+    <value>Creare ramură la revizie</value>
+  </data>
+  <data name="CreateRepositoryConnectionDetail" xml:space="preserve">
+    <value>Conexiune: {name}</value>
+  </data>
+  <data name="CredentialGitPasswordOrAccessTokenName" xml:space="preserve">
+    <value>Parolă Git sau token de acces</value>
+  </data>
+  <data name="CredentialGitUsernameName" xml:space="preserve">
+    <value>Nume de utilizator Git</value>
+  </data>
+  <data name="CredentialPasswordEmpty" xml:space="preserve">
+    <value>Introduceți o parolă sau un token.</value>
+  </data>
+  <data name="CredentialPasswordLineBreak" xml:space="preserve">
+    <value>Introduceți o parolă sau un token fără întreruperi de linie.</value>
+  </data>
+  <data name="CredentialPasswordOrAccessTokenLabel" xml:space="preserve">
+    <value>Parolă sau token de acces</value>
+  </data>
+  <data name="CredentialRejectedSubtitle" xml:space="preserve">
+    <value>Datele de autentificare salvate pentru {host} nu au funcționat. Introduceți un nume de utilizator și o parolă sau un token de acces pentru a reîncerca.</value>
+  </data>
+  <data name="CredentialSignInButton" xml:space="preserve">
+    <value>Conectează-te</value>
+  </data>
+  <data name="CredentialSignInToGitTitle" xml:space="preserve">
+    <value>Conectare la Git</value>
+  </data>
+  <data name="CredentialSubtitle" xml:space="preserve">
+    <value>Introduceți numele de utilizator și parola sau tokenul personal de acces pentru {host} pentru a continua.</value>
+  </data>
+  <data name="CredentialUsernameEmpty" xml:space="preserve">
+    <value>Introduceți un nume de utilizator.</value>
+  </data>
+  <data name="CredentialUsernameLineBreak" xml:space="preserve">
+    <value>Introduceți un nume de utilizator fără întreruperi de linie.</value>
+  </data>
+  <data name="CurrentRevisionField" xml:space="preserve">
+    <value>Revizie curentă</value>
+  </data>
+  <data name="CustomCommandArgumentsField" xml:space="preserve">
+    <value>Argumente, câte unul pe linie</value>
+  </data>
+  <data name="CustomCommandDeleteAction" xml:space="preserve">
+    <value>Șterge comanda</value>
+  </data>
+  <data name="CustomCommandDeleteChoice" xml:space="preserve">
+    <value>Șterge comanda salvată</value>
+  </data>
+  <data name="CustomCommandExecutableField" xml:space="preserve">
+    <value>Executabil</value>
+  </data>
+  <data name="CustomCommandField" xml:space="preserve">
+    <value>Comandă</value>
+  </data>
+  <data name="CustomCommandFormDetail" xml:space="preserve">
+    <value>Conexiune: {name}. Depozit: {path}. Fiecare argument este pe o linie separată. Substituenți: '{repository}', '{path}', '{revision}'. Se execută direct în folderul depozitului. Verificați înainte de executare.</value>
+  </data>
+  <data name="CustomCommandFormTitle" xml:space="preserve">
+    <value>Executare comandă de depozit</value>
+  </data>
+  <data name="CustomCommandNewChoice" xml:space="preserve">
+    <value>Comandă nouă</value>
+  </data>
+  <data name="CustomCommandOutputTitle" xml:space="preserve">
+    <value>Ieșire comandă depozit</value>
+  </data>
+  <data name="CustomCommandPickAction" xml:space="preserve">
+    <value>Continuă…</value>
+  </data>
+  <data name="CustomCommandPickDetail" xml:space="preserve">
+    <value>Alegeți o comandă salvată sau configurați una nouă.</value>
+  </data>
+  <data name="CustomCommandPickTitle" xml:space="preserve">
+    <value>Comenzi depozit</value>
+  </data>
+  <data name="CustomCommandRunAction" xml:space="preserve">
+    <value>Rulează</value>
+  </data>
+  <data name="CustomCommandRunChoice" xml:space="preserve">
+    <value>Rulează</value>
+  </data>
+  <data name="CustomCommandSaveAsField" xml:space="preserve">
+    <value>Salvează ca (opțional)</value>
+  </data>
+  <data name="CustomCommandSaveChoice" xml:space="preserve">
+    <value>Salvează fără rulare</value>
+  </data>
+  <data name="CustomCommandWhenDoneField" xml:space="preserve">
+    <value>La finalizare</value>
+  </data>
+  <data name="DiffAddedLineSummary" xml:space="preserve">
+    <value>Linie adăugată {line}: {text}</value>
+  </data>
+  <data name="DiffBinaryFileDetail" xml:space="preserve">
+    <value>Această modificare nu are comparație linie cu linie.</value>
+  </data>
+  <data name="DiffBinaryFileTitle" xml:space="preserve">
+    <value>Fișier binar</value>
+  </data>
+  <data name="DiffContextLineSummary" xml:space="preserve">
+    <value>Context, linia veche {oldLine}, linia nouă {newLine}: {text}</value>
+  </data>
+  <data name="DiffDiffLinesName" xml:space="preserve">
+    <value>Linii diff</value>
+  </data>
+  <data name="DiffDiscardLinesConfirm" xml:space="preserve">
+    <value>Renunță la selecție</value>
+  </data>
+  <data name="DiffDiscardLinesDetail" xml:space="preserve">
+    <value>Editările selectate din „{name}” revin la ultimul conținut în stage sau comis.</value>
+  </data>
+  <data name="DiffDiscardLinesDetailNoName" xml:space="preserve">
+    <value>Editările selectate din acest fișier revin la ultimul conținut în stage sau comis.</value>
+  </data>
+  <data name="DiffDiscardLinesHeading" xml:space="preserve">
+    <value>Renunțați la liniile selectate?</value>
+  </data>
+  <data name="DiffDiscardLinesNotice" xml:space="preserve">
+    <value>Nu puteți anula această acțiune.</value>
+  </data>
+  <data name="DiffDiscardSelectionButton" xml:space="preserve">
+    <value>Renunță la selecție…</value>
+  </data>
+  <data name="DiffFindInDiffName" xml:space="preserve">
+    <value>Caută în diff</value>
+  </data>
+  <data name="DiffFindInDiffWatermark" xml:space="preserve">
+    <value>Caută în diff</value>
+  </data>
+  <data name="DiffHighlightWordChangesMenu" xml:space="preserve">
+    <value>Evidențiază modificările la nivel de cuvânt</value>
+  </data>
+  <data name="DiffHowTheComparisonIsDrawnTooltip" xml:space="preserve">
+    <value>Cum este afișată comparația</value>
+  </data>
+  <data name="DiffHunkHeaderSummary" xml:space="preserve">
+    <value>Antet hunk: {text}</value>
+  </data>
+  <data name="DiffHunkSummary" xml:space="preserve">
+    <value>Hunk {number, number}: {text}</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesName" xml:space="preserve">
+    <value>Ignoră modificările spațiilor albe</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesTooltip" xml:space="preserve">
+    <value>Ignoră modificările spațiilor albe</value>
+  </data>
+  <data name="DiffNextChangeName" xml:space="preserve">
+    <value>Modificarea următoare</value>
+  </data>
+  <data name="DiffNextFileName" xml:space="preserve">
+    <value>Fișierul următor</value>
+  </data>
+  <data name="DiffNextMatchName" xml:space="preserve">
+    <value>Potrivirea următoare</value>
+  </data>
+  <data name="DiffNoDiffSelectedBody" xml:space="preserve">
+    <value>Alegeți o modificare pentru a-i compara versiunile.</value>
+  </data>
+  <data name="DiffNoDiffSelectedHeading" xml:space="preserve">
+    <value>Niciun diff selectat</value>
+  </data>
+  <data name="DiffPreviousChangeName" xml:space="preserve">
+    <value>Modificarea anterioară</value>
+  </data>
+  <data name="DiffPreviousFileName" xml:space="preserve">
+    <value>Fișierul anterior</value>
+  </data>
+  <data name="DiffPreviousMatchName" xml:space="preserve">
+    <value>Potrivirea anterioară</value>
+  </data>
+  <data name="DiffReadingDiffHeading" xml:space="preserve">
+    <value>Se citește diff-ul…</value>
+  </data>
+  <data name="DiffRemovedLineSummary" xml:space="preserve">
+    <value>Linie eliminată {line}: {text}</value>
+  </data>
+  <data name="DiffShowInvisibleCharactersMenu" xml:space="preserve">
+    <value>Afișează caracterele invizibile</value>
+  </data>
+  <data name="DiffShowWholeFileMenu" xml:space="preserve">
+    <value>Afișează întregul fișier</value>
+  </data>
+  <data name="DiffSideAddedNewLine" xml:space="preserve">
+    <value>Linie nouă adăugată {line}: {text}</value>
+  </data>
+  <data name="DiffSideBySideComparisonName" xml:space="preserve">
+    <value>Comparație alăturată</value>
+  </data>
+  <data name="DiffSideBySideComparisonTooltip" xml:space="preserve">
+    <value>Comparație alăturată</value>
+  </data>
+  <data name="DiffSideBySideDiffLinesName" xml:space="preserve">
+    <value>Linii diff alăturate</value>
+  </data>
+  <data name="DiffSideContextNewLine" xml:space="preserve">
+    <value>Linie nouă de context {line}: {text}</value>
+  </data>
+  <data name="DiffSideContextOldLine" xml:space="preserve">
+    <value>Linie veche de context {line}: {text}</value>
+  </data>
+  <data name="DiffSideRemovedOldLine" xml:space="preserve">
+    <value>Linie veche eliminată {line}: {text}</value>
+  </data>
+  <data name="DiffStageSelectionButton" xml:space="preserve">
+    <value>Adaugă selecția în stage</value>
+  </data>
+  <data name="DiffTruncatedChip" xml:space="preserve">
+    <value>Trunchiat</value>
+  </data>
+  <data name="DiffUnstageSelectionButton" xml:space="preserve">
+    <value>Scoate selecția din stage</value>
+  </data>
+  <data name="DiffViewLabel" xml:space="preserve">
+    <value>Vizualizare</value>
+  </data>
+  <data name="DiffViewName" xml:space="preserve">
+    <value>Vizualizare</value>
+  </data>
+  <data name="DiffWrapLinesMenu" xml:space="preserve">
+    <value>Încadrează liniile</value>
+  </data>
+  <data name="DiscardChangesButton" xml:space="preserve">
+    <value>{count, plural, one {Renunță la modificare} few {Renunță la modificări} other {Renunță la modificări}}</value>
+  </data>
+  <data name="DiscardChangesDetail" xml:space="preserve">
+    <value>{count, plural, one {„{path}” revine la ultimul conținut în stage sau comis; un fișier neurmărit este șters.} few {„{path}” și încă {more, number} revin la ultimul conținut în stage sau comis; fișierele neurmărite sunt șterse.} other {„{path}” și încă {more, number} revin la ultimul conținut în stage sau comis; fișierele neurmărite sunt șterse.}}</value>
+  </data>
+  <data name="DiscardChangesHeading" xml:space="preserve">
+    <value>{count, plural, one {Renunțați la această modificare?} few {Renunțați la # modificări?} other {Renunțați la # de modificări?}}</value>
+  </data>
+  <data name="DraftRestoreFailed" xml:space="preserve">
+    <value>Asura nu a putut restaura mesajul de commit pe care îl scriați.</value>
+  </data>
+  <data name="DraftSaveFailed" xml:space="preserve">
+    <value>Mesajul de commit este încă în acest panou, dar Asura nu a putut salva o copie a acestuia. Faceți commit sau copiați-l înainte de a închide panoul.</value>
+  </data>
+  <data name="EditRemoteTitle" xml:space="preserve">
+    <value>Editare remote</value>
+  </data>
+  <data name="ExecutableEmpty" xml:space="preserve">
+    <value>Introduceți numele unei comenzi, cum ar fi git, sau o cale completă.</value>
+  </data>
+  <data name="ExecutableHyphen" xml:space="preserve">
+    <value>Introduceți un nume de comandă sau o cale. Nu poate începe cu o cratimă.</value>
+  </data>
+  <data name="ExecutableLineBreak" xml:space="preserve">
+    <value>Introduceți un nume de comandă sau o cale pe o singură linie.</value>
+  </data>
+  <data name="FetchPruneOption" xml:space="preserve">
+    <value>Curăță ramurile remote șterse</value>
+  </data>
+  <data name="FileHistoryAction" xml:space="preserve">
+    <value>Afișează istoricul</value>
+  </data>
+  <data name="FileHistoryBinary" xml:space="preserve">
+    <value>Fișier binar. Folosiți comparația de imagini sau salvați această revizie.</value>
+  </data>
+  <data name="FileHistoryBlameName" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameSegment" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameTab" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryChangesName" xml:space="preserve">
+    <value>Modificări</value>
+  </data>
+  <data name="FileHistoryChangesSegment" xml:space="preserve">
+    <value>Modificări</value>
+  </data>
+  <data name="FileHistoryChangesTab" xml:space="preserve">
+    <value>Modificări</value>
+  </data>
+  <data name="FileHistoryCopyPatchButton" xml:space="preserve">
+    <value>Copiază patch</value>
+  </data>
+  <data name="FileHistoryFileHistoryTitle" xml:space="preserve">
+    <value>Istoric fișier</value>
+  </data>
+  <data name="FileHistoryFileName" xml:space="preserve">
+    <value>Fișier</value>
+  </data>
+  <data name="FileHistoryFileRevisionsName" xml:space="preserve">
+    <value>Revizii fișier</value>
+  </data>
+  <data name="FileHistoryFileSegment" xml:space="preserve">
+    <value>Fișier</value>
+  </data>
+  <data name="FileHistoryFileTab" xml:space="preserve">
+    <value>Fișier</value>
+  </data>
+  <data name="FileHistoryFolder" xml:space="preserve">
+    <value>Istoric folder. Selectați un fișier din arborele Git pentru a-i inspecta conținutul înregistrat sau informațiile blame.</value>
+  </data>
+  <data name="FileHistoryFormDetail" xml:space="preserve">
+    <value>Urmăriți un fișier urmărit de-a lungul redenumirilor.</value>
+  </data>
+  <data name="FileHistoryFormTitle" xml:space="preserve">
+    <value>Istoric fișier</value>
+  </data>
+  <data name="FileHistoryHistoryOfSelectedLinesButton" xml:space="preserve">
+    <value>Istoricul liniilor selectate…</value>
+  </data>
+  <data name="FileHistoryLineAttributionName" xml:space="preserve">
+    <value>Atribuire linii</value>
+  </data>
+  <data name="FileHistoryLoadMoreRevisionsButton" xml:space="preserve">
+    <value>Încarcă mai multe revizii</value>
+  </data>
+  <data name="FileHistoryOpenResponsibleCommitName" xml:space="preserve">
+    <value>Deschide commitul responsabil</value>
+  </data>
+  <data name="FileHistoryRevisionViewName" xml:space="preserve">
+    <value>Vizualizare revizie</value>
+  </data>
+  <data name="FileHistorySaveRevisionButton" xml:space="preserve">
+    <value>Salvează revizia…</value>
+  </data>
+  <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
+    <value>Afișează commitul în panou</value>
+  </data>
+  <data name="FileHistoryStartingRevisionName" xml:space="preserve">
+    <value>Revizie de început pentru istoricul fișierului</value>
+  </data>
+  <data name="FileHistorySubtitle" xml:space="preserve">
+    <value>Urmăriți reviziile, comparați modificările și găsiți commiturile asociate fiecărei linii.</value>
+  </data>
+  <data name="FilePathField" xml:space="preserve">
+    <value>Cale fișier</value>
+  </data>
+  <data name="FirstLineField" xml:space="preserve">
+    <value>Prima linie</value>
+  </data>
+  <data name="FolderPickerChooseButton" xml:space="preserve">
+    <value>Alege</value>
+  </data>
+  <data name="FolderSummaryCollapsed" xml:space="preserve">
+    <value>Folder {path}, restrâns</value>
+  </data>
+  <data name="FolderSummaryExpanded" xml:space="preserve">
+    <value>Folder {path}, extins</value>
+  </data>
+  <data name="ForcePushConfirm" xml:space="preserve">
+    <value>Forțează push</value>
+  </data>
+  <data name="ForcePushDetail" xml:space="preserve">
+    <value>{source} înlocuiește ramura remote. Commiturile de pe remote care nu se află în aceasta sunt eliminate de pe ramură.</value>
+  </data>
+  <data name="ForcePushEllipsisAction" xml:space="preserve">
+    <value>Forțează push…</value>
+  </data>
+  <data name="ForcePushExpectedNotice" xml:space="preserve">
+    <value>Revizie remote așteptată: {sha}. Git respinge push-ul dacă acea revizie se modifică.</value>
+  </data>
+  <data name="ForcePushHeading" xml:space="preserve">
+    <value>Forțați push către „{remote}/{branch}”?</value>
+  </data>
+  <data name="ForcePushNeedsDestination" xml:space="preserve">
+    <value>Force with lease necesită o ramură de destinație pentru a putea verifica revizia remote așteptată.</value>
+  </data>
+  <data name="ForcePushNewBranchNotice" xml:space="preserve">
+    <value>Ramura nu există încă pe remote. Git respinge push-ul dacă apare între timp.</value>
+  </data>
+  <data name="GitFlowActionContinue" xml:space="preserve">
+    <value>Continuă</value>
+  </data>
+  <data name="GitFlowActionDiscardFinish" xml:space="preserve">
+    <value>Renunță la finalizare</value>
+  </data>
+  <data name="GitFlowActionFinish" xml:space="preserve">
+    <value>Finalizează</value>
+  </data>
+  <data name="GitFlowActionHeading" xml:space="preserve">
+    <value>{action, select, Initialize {Inițializați {topic}?} Start {Începeți {topic}?} Finish {Finalizați {topic}?} Publish {Publicați {topic}?} CancelFinish {Renunțați la finalizarea pentru {topic}?} other {Continuați {topic}?}}</value>
+  </data>
+  <data name="GitFlowActionInitialize" xml:space="preserve">
+    <value>Inițializează</value>
+  </data>
+  <data name="GitFlowActionPublish" xml:space="preserve">
+    <value>Publică</value>
+  </data>
+  <data name="GitFlowActionStart" xml:space="preserve">
+    <value>Începe</value>
+  </data>
+  <data name="GitFlowBranchKindField" xml:space="preserve">
+    <value>Tip ramură</value>
+  </data>
+  <data name="GitFlowCompletedSteps" xml:space="preserve">
+    <value>{total, plural, one {{completed, number} din # pas a fost deja finalizat.} few {{completed, number} din # pași au fost deja finalizați.} other {{completed, number} din # de pași au fost deja finalizați.}}</value>
+  </data>
+  <data name="GitFlowDevelopBranchField" xml:space="preserve">
+    <value>Ramură de dezvoltare</value>
+  </data>
+  <data name="GitFlowDiscardPendingHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Renunțați la finalizarea în așteptare a funcționalității „{name}”?} Release {Renunțați la finalizarea în așteptare a versiunii „{name}”?} Hotfix {Renunțați la finalizarea în așteptare a remedierii „{name}”?} other {Renunțați la finalizarea în așteptare a ramurii „{name}”?}}</value>
+  </data>
+  <data name="GitFlowDiscardPendingNotice" xml:space="preserve">
+    <value>Aceasta elimină planul de finalizare salvat. Îmbinările finalizate și etichetele rămân. Întrerupeți separat orice operațiune Git activă.</value>
+  </data>
+  <data name="GitFlowDiscardPlanConfirm" xml:space="preserve">
+    <value>Renunță la plan</value>
+  </data>
+  <data name="GitFlowFeaturePrefixField" xml:space="preserve">
+    <value>Prefix funcționalitate</value>
+  </data>
+  <data name="GitFlowFormDetail" xml:space="preserve">
+    <value>Finalizarea îmbină ramurile de funcționalități în develop. Finalizarea unei versiuni (release) sau remedieri (hotfix) îmbină și în main și creează o etichetă de versiune. Fiecare pas se oprește în caz de eroare; rezolvați conflictele înainte de a continua.</value>
+  </data>
+  <data name="GitFlowFormTitle" xml:space="preserve">
+    <value>{action, select, Initialize {Git Flow · Inițializare} Start {Git Flow · Pornire} Finish {Git Flow · Finalizare} Publish {Git Flow · Publicare} CancelFinish {Git Flow · Renunțare la finalizare} other {Git Flow · Continuare}}</value>
+  </data>
+  <data name="GitFlowHotfixPrefixField" xml:space="preserve">
+    <value>Prefix hotfix</value>
+  </data>
+  <data name="GitFlowKindFeature" xml:space="preserve">
+    <value>Funcționalitate</value>
+  </data>
+  <data name="GitFlowKindHotfix" xml:space="preserve">
+    <value>Hotfix</value>
+  </data>
+  <data name="GitFlowKindRelease" xml:space="preserve">
+    <value>Release</value>
+  </data>
+  <data name="GitFlowMainBranchField" xml:space="preserve">
+    <value>Ramură principală</value>
+  </data>
+  <data name="GitFlowNameField" xml:space="preserve">
+    <value>Nume / versiune</value>
+  </data>
+  <data name="GitFlowPendingLabel" xml:space="preserve">
+    <value>{kind, select, Feature {Finalizare Git Flow · Feature {name} · {completed}/{total} pași finalizați} Release {Finalizare Git Flow · Release {name} · {completed}/{total} pași finalizați} Hotfix {Finalizare Git Flow · Hotfix {name} · {completed}/{total} pași finalizați} other {Finalizare Git Flow · {identifier} {name} · {completed}/{total} pași finalizați}}</value>
+  </data>
+  <data name="GitFlowPendingReadFailed" xml:space="preserve">
+    <value>Nu s-a putut citi finalizarea Git Flow</value>
+  </data>
+  <data name="GitFlowPreviewNotice" xml:space="preserve">
+    <value>Depozit: {path}
+Git Flow se oprește în caz de eroare. Rezolvați și continuați o îmbinare activă înainte de a relua acest plan salvat.</value>
+  </data>
+  <data name="GitFlowReleasePrefixField" xml:space="preserve">
+    <value>Prefix release</value>
+  </data>
+  <data name="GitFlowRemoteField" xml:space="preserve">
+    <value>Remote de publicare</value>
+  </data>
+  <data name="GitFlowResumeFinishConfirm" xml:space="preserve">
+    <value>Reia finalizarea</value>
+  </data>
+  <data name="GitFlowResumeHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Reluați finalizarea ramurii feature „{name}”?} Release {Reluați finalizarea ramurii release „{name}”?} Hotfix {Reluați finalizarea ramurii hotfix „{name}”?} other {Reluați finalizarea ramurii „{name}”?}}</value>
+  </data>
+  <data name="GitFlowReviewAction" xml:space="preserve">
+    <value>Verifică pașii…</value>
+  </data>
+  <data name="GitFlowReviewedSource" xml:space="preserve">
+    <value>Sursă verificată: {revision}</value>
+  </data>
+  <data name="GitFlowStepCheckOut" xml:space="preserve">
+    <value>Check out {branch}</value>
+  </data>
+  <data name="GitFlowStepCompleted" xml:space="preserve">
+    <value>Finalizat · {step}</value>
+  </data>
+  <data name="GitFlowStepConfigure" xml:space="preserve">
+    <value>Configurează Git Flow: principală {main}, dezvoltare {develop}</value>
+  </data>
+  <data name="GitFlowStepCreateDevelop" xml:space="preserve">
+    <value>Creează {develop} din {main} dacă nu există</value>
+  </data>
+  <data name="GitFlowStepCreateTopic" xml:space="preserve">
+    <value>Creează și fă check out pentru {topic} din {start}</value>
+  </data>
+  <data name="GitFlowStepDeleteBranch" xml:space="preserve">
+    <value>Șterge ramura locală {topic}</value>
+  </data>
+  <data name="GitFlowStepMerge" xml:space="preserve">
+    <value>Îmbină {topic} în {branch} cu un commit de îmbinare</value>
+  </data>
+  <data name="GitFlowStepPublish" xml:space="preserve">
+    <value>Trimite (push) {topic} către {remote} și setează upstream</value>
+  </data>
+  <data name="GitFlowStepTag" xml:space="preserve">
+    <value>Creează etichetă adnotată {name} la îmbinarea finalizată în main</value>
+  </data>
+  <data name="GitHostingProviderGitHub" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="GitHostingProviderGitLab" xml:space="preserve">
+    <value>GitLab</value>
+  </data>
+  <data name="GitRebaseActionDrop" xml:space="preserve">
+    <value>Elimină</value>
+  </data>
+  <data name="GitRebaseActionEdit" xml:space="preserve">
+    <value>Editează</value>
+  </data>
+  <data name="GitRebaseActionFixup" xml:space="preserve">
+    <value>Fixup</value>
+  </data>
+  <data name="GitRebaseActionPick" xml:space="preserve">
+    <value>Păstrează</value>
+  </data>
+  <data name="GitRebaseActionReword" xml:space="preserve">
+    <value>Reformulează</value>
+  </data>
+  <data name="GitRebaseActionSquash" xml:space="preserve">
+    <value>Squash</value>
+  </data>
+  <data name="HistoryActionNotice" xml:space="preserve">
+    <value>Această acțiune se aplică ramurii extrase curente, {branch}. Eventualele conflicte rămân în panou pentru a le rezolva.</value>
+  </data>
+  <data name="HistoryConfirmHeading" xml:space="preserve">
+    <value>{action, select, SoftReset {{count, plural, =1 {Resetare soft pentru {sha}?} one {Resetare soft pentru # commit?} few {Resetare soft pentru # commituri?} other {Resetare soft pentru # de commituri?}}} MixedReset {{count, plural, =1 {Resetare mixtă pentru {sha}?} one {Resetare mixtă pentru # commit?} few {Resetare mixtă pentru # commituri?} other {Resetare mixtă pentru # de commituri?}}} HardReset {{count, plural, =1 {Resetare hard pentru {sha}?} one {Resetare hard pentru # commit?} few {Resetare hard pentru # commituri?} other {Resetare hard pentru # de commituri?}}} CherryPick {{count, plural, =1 {Cherry-pick pentru {sha}?} one {Cherry-pick pentru # commit?} few {Cherry-pick pentru # commituri?} other {Cherry-pick pentru # de commituri?}}} Checkout {{count, plural, =1 {Check out pentru {sha}?} one {Check out pentru # commit?} few {Check out pentru # commituri?} other {Check out pentru # de commituri?}}} other {{count, plural, =1 {Revert pentru {sha}?} one {Revert pentru # commit?} few {Revert pentru # commituri?} other {Revert pentru # de commituri?}}}}</value>
+  </data>
+  <data name="HistoryConfirmVerb" xml:space="preserve">
+    <value>{action, select, SoftReset {Resetare soft} MixedReset {Resetare mixtă} HardReset {Resetare hard} CherryPick {Cherry-pick} Checkout {Check out} other {Revert}}</value>
+  </data>
+  <data name="HostingAccountRemoved" xml:space="preserve">
+    <value>Cont eliminat din Asura.</value>
+  </data>
+  <data name="HostingCloneRepositoryButton" xml:space="preserve">
+    <value>Clonează depozitul…</value>
+  </data>
+  <data name="HostingCloneTitle" xml:space="preserve">
+    <value>Clonare {name}</value>
+  </data>
+  <data name="HostingEnterApiAddress" xml:space="preserve">
+    <value>Introduceți URL-ul de bază API HTTPS al furnizorului.</value>
+  </data>
+  <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
+    <value>Filtrează depozitele de găzduire</value>
+  </data>
+  <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
+    <value>Filtrează depozitele</value>
+  </data>
+  <data name="HostingHostingAccountName" xml:space="preserve">
+    <value>Cont de găzduire</value>
+  </data>
+  <data name="HostingHostingProviderName" xml:space="preserve">
+    <value>Furnizor de găzduire</value>
+  </data>
+  <data name="HostingHostingRepositoriesName" xml:space="preserve">
+    <value>Depozite de găzduire</value>
+  </data>
+  <data name="HostingLoadHint" xml:space="preserve">
+    <value>Alegeți Încarcă depozitele pentru a lista depozitele acestui cont.</value>
+  </data>
+  <data name="HostingLoadMoreButton" xml:space="preserve">
+    <value>Încarcă mai multe</value>
+  </data>
+  <data name="HostingLoadRepositoriesButton" xml:space="preserve">
+    <value>Încarcă depozitele</value>
+  </data>
+  <data name="HostingLoadStarredHint" xml:space="preserve">
+    <value>Alegeți Încarcă depozitele pentru a lista depozitele marcate cu stea ale acestui cont.</value>
+  </data>
+  <data name="HostingNoMatches" xml:space="preserve">
+    <value>Niciun depozit nu se potrivește cu „{filter}”.</value>
+  </data>
+  <data name="HostingNoRepositories" xml:space="preserve">
+    <value>Acest cont nu are depozite.</value>
+  </data>
+  <data name="HostingNoStarred" xml:space="preserve">
+    <value>Acest cont nu a marcat niciun depozit cu stea.</value>
+  </data>
+  <data name="HostingPrivateLabel" xml:space="preserve">
+    <value>Privat</value>
+  </data>
+  <data name="HostingProviderAPIBaseURLName" xml:space="preserve">
+    <value>URL de bază API al furnizorului</value>
+  </data>
+  <data name="HostingRemoveAccountButton" xml:space="preserve">
+    <value>Elimină contul…</value>
+  </data>
+  <data name="HostingRemoveAccountConfirm" xml:space="preserve">
+    <value>Elimină contul</value>
+  </data>
+  <data name="HostingRemoveAccountDetail" xml:space="preserve">
+    <value>Asura uită acest cont {provider} și îi șterge tokenul din {store}.</value>
+  </data>
+  <data name="HostingRemoveAccountHeading" xml:space="preserve">
+    <value>Eliminați „{username}” din Asura?</value>
+  </data>
+  <data name="HostingRemoveAccountNotice" xml:space="preserve">
+    <value>Contul de pe serverul de găzduire nu este modificat. Conectați-vă din nou pentru a-l readăuga.</value>
+  </data>
+  <data name="HostingRepositoriesMoreAvailable" xml:space="preserve">
+    <value>{repositories} · mai multe disponibile</value>
+  </data>
+  <data name="HostingRequestCanceled" xml:space="preserve">
+    <value>Solicitarea depozitului a fost anulată sau a expirat.</value>
+  </data>
+  <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
+    <value>Cont de găzduire salvat</value>
+  </data>
+  <data name="HostingSignInButton" xml:space="preserve">
+    <value>Conectează-te…</value>
+  </data>
+  <data name="HostingSignInHint" xml:space="preserve">
+    <value>Conectați-vă la un cont de găzduire pentru a-i lista depozitele.</value>
+  </data>
+  <data name="HostingStarredOnlyOption" xml:space="preserve">
+    <value>Doar cu stea</value>
+  </data>
+  <data name="HostingSubtitle" xml:space="preserve">
+    <value>Răsfoiți depozitele și proiectele marcate cu stea ale contului dvs. Datele de autentificare rămân în {store}, iar solicitările folosesc ruta de rețea a conexiunii.</value>
+  </data>
+  <data name="HostingTitle" xml:space="preserve">
+    <value>Conturi de găzduire și depozite</value>
+  </data>
+  <data name="IdentityFormDetail" xml:space="preserve">
+    <value>Acestea sunt setările Git active, inclusiv valorile globale. Suprascrierile de depozit se aplică numai acestui depozit. Dacă semnarea eșuează, mesajul de commit este păstrat.</value>
+  </data>
+  <data name="IdentityFormTitle" xml:space="preserve">
+    <value>Identitate și semnare depozit</value>
+  </data>
+  <data name="IdentityInheritGlobal" xml:space="preserve">
+    <value>Moștenește setările globale</value>
+  </data>
+  <data name="IdentityRepositoryOverrides" xml:space="preserve">
+    <value>Suprascrieri depozit</value>
+  </data>
+  <data name="IdentitySourceField" xml:space="preserve">
+    <value>Sursă setări</value>
+  </data>
+  <data name="IgnoreFilesAction" xml:space="preserve">
+    <value>Adaugă în .gitignore</value>
+  </data>
+  <data name="IgnoreFilesFormDetail" xml:space="preserve">
+    <value>Adăugați acest model la sfârșitul fișierului .gitignore. Fișierele deja urmărite rămân urmărite.</value>
+  </data>
+  <data name="IgnoreFilesFormTitle" xml:space="preserve">
+    <value>Ignorare fișiere de lucru</value>
+  </data>
+  <data name="IgnorePatternField" xml:space="preserve">
+    <value>Model de ignorare</value>
+  </data>
+  <data name="ImageDiffChangedPixels" xml:space="preserve">
+    <value>Pixeli modificați în previzualizarea afișată, inclusiv transparența</value>
+  </data>
+  <data name="ImageDiffComparing" xml:space="preserve">
+    <value>Se compară pixelii previzualizării…</value>
+  </data>
+  <data name="ImageDiffComparisonUnavailable" xml:space="preserve">
+    <value>Compararea pixelilor necesită dimensiuni identice și cel mult patru milioane de pixeli.</value>
+  </data>
+  <data name="ImageDiffDescription" xml:space="preserve">
+    <value>{width} × {height}, {bytes, plural, one {# octet} few {# octeți} other {# de octeți}} · {format}</value>
+  </data>
+  <data name="ImageDiffDownloadLFSObjectsButton" xml:space="preserve">
+    <value>Descarcă obiectele LFS</value>
+  </data>
+  <data name="ImageDiffFormatFallback" xml:space="preserve">
+    <value>imagine</value>
+  </data>
+  <data name="ImageDiffImageComparisonModeName" xml:space="preserve">
+    <value>Mod de comparare a imaginilor</value>
+  </data>
+  <data name="ImageDiffImageOverlayOpacityName" xml:space="preserve">
+    <value>Opacitate suprapunere imagine</value>
+  </data>
+  <data name="ImageDiffImageZoomName" xml:space="preserve">
+    <value>Zoom imagine</value>
+  </data>
+  <data name="ImageDiffInfo" xml:space="preserve">
+    <value>Înainte: {before} · După: {after}</value>
+  </data>
+  <data name="ImageDiffLfsPointer" xml:space="preserve">
+    <value>în Git LFS, nedescărcat</value>
+  </data>
+  <data name="ImageDiffModeOnionSkin" xml:space="preserve">
+    <value>Suprapunere transparentă</value>
+  </data>
+  <data name="ImageDiffModePixelDifference" xml:space="preserve">
+    <value>Diferență de pixeli</value>
+  </data>
+  <data name="ImageDiffModeSideBySide" xml:space="preserve">
+    <value>Alăturat</value>
+  </data>
+  <data name="ImageDiffModeSwipe" xml:space="preserve">
+    <value>Glisare</value>
+  </data>
+  <data name="ImageDiffNoPreview" xml:space="preserve">
+    <value>prea mare pentru previzualizare sau nu este o imagine acceptată</value>
+  </data>
+  <data name="ImageDiffNone" xml:space="preserve">
+    <value>niciuna</value>
+  </data>
+  <data name="ImageDiffUnreadable" xml:space="preserve">
+    <value>Acest fișier nu poate fi afișat ca imagine. Dacă este stocat în Git LFS, descărcați-l cu Instrumente › Git LFS › Descarcă obiectele din checkout.</value>
+  </data>
+  <data name="IncomingRevisionField" xml:space="preserve">
+    <value>Revizie primită</value>
+  </data>
+  <data name="InitAction" xml:space="preserve">
+    <value>Inițializează</value>
+  </data>
+  <data name="InitChooseFolderTitle" xml:space="preserve">
+    <value>Alegeți un folder de inițializat</value>
+  </data>
+  <data name="InitFormTitle" xml:space="preserve">
+    <value>Inițializare depozit</value>
+  </data>
+  <data name="InitialBranchField" xml:space="preserve">
+    <value>Ramură inițială</value>
+  </data>
+  <data name="IssueActionNotStarted" xml:space="preserve">
+    <value>Acțiunea Git nu a pornit</value>
+  </data>
+  <data name="IssueBrowseRepositories" xml:space="preserve">
+    <value>Nu s-au putut răsfoi depozitele</value>
+  </data>
+  <data name="IssueChooseLines" xml:space="preserve">
+    <value>Alegeți linii</value>
+  </data>
+  <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
+    <value>Depozit clonat, dar nu s-au putut salva datele de autentificare</value>
+  </data>
+  <data name="IssueCloneRepository" xml:space="preserve">
+    <value>Nu s-a putut clona depozitul</value>
+  </data>
+  <data name="IssueCommitSavedPushFailed" xml:space="preserve">
+    <value>Commit salvat; push-ul a eșuat</value>
+  </data>
+  <data name="IssueCompareRevisions" xml:space="preserve">
+    <value>Nu s-au putut compara reviziile</value>
+  </data>
+  <data name="IssueCreateRepository" xml:space="preserve">
+    <value>Nu s-a putut crea depozitul</value>
+  </data>
+  <data name="IssueDraftStorage" xml:space="preserve">
+    <value>Stocarea ciornelor este indisponibilă</value>
+  </data>
+  <data name="IssueExportStash" xml:space="preserve">
+    <value>Nu s-a putut exporta stash-ul</value>
+  </data>
+  <data name="IssueFindCommit" xml:space="preserve">
+    <value>Nu s-a putut găsi commitul</value>
+  </data>
+  <data name="IssueGitUnavailable" xml:space="preserve">
+    <value>Git indisponibil</value>
+  </data>
+  <data name="IssueInitializeRepository" xml:space="preserve">
+    <value>Nu s-a putut inițializa depozitul</value>
+  </data>
+  <data name="IssueInspectStash" xml:space="preserve">
+    <value>Nu s-a putut inspecta stash-ul</value>
+  </data>
+  <data name="IssueOpenRepository" xml:space="preserve">
+    <value>Nu s-a putut deschide depozitul</value>
+  </data>
+  <data name="IssueOperationCanceled" xml:space="preserve">
+    <value>Operațiune Git anulată</value>
+  </data>
+  <data name="IssueOperationCanceledDetail" xml:space="preserve">
+    <value>Operațiune anulată. Depozitul a fost reîmprospătat; verifică starea lui înainte de a reîncerca.</value>
+  </data>
+  <data name="IssueOperationFailed" xml:space="preserve">
+    <value>Operațiunea Git a eșuat</value>
+  </data>
+  <data name="IssuePatchIncomplete" xml:space="preserve">
+    <value>Patchul este incomplet</value>
+  </data>
+  <data name="IssuePlanRebase" xml:space="preserve">
+    <value>Nu s-a putut planifica rebase-ul</value>
+  </data>
+  <data name="IssuePrepareRebase" xml:space="preserve">
+    <value>Nu se poate pregăti rebase-ul</value>
+  </data>
+  <data name="IssueReadCommit" xml:space="preserve">
+    <value>Nu s-a putut citi commitul</value>
+  </data>
+  <data name="IssueReadConflict" xml:space="preserve">
+    <value>Nu s-a putut citi conflictul</value>
+  </data>
+  <data name="IssueReadDiff" xml:space="preserve">
+    <value>Nu s-a putut citi difful</value>
+  </data>
+  <data name="IssueReadFile" xml:space="preserve">
+    <value>Nu s-a putut citi fișierul</value>
+  </data>
+  <data name="IssueReadGitFlowSettings" xml:space="preserve">
+    <value>Nu s-au putut citi setările Git Flow</value>
+  </data>
+  <data name="IssueReadHistory" xml:space="preserve">
+    <value>Nu s-a putut citi istoricul</value>
+  </data>
+  <data name="IssueReadIdentity" xml:space="preserve">
+    <value>Nu s-a putut citi identitatea Git</value>
+  </data>
+  <data name="IssueReadOperationState" xml:space="preserve">
+    <value>Nu s-a putut citi starea operațiunii</value>
+  </data>
+  <data name="IssueReadPatch" xml:space="preserve">
+    <value>Nu s-a putut citi patchul</value>
+  </data>
+  <data name="IssueReadRebaseHead" xml:space="preserve">
+    <value>Nu s-a putut citi HEAD pentru rebase</value>
+  </data>
+  <data name="IssueReadRebaseMessage" xml:space="preserve">
+    <value>Nu s-a putut citi mesajul commitului de rebase</value>
+  </data>
+  <data name="IssueReadRebaseRange" xml:space="preserve">
+    <value>Nu s-a putut citi intervalul de rebase</value>
+  </data>
+  <data name="IssueReadReflog" xml:space="preserve">
+    <value>Nu s-a putut citi reflogul</value>
+  </data>
+  <data name="IssueReadStagedChanges" xml:space="preserve">
+    <value>Nu s-au putut citi modificările din stage</value>
+  </data>
+  <data name="IssueReadStatistics" xml:space="preserve">
+    <value>Nu s-au putut citi statisticile</value>
+  </data>
+  <data name="IssueReadTree" xml:space="preserve">
+    <value>Nu s-a putut citi arborele</value>
+  </data>
+  <data name="IssueRecentRepositories" xml:space="preserve">
+    <value>Depozitele recente sunt indisponibile</value>
+  </data>
+  <data name="IssueRepositoryCreationCanceled" xml:space="preserve">
+    <value>Crearea depozitului a fost anulată</value>
+  </data>
+  <data name="IssueSearchHistory" xml:space="preserve">
+    <value>Nu s-a putut căuta în istoric</value>
+  </data>
+  <data name="IssueStagedDiffTooLarge" xml:space="preserve">
+    <value>Difful din stage este prea mare</value>
+  </data>
+  <data name="IssueStashNoNewFiles" xml:space="preserve">
+    <value>Acest stash nu are o revizie pentru fișiere noi</value>
+  </data>
+  <data name="IssueTrustRepository" xml:space="preserve">
+    <value>Nu s-a putut acorda încredere depozitului</value>
+  </data>
+  <data name="LastLineField" xml:space="preserve">
+    <value>Ultima linie</value>
+  </data>
+  <data name="LfsChangedFilesSegment" xml:space="preserve">
+    <value>Fișiere modificate</value>
+  </data>
+  <data name="LfsChangedLFSFilesName" xml:space="preserve">
+    <value>Fișiere LFS modificate</value>
+  </data>
+  <data name="LfsChangedLFSFilesTab" xml:space="preserve">
+    <value>Fișiere LFS modificate</value>
+  </data>
+  <data name="LfsEnterPath" xml:space="preserve">
+    <value>Introdu calea fișierului de blocat.</value>
+  </data>
+  <data name="LfsFilePathToLockName" xml:space="preserve">
+    <value>Calea fișierului de blocat</value>
+  </data>
+  <data name="LfsFilePathToLockWatermark" xml:space="preserve">
+    <value>Calea fișierului de blocat</value>
+  </data>
+  <data name="LfsForceUnlockConfirm" xml:space="preserve">
+    <value>Deblochează forțat</value>
+  </data>
+  <data name="LfsForceUnlockDetail" xml:space="preserve">
+    <value>Proprietar: {owner}
+ID blocare: {id}
+Remote: {remote}</value>
+  </data>
+  <data name="LfsForceUnlockHeading" xml:space="preserve">
+    <value>Deblochezi forțat „{path}”?</value>
+  </data>
+  <data name="LfsForceUnlockNotice" xml:space="preserve">
+    <value>Această acțiune elimină blocarea chiar dacă aparține altui cont, iar munca acelei persoane asupra fișierului nu va mai fi protejată.</value>
+  </data>
+  <data name="LfsForceUnlockSelectedButton" xml:space="preserve">
+    <value>Deblochează forțat selecția…</value>
+  </data>
+  <data name="LfsLFSRemoteName" xml:space="preserve">
+    <value>Remote LFS</value>
+  </data>
+  <data name="LfsLFSStatusAndPendingUploadsName" xml:space="preserve">
+    <value>Stare LFS și încărcări în așteptare</value>
+  </data>
+  <data name="LfsLFSViewName" xml:space="preserve">
+    <value>Vizualizare LFS</value>
+  </data>
+  <data name="LfsLockChangeFailed" xml:space="preserve">
+    <value>Nu s-a putut modifica blocarea. Reîmprospătează, apoi încearcă din nou.</value>
+  </data>
+  <data name="LfsLockFileButton" xml:space="preserve">
+    <value>Blochează fișierul</value>
+  </data>
+  <data name="LfsLockIdTooltip" xml:space="preserve">
+    <value>ID blocare {id}</value>
+  </data>
+  <data name="LfsLockOther" xml:space="preserve">
+    <value>Blocarea altui cont</value>
+  </data>
+  <data name="LfsLockOwnerUnknown" xml:space="preserve">
+    <value>Proprietar necunoscut</value>
+  </data>
+  <data name="LfsLockYours" xml:space="preserve">
+    <value>Blocarea ta</value>
+  </data>
+  <data name="LfsLocksName" xml:space="preserve">
+    <value>Blocări</value>
+  </data>
+  <data name="LfsLocksSegment" xml:space="preserve">
+    <value>Blocări</value>
+  </data>
+  <data name="LfsLocksTab" xml:space="preserve">
+    <value>Blocări</value>
+  </data>
+  <data name="LfsNoLocks" xml:space="preserve">
+    <value>Nicio blocare pe acest remote.</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryName" xml:space="preserve">
+    <value>Încărcări în așteptare și rezumat</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryTab" xml:space="preserve">
+    <value>Încărcări în așteptare și rezumat</value>
+  </data>
+  <data name="LfsSubtitle" xml:space="preserve">
+    <value>Blocările sunt verificate pe remote. Poți debloca doar fișierele deținute de contul tău.</value>
+  </data>
+  <data name="LfsSummarySegment" xml:space="preserve">
+    <value>Rezumat</value>
+  </data>
+  <data name="LfsTitle" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="LfsUnlockSelectedButton" xml:space="preserve">
+    <value>Deblochează selecția</value>
+  </data>
+  <data name="LfsVerifiedLFSLocksName" xml:space="preserve">
+    <value>Blocări LFS verificate</value>
+  </data>
+  <data name="LineHistoryFormDetail" xml:space="preserve">
+    <value>Urmărește aceste linii din {path} pornind de la revizia selectată.</value>
+  </data>
+  <data name="LineHistoryFormTitle" xml:space="preserve">
+    <value>Istoric linii</value>
+  </data>
+  <data name="LineNumberTooSmall" xml:space="preserve">
+    <value>Introdu un număr de linie cel puțin egal cu 1.</value>
+  </data>
+  <data name="LineRangePathEmpty" xml:space="preserve">
+    <value>Introdu calea unui fișier din depozit.</value>
+  </data>
+  <data name="LineRangePathOutside" xml:space="preserve">
+    <value>Introdu calea fișierului din interiorul depozitului, cum ar fi src/app.cs.</value>
+  </data>
+  <data name="LineRangeReversed" xml:space="preserve">
+    <value>Introdu o ultimă linie cel puțin egală cu prima linie.</value>
+  </data>
+  <data name="LinesNotSelectedDetail" xml:space="preserve">
+    <value>Selectează mai întâi linii modificate sau un antet de hunk.</value>
+  </data>
+  <data name="LocalBranchField" xml:space="preserve">
+    <value>Ramură locală</value>
+  </data>
+  <data name="LocalConnectionName" xml:space="preserve">
+    <value>Local</value>
+  </data>
+  <data name="MainlineAction" xml:space="preserve">
+    <value>Folosește părintele</value>
+  </data>
+  <data name="MainlineField" xml:space="preserve">
+    <value>Părinte principal (mainline)</value>
+  </data>
+  <data name="MainlineFormDetail" xml:space="preserve">
+    <value>Modificările sunt calculate față de acest părinte al fiecărui commit de merge selectat. Părintele 1 urmărește ramura care a primit merge-ul. Commiturile selectate rulează ca o singură secvență și se opresc la conflicte.</value>
+  </data>
+  <data name="MainlineFormTitle" xml:space="preserve">
+    <value>Alege părintele de merge</value>
+  </data>
+  <data name="MainlineRootCommitDetail" xml:space="preserve">
+    <value>Un commit rădăcină și commiturile de merge nu pot împărți aceeași alegere de părinte principal. Aplică commitul rădăcină separat.</value>
+  </data>
+  <data name="MainlineRootCommitTitle" xml:space="preserve">
+    <value>Alege o altă secvență de commituri</value>
+  </data>
+  <data name="MergeAction" xml:space="preserve">
+    <value>Merge</value>
+  </data>
+  <data name="MergeBranchField" xml:space="preserve">
+    <value>Ramură pentru merge</value>
+  </data>
+  <data name="MergeFormDetail" xml:space="preserve">
+    <value>Această acțiune face merge în ramura curentă și rescrie arborele de lucru. Fișierele în conflict rămân marcate ca atare până le rezolvi și faci commit.</value>
+  </data>
+  <data name="MergeFormTitle" xml:space="preserve">
+    <value>Merge în „{branch}”</value>
+  </data>
+  <data name="MessageField" xml:space="preserve">
+    <value>Mesaj</value>
+  </data>
+  <data name="NetworkAction" xml:space="preserve">
+    <value>{action, select, Fetch {Fetch} Pull {Pull} other {Push}}</value>
+  </data>
+  <data name="NetworkFormDetail" xml:space="preserve">
+    <value>Depozit: {path}. Verifică sursa și destinația înainte de a continua.</value>
+  </data>
+  <data name="NetworkIncludeTagsOption" xml:space="preserve">
+    <value>Include tagurile</value>
+  </data>
+  <data name="NewBranchDescription" xml:space="preserve">
+    <value>Ramura este creată la HEAD și activată. Git validează numele.</value>
+  </data>
+  <data name="NewBranchNameField" xml:space="preserve">
+    <value>Nume ramură nouă (opțional)</value>
+  </data>
+  <data name="NewBranchTitle" xml:space="preserve">
+    <value>Ramură nouă</value>
+  </data>
+  <data name="NoLinkedWorktreesDetail" xml:space="preserve">
+    <value>Acest depozit are doar worktree-ul principal, pe care Git nu îl blochează și nu îl elimină. Adaugă mai întâi un worktree.</value>
+  </data>
+  <data name="NoLinkedWorktreesTitle" xml:space="preserve">
+    <value>Niciun worktree asociat</value>
+  </data>
+  <data name="OpenContextFileMissing" xml:space="preserve">
+    <value>Fișierul selectat nu se află în arborele de lucru curent.</value>
+  </data>
+  <data name="OpenContextNoRepository" xml:space="preserve">
+    <value>Deschide un depozit Git înainte de a-i deschide fișierele sau terminalul.</value>
+  </data>
+  <data name="OpenRepositoryPickerTitle" xml:space="preserve">
+    <value>Deschide depozit</value>
+  </data>
+  <data name="OperationInProgress" xml:space="preserve">
+    <value>{kind, select, Normal {Normal în curs · {files}} Merge {Merge în curs · {files}} Rebase {Rebase în curs · {files}} CherryPick {CherryPick în curs · {files}} Revert {Revert în curs · {files}} other {Bisect în curs · {files}}}</value>
+  </data>
+  <data name="OutputGitOperationOutputName" xml:space="preserve">
+    <value>Rezultat operațiune Git</value>
+  </data>
+  <data name="OutputSaveButton" xml:space="preserve">
+    <value>Salvează…</value>
+  </data>
+  <data name="OutputSavePickerTitle" xml:space="preserve">
+    <value>Salvează rezultatul Git</value>
+  </data>
+  <data name="PanelAbortButton" xml:space="preserve">
+    <value>Abandonează…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesButton" xml:space="preserve">
+    <value>Conturi și depozite…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesMenu" xml:space="preserve">
+    <value>Conturi și depozite…</value>
+  </data>
+  <data name="PanelActivityLogMenu" xml:space="preserve">
+    <value>Jurnal de activitate…</value>
+  </data>
+  <data name="PanelAddIgnorePatternMenu" xml:space="preserve">
+    <value>Adaugă model de ignorare…</value>
+  </data>
+  <data name="PanelAddRemoteName" xml:space="preserve">
+    <value>Adaugă remote</value>
+  </data>
+  <data name="PanelAddRemoteTooltip" xml:space="preserve">
+    <value>Adaugă remote…</value>
+  </data>
+  <data name="PanelAddSubmoduleMenu" xml:space="preserve">
+    <value>Adaugă submodul…</value>
+  </data>
+  <data name="PanelAddWorktreeMenu" xml:space="preserve">
+    <value>Adaugă worktree…</value>
+  </data>
+  <data name="PanelAllCommitsLabel" xml:space="preserve">
+    <value>Toate commiturile</value>
+  </data>
+  <data name="PanelAllCommitsName" xml:space="preserve">
+    <value>Toate commiturile</value>
+  </data>
+  <data name="PanelAllCommitsSegment" xml:space="preserve">
+    <value>Toate commiturile</value>
+  </data>
+  <data name="PanelAmendOption" xml:space="preserve">
+    <value>Amend</value>
+  </data>
+  <data name="PanelApplyPatchMenu" xml:space="preserve">
+    <value>Aplică patch…</value>
+  </data>
+  <data name="PanelAuthorLabel" xml:space="preserve">
+    <value>Autor</value>
+  </data>
+  <data name="PanelBadButton" xml:space="preserve">
+    <value>Rău</value>
+  </data>
+  <data name="PanelBinaryFileDetail" xml:space="preserve">
+    <value>Acest fișier nu are previzualizare text.</value>
+  </data>
+  <data name="PanelBinaryFileTitle" xml:space="preserve">
+    <value>Fișier binar</value>
+  </data>
+  <data name="PanelBranchLabel" xml:space="preserve">
+    <value>Ramură</value>
+  </data>
+  <data name="PanelBranchMenuTooltip" xml:space="preserve">
+    <value>Comenzi pentru ramuri, istoric și worktree-uri</value>
+  </data>
+  <data name="PanelBranchName" xml:space="preserve">
+    <value>Ramură</value>
+  </data>
+  <data name="PanelBranchesLabel" xml:space="preserve">
+    <value>Ramuri</value>
+  </data>
+  <data name="PanelBranchesName" xml:space="preserve">
+    <value>Ramuri</value>
+  </data>
+  <data name="PanelCancelOperationButton" xml:space="preserve">
+    <value>Anulează operațiunea</value>
+  </data>
+  <data name="PanelChangesSegment" xml:space="preserve">
+    <value>Modificări</value>
+  </data>
+  <data name="PanelChooseRepositoryFolderName" xml:space="preserve">
+    <value>Alege dosarul depozitului</value>
+  </data>
+  <data name="PanelCloneButton" xml:space="preserve">
+    <value>Clonează…</value>
+  </data>
+  <data name="PanelCloseGitPanelCloseName" xml:space="preserve">
+    <value>Închide panoul Git</value>
+  </data>
+  <data name="PanelCommitButton" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="PanelCommitChangesName" xml:space="preserve">
+    <value>Modificări commit</value>
+  </data>
+  <data name="PanelCommitDescriptionName" xml:space="preserve">
+    <value>Descriere commit</value>
+  </data>
+  <data name="PanelCommitDetailViewName" xml:space="preserve">
+    <value>Vizualizare detalii commit</value>
+  </data>
+  <data name="PanelCommitFileTreeName" xml:space="preserve">
+    <value>Arbore de fișiere al commitului</value>
+  </data>
+  <data name="PanelCommitHistoryName" xml:space="preserve">
+    <value>Istoric commituri</value>
+  </data>
+  <data name="PanelCommitSegment" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="PanelCommitSignatureMenu" xml:space="preserve">
+    <value>Semnătură commit…</value>
+  </data>
+  <data name="PanelCommitSubjectName" xml:space="preserve">
+    <value>Subiect commit</value>
+  </data>
+  <data name="PanelCommitSubjectWatermark" xml:space="preserve">
+    <value>Subiect commit</value>
+  </data>
+  <data name="PanelCompareRevisionsMenu" xml:space="preserve">
+    <value>Compară revizii…</value>
+  </data>
+  <data name="PanelCopySelectedPatchMenu" xml:space="preserve">
+    <value>Copiază patchul selectat</value>
+  </data>
+  <data name="PanelCreateTagName" xml:space="preserve">
+    <value>Creează tag</value>
+  </data>
+  <data name="PanelCreateTagTooltip" xml:space="preserve">
+    <value>Creează tag…</value>
+  </data>
+  <data name="PanelCurrentBranchTooltip" xml:space="preserve">
+    <value>Ramura curentă</value>
+  </data>
+  <data name="PanelDescriptionOptionalWatermark" xml:space="preserve">
+    <value>Descriere (opțional)</value>
+  </data>
+  <data name="PanelDiffToolMenu" xml:space="preserve">
+    <value>Instrument de diff…</value>
+  </data>
+  <data name="PanelDiffToolTooltip" xml:space="preserve">
+    <value>Compară selecția în instrumentul de diff configurat</value>
+  </data>
+  <data name="PanelDiscardPendingFinishMenu" xml:space="preserve">
+    <value>Renunță la finalizarea în așteptare…</value>
+  </data>
+  <data name="PanelDiscardPendingPlanButton" xml:space="preserve">
+    <value>Renunță la planul în așteptare…</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesName" xml:space="preserve">
+    <value>Renunță la modificările selectate</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesTooltip" xml:space="preserve">
+    <value>Renunță la modificările selectate</value>
+  </data>
+  <data name="PanelDownloadCheckoutObjectsMenu" xml:space="preserve">
+    <value>Descarcă obiectele de checkout</value>
+  </data>
+  <data name="PanelExpandFolderName" xml:space="preserve">
+    <value>Extinde dosarul</value>
+  </data>
+  <data name="PanelExportPatchMenu" xml:space="preserve">
+    <value>Exportă patch…</value>
+  </data>
+  <data name="PanelFetchMenu" xml:space="preserve">
+    <value>Fetch…</value>
+  </data>
+  <data name="PanelFetchObjectsMenu" xml:space="preserve">
+    <value>Preia obiecte (Fetch)</value>
+  </data>
+  <data name="PanelFileHistoryAndBlameMenu" xml:space="preserve">
+    <value>Istoric fișier și Blame…</value>
+  </data>
+  <data name="PanelFileTreeSegment" xml:space="preserve">
+    <value>Arbore de fișiere</value>
+  </data>
+  <data name="PanelFilesMenu" xml:space="preserve">
+    <value>Fișiere</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsName" xml:space="preserve">
+    <value>Filtrează ramurile și tagurile</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsWatermark" xml:space="preserve">
+    <value>Filtrează ramurile și tagurile</value>
+  </data>
+  <data name="PanelFinishMenu" xml:space="preserve">
+    <value>Finalizează…</value>
+  </data>
+  <data name="PanelFooterConnection" xml:space="preserve">
+    <value>Conexiune · {name}</value>
+  </data>
+  <data name="PanelFooterGitUser" xml:space="preserve">
+    <value>· git ca {user}</value>
+  </data>
+  <data name="PanelGitFlowMenu" xml:space="preserve">
+    <value>Git Flow</value>
+  </data>
+  <data name="PanelGitLFSMenu" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="PanelGitPanelName" xml:space="preserve">
+    <value>Panou Git</value>
+  </data>
+  <data name="PanelGitSettingsMenu" xml:space="preserve">
+    <value>Setări Git…</value>
+  </data>
+  <data name="PanelGitSettingsTooltip" xml:space="preserve">
+    <value>Setări Git partajate de toate panourile Git</value>
+  </data>
+  <data name="PanelGoodButton" xml:space="preserve">
+    <value>Bun</value>
+  </data>
+  <data name="PanelInitializeButton" xml:space="preserve">
+    <value>Inițializează…</value>
+  </data>
+  <data name="PanelInitializeMenu" xml:space="preserve">
+    <value>Inițializează…</value>
+  </data>
+  <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
+    <value>Inițializează submodulele…</value>
+  </data>
+  <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
+    <value>Rebase interactiv…</value>
+  </data>
+  <data name="PanelInvestigateMenu" xml:space="preserve">
+    <value>Investighează</value>
+  </data>
+  <data name="PanelLineHistoryMenu" xml:space="preserve">
+    <value>Istoric linii…</value>
+  </data>
+  <data name="PanelLoadMoreCommitsButton" xml:space="preserve">
+    <value>Încarcă mai multe commituri</value>
+  </data>
+  <data name="PanelLocalChangesLabel" xml:space="preserve">
+    <value>Modificări locale</value>
+  </data>
+  <data name="PanelLocalChangesName" xml:space="preserve">
+    <value>Modificări locale</value>
+  </data>
+  <data name="PanelLocalChangesSegment" xml:space="preserve">
+    <value>Modificări locale</value>
+  </data>
+  <data name="PanelLockFileMenu" xml:space="preserve">
+    <value>Blochează fișier…</value>
+  </data>
+  <data name="PanelLockWorktreeMenu" xml:space="preserve">
+    <value>Blochează worktree…</value>
+  </data>
+  <data name="PanelMeasureStatusReadTimeMenu" xml:space="preserve">
+    <value>Măsoară timpul de citire a stării…</value>
+  </data>
+  <data name="PanelMergeToolMenu" xml:space="preserve">
+    <value>Instrument de merge…</value>
+  </data>
+  <data name="PanelMergeToolTooltip" xml:space="preserve">
+    <value>Rezolvă conflictul selectat în instrumentul de merge configurat</value>
+  </data>
+  <data name="PanelNewBranchAtRevisionMenu" xml:space="preserve">
+    <value>Ramură nouă la revizie…</value>
+  </data>
+  <data name="PanelNextConflictName" xml:space="preserve">
+    <value>Conflictul următor</value>
+  </data>
+  <data name="PanelNextConflictTooltip" xml:space="preserve">
+    <value>Conflictul următor</value>
+  </data>
+  <data name="PanelNoFileSelectedBody" xml:space="preserve">
+    <value>Alege un fișier pentru a-i vedea conținutul la acest commit.</value>
+  </data>
+  <data name="PanelNoFileSelectedHeading" xml:space="preserve">
+    <value>Niciun fișier selectat</value>
+  </data>
+  <data name="PanelOpenARecentlyUsedRepositoryTooltip" xml:space="preserve">
+    <value>Deschide un depozit folosit recent</value>
+  </data>
+  <data name="PanelOpenARepositoryLabel" xml:space="preserve">
+    <value>Deschide un depozit</value>
+  </data>
+  <data name="PanelOpenCurrentBranchOnHostMenu" xml:space="preserve">
+    <value>Deschide ramura curentă pe gazdă</value>
+  </data>
+  <data name="PanelOpenInMenu" xml:space="preserve">
+    <value>Deschide în</value>
+  </data>
+  <data name="PanelOpenNotificationsMenu" xml:space="preserve">
+    <value>Deschide notificările</value>
+  </data>
+  <data name="PanelOpenPullRequestMenu" xml:space="preserve">
+    <value>Deschide Pull Request…</value>
+  </data>
+  <data name="PanelOpenRecentLabel" xml:space="preserve">
+    <value>Deschide recente</value>
+  </data>
+  <data name="PanelOpenRecentName" xml:space="preserve">
+    <value>Deschide recente</value>
+  </data>
+  <data name="PanelOpenRepositoryButton" xml:space="preserve">
+    <value>Deschide depozit</value>
+  </data>
+  <data name="PanelOpenRepositoryDescription" xml:space="preserve">
+    <value>Alege dosarul unui depozit pe această conexiune. Asura folosește programul Git instalat acolo.</value>
+  </data>
+  <data name="PanelOpenRepositoryOnHostMenu" xml:space="preserve">
+    <value>Deschide depozitul pe gazdă</value>
+  </data>
+  <data name="PanelOpenSelectedCommitOnHostMenu" xml:space="preserve">
+    <value>Deschide commitul selectat pe gazdă</value>
+  </data>
+  <data name="PanelParentsLabel" xml:space="preserve">
+    <value>Părinți</value>
+  </data>
+  <data name="PanelPatchesMenu" xml:space="preserve">
+    <value>Patchuri</value>
+  </data>
+  <data name="PanelPreviewMergeConflictsMenu" xml:space="preserve">
+    <value>Previzualizează conflictele de merge…</value>
+  </data>
+  <data name="PanelPreviousConflictName" xml:space="preserve">
+    <value>Conflictul anterior</value>
+  </data>
+  <data name="PanelPreviousConflictTooltip" xml:space="preserve">
+    <value>Conflictul anterior</value>
+  </data>
+  <data name="PanelPruneStaleRemoteBranchesMenu" xml:space="preserve">
+    <value>Curăță ramurile remote învechite…</value>
+  </data>
+  <data name="PanelPublishMenu" xml:space="preserve">
+    <value>Publică…</value>
+  </data>
+  <data name="PanelPullMenu" xml:space="preserve">
+    <value>Pull…</value>
+  </data>
+  <data name="PanelPullName" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="PanelPullThenPushName" xml:space="preserve">
+    <value>Pull, apoi push</value>
+  </data>
+  <data name="PanelPullThenPushTooltip" xml:space="preserve">
+    <value>Pull, apoi push</value>
+  </data>
+  <data name="PanelPullTooltip" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="PanelPushMenu" xml:space="preserve">
+    <value>Push…</value>
+  </data>
+  <data name="PanelPushName" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="PanelPushTooltip" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="PanelReadingFileHeading" xml:space="preserve">
+    <value>Se citește fișierul…</value>
+  </data>
+  <data name="PanelRecoverFromReflogMenu" xml:space="preserve">
+    <value>Recuperează din reflog…</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateName" xml:space="preserve">
+    <value>Reîmprospătează starea depozitului</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateTooltip" xml:space="preserve">
+    <value>Reîmprospătează starea depozitului</value>
+  </data>
+  <data name="PanelRefsLabel" xml:space="preserve">
+    <value>Referințe</value>
+  </data>
+  <data name="PanelRemoteLabel" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="PanelRemoteMenuTooltip" xml:space="preserve">
+    <value>Comenzi pentru remote și găzduire</value>
+  </data>
+  <data name="PanelRemoteName" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="PanelRemotesLabel" xml:space="preserve">
+    <value>Remote-uri</value>
+  </data>
+  <data name="PanelRemotesName" xml:space="preserve">
+    <value>Remote-uri</value>
+  </data>
+  <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
+    <value>Elimină submodulul…</value>
+  </data>
+  <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
+    <value>Elimină upstreamul…</value>
+  </data>
+  <data name="PanelRemoveWorktreeMenu" xml:space="preserve">
+    <value>Elimină worktree-ul…</value>
+  </data>
+  <data name="PanelRepositoryIdentityAndSigningMenu" xml:space="preserve">
+    <value>Identitate și semnare depozit…</value>
+  </data>
+  <data name="PanelRepositoryMenu" xml:space="preserve">
+    <value>Depozit</value>
+  </data>
+  <data name="PanelRepositoryPathLabel" xml:space="preserve">
+    <value>Calea depozitului</value>
+  </data>
+  <data name="PanelRepositoryPathName" xml:space="preserve">
+    <value>Calea depozitului</value>
+  </data>
+  <data name="PanelRepositoryPathPlaceholder" xml:space="preserve">
+    <value>/cale/către/depozit</value>
+  </data>
+  <data name="PanelRepositorySectionName" xml:space="preserve">
+    <value>Secțiune depozit</value>
+  </data>
+  <data name="PanelRepositorySectionsName" xml:space="preserve">
+    <value>Secțiuni depozit</value>
+  </data>
+  <data name="PanelRepositoryStatisticsMenu" xml:space="preserve">
+    <value>Statistici depozit…</value>
+  </data>
+  <data name="PanelResetBisectButton" xml:space="preserve">
+    <value>Resetează Bisect</value>
+  </data>
+  <data name="PanelResizeCommitDetailsName" xml:space="preserve">
+    <value>Redimensionează detaliile commitului</value>
+  </data>
+  <data name="PanelResizeCommitDiffName" xml:space="preserve">
+    <value>Redimensionează difful commitului</value>
+  </data>
+  <data name="PanelResizeDiffName" xml:space="preserve">
+    <value>Redimensionează difful</value>
+  </data>
+  <data name="PanelResizeRepositorySidebarName" xml:space="preserve">
+    <value>Redimensionează bara laterală a depozitului</value>
+  </data>
+  <data name="PanelResolveConflictButton" xml:space="preserve">
+    <value>Rezolvă conflictul…</value>
+  </data>
+  <data name="PanelRestoreFileFromRevisionMenu" xml:space="preserve">
+    <value>Restaurează fișierul din revizie…</value>
+  </data>
+  <data name="PanelResumePendingFinishMenu" xml:space="preserve">
+    <value>Reia finalizarea în așteptare…</value>
+  </data>
+  <data name="PanelReviewAndResumeFinishButton" xml:space="preserve">
+    <value>Verifică și reia finalizarea…</value>
+  </data>
+  <data name="PanelReviewSelectionWithAgentMenu" xml:space="preserve">
+    <value>Evaluează selecția cu agentul</value>
+  </data>
+  <data name="PanelRunCustomCommandMenu" xml:space="preserve">
+    <value>Rulează o comandă personalizată…</value>
+  </data>
+  <data name="PanelSHALabel" xml:space="preserve">
+    <value>SHA</value>
+  </data>
+  <data name="PanelSaveSelectedPatchMenu" xml:space="preserve">
+    <value>Salvează patchul selectat…</value>
+  </data>
+  <data name="PanelSelectedFileMenu" xml:space="preserve">
+    <value>Fișier selectat</value>
+  </data>
+  <data name="PanelSetUpForRepositoryMenu" xml:space="preserve">
+    <value>Configurează pentru depozit</value>
+  </data>
+  <data name="PanelSetUpstreamMenu" xml:space="preserve">
+    <value>Setează upstream…</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersChangesTooltip" xml:space="preserve">
+    <value>Afișează sau ascunde modificările acestui dosar</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersFilesTooltip" xml:space="preserve">
+    <value>Afișează sau ascunde fișierele acestui dosar</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersRefsTooltip" xml:space="preserve">
+    <value>Afișează sau ascunde referințele acestui dosar</value>
+  </data>
+  <data name="PanelSkipButton" xml:space="preserve">
+    <value>Omite</value>
+  </data>
+  <data name="PanelSkipCandidateButton" xml:space="preserve">
+    <value>Omite candidatul</value>
+  </data>
+  <data name="PanelStageAllButton" xml:space="preserve">
+    <value>Adaugă tot în stage</value>
+  </data>
+  <data name="PanelStageAllName" xml:space="preserve">
+    <value>Adaugă tot în stage</value>
+  </data>
+  <data name="PanelStageButton" xml:space="preserve">
+    <value>Adaugă în stage</value>
+  </data>
+  <data name="PanelStageEveryUnstagedChangeTooltip" xml:space="preserve">
+    <value>Adaugă în stage toate modificările neincluse</value>
+  </data>
+  <data name="PanelStageSelectedChangesName" xml:space="preserve">
+    <value>Adaugă modificările selectate în stage</value>
+  </data>
+  <data name="PanelStageSelectedChangesTooltip" xml:space="preserve">
+    <value>Adaugă modificările selectate în stage</value>
+  </data>
+  <data name="PanelStagedChangesName" xml:space="preserve">
+    <value>Modificări în stage</value>
+  </data>
+  <data name="PanelStagedChangesTreeName" xml:space="preserve">
+    <value>Arbore de modificări în stage</value>
+  </data>
+  <data name="PanelStagedLabel" xml:space="preserve">
+    <value>În stage</value>
+  </data>
+  <data name="PanelStartBisectMenu" xml:space="preserve">
+    <value>Pornește Bisect…</value>
+  </data>
+  <data name="PanelStartMenu" xml:space="preserve">
+    <value>Pornește…</value>
+  </data>
+  <data name="PanelStashSelectedFilesMenu" xml:space="preserve">
+    <value>Salvează fișierele selectate în stash…</value>
+  </data>
+  <data name="PanelStashWorkingChangesName" xml:space="preserve">
+    <value>Salvează modificările de lucru în stash</value>
+  </data>
+  <data name="PanelStashWorkingChangesTooltip" xml:space="preserve">
+    <value>Salvează modificările de lucru în stash</value>
+  </data>
+  <data name="PanelStashesLabel" xml:space="preserve">
+    <value>Stashuri</value>
+  </data>
+  <data name="PanelStashesName" xml:space="preserve">
+    <value>Stashuri</value>
+  </data>
+  <data name="PanelStatusAndLocksMenu" xml:space="preserve">
+    <value>Stare și blocări…</value>
+  </data>
+  <data name="PanelStatusNoRepository" xml:space="preserve">
+    <value>Deschide un depozit</value>
+  </data>
+  <data name="PanelSubmodulesLabel" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="PanelSubmodulesMenu" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="PanelSubmodulesName" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
+    <value>Sincronizează submodulele…</value>
+  </data>
+  <data name="PanelTagsLabel" xml:space="preserve">
+    <value>Taguri</value>
+  </data>
+  <data name="PanelTagsName" xml:space="preserve">
+    <value>Taguri</value>
+  </data>
+  <data name="PanelTerminalMenu" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="PanelToolsLabel" xml:space="preserve">
+    <value>Instrumente</value>
+  </data>
+  <data name="PanelToolsMenuTooltip" xml:space="preserve">
+    <value>Instrumente de inspectare, patchuri și depozit</value>
+  </data>
+  <data name="PanelToolsName" xml:space="preserve">
+    <value>Instrumente</value>
+  </data>
+  <data name="PanelTrackPatternMenu" xml:space="preserve">
+    <value>Urmărește modelul…</value>
+  </data>
+  <data name="PanelTrackingMenu" xml:space="preserve">
+    <value>Urmărire</value>
+  </data>
+  <data name="PanelTrustRepositoryButton" xml:space="preserve">
+    <value>Acordă încredere depozitului…</value>
+  </data>
+  <data name="PanelUnlockFileMenu" xml:space="preserve">
+    <value>Deblochează fișierul…</value>
+  </data>
+  <data name="PanelUnlockWorktreeMenu" xml:space="preserve">
+    <value>Deblochează worktree-ul…</value>
+  </data>
+  <data name="PanelUnstageAllButton" xml:space="preserve">
+    <value>Scoate tot din stage</value>
+  </data>
+  <data name="PanelUnstageAllName" xml:space="preserve">
+    <value>Scoate tot din stage</value>
+  </data>
+  <data name="PanelUnstageButton" xml:space="preserve">
+    <value>Scoate din stage</value>
+  </data>
+  <data name="PanelUnstageEveryStagedChangeTooltip" xml:space="preserve">
+    <value>Scoate din stage toate modificările incluse</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesName" xml:space="preserve">
+    <value>Scoate modificările selectate din stage</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesTooltip" xml:space="preserve">
+    <value>Scoate modificările selectate din stage</value>
+  </data>
+  <data name="PanelUnstagedChangesName" xml:space="preserve">
+    <value>Modificări neincluse în stage</value>
+  </data>
+  <data name="PanelUnstagedChangesTreeName" xml:space="preserve">
+    <value>Arbore de modificări neincluse în stage</value>
+  </data>
+  <data name="PanelUnstagedLabel" xml:space="preserve">
+    <value>Neincluse în stage</value>
+  </data>
+  <data name="PanelUntrackPatternMenu" xml:space="preserve">
+    <value>Oprește urmărirea modelului…</value>
+  </data>
+  <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
+    <value>Actualizează submodulele…</value>
+  </data>
+  <data name="PanelWorktreesLabel" xml:space="preserve">
+    <value>Worktree-uri</value>
+  </data>
+  <data name="PanelWorktreesMenu" xml:space="preserve">
+    <value>Worktree-uri</value>
+  </data>
+  <data name="PanelWorktreesName" xml:space="preserve">
+    <value>Worktree-uri</value>
+  </data>
+  <data name="PatchContentField" xml:space="preserve">
+    <value>Conținut patch</value>
+  </data>
+  <data name="PatchTooLargeDetail" xml:space="preserve">
+    <value>Acest patch depășește limita de previzualizare. Exportă în schimb intervalul de commituri.</value>
+  </data>
+  <data name="PathPatternField" xml:space="preserve">
+    <value>Model de cale</value>
+  </data>
+  <data name="PickerBrowsingConnection" xml:space="preserve">
+    <value>Se răsfoiește „{name}”.</value>
+  </data>
+  <data name="PickerBrowsingThisComputer" xml:space="preserve">
+    <value>Se răsfoiește acest computer.</value>
+  </data>
+  <data name="PickerBrowsingThisMac" xml:space="preserve">
+    <value>Se răsfoiește acest Mac.</value>
+  </data>
+  <data name="PickerFolderRow" xml:space="preserve">
+    <value>Dosar {name}</value>
+  </data>
+  <data name="PickerNewFolderNote" xml:space="preserve">
+    <value>Un dosar nou numit „{name}” va fi creat în interiorul dosarului ales.</value>
+  </data>
+  <data name="PickerRepositoriesMarked" xml:space="preserve">
+    <value>Dosarele care conțin un depozit sunt marcate.</value>
+  </data>
+  <data name="PickerRepositoryRow" xml:space="preserve">
+    <value>Depozit {name}</value>
+  </data>
+  <data name="PullAutostashOption" xml:space="preserve">
+    <value>Salvează mai întâi editările locale în stash și restaurează-le apoi</value>
+  </data>
+  <data name="PullRequestAction" xml:space="preserve">
+    <value>Deschide Pull Request</value>
+  </data>
+  <data name="PullRequestFormDetail" xml:space="preserve">
+    <value>Site-ul de găzduire se deschide cu aceste ramuri. Verifică și trimite pull requestul acolo.</value>
+  </data>
+  <data name="PullRequestFormTitle" xml:space="preserve">
+    <value>Deschide Pull Request</value>
+  </data>
+  <data name="PullRequestSourceField" xml:space="preserve">
+    <value>Ramură sursă</value>
+  </data>
+  <data name="PullRequestTargetField" xml:space="preserve">
+    <value>Ramură țintă</value>
+  </data>
+  <data name="PullSourceField" xml:space="preserve">
+    <value>Ramură remote (opțional)</value>
+  </data>
+  <data name="PullStrategyFastForward" xml:space="preserve">
+    <value>Doar Fast-Forward</value>
+  </data>
+  <data name="PullStrategyField" xml:space="preserve">
+    <value>Strategie de pull</value>
+  </data>
+  <data name="PullStrategyMerge" xml:space="preserve">
+    <value>Merge</value>
+  </data>
+  <data name="PullStrategyRebase" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="PushDestinationField" xml:space="preserve">
+    <value>Ramură destinație (opțional)</value>
+  </data>
+  <data name="PushForceOption" xml:space="preserve">
+    <value>Force with lease</value>
+  </data>
+  <data name="PushSourceField" xml:space="preserve">
+    <value>Ramură sursă sau revizie (opțional)</value>
+  </data>
+  <data name="RebaseAction" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="RebaseDialogAutostashOption" xml:space="preserve">
+    <value>Salvează editările locale în stash și restaurează-le apoi</value>
+  </data>
+  <data name="RebaseDialogBaseLabel" xml:space="preserve">
+    <value>Rebase pe {revision}</value>
+  </data>
+  <data name="RebaseDialogCommitMessageName" xml:space="preserve">
+    <value>Mesaj commit</value>
+  </data>
+  <data name="RebaseDialogDragHandleTooltip" xml:space="preserve">
+    <value>Trage pentru a reordona acest commit sau folosește butoanele cu săgeți.</value>
+  </data>
+  <data name="RebaseDialogDragHint" xml:space="preserve">
+    <value>Mută „{subject}” la „{target}”. Eliberează pentru a actualiza planul.</value>
+  </data>
+  <data name="RebaseDialogInteractiveRebaseTitle" xml:space="preserve">
+    <value>Rebase interactiv</value>
+  </data>
+  <data name="RebaseDialogInvalidPlan" xml:space="preserve">
+    <value>Squash și fixup necesită un commit precedent. Reword necesită un mesaj.</value>
+  </data>
+  <data name="RebaseDialogMoveEarlierTooltip" xml:space="preserve">
+    <value>Mută mai devreme</value>
+  </data>
+  <data name="RebaseDialogMoveLaterTooltip" xml:space="preserve">
+    <value>Mută mai târziu</value>
+  </data>
+  <data name="RebaseDialogRebaseActionName" xml:space="preserve">
+    <value>Acțiune rebase</value>
+  </data>
+  <data name="RebaseDialogRebaseButton" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="RebaseDialogRebaseStepsName" xml:space="preserve">
+    <value>Pași rebase</value>
+  </data>
+  <data name="RebaseDialogSubtitle" xml:space="preserve">
+    <value>Commiturile rulează de sus în jos. Această acțiune rescrie istoricul; commiturile publicate pot necesita un push force-with-lease.</value>
+  </data>
+  <data name="RebaseDialogUpdateAffectedBranchesOption" xml:space="preserve">
+    <value>Actualizează ramurile afectate</value>
+  </data>
+  <data name="RebaseFormDetail" xml:space="preserve">
+    <value>Commiturile specifice ramurii „{branch}” sunt aplicate din nou peste ramura aleasă, rescriindu-le identitățile. Un rebase care întâlnește conflicte este abandonat, lăsând ramura așa cum era.</value>
+  </data>
+  <data name="RebaseFormTitle" xml:space="preserve">
+    <value>Rebase pentru „{branch}”</value>
+  </data>
+  <data name="RebaseMoveEarlierName" xml:space="preserve">
+    <value>Mută „{subject}” mai devreme</value>
+  </data>
+  <data name="RebaseMoveLaterName" xml:space="preserve">
+    <value>Mută „{subject}” mai târziu</value>
+  </data>
+  <data name="RebaseOntoField" xml:space="preserve">
+    <value>Pe ramura</value>
+  </data>
+  <data name="RebaseRangeAction" xml:space="preserve">
+    <value>Editează planul de rebase…</value>
+  </data>
+  <data name="RebaseRangeDetail" xml:space="preserve">
+    <value>Commiturile de după această bază, până la HEAD inclusiv, se deschid în editorul planului de rebase.</value>
+  </data>
+  <data name="RebaseRangeTitle" xml:space="preserve">
+    <value>Alege intervalul de rebase</value>
+  </data>
+  <data name="RebaseRangeUnsupported" xml:space="preserve">
+    <value>Alege cel mult 1.000 de commituri, fără commituri de merge printre ele. Pentru a face rebase pe commituri de merge, rulează rebase-ul în Terminal.</value>
+  </data>
+  <data name="RecoveryBranchField" xml:space="preserve">
+    <value>Nume ramură de recuperare</value>
+  </data>
+  <data name="RefCurrentBranch" xml:space="preserve">
+    <value>Ramura curentă</value>
+  </data>
+  <data name="ReflogCreateBranchAction" xml:space="preserve">
+    <value>Creează ramură</value>
+  </data>
+  <data name="ReflogEntryField" xml:space="preserve">
+    <value>Intrare reflog</value>
+  </data>
+  <data name="ReflogFormDetail" xml:space="preserve">
+    <value>Alege o intrare pentru a o păstra ca ramură nouă.</value>
+  </data>
+  <data name="ReflogFormTitle" xml:space="preserve">
+    <value>Recuperează din reflog</value>
+  </data>
+  <data name="RefusalCommit" xml:space="preserve">
+    <value>Asura nu poate găsi acel commit. Verifică-i ID-ul, apoi încearcă din nou.</value>
+  </data>
+  <data name="RefusalComparison" xml:space="preserve">
+    <value>Asura nu poate compara acele revizii. Alege-le din nou, apoi încearcă iar.</value>
+  </data>
+  <data name="RefusalFileHistory" xml:space="preserve">
+    <value>Asura nu poate citi istoricul acestui fișier la acea revizie. Alege o altă revizie, apoi încearcă din nou.</value>
+  </data>
+  <data name="RefusalHistoryFilter" xml:space="preserve">
+    <value>Asura nu poate căuta în istoric cu acel filtru. Verifică ramura, autorul, calea și textul, apoi încearcă din nou.</value>
+  </data>
+  <data name="RefusalHostedRepositories" xml:space="preserve">
+    <value>Asura nu a putut lista depozitele pentru acest cont. Verifică adresa HTTPS API și contul, apoi încearcă din nou.</value>
+  </data>
+  <data name="RefusalOpenRepository" xml:space="preserve">
+    <value>Asura nu poate deschide un depozit la acea cale. Alege dosarul depozitului, apoi încearcă din nou.</value>
+  </data>
+  <data name="RefusalOperation" xml:space="preserve">
+    <value>Asura nu a pornit acea acțiune Git deoarece o parte din ea nu mai corespunde depozitului. Reîmprospătează, verifică ramurile, commiturile sau fișierele alese, apoi încearcă din nou.</value>
+  </data>
+  <data name="RefusalRebaseRange" xml:space="preserve">
+    <value>Asura nu poate planifica un rebase pentru acele commituri. Alege commiturile din nou, apoi încearcă iar.</value>
+  </data>
+  <data name="RefusalRecentRepositories" xml:space="preserve">
+    <value>Asura nu a putut citi lista depozitelor recente. Deschide un depozit alegându-i dosarul în schimb.</value>
+  </data>
+  <data name="RefusalRepositoryDestination" xml:space="preserve">
+    <value>Asura nu poate crea un depozit acolo. Alege un dosar gol în care ai drept de scriere și un nume valid de ramură, apoi încearcă din nou.</value>
+  </data>
+  <data name="RefusalSpecialist" xml:space="preserve">
+    <value>Asura nu poate încărca această vizualizare pentru selecția curentă. Reîmprospătează, apoi alege-o din nou.</value>
+  </data>
+  <data name="RemoteEditorNameEmpty" xml:space="preserve">
+    <value>Introdu un nume pentru remote.</value>
+  </data>
+  <data name="RemoteEditorNameName" xml:space="preserve">
+    <value>Nume remote</value>
+  </data>
+  <data name="RemoteEditorRemoteURLName" xml:space="preserve">
+    <value>URL remote</value>
+  </data>
+  <data name="RemoteEditorSubtitle" xml:space="preserve">
+    <value>Git verifică dacă URL-ul este accesibil la următoarea utilizare.</value>
+  </data>
+  <data name="RemoteEditorURLLabel" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="RemoteEditorUrlEmpty" xml:space="preserve">
+    <value>Introdu URL-ul remote-ului.</value>
+  </data>
+  <data name="RemoteField" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="RenameBranchAction" xml:space="preserve">
+    <value>Redenumește</value>
+  </data>
+  <data name="RenameBranchDescription" xml:space="preserve">
+    <value>Se schimbă doar numele propriu al ramurii; upstreamul ei continuă să indice spre același loc.</value>
+  </data>
+  <data name="RenameBranchTitle" xml:space="preserve">
+    <value>Redenumește ramura</value>
+  </data>
+  <data name="RepositoryBrowserEmptyBody" xml:space="preserve">
+    <value>Deschide acest dosar ca depozit sau urcă un nivel.</value>
+  </data>
+  <data name="RepositoryBrowserFolderPathName" xml:space="preserve">
+    <value>Cale dosar</value>
+  </data>
+  <data name="RepositoryBrowserFoldersName" xml:space="preserve">
+    <value>Dosare</value>
+  </data>
+  <data name="RepositoryBrowserGoToParentFolderName" xml:space="preserve">
+    <value>Mergi la dosarul părinte</value>
+  </data>
+  <data name="RepositoryBrowserNoFoldersHereHeading" xml:space="preserve">
+    <value>Niciun dosar aici</value>
+  </data>
+  <data name="RepositoryBrowserParentFolderTooltip" xml:space="preserve">
+    <value>Dosar părinte</value>
+  </data>
+  <data name="RepositoryBrowserReadingFolderHeading" xml:space="preserve">
+    <value>Se citește dosarul…</value>
+  </data>
+  <data name="RepositoryBrowserRepositoryChip" xml:space="preserve">
+    <value>Depozit</value>
+  </data>
+  <data name="RepositoryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Niciun depozit} one {# depozit} few {# depozite} other {# de depozite}}</value>
+  </data>
+  <data name="RepositoryCreationCanceledDetail" xml:space="preserve">
+    <value>Crearea depozitului a fost anulată. Verifică destinația înainte de a reîncerca.</value>
+  </data>
+  <data name="RepositoryFilesTitle" xml:space="preserve">
+    <value>Fișierele depozitului</value>
+  </data>
+  <data name="RepositoryPickerOpenGitRepositoryTitle" xml:space="preserve">
+    <value>Deschide depozit Git</value>
+  </data>
+  <data name="RepositoryStatusAccessibleName" xml:space="preserve">
+    <value>Stare depozit: {status}</value>
+  </data>
+  <data name="RepositoryStatusConflicts" xml:space="preserve">
+    <value>Conflicte nerezolvate</value>
+  </data>
+  <data name="RepositoryStatusNone" xml:space="preserve">
+    <value>Niciun depozit deschis</value>
+  </data>
+  <data name="RepositoryStatusOpening" xml:space="preserve">
+    <value>Se deschide depozitul</value>
+  </data>
+  <data name="RepositoryStatusReady" xml:space="preserve">
+    <value>Depozit pregătit</value>
+  </data>
+  <data name="RepositoryStatusRunning" xml:space="preserve">
+    <value>Se execută o operațiune Git</value>
+  </data>
+  <data name="RepositoryStatusUnavailable" xml:space="preserve">
+    <value>Depozit indisponibil</value>
+  </data>
+  <data name="RepositoryTerminalTitle" xml:space="preserve">
+    <value>Terminal depozit</value>
+  </data>
+  <data name="RepositoryUrlField" xml:space="preserve">
+    <value>URL depozit</value>
+  </data>
+  <data name="ResetNotice" xml:space="preserve">
+    <value>{mode, select, Soft {Resetarea soft mută {branch}. Resetarea hard elimină și editările din fișierele urmărite. Istoricul publicat poate necesita un push force-with-lease.} Mixed {Resetarea mixed mută {branch}. Resetarea hard elimină și editările din fișierele urmărite. Istoricul publicat poate necesita un push force-with-lease.} other {Resetarea hard mută {branch} și elimină editările din fișierele urmărite. Istoricul publicat poate necesita un push force-with-lease.}}</value>
+  </data>
+  <data name="RestoreFileAction" xml:space="preserve">
+    <value>Restaurează fișierul</value>
+  </data>
+  <data name="RestoreFileFormDetail" xml:space="preserve">
+    <value>Această acțiune înlocuiește fișierul din arborele de lucru cu versiunea sa înregistrată. Indexul nu este modificat.</value>
+  </data>
+  <data name="RestoreFileFormTitle" xml:space="preserve">
+    <value>Restaurează fișierul din revizie</value>
+  </data>
+  <data name="RevisionCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nicio revizie} one {# revizie} few {# revizii} other {# de revizii}}</value>
+  </data>
+  <data name="RevisionField" xml:space="preserve">
+    <value>Revizie</value>
+  </data>
+  <data name="RevisionRangeField" xml:space="preserve">
+    <value>Interval de revizii</value>
+  </data>
+  <data name="RevisionsMoreAvailable" xml:space="preserve">
+    <value>{revisions} · mai multe disponibile</value>
+  </data>
+  <data name="SavePatchFailed" xml:space="preserve">
+    <value>Nu s-a putut salva patchul</value>
+  </data>
+  <data name="SavePatchPickerTitle" xml:space="preserve">
+    <value>Salvează patch</value>
+  </data>
+  <data name="SaveRevisionFailed" xml:space="preserve">
+    <value>Nu s-a putut salva revizia</value>
+  </data>
+  <data name="SaveRevisionPickerTitle" xml:space="preserve">
+    <value>Salvează revizia</value>
+  </data>
+  <data name="SaveStashAction" xml:space="preserve">
+    <value>Salvează stash</value>
+  </data>
+  <data name="SaveStashDetail" xml:space="preserve">
+    <value>{count, plural, =0 {Salvează în stash toate modificările de lucru.} one {Salvează în stash # fișier selectat.} few {Salvează în stash # fișiere selectate.} other {Salvează în stash # de fișiere selectate.}}</value>
+  </data>
+  <data name="SaveStashTitle" xml:space="preserve">
+    <value>Salvează stash</value>
+  </data>
+  <data name="SettingsBackgroundFetchDescription" xml:space="preserve">
+    <value>Face fetch de pe fiecare remote la fiecare cinci minute cât timp un depozit este deschis.</value>
+  </data>
+  <data name="SettingsCharactersLabel" xml:space="preserve">
+    <value>caractere</value>
+  </data>
+  <data name="SettingsChooseSpellingDictionaryFileName" xml:space="preserve">
+    <value>Alege fișierul dicționarului ortografic</value>
+  </data>
+  <data name="SettingsCommitMessagesHeading" xml:space="preserve">
+    <value>Mesaje de commit</value>
+  </data>
+  <data name="SettingsDeleteCommandTooltip" xml:space="preserve">
+    <value>Șterge comanda</value>
+  </data>
+  <data name="SettingsDeleteSelectedCommandName" xml:space="preserve">
+    <value>Șterge comanda selectată</value>
+  </data>
+  <data name="SettingsDiffsDescription" xml:space="preserve">
+    <value>Cum afișează panourile Git modificările. Meniul Vizualizare al unui panou actualizează aceleași setări.</value>
+  </data>
+  <data name="SettingsDiffsHeading" xml:space="preserve">
+    <value>Diffuri</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundLabel" xml:space="preserve">
+    <value>Fetch în fundal</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundName" xml:space="preserve">
+    <value>Fetch în fundal</value>
+  </data>
+  <data name="SettingsGitCommandDescription" xml:space="preserve">
+    <value>Opțiunile de aici se aplică fiecărui panou Git. Identitatea și semnarea unui depozit se setează din panoul său, în Instrumente ▸ Depozit.</value>
+  </data>
+  <data name="SettingsGitCommandHeading" xml:space="preserve">
+    <value>Comandă Git</value>
+  </data>
+  <data name="SettingsGitExecutableDescription" xml:space="preserve">
+    <value>Programul rulat de fiecare panou Git, pe conexiunea proprie a acelui panou: un nume de comandă, cum ar fi git, sau o cale completă.</value>
+  </data>
+  <data name="SettingsGitExecutableLabel" xml:space="preserve">
+    <value>Executabil Git</value>
+  </data>
+  <data name="SettingsGitExecutableName" xml:space="preserve">
+    <value>Executabil Git</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsInDiffsName" xml:space="preserve">
+    <value>Evidențiază cuvintele modificate în diffuri</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsLabel" xml:space="preserve">
+    <value>Evidențiază cuvintele modificate</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesInDiffsName" xml:space="preserve">
+    <value>Ignoră modificările de spații albe în diffuri</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesLabel" xml:space="preserve">
+    <value>Ignoră modificările de spații albe</value>
+  </data>
+  <data name="SettingsNoSavedCommandsLabel" xml:space="preserve">
+    <value>Nicio comandă salvată.</value>
+  </data>
+  <data name="SettingsPageDescription" xml:space="preserve">
+    <value>Opțiuni care se aplică fiecărui panou Git. Identitatea și semnarea unui depozit se setează din panoul său, în Instrumente ▸ Depozit.</value>
+  </data>
+  <data name="SettingsSavedCommandsDescription" xml:space="preserve">
+    <value>Comenzi salvate din Rulează o comandă personalizată… într-un panou Git. Fiecare panou Git le oferă.</value>
+  </data>
+  <data name="SettingsSavedCommandsHeading" xml:space="preserve">
+    <value>Comenzi salvate</value>
+  </data>
+  <data name="SettingsSavedCommandsName" xml:space="preserve">
+    <value>Comenzi salvate</value>
+  </data>
+  <data name="SettingsShowDiffsSideBySideName" xml:space="preserve">
+    <value>Afișează diffurile alăturat</value>
+  </data>
+  <data name="SettingsShowSideBySideLabel" xml:space="preserve">
+    <value>Afișează alăturat</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersInDiffsName" xml:space="preserve">
+    <value>Afișează caracterele de spații albe în diffuri</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersLabel" xml:space="preserve">
+    <value>Afișează caracterele de spații albe</value>
+  </data>
+  <data name="SettingsSpellingDictionaryDescription" xml:space="preserve">
+    <value>Un fișier text UTF-8 de pe acest computer cu câte un cuvânt pe linie. Verificarea ortografiei caută în el cuvintele din mesajele de commit.</value>
+  </data>
+  <data name="SettingsSpellingDictionaryFileName" xml:space="preserve">
+    <value>Fișier dicționar ortografic</value>
+  </data>
+  <data name="SettingsSpellingDictionaryLabel" xml:space="preserve">
+    <value>Dicționar ortografic</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideDescription" xml:space="preserve">
+    <value>Numărul afișat pe măsură ce tastezi subiectul. Doar un ghidaj; nu blochează niciodată un commit.</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideInCharactersName" xml:space="preserve">
+    <value>Ghidaj lungime subiect în caractere</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideLabel" xml:space="preserve">
+    <value>Ghidaj lungime subiect</value>
+  </data>
+  <data name="SettingsWrapLongLinesInDiffsName" xml:space="preserve">
+    <value>Încadrează liniile lungi în diffuri</value>
+  </data>
+  <data name="SettingsWrapLongLinesLabel" xml:space="preserve">
+    <value>Încadrează liniile lungi</value>
+  </data>
+  <data name="SignCommitsOption" xml:space="preserve">
+    <value>Semnează commiturile</value>
+  </data>
+  <data name="SignatureUnavailable" xml:space="preserve">
+    <value>Verificarea semnăturii este indisponibilă</value>
+  </data>
+  <data name="SigningKeyField" xml:space="preserve">
+    <value>Amprentă sau identificator cheie de semnare</value>
+  </data>
+  <data name="SigningKeyManualChoice" xml:space="preserve">
+    <value>Introdu o cheie mai jos</value>
+  </data>
+  <data name="SigningKeysField" xml:space="preserve">
+    <value>Chei de semnare disponibile</value>
+  </data>
+  <data name="SourceRevisionField" xml:space="preserve">
+    <value>Revizie sursă</value>
+  </data>
+  <data name="SpecialistLoadingCanceled" xml:space="preserve">
+    <value>Încărcare anulată.</value>
+  </data>
+  <data name="SpecialistRepositoryChanged" xml:space="preserve">
+    <value>Depozitul s-a modificat în timpul încărcării. Reîmprospătează această vizualizare.</value>
+  </data>
+  <data name="SpecialistRepositoryClosed" xml:space="preserve">
+    <value>Depozitul nu mai este deschis.</value>
+  </data>
+  <data name="SpellingAllFound" xml:space="preserve">
+    <value>Fiecare cuvânt a fost găsit în acest dicționar.</value>
+  </data>
+  <data name="SpellingDictionaryMissing" xml:space="preserve">
+    <value>Nu s-a găsit niciun fișier la această cale. Alege un fișier text UTF-8 cu câte un cuvânt pe linie.</value>
+  </data>
+  <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
+    <value>Alege dicționarul ortografic</value>
+  </data>
+  <data name="SpellingDictionaryTooLarge" xml:space="preserve">
+    <value>Alege un dicționar ortografic mai mic de 8 MiB.</value>
+  </data>
+  <data name="SpellingNoDictionary" xml:space="preserve">
+    <value>Alege un dicționar ortografic în Setări ▸ Git. Folosește un fișier UTF-8 cu câte un cuvânt pe linie.</value>
+  </data>
+  <data name="SpellingReadFailed" xml:space="preserve">
+    <value>Asura nu a putut citi dicționarul ortografic. Verifică dacă fișierul dicționarului mai există, apoi încearcă din nou.</value>
+  </data>
+  <data name="SpellingWordsToReview" xml:space="preserve">
+    <value>Cuvinte de revizuit (numele proprii și identificatorii de cod pot fi intenționați):
+
+{words}</value>
+  </data>
+  <data name="StagedDiffTooLargeDetail" xml:space="preserve">
+    <value>Modificările indexate depășesc limita de asistență. Selectează un commit mai mic.</value>
+  </data>
+  <data name="StagedShowListTooltip" xml:space="preserve">
+    <value>Afișează modificările indexate ca listă</value>
+  </data>
+  <data name="StagedShowTreeTooltip" xml:space="preserve">
+    <value>Afișează modificările indexate ca arbore</value>
+  </data>
+  <data name="StartingBranchField" xml:space="preserve">
+    <value>Ramură sau revizie de pornire</value>
+  </data>
+  <data name="StartingRevisionField" xml:space="preserve">
+    <value>Revizie de pornire</value>
+  </data>
+  <data name="StashIncludeNewFilesOption" xml:space="preserve">
+    <value>Include fișierele noi</value>
+  </data>
+  <data name="StashKeepStagedOption" xml:space="preserve">
+    <value>Păstrează modificările indexate</value>
+  </data>
+  <data name="StashPatchTitle" xml:space="preserve">
+    <value>Patch stash · {reference}</value>
+  </data>
+  <data name="StashPushMessageOptionalLabel" xml:space="preserve">
+    <value>Mesaj (opțional)</value>
+  </data>
+  <data name="StashPushStashButton" xml:space="preserve">
+    <value>Pune în stash</value>
+  </data>
+  <data name="StashPushStashChangesTitle" xml:space="preserve">
+    <value>Pune modificările în stash</value>
+  </data>
+  <data name="StashPushStashMessageName" xml:space="preserve">
+    <value>Mesaj stash</value>
+  </data>
+  <data name="StashPushSubtitle" xml:space="preserve">
+    <value>Modificările de lucru se mută în lista de stash, iar arborele de lucru revine la HEAD.</value>
+  </data>
+  <data name="StatisticsCommitsLabel" xml:space="preserve">
+    <value>Commituri</value>
+  </data>
+  <data name="StatisticsContributorLabel" xml:space="preserve">
+    <value>Contribuitor</value>
+  </data>
+  <data name="StatisticsContributorsByCommitCountName" xml:space="preserve">
+    <value>Contribuitori după numărul de commituri</value>
+  </data>
+  <data name="StatisticsNoCommitsYetLabel" xml:space="preserve">
+    <value>Încă nu există commituri.</value>
+  </data>
+  <data name="StatisticsRepositorySizeTreemapName" xml:space="preserve">
+    <value>Hartă arborescentă a dimensiunii depozitului</value>
+  </data>
+  <data name="StatisticsRepositoryStatisticsTitle" xml:space="preserve">
+    <value>Statistici depozit</value>
+  </data>
+  <data name="StatisticsSubtitle" xml:space="preserve">
+    <value>Dimensiunile bloburilor urmărite la HEAD. Fiecare dreptunghi reprezintă un dosar de nivel superior; conținutul submodulelor este calculat în propriul depozit.</value>
+  </data>
+  <data name="SubjectGuideRange" xml:space="preserve">
+    <value>Introdu un număr întreg de la {minimum} la {maximum}.</value>
+  </data>
+  <data name="SubmoduleAction" xml:space="preserve">
+    <value>{action, select, Add {Adaugă} Initialize {Inițializează} Update {Actualizează} Sync {Sincronizează} other {Elimină}}</value>
+  </data>
+  <data name="SubmoduleActionFailed" xml:space="preserve">
+    <value>Acțiunea asupra submodulului nu a putut fi finalizată. Reîmprospătează, apoi încearcă din nou.</value>
+  </data>
+  <data name="SubmoduleActionsLabel" xml:space="preserve">
+    <value>Acțiuni</value>
+  </data>
+  <data name="SubmoduleActionsName" xml:space="preserve">
+    <value>Acțiuni</value>
+  </data>
+  <data name="SubmoduleActionsTooltip" xml:space="preserve">
+    <value>Reîmprospătează, actualizează sau compară acest submodul</value>
+  </data>
+  <data name="SubmoduleCheckedOutRevisionLabel" xml:space="preserve">
+    <value>Revizie extrasă</value>
+  </data>
+  <data name="SubmoduleCheckoutRevisionName" xml:space="preserve">
+    <value>Revizia extrasă a submodulului</value>
+  </data>
+  <data name="SubmoduleCompareHint" xml:space="preserve">
+    <value>Alege „Compară revizia înregistrată cu cea extrasă” din Acțiuni pentru a lista fișierele care diferă.</value>
+  </data>
+  <data name="SubmoduleCompareRecordedAndCheckoutMenu" xml:space="preserve">
+    <value>Compară revizia înregistrată cu cea extrasă</value>
+  </data>
+  <data name="SubmoduleComparisonNote" xml:space="preserve">
+    <value>Se afișează revizia extrasă față de revizia înregistrată. Modificările locale necomise sunt afișate în panoul submodulului deschis.</value>
+  </data>
+  <data name="SubmoduleConfirmHeading" xml:space="preserve">
+    <value>{action, select, Add {Adaugi submodulul „{path}”?} Initialize {Inițializezi submodulul „{path}”?} Update {Actualizezi submodulul „{path}”?} Sync {Sincronizezi submodulul „{path}”?} other {Elimini submodulul „{path}”?}}</value>
+  </data>
+  <data name="SubmoduleDialogTitle" xml:space="preserve">
+    <value>Submodulul {path}</value>
+  </data>
+  <data name="SubmoduleDirtyNotice" xml:space="preserve">
+    <value>Acest submodul are modificări locale. Git poate refuza mutarea checkout-ului până când acestea nu sunt salvate.</value>
+  </data>
+  <data name="SubmoduleField" xml:space="preserve">
+    <value>Submodul</value>
+  </data>
+  <data name="SubmoduleFormDetail" xml:space="preserve">
+    <value>Actualizarea și inițializarea rulează recursiv. Eliminarea unui submodul indexează ștergerea acestuia în depozitul părinte.</value>
+  </data>
+  <data name="SubmoduleFormTitle" xml:space="preserve">
+    <value>{action, select, Add {Adăugare submodul} Initialize {Inițializare submodul} Update {Actualizare submodul} Sync {Sincronizare submodul} other {Eliminare submodul}}</value>
+  </data>
+  <data name="SubmoduleInitializeMenu" xml:space="preserve">
+    <value>Inițializează…</value>
+  </data>
+  <data name="SubmoduleNoLongerRecorded" xml:space="preserve">
+    <value>Acest submodul nu mai este înregistrat în depozit.</value>
+  </data>
+  <data name="SubmoduleNotCheckedOut" xml:space="preserve">
+    <value>Nu este extras</value>
+  </data>
+  <data name="SubmoduleOpenFailed" xml:space="preserve">
+    <value>Submodulul nu a putut fi deschis</value>
+  </data>
+  <data name="SubmoduleOpenSubmoduleButton" xml:space="preserve">
+    <value>Deschide submodulul</value>
+  </data>
+  <data name="SubmodulePathField" xml:space="preserve">
+    <value>Calea submodulului</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
+    <value>Revizie înregistrată: {revision}</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionLabel" xml:space="preserve">
+    <value>Revizie înregistrată</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionName" xml:space="preserve">
+    <value>Revizia submodulului înregistrată în indexul părinte</value>
+  </data>
+  <data name="SubmoduleRecursiveNotice" xml:space="preserve">
+    <value>Acțiunea se aplică recursiv acestui submodul.</value>
+  </data>
+  <data name="SubmoduleSameFiles" xml:space="preserve">
+    <value>Revizia înregistrată și cea extrasă conțin aceleași fișiere.</value>
+  </data>
+  <data name="SubmoduleSelectFileHint" xml:space="preserve">
+    <value>Selectează un fișier pentru a vedea cum s-a modificat.</value>
+  </data>
+  <data name="SubmoduleSelectedSubmoduleFilePatchName" xml:space="preserve">
+    <value>Patch-ul fișierului selectat din submodul</value>
+  </data>
+  <data name="SubmoduleStateClean" xml:space="preserve">
+    <value>Inițializat · curat</value>
+  </data>
+  <data name="SubmoduleStateCleanMoved" xml:space="preserve">
+    <value>Inițializat · curat · checkout-ul diferă de revizia înregistrată</value>
+  </data>
+  <data name="SubmoduleStateDirty" xml:space="preserve">
+    <value>Inițializat · modificări locale prezente</value>
+  </data>
+  <data name="SubmoduleStateDirtyMoved" xml:space="preserve">
+    <value>Inițializat · modificări locale prezente · checkout-ul diferă de revizia înregistrată</value>
+  </data>
+  <data name="SubmoduleStateNotInitialized" xml:space="preserve">
+    <value>Neinițializat</value>
+  </data>
+  <data name="SubmoduleSubmoduleRevisionChangesName" xml:space="preserve">
+    <value>Modificările reviziei submodulului</value>
+  </data>
+  <data name="SubmoduleSubmoduleTitle" xml:space="preserve">
+    <value>Submodul</value>
+  </data>
+  <data name="SubmoduleSyncConfiguredURLMenu" xml:space="preserve">
+    <value>Sincronizează URL-ul configurat…</value>
+  </data>
+  <data name="SubmoduleUpdateCheckoutMenu" xml:space="preserve">
+    <value>Actualizează checkout-ul…</value>
+  </data>
+  <data name="SwitchToNewBranchOption" xml:space="preserve">
+    <value>Comută la ramura nouă</value>
+  </data>
+  <data name="TagCreateCreateTagButton" xml:space="preserve">
+    <value>Creează etichetă</value>
+  </data>
+  <data name="TagCreateCreateTagTitle" xml:space="preserve">
+    <value>Creare etichetă</value>
+  </data>
+  <data name="TagCreateMessageOptionalLabel" xml:space="preserve">
+    <value>Mesaj (opțional)</value>
+  </data>
+  <data name="TagCreateNameEmpty" xml:space="preserve">
+    <value>Introdu un nume pentru etichetă.</value>
+  </data>
+  <data name="TagCreateSubtitle" xml:space="preserve">
+    <value>Eticheta marchează commitul HEAD curent. Un mesaj o transformă într-o etichetă adnotată.</value>
+  </data>
+  <data name="TagCreateTagMessageName" xml:space="preserve">
+    <value>Mesaj etichetă</value>
+  </data>
+  <data name="TagCreateTagNameName" xml:space="preserve">
+    <value>Nume etichetă</value>
+  </data>
+  <data name="TagDeleteAlsoDeleteTheTagOnRemotesName" xml:space="preserve">
+    <value>Șterge eticheta și pe serverele la distanță</value>
+  </data>
+  <data name="TagDeleteConfirmDeleteTagName" xml:space="preserve">
+    <value>Confirmă ștergerea etichetei</value>
+  </data>
+  <data name="TagDeleteDeleteTagButton" xml:space="preserve">
+    <value>Șterge eticheta</value>
+  </data>
+  <data name="TagDeleteDetail" xml:space="preserve">
+    <value>Elimină eticheta din acest depozit fără a afecta commiturile către care indică.</value>
+  </data>
+  <data name="TagDeleteRemotesOption" xml:space="preserve">
+    <value>Șterge și pe serverele la distanță ({remotes})</value>
+  </data>
+  <data name="TagDeleteTitle" xml:space="preserve">
+    <value>Ștergi eticheta „{name}”?</value>
+  </data>
+  <data name="TargetRevisionField" xml:space="preserve">
+    <value>Revizie țintă</value>
+  </data>
+  <data name="TaskAddPatternAction" xml:space="preserve">
+    <value>Adaugă model</value>
+  </data>
+  <data name="TaskApplyPatchAction" xml:space="preserve">
+    <value>Aplică patch</value>
+  </data>
+  <data name="TaskApplyPatchDetail" xml:space="preserve">
+    <value>Aplică un patch unificat asupra arborelui de lucru. Git verifică contextul acestuia înainte de a scrie fișierele.</value>
+  </data>
+  <data name="TaskApplyPatchTitle" xml:space="preserve">
+    <value>Aplicare patch</value>
+  </data>
+  <data name="TaskBenchmarkTitle" xml:space="preserve">
+    <value>Timp de citire a stării</value>
+  </data>
+  <data name="TaskBisectStartAction" xml:space="preserve">
+    <value>Pornește bisect</value>
+  </data>
+  <data name="TaskBisectStartDetail" xml:space="preserve">
+    <value>Git extrage candidații dintre aceste revizii. Marchează fiecare candidat ca bun, defect sau omis din controalele operațiunii.</value>
+  </data>
+  <data name="TaskBisectStartTitle" xml:space="preserve">
+    <value>Pornire bisect</value>
+  </data>
+  <data name="TaskBlameAction" xml:space="preserve">
+    <value>Afișează blame</value>
+  </data>
+  <data name="TaskBlameTitle" xml:space="preserve">
+    <value>Blame fișier</value>
+  </data>
+  <data name="TaskConflictForecastDetail" xml:space="preserve">
+    <value>Rulează o îmbinare de probă fără a muta ramurile și fără a modifica indexul sau arborele de lucru.</value>
+  </data>
+  <data name="TaskConflictForecastTitle" xml:space="preserve">
+    <value>Previzualizare conflicte de îmbinare</value>
+  </data>
+  <data name="TaskDefaultDetail" xml:space="preserve">
+    <value>Revizuiește domeniul acestei operațiuni înainte de a o rula.</value>
+  </data>
+  <data name="TaskExportPatchAction" xml:space="preserve">
+    <value>Exportă patch</value>
+  </data>
+  <data name="TaskExportPatchTitle" xml:space="preserve">
+    <value>Exportare patch</value>
+  </data>
+  <data name="TaskExternalDiffAction" xml:space="preserve">
+    <value>Deschide instrumentul de diff</value>
+  </data>
+  <data name="TaskExternalDiffTitle" xml:space="preserve">
+    <value>Instrument extern de diff</value>
+  </data>
+  <data name="TaskExternalMergeAction" xml:space="preserve">
+    <value>Deschide instrumentul de îmbinare</value>
+  </data>
+  <data name="TaskExternalMergeTitle" xml:space="preserve">
+    <value>Instrument extern de îmbinare</value>
+  </data>
+  <data name="TaskIgnorePatternDetail" xml:space="preserve">
+    <value>Adaugă un model la sfârșitul fișierului .gitignore. Fișierele urmărite rămân urmărite.</value>
+  </data>
+  <data name="TaskIgnorePatternTitle" xml:space="preserve">
+    <value>Adăugare model de ignorare</value>
+  </data>
+  <data name="TaskLfsLockAction" xml:space="preserve">
+    <value>Blochează</value>
+  </data>
+  <data name="TaskLfsTitle" xml:space="preserve">
+    <value>{task, select, LfsInstall {Git LFS · Instalare} LfsFetch {Git LFS · Fetch} LfsPull {Git LFS · Pull} LfsTrack {Git LFS · Urmărire} LfsUntrack {Git LFS · Oprire urmărire} LfsLock {Git LFS · Blocare} LfsUnlock {Git LFS · Deblocare} other {Git LFS · Stare}}</value>
+  </data>
+  <data name="TaskLfsTrackAction" xml:space="preserve">
+    <value>Urmărește</value>
+  </data>
+  <data name="TaskLfsUnlockAction" xml:space="preserve">
+    <value>Deblochează</value>
+  </data>
+  <data name="TaskLfsUntrackAction" xml:space="preserve">
+    <value>Oprește urmărirea</value>
+  </data>
+  <data name="TaskPreviewAction" xml:space="preserve">
+    <value>Previzualizează</value>
+  </data>
+  <data name="TaskPruneAction" xml:space="preserve">
+    <value>Curăță</value>
+  </data>
+  <data name="TaskPruneRemoteTitle" xml:space="preserve">
+    <value>Curățare ramuri la distanță</value>
+  </data>
+  <data name="TaskRangeHistoryAction" xml:space="preserve">
+    <value>Afișează istoricul</value>
+  </data>
+  <data name="TaskRangeHistoryTitle" xml:space="preserve">
+    <value>Istoric linii</value>
+  </data>
+  <data name="TaskRunAction" xml:space="preserve">
+    <value>Rulează</value>
+  </data>
+  <data name="TaskSetUpstreamAction" xml:space="preserve">
+    <value>Setează ramura de urmărire</value>
+  </data>
+  <data name="TaskSetUpstreamTitle" xml:space="preserve">
+    <value>Setare ramură de urmărire</value>
+  </data>
+  <data name="TaskSignatureAction" xml:space="preserve">
+    <value>Verifică semnătura</value>
+  </data>
+  <data name="TaskSignatureTitle" xml:space="preserve">
+    <value>Semnătură commit</value>
+  </data>
+  <data name="TaskStatisticsTitle" xml:space="preserve">
+    <value>Statistici depozit</value>
+  </data>
+  <data name="TaskUnsetUpstreamAction" xml:space="preserve">
+    <value>Elimină ramura de urmărire</value>
+  </data>
+  <data name="TaskUnsetUpstreamTitle" xml:space="preserve">
+    <value>Eliminare ramură de urmărire</value>
+  </data>
+  <data name="TrackingBranchField" xml:space="preserve">
+    <value>Ramură de urmărire</value>
+  </data>
+  <data name="UnbornBranchStatus" xml:space="preserve">
+    <value>{branch} (fără commituri)</value>
+  </data>
+  <data name="UnresolvedFileCount" xml:space="preserve">
+    <value>{count, plural, =0 {Niciun fișier nerezolvat} one {# fișier nerezolvat} few {# fișiere nerezolvate} other {# de fișiere nerezolvate}}</value>
+  </data>
+  <data name="UnstagedShowListTooltip" xml:space="preserve">
+    <value>Afișează modificările neindexate ca listă</value>
+  </data>
+  <data name="UnstagedShowTreeTooltip" xml:space="preserve">
+    <value>Afișează modificările neindexate ca arbore</value>
+  </data>
+  <data name="WorkflowChooseFieldName" xml:space="preserve">
+    <value>Alege {field}</value>
+  </data>
+  <data name="WorkflowValueRequired" xml:space="preserve">
+    <value>Introdu o valoare pentru a continua.</value>
+  </data>
+  <data name="WorktreeChooseFolderForBranchTitle" xml:space="preserve">
+    <value>Alege un dosar pentru „{branch}”</value>
+  </data>
+  <data name="WorktreeChooseFolderTitle" xml:space="preserve">
+    <value>Alege un dosar pentru worktree</value>
+  </data>
+  <data name="WorktreeField" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="WorktreeFormTitle" xml:space="preserve">
+    <value>{action, select, Lock {Blocare worktree} Unlock {Deblocare worktree} other {Eliminare worktree}}</value>
+  </data>
+  <data name="WorktreeLockAction" xml:space="preserve">
+    <value>Blochează</value>
+  </data>
+  <data name="WorktreeLockDetail" xml:space="preserve">
+    <value>Un worktree blocat rămâne înregistrat chiar și atunci când dosarul său se află pe o unitate care nu este conectată.</value>
+  </data>
+  <data name="WorktreePathField" xml:space="preserve">
+    <value>Calea worktree-ului</value>
+  </data>
+  <data name="WorktreeRemoveAction" xml:space="preserve">
+    <value>Elimină worktree</value>
+  </data>
+  <data name="WorktreeRemoveDetail" xml:space="preserve">
+    <value>Git elimină doar worktree-urile curate. Worktree-urile cu modificări locale sau blocate nu vor fi eliminate.</value>
+  </data>
+  <data name="WorktreeRemoveVerb" xml:space="preserve">
+    <value>Elimină</value>
+  </data>
+  <data name="WorktreeUnlockAction" xml:space="preserve">
+    <value>Deblochează</value>
+  </data>
+</root>

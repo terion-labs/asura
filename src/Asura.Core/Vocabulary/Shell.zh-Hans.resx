@@ -1,0 +1,3139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutComponentChromium" xml:space="preserve">
+    <value>内置嵌入式 Chromium 运行时</value>
+  </data>
+  <data name="AboutComponentChromiumBinding" xml:space="preserve">
+    <value>Avalonia 离屏 Chromium 绑定</value>
+  </data>
+  <data name="AboutComponentDesktopUi" xml:space="preserve">
+    <value>跨平台桌面 UI</value>
+  </data>
+  <data name="AboutComponentIcons" xml:space="preserve">
+    <value>界面图标库</value>
+  </data>
+  <data name="AboutComponentRuntime" xml:space="preserve">
+    <value>托管运行时</value>
+  </data>
+  <data name="AboutComponentSsh" xml:space="preserve">
+    <value>SSH 与 SFTP 连接</value>
+  </data>
+  <data name="AboutComponentStorage" xml:space="preserve">
+    <value>加密本地持久存储</value>
+  </data>
+  <data name="AboutComponentTerminal" xml:space="preserve">
+    <value>原生终端渲染与 Shell 集成</value>
+  </data>
+  <data name="ActivePanelNotTerminal" xml:space="preserve">
+    <value>当前活动面板不接受终端输入。</value>
+  </data>
+  <data name="ActivePanelNotTerminalShort" xml:space="preserve">
+    <value>当前活动面板不是终端。</value>
+  </data>
+  <data name="AddPanelNoTab" xml:space="preserve">
+    <value>请先打开一个工作区标签页，再添加面板。</value>
+  </data>
+  <data name="AppMenuQuit" xml:space="preserve">
+    <value>退出 {app}</value>
+  </data>
+  <data name="AppearanceMaterialWithTerminal" xml:space="preserve">
+    <value>{status}，终端半透明</value>
+  </data>
+  <data name="BrowserRecoveryName" xml:space="preserve">
+    <value>浏览器恢复</value>
+  </data>
+  <data name="BundleExportLocalOnly" xml:space="preserve">
+    <value>选择这台电脑上的位置以保存导出文件。</value>
+  </data>
+  <data name="BundleExportPickerTitle" xml:space="preserve">
+    <value>导出 Asura 配置</value>
+  </data>
+  <data name="BundleImportLocalOnly" xml:space="preserve">
+    <value>选择这台电脑上的文件进行导入。</value>
+  </data>
+  <data name="BundleImportPickerTitle" xml:space="preserve">
+    <value>导入 Asura 配置</value>
+  </data>
+  <data name="BundlePickerFileType" xml:space="preserve">
+    <value>Asura 配置</value>
+  </data>
+  <data name="CatalogDeleteConflict" xml:space="preserve">
+    <value>在删除前，该项目已在别处被修改。请重新打开后再试。</value>
+  </data>
+  <data name="CatalogItemGone" xml:space="preserve">
+    <value>该项目已不存在。</value>
+  </data>
+  <data name="CatalogItemUndeletable" xml:space="preserve">
+    <value>无法删除此项目。</value>
+  </data>
+  <data name="CatalogNameTaken" xml:space="preserve">
+    <value>已存在同名项目。请换一个名称。</value>
+  </data>
+  <data name="CatalogSaveConflict" xml:space="preserve">
+    <value>在保存前，该项目已在别处被修改。请重新打开后再试。</value>
+  </data>
+  <data name="CensusNothingRunning" xml:space="preserve">
+    <value>没有正在运行的内容。</value>
+  </data>
+  <data name="CensusQuitEnds" xml:space="preserve">
+    <value>{coverage, select, partial {其他会话无法检查。} other {}}退出将结束{target, select, it {该会话} other {这些会话}}。</value>
+  </data>
+  <data name="CensusUnconfirmed" xml:space="preserve">
+    <value>Asura 无法确认所有会话是否均处于空闲状态。退出将结束仍在运行的会话。</value>
+  </data>
+  <data name="ChartLatest" xml:space="preserve">
+    <value>最新 {value}</value>
+  </data>
+  <data name="ChartNoSample" xml:space="preserve">
+    <value>无采样数据</value>
+  </data>
+  <data name="ChartNoSamples" xml:space="preserve">
+    <value>暂无采样数据</value>
+  </data>
+  <data name="ChartReadoutAgo" xml:space="preserve">
+    <value>{value} · {age}</value>
+  </data>
+  <data name="ChartReadoutNow" xml:space="preserve">
+    <value>{value} · 刚刚</value>
+  </data>
+  <data name="ChartScaleHelp" xml:space="preserve">
+    <value>刻度范围：0 至 {ceiling}</value>
+  </data>
+  <data name="ChartSummary" xml:space="preserve">
+    <value>最新 {latest}，最低 {lowest}，最高 {highest}，趋势{trend, select, rising {上升} falling {下降} other {平稳}}</value>
+  </data>
+  <data name="CliInstallFailedReason" xml:space="preserve">
+    <value>无法安装命令行工具：{reason}</value>
+  </data>
+  <data name="CliInstallFailedTitle" xml:space="preserve">
+    <value>无法安装命令行工具</value>
+  </data>
+  <data name="CliInstallMacOnly" xml:space="preserve">
+    <value>命令行工具仅可通过 Mac 上的 Asura 应用安装。</value>
+  </data>
+  <data name="CliInstallNeedsAdministrator" xml:space="preserve">
+    <value>命令行工具未安装。写入 /usr/local/bin 需要管理员权限。</value>
+  </data>
+  <data name="CliInstalledDetail" xml:space="preserve">
+    <value>在终端中运行“{command}”即可在 Asura 中将该文件夹作为终端打开，也可附加“{filesOption}”或“{gitOption}”。</value>
+  </data>
+  <data name="CliInstalledTitle" xml:space="preserve">
+    <value>已安装命令行工具</value>
+  </data>
+  <data name="CloseConfirmationSaveFailed" xml:space="preserve">
+    <value>Asura 无法保存该设置，因此在关闭前仍会继续询问。</value>
+  </data>
+  <data name="CloseFailedDeadline" xml:space="preserve">
+    <value>某个会话未能及时关闭，目前仍处于打开状态。请重试关闭。</value>
+  </data>
+  <data name="CloseFailedSessions" xml:space="preserve">
+    <value>Asura 无法关闭这些会话，它们目前仍处于打开状态。请重试关闭。</value>
+  </data>
+  <data name="CloseFailedUnconfirmed" xml:space="preserve">
+    <value>Asura 无法确认所有会话是否均已关闭。请重试关闭。</value>
+  </data>
+  <data name="CloseNeedsConfirmation" xml:space="preserve">
+    <value>某个会话仍需您的确认才能关闭。</value>
+  </data>
+  <data name="ClosedTabNone" xml:space="preserve">
+    <value>此工作区中没有可重新打开的已关闭标签页。</value>
+  </data>
+  <data name="CodeEditorSqlDiagnosticsName" xml:space="preserve">
+    <value>SQL 诊断</value>
+  </data>
+  <data name="CommandCannotRunHere" xml:space="preserve">
+    <value>“{command}”无法在此处运行。</value>
+  </data>
+  <data name="CommandCategoryAgent" xml:space="preserve">
+    <value>智能体</value>
+  </data>
+  <data name="CommandCategoryApplication" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="CommandCategoryBrowser" xml:space="preserve">
+    <value>浏览器</value>
+  </data>
+  <data name="CommandCategoryDatabase" xml:space="preserve">
+    <value>数据库</value>
+  </data>
+  <data name="CommandCategoryDocker" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="CommandCategoryEdit" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="CommandCategoryFiles" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="CommandCategoryGit" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="CommandCategoryHelp" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="CommandCategoryKubernetes" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="CommandCategoryPanels" xml:space="preserve">
+    <value>面板</value>
+  </data>
+  <data name="CommandCategoryProcesses" xml:space="preserve">
+    <value>进程</value>
+  </data>
+  <data name="CommandCategoryRedis" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="CommandCategoryTabs" xml:space="preserve">
+    <value>标签页</value>
+  </data>
+  <data name="CommandCategoryTerminal" xml:space="preserve">
+    <value>终端</value>
+  </data>
+  <data name="CommandCategoryView" xml:space="preserve">
+    <value>视图</value>
+  </data>
+  <data name="CommandCategoryWindow" xml:space="preserve">
+    <value>窗口</value>
+  </data>
+  <data name="CommandCategoryWorkspaces" xml:space="preserve">
+    <value>工作区</value>
+  </data>
+  <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
+    <value>不支持该面板焦点方向。</value>
+  </data>
+  <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>已打开的工作区位置必须在 0 到 8 之间。</value>
+  </data>
+  <data name="CommandResourceUnavailable" xml:space="preserve">
+    <value>由于所需的文件或会话不可用，Asura 无法完成该命令。请重试。</value>
+  </data>
+  <data name="CommandSplitOrientationUnsupported" xml:space="preserve">
+    <value>不支持该分屏方向。</value>
+  </data>
+  <data name="CommandTabNotOpen" xml:space="preserve">
+    <value>位置 {position} 的标签页未打开。</value>
+  </data>
+  <data name="CommandTabPositionOutOfRange" xml:space="preserve">
+    <value>标签页位置必须在 0 到 9 之间。</value>
+  </data>
+  <data name="CommandUnavailable" xml:space="preserve">
+    <value>该命令不可用。</value>
+  </data>
+  <data name="CommandUnavailableHere" xml:space="preserve">
+    <value>“{command}”在此处不可用。</value>
+  </data>
+  <data name="CommandUnknown" xml:space="preserve">
+    <value>Asura 没有此命令。</value>
+  </data>
+  <data name="CommandWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>工作区位置必须在 0 到 8 之间。</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>确认删除智能体对话</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteButton" xml:space="preserve">
+    <value>删除对话</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteDetail" xml:space="preserve">
+    <value>“{title}”及其活动记录将被删除。</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteHeading" xml:space="preserve">
+    <value>删除此对话？</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteNotice" xml:space="preserve">
+    <value>对话正在运行时无法删除。删除后 Asura 无法撤销。</value>
+  </data>
+  <data name="ConfirmAgentRetentionAccessibleName" xml:space="preserve">
+    <value>确认更改智能体历史记录保留期限</value>
+  </data>
+  <data name="ConfirmAgentRetentionHeading" xml:space="preserve">
+    <value>应用并清理智能体历史记录？</value>
+  </data>
+  <data name="ConfirmAgentRetentionNotice" xml:space="preserve">
+    <value>超出新限制的已保存对话及其活动记录将立即被移除。正在进行的运行将保留。导出内容绝不包含提示词或工具内容。</value>
+  </data>
+  <data name="ConfirmAgentTabAccessibleName" xml:space="preserve">
+    <value>允许智能体使用此已打开的标签页</value>
+  </data>
+  <data name="ConfirmAgentTabButton" xml:space="preserve">
+    <value>允许此标签页</value>
+  </data>
+  <data name="ConfirmAgentTabDetail" xml:space="preserve">
+    <value>此已打开的标签页在“{workspace}”中包含 {panels}。它打开自已保存的屏幕“{screen}”（版本 {version}）。</value>
+  </data>
+  <data name="ConfirmAgentTabHeading" xml:space="preserve">
+    <value>允许智能体使用标签页“{tab}”？</value>
+  </data>
+  <data name="ConfirmAgentTabNotice" xml:space="preserve">
+    <value>仅允许使用此已打开的标签页。已保存的屏幕本身不会授予权限，之后对其进行的编辑也无法将此权限指向其他标签页。</value>
+  </data>
+  <data name="ConfirmApplyAndPruneButton" xml:space="preserve">
+    <value>应用并清理</value>
+  </data>
+  <data name="ConfirmCancelAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>取消删除智能体对话</value>
+  </data>
+  <data name="ConfirmCancelAgentRetentionAccessibleName" xml:space="preserve">
+    <value>取消更改智能体历史记录保留期限</value>
+  </data>
+  <data name="ConfirmCancelAgentTabAccessibleName" xml:space="preserve">
+    <value>暂不允许智能体使用此标签页</value>
+  </data>
+  <data name="ConfirmCancelClearArtifactAccessibleName" xml:space="preserve">
+    <value>取消清理应用管理的存储</value>
+  </data>
+  <data name="ConfirmCancelCloseAccessibleName" xml:space="preserve">
+    <value>取消关闭</value>
+  </data>
+  <data name="ConfirmCancelDeleteAccessibleName" xml:space="preserve">
+    <value>取消删除</value>
+  </data>
+  <data name="ConfirmCancelGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>取消删除分支</value>
+  </data>
+  <data name="ConfirmCancelGitDiscardAccessibleName" xml:space="preserve">
+    <value>取消放弃更改</value>
+  </data>
+  <data name="ConfirmCancelGitDropStashAccessibleName" xml:space="preserve">
+    <value>取消丢弃储藏</value>
+  </data>
+  <data name="ConfirmCancelGitMergeAccessibleName" xml:space="preserve">
+    <value>取消合并分支</value>
+  </data>
+  <data name="ConfirmCancelGitPushAccessibleName" xml:space="preserve">
+    <value>取消推送分支</value>
+  </data>
+  <data name="ConfirmCancelGitRebaseAccessibleName" xml:space="preserve">
+    <value>取消变基分支</value>
+  </data>
+  <data name="ConfirmCancelGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>取消移除远程仓库</value>
+  </data>
+  <data name="ConfirmCancelGitTrustAccessibleName" xml:space="preserve">
+    <value>取消信任仓库</value>
+  </data>
+  <data name="ConfirmCancelHistoryClearAccessibleName" xml:space="preserve">
+    <value>取消清除历史记录</value>
+  </data>
+  <data name="ConfirmCancelHistoryResetAccessibleName" xml:space="preserve">
+    <value>取消重置历史记录</value>
+  </data>
+  <data name="ConfirmCancelHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>取消更改历史记录保留期限</value>
+  </data>
+  <data name="ConfirmCancelQuitAccessibleName" xml:space="preserve">
+    <value>取消退出</value>
+  </data>
+  <data name="ConfirmCancelRecoveryClearAccessibleName" xml:space="preserve">
+    <value>取消清除崩溃恢复数据</value>
+  </data>
+  <data name="ConfirmCancelRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>取消重建工作区环境</value>
+  </data>
+  <data name="ConfirmCancelTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>取消终止工作区</value>
+  </data>
+  <data name="ConfirmCancelWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>取消重启工作区</value>
+  </data>
+  <data name="ConfirmClearArtifactDetail" xml:space="preserve">
+    <value>当前：{files}，{size}。开始清理时，此类别下的所有文件都将从 Asura 自有的存储文件夹中永久删除。</value>
+  </data>
+  <data name="ConfirmClearArtifactNotice" xml:space="preserve">
+    <value>已保存的工作区、屏幕、连接、机密、历史记录、恢复快照、终端内容、系统管理的数据以及活动会话均不受影响。</value>
+  </data>
+  <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
+    <value>确认清理 Asura 应用管理的缓存</value>
+  </data>
+  <data name="ConfirmClearCacheHeading" xml:space="preserve">
+    <value>清理应用管理的缓存？</value>
+  </data>
+  <data name="ConfirmClearFilesButton" xml:space="preserve">
+    <value>清理文件</value>
+  </data>
+  <data name="ConfirmClearFilesHeading" xml:space="preserve">
+    <value>清理这些文件？</value>
+  </data>
+  <data name="ConfirmClearLogsAccessibleName" xml:space="preserve">
+    <value>确认清理非活动状态的 Asura 应用日志</value>
+  </data>
+  <data name="ConfirmClearLogsHeading" xml:space="preserve">
+    <value>清理非活动应用日志？</value>
+  </data>
+  <data name="ConfirmClearSelectedAccessibleName" xml:space="preserve">
+    <value>确认清理所选应用管理的文件</value>
+  </data>
+  <data name="ConfirmClearSelectedDetail" xml:space="preserve">
+    <value>所选文件将被永久移除。</value>
+  </data>
+  <data name="ConfirmClearSelectedHeading" xml:space="preserve">
+    <value>清理所选应用管理的文件？</value>
+  </data>
+  <data name="ConfirmCloseAnywayButton" xml:space="preserve">
+    <value>仍然关闭</value>
+  </data>
+  <data name="ConfirmCloseDetail" xml:space="preserve">
+    <value>{sessions, plural, =0 {关闭将结束活动会话。未保存的工作可能会丢失。} other {Asura 无法确认这 # 个会话是否处于空闲状态。关闭将结束这些会话。}}</value>
+  </data>
+  <data name="ConfirmCloseErrorHeading" xml:space="preserve">
+    <value>无法完成关闭</value>
+  </data>
+  <data name="ConfirmClosePanelHeading" xml:space="preserve">
+    <value>关闭此面板？</value>
+  </data>
+  <data name="ConfirmCloseSessionHeading" xml:space="preserve">
+    <value>关闭此会话？</value>
+  </data>
+  <data name="ConfirmCloseSessionsHeading" xml:space="preserve">
+    <value>关闭活动会话？</value>
+  </data>
+  <data name="ConfirmCloseTabHeading" xml:space="preserve">
+    <value>关闭此标签页？</value>
+  </data>
+  <data name="ConfirmCloseWindowButton" xml:space="preserve">
+    <value>关闭窗口</value>
+  </data>
+  <data name="ConfirmCloseWindowHeading" xml:space="preserve">
+    <value>关闭此窗口？</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteDetail" xml:space="preserve">
+    <value>“{name}”将被永久删除。Asura 无法撤销此操作。</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteNotice" xml:space="preserve">
+    <value>仍在别处使用的内容将会保留。</value>
+  </data>
+  <data name="ConfirmDeleteAccessibleName" xml:space="preserve">
+    <value>确认删除</value>
+  </data>
+  <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
+    <value>删除 AI 提供商？</value>
+  </data>
+  <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
+    <value>删除浏览器配置文件？</value>
+  </data>
+  <data name="ConfirmDeleteCredentialHeading" xml:space="preserve">
+    <value>删除凭据？</value>
+  </data>
+  <data name="ConfirmDeleteFileHeading" xml:space="preserve">
+    <value>删除文件？</value>
+  </data>
+  <data name="ConfirmDeleteFolderHeading" xml:space="preserve">
+    <value>删除文件夹？</value>
+  </data>
+  <data name="ConfirmDeleteMcpServerHeading" xml:space="preserve">
+    <value>删除 MCP 服务器？</value>
+  </data>
+  <data name="ConfirmDeleteRouteHeading" xml:space="preserve">
+    <value>删除路由？</value>
+  </data>
+  <data name="ConfirmDiscardAccessibleName" xml:space="preserve">
+    <value>放弃未保存的更改</value>
+  </data>
+  <data name="ConfirmDiscardLayoutDetail" xml:space="preserve">
+    <value>对网格、面板尺寸、顺序和最小尺寸所做的未保存更改将会丢失。</value>
+  </data>
+  <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
+    <value>放弃布局更改？</value>
+  </data>
+  <data name="ConfirmDismissErrorAccessibleName" xml:space="preserve">
+    <value>关闭错误提示</value>
+  </data>
+  <data name="ConfirmDontAskAgain" xml:space="preserve">
+    <value>不再询问</value>
+  </data>
+  <data name="ConfirmDontSave" xml:space="preserve">
+    <value>不保存</value>
+  </data>
+  <data name="ConfirmFileDeleteButton" xml:space="preserve">
+    <value>永久删除</value>
+  </data>
+  <data name="ConfirmFileDeleteDetail" xml:space="preserve">
+    <value>“{name}”将从 {provider} 中移除。</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticePermanent" xml:space="preserve">
+    <value>此位置没有回收站或版本历史记录，因此删除为永久操作，Asura 无法撤销。</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticeVersioned" xml:space="preserve">
+    <value>Asura 无法撤销此操作。此位置保留了版本历史记录，因此管理员或许能恢复较旧版本。</value>
+  </data>
+  <data name="ConfirmForceCloseAccessibleName" xml:space="preserve">
+    <value>确认强制关闭</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>确认删除分支</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchButton" xml:space="preserve">
+    <value>删除分支</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchDetail" xml:space="preserve">
+    <value>即使尚未合并，该分支也会被删除，因此仅可从该分支到达的提交将会被遗留。</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchHeading" xml:space="preserve">
+    <value>删除分支“{name}”？</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchNotice" xml:space="preserve">
+    <value>Asura 无法撤销此删除操作；未合并的分支顶端仅会保留在 reflog 中，直到 Git 将其清理。</value>
+  </data>
+  <data name="ConfirmGitDiscardAccessibleName" xml:space="preserve">
+    <value>确认放弃更改</value>
+  </data>
+  <data name="ConfirmGitDiscardNotice" xml:space="preserve">
+    <value>Asura 无法撤销已放弃的工作树更改。</value>
+  </data>
+  <data name="ConfirmGitDropStashAccessibleName" xml:space="preserve">
+    <value>确认丢弃储藏</value>
+  </data>
+  <data name="ConfirmGitDropStashButton" xml:space="preserve">
+    <value>丢弃储藏</value>
+  </data>
+  <data name="ConfirmGitDropStashDetail" xml:space="preserve">
+    <value>“{subject}”将从储藏列表中移除，且不会被应用。</value>
+  </data>
+  <data name="ConfirmGitDropStashHeading" xml:space="preserve">
+    <value>丢弃此储藏？</value>
+  </data>
+  <data name="ConfirmGitDropStashNotice" xml:space="preserve">
+    <value>Asura 无法撤销已丢弃的储藏；其记录仅会保留至 Git 将其清理为止。</value>
+  </data>
+  <data name="ConfirmGitMergeAccessibleName" xml:space="preserve">
+    <value>确认合并分支</value>
+  </data>
+  <data name="ConfirmGitMergeButton" xml:space="preserve">
+    <value>合并</value>
+  </data>
+  <data name="ConfirmGitMergeDetail" xml:space="preserve">
+    <value>合并操作将提交到当前分支并重写工作树。</value>
+  </data>
+  <data name="ConfirmGitMergeHeading" xml:space="preserve">
+    <value>将“{source}”合并到“{target}”？</value>
+  </data>
+  <data name="ConfirmGitMergeNotice" xml:space="preserve">
+    <value>存在冲突的文件将保留在工作集中并标记为冲突状态，直至解决并提交。</value>
+  </data>
+  <data name="ConfirmGitPushAccessibleName" xml:space="preserve">
+    <value>确认推送分支</value>
+  </data>
+  <data name="ConfirmGitPushButton" xml:space="preserve">
+    <value>推送</value>
+  </data>
+  <data name="ConfirmGitPushDetail" xml:space="preserve">
+    <value>该分支的本地提交将上传至远程仓库，其远程跟踪引用也会随之更新。</value>
+  </data>
+  <data name="ConfirmGitPushHeading" xml:space="preserve">
+    <value>将“{branch}”推送到“{remote}”？</value>
+  </data>
+  <data name="ConfirmGitRebaseAccessibleName" xml:space="preserve">
+    <value>确认变基分支</value>
+  </data>
+  <data name="ConfirmGitRebaseButton" xml:space="preserve">
+    <value>变基</value>
+  </data>
+  <data name="ConfirmGitRebaseDetail" xml:space="preserve">
+    <value>“{current}”独有的提交将在“{onto}”之上重放，其提交标识将被重写。</value>
+  </data>
+  <data name="ConfirmGitRebaseHeading" xml:space="preserve">
+    <value>将“{current}”变基到“{onto}”上？</value>
+  </data>
+  <data name="ConfirmGitRebaseNotice" xml:space="preserve">
+    <value>遇到冲突的变基将自动中止，分支将保持原样。</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>确认移除远程仓库</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteButton" xml:space="preserve">
+    <value>移除远程仓库</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
+    <value>该远程仓库及其远程跟踪分支将从此仓库中移除。</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
+    <value>移除远程仓库“{name}”？</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteNotice" xml:space="preserve">
+    <value>远程服务器上的任何内容都不会受到影响；重新添加该远程仓库即可恢复。</value>
+  </data>
+  <data name="ConfirmGitTrustAccessibleName" xml:space="preserve">
+    <value>确认信任仓库</value>
+  </data>
+  <data name="ConfirmGitTrustButton" xml:space="preserve">
+    <value>信任仓库</value>
+  </data>
+  <data name="ConfirmGitTrustDetail" xml:space="preserve">
+    <value>“{path}”属于与当前连接登录用户不同的其他用户，因此 Git 拒绝打开它。Asura 将为该计算机上的登录用户运行 git config --global --add safe.directory {path}。</value>
+  </data>
+  <data name="ConfirmGitTrustHeading" xml:space="preserve">
+    <value>信任此仓库？</value>
+  </data>
+  <data name="ConfirmGitTrustNotice" xml:space="preserve">
+    <value>之后 Git 将信任该仓库的本地配置。请仅信任您控制的仓库。</value>
+  </data>
+  <data name="ConfirmHistoryClearAccessibleName" xml:space="preserve">
+    <value>确认清除历史记录</value>
+  </data>
+  <data name="ConfirmHistoryClearDetail" xml:space="preserve">
+    <value>最近打开的工作区、屏幕和连接列表将被清除。</value>
+  </data>
+  <data name="ConfirmHistoryClearHeading" xml:space="preserve">
+    <value>清除最近会话？</value>
+  </data>
+  <data name="ConfirmHistoryClearNotice" xml:space="preserve">
+    <value>此操作不会关闭活动会话，也不会删除已保存的连接、屏幕或工作区。终端内容和命令从未在此处存储。</value>
+  </data>
+  <data name="ConfirmHistoryResetAccessibleName" xml:space="preserve">
+    <value>确认重置无法读取的历史记录</value>
+  </data>
+  <data name="ConfirmHistoryResetButton" xml:space="preserve">
+    <value>重置历史记录</value>
+  </data>
+  <data name="ConfirmHistoryResetDetail" xml:space="preserve">
+    <value>Asura 无法读取已保存的会话历史记录。重置将移除所有历史记录（包括损坏的条目），以便重新开始记录。</value>
+  </data>
+  <data name="ConfirmHistoryResetHeading" xml:space="preserve">
+    <value>重置无法读取的历史记录？</value>
+  </data>
+  <data name="ConfirmHistoryResetNotice" xml:space="preserve">
+    <value>此操作不会关闭活动会话，也不会删除已保存的连接、屏幕或工作区。由于损坏的条目无法显示，因此无法仅重置当前显示的条目。</value>
+  </data>
+  <data name="ConfirmHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>确认更改历史记录保留期限</value>
+  </data>
+  <data name="ConfirmHistoryRetentionHeading" xml:space="preserve">
+    <value>应用更严格的历史记录保留期限？</value>
+  </data>
+  <data name="ConfirmHistoryRetentionNotice" xml:space="preserve">
+    <value>超出新限制的历史记录将立即被移除且无法恢复。活动会话将保持打开，已保存的连接、屏幕和工作区不会更改。</value>
+  </data>
+  <data name="ConfirmKeepEditingAccessibleName" xml:space="preserve">
+    <value>继续编辑</value>
+  </data>
+  <data name="ConfirmQuitAccessibleName" xml:space="preserve">
+    <value>退出 Asura 并结束正在运行的会话</value>
+  </data>
+  <data name="ConfirmQuitButton" xml:space="preserve">
+    <value>退出</value>
+  </data>
+  <data name="ConfirmQuitHeading" xml:space="preserve">
+    <value>退出 Asura？</value>
+  </data>
+  <data name="ConfirmRecoveryClearAccessibleName" xml:space="preserve">
+    <value>确认清除崩溃恢复数据</value>
+  </data>
+  <data name="ConfirmRecoveryClearButton" xml:space="preserve">
+    <value>清除恢复数据</value>
+  </data>
+  <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
+    <value>先前运行产生的恢复快照将被永久删除。</value>
+  </data>
+  <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
+    <value>清除已保存的崩溃恢复数据？</value>
+  </data>
+  <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
+    <value>已保存的连接、屏幕、工作区、机密、会话历史记录、活动会话以及本次运行自身的恢复快照均不受影响。</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>确认重建工作区环境</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentButton" xml:space="preserve">
+    <value>重建环境</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentDetail" xml:space="preserve">
+    <value>该工作区将关闭并在新环境中重新启动。</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentHeading" xml:space="preserve">
+    <value>重建“{workspace}”环境？</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentNotice" xml:space="preserve">
+    <value>已安装的软件包和仅位于隔离环境中的文件将被永久移除。从宿主机挂载的文件不会被移除。</value>
+  </data>
+  <data name="ConfirmSaveChangesAccessibleName" xml:space="preserve">
+    <value>保存更改</value>
+  </data>
+  <data name="ConfirmSaveLayoutHeading" xml:space="preserve">
+    <value>是否保存对布局“{name}”所做的更改？</value>
+  </data>
+  <data name="ConfirmSaveNewLayoutHeading" xml:space="preserve">
+    <value>是否保存对新布局所做的更改？</value>
+  </data>
+  <data name="ConfirmSaveNewWorkspaceHeading" xml:space="preserve">
+    <value>是否保存对新工作区所做的更改？</value>
+  </data>
+  <data name="ConfirmSaveWorkspaceHeading" xml:space="preserve">
+    <value>是否保存对工作区“{name}”所做的更改？</value>
+  </data>
+  <data name="ConfirmTerminateButton" xml:space="preserve">
+    <value>终止</value>
+  </data>
+  <data name="ConfirmTerminateThisWorkspaceHeading" xml:space="preserve">
+    <value>终止此工作区？</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>确认终止工作区</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceDetail" xml:space="preserve">
+    <value>{tabs, plural, =0 {该工作区将停止运行。} other {其 # 个标签页将关闭，其中运行的所有会话也将结束。}}该工作区仍会保留在侧边栏中，可随时重新打开。</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceHeading" xml:space="preserve">
+    <value>终止“{workspace}”？</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>确认重启工作区</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartButton" xml:space="preserve">
+    <value>重启工作区</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartDetail" xml:space="preserve">
+    <value>工作区将重启以应用新的隔离设置。</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartHeading" xml:space="preserve">
+    <value>重启“{workspace}”？</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNotice" xml:space="preserve">
+    <value>此工作区中正在运行的所有连接和本地终端都将停止。工作区将使用已保存的设置重新打开。</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNoticeRebuild" xml:space="preserve">
+    <value>所有工作区连接都将停止。更改运行时镜像会在工作区重新打开前移除已安装的软件包和仅位于隔离环境中的文件。从宿主机挂载的文件不会被移除。</value>
+  </data>
+  <data name="ConfirmationDefaultDetail" xml:space="preserve">
+    <value>运行此操作前需要再次确认。</value>
+  </data>
+  <data name="ConfirmationDefaultHeading" xml:space="preserve">
+    <value>确定吗？</value>
+  </data>
+  <data name="DatabaseDiscardManyMessage" xml:space="preserve">
+    <value>{count, plural, other {# 个数据库面板中未保存的行更改将会丢失。}}</value>
+  </data>
+  <data name="DatabaseDiscardOneMessage" xml:space="preserve">
+    <value>{name} 中未保存的行更改将会丢失。</value>
+  </data>
+  <data name="DatabaseDiscardTitle" xml:space="preserve">
+    <value>放弃数据库更改？</value>
+  </data>
+  <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
+    <value>导入的 AI 提供商已禁用，其 API 密钥或 OAuth 绑定已分离。请先在“设置”中检查其端点、模型、能力和身份验证，然后再启用。</value>
+  </data>
+  <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
+    <value>导入的应用网络已禁用。请先在“设置”中检查所选连接和凭据，然后再启用。</value>
+  </data>
+  <data name="DefinitionBundleApprovalRequired" xml:space="preserve">
+    <value>请先审查并明确批准此导入中的可执行内容和连接权限，然后再应用。</value>
+  </data>
+  <data name="DefinitionBundleBrowserProfileDetached" xml:space="preserve">
+    <value>导入的浏览器配置文件已禁用，其本机凭据绑定已分离。网页内容绝不会包含在配置导出中。</value>
+  </data>
+  <data name="DefinitionBundleCheckFailed" xml:space="preserve">
+    <value>Asura 无法检查此导入内容。请重试。</value>
+  </data>
+  <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
+    <value>此工作区包含仅限本设备的数据库会话。其机密目标和凭据不会被导入；打开后请重新选择这些数据库连接。</value>
+  </data>
+  <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
+    <value>该文件多次包含同一项目。</value>
+  </data>
+  <data name="DefinitionBundleEmptyItem" xml:space="preserve">
+    <value>该文件包含空项目。</value>
+  </data>
+  <data name="DefinitionBundleFileChanged" xml:space="preserve">
+    <value>在 Asura 读取期间文件已被修改。请重试。</value>
+  </data>
+  <data name="DefinitionBundleImportFailed" xml:space="preserve">
+    <value>Asura 无法完成导入，因此未做任何更改。请重试。</value>
+  </data>
+  <data name="DefinitionBundleItemCount" xml:space="preserve">
+    <value>该文件不包含任何项目，或项目数量超出了 Asura 单次可导入的上限。</value>
+  </data>
+  <data name="DefinitionBundleItemsExist" xml:space="preserve">
+    <value>部分项目已存在，因此未导入任何内容。</value>
+  </data>
+  <data name="DefinitionBundleKubernetesDetached" xml:space="preserve">
+    <value>导入的 Kubernetes 配置文件已禁用；托管凭据与可执行文件信任已分离。连接前请检查链接的文件、显式上下文和凭据助手。</value>
+  </data>
+  <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
+    <value>无法对旧版数据库目标执行安全导出检查。请在导出前打开并重新连接该面板；尚未生成导出文件。</value>
+  </data>
+  <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
+    <value>已将关联的本地屏幕捕获为独立快照。其数据库会话需要重新连接，且不再跟随原已保存屏幕的更新。</value>
+  </data>
+  <data name="DefinitionBundleMcpServerDisabled" xml:space="preserve">
+    <value>导入的 MCP 服务器已禁用。开启前请在“设置”中检查其程序、参数、机密和允许的工具。</value>
+  </data>
+  <data name="DefinitionBundleModeRefused" xml:space="preserve">
+    <value>Asura 无法以该方式导入此文件。</value>
+  </data>
+  <data name="DefinitionBundleRouteDetached" xml:space="preserve">
+    <value>导入的路由的本机凭据绑定已分离。使用前请在“设置”中添加其凭据。</value>
+  </data>
+  <data name="DefinitionBundleSetupChanged" xml:space="preserve">
+    <value>在您审查导入后，您的配置发生了更改。请重新导入文件以审查更改。</value>
+  </data>
+  <data name="DefinitionBundleTooManyScreens" xml:space="preserve">
+    <value>此次导入将创建的屏幕数量超出了 Asura 的上限。请减少单次导入的工作区数量。</value>
+  </data>
+  <data name="DefinitionBundleUnknownFormat" xml:space="preserve">
+    <value>该文件使用了当前版本 Asura 无法读取的格式。</value>
+  </data>
+  <data name="DefinitionBundleUnreadable" xml:space="preserve">
+    <value>Asura 无法读取该文件。文件可能已损坏。</value>
+  </data>
+  <data name="DefinitionBundleWorkspaceNetworkingDisabled" xml:space="preserve">
+    <value>导入的工作区网络已禁用。启用前请在“设置”中检查所选连接和凭据。</value>
+  </data>
+  <data name="DefinitionBundlesUnavailable" xml:space="preserve">
+    <value>此版本的 Asura 不支持导出和导入功能。</value>
+  </data>
+  <data name="DefinitionDeleteDismissName" xml:space="preserve">
+    <value>关闭删除通知</value>
+  </data>
+  <data name="DefinitionDeleteUndoHelp" xml:space="preserve">
+    <value>精确恢复刚才删除的内容。</value>
+  </data>
+  <data name="DefinitionDeleteUndoName" xml:space="preserve">
+    <value>撤销删除</value>
+  </data>
+  <data name="DefinitionDeleteUndoNoticeHelp" xml:space="preserve">
+    <value>撤销将精确恢复被删除的内容。</value>
+  </data>
+  <data name="DefinitionExportBadLocation" xml:space="preserve">
+    <value>Asura 无法保存到该位置。请选择其他文件名或文件夹。</value>
+  </data>
+  <data name="DefinitionExportCanceled" xml:space="preserve">
+    <value>导出已取消。</value>
+  </data>
+  <data name="DefinitionExportDone" xml:space="preserve">
+    <value>已将 {count, plural, =0 {0 个项目} other {# 个项目}}导出到“{file}”。</value>
+  </data>
+  <data name="DefinitionExportPrepareFailed" xml:space="preserve">
+    <value>Asura 无法准备导出。请重试。</value>
+  </data>
+  <data name="DefinitionExportReconnectWarning" xml:space="preserve">
+    <value>{count, plural, other {此导出中有 # 个旧版数据库面板需要重新选择连接}}，因为其保存的连接包含凭据。这台电脑上已保存的连接保持不变。</value>
+  </data>
+  <data name="DefinitionExportUnwritableValue" xml:space="preserve">
+    <value>您的配置中包含 Asura 无法写入导出文件的值。</value>
+  </data>
+  <data name="DefinitionExportWriteFailed" xml:space="preserve">
+    <value>Asura 无法写入导出文件。请检查您是否有权保存到该文件夹，然后重试。</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
+    <value>{item}的智能体设置使用了不再存在的 AI 提供商。请选择其他 AI 提供商，然后重新保存。</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
+    <value>{item}的智能体设置使用了已关闭的 AI 提供商“{provider}”。请将其开启，或选择其他 AI 提供商。</value>
+  </data>
+  <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
+    <value>某个已保存的 AI 提供商已损坏且无法读取。请在“设置 › AI 提供商”中将其移除，然后重新添加。</value>
+  </data>
+  <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
+    <value>AI 提供商“{first}”和“{second}”在列表中的位置相同。请移动其中一个，然后重新保存。</value>
+  </data>
+  <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
+    <value>{item}需要 SSH 连接，但它使用的是{connection}。请选择一个 SSH 连接，然后重新保存。</value>
+  </data>
+  <data name="DefinitionGraphHopNested" xml:space="preserve">
+    <value>{item}（其本身经由另一台主机中转）</value>
+  </data>
+  <data name="DefinitionGraphHopNotSsh" xml:space="preserve">
+    <value>{item}（不是 SSH 连接）</value>
+  </data>
+  <data name="DefinitionGraphHostHop" xml:space="preserve">
+    <value>{item}经由{hop}中转。请选择直接作为主机连接的 SSH 连接。</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseKind" xml:space="preserve">
+    <value>{item}只能基于同类型的按键映射，而“{keymap}”不属于该类型。请选择其他基础按键映射。</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseMissing" xml:space="preserve">
+    <value>{item}所基于的按键映射已不存在。请选择其他基础按键映射。</value>
+  </data>
+  <data name="DefinitionGraphKeymapCycle" xml:space="preserve">
+    <value>{item}不能直接或通过其他按键映射基于自身。请选择其他基础按键映射。</value>
+  </data>
+  <data name="DefinitionGraphMissingConnection" xml:space="preserve">
+    <value>不再存在的连接</value>
+  </data>
+  <data name="DefinitionGraphMissingReference" xml:space="preserve">
+    <value>{item}使用的{target}已不存在。请选择其他{noun}，然后重新保存。</value>
+  </data>
+  <data name="DefinitionGraphOwnerMissing" xml:space="preserve">
+    <value>Asura 找不到使用此项目的{item}。请重试。如果问题持续出现，请重启 Asura。</value>
+  </data>
+  <data name="DefinitionGraphScreenLayoutMissing" xml:space="preserve">
+    <value>{item}使用了不再存在的布局。请选择其他布局。</value>
+  </data>
+  <data name="DefinitionGraphTabLayoutMissing" xml:space="preserve">
+    <value>{workspace}中的标签页“{tab}”使用了不再存在的布局。请选择其他布局。</value>
+  </data>
+  <data name="DefinitionGraphTerminalNeedsKeymap" xml:space="preserve">
+    <value>{item}需要一个终端按键映射。请选择一个，然后重新保存。</value>
+  </data>
+  <data name="DefinitionGraphTunnelHop" xml:space="preserve">
+    <value>{item}通过{hop}建立隧道。请选择直接作为隧道连接的 SSH 连接。</value>
+  </data>
+  <data name="DefinitionGraphUsesItself" xml:space="preserve">
+    <value>{item}不能使用自身。</value>
+  </data>
+  <data name="DefinitionGraphWouldBreak" xml:space="preserve">
+    <value>此更改会破坏正在使用它的{item}。{reason}</value>
+  </data>
+  <data name="DefinitionImportBadLayout" xml:space="preserve">
+    <value>所选文件包含过大或已损坏的布局。</value>
+  </data>
+  <data name="DefinitionImportBadLocation" xml:space="preserve">
+    <value>Asura 无法打开该位置。请选择其他文件。</value>
+  </data>
+  <data name="DefinitionImportBlockedHint" xml:space="preserve">
+    <value>请修复阻断性问题或选择其他文件。此文件无法导入。</value>
+  </data>
+  <data name="DefinitionImportCanceled" xml:space="preserve">
+    <value>导入已取消。</value>
+  </data>
+  <data name="DefinitionImportCanceledUnchanged" xml:space="preserve">
+    <value>导入已取消。未做任何更改。</value>
+  </data>
+  <data name="DefinitionImportChooseFile" xml:space="preserve">
+    <value>选择文件…</value>
+  </data>
+  <data name="DefinitionImportCloseWorkspaces" xml:space="preserve">
+    <value>请关闭此次导入会更改的工作区，然后重新导入。</value>
+  </data>
+  <data name="DefinitionImportCommandsHeading" xml:space="preserve">
+    <value>命令与连接</value>
+  </data>
+  <data name="DefinitionImportDefaultFileName" xml:space="preserve">
+    <value>Asura 配置</value>
+  </data>
+  <data name="DefinitionImportModeSubtitle" xml:space="preserve">
+    <value>选择如何处理已有项目。Asura 会在做任何更改前检查该文件。</value>
+  </data>
+  <data name="DefinitionImportModeTitle" xml:space="preserve">
+    <value>导入配置</value>
+  </data>
+  <data name="DefinitionImportNeedsReview" xml:space="preserve">
+    <value>在导入前，请先审查并批准此导入中的命令和连接。</value>
+  </data>
+  <data name="DefinitionImportNoIssues" xml:space="preserve">
+    <value>未发现冲突或兼容性问题。</value>
+  </data>
+  <data name="DefinitionImportNotAnExport" xml:space="preserve">
+    <value>所选文件不是 Asura 配置导出文件。</value>
+  </data>
+  <data name="DefinitionImportReadFailed" xml:space="preserve">
+    <value>Asura 无法读取所选文件。请确认该文件仍然存在，然后重试。</value>
+  </data>
+  <data name="DefinitionImportRefreshFailed" xml:space="preserve">
+    <value>您的配置已导入，但 Asura 无法刷新其列表。</value>
+  </data>
+  <data name="DefinitionImportReplaceHint" xml:space="preserve">
+    <value>匹配的项目将一次性全部替换。导入绝不会包含机密值：AI 凭据将保持未分配状态，AI 提供商和 MCP 服务器也将保持关闭，直到您审查后再启用。</value>
+  </data>
+  <data name="DefinitionImportReplaceMatching" xml:space="preserve">
+    <value>替换匹配的项目</value>
+  </data>
+  <data name="DefinitionImportReplaceMatchingDescription" xml:space="preserve">
+    <value>在您审查导入内容后，您已有的项目将被导入的项目替换。</value>
+  </data>
+  <data name="DefinitionImportResult" xml:space="preserve">
+    <value>{inserted, plural, =0 {{replaced, plural, =0 {未导入任何内容} other {已替换 # 个项目}}} other {已导入 # 个新项目{replaced, plural, =0 {} other {，并替换 # 个项目}}}}{outcome, select, reloaded {。} unavailable {，但 Asura 无法重新加载设置。在 Asura 重新加载或重启前，导入的工作区将暂不可用。} failed {，但 Asura 无法重新加载设置。} other {}}</value>
+  </data>
+  <data name="DefinitionImportReviewSubtitle" xml:space="preserve">
+    <value>Asura 已检查该文件。尚未导入任何内容。</value>
+  </data>
+  <data name="DefinitionImportReviewTitle" xml:space="preserve">
+    <value>审查导入</value>
+  </data>
+  <data name="DefinitionImportStopHint" xml:space="preserve">
+    <value>所有内容将一次性导入，您已有的项目保持不变。AI 凭据将保持未分配状态，AI 提供商和 MCP 服务器也将保持关闭，直到您审查后再启用。</value>
+  </data>
+  <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
+    <value>遇到冲突时停止</value>
+  </data>
+  <data name="DefinitionImportStopOnConflictsDescription" xml:space="preserve">
+    <value>最安全。绝不替换您已有的项目。</value>
+  </data>
+  <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
+    <value>我已审查并信任这些命令、镜像、宿主机挂载和连接目标。打开导入的工作区或面板可能会运行这些代码或使用这些设置进行连接。</value>
+  </data>
+  <data name="DefinitionImportUnknownFormat" xml:space="preserve">
+    <value>所选文件使用了当前版本 Asura 无法读取的格式。</value>
+  </data>
+  <data name="DefinitionImportWorkspacesAfterRestart" xml:space="preserve">
+    <value>{reason} 导入的工作区将在 Asura 重启后打开。</value>
+  </data>
+  <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
+    <value>AI 提供商已禁用以待审查</value>
+  </data>
+  <data name="DefinitionIssueBlocking" xml:space="preserve">
+    <value>阻断</value>
+  </data>
+  <data name="DefinitionIssueDamagedFile" xml:space="preserve">
+    <value>文件已损坏</value>
+  </data>
+  <data name="DefinitionIssueDuplicateIdentity" xml:space="preserve">
+    <value>重复项目</value>
+  </data>
+  <data name="DefinitionIssueExistingIdentity" xml:space="preserve">
+    <value>已存在</value>
+  </data>
+  <data name="DefinitionIssueInvalidPayload" xml:space="preserve">
+    <value>项目已损坏</value>
+  </data>
+  <data name="DefinitionIssueMcpDisabled" xml:space="preserve">
+    <value>MCP 服务器已禁用以待审查</value>
+  </data>
+  <data name="DefinitionIssueMissingDependency" xml:space="preserve">
+    <value>缺少依赖项</value>
+  </data>
+  <data name="DefinitionIssueNotice" xml:space="preserve">
+    <value>提示</value>
+  </data>
+  <data name="DefinitionIssueUnsafePayload" xml:space="preserve">
+    <value>已拒绝不安全内容</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedKind" xml:space="preserve">
+    <value>不支持的项目类型</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedSchema" xml:space="preserve">
+    <value>不支持的文件版本</value>
+  </data>
+  <data name="DefinitionItemAgentPermissionsUnknown" xml:space="preserve">
+    <value>智能体设置使用了当前版本 Asura 无法识别的权限。</value>
+  </data>
+  <data name="DefinitionItemBrowserDefaultUnusable" xml:space="preserve">
+    <value>默认浏览器配置文件包含当前版本 Asura 无法使用的设置。</value>
+  </data>
+  <data name="DefinitionItemDamaged" xml:space="preserve">
+    <value>某个项目已损坏，无法读取。</value>
+  </data>
+  <data name="DefinitionItemEnterName" xml:space="preserve">
+    <value>请输入名称。</value>
+  </data>
+  <data name="DefinitionItemHasSecret" xml:space="preserve">
+    <value>某个项目包含机密数据，Asura 绝不会导入或导出此类数据。</value>
+  </data>
+  <data name="DefinitionItemKeymapUnusable" xml:space="preserve">
+    <value>该按键映射包含当前版本 Asura 无法使用的快捷键或基础按键映射。</value>
+  </data>
+  <data name="DefinitionItemNamed" xml:space="preserve">
+    <value>{kind, select, connection {连接“{name}”} layout {布局“{name}”} screen {屏幕“{name}”} workspace {工作区“{name}”} theme {主题“{name}”} terminalProfile {终端配置文件“{name}”} keymap {按键映射“{name}”} fileProvider {文件提供程序“{name}”} aiProvider {AI 提供商“{name}”} mcpServer {MCP 服务器“{name}”} browserProfile {浏览器配置文件“{name}”} kubernetesConnection {Kubernetes 连接“{name}”} databaseConnection {数据库连接“{name}”} quickTerminal {快速终端设置“{name}”} route {路由“{name}”} networkSettings {网络设置“{name}”} other {项目“{name}”}}</value>
+  </data>
+  <data name="DefinitionItemNamedAtStart" xml:space="preserve">
+    <value>{kind, select, connection {连接“{name}”} layout {布局“{name}”} screen {屏幕“{name}”} workspace {工作区“{name}”} theme {主题“{name}”} terminalProfile {终端配置文件“{name}”} keymap {按键映射“{name}”} fileProvider {文件提供程序“{name}”} aiProvider {AI 提供商“{name}”} mcpServer {MCP 服务器“{name}”} browserProfile {浏览器配置文件“{name}”} kubernetesConnection {Kubernetes 连接“{name}”} databaseConnection {数据库连接“{name}”} quickTerminal {快速终端设置“{name}”} route {路由“{name}”} networkSettings {网络设置“{name}”} other {项目“{name}”}}</value>
+  </data>
+  <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
+    <value>当前版本的 Asura 无法读取其中某个项目。请更新 Asura 后重试。</value>
+  </data>
+  <data name="DefinitionItemNoun" xml:space="preserve">
+    <value>{kind, select, connection {连接} layout {布局} screen {屏幕} workspace {工作区} theme {主题} terminalProfile {终端配置文件} keymap {按键映射} fileProvider {文件提供程序} aiProvider {AI 提供商} mcpServer {MCP 服务器} browserProfile {浏览器配置文件} kubernetesConnection {Kubernetes 连接} databaseConnection {数据库连接} quickTerminal {快速终端设置} route {路由} networkSettings {网络设置} other {项目}}</value>
+  </data>
+  <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
+    <value>该屏幕使用了不可用的布局、面板或连接。</value>
+  </data>
+  <data name="DefinitionItemSettingsConflict" xml:space="preserve">
+    <value>部分设置之间存在冲突。请检查后重新保存。</value>
+  </data>
+  <data name="DefinitionItemTerminalNeedsKeymap" xml:space="preserve">
+    <value>该终端配置文件需要一个按键映射。请选择一个，然后重新保存。</value>
+  </data>
+  <data name="DefinitionItemThis" xml:space="preserve">
+    <value>{kind, select, connection {此连接} layout {此布局} screen {此屏幕} workspace {此工作区} theme {此主题} terminalProfile {此终端配置文件} keymap {此按键映射} fileProvider {此文件提供程序} aiProvider {此 AI 提供商} mcpServer {此 MCP 服务器} browserProfile {此浏览器配置文件} kubernetesConnection {此 Kubernetes 连接} databaseConnection {此数据库连接} quickTerminal {此快速终端设置} route {此路由} networkSettings {此网络设置} other {此项目}}</value>
+  </data>
+  <data name="DefinitionItemTooLarge" xml:space="preserve">
+    <value>某个项目过大，无法导入或导出。</value>
+  </data>
+  <data name="DefinitionItemUnknownSetting" xml:space="preserve">
+    <value>该项目使用了当前版本 Asura 无法识别的设置。</value>
+  </data>
+  <data name="DefinitionItemWithArticle" xml:space="preserve">
+    <value>{kind, select, connection {某个连接} layout {某个布局} screen {某个屏幕} workspace {某个工作区} theme {某个主题} terminalProfile {某个终端配置文件} keymap {某个按键映射} fileProvider {某个文件提供程序} aiProvider {某个 AI 提供商} mcpServer {某个 MCP 服务器} browserProfile {某个浏览器配置文件} kubernetesConnection {某个 Kubernetes 连接} databaseConnection {某个数据库连接} quickTerminal {某个快速终端设置} route {某个路由} networkSettings {某个网络设置} other {某个项目}}</value>
+  </data>
+  <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
+    <value>{kind, select, connection {某个连接} layout {某个布局} screen {某个屏幕} workspace {某个工作区} theme {某个主题} terminalProfile {某个终端配置文件} keymap {某个按键映射} fileProvider {某个文件提供程序} aiProvider {某个 AI 提供商} mcpServer {某个 MCP 服务器} browserProfile {某个浏览器配置文件} kubernetesConnection {某个 Kubernetes 连接} databaseConnection {某个数据库连接} quickTerminal {某个快速终端设置} route {某个路由} networkSettings {某个网络设置} other {某个项目}}</value>
+  </data>
+  <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
+    <value>YOLO 模式仅适用于单次运行，无法保存到智能体策略中。</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationAgent" xml:space="preserve">
+    <value>宿主机 SSH 代理（可能会使用已加载的密钥进行身份验证）</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationKey" xml:space="preserve">
+    <value>已存储的私钥引用 {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationNone" xml:space="preserve">
+    <value>无已存储的凭据</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationPassword" xml:space="preserve">
+    <value>已存储的密码引用 {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationUnknown" xml:space="preserve">
+    <value>未知身份验证方式</value>
+  </data>
+  <data name="DefinitionReviewBootsImage" xml:space="preserve">
+    <value>打开此工作区将从该镜像启动代码。</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
+    <value>面板：{panelId}；连接：{connection}
+目标地址：{address}
+打开此工作区或屏幕时将自动加载此地址，包括尚未选中的后台标签页。</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupHeading" xml:space="preserve">
+    <value>浏览器启动项 — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewConnectionHeading" xml:space="preserve">
+    <value>连接权限与启动项 — {name}</value>
+  </data>
+  <data name="DefinitionReviewConnectionLine" xml:space="preserve">
+    <value>连接：{id}</value>
+  </data>
+  <data name="DefinitionReviewCredentialLine" xml:space="preserve">
+    <value>已存储的凭据引用：{reference}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
+    <value>目标/选项：{target}
+打开此面板时将自动连接；集成身份验证可能会使用这台电脑的账户权限。</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
+    <value>数据库自动连接 — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
+    <value>打开数据库面板时可自动连接。若已配置，集成身份验证将使用这台电脑的账户权限。</value>
+  </data>
+  <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
+    <value>数据库连接 — {name}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
+    <value>仅限本设备的机密目标不会被导入。打开工作区后请重新选择此数据库连接。此导入面板不会访问任何已存储的数据库或 SSH 凭据。</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
+    <value>需要重新连接数据库 — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDriverLine" xml:space="preserve">
+    <value>驱动程序：{driver}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLine" xml:space="preserve">
+    <value>端点：{endpoint}；身份验证：{authentication}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLocal" xml:space="preserve">
+    <value>本地 Shell {shell}</value>
+  </data>
+  <data name="DefinitionReviewEnvironmentLine" xml:space="preserve">
+    <value>环境变量：{name}={value}</value>
+  </data>
+  <data name="DefinitionReviewGuestImageLine" xml:space="preserve">
+    <value>隔离环境镜像：{image}</value>
+  </data>
+  <data name="DefinitionReviewInlineSshEndpointLine" xml:space="preserve">
+    <value>内联 SSH 端点：{endpoint}；身份验证：{authentication}</value>
+  </data>
+  <data name="DefinitionReviewIsolatedHeading" xml:space="preserve">
+    <value>隔离工作区 — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesDetails" xml:space="preserve">
+    <value>上下文：{context}
+配置：{configuration}
+导入的配置文件默认保持禁用。连接前请检查凭据可执行文件和本地文件访问权限。</value>
+  </data>
+  <data name="DefinitionReviewKubernetesHeading" xml:space="preserve">
+    <value>Kubernetes 连接 — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesManagedConfiguration" xml:space="preserve">
+    <value>必须提供托管配置</value>
+  </data>
+  <data name="DefinitionReviewLocalConnection" xml:space="preserve">
+    <value>本地</value>
+  </data>
+  <data name="DefinitionReviewMountReadOnly" xml:space="preserve">
+    <value>只读宿主机挂载：{hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewMountWritable" xml:space="preserve">
+    <value>【可写】宿主机挂载：{hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupDetails" xml:space="preserve">
+    <value>面板：{panelId}；连接：{connection}
+自动运行：
+{commands}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupHeading" xml:space="preserve">
+    <value>面板启动项 — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewRunsLine" xml:space="preserve">
+    <value>自动运行：{command}</value>
+  </data>
+  <data name="DefinitionReviewScreenCopyDetails" xml:space="preserve">
+    <value>此导入条目使用独立的已保存屏幕副本，已与原屏幕的后续更新分离。该副本保留了屏幕专属的智能体策略和布局，但其本机数据库会话需要重新连接；原已保存屏幕保持不变。</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
+    <value>此导入条目将成为工作区本地快照，已与关联的已保存屏幕的后续更新分离。其本机数据库会话需要重新连接；原已保存屏幕保持不变。</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotHeading" xml:space="preserve">
+    <value>本地屏幕快照 — {workspace} / {screen}</value>
+  </data>
+  <data name="DefinitionReviewSshEndpointLine" xml:space="preserve">
+    <value>SSH 端点：{endpoint}；身份验证：{authentication}</value>
+  </data>
+  <data name="DefinitionReviewSshRouteLine" xml:space="preserve">
+    <value>使用已保存的 SSH 路由：{route}</value>
+  </data>
+  <data name="DefinitionReviewSystemDefaultShell" xml:space="preserve">
+    <value>（系统默认）</value>
+  </data>
+  <data name="DefinitionReviewTargetLine" xml:space="preserve">
+    <value>目标/选项：{target}</value>
+  </data>
+  <data name="DefinitionStillUsedFrom" xml:space="preserve">
+    <value>“{target}”仍被{owner}使用。请先将其从“{ownerName}”中移除，然后再删除。</value>
+  </data>
+  <data name="DefinitionStillUsedThere" xml:space="preserve">
+    <value>“{target}”仍被{owner}使用。请先从该处将其移除，然后再删除。</value>
+  </data>
+  <data name="DefinitionStoreAlreadyExists" xml:space="preserve">
+    <value>该项目已存在。请重新打开后再试。</value>
+  </data>
+  <data name="DefinitionStoreDeleteCanceled" xml:space="preserve">
+    <value>已取消删除。</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailed" xml:space="preserve">
+    <value>Asura 无法将其删除。请重试。</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailedReopen" xml:space="preserve">
+    <value>Asura 无法将其删除。请重新打开后再试。</value>
+  </data>
+  <data name="DefinitionStoreDependenciesCorrupt" xml:space="preserve">
+    <value>已存储的依赖项元数据已损坏。</value>
+  </data>
+  <data name="DefinitionStoreGraphSaveCanceled" xml:space="preserve">
+    <value>已取消保存布局及其相关项目，并已回滚。</value>
+  </data>
+  <data name="DefinitionStoreItemDamaged" xml:space="preserve">
+    <value>某个已保存的项目已损坏，无法读取。</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveCanceled" xml:space="preserve">
+    <value>已取消保存布局，并已回滚。</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveFailed" xml:space="preserve">
+    <value>Asura 无法保存该布局。请重试。</value>
+  </data>
+  <data name="DefinitionStoreLayoutUnwritable" xml:space="preserve">
+    <value>当前版本的 Asura 无法保存此布局。</value>
+  </data>
+  <data name="DefinitionStoreLoadCanceled" xml:space="preserve">
+    <value>已取消加载。</value>
+  </data>
+  <data name="DefinitionStoreReadFailed" xml:space="preserve">
+    <value>Asura 无法读取已保存的设置。请重试。</value>
+  </data>
+  <data name="DefinitionStoreSaveCanceled" xml:space="preserve">
+    <value>已取消保存。</value>
+  </data>
+  <data name="DefinitionStoreSaveFailed" xml:space="preserve">
+    <value>Asura 无法保存更改。请重试。</value>
+  </data>
+  <data name="DefinitionStoreSaveFailedReopen" xml:space="preserve">
+    <value>Asura 无法保存更改。请重新打开后再试。</value>
+  </data>
+  <data name="DefinitionStoreScreenUnwritable" xml:space="preserve">
+    <value>当前版本的 Asura 无法保存使用此布局的某个屏幕。</value>
+  </data>
+  <data name="DefinitionStoreUnsupportedKind" xml:space="preserve">
+    <value>Asura 无法存储此类项目。</value>
+  </data>
+  <data name="DefinitionStoreVersionCantSave" xml:space="preserve">
+    <value>当前版本的 Asura 无法保存此项目。</value>
+  </data>
+  <data name="DefinitionThisStillUsedFrom" xml:space="preserve">
+    <value>{item}仍被{owner}使用。请先将其从“{ownerName}”中移除，然后再删除。</value>
+  </data>
+  <data name="DefinitionThisStillUsedThere" xml:space="preserve">
+    <value>{item}仍被{owner}使用。请先从该处将其移除，然后再删除。</value>
+  </data>
+  <data name="DeleteChangedMeanwhile" xml:space="preserve">
+    <value>在删除前，“{name}”已被更改。</value>
+  </data>
+  <data name="DeleteUndoAlreadyRestoring" xml:space="preserve">
+    <value>正在恢复被删除的项目。</value>
+  </data>
+  <data name="DeleteUndoConnectionGone" xml:space="preserve">
+    <value>该连接已不存在。</value>
+  </data>
+  <data name="DeleteUndoDeleted" xml:space="preserve">
+    <value>已删除“{name}”。</value>
+  </data>
+  <data name="DeleteUndoIsolateKept" xml:space="preserve">
+    <value>其隔离环境和已安装的软件包仍会保留；请通过平台运行时将其移除。</value>
+  </data>
+  <data name="DeleteUndoNothing" xml:space="preserve">
+    <value>没有可撤销的删除操作。</value>
+  </data>
+  <data name="DeleteUndoRestoreCanceled" xml:space="preserve">
+    <value>已取消恢复“{name}”。请重试，或关闭此撤销提示。</value>
+  </data>
+  <data name="DeleteUndoRestoreFailed" xml:space="preserve">
+    <value>Asura 无法恢复“{name}”。请重试，或关闭此撤销提示。</value>
+  </data>
+  <data name="DeleteUndoRestored" xml:space="preserve">
+    <value>已恢复“{name}”。</value>
+  </data>
+  <data name="DeleteUndoRestoring" xml:space="preserve">
+    <value>正在恢复“{name}”…</value>
+  </data>
+  <data name="DeleteUndoTabsKeepRunning" xml:space="preserve">
+    <value>其已打开的标签页将继续运行，直到关闭为止。</value>
+  </data>
+  <data name="DeleteUndoWorkspaceGone" xml:space="preserve">
+    <value>该工作区已不存在。</value>
+  </data>
+  <data name="DeleteWaitForRestore" xml:space="preserve">
+    <value>请等待上一个项目恢复完成后再删除其他项目。</value>
+  </data>
+  <data name="DraggedItemName" xml:space="preserve">
+    <value>拖动的项目</value>
+  </data>
+  <data name="EditSessionNotEditable" xml:space="preserve">
+    <value>无法在此处编辑此项目。</value>
+  </data>
+  <data name="EditSessionNothingChosen" xml:space="preserve">
+    <value>请选择一个工作区或已保存的屏幕进行编辑。</value>
+  </data>
+  <data name="EditSessionScreenGone" xml:space="preserve">
+    <value>该已保存的屏幕已不存在。</value>
+  </data>
+  <data name="EditorTitleEditSavedScreen" xml:space="preserve">
+    <value>编辑已保存的屏幕</value>
+  </data>
+  <data name="EditorTitleLayout" xml:space="preserve">
+    <value>布局</value>
+  </data>
+  <data name="EditorTitleLayoutDesigner" xml:space="preserve">
+    <value>布局设计器</value>
+  </data>
+  <data name="EditorTitleNewLayout" xml:space="preserve">
+    <value>新建布局</value>
+  </data>
+  <data name="EditorTitleNewWorkspace" xml:space="preserve">
+    <value>新建工作区</value>
+  </data>
+  <data name="EditorTitleWorkspace" xml:space="preserve">
+    <value>工作区</value>
+  </data>
+  <data name="EditorTitleWorkspaceSettings" xml:space="preserve">
+    <value>工作区设置</value>
+  </data>
+  <data name="EncryptionChangeFailed" xml:space="preserve">
+    <value>Asura 无法更改应用加密设置。您的数据未受影响。请重试。</value>
+  </data>
+  <data name="EncryptionDecrypting" xml:space="preserve">
+    <value>正在解密配置数据库…</value>
+  </data>
+  <data name="EncryptionEncrypting" xml:space="preserve">
+    <value>正在加密配置数据库…</value>
+  </data>
+  <data name="EncryptionKeysKeptIn" xml:space="preserve">
+    <value>加密密钥保存在 {store} 中，绝不会与数据存放在一起。</value>
+  </data>
+  <data name="EncryptionNeedsPin" xml:space="preserve">
+    <value>请先在“启动保护”下输入当前 PIN：新密钥将使用它进行封装。</value>
+  </data>
+  <data name="EncryptionUnavailable" xml:space="preserve">
+    <value>此版本的 Asura 不支持应用加密。</value>
+  </data>
+  <data name="EncryptionVaultKeys" xml:space="preserve">
+    <value>您的保管库口令用于保护加密密钥。此工作区需要启用启动保护和加密。</value>
+  </data>
+  <data name="ErrorNoticeDismiss" xml:space="preserve">
+    <value>关闭错误提示</value>
+  </data>
+  <data name="FailureAiProviderEditor" xml:space="preserve">
+    <value>Asura 无法打开或保存该 AI 提供商。请重试。</value>
+  </data>
+  <data name="FailureBrowserNavigation" xml:space="preserve">
+    <value>浏览器目前无法执行该操作。请等待页面加载完成后重试。</value>
+  </data>
+  <data name="FailureCommand" xml:space="preserve">
+    <value>Asura 无法完成该命令。请重试。</value>
+  </data>
+  <data name="FailureConnectionEditor" xml:space="preserve">
+    <value>Asura 无法完成编辑该连接。请检查其设置后重试。</value>
+  </data>
+  <data name="FailureFileGone" xml:space="preserve">
+    <value>该文件或文件夹已不存在。请重新选择。</value>
+  </data>
+  <data name="FailureFileIo" xml:space="preserve">
+    <value>无法读取或写入该文件。请检查磁盘是否可用，然后重试。</value>
+  </data>
+  <data name="FailureFileTransfer" xml:space="preserve">
+    <value>Asura 无法将该传输加入队列。请检查目标位置，然后重试。</value>
+  </data>
+  <data name="FailureMcpServerEditor" xml:space="preserve">
+    <value>Asura 无法打开或保存该 MCP 服务器。请重试。</value>
+  </data>
+  <data name="FailureNoPermission" xml:space="preserve">
+    <value>Asura 没有使用该文件的权限。请选择其他位置，或检查文件权限。</value>
+  </data>
+  <data name="FailureNotUtf8" xml:space="preserve">
+    <value>该文件不是 UTF-8 文本。</value>
+  </data>
+  <data name="FailurePanelConnection" xml:space="preserve">
+    <value>Asura 无法将该面板切换到此连接。请从面板的连接菜单中重新选择连接。</value>
+  </data>
+  <data name="FailurePathTooLong" xml:space="preserve">
+    <value>文件路径过长。请选择路径较短的位置。</value>
+  </data>
+  <data name="FailureSavedScreenEditor" xml:space="preserve">
+    <value>Asura 无法打开该屏幕。请重试。</value>
+  </data>
+  <data name="FailureUnexpected" xml:space="preserve">
+    <value>发生了意外错误。请重试。</value>
+  </data>
+  <data name="FailureWorkspaceSave" xml:space="preserve">
+    <value>Asura 无法保存工作区。请检查其设置，然后重新保存。</value>
+  </data>
+  <data name="HistoryChangeAlreadyRunning" xml:space="preserve">
+    <value>另一项会话历史记录更改正在运行中。</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>已取消导出会话历史记录。</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>会话历史记录未导出，且在您选择的文件夹中留下了临时文件。请将其删除，然后重试。</value>
+  </data>
+  <data name="HistoryExportDamaged" xml:space="preserve">
+    <value>由于某条记录已损坏，无法导出会话历史记录。</value>
+  </data>
+  <data name="HistoryExportDone" xml:space="preserve">
+    <value>已将 {count, plural, =0 {0 条会话历史记录} other {# 条会话历史记录}}导出到“{file}”。</value>
+  </data>
+  <data name="HistoryExportFailed" xml:space="preserve">
+    <value>无法导出会话历史记录。请选择其他目标位置，然后重试。</value>
+  </data>
+  <data name="HistoryExportLocalOnly" xml:space="preserve">
+    <value>会话历史记录必须导出到本地文件系统路径。</value>
+  </data>
+  <data name="HistoryExportNothing" xml:space="preserve">
+    <value>没有可导出的会话历史记录。</value>
+  </data>
+  <data name="HistoryExportPreparing" xml:space="preserve">
+    <value>正在准备仅含元数据的历史记录导出…</value>
+  </data>
+  <data name="HistoryExportPrivacyNote" xml:space="preserve">
+    <value>导出的历史记录仅包含名称、时间及类似详细信息，不包含终端命令和输出。</value>
+  </data>
+  <data name="HistoryExportTooMany" xml:space="preserve">
+    <value>会话历史记录过多，超出了单次导出的上限。</value>
+  </data>
+  <data name="HistoryExportUnavailable" xml:space="preserve">
+    <value>会话历史记录导出不可用。</value>
+  </data>
+  <data name="HistoryFileCleanupFailed" xml:space="preserve">
+    <value>导出未完成，且 Asura 无法移除临时文件“{file}”。请从您选择的文件夹中将其删除，然后重试。</value>
+  </data>
+  <data name="HistoryFileExportCanceled" xml:space="preserve">
+    <value>已取消会话历史记录导出。</value>
+  </data>
+  <data name="HistoryFileSaveFailed" xml:space="preserve">
+    <value>Asura 无法保存历史记录文件。请选择其他位置，然后重试。</value>
+  </data>
+  <data name="HistoryInProgress" xml:space="preserve">
+    <value>进行中</value>
+  </data>
+  <data name="HistoryOutcomeActive" xml:space="preserve">
+    <value>活动中</value>
+  </data>
+  <data name="HistoryOutcomeCanceled" xml:space="preserve">
+    <value>已取消</value>
+  </data>
+  <data name="HistoryOutcomeClosed" xml:space="preserve">
+    <value>已关闭</value>
+  </data>
+  <data name="HistoryOutcomeFailed" xml:space="preserve">
+    <value>失败</value>
+  </data>
+  <data name="HistoryOutcomeForceTerminated" xml:space="preserve">
+    <value>已强制终止</value>
+  </data>
+  <data name="HistoryOutcomeInterrupted" xml:space="preserve">
+    <value>已中断</value>
+  </data>
+  <data name="HistoryPersistenceFailed" xml:space="preserve">
+    <value>Asura 无法完成保存最近历史记录。请重试。</value>
+  </data>
+  <data name="HistoryPersistenceWaitCanceled" xml:space="preserve">
+    <value>已取消等待保存最近会话。</value>
+  </data>
+  <data name="HistoryPickerFileType" xml:space="preserve">
+    <value>Asura 会话历史记录</value>
+  </data>
+  <data name="HistoryReconcileCanceled" xml:space="preserve">
+    <value>已取消协调已中断的最近会话。</value>
+  </data>
+  <data name="HistoryReopenAvailable" xml:space="preserve">
+    <value>重新打开将按当前保存的状态打开工作区或屏幕。历史记录只保留名称和时间，不会保留屏幕上的内容。</value>
+  </data>
+  <data name="HistoryReopenUnavailable" xml:space="preserve">
+    <value>该会话所属的工作区或屏幕已不存在，或在此计算机上不可用。其详细信息会保留在此处供查看。</value>
+  </data>
+  <data name="HistoryResultCountMatched" xml:space="preserve">
+    <value>{count, number} 项匹配</value>
+  </data>
+  <data name="HistoryResultCountRetained" xml:space="preserve">
+    <value>{count, number} 项已保留</value>
+  </data>
+  <data name="HistoryRetentionChangedElsewhere" xml:space="preserve">
+    <value>历史记录隐私设置已在别处更改；已重新加载当前策略。</value>
+  </data>
+  <data name="HistoryRetentionCustom" xml:space="preserve">
+    <value>自定义 · {entries, number} / {days} 天</value>
+  </data>
+  <data name="HistoryRetentionCustomDescription" xml:space="preserve">
+    <value>最多保留 {entries, number} 条记录，最长保留 {days} 天。</value>
+  </data>
+  <data name="HistoryRetentionDisabledSummary" xml:space="preserve">
+    <value>会话历史记录已禁用；新打开的会话将不会被保留。</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>扩展 · 500 / 90 天</value>
+  </data>
+  <data name="HistoryRetentionExtendedDescription" xml:space="preserve">
+    <value>最多保留 500 条记录，最长保留 90 天。</value>
+  </data>
+  <data name="HistoryRetentionLoading" xml:space="preserve">
+    <value>正在加载本地历史记录隐私设置…</value>
+  </data>
+  <data name="HistoryRetentionMaximum" xml:space="preserve">
+    <value>最大 · 1,000 / 365 天</value>
+  </data>
+  <data name="HistoryRetentionMaximumDescription" xml:space="preserve">
+    <value>最多保留 1,000 条记录，最长保留 365 天。</value>
+  </data>
+  <data name="HistoryRetentionOffDescription" xml:space="preserve">
+    <value>不保留会话元数据。现有历史记录将被移除。</value>
+  </data>
+  <data name="HistoryRetentionPrivate" xml:space="preserve">
+    <value>私密 · 20 / 7 天</value>
+  </data>
+  <data name="HistoryRetentionPrivateDescription" xml:space="preserve">
+    <value>最多保留 20 条记录，最长保留 7 天。</value>
+  </data>
+  <data name="HistoryRetentionSaveCanceled" xml:space="preserve">
+    <value>已取消保存最近会话保留设置。</value>
+  </data>
+  <data name="HistoryRetentionSaveFailed" xml:space="preserve">
+    <value>Asura 无法保存历史记录隐私设置。请重试。</value>
+  </data>
+  <data name="HistoryRetentionSaved" xml:space="preserve">
+    <value>历史记录隐私设置已保存。</value>
+  </data>
+  <data name="HistoryRetentionSavedPruned" xml:space="preserve">
+    <value>历史记录隐私设置已保存；已移除 {count, plural, other {# 条保留的记录}}。</value>
+  </data>
+  <data name="HistoryRetentionSettingsUnavailable" xml:space="preserve">
+    <value>最近会话保留设置不可用。</value>
+  </data>
+  <data name="HistoryRetentionStandard" xml:space="preserve">
+    <value>标准 · 100 / 30 天</value>
+  </data>
+  <data name="HistoryRetentionStandardDescription" xml:space="preserve">
+    <value>最多保留 100 条记录，最长保留 30 天。</value>
+  </data>
+  <data name="HistoryRetentionSummary" xml:space="preserve">
+    <value>本地元数据保留：最多 {entries, number} 条记录，保留 {days} 天。</value>
+  </data>
+  <data name="HistoryRetentionUnavailable" xml:space="preserve">
+    <value>历史记录隐私设置不可用（{code}）。</value>
+  </data>
+  <data name="HistorySaveListFailed" xml:space="preserve">
+    <value>Asura 无法保存最近会话列表。{reason}</value>
+  </data>
+  <data name="HistorySearchNoMatch" xml:space="preserve">
+    <value>没有与“{query}”匹配的保留会话。</value>
+  </data>
+  <data name="HistorySourceConnection" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="HistorySourceScreen" xml:space="preserve">
+    <value>屏幕</value>
+  </data>
+  <data name="HistorySourceWorkspace" xml:space="preserve">
+    <value>工作区</value>
+  </data>
+  <data name="HistoryStatusDisabled" xml:space="preserve">
+    <value>本地隐私设置中已禁用会话历史记录。</value>
+  </data>
+  <data name="HistoryStatusEmpty" xml:space="preserve">
+    <value>您打开的会话将显示在此处，但不会存储终端内容或命令。</value>
+  </data>
+  <data name="HistoryStatusListed" xml:space="preserve">
+    <value>最近会话仅保留名称、时间及类似详细信息。不会存储终端命令和输出。</value>
+  </data>
+  <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
+    <value>最近会话元数据暂时不可用（{code}）。</value>
+  </data>
+  <data name="HistoryUnavailable" xml:space="preserve">
+    <value>最近会话元数据不可用（{code}）。</value>
+  </data>
+  <data name="HostRefusedCanceled" xml:space="preserve">
+    <value>该操作已取消。</value>
+  </data>
+  <data name="HostRefusedChangedMeanwhile" xml:space="preserve">
+    <value>Asura 处理期间工作区发生了变化。请重试。</value>
+  </data>
+  <data name="HostRefusedDeadline" xml:space="preserve">
+    <value>该操作未能及时完成。请重试。</value>
+  </data>
+  <data name="HostRefusedInUse" xml:space="preserve">
+    <value>其他进程正在使用工作区的该部分。请稍后重试。</value>
+  </data>
+  <data name="HostRefusedNoLongerOpen" xml:space="preserve">
+    <value>工作区的部分内容已关闭。请检查当前打开的内容，然后重试。</value>
+  </data>
+  <data name="HostRefusedUnsupported" xml:space="preserve">
+    <value>工作区无法进行此更改。</value>
+  </data>
+  <data name="ImageFitName" xml:space="preserve">
+    <value>使图像适应预览区域</value>
+  </data>
+  <data name="ImageFitTooltip" xml:space="preserve">
+    <value>适应预览区域</value>
+  </data>
+  <data name="ImageRotateLeft" xml:space="preserve">
+    <value>向左旋转</value>
+  </data>
+  <data name="ImageRotateRight" xml:space="preserve">
+    <value>向右旋转</value>
+  </data>
+  <data name="ImageZoomIn" xml:space="preserve">
+    <value>放大</value>
+  </data>
+  <data name="ImageZoomOut" xml:space="preserve">
+    <value>缩小</value>
+  </data>
+  <data name="KeySequenceSendFailed" xml:space="preserve">
+    <value>Asura 无法将该快捷键发送到面板。请重试。</value>
+  </data>
+  <data name="KeySequenceStatusName" xml:space="preserve">
+    <value>应用按键序列状态</value>
+  </data>
+  <data name="KeySequenceUnbound" xml:space="preserve">
+    <value>该按键未绑定在应用前缀键之后。</value>
+  </data>
+  <data name="KeySequenceWaiting" xml:space="preserve">
+    <value>{prefix} — 正在等待命令 · {profile}</value>
+  </data>
+  <data name="KindBadgeLocal" xml:space="preserve">
+    <value>本地</value>
+  </data>
+  <data name="KindBadgeNewPanel" xml:space="preserve">
+    <value>新建面板</value>
+  </data>
+  <data name="KubernetesDiscardMessage" xml:space="preserve">
+    <value>{count, plural, other {# 个 Kubernetes 面板中未保存的清单编辑将会丢失。}}</value>
+  </data>
+  <data name="KubernetesDiscardTitle" xml:space="preserve">
+    <value>放弃 Kubernetes 清单编辑？</value>
+  </data>
+  <data name="LauncherAddConnection" xml:space="preserve">
+    <value>添加连接…</value>
+  </data>
+  <data name="LauncherCloseName" xml:space="preserve">
+    <value>关闭新标签页或会话启动器</value>
+  </data>
+  <data name="LauncherCloseTooltip" xml:space="preserve">
+    <value>关闭启动器</value>
+  </data>
+  <data name="LauncherDefaultTerminal" xml:space="preserve">
+    <value>默认终端</value>
+  </data>
+  <data name="LauncherGettingStartedName" xml:space="preserve">
+    <value>入门指南</value>
+  </data>
+  <data name="LauncherGettingStartedStatusName" xml:space="preserve">
+    <value>入门指南状态</value>
+  </data>
+  <data name="LauncherHistoryFilterHelp" xml:space="preserve">
+    <value>匹配标题、来源、类型、结果或会话 ID。</value>
+  </data>
+  <data name="LauncherHistoryFilterName" xml:space="preserve">
+    <value>筛选会话历史记录</value>
+  </data>
+  <data name="LauncherHistoryFilterTooltip" xml:space="preserve">
+    <value>按标题、来源、类型、结果或会话 ID 筛选</value>
+  </data>
+  <data name="LauncherHistoryFilterWatermark" xml:space="preserve">
+    <value>筛选历史记录</value>
+  </data>
+  <data name="LauncherLayoutDesigner" xml:space="preserve">
+    <value>布局设计器…</value>
+  </data>
+  <data name="LauncherManageConnections" xml:space="preserve">
+    <value>管理连接…</value>
+  </data>
+  <data name="LauncherNoHistoryResults" xml:space="preserve">
+    <value>无历史记录结果</value>
+  </data>
+  <data name="LauncherNoSavedWorkspaces" xml:space="preserve">
+    <value>尚无已保存的工作区。</value>
+  </data>
+  <data name="LauncherOpenSavedScreenName" xml:space="preserve">
+    <value>在标签页中打开已保存的屏幕 {name}</value>
+  </data>
+  <data name="LauncherReopenSessionName" xml:space="preserve">
+    <value>重新打开会话 {title}</value>
+  </data>
+  <data name="LauncherSavedConnectionsHeading" xml:space="preserve">
+    <value>已保存的连接</value>
+  </data>
+  <data name="LauncherSavedScreensHeading" xml:space="preserve">
+    <value>已保存的屏幕</value>
+  </data>
+  <data name="LauncherSavedWorkspacesName" xml:space="preserve">
+    <value>已保存的工作区</value>
+  </data>
+  <data name="LauncherSearchName" xml:space="preserve">
+    <value>搜索命令、连接、屏幕、工作区和会话历史记录</value>
+  </data>
+  <data name="LauncherSearchPrompt" xml:space="preserve">
+    <value>搜索…</value>
+  </data>
+  <data name="LauncherSecurePasswordStorage" xml:space="preserve">
+    <value>安全密码存储</value>
+  </data>
+  <data name="LauncherSetupCheckFailed" xml:space="preserve">
+    <value>设置检查失败</value>
+  </data>
+  <data name="LauncherStartSomethingNew" xml:space="preserve">
+    <value>开始新内容</value>
+  </data>
+  <data name="LauncherWorkspacesHeading" xml:space="preserve">
+    <value>工作区</value>
+  </data>
+  <data name="LockBiometricReason" xml:space="preserve">
+    <value>解锁 Asura</value>
+  </data>
+  <data name="LockEnrollAction" xml:space="preserve">
+    <value>创建加密保险库</value>
+  </data>
+  <data name="LockEnrollHeading" xml:space="preserve">
+    <value>保护您的本地保险库</value>
+  </data>
+  <data name="LockEnrollPrompt" xml:space="preserve">
+    <value>Asura 无法访问 {store}。请设置一个至少 {length, number} 个字符的密码短语来加密此工作区的凭据。如果忘记该密码短语，将无法恢复这些凭据。</value>
+  </data>
+  <data name="LockHeading" xml:space="preserve">
+    <value>Asura 已锁定</value>
+  </data>
+  <data name="LockPassphraseLabel" xml:space="preserve">
+    <value>保险库密码短语</value>
+  </data>
+  <data name="LockPassphraseMismatch" xml:space="preserve">
+    <value>两次输入的密码短语不匹配。</value>
+  </data>
+  <data name="LockPassphrasePrompt" xml:space="preserve">
+    <value>请输入您的密码短语以解锁本地保险库。</value>
+  </data>
+  <data name="LockPinLabel" xml:space="preserve">
+    <value>解锁 PIN 码</value>
+  </data>
+  <data name="LockPinMismatch" xml:space="preserve">
+    <value>两次输入的 PIN 码不匹配。</value>
+  </data>
+  <data name="LockPinPrompt" xml:space="preserve">
+    <value>请输入您的 PIN 码以继续。</value>
+  </data>
+  <data name="LockPinRefused" xml:space="preserve">
+    <value>该 PIN 码无效。</value>
+  </data>
+  <data name="LockRepeatPassphraseName" xml:space="preserve">
+    <value>重复保险库密码短语</value>
+  </data>
+  <data name="LockRepeatPassphraseWatermark" xml:space="preserve">
+    <value>重复密码短语</value>
+  </data>
+  <data name="LockRetryWait" xml:space="preserve">
+    <value>请等待 {seconds, number} 秒后再试。</value>
+  </data>
+  <data name="LockTimeoutFifteenMinutes" xml:space="preserve">
+    <value>15 分钟后</value>
+  </data>
+  <data name="LockTimeoutFiveMinutes" xml:space="preserve">
+    <value>5 分钟后</value>
+  </data>
+  <data name="LockTimeoutNever" xml:space="preserve">
+    <value>从不</value>
+  </data>
+  <data name="LockTimeoutOneHour" xml:space="preserve">
+    <value>1 小时后</value>
+  </data>
+  <data name="LockTimeoutOneMinute" xml:space="preserve">
+    <value>1 分钟后</value>
+  </data>
+  <data name="LockUnlockAction" xml:space="preserve">
+    <value>解锁</value>
+  </data>
+  <data name="LockUnlockBiometricsName" xml:space="preserve">
+    <value>使用生物识别解锁</value>
+  </data>
+  <data name="LockUnlockName" xml:space="preserve">
+    <value>解锁 Asura</value>
+  </data>
+  <data name="LockUnlockWith" xml:space="preserve">
+    <value>使用 {method} 解锁</value>
+  </data>
+  <data name="LockVaultFileFailed" xml:space="preserve">
+    <value>Asura 无法打开或保存保险库。请检查配置文件，然后重试。</value>
+  </data>
+  <data name="LockedDiscardMessage" xml:space="preserve">
+    <value>未保存的更改将会丢失。</value>
+  </data>
+  <data name="LockedDiscardTitle" xml:space="preserve">
+    <value>放弃未保存的更改？</value>
+  </data>
+  <data name="LockedErrorHidden" xml:space="preserve">
+    <value>解锁 Asura 以查看原因。</value>
+  </data>
+  <data name="MainAgentChooseModels" xml:space="preserve">
+    <value>请在“AI 设置”中选择智能体使用的模型，然后再发送。</value>
+  </data>
+  <data name="MainAgentFinishedBody" xml:space="preserve">
+    <value>“{workspace}”中的智能体已完成运行，可以开始审阅。</value>
+  </data>
+  <data name="MainAgentFinishedTitle" xml:space="preserve">
+    <value>智能体已完成</value>
+  </data>
+  <data name="MainAgentMixedPolicies" xml:space="preserve">
+    <value>此处的某些标签页遵循已保存屏幕各自的智能体策略，而其他标签页遵循“AI 设置”，因此智能体无法同时跨这些标签页工作。请关闭不需要智能体处理的标签页，或为其已保存的屏幕设置相同的智能体策略。</value>
+  </data>
+  <data name="MainAgentNoTabs" xml:space="preserve">
+    <value>没有可供智能体工作的打开标签页。请先打开一个标签页，然后再发送。</value>
+  </data>
+  <data name="MainAgentPanelPinTip" xml:space="preserve">
+    <value>固定到工作区布局</value>
+  </data>
+  <data name="MainAgentPanelUnpinTip" xml:space="preserve">
+    <value>取消固定 — 悬浮在工作区上方</value>
+  </data>
+  <data name="MainAgentPanelsClosed" xml:space="preserve">
+    <value>智能体设定要操作的某些面板已关闭。请重新选择其工作位置，然后再发送。</value>
+  </data>
+  <data name="MainAgentPoliciesConflict" xml:space="preserve">
+    <value>此处打开的已保存屏幕的智能体策略无法组合使用。请关闭不需要智能体处理的标签页，或编辑这些已保存屏幕的智能体策略。</value>
+  </data>
+  <data name="MainAgentPolicyModelsDiffer" xml:space="preserve">
+    <value>此处的标签页来自智能体策略使用了不同 AI 提供商或模型的已保存屏幕。请关闭不需要智能体处理的标签页，或为这些已保存的屏幕选择相同的提供商和模型。</value>
+  </data>
+  <data name="MainAgentRunFailedBody" xml:space="preserve">
+    <value>“{workspace}”中的智能体因出错而停止。请打开智能体面板查看原因。</value>
+  </data>
+  <data name="MainAgentRunFailedTitle" xml:space="preserve">
+    <value>智能体运行失败</value>
+  </data>
+  <data name="MainAgentRunning" xml:space="preserve">
+    <value>正在运行</value>
+  </data>
+  <data name="MainAgentScreenAllowBeforeSending" xml:space="preserve">
+    <value>请先在标签页中打开该已保存的屏幕并进行审阅，在发送前允许智能体使用它。</value>
+  </data>
+  <data name="MainAgentScreenAllowed" xml:space="preserve">
+    <value>智能体可以使用“{tab}”及其 {panels}。之后对已保存的屏幕所做的更改不会改变智能体所使用的标签页。</value>
+  </data>
+  <data name="MainAgentScreenChanged" xml:space="preserve">
+    <value>该已保存的屏幕已更改或被移除。请重新选择并进行审阅。</value>
+  </data>
+  <data name="MainAgentScreenChangedBeforeOpening" xml:space="preserve">
+    <value>该已保存的屏幕已更改或被移除。请重新选择，然后再在标签页中打开。</value>
+  </data>
+  <data name="MainAgentScreenMismatch" xml:space="preserve">
+    <value>新标签页已不再与该已保存的屏幕匹配，因此智能体没有访问权限。请重新选择该已保存的屏幕。</value>
+  </data>
+  <data name="MainAgentScreenNoAccess" xml:space="preserve">
+    <value>仅选择已保存的屏幕并不会授予智能体访问权限。请在标签页中打开并审阅该标签页，然后允许智能体使用它。</value>
+  </data>
+  <data name="MainAgentScreenOpenCanceled" xml:space="preserve">
+    <value>已取消打开该已保存的屏幕。智能体没有访问权限。</value>
+  </data>
+  <data name="MainAgentScreenOpenFailed" xml:space="preserve">
+    <value>Asura 无法在标签页中打开该已保存的屏幕，因此智能体没有访问权限。请重试。</value>
+  </data>
+  <data name="MainAgentScreenOpenFailedWithReason" xml:space="preserve">
+    <value>Asura 无法在标签页中打开该已保存的屏幕，因此智能体没有访问权限。{reason}</value>
+  </data>
+  <data name="MainAgentScreenOpenFirst" xml:space="preserve">
+    <value>请先在标签页中打开该已保存的屏幕，然后再允许智能体使用它。</value>
+  </data>
+  <data name="MainAgentScreenOpened" xml:space="preserve">
+    <value>已打开“{tab}”（包含 {panels}）。请审阅该标签页，然后允许智能体使用它。</value>
+  </data>
+  <data name="MainAgentScreenOpening" xml:space="preserve">
+    <value>正在新标签页中打开“{screen}”。智能体尚无访问权限。</value>
+  </data>
+  <data name="MainAgentScreenSelected" xml:space="preserve">
+    <value>已选择“{screen}”。智能体尚无访问权限。请在标签页中打开并审阅该标签页，然后允许智能体使用它。</value>
+  </data>
+  <data name="MainAgentScreenTabClosed" xml:space="preserve">
+    <value>允许智能体使用的标签页已关闭。请重新打开该已保存的屏幕并进行审阅。</value>
+  </data>
+  <data name="MainAgentScreenTabNotVisible" xml:space="preserve">
+    <value>您审阅的标签页当前已不可见。请切换回该标签页，或重新打开该已保存的屏幕。</value>
+  </data>
+  <data name="MainAgentScreenUnavailable" xml:space="preserve">
+    <value>该已保存的屏幕已不可用。请选择其他屏幕。</value>
+  </data>
+  <data name="MainAgentTabClosed" xml:space="preserve">
+    <value>智能体设定要操作的标签页已关闭。请重新选择其工作位置，然后再发送。</value>
+  </data>
+  <data name="MainAgentWaitingForAnswer" xml:space="preserve">
+    <value>等待您的回答</value>
+  </data>
+  <data name="MainAgentWaitingForApproval" xml:space="preserve">
+    <value>等待批准</value>
+  </data>
+  <data name="MainAgentWaitingForPermission" xml:space="preserve">
+    <value>等待系统权限</value>
+  </data>
+  <data name="MainAgentWorkingInPanel" xml:space="preserve">
+    <value>AI 智能体正在此面板中工作</value>
+  </data>
+  <data name="MainAppearanceAppPreviewActive" xml:space="preserve">
+    <value>应用程序外观预览已开启。</value>
+  </data>
+  <data name="MainAppearanceAppRestored" xml:space="preserve">
+    <value>已恢复保存的应用程序外观。</value>
+  </data>
+  <data name="MainAppearanceAppSaved" xml:space="preserve">
+    <value>应用程序外观已保存。</value>
+  </data>
+  <data name="MainAppearanceAppSavedAutomatically" xml:space="preserve">
+    <value>应用程序外观已自动保存。</value>
+  </data>
+  <data name="MainAppearancePreviewIntro" xml:space="preserve">
+    <value>预览更改，然后分别应用或取消各个部分。</value>
+  </data>
+  <data name="MainAppearanceSavesAutomatically" xml:space="preserve">
+    <value>外观更改会自动保存。</value>
+  </data>
+  <data name="MainAppearanceTerminalPreviewActive" xml:space="preserve">
+    <value>终端外观预览已开启。</value>
+  </data>
+  <data name="MainAppearanceTerminalRestored" xml:space="preserve">
+    <value>已恢复保存的终端外观。</value>
+  </data>
+  <data name="MainBrowserConnectionNotInCatalog" xml:space="preserve">
+    <value>浏览器连接已不在目录中。请使用本地或 SSH 连接修复该已保存的屏幕。</value>
+  </data>
+  <data name="MainBrowserEngineMissing" xml:space="preserve">
+    <value>此版本的 Asura 未包含浏览器引擎。请安装完整版以添加浏览器面板。</value>
+  </data>
+  <data name="MainBrowserLinkFailed" xml:space="preserve">
+    <value>浏览器无法打开该链接。请重试。</value>
+  </data>
+  <data name="MainBrowserNeedsLocalOrSsh" xml:space="preserve">
+    <value>浏览器只能使用本地或 SSH 连接。</value>
+  </data>
+  <data name="MainBrowserNeedsTab" xml:space="preserve">
+    <value>请先打开一个标签页，然后再向其中添加浏览器面板。</value>
+  </data>
+  <data name="MainBrowserRouteGone" xml:space="preserve">
+    <value>此页面使用的浏览器路由已不可用。</value>
+  </data>
+  <data name="MainBrowserRouteNotLocalOrSsh" xml:space="preserve">
+    <value>此浏览器路由不是本地或 SSH 连接。</value>
+  </data>
+  <data name="MainBrowserStartFailedReopen" xml:space="preserve">
+    <value>浏览器无法启动。请关闭该面板后重新打开。</value>
+  </data>
+  <data name="MainBrowserStartFailedRestart" xml:space="preserve">
+    <value>浏览器无法启动。请重启 Asura，然后重试。</value>
+  </data>
+  <data name="MainBrowserTitle" xml:space="preserve">
+    <value>浏览器</value>
+  </data>
+  <data name="MainBrowserUnavailable" xml:space="preserve">
+    <value>此版本中内置浏览器不可用。</value>
+  </data>
+  <data name="MainBuildLacksDatabase" xml:space="preserve">
+    <value>此版本的 Asura 未包含数据库驱动程序。</value>
+  </data>
+  <data name="MainBuildLacksDocker" xml:space="preserve">
+    <value>此版本的 Asura 未包含 Docker 支持。</value>
+  </data>
+  <data name="MainBuildLacksGit" xml:space="preserve">
+    <value>此版本的 Asura 未包含 Git 支持。</value>
+  </data>
+  <data name="MainChooseDatabaseConnection" xml:space="preserve">
+    <value>请从面板选择器中选择数据库连接。</value>
+  </data>
+  <data name="MainChooseIsolatedWorkspace" xml:space="preserve">
+    <value>请选择一个已保存的隔离工作区以重新创建其环境。</value>
+  </data>
+  <data name="MainCloseEditorBeforeSavedTab" xml:space="preserve">
+    <value>请先关闭当前编辑器，然后再添加已保存的标签页。</value>
+  </data>
+  <data name="MainCloseOverlayBeforeChangingTabs" xml:space="preserve">
+    <value>请先关闭当前浮层，然后再切换标签页。</value>
+  </data>
+  <data name="MainCloseOverlayBeforeCreatingTab" xml:space="preserve">
+    <value>请先关闭当前浮层，然后再创建标签页。</value>
+  </data>
+  <data name="MainCloseOverlayBeforeTerminalTab" xml:space="preserve">
+    <value>请先关闭当前浮层，然后再创建终端标签页。</value>
+  </data>
+  <data name="MainCommandNotAvailableHere" xml:space="preserve">
+    <value>此处不可用</value>
+  </data>
+  <data name="MainCommandPaletteAction" xml:space="preserve">
+    <value>{shortcut}  搜索</value>
+  </data>
+  <data name="MainCommandPaletteSettingsAction" xml:space="preserve">
+    <value>{shortcut}  搜索与命令</value>
+  </data>
+  <data name="MainConfiguredRoot" xml:space="preserve">
+    <value>已配置的根目录</value>
+  </data>
+  <data name="MainConnectionCannotOpenPanel" xml:space="preserve">
+    <value>“{connection}”无法打开{panel}。请选择其他连接。</value>
+  </data>
+  <data name="MainConnectionCantOpenFiles" xml:space="preserve">
+    <value>该连接无法打开“文件”面板。请从面板选择器中选择文件连接。</value>
+  </data>
+  <data name="MainConnectionMissing" xml:space="preserve">
+    <value>该连接已不存在。</value>
+  </data>
+  <data name="MainConnectionStillStarting" xml:space="preserve">
+    <value>连接仍在启动中。</value>
+  </data>
+  <data name="MainConnectionUnavailableOnPlatform" xml:space="preserve">
+    <value>该连接在此平台上不可用。</value>
+  </data>
+  <data name="MainDatabaseConnectionMissing" xml:space="preserve">
+    <value>该数据库连接已不存在。</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailable" xml:space="preserve">
+    <value>此版本中数据库驱动程序不可用。</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailableStatus" xml:space="preserve">
+    <value>此版本中数据库驱动程序不可用</value>
+  </data>
+  <data name="MainDatabasePanelChangedBeforeSwitch" xml:space="preserve">
+    <value>数据库面板在切换连接前发生了变化。</value>
+  </data>
+  <data name="MainDatabasePanelClosed" xml:space="preserve">
+    <value>该数据库面板已关闭。</value>
+  </data>
+  <data name="MainDatabaseTitle" xml:space="preserve">
+    <value>数据库</value>
+  </data>
+  <data name="MainDefaultLocalShell" xml:space="preserve">
+    <value>默认本地 Shell</value>
+  </data>
+  <data name="MainDefinitionBundleIntro" xml:space="preserve">
+    <value>导出内容包含已保存的设置，但不包含凭据或终端内容。</value>
+  </data>
+  <data name="MainDockerContainerDetail" xml:space="preserve">
+    <value>容器 {container}</value>
+  </data>
+  <data name="MainDockerNeedsLocalOrSsh" xml:space="preserve">
+    <value>Docker 面板只能使用本地或 SSH 连接。</value>
+  </data>
+  <data name="MainDockerPanelClosed" xml:space="preserve">
+    <value>该 Docker 面板已关闭。</value>
+  </data>
+  <data name="MainDockerPanelConnectionUnavailable" xml:space="preserve">
+    <value>Docker 面板连接已不可用。</value>
+  </data>
+  <data name="MainDockerPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Docker 面板只能使用本地或 SSH 连接。</value>
+  </data>
+  <data name="MainDockerUnavailable" xml:space="preserve">
+    <value>此版本中 Docker 支持不可用。</value>
+  </data>
+  <data name="MainEnvironmentRecreateCanceled" xml:space="preserve">
+    <value>已取消重新创建工作区环境。</value>
+  </data>
+  <data name="MainEnvironmentRecreateFailed" xml:space="preserve">
+    <value>Asura 无法重新设置工作区。请关闭工作区后重新打开。</value>
+  </data>
+  <data name="MainFileConnectionMissing" xml:space="preserve">
+    <value>该文件连接已不存在。</value>
+  </data>
+  <data name="MainFileConnectionNotReady" xml:space="preserve">
+    <value>该文件连接尚未就绪。</value>
+  </data>
+  <data name="MainFileConnectionsUnavailable" xml:space="preserve">
+    <value>此版本中文件连接不可用</value>
+  </data>
+  <data name="MainFilesNeedWorkspaceOrConnection" xml:space="preserve">
+    <value>请先打开一个工作区或保存一个连接。</value>
+  </data>
+  <data name="MainFilesPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>“文件”面板在切换连接前发生了变化。</value>
+  </data>
+  <data name="MainFilesPanelClosed" xml:space="preserve">
+    <value>该“文件”面板已关闭。</value>
+  </data>
+  <data name="MainFilesPanelNoSession" xml:space="preserve">
+    <value>此“文件”面板没有可关闭的托管会话。</value>
+  </data>
+  <data name="MainGitHostConnectionMissing" xml:space="preserve">
+    <value>此 Git 连接使用的已保存连接已不存在。请编辑该 Git 连接并重新选择其 SSH 连接。</value>
+  </data>
+  <data name="MainGitNeedsLocalOrSsh" xml:space="preserve">
+    <value>Git 面板只能使用本地或 SSH 连接。</value>
+  </data>
+  <data name="MainGitPanelConnectionUnavailable" xml:space="preserve">
+    <value>Git 面板连接已不可用。</value>
+  </data>
+  <data name="MainGitPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Git 面板只能使用本地或 SSH 连接。</value>
+  </data>
+  <data name="MainGitUnavailable" xml:space="preserve">
+    <value>此版本中 Git 支持不可用。</value>
+  </data>
+  <data name="MainInvalidStartupLocation" xml:space="preserve">
+    <value>此面板的启动位置无效。请使用其文件提供程序支持的位置修复该已保存的屏幕。</value>
+  </data>
+  <data name="MainInvalidStartupUrl" xml:space="preserve">
+    <value>此面板的启动 URL 无效。请使用完整的 HTTP 或 HTTPS 地址修复该已保存的屏幕。</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpen" xml:space="preserve">
+    <value>此工作区打开期间工作区隔离设置发生了变化。请关闭并重新打开该工作区以应用新的隔离设置。</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpening" xml:space="preserve">
+    <value>工作区打开期间工作区隔离设置或主机挂载发生了变化。请重新打开以使用已保存的配置。</value>
+  </data>
+  <data name="MainIsolationChangedWhileRecovering" xml:space="preserve">
+    <value>准备恢复期间工作区隔离设置或主机挂载发生了变化。请放弃该恢复快照，或使用已保存的配置重新恢复。</value>
+  </data>
+  <data name="MainIsolationChangedWhileRestoring" xml:space="preserve">
+    <value>恢复工作区期间工作区隔离设置或主机挂载发生了变化。请重新恢复以使用已保存的配置。</value>
+  </data>
+  <data name="MainIsolationRestartFailed" xml:space="preserve">
+    <value>Asura 无法重启工作区以应用新的隔离设置。请关闭工作区后重新打开。</value>
+  </data>
+  <data name="MainIsolationServicesUnavailable" xml:space="preserve">
+    <value>此应用版本中工作区隔离服务不可用。主机上未启动任何进程。</value>
+  </data>
+  <data name="MainIsolationUnavailableOnHost" xml:space="preserve">
+    <value>此主机上工作区隔离不可用。</value>
+  </data>
+  <data name="MainLauncherShortcutSummary" xml:space="preserve">
+    <value>{workspaces} 工作区   {settings} 设置   {search} 搜索</value>
+  </data>
+  <data name="MainLayoutSaveFailed" xml:space="preserve">
+    <value>Asura 无法保存工作区布局。请重试。</value>
+  </data>
+  <data name="MainLocalConnectionMissing" xml:space="preserve">
+    <value>本地连接已不存在。</value>
+  </data>
+  <data name="MainLocalSystemWorkspaceName" xml:space="preserve">
+    <value>本地系统</value>
+  </data>
+  <data name="MainMcpAddMissingCredentials" xml:space="preserve">
+    <value>{count, plural, other {请添加缺失的 # 项凭据。}}</value>
+  </data>
+  <data name="MainMcpChangedBeforeTest" xml:space="preserve">
+    <value>MCP 服务器在测试开始前发生了变化。</value>
+  </data>
+  <data name="MainMcpChooseTool" xml:space="preserve">
+    <value>在启用此服务器前，请至少选择一个工具。</value>
+  </data>
+  <data name="MainMcpCleanupUncertain" xml:space="preserve">
+    <value>清理状态不确定</value>
+  </data>
+  <data name="MainMcpCleanupUncertainDetail" xml:space="preserve">
+    <value>之前的 MCP 进程可能仍在运行。请重启 Asura 后再试。</value>
+  </data>
+  <data name="MainMcpCredentialMissing" xml:space="preserve">
+    <value>缺少凭据</value>
+  </data>
+  <data name="MainMcpDegraded" xml:space="preserve">
+    <value>已降级</value>
+  </data>
+  <data name="MainMcpEnabledForRuns" xml:space="preserve">
+    <value>已为新运行启用</value>
+  </data>
+  <data name="MainMcpFailed" xml:space="preserve">
+    <value>失败</value>
+  </data>
+  <data name="MainMcpHealthy" xml:space="preserve">
+    <value>正常</value>
+  </data>
+  <data name="MainMcpLastTestPassed" xml:space="preserve">
+    <value>上次测试通过</value>
+  </data>
+  <data name="MainMcpNoTools" xml:space="preserve">
+    <value>未启用工具</value>
+  </data>
+  <data name="MainMcpReady" xml:space="preserve">
+    <value>已就绪。</value>
+  </data>
+  <data name="MainMcpReviewSettings" xml:space="preserve">
+    <value>请在测试或启用此服务器前检查其设置。</value>
+  </data>
+  <data name="MainMcpStarting" xml:space="preserve">
+    <value>正在启动</value>
+  </data>
+  <data name="MainMcpStopped" xml:space="preserve">
+    <value>已停止</value>
+  </data>
+  <data name="MainMcpTestCanceled" xml:space="preserve">
+    <value>已取消 MCP 服务器测试。</value>
+  </data>
+  <data name="MainMcpTestFailed" xml:space="preserve">
+    <value>Asura 无法完成测试该 MCP 服务器。请重试。</value>
+  </data>
+  <data name="MainMcpTestMismatch" xml:space="preserve">
+    <value>测试结果与已保存的服务器设置不匹配。</value>
+  </data>
+  <data name="MainMcpTestOnly" xml:space="preserve">
+    <value>您可以测试此服务器，但智能体无法使用它。</value>
+  </data>
+  <data name="MainMcpTestPassedDetail" xml:space="preserve">
+    <value>已于 {completed} 完成测试。发现 {discovered}；{enabled}</value>
+  </data>
+  <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
+    <value>已于 {completed} 完成测试。发现 {discovered}；{enabled} 未为智能体运行启用任何工具。</value>
+  </data>
+  <data name="MainMcpTestUnavailable" xml:space="preserve">
+    <value>测试不可用</value>
+  </data>
+  <data name="MainMcpTesting" xml:space="preserve">
+    <value>正在测试</value>
+  </data>
+  <data name="MainMcpTestingDetail" xml:space="preserve">
+    <value>正在测试连接并加载其工具…</value>
+  </data>
+  <data name="MainMcpTrustedDisabled" xml:space="preserve">
+    <value>已信任 · 已禁止用于运行</value>
+  </data>
+  <data name="MainMcpUntrusted" xml:space="preserve">
+    <value>未受信任</value>
+  </data>
+  <data name="MainMonitoredConnectionNotInCatalog" xml:space="preserve">
+    <value>此面板监控的连接已不在目录中。请使用仍然存在的连接修复该已保存的屏幕，或将其从面板中移除以监控本地主机。</value>
+  </data>
+  <data name="MainNewWorkspace" xml:space="preserve">
+    <value>新建工作区</value>
+  </data>
+  <data name="MainOpenDocker" xml:space="preserve">
+    <value>打开 Docker</value>
+  </data>
+  <data name="MainOpenFiles" xml:space="preserve">
+    <value>打开文件</value>
+  </data>
+  <data name="MainOpenGit" xml:space="preserve">
+    <value>打开 Git</value>
+  </data>
+  <data name="MainOpenKubernetes" xml:space="preserve">
+    <value>打开 Kubernetes</value>
+  </data>
+  <data name="MainOpenLocalWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>请先打开包含本地连接的工作区，然后再创建标签页。</value>
+  </data>
+  <data name="MainOpenProcesses" xml:space="preserve">
+    <value>打开进程</value>
+  </data>
+  <data name="MainOpenStatistics" xml:space="preserve">
+    <value>打开统计信息</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingBrowser" xml:space="preserve">
+    <value>请先打开工作区标签页，然后再添加浏览器面板。</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDatabase" xml:space="preserve">
+    <value>请先打开工作区标签页，然后再添加数据库面板。</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDocker" xml:space="preserve">
+    <value>请先打开工作区标签页，然后再添加 Docker 面板。</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingFiles" xml:space="preserve">
+    <value>请先打开工作区标签页，然后再添加“文件”面板。</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingGit" xml:space="preserve">
+    <value>请先打开工作区标签页，然后再添加 Git 面板。</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingPanel" xml:space="preserve">
+    <value>请先打开工作区标签页，然后再添加面板。</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingProcesses" xml:space="preserve">
+    <value>请先打开工作区标签页，然后再添加“进程”面板。</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingStatistics" xml:space="preserve">
+    <value>请先打开工作区标签页，然后再添加“统计信息”面板。</value>
+  </data>
+  <data name="MainOpenTabBeforeSplittingPanel" xml:space="preserve">
+    <value>请先打开工作区标签页，然后再拆分面板。</value>
+  </data>
+  <data name="MainOpenTerminal" xml:space="preserve">
+    <value>打开终端</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeAddingPanel" xml:space="preserve">
+    <value>请先打开工作区，然后再添加面板。</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeConnectionTab" xml:space="preserve">
+    <value>请先打开工作区，然后再将已保存的连接添加为标签页。</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>请先打开工作区，然后再创建标签页。</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeDatabaseTab" xml:space="preserve">
+    <value>请先打开工作区，然后再打开数据库标签页。</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectPanel" xml:space="preserve">
+    <value>请先打开工作区，然后再在面板中打开对象。</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectTab" xml:space="preserve">
+    <value>请先打开工作区，然后再在标签页中打开对象。</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
+    <value>请先打开工作区，然后再将已保存的屏幕添加为标签页。</value>
+  </data>
+  <data name="MainPanelCantSwitchConnection" xml:space="preserve">
+    <value>此面板类型不支持切换连接。</value>
+  </data>
+  <data name="MainPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>面板在切换连接前发生了变化。</value>
+  </data>
+  <data name="MainPanelClosed" xml:space="preserve">
+    <value>该面板已关闭。</value>
+  </data>
+  <data name="MainPanelConnectionUnavailable" xml:space="preserve">
+    <value>此面板引用了一个不可用的连接。请在“设置”中修复该已保存的屏幕。</value>
+  </data>
+  <data name="MainPanelFallbackTitle" xml:space="preserve">
+    <value>面板</value>
+  </data>
+  <data name="MainPanelTypeUnavailableInBuild" xml:space="preserve">
+    <value>此版本的 Asura 不提供{panel}面板。</value>
+  </data>
+  <data name="MainRecentKindUnsupported" xml:space="preserve">
+    <value>此处无法重新打开该类型的最近会话。</value>
+  </data>
+  <data name="MainRecentSourceUnavailable" xml:space="preserve">
+    <value>该会话所属的工作区或屏幕已不存在，或在此计算机上不可用。</value>
+  </data>
+  <data name="MainRecoveredBrowserAddressInvalid" xml:space="preserve">
+    <value>恢复的浏览器地址无效。</value>
+  </data>
+  <data name="MainRecoveredBrowserConnectionUnavailable" xml:space="preserve">
+    <value>恢复的浏览器连接已不可用。</value>
+  </data>
+  <data name="MainRecoveredBrowserProfileUnavailable" xml:space="preserve">
+    <value>恢复的浏览器配置文件不可用。{reason}</value>
+  </data>
+  <data name="MainRecoveredDockerUnavailable" xml:space="preserve">
+    <value>恢复的 Docker 连接已不可用。</value>
+  </data>
+  <data name="MainRecoveredGitUnavailable" xml:space="preserve">
+    <value>恢复的 Git 连接已不可用。</value>
+  </data>
+  <data name="MainRecoveredLayoutName" xml:space="preserve">
+    <value>已恢复的运行时布局</value>
+  </data>
+  <data name="MainRecoveredMonitorUnavailable" xml:space="preserve">
+    <value>恢复的监控连接已不可用。</value>
+  </data>
+  <data name="MainRecoveredPanelTypeUnavailable" xml:space="preserve">
+    <value>当前版本中此恢复的面板类型不可用。</value>
+  </data>
+  <data name="MainRecoveredTerminalUnavailable" xml:space="preserve">
+    <value>恢复的终端连接已不可用。请修复或重新创建该连接，然后重新打开面板。</value>
+  </data>
+  <data name="MainRecoveryInvalidTarget" xml:space="preserve">
+    <value>恢复状态包含无效的目标。</value>
+  </data>
+  <data name="MainRecoveryReopenFailed" xml:space="preserve">
+    <value>Asura 无法重新打开之前打开的内容。请从侧边栏重新打开您的工作区。</value>
+  </data>
+  <data name="MainRedisUnavailable" xml:space="preserve">
+    <value>此版本中 Redis 支持不可用。</value>
+  </data>
+  <data name="MainRestorePreferenceLoadFailed" xml:space="preserve">
+    <value>Asura 无法加载恢复窗口的设置。请在“设置”中检查。</value>
+  </data>
+  <data name="MainRestorePreferenceSaveFailed" xml:space="preserve">
+    <value>Asura 无法保存恢复窗口的设置。请重试。</value>
+  </data>
+  <data name="MainRestoreReadFailed" xml:space="preserve">
+    <value>Asura 无法读取之前打开的内容。请从侧边栏重新打开您的工作区。</value>
+  </data>
+  <data name="MainRestoreWindowsFailed" xml:space="preserve">
+    <value>Asura 无法恢复您之前的窗口。请从侧边栏重新打开您的工作区。</value>
+  </data>
+  <data name="MainRestoringWorkspace" xml:space="preserve">
+    <value>正在恢复工作区面板和连接…</value>
+  </data>
+  <data name="MainRouteMissing" xml:space="preserve">
+    <value>该路由已不存在。</value>
+  </data>
+  <data name="MainSavedDatabaseConnectionMissing" xml:space="preserve">
+    <value>已保存的数据库连接已不存在。</value>
+  </data>
+  <data name="MainScreenDefaultDescription" xml:space="preserve">
+    <value>可复用的屏幕</value>
+  </data>
+  <data name="MainScreenMissing" xml:space="preserve">
+    <value>该已保存的屏幕已不存在。</value>
+  </data>
+  <data name="MainScreenMissingLayout" xml:space="preserve">
+    <value>缺少布局</value>
+  </data>
+  <data name="MainSearchConnectionCategory" xml:space="preserve">
+    <value>连接 · {kind}</value>
+  </data>
+  <data name="MainSearchRecentCategory" xml:space="preserve">
+    <value>最近会话 · {kind}</value>
+  </data>
+  <data name="MainSearchScreenCategory" xml:space="preserve">
+    <value>已保存的屏幕 · {layout}</value>
+  </data>
+  <data name="MainSelectRunningContainer" xml:space="preserve">
+    <value>在打开 Shell 前，请先选择一个正在运行的容器。</value>
+  </data>
+  <data name="MainSftpDetail" xml:space="preserve">
+    <value>SSH 连接 {connection} · {root}</value>
+  </data>
+  <data name="MainSshTunnelMissing" xml:space="preserve">
+    <value>该 SSH 隧道连接已不存在。</value>
+  </data>
+  <data name="MainTabMoved" xml:space="preserve">
+    <value>已将标签页“{tab}”移动到第 {position, number} / {count, number} 位。</value>
+  </data>
+  <data name="MainTerminalAddNeedsLocal" xml:space="preserve">
+    <value>请先打开包含本地连接的工作区，然后再添加终端面板。</value>
+  </data>
+  <data name="MainTerminalChangedBeforeSwitch" xml:space="preserve">
+    <value>终端在切换连接前发生了变化。</value>
+  </data>
+  <data name="MainTerminalPanelClosed" xml:space="preserve">
+    <value>该终端面板已关闭。</value>
+  </data>
+  <data name="MainTerminalSplitNeedsLocal" xml:space="preserve">
+    <value>请先打开包含本地连接的工作区，然后再拆分终端面板。</value>
+  </data>
+  <data name="MainTerminalTitle" xml:space="preserve">
+    <value>终端</value>
+  </data>
+  <data name="MainTunnelPasswordNeedsSave" xml:space="preserve">
+    <value>隧道密码保存在 {store} 中。请保存该连接以使用密码隧道。</value>
+  </data>
+  <data name="MainTurnedOffInSettings" xml:space="preserve">
+    <value>已在“设置”中关闭</value>
+  </data>
+  <data name="MainUnavailableOnPlatform" xml:space="preserve">
+    <value>在此平台上不可用</value>
+  </data>
+  <data name="MainUnknownPlatform" xml:space="preserve">
+    <value>未知平台</value>
+  </data>
+  <data name="MainUnsupportedEndpoint" xml:space="preserve">
+    <value>不支持的端点</value>
+  </data>
+  <data name="MainUnsupportedProvider" xml:space="preserve">
+    <value>不支持的提供程序</value>
+  </data>
+  <data name="MainValidatedOnConnect" xml:space="preserve">
+    <value>连接时验证</value>
+  </data>
+  <data name="MainValidatedOnOpen" xml:space="preserve">
+    <value>打开时验证</value>
+  </data>
+  <data name="MainVersion" xml:space="preserve">
+    <value>版本 {version}</value>
+  </data>
+  <data name="MainVersionWithBuild" xml:space="preserve">
+    <value>版本 {version} ({build})</value>
+  </data>
+  <data name="MainWorkspaceBusyRestoreAgain" xml:space="preserve">
+    <value>此工作区已在此窗口中打开，或者正在保存其隔离设置。请等待该操作完成，然后再重新恢复。</value>
+  </data>
+  <data name="MainWorkspaceBusyTryAgain" xml:space="preserve">
+    <value>此工作区已在此窗口中打开，或者正在保存其隔离设置。请等待该操作完成，然后重试。</value>
+  </data>
+  <data name="MainWorkspaceConnectionName" xml:space="preserve">
+    <value>工作区</value>
+  </data>
+  <data name="MainWorkspaceEnvironmentName" xml:space="preserve">
+    <value>工作区环境</value>
+  </data>
+  <data name="MainWorkspaceMissing" xml:space="preserve">
+    <value>该工作区已不存在。</value>
+  </data>
+  <data name="MainWorkspaceNoDescription" xml:space="preserve">
+    <value>无描述</value>
+  </data>
+  <data name="MainWorkspacePanelLimit" xml:space="preserve">
+    <value>{count, plural, other {一个工作区最多只能包含 # 个面板。}}</value>
+  </data>
+  <data name="MainWorkspacePositionUnavailable" xml:space="preserve">
+    <value>工作区位置 {position, number} 不可用。</value>
+  </data>
+  <data name="MainWorkspaceSettingsChangedWhileOpening" xml:space="preserve">
+    <value>工作区打开期间其设置发生了变化。请重试打开。</value>
+  </data>
+  <data name="MainWorkspacesMenuName" xml:space="preserve">
+    <value>工作区</value>
+  </data>
+  <data name="MainWslDistributionDetail" xml:space="preserve">
+    <value>发行版 {distribution}</value>
+  </data>
+  <data name="MarkdownCopyLink" xml:space="preserve">
+    <value>复制链接</value>
+  </data>
+  <data name="MarkdownOpenLink" xml:space="preserve">
+    <value>打开链接</value>
+  </data>
+  <data name="McpBindingEnvironment" xml:space="preserve">
+    <value>环境变量</value>
+  </data>
+  <data name="McpBindingHttpHeader" xml:space="preserve">
+    <value>HTTP 标头</value>
+  </data>
+  <data name="McpTestButton" xml:space="preserve">
+    <value>测试</value>
+  </data>
+  <data name="McpTestingButton" xml:space="preserve">
+    <value>正在测试…</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>本地 stdio</value>
+  </data>
+  <data name="McpTransportStreamableHttp" xml:space="preserve">
+    <value>Streamable HTTP</value>
+  </data>
+  <data name="NeedsAttentionCount" xml:space="preserve">
+    <value>{count, plural, other {{name}，有 # 项需要注意}}</value>
+  </data>
+  <data name="OpenFolderAsFilesDescription" xml:space="preserve">
+    <value>浏览此文件夹</value>
+  </data>
+  <data name="OpenFolderAsListName" xml:space="preserve">
+    <value>将文件夹打开为</value>
+  </data>
+  <data name="OpenFolderAsNamedTitle" xml:space="preserve">
+    <value>将“{name}”打开为</value>
+  </data>
+  <data name="OpenFolderAsNotRepository" xml:space="preserve">
+    <value>不在 Git 仓库中</value>
+  </data>
+  <data name="OpenFolderAsRepositoryAt" xml:space="preserve">
+    <value>位于 {path} 的仓库</value>
+  </data>
+  <data name="OpenFolderAsTerminalDescription" xml:space="preserve">
+    <value>在此文件夹中打开 Shell</value>
+  </data>
+  <data name="OpenFolderAsTitle" xml:space="preserve">
+    <value>将文件夹打开为</value>
+  </data>
+  <data name="OpenFolderCreateWorkspace" xml:space="preserve">
+    <value>请先创建一个工作区，然后再打开文件夹。</value>
+  </data>
+  <data name="OpenFolderMissing" xml:space="preserve">
+    <value>{path} 处没有文件夹。</value>
+  </data>
+  <data name="OpenFolderNoWorkspace" xml:space="preserve">
+    <value>请先打开一个工作区，然后再打开文件夹。</value>
+  </data>
+  <data name="OpenFolderNotRepository" xml:space="preserve">
+    <value>{path} 不在 Git 仓库中。</value>
+  </data>
+  <data name="PaletteCloseName" xml:space="preserve">
+    <value>关闭命令面板</value>
+  </data>
+  <data name="PaletteDimmedResultsHint" xml:space="preserve">
+    <value>变灰的结果当前无法使用。</value>
+  </data>
+  <data name="PaletteKeyHint" xml:space="preserve">
+    <value>{choose} 选择 · {open} 打开 · {close} 关闭</value>
+  </data>
+  <data name="PaletteListName" xml:space="preserve">
+    <value>命令与启动目标</value>
+  </data>
+  <data name="PaletteNoMatch" xml:space="preserve">
+    <value>没有与“{query}”匹配的命令或启动目标。</value>
+  </data>
+  <data name="PaletteNoResults" xml:space="preserve">
+    <value>无结果</value>
+  </data>
+  <data name="PaletteNoResultsName" xml:space="preserve">
+    <value>启动器搜索无结果</value>
+  </data>
+  <data name="PaletteNoTargets" xml:space="preserve">
+    <value>没有可用的命令或已保存的启动目标。</value>
+  </data>
+  <data name="PaletteSearchName" xml:space="preserve">
+    <value>搜索命令与启动目标</value>
+  </data>
+  <data name="PaletteSearchWatermark" xml:space="preserve">
+    <value>搜索命令、连接、屏幕、工作区和会话</value>
+  </data>
+  <data name="PanelCloseName" xml:space="preserve">
+    <value>关闭面板</value>
+  </data>
+  <data name="PanelCollapseMenuItem" xml:space="preserve">
+    <value>折叠面板</value>
+  </data>
+  <data name="PanelCollapseName" xml:space="preserve">
+    <value>折叠此面板</value>
+  </data>
+  <data name="PanelCollapseTooltip" xml:space="preserve">
+    <value>折叠面板</value>
+  </data>
+  <data name="PanelDockBackMenuItem" xml:space="preserve">
+    <value>放回工作区</value>
+  </data>
+  <data name="PanelDockBackName" xml:space="preserve">
+    <value>将此面板放回工作区</value>
+  </data>
+  <data name="PanelDockBackTooltip" xml:space="preserve">
+    <value>放回工作区</value>
+  </data>
+  <data name="PanelDockHandleName" xml:space="preserve">
+    <value>重新排列面板</value>
+  </data>
+  <data name="PanelDockHandleTooltip" xml:space="preserve">
+    <value>拖动以重新排列</value>
+  </data>
+  <data name="PanelExpandMenuItem" xml:space="preserve">
+    <value>展开面板</value>
+  </data>
+  <data name="PanelExpandName" xml:space="preserve">
+    <value>展开此面板</value>
+  </data>
+  <data name="PanelMoreActions" xml:space="preserve">
+    <value>更多面板操作</value>
+  </data>
+  <data name="PanelMoveChangedMeanwhile" xml:space="preserve">
+    <value>在移动面板前工作区发生了变化。请重新拖动。</value>
+  </data>
+  <data name="PanelMoveToTabFailed" xml:space="preserve">
+    <value>无法将该面板移动到目标标签页。请重试。</value>
+  </data>
+  <data name="PanelPopOutMenuItem" xml:space="preserve">
+    <value>移至独立窗口</value>
+  </data>
+  <data name="PanelPopOutName" xml:space="preserve">
+    <value>将此面板移至独立窗口</value>
+  </data>
+  <data name="PanelPopOutTooltip" xml:space="preserve">
+    <value>移至独立窗口</value>
+  </data>
+  <data name="PanelResizeName" xml:space="preserve">
+    <value>调整此面板大小</value>
+  </data>
+  <data name="PanelRestoreAllMenuItem" xml:space="preserve">
+    <value>恢复所有面板</value>
+  </data>
+  <data name="PanelRestoreAllName" xml:space="preserve">
+    <value>恢复所有面板</value>
+  </data>
+  <data name="PanelSplitHorizontalMenuItem" xml:space="preserve">
+    <value>左右拆分</value>
+  </data>
+  <data name="PanelSplitHorizontalName" xml:space="preserve">
+    <value>左右拆分此面板</value>
+  </data>
+  <data name="PanelSplitHorizontalTooltip" xml:space="preserve">
+    <value>左右拆分</value>
+  </data>
+  <data name="PanelSplitVerticalMenuItem" xml:space="preserve">
+    <value>上下拆分</value>
+  </data>
+  <data name="PanelSplitVerticalName" xml:space="preserve">
+    <value>上下拆分此面板</value>
+  </data>
+  <data name="PanelSplitVerticalTooltip" xml:space="preserve">
+    <value>上下拆分</value>
+  </data>
+  <data name="PanelTypeBrowser" xml:space="preserve">
+    <value>浏览器</value>
+  </data>
+  <data name="PanelTypeBrowserDescription" xml:space="preserve">
+    <value>在工作旁边的面板中浏览网页</value>
+  </data>
+  <data name="PanelTypeDatabase" xml:space="preserve">
+    <value>数据库</value>
+  </data>
+  <data name="PanelTypeDatabaseDescription" xml:space="preserve">
+    <value>查询 SQLite、PostgreSQL 或 MySQL</value>
+  </data>
+  <data name="PanelTypeDockerDescription" xml:space="preserve">
+    <value>容器、镜像、卷和网络</value>
+  </data>
+  <data name="PanelTypeFiles" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="PanelTypeFilesDescription" xml:space="preserve">
+    <value>浏览本地或已保存连接上的文件</value>
+  </data>
+  <data name="PanelTypeGitDescription" xml:space="preserve">
+    <value>暂存、提交以及浏览历史记录</value>
+  </data>
+  <data name="PanelTypeKubernetesDescription" xml:space="preserve">
+    <value>集群资源、清单以及 Pod 日志</value>
+  </data>
+  <data name="PanelTypeProcesses" xml:space="preserve">
+    <value>进程</value>
+  </data>
+  <data name="PanelTypeProcessesDescription" xml:space="preserve">
+    <value>查看此计算机上正在运行的进程</value>
+  </data>
+  <data name="PanelTypeStatistics" xml:space="preserve">
+    <value>统计信息</value>
+  </data>
+  <data name="PanelTypeStatisticsDescription" xml:space="preserve">
+    <value>实时 CPU、内存、磁盘和网络使用情况</value>
+  </data>
+  <data name="PanelTypeTerminal" xml:space="preserve">
+    <value>终端</value>
+  </data>
+  <data name="PanelTypeTerminalDescription" xml:space="preserve">
+    <value>此计算机上的默认 Shell</value>
+  </data>
+  <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
+    <value>此面板有未读通知</value>
+  </data>
+  <data name="PathFieldChooseFileName" xml:space="preserve">
+    <value>选择文件</value>
+  </data>
+  <data name="PathFieldChooseFolderName" xml:space="preserve">
+    <value>选择文件夹</value>
+  </data>
+  <data name="PathFieldChooseNamed" xml:space="preserve">
+    <value>选择 {name}</value>
+  </data>
+  <data name="PathFieldFilePickerTitle" xml:space="preserve">
+    <value>选择文件</value>
+  </data>
+  <data name="PathFieldFolderPickerTitle" xml:space="preserve">
+    <value>选择文件夹</value>
+  </data>
+  <data name="PlaceholderPanelCloseName" xml:space="preserve">
+    <value>关闭新面板</value>
+  </data>
+  <data name="PlaceholderPanelName" xml:space="preserve">
+    <value>新建面板</value>
+  </data>
+  <data name="PortRequirement" xml:space="preserve">
+    <value>端口必须是 1 到 65535 之间的数字。</value>
+  </data>
+  <data name="RecentSessionGone" xml:space="preserve">
+    <value>该最近会话已不可用。</value>
+  </data>
+  <data name="RecoveryAlreadyRemoved" xml:space="preserve">
+    <value>{subject, select, run {已保存的恢复} other {已保存的恢复数据}}已被移除。</value>
+  </data>
+  <data name="RecoveryClearAllButton" xml:space="preserve">
+    <value>全部清除…</value>
+  </data>
+  <data name="RecoveryClearAllName" xml:space="preserve">
+    <value>清除所有之前的崩溃恢复数据</value>
+  </data>
+  <data name="RecoveryClearFailed" xml:space="preserve">
+    <value>Asura 无法清除{subject, select, run {已保存的恢复} other {已保存的恢复数据}}。请重试。</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton" xml:space="preserve">
+    <value>清除…</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton2" xml:space="preserve">
+    <value>清除快照</value>
+  </data>
+  <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
+    <value>{count, plural, other {此前一次运行中的 # 个快照将被永久删除。}}</value>
+  </data>
+  <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
+    <value>清除此恢复快照？</value>
+  </data>
+  <data name="RecoveryClearedReloadFailed" xml:space="preserve">
+    <value>{status} Asura 无法加载剩余恢复数据的详细信息。请刷新后重试。</value>
+  </data>
+  <data name="RecoveryClearedReloading" xml:space="preserve">
+    <value>{status} 正在加载剩余的恢复元数据…</value>
+  </data>
+  <data name="RecoveryClearing" xml:space="preserve">
+    <value>正在清除{subject, select, run {已保存的恢复} other {已保存的恢复数据}}…</value>
+  </data>
+  <data name="RecoveryDescription" xml:space="preserve">
+    <value>查看之前运行留下的恢复快照。</value>
+  </data>
+  <data name="RecoveryEmptyBody" xml:space="preserve">
+    <value>本次运行自身的快照受保护，因此未在此列出。</value>
+  </data>
+  <data name="RecoveryEmptyHeading" xml:space="preserve">
+    <value>没有来自此前运行的快照</value>
+  </data>
+  <data name="RecoveryFootnote" xml:space="preserve">
+    <value>Asura 会保留这些快照，以便在崩溃后重新打开你的工作内容。本次运行自身的快照未在此列出。</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>崩溃恢复数据</value>
+  </data>
+  <data name="RecoveryInventory" xml:space="preserve">
+    <value>来自此前 {runs, plural, other {# 次运行}}的 {snapshots, plural, other {# 个快照}}。</value>
+  </data>
+  <data name="RecoveryInventoryPartial" xml:space="preserve">
+    <value>正在显示最近 {runs, plural, other {# 次运行}}的 {snapshots, plural, other {# 个快照}}。更早的恢复记录也已保留。</value>
+  </data>
+  <data name="RecoveryLoadFailed" xml:space="preserve">
+    <value>Asura 无法加载其崩溃恢复数据的详细信息。请重试。</value>
+  </data>
+  <data name="RecoveryLoadFailedBody" xml:space="preserve">
+    <value>未移除任何内容。请点击“刷新”重试。</value>
+  </data>
+  <data name="RecoveryLoadFailedHeading" xml:space="preserve">
+    <value>无法加载恢复快照</value>
+  </data>
+  <data name="RecoveryLoadingBody" xml:space="preserve">
+    <value>在加载较早的快照时，本次运行自身的快照将保持受保护状态。</value>
+  </data>
+  <data name="RecoveryLoadingHeading" xml:space="preserve">
+    <value>正在加载恢复快照…</value>
+  </data>
+  <data name="RecoveryLoadingMetadata" xml:space="preserve">
+    <value>正在加载已保存的恢复元数据…</value>
+  </data>
+  <data name="RecoveryMetadataUnavailable" xml:space="preserve">
+    <value>崩溃恢复元数据不可用。未更改任何恢复数据。</value>
+  </data>
+  <data name="RecoveryNoData" xml:space="preserve">
+    <value>没有来自此前运行的已保存崩溃恢复数据。</value>
+  </data>
+  <data name="RecoveryOperationCanceled" xml:space="preserve">
+    <value>已取消恢复数据操作。</value>
+  </data>
+  <data name="RecoveryRefreshName" xml:space="preserve">
+    <value>刷新崩溃恢复数据</value>
+  </data>
+  <data name="RecoveryRunClearName" xml:space="preserve">
+    <value>清除已保存的恢复 {number}</value>
+  </data>
+  <data name="RecoveryRunLastSaved" xml:space="preserve">
+    <value>上次保存于 {date}</value>
+  </data>
+  <data name="RecoveryRunTitle" xml:space="preserve">
+    <value>已保存的恢复 {number}</value>
+  </data>
+  <data name="RecoveryStatusName" xml:space="preserve">
+    <value>崩溃恢复数据状态：{status}</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>直连</value>
+  </data>
+  <data name="RouteKindMissing" xml:space="preserve">
+    <value>缺失</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>代理</value>
+  </data>
+  <data name="RouteMissingDetail" xml:space="preserve">
+    <value>保存前请先移除此不可用路由。</value>
+  </data>
+  <data name="RouteMissingName" xml:space="preserve">
+    <value>缺失路由 ({id})</value>
+  </data>
+  <data name="RouteOpenVpnSummary" xml:space="preserve">
+    <value>来自 {store} 的 OpenVPN 配置文件</value>
+  </data>
+  <data name="RouteRemoveMissingFirst" xml:space="preserve">
+    <value>请先移除缺失的路由，然后选择可用路由再保存。</value>
+  </data>
+  <data name="RouteSummaryDirect" xml:space="preserve">
+    <value>流量直接连接。</value>
+  </data>
+  <data name="RouteSummaryUses" xml:space="preserve">
+    <value>流量使用 {name}。</value>
+  </data>
+  <data name="RouteTailscaleSummary" xml:space="preserve">
+    <value>出口节点 {node}</value>
+  </data>
+  <data name="RouteWireGuardSummary" xml:space="preserve">
+    <value>来自 {store} 的 WireGuard 配置</value>
+  </data>
+  <data name="RunningInQuickTerminal" xml:space="preserve">
+    <value>快捷终端中</value>
+  </data>
+  <data name="RunningInWindows" xml:space="preserve">
+    <value>{count, plural, other { # 个窗口中}}</value>
+  </data>
+  <data name="RunningInWindowsAndQuickTerminal" xml:space="preserve">
+    <value>{count, plural, other { # 个窗口和快捷终端中}}</value>
+  </data>
+  <data name="SaveChangesInvalidDetail" xml:space="preserve">
+    <value>暂时无法保存这些更改：{problems}</value>
+  </data>
+  <data name="SaveChangesLostDetail" xml:space="preserve">
+    <value>如果不保存，你的更改将会丢失。</value>
+  </data>
+  <data name="SaveFailureNoPermission" xml:space="preserve">
+    <value>Asura 没有权限保存到该位置。请选择其他文件夹。</value>
+  </data>
+  <data name="SaveFailureUnsupportedLocation" xml:space="preserve">
+    <value>Asura 无法保存到该位置。请选择此电脑上的文件夹。</value>
+  </data>
+  <data name="SaveFailureWriteFailed" xml:space="preserve">
+    <value>无法写入文件。请检查磁盘空间是否充足，然后重试。</value>
+  </data>
+  <data name="SearchFieldClearName" xml:space="preserve">
+    <value>清除搜索</value>
+  </data>
+  <data name="SessionCloseFailed" xml:space="preserve">
+    <value>无法关闭会话，因此该会话仍处于打开状态。请再次尝试关闭。</value>
+  </data>
+  <data name="SessionCloseNeedsConfirmation" xml:space="preserve">
+    <value>某个会话仍有任务正在运行，因此未关闭。请再次关闭以确认。</value>
+  </data>
+  <data name="SessionsStillRunning" xml:space="preserve">
+    <value>{count, plural, other {仍有 # 个会话正在{place}运行。}}</value>
+  </data>
+  <data name="ShortcutsDiscardOnClose" xml:space="preserve">
+    <value>{closing, select, quit {Asura 退出} other {此窗口关闭}}时，未保存的快捷键、前缀及冲突解决方案将会丢失。</value>
+  </data>
+  <data name="ShortcutsDiscardTitle" xml:space="preserve">
+    <value>放弃键盘快捷键更改？</value>
+  </data>
+  <data name="SingleInstanceActivationCanceled" xml:space="preserve">
+    <value>已取消应用激活。</value>
+  </data>
+  <data name="SingleInstanceActivationUnavailable" xml:space="preserve">
+    <value>另一个 Asura 进程仍打开着你的配置文件且无响应。请在“活动监视器”中退出该进程，然后重试。</value>
+  </data>
+  <data name="SingleInstanceProfileUnavailable" xml:space="preserve">
+    <value>Asura 无法打开存放配置文件的文件夹。请检查其所在磁盘是否可用，然后重试。</value>
+  </data>
+  <data name="SliderRangeHelp" xml:space="preserve">
+    <value>从 {start} 到 {end}</value>
+  </data>
+  <data name="StartupAuditTrailUnavailable" xml:space="preserve">
+    <value>本地智能体审计日志不可用或无效。</value>
+  </data>
+  <data name="StartupCatalogUnavailable" xml:space="preserve">
+    <value>已保存的连接和工作区不可用 ({code})。</value>
+  </data>
+  <data name="StartupChooseRecoveryTitle" xml:space="preserve">
+    <value>选择要恢复的工作区</value>
+  </data>
+  <data name="StartupLocalDataUnavailable" xml:space="preserve">
+    <value>本地应用数据不可用 ({code})。</value>
+  </data>
+  <data name="StartupLocalVaultUnreadable" xml:space="preserve">
+    <value>Asura 无法读取此本地保险库。请检查配置文件或从备份恢复，然后重新打开 Asura。</value>
+  </data>
+  <data name="StartupOpenFolderFailed" xml:space="preserve">
+    <value>无法启动 Asura 以打开该文件夹。</value>
+  </data>
+  <data name="StartupOpenRecoveryAutomationName" xml:space="preserve">
+    <value>打开单独的恢复工作区</value>
+  </data>
+  <data name="StartupOpenRecoveryButton" xml:space="preserve">
+    <value>打开恢复工作区</value>
+  </data>
+  <data name="StartupProfileFailedTitle" xml:space="preserve">
+    <value>Asura 无法打开此配置文件</value>
+  </data>
+  <data name="StartupProfileKeptDetail" xml:space="preserve">
+    <value>你保存的配置文件已保留。你可以重试，或使用单独的恢复工作区。在恢复工作区中完成的工作将单独保存。</value>
+  </data>
+  <data name="StartupQuitAutomationName" xml:space="preserve">
+    <value>退出 Asura</value>
+  </data>
+  <data name="StartupRecoverTitle" xml:space="preserve">
+    <value>Asura 需要恢复</value>
+  </data>
+  <data name="StartupRecoveryLaunchFailed" xml:space="preserve">
+    <value>Asura 无法启动另一个窗口。请检查可用磁盘空间及应用访问权限，然后重试。</value>
+  </data>
+  <data name="StartupRecoveryWindowQualifier" xml:space="preserve">
+    <value>恢复工作区</value>
+  </data>
+  <data name="StartupSavedDataFailed" xml:space="preserve">
+    <value>无法打开已保存的数据。你的配置文件已保留。请重试，或使用单独的恢复工作区。</value>
+  </data>
+  <data name="StartupSelectedWorkspaceFailedDetail" xml:space="preserve">
+    <value>无法打开所选工作区。你保存的数据已保留。</value>
+  </data>
+  <data name="StartupTryAgainAutomationName" xml:space="preserve">
+    <value>再次尝试打开已保存的配置文件</value>
+  </data>
+  <data name="StartupWorkspaceFailed" xml:space="preserve">
+    <value>无法打开该工作区。请重试，或使用单独的恢复工作区。</value>
+  </data>
+  <data name="StartupWorkspaceHasSavedData" xml:space="preserve">
+    <value>此工作区已有已保存的数据。请恢复其原始密钥存储或本地保险库标头，然后重新打开 Asura。</value>
+  </data>
+  <data name="StartupWorkspaceStoppedDetail" xml:space="preserve">
+    <value>工作区意外停止。你保存的配置文件已保留。</value>
+  </data>
+  <data name="StateConflict" xml:space="preserve">
+    <value>冲突</value>
+  </data>
+  <data name="StateDestructive" xml:space="preserve">
+    <value>破坏性操作</value>
+  </data>
+  <data name="StateEmpty" xml:space="preserve">
+    <value>空</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>失败</value>
+  </data>
+  <data name="StateNoResults" xml:space="preserve">
+    <value>无结果</value>
+  </data>
+  <data name="StateOffline" xml:space="preserve">
+    <value>离线</value>
+  </data>
+  <data name="StatePartial" xml:space="preserve">
+    <value>部分完成</value>
+  </data>
+  <data name="StatePermissionRequired" xml:space="preserve">
+    <value>需要权限</value>
+  </data>
+  <data name="StateRetry" xml:space="preserve">
+    <value>可重试</value>
+  </data>
+  <data name="StateStale" xml:space="preserve">
+    <value>已过期</value>
+  </data>
+  <data name="StateUnsupported" xml:space="preserve">
+    <value>不受支持</value>
+  </data>
+  <data name="SwatchPickerOtherColorGenericName" xml:space="preserve">
+    <value>其他任意颜色</value>
+  </data>
+  <data name="SwatchPickerOtherColorTooltip" xml:space="preserve">
+    <value>其他任意颜色</value>
+  </data>
+  <data name="SwatchPickerOtherWorkspaceColorName" xml:space="preserve">
+    <value>其他任意工作区颜色</value>
+  </data>
+  <data name="SwatchPickerSampleColorGenericName" xml:space="preserve">
+    <value>从屏幕取色</value>
+  </data>
+  <data name="SwatchPickerSampleColorTooltip" xml:space="preserve">
+    <value>从屏幕取色</value>
+  </data>
+  <data name="SwatchPickerSampleWorkspaceColorName" xml:space="preserve">
+    <value>从屏幕吸取工作区颜色</value>
+  </data>
+  <data name="TabButtonHelp" xml:space="preserve">
+    <value>拖动可重新排序，或中键点击可关闭。打开右键菜单可重命名、更改图标、移动或关闭标签页。</value>
+  </data>
+  <data name="TabCloseButtonHelp" xml:space="preserve">
+    <value>关闭此标签页。如果标签页中有正在运行的会话，会先进行确认。</value>
+  </data>
+  <data name="TabCloseName" xml:space="preserve">
+    <value>关闭 {title}</value>
+  </data>
+  <data name="TabDragGhostAction" xml:space="preserve">
+    <value>移动标签页</value>
+  </data>
+  <data name="TabIconNeedsTabBar" xml:space="preserve">
+    <value>显示标签栏以更改标签页图标。</value>
+  </data>
+  <data name="TabIconTooltip" xml:space="preserve">
+    <value>双击更改图标</value>
+  </data>
+  <data name="TabMenuChangeIcon" xml:space="preserve">
+    <value>更改图标…</value>
+  </data>
+  <data name="TabMenuClose" xml:space="preserve">
+    <value>关闭标签页</value>
+  </data>
+  <data name="TabMenuCloseOthers" xml:space="preserve">
+    <value>关闭其他标签页</value>
+  </data>
+  <data name="TabMenuLastTabHint" xml:space="preserve">
+    <value>工作区会保留最后一个标签页</value>
+  </data>
+  <data name="TabMenuLastTabTooltip" xml:space="preserve">
+    <value>工作区会保留最后一个标签页</value>
+  </data>
+  <data name="TabMenuMoveToNewWindow" xml:space="preserve">
+    <value>移至新窗口</value>
+  </data>
+  <data name="TabMenuMoveToWorkspace" xml:space="preserve">
+    <value>移至工作区</value>
+  </data>
+  <data name="TabMenuNoOtherWorkspaces" xml:space="preserve">
+    <value>没有其他打开的工作区</value>
+  </data>
+  <data name="TabMenuRename" xml:space="preserve">
+    <value>重命名标签页…</value>
+  </data>
+  <data name="TabMoveFailed" xml:space="preserve">
+    <value>无法将标签页移至此处。请重试。</value>
+  </data>
+  <data name="TabMoveToNewWindowFailed" xml:space="preserve">
+    <value>Asura 无法将标签页移至新窗口。请重试。</value>
+  </data>
+  <data name="TabNameEditorName" xml:space="preserve">
+    <value>标签页名称</value>
+  </data>
+  <data name="TabStripOpenTabsName" xml:space="preserve">
+    <value>打开的标签页</value>
+  </data>
+  <data name="TabStripShowAllTabs" xml:space="preserve">
+    <value>显示所有标签页</value>
+  </data>
+  <data name="TabStripTabsName" xml:space="preserve">
+    <value>标签页</value>
+  </data>
+  <data name="TerminalTranslucencyEnabled" xml:space="preserve">
+    <value>允许窗口材质以背景不透明度透过终端显示。</value>
+  </data>
+  <data name="TerminalTranslucencyHighContrast" xml:space="preserve">
+    <value>开启“增强对比度”时不可用。</value>
+  </data>
+  <data name="TerminalTranslucencyNotRequested" xml:space="preserve">
+    <value>关闭窗口半透明效果时不可用。</value>
+  </data>
+  <data name="TerminalTranslucencyReducedTransparency" xml:space="preserve">
+    <value>开启“降低透明度”时不可用。</value>
+  </data>
+  <data name="TerminalTranslucencyUnsupported" xml:space="preserve">
+    <value>当前系统不支持窗口半透明效果，因此不可用。</value>
+  </data>
+  <data name="WorkspaceCardAgentActive" xml:space="preserve">
+    <value>此工作区中有 AI 智能体正在运行</value>
+  </data>
+  <data name="WorkspaceCardIsolationEnabled" xml:space="preserve">
+    <value>已启用工作区隔离</value>
+  </data>
+  <data name="WorkspaceCardOpenName" xml:space="preserve">
+    <value>打开此工作区</value>
+  </data>
+  <data name="WorkspaceCardSaveLayout" xml:space="preserve">
+    <value>保存工作区布局</value>
+  </data>
+  <data name="WorkspaceCardTerminateName" xml:space="preserve">
+    <value>终止此工作区</value>
+  </data>
+  <data name="WorkspaceCardTerminateTooltip" xml:space="preserve">
+    <value>终止此工作区及其内部运行的所有内容</value>
+  </data>
+  <data name="WorkspaceDiscardChangesMessage" xml:space="preserve">
+    <value>未保存的工作区顺序、标签页、面板和启动设置将会丢失。</value>
+  </data>
+  <data name="WorkspaceDiscardChangesTitle" xml:space="preserve">
+    <value>放弃工作区更改？</value>
+  </data>
+  <data name="WorkspaceDiscardInvalidChanges" xml:space="preserve">
+    <value>暂时无法保存这些更改，切换工作区将导致更改丢失。\n\n{problems}</value>
+  </data>
+  <data name="WorkspaceDiscardOnClose" xml:space="preserve">
+    <value>{closing, select, quit {Asura 退出} other {此窗口关闭}}时，未保存的工作区顺序、标签页、面板和启动设置将会丢失。</value>
+  </data>
+  <data name="WorkspaceIsolationChangeCanceled" xml:space="preserve">
+    <value>已取消工作区隔离更改。</value>
+  </data>
+  <data name="WorkspaceSaveBeforeRecreate" xml:space="preserve">
+    <value>在重新创建工作区环境之前，请先保存工作区更改。</value>
+  </data>
+  <data name="WorkspaceStartCancelName" xml:space="preserve">
+    <value>取消启动工作区</value>
+  </data>
+</root>

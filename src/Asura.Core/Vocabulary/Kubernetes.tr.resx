@@ -1,0 +1,1608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionsTab" xml:space="preserve">
+    <value>Eylemler</value>
+  </data>
+  <data name="AddConnection" xml:space="preserve">
+    <value>Kubernetes bağlantısı ekle…</value>
+  </data>
+  <data name="AgeColumn" xml:space="preserve">
+    <value>Yaş</value>
+  </data>
+  <data name="AgeJustNow" xml:space="preserve">
+    <value>az önce</value>
+  </data>
+  <data name="AllNamespaces" xml:space="preserve">
+    <value>Tüm ad alanları</value>
+  </data>
+  <data name="AllowEmptyDirDeletion" xml:space="preserve">
+    <value>emptyDir verilerinin silinmesine izin ver</value>
+  </data>
+  <data name="AllowUnmanagedPods" xml:space="preserve">
+    <value>Yönetilmeyen podlara izin ver</value>
+  </data>
+  <data name="AnnotationsToggle" xml:space="preserve">
+    <value>Ek açıklamalar</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNamespace" xml:space="preserve">
+    <value>Ad alanını değiştirmeden önce manifest düzenlemelerinizi uygulayın veya yoksayın.</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNavigating" xml:space="preserve">
+    <value>Gezinmeden önce manifest düzenlemelerinizi uygulayın veya yoksayın.</value>
+  </data>
+  <data name="BackToResources" xml:space="preserve">
+    <value>Kaynaklara dön</value>
+  </data>
+  <data name="BrowseContainerFiles" xml:space="preserve">
+    <value>Konteyner dosyalarına göz at</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>Bir panel artık mevcut olmayan bir Kubernetes bağlantısını kullanıyor. Bunun için başka bir bağlantı seçin.</value>
+  </data>
+  <data name="CatalogTunnelInvalid" xml:space="preserve">
+    <value>Kubernetes için SSH tüneli, başka bir ana makineden geçmeyen bir SSH bağlantısı olmalıdır.</value>
+  </data>
+  <data name="ChangeReleaseTab" xml:space="preserve">
+    <value>Yayını değiştir</value>
+  </data>
+  <data name="ChartReferenceHint" xml:space="preserve">
+    <value>@sha256:… ile sabitlenmiş bir OCI referansı</value>
+  </data>
+  <data name="ChartReferenceLabel" xml:space="preserve">
+    <value>Chart referansı</value>
+  </data>
+  <data name="ChartReferenceName" xml:space="preserve">
+    <value>Sabitlenmiş Helm OCI chart'ı</value>
+  </data>
+  <data name="ChartVersionHint" xml:space="preserve">
+    <value>Kurulacak tam sürüm.</value>
+  </data>
+  <data name="ChartVersionLabel" xml:space="preserve">
+    <value>Chart sürümü</value>
+  </data>
+  <data name="ChartVersionName" xml:space="preserve">
+    <value>Helm chart sürümü</value>
+  </data>
+  <data name="ChooseContainerWatermark" xml:space="preserve">
+    <value>Konteyner seçin</value>
+  </data>
+  <data name="ChooseNamespaceTooltip" xml:space="preserve">
+    <value>Ad alanı seçin</value>
+  </data>
+  <data name="CloseDetailsName" xml:space="preserve">
+    <value>Kaynak ayrıntılarını kapat</value>
+  </data>
+  <data name="CloseDetailsTooltip" xml:space="preserve">
+    <value>Ayrıntıları kapat</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Kubernetes panelini kapat</value>
+  </data>
+  <data name="ConditionsHeading" xml:space="preserve">
+    <value>Koşullar</value>
+  </data>
+  <data name="ConfirmHelmChange" xml:space="preserve">
+    <value>Helm değişikliğini onayla</value>
+  </data>
+  <data name="ConfirmNodeButton" xml:space="preserve">
+    <value>Onayla</value>
+  </data>
+  <data name="ConfirmOperationButton" xml:space="preserve">
+    <value>Onayla</value>
+  </data>
+  <data name="ConflictError" xml:space="preserve">
+    <value>Kaynak siz yükledikten sonra kümede değişti. Yenileyin, gözden geçirin ve tekrar deneyin.</value>
+  </data>
+  <data name="ConnectBody" xml:space="preserve">
+    <value>Bağlantı menüsünden kayıtlı bir bağlantı seçin veya açık bir kubeconfig bağlamı ekleyin. Mevcut kubectl bağlamınız değişmeden kalır.</value>
+  </data>
+  <data name="ConnectHeading" xml:space="preserve">
+    <value>Bir Kubernetes kümesine bağlanın</value>
+  </data>
+  <data name="ConnectSettingsError" xml:space="preserve">
+    <value>Asura bu bağlantının Kubernetes ayarlarıyla bağlanamıyor. Bağlamını, kimlik bilgilerini ve sunucusunu kontrol etmek için bağlantıyı düzenleyin, ardından yenileyin.</value>
+  </data>
+  <data name="ConnectionFailedError" xml:space="preserve">
+    <value>Asura kümeye ulaşamadı. Çalışma alanının ağ bağlantısını ve kümenin adresini kontrol edin, ardından yenileyin.</value>
+  </data>
+  <data name="ConnectionFieldsInvalid" xml:space="preserve">
+    <value>Bir ad, kubeconfig yolu, açık bağlam ve geçerli bir ad alanı girin.</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Bu Kubernetes bağlantısı artık mevcut değil.</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>Konteyner</value>
+  </data>
+  <data name="ContainerNotReady" xml:space="preserve">
+    <value>Hazır değil</value>
+  </data>
+  <data name="ContainerReady" xml:space="preserve">
+    <value>Hazır</value>
+  </data>
+  <data name="ContainerRestarts" xml:space="preserve">
+    <value>Yeniden başlatmalar: {count}</value>
+  </data>
+  <data name="ContainerStateExit" xml:space="preserve">
+    <value>{state} · Çıkış {code}</value>
+  </data>
+  <data name="ContainersHeading" xml:space="preserve">
+    <value>Konteynerler</value>
+  </data>
+  <data name="ContextDescriptionInsecure" xml:space="preserve">
+    <value>{server} · {authentication} · Yapılandırmada TLS doğrulaması devre dışı</value>
+  </data>
+  <data name="ContextName" xml:space="preserve">
+    <value>Kubernetes bağlamı</value>
+  </data>
+  <data name="ControlledByColumn" xml:space="preserve">
+    <value>Kontrol eden</value>
+  </data>
+  <data name="CordonNodeButton" xml:space="preserve">
+    <value>Düğümü Cordon et</value>
+  </data>
+  <data name="CordonReviewed" xml:space="preserve">
+    <value>{node} düğümünü cordon et. Sunucu deneme çalıştırması başarılı.</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>Son bir saatte {container} konteynerinin CPU geçmişi</value>
+  </data>
+  <data name="CredentialCommandDetails" xml:space="preserve">
+    <value>{command}
+Ortam değişkeni adları: {names}
+Parmak izi: {fingerprint}</value>
+  </data>
+  <data name="CredentialFilesList" xml:space="preserve">
+    <value>Bağlanırken okunan kimlik bilgisi dosyaları:
+{paths}</value>
+  </data>
+  <data name="CurrentResourceHeading" xml:space="preserve">
+    <value>Mevcut kaynak</value>
+  </data>
+  <data name="CurrentResourceName" xml:space="preserve">
+    <value>Mevcut Kubernetes kaynağı</value>
+  </data>
+  <data name="CurrentUsageUnavailable" xml:space="preserve">
+    <value>Güncel kullanım bilgisi kullanılamıyor. {reason}</value>
+  </data>
+  <data name="DeclaredPorts" xml:space="preserve">
+    <value>Bildirilen portlar: {ports}</value>
+  </data>
+  <data name="DefaultContainer" xml:space="preserve">
+    <value>varsayılan konteyner</value>
+  </data>
+  <data name="DeleteDescription" xml:space="preserve">
+    <value>Sil</value>
+  </data>
+  <data name="DetailsSecretHidden" xml:space="preserve">
+    <value>Secret değerleri gizlenmiştir.</value>
+  </data>
+  <data name="DetailsSelectPrompt" xml:space="preserve">
+    <value>Özelliklerini incelemek için bir kaynak seçin.</value>
+  </data>
+  <data name="DetailsTooLarge" xml:space="preserve">
+    <value>Kaynak, özellikler görünümü için çok büyük.</value>
+  </data>
+  <data name="DetailsUnavailable" xml:space="preserve">
+    <value>Bu kaynak için yapılandırılmış özellikler kullanılamıyor.</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>Yoksay</value>
+  </data>
+  <data name="DiscardBeforeNamespaceChange" xml:space="preserve">
+    <value>Ad alanını değiştirmeden önce manifest düzenlemelerini yoksayın veya uygulayın.</value>
+  </data>
+  <data name="DiscardBeforeResourceChange" xml:space="preserve">
+    <value>Kaynağı değiştirmeden önce manifest düzenlemelerini yoksayın veya uygulayın.</value>
+  </data>
+  <data name="DiscardBeforeTypeChange" xml:space="preserve">
+    <value>Kaynak türünü değiştirmeden önce manifest düzenlemelerini yoksayın veya uygulayın.</value>
+  </data>
+  <data name="DiskColumn" xml:space="preserve">
+    <value>Disk</value>
+  </data>
+  <data name="DiskRootFilesystem" xml:space="preserve">
+    <value>Disk · kök dosya sistemi (/)</value>
+  </data>
+  <data name="DiskUsageDetail" xml:space="preserve">
+    <value>{used} / {capacity} kullanılıyor · Kök dosya sistemi (/)</value>
+  </data>
+  <data name="DiskUsageUnavailable" xml:space="preserve">
+    <value>Kök dosya sistemi (/) kullanımı kullanılamıyor</value>
+  </data>
+  <data name="DrainBlockEmptyDir" xml:space="preserve">
+    <value>Engellendi: emptyDir verisi kullanıyor</value>
+  </data>
+  <data name="DrainBlockUnmanaged" xml:space="preserve">
+    <value>Engellendi: bir denetleyici tarafından yönetilmiyor</value>
+  </data>
+  <data name="DrainBlocked" xml:space="preserve">
+    <value>Drain başlatılmadı: Bazı podlar işlemi engelliyor.</value>
+  </data>
+  <data name="DrainCompleted" xml:space="preserve">
+    <value>Drain tamamlandı. Her pod tahliye edildi veya atlandı.</value>
+  </data>
+  <data name="DrainHeading" xml:space="preserve">
+    <value>Drain</value>
+  </data>
+  <data name="DrainNodeButton" xml:space="preserve">
+    <value>Düğümü Drain et</value>
+  </data>
+  <data name="DrainNotDispatched" xml:space="preserve">
+    <value>Drain başlatılmadı: Düğüm cordon edilemedi.</value>
+  </data>
+  <data name="DrainOutcomeUnknown" xml:space="preserve">
+    <value>Drain sonucu bilinmiyor. Yeniden denemeden önce düğümü inceleyin.</value>
+  </data>
+  <data name="DrainPartial" xml:space="preserve">
+    <value>Drain yarıda durdu. Başka bir işlem başlatmadan önce aşağıdaki her podu gözden geçirin.</value>
+  </data>
+  <data name="DrainPodBlocked" xml:space="preserve">
+    <value>Engellendi</value>
+  </data>
+  <data name="DrainPodEvicted" xml:space="preserve">
+    <value>Tahliye edildi</value>
+  </data>
+  <data name="DrainPodEvictionAccepted" xml:space="preserve">
+    <value>Tahliye kabul edildi</value>
+  </data>
+  <data name="DrainPodNotEvicted" xml:space="preserve">
+    <value>Tahliye edilmedi</value>
+  </data>
+  <data name="DrainPodOutcomeUnknown" xml:space="preserve">
+    <value>Sonuç bilinmiyor</value>
+  </data>
+  <data name="DrainPodOutcomeWithReason" xml:space="preserve">
+    <value>{outcome}: {reason}</value>
+  </data>
+  <data name="DrainPodSkipped" xml:space="preserve">
+    <value>Atlandı</value>
+  </data>
+  <data name="DrainReasonBlockers" xml:space="preserve">
+    <value>önizlemede drain işlemini engelleyen podlar var</value>
+  </data>
+  <data name="DrainReasonBudget" xml:space="preserve">
+    <value>bir kesinti bütçesi veya hız sınırı tahliyeyi reddetti</value>
+  </data>
+  <data name="DrainReasonCanceled" xml:space="preserve">
+    <value>drain işlemi iptal edildi veya zaman aşımına uğradı</value>
+  </data>
+  <data name="DrainReasonConflict" xml:space="preserve">
+    <value>sunucuda değiştirildi</value>
+  </data>
+  <data name="DrainReasonFinalCheck" xml:space="preserve">
+    <value>düğümün son kontrolü çalıştırılamadı</value>
+  </data>
+  <data name="DrainReasonForbidden" xml:space="preserve">
+    <value>erişim reddedildi</value>
+  </data>
+  <data name="DrainReasonNoAnswer" xml:space="preserve">
+    <value>küme yanıt vermeden bağlantı sona erdi</value>
+  </data>
+  <data name="DrainReasonNotFound" xml:space="preserve">
+    <value>artık mevcut değil</value>
+  </data>
+  <data name="DrainReasonOther" xml:space="preserve">
+    <value>küme bir hata bildirdi</value>
+  </data>
+  <data name="DrainReasonRateLimited" xml:space="preserve">
+    <value>küme istekleri hız sınırına tabi tutuyor</value>
+  </data>
+  <data name="DrainReasonStillOnNode" xml:space="preserve">
+    <value>düğümde hâlâ çalışıyor</value>
+  </data>
+  <data name="DrainReasonUncordoned" xml:space="preserve">
+    <value>drain sırasında düğümün cordon'u kaldırıldı</value>
+  </data>
+  <data name="DrainReasonUnreachable" xml:space="preserve">
+    <value>kümeye ulaşılamadı</value>
+  </data>
+  <data name="DrainResultWithReason" xml:space="preserve">
+    <value>{result} Neden: {reason}.</value>
+  </data>
+  <data name="DrainReviewed" xml:space="preserve">
+    <value>{node} düğümünü drain et. Önizleme süresi {time} itibarıyla dolar. Drain, düğümü cordon eder ve podları tahliye eder; kısmen tamamlanabilir ve kesinti bütçelerine uyar.</value>
+  </data>
+  <data name="DrainSkipCompleted" xml:space="preserve">
+    <value>Atlandı (zaten tamamlanmış)</value>
+  </data>
+  <data name="DrainSkipDaemonSet" xml:space="preserve">
+    <value>Atlandı (daemon set)</value>
+  </data>
+  <data name="DrainSkipStaticPod" xml:space="preserve">
+    <value>Atlandı (statik pod)</value>
+  </data>
+  <data name="DrainSummaryWithCordon" xml:space="preserve">
+    <value>{summary} {cordon}</value>
+  </data>
+  <data name="DrainWillEvict" xml:space="preserve">
+    <value>Tahliye edilecek</value>
+  </data>
+  <data name="DryRun" xml:space="preserve">
+    <value>Deneme çalıştırması</value>
+  </data>
+  <data name="DryRunResultHeading" xml:space="preserve">
+    <value>Sunucu deneme çalıştırması sonucu</value>
+  </data>
+  <data name="EmptyScopeBody" xml:space="preserve">
+    <value>Başka bir ad alanı seçin veya filtreyi temizleyin.</value>
+  </data>
+  <data name="EmptyScopeHeading" xml:space="preserve">
+    <value>Bu kapsamda kaynak yok</value>
+  </data>
+  <data name="EphemeralContainerName" xml:space="preserve">
+    <value>Geçici · {name}</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Kubernetes hatası</value>
+  </data>
+  <data name="ErrorStatusBusy" xml:space="preserve">
+    <value>Küme meşgul</value>
+  </data>
+  <data name="ErrorStatusConfiguration" xml:space="preserve">
+    <value>Bağlantı ayarları kontrol edilmeli</value>
+  </data>
+  <data name="ErrorStatusConflict" xml:space="preserve">
+    <value>Sunucuda değiştirildi</value>
+  </data>
+  <data name="ErrorStatusConnectionFailed" xml:space="preserve">
+    <value>Kümeye bağlanılamıyor</value>
+  </data>
+  <data name="ErrorStatusExpired" xml:space="preserve">
+    <value>Güncel değil</value>
+  </data>
+  <data name="ErrorStatusFailed" xml:space="preserve">
+    <value>İstek başarısız</value>
+  </data>
+  <data name="ErrorStatusForbidden" xml:space="preserve">
+    <value>Erişim reddedildi</value>
+  </data>
+  <data name="ErrorStatusInvalidResponse" xml:space="preserve">
+    <value>Kümeden beklenmeyen yanıt</value>
+  </data>
+  <data name="ErrorStatusNotFound" xml:space="preserve">
+    <value>Bulunamadı</value>
+  </data>
+  <data name="ErrorStatusTargetChanged" xml:space="preserve">
+    <value>Küme değişti</value>
+  </data>
+  <data name="ErrorStatusTooLarge" xml:space="preserve">
+    <value>Yanıt çok büyük</value>
+  </data>
+  <data name="ErrorStatusUnauthorized" xml:space="preserve">
+    <value>Oturum açma gerekli</value>
+  </data>
+  <data name="ErrorStatusUnavailable" xml:space="preserve">
+    <value>Küme kullanılamıyor</value>
+  </data>
+  <data name="ErrorStatusUnsupported" xml:space="preserve">
+    <value>Bu küme tarafından desteklenmiyor</value>
+  </data>
+  <data name="EventsFirstHundred" xml:space="preserve">
+    <value>İlgili ilk 100 olay gösteriliyor.</value>
+  </data>
+  <data name="EventsForbidden" xml:space="preserve">
+    <value>Bu ad alanındaki olayları okuma izniniz yok.</value>
+  </data>
+  <data name="EventsHeading" xml:space="preserve">
+    <value>Olaylar</value>
+  </data>
+  <data name="EventsLoading" xml:space="preserve">
+    <value>İlgili olaylar yükleniyor…</value>
+  </data>
+  <data name="EventsNeedIdentity" xml:space="preserve">
+    <value>Olaylar için geçerli bir kaynak kimliği gerekir.</value>
+  </data>
+  <data name="EventsNotDiscovered" xml:space="preserve">
+    <value>Olaylar API keşfinde kullanılamıyor.</value>
+  </data>
+  <data name="EventsSelectPrompt" xml:space="preserve">
+    <value>Olaylarını incelemek için bir kaynak seçin.</value>
+  </data>
+  <data name="EventsUnavailable" xml:space="preserve">
+    <value>İlgili olaylar kullanılamıyor. Tekrar denemek için kaynağı yenileyin.</value>
+  </data>
+  <data name="FilesAccessDenied" xml:space="preserve">
+    <value>Konteynerin kullanıcısı bu konumu okuyamıyor.</value>
+  </data>
+  <data name="FilesCommandFailed" xml:space="preserve">
+    <value>Konteyner dosya komutu başarısız oldu. Yolu ve gerekli konteyner araçlarını kontrol edin.</value>
+  </data>
+  <data name="FilesExecUnavailable" xml:space="preserve">
+    <value>Asura bu konteyneri okuyamıyor. Podun hâlâ mevcut olduğunu, içinde komut çalıştırma izninizin bulunduğunu ve çalışma alanının bağlı olduğunu kontrol edin.</value>
+  </data>
+  <data name="FilesFolderTooLarge" xml:space="preserve">
+    <value>Bu klasör 10.000 öğelik göz atma sınırını aşıyor.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Dosya konumu veya yanıtı bu konteynere ait değil.</value>
+  </data>
+  <data name="FilesPathMissing" xml:space="preserve">
+    <value>Yol eksik veya normal bir dosya ya da klasör değil.</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Kubernetes konteyner göz atma işlemi salt okunurdur.</value>
+  </data>
+  <data name="FilesReadTimedOut" xml:space="preserve">
+    <value>Konteyner dosyası okuma işlemi zaman aşımına uğradı. Konteyneri kontrol edip tekrar deneyin.</value>
+  </data>
+  <data name="FilesStreamFailed" xml:space="preserve">
+    <value>Konteyner dosya akışı başarısız oldu veya boyut sınırını aştı.</value>
+  </data>
+  <data name="FilesToolsMissing" xml:space="preserve">
+    <value>Konteyner dosyaları, seçili konteynerde /bin/sh ve head araçlarını gerektirir.</value>
+  </data>
+  <data name="FindBackingPods" xml:space="preserve">
+    <value>Hazır destekleyici podları bul</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Takip et</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Pod günlüklerini takip et</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Yeni günlük satırları geldikçe göstermeye devam et</value>
+  </data>
+  <data name="ForbiddenError" xml:space="preserve">
+    <value>Bu kapsam için erişim reddedildi. İzin verilen bir ad alanı girip yenileyin veya Kubernetes izinlerinizi gözden geçirin.</value>
+  </data>
+  <data name="ForceOwnership" xml:space="preserve">
+    <value>Alan sahipliğini zorla</value>
+  </data>
+  <data name="ForceOwnershipTooltip" xml:space="preserve">
+    <value>Çakışan alan sahipliğini açıkça değiştir. Yeni bir deneme çalıştırması gerekir.</value>
+  </data>
+  <data name="ForwardAddressName" xml:space="preserve">
+    <value>Yerel yönlendirme adresi</value>
+  </data>
+  <data name="ForwardConnectionLostError" xml:space="preserve">
+    <value>Kümeyle bağlantı kesildiği için yönlendirme durdu. Tekrar başlatın.</value>
+  </data>
+  <data name="ForwardDatabaseCredentialsInvalid" xml:space="preserve">
+    <value>Bu sürücü için veritabanı adını ve kullanıcı adını gözden geçirin.</value>
+  </data>
+  <data name="ForwardDatabaseDriverName" xml:space="preserve">
+    <value>Yönlendirilen veritabanı sürücüsü</value>
+  </data>
+  <data name="ForwardDatabaseName" xml:space="preserve">
+    <value>Yönlendirilen veritabanı adı</value>
+  </data>
+  <data name="ForwardDatabaseNote" xml:space="preserve">
+    <value>Geçici bağlantı. Asura'yı yeniden başlattıktan sonra yönlendirmeyi yeniden açın. Kimlik bilgileri kaydedilmez.</value>
+  </data>
+  <data name="ForwardDatabaseWatermark" xml:space="preserve">
+    <value>Veritabanı</value>
+  </data>
+  <data name="ForwardDestinationInvalid" xml:space="preserve">
+    <value>Belirli bir Service hedefi seçin veya 1 ile 65535 arasında bir pod portu girin.</value>
+  </data>
+  <data name="ForwardForbiddenError" xml:space="preserve">
+    <value>Küme poda erişimi reddettiği için yönlendirme durdu. İzinlerinizi kontrol edin, ardından tekrar başlatın.</value>
+  </data>
+  <data name="ForwardHint" xml:space="preserve">
+    <value>Asura boş bir yerel port seçer. Yönlendirmeler siz durdurana veya çalışma alanını kapatana kadar etkin kalır.</value>
+  </data>
+  <data name="ForwardOpenFailed" xml:space="preserve">
+    <value>Çalışma alanı ağı bu yönlendirmeyi açamadı. Çalışma alanının ağ bağlantısını kontrol edin, ardından tekrar deneyin.</value>
+  </data>
+  <data name="ForwardPasswordName" xml:space="preserve">
+    <value>Yönlendirilen veritabanı oturum parolası</value>
+  </data>
+  <data name="ForwardPasswordWatermark" xml:space="preserve">
+    <value>Oturum parolası</value>
+  </data>
+  <data name="ForwardStatusActive" xml:space="preserve">
+    <value>Etkin</value>
+  </data>
+  <data name="ForwardStatusConnectionClosed" xml:space="preserve">
+    <value>Bağlantı kapatıldı</value>
+  </data>
+  <data name="ForwardStatusEnded" xml:space="preserve">
+    <value>Yönlendirme bağlantısı sona erdi</value>
+  </data>
+  <data name="ForwardStatusStopped" xml:space="preserve">
+    <value>Durduruldu</value>
+  </data>
+  <data name="ForwardStoppedError" xml:space="preserve">
+    <value>Yönlendirme durdu. Tekrar başlatın.</value>
+  </data>
+  <data name="ForwardTargetGoneError" xml:space="preserve">
+    <value>Pod değiştirildiği veya kaldırıldığı için yönlendirme durdu. Yeni bir yönlendirme başlatın.</value>
+  </data>
+  <data name="ForwardUsernameName" xml:space="preserve">
+    <value>Yönlendirilen veritabanı kullanıcı adı</value>
+  </data>
+  <data name="ForwardedDatabaseTitle" xml:space="preserve">
+    <value>Yönlendirilen veritabanı</value>
+  </data>
+  <data name="GroupAccessControl" xml:space="preserve">
+    <value>Erişim kontrolü</value>
+  </data>
+  <data name="GroupCluster" xml:space="preserve">
+    <value>Küme</value>
+  </data>
+  <data name="GroupConfig" xml:space="preserve">
+    <value>Yapılandırma</value>
+  </data>
+  <data name="GroupCustomResources" xml:space="preserve">
+    <value>Özel kaynaklar</value>
+  </data>
+  <data name="GroupNetwork" xml:space="preserve">
+    <value>Ağ</value>
+  </data>
+  <data name="GroupStorage" xml:space="preserve">
+    <value>Depolama</value>
+  </data>
+  <data name="GroupWorkloads" xml:space="preserve">
+    <value>İş yükleri</value>
+  </data>
+  <data name="HelmApplied" xml:space="preserve">
+    <value>Helm değişikliği uygulandı. Sonucu incelemek için yayınları yeniden yükleyin.</value>
+  </data>
+  <data name="HelmChangeInputError" xml:space="preserve">
+    <value>Asura bu Helm değişikliğini hazırlayamıyor. Yükseltme için @sha256 ve tam özetiyle sabitlenmiş bir OCI chart referansı, tam bir chart sürümü ve tek bir YAML veya JSON eşlemesi olarak değerler girin. Ardından değişikliği tekrar gözden geçirin.</value>
+  </data>
+  <data name="HelmChangeLabel" xml:space="preserve">
+    <value>Değişiklik</value>
+  </data>
+  <data name="HelmChangeName" xml:space="preserve">
+    <value>Helm değişikliği</value>
+  </data>
+  <data name="HelmChangeOther" xml:space="preserve">
+    <value>Helm değişikliği</value>
+  </data>
+  <data name="HelmChangeRollBack" xml:space="preserve">
+    <value>Geri al</value>
+  </data>
+  <data name="HelmChangeStatusInitial" xml:space="preserve">
+    <value>Onaylamadan önce tam yayın değişikliğini gözden geçirin.</value>
+  </data>
+  <data name="HelmChangeUninstall" xml:space="preserve">
+    <value>Kaldır</value>
+  </data>
+  <data name="HelmChangeUpgrade" xml:space="preserve">
+    <value>Yükselt</value>
+  </data>
+  <data name="HelmCheckedNotApplied" xml:space="preserve">
+    <value>Helm değişikliği denetlendi ancak uygulanmadı. Uygulamak için tekrar gözden geçirin.</value>
+  </data>
+  <data name="HelmForbiddenError" xml:space="preserve">
+    <value>Bu ad alanındaki Helm yayınlarını okuma izniniz yok. Başka bir ad alanı seçin veya Kubernetes izinlerinizi gözden geçirin.</value>
+  </data>
+  <data name="HelmHooksRun" xml:space="preserve">
+    <value>Hook'lar çalıştırılır</value>
+  </data>
+  <data name="HelmHooksSkipped" xml:space="preserve">
+    <value>Hook'lar atlandı</value>
+  </data>
+  <data name="HelmInputError" xml:space="preserve">
+    <value>Asura bu Helm yayınını okuyamıyor. Girdiğiniz ad alanını kontrol edin, ardından yenileyin.</value>
+  </data>
+  <data name="HelmNoValues" xml:space="preserve">
+    <value>yok</value>
+  </data>
+  <data name="HelmNotDispatched" xml:space="preserve">
+    <value>Helm değişikliği kümeye gönderilmedi. Tekrar denemek için yeniden gözden geçirin.</value>
+  </data>
+  <data name="HelmOutcomeUnknown" xml:space="preserve">
+    <value>Helm sonucu bilinmiyor. Yeniden denemeden önce yayın geçmişini yeniden yükleyin.</value>
+  </data>
+  <data name="HelmReleaseCount" xml:space="preserve">
+    <value>{count, plural, =0 {Helm yayını yok} one {# Helm yayını} other {# Helm yayını}}</value>
+  </data>
+  <data name="HelmReleasesTitle" xml:space="preserve">
+    <value>Helm yayınları</value>
+  </data>
+  <data name="HelmReviewChart" xml:space="preserve">
+    <value>Chart: {chart} · sürüm {version}</value>
+  </data>
+  <data name="HelmReviewChartRollback" xml:space="preserve">
+    <value>Chart: {chart} · sürüm {version} · {revision} revizyonuna geri al</value>
+  </data>
+  <data name="HelmReviewFooter" xml:space="preserve">
+    <value>{hooks} · {values} · Son geçerlilik: {time}. Helm göndermeden önce revizyonu denetler; eşzamanlı yayın değişiklikleri yine de yarış durumuna girebilir.</value>
+  </data>
+  <data name="HelmReviewHeader" xml:space="preserve">
+    <value>{change}: {release} · revizyon {revision}.</value>
+  </data>
+  <data name="HelmRevisionNumber" xml:space="preserve">
+    <value>Revizyon {number}</value>
+  </data>
+  <data name="HelmRollbackRevisionInvalid" xml:space="preserve">
+    <value>Bu yayın geçmişinden pozitif bir geri alma revizyonu girin.</value>
+  </data>
+  <data name="HelmUnavailableError" xml:space="preserve">
+    <value>Bu çalışma alanının komutları çalıştırdığı yerde Helm bulunmuyor. Helm'i oraya kurun, ardından yenileyin.</value>
+  </data>
+  <data name="HelmUnchanged" xml:space="preserve">
+    <value>değişmedi</value>
+  </data>
+  <data name="HelmValuesHash" xml:space="preserve">
+    <value>Değerler SHA256: {hash}</value>
+  </data>
+  <data name="HelmValuesKept" xml:space="preserve">
+    <value>Mevcut değerler korundu</value>
+  </data>
+  <data name="HelmValuesReplaced" xml:space="preserve">
+    <value>Mevcut değerler değiştirildi</value>
+  </data>
+  <data name="HelmViewName" xml:space="preserve">
+    <value>Helm yayın görünümü</value>
+  </data>
+  <data name="HistoryCanceled" xml:space="preserve">
+    <value>Geçmiş isteği iptal edildi veya zaman aşımına uğradı.</value>
+  </data>
+  <data name="HistoryExpiredFinishEdits" xml:space="preserve">
+    <value>Kaynak geçmişinin süresi doldu. Manifest düzenlemelerinizi tamamlayın, ardından yenileyin.</value>
+  </data>
+  <data name="HistoryExpiredReloading" xml:space="preserve">
+    <value>Kaynak geçmişinin süresi doldu. Yeniden yükleniyor…</value>
+  </data>
+  <data name="HistoryForbidden" xml:space="preserve">
+    <value>Bu hizmet için geçmiş erişimi reddedildi.</value>
+  </data>
+  <data name="HistoryLoading" xml:space="preserve">
+    <value>Son bir saat yükleniyor…</value>
+  </data>
+  <data name="HistoryNone" xml:space="preserve">
+    <value>Bu hizmetten bu pod için geçmiş bilgisi yok.</value>
+  </data>
+  <data name="HistoryRange" xml:space="preserve">
+    <value>{start}–{end} · 1 dakikalık örnekler · Bu ada sahip önceki podları içerebilir.</value>
+  </data>
+  <data name="HistoryStatusInitial" xml:space="preserve">
+    <value>Küme içi bir Prometheus hizmeti seçin. Geçmiş, yerine geçenler dahil olmak üzere bu pod adını kapsar.</value>
+  </data>
+  <data name="InitContainerName" xml:space="preserve">
+    <value>Init · {name}</value>
+  </data>
+  <data name="InspectorViewName" xml:space="preserve">
+    <value>Kaynak ayrıntıları görünümü</value>
+  </data>
+  <data name="InvalidResponseError" xml:space="preserve">
+    <value>Küme, Asura'nın okuyamadığı bir yanıt gönderdi. Tekrar denemek için yenileyin.</value>
+  </data>
+  <data name="KubeconfigReviewFailedError" xml:space="preserve">
+    <value>Asura bu kubeconfig dosyasını inceleyemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
+    <value>Bu çalışma alanının komutları çalıştırdığı yerde kubeconfig dosyası inceleme özelliği kullanılamıyor.</value>
+  </data>
+  <data name="KubeconfigUnreadableError" xml:space="preserve">
+    <value>Asura bu kubeconfig dosyasını okuyamadı. Yolun okunabilir bir kubeconfig dosyasına işaret ettiğini kontrol edin, ardından tekrar inceleyin.</value>
+  </data>
+  <data name="KubernetesProfileValidationConfigurationTrust" xml:space="preserve">
+    <value>Kubernetes yapılandırma güveni bir SHA-256 parmak izi olmalıdır.</value>
+  </data>
+  <data name="KubernetesProfileValidationCredentialTrust" xml:space="preserve">
+    <value>Kimlik bilgisi çalıştırılabilir dosya güveni bir SHA-256 parmak izi olmalıdır.</value>
+  </data>
+  <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
+    <value>Bir Kubernetes profili kimlik, ad ve açık bağlam gerektirir.</value>
+  </data>
+  <data name="KubernetesProfileValidationKubeconfigPath" xml:space="preserve">
+    <value>Bağlı kubeconfig yolu geçersiz.</value>
+  </data>
+  <data name="KubernetesProfileValidationManagedReference" xml:space="preserve">
+    <value>Yönetilen yapılandırma referansı geçersiz.</value>
+  </data>
+  <data name="KubernetesProfileValidationNamespace" xml:space="preserve">
+    <value>Kubernetes varsayılan ad alanı geçersiz.</value>
+  </data>
+  <data name="KubernetesProfileValidationSchema" xml:space="preserve">
+    <value>Kubernetes profil şeması desteklenmiyor.</value>
+  </data>
+  <data name="KubernetesProfileValidationSource" xml:space="preserve">
+    <value>Etkinleştirilmiş bir Kubernetes profili tam olarak bir bağlı veya yönetilen yapılandırma kaynağı gerektirir.</value>
+  </data>
+  <data name="KubernetesProfileValidationSshHop" xml:space="preserve">
+    <value>Kubernetes SSH atlama referansı geçersiz.</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationAnonymous" xml:space="preserve">
+    <value>Anonim</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationCertificate" xml:space="preserve">
+    <value>İstemci sertifikası</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationExec" xml:space="preserve">
+    <value>Kimlik bilgisi çalıştırılabilir dosyası</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationToken" xml:space="preserve">
+    <value>Bearer belirteci</value>
+  </data>
+  <data name="LabelsToggle" xml:space="preserve">
+    <value>Etiketler</value>
+  </data>
+  <data name="LiveUpdatesStopped" xml:space="preserve">
+    <value>Canlı güncellemeler durdu. Yeniden bağlanmak için yenileyin.</value>
+  </data>
+  <data name="LoadMore" xml:space="preserve">
+    <value>Daha fazla yükle</value>
+  </data>
+  <data name="LoadMoreResources" xml:space="preserve">
+    <value>Daha fazla kaynak yükle</value>
+  </data>
+  <data name="LoadRecentLogs" xml:space="preserve">
+    <value>Son günlükleri yükle</value>
+  </data>
+  <data name="LoadReleases" xml:space="preserve">
+    <value>Yayınları yükle</value>
+  </data>
+  <data name="LoadingMetricHistoryName" xml:space="preserve">
+    <value>Metrik geçmişi yükleniyor</value>
+  </data>
+  <data name="LoadingMetricsName" xml:space="preserve">
+    <value>Kaynak metrikleri yükleniyor</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Kubernetes kaynakları yükleniyor</value>
+  </data>
+  <data name="LogContainerHint" xml:space="preserve">
+    <value>Tek konteynerli podlar için isteğe bağlıdır</value>
+  </data>
+  <data name="LogContainerName" xml:space="preserve">
+    <value>Pod günlüğü konteyneri</value>
+  </data>
+  <data name="LogsName" xml:space="preserve">
+    <value>Pod günlükleri</value>
+  </data>
+  <data name="LogsRecent" xml:space="preserve">
+    <value>En son günlük satırları gösteriliyor</value>
+  </data>
+  <data name="LogsRecentTruncated" xml:space="preserve">
+    <value>En son günlük satırları gösteriliyor · Eski satırlar atlandı</value>
+  </data>
+  <data name="LogsTab" xml:space="preserve">
+    <value>Günlükler</value>
+  </data>
+  <data name="ManifestEditMode" xml:space="preserve">
+    <value>Düzenleme</value>
+  </data>
+  <data name="ManifestEditingUnsupported" xml:space="preserve">
+    <value>Bu bağlantı için manifest düzenleme kullanılamıyor.</value>
+  </data>
+  <data name="ManifestEditorName" xml:space="preserve">
+    <value>Kubernetes kaynak manifesti, YAML veya JSON</value>
+  </data>
+  <data name="ManifestInputError" xml:space="preserve">
+    <value>Asura bu manifesti uygulayamıyor. Seçili kaynak için aynı tür, ad ve API sürümüne sahip tek bir YAML veya JSON belgesi olduğunu kontrol edin. YAML'ın sayı veya true/false olarak okuyabileceği 0123 veya yes gibi değerleri tırnak içine alın ve yeniden gözden geçirin.</value>
+  </data>
+  <data name="ManifestReviewMode" xml:space="preserve">
+    <value>İnceleme</value>
+  </data>
+  <data name="ManifestReviewTooltip" xml:space="preserve">
+    <value>Mevcut kaynağın yanında sunucu deneme çalıştırması</value>
+  </data>
+  <data name="ManifestTab" xml:space="preserve">
+    <value>Manifest</value>
+  </data>
+  <data name="ManifestTabTooltip" xml:space="preserve">
+    <value>YAML veya JSON olarak kaynak</value>
+  </data>
+  <data name="ManifestViewName" xml:space="preserve">
+    <value>Manifest görünümü</value>
+  </data>
+  <data name="MemoryHistoryName" xml:space="preserve">
+    <value>Son bir saatte {container} konteynerinin bellek geçmişi</value>
+  </data>
+  <data name="MetricHistoryName" xml:space="preserve">
+    <value>Metrik geçmişi serisi</value>
+  </data>
+  <data name="MetricsCanceled" xml:space="preserve">
+    <value>Metrik isteği iptal edildi veya zaman aşımına uğradı.</value>
+  </data>
+  <data name="MetricsForbidden" xml:space="preserve">
+    <value>Metrik erişimi reddedildi. Kaynaklara göz atma çalışmaya devam eder.</value>
+  </data>
+  <data name="MetricsForbiddenError" xml:space="preserve">
+    <value>Kaynak kullanımını okuma izniniz yok. Kaynaklara göz atma çalışmaya devam eder.</value>
+  </data>
+  <data name="MetricsHeading" xml:space="preserve">
+    <value>Metrikler</value>
+  </data>
+  <data name="MetricsInputError" xml:space="preserve">
+    <value>Asura seçili metrik hizmetinden kullanım bilgisi okuyamıyor. Başka bir metrik hizmeti seçin, ardından yenileyin.</value>
+  </data>
+  <data name="MetricsLoading" xml:space="preserve">
+    <value>Güncel kullanım yükleniyor…</value>
+  </data>
+  <data name="MetricsProviderName" xml:space="preserve">
+    <value>Kubernetes metrik sağlayıcısı</value>
+  </data>
+  <data name="MetricsProviderWatermark" xml:space="preserve">
+    <value>Metrik sağlayıcısı seçin</value>
+  </data>
+  <data name="MetricsStatusInitial" xml:space="preserve">
+    <value>Küme metrikleri API'sinden güncel kullanımı yükleyin.</value>
+  </data>
+  <data name="MetricsTimeUnknown" xml:space="preserve">
+    <value>Zaman bilinmiyor</value>
+  </data>
+  <data name="MetricsTimedOut" xml:space="preserve">
+    <value>Küme kullanımı zamanında bildirmedi. Tekrar denemek için yenileyin.</value>
+  </data>
+  <data name="MetricsUnavailableError" xml:space="preserve">
+    <value>Bu küme kaynak kullanımı sağlamıyor. Kümeye bir metrics server kurun veya bir metrik hizmeti seçin, ardından yenileyin.</value>
+  </data>
+  <data name="MutationApplied" xml:space="preserve">
+    <value>Değişiklikler uygulandı.</value>
+  </data>
+  <data name="MutationDryRunSucceeded" xml:space="preserve">
+    <value>Sunucu deneme çalıştırması başarılı. Uygula, tam olarak bu düzenlemeleri bu bağlama gönderir.</value>
+  </data>
+  <data name="MutationNotDispatched" xml:space="preserve">
+    <value>Değişiklik gönderilmedi. Hatayı gözden geçirin ve tekrar deneyin.</value>
+  </data>
+  <data name="MutationOutcomeUnknown" xml:space="preserve">
+    <value>Değişiklik gönderildikten sonra bağlantı sona erdi. Başka bir değişiklik yapmadan önce kaynağı kontrol edin.</value>
+  </data>
+  <data name="MutationStatusInitial" xml:space="preserve">
+    <value>YAML veya JSON düzenleyin. Uygulamadan önce sunucu deneme çalıştırmasını gözden geçirin.</value>
+  </data>
+  <data name="NamespaceButtonName" xml:space="preserve">
+    <value>Kubernetes ad alanı</value>
+  </data>
+  <data name="NamespaceFilterName" xml:space="preserve">
+    <value>Kubernetes ad alanlarını filtrele</value>
+  </data>
+  <data name="NamespaceFilterWatermark" xml:space="preserve">
+    <value>Ad alanlarını filtrele</value>
+  </data>
+  <data name="NamespaceListName" xml:space="preserve">
+    <value>Kubernetes ad alanları</value>
+  </data>
+  <data name="NewForwardHeading" xml:space="preserve">
+    <value>Yeni yönlendirme</value>
+  </data>
+  <data name="NoContextSelected" xml:space="preserve">
+    <value>Bağlam seçilmedi</value>
+  </data>
+  <data name="NoCredentialFiles" xml:space="preserve">
+    <value>Harici kimlik bilgisi dosyası yok.</value>
+  </data>
+  <data name="NoListableTypes" xml:space="preserve">
+    <value>Listelenebilir kaynak türü bulunamadı.</value>
+  </data>
+  <data name="NoResourceTypesMatch" xml:space="preserve">
+    <value>Eşleşen kaynak türü yok.</value>
+  </data>
+  <data name="NodeAllocatable" xml:space="preserve">
+    <value>Ayrılabilir · {resource}</value>
+  </data>
+  <data name="NodeCapacity" xml:space="preserve">
+    <value>Kapasite · {resource}</value>
+  </data>
+  <data name="NodeChangeInputError" xml:space="preserve">
+    <value>Asura bu düğüm değişikliğini hazırlayamıyor. Yenileyin, düğümü seçin ve değişikliği tekrar gözden geçirin.</value>
+  </data>
+  <data name="NodeChangeNotSent" xml:space="preserve">
+    <value>Değişiklik gönderilmedi. Tekrar denemek için yeniden gözden geçirin.</value>
+  </data>
+  <data name="NodeColumn" xml:space="preserve">
+    <value>Düğüm</value>
+  </data>
+  <data name="NodeCordoned" xml:space="preserve">
+    <value>Cordoned</value>
+  </data>
+  <data name="NodeCordonedNote" xml:space="preserve">
+    <value>Düğüm cordon edilmiş.</value>
+  </data>
+  <data name="NodeCordonedResult" xml:space="preserve">
+    <value>Düğüm cordon edildi. Yeni podlar üzerinde zamanlanmayacak.</value>
+  </data>
+  <data name="NodeHintAllowEmptyDir" xml:space="preserve">
+    <value>Devam etmek için emptyDir verilerinin silinmesine izin verin.</value>
+  </data>
+  <data name="NodeHintAllowUnmanaged" xml:space="preserve">
+    <value>Devam etmek için yönetilmeyen podlara izin verin.</value>
+  </data>
+  <data name="NodeHintCordonOrDrain" xml:space="preserve">
+    <value>Devam etmek için Cordon'u gözden geçirin veya Drain önizlemesi yapın.</value>
+  </data>
+  <data name="NodeHintPreviewExpired" xml:space="preserve">
+    <value>Önizleme süresi doldu. Devam etmek için drain'i tekrar önizleyin.</value>
+  </data>
+  <data name="NodeHintUncordonOrDrain" xml:space="preserve">
+    <value>Devam etmek için Uncordon'u gözden geçirin veya Drain önizlemesi yapın.</value>
+  </data>
+  <data name="NodeNotCordonedNote" xml:space="preserve">
+    <value>Düğüm cordon edilmemiş.</value>
+  </data>
+  <data name="NodeReady" xml:space="preserve">
+    <value>Hazır</value>
+  </data>
+  <data name="NodeReadyCordoned" xml:space="preserve">
+    <value>Hazır / Cordoned</value>
+  </data>
+  <data name="NodeSchedulable" xml:space="preserve">
+    <value>Zamanlanabilir</value>
+  </data>
+  <data name="NodeStatusInitial" xml:space="preserve">
+    <value>Onaylamadan önce tam düğüm işlemini önizleyin.</value>
+  </data>
+  <data name="NodeUncordonedResult" xml:space="preserve">
+    <value>Düğümün cordon'u kaldırıldı. Yeni podlar üzerinde zamanlanabilir.</value>
+  </data>
+  <data name="NodeUsageUnavailable" xml:space="preserve">
+    <value>Düğüm kullanımı kullanılamıyor. Metrik hizmeti, Kubernetes düğümlerine bağlı node-exporter örnekleri gerektirir.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Yok</value>
+  </data>
+  <data name="NotFoundError" xml:space="preserve">
+    <value>Kaynak artık kümede mevcut değil. Şu anda ne olduğunu görmek için yenileyin.</value>
+  </data>
+  <data name="NotReadyStatus" xml:space="preserve">
+    <value>Hazır değil</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Bildirilmedi</value>
+  </data>
+  <data name="OpenDatabase" xml:space="preserve">
+    <value>Veritabanını aç</value>
+  </data>
+  <data name="OpenDatabaseThroughForward" xml:space="preserve">
+    <value>Bu yönlendirme üzerinden veritabanını aç</value>
+  </data>
+  <data name="OpenInBrowser" xml:space="preserve">
+    <value>Tarayıcıda aç</value>
+  </data>
+  <data name="OpenPodTerminal" xml:space="preserve">
+    <value>Pod terminalini aç</value>
+  </data>
+  <data name="OpenTabFirst" xml:space="preserve">
+    <value>Kubernetes paneli eklemeden önce bir çalışma alanı sekmesi açın.</value>
+  </data>
+  <data name="OperationCompleted" xml:space="preserve">
+    <value>İşlem tamamlandı. Mevcut kaynağı incelemek için yenileyin.</value>
+  </data>
+  <data name="OperationNotDispatched" xml:space="preserve">
+    <value>İşlem gönderilmedi.</value>
+  </data>
+  <data name="OperationOutcomeUnknown" xml:space="preserve">
+    <value>İşlem gönderildikten sonra bağlantı sona erdi. Başka bir işlem denemeden önce kaynağı inceleyin.</value>
+  </data>
+  <data name="OperationReviewFailed" xml:space="preserve">
+    <value>Asura bu değişikliğin incelemesini hazırlayamadı, bu yüzden onaylanamıyor. Tekrar deneyin.</value>
+  </data>
+  <data name="OperationReviewed" xml:space="preserve">
+    <value>{operation}: {resource}. Sunucu deneme çalıştırması başarılı.</value>
+  </data>
+  <data name="OperationsHeading" xml:space="preserve">
+    <value>İşlemler</value>
+  </data>
+  <data name="OperationsHint" xml:space="preserve">
+    <value>Her işlem onaylanmadan önce bir sunucu deneme çalıştırması yürütür.</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>İsteğe bağlı.</value>
+  </data>
+  <data name="OverviewTab" xml:space="preserve">
+    <value>Genel bakış</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Kubernetes paneli</value>
+  </data>
+  <data name="PanelOrConnectionGone" xml:space="preserve">
+    <value>Kubernetes paneli veya bağlantısı artık kullanılamıyor.</value>
+  </data>
+  <data name="PodFilesTitle" xml:space="preserve">
+    <value>{name} dosyaları</value>
+  </data>
+  <data name="PodForwardTitle" xml:space="preserve">
+    <value>Pod yönlendirmesi</value>
+  </data>
+  <data name="PodRunningNotReady" xml:space="preserve">
+    <value>Çalışıyor / Hazır değil</value>
+  </data>
+  <data name="PortsTab" xml:space="preserve">
+    <value>Portlar</value>
+  </data>
+  <data name="PreviewDrain" xml:space="preserve">
+    <value>Drain önizlemesi</value>
+  </data>
+  <data name="PreviousContainerLogs" xml:space="preserve">
+    <value>Önceki konteyner</value>
+  </data>
+  <data name="PrometheusUsageWindow" xml:space="preserve">
+    <value>5 dk boyunca CPU oranı; güncel bellek</value>
+  </data>
+  <data name="PropertiesHeading" xml:space="preserve">
+    <value>Özellikler</value>
+  </data>
+  <data name="PropertyArchitecture" xml:space="preserve">
+    <value>Mimari</value>
+  </data>
+  <data name="PropertyAvailableReplicas" xml:space="preserve">
+    <value>Kullanılabilir replikalar</value>
+  </data>
+  <data name="PropertyClusterIP" xml:space="preserve">
+    <value>Cluster IP</value>
+  </data>
+  <data name="PropertyContainerRuntime" xml:space="preserve">
+    <value>Konteyner çalışma zamanı</value>
+  </data>
+  <data name="PropertyControlledBy" xml:space="preserve">
+    <value>Kontrol eden</value>
+  </data>
+  <data name="PropertyCreated" xml:space="preserve">
+    <value>Oluşturulma</value>
+  </data>
+  <data name="PropertyDesiredReplicas" xml:space="preserve">
+    <value>İstenen replikalar</value>
+  </data>
+  <data name="PropertyDesiredScheduled" xml:space="preserve">
+    <value>İstenen zamanlanmış</value>
+  </data>
+  <data name="PropertyExternalIPs" xml:space="preserve">
+    <value>Harici IP'ler</value>
+  </data>
+  <data name="PropertyExternalName" xml:space="preserve">
+    <value>Harici ad</value>
+  </data>
+  <data name="PropertyExternalTrafficPolicy" xml:space="preserve">
+    <value>Harici trafik politikası</value>
+  </data>
+  <data name="PropertyHostIP" xml:space="preserve">
+    <value>Host IP</value>
+  </data>
+  <data name="PropertyKernel" xml:space="preserve">
+    <value>Kernel</value>
+  </data>
+  <data name="PropertyLoadBalancer" xml:space="preserve">
+    <value>Yük dengeleyici</value>
+  </data>
+  <data name="PropertyNode" xml:space="preserve">
+    <value>Düğüm</value>
+  </data>
+  <data name="PropertyNodeSelector" xml:space="preserve">
+    <value>Düğüm seçici</value>
+  </data>
+  <data name="PropertyOperatingSystem" xml:space="preserve">
+    <value>İşletim sistemi</value>
+  </data>
+  <data name="PropertyOwner" xml:space="preserve">
+    <value>Sahip</value>
+  </data>
+  <data name="PropertyPodCIDR" xml:space="preserve">
+    <value>Pod CIDR</value>
+  </data>
+  <data name="PropertyPodIP" xml:space="preserve">
+    <value>Pod IP</value>
+  </data>
+  <data name="PropertyPodIPs" xml:space="preserve">
+    <value>Pod IP'leri</value>
+  </data>
+  <data name="PropertyPorts" xml:space="preserve">
+    <value>Portlar</value>
+  </data>
+  <data name="PropertyPriority" xml:space="preserve">
+    <value>Öncelik</value>
+  </data>
+  <data name="PropertyQoSClass" xml:space="preserve">
+    <value>QoS sınıfı</value>
+  </data>
+  <data name="PropertyReady" xml:space="preserve">
+    <value>Hazır</value>
+  </data>
+  <data name="PropertyReadyReplicas" xml:space="preserve">
+    <value>Hazır replikalar</value>
+  </data>
+  <data name="PropertyResourceVersion" xml:space="preserve">
+    <value>Kaynak sürümü</value>
+  </data>
+  <data name="PropertyRestartPolicy" xml:space="preserve">
+    <value>Yeniden başlatma politikası</value>
+  </data>
+  <data name="PropertyScheduling" xml:space="preserve">
+    <value>Zamanlama</value>
+  </data>
+  <data name="PropertySelector" xml:space="preserve">
+    <value>Seçici</value>
+  </data>
+  <data name="PropertyServiceAccount" xml:space="preserve">
+    <value>Hizmet hesabı</value>
+  </data>
+  <data name="PropertySessionAffinity" xml:space="preserve">
+    <value>Oturum yakınlığı</value>
+  </data>
+  <data name="PropertyStatus" xml:space="preserve">
+    <value>Durum</value>
+  </data>
+  <data name="PropertyStrategy" xml:space="preserve">
+    <value>Strateji</value>
+  </data>
+  <data name="PropertyTaints" xml:space="preserve">
+    <value>Taint'ler</value>
+  </data>
+  <data name="PropertyTolerations" xml:space="preserve">
+    <value>Toleration'lar</value>
+  </data>
+  <data name="PropertyUpdatedReplicas" xml:space="preserve">
+    <value>Güncellenen replikalar</value>
+  </data>
+  <data name="ProviderChoose" xml:space="preserve">
+    <value>Kullanım ve geçmiş sorgularına izin vermek için bir metrik hizmeti seçin.</value>
+  </data>
+  <data name="ProviderDiscoveryCanceled" xml:space="preserve">
+    <value>Metrik sağlayıcısı keşfi iptal edildi veya zaman aşımına uğradı.</value>
+  </data>
+  <data name="ProviderDiscoveryForbidden" xml:space="preserve">
+    <value>Metrik keşfi, hizmet listeleme ve proxy erişimi gerektirir.</value>
+  </data>
+  <data name="ProviderDiscoveryUnavailable" xml:space="preserve">
+    <value>Metrik hizmeti keşfi kullanılamıyor. Tekrar denemek için yenileyin.</value>
+  </data>
+  <data name="ProviderLooking" xml:space="preserve">
+    <value>Küme içi bir metrik hizmeti aranıyor.</value>
+  </data>
+  <data name="ProviderNoneFound" xml:space="preserve">
+    <value>Prometheus veya VictoriaMetrics sorgu hizmeti bulunamadı.</value>
+  </data>
+  <data name="ProviderWithTenant" xml:space="preserve">
+    <value>{service} · kiracı {tenant}</value>
+  </data>
+  <data name="QosColumn" xml:space="preserve">
+    <value>QoS</value>
+  </data>
+  <data name="ReadyColumn" xml:space="preserve">
+    <value>Hazır</value>
+  </data>
+  <data name="RedactedValue" xml:space="preserve">
+    <value>[gizlendi]</value>
+  </data>
+  <data name="RefreshResourcesName" xml:space="preserve">
+    <value>Kubernetes kaynaklarını yenile</value>
+  </data>
+  <data name="RefreshResourcesTooltip" xml:space="preserve">
+    <value>Kaynakları yenile</value>
+  </data>
+  <data name="RelatedEventCount" xml:space="preserve">
+    <value>{count, plural, =0 {Bu kaynak için bildirilen olay yok.} one {# ilgili olay} other {# ilgili olay}}</value>
+  </data>
+  <data name="RelatedResourceReplaced" xml:space="preserve">
+    <value>İlgili kaynak değiştirildi. Açmadan önce yenileyin.</value>
+  </data>
+  <data name="RemotePortName" xml:space="preserve">
+    <value>Uzak pod portu</value>
+  </data>
+  <data name="RemotePortWatermark" xml:space="preserve">
+    <value>Uzak pod portu, 1–65535</value>
+  </data>
+  <data name="ReplicaCountInvalid" xml:space="preserve">
+    <value>Negatif olmayan bir replika sayısı girin.</value>
+  </data>
+  <data name="ReplicasLabel" xml:space="preserve">
+    <value>Replikalar</value>
+  </data>
+  <data name="ReplicasName" xml:space="preserve">
+    <value>İstenen replika sayısı</value>
+  </data>
+  <data name="RequestFailedError" xml:space="preserve">
+    <value>Küme isteği tamamlanmadı. Tekrar denemek için yenileyin.</value>
+  </data>
+  <data name="RequestInputError" xml:space="preserve">
+    <value>Asura bu isteği gönderemiyor. Girdiğiniz ad alanını ve etiket seçicisini kontrol edin, ardından yenileyin.</value>
+  </data>
+  <data name="ResizeNavigatorName" xml:space="preserve">
+    <value>Kubernetes gezginini yeniden boyutlandır</value>
+  </data>
+  <data name="ResourceApiUnavailable" xml:space="preserve">
+    <value>Bu kaynak API'si mevcut kümede kullanılamıyor.</value>
+  </data>
+  <data name="ResourceChangeInputError" xml:space="preserve">
+    <value>Asura seçili kaynak için bu değişikliği hazırlayamıyor. Yenileyin, kaynağı seçin ve tekrar deneyin.</value>
+  </data>
+  <data name="ResourceChangedDraftKept" xml:space="preserve">
+    <value>Kaynak sunucuda değişti. Taslağınız hâlâ özgün sürümünü koruyor; gerekirse kopyalayın, ardından güncel kaynağı yüklemek için düzenlemelerinizi yoksayın.</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Kaynak yok} one {# kaynak} other {# kaynak}}</value>
+  </data>
+  <data name="ResourceCountMore" xml:space="preserve">
+    <value>{count, plural, other {#+ kaynak}}</value>
+  </data>
+  <data name="ResourceCountOf" xml:space="preserve">
+    <value>{shown, number} / {total, plural, one {# kaynak} other {# kaynak}}</value>
+  </data>
+  <data name="ResourceDetailsTitle" xml:space="preserve">
+    <value>Kaynak ayrıntıları</value>
+  </data>
+  <data name="ResourceExpiredError" xml:space="preserve">
+    <value>Liste güncel değil. Tekrar yüklemek için yenileyin.</value>
+  </data>
+  <data name="ResourceFilterName" xml:space="preserve">
+    <value>Kubernetes kaynaklarını filtrele</value>
+  </data>
+  <data name="ResourceFilterWatermark" xml:space="preserve">
+    <value>Kaynakları filtrele</value>
+  </data>
+  <data name="ResourceGridName" xml:space="preserve">
+    <value>Kubernetes kaynakları</value>
+  </data>
+  <data name="ResourceLimitReached" xml:space="preserve">
+    <value>Daha fazlasını görmek için ad alanını veya kaynak türünü daraltın</value>
+  </data>
+  <data name="ResourceTypeCSIDrivers" xml:space="preserve">
+    <value>CSI Drivers</value>
+  </data>
+  <data name="ResourceTypeCSINodes" xml:space="preserve">
+    <value>CSI Nodes</value>
+  </data>
+  <data name="ResourceTypeClusterRoleBindings" xml:space="preserve">
+    <value>Cluster Role Bindings</value>
+  </data>
+  <data name="ResourceTypeClusterRoles" xml:space="preserve">
+    <value>Cluster Roles</value>
+  </data>
+  <data name="ResourceTypeConfigMaps" xml:space="preserve">
+    <value>Config Maps</value>
+  </data>
+  <data name="ResourceTypeCronJobs" xml:space="preserve">
+    <value>Cron Jobs</value>
+  </data>
+  <data name="ResourceTypeDaemonSets" xml:space="preserve">
+    <value>Daemon Sets</value>
+  </data>
+  <data name="ResourceTypeDeployments" xml:space="preserve">
+    <value>Deployments</value>
+  </data>
+  <data name="ResourceTypeEndpointSlices" xml:space="preserve">
+    <value>Endpoint Slices</value>
+  </data>
+  <data name="ResourceTypeEndpoints" xml:space="preserve">
+    <value>Endpoints</value>
+  </data>
+  <data name="ResourceTypeEvents" xml:space="preserve">
+    <value>Events</value>
+  </data>
+  <data name="ResourceTypeFilterName" xml:space="preserve">
+    <value>Kubernetes kaynak türlerini filtrele</value>
+  </data>
+  <data name="ResourceTypeFilterWatermark" xml:space="preserve">
+    <value>Kaynak türlerini filtrele</value>
+  </data>
+  <data name="ResourceTypeHorizontalPodAutoscalers" xml:space="preserve">
+    <value>Horizontal Pod Autoscalers</value>
+  </data>
+  <data name="ResourceTypeIngressClasses" xml:space="preserve">
+    <value>Ingress Classes</value>
+  </data>
+  <data name="ResourceTypeIngresses" xml:space="preserve">
+    <value>Ingresses</value>
+  </data>
+  <data name="ResourceTypeJobs" xml:space="preserve">
+    <value>Jobs</value>
+  </data>
+  <data name="ResourceTypeLimitRanges" xml:space="preserve">
+    <value>Limit Ranges</value>
+  </data>
+  <data name="ResourceTypeNamespaces" xml:space="preserve">
+    <value>Namespaces</value>
+  </data>
+  <data name="ResourceTypeNetworkPolicies" xml:space="preserve">
+    <value>Network Policies</value>
+  </data>
+  <data name="ResourceTypeNodes" xml:space="preserve">
+    <value>Nodes</value>
+  </data>
+  <data name="ResourceTypePersistentVolumeClaims" xml:space="preserve">
+    <value>Persistent Volume Claims</value>
+  </data>
+  <data name="ResourceTypePersistentVolumes" xml:space="preserve">
+    <value>Persistent Volumes</value>
+  </data>
+  <data name="ResourceTypePodDisruptionBudgets" xml:space="preserve">
+    <value>Pod Disruption Budgets</value>
+  </data>
+  <data name="ResourceTypePods" xml:space="preserve">
+    <value>Pods</value>
+  </data>
+  <data name="ResourceTypeReplicaSets" xml:space="preserve">
+    <value>Replica Sets</value>
+  </data>
+  <data name="ResourceTypeReplicationControllers" xml:space="preserve">
+    <value>Replication Controllers</value>
+  </data>
+  <data name="ResourceTypeResourceQuotas" xml:space="preserve">
+    <value>Resource Quotas</value>
+  </data>
+  <data name="ResourceTypeRoleBindings" xml:space="preserve">
+    <value>Role Bindings</value>
+  </data>
+  <data name="ResourceTypeRoles" xml:space="preserve">
+    <value>Roles</value>
+  </data>
+  <data name="ResourceTypeSecrets" xml:space="preserve">
+    <value>Secrets</value>
+  </data>
+  <data name="ResourceTypeServiceAccounts" xml:space="preserve">
+    <value>Service Accounts</value>
+  </data>
+  <data name="ResourceTypeServices" xml:space="preserve">
+    <value>Services</value>
+  </data>
+  <data name="ResourceTypeStatefulSets" xml:space="preserve">
+    <value>Stateful Sets</value>
+  </data>
+  <data name="ResourceTypeStorageClasses" xml:space="preserve">
+    <value>Storage Classes</value>
+  </data>
+  <data name="ResourceTypeVolumeAttachments" xml:space="preserve">
+    <value>Volume Attachments</value>
+  </data>
+  <data name="ResourcesTitle" xml:space="preserve">
+    <value>Kaynaklar</value>
+  </data>
+  <data name="ResponseTooLargeError" xml:space="preserve">
+    <value>Kümenin yanıtı gösterilemeyecek kadar büyük. Bir ad alanı veya etiket seçicisiyle daraltın, ardından yenileyin.</value>
+  </data>
+  <data name="RestartRolloutButton" xml:space="preserve">
+    <value>Dağıtımı yeniden başlat</value>
+  </data>
+  <data name="RestartRolloutDescription" xml:space="preserve">
+    <value>Dağıtımı yeniden başlat</value>
+  </data>
+  <data name="RestartsColumn" xml:space="preserve">
+    <value>Yeniden başlatmalar</value>
+  </data>
+  <data name="ResultsLimited" xml:space="preserve">
+    <value>Sonuçlar sınırlandırıldı</value>
+  </data>
+  <data name="ReuseValues" xml:space="preserve">
+    <value>Yayın değerlerini yeniden kullan</value>
+  </data>
+  <data name="ReviewCordon" xml:space="preserve">
+    <value>Kordonlamayı incele</value>
+  </data>
+  <data name="ReviewDelete" xml:space="preserve">
+    <value>Silmeyi incele</value>
+  </data>
+  <data name="ReviewHelmChange" xml:space="preserve">
+    <value>Helm değişikliğini incele</value>
+  </data>
+  <data name="ReviewRolloutRestart" xml:space="preserve">
+    <value>Rollout yeniden başlatmayı incele</value>
+  </data>
+  <data name="ReviewScale" xml:space="preserve">
+    <value>Ölçeklemeyi incele</value>
+  </data>
+  <data name="ReviewStatusChanged" xml:space="preserve">
+    <value>Yapılandırma değişti. Bağlanmadan önce uç noktayı, TLS ayarlarını ve kimlik bilgisi kaynaklarını inceleyin.</value>
+  </data>
+  <data name="ReviewStatusContextsFound" xml:space="preserve">
+    <value>{count, plural, =0 {Bağlam bulunamadı} one {# bağlam bulundu} other {# bağlam bulundu}}. İnceleme, kimlik bilgisi komutlarını çalıştırmaz veya bağlantı kurmaz.</value>
+  </data>
+  <data name="ReviewStatusInitial" xml:space="preserve">
+    <value>Bir bağlam seçmek ve kimlik doğrulamasını denetlemek için dosyayı inceleyin.</value>
+  </data>
+  <data name="ReviewUnavailable" xml:space="preserve">
+    <value>Yapılandırma incelemesi bu yürütme ortamında kullanılamıyor.</value>
+  </data>
+  <data name="ReviewUncordon" xml:space="preserve">
+    <value>Kordon kaldırmayı incele</value>
+  </data>
+  <data name="RolesColumn" xml:space="preserve">
+    <value>Roller</value>
+  </data>
+  <data name="RollbackRevisionLabel" xml:space="preserve">
+    <value>Geri alma revizyonu</value>
+  </data>
+  <data name="RollbackRevisionName" xml:space="preserve">
+    <value>Helm geri alma revizyonu</value>
+  </data>
+  <data name="RunChartHooks" xml:space="preserve">
+    <value>Chart kancalarını çalıştır</value>
+  </data>
+  <data name="SampleLine" xml:space="preserve">
+    <value>{time} · Pencere {window}</value>
+  </data>
+  <data name="SavedConnectionUnavailable" xml:space="preserve">
+    <value>Kayıtlı Kubernetes bağlantısı artık kullanılamıyor.</value>
+  </data>
+  <data name="ScaleToReplicas" xml:space="preserve">
+    <value>{count, plural, one {# replikaya ölçekle} other {# replikaya ölçekle}}</value>
+  </data>
+  <data name="ScaleToReplicasTitle" xml:space="preserve">
+    <value>{count, plural, one {# replikaya ölçekle} other {# replikaya ölçekle}}</value>
+  </data>
+  <data name="SchedulingHeading" xml:space="preserve">
+    <value>Zamanlama</value>
+  </data>
+  <data name="SchedulingOutcomeUnknown" xml:space="preserve">
+    <value>Zamanlama sonucu bilinmiyor. Yeniden denemeden önce düğümü inceleyin.</value>
+  </data>
+  <data name="ScreenConnectionMissing" xml:space="preserve">
+    <value>Eksik veya devre dışı · {name}</value>
+  </data>
+  <data name="SelectConnectionLabel" xml:space="preserve">
+    <value>Bağlantı seçin</value>
+  </data>
+  <data name="SelectResourcePrompt" xml:space="preserve">
+    <value>İncelemek için bir kaynak seçin.</value>
+  </data>
+  <data name="SelectedResourceDeleted" xml:space="preserve">
+    <value>Seçili kaynak silindi. Kopyalayabilmeniz için manifest taslağınız korundu.</value>
+  </data>
+  <data name="ServerUnavailableError" xml:space="preserve">
+    <value>Kümenin API sunucusu yanıt vermedi. Kümenin çalışır durumda olduğunu kontrol edip yenileyin.</value>
+  </data>
+  <data name="ServiceForwardChoiceLabel" xml:space="preserve">
+    <value>{pod} · Service {servicePort} → Pod {targetPort}</value>
+  </data>
+  <data name="ServiceForwardChoices" xml:space="preserve">
+    <value>{count, plural, one {# hazır pod/port seçeneği} other {# hazır pod/port seçeneği}}. Tam hedefi seçin.</value>
+  </data>
+  <data name="ServiceForwardChoicesFirstPage" xml:space="preserve">
+    <value>{count, plural, one {# hazır pod/port seçeneği} other {# hazır pod/port seçeneği}} · Yalnızca ilk sayfa. Tam hedefi seçin.</value>
+  </data>
+  <data name="ServiceForwardName" xml:space="preserve">
+    <value>Service yönlendirme hedefi</value>
+  </data>
+  <data name="ServiceForwardWatermark" xml:space="preserve">
+    <value>Pod ve hedef port seçin</value>
+  </data>
+  <data name="ServiceNoPorts" xml:space="preserve">
+    <value>Bu Service hiçbir port bildirmiyor.</value>
+  </data>
+  <data name="ServiceNoReadyPods" xml:space="preserve">
+    <value>Bu Service için eşleşen bir TCP hedef portu sunan hazır pod yok.</value>
+  </data>
+  <data name="ServiceNoSelector" xml:space="preserve">
+    <value>Bu Service'in pod seçicisi yok. Port yönlendirmek için destekleyen pod'u açıkça seçin.</value>
+  </data>
+  <data name="ServicePortWithNodePort" xml:space="preserve">
+    <value>{port} → {target}/{protocol} · Düğüm {nodePort}</value>
+  </data>
+  <data name="ShellLabel" xml:space="preserve">
+    <value>Kabuk</value>
+  </data>
+  <data name="ShellName" xml:space="preserve">
+    <value>Pod kabuk çalıştırılabilir dosyası</value>
+  </data>
+  <data name="ShowDryRunResult" xml:space="preserve">
+    <value>Deneme çalıştırması sonucunu göster</value>
+  </data>
+  <data name="ShowForwardsName" xml:space="preserve">
+    <value>Etkin Kubernetes port yönlendirmelerini göster</value>
+  </data>
+  <data name="ShowForwardsTooltip" xml:space="preserve">
+    <value>Etkin port yönlendirmelerini göster</value>
+  </data>
+  <data name="ShowNamespaceTooltip" xml:space="preserve">
+    <value>{name} ad alanını göster</value>
+  </data>
+  <data name="ShowNodeTooltip" xml:space="preserve">
+    <value>{name} düğümünü göster</value>
+  </data>
+  <data name="ShowOwnerTooltip" xml:space="preserve">
+    <value>{owner} kaynağını göster</value>
+  </data>
+  <data name="SomeKindsUnlisted" xml:space="preserve">
+    <value>Asura bazı kaynak türlerini listeleyemedi. Kullanılabilir olanlar gösteriliyor.</value>
+  </data>
+  <data name="StartForward" xml:space="preserve">
+    <value>Yönlendirmeyi başlat</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Kubernetes durumu</value>
+  </data>
+  <data name="StatusColumn" xml:space="preserve">
+    <value>Durum</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>{context} bağlamına bağlı</value>
+  </data>
+  <data name="StatusConnectedWithProblem" xml:space="preserve">
+    <value>{context} bağlamına bağlı (sorun var)</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Bağlanılıyor…</value>
+  </data>
+  <data name="StatusConnectingTo" xml:space="preserve">
+    <value>{context} bağlamına bağlanılıyor…</value>
+  </data>
+  <data name="StatusLoadingKind" xml:space="preserve">
+    <value>{kind} yükleniyor…</value>
+  </data>
+  <data name="StatusNoConnection" xml:space="preserve">
+    <value>Kubernetes bağlantısı yok</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>{context} bağlamına bağlı değil</value>
+  </data>
+  <data name="StatusRequestNotSent" xml:space="preserve">
+    <value>İstek gönderilmedi</value>
+  </data>
+  <data name="StatusSelectConnection" xml:space="preserve">
+    <value>Kayıtlı bir Kubernetes bağlantısı seçin.</value>
+  </data>
+  <data name="StatusUnreachable" xml:space="preserve">
+    <value>“{context}” bağlamına ulaşılamıyor</value>
+  </data>
+  <data name="StopForward" xml:space="preserve">
+    <value>Yönlendirmeyi durdur</value>
+  </data>
+  <data name="TableStatusAllNamespaces" xml:space="preserve">
+    <value>Tüm ad alanlarındaki {resources}</value>
+  </data>
+  <data name="TableStatusCluster" xml:space="preserve">
+    <value>Küme genelindeki {resources}</value>
+  </data>
+  <data name="TableStatusInNamespace" xml:space="preserve">
+    <value>{namespaceName} ad alanındaki {resources}</value>
+  </data>
+  <data name="TableStatusLive" xml:space="preserve">
+    <value>Canlı</value>
+  </data>
+  <data name="TaintsColumn" xml:space="preserve">
+    <value>Taint'ler</value>
+  </data>
+  <data name="TargetChangedError" xml:space="preserve">
+    <value>Kaynak kümede yenisiyle değiştirildi. Devam etmeden önce tekrar seçin.</value>
+  </data>
+  <data name="TerminalContainerName" xml:space="preserve">
+    <value>Pod terminal konteyneri</value>
+  </data>
+  <data name="TerminalHeading" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="TerminalHint" xml:space="preserve">
+    <value>Bu pod içinde bir terminal açar. Komutlar seçili konteynerde çalıştırılır.</value>
+  </data>
+  <data name="TimestampUnavailable" xml:space="preserve">
+    <value>Zaman damgası kullanılamıyor</value>
+  </data>
+  <data name="ToggleNavigatorName" xml:space="preserve">
+    <value>Kubernetes gezginini göster veya gizle</value>
+  </data>
+  <data name="ToggleNavigatorTooltip" xml:space="preserve">
+    <value>Gezgini göster veya gizle</value>
+  </data>
+  <data name="TooManyRequestsError" xml:space="preserve">
+    <value>Küme meşgul ve Asura'dan yavaşlamasını istedi. Biraz bekleyip yenileyin.</value>
+  </data>
+  <data name="UnauthorizedError" xml:space="preserve">
+    <value>Küme bağlantının kimlik bilgilerini kabul etmedi. Bu çalışma alanının komutları çalıştırdığı ortamda kümenin komut satırı aracıyla yeniden oturum açın ve yenileyin.</value>
+  </data>
+  <data name="UnavailableInEnvironment" xml:space="preserve">
+    <value>Kubernetes bu çalışma alanı yürütme ortamında kullanılamıyor.</value>
+  </data>
+  <data name="UncordonNodeButton" xml:space="preserve">
+    <value>Düğüm kordonunu kaldır</value>
+  </data>
+  <data name="UncordonReviewed" xml:space="preserve">
+    <value>{node} düğümünün kordonunu kaldır. Sunucu deneme çalıştırması başarılı oldu.</value>
+  </data>
+  <data name="UnsupportedError" xml:space="preserve">
+    <value>Bu küme veya bağlantı bu eylemi desteklemiyor.</value>
+  </data>
+  <data name="UsageLine" xml:space="preserve">
+    <value>CPU {cpu} · Bellek {memory}</value>
+  </data>
+  <data name="UsageValueUnavailable" xml:space="preserve">
+    <value>kullanılamıyor</value>
+  </data>
+  <data name="ValuesYamlLabel" xml:space="preserve">
+    <value>Values YAML</value>
+  </data>
+  <data name="ValuesYamlName" xml:space="preserve">
+    <value>Helm Values YAML</value>
+  </data>
+  <data name="VersionColumn" xml:space="preserve">
+    <value>Sürüm</value>
+  </data>
+</root>

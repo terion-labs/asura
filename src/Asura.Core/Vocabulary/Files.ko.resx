@@ -1,0 +1,2691 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccessControlExecuteColumn" xml:space="preserve">
+    <value>실행</value>
+  </data>
+  <data name="AccessControlPrivilegeColumn" xml:space="preserve">
+    <value>권한</value>
+  </data>
+  <data name="AccessListOn" xml:space="preserve">
+    <value>{connection}의 액세스 제어 목록</value>
+  </data>
+  <data name="AccessReadOnlyReason" xml:space="preserve">
+    <value>이 연결은 액세스 권한이 있는 사용자를 표시하지만, 여기에서 권한을 변경할 수는 없습니다.</value>
+  </data>
+  <data name="AccountCanRunName" xml:space="preserve">
+    <value>{name}이(가) 실행할 수 있음</value>
+  </data>
+  <data name="ActionCopyDescription" xml:space="preserve">
+    <value>선택한 항목을 복사하여 다른 폴더에 붙여넣습니다</value>
+  </data>
+  <data name="ActionCopyNameDescription" xml:space="preserve">
+    <value>선택한 항목의 이름을 복사합니다</value>
+  </data>
+  <data name="ActionCopyPath" xml:space="preserve">
+    <value>경로 복사</value>
+  </data>
+  <data name="ActionCopyPathDescription" xml:space="preserve">
+    <value>선택한 항목의 경로를 복사합니다</value>
+  </data>
+  <data name="ActionCutDescription" xml:space="preserve">
+    <value>선택한 항목을 잘라내어 다른 폴더로 이동합니다</value>
+  </data>
+  <data name="ActionDelete" xml:space="preserve">
+    <value>삭제…</value>
+  </data>
+  <data name="ActionDeleteDescription" xml:space="preserve">
+    <value>선택한 항목을 영구적으로 삭제합니다</value>
+  </data>
+  <data name="ActionDownload" xml:space="preserve">
+    <value>다운로드…</value>
+  </data>
+  <data name="ActionDownloadDescription" xml:space="preserve">
+    <value>선택한 항목을 폴더에 다운로드합니다</value>
+  </data>
+  <data name="ActionMoveToTrash" xml:space="preserve">
+    <value>휴지통으로 이동</value>
+  </data>
+  <data name="ActionMoveToTrashDescription" xml:space="preserve">
+    <value>선택한 항목을 휴지통으로 이동합니다</value>
+  </data>
+  <data name="ActionNewFolder" xml:space="preserve">
+    <value>새 폴더…</value>
+  </data>
+  <data name="ActionNewFolderDescription" xml:space="preserve">
+    <value>여기에 새 폴더를 만듭니다</value>
+  </data>
+  <data name="ActionOpenDescription" xml:space="preserve">
+    <value>선택한 항목을 엽니다</value>
+  </data>
+  <data name="ActionOpenExternally" xml:space="preserve">
+    <value>기본 앱으로 열기</value>
+  </data>
+  <data name="ActionOpenExternallyDescription" xml:space="preserve">
+    <value>선택한 파일을 기본 앱에서 엽니다</value>
+  </data>
+  <data name="ActionPasteDescription" xml:space="preserve">
+    <value>복사하거나 잘라낸 항목을 이 폴더에 붙여넣습니다</value>
+  </data>
+  <data name="ActionPermissions" xml:space="preserve">
+    <value>권한…</value>
+  </data>
+  <data name="ActionPermissionsDescription" xml:space="preserve">
+    <value>선택한 항목을 읽거나 변경할 수 있는 대상을 표시합니다</value>
+  </data>
+  <data name="ActionRefreshDescription" xml:space="preserve">
+    <value>이 폴더를 다시 읽습니다</value>
+  </data>
+  <data name="ActionRename" xml:space="preserve">
+    <value>이름 변경…</value>
+  </data>
+  <data name="ActionRenameDescription" xml:space="preserve">
+    <value>선택한 항목의 이름을 변경합니다</value>
+  </data>
+  <data name="ActionTransfer" xml:space="preserve">
+    <value>전송…</value>
+  </data>
+  <data name="ActionTransferDescription" xml:space="preserve">
+    <value>선택한 항목을 전송합니다</value>
+  </data>
+  <data name="ActionUpload" xml:space="preserve">
+    <value>업로드…</value>
+  </data>
+  <data name="ActionUploadDescription" xml:space="preserve">
+    <value>이 컴퓨터에서 파일을 업로드합니다</value>
+  </data>
+  <data name="AdapterLoaded" xml:space="preserve">
+    <value>어댑터가 로드되었습니다. 자격 증명은 공급자를 사용할 때만 확인됩니다.</value>
+  </data>
+  <data name="AddProviderFirst" xml:space="preserve">
+    <value>파일 패널을 열기 전에 파일 공급자 프로필을 추가하세요.</value>
+  </data>
+  <data name="ApplyPermissionChangesName" xml:space="preserve">
+    <value>권한 변경 사항 적용</value>
+  </data>
+  <data name="ArchiveFileCount" xml:space="preserve">
+    <value>{count, plural, other {파일 #개}}</value>
+  </data>
+  <data name="ArchivePageSummary" xml:space="preserve">
+    <value>{page, number}페이지 · {summary}</value>
+  </data>
+  <data name="ArchivePermissionDenied" xml:space="preserve">
+    <value>이 아카이브를 읽을 권한이 없습니다.</value>
+  </data>
+  <data name="ArchivePreviewUnavailable" xml:space="preserve">
+    <value>이 컴퓨터에서는 아카이브 미리보기를 사용할 수 없습니다.</value>
+  </data>
+  <data name="ArchiveReadFailed" xml:space="preserve">
+    <value>Asura에서 이 아카이브를 읽을 수 없습니다. 파일이 손상되었거나 변경되었을 수 있습니다. 다시 시도해 주세요.</value>
+  </data>
+  <data name="ArchiveSummaryUnpacked" xml:space="preserve">
+    <value>{files}, 압축 해제 시 {size}</value>
+  </data>
+  <data name="ArchiveUnreadable" xml:space="preserve">
+    <value>Asura에서 이 파일을 아카이브로 읽을 수 없습니다. 손상되었거나 Asura가 지원하지 않는 형식일 수 있습니다.</value>
+  </data>
+  <data name="AutoPreviewName" xml:space="preserve">
+    <value>크기 임계값 미만 파일 자동 미리보기</value>
+  </data>
+  <data name="AutoPreviewThreshold" xml:space="preserve">
+    <value>{size} 미만 파일 자동 미리보기</value>
+  </data>
+  <data name="BrowserPreviewFailed" xml:space="preserve">
+    <value>브라우저 미리보기를 시작할 수 없습니다.</value>
+  </data>
+  <data name="BucketNameRequired" xml:space="preserve">
+    <value>버킷 이름이 필요합니다.</value>
+  </data>
+  <data name="CannotCreateFolderHere" xml:space="preserve">
+    <value>여기에는 폴더를 만들 수 없습니다. 다른 위치를 선택하세요.</value>
+  </data>
+  <data name="CannotUploadHere" xml:space="preserve">
+    <value>여기에 파일을 업로드할 수 없습니다. 다른 위치를 선택하세요.</value>
+  </data>
+  <data name="CatalogPanelProviderMissing" xml:space="preserve">
+    <value>패널이 더 이상 존재하지 않는 파일 공급자를 사용하고 있습니다. 다른 파일 공급자를 선택하세요.</value>
+  </data>
+  <data name="CatalogSftpNeedsSsh" xml:space="preserve">
+    <value>SFTP 파일 공급자에는 SSH 연결이 필요합니다. SSH 연결을 선택한 후 다시 저장하세요.</value>
+  </data>
+  <data name="ChooseAnotherLocation" xml:space="preserve">
+    <value>다른 위치를 선택하세요.</value>
+  </data>
+  <data name="ChooseDeletableItem" xml:space="preserve">
+    <value>이 공급자가 삭제할 수 있는 항목을 선택하세요.</value>
+  </data>
+  <data name="ChooseProviderFirst" xml:space="preserve">
+    <value>먼저 파일 공급자 프로필을 선택하세요.</value>
+  </data>
+  <data name="ChooseRegularFileForDownload" xml:space="preserve">
+    <value>다운로드를 만들기 전에 일반 파일을 선택하세요.</value>
+  </data>
+  <data name="ChooseRenamableItem" xml:space="preserve">
+    <value>이 공급자가 이름을 변경할 수 있는 항목을 선택하세요.</value>
+  </data>
+  <data name="ChooseSftpConnection" xml:space="preserve">
+    <value>SFTP에서 사용할 SSH 연결을 선택하세요.</value>
+  </data>
+  <data name="ChooseSmbCredential" xml:space="preserve">
+    <value>SMB 암호가 저장된 자격 증명을 선택하세요.</value>
+  </data>
+  <data name="ChooseTransferSource" xml:space="preserve">
+    <value>전송을 만들기 전에 파일 또는 폴더를 선택하세요.</value>
+  </data>
+  <data name="ChooseTrashableItem" xml:space="preserve">
+    <value>휴지통으로 이동할 수 있는 항목을 선택하세요.</value>
+  </data>
+  <data name="ClearFilterAction" xml:space="preserve">
+    <value>이 위치의 항목을 보려면 필터를 지우거나 변경하세요.</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>파일 패널 닫기</value>
+  </data>
+  <data name="CompareFingerprints" xml:space="preserve">
+    <value>신뢰할 수 있는 키를 명시적으로 교체하기 전에 두 지문을 비교하세요.</value>
+  </data>
+  <data name="ConfirmFingerprint" xml:space="preserve">
+    <value>수락하기 전에 별도의 신뢰할 수 있는 채널을 통해 이 지문을 확인하세요.</value>
+  </data>
+  <data name="ConflictKeepBoth" xml:space="preserve">
+    <value>둘 다 유지</value>
+  </data>
+  <data name="ConflictReplace" xml:space="preserve">
+    <value>대체</value>
+  </data>
+  <data name="ConflictSkip" xml:space="preserve">
+    <value>항목 건너뛰기</value>
+  </data>
+  <data name="ConflictStop" xml:space="preserve">
+    <value>전송 중지</value>
+  </data>
+  <data name="ConnectedTo" xml:space="preserve">
+    <value>{connection}에 연결됨</value>
+  </data>
+  <data name="ConnectingToStatus" xml:space="preserve">
+    <value>{connection}에 연결하는 중</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>해당 파일 연결이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="ConnectionTrustChanged" xml:space="preserve">
+    <value>{detail} 연결 신뢰 상태가 변경되었습니다. 테스트를 다시 실행하세요.</value>
+  </data>
+  <data name="ConnectionUnavailable" xml:space="preserve">
+    <value>{connection}을(를) 사용할 수 없음</value>
+  </data>
+  <data name="ConnectionsUnavailable" xml:space="preserve">
+    <value>이 버전의 Asura에서는 파일 연결을 사용할 수 없습니다.</value>
+  </data>
+  <data name="DatabaseOpenFailed" xml:space="preserve">
+    <value>Asura에서 데이터베이스를 열 수 없습니다. 손상되었거나 다른 곳에서 사용 중일 수 있습니다.</value>
+  </data>
+  <data name="DatabasePreviewReadOnly" xml:space="preserve">
+    <value>데이터베이스 파일 미리보기는 읽기 전용입니다.</value>
+  </data>
+  <data name="DatabasePreviewUnavailable" xml:space="preserve">
+    <value>이 버전의 Asura에서는 데이터베이스 미리보기를 사용할 수 없습니다.</value>
+  </data>
+  <data name="DestinationCannotHold" xml:space="preserve">
+    <value>이 대상에는 파일이나 폴더를 넣을 수 없습니다. 다른 대상을 선택하세요.</value>
+  </data>
+  <data name="DestinationCannotHoldItem" xml:space="preserve">
+    <value>해당 대상에는 이러한 종류의 항목을 넣을 수 없습니다. 다른 대상을 선택하세요.</value>
+  </data>
+  <data name="DestinationIsItself" xml:space="preserve">
+    <value>대상이 항목 자신입니다. 다른 대상을 선택하세요.</value>
+  </data>
+  <data name="DownloadAndPreviewName" xml:space="preserve">
+    <value>이 파일을 다운로드하여 미리보기</value>
+  </data>
+  <data name="DownloadAndPreviewTooltip" xml:space="preserve">
+    <value>다운로드 및 미리보기 (Space)</value>
+  </data>
+  <data name="DownloadItemsToFolder" xml:space="preserve">
+    <value>{count, plural, other {항목 #개를 폴더에 다운로드}}</value>
+  </data>
+  <data name="DownloadNamedToFolder" xml:space="preserve">
+    <value>“{name}”을(를) 폴더에 다운로드</value>
+  </data>
+  <data name="DownloadPickerTitle" xml:space="preserve">
+    <value>폴더에 다운로드</value>
+  </data>
+  <data name="DownloadSelectedItems" xml:space="preserve">
+    <value>선택한 항목 다운로드</value>
+  </data>
+  <data name="DragFrom" xml:space="preserve">
+    <value>{source}에서</value>
+  </data>
+  <data name="DropFolderOutsideDestination" xml:space="preserve">
+    <value>놓으려는 폴더가 선택한 대상에 속하지 않습니다.</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>파일 연결 편집</value>
+  </data>
+  <data name="EditableLocationName" xml:space="preserve">
+    <value>편집 가능한 파일 위치</value>
+  </data>
+  <data name="EmptyLocationBody" xml:space="preserve">
+    <value>여기에 저장된 파일이나 폴더가 없습니다.</value>
+  </data>
+  <data name="EmptyLocationCreateAction" xml:space="preserve">
+    <value>여기에 폴더를 만들거나 다른 위치를 선택하세요.</value>
+  </data>
+  <data name="EmptyLocationName" xml:space="preserve">
+    <value>파일 빈 위치</value>
+  </data>
+  <data name="EnterName" xml:space="preserve">
+    <value>이름을 입력하세요.</value>
+  </data>
+  <data name="EntriesCompactListName" xml:space="preserve">
+    <value>파일 및 폴더, 간략한 목록</value>
+  </data>
+  <data name="EntriesGridName" xml:space="preserve">
+    <value>파일 및 폴더, 격자</value>
+  </data>
+  <data name="EntriesListName" xml:space="preserve">
+    <value>파일 및 폴더</value>
+  </data>
+  <data name="EnvironmentCommandFailed" xml:space="preserve">
+    <value>작업 공간 환경에서 파일 작업을 완료할 수 없습니다.</value>
+  </data>
+  <data name="EnvironmentInvalidMetadata" xml:space="preserve">
+    <value>환경에서 잘못된 파일 메타데이터를 반환했습니다.</value>
+  </data>
+  <data name="EnvironmentOutsideLocation" xml:space="preserve">
+    <value>이 위치는 작업 공간 환경에 속하지 않습니다.</value>
+  </data>
+  <data name="EnvironmentPreviewFailed" xml:space="preserve">
+    <value>작업 공간 환경에서 파일을 읽을 수 없습니다.</value>
+  </data>
+  <data name="EnvironmentRootFixed" xml:space="preserve">
+    <value>작업 공간 환경 루트는 변경할 수 없습니다.</value>
+  </data>
+  <data name="FallbackThisProvider" xml:space="preserve">
+    <value>이 공급자</value>
+  </data>
+  <data name="FileAccessControlUnsupported" xml:space="preserve">
+    <value>이 연결은 파일을 읽거나 변경할 수 있는 권한 정보를 제공하지 않습니다.</value>
+  </data>
+  <data name="FileBackendListingExpired" xml:space="preserve">
+    <value>연결이 닫혀 파일 목록이 만료되었습니다. 계속하려면 폴더를 새로 고치세요.</value>
+  </data>
+  <data name="FileBackendListingStale" xml:space="preserve">
+    <value>이전 연결의 파일 목록입니다. 계속하려면 폴더를 새로 고치세요.</value>
+  </data>
+  <data name="FileBackendMutationUnconfirmed" xml:space="preserve">
+    <value>변경 사항을 확인하기 전에 파일 백엔드가 중지되었습니다. 변경 사항이 완료되었을 수 있습니다. 다시 시도하기 전에 새로 고침하여 확인하세요.</value>
+  </data>
+  <data name="FileBackendReadFailed" xml:space="preserve">
+    <value>파일 백엔드에서 읽기 작업을 완료할 수 없습니다.</value>
+  </data>
+  <data name="FileBrowserViewModeDetails" xml:space="preserve">
+    <value>자세히</value>
+  </data>
+  <data name="FileBrowserViewModeGrid" xml:space="preserve">
+    <value>격자</value>
+  </data>
+  <data name="FileBrowserViewModeList" xml:space="preserve">
+    <value>목록</value>
+  </data>
+  <data name="FileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {파일 없음} other {파일 #개}}</value>
+  </data>
+  <data name="FileEntrySortDirectionAscending" xml:space="preserve">
+    <value>오름차순</value>
+  </data>
+  <data name="FileEntrySortDirectionDescending" xml:space="preserve">
+    <value>내림차순</value>
+  </data>
+  <data name="FileEntrySortFieldKind" xml:space="preserve">
+    <value>종류</value>
+  </data>
+  <data name="FileEntrySortFieldModified" xml:space="preserve">
+    <value>수정일</value>
+  </data>
+  <data name="FileEntrySortFieldName" xml:space="preserve">
+    <value>이름</value>
+  </data>
+  <data name="FileEntrySortFieldSize" xml:space="preserve">
+    <value>크기</value>
+  </data>
+  <data name="FileKindAacAudio" xml:space="preserve">
+    <value>AAC 오디오</value>
+  </data>
+  <data name="FileKindAiffAudio" xml:space="preserve">
+    <value>AIFF 오디오</value>
+  </data>
+  <data name="FileKindAviVideo" xml:space="preserve">
+    <value>AVI 비디오</value>
+  </data>
+  <data name="FileKindBinaryData" xml:space="preserve">
+    <value>바이너리 데이터</value>
+  </data>
+  <data name="FileKindBmpImage" xml:space="preserve">
+    <value>BMP 이미지</value>
+  </data>
+  <data name="FileKindByExtension" xml:space="preserve">
+    <value>{extension} 파일</value>
+  </data>
+  <data name="FileKindBzip2Archive" xml:space="preserve">
+    <value>Bzip2 아카이브</value>
+  </data>
+  <data name="FileKindCSharpSource" xml:space="preserve">
+    <value>C# 소스</value>
+  </data>
+  <data name="FileKindCSource" xml:space="preserve">
+    <value>C 소스</value>
+  </data>
+  <data name="FileKindCppSource" xml:space="preserve">
+    <value>C++ 소스</value>
+  </data>
+  <data name="FileKindCssStyleSheet" xml:space="preserve">
+    <value>CSS 스타일시트</value>
+  </data>
+  <data name="FileKindCsvDocument" xml:space="preserve">
+    <value>CSV 문서</value>
+  </data>
+  <data name="FileKindDiskImage" xml:space="preserve">
+    <value>디스크 이미지</value>
+  </data>
+  <data name="FileKindDocument" xml:space="preserve">
+    <value>문서</value>
+  </data>
+  <data name="FileKindDynamicLibrary" xml:space="preserve">
+    <value>동적 라이브러리</value>
+  </data>
+  <data name="FileKindExcelSpreadsheet" xml:space="preserve">
+    <value>Excel 스프레드시트</value>
+  </data>
+  <data name="FileKindExecutable" xml:space="preserve">
+    <value>실행 파일</value>
+  </data>
+  <data name="FileKindFigmaDocument" xml:space="preserve">
+    <value>Figma 문서</value>
+  </data>
+  <data name="FileKindFlacAudio" xml:space="preserve">
+    <value>FLAC 오디오</value>
+  </data>
+  <data name="FileKindGifImage" xml:space="preserve">
+    <value>GIF 이미지</value>
+  </data>
+  <data name="FileKindGimpImage" xml:space="preserve">
+    <value>GIMP 이미지</value>
+  </data>
+  <data name="FileKindGitPack" xml:space="preserve">
+    <value>Git 팩</value>
+  </data>
+  <data name="FileKindGoSource" xml:space="preserve">
+    <value>Go 소스</value>
+  </data>
+  <data name="FileKindGzipArchive" xml:space="preserve">
+    <value>Gzip 아카이브</value>
+  </data>
+  <data name="FileKindGzippedTarArchive" xml:space="preserve">
+    <value>Gzip 압축 tar 아카이브</value>
+  </data>
+  <data name="FileKindHeicImage" xml:space="preserve">
+    <value>HEIC 이미지</value>
+  </data>
+  <data name="FileKindHtmlDocument" xml:space="preserve">
+    <value>HTML 문서</value>
+  </data>
+  <data name="FileKindIcon" xml:space="preserve">
+    <value>아이콘</value>
+  </data>
+  <data name="FileKindIllustratorDocument" xml:space="preserve">
+    <value>Illustrator 문서</value>
+  </data>
+  <data name="FileKindJavaArchive" xml:space="preserve">
+    <value>Java 아카이브</value>
+  </data>
+  <data name="FileKindJavaScript" xml:space="preserve">
+    <value>JavaScript</value>
+  </data>
+  <data name="FileKindJavaSource" xml:space="preserve">
+    <value>Java 소스</value>
+  </data>
+  <data name="FileKindJpegImage" xml:space="preserve">
+    <value>JPEG 이미지</value>
+  </data>
+  <data name="FileKindJsonDocument" xml:space="preserve">
+    <value>JSON 문서</value>
+  </data>
+  <data name="FileKindMSBuildProject" xml:space="preserve">
+    <value>MSBuild 프로젝트</value>
+  </data>
+  <data name="FileKindMarkdownDocument" xml:space="preserve">
+    <value>Markdown 문서</value>
+  </data>
+  <data name="FileKindMatroskaVideo" xml:space="preserve">
+    <value>Matroska 비디오</value>
+  </data>
+  <data name="FileKindMp3Audio" xml:space="preserve">
+    <value>MP3 오디오</value>
+  </data>
+  <data name="FileKindMpeg4Movie" xml:space="preserve">
+    <value>MPEG-4 동영상</value>
+  </data>
+  <data name="FileKindObjectFile" xml:space="preserve">
+    <value>오브젝트 파일</value>
+  </data>
+  <data name="FileKindObjectiveCSource" xml:space="preserve">
+    <value>Objective-C 소스</value>
+  </data>
+  <data name="FileKindOggAudio" xml:space="preserve">
+    <value>Ogg 오디오</value>
+  </data>
+  <data name="FileKindOpenDocumentSpreadsheet" xml:space="preserve">
+    <value>OpenDocument 스프레드시트</value>
+  </data>
+  <data name="FileKindOpenDocumentText" xml:space="preserve">
+    <value>OpenDocument 텍스트</value>
+  </data>
+  <data name="FileKindOpenTypeFont" xml:space="preserve">
+    <value>OpenType 글꼴</value>
+  </data>
+  <data name="FileKindPdfDocument" xml:space="preserve">
+    <value>PDF 문서</value>
+  </data>
+  <data name="FileKindPhotoshopDocument" xml:space="preserve">
+    <value>Photoshop 문서</value>
+  </data>
+  <data name="FileKindPlainTextDocument" xml:space="preserve">
+    <value>일반 텍스트 문서</value>
+  </data>
+  <data name="FileKindPngImage" xml:space="preserve">
+    <value>PNG 이미지</value>
+  </data>
+  <data name="FileKindPowerPointPresentation" xml:space="preserve">
+    <value>PowerPoint 프레젠테이션</value>
+  </data>
+  <data name="FileKindPythonScript" xml:space="preserve">
+    <value>Python 스크립트</value>
+  </data>
+  <data name="FileKindQuickTimeMovie" xml:space="preserve">
+    <value>QuickTime 동영상</value>
+  </data>
+  <data name="FileKindRarArchive" xml:space="preserve">
+    <value>RAR 아카이브</value>
+  </data>
+  <data name="FileKindRichTextDocument" xml:space="preserve">
+    <value>서식 있는 텍스트 문서</value>
+  </data>
+  <data name="FileKindRustSource" xml:space="preserve">
+    <value>Rust 소스</value>
+  </data>
+  <data name="FileKindSQLiteDatabase" xml:space="preserve">
+    <value>SQLite 데이터베이스</value>
+  </data>
+  <data name="FileKindSevenZipArchive" xml:space="preserve">
+    <value>7-Zip 아카이브</value>
+  </data>
+  <data name="FileKindShellScript" xml:space="preserve">
+    <value>셸 스크립트</value>
+  </data>
+  <data name="FileKindSketchDocument" xml:space="preserve">
+    <value>Sketch 문서</value>
+  </data>
+  <data name="FileKindSqlFile" xml:space="preserve">
+    <value>SQL 파일</value>
+  </data>
+  <data name="FileKindStaticLibrary" xml:space="preserve">
+    <value>정적 라이브러리</value>
+  </data>
+  <data name="FileKindSvgImage" xml:space="preserve">
+    <value>SVG 이미지</value>
+  </data>
+  <data name="FileKindSwiftSource" xml:space="preserve">
+    <value>Swift 소스</value>
+  </data>
+  <data name="FileKindTarArchive" xml:space="preserve">
+    <value>Tar 아카이브</value>
+  </data>
+  <data name="FileKindTiffImage" xml:space="preserve">
+    <value>TIFF 이미지</value>
+  </data>
+  <data name="FileKindTomlDocument" xml:space="preserve">
+    <value>TOML 문서</value>
+  </data>
+  <data name="FileKindTrueTypeFont" xml:space="preserve">
+    <value>TrueType 글꼴</value>
+  </data>
+  <data name="FileKindTsvDocument" xml:space="preserve">
+    <value>TSV 문서</value>
+  </data>
+  <data name="FileKindTypeScript" xml:space="preserve">
+    <value>TypeScript</value>
+  </data>
+  <data name="FileKindWavAudio" xml:space="preserve">
+    <value>WAV 오디오</value>
+  </data>
+  <data name="FileKindWebAssemblyModule" xml:space="preserve">
+    <value>WebAssembly 모듈</value>
+  </data>
+  <data name="FileKindWebFont" xml:space="preserve">
+    <value>웹 글꼴</value>
+  </data>
+  <data name="FileKindWebMVideo" xml:space="preserve">
+    <value>WebM 비디오</value>
+  </data>
+  <data name="FileKindWebPImage" xml:space="preserve">
+    <value>WebP 이미지</value>
+  </data>
+  <data name="FileKindWindowsMediaVideo" xml:space="preserve">
+    <value>Windows Media 비디오</value>
+  </data>
+  <data name="FileKindWordDocument" xml:space="preserve">
+    <value>Word 문서</value>
+  </data>
+  <data name="FileKindXmlDocument" xml:space="preserve">
+    <value>XML 문서</value>
+  </data>
+  <data name="FileKindXzArchive" xml:space="preserve">
+    <value>XZ 아카이브</value>
+  </data>
+  <data name="FileKindYamlDocument" xml:space="preserve">
+    <value>YAML 문서</value>
+  </data>
+  <data name="FileKindZipArchive" xml:space="preserve">
+    <value>ZIP 아카이브</value>
+  </data>
+  <data name="FileListContinuationRepeated" xml:space="preserve">
+    <value>파일 공급자가 위치를 탐색하는 동안 연속 토큰을 반복했습니다.</value>
+  </data>
+  <data name="FileMutationUnsupported" xml:space="preserve">
+    <value>이 연결에서는 이 파일 작업을 지원하지 않습니다.</value>
+  </data>
+  <data name="FileNameDialogSubtitle" xml:space="preserve">
+    <value>변경 사항을 적용하기 전에 해당 위치에서 이름을 확인합니다.</value>
+  </data>
+  <data name="FileOperationFailedTitle" xml:space="preserve">
+    <value>파일 작업 실패</value>
+  </data>
+  <data name="FilePreviewBinaryFile" xml:space="preserve">
+    <value>바이너리 파일</value>
+  </data>
+  <data name="FilePreviewHexFirstPart" xml:space="preserve">
+    <value>파일의 처음 {size}</value>
+  </data>
+  <data name="FilePreviewNoPreview" xml:space="preserve">
+    <value>이 형식의 파일은 미리보기를 지원하지 않습니다</value>
+  </data>
+  <data name="FilterFolderName" xml:space="preserve">
+    <value>이 폴더 필터링</value>
+  </data>
+  <data name="FilterWatermark" xml:space="preserve">
+    <value>필터</value>
+  </data>
+  <data name="FolderIntoItself" xml:space="preserve">
+    <value>폴더를 자기 자신 안으로 복사하거나 이동할 수 없습니다. 다른 대상을 선택하세요.</value>
+  </data>
+  <data name="FtpHostRequired" xml:space="preserve">
+    <value>FTP 호스트가 필요합니다.</value>
+  </data>
+  <data name="FtpSessionAdapterFailed" xml:space="preserve">
+    <value>FTP 어댑터가 실패했습니다.</value>
+  </data>
+  <data name="FtpSessionAmbiguousRejection" xml:space="preserve">
+    <value>FTP 서버가 불명확한 이유로 파일 작업을 거부했습니다.</value>
+  </data>
+  <data name="FtpSessionAuthenticationFailed" xml:space="preserve">
+    <value>FTP 인증에 실패했습니다.</value>
+  </data>
+  <data name="FtpSessionAuthenticationRejected" xml:space="preserve">
+    <value>FTP 서버가 인증을 거부했습니다.</value>
+  </data>
+  <data name="FtpSessionCertificateRejected" xml:space="preserve">
+    <value>FTPS 인증서가 거부되었습니다.</value>
+  </data>
+  <data name="FtpSessionCreateFolderFailed" xml:space="preserve">
+    <value>FTP 폴더를 만들 수 없습니다.</value>
+  </data>
+  <data name="FtpSessionCredentialEncoding" xml:space="preserve">
+    <value>FTP 자격 증명이 구성된 제어 채널 인코딩과 호환되지 않습니다.</value>
+  </data>
+  <data name="FtpSessionCredentialUnresolved" xml:space="preserve">
+    <value>FTP 자격 증명을 확인할 수 없습니다.</value>
+  </data>
+  <data name="FtpSessionHandshakeFailed" xml:space="preserve">
+    <value>FTPS 핸드셰이크에 실패했습니다.</value>
+  </data>
+  <data name="FtpSessionNetworkFailed" xml:space="preserve">
+    <value>FTP 네트워크 연결에 실패했습니다.</value>
+  </data>
+  <data name="FtpSessionNoTls" xml:space="preserve">
+    <value>FTP 서버가 필요한 TLS 전송을 설정하지 않았습니다.</value>
+  </data>
+  <data name="FtpSessionPathNotFound" xml:space="preserve">
+    <value>FTP 경로를 찾을 수 없습니다.</value>
+  </data>
+  <data name="FtpSessionRangeOffset" xml:space="preserve">
+    <value>FTP 서버가 요청된 범위 오프셋을 효율적으로 처리할 수 없습니다.</value>
+  </data>
+  <data name="FtpSessionRejected" xml:space="preserve">
+    <value>FTP 서버가 작업을 거부했습니다.</value>
+  </data>
+  <data name="FtpSessionRemoveFolderRefused" xml:space="preserve">
+    <value>FTP 서버가 빈 폴더 삭제를 거부했습니다.</value>
+  </data>
+  <data name="FtpSessionScanLimit" xml:space="preserve">
+    <value>FTP 폴더가 메타데이터 스캔 제한을 초과했습니다.</value>
+  </data>
+  <data name="FtpSessionStreamFailed" xml:space="preserve">
+    <value>FTP 스트림에 실패했습니다.</value>
+  </data>
+  <data name="FtpSessionTemporaryRejection" xml:space="preserve">
+    <value>FTP 서버가 작업을 일시적으로 거부했습니다.</value>
+  </data>
+  <data name="FtpSessionTimedOut" xml:space="preserve">
+    <value>FTP 작업 시간이 초과되었습니다.</value>
+  </data>
+  <data name="FtpSessionTlsModeUnsupported" xml:space="preserve">
+    <value>FTP 서버가 필요한 TLS 모드를 지원하지 않습니다.</value>
+  </data>
+  <data name="FtpSessionUnsupported" xml:space="preserve">
+    <value>FTP 서버가 이 작업을 지원하지 않습니다.</value>
+  </data>
+  <data name="HexBytesListName" xml:space="preserve">
+    <value>파일 바이트</value>
+  </data>
+  <data name="HostActionUnsupported" xml:space="preserve">
+    <value>이 위치에서는 해당 작업을 지원하지 않습니다.</value>
+  </data>
+  <data name="HostCanceled" xml:space="preserve">
+    <value>파일 작업이 취소되었습니다.</value>
+  </data>
+  <data name="HostConnectionClosed" xml:space="preserve">
+    <value>이 파일에 대한 연결이 닫혔습니다.</value>
+  </data>
+  <data name="HostFailed" xml:space="preserve">
+    <value>Asura에서 파일 작업을 완료할 수 없습니다.</value>
+  </data>
+  <data name="HostFilesChanged" xml:space="preserve">
+    <value>Asura에서 작업하는 동안 파일이 변경되었습니다.</value>
+  </data>
+  <data name="HostInvalidLocation" xml:space="preserve">
+    <value>Asura에서 이 연결의 해당 위치를 열 수 없습니다.</value>
+  </data>
+  <data name="HostKeyChangedTitle" xml:space="preserve">
+    <value>SSH 호스트 키 변경됨</value>
+  </data>
+  <data name="HostKeyCheckFailed" xml:space="preserve">
+    <value>{detail} Asura에서 서버의 호스트 키를 확인할 수 없습니다. {reason}</value>
+  </data>
+  <data name="HostKeyReviewCanceled" xml:space="preserve">
+    <value>검토가 취소되어 호스트 키를 신뢰하지 않았습니다.</value>
+  </data>
+  <data name="HostKeyReviewTitle" xml:space="preserve">
+    <value>SSH 호스트 키 검토</value>
+  </data>
+  <data name="HostKeyTrustRefused" xml:space="preserve">
+    <value>공급자 설정이 완료될 때까지 Asura에서 호스트 키를 신뢰할 수 없습니다. 각 값을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="HostKeyTrusted" xml:space="preserve">
+    <value>호스트 키 신뢰됨</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>서버의 호스트 키를 신뢰합니다. 파일 위치를 다시 테스트하는 중…</value>
+  </data>
+  <data name="HostKeyUnknownTitle" xml:space="preserve">
+    <value>알 수 없는 SSH 호스트 키</value>
+  </data>
+  <data name="HostNotAllowed" xml:space="preserve">
+    <value>현재 Asura에서 이 파일을 변경할 권한이 없습니다.</value>
+  </data>
+  <data name="HostTimedOut" xml:space="preserve">
+    <value>파일 작업이 제한 시간 내에 완료되지 않았습니다.</value>
+  </data>
+  <data name="ImageOpenFailed" xml:space="preserve">
+    <value>Asura에서 이미지를 열 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>이 위치에서는 이미지 미리보기를 사용할 수 없습니다.</value>
+  </data>
+  <data name="ImageUnreadable" xml:space="preserve">
+    <value>Asura에서 이 이미지를 표시할 수 없습니다. 손상되었거나 Asura가 지원하지 않는 형식일 수 있습니다.</value>
+  </data>
+  <data name="IssueAlreadyExists" xml:space="preserve">
+    <value>대상이 이미 존재함</value>
+  </data>
+  <data name="IssueAlreadyExistsAction" xml:space="preserve">
+    <value>건너뛰기, 대체 또는 둘 다 유지를 선택한 후 다시 시도하세요.</value>
+  </data>
+  <data name="IssueAuthenticationFailed" xml:space="preserve">
+    <value>인증 실패</value>
+  </data>
+  <data name="IssueAuthenticationFailedAction" xml:space="preserve">
+    <value>이 연결의 로그인 방식을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="IssueCanceledAction" xml:space="preserve">
+    <value>준비되면 다시 시도하세요.</value>
+  </data>
+  <data name="IssueChanged" xml:space="preserve">
+    <value>항목이 변경됨</value>
+  </data>
+  <data name="IssueChangedAction" xml:space="preserve">
+    <value>새로 고친 후 다시 시도하세요.</value>
+  </data>
+  <data name="IssueConfiguration" xml:space="preserve">
+    <value>파일 위치를 사용할 수 없음</value>
+  </data>
+  <data name="IssueConfigurationAction" xml:space="preserve">
+    <value>파일 위치를 선택하거나 설정에서 구성하세요.</value>
+  </data>
+  <data name="IssueConflict" xml:space="preserve">
+    <value>파일 충돌</value>
+  </data>
+  <data name="IssueConflictAction" xml:space="preserve">
+    <value>새로 고친 후 대체, 이름 변경 또는 건너뛰기 중 하나를 선택하세요.</value>
+  </data>
+  <data name="IssueFolderNotEmpty" xml:space="preserve">
+    <value>폴더가 비어 있지 않음</value>
+  </data>
+  <data name="IssueFolderNotEmptyAction" xml:space="preserve">
+    <value>먼저 폴더 안의 항목을 삭제하거나, 내용물까지 함께 삭제하는 재귀 삭제를 선택하세요.</value>
+  </data>
+  <data name="IssueInUse" xml:space="preserve">
+    <value>파일이 사용 중임</value>
+  </data>
+  <data name="IssueInUseAction" xml:space="preserve">
+    <value>항목을 사용 중인 앱을 종료하거나 프로세스를 중지한 후 다시 시도하세요.</value>
+  </data>
+  <data name="IssueInvalidLocation" xml:space="preserve">
+    <value>위치를 사용할 수 없음</value>
+  </data>
+  <data name="IssueInvalidLocationAction" xml:space="preserve">
+    <value>경로를 확인하거나 상위 폴더로 이동하여 해당 항목을 선택하세요.</value>
+  </data>
+  <data name="IssueInvalidName" xml:space="preserve">
+    <value>허용되지 않는 이름</value>
+  </data>
+  <data name="IssueInvalidNameAction" xml:space="preserve">
+    <value>슬래시나 이 위치에서 허용하지 않는 문자가 없는 더 짧은 이름을 선택하세요.</value>
+  </data>
+  <data name="IssueNotFound" xml:space="preserve">
+    <value>항목을 찾을 수 없음</value>
+  </data>
+  <data name="IssueNotFoundAction" xml:space="preserve">
+    <value>항목이 이동되었거나 삭제되었을 수 있습니다. 새로 고쳐 현재 폴더 내용을 확인하세요.</value>
+  </data>
+  <data name="IssueOffline" xml:space="preserve">
+    <value>연결 오프라인</value>
+  </data>
+  <data name="IssueOfflineAction" xml:space="preserve">
+    <value>연결 상태를 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="IssueOutsideRoot" xml:space="preserve">
+    <value>이 연결의 범위 밖</value>
+  </data>
+  <data name="IssueOutsideRootAction" xml:space="preserve">
+    <value>연결의 루트 폴더 안의 위치를 선택하거나 연결의 루트를 편집하세요.</value>
+  </data>
+  <data name="IssuePartial" xml:space="preserve">
+    <value>완료되지 않음</value>
+  </data>
+  <data name="IssuePartialAction" xml:space="preserve">
+    <value>다시 시도한 후 계속하기 전에 대상을 확인하세요.</value>
+  </data>
+  <data name="IssuePermissionDenied" xml:space="preserve">
+    <value>권한이 거부됨</value>
+  </data>
+  <data name="IssuePermissionDeniedAction" xml:space="preserve">
+    <value>항목의 권한을 확인하거나 다른 위치를 선택하세요.</value>
+  </data>
+  <data name="IssueQuotaExceeded" xml:space="preserve">
+    <value>저장 공간 한도 도달</value>
+  </data>
+  <data name="IssueQuotaExceededAction" xml:space="preserve">
+    <value>공간을 확보하거나 다른 대상을 선택하세요.</value>
+  </data>
+  <data name="IssueTooLarge" xml:space="preserve">
+    <value>크기가 너무 큼</value>
+  </data>
+  <data name="IssueTooLargeAction" xml:space="preserve">
+    <value>항목 수를 줄이거나 더 작은 항목을 선택한 후 다시 시도하세요.</value>
+  </data>
+  <data name="IssueTrustRequired" xml:space="preserve">
+    <value>신뢰 필요</value>
+  </data>
+  <data name="IssueTrustRequiredAction" xml:space="preserve">
+    <value>연결의 인증서 또는 호스트 키를 검토한 후 다시 시도하세요.</value>
+  </data>
+  <data name="IssueUnexpectedAction" xml:space="preserve">
+    <value>설정에서 연결을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="IssueUnexpectedRetryAction" xml:space="preserve">
+    <value>다시 시도하세요. 계속 실패하면 설정에서 연결을 확인하세요.</value>
+  </data>
+  <data name="IssueUnknownProfile" xml:space="preserve">
+    <value>파일 위치를 찾을 수 없음</value>
+  </data>
+  <data name="IssueUnknownProfileAction" xml:space="preserve">
+    <value>다른 파일 위치를 선택하거나 설정에서 구성하세요.</value>
+  </data>
+  <data name="IssueUnsupported" xml:space="preserve">
+    <value>여기에서 지원되지 않음</value>
+  </data>
+  <data name="IssueUnsupportedAction" xml:space="preserve">
+    <value>다른 작업이나 위치를 시도하세요.</value>
+  </data>
+  <data name="IssueValidation" xml:space="preserve">
+    <value>파일 세부 정보 확인</value>
+  </data>
+  <data name="IssueValidationAction" xml:space="preserve">
+    <value>강조 표시된 값을 수정한 후 다시 시도하세요.</value>
+  </data>
+  <data name="ItemAlreadyInDestination" xml:space="preserve">
+    <value>항목이 이미 이 대상에 있습니다.</value>
+  </data>
+  <data name="ItemCountAtLeast" xml:space="preserve">
+    <value>{count, plural, other {항목 #+개}}</value>
+  </data>
+  <data name="ItemCountName" xml:space="preserve">
+    <value>파일 항목 수</value>
+  </data>
+  <data name="ItemsLoaded" xml:space="preserve">
+    <value>{count, plural, other {항목 #개 로드됨…}}</value>
+  </data>
+  <data name="ItemsLoadedSoFar" xml:space="preserve">
+    <value>{count, plural, other {항목 #개 로드됨}}</value>
+  </data>
+  <data name="KindAlias" xml:space="preserve">
+    <value>가상본</value>
+  </data>
+  <data name="LayoutLabel" xml:space="preserve">
+    <value>레이아웃</value>
+  </data>
+  <data name="ListingFailed" xml:space="preserve">
+    <value>이 위치의 목록을 불러오는 중 파일 공급자에 예기치 않은 오류가 발생했습니다.</value>
+  </data>
+  <data name="LoadingFilesBody" xml:space="preserve">
+    <value>선택한 공급자에서 이 위치를 읽고 있습니다.</value>
+  </data>
+  <data name="LoadingFilesHeading" xml:space="preserve">
+    <value>파일 로드 중</value>
+  </data>
+  <data name="LoadingFolder" xml:space="preserve">
+    <value>폴더 로드 중…</value>
+  </data>
+  <data name="LoadingFolderName" xml:space="preserve">
+    <value>파일 폴더 로드 중</value>
+  </data>
+  <data name="LoadingName" xml:space="preserve">
+    <value>파일 로드 중</value>
+  </data>
+  <data name="LocalProviderAccessDenied" xml:space="preserve">
+    <value>이 항목에 대해 해당 작업을 수행할 권한이 없습니다.</value>
+  </data>
+  <data name="LocalProviderAtomicFolderReplace" xml:space="preserve">
+    <value>원자적 폴더 교체가 지원되지 않습니다.</value>
+  </data>
+  <data name="LocalProviderBufferTooLarge" xml:space="preserve">
+    <value>요청된 버퍼가 공급자 제한을 초과합니다.</value>
+  </data>
+  <data name="LocalProviderCanceled" xml:space="preserve">
+    <value>파일 작업이 취소되었습니다.</value>
+  </data>
+  <data name="LocalProviderChangePermissionsFailed" xml:space="preserve">
+    <value>권한을 변경할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderContinuationInvalid" xml:space="preserve">
+    <value>목록 연속 토큰이 잘못되었습니다.</value>
+  </data>
+  <data name="LocalProviderCreateFolderFailed" xml:space="preserve">
+    <value>폴더를 만들 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderDeleteFailed" xml:space="preserve">
+    <value>항목을 삭제할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderDestinationExists" xml:space="preserve">
+    <value>대상이 이미 존재합니다.</value>
+  </data>
+  <data name="LocalProviderDestinationMissing" xml:space="preserve">
+    <value>대상이 존재하지 않습니다.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionMissing" xml:space="preserve">
+    <value>대상이 존재하지 않으므로 대상 버전이 일치할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionStale" xml:space="preserve">
+    <value>대상 버전이 최신 상태가 아닙니다.</value>
+  </data>
+  <data name="LocalProviderDiskFull" xml:space="preserve">
+    <value>사용 가능한 공간이 부족합니다.</value>
+  </data>
+  <data name="LocalProviderFolderGone" xml:space="preserve">
+    <value>폴더가 더 이상 존재하지 않습니다. 이동되었거나 삭제되었을 수 있습니다.</value>
+  </data>
+  <data name="LocalProviderFolderNotEmpty" xml:space="preserve">
+    <value>폴더가 비어 있지 않습니다.</value>
+  </data>
+  <data name="LocalProviderFolderOverLink" xml:space="preserve">
+    <value>폴더로 링크나 재분석 지점을 대체할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderFolderReplaceFile" xml:space="preserve">
+    <value>폴더를 파일로 대체할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderIoFailed" xml:space="preserve">
+    <value>Asura에서 항목 작업을 완료할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderItemGone" xml:space="preserve">
+    <value>항목이 더 이상 존재하지 않습니다. 이동되었거나 삭제되었을 수 있습니다.</value>
+  </data>
+  <data name="LocalProviderLinksNotFollowed" xml:space="preserve">
+    <value>이 공급자는 심볼릭 링크나 재분석 지점을 따라가는 것을 허용하지 않습니다.</value>
+  </data>
+  <data name="LocalProviderListFoldersOnly" xml:space="preserve">
+    <value>폴더만 나열할 수 있습니다.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>항목이 대상에 복사되었지만 원본 삭제가 취소되었습니다. 더 이상 필요하지 않다면 원본을 직접 삭제하세요.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteDenied" xml:space="preserve">
+    <value>항목이 대상에 복사되었지만 원본을 삭제할 권한이 없습니다.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteFailed" xml:space="preserve">
+    <value>항목이 대상에 복사되었지만 Asura에서 원본을 삭제할 수 없습니다. 다른 앱에서 열려 있지 않은지 확인한 후 삭제하세요.</value>
+  </data>
+  <data name="LocalProviderNameExists" xml:space="preserve">
+    <value>해당 이름의 항목이 이미 존재합니다.</value>
+  </data>
+  <data name="LocalProviderNonFolderExists" xml:space="preserve">
+    <value>폴더가 아닌 항목이 대상에 이미 존재합니다.</value>
+  </data>
+  <data name="LocalProviderOpenParentFailed" xml:space="preserve">
+    <value>상위 폴더를 열 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderOpenRootFailed" xml:space="preserve">
+    <value>위치의 루트 폴더를 열 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderOtherProfile" xml:space="preserve">
+    <value>이 위치는 다른 파일 공급자 프로필 또는 권한에 속합니다.</value>
+  </data>
+  <data name="LocalProviderOutsideRoot" xml:space="preserve">
+    <value>확인된 위치가 구성된 공급자 루트 밖에 있습니다.</value>
+  </data>
+  <data name="LocalProviderPageTooLarge" xml:space="preserve">
+    <value>요청된 페이지 크기가 공급자 제한을 초과합니다.</value>
+  </data>
+  <data name="LocalProviderParentNotFolder" xml:space="preserve">
+    <value>대상의 상위 항목이 폴더가 아닙니다.</value>
+  </data>
+  <data name="LocalProviderPathRequired" xml:space="preserve">
+    <value>로컬 파일 공급자에는 계층적 경로 위치가 필요합니다.</value>
+  </data>
+  <data name="LocalProviderPathTooLong" xml:space="preserve">
+    <value>경로가 너무 깁니다. 더 짧은 이름이나 최상위에 가까운 폴더를 사용하세요.</value>
+  </data>
+  <data name="LocalProviderPermissionBitsOnly" xml:space="preserve">
+    <value>로컬 파일 시스템은 권한 부여 목록이 아니라 권한 비트로 표현됩니다.</value>
+  </data>
+  <data name="LocalProviderPermissionsDenied" xml:space="preserve">
+    <value>이 계정에서는 이 항목의 권한을 변경할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderPermissionsFailed" xml:space="preserve">
+    <value>파일 시스템에서 이 항목의 권한을 읽거나 변경하는 것을 거부했습니다.</value>
+  </data>
+  <data name="LocalProviderPermissionsItemGone" xml:space="preserve">
+    <value>이 항목이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="LocalProviderPermissionsUnsupported" xml:space="preserve">
+    <value>이 파일 시스템은 권한을 유지하지 않습니다.</value>
+  </data>
+  <data name="LocalProviderReadFolder" xml:space="preserve">
+    <value>폴더를 파일로 읽을 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderReadOffset" xml:space="preserve">
+    <value>요청된 읽기 오프셋이 파일 끝을 벗어났습니다.</value>
+  </data>
+  <data name="LocalProviderReadSpecial" xml:space="preserve">
+    <value>이 공급자는 링크나 특수 파일을 열 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderReadTooLarge" xml:space="preserve">
+    <value>요청된 읽기 작업이 공급자의 읽기 또는 버퍼 제한을 초과합니다.</value>
+  </data>
+  <data name="LocalProviderRenameIntoDescendant" xml:space="preserve">
+    <value>폴더의 이름을 해당 하위 폴더로 변경할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderRenameOverLink" xml:space="preserve">
+    <value>이름 변경으로 링크나 재분석 지점을 대체할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderRenameSame" xml:space="preserve">
+    <value>이름을 변경할 원본과 대상의 위치가 같습니다.</value>
+  </data>
+  <data name="LocalProviderRootCreate" xml:space="preserve">
+    <value>공급자 루트는 만들거나 대체할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderRootDelete" xml:space="preserve">
+    <value>구성된 공급자 루트는 삭제할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderRootRename" xml:space="preserve">
+    <value>공급자 루트는 이름을 변경하거나 대체할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderRootReplaceFile" xml:space="preserve">
+    <value>공급자 루트를 파일로 대체할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderRootUnchangeable" xml:space="preserve">
+    <value>이 위치의 루트 폴더는 변경할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderSharingViolation" xml:space="preserve">
+    <value>다른 앱에서 이 항목을 사용 중입니다.</value>
+  </data>
+  <data name="LocalProviderSourceChanged" xml:space="preserve">
+    <value>읽는 동안 원본이 변경되었습니다.</value>
+  </data>
+  <data name="LocalProviderSourceEnded" xml:space="preserve">
+    <value>선언된 콘텐츠 길이보다 먼저 원본이 끝났습니다.</value>
+  </data>
+  <data name="LocalProviderTransferFolderWithLink" xml:space="preserve">
+    <value>링크나 재분석 지점이 포함된 폴더는 전송할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderTransferIntoDescendant" xml:space="preserve">
+    <value>폴더를 해당 하위 폴더로 전송할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderTransferOverFolder" xml:space="preserve">
+    <value>파일 전송으로 폴더를 대체할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderTransferOverLink" xml:space="preserve">
+    <value>전송으로 링크나 재분석 지점을 대체할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderTransferRoot" xml:space="preserve">
+    <value>전송으로 구성된 공급자 루트를 이동하거나 대체할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderTransferSame" xml:space="preserve">
+    <value>전송 원본과 대상의 위치가 같습니다.</value>
+  </data>
+  <data name="LocalProviderTransferSizeChanged" xml:space="preserve">
+    <value>전송하는 동안 원본의 크기가 변경되었습니다.</value>
+  </data>
+  <data name="LocalProviderTransferSourceChanged" xml:space="preserve">
+    <value>대상을 커밋하기 전에 전송 원본이 변경되었습니다.</value>
+  </data>
+  <data name="LocalProviderTransferSpecial" xml:space="preserve">
+    <value>링크, 재분석 지점 및 특수 파일은 전송할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderVersionStale" xml:space="preserve">
+    <value>요청된 위치 버전이 최신 상태가 아닙니다.</value>
+  </data>
+  <data name="LocalProviderVersionedDestination" xml:space="preserve">
+    <value>버전이 지정된 대상에는 동일한 버전 일치 사전 조건이 필요합니다.</value>
+  </data>
+  <data name="LocalProviderWindowsInvalidName" xml:space="preserve">
+    <value>위치에 Windows에서 유효하지 않은 이름이 포함되어 있습니다.</value>
+  </data>
+  <data name="LocalProviderWriteOverLink" xml:space="preserve">
+    <value>쓰기 작업으로는 링크나 재분석 지점을 대체할 수 없습니다.</value>
+  </data>
+  <data name="LocalProviderWriteOverSpecial" xml:space="preserve">
+    <value>대상이 이 공급자가 대체할 수 없는 특수 파일입니다.</value>
+  </data>
+  <data name="LocalRootRequired" xml:space="preserve">
+    <value>로컬 루트가 필요합니다.</value>
+  </data>
+  <data name="LocationConnected" xml:space="preserve">
+    <value>파일 위치 연결됨</value>
+  </data>
+  <data name="LocationEmpty" xml:space="preserve">
+    <value>이 위치는 비어 있습니다</value>
+  </data>
+  <data name="LocationNotTypeable" xml:space="preserve">
+    <value>이 공급자의 위치는 직접 입력할 수 없습니다. 대신 목록에서 폴더를 선택하세요.</value>
+  </data>
+  <data name="LocationRefused" xml:space="preserve">
+    <value>Asura에서 해당 위치를 열 수 없습니다. 폴더 이름에 “.” 또는 “..”을 사용하거나 null 문자를 포함할 수 없습니다. 위치를 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="LocationUnavailableBody" xml:space="preserve">
+    <value>이 위치를 다시 읽으려면 다시 시도를 사용하세요.</value>
+  </data>
+  <data name="LocationUnavailableHeading" xml:space="preserve">
+    <value>위치를 사용할 수 없음</value>
+  </data>
+  <data name="LocationUnavailableStatus" xml:space="preserve">
+    <value>위치를 사용할 수 없음</value>
+  </data>
+  <data name="MarkdownCopyAll" xml:space="preserve">
+    <value>Markdown 전체 복사</value>
+  </data>
+  <data name="MarkdownDocumentName" xml:space="preserve">
+    <value>Markdown 문서, 모든 블록을 읽으려면 스크롤하세요</value>
+  </data>
+  <data name="MarkdownLargeBlock" xml:space="preserve">
+    <value>큰 블록이 스크롤 가능한 소스로 표시됩니다. 모든 텍스트가 유지됩니다.</value>
+  </data>
+  <data name="MarkdownNextColumns" xml:space="preserve">
+    <value>다음 열</value>
+  </data>
+  <data name="MarkdownNextRows" xml:space="preserve">
+    <value>다음 행</value>
+  </data>
+  <data name="MarkdownPlainTextName" xml:space="preserve">
+    <value>일반 텍스트로 표시된 메시지</value>
+  </data>
+  <data name="MarkdownPreviousColumns" xml:space="preserve">
+    <value>이전 열</value>
+  </data>
+  <data name="MarkdownPreviousRows" xml:space="preserve">
+    <value>이전 행</value>
+  </data>
+  <data name="MarkdownRendering" xml:space="preserve">
+    <value>메시지 렌더링 중…</value>
+  </data>
+  <data name="MarkdownRenderingName" xml:space="preserve">
+    <value>Markdown 메시지 렌더링 중</value>
+  </data>
+  <data name="MarkdownTableHelp" xml:space="preserve">
+    <value>모든 표 열을 읽으려면 가로로 스크롤하세요.</value>
+  </data>
+  <data name="MarkdownTableName" xml:space="preserve">
+    <value>스크롤 가능한 Markdown 표</value>
+  </data>
+  <data name="MarkdownTableRange" xml:space="preserve">
+    <value>표 {rowCount, number}행 중 {firstRow, number}–{lastRow, number}행, {columnCount, number}열 중 {firstColumn, number}–{lastColumn, number}열.</value>
+  </data>
+  <data name="MermaidDiagramName" xml:space="preserve">
+    <value>렌더링된 Mermaid 다이어그램</value>
+  </data>
+  <data name="MetadataFailed" xml:space="preserve">
+    <value>항목 메타데이터를 읽는 중 공급자에 예기치 않은 오류가 발생했습니다.</value>
+  </data>
+  <data name="MissingCredential" xml:space="preserve">
+    <value>누락된 자격 증명</value>
+  </data>
+  <data name="MissingReference" xml:space="preserve">
+    <value>누락됨 · {reference}</value>
+  </data>
+  <data name="MoreActionsTooltip" xml:space="preserve">
+    <value>더 많은 파일 작업</value>
+  </data>
+  <data name="MoveToTrashDenied" xml:space="preserve">
+    <value>변경할 권한이 없어 “{name}”을(를) 휴지통으로 이동할 수 없습니다.</value>
+  </data>
+  <data name="MoveToTrashFailed" xml:space="preserve">
+    <value>“{name}”을(를) 휴지통으로 이동할 수 없습니다. 다른 앱에서 열려 있지 않은지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="MoveToTrashFailedAction" xml:space="preserve">
+    <value>이 폴더를 변경할 수 있는지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="MoveToTrashFailedTitle" xml:space="preserve">
+    <value>휴지통으로 이동할 수 없음</value>
+  </data>
+  <data name="MustBindStartupLocation" xml:space="preserve">
+    <value>이 파일 패널은 다른 곳으로 이동하기 전에 저장된 정확한 시작 위치에 바인딩해야 합니다.</value>
+  </data>
+  <data name="NameRefused" xml:space="preserve">
+    <value>해당 이름은 사용할 수 없습니다. 이름에 “.” 또는 “..”을 사용하거나 “/” 또는 null 문자를 포함할 수 없습니다. 다른 이름을 선택하세요.</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>새 파일 연결</value>
+  </data>
+  <data name="NewFolderButton" xml:space="preserve">
+    <value>만들기</value>
+  </data>
+  <data name="NewFolderTitle" xml:space="preserve">
+    <value>새 폴더</value>
+  </data>
+  <data name="NextArchivePageName" xml:space="preserve">
+    <value>다음 아카이브 페이지</value>
+  </data>
+  <data name="NextPage" xml:space="preserve">
+    <value>다음 페이지</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>다음 페이지</value>
+  </data>
+  <data name="NextPdfPageName" xml:space="preserve">
+    <value>다음 PDF 페이지</value>
+  </data>
+  <data name="NoHostedSession" xml:space="preserve">
+    <value>이 패널에서 사용할 수 있는 호스팅된 파일 공급자 세션이 없습니다.</value>
+  </data>
+  <data name="NoItems" xml:space="preserve">
+    <value>항목 없음</value>
+  </data>
+  <data name="NoLocalProviderForDownload" xml:space="preserve">
+    <value>이 세션에는 다운로드할 로컬 공급자가 없습니다.</value>
+  </data>
+  <data name="NoLongerInTrash" xml:space="preserve">
+    <value>“{name}”이(가) 더 이상 휴지통에 없습니다.</value>
+  </data>
+  <data name="NoMatchesForFilter" xml:space="preserve">
+    <value>“{filter}”와(과) 일치하는 파일이나 폴더가 없습니다.</value>
+  </data>
+  <data name="NoMatchingItems" xml:space="preserve">
+    <value>일치하는 항목 없음</value>
+  </data>
+  <data name="NoProvidersConfigured" xml:space="preserve">
+    <value>구성된 파일 공급자 없음</value>
+  </data>
+  <data name="NoSearchResultsName" xml:space="preserve">
+    <value>파일 검색 결과 없음</value>
+  </data>
+  <data name="NoStoredCredential" xml:space="preserve">
+    <value>저장된 자격 증명 없음</value>
+  </data>
+  <data name="OnlyRegularItemsTransfer" xml:space="preserve">
+    <value>일반 파일과 폴더만 전송할 수 있습니다.</value>
+  </data>
+  <data name="OpenExternallyFailed" xml:space="preserve">
+    <value>기본 앱으로 파일을 열 수 없습니다.</value>
+  </data>
+  <data name="OpenMoreActionsName" xml:space="preserve">
+    <value>더 많은 파일 작업 열기</value>
+  </data>
+  <data name="OpenSortAndViewOptionsName" xml:space="preserve">
+    <value>파일 정렬 및 보기 옵션 열기</value>
+  </data>
+  <data name="OpenSshConnectionToReview" xml:space="preserve">
+    <value>{detail} 참조된 SSH 연결을 열어 호스트 키를 검토하세요.</value>
+  </data>
+  <data name="OpeningSavedConnection" xml:space="preserve">
+    <value>저장된 연결 여는 중…</value>
+  </data>
+  <data name="PanelAccessRequiredName" xml:space="preserve">
+    <value>파일 패널 액세스 필요</value>
+  </data>
+  <data name="PanelClientContainerRoot" xml:space="preserve">
+    <value>컨테이너 루트</value>
+  </data>
+  <data name="PanelClientFileTooLargeToOpen" xml:space="preserve">
+    <value>이 파일의 크기는 {size}바이트이며, 여기에서 열 수 있는 크기는 최대 {limit}바이트로 제한됩니다.</value>
+  </data>
+  <data name="PanelClientItem" xml:space="preserve">
+    <value>항목</value>
+  </data>
+  <data name="PanelClientLocationGone" xml:space="preserve">
+    <value>해당 파일 위치가 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="PanelClientLocationUnavailable" xml:space="preserve">
+    <value>Asura에서 이 연결의 해당 위치를 열 수 없습니다.</value>
+  </data>
+  <data name="PanelClientLostPlace" xml:space="preserve">
+    <value>Asura가 폴더 항목 목록에서 현재 위치를 잃었습니다.</value>
+  </data>
+  <data name="PanelClientOpenLimit" xml:space="preserve">
+    <value>여기에서 이 파일을 여는 것은 최대 {limit}바이트로 제한됩니다.</value>
+  </data>
+  <data name="PanelClientPageTooLarge" xml:space="preserve">
+    <value>요청된 페이지 크기가 이 공급자의 제한을 초과합니다.</value>
+  </data>
+  <data name="PanelClientPreviewCacheFailed" xml:space="preserve">
+    <value>파일을 미리보기 캐시에 보관할 수 없습니다.</value>
+  </data>
+  <data name="PanelClientPreviewTooLarge" xml:space="preserve">
+    <value>미리보기 크기가 이 위치에서 허용하는 크기보다 큽니다.</value>
+  </data>
+  <data name="PanelClientPreviewUnconfirmed" xml:space="preserve">
+    <value>해당 위치에서 Asura가 확인할 수 없는 미리보기를 반환했습니다.</value>
+  </data>
+  <data name="PanelClientRenameSameLocation" xml:space="preserve">
+    <value>항목 이름은 현재 위치 내에서만 변경할 수 있습니다.</value>
+  </data>
+  <data name="PanelClientVersionUnknown" xml:space="preserve">
+    <value>Asura에서 변경할 항목의 버전을 확인할 수 없습니다.</value>
+  </data>
+  <data name="PanelContentsName" xml:space="preserve">
+    <value>파일 패널 콘텐츠</value>
+  </data>
+  <data name="PanelEmptyLocationName" xml:space="preserve">
+    <value>파일 패널 빈 위치</value>
+  </data>
+  <data name="PanelLoadingName" xml:space="preserve">
+    <value>파일 패널 로드 중</value>
+  </data>
+  <data name="PanelNoSearchResultsName" xml:space="preserve">
+    <value>파일 패널 검색 결과 없음</value>
+  </data>
+  <data name="PanelRecoverableErrorName" xml:space="preserve">
+    <value>파일 패널 복구 가능한 오류</value>
+  </data>
+  <data name="PanelSessionClosed" xml:space="preserve">
+    <value>파일 패널 세션이 닫혔습니다.</value>
+  </data>
+  <data name="PanelSessionTransferNotOwned" xml:space="preserve">
+    <value>이 전송은 현재 파일 패널 세션에 속하지 않습니다.</value>
+  </data>
+  <data name="PanelUnavailableName" xml:space="preserve">
+    <value>파일 패널을 사용할 수 없음</value>
+  </data>
+  <data name="PanelUnsupportedName" xml:space="preserve">
+    <value>파일 패널 위치가 지원되지 않음</value>
+  </data>
+  <data name="ParentFolder" xml:space="preserve">
+    <value>상위 폴더</value>
+  </data>
+  <data name="PartiesOn" xml:space="preserve">
+    <value>{connection}의 {parties}</value>
+  </data>
+  <data name="PartyAuthenticatedUsers" xml:space="preserve">
+    <value>인증된 사용자</value>
+  </data>
+  <data name="PartyEveryone" xml:space="preserve">
+    <value>모든 사용자</value>
+  </data>
+  <data name="PartyGroup" xml:space="preserve">
+    <value>그룹</value>
+  </data>
+  <data name="PartyLogDelivery" xml:space="preserve">
+    <value>로그 전송</value>
+  </data>
+  <data name="PartyOwner" xml:space="preserve">
+    <value>소유자</value>
+  </data>
+  <data name="PasteNothing" xml:space="preserve">
+    <value>먼저 파일이나 폴더를 복사하거나 잘라내세요.</value>
+  </data>
+  <data name="PdfOpenFailed" xml:space="preserve">
+    <value>Asura에서 PDF를 열지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="PdfPageFailed" xml:space="preserve">
+    <value>Asura에서 해당 페이지를 표시하지 못했습니다. 다른 페이지를 시도하세요.</value>
+  </data>
+  <data name="PdfPageStatus" xml:space="preserve">
+    <value>{count, number}페이지 중 {page, number}페이지</value>
+  </data>
+  <data name="PdfPreviewUnavailable" xml:space="preserve">
+    <value>이 버전의 Asura에서는 PDF 미리보기를 사용할 수 없습니다.</value>
+  </data>
+  <data name="PdfUnreadable" xml:space="preserve">
+    <value>Asura에서 이 PDF를 열지 못했습니다. 손상되었거나 암호로 보호되어 있을 수 있습니다.</value>
+  </data>
+  <data name="PermissionBitsName" xml:space="preserve">
+    <value>권한 비트</value>
+  </data>
+  <data name="PermissionBitsOn" xml:space="preserve">
+    <value>{connection}의 권한 비트</value>
+  </data>
+  <data name="PermissionsTitle" xml:space="preserve">
+    <value>“{name}” 권한</value>
+  </data>
+  <data name="PreparingPreviewName" xml:space="preserve">
+    <value>미리보기 준비 중</value>
+  </data>
+  <data name="PreparingProvider" xml:space="preserve">
+    <value>파일 공급자 준비 중</value>
+  </data>
+  <data name="PressSpaceToPreview" xml:space="preserve">
+    <value>Space 키를 눌러 미리보기</value>
+  </data>
+  <data name="PreviewCacheOnDisk" xml:space="preserve">
+    <value>현재 디스크에서 {size} 사용 중입니다.</value>
+  </data>
+  <data name="PreviewDownloadFile" xml:space="preserve">
+    <value>미리보기를 위해 이 파일을 임시 위치에 다운로드합니다.</value>
+  </data>
+  <data name="PreviewDownloadSize" xml:space="preserve">
+    <value>미리보기를 위해 {size}를 임시 위치에 다운로드합니다.</value>
+  </data>
+  <data name="PreviewFailed" xml:space="preserve">
+    <value>예기치 않게 미리보기에 실패했습니다.</value>
+  </data>
+  <data name="PreviewHidden" xml:space="preserve">
+    <value>미리보기 숨김</value>
+  </data>
+  <data name="PreviewOrHexName" xml:space="preserve">
+    <value>미리보기 또는 Hex 표시</value>
+  </data>
+  <data name="PreviewOrOtherName" xml:space="preserve">
+    <value>미리보기 또는 {label} 표시</value>
+  </data>
+  <data name="PreviewOrSourceName" xml:space="preserve">
+    <value>미리보기 또는 소스 표시</value>
+  </data>
+  <data name="PreviewSegment" xml:space="preserve">
+    <value>미리보기</value>
+  </data>
+  <data name="PreviewSegmentHex" xml:space="preserve">
+    <value>Hex</value>
+  </data>
+  <data name="PreviewSegmentSource" xml:space="preserve">
+    <value>소스</value>
+  </data>
+  <data name="PreviewTableColumn" xml:space="preserve">
+    <value>열 {number, number}</value>
+  </data>
+  <data name="PreviewTableRowsName" xml:space="preserve">
+    <value>행</value>
+  </data>
+  <data name="PreviewTitle" xml:space="preserve">
+    <value>미리보기</value>
+  </data>
+  <data name="PreviewVisible" xml:space="preserve">
+    <value>미리보기 표시됨</value>
+  </data>
+  <data name="PreviewsNotCached" xml:space="preserve">
+    <value>미리보기가 캐시되지 않았습니다.</value>
+  </data>
+  <data name="PreviousArchivePageName" xml:space="preserve">
+    <value>이전 아카이브 페이지</value>
+  </data>
+  <data name="PreviousPage" xml:space="preserve">
+    <value>이전 페이지</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>이전 페이지</value>
+  </data>
+  <data name="PreviousPdfPageName" xml:space="preserve">
+    <value>이전 PDF 페이지</value>
+  </data>
+  <data name="PrivilegeFullControl" xml:space="preserve">
+    <value>모든 권한</value>
+  </data>
+  <data name="PrivilegeNone" xml:space="preserve">
+    <value>접근 불가</value>
+  </data>
+  <data name="PrivilegeOfParty" xml:space="preserve">
+    <value>{name}에 허용된 권한</value>
+  </data>
+  <data name="PrivilegeReadOnly" xml:space="preserve">
+    <value>읽기 전용</value>
+  </data>
+  <data name="PrivilegeReadWrite" xml:space="preserve">
+    <value>읽기 및 쓰기</value>
+  </data>
+  <data name="PrivilegeWriteOnly" xml:space="preserve">
+    <value>쓰기 전용</value>
+  </data>
+  <data name="ProviderAccessControlUnsupported" xml:space="preserve">
+    <value>이 연결은 파일을 읽거나 변경할 수 있는 사용자를 지정하지 않습니다.</value>
+  </data>
+  <data name="ProviderConfigCredentialEncoding" xml:space="preserve">
+    <value>공급자 자격 증명에는 유효한 UTF-8 텍스트가 포함되어야 합니다.</value>
+  </data>
+  <data name="ProviderConfigCredentialReadFailed" xml:space="preserve">
+    <value>Asura에서 {store}의 공급자 자격 증명을 읽지 못했습니다. 잠금이 해제되어 있는지 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="ProviderConfigFtpDataMode" xml:space="preserve">
+    <value>FTP 데이터 연결 모드가 잘못되었습니다.</value>
+  </data>
+  <data name="ProviderConfigFtpSecurity" xml:space="preserve">
+    <value>FTP 전송 보안 모드가 잘못되었습니다.</value>
+  </data>
+  <data name="ProviderConfigKindUnsupported" xml:space="preserve">
+    <value>지원되지 않는 파일 공급자 유형입니다.</value>
+  </data>
+  <data name="ProviderConfigLocalRootAbsolute" xml:space="preserve">
+    <value>로컬 공급자 루트는 절대 경로여야 합니다.</value>
+  </data>
+  <data name="ProviderConfigS3CredentialMissing" xml:space="preserve">
+    <value>S3 자격 증명에 ''{property}'' 속성이 없습니다.</value>
+  </data>
+  <data name="ProviderConfigS3CredentialShape" xml:space="preserve">
+    <value>S3 자격 증명은 accessKeyId와 secretAccessKey를 포함하는 JSON 객체여야 합니다.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixEmptySegment" xml:space="preserve">
+    <value>S3 초기 접두사에는 빈 계층 세그먼트를 포함할 수 없습니다.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixSlash" xml:space="preserve">
+    <value>S3 초기 접두사는 '/'로 시작할 수 없습니다. 선행 슬래시가 있는 정확한 키는 계층형 브라우저 루트가 아닙니다.</value>
+  </data>
+  <data name="ProviderConfigSftpConnection" xml:space="preserve">
+    <value>SFTP 공급자가 사용할 수 없거나 SSH가 아닌 연결 프로필을 참조합니다.</value>
+  </data>
+  <data name="ProviderConfigSmbAuthentication" xml:space="preserve">
+    <value>SMB 인증 모드가 잘못되었습니다.</value>
+  </data>
+  <data name="ProviderDeferredCanceled" xml:space="preserve">
+    <value>공급자 작업이 취소되었습니다.</value>
+  </data>
+  <data name="ProviderDeferredInitFailed" xml:space="preserve">
+    <value>공급자를 초기화하지 못했습니다. 엔드포인트와 자격 증명을 확인하세요.</value>
+  </data>
+  <data name="ProviderDeferredUnreachable" xml:space="preserve">
+    <value>공급자를 초기화하거나 연결하지 못했습니다.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>공급자 이름은 필수입니다.</value>
+  </data>
+  <data name="ProviderProfileMissing" xml:space="preserve">
+    <value>선택한 파일 공급자 프로필이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="ProviderRepeatedToken" xml:space="preserve">
+    <value>파일 공급자가 연속 토큰을 반복해서 반환했습니다.</value>
+  </data>
+  <data name="ProviderRuntimeFtpPlaintext" xml:space="preserve">
+    <value>FTP 자격 증명과 파일 내용이 TLS 없이 전송됩니다.</value>
+  </data>
+  <data name="ProviderRuntimeIdReserved" xml:space="preserve">
+    <value>프로필 ID 'builtin.files.home'은 기본 제공 홈 공급자용으로 예약되어 있습니다.</value>
+  </data>
+  <data name="ProviderRuntimeOpenFailed" xml:space="preserve">
+    <value>Asura에서 이 파일 위치를 열지 못했습니다. 설정을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="ProviderRuntimeReloadFailed" xml:space="preserve">
+    <value>Asura에서 저장된 파일 위치를 다시 불러오지 못해 이전에 불러온 위치를 계속 사용합니다.</value>
+  </data>
+  <data name="ProviderRuntimeRootDenied" xml:space="preserve">
+    <value>Asura에 위치의 루트 폴더를 열 수 있는 권한이 없습니다. 권한을 확인하거나 다른 폴더를 선택하세요.</value>
+  </data>
+  <data name="ProviderRuntimeRootMissing" xml:space="preserve">
+    <value>위치의 루트 폴더가 존재하지 않습니다. 설정에서 다른 폴더를 선택하세요.</value>
+  </data>
+  <data name="ProviderRuntimeS3Prefix" xml:space="preserve">
+    <value>S3 루트 접두사는 초기 브라우저 위치를 선택하며, 버킷 수준 액세스는 자격 증명 정책에 따라 결정됩니다.</value>
+  </data>
+  <data name="ProviderRuntimeSettingsInvalid" xml:space="preserve">
+    <value>이 파일 위치의 일부 설정이 불완전하거나 잘못되었습니다. 설정을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="ProviderRuntimeTestCanceled" xml:space="preserve">
+    <value>테스트가 취소되었습니다.</value>
+  </data>
+  <data name="ProviderRuntimeTestSucceeded" xml:space="preserve">
+    <value>{location}에 연결하고 구성된 루트 목록을 가져왔습니다.</value>
+  </data>
+  <data name="ProviderRuntimeUnreachable" xml:space="preserve">
+    <value>Asura에서 이 파일 위치에 연결하지 못했습니다. 주소와 로그인 정보를 확인한 후 다시 테스트하세요.</value>
+  </data>
+  <data name="ProviderTestCanceled" xml:space="preserve">
+    <value>공급자 테스트가 취소되었습니다.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Asura에서 파일 공급자 테스트를 완료하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="ProviderTestHint" xml:space="preserve">
+    <value>테스트하지 않고 저장할 수 있습니다.</value>
+  </data>
+  <data name="ProviderTestRefused" xml:space="preserve">
+    <value>이 설정으로는 Asura에서 파일 공급자를 테스트할 수 없습니다. 각 값을 확인한 후 다시 테스트하세요.</value>
+  </data>
+  <data name="PutBackByHandAction" xml:space="preserve">
+    <value>휴지통에서 복원을 사용하거나 항목을 직접 원래 위치로 옮기세요.</value>
+  </data>
+  <data name="PutBackDenied" xml:space="preserve">
+    <value>원래 폴더를 변경할 권한이 없어 “{name}”을(를) 되돌리지 못했습니다. 폴더 권한을 확인한 후 실행 취소를 다시 선택하세요.</value>
+  </data>
+  <data name="PutBackFailed" xml:space="preserve">
+    <value>휴지통에서 “{name}”을(를) 되돌리지 못했습니다. 실행 취소를 다시 선택하거나 휴지통을 열어 직접 복원하세요.</value>
+  </data>
+  <data name="PutBackFailedTitle" xml:space="preserve">
+    <value>휴지통에서 되돌리지 못했습니다</value>
+  </data>
+  <data name="PutBackNameTaken" xml:space="preserve">
+    <value>원래 폴더에 같은 이름의 항목이 이미 있어 “{name}”을(를) 되돌리지 못했습니다. 해당 항목의 이름을 바꾸거나 옮긴 후 실행 취소를 다시 선택하세요.</value>
+  </data>
+  <data name="PutBackNotInTrash" xml:space="preserve">
+    <value>휴지통에 더 이상 없어 “{name}”을(를) 되돌리지 못했습니다. 폴더를 새로 고쳐 이미 복원되었는지 확인하세요.</value>
+  </data>
+  <data name="PutBackRestAction" xml:space="preserve">
+    <value>나머지를 되돌리려면 실행 취소를 다시 선택하거나 휴지통에서 복원을 사용하세요.</value>
+  </data>
+  <data name="QueueTransfer" xml:space="preserve">
+    <value>전송 대기열에 추가</value>
+  </data>
+  <data name="ReadingPreviewHeading" xml:space="preserve">
+    <value>미리보기 읽는 중…</value>
+  </data>
+  <data name="RefreshFilesName" xml:space="preserve">
+    <value>파일 새로 고침</value>
+  </data>
+  <data name="RefreshLocationTooltip" xml:space="preserve">
+    <value>위치 새로 고침</value>
+  </data>
+  <data name="RemoteDatabasePreviewUnavailable" xml:space="preserve">
+    <value>이 버전의 Asura에서는 다른 컴퓨터에 있는 데이터베이스 파일의 미리보기를 사용할 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderBufferLimit" xml:space="preserve">
+    <value>요청한 버퍼가 공급자 제한인 {limit}바이트를 초과합니다.</value>
+  </data>
+  <data name="RemoteProviderCanceled" xml:space="preserve">
+    <value>{protocol} 작업이 취소되었습니다.</value>
+  </data>
+  <data name="RemoteProviderCommittedFileMissing" xml:space="preserve">
+    <value>원격 서버가 커밋된 파일을 노출하지 않았습니다.</value>
+  </data>
+  <data name="RemoteProviderComponentLink" xml:space="preserve">
+    <value>원격 경로 구성 요소가 심볼릭 링크입니다.</value>
+  </data>
+  <data name="RemoteProviderComponentMissing" xml:space="preserve">
+    <value>원격 경로 구성 요소를 찾지 못했습니다.</value>
+  </data>
+  <data name="RemoteProviderComponentNotFolder" xml:space="preserve">
+    <value>원격 경로 구성 요소가 폴더가 아닙니다.</value>
+  </data>
+  <data name="RemoteProviderContinuationInvalid" xml:space="preserve">
+    <value>이 폴더에 대한 {protocol} 연속 토큰이 잘못되었습니다.</value>
+  </data>
+  <data name="RemoteProviderCopyLink" xml:space="preserve">
+    <value>파일 공급자 경계를 넘어 심볼릭 링크를 복사할 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderCopySpecial" xml:space="preserve">
+    <value>파일 공급자 경계를 넘어 특수 원격 항목을 복사할 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderCreatedFolderMissing" xml:space="preserve">
+    <value>원격 서버가 생성된 폴더를 노출하지 않았습니다.</value>
+  </data>
+  <data name="RemoteProviderDeleteLink" xml:space="preserve">
+    <value>이 공급자는 심볼릭 링크 삭제를 지원하지 않습니다.</value>
+  </data>
+  <data name="RemoteProviderDeleteSpecial" xml:space="preserve">
+    <value>이 공급자는 특수 원격 항목 삭제를 지원하지 않습니다.</value>
+  </data>
+  <data name="RemoteProviderDestinationExists" xml:space="preserve">
+    <value>원격 대상이 이미 존재합니다.</value>
+  </data>
+  <data name="RemoteProviderDestinationFolder" xml:space="preserve">
+    <value>대상이 폴더입니다.</value>
+  </data>
+  <data name="RemoteProviderDestinationMissing" xml:space="preserve">
+    <value>원격 대상이 존재하지 않습니다.</value>
+  </data>
+  <data name="RemoteProviderDestinationNotWritable" xml:space="preserve">
+    <value>대상 스트림에 쓸 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderDestinationVersionStale" xml:space="preserve">
+    <value>원격 대상 버전이 오래되었습니다.</value>
+  </data>
+  <data name="RemoteProviderEntryNotFound" xml:space="preserve">
+    <value>원격 항목을 찾지 못했습니다.</value>
+  </data>
+  <data name="RemoteProviderFileChanged" xml:space="preserve">
+    <value>제한된 읽기 도중 원격 파일이 변경되었거나 종료되었습니다.</value>
+  </data>
+  <data name="RemoteProviderFileNotFound" xml:space="preserve">
+    <value>원격 파일을 찾지 못했습니다.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootLink" xml:space="preserve">
+    <value>원격 파일 시스템 루트가 심볼릭 링크입니다.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootMissing" xml:space="preserve">
+    <value>원격 파일 시스템 루트를 찾지 못했습니다.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootNotFolder" xml:space="preserve">
+    <value>원격 파일 시스템 루트가 폴더가 아닙니다.</value>
+  </data>
+  <data name="RemoteProviderFolderNotEmpty" xml:space="preserve">
+    <value>원격 폴더가 비어 있지 않습니다.</value>
+  </data>
+  <data name="RemoteProviderFolderNotFound" xml:space="preserve">
+    <value>원격 폴더를 찾지 못했습니다.</value>
+  </data>
+  <data name="RemoteProviderFolderTransfer" xml:space="preserve">
+    <value>이 공급자는 폴더 전송을 지원하지 않습니다.</value>
+  </data>
+  <data name="RemoteProviderInvalidRevision" xml:space="preserve">
+    <value>{protocol} 서버가 잘못된 메타데이터 리비전을 반환했습니다.</value>
+  </data>
+  <data name="RemoteProviderLocationIsFolder" xml:space="preserve">
+    <value>원격 위치가 폴더입니다.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>대상은 커밋되었지만 원격 원본 삭제가 취소되었습니다.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteFailed" xml:space="preserve">
+    <value>대상은 커밋되었지만 원격 원본을 삭제하지 못했습니다.</value>
+  </data>
+  <data name="RemoteProviderNoFileSize" xml:space="preserve">
+    <value>{protocol} 서버가 제한된 파일 크기를 보고하지 않았습니다.</value>
+  </data>
+  <data name="RemoteProviderNoPermissions" xml:space="preserve">
+    <value>{protocol} 서버가 이 항목의 권한을 보고하지 않았습니다.</value>
+  </data>
+  <data name="RemoteProviderNoSourceSize" xml:space="preserve">
+    <value>{protocol} 서버가 제한된 원본 크기를 보고하지 않았습니다.</value>
+  </data>
+  <data name="RemoteProviderNonFolderExists" xml:space="preserve">
+    <value>폴더가 아닌 항목이 대상에 이미 존재합니다.</value>
+  </data>
+  <data name="RemoteProviderNotFolder" xml:space="preserve">
+    <value>원격 위치가 폴더가 아닙니다.</value>
+  </data>
+  <data name="RemoteProviderOffsetBeyondEnd" xml:space="preserve">
+    <value>요청한 오프셋이 원격 파일 범위를 벗어났습니다.</value>
+  </data>
+  <data name="RemoteProviderOtherLocation" xml:space="preserve">
+    <value>위치가 이 {protocol} 공급자에 속하지 않습니다.</value>
+  </data>
+  <data name="RemoteProviderPageTooLarge" xml:space="preserve">
+    <value>요청한 {protocol} 목록 페이지가 너무 큽니다.</value>
+  </data>
+  <data name="RemoteProviderPermissionBitsOnly" xml:space="preserve">
+    <value>{protocol} 파일 시스템은 권한 부여 목록이 아니라 권한 비트로 설명됩니다.</value>
+  </data>
+  <data name="RemoteProviderReadLink" xml:space="preserve">
+    <value>파일 공급자 경계를 넘어 심볼릭 링크를 읽을 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderReadSpecial" xml:space="preserve">
+    <value>파일 공급자 경계를 넘어 특수 원격 항목을 읽을 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderReadTooLarge" xml:space="preserve">
+    <value>요청한 읽기가 공급자의 제한된 읽기 한도를 초과합니다.</value>
+  </data>
+  <data name="RemoteProviderRecursiveLink" xml:space="preserve">
+    <value>심볼릭 링크에서 재귀 삭제가 중지되었습니다.</value>
+  </data>
+  <data name="RemoteProviderRecursiveSpecial" xml:space="preserve">
+    <value>특수 원격 항목에서 재귀 삭제가 중지되었습니다.</value>
+  </data>
+  <data name="RemoteProviderRecursiveUnsafeName" xml:space="preserve">
+    <value>원격 서버가 안전하지 않은 재귀 삭제 이름을 반환했습니다.</value>
+  </data>
+  <data name="RemoteProviderRenameIntoDescendant" xml:space="preserve">
+    <value>원격 항목의 이름을 자기 자신의 하위 항목으로 바꿀 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderRenameLink" xml:space="preserve">
+    <value>이 공급자를 통해서는 심볼릭 링크의 이름을 바꿀 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderRenameOverFolder" xml:space="preserve">
+    <value>이름 바꾸기로 원격 폴더를 덮어쓸 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderRenameOverLink" xml:space="preserve">
+    <value>이름 바꾸기로 심볼릭 링크를 덮어쓸 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderRenameOverSpecial" xml:space="preserve">
+    <value>이름 바꾸기로 특수 원격 항목을 덮어쓸 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderRenameSame" xml:space="preserve">
+    <value>원격 이름 바꾸기의 원본과 대상이 동일한 항목을 가리킬 수 있습니다.</value>
+  </data>
+  <data name="RemoteProviderRenameSpecial" xml:space="preserve">
+    <value>이 공급자를 통해서는 특수 원격 항목의 이름을 바꿀 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderRenamedEntryMissing" xml:space="preserve">
+    <value>원격 서버가 이름이 바뀐 항목을 노출하지 않았습니다.</value>
+  </data>
+  <data name="RemoteProviderRootCreate" xml:space="preserve">
+    <value>구성된 원격 루트를 만들거나 바꿀 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderRootDelete" xml:space="preserve">
+    <value>구성된 원격 루트를 삭제할 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderRootMissing" xml:space="preserve">
+    <value>구성된 원격 루트를 찾지 못했습니다.</value>
+  </data>
+  <data name="RemoteProviderRootRename" xml:space="preserve">
+    <value>구성된 원격 루트의 이름을 바꾸거나 대체할 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderRootReplaceFile" xml:space="preserve">
+    <value>구성된 원격 루트를 파일로 바꿀 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderSnapshotLimit" xml:space="preserve">
+    <value>원격 폴더가 스냅샷 제한인 항목 {entries}개 또는 UTF-8 이름 {bytes}바이트를 초과합니다.</value>
+  </data>
+  <data name="RemoteProviderSourceChanged" xml:space="preserve">
+    <value>대상을 커밋하기 전에 원격 원본이 변경되었습니다.</value>
+  </data>
+  <data name="RemoteProviderSourceNotFound" xml:space="preserve">
+    <value>원격 원본을 찾지 못했습니다.</value>
+  </data>
+  <data name="RemoteProviderSourceNotReadable" xml:space="preserve">
+    <value>원본 스트림을 읽을 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderStreamEnded" xml:space="preserve">
+    <value>선언된 바이트 수에 도달하기 전에 {protocol} 스트림이 종료되었습니다.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLink" xml:space="preserve">
+    <value>전송으로 심볼릭 링크를 덮어쓸 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLinkStream" xml:space="preserve">
+    <value>전송으로 심볼릭 링크를 덮어쓸 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecial" xml:space="preserve">
+    <value>전송으로 특수 원격 항목을 덮어쓸 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecialStream" xml:space="preserve">
+    <value>전송으로 특수 원격 항목을 덮어쓸 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderTransferRoot" xml:space="preserve">
+    <value>구성된 원격 루트를 전송하거나 바꿀 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderTransferSame" xml:space="preserve">
+    <value>원격 전송의 원본과 대상 경로는 서로 달라야 합니다.</value>
+  </data>
+  <data name="RemoteProviderTransportFailed" xml:space="preserve">
+    <value>{protocol} 전송에 실패했습니다.</value>
+  </data>
+  <data name="RemoteProviderUnrepresentableName" xml:space="preserve">
+    <value>{protocol} 서버가 표현할 수 없는 파일 이름을 반환했습니다.</value>
+  </data>
+  <data name="RemoteProviderUnsafeName" xml:space="preserve">
+    <value>{protocol} 서버가 안전하지 않은 파일 이름을 반환했습니다.</value>
+  </data>
+  <data name="RemoteProviderUnsupportedName" xml:space="preserve">
+    <value>경로에 이 {protocol} 공급자가 지원하지 않는 이름이 포함되어 있습니다.</value>
+  </data>
+  <data name="RemoteProviderVersionStale" xml:space="preserve">
+    <value>원격 위치 버전이 오래되었습니다.</value>
+  </data>
+  <data name="RemoteProviderVersionedDestination" xml:space="preserve">
+    <value>버전이 지정된 대상에는 동일한 버전 일치 사전 조건이 필요합니다.</value>
+  </data>
+  <data name="RemoteProviderWriteOverLink" xml:space="preserve">
+    <value>쓰기를 통해 심볼릭 링크를 덮어쓸 수 없습니다.</value>
+  </data>
+  <data name="RemoteProviderWriteOverSpecial" xml:space="preserve">
+    <value>쓰기를 통해 특수 원격 항목을 덮어쓸 수 없습니다.</value>
+  </data>
+  <data name="RemoteRootRequired" xml:space="preserve">
+    <value>원격 루트는 필수입니다.</value>
+  </data>
+  <data name="RemoteServiceBadRequest" xml:space="preserve">
+    <value>{service, select, s3 {S3 서비스가 이 위치 또는 요청을 수락하지 않았습니다.} other {WebDAV 서버가 이 위치 또는 요청을 수락하지 않았습니다.}}</value>
+  </data>
+  <data name="RemoteServiceBusy" xml:space="preserve">
+    <value>{service, select, s3 {S3 서비스가 사용 중이어서 Asura에 대기를 요청했습니다.} other {WebDAV 서버가 사용 중이어서 Asura에 대기를 요청했습니다.}}</value>
+  </data>
+  <data name="RemoteServiceClosedEarly" xml:space="preserve">
+    <value>{service, select, s3 {전송이 완료되기 전에 S3 서비스와의 연결이 닫혔습니다.} other {전송이 완료되기 전에 WebDAV 서버와의 연결이 닫혔습니다.}}</value>
+  </data>
+  <data name="RemoteServiceConflict" xml:space="preserve">
+    <value>{service, select, s3 {다른 항목이 동시에 변경되었거나 상위 폴더가 없어 S3 서비스가 변경 사항을 적용하지 못했습니다.} other {다른 항목이 동시에 변경되었거나 상위 폴더가 없어 WebDAV 서버가 변경 사항을 적용하지 못했습니다.}}</value>
+  </data>
+  <data name="RemoteServiceFailed" xml:space="preserve">
+    <value>{service, select, s3 {S3 서비스가 요청을 완료하지 못했습니다.} other {WebDAV 서버가 요청을 완료하지 못했습니다.}}</value>
+  </data>
+  <data name="RemoteServiceForbidden" xml:space="preserve">
+    <value>{service, select, s3 {S3 서비스가 이 계정에 대해 이 작업을 허용하지 않습니다.} other {WebDAV 서버가 이 계정에 대해 이 작업을 허용하지 않습니다.}}</value>
+  </data>
+  <data name="RemoteServiceInterrupted" xml:space="preserve">
+    <value>{service, select, s3 {S3 서비스와의 연결이 중단되었습니다.} other {WebDAV 서버와의 연결이 중단되었습니다.}}</value>
+  </data>
+  <data name="RemoteServiceItemChanged" xml:space="preserve">
+    <value>{service, select, s3 {Asura가 마지막으로 읽은 후 S3 서비스에서 항목이 변경되었습니다.} other {Asura가 마지막으로 읽은 후 WebDAV 서버에서 항목이 변경되었습니다.}}</value>
+  </data>
+  <data name="RemoteServiceItemGone" xml:space="preserve">
+    <value>{service, select, s3 {항목이 더 이상 S3 서비스에 없습니다.} other {항목이 더 이상 WebDAV 서버에 없습니다.}}</value>
+  </data>
+  <data name="RemoteServiceItemLocked" xml:space="preserve">
+    <value>{service, select, s3 {S3 서비스에서 항목이 잠겨 있습니다.} other {WebDAV 서버에서 항목이 잠겨 있습니다.}}</value>
+  </data>
+  <data name="RemoteServiceNameExists" xml:space="preserve">
+    <value>{service, select, s3 {해당 이름의 항목이 S3 서비스에 이미 존재합니다.} other {해당 이름의 항목이 WebDAV 서버에 이미 존재합니다.}}</value>
+  </data>
+  <data name="RemoteServicePartial" xml:space="preserve">
+    <value>{service, select, s3 {S3 서비스가 변경 사항의 일부만 완료했습니다.} other {WebDAV 서버가 변경 사항의 일부만 완료했습니다.}}</value>
+  </data>
+  <data name="RemoteServiceRangeUnavailable" xml:space="preserve">
+    <value>{service, select, s3 {S3 서비스가 파일의 해당 부분을 반환하지 못했습니다.} other {WebDAV 서버가 파일의 해당 부분을 반환하지 못했습니다.}}</value>
+  </data>
+  <data name="RemoteServiceServerError" xml:space="preserve">
+    <value>{service, select, s3 {S3 서비스에 문제가 발생하여 요청을 완료하지 못했습니다.} other {WebDAV 서버에 문제가 발생하여 요청을 완료하지 못했습니다.}}</value>
+  </data>
+  <data name="RemoteServiceSignInRejected" xml:space="preserve">
+    <value>{service, select, s3 {S3 서비스가 로그인 정보를 수락하지 않았습니다.} other {WebDAV 서버가 로그인 정보를 수락하지 않았습니다.}}</value>
+  </data>
+  <data name="RemoteServiceStorageFull" xml:space="preserve">
+    <value>{service, select, s3 {S3 서비스의 저장 공간이 부족합니다.} other {WebDAV 서버의 저장 공간이 부족합니다.}}</value>
+  </data>
+  <data name="RemoteServiceTimedOut" xml:space="preserve">
+    <value>{service, select, s3 {S3 서비스가 시간 내에 응답하지 않았습니다.} other {WebDAV 서버가 시간 내에 응답하지 않았습니다.}}</value>
+  </data>
+  <data name="RemoteServiceUnreachable" xml:space="preserve">
+    <value>{service, select, s3 {Asura에서 S3 서비스에 연결하지 못했습니다.} other {Asura에서 WebDAV 서버에 연결하지 못했습니다.}}</value>
+  </data>
+  <data name="RemoteServiceUnreadableReply" xml:space="preserve">
+    <value>{service, select, s3 {S3 서비스가 Asura에서 읽을 수 없는 응답을 보냈습니다.} other {WebDAV 서버가 Asura에서 읽을 수 없는 응답을 보냈습니다.}}</value>
+  </data>
+  <data name="RemoteServiceUnsupported" xml:space="preserve">
+    <value>{service, select, s3 {S3 서비스가 이 작업을 지원하지 않습니다.} other {WebDAV 서버가 이 작업을 지원하지 않습니다.}}</value>
+  </data>
+  <data name="RenameTitle" xml:space="preserve">
+    <value>항목 이름 바꾸기</value>
+  </data>
+  <data name="ReplaceTrustedKey" xml:space="preserve">
+    <value>신뢰할 수 있는 키 교체…</value>
+  </data>
+  <data name="ReplacingHostKey" xml:space="preserve">
+    <value>검토한 정확한 호스트 키 교체 중…</value>
+  </data>
+  <data name="ResizeNameSizeColumnsName" xml:space="preserve">
+    <value>파일 이름 및 크기 열 너비 조정</value>
+  </data>
+  <data name="ResizePreviewName" xml:space="preserve">
+    <value>파일 미리보기 크기 조정</value>
+  </data>
+  <data name="ResizeSizeModifiedColumnsName" xml:space="preserve">
+    <value>파일 크기 및 수정일 열 너비 조정</value>
+  </data>
+  <data name="RestoreNameTaken" xml:space="preserve">
+    <value>“{name}” 이름의 항목이 해당 폴더에 이미 있습니다.</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, other {#개 결과}}</value>
+  </data>
+  <data name="ResultCountAtLeast" xml:space="preserve">
+    <value>{count, plural, other {#+개 결과}}</value>
+  </data>
+  <data name="RetryLocationName" xml:space="preserve">
+    <value>이 위치 다시 읽기</value>
+  </data>
+  <data name="S3ProviderBucketRoot" xml:space="preserve">
+    <value>S3 버킷 루트는 객체가 아닙니다.</value>
+  </data>
+  <data name="S3ProviderCanceled" xml:space="preserve">
+    <value>S3 작업이 취소되었습니다.</value>
+  </data>
+  <data name="S3ProviderContinuationInvalid" xml:space="preserve">
+    <value>이 접두사에 대한 S3 연속 토큰이 잘못되었습니다.</value>
+  </data>
+  <data name="S3ProviderCopySame" xml:space="preserve">
+    <value>S3 복사의 원본과 대상이 동일한 객체 키입니다.</value>
+  </data>
+  <data name="S3ProviderDeleteExists" xml:space="preserve">
+    <value>S3 객체가 존재하지만 삭제 조건상 존재하지 않아야 합니다.</value>
+  </data>
+  <data name="S3ProviderGrantsOnly" xml:space="preserve">
+    <value>객체 스토어는 권한 비트가 아니라 누구에게 어떤 권한이 부여되었는지로 설명됩니다.</value>
+  </data>
+  <data name="S3ProviderInvalidETag" xml:space="preserve">
+    <value>S3 서비스가 잘못되었거나 누락된 ETag를 반환했습니다.</value>
+  </data>
+  <data name="S3ProviderKeyEncoding" xml:space="preserve">
+    <value>S3 객체 키는 정확한 UTF-8 표현을 갖는 유효한 유니코드 텍스트여야 합니다.</value>
+  </data>
+  <data name="S3ProviderKeyLength" xml:space="preserve">
+    <value>S3 객체 키는 1~1,024 UTF-8 바이트 사이여야 합니다.</value>
+  </data>
+  <data name="S3ProviderKeyNotPrefix" xml:space="preserve">
+    <value>정확한 S3 객체 키는 탐색 가능한 접두사가 아닙니다.</value>
+  </data>
+  <data name="S3ProviderNoFolders" xml:space="preserve">
+    <value>S3 버킷은 폴더 생성을 지원하지 않습니다.</value>
+  </data>
+  <data name="S3ProviderNoMove" xml:space="preserve">
+    <value>복사 후 삭제 시 한쪽만 완료될 수 있으므로 S3는 직접 이동을 지원하지 않습니다.</value>
+  </data>
+  <data name="S3ProviderNoPrefixCopy" xml:space="preserve">
+    <value>S3 접두사 복사는 지원되지 않습니다.</value>
+  </data>
+  <data name="S3ProviderNoPrefixDelete" xml:space="preserve">
+    <value>S3 접두사를 삭제하려면 제한 없는 다중 객체 작업이 필요합니다.</value>
+  </data>
+  <data name="S3ProviderNoRename" xml:space="preserve">
+    <value>S3 호환 서비스 간에는 이식 가능한 S3 이름 바꾸기를 사용할 수 없습니다.</value>
+  </data>
+  <data name="S3ProviderObjectChanged" xml:space="preserve">
+    <value>요청한 범위를 읽기 전에 S3 객체가 변경되었습니다.</value>
+  </data>
+  <data name="S3ProviderOtherLocation" xml:space="preserve">
+    <value>위치가 다른 S3 프로필 또는 버킷 권한에 속합니다.</value>
+  </data>
+  <data name="S3ProviderPageTooLarge" xml:space="preserve">
+    <value>요청한 S3 목록 페이지가 너무 큽니다.</value>
+  </data>
+  <data name="S3ProviderPrefixEmpty" xml:space="preserve">
+    <value>S3 접두사에 객체가 없습니다.</value>
+  </data>
+  <data name="S3ProviderPrefixVersionInvalid" xml:space="preserve">
+    <value>S3 접두사 위치 버전이 잘못되었습니다.</value>
+  </data>
+  <data name="S3ProviderRangeEnded" xml:space="preserve">
+    <value>선언된 모든 바이트를 수신하기 전에 S3 범위 응답이 종료되었습니다.</value>
+  </data>
+  <data name="S3ProviderReadOffset" xml:space="preserve">
+    <value>요청한 읽기 오프셋이 S3 객체의 끝을 벗어났습니다.</value>
+  </data>
+  <data name="S3ProviderReadPrefix" xml:space="preserve">
+    <value>S3 접두사는 객체로 읽을 수 없습니다.</value>
+  </data>
+  <data name="S3ProviderReadTooLarge" xml:space="preserve">
+    <value>요청한 읽기가 공급자의 제한된 읽기 한도를 초과합니다.</value>
+  </data>
+  <data name="S3ProviderRepeatedToken" xml:space="preserve">
+    <value>이 접두사 목록을 가져오는 동안 S3 서비스가 연속 토큰을 반복했습니다.</value>
+  </data>
+  <data name="S3ProviderTooLarge" xml:space="preserve">
+    <value>항목이 너무 크거나 요청이 서비스 제한을 초과하여 S3 서비스가 요청을 수락하지 않았습니다.</value>
+  </data>
+  <data name="S3ProviderTooManyEntries" xml:space="preserve">
+    <value>S3 서비스가 요청한 것보다 더 많은 항목을 반환했습니다.</value>
+  </data>
+  <data name="S3ProviderTruncatedList" xml:space="preserve">
+    <value>S3 서비스가 연속 토큰 없이 목록 응답을 잘랐습니다.</value>
+  </data>
+  <data name="S3ProviderUploadIncomplete" xml:space="preserve">
+    <value>S3 전송이 선언된 객체 내용을 모두 처리하지 못했습니다.</value>
+  </data>
+  <data name="S3ProviderVersionStale" xml:space="preserve">
+    <value>요청한 S3 객체 버전이 오래되었습니다.</value>
+  </data>
+  <data name="SavedProviderNotAvailableNow" xml:space="preserve">
+    <value>현재 이 패널의 파일 공급자를 사용할 수 없습니다.</value>
+  </data>
+  <data name="SavedProviderUnavailable" xml:space="preserve">
+    <value>저장된 파일 공급자를 사용할 수 없음</value>
+  </data>
+  <data name="SavedProviderUnavailableDetail" xml:space="preserve">
+    <value>이 패널의 파일 공급자를 사용할 수 없습니다. 설정에서 저장된 화면의 다른 파일 공급자를 선택하거나 파일 공급자 설정을 확인하세요.</value>
+  </data>
+  <data name="SavedStartupLocationInvalid" xml:space="preserve">
+    <value>저장된 시작 위치가 잘못됨</value>
+  </data>
+  <data name="SavedStartupLocationInvalidDetail" xml:space="preserve">
+    <value>이 패널의 시작 폴더가 파일 공급자에 존재하지 않습니다. 설정에서 저장된 화면의 다른 시작 폴더를 선택한 후 다시 여세요.</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>이 위치를 검색하는 동안 파일 공급자에서 예기치 않은 오류가 발생했습니다.</value>
+  </data>
+  <data name="SearchLocationName" xml:space="preserve">
+    <value>이 위치 검색</value>
+  </data>
+  <data name="SearchResultCount" xml:space="preserve">
+    <value>{count, plural, other {검색 결과 #개}}</value>
+  </data>
+  <data name="SearchResultsFound" xml:space="preserve">
+    <value>{count, plural, other {검색 결과 #개 찾음…}}</value>
+  </data>
+  <data name="SearchWatermark" xml:space="preserve">
+    <value>검색</value>
+  </data>
+  <data name="SelectFileToPreview" xml:space="preserve">
+    <value>미리보려면 파일을 선택하세요.</value>
+  </data>
+  <data name="SelectItemToDownload" xml:space="preserve">
+    <value>다운로드할 파일 또는 폴더를 선택하세요.</value>
+  </data>
+  <data name="SelectedFileGone" xml:space="preserve">
+    <value>선택한 파일이 더 이상 존재하지 않습니다. 다시 선택하세요.</value>
+  </data>
+  <data name="SelectionOutsideComputer" xml:space="preserve">
+    <value>선택 항목에 이 컴퓨터의 파일 외부 항목이 포함되어 있습니다.</value>
+  </data>
+  <data name="ServiceUriAbsolute" xml:space="preserve">
+    <value>서비스 URI는 절대 URI여야 합니다.</value>
+  </data>
+  <data name="ServiceUriRequired" xml:space="preserve">
+    <value>서비스 URI는 필수입니다.</value>
+  </data>
+  <data name="SftpEndpoint" xml:space="preserve">
+    <value>SSH 연결 {connection} · {root}</value>
+  </data>
+  <data name="SftpSessionAdapterFailed" xml:space="preserve">
+    <value>SFTP 어댑터가 실패했습니다.</value>
+  </data>
+  <data name="SftpSessionAuthenticationFailed" xml:space="preserve">
+    <value>SFTP 인증에 실패했습니다.</value>
+  </data>
+  <data name="SftpSessionConnectionFailed" xml:space="preserve">
+    <value>SFTP 연결에 실패했습니다.</value>
+  </data>
+  <data name="SftpSessionCredentialUnresolved" xml:space="preserve">
+    <value>SFTP 자격 증명을 확인하지 못했습니다.</value>
+  </data>
+  <data name="SftpSessionDenied" xml:space="preserve">
+    <value>SFTP 서버가 작업을 거부했습니다.</value>
+  </data>
+  <data name="SftpSessionHostKeyChanged" xml:space="preserve">
+    <value>SFTP 서버 호스트 키가 변경되었습니다. 다시 연결하기 전에 SFTP 공급자를 검토하세요.</value>
+  </data>
+  <data name="SftpSessionHostKeyStoreInvalid" xml:space="preserve">
+    <value>신뢰할 수 있는 SSH 호스트 키 저장소를 사용할 수 없거나 형식이 잘못되었습니다.</value>
+  </data>
+  <data name="SftpSessionHostKeyUntrusted" xml:space="preserve">
+    <value>SFTP 서버 호스트 키를 신뢰할 수 없습니다. 다시 연결하기 전에 SFTP 공급자를 검토하세요.</value>
+  </data>
+  <data name="SftpSessionIsFolder" xml:space="preserve">
+    <value>해당 항목은 폴더입니다.</value>
+  </data>
+  <data name="SftpSessionNetworkFailed" xml:space="preserve">
+    <value>SFTP 네트워크 연결에 실패했습니다.</value>
+  </data>
+  <data name="SftpSessionNoIdentity" xml:space="preserve">
+    <value>공유 연결 전송에서 사용할 수 있는 SSH ID가 없습니다.</value>
+  </data>
+  <data name="SftpSessionNotFolder" xml:space="preserve">
+    <value>해당 항목은 폴더가 아닙니다.</value>
+  </data>
+  <data name="SftpSessionPathNotFound" xml:space="preserve">
+    <value>SFTP 경로를 찾지 못했습니다.</value>
+  </data>
+  <data name="SftpSessionRejected" xml:space="preserve">
+    <value>SFTP 서버가 작업을 거절했습니다.</value>
+  </data>
+  <data name="SftpSessionStreamFailed" xml:space="preserve">
+    <value>SFTP 스트림이 실패했습니다.</value>
+  </data>
+  <data name="SftpSessionTimedOut" xml:space="preserve">
+    <value>SFTP 작업 시간이 초과되었습니다.</value>
+  </data>
+  <data name="SftpSessionTooManyItems" xml:space="preserve">
+    <value>폴더에 항목이 너무 많아 Asura에서 확인할 수 없습니다.</value>
+  </data>
+  <data name="SftpSessionUnsupported" xml:space="preserve">
+    <value>SFTP 서버가 이 작업을 지원하지 않습니다.</value>
+  </data>
+  <data name="SftpSessionUsernameRequired" xml:space="preserve">
+    <value>SSH 프로필에 SFTP용 명시적 사용자 이름이 필요합니다.</value>
+  </data>
+  <data name="ShowHiddenFiles" xml:space="preserve">
+    <value>숨김 파일 표시</value>
+  </data>
+  <data name="ShownOfTotal" xml:space="preserve">
+    <value>{total} 중 {shown, number}</value>
+  </data>
+  <data name="SmbServerRequired" xml:space="preserve">
+    <value>SMB 서버는 필수입니다.</value>
+  </data>
+  <data name="SmbSessionAdapterFailed" xml:space="preserve">
+    <value>SMB 어댑터가 실패했습니다.</value>
+  </data>
+  <data name="SmbSessionAuthenticationRejected" xml:space="preserve">
+    <value>SMB 서버가 인증을 거부했습니다.</value>
+  </data>
+  <data name="SmbSessionCredentialUnavailable" xml:space="preserve">
+    <value>Asura에서 이 SMB 연결의 로그인 정보를 가져오지 못했습니다.</value>
+  </data>
+  <data name="SmbSessionExtraBytes" xml:space="preserve">
+    <value>SMB 서버가 요청한 것보다 더 많은 바이트를 반환했습니다.</value>
+  </data>
+  <data name="SmbSessionInvalidTransferSize" xml:space="preserve">
+    <value>SMB 서버가 잘못된 전송 크기를 협상했습니다.</value>
+  </data>
+  <data name="SmbSessionInvalidWriteLength" xml:space="preserve">
+    <value>SMB 서버가 잘못된 쓰기 길이를 보고했습니다.</value>
+  </data>
+  <data name="SmbSessionNetworkFailed" xml:space="preserve">
+    <value>SMB 네트워크 연결에 실패했습니다.</value>
+  </data>
+  <data name="SmbSessionOpenFailed" xml:space="preserve">
+    <value>SMB 어댑터가 세션을 열지 못했습니다.</value>
+  </data>
+  <data name="SmbSessionPasswordEncoding" xml:space="preserve">
+    <value>SMB 암호는 유효한 UTF-8 텍스트로 저장되어야 합니다.</value>
+  </data>
+  <data name="SmbSessionPathInvalid" xml:space="preserve">
+    <value>SMB 경로가 잘못되었습니다.</value>
+  </data>
+  <data name="SmbSessionPathTooLong" xml:space="preserve">
+    <value>SMB 경로가 지원되는 길이를 초과합니다.</value>
+  </data>
+  <data name="SmbSessionTransportFailed" xml:space="preserve">
+    <value>SMB 전송에 실패했습니다.</value>
+  </data>
+  <data name="SmbSessionUnavailable" xml:space="preserve">
+    <value>SMB 연결을 더 이상 사용할 수 없습니다.</value>
+  </data>
+  <data name="SmbSessionUnreachable" xml:space="preserve">
+    <value>Asura에서 SMB 서버에 연결하지 못했습니다.</value>
+  </data>
+  <data name="SmbSessionUnsupportedIdentity" xml:space="preserve">
+    <value>SMB 서버가 지원되지 않는 항목 ID를 반환했습니다.</value>
+  </data>
+  <data name="SmbSessionUnsupportedMetadata" xml:space="preserve">
+    <value>SMB 서버가 지원되지 않는 메타데이터를 반환했습니다.</value>
+  </data>
+  <data name="SmbSessionUnsupportedName" xml:space="preserve">
+    <value>SMB 경로에 지원되지 않는 이름이 포함되어 있습니다.</value>
+  </data>
+  <data name="SmbShareRequired" xml:space="preserve">
+    <value>SMB 공유는 필수입니다.</value>
+  </data>
+  <data name="SmbUsernameRequired" xml:space="preserve">
+    <value>SMB 사용자 이름은 필수입니다.</value>
+  </data>
+  <data name="SortAndViewOptionsTooltip" xml:space="preserve">
+    <value>정렬 및 보기 옵션</value>
+  </data>
+  <data name="SortByLabel" xml:space="preserve">
+    <value>정렬 기준</value>
+  </data>
+  <data name="SortByModifiedName" xml:space="preserve">
+    <value>수정 날짜순으로 파일 정렬</value>
+  </data>
+  <data name="SortByNameName" xml:space="preserve">
+    <value>이름순으로 파일 정렬</value>
+  </data>
+  <data name="SortBySizeName" xml:space="preserve">
+    <value>크기순으로 파일 정렬</value>
+  </data>
+  <data name="SortDirectionName" xml:space="preserve">
+    <value>파일 정렬 방향</value>
+  </data>
+  <data name="SortFieldName" xml:space="preserve">
+    <value>파일 정렬 필드</value>
+  </data>
+  <data name="SortOrderLabel" xml:space="preserve">
+    <value>순서</value>
+  </data>
+  <data name="SortedAscending" xml:space="preserve">
+    <value>오름차순 정렬됨</value>
+  </data>
+  <data name="SortedDescending" xml:space="preserve">
+    <value>내림차순 정렬됨</value>
+  </data>
+  <data name="SshAgentUnavailable" xml:space="preserve">
+    <value>시스템 SSH 에이전트를 사용할 수 없습니다.</value>
+  </data>
+  <data name="SshBridgeAuthenticationFailed" xml:space="preserve">
+    <value>공유 연결 전송에서 이 SSH 연결을 인증하지 못했습니다.</value>
+  </data>
+  <data name="SshBridgeHostKeyChanged" xml:space="preserve">
+    <value>SSH 서버 호스트 키가 변경되었습니다.</value>
+  </data>
+  <data name="SshBridgeHostKeyUntrusted" xml:space="preserve">
+    <value>SSH 서버 호스트 키를 신뢰할 수 없습니다.</value>
+  </data>
+  <data name="SshBridgeUnavailable" xml:space="preserve">
+    <value>공유 SSH 연결 전송을 사용할 수 없습니다.</value>
+  </data>
+  <data name="SshBridgeUnreachable" xml:space="preserve">
+    <value>공유 연결 전송에서 SSH 서버에 연결하지 못했습니다.</value>
+  </data>
+  <data name="TestingLocation" xml:space="preserve">
+    <value>파일 위치 테스트 중</value>
+  </data>
+  <data name="TestingLocationDetail" xml:space="preserve">
+    <value>연결하고 시작 폴더 목록을 가져오는 중…</value>
+  </data>
+  <data name="TogglePreviewName" xml:space="preserve">
+    <value>파일 미리보기 표시 또는 숨기기</value>
+  </data>
+  <data name="TogglePreviewTooltip" xml:space="preserve">
+    <value>미리보기 표시 또는 숨기기</value>
+  </data>
+  <data name="TrackedFileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {추적 중인 파일 없음} other {추적 중인 파일 #개}}</value>
+  </data>
+  <data name="TransferCompletedNotification" xml:space="preserve">
+    <value>파일 전송 완료</value>
+  </data>
+  <data name="TransferConflictLabel" xml:space="preserve">
+    <value>대상이 이미 있는 경우</value>
+  </data>
+  <data name="TransferCount" xml:space="preserve">
+    <value>{count, plural, other {전송 #개}}</value>
+  </data>
+  <data name="TransferDestinationLocationHint" xml:space="preserve">
+    <value>Asura는 이를 명령어의 일부가 아니라 대상의 위치로만 해석합니다.</value>
+  </data>
+  <data name="TransferDestinationLocationLabel" xml:space="preserve">
+    <value>대상 위치</value>
+  </data>
+  <data name="TransferDestinationProviderLabel" xml:space="preserve">
+    <value>대상 공급자</value>
+  </data>
+  <data name="TransferDialogSubtitle" xml:space="preserve">
+    <value>파일 전송을 검토하고 관리합니다.</value>
+  </data>
+  <data name="TransferDialogTitle" xml:space="preserve">
+    <value>파일 전송 대기열 추가</value>
+  </data>
+  <data name="TransferDropTargetName" xml:space="preserve">
+    <value>파일 전송 드롭 대상</value>
+  </data>
+  <data name="TransferFailedNotification" xml:space="preserve">
+    <value>파일 전송 실패</value>
+  </data>
+  <data name="TransferInProgress" xml:space="preserve">
+    <value>전송 진행 중</value>
+  </data>
+  <data name="TransferOperationCopy" xml:space="preserve">
+    <value>복사</value>
+  </data>
+  <data name="TransferOperationLabel" xml:space="preserve">
+    <value>작업</value>
+  </data>
+  <data name="TransferOperationMove" xml:space="preserve">
+    <value>이동</value>
+  </data>
+  <data name="TransferProgress" xml:space="preserve">
+    <value>전송 · {percent}</value>
+  </data>
+  <data name="TransferQueueAlreadyFinished" xml:space="preserve">
+    <value>이 전송은 이미 완료되었습니다.</value>
+  </data>
+  <data name="TransferQueueCanceled" xml:space="preserve">
+    <value>전송이 취소되었습니다.</value>
+  </data>
+  <data name="TransferQueueDestinationFailed" xml:space="preserve">
+    <value>전송이 완료되기 전에 대상 스트림이 실패했습니다.</value>
+  </data>
+  <data name="TransferQueueFolderTooLarge" xml:space="preserve">
+    <value>폴더에 항목이 너무 많아 한 번에 대기열로 전송할 수 없습니다.</value>
+  </data>
+  <data name="TransferQueueFolderUnsupported" xml:space="preserve">
+    <value>폴더 전송을 위해서는 원본에서의 목록 조회 및 읽기와 대상에서의 폴더 생성 및 스트리밍 쓰기가 필요합니다.</value>
+  </data>
+  <data name="TransferQueueIncompatible" xml:space="preserve">
+    <value>Asura에서 이 두 위치 간에 파일을 전송할 수 없습니다.</value>
+  </data>
+  <data name="TransferQueueIntoDescendant" xml:space="preserve">
+    <value>폴더를 자기 자신의 하위 폴더로 전송할 수 없습니다.</value>
+  </data>
+  <data name="TransferQueueKeepBothExhausted" xml:space="preserve">
+    <value>두 항목을 모두 유지하기 위해 사용할 수 있는 이름을 찾지 못했습니다.</value>
+  </data>
+  <data name="TransferQueueKeepBothUnavailable" xml:space="preserve">
+    <value>이 대상에서는 두 항목을 모두 유지하기 위한 안전한 이름을 생성할 수 없습니다.</value>
+  </data>
+  <data name="TransferQueueNameless" xml:space="preserve">
+    <value>이 폴더의 항목에 전송 가능한 이름이 없습니다.</value>
+  </data>
+  <data name="TransferQueueNoLongerActive" xml:space="preserve">
+    <value>요청한 전송이 더 이상 활성 상태가 아닙니다.</value>
+  </data>
+  <data name="TransferQueueNotInQueue" xml:space="preserve">
+    <value>요청한 전송이 더 이상 대기열에 없습니다.</value>
+  </data>
+  <data name="TransferQueueNotRetryable" xml:space="preserve">
+    <value>실패했거나 취소된 전송만 다시 시도할 수 있습니다.</value>
+  </data>
+  <data name="TransferQueueOperationCanceled" xml:space="preserve">
+    <value>파일 작업이 취소되었습니다.</value>
+  </data>
+  <data name="TransferQueueSizeMissing" xml:space="preserve">
+    <value>원본 위치가 파일 크기를 보고하지 않아 Asura에서 전송할 수 없습니다.</value>
+  </data>
+  <data name="TransferQueueSizeRequired" xml:space="preserve">
+    <value>이 위치 간에는 크기를 알 수 있는 파일만 Asura에서 전송할 수 있습니다.</value>
+  </data>
+  <data name="TransferQueueSourceEnded" xml:space="preserve">
+    <value>보고된 파일 크기에 도달하기 전에 원본 스트림이 종료되었습니다.</value>
+  </data>
+  <data name="TransferQueueSourceFailed" xml:space="preserve">
+    <value>전송이 완료되기 전에 원본 스트림이 실패했습니다.</value>
+  </data>
+  <data name="TransferQueueSourceFolderNotDeleted" xml:space="preserve">
+    <value>대상에 기록되었지만 원본 폴더를 안전하게 삭제하지 못했습니다.</value>
+  </data>
+  <data name="TransferQueueSourceNotDeleted" xml:space="preserve">
+    <value>대상에 기록되었지만 원본을 안전하게 삭제하지 못했습니다.</value>
+  </data>
+  <data name="TransferQueueSpecialEntries" xml:space="preserve">
+    <value>폴더 전송은 일반 파일과 폴더만 지원합니다.</value>
+  </data>
+  <data name="TransferQueueUnavailable" xml:space="preserve">
+    <value>전송 대기열을 사용할 수 없습니다.</value>
+  </data>
+  <data name="TransferQueueUnexpected" xml:space="preserve">
+    <value>예기치 않은 문제로 전송이 중지되었습니다.</value>
+  </data>
+  <data name="TransferQueueUnsupported" xml:space="preserve">
+    <value>이 위치에서는 해당 전송을 지원하지 않습니다.</value>
+  </data>
+  <data name="TransferQueued" xml:space="preserve">
+    <value>전송이 대기열에 추가됨</value>
+  </data>
+  <data name="TransferSkippedExists" xml:space="preserve">
+    <value>대상이 이미 존재하여 전송을 건너뜀</value>
+  </data>
+  <data name="TransferSourceHeading" xml:space="preserve">
+    <value>원본</value>
+  </data>
+  <data name="TransferStageCanceled" xml:space="preserve">
+    <value>취소됨</value>
+  </data>
+  <data name="TransferStageCanceling" xml:space="preserve">
+    <value>취소 중</value>
+  </data>
+  <data name="TransferStageCompleted" xml:space="preserve">
+    <value>완료됨</value>
+  </data>
+  <data name="TransferStageCreatingFolders" xml:space="preserve">
+    <value>폴더 생성 중</value>
+  </data>
+  <data name="TransferStageDeletingSource" xml:space="preserve">
+    <value>원본 삭제 중</value>
+  </data>
+  <data name="TransferStageFailed" xml:space="preserve">
+    <value>실패</value>
+  </data>
+  <data name="TransferStageFinishing" xml:space="preserve">
+    <value>마무리 중</value>
+  </data>
+  <data name="TransferStagePreparing" xml:space="preserve">
+    <value>전송 준비 중</value>
+  </data>
+  <data name="TransferStageQueued" xml:space="preserve">
+    <value>대기 중</value>
+  </data>
+  <data name="TransferStageReading" xml:space="preserve">
+    <value>원본 읽는 중</value>
+  </data>
+  <data name="TransferStageSkipped" xml:space="preserve">
+    <value>기존 대상 건너뜀</value>
+  </data>
+  <data name="TransferStageWriting" xml:space="preserve">
+    <value>대상에 쓰는 중</value>
+  </data>
+  <data name="TransferStateDone" xml:space="preserve">
+    <value>완료</value>
+  </data>
+  <data name="TransferStateFailed" xml:space="preserve">
+    <value>실패</value>
+  </data>
+  <data name="TransferStateQueued" xml:space="preserve">
+    <value>대기 중</value>
+  </data>
+  <data name="TransferStateRunning" xml:space="preserve">
+    <value>진행 중</value>
+  </data>
+  <data name="TransferStateSkipped" xml:space="preserve">
+    <value>건너뜀</value>
+  </data>
+  <data name="TransferredBytes" xml:space="preserve">
+    <value>{transferred, plural, other {#바이트}}</value>
+  </data>
+  <data name="TransferredOfTotal" xml:space="preserve">
+    <value>{transferred, number} / {total, plural, other {#바이트}}</value>
+  </data>
+  <data name="TransfersActive" xml:space="preserve">
+    <value>{count, plural, other {파일 전송 #개가 진행 중입니다.}}</value>
+  </data>
+  <data name="TransfersComplete" xml:space="preserve">
+    <value>전송 완료</value>
+  </data>
+  <data name="TransfersFailed" xml:space="preserve">
+    <value>{count, plural, other {전송 #개 실패}}</value>
+  </data>
+  <data name="TrashFolderAction" xml:space="preserve">
+    <value>휴지통 폴더의 소유권을 본인으로 설정하고 본인만 접근할 수 있도록 변경한 후 다시 시도하세요. 일반적으로 홈 폴더의 .local/share에 있습니다.</value>
+  </data>
+  <data name="TrashLostItem" xml:space="preserve">
+    <value>휴지통에서 “{name}”이(가) 어디로 갔는지 확인할 수 없습니다.</value>
+  </data>
+  <data name="TrashMoveFailed" xml:space="preserve">
+    <value>“{name}”을(를) 휴지통으로 옮기지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="TrashNoFreeName" xml:space="preserve">
+    <value>휴지통에 “{name}”에 사용할 수 있는 이름이 남아 있지 않습니다.</value>
+  </data>
+  <data name="TrashOtherDisk" xml:space="preserve">
+    <value>“{name}”이(가) 휴지통과 다른 디스크에 있어 이동하지 못했습니다. 대신 삭제하세요.</value>
+  </data>
+  <data name="TrashOwnedByOther" xml:space="preserve">
+    <value>휴지통이 다른 사용자의 소유이므로 항목을 이동하지 못했습니다.</value>
+  </data>
+  <data name="TrashPermissionDenied" xml:space="preserve">
+    <value>“{name}”을(를) 휴지통으로 옮기지 못했습니다. 권한을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="TrashRefused" xml:space="preserve">
+    <value>휴지통에서 “{name}”을(를) 거부했습니다.</value>
+  </data>
+  <data name="TrashWritableByOthers" xml:space="preserve">
+    <value>이 컴퓨터의 다른 사용자가 휴지통을 변경할 수 있으므로 항목을 이동하지 못했습니다.</value>
+  </data>
+  <data name="TrustThisKey" xml:space="preserve">
+    <value>이 키 신뢰…</value>
+  </data>
+  <data name="TrustingHostKey" xml:space="preserve">
+    <value>검토한 정확한 호스트 키를 신뢰 목록에 추가하는 중…</value>
+  </data>
+  <data name="UnsupportedProvider" xml:space="preserve">
+    <value>지원되지 않는 공급자</value>
+  </data>
+  <data name="UploadPickerTitle" xml:space="preserve">
+    <value>파일 업로드</value>
+  </data>
+  <data name="VersionHeader" xml:space="preserve">
+    <value>버전</value>
+  </data>
+  <data name="ViewModeName" xml:space="preserve">
+    <value>파일 보기 모드</value>
+  </data>
+  <data name="ViewOptionsHeading" xml:space="preserve">
+    <value>보기 옵션</value>
+  </data>
+  <data name="WaitForDestinationLoad" xml:space="preserve">
+    <value>대상 폴더를 모두 불러올 때까지 기다리세요.</value>
+  </data>
+  <data name="WaitingForSavedProvider" xml:space="preserve">
+    <value>저장된 파일 공급자 대기 중</value>
+  </data>
+  <data name="WaitingForSavedProviderDetail" xml:space="preserve">
+    <value>이 파일 패널이 저장된 파일 공급자를 계속 기다리고 있습니다. 대기하는 동안 다른 파일 공급자로 전환되지 않습니다.</value>
+  </data>
+  <data name="WatchStopped" xml:space="preserve">
+    <value>자동 파일 업데이트가 예기치 않게 중지되었습니다. 다시 시도하려면 위치를 새로 고치세요.</value>
+  </data>
+  <data name="WebDavProviderCanceled" xml:space="preserve">
+    <value>WebDAV 작업이 취소되었습니다.</value>
+  </data>
+  <data name="WebDavProviderCollectionMissing" xml:space="preserve">
+    <value>사전 조건에 필요한 WebDAV 컬렉션이 존재하지 않습니다.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMismatch" xml:space="preserve">
+    <value>기존 WebDAV 컬렉션이 요청한 버전과 일치하지 않습니다.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMissing" xml:space="preserve">
+    <value>WebDAV 컬렉션 버전이 존재하지 않아 일치시킬 수 없습니다.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionStale" xml:space="preserve">
+    <value>요청한 WebDAV 컬렉션 버전이 오래되었습니다.</value>
+  </data>
+  <data name="WebDavProviderContinuationInvalid" xml:space="preserve">
+    <value>이 컬렉션에 대한 WebDAV 연속 토큰이 잘못되었습니다.</value>
+  </data>
+  <data name="WebDavProviderDeleteExists" xml:space="preserve">
+    <value>WebDAV 리소스가 존재하지만 삭제 조건상 존재하지 않아야 합니다.</value>
+  </data>
+  <data name="WebDavProviderHrefBasePath" xml:space="preserve">
+    <value>WebDAV 응답 href가 구성된 기본 경로를 벗어났습니다.</value>
+  </data>
+  <data name="WebDavProviderHrefOrigin" xml:space="preserve">
+    <value>WebDAV 응답 href가 구성된 오리진을 벗어났습니다.</value>
+  </data>
+  <data name="WebDavProviderInvalidLength" xml:space="preserve">
+    <value>WebDAV 파일이 잘못된 콘텐츠 길이를 반환했습니다.</value>
+  </data>
+  <data name="WebDavProviderNoHref" xml:space="preserve">
+    <value>WebDAV 속성 응답에 href가 누락되었습니다.</value>
+  </data>
+  <data name="WebDavProviderNoRecursiveTransfer" xml:space="preserve">
+    <value>WebDAV 전송은 재귀 컬렉션 COPY 또는 MOVE를 지원하지 않습니다.</value>
+  </data>
+  <data name="WebDavProviderNoSelfDescription" xml:space="preserve">
+    <value>WebDAV 컬렉션이 자체 설명을 제공하지 않았습니다.</value>
+  </data>
+  <data name="WebDavProviderNoShallowDelete" xml:space="preserve">
+    <value>RFC 4918 DELETE는 컬렉션에 대해 재귀적으로 동작하므로 경합 없는 얕은 삭제를 사용할 수 없습니다.</value>
+  </data>
+  <data name="WebDavProviderNoStrongETag" xml:space="preserve">
+    <value>WebDAV 리소스가 안전한 변경에 필요한 강한 ETag를 제공하지 않았습니다.</value>
+  </data>
+  <data name="WebDavProviderNonCollectionExists" xml:space="preserve">
+    <value>WebDAV 대상에 컬렉션이 아닌 리소스가 이미 존재합니다.</value>
+  </data>
+  <data name="WebDavProviderNotCollection" xml:space="preserve">
+    <value>WebDAV 위치가 컬렉션이 아닙니다.</value>
+  </data>
+  <data name="WebDavProviderOtherLocation" xml:space="preserve">
+    <value>위치가 다른 WebDAV 프로필 또는 권한에 속합니다.</value>
+  </data>
+  <data name="WebDavProviderPageTooLarge" xml:space="preserve">
+    <value>요청한 WebDAV 목록 페이지가 너무 큽니다.</value>
+  </data>
+  <data name="WebDavProviderPathRequired" xml:space="preserve">
+    <value>WebDAV에는 계층형 위치 주소가 필요합니다.</value>
+  </data>
+  <data name="WebDavProviderRangeIgnored" xml:space="preserve">
+    <value>WebDAV 서버가 0이 아닌 바이트 범위를 무시했습니다. 전체 접두사를 읽으면 읽기 제한을 위반하게 됩니다.</value>
+  </data>
+  <data name="WebDavProviderRangeMismatch" xml:space="preserve">
+    <value>WebDAV 서버가 다른 바이트 범위에 대한 부분 응답을 반환했습니다.</value>
+  </data>
+  <data name="WebDavProviderReadCollection" xml:space="preserve">
+    <value>WebDAV 컬렉션은 파일로 읽을 수 없습니다.</value>
+  </data>
+  <data name="WebDavProviderReadOffset" xml:space="preserve">
+    <value>요청한 오프셋이 WebDAV 리소스의 끝을 벗어났습니다.</value>
+  </data>
+  <data name="WebDavProviderReadTooLarge" xml:space="preserve">
+    <value>요청한 읽기가 공급자의 제한된 읽기 한도를 초과합니다.</value>
+  </data>
+  <data name="WebDavProviderRedirectBasePath" xml:space="preserve">
+    <value>WebDAV 요청이 구성된 기본 경로 외부로 리디렉션되었습니다.</value>
+  </data>
+  <data name="WebDavProviderRedirectOrigin" xml:space="preserve">
+    <value>WebDAV 요청이 구성된 오리진 외부로 리디렉션되었습니다.</value>
+  </data>
+  <data name="WebDavProviderRenameSame" xml:space="preserve">
+    <value>WebDAV 이름 바꾸기의 원본과 대상이 동일합니다.</value>
+  </data>
+  <data name="WebDavProviderResourceChanged" xml:space="preserve">
+    <value>요청한 범위를 읽기 전에 WebDAV 리소스가 변경되었습니다.</value>
+  </data>
+  <data name="WebDavProviderResourceMissing" xml:space="preserve">
+    <value>속성 응답에서 WebDAV 리소스를 찾지 못했습니다.</value>
+  </data>
+  <data name="WebDavProviderResourceVersionStale" xml:space="preserve">
+    <value>요청한 WebDAV 리소스 버전이 오래되었습니다.</value>
+  </data>
+  <data name="WebDavProviderResponseEnded" xml:space="preserve">
+    <value>요청한 모든 바이트를 수신하기 전에 WebDAV 응답이 종료되었습니다.</value>
+  </data>
+  <data name="WebDavProviderResponseTooLarge" xml:space="preserve">
+    <value>WebDAV 속성 응답이 구성된 제한을 초과합니다.</value>
+  </data>
+  <data name="WebDavProviderResponseTooManyEntries" xml:space="preserve">
+    <value>WebDAV 속성 응답에 항목이 너무 많습니다.</value>
+  </data>
+  <data name="WebDavProviderRootCreate" xml:space="preserve">
+    <value>WebDAV 공급자 루트를 만들거나 바꿀 수 없습니다.</value>
+  </data>
+  <data name="WebDavProviderRootDelete" xml:space="preserve">
+    <value>WebDAV 공급자 루트를 삭제할 수 없습니다.</value>
+  </data>
+  <data name="WebDavProviderRootRename" xml:space="preserve">
+    <value>WebDAV 공급자 루트의 이름을 바꾸거나 대체할 수 없습니다.</value>
+  </data>
+  <data name="WebDavProviderRootReplaceFile" xml:space="preserve">
+    <value>WebDAV 공급자 루트를 파일로 바꿀 수 없습니다.</value>
+  </data>
+  <data name="WebDavProviderRootTransfer" xml:space="preserve">
+    <value>WebDAV 공급자 루트를 전송하거나 바꿀 수 없습니다.</value>
+  </data>
+  <data name="WebDavProviderTooManyEntries" xml:space="preserve">
+    <value>WebDAV 컬렉션에 제한 수인 {count}개를 초과하는 항목이 포함되어 있습니다.</value>
+  </data>
+  <data name="WebDavProviderTransferSame" xml:space="preserve">
+    <value>WebDAV 전송의 원본과 대상이 동일합니다.</value>
+  </data>
+  <data name="WebDavProviderUnencodablePath" xml:space="preserve">
+    <value>WebDAV 경로에 URI 세그먼트로 인코딩할 수 없는 텍스트가 포함되어 있습니다.</value>
+  </data>
+  <data name="WebDavProviderUnreadableVersion" xml:space="preserve">
+    <value>WebDAV 서버가 Asura에서 읽을 수 없는 버전 태그를 보냈습니다. 새로 고친 후 다시 시도하세요.</value>
+  </data>
+  <data name="WebDavProviderUnsafeName" xml:space="preserve">
+    <value>WebDAV href에 안전하게 표현할 수 없는 이름이 포함되어 있습니다.</value>
+  </data>
+  <data name="WebDavProviderUploadIncomplete" xml:space="preserve">
+    <value>WebDAV 전송이 선언된 업로드 내용을 모두 처리하지 못했습니다.</value>
+  </data>
+  <data name="WebDavUriAbsolute" xml:space="preserve">
+    <value>WebDAV 기본 URI는 절대 URI여야 합니다.</value>
+  </data>
+  <data name="WebDavUriRequired" xml:space="preserve">
+    <value>WebDAV 기본 URI는 필수입니다.</value>
+  </data>
+  <data name="WebPageOpenFailed" xml:space="preserve">
+    <value>Asura에서 웹 페이지를 열지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="WebPagePreviewUnavailable" xml:space="preserve">
+    <value>이 위치에서는 웹 페이지 미리보기를 사용할 수 없습니다.</value>
+  </data>
+  <data name="WebPreviewUnavailable" xml:space="preserve">
+    <value>이 컴퓨터에서는 웹 페이지를 미리볼 수 없습니다.</value>
+  </data>
+  <data name="WholeFileUnsupported" xml:space="preserve">
+    <value>이 위치에서는 전체 파일을 열 수 없습니다.</value>
+  </data>
+</root>

@@ -1,0 +1,1377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFileFailed" xml:space="preserve">
+    <value>Asura 无法添加所选文件。{reason}</value>
+  </data>
+  <data name="AddFilterConditionName" xml:space="preserve">
+    <value>添加筛选条件</value>
+  </data>
+  <data name="AddFilterConditionTooltip" xml:space="preserve">
+    <value>添加条件</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>添加行</value>
+  </data>
+  <data name="AddRowMenuName" xml:space="preserve">
+    <value>从上下文菜单添加数据库行</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>添加数据库行</value>
+  </data>
+  <data name="AddRowTooltip" xml:space="preserve">
+    <value>添加行</value>
+  </data>
+  <data name="ApplyCellEditorName" xml:space="preserve">
+    <value>应用数据库单元格编辑器中的值</value>
+  </data>
+  <data name="ApplyFilterName" xml:space="preserve">
+    <value>应用表筛选器</value>
+  </data>
+  <data name="CatalogExtractionTimedOut" xml:space="preserve">
+    <value>目录提取在 {seconds} 秒后停止。</value>
+  </data>
+  <data name="CatalogFirstObjectsOnly" xml:space="preserve">
+    <value>共 {total} 个对象，仅加载了前 {loaded} 个。</value>
+  </data>
+  <data name="CatalogIntrinsicLimit" xml:space="preserve">
+    <value>内置符号目录已达到安全元数据上限。</value>
+  </data>
+  <data name="CatalogIntrinsicTimedOut" xml:space="preserve">
+    <value>内置符号提取在 {seconds} 秒后停止。</value>
+  </data>
+  <data name="CatalogIntrinsicUnavailable" xml:space="preserve">
+    <value>此连接的内置 SQL 元数据不可用。</value>
+  </data>
+  <data name="CatalogParameterCountLimit" xml:space="preserve">
+    <value>例程目录已达到安全参数数量上限。</value>
+  </data>
+  <data name="CatalogRoutineArityContradicts" xml:space="preserve">
+    <value>由于实参数量与形参定义矛盾，例程列表中已省略“{routine}”。</value>
+  </data>
+  <data name="CatalogRoutineArityInvalid" xml:space="preserve">
+    <value>由于参数数量元数据无效，例程列表中已省略“{routine}”。</value>
+  </data>
+  <data name="CatalogRoutineArityTooLarge" xml:space="preserve">
+    <value>由于参数数量超出安全限制，例程列表中已省略“{routine}”。</value>
+  </data>
+  <data name="CatalogRoutineBudgetSpent" xml:space="preserve">
+    <value>例程目录已无剩余元数据配额。</value>
+  </data>
+  <data name="CatalogRoutineCountLimit" xml:space="preserve">
+    <value>例程目录已达到安全例程数量上限。</value>
+  </data>
+  <data name="CatalogRoutineLimit" xml:space="preserve">
+    <value>例程目录已达到安全元数据上限。</value>
+  </data>
+  <data name="CatalogRoutineParametersInconsistent" xml:space="preserve">
+    <value>由于参数元数据不一致，例程列表中已省略“{routine}”。</value>
+  </data>
+  <data name="CatalogRoutineSizeLimit" xml:space="preserve">
+    <value>例程目录已达到安全元数据大小上限。</value>
+  </data>
+  <data name="CatalogRoutineTimedOut" xml:space="preserve">
+    <value>例程提取在 {seconds} 秒后停止。</value>
+  </data>
+  <data name="CatalogRoutinesUnavailable" xml:space="preserve">
+    <value>此连接的例程元数据不可用。</value>
+  </data>
+  <data name="CatalogSizeLimit" xml:space="preserve">
+    <value>目录已达到安全元数据大小上限。</value>
+  </data>
+  <data name="CellEditorDialogName" xml:space="preserve">
+    <value>数据库单元格编辑器对话框</value>
+  </data>
+  <data name="CellEditorTitle" xml:space="preserve">
+    <value>单元格编辑器</value>
+  </data>
+  <data name="CellEditorValueName" xml:space="preserve">
+    <value>{column} 的单元格编辑器值</value>
+  </data>
+  <data name="ChooseFileForColumnTitle" xml:space="preserve">
+    <value>为“{column}”选择文件</value>
+  </data>
+  <data name="ChooseFilterColumnAndOperator" xml:space="preserve">
+    <value>请先选择列和运算符。</value>
+  </data>
+  <data name="ClearFilterName" xml:space="preserve">
+    <value>清除表筛选器</value>
+  </data>
+  <data name="ClipboardCopyTooLarge" xml:space="preserve">
+    <value>数据过大，无法复制到剪贴板。请改为将当前页导出为文件。</value>
+  </data>
+  <data name="ClipboardNoText" xml:space="preserve">
+    <value>剪贴板中不包含文本。</value>
+  </data>
+  <data name="ClipboardValueTooLarge" xml:space="preserve">
+    <value>剪贴板中的值超过 16 MiB。</value>
+  </data>
+  <data name="ClipboardWriteFailed" xml:space="preserve">
+    <value>Asura 无法复制到剪贴板。{reason}</value>
+  </data>
+  <data name="CloseCellEditorName" xml:space="preserve">
+    <value>关闭数据库单元格编辑器</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>关闭数据库面板</value>
+  </data>
+  <data name="CloseRowInspectorName" xml:space="preserve">
+    <value>关闭行检查器</value>
+  </data>
+  <data name="CloseRowInspectorTooltip" xml:space="preserve">
+    <value>关闭行检查器</value>
+  </data>
+  <data name="ColumnNotEditable" xml:space="preserve">
+    <value>{column} 需要一个无法在此安全编辑的值。请改用 SQL 编辑。</value>
+  </data>
+  <data name="ColumnNotNullable" xml:space="preserve">
+    <value>{column} 不允许为 NULL。</value>
+  </data>
+  <data name="ColumnRequiresBoolean" xml:space="preserve">
+    <value>{column} 需要 true 或 false。</value>
+  </data>
+  <data name="ColumnRequiresFile" xml:space="preserve">
+    <value>{column} 需要文件值。</value>
+  </data>
+  <data name="ColumnRequiresValue" xml:space="preserve">
+    <value>{column} 需要一个值。</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>必须填写连接名称。</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>已连接到 {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>正在连接到 {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>无法连接到 {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>无连接</value>
+  </data>
+  <data name="ConnectionStringUnreadable" xml:space="preserve">
+    <value>Asura 无法读取此 {driver} 连接字符串。请检查格式，或改选“参数”并填写相应字段。</value>
+  </data>
+  <data name="ConnectionSummaryName" xml:space="preserve">
+    <value>连接摘要</value>
+  </data>
+  <data name="CopyCellValue" xml:space="preserve">
+    <value>复制单元格值</value>
+  </data>
+  <data name="CopyCellValueName" xml:space="preserve">
+    <value>复制当前活动数据库单元格的值</value>
+  </data>
+  <data name="CopyColumnValues" xml:space="preserve">
+    <value>复制所有列值</value>
+  </data>
+  <data name="CopyColumnValuesName" xml:space="preserve">
+    <value>复制当前活动数据库列中的所有值</value>
+  </data>
+  <data name="CopyObjectNameName" xml:space="preserve">
+    <value>复制此对象的名称</value>
+  </data>
+  <data name="CopyRow" xml:space="preserve">
+    <value>复制行</value>
+  </data>
+  <data name="CopyRowAs" xml:space="preserve">
+    <value>将行复制为</value>
+  </data>
+  <data name="CopyRowAsCsvName" xml:space="preserve">
+    <value>将所选数据库行复制为 CSV</value>
+  </data>
+  <data name="CopyRowAsInsertName" xml:space="preserve">
+    <value>将所选数据库行复制为 SQL INSERT 语句</value>
+  </data>
+  <data name="CopyRowAsInsertTooltip" xml:space="preserve">
+    <value>为当前活动数据库复制可执行的 INSERT 语句。</value>
+  </data>
+  <data name="CopyRowAsInsertUnavailable" xml:space="preserve">
+    <value>复制为 INSERT 语句需要来自单个表的行。</value>
+  </data>
+  <data name="CopyRowAsJsonName" xml:space="preserve">
+    <value>将所选数据库行复制为 JSON</value>
+  </data>
+  <data name="CopyRowAsName" xml:space="preserve">
+    <value>将所选数据库行复制为</value>
+  </data>
+  <data name="CopyRowFailed" xml:space="preserve">
+    <value>Asura 无法复制所选行。{reason}</value>
+  </data>
+  <data name="CopyRowName" xml:space="preserve">
+    <value>复制所选数据库行</value>
+  </data>
+  <data name="CopyValueFailed" xml:space="preserve">
+    <value>Asura 无法复制所选值。{reason}</value>
+  </data>
+  <data name="CsvColumnNameTooLong" xml:space="preserve">
+    <value>CSV 文件第一行中的某个列名超过了 {limit} 个字符。请缩短后再重新导入。</value>
+  </data>
+  <data name="CsvColumnNotText" xml:space="preserve">
+    <value>列“{column}”无法保存文本，因此无法从 CSV 导入。</value>
+  </data>
+  <data name="CsvDuplicateColumns" xml:space="preserve">
+    <value>{count, plural, other {CSV 文件中的列名必须唯一，但 {names} 出现了多次。请重命名重复的列，然后重新导入。}}</value>
+  </data>
+  <data name="CsvEmpty" xml:space="preserve">
+    <value>CSV 文件为空。请选择第一行包含列名的文件。</value>
+  </data>
+  <data name="CsvFileTooLarge" xml:space="preserve">
+    <value>CSV 文件过大，无法导入。请导入不超过 16 MB 的文件，或将其拆分为更小的文件。</value>
+  </data>
+  <data name="CsvGeneratedColumn" xml:space="preserve">
+    <value>CSV 列“{column}”由数据库自动填充，因此无法导入。</value>
+  </data>
+  <data name="CsvMissingColumnName" xml:space="preserve">
+    <value>CSV 文件第一行中的每一列都需要有名称。请补充缺失的列名，然后重新导入。</value>
+  </data>
+  <data name="CsvNoRows" xml:space="preserve">
+    <value>CSV 文件中没有数据行。</value>
+  </data>
+  <data name="CsvQuoteInsideValue" xml:space="preserve">
+    <value>CSV 文件中未加引号的值内部包含引号，位于第 {position, number} 个字符处。请将该值用引号括起，并将其中的引号双写后再重新导入。</value>
+  </data>
+  <data name="CsvReadFailed" xml:space="preserve">
+    <value>Asura 无法读取该 CSV 文件。请确认它是以逗号分隔的文本且第一行为列名，然后重新导入。</value>
+  </data>
+  <data name="CsvRowError" xml:space="preserve">
+    <value>CSV 第 {row, number} 行：{error}</value>
+  </data>
+  <data name="CsvRowWidthMismatch" xml:space="preserve">
+    <value>CSV 文件第 {row, number} 行有 {values, plural, other {# 个值}}，但表头有 {columns, plural, other {# 列}}。请修复该行，然后重新导入。</value>
+  </data>
+  <data name="CsvTextAfterQuote" xml:space="preserve">
+    <value>CSV 文件中结束引号后存在文本，位于第 {position, number} 个字符处。请修正引号格式，然后重新导入。</value>
+  </data>
+  <data name="CsvTooLargeToStage" xml:space="preserve">
+    <value>导入的数据量过大，无法一次性暂存。请分批导入较少的行。</value>
+  </data>
+  <data name="CsvTooManyCells" xml:space="preserve">
+    <value>此次导入将更改超过 {limit} 个单元格。请分批导入较少的行。</value>
+  </data>
+  <data name="CsvTooManyColumns" xml:space="preserve">
+    <value>CSV 文件的某一行超过了 {count, plural, other {# 列}}。请移除多余的列，然后重新导入。</value>
+  </data>
+  <data name="CsvTooManyRows" xml:space="preserve">
+    <value>CSV 文件超过了 {limit} 行。请将其拆分为不超过该行数的文件，然后逐个导入。</value>
+  </data>
+  <data name="CsvUnclosedQuote" xml:space="preserve">
+    <value>CSV 文件在带引号的值内部结束。请补全缺失的结束引号，然后重新导入。</value>
+  </data>
+  <data name="CsvUnknownColumn" xml:space="preserve">
+    <value>CSV 列“{column}”不在此表中。</value>
+  </data>
+  <data name="CurrentDatabaseName" xml:space="preserve">
+    <value>当前数据库</value>
+  </data>
+  <data name="DatabasePerspectiveDiagram" xml:space="preserve">
+    <value>ER 图</value>
+  </data>
+  <data name="DatabasePerspectiveDiagramName" xml:space="preserve">
+    <value>显示数据库 Mermaid ER 图</value>
+  </data>
+  <data name="DatabasePerspectiveName" xml:space="preserve">
+    <value>数据库视图</value>
+  </data>
+  <data name="DatabasePerspectiveObjects" xml:space="preserve">
+    <value>对象</value>
+  </data>
+  <data name="DatabasePerspectiveObjectsName" xml:space="preserve">
+    <value>显示数据库对象</value>
+  </data>
+  <data name="DatabaseProfileValidationConnectionString" xml:space="preserve">
+    <value>已保存的数据库连接需要连接字符串。</value>
+  </data>
+  <data name="DatabaseProfileValidationInlineTunnel" xml:space="preserve">
+    <value>内联数据库隧道必须是 SSH 端点。</value>
+  </data>
+  <data name="DatabaseProfileValidationTunnelBoth" xml:space="preserve">
+    <value>数据库连接可以通过已保存的连接或自身的隧道建立隧道，但不能同时使用两者。</value>
+  </data>
+  <data name="DeleteRow" xml:space="preserve">
+    <value>删除行</value>
+  </data>
+  <data name="DeleteRowMenuName" xml:space="preserve">
+    <value>从上下文菜单删除所选数据库行</value>
+  </data>
+  <data name="DeleteRowsMenu" xml:space="preserve">
+    <value>{count, plural, other {删除 # 行}}</value>
+  </data>
+  <data name="DeleteRowsName" xml:space="preserve">
+    <value>删除所选数据库行</value>
+  </data>
+  <data name="DeleteRowsTooltip" xml:space="preserve">
+    <value>删除所选行</value>
+  </data>
+  <data name="DiagramChangedWhileSaving" xml:space="preserve">
+    <value>保存对话框打开期间数据库图发生了变化。请重新保存。</value>
+  </data>
+  <data name="DiagramCopyFailed" xml:space="preserve">
+    <value>Asura 无法复制图表。{reason}</value>
+  </data>
+  <data name="DiagramCopySource" xml:space="preserve">
+    <value>复制源码</value>
+  </data>
+  <data name="DiagramCopySourceName" xml:space="preserve">
+    <value>复制 Mermaid ER 图源码</value>
+  </data>
+  <data name="DiagramCopySvg" xml:space="preserve">
+    <value>复制 SVG</value>
+  </data>
+  <data name="DiagramCopySvgName" xml:space="preserve">
+    <value>复制渲染后的 Mermaid ER 图 SVG</value>
+  </data>
+  <data name="DiagramFit" xml:space="preserve">
+    <value>适应</value>
+  </data>
+  <data name="DiagramFitName" xml:space="preserve">
+    <value>使 ER 图适应面板</value>
+  </data>
+  <data name="DiagramFitTooltip" xml:space="preserve">
+    <value>适应整个图表</value>
+  </data>
+  <data name="DiagramMustRenderForSvg" xml:space="preserve">
+    <value>必须先完成图表渲染，才能将其导出为 SVG。选择 Mermaid Markdown 可在不渲染的情况下导出完整架构。</value>
+  </data>
+  <data name="DiagramName" xml:space="preserve">
+    <value>渲染后的 Mermaid ER 图</value>
+  </data>
+  <data name="DiagramRenderFailed" xml:space="preserve">
+    <value>Asura 无法绘制 ER 图。{reason}</value>
+  </data>
+  <data name="DiagramSave" xml:space="preserve">
+    <value>保存…</value>
+  </data>
+  <data name="DiagramSaveFailed" xml:space="preserve">
+    <value>Asura 无法保存图表。{reason}</value>
+  </data>
+  <data name="DiagramSaveName" xml:space="preserve">
+    <value>保存 Mermaid ER 图</value>
+  </data>
+  <data name="DiagramStoppedResponding" xml:space="preserve">
+    <value>图表已停止响应。请重新打开以重新绘制。</value>
+  </data>
+  <data name="DiagramTooLargeForClipboard" xml:space="preserve">
+    <value>此图表过大，无法复制到剪贴板。请将其保存到文件以保留完整图表。</value>
+  </data>
+  <data name="DiagramZoomInName" xml:space="preserve">
+    <value>放大 ER 图</value>
+  </data>
+  <data name="DiagramZoomInTooltip" xml:space="preserve">
+    <value>放大</value>
+  </data>
+  <data name="DiagramZoomOutName" xml:space="preserve">
+    <value>缩小 ER 图</value>
+  </data>
+  <data name="DiagramZoomOutTooltip" xml:space="preserve">
+    <value>缩小</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>断开连接</value>
+  </data>
+  <data name="DriverDatabasePathLabel" xml:space="preserve">
+    <value>数据库路径</value>
+  </data>
+  <data name="DriverServiceLabel" xml:space="preserve">
+    <value>服务</value>
+  </data>
+  <data name="DuplicateRow" xml:space="preserve">
+    <value>创建行副本</value>
+  </data>
+  <data name="DuplicateRowName" xml:space="preserve">
+    <value>为所选数据库行创建副本</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>编辑此数据库连接</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>编辑连接…</value>
+  </data>
+  <data name="EditingInnoDbOnly" xml:space="preserve">
+    <value>仅事务型 InnoDB 表支持安全行编辑。</value>
+  </data>
+  <data name="EditingKeyNotParameterizable" xml:space="preserve">
+    <value>此主键类型无法安全地进行参数化。</value>
+  </data>
+  <data name="EditingNeedsPrimaryKey" xml:space="preserve">
+    <value>安全行编辑需要主键。</value>
+  </data>
+  <data name="EditingNotAdvertised" xml:space="preserve">
+    <value>此数据库未声明支持安全行编辑。</value>
+  </data>
+  <data name="EditingRowChanged" xml:space="preserve">
+    <value>该行自加载后已发生变化。</value>
+  </data>
+  <data name="EditingViewsReadOnly" xml:space="preserve">
+    <value>视图为只读。</value>
+  </data>
+  <data name="EmptyResultHint" xml:space="preserve">
+    <value>连接后，运行语句或选择一个对象以预览其数据行。</value>
+  </data>
+  <data name="EnterConnectionStringFirst" xml:space="preserve">
+    <value>请先输入连接字符串。</value>
+  </data>
+  <data name="EnterConnectionStringOrUrl" xml:space="preserve">
+    <value>请先输入连接字符串或 URL。</value>
+  </data>
+  <data name="EnterStatement" xml:space="preserve">
+    <value>请输入要运行的语句。</value>
+  </data>
+  <data name="ErrorConnectionLost" xml:space="preserve">
+    <value>与数据库的连接已断开。</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>数据库错误</value>
+  </data>
+  <data name="ErrorOutcomeUnknown" xml:space="preserve">
+    <value>Asura 在确认结果前与数据库失去了联系，因此更改可能已生效也可能未生效。请重新加载数据并检查后再试。</value>
+  </data>
+  <data name="ErrorReconnectNextStep" xml:space="preserve">
+    <value>请重新连接后再试。</value>
+  </data>
+  <data name="ErrorSecureConnection" xml:space="preserve">
+    <value>Asura 无法建立安全连接。请检查连接的 TLS 设置，然后重试。</value>
+  </data>
+  <data name="ErrorServerSaid" xml:space="preserve">
+    <value>数据库返回：{reason}</value>
+  </data>
+  <data name="ErrorServerUnreachable" xml:space="preserve">
+    <value>Asura 无法连接数据库服务器。请检查主机和端口并确认服务器正在运行，然后重新连接。</value>
+  </data>
+  <data name="ErrorStatementsMayHaveRun" xml:space="preserve">
+    <value>它之前的语句可能已经执行。请先检查数据库，然后再重新运行。</value>
+  </data>
+  <data name="ErrorTimedOut" xml:space="preserve">
+    <value>数据库未在规定时间内响应。</value>
+  </data>
+  <data name="ErrorTimedOutNextStep" xml:space="preserve">
+    <value>请检查连接，然后重试。</value>
+  </data>
+  <data name="ExpandedCellEditorName" xml:space="preserve">
+    <value>展开的单元格编辑器</value>
+  </data>
+  <data name="ExportChooseFolder" xml:space="preserve">
+    <value>选择要将当前页导出到的文件夹。</value>
+  </data>
+  <data name="ExportLocationUnsafe" xml:space="preserve">
+    <value>无法安全替换此位置。请选择此计算机上的文件夹，以免导出中断损坏现有文件。</value>
+  </data>
+  <data name="ExportPage" xml:space="preserve">
+    <value>导出当前页…</value>
+  </data>
+  <data name="ExportPageChanged" xml:space="preserve">
+    <value>保存对话框打开期间数据库页面发生了变化。请重新开始导出。</value>
+  </data>
+  <data name="ExportPageDialogTitle" xml:space="preserve">
+    <value>导出当前页</value>
+  </data>
+  <data name="ExportPageFailed" xml:space="preserve">
+    <value>Asura 无法导出当前页。{reason}</value>
+  </data>
+  <data name="ExportPageName" xml:space="preserve">
+    <value>导出当前数据库页</value>
+  </data>
+  <data name="ExportUnsupportedExtension" xml:space="preserve">
+    <value>Asura 无法将页面导出为“{extension}”文件。请使用以 .csv 或 .json 结尾的名称。</value>
+  </data>
+  <data name="FailedConnect" xml:space="preserve">
+    <value>Asura 无法连接到数据库。</value>
+  </data>
+  <data name="FailedLoadRows" xml:space="preserve">
+    <value>Asura 无法加载数据行。</value>
+  </data>
+  <data name="FailedOpenDiagram" xml:space="preserve">
+    <value>Asura 无法打开图表。</value>
+  </data>
+  <data name="FailedOpenValue" xml:space="preserve">
+    <value>Asura 无法打开完整值。</value>
+  </data>
+  <data name="FailedReloadAfterSave" xml:space="preserve">
+    <value>更改已保存，但 Asura 无法重新加载数据行。</value>
+  </data>
+  <data name="FailedRunStatement" xml:space="preserve">
+    <value>Asura 无法运行该语句。</value>
+  </data>
+  <data name="FailedSaveChanges" xml:space="preserve">
+    <value>Asura 无法保存更改。</value>
+  </data>
+  <data name="FieldDatabaseLabel" xml:space="preserve">
+    <value>数据库</value>
+  </data>
+  <data name="FilePathRequired" xml:space="preserve">
+    <value>必须填写数据库文件路径。</value>
+  </data>
+  <data name="FileTypeCsv" xml:space="preserve">
+    <value>CSV 数据</value>
+  </data>
+  <data name="FileTypeJson" xml:space="preserve">
+    <value>JSON 数据</value>
+  </data>
+  <data name="FileTypeMermaidMarkdown" xml:space="preserve">
+    <value>Mermaid Markdown</value>
+  </data>
+  <data name="FileTypeSvgDiagram" xml:space="preserve">
+    <value>SVG 图表</value>
+  </data>
+  <data name="FilterColumnGone" xml:space="preserve">
+    <value>列“{column}”已不再可用。</value>
+  </data>
+  <data name="FilterColumnName" xml:space="preserve">
+    <value>筛选列</value>
+  </data>
+  <data name="FilterColumnWatermark" xml:space="preserve">
+    <value>列</value>
+  </data>
+  <data name="FilterConditionEnabledName" xml:space="preserve">
+    <value>启用此筛选条件</value>
+  </data>
+  <data name="FilterConditionEnabledTooltip" xml:space="preserve">
+    <value>应用筛选时包含此条件</value>
+  </data>
+  <data name="FilterListCount" xml:space="preserve">
+    <value>IN 筛选条件需要 1 到 {max} 个以逗号分隔的值。</value>
+  </data>
+  <data name="FilterListTooLong" xml:space="preserve">
+    <value>筛选列表限制为 64 KiB 文本。</value>
+  </data>
+  <data name="FilterOperatorAtLeast" xml:space="preserve">
+    <value>大于或等于</value>
+  </data>
+  <data name="FilterOperatorAtMost" xml:space="preserve">
+    <value>小于或等于</value>
+  </data>
+  <data name="FilterOperatorContains" xml:space="preserve">
+    <value>包含</value>
+  </data>
+  <data name="FilterOperatorEndsWith" xml:space="preserve">
+    <value>结尾是</value>
+  </data>
+  <data name="FilterOperatorEqual" xml:space="preserve">
+    <value>等于</value>
+  </data>
+  <data name="FilterOperatorGreaterThan" xml:space="preserve">
+    <value>大于</value>
+  </data>
+  <data name="FilterOperatorIn" xml:space="preserve">
+    <value>在列表中</value>
+  </data>
+  <data name="FilterOperatorIsNotNull" xml:space="preserve">
+    <value>不为 NULL</value>
+  </data>
+  <data name="FilterOperatorIsNull" xml:space="preserve">
+    <value>为 NULL</value>
+  </data>
+  <data name="FilterOperatorLessThan" xml:space="preserve">
+    <value>小于</value>
+  </data>
+  <data name="FilterOperatorName" xml:space="preserve">
+    <value>筛选运算符</value>
+  </data>
+  <data name="FilterOperatorNotContains" xml:space="preserve">
+    <value>不包含</value>
+  </data>
+  <data name="FilterOperatorNotEqual" xml:space="preserve">
+    <value>不等于</value>
+  </data>
+  <data name="FilterOperatorNotIn" xml:space="preserve">
+    <value>不在列表中</value>
+  </data>
+  <data name="FilterOperatorStartsWith" xml:space="preserve">
+    <value>开头是</value>
+  </data>
+  <data name="FilterOperatorWatermark" xml:space="preserve">
+    <value>运算符</value>
+  </data>
+  <data name="FilterToggle" xml:space="preserve">
+    <value>筛选</value>
+  </data>
+  <data name="FilterValueName" xml:space="preserve">
+    <value>筛选值</value>
+  </data>
+  <data name="ImportBusy" xml:space="preserve">
+    <value>目前无法导入数据行。请等待当前更改完成后重试。</value>
+  </data>
+  <data name="ImportCsv" xml:space="preserve">
+    <value>导入 CSV…</value>
+  </data>
+  <data name="ImportCsvDialogTitle" xml:space="preserve">
+    <value>导入 CSV 行</value>
+  </data>
+  <data name="ImportCsvFailed" xml:space="preserve">
+    <value>Asura 无法导入 CSV 文件。{reason}</value>
+  </data>
+  <data name="ImportCsvName" xml:space="preserve">
+    <value>从 CSV 导入数据库行</value>
+  </data>
+  <data name="ImportPageChangedWhileOpen" xml:space="preserve">
+    <value>CSV 文件打开期间数据库页面发生了变化。请重新开始导入。</value>
+  </data>
+  <data name="ImportPageChangedWhileReading" xml:space="preserve">
+    <value>读取 CSV 文件期间数据库页面发生了变化。请重新开始导入。</value>
+  </data>
+  <data name="ImportedPanelNeedsConnection" xml:space="preserve">
+    <value>此导入的数据库面板需要连接。其设备本地目标和凭据未随面板导入。</value>
+  </data>
+  <data name="IndexesColumnsHeader" xml:space="preserve">
+    <value>列</value>
+  </data>
+  <data name="IndexesGridName" xml:space="preserve">
+    <value>数据库对象索引</value>
+  </data>
+  <data name="IndexesNameHeader" xml:space="preserve">
+    <value>索引</value>
+  </data>
+  <data name="IndexesPredicateHeader" xml:space="preserve">
+    <value>谓词或表达式</value>
+  </data>
+  <data name="IndexesStatusHeader" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="IndexesUniqueHeader" xml:space="preserve">
+    <value>唯一</value>
+  </data>
+  <data name="InsertValueUnsafe" xml:space="preserve">
+    <value>无法安全地将“{column}”中的值写入 INSERT 脚本。请改用其他方式复制这些行，例如 CSV。</value>
+  </data>
+  <data name="InspectorApplyFieldName" xml:space="preserve">
+    <value>应用 {name}</value>
+  </data>
+  <data name="InspectorApplyValueTooltip" xml:space="preserve">
+    <value>应用（暂存更改；点击“保存”提交该行）</value>
+  </data>
+  <data name="InspectorCopyAsCsvName" xml:space="preserve">
+    <value>将该行复制为 CSV</value>
+  </data>
+  <data name="InspectorCopyAsInsertName" xml:space="preserve">
+    <value>将该行复制为 SQL INSERT 语句</value>
+  </data>
+  <data name="InspectorCopyAsInsertTooltip" xml:space="preserve">
+    <value>适用于当前活动数据库的可执行 INSERT 语句</value>
+  </data>
+  <data name="InspectorCopyAsJsonName" xml:space="preserve">
+    <value>将该行复制为 JSON</value>
+  </data>
+  <data name="InspectorCopyAsLabel" xml:space="preserve">
+    <value>复制为</value>
+  </data>
+  <data name="InspectorCopyAsName" xml:space="preserve">
+    <value>以其他格式复制该行</value>
+  </data>
+  <data name="InspectorCopyAsTooltip" xml:space="preserve">
+    <value>以其他格式复制此行</value>
+  </data>
+  <data name="InspectorDraftValueName" xml:space="preserve">
+    <value>{name} 的草稿值</value>
+  </data>
+  <data name="InspectorEditFieldName" xml:space="preserve">
+    <value>编辑 {name}</value>
+  </data>
+  <data name="InspectorEditValueTooltip" xml:space="preserve">
+    <value>编辑此值</value>
+  </data>
+  <data name="InspectorRevertFieldName" xml:space="preserve">
+    <value>还原 {name}</value>
+  </data>
+  <data name="InspectorRevertValueTooltip" xml:space="preserve">
+    <value>还原此编辑</value>
+  </data>
+  <data name="InvalidValueBoolean" xml:space="preserve">
+    <value>“{value}”不是 true 或 false。</value>
+  </data>
+  <data name="InvalidValueDate" xml:space="preserve">
+    <value>“{value}”不是有效日期，例如 2026-10-08。</value>
+  </data>
+  <data name="InvalidValueDuration" xml:space="preserve">
+    <value>“{value}”不是有效时长，例如 01:30:00。</value>
+  </data>
+  <data name="InvalidValueGuid" xml:space="preserve">
+    <value>“{value}”不是有效的 UUID。</value>
+  </data>
+  <data name="InvalidValueInteger" xml:space="preserve">
+    <value>“{value}”不是整数。</value>
+  </data>
+  <data name="InvalidValueJson" xml:space="preserve">
+    <value>“{value}”不是有效的 JSON。</value>
+  </data>
+  <data name="InvalidValueNumber" xml:space="preserve">
+    <value>“{value}”不是数字。</value>
+  </data>
+  <data name="InvalidValueOther" xml:space="preserve">
+    <value>“{value}”不是此列接受的值。</value>
+  </data>
+  <data name="InvalidValueTime" xml:space="preserve">
+    <value>“{value}”不是有效时间，例如 14:30:00。</value>
+  </data>
+  <data name="InvalidValueTimestamp" xml:space="preserve">
+    <value>“{value}”不是有效的日期和时间，例如 2026-10-08 14:30:00。</value>
+  </data>
+  <data name="InvalidValueTimestampWithZone" xml:space="preserve">
+    <value>“{value}”不是带时区的有效日期和时间，例如 2026-10-08 14:30:00+02:00。</value>
+  </data>
+  <data name="InvalidValueUnsignedInteger" xml:space="preserve">
+    <value>“{value}”不是大于或等于 0 的整数。</value>
+  </data>
+  <data name="JsonExportDuplicateColumn" xml:space="preserve">
+    <value>JSON 导出要求列名唯一，但“{column}”出现了多次。请改用 CSV 导出。</value>
+  </data>
+  <data name="KillSwitchBlocking" xml:space="preserve">
+    <value>工作区路由已断开，其熔断开关正在阻止流量直至路由恢复。请重新连接工作区网络，或在“工作区设置”中关闭其熔断开关，然后重试。</value>
+  </data>
+  <data name="NextPageName" xml:space="preserve">
+    <value>显示下一页数据库内容</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>下一页</value>
+  </data>
+  <data name="NextStepCheckConnection" xml:space="preserve">
+    <value>请检查连接设置，然后重新连接。</value>
+  </data>
+  <data name="NextStepCheckFilters" xml:space="preserve">
+    <value>请检查筛选条件和排序，然后重试。</value>
+  </data>
+  <data name="NextStepCorrectValues" xml:space="preserve">
+    <value>您的编辑已保留。请更正这些值，然后重新保存。</value>
+  </data>
+  <data name="NextStepReloadTable" xml:space="preserve">
+    <value>请重新加载表以查看更改。</value>
+  </data>
+  <data name="NextStepSaveAgain" xml:space="preserve">
+    <value>您的编辑已保留。请重新保存；如果持续失败，请重新连接。</value>
+  </data>
+  <data name="NextStepTryAgain" xml:space="preserve">
+    <value>请重试；如果持续失败，请重新连接。</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>无连接 — 请从连接菜单中选择一个连接。</value>
+  </data>
+  <data name="ObjectActionsName" xml:space="preserve">
+    <value>数据库对象操作</value>
+  </data>
+  <data name="ObjectCount" xml:space="preserve">
+    <value>{count, plural, =0 {无对象} other {# 个对象}}</value>
+  </data>
+  <data name="ObjectFilterName" xml:space="preserve">
+    <value>筛选数据库对象</value>
+  </data>
+  <data name="ObjectFilterWatermark" xml:space="preserve">
+    <value>筛选对象</value>
+  </data>
+  <data name="ObjectKindTable" xml:space="preserve">
+    <value>表</value>
+  </data>
+  <data name="ObjectKindView" xml:space="preserve">
+    <value>视图</value>
+  </data>
+  <data name="ObjectListSplitterName" xml:space="preserve">
+    <value>调整数据库对象列表大小</value>
+  </data>
+  <data name="ObjectPerspectiveData" xml:space="preserve">
+    <value>数据</value>
+  </data>
+  <data name="ObjectPerspectiveDataName" xml:space="preserve">
+    <value>显示表数据</value>
+  </data>
+  <data name="ObjectPerspectiveIndexes" xml:space="preserve">
+    <value>索引</value>
+  </data>
+  <data name="ObjectPerspectiveIndexesName" xml:space="preserve">
+    <value>显示表索引</value>
+  </data>
+  <data name="ObjectPerspectiveName" xml:space="preserve">
+    <value>对象视图</value>
+  </data>
+  <data name="ObjectPerspectiveStructure" xml:space="preserve">
+    <value>结构</value>
+  </data>
+  <data name="ObjectPerspectiveStructureName" xml:space="preserve">
+    <value>显示表结构</value>
+  </data>
+  <data name="ObjectPickerName" xml:space="preserve">
+    <value>选择数据库对象</value>
+  </data>
+  <data name="ObjectPickerPlaceholder" xml:space="preserve">
+    <value>对象</value>
+  </data>
+  <data name="OpenCellEditor" xml:space="preserve">
+    <value>打开单元格编辑器…</value>
+  </data>
+  <data name="OpenCellEditorName" xml:space="preserve">
+    <value>在单元格编辑器中打开当前活动数据库单元格</value>
+  </data>
+  <data name="OpenInNewPanel" xml:space="preserve">
+    <value>在新面板中打开</value>
+  </data>
+  <data name="OpenInNewPanelName" xml:space="preserve">
+    <value>在旁边的面板中打开此对象</value>
+  </data>
+  <data name="OpenInNewTab" xml:space="preserve">
+    <value>在新标签页中打开</value>
+  </data>
+  <data name="OpenInNewTabName" xml:space="preserve">
+    <value>在新标签页中打开此对象</value>
+  </data>
+  <data name="OpenInViewer" xml:space="preserve">
+    <value>在查看器中打开</value>
+  </data>
+  <data name="OpenInViewerName" xml:space="preserve">
+    <value>在数据库标签页中打开此数据库</value>
+  </data>
+  <data name="OpenInViewerTooltip" xml:space="preserve">
+    <value>在完整查看器标签页中打开此数据库</value>
+  </data>
+  <data name="OpenObjectName" xml:space="preserve">
+    <value>打开 {name}</value>
+  </data>
+  <data name="OpenStructure" xml:space="preserve">
+    <value>打开结构</value>
+  </data>
+  <data name="OpenStructureName" xml:space="preserve">
+    <value>打开此对象的结构</value>
+  </data>
+  <data name="OracleEmptyText" xml:space="preserve">
+    <value>Oracle 会将空文本存储为 NULL。请为“{column}”输入值，或将其设为 NULL。</value>
+  </data>
+  <data name="OtherCount" xml:space="preserve">
+    <value>{count, plural, other {另外 # 项}}</value>
+  </data>
+  <data name="OverviewSchemaHeader" xml:space="preserve">
+    <value>模式</value>
+  </data>
+  <data name="PageEmptySummary" xml:space="preserve">
+    <value>无数据行 · {elapsed} ms</value>
+  </data>
+  <data name="PagePosition" xml:space="preserve">
+    <value>第 {page, number} 页</value>
+  </data>
+  <data name="PagePositionName" xml:space="preserve">
+    <value>数据库页码位置</value>
+  </data>
+  <data name="PagePositionOfTotal" xml:space="preserve">
+    <value>第 {page, number} 页，共 {pages, number} 页</value>
+  </data>
+  <data name="PageSizeOutOfRange" xml:space="preserve">
+    <value>每页行数必须介于 1 和 {max} 之间。</value>
+  </data>
+  <data name="PageSummary" xml:space="preserve">
+    <value>第 {first, number}–{last, number} 行 · {elapsed} ms</value>
+  </data>
+  <data name="PageTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, other {前 # 行 · 分页需要主键 · {elapsed} ms}}</value>
+  </data>
+  <data name="PanelKindLabel" xml:space="preserve">
+    <value>数据库</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>数据库面板</value>
+  </data>
+  <data name="PasswordPromptBody" xml:space="preserve">
+    <value>此连接未保存密码。您输入的密码仅用于本次会话。</value>
+  </data>
+  <data name="PasswordPromptCancelName" xml:space="preserve">
+    <value>取消密码提示</value>
+  </data>
+  <data name="PasswordPromptConnectName" xml:space="preserve">
+    <value>使用此密码连接</value>
+  </data>
+  <data name="PasswordPromptFallbackName" xml:space="preserve">
+    <value>数据库</value>
+  </data>
+  <data name="PasswordPromptFieldName" xml:space="preserve">
+    <value>数据库密码</value>
+  </data>
+  <data name="PasswordPromptFieldNameFor" xml:space="preserve">
+    <value>{name} 密码</value>
+  </data>
+  <data name="PasswordPromptSaveBody" xml:space="preserve">
+    <value>仅在当前会话中使用此密码，或安全保存以便后续连接使用。</value>
+  </data>
+  <data name="PasswordPromptSavePasswordName" xml:space="preserve">
+    <value>将密码保存到 {store}</value>
+  </data>
+  <data name="PasswordPromptTitle" xml:space="preserve">
+    <value>数据库密码</value>
+  </data>
+  <data name="PasswordPromptTitleFor" xml:space="preserve">
+    <value>{name} 密码</value>
+  </data>
+  <data name="PasteCell" xml:space="preserve">
+    <value>粘贴</value>
+  </data>
+  <data name="PasteCellName" xml:space="preserve">
+    <value>从剪贴板粘贴数据库单元格值</value>
+  </data>
+  <data name="PasteFailed" xml:space="preserve">
+    <value>Asura 无法从剪贴板粘贴。{reason}</value>
+  </data>
+  <data name="PendingChangesBeforeConnectionChange" xml:space="preserve">
+    <value>更改连接前，请先保存或还原待处理的行更改。</value>
+  </data>
+  <data name="PendingChangesBeforeDatabaseSwitch" xml:space="preserve">
+    <value>切换数据库前，请先保存或还原待处理的行更改。</value>
+  </data>
+  <data name="PendingChangesBeforeDisconnect" xml:space="preserve">
+    <value>断开连接前，请先保存或还原待处理的行更改。</value>
+  </data>
+  <data name="PendingChangesBeforeDriverChange" xml:space="preserve">
+    <value>更改数据库驱动前，请先保存或还原待处理的行更改。</value>
+  </data>
+  <data name="PendingChangesBeforeLeavingObject" xml:space="preserve">
+    <value>离开此对象前，请先保存或还原待处理的行更改。</value>
+  </data>
+  <data name="PendingChangesBeforeOpeningObject" xml:space="preserve">
+    <value>打开另一个对象前，请先保存或还原待处理的行更改。</value>
+  </data>
+  <data name="PendingChangesBeforeReconnect" xml:space="preserve">
+    <value>重新连接前，请先保存或还原待处理的行更改。</value>
+  </data>
+  <data name="PendingChangesBeforeRouteChange" xml:space="preserve">
+    <value>更改连接路由前，请先保存或还原待处理的行更改。</value>
+  </data>
+  <data name="PendingChangesBeforeRunningSql" xml:space="preserve">
+    <value>运行 SQL 前，请先保存或还原待处理的行更改。</value>
+  </data>
+  <data name="PendingChangesFirst" xml:space="preserve">
+    <value>请先保存或还原待处理的行更改。</value>
+  </data>
+  <data name="PortOutOfRange" xml:space="preserve">
+    <value>端口必须是 1 到 65535 之间的数字。</value>
+  </data>
+  <data name="PreviousPageName" xml:space="preserve">
+    <value>显示上一页数据库内容</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>上一页</value>
+  </data>
+  <data name="QueryResultsTitle" xml:space="preserve">
+    <value>查询结果</value>
+  </data>
+  <data name="QuerySummary" xml:space="preserve">
+    <value>{count, plural, =0 {无数据行 · {elapsed} ms} other {# 行 · {elapsed} ms}}</value>
+  </data>
+  <data name="QueryTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, other {前 # 行（已截断） · {elapsed} ms}}</value>
+  </data>
+  <data name="QuickFilter" xml:space="preserve">
+    <value>快速筛选</value>
+  </data>
+  <data name="QuickFilterContains" xml:space="preserve">
+    <value>{column} 包含 {value}</value>
+  </data>
+  <data name="QuickFilterHasPrefix" xml:space="preserve">
+    <value>{column} 前缀为 {value}</value>
+  </data>
+  <data name="QuickFilterHasSuffix" xml:space="preserve">
+    <value>{column} 结尾是 {value}</value>
+  </data>
+  <data name="QuickFilterItemName" xml:space="preserve">
+    <value>使用“{filterOperator}”快速筛选 {column}</value>
+  </data>
+  <data name="QuickFilterName" xml:space="preserve">
+    <value>快速筛选当前活动数据库单元格</value>
+  </data>
+  <data name="QuickFilterNoValue" xml:space="preserve">
+    <value>{column} 不包含有效的筛选值。</value>
+  </data>
+  <data name="QuickFilterNotContains" xml:space="preserve">
+    <value>{column} 不包含 {value}</value>
+  </data>
+  <data name="QuickFilterUnavailable" xml:space="preserve">
+    <value>{filterOperator} 不适用于 {column}。</value>
+  </data>
+  <data name="ReadOnlyDisplayOnlyKey" xml:space="preserve">
+    <value>此主键值无法在此安全编辑。请改用 SQL 编辑。</value>
+  </data>
+  <data name="ReadOnlyQueryNotOneTable" xml:space="preserve">
+    <value>此查询结果无法精确映射到单个可编辑表。</value>
+  </data>
+  <data name="ReadOnlyReasonName" xml:space="preserve">
+    <value>数据库只读原因</value>
+  </data>
+  <data name="ReadOnlyRunPreview" xml:space="preserve">
+    <value>请运行表预览以编辑行。</value>
+  </data>
+  <data name="ReadOnlyStatementResult" xml:space="preserve">
+    <value>此语句结果可复制或导出，但无法安全地重新运行、筛选、排序或编辑。</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>重新连接</value>
+  </data>
+  <data name="RecoveryError" xml:space="preserve">
+    <value>Asura 无法恢复数据库连接。请解锁 {store} 后重试，或重新选择该连接。</value>
+  </data>
+  <data name="RecoveryFailed" xml:space="preserve">
+    <value>Asura 无法从 {store} 恢复此数据库连接。请解锁 {store} 后重试，或重新选择该连接。</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>数据库连接</value>
+  </data>
+  <data name="RecoveryRestoring" xml:space="preserve">
+    <value>正在从 {store} 恢复数据库连接…</value>
+  </data>
+  <data name="RefreshPageName" xml:space="preserve">
+    <value>刷新当前数据库页</value>
+  </data>
+  <data name="RemoveFilterConditionName" xml:space="preserve">
+    <value>移除此筛选条件</value>
+  </data>
+  <data name="RemoveFilterConditionTooltip" xml:space="preserve">
+    <value>移除此条件</value>
+  </data>
+  <data name="RevertChanges" xml:space="preserve">
+    <value>还原</value>
+  </data>
+  <data name="RevertChangesName" xml:space="preserve">
+    <value>还原未保存的数据库更改</value>
+  </data>
+  <data name="RevertChangesTooltip" xml:space="preserve">
+    <value>还原未保存的更改</value>
+  </data>
+  <data name="RowCountPlain" xml:space="preserve">
+    <value>{count, plural, other {# 行}}</value>
+  </data>
+  <data name="RowsAffectedSummary" xml:space="preserve">
+    <value>{count, plural, other {影响了 # 行 · {elapsed} ms}}</value>
+  </data>
+  <data name="RowsContextMenuName" xml:space="preserve">
+    <value>数据库行上下文菜单</value>
+  </data>
+  <data name="RowsGridName" xml:space="preserve">
+    <value>数据库行</value>
+  </data>
+  <data name="RowsPerPageHelp" xml:space="preserve">
+    <value>输入 1 到 5000 之间的值，然后按 Enter</value>
+  </data>
+  <data name="RowsPerPageLabel" xml:space="preserve">
+    <value>每页行数：</value>
+  </data>
+  <data name="RowsPerPageName" xml:space="preserve">
+    <value>数据库每页行数限制</value>
+  </data>
+  <data name="RowsPerPageTooltip" xml:space="preserve">
+    <value>每页行数，范围为 1 到 5000</value>
+  </data>
+  <data name="RunSqlName" xml:space="preserve">
+    <value>运行 SQL 语句</value>
+  </data>
+  <data name="SaveChangesName" xml:space="preserve">
+    <value>保存数据库更改</value>
+  </data>
+  <data name="SaveChangesTooltip" xml:space="preserve">
+    <value>保存更改</value>
+  </data>
+  <data name="SaveConflict" xml:space="preserve">
+    <value>该行在数据库中已发生变化。请重新加载后再保存。</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura 无法将连接保存到 {store}。之前保存的连接保持不变。</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura 无法将连接保存到 {store}。之前保存的连接保持不变。您可能需要在“安全与密钥”中移除未使用的恢复凭据。</value>
+  </data>
+  <data name="SaveDiagramDialogTitle" xml:space="preserve">
+    <value>保存 ER 图</value>
+  </data>
+  <data name="SavedChanges" xml:space="preserve">
+    <value>{count, plural, other {已保存 # 项更改}}</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>选择连接</value>
+  </data>
+  <data name="SelectedFileTooLarge" xml:space="preserve">
+    <value>所选文件大于 16 MiB。</value>
+  </data>
+  <data name="SelectedRowTitle" xml:space="preserve">
+    <value>第 {row, number} 行</value>
+  </data>
+  <data name="SelectedRowsTitle" xml:space="preserve">
+    <value>第 {row, number} 行 · 已选择 {count, number} 项</value>
+  </data>
+  <data name="ServerReasonLine" xml:space="preserve">
+    <value>第 {line} 行</value>
+  </data>
+  <data name="ServerReasonPosition" xml:space="preserve">
+    <value>位置 {position}</value>
+  </data>
+  <data name="SetCellDefaultName" xml:space="preserve">
+    <value>从上下文菜单将当前活动数据库单元格设为 DEFAULT</value>
+  </data>
+  <data name="SetCellEmpty" xml:space="preserve">
+    <value>空文本</value>
+  </data>
+  <data name="SetCellEmptyName" xml:space="preserve">
+    <value>将当前活动数据库单元格设为空文本</value>
+  </data>
+  <data name="SetCellFromFile" xml:space="preserve">
+    <value>选择文件…</value>
+  </data>
+  <data name="SetCellFromFileName" xml:space="preserve">
+    <value>从文件设置当前活动数据库单元格</value>
+  </data>
+  <data name="SetCellNullName" xml:space="preserve">
+    <value>从上下文菜单将当前活动数据库单元格设为 NULL</value>
+  </data>
+  <data name="SetCellValue" xml:space="preserve">
+    <value>设置值</value>
+  </data>
+  <data name="SetCellValueName" xml:space="preserve">
+    <value>设置当前活动数据库单元格的值</value>
+  </data>
+  <data name="SettingsConnectionGone" xml:space="preserve">
+    <value>该数据库连接已不存在。</value>
+  </data>
+  <data name="SettingsConnectionNameRequired" xml:space="preserve">
+    <value>已保存的数据库连接需要名称。</value>
+  </data>
+  <data name="SettingsDraftAlreadySaved" xml:space="preserve">
+    <value>该数据库草稿已保存。请重新打开后再编辑。</value>
+  </data>
+  <data name="SettingsEnterPasswordFirst" xml:space="preserve">
+    <value>请先输入密码再保存。</value>
+  </data>
+  <data name="SettingsUnusedPasswordNotRemoved" xml:space="preserve">
+    <value>Asura 无法从 {store} 中移除未使用的数据库密码。请在“设置 › 安全与密钥”中删除。</value>
+  </data>
+  <data name="ShowObjectsTooltip" xml:space="preserve">
+    <value>显示数据库对象</value>
+  </data>
+  <data name="ShowOverviewName" xml:space="preserve">
+    <value>显示数据库概览</value>
+  </data>
+  <data name="SingleRowOnly" xml:space="preserve">
+    <value>请选择单行以使用此功能。</value>
+  </data>
+  <data name="SortHeaderHelp" xml:space="preserve">
+    <value>{state, select, ascending {{type}；升序} descending {{type}；降序} other {{type}；未排序}}</value>
+  </data>
+  <data name="SortHeaderName" xml:space="preserve">
+    <value>{state, select, ascending {按数据库列 {column} 升序排序} descending {按数据库列 {column} 降序排序} other {对数据库列 {column} 排序（未排序）}}</value>
+  </data>
+  <data name="SpreadsheetRiskName" xml:space="preserve">
+    <value>电子表格公式风险</value>
+  </data>
+  <data name="SpreadsheetRiskNotice" xml:space="preserve">
+    <value>此数据包含类似公式的单元格或标题。电子表格应用在粘贴或导入时可能会执行这些公式。值未作修改；在电子表格中打开前请先检查。</value>
+  </data>
+  <data name="SqlCompletionUnavailable" xml:space="preserve">
+    <value>SQL 补全不可用。</value>
+  </data>
+  <data name="SqlCoverageNoFunctions" xml:space="preserve">
+    <value>服务器函数元数据不可用；未验证的内置函数已省略。</value>
+  </data>
+  <data name="SqlCoverageNoIntrinsics" xml:space="preserve">
+    <value>内置运算符元数据不可用；未验证的裸内置符号已省略。</value>
+  </data>
+  <data name="SqlCoveragePartial" xml:space="preserve">
+    <value>服务器函数元数据不完整；未验证的内置函数已省略。</value>
+  </data>
+  <data name="SqlCoverageUserRoutinesOnly" xml:space="preserve">
+    <value>服务器元数据仅涵盖用户自定义例程；未验证的内置函数已省略。</value>
+  </data>
+  <data name="SqlEditorName" xml:space="preserve">
+    <value>SQL 语句</value>
+  </data>
+  <data name="SqlErrorCount" xml:space="preserve">
+    <value>{count, plural, other {# 个错误}}</value>
+  </data>
+  <data name="SqlLanguageAvailable" xml:space="preserve">
+    <value>SQL 补全和校验可用。</value>
+  </data>
+  <data name="SqlLanguageConnectFirst" xml:space="preserve">
+    <value>连接到数据库以启用 SQL 补全和校验。</value>
+  </data>
+  <data name="SqlLanguageFailed" xml:space="preserve">
+    <value>此连接的 SQL 补全和校验不可用。请重新连接后再试。</value>
+  </data>
+  <data name="SqlLanguageKnows" xml:space="preserve">
+    <value>SQL 补全和校验已加载 {objects, plural, other {# 个数据库对象}}和 {routines, plural, other {# 个服务器例程}}。{coverage}</value>
+  </data>
+  <data name="SqlLanguageKnowsPartial" xml:space="preserve">
+    <value>SQL 补全和校验已从受限目录加载 {objects, plural, other {# 个数据库对象}}和 {routines, plural, other {# 个服务器例程}}。{limitation} {coverage}</value>
+  </data>
+  <data name="SqlLanguageLoading" xml:space="preserve">
+    <value>正在加载用于 SQL 补全的数据库目录…</value>
+  </data>
+  <data name="SqlLanguageNotInVersion" xml:space="preserve">
+    <value>此版本的 Asura 不提供 SQL 补全和校验。</value>
+  </data>
+  <data name="SqlLanguageNotInstalled" xml:space="preserve">
+    <value>此 Asura 安装包未安装 SQL 补全和校验组件。</value>
+  </data>
+  <data name="SqlLanguageUnavailable" xml:space="preserve">
+    <value>SQL 补全和校验不可用。</value>
+  </data>
+  <data name="SqlLanguageWorkerRefused" xml:space="preserve">
+    <value>此连接的 SQL 补全和校验不可用。</value>
+  </data>
+  <data name="SqlLanguageWorkerStartFailed" xml:space="preserve">
+    <value>SQL 补全和校验无法启动。Asura 将很快重试。</value>
+  </data>
+  <data name="SqlLanguageWorkerStopped" xml:space="preserve">
+    <value>SQL 补全和校验已停止工作。Asura 将很快重启。</value>
+  </data>
+  <data name="SqlLanguageWorkerTimedOut" xml:space="preserve">
+    <value>SQL 补全和校验响应超时。Asura 将很快重试。</value>
+  </data>
+  <data name="SqlNoteCount" xml:space="preserve">
+    <value>{count, plural, other {# 条提示}}</value>
+  </data>
+  <data name="SqlWarningCount" xml:space="preserve">
+    <value>{count, plural, other {# 个警告}}</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>数据库状态</value>
+  </data>
+  <data name="StatusConnectedObjects" xml:space="preserve">
+    <value>{count, plural, other {已连接 · # 个对象}}</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>未连接</value>
+  </data>
+  <data name="StatusWorking" xml:space="preserve">
+    <value>正在处理…</value>
+  </data>
+  <data name="StructureColumnHeader" xml:space="preserve">
+    <value>列</value>
+  </data>
+  <data name="StructureDefaultHeader" xml:space="preserve">
+    <value>默认值</value>
+  </data>
+  <data name="StructureFlagsHeader" xml:space="preserve">
+    <value>标志</value>
+  </data>
+  <data name="StructureGridName" xml:space="preserve">
+    <value>数据库对象结构</value>
+  </data>
+  <data name="StructureKeyHeader" xml:space="preserve">
+    <value>键</value>
+  </data>
+  <data name="StructureNullableHeader" xml:space="preserve">
+    <value>可空</value>
+  </data>
+  <data name="TestCantOpenTunnel" xml:space="preserve">
+    <value>Asura 无法为此测试打开 SSH 隧道。请检查隧道设置，然后重新测试。</value>
+  </data>
+  <data name="TestCantTestSettings" xml:space="preserve">
+    <value>Asura 无法使用这些设置测试连接。请检查各项值，然后重新测试。</value>
+  </data>
+  <data name="TestConnectFailed" xml:space="preserve">
+    <value>Asura 无法连接到数据库。请检查连接设置，然后重新测试。</value>
+  </data>
+  <data name="TestConnected" xml:space="preserve">
+    <value>已连接</value>
+  </data>
+  <data name="TestFactNoTls" xml:space="preserve">
+    <value>无 TLS</value>
+  </data>
+  <data name="TestFactViaSsh" xml:space="preserve">
+    <value>通过 SSH ({name})</value>
+  </data>
+  <data name="TestFileUnavailable" xml:space="preserve">
+    <value>Asura 无法打开数据库文件。请检查其路径和权限，然后重新测试。</value>
+  </data>
+  <data name="TestHostKeyNotTrusted" xml:space="preserve">
+    <value>主机密钥不受信任</value>
+  </data>
+  <data name="TestHostKeyUnavailable" xml:space="preserve">
+    <value>主机密钥不可用</value>
+  </data>
+  <data name="TestNotTested" xml:space="preserve">
+    <value>未测试</value>
+  </data>
+  <data name="TestOpening" xml:space="preserve">
+    <value>正在打开连接并读取服务器详情…</value>
+  </data>
+  <data name="TestRefused" xml:space="preserve">
+    <value>服务器拒绝了连接。请检查用户名、密码和数据库，然后重新测试。</value>
+  </data>
+  <data name="TestReviewHostKey" xml:space="preserve">
+    <value>检查 SSH 主机密钥</value>
+  </data>
+  <data name="TestSaveWithoutTesting" xml:space="preserve">
+    <value>您可以不经测试直接保存。</value>
+  </data>
+  <data name="TestSecureConnection" xml:space="preserve">
+    <value>Asura 无法建立安全连接。请检查服务器的 TLS 设置，然后重新测试。</value>
+  </data>
+  <data name="TestServerTimedOut" xml:space="preserve">
+    <value>服务器未在规定时间内响应。请检查主机和端口，然后重新测试。</value>
+  </data>
+  <data name="TestServerUnreachable" xml:space="preserve">
+    <value>Asura 无法访问服务器。请检查主机和端口，确认服务器正在运行，然后重新测试。</value>
+  </data>
+  <data name="TestTesting" xml:space="preserve">
+    <value>正在测试连接</value>
+  </data>
+  <data name="TestUnavailable" xml:space="preserve">
+    <value>无法测试</value>
+  </data>
+  <data name="TestValidating" xml:space="preserve">
+    <value>正在校验连接参数…</value>
+  </data>
+  <data name="TestVerifyFingerprint" xml:space="preserve">
+    <value>连接前请通过受信任的渠道验证指纹。</value>
+  </data>
+  <data name="TotalRowsName" xml:space="preserve">
+    <value>匹配的数据库总行数</value>
+  </data>
+  <data name="TunnelConnectionGone" xml:space="preserve">
+    <value>所选用于隧道的 SSH 连接已不存在。请选择另一个连接，然后重新测试。</value>
+  </data>
+  <data name="TunnelCustom" xml:space="preserve">
+    <value>自定义 — 仅限此连接</value>
+  </data>
+  <data name="TunnelHostRequired" xml:space="preserve">
+    <value>SSH 隧道需要主机。</value>
+  </data>
+  <data name="TunnelMissing" xml:space="preserve">
+    <value>缺失 · {id}</value>
+  </data>
+  <data name="TunnelNoStoredPassword" xml:space="preserve">
+    <value>该 SSH 隧道没有用于测试的已保存密码。请输入其密码、保存连接，然后再测试。</value>
+  </data>
+  <data name="TunnelNone" xml:space="preserve">
+    <value>无隧道</value>
+  </data>
+  <data name="TunnelPasswordRequired" xml:space="preserve">
+    <value>请为 SSH 隧道输入密码，或将其切换为 SSH 代理。</value>
+  </data>
+  <data name="TunnelPasswordSavedOnSave" xml:space="preserve">
+    <value>保存时，隧道密码将存储在 {store} 中。请先保存连接，然后再测试。</value>
+  </data>
+  <data name="TunnelPortOutOfRange" xml:space="preserve">
+    <value>隧道端口必须是 1 到 65535 之间的数字。</value>
+  </data>
+  <data name="UnsupportedParameter" xml:space="preserve">
+    <value>{engine} 无法使用连接 URL 中的 {list} 参数。请从 URL 中移除该参数，或改用 keyword=value 键值对形式编写连接。</value>
+  </data>
+  <data name="UnsupportedParameterUnnamed" xml:space="preserve">
+    <value>{engine} 无法使用连接 URL 中的某个参数。请改用 keyword=value 键值对形式编写连接。</value>
+  </data>
+  <data name="UnsupportedParameters" xml:space="preserve">
+    <value>{engine} 无法使用连接 URL 中的 {list} 参数。请从 URL 中移除这些参数，或改用 keyword=value 键值对形式编写连接。</value>
+  </data>
+  <data name="UnsupportedParametersAndOthers" xml:space="preserve">
+    <value>{engine} 无法使用部分连接 URL 参数（{list} 等）。请将其从 URL 中移除，或改用 keyword=value 键值对格式编写连接。</value>
+  </data>
+  <data name="ValueBinaryTooLarge" xml:space="preserve">
+    <value>二进制值超过了 {limit} 字节的大小限制。</value>
+  </data>
+  <data name="ValueBinaryTooLargeSized" xml:space="preserve">
+    <value>二进制值超过了 {limit} 字节的大小限制（{size} 字节）。</value>
+  </data>
+  <data name="ValueTooLargeForEditor" xml:space="preserve">
+    <value>内存不足，无法在文本编辑器中打开此完整值。请将完整值导出到文件，或释放部分内存后重试。</value>
+  </data>
+</root>

@@ -231,7 +231,7 @@
     <value>Asura can't open this type of connection. Choose a different connection type.</value>
   </data>
   <data name="ConnectionErrorAuthenticationFailed" xml:space="preserve">
-    <value>The server didn't accept the user name, password, or key.</value>
+    <value>The server didn't accept the username, password, or key.</value>
   </data>
   <data name="ConnectionErrorAuthenticationRequired" xml:space="preserve">
     <value>This connection needs you to sign in.</value>
@@ -252,7 +252,7 @@
     <value>The host key review timed out.</value>
   </data>
   <data name="ConnectionErrorInvalidProfile" xml:space="preserve">
-    <value>Some of this connection's settings aren't complete or aren't valid.</value>
+    <value>Some of this connection's settings are incomplete or invalid.</value>
   </data>
   <data name="ConnectionErrorMultiplexerMissing" xml:space="preserve">
     <value>SSH connected, but terminal continuity requires tmux or GNU Screen on the remote host.</value>
@@ -321,15 +321,15 @@
     <value>That connection no longer exists.</value>
   </data>
   <data name="ConnectionProgressAuthenticating" xml:space="preserve">
-    <value>Authenticating to the connection endpoint.</value>
+    <value>Authenticating with the endpoint.</value>
     <comment>Progress detail while a connection connects or is tested.</comment>
   </data>
   <data name="ConnectionProgressBuildingPlan" xml:space="preserve">
-    <value>Building a structured launch plan.</value>
+    <value>Preparing the connection.</value>
     <comment>Progress detail while a terminal connects.</comment>
   </data>
   <data name="ConnectionProgressCompleted" xml:space="preserve">
-    <value>Connection operation completed.</value>
+    <value>Connected.</value>
     <comment>Progress detail when a terminal has connected.</comment>
   </data>
   <data name="ConnectionProgressDetectingRuntime" xml:space="preserve">
@@ -349,7 +349,7 @@
     <comment>Progress detail while a terminal reconnects.</comment>
   </data>
   <data name="ConnectionProgressResolvingCredentials" xml:space="preserve">
-    <value>Resolving scoped credentials.</value>
+    <value>Resolving credentials.</value>
     <comment>Progress detail while a terminal connects.</comment>
   </data>
   <data name="ConnectionProgressValidating" xml:space="preserve">
@@ -369,7 +369,7 @@
     <value>Asura couldn't finish testing the connection. Try again.</value>
   </data>
   <data name="ConnectionTestCredentialsAvailable" xml:space="preserve">
-    <value>Every credential reference is available for this connection scope.</value>
+    <value>All required credentials are available for this connection.</value>
     <comment>Connection test result line in the connection editor.</comment>
   </data>
   <data name="ConnectionTestHostKeyCheckOff" xml:space="preserve">
@@ -381,14 +381,14 @@
     <comment>Connection test result line in the connection editor.</comment>
   </data>
   <data name="ConnectionTestNoCredentialNeeded" xml:space="preserve">
-    <value>This profile does not require a stored credential.</value>
+    <value>This profile doesn't require a stored credential.</value>
     <comment>Connection test result line in the connection editor.</comment>
   </data>
   <data name="ConnectionTestNotTestedDetail" xml:space="preserve">
     <value>You can save without testing.</value>
   </data>
   <data name="ConnectionTestProfileValid" xml:space="preserve">
-    <value>The durable connection profile is valid.</value>
+    <value>The connection profile is valid.</value>
     <comment>Connection test result line in the connection editor.</comment>
   </data>
   <data name="ConnectionTestRefusedFallback" xml:space="preserve">
@@ -637,7 +637,7 @@
     <value>For a workspace chat</value>
   </data>
   <data name="CredentialStillReferenced" xml:space="preserve">
-    <value>This credential is still referenced by: {items}. Replace the reference before deleting it.</value>
+    <value>This credential is still used by: {items}. Replace it before deleting.</value>
     <comment>{items} is a list of the items that use the credential, such as connection Production</comment>
   </data>
   <data name="CredentialStoragePassphraseVault" xml:space="preserve">
@@ -951,7 +951,7 @@
     <comment>{kind} is the connection type, such as Docker or Wsl</comment>
   </data>
   <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
-    <value>Connection tests are unavailable until they can run inside the workspace isolate.</value>
+    <value>Connection tests are unavailable until they can run inside the isolated workspace.</value>
   </data>
   <data name="IsolationBindingMissing" xml:space="preserve">
     <value>The workspace isolation binding is unavailable. Close and reopen the workspace before starting another terminal.</value>
@@ -1005,11 +1005,11 @@
     <value>Review Configuration</value>
   </data>
   <data name="KubernetesSavingDescription" xml:space="preserve">
-    <value>Saving does not connect or run credential plugins. The selected context is bound to this connection; kubectl current-context remains unchanged.</value>
+    <value>Saving doesn't connect or run credential plugins. The selected context is bound to this connection; kubectl current-context remains unchanged.</value>
     <comment>kubectl current-context is a command; keep it</comment>
   </data>
   <data name="KubernetesTrustConfigurationCheckBox" xml:space="preserve">
-    <value>Trust this endpoint, TLS configuration and credential sources</value>
+    <value>Trust this endpoint, TLS configuration, and credential sources</value>
   </data>
   <data name="KubernetesTrustConfigurationDescription" xml:space="preserve">
     <value>Without workspace isolation, credential files and commands use this computer. Isolated workspaces resolve credentials inside the workspace.</value>
@@ -1063,7 +1063,7 @@
     <comment>Progress line while a network route (proxy or VPN) connects, shown in Settings › Networking and the workspace network status.</comment>
   </data>
   <data name="NetworkAnyConnectEngineMissing" xml:space="preserve">
-    <value>The bundled Cisco AnyConnect connection engine is missing or invalid. Reinstall or update Asura to restore the connection engine payload.</value>
+    <value>The bundled Cisco AnyConnect connection engine is missing or invalid. Reinstall or update Asura to restore it.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
@@ -1079,7 +1079,7 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGatewayAnyConnectAdapterMissing" xml:space="preserve">
-    <value>Cisco AnyConnect currently exposes only a host SOCKS route. Isolated workspaces require the OpenConnect raw-packet adapter, which this build does not include.</value>
+    <value>Cisco AnyConnect currently exposes only a host SOCKS route. Isolated workspaces require the OpenConnect raw-packet adapter, which this build doesn't include.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGatewayConnectingProgress" xml:space="preserve">
@@ -1099,7 +1099,7 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGatewayHostDnsMissing" xml:space="preserve">
-    <value>Asura could not read the host DNS settings for the isolated workspace.</value>
+    <value>Asura couldn't read the host DNS settings for the isolated workspace.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGatewayHostOnlyMissing" xml:space="preserve">
@@ -1115,11 +1115,11 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status. {component} says which part of the route stopped; {exitCode} is the process exit code.</comment>
   </data>
   <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
-    <value>The selected connection did not provide DNS settings for the isolated workspace.</value>
+    <value>The selected connection didn't provide DNS settings for the isolated workspace.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
-    <value>The selected connection does not expose a host route the workspace gateway can use.</value>
+    <value>The selected connection doesn't expose a host route the workspace gateway can use.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGatewayProviderStopped" xml:space="preserve">
@@ -1179,7 +1179,7 @@
     <comment>Second sentence of a network route error after a route process stopped unexpectedly: the reason.</comment>
   </data>
   <data name="NetworkGatewayReasonVpnHandshakeFailed" xml:space="preserve">
-    <value>The VPN packet channel could not be established.</value>
+    <value>Couldn't establish the VPN packet channel.</value>
     <comment>Second sentence of a network route error after a route process stopped unexpectedly: the reason.</comment>
   </data>
   <data name="NetworkGatewayReasonVpnSocketCongestion" xml:space="preserve">
@@ -1199,7 +1199,7 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGatewaySocketMissing" xml:space="preserve">
-    <value>The workspace environment does not expose its packet gateway socket.</value>
+    <value>The workspace environment doesn't expose its packet gateway socket.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGatewayStartCanceled" xml:space="preserve">
@@ -1207,7 +1207,7 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGatewayStartFailed" xml:space="preserve">
-    <value>The host packet gateway could not be started. No packet route was opened.</value>
+    <value>Couldn't start the host packet gateway. No packet route was opened.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGatewayStartRace" xml:space="preserve">
@@ -1227,19 +1227,19 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGuardProxyCanceled" xml:space="preserve">
-    <value>Enabling the isolated workspace proxy was canceled after launch. Direct egress is treated as blocked because the guard state could not be confirmed.</value>
+    <value>Enabling the isolated workspace proxy was canceled after launch. Direct egress is treated as blocked because the guard state couldn't be confirmed.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
-    <value>DNS could not pass through the proxy. The proxy must allow TCP connections to a DNS resolver on port 53. Direct egress remains blocked.</value>
+    <value>DNS couldn't pass through the proxy. The proxy must allow TCP connections to a DNS resolver on port 53. Direct egress remains blocked.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
-    <value>The isolated workspace could not configure DNS through the proxy. Direct egress remains blocked.</value>
+    <value>The isolated workspace couldn't configure DNS through the proxy. Direct egress remains blocked.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGuardProxyPasswordControlCharacters" xml:space="preserve">
-    <value>The proxy password cannot contain control characters.</value>
+    <value>The proxy password can't contain control characters.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGuardProxyPasswordNotUtf8" xml:space="preserve">
@@ -1247,23 +1247,23 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGuardProxyPrivilegesMissing" xml:space="preserve">
-    <value>The workspace user cannot administer the isolated network boundary required by the proxy route.</value>
+    <value>The workspace user can't administer the isolated network boundary required by the proxy route.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
-    <value>The isolated workspace could not resolve the proxy server to an IPv4 address. Direct egress remains blocked.</value>
+    <value>The isolated workspace couldn't resolve the proxy server to an IPv4 address. Direct egress remains blocked.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
-    <value>The isolated workspace could not enforce the proxy route. Direct egress remains blocked.</value>
+    <value>The isolated workspace couldn't enforce the proxy route. Direct egress remains blocked.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGuardProxyServiceFailed" xml:space="preserve">
-    <value>The isolated workspace could not start its transparent proxy service. Direct egress remains blocked.</value>
+    <value>The isolated workspace couldn't start its transparent proxy service. Direct egress remains blocked.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGuardProxyStartUnconfirmed" xml:space="preserve">
-    <value>The isolated workspace proxy did not finish starting. Direct egress is treated as blocked because the guard state could not be confirmed.</value>
+    <value>The isolated workspace proxy didn't finish starting. Direct egress is treated as blocked because the guard state couldn't be confirmed.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGuardProxyToolsMissing" xml:space="preserve">
@@ -1271,11 +1271,11 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkGuardStateUnconfirmed" xml:space="preserve">
-    <value>{reason} Direct egress is treated as blocked because the guard state could not be confirmed.</value>
+    <value>{reason} Direct egress is treated as blocked because the guard state couldn't be confirmed.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status. {reason} is a sentence saying what failed.</comment>
   </data>
   <data name="NetworkKillSwitchArmFailed" xml:space="preserve">
-    <value>The workspace network kill switch could not be enabled inside the isolate.</value>
+    <value>Couldn't enable the workspace network kill switch inside the isolate.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkKillSwitchCanceled" xml:space="preserve">
@@ -1283,11 +1283,11 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkKillSwitchCanceledAfterLaunch" xml:space="preserve">
-    <value>Changing the workspace network kill switch was canceled after launch. Direct egress is treated as blocked because the guard state could not be confirmed.</value>
+    <value>Changing the workspace network kill switch was canceled after launch. Direct egress is treated as blocked because the guard state couldn't be confirmed.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkKillSwitchDisarmFailed" xml:space="preserve">
-    <value>The workspace network kill switch could not restore direct isolate egress.</value>
+    <value>The workspace network kill switch couldn't restore direct isolate egress.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
@@ -1295,7 +1295,7 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
-    <value>The workspace user cannot administer the isolated network namespace required by the kill switch.</value>
+    <value>The workspace user can't administer the isolated network namespace required by the kill switch.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
@@ -1303,7 +1303,7 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
-    <value>This workspace isolation runtime cannot enforce the VPN kill switch.</value>
+    <value>This workspace isolation runtime can't enforce the VPN kill switch.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkPasswordNeeded" xml:space="preserve">
@@ -1311,11 +1311,11 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status. {name} is the name the person gave the route.</comment>
   </data>
   <data name="NetworkProxyAdapterStartFailed" xml:space="preserve">
-    <value>The local proxy adapter could not be started.</value>
+    <value>Couldn't start the local proxy adapter.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkProxyConfigurationInvalid" xml:space="preserve">
-    <value>The selected network connection is not a proxy configuration.</value>
+    <value>The selected network connection isn't a proxy configuration.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkProxyCredentialAuthenticationRequired" xml:space="preserve">
@@ -1339,7 +1339,7 @@
     <comment>Status of a proxy route enforced inside an isolated workspace; can appear as the detail of a route error.</comment>
   </data>
   <data name="NetworkProxyIsolatedUnavailable" xml:space="preserve">
-    <value>Proxy routing cannot yet cover all traffic from an isolated workspace.</value>
+    <value>Proxy routing can't yet cover all traffic from an isolated workspace.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkProxyPasswordRejected" xml:space="preserve">
@@ -1355,7 +1355,7 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkProxyProbeFailed" xml:space="preserve">
-    <value>The proxy could not carry the public health check. Check its address, credentials, allowed destinations, and firewall.</value>
+    <value>The proxy couldn't carry the public health check. Check its address, credentials, allowed destinations, and firewall.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkProxyProbeHandshakeRejected" xml:space="preserve">
@@ -1391,7 +1391,7 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status. {reason} is a sentence saying why the route failed.</comment>
   </data>
   <data name="NetworkRouteCleanupFailed" xml:space="preserve">
-    <value>The previous route could not be closed safely.</value>
+    <value>Couldn't close the previous route safely.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkRouteConnectCanceled" xml:space="preserve">
@@ -1403,11 +1403,11 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
-    <value>The isolated workspace network gateway did not become ready.</value>
+    <value>The isolated workspace network gateway didn't become ready.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkRouteGatewayUnavailable" xml:space="preserve">
-    <value>This installation cannot start the isolated workspace network gateway.</value>
+    <value>This installation can't start the isolated workspace network gateway.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkRoutePasswordRejectedWaiting" xml:space="preserve">
@@ -1415,11 +1415,11 @@
     <comment>Progress line while a network route (proxy or VPN) connects, shown in Settings › Networking and the workspace network status.</comment>
   </data>
   <data name="NetworkRouteProviderNotAvailable" xml:space="preserve">
-    <value>The {kind} network provider is not available.</value>
+    <value>The {kind} network provider isn't available.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status. {kind} is the route type identifier, such as Proxy, OpenVpn, WireGuard, AnyConnect or Tailscale.</comment>
   </data>
   <data name="NetworkRouteProviderUnusable" xml:space="preserve">
-    <value>The network provider did not return a usable workspace route.</value>
+    <value>The network provider didn't return a usable workspace route.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkRouteReconnectStopped" xml:space="preserve">
@@ -1431,7 +1431,7 @@
     <comment>Progress line while a network route (proxy or VPN) connects, shown in Settings › Networking and the workspace network status.</comment>
   </data>
   <data name="NetworkRouterHelperMissing" xml:space="preserve">
-    <value>The workspace packet router could not be started because a required helper is missing.</value>
+    <value>Couldn't start the workspace packet router because a required helper is missing.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkRouterStartingProgress" xml:space="preserve">
@@ -1500,15 +1500,15 @@
     <comment>Progress line while a network route (proxy or VPN) connects, shown in Settings › Networking and the workspace network status.</comment>
   </data>
   <data name="NetworkTailscaleBrowserUnavailable" xml:space="preserve">
-    <value>Asura could not open the Tailscale sign-in page. Check your default browser and retry, or add an auth key in connection settings.</value>
+    <value>Asura couldn't open the Tailscale sign-in page. Check your default browser and retry, or add an auth key in connection settings.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkTailscaleControlSocketMissing" xml:space="preserve">
-    <value>The private Tailscale daemon did not create its local control socket.</value>
+    <value>The private Tailscale daemon didn't create its local control socket.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkTailscaleEngineMissing" xml:space="preserve">
-    <value>The bundled Tailscale connection engine is missing or invalid. Reinstall or update Asura to restore the connection engine payload.</value>
+    <value>The bundled Tailscale connection engine is missing or invalid. Reinstall or update Asura to restore it.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkTailscaleExitNodeAmbiguous" xml:space="preserve">
@@ -1520,7 +1520,7 @@
     <comment>Reason after “Tailscale logged in, but could not select the exit node (exit code N).” in a network route error.</comment>
   </data>
   <data name="NetworkTailscaleExitNodeFailed" xml:space="preserve">
-    <value>Tailscale logged in, but could not select the exit node (exit code {exitCode}). {reason}</value>
+    <value>Tailscale signed in, but couldn't select the exit node (exit code {exitCode}). {reason}</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status. {exitCode} is the process exit code; {reason} is one of the NetworkTailscaleExitNode… sentences.</comment>
   </data>
   <data name="NetworkTailscaleExitNodeIsSelf" xml:space="preserve">
@@ -1528,23 +1528,23 @@
     <comment>Reason after “Tailscale logged in, but could not select the exit node (exit code N).” in a network route error.</comment>
   </data>
   <data name="NetworkTailscaleExitNodeNotAdvertised" xml:space="preserve">
-    <value>Tailscale found the device, but it does not offer an exit node to this client. Check exit-node advertisement and route approval.</value>
+    <value>Tailscale found the device, but it doesn't offer an exit node to this client. Check exit-node advertisement and route approval.</value>
     <comment>Reason after “Tailscale logged in, but could not select the exit node (exit code N).” in a network route error.</comment>
   </data>
   <data name="NetworkTailscaleExitNodeNotVisible" xml:space="preserve">
-    <value>The selected name or IP is absent from this client's peer map. Check device visibility and exit-node access in the tailnet policy, or try the node's Tailscale IP.</value>
+    <value>The selected name or IP isn't in this client's peer map. Check device visibility and exit-node access in the tailnet policy, or try the node's Tailscale IP.</value>
     <comment>Reason after “Tailscale logged in, but could not select the exit node (exit code N).” in a network route error.</comment>
   </data>
   <data name="NetworkTailscaleExitNodeTimedOut" xml:space="preserve">
-    <value>Tailscale exit-node selection did not finish the current connection step in time.</value>
+    <value>Tailscale exit-node selection didn't finish the current connection step in time.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkTailscaleLoginFailed" xml:space="preserve">
-    <value>The private Tailscale client could not log in (exit code {exitCode}). Check the auth key, control server, and device approval.</value>
+    <value>The private Tailscale client couldn't sign in (exit code {exitCode}). Check the auth key, control server, and device approval.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status. {exitCode} is the process exit code.</comment>
   </data>
   <data name="NetworkTailscaleNotRunning" xml:space="preserve">
-    <value>Tailscale has not reported a running session. Check device approval in the tailnet admin console, then retry.</value>
+    <value>Tailscale hasn't reported a running session. Check device approval in the tailnet admin console, then retry.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkTailscaleSelectingExitNodeProgress" xml:space="preserve">
@@ -1556,7 +1556,7 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkTailscaleSignInProcessFailed" xml:space="preserve">
-    <value>The Tailscale sign-in process could not run. Retry the connection.</value>
+    <value>The Tailscale sign-in process couldn't run. Try connecting again.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkTailscaleSignedIn" xml:space="preserve">
@@ -1576,7 +1576,7 @@
     <comment>Progress line while a network route (proxy or VPN) connects, shown in Settings › Networking and the workspace network status.</comment>
   </data>
   <data name="NetworkTailscaleStatusUnreadable" xml:space="preserve">
-    <value>Tailscale setup completed, but its local status could not be read.</value>
+    <value>Tailscale setup completed, but its local status couldn't be read.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkTailscaleStillAwaitingSignIn" xml:space="preserve">
@@ -1584,7 +1584,7 @@
     <comment>Progress line while a network route (proxy or VPN) connects, shown in Settings › Networking and the workspace network status.</comment>
   </data>
   <data name="NetworkTailscaleWindowsUnavailable" xml:space="preserve">
-    <value>A private app-scoped tailscaled control socket is not yet available on Windows in this build. Asura will not reuse the system-wide Tailscale service.</value>
+    <value>A private app-scoped tailscaled control socket isn't yet available on Windows in this build. Asura won't reuse the system-wide Tailscale service.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkVpnAuthenticationRejected" xml:space="preserve">
@@ -1592,7 +1592,7 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status. {name} is the route software, a product name such as WireGuard, OpenVPN, Cisco AnyConnect or Tailscale.</comment>
   </data>
   <data name="NetworkVpnConfigurationMissing" xml:space="preserve">
-    <value>The selected connection does not contain a {name} configuration.</value>
+    <value>The selected connection doesn't contain a {name} configuration.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status. {name} is the route software, a product name such as Cisco AnyConnect or Tailscale, or a route type identifier such as OpenVpn or WireGuard.</comment>
   </data>
   <data name="NetworkVpnConnectCanceled" xml:space="preserve">
@@ -1620,15 +1620,15 @@
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
-    <value>The workspace VPN kill switch could not restore direct isolate egress.</value>
+    <value>The workspace VPN kill switch couldn't restore direct isolate egress.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status.</comment>
   </data>
   <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
-    <value>{name} could not establish the workspace packet route.</value>
+    <value>{name} couldn't establish the workspace packet route.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status. {name} is the route software, a product name such as WireGuard, OpenVPN, Cisco AnyConnect or Tailscale.</comment>
   </data>
   <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
-    <value>The {name} userspace process could not be started.</value>
+    <value>Couldn't start the {name} userspace process.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status. {name} is the route software, a product name such as WireGuard, OpenVPN, Cisco AnyConnect or Tailscale.</comment>
   </data>
   <data name="NetworkVpnProcessStopped" xml:space="preserve">
@@ -1648,11 +1648,11 @@
     <comment>Status of a connected VPN route; can appear as the detail of a route error. {name} is the route software, a product name such as WireGuard, OpenVPN, Cisco AnyConnect or Tailscale.</comment>
   </data>
   <data name="NetworkVpnSocksRouteNotReady" xml:space="preserve">
-    <value>{name} did not expose a ready app-scoped SOCKS5 route.</value>
+    <value>{name} didn't expose a ready app-scoped SOCKS5 route.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status. {name} is the route software, a product name such as WireGuard, OpenVPN, Cisco AnyConnect or Tailscale.</comment>
   </data>
   <data name="NetworkVpnStepTimedOut" xml:space="preserve">
-    <value>{name} did not finish the current connection step in time.</value>
+    <value>{name} didn't finish the current connection step in time.</value>
     <comment>Network route error shown in Settings › Networking and in the workspace network status. {name} is the route software, a product name such as WireGuard, OpenVPN, Cisco AnyConnect or Tailscale.</comment>
   </data>
   <data name="NetworkingAddRouteButtonName" xml:space="preserve">
@@ -1787,7 +1787,7 @@
     <comment>{store} is the name of the operating system secret store, such as Keychain</comment>
   </data>
   <data name="OpenVpnPasswordHint" xml:space="preserve">
-    <value>Optional. Without a stored password you are prompted each time the route connects.</value>
+    <value>Optional. Without a stored password, you're prompted each time the route connects.</value>
   </data>
   <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
     <value>OpenVPN profile credential</value>
@@ -2231,10 +2231,10 @@
     <value>Credential ID</value>
   </data>
   <data name="SecretEditorLabelHint" xml:space="preserve">
-    <value>Changing the label does not change where this credential is used.</value>
+    <value>Changing the label doesn't change where this credential is used.</value>
   </data>
   <data name="SecretEditorReplacementValueHint" xml:space="preserve">
-    <value>Rotation replaces the stored value in place, so dependencies do not need editing.</value>
+    <value>Rotation replaces the stored value in place, so dependencies don't need editing.</value>
   </data>
   <data name="SecretEditorReplacementValueLabel" xml:space="preserve">
     <value>Replacement value</value>
@@ -2260,7 +2260,7 @@
     <comment>Name of Asura's own encrypted store for passwords, used where the system's store (Keychain) is not used. Appears inside sentences such as “Save in the local vault” and sometimes starts one.</comment>
   </data>
   <data name="SecretStoreReadFailed" xml:space="preserve">
-    <value>Asura couldn't read {store}. Check that it is unlocked, then try again.</value>
+    <value>Asura couldn't read {store}. Check that it's unlocked, then try again.</value>
     <comment>{store} is the name of the operating system secret store, such as Keychain</comment>
   </data>
   <data name="SecretStoreSaveIn" xml:space="preserve">
@@ -2289,7 +2289,7 @@
     <comment>An item of a pop-up menu: the SmbCredentialMode value Guest. Title case, as menu items are.</comment>
   </data>
   <data name="SmbCredentialModeUsernamePassword" xml:space="preserve">
-    <value>Username Password</value>
+    <value>Username and Password</value>
     <comment>An item of a pop-up menu: the SmbCredentialMode value UsernamePassword. Title case, as menu items are.</comment>
   </data>
   <data name="SmbDomainLabel" xml:space="preserve">
@@ -2310,7 +2310,7 @@
     <comment>An item of a pop-up menu: the SshHostKeyPolicy value AcceptNew. Title case, as menu items are.</comment>
   </data>
   <data name="SshHostKeyPolicyInsecureIgnore" xml:space="preserve">
-    <value>Insecure Ignore</value>
+    <value>Ignore (Insecure)</value>
     <comment>An item of a pop-up menu: the SshHostKeyPolicy value InsecureIgnore. Title case, as menu items are.</comment>
   </data>
   <data name="SshHostKeyPolicyNotApplicable" xml:space="preserve">
@@ -2331,10 +2331,10 @@
     <value>The SSH server host key changed. Review the connection before routing the browser.</value>
   </data>
   <data name="SshTunnelBrowserHostKeyUntrusted" xml:space="preserve">
-    <value>The SSH server host key is not trusted. Review the connection before routing the browser.</value>
+    <value>The SSH server host key isn't trusted. Review the connection before routing the browser.</value>
   </data>
   <data name="SshTunnelBrowserIdentityUnverified" xml:space="preserve">
-    <value>The SSH server identity was not verified.</value>
+    <value>The SSH server identity wasn't verified.</value>
   </data>
   <data name="SshTunnelBrowserNoIdentity" xml:space="preserve">
     <value>No SSH identity is available to route the browser.</value>
@@ -2347,7 +2347,7 @@
     <value>The SSH profile requires an explicit username to route a browser.</value>
   </data>
   <data name="SshTunnelCredentialReadFailed" xml:space="preserve">
-    <value>Asura couldn't read the SSH credential from {store}. Check that it is unlocked, then try again.</value>
+    <value>Asura couldn't read the SSH credential from {store}. Check that it's unlocked, then try again.</value>
     <comment>store: the system's secret store, such as Keychain, or “the local vault”.</comment>
   </data>
   <data name="SshTunnelCredentialsRejected" xml:space="preserve">
@@ -2357,7 +2357,7 @@
     <value>The SSH server host key changed. Review the connection before tunneling.</value>
   </data>
   <data name="SshTunnelDatabaseHostKeyUntrusted" xml:space="preserve">
-    <value>The SSH server host key is not trusted. Review the connection before tunneling.</value>
+    <value>The SSH server host key isn't trusted. Review the connection before tunneling.</value>
   </data>
   <data name="SshTunnelDatabaseNoIdentity" xml:space="preserve">
     <value>No SSH identity is available to tunnel this connection.</value>
@@ -2402,7 +2402,7 @@
     <comment>{name} is the route name; {store} is the name of the operating system secret store, such as Keychain</comment>
   </data>
   <data name="StoredPasswordNotUpdatedHeading" xml:space="preserve">
-    <value>Stored Password Not Updated</value>
+    <value>Stored password not updated</value>
   </data>
   <data name="StoredPasswordNotUpdatedNotice" xml:space="preserve">
     <value>The route stays connected. You can replace the stored password in Settings › Networking.</value>
@@ -2565,7 +2565,7 @@
     <value>Base URI</value>
   </data>
   <data name="WebDavUsernamePlaceholder" xml:space="preserve">
-    <value>Blank when authentication is not required</value>
+    <value>Blank when authentication isn't required</value>
   </data>
   <data name="WireGuardConfigurationCredentialLabel" xml:space="preserve">
     <value>WireGuard configuration credential</value>

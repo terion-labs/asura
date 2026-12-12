@@ -1,0 +1,3154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AbortOperationConfirm" xml:space="preserve">
+    <value>中止操作</value>
+  </data>
+  <data name="AbortOperationDetail" xml:space="preserve">
+    <value>Git 將還原至此操作前的狀態。已進行的衝突解決編輯可能會遺失。</value>
+  </data>
+  <data name="AbortOperationHeading" xml:space="preserve">
+    <value>{kind, select, Merge {要中止合併嗎？} Rebase {要中止變基嗎？} CherryPick {要中止揀選嗎？} Revert {要中止還原嗎？} Bisect {要中止二分搜尋嗎？} other {要中止操作嗎？}}</value>
+  </data>
+  <data name="ActivityFailureOutcome" xml:space="preserve">
+    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+  </data>
+  <data name="ActivityLogEmpty" xml:space="preserve">
+    <value>此面板尚無任何操作記錄。</value>
+  </data>
+  <data name="ActivityLogTitle" xml:space="preserve">
+    <value>Git 活動記錄</value>
+  </data>
+  <data name="ActivityRefreshed" xml:space="preserve">
+    <value>已重新整理存放庫狀態。</value>
+  </data>
+  <data name="ActivitySucceeded" xml:space="preserve">
+    <value>成功</value>
+  </data>
+  <data name="AddRemoteAction" xml:space="preserve">
+    <value>新增遠端</value>
+  </data>
+  <data name="AddRemoteTitle" xml:space="preserve">
+    <value>新增遠端</value>
+  </data>
+  <data name="AddWorktreeAction" xml:space="preserve">
+    <value>新增工作樹</value>
+  </data>
+  <data name="AddWorktreeDetail" xml:space="preserve">
+    <value>Git 會在此路徑建立連結的工作樹，並於該處簽出起始修訂版。</value>
+  </data>
+  <data name="AddWorktreeTitle" xml:space="preserve">
+    <value>新增工作樹</value>
+  </data>
+  <data name="AuthorEmailField" xml:space="preserve">
+    <value>作者電子郵件</value>
+  </data>
+  <data name="AuthorNameField" xml:space="preserve">
+    <value>作者名稱</value>
+  </data>
+  <data name="BaseRevisionField" xml:space="preserve">
+    <value>基底修訂版</value>
+  </data>
+  <data name="BisectBadRevisionField" xml:space="preserve">
+    <value>已知異常修訂版</value>
+  </data>
+  <data name="BisectCandidate" xml:space="preserve">
+    <value>二分搜尋候選提交：{sha}</value>
+  </data>
+  <data name="BisectFirstBad" xml:space="preserve">
+    <value>二分搜尋找到第一個異常提交：{sha}</value>
+  </data>
+  <data name="BisectGoodRevisionField" xml:space="preserve">
+    <value>已知正常修訂版</value>
+  </data>
+  <data name="BranchNameField" xml:space="preserve">
+    <value>分支名稱</value>
+  </data>
+  <data name="ChangeAccessibleSummary" xml:space="preserve">
+    <value>{kind, select, Modified {已修改 {path}} Added {已新增 {path}} Deleted {已刪除 {path}} Renamed {已重新命名 {path}} Copied {已複製 {path}} TypeChanged {類型已變更 {path}} Untracked {未追蹤 {path}} Conflicted {有衝突 {path}} other {已變更 {path}}}</value>
+  </data>
+  <data name="ChangeCount" xml:space="preserve">
+    <value>{count, plural, =0 {沒有變更} other {# 項變更}}</value>
+  </data>
+  <data name="ChangeKindAdded" xml:space="preserve">
+    <value>已新增</value>
+  </data>
+  <data name="ChangeKindChanged" xml:space="preserve">
+    <value>已變更</value>
+  </data>
+  <data name="ChangeKindConflicted" xml:space="preserve">
+    <value>有衝突</value>
+  </data>
+  <data name="ChangeKindCopied" xml:space="preserve">
+    <value>已複製</value>
+  </data>
+  <data name="ChangeKindDeleted" xml:space="preserve">
+    <value>已刪除</value>
+  </data>
+  <data name="ChangeKindModified" xml:space="preserve">
+    <value>已修改</value>
+  </data>
+  <data name="ChangeKindRenamed" xml:space="preserve">
+    <value>已重新命名</value>
+  </data>
+  <data name="ChangeKindTypeChanged" xml:space="preserve">
+    <value>類型已變更</value>
+  </data>
+  <data name="ChangeKindUntracked" xml:space="preserve">
+    <value>未追蹤</value>
+  </data>
+  <data name="ChangeOriginDetail" xml:space="preserve">
+    <value>來自 {path}</value>
+  </data>
+  <data name="CheckoutWorktreeAction" xml:space="preserve">
+    <value>建立工作樹</value>
+  </data>
+  <data name="CheckoutWorktreeDescription" xml:space="preserve">
+    <value>將「{branch}」簽出至此路徑的新連結工作樹。</value>
+  </data>
+  <data name="CheckoutWorktreeTitle" xml:space="preserve">
+    <value>簽出為工作樹</value>
+  </data>
+  <data name="ClientAuthenticationFailed" xml:space="preserve">
+    <value>Git 無法完成需要驗證的操作。請檢查您的憑證與儲存庫存取權限。</value>
+  </data>
+  <data name="ClientCanceled" xml:space="preserve">
+    <value>操作已取消。</value>
+  </data>
+  <data name="ClientComparisonCommitInvalid" xml:space="preserve">
+    <value>Git 傳回了無效的比較提交。</value>
+  </data>
+  <data name="ClientConflictChanged" xml:space="preserve">
+    <value>開啟衝突解決工具後，衝突內容已變更。請先重新開啟再儲存解決結果。</value>
+  </data>
+  <data name="ClientConflictResolved" xml:space="preserve">
+    <value>此檔案已沒有未解決的衝突。</value>
+  </data>
+  <data name="ClientConflictTooLarge" xml:space="preserve">
+    <value>此解決結果超過 1 MiB 可編輯內容上限。請使用外部合併工具。</value>
+  </data>
+  <data name="ClientConflictUnreadable" xml:space="preserve">
+    <value>無法讀取衝突索引項目。</value>
+  </data>
+  <data name="ClientConnectionFailed" xml:space="preserve">
+    <value>連線失敗。</value>
+  </data>
+  <data name="ClientCredentialsNotSaved" xml:space="preserve">
+    <value>Git 操作成功，但無法儲存憑證。</value>
+  </data>
+  <data name="ClientExitCode" xml:space="preserve">
+    <value>Git 已結束，結束代碼為 {code}。</value>
+  </data>
+  <data name="ClientFlowFinishPending" xml:space="preserve">
+    <value>此工作樹中有另一個待處理的 Git Flow 完成作業。請先繼續該作業或捨棄其完成計畫。</value>
+  </data>
+  <data name="ClientFlowFinishStopped" xml:space="preserve">
+    <value>Git Flow 完成作業在{count, plural, other {完成 # 個步驟}}後停止。請在解決問題後繼續相同的完成作業。{reason}</value>
+  </data>
+  <data name="ClientFlowPlanInvalid" xml:space="preserve">
+    <value>已儲存的 Git Flow 完成計畫無效。</value>
+  </data>
+  <data name="ClientFlowPlanUnreadable" xml:space="preserve">
+    <value>無法讀取已儲存的 Git Flow 完成計畫。</value>
+  </data>
+  <data name="ClientFlowRequestInvalid" xml:space="preserve">
+    <value>已儲存的 Git Flow 完成請求無效。</value>
+  </data>
+  <data name="ClientFlowResolveFirst" xml:space="preserve">
+    <value>繼續此 Git Flow 完成作業前，請先解決並繼續或中止目前的 Git 操作。</value>
+  </data>
+  <data name="ClientFlowSourceInvalid" xml:space="preserve">
+    <value>已儲存的 Git Flow 來源提交無效。</value>
+  </data>
+  <data name="ClientFlowSourceMoved" xml:space="preserve">
+    <value>開始完成作業後，Git Flow 來源分支已移動，系統已保留該分支。</value>
+  </data>
+  <data name="ClientFlowStopped" xml:space="preserve">
+    <value>Git Flow 在{count, plural, other {完成 # 個步驟}}後停止。{reason}</value>
+  </data>
+  <data name="ClientFlowTagMoved" xml:space="preserve">
+    <value>版本標籤已指向不同的提交，系統已將其保留。</value>
+  </data>
+  <data name="ClientFlowTargetInvalid" xml:space="preserve">
+    <value>已儲存的 Git Flow 目標提交無效。</value>
+  </data>
+  <data name="ClientFlowTargetMoved" xml:space="preserve">
+    <value>Git Flow 目標分支已在待處理的合併之外移動。繼續前請捨棄完成計畫並檢視新的完成作業。</value>
+  </data>
+  <data name="ClientFlowTopicBranchSame" xml:space="preserve">
+    <value>Git Flow 主題分支必須不同於主要分支與開發分支。</value>
+  </data>
+  <data name="ClientFlowVersionTargetInvalid" xml:space="preserve">
+    <value>已儲存的 Git Flow 版本目標無效。</value>
+  </data>
+  <data name="ClientFolderUnavailable" xml:space="preserve">
+    <value>無法在此連線上開啟該資料夾。</value>
+  </data>
+  <data name="ClientFolderUnreadable" xml:space="preserve">
+    <value>Asura 無法讀取該資料夾。請再試一次。</value>
+  </data>
+  <data name="ClientForcePushNeedsBranch" xml:space="preserve">
+    <value>請為強制推送選擇目標分支。</value>
+  </data>
+  <data name="ClientForcePushNeedsReview" xml:space="preserve">
+    <value>強制推送需要目標分支及其已檢視的遠端提交。請先重新整理並檢視目標。</value>
+  </data>
+  <data name="ClientHostingAccountNotSaved" xml:space="preserve">
+    <value>登入成功，但無法儲存此帳號。</value>
+  </data>
+  <data name="ClientHostingAccountUnavailable" xml:space="preserve">
+    <value>此帳號在此工作區中無法使用。</value>
+  </data>
+  <data name="ClientHostingAccountsUnreadable" xml:space="preserve">
+    <value>Asura 無法從 {store} 讀取您的託管帳號。請確認已解鎖後再試一次。</value>
+  </data>
+  <data name="ClientHostingApiAddress" xml:space="preserve">
+    <value>請使用不含憑證、查詢字串或片段的 HTTPS API 基底 URL。</value>
+  </data>
+  <data name="ClientHostingCloneMismatch" xml:space="preserve">
+    <value>複製位址不屬於所選的託管帳號。</value>
+  </data>
+  <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
+    <value>已儲存的帳號憑證無效。</value>
+  </data>
+  <data name="ClientHostingHttpStatus" xml:space="preserve">
+    <value>託管服務商傳回 HTTP {status}。</value>
+  </data>
+  <data name="ClientHostingListUnreadable" xml:space="preserve">
+    <value>無法讀取託管存放庫清單。請檢查連線與 API 位址。</value>
+  </data>
+  <data name="ClientHostingRemoveFailed" xml:space="preserve">
+    <value>無法移除託管憑證。</value>
+  </data>
+  <data name="ClientHostingResponseTooLarge" xml:space="preserve">
+    <value>服務商回應超過存放庫瀏覽器上限。</value>
+  </data>
+  <data name="ClientHostingSignInCanceled" xml:space="preserve">
+    <value>已取消託管帳號登入。</value>
+  </data>
+  <data name="ClientHostingSignInFailed" xml:space="preserve">
+    <value>託管帳號登入失敗。</value>
+  </data>
+  <data name="ClientHostingTokenRejected" xml:space="preserve">
+    <value>託管服務商拒絕了此權杖。請檢查其存放庫讀取權限。</value>
+  </data>
+  <data name="ClientHostingUnavailable" xml:space="preserve">
+    <value>此連線無法使用託管存取功能。</value>
+  </data>
+  <data name="ClientIdentityPartlySaved" xml:space="preserve">
+    <value>無法儲存 {setting}；先前的欄位可能已儲存。{reason}</value>
+  </data>
+  <data name="ClientIdentityRequired" xml:space="preserve">
+    <value>必須填寫名稱與電子郵件。</value>
+  </data>
+  <data name="ClientImageIndex" xml:space="preserve">
+    <value>索引</value>
+  </data>
+  <data name="ClientImageTooLarge" xml:space="preserve">
+    <value>圖片超過 16 MiB 預覽上限。</value>
+  </data>
+  <data name="ClientImageWorkingTree" xml:space="preserve">
+    <value>工作樹</value>
+  </data>
+  <data name="ClientLfsForceReviewedOnly" xml:space="preserve">
+    <value>強制解鎖僅適用於已檢視的鎖定。</value>
+  </data>
+  <data name="ClientLfsLockChanged" xml:space="preserve">
+    <value>已檢視的鎖定已變更。解鎖前請先重新整理鎖定清單。</value>
+  </data>
+  <data name="ClientLfsLockOwned" xml:space="preserve">
+    <value>此鎖定屬於 {owner}。若要移除，請檢視並執行強制解鎖。</value>
+  </data>
+  <data name="ClientLfsLocksInvalid" xml:space="preserve">
+    <value>Git LFS 傳回了無效的鎖定清單。</value>
+  </data>
+  <data name="ClientLfsNoRemote" xml:space="preserve">
+    <value>尚未為 LFS 設定 Git 遠端。下載物件或管理鎖定前，請先新增遠端。</value>
+  </data>
+  <data name="ClientLfsRemoteAmbiguous" xml:space="preserve">
+    <value>LFS 遠端不明確。請選擇一個遠端或設定 remote.lfsdefault。</value>
+  </data>
+  <data name="ClientLfsRemoteGone" xml:space="preserve">
+    <value>所選的 LFS 遠端已不存在。</value>
+  </data>
+  <data name="ClientLfsReviewLock" xml:space="preserve">
+    <value>解鎖前請先選擇並檢視目前的鎖定。</value>
+  </data>
+  <data name="ClientLfsStatusInvalid" xml:space="preserve">
+    <value>Git LFS 傳回了無效的狀態清單。</value>
+  </data>
+  <data name="ClientLfsUnknownOwner" xml:space="preserve">
+    <value>未知擁有者</value>
+  </data>
+  <data name="ClientNotSigned" xml:space="preserve">
+    <value>未簽章</value>
+  </data>
+  <data name="ClientOperationChanged" xml:space="preserve">
+    <value>Git 操作狀態已變更。請先重新整理再繼續。</value>
+  </data>
+  <data name="ClientOperationUnreadable" xml:space="preserve">
+    <value>無法讀取 Git 操作狀態。</value>
+  </data>
+  <data name="ClientOutputTooLarge" xml:space="preserve">
+    <value>Git 產生的輸出超過此面板可讀取的上限。</value>
+  </data>
+  <data name="ClientOutputUnreadable" xml:space="preserve">
+    <value>Git 傳回了 Asura 無法讀取的輸出。請重新整理後再試一次。</value>
+  </data>
+  <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
+    <value>Git 面板僅支援本機與 SSH 連線。</value>
+  </data>
+  <data name="ClientPatchDiffChanged" xml:space="preserve">
+    <value>差異內容已變更或無法套用部分變更。請重新整理並重新選取行。</value>
+  </data>
+  <data name="ClientPatchNeedsCanonicalDiff" xml:space="preserve">
+    <value>部分套用操作需要標準工作差異。請先顯示空白字元變更。</value>
+  </data>
+  <data name="ClientPatchTooLarge" xml:space="preserve">
+    <value>所選修補檔超過 1 MiB 輸入上限。請對此變更使用整個檔案的操作。</value>
+  </data>
+  <data name="ClientPatchWrongSide" xml:space="preserve">
+    <value>此操作不適用於差異檢視中所選取的這一側。</value>
+  </data>
+  <data name="ClientRebaseHeadChanged" xml:space="preserve">
+    <value>開啟變基計畫後，HEAD 已變更。套用前請先重新開啟計畫。</value>
+  </data>
+  <data name="ClientRebaseRangeChanged" xml:space="preserve">
+    <value>開啟變基計畫後，變基範圍已變更。套用前請先重新開啟計畫。</value>
+  </data>
+  <data name="ClientReflogMalformed" xml:space="preserve">
+    <value>Reflog 項目格式錯誤。</value>
+  </data>
+  <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
+    <value>Git 存放庫需要本機或 SSH 連線。</value>
+  </data>
+  <data name="ClientSignInCanceled" xml:space="preserve">
+    <value>已取消 Git 登入。</value>
+  </data>
+  <data name="ClientSignatureExpired" xml:space="preserve">
+    <value>簽章已過期</value>
+  </data>
+  <data name="ClientSignatureInvalid" xml:space="preserve">
+    <value>簽章無效</value>
+  </data>
+  <data name="ClientSignatureUnavailable" xml:space="preserve">
+    <value>無法取得簽章狀態</value>
+  </data>
+  <data name="ClientSignatureUntrusted" xml:space="preserve">
+    <value>簽章有效；金鑰信任狀態未知</value>
+  </data>
+  <data name="ClientSignatureUnverified" xml:space="preserve">
+    <value>無法驗證簽章</value>
+  </data>
+  <data name="ClientSignatureValid" xml:space="preserve">
+    <value>簽章有效</value>
+  </data>
+  <data name="ClientSigningKeyExpired" xml:space="preserve">
+    <value>簽署金鑰已過期</value>
+  </data>
+  <data name="ClientSigningKeyRevoked" xml:space="preserve">
+    <value>簽署金鑰已撤銷</value>
+  </data>
+  <data name="ClientSubmoduleGone" xml:space="preserve">
+    <value>所選路徑已不再是記錄中的子模組。</value>
+  </data>
+  <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
+    <value>Git 傳回了無效的子模組索引項目。</value>
+  </data>
+  <data name="ClientSubmoduleIndexTooLarge" xml:space="preserve">
+    <value>子模組索引超過輸出上限。</value>
+  </data>
+  <data name="ClientSubmoduleNotInitialized" xml:space="preserve">
+    <value>開啟或比較修訂版前，請先初始化此子模組。</value>
+  </data>
+  <data name="ClientSubmoduleReplaced" xml:space="preserve">
+    <value>子模組資料夾已被取代或為符號連結。開啟前請先重新整理。</value>
+  </data>
+  <data name="ClientTaskAuthenticated" xml:space="preserve">
+    <value>Git 已完成需要驗證的操作。</value>
+  </data>
+  <data name="ClientTaskOneIgnorePattern" xml:space="preserve">
+    <value>請輸入一個忽略模式。</value>
+  </data>
+  <data name="ClientTaskPastePatch" xml:space="preserve">
+    <value>請先貼上修補檔。</value>
+  </data>
+  <data name="ClientTaskPatchTooLarge" xml:space="preserve">
+    <value>此修補檔超過 1 MiB 輸入上限。</value>
+  </data>
+  <data name="ClientTaskStatusTiming" xml:space="preserve">
+    <value>狀態讀取：{milliseconds} ms</value>
+  </data>
+  <data name="ClientTimedOut" xml:space="preserve">
+    <value>Git 回應逾時。</value>
+  </data>
+  <data name="ClientTreeEntryMalformed" xml:space="preserve">
+    <value>樹狀項目格式錯誤。</value>
+  </data>
+  <data name="ClientUnavailable" xml:space="preserve">
+    <value>無法在此連線上啟動 Git。</value>
+  </data>
+  <data name="CloneAction" xml:space="preserve">
+    <value>複製</value>
+  </data>
+  <data name="CloneChooseFolderTitle" xml:space="preserve">
+    <value>選擇複製目的資料夾</value>
+  </data>
+  <data name="CloneDestinationField" xml:space="preserve">
+    <value>目的路徑</value>
+  </data>
+  <data name="CloneDestinationNotEmpty" xml:space="preserve">
+    <value>此資料夾不是空的。請選擇空白資料夾或新的資料夾名稱。</value>
+  </data>
+  <data name="CloneDestinationNotEmptyUseFolder" xml:space="preserve">
+    <value>此資料夾不是空的。若要複製到其中的新資料夾，請使用 {path}。</value>
+  </data>
+  <data name="CloneFormTitle" xml:space="preserve">
+    <value>複製存放庫</value>
+  </data>
+  <data name="CloneProtocolField" xml:space="preserve">
+    <value>通訊協定</value>
+  </data>
+  <data name="CommitAccessibleSummary" xml:space="preserve">
+    <value>{subject}，作者 {author}，{date}，{sha}</value>
+  </data>
+  <data name="CommitCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {沒有提交} other {# 次提交}}</value>
+  </data>
+  <data name="CommitNoSubject" xml:space="preserve">
+    <value>（無主旨）</value>
+  </data>
+  <data name="CommitSpellingTitle" xml:space="preserve">
+    <value>提交訊息拼字檢查</value>
+  </data>
+  <data name="CommitSubjectGuide" xml:space="preserve">
+    <value>{length}/{guide} 個字元 · 僅供參考</value>
+  </data>
+  <data name="CompareAction" xml:space="preserve">
+    <value>比較</value>
+  </data>
+  <data name="CompareFormDetail" xml:space="preserve">
+    <value>變更檢視將顯示目標相對於基底的差異。</value>
+  </data>
+  <data name="CompareFormTitle" xml:space="preserve">
+    <value>比較修訂版</value>
+  </data>
+  <data name="ComparisonLabel" xml:space="preserve">
+    <value>正在比較 {baseRevision} → {target}</value>
+  </data>
+  <data name="ComparisonLocalChanges" xml:space="preserve">
+    <value>本機變更</value>
+  </data>
+  <data name="ConflictAcceptCurrentDeletionButton" xml:space="preserve">
+    <value>接受目前版本的刪除</value>
+  </data>
+  <data name="ConflictAcceptIncomingDeletionButton" xml:space="preserve">
+    <value>接受傳入版本的刪除</value>
+  </data>
+  <data name="ConflictBaseIdentity" xml:space="preserve">
+    <value>共同祖先檔案物件，階段 1：{fileObject}</value>
+  </data>
+  <data name="ConflictBaseMissing" xml:space="preserve">
+    <value>此檔案在共同祖先版本中不存在。</value>
+  </data>
+  <data name="ConflictBaseName" xml:space="preserve">
+    <value>基底</value>
+  </data>
+  <data name="ConflictBaseSegment" xml:space="preserve">
+    <value>基底</value>
+  </data>
+  <data name="ConflictBaseTab" xml:space="preserve">
+    <value>基底</value>
+  </data>
+  <data name="ConflictBinaryPath" xml:space="preserve">
+    <value>{path} · 二進位檔案；請保留其中一個版本或將其刪除</value>
+  </data>
+  <data name="ConflictCombineCurrentAndIncomingButton" xml:space="preserve">
+    <value>結合目前與傳入版本</value>
+  </data>
+  <data name="ConflictCombineTooltip" xml:space="preserve">
+    <value>以目前版本接續傳入版本的內容取代結果</value>
+  </data>
+  <data name="ConflictCommonAncestorFileObjectName" xml:space="preserve">
+    <value>共同祖先檔案物件</value>
+  </data>
+  <data name="ConflictCommonAncestorName" xml:space="preserve">
+    <value>共同祖先</value>
+  </data>
+  <data name="ConflictConflictVersionName" xml:space="preserve">
+    <value>衝突版本</value>
+  </data>
+  <data name="ConflictCurrentDeleted" xml:space="preserve">
+    <value>此檔案在目前版本中已被刪除。</value>
+  </data>
+  <data name="ConflictCurrentIdentity" xml:space="preserve">
+    <value>修訂版：{revision}
+檔案物件，階段 2：{fileObject}</value>
+  </data>
+  <data name="ConflictCurrentName" xml:space="preserve">
+    <value>目前</value>
+  </data>
+  <data name="ConflictCurrentRebaseTip" xml:space="preserve">
+    <value>分支「{branch}」正要變基至的目標</value>
+  </data>
+  <data name="ConflictCurrentRebaseTipNoBranch" xml:space="preserve">
+    <value>已簽出分支正要變基至的目標分支</value>
+  </data>
+  <data name="ConflictCurrentRevisionAndFileObjectName" xml:space="preserve">
+    <value>目前修訂版與檔案物件</value>
+  </data>
+  <data name="ConflictCurrentSegment" xml:space="preserve">
+    <value>目前</value>
+  </data>
+  <data name="ConflictCurrentTab" xml:space="preserve">
+    <value>目前</value>
+  </data>
+  <data name="ConflictCurrentTip" xml:space="preserve">
+    <value>「{branch}」上的版本</value>
+  </data>
+  <data name="ConflictCurrentTipNoBranch" xml:space="preserve">
+    <value>已簽出分支上的版本</value>
+  </data>
+  <data name="ConflictCurrentVersionName" xml:space="preserve">
+    <value>目前版本</value>
+  </data>
+  <data name="ConflictDeleteConfirm" xml:space="preserve">
+    <value>刪除檔案</value>
+  </data>
+  <data name="ConflictDeleteDetail" xml:space="preserve">
+    <value>系統會從工作樹中移除此檔案，並將刪除標記為衝突解決結果。</value>
+  </data>
+  <data name="ConflictDeleteFileButton" xml:space="preserve">
+    <value>刪除檔案…</value>
+  </data>
+  <data name="ConflictDeleteHeading" xml:space="preserve">
+    <value>要刪除「{name}」嗎？</value>
+  </data>
+  <data name="ConflictDeleteNotice" xml:space="preserve">
+    <value>兩個版本都會保留在存放庫的歷史記錄中。</value>
+  </data>
+  <data name="ConflictIncomingDeleted" xml:space="preserve">
+    <value>此檔案在傳入版本中已被刪除。</value>
+  </data>
+  <data name="ConflictIncomingIdentity" xml:space="preserve">
+    <value>修訂版：{revision}
+檔案物件，階段 3：{fileObject}</value>
+  </data>
+  <data name="ConflictIncomingName" xml:space="preserve">
+    <value>傳入</value>
+  </data>
+  <data name="ConflictIncomingRebaseTip" xml:space="preserve">
+    <value>正在重播的提交</value>
+  </data>
+  <data name="ConflictIncomingRevisionAndFileObjectName" xml:space="preserve">
+    <value>傳入修訂版與檔案物件</value>
+  </data>
+  <data name="ConflictIncomingSegment" xml:space="preserve">
+    <value>傳入</value>
+  </data>
+  <data name="ConflictIncomingTab" xml:space="preserve">
+    <value>傳入</value>
+  </data>
+  <data name="ConflictIncomingTip" xml:space="preserve">
+    <value>衝突另一側的版本</value>
+  </data>
+  <data name="ConflictIncomingVersionName" xml:space="preserve">
+    <value>傳入版本</value>
+  </data>
+  <data name="ConflictKeepCurrentButton" xml:space="preserve">
+    <value>保留目前版本</value>
+  </data>
+  <data name="ConflictKeepIncomingButton" xml:space="preserve">
+    <value>保留傳入版本</value>
+  </data>
+  <data name="ConflictNoIncomingCommit" xml:space="preserve">
+    <value>未關聯至已知的傳入提交</value>
+  </data>
+  <data name="ConflictNotAvailable" xml:space="preserve">
+    <value>無法取得</value>
+  </data>
+  <data name="ConflictObjectAbsent" xml:space="preserve">
+    <value>不存在</value>
+  </data>
+  <data name="ConflictResolveConflictTitle" xml:space="preserve">
+    <value>解決衝突</value>
+  </data>
+  <data name="ConflictResolvedFileContentName" xml:space="preserve">
+    <value>已解決的檔案內容</value>
+  </data>
+  <data name="ConflictResultName" xml:space="preserve">
+    <value>結果</value>
+  </data>
+  <data name="ConflictResultSegment" xml:space="preserve">
+    <value>結果</value>
+  </data>
+  <data name="ConflictResultTab" xml:space="preserve">
+    <value>結果</value>
+  </data>
+  <data name="ConflictSaveAndMarkResolvedButton" xml:space="preserve">
+    <value>儲存並標記為已解決</value>
+  </data>
+  <data name="ConflictTheFileAsItWasWhereTooltip" xml:space="preserve">
+    <value>兩側分歧時該檔案的原始內容</value>
+  </data>
+  <data name="CreateBranchAction" xml:space="preserve">
+    <value>建立分支</value>
+  </data>
+  <data name="CreateBranchFormDetail" xml:space="preserve">
+    <value>在所選修訂版建立分支，並可選擇是否立即簽出。</value>
+  </data>
+  <data name="CreateBranchFormTitle" xml:space="preserve">
+    <value>在修訂版建立分支</value>
+  </data>
+  <data name="CreateRepositoryConnectionDetail" xml:space="preserve">
+    <value>連線：{name}</value>
+  </data>
+  <data name="CredentialGitPasswordOrAccessTokenName" xml:space="preserve">
+    <value>Git 密碼或存取權杖</value>
+  </data>
+  <data name="CredentialGitUsernameName" xml:space="preserve">
+    <value>Git 使用者名稱</value>
+  </data>
+  <data name="CredentialPasswordEmpty" xml:space="preserve">
+    <value>請輸入密碼或權杖。</value>
+  </data>
+  <data name="CredentialPasswordLineBreak" xml:space="preserve">
+    <value>請輸入不含換行符號的密碼或權杖。</value>
+  </data>
+  <data name="CredentialPasswordOrAccessTokenLabel" xml:space="preserve">
+    <value>密碼或存取權杖</value>
+  </data>
+  <data name="CredentialRejectedSubtitle" xml:space="preserve">
+    <value>已儲存的 {host} 憑證無效。請輸入使用者名稱與密碼或存取權杖以重試。</value>
+  </data>
+  <data name="CredentialSignInButton" xml:space="preserve">
+    <value>登入</value>
+  </data>
+  <data name="CredentialSignInToGitTitle" xml:space="preserve">
+    <value>登入 Git</value>
+  </data>
+  <data name="CredentialSubtitle" xml:space="preserve">
+    <value>請輸入 {host} 的使用者名稱與密碼或個人存取權杖以繼續。</value>
+  </data>
+  <data name="CredentialUsernameEmpty" xml:space="preserve">
+    <value>請輸入使用者名稱。</value>
+  </data>
+  <data name="CredentialUsernameLineBreak" xml:space="preserve">
+    <value>請輸入不含換行符號的使用者名稱。</value>
+  </data>
+  <data name="CurrentRevisionField" xml:space="preserve">
+    <value>目前修訂版</value>
+  </data>
+  <data name="CustomCommandArgumentsField" xml:space="preserve">
+    <value>參數（每行一個）</value>
+  </data>
+  <data name="CustomCommandDeleteAction" xml:space="preserve">
+    <value>刪除命令</value>
+  </data>
+  <data name="CustomCommandDeleteChoice" xml:space="preserve">
+    <value>刪除已儲存的命令</value>
+  </data>
+  <data name="CustomCommandExecutableField" xml:space="preserve">
+    <value>執行檔</value>
+  </data>
+  <data name="CustomCommandField" xml:space="preserve">
+    <value>命令</value>
+  </data>
+  <data name="CustomCommandFormDetail" xml:space="preserve">
+    <value>連線：{name}。存放庫：{path}。每個參數獨立一行。預留位置：'{repository}'、'{path}'、'{revision}'。將直接在存放庫資料夾中執行。執行前請先確認內容。</value>
+  </data>
+  <data name="CustomCommandFormTitle" xml:space="preserve">
+    <value>執行存放庫命令</value>
+  </data>
+  <data name="CustomCommandNewChoice" xml:space="preserve">
+    <value>新增命令</value>
+  </data>
+  <data name="CustomCommandOutputTitle" xml:space="preserve">
+    <value>存放庫命令輸出</value>
+  </data>
+  <data name="CustomCommandPickAction" xml:space="preserve">
+    <value>繼續…</value>
+  </data>
+  <data name="CustomCommandPickDetail" xml:space="preserve">
+    <value>選擇已儲存的命令或設定新命令。</value>
+  </data>
+  <data name="CustomCommandPickTitle" xml:space="preserve">
+    <value>存放庫命令</value>
+  </data>
+  <data name="CustomCommandRunAction" xml:space="preserve">
+    <value>執行</value>
+  </data>
+  <data name="CustomCommandRunChoice" xml:space="preserve">
+    <value>執行</value>
+  </data>
+  <data name="CustomCommandSaveAsField" xml:space="preserve">
+    <value>另存名稱（選填）</value>
+  </data>
+  <data name="CustomCommandSaveChoice" xml:space="preserve">
+    <value>儲存但不執行</value>
+  </data>
+  <data name="CustomCommandWhenDoneField" xml:space="preserve">
+    <value>完成後</value>
+  </data>
+  <data name="DiffAddedLineSummary" xml:space="preserve">
+    <value>新增第 {line} 行：{text}</value>
+  </data>
+  <data name="DiffBinaryFileDetail" xml:space="preserve">
+    <value>此變更沒有逐行比較內容。</value>
+  </data>
+  <data name="DiffBinaryFileTitle" xml:space="preserve">
+    <value>二進位檔案</value>
+  </data>
+  <data name="DiffContextLineSummary" xml:space="preserve">
+    <value>上下文，舊第 {oldLine} 行，新第 {newLine} 行：{text}</value>
+  </data>
+  <data name="DiffDiffLinesName" xml:space="preserve">
+    <value>差異行</value>
+  </data>
+  <data name="DiffDiscardLinesConfirm" xml:space="preserve">
+    <value>捨棄選取內容</value>
+  </data>
+  <data name="DiffDiscardLinesDetail" xml:space="preserve">
+    <value>「{name}」中所選取的編輯將還原為上次暫存或提交的內容。</value>
+  </data>
+  <data name="DiffDiscardLinesDetailNoName" xml:space="preserve">
+    <value>此檔案中所選取的編輯將還原為上次暫存或提交的內容。</value>
+  </data>
+  <data name="DiffDiscardLinesHeading" xml:space="preserve">
+    <value>要捨棄選取的行嗎？</value>
+  </data>
+  <data name="DiffDiscardLinesNotice" xml:space="preserve">
+    <value>此操作無法復原。</value>
+  </data>
+  <data name="DiffDiscardSelectionButton" xml:space="preserve">
+    <value>捨棄選取內容…</value>
+  </data>
+  <data name="DiffFindInDiffName" xml:space="preserve">
+    <value>在差異中尋找</value>
+  </data>
+  <data name="DiffFindInDiffWatermark" xml:space="preserve">
+    <value>在差異中尋找</value>
+  </data>
+  <data name="DiffHighlightWordChangesMenu" xml:space="preserve">
+    <value>醒目提示單字變更</value>
+  </data>
+  <data name="DiffHowTheComparisonIsDrawnTooltip" xml:space="preserve">
+    <value>比較檢視的呈現方式</value>
+  </data>
+  <data name="DiffHunkHeaderSummary" xml:space="preserve">
+    <value>區塊標頭：{text}</value>
+  </data>
+  <data name="DiffHunkSummary" xml:space="preserve">
+    <value>區塊 {number, number}：{text}</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesName" xml:space="preserve">
+    <value>忽略空白字元變更</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesTooltip" xml:space="preserve">
+    <value>忽略空白字元變更</value>
+  </data>
+  <data name="DiffNextChangeName" xml:space="preserve">
+    <value>下一個變更</value>
+  </data>
+  <data name="DiffNextFileName" xml:space="preserve">
+    <value>下一個檔案</value>
+  </data>
+  <data name="DiffNextMatchName" xml:space="preserve">
+    <value>下一個符合項目</value>
+  </data>
+  <data name="DiffNoDiffSelectedBody" xml:space="preserve">
+    <value>請選擇一項變更以比較其版本。</value>
+  </data>
+  <data name="DiffNoDiffSelectedHeading" xml:space="preserve">
+    <value>尚未選取差異</value>
+  </data>
+  <data name="DiffPreviousChangeName" xml:space="preserve">
+    <value>上一個變更</value>
+  </data>
+  <data name="DiffPreviousFileName" xml:space="preserve">
+    <value>上一個檔案</value>
+  </data>
+  <data name="DiffPreviousMatchName" xml:space="preserve">
+    <value>上一個符合項目</value>
+  </data>
+  <data name="DiffReadingDiffHeading" xml:space="preserve">
+    <value>正在讀取差異…</value>
+  </data>
+  <data name="DiffRemovedLineSummary" xml:space="preserve">
+    <value>移除第 {line} 行：{text}</value>
+  </data>
+  <data name="DiffShowInvisibleCharactersMenu" xml:space="preserve">
+    <value>顯示不可見字元</value>
+  </data>
+  <data name="DiffShowWholeFileMenu" xml:space="preserve">
+    <value>顯示整個檔案</value>
+  </data>
+  <data name="DiffSideAddedNewLine" xml:space="preserve">
+    <value>新增新第 {line} 行：{text}</value>
+  </data>
+  <data name="DiffSideBySideComparisonName" xml:space="preserve">
+    <value>並排比較</value>
+  </data>
+  <data name="DiffSideBySideComparisonTooltip" xml:space="preserve">
+    <value>並排比較</value>
+  </data>
+  <data name="DiffSideBySideDiffLinesName" xml:space="preserve">
+    <value>並排差異行</value>
+  </data>
+  <data name="DiffSideContextNewLine" xml:space="preserve">
+    <value>上下文新第 {line} 行：{text}</value>
+  </data>
+  <data name="DiffSideContextOldLine" xml:space="preserve">
+    <value>上下文舊第 {line} 行：{text}</value>
+  </data>
+  <data name="DiffSideRemovedOldLine" xml:space="preserve">
+    <value>移除舊第 {line} 行：{text}</value>
+  </data>
+  <data name="DiffStageSelectionButton" xml:space="preserve">
+    <value>暫存選取內容</value>
+  </data>
+  <data name="DiffTruncatedChip" xml:space="preserve">
+    <value>已截斷</value>
+  </data>
+  <data name="DiffUnstageSelectionButton" xml:space="preserve">
+    <value>取消暫存選取內容</value>
+  </data>
+  <data name="DiffViewLabel" xml:space="preserve">
+    <value>檢視</value>
+  </data>
+  <data name="DiffViewName" xml:space="preserve">
+    <value>檢視</value>
+  </data>
+  <data name="DiffWrapLinesMenu" xml:space="preserve">
+    <value>自動換行</value>
+  </data>
+  <data name="DiscardChangesButton" xml:space="preserve">
+    <value>{count, plural, other {捨棄變更}}</value>
+  </data>
+  <data name="DiscardChangesDetail" xml:space="preserve">
+    <value>{count, plural, =1 {「{path}」將還原為上次暫存或提交的內容；若是未追蹤的檔案則會被刪除。} other {「{path}」與另外 {more, number} 個檔案將還原為上次暫存或提交的內容；未追蹤的檔案則會被刪除。}}</value>
+  </data>
+  <data name="DiscardChangesHeading" xml:space="preserve">
+    <value>{count, plural, other {要捨棄 # 項變更嗎？}}</value>
+  </data>
+  <data name="DraftRestoreFailed" xml:space="preserve">
+    <value>Asura 無法還原您先前撰寫的提交訊息。</value>
+  </data>
+  <data name="DraftSaveFailed" xml:space="preserve">
+    <value>您的提交訊息仍保留在此面板中，但 Asura 無法儲存其複本。關閉面板前請先提交或複製內容。</value>
+  </data>
+  <data name="EditRemoteTitle" xml:space="preserve">
+    <value>編輯遠端</value>
+  </data>
+  <data name="ExecutableEmpty" xml:space="preserve">
+    <value>請輸入命令名稱（例如 git）或完整路徑。</value>
+  </data>
+  <data name="ExecutableHyphen" xml:space="preserve">
+    <value>請輸入命令名稱或路徑，開頭不可為連字號。</value>
+  </data>
+  <data name="ExecutableLineBreak" xml:space="preserve">
+    <value>請在單行內輸入命令名稱或路徑。</value>
+  </data>
+  <data name="FetchPruneOption" xml:space="preserve">
+    <value>清除已刪除的遠端分支</value>
+  </data>
+  <data name="FileHistoryAction" xml:space="preserve">
+    <value>顯示歷史記錄</value>
+  </data>
+  <data name="FileHistoryBinary" xml:space="preserve">
+    <value>二進位檔案。請使用圖片比較功能或儲存此修訂版。</value>
+  </data>
+  <data name="FileHistoryBlameName" xml:space="preserve">
+    <value>追溯</value>
+  </data>
+  <data name="FileHistoryBlameSegment" xml:space="preserve">
+    <value>追溯</value>
+  </data>
+  <data name="FileHistoryBlameTab" xml:space="preserve">
+    <value>追溯</value>
+  </data>
+  <data name="FileHistoryChangesName" xml:space="preserve">
+    <value>變更</value>
+  </data>
+  <data name="FileHistoryChangesSegment" xml:space="preserve">
+    <value>變更</value>
+  </data>
+  <data name="FileHistoryChangesTab" xml:space="preserve">
+    <value>變更</value>
+  </data>
+  <data name="FileHistoryCopyPatchButton" xml:space="preserve">
+    <value>複製修補檔</value>
+  </data>
+  <data name="FileHistoryFileHistoryTitle" xml:space="preserve">
+    <value>檔案歷史記錄</value>
+  </data>
+  <data name="FileHistoryFileName" xml:space="preserve">
+    <value>檔案</value>
+  </data>
+  <data name="FileHistoryFileRevisionsName" xml:space="preserve">
+    <value>檔案修訂版</value>
+  </data>
+  <data name="FileHistoryFileSegment" xml:space="preserve">
+    <value>檔案</value>
+  </data>
+  <data name="FileHistoryFileTab" xml:space="preserve">
+    <value>檔案</value>
+  </data>
+  <data name="FileHistoryFolder" xml:space="preserve">
+    <value>資料夾歷史記錄。請在 Git 樹狀檢視中選取檔案，以檢視其記錄內容或追溯記錄。</value>
+  </data>
+  <data name="FileHistoryFormDetail" xml:space="preserve">
+    <value>跨重新命名追蹤單一已追蹤檔案的歷史。</value>
+  </data>
+  <data name="FileHistoryFormTitle" xml:space="preserve">
+    <value>檔案歷史記錄</value>
+  </data>
+  <data name="FileHistoryHistoryOfSelectedLinesButton" xml:space="preserve">
+    <value>所選行的歷史記錄…</value>
+  </data>
+  <data name="FileHistoryLineAttributionName" xml:space="preserve">
+    <value>行歸屬記錄</value>
+  </data>
+  <data name="FileHistoryLoadMoreRevisionsButton" xml:space="preserve">
+    <value>載入更多修訂版</value>
+  </data>
+  <data name="FileHistoryOpenResponsibleCommitName" xml:space="preserve">
+    <value>開啟對應的提交</value>
+  </data>
+  <data name="FileHistoryRevisionViewName" xml:space="preserve">
+    <value>修訂版檢視</value>
+  </data>
+  <data name="FileHistorySaveRevisionButton" xml:space="preserve">
+    <value>儲存修訂版…</value>
+  </data>
+  <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
+    <value>在面板中顯示提交</value>
+  </data>
+  <data name="FileHistoryStartingRevisionName" xml:space="preserve">
+    <value>檔案歷史記錄起始修訂版</value>
+  </data>
+  <data name="FileHistorySubtitle" xml:space="preserve">
+    <value>追蹤修訂版、比較變更，並將每一行追溯至其提交。</value>
+  </data>
+  <data name="FilePathField" xml:space="preserve">
+    <value>檔案路徑</value>
+  </data>
+  <data name="FirstLineField" xml:space="preserve">
+    <value>第一行</value>
+  </data>
+  <data name="FolderPickerChooseButton" xml:space="preserve">
+    <value>選擇</value>
+  </data>
+  <data name="FolderSummaryCollapsed" xml:space="preserve">
+    <value>資料夾 {path}，已摺疊</value>
+  </data>
+  <data name="FolderSummaryExpanded" xml:space="preserve">
+    <value>資料夾 {path}，已展開</value>
+  </data>
+  <data name="ForcePushConfirm" xml:space="preserve">
+    <value>強制推送</value>
+  </data>
+  <data name="ForcePushDetail" xml:space="preserve">
+    <value>{source} 將取代遠端分支。遠端上未包含於其中的提交將會從該分支中移除。</value>
+  </data>
+  <data name="ForcePushEllipsisAction" xml:space="preserve">
+    <value>強制推送…</value>
+  </data>
+  <data name="ForcePushExpectedNotice" xml:space="preserve">
+    <value>預期的遠端修訂版：{sha}。若該修訂版已變更，Git 將拒絕此次推送。</value>
+  </data>
+  <data name="ForcePushHeading" xml:space="preserve">
+    <value>要強制推送至「{remote}/{branch}」嗎？</value>
+  </data>
+  <data name="ForcePushNeedsDestination" xml:space="preserve">
+    <value>安全強制推送（force with lease）需要指定目標分支，以便您檢視預期的遠端修訂版。</value>
+  </data>
+  <data name="ForcePushNewBranchNotice" xml:space="preserve">
+    <value>此分支尚未存在於遠端上。若在此之前已建立該分支，Git 將拒絕此次推送。</value>
+  </data>
+  <data name="GitFlowActionContinue" xml:space="preserve">
+    <value>繼續</value>
+  </data>
+  <data name="GitFlowActionDiscardFinish" xml:space="preserve">
+    <value>捨棄完成作業</value>
+  </data>
+  <data name="GitFlowActionFinish" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="GitFlowActionHeading" xml:space="preserve">
+    <value>{action, select, Initialize {要初始化 {topic} 嗎？} Start {要開始 {topic} 嗎？} Finish {要完成 {topic} 嗎？} Publish {要發佈 {topic} 嗎？} CancelFinish {要捨棄 {topic} 的完成作業嗎？} other {要繼續 {topic} 嗎？}}</value>
+  </data>
+  <data name="GitFlowActionInitialize" xml:space="preserve">
+    <value>初始化</value>
+  </data>
+  <data name="GitFlowActionPublish" xml:space="preserve">
+    <value>發佈</value>
+  </data>
+  <data name="GitFlowActionStart" xml:space="preserve">
+    <value>開始</value>
+  </data>
+  <data name="GitFlowBranchKindField" xml:space="preserve">
+    <value>分支類型</value>
+  </data>
+  <data name="GitFlowCompletedSteps" xml:space="preserve">
+    <value>{total, plural, other {已完成 {completed, number} / # 個步驟。}}</value>
+  </data>
+  <data name="GitFlowDevelopBranchField" xml:space="preserve">
+    <value>開發分支</value>
+  </data>
+  <data name="GitFlowDiscardPendingHeading" xml:space="preserve">
+    <value>{kind, select, Feature {要捨棄功能分支「{name}」待處理的完成作業嗎？} Release {要捨棄發佈分支「{name}」待處理的完成作業嗎？} Hotfix {要捨棄緊急修復分支「{name}」待處理的完成作業嗎？} other {要捨棄分支「{name}」待處理的完成作業嗎？}}</value>
+  </data>
+  <data name="GitFlowDiscardPendingNotice" xml:space="preserve">
+    <value>這會捨棄已儲存的完成計畫。已完成的合併與標籤會保留。若有進行中的 Git 操作，請另外中止。</value>
+  </data>
+  <data name="GitFlowDiscardPlanConfirm" xml:space="preserve">
+    <value>捨棄計畫</value>
+  </data>
+  <data name="GitFlowFeaturePrefixField" xml:space="preserve">
+    <value>功能前綴</value>
+  </data>
+  <data name="GitFlowFormDetail" xml:space="preserve">
+    <value>完成作業會將功能分支合併至 develop。完成發佈或緊急修復分支時，也會合併至 main 並建立版本標籤。任一步驟失敗時會暫停；請繼續前先解決衝突。</value>
+  </data>
+  <data name="GitFlowFormTitle" xml:space="preserve">
+    <value>{action, select, Initialize {Git Flow · 初始化} Start {Git Flow · 開始} Finish {Git Flow · 完成} Publish {Git Flow · 發佈} CancelFinish {Git Flow · 捨棄完成作業} other {Git Flow · 繼續}}</value>
+  </data>
+  <data name="GitFlowHotfixPrefixField" xml:space="preserve">
+    <value>緊急修復前綴</value>
+  </data>
+  <data name="GitFlowKindFeature" xml:space="preserve">
+    <value>功能</value>
+  </data>
+  <data name="GitFlowKindHotfix" xml:space="preserve">
+    <value>緊急修復</value>
+  </data>
+  <data name="GitFlowKindRelease" xml:space="preserve">
+    <value>發佈</value>
+  </data>
+  <data name="GitFlowMainBranchField" xml:space="preserve">
+    <value>主要分支</value>
+  </data>
+  <data name="GitFlowNameField" xml:space="preserve">
+    <value>名稱 / 版本</value>
+  </data>
+  <data name="GitFlowPendingLabel" xml:space="preserve">
+    <value>{kind, select, Feature {Git Flow 完成 · Feature {name} · 已完成 {completed}/{total} 個步驟} Release {Git Flow 完成 · Release {name} · 已完成 {completed}/{total} 個步驟} Hotfix {Git Flow 完成 · Hotfix {name} · 已完成 {completed}/{total} 個步驟} other {Git Flow 完成 · {identifier} {name} · 已完成 {completed}/{total} 個步驟}}</value>
+  </data>
+  <data name="GitFlowPendingReadFailed" xml:space="preserve">
+    <value>無法讀取 Git Flow 完成作業</value>
+  </data>
+  <data name="GitFlowPreviewNotice" xml:space="preserve">
+    <value>存放庫：{path}
+Git Flow 會在失敗時暫停。繼續此已儲存的計畫前，請先解決並繼續進行中的合併。</value>
+  </data>
+  <data name="GitFlowReleasePrefixField" xml:space="preserve">
+    <value>發佈前綴</value>
+  </data>
+  <data name="GitFlowRemoteField" xml:space="preserve">
+    <value>發佈遠端</value>
+  </data>
+  <data name="GitFlowResumeFinishConfirm" xml:space="preserve">
+    <value>繼續完成作業</value>
+  </data>
+  <data name="GitFlowResumeHeading" xml:space="preserve">
+    <value>{kind, select, Feature {要繼續完成功能分支「{name}」嗎？} Release {要繼續完成發佈分支「{name}」嗎？} Hotfix {要繼續完成緊急修復分支「{name}」嗎？} other {要繼續完成分支「{name}」嗎？}}</value>
+  </data>
+  <data name="GitFlowReviewAction" xml:space="preserve">
+    <value>檢視步驟…</value>
+  </data>
+  <data name="GitFlowReviewedSource" xml:space="preserve">
+    <value>已檢視來源：{revision}</value>
+  </data>
+  <data name="GitFlowStepCheckOut" xml:space="preserve">
+    <value>簽出 {branch}</value>
+  </data>
+  <data name="GitFlowStepCompleted" xml:space="preserve">
+    <value>已完成 · {step}</value>
+  </data>
+  <data name="GitFlowStepConfigure" xml:space="preserve">
+    <value>設定 Git Flow：主要分支 {main}，開發分支 {develop}</value>
+  </data>
+  <data name="GitFlowStepCreateDevelop" xml:space="preserve">
+    <value>若 {develop} 不存在，則從 {main} 建立</value>
+  </data>
+  <data name="GitFlowStepCreateTopic" xml:space="preserve">
+    <value>從 {start} 建立並簽出 {topic}</value>
+  </data>
+  <data name="GitFlowStepDeleteBranch" xml:space="preserve">
+    <value>刪除本機分支 {topic}</value>
+  </data>
+  <data name="GitFlowStepMerge" xml:space="preserve">
+    <value>使用合併提交將 {topic} 合併至 {branch}</value>
+  </data>
+  <data name="GitFlowStepPublish" xml:space="preserve">
+    <value>將 {topic} 推送至 {remote} 並設定其上游分支</value>
+  </data>
+  <data name="GitFlowStepTag" xml:space="preserve">
+    <value>在已完成的主要分支合併處建立附註標籤 {name}</value>
+  </data>
+  <data name="GitHostingProviderGitHub" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="GitHostingProviderGitLab" xml:space="preserve">
+    <value>GitLab</value>
+  </data>
+  <data name="GitRebaseActionDrop" xml:space="preserve">
+    <value>捨棄</value>
+  </data>
+  <data name="GitRebaseActionEdit" xml:space="preserve">
+    <value>編輯</value>
+  </data>
+  <data name="GitRebaseActionFixup" xml:space="preserve">
+    <value>修正</value>
+  </data>
+  <data name="GitRebaseActionPick" xml:space="preserve">
+    <value>保留</value>
+  </data>
+  <data name="GitRebaseActionReword" xml:space="preserve">
+    <value>改寫訊息</value>
+  </data>
+  <data name="GitRebaseActionSquash" xml:space="preserve">
+    <value>壓縮</value>
+  </data>
+  <data name="HistoryActionNotice" xml:space="preserve">
+    <value>此操作將套用至目前簽出的分支 {branch}。任何衝突都會保留在面板中供您解決。</value>
+  </data>
+  <data name="HistoryConfirmHeading" xml:space="preserve">
+    <value>{action, select, SoftReset {{count, plural, =1 {要軟重設至 {sha} 嗎？} other {要軟重設 # 個提交嗎？}}} MixedReset {{count, plural, =1 {要混合重設至 {sha} 嗎？} other {要混合重設 # 個提交嗎？}}} HardReset {{count, plural, =1 {要硬重設至 {sha} 嗎？} other {要硬重設 # 個提交嗎？}}} CherryPick {{count, plural, =1 {要揀選 {sha} 嗎？} other {要揀選 # 個提交嗎？}}} Checkout {{count, plural, =1 {要簽出 {sha} 嗎？} other {要簽出 # 個提交嗎？}}} other {{count, plural, =1 {要還原 {sha} 嗎？} other {要還原 # 個提交嗎？}}}}</value>
+  </data>
+  <data name="HistoryConfirmVerb" xml:space="preserve">
+    <value>{action, select, SoftReset {軟重設} MixedReset {混合重設} HardReset {硬重設} CherryPick {揀選} Checkout {簽出} other {還原}}</value>
+  </data>
+  <data name="HostingAccountRemoved" xml:space="preserve">
+    <value>已從 Asura 移除帳號。</value>
+  </data>
+  <data name="HostingCloneRepositoryButton" xml:space="preserve">
+    <value>複製存放庫…</value>
+  </data>
+  <data name="HostingCloneTitle" xml:space="preserve">
+    <value>複製 {name}</value>
+  </data>
+  <data name="HostingEnterApiAddress" xml:space="preserve">
+    <value>請輸入服務商的 HTTPS API 基底 URL。</value>
+  </data>
+  <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
+    <value>篩選託管存放庫</value>
+  </data>
+  <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
+    <value>篩選存放庫</value>
+  </data>
+  <data name="HostingHostingAccountName" xml:space="preserve">
+    <value>託管帳號</value>
+  </data>
+  <data name="HostingHostingProviderName" xml:space="preserve">
+    <value>託管服務商</value>
+  </data>
+  <data name="HostingHostingRepositoriesName" xml:space="preserve">
+    <value>託管存放庫</value>
+  </data>
+  <data name="HostingLoadHint" xml:space="preserve">
+    <value>請選擇「載入存放庫」以列出此帳號的存放庫。</value>
+  </data>
+  <data name="HostingLoadMoreButton" xml:space="preserve">
+    <value>載入更多</value>
+  </data>
+  <data name="HostingLoadRepositoriesButton" xml:space="preserve">
+    <value>載入存放庫</value>
+  </data>
+  <data name="HostingLoadStarredHint" xml:space="preserve">
+    <value>請選擇「載入存放庫」以列出此帳號已加星號的存放庫。</value>
+  </data>
+  <data name="HostingNoMatches" xml:space="preserve">
+    <value>沒有符合「{filter}」的存放庫。</value>
+  </data>
+  <data name="HostingNoRepositories" xml:space="preserve">
+    <value>此帳號沒有任何存放庫。</value>
+  </data>
+  <data name="HostingNoStarred" xml:space="preserve">
+    <value>此帳號尚未對任何存放庫加星號。</value>
+  </data>
+  <data name="HostingPrivateLabel" xml:space="preserve">
+    <value>私人</value>
+  </data>
+  <data name="HostingProviderAPIBaseURLName" xml:space="preserve">
+    <value>服務商 API 基底 URL</value>
+  </data>
+  <data name="HostingRemoveAccountButton" xml:space="preserve">
+    <value>移除帳號…</value>
+  </data>
+  <data name="HostingRemoveAccountConfirm" xml:space="preserve">
+    <value>移除帳號</value>
+  </data>
+  <data name="HostingRemoveAccountDetail" xml:space="preserve">
+    <value>Asura 會忘記此 {provider} 帳號，並從 {store} 刪除其權杖。</value>
+  </data>
+  <data name="HostingRemoveAccountHeading" xml:space="preserve">
+    <value>要從 Asura 移除「{username}」嗎？</value>
+  </data>
+  <data name="HostingRemoveAccountNotice" xml:space="preserve">
+    <value>託管平台上的帳號不會受到影響。重新登入即可將其加回。</value>
+  </data>
+  <data name="HostingRepositoriesMoreAvailable" xml:space="preserve">
+    <value>{repositories} · 尚有更多</value>
+  </data>
+  <data name="HostingRequestCanceled" xml:space="preserve">
+    <value>存放庫請求已取消或逾時。</value>
+  </data>
+  <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
+    <value>已儲存的託管帳號</value>
+  </data>
+  <data name="HostingSignInButton" xml:space="preserve">
+    <value>登入…</value>
+  </data>
+  <data name="HostingSignInHint" xml:space="preserve">
+    <value>登入託管帳號以列出其存放庫。</value>
+  </data>
+  <data name="HostingStarredOnlyOption" xml:space="preserve">
+    <value>僅顯示已加星號</value>
+  </data>
+  <data name="HostingSubtitle" xml:space="preserve">
+    <value>瀏覽您帳號的儲存庫與已加星號的專案。憑證會保留在 {store} 中，且請求會使用該連線的網路路由。</value>
+  </data>
+  <data name="HostingTitle" xml:space="preserve">
+    <value>託管帳號與存放庫</value>
+  </data>
+  <data name="IdentityFormDetail" xml:space="preserve">
+    <value>這些是目前的實際 Git 設定（包含全域值）。存放庫覆寫僅套用至此存放庫。若簽署失敗，您的提交訊息將會保留。</value>
+  </data>
+  <data name="IdentityFormTitle" xml:space="preserve">
+    <value>存放庫身分與簽署</value>
+  </data>
+  <data name="IdentityInheritGlobal" xml:space="preserve">
+    <value>繼承全域設定</value>
+  </data>
+  <data name="IdentityRepositoryOverrides" xml:space="preserve">
+    <value>存放庫覆寫</value>
+  </data>
+  <data name="IdentitySourceField" xml:space="preserve">
+    <value>設定來源</value>
+  </data>
+  <data name="IgnoreFilesAction" xml:space="preserve">
+    <value>加入 .gitignore</value>
+  </data>
+  <data name="IgnoreFilesFormDetail" xml:space="preserve">
+    <value>將此模式附加至 .gitignore。已被追蹤的檔案將維持追蹤狀態。</value>
+  </data>
+  <data name="IgnoreFilesFormTitle" xml:space="preserve">
+    <value>忽略工作檔案</value>
+  </data>
+  <data name="IgnorePatternField" xml:space="preserve">
+    <value>忽略模式</value>
+  </data>
+  <data name="ImageDiffChangedPixels" xml:space="preserve">
+    <value>顯示預覽中的已變更像素（包含透明度）</value>
+  </data>
+  <data name="ImageDiffComparing" xml:space="preserve">
+    <value>正在比較預覽像素…</value>
+  </data>
+  <data name="ImageDiffComparisonUnavailable" xml:space="preserve">
+    <value>像素比較需要兩張圖片尺寸相符，且總像素不超過 400 萬。</value>
+  </data>
+  <data name="ImageDiffDescription" xml:space="preserve">
+    <value>{width} × {height}，{bytes, plural, other {# 位元組}} · {format}</value>
+  </data>
+  <data name="ImageDiffDownloadLFSObjectsButton" xml:space="preserve">
+    <value>下載 LFS 物件</value>
+  </data>
+  <data name="ImageDiffFormatFallback" xml:space="preserve">
+    <value>圖片</value>
+  </data>
+  <data name="ImageDiffImageComparisonModeName" xml:space="preserve">
+    <value>圖片比較模式</value>
+  </data>
+  <data name="ImageDiffImageOverlayOpacityName" xml:space="preserve">
+    <value>圖片疊加不透明度</value>
+  </data>
+  <data name="ImageDiffImageZoomName" xml:space="preserve">
+    <value>圖片縮放</value>
+  </data>
+  <data name="ImageDiffInfo" xml:space="preserve">
+    <value>變更前：{before} · 變更後：{after}</value>
+  </data>
+  <data name="ImageDiffLfsPointer" xml:space="preserve">
+    <value>位於 Git LFS，尚未下載</value>
+  </data>
+  <data name="ImageDiffModeOnionSkin" xml:space="preserve">
+    <value>洋蔥皮</value>
+  </data>
+  <data name="ImageDiffModePixelDifference" xml:space="preserve">
+    <value>像素差異</value>
+  </data>
+  <data name="ImageDiffModeSideBySide" xml:space="preserve">
+    <value>並排</value>
+  </data>
+  <data name="ImageDiffModeSwipe" xml:space="preserve">
+    <value>滑動對比</value>
+  </data>
+  <data name="ImageDiffNoPreview" xml:space="preserve">
+    <value>檔案過大無法預覽，或非支援的圖片格式</value>
+  </data>
+  <data name="ImageDiffNone" xml:space="preserve">
+    <value>無</value>
+  </data>
+  <data name="ImageDiffUnreadable" xml:space="preserve">
+    <value>無法將此檔案顯示為圖片。若其儲存於 Git LFS，請透過「工具 › Git LFS › 下載簽出物件」進行下載。</value>
+  </data>
+  <data name="IncomingRevisionField" xml:space="preserve">
+    <value>傳入修訂版</value>
+  </data>
+  <data name="InitAction" xml:space="preserve">
+    <value>初始化</value>
+  </data>
+  <data name="InitChooseFolderTitle" xml:space="preserve">
+    <value>選擇要初始化的資料夾</value>
+  </data>
+  <data name="InitFormTitle" xml:space="preserve">
+    <value>初始化存放庫</value>
+  </data>
+  <data name="InitialBranchField" xml:space="preserve">
+    <value>初始分支</value>
+  </data>
+  <data name="IssueActionNotStarted" xml:space="preserve">
+    <value>Git 操作未啟動</value>
+  </data>
+  <data name="IssueBrowseRepositories" xml:space="preserve">
+    <value>無法瀏覽存放庫</value>
+  </data>
+  <data name="IssueChooseLines" xml:space="preserve">
+    <value>請選擇行</value>
+  </data>
+  <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
+    <value>儲存庫已複製，但無法儲存憑證</value>
+  </data>
+  <data name="IssueCloneRepository" xml:space="preserve">
+    <value>無法複製存放庫</value>
+  </data>
+  <data name="IssueCommitSavedPushFailed" xml:space="preserve">
+    <value>提交已儲存；推送失敗</value>
+  </data>
+  <data name="IssueCompareRevisions" xml:space="preserve">
+    <value>無法比較修訂版</value>
+  </data>
+  <data name="IssueCreateRepository" xml:space="preserve">
+    <value>無法建立存放庫</value>
+  </data>
+  <data name="IssueDraftStorage" xml:space="preserve">
+    <value>無法使用草稿儲存區</value>
+  </data>
+  <data name="IssueExportStash" xml:space="preserve">
+    <value>無法匯出儲藏</value>
+  </data>
+  <data name="IssueFindCommit" xml:space="preserve">
+    <value>找不到提交</value>
+  </data>
+  <data name="IssueGitUnavailable" xml:space="preserve">
+    <value>無法使用 Git</value>
+  </data>
+  <data name="IssueInitializeRepository" xml:space="preserve">
+    <value>無法初始化存放庫</value>
+  </data>
+  <data name="IssueInspectStash" xml:space="preserve">
+    <value>無法檢視儲藏</value>
+  </data>
+  <data name="IssueOpenRepository" xml:space="preserve">
+    <value>無法開啟存放庫</value>
+  </data>
+  <data name="IssueOperationCanceled" xml:space="preserve">
+    <value>已取消 Git 作業</value>
+  </data>
+  <data name="IssueOperationCanceledDetail" xml:space="preserve">
+    <value>作業已取消。儲存庫已重新整理；請先檢查其狀態再重試。</value>
+  </data>
+  <data name="IssueOperationFailed" xml:space="preserve">
+    <value>Git 作業失敗</value>
+  </data>
+  <data name="IssuePatchIncomplete" xml:space="preserve">
+    <value>修補檔不完整</value>
+  </data>
+  <data name="IssuePlanRebase" xml:space="preserve">
+    <value>無法規劃變基</value>
+  </data>
+  <data name="IssuePrepareRebase" xml:space="preserve">
+    <value>無法準備變基</value>
+  </data>
+  <data name="IssueReadCommit" xml:space="preserve">
+    <value>無法讀取提交</value>
+  </data>
+  <data name="IssueReadConflict" xml:space="preserve">
+    <value>無法讀取衝突</value>
+  </data>
+  <data name="IssueReadDiff" xml:space="preserve">
+    <value>無法讀取差異</value>
+  </data>
+  <data name="IssueReadFile" xml:space="preserve">
+    <value>無法讀取檔案</value>
+  </data>
+  <data name="IssueReadGitFlowSettings" xml:space="preserve">
+    <value>無法讀取 Git Flow 設定</value>
+  </data>
+  <data name="IssueReadHistory" xml:space="preserve">
+    <value>無法讀取歷程記錄</value>
+  </data>
+  <data name="IssueReadIdentity" xml:space="preserve">
+    <value>無法讀取 Git 身分識別</value>
+  </data>
+  <data name="IssueReadOperationState" xml:space="preserve">
+    <value>無法讀取作業狀態</value>
+  </data>
+  <data name="IssueReadPatch" xml:space="preserve">
+    <value>無法讀取修補檔</value>
+  </data>
+  <data name="IssueReadRebaseHead" xml:space="preserve">
+    <value>無法讀取變基 HEAD</value>
+  </data>
+  <data name="IssueReadRebaseMessage" xml:space="preserve">
+    <value>無法讀取變基提交訊息</value>
+  </data>
+  <data name="IssueReadRebaseRange" xml:space="preserve">
+    <value>無法讀取變基範圍</value>
+  </data>
+  <data name="IssueReadReflog" xml:space="preserve">
+    <value>無法讀取 reflog</value>
+  </data>
+  <data name="IssueReadStagedChanges" xml:space="preserve">
+    <value>無法讀取已暫存的變更</value>
+  </data>
+  <data name="IssueReadStatistics" xml:space="preserve">
+    <value>無法讀取統計資料</value>
+  </data>
+  <data name="IssueReadTree" xml:space="preserve">
+    <value>無法讀取樹狀目錄</value>
+  </data>
+  <data name="IssueRecentRepositories" xml:space="preserve">
+    <value>無法取得最近使用的儲存庫</value>
+  </data>
+  <data name="IssueRepositoryCreationCanceled" xml:space="preserve">
+    <value>已取消建立儲存庫</value>
+  </data>
+  <data name="IssueSearchHistory" xml:space="preserve">
+    <value>無法搜尋歷程記錄</value>
+  </data>
+  <data name="IssueStagedDiffTooLarge" xml:space="preserve">
+    <value>已暫存的差異過大</value>
+  </data>
+  <data name="IssueStashNoNewFiles" xml:space="preserve">
+    <value>此儲藏沒有新檔案修訂版本</value>
+  </data>
+  <data name="IssueTrustRepository" xml:space="preserve">
+    <value>無法信任儲存庫</value>
+  </data>
+  <data name="LastLineField" xml:space="preserve">
+    <value>結束行</value>
+  </data>
+  <data name="LfsChangedFilesSegment" xml:space="preserve">
+    <value>已變更的檔案</value>
+  </data>
+  <data name="LfsChangedLFSFilesName" xml:space="preserve">
+    <value>已變更的 LFS 檔案</value>
+  </data>
+  <data name="LfsChangedLFSFilesTab" xml:space="preserve">
+    <value>已變更的 LFS 檔案</value>
+  </data>
+  <data name="LfsEnterPath" xml:space="preserve">
+    <value>輸入要鎖定的檔案路徑。</value>
+  </data>
+  <data name="LfsFilePathToLockName" xml:space="preserve">
+    <value>要鎖定的檔案路徑</value>
+  </data>
+  <data name="LfsFilePathToLockWatermark" xml:space="preserve">
+    <value>要鎖定的檔案路徑</value>
+  </data>
+  <data name="LfsForceUnlockConfirm" xml:space="preserve">
+    <value>強制解除鎖定</value>
+  </data>
+  <data name="LfsForceUnlockDetail" xml:space="preserve">
+    <value>擁有者：{owner}
+鎖定 ID：{id}
+遠端：{remote}</value>
+  </data>
+  <data name="LfsForceUnlockHeading" xml:space="preserve">
+    <value>確定要強制解除鎖定「{path}」嗎？</value>
+  </data>
+  <data name="LfsForceUnlockNotice" xml:space="preserve">
+    <value>即使鎖定屬於其他帳號，這仍會將其移除，且該使用者在此檔案上的工作將不再受到保護。</value>
+  </data>
+  <data name="LfsForceUnlockSelectedButton" xml:space="preserve">
+    <value>強制解除鎖定選取項目…</value>
+  </data>
+  <data name="LfsLFSRemoteName" xml:space="preserve">
+    <value>LFS 遠端</value>
+  </data>
+  <data name="LfsLFSStatusAndPendingUploadsName" xml:space="preserve">
+    <value>LFS 狀態與待上傳項目</value>
+  </data>
+  <data name="LfsLFSViewName" xml:space="preserve">
+    <value>LFS 檢視</value>
+  </data>
+  <data name="LfsLockChangeFailed" xml:space="preserve">
+    <value>無法變更鎖定。請重新整理後再試一次。</value>
+  </data>
+  <data name="LfsLockFileButton" xml:space="preserve">
+    <value>鎖定檔案</value>
+  </data>
+  <data name="LfsLockIdTooltip" xml:space="preserve">
+    <value>鎖定 ID {id}</value>
+  </data>
+  <data name="LfsLockOther" xml:space="preserve">
+    <value>其他帳號的鎖定</value>
+  </data>
+  <data name="LfsLockOwnerUnknown" xml:space="preserve">
+    <value>擁有者不明</value>
+  </data>
+  <data name="LfsLockYours" xml:space="preserve">
+    <value>您的鎖定</value>
+  </data>
+  <data name="LfsLocksName" xml:space="preserve">
+    <value>鎖定</value>
+  </data>
+  <data name="LfsLocksSegment" xml:space="preserve">
+    <value>鎖定</value>
+  </data>
+  <data name="LfsLocksTab" xml:space="preserve">
+    <value>鎖定</value>
+  </data>
+  <data name="LfsNoLocks" xml:space="preserve">
+    <value>此遠端沒有任何鎖定。</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryName" xml:space="preserve">
+    <value>待上傳項目與摘要</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryTab" xml:space="preserve">
+    <value>待上傳項目與摘要</value>
+  </data>
+  <data name="LfsSubtitle" xml:space="preserve">
+    <value>系統會向遠端驗證鎖定狀態。您只能解除鎖定由您帳號擁有的檔案。</value>
+  </data>
+  <data name="LfsSummarySegment" xml:space="preserve">
+    <value>摘要</value>
+  </data>
+  <data name="LfsTitle" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="LfsUnlockSelectedButton" xml:space="preserve">
+    <value>解除鎖定選取項目</value>
+  </data>
+  <data name="LfsVerifiedLFSLocksName" xml:space="preserve">
+    <value>已驗證的 LFS 鎖定</value>
+  </data>
+  <data name="LineHistoryFormDetail" xml:space="preserve">
+    <value>從選取的修訂版本追蹤 {path} 中的這些行。</value>
+  </data>
+  <data name="LineHistoryFormTitle" xml:space="preserve">
+    <value>行歷程記錄</value>
+  </data>
+  <data name="LineNumberTooSmall" xml:space="preserve">
+    <value>請輸入 1 或更大的行號。</value>
+  </data>
+  <data name="LineRangePathEmpty" xml:space="preserve">
+    <value>請輸入儲存庫中的檔案路徑。</value>
+  </data>
+  <data name="LineRangePathOutside" xml:space="preserve">
+    <value>請輸入檔案在儲存庫內的路徑，例如 src/app.cs。</value>
+  </data>
+  <data name="LineRangeReversed" xml:space="preserve">
+    <value>請輸入大於或等於起始行的結束行。</value>
+  </data>
+  <data name="LinesNotSelectedDetail" xml:space="preserve">
+    <value>請先選取變更的行或區塊標頭。</value>
+  </data>
+  <data name="LocalBranchField" xml:space="preserve">
+    <value>本機分支</value>
+  </data>
+  <data name="LocalConnectionName" xml:space="preserve">
+    <value>本機</value>
+  </data>
+  <data name="MainlineAction" xml:space="preserve">
+    <value>使用父提交</value>
+  </data>
+  <data name="MainlineField" xml:space="preserve">
+    <value>主線父提交</value>
+  </data>
+  <data name="MainlineFormDetail" xml:space="preserve">
+    <value>系統會相對於每個所選合併提交的此父提交來計算變更。父提交 1 會沿用接收合併的分支。所選提交將依序執行，並在發生衝突時停止。</value>
+  </data>
+  <data name="MainlineFormTitle" xml:space="preserve">
+    <value>選擇合併父提交</value>
+  </data>
+  <data name="MainlineRootCommitDetail" xml:space="preserve">
+    <value>根提交與合併提交無法共用主線選項。請分開套用根提交。</value>
+  </data>
+  <data name="MainlineRootCommitTitle" xml:space="preserve">
+    <value>選擇其他提交序列</value>
+  </data>
+  <data name="MergeAction" xml:space="preserve">
+    <value>合併</value>
+  </data>
+  <data name="MergeBranchField" xml:space="preserve">
+    <value>要合併的分支</value>
+  </data>
+  <data name="MergeFormDetail" xml:space="preserve">
+    <value>這會合併至目前分支並重寫工作樹。發生衝突的檔案會保持標記為衝突，直到您解決並提交為止。</value>
+  </data>
+  <data name="MergeFormTitle" xml:space="preserve">
+    <value>合併至「{branch}」</value>
+  </data>
+  <data name="MessageField" xml:space="preserve">
+    <value>訊息</value>
+  </data>
+  <data name="NetworkAction" xml:space="preserve">
+    <value>{action, select, Fetch {提取} Pull {拉取} other {推送}}</value>
+  </data>
+  <data name="NetworkFormDetail" xml:space="preserve">
+    <value>儲存庫：{path}。繼續前請檢查來源與目的地。</value>
+  </data>
+  <data name="NetworkIncludeTagsOption" xml:space="preserve">
+    <value>包含標籤</value>
+  </data>
+  <data name="NewBranchDescription" xml:space="preserve">
+    <value>系統會在 HEAD 建立並簽出該分支。Git 會驗證分支名稱。</value>
+  </data>
+  <data name="NewBranchNameField" xml:space="preserve">
+    <value>新分支名稱（選填）</value>
+  </data>
+  <data name="NewBranchTitle" xml:space="preserve">
+    <value>新增分支</value>
+  </data>
+  <data name="NoLinkedWorktreesDetail" xml:space="preserve">
+    <value>此儲存庫僅有主工作樹，Git 不會鎖定或移除它。請先新增工作樹。</value>
+  </data>
+  <data name="NoLinkedWorktreesTitle" xml:space="preserve">
+    <value>沒有連結的工作樹</value>
+  </data>
+  <data name="OpenContextFileMissing" xml:space="preserve">
+    <value>選取的檔案不在目前的工作樹中。</value>
+  </data>
+  <data name="OpenContextNoRepository" xml:space="preserve">
+    <value>請先開啟 Git 儲存庫，再開啟其檔案或終端機。</value>
+  </data>
+  <data name="OpenRepositoryPickerTitle" xml:space="preserve">
+    <value>開啟儲存庫</value>
+  </data>
+  <data name="OperationInProgress" xml:space="preserve">
+    <value>{kind, select, Normal {Normal 進行中 · {files}} Merge {Merge 進行中 · {files}} Rebase {Rebase 進行中 · {files}} CherryPick {CherryPick 進行中 · {files}} Revert {Revert 進行中 · {files}} other {Bisect 進行中 · {files}}}</value>
+  </data>
+  <data name="OutputGitOperationOutputName" xml:space="preserve">
+    <value>Git 作業輸出</value>
+  </data>
+  <data name="OutputSaveButton" xml:space="preserve">
+    <value>儲存…</value>
+  </data>
+  <data name="OutputSavePickerTitle" xml:space="preserve">
+    <value>儲存 Git 輸出</value>
+  </data>
+  <data name="PanelAbortButton" xml:space="preserve">
+    <value>中止…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesButton" xml:space="preserve">
+    <value>帳號與儲存庫…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesMenu" xml:space="preserve">
+    <value>帳號與儲存庫…</value>
+  </data>
+  <data name="PanelActivityLogMenu" xml:space="preserve">
+    <value>活動記錄…</value>
+  </data>
+  <data name="PanelAddIgnorePatternMenu" xml:space="preserve">
+    <value>新增忽略模式…</value>
+  </data>
+  <data name="PanelAddRemoteName" xml:space="preserve">
+    <value>新增遠端</value>
+  </data>
+  <data name="PanelAddRemoteTooltip" xml:space="preserve">
+    <value>新增遠端…</value>
+  </data>
+  <data name="PanelAddSubmoduleMenu" xml:space="preserve">
+    <value>新增子模組…</value>
+  </data>
+  <data name="PanelAddWorktreeMenu" xml:space="preserve">
+    <value>新增工作樹…</value>
+  </data>
+  <data name="PanelAllCommitsLabel" xml:space="preserve">
+    <value>所有提交</value>
+  </data>
+  <data name="PanelAllCommitsName" xml:space="preserve">
+    <value>所有提交</value>
+  </data>
+  <data name="PanelAllCommitsSegment" xml:space="preserve">
+    <value>所有提交</value>
+  </data>
+  <data name="PanelAmendOption" xml:space="preserve">
+    <value>修訂</value>
+  </data>
+  <data name="PanelApplyPatchMenu" xml:space="preserve">
+    <value>套用修補檔…</value>
+  </data>
+  <data name="PanelAuthorLabel" xml:space="preserve">
+    <value>作者</value>
+  </data>
+  <data name="PanelBadButton" xml:space="preserve">
+    <value>不良</value>
+  </data>
+  <data name="PanelBinaryFileDetail" xml:space="preserve">
+    <value>此檔案沒有文字預覽。</value>
+  </data>
+  <data name="PanelBinaryFileTitle" xml:space="preserve">
+    <value>二進位檔案</value>
+  </data>
+  <data name="PanelBranchLabel" xml:space="preserve">
+    <value>分支</value>
+  </data>
+  <data name="PanelBranchMenuTooltip" xml:space="preserve">
+    <value>分支、歷程記錄與工作樹命令</value>
+  </data>
+  <data name="PanelBranchName" xml:space="preserve">
+    <value>分支</value>
+  </data>
+  <data name="PanelBranchesLabel" xml:space="preserve">
+    <value>分支</value>
+  </data>
+  <data name="PanelBranchesName" xml:space="preserve">
+    <value>分支</value>
+  </data>
+  <data name="PanelCancelOperationButton" xml:space="preserve">
+    <value>取消作業</value>
+  </data>
+  <data name="PanelChangesSegment" xml:space="preserve">
+    <value>變更</value>
+  </data>
+  <data name="PanelChooseRepositoryFolderName" xml:space="preserve">
+    <value>選擇儲存庫資料夾</value>
+  </data>
+  <data name="PanelCloneButton" xml:space="preserve">
+    <value>複製…</value>
+  </data>
+  <data name="PanelCloseGitPanelCloseName" xml:space="preserve">
+    <value>關閉 Git 面板</value>
+  </data>
+  <data name="PanelCommitButton" xml:space="preserve">
+    <value>提交</value>
+  </data>
+  <data name="PanelCommitChangesName" xml:space="preserve">
+    <value>提交變更</value>
+  </data>
+  <data name="PanelCommitDescriptionName" xml:space="preserve">
+    <value>提交說明</value>
+  </data>
+  <data name="PanelCommitDetailViewName" xml:space="preserve">
+    <value>提交詳細資訊檢視</value>
+  </data>
+  <data name="PanelCommitFileTreeName" xml:space="preserve">
+    <value>提交檔案樹</value>
+  </data>
+  <data name="PanelCommitHistoryName" xml:space="preserve">
+    <value>提交歷程記錄</value>
+  </data>
+  <data name="PanelCommitSegment" xml:space="preserve">
+    <value>提交</value>
+  </data>
+  <data name="PanelCommitSignatureMenu" xml:space="preserve">
+    <value>提交簽章…</value>
+  </data>
+  <data name="PanelCommitSubjectName" xml:space="preserve">
+    <value>提交主旨</value>
+  </data>
+  <data name="PanelCommitSubjectWatermark" xml:space="preserve">
+    <value>提交主旨</value>
+  </data>
+  <data name="PanelCompareRevisionsMenu" xml:space="preserve">
+    <value>比較修訂版本…</value>
+  </data>
+  <data name="PanelCopySelectedPatchMenu" xml:space="preserve">
+    <value>複製選取的修補檔</value>
+  </data>
+  <data name="PanelCreateTagName" xml:space="preserve">
+    <value>建立標籤</value>
+  </data>
+  <data name="PanelCreateTagTooltip" xml:space="preserve">
+    <value>建立標籤…</value>
+  </data>
+  <data name="PanelCurrentBranchTooltip" xml:space="preserve">
+    <value>目前分支</value>
+  </data>
+  <data name="PanelDescriptionOptionalWatermark" xml:space="preserve">
+    <value>說明（選填）</value>
+  </data>
+  <data name="PanelDiffToolMenu" xml:space="preserve">
+    <value>差異比較工具…</value>
+  </data>
+  <data name="PanelDiffToolTooltip" xml:space="preserve">
+    <value>在已設定的差異比較工具中比較選取項目</value>
+  </data>
+  <data name="PanelDiscardPendingFinishMenu" xml:space="preserve">
+    <value>捨棄擱置中的完成作業…</value>
+  </data>
+  <data name="PanelDiscardPendingPlanButton" xml:space="preserve">
+    <value>捨棄擱置中的計劃…</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesName" xml:space="preserve">
+    <value>捨棄選取的變更</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesTooltip" xml:space="preserve">
+    <value>捨棄選取的變更</value>
+  </data>
+  <data name="PanelDownloadCheckoutObjectsMenu" xml:space="preserve">
+    <value>下載簽出物件</value>
+  </data>
+  <data name="PanelExpandFolderName" xml:space="preserve">
+    <value>展開資料夾</value>
+  </data>
+  <data name="PanelExportPatchMenu" xml:space="preserve">
+    <value>匯出修補檔…</value>
+  </data>
+  <data name="PanelFetchMenu" xml:space="preserve">
+    <value>提取…</value>
+  </data>
+  <data name="PanelFetchObjectsMenu" xml:space="preserve">
+    <value>提取物件</value>
+  </data>
+  <data name="PanelFileHistoryAndBlameMenu" xml:space="preserve">
+    <value>檔案歷程記錄與 Blame…</value>
+  </data>
+  <data name="PanelFileTreeSegment" xml:space="preserve">
+    <value>檔案樹</value>
+  </data>
+  <data name="PanelFilesMenu" xml:space="preserve">
+    <value>檔案</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsName" xml:space="preserve">
+    <value>篩選分支與標籤</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsWatermark" xml:space="preserve">
+    <value>篩選分支與標籤</value>
+  </data>
+  <data name="PanelFinishMenu" xml:space="preserve">
+    <value>完成…</value>
+  </data>
+  <data name="PanelFooterConnection" xml:space="preserve">
+    <value>連線 · {name}</value>
+  </data>
+  <data name="PanelFooterGitUser" xml:space="preserve">
+    <value>· 以 {user} 執行 git</value>
+  </data>
+  <data name="PanelGitFlowMenu" xml:space="preserve">
+    <value>Git Flow</value>
+  </data>
+  <data name="PanelGitLFSMenu" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="PanelGitPanelName" xml:space="preserve">
+    <value>Git 面板</value>
+  </data>
+  <data name="PanelGitSettingsMenu" xml:space="preserve">
+    <value>Git 設定…</value>
+  </data>
+  <data name="PanelGitSettingsTooltip" xml:space="preserve">
+    <value>所有 Git 面板共用的 Git 設定</value>
+  </data>
+  <data name="PanelGoodButton" xml:space="preserve">
+    <value>良好</value>
+  </data>
+  <data name="PanelInitializeButton" xml:space="preserve">
+    <value>初始化…</value>
+  </data>
+  <data name="PanelInitializeMenu" xml:space="preserve">
+    <value>初始化…</value>
+  </data>
+  <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
+    <value>初始化子模組…</value>
+  </data>
+  <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
+    <value>互動式變基…</value>
+  </data>
+  <data name="PanelInvestigateMenu" xml:space="preserve">
+    <value>調查</value>
+  </data>
+  <data name="PanelLineHistoryMenu" xml:space="preserve">
+    <value>行歷程記錄…</value>
+  </data>
+  <data name="PanelLoadMoreCommitsButton" xml:space="preserve">
+    <value>載入更多提交</value>
+  </data>
+  <data name="PanelLocalChangesLabel" xml:space="preserve">
+    <value>本機變更</value>
+  </data>
+  <data name="PanelLocalChangesName" xml:space="preserve">
+    <value>本機變更</value>
+  </data>
+  <data name="PanelLocalChangesSegment" xml:space="preserve">
+    <value>本機變更</value>
+  </data>
+  <data name="PanelLockFileMenu" xml:space="preserve">
+    <value>鎖定檔案…</value>
+  </data>
+  <data name="PanelLockWorktreeMenu" xml:space="preserve">
+    <value>鎖定工作樹…</value>
+  </data>
+  <data name="PanelMeasureStatusReadTimeMenu" xml:space="preserve">
+    <value>測量狀態讀取時間…</value>
+  </data>
+  <data name="PanelMergeToolMenu" xml:space="preserve">
+    <value>合併工具…</value>
+  </data>
+  <data name="PanelMergeToolTooltip" xml:space="preserve">
+    <value>在已設定的合併工具中解決選取的衝突</value>
+  </data>
+  <data name="PanelNewBranchAtRevisionMenu" xml:space="preserve">
+    <value>在修訂版本建立新分支…</value>
+  </data>
+  <data name="PanelNextConflictName" xml:space="preserve">
+    <value>下一個衝突</value>
+  </data>
+  <data name="PanelNextConflictTooltip" xml:space="preserve">
+    <value>下一個衝突</value>
+  </data>
+  <data name="PanelNoFileSelectedBody" xml:space="preserve">
+    <value>選擇一個檔案以檢視它在此提交時的內容。</value>
+  </data>
+  <data name="PanelNoFileSelectedHeading" xml:space="preserve">
+    <value>未選取檔案</value>
+  </data>
+  <data name="PanelOpenARecentlyUsedRepositoryTooltip" xml:space="preserve">
+    <value>開啟最近使用的儲存庫</value>
+  </data>
+  <data name="PanelOpenARepositoryLabel" xml:space="preserve">
+    <value>開啟儲存庫</value>
+  </data>
+  <data name="PanelOpenCurrentBranchOnHostMenu" xml:space="preserve">
+    <value>在託管平台上開啟目前分支</value>
+  </data>
+  <data name="PanelOpenInMenu" xml:space="preserve">
+    <value>開啟於</value>
+  </data>
+  <data name="PanelOpenNotificationsMenu" xml:space="preserve">
+    <value>開啟通知</value>
+  </data>
+  <data name="PanelOpenPullRequestMenu" xml:space="preserve">
+    <value>開啟 Pull Request…</value>
+  </data>
+  <data name="PanelOpenRecentLabel" xml:space="preserve">
+    <value>開啟最近項目</value>
+  </data>
+  <data name="PanelOpenRecentName" xml:space="preserve">
+    <value>開啟最近項目</value>
+  </data>
+  <data name="PanelOpenRepositoryButton" xml:space="preserve">
+    <value>開啟儲存庫</value>
+  </data>
+  <data name="PanelOpenRepositoryDescription" xml:space="preserve">
+    <value>選擇此連線上的儲存庫資料夾。Asura 會使用該處安裝的 Git。</value>
+  </data>
+  <data name="PanelOpenRepositoryOnHostMenu" xml:space="preserve">
+    <value>在託管平台上開啟儲存庫</value>
+  </data>
+  <data name="PanelOpenSelectedCommitOnHostMenu" xml:space="preserve">
+    <value>在託管平台上開啟選取的提交</value>
+  </data>
+  <data name="PanelParentsLabel" xml:space="preserve">
+    <value>父提交</value>
+  </data>
+  <data name="PanelPatchesMenu" xml:space="preserve">
+    <value>修補檔</value>
+  </data>
+  <data name="PanelPreviewMergeConflictsMenu" xml:space="preserve">
+    <value>預覽合併衝突…</value>
+  </data>
+  <data name="PanelPreviousConflictName" xml:space="preserve">
+    <value>上一個衝突</value>
+  </data>
+  <data name="PanelPreviousConflictTooltip" xml:space="preserve">
+    <value>上一個衝突</value>
+  </data>
+  <data name="PanelPruneStaleRemoteBranchesMenu" xml:space="preserve">
+    <value>清除過時的遠端分支…</value>
+  </data>
+  <data name="PanelPublishMenu" xml:space="preserve">
+    <value>發佈…</value>
+  </data>
+  <data name="PanelPullMenu" xml:space="preserve">
+    <value>拉取…</value>
+  </data>
+  <data name="PanelPullName" xml:space="preserve">
+    <value>拉取</value>
+  </data>
+  <data name="PanelPullThenPushName" xml:space="preserve">
+    <value>先拉取，再推送</value>
+  </data>
+  <data name="PanelPullThenPushTooltip" xml:space="preserve">
+    <value>先拉取，再推送</value>
+  </data>
+  <data name="PanelPullTooltip" xml:space="preserve">
+    <value>拉取</value>
+  </data>
+  <data name="PanelPushMenu" xml:space="preserve">
+    <value>推送…</value>
+  </data>
+  <data name="PanelPushName" xml:space="preserve">
+    <value>推送</value>
+  </data>
+  <data name="PanelPushTooltip" xml:space="preserve">
+    <value>推送</value>
+  </data>
+  <data name="PanelReadingFileHeading" xml:space="preserve">
+    <value>正在讀取檔案…</value>
+  </data>
+  <data name="PanelRecoverFromReflogMenu" xml:space="preserve">
+    <value>從 Reflog 復原…</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateName" xml:space="preserve">
+    <value>重新整理儲存庫狀態</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateTooltip" xml:space="preserve">
+    <value>重新整理儲存庫狀態</value>
+  </data>
+  <data name="PanelRefsLabel" xml:space="preserve">
+    <value>參照</value>
+  </data>
+  <data name="PanelRemoteLabel" xml:space="preserve">
+    <value>遠端</value>
+  </data>
+  <data name="PanelRemoteMenuTooltip" xml:space="preserve">
+    <value>遠端與託管命令</value>
+  </data>
+  <data name="PanelRemoteName" xml:space="preserve">
+    <value>遠端</value>
+  </data>
+  <data name="PanelRemotesLabel" xml:space="preserve">
+    <value>遠端</value>
+  </data>
+  <data name="PanelRemotesName" xml:space="preserve">
+    <value>遠端</value>
+  </data>
+  <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
+    <value>移除子模組…</value>
+  </data>
+  <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
+    <value>移除上游…</value>
+  </data>
+  <data name="PanelRemoveWorktreeMenu" xml:space="preserve">
+    <value>移除工作樹…</value>
+  </data>
+  <data name="PanelRepositoryIdentityAndSigningMenu" xml:space="preserve">
+    <value>儲存庫身分與簽章…</value>
+  </data>
+  <data name="PanelRepositoryMenu" xml:space="preserve">
+    <value>儲存庫</value>
+  </data>
+  <data name="PanelRepositoryPathLabel" xml:space="preserve">
+    <value>儲存庫路徑</value>
+  </data>
+  <data name="PanelRepositoryPathName" xml:space="preserve">
+    <value>儲存庫路徑</value>
+  </data>
+  <data name="PanelRepositoryPathPlaceholder" xml:space="preserve">
+    <value>/路徑/至/儲存庫</value>
+  </data>
+  <data name="PanelRepositorySectionName" xml:space="preserve">
+    <value>儲存庫區段</value>
+  </data>
+  <data name="PanelRepositorySectionsName" xml:space="preserve">
+    <value>儲存庫區段</value>
+  </data>
+  <data name="PanelRepositoryStatisticsMenu" xml:space="preserve">
+    <value>儲存庫統計資料…</value>
+  </data>
+  <data name="PanelResetBisectButton" xml:space="preserve">
+    <value>重設 Bisect</value>
+  </data>
+  <data name="PanelResizeCommitDetailsName" xml:space="preserve">
+    <value>調整提交詳細資訊大小</value>
+  </data>
+  <data name="PanelResizeCommitDiffName" xml:space="preserve">
+    <value>調整提交差異大小</value>
+  </data>
+  <data name="PanelResizeDiffName" xml:space="preserve">
+    <value>調整差異大小</value>
+  </data>
+  <data name="PanelResizeRepositorySidebarName" xml:space="preserve">
+    <value>調整儲存庫側邊欄大小</value>
+  </data>
+  <data name="PanelResolveConflictButton" xml:space="preserve">
+    <value>解決衝突…</value>
+  </data>
+  <data name="PanelRestoreFileFromRevisionMenu" xml:space="preserve">
+    <value>從修訂版本還原檔案…</value>
+  </data>
+  <data name="PanelResumePendingFinishMenu" xml:space="preserve">
+    <value>繼續擱置中的完成作業…</value>
+  </data>
+  <data name="PanelReviewAndResumeFinishButton" xml:space="preserve">
+    <value>檢閱並繼續完成作業…</value>
+  </data>
+  <data name="PanelReviewSelectionWithAgentMenu" xml:space="preserve">
+    <value>使用 Agent 檢閱選取項目</value>
+  </data>
+  <data name="PanelRunCustomCommandMenu" xml:space="preserve">
+    <value>執行自訂命令…</value>
+  </data>
+  <data name="PanelSHALabel" xml:space="preserve">
+    <value>SHA</value>
+  </data>
+  <data name="PanelSaveSelectedPatchMenu" xml:space="preserve">
+    <value>儲存選取的修補檔…</value>
+  </data>
+  <data name="PanelSelectedFileMenu" xml:space="preserve">
+    <value>選取的檔案</value>
+  </data>
+  <data name="PanelSetUpForRepositoryMenu" xml:space="preserve">
+    <value>為儲存庫設定</value>
+  </data>
+  <data name="PanelSetUpstreamMenu" xml:space="preserve">
+    <value>設定上游…</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersChangesTooltip" xml:space="preserve">
+    <value>顯示或隱藏此資料夾的變更</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersFilesTooltip" xml:space="preserve">
+    <value>顯示或隱藏此資料夾的檔案</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersRefsTooltip" xml:space="preserve">
+    <value>顯示或隱藏此資料夾的參照</value>
+  </data>
+  <data name="PanelSkipButton" xml:space="preserve">
+    <value>略過</value>
+  </data>
+  <data name="PanelSkipCandidateButton" xml:space="preserve">
+    <value>略過候選提交</value>
+  </data>
+  <data name="PanelStageAllButton" xml:space="preserve">
+    <value>全部暫存</value>
+  </data>
+  <data name="PanelStageAllName" xml:space="preserve">
+    <value>全部暫存</value>
+  </data>
+  <data name="PanelStageButton" xml:space="preserve">
+    <value>暫存</value>
+  </data>
+  <data name="PanelStageEveryUnstagedChangeTooltip" xml:space="preserve">
+    <value>暫存所有未暫存的變更</value>
+  </data>
+  <data name="PanelStageSelectedChangesName" xml:space="preserve">
+    <value>暫存選取的變更</value>
+  </data>
+  <data name="PanelStageSelectedChangesTooltip" xml:space="preserve">
+    <value>暫存選取的變更</value>
+  </data>
+  <data name="PanelStagedChangesName" xml:space="preserve">
+    <value>已暫存的變更</value>
+  </data>
+  <data name="PanelStagedChangesTreeName" xml:space="preserve">
+    <value>已暫存變更樹</value>
+  </data>
+  <data name="PanelStagedLabel" xml:space="preserve">
+    <value>已暫存</value>
+  </data>
+  <data name="PanelStartBisectMenu" xml:space="preserve">
+    <value>開始 Bisect…</value>
+  </data>
+  <data name="PanelStartMenu" xml:space="preserve">
+    <value>開始…</value>
+  </data>
+  <data name="PanelStashSelectedFilesMenu" xml:space="preserve">
+    <value>儲藏選取的檔案…</value>
+  </data>
+  <data name="PanelStashWorkingChangesName" xml:space="preserve">
+    <value>儲藏工作變更</value>
+  </data>
+  <data name="PanelStashWorkingChangesTooltip" xml:space="preserve">
+    <value>儲藏工作變更</value>
+  </data>
+  <data name="PanelStashesLabel" xml:space="preserve">
+    <value>儲藏</value>
+  </data>
+  <data name="PanelStashesName" xml:space="preserve">
+    <value>儲藏</value>
+  </data>
+  <data name="PanelStatusAndLocksMenu" xml:space="preserve">
+    <value>狀態與鎖定…</value>
+  </data>
+  <data name="PanelStatusNoRepository" xml:space="preserve">
+    <value>開啟儲存庫</value>
+  </data>
+  <data name="PanelSubmodulesLabel" xml:space="preserve">
+    <value>子模組</value>
+  </data>
+  <data name="PanelSubmodulesMenu" xml:space="preserve">
+    <value>子模組</value>
+  </data>
+  <data name="PanelSubmodulesName" xml:space="preserve">
+    <value>子模組</value>
+  </data>
+  <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
+    <value>同步子模組…</value>
+  </data>
+  <data name="PanelTagsLabel" xml:space="preserve">
+    <value>標籤</value>
+  </data>
+  <data name="PanelTagsName" xml:space="preserve">
+    <value>標籤</value>
+  </data>
+  <data name="PanelTerminalMenu" xml:space="preserve">
+    <value>終端機</value>
+  </data>
+  <data name="PanelToolsLabel" xml:space="preserve">
+    <value>工具</value>
+  </data>
+  <data name="PanelToolsMenuTooltip" xml:space="preserve">
+    <value>檢查、修補檔與儲存庫工具</value>
+  </data>
+  <data name="PanelToolsName" xml:space="preserve">
+    <value>工具</value>
+  </data>
+  <data name="PanelTrackPatternMenu" xml:space="preserve">
+    <value>追蹤模式…</value>
+  </data>
+  <data name="PanelTrackingMenu" xml:space="preserve">
+    <value>追蹤</value>
+  </data>
+  <data name="PanelTrustRepositoryButton" xml:space="preserve">
+    <value>信任儲存庫…</value>
+  </data>
+  <data name="PanelUnlockFileMenu" xml:space="preserve">
+    <value>解除鎖定檔案…</value>
+  </data>
+  <data name="PanelUnlockWorktreeMenu" xml:space="preserve">
+    <value>解除鎖定工作樹…</value>
+  </data>
+  <data name="PanelUnstageAllButton" xml:space="preserve">
+    <value>全部取消暫存</value>
+  </data>
+  <data name="PanelUnstageAllName" xml:space="preserve">
+    <value>全部取消暫存</value>
+  </data>
+  <data name="PanelUnstageButton" xml:space="preserve">
+    <value>取消暫存</value>
+  </data>
+  <data name="PanelUnstageEveryStagedChangeTooltip" xml:space="preserve">
+    <value>取消暫存所有已暫存的變更</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesName" xml:space="preserve">
+    <value>取消暫存選取的變更</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesTooltip" xml:space="preserve">
+    <value>取消暫存選取的變更</value>
+  </data>
+  <data name="PanelUnstagedChangesName" xml:space="preserve">
+    <value>未暫存的變更</value>
+  </data>
+  <data name="PanelUnstagedChangesTreeName" xml:space="preserve">
+    <value>未暫存變更樹</value>
+  </data>
+  <data name="PanelUnstagedLabel" xml:space="preserve">
+    <value>未暫存</value>
+  </data>
+  <data name="PanelUntrackPatternMenu" xml:space="preserve">
+    <value>取消追蹤模式…</value>
+  </data>
+  <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
+    <value>更新子模組…</value>
+  </data>
+  <data name="PanelWorktreesLabel" xml:space="preserve">
+    <value>工作樹</value>
+  </data>
+  <data name="PanelWorktreesMenu" xml:space="preserve">
+    <value>工作樹</value>
+  </data>
+  <data name="PanelWorktreesName" xml:space="preserve">
+    <value>工作樹</value>
+  </data>
+  <data name="PatchContentField" xml:space="preserve">
+    <value>修補檔內容</value>
+  </data>
+  <data name="PatchTooLargeDetail" xml:space="preserve">
+    <value>此修補檔超過預覽上限。請改為匯出提交範圍。</value>
+  </data>
+  <data name="PathPatternField" xml:space="preserve">
+    <value>路徑模式</value>
+  </data>
+  <data name="PickerBrowsingConnection" xml:space="preserve">
+    <value>正在瀏覽「{name}」。</value>
+  </data>
+  <data name="PickerBrowsingThisComputer" xml:space="preserve">
+    <value>正在瀏覽這部電腦。</value>
+  </data>
+  <data name="PickerBrowsingThisMac" xml:space="preserve">
+    <value>正在瀏覽這部 Mac。</value>
+  </data>
+  <data name="PickerFolderRow" xml:space="preserve">
+    <value>資料夾 {name}</value>
+  </data>
+  <data name="PickerNewFolderNote" xml:space="preserve">
+    <value>系統會在您選擇的資料夾內建立名為「{name}」的新資料夾。</value>
+  </data>
+  <data name="PickerRepositoriesMarked" xml:space="preserve">
+    <value>包含儲存庫的資料夾已標記。</value>
+  </data>
+  <data name="PickerRepositoryRow" xml:space="preserve">
+    <value>儲存庫 {name}</value>
+  </data>
+  <data name="PullAutostashOption" xml:space="preserve">
+    <value>先儲藏本機編輯，之後再還原</value>
+  </data>
+  <data name="PullRequestAction" xml:space="preserve">
+    <value>開啟 Pull Request</value>
+  </data>
+  <data name="PullRequestFormDetail" xml:space="preserve">
+    <value>系統會以這些分支開啟託管網站。請在該處檢閱並送出 Pull Request。</value>
+  </data>
+  <data name="PullRequestFormTitle" xml:space="preserve">
+    <value>開啟 Pull Request</value>
+  </data>
+  <data name="PullRequestSourceField" xml:space="preserve">
+    <value>來源分支</value>
+  </data>
+  <data name="PullRequestTargetField" xml:space="preserve">
+    <value>目標分支</value>
+  </data>
+  <data name="PullSourceField" xml:space="preserve">
+    <value>遠端分支（選填）</value>
+  </data>
+  <data name="PullStrategyFastForward" xml:space="preserve">
+    <value>僅限快轉</value>
+  </data>
+  <data name="PullStrategyField" xml:space="preserve">
+    <value>拉取策略</value>
+  </data>
+  <data name="PullStrategyMerge" xml:space="preserve">
+    <value>合併</value>
+  </data>
+  <data name="PullStrategyRebase" xml:space="preserve">
+    <value>變基</value>
+  </data>
+  <data name="PushDestinationField" xml:space="preserve">
+    <value>目的分支（選填）</value>
+  </data>
+  <data name="PushForceOption" xml:space="preserve">
+    <value>使用 lease 強制推送</value>
+  </data>
+  <data name="PushSourceField" xml:space="preserve">
+    <value>來源分支或修訂版本（選填）</value>
+  </data>
+  <data name="RebaseAction" xml:space="preserve">
+    <value>變基</value>
+  </data>
+  <data name="RebaseDialogAutostashOption" xml:space="preserve">
+    <value>儲藏本機編輯並在之後還原</value>
+  </data>
+  <data name="RebaseDialogBaseLabel" xml:space="preserve">
+    <value>變基到 {revision}</value>
+  </data>
+  <data name="RebaseDialogCommitMessageName" xml:space="preserve">
+    <value>提交訊息</value>
+  </data>
+  <data name="RebaseDialogDragHandleTooltip" xml:space="preserve">
+    <value>拖曳以重新排序此提交，或使用方向鍵按鈕。</value>
+  </data>
+  <data name="RebaseDialogDragHint" xml:space="preserve">
+    <value>將「{subject}」移至「{target}」。放開以更新計劃。</value>
+  </data>
+  <data name="RebaseDialogInteractiveRebaseTitle" xml:space="preserve">
+    <value>互動式變基</value>
+  </data>
+  <data name="RebaseDialogInvalidPlan" xml:space="preserve">
+    <value>Squash 與 Fixup 需要前一個提交。Reword 需要訊息。</value>
+  </data>
+  <data name="RebaseDialogMoveEarlierTooltip" xml:space="preserve">
+    <value>往前移</value>
+  </data>
+  <data name="RebaseDialogMoveLaterTooltip" xml:space="preserve">
+    <value>往後移</value>
+  </data>
+  <data name="RebaseDialogRebaseActionName" xml:space="preserve">
+    <value>變基動作</value>
+  </data>
+  <data name="RebaseDialogRebaseButton" xml:space="preserve">
+    <value>變基</value>
+  </data>
+  <data name="RebaseDialogRebaseStepsName" xml:space="preserve">
+    <value>變基步驟</value>
+  </data>
+  <data name="RebaseDialogSubtitle" xml:space="preserve">
+    <value>提交會由上往下執行。這會重寫歷程記錄；已發佈的提交可能需要使用 force-with-lease 推送。</value>
+  </data>
+  <data name="RebaseDialogUpdateAffectedBranchesOption" xml:space="preserve">
+    <value>更新受影響的分支</value>
+  </data>
+  <data name="RebaseFormDetail" xml:space="preserve">
+    <value>「{branch}」獨有的提交會在所選分支之上重播，並重寫其識別。若變基遇到衝突將會中止，分支將維持原狀。</value>
+  </data>
+  <data name="RebaseFormTitle" xml:space="preserve">
+    <value>變基「{branch}」</value>
+  </data>
+  <data name="RebaseMoveEarlierName" xml:space="preserve">
+    <value>將「{subject}」往前移</value>
+  </data>
+  <data name="RebaseMoveLaterName" xml:space="preserve">
+    <value>將「{subject}」往後移</value>
+  </data>
+  <data name="RebaseOntoField" xml:space="preserve">
+    <value>目標分支</value>
+  </data>
+  <data name="RebaseRangeAction" xml:space="preserve">
+    <value>編輯變基計劃…</value>
+  </data>
+  <data name="RebaseRangeDetail" xml:space="preserve">
+    <value>此基底之後直到 HEAD 的提交，會在變基計劃編輯器中開啟。</value>
+  </data>
+  <data name="RebaseRangeTitle" xml:space="preserve">
+    <value>選擇變基範圍</value>
+  </data>
+  <data name="RebaseRangeUnsupported" xml:space="preserve">
+    <value>最多選擇 1,000 個提交，且其中不能包含合併提交。若要變基合併提交，請在終端機中執行變基。</value>
+  </data>
+  <data name="RecoveryBranchField" xml:space="preserve">
+    <value>復原分支名稱</value>
+  </data>
+  <data name="RefCurrentBranch" xml:space="preserve">
+    <value>目前分支</value>
+  </data>
+  <data name="ReflogCreateBranchAction" xml:space="preserve">
+    <value>建立分支</value>
+  </data>
+  <data name="ReflogEntryField" xml:space="preserve">
+    <value>Reflog 項目</value>
+  </data>
+  <data name="ReflogFormDetail" xml:space="preserve">
+    <value>選擇一個項目以保留為新分支。</value>
+  </data>
+  <data name="ReflogFormTitle" xml:space="preserve">
+    <value>從 Reflog 復原</value>
+  </data>
+  <data name="RefusalCommit" xml:space="preserve">
+    <value>Asura 找不到該提交。請檢查其 ID 後再試一次。</value>
+  </data>
+  <data name="RefusalComparison" xml:space="preserve">
+    <value>Asura 無法比較這些修訂版本。請重新選擇後再試一次。</value>
+  </data>
+  <data name="RefusalFileHistory" xml:space="preserve">
+    <value>Asura 無法讀取此檔案在該修訂版本的歷程記錄。請選擇其他修訂版本後再試一次。</value>
+  </data>
+  <data name="RefusalHistoryFilter" xml:space="preserve">
+    <value>Asura 無法使用該篩選條件搜尋歷程記錄。請檢查分支、作者、路徑與文字後再試一次。</value>
+  </data>
+  <data name="RefusalHostedRepositories" xml:space="preserve">
+    <value>Asura 無法列出此帳號的儲存庫。請檢查 HTTPS API 位址與帳號後再試一次。</value>
+  </data>
+  <data name="RefusalOpenRepository" xml:space="preserve">
+    <value>Asura 無法開啟該路徑的儲存庫。請選擇儲存庫的資料夾後再試一次。</value>
+  </data>
+  <data name="RefusalOperation" xml:space="preserve">
+    <value>Asura 未啟動該 Git 動作，因為其中部分項目已不再符合儲存庫狀態。請重新整理並檢查您選擇的分支、提交或檔案，然後再試一次。</value>
+  </data>
+  <data name="RefusalRebaseRange" xml:space="preserve">
+    <value>Asura 無法為這些提交規劃變基。請重新選擇提交後再試一次。</value>
+  </data>
+  <data name="RefusalRecentRepositories" xml:space="preserve">
+    <value>Asura 無法讀取最近使用的儲存庫清單。請改為選擇資料夾來開啟儲存庫。</value>
+  </data>
+  <data name="RefusalRepositoryDestination" xml:space="preserve">
+    <value>Asura 無法在該處建立儲存庫。請選擇一個可寫入的空資料夾以及有效的分支名稱，然後再試一次。</value>
+  </data>
+  <data name="RefusalSpecialist" xml:space="preserve">
+    <value>Asura 無法為目前選取項目載入此檢視。請重新整理後再選擇一次。</value>
+  </data>
+  <data name="RemoteEditorNameEmpty" xml:space="preserve">
+    <value>請輸入遠端名稱。</value>
+  </data>
+  <data name="RemoteEditorNameName" xml:space="preserve">
+    <value>遠端名稱</value>
+  </data>
+  <data name="RemoteEditorRemoteURLName" xml:space="preserve">
+    <value>遠端 URL</value>
+  </data>
+  <data name="RemoteEditorSubtitle" xml:space="preserve">
+    <value>遠端的 Git 會在下次使用時檢查該 URL 是否可連線。</value>
+  </data>
+  <data name="RemoteEditorURLLabel" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="RemoteEditorUrlEmpty" xml:space="preserve">
+    <value>請輸入遠端的 URL。</value>
+  </data>
+  <data name="RemoteField" xml:space="preserve">
+    <value>遠端</value>
+  </data>
+  <data name="RenameBranchAction" xml:space="preserve">
+    <value>重新命名</value>
+  </data>
+  <data name="RenameBranchDescription" xml:space="preserve">
+    <value>只會變更分支本身的名稱；其上游仍會指向原本的位置。</value>
+  </data>
+  <data name="RenameBranchTitle" xml:space="preserve">
+    <value>重新命名分支</value>
+  </data>
+  <data name="RepositoryBrowserEmptyBody" xml:space="preserve">
+    <value>將此資料夾作為儲存庫開啟，或回到上一層。</value>
+  </data>
+  <data name="RepositoryBrowserFolderPathName" xml:space="preserve">
+    <value>資料夾路徑</value>
+  </data>
+  <data name="RepositoryBrowserFoldersName" xml:space="preserve">
+    <value>資料夾</value>
+  </data>
+  <data name="RepositoryBrowserGoToParentFolderName" xml:space="preserve">
+    <value>前往上層資料夾</value>
+  </data>
+  <data name="RepositoryBrowserNoFoldersHereHeading" xml:space="preserve">
+    <value>這裡沒有資料夾</value>
+  </data>
+  <data name="RepositoryBrowserParentFolderTooltip" xml:space="preserve">
+    <value>上層資料夾</value>
+  </data>
+  <data name="RepositoryBrowserReadingFolderHeading" xml:space="preserve">
+    <value>正在讀取資料夾…</value>
+  </data>
+  <data name="RepositoryBrowserRepositoryChip" xml:space="preserve">
+    <value>儲存庫</value>
+  </data>
+  <data name="RepositoryCount" xml:space="preserve">
+    <value>{count, plural, =0 {沒有儲存庫} other {# 個儲存庫}}</value>
+  </data>
+  <data name="RepositoryCreationCanceledDetail" xml:space="preserve">
+    <value>已取消建立儲存庫。重試前請檢查目的位置。</value>
+  </data>
+  <data name="RepositoryFilesTitle" xml:space="preserve">
+    <value>儲存庫檔案</value>
+  </data>
+  <data name="RepositoryPickerOpenGitRepositoryTitle" xml:space="preserve">
+    <value>開啟 Git 儲存庫</value>
+  </data>
+  <data name="RepositoryStatusAccessibleName" xml:space="preserve">
+    <value>儲存庫狀態：{status}</value>
+  </data>
+  <data name="RepositoryStatusConflicts" xml:space="preserve">
+    <value>未解決的衝突</value>
+  </data>
+  <data name="RepositoryStatusNone" xml:space="preserve">
+    <value>未開啟儲存庫</value>
+  </data>
+  <data name="RepositoryStatusOpening" xml:space="preserve">
+    <value>正在開啟儲存庫</value>
+  </data>
+  <data name="RepositoryStatusReady" xml:space="preserve">
+    <value>儲存庫已就緒</value>
+  </data>
+  <data name="RepositoryStatusRunning" xml:space="preserve">
+    <value>正在執行 Git 作業</value>
+  </data>
+  <data name="RepositoryStatusUnavailable" xml:space="preserve">
+    <value>儲存庫無法使用</value>
+  </data>
+  <data name="RepositoryTerminalTitle" xml:space="preserve">
+    <value>儲存庫終端機</value>
+  </data>
+  <data name="RepositoryUrlField" xml:space="preserve">
+    <value>儲存庫 URL</value>
+  </data>
+  <data name="ResetNotice" xml:space="preserve">
+    <value>{mode, select, Soft {Soft 重設會移動 {branch}。Hard 重設也會捨棄已追蹤檔案的編輯。已發佈的歷程記錄可能需要使用 force-with-lease 推送。} Mixed {Mixed 重設會移動 {branch}。Hard 重設也會捨棄已追蹤檔案的編輯。已發佈的歷程記錄可能需要使用 force-with-lease 推送。} other {Hard 重設會移動 {branch} 並捨棄已追蹤檔案的編輯。已發佈的歷程記錄可能需要使用 force-with-lease 推送。}}</value>
+  </data>
+  <data name="RestoreFileAction" xml:space="preserve">
+    <value>還原檔案</value>
+  </data>
+  <data name="RestoreFileFormDetail" xml:space="preserve">
+    <value>這會以記錄的版本取代您工作樹中的檔案。索引不會變更。</value>
+  </data>
+  <data name="RestoreFileFormTitle" xml:space="preserve">
+    <value>從修訂版本還原檔案</value>
+  </data>
+  <data name="RevisionCount" xml:space="preserve">
+    <value>{count, plural, =0 {沒有修訂版本} other {# 個修訂版本}}</value>
+  </data>
+  <data name="RevisionField" xml:space="preserve">
+    <value>修訂版本</value>
+  </data>
+  <data name="RevisionRangeField" xml:space="preserve">
+    <value>修訂版本範圍</value>
+  </data>
+  <data name="RevisionsMoreAvailable" xml:space="preserve">
+    <value>{revisions} · 還有更多</value>
+  </data>
+  <data name="SavePatchFailed" xml:space="preserve">
+    <value>無法儲存修補檔</value>
+  </data>
+  <data name="SavePatchPickerTitle" xml:space="preserve">
+    <value>儲存修補檔</value>
+  </data>
+  <data name="SaveRevisionFailed" xml:space="preserve">
+    <value>無法儲存修訂版本</value>
+  </data>
+  <data name="SaveRevisionPickerTitle" xml:space="preserve">
+    <value>儲存修訂版本</value>
+  </data>
+  <data name="SaveStashAction" xml:space="preserve">
+    <value>儲存儲藏</value>
+  </data>
+  <data name="SaveStashDetail" xml:space="preserve">
+    <value>{count, plural, =0 {儲藏所有工作變更。} other {儲藏 # 個選取的檔案。}}</value>
+  </data>
+  <data name="SaveStashTitle" xml:space="preserve">
+    <value>儲存儲藏</value>
+  </data>
+  <data name="SettingsBackgroundFetchDescription" xml:space="preserve">
+    <value>開啟儲存庫時，每五分鐘從每個遠端提取一次。</value>
+  </data>
+  <data name="SettingsCharactersLabel" xml:space="preserve">
+    <value>字元</value>
+  </data>
+  <data name="SettingsChooseSpellingDictionaryFileName" xml:space="preserve">
+    <value>選擇拼字檢查字典檔案</value>
+  </data>
+  <data name="SettingsCommitMessagesHeading" xml:space="preserve">
+    <value>提交訊息</value>
+  </data>
+  <data name="SettingsDeleteCommandTooltip" xml:space="preserve">
+    <value>刪除命令</value>
+  </data>
+  <data name="SettingsDeleteSelectedCommandName" xml:space="preserve">
+    <value>刪除選取的命令</value>
+  </data>
+  <data name="SettingsDiffsDescription" xml:space="preserve">
+    <value>Git 面板顯示變更的方式。面板的「檢視」選單會更新相同的設定。</value>
+  </data>
+  <data name="SettingsDiffsHeading" xml:space="preserve">
+    <value>差異</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundLabel" xml:space="preserve">
+    <value>在背景提取</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundName" xml:space="preserve">
+    <value>在背景提取</value>
+  </data>
+  <data name="SettingsGitCommandDescription" xml:space="preserve">
+    <value>此處的選擇適用於所有 Git 面板。儲存庫的身分與簽章則在該面板的「工具 ▸ 儲存庫」中設定。</value>
+  </data>
+  <data name="SettingsGitCommandHeading" xml:space="preserve">
+    <value>Git 命令</value>
+  </data>
+  <data name="SettingsGitExecutableDescription" xml:space="preserve">
+    <value>每個 Git 面板在各自連線上執行的程式：例如 git 等命令名稱，或完整路徑。</value>
+  </data>
+  <data name="SettingsGitExecutableLabel" xml:space="preserve">
+    <value>Git 執行檔</value>
+  </data>
+  <data name="SettingsGitExecutableName" xml:space="preserve">
+    <value>Git 執行檔</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsInDiffsName" xml:space="preserve">
+    <value>在差異中反白顯示變更的字詞</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsLabel" xml:space="preserve">
+    <value>反白顯示變更的字詞</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesInDiffsName" xml:space="preserve">
+    <value>在差異中忽略空白變更</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesLabel" xml:space="preserve">
+    <value>忽略空白變更</value>
+  </data>
+  <data name="SettingsNoSavedCommandsLabel" xml:space="preserve">
+    <value>沒有已儲存的命令。</value>
+  </data>
+  <data name="SettingsPageDescription" xml:space="preserve">
+    <value>適用於所有 Git 面板的選擇。儲存庫的身分與簽章則在該面板的「工具 ▸ 儲存庫」中設定。</value>
+  </data>
+  <data name="SettingsSavedCommandsDescription" xml:space="preserve">
+    <value>從 Git 面板的「執行自訂命令…」儲存的命令。所有 Git 面板皆可使用。</value>
+  </data>
+  <data name="SettingsSavedCommandsHeading" xml:space="preserve">
+    <value>已儲存的命令</value>
+  </data>
+  <data name="SettingsSavedCommandsName" xml:space="preserve">
+    <value>已儲存的命令</value>
+  </data>
+  <data name="SettingsShowDiffsSideBySideName" xml:space="preserve">
+    <value>並排顯示差異</value>
+  </data>
+  <data name="SettingsShowSideBySideLabel" xml:space="preserve">
+    <value>並排顯示</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersInDiffsName" xml:space="preserve">
+    <value>在差異中顯示空白字元</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersLabel" xml:space="preserve">
+    <value>顯示空白字元</value>
+  </data>
+  <data name="SettingsSpellingDictionaryDescription" xml:space="preserve">
+    <value>此電腦上的 UTF-8 文字檔，每行一個單字。檢查拼字時會在其中查詢提交訊息的字詞。</value>
+  </data>
+  <data name="SettingsSpellingDictionaryFileName" xml:space="preserve">
+    <value>拼字檢查字典檔案</value>
+  </data>
+  <data name="SettingsSpellingDictionaryLabel" xml:space="preserve">
+    <value>拼字檢查字典</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideDescription" xml:space="preserve">
+    <value>輸入主旨時顯示的字數。僅供參考，絕不會阻擋提交。</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideInCharactersName" xml:space="preserve">
+    <value>主旨長度參考（字元數）</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideLabel" xml:space="preserve">
+    <value>主旨長度參考</value>
+  </data>
+  <data name="SettingsWrapLongLinesInDiffsName" xml:space="preserve">
+    <value>在差異中將過長的行自動換行</value>
+  </data>
+  <data name="SettingsWrapLongLinesLabel" xml:space="preserve">
+    <value>過長行自動換行</value>
+  </data>
+  <data name="SignCommitsOption" xml:space="preserve">
+    <value>簽署提交</value>
+  </data>
+  <data name="SignatureUnavailable" xml:space="preserve">
+    <value>無法進行簽章驗證</value>
+  </data>
+  <data name="SigningKeyField" xml:space="preserve">
+    <value>簽署金鑰指紋或識別碼</value>
+  </data>
+  <data name="SigningKeyManualChoice" xml:space="preserve">
+    <value>在下方輸入金鑰</value>
+  </data>
+  <data name="SigningKeysField" xml:space="preserve">
+    <value>可用的簽章金鑰</value>
+  </data>
+  <data name="SourceRevisionField" xml:space="preserve">
+    <value>來源修訂版本</value>
+  </data>
+  <data name="SpecialistLoadingCanceled" xml:space="preserve">
+    <value>已取消載入。</value>
+  </data>
+  <data name="SpecialistRepositoryChanged" xml:space="preserve">
+    <value>載入期間儲存庫已變更。請重新整理此檢視。</value>
+  </data>
+  <data name="SpecialistRepositoryClosed" xml:space="preserve">
+    <value>此儲存庫已關閉。</value>
+  </data>
+  <data name="SpellingAllFound" xml:space="preserve">
+    <value>所有字詞皆已在此字典中找到。</value>
+  </data>
+  <data name="SpellingDictionaryMissing" xml:space="preserve">
+    <value>在此路徑找不到檔案。請選擇每行包含一個字詞的 UTF-8 文字檔。</value>
+  </data>
+  <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
+    <value>選擇拼字字典</value>
+  </data>
+  <data name="SpellingDictionaryTooLarge" xml:space="preserve">
+    <value>請選擇小於 8 MiB 的拼字字典。</value>
+  </data>
+  <data name="SpellingNoDictionary" xml:space="preserve">
+    <value>請在「設定」▸「Git」中選擇拼字字典。請使用每行一個字詞的 UTF-8 檔案。</value>
+  </data>
+  <data name="SpellingReadFailed" xml:space="preserve">
+    <value>Asura 無法讀取拼字字典。請確認字典檔案仍然存在，然後再試一次。</value>
+  </data>
+  <data name="SpellingWordsToReview" xml:space="preserve">
+    <value>待檢查的字詞（專有名詞與程式碼識別字可能是刻意拼寫）：
+
+{words}</value>
+  </data>
+  <data name="StagedDiffTooLargeDetail" xml:space="preserve">
+    <value>已暫存的變更超過輔助上限。請選取較小的提交。</value>
+  </data>
+  <data name="StagedShowListTooltip" xml:space="preserve">
+    <value>以清單檢視已暫存項目</value>
+  </data>
+  <data name="StagedShowTreeTooltip" xml:space="preserve">
+    <value>以樹狀檢視已暫存項目</value>
+  </data>
+  <data name="StartingBranchField" xml:space="preserve">
+    <value>起始分支或修訂版本</value>
+  </data>
+  <data name="StartingRevisionField" xml:space="preserve">
+    <value>起始修訂版本</value>
+  </data>
+  <data name="StashIncludeNewFilesOption" xml:space="preserve">
+    <value>包含新檔案</value>
+  </data>
+  <data name="StashKeepStagedOption" xml:space="preserve">
+    <value>保留已暫存的變更</value>
+  </data>
+  <data name="StashPatchTitle" xml:space="preserve">
+    <value>儲藏修補檔 · {reference}</value>
+  </data>
+  <data name="StashPushMessageOptionalLabel" xml:space="preserve">
+    <value>訊息（選填）</value>
+  </data>
+  <data name="StashPushStashButton" xml:space="preserve">
+    <value>儲藏</value>
+  </data>
+  <data name="StashPushStashChangesTitle" xml:space="preserve">
+    <value>儲藏變更</value>
+  </data>
+  <data name="StashPushStashMessageName" xml:space="preserve">
+    <value>儲藏訊息</value>
+  </data>
+  <data name="StashPushSubtitle" xml:space="preserve">
+    <value>工作中的變更會移至儲藏清單，且工作樹會還原至 HEAD。</value>
+  </data>
+  <data name="StatisticsCommitsLabel" xml:space="preserve">
+    <value>提交次數</value>
+  </data>
+  <data name="StatisticsContributorLabel" xml:space="preserve">
+    <value>貢獻者</value>
+  </data>
+  <data name="StatisticsContributorsByCommitCountName" xml:space="preserve">
+    <value>依提交次數排序的貢獻者</value>
+  </data>
+  <data name="StatisticsNoCommitsYetLabel" xml:space="preserve">
+    <value>尚無提交。</value>
+  </data>
+  <data name="StatisticsRepositorySizeTreemapName" xml:space="preserve">
+    <value>儲存庫大小矩形樹狀圖</value>
+  </data>
+  <data name="StatisticsRepositoryStatisticsTitle" xml:space="preserve">
+    <value>儲存庫統計資料</value>
+  </data>
+  <data name="StatisticsSubtitle" xml:space="preserve">
+    <value>HEAD 中已追蹤的 blob 大小。每個矩形代表一個頂層資料夾；子模組內容會計入其各自的儲存庫中。</value>
+  </data>
+  <data name="SubjectGuideRange" xml:space="preserve">
+    <value>請輸入 {minimum} 到 {maximum} 之間的整數。</value>
+  </data>
+  <data name="SubmoduleAction" xml:space="preserve">
+    <value>{action, select, Add {新增} Initialize {初始化} Update {更新} Sync {同步} other {移除}}</value>
+  </data>
+  <data name="SubmoduleActionFailed" xml:space="preserve">
+    <value>無法完成子模組動作。請重新整理後再試一次。</value>
+  </data>
+  <data name="SubmoduleActionsLabel" xml:space="preserve">
+    <value>動作</value>
+  </data>
+  <data name="SubmoduleActionsName" xml:space="preserve">
+    <value>動作</value>
+  </data>
+  <data name="SubmoduleActionsTooltip" xml:space="preserve">
+    <value>重新整理、更新或比較此子模組</value>
+  </data>
+  <data name="SubmoduleCheckedOutRevisionLabel" xml:space="preserve">
+    <value>已簽出的修訂版本</value>
+  </data>
+  <data name="SubmoduleCheckoutRevisionName" xml:space="preserve">
+    <value>子模組已簽出的修訂版本</value>
+  </data>
+  <data name="SubmoduleCompareHint" xml:space="preserve">
+    <value>從「動作」選擇「比較已記錄版本與簽出版本」，即可列出有所差異的檔案。</value>
+  </data>
+  <data name="SubmoduleCompareRecordedAndCheckoutMenu" xml:space="preserve">
+    <value>比較已記錄版本與簽出版本</value>
+  </data>
+  <data name="SubmoduleComparisonNote" xml:space="preserve">
+    <value>顯示已簽出修訂版本與已記錄修訂版本的差異。本機未提交的編輯會顯示在已開啟的子模組面板中。</value>
+  </data>
+  <data name="SubmoduleConfirmHeading" xml:space="preserve">
+    <value>{action, select, Add {要新增子模組「{path}」嗎？} Initialize {要初始化子模組「{path}」嗎？} Update {要更新子模組「{path}」嗎？} Sync {要同步子模組「{path}」嗎？} other {要移除子模組「{path}」嗎？}}</value>
+  </data>
+  <data name="SubmoduleDialogTitle" xml:space="preserve">
+    <value>子模組 {path}</value>
+  </data>
+  <data name="SubmoduleDirtyNotice" xml:space="preserve">
+    <value>此子模組有本機編輯。在儲存這些變更之前，Git 可能會拒絕移動簽出狀態。</value>
+  </data>
+  <data name="SubmoduleField" xml:space="preserve">
+    <value>子模組</value>
+  </data>
+  <data name="SubmoduleFormDetail" xml:space="preserve">
+    <value>更新與初始化會遞迴執行。移除子模組會將其刪除動作暫存至上層儲存庫。</value>
+  </data>
+  <data name="SubmoduleFormTitle" xml:space="preserve">
+    <value>{action, select, Add {新增子模組} Initialize {初始化子模組} Update {更新子模組} Sync {同步子模組} other {移除子模組}}</value>
+  </data>
+  <data name="SubmoduleInitializeMenu" xml:space="preserve">
+    <value>初始化…</value>
+  </data>
+  <data name="SubmoduleNoLongerRecorded" xml:space="preserve">
+    <value>此子模組已不再記錄於儲存庫中。</value>
+  </data>
+  <data name="SubmoduleNotCheckedOut" xml:space="preserve">
+    <value>尚未簽出</value>
+  </data>
+  <data name="SubmoduleOpenFailed" xml:space="preserve">
+    <value>無法開啟子模組</value>
+  </data>
+  <data name="SubmoduleOpenSubmoduleButton" xml:space="preserve">
+    <value>開啟子模組</value>
+  </data>
+  <data name="SubmodulePathField" xml:space="preserve">
+    <value>子模組路徑</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
+    <value>已記錄的修訂版本：{revision}</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionLabel" xml:space="preserve">
+    <value>已記錄的修訂版本</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionName" xml:space="preserve">
+    <value>上層索引中記錄的子模組修訂版本</value>
+  </data>
+  <data name="SubmoduleRecursiveNotice" xml:space="preserve">
+    <value>此動作會遞迴套用至這個子模組。</value>
+  </data>
+  <data name="SubmoduleSameFiles" xml:space="preserve">
+    <value>已記錄版本與已簽出版本包含相同的檔案。</value>
+  </data>
+  <data name="SubmoduleSelectFileHint" xml:space="preserve">
+    <value>選取檔案以檢視其變更內容。</value>
+  </data>
+  <data name="SubmoduleSelectedSubmoduleFilePatchName" xml:space="preserve">
+    <value>已選取的子模組檔案修補檔</value>
+  </data>
+  <data name="SubmoduleStateClean" xml:space="preserve">
+    <value>已初始化 · 乾淨</value>
+  </data>
+  <data name="SubmoduleStateCleanMoved" xml:space="preserve">
+    <value>已初始化 · 乾淨 · 簽出版本與已記錄修訂版本不同</value>
+  </data>
+  <data name="SubmoduleStateDirty" xml:space="preserve">
+    <value>已初始化 · 存在本機變更</value>
+  </data>
+  <data name="SubmoduleStateDirtyMoved" xml:space="preserve">
+    <value>已初始化 · 存在本機變更 · 簽出版本與已記錄修訂版本不同</value>
+  </data>
+  <data name="SubmoduleStateNotInitialized" xml:space="preserve">
+    <value>尚未初始化</value>
+  </data>
+  <data name="SubmoduleSubmoduleRevisionChangesName" xml:space="preserve">
+    <value>子模組修訂版本變更</value>
+  </data>
+  <data name="SubmoduleSubmoduleTitle" xml:space="preserve">
+    <value>子模組</value>
+  </data>
+  <data name="SubmoduleSyncConfiguredURLMenu" xml:space="preserve">
+    <value>同步已設定的 URL…</value>
+  </data>
+  <data name="SubmoduleUpdateCheckoutMenu" xml:space="preserve">
+    <value>更新簽出…</value>
+  </data>
+  <data name="SwitchToNewBranchOption" xml:space="preserve">
+    <value>切換至新分支</value>
+  </data>
+  <data name="TagCreateCreateTagButton" xml:space="preserve">
+    <value>建立標籤</value>
+  </data>
+  <data name="TagCreateCreateTagTitle" xml:space="preserve">
+    <value>建立標籤</value>
+  </data>
+  <data name="TagCreateMessageOptionalLabel" xml:space="preserve">
+    <value>訊息（選填）</value>
+  </data>
+  <data name="TagCreateNameEmpty" xml:space="preserve">
+    <value>請輸入標籤名稱。</value>
+  </data>
+  <data name="TagCreateSubtitle" xml:space="preserve">
+    <value>標籤會標記目前的 HEAD 提交。填寫訊息將建立為附註標籤。</value>
+  </data>
+  <data name="TagCreateTagMessageName" xml:space="preserve">
+    <value>標籤訊息</value>
+  </data>
+  <data name="TagCreateTagNameName" xml:space="preserve">
+    <value>標籤名稱</value>
+  </data>
+  <data name="TagDeleteAlsoDeleteTheTagOnRemotesName" xml:space="preserve">
+    <value>同時刪除遠端上的標籤</value>
+  </data>
+  <data name="TagDeleteConfirmDeleteTagName" xml:space="preserve">
+    <value>確認刪除標籤</value>
+  </data>
+  <data name="TagDeleteDeleteTagButton" xml:space="preserve">
+    <value>刪除標籤</value>
+  </data>
+  <data name="TagDeleteDetail" xml:space="preserve">
+    <value>從此儲存庫中移除標籤，不會影響其指向的提交。</value>
+  </data>
+  <data name="TagDeleteRemotesOption" xml:space="preserve">
+    <value>同時在遠端上刪除（{remotes}）</value>
+  </data>
+  <data name="TagDeleteTitle" xml:space="preserve">
+    <value>要刪除標籤「{name}」嗎？</value>
+  </data>
+  <data name="TargetRevisionField" xml:space="preserve">
+    <value>目標修訂版本</value>
+  </data>
+  <data name="TaskAddPatternAction" xml:space="preserve">
+    <value>新增模式</value>
+  </data>
+  <data name="TaskApplyPatchAction" xml:space="preserve">
+    <value>套用修補檔</value>
+  </data>
+  <data name="TaskApplyPatchDetail" xml:space="preserve">
+    <value>將統一格式修補檔套用至工作樹。Git 會在寫入檔案前檢查其上下文。</value>
+  </data>
+  <data name="TaskApplyPatchTitle" xml:space="preserve">
+    <value>套用修補檔</value>
+  </data>
+  <data name="TaskBenchmarkTitle" xml:space="preserve">
+    <value>狀態讀取時間</value>
+  </data>
+  <data name="TaskBisectStartAction" xml:space="preserve">
+    <value>開始二分搜尋</value>
+  </data>
+  <data name="TaskBisectStartDetail" xml:space="preserve">
+    <value>Git 會在這些修訂版本之間簽出候選版本。請在操作控制項中將每個版本標記為良好、不良或略過。</value>
+  </data>
+  <data name="TaskBisectStartTitle" xml:space="preserve">
+    <value>開始二分搜尋</value>
+  </data>
+  <data name="TaskBlameAction" xml:space="preserve">
+    <value>顯示追溯</value>
+  </data>
+  <data name="TaskBlameTitle" xml:space="preserve">
+    <value>檔案追溯</value>
+  </data>
+  <data name="TaskConflictForecastDetail" xml:space="preserve">
+    <value>在不移動分支或變更索引與工作樹的情況下執行試合併。</value>
+  </data>
+  <data name="TaskConflictForecastTitle" xml:space="preserve">
+    <value>預覽合併衝突</value>
+  </data>
+  <data name="TaskDefaultDetail" xml:space="preserve">
+    <value>執行前請先檢視此操作的範圍。</value>
+  </data>
+  <data name="TaskExportPatchAction" xml:space="preserve">
+    <value>匯出修補檔</value>
+  </data>
+  <data name="TaskExportPatchTitle" xml:space="preserve">
+    <value>匯出修補檔</value>
+  </data>
+  <data name="TaskExternalDiffAction" xml:space="preserve">
+    <value>開啟差異比較工具</value>
+  </data>
+  <data name="TaskExternalDiffTitle" xml:space="preserve">
+    <value>外部差異比較工具</value>
+  </data>
+  <data name="TaskExternalMergeAction" xml:space="preserve">
+    <value>開啟合併工具</value>
+  </data>
+  <data name="TaskExternalMergeTitle" xml:space="preserve">
+    <value>外部合併工具</value>
+  </data>
+  <data name="TaskIgnorePatternDetail" xml:space="preserve">
+    <value>將一個模式附加至 .gitignore。已追蹤的檔案仍會保持追蹤狀態。</value>
+  </data>
+  <data name="TaskIgnorePatternTitle" xml:space="preserve">
+    <value>新增忽略模式</value>
+  </data>
+  <data name="TaskLfsLockAction" xml:space="preserve">
+    <value>鎖定</value>
+  </data>
+  <data name="TaskLfsTitle" xml:space="preserve">
+    <value>{task, select, LfsInstall {Git LFS · 安裝} LfsFetch {Git LFS · 擷取} LfsPull {Git LFS · 提取} LfsTrack {Git LFS · 追蹤} LfsUntrack {Git LFS · 取消追蹤} LfsLock {Git LFS · 鎖定} LfsUnlock {Git LFS · 解除鎖定} other {Git LFS · 狀態}}</value>
+  </data>
+  <data name="TaskLfsTrackAction" xml:space="preserve">
+    <value>追蹤</value>
+  </data>
+  <data name="TaskLfsUnlockAction" xml:space="preserve">
+    <value>解除鎖定</value>
+  </data>
+  <data name="TaskLfsUntrackAction" xml:space="preserve">
+    <value>取消追蹤</value>
+  </data>
+  <data name="TaskPreviewAction" xml:space="preserve">
+    <value>預覽</value>
+  </data>
+  <data name="TaskPruneAction" xml:space="preserve">
+    <value>清除</value>
+  </data>
+  <data name="TaskPruneRemoteTitle" xml:space="preserve">
+    <value>清除遠端分支</value>
+  </data>
+  <data name="TaskRangeHistoryAction" xml:space="preserve">
+    <value>顯示歷程記錄</value>
+  </data>
+  <data name="TaskRangeHistoryTitle" xml:space="preserve">
+    <value>行歷程記錄</value>
+  </data>
+  <data name="TaskRunAction" xml:space="preserve">
+    <value>執行</value>
+  </data>
+  <data name="TaskSetUpstreamAction" xml:space="preserve">
+    <value>設定追蹤分支</value>
+  </data>
+  <data name="TaskSetUpstreamTitle" xml:space="preserve">
+    <value>設定追蹤分支</value>
+  </data>
+  <data name="TaskSignatureAction" xml:space="preserve">
+    <value>驗證簽章</value>
+  </data>
+  <data name="TaskSignatureTitle" xml:space="preserve">
+    <value>提交簽章</value>
+  </data>
+  <data name="TaskStatisticsTitle" xml:space="preserve">
+    <value>儲存庫統計資料</value>
+  </data>
+  <data name="TaskUnsetUpstreamAction" xml:space="preserve">
+    <value>移除追蹤分支</value>
+  </data>
+  <data name="TaskUnsetUpstreamTitle" xml:space="preserve">
+    <value>移除追蹤分支</value>
+  </data>
+  <data name="TrackingBranchField" xml:space="preserve">
+    <value>追蹤分支</value>
+  </data>
+  <data name="UnbornBranchStatus" xml:space="preserve">
+    <value>{branch}（尚無提交）</value>
+  </data>
+  <data name="UnresolvedFileCount" xml:space="preserve">
+    <value>{count, plural, =0 {沒有未解決的檔案} other {# 個未解決的檔案}}</value>
+  </data>
+  <data name="UnstagedShowListTooltip" xml:space="preserve">
+    <value>以清單檢視未暫存的變更</value>
+  </data>
+  <data name="UnstagedShowTreeTooltip" xml:space="preserve">
+    <value>以樹狀檢視未暫存的變更</value>
+  </data>
+  <data name="WorkflowChooseFieldName" xml:space="preserve">
+    <value>選擇 {field}</value>
+  </data>
+  <data name="WorkflowValueRequired" xml:space="preserve">
+    <value>請輸入值以繼續。</value>
+  </data>
+  <data name="WorktreeChooseFolderForBranchTitle" xml:space="preserve">
+    <value>為「{branch}」選擇資料夾</value>
+  </data>
+  <data name="WorktreeChooseFolderTitle" xml:space="preserve">
+    <value>為工作樹選擇資料夾</value>
+  </data>
+  <data name="WorktreeField" xml:space="preserve">
+    <value>工作樹</value>
+  </data>
+  <data name="WorktreeFormTitle" xml:space="preserve">
+    <value>{action, select, Lock {鎖定工作樹} Unlock {解除鎖定工作樹} other {移除工作樹}}</value>
+  </data>
+  <data name="WorktreeLockAction" xml:space="preserve">
+    <value>鎖定</value>
+  </data>
+  <data name="WorktreeLockDetail" xml:space="preserve">
+    <value>即使工作樹的資料夾位於未連線的磁碟機上，已鎖定的工作樹仍會保持登錄狀態。</value>
+  </data>
+  <data name="WorktreePathField" xml:space="preserve">
+    <value>工作樹路徑</value>
+  </data>
+  <data name="WorktreeRemoveAction" xml:space="preserve">
+    <value>移除工作樹</value>
+  </data>
+  <data name="WorktreeRemoveDetail" xml:space="preserve">
+    <value>Git 只會移除乾淨的工作樹。有本機編輯或已鎖定的工作樹不會被移除。</value>
+  </data>
+  <data name="WorktreeRemoveVerb" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="WorktreeUnlockAction" xml:space="preserve">
+    <value>解除鎖定</value>
+  </data>
+</root>

@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>Acțiunea browserului a fost anulată.</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>Browserul nu a putut finaliza acea acțiune.</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>Browserul nu a putut finaliza acea acțiune. Încearcă din nou.</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>Browserul nu a finalizat acea acțiune la timp. Încearcă din nou.</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>Acțiuni browser</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>Adresă browser</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>Sugestii de adresă pentru browser</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>Autentificarea HTTP a fost adăugată. Parola este stocată doar în {store}.</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>Autentificarea HTTP a fost detașată de acest profil.</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>Introdu o parolă înainte de a atașa autentificarea HTTP.</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, one {Parolele de autentificare HTTP nu pot fi mai lungi de # octet UTF-8.} few {Parolele de autentificare HTTP nu pot fi mai lungi de # octeți UTF-8.} other {Parolele de autentificare HTTP nu pot fi mai lungi de # de octeți UTF-8.}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>Portul de autentificare HTTP trebuie să fie gol sau un număr de la 1 la 65535.</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Asura nu poate salva datele de conectare cu aceste valori. Verifică gazda, portul, domeniul (realm) și numele de utilizator, apoi salvează din nou.</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>Autentificarea HTTP a fost eliminată, dar parola acesteia nu a putut fi eliminată din {store}. Șterge-o din Setări › Securitate și secrete.</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>Selectează ruta de rețea autorizată să folosească această parolă.</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>Autentificarea HTTP a fost actualizată. Panourile de browser deschise își păstrează revizia de profil fixată.</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>Autentificarea HTTP a fost actualizată, dar parola anterioară nu a putut fi eliminată din {store}. Șterge-o din Setări › Securitate și secrete.</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>Automatizarea browserului este întreruptă după o acțiune incertă sau nepermisă. Pagina a fost păstrată; deschide o filă nouă pentru a continua automatizarea.</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>Browserul nu a putut porni.</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>Starea browserului este indisponibilă.</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>Browserul s-a oprit.</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>Profilul încorporat are câte o sesiune de browser criptată pentru fiecare spațiu de lucru. Setările nu vor șterge datele din alte spații de lucru.</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>Profilul de browser implicit trebuie să rămână activat și nu poate folosi date de autentificare salvate.</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>Profilul de browser implicit nu poate fi șters.</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Asura nu are încredere în certificatul pentru {address}.</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>Certificat respins</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>Selectează unde să salvezi {fileName}. Fișierul salvat se află în afara profilului de browser criptat.</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>Alege locația de descărcare</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>Categoriile de date ale browserului selectate au fost șterse din această revizie exactă a profilului.</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>Închide filele de browser care folosesc exact acest profil, apoi resetează conținutul web salvat al acestuia.</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>Cookie-urile au fost șterse din această revizie exactă a profilului de browser.</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>Ștergerea datelor browserului a fost anulată.</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>Datele salvate ale browserului sunt păstrate cât timp recuperarea este în așteptare. Reîncearcă recuperarea înainte de a le șterge.</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>Ștergerea datelor browserului nu este disponibilă în această versiune de Asura.</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>Starea criptată a browserului pentru profilul selectat a fost ștearsă.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Șterge istoricul de navigare</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>Datele browserului au fost șterse; ștergerea istoricului de navigare a fost anulată.</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>Datele browserului au fost șterse, dar Asura nu a putut șterge istoricul de navigare. Încearcă să îl ștergi din nou.</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>Autentificarea HTTP a fost ștearsă din această revizie exactă a profilului de browser.</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>Această revizie exactă a profilului nu conține date ale browserului.</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>Browserul încorporat nu a confirmat că datele profilului au fost șterse.</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>Un browser deschis folosește încă o altă revizie a acestui profil. Închide-l înainte de a șterge datele.</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>Curățarea profilului de browser a fost anulată.</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>Nu s-a putut deschide profilul de browser criptat pentru a-l curăța.</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>Browserul încorporat nu a putut șterge datele acestei revizii exacte a profilului.</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>Închide căutarea în pagină</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>Închide căutarea</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Închide panoul Browser</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Conexiunea browserului a eșuat</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>Copiază adresa imaginii</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>Copiază adresa linkului</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>Instrumente pentru dezvoltatori</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>Deschide imaginea într-o filă nouă</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>Deschide linkul într-un panou nou</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>Datele salvate ale browserului sunt păstrate cât timp browserul este indisponibil. Folosește Reîncearcă browserul pentru a le recupera.</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>Instrumente pentru dezvoltatori</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>Instrumentele pentru dezvoltatori sunt indisponibile până când browserul este pregătit.</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>Această pagină a încercat să întrerupă browserul cu o casetă de dialog.</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>Casetă de dialog a paginii blocată</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>Închide notificarea de eveniment a browserului</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>Documentul browserului s-a modificat după autorizarea navigării.</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>Nu a fost salvat niciun fișier.</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>Descărcare anulată</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>Fișierul a fost salvat în locația selectată.</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>{fileName} a fost salvat în locația selectată.</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>Descărcare finalizată</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>Progres descărcare</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>S-au primit {received}.</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>S-au primit {received} din {total}.</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>Se descarcă {fileName}</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>Datele persistente ale sesiunii de browser sunt criptate între rulările aplicației.</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>Motorul de browser încorporat a eșuat.</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>Introdu o adresă HTTP sau HTTPS completă, cum ar fi https://example.com.</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>Notificare de eveniment a browserului</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>Videoclipuri</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>Găsește în pagină</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>Găsește în pagină</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number} din {count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Nicio potrivire</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>Număr de rezultate ale căutării</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Se caută…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>Găsește text în pagină</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>Înainte</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>Înapoi</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>Înainte</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Asura nu a putut șterge istoricul de navigare. Încearcă din nou.</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>Nu există nicio intrare următoare în istoricul browserului.</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>Nu există nicio intrare anterioară în istoricul browserului.</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>Istoricul de navigare nu este disponibil momentan. Paginile pe care le vizitezi nu sunt salvate în el.</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>Istoricul de navigare nu este disponibil momentan. Încearcă din nou.</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>Browserul nu poate naviga înainte ca motorul său nativ de randare să fie pregătit.</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>Browserul nu a raportat adresa finală de nivel superior.</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>Browserul are deja o navigare de nivel superior în curs.</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>Pagina a fost blocată deoarece certificatul său nu a putut fi considerat de încredere.</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>Browserul nu a putut încărca pagina solicitată.</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>Pagina este indisponibilă deoarece rețeaua nu a putut fi accesată.</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>Browserul a blocat o navigare de nivel superior în afara politicii de destinații aprobate.</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>Paginii i-a luat prea mult timp să răspundă.</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>Browserul a blocat o adresă de nivel superior neacceptată.</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>Potrivirea următoare</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>Potrivirea următoare</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>Nu există date web salvate sau active pentru acest profil.</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>Deschide instrumentele pentru dezvoltatori ale browserului</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>Deschide pagina curentă în browserul de sistem</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>Deschide în browserul de sistem pentru conectare</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>Operațiunea browserului a fost anulată.</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>Găsește în pagină…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>Deschide în browserul de sistem</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>Pagina s-a oprit neașteptat și a fost repornită. Cookie-urile și datele salvate ale site-ului au rămas, dar datele nesalvate din formulare și alte stări ale paginii s-au pierdut.</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>Pagină repornită</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>Browserul nu a putut reporni pagina. Starea nesalvată a paginii s-a pierdut.</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>Pagină oprită</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>Acest panou de browser s-a închis. Deschide un panou de browser nou, apoi încearcă din nou.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Browser: {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>o permisiune a browserului</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>camera</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>clipboardul</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin} a solicitat să folosească {permissions}. Asura nu a permis acest lucru.</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>Permisiune refuzată</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>un dispozitiv conectat</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>fișiere de pe acest computer</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>locația ta</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>microfonul</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>notificările</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>o altă funcție a browserului</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>înregistrarea ecranului</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>spațiul de stocare al site-ului</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>Sesiune criptată, restaurată între rulări</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>Sesiune privată, eliminată la închiderea panoului</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>Politică neacceptată</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>Profil: {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>Profil de browser fixat</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>Închide fereastra pop-up</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>Pop-up · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>Potrivirea anterioară</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>Potrivirea anterioară</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>Fiecare panou privat folosește propria sesiune în memorie. Închide panoul pentru a-i șterge cookie-urile, memoria cache și datele site-ului.</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>Profilul de browser privat a fost creat. Sesiunea acestuia este eliminată la închiderea panoului.</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>Procesul browserului încorporat s-a oprit neașteptat.</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>Sesiune criptată restaurată între rulări</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>Privată pentru acest nou panou de browser</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>Politică de browser neacceptată</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>Profilul de browser a fost creat. Sesiunea acestuia va fi restaurată din stocarea criptată.</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, one {# sesiune de browser deschisă} few {# sesiuni de browser deschise} other {# de sesiuni de browser deschise}}, {panels, plural, one {# panou care îl folosește} few {# panouri care îl folosesc} other {# de panouri care îl folosesc}}, {bytes, plural, one {# octet criptat salvat între rulări} few {# octeți criptați salvați între rulări} other {# de octeți criptați salvați între rulări}}.</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>Metadatele profilului de browser au fost șterse. Panourile deschise își păstrează revizia fixată până la închidere.</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>Profilul de browser a fost șters, dar parola sa veche nu a putut fi eliminată din {store}. Șterge-o din Setări › Securitate și secrete.</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>Profilul de browser a fost dezactivat. Panourile deschise își păstrează revizia fixată.</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>Profilul de browser a fost activat pentru panourile noi.</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>Acel profil de browser nu mai există.</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · Spațiu de lucru izolat</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, one {Introdu un nume de profil de cel mult # caracter fără întreruperi de linie, apoi creează-l din nou.} few {Introdu un nume de profil de cel mult # caractere fără întreruperi de linie, apoi creează-l din nou.} other {Introdu un nume de profil de cel mult # de caractere fără întreruperi de linie, apoi creează-l din nou.}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>Profilul de browser „{name}” este dezactivat. Activează-l sau alege alt profil, apoi redeschide acest panou.</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>Profilul de browser selectat nu mai există. Alege alt profil în Setări browser, apoi redeschide acest panou.</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>Motorul de randare al browserului încorporat se recuperează după o captură de document al cărei timp a expirat.</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>Browserul nu se poate reîncărca înainte ca motorul său nativ de randare să fie pregătit.</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>Reîncarcă pagina</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>Reîncarcă pagina</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>Reîncarcă</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>Motorul de randare al browserului este detașat.</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>Motorul de randare al browserului a eșuat.</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>Repornește Asura</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>Se reîncearcă…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Direct</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>Rețea spațiu de lucru · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>Rulează acțiunea de recuperare a browserului</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>Utilitarul auxiliar de sandbox al browserului nu este configurat, iar acest sistem nu permite spații de nume de utilizator neprivilegiate. Setează proprietarul {path} ca root cu modul 4755 sau permite spațiile de nume de utilizator pentru Asura; secțiunea Linux din README le descrie pe ambele.</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>Browserul necesită spații de nume de utilizator neprivilegiate, pe care acest sistem nu le permite. Instalează în schimb pachetul .deb sau .rpm ori permite spațiile de nume de utilizator pentru Asura; secțiunea Linux din README le descrie pe ambele.</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>Browserul nu poate rula cât timp Asura rulează ca root. Pornește Asura ca utilizator obișnuit.</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Sesiunea browserului este închisă.</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>Stare sesiune browser</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>Separat pe spațiu de lucru</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>Panourile implicite moștenite păstrează o sesiune de browser criptată separată pentru fiecare spațiu de lucru.</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>Partajat între spațiile de lucru</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>Panourile implicite moștenite partajează o singură sesiune de browser criptată.</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>Acest browser nu poate folosi un proxy SOCKS. Alege altă rută.</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Asura nu a putut porni browserul pe această conexiune. Încearcă din nou sau alege altă conexiune din meniul de conexiuni.</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>Browserul nu a pornit la timp. Încearcă din nou sau alege altă conexiune din meniul de conexiuni.</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>Se pornește browserul…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>Browserul se închide.</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>Browserul nu a putut porni.</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>Browserul nu a putut porni. Poți folosi celelalte instrumente și poți reporni Asura pentru a încerca din nou browserul.</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>Pornirea browserului a eșuat</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>Recuperarea profilului de browser nu s-a încheiat.</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>Datele salvate ale browserului sunt indisponibile.</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>Sesiunile de browser salvate necesită recuperare. Reîncearcă browserul după ce acest spațiu de lucru s-a deschis complet.</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>Browserul pornește. Încearcă să redeschizi acest panou.</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>Browserul este în continuare indisponibil. Poți folosi celelalte instrumente și poți încerca din nou.</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>Browserul este indisponibil. Poți folosi celelalte instrumente și poți reîncerca după ce verifici spațiul disponibil pe disc.</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>Nu s-au putut restaura datele salvate ale site-ului. Este posibil să fie nevoie să te conectezi din nou.</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>Blocat</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>Eșuat</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>Offline</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>Proces oprit</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Se pornește</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Oprit</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>Timp expirat</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>În așteptare</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>Oprește încărcarea paginii</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>Oprește încărcarea</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>Browserul nu se poate opri înainte ca motorul său nativ de randare să fie pregătit.</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>Suprafața browserului încorporat a fost eliberată înainte de finalizarea navigării.</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>Conținut Chromium încorporat pentru panoul de browser activ.</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>Nu s-a putut deschide browserul de sistem.</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>Navighează acest panou către o pagină HTTP sau HTTPS înainte de a o deschide în browserul de sistem.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Browser indisponibil</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>Se așteaptă pornirea browserului…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>Conținut web pentru acest panou de browser.</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>Browser web</value>
+  </data>
+</root>

@@ -1,0 +1,3154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AbortOperationConfirm" xml:space="preserve">
+    <value>Művelet megszakítása</value>
+  </data>
+  <data name="AbortOperationDetail" xml:space="preserve">
+    <value>A Git visszaállítja a művelet előtti állapotot. A feloldási szerkesztések elveszhetnek.</value>
+  </data>
+  <data name="AbortOperationHeading" xml:space="preserve">
+    <value>{kind, select, Merge {Merge megszakítása?} Rebase {Rebase megszakítása?} CherryPick {Cherry-pick megszakítása?} Revert {Revert megszakítása?} Bisect {Bisect megszakítása?} other {Művelet megszakítása?}}</value>
+  </data>
+  <data name="ActivityFailureOutcome" xml:space="preserve">
+    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+  </data>
+  <data name="ActivityLogEmpty" xml:space="preserve">
+    <value>Még nincsenek műveletek ezen a panelen.</value>
+  </data>
+  <data name="ActivityLogTitle" xml:space="preserve">
+    <value>Git-tevékenység</value>
+  </data>
+  <data name="ActivityRefreshed" xml:space="preserve">
+    <value>A tároló állapota frissítve.</value>
+  </data>
+  <data name="ActivitySucceeded" xml:space="preserve">
+    <value>Sikeres</value>
+  </data>
+  <data name="AddRemoteAction" xml:space="preserve">
+    <value>Távoli tároló hozzáadása</value>
+  </data>
+  <data name="AddRemoteTitle" xml:space="preserve">
+    <value>Távoli tároló hozzáadása</value>
+  </data>
+  <data name="AddWorktreeAction" xml:space="preserve">
+    <value>Munkafa hozzáadása</value>
+  </data>
+  <data name="AddWorktreeDetail" xml:space="preserve">
+    <value>A Git létrehoz egy csatolt munkafát ezen az útvonalon, és oda veszi ki a kezdő revíziót.</value>
+  </data>
+  <data name="AddWorktreeTitle" xml:space="preserve">
+    <value>Munkafa hozzáadása</value>
+  </data>
+  <data name="AuthorEmailField" xml:space="preserve">
+    <value>Szerző e-mail-címe</value>
+  </data>
+  <data name="AuthorNameField" xml:space="preserve">
+    <value>Szerző neve</value>
+  </data>
+  <data name="BaseRevisionField" xml:space="preserve">
+    <value>Alaprevízió</value>
+  </data>
+  <data name="BisectBadRevisionField" xml:space="preserve">
+    <value>Ismerten hibás revízió</value>
+  </data>
+  <data name="BisectCandidate" xml:space="preserve">
+    <value>Bisect-jelölt: {sha}</value>
+  </data>
+  <data name="BisectFirstBad" xml:space="preserve">
+    <value>A bisect megtalálta az első hibás commitot: {sha}</value>
+  </data>
+  <data name="BisectGoodRevisionField" xml:space="preserve">
+    <value>Ismerten jó revízió</value>
+  </data>
+  <data name="BranchNameField" xml:space="preserve">
+    <value>Ág neve</value>
+  </data>
+  <data name="ChangeAccessibleSummary" xml:space="preserve">
+    <value>{kind, select, Modified {Módosítva: {path}} Added {Hozzáadva: {path}} Deleted {Törölve: {path}} Renamed {Átnevezve: {path}} Copied {Másolva: {path}} TypeChanged {Típus megváltozott: {path}} Untracked {Nem követett: {path}} Conflicted {Ütközés: {path}} other {Megváltozott: {path}}}</value>
+  </data>
+  <data name="ChangeCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nincs változás} one {# változás} other {# változás}}</value>
+  </data>
+  <data name="ChangeKindAdded" xml:space="preserve">
+    <value>Hozzáadva</value>
+  </data>
+  <data name="ChangeKindChanged" xml:space="preserve">
+    <value>Megváltozott</value>
+  </data>
+  <data name="ChangeKindConflicted" xml:space="preserve">
+    <value>Ütköző</value>
+  </data>
+  <data name="ChangeKindCopied" xml:space="preserve">
+    <value>Másolva</value>
+  </data>
+  <data name="ChangeKindDeleted" xml:space="preserve">
+    <value>Törölve</value>
+  </data>
+  <data name="ChangeKindModified" xml:space="preserve">
+    <value>Módosítva</value>
+  </data>
+  <data name="ChangeKindRenamed" xml:space="preserve">
+    <value>Átnevezve</value>
+  </data>
+  <data name="ChangeKindTypeChanged" xml:space="preserve">
+    <value>Típus megváltozott</value>
+  </data>
+  <data name="ChangeKindUntracked" xml:space="preserve">
+    <value>Nem követett</value>
+  </data>
+  <data name="ChangeOriginDetail" xml:space="preserve">
+    <value>forrás: {path}</value>
+  </data>
+  <data name="CheckoutWorktreeAction" xml:space="preserve">
+    <value>Munkafa létrehozása</value>
+  </data>
+  <data name="CheckoutWorktreeDescription" xml:space="preserve">
+    <value>A(z) „{branch}” ág egy új csatolt munkafába lesz kivéve ezen az útvonalon.</value>
+  </data>
+  <data name="CheckoutWorktreeTitle" xml:space="preserve">
+    <value>Kivétel munkafaként</value>
+  </data>
+  <data name="ClientAuthenticationFailed" xml:space="preserve">
+    <value>A Git nem tudta befejezni a hitelesített műveletet. Ellenőrizze a hitelesítő adatokat és a tárolóhoz való hozzáférést.</value>
+  </data>
+  <data name="ClientCanceled" xml:space="preserve">
+    <value>A művelet megszakítva.</value>
+  </data>
+  <data name="ClientComparisonCommitInvalid" xml:space="preserve">
+    <value>A Git érvénytelen összehasonlítási commitot adott vissza.</value>
+  </data>
+  <data name="ClientConflictChanged" xml:space="preserve">
+    <value>Az ütközés megváltozott a feloldó megnyitása után. A feloldás mentése előtt nyissa meg újra.</value>
+  </data>
+  <data name="ClientConflictResolved" xml:space="preserve">
+    <value>Ebben a fájlban már nincs feloldatlan ütközés.</value>
+  </data>
+  <data name="ClientConflictTooLarge" xml:space="preserve">
+    <value>Ez a feloldás meghaladja az 1 MiB-os szerkeszthető tartalmi korlátot. Használjon külső összeolvasztó eszközt.</value>
+  </data>
+  <data name="ClientConflictUnreadable" xml:space="preserve">
+    <value>Nem sikerült beolvasni az ütközési indexbejegyzéseket.</value>
+  </data>
+  <data name="ClientConnectionFailed" xml:space="preserve">
+    <value>A kapcsolat sikertelen.</value>
+  </data>
+  <data name="ClientCredentialsNotSaved" xml:space="preserve">
+    <value>A Git-művelet sikeres volt, de a hitelesítő adatok mentése nem sikerült.</value>
+  </data>
+  <data name="ClientExitCode" xml:space="preserve">
+    <value>A Git {code} kilépési kóddal lépett ki.</value>
+  </data>
+  <data name="ClientFlowFinishPending" xml:space="preserve">
+    <value>Ebben a munkafában már folyamatban van egy másik Git Flow-befejezés. Előbb folytassa azt, vagy vesse el a befejezési tervét.</value>
+  </data>
+  <data name="ClientFlowFinishStopped" xml:space="preserve">
+    <value>A Git Flow-befejezés leállt {count, plural, one {# befejezett lépés} other {# befejezett lépés}} után. A probléma megoldása után folytassa ugyanezt a befejezést. {reason}</value>
+  </data>
+  <data name="ClientFlowPlanInvalid" xml:space="preserve">
+    <value>A mentett Git Flow-befejezési terv érvénytelen.</value>
+  </data>
+  <data name="ClientFlowPlanUnreadable" xml:space="preserve">
+    <value>Nem sikerült beolvasni a mentett Git Flow-befejezési tervet.</value>
+  </data>
+  <data name="ClientFlowRequestInvalid" xml:space="preserve">
+    <value>A mentett Git Flow-befejezési kérelem érvénytelen.</value>
+  </data>
+  <data name="ClientFlowResolveFirst" xml:space="preserve">
+    <value>A Git Flow-befejezés folytatása előtt oldja fel és folytassa, vagy szakítsa meg az aktuális Git-műveletet.</value>
+  </data>
+  <data name="ClientFlowSourceInvalid" xml:space="preserve">
+    <value>A mentett Git Flow-forráscommit érvénytelen.</value>
+  </data>
+  <data name="ClientFlowSourceMoved" xml:space="preserve">
+    <value>A Git Flow-forráság elmozdult a befejezés elindítása után. Megőriztük.</value>
+  </data>
+  <data name="ClientFlowStopped" xml:space="preserve">
+    <value>A Git Flow leállt {count, plural, one {# befejezett lépés} other {# befejezett lépés}} után. {reason}</value>
+  </data>
+  <data name="ClientFlowTagMoved" xml:space="preserve">
+    <value>A verziócímke már egy másik commitra mutat. Megőriztük.</value>
+  </data>
+  <data name="ClientFlowTargetInvalid" xml:space="preserve">
+    <value>A mentett Git Flow-célcommit érvénytelen.</value>
+  </data>
+  <data name="ClientFlowTargetMoved" xml:space="preserve">
+    <value>A Git Flow-célág a függőben lévő összeolvasztáson kívül mozdult el. Folytatás előtt vesse el a befejezési tervet, és tekintsen át egy új befejezést.</value>
+  </data>
+  <data name="ClientFlowTopicBranchSame" xml:space="preserve">
+    <value>A Git Flow-témaágnak különböznie kell a fő és a fejlesztési ágtól.</value>
+  </data>
+  <data name="ClientFlowVersionTargetInvalid" xml:space="preserve">
+    <value>A mentett Git Flow-verziócél érvénytelen.</value>
+  </data>
+  <data name="ClientFolderUnavailable" xml:space="preserve">
+    <value>Ez a mappa nem nyitható meg ezen a kapcsolaton.</value>
+  </data>
+  <data name="ClientFolderUnreadable" xml:space="preserve">
+    <value>Az Asura nem tudta olvasni ezt a mappát. Próbálja újra.</value>
+  </data>
+  <data name="ClientForcePushNeedsBranch" xml:space="preserve">
+    <value>Válasszon célágat a kényszerített pushhoz.</value>
+  </data>
+  <data name="ClientForcePushNeedsReview" xml:space="preserve">
+    <value>A kényszerített pushhoz célág és annak ellenőrzött távoli commitja szükséges. Előbb frissítse és ellenőrizze a célt.</value>
+  </data>
+  <data name="ClientHostingAccountNotSaved" xml:space="preserve">
+    <value>A bejelentkezés sikeres volt, de a fiók mentése nem sikerült.</value>
+  </data>
+  <data name="ClientHostingAccountUnavailable" xml:space="preserve">
+    <value>Ez a fiók nem érhető el ebben a munkaterületben.</value>
+  </data>
+  <data name="ClientHostingAccountsUnreadable" xml:space="preserve">
+    <value>Az Asura nem tudta beolvasni a tárhelyszolgáltatói fiókokat innen: {store}. Ellenőrizze, hogy fel van-e oldva, majd próbálja újra.</value>
+  </data>
+  <data name="ClientHostingApiAddress" xml:space="preserve">
+    <value>Használjon hitelesítő adatok, lekérdezés és töredék nélküli HTTPS API-alap URL-t.</value>
+  </data>
+  <data name="ClientHostingCloneMismatch" xml:space="preserve">
+    <value>A klónozási cím nem a kiválasztott tárhelyszolgáltatói fiókhoz tartozik.</value>
+  </data>
+  <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
+    <value>A tárolt fiók-hitelesítő adatok érvénytelenek.</value>
+  </data>
+  <data name="ClientHostingHttpStatus" xml:space="preserve">
+    <value>A tárhelyszolgáltató HTTP {status} választ adott.</value>
+  </data>
+  <data name="ClientHostingListUnreadable" xml:space="preserve">
+    <value>Nem sikerült beolvasni a tárhelyszolgáltatói tárolólistát. Ellenőrizze a kapcsolatot és az API-címet.</value>
+  </data>
+  <data name="ClientHostingRemoveFailed" xml:space="preserve">
+    <value>Nem sikerült eltávolítani a tárhelyszolgáltatói hitelesítő adatokat.</value>
+  </data>
+  <data name="ClientHostingResponseTooLarge" xml:space="preserve">
+    <value>A szolgáltató válasza meghaladja a tárolóböngésző korlátját.</value>
+  </data>
+  <data name="ClientHostingSignInCanceled" xml:space="preserve">
+    <value>A tárhelyszolgáltatói bejelentkezés megszakítva.</value>
+  </data>
+  <data name="ClientHostingSignInFailed" xml:space="preserve">
+    <value>A tárhelyszolgáltatói bejelentkezés sikertelen.</value>
+  </data>
+  <data name="ClientHostingTokenRejected" xml:space="preserve">
+    <value>A tárhelyszolgáltató elutasította ezt a tokent. Ellenőrizze a tárolóolvasási jogosultságait.</value>
+  </data>
+  <data name="ClientHostingUnavailable" xml:space="preserve">
+    <value>A tárhelyszolgáltatói hozzáférés nem érhető el ezen a kapcsolaton.</value>
+  </data>
+  <data name="ClientIdentityPartlySaved" xml:space="preserve">
+    <value>Nem sikerült menteni a(z) {setting} beállítást; a korábbi mezők mentésre kerülhettek. {reason}</value>
+  </data>
+  <data name="ClientIdentityRequired" xml:space="preserve">
+    <value>A név és az e-mail-cím megadása kötelező.</value>
+  </data>
+  <data name="ClientImageIndex" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="ClientImageTooLarge" xml:space="preserve">
+    <value>A kép meghaladja a 16 MiB-os előnézeti korlátot.</value>
+  </data>
+  <data name="ClientImageWorkingTree" xml:space="preserve">
+    <value>Munkafa</value>
+  </data>
+  <data name="ClientLfsForceReviewedOnly" xml:space="preserve">
+    <value>A kényszerítés csak ellenőrzött zárolás feloldására alkalmazható.</value>
+  </data>
+  <data name="ClientLfsLockChanged" xml:space="preserve">
+    <value>Az ellenőrzött zárolás megváltozott. Feloldás előtt frissítse a zárolásokat.</value>
+  </data>
+  <data name="ClientLfsLockOwned" xml:space="preserve">
+    <value>A zárolás tulajdonosa: {owner}. Az eltávolításához tekintse át a kényszerített feloldást.</value>
+  </data>
+  <data name="ClientLfsLocksInvalid" xml:space="preserve">
+    <value>A Git LFS érvénytelen zároláslistát adott vissza.</value>
+  </data>
+  <data name="ClientLfsNoRemote" xml:space="preserve">
+    <value>Nincs konfigurálva távoli Git-tároló az LFS-hez. Objektumok letöltése vagy zárolások kezelése előtt adjon hozzá egy távoli tárolót.</value>
+  </data>
+  <data name="ClientLfsRemoteAmbiguous" xml:space="preserve">
+    <value>Az LFS távoli tároló nem egyértelmű. Válasszon egy távoli tárolót, vagy konfigurálja a remote.lfsdefault beállítást.</value>
+  </data>
+  <data name="ClientLfsRemoteGone" xml:space="preserve">
+    <value>A kiválasztott LFS távoli tároló már nem létezik.</value>
+  </data>
+  <data name="ClientLfsReviewLock" xml:space="preserve">
+    <value>Feloldás előtt válassza ki és ellenőrizze az aktuális zárolást.</value>
+  </data>
+  <data name="ClientLfsStatusInvalid" xml:space="preserve">
+    <value>A Git LFS érvénytelen állapotlistát adott vissza.</value>
+  </data>
+  <data name="ClientLfsUnknownOwner" xml:space="preserve">
+    <value>Ismeretlen tulajdonos</value>
+  </data>
+  <data name="ClientNotSigned" xml:space="preserve">
+    <value>Nincs aláírva</value>
+  </data>
+  <data name="ClientOperationChanged" xml:space="preserve">
+    <value>A Git-művelet megváltozott. Folytatás előtt frissítsen.</value>
+  </data>
+  <data name="ClientOperationUnreadable" xml:space="preserve">
+    <value>Nem sikerült beolvasni a Git-művelet állapotát.</value>
+  </data>
+  <data name="ClientOutputTooLarge" xml:space="preserve">
+    <value>A Git több kimenetet adott, mint amennyit a panel be tud olvasni.</value>
+  </data>
+  <data name="ClientOutputUnreadable" xml:space="preserve">
+    <value>A Git olyan kimenettel válaszolt, amelyet az Asura nem tudott értelmezni. Frissítsen, majd próbálja újra.</value>
+  </data>
+  <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
+    <value>A Git-panelek a helyi és az SSH-kapcsolatokat támogatják.</value>
+  </data>
+  <data name="ClientPatchDiffChanged" xml:space="preserve">
+    <value>A diff megváltozott, vagy nem alkalmazható részlegesen. Frissítsen, és jelölje ki újra a sorokat.</value>
+  </data>
+  <data name="ClientPatchNeedsCanonicalDiff" xml:space="preserve">
+    <value>A részleges műveletekhez a kanonikus munkadiff szükséges. Előbb jelenítse meg a szóközváltozásokat.</value>
+  </data>
+  <data name="ClientPatchTooLarge" xml:space="preserve">
+    <value>A kijelölt javítás (patch) meghaladja az 1 MiB-os bemeneti korlátot. Ehhez a módosításhoz használjon teljes fájlra vonatkozó műveleteket.</value>
+  </data>
+  <data name="ClientPatchWrongSide" xml:space="preserve">
+    <value>Ez a művelet nem alkalmazható a diff kijelölt oldalára.</value>
+  </data>
+  <data name="ClientRebaseHeadChanged" xml:space="preserve">
+    <value>A HEAD megváltozott a rebase-terv megnyitása után. Alkalmazás előtt nyissa meg újra a tervet.</value>
+  </data>
+  <data name="ClientRebaseRangeChanged" xml:space="preserve">
+    <value>A rebase-tartomány megváltozott a terv megnyitása után. Alkalmazás előtt nyissa meg újra a tervet.</value>
+  </data>
+  <data name="ClientReflogMalformed" xml:space="preserve">
+    <value>Hibás formátumú reflog-bejegyzés.</value>
+  </data>
+  <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
+    <value>A Git-tárolókhoz helyi vagy SSH-kapcsolat szükséges.</value>
+  </data>
+  <data name="ClientSignInCanceled" xml:space="preserve">
+    <value>A Git-bejelentkezés megszakítva.</value>
+  </data>
+  <data name="ClientSignatureExpired" xml:space="preserve">
+    <value>Az aláírás lejárt</value>
+  </data>
+  <data name="ClientSignatureInvalid" xml:space="preserve">
+    <value>Érvénytelen aláírás</value>
+  </data>
+  <data name="ClientSignatureUnavailable" xml:space="preserve">
+    <value>Az aláírás állapota nem érhető el</value>
+  </data>
+  <data name="ClientSignatureUntrusted" xml:space="preserve">
+    <value>Az aláírás érvényes; a kulcs megbízhatósága ismeretlen</value>
+  </data>
+  <data name="ClientSignatureUnverified" xml:space="preserve">
+    <value>Az aláírást nem sikerült ellenőrizni</value>
+  </data>
+  <data name="ClientSignatureValid" xml:space="preserve">
+    <value>Érvényes aláírás</value>
+  </data>
+  <data name="ClientSigningKeyExpired" xml:space="preserve">
+    <value>Az aláírókulcs lejárt</value>
+  </data>
+  <data name="ClientSigningKeyRevoked" xml:space="preserve">
+    <value>Az aláírókulcs visszavonva</value>
+  </data>
+  <data name="ClientSubmoduleGone" xml:space="preserve">
+    <value>A kiválasztott útvonal már nem rögzített almodul.</value>
+  </data>
+  <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
+    <value>A Git érvénytelen almodul-indexbejegyzést adott vissza.</value>
+  </data>
+  <data name="ClientSubmoduleIndexTooLarge" xml:space="preserve">
+    <value>Az almodulindex túllépte a kimeneti korlátját.</value>
+  </data>
+  <data name="ClientSubmoduleNotInitialized" xml:space="preserve">
+    <value>Megnyitás vagy a revíziók összehasonlítása előtt inicializálja az almodult.</value>
+  </data>
+  <data name="ClientSubmoduleReplaced" xml:space="preserve">
+    <value>Az almodul mappáját lecserélték, vagy szimbolikus link. Megnyitás előtt frissítsen.</value>
+  </data>
+  <data name="ClientTaskAuthenticated" xml:space="preserve">
+    <value>A Git befejezte a hitelesített műveletet.</value>
+  </data>
+  <data name="ClientTaskOneIgnorePattern" xml:space="preserve">
+    <value>Adjon meg egy figyelmen kívül hagyási mintát.</value>
+  </data>
+  <data name="ClientTaskPastePatch" xml:space="preserve">
+    <value>Előbb illesszen be egy patchet.</value>
+  </data>
+  <data name="ClientTaskPatchTooLarge" xml:space="preserve">
+    <value>Ez a patch meghaladja az 1 MiB-os bemeneti korlátot.</value>
+  </data>
+  <data name="ClientTaskStatusTiming" xml:space="preserve">
+    <value>Állapot beolvasása: {milliseconds} ms</value>
+  </data>
+  <data name="ClientTimedOut" xml:space="preserve">
+    <value>A Git nem válaszolt időben.</value>
+  </data>
+  <data name="ClientTreeEntryMalformed" xml:space="preserve">
+    <value>Hibás formátumú fa-bejegyzés.</value>
+  </data>
+  <data name="ClientUnavailable" xml:space="preserve">
+    <value>Nem sikerült elindítani a Gitet ezen a kapcsolaton.</value>
+  </data>
+  <data name="CloneAction" xml:space="preserve">
+    <value>Klónozás</value>
+  </data>
+  <data name="CloneChooseFolderTitle" xml:space="preserve">
+    <value>Mappa kiválasztása a klónozáshoz</value>
+  </data>
+  <data name="CloneDestinationField" xml:space="preserve">
+    <value>Célútvonal</value>
+  </data>
+  <data name="CloneDestinationNotEmpty" xml:space="preserve">
+    <value>Ez a mappa nem üres. Válasszon egy üres mappát vagy egy új mappanevet.</value>
+  </data>
+  <data name="CloneDestinationNotEmptyUseFolder" xml:space="preserve">
+    <value>Ez a mappa nem üres. Ha egy benne lévő új mappába szeretne klónozni, használja ezt: {path}.</value>
+  </data>
+  <data name="CloneFormTitle" xml:space="preserve">
+    <value>Tároló klónozása</value>
+  </data>
+  <data name="CloneProtocolField" xml:space="preserve">
+    <value>Protokoll</value>
+  </data>
+  <data name="CommitAccessibleSummary" xml:space="preserve">
+    <value>{subject}, szerző: {author}, {date}, {sha}</value>
+  </data>
+  <data name="CommitCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {nincs commit} one {# commit} other {# commit}}</value>
+  </data>
+  <data name="CommitNoSubject" xml:space="preserve">
+    <value>(nincs tárgy)</value>
+  </data>
+  <data name="CommitSpellingTitle" xml:space="preserve">
+    <value>Commit helyesírása</value>
+  </data>
+  <data name="CommitSubjectGuide" xml:space="preserve">
+    <value>{length}/{guide} karakter · csak irányadó</value>
+  </data>
+  <data name="CompareAction" xml:space="preserve">
+    <value>Összehasonlítás</value>
+  </data>
+  <data name="CompareFormDetail" xml:space="preserve">
+    <value>A változások nézet a célt mutatja az alaphoz képest.</value>
+  </data>
+  <data name="CompareFormTitle" xml:space="preserve">
+    <value>Revíziók összehasonlítása</value>
+  </data>
+  <data name="ComparisonLabel" xml:space="preserve">
+    <value>Összehasonlítás: {baseRevision} → {target}</value>
+  </data>
+  <data name="ComparisonLocalChanges" xml:space="preserve">
+    <value>helyi módosítások</value>
+  </data>
+  <data name="ConflictAcceptCurrentDeletionButton" xml:space="preserve">
+    <value>Jelenlegi törlés elfogadása</value>
+  </data>
+  <data name="ConflictAcceptIncomingDeletionButton" xml:space="preserve">
+    <value>Bejövő törlés elfogadása</value>
+  </data>
+  <data name="ConflictBaseIdentity" xml:space="preserve">
+    <value>Közös ős fájlobjektuma, 1. fázis: {fileObject}</value>
+  </data>
+  <data name="ConflictBaseMissing" xml:space="preserve">
+    <value>Ez a fájl nem létezett a közös ősben.</value>
+  </data>
+  <data name="ConflictBaseName" xml:space="preserve">
+    <value>Alap</value>
+  </data>
+  <data name="ConflictBaseSegment" xml:space="preserve">
+    <value>Alap</value>
+  </data>
+  <data name="ConflictBaseTab" xml:space="preserve">
+    <value>Alap</value>
+  </data>
+  <data name="ConflictBinaryPath" xml:space="preserve">
+    <value>{path} · bináris fájl; tartsa meg az egyik verziót, vagy törölje</value>
+  </data>
+  <data name="ConflictCombineCurrentAndIncomingButton" xml:space="preserve">
+    <value>Jelenlegi és bejövő kombinálása</value>
+  </data>
+  <data name="ConflictCombineTooltip" xml:space="preserve">
+    <value>Az eredmény cseréje a jelenlegi verzióra, amelyet a bejövő követ</value>
+  </data>
+  <data name="ConflictCommonAncestorFileObjectName" xml:space="preserve">
+    <value>Közös ős fájlobjektuma</value>
+  </data>
+  <data name="ConflictCommonAncestorName" xml:space="preserve">
+    <value>Közös ős</value>
+  </data>
+  <data name="ConflictConflictVersionName" xml:space="preserve">
+    <value>Ütközési verzió</value>
+  </data>
+  <data name="ConflictCurrentDeleted" xml:space="preserve">
+    <value>Ez a fájl törölve lett a jelenlegi verzióban.</value>
+  </data>
+  <data name="ConflictCurrentIdentity" xml:space="preserve">
+    <value>Revízió: {revision}
+Fájlobjektum, 2. fázis: {fileObject}</value>
+  </data>
+  <data name="ConflictCurrentName" xml:space="preserve">
+    <value>Jelenlegi</value>
+  </data>
+  <data name="ConflictCurrentRebaseTip" xml:space="preserve">
+    <value>Az ág, amelyre a(z) „{branch}” rebase-elve lesz</value>
+  </data>
+  <data name="ConflictCurrentRebaseTipNoBranch" xml:space="preserve">
+    <value>Az ág, amelyre a kivett ág rebase-elve lesz</value>
+  </data>
+  <data name="ConflictCurrentRevisionAndFileObjectName" xml:space="preserve">
+    <value>Jelenlegi revízió és fájlobjektum</value>
+  </data>
+  <data name="ConflictCurrentSegment" xml:space="preserve">
+    <value>Jelenlegi</value>
+  </data>
+  <data name="ConflictCurrentTab" xml:space="preserve">
+    <value>Jelenlegi</value>
+  </data>
+  <data name="ConflictCurrentTip" xml:space="preserve">
+    <value>A(z) „{branch}” ágon lévő verzió</value>
+  </data>
+  <data name="ConflictCurrentTipNoBranch" xml:space="preserve">
+    <value>A kivett ágon lévő verzió</value>
+  </data>
+  <data name="ConflictCurrentVersionName" xml:space="preserve">
+    <value>Jelenlegi verzió</value>
+  </data>
+  <data name="ConflictDeleteConfirm" xml:space="preserve">
+    <value>Fájl törlése</value>
+  </data>
+  <data name="ConflictDeleteDetail" xml:space="preserve">
+    <value>A fájl törlődik a munkafából, és a törlés lesz megjelölve feloldásként.</value>
+  </data>
+  <data name="ConflictDeleteFileButton" xml:space="preserve">
+    <value>Fájl törlése…</value>
+  </data>
+  <data name="ConflictDeleteHeading" xml:space="preserve">
+    <value>Törli a(z) „{name}” fájlt?</value>
+  </data>
+  <data name="ConflictDeleteNotice" xml:space="preserve">
+    <value>Mindkét verzió megmarad a tároló előzményeiben.</value>
+  </data>
+  <data name="ConflictIncomingDeleted" xml:space="preserve">
+    <value>Ez a fájl törölve lett a bejövő verzióban.</value>
+  </data>
+  <data name="ConflictIncomingIdentity" xml:space="preserve">
+    <value>Revízió: {revision}
+Fájlobjektum, 3. fázis: {fileObject}</value>
+  </data>
+  <data name="ConflictIncomingName" xml:space="preserve">
+    <value>Bejövő</value>
+  </data>
+  <data name="ConflictIncomingRebaseTip" xml:space="preserve">
+    <value>Az újrajátszott commit</value>
+  </data>
+  <data name="ConflictIncomingRevisionAndFileObjectName" xml:space="preserve">
+    <value>Bejövő revízió és fájlobjektum</value>
+  </data>
+  <data name="ConflictIncomingSegment" xml:space="preserve">
+    <value>Bejövő</value>
+  </data>
+  <data name="ConflictIncomingTab" xml:space="preserve">
+    <value>Bejövő</value>
+  </data>
+  <data name="ConflictIncomingTip" xml:space="preserve">
+    <value>Az ütközés másik oldaláról érkező verzió</value>
+  </data>
+  <data name="ConflictIncomingVersionName" xml:space="preserve">
+    <value>Bejövő verzió</value>
+  </data>
+  <data name="ConflictKeepCurrentButton" xml:space="preserve">
+    <value>Jelenlegi megtartása</value>
+  </data>
+  <data name="ConflictKeepIncomingButton" xml:space="preserve">
+    <value>Bejövő megtartása</value>
+  </data>
+  <data name="ConflictNoIncomingCommit" xml:space="preserve">
+    <value>nincs ismert bejövő commithoz rendelve</value>
+  </data>
+  <data name="ConflictNotAvailable" xml:space="preserve">
+    <value>nem érhető el</value>
+  </data>
+  <data name="ConflictObjectAbsent" xml:space="preserve">
+    <value>hiányzik</value>
+  </data>
+  <data name="ConflictResolveConflictTitle" xml:space="preserve">
+    <value>Ütközés feloldása</value>
+  </data>
+  <data name="ConflictResolvedFileContentName" xml:space="preserve">
+    <value>Feloldott fájltartalom</value>
+  </data>
+  <data name="ConflictResultName" xml:space="preserve">
+    <value>Eredmény</value>
+  </data>
+  <data name="ConflictResultSegment" xml:space="preserve">
+    <value>Eredmény</value>
+  </data>
+  <data name="ConflictResultTab" xml:space="preserve">
+    <value>Eredmény</value>
+  </data>
+  <data name="ConflictSaveAndMarkResolvedButton" xml:space="preserve">
+    <value>Mentés és megjelölés feloldottként</value>
+  </data>
+  <data name="ConflictTheFileAsItWasWhereTooltip" xml:space="preserve">
+    <value>A fájl állapota ott, ahol a két ág szétvált</value>
+  </data>
+  <data name="CreateBranchAction" xml:space="preserve">
+    <value>Ág létrehozása</value>
+  </data>
+  <data name="CreateBranchFormDetail" xml:space="preserve">
+    <value>Ág létrehozása a kiválasztott revízión, opcionális átváltással.</value>
+  </data>
+  <data name="CreateBranchFormTitle" xml:space="preserve">
+    <value>Ág létrehozása revízión</value>
+  </data>
+  <data name="CreateRepositoryConnectionDetail" xml:space="preserve">
+    <value>Kapcsolat: {name}</value>
+  </data>
+  <data name="CredentialGitPasswordOrAccessTokenName" xml:space="preserve">
+    <value>Git-jelszó vagy hozzáférési token</value>
+  </data>
+  <data name="CredentialGitUsernameName" xml:space="preserve">
+    <value>Git-felhasználónév</value>
+  </data>
+  <data name="CredentialPasswordEmpty" xml:space="preserve">
+    <value>Adjon meg egy jelszót vagy tokent.</value>
+  </data>
+  <data name="CredentialPasswordLineBreak" xml:space="preserve">
+    <value>Sortörés nélküli jelszót vagy tokent adjon meg.</value>
+  </data>
+  <data name="CredentialPasswordOrAccessTokenLabel" xml:space="preserve">
+    <value>Jelszó vagy hozzáférési token</value>
+  </data>
+  <data name="CredentialRejectedSubtitle" xml:space="preserve">
+    <value>A(z) {host} kiszolgálóhoz mentett hitelesítő adatok nem működtek. Az újrapróbálkozáshoz adjon meg felhasználónevet és jelszót vagy hozzáférési tokent.</value>
+  </data>
+  <data name="CredentialSignInButton" xml:space="preserve">
+    <value>Bejelentkezés</value>
+  </data>
+  <data name="CredentialSignInToGitTitle" xml:space="preserve">
+    <value>Bejelentkezés a Gitbe</value>
+  </data>
+  <data name="CredentialSubtitle" xml:space="preserve">
+    <value>A folytatáshoz adja meg a felhasználónevét és jelszavát vagy személyes hozzáférési tokenjét ehhez: {host}.</value>
+  </data>
+  <data name="CredentialUsernameEmpty" xml:space="preserve">
+    <value>Adjon meg egy felhasználónevet.</value>
+  </data>
+  <data name="CredentialUsernameLineBreak" xml:space="preserve">
+    <value>Sortörés nélküli felhasználónevet adjon meg.</value>
+  </data>
+  <data name="CurrentRevisionField" xml:space="preserve">
+    <value>Jelenlegi revízió</value>
+  </data>
+  <data name="CustomCommandArgumentsField" xml:space="preserve">
+    <value>Argumentumok, soronként egy</value>
+  </data>
+  <data name="CustomCommandDeleteAction" xml:space="preserve">
+    <value>Parancs törlése</value>
+  </data>
+  <data name="CustomCommandDeleteChoice" xml:space="preserve">
+    <value>Mentett parancs törlése</value>
+  </data>
+  <data name="CustomCommandExecutableField" xml:space="preserve">
+    <value>Futtatható fájl</value>
+  </data>
+  <data name="CustomCommandField" xml:space="preserve">
+    <value>Parancs</value>
+  </data>
+  <data name="CustomCommandFormDetail" xml:space="preserve">
+    <value>Kapcsolat: {name}. Tároló: {path}. Minden argumentum külön sorba kerül. Helyőrzők: '{repository}', '{path}', '{revision}'. Közvetlenül a tároló mappájában fut. Futtatás előtt ellenőrizze.</value>
+  </data>
+  <data name="CustomCommandFormTitle" xml:space="preserve">
+    <value>Tárolóparancs futtatása</value>
+  </data>
+  <data name="CustomCommandNewChoice" xml:space="preserve">
+    <value>Új parancs</value>
+  </data>
+  <data name="CustomCommandOutputTitle" xml:space="preserve">
+    <value>Tárolóparancs kimenete</value>
+  </data>
+  <data name="CustomCommandPickAction" xml:space="preserve">
+    <value>Folytatás…</value>
+  </data>
+  <data name="CustomCommandPickDetail" xml:space="preserve">
+    <value>Válasszon egy mentett parancsot, vagy állítson be egy újat.</value>
+  </data>
+  <data name="CustomCommandPickTitle" xml:space="preserve">
+    <value>Tárolóparancsok</value>
+  </data>
+  <data name="CustomCommandRunAction" xml:space="preserve">
+    <value>Futtatás</value>
+  </data>
+  <data name="CustomCommandRunChoice" xml:space="preserve">
+    <value>Futtatás</value>
+  </data>
+  <data name="CustomCommandSaveAsField" xml:space="preserve">
+    <value>Mentés másként (opcionális)</value>
+  </data>
+  <data name="CustomCommandSaveChoice" xml:space="preserve">
+    <value>Mentés futtatás nélkül</value>
+  </data>
+  <data name="CustomCommandWhenDoneField" xml:space="preserve">
+    <value>Befejezéskor</value>
+  </data>
+  <data name="DiffAddedLineSummary" xml:space="preserve">
+    <value>Hozzáadott sor ({line}): {text}</value>
+  </data>
+  <data name="DiffBinaryFileDetail" xml:space="preserve">
+    <value>Ehhez a módosításhoz nincs soronkénti összehasonlítás.</value>
+  </data>
+  <data name="DiffBinaryFileTitle" xml:space="preserve">
+    <value>Bináris fájl</value>
+  </data>
+  <data name="DiffContextLineSummary" xml:space="preserve">
+    <value>Kontextus, régi {oldLine}. sor, új {newLine}. sor: {text}</value>
+  </data>
+  <data name="DiffDiffLinesName" xml:space="preserve">
+    <value>Diff-sorok</value>
+  </data>
+  <data name="DiffDiscardLinesConfirm" xml:space="preserve">
+    <value>Kijelölés elvetése</value>
+  </data>
+  <data name="DiffDiscardLinesDetail" xml:space="preserve">
+    <value>A(z) „{name}” fájlban kijelölt szerkesztések visszaállnak az utolsó előkészített vagy commitolt tartalomra.</value>
+  </data>
+  <data name="DiffDiscardLinesDetailNoName" xml:space="preserve">
+    <value>Az ebben a fájlban kijelölt szerkesztések visszaállnak az utolsó előkészített vagy commitolt tartalomra.</value>
+  </data>
+  <data name="DiffDiscardLinesHeading" xml:space="preserve">
+    <value>Elveti a kijelölt sorokat?</value>
+  </data>
+  <data name="DiffDiscardLinesNotice" xml:space="preserve">
+    <value>Ez a művelet nem vonható vissza.</value>
+  </data>
+  <data name="DiffDiscardSelectionButton" xml:space="preserve">
+    <value>Kijelölés elvetése…</value>
+  </data>
+  <data name="DiffFindInDiffName" xml:space="preserve">
+    <value>Keresés a diffben</value>
+  </data>
+  <data name="DiffFindInDiffWatermark" xml:space="preserve">
+    <value>Keresés a diffben</value>
+  </data>
+  <data name="DiffHighlightWordChangesMenu" xml:space="preserve">
+    <value>Szószintű változások kiemelése</value>
+  </data>
+  <data name="DiffHowTheComparisonIsDrawnTooltip" xml:space="preserve">
+    <value>Az összehasonlítás megjelenítési módja</value>
+  </data>
+  <data name="DiffHunkHeaderSummary" xml:space="preserve">
+    <value>Blokkfejléc: {text}</value>
+  </data>
+  <data name="DiffHunkSummary" xml:space="preserve">
+    <value>{number, number}. blokk: {text}</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesName" xml:space="preserve">
+    <value>Szóközváltozások figyelmen kívül hagyása</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesTooltip" xml:space="preserve">
+    <value>Szóközváltozások figyelmen kívül hagyása</value>
+  </data>
+  <data name="DiffNextChangeName" xml:space="preserve">
+    <value>Következő módosítás</value>
+  </data>
+  <data name="DiffNextFileName" xml:space="preserve">
+    <value>Következő fájl</value>
+  </data>
+  <data name="DiffNextMatchName" xml:space="preserve">
+    <value>Következő találat</value>
+  </data>
+  <data name="DiffNoDiffSelectedBody" xml:space="preserve">
+    <value>Válasszon ki egy módosítást a verziók összehasonlításához.</value>
+  </data>
+  <data name="DiffNoDiffSelectedHeading" xml:space="preserve">
+    <value>Nincs kiválasztott diff</value>
+  </data>
+  <data name="DiffPreviousChangeName" xml:space="preserve">
+    <value>Előző módosítás</value>
+  </data>
+  <data name="DiffPreviousFileName" xml:space="preserve">
+    <value>Előző fájl</value>
+  </data>
+  <data name="DiffPreviousMatchName" xml:space="preserve">
+    <value>Előző találat</value>
+  </data>
+  <data name="DiffReadingDiffHeading" xml:space="preserve">
+    <value>Diff olvasása…</value>
+  </data>
+  <data name="DiffRemovedLineSummary" xml:space="preserve">
+    <value>Eltávolított sor ({line}): {text}</value>
+  </data>
+  <data name="DiffShowInvisibleCharactersMenu" xml:space="preserve">
+    <value>Láthatatlan karakterek megjelenítése</value>
+  </data>
+  <data name="DiffShowWholeFileMenu" xml:space="preserve">
+    <value>Teljes fájl megjelenítése</value>
+  </data>
+  <data name="DiffSideAddedNewLine" xml:space="preserve">
+    <value>Hozzáadott új sor ({line}): {text}</value>
+  </data>
+  <data name="DiffSideBySideComparisonName" xml:space="preserve">
+    <value>Egymás melletti összehasonlítás</value>
+  </data>
+  <data name="DiffSideBySideComparisonTooltip" xml:space="preserve">
+    <value>Egymás melletti összehasonlítás</value>
+  </data>
+  <data name="DiffSideBySideDiffLinesName" xml:space="preserve">
+    <value>Egymás melletti diff-sorok</value>
+  </data>
+  <data name="DiffSideContextNewLine" xml:space="preserve">
+    <value>Kontextus, új {line}. sor: {text}</value>
+  </data>
+  <data name="DiffSideContextOldLine" xml:space="preserve">
+    <value>Kontextus, régi {line}. sor: {text}</value>
+  </data>
+  <data name="DiffSideRemovedOldLine" xml:space="preserve">
+    <value>Eltávolított régi sor ({line}): {text}</value>
+  </data>
+  <data name="DiffStageSelectionButton" xml:space="preserve">
+    <value>Kijelölés előkészítése</value>
+  </data>
+  <data name="DiffTruncatedChip" xml:space="preserve">
+    <value>Csonkítva</value>
+  </data>
+  <data name="DiffUnstageSelectionButton" xml:space="preserve">
+    <value>Kijelölés előkészítésének visszavonása</value>
+  </data>
+  <data name="DiffViewLabel" xml:space="preserve">
+    <value>Nézet</value>
+  </data>
+  <data name="DiffViewName" xml:space="preserve">
+    <value>Nézet</value>
+  </data>
+  <data name="DiffWrapLinesMenu" xml:space="preserve">
+    <value>Sortörés</value>
+  </data>
+  <data name="DiscardChangesButton" xml:space="preserve">
+    <value>{count, plural, one {Módosítás elvetése} other {Módosítások elvetése}}</value>
+  </data>
+  <data name="DiscardChangesDetail" xml:space="preserve">
+    <value>{count, plural, one {A(z) „{path}” visszaáll az utolsó előkészített vagy commitolt tartalmára; a nem követett fájl törlődik.} other {A(z) „{path}” és még {more, number} fájl visszaáll az utolsó előkészített vagy commitolt tartalmára; a nem követett fájlok törlődnek.}}</value>
+  </data>
+  <data name="DiscardChangesHeading" xml:space="preserve">
+    <value>{count, plural, one {Elveti ezt a módosítást?} other {Elvet # módosítást?}}</value>
+  </data>
+  <data name="DraftRestoreFailed" xml:space="preserve">
+    <value>Az Asura nem tudta visszaállítani a korábban írt commitüzenetet.</value>
+  </data>
+  <data name="DraftSaveFailed" xml:space="preserve">
+    <value>A commitüzenete még ezen a panelen van, de az Asura nem tudott másolatot menteni róla. A panel bezárása előtt commitolja vagy másolja ki.</value>
+  </data>
+  <data name="EditRemoteTitle" xml:space="preserve">
+    <value>Távoli tároló szerkesztése</value>
+  </data>
+  <data name="ExecutableEmpty" xml:space="preserve">
+    <value>Adjon meg egy parancsnevet (például git) vagy egy teljes útvonalat.</value>
+  </data>
+  <data name="ExecutableHyphen" xml:space="preserve">
+    <value>Adjon meg egy parancsnevet vagy útvonalat. Nem kezdődhet kötőjellel.</value>
+  </data>
+  <data name="ExecutableLineBreak" xml:space="preserve">
+    <value>Egysoros parancsnevet vagy útvonalat adjon meg.</value>
+  </data>
+  <data name="FetchPruneOption" xml:space="preserve">
+    <value>Törölt távoli ágak eltávolítása (prune)</value>
+  </data>
+  <data name="FileHistoryAction" xml:space="preserve">
+    <value>Előzmények megjelenítése</value>
+  </data>
+  <data name="FileHistoryBinary" xml:space="preserve">
+    <value>Bináris fájl. Használja a képösszehasonlítást, vagy mentse ezt a revíziót.</value>
+  </data>
+  <data name="FileHistoryBlameName" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameSegment" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameTab" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryChangesName" xml:space="preserve">
+    <value>Változások</value>
+  </data>
+  <data name="FileHistoryChangesSegment" xml:space="preserve">
+    <value>Változások</value>
+  </data>
+  <data name="FileHistoryChangesTab" xml:space="preserve">
+    <value>Változások</value>
+  </data>
+  <data name="FileHistoryCopyPatchButton" xml:space="preserve">
+    <value>Patch másolása</value>
+  </data>
+  <data name="FileHistoryFileHistoryTitle" xml:space="preserve">
+    <value>Fájlelőzmények</value>
+  </data>
+  <data name="FileHistoryFileName" xml:space="preserve">
+    <value>Fájl</value>
+  </data>
+  <data name="FileHistoryFileRevisionsName" xml:space="preserve">
+    <value>Fájlrevíziók</value>
+  </data>
+  <data name="FileHistoryFileSegment" xml:space="preserve">
+    <value>Fájl</value>
+  </data>
+  <data name="FileHistoryFileTab" xml:space="preserve">
+    <value>Fájl</value>
+  </data>
+  <data name="FileHistoryFolder" xml:space="preserve">
+    <value>Mappaelőzmények. Válasszon ki egy fájlt a Git-fában a rögzített tartalmának vagy a blame-adatoknak a megtekintéséhez.</value>
+  </data>
+  <data name="FileHistoryFormDetail" xml:space="preserve">
+    <value>Egy követett fájl követése az átnevezéseken keresztül.</value>
+  </data>
+  <data name="FileHistoryFormTitle" xml:space="preserve">
+    <value>Fájlelőzmények</value>
+  </data>
+  <data name="FileHistoryHistoryOfSelectedLinesButton" xml:space="preserve">
+    <value>Kijelölt sorok előzményei…</value>
+  </data>
+  <data name="FileHistoryLineAttributionName" xml:space="preserve">
+    <value>Sorok szerzősége</value>
+  </data>
+  <data name="FileHistoryLoadMoreRevisionsButton" xml:space="preserve">
+    <value>További revíziók betöltése</value>
+  </data>
+  <data name="FileHistoryOpenResponsibleCommitName" xml:space="preserve">
+    <value>Felelős commit megnyitása</value>
+  </data>
+  <data name="FileHistoryRevisionViewName" xml:space="preserve">
+    <value>Revízió nézet</value>
+  </data>
+  <data name="FileHistorySaveRevisionButton" xml:space="preserve">
+    <value>Revízió mentése…</value>
+  </data>
+  <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
+    <value>Commit megjelenítése a panelen</value>
+  </data>
+  <data name="FileHistoryStartingRevisionName" xml:space="preserve">
+    <value>Fájlelőzmények kezdő revíziója</value>
+  </data>
+  <data name="FileHistorySubtitle" xml:space="preserve">
+    <value>Revíziók követése, módosítások összehasonlítása és sorok visszakövetése a commitjaikig.</value>
+  </data>
+  <data name="FilePathField" xml:space="preserve">
+    <value>Fájlútvonal</value>
+  </data>
+  <data name="FirstLineField" xml:space="preserve">
+    <value>Első sor</value>
+  </data>
+  <data name="FolderPickerChooseButton" xml:space="preserve">
+    <value>Kiválasztás</value>
+  </data>
+  <data name="FolderSummaryCollapsed" xml:space="preserve">
+    <value>{path} mappa, összecsukva</value>
+  </data>
+  <data name="FolderSummaryExpanded" xml:space="preserve">
+    <value>{path} mappa, kibontva</value>
+  </data>
+  <data name="ForcePushConfirm" xml:space="preserve">
+    <value>Kényszerített push</value>
+  </data>
+  <data name="ForcePushDetail" xml:space="preserve">
+    <value>A(z) {source} felülírja a távoli ágat. A távoli ágon lévő, ebben nem szereplő commitok el lesznek távolítva az ágról.</value>
+  </data>
+  <data name="ForcePushEllipsisAction" xml:space="preserve">
+    <value>Kényszerített push…</value>
+  </data>
+  <data name="ForcePushExpectedNotice" xml:space="preserve">
+    <value>Várt távoli revízió: {sha}. A Git elutasítja a pusht, ha ez a revízió megváltozik.</value>
+  </data>
+  <data name="ForcePushHeading" xml:space="preserve">
+    <value>Kényszerített push ide: „{remote}/{branch}”?</value>
+  </data>
+  <data name="ForcePushNeedsDestination" xml:space="preserve">
+    <value>A force-with-lease módhoz célág szükséges, hogy ellenőrizhesse a várt távoli revíziót.</value>
+  </data>
+  <data name="ForcePushNewBranchNotice" xml:space="preserve">
+    <value>Az ág még nem létezik a távoli tárolón. A Git elutasítja a pusht, ha addig megjelenik.</value>
+  </data>
+  <data name="GitFlowActionContinue" xml:space="preserve">
+    <value>Folytatás</value>
+  </data>
+  <data name="GitFlowActionDiscardFinish" xml:space="preserve">
+    <value>Befejezés elvetése</value>
+  </data>
+  <data name="GitFlowActionFinish" xml:space="preserve">
+    <value>Befejezés</value>
+  </data>
+  <data name="GitFlowActionHeading" xml:space="preserve">
+    <value>{action, select, Initialize {Inicializálja ezt: {topic}?} Start {Elindítja ezt: {topic}?} Finish {Befejezi ezt: {topic}?} Publish {Közzéteszi ezt: {topic}?} CancelFinish {Elveti a befejezést ehhez: {topic}?} other {Folytatja ezt: {topic}?}}</value>
+  </data>
+  <data name="GitFlowActionInitialize" xml:space="preserve">
+    <value>Inicializálás</value>
+  </data>
+  <data name="GitFlowActionPublish" xml:space="preserve">
+    <value>Közzététel</value>
+  </data>
+  <data name="GitFlowActionStart" xml:space="preserve">
+    <value>Indítás</value>
+  </data>
+  <data name="GitFlowBranchKindField" xml:space="preserve">
+    <value>Ág típusa</value>
+  </data>
+  <data name="GitFlowCompletedSteps" xml:space="preserve">
+    <value>{total, plural, one {# lépésből {completed, number} már befejeződött.} other {# lépésből {completed, number} már befejeződött.}}</value>
+  </data>
+  <data name="GitFlowDevelopBranchField" xml:space="preserve">
+    <value>Fejlesztési ág</value>
+  </data>
+  <data name="GitFlowDiscardPendingHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Elveti a(z) „{name}” feature függőben lévő befejezését?} Release {Elveti a(z) „{name}” kiadás függőben lévő befejezését?} Hotfix {Elveti a(z) „{name}” hotfix függőben lévő befejezését?} other {Elveti a(z) „{name}” ág függőben lévő befejezését?}}</value>
+  </data>
+  <data name="GitFlowDiscardPendingNotice" xml:space="preserve">
+    <value>Ez elveti a mentett befejezési tervet. A befejezett összeolvasztások és címkék megmaradnak. Az aktív Git-műveleteket külön szakítsa meg.</value>
+  </data>
+  <data name="GitFlowDiscardPlanConfirm" xml:space="preserve">
+    <value>Terv elvetése</value>
+  </data>
+  <data name="GitFlowFeaturePrefixField" xml:space="preserve">
+    <value>Feature-előtag</value>
+  </data>
+  <data name="GitFlowFormDetail" xml:space="preserve">
+    <value>A befejezés a feature-ágakat a develop ágba olvasztja. A kiadás vagy hotfix befejezése a main ágba is beolvaszt, és verziócímkét hoz létre. Minden lépés hiba esetén leáll; folytatás előtt oldja fel az ütközéseket.</value>
+  </data>
+  <data name="GitFlowFormTitle" xml:space="preserve">
+    <value>{action, select, Initialize {Git Flow · Inicializálás} Start {Git Flow · Indítás} Finish {Git Flow · Befejezés} Publish {Git Flow · Közzététel} CancelFinish {Git Flow · Befejezés elvetése} other {Git Flow · Folytatás}}</value>
+  </data>
+  <data name="GitFlowHotfixPrefixField" xml:space="preserve">
+    <value>Hotfix-előtag</value>
+  </data>
+  <data name="GitFlowKindFeature" xml:space="preserve">
+    <value>Feature</value>
+  </data>
+  <data name="GitFlowKindHotfix" xml:space="preserve">
+    <value>Hotfix</value>
+  </data>
+  <data name="GitFlowKindRelease" xml:space="preserve">
+    <value>Kiadás</value>
+  </data>
+  <data name="GitFlowMainBranchField" xml:space="preserve">
+    <value>Fő ág</value>
+  </data>
+  <data name="GitFlowNameField" xml:space="preserve">
+    <value>Név / verzió</value>
+  </data>
+  <data name="GitFlowPendingLabel" xml:space="preserve">
+    <value>{kind, select, Feature {Git Flow befejezés · Feature {name} · {completed}/{total} lépés kész} Release {Git Flow befejezés · Release {name} · {completed}/{total} lépés kész} Hotfix {Git Flow befejezés · Hotfix {name} · {completed}/{total} lépés kész} other {Git Flow befejezés · {identifier} {name} · {completed}/{total} lépés kész}}</value>
+  </data>
+  <data name="GitFlowPendingReadFailed" xml:space="preserve">
+    <value>Nem sikerült beolvasni a Git Flow-befejezést</value>
+  </data>
+  <data name="GitFlowPreviewNotice" xml:space="preserve">
+    <value>Tároló: {path}
+A Git Flow hiba esetén leáll. A mentett terv folytatása előtt oldja fel és folytassa az aktív összeolvasztást.</value>
+  </data>
+  <data name="GitFlowReleasePrefixField" xml:space="preserve">
+    <value>Kiadási előtag</value>
+  </data>
+  <data name="GitFlowRemoteField" xml:space="preserve">
+    <value>Közzétételi távoli tároló</value>
+  </data>
+  <data name="GitFlowResumeFinishConfirm" xml:space="preserve">
+    <value>Befejezés folytatása</value>
+  </data>
+  <data name="GitFlowResumeHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Folytatja a(z) „{name}” feature befejezését?} Release {Folytatja a(z) „{name}” kiadás befejezését?} Hotfix {Folytatja a(z) „{name}” hotfix befejezését?} other {Folytatja a(z) „{name}” ág befejezését?}}</value>
+  </data>
+  <data name="GitFlowReviewAction" xml:space="preserve">
+    <value>Lépések áttekintése…</value>
+  </data>
+  <data name="GitFlowReviewedSource" xml:space="preserve">
+    <value>Ellenőrzött forrás: {revision}</value>
+  </data>
+  <data name="GitFlowStepCheckOut" xml:space="preserve">
+    <value>Átváltás a(z) {branch} ágra</value>
+  </data>
+  <data name="GitFlowStepCompleted" xml:space="preserve">
+    <value>Befejezve · {step}</value>
+  </data>
+  <data name="GitFlowStepConfigure" xml:space="preserve">
+    <value>Git Flow beállítása: fő ág {main}, fejlesztési ág {develop}</value>
+  </data>
+  <data name="GitFlowStepCreateDevelop" xml:space="preserve">
+    <value>{develop} létrehozása innen: {main}, ha még nem létezik</value>
+  </data>
+  <data name="GitFlowStepCreateTopic" xml:space="preserve">
+    <value>{topic} létrehozása és átváltás rá innen: {start}</value>
+  </data>
+  <data name="GitFlowStepDeleteBranch" xml:space="preserve">
+    <value>A(z) {topic} helyi ág törlése</value>
+  </data>
+  <data name="GitFlowStepMerge" xml:space="preserve">
+    <value>{topic} összeolvasztása a(z) {branch} ágba összeolvasztási committal</value>
+  </data>
+  <data name="GitFlowStepPublish" xml:space="preserve">
+    <value>{topic} feltöltése ide: {remote} és upstream beállítása</value>
+  </data>
+  <data name="GitFlowStepTag" xml:space="preserve">
+    <value>Annotált címke ({name}) létrehozása a befejezett main összeolvasztásnál</value>
+  </data>
+  <data name="GitHostingProviderGitHub" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="GitHostingProviderGitLab" xml:space="preserve">
+    <value>GitLab</value>
+  </data>
+  <data name="GitRebaseActionDrop" xml:space="preserve">
+    <value>Elvetés</value>
+  </data>
+  <data name="GitRebaseActionEdit" xml:space="preserve">
+    <value>Szerkesztés</value>
+  </data>
+  <data name="GitRebaseActionFixup" xml:space="preserve">
+    <value>Fixup</value>
+  </data>
+  <data name="GitRebaseActionPick" xml:space="preserve">
+    <value>Megtartás</value>
+  </data>
+  <data name="GitRebaseActionReword" xml:space="preserve">
+    <value>Üzenet átírása</value>
+  </data>
+  <data name="GitRebaseActionSquash" xml:space="preserve">
+    <value>Összevonás</value>
+  </data>
+  <data name="HistoryActionNotice" xml:space="preserve">
+    <value>Ez a művelet az aktuálisan kivett ágra ({branch}) vonatkozik. Az esetleges ütközések a panelen maradnak feloldásra.</value>
+  </data>
+  <data name="HistoryConfirmHeading" xml:space="preserve">
+    <value>{action, select, SoftReset {{count, plural, =1 {Soft reset: {sha}?} other {Soft reset (# commit)?}}} MixedReset {{count, plural, =1 {Mixed reset: {sha}?} other {Mixed reset (# commit)?}}} HardReset {{count, plural, =1 {Hard reset: {sha}?} other {Hard reset (# commit)?}}} CherryPick {{count, plural, =1 {Cherry-pick: {sha}?} other {Cherry-pick (# commit)?}}} Checkout {{count, plural, =1 {Átváltás erre: {sha}?} other {Átváltás (# commit)?}}} other {{count, plural, =1 {Revert: {sha}?} other {Revert (# commit)?}}}}</value>
+  </data>
+  <data name="HistoryConfirmVerb" xml:space="preserve">
+    <value>{action, select, SoftReset {Soft reset} MixedReset {Mixed reset} HardReset {Hard reset} CherryPick {Cherry-pick} Checkout {Átváltás} other {Revert}}</value>
+  </data>
+  <data name="HostingAccountRemoved" xml:space="preserve">
+    <value>Fiók eltávolítva az Asurából.</value>
+  </data>
+  <data name="HostingCloneRepositoryButton" xml:space="preserve">
+    <value>Tároló klónozása…</value>
+  </data>
+  <data name="HostingCloneTitle" xml:space="preserve">
+    <value>{name} klónozása</value>
+  </data>
+  <data name="HostingEnterApiAddress" xml:space="preserve">
+    <value>Adja meg a szolgáltató HTTPS API-alap URL-jét.</value>
+  </data>
+  <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
+    <value>Tárhelyszolgáltatói tárolók szűrése</value>
+  </data>
+  <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
+    <value>Tárolók szűrése</value>
+  </data>
+  <data name="HostingHostingAccountName" xml:space="preserve">
+    <value>Tárhelyszolgáltatói fiók</value>
+  </data>
+  <data name="HostingHostingProviderName" xml:space="preserve">
+    <value>Tárhelyszolgáltató</value>
+  </data>
+  <data name="HostingHostingRepositoriesName" xml:space="preserve">
+    <value>Tárhelyszolgáltatói tárolók</value>
+  </data>
+  <data name="HostingLoadHint" xml:space="preserve">
+    <value>Válassza a Tárolók betöltése lehetőséget a fiók tárolóinak listázásához.</value>
+  </data>
+  <data name="HostingLoadMoreButton" xml:space="preserve">
+    <value>Továbbiak betöltése</value>
+  </data>
+  <data name="HostingLoadRepositoriesButton" xml:space="preserve">
+    <value>Tárolók betöltése</value>
+  </data>
+  <data name="HostingLoadStarredHint" xml:space="preserve">
+    <value>Válassza a Tárolók betöltése lehetőséget a fiók csillagozott tárolóinak listázásához.</value>
+  </data>
+  <data name="HostingNoMatches" xml:space="preserve">
+    <value>Egyetlen tároló sem felel meg ennek: „{filter}”.</value>
+  </data>
+  <data name="HostingNoRepositories" xml:space="preserve">
+    <value>Ehhez a fiókhoz nem tartoznak tárolók.</value>
+  </data>
+  <data name="HostingNoStarred" xml:space="preserve">
+    <value>Ez a fiók még nem csillagozott egyetlen tárolót sem.</value>
+  </data>
+  <data name="HostingPrivateLabel" xml:space="preserve">
+    <value>Privát</value>
+  </data>
+  <data name="HostingProviderAPIBaseURLName" xml:space="preserve">
+    <value>Szolgáltató API-alap URL-je</value>
+  </data>
+  <data name="HostingRemoveAccountButton" xml:space="preserve">
+    <value>Fiók eltávolítása…</value>
+  </data>
+  <data name="HostingRemoveAccountConfirm" xml:space="preserve">
+    <value>Fiók eltávolítása</value>
+  </data>
+  <data name="HostingRemoveAccountDetail" xml:space="preserve">
+    <value>Az Asura elfelejti ezt a(z) {provider}-fiókot, és törli a tokenjét innen: {store}.</value>
+  </data>
+  <data name="HostingRemoveAccountHeading" xml:space="preserve">
+    <value>Eltávolítja a(z) „{username}” fiókot az Asurából?</value>
+  </data>
+  <data name="HostingRemoveAccountNotice" xml:space="preserve">
+    <value>A szolgáltatónál lévő fiók nem változik. A visszaadáshoz jelentkezzen be újra.</value>
+  </data>
+  <data name="HostingRepositoriesMoreAvailable" xml:space="preserve">
+    <value>{repositories} · további elemek érhetők el</value>
+  </data>
+  <data name="HostingRequestCanceled" xml:space="preserve">
+    <value>A tárolólekérés megszakadt vagy időtúllépés miatt leállt.</value>
+  </data>
+  <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
+    <value>Mentett tárhelyszolgáltatói fiók</value>
+  </data>
+  <data name="HostingSignInButton" xml:space="preserve">
+    <value>Bejelentkezés…</value>
+  </data>
+  <data name="HostingSignInHint" xml:space="preserve">
+    <value>Jelentkezzen be egy tárhelyszolgáltatói fiókba a tárolók listázásához.</value>
+  </data>
+  <data name="HostingStarredOnlyOption" xml:space="preserve">
+    <value>Csak csillagozottak</value>
+  </data>
+  <data name="HostingSubtitle" xml:space="preserve">
+    <value>Böngésszen a fiókja tárolói és csillagozott projektjei között. A hitelesítő adatok itt maradnak: {store}, a kérések pedig a kapcsolat hálózati útvonalát használják.</value>
+  </data>
+  <data name="HostingTitle" xml:space="preserve">
+    <value>Tárhelyszolgáltatói fiókok és tárolók</value>
+  </data>
+  <data name="IdentityFormDetail" xml:space="preserve">
+    <value>Ezek az érvényben lévő Git-beállítások, beleértve a globális értékeket is. A tárolószintű felülbírálások csak erre a tárolóra vonatkoznak. Ha az aláírás sikertelen, a commitüzenet megmarad.</value>
+  </data>
+  <data name="IdentityFormTitle" xml:space="preserve">
+    <value>Tárolóazonosság és aláírás</value>
+  </data>
+  <data name="IdentityInheritGlobal" xml:space="preserve">
+    <value>Globális beállítások öröklése</value>
+  </data>
+  <data name="IdentityRepositoryOverrides" xml:space="preserve">
+    <value>Tárolószintű felülbírálások</value>
+  </data>
+  <data name="IdentitySourceField" xml:space="preserve">
+    <value>Beállítások forrása</value>
+  </data>
+  <data name="IgnoreFilesAction" xml:space="preserve">
+    <value>Hozzáadás a .gitignore fájlhoz</value>
+  </data>
+  <data name="IgnoreFilesFormDetail" xml:space="preserve">
+    <value>A minta hozzáfűzése a .gitignore fájlhoz. A már követett fájlok továbbra is követettek maradnak.</value>
+  </data>
+  <data name="IgnoreFilesFormTitle" xml:space="preserve">
+    <value>Munkafájlok figyelmen kívül hagyása</value>
+  </data>
+  <data name="IgnorePatternField" xml:space="preserve">
+    <value>Figyelmen kívül hagyási minta</value>
+  </data>
+  <data name="ImageDiffChangedPixels" xml:space="preserve">
+    <value>Megváltozott képpontok a megjelenített előnézetben, az átlátszóságot is beleértve</value>
+  </data>
+  <data name="ImageDiffComparing" xml:space="preserve">
+    <value>Előnézeti képpontok összehasonlítása…</value>
+  </data>
+  <data name="ImageDiffComparisonUnavailable" xml:space="preserve">
+    <value>A képpont-összehasonlításhoz azonos méretek és legfeljebb négymillió képpont szükséges.</value>
+  </data>
+  <data name="ImageDiffDescription" xml:space="preserve">
+    <value>{width} × {height}, {bytes, plural, one {# bájt} other {# bájt}} · {format}</value>
+  </data>
+  <data name="ImageDiffDownloadLFSObjectsButton" xml:space="preserve">
+    <value>LFS-objektumok letöltése</value>
+  </data>
+  <data name="ImageDiffFormatFallback" xml:space="preserve">
+    <value>kép</value>
+  </data>
+  <data name="ImageDiffImageComparisonModeName" xml:space="preserve">
+    <value>Kép-összehasonlítási mód</value>
+  </data>
+  <data name="ImageDiffImageOverlayOpacityName" xml:space="preserve">
+    <value>Képátfedés átlátszatlansága</value>
+  </data>
+  <data name="ImageDiffImageZoomName" xml:space="preserve">
+    <value>Képnagyítás</value>
+  </data>
+  <data name="ImageDiffInfo" xml:space="preserve">
+    <value>Előtte: {before} · Utána: {after}</value>
+  </data>
+  <data name="ImageDiffLfsPointer" xml:space="preserve">
+    <value>Git LFS-ben, nincs letöltve</value>
+  </data>
+  <data name="ImageDiffModeOnionSkin" xml:space="preserve">
+    <value>Hagymahéj</value>
+  </data>
+  <data name="ImageDiffModePixelDifference" xml:space="preserve">
+    <value>Képpont-különbség</value>
+  </data>
+  <data name="ImageDiffModeSideBySide" xml:space="preserve">
+    <value>Egymás mellett</value>
+  </data>
+  <data name="ImageDiffModeSwipe" xml:space="preserve">
+    <value>Csúsztatás</value>
+  </data>
+  <data name="ImageDiffNoPreview" xml:space="preserve">
+    <value>túl nagy az előnézethez, vagy nem támogatott képformátum</value>
+  </data>
+  <data name="ImageDiffNone" xml:space="preserve">
+    <value>nincs</value>
+  </data>
+  <data name="ImageDiffUnreadable" xml:space="preserve">
+    <value>Ez a fájl nem jeleníthető meg képként. Ha Git LFS-ben van tárolva, töltse le az Eszközök › Git LFS › Kivett objektumok letöltése menüponttal.</value>
+  </data>
+  <data name="IncomingRevisionField" xml:space="preserve">
+    <value>Bejövő revízió</value>
+  </data>
+  <data name="InitAction" xml:space="preserve">
+    <value>Inicializálás</value>
+  </data>
+  <data name="InitChooseFolderTitle" xml:space="preserve">
+    <value>Mappa kiválasztása az inicializáláshoz</value>
+  </data>
+  <data name="InitFormTitle" xml:space="preserve">
+    <value>Tároló inicializálása</value>
+  </data>
+  <data name="InitialBranchField" xml:space="preserve">
+    <value>Kezdeti ág</value>
+  </data>
+  <data name="IssueActionNotStarted" xml:space="preserve">
+    <value>A Git-művelet nem indult el</value>
+  </data>
+  <data name="IssueBrowseRepositories" xml:space="preserve">
+    <value>Nem sikerült böngészni a tárolókat</value>
+  </data>
+  <data name="IssueChooseLines" xml:space="preserve">
+    <value>Sorok kiválasztása</value>
+  </data>
+  <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
+    <value>A tároló klónozva, de a hitelesítő adatok mentése nem sikerült</value>
+  </data>
+  <data name="IssueCloneRepository" xml:space="preserve">
+    <value>Nem sikerült klónozni a tárolót</value>
+  </data>
+  <data name="IssueCommitSavedPushFailed" xml:space="preserve">
+    <value>Commit mentve; a push sikertelen</value>
+  </data>
+  <data name="IssueCompareRevisions" xml:space="preserve">
+    <value>Nem sikerült összehasonlítani a revíziókat</value>
+  </data>
+  <data name="IssueCreateRepository" xml:space="preserve">
+    <value>Nem sikerült létrehozni a tárolót</value>
+  </data>
+  <data name="IssueDraftStorage" xml:space="preserve">
+    <value>A piszkozattároló nem érhető el</value>
+  </data>
+  <data name="IssueExportStash" xml:space="preserve">
+    <value>Nem sikerült exportálni a stasht</value>
+  </data>
+  <data name="IssueFindCommit" xml:space="preserve">
+    <value>Nem sikerült megtalálni a commitot</value>
+  </data>
+  <data name="IssueGitUnavailable" xml:space="preserve">
+    <value>A Git nem érhető el</value>
+  </data>
+  <data name="IssueInitializeRepository" xml:space="preserve">
+    <value>Nem sikerült inicializálni a tárolót</value>
+  </data>
+  <data name="IssueInspectStash" xml:space="preserve">
+    <value>Nem sikerült megvizsgálni a stasht</value>
+  </data>
+  <data name="IssueOpenRepository" xml:space="preserve">
+    <value>Nem sikerült megnyitni a tárolót</value>
+  </data>
+  <data name="IssueOperationCanceled" xml:space="preserve">
+    <value>Git-művelet megszakítva</value>
+  </data>
+  <data name="IssueOperationCanceledDetail" xml:space="preserve">
+    <value>A művelet megszakítva. A tároló frissült; újrapróbálkozás előtt ellenőrizd az állapotát.</value>
+  </data>
+  <data name="IssueOperationFailed" xml:space="preserve">
+    <value>A Git-művelet sikertelen</value>
+  </data>
+  <data name="IssuePatchIncomplete" xml:space="preserve">
+    <value>A patch hiányos</value>
+  </data>
+  <data name="IssuePlanRebase" xml:space="preserve">
+    <value>Nem sikerült megtervezni a rebase-t</value>
+  </data>
+  <data name="IssuePrepareRebase" xml:space="preserve">
+    <value>Nem lehet előkészíteni a rebase-t</value>
+  </data>
+  <data name="IssueReadCommit" xml:space="preserve">
+    <value>Nem sikerült beolvasni a commitot</value>
+  </data>
+  <data name="IssueReadConflict" xml:space="preserve">
+    <value>Nem sikerült beolvasni az ütközést</value>
+  </data>
+  <data name="IssueReadDiff" xml:space="preserve">
+    <value>Nem sikerült beolvasni a diffet</value>
+  </data>
+  <data name="IssueReadFile" xml:space="preserve">
+    <value>Nem sikerült beolvasni a fájlt</value>
+  </data>
+  <data name="IssueReadGitFlowSettings" xml:space="preserve">
+    <value>Nem sikerült beolvasni a Git Flow-beállításokat</value>
+  </data>
+  <data name="IssueReadHistory" xml:space="preserve">
+    <value>Nem sikerült beolvasni az előzményeket</value>
+  </data>
+  <data name="IssueReadIdentity" xml:space="preserve">
+    <value>Nem sikerült beolvasni a Git-identitást</value>
+  </data>
+  <data name="IssueReadOperationState" xml:space="preserve">
+    <value>Nem sikerült beolvasni a művelet állapotát</value>
+  </data>
+  <data name="IssueReadPatch" xml:space="preserve">
+    <value>Nem sikerült beolvasni a patchet</value>
+  </data>
+  <data name="IssueReadRebaseHead" xml:space="preserve">
+    <value>Nem sikerült beolvasni a rebase HEAD-et</value>
+  </data>
+  <data name="IssueReadRebaseMessage" xml:space="preserve">
+    <value>Nem sikerült beolvasni a rebase commitüzenetét</value>
+  </data>
+  <data name="IssueReadRebaseRange" xml:space="preserve">
+    <value>Nem sikerült beolvasni a rebase tartományát</value>
+  </data>
+  <data name="IssueReadReflog" xml:space="preserve">
+    <value>Nem sikerült beolvasni a reflogot</value>
+  </data>
+  <data name="IssueReadStagedChanges" xml:space="preserve">
+    <value>Nem sikerült beolvasni az előkészített változásokat</value>
+  </data>
+  <data name="IssueReadStatistics" xml:space="preserve">
+    <value>Nem sikerült beolvasni a statisztikákat</value>
+  </data>
+  <data name="IssueReadTree" xml:space="preserve">
+    <value>Nem sikerült beolvasni a fát</value>
+  </data>
+  <data name="IssueRecentRepositories" xml:space="preserve">
+    <value>A legutóbbi tárolók nem érhetők el</value>
+  </data>
+  <data name="IssueRepositoryCreationCanceled" xml:space="preserve">
+    <value>A tároló létrehozása megszakítva</value>
+  </data>
+  <data name="IssueSearchHistory" xml:space="preserve">
+    <value>Nem sikerült keresni az előzményekben</value>
+  </data>
+  <data name="IssueStagedDiffTooLarge" xml:space="preserve">
+    <value>Az előkészített diff túl nagy</value>
+  </data>
+  <data name="IssueStashNoNewFiles" xml:space="preserve">
+    <value>Ehhez a stashhez nem tartozik új fájlokat tartalmazó revízió</value>
+  </data>
+  <data name="IssueTrustRepository" xml:space="preserve">
+    <value>Nem sikerült megbízhatóként megjelölni a tárolót</value>
+  </data>
+  <data name="LastLineField" xml:space="preserve">
+    <value>Utolsó sor</value>
+  </data>
+  <data name="LfsChangedFilesSegment" xml:space="preserve">
+    <value>Módosított fájlok</value>
+  </data>
+  <data name="LfsChangedLFSFilesName" xml:space="preserve">
+    <value>Módosított LFS-fájlok</value>
+  </data>
+  <data name="LfsChangedLFSFilesTab" xml:space="preserve">
+    <value>Módosított LFS-fájlok</value>
+  </data>
+  <data name="LfsEnterPath" xml:space="preserve">
+    <value>Add meg a zárolandó fájl elérési útját.</value>
+  </data>
+  <data name="LfsFilePathToLockName" xml:space="preserve">
+    <value>Zárolandó fájl elérési útja</value>
+  </data>
+  <data name="LfsFilePathToLockWatermark" xml:space="preserve">
+    <value>Zárolandó fájl elérési útja</value>
+  </data>
+  <data name="LfsForceUnlockConfirm" xml:space="preserve">
+    <value>Kényszerített feloldás</value>
+  </data>
+  <data name="LfsForceUnlockDetail" xml:space="preserve">
+    <value>Tulajdonos: {owner}
+Zárolási azonosító: {id}
+Távoli tároló: {remote}</value>
+  </data>
+  <data name="LfsForceUnlockHeading" xml:space="preserve">
+    <value>Kényszerítetten feloldod a(z) „{path}” zárolását?</value>
+  </data>
+  <data name="LfsForceUnlockNotice" xml:space="preserve">
+    <value>Ez akkor is eltávolítja a zárolást, ha másik fiók a tulajdonosa, így az adott személy fájlon végzett munkája már nem lesz védett.</value>
+  </data>
+  <data name="LfsForceUnlockSelectedButton" xml:space="preserve">
+    <value>Kijelöltek kényszerített feloldása…</value>
+  </data>
+  <data name="LfsLFSRemoteName" xml:space="preserve">
+    <value>LFS távoli tároló</value>
+  </data>
+  <data name="LfsLFSStatusAndPendingUploadsName" xml:space="preserve">
+    <value>LFS-állapot és függőben lévő feltöltések</value>
+  </data>
+  <data name="LfsLFSViewName" xml:space="preserve">
+    <value>LFS-nézet</value>
+  </data>
+  <data name="LfsLockChangeFailed" xml:space="preserve">
+    <value>Nem sikerült módosítani a zárolást. Frissíts, majd próbáld újra.</value>
+  </data>
+  <data name="LfsLockFileButton" xml:space="preserve">
+    <value>Fájl zárolása</value>
+  </data>
+  <data name="LfsLockIdTooltip" xml:space="preserve">
+    <value>Zárolási azonosító: {id}</value>
+  </data>
+  <data name="LfsLockOther" xml:space="preserve">
+    <value>Másik fiók zárolása</value>
+  </data>
+  <data name="LfsLockOwnerUnknown" xml:space="preserve">
+    <value>Ismeretlen tulajdonos</value>
+  </data>
+  <data name="LfsLockYours" xml:space="preserve">
+    <value>Saját zárolás</value>
+  </data>
+  <data name="LfsLocksName" xml:space="preserve">
+    <value>Zárolások</value>
+  </data>
+  <data name="LfsLocksSegment" xml:space="preserve">
+    <value>Zárolások</value>
+  </data>
+  <data name="LfsLocksTab" xml:space="preserve">
+    <value>Zárolások</value>
+  </data>
+  <data name="LfsNoLocks" xml:space="preserve">
+    <value>Nincsenek zárolások ezen a távoli tárolón.</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryName" xml:space="preserve">
+    <value>Függőben lévő feltöltések és összegzés</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryTab" xml:space="preserve">
+    <value>Függőben lévő feltöltések és összegzés</value>
+  </data>
+  <data name="LfsSubtitle" xml:space="preserve">
+    <value>A zárolások ellenőrzése a távoli tárolón történik. Csak a fiókod tulajdonában lévő fájlok zárolását oldhatod fel.</value>
+  </data>
+  <data name="LfsSummarySegment" xml:space="preserve">
+    <value>Összegzés</value>
+  </data>
+  <data name="LfsTitle" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="LfsUnlockSelectedButton" xml:space="preserve">
+    <value>Kijelöltek feloldása</value>
+  </data>
+  <data name="LfsVerifiedLFSLocksName" xml:space="preserve">
+    <value>Ellenőrzött LFS-zárolások</value>
+  </data>
+  <data name="LineHistoryFormDetail" xml:space="preserve">
+    <value>Kövesd nyomon ezeket a sorokat a(z) {path} fájlban a kiválasztott revíziótól.</value>
+  </data>
+  <data name="LineHistoryFormTitle" xml:space="preserve">
+    <value>Sorelőzmények</value>
+  </data>
+  <data name="LineNumberTooSmall" xml:space="preserve">
+    <value>Adj meg legalább 1-es sorszámot.</value>
+  </data>
+  <data name="LineRangePathEmpty" xml:space="preserve">
+    <value>Add meg a tárolóban lévő egyik fájl elérési útját.</value>
+  </data>
+  <data name="LineRangePathOutside" xml:space="preserve">
+    <value>Add meg a fájl tárolón belüli elérési útját, például: src/app.cs.</value>
+  </data>
+  <data name="LineRangeReversed" xml:space="preserve">
+    <value>Adj meg az első sorral egyező vagy annál nagyobb utolsó sort.</value>
+  </data>
+  <data name="LinesNotSelectedDetail" xml:space="preserve">
+    <value>Előbb válassz ki módosított sorokat vagy egy hunk fejlécet.</value>
+  </data>
+  <data name="LocalBranchField" xml:space="preserve">
+    <value>Helyi ág</value>
+  </data>
+  <data name="LocalConnectionName" xml:space="preserve">
+    <value>Helyi</value>
+  </data>
+  <data name="MainlineAction" xml:space="preserve">
+    <value>Szülő használata</value>
+  </data>
+  <data name="MainlineField" xml:space="preserve">
+    <value>Főági (mainline) szülő</value>
+  </data>
+  <data name="MainlineFormDetail" xml:space="preserve">
+    <value>A változások kiszámítása minden kiválasztott merge commit ezen szülőjéhez képest történik. Az 1. szülő azt az ágat követi, amelybe az összeolvasztás történt. A kiválasztott commitok egy sorozatként futnak le, és ütközés esetén megállnak.</value>
+  </data>
+  <data name="MainlineFormTitle" xml:space="preserve">
+    <value>Összeolvasztási szülő kiválasztása</value>
+  </data>
+  <data name="MainlineRootCommitDetail" xml:space="preserve">
+    <value>Egy gyökércommit és merge commitok nem osztozhatnak a főági szülőválasztáson. A gyökércommitot külön alkalmazd.</value>
+  </data>
+  <data name="MainlineRootCommitTitle" xml:space="preserve">
+    <value>Válassz másik commitsorozatot</value>
+  </data>
+  <data name="MergeAction" xml:space="preserve">
+    <value>Összeolvasztás</value>
+  </data>
+  <data name="MergeBranchField" xml:space="preserve">
+    <value>Összeolvasztandó ág</value>
+  </data>
+  <data name="MergeFormDetail" xml:space="preserve">
+    <value>Ez beleolvaszt az aktuális ágba, és újraírja a munkakönyvtárat. Az ütköző fájlok ütközésként megjelölve maradnak, amíg fel nem oldod és nem commitolod őket.</value>
+  </data>
+  <data name="MergeFormTitle" xml:space="preserve">
+    <value>Összeolvasztás ebbe: „{branch}”</value>
+  </data>
+  <data name="MessageField" xml:space="preserve">
+    <value>Üzenet</value>
+  </data>
+  <data name="NetworkAction" xml:space="preserve">
+    <value>{action, select, Fetch {Fetch} Pull {Pull} other {Push}}</value>
+  </data>
+  <data name="NetworkFormDetail" xml:space="preserve">
+    <value>Tároló: {path}. Folytatás előtt ellenőrizd a forrást és a célt.</value>
+  </data>
+  <data name="NetworkIncludeTagsOption" xml:space="preserve">
+    <value>Címkék belefoglalása</value>
+  </data>
+  <data name="NewBranchDescription" xml:space="preserve">
+    <value>Az ág a HEAD-nél jön létre, és azonnal kijelölésre kerül. A Git ellenőrzi a nevet.</value>
+  </data>
+  <data name="NewBranchNameField" xml:space="preserve">
+    <value>Új ág neve (nem kötelező)</value>
+  </data>
+  <data name="NewBranchTitle" xml:space="preserve">
+    <value>Új ág</value>
+  </data>
+  <data name="NoLinkedWorktreesDetail" xml:space="preserve">
+    <value>Ennek a tárolónak csak a fő worktree-je van meg, amelyet a Git nem zárol és nem távolít el. Előbb adj hozzá egy worktree-t.</value>
+  </data>
+  <data name="NoLinkedWorktreesTitle" xml:space="preserve">
+    <value>Nincs csatolt worktree</value>
+  </data>
+  <data name="OpenContextFileMissing" xml:space="preserve">
+    <value>A kiválasztott fájl nincs az aktuális munkakönyvtárban.</value>
+  </data>
+  <data name="OpenContextNoRepository" xml:space="preserve">
+    <value>Nyiss meg egy Git-tárolót, mielőtt megnyitod a fájljait vagy a terminálját.</value>
+  </data>
+  <data name="OpenRepositoryPickerTitle" xml:space="preserve">
+    <value>Tároló megnyitása</value>
+  </data>
+  <data name="OperationInProgress" xml:space="preserve">
+    <value>{kind, select, Normal {Normal folyamatban · {files}} Merge {Merge folyamatban · {files}} Rebase {Rebase folyamatban · {files}} CherryPick {CherryPick folyamatban · {files}} Revert {Revert folyamatban · {files}} other {Bisect folyamatban · {files}}}</value>
+  </data>
+  <data name="OutputGitOperationOutputName" xml:space="preserve">
+    <value>Git-művelet kimenete</value>
+  </data>
+  <data name="OutputSaveButton" xml:space="preserve">
+    <value>Mentés…</value>
+  </data>
+  <data name="OutputSavePickerTitle" xml:space="preserve">
+    <value>Git-kimenet mentése</value>
+  </data>
+  <data name="PanelAbortButton" xml:space="preserve">
+    <value>Megszakítás…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesButton" xml:space="preserve">
+    <value>Fiókok és tárolók…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesMenu" xml:space="preserve">
+    <value>Fiókok és tárolók…</value>
+  </data>
+  <data name="PanelActivityLogMenu" xml:space="preserve">
+    <value>Tevékenységnapló…</value>
+  </data>
+  <data name="PanelAddIgnorePatternMenu" xml:space="preserve">
+    <value>Figyelmen kívül hagyási minta hozzáadása…</value>
+  </data>
+  <data name="PanelAddRemoteName" xml:space="preserve">
+    <value>Távoli tároló hozzáadása</value>
+  </data>
+  <data name="PanelAddRemoteTooltip" xml:space="preserve">
+    <value>Távoli tároló hozzáadása…</value>
+  </data>
+  <data name="PanelAddSubmoduleMenu" xml:space="preserve">
+    <value>Almodul hozzáadása…</value>
+  </data>
+  <data name="PanelAddWorktreeMenu" xml:space="preserve">
+    <value>Worktree hozzáadása…</value>
+  </data>
+  <data name="PanelAllCommitsLabel" xml:space="preserve">
+    <value>Összes commit</value>
+  </data>
+  <data name="PanelAllCommitsName" xml:space="preserve">
+    <value>Összes commit</value>
+  </data>
+  <data name="PanelAllCommitsSegment" xml:space="preserve">
+    <value>Összes commit</value>
+  </data>
+  <data name="PanelAmendOption" xml:space="preserve">
+    <value>Amend</value>
+  </data>
+  <data name="PanelApplyPatchMenu" xml:space="preserve">
+    <value>Patch alkalmazása…</value>
+  </data>
+  <data name="PanelAuthorLabel" xml:space="preserve">
+    <value>Szerző</value>
+  </data>
+  <data name="PanelBadButton" xml:space="preserve">
+    <value>Rossz</value>
+  </data>
+  <data name="PanelBinaryFileDetail" xml:space="preserve">
+    <value>Ehhez a fájlhoz nincs szöveges előnézet.</value>
+  </data>
+  <data name="PanelBinaryFileTitle" xml:space="preserve">
+    <value>Bináris fájl</value>
+  </data>
+  <data name="PanelBranchLabel" xml:space="preserve">
+    <value>Ág</value>
+  </data>
+  <data name="PanelBranchMenuTooltip" xml:space="preserve">
+    <value>Ág-, előzmény- és worktree-parancsok</value>
+  </data>
+  <data name="PanelBranchName" xml:space="preserve">
+    <value>Ág</value>
+  </data>
+  <data name="PanelBranchesLabel" xml:space="preserve">
+    <value>Ágak</value>
+  </data>
+  <data name="PanelBranchesName" xml:space="preserve">
+    <value>Ágak</value>
+  </data>
+  <data name="PanelCancelOperationButton" xml:space="preserve">
+    <value>Művelet megszakítása</value>
+  </data>
+  <data name="PanelChangesSegment" xml:space="preserve">
+    <value>Változások</value>
+  </data>
+  <data name="PanelChooseRepositoryFolderName" xml:space="preserve">
+    <value>Tároló mappájának kiválasztása</value>
+  </data>
+  <data name="PanelCloneButton" xml:space="preserve">
+    <value>Klónozás…</value>
+  </data>
+  <data name="PanelCloseGitPanelCloseName" xml:space="preserve">
+    <value>Git panel bezárása</value>
+  </data>
+  <data name="PanelCommitButton" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="PanelCommitChangesName" xml:space="preserve">
+    <value>Változások commitolása</value>
+  </data>
+  <data name="PanelCommitDescriptionName" xml:space="preserve">
+    <value>Commit leírása</value>
+  </data>
+  <data name="PanelCommitDetailViewName" xml:space="preserve">
+    <value>Commit részleteinek nézete</value>
+  </data>
+  <data name="PanelCommitFileTreeName" xml:space="preserve">
+    <value>Commit fájlfája</value>
+  </data>
+  <data name="PanelCommitHistoryName" xml:space="preserve">
+    <value>Commitelőzmények</value>
+  </data>
+  <data name="PanelCommitSegment" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="PanelCommitSignatureMenu" xml:space="preserve">
+    <value>Commit aláírása…</value>
+  </data>
+  <data name="PanelCommitSubjectName" xml:space="preserve">
+    <value>Commit tárgya</value>
+  </data>
+  <data name="PanelCommitSubjectWatermark" xml:space="preserve">
+    <value>Commit tárgya</value>
+  </data>
+  <data name="PanelCompareRevisionsMenu" xml:space="preserve">
+    <value>Revíziók összehasonlítása…</value>
+  </data>
+  <data name="PanelCopySelectedPatchMenu" xml:space="preserve">
+    <value>Kijelölt patch másolása</value>
+  </data>
+  <data name="PanelCreateTagName" xml:space="preserve">
+    <value>Címke létrehozása</value>
+  </data>
+  <data name="PanelCreateTagTooltip" xml:space="preserve">
+    <value>Címke létrehozása…</value>
+  </data>
+  <data name="PanelCurrentBranchTooltip" xml:space="preserve">
+    <value>Aktuális ág</value>
+  </data>
+  <data name="PanelDescriptionOptionalWatermark" xml:space="preserve">
+    <value>Leírás (nem kötelező)</value>
+  </data>
+  <data name="PanelDiffToolMenu" xml:space="preserve">
+    <value>Diff-eszköz…</value>
+  </data>
+  <data name="PanelDiffToolTooltip" xml:space="preserve">
+    <value>A kijelölés összehasonlítása a beállított diff-eszközzel</value>
+  </data>
+  <data name="PanelDiscardPendingFinishMenu" xml:space="preserve">
+    <value>Függőben lévő befejezés elvetése…</value>
+  </data>
+  <data name="PanelDiscardPendingPlanButton" xml:space="preserve">
+    <value>Függőben lévő terv elvetése…</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesName" xml:space="preserve">
+    <value>Kijelölt változások elvetése</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesTooltip" xml:space="preserve">
+    <value>Kijelölt változások elvetése</value>
+  </data>
+  <data name="PanelDownloadCheckoutObjectsMenu" xml:space="preserve">
+    <value>Checkout objektumok letöltése</value>
+  </data>
+  <data name="PanelExpandFolderName" xml:space="preserve">
+    <value>Mappa kibontása</value>
+  </data>
+  <data name="PanelExportPatchMenu" xml:space="preserve">
+    <value>Patch exportálása…</value>
+  </data>
+  <data name="PanelFetchMenu" xml:space="preserve">
+    <value>Fetch…</value>
+  </data>
+  <data name="PanelFetchObjectsMenu" xml:space="preserve">
+    <value>Objektumok fetch-elése</value>
+  </data>
+  <data name="PanelFileHistoryAndBlameMenu" xml:space="preserve">
+    <value>Fájlelőzmények és blame…</value>
+  </data>
+  <data name="PanelFileTreeSegment" xml:space="preserve">
+    <value>Fájlfa</value>
+  </data>
+  <data name="PanelFilesMenu" xml:space="preserve">
+    <value>Fájlok</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsName" xml:space="preserve">
+    <value>Ágak és címkék szűrése</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsWatermark" xml:space="preserve">
+    <value>Ágak és címkék szűrése</value>
+  </data>
+  <data name="PanelFinishMenu" xml:space="preserve">
+    <value>Befejezés…</value>
+  </data>
+  <data name="PanelFooterConnection" xml:space="preserve">
+    <value>Kapcsolat · {name}</value>
+  </data>
+  <data name="PanelFooterGitUser" xml:space="preserve">
+    <value>· git mint {user}</value>
+  </data>
+  <data name="PanelGitFlowMenu" xml:space="preserve">
+    <value>Git Flow</value>
+  </data>
+  <data name="PanelGitLFSMenu" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="PanelGitPanelName" xml:space="preserve">
+    <value>Git panel</value>
+  </data>
+  <data name="PanelGitSettingsMenu" xml:space="preserve">
+    <value>Git-beállítások…</value>
+  </data>
+  <data name="PanelGitSettingsTooltip" xml:space="preserve">
+    <value>Minden Git panel által megosztott Git-beállítások</value>
+  </data>
+  <data name="PanelGoodButton" xml:space="preserve">
+    <value>Jó</value>
+  </data>
+  <data name="PanelInitializeButton" xml:space="preserve">
+    <value>Inicializálás…</value>
+  </data>
+  <data name="PanelInitializeMenu" xml:space="preserve">
+    <value>Inicializálás…</value>
+  </data>
+  <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
+    <value>Almodulok inicializálása…</value>
+  </data>
+  <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
+    <value>Interaktív rebase…</value>
+  </data>
+  <data name="PanelInvestigateMenu" xml:space="preserve">
+    <value>Vizsgálat</value>
+  </data>
+  <data name="PanelLineHistoryMenu" xml:space="preserve">
+    <value>Sorelőzmények…</value>
+  </data>
+  <data name="PanelLoadMoreCommitsButton" xml:space="preserve">
+    <value>További commitok betöltése</value>
+  </data>
+  <data name="PanelLocalChangesLabel" xml:space="preserve">
+    <value>Helyi változások</value>
+  </data>
+  <data name="PanelLocalChangesName" xml:space="preserve">
+    <value>Helyi változások</value>
+  </data>
+  <data name="PanelLocalChangesSegment" xml:space="preserve">
+    <value>Helyi változások</value>
+  </data>
+  <data name="PanelLockFileMenu" xml:space="preserve">
+    <value>Fájl zárolása…</value>
+  </data>
+  <data name="PanelLockWorktreeMenu" xml:space="preserve">
+    <value>Worktree zárolása…</value>
+  </data>
+  <data name="PanelMeasureStatusReadTimeMenu" xml:space="preserve">
+    <value>Állapotolvasási idő mérése…</value>
+  </data>
+  <data name="PanelMergeToolMenu" xml:space="preserve">
+    <value>Merge-eszköz…</value>
+  </data>
+  <data name="PanelMergeToolTooltip" xml:space="preserve">
+    <value>A kijelölt ütközés feloldása a beállított merge-eszközzel</value>
+  </data>
+  <data name="PanelNewBranchAtRevisionMenu" xml:space="preserve">
+    <value>Új ág a revíziónál…</value>
+  </data>
+  <data name="PanelNextConflictName" xml:space="preserve">
+    <value>Következő ütközés</value>
+  </data>
+  <data name="PanelNextConflictTooltip" xml:space="preserve">
+    <value>Következő ütközés</value>
+  </data>
+  <data name="PanelNoFileSelectedBody" xml:space="preserve">
+    <value>Válassz egy fájlt, hogy megtekinthesd a tartalmát ennél a commitnál.</value>
+  </data>
+  <data name="PanelNoFileSelectedHeading" xml:space="preserve">
+    <value>Nincs fájl kiválasztva</value>
+  </data>
+  <data name="PanelOpenARecentlyUsedRepositoryTooltip" xml:space="preserve">
+    <value>Legutóbb használt tároló megnyitása</value>
+  </data>
+  <data name="PanelOpenARepositoryLabel" xml:space="preserve">
+    <value>Tároló megnyitása</value>
+  </data>
+  <data name="PanelOpenCurrentBranchOnHostMenu" xml:space="preserve">
+    <value>Aktuális ág megnyitása a kiszolgálón</value>
+  </data>
+  <data name="PanelOpenInMenu" xml:space="preserve">
+    <value>Megnyitás ebben</value>
+  </data>
+  <data name="PanelOpenNotificationsMenu" xml:space="preserve">
+    <value>Értesítések megnyitása</value>
+  </data>
+  <data name="PanelOpenPullRequestMenu" xml:space="preserve">
+    <value>Pull request megnyitása…</value>
+  </data>
+  <data name="PanelOpenRecentLabel" xml:space="preserve">
+    <value>Legutóbbiak megnyitása</value>
+  </data>
+  <data name="PanelOpenRecentName" xml:space="preserve">
+    <value>Legutóbbiak megnyitása</value>
+  </data>
+  <data name="PanelOpenRepositoryButton" xml:space="preserve">
+    <value>Tároló megnyitása</value>
+  </data>
+  <data name="PanelOpenRepositoryDescription" xml:space="preserve">
+    <value>Válassz ki egy tárolómappát ezen a kapcsolaton. Az Asura az ott telepített Gitet használja.</value>
+  </data>
+  <data name="PanelOpenRepositoryOnHostMenu" xml:space="preserve">
+    <value>Tároló megnyitása a kiszolgálón</value>
+  </data>
+  <data name="PanelOpenSelectedCommitOnHostMenu" xml:space="preserve">
+    <value>Kijelölt commit megnyitása a kiszolgálón</value>
+  </data>
+  <data name="PanelParentsLabel" xml:space="preserve">
+    <value>Szülők</value>
+  </data>
+  <data name="PanelPatchesMenu" xml:space="preserve">
+    <value>Patchek</value>
+  </data>
+  <data name="PanelPreviewMergeConflictsMenu" xml:space="preserve">
+    <value>Összeolvasztási ütközések előnézete…</value>
+  </data>
+  <data name="PanelPreviousConflictName" xml:space="preserve">
+    <value>Előző ütközés</value>
+  </data>
+  <data name="PanelPreviousConflictTooltip" xml:space="preserve">
+    <value>Előző ütközés</value>
+  </data>
+  <data name="PanelPruneStaleRemoteBranchesMenu" xml:space="preserve">
+    <value>Elavult távoli ágak eltávolítása…</value>
+  </data>
+  <data name="PanelPublishMenu" xml:space="preserve">
+    <value>Közzététel…</value>
+  </data>
+  <data name="PanelPullMenu" xml:space="preserve">
+    <value>Pull…</value>
+  </data>
+  <data name="PanelPullName" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="PanelPullThenPushName" xml:space="preserve">
+    <value>Pull, majd push</value>
+  </data>
+  <data name="PanelPullThenPushTooltip" xml:space="preserve">
+    <value>Pull, majd push</value>
+  </data>
+  <data name="PanelPullTooltip" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="PanelPushMenu" xml:space="preserve">
+    <value>Push…</value>
+  </data>
+  <data name="PanelPushName" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="PanelPushTooltip" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="PanelReadingFileHeading" xml:space="preserve">
+    <value>Fájl beolvasása…</value>
+  </data>
+  <data name="PanelRecoverFromReflogMenu" xml:space="preserve">
+    <value>Helyreállítás reflogból…</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateName" xml:space="preserve">
+    <value>Tároló állapotának frissítése</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateTooltip" xml:space="preserve">
+    <value>Tároló állapotának frissítése</value>
+  </data>
+  <data name="PanelRefsLabel" xml:space="preserve">
+    <value>Refek</value>
+  </data>
+  <data name="PanelRemoteLabel" xml:space="preserve">
+    <value>Távoli tároló</value>
+  </data>
+  <data name="PanelRemoteMenuTooltip" xml:space="preserve">
+    <value>Távoli tárolói és tárhelyszolgáltatói parancsok</value>
+  </data>
+  <data name="PanelRemoteName" xml:space="preserve">
+    <value>Távoli tároló</value>
+  </data>
+  <data name="PanelRemotesLabel" xml:space="preserve">
+    <value>Távoli tárolók</value>
+  </data>
+  <data name="PanelRemotesName" xml:space="preserve">
+    <value>Távoli tárolók</value>
+  </data>
+  <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
+    <value>Almodul eltávolítása…</value>
+  </data>
+  <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
+    <value>Upstream eltávolítása…</value>
+  </data>
+  <data name="PanelRemoveWorktreeMenu" xml:space="preserve">
+    <value>Worktree eltávolítása…</value>
+  </data>
+  <data name="PanelRepositoryIdentityAndSigningMenu" xml:space="preserve">
+    <value>Tároló identitása és aláírása…</value>
+  </data>
+  <data name="PanelRepositoryMenu" xml:space="preserve">
+    <value>Tároló</value>
+  </data>
+  <data name="PanelRepositoryPathLabel" xml:space="preserve">
+    <value>Tároló elérési útja</value>
+  </data>
+  <data name="PanelRepositoryPathName" xml:space="preserve">
+    <value>Tároló elérési útja</value>
+  </data>
+  <data name="PanelRepositoryPathPlaceholder" xml:space="preserve">
+    <value>/elérési/út/a/tárolóhoz</value>
+  </data>
+  <data name="PanelRepositorySectionName" xml:space="preserve">
+    <value>Tároló szakasz</value>
+  </data>
+  <data name="PanelRepositorySectionsName" xml:space="preserve">
+    <value>Tároló szakaszok</value>
+  </data>
+  <data name="PanelRepositoryStatisticsMenu" xml:space="preserve">
+    <value>Tároló statisztikái…</value>
+  </data>
+  <data name="PanelResetBisectButton" xml:space="preserve">
+    <value>Bisect visszaállítása</value>
+  </data>
+  <data name="PanelResizeCommitDetailsName" xml:space="preserve">
+    <value>Commit részleteinek átméretezése</value>
+  </data>
+  <data name="PanelResizeCommitDiffName" xml:space="preserve">
+    <value>Commit diffjének átméretezése</value>
+  </data>
+  <data name="PanelResizeDiffName" xml:space="preserve">
+    <value>Diff átméretezése</value>
+  </data>
+  <data name="PanelResizeRepositorySidebarName" xml:space="preserve">
+    <value>Tároló oldalsávjának átméretezése</value>
+  </data>
+  <data name="PanelResolveConflictButton" xml:space="preserve">
+    <value>Ütközés feloldása…</value>
+  </data>
+  <data name="PanelRestoreFileFromRevisionMenu" xml:space="preserve">
+    <value>Fájl visszaállítása revízióból…</value>
+  </data>
+  <data name="PanelResumePendingFinishMenu" xml:space="preserve">
+    <value>Függőben lévő befejezés folytatása…</value>
+  </data>
+  <data name="PanelReviewAndResumeFinishButton" xml:space="preserve">
+    <value>Áttekintés és befejezés folytatása…</value>
+  </data>
+  <data name="PanelReviewSelectionWithAgentMenu" xml:space="preserve">
+    <value>Kijelölés átnézése ügynökkel</value>
+  </data>
+  <data name="PanelRunCustomCommandMenu" xml:space="preserve">
+    <value>Egyéni parancs futtatása…</value>
+  </data>
+  <data name="PanelSHALabel" xml:space="preserve">
+    <value>SHA</value>
+  </data>
+  <data name="PanelSaveSelectedPatchMenu" xml:space="preserve">
+    <value>Kijelölt patch mentése…</value>
+  </data>
+  <data name="PanelSelectedFileMenu" xml:space="preserve">
+    <value>Kijelölt fájl</value>
+  </data>
+  <data name="PanelSetUpForRepositoryMenu" xml:space="preserve">
+    <value>Beállítás a tárolóhoz</value>
+  </data>
+  <data name="PanelSetUpstreamMenu" xml:space="preserve">
+    <value>Upstream beállítása…</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersChangesTooltip" xml:space="preserve">
+    <value>E mappa változásainak megjelenítése vagy elrejtése</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersFilesTooltip" xml:space="preserve">
+    <value>E mappa fájljainak megjelenítése vagy elrejtése</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersRefsTooltip" xml:space="preserve">
+    <value>E mappa refjeinek megjelenítése vagy elrejtése</value>
+  </data>
+  <data name="PanelSkipButton" xml:space="preserve">
+    <value>Kihagyás</value>
+  </data>
+  <data name="PanelSkipCandidateButton" xml:space="preserve">
+    <value>Jelölt kihagyása</value>
+  </data>
+  <data name="PanelStageAllButton" xml:space="preserve">
+    <value>Összes előkészítése</value>
+  </data>
+  <data name="PanelStageAllName" xml:space="preserve">
+    <value>Összes előkészítése</value>
+  </data>
+  <data name="PanelStageButton" xml:space="preserve">
+    <value>Előkészítés</value>
+  </data>
+  <data name="PanelStageEveryUnstagedChangeTooltip" xml:space="preserve">
+    <value>Minden előkészítetlen változás előkészítése</value>
+  </data>
+  <data name="PanelStageSelectedChangesName" xml:space="preserve">
+    <value>Kijelölt változások előkészítése</value>
+  </data>
+  <data name="PanelStageSelectedChangesTooltip" xml:space="preserve">
+    <value>Kijelölt változások előkészítése</value>
+  </data>
+  <data name="PanelStagedChangesName" xml:space="preserve">
+    <value>Előkészített változások</value>
+  </data>
+  <data name="PanelStagedChangesTreeName" xml:space="preserve">
+    <value>Előkészített változások fája</value>
+  </data>
+  <data name="PanelStagedLabel" xml:space="preserve">
+    <value>Előkészítve</value>
+  </data>
+  <data name="PanelStartBisectMenu" xml:space="preserve">
+    <value>Bisect indítása…</value>
+  </data>
+  <data name="PanelStartMenu" xml:space="preserve">
+    <value>Indítás…</value>
+  </data>
+  <data name="PanelStashSelectedFilesMenu" xml:space="preserve">
+    <value>Kijelölt fájlok stashelése…</value>
+  </data>
+  <data name="PanelStashWorkingChangesName" xml:space="preserve">
+    <value>Munkakönyvtári változások stashelése</value>
+  </data>
+  <data name="PanelStashWorkingChangesTooltip" xml:space="preserve">
+    <value>Munkakönyvtári változások stashelése</value>
+  </data>
+  <data name="PanelStashesLabel" xml:space="preserve">
+    <value>Stashek</value>
+  </data>
+  <data name="PanelStashesName" xml:space="preserve">
+    <value>Stashek</value>
+  </data>
+  <data name="PanelStatusAndLocksMenu" xml:space="preserve">
+    <value>Állapot és zárolások…</value>
+  </data>
+  <data name="PanelStatusNoRepository" xml:space="preserve">
+    <value>Tároló megnyitása</value>
+  </data>
+  <data name="PanelSubmodulesLabel" xml:space="preserve">
+    <value>Almodulok</value>
+  </data>
+  <data name="PanelSubmodulesMenu" xml:space="preserve">
+    <value>Almodulok</value>
+  </data>
+  <data name="PanelSubmodulesName" xml:space="preserve">
+    <value>Almodulok</value>
+  </data>
+  <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
+    <value>Almodulok szinkronizálása…</value>
+  </data>
+  <data name="PanelTagsLabel" xml:space="preserve">
+    <value>Címkék</value>
+  </data>
+  <data name="PanelTagsName" xml:space="preserve">
+    <value>Címkék</value>
+  </data>
+  <data name="PanelTerminalMenu" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="PanelToolsLabel" xml:space="preserve">
+    <value>Eszközök</value>
+  </data>
+  <data name="PanelToolsMenuTooltip" xml:space="preserve">
+    <value>Vizsgálati, patch- és tárolóeszközök</value>
+  </data>
+  <data name="PanelToolsName" xml:space="preserve">
+    <value>Eszközök</value>
+  </data>
+  <data name="PanelTrackPatternMenu" xml:space="preserve">
+    <value>Minta követése…</value>
+  </data>
+  <data name="PanelTrackingMenu" xml:space="preserve">
+    <value>Követés</value>
+  </data>
+  <data name="PanelTrustRepositoryButton" xml:space="preserve">
+    <value>Tároló megbízhatóvá tétele…</value>
+  </data>
+  <data name="PanelUnlockFileMenu" xml:space="preserve">
+    <value>Fájl feloldása…</value>
+  </data>
+  <data name="PanelUnlockWorktreeMenu" xml:space="preserve">
+    <value>Worktree feloldása…</value>
+  </data>
+  <data name="PanelUnstageAllButton" xml:space="preserve">
+    <value>Összes előkészítés visszavonása</value>
+  </data>
+  <data name="PanelUnstageAllName" xml:space="preserve">
+    <value>Összes előkészítés visszavonása</value>
+  </data>
+  <data name="PanelUnstageButton" xml:space="preserve">
+    <value>Előkészítés visszavonása</value>
+  </data>
+  <data name="PanelUnstageEveryStagedChangeTooltip" xml:space="preserve">
+    <value>Minden előkészített változás előkészítésének visszavonása</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesName" xml:space="preserve">
+    <value>Kijelölt változások előkészítésének visszavonása</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesTooltip" xml:space="preserve">
+    <value>Kijelölt változások előkészítésének visszavonása</value>
+  </data>
+  <data name="PanelUnstagedChangesName" xml:space="preserve">
+    <value>Előkészítetlen változások</value>
+  </data>
+  <data name="PanelUnstagedChangesTreeName" xml:space="preserve">
+    <value>Előkészítetlen változások fája</value>
+  </data>
+  <data name="PanelUnstagedLabel" xml:space="preserve">
+    <value>Előkészítetlen</value>
+  </data>
+  <data name="PanelUntrackPatternMenu" xml:space="preserve">
+    <value>Minta követésének megszüntetése…</value>
+  </data>
+  <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
+    <value>Almodulok frissítése…</value>
+  </data>
+  <data name="PanelWorktreesLabel" xml:space="preserve">
+    <value>Worktree-k</value>
+  </data>
+  <data name="PanelWorktreesMenu" xml:space="preserve">
+    <value>Worktree-k</value>
+  </data>
+  <data name="PanelWorktreesName" xml:space="preserve">
+    <value>Worktree-k</value>
+  </data>
+  <data name="PatchContentField" xml:space="preserve">
+    <value>Patch tartalma</value>
+  </data>
+  <data name="PatchTooLargeDetail" xml:space="preserve">
+    <value>Ez a patch túllépi az előnézeti korlátot. Inkább exportáld a committartományt.</value>
+  </data>
+  <data name="PathPatternField" xml:space="preserve">
+    <value>Elérésiút-minta</value>
+  </data>
+  <data name="PickerBrowsingConnection" xml:space="preserve">
+    <value>„{name}” tallózása.</value>
+  </data>
+  <data name="PickerBrowsingThisComputer" xml:space="preserve">
+    <value>Ezen a számítógépen történő tallózás.</value>
+  </data>
+  <data name="PickerBrowsingThisMac" xml:space="preserve">
+    <value>Ezen a Macen történő tallózás.</value>
+  </data>
+  <data name="PickerFolderRow" xml:space="preserve">
+    <value>{name} mappa</value>
+  </data>
+  <data name="PickerNewFolderNote" xml:space="preserve">
+    <value>A kiválasztott mappán belül egy új, „{name}” nevű mappa jön létre.</value>
+  </data>
+  <data name="PickerRepositoriesMarked" xml:space="preserve">
+    <value>A tárolót tartalmazó mappák meg vannak jelölve.</value>
+  </data>
+  <data name="PickerRepositoryRow" xml:space="preserve">
+    <value>{name} tároló</value>
+  </data>
+  <data name="PullAutostashOption" xml:space="preserve">
+    <value>Helyi szerkesztések stashelése előbb, majd visszaállítása utána</value>
+  </data>
+  <data name="PullRequestAction" xml:space="preserve">
+    <value>Pull request megnyitása</value>
+  </data>
+  <data name="PullRequestFormDetail" xml:space="preserve">
+    <value>A tárhelyszolgáltató webhelye ezekkel az ágakkal nyílik meg. Ott tekintsd át és küldd be a pull requestet.</value>
+  </data>
+  <data name="PullRequestFormTitle" xml:space="preserve">
+    <value>Pull request megnyitása</value>
+  </data>
+  <data name="PullRequestSourceField" xml:space="preserve">
+    <value>Forráság</value>
+  </data>
+  <data name="PullRequestTargetField" xml:space="preserve">
+    <value>Célág</value>
+  </data>
+  <data name="PullSourceField" xml:space="preserve">
+    <value>Távoli ág (nem kötelező)</value>
+  </data>
+  <data name="PullStrategyFastForward" xml:space="preserve">
+    <value>Csak fast-forward</value>
+  </data>
+  <data name="PullStrategyField" xml:space="preserve">
+    <value>Pull-stratégia</value>
+  </data>
+  <data name="PullStrategyMerge" xml:space="preserve">
+    <value>Összeolvasztás</value>
+  </data>
+  <data name="PullStrategyRebase" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="PushDestinationField" xml:space="preserve">
+    <value>Célág (nem kötelező)</value>
+  </data>
+  <data name="PushForceOption" xml:space="preserve">
+    <value>Force-with-lease</value>
+  </data>
+  <data name="PushSourceField" xml:space="preserve">
+    <value>Forráság vagy revízió (nem kötelező)</value>
+  </data>
+  <data name="RebaseAction" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="RebaseDialogAutostashOption" xml:space="preserve">
+    <value>Helyi szerkesztések stashelése és utólagos visszaállítása</value>
+  </data>
+  <data name="RebaseDialogBaseLabel" xml:space="preserve">
+    <value>Rebase erre: {revision}</value>
+  </data>
+  <data name="RebaseDialogCommitMessageName" xml:space="preserve">
+    <value>Commitüzenet</value>
+  </data>
+  <data name="RebaseDialogDragHandleTooltip" xml:space="preserve">
+    <value>Húzd a commit átrendezéséhez, vagy használd a nyílgombokat.</value>
+  </data>
+  <data name="RebaseDialogDragHint" xml:space="preserve">
+    <value>„{subject}” áthelyezése ide: „{target}”. Engedd el a terv frissítéséhez.</value>
+  </data>
+  <data name="RebaseDialogInteractiveRebaseTitle" xml:space="preserve">
+    <value>Interaktív rebase</value>
+  </data>
+  <data name="RebaseDialogInvalidPlan" xml:space="preserve">
+    <value>A squash és a fixup művelethez szükség van egy megelőző commitra. A reword művelethez üzenet szükséges.</value>
+  </data>
+  <data name="RebaseDialogMoveEarlierTooltip" xml:space="preserve">
+    <value>Mozgatás korábbra</value>
+  </data>
+  <data name="RebaseDialogMoveLaterTooltip" xml:space="preserve">
+    <value>Mozgatás későbbre</value>
+  </data>
+  <data name="RebaseDialogRebaseActionName" xml:space="preserve">
+    <value>Rebase-művelet</value>
+  </data>
+  <data name="RebaseDialogRebaseButton" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="RebaseDialogRebaseStepsName" xml:space="preserve">
+    <value>Rebase lépései</value>
+  </data>
+  <data name="RebaseDialogSubtitle" xml:space="preserve">
+    <value>A commitok fentről lefelé futnak le. Ez újraírja az előzményeket; a már közzétett commitokhoz force-with-lease pushra lehet szükség.</value>
+  </data>
+  <data name="RebaseDialogUpdateAffectedBranchesOption" xml:space="preserve">
+    <value>Érintett ágak frissítése</value>
+  </data>
+  <data name="RebaseFormDetail" xml:space="preserve">
+    <value>A csak a(z) „{branch}” ágon lévő commitok újrajátszásra kerülnek a kiválasztott ág tetejére, ami újraírja az azonosítójukat. Ütközés esetén a rebase megszakad, az ág pedig változatlan marad.</value>
+  </data>
+  <data name="RebaseFormTitle" xml:space="preserve">
+    <value>„{branch}” rebase-elése</value>
+  </data>
+  <data name="RebaseMoveEarlierName" xml:space="preserve">
+    <value>„{subject}” mozgatása korábbra</value>
+  </data>
+  <data name="RebaseMoveLaterName" xml:space="preserve">
+    <value>„{subject}” mozgatása későbbre</value>
+  </data>
+  <data name="RebaseOntoField" xml:space="preserve">
+    <value>Célág</value>
+  </data>
+  <data name="RebaseRangeAction" xml:space="preserve">
+    <value>Rebase-terv szerkesztése…</value>
+  </data>
+  <data name="RebaseRangeDetail" xml:space="preserve">
+    <value>Az ezen alap utáni, HEAD-ig terjedő commitok megnyílnak a rebase-terv szerkesztőjében.</value>
+  </data>
+  <data name="RebaseRangeTitle" xml:space="preserve">
+    <value>Rebase-tartomány kiválasztása</value>
+  </data>
+  <data name="RebaseRangeUnsupported" xml:space="preserve">
+    <value>Legfeljebb 1000 commitot válassz ki, amelyek között nincs merge commit. Merge commitok rebase-eléséhez futtasd a rebase-t a Terminálban.</value>
+  </data>
+  <data name="RecoveryBranchField" xml:space="preserve">
+    <value>Helyreállítási ág neve</value>
+  </data>
+  <data name="RefCurrentBranch" xml:space="preserve">
+    <value>Aktuális ág</value>
+  </data>
+  <data name="ReflogCreateBranchAction" xml:space="preserve">
+    <value>Ág létrehozása</value>
+  </data>
+  <data name="ReflogEntryField" xml:space="preserve">
+    <value>Reflog-bejegyzés</value>
+  </data>
+  <data name="ReflogFormDetail" xml:space="preserve">
+    <value>Válassz ki egy bejegyzést, amelyet új ágként szeretnél megőrizni.</value>
+  </data>
+  <data name="ReflogFormTitle" xml:space="preserve">
+    <value>Helyreállítás reflogból</value>
+  </data>
+  <data name="RefusalCommit" xml:space="preserve">
+    <value>Az Asura nem találja ezt a commitot. Ellenőrizd az azonosítóját, majd próbáld újra.</value>
+  </data>
+  <data name="RefusalComparison" xml:space="preserve">
+    <value>Az Asura nem tudja összehasonlítani ezeket a revíziókat. Válaszd ki őket újra, majd próbáld meg ismét.</value>
+  </data>
+  <data name="RefusalFileHistory" xml:space="preserve">
+    <value>Az Asura nem tudja beolvasni ennek a fájlnak az előzményeit ennél a revíziónál. Válassz másik revíziót, majd próbáld újra.</value>
+  </data>
+  <data name="RefusalHistoryFilter" xml:space="preserve">
+    <value>Az Asura nem tud keresni az előzményekben ezzel a szűrővel. Ellenőrizd az ágat, a szerzőt, az elérési utat és a szöveget, majd próbáld újra.</value>
+  </data>
+  <data name="RefusalHostedRepositories" xml:space="preserve">
+    <value>Az Asura nem tudta listázni ehhez a fiókhoz a tárolókat. Ellenőrizd a HTTPS API-címet és a fiókot, majd próbáld újra.</value>
+  </data>
+  <data name="RefusalOpenRepository" xml:space="preserve">
+    <value>Az Asura nem tud tárolót megnyitni ezen az elérési úton. Válaszd ki a tároló mappáját, majd próbáld újra.</value>
+  </data>
+  <data name="RefusalOperation" xml:space="preserve">
+    <value>Az Asura nem indította el ezt a Git-műveletet, mert egy része már nem illeszkedik a tárolóhoz. Frissíts, ellenőrizd a kiválasztott ágakat, commitokat vagy fájlokat, majd próbáld újra.</value>
+  </data>
+  <data name="RefusalRebaseRange" xml:space="preserve">
+    <value>Az Asura nem tud rebase-t tervezni ezekhez a commitokhoz. Válaszd ki újra a commitokat, majd próbáld meg ismét.</value>
+  </data>
+  <data name="RefusalRecentRepositories" xml:space="preserve">
+    <value>Az Asura nem tudta beolvasni a legutóbbi tárolók listáját. Nyiss meg egy tárolót a mappájának kiválasztásával.</value>
+  </data>
+  <data name="RefusalRepositoryDestination" xml:space="preserve">
+    <value>Az Asura nem tud itt tárolót létrehozni. Válassz egy írható, üres mappát és egy érvényes ágnevet, majd próbáld újra.</value>
+  </data>
+  <data name="RefusalSpecialist" xml:space="preserve">
+    <value>Az Asura nem tudja betölteni ezt a nézetet az aktuális kijelöléshez. Frissíts, majd válaszd ki újra.</value>
+  </data>
+  <data name="RemoteEditorNameEmpty" xml:space="preserve">
+    <value>Adj meg egy nevet a távoli tárolónak.</value>
+  </data>
+  <data name="RemoteEditorNameName" xml:space="preserve">
+    <value>Távoli tároló neve</value>
+  </data>
+  <data name="RemoteEditorRemoteURLName" xml:space="preserve">
+    <value>Távoli tároló URL-je</value>
+  </data>
+  <data name="RemoteEditorSubtitle" xml:space="preserve">
+    <value>A Git a következő használatkor ellenőrzi, hogy a távoli tároló URL-je elérhető-e.</value>
+  </data>
+  <data name="RemoteEditorURLLabel" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="RemoteEditorUrlEmpty" xml:space="preserve">
+    <value>Add meg a távoli tároló URL-jét.</value>
+  </data>
+  <data name="RemoteField" xml:space="preserve">
+    <value>Távoli tároló</value>
+  </data>
+  <data name="RenameBranchAction" xml:space="preserve">
+    <value>Átnevezés</value>
+  </data>
+  <data name="RenameBranchDescription" xml:space="preserve">
+    <value>Csak maga az ág neve változik meg; az upstreamje továbbra is oda mutat, ahová eddig.</value>
+  </data>
+  <data name="RenameBranchTitle" xml:space="preserve">
+    <value>Ág átnevezése</value>
+  </data>
+  <data name="RepositoryBrowserEmptyBody" xml:space="preserve">
+    <value>Nyisd meg ezt a mappát tárolóként, vagy lépj feljebb egy szinttel.</value>
+  </data>
+  <data name="RepositoryBrowserFolderPathName" xml:space="preserve">
+    <value>Mappa elérési útja</value>
+  </data>
+  <data name="RepositoryBrowserFoldersName" xml:space="preserve">
+    <value>Mappák</value>
+  </data>
+  <data name="RepositoryBrowserGoToParentFolderName" xml:space="preserve">
+    <value>Ugrás a szülőmappába</value>
+  </data>
+  <data name="RepositoryBrowserNoFoldersHereHeading" xml:space="preserve">
+    <value>Itt nincsenek mappák</value>
+  </data>
+  <data name="RepositoryBrowserParentFolderTooltip" xml:space="preserve">
+    <value>Szülőmappa</value>
+  </data>
+  <data name="RepositoryBrowserReadingFolderHeading" xml:space="preserve">
+    <value>Mappa beolvasása…</value>
+  </data>
+  <data name="RepositoryBrowserRepositoryChip" xml:space="preserve">
+    <value>Tároló</value>
+  </data>
+  <data name="RepositoryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nincs tároló} one {# tároló} other {# tároló}}</value>
+  </data>
+  <data name="RepositoryCreationCanceledDetail" xml:space="preserve">
+    <value>A tároló létrehozása megszakadt. Újrapróbálkozás előtt ellenőrizd a célhelyet.</value>
+  </data>
+  <data name="RepositoryFilesTitle" xml:space="preserve">
+    <value>Tárolófájlok</value>
+  </data>
+  <data name="RepositoryPickerOpenGitRepositoryTitle" xml:space="preserve">
+    <value>Git-tároló megnyitása</value>
+  </data>
+  <data name="RepositoryStatusAccessibleName" xml:space="preserve">
+    <value>Tároló állapota: {status}</value>
+  </data>
+  <data name="RepositoryStatusConflicts" xml:space="preserve">
+    <value>Feloldatlan ütközések</value>
+  </data>
+  <data name="RepositoryStatusNone" xml:space="preserve">
+    <value>Nincs nyitott tároló</value>
+  </data>
+  <data name="RepositoryStatusOpening" xml:space="preserve">
+    <value>Tároló megnyitása</value>
+  </data>
+  <data name="RepositoryStatusReady" xml:space="preserve">
+    <value>A tároló készen áll</value>
+  </data>
+  <data name="RepositoryStatusRunning" xml:space="preserve">
+    <value>Git-művelet fut</value>
+  </data>
+  <data name="RepositoryStatusUnavailable" xml:space="preserve">
+    <value>A tároló nem érhető el</value>
+  </data>
+  <data name="RepositoryTerminalTitle" xml:space="preserve">
+    <value>Tárolóterminál</value>
+  </data>
+  <data name="RepositoryUrlField" xml:space="preserve">
+    <value>Tároló URL-je</value>
+  </data>
+  <data name="ResetNotice" xml:space="preserve">
+    <value>{mode, select, Soft {A soft reset áthelyezi a(z) {branch} ágat. A hard reset a követett fájlok szerkesztéseit is elveti. A közzétett előzményekhez force-with-lease pushra lehet szükség.} Mixed {A mixed reset áthelyezi a(z) {branch} ágat. A hard reset a követett fájlok szerkesztéseit is elveti. A közzétett előzményekhez force-with-lease pushra lehet szükség.} other {A hard reset áthelyezi a(z) {branch} ágat, és elveti a követett fájlok szerkesztéseit. A közzétett előzményekhez force-with-lease pushra lehet szükség.}}</value>
+  </data>
+  <data name="RestoreFileAction" xml:space="preserve">
+    <value>Fájl visszaállítása</value>
+  </data>
+  <data name="RestoreFileFormDetail" xml:space="preserve">
+    <value>Ez lecseréli a munkakönyvtáradban lévő fájlt a rögzített verziójára. Az index nem változik.</value>
+  </data>
+  <data name="RestoreFileFormTitle" xml:space="preserve">
+    <value>Fájl visszaállítása revízióból</value>
+  </data>
+  <data name="RevisionCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nincs revízió} one {# revízió} other {# revízió}}</value>
+  </data>
+  <data name="RevisionField" xml:space="preserve">
+    <value>Revízió</value>
+  </data>
+  <data name="RevisionRangeField" xml:space="preserve">
+    <value>Revíziótartomány</value>
+  </data>
+  <data name="RevisionsMoreAvailable" xml:space="preserve">
+    <value>{revisions} · további is elérhető</value>
+  </data>
+  <data name="SavePatchFailed" xml:space="preserve">
+    <value>Nem sikerült menteni a patchet</value>
+  </data>
+  <data name="SavePatchPickerTitle" xml:space="preserve">
+    <value>Patch mentése</value>
+  </data>
+  <data name="SaveRevisionFailed" xml:space="preserve">
+    <value>Nem sikerült menteni a revíziót</value>
+  </data>
+  <data name="SaveRevisionPickerTitle" xml:space="preserve">
+    <value>Revízió mentése</value>
+  </data>
+  <data name="SaveStashAction" xml:space="preserve">
+    <value>Stash mentése</value>
+  </data>
+  <data name="SaveStashDetail" xml:space="preserve">
+    <value>{count, plural, =0 {Összes munkakönyvtári változás stashelése.} one {# kijelölt fájl stashelése.} other {# kijelölt fájl stashelése.}}</value>
+  </data>
+  <data name="SaveStashTitle" xml:space="preserve">
+    <value>Stash mentése</value>
+  </data>
+  <data name="SettingsBackgroundFetchDescription" xml:space="preserve">
+    <value>Ötpercenként fetch-et végez minden távoli tárolóból, amíg egy tároló nyitva van.</value>
+  </data>
+  <data name="SettingsCharactersLabel" xml:space="preserve">
+    <value>karakter</value>
+  </data>
+  <data name="SettingsChooseSpellingDictionaryFileName" xml:space="preserve">
+    <value>Helyesírási szótárfájl kiválasztása</value>
+  </data>
+  <data name="SettingsCommitMessagesHeading" xml:space="preserve">
+    <value>Commitüzenetek</value>
+  </data>
+  <data name="SettingsDeleteCommandTooltip" xml:space="preserve">
+    <value>Parancs törlése</value>
+  </data>
+  <data name="SettingsDeleteSelectedCommandName" xml:space="preserve">
+    <value>Kijelölt parancs törlése</value>
+  </data>
+  <data name="SettingsDiffsDescription" xml:space="preserve">
+    <value>Hogyan jelenítik meg a Git panelek a változásokat. A panel Nézet menüje ugyanezeket a beállításokat frissíti.</value>
+  </data>
+  <data name="SettingsDiffsHeading" xml:space="preserve">
+    <value>Diffek</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundLabel" xml:space="preserve">
+    <value>Fetch a háttérben</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundName" xml:space="preserve">
+    <value>Fetch a háttérben</value>
+  </data>
+  <data name="SettingsGitCommandDescription" xml:space="preserve">
+    <value>Az itt megadott beállítások minden Git panelre érvényesek. A tároló identitása és aláírása a saját paneljén állítható be az Eszközök ▸ Tároló menüpontból.</value>
+  </data>
+  <data name="SettingsGitCommandHeading" xml:space="preserve">
+    <value>Git-parancs</value>
+  </data>
+  <data name="SettingsGitExecutableDescription" xml:space="preserve">
+    <value>Az a program, amelyet minden Git panel futtat a saját kapcsolatán: egy parancsnév, például git, vagy egy teljes elérési út.</value>
+  </data>
+  <data name="SettingsGitExecutableLabel" xml:space="preserve">
+    <value>Git futtatható fájl</value>
+  </data>
+  <data name="SettingsGitExecutableName" xml:space="preserve">
+    <value>Git futtatható fájl</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsInDiffsName" xml:space="preserve">
+    <value>Módosított szavak kiemelése a diffekben</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsLabel" xml:space="preserve">
+    <value>Módosított szavak kiemelése</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesInDiffsName" xml:space="preserve">
+    <value>Szóközváltozások figyelmen kívül hagyása a diffekben</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesLabel" xml:space="preserve">
+    <value>Szóközváltozások figyelmen kívül hagyása</value>
+  </data>
+  <data name="SettingsNoSavedCommandsLabel" xml:space="preserve">
+    <value>Nincsenek mentett parancsok.</value>
+  </data>
+  <data name="SettingsPageDescription" xml:space="preserve">
+    <value>Beállítások, amelyek minden Git panelre érvényesek. A tároló identitása és aláírása a saját paneljén állítható be az Eszközök ▸ Tároló menüpontból.</value>
+  </data>
+  <data name="SettingsSavedCommandsDescription" xml:space="preserve">
+    <value>Az Egyéni parancs futtatása… menüből mentett parancsok egy Git panelben. Minden Git panel felajánlja őket.</value>
+  </data>
+  <data name="SettingsSavedCommandsHeading" xml:space="preserve">
+    <value>Mentett parancsok</value>
+  </data>
+  <data name="SettingsSavedCommandsName" xml:space="preserve">
+    <value>Mentett parancsok</value>
+  </data>
+  <data name="SettingsShowDiffsSideBySideName" xml:space="preserve">
+    <value>Diffek megjelenítése egymás mellett</value>
+  </data>
+  <data name="SettingsShowSideBySideLabel" xml:space="preserve">
+    <value>Megjelenítés egymás mellett</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersInDiffsName" xml:space="preserve">
+    <value>Szóközkarakterek megjelenítése a diffekben</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersLabel" xml:space="preserve">
+    <value>Szóközkarakterek megjelenítése</value>
+  </data>
+  <data name="SettingsSpellingDictionaryDescription" xml:space="preserve">
+    <value>Egy UTF-8 szövegfájl ezen a számítógépen, soronként egy szóval. A Helyesírás-ellenőrzés ebben keresi ki a commitüzenetek szavait.</value>
+  </data>
+  <data name="SettingsSpellingDictionaryFileName" xml:space="preserve">
+    <value>Helyesírási szótárfájl</value>
+  </data>
+  <data name="SettingsSpellingDictionaryLabel" xml:space="preserve">
+    <value>Helyesírási szótár</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideDescription" xml:space="preserve">
+    <value>A tárgy begépelése közben megjelenített karakterszám. Csak tájékoztató jellegű; sosem akadályozza meg a commitot.</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideInCharactersName" xml:space="preserve">
+    <value>Tárgyhossz-irányadó karakterekben</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideLabel" xml:space="preserve">
+    <value>Tárgyhossz-irányadó</value>
+  </data>
+  <data name="SettingsWrapLongLinesInDiffsName" xml:space="preserve">
+    <value>Hosszú sorok tördelése a diffekben</value>
+  </data>
+  <data name="SettingsWrapLongLinesLabel" xml:space="preserve">
+    <value>Hosszú sorok tördelése</value>
+  </data>
+  <data name="SignCommitsOption" xml:space="preserve">
+    <value>Commitok aláírása</value>
+  </data>
+  <data name="SignatureUnavailable" xml:space="preserve">
+    <value>Az aláírás-ellenőrzés nem érhető el</value>
+  </data>
+  <data name="SigningKeyField" xml:space="preserve">
+    <value>Aláírókulcs ujjlenyomata vagy azonosítója</value>
+  </data>
+  <data name="SigningKeyManualChoice" xml:space="preserve">
+    <value>Kulcs megadása alább</value>
+  </data>
+  <data name="SigningKeysField" xml:space="preserve">
+    <value>Elérhető aláírókulcsok</value>
+  </data>
+  <data name="SourceRevisionField" xml:space="preserve">
+    <value>Forrásrevízió</value>
+  </data>
+  <data name="SpecialistLoadingCanceled" xml:space="preserve">
+    <value>Betöltés megszakítva.</value>
+  </data>
+  <data name="SpecialistRepositoryChanged" xml:space="preserve">
+    <value>A tároló megváltozott betöltés közben. Frissítse ezt a nézetet.</value>
+  </data>
+  <data name="SpecialistRepositoryClosed" xml:space="preserve">
+    <value>A tároló már nincs megnyitva.</value>
+  </data>
+  <data name="SpellingAllFound" xml:space="preserve">
+    <value>Minden szó megtalálható ebben a szótárban.</value>
+  </data>
+  <data name="SpellingDictionaryMissing" xml:space="preserve">
+    <value>Nem található fájl ezen az elérési úton. Válasszon egy soronként egy szót tartalmazó UTF-8 szövegfájlt.</value>
+  </data>
+  <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
+    <value>Helyesírási szótár kiválasztása</value>
+  </data>
+  <data name="SpellingDictionaryTooLarge" xml:space="preserve">
+    <value>Válasszon 8 MiB-nál kisebb helyesírási szótárat.</value>
+  </data>
+  <data name="SpellingNoDictionary" xml:space="preserve">
+    <value>Válasszon helyesírási szótárat a Beállítások ▸ Git menüpontban. Használjon soronként egy szót tartalmazó UTF-8 fájlt.</value>
+  </data>
+  <data name="SpellingReadFailed" xml:space="preserve">
+    <value>Az Asura nem tudta beolvasni a helyesírási szótárat. Ellenőrizze, hogy a szótárfájl még létezik-e, majd próbálja újra.</value>
+  </data>
+  <data name="SpellingWordsToReview" xml:space="preserve">
+    <value>Ellenőrizendő szavak (a tulajdonnevek és kódazonosítók szándékosak lehetnek):
+
+{words}</value>
+  </data>
+  <data name="StagedDiffTooLargeDetail" xml:space="preserve">
+    <value>Az előkészített módosítások meghaladják az asszisztensi korlátot. Válasszon kisebb commitot.</value>
+  </data>
+  <data name="StagedShowListTooltip" xml:space="preserve">
+    <value>Előkészítettek megtekintése listaként</value>
+  </data>
+  <data name="StagedShowTreeTooltip" xml:space="preserve">
+    <value>Előkészítettek megtekintése faként</value>
+  </data>
+  <data name="StartingBranchField" xml:space="preserve">
+    <value>Kezdő ág vagy revízió</value>
+  </data>
+  <data name="StartingRevisionField" xml:space="preserve">
+    <value>Kezdő revízió</value>
+  </data>
+  <data name="StashIncludeNewFilesOption" xml:space="preserve">
+    <value>Új fájlok belefoglalása</value>
+  </data>
+  <data name="StashKeepStagedOption" xml:space="preserve">
+    <value>Előkészített módosítások megtartása</value>
+  </data>
+  <data name="StashPatchTitle" xml:space="preserve">
+    <value>Stash-patch · {reference}</value>
+  </data>
+  <data name="StashPushMessageOptionalLabel" xml:space="preserve">
+    <value>Üzenet (nem kötelező)</value>
+  </data>
+  <data name="StashPushStashButton" xml:space="preserve">
+    <value>Stashbe helyezés</value>
+  </data>
+  <data name="StashPushStashChangesTitle" xml:space="preserve">
+    <value>Módosítások stashbe helyezése</value>
+  </data>
+  <data name="StashPushStashMessageName" xml:space="preserve">
+    <value>Stash-üzenet</value>
+  </data>
+  <data name="StashPushSubtitle" xml:space="preserve">
+    <value>A munkakönyvtár módosításai a stash-listára kerülnek, a munkafa pedig visszaáll a HEAD állapotára.</value>
+  </data>
+  <data name="StatisticsCommitsLabel" xml:space="preserve">
+    <value>Commitok</value>
+  </data>
+  <data name="StatisticsContributorLabel" xml:space="preserve">
+    <value>Közreműködő</value>
+  </data>
+  <data name="StatisticsContributorsByCommitCountName" xml:space="preserve">
+    <value>Közreműködők commitszám szerint</value>
+  </data>
+  <data name="StatisticsNoCommitsYetLabel" xml:space="preserve">
+    <value>Még nincsenek commitok.</value>
+  </data>
+  <data name="StatisticsRepositorySizeTreemapName" xml:space="preserve">
+    <value>Tárolóméret-fatérkép</value>
+  </data>
+  <data name="StatisticsRepositoryStatisticsTitle" xml:space="preserve">
+    <value>Tároló statisztikái</value>
+  </data>
+  <data name="StatisticsSubtitle" xml:space="preserve">
+    <value>A HEAD-nél követett blobok mérete. Minden téglalap egy felső szintű mappát jelképez; az almodulok tartalma a saját tárolójukban számítódik.</value>
+  </data>
+  <data name="SubjectGuideRange" xml:space="preserve">
+    <value>Adjon meg egy egész számot {minimum} és {maximum} között.</value>
+  </data>
+  <data name="SubmoduleAction" xml:space="preserve">
+    <value>{action, select, Add {Hozzáadás} Initialize {Inicializálás} Update {Frissítés} Sync {Szinkronizálás} other {Eltávolítás}}</value>
+  </data>
+  <data name="SubmoduleActionFailed" xml:space="preserve">
+    <value>Az almodul-művelet nem fejeződött be. Frissítsen, majd próbálja újra.</value>
+  </data>
+  <data name="SubmoduleActionsLabel" xml:space="preserve">
+    <value>Műveletek</value>
+  </data>
+  <data name="SubmoduleActionsName" xml:space="preserve">
+    <value>Műveletek</value>
+  </data>
+  <data name="SubmoduleActionsTooltip" xml:space="preserve">
+    <value>Az almodul újratöltése, frissítése vagy összehasonlítása</value>
+  </data>
+  <data name="SubmoduleCheckedOutRevisionLabel" xml:space="preserve">
+    <value>Kivett revízió</value>
+  </data>
+  <data name="SubmoduleCheckoutRevisionName" xml:space="preserve">
+    <value>Almodul kivett revíziója</value>
+  </data>
+  <data name="SubmoduleCompareHint" xml:space="preserve">
+    <value>Az eltérő fájlok listázásához válassza a Műveletek menüből a Rögzített és kivett állapot összehasonlítása lehetőséget.</value>
+  </data>
+  <data name="SubmoduleCompareRecordedAndCheckoutMenu" xml:space="preserve">
+    <value>Rögzített és kivett állapot összehasonlítása</value>
+  </data>
+  <data name="SubmoduleComparisonNote" xml:space="preserve">
+    <value>A kivett revízió látható a rögzített revízióhoz viszonyítva. A helyi, nem committolt szerkesztések a megnyitott almodul paneljén jelennek meg.</value>
+  </data>
+  <data name="SubmoduleConfirmHeading" xml:space="preserve">
+    <value>{action, select, Add {„{path}” almodul hozzáadása?} Initialize {„{path}” almodul inicializálása?} Update {„{path}” almodul frissítése?} Sync {„{path}” almodul szinkronizálása?} other {„{path}” almodul eltávolítása?}}</value>
+  </data>
+  <data name="SubmoduleDialogTitle" xml:space="preserve">
+    <value>Almodul: {path}</value>
+  </data>
+  <data name="SubmoduleDirtyNotice" xml:space="preserve">
+    <value>Ez az almodul helyi módosításokat tartalmaz. A Git megtagadhatja a checkout áthelyezését, amíg ezeket nem menti.</value>
+  </data>
+  <data name="SubmoduleField" xml:space="preserve">
+    <value>Almodul</value>
+  </data>
+  <data name="SubmoduleFormDetail" xml:space="preserve">
+    <value>A frissítés és az inicializálás rekurzívan fut. Az almodul eltávolítása előkészíti a törlését a szülőtárolóban.</value>
+  </data>
+  <data name="SubmoduleFormTitle" xml:space="preserve">
+    <value>{action, select, Add {Almodul hozzáadása} Initialize {Almodul inicializálása} Update {Almodul frissítése} Sync {Almodul szinkronizálása} other {Almodul eltávolítása}}</value>
+  </data>
+  <data name="SubmoduleInitializeMenu" xml:space="preserve">
+    <value>Inicializálás…</value>
+  </data>
+  <data name="SubmoduleNoLongerRecorded" xml:space="preserve">
+    <value>Ez az almodul már nincs rögzítve a tárolóban.</value>
+  </data>
+  <data name="SubmoduleNotCheckedOut" xml:space="preserve">
+    <value>Nincs kivéve</value>
+  </data>
+  <data name="SubmoduleOpenFailed" xml:space="preserve">
+    <value>Nem sikerült megnyitni az almodult</value>
+  </data>
+  <data name="SubmoduleOpenSubmoduleButton" xml:space="preserve">
+    <value>Almodul megnyitása</value>
+  </data>
+  <data name="SubmodulePathField" xml:space="preserve">
+    <value>Almodul elérési útja</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
+    <value>Rögzített revízió: {revision}</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionLabel" xml:space="preserve">
+    <value>Rögzített revízió</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionName" xml:space="preserve">
+    <value>A szülő indexben rögzített almodul-revízió</value>
+  </data>
+  <data name="SubmoduleRecursiveNotice" xml:space="preserve">
+    <value>A művelet rekurzívan vonatkozik erre az almodulra.</value>
+  </data>
+  <data name="SubmoduleSameFiles" xml:space="preserve">
+    <value>A rögzített és a kivett revízió ugyanazokat a fájlokat tartalmazza.</value>
+  </data>
+  <data name="SubmoduleSelectFileHint" xml:space="preserve">
+    <value>Válasszon ki egy fájlt a változások megtekintéséhez.</value>
+  </data>
+  <data name="SubmoduleSelectedSubmoduleFilePatchName" xml:space="preserve">
+    <value>Kiválasztott almodulfájl patch-e</value>
+  </data>
+  <data name="SubmoduleStateClean" xml:space="preserve">
+    <value>Inicializálva · tiszta</value>
+  </data>
+  <data name="SubmoduleStateCleanMoved" xml:space="preserve">
+    <value>Inicializálva · tiszta · a kivett állapot eltér a rögzített revíziótól</value>
+  </data>
+  <data name="SubmoduleStateDirty" xml:space="preserve">
+    <value>Inicializálva · helyi módosítások vannak</value>
+  </data>
+  <data name="SubmoduleStateDirtyMoved" xml:space="preserve">
+    <value>Inicializálva · helyi módosítások vannak · a kivett állapot eltér a rögzített revíziótól</value>
+  </data>
+  <data name="SubmoduleStateNotInitialized" xml:space="preserve">
+    <value>Nincs inicializálva</value>
+  </data>
+  <data name="SubmoduleSubmoduleRevisionChangesName" xml:space="preserve">
+    <value>Almodul revízióváltozásai</value>
+  </data>
+  <data name="SubmoduleSubmoduleTitle" xml:space="preserve">
+    <value>Almodul</value>
+  </data>
+  <data name="SubmoduleSyncConfiguredURLMenu" xml:space="preserve">
+    <value>Konfigurált URL szinkronizálása…</value>
+  </data>
+  <data name="SubmoduleUpdateCheckoutMenu" xml:space="preserve">
+    <value>Checkout frissítése…</value>
+  </data>
+  <data name="SwitchToNewBranchOption" xml:space="preserve">
+    <value>Átváltás az új ágra</value>
+  </data>
+  <data name="TagCreateCreateTagButton" xml:space="preserve">
+    <value>Címke létrehozása</value>
+  </data>
+  <data name="TagCreateCreateTagTitle" xml:space="preserve">
+    <value>Címke létrehozása</value>
+  </data>
+  <data name="TagCreateMessageOptionalLabel" xml:space="preserve">
+    <value>Üzenet (nem kötelező)</value>
+  </data>
+  <data name="TagCreateNameEmpty" xml:space="preserve">
+    <value>Adjon meg egy nevet a címkének.</value>
+  </data>
+  <data name="TagCreateSubtitle" xml:space="preserve">
+    <value>A címke az aktuális HEAD commitot jelöli meg. Üzenet megadásával annotált címke jön létre.</value>
+  </data>
+  <data name="TagCreateTagMessageName" xml:space="preserve">
+    <value>Címkeüzenet</value>
+  </data>
+  <data name="TagCreateTagNameName" xml:space="preserve">
+    <value>Címke neve</value>
+  </data>
+  <data name="TagDeleteAlsoDeleteTheTagOnRemotesName" xml:space="preserve">
+    <value>Címke törlése a távoli tárolókon is</value>
+  </data>
+  <data name="TagDeleteConfirmDeleteTagName" xml:space="preserve">
+    <value>Címke törlésének megerősítése</value>
+  </data>
+  <data name="TagDeleteDeleteTagButton" xml:space="preserve">
+    <value>Címke törlése</value>
+  </data>
+  <data name="TagDeleteDetail" xml:space="preserve">
+    <value>Eltávolítja a címkét ebből a tárolóból anélkül, hogy érintené a commitokat, amelyekre mutat.</value>
+  </data>
+  <data name="TagDeleteRemotesOption" xml:space="preserve">
+    <value>Törlés a távoli tárolókon is ({remotes})</value>
+  </data>
+  <data name="TagDeleteTitle" xml:space="preserve">
+    <value>„{name}” címke törlése?</value>
+  </data>
+  <data name="TargetRevisionField" xml:space="preserve">
+    <value>Célrevízió</value>
+  </data>
+  <data name="TaskAddPatternAction" xml:space="preserve">
+    <value>Minta hozzáadása</value>
+  </data>
+  <data name="TaskApplyPatchAction" xml:space="preserve">
+    <value>Patch alkalmazása</value>
+  </data>
+  <data name="TaskApplyPatchDetail" xml:space="preserve">
+    <value>Egységesített (unified) patch alkalmazása a munkafára. A Git a fájlok írása előtt ellenőrzi a kontextust.</value>
+  </data>
+  <data name="TaskApplyPatchTitle" xml:space="preserve">
+    <value>Patch alkalmazása</value>
+  </data>
+  <data name="TaskBenchmarkTitle" xml:space="preserve">
+    <value>Állapot-olvasási idő</value>
+  </data>
+  <data name="TaskBisectStartAction" xml:space="preserve">
+    <value>Bisect indítása</value>
+  </data>
+  <data name="TaskBisectStartDetail" xml:space="preserve">
+    <value>A Git kiveszi az ezen revíziók közötti jelölteket. A műveleti vezérlőkben jelölje meg mindegyiket jóként, rosszként vagy kihagyottként.</value>
+  </data>
+  <data name="TaskBisectStartTitle" xml:space="preserve">
+    <value>Bisect indítása</value>
+  </data>
+  <data name="TaskBlameAction" xml:space="preserve">
+    <value>Blame megjelenítése</value>
+  </data>
+  <data name="TaskBlameTitle" xml:space="preserve">
+    <value>Fájl blame</value>
+  </data>
+  <data name="TaskConflictForecastDetail" xml:space="preserve">
+    <value>Próba-összeolvasztás futtatása az ágak mozgatása, valamint az index és a munkafa módosítása nélkül.</value>
+  </data>
+  <data name="TaskConflictForecastTitle" xml:space="preserve">
+    <value>Összeolvasztási ütközések előnézete</value>
+  </data>
+  <data name="TaskDefaultDetail" xml:space="preserve">
+    <value>Futtatás előtt tekintse át a művelet hatókörét.</value>
+  </data>
+  <data name="TaskExportPatchAction" xml:space="preserve">
+    <value>Patch exportálása</value>
+  </data>
+  <data name="TaskExportPatchTitle" xml:space="preserve">
+    <value>Patch exportálása</value>
+  </data>
+  <data name="TaskExternalDiffAction" xml:space="preserve">
+    <value>Diff eszköz megnyitása</value>
+  </data>
+  <data name="TaskExternalDiffTitle" xml:space="preserve">
+    <value>Külső diff eszköz</value>
+  </data>
+  <data name="TaskExternalMergeAction" xml:space="preserve">
+    <value>Merge eszköz megnyitása</value>
+  </data>
+  <data name="TaskExternalMergeTitle" xml:space="preserve">
+    <value>Külső merge eszköz</value>
+  </data>
+  <data name="TaskIgnorePatternDetail" xml:space="preserve">
+    <value>Egy minta hozzáfűzése a .gitignore fájlhoz. A követett fájlok továbbra is követettek maradnak.</value>
+  </data>
+  <data name="TaskIgnorePatternTitle" xml:space="preserve">
+    <value>Mellőzési minta hozzáadása</value>
+  </data>
+  <data name="TaskLfsLockAction" xml:space="preserve">
+    <value>Zárolás</value>
+  </data>
+  <data name="TaskLfsTitle" xml:space="preserve">
+    <value>{task, select, LfsInstall {Git LFS · Telepítés} LfsFetch {Git LFS · Fetch} LfsPull {Git LFS · Pull} LfsTrack {Git LFS · Követés} LfsUntrack {Git LFS · Követés megszüntetése} LfsLock {Git LFS · Zárolás} LfsUnlock {Git LFS · Feloldás} other {Git LFS · Állapot}}</value>
+  </data>
+  <data name="TaskLfsTrackAction" xml:space="preserve">
+    <value>Követés</value>
+  </data>
+  <data name="TaskLfsUnlockAction" xml:space="preserve">
+    <value>Feloldás</value>
+  </data>
+  <data name="TaskLfsUntrackAction" xml:space="preserve">
+    <value>Követés megszüntetése</value>
+  </data>
+  <data name="TaskPreviewAction" xml:space="preserve">
+    <value>Előnézet</value>
+  </data>
+  <data name="TaskPruneAction" xml:space="preserve">
+    <value>Tisztítás</value>
+  </data>
+  <data name="TaskPruneRemoteTitle" xml:space="preserve">
+    <value>Távoli ágak tisztítása</value>
+  </data>
+  <data name="TaskRangeHistoryAction" xml:space="preserve">
+    <value>Előzmények megjelenítése</value>
+  </data>
+  <data name="TaskRangeHistoryTitle" xml:space="preserve">
+    <value>Sorelőzmények</value>
+  </data>
+  <data name="TaskRunAction" xml:space="preserve">
+    <value>Futtatás</value>
+  </data>
+  <data name="TaskSetUpstreamAction" xml:space="preserve">
+    <value>Követő ág beállítása</value>
+  </data>
+  <data name="TaskSetUpstreamTitle" xml:space="preserve">
+    <value>Követő ág beállítása</value>
+  </data>
+  <data name="TaskSignatureAction" xml:space="preserve">
+    <value>Aláírás ellenőrzése</value>
+  </data>
+  <data name="TaskSignatureTitle" xml:space="preserve">
+    <value>Commit-aláírás</value>
+  </data>
+  <data name="TaskStatisticsTitle" xml:space="preserve">
+    <value>Tároló statisztikái</value>
+  </data>
+  <data name="TaskUnsetUpstreamAction" xml:space="preserve">
+    <value>Követő ág eltávolítása</value>
+  </data>
+  <data name="TaskUnsetUpstreamTitle" xml:space="preserve">
+    <value>Követő ág eltávolítása</value>
+  </data>
+  <data name="TrackingBranchField" xml:space="preserve">
+    <value>Követő ág</value>
+  </data>
+  <data name="UnbornBranchStatus" xml:space="preserve">
+    <value>{branch} (nincs commit)</value>
+  </data>
+  <data name="UnresolvedFileCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nincs feloldatlan fájl} one {# feloldatlan fájl} other {# feloldatlan fájl}}</value>
+  </data>
+  <data name="UnstagedShowListTooltip" xml:space="preserve">
+    <value>Nem előkészített módosítások megtekintése listaként</value>
+  </data>
+  <data name="UnstagedShowTreeTooltip" xml:space="preserve">
+    <value>Nem előkészített módosítások megtekintése faként</value>
+  </data>
+  <data name="WorkflowChooseFieldName" xml:space="preserve">
+    <value>{field} kiválasztása</value>
+  </data>
+  <data name="WorkflowValueRequired" xml:space="preserve">
+    <value>A folytatáshoz adjon meg egy értéket.</value>
+  </data>
+  <data name="WorktreeChooseFolderForBranchTitle" xml:space="preserve">
+    <value>Mappa kiválasztása a(z) „{branch}” ághoz</value>
+  </data>
+  <data name="WorktreeChooseFolderTitle" xml:space="preserve">
+    <value>Mappa kiválasztása a worktree-hez</value>
+  </data>
+  <data name="WorktreeField" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="WorktreeFormTitle" xml:space="preserve">
+    <value>{action, select, Lock {Worktree zárolása} Unlock {Worktree zárolásának feloldása} other {Worktree eltávolítása}}</value>
+  </data>
+  <data name="WorktreeLockAction" xml:space="preserve">
+    <value>Zárolás</value>
+  </data>
+  <data name="WorktreeLockDetail" xml:space="preserve">
+    <value>A zárolt worktree akkor is regisztrálva marad, ha a mappája egy éppen nem csatlakoztatott meghajtón található.</value>
+  </data>
+  <data name="WorktreePathField" xml:space="preserve">
+    <value>Worktree elérési útja</value>
+  </data>
+  <data name="WorktreeRemoveAction" xml:space="preserve">
+    <value>Worktree eltávolítása</value>
+  </data>
+  <data name="WorktreeRemoveDetail" xml:space="preserve">
+    <value>A Git csak a tiszta worktree-ket távolítja el. A helyi módosításokat tartalmazó vagy zárolt worktree-k nem kerülnek eltávolításra.</value>
+  </data>
+  <data name="WorktreeRemoveVerb" xml:space="preserve">
+    <value>Eltávolítás</value>
+  </data>
+  <data name="WorktreeUnlockAction" xml:space="preserve">
+    <value>Feloldás</value>
+  </data>
+</root>

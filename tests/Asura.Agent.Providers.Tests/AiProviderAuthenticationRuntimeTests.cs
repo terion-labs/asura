@@ -504,7 +504,7 @@ public sealed class AiProviderAuthenticationRuntimeTests
             "ai_provider_oauth_token_response_missing_refresh_token",
             result.StableCode);
         Assert.Equal(HttpStatusCode.BadRequest, callbackResponse.StatusCode);
-        Assert.Contains("did not include a refresh token", callbackBody);
+        Assert.Contains("didn't include a refresh token", callbackBody);
         Assert.DoesNotContain("browser-access-secret", callbackBody);
     }
 

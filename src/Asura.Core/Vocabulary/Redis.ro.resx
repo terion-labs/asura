@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFields" xml:space="preserve">
+    <value>Adaugă câmpuri</value>
+  </data>
+  <data name="AddHeadingEntry" xml:space="preserve">
+    <value>Intrare nouă</value>
+  </data>
+  <data name="AddHeadingFields" xml:space="preserve">
+    <value>Câmpuri noi</value>
+  </data>
+  <data name="AddHeadingJson" xml:space="preserve">
+    <value>json nou</value>
+  </data>
+  <data name="AddHeadingMembers" xml:space="preserve">
+    <value>Membri noi</value>
+  </data>
+  <data name="AddHeadingSample" xml:space="preserve">
+    <value>Eșantion nou</value>
+  </data>
+  <data name="AddHeadingValue" xml:space="preserve">
+    <value>Valoare nouă</value>
+  </data>
+  <data name="AddHeadingValues" xml:space="preserve">
+    <value>Valori noi</value>
+  </data>
+  <data name="AddMembers" xml:space="preserve">
+    <value>Adaugă membri</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Adaugă rând</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Adaugă încă o intrare</value>
+  </data>
+  <data name="AddSample" xml:space="preserve">
+    <value>Adaugă eșantion</value>
+  </data>
+  <data name="AddValueName" xml:space="preserve">
+    <value>Valoarea Redis de adăugat</value>
+  </data>
+  <data name="Append" xml:space="preserve">
+    <value>Adaugă la final</value>
+  </data>
+  <data name="AppendEntry" xml:space="preserve">
+    <value>Adaugă intrare la final</value>
+  </data>
+  <data name="ApplyTtlName" xml:space="preserve">
+    <value>Aplică timpul de viață Redis</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Închide panoul Redis</value>
+  </data>
+  <data name="ClusterDatabaseZeroOnly" xml:space="preserve">
+    <value>Redis Cluster are doar baza de date 0. Alege baza de date 0 pentru a continua.</value>
+  </data>
+  <data name="CommandFailed" xml:space="preserve">
+    <value>Asura nu a putut finaliza acea comandă Redis. Încearcă din nou; dacă eșuează în continuare, reconectează-te.</value>
+  </data>
+  <data name="CommandOutOfMemory" xml:space="preserve">
+    <value>Serverul Redis nu mai are memorie disponibilă și a refuzat scrierea. Eliberează memorie pe server, apoi încearcă din nou.</value>
+  </data>
+  <data name="CommandPermission" xml:space="preserve">
+    <value>Acest utilizator Redis nu are permisiunea de a executa acea comandă. Solicită acces administratorului serverului sau conectează-te ca alt utilizator.</value>
+  </data>
+  <data name="CommandReadOnly" xml:space="preserve">
+    <value>Acest server Redis este doar pentru citire. Conectează-te la nodul principal pentru a face modificări.</value>
+  </data>
+  <data name="CommandRefused" xml:space="preserve">
+    <value>Redis a refuzat comanda. Verifică valorile introduse, apoi încearcă din nou.</value>
+  </data>
+  <data name="CommandTimedOut" xml:space="preserve">
+    <value>Serverul Redis nu a răspuns la timp. Încearcă din nou sau restrânge cererea.</value>
+  </data>
+  <data name="CommandTls" xml:space="preserve">
+    <value>Conexiunea securizată la serverul Redis a eșuat. Reconectează-te, apoi încearcă din nou.</value>
+  </data>
+  <data name="CommandUnreachable" xml:space="preserve">
+    <value>Conexiunea la serverul Redis s-a pierdut. Reconectează-te, apoi încearcă din nou.</value>
+  </data>
+  <data name="CommandWrongType" xml:space="preserve">
+    <value>Acea cheie conține acum un alt tip de valoare. Reîmprospătează cheia, apoi încearcă din nou.</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>Confirmă ștergerea</value>
+  </data>
+  <data name="ConnectDescription" xml:space="preserve">
+    <value>Conectează-te la Redis</value>
+  </data>
+  <data name="ConnectFailed" xml:space="preserve">
+    <value>Asura nu s-a putut conecta la serverul Redis. Verifică setările conexiunii, apoi încearcă din nou.</value>
+  </data>
+  <data name="ConnectPermission" xml:space="preserve">
+    <value>Acest utilizator Redis nu are permisiunea de a se conecta. Verifică numele de utilizator sau solicită acces administratorului serverului.</value>
+  </data>
+  <data name="ConnectRefused" xml:space="preserve">
+    <value>Serverul Redis a refuzat conexiunea. Verifică setările conexiunii, apoi încearcă din nou.</value>
+  </data>
+  <data name="ConnectTimedOut" xml:space="preserve">
+    <value>Serverul Redis nu a răspuns la timp. Verifică conexiunea și încearcă din nou.</value>
+  </data>
+  <data name="ConnectTls" xml:space="preserve">
+    <value>Asura nu a putut stabili o conexiune securizată la serverul Redis. Verifică setările TLS ale conexiunii, apoi încearcă din nou.</value>
+  </data>
+  <data name="ConnectUnreachable" xml:space="preserve">
+    <value>Asura nu a putut contacta serverul Redis. Verifică dacă rulează și dacă gazda și portul sunt corecte, apoi încearcă din nou.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Conectat la {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Se conectează la {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Nu s-a putut conecta la {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Nicio conexiune</value>
+  </data>
+  <data name="ConnectionStatusNotConnected" xml:space="preserve">
+    <value>Neconectat</value>
+  </data>
+  <data name="ConnectionStatusPasswordRequired" xml:space="preserve">
+    <value>{name} necesită o parolă</value>
+  </data>
+  <data name="CreateKey" xml:space="preserve">
+    <value>Creează cheie</value>
+  </data>
+  <data name="CreateKeySubmitName" xml:space="preserve">
+    <value>Creează cheia Redis</value>
+  </data>
+  <data name="DatabaseOutOfRange" xml:space="preserve">
+    <value>Acest server Redis are bazele de date de la 0 la {last}. Alege una dintre ele pentru a continua.</value>
+  </data>
+  <data name="DeleteKey" xml:space="preserve">
+    <value>Șterge cheia</value>
+  </data>
+  <data name="DeleteKeyName" xml:space="preserve">
+    <value>Șterge cheia Redis selectată</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Deconectează</value>
+  </data>
+  <data name="DisconnectDescription" xml:space="preserve">
+    <value>Deconectează de la Redis</value>
+  </data>
+  <data name="DriverDatabaseLabel" xml:space="preserve">
+    <value>Bază de date logică</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Editează conexiunea Redis</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Editează conexiunea…</value>
+  </data>
+  <data name="EditJsonName" xml:space="preserve">
+    <value>Documentul JSON Redis de scris înapoi</value>
+  </data>
+  <data name="EditValueName" xml:space="preserve">
+    <value>Valoarea Redis de scris înapoi</value>
+  </data>
+  <data name="EnterAtLeastOneEntry" xml:space="preserve">
+    <value>Introdu cel puțin o intrare.</value>
+  </data>
+  <data name="EnterConnectionString" xml:space="preserve">
+    <value>Introdu un șir de conexiune sau un URL Redis, apoi conectează-te din nou.</value>
+  </data>
+  <data name="EnterDatabaseNumber" xml:space="preserve">
+    <value>Introdu un număr de bază de date mai mare sau egal cu 0, apoi conectează-te din nou.</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>Introdu un nume de câmp.</value>
+  </data>
+  <data name="EnterFieldNameEveryRow" xml:space="preserve">
+    <value>Introdu un nume de câmp pentru fiecare rând.</value>
+  </data>
+  <data name="EnterHost" xml:space="preserve">
+    <value>Introdu numele de gazdă sau adresa serverului Redis, apoi conectează-te din nou.</value>
+  </data>
+  <data name="EnterKeyName" xml:space="preserve">
+    <value>Introdu un nume de cheie.</value>
+  </data>
+  <data name="EnterNewKeyFieldName" xml:space="preserve">
+    <value>Introdu un nume de câmp pentru noua cheie.</value>
+  </data>
+  <data name="EnterSampleValue" xml:space="preserve">
+    <value>Introdu o valoare validă pentru eșantionul de serie temporală.</value>
+  </data>
+  <data name="EnterScoreEveryRow" xml:space="preserve">
+    <value>Introdu un scor valid de set ordonat pentru fiecare rând.</value>
+  </data>
+  <data name="EnterSortedSetScore" xml:space="preserve">
+    <value>Introdu un scor valid pentru setul ordonat.</value>
+  </data>
+  <data name="EntriesFields" xml:space="preserve">
+    <value>Câmpuri</value>
+  </data>
+  <data name="EntriesMembers" xml:space="preserve">
+    <value>Membri</value>
+  </data>
+  <data name="EntriesNotRemovable" xml:space="preserve">
+    <value>Intrările de acest tip nu pot fi eliminate pe rând. Șterge întreaga cheie în schimb.</value>
+  </data>
+  <data name="EntriesValues" xml:space="preserve">
+    <value>Valori</value>
+  </data>
+  <data name="EntryChanged" xml:space="preserve">
+    <value>Intrarea Redis s-a modificat după afișare. Asura a reîmprospătat valoarea în loc să o șteargă.</value>
+  </data>
+  <data name="EntryHeadingDocument" xml:space="preserve">
+    <value>Document</value>
+  </data>
+  <data name="EntryHeadingSelected" xml:space="preserve">
+    <value>Intrare selectată</value>
+  </data>
+  <data name="EntryHeadingValue" xml:space="preserve">
+    <value>Valoare</value>
+  </data>
+  <data name="EntryNotEditable" xml:space="preserve">
+    <value>Această intrare nu poate fi modificată pe loc. Șterge-o și adaug-o din nou.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Eroare Redis</value>
+  </data>
+  <data name="ExpiryNotPositive" xml:space="preserve">
+    <value>Expirarea trebuie să fie un număr pozitiv de secunde.</value>
+  </data>
+  <data name="FieldHeader" xml:space="preserve">
+    <value>Câmp</value>
+  </data>
+  <data name="FormFieldLabel" xml:space="preserve">
+    <value>Câmp</value>
+  </data>
+  <data name="FormMemberLabel" xml:space="preserve">
+    <value>Membru</value>
+  </data>
+  <data name="FormSampleLabel" xml:space="preserve">
+    <value>Eșantion</value>
+  </data>
+  <data name="FormScoreLabel" xml:space="preserve">
+    <value>Scor</value>
+  </data>
+  <data name="FormValueLabel" xml:space="preserve">
+    <value>Valoare</value>
+  </data>
+  <data name="IdentityEntry" xml:space="preserve">
+    <value>Intrare</value>
+  </data>
+  <data name="IdentityField" xml:space="preserve">
+    <value>Câmp</value>
+  </data>
+  <data name="IdentityHeader" xml:space="preserve">
+    <value>Identificator</value>
+  </data>
+  <data name="IdentityMember" xml:space="preserve">
+    <value>Membru</value>
+  </data>
+  <data name="IdentityPosition" xml:space="preserve">
+    <value>Poziție</value>
+  </data>
+  <data name="KeyCount" xml:space="preserve">
+    <value>{count, plural, one {# cheie} few {# chei} other {# de chei}}</value>
+  </data>
+  <data name="KeyFilterName" xml:space="preserve">
+    <value>Filtrează cheile Redis</value>
+  </data>
+  <data name="KeyFilterTooltip" xml:space="preserve">
+    <value>Șablon glob; apasă Return pentru a filtra lista de chei</value>
+  </data>
+  <data name="KeyFilterWatermark" xml:space="preserve">
+    <value>Filtrează cheile, de ex. user:*</value>
+  </data>
+  <data name="KeyListSplitterName" xml:space="preserve">
+    <value>Redimensionează lista de chei Redis</value>
+  </data>
+  <data name="KeyPersistent" xml:space="preserve">
+    <value>persistent</value>
+  </data>
+  <data name="KeyRowName" xml:space="preserve">
+    <value>Cheia Redis {name}</value>
+  </data>
+  <data name="KeySizeUnknown" xml:space="preserve">
+    <value>dimensiune necunoscută</value>
+  </data>
+  <data name="KeySnapshotGone" xml:space="preserve">
+    <value>Cheia nu mai există.</value>
+  </data>
+  <data name="KeySnapshotJsonLimit" xml:space="preserve">
+    <value>Previzualizarea JSON este limitată la {limit} de caractere.</value>
+  </data>
+  <data name="KeyTimeToLive" xml:space="preserve">
+    <value>TTL {remaining}</value>
+  </data>
+  <data name="KeyValueName" xml:space="preserve">
+    <value>Valoarea cheii Redis</value>
+  </data>
+  <data name="KeysListName" xml:space="preserve">
+    <value>Chei Redis</value>
+  </data>
+  <data name="KeysView" xml:space="preserve">
+    <value>Chei</value>
+  </data>
+  <data name="KeysViewName" xml:space="preserve">
+    <value>Răsfoiește cheile Redis</value>
+  </data>
+  <data name="ListElementByPosition" xml:space="preserve">
+    <value>Un element al listei este adresat prin poziția sa.</value>
+  </data>
+  <data name="LoadMoreKeys" xml:space="preserve">
+    <value>Încarcă mai multe chei</value>
+  </data>
+  <data name="LoadMoreKeysName" xml:space="preserve">
+    <value>Încarcă mai multe chei Redis</value>
+  </data>
+  <data name="LogicalDatabaseName" xml:space="preserve">
+    <value>Bază de date logică Redis</value>
+  </data>
+  <data name="LogicalDatabaseOption" xml:space="preserve">
+    <value>DB {index}</value>
+  </data>
+  <data name="MessageChannelHeader" xml:space="preserve">
+    <value>Canal</value>
+  </data>
+  <data name="MessagePayloadHeader" xml:space="preserve">
+    <value>Conținut</value>
+  </data>
+  <data name="MessageTimeHeader" xml:space="preserve">
+    <value>Oră</value>
+  </data>
+  <data name="MessagesListName" xml:space="preserve">
+    <value>Mesaje Redis</value>
+  </data>
+  <data name="NewKeyAddRowName" xml:space="preserve">
+    <value>Adaugă încă o intrare pentru cheia nouă</value>
+  </data>
+  <data name="NewKeyJsonName" xml:space="preserve">
+    <value>Document JSON Redis nou</value>
+  </data>
+  <data name="NewKeyName" xml:space="preserve">
+    <value>Creează o cheie Redis</value>
+  </data>
+  <data name="NewKeyNameLabel" xml:space="preserve">
+    <value>Cheie</value>
+  </data>
+  <data name="NewKeyNameName" xml:space="preserve">
+    <value>Numele noii chei Redis</value>
+  </data>
+  <data name="NewKeyRemoveRowName" xml:space="preserve">
+    <value>Elimină această intrare pentru cheia nouă</value>
+  </data>
+  <data name="NewKeyTitle" xml:space="preserve">
+    <value>Cheie nouă</value>
+  </data>
+  <data name="NewKeyTooltip" xml:space="preserve">
+    <value>Cheie nouă…</value>
+  </data>
+  <data name="NewKeyTtlHint" xml:space="preserve">
+    <value>Lasă gol pentru a nu expira.</value>
+  </data>
+  <data name="NewKeyTtlName" xml:space="preserve">
+    <value>Timpul de viață în secunde al noii chei Redis</value>
+  </data>
+  <data name="NewKeyTypeName" xml:space="preserve">
+    <value>Tipul noii chei Redis</value>
+  </data>
+  <data name="NewKeyValueName" xml:space="preserve">
+    <value>Valoarea noii chei Redis</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Nicio conexiune — alege una din meniul de conexiuni.</value>
+  </data>
+  <data name="NoEntriesBody" xml:space="preserve">
+    <value>Această cheie nu are intrări de afișat pe această pagină.</value>
+  </data>
+  <data name="NoEntriesHeading" xml:space="preserve">
+    <value>Nicio intrare</value>
+  </data>
+  <data name="NoKeySelectedBody" xml:space="preserve">
+    <value>Valorile se încarcă câte o pagină pe rând, cu editare adaptată fiecărui tip de cheie.</value>
+  </data>
+  <data name="NoKeySelectedHeading" xml:space="preserve">
+    <value>Selectează o cheie Redis</value>
+  </data>
+  <data name="NoKeysBody" xml:space="preserve">
+    <value>Conectează-te, apoi scanează. Sunt citite doar cheile care se potrivesc cu șablonul de mai sus.</value>
+  </data>
+  <data name="NoKeysHeading" xml:space="preserve">
+    <value>Încă nu există chei</value>
+  </data>
+  <data name="NoMessagesBody" xml:space="preserve">
+    <value>Cele mai noi primele. Panoul păstrează cele mai recente 500 de mesaje primite.</value>
+  </data>
+  <data name="NoMessagesHeading" xml:space="preserve">
+    <value>Niciun mesaj</value>
+  </data>
+  <data name="NoResultsBody" xml:space="preserve">
+    <value>Alege un index și rulează o interogare.</value>
+  </data>
+  <data name="NoResultsHeading" xml:space="preserve">
+    <value>Niciun rezultat</value>
+  </data>
+  <data name="NoSshTunnels" xml:space="preserve">
+    <value>Această versiune de Asura nu poate deschide tuneluri SSH. Alege în schimb o conexiune directă la serverul Redis.</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Panou Redis</value>
+  </data>
+  <data name="PubSubDeliveryNote" xml:space="preserve">
+    <value>Cel mult o dată: mesajele trimise cât timp nu ești abonat sunt pierdute.</value>
+  </data>
+  <data name="PubSubView" xml:space="preserve">
+    <value>Pub/Sub</value>
+  </data>
+  <data name="PubSubViewName" xml:space="preserve">
+    <value>Afișează publicarea și abonarea Redis</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>Publică</value>
+  </data>
+  <data name="PublishChannelName" xml:space="preserve">
+    <value>Canalul Redis pe care se publică</value>
+  </data>
+  <data name="PublishChannelWatermark" xml:space="preserve">
+    <value>Canal</value>
+  </data>
+  <data name="PublishHeading" xml:space="preserve">
+    <value>Publicare</value>
+  </data>
+  <data name="PublishName" xml:space="preserve">
+    <value>Publică mesajul Redis</value>
+  </data>
+  <data name="PublishPayloadName" xml:space="preserve">
+    <value>Conținutul mesajului Redis</value>
+  </data>
+  <data name="PublishPayloadWatermark" xml:space="preserve">
+    <value>Conținut</value>
+  </data>
+  <data name="PublishSharded" xml:space="preserve">
+    <value>Pe shard</value>
+  </data>
+  <data name="PublishShardedName" xml:space="preserve">
+    <value>Publică pe canalul shard</value>
+  </data>
+  <data name="RedisSubscriptionKindChannel" xml:space="preserve">
+    <value>Canal</value>
+  </data>
+  <data name="RedisSubscriptionKindPattern" xml:space="preserve">
+    <value>Șablon</value>
+  </data>
+  <data name="RedisSubscriptionKindShard" xml:space="preserve">
+    <value>Shard</value>
+  </data>
+  <data name="RefreshIndexes" xml:space="preserve">
+    <value>Reîmprospătează indecșii</value>
+  </data>
+  <data name="RefreshIndexesName" xml:space="preserve">
+    <value>Reîmprospătează indecșii de căutare Redis</value>
+  </data>
+  <data name="RemoveEntry" xml:space="preserve">
+    <value>Elimină intrarea</value>
+  </data>
+  <data name="RemoveEntryName" xml:space="preserve">
+    <value>Elimină intrarea Redis selectată</value>
+  </data>
+  <data name="RemoveField" xml:space="preserve">
+    <value>Elimină câmpul</value>
+  </data>
+  <data name="RemoveMember" xml:space="preserve">
+    <value>Elimină membrul</value>
+  </data>
+  <data name="RemoveRowName" xml:space="preserve">
+    <value>Elimină această intrare</value>
+  </data>
+  <data name="RemoveRowTooltip" xml:space="preserve">
+    <value>Elimină acest rând</value>
+  </data>
+  <data name="RemoveValue" xml:space="preserve">
+    <value>Elimină valoarea</value>
+  </data>
+  <data name="ReplaceDocument" xml:space="preserve">
+    <value>Înlocuiește documentul</value>
+  </data>
+  <data name="ReplaceMember" xml:space="preserve">
+    <value>Înlocuiește membrul</value>
+  </data>
+  <data name="RestartScanName" xml:space="preserve">
+    <value>Repornește scanarea cheilor Redis</value>
+  </data>
+  <data name="RestartScanTooltip" xml:space="preserve">
+    <value>Repornește scanarea</value>
+  </data>
+  <data name="RunSearchName" xml:space="preserve">
+    <value>Rulează căutarea Redis</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura nu a putut salva conexiunea în {store}. Conexiunea salvată anterior rămâne neschimbată.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura nu a putut salva conexiunea în {store}. Conexiunea salvată anterior rămâne neschimbată. Este posibil să fie nevoie să elimini o credențială de recuperare neutilizată din Securitate și secrete.</value>
+  </data>
+  <data name="SaveField" xml:space="preserve">
+    <value>Salvează câmpul</value>
+  </data>
+  <data name="SaveMember" xml:space="preserve">
+    <value>Salvează membrul</value>
+  </data>
+  <data name="SaveValue" xml:space="preserve">
+    <value>Salvează valoarea</value>
+  </data>
+  <data name="ScanComplete" xml:space="preserve">
+    <value>{count, plural, one {Scanare finalizată · # cheie încărcată} few {Scanare finalizată · # chei încărcate} other {Scanare finalizată · # de chei încărcate}}</value>
+  </data>
+  <data name="ScanLive" xml:space="preserve">
+    <value>{count, plural, one {# cheie încărcată · SCAN în timp real} few {# chei încărcate · SCAN în timp real} other {# de chei încărcate · SCAN în timp real}}</value>
+  </data>
+  <data name="ScanProgressName" xml:space="preserve">
+    <value>Progresul scanării cheilor Redis</value>
+  </data>
+  <data name="ScoreHeader" xml:space="preserve">
+    <value>Scor</value>
+  </data>
+  <data name="SearchDocumentHeader" xml:space="preserve">
+    <value>Document</value>
+  </data>
+  <data name="SearchIndexLabel" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="SearchIndexName" xml:space="preserve">
+    <value>Index de căutare Redis</value>
+  </data>
+  <data name="SearchMatched" xml:space="preserve">
+    <value>Căutarea a găsit {total, number}</value>
+  </data>
+  <data name="SearchMatchedTruncated" xml:space="preserve">
+    <value>Căutarea a găsit {total, number}; se afișează primele 200</value>
+  </data>
+  <data name="SearchQueryLabel" xml:space="preserve">
+    <value>Interogare</value>
+  </data>
+  <data name="SearchQueryName" xml:space="preserve">
+    <value>Interogare de căutare Redis</value>
+  </data>
+  <data name="SearchResultHeader" xml:space="preserve">
+    <value>Rezultat</value>
+  </data>
+  <data name="SearchResultsName" xml:space="preserve">
+    <value>Rezultatele căutării Redis</value>
+  </data>
+  <data name="SearchUnavailableBody" xml:space="preserve">
+    <value>Acest server nu acceptă FT.SEARCH sau utilizatorul tău Redis nu poate verifica ce comenzi acceptă.</value>
+  </data>
+  <data name="SearchUnavailableHeading" xml:space="preserve">
+    <value>Redis Search este indisponibil</value>
+  </data>
+  <data name="SearchView" xml:space="preserve">
+    <value>Căutare</value>
+  </data>
+  <data name="SearchViewName" xml:space="preserve">
+    <value>Interoghează un index de căutare Redis</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Selectează conexiunea</value>
+  </data>
+  <data name="SelectKeyHint" xml:space="preserve">
+    <value>Selectează o cheie pentru a-i inspecta valoarea.</value>
+  </data>
+  <data name="SelectRowHint" xml:space="preserve">
+    <value>Selectează un rând de mai sus pentru a-l edita.</value>
+  </data>
+  <data name="SelectedEntryName" xml:space="preserve">
+    <value>Intrarea Redis selectată</value>
+  </data>
+  <data name="SelectedKeyName" xml:space="preserve">
+    <value>Cheia Redis selectată</value>
+  </data>
+  <data name="ServerFacts" xml:space="preserve">
+    <value>Redis {version} · {topology} · DB {database}</value>
+  </data>
+  <data name="ServerSummaryName" xml:space="preserve">
+    <value>Rezumat server Redis</value>
+  </data>
+  <data name="SetValue" xml:space="preserve">
+    <value>Setează valoarea</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Stare Redis</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Conectat</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Se conectează</value>
+  </data>
+  <data name="StatusConnectionFailed" xml:space="preserve">
+    <value>Conexiune eșuată</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>Deconectat</value>
+  </data>
+  <data name="StatusPasswordRequired" xml:space="preserve">
+    <value>Parolă necesară</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>Abonează-te</value>
+  </data>
+  <data name="SubscribeHeading" xml:space="preserve">
+    <value>Abonare</value>
+  </data>
+  <data name="SubscribeName" xml:space="preserve">
+    <value>Abonează-te la un canal Redis</value>
+  </data>
+  <data name="SubscribeTargetName" xml:space="preserve">
+    <value>Canal sau șablon Redis</value>
+  </data>
+  <data name="SubscribeTargetWatermark" xml:space="preserve">
+    <value>Canal sau șablon</value>
+  </data>
+  <data name="SubscriptionKindName" xml:space="preserve">
+    <value>Tip de abonare Redis</value>
+  </data>
+  <data name="SubscriptionsListName" xml:space="preserve">
+    <value>Abonamente Redis</value>
+  </data>
+  <data name="TcpOnly" xml:space="preserve">
+    <value>Asura se conectează la Redis doar prin TCP. Introdu gazda și portul serverului.</value>
+  </data>
+  <data name="TopologyCluster" xml:space="preserve">
+    <value>Cluster</value>
+  </data>
+  <data name="TopologySentinel" xml:space="preserve">
+    <value>Sentinel</value>
+  </data>
+  <data name="TopologyStandalone" xml:space="preserve">
+    <value>Standalone</value>
+  </data>
+  <data name="TopologyUnknown" xml:space="preserve">
+    <value>Necunoscut</value>
+  </data>
+  <data name="TtlName" xml:space="preserve">
+    <value>Timp de viață Redis în secunde</value>
+  </data>
+  <data name="TtlSecondsLabel" xml:space="preserve">
+    <value>Secunde TTL</value>
+  </data>
+  <data name="TtlTooltip" xml:space="preserve">
+    <value>Secunde până la expirarea cheii. Lasă gol pentru a elimina expirarea.</value>
+  </data>
+  <data name="UnknownVersion" xml:space="preserve">
+    <value>necunoscut</value>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>Dezabonează-te</value>
+  </data>
+  <data name="UnsubscribeName" xml:space="preserve">
+    <value>Dezabonează-te de la abonamentul Redis selectat</value>
+  </data>
+  <data name="UnsupportedNewKeyType" xml:space="preserve">
+    <value>Asura nu poate crea o cheie de acel tip. Alege alt tip.</value>
+  </data>
+  <data name="ViewPickerName" xml:space="preserve">
+    <value>Vizualizare Redis</value>
+  </data>
+  <data name="WithServerReply" xml:space="preserve">
+    <value>{message} Redis a răspuns: {reply}</value>
+  </data>
+  <data name="WriteBackName" xml:space="preserve">
+    <value>Scrie înapoi valoarea Redis editată</value>
+  </data>
+  <data name="WriteValueName" xml:space="preserve">
+    <value>Scrie valoarea Redis</value>
+  </data>
+</root>

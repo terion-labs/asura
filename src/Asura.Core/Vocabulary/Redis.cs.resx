@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFields" xml:space="preserve">
+    <value>Přidat pole</value>
+  </data>
+  <data name="AddHeadingEntry" xml:space="preserve">
+    <value>Nová položka</value>
+  </data>
+  <data name="AddHeadingFields" xml:space="preserve">
+    <value>Nová pole</value>
+  </data>
+  <data name="AddHeadingJson" xml:space="preserve">
+    <value>Nový json</value>
+  </data>
+  <data name="AddHeadingMembers" xml:space="preserve">
+    <value>Noví členové</value>
+  </data>
+  <data name="AddHeadingSample" xml:space="preserve">
+    <value>Nový vzorek</value>
+  </data>
+  <data name="AddHeadingValue" xml:space="preserve">
+    <value>Nová hodnota</value>
+  </data>
+  <data name="AddHeadingValues" xml:space="preserve">
+    <value>Nové hodnoty</value>
+  </data>
+  <data name="AddMembers" xml:space="preserve">
+    <value>Přidat členy</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Přidat řádek</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Přidat další položku</value>
+  </data>
+  <data name="AddSample" xml:space="preserve">
+    <value>Přidat vzorek</value>
+  </data>
+  <data name="AddValueName" xml:space="preserve">
+    <value>Hodnota Redis k přidání</value>
+  </data>
+  <data name="Append" xml:space="preserve">
+    <value>Přidat na konec</value>
+  </data>
+  <data name="AppendEntry" xml:space="preserve">
+    <value>Přidat položku na konec</value>
+  </data>
+  <data name="ApplyTtlName" xml:space="preserve">
+    <value>Použít dobu platnosti Redis</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Zavřít panel Redis</value>
+  </data>
+  <data name="ClusterDatabaseZeroOnly" xml:space="preserve">
+    <value>Redis Cluster má pouze databázi 0. Chcete-li pokračovat, vyberte databázi 0.</value>
+  </data>
+  <data name="CommandFailed" xml:space="preserve">
+    <value>Asura nemohla tento příkaz Redis dokončit. Zkuste to znovu; pokud bude dál selhávat, připojte se znovu.</value>
+  </data>
+  <data name="CommandOutOfMemory" xml:space="preserve">
+    <value>Serveru Redis došla paměť a odmítl zápis. Uvolněte na serveru část paměti a zkuste to znovu.</value>
+  </data>
+  <data name="CommandPermission" xml:space="preserve">
+    <value>Tento uživatel Redisu nemá oprávnění spustit tento příkaz. Požádejte správce serveru o přístup nebo se připojte jako jiný uživatel.</value>
+  </data>
+  <data name="CommandReadOnly" xml:space="preserve">
+    <value>Tento server Redis je pouze pro čtení. Chcete-li provádět změny, připojte se k primárnímu serveru.</value>
+  </data>
+  <data name="CommandRefused" xml:space="preserve">
+    <value>Redis příkaz odmítl. Zkontrolujte zadané hodnoty a zkuste to znovu.</value>
+  </data>
+  <data name="CommandTimedOut" xml:space="preserve">
+    <value>Server Redis neodpověděl včas. Zkuste to znovu nebo zužte požadavek.</value>
+  </data>
+  <data name="CommandTls" xml:space="preserve">
+    <value>Zabezpečené připojení k serveru Redis selhalo. Připojte se znovu a zkuste to ještě jednou.</value>
+  </data>
+  <data name="CommandUnreachable" xml:space="preserve">
+    <value>Připojení k serveru Redis bylo ztraceno. Připojte se znovu a zkuste to ještě jednou.</value>
+  </data>
+  <data name="CommandWrongType" xml:space="preserve">
+    <value>Tento klíč nyní obsahuje hodnotu jiného typu. Obnovte klíč a zkuste to znovu.</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>Potvrdit smazání</value>
+  </data>
+  <data name="ConnectDescription" xml:space="preserve">
+    <value>Připojit k Redisu</value>
+  </data>
+  <data name="ConnectFailed" xml:space="preserve">
+    <value>Asura se nemohla připojit k serveru Redis. Zkontrolujte nastavení připojení a zkuste to znovu.</value>
+  </data>
+  <data name="ConnectPermission" xml:space="preserve">
+    <value>Tento uživatel Redisu nemá oprávnění k připojení. Zkontrolujte uživatelské jméno nebo požádejte správce serveru o přístup.</value>
+  </data>
+  <data name="ConnectRefused" xml:space="preserve">
+    <value>Server Redis odmítl připojení. Zkontrolujte nastavení připojení a zkuste to znovu.</value>
+  </data>
+  <data name="ConnectTimedOut" xml:space="preserve">
+    <value>Server Redis neodpověděl včas. Zkontrolujte připojení a zkuste to znovu.</value>
+  </data>
+  <data name="ConnectTls" xml:space="preserve">
+    <value>Asura nemohla navázat zabezpečené připojení k serveru Redis. Zkontrolujte nastavení TLS připojení a zkuste to znovu.</value>
+  </data>
+  <data name="ConnectUnreachable" xml:space="preserve">
+    <value>Asura se nemohla spojit se serverem Redis. Zkontrolujte, zda běží a zda jsou hostitel a port správné, a pak to zkuste znovu.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Připojeno k {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Připojování k {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Nepodařilo se připojit k {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Žádné připojení</value>
+  </data>
+  <data name="ConnectionStatusNotConnected" xml:space="preserve">
+    <value>Nepřipojeno</value>
+  </data>
+  <data name="ConnectionStatusPasswordRequired" xml:space="preserve">
+    <value>{name} vyžaduje heslo</value>
+  </data>
+  <data name="CreateKey" xml:space="preserve">
+    <value>Vytvořit klíč</value>
+  </data>
+  <data name="CreateKeySubmitName" xml:space="preserve">
+    <value>Vytvořit klíč Redis</value>
+  </data>
+  <data name="DatabaseOutOfRange" xml:space="preserve">
+    <value>Tento server Redis má databáze 0 až {last}. Chcete-li pokračovat, vyberte některou z nich.</value>
+  </data>
+  <data name="DeleteKey" xml:space="preserve">
+    <value>Smazat klíč</value>
+  </data>
+  <data name="DeleteKeyName" xml:space="preserve">
+    <value>Smazat vybraný klíč Redis</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Odpojit</value>
+  </data>
+  <data name="DisconnectDescription" xml:space="preserve">
+    <value>Odpojit od Redisu</value>
+  </data>
+  <data name="DriverDatabaseLabel" xml:space="preserve">
+    <value>Logická databáze</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Upravit připojení Redis</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Upravit připojení…</value>
+  </data>
+  <data name="EditJsonName" xml:space="preserve">
+    <value>Dokument JSON Redis k zapsání</value>
+  </data>
+  <data name="EditValueName" xml:space="preserve">
+    <value>Hodnota Redis k zapsání</value>
+  </data>
+  <data name="EnterAtLeastOneEntry" xml:space="preserve">
+    <value>Zadejte alespoň jednu položku.</value>
+  </data>
+  <data name="EnterConnectionString" xml:space="preserve">
+    <value>Zadejte připojovací řetězec nebo URL Redisu a pak se připojte znovu.</value>
+  </data>
+  <data name="EnterDatabaseNumber" xml:space="preserve">
+    <value>Zadejte číslo databáze 0 nebo vyšší a pak se připojte znovu.</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>Zadejte název pole.</value>
+  </data>
+  <data name="EnterFieldNameEveryRow" xml:space="preserve">
+    <value>Zadejte název pole pro každý řádek.</value>
+  </data>
+  <data name="EnterHost" xml:space="preserve">
+    <value>Zadejte název hostitele nebo adresu serveru Redis a pak se připojte znovu.</value>
+  </data>
+  <data name="EnterKeyName" xml:space="preserve">
+    <value>Zadejte název klíče.</value>
+  </data>
+  <data name="EnterNewKeyFieldName" xml:space="preserve">
+    <value>Zadejte název pole pro nový klíč.</value>
+  </data>
+  <data name="EnterSampleValue" xml:space="preserve">
+    <value>Zadejte platnou hodnotu vzorku časové řady.</value>
+  </data>
+  <data name="EnterScoreEveryRow" xml:space="preserve">
+    <value>Zadejte platné skóre seřazené množiny pro každý řádek.</value>
+  </data>
+  <data name="EnterSortedSetScore" xml:space="preserve">
+    <value>Zadejte platné skóre seřazené množiny.</value>
+  </data>
+  <data name="EntriesFields" xml:space="preserve">
+    <value>Pole</value>
+  </data>
+  <data name="EntriesMembers" xml:space="preserve">
+    <value>Členové</value>
+  </data>
+  <data name="EntriesNotRemovable" xml:space="preserve">
+    <value>Položky tohoto typu nelze odebírat jednotlivě. Místo toho smažte celý klíč.</value>
+  </data>
+  <data name="EntriesValues" xml:space="preserve">
+    <value>Hodnoty</value>
+  </data>
+  <data name="EntryChanged" xml:space="preserve">
+    <value>Položka Redis se po zobrazení změnila. Asura místo smazání obnovila její hodnotu.</value>
+  </data>
+  <data name="EntryHeadingDocument" xml:space="preserve">
+    <value>Dokument</value>
+  </data>
+  <data name="EntryHeadingSelected" xml:space="preserve">
+    <value>Vybraná položka</value>
+  </data>
+  <data name="EntryHeadingValue" xml:space="preserve">
+    <value>Hodnota</value>
+  </data>
+  <data name="EntryNotEditable" xml:space="preserve">
+    <value>Tuto položku nelze upravit přímo na místě. Smažte ji a přidejte ji znovu.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Chyba Redisu</value>
+  </data>
+  <data name="ExpiryNotPositive" xml:space="preserve">
+    <value>Doba platnosti musí být kladný počet sekund.</value>
+  </data>
+  <data name="FieldHeader" xml:space="preserve">
+    <value>Pole</value>
+  </data>
+  <data name="FormFieldLabel" xml:space="preserve">
+    <value>Pole</value>
+  </data>
+  <data name="FormMemberLabel" xml:space="preserve">
+    <value>Člen</value>
+  </data>
+  <data name="FormSampleLabel" xml:space="preserve">
+    <value>Vzorek</value>
+  </data>
+  <data name="FormScoreLabel" xml:space="preserve">
+    <value>Skóre</value>
+  </data>
+  <data name="FormValueLabel" xml:space="preserve">
+    <value>Hodnota</value>
+  </data>
+  <data name="IdentityEntry" xml:space="preserve">
+    <value>Položka</value>
+  </data>
+  <data name="IdentityField" xml:space="preserve">
+    <value>Pole</value>
+  </data>
+  <data name="IdentityHeader" xml:space="preserve">
+    <value>Identifikátor</value>
+  </data>
+  <data name="IdentityMember" xml:space="preserve">
+    <value>Člen</value>
+  </data>
+  <data name="IdentityPosition" xml:space="preserve">
+    <value>Pozice</value>
+  </data>
+  <data name="KeyCount" xml:space="preserve">
+    <value>{count, plural, one {# klíč} few {# klíče} other {# klíčů}}</value>
+  </data>
+  <data name="KeyFilterName" xml:space="preserve">
+    <value>Filtrovat klíče Redis</value>
+  </data>
+  <data name="KeyFilterTooltip" xml:space="preserve">
+    <value>Glob vzor; stisknutím Enter vyfiltrujete seznam klíčů</value>
+  </data>
+  <data name="KeyFilterWatermark" xml:space="preserve">
+    <value>Filtrovat klíče, např. user:*</value>
+  </data>
+  <data name="KeyListSplitterName" xml:space="preserve">
+    <value>Změnit velikost seznamu klíčů Redis</value>
+  </data>
+  <data name="KeyPersistent" xml:space="preserve">
+    <value>trvalý</value>
+  </data>
+  <data name="KeyRowName" xml:space="preserve">
+    <value>Klíč Redis {name}</value>
+  </data>
+  <data name="KeySizeUnknown" xml:space="preserve">
+    <value>velikost neznámá</value>
+  </data>
+  <data name="KeySnapshotGone" xml:space="preserve">
+    <value>Klíč již neexistuje.</value>
+  </data>
+  <data name="KeySnapshotJsonLimit" xml:space="preserve">
+    <value>Náhled JSON je omezen na {limit} znaků.</value>
+  </data>
+  <data name="KeyTimeToLive" xml:space="preserve">
+    <value>TTL {remaining}</value>
+  </data>
+  <data name="KeyValueName" xml:space="preserve">
+    <value>Hodnota klíče Redis</value>
+  </data>
+  <data name="KeysListName" xml:space="preserve">
+    <value>Klíče Redis</value>
+  </data>
+  <data name="KeysView" xml:space="preserve">
+    <value>Klíče</value>
+  </data>
+  <data name="KeysViewName" xml:space="preserve">
+    <value>Procházet klíče Redis</value>
+  </data>
+  <data name="ListElementByPosition" xml:space="preserve">
+    <value>Prvek seznamu je adresován svou pozicí.</value>
+  </data>
+  <data name="LoadMoreKeys" xml:space="preserve">
+    <value>Načíst další klíče</value>
+  </data>
+  <data name="LoadMoreKeysName" xml:space="preserve">
+    <value>Načíst další klíče Redis</value>
+  </data>
+  <data name="LogicalDatabaseName" xml:space="preserve">
+    <value>Logická databáze Redis</value>
+  </data>
+  <data name="LogicalDatabaseOption" xml:space="preserve">
+    <value>DB {index}</value>
+  </data>
+  <data name="MessageChannelHeader" xml:space="preserve">
+    <value>Kanál</value>
+  </data>
+  <data name="MessagePayloadHeader" xml:space="preserve">
+    <value>Obsah</value>
+  </data>
+  <data name="MessageTimeHeader" xml:space="preserve">
+    <value>Čas</value>
+  </data>
+  <data name="MessagesListName" xml:space="preserve">
+    <value>Zprávy Redis</value>
+  </data>
+  <data name="NewKeyAddRowName" xml:space="preserve">
+    <value>Přidat další položku nového klíče</value>
+  </data>
+  <data name="NewKeyJsonName" xml:space="preserve">
+    <value>Nový dokument JSON Redis</value>
+  </data>
+  <data name="NewKeyName" xml:space="preserve">
+    <value>Vytvořit klíč Redis</value>
+  </data>
+  <data name="NewKeyNameLabel" xml:space="preserve">
+    <value>Klíč</value>
+  </data>
+  <data name="NewKeyNameName" xml:space="preserve">
+    <value>Název nového klíče Redis</value>
+  </data>
+  <data name="NewKeyRemoveRowName" xml:space="preserve">
+    <value>Odebrat tuto položku nového klíče</value>
+  </data>
+  <data name="NewKeyTitle" xml:space="preserve">
+    <value>Nový klíč</value>
+  </data>
+  <data name="NewKeyTooltip" xml:space="preserve">
+    <value>Nový klíč…</value>
+  </data>
+  <data name="NewKeyTtlHint" xml:space="preserve">
+    <value>Ponechte prázdné, pokud klíč nemá vypršet.</value>
+  </data>
+  <data name="NewKeyTtlName" xml:space="preserve">
+    <value>Doba platnosti nového klíče Redis v sekundách</value>
+  </data>
+  <data name="NewKeyTypeName" xml:space="preserve">
+    <value>Typ nového klíče Redis</value>
+  </data>
+  <data name="NewKeyValueName" xml:space="preserve">
+    <value>Hodnota nového klíče Redis</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Žádné připojení — vyberte některé z nabídky připojení.</value>
+  </data>
+  <data name="NoEntriesBody" xml:space="preserve">
+    <value>Tento klíč nemá na této stránce žádné položky k zobrazení.</value>
+  </data>
+  <data name="NoEntriesHeading" xml:space="preserve">
+    <value>Žádné položky</value>
+  </data>
+  <data name="NoKeySelectedBody" xml:space="preserve">
+    <value>Hodnoty se načítají po jedné stránce a úpravy jsou přizpůsobeny typu každého klíče.</value>
+  </data>
+  <data name="NoKeySelectedHeading" xml:space="preserve">
+    <value>Vyberte klíč Redis</value>
+  </data>
+  <data name="NoKeysBody" xml:space="preserve">
+    <value>Připojte se a poté spusťte skenování. Načtou se pouze klíče odpovídající výše uvedenému vzoru.</value>
+  </data>
+  <data name="NoKeysHeading" xml:space="preserve">
+    <value>Zatím žádné klíče</value>
+  </data>
+  <data name="NoMessagesBody" xml:space="preserve">
+    <value>Od nejnovějších. Panel uchovává 500 naposledy přijatých zpráv.</value>
+  </data>
+  <data name="NoMessagesHeading" xml:space="preserve">
+    <value>Žádné zprávy</value>
+  </data>
+  <data name="NoResultsBody" xml:space="preserve">
+    <value>Vyberte index a spusťte dotaz.</value>
+  </data>
+  <data name="NoResultsHeading" xml:space="preserve">
+    <value>Žádné výsledky</value>
+  </data>
+  <data name="NoSshTunnels" xml:space="preserve">
+    <value>Toto sestavení aplikace Asura nemůže otevírat SSH tunely. Místo toho zvolte přímé připojení k serveru Redis.</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Panel Redis</value>
+  </data>
+  <data name="PubSubDeliveryNote" xml:space="preserve">
+    <value>Nejvýše jednou: zprávy odeslané bez aktivního odběru se ztratí.</value>
+  </data>
+  <data name="PubSubView" xml:space="preserve">
+    <value>Pub/Sub</value>
+  </data>
+  <data name="PubSubViewName" xml:space="preserve">
+    <value>Zobrazit publikování a odběry Redis</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>Publikovat</value>
+  </data>
+  <data name="PublishChannelName" xml:space="preserve">
+    <value>Kanál Redis pro publikování</value>
+  </data>
+  <data name="PublishChannelWatermark" xml:space="preserve">
+    <value>Kanál</value>
+  </data>
+  <data name="PublishHeading" xml:space="preserve">
+    <value>Publikování</value>
+  </data>
+  <data name="PublishName" xml:space="preserve">
+    <value>Publikovat zprávu Redis</value>
+  </data>
+  <data name="PublishPayloadName" xml:space="preserve">
+    <value>Obsah zprávy Redis</value>
+  </data>
+  <data name="PublishPayloadWatermark" xml:space="preserve">
+    <value>Obsah</value>
+  </data>
+  <data name="PublishSharded" xml:space="preserve">
+    <value>Shardovaný</value>
+  </data>
+  <data name="PublishShardedName" xml:space="preserve">
+    <value>Publikovat do shardovaného kanálu</value>
+  </data>
+  <data name="RedisSubscriptionKindChannel" xml:space="preserve">
+    <value>Kanál</value>
+  </data>
+  <data name="RedisSubscriptionKindPattern" xml:space="preserve">
+    <value>Vzor</value>
+  </data>
+  <data name="RedisSubscriptionKindShard" xml:space="preserve">
+    <value>Shard</value>
+  </data>
+  <data name="RefreshIndexes" xml:space="preserve">
+    <value>Obnovit indexy</value>
+  </data>
+  <data name="RefreshIndexesName" xml:space="preserve">
+    <value>Obnovit vyhledávací indexy Redis</value>
+  </data>
+  <data name="RemoveEntry" xml:space="preserve">
+    <value>Odebrat položku</value>
+  </data>
+  <data name="RemoveEntryName" xml:space="preserve">
+    <value>Odebrat vybranou položku Redis</value>
+  </data>
+  <data name="RemoveField" xml:space="preserve">
+    <value>Odebrat pole</value>
+  </data>
+  <data name="RemoveMember" xml:space="preserve">
+    <value>Odebrat člena</value>
+  </data>
+  <data name="RemoveRowName" xml:space="preserve">
+    <value>Odebrat tuto položku</value>
+  </data>
+  <data name="RemoveRowTooltip" xml:space="preserve">
+    <value>Odebrat tento řádek</value>
+  </data>
+  <data name="RemoveValue" xml:space="preserve">
+    <value>Odebrat hodnotu</value>
+  </data>
+  <data name="ReplaceDocument" xml:space="preserve">
+    <value>Nahradit dokument</value>
+  </data>
+  <data name="ReplaceMember" xml:space="preserve">
+    <value>Nahradit člena</value>
+  </data>
+  <data name="RestartScanName" xml:space="preserve">
+    <value>Spustit skenování klíčů Redis znovu</value>
+  </data>
+  <data name="RestartScanTooltip" xml:space="preserve">
+    <value>Skenovat znovu</value>
+  </data>
+  <data name="RunSearchName" xml:space="preserve">
+    <value>Spustit vyhledávání Redis</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura nemohla uložit připojení do úložiště {store}. Dříve uložené připojení zůstalo beze změny.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura nemohla uložit připojení do úložiště {store}. Dříve uložené připojení zůstalo beze změny. Možná bude nutné odebrat nepoužívané přihlašovací údaje pro obnovení v části Zabezpečení a tajné údaje.</value>
+  </data>
+  <data name="SaveField" xml:space="preserve">
+    <value>Uložit pole</value>
+  </data>
+  <data name="SaveMember" xml:space="preserve">
+    <value>Uložit člena</value>
+  </data>
+  <data name="SaveValue" xml:space="preserve">
+    <value>Uložit hodnotu</value>
+  </data>
+  <data name="ScanComplete" xml:space="preserve">
+    <value>{count, plural, one {Skenování dokončeno · načten # klíč} few {Skenování dokončeno · načteny # klíče} other {Skenování dokončeno · načteno # klíčů}}</value>
+  </data>
+  <data name="ScanLive" xml:space="preserve">
+    <value>{count, plural, one {Načten # klíč · živý SCAN} few {Načteny # klíče · živý SCAN} other {Načteno # klíčů · živý SCAN}}</value>
+  </data>
+  <data name="ScanProgressName" xml:space="preserve">
+    <value>Průběh skenování klíčů Redis</value>
+  </data>
+  <data name="ScoreHeader" xml:space="preserve">
+    <value>Skóre</value>
+  </data>
+  <data name="SearchDocumentHeader" xml:space="preserve">
+    <value>Dokument</value>
+  </data>
+  <data name="SearchIndexLabel" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="SearchIndexName" xml:space="preserve">
+    <value>Vyhledávací index Redis</value>
+  </data>
+  <data name="SearchMatched" xml:space="preserve">
+    <value>Nalezeno shod: {total, number}</value>
+  </data>
+  <data name="SearchMatchedTruncated" xml:space="preserve">
+    <value>Nalezeno shod: {total, number}; zobrazeno prvních 200</value>
+  </data>
+  <data name="SearchQueryLabel" xml:space="preserve">
+    <value>Dotaz</value>
+  </data>
+  <data name="SearchQueryName" xml:space="preserve">
+    <value>Vyhledávací dotaz Redis</value>
+  </data>
+  <data name="SearchResultHeader" xml:space="preserve">
+    <value>Výsledek</value>
+  </data>
+  <data name="SearchResultsName" xml:space="preserve">
+    <value>Výsledky vyhledávání Redis</value>
+  </data>
+  <data name="SearchUnavailableBody" xml:space="preserve">
+    <value>Tento server nepodporuje příkaz FT.SEARCH nebo váš uživatel Redisu nemůže ověřit, které příkazy server podporuje.</value>
+  </data>
+  <data name="SearchUnavailableHeading" xml:space="preserve">
+    <value>Redis Search není k dispozici</value>
+  </data>
+  <data name="SearchView" xml:space="preserve">
+    <value>Vyhledávání</value>
+  </data>
+  <data name="SearchViewName" xml:space="preserve">
+    <value>Dotázat se na vyhledávací index Redis</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Vybrat připojení</value>
+  </data>
+  <data name="SelectKeyHint" xml:space="preserve">
+    <value>Vyberte klíč pro zobrazení jeho hodnoty.</value>
+  </data>
+  <data name="SelectRowHint" xml:space="preserve">
+    <value>Vyberte řádek výše, pokud jej chcete upravit.</value>
+  </data>
+  <data name="SelectedEntryName" xml:space="preserve">
+    <value>Vybraná položka Redis</value>
+  </data>
+  <data name="SelectedKeyName" xml:space="preserve">
+    <value>Vybraný klíč Redis</value>
+  </data>
+  <data name="ServerFacts" xml:space="preserve">
+    <value>Redis {version} · {topology} · DB {database}</value>
+  </data>
+  <data name="ServerSummaryName" xml:space="preserve">
+    <value>Souhrn serveru Redis</value>
+  </data>
+  <data name="SetValue" xml:space="preserve">
+    <value>Nastavit hodnotu</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Stav Redis</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Připojeno</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Připojování</value>
+  </data>
+  <data name="StatusConnectionFailed" xml:space="preserve">
+    <value>Připojení selhalo</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>Odpojeno</value>
+  </data>
+  <data name="StatusPasswordRequired" xml:space="preserve">
+    <value>Vyžadováno heslo</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>Odebírat</value>
+  </data>
+  <data name="SubscribeHeading" xml:space="preserve">
+    <value>Odběr</value>
+  </data>
+  <data name="SubscribeName" xml:space="preserve">
+    <value>Odebírat kanál Redis</value>
+  </data>
+  <data name="SubscribeTargetName" xml:space="preserve">
+    <value>Kanál nebo vzor Redis</value>
+  </data>
+  <data name="SubscribeTargetWatermark" xml:space="preserve">
+    <value>Kanál nebo vzor</value>
+  </data>
+  <data name="SubscriptionKindName" xml:space="preserve">
+    <value>Typ odběru Redis</value>
+  </data>
+  <data name="SubscriptionsListName" xml:space="preserve">
+    <value>Odběry Redis</value>
+  </data>
+  <data name="TcpOnly" xml:space="preserve">
+    <value>Asura se k Redisu připojuje pouze přes TCP. Zadejte hostitele a port serveru.</value>
+  </data>
+  <data name="TopologyCluster" xml:space="preserve">
+    <value>Cluster</value>
+  </data>
+  <data name="TopologySentinel" xml:space="preserve">
+    <value>Sentinel</value>
+  </data>
+  <data name="TopologyStandalone" xml:space="preserve">
+    <value>Standalone</value>
+  </data>
+  <data name="TopologyUnknown" xml:space="preserve">
+    <value>Neznámá</value>
+  </data>
+  <data name="TtlName" xml:space="preserve">
+    <value>Doba platnosti Redis v sekundách</value>
+  </data>
+  <data name="TtlSecondsLabel" xml:space="preserve">
+    <value>TTL (sekundy)</value>
+  </data>
+  <data name="TtlTooltip" xml:space="preserve">
+    <value>Počet sekund do vypršení platnosti klíče. Ponechte prázdné pro odstranění vypršení platnosti.</value>
+  </data>
+  <data name="UnknownVersion" xml:space="preserve">
+    <value>neznámá</value>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>Zrušit odběr</value>
+  </data>
+  <data name="UnsubscribeName" xml:space="preserve">
+    <value>Zrušit vybraný odběr Redis</value>
+  </data>
+  <data name="UnsupportedNewKeyType" xml:space="preserve">
+    <value>Asura nemůže vytvořit klíč tohoto typu. Vyberte jiný typ.</value>
+  </data>
+  <data name="ViewPickerName" xml:space="preserve">
+    <value>Zobrazení Redis</value>
+  </data>
+  <data name="WithServerReply" xml:space="preserve">
+    <value>{message} Redis odpověděl: {reply}</value>
+  </data>
+  <data name="WriteBackName" xml:space="preserve">
+    <value>Zapsat upravenou hodnotu Redis</value>
+  </data>
+  <data name="WriteValueName" xml:space="preserve">
+    <value>Zapsat hodnotu Redis</value>
+  </data>
+</root>

@@ -1,0 +1,1608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionsTab" xml:space="preserve">
+    <value>Acțiuni</value>
+  </data>
+  <data name="AddConnection" xml:space="preserve">
+    <value>Adaugă conexiune Kubernetes…</value>
+  </data>
+  <data name="AgeColumn" xml:space="preserve">
+    <value>Vechime</value>
+  </data>
+  <data name="AgeJustNow" xml:space="preserve">
+    <value>chiar acum</value>
+  </data>
+  <data name="AllNamespaces" xml:space="preserve">
+    <value>Toate namespace-urile</value>
+  </data>
+  <data name="AllowEmptyDirDeletion" xml:space="preserve">
+    <value>Permite ștergerea datelor emptyDir</value>
+  </data>
+  <data name="AllowUnmanagedPods" xml:space="preserve">
+    <value>Permite poduri negestionate</value>
+  </data>
+  <data name="AnnotationsToggle" xml:space="preserve">
+    <value>Adnotări</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNamespace" xml:space="preserve">
+    <value>Aplică sau renunță la modificările manifestului înainte de a schimba namespace-ul.</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNavigating" xml:space="preserve">
+    <value>Aplică sau renunță la modificările manifestului înainte de a naviga.</value>
+  </data>
+  <data name="BackToResources" xml:space="preserve">
+    <value>Înapoi la resurse</value>
+  </data>
+  <data name="BrowseContainerFiles" xml:space="preserve">
+    <value>Răsfoiește fișierele containerului</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>Un panou folosește o conexiune Kubernetes care nu mai există. Alege o altă conexiune pentru el.</value>
+  </data>
+  <data name="CatalogTunnelInvalid" xml:space="preserve">
+    <value>Tunelul SSH pentru Kubernetes trebuie să fie o conexiune SSH care nu trece printr-o altă gazdă.</value>
+  </data>
+  <data name="ChangeReleaseTab" xml:space="preserve">
+    <value>Modifică release-ul</value>
+  </data>
+  <data name="ChartReferenceHint" xml:space="preserve">
+    <value>O referință OCI fixată cu @sha256:…</value>
+  </data>
+  <data name="ChartReferenceLabel" xml:space="preserve">
+    <value>Referință chart</value>
+  </data>
+  <data name="ChartReferenceName" xml:space="preserve">
+    <value>Chart OCI Helm fixat</value>
+  </data>
+  <data name="ChartVersionHint" xml:space="preserve">
+    <value>Versiunea exactă de instalat.</value>
+  </data>
+  <data name="ChartVersionLabel" xml:space="preserve">
+    <value>Versiune chart</value>
+  </data>
+  <data name="ChartVersionName" xml:space="preserve">
+    <value>Versiune chart Helm</value>
+  </data>
+  <data name="ChooseContainerWatermark" xml:space="preserve">
+    <value>Alege containerul</value>
+  </data>
+  <data name="ChooseNamespaceTooltip" xml:space="preserve">
+    <value>Alege namespace-ul</value>
+  </data>
+  <data name="CloseDetailsName" xml:space="preserve">
+    <value>Închide detaliile resursei</value>
+  </data>
+  <data name="CloseDetailsTooltip" xml:space="preserve">
+    <value>Închide detaliile</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Închide panoul Kubernetes</value>
+  </data>
+  <data name="ConditionsHeading" xml:space="preserve">
+    <value>Condiții</value>
+  </data>
+  <data name="ConfirmHelmChange" xml:space="preserve">
+    <value>Confirmă modificarea Helm</value>
+  </data>
+  <data name="ConfirmNodeButton" xml:space="preserve">
+    <value>Confirmă</value>
+  </data>
+  <data name="ConfirmOperationButton" xml:space="preserve">
+    <value>Confirmă</value>
+  </data>
+  <data name="ConflictError" xml:space="preserve">
+    <value>Resursa s-a modificat pe cluster după ce ai încărcat-o. Reîmprospătează, verific-o și încearcă din nou.</value>
+  </data>
+  <data name="ConnectBody" xml:space="preserve">
+    <value>Alege o conexiune salvată din meniul de conexiuni sau adaugă un context kubeconfig explicit. Contextul tău kubectl curent rămâne neschimbat.</value>
+  </data>
+  <data name="ConnectHeading" xml:space="preserve">
+    <value>Conectează un cluster Kubernetes</value>
+  </data>
+  <data name="ConnectSettingsError" xml:space="preserve">
+    <value>Asura nu se poate conecta cu setările Kubernetes ale acestei conexiuni. Editează conexiunea pentru a verifica contextul, datele de autentificare și serverul, apoi reîmprospătează.</value>
+  </data>
+  <data name="ConnectionFailedError" xml:space="preserve">
+    <value>Asura nu a putut contacta clusterul. Verifică conexiunea la rețea a spațiului de lucru și adresa clusterului, apoi reîmprospătează.</value>
+  </data>
+  <data name="ConnectionFieldsInvalid" xml:space="preserve">
+    <value>Introdu un nume, o cale kubeconfig, un context explicit și un namespace valid.</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Acea conexiune Kubernetes nu mai există.</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>Container</value>
+  </data>
+  <data name="ContainerNotReady" xml:space="preserve">
+    <value>Nepregătit</value>
+  </data>
+  <data name="ContainerReady" xml:space="preserve">
+    <value>Pregătit</value>
+  </data>
+  <data name="ContainerRestarts" xml:space="preserve">
+    <value>Reporniri: {count}</value>
+  </data>
+  <data name="ContainerStateExit" xml:space="preserve">
+    <value>{state} · Cod de ieșire {code}</value>
+  </data>
+  <data name="ContainersHeading" xml:space="preserve">
+    <value>Containere</value>
+  </data>
+  <data name="ContextDescriptionInsecure" xml:space="preserve">
+    <value>{server} · {authentication} · Verificarea TLS dezactivată în configurație</value>
+  </data>
+  <data name="ContextName" xml:space="preserve">
+    <value>Context Kubernetes</value>
+  </data>
+  <data name="ControlledByColumn" xml:space="preserve">
+    <value>Controlat de</value>
+  </data>
+  <data name="CordonNodeButton" xml:space="preserve">
+    <value>Aplică Cordon pe nod</value>
+  </data>
+  <data name="CordonReviewed" xml:space="preserve">
+    <value>Aplică cordon pe {node}. Operațiunea dry run pe server a reușit.</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>Istoricul CPU al containerului {container} din ultima oră</value>
+  </data>
+  <data name="CredentialCommandDetails" xml:space="preserve">
+    <value>{command}
+Nume variabile de mediu: {names}
+Amprentă: {fingerprint}</value>
+  </data>
+  <data name="CredentialFilesList" xml:space="preserve">
+    <value>Fișiere de autentificare citite la conectare:
+{paths}</value>
+  </data>
+  <data name="CurrentResourceHeading" xml:space="preserve">
+    <value>Resursa curentă</value>
+  </data>
+  <data name="CurrentResourceName" xml:space="preserve">
+    <value>Resursa Kubernetes curentă</value>
+  </data>
+  <data name="CurrentUsageUnavailable" xml:space="preserve">
+    <value>Utilizarea curentă nu este disponibilă. {reason}</value>
+  </data>
+  <data name="DeclaredPorts" xml:space="preserve">
+    <value>Porturi declarate: {ports}</value>
+  </data>
+  <data name="DefaultContainer" xml:space="preserve">
+    <value>container implicit</value>
+  </data>
+  <data name="DeleteDescription" xml:space="preserve">
+    <value>Șterge</value>
+  </data>
+  <data name="DetailsSecretHidden" xml:space="preserve">
+    <value>Valorile secrete sunt ascunse.</value>
+  </data>
+  <data name="DetailsSelectPrompt" xml:space="preserve">
+    <value>Selectează o resursă pentru a-i inspecta proprietățile.</value>
+  </data>
+  <data name="DetailsTooLarge" xml:space="preserve">
+    <value>Resursa este prea mare pentru vizualizarea proprietăților.</value>
+  </data>
+  <data name="DetailsUnavailable" xml:space="preserve">
+    <value>Proprietățile structurate nu sunt disponibile pentru această resursă.</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>Renunță</value>
+  </data>
+  <data name="DiscardBeforeNamespaceChange" xml:space="preserve">
+    <value>Renunță la modificările manifestului sau aplică-le înainte de a schimba namespace-ul.</value>
+  </data>
+  <data name="DiscardBeforeResourceChange" xml:space="preserve">
+    <value>Renunță la modificările manifestului sau aplică-le înainte de a schimba resursa.</value>
+  </data>
+  <data name="DiscardBeforeTypeChange" xml:space="preserve">
+    <value>Renunță la modificările manifestului sau aplică-le înainte de a schimba tipul resursei.</value>
+  </data>
+  <data name="DiskColumn" xml:space="preserve">
+    <value>Disc</value>
+  </data>
+  <data name="DiskRootFilesystem" xml:space="preserve">
+    <value>Disc · sistem de fișiere rădăcină (/)</value>
+  </data>
+  <data name="DiskUsageDetail" xml:space="preserve">
+    <value>{used} / {capacity} utilizați · Sistem de fișiere rădăcină (/)</value>
+  </data>
+  <data name="DiskUsageUnavailable" xml:space="preserve">
+    <value>Utilizarea sistemului de fișiere rădăcină (/) nu este disponibilă</value>
+  </data>
+  <data name="DrainBlockEmptyDir" xml:space="preserve">
+    <value>Blocat: folosește date emptyDir</value>
+  </data>
+  <data name="DrainBlockUnmanaged" xml:space="preserve">
+    <value>Blocat: nu este gestionat de un controler</value>
+  </data>
+  <data name="DrainBlocked" xml:space="preserve">
+    <value>Operațiunea drain nu a pornit: unele poduri o blochează.</value>
+  </data>
+  <data name="DrainCompleted" xml:space="preserve">
+    <value>Operațiunea drain s-a încheiat. Fiecare pod a fost evacuat sau omis.</value>
+  </data>
+  <data name="DrainHeading" xml:space="preserve">
+    <value>Drain</value>
+  </data>
+  <data name="DrainNodeButton" xml:space="preserve">
+    <value>Aplică Drain pe nod</value>
+  </data>
+  <data name="DrainNotDispatched" xml:space="preserve">
+    <value>Operațiunea drain nu a pornit: nu s-a putut aplica cordon pe nod.</value>
+  </data>
+  <data name="DrainOutcomeUnknown" xml:space="preserve">
+    <value>Rezultatul operațiunii drain este necunoscut. Inspectează nodul înainte de a reîncerca.</value>
+  </data>
+  <data name="DrainPartial" xml:space="preserve">
+    <value>Operațiunea drain s-a oprit parțial. Verifică fiecare pod de mai jos înainte de a porni o altă operațiune.</value>
+  </data>
+  <data name="DrainPodBlocked" xml:space="preserve">
+    <value>Blocat</value>
+  </data>
+  <data name="DrainPodEvicted" xml:space="preserve">
+    <value>Evacuat</value>
+  </data>
+  <data name="DrainPodEvictionAccepted" xml:space="preserve">
+    <value>Evacuare acceptată</value>
+  </data>
+  <data name="DrainPodNotEvicted" xml:space="preserve">
+    <value>Neevacuat</value>
+  </data>
+  <data name="DrainPodOutcomeUnknown" xml:space="preserve">
+    <value>Rezultat necunoscut</value>
+  </data>
+  <data name="DrainPodOutcomeWithReason" xml:space="preserve">
+    <value>{outcome}: {reason}</value>
+  </data>
+  <data name="DrainPodSkipped" xml:space="preserve">
+    <value>Omis</value>
+  </data>
+  <data name="DrainReasonBlockers" xml:space="preserve">
+    <value>previzualizarea conține poduri care blochează operațiunea drain</value>
+  </data>
+  <data name="DrainReasonBudget" xml:space="preserve">
+    <value>un buget de întrerupere sau o limită de rată a refuzat evacuarea</value>
+  </data>
+  <data name="DrainReasonCanceled" xml:space="preserve">
+    <value>operațiunea drain a fost anulată sau a expirat</value>
+  </data>
+  <data name="DrainReasonConflict" xml:space="preserve">
+    <value>s-a modificat pe server</value>
+  </data>
+  <data name="DrainReasonFinalCheck" xml:space="preserve">
+    <value>verificarea finală a nodului nu a putut rula</value>
+  </data>
+  <data name="DrainReasonForbidden" xml:space="preserve">
+    <value>acces refuzat</value>
+  </data>
+  <data name="DrainReasonNoAnswer" xml:space="preserve">
+    <value>conexiunea s-a încheiat înainte ca clusterul să răspundă</value>
+  </data>
+  <data name="DrainReasonNotFound" xml:space="preserve">
+    <value>nu mai există</value>
+  </data>
+  <data name="DrainReasonOther" xml:space="preserve">
+    <value>clusterul a raportat o eroare</value>
+  </data>
+  <data name="DrainReasonRateLimited" xml:space="preserve">
+    <value>clusterul limitează rata cererilor</value>
+  </data>
+  <data name="DrainReasonStillOnNode" xml:space="preserve">
+    <value>încă rulează pe nod</value>
+  </data>
+  <data name="DrainReasonUncordoned" xml:space="preserve">
+    <value>cordonul de pe nod a fost eliminat în timpul operațiunii drain</value>
+  </data>
+  <data name="DrainReasonUnreachable" xml:space="preserve">
+    <value>clusterul nu a putut fi contactat</value>
+  </data>
+  <data name="DrainResultWithReason" xml:space="preserve">
+    <value>{result} Motiv: {reason}.</value>
+  </data>
+  <data name="DrainReviewed" xml:space="preserve">
+    <value>Aplică drain pe {node}. Previzualizarea expiră la {time}. Operațiunea drain aplică cordon pe nod și evacuează podurile; se poate finaliza parțial și respectă bugetele de întrerupere.</value>
+  </data>
+  <data name="DrainSkipCompleted" xml:space="preserve">
+    <value>Omis (deja încheiat)</value>
+  </data>
+  <data name="DrainSkipDaemonSet" xml:space="preserve">
+    <value>Omis (daemon set)</value>
+  </data>
+  <data name="DrainSkipStaticPod" xml:space="preserve">
+    <value>Omis (pod static)</value>
+  </data>
+  <data name="DrainSummaryWithCordon" xml:space="preserve">
+    <value>{summary} {cordon}</value>
+  </data>
+  <data name="DrainWillEvict" xml:space="preserve">
+    <value>Va fi evacuat</value>
+  </data>
+  <data name="DryRun" xml:space="preserve">
+    <value>Dry Run</value>
+  </data>
+  <data name="DryRunResultHeading" xml:space="preserve">
+    <value>Rezultat dry run pe server</value>
+  </data>
+  <data name="EmptyScopeBody" xml:space="preserve">
+    <value>Alege un alt namespace sau șterge filtrul.</value>
+  </data>
+  <data name="EmptyScopeHeading" xml:space="preserve">
+    <value>Nicio resursă în acest domeniu</value>
+  </data>
+  <data name="EphemeralContainerName" xml:space="preserve">
+    <value>Efemer · {name}</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Eroare Kubernetes</value>
+  </data>
+  <data name="ErrorStatusBusy" xml:space="preserve">
+    <value>Clusterul este ocupat</value>
+  </data>
+  <data name="ErrorStatusConfiguration" xml:space="preserve">
+    <value>Setările conexiunii necesită atenție</value>
+  </data>
+  <data name="ErrorStatusConflict" xml:space="preserve">
+    <value>Modificat pe server</value>
+  </data>
+  <data name="ErrorStatusConnectionFailed" xml:space="preserve">
+    <value>Nu se poate conecta la cluster</value>
+  </data>
+  <data name="ErrorStatusExpired" xml:space="preserve">
+    <value>Neactualizat</value>
+  </data>
+  <data name="ErrorStatusFailed" xml:space="preserve">
+    <value>Cererea a eșuat</value>
+  </data>
+  <data name="ErrorStatusForbidden" xml:space="preserve">
+    <value>Acces refuzat</value>
+  </data>
+  <data name="ErrorStatusInvalidResponse" xml:space="preserve">
+    <value>Răspuns neașteptat de la cluster</value>
+  </data>
+  <data name="ErrorStatusNotFound" xml:space="preserve">
+    <value>Nu a fost găsit</value>
+  </data>
+  <data name="ErrorStatusTargetChanged" xml:space="preserve">
+    <value>Clusterul s-a schimbat</value>
+  </data>
+  <data name="ErrorStatusTooLarge" xml:space="preserve">
+    <value>Răspuns prea mare</value>
+  </data>
+  <data name="ErrorStatusUnauthorized" xml:space="preserve">
+    <value>Autentificare necesară</value>
+  </data>
+  <data name="ErrorStatusUnavailable" xml:space="preserve">
+    <value>Cluster indisponibil</value>
+  </data>
+  <data name="ErrorStatusUnsupported" xml:space="preserve">
+    <value>Neacceptat de acest cluster</value>
+  </data>
+  <data name="EventsFirstHundred" xml:space="preserve">
+    <value>Se afișează primele 100 de evenimente asociate.</value>
+  </data>
+  <data name="EventsForbidden" xml:space="preserve">
+    <value>Nu ai permisiunea să citești evenimentele din acest namespace.</value>
+  </data>
+  <data name="EventsHeading" xml:space="preserve">
+    <value>Evenimente</value>
+  </data>
+  <data name="EventsLoading" xml:space="preserve">
+    <value>Se încarcă evenimentele asociate…</value>
+  </data>
+  <data name="EventsNeedIdentity" xml:space="preserve">
+    <value>Evenimentele necesită o identitate validă a resursei.</value>
+  </data>
+  <data name="EventsNotDiscovered" xml:space="preserve">
+    <value>Evenimentele nu sunt disponibile în descoperirea API.</value>
+  </data>
+  <data name="EventsSelectPrompt" xml:space="preserve">
+    <value>Selectează o resursă pentru a-i inspecta evenimentele.</value>
+  </data>
+  <data name="EventsUnavailable" xml:space="preserve">
+    <value>Evenimentele asociate nu sunt disponibile. Reîmprospătează resursa pentru a încerca din nou.</value>
+  </data>
+  <data name="FilesAccessDenied" xml:space="preserve">
+    <value>Utilizatorul containerului nu poate citi această locație.</value>
+  </data>
+  <data name="FilesCommandFailed" xml:space="preserve">
+    <value>Comanda pentru fișierele containerului a eșuat. Verifică calea și instrumentele necesare din container.</value>
+  </data>
+  <data name="FilesExecUnavailable" xml:space="preserve">
+    <value>Asura nu poate citi acest container. Verifică dacă podul încă există, dacă ai permisiunea să rulezi comenzi în el și dacă spațiul de lucru este conectat.</value>
+  </data>
+  <data name="FilesFolderTooLarge" xml:space="preserve">
+    <value>Acest director depășește limita de navigare de 10.000 de intrări.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Locația fișierului sau răspunsul nu aparține acestui container.</value>
+  </data>
+  <data name="FilesPathMissing" xml:space="preserve">
+    <value>Calea lipsește sau nu este un fișier obișnuit ori un director.</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Navigarea în fișierele containerelor Kubernetes este doar pentru citire.</value>
+  </data>
+  <data name="FilesReadTimedOut" xml:space="preserve">
+    <value>Citirea fișierului din container a expirat. Verifică containerul și reîncearcă.</value>
+  </data>
+  <data name="FilesStreamFailed" xml:space="preserve">
+    <value>Fluxul fișierului din container a eșuat sau a depășit limita de dimensiune.</value>
+  </data>
+  <data name="FilesToolsMissing" xml:space="preserve">
+    <value>Fișierele containerului necesită /bin/sh și head în containerul selectat.</value>
+  </data>
+  <data name="FindBackingPods" xml:space="preserve">
+    <value>Găsește podurile de suport pregătite</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Urmărește</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Urmărește jurnalele podului</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Continuă să afișezi liniile noi de jurnal pe măsură ce sosesc</value>
+  </data>
+  <data name="ForbiddenError" xml:space="preserve">
+    <value>Acces refuzat pentru acest domeniu. Introdu un namespace permis și reîmprospătează sau verifică permisiunile Kubernetes.</value>
+  </data>
+  <data name="ForceOwnership" xml:space="preserve">
+    <value>Forțează deținerea câmpurilor</value>
+  </data>
+  <data name="ForceOwnershipTooltip" xml:space="preserve">
+    <value>Înlocuiește explicit deținerea conflictuală a câmpurilor. Este necesar un nou dry run.</value>
+  </data>
+  <data name="ForwardAddressName" xml:space="preserve">
+    <value>Adresă locală de redirecționare</value>
+  </data>
+  <data name="ForwardConnectionLostError" xml:space="preserve">
+    <value>Redirecționarea s-a oprit deoarece conexiunea la cluster s-a pierdut. Pornește-o din nou.</value>
+  </data>
+  <data name="ForwardDatabaseCredentialsInvalid" xml:space="preserve">
+    <value>Verifică numele bazei de date și numele de utilizator pentru acest driver.</value>
+  </data>
+  <data name="ForwardDatabaseDriverName" xml:space="preserve">
+    <value>Driverul bazei de date redirecționate</value>
+  </data>
+  <data name="ForwardDatabaseName" xml:space="preserve">
+    <value>Numele bazei de date redirecționate</value>
+  </data>
+  <data name="ForwardDatabaseNote" xml:space="preserve">
+    <value>Conexiune temporară. Redeschide redirecționarea după repornirea Asura. Datele de autentificare nu sunt salvate.</value>
+  </data>
+  <data name="ForwardDatabaseWatermark" xml:space="preserve">
+    <value>Bază de date</value>
+  </data>
+  <data name="ForwardDestinationInvalid" xml:space="preserve">
+    <value>Alege o destinație Service specifică sau introdu un port al podului între 1 și 65535.</value>
+  </data>
+  <data name="ForwardForbiddenError" xml:space="preserve">
+    <value>Redirecționarea s-a oprit deoarece clusterul a refuzat accesul la pod. Verifică permisiunile, apoi pornește-o din nou.</value>
+  </data>
+  <data name="ForwardHint" xml:space="preserve">
+    <value>Asura alege un port local liber. Redirecționările rămân active până le oprești sau închizi spațiul de lucru.</value>
+  </data>
+  <data name="ForwardOpenFailed" xml:space="preserve">
+    <value>Rețeaua spațiului de lucru nu a putut deschide această redirecționare. Verifică conexiunea la rețea a spațiului de lucru, apoi încearcă din nou.</value>
+  </data>
+  <data name="ForwardPasswordName" xml:space="preserve">
+    <value>Parola de sesiune a bazei de date redirecționate</value>
+  </data>
+  <data name="ForwardPasswordWatermark" xml:space="preserve">
+    <value>Parolă de sesiune</value>
+  </data>
+  <data name="ForwardStatusActive" xml:space="preserve">
+    <value>Activă</value>
+  </data>
+  <data name="ForwardStatusConnectionClosed" xml:space="preserve">
+    <value>Conexiune închisă</value>
+  </data>
+  <data name="ForwardStatusEnded" xml:space="preserve">
+    <value>Conexiunea redirecționată s-a încheiat</value>
+  </data>
+  <data name="ForwardStatusStopped" xml:space="preserve">
+    <value>Oprită</value>
+  </data>
+  <data name="ForwardStoppedError" xml:space="preserve">
+    <value>Redirecționarea s-a oprit. Pornește-o din nou.</value>
+  </data>
+  <data name="ForwardTargetGoneError" xml:space="preserve">
+    <value>Redirecționarea s-a oprit deoarece podul său a fost înlocuit sau eliminat. Pornește o redirecționare nouă.</value>
+  </data>
+  <data name="ForwardUsernameName" xml:space="preserve">
+    <value>Numele de utilizator al bazei de date redirecționate</value>
+  </data>
+  <data name="ForwardedDatabaseTitle" xml:space="preserve">
+    <value>Bază de date redirecționată</value>
+  </data>
+  <data name="GroupAccessControl" xml:space="preserve">
+    <value>Control acces</value>
+  </data>
+  <data name="GroupCluster" xml:space="preserve">
+    <value>Cluster</value>
+  </data>
+  <data name="GroupConfig" xml:space="preserve">
+    <value>Configurare</value>
+  </data>
+  <data name="GroupCustomResources" xml:space="preserve">
+    <value>Resurse personalizate</value>
+  </data>
+  <data name="GroupNetwork" xml:space="preserve">
+    <value>Rețea</value>
+  </data>
+  <data name="GroupStorage" xml:space="preserve">
+    <value>Stocare</value>
+  </data>
+  <data name="GroupWorkloads" xml:space="preserve">
+    <value>Sarcini de lucru</value>
+  </data>
+  <data name="HelmApplied" xml:space="preserve">
+    <value>Modificarea Helm a fost aplicată. Reîncarcă release-urile pentru a inspecta rezultatul.</value>
+  </data>
+  <data name="HelmChangeInputError" xml:space="preserve">
+    <value>Asura nu poate pregăti această modificare Helm. Pentru un upgrade, introdu o referință de chart OCI fixată cu @sha256 și digestul său complet, o versiune exactă a chart-ului și valorile ca o singură mapare YAML sau JSON. Apoi verifică din nou modificarea.</value>
+  </data>
+  <data name="HelmChangeLabel" xml:space="preserve">
+    <value>Modificare</value>
+  </data>
+  <data name="HelmChangeName" xml:space="preserve">
+    <value>Modificare Helm</value>
+  </data>
+  <data name="HelmChangeOther" xml:space="preserve">
+    <value>Modificare Helm</value>
+  </data>
+  <data name="HelmChangeRollBack" xml:space="preserve">
+    <value>Revenire</value>
+  </data>
+  <data name="HelmChangeStatusInitial" xml:space="preserve">
+    <value>Verifică modificarea exactă a release-ului înainte de confirmare.</value>
+  </data>
+  <data name="HelmChangeUninstall" xml:space="preserve">
+    <value>Dezinstalare</value>
+  </data>
+  <data name="HelmChangeUpgrade" xml:space="preserve">
+    <value>Upgrade</value>
+  </data>
+  <data name="HelmCheckedNotApplied" xml:space="preserve">
+    <value>Modificarea Helm a fost verificată, dar nu a fost aplicată. Verific-o din nou pentru a o aplica.</value>
+  </data>
+  <data name="HelmForbiddenError" xml:space="preserve">
+    <value>Nu ai permisiunea să citești release-urile Helm din acest namespace. Alege un alt namespace sau verifică permisiunile Kubernetes.</value>
+  </data>
+  <data name="HelmHooksRun" xml:space="preserve">
+    <value>Hook-urile rulează</value>
+  </data>
+  <data name="HelmHooksSkipped" xml:space="preserve">
+    <value>Hook-urile sunt omise</value>
+  </data>
+  <data name="HelmInputError" xml:space="preserve">
+    <value>Asura nu poate citi acest release Helm. Verifică namespace-ul introdus, apoi reîmprospătează.</value>
+  </data>
+  <data name="HelmNoValues" xml:space="preserve">
+    <value>fără</value>
+  </data>
+  <data name="HelmNotDispatched" xml:space="preserve">
+    <value>Modificarea Helm nu a fost trimisă către cluster. Verific-o din nou pentru a reîncerca.</value>
+  </data>
+  <data name="HelmOutcomeUnknown" xml:space="preserve">
+    <value>Rezultatul Helm este necunoscut. Reîncarcă istoricul release-ului înainte de a reîncerca.</value>
+  </data>
+  <data name="HelmReleaseCount" xml:space="preserve">
+    <value>{count, plural, =0 {Niciun release Helm} one {# release Helm} few {# release-uri Helm} other {# de release-uri Helm}}</value>
+  </data>
+  <data name="HelmReleasesTitle" xml:space="preserve">
+    <value>Release-uri Helm</value>
+  </data>
+  <data name="HelmReviewChart" xml:space="preserve">
+    <value>Chart: {chart} · versiunea {version}</value>
+  </data>
+  <data name="HelmReviewChartRollback" xml:space="preserve">
+    <value>Chart: {chart} · versiunea {version} · Revenire la revizia {revision}</value>
+  </data>
+  <data name="HelmReviewFooter" xml:space="preserve">
+    <value>{hooks} · {values} · Expiră la {time}. Helm verifică revizia înainte de trimitere; modificările concurente ale release-ului pot totuși intra în conflict.</value>
+  </data>
+  <data name="HelmReviewHeader" xml:space="preserve">
+    <value>{change}: {release} · revizia {revision}.</value>
+  </data>
+  <data name="HelmRevisionNumber" xml:space="preserve">
+    <value>Revizia {number}</value>
+  </data>
+  <data name="HelmRollbackRevisionInvalid" xml:space="preserve">
+    <value>Introdu o revizie pozitivă pentru revenire din istoricul acestui release.</value>
+  </data>
+  <data name="HelmUnavailableError" xml:space="preserve">
+    <value>Helm nu este disponibil acolo unde acest spațiu de lucru rulează comenzi. Instalează Helm acolo, apoi reîmprospătează.</value>
+  </data>
+  <data name="HelmUnchanged" xml:space="preserve">
+    <value>neschimbat</value>
+  </data>
+  <data name="HelmValuesHash" xml:space="preserve">
+    <value>SHA256 valori: {hash}</value>
+  </data>
+  <data name="HelmValuesKept" xml:space="preserve">
+    <value>Valorile curente păstrate</value>
+  </data>
+  <data name="HelmValuesReplaced" xml:space="preserve">
+    <value>Valorile curente înlocuite</value>
+  </data>
+  <data name="HelmViewName" xml:space="preserve">
+    <value>Vizualizare release Helm</value>
+  </data>
+  <data name="HistoryCanceled" xml:space="preserve">
+    <value>Cererea de istoric a fost anulată sau a expirat.</value>
+  </data>
+  <data name="HistoryExpiredFinishEdits" xml:space="preserve">
+    <value>Istoricul resursei a expirat. Finalizează editările manifestului, apoi reîmprospătează.</value>
+  </data>
+  <data name="HistoryExpiredReloading" xml:space="preserve">
+    <value>Istoricul resursei a expirat. Se reîncarcă…</value>
+  </data>
+  <data name="HistoryForbidden" xml:space="preserve">
+    <value>Accesul la istoric este refuzat pentru acest serviciu.</value>
+  </data>
+  <data name="HistoryLoading" xml:space="preserve">
+    <value>Se încarcă ultima oră…</value>
+  </data>
+  <data name="HistoryNone" xml:space="preserve">
+    <value>Nu există istoric disponibil de la acest serviciu pentru acest pod.</value>
+  </data>
+  <data name="HistoryRange" xml:space="preserve">
+    <value>{start}–{end} · eșantioane la 1 minut · Poate include poduri anterioare cu acest nume.</value>
+  </data>
+  <data name="HistoryStatusInitial" xml:space="preserve">
+    <value>Alege un serviciu Prometheus din cluster. Istoricul acoperă acest nume de pod, inclusiv înlocuirile.</value>
+  </data>
+  <data name="InitContainerName" xml:space="preserve">
+    <value>Init · {name}</value>
+  </data>
+  <data name="InspectorViewName" xml:space="preserve">
+    <value>Vizualizare detalii resursă</value>
+  </data>
+  <data name="InvalidResponseError" xml:space="preserve">
+    <value>Clusterul a trimis un răspuns pe care Asura nu l-a putut citi. Reîmprospătează pentru a încerca din nou.</value>
+  </data>
+  <data name="KubeconfigReviewFailedError" xml:space="preserve">
+    <value>Asura nu a putut verifica acel fișier kubeconfig. Încearcă din nou.</value>
+  </data>
+  <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
+    <value>Verificarea unui fișier kubeconfig nu este disponibilă acolo unde acest spațiu de lucru rulează comenzi.</value>
+  </data>
+  <data name="KubeconfigUnreadableError" xml:space="preserve">
+    <value>Asura nu a putut citi acel fișier kubeconfig. Verifică dacă calea indică un fișier kubeconfig lizibil, apoi verifică-l din nou.</value>
+  </data>
+  <data name="KubernetesProfileValidationConfigurationTrust" xml:space="preserve">
+    <value>Încrederea în configurația Kubernetes trebuie să fie o amprentă SHA-256.</value>
+  </data>
+  <data name="KubernetesProfileValidationCredentialTrust" xml:space="preserve">
+    <value>Încrederea în executabilul de autentificare trebuie să fie o amprentă SHA-256.</value>
+  </data>
+  <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
+    <value>Un profil Kubernetes necesită o identitate, un nume și un context explicit.</value>
+  </data>
+  <data name="KubernetesProfileValidationKubeconfigPath" xml:space="preserve">
+    <value>Calea kubeconfig asociată este nevalidă.</value>
+  </data>
+  <data name="KubernetesProfileValidationManagedReference" xml:space="preserve">
+    <value>Referința configurației gestionate este nevalidă.</value>
+  </data>
+  <data name="KubernetesProfileValidationNamespace" xml:space="preserve">
+    <value>Namespace-ul implicit Kubernetes este nevalid.</value>
+  </data>
+  <data name="KubernetesProfileValidationSchema" xml:space="preserve">
+    <value>Schema profilului Kubernetes nu este acceptată.</value>
+  </data>
+  <data name="KubernetesProfileValidationSource" xml:space="preserve">
+    <value>Un profil Kubernetes activat necesită exact o sursă de configurație asociată sau gestionată.</value>
+  </data>
+  <data name="KubernetesProfileValidationSshHop" xml:space="preserve">
+    <value>Referința saltului SSH Kubernetes este nevalidă.</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationAnonymous" xml:space="preserve">
+    <value>Anonim</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationCertificate" xml:space="preserve">
+    <value>Certificat client</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationExec" xml:space="preserve">
+    <value>Executabil de autentificare</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationToken" xml:space="preserve">
+    <value>Token Bearer</value>
+  </data>
+  <data name="LabelsToggle" xml:space="preserve">
+    <value>Etichete</value>
+  </data>
+  <data name="LiveUpdatesStopped" xml:space="preserve">
+    <value>Actualizările live s-au oprit. Reîmprospătează pentru reconectare.</value>
+  </data>
+  <data name="LoadMore" xml:space="preserve">
+    <value>Încarcă mai multe</value>
+  </data>
+  <data name="LoadMoreResources" xml:space="preserve">
+    <value>Încarcă mai multe resurse</value>
+  </data>
+  <data name="LoadRecentLogs" xml:space="preserve">
+    <value>Încarcă recente</value>
+  </data>
+  <data name="LoadReleases" xml:space="preserve">
+    <value>Încarcă release-urile</value>
+  </data>
+  <data name="LoadingMetricHistoryName" xml:space="preserve">
+    <value>Se încarcă istoricul metricilor</value>
+  </data>
+  <data name="LoadingMetricsName" xml:space="preserve">
+    <value>Se încarcă metricile resursei</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Se încarcă resursele Kubernetes</value>
+  </data>
+  <data name="LogContainerHint" xml:space="preserve">
+    <value>Opțional pentru podurile cu un singur container</value>
+  </data>
+  <data name="LogContainerName" xml:space="preserve">
+    <value>Container jurnale pod</value>
+  </data>
+  <data name="LogsName" xml:space="preserve">
+    <value>Jurnale pod</value>
+  </data>
+  <data name="LogsRecent" xml:space="preserve">
+    <value>Se afișează cele mai recente linii de jurnal</value>
+  </data>
+  <data name="LogsRecentTruncated" xml:space="preserve">
+    <value>Se afișează cele mai recente linii de jurnal · Liniile mai vechi au fost omise</value>
+  </data>
+  <data name="LogsTab" xml:space="preserve">
+    <value>Jurnale</value>
+  </data>
+  <data name="ManifestEditMode" xml:space="preserve">
+    <value>Editare</value>
+  </data>
+  <data name="ManifestEditingUnsupported" xml:space="preserve">
+    <value>Editarea manifestelor nu este disponibilă pentru această conexiune.</value>
+  </data>
+  <data name="ManifestEditorName" xml:space="preserve">
+    <value>Manifest resursă Kubernetes, YAML sau JSON</value>
+  </data>
+  <data name="ManifestInputError" xml:space="preserve">
+    <value>Asura nu poate aplica acest manifest. Verifică dacă este un singur document YAML sau JSON pentru resursa selectată, cu același kind, nume și versiune API. Pune între ghilimele valori precum 0123 sau yes pe care YAML le-ar putea interpreta ca număr sau true/false, apoi verifică din nou.</value>
+  </data>
+  <data name="ManifestReviewMode" xml:space="preserve">
+    <value>Verificare</value>
+  </data>
+  <data name="ManifestReviewTooltip" xml:space="preserve">
+    <value>Operațiunea dry run pe server alături de resursa curentă</value>
+  </data>
+  <data name="ManifestTab" xml:space="preserve">
+    <value>Manifest</value>
+  </data>
+  <data name="ManifestTabTooltip" xml:space="preserve">
+    <value>Resursa în format YAML sau JSON</value>
+  </data>
+  <data name="ManifestViewName" xml:space="preserve">
+    <value>Vizualizare manifest</value>
+  </data>
+  <data name="MemoryHistoryName" xml:space="preserve">
+    <value>Istoricul memoriei containerului {container} din ultima oră</value>
+  </data>
+  <data name="MetricHistoryName" xml:space="preserve">
+    <value>Seria de istoric a metricilor</value>
+  </data>
+  <data name="MetricsCanceled" xml:space="preserve">
+    <value>Cererea de metrici a fost anulată sau a expirat.</value>
+  </data>
+  <data name="MetricsForbidden" xml:space="preserve">
+    <value>Accesul la metrici este refuzat. Navigarea prin resurse funcționează în continuare.</value>
+  </data>
+  <data name="MetricsForbiddenError" xml:space="preserve">
+    <value>Nu ai permisiunea să citești utilizarea resurselor. Navigarea prin resurse funcționează în continuare.</value>
+  </data>
+  <data name="MetricsHeading" xml:space="preserve">
+    <value>Metrici</value>
+  </data>
+  <data name="MetricsInputError" xml:space="preserve">
+    <value>Asura nu poate citi utilizarea de la serviciul de metrici selectat. Alege un alt serviciu de metrici, apoi reîmprospătează.</value>
+  </data>
+  <data name="MetricsLoading" xml:space="preserve">
+    <value>Se încarcă utilizarea curentă…</value>
+  </data>
+  <data name="MetricsProviderName" xml:space="preserve">
+    <value>Furnizor de metrici Kubernetes</value>
+  </data>
+  <data name="MetricsProviderWatermark" xml:space="preserve">
+    <value>Alege furnizorul de metrici</value>
+  </data>
+  <data name="MetricsStatusInitial" xml:space="preserve">
+    <value>Încarcă utilizarea curentă din API-ul de metrici al clusterului.</value>
+  </data>
+  <data name="MetricsTimeUnknown" xml:space="preserve">
+    <value>Oră necunoscută</value>
+  </data>
+  <data name="MetricsTimedOut" xml:space="preserve">
+    <value>Clusterul nu a raportat utilizarea la timp. Reîmprospătează pentru a încerca din nou.</value>
+  </data>
+  <data name="MetricsUnavailableError" xml:space="preserve">
+    <value>Acest cluster nu furnizează date despre utilizarea resurselor. Instalează un server de metrici pe cluster sau alege un serviciu de metrici, apoi reîmprospătează.</value>
+  </data>
+  <data name="MutationApplied" xml:space="preserve">
+    <value>Modificări aplicate.</value>
+  </data>
+  <data name="MutationDryRunSucceeded" xml:space="preserve">
+    <value>Operațiunea dry run pe server a reușit. Aplicarea trimite exact aceste editări către acest context.</value>
+  </data>
+  <data name="MutationNotDispatched" xml:space="preserve">
+    <value>Modificarea nu a fost trimisă. Verifică eroarea și încearcă din nou.</value>
+  </data>
+  <data name="MutationOutcomeUnknown" xml:space="preserve">
+    <value>Conexiunea s-a încheiat după trimiterea modificării. Verifică resursa înainte de a face o altă modificare.</value>
+  </data>
+  <data name="MutationStatusInitial" xml:space="preserve">
+    <value>Editează YAML sau JSON. Verifică operațiunea dry run pe server înainte de a aplica.</value>
+  </data>
+  <data name="NamespaceButtonName" xml:space="preserve">
+    <value>Namespace Kubernetes</value>
+  </data>
+  <data name="NamespaceFilterName" xml:space="preserve">
+    <value>Filtrează namespace-urile Kubernetes</value>
+  </data>
+  <data name="NamespaceFilterWatermark" xml:space="preserve">
+    <value>Filtrează namespace-urile</value>
+  </data>
+  <data name="NamespaceListName" xml:space="preserve">
+    <value>Namespace-uri Kubernetes</value>
+  </data>
+  <data name="NewForwardHeading" xml:space="preserve">
+    <value>Redirecționare nouă</value>
+  </data>
+  <data name="NoContextSelected" xml:space="preserve">
+    <value>Niciun context selectat</value>
+  </data>
+  <data name="NoCredentialFiles" xml:space="preserve">
+    <value>Niciun fișier extern de autentificare.</value>
+  </data>
+  <data name="NoListableTypes" xml:space="preserve">
+    <value>Nu au fost descoperite tipuri de resurse listabile.</value>
+  </data>
+  <data name="NoResourceTypesMatch" xml:space="preserve">
+    <value>Niciun tip de resursă nu corespunde.</value>
+  </data>
+  <data name="NodeAllocatable" xml:space="preserve">
+    <value>Alocabil · {resource}</value>
+  </data>
+  <data name="NodeCapacity" xml:space="preserve">
+    <value>Capacitate · {resource}</value>
+  </data>
+  <data name="NodeChangeInputError" xml:space="preserve">
+    <value>Asura nu poate pregăti această modificare a nodului. Reîmprospătează, selectează nodul și verifică din nou modificarea.</value>
+  </data>
+  <data name="NodeChangeNotSent" xml:space="preserve">
+    <value>Modificarea nu a fost trimisă. Verific-o din nou pentru a reîncerca.</value>
+  </data>
+  <data name="NodeColumn" xml:space="preserve">
+    <value>Nod</value>
+  </data>
+  <data name="NodeCordoned" xml:space="preserve">
+    <value>Cordon activ</value>
+  </data>
+  <data name="NodeCordonedNote" xml:space="preserve">
+    <value>Nodul are cordon activ.</value>
+  </data>
+  <data name="NodeCordonedResult" xml:space="preserve">
+    <value>S-a aplicat cordon pe nod. Podurile noi nu vor fi programate pe el.</value>
+  </data>
+  <data name="NodeHintAllowEmptyDir" xml:space="preserve">
+    <value>Permite ștergerea datelor emptyDir pentru a continua.</value>
+  </data>
+  <data name="NodeHintAllowUnmanaged" xml:space="preserve">
+    <value>Permite podurile negestionate pentru a continua.</value>
+  </data>
+  <data name="NodeHintCordonOrDrain" xml:space="preserve">
+    <value>Verifică Cordon sau Previzualizare Drain pentru a continua.</value>
+  </data>
+  <data name="NodeHintPreviewExpired" xml:space="preserve">
+    <value>Previzualizarea a expirat. Previzualizează din nou operațiunea drain pentru a continua.</value>
+  </data>
+  <data name="NodeHintUncordonOrDrain" xml:space="preserve">
+    <value>Verifică Uncordon sau Previzualizare Drain pentru a continua.</value>
+  </data>
+  <data name="NodeNotCordonedNote" xml:space="preserve">
+    <value>Nodul nu are cordon activ.</value>
+  </data>
+  <data name="NodeReady" xml:space="preserve">
+    <value>Pregătit</value>
+  </data>
+  <data name="NodeReadyCordoned" xml:space="preserve">
+    <value>Pregătit / Cordon activ</value>
+  </data>
+  <data name="NodeSchedulable" xml:space="preserve">
+    <value>Programabil</value>
+  </data>
+  <data name="NodeStatusInitial" xml:space="preserve">
+    <value>Previzualizează operațiunea exactă pe nod înainte de confirmare.</value>
+  </data>
+  <data name="NodeUncordonedResult" xml:space="preserve">
+    <value>S-a eliminat cordonul de pe nod. Podurile noi pot fi programate pe el.</value>
+  </data>
+  <data name="NodeUsageUnavailable" xml:space="preserve">
+    <value>Utilizarea nodului nu este disponibilă. Serviciul de metrici are nevoie de eșantioane node-exporter asociate nodurilor Kubernetes.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="NotFoundError" xml:space="preserve">
+    <value>Resursa nu mai există pe cluster. Reîmprospătează pentru a vedea ce există acum.</value>
+  </data>
+  <data name="NotReadyStatus" xml:space="preserve">
+    <value>Nepregătit</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Neraportat</value>
+  </data>
+  <data name="OpenDatabase" xml:space="preserve">
+    <value>Deschide baza de date</value>
+  </data>
+  <data name="OpenDatabaseThroughForward" xml:space="preserve">
+    <value>Deschide baza de date prin această redirecționare</value>
+  </data>
+  <data name="OpenInBrowser" xml:space="preserve">
+    <value>Deschide în browser</value>
+  </data>
+  <data name="OpenPodTerminal" xml:space="preserve">
+    <value>Deschide terminalul podului</value>
+  </data>
+  <data name="OpenTabFirst" xml:space="preserve">
+    <value>Deschide o filă a spațiului de lucru înainte de a adăuga un panou Kubernetes.</value>
+  </data>
+  <data name="OperationCompleted" xml:space="preserve">
+    <value>Operațiune finalizată. Reîmprospătează pentru a inspecta resursa curentă.</value>
+  </data>
+  <data name="OperationNotDispatched" xml:space="preserve">
+    <value>Operațiunea nu a fost trimisă.</value>
+  </data>
+  <data name="OperationOutcomeUnknown" xml:space="preserve">
+    <value>Conexiunea s-a încheiat după trimiterea operațiunii. Inspectează resursa înainte de a încerca o altă operațiune.</value>
+  </data>
+  <data name="OperationReviewFailed" xml:space="preserve">
+    <value>Asura nu a putut pregăti o verificare a acestei modificări, deci nu poate fi confirmată. Încearcă din nou.</value>
+  </data>
+  <data name="OperationReviewed" xml:space="preserve">
+    <value>{operation}: {resource}. Operațiunea dry run pe server a reușit.</value>
+  </data>
+  <data name="OperationsHeading" xml:space="preserve">
+    <value>Operațiuni</value>
+  </data>
+  <data name="OperationsHint" xml:space="preserve">
+    <value>Fiecare operațiune rulează un dry run pe server înainte de confirmare.</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Opțional.</value>
+  </data>
+  <data name="OverviewTab" xml:space="preserve">
+    <value>Prezentare generală</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Panou Kubernetes</value>
+  </data>
+  <data name="PanelOrConnectionGone" xml:space="preserve">
+    <value>Panoul sau conexiunea Kubernetes nu mai este disponibilă.</value>
+  </data>
+  <data name="PodFilesTitle" xml:space="preserve">
+    <value>Fișiere {name}</value>
+  </data>
+  <data name="PodForwardTitle" xml:space="preserve">
+    <value>Redirecționare pod</value>
+  </data>
+  <data name="PodRunningNotReady" xml:space="preserve">
+    <value>Rulează / Nepregătit</value>
+  </data>
+  <data name="PortsTab" xml:space="preserve">
+    <value>Porturi</value>
+  </data>
+  <data name="PreviewDrain" xml:space="preserve">
+    <value>Previzualizare Drain</value>
+  </data>
+  <data name="PreviousContainerLogs" xml:space="preserve">
+    <value>Container anterior</value>
+  </data>
+  <data name="PrometheusUsageWindow" xml:space="preserve">
+    <value>Rată CPU pe 5m; memorie curentă</value>
+  </data>
+  <data name="PropertiesHeading" xml:space="preserve">
+    <value>Proprietăți</value>
+  </data>
+  <data name="PropertyArchitecture" xml:space="preserve">
+    <value>Arhitectură</value>
+  </data>
+  <data name="PropertyAvailableReplicas" xml:space="preserve">
+    <value>Replici disponibile</value>
+  </data>
+  <data name="PropertyClusterIP" xml:space="preserve">
+    <value>IP cluster</value>
+  </data>
+  <data name="PropertyContainerRuntime" xml:space="preserve">
+    <value>Runtime containere</value>
+  </data>
+  <data name="PropertyControlledBy" xml:space="preserve">
+    <value>Controlat de</value>
+  </data>
+  <data name="PropertyCreated" xml:space="preserve">
+    <value>Creat</value>
+  </data>
+  <data name="PropertyDesiredReplicas" xml:space="preserve">
+    <value>Replici dorite</value>
+  </data>
+  <data name="PropertyDesiredScheduled" xml:space="preserve">
+    <value>Programate dorite</value>
+  </data>
+  <data name="PropertyExternalIPs" xml:space="preserve">
+    <value>IP-uri externe</value>
+  </data>
+  <data name="PropertyExternalName" xml:space="preserve">
+    <value>Nume extern</value>
+  </data>
+  <data name="PropertyExternalTrafficPolicy" xml:space="preserve">
+    <value>Politică trafic extern</value>
+  </data>
+  <data name="PropertyHostIP" xml:space="preserve">
+    <value>IP gazdă</value>
+  </data>
+  <data name="PropertyKernel" xml:space="preserve">
+    <value>Kernel</value>
+  </data>
+  <data name="PropertyLoadBalancer" xml:space="preserve">
+    <value>Load balancer</value>
+  </data>
+  <data name="PropertyNode" xml:space="preserve">
+    <value>Nod</value>
+  </data>
+  <data name="PropertyNodeSelector" xml:space="preserve">
+    <value>Selector de nod</value>
+  </data>
+  <data name="PropertyOperatingSystem" xml:space="preserve">
+    <value>Sistem de operare</value>
+  </data>
+  <data name="PropertyOwner" xml:space="preserve">
+    <value>Proprietar</value>
+  </data>
+  <data name="PropertyPodCIDR" xml:space="preserve">
+    <value>CIDR pod</value>
+  </data>
+  <data name="PropertyPodIP" xml:space="preserve">
+    <value>IP pod</value>
+  </data>
+  <data name="PropertyPodIPs" xml:space="preserve">
+    <value>IP-uri pod</value>
+  </data>
+  <data name="PropertyPorts" xml:space="preserve">
+    <value>Porturi</value>
+  </data>
+  <data name="PropertyPriority" xml:space="preserve">
+    <value>Prioritate</value>
+  </data>
+  <data name="PropertyQoSClass" xml:space="preserve">
+    <value>Clasă QoS</value>
+  </data>
+  <data name="PropertyReady" xml:space="preserve">
+    <value>Pregătit</value>
+  </data>
+  <data name="PropertyReadyReplicas" xml:space="preserve">
+    <value>Replici pregătite</value>
+  </data>
+  <data name="PropertyResourceVersion" xml:space="preserve">
+    <value>Versiune resursă</value>
+  </data>
+  <data name="PropertyRestartPolicy" xml:space="preserve">
+    <value>Politică de repornire</value>
+  </data>
+  <data name="PropertyScheduling" xml:space="preserve">
+    <value>Programare</value>
+  </data>
+  <data name="PropertySelector" xml:space="preserve">
+    <value>Selector</value>
+  </data>
+  <data name="PropertyServiceAccount" xml:space="preserve">
+    <value>Cont de serviciu</value>
+  </data>
+  <data name="PropertySessionAffinity" xml:space="preserve">
+    <value>Afinitate sesiune</value>
+  </data>
+  <data name="PropertyStatus" xml:space="preserve">
+    <value>Stare</value>
+  </data>
+  <data name="PropertyStrategy" xml:space="preserve">
+    <value>Strategie</value>
+  </data>
+  <data name="PropertyTaints" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="PropertyTolerations" xml:space="preserve">
+    <value>Tolerations</value>
+  </data>
+  <data name="PropertyUpdatedReplicas" xml:space="preserve">
+    <value>Replici actualizate</value>
+  </data>
+  <data name="ProviderChoose" xml:space="preserve">
+    <value>Alege un serviciu de metrici pentru a permite interogările de utilizare și istoric.</value>
+  </data>
+  <data name="ProviderDiscoveryCanceled" xml:space="preserve">
+    <value>Descoperirea furnizorului de metrici a fost anulată sau a expirat.</value>
+  </data>
+  <data name="ProviderDiscoveryForbidden" xml:space="preserve">
+    <value>Descoperirea metricilor necesită listarea serviciilor și acces proxy.</value>
+  </data>
+  <data name="ProviderDiscoveryUnavailable" xml:space="preserve">
+    <value>Descoperirea serviciilor de metrici nu este disponibilă. Reîmprospătează pentru a reîncerca.</value>
+  </data>
+  <data name="ProviderLooking" xml:space="preserve">
+    <value>Se caută un serviciu de metrici în cluster.</value>
+  </data>
+  <data name="ProviderNoneFound" xml:space="preserve">
+    <value>Nu a fost găsit niciun serviciu de interogare Prometheus sau VictoriaMetrics.</value>
+  </data>
+  <data name="ProviderWithTenant" xml:space="preserve">
+    <value>{service} · tenant {tenant}</value>
+  </data>
+  <data name="QosColumn" xml:space="preserve">
+    <value>QoS</value>
+  </data>
+  <data name="ReadyColumn" xml:space="preserve">
+    <value>Pregătit</value>
+  </data>
+  <data name="RedactedValue" xml:space="preserve">
+    <value>[ascuns]</value>
+  </data>
+  <data name="RefreshResourcesName" xml:space="preserve">
+    <value>Reîmprospătează resursele Kubernetes</value>
+  </data>
+  <data name="RefreshResourcesTooltip" xml:space="preserve">
+    <value>Reîmprospătează resursele</value>
+  </data>
+  <data name="RelatedEventCount" xml:space="preserve">
+    <value>{count, plural, =0 {Niciun eveniment raportat pentru această resursă.} one {# eveniment asociat} few {# evenimente asociate} other {# de evenimente asociate}}</value>
+  </data>
+  <data name="RelatedResourceReplaced" xml:space="preserve">
+    <value>Resursa asociată a fost înlocuită. Reîmprospătează înainte de a o deschide.</value>
+  </data>
+  <data name="RemotePortName" xml:space="preserve">
+    <value>Port pod la distanță</value>
+  </data>
+  <data name="RemotePortWatermark" xml:space="preserve">
+    <value>Port pod la distanță, 1–65535</value>
+  </data>
+  <data name="ReplicaCountInvalid" xml:space="preserve">
+    <value>Introdu un număr nenegativ de replici.</value>
+  </data>
+  <data name="ReplicasLabel" xml:space="preserve">
+    <value>Replici</value>
+  </data>
+  <data name="ReplicasName" xml:space="preserve">
+    <value>Număr dorit de replici</value>
+  </data>
+  <data name="RequestFailedError" xml:space="preserve">
+    <value>Cererea către cluster nu s-a finalizat. Reîmprospătează pentru a încerca din nou.</value>
+  </data>
+  <data name="RequestInputError" xml:space="preserve">
+    <value>Asura nu poate trimite această cerere. Verifică namespace-ul și selectorul de etichete introduse, apoi reîmprospătează.</value>
+  </data>
+  <data name="ResizeNavigatorName" xml:space="preserve">
+    <value>Redimensionează navigatorul Kubernetes</value>
+  </data>
+  <data name="ResourceApiUnavailable" xml:space="preserve">
+    <value>Acest API de resurse nu este disponibil în clusterul curent.</value>
+  </data>
+  <data name="ResourceChangeInputError" xml:space="preserve">
+    <value>Asura nu poate pregăti această modificare pentru resursa selectată. Reîmprospătează, selectează resursa și încearcă din nou.</value>
+  </data>
+  <data name="ResourceChangedDraftKept" xml:space="preserve">
+    <value>Resursa s-a modificat pe server. Ciorna ta are încă versiunea originală; copiaz-o dacă este necesar, apoi renunță la editări pentru a încărca resursa curentă.</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nicio resursă} one {# resursă} few {# resurse} other {# de resurse}}</value>
+  </data>
+  <data name="ResourceCountMore" xml:space="preserve">
+    <value>{count, plural, one {#+ resursă} few {#+ resurse} other {#+ de resurse}}</value>
+  </data>
+  <data name="ResourceCountOf" xml:space="preserve">
+    <value>{shown, number} din {total, plural, one {# resursă} few {# resurse} other {# de resurse}}</value>
+  </data>
+  <data name="ResourceDetailsTitle" xml:space="preserve">
+    <value>Detalii resursă</value>
+  </data>
+  <data name="ResourceExpiredError" xml:space="preserve">
+    <value>Lista este neactualizată. Reîmprospătează pentru a o încărca din nou.</value>
+  </data>
+  <data name="ResourceFilterName" xml:space="preserve">
+    <value>Filtrează resursele Kubernetes</value>
+  </data>
+  <data name="ResourceFilterWatermark" xml:space="preserve">
+    <value>Filtrează resursele</value>
+  </data>
+  <data name="ResourceGridName" xml:space="preserve">
+    <value>Resurse Kubernetes</value>
+  </data>
+  <data name="ResourceLimitReached" xml:space="preserve">
+    <value>Restrânge namespace-ul sau tipul resursei pentru a vedea mai multe</value>
+  </data>
+  <data name="ResourceTypeCSIDrivers" xml:space="preserve">
+    <value>Drivere CSI</value>
+  </data>
+  <data name="ResourceTypeCSINodes" xml:space="preserve">
+    <value>Noduri CSI</value>
+  </data>
+  <data name="ResourceTypeClusterRoleBindings" xml:space="preserve">
+    <value>Asocieri de roluri de cluster</value>
+  </data>
+  <data name="ResourceTypeClusterRoles" xml:space="preserve">
+    <value>Roluri de cluster</value>
+  </data>
+  <data name="ResourceTypeConfigMaps" xml:space="preserve">
+    <value>ConfigMap-uri</value>
+  </data>
+  <data name="ResourceTypeCronJobs" xml:space="preserve">
+    <value>CronJob-uri</value>
+  </data>
+  <data name="ResourceTypeDaemonSets" xml:space="preserve">
+    <value>DaemonSet-uri</value>
+  </data>
+  <data name="ResourceTypeDeployments" xml:space="preserve">
+    <value>Deployment-uri</value>
+  </data>
+  <data name="ResourceTypeEndpointSlices" xml:space="preserve">
+    <value>EndpointSlice-uri</value>
+  </data>
+  <data name="ResourceTypeEndpoints" xml:space="preserve">
+    <value>Endpoint-uri</value>
+  </data>
+  <data name="ResourceTypeEvents" xml:space="preserve">
+    <value>Evenimente</value>
+  </data>
+  <data name="ResourceTypeFilterName" xml:space="preserve">
+    <value>Filtrează tipurile de resurse Kubernetes</value>
+  </data>
+  <data name="ResourceTypeFilterWatermark" xml:space="preserve">
+    <value>Filtrează tipurile de resurse</value>
+  </data>
+  <data name="ResourceTypeHorizontalPodAutoscalers" xml:space="preserve">
+    <value>Autoscalere orizontale de poduri</value>
+  </data>
+  <data name="ResourceTypeIngressClasses" xml:space="preserve">
+    <value>Clase Ingress</value>
+  </data>
+  <data name="ResourceTypeIngresses" xml:space="preserve">
+    <value>Ingress-uri</value>
+  </data>
+  <data name="ResourceTypeJobs" xml:space="preserve">
+    <value>Joburi</value>
+  </data>
+  <data name="ResourceTypeLimitRanges" xml:space="preserve">
+    <value>Intervale de limite</value>
+  </data>
+  <data name="ResourceTypeNamespaces" xml:space="preserve">
+    <value>Namespace-uri</value>
+  </data>
+  <data name="ResourceTypeNetworkPolicies" xml:space="preserve">
+    <value>Politici de rețea</value>
+  </data>
+  <data name="ResourceTypeNodes" xml:space="preserve">
+    <value>Noduri</value>
+  </data>
+  <data name="ResourceTypePersistentVolumeClaims" xml:space="preserve">
+    <value>Cereri de volume persistente</value>
+  </data>
+  <data name="ResourceTypePersistentVolumes" xml:space="preserve">
+    <value>Volume persistente</value>
+  </data>
+  <data name="ResourceTypePodDisruptionBudgets" xml:space="preserve">
+    <value>Bugete de întrerupere a podurilor</value>
+  </data>
+  <data name="ResourceTypePods" xml:space="preserve">
+    <value>Poduri</value>
+  </data>
+  <data name="ResourceTypeReplicaSets" xml:space="preserve">
+    <value>ReplicaSet-uri</value>
+  </data>
+  <data name="ResourceTypeReplicationControllers" xml:space="preserve">
+    <value>Controlere de replicare</value>
+  </data>
+  <data name="ResourceTypeResourceQuotas" xml:space="preserve">
+    <value>Cote de resurse</value>
+  </data>
+  <data name="ResourceTypeRoleBindings" xml:space="preserve">
+    <value>Asocieri de roluri</value>
+  </data>
+  <data name="ResourceTypeRoles" xml:space="preserve">
+    <value>Roluri</value>
+  </data>
+  <data name="ResourceTypeSecrets" xml:space="preserve">
+    <value>Secrete</value>
+  </data>
+  <data name="ResourceTypeServiceAccounts" xml:space="preserve">
+    <value>Conturi de serviciu</value>
+  </data>
+  <data name="ResourceTypeServices" xml:space="preserve">
+    <value>Servicii</value>
+  </data>
+  <data name="ResourceTypeStatefulSets" xml:space="preserve">
+    <value>StatefulSet-uri</value>
+  </data>
+  <data name="ResourceTypeStorageClasses" xml:space="preserve">
+    <value>Clase de stocare</value>
+  </data>
+  <data name="ResourceTypeVolumeAttachments" xml:space="preserve">
+    <value>Atașări de volume</value>
+  </data>
+  <data name="ResourcesTitle" xml:space="preserve">
+    <value>Resurse</value>
+  </data>
+  <data name="ResponseTooLargeError" xml:space="preserve">
+    <value>Răspunsul clusterului este prea mare pentru a fi afișat. Restrânge-l cu un namespace sau un selector de etichete, apoi reîmprospătează.</value>
+  </data>
+  <data name="RestartRolloutButton" xml:space="preserve">
+    <value>Repornește rollout-ul</value>
+  </data>
+  <data name="RestartRolloutDescription" xml:space="preserve">
+    <value>Repornește rollout-ul</value>
+  </data>
+  <data name="RestartsColumn" xml:space="preserve">
+    <value>Reporniri</value>
+  </data>
+  <data name="ResultsLimited" xml:space="preserve">
+    <value>Rezultate limitate</value>
+  </data>
+  <data name="ReuseValues" xml:space="preserve">
+    <value>Refolosește valorile release-ului</value>
+  </data>
+  <data name="ReviewCordon" xml:space="preserve">
+    <value>Verifică cordon</value>
+  </data>
+  <data name="ReviewDelete" xml:space="preserve">
+    <value>Verifică ștergerea</value>
+  </data>
+  <data name="ReviewHelmChange" xml:space="preserve">
+    <value>Verifică modificarea Helm</value>
+  </data>
+  <data name="ReviewRolloutRestart" xml:space="preserve">
+    <value>Verifică repornirea rollout-ului</value>
+  </data>
+  <data name="ReviewScale" xml:space="preserve">
+    <value>Verifică scalarea</value>
+  </data>
+  <data name="ReviewStatusChanged" xml:space="preserve">
+    <value>Configurația s-a modificat. Verifică endpointul, setările TLS și sursele datelor de autentificare înainte de conectare.</value>
+  </data>
+  <data name="ReviewStatusContextsFound" xml:space="preserve">
+    <value>{count, plural, =0 {Niciun context găsit} one {# context găsit} few {# contexte găsite} other {# de contexte găsite}}. Verificarea nu rulează comenzi pentru date de autentificare și nu se conectează.</value>
+  </data>
+  <data name="ReviewStatusInitial" xml:space="preserve">
+    <value>Verifică fișierul pentru a alege un context și a-i inspecta autentificarea.</value>
+  </data>
+  <data name="ReviewUnavailable" xml:space="preserve">
+    <value>Verificarea configurației nu este disponibilă în acest mediu de execuție.</value>
+  </data>
+  <data name="ReviewUncordon" xml:space="preserve">
+    <value>Verifică uncordon</value>
+  </data>
+  <data name="RolesColumn" xml:space="preserve">
+    <value>Roluri</value>
+  </data>
+  <data name="RollbackRevisionLabel" xml:space="preserve">
+    <value>Revizie rollback</value>
+  </data>
+  <data name="RollbackRevisionName" xml:space="preserve">
+    <value>Revizie rollback Helm</value>
+  </data>
+  <data name="RunChartHooks" xml:space="preserve">
+    <value>Rulează hook-urile chart-ului</value>
+  </data>
+  <data name="SampleLine" xml:space="preserve">
+    <value>{time} · Fereastră {window}</value>
+  </data>
+  <data name="SavedConnectionUnavailable" xml:space="preserve">
+    <value>Conexiunea Kubernetes salvată nu mai este disponibilă.</value>
+  </data>
+  <data name="ScaleToReplicas" xml:space="preserve">
+    <value>{count, plural, one {Scalează la # replică} few {Scalează la # replici} other {Scalează la # de replici}}</value>
+  </data>
+  <data name="ScaleToReplicasTitle" xml:space="preserve">
+    <value>{count, plural, one {Scalează la # replică} few {Scalează la # replici} other {Scalează la # de replici}}</value>
+  </data>
+  <data name="SchedulingHeading" xml:space="preserve">
+    <value>Planificare</value>
+  </data>
+  <data name="SchedulingOutcomeUnknown" xml:space="preserve">
+    <value>Rezultatul planificării este necunoscut. Inspectează nodul înainte de a reîncerca.</value>
+  </data>
+  <data name="ScreenConnectionMissing" xml:space="preserve">
+    <value>Lipsă sau dezactivată · {name}</value>
+  </data>
+  <data name="SelectConnectionLabel" xml:space="preserve">
+    <value>Selectează conexiunea</value>
+  </data>
+  <data name="SelectResourcePrompt" xml:space="preserve">
+    <value>Selectează o resursă pentru a o inspecta.</value>
+  </data>
+  <data name="SelectedResourceDeleted" xml:space="preserve">
+    <value>Resursa selectată a fost ștearsă. Ciorna manifestului este păstrată pentru a o putea copia.</value>
+  </data>
+  <data name="ServerUnavailableError" xml:space="preserve">
+    <value>Serverul API al clusterului nu a răspuns. Verifică dacă clusterul rulează, apoi reîmprospătează.</value>
+  </data>
+  <data name="ServiceForwardChoiceLabel" xml:space="preserve">
+    <value>{pod} · Service {servicePort} → Pod {targetPort}</value>
+  </data>
+  <data name="ServiceForwardChoices" xml:space="preserve">
+    <value>{count, plural, one {# opțiune pod/port pregătită} few {# opțiuni pod/port pregătite} other {# de opțiuni pod/port pregătite}}. Alege destinația exactă.</value>
+  </data>
+  <data name="ServiceForwardChoicesFirstPage" xml:space="preserve">
+    <value>{count, plural, one {# opțiune pod/port pregătită} few {# opțiuni pod/port pregătite} other {# de opțiuni pod/port pregătite}} · Doar prima pagină. Alege destinația exactă.</value>
+  </data>
+  <data name="ServiceForwardName" xml:space="preserve">
+    <value>Destinație redirecționare Service</value>
+  </data>
+  <data name="ServiceForwardWatermark" xml:space="preserve">
+    <value>Alege podul și portul țintă</value>
+  </data>
+  <data name="ServiceNoPorts" xml:space="preserve">
+    <value>Acest Service nu declară niciun port.</value>
+  </data>
+  <data name="ServiceNoReadyPods" xml:space="preserve">
+    <value>Niciun pod pregătit nu expune un port țintă TCP corespunzător pentru acest Service.</value>
+  </data>
+  <data name="ServiceNoSelector" xml:space="preserve">
+    <value>Acest Service nu are selector de poduri. Selectează explicit podul asociat pentru a redirecționa un port.</value>
+  </data>
+  <data name="ServicePortWithNodePort" xml:space="preserve">
+    <value>{port} → {target}/{protocol} · Nod {nodePort}</value>
+  </data>
+  <data name="ShellLabel" xml:space="preserve">
+    <value>Shell</value>
+  </data>
+  <data name="ShellName" xml:space="preserve">
+    <value>Executabil shell pentru pod</value>
+  </data>
+  <data name="ShowDryRunResult" xml:space="preserve">
+    <value>Afișează rezultatul dry run</value>
+  </data>
+  <data name="ShowForwardsName" xml:space="preserve">
+    <value>Afișează redirecționările de port Kubernetes active</value>
+  </data>
+  <data name="ShowForwardsTooltip" xml:space="preserve">
+    <value>Afișează redirecționările de port active</value>
+  </data>
+  <data name="ShowNamespaceTooltip" xml:space="preserve">
+    <value>Afișează namespace-ul {name}</value>
+  </data>
+  <data name="ShowNodeTooltip" xml:space="preserve">
+    <value>Afișează nodul {name}</value>
+  </data>
+  <data name="ShowOwnerTooltip" xml:space="preserve">
+    <value>Afișează {owner}</value>
+  </data>
+  <data name="SomeKindsUnlisted" xml:space="preserve">
+    <value>Asura nu a putut lista unele tipuri de resurse. Se afișează cele disponibile.</value>
+  </data>
+  <data name="StartForward" xml:space="preserve">
+    <value>Pornește redirecționarea</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Stare Kubernetes</value>
+  </data>
+  <data name="StatusColumn" xml:space="preserve">
+    <value>Stare</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Conectat la {context}</value>
+  </data>
+  <data name="StatusConnectedWithProblem" xml:space="preserve">
+    <value>Conectat la {context} cu o problemă</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Se conectează…</value>
+  </data>
+  <data name="StatusConnectingTo" xml:space="preserve">
+    <value>Se conectează la {context}…</value>
+  </data>
+  <data name="StatusLoadingKind" xml:space="preserve">
+    <value>Se încarcă {kind}…</value>
+  </data>
+  <data name="StatusNoConnection" xml:space="preserve">
+    <value>Nicio conexiune Kubernetes</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Neconectat la {context}</value>
+  </data>
+  <data name="StatusRequestNotSent" xml:space="preserve">
+    <value>Cererea nu a fost trimisă</value>
+  </data>
+  <data name="StatusSelectConnection" xml:space="preserve">
+    <value>Selectează o conexiune Kubernetes salvată.</value>
+  </data>
+  <data name="StatusUnreachable" xml:space="preserve">
+    <value>Nu se poate contacta „{context}”</value>
+  </data>
+  <data name="StopForward" xml:space="preserve">
+    <value>Oprește redirecționarea</value>
+  </data>
+  <data name="TableStatusAllNamespaces" xml:space="preserve">
+    <value>{resources} în toate namespace-urile</value>
+  </data>
+  <data name="TableStatusCluster" xml:space="preserve">
+    <value>{resources} la nivelul clusterului</value>
+  </data>
+  <data name="TableStatusInNamespace" xml:space="preserve">
+    <value>{resources} în {namespaceName}</value>
+  </data>
+  <data name="TableStatusLive" xml:space="preserve">
+    <value>Live</value>
+  </data>
+  <data name="TaintsColumn" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="TargetChangedError" xml:space="preserve">
+    <value>Resursa a fost înlocuită în cluster. Selecteaz-o din nou înainte de a continua.</value>
+  </data>
+  <data name="TerminalContainerName" xml:space="preserve">
+    <value>Container pentru terminalul podului</value>
+  </data>
+  <data name="TerminalHeading" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="TerminalHint" xml:space="preserve">
+    <value>Deschide un terminal în acest pod. Comenzile rulează în containerul selectat.</value>
+  </data>
+  <data name="TimestampUnavailable" xml:space="preserve">
+    <value>Marcaj temporal indisponibil</value>
+  </data>
+  <data name="ToggleNavigatorName" xml:space="preserve">
+    <value>Afișează sau ascunde navigatorul Kubernetes</value>
+  </data>
+  <data name="ToggleNavigatorTooltip" xml:space="preserve">
+    <value>Afișează sau ascunde navigatorul</value>
+  </data>
+  <data name="TooManyRequestsError" xml:space="preserve">
+    <value>Clusterul este ocupat și a solicitat aplicației Asura să reducă ritmul. Așteaptă un moment, apoi reîmprospătează.</value>
+  </data>
+  <data name="UnauthorizedError" xml:space="preserve">
+    <value>Clusterul nu a acceptat datele de autentificare ale conexiunii. Autentifică-te din nou cu instrumentul în linie de comandă al clusterului acolo unde acest spațiu de lucru rulează comenzi, apoi reîmprospătează.</value>
+  </data>
+  <data name="UnavailableInEnvironment" xml:space="preserve">
+    <value>Kubernetes nu este disponibil în acest mediu de execuție al spațiului de lucru.</value>
+  </data>
+  <data name="UncordonNodeButton" xml:space="preserve">
+    <value>Uncordon nod</value>
+  </data>
+  <data name="UncordonReviewed" xml:space="preserve">
+    <value>Uncordon {node}. Simularea pe server (dry run) a reușit.</value>
+  </data>
+  <data name="UnsupportedError" xml:space="preserve">
+    <value>Acest cluster sau această conexiune nu acceptă această acțiune.</value>
+  </data>
+  <data name="UsageLine" xml:space="preserve">
+    <value>CPU {cpu} · Memorie {memory}</value>
+  </data>
+  <data name="UsageValueUnavailable" xml:space="preserve">
+    <value>indisponibil</value>
+  </data>
+  <data name="ValuesYamlLabel" xml:space="preserve">
+    <value>Valori YAML</value>
+  </data>
+  <data name="ValuesYamlName" xml:space="preserve">
+    <value>Valori YAML Helm</value>
+  </data>
+  <data name="VersionColumn" xml:space="preserve">
+    <value>Versiune</value>
+  </data>
+</root>

@@ -1,0 +1,2934 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutAboutAsuraTitle" xml:space="preserve">
+    <value>Om Asura</value>
+  </data>
+  <data name="AboutAcknowledgmentsButton" xml:space="preserve">
+    <value>Erkännanden…</value>
+  </data>
+  <data name="AboutAcknowledgmentsMissing" xml:space="preserve">
+    <value>Asura kunde inte hitta filen med erkännanden. Installera om Asura för att återställa den.</value>
+  </data>
+  <data name="AboutAcknowledgmentsNoApp" xml:space="preserve">
+    <value>Asura kunde inte hitta någon app för att öppna filen med erkännanden.</value>
+  </data>
+  <data name="AboutApplicationUpdateStatusAccessibleName" xml:space="preserve">
+    <value>Status för appuppdatering</value>
+  </data>
+  <data name="AboutBundledText" xml:space="preserve">
+    <value>Inkluderad</value>
+  </data>
+  <data name="AboutChannelDevelopment" xml:space="preserve">
+    <value>Utvecklingsbygge</value>
+  </data>
+  <data name="AboutChannelGitHub" xml:space="preserve">
+    <value>Direkt · GitHub · {channel}</value>
+  </data>
+  <data name="AboutChannelLinuxPackageManager" xml:space="preserve">
+    <value>Linux-pakethanterare</value>
+  </data>
+  <data name="AboutChannelMacAppStore" xml:space="preserve">
+    <value>Mac App Store</value>
+  </data>
+  <data name="AboutChannelMicrosoftStore" xml:space="preserve">
+    <value>Microsoft Store</value>
+  </data>
+  <data name="AboutCheckApplicationUpdatesAccessibleName" xml:space="preserve">
+    <value>Sök efter appuppdateringar</value>
+  </data>
+  <data name="AboutCheckUpdatesButton" xml:space="preserve">
+    <value>Sök efter uppdateringar</value>
+  </data>
+  <data name="AboutDownloadApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>Hämta appuppdatering</value>
+  </data>
+  <data name="AboutDownloadUpdateButton" xml:space="preserve">
+    <value>Hämta uppdatering</value>
+  </data>
+  <data name="AboutOpenSourceComponentsHeading" xml:space="preserve">
+    <value>Komponenter med öppen källkod</value>
+  </data>
+  <data name="AboutPreparingUpdateRestartAccessibleName" xml:space="preserve">
+    <value>Förbereder omstart för uppdatering</value>
+  </data>
+  <data name="AboutRestartApplyApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>Starta om för att installera appuppdateringen</value>
+  </data>
+  <data name="AboutRestartUpdateButton" xml:space="preserve">
+    <value>Starta om och uppdatera</value>
+  </data>
+  <data name="AboutUpToDate" xml:space="preserve">
+    <value>Asura är uppdaterad.</value>
+  </data>
+  <data name="AboutUpdateApplyFailed" xml:space="preserve">
+    <value>Asura kunde inte starta om för att slutföra uppdateringen, så den installerades inte. Försök igen.</value>
+  </data>
+  <data name="AboutUpdateAvailable" xml:space="preserve">
+    <value>Version {version} är tillgänglig.</value>
+  </data>
+  <data name="AboutUpdateCheckFailed" xml:space="preserve">
+    <value>Uppdateringskontrollen misslyckades. Kontrollera anslutningen och försök igen.</value>
+  </data>
+  <data name="AboutUpdateChecking" xml:space="preserve">
+    <value>Söker efter uppdateringar…</value>
+  </data>
+  <data name="AboutUpdateDownloadFailed" xml:space="preserve">
+    <value>Det gick inte att hämta uppdateringen. Försök igen.</value>
+  </data>
+  <data name="AboutUpdateDownloadProgressAccessibleName" xml:space="preserve">
+    <value>Förlopp för hämtning av uppdatering</value>
+  </data>
+  <data name="AboutUpdateDownloading" xml:space="preserve">
+    <value>Hämtar version {version} · {percent}</value>
+  </data>
+  <data name="AboutUpdateFailed" xml:space="preserve">
+    <value>Asura kunde inte uppdateras. Försök igen.</value>
+  </data>
+  <data name="AboutUpdateIdle" xml:space="preserve">
+    <value>Asura har inte sökt efter uppdateringar ännu. Den söker strax efter start och därefter med några timmars mellanrum.</value>
+  </data>
+  <data name="AboutUpdateManagedExternally" xml:space="preserve">
+    <value>Din installationskälla söker efter, hämtar och installerar uppdateringar.</value>
+  </data>
+  <data name="AboutUpdateNotInstalledByInstaller" xml:space="preserve">
+    <value>Den här kopian av Asura installerades inte med Asuras installationsprogram och kan därför inte uppdatera sig själv. Hämta den senaste versionen i stället.</value>
+  </data>
+  <data name="AboutUpdateNowTooltip" xml:space="preserve">
+    <value>Uppdatera till version {version} och starta om</value>
+  </data>
+  <data name="AboutUpdatePreparingRestart" xml:space="preserve">
+    <value>Stänger sessioner och sparar arbetsytestatus före omstart…</value>
+  </data>
+  <data name="AboutUpdateReady" xml:space="preserve">
+    <value>Version {version} är klar. Starta om för att installera den.</value>
+  </data>
+  <data name="AboutUpdateUnavailable" xml:space="preserve">
+    <value>Uppdateringar är inte tillgängliga för det här bygget.</value>
+  </data>
+  <data name="AboutVersionUpdatesOpenSourceDescription" xml:space="preserve">
+    <value>Version, uppdateringar och de komponenter med öppen källkod som Asura inkluderar.</value>
+  </data>
+  <data name="AiAIProvidersAccessibleName" xml:space="preserve">
+    <value>AI-leverantörer</value>
+  </data>
+  <data name="AiAPIKeyLabel" xml:space="preserve">
+    <value>API-nyckel</value>
+  </data>
+  <data name="AiAddAIProviderAccessibleName" xml:space="preserve">
+    <value>Lägg till AI-leverantör</value>
+  </data>
+  <data name="AiAddFirstAIProviderAccessibleName" xml:space="preserve">
+    <value>Lägg till första AI-leverantören</value>
+  </data>
+  <data name="AiAddInstructionsHowAgentWatermark" xml:space="preserve">
+    <value>Lägg till instruktioner för hur agenten ska arbeta…</value>
+  </data>
+  <data name="AiAddLocalRemoteMCPDescription" xml:space="preserve">
+    <value>Lägg till en lokal eller fjärransluten MCP-server för att göra dess valda verktyg tillgängliga för agenten.</value>
+  </data>
+  <data name="AiAddMCPServerAccessibleName" xml:space="preserve">
+    <value>Lägg till MCP-server</value>
+  </data>
+  <data name="AiAddProviderBelowThenText" xml:space="preserve">
+    <value>Lägg till en leverantör nedan och välj sedan standardleverantör och standardmodell här.</value>
+  </data>
+  <data name="AiAddProviderButton" xml:space="preserve">
+    <value>Lägg till leverantör…</value>
+  </data>
+  <data name="AiAddProviderStartUsingDescription" xml:space="preserve">
+    <value>Lägg till en leverantör för att börja använda AI-agenten.</value>
+  </data>
+  <data name="AiAddProviderTooltip" xml:space="preserve">
+    <value>Lägg till leverantör…</value>
+  </data>
+  <data name="AiAddServerTooltip" xml:space="preserve">
+    <value>Lägg till server…</value>
+  </data>
+  <data name="AiAgentCanReadOperateDescription" xml:space="preserve">
+    <value>Agenten kan läsa och styra andra appar via hjälpmedel när systemet tillåter det och du aktiverar behörigheterna för skrivbordsappar.</value>
+  </data>
+  <data name="AiAgentHistoryHeading" xml:space="preserve">
+    <value>Agentens historik</value>
+  </data>
+  <data name="AiAgentHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Lagringstid för agenthistorik</value>
+  </data>
+  <data name="AiAgentHistoryStatusAccessibleName" xml:space="preserve">
+    <value>Status för agenthistorik</value>
+  </data>
+  <data name="AiAskButton" xml:space="preserve">
+    <value>Fråga</value>
+  </data>
+  <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
+    <value>Grundinstruktioner som läggs till i varje ny agentkonversation. En arbetsyta eller sparad skärm kan åsidosätta dem.</value>
+  </data>
+  <data name="AiCapabilityPermissionAccessibleName" xml:space="preserve">
+    <value>Behörighet för {name}</value>
+  </data>
+  <data name="AiChooseAgentDefaultsConnectDescription" xml:space="preserve">
+    <value>Välj standardinställningar för agenten, anslut modell-leverantörer och hantera MCP-servrar. Arbetsytor och sparade skärmar kan åsidosätta agentens standardinställningar.</value>
+  </data>
+  <data name="AiChooseAvailableProviderValidText" xml:space="preserve">
+    <value>Välj en tillgänglig leverantör och en giltig modell. Standardvalet sparas när båda är angivna.</value>
+  </data>
+  <data name="AiChooseCredentialBindingAboveText" xml:space="preserve">
+    <value>Välj en inloggningskoppling ovan.</value>
+  </data>
+  <data name="AiChooseHowMuchAgentDescription" xml:space="preserve">
+    <value>Välj hur mycket agenthistorik som ska sparas, eller exportera en logg över tidigare körningar.</value>
+  </data>
+  <data name="AiChooseProviderError" xml:space="preserve">
+    <value>Välj vilken leverantör den här API-nyckeln gäller.</value>
+  </data>
+  <data name="AiChooseProviderWatermark" xml:space="preserve">
+    <value>Välj en leverantör</value>
+  </data>
+  <data name="AiChooseServerSettingError" xml:space="preserve">
+    <value>Välj vilken serverinställning den här inloggningsuppgiften fyller i.</value>
+  </data>
+  <data name="AiChooseServerSettingWatermark" xml:space="preserve">
+    <value>Välj en server och inställning</value>
+  </data>
+  <data name="AiClearHistoryButton" xml:space="preserve">
+    <value>Rensa historik</value>
+  </data>
+  <data name="AiClearMCPDiagnosticHistoryAccessibleName" xml:space="preserve">
+    <value>Rensa diagnostikhistorik för MCP</value>
+  </data>
+  <data name="AiCompactionModelLabel" xml:space="preserve">
+    <value>Komprimeringsmodell</value>
+  </data>
+  <data name="AiConnectLocalRemoteMCPText" xml:space="preserve">
+    <value>Anslut lokala eller fjärranslutna MCP-servrar och välj vilka verktyg de tillhandahåller, eller låt en annan agent på den här datorn använda Asuras verktyg.</value>
+  </data>
+  <data name="AiConnectedMCPServersAccessibleName" xml:space="preserve">
+    <value>Anslutna MCP-servrar</value>
+  </data>
+  <data name="AiConnectedServersHeading" xml:space="preserve">
+    <value>Anslutna servrar</value>
+  </data>
+  <data name="AiCredentialBindingLabel" xml:space="preserve">
+    <value>Inloggningskoppling</value>
+  </data>
+  <data name="AiDefaultAIModelAccessibleName" xml:space="preserve">
+    <value>Standard-AI-modell</value>
+  </data>
+  <data name="AiDefaultAIProviderProfileAccessibleName" xml:space="preserve">
+    <value>Standardprofil för AI-leverantör</value>
+  </data>
+  <data name="AiDefaultAgentConfigurationHeading" xml:space="preserve">
+    <value>Standardkonfiguration för agent</value>
+  </data>
+  <data name="AiDefaultAgentSystemPromptAccessibleName" xml:space="preserve">
+    <value>Standardsystemprompt för agent</value>
+  </data>
+  <data name="AiDefaultAgentToolPermissionsAccessibleName" xml:space="preserve">
+    <value>Standardbehörigheter för agentverktyg</value>
+  </data>
+  <data name="AiDefaultEveryWorkspaceAgentDescription" xml:space="preserve">
+    <value>Standard för alla arbetsytor. Agenten använder detta om inte den aktuella arbetsytan eller sparade skärmen har egna AI-inställningar.</value>
+  </data>
+  <data name="AiDefaultModelLabel" xml:space="preserve">
+    <value>Standardmodell</value>
+  </data>
+  <data name="AiDeleteProviderTooltip" xml:space="preserve">
+    <value>Ta bort leverantör…</value>
+  </data>
+  <data name="AiDeleteSelectedAIProviderAccessibleName" xml:space="preserve">
+    <value>Ta bort vald AI-leverantör</value>
+  </data>
+  <data name="AiDeleteSelectedMCPServerAccessibleName" xml:space="preserve">
+    <value>Ta bort vald MCP-server</value>
+  </data>
+  <data name="AiDeleteServerTooltip" xml:space="preserve">
+    <value>Ta bort server…</value>
+  </data>
+  <data name="AiDesktopAutomationHeading" xml:space="preserve">
+    <value>Skrivbordsautomatisering</value>
+  </data>
+  <data name="AiEditMcpServerAccessibleName" xml:space="preserve">
+    <value>Redigera MCP-servern {name}</value>
+  </data>
+  <data name="AiEditProviderAccessibleName" xml:space="preserve">
+    <value>Redigera AI-leverantören {name}</value>
+  </data>
+  <data name="AiExpandEditOffAskHelpText" xml:space="preserve">
+    <value>Expandera för att redigera behörigheterna Av, Fråga och Auto för varje funktion.</value>
+  </data>
+  <data name="AiExportAgentHistoryAccessibleName" xml:space="preserve">
+    <value>Exportera agenthistorik</value>
+  </data>
+  <data name="AiExportHistoryLabel" xml:space="preserve">
+    <value>Exportera historik</value>
+  </data>
+  <data name="AiKeepHistoryLabel" xml:space="preserve">
+    <value>Spara historik</value>
+  </data>
+  <data name="AiLongConversationsCompactAutomaticallyDescription" xml:space="preserve">
+    <value>Långa konversationer komprimeras automatiskt innan de når leverantörens kontextgräns.</value>
+  </data>
+  <data name="AiMCPCredentialBindingAccessibleName" xml:space="preserve">
+    <value>Inloggningskoppling för MCP</value>
+  </data>
+  <data name="AiMCPCredentialKindAccessibleName" xml:space="preserve">
+    <value>Typ av MCP-inloggningsuppgift</value>
+  </data>
+  <data name="AiMCPCredentialLabelAccessibleName" xml:space="preserve">
+    <value>Etikett för MCP-inloggningsuppgift</value>
+  </data>
+  <data name="AiMCPCredentialValueAccessibleName" xml:space="preserve">
+    <value>Värde för MCP-inloggningsuppgift</value>
+  </data>
+  <data name="AiMcpCredentialDescription" xml:space="preserve">
+    <value>Lagra en inloggningsuppgift för en sparad MCP-server. Värden sparas i {store}.</value>
+  </data>
+  <data name="AiMcpServerAccessibleName" xml:space="preserve">
+    <value>MCP-server {name}</value>
+  </data>
+  <data name="AiMcpServerStatusAccessibleName" xml:space="preserve">
+    <value>MCP-serverstatus · {status}</value>
+  </data>
+  <data name="AiModelProvidersSharedAllWorkspacesDescription" xml:space="preserve">
+    <value>Modell-leverantörer som delas av alla arbetsytor.</value>
+  </data>
+  <data name="AiModelUsedCompactLongAccessibleName" xml:space="preserve">
+    <value>Modell som används för att komprimera långa AI-konversationer</value>
+  </data>
+  <data name="AiModelUsedGenerateAIAccessibleName" xml:space="preserve">
+    <value>Modell som används för att generera rubriker för AI-konversationer</value>
+  </data>
+  <data name="AiNoMCPServerConfiguredHeading" xml:space="preserve">
+    <value>Ingen MCP-server konfigurerad</value>
+  </data>
+  <data name="AiNoProviderConfiguredHeading" xml:space="preserve">
+    <value>Ingen leverantör konfigurerad</value>
+  </data>
+  <data name="AiOpenSystemSettingsButton" xml:space="preserve">
+    <value>Öppna Systeminställningar…</value>
+  </data>
+  <data name="AiProviderAPIKeyHeading" xml:space="preserve">
+    <value>Leverantörens API-nyckel</value>
+  </data>
+  <data name="AiProviderApiKeyDescription" xml:space="preserve">
+    <value>Lagra en API-nyckel för en sparad leverantör. Nycklar sparas i {store}.</value>
+  </data>
+  <data name="AiProviderDefaultModel" xml:space="preserve">
+    <value>Standardmodell: {model}</value>
+  </data>
+  <data name="AiProviderLabel" xml:space="preserve">
+    <value>Leverantör</value>
+  </data>
+  <data name="AiProviderOrder" xml:space="preserve">
+    <value>Ordning {order}</value>
+  </data>
+  <data name="AiProviderProfileLabel" xml:space="preserve">
+    <value>Leverantörsprofil</value>
+  </data>
+  <data name="AiProvidersHeading" xml:space="preserve">
+    <value>Leverantörer</value>
+  </data>
+  <data name="AiRecordPastRunsOneFileDescription" xml:space="preserve">
+    <value>En logg över tidigare körningar som en enda fil.</value>
+  </data>
+  <data name="AiServerTokenWatermark" xml:space="preserve">
+    <value>Servertoken</value>
+  </data>
+  <data name="AiServersAgentCanCallDescription" xml:space="preserve">
+    <value>Servrar som agenten kan anropa. Varje server listar vilka verktyg den erbjuder; aktivera bara de du vill använda.</value>
+  </data>
+  <data name="AiStoreAIProviderCredentialAccessibleName" xml:space="preserve">
+    <value>Lagra inloggningsuppgift för AI-leverantör</value>
+  </data>
+  <data name="AiStoreMCPCredentialHeading" xml:space="preserve">
+    <value>Lagra MCP-inloggningsuppgift</value>
+  </data>
+  <data name="AiSystemPromptHeading" xml:space="preserve">
+    <value>Systemprompt</value>
+  </data>
+  <data name="AiTestMcpServerAccessibleName" xml:space="preserve">
+    <value>Testa MCP-servern {name}</value>
+  </data>
+  <data name="AiTheseKeepAISettingsDescription" xml:space="preserve">
+    <value>Dessa har egna AI-inställningar, så ändringar här påverkar dem inte.</value>
+  </data>
+  <data name="AiTitleModelLabel" xml:space="preserve">
+    <value>Rubrikmodell</value>
+  </data>
+  <data name="AiToolPermissionsMenuItem" xml:space="preserve">
+    <value>Verktygsbehörigheter</value>
+  </data>
+  <data name="AiWhenConfiguredTitleGenerationDescription" xml:space="preserve">
+    <value>När detta är konfigurerat körs rubrikgenerering en gång efter det första slutförda svaret.</value>
+  </data>
+  <data name="AiWorkspacesTheirOwnSettingsLabel" xml:space="preserve">
+    <value>Arbetsytor med egna inställningar</value>
+  </data>
+  <data name="AppearanceAccentFollowSystem" xml:space="preserve">
+    <value>Följ systemets accentfärg</value>
+  </data>
+  <data name="AppearanceAccentHeading" xml:space="preserve">
+    <value>Accentfärg</value>
+  </data>
+  <data name="AppearanceAccentModeAccessibleName" xml:space="preserve">
+    <value>Accentläge</value>
+  </data>
+  <data name="AppearanceAccentSourceBrand" xml:space="preserve">
+    <value>Asuras varumärkesaccent</value>
+  </data>
+  <data name="AppearanceAccentSourceCustom" xml:space="preserve">
+    <value>anpassad accentfärg</value>
+  </data>
+  <data name="AppearanceAccentSourceHost" xml:space="preserve">
+    <value>värdsystemets accentfärg</value>
+  </data>
+  <data name="AppearanceAccentStatus" xml:space="preserve">
+    <value>Accentfärg: {source}</value>
+  </data>
+  <data name="AppearanceAccentStatusAdjusted" xml:space="preserve">
+    <value>Accentfärg: {source} · kontrastjusterad</value>
+  </data>
+  <data name="AppearanceAppearanceValidationStatusAccessibleName" xml:space="preserve">
+    <value>Valideringsstatus för utseende</value>
+  </data>
+  <data name="AppearanceApplicationSavesAutomatically" xml:space="preserve">
+    <value>Appens utseende sparas automatiskt.</value>
+  </data>
+  <data name="AppearanceApplicationTextSizeLabel" xml:space="preserve">
+    <value>Appens textstorlek</value>
+  </data>
+  <data name="AppearanceAppliesOnlyWhenSourceCustomDescription" xml:space="preserve">
+    <value>Gäller endast när källan är Anpassad.</value>
+  </data>
+  <data name="AppearanceAsuraFollowsSystemsAppearanceDescription" xml:space="preserve">
+    <value>Asura följer systemets utseende. Åsidosätt det bara om du vill att Asura ska se annorlunda ut.</value>
+  </data>
+  <data name="AppearanceAsuraOrangeButton" xml:space="preserve">
+    <value>Asura Orange</value>
+  </data>
+  <data name="AppearanceBackgroundLabel" xml:space="preserve">
+    <value>Bakgrund</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityLabel" xml:space="preserve">
+    <value>Bakgrundsopacitet</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityRange" xml:space="preserve">
+    <value>Bakgrundsopaciteten måste vara mellan {minimum} % och {maximum} %.</value>
+  </data>
+  <data name="AppearanceBottomText" xml:space="preserve">
+    <value>Nederkant</value>
+  </data>
+  <data name="AppearanceColorFormatInvalid" xml:space="preserve">
+    <value>Ange varje färg med sex hexadecimala siffror, till exempel #FF8800.</value>
+  </data>
+  <data name="AppearanceColorModeDarkAccessibleName" xml:space="preserve">
+    <value>Färgläge Mörkt</value>
+  </data>
+  <data name="AppearanceColorModeLightAccessibleName" xml:space="preserve">
+    <value>Färgläge Ljust</value>
+  </data>
+  <data name="AppearanceColorModeSystemAccessibleName" xml:space="preserve">
+    <value>Färgläge System</value>
+  </data>
+  <data name="AppearanceColorsHeading" xml:space="preserve">
+    <value>Färger</value>
+  </data>
+  <data name="AppearanceCompactButton" xml:space="preserve">
+    <value>Kompakt</value>
+  </data>
+  <data name="AppearanceCompactDensityAccessibleName" xml:space="preserve">
+    <value>Kompakt täthet</value>
+  </data>
+  <data name="AppearanceContentGlass" xml:space="preserve">
+    <value>glasinnehåll</value>
+  </data>
+  <data name="AppearanceContentOpaque" xml:space="preserve">
+    <value>ogenomskinligt innehåll</value>
+  </data>
+  <data name="AppearanceContrastAccentWarning" xml:space="preserve">
+    <value>anpassad accentfärg kan vara svår att urskilja i ett färgläge</value>
+  </data>
+  <data name="AppearanceContrastAnsiWarning" xml:space="preserve">
+    <value>{count, plural, one {# ANSI-färg ligger under 4,5:1 mot terminalbakgrunden} other {# ANSI-färger ligger under 4,5:1 mot terminalbakgrunden}}</value>
+  </data>
+  <data name="AppearanceContrastCursorWarning" xml:space="preserve">
+    <value>terminalmarkörens kontrast är {ratio}:1 (3:1 rekommenderas)</value>
+  </data>
+  <data name="AppearanceContrastSelectedTextWarning" xml:space="preserve">
+    <value>kontrasten för markerad terminaltext är {ratio}:1 (4,5:1 rekommenderas)</value>
+  </data>
+  <data name="AppearanceContrastSelectionEdgeWarning" xml:space="preserve">
+    <value>kontrasten för terminalmarkeringens kant är {ratio}:1 (3:1 rekommenderas)</value>
+  </data>
+  <data name="AppearanceContrastTextWarning" xml:space="preserve">
+    <value>terminaltextens kontrast är {ratio}:1 (4,5:1 rekommenderas)</value>
+  </data>
+  <data name="AppearanceContrastWarning" xml:space="preserve">
+    <value>Kontrastvarning: {warnings}.</value>
+  </data>
+  <data name="AppearanceCornersUIHeading" xml:space="preserve">
+    <value>Hörn och gränssnitt</value>
+  </data>
+  <data name="AppearanceCursorLabel" xml:space="preserve">
+    <value>Markör</value>
+  </data>
+  <data name="AppearanceCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>Anpassad accentfärg</value>
+  </data>
+  <data name="AppearanceCustomColorLabel" xml:space="preserve">
+    <value>Anpassad färg</value>
+  </data>
+  <data name="AppearanceCustomizeHowAppLooksDescription" xml:space="preserve">
+    <value>Anpassa hur appen ser ut — färgschema, accentfärg och fönsterstil.</value>
+  </data>
+  <data name="AppearanceDarkText" xml:space="preserve">
+    <value>Mörkt</value>
+  </data>
+  <data name="AppearanceDensityLabel" xml:space="preserve">
+    <value>Täthet</value>
+  </data>
+  <data name="AppearanceDensityTranslucencyHasBeenTooltip" xml:space="preserve">
+    <value>Täthet eller genomskinlighet skiljer sig från den här profilens standardvärden.</value>
+  </data>
+  <data name="AppearanceDiscardChangesButton" xml:space="preserve">
+    <value>Kassera ändringar</value>
+  </data>
+  <data name="AppearanceDiscardChangesDetail" xml:space="preserve">
+    <value>Vissa ändringar av utseendet kunde inte sparas. Om du kasserar dem återställs det senast sparade utseendet.</value>
+  </data>
+  <data name="AppearanceDiscardChangesHeading" xml:space="preserve">
+    <value>Kassera ändringar av utseendet?</value>
+  </data>
+  <data name="AppearanceDiscardUnsavedAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>Kassera osparade ändringar av utseendet</value>
+  </data>
+  <data name="AppearanceEffectiveAccentStatusAccessibleName" xml:space="preserve">
+    <value>Aktiv accentstatus</value>
+  </data>
+  <data name="AppearanceEffectiveAppearanceStatusAccessibleName" xml:space="preserve">
+    <value>Aktiv utseendestatus</value>
+  </data>
+  <data name="AppearanceEffectiveMaterialStatusAccessibleName" xml:space="preserve">
+    <value>Aktiv materialstatus</value>
+  </data>
+  <data name="AppearanceEffectiveStatus" xml:space="preserve">
+    <value>Aktivt: {profile} · {mode}</value>
+  </data>
+  <data name="AppearanceEffectiveStatusHighContrast" xml:space="preserve">
+    <value>Aktivt: {profile} · {mode} · Hög kontrast</value>
+  </data>
+  <data name="AppearanceExportDialogTitle" xml:space="preserve">
+    <value>Exportera utseende</value>
+  </data>
+  <data name="AppearanceExportFailed" xml:space="preserve">
+    <value>Det gick inte att exportera utseendetemat.</value>
+  </data>
+  <data name="AppearanceExportWaitForSave" xml:space="preserve">
+    <value>Vänta tills utseendet har sparats klart och exportera det sedan.</value>
+  </data>
+  <data name="AppearanceExported" xml:space="preserve">
+    <value>Portabelt utseendetema exporterat.</value>
+  </data>
+  <data name="AppearanceFamilyLabel" xml:space="preserve">
+    <value>Typsnittsfamilj</value>
+  </data>
+  <data name="AppearanceFileInvalid" xml:space="preserve">
+    <value>Den här filen är inte ett utseendetema för Asura, eller så är den skadad.</value>
+  </data>
+  <data name="AppearanceFileNoPermission" xml:space="preserve">
+    <value>Asura har inte behörighet att öppna den filen.</value>
+  </data>
+  <data name="AppearanceFileUnreadable" xml:space="preserve">
+    <value>Det gick inte att läsa utseendetemat. Kontrollera att filen fortfarande finns kvar och försök igen.</value>
+  </data>
+  <data name="AppearanceFineTuneTerminalPaletteDescription" xml:space="preserve">
+    <value>Finjustera terminalpaletten och granska dess ANSI-färger.</value>
+  </data>
+  <data name="AppearanceFollowSystemButton" xml:space="preserve">
+    <value>Följ systemet</value>
+  </data>
+  <data name="AppearanceFollowSystemUsesSystemsDescription" xml:space="preserve">
+    <value>Följ systemet använder systemets textstorlek. Ändringar tillämpas omedelbart.</value>
+  </data>
+  <data name="AppearanceFontFamilyInvalid" xml:space="preserve">
+    <value>Ange ett namn på en typsnittsfamilj på en rad.</value>
+  </data>
+  <data name="AppearanceFontHeading" xml:space="preserve">
+    <value>Typsnitt</value>
+  </data>
+  <data name="AppearanceFontSizeRange" xml:space="preserve">
+    <value>Teckenstorleken måste vara mellan 6 och 96 punkter.</value>
+  </data>
+  <data name="AppearanceForegroundLabel" xml:space="preserve">
+    <value>Förgrund</value>
+  </data>
+  <data name="AppearanceGlassPanelsLabel" xml:space="preserve">
+    <value>Glaspaneler</value>
+  </data>
+  <data name="AppearanceImportDialogTitle" xml:space="preserve">
+    <value>Importera utseende</value>
+  </data>
+  <data name="AppearanceLeftText" xml:space="preserve">
+    <value>Vänster</value>
+  </data>
+  <data name="AppearanceLetDesktopShowThroughDescription" xml:space="preserve">
+    <value>Låt skrivbordet synas genom panelerna också, inte bara sidofälten och namnlisten.</value>
+  </data>
+  <data name="AppearanceLightText" xml:space="preserve">
+    <value>Ljust</value>
+  </data>
+  <data name="AppearanceLineHeightLabel" xml:space="preserve">
+    <value>Radhöjd</value>
+  </data>
+  <data name="AppearanceLineHeightLoose" xml:space="preserve">
+    <value>Gles</value>
+  </data>
+  <data name="AppearanceLineHeightRange" xml:space="preserve">
+    <value>Radhöjden måste vara mellan 0,8 och 3.</value>
+  </data>
+  <data name="AppearanceLineHeightTight" xml:space="preserve">
+    <value>Tät</value>
+  </data>
+  <data name="AppearanceLiquidGlassUnavailable" xml:space="preserve">
+    <value>Liquid Glass är inte tillgängligt; använder macOS Classic</value>
+  </data>
+  <data name="AppearanceMaterialActive" xml:space="preserve">
+    <value>Fönstermaterial: aktivt · {content}</value>
+  </data>
+  <data name="AppearanceMaterialGlassSidebar" xml:space="preserve">
+    <value>Fönstermaterial: sidofält och list i glas · {content}</value>
+  </data>
+  <data name="AppearanceMaterialHighContrast" xml:space="preserve">
+    <value>Fönstermaterial: ogenomskinlig reserv (hög kontrast)</value>
+  </data>
+  <data name="AppearanceMaterialOff" xml:space="preserve">
+    <value>Fönstermaterial: av</value>
+  </data>
+  <data name="AppearanceMaterialReducedTransparency" xml:space="preserve">
+    <value>Fönstermaterial: ogenomskinlig reserv (minskad genomskinlighet)</value>
+  </data>
+  <data name="AppearanceMaterialUnsupported" xml:space="preserve">
+    <value>Fönstermaterial: ogenomskinlig reserv (stöds inte av värdsystemet)</value>
+  </data>
+  <data name="AppearanceModeMatchSystem" xml:space="preserve">
+    <value>Matcha systemet</value>
+  </data>
+  <data name="AppearanceModeSummary" xml:space="preserve">
+    <value>Läge: {mode}</value>
+  </data>
+  <data name="AppearanceNoTerminalProfile" xml:space="preserve">
+    <value>Det finns ingen terminalprofil att förhandsvisa.</value>
+  </data>
+  <data name="AppearanceNormalButton" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="AppearanceNormalDensityAccessibleName" xml:space="preserve">
+    <value>Normal täthet</value>
+  </data>
+  <data name="AppearanceOffLeavesMaterialsOwnDescription" xml:space="preserve">
+    <value>Av lämnar materialets egen genomskinlighet orörd. På målar fönstrets färg över det: lägre värden släpper igenom mer av skrivbordet; vid fullt värde upplevs det som en ram runt panelerna snarare än som glas.</value>
+  </data>
+  <data name="AppearanceOpacityClear" xml:space="preserve">
+    <value>Klar</value>
+  </data>
+  <data name="AppearanceOpacityOpaque" xml:space="preserve">
+    <value>Ogenomskinlig</value>
+  </data>
+  <data name="AppearanceOverrideBackgroundOpacityAccessibleName" xml:space="preserve">
+    <value>Åsidosätt bakgrundsopacitet</value>
+  </data>
+  <data name="AppearanceOverrideSystemAppearanceAccessibleName" xml:space="preserve">
+    <value>Åsidosätt systemets utseende</value>
+  </data>
+  <data name="AppearancePaddingSpacingCornerRoundingDescription" xml:space="preserve">
+    <value>Utfyllnad, mellanrum och hörnrundning i gränssnittet.</value>
+  </data>
+  <data name="AppearancePaletteLabel" xml:space="preserve">
+    <value>Palett</value>
+  </data>
+  <data name="AppearancePickCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>Välj en anpassad accentfärg</value>
+  </data>
+  <data name="AppearancePickPresetStartCustomDescription" xml:space="preserve">
+    <value>Välj en förinställning eller utgå från en anpassad palett. Ändringar tillämpas omedelbart i alla terminaler.</value>
+  </data>
+  <data name="AppearancePickTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>Välj terminalens bakgrundsfärg</value>
+  </data>
+  <data name="AppearancePickTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>Välj terminalens markörfärg</value>
+  </data>
+  <data name="AppearancePickTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>Välj terminalens förgrundsfärg</value>
+  </data>
+  <data name="AppearancePickTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>Välj terminalens markeringsfärg</value>
+  </data>
+  <data name="AppearancePlatformProfileLabel" xml:space="preserve">
+    <value>Plattformsprofil</value>
+  </data>
+  <data name="AppearancePlatformSummary" xml:space="preserve">
+    <value>Plattform: {platform}</value>
+  </data>
+  <data name="AppearancePreviewFailed" xml:space="preserve">
+    <value>Det går inte att förhandsvisa de här inställningarna. Kontrollera värdena och försök igen.</value>
+  </data>
+  <data name="AppearancePreviewHeading" xml:space="preserve">
+    <value>Förhandsvisning</value>
+  </data>
+  <data name="AppearancePreviewInUse" xml:space="preserve">
+    <value>Utseendet redigeras redan i ett annat fönster. Tillämpa eller avbryt den förhandsvisningen innan du redigerar här.</value>
+  </data>
+  <data name="AppearanceProfileMacOsClassic" xml:space="preserve">
+    <value>macOS Classic</value>
+  </data>
+  <data name="AppearanceProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS Liquid Glass</value>
+  </data>
+  <data name="AppearanceProfileSettingsChangedAccessibleName" xml:space="preserve">
+    <value>Profilinställningar ändrade</value>
+  </data>
+  <data name="AppearancePutsBackTerminalPaletteHelpText" xml:space="preserve">
+    <value>Återställer terminalpaletten och typsnittet från när den här sidan öppnades.</value>
+  </data>
+  <data name="AppearanceResetAppDefaultsButton" xml:space="preserve">
+    <value>Återställ appens standardvärden</value>
+  </data>
+  <data name="AppearanceResetApplicationAppearanceDefaultsAccessibleName" xml:space="preserve">
+    <value>Återställ appens utseende till standardvärden</value>
+  </data>
+  <data name="AppearanceRetrySavingAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>Försök spara ändringarna av utseendet igen</value>
+  </data>
+  <data name="AppearanceRevertButton" xml:space="preserve">
+    <value>Återställ</value>
+  </data>
+  <data name="AppearanceRevertTerminalPaletteFontAccessibleName" xml:space="preserve">
+    <value>Återställ terminalpaletten och typsnittet</value>
+  </data>
+  <data name="AppearanceRightText" xml:space="preserve">
+    <value>Höger</value>
+  </data>
+  <data name="AppearanceSampleAccentColorScreenAccessibleName" xml:space="preserve">
+    <value>Hämta accentfärg från skärmen</value>
+  </data>
+  <data name="AppearanceSampleColorHint" xml:space="preserve">
+    <value>Klicka var som helst för att ta färgprov för {field} · Esc för att avbryta</value>
+  </data>
+  <data name="AppearanceSampleColorScreenTooltip" xml:space="preserve">
+    <value>Ta färgprov från skärmen</value>
+  </data>
+  <data name="AppearanceSampleColorWindowTooltip" xml:space="preserve">
+    <value>Ta färgprov från fönstret</value>
+  </data>
+  <data name="AppearanceSampleTerminalBackgroundColorWindowAccessibleName" xml:space="preserve">
+    <value>Ta färgprov för terminalens bakgrundsfärg från fönstret</value>
+  </data>
+  <data name="AppearanceSampleTerminalCursorColorWindowAccessibleName" xml:space="preserve">
+    <value>Ta färgprov för terminalens markörfärg från fönstret</value>
+  </data>
+  <data name="AppearanceSampleTerminalForegroundColorWindowAccessibleName" xml:space="preserve">
+    <value>Ta färgprov för terminalens förgrundsfärg från fönstret</value>
+  </data>
+  <data name="AppearanceSampleTerminalSelectionColorWindowAccessibleName" xml:space="preserve">
+    <value>Ta färgprov för terminalens markeringsfärg från fönstret</value>
+  </data>
+  <data name="AppearanceSaveCanceled" xml:space="preserve">
+    <value>Sparandet av utseendeändringarna avbröts.</value>
+  </data>
+  <data name="AppearanceSaveChangesFailed" xml:space="preserve">
+    <value>Asura kunde inte spara ändringarna av utseendet. Försök igen.</value>
+  </data>
+  <data name="AppearanceSaveFailed" xml:space="preserve">
+    <value>Det går inte att spara utseendet. Kontrollera värdena och försök igen.</value>
+  </data>
+  <data name="AppearanceSaved" xml:space="preserve">
+    <value>Utseendet sparades.</value>
+  </data>
+  <data name="AppearanceSavedAppearanceHeading" xml:space="preserve">
+    <value>Sparat utseende</value>
+  </data>
+  <data name="AppearanceSavedConnectionsText" xml:space="preserve">
+    <value>Sparade anslutningar</value>
+  </data>
+  <data name="AppearanceSavedProfileShellRendersDescription" xml:space="preserve">
+    <value>Den sparade profilen så som skalet renderar den just nu.</value>
+  </data>
+  <data name="AppearanceSavedRestored" xml:space="preserve">
+    <value>Sparat utseende återställt.</value>
+  </data>
+  <data name="AppearanceScaleApplicationTextAcrossDescription" xml:space="preserve">
+    <value>Skala apptext i alla Asura-fönster.</value>
+  </data>
+  <data name="AppearanceScreensText" xml:space="preserve">
+    <value>Skärmar</value>
+  </data>
+  <data name="AppearanceScrollbackRange" xml:space="preserve">
+    <value>Rullningshistoriken måste vara mellan 0 och 10 000 000 rader.</value>
+  </data>
+  <data name="AppearanceSelectionLabel" xml:space="preserve">
+    <value>Markering</value>
+  </data>
+  <data name="AppearanceSetBackgroundOpacityLabel" xml:space="preserve">
+    <value>Ange bakgrundsopacitet</value>
+  </data>
+  <data name="AppearanceSettingsText" xml:space="preserve">
+    <value>Inställningar</value>
+  </data>
+  <data name="AppearanceShowDesktopThroughWindowsDescription" xml:space="preserve">
+    <value>Visa skrivbordet genom fönstrets sidofält och namnlist.</value>
+  </data>
+  <data name="AppearanceShowTabBarLabel" xml:space="preserve">
+    <value>Visa flikfält</value>
+  </data>
+  <data name="AppearanceShowWorkspacesPanelLabel" xml:space="preserve">
+    <value>Visa panel för arbetsytor</value>
+  </data>
+  <data name="AppearanceSizeLabel" xml:space="preserve">
+    <value>Storlek</value>
+  </data>
+  <data name="AppearanceSourceLabel" xml:space="preserve">
+    <value>Källa</value>
+  </data>
+  <data name="AppearanceSpaciousButton" xml:space="preserve">
+    <value>Rymlig</value>
+  </data>
+  <data name="AppearanceSpaciousDensityAccessibleName" xml:space="preserve">
+    <value>Rymlig täthet</value>
+  </data>
+  <data name="AppearanceSystemText" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="AppearanceTabPlacementLabel" xml:space="preserve">
+    <value>Flikplacering</value>
+  </data>
+  <data name="AppearanceTabStripBottomAccessibleName" xml:space="preserve">
+    <value>Flikrad längst ned</value>
+  </data>
+  <data name="AppearanceTabStripOnLeftAccessibleName" xml:space="preserve">
+    <value>Flikrad till vänster</value>
+  </data>
+  <data name="AppearanceTabStripOnRightAccessibleName" xml:space="preserve">
+    <value>Flikrad till höger</value>
+  </data>
+  <data name="AppearanceTabStripTopAccessibleName" xml:space="preserve">
+    <value>Flikrad längst upp</value>
+  </data>
+  <data name="AppearanceTabsWorkspacesHeading" xml:space="preserve">
+    <value>Flikar och arbetsytor</value>
+  </data>
+  <data name="AppearanceTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>Terminalens bakgrundsfärg</value>
+  </data>
+  <data name="AppearanceTerminalContrastStatusAccessibleName" xml:space="preserve">
+    <value>Terminalens kontraststatus</value>
+  </data>
+  <data name="AppearanceTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>Terminalens markörfärg</value>
+  </data>
+  <data name="AppearanceTerminalFontFamilyAccessibleName" xml:space="preserve">
+    <value>Terminalens typsnittsfamilj</value>
+  </data>
+  <data name="AppearanceTerminalFontSizeAccessibleName" xml:space="preserve">
+    <value>Terminalens teckenstorlek</value>
+  </data>
+  <data name="AppearanceTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>Terminalens förgrundsfärg</value>
+  </data>
+  <data name="AppearanceTerminalLineHeightAccessibleName" xml:space="preserve">
+    <value>Terminalens radhöjd</value>
+  </data>
+  <data name="AppearanceTerminalPaletteHeading" xml:space="preserve">
+    <value>Terminalpalett</value>
+  </data>
+  <data name="AppearanceTerminalProfilesTypefaceSizeDescription" xml:space="preserve">
+    <value>Terminalprofilens typsnitt, storlek och radhöjd.</value>
+  </data>
+  <data name="AppearanceTerminalSaveFailed" xml:space="preserve">
+    <value>Det gick inte att spara terminalens utseende.</value>
+  </data>
+  <data name="AppearanceTerminalSaveRefused" xml:space="preserve">
+    <value>Asura kunde inte spara terminalens utseende. Kontrollera typsnitt, storlekar och färger och försök igen.</value>
+  </data>
+  <data name="AppearanceTerminalSavesAutomatically" xml:space="preserve">
+    <value>Terminalens utseende sparas automatiskt. Återställ återger paletten och typsnittet från när den här sidan öppnades.</value>
+  </data>
+  <data name="AppearanceTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>Terminalens markeringsfärg</value>
+  </data>
+  <data name="AppearanceTextScaleFollowHost" xml:space="preserve">
+    <value>Följ värdsystemet</value>
+  </data>
+  <data name="AppearanceTextSizeRange" xml:space="preserve">
+    <value>Textstorleken måste vara mellan 50 % och 400 %.</value>
+  </data>
+  <data name="AppearanceTextSizeSummary" xml:space="preserve">
+    <value>Textstorlek: {size}</value>
+  </data>
+  <data name="AppearanceThemeFileType" xml:space="preserve">
+    <value>Utseendetema för Asura</value>
+  </data>
+  <data name="AppearanceThemeHeading" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="AppearanceTopText" xml:space="preserve">
+    <value>Överkant</value>
+  </data>
+  <data name="AppearanceTranslucencyLabel" xml:space="preserve">
+    <value>Genomskinlighet</value>
+  </data>
+  <data name="AppearanceTranslucentTerminalBackgroundLabel" xml:space="preserve">
+    <value>Genomskinlig terminalbakgrund</value>
+  </data>
+  <data name="AppearanceTryAgainButton" xml:space="preserve">
+    <value>Försök igen</value>
+  </data>
+  <data name="AppearanceTypographyHeading" xml:space="preserve">
+    <value>Typografi</value>
+  </data>
+  <data name="AppearanceUsePaletteAccessibleName" xml:space="preserve">
+    <value>Använd paletten {name}</value>
+  </data>
+  <data name="AppearanceWhereInterfaceAccentComesDescription" xml:space="preserve">
+    <value>Var gränssnittets accentfärg kommer ifrån.</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription" xml:space="preserve">
+    <value>Var flikraden placeras samt hur panelen för arbetsytor är ordnad.</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription2" xml:space="preserve">
+    <value>Var flikraden placeras</value>
+  </data>
+  <data name="AppearanceWhichEdgeWorkspacesPanelDescription" xml:space="preserve">
+    <value>Vilken kant panelen för arbetsytor sitter vid</value>
+  </data>
+  <data name="AppearanceWhichSystemsLookMatchDescription" xml:space="preserve">
+    <value>Vilket systems utseende som ska efterliknas: fönsterkontroller, hörnradie och täthet.</value>
+  </data>
+  <data name="AppearanceWindowCornersDensityInterfaceBehaviorDescription" xml:space="preserve">
+    <value>Fönsterhörn, täthet och gränssnittets beteende.</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnLeftAccessibleName" xml:space="preserve">
+    <value>Panel för arbetsytor till vänster</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnRightAccessibleName" xml:space="preserve">
+    <value>Panel för arbetsytor till höger</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelPlacementLabel" xml:space="preserve">
+    <value>Placering av panel för arbetsytor</value>
+  </data>
+  <data name="ArtifactCount" xml:space="preserve">
+    <value>{count, plural, one {# artefakt} other {# artefakter}}</value>
+  </data>
+  <data name="BrowserAddBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Lägg till webbläsarprofil</value>
+  </data>
+  <data name="BrowserAddPersistentBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Lägg till beständig webbläsarprofil</value>
+  </data>
+  <data name="BrowserAddPersistentButton" xml:space="preserve">
+    <value>Lägg till beständig</value>
+  </data>
+  <data name="BrowserAddPrivateButton" xml:space="preserve">
+    <value>Lägg till privat</value>
+  </data>
+  <data name="BrowserAddPrivateSessionBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Lägg till webbläsarprofil för privat session</value>
+  </data>
+  <data name="BrowserAddProfileTooltip" xml:space="preserve">
+    <value>Lägg till profil…</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationHostAccessibleName" xml:space="preserve">
+    <value>Värd för webbläsarens HTTP-autentisering</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationNetworkRouteAccessibleName" xml:space="preserve">
+    <value>Nätverksväg för webbläsarens HTTP-autentisering</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPasswordAccessibleName" xml:space="preserve">
+    <value>Lösenord för webbläsarens HTTP-autentisering</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPortAccessibleName" xml:space="preserve">
+    <value>Port för webbläsarens HTTP-autentisering</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationProtocolAccessibleName" xml:space="preserve">
+    <value>Protokoll för webbläsarens HTTP-autentisering</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationRealmAccessibleName" xml:space="preserve">
+    <value>Domänområde (realm) för webbläsarens HTTP-autentisering</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationSchemeAccessibleName" xml:space="preserve">
+    <value>Schema för webbläsarens HTTP-autentisering</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationUsernameAccessibleName" xml:space="preserve">
+    <value>Användarnamn för webbläsarens HTTP-autentisering</value>
+  </data>
+  <data name="BrowserBrowsingDataHeading" xml:space="preserve">
+    <value>Webbdata</value>
+  </data>
+  <data name="BrowserCancelBrowserProfileClearingAccessibleName" xml:space="preserve">
+    <value>Avbryt rensning av webbläsarprofil</value>
+  </data>
+  <data name="BrowserClearCookiesButton" xml:space="preserve">
+    <value>Rensa cookies</value>
+  </data>
+  <data name="BrowserClearCookiesHTTPAuthenticationDescription" xml:space="preserve">
+    <value>Rensa cookies eller HTTP-autentisering för den valda profilen var för sig. För att återställa all dess data stänger du först alla webbläsarpaneler som använder den. Hämtningar blockeras och rensning rör aldrig dina egna filer.</value>
+  </data>
+  <data name="BrowserClearCookiesSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Rensa cookies för den valda webbläsarprofilen</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationButton" xml:space="preserve">
+    <value>Rensa HTTP-autentisering</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationSelectedAccessibleName" xml:space="preserve">
+    <value>Rensa HTTP-autentisering för den valda webbläsarprofilen</value>
+  </data>
+  <data name="BrowserConnectThroughLabel" xml:space="preserve">
+    <value>Anslut via</value>
+  </data>
+  <data name="BrowserDefaultBrowserProfileSharingAccessibleName" xml:space="preserve">
+    <value>Delning av standardwebbläsarprofil</value>
+  </data>
+  <data name="BrowserDefaultNamedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Namngiven standardwebbläsarprofil</value>
+  </data>
+  <data name="BrowserDefaultNamedProfileLabel" xml:space="preserve">
+    <value>Namngiven standardprofil</value>
+  </data>
+  <data name="BrowserDefaultProfileSharingLabel" xml:space="preserve">
+    <value>Delning av standardprofil</value>
+  </data>
+  <data name="BrowserDefaultsHeading" xml:space="preserve">
+    <value>Standardvärden</value>
+  </data>
+  <data name="BrowserDeleteMenuItem" xml:space="preserve">
+    <value>Ta bort…</value>
+  </data>
+  <data name="BrowserDeleteProfileTooltip" xml:space="preserve">
+    <value>Ta bort profil…</value>
+  </data>
+  <data name="BrowserDeleteSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Ta bort vald webbläsarprofil</value>
+  </data>
+  <data name="BrowserDetachButton" xml:space="preserve">
+    <value>Koppla bort</value>
+  </data>
+  <data name="BrowserDetachSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Koppla bort HTTP-autentisering från vald webbläsarprofil</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationDetail" xml:space="preserve">
+    <value>HTTP-autentiseringen du angav för den här webbläsarprofilen har inte sparats. Om du kasserar den behåller profilen den autentisering den hade tidigare.</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationHeading" xml:space="preserve">
+    <value>Kassera ändringar av HTTP-autentisering?</value>
+  </data>
+  <data name="BrowserDiscardedWhenPanelClosesTooltip" xml:space="preserve">
+    <value>Kasseras när panelen stängs</value>
+  </data>
+  <data name="BrowserEnableProfileAccessibleName" xml:space="preserve">
+    <value>Aktivera webbläsarprofilen {name}</value>
+  </data>
+  <data name="BrowserHTTPAuthenticationHeading" xml:space="preserve">
+    <value>HTTP-autentisering</value>
+  </data>
+  <data name="BrowserHttpAuthenticationDescription" xml:space="preserve">
+    <value>Besvarar inloggningsbegäranden med Basic eller Digest från en webbplats, nådd på ett sätt, för den valda profilen. Lösenordet sparas i {store}.</value>
+  </data>
+  <data name="BrowserKeptBetweenRunsEncryptedTooltip" xml:space="preserve">
+    <value>Behålls mellan körningar, krypteras när Asura avslutas</value>
+  </data>
+  <data name="BrowserLeavePasswordEmptyKeepText" xml:space="preserve">
+    <value>Lämna lösenordet tomt för att behålla det lagrade lösenordet. Den inbyggda profilen kan inte lagra autentisering. Öppna webbläsarpaneler behåller de profilinställningar de startades med tills de stängs.</value>
+  </data>
+  <data name="BrowserManageBrowserProfilesPersistentDescription" xml:space="preserve">
+    <value>Hantera webbläsarprofiler. Beständiga profiler behåller cookies, webbplatslagring, cache och historik i krypterad lagring mellan körningar. Behörighetsbegäranden och hämtningar blockeras.</value>
+  </data>
+  <data name="BrowserNamedBrowserProfilesAccessibleName" xml:space="preserve">
+    <value>Namngivna webbläsarprofiler</value>
+  </data>
+  <data name="BrowserNamedProfilesHeading" xml:space="preserve">
+    <value>Namngivna profiler</value>
+  </data>
+  <data name="BrowserNewBrowserProfileNameAccessibleName" xml:space="preserve">
+    <value>Nytt namn på webbläsarprofil</value>
+  </data>
+  <data name="BrowserNewProfileNameWatermark" xml:space="preserve">
+    <value>Nytt profilnamn</value>
+  </data>
+  <data name="BrowserOperationsWatermark" xml:space="preserve">
+    <value>Drift</value>
+  </data>
+  <data name="BrowserPersistentProfilesEncryptedWhenDescription" xml:space="preserve">
+    <value>Beständiga profiler krypteras när Asura avslutas och återställs nästa gång appen öppnas. Privata profiler kasseras när deras panel stängs. Välj en profil för att hantera dess autentisering och sparade data nedan.</value>
+  </data>
+  <data name="BrowserPersistentProfilesKeepCookiesDescription" xml:space="preserve">
+    <value>Beständiga profiler behåller cookies, webbplatslagring, cache och historik i krypterad lagring mellan körningar. Behörighetsbegäranden och hämtningar blockeras.</value>
+  </data>
+  <data name="BrowserProfileNameLabel" xml:space="preserve">
+    <value>Profilnamn</value>
+  </data>
+  <data name="BrowserProtocolLabel" xml:space="preserve">
+    <value>Protokoll</value>
+  </data>
+  <data name="BrowserRealmOptionalLabel" xml:space="preserve">
+    <value>Realm (valfritt)</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingLeaveHelpText" xml:space="preserve">
+    <value>Krävs vid koppling; lämna tomt för att behålla det lagrade lösenordet.</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingWatermark" xml:space="preserve">
+    <value>Krävs vid koppling</value>
+  </data>
+  <data name="BrowserResetAllDataButton" xml:space="preserve">
+    <value>Återställ all data</value>
+  </data>
+  <data name="BrowserResetAllDataSelectedAccessibleName" xml:space="preserve">
+    <value>Återställ all data för den valda webbläsarprofilen</value>
+  </data>
+  <data name="BrowserSaveAuthenticationButton" xml:space="preserve">
+    <value>Spara autentisering</value>
+  </data>
+  <data name="BrowserSaveSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Spara HTTP-autentisering för vald webbläsarprofil</value>
+  </data>
+  <data name="BrowserSavedDataLabel" xml:space="preserve">
+    <value>Sparad data</value>
+  </data>
+  <data name="BrowserSchemeLabel" xml:space="preserve">
+    <value>Schema</value>
+  </data>
+  <data name="BrowserUsedNewBrowserPanelsDescription" xml:space="preserve">
+    <value>Används av nya webbläsarpaneler. Om den är avstängd eller saknas meddelar panelen det i stället för att använda en annan profil.</value>
+  </data>
+  <data name="BrowserWhetherBrowserPanelsUseDescription" xml:space="preserve">
+    <value>Om webbläsarpaneler som använder den inbyggda standardprofilen delar en session mellan arbetsytor eller behåller en för varje arbetsyta.</value>
+  </data>
+  <data name="ClearedSnapshots" xml:space="preserve">
+    <value>{count, plural, one {Rensade # ögonblicksbild.} other {Rensade # ögonblicksbilder.}}</value>
+  </data>
+  <data name="ConflictCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Inga konflikter} one {# konflikt} other {# konflikter}}</value>
+  </data>
+  <data name="ConnectionsAddConnectionAccessibleName" xml:space="preserve">
+    <value>Lägg till anslutning</value>
+  </data>
+  <data name="ConnectionsAddConnectionReachServerDescription" xml:space="preserve">
+    <value>Lägg till en anslutning för att nå en server, ett kluster, en databas eller fjärrfiler.</value>
+  </data>
+  <data name="ConnectionsAddConnectionTooltip" xml:space="preserve">
+    <value>Lägg till anslutning…</value>
+  </data>
+  <data name="ConnectionsCredentialsStayIn" xml:space="preserve">
+    <value>Inloggningsuppgifter för sparade anslutningar sparas i {store}.</value>
+  </data>
+  <data name="ConnectionsDeleteConnectionTooltip" xml:space="preserve">
+    <value>Ta bort anslutning</value>
+  </data>
+  <data name="ConnectionsDeleteSelectedConnectionAccessibleName" xml:space="preserve">
+    <value>Ta bort vald anslutning</value>
+  </data>
+  <data name="ConnectionsEditConnectionAccessibleName" xml:space="preserve">
+    <value>Redigera anslutningen {name}</value>
+  </data>
+  <data name="ConnectionsFilterConnectionsWatermark" xml:space="preserve">
+    <value>Filtrera anslutningar</value>
+  </data>
+  <data name="ConnectionsFilterSavedConnectionsAccessibleName" xml:space="preserve">
+    <value>Filtrera sparade anslutningar</value>
+  </data>
+  <data name="ConnectionsManageSavedTerminalFileDescription" xml:space="preserve">
+    <value>Hantera dina sparade terminal-, fil-, databas- och Kubernetes-anslutningar.</value>
+  </data>
+  <data name="ConnectionsMoveWorkspaceMenuItem" xml:space="preserve">
+    <value>Flytta till arbetsyta</value>
+  </data>
+  <data name="ConnectionsNoMatchesHeading" xml:space="preserve">
+    <value>Inga träffar</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionMatchesFilterDescription" xml:space="preserve">
+    <value>Ingen sparad anslutning matchar filtret.</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionsHeading" xml:space="preserve">
+    <value>Inga sparade anslutningar</value>
+  </data>
+  <data name="ConnectionsSavedConnectionsHeading" xml:space="preserve">
+    <value>Sparade anslutningar</value>
+  </data>
+  <data name="ConnectionsSharedAllWorkspacesAnyDescription" xml:space="preserve">
+    <value>Delas av alla arbetsytor: vilken arbetsyta som helst kan öppna en anslutning i en flik eller panel.</value>
+  </data>
+  <data name="ConnectionsTheseKeepConnectionsOnlyDescription" xml:space="preserve">
+    <value>De här arbetsytorna har egna anslutningar. Öppna en arbetsytas inställningar för att se dem.</value>
+  </data>
+  <data name="ConnectionsWorkspacesTheirOwnConnectionsLabel" xml:space="preserve">
+    <value>Arbetsytor med egna anslutningar</value>
+  </data>
+  <data name="DataCurrentSessionHistoryPrivacyAccessibleName" xml:space="preserve">
+    <value>Aktuell integritet för sessionshistorik</value>
+  </data>
+  <data name="DataExportSupportInformationWithoutDescription" xml:space="preserve">
+    <value>Exportera supportinformation utan terminalinnehåll, kommandon, inloggningsuppgifter eller miljövärden.</value>
+  </data>
+  <data name="DataGettingStartedLocalPrivacyLabel" xml:space="preserve">
+    <value>Kom igång och lokal integritet</value>
+  </data>
+  <data name="DataOpenSessionHistoryPrivacyControlsAccessibleName" xml:space="preserve">
+    <value>Öppna integritetsinställningar för sessionshistorik</value>
+  </data>
+  <data name="DataReviewGettingStartedSetupAccessibleName" xml:space="preserve">
+    <value>Granska kom igång-konfiguration</value>
+  </data>
+  <data name="DataReviewSetupButton" xml:space="preserve">
+    <value>Granska konfiguration…</value>
+  </data>
+  <data name="DataReviewSetupImportExportDescription" xml:space="preserve">
+    <value>Granska konfiguration, importera eller exportera inställningar och hantera lagring av sessionshistorik.</value>
+  </data>
+  <data name="DataSessionHistoryButton" xml:space="preserve">
+    <value>Sessionshistorik</value>
+  </data>
+  <data name="DataSetupPrivacyHeading" xml:space="preserve">
+    <value>Konfiguration och integritet</value>
+  </data>
+  <data name="DiagnosticsActionUnavailable" xml:space="preserve">
+    <value>Det är inte tillgängligt på den här datorn.</value>
+  </data>
+  <data name="DiagnosticsBundleActionCanceled" xml:space="preserve">
+    <value>Paketåtgärden avbröts.</value>
+  </data>
+  <data name="DiagnosticsBundleCreated" xml:space="preserve">
+    <value>Diagnostikpaketet {name} skapades.</value>
+  </data>
+  <data name="DiagnosticsBundleFileType" xml:space="preserve">
+    <value>Diagnostikpaket för Asura</value>
+  </data>
+  <data name="DiagnosticsCancelDiagnosticsExportAccessibleName" xml:space="preserve">
+    <value>Avbryt diagnostikexport</value>
+  </data>
+  <data name="DiagnosticsChooseDetailMessage" xml:space="preserve">
+    <value>Välj hur mycket tillåten diagnostikdetalj som ska inkluderas. Filtrering av hemligheter tillämpas alltid.</value>
+  </data>
+  <data name="DiagnosticsCollecting" xml:space="preserve">
+    <value>Samlar in vald diagnostik.</value>
+  </data>
+  <data name="DiagnosticsCompleteSaveDialog" xml:space="preserve">
+    <value>Slutför eller stäng systemets spardialogruta för att fortsätta.</value>
+  </data>
+  <data name="DiagnosticsCreateBundleButton" xml:space="preserve">
+    <value>Skapa paket…</value>
+  </data>
+  <data name="DiagnosticsCreateDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Skapa diagnostikpaket</value>
+  </data>
+  <data name="DiagnosticsCreateFailed" xml:space="preserve">
+    <value>Asura kunde inte skapa diagnostikfilen. Försök igen.</value>
+  </data>
+  <data name="DiagnosticsCreateFailedNothingShared" xml:space="preserve">
+    <value>Asura kunde inte skapa diagnostikfilen. Inga diagnostikuppgifter delades. Försök igen.</value>
+  </data>
+  <data name="DiagnosticsCreateSupportArchiveAfterDescription" xml:space="preserve">
+    <value>Skapa ett supportarkiv efter att du har granskat vad det innehåller.</value>
+  </data>
+  <data name="DiagnosticsDestinationUnavailable" xml:space="preserve">
+    <value>Den valda platsen för diagnostik är inte tillgänglig eller inte skrivbar.</value>
+  </data>
+  <data name="DiagnosticsDiagnosticDetailLabel" xml:space="preserve">
+    <value>Diagnostikdetaljnivå</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsBundleHeading" xml:space="preserve">
+    <value>Diagnostikpaket</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsDetailRedactionLevelAccessibleName" xml:space="preserve">
+    <value>Diagnostikdetaljer och censureringsnivå</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsExportProgressAccessibleName" xml:space="preserve">
+    <value>Förlopp för diagnostikexport</value>
+  </data>
+  <data name="DiagnosticsExportCanceled" xml:space="preserve">
+    <value>Diagnostikexporten avbröts.</value>
+  </data>
+  <data name="DiagnosticsExportDialogTitle" xml:space="preserve">
+    <value>Exportera diagnostik</value>
+  </data>
+  <data name="DiagnosticsFullDescription" xml:space="preserve">
+    <value>Lägger till tillåtna apploggar och kraschrapporter; obligatorisk filtrering av hemligheter gäller fortfarande.</value>
+  </data>
+  <data name="DiagnosticsFullOption" xml:space="preserve">
+    <value>Fullständig diagnostik</value>
+  </data>
+  <data name="DiagnosticsInvalidRequest" xml:space="preserve">
+    <value>Diagnostikkällan skapade en ogiltig exportbegäran.</value>
+  </data>
+  <data name="DiagnosticsLastExportedBundleHeading" xml:space="preserve">
+    <value>Senast exporterade paket</value>
+  </data>
+  <data name="DiagnosticsOpenLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Öppna senaste diagnostikpaketet</value>
+  </data>
+  <data name="DiagnosticsOpenedBundle" xml:space="preserve">
+    <value>Öppnade det senaste diagnostikpaketet.</value>
+  </data>
+  <data name="DiagnosticsReceiptSummary" xml:space="preserve">
+    <value>{artifacts} · arkiv på {size}</value>
+  </data>
+  <data name="DiagnosticsRevealLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Visa senaste diagnostikpaketet i filhanteraren</value>
+  </data>
+  <data name="DiagnosticsRevealedBundle" xml:space="preserve">
+    <value>Visade det senaste diagnostikpaketet i filhanteraren.</value>
+  </data>
+  <data name="DiagnosticsSafeOnlyMessage" xml:space="preserve">
+    <value>Den här installationen stöder endast export av säker sammanfattning. Filtrering av hemligheter tillämpas alltid.</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryDescription" xml:space="preserve">
+    <value>Exporterar komponentstatus och prestandasammanfattningar med minsta möjliga diagnostikdetaljer.</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryOption" xml:space="preserve">
+    <value>Säker sammanfattning</value>
+  </data>
+  <data name="DiagnosticsSecretsNeverIncludedTitle" xml:space="preserve">
+    <value>Hemligheter inkluderas aldrig</value>
+  </data>
+  <data name="DiagnosticsShowFailed" xml:space="preserve">
+    <value>Asura kunde inte visa diagnostikfilen. Hitta den i mappen du valde.</value>
+  </data>
+  <data name="DiagnosticsShowFolderButton" xml:space="preserve">
+    <value>Visa i mapp</value>
+  </data>
+  <data name="DiagnosticsStatusAccessibleName" xml:space="preserve">
+    <value>Status för diagnostikexport</value>
+  </data>
+  <data name="DiagnosticsStatusCanceled" xml:space="preserve">
+    <value>Avbruten</value>
+  </data>
+  <data name="DiagnosticsStatusChoosing" xml:space="preserve">
+    <value>Väljer</value>
+  </data>
+  <data name="DiagnosticsStatusCollecting" xml:space="preserve">
+    <value>Samlar in</value>
+  </data>
+  <data name="DiagnosticsStatusCreated" xml:space="preserve">
+    <value>Skapad</value>
+  </data>
+  <data name="DiagnosticsStatusError" xml:space="preserve">
+    <value>Fel</value>
+  </data>
+  <data name="DiagnosticsStatusExporting" xml:space="preserve">
+    <value>Exporterar</value>
+  </data>
+  <data name="DiagnosticsStatusWithMessageAccessibleName" xml:space="preserve">
+    <value>Status för diagnostikexport: {message}</value>
+  </data>
+  <data name="DiagnosticsTerminalContentsCommandsCredentialsFootnote" xml:space="preserve">
+    <value>Terminalinnehåll, kommandon, inloggningsuppgifter, miljövärden och andra hemligheter läggs aldrig till i paketet.</value>
+  </data>
+  <data name="DiagnosticsTooLarge" xml:space="preserve">
+    <value>Den valda diagnostiken överskrider storleksgränserna för säker export.</value>
+  </data>
+  <data name="DiagnosticsUnsafeContent" xml:space="preserve">
+    <value>Exporten stoppades eftersom diagnostiken inte klarade den obligatoriska säkerhetsgranskningen.</value>
+  </data>
+  <data name="DiagnosticsWritingBundle" xml:space="preserve">
+    <value>Granskar och skriver diagnostikpaketet.</value>
+  </data>
+  <data name="ExportSessionHistoryTitle" xml:space="preserve">
+    <value>{count, plural, one {Exportera sessionshistorik (# session)} other {Exportera sessionshistorik (# sessioner)}}</value>
+  </data>
+  <data name="FailedSequenceBehaviorDiscardAndShowHint" xml:space="preserve">
+    <value>Kassera och visa tips</value>
+  </data>
+  <data name="FailedSequenceBehaviorPassThrough" xml:space="preserve">
+    <value>Släpp igenom</value>
+  </data>
+  <data name="FileCount" xml:space="preserve">
+    <value>{count, plural, one {# fil} other {# filer}}</value>
+  </data>
+  <data name="FilesAutoLoadPreviewThresholdMegabytesAccessibleName" xml:space="preserve">
+    <value>Tröskel för automatisk inläsning av förhandsvisning i megabyte</value>
+  </data>
+  <data name="FilesAutoLoadPreviewsUpLabel" xml:space="preserve">
+    <value>Läs in förhandsvisningar automatiskt upp till</value>
+  </data>
+  <data name="FilesChooseHowRemoteFilesDescription" xml:space="preserve">
+    <value>Välj hur fjärrfiler förhandsvisas och cachas. Filanslutningar finns på sidan Anslutningar.</value>
+  </data>
+  <data name="FilesClearCacheButton" xml:space="preserve">
+    <value>Rensa cache</value>
+  </data>
+  <data name="FilesClearPreviewCacheAccessibleName" xml:space="preserve">
+    <value>Rensa förhandsvisningscache</value>
+  </data>
+  <data name="FilesKeepDownloadedPreviewsBetweenRunsLabel" xml:space="preserve">
+    <value>Behåll hämtade förhandsvisningar mellan körningar</value>
+  </data>
+  <data name="FilesMBText" xml:space="preserve">
+    <value>MB</value>
+  </data>
+  <data name="FilesMostDiskPreviewCacheDescription" xml:space="preserve">
+    <value>Maximalt diskutrymme som förhandsvisningscachen får använda. När den blir full tas de minst nyligen visade kopiorna bort först. Detta begränsar cachestorleken och hindrar aldrig en förhandsvisning.</value>
+  </data>
+  <data name="FilesPreviewCacheLabel" xml:space="preserve">
+    <value>Förhandsvisningscache</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitLabel" xml:space="preserve">
+    <value>Storleksgräns för förhandsvisningscache</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitMegabytesAccessibleName" xml:space="preserve">
+    <value>Storleksgräns för förhandsvisningscache i megabyte</value>
+  </data>
+  <data name="FilesRemotePreviewsHeading" xml:space="preserve">
+    <value>Fjärrförhandsvisningar</value>
+  </data>
+  <data name="FilesSelectingRemoteFileDownloadsDescription" xml:space="preserve">
+    <value>När du markerar en fjärrfil hämtas den för förhandsvisning. Filer upp till den här storleken hämtas i samma stund som de markeras; större filer visar i stället en hämtningsåtgärd, så att bläddring i en lista aldrig förbrukar bandbredd du inte har bett om. Lokala filer påverkas inte – ingenting hämtas för dem.</value>
+  </data>
+  <data name="FilesWhenOnDownloadedFilesDescription" xml:space="preserve">
+    <value>När det här är på ligger hämtade filer kvar på disken så att det går omedelbart att öppna en igen, även efter en omstart. När det är av behålls förhandsvisningar bara medan Asura körs, i minnet eller i en krypterad fil, och raderas när du avslutar. En kopia som blir kvar om Asura avslutas oväntat kan inte läsas.</value>
+  </data>
+  <data name="FormatSample" xml:space="preserve">
+    <value>{date} · {time} · {number} · {size}</value>
+  </data>
+  <data name="FormatSampleName" xml:space="preserve">
+    <value>Formatexempel</value>
+  </data>
+  <data name="IconPickerAllText" xml:space="preserve">
+    <value>Alla</value>
+  </data>
+  <data name="IconPickerFilterIconsWatermark" xml:space="preserve">
+    <value>Filtrera ikoner</value>
+  </data>
+  <data name="IconPickerIconCount" xml:space="preserve">
+    <value>{count, plural, one {# ikon} other {# ikoner}}</value>
+  </data>
+  <data name="IconPickerNoMatches" xml:space="preserve">
+    <value>Ingen ikon matchar sökningen.</value>
+  </data>
+  <data name="IconPickerPickOrNarrow" xml:space="preserve">
+    <value>Välj en eller avgränsa sökningen.</value>
+  </data>
+  <data name="IconPickerSearchForMore" xml:space="preserve">
+    <value>Sök för att nå resten av ikonerna.</value>
+  </data>
+  <data name="IconPickerShowEveryIconTooltip" xml:space="preserve">
+    <value>Visa alla ikoner</value>
+  </data>
+  <data name="KeybindingConflictsBeforeSave" xml:space="preserve">
+    <value>{count, plural, one {Lös # konflikt mellan kortkommandon innan du sparar. {issues}} other {Lös # konflikter mellan kortkommandon innan du sparar. {issues}}}</value>
+  </data>
+  <data name="KeymapIssueExactBinding" xml:space="preserve">
+    <value>”{shortcut}” har tilldelats mer än en gång i {contexts}.</value>
+  </data>
+  <data name="KeymapIssueMenuShortcut" xml:space="preserve">
+    <value>”{shortcut}” är menykortkommandot för {owner}, så menyn körs i stället för det här kommandot.</value>
+  </data>
+  <data name="KeymapIssueOverlappingContexts" xml:space="preserve">
+    <value>”{shortcut}” är tvetydigt i sammanhang som kan vara aktiva samtidigt.</value>
+  </data>
+  <data name="KeymapIssuePrefixCollision" xml:space="preserve">
+    <value>”{first}” och ”{second}” kan inte båda lösas medan deras sammanhang överlappar.</value>
+  </data>
+  <data name="KeymapIssueShadowedBinding" xml:space="preserve">
+    <value>”{shortcut}” i sammanhanget med lägre prioritet skuggas när båda sammanhangen är aktiva.</value>
+  </data>
+  <data name="KeymapIssueSystemShortcut" xml:space="preserve">
+    <value>”{shortcut}” är reserverat av macOS för {owner}, så det här kortkommandot når aldrig Asura.</value>
+  </data>
+  <data name="KeymapIssueTerminalSequence" xml:space="preserve">
+    <value>Terminalkortkommandot ”{shortcut}” måste innehålla exakt en tangenttryckning. Flerstegssekvenser är tillgängliga i programmets tangentmappningar.</value>
+  </data>
+  <data name="KeymapIssueUnknownCommand" xml:space="preserve">
+    <value>Den här versionen av Asura saknar kommandot ”{command}”. Kortkommandot behålls för senare versioner.</value>
+  </data>
+  <data name="KeymapIssueUnsupportedTerminalKey" xml:space="preserve">
+    <value>Terminaltangenten ”{key}” stöds inte av alla skrivbordsrenderare.</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Språk</value>
+  </data>
+  <data name="LanguageRegionDescription" xml:space="preserve">
+    <value>Språket för texten i Asura och regionen som datum, tider och tal följer.</value>
+  </data>
+  <data name="LanguageRegionHeading" xml:space="preserve">
+    <value>Språk och region</value>
+  </data>
+  <data name="NavAILabel" xml:space="preserve">
+    <value>AI</value>
+  </data>
+  <data name="NavAboutLabel" xml:space="preserve">
+    <value>Om</value>
+  </data>
+  <data name="NavAppearanceLabel" xml:space="preserve">
+    <value>Utseende</value>
+  </data>
+  <data name="NavBackToAccessibleName" xml:space="preserve">
+    <value>Tillbaka till {page}</value>
+  </data>
+  <data name="NavBackToTooltip" xml:space="preserve">
+    <value>Tillbaka till {page} (⌘[)</value>
+  </data>
+  <data name="NavBackTooltip" xml:space="preserve">
+    <value>Tillbaka (⌘[)</value>
+  </data>
+  <data name="NavBrowserLabel" xml:space="preserve">
+    <value>Webbläsare</value>
+  </data>
+  <data name="NavConnectionsLabel" xml:space="preserve">
+    <value>Anslutningar</value>
+  </data>
+  <data name="NavDataDiagnosticsLabel" xml:space="preserve">
+    <value>Data och diagnostik</value>
+  </data>
+  <data name="NavFilesTransfersLabel" xml:space="preserve">
+    <value>Filer och överföringar</value>
+  </data>
+  <data name="NavForwardAccessibleName" xml:space="preserve">
+    <value>Framåt</value>
+  </data>
+  <data name="NavForwardToTooltip" xml:space="preserve">
+    <value>Framåt till {page} (⌘])</value>
+  </data>
+  <data name="NavForwardTooltip" xml:space="preserve">
+    <value>Framåt (⌘])</value>
+  </data>
+  <data name="NavGeneralText" xml:space="preserve">
+    <value>Allmänt</value>
+  </data>
+  <data name="NavKeyboardShortcutsLabel" xml:space="preserve">
+    <value>Kortkommandon</value>
+  </data>
+  <data name="NavNetworkingLabel" xml:space="preserve">
+    <value>Nätverk</value>
+  </data>
+  <data name="NavNoResultsOnPageText" xml:space="preserve">
+    <value>Inga träffar på den här sidan</value>
+  </data>
+  <data name="NavNoResultsText" xml:space="preserve">
+    <value>Inga träffar</value>
+  </data>
+  <data name="NavNotificationsLabel" xml:space="preserve">
+    <value>Notiser</value>
+  </data>
+  <data name="NavPanelsText" xml:space="preserve">
+    <value>Paneler</value>
+  </data>
+  <data name="NavQuickTerminalLabel" xml:space="preserve">
+    <value>Snabbterminal</value>
+  </data>
+  <data name="NavSearchSettingsAccessibleName" xml:space="preserve">
+    <value>Sök i inställningar</value>
+  </data>
+  <data name="NavSecuritySecretsLabel" xml:space="preserve">
+    <value>Säkerhet och hemligheter</value>
+  </data>
+  <data name="NavSettingsPagesAccessibleName" xml:space="preserve">
+    <value>Inställningssidor</value>
+  </data>
+  <data name="NavSharedAllWorkspacesText" xml:space="preserve">
+    <value>Delas av alla arbetsytor</value>
+  </data>
+  <data name="NavTerminalLabel" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="NavWorkspacesScreensLabel" xml:space="preserve">
+    <value>Arbetsytor och skärmar</value>
+  </data>
+  <data name="NetworkConnectionMovedToWorkspace" xml:space="preserve">
+    <value>”{connection}” tillhör nu arbetsytan ”{workspace}”.</value>
+  </data>
+  <data name="NetworkConnectionNowShared" xml:space="preserve">
+    <value>”{connection}” delas nu av alla arbetsytor.</value>
+  </data>
+  <data name="NetworkCredentialReady" xml:space="preserve">
+    <value>{credential} är redo. Spara rutten för att lagra uppgiften i {store}.</value>
+  </data>
+  <data name="NotificationsAgentCompletedBody" xml:space="preserve">
+    <value>Agenten har slutfört sitt arbete.</value>
+  </data>
+  <data name="NotificationsAgentFailedBody" xml:space="preserve">
+    <value>Agentkörningen misslyckades.</value>
+  </data>
+  <data name="NotificationsAgentRunFinishesFailsDescription" xml:space="preserve">
+    <value>En agentkörning som slutförs eller misslyckas medan dess panel är utom synhåll.</value>
+  </data>
+  <data name="NotificationsAgentRunNotificationsAccessibleName" xml:space="preserve">
+    <value>Notiser om agentkörningar</value>
+  </data>
+  <data name="NotificationsAgentRunsLabel" xml:space="preserve">
+    <value>Agentkörningar</value>
+  </data>
+  <data name="NotificationsAllowed" xml:space="preserve">
+    <value>Tillåtna</value>
+  </data>
+  <data name="NotificationsAsuraPostsSystemsNotificationDescription" xml:space="preserve">
+    <value>Asura skickar till systemets notiscenter medan du arbetar i en annan app. När Asura är längst fram visas uppmärksamhetsmarkeringar på panelen, fliken och arbetsytan i stället för en banderoll.</value>
+  </data>
+  <data name="NotificationsAuthorizedDetail" xml:space="preserve">
+    <value>Systemet visar Asuras notiser. Hur de ser ut ställs in i Systeminställningar.</value>
+  </data>
+  <data name="NotificationsBackgroundWorkBody" xml:space="preserve">
+    <value>Arbetet i ”{workspace}” har slutförts.</value>
+  </data>
+  <data name="NotificationsBackgroundWorkTitle" xml:space="preserve">
+    <value>Bakgrundsarbete slutfört</value>
+  </data>
+  <data name="NotificationsBellBody" xml:space="preserve">
+    <value>Terminalen gav ifrån sig en ljudsignal.</value>
+  </data>
+  <data name="NotificationsChooseWhatAsuraPostsDescription" xml:space="preserve">
+    <value>Välj vad Asura skickar till systemets notiscenter medan du arbetar i en annan app. När Asura är längst fram visas uppmärksamhetsmarkeringar på panelen, fliken och arbetsytan i stället för en banderoll.</value>
+  </data>
+  <data name="NotificationsDefaultBody" xml:space="preserve">
+    <value>Ny notis</value>
+  </data>
+  <data name="NotificationsDeniedDetail" xml:space="preserve">
+    <value>Notiser för Asura är avstängda i Systeminställningar, så ingen av källorna nedan kan skicka notiser. Uppmärksamhetsmarkeringar inne i Asura visas fortfarande.</value>
+  </data>
+  <data name="NotificationsEachSourcePostsOnDescription" xml:space="preserve">
+    <value>Varje källa skickar notiser för sig. Om du stänger av en stoppas dess banderoller, men uppmärksamhetsmarkeringarna inne i Asura finns kvar.</value>
+  </data>
+  <data name="NotificationsFileTransferFinishesFailsDescription" xml:space="preserve">
+    <value>En filöverföring som slutförs eller misslyckas.</value>
+  </data>
+  <data name="NotificationsFileTransferNotificationsAccessibleName" xml:space="preserve">
+    <value>Notiser om filöverföringar</value>
+  </data>
+  <data name="NotificationsFileTransfersLabel" xml:space="preserve">
+    <value>Filöverföringar</value>
+  </data>
+  <data name="NotificationsNotDeterminedDetail" xml:space="preserve">
+    <value>Systemet ber om behörighet första gången Asura har något att meddela.</value>
+  </data>
+  <data name="NotificationsNotYetAsked" xml:space="preserve">
+    <value>Inte tillfrågad ännu</value>
+  </data>
+  <data name="NotificationsNotificationsAsuraLabel" xml:space="preserve">
+    <value>Notiser för Asura</value>
+  </data>
+  <data name="NotificationsNotificationsProgramsSendTerminalDescription" xml:space="preserve">
+    <value>Notiser som program skickar från terminalen, ljudsignalen när terminalprofilen skickar den till systemet samt arbete som slutförs i en arbetsyta i bakgrunden.</value>
+  </data>
+  <data name="NotificationsOpenNotificationSettingsAsuraAccessibleName" xml:space="preserve">
+    <value>Öppna notisinställningar för Asura i Systeminställningar</value>
+  </data>
+  <data name="NotificationsSourcesHeading" xml:space="preserve">
+    <value>Källor</value>
+  </data>
+  <data name="NotificationsSystemPermissionHeading" xml:space="preserve">
+    <value>Systembehörighet</value>
+  </data>
+  <data name="NotificationsTerminalNotificationsAccessibleName" xml:space="preserve">
+    <value>Terminalnotiser</value>
+  </data>
+  <data name="NotificationsTransferCompletedBody" xml:space="preserve">
+    <value>Filöverföringen slutfördes.</value>
+  </data>
+  <data name="NotificationsTransferFailedBody" xml:space="preserve">
+    <value>Filöverföringen misslyckades.</value>
+  </data>
+  <data name="NotificationsTurnedOff" xml:space="preserve">
+    <value>Avstängd</value>
+  </data>
+  <data name="NotificationsUnavailableDetail" xml:space="preserve">
+    <value>Det här systemet har inget notiscenter som Asura kan skicka till. Uppmärksamhetsmarkeringar inne i Asura visas fortfarande.</value>
+  </data>
+  <data name="NotificationsUnknownDetail" xml:space="preserve">
+    <value>Systemet angav inte om Asura får skicka notiser.</value>
+  </data>
+  <data name="OnboardingCheckFailed" xml:space="preserve">
+    <value>Det gick inte att kontrollera din konfiguration. Ingenting ändrades.</value>
+  </data>
+  <data name="OnboardingCheckingSetup" xml:space="preserve">
+    <value>Kontrollerar din konfiguration…</value>
+  </data>
+  <data name="OnboardingCheckingShell" xml:space="preserve">
+    <value>Kontrollerar att ditt standardskal är tillgängligt.</value>
+  </data>
+  <data name="OnboardingCheckingState" xml:space="preserve">
+    <value>Kontrollerar</value>
+  </data>
+  <data name="OnboardingCheckingVault" xml:space="preserve">
+    <value>Kontrollerar att säker lösenordslagring är tillgänglig.</value>
+  </data>
+  <data name="OnboardingLoadFailed" xml:space="preserve">
+    <value>Det gick inte att läsa in konfigurationsstatusen. Försök igen.</value>
+  </data>
+  <data name="OnboardingNeedsAttention" xml:space="preserve">
+    <value>Något nedan kräver uppmärksamhet, men du kan fortfarande använda startprogrammet.</value>
+  </data>
+  <data name="OnboardingNoLocalTerminal" xml:space="preserve">
+    <value>Ingen lokal terminal har konfigurerats. Lägg till en i Anslutningar.</value>
+  </data>
+  <data name="OnboardingNothingAccessed" xml:space="preserve">
+    <value>Ingen terminal öppnades och inga lösenord lästes under de här kontrollerna.</value>
+  </data>
+  <data name="OnboardingReviewIntroduction" xml:space="preserve">
+    <value>Se till att din terminal och säkra lösenordslagring är redo att användas.</value>
+  </data>
+  <data name="OnboardingReviewTitle" xml:space="preserve">
+    <value>Kontrollera din konfiguration</value>
+  </data>
+  <data name="OnboardingSaveStepFailed" xml:space="preserve">
+    <value>Det gick inte att spara det här steget. Försök igen.</value>
+  </data>
+  <data name="OnboardingSaveStepFailedNothingChanged" xml:space="preserve">
+    <value>Det gick inte att spara det här steget. Inget annat ändrades.</value>
+  </data>
+  <data name="OnboardingSaving" xml:space="preserve">
+    <value>Sparar…</value>
+  </data>
+  <data name="OnboardingSetupReady" xml:space="preserve">
+    <value>Din konfiguration är klar.</value>
+  </data>
+  <data name="OnboardingShellAvailable" xml:space="preserve">
+    <value>Ditt standardskal är tillgängligt.</value>
+  </data>
+  <data name="OnboardingShellFailed" xml:space="preserve">
+    <value>{error} Öppna Anslutningar för att åtgärda det.</value>
+  </data>
+  <data name="OnboardingStillLoading" xml:space="preserve">
+    <value>Konfigurationsstatusen läses fortfarande in. Försök igen om en stund.</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnly" xml:space="preserve">
+    <value>Endast i minnet</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnlyDetail" xml:space="preserve">
+    <value>Lösenord behålls bara tills Asura stängs.</value>
+  </data>
+  <data name="OnboardingVaultPassphrase" xml:space="preserve">
+    <value>Din lösenfras skyddar lösenord som sparats i den här arbetsytan.</value>
+  </data>
+  <data name="OnboardingVaultSystem" xml:space="preserve">
+    <value>Lösenord kan lagras säkert av ditt operativsystem.</value>
+  </data>
+  <data name="OnboardingVaultUnavailableDetail" xml:space="preserve">
+    <value>Asura kan inte spara lösenord säkert. Terminaler som inte behöver något sparat lösenord fungerar fortfarande.</value>
+  </data>
+  <data name="OnboardingWelcomeIntroduction" xml:space="preserve">
+    <value>Asura har kontrollerat grunderna som du behöver för att komma igång.</value>
+  </data>
+  <data name="OnboardingWelcomeTitle" xml:space="preserve">
+    <value>Välkommen till Asura</value>
+  </data>
+  <data name="OwnedNowShared" xml:space="preserve">
+    <value>{connections, plural, =0 {{routes, plural, one {Dess rutt delas nu av alla arbetsytor.} other {Dess # rutter delas nu av alla arbetsytor.}}} one {{routes, plural, =0 {Dess anslutning delas nu av alla arbetsytor.} one {Dess anslutning och rutt delas nu av alla arbetsytor.} other {Dess anslutning och # rutter delas nu av alla arbetsytor.}}} other {{routes, plural, =0 {Dess {connectionTotal, number} anslutningar delas nu av alla arbetsytor.} one {Dess {connectionTotal, number} anslutningar och rutt delas nu av alla arbetsytor.} other {Dess {connectionTotal, number} anslutningar och # rutter delas nu av alla arbetsytor.}}}}</value>
+  </data>
+  <data name="PlatformProfileAsura" xml:space="preserve">
+    <value>Asura</value>
+  </data>
+  <data name="PlatformProfileAutomatic" xml:space="preserve">
+    <value>Automatisk</value>
+  </data>
+  <data name="PlatformProfileCustom" xml:space="preserve">
+    <value>Anpassad</value>
+  </data>
+  <data name="PlatformProfileGnome" xml:space="preserve">
+    <value>GNOME</value>
+  </data>
+  <data name="PlatformProfileKde" xml:space="preserve">
+    <value>KDE</value>
+  </data>
+  <data name="PlatformProfileMacOsClassic" xml:space="preserve">
+    <value>macOS Classic</value>
+  </data>
+  <data name="PlatformProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS Liquid Glass</value>
+  </data>
+  <data name="PlatformProfileWindows11" xml:space="preserve">
+    <value>Windows 11</value>
+  </data>
+  <data name="PseudoLanguageName" xml:space="preserve">
+    <value>Pseudolokaliserad engelska</value>
+  </data>
+  <data name="RecordStrokesSubtitle" xml:space="preserve">
+    <value>{maximum, plural, one {Spela in en terminaltangenttryckning. Konflikter kontrolleras innan profilen kan sparas.} other {Spela in upp till # tangenttryckningar. Konflikter kontrolleras innan profilen kan sparas.}}</value>
+  </data>
+  <data name="RecorderAddNonModifierKey" xml:space="preserve">
+    <value>Lägg till en tangent som inte är en modifierartangent för att slutföra tangenttryckningen.</value>
+  </data>
+  <data name="RecorderClickHereThenPressShortcutText" xml:space="preserve">
+    <value>Klicka här och tryck sedan på kortkommandot</value>
+  </data>
+  <data name="RecorderConflictsCheckedBeforeProfileSubtitle" xml:space="preserve">
+    <value>Konflikter kontrolleras innan profilen kan sparas.</value>
+  </data>
+  <data name="RecorderMenuShortcut" xml:space="preserve">
+    <value>{shortcut} är menykortkommandot för {owner}.</value>
+  </data>
+  <data name="RecorderNoKeysRecordedText" xml:space="preserve">
+    <value>Inga tangenter inspelade</value>
+  </data>
+  <data name="RecorderPressKeys" xml:space="preserve">
+    <value>Tryck på tangenterna för kortkommandot. Escape avbryter.</value>
+  </data>
+  <data name="RecorderPressToAddStroke" xml:space="preserve">
+    <value>Tryck på en annan tangentkombination för att lägga till en tangenttryckning, eller välj Använd kortkommando.</value>
+  </data>
+  <data name="RecorderPressToReplace" xml:space="preserve">
+    <value>Tryck på ett nytt kortkommando för att ersätta det här, eller välj Använd kortkommando.</value>
+  </data>
+  <data name="RecorderRecordShortcutTitle" xml:space="preserve">
+    <value>Spela in kortkommando</value>
+  </data>
+  <data name="RecorderRemoveLastButton" xml:space="preserve">
+    <value>Ta bort senaste</value>
+  </data>
+  <data name="RecorderReservedBySystem" xml:space="preserve">
+    <value>{shortcut} är reserverat av macOS för {owner}. Asura tar aldrig emot det.</value>
+  </data>
+  <data name="RecorderShortcutCaptureAreaAccessibleName" xml:space="preserve">
+    <value>Inspelningsområde för kortkommando</value>
+  </data>
+  <data name="RecorderShortcutReady" xml:space="preserve">
+    <value>Kortkommandot är klart att användas.</value>
+  </data>
+  <data name="RecorderTabMovesControlsEscapeCancelsText" xml:space="preserve">
+    <value>Tab flyttar till kontrollerna; Escape avbryter.</value>
+  </data>
+  <data name="RecorderTooManyStrokes" xml:space="preserve">
+    <value>Ett kortkommando får inte ha fler än {maximum, number} tangenttryckningar.</value>
+  </data>
+  <data name="RecorderUseShortcutButton" xml:space="preserve">
+    <value>Använd kortkommando</value>
+  </data>
+  <data name="RegionLabel" xml:space="preserve">
+    <value>Region</value>
+  </data>
+  <data name="RemoveExtraStrokes" xml:space="preserve">
+    <value>{extra, plural, one {Det här importerade kortkommandot har för många tangenttryckningar. Ta bort # tangenttryckning för att reparera det.} other {Det här importerade kortkommandot har för många tangenttryckningar. Ta bort # tangenttryckningar för att reparera det.}}</value>
+  </data>
+  <data name="RestartNote" xml:space="preserve">
+    <value>Ändringar av språk och region börjar gälla efter att Asura har startats om.</value>
+  </data>
+  <data name="SecretKindApiKey" xml:space="preserve">
+    <value>API-nyckel</value>
+  </data>
+  <data name="SecretKindCertificate" xml:space="preserve">
+    <value>Certifikat</value>
+  </data>
+  <data name="SecretKindOther" xml:space="preserve">
+    <value>Annat</value>
+  </data>
+  <data name="SecretKindPassphrase" xml:space="preserve">
+    <value>Lösenfras</value>
+  </data>
+  <data name="SecretKindPassword" xml:space="preserve">
+    <value>Lösenord</value>
+  </data>
+  <data name="SecretKindPrivateKey" xml:space="preserve">
+    <value>Privat nyckel</value>
+  </data>
+  <data name="SecretKindToken" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="SecretVaultAccessDenied" xml:space="preserve">
+    <value>{store} nekade åtkomst till inloggningsuppgiften.</value>
+  </data>
+  <data name="SecretVaultAlreadyExists" xml:space="preserve">
+    <value>Den inloggningsuppgiften finns redan i {store}. Välj den i stället för att lägga till den igen.</value>
+  </data>
+  <data name="SecretVaultAuditFailed" xml:space="preserve">
+    <value>Ändringen av inloggningsuppgiften lyckades, men Asura kunde inte registrera den i granskningsloggen. Kontrollera inloggningsuppgiften i Inställningar › Säkerhet och hemligheter innan du försöker igen.</value>
+  </data>
+  <data name="SecretVaultAuthenticationRequired" xml:space="preserve">
+    <value>Lås upp {store} för att fortsätta.</value>
+  </data>
+  <data name="SecretVaultCancelled" xml:space="preserve">
+    <value>Begäran om inloggningsuppgift avbröts.</value>
+  </data>
+  <data name="SecretVaultCorruptEntry" xml:space="preserve">
+    <value>Inloggningsuppgiften som är lagrad i {store} är skadad. Ta bort den och spara den igen.</value>
+  </data>
+  <data name="SecretVaultInvalidRequest" xml:space="preserve">
+    <value>Vissa uppgifter för inloggningsuppgiften saknas. Kontrollera dem och försök igen.</value>
+  </data>
+  <data name="SecretVaultNotFound" xml:space="preserve">
+    <value>Den inloggningsuppgiften finns inte längre i {store}. Spara den igen.</value>
+  </data>
+  <data name="SecretVaultPlatformFailure" xml:space="preserve">
+    <value>{store} kunde inte slutföra begäran. Försök igen.</value>
+  </data>
+  <data name="SecretVaultUnavailable" xml:space="preserve">
+    <value>{store} kan inte användas just nu. Kontrollera att lagringen är konfigurerad och upplåst och försök igen.</value>
+  </data>
+  <data name="SecurityApplicationSecurityHeading" xml:space="preserve">
+    <value>Programsäkerhet</value>
+  </data>
+  <data name="SecurityBackupKeyMissing" xml:space="preserve">
+    <value>Det finns krypterade migreringssäkerhetskopior, men deras återställningsnyckel saknas i {store}. Återställ den nyckeln innan du aktiverar programkryptering.</value>
+  </data>
+  <data name="SecurityBackupKeyNotKept" xml:space="preserve">
+    <value>Krypterade migreringssäkerhetskopior är fortfarande beroende av den aktiva konfigurationsnyckeln, och {store} sparade den inte. Kontrollera att lagringen är upplåst och försök igen.</value>
+  </data>
+  <data name="SecurityCancelExportButton" xml:space="preserve">
+    <value>Avbryt export</value>
+  </data>
+  <data name="SecurityCancelSessionHistoryExportAccessibleName" xml:space="preserve">
+    <value>Avbryt export av sessionshistorik</value>
+  </data>
+  <data name="SecurityChooseConnectionError" xml:space="preserve">
+    <value>Välj vilken anslutning den här inloggningsuppgiften gäller.</value>
+  </data>
+  <data name="SecurityChooseConnectionWatermark" xml:space="preserve">
+    <value>Välj en anslutning</value>
+  </data>
+  <data name="SecurityChooseFileProviderError" xml:space="preserve">
+    <value>Välj vilken filleverantör den här inloggningsuppgiften gäller.</value>
+  </data>
+  <data name="SecurityChooseFileProviderWatermark" xml:space="preserve">
+    <value>Välj en filleverantör</value>
+  </data>
+  <data name="SecurityChooseKindError" xml:space="preserve">
+    <value>Välj vilken typ av inloggningsuppgift det här är.</value>
+  </data>
+  <data name="SecurityChoosePINLabel" xml:space="preserve">
+    <value>Välj en PIN-kod</value>
+  </data>
+  <data name="SecurityClearHistoryButton" xml:space="preserve">
+    <value>Rensa historik…</value>
+  </data>
+  <data name="SecurityClearSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Rensa sessionshistorik</value>
+  </data>
+  <data name="SecurityConfigKeyUnavailable" xml:space="preserve">
+    <value>Nyckeln till konfigurationsdatabasen är inte tillgänglig.</value>
+  </data>
+  <data name="SecurityConfirmLockAppNowDescription" xml:space="preserve">
+    <value>Bekräfta den för att låsa appen nu eller stänga av skyddet.</value>
+  </data>
+  <data name="SecurityConnectionsRoutesProvidersEveryDescription" xml:space="preserve">
+    <value>För anslutningar, rutter och leverantörer som alla arbetsytor delar.</value>
+  </data>
+  <data name="SecurityCredentialIDAccessibleName" xml:space="preserve">
+    <value>ID för inloggningsuppgift</value>
+  </data>
+  <data name="SecurityCredentialLastUsed" xml:space="preserve">
+    <value>Senast använd: {time}</value>
+  </data>
+  <data name="SecurityCredentialsWorkspacesOwnConnectionsDescription" xml:space="preserve">
+    <value>Inloggningsuppgifter för en arbetsytas egna anslutningar och rutter visas i dess inställningar.</value>
+  </data>
+  <data name="SecurityCurrentPINLabel" xml:space="preserve">
+    <value>Nuvarande PIN-kod</value>
+  </data>
+  <data name="SecurityCurrentStartupPINAccessibleName" xml:space="preserve">
+    <value>Nuvarande start-PIN-kod</value>
+  </data>
+  <data name="SecurityDecryptFailed" xml:space="preserve">
+    <value>Asura kunde inte dekryptera sin inställningsdatabas. Ingenting ändrades. Försök igen.</value>
+  </data>
+  <data name="SecurityDecryptFailedKeptKeys" xml:space="preserve">
+    <value>Asura kunde inte dekryptera sin inställningsdatabas och behöll därför sina nycklar. Starta om Asura så att appen kan kontrollera vilken nyckel databasen använder.</value>
+  </data>
+  <data name="SecurityDeleteCredentialTooltip" xml:space="preserve">
+    <value>Ta bort inloggningsuppgift…</value>
+  </data>
+  <data name="SecurityDeleteSelectedCredentialAccessibleName" xml:space="preserve">
+    <value>Ta bort vald inloggningsuppgift</value>
+  </data>
+  <data name="SecurityEditCredentialAccessibleName" xml:space="preserve">
+    <value>Redigera inloggningsuppgiften {label}</value>
+  </data>
+  <data name="SecurityEnableAppEncryptionLabel" xml:space="preserve">
+    <value>Aktivera appkryptering</value>
+  </data>
+  <data name="SecurityEncryptFailed" xml:space="preserve">
+    <value>Asura kunde inte kryptera sin inställningsdatabas. Ingenting ändrades. Försök igen.</value>
+  </data>
+  <data name="SecurityEncryptFailedKeptKeys" xml:space="preserve">
+    <value>Asura kunde inte kryptera sin inställningsdatabas och behöll därför sina nycklar. Starta om Asura så att appen kan kontrollera vilken nyckel databasen använder.</value>
+  </data>
+  <data name="SecurityEncryptionNeedsStore" xml:space="preserve">
+    <value>Programkryptering kräver {store}, som inte kan användas. {reason}</value>
+  </data>
+  <data name="SecurityEncryptionRequiredForVault" xml:space="preserve">
+    <value>Programkryptering krävs för ett lokalt valv.</value>
+  </data>
+  <data name="SecurityEncryptionUnverified" xml:space="preserve">
+    <value>Asura kunde inte verifiera den föregående krypteringsändringen. Starta om Asura för att säkert stämma av databasen och sparade nycklar.</value>
+  </data>
+  <data name="SecurityEncryptsConfigurationDatabasePreviewDescription" xml:space="preserve">
+    <value>Krypterar konfigurationsdatabasen, förhandsvisningscachen och sparade webbläsarsessioner. Om du stänger av kryptering tas sparade webbläsarsessioner bort.</value>
+  </data>
+  <data name="SecurityEnterTwiceTurnStartupDescription" xml:space="preserve">
+    <value>Ange den två gånger för att aktivera startskydd.</value>
+  </data>
+  <data name="SecurityExportAllButton" xml:space="preserve">
+    <value>Exportera alla…</value>
+  </data>
+  <data name="SecurityExportAllSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Exportera all sessionshistorik</value>
+  </data>
+  <data name="SecurityFileProviderLabel" xml:space="preserve">
+    <value>Filleverantör</value>
+  </data>
+  <data name="SecurityHistoryExportStatusAccessibleName" xml:space="preserve">
+    <value>Status för historikexport</value>
+  </data>
+  <data name="SecurityHistoryRetentionStatusAccessibleName" xml:space="preserve">
+    <value>Status för lagring av historik</value>
+  </data>
+  <data name="SecurityHistorySettingsBecomeAvailableDescription" xml:space="preserve">
+    <value>Historikinställningar blir tillgängliga när den sparade inställningen har lästs in.</value>
+  </data>
+  <data name="SecurityHowLongAppMayDescription" xml:space="preserve">
+    <value>Hur länge appen kan vara inaktiv innan den låses automatiskt. Varje tangenttryckning eller pekarrörelse räknas som aktivitet.</value>
+  </data>
+  <data name="SecurityHowLongLauncherKeepsDescription" xml:space="preserve">
+    <value>Hur länge startprogrammet sparar historik över vad som har öppnats.</value>
+  </data>
+  <data name="SecurityKeepSessionHistoryLabel" xml:space="preserve">
+    <value>Spara sessionshistorik</value>
+  </data>
+  <data name="SecurityKeysNotAccepted" xml:space="preserve">
+    <value>{store} godkände inte krypteringsnycklarna. Kontrollera att lagringen är upplåst och försök igen.</value>
+  </data>
+  <data name="SecurityKeysNotSaved" xml:space="preserve">
+    <value>Asura kunde inte spara krypteringsnycklarna. Kontrollera att profilmappen är skrivbar och försök igen.</value>
+  </data>
+  <data name="SecurityKeysNotTakenBack" xml:space="preserve">
+    <value>{store} tog inte emot krypteringsnycklarna igen, så PIN-skyddet förblir aktiverat.</value>
+  </data>
+  <data name="SecurityKeysProtectedCopiesRemain" xml:space="preserve">
+    <value>Krypteringsnycklarna skyddades, men {store} kunde inte ta bort alla oskyddade kopior. PIN-skyddet är inte komplett ännu. Försök igen när {store} kan användas.</value>
+  </data>
+  <data name="SecurityLoadingSessionHistoryHeading" xml:space="preserve">
+    <value>Läser in sessionshistorik…</value>
+  </data>
+  <data name="SecurityLocalVaultLabel" xml:space="preserve">
+    <value>Lokalt valv</value>
+  </data>
+  <data name="SecurityLockAsuraNowAccessibleName" xml:space="preserve">
+    <value>Lås Asura nu</value>
+  </data>
+  <data name="SecurityLockLocalVaultAccessibleName" xml:space="preserve">
+    <value>Lås lokalt valv</value>
+  </data>
+  <data name="SecurityLockNowButton" xml:space="preserve">
+    <value>Lås nu</value>
+  </data>
+  <data name="SecurityLockTimeoutLabel" xml:space="preserve">
+    <value>Tidsgräns för låsning</value>
+  </data>
+  <data name="SecurityLocksAsuraOnStartupDescription" xml:space="preserve">
+    <value>Låser Asura vid start och efter vald tidsgräns för inaktivitet.</value>
+  </data>
+  <data name="SecurityManageAppEncryptionSavedCredentialsDescription" xml:space="preserve">
+    <value>Hantera appkryptering och sparade inloggningsuppgifter.</value>
+  </data>
+  <data name="SecurityNeverDisplayedAgainWatermark" xml:space="preserve">
+    <value>Visas aldrig igen</value>
+  </data>
+  <data name="SecurityNewConnectionCredentialHeading" xml:space="preserve">
+    <value>Ny inloggningsuppgift för anslutning</value>
+  </data>
+  <data name="SecurityNewFileProviderCredentialHeading" xml:space="preserve">
+    <value>Ny inloggningsuppgift för filleverantör</value>
+  </data>
+  <data name="SecurityNewStartupPINAccessibleName" xml:space="preserve">
+    <value>Ny start-PIN-kod</value>
+  </data>
+  <data name="SecurityNoStoredCredentialsHeading" xml:space="preserve">
+    <value>Inga sparade inloggningsuppgifter</value>
+  </data>
+  <data name="SecurityOffUnlessTurnOnDescription" xml:space="preserve">
+    <value>Avstängt om du inte aktiverar det. När det är på kommer startprogrammet ihåg vad du har öppnat: endast namn och platser, aldrig kommandon, utdata, miljövariabelvärden eller inloggningsuppgifter.</value>
+  </data>
+  <data name="SecurityPassphraseRefused" xml:space="preserve">
+    <value>Lösenfrasen kunde inte låsa upp det här valvet.</value>
+  </data>
+  <data name="SecurityPassphraseTooShort" xml:space="preserve">
+    <value>Använd en lösenfras med minst {count, plural, one {# tecken} other {# tecken}}.</value>
+  </data>
+  <data name="SecurityPinKeyMissing" xml:space="preserve">
+    <value>{store} returnerade inte nyckeln för PIN-skydd. Kontrollera att lagringen är upplåst och försök igen.</value>
+  </data>
+  <data name="SecurityPinKeyNotAccepted" xml:space="preserve">
+    <value>{store} godkände inte nyckeln för PIN-skydd. Kontrollera att lagringen är upplåst och försök igen.</value>
+  </data>
+  <data name="SecurityPinRefused" xml:space="preserve">
+    <value>Felaktig PIN-kod.</value>
+  </data>
+  <data name="SecurityPinRefusedRetry" xml:space="preserve">
+    <value>Felaktig PIN-kod. Försök igen om {seconds} s.</value>
+  </data>
+  <data name="SecurityPinSavedCopiesRemain" xml:space="preserve">
+    <value>PIN-koden sparades, men {store} kunde inte ta bort alla oskyddade kopior av krypteringsnycklarna. PIN-skyddet är inte komplett ännu. Spara PIN-koden igen när {store} kan användas.</value>
+  </data>
+  <data name="SecurityPinTooOld" xml:space="preserve">
+    <value>Den här PIN-koden angavs innan förseglade nycklar fanns; stäng av och slå på skyddet igen för att uppdatera den.</value>
+  </data>
+  <data name="SecurityPinTooShort" xml:space="preserve">
+    <value>En PIN-kod måste innehålla minst fyra tecken.</value>
+  </data>
+  <data name="SecurityProductionPasswordWatermark" xml:space="preserve">
+    <value>Lösenord för produktion</value>
+  </data>
+  <data name="SecurityProductionProviderCredentialWatermark" xml:space="preserve">
+    <value>Inloggningsuppgift för produktionsleverantör</value>
+  </data>
+  <data name="SecurityProtectionNeedsStore" xml:space="preserve">
+    <value>Startskydd kräver {store}, som inte kan användas. {reason}</value>
+  </data>
+  <data name="SecurityProtectionRequiredForVault" xml:space="preserve">
+    <value>Startskydd krävs för ett lokalt valv.</value>
+  </data>
+  <data name="SecurityRepeatPINWatermark" xml:space="preserve">
+    <value>Upprepa PIN-koden</value>
+  </data>
+  <data name="SecurityRepeatStartupPINAccessibleName" xml:space="preserve">
+    <value>Upprepa start-PIN-kod</value>
+  </data>
+  <data name="SecurityResetUnreadableHistoryButton" xml:space="preserve">
+    <value>Återställ oläsbar historik…</value>
+  </data>
+  <data name="SecurityResetUnreadableSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Återställ oläsbar sessionshistorik</value>
+  </data>
+  <data name="SecuritySaveProviderFirstThenText" xml:space="preserve">
+    <value>Spara leverantören först och lagra och välj sedan dess inloggningsuppgift.</value>
+  </data>
+  <data name="SecuritySavedCredentialsAppearHereDescription" xml:space="preserve">
+    <value>Sparade inloggningsuppgifter visas här.</value>
+  </data>
+  <data name="SecuritySavedCredentialsHeading" xml:space="preserve">
+    <value>Sparade inloggningsuppgifter</value>
+  </data>
+  <data name="SecuritySessionHistoryHeading" xml:space="preserve">
+    <value>Sessionshistorik</value>
+  </data>
+  <data name="SecuritySessionHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Lagringstid för sessionshistorik</value>
+  </data>
+  <data name="SecuritySessionHistoryUnavailableHeading" xml:space="preserve">
+    <value>Sessionshistorik är inte tillgänglig</value>
+  </data>
+  <data name="SecurityStartupCacheKeyUnreadable" xml:space="preserve">
+    <value>Det lokala valvet kunde inte läsa cachenyckeln. Återställ profilfilerna från en säkerhetskopia.</value>
+  </data>
+  <data name="SecurityStartupConfigKeyMissing" xml:space="preserve">
+    <value>Konfigurationsdatabasen är krypterad, men dess nyckel finns inte i {store}. Dina data behålls. Försök igen eller öppna en separat återställningsarbetsyta.</value>
+  </data>
+  <data name="SecurityStartupConfigKeyUnreadable" xml:space="preserve">
+    <value>Det lokala valvet kunde inte läsa konfigurationsnyckeln. Återställ profilfilerna från en säkerhetskopia.</value>
+  </data>
+  <data name="SecurityStartupDatabaseTruncated" xml:space="preserve">
+    <value>Konfigurationsdatabasen är trunkerad och kan inte öppnas säkert. Dina data behålls. Försök igen eller öppna en separat återställningsarbetsyta.</value>
+  </data>
+  <data name="SecurityStartupDatabaseUnencrypted" xml:space="preserve">
+    <value>Det lokala valvets konfigurationsdatabas är oväntat okrypterad. Återställ den krypterade profilen för att fortsätta.</value>
+  </data>
+  <data name="SecurityStartupProtectionHeading" xml:space="preserve">
+    <value>Startskydd</value>
+  </data>
+  <data name="SecurityStartupProtectionIsntAvailableText" xml:space="preserve">
+    <value>Startskydd är inte tillgängligt i den här versionen av Asura.</value>
+  </data>
+  <data name="SecurityStartupProtectionOnText" xml:space="preserve">
+    <value>Startskydd är aktiverat.</value>
+  </data>
+  <data name="SecurityStoreConnectionCredentialAccessibleName" xml:space="preserve">
+    <value>Lagra inloggningsuppgift för anslutning</value>
+  </data>
+  <data name="SecurityStoreCredentialButton" xml:space="preserve">
+    <value>Lagra inloggningsuppgift</value>
+  </data>
+  <data name="SecurityStoreFileProviderCredentialAccessibleName" xml:space="preserve">
+    <value>Lagra inloggningsuppgift för filleverantör</value>
+  </data>
+  <data name="SecurityStoredCredentialsAccessibleName" xml:space="preserve">
+    <value>Lagrade inloggningsuppgifter</value>
+  </data>
+  <data name="SecurityTurnOffButton" xml:space="preserve">
+    <value>Stäng av</value>
+  </data>
+  <data name="SecurityTurnOffStartupProtectionAccessibleName" xml:space="preserve">
+    <value>Stäng av startskydd</value>
+  </data>
+  <data name="SecurityTurnOnButton" xml:space="preserve">
+    <value>Slå på</value>
+  </data>
+  <data name="SecurityTurnOnStartupProtectionAccessibleName" xml:space="preserve">
+    <value>Slå på startskydd</value>
+  </data>
+  <data name="SecurityUseCredentialWhenEditingConnectionText" xml:space="preserve">
+    <value>Använd den här inloggningsuppgiften när du redigerar en anslutning.</value>
+  </data>
+  <data name="SecurityVaultAlreadyOpening" xml:space="preserve">
+    <value>Valvet håller redan på att öppnas.</value>
+  </data>
+  <data name="SecurityVaultLocked" xml:space="preserve">
+    <value>Valvet är låst.</value>
+  </data>
+  <data name="SecurityWorkspacesTheirOwnCredentialsLabel" xml:space="preserve">
+    <value>Arbetsytor med egna inloggningsuppgifter</value>
+  </data>
+  <data name="SettingsWindowTitle" xml:space="preserve">
+    <value>Inställningar</value>
+  </data>
+  <data name="ShortcutContextBrowser" xml:space="preserve">
+    <value>Webbläsare</value>
+  </data>
+  <data name="ShortcutContextGlobal" xml:space="preserve">
+    <value>Global</value>
+  </data>
+  <data name="ShortcutContextModal" xml:space="preserve">
+    <value>Modal</value>
+  </data>
+  <data name="ShortcutContextPanel" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="ShortcutContextQuickTerminal" xml:space="preserve">
+    <value>Snabbterminal</value>
+  </data>
+  <data name="ShortcutContextTab" xml:space="preserve">
+    <value>Flik</value>
+  </data>
+  <data name="ShortcutContextTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="ShortcutContextTextEditing" xml:space="preserve">
+    <value>Textredigering</value>
+  </data>
+  <data name="ShortcutContextWindow" xml:space="preserve">
+    <value>Fönster</value>
+  </data>
+  <data name="ShortcutContextWorkspace" xml:space="preserve">
+    <value>Arbetsyta</value>
+  </data>
+  <data name="ShortcutOwnerApplicationWindows" xml:space="preserve">
+    <value>Programfönster</value>
+  </data>
+  <data name="ShortcutOwnerBrowserReload" xml:space="preserve">
+    <value>Ladda om sida i en webbläsarpanel</value>
+  </data>
+  <data name="ShortcutOwnerCharacterViewer" xml:space="preserve">
+    <value>Teckenvisare</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseAddRow" xml:space="preserve">
+    <value>Lägg till rad i en databaspanel</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseCellEditor" xml:space="preserve">
+    <value>Öppna cellredigerare… i en databaspanel</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseCopyCell" xml:space="preserve">
+    <value>Kopiera cellvärde i en databaspanel</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseRefresh" xml:space="preserve">
+    <value>Uppdatera i en databaspanel</value>
+  </data>
+  <data name="ShortcutOwnerDock" xml:space="preserve">
+    <value>Visa eller göm Dock</value>
+  </data>
+  <data name="ShortcutOwnerFilesMoveToTrash" xml:space="preserve">
+    <value>Flytta till papperskorgen i en filpanel</value>
+  </data>
+  <data name="ShortcutOwnerFilesNewFolder" xml:space="preserve">
+    <value>Ny mapp… i en filpanel</value>
+  </data>
+  <data name="ShortcutOwnerFilesOpen" xml:space="preserve">
+    <value>Öppna i en filpanel</value>
+  </data>
+  <data name="ShortcutOwnerFocusDock" xml:space="preserve">
+    <value>Flytta fokus till Dock</value>
+  </data>
+  <data name="ShortcutOwnerFocusMenuBar" xml:space="preserve">
+    <value>Flytta fokus till menyraden</value>
+  </data>
+  <data name="ShortcutOwnerFocusStatusMenus" xml:space="preserve">
+    <value>Flytta fokus till statusmenyerna</value>
+  </data>
+  <data name="ShortcutOwnerFocusToolbar" xml:space="preserve">
+    <value>Flytta fokus till fönstrets verktygsfält</value>
+  </data>
+  <data name="ShortcutOwnerFocusWindow" xml:space="preserve">
+    <value>Flytta fokus till det aktiva eller nästa fönster</value>
+  </data>
+  <data name="ShortcutOwnerForceQuit" xml:space="preserve">
+    <value>Tvångsavsluta</value>
+  </data>
+  <data name="ShortcutOwnerHelp" xml:space="preserve">
+    <value>Hjälp</value>
+  </data>
+  <data name="ShortcutOwnerHideAsura" xml:space="preserve">
+    <value>Göm Asura</value>
+  </data>
+  <data name="ShortcutOwnerHideOthers" xml:space="preserve">
+    <value>Göm övriga</value>
+  </data>
+  <data name="ShortcutOwnerKeyboardAccess" xml:space="preserve">
+    <value>Slå på eller stäng av tangentbordsåtkomst</value>
+  </data>
+  <data name="ShortcutOwnerLockScreen" xml:space="preserve">
+    <value>Lås skärm</value>
+  </data>
+  <data name="ShortcutOwnerLogOut" xml:space="preserve">
+    <value>Logga ut</value>
+  </data>
+  <data name="ShortcutOwnerLookUp" xml:space="preserve">
+    <value>Slå upp</value>
+  </data>
+  <data name="ShortcutOwnerMinimizeAll" xml:space="preserve">
+    <value>Minimera alla</value>
+  </data>
+  <data name="ShortcutOwnerNextInputSource" xml:space="preserve">
+    <value>Välj nästa inmatningskälla</value>
+  </data>
+  <data name="ShortcutOwnerNextWindow" xml:space="preserve">
+    <value>Flytta fokus till nästa fönster</value>
+  </data>
+  <data name="ShortcutOwnerPreviousInputSource" xml:space="preserve">
+    <value>Välj föregående inmatningskälla</value>
+  </data>
+  <data name="ShortcutOwnerPreviousWindow" xml:space="preserve">
+    <value>Flytta fokus till föregående fönster</value>
+  </data>
+  <data name="ShortcutOwnerQuitAsura" xml:space="preserve">
+    <value>Avsluta Asura</value>
+  </data>
+  <data name="ShortcutOwnerScreenshot" xml:space="preserve">
+    <value>Skärmavbild</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotOptions" xml:space="preserve">
+    <value>Alternativ för skärmavbild och inspelning</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotSelection" xml:space="preserve">
+    <value>Skärmavbild av markering</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotToClipboard" xml:space="preserve">
+    <value>Skärmavbild till urklipp</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotTouchBar" xml:space="preserve">
+    <value>Skärmavbild av Touch Bar</value>
+  </data>
+  <data name="ShortcutOwnerSelectionScreenshotToClipboard" xml:space="preserve">
+    <value>Skärmavbild av markering till urklipp</value>
+  </data>
+  <data name="ShortcutOwnerSpaceLeft" xml:space="preserve">
+    <value>Flytta ett område åt vänster</value>
+  </data>
+  <data name="ShortcutOwnerSpaceRight" xml:space="preserve">
+    <value>Flytta ett område åt höger</value>
+  </data>
+  <data name="ShortcutOwnerSpotlightInFinder" xml:space="preserve">
+    <value>Spotlight i Finder</value>
+  </data>
+  <data name="ShortcutOwnerSwitchApps" xml:space="preserve">
+    <value>Byt program</value>
+  </data>
+  <data name="ShortcutOwnerTabFocusMode" xml:space="preserve">
+    <value>Ändra hur tabbtangenten flyttar fokus</value>
+  </data>
+  <data name="ShortcutsActionsText" xml:space="preserve">
+    <value>Åtgärder</value>
+  </data>
+  <data name="ShortcutsActiveApplicationProfile" xml:space="preserve">
+    <value>Aktiv programprofil · {name}</value>
+  </data>
+  <data name="ShortcutsApplicationPrefixHeading" xml:space="preserve">
+    <value>Programprefix</value>
+  </data>
+  <data name="ShortcutsCantSave" xml:space="preserve">
+    <value>Asura kan inte spara kortkommandona ännu. Lös eventuella konflikter och spara igen.</value>
+  </data>
+  <data name="ShortcutsCategoryText" xml:space="preserve">
+    <value>Kategori</value>
+  </data>
+  <data name="ShortcutsChangeSearchQueryChooseDescription" xml:space="preserve">
+    <value>Ändra sökfrågan eller välj en annan profil.</value>
+  </data>
+  <data name="ShortcutsClearApplicationPrefixAccessibleName" xml:space="preserve">
+    <value>Rensa programprefix</value>
+  </data>
+  <data name="ShortcutsClonePresetButton" xml:space="preserve">
+    <value>Klona förinställning</value>
+  </data>
+  <data name="ShortcutsClonePresetToEdit" xml:space="preserve">
+    <value>Välj Klona förinställning för att redigera en kopia av de inbyggda kortkommandona.</value>
+  </data>
+  <data name="ShortcutsClonedProfileName" xml:space="preserve">
+    <value>{name} (kopia)</value>
+  </data>
+  <data name="ShortcutsCommandText" xml:space="preserve">
+    <value>Kommando</value>
+  </data>
+  <data name="ShortcutsContextText" xml:space="preserve">
+    <value>Sammanhang</value>
+  </data>
+  <data name="ShortcutsDiscardChangesDetail" xml:space="preserve">
+    <value>De osparade kortkommandona, prefixet och konfliktlösningarna går förlorade.</value>
+  </data>
+  <data name="ShortcutsDiscardChangesHeading" xml:space="preserve">
+    <value>Ignorera ändringar av kortkommandon?</value>
+  </data>
+  <data name="ShortcutsFilterCommandsShortcutsWatermark" xml:space="preserve">
+    <value>Filtrera kommandon eller kortkommandon</value>
+  </data>
+  <data name="ShortcutsFilterKeyboardShortcutsAccessibleName" xml:space="preserve">
+    <value>Filtrera kortkommandon</value>
+  </data>
+  <data name="ShortcutsKeyboardShortcutProfileAccessibleName" xml:space="preserve">
+    <value>Kortkommandoprofil</value>
+  </data>
+  <data name="ShortcutsMsText" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="ShortcutsNewProfileUnsaved" xml:space="preserve">
+    <value>Den nya kortkommandoprofilen har inte sparats.</value>
+  </data>
+  <data name="ShortcutsNewestCustomApplicationProfileText" xml:space="preserve">
+    <value>Din senaste anpassade programprofil är aktiv. För att använda det tmux-liknande prefixet väljer du dess förinställning och klonar den.</value>
+  </data>
+  <data name="ShortcutsNoMatchingShortcutsHeading" xml:space="preserve">
+    <value>Inga matchande kortkommandon</value>
+  </data>
+  <data name="ShortcutsNoPrefix" xml:space="preserve">
+    <value>Inget prefix</value>
+  </data>
+  <data name="ShortcutsOnUnknownSequenceLabel" xml:space="preserve">
+    <value>Vid okänd sekvens</value>
+  </data>
+  <data name="ShortcutsPrefixSingleKeystroke" xml:space="preserve">
+    <value>Prefixet måste vara en enda tangenttryckning.</value>
+  </data>
+  <data name="ShortcutsPrefixTimeoutMillisecondsAccessibleName" xml:space="preserve">
+    <value>Tidsgräns för prefix i millisekunder</value>
+  </data>
+  <data name="ShortcutsPresetMissing" xml:space="preserve">
+    <value>Den inbyggda förinställningen för kortkommandon finns inte längre.</value>
+  </data>
+  <data name="ShortcutsPresetReadOnly" xml:space="preserve">
+    <value>Inbyggda förinställningar är skrivskyddade. Klona den här förinställningen för att anpassa den.</value>
+  </data>
+  <data name="ShortcutsProfileHeading" xml:space="preserve">
+    <value>Profil</value>
+  </data>
+  <data name="ShortcutsProfileMissing" xml:space="preserve">
+    <value>Den kortkommandoprofilen finns inte längre.</value>
+  </data>
+  <data name="ShortcutsProfileSaved" xml:space="preserve">
+    <value>Kortkommandoprofilen sparades.</value>
+  </data>
+  <data name="ShortcutsProfileStatePreset" xml:space="preserve">
+    <value>Förinställning</value>
+  </data>
+  <data name="ShortcutsProfileStateUnsaved" xml:space="preserve">
+    <value>Osparad</value>
+  </data>
+  <data name="ShortcutsRecordButton" xml:space="preserve">
+    <value>Spela in…</value>
+  </data>
+  <data name="ShortcutsRecordForCommandAccessibleName" xml:space="preserve">
+    <value>Spela in ett kortkommando för {command}</value>
+  </data>
+  <data name="ShortcutsRecordPrefixButton" xml:space="preserve">
+    <value>Spela in prefix…</value>
+  </data>
+  <data name="ShortcutsRecordUnbindResetCheckDescription" xml:space="preserve">
+    <value>Spela in, ta bort tilldelning, återställ och kontrollera program- och terminalkortkommandon. Kortkommandon med blockerande konflikter kan inte sparas.</value>
+  </data>
+  <data name="ShortcutsRepeatableLabel" xml:space="preserve">
+    <value>Upprepningsbart</value>
+  </data>
+  <data name="ShortcutsRepeatablePrefixAccessibleName" xml:space="preserve">
+    <value>Upprepningsbart prefix</value>
+  </data>
+  <data name="ShortcutsResetButton" xml:space="preserve">
+    <value>Återställ</value>
+  </data>
+  <data name="ShortcutsResetProfileButton" xml:space="preserve">
+    <value>Återställ profil</value>
+  </data>
+  <data name="ShortcutsResolveConflicts" xml:space="preserve">
+    <value>{count, plural, one {Lös # konflikt innan du sparar.} other {Lös # konflikter innan du sparar.}}</value>
+  </data>
+  <data name="ShortcutsRowStateActive" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="ShortcutsRowStateConflict" xml:space="preserve">
+    <value>Konflikt</value>
+  </data>
+  <data name="ShortcutsRowStateNeverFires" xml:space="preserve">
+    <value>Aktiveras aldrig</value>
+  </data>
+  <data name="ShortcutsRowStateUnbound" xml:space="preserve">
+    <value>Otilldelad</value>
+  </data>
+  <data name="ShortcutsSaveShortcutsButton" xml:space="preserve">
+    <value>Spara kortkommandon</value>
+  </data>
+  <data name="ShortcutsSelectPresetToClone" xml:space="preserve">
+    <value>Välj en inbyggd förinställning för kortkommandon att klona.</value>
+  </data>
+  <data name="ShortcutsSelectProfileBeforeSaving" xml:space="preserve">
+    <value>Välj en kortkommandoprofil innan du sparar.</value>
+  </data>
+  <data name="ShortcutsShortcutConflictsBlockSavingHeading" xml:space="preserve">
+    <value>Konflikter mellan kortkommandon blockerar sparning</value>
+  </data>
+  <data name="ShortcutsShortcutProfileLabel" xml:space="preserve">
+    <value>Kortkommandoprofil</value>
+  </data>
+  <data name="ShortcutsShortcutText" xml:space="preserve">
+    <value>Kortkommando</value>
+  </data>
+  <data name="ShortcutsShortcutsBlockingConflictsCantSavedDescription" xml:space="preserve">
+    <value>Kortkommandon med blockerande konflikter kan inte sparas.</value>
+  </data>
+  <data name="ShortcutsShortcutsCommandsVersionDoesntText" xml:space="preserve">
+    <value>Kortkommandon för kommandon som den här versionen inte känner till behålls, så att en äldre version aldrig raderar dem.</value>
+  </data>
+  <data name="ShortcutsShortcutsText" xml:space="preserve">
+    <value>Kortkommandon</value>
+  </data>
+  <data name="ShortcutsStatusText" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="ShortcutsTimeoutLabel" xml:space="preserve">
+    <value>Tidsgräns</value>
+  </data>
+  <data name="ShortcutsUnbindButton" xml:space="preserve">
+    <value>Ta bort tilldelning</value>
+  </data>
+  <data name="ShortcutsUnsavedChanges" xml:space="preserve">
+    <value>Osparade ändringar av kortkommandon.</value>
+  </data>
+  <data name="ShortcutsUnsavedShortcutsRemainEditorDescription" xml:space="preserve">
+    <value>Dina osparade kortkommandon finns kvar i redigeraren. Lös de markerade konflikterna och spara sedan samma utkast.</value>
+  </data>
+  <data name="ShortcutsUntilTimeoutPassesFurtherDescription" xml:space="preserve">
+    <value>Tills tidsgränsen löper ut fungerar ytterligare kortkommandon utan att du behöver trycka på prefixet igen.</value>
+  </data>
+  <data name="SlotCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Inga platser} one {# plats} other {# platser}}</value>
+  </data>
+  <data name="SnapshotCount" xml:space="preserve">
+    <value>{count, plural, one {# ögonblicksbild} other {# ögonblicksbilder}}</value>
+  </data>
+  <data name="StorageAlreadyEmpty" xml:space="preserve">
+    <value>Den valda apphanterade lagringen var redan tom.</value>
+  </data>
+  <data name="StorageAppManagedCacheLogsHeading" xml:space="preserve">
+    <value>Apphanterad cache och loggar</value>
+  </data>
+  <data name="StorageCacheDescription" xml:space="preserve">
+    <value>Tillfälliga filer lagrade på Asuras dedikerade cacheplats.</value>
+  </data>
+  <data name="StorageCacheTitle" xml:space="preserve">
+    <value>Apphanterad cache</value>
+  </data>
+  <data name="StorageCanceled" xml:space="preserve">
+    <value>Åtgärden för apphanterad lagring avbröts.</value>
+  </data>
+  <data name="StorageCanceledBeforeRemoval" xml:space="preserve">
+    <value>Åtgärden för apphanterad lagring avbröts innan några filer togs bort.</value>
+  </data>
+  <data name="StorageClearButton" xml:space="preserve">
+    <value>Rensa…</value>
+  </data>
+  <data name="StorageClearCacheAccessibleName" xml:space="preserve">
+    <value>Rensa Asuras apphanterade cache</value>
+  </data>
+  <data name="StorageClearFailed" xml:space="preserve">
+    <value>Asura kunde inte rensa de valda filerna. Försök igen.</value>
+  </data>
+  <data name="StorageClearLogsAccessibleName" xml:space="preserve">
+    <value>Rensa inaktiva programloggar för Asura</value>
+  </data>
+  <data name="StorageCleared" xml:space="preserve">
+    <value>Rensade {files} ({size}).</value>
+  </data>
+  <data name="StorageClearedReloading" xml:space="preserve">
+    <value>{status} Läser in aktuell metadata för apphanterad lagring…</value>
+  </data>
+  <data name="StorageClearing" xml:space="preserve">
+    <value>Rensar {name}…</value>
+  </data>
+  <data name="StorageClickRefreshSeeWhatDescription" xml:space="preserve">
+    <value>Klicka på Uppdatera för att se vad Asura har lagrat.</value>
+  </data>
+  <data name="StorageFilesAsuraKeepsOwnDescription" xml:space="preserve">
+    <value>Filer som Asura sparar i sina egna cache- och loggmappar. Loggen som används visas inte.</value>
+  </data>
+  <data name="StorageFilesTakeUp" xml:space="preserve">
+    <value>{count, plural, one {# fil tar upp totalt {size}.} other {# filer tar upp totalt {size}.}}</value>
+  </data>
+  <data name="StorageLoadFailed" xml:space="preserve">
+    <value>Asura kunde inte läsa in information om sina cacheminnen och loggar. Försök igen.</value>
+  </data>
+  <data name="StorageLoading" xml:space="preserve">
+    <value>Läser in metadata för apphanterad cache och loggar…</value>
+  </data>
+  <data name="StorageLoadingCacheLogDetailsHeading" xml:space="preserve">
+    <value>Läser in information om cache och loggar…</value>
+  </data>
+  <data name="StorageLogsDescription" xml:space="preserve">
+    <value>Loggar sparade från tidigare körningar av Asura. Den här versionen av Asura sparar ingen logg för den aktuella körningen.</value>
+  </data>
+  <data name="StorageLogsTitle" xml:space="preserve">
+    <value>Inaktiva programloggar</value>
+  </data>
+  <data name="StorageMetadataUnavailable" xml:space="preserve">
+    <value>Metadata för apphanterad cache och loggar är inte tillgänglig. Inga fler filer togs bort.</value>
+  </data>
+  <data name="StorageNothingListedYetHeading" xml:space="preserve">
+    <value>Inget listat ännu</value>
+  </data>
+  <data name="StorageNothingRemovedWhileAsuraDescription" xml:space="preserve">
+    <value>Ingenting tas bort medan Asura kontrollerar sin lagring.</value>
+  </data>
+  <data name="StorageNothingStored" xml:space="preserve">
+    <value>Inga apphanterade cachefiler eller inaktiva beständiga loggar finns lagrade.</value>
+  </data>
+  <data name="StorageNothingWasRemovedClickDescription" xml:space="preserve">
+    <value>Ingenting togs bort. Klicka på Uppdatera för att försöka igen.</value>
+  </data>
+  <data name="StoragePartialRemoval" xml:space="preserve">
+    <value>Tog bort {files}, men rensningen slutfördes inte. Uppdatera innan du försöker igen.</value>
+  </data>
+  <data name="StorageRefreshCacheLogListAccessibleName" xml:space="preserve">
+    <value>Uppdatera listan över cache och loggar</value>
+  </data>
+  <data name="StorageReloadFailed" xml:space="preserve">
+    <value>{status} Asura kunde inte läsa in aktuell information om sina cacheminnen och loggar. Uppdatera för att försöka igen.</value>
+  </data>
+  <data name="StorageSavedWorkspacesScreensConnectionsText" xml:space="preserve">
+    <value>Sparade arbetsytor, skärmar, anslutningar, hemligheter, historik, återställningsögonblicksbilder, terminalinnehåll, systemcacheminnen, felsökningsspår och den logg som används rensas aldrig här.</value>
+  </data>
+  <data name="StorageStatusAccessibleName" xml:space="preserve">
+    <value>Status för apphanterad lagring: {status}</value>
+  </data>
+  <data name="StorageStorageCouldntCheckedHeading" xml:space="preserve">
+    <value>Kunde inte kontrollera lagring</value>
+  </data>
+  <data name="StrokesOfMaximum" xml:space="preserve">
+    <value>{count, number} av {maximum, plural, one {# tangenttryckning} other {# tangenttryckningar}}</value>
+  </data>
+  <data name="SystemDefault" xml:space="preserve">
+    <value>Systemstandard</value>
+  </data>
+  <data name="SystemDefaultWithValue" xml:space="preserve">
+    <value>Systemstandard ({value})</value>
+  </data>
+  <data name="TabCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Inga flikar} one {# flik} other {# flikar}}</value>
+  </data>
+  <data name="TerminalAskBeforeClosingRunningSessionsLabel" xml:space="preserve">
+    <value>Fråga innan pågående sessioner stängs</value>
+  </data>
+  <data name="TerminalBellLabel" xml:space="preserve">
+    <value>Ljudsignal</value>
+  </data>
+  <data name="TerminalBlinkCursorLabel" xml:space="preserve">
+    <value>Blinkande markör</value>
+  </data>
+  <data name="TerminalClipboardReadLabel" xml:space="preserve">
+    <value>Läsning av urklipp</value>
+  </data>
+  <data name="TerminalClipboardWriteLabel" xml:space="preserve">
+    <value>Skrivning till urklipp</value>
+  </data>
+  <data name="TerminalCompatibilityLabel" xml:space="preserve">
+    <value>Kompatibilitet</value>
+  </data>
+  <data name="TerminalConnectionStartupSettingsLiveText" xml:space="preserve">
+    <value>Startinställningar för anslutningar sparas med varje sparad anslutning eller panel för sparad skärm; den här profilen styr endast terminalens beteende och rendering.</value>
+  </data>
+  <data name="TerminalContinuityHeading" xml:space="preserve">
+    <value>Kontinuitet</value>
+  </data>
+  <data name="TerminalCursorBufferHeading" xml:space="preserve">
+    <value>Markör och buffert</value>
+  </data>
+  <data name="TerminalCursorShapeLabel" xml:space="preserve">
+    <value>Markörform</value>
+  </data>
+  <data name="TerminalCustomizeTerminalBehaviorAppearanceDescription" xml:space="preserve">
+    <value>Anpassa terminalens beteende och utseende. Ändringar gäller för nya sessioner.</value>
+  </data>
+  <data name="TerminalEnableIMEInputLabel" xml:space="preserve">
+    <value>Aktivera IME-inmatning</value>
+  </data>
+  <data name="TerminalEndManagedRemoteSessionAccessibleName" xml:space="preserve">
+    <value>Avsluta hanterad fjärrsession</value>
+  </data>
+  <data name="TerminalEndSessionButton" xml:space="preserve">
+    <value>Avsluta session</value>
+  </data>
+  <data name="TerminalForgetButton" xml:space="preserve">
+    <value>Glöm</value>
+  </data>
+  <data name="TerminalForgetManagedRemoteSessionRecordAccessibleName" xml:space="preserve">
+    <value>Glöm posten för hanterad fjärrsession</value>
+  </data>
+  <data name="TerminalHowCaretDrawnHowDescription" xml:space="preserve">
+    <value>Hur markören ritas och hur mycket historik varje session behåller.</value>
+  </data>
+  <data name="TerminalInputSafetyHeading" xml:space="preserve">
+    <value>Inmatning och säkerhet</value>
+  </data>
+  <data name="TerminalIntegrationCompatibilityHeading" xml:space="preserve">
+    <value>Integrering och kompatibilitet</value>
+  </data>
+  <data name="TerminalManagedRemoteSessionsHeading" xml:space="preserve">
+    <value>Hanterade fjärrsessioner</value>
+  </data>
+  <data name="TerminalMultiplexSSHTerminalsLabel" xml:space="preserve">
+    <value>Multiplexera SSH-terminaler</value>
+  </data>
+  <data name="TerminalNewSSHTerminalsUseDescription" xml:space="preserve">
+    <value>Nya SSH-terminaler använder en apphanterad tmux-session, med GNU Screen som reserv. Om du kopplar från eller stänger Asura bevaras den; om du uttryckligen stänger panelen, fliken eller arbetsytan avslutas den.</value>
+  </data>
+  <data name="TerminalNoManagedRemoteSessionsText" xml:space="preserve">
+    <value>Inga hanterade fjärrsessioner</value>
+  </data>
+  <data name="TerminalOpenTerminalLinksLabel" xml:space="preserve">
+    <value>Öppna terminallänkar</value>
+  </data>
+  <data name="TerminalScrollbackLinesLabel" xml:space="preserve">
+    <value>Rader i rullningshistorik</value>
+  </data>
+  <data name="TerminalSessionsCreatedAsuraRemainDescription" xml:space="preserve">
+    <value>Sessioner som skapats av Asura finns kvar här tills du avslutar eller glömmer dem.</value>
+  </data>
+  <data name="TerminalShellIntegrationLabel" xml:space="preserve">
+    <value>Skalintegrering</value>
+  </data>
+  <data name="TerminalTerminalKeymapLabel" xml:space="preserve">
+    <value>Tangentmappning för terminal</value>
+  </data>
+  <data name="TerminalTerminalSettingsApplyNewSessionsDescription" xml:space="preserve">
+    <value>Terminalinställningar gäller för nya sessioner.</value>
+  </data>
+  <data name="TimeFormatLabel" xml:space="preserve">
+    <value>Tidsformat</value>
+  </data>
+  <data name="TipAddPanel" xml:space="preserve">
+    <value>Lägg till panel</value>
+  </data>
+  <data name="TipCloseTab" xml:space="preserve">
+    <value>Stäng flik</value>
+  </data>
+  <data name="TipNewTab" xml:space="preserve">
+    <value>Ny flik</value>
+  </data>
+  <data name="TipRunStatement" xml:space="preserve">
+    <value>Kör satsen</value>
+  </data>
+  <data name="TipToggleAgentPanel" xml:space="preserve">
+    <value>Visa eller dölj agentpanelen</value>
+  </data>
+  <data name="TwelveHour" xml:space="preserve">
+    <value>12-timmars</value>
+  </data>
+  <data name="TwentyFourHour" xml:space="preserve">
+    <value>24-timmars</value>
+  </data>
+  <data name="VaultDpapiStatus" xml:space="preserve">
+    <value>Inloggningsuppgifterna är krypterade för ditt Windows-användarkonto.</value>
+  </data>
+  <data name="VaultDpapiUnavailable" xml:space="preserve">
+    <value>Windows DPAPI-valvet är endast tillgängligt på Windows.</value>
+  </data>
+  <data name="VaultInstallSecretTool" xml:space="preserve">
+    <value>För att lagra lösenord i {store} måste du installera kommandot secret-tool från libsecret och sedan starta om Asura.</value>
+  </data>
+  <data name="VaultKeychainUnavailable" xml:space="preserve">
+    <value>Keychain Services är endast tillgängligt på macOS.</value>
+  </data>
+  <data name="VaultMemoryOnlyStatus" xml:space="preserve">
+    <value>Inloggningsuppgifterna är endast tillgängliga för den aktuella processen och sparas inte efter en omstart.</value>
+  </data>
+  <data name="VaultOpenFailed" xml:space="preserve">
+    <value>Asura kunde inte öppna {store}. Starta om Asura och försök igen.</value>
+  </data>
+  <data name="VaultPassphraseStatus" xml:space="preserve">
+    <value>Inloggningsuppgifterna är krypterade med din lösenfras för valvet.</value>
+  </data>
+  <data name="VaultPlatformUnsupported" xml:space="preserve">
+    <value>Asura kan inte lagra lösenord och nycklar på det här operativsystemet.</value>
+  </data>
+  <data name="VaultSecretServiceUnavailable" xml:space="preserve">
+    <value>Secret Service kräver Linux och en tillgänglig körbar fil för secret-tool.</value>
+  </data>
+  <data name="VaultStoredInLoginStatus" xml:space="preserve">
+    <value>Inloggningsuppgifterna lagras i {store} för din inloggning.</value>
+  </data>
+  <data name="VaultStoredInStatus" xml:space="preserve">
+    <value>Inloggningsuppgifterna lagras i {store}.</value>
+  </data>
+  <data name="VaultWindowsOnly" xml:space="preserve">
+    <value>{store} är endast tillgängligt på Windows.</value>
+  </data>
+  <data name="WarningCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Inga varningar} one {# varning} other {# varningar}}</value>
+  </data>
+  <data name="WorkspacesAsuraUsesAppleContainerText" xml:space="preserve">
+    <value>Asura använder Apple container på den här Mac-datorn för att köra varje isolerad arbetsyta i sin egen beständiga miljö. Installera och starta Apple container och starta sedan om Asura.</value>
+  </data>
+  <data name="WorkspacesCustomAIButton" xml:space="preserve">
+    <value>Anpassad AI</value>
+  </data>
+  <data name="WorkspacesCustomNetworkButton" xml:space="preserve">
+    <value>Anpassat nätverk</value>
+  </data>
+  <data name="WorkspacesDeleteSavedScreenTooltip" xml:space="preserve">
+    <value>Ta bort sparad skärm</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedSavedScreenAccessibleName" xml:space="preserve">
+    <value>Ta bort vald sparad skärm</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedWorkspaceAccessibleName" xml:space="preserve">
+    <value>Ta bort vald arbetsyta</value>
+  </data>
+  <data name="WorkspacesDeleteWorkspaceTooltip" xml:space="preserve">
+    <value>Ta bort arbetsyta</value>
+  </data>
+  <data name="WorkspacesDismissButton" xml:space="preserve">
+    <value>Avfärda</value>
+  </data>
+  <data name="WorkspacesDismissSavedScreenDeleteNoticeAccessibleName" xml:space="preserve">
+    <value>Avfärda meddelandet om borttagen sparad skärm</value>
+  </data>
+  <data name="WorkspacesEditLayoutAccessibleName" xml:space="preserve">
+    <value>Redigera layouten {name}</value>
+  </data>
+  <data name="WorkspacesEditScreenAccessibleName" xml:space="preserve">
+    <value>Redigera den sparade skärmen {name}</value>
+  </data>
+  <data name="WorkspacesEditWorkspaceAccessibleName" xml:space="preserve">
+    <value>Redigera arbetsytan {name}</value>
+  </data>
+  <data name="WorkspacesExportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>Exportera din Asura-konfiguration</value>
+  </data>
+  <data name="WorkspacesExportButton" xml:space="preserve">
+    <value>Exportera…</value>
+  </data>
+  <data name="WorkspacesExportImportConnectionsScreensDescription" xml:space="preserve">
+    <value>Exportera eller importera anslutningar, skärmar, layouter, profiler, teman och kortkommandon som en enda JSON-fil.</value>
+  </data>
+  <data name="WorkspacesExportImportHeading" xml:space="preserve">
+    <value>Exportera och importera</value>
+  </data>
+  <data name="WorkspacesHasAISettingsOwnTooltip" xml:space="preserve">
+    <value>Använder egna AI-inställningar i stället för appens standardinställningar</value>
+  </data>
+  <data name="WorkspacesHasNetworkSettingsOwnTooltip" xml:space="preserve">
+    <value>Använder egna nätverksinställningar i stället för appens standardinställningar</value>
+  </data>
+  <data name="WorkspacesImportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>Importera en Asura-konfiguration</value>
+  </data>
+  <data name="WorkspacesImportButton" xml:space="preserve">
+    <value>Importera…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerButton" xml:space="preserve">
+    <value>Installera Apple container…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerEnableTitle" xml:space="preserve">
+    <value>Installera Apple container för att aktivera isolering av arbetsytor</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerRuntimeAccessibleName" xml:space="preserve">
+    <value>Installera körmiljön för Apple container</value>
+  </data>
+  <data name="WorkspacesIsolatedText" xml:space="preserve">
+    <value>Isolerad</value>
+  </data>
+  <data name="WorkspacesIsolatedWorkspaceAccessibleName" xml:space="preserve">
+    <value>{name} är isolerad</value>
+  </data>
+  <data name="WorkspacesLayoutCantSave" xml:space="preserve">
+    <value>Asura kan inte spara layouten ännu. Kontrollera att varje plats har en position i rutnätet och spara sedan igen.</value>
+  </data>
+  <data name="WorkspacesLayoutChangesPending" xml:space="preserve">
+    <value>Spara eller ignorera de aktuella layoutändringarna först.</value>
+  </data>
+  <data name="WorkspacesLayoutDefaultName" xml:space="preserve">
+    <value>Layout</value>
+  </data>
+  <data name="WorkspacesLayoutDesignerButton" xml:space="preserve">
+    <value>Layoutdesigner…</value>
+  </data>
+  <data name="WorkspacesLayoutGridRange" xml:space="preserve">
+    <value>Antalet rader och kolumner i layouten måste vara mellan ett och fyra.</value>
+  </data>
+  <data name="WorkspacesLayoutMissing" xml:space="preserve">
+    <value>Den layouten finns inte längre.</value>
+  </data>
+  <data name="WorkspacesLayoutsHeading" xml:space="preserve">
+    <value>Layouter</value>
+  </data>
+  <data name="WorkspacesManageSavedWorkspacesScreensDescription" xml:space="preserve">
+    <value>Hantera sparade arbetsytor, skärmarna som de öppnar och startlayouter.</value>
+  </data>
+  <data name="WorkspacesMoveAsuraSetupLabel" xml:space="preserve">
+    <value>Flytta din Asura-konfiguration</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenAccessibleName" xml:space="preserve">
+    <value>Ny sparad skärm</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenTooltip" xml:space="preserve">
+    <value>Ny sparad skärm…</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceAccessibleName" xml:space="preserve">
+    <value>Ny arbetsyta</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceTooltip" xml:space="preserve">
+    <value>Ny arbetsyta…</value>
+  </data>
+  <data name="WorkspacesNoLayoutsHeading" xml:space="preserve">
+    <value>Inga layouter</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerFirst" xml:space="preserve">
+    <value>Öppna layoutdesignern innan du sparar en layout.</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerMakeOneDescription" xml:space="preserve">
+    <value>Öppna Layoutdesignern för att skapa en.</value>
+  </data>
+  <data name="WorkspacesOwnAiAccessibleName" xml:space="preserve">
+    <value>{name} har egna AI-inställningar</value>
+  </data>
+  <data name="WorkspacesOwnNetworkAccessibleName" xml:space="preserve">
+    <value>{name} har egna nätverksinställningar</value>
+  </data>
+  <data name="WorkspacesReopenTabsPanelsConnectionsDescription" xml:space="preserve">
+    <value>Öppna flikarna, panelerna, anslutningarna och platserna från föregående session igen.</value>
+  </data>
+  <data name="WorkspacesRestoreSavedScreenJustDeletedHelpText" xml:space="preserve">
+    <value>Återställ den sparade skärmen som du just tog bort.</value>
+  </data>
+  <data name="WorkspacesRestoreSessionsOnStartLabel" xml:space="preserve">
+    <value>Återställ sessioner vid start</value>
+  </data>
+  <data name="WorkspacesRunsOwnPersistentEnvironmentTooltip" xml:space="preserve">
+    <value>Körs i sin egen beständiga miljö</value>
+  </data>
+  <data name="WorkspacesSavedScreensHeading" xml:space="preserve">
+    <value>Sparade skärmar</value>
+  </data>
+  <data name="WorkspacesStartupHeading" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="WorkspacesUndoBringsBackSavedHelpText" xml:space="preserve">
+    <value>Ångra tar tillbaka den sparade skärmen exakt som den var. Flikar som redan visar den ändras inte.</value>
+  </data>
+  <data name="WorkspacesUndoButton" xml:space="preserve">
+    <value>Ångra</value>
+  </data>
+  <data name="WorkspacesUndoDeletedSavedScreenAccessibleName" xml:space="preserve">
+    <value>Ångra borttagning av sparad skärm</value>
+  </data>
+  <data name="WorkspacesWorkspacesHeading" xml:space="preserve">
+    <value>Arbetsytor</value>
+  </data>
+</root>

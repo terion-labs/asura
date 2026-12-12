@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AgentAnnouncementsName" xml:space="preserve">
+    <value>Oznámení AI agenta</value>
+  </data>
+  <data name="AgentChooseTerminals" xml:space="preserve">
+    <value>{max, plural, one {Vyberte z tohoto pracovního prostoru 1 terminál.} few {Vyberte z tohoto pracovního prostoru 1 až # terminály.} other {Vyberte z tohoto pracovního prostoru 1 až # terminálů.}}</value>
+  </data>
+  <data name="AgentScopeActivePanel" xml:space="preserve">
+    <value>Aktivní panel</value>
+  </data>
+  <data name="AgentScopeCurrentTab" xml:space="preserve">
+    <value>Aktuální karta</value>
+  </data>
+  <data name="AgentScopeSelectedTerminals" xml:space="preserve">
+    <value>Vybrané terminály</value>
+  </data>
+  <data name="AgentScopeUnavailable" xml:space="preserve">
+    <value>Vybraný rozsah agenta není dostupný.</value>
+  </data>
+  <data name="AgentScopeWorkspace" xml:space="preserve">
+    <value>Pracovní prostor</value>
+  </data>
+  <data name="AgentSelectAtLeastOne" xml:space="preserve">
+    <value>Před odesláním vyberte alespoň jeden připojený terminál.</value>
+  </data>
+  <data name="AgentSelectNoMore" xml:space="preserve">
+    <value>{max, plural, one {Vyberte nejvýše # terminál.} few {Vyberte nejvýše # terminály.} other {Vyberte nejvýše # terminálů.}}</value>
+  </data>
+  <data name="AgentSelectedCount" xml:space="preserve">
+    <value>{count, plural, one {# vybraný} few {# vybrané} other {# vybraných}}</value>
+  </data>
+  <data name="AgentSelectionStale" xml:space="preserve">
+    <value>Některý z vybraných terminálů už není připojen. Před odesláním výběr zkontrolujte.</value>
+  </data>
+  <data name="AgentTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, one {Vybrán # terminál. Výběr se při spuštění uzamkne.} few {Vybrány # terminály. Výběr se při spuštění uzamkne.} other {Vybráno # terminálů. Výběr se při spuštění uzamkne.}}</value>
+  </data>
+  <data name="AgentWorkingInPanel" xml:space="preserve">
+    <value>V tomto panelu pracuje AI agent</value>
+  </data>
+  <data name="AnsiBlack" xml:space="preserve">
+    <value>Černá</value>
+  </data>
+  <data name="AnsiBlue" xml:space="preserve">
+    <value>Modrá</value>
+  </data>
+  <data name="AnsiCyan" xml:space="preserve">
+    <value>Azurová</value>
+  </data>
+  <data name="AnsiGreen" xml:space="preserve">
+    <value>Zelená</value>
+  </data>
+  <data name="AnsiMagenta" xml:space="preserve">
+    <value>Purpurová</value>
+  </data>
+  <data name="AnsiRed" xml:space="preserve">
+    <value>Červená</value>
+  </data>
+  <data name="AnsiWhite" xml:space="preserve">
+    <value>Bílá</value>
+  </data>
+  <data name="AnsiYellow" xml:space="preserve">
+    <value>Žlutá</value>
+  </data>
+  <data name="BackgroundColorInvalid" xml:space="preserve">
+    <value>Zadejte barvu pozadí jako šest hexadecimálních číslic, například #1E1E2E.</value>
+  </data>
+  <data name="BlankLine" xml:space="preserve">
+    <value>Prázdný řádek</value>
+  </data>
+  <data name="CancelConnection" xml:space="preserve">
+    <value>Zrušit připojení</value>
+  </data>
+  <data name="CancelReconnect" xml:space="preserve">
+    <value>Zrušit opětovné připojení</value>
+  </data>
+  <data name="CanceledDetail" xml:space="preserve">
+    <value>Terminál je stále odpojený. Až budete připraveni, zkuste to znovu.</value>
+  </data>
+  <data name="CannotClearScrollback" xml:space="preserve">
+    <value>Tento terminál nemůže vymazat svou historii výstupu.</value>
+  </data>
+  <data name="CatalogKeymapMissing" xml:space="preserve">
+    <value>Vybrané rozložení kláves terminálu již neexistuje. Zvolte jiné rozložení kláves.</value>
+  </data>
+  <data name="ChooseConnectionToStart" xml:space="preserve">
+    <value>Zvolte připojení pro spuštění terminálu.</value>
+  </data>
+  <data name="ChooseFont" xml:space="preserve">
+    <value>Vyberte písmo.</value>
+  </data>
+  <data name="ChooseSavedConnection" xml:space="preserve">
+    <value>Pro spuštění této karty vyberte uložené připojení z výběru.</value>
+  </data>
+  <data name="ClipboardAllow" xml:space="preserve">
+    <value>Povolit</value>
+  </data>
+  <data name="ClipboardDeny" xml:space="preserve">
+    <value>Odmítnout</value>
+  </data>
+  <data name="ClipboardEmptyOrOff" xml:space="preserve">
+    <value>Schránka je prázdná, nebo je pro tento terminál v Nastavení vypnuto čtení ze schránky.</value>
+  </data>
+  <data name="ClipboardWriteDetail" xml:space="preserve">
+    <value>Spuštěný program v terminálu chce nahradit text ve vaší schránce.</value>
+  </data>
+  <data name="ClipboardWriteHeading" xml:space="preserve">
+    <value>Povolit zápis do schránky?</value>
+  </data>
+  <data name="CloseFindTip" xml:space="preserve">
+    <value>Zavřít panel hledání ({key})</value>
+  </data>
+  <data name="CommandNotAvailable" xml:space="preserve">
+    <value>Tento příkaz není v této verzi aplikace Asura dostupný.</value>
+  </data>
+  <data name="CommandNotInTerminal" xml:space="preserve">
+    <value>Příkaz {command} zatím není v terminálu dostupný.</value>
+  </data>
+  <data name="CommandStatusName" xml:space="preserve">
+    <value>Stav příkazu v terminálu</value>
+  </data>
+  <data name="ConfigureAgentModels" xml:space="preserve">
+    <value>Nakonfigurujte hlavní, kompakční a titulkový model v nastavení AI.</value>
+  </data>
+  <data name="ConnectedDetail" xml:space="preserve">
+    <value>Relace terminálu je aktivní.</value>
+  </data>
+  <data name="ConnectedStatus" xml:space="preserve">
+    <value>Připojeno</value>
+  </data>
+  <data name="ConnectionCanceledStatus" xml:space="preserve">
+    <value>Připojení zrušeno</value>
+  </data>
+  <data name="ConnectionFailedStatus" xml:space="preserve">
+    <value>Připojení se nezdařilo</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Připojení k terminálu se nezdařilo</value>
+  </data>
+  <data name="ConnectionUnavailableStatus" xml:space="preserve">
+    <value>Připojení není dostupné</value>
+  </data>
+  <data name="ContainerShellName" xml:space="preserve">
+    <value>Shell kontejneru</value>
+  </data>
+  <data name="ContinuityCleanupPending" xml:space="preserve">
+    <value>Čeká na vyčištění</value>
+  </data>
+  <data name="ContinuityConnectionUnavailable" xml:space="preserve">
+    <value>Připojení pro tuto spravovanou vzdálenou relaci není dostupné.</value>
+  </data>
+  <data name="ContinuityDetachedOrActive" xml:space="preserve">
+    <value>Odpojená nebo aktivní</value>
+  </data>
+  <data name="ContinuityEnabled" xml:space="preserve">
+    <value>Kontinuita zapnuta</value>
+  </data>
+  <data name="ContinuityLoadFailed" xml:space="preserve">
+    <value>Asura nemohla načíst nastavení kontinuity terminálu. Zavřete Nastavení a otevřete jej znovu.</value>
+  </data>
+  <data name="ContinuitySaveFailed" xml:space="preserve">
+    <value>Asura nemohla uložit nastavení kontinuity terminálu. Zkuste to znovu.</value>
+  </data>
+  <data name="ContinuityUnavailable" xml:space="preserve">
+    <value>Kontinuita terminálu není dostupná</value>
+  </data>
+  <data name="ContrastAnsi" xml:space="preserve">
+    <value>{count, plural, one {# barva ANSI má oproti pozadí kontrast nižší než 4,5:1} few {# barvy ANSI mají oproti pozadí kontrast nižší než 4,5:1} other {# barev ANSI má oproti pozadí kontrast nižší než 4,5:1}}</value>
+  </data>
+  <data name="ContrastCursor" xml:space="preserve">
+    <value>kurzor má {ratio}:1; doporučeno je 3:1</value>
+  </data>
+  <data name="ContrastSelectedText" xml:space="preserve">
+    <value>vybraný text má {ratio}:1; doporučeno je 4,5:1</value>
+  </data>
+  <data name="ContrastSelectionEdge" xml:space="preserve">
+    <value>okraj výběru má {ratio}:1; doporučeno je 3:1</value>
+  </data>
+  <data name="ContrastText" xml:space="preserve">
+    <value>text má {ratio}:1; doporučeno je 4,5:1</value>
+  </data>
+  <data name="ContrastWarning" xml:space="preserve">
+    <value>Upozornění na kontrast: {warnings}.</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Zkopírováno</value>
+  </data>
+  <data name="CopyModeHint" xml:space="preserve">
+    <value>Režim kopírování: {up} {down} pohyb  ·  {selectUp} {selectDown} výběr řádků  ·  {copyKey} zkopíruje  ·  {exitKey} ukončí</value>
+  </data>
+  <data name="CopyModeOff" xml:space="preserve">
+    <value>Režim kopírování vypnut</value>
+  </data>
+  <data name="CopyModeOn" xml:space="preserve">
+    <value>Režim kopírování. {line}</value>
+  </data>
+  <data name="CopyTurnedOff" xml:space="preserve">
+    <value>Kopírování do schránky je pro tento terminál v Nastavení vypnuto.</value>
+  </data>
+  <data name="CredentialDeliveryUnavailable" xml:space="preserve">
+    <value>Předávání přihlašovacích údajů není dostupné</value>
+  </data>
+  <data name="CredentialDeliveryUnavailableDetail" xml:space="preserve">
+    <value>Uložené heslo je připraveno, ale tato verze aplikace Asura ho nemůže předat SSH terminálu bez jeho odhalení. Test připojení v Nastavení se s ním ale i nadále přihlásí.</value>
+  </data>
+  <data name="CursorColorInvalid" xml:space="preserve">
+    <value>Zadejte barvu kurzoru jako šest hexadecimálních číslic, například #1E1E2E.</value>
+  </data>
+  <data name="DismissWithEscape" xml:space="preserve">
+    <value>Skryjte panel jeho globální zkratkou, klávesou {closeKey} nebo Escape.</value>
+  </data>
+  <data name="DismissWithoutEscape" xml:space="preserve">
+    <value>Skryjte panel jeho globální zkratkou nebo klávesou {closeKey}. Klávesa Escape se předá terminálu.</value>
+  </data>
+  <data name="DisplayActiveWindow" xml:space="preserve">
+    <value>Aktivní okno</value>
+  </data>
+  <data name="DisplayAsuraWindow" xml:space="preserve">
+    <value>Okno aplikace Asura</value>
+  </data>
+  <data name="DisplayPrimary" xml:space="preserve">
+    <value>Hlavní monitor</value>
+  </data>
+  <data name="FindInTerminalName" xml:space="preserve">
+    <value>Hledat v terminálu</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>Shoda {ordinal, number} z {count, number}</value>
+  </data>
+  <data name="FindMatchOrdinalTruncated" xml:space="preserve">
+    <value>Shoda {ordinal, number} z {count, number} (hledání zkráceno)</value>
+  </data>
+  <data name="FindNextTip" xml:space="preserve">
+    <value>Další shoda ({key} nebo {returnKey})</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Žádné shody</value>
+  </data>
+  <data name="FindNoMatchesInPart" xml:space="preserve">
+    <value>V prohledané části nebyly nalezeny žádné shody</value>
+  </data>
+  <data name="FindNotAvailable" xml:space="preserve">
+    <value>Hledání není pro tento terminál dostupné.</value>
+  </data>
+  <data name="FindPreviousTip" xml:space="preserve">
+    <value>Předchozí shoda ({key} nebo {returnKey})</value>
+  </data>
+  <data name="FindQueryTooLong" xml:space="preserve">
+    <value>Hledání je omezeno na {count, plural, one {# znak} few {# znaky} other {# znaků}}.</value>
+  </data>
+  <data name="FindResultName" xml:space="preserve">
+    <value>Výsledek hledání</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Hledání…</value>
+  </data>
+  <data name="FindUnavailable" xml:space="preserve">
+    <value>Hledání není pro tento terminál dostupné.</value>
+  </data>
+  <data name="FindWatermark" xml:space="preserve">
+    <value>Hledat</value>
+  </data>
+  <data name="FontNameOneLine" xml:space="preserve">
+    <value>Název písma se musí vejít na jeden řádek. Vyberte písmo znovu.</value>
+  </data>
+  <data name="FontSizeRange" xml:space="preserve">
+    <value>Zvolte velikost písma od 6 do 96 bodů.</value>
+  </data>
+  <data name="HideQuickTerminal" xml:space="preserve">
+    <value>Skrýt Rychlý terminál</value>
+  </data>
+  <data name="InteractiveTerminalHelp" xml:space="preserve">
+    <value>Vstup a výstup terminálu pro aktivní panel. Změny stavu terminálu jsou oznamovány nenásilně.</value>
+  </data>
+  <data name="InteractiveTerminalName" xml:space="preserve">
+    <value>Interaktivní terminál</value>
+  </data>
+  <data name="KeySequenceUnassigned" xml:space="preserve">
+    <value>Tato klávesová sekvence není přiřazena žádnému příkazu.</value>
+  </data>
+  <data name="KeymapMissing" xml:space="preserve">
+    <value>{name} (chybí)</value>
+  </data>
+  <data name="LeaveCopyModeToType" xml:space="preserve">
+    <value>Chcete-li do terminálu psát nebo vkládat, opusťte režim kopírování.</value>
+  </data>
+  <data name="LineHeightRange" xml:space="preserve">
+    <value>Zvolte výšku řádku od 0,8 do 3.</value>
+  </data>
+  <data name="LinkAddressName" xml:space="preserve">
+    <value>Adresa odkazu</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>Vymazat historii výstupu</value>
+  </data>
+  <data name="MenuFind" xml:space="preserve">
+    <value>Hledat…</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>Rozdělit dolů</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>Rozdělit doprava</value>
+  </data>
+  <data name="MillisecondsUnit" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="MultiplexerAlreadyEnded" xml:space="preserve">
+    <value>Vzdálená relace multiplexeru již skončila.</value>
+  </data>
+  <data name="MultiplexerSshOnly" xml:space="preserve">
+    <value>Spravované relace multiplexeru mohou hostit pouze SSH terminály.</value>
+  </data>
+  <data name="MultiplexerTerminated" xml:space="preserve">
+    <value>Vzdálená relace multiplexeru byla ukončena.</value>
+  </data>
+  <data name="MultiplexerUnreachable" xml:space="preserve">
+    <value>Vzdálenou relaci se nepodařilo kontaktovat. Asura zkusí vyčištění znovu ze sekce Spravované vzdálené relace.</value>
+  </data>
+  <data name="NewLinesEndingWith" xml:space="preserve">
+    <value>{count, plural, one {# nový řádek končící: {text}} few {# nové řádky končící: {text}} other {# nových řádků končících: {text}}}</value>
+  </data>
+  <data name="NextMatch" xml:space="preserve">
+    <value>Další shoda</value>
+  </data>
+  <data name="NoConnectedTerminals" xml:space="preserve">
+    <value>V Rychlém terminálu nejsou dostupné žádné připojené relace terminálu.</value>
+  </data>
+  <data name="NoConnection" xml:space="preserve">
+    <value>Bez připojení</value>
+  </data>
+  <data name="NoProfileToEdit" xml:space="preserve">
+    <value>K úpravě není dostupný žádný profil terminálu.</value>
+  </data>
+  <data name="NoSelection" xml:space="preserve">
+    <value>Není vybrán žádný text terminálu.</value>
+  </data>
+  <data name="NoSelectionMouse" xml:space="preserve">
+    <value>Není vybrán žádný text terminálu. Pokud spuštěná aplikace zpracovává myš, podržte při tažení klávesu Shift.</value>
+  </data>
+  <data name="NotReadyToSelect" xml:space="preserve">
+    <value>Terminál ještě není připraven na výběr textu.</value>
+  </data>
+  <data name="NothingToCopy" xml:space="preserve">
+    <value>Není co zkopírovat</value>
+  </data>
+  <data name="OpenLinkName" xml:space="preserve">
+    <value>Otevřít odkaz</value>
+  </data>
+  <data name="OpenLinkPrompt" xml:space="preserve">
+    <value>Otevřít tento odkaz?</value>
+  </data>
+  <data name="OpenTerminalBeforeAgent" xml:space="preserve">
+    <value>Před odesláním požadavku agentovi otevřete terminál.</value>
+  </data>
+  <data name="OutputName" xml:space="preserve">
+    <value>Výstup terminálu</value>
+  </data>
+  <data name="OutputReadOnly" xml:space="preserve">
+    <value>Výstup terminálu je pouze pro čtení. Pište pro odeslání vstupu do relace.</value>
+  </data>
+  <data name="PaletteInvalid" xml:space="preserve">
+    <value>Před uložením této palety zadejte platné šesticiferné hodnoty RGB.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Relace terminálu: {status}</value>
+  </data>
+  <data name="PinAgentPanel" xml:space="preserve">
+    <value>Připnout k rozvržení Rychlého terminálu</value>
+  </data>
+  <data name="PlanReadyDetail" xml:space="preserve">
+    <value>Plán připojení je připraven.</value>
+  </data>
+  <data name="PlatformDefaults" xml:space="preserve">
+    <value>Výchozí hodnoty platformy</value>
+  </data>
+  <data name="PrepareFailedDetail" xml:space="preserve">
+    <value>Asura nemohla připravit připojení. Zkuste to znovu.</value>
+  </data>
+  <data name="PreparingConnection" xml:space="preserve">
+    <value>Příprava připojení…</value>
+  </data>
+  <data name="PreparingConnectionStatus" xml:space="preserve">
+    <value>Příprava připojení</value>
+  </data>
+  <data name="PreparingQuickTerminal" xml:space="preserve">
+    <value>Příprava Rychlého terminálu</value>
+  </data>
+  <data name="PreviousMatch" xml:space="preserve">
+    <value>Předchozí shoda</value>
+  </data>
+  <data name="ProceedWithoutContinuity" xml:space="preserve">
+    <value>Pokračovat bez kontinuity</value>
+  </data>
+  <data name="ProfileSaveRefused" xml:space="preserve">
+    <value>Asura nemohla uložit profil terminálu s těmito nastaveními. Zkontrolujte písmo, velikosti a barvy a zkuste to znovu.</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Příprava terminálu</value>
+  </data>
+  <data name="ProgressCompleted" xml:space="preserve">
+    <value>Připojení připraveno</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Testování koncového bodu</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Ověřování připojení</value>
+  </data>
+  <data name="QuickTerminal" xml:space="preserve">
+    <value>Rychlý terminál</value>
+  </data>
+  <data name="QuickTerminalActivationDescription" xml:space="preserve">
+    <value>Klávesová zkratka, která zobrazí nebo skryje Rychlý terminál z libovolné aplikace.</value>
+  </data>
+  <data name="QuickTerminalActivationHeading" xml:space="preserve">
+    <value>Aktivace</value>
+  </data>
+  <data name="QuickTerminalAnimateDescription" xml:space="preserve">
+    <value>Plynule vysunout a zasunout panel místo okamžitého zobrazení.</value>
+  </data>
+  <data name="QuickTerminalAnimateLabel" xml:space="preserve">
+    <value>Animovat vysouvání</value>
+  </data>
+  <data name="QuickTerminalAnimateName" xml:space="preserve">
+    <value>Animovat Rychlý terminál</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationDescription" xml:space="preserve">
+    <value>Doba vysunutí v milisekundách, když je zapnutý pohyb.</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationLabel" xml:space="preserve">
+    <value>Délka animace</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationName" xml:space="preserve">
+    <value>Délka animace Rychlého terminálu</value>
+  </data>
+  <data name="QuickTerminalBackgroundDescription" xml:space="preserve">
+    <value>Jak moc je přes Rychlý terminál vidět plocha.</value>
+  </data>
+  <data name="QuickTerminalBackgroundHeading" xml:space="preserve">
+    <value>Pozadí</value>
+  </data>
+  <data name="QuickTerminalBlurNote" xml:space="preserve">
+    <value>Některé platformy podporují pouze zapnutí nebo vypnutí rozostření, takže Asura použije uložený poloměr na nejbližší podporované úrovni.</value>
+  </data>
+  <data name="QuickTerminalConnectFailed" xml:space="preserve">
+    <value>Asura nemohla připojit Rychlý terminál. Zkontrolujte jeho připojení v Nastavení a zkuste to znovu.</value>
+  </data>
+  <data name="QuickTerminalDisplayDescription" xml:space="preserve">
+    <value>Vyberte, na kterém monitoru se panel zobrazí a jakou část jeho pracovní plochy zabere.</value>
+  </data>
+  <data name="QuickTerminalDisplayHeading" xml:space="preserve">
+    <value>Monitor a velikost</value>
+  </data>
+  <data name="QuickTerminalDisplayName" xml:space="preserve">
+    <value>Monitor Rychlého terminálu</value>
+  </data>
+  <data name="QuickTerminalEscapeHides" xml:space="preserve">
+    <value>Escape skryje Rychlý terminál</value>
+  </data>
+  <data name="QuickTerminalEscapeHidesDescription" xml:space="preserve">
+    <value>Skryje panel klávesou Escape. Když je vypnuto, předá se Escape programu v terminálu, například vim nebo less.</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutLabel" xml:space="preserve">
+    <value>Globální zkratka</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutName" xml:space="preserve">
+    <value>Globální zkratka Rychlého terminálu</value>
+  </data>
+  <data name="QuickTerminalHeightDescription" xml:space="preserve">
+    <value>Procento pracovní plochy vybraného monitoru.</value>
+  </data>
+  <data name="QuickTerminalHeightLabel" xml:space="preserve">
+    <value>Výška panelu</value>
+  </data>
+  <data name="QuickTerminalHeightName" xml:space="preserve">
+    <value>Výška panelu Rychlého terminálu</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossDescription" xml:space="preserve">
+    <value>Skryje panel, když se fokus přesune do jiné aplikace.</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossLabel" xml:space="preserve">
+    <value>Skrýt při ztrátě fokusu</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossName" xml:space="preserve">
+    <value>Skrýt Rychlý terminál při ztrátě fokusu</value>
+  </data>
+  <data name="QuickTerminalKeepSessionDescription" xml:space="preserve">
+    <value>Zachová terminál a historii výstupu mezi otevřeními. Vypnutím se příště spustí nový shell.</value>
+  </data>
+  <data name="QuickTerminalKeepSessionLabel" xml:space="preserve">
+    <value>Zachovat relaci terminálu</value>
+  </data>
+  <data name="QuickTerminalKeepSessionName" xml:space="preserve">
+    <value>Zachovat relaci Rychlého terminálu</value>
+  </data>
+  <data name="QuickTerminalMotionDescription" xml:space="preserve">
+    <value>Určuje, jak se panel zobrazuje, skrývá a jak uchovává svou relaci terminálu.</value>
+  </data>
+  <data name="QuickTerminalMotionHeading" xml:space="preserve">
+    <value>Pohyb a chování</value>
+  </data>
+  <data name="QuickTerminalOpacityDescription" xml:space="preserve">
+    <value>Krytí pozadí terminálu; text, kurzor i ovládací prvky zůstávají ostré.</value>
+  </data>
+  <data name="QuickTerminalOpacityLabel" xml:space="preserve">
+    <value>Krytí pozadí</value>
+  </data>
+  <data name="QuickTerminalOpacityName" xml:space="preserve">
+    <value>Krytí pozadí Rychlého terminálu</value>
+  </data>
+  <data name="QuickTerminalPageDescription" xml:space="preserve">
+    <value>Globální vysouvací terminál vždy po ruce na jeden stisk klávesy. Nastavte, kde se zobrazuje a jak se chová.</value>
+  </data>
+  <data name="QuickTerminalReduceMotionDescription" xml:space="preserve">
+    <value>Zakáže animaci vysunutí, i když je animování zapnuté.</value>
+  </data>
+  <data name="QuickTerminalReduceMotionLabel" xml:space="preserve">
+    <value>Omezit pohyb</value>
+  </data>
+  <data name="QuickTerminalReduceMotionName" xml:space="preserve">
+    <value>Omezit pohyb Rychlého terminálu</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartDescription" xml:space="preserve">
+    <value>Znovu otevře karty Rychlého terminálu a jejich připojení při spuštění aplikace Asura, stejně jako obnovení relace hlavního okna.</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartLabel" xml:space="preserve">
+    <value>Obnovit při spuštění</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartName" xml:space="preserve">
+    <value>Obnovit Rychlý terminál při spuštění</value>
+  </data>
+  <data name="QuickTerminalSaveRefused" xml:space="preserve">
+    <value>Asura nemohla uložit nastavení Rychlého terminálu. Zkontrolujte zkratku, výšku a krytí a zkuste to znovu.</value>
+  </data>
+  <data name="QuickTerminalSettingsUnavailable" xml:space="preserve">
+    <value>Nastavení Rychlého terminálu nejsou dostupná.</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayDescription" xml:space="preserve">
+    <value>Aktivní okno sleduje aplikaci v popředí, případně aplikaci Asura, pokud to není možné. Okno aplikace Asura sleduje okno Asura. Hlavní monitor vždy použije primární monitor.</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayLabel" xml:space="preserve">
+    <value>Zobrazit na monitoru</value>
+  </data>
+  <data name="QuickTerminalStartFailed" xml:space="preserve">
+    <value>Rychlý terminál se nepodařilo spustit. Skryjte jej a znovu jej zobrazte.</value>
+  </data>
+  <data name="QuickTerminalTabsName" xml:space="preserve">
+    <value>Karty Rychlého terminálu</value>
+  </data>
+  <data name="QuickTerminalTranslucencyDescription" xml:space="preserve">
+    <value>Použije systémový průsvitný materiál, takže přes terminál prosvítá plocha. Míru rozostření řídí platforma.</value>
+  </data>
+  <data name="QuickTerminalTranslucencyLabel" xml:space="preserve">
+    <value>Průsvitnost</value>
+  </data>
+  <data name="QuickTerminalTranslucencyName" xml:space="preserve">
+    <value>Průsvitnost Rychlého terminálu</value>
+  </data>
+  <data name="QuickTerminalUnavailable" xml:space="preserve">
+    <value>Rychlý terminál není dostupný</value>
+  </data>
+  <data name="ReconnectAttempting" xml:space="preserve">
+    <value>Probíhá opětovné připojení {attempt}/{maximum}</value>
+  </data>
+  <data name="ReconnectCanceled" xml:space="preserve">
+    <value>Automatické opětovné připojení zrušeno</value>
+  </data>
+  <data name="ReconnectCanceledStatus" xml:space="preserve">
+    <value>Opětovné připojení zrušeno</value>
+  </data>
+  <data name="ReconnectConnected" xml:space="preserve">
+    <value>Připojení obnoveno</value>
+  </data>
+  <data name="ReconnectExhausted" xml:space="preserve">
+    <value>Pokusy o automatické opětovné připojení byly vyčerpány</value>
+  </data>
+  <data name="ReconnectExhaustedDetail" xml:space="preserve">
+    <value>Všechny pokusy o automatické opětovné připojení selhaly.</value>
+  </data>
+  <data name="ReconnectWaiting" xml:space="preserve">
+    <value>Opětovné připojení {attempt}/{maximum} za {seconds} s</value>
+  </data>
+  <data name="ReconnectWaitingForSession" xml:space="preserve">
+    <value>Čekání na znovu připojený terminál</value>
+  </data>
+  <data name="RecordQuickTerminalShortcutName" xml:space="preserve">
+    <value>Zaznamenat globální zkratku Rychlého terminálu</value>
+  </data>
+  <data name="RecordShortcut" xml:space="preserve">
+    <value>Zaznamenat…</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Nainstalujte program, který toto připojení vyžaduje, a zkuste to znovu.</value>
+  </data>
+  <data name="RecoveryMultiplexerMissing" xml:space="preserve">
+    <value>Použijte možnost Pokračovat bez kontinuity, čímž otevřete běžný terminál, a nainstalujte na vzdáleného hostitele tmux nebo GNU Screen. Poté otevřete nový terminál, abyste mohli kontinuitu používat. Volba Pokračovat bez kontinuity platí pouze pro tuto kartu. Nastavení pracovního prostoru zůstane beze změny.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Zkontrolujte nastavení přihlášení pro toto připojení a zkuste to znovu.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Upravte připojení a vyberte spuštěný kontejner.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Upravte připojení a vyberte nainstalovanou distribuci WSL.</value>
+  </data>
+  <data name="RecoverySessionMissing" xml:space="preserve">
+    <value>Chcete-li spustit novou relaci, zavřete tuto neúspěšnou kartu a otevřete připojení znovu. Volba Pokračovat bez kontinuity platí pouze pro tuto kartu. Nastavení pracovního prostoru zůstane beze změny.</value>
+  </data>
+  <data name="ResizeQuickTerminalName" xml:space="preserve">
+    <value>Změnit velikost Rychlého terminálu</value>
+  </data>
+  <data name="ResizeQuickTerminalTooltip" xml:space="preserve">
+    <value>Tažením změníte velikost Rychlého terminálu</value>
+  </data>
+  <data name="RestoredConnectionGone" xml:space="preserve">
+    <value>Obnovené připojení již není dostupné. Vyberte jiné připojení.</value>
+  </data>
+  <data name="RetryConnection" xml:space="preserve">
+    <value>Zkusit připojit znovu</value>
+  </data>
+  <data name="SavedSessionUnavailable" xml:space="preserve">
+    <value>Uložená relace terminálu není dostupná</value>
+  </data>
+  <data name="ScrollbackRange" xml:space="preserve">
+    <value>Zvolte délku historie výstupu od 0 do 10 000 000 řádků.</value>
+  </data>
+  <data name="SecretBrokerRequired" xml:space="preserve">
+    <value>Toto připojení vyžaduje předávání tajných údajů, které není dostupné, dokud není nainstalován zabezpečený zprostředkovatel přihlašovacích údajů.</value>
+  </data>
+  <data name="SelectionColorInvalid" xml:space="preserve">
+    <value>Zadejte barvu výběru jako šest hexadecimálních číslic, například #1E1E2E.</value>
+  </data>
+  <data name="SessionClosedStatus" xml:space="preserve">
+    <value>Relace terminálu byla ukončena.</value>
+  </data>
+  <data name="SessionEndedStatus" xml:space="preserve">
+    <value>Relace ukončena</value>
+  </data>
+  <data name="SessionInputFailed" xml:space="preserve">
+    <value>Asura nemohla do tohoto terminálu odeslat vstup. Pokud se znovu nepřipojí, zavřete kartu a otevřete nový terminál.</value>
+  </data>
+  <data name="SessionIsClosed" xml:space="preserve">
+    <value>Relace terminálu je ukončena.</value>
+  </data>
+  <data name="SessionOutputFailed" xml:space="preserve">
+    <value>Asura přestala z tohoto terminálu přijímat výstup. Pokud se znovu nepřipojí, zavřete kartu a otevřete nový terminál.</value>
+  </data>
+  <data name="SessionSshEnded" xml:space="preserve">
+    <value>Relace SSH skončila.</value>
+  </data>
+  <data name="SessionSshEndedNormally" xml:space="preserve">
+    <value>Relace SSH skončila standardně.</value>
+  </data>
+  <data name="SessionSshExited" xml:space="preserve">
+    <value>Proces OpenSSH skončil.</value>
+  </data>
+  <data name="SessionSshExitedWithCode" xml:space="preserve">
+    <value>Proces OpenSSH skončil s kódem {code}.</value>
+  </data>
+  <data name="SessionTerminalExited" xml:space="preserve">
+    <value>Proces terminálu skončil.</value>
+  </data>
+  <data name="SessionTerminalExitedWithCode" xml:space="preserve">
+    <value>Proces terminálu skončil s kódem {code}.</value>
+  </data>
+  <data name="ShortcutBackendUnsupported" xml:space="preserve">
+    <value>Globální zkratky Rychlého terminálu nejsou na tomto desktopovém backendu dostupné.</value>
+  </data>
+  <data name="ShortcutEmpty" xml:space="preserve">
+    <value>Zadejte zkratku pro Rychlý terminál, například {example}.</value>
+  </data>
+  <data name="ShortcutInUse" xml:space="preserve">
+    <value>Tuto zkratku již používá jiná aplikace.</value>
+  </data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve">
+    <value>Použijte s klávesou alespoň jeden modifikátor, například {example}.</value>
+  </data>
+  <data name="ShortcutNotChecked" xml:space="preserve">
+    <value>Registrace zkratky zatím nebyla zkontrolována.</value>
+  </data>
+  <data name="ShortcutNotPassed" xml:space="preserve">
+    <value>Zkratku se nepodařilo bezpečně předat terminálu.</value>
+  </data>
+  <data name="ShortcutPending" xml:space="preserve">
+    <value>Čekání na zbytek klávesové zkratky terminálu.</value>
+  </data>
+  <data name="ShortcutRegistered" xml:space="preserve">
+    <value>Zkratka {shortcut} je registrována globálně.</value>
+  </data>
+  <data name="ShortcutRegistrationFailed" xml:space="preserve">
+    <value>Asura nemohla nastavit {shortcut} jako globální zkratku. {reason} Dokud nezvolíte jinou, Rychlý terminál nebude mít žádnou globální zkratku. Mezitím jej můžete zobrazit z nabídky Zobrazení.</value>
+  </data>
+  <data name="ShortcutReservedByMenu" xml:space="preserve">
+    <value>{shortcut} je klávesová zkratka nabídky aplikace Asura pro {owner}. Globální zkratka by ji nabídce odebrala, zvolte proto jinou zkratku.</value>
+  </data>
+  <data name="ShortcutReservedBySystem" xml:space="preserve">
+    <value>{shortcut} je v systému macOS vyhrazena pro {owner}. Globální zkratka by ji odebrala všem aplikacím, zvolte proto jinou zkratku.</value>
+  </data>
+  <data name="ShortcutTimedOut" xml:space="preserve">
+    <value>Časový limit zkratky vypršel a nebylo možné ji bezpečně předat terminálu.</value>
+  </data>
+  <data name="ShortcutUnreadable" xml:space="preserve">
+    <value>Zadejte jednu klávesu s alespoň jedním modifikátorem, například {example}.</value>
+  </data>
+  <data name="ShortcutWaylandUnsupported" xml:space="preserve">
+    <value>Globální zkratky Rychlého terminálu vyžadují relaci X11; tento kompozitor Wayland neposkytuje aplikaci Asura bezpečný protokol pro globální zkratky.</value>
+  </data>
+  <data name="ShortcutWindowsNotGlobal" xml:space="preserve">
+    <value>Systém Windows nemůže tuto zkratku použít jako globální zkratku. Zvolte jinou.</value>
+  </data>
+  <data name="ShortcutWindowsRejected" xml:space="preserve">
+    <value>Systém Windows tuto zkratku nepřijal. Zvolte jinou.</value>
+  </data>
+  <data name="ShortcutWindowsRejectedRetry" xml:space="preserve">
+    <value>Systém Windows tuto zkratku nepřijal. Zkuste to znovu, nebo zvolte jinou.</value>
+  </data>
+  <data name="ShortcutX11DisplayUnavailable" xml:space="preserve">
+    <value>Globální zkratky Rychlého terminálu vyžadují dostupnou proměnnou X11 DISPLAY.</value>
+  </data>
+  <data name="ShortcutX11NotGlobal" xml:space="preserve">
+    <value>Okenní systém nemůže tuto zkratku použít jako globální zkratku. Zvolte jinou.</value>
+  </data>
+  <data name="ShortcutX11Rejected" xml:space="preserve">
+    <value>Okenní systém tuto zkratku nepřijal. Zvolte jinou.</value>
+  </data>
+  <data name="ShortcutX11RejectedRetry" xml:space="preserve">
+    <value>Okenní systém tuto zkratku nepřijal. Zkuste to znovu, nebo zvolte jinou.</value>
+  </data>
+  <data name="Starting" xml:space="preserve">
+    <value>Spouštění terminálu</value>
+  </data>
+  <data name="StartingReconnected" xml:space="preserve">
+    <value>Spouštění znovu připojeného terminálu</value>
+  </data>
+  <data name="StartingTerminal" xml:space="preserve">
+    <value>Spouštění terminálu</value>
+  </data>
+  <data name="StartupCommandsAuditUnavailable" xml:space="preserve">
+    <value>Spouštěcí příkazy nebyly odeslány, protože záznam auditu není dostupný.</value>
+  </data>
+  <data name="StartupCommandsCanceled" xml:space="preserve">
+    <value>Odesílání uložených spouštěcích příkazů bylo zrušeno.</value>
+  </data>
+  <data name="StartupCommandsNotAcknowledged" xml:space="preserve">
+    <value>Terminál nepotvrdil přijetí uložených spouštěcích příkazů. Asura zkusí odeslat stejnou dávku znovu.</value>
+  </data>
+  <data name="StartupCommandsRejected" xml:space="preserve">
+    <value>Aktivní terminál odmítl uložené spouštěcí příkazy.</value>
+  </data>
+  <data name="StartupCommandsSentAuditFailed" xml:space="preserve">
+    <value>Spouštěcí příkazy byly odeslány, ale jejich záznam auditu se nepodařilo uložit. Znovu se už neodešlou.</value>
+  </data>
+  <data name="StatusAlternateScreen" xml:space="preserve">
+    <value>alternativní obrazovka</value>
+  </data>
+  <data name="StatusCopyMode" xml:space="preserve">
+    <value>režim kopírování</value>
+  </data>
+  <data name="StatusExited" xml:space="preserve">
+    <value>Ukončeno</value>
+  </data>
+  <data name="StatusFind" xml:space="preserve">
+    <value>dotaz hledání ''{query}'', {status}</value>
+  </data>
+  <data name="StatusInputReady" xml:space="preserve">
+    <value>vstup připraven</value>
+  </data>
+  <data name="StatusInputUnavailable" xml:space="preserve">
+    <value>vstup nedostupný</value>
+  </data>
+  <data name="StatusLive" xml:space="preserve">
+    <value>Aktivní</value>
+  </data>
+  <data name="StatusNormalScreen" xml:space="preserve">
+    <value>běžná obrazovka</value>
+  </data>
+  <data name="StatusSize" xml:space="preserve">
+    <value>{rows, plural, one {# řádek} few {# řádky} other {# řádků}} krát {columns, plural, one {# sloupec} few {# sloupce} other {# sloupců}}</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Spouští se</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Zastaveno</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Čeká</value>
+  </data>
+  <data name="SurfaceHelp" xml:space="preserve">
+    <value>Text terminálu je jeho hodnotou. Nový výstup se oznamuje při svém příchodu. Chcete-li procházet výstup řádek po řádku pomocí šipek, přejděte do režimu kopírování.</value>
+  </data>
+  <data name="TabOpenFailed" xml:space="preserve">
+    <value>Rychlý terminál nemohl tuto kartu otevřít. Zavřete ji a zkuste to znovu.</value>
+  </data>
+  <data name="TerminalAccessibleName" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="TerminalBellModeDisabled" xml:space="preserve">
+    <value>Vypnuto</value>
+  </data>
+  <data name="TerminalBellModeSystem" xml:space="preserve">
+    <value>Systémové</value>
+  </data>
+  <data name="TerminalBellModeSystemAndVisual" xml:space="preserve">
+    <value>Systémové a vizuální</value>
+  </data>
+  <data name="TerminalBellModeVisual" xml:space="preserve">
+    <value>Vizuální</value>
+  </data>
+  <data name="TerminalClipboardAccessAllow" xml:space="preserve">
+    <value>Povolit</value>
+  </data>
+  <data name="TerminalClipboardAccessAsk" xml:space="preserve">
+    <value>Zeptat se</value>
+  </data>
+  <data name="TerminalClipboardAccessDeny" xml:space="preserve">
+    <value>Odmítnout</value>
+  </data>
+  <data name="TerminalCompatibilityProfileGhostty" xml:space="preserve">
+    <value>Ghostty</value>
+  </data>
+  <data name="TerminalCompatibilityProfileLegacy" xml:space="preserve">
+    <value>Starší</value>
+  </data>
+  <data name="TerminalCompatibilityProfileXterm256Color" xml:space="preserve">
+    <value>xterm-256color</value>
+  </data>
+  <data name="TerminalCouldNotStart" xml:space="preserve">
+    <value>Terminál se nepodařilo spustit.</value>
+  </data>
+  <data name="TerminalCursorStyleBar" xml:space="preserve">
+    <value>Svislá čára</value>
+  </data>
+  <data name="TerminalCursorStyleBlock" xml:space="preserve">
+    <value>Blok</value>
+  </data>
+  <data name="TerminalCursorStyleUnderline" xml:space="preserve">
+    <value>Podtržení</value>
+  </data>
+  <data name="TerminalDrawFailed" xml:space="preserve">
+    <value>Terminál nemohl začít vykreslovat text.</value>
+  </data>
+  <data name="TerminalLinkPolicyConfirmBeforeOpen" xml:space="preserve">
+    <value>Potvrdit před otevřením</value>
+  </data>
+  <data name="TerminalLinkPolicyDisabled" xml:space="preserve">
+    <value>Vypnuto</value>
+  </data>
+  <data name="TerminalLinkPolicyOpen" xml:space="preserve">
+    <value>Otevřít</value>
+  </data>
+  <data name="TerminalNotAvailable" xml:space="preserve">
+    <value>Terminál není dostupný.</value>
+  </data>
+  <data name="TerminalNotResponding" xml:space="preserve">
+    <value>Terminál přestal odpovídat. Zavřete tento panel a otevřete nový terminál.</value>
+  </data>
+  <data name="TerminalPanelTitle" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="TerminalSessionEnded" xml:space="preserve">
+    <value>Relace terminálu skončila.</value>
+  </data>
+  <data name="TerminalShellIntegrationModeBash" xml:space="preserve">
+    <value>Bash</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDetect" xml:space="preserve">
+    <value>Detekovat</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDisabled" xml:space="preserve">
+    <value>Vypnuto</value>
+  </data>
+  <data name="TerminalShellIntegrationModeElvish" xml:space="preserve">
+    <value>Elvish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeFish" xml:space="preserve">
+    <value>Fish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeNushell" xml:space="preserve">
+    <value>Nushell</value>
+  </data>
+  <data name="TerminalShellIntegrationModeZsh" xml:space="preserve">
+    <value>Zsh</value>
+  </data>
+  <data name="TerminalStartFailedClose" xml:space="preserve">
+    <value>Terminál se nepodařilo spustit. Zavřete tento panel a otevřete nový terminál.</value>
+  </data>
+  <data name="TextColorInvalid" xml:space="preserve">
+    <value>Zadejte barvu textu jako šest hexadecimálních číslic, například #1E1E2E.</value>
+  </data>
+  <data name="TextSizeNotReady" xml:space="preserve">
+    <value>Velikost textu nelze změnit, dokud není terminál připraven.</value>
+  </data>
+  <data name="ToggleAgentPanel" xml:space="preserve">
+    <value>Zobrazit nebo skrýt panel agenta</value>
+  </data>
+  <data name="UnpinAgentPanel" xml:space="preserve">
+    <value>Odepnout — plout nad Rychlým terminálem</value>
+  </data>
+  <data name="UseDefaultQuickTerminalShortcutName" xml:space="preserve">
+    <value>Použít výchozí globální zkratku Rychlého terminálu</value>
+  </data>
+  <data name="UseDefaultShortcut" xml:space="preserve">
+    <value>Použít výchozí</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>Ověřování uloženého profilu připojení…</value>
+  </data>
+  <data name="WaitForActiveTerminal" xml:space="preserve">
+    <value>Počkejte, až se aktivní terminál připojí, nebo zvolte širší rozsah.</value>
+  </data>
+  <data name="WaitingToReconnect" xml:space="preserve">
+    <value>Čekání na opětovné připojení</value>
+  </data>
+  <data name="WarningHostKeyVerificationDisabled" xml:space="preserve">
+    <value>Ověřování klíče hostitele SSH je vypnuto.</value>
+  </data>
+  <data name="WarningRemoteEnvironment" xml:space="preserve">
+    <value>Předávání proměnných prostředí přes SSH vyžaduje odpovídající pravidla AcceptEnv na vzdáleném serveru.</value>
+  </data>
+  <data name="WarningSecretBrokerRequired" xml:space="preserve">
+    <value>Toto připojení vyžaduje zabezpečeného zprostředkovatele přihlašovacích údajů.</value>
+  </data>
+  <data name="WarningStartupDirectory" xml:space="preserve">
+    <value>Spuštění v pracovním adresáři přes SSH vyžaduje hostitele s /bin/sh. Hostitelé se systémem Windows OpenSSH tuto možnost nepodporují.</value>
+  </data>
+  <data name="WorkspaceContextUnavailable" xml:space="preserve">
+    <value>Kontext pracovního prostoru Rychlého terminálu je dočasně nedostupný.</value>
+  </data>
+  <data name="WorkspaceReopenFailed" xml:space="preserve">
+    <value>Rychlý terminál nemohl znovu otevřít svůj pracovní prostor. Otevřete Rychlý terminál znovu.</value>
+  </data>
+</root>

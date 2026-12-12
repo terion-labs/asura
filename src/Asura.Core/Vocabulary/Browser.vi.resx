@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>Thao tác trình duyệt đã bị hủy.</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>Trình duyệt không thể hoàn tất thao tác đó.</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>Trình duyệt không thể hoàn tất thao tác đó. Hãy thử lại.</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>Trình duyệt không hoàn tất thao tác đó kịp thời gian. Hãy thử lại.</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>Thao tác trình duyệt</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>Địa chỉ trình duyệt</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>Gợi ý địa chỉ trình duyệt</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>Đã thêm xác thực HTTP. Mật khẩu chỉ được lưu trữ trong {store}.</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>Đã gỡ xác thực HTTP khỏi hồ sơ này.</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>Nhập mật khẩu trước khi gắn xác thực HTTP.</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, other {Mật khẩu xác thực HTTP không được dài quá # byte UTF-8.}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>Cổng xác thực HTTP phải để trống hoặc là một số từ 1 đến 65535.</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Asura không thể lưu thông tin đăng nhập với các giá trị này. Hãy kiểm tra máy chủ, cổng, realm và tên người dùng, rồi lưu lại.</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>Đã xóa xác thực HTTP, nhưng không thể xóa mật khẩu khỏi {store}. Hãy xóa mật khẩu đó trong Cài đặt › Bảo mật &amp; Bí mật.</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>Chọn tuyến mạng được phép sử dụng mật khẩu này.</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>Đã cập nhật xác thực HTTP. Các bảng trình duyệt đang mở vẫn giữ nguyên phiên bản hồ sơ đã ghim.</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>Đã cập nhật xác thực HTTP, nhưng không thể xóa mật khẩu trước đó khỏi {store}. Hãy xóa mật khẩu đó trong Cài đặt › Bảo mật &amp; Bí mật.</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>Quá trình tự động hóa trình duyệt đã tạm dừng sau một thao tác không chắc chắn hoặc không được phép. Trang hiện tại đã được giữ nguyên; hãy mở thẻ mới để tiếp tục tự động hóa.</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>Không thể khởi động trình duyệt.</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>Trạng thái trình duyệt không khả dụng.</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>Trình duyệt đã dừng.</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>Hồ sơ tích hợp có một phiên trình duyệt được mã hóa cho mỗi không gian làm việc. Cài đặt sẽ không xóa dữ liệu trên các không gian làm việc khác.</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>Hồ sơ trình duyệt mặc định phải luôn bật và không thể sử dụng thông tin đăng nhập đã lưu.</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>Không thể xóa hồ sơ trình duyệt mặc định.</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Asura không tin cậy chứng chỉ của {address}.</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>Chứng chỉ bị từ chối</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>Chọn vị trí lưu {fileName}. Tệp đã lưu nằm ngoài hồ sơ trình duyệt được mã hóa.</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>Chọn vị trí tải xuống</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>Các danh mục dữ liệu trình duyệt đã chọn đã được xóa khỏi đúng phiên bản hồ sơ này.</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>Đóng các thẻ trình duyệt đang sử dụng đúng hồ sơ này, rồi đặt lại nội dung web đã lưu của hồ sơ.</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>Đã xóa cookie khỏi đúng phiên bản hồ sơ trình duyệt này.</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>Đã hủy việc xóa dữ liệu trình duyệt.</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>Dữ liệu trình duyệt đã lưu được giữ lại trong khi chờ khôi phục. Hãy thử khôi phục lại trước khi xóa.</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>Tính năng xóa dữ liệu trình duyệt không khả dụng trong phiên bản Asura này.</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>Đã xóa trạng thái trình duyệt được mã hóa của hồ sơ đã chọn.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Xóa lịch sử duyệt web</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>Đã xóa dữ liệu trình duyệt; việc xóa lịch sử duyệt web đã bị hủy.</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>Đã xóa dữ liệu trình duyệt, nhưng Asura không thể xóa lịch sử duyệt web. Hãy thử xóa lại.</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>Đã xóa xác thực HTTP khỏi đúng phiên bản hồ sơ trình duyệt này.</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>Đúng phiên bản hồ sơ này không có dữ liệu trình duyệt.</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>Trình duyệt nhúng không xác nhận rằng dữ liệu hồ sơ đã được xóa.</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>Một trình duyệt đang mở vẫn đang sử dụng phiên bản khác của hồ sơ này. Hãy đóng trình duyệt đó trước khi xóa dữ liệu.</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>Đã hủy việc xóa hồ sơ trình duyệt.</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>Không thể mở hồ sơ trình duyệt được mã hóa để xóa.</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>Trình duyệt nhúng không thể xóa đúng phiên bản hồ sơ này.</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>Đóng tìm trong trang</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>Đóng tìm kiếm</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Đóng bảng trình duyệt</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Kết nối trình duyệt thất bại</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>Sao chép địa chỉ hình ảnh</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>Sao chép địa chỉ liên kết</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>Công cụ dành cho nhà phát triển</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>Mở hình ảnh trong thẻ mới</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>Mở liên kết trong bảng mới</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>Dữ liệu trình duyệt đã lưu được giữ lại khi trình duyệt không khả dụng. Hãy dùng Thử lại trình duyệt để khôi phục.</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>Công cụ dành cho nhà phát triển</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>Công cụ dành cho nhà phát triển chưa khả dụng cho đến khi trình duyệt sẵn sàng.</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>Trang này đã cố gắng làm gián đoạn trình duyệt bằng một hộp thoại.</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>Đã chặn hộp thoại của trang</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>Bỏ qua thông báo sự kiện trình duyệt</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>Tài liệu trình duyệt đã thay đổi sau khi điều hướng được cho phép.</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>Không có tệp nào được lưu.</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>Đã hủy tải xuống</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>Tệp đã được lưu vào vị trí bạn đã chọn.</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>Đã lưu {fileName} vào vị trí bạn đã chọn.</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>Tải xuống hoàn tất</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>Tiến trình tải xuống</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>Đã nhận {received}.</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>Đã nhận {received} trên {total}.</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>Đang tải xuống {fileName}</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>Dữ liệu phiên trình duyệt lưu giữ lâu dài được mã hóa giữa các lần chạy ứng dụng.</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>Công cụ trình duyệt nhúng gặp lỗi.</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>Nhập địa chỉ HTTP hoặc HTTPS đầy đủ, chẳng hạn như https://example.com.</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>Thông báo sự kiện trình duyệt</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>Âm thanh</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>Tìm trong trang</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>Tìm trong trang</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number} trên {count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Không có kết quả</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>Số lượng kết quả tìm kiếm</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Đang tìm…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>Tìm văn bản trong trang</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>Tiến</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>Quay lại</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>Tiến tới</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Asura không thể xóa lịch sử duyệt web. Hãy thử lại.</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>Không có mục tiếp theo trong lịch sử trình duyệt.</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>Không có mục trước đó trong lịch sử trình duyệt.</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>Lịch sử duyệt web hiện không khả dụng. Các trang bạn truy cập sẽ không được lưu vào lịch sử.</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>Lịch sử duyệt web hiện không khả dụng. Hãy thử lại.</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>Trình duyệt không thể điều hướng trước khi trình kết xuất gốc sẵn sàng.</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>Trình duyệt không báo cáo địa chỉ cấp cao nhất đã hoàn tất.</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>Trình duyệt đã có một điều hướng cấp cao nhất đang diễn ra.</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>Trang đã bị chặn vì chứng chỉ không đáng tin cậy.</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>Trình duyệt không thể tải trang được yêu cầu.</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>Trang không khả dụng vì không thể kết nối mạng.</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>Trình duyệt đã chặn một điều hướng cấp cao nhất nằm ngoài chính sách đích được phê duyệt.</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>Trang phản hồi quá lâu.</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>Trình duyệt đã chặn một địa chỉ cấp cao nhất không được hỗ trợ.</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>Kết quả tìm kiếm tiếp theo</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>Kết quả tiếp theo</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>Không có dữ liệu web đang hoạt động hoặc đã lưu cho hồ sơ này.</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>Mở công cụ dành cho nhà phát triển của trình duyệt</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>Mở trang hiện tại trong trình duyệt hệ thống</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>Mở trong trình duyệt hệ thống để đăng nhập</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>Thao tác trình duyệt đã bị hủy.</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>Tìm trong trang…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>Mở trong trình duyệt hệ thống</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>Trang đã dừng đột ngột và được khởi động lại. Cookie và dữ liệu trang web đã lưu vẫn còn, nhưng dữ liệu biểu mẫu chưa lưu và các trạng thái khác của trang đã bị mất.</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>Đã khởi động lại trang</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>Trình duyệt không thể khởi động lại trang. Trạng thái trang chưa lưu đã bị mất.</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>Trang đã dừng</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>Bảng trình duyệt này đã đóng. Hãy mở bảng trình duyệt mới rồi thử lại.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Trình duyệt: {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>một quyền trình duyệt</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>camera</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>bảng nhớ tạm</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin} đã yêu cầu sử dụng {permissions}. Asura đã không cho phép.</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>Quyền bị từ chối</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>một thiết bị đã kết nối</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>tệp trên máy tính này</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>vị trí của bạn</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>micrô</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>thông báo</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>một tính năng trình duyệt khác</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>tính năng ghi màn hình</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>bộ nhớ trang web</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>Phiên được mã hóa, khôi phục giữa các lần chạy</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>Phiên riêng tư, bị hủy khi đóng bảng</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>Chính sách không được hỗ trợ</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>Hồ sơ: {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>Hồ sơ trình duyệt đã ghim</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>Đóng cửa sổ bật lên</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>Cửa sổ bật lên · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>Kết quả tìm kiếm trước đó</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>Kết quả trước</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>Mỗi bảng riêng tư sử dụng một phiên riêng trong bộ nhớ. Đóng bảng để xóa cookie, bộ nhớ đệm và dữ liệu trang web của bảng đó.</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>Đã tạo hồ sơ trình duyệt riêng tư. Phiên của hồ sơ này sẽ bị hủy khi đóng bảng.</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>Tiến trình trình duyệt nhúng đã dừng đột ngột.</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>Phiên được mã hóa được khôi phục giữa các lần chạy</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>Riêng tư cho bảng trình duyệt mới này</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>Chính sách trình duyệt không được hỗ trợ</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>Đã tạo hồ sơ trình duyệt. Phiên của hồ sơ này sẽ được khôi phục từ bộ nhớ được mã hóa.</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, other {# phiên trình duyệt đang mở}}, {panels, plural, other {# bảng đang sử dụng}}, {bytes, plural, other {# byte được mã hóa}} được lưu giữa các lần chạy.</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>Đã xóa siêu dữ liệu hồ sơ trình duyệt. Các bảng đang mở vẫn giữ phiên bản đã ghim cho đến khi đóng.</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>Đã xóa hồ sơ trình duyệt, nhưng không thể xóa mật khẩu cũ khỏi {store}. Hãy xóa mật khẩu đó trong Cài đặt › Bảo mật &amp; Bí mật.</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>Đã tắt hồ sơ trình duyệt. Các bảng đang mở vẫn giữ phiên bản đã ghim.</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>Đã bật hồ sơ trình duyệt cho các bảng mới.</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>Hồ sơ trình duyệt đó không còn tồn tại.</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · Không gian làm việc cô lập</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, other {Nhập tên hồ sơ tối đa # ký tự không có ngắt dòng, rồi tạo lại.}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>Hồ sơ trình duyệt “{name}” đang tắt. Hãy bật hồ sơ này hoặc chọn một hồ sơ khác, rồi mở lại bảng này.</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>Hồ sơ trình duyệt đã chọn không còn tồn tại. Hãy chọn một hồ sơ khác trong Cài đặt trình duyệt, rồi mở lại bảng này.</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>Trình kết xuất trình duyệt nhúng đang khôi phục từ một ảnh chụp tài liệu đã hết thời gian chờ.</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>Trình duyệt không thể tải lại trước khi trình kết xuất gốc sẵn sàng.</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>Tải lại trang</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>Tải lại trang</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>Tải lại</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>Trình kết xuất trình duyệt đã bị tách rời.</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>Trình kết xuất trình duyệt gặp sự cố.</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>Khởi động lại Asura</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>Đang thử lại…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Trực tiếp</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>Mạng không gian làm việc · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>Chạy thao tác khôi phục trình duyệt</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>Trình trợ giúp sandbox của trình duyệt chưa được thiết lập và hệ thống này không cho phép user namespace không có đặc quyền. Hãy đặt {path} thuộc quyền sở hữu của root với chế độ 4755, hoặc cho phép user namespace đối với Asura; mục Linux trong README có hướng dẫn cả hai cách.</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>Trình duyệt cần user namespace không có đặc quyền, nhưng hệ thống này không cho phép. Hãy cài đặt gói .deb hoặc .rpm để thay thế, hoặc cho phép user namespace đối với Asura; mục Linux trong README có hướng dẫn cả hai cách.</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>Trình duyệt không thể chạy khi Asura đang chạy dưới quyền root. Hãy khởi động Asura bằng người dùng thông thường.</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Phiên trình duyệt đã đóng.</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>Trạng thái phiên trình duyệt</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>Tách biệt theo không gian làm việc</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>Các bảng mặc định cũ giữ một phiên trình duyệt được mã hóa riêng cho từng không gian làm việc.</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>Dùng chung giữa các không gian làm việc</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>Các bảng mặc định cũ dùng chung một phiên trình duyệt được mã hóa.</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>Trình duyệt này không thể sử dụng proxy SOCKS. Hãy chọn tuyến khác.</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Asura không thể khởi động trình duyệt trên kết nối này. Hãy thử lại hoặc chọn kết nối khác từ menu kết nối.</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>Trình duyệt không khởi động kịp thời gian. Hãy thử lại hoặc chọn kết nối khác từ menu kết nối.</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>Đang khởi động trình duyệt…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>Trình duyệt đang đóng.</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>Không thể khởi động trình duyệt.</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>Không thể khởi động trình duyệt. Bạn có thể sử dụng các công cụ khác và khởi động lại Asura để thử lại trình duyệt.</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>Khởi động trình duyệt thất bại</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>Quá trình khôi phục hồ sơ trình duyệt chưa hoàn tất.</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>Dữ liệu trình duyệt đã lưu không khả dụng.</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>Các phiên trình duyệt đã lưu cần được khôi phục. Hãy thử lại trình duyệt sau khi không gian làm việc này mở xong.</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>Trình duyệt đang khởi động. Hãy thử mở lại bảng này.</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>Trình duyệt vẫn chưa khả dụng. Bạn có thể sử dụng các công cụ khác và thử lại.</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>Trình duyệt không khả dụng. Bạn có thể sử dụng các công cụ khác và thử lại sau khi kiểm tra dung lượng ổ đĩa khả dụng.</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>Không thể khôi phục dữ liệu trang web đã lưu. Bạn có thể cần đăng nhập lại.</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>Đã chặn</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>Thất bại</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>Ngoại tuyến</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>Tiến trình đã dừng</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Đang khởi động</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Đã dừng</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>Hết thời gian chờ</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Đang chờ</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>Dừng tải trang</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>Dừng tải</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>Trình duyệt không thể dừng trước khi trình kết xuất gốc sẵn sàng.</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>Bề mặt trình duyệt nhúng đã bị giải phóng trước khi quá trình điều hướng hoàn tất.</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>Nội dung Chromium nhúng cho bảng trình duyệt đang hoạt động.</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>Không thể mở trình duyệt hệ thống.</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>Điều hướng bảng này đến một trang HTTP hoặc HTTPS trước khi mở trong trình duyệt hệ thống.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Trình duyệt không khả dụng</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>Đang chờ trình duyệt khởi động…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>Nội dung web cho bảng trình duyệt này.</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>Trình duyệt web</value>
+  </data>
+</root>

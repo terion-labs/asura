@@ -1,0 +1,2286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddAnyConnectPasswordTitle" xml:space="preserve">
+    <value>Aggiungi password AnyConnect</value>
+  </data>
+  <data name="AddClientCertificateTitle" xml:space="preserve">
+    <value>Aggiungi certificato client</value>
+  </data>
+  <data name="AddCredentialTitle" xml:space="preserve">
+    <value>Aggiungi credenziale</value>
+  </data>
+  <data name="AddCredentialToRouteButton" xml:space="preserve">
+    <value>Aggiungi alla rotta</value>
+  </data>
+  <data name="AddCredentialToRouteButtonName" xml:space="preserve">
+    <value>Aggiungi la credenziale alla rotta</value>
+  </data>
+  <data name="AddEllipsis" xml:space="preserve">
+    <value>Aggiungi…</value>
+  </data>
+  <data name="AddNewCredentialName" xml:space="preserve">
+    <value>Aggiungi {label}</value>
+  </data>
+  <data name="AddOpenVpnPasswordTitle" xml:space="preserve">
+    <value>Aggiungi password OpenVPN</value>
+  </data>
+  <data name="AddOpenVpnProfileTitle" xml:space="preserve">
+    <value>Aggiungi profilo OpenVPN</value>
+  </data>
+  <data name="AddPrivateKeyTitle" xml:space="preserve">
+    <value>Aggiungi chiave privata</value>
+  </data>
+  <data name="AddProxyPasswordTitle" xml:space="preserve">
+    <value>Aggiungi password proxy</value>
+  </data>
+  <data name="AddTailscaleAuthKeyTitle" xml:space="preserve">
+    <value>Aggiungi chiave di autenticazione Tailscale</value>
+  </data>
+  <data name="AddWireGuardConfigurationTitle" xml:space="preserve">
+    <value>Aggiungi configurazione WireGuard</value>
+  </data>
+  <data name="AiProviderUnauthenticated" xml:space="preserve">
+    <value>Questo provider è configurato per l'accesso locale senza autenticazione.</value>
+  </data>
+  <data name="AllowUnencryptedHttpCheckBox" xml:space="preserve">
+    <value>Consenti HTTP non cifrato</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupFieldName" xml:space="preserve">
+    <value>Gruppo di autenticazione AnyConnect</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupHint" xml:space="preserve">
+    <value>Gruppo gateway facoltativo.</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupLabel" xml:space="preserve">
+    <value>Gruppo di autenticazione</value>
+  </data>
+  <data name="AnyConnectClientCertificateLabel" xml:space="preserve">
+    <value>Certificato client</value>
+  </data>
+  <data name="AnyConnectGatewayFieldName" xml:space="preserve">
+    <value>Gateway AnyConnect</value>
+  </data>
+  <data name="AnyConnectGatewayHint" xml:space="preserve">
+    <value>URL HTTPS assoluto.</value>
+  </data>
+  <data name="AnyConnectGatewayLabel" xml:space="preserve">
+    <value>Gateway</value>
+  </data>
+  <data name="AnyConnectUsernameFieldName" xml:space="preserve">
+    <value>Nome utente AnyConnect</value>
+  </data>
+  <data name="AuthenticationLabel" xml:space="preserve">
+    <value>Autenticazione</value>
+  </data>
+  <data name="CancelCredentialDraftButtonName" xml:space="preserve">
+    <value>Annulla aggiunta credenziale</value>
+  </data>
+  <data name="CancelTestBeforeAddingRoute" xml:space="preserve">
+    <value>Annulla il test prima di aggiungere un'altra rotta.</value>
+  </data>
+  <data name="CancelTestBeforeChangingCredentials" xml:space="preserve">
+    <value>Annulla il test prima di modificare le credenziali.</value>
+  </data>
+  <data name="CancelTestBeforeDeletingRoute" xml:space="preserve">
+    <value>Annulla il test prima di eliminare una rotta.</value>
+  </data>
+  <data name="CancelTestBeforeEditingRoute" xml:space="preserve">
+    <value>Annulla il test prima di modificare un'altra rotta.</value>
+  </data>
+  <data name="CancelTestBeforeSavingRoute" xml:space="preserve">
+    <value>Annulla il test prima di salvare la rotta.</value>
+  </data>
+  <data name="CancelTestButton" xml:space="preserve">
+    <value>Annulla test</value>
+  </data>
+  <data name="CatalogConnectsThroughOwned" xml:space="preserve">
+    <value>Questa connessione passa attraverso “{connection}”, utilizzabile solo dall'area di lavoro “{workspace}”. Sposta prima “{connection}” oppure scegli un'altra connessione.</value>
+  </data>
+  <data name="CatalogNetworkRouteMissing" xml:space="preserve">
+    <value>Le impostazioni di rete usano una rotta che non esiste più. Scegli un'altra rotta.</value>
+  </data>
+  <data name="CatalogNetworkSettingsDamaged" xml:space="preserve">
+    <value>Le impostazioni di rete di Asura sono danneggiate e non possono essere lette.</value>
+  </data>
+  <data name="CatalogNetworkSettingsUndeletable" xml:space="preserve">
+    <value>Le impostazioni di rete di Asura esistono sempre e non possono essere eliminate.</value>
+  </data>
+  <data name="CatalogOnlyConnectionsAndRoutes" xml:space="preserve">
+    <value>Solo connessioni e rotte possono appartenere a un'area di lavoro.</value>
+  </data>
+  <data name="CatalogRouteInUse" xml:space="preserve">
+    <value>La rotta predefinita o le impostazioni di rete di un'area di lavoro usano questa rotta, quindi non può essere eliminata.</value>
+  </data>
+  <data name="CatalogRouteOfferedElsewhere" xml:space="preserve">
+    <value>L'area di lavoro “{workspace}” offre “{route}”. Deselezionala prima nelle impostazioni di rete di quell'area di lavoro.</value>
+  </data>
+  <data name="CatalogRouteOwnedElsewhere" xml:space="preserve">
+    <value>Solo l'area di lavoro “{workspace}” può usare la rotta “{route}”. Scegli un'altra rotta oppure condividi “{route}” con tutte le aree di lavoro.</value>
+  </data>
+  <data name="CatalogTunnelMissing" xml:space="preserve">
+    <value>La connessione tunnel non esiste più. Scegli un'altra connessione.</value>
+  </data>
+  <data name="CheckingSecretStore" xml:space="preserve">
+    <value>Verifica di {store}…</value>
+  </data>
+  <data name="CheckingStoredCredentialOption" xml:space="preserve">
+    <value>Verifica della credenziale salvata…</value>
+  </data>
+  <data name="ChooseCredentialOption" xml:space="preserve">
+    <value>Scegli una credenziale</value>
+  </data>
+  <data name="ChooseDatabaseFileButtonName" xml:space="preserve">
+    <value>Scegli un file di database</value>
+  </data>
+  <data name="ChooseDatabaseFilePickerTitle" xml:space="preserve">
+    <value>Scegli database {driver}</value>
+  </data>
+  <data name="ChooseExistingAiProviderForCredential" xml:space="preserve">
+    <value>Scegli un profilo provider AI esistente per questa credenziale.</value>
+  </data>
+  <data name="ChooseExistingConnectionForCredential" xml:space="preserve">
+    <value>Scegli una connessione esistente per questa credenziale.</value>
+  </data>
+  <data name="ChooseExistingFileProviderForCredential" xml:space="preserve">
+    <value>Scegli un profilo provider file esistente per questa credenziale.</value>
+  </data>
+  <data name="ChooseKubeconfigFilePickerTitle" xml:space="preserve">
+    <value>Scegli file kubeconfig</value>
+  </data>
+  <data name="ChooseRepositoryPickerTitle" xml:space="preserve">
+    <value>Scegli repository</value>
+  </data>
+  <data name="ChooseRouteOrDirect" xml:space="preserve">
+    <value>Scegli una rotta oppure scegli Diretta.</value>
+  </data>
+  <data name="ChooseShellPickerTitle" xml:space="preserve">
+    <value>Scegli shell</value>
+  </data>
+  <data name="ChooseWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Scegli directory di lavoro</value>
+  </data>
+  <data name="CloseFolderBrowserButtonName" xml:space="preserve">
+    <value>Chiudi il browser delle cartelle</value>
+  </data>
+  <data name="ConfigurationValidatedStatus" xml:space="preserve">
+    <value>Configurazione convalidata</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstDetail" xml:space="preserve">
+    <value>Nessuna area di lavoro è connessa tramite una rotta con queste impostazioni. Salva la rotta e connettiti da un'area di lavoro per accedere, quindi esegui il test qui. Il test non creerà un altro dispositivo Tailscale.</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstStatus" xml:space="preserve">
+    <value>Connettiti prima in un'area di lavoro</value>
+  </data>
+  <data name="ConnectWorkspaceRouteName" xml:space="preserve">
+    <value>Connetti la rotta dell'area di lavoro</value>
+  </data>
+  <data name="ConnectionActionsName" xml:space="preserve">
+    <value>Azioni per {name}</value>
+  </data>
+  <data name="ConnectionActionsTooltip" xml:space="preserve">
+    <value>Azioni connessione</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePassword" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePrivateKey" xml:space="preserve">
+    <value>Chiave privata</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>Agente SSH</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSystemConfiguration" xml:space="preserve">
+    <value>Configurazione di sistema</value>
+  </data>
+  <data name="ConnectionCredentialPickerName" xml:space="preserve">
+    <value>Credenziale di connessione</value>
+  </data>
+  <data name="ConnectionCredentialStorageHint" xml:space="preserve">
+    <value>Le credenziali salvate rimangono in {store} se annulli la connessione. Gestiscile in Impostazioni › Sicurezza e segreti oppure nelle impostazioni dell'area di lavoro quando la connessione appartiene a un'area di lavoro.</value>
+  </data>
+  <data name="ConnectionEditorSubtitle" xml:space="preserve">
+    <value>Configura la connessione e le relative credenziali.</value>
+  </data>
+  <data name="ConnectionErrorAdapterUnavailable" xml:space="preserve">
+    <value>Asura non può aprire questo tipo di connessione. Scegli un altro tipo di connessione.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationFailed" xml:space="preserve">
+    <value>Il server non ha accettato il nome utente, la password o la chiave.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationRequired" xml:space="preserve">
+    <value>Questa connessione richiede l'accesso.</value>
+  </data>
+  <data name="ConnectionErrorCancelled" xml:space="preserve">
+    <value>La connessione è stata annullata.</value>
+  </data>
+  <data name="ConnectionErrorContainerNotFound" xml:space="preserve">
+    <value>Il container scelto non esiste o non è in esecuzione.</value>
+  </data>
+  <data name="ConnectionErrorDistributionNotFound" xml:space="preserve">
+    <value>La distribuzione WSL scelta non è installata.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyChanged" xml:space="preserve">
+    <value>La chiave host del server è cambiata rispetto all'ultima connessione.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyReviewExpired" xml:space="preserve">
+    <value>La verifica della chiave host è scaduta.</value>
+  </data>
+  <data name="ConnectionErrorInvalidProfile" xml:space="preserve">
+    <value>Alcune impostazioni di questa connessione sono incomplete o non valide.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerMissing" xml:space="preserve">
+    <value>Connessione SSH stabilita, ma la continuità del terminale richiede tmux o GNU Screen sull'host remoto.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerSessionMissing" xml:space="preserve">
+    <value>Connessione SSH stabilita, ma Asura non ha trovato la sessione tmux o GNU Screen salvata. Potrebbe essere terminata oppure il server potrebbe essersi riavviato.</value>
+  </data>
+  <data name="ConnectionErrorOffline" xml:space="preserve">
+    <value>Asura non è riuscito a raggiungere il server. Potrebbe essere offline oppure l'indirizzo potrebbe essere errato.</value>
+  </data>
+  <data name="ConnectionErrorPermissionDenied" xml:space="preserve">
+    <value>Asura non dispone dell'autorizzazione per aprire questa connessione.</value>
+  </data>
+  <data name="ConnectionErrorProcessFailed" xml:space="preserve">
+    <value>La connessione si è interrotta in modo imprevisto.</value>
+  </data>
+  <data name="ConnectionErrorRuntimeMissing" xml:space="preserve">
+    <value>Un programma necessario per questa connessione non è installato o non può essere eseguito.</value>
+  </data>
+  <data name="ConnectionErrorSecretAccessDenied" xml:space="preserve">
+    <value>{store} non ha consentito ad Asura di leggere una password o una chiave necessaria per questa connessione.</value>
+  </data>
+  <data name="ConnectionErrorSecretInvalid" xml:space="preserve">
+    <value>Una password o una chiave necessaria per questa connessione è danneggiata o ha un formato errato.</value>
+  </data>
+  <data name="ConnectionErrorSecretNotFound" xml:space="preserve">
+    <value>Manca una password o una chiave necessaria per questa connessione.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreFailure" xml:space="preserve">
+    <value>{store} non è riuscito a completare la richiesta.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreUnavailable" xml:space="preserve">
+    <value>Asura non è riuscito a raggiungere {store}.</value>
+  </data>
+  <data name="ConnectionErrorTimeout" xml:space="preserve">
+    <value>Il server non ha risposto in tempo.</value>
+  </data>
+  <data name="ConnectionErrorUnknownHostKey" xml:space="preserve">
+    <value>Asura non riconosce ancora la chiave host del server.</value>
+  </data>
+  <data name="ConnectionErrorUnsupportedPlatform" xml:space="preserve">
+    <value>Questo tipo di connessione non è disponibile su questo computer. Scegli un altro tipo di connessione.</value>
+  </data>
+  <data name="ConnectionFamilyDatabase" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="ConnectionFamilyFiles" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="ConnectionFamilyTerminal" xml:space="preserve">
+    <value>Terminale</value>
+  </data>
+  <data name="ConnectionNameFieldName" xml:space="preserve">
+    <value>Nome connessione</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Il nome della connessione è obbligatorio.</value>
+  </data>
+  <data name="ConnectionNoLongerExists" xml:space="preserve">
+    <value>La connessione non esiste più.</value>
+  </data>
+  <data name="ConnectionProgressAuthenticating" xml:space="preserve">
+    <value>Autenticazione con l'endpoint in corso.</value>
+  </data>
+  <data name="ConnectionProgressBuildingPlan" xml:space="preserve">
+    <value>Preparazione della connessione in corso.</value>
+  </data>
+  <data name="ConnectionProgressCompleted" xml:space="preserve">
+    <value>Connesso.</value>
+  </data>
+  <data name="ConnectionProgressDetectingRuntime" xml:space="preserve">
+    <value>Rilevamento del runtime di connessione in corso.</value>
+  </data>
+  <data name="ConnectionProgressInspectingHostKey" xml:space="preserve">
+    <value>Controllo della chiave host SSH remota in corso.</value>
+  </data>
+  <data name="ConnectionProgressProbing" xml:space="preserve">
+    <value>Verifica dell'endpoint di connessione in corso.</value>
+  </data>
+  <data name="ConnectionProgressReconnecting" xml:space="preserve">
+    <value>Riconnessione all'endpoint in corso.</value>
+  </data>
+  <data name="ConnectionProgressResolvingCredentials" xml:space="preserve">
+    <value>Recupero delle credenziali in corso.</value>
+  </data>
+  <data name="ConnectionProgressValidating" xml:space="preserve">
+    <value>Convalida del profilo di connessione in corso.</value>
+  </data>
+  <data name="ConnectionSaveRefusedFallback" xml:space="preserve">
+    <value>Asura non può salvare la connessione con queste impostazioni. Controlla ogni valore e riprova.</value>
+  </data>
+  <data name="ConnectionSucceededStatus" xml:space="preserve">
+    <value>Connessione riuscita</value>
+  </data>
+  <data name="ConnectionTestCanceledDetail" xml:space="preserve">
+    <value>Il test della connessione è stato annullato.</value>
+  </data>
+  <data name="ConnectionTestCouldNotFinish" xml:space="preserve">
+    <value>Asura non è riuscito a completare il test della connessione. Riprova.</value>
+  </data>
+  <data name="ConnectionTestCredentialsAvailable" xml:space="preserve">
+    <value>Tutte le credenziali richieste sono disponibili per questa connessione.</value>
+  </data>
+  <data name="ConnectionTestHostKeyCheckOff" xml:space="preserve">
+    <value>La verifica della chiave host è disabilitata esplicitamente per questo profilo.</value>
+  </data>
+  <data name="ConnectionTestHostKeyTrusted" xml:space="preserve">
+    <value>La chiave host SSH attendibile è fissata e applicata per questa connessione.</value>
+  </data>
+  <data name="ConnectionTestNoCredentialNeeded" xml:space="preserve">
+    <value>Questo profilo non richiede credenziali salvate.</value>
+  </data>
+  <data name="ConnectionTestNotTestedDetail" xml:space="preserve">
+    <value>Puoi salvare senza eseguire il test.</value>
+  </data>
+  <data name="ConnectionTestProfileValid" xml:space="preserve">
+    <value>Il profilo di connessione è valido.</value>
+  </data>
+  <data name="ConnectionTestRefusedFallback" xml:space="preserve">
+    <value>Asura non può testare la connessione con queste impostazioni. Controlla ogni valore e riprova il test.</value>
+  </data>
+  <data name="ConnectionTestRuntimeAvailable" xml:space="preserve">
+    <value>Il runtime di connessione richiesto è disponibile.</value>
+  </data>
+  <data name="ConnectionTestVerifiedConfiguration" xml:space="preserve">
+    <value>La configurazione della connessione è valida.</value>
+  </data>
+  <data name="ConnectionTestVerifiedDocker" xml:space="preserve">
+    <value>Il container Docker è raggiungibile.</value>
+  </data>
+  <data name="ConnectionTestVerifiedRuntime" xml:space="preserve">
+    <value>Il runtime richiesto è disponibile.</value>
+  </data>
+  <data name="ConnectionTestVerifiedSsh" xml:space="preserve">
+    <value>L'endpoint SSH ha accettato l'autenticazione.</value>
+  </data>
+  <data name="ConnectionTestVerifiedWsl" xml:space="preserve">
+    <value>La distribuzione WSL è raggiungibile.</value>
+  </data>
+  <data name="ConnectionTypeKubeconfigContext" xml:space="preserve">
+    <value>Contesto kubeconfig</value>
+  </data>
+  <data name="ConnectionTypeLocal" xml:space="preserve">
+    <value>Locale</value>
+  </data>
+  <data name="ConnectionTypeLocalFolder" xml:space="preserve">
+    <value>Cartella locale</value>
+  </data>
+  <data name="ConnectionTypeLocalRepository" xml:space="preserve">
+    <value>Repository locale</value>
+  </data>
+  <data name="ControlServerInvalid" xml:space="preserve">
+    <value>Inserisci il server di controllo come indirizzo HTTPS completo, ad esempio https://login.example.com, oppure lascialo vuoto.</value>
+  </data>
+  <data name="CredentialAvailableDetail" xml:space="preserve">
+    <value>{kind} · {storage} · Aggiornamento: {updated}</value>
+  </data>
+  <data name="CredentialDependentAiProvider" xml:space="preserve">
+    <value>provider AI {name}</value>
+  </data>
+  <data name="CredentialDependentBrowserProfile" xml:space="preserve">
+    <value>profilo browser {name}</value>
+  </data>
+  <data name="CredentialDependentConnection" xml:space="preserve">
+    <value>connessione {name}</value>
+  </data>
+  <data name="CredentialDependentDatabase" xml:space="preserve">
+    <value>database {name}</value>
+  </data>
+  <data name="CredentialDependentFileProvider" xml:space="preserve">
+    <value>provider file {name}</value>
+  </data>
+  <data name="CredentialDependentKubernetesConnection" xml:space="preserve">
+    <value>connessione Kubernetes {name}</value>
+  </data>
+  <data name="CredentialDependentMcpServer" xml:space="preserve">
+    <value>server MCP {name}</value>
+  </data>
+  <data name="CredentialDependentRoute" xml:space="preserve">
+    <value>rotta {name}</value>
+  </data>
+  <data name="CredentialDetailsUnavailableDetail" xml:space="preserve">
+    <value>Dettagli non disponibili</value>
+  </data>
+  <data name="CredentialDetailsUnavailableProblem" xml:space="preserve">
+    <value>{store} non è riuscito a fornire i dettagli per questa credenziale.</value>
+  </data>
+  <data name="CredentialDraftCancelButtonName" xml:space="preserve">
+    <value>Annulla la nuova credenziale</value>
+  </data>
+  <data name="CredentialDraftDescription" xml:space="preserve">
+    <value>Il valore rimane in memoria finché non salvi la connessione, poi viene spostato in {store} e rimosso da questo modulo.</value>
+  </data>
+  <data name="CredentialDraftDocumentFieldName" xml:space="preserve">
+    <value>Documento della credenziale</value>
+  </data>
+  <data name="CredentialDraftDocumentPlaceholder" xml:space="preserve">
+    <value>Incolla il contenuto del file</value>
+  </data>
+  <data name="CredentialDraftIncomplete" xml:space="preserve">
+    <value>Scegli un tipo di credenziale, assegnagli un'etichetta e inserisci il relativo valore.</value>
+  </data>
+  <data name="CredentialDraftLabelFieldName" xml:space="preserve">
+    <value>Etichetta credenziale</value>
+  </data>
+  <data name="CredentialDraftLabelHint" xml:space="preserve">
+    <value>Nome con cui questa credenziale appare qui e in Impostazioni › Sicurezza e segreti.</value>
+  </data>
+  <data name="CredentialDraftLabelPlaceholder" xml:space="preserve">
+    <value>Password VPN ufficio</value>
+  </data>
+  <data name="CredentialDraftNewValueFieldName" xml:space="preserve">
+    <value>Nuovo valore credenziale</value>
+  </data>
+  <data name="CredentialDraftSecretValueLabel" xml:space="preserve">
+    <value>Valore segreto</value>
+  </data>
+  <data name="CredentialDraftValueFieldName" xml:space="preserve">
+    <value>Valore credenziale</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Scegli una credenziale salvata per questa connessione o aggiungine una nuova.</value>
+  </data>
+  <data name="CredentialKindApiKey" xml:space="preserve">
+    <value>Chiave API</value>
+  </data>
+  <data name="CredentialKindCertificate" xml:space="preserve">
+    <value>Certificato</value>
+  </data>
+  <data name="CredentialKindConfiguration" xml:space="preserve">
+    <value>Configurazione</value>
+  </data>
+  <data name="CredentialKindCredential" xml:space="preserve">
+    <value>Credenziale</value>
+  </data>
+  <data name="CredentialKindOther" xml:space="preserve">
+    <value>Altro</value>
+  </data>
+  <data name="CredentialKindPassphrase" xml:space="preserve">
+    <value>Passphrase</value>
+  </data>
+  <data name="CredentialKindPrivateKey" xml:space="preserve">
+    <value>Chiave privata</value>
+  </data>
+  <data name="CredentialKindToken" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="CredentialLabel" xml:space="preserve">
+    <value>Credenziale</value>
+  </data>
+  <data name="CredentialLabelAndValueRequired" xml:space="preserve">
+    <value>Inserisci un'etichetta e un valore per la credenziale.</value>
+  </data>
+  <data name="CredentialLabelAndValueRequiredShort" xml:space="preserve">
+    <value>Etichetta e valore della credenziale sono obbligatori.</value>
+  </data>
+  <data name="CredentialLabelRequired" xml:space="preserve">
+    <value>Inserisci un'etichetta per la credenziale.</value>
+  </data>
+  <data name="CredentialLabelRequiredTryAgain" xml:space="preserve">
+    <value>Inserisci un'etichetta per la credenziale, poi riprova.</value>
+  </data>
+  <data name="CredentialLabelTooLong" xml:space="preserve">
+    <value>L'etichetta è troppo lunga. Usa al massimo 256 caratteri, poi riprova.</value>
+  </data>
+  <data name="CredentialMetadataUnavailableOption" xml:space="preserve">
+    <value>Metadati credenziale non disponibili</value>
+  </data>
+  <data name="CredentialMissingDetail" xml:space="preserve">
+    <value>Mancante</value>
+  </data>
+  <data name="CredentialNeverUsed" xml:space="preserve">
+    <value>Mai</value>
+  </data>
+  <data name="CredentialNoLongerInStore" xml:space="preserve">
+    <value>Questa credenziale non è più in {store}. Scegline un'altra o aggiungine una nuova.</value>
+  </data>
+  <data name="CredentialNotAddedDetail" xml:space="preserve">
+    <value>Aggiungi la credenziale inserita alla bozza della rotta prima di eseguire il test.</value>
+  </data>
+  <data name="CredentialNotAddedStatus" xml:space="preserve">
+    <value>Credenziale non aggiunta</value>
+  </data>
+  <data name="CredentialNotUsedBySavedItem" xml:space="preserve">
+    <value>Non utilizzata da nessun elemento salvato</value>
+  </data>
+  <data name="CredentialOptionPending" xml:space="preserve">
+    <value>{label} · Pronta per il salvataggio</value>
+  </data>
+  <data name="CredentialPendingDetail" xml:space="preserve">
+    <value>{kind} · Verrà salvata con la rotta</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Asura non è riuscito a salvare la credenziale. Verifica che {store} sia sbloccato, poi riprova.</value>
+  </data>
+  <data name="CredentialScopeAiProvider" xml:space="preserve">
+    <value>Per un provider AI</value>
+  </data>
+  <data name="CredentialScopeBrowserProfile" xml:space="preserve">
+    <value>Per un profilo browser</value>
+  </data>
+  <data name="CredentialScopeConnection" xml:space="preserve">
+    <value>Per una connessione</value>
+  </data>
+  <data name="CredentialScopeDatabaseConnection" xml:space="preserve">
+    <value>Per una connessione database</value>
+  </data>
+  <data name="CredentialScopeDatabaseRecovery" xml:space="preserve">
+    <value>Per il ripristino del database</value>
+  </data>
+  <data name="CredentialScopeFileProvider" xml:space="preserve">
+    <value>Per una connessione file</value>
+  </data>
+  <data name="CredentialScopeGlobal" xml:space="preserve">
+    <value>Globale</value>
+  </data>
+  <data name="CredentialScopeKubernetesConnection" xml:space="preserve">
+    <value>Per una connessione Kubernetes</value>
+  </data>
+  <data name="CredentialScopeMcpServer" xml:space="preserve">
+    <value>Per un server MCP</value>
+  </data>
+  <data name="CredentialScopeNetworkConnection" xml:space="preserve">
+    <value>Per una rotta</value>
+  </data>
+  <data name="CredentialScopeOther" xml:space="preserve">
+    <value>Per un altro elemento</value>
+  </data>
+  <data name="CredentialScopeWorkspaceChat" xml:space="preserve">
+    <value>Per una chat dell'area di lavoro</value>
+  </data>
+  <data name="CredentialStillReferenced" xml:space="preserve">
+    <value>Questa credenziale è ancora utilizzata da: {items}. Sostituiscila prima di eliminarla.</value>
+  </data>
+  <data name="CredentialStoragePassphraseVault" xml:space="preserve">
+    <value>Archivio protetto da passphrase</value>
+  </data>
+  <data name="CredentialStorageThisSession" xml:space="preserve">
+    <value>Questa sessione</value>
+  </data>
+  <data name="CredentialStorageUnavailable" xml:space="preserve">
+    <value>Archivio non disponibile</value>
+  </data>
+  <data name="CredentialStoreUnavailableFallback" xml:space="preserve">
+    <value>Asura non può salvare una credenziale per questa connessione in questo momento. Riprova.</value>
+  </data>
+  <data name="CredentialTargetAnyConnectPassword" xml:space="preserve">
+    <value>Password AnyConnect</value>
+  </data>
+  <data name="CredentialTargetOpenVpnPassword" xml:space="preserve">
+    <value>Password OpenVPN</value>
+  </data>
+  <data name="CredentialTargetOpenVpnProfile" xml:space="preserve">
+    <value>Profilo OpenVPN</value>
+  </data>
+  <data name="CredentialTargetProxyPassword" xml:space="preserve">
+    <value>Password proxy</value>
+  </data>
+  <data name="CredentialTargetTailscaleAuthKey" xml:space="preserve">
+    <value>Chiave di autenticazione Tailscale</value>
+  </data>
+  <data name="CredentialTargetWireGuardConfiguration" xml:space="preserve">
+    <value>Configurazione WireGuard</value>
+  </data>
+  <data name="CredentialUnavailableOption" xml:space="preserve">
+    <value>Credenziale non disponibile</value>
+  </data>
+  <data name="CredentialUnavailableStatus" xml:space="preserve">
+    <value>Credenziale non disponibile</value>
+  </data>
+  <data name="CredentialUpdateRefusedFallback" xml:space="preserve">
+    <value>Asura non è riuscito ad aggiornare la credenziale. Controlla etichetta e valore, poi riprova.</value>
+  </data>
+  <data name="CredentialUpdatedUnknown" xml:space="preserve">
+    <value>sconosciuto</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Utilizzata da: {items}</value>
+  </data>
+  <data name="CurrentLocalUserPlaceholder" xml:space="preserve">
+    <value>Utente locale corrente</value>
+  </data>
+  <data name="DatabaseConnectionStringFieldName" xml:space="preserve">
+    <value>Stringa di connessione o URL del database</value>
+  </data>
+  <data name="DatabaseConnectionStringHint" xml:space="preserve">
+    <value>Un URL (postgresql://…, mysql://…) o una stringa di parole chiave. Quando la salvi, un'eventuale password nella stringa viene salvata in {store}, mai nella connessione salvata.</value>
+  </data>
+  <data name="DatabaseFilePathFieldName" xml:space="preserve">
+    <value>Percorso del file di database</value>
+  </data>
+  <data name="DatabaseFileType" xml:space="preserve">
+    <value>Database {driver}</value>
+  </data>
+  <data name="DatabaseHostFieldName" xml:space="preserve">
+    <value>Host del database</value>
+  </data>
+  <data name="DatabaseInputModeConnectionString" xml:space="preserve">
+    <value>Stringa di connessione</value>
+  </data>
+  <data name="DatabaseInputModeConnectionStringName" xml:space="preserve">
+    <value>Descrivi la connessione con un'unica stringa</value>
+  </data>
+  <data name="DatabaseInputModeParameters" xml:space="preserve">
+    <value>Parametri</value>
+  </data>
+  <data name="DatabaseInputModeParametersName" xml:space="preserve">
+    <value>Descrivi la connessione tramite campi</value>
+  </data>
+  <data name="DatabaseNameFieldName" xml:space="preserve">
+    <value>Nome del database</value>
+  </data>
+  <data name="DatabaseNamePlaceholder" xml:space="preserve">
+    <value>Nome del database</value>
+  </data>
+  <data name="DatabaseOptionsFieldName" xml:space="preserve">
+    <value>Opzioni di connessione aggiuntive</value>
+  </data>
+  <data name="DatabaseOptionsLabel" xml:space="preserve">
+    <value>Opzioni</value>
+  </data>
+  <data name="DatabasePasswordFieldName" xml:space="preserve">
+    <value>Password del database</value>
+  </data>
+  <data name="DatabasePasswordNote" xml:space="preserve">
+    <value>La connessione salvata non contiene mai la password. Se non viene salvata, Asura la chiede ogni volta che ti connetti.</value>
+  </data>
+  <data name="DatabasePortFieldName" xml:space="preserve">
+    <value>Porta del database</value>
+  </data>
+  <data name="DatabaseUsernameFieldName" xml:space="preserve">
+    <value>Nome utente del database</value>
+  </data>
+  <data name="DefaultRouteDeleted" xml:space="preserve">
+    <value>La rotta predefinita è stata eliminata. Scegli un'altra rotta oppure scegli Diretta.</value>
+  </data>
+  <data name="DefaultRouteSaved" xml:space="preserve">
+    <value>Rotta predefinita salvata.</value>
+  </data>
+  <data name="DeleteConnectionMenuItem" xml:space="preserve">
+    <value>Elimina connessione</value>
+  </data>
+  <data name="DeleteEllipsis" xml:space="preserve">
+    <value>Elimina…</value>
+  </data>
+  <data name="DockerContainerLabel" xml:space="preserve">
+    <value>Container</value>
+  </data>
+  <data name="DockerContainerRequired" xml:space="preserve">
+    <value>Il container Docker è obbligatorio.</value>
+  </data>
+  <data name="DockerContextOptionalLabel" xml:space="preserve">
+    <value>Contesto Docker (facoltativo)</value>
+  </data>
+  <data name="EditConnectionMenuItem" xml:space="preserve">
+    <value>Modifica connessione…</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Modifica connessione</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Modifica connessione…</value>
+  </data>
+  <data name="EditNamedItemName" xml:space="preserve">
+    <value>Modifica {name}</value>
+  </data>
+  <data name="EditRouteTitle" xml:space="preserve">
+    <value>Modifica rotta</value>
+  </data>
+  <data name="EditorEndpointSummary" xml:space="preserve">
+    <value>{endpoint} · porta {port}</value>
+  </data>
+  <data name="ExitNodeRequired" xml:space="preserve">
+    <value>Inserisci il nome o l'indirizzo del nodo di uscita.</value>
+  </data>
+  <data name="FailureAuthenticationFailed" xml:space="preserve">
+    <value>Autenticazione non riuscita</value>
+  </data>
+  <data name="FailureAuthenticationRequired" xml:space="preserve">
+    <value>Autenticazione richiesta</value>
+  </data>
+  <data name="FailureHostKeyChanged" xml:space="preserve">
+    <value>Chiave host modificata</value>
+  </data>
+  <data name="FailureOffline" xml:space="preserve">
+    <value>Connessione non disponibile</value>
+  </data>
+  <data name="FailureOther" xml:space="preserve">
+    <value>Il test ha rilevato un problema</value>
+  </data>
+  <data name="FailurePermissionDenied" xml:space="preserve">
+    <value>Autorizzazione negata</value>
+  </data>
+  <data name="FailureTimeout" xml:space="preserve">
+    <value>Connessione scaduta</value>
+  </data>
+  <data name="FailureUnknownHostKey" xml:space="preserve">
+    <value>Chiave host sconosciuta</value>
+  </data>
+  <data name="FileCredentialDescription" xml:space="preserve">
+    <value>Scegli una credenziale salvata per questa connessione. Una credenziale S3 è un JSON con accessKeyId, secretAccessKey e un sessionToken facoltativo.</value>
+  </data>
+  <data name="FileTransferFailedTitle" xml:space="preserve">
+    <value>Trasferimento file non riuscito</value>
+  </data>
+  <data name="FinishRouteBeforeAdding" xml:space="preserve">
+    <value>Salva o annulla la rotta aperta prima di aggiungerne un'altra.</value>
+  </data>
+  <data name="FinishRouteBeforeEditing" xml:space="preserve">
+    <value>Salva o annulla la rotta aperta prima di modificarne un'altra.</value>
+  </data>
+  <data name="FromSavedConnectionLabel" xml:space="preserve">
+    <value>Da connessione salvata</value>
+  </data>
+  <data name="FtpAllowPlaintextCheckBox" xml:space="preserve">
+    <value>Comprendo che l'FTP in chiaro espone credenziali e file</value>
+  </data>
+  <data name="FtpConnectionModeActive" xml:space="preserve">
+    <value>Attiva</value>
+  </data>
+  <data name="FtpConnectionModeAutoPassive" xml:space="preserve">
+    <value>Passiva automatica</value>
+  </data>
+  <data name="FtpConnectionModePassive" xml:space="preserve">
+    <value>Passiva</value>
+  </data>
+  <data name="FtpDataConnectionLabel" xml:space="preserve">
+    <value>Connessione dati</value>
+  </data>
+  <data name="FtpSecurityModeExplicitTls" xml:space="preserve">
+    <value>TLS esplicito</value>
+  </data>
+  <data name="FtpSecurityModeImplicitTls" xml:space="preserve">
+    <value>TLS implicito</value>
+  </data>
+  <data name="FtpSecurityModePlaintext" xml:space="preserve">
+    <value>In chiaro</value>
+  </data>
+  <data name="FtpTlsModeLabel" xml:space="preserve">
+    <value>Modalità TLS</value>
+  </data>
+  <data name="FtpUsernamePlaceholder" xml:space="preserve">
+    <value>Vuoto per accesso anonimo</value>
+  </data>
+  <data name="GatewayInvalid" xml:space="preserve">
+    <value>Inserisci il gateway come indirizzo HTTPS completo, ad esempio https://vpn.example.com.</value>
+  </data>
+  <data name="GitUnavailableForBrowsing" xml:space="preserve">
+    <value>Git non è disponibile in questa versione di Asura, quindi non è possibile sfogliare i repository.</value>
+  </data>
+  <data name="HostKeyAlgorithmHeading" xml:space="preserve">
+    <value>Algoritmo</value>
+  </data>
+  <data name="HostKeyChangedDialogTitle" xml:space="preserve">
+    <value>La chiave host SSH è cambiata</value>
+  </data>
+  <data name="HostKeyChangedExplanation" xml:space="preserve">
+    <value>Il server ha presentato un'identità diversa da quella considerata attendibile in precedenza. Ciò può indicare un server ricostruito, una modifica dell'endpoint o un tentativo di intercettazione.</value>
+  </data>
+  <data name="HostKeyCurrentlyTrustedHeading" xml:space="preserve">
+    <value>Attualmente attendibile</value>
+  </data>
+  <data name="HostKeyFirstSeenExplanation" xml:space="preserve">
+    <value>Questa è la prima chiave host rilevata da Asura per questa connessione salvata.</value>
+  </data>
+  <data name="HostKeyNotTrustedStatus" xml:space="preserve">
+    <value>Chiave host non attendibile</value>
+  </data>
+  <data name="HostKeyPolicyLabel" xml:space="preserve">
+    <value>Criterio chiave host</value>
+  </data>
+  <data name="HostKeyPresentedHeading" xml:space="preserve">
+    <value>Presentata</value>
+  </data>
+  <data name="HostKeyPreviousHeading" xml:space="preserve">
+    <value>Precedente</value>
+  </data>
+  <data name="HostKeyReviewCanceledDetail" xml:space="preserve">
+    <value>La chiave host attendibile non è stata modificata.</value>
+  </data>
+  <data name="HostKeyReviewCanceledStatus" xml:space="preserve">
+    <value>Verifica chiave host annullata</value>
+  </data>
+  <data name="HostKeyReviewChangedTitle" xml:space="preserve">
+    <value>Chiave host SSH modificata</value>
+  </data>
+  <data name="HostKeyReviewEndpointLabel" xml:space="preserve">
+    <value>Endpoint</value>
+  </data>
+  <data name="HostKeyReviewPresentedLabel" xml:space="preserve">
+    <value>Chiave host presentata</value>
+  </data>
+  <data name="HostKeyReviewPreviouslyTrustedLabel" xml:space="preserve">
+    <value>Attendibile in precedenza</value>
+  </data>
+  <data name="HostKeyReviewTrustedTitle" xml:space="preserve">
+    <value>Chiave host SSH attendibile</value>
+  </data>
+  <data name="HostKeyReviewUnknownTitle" xml:space="preserve">
+    <value>Chiave host SSH sconosciuta</value>
+  </data>
+  <data name="HostKeyReviewVerificationDisabledTitle" xml:space="preserve">
+    <value>Verifica chiave host SSH disabilitata</value>
+  </data>
+  <data name="HostKeyReviewVerifyNotice" xml:space="preserve">
+    <value>Verifica questa impronta digitale attraverso un canale attendibile separato prima di continuare. Asura non sostituirà mai automaticamente una chiave modificata.</value>
+  </data>
+  <data name="HostKeyTrustCouldNotSave" xml:space="preserve">
+    <value>Asura non è riuscito a salvare la scelta di considerare attendibile questa chiave host. Riprova.</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>La chiave host è attendibile. Esegui nuovamente il test per verificare la connessione.</value>
+  </data>
+  <data name="HostKeyTrustedStatus" xml:space="preserve">
+    <value>Chiave host attendibile</value>
+  </data>
+  <data name="HostProviderReadyStatus" xml:space="preserve">
+    <value>Provider host pronto</value>
+  </data>
+  <data name="HostVpnReadyDetail" xml:space="preserve">
+    <value>La sessione VPN dell'host è pronta. Il collegamento dell'area di lavoro isolata viene verificato quando la rotta viene selezionata in un'area di lavoro.</value>
+  </data>
+  <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
+    <value>La connessione {kind} non può essere eseguita all'interno di quest'area di lavoro isolata. Aprila da un'area di lavoro senza isolamento.</value>
+  </data>
+  <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
+    <value>I test di connessione non sono disponibili finché non possono essere eseguiti all'interno dell'area di lavoro isolata.</value>
+  </data>
+  <data name="IsolationBindingMissing" xml:space="preserve">
+    <value>Il binding di isolamento dell'area di lavoro non è disponibile. Chiudi e riapri l'area di lavoro prima di avviare un altro terminale.</value>
+  </data>
+  <data name="IsolationScopeChanged" xml:space="preserve">
+    <value>L'isolamento dell'area di lavoro è cambiato mentre quest'area di lavoro era aperta. Chiudila e riaprila prima di avviare un altro terminale.</value>
+  </data>
+  <data name="KeepAliveCheckBox" xml:space="preserve">
+    <value>Mantieni attiva la connessione</value>
+  </data>
+  <data name="KeepAliveDescription" xml:space="preserve">
+    <value>Asura controlla la connessione a questo intervallo e si disconnette dopo questo numero di controlli senza risposta.</value>
+  </data>
+  <data name="KeepAliveIntervalLabel" xml:space="preserve">
+    <value>Intervallo (secondi)</value>
+  </data>
+  <data name="KeepAliveMaxFailuresLabel" xml:space="preserve">
+    <value>Errori massimi</value>
+  </data>
+  <data name="KillSwitchBlockingTraffic" xml:space="preserve">
+    <value>Il kill switch di rete dell'area di lavoro sta bloccando il traffico.</value>
+  </data>
+  <data name="KillSwitchOnMenuItem" xml:space="preserve">
+    <value>Kill switch attivo</value>
+  </data>
+  <data name="KillSwitchOnTooltip" xml:space="preserve">
+    <value>Il traffico rimane bloccato se la rotta non riesce.</value>
+  </data>
+  <data name="KubeconfigFileLabel" xml:space="preserve">
+    <value>File kubeconfig</value>
+  </data>
+  <data name="KubernetesContextFieldName" xml:space="preserve">
+    <value>Contesto Kubernetes</value>
+  </data>
+  <data name="KubernetesContextLabel" xml:space="preserve">
+    <value>Contesto</value>
+  </data>
+  <data name="KubernetesContextPlaceholder" xml:space="preserve">
+    <value>Nome esatto del contesto kubeconfig</value>
+  </data>
+  <data name="KubernetesContextsPickerName" xml:space="preserve">
+    <value>Contesti Kubernetes rilevati</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceFieldName" xml:space="preserve">
+    <value>Namespace Kubernetes predefinito</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceLabel" xml:space="preserve">
+    <value>Namespace predefinito</value>
+  </data>
+  <data name="KubernetesReviewConfigurationButton" xml:space="preserve">
+    <value>Rivedi configurazione</value>
+  </data>
+  <data name="KubernetesSavingDescription" xml:space="preserve">
+    <value>Il salvataggio non avvia connessioni né esegue plugin per le credenziali. Il contesto selezionato viene associato a questa connessione; kubectl current-context rimane invariato.</value>
+  </data>
+  <data name="KubernetesTrustConfigurationCheckBox" xml:space="preserve">
+    <value>Considera attendibili questo endpoint, la configurazione TLS e le origini delle credenziali</value>
+  </data>
+  <data name="KubernetesTrustConfigurationDescription" xml:space="preserve">
+    <value>Senza isolamento dell'area di lavoro, i file e i comandi delle credenziali usano questo computer. Le aree di lavoro isolate risolvono le credenziali all'interno dell'area di lavoro.</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandCheckBox" xml:space="preserve">
+    <value>Considera attendibile questo comando esatto per le credenziali durante la connessione</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandDescription" xml:space="preserve">
+    <value>Senza isolamento dell'area di lavoro, l'autenticazione viene eseguita su questo computer utilizzando i relativi strumenti installati, file di accesso e rete. Il traffico Kubernetes utilizza la connessione di rete dell'area di lavoro. Nelle aree di lavoro isolate, l'autenticazione viene eseguita all'interno dell'area di lavoro.</value>
+  </data>
+  <data name="LocalFolderHint" xml:space="preserve">
+    <value>Asura rimane all'interno di questa cartella e non segue collegamenti che portano all'esterno.</value>
+  </data>
+  <data name="McpCredentialBindingChanged" xml:space="preserve">
+    <value>L'associazione della credenziale MCP è cambiata. Riapri le impostazioni del server.</value>
+  </data>
+  <data name="NamePlaceholderDevelopmentContainer" xml:space="preserve">
+    <value>Container di sviluppo</value>
+  </data>
+  <data name="NamePlaceholderLocalShell" xml:space="preserve">
+    <value>Shell locale</value>
+  </data>
+  <data name="NamePlaceholderProductionCluster" xml:space="preserve">
+    <value>Cluster di produzione</value>
+  </data>
+  <data name="NamePlaceholderProductionDatabase" xml:space="preserve">
+    <value>Database di produzione</value>
+  </data>
+  <data name="NamePlaceholderProductionServer" xml:space="preserve">
+    <value>Server di produzione</value>
+  </data>
+  <data name="NamePlaceholderProjectFiles" xml:space="preserve">
+    <value>File del progetto</value>
+  </data>
+  <data name="NamePlaceholderProjectRepository" xml:space="preserve">
+    <value>Repository del progetto</value>
+  </data>
+  <data name="NamePlaceholderSharedFiles" xml:space="preserve">
+    <value>File condivisi</value>
+  </data>
+  <data name="NetworkAnyConnectConnectingProgress" xml:space="preserve">
+    <value>Connessione a Cisco AnyConnect tramite proxy SOCKS5 dedicato all'app…</value>
+  </data>
+  <data name="NetworkAnyConnectEngineMissing" xml:space="preserve">
+    <value>Il motore di connessione Cisco AnyConnect integrato manca o non è valido. Reinstalla o aggiorna Asura per ripristinarlo.</value>
+  </data>
+  <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
+    <value>La rotta Cisco AnyConnect isolata richiede OpenConnect e l'helper di rete dell'area di lavoro integrato sull'host.</value>
+  </data>
+  <data name="NetworkAnyConnectWindowsUnavailable" xml:space="preserve">
+    <value>Cisco AnyConnect dedicato all'app richiede script-tun di OpenConnect e l'helper pacchetti integrato, il cui trasporto socket in spazio utente non è disponibile su Windows.</value>
+  </data>
+  <data name="NetworkGatewayAlreadyActive" xml:space="preserve">
+    <value>Questo ambiente dell'area di lavoro dispone già di un gateway di pacchetti host attivo.</value>
+  </data>
+  <data name="NetworkGatewayAnyConnectAdapterMissing" xml:space="preserve">
+    <value>Cisco AnyConnect attualmente espone solo una rotta SOCKS host. Le aree di lavoro isolate richiedono l'adattatore di pacchetti raw OpenConnect, non incluso in questa build.</value>
+  </data>
+  <data name="NetworkGatewayConnectingProgress" xml:space="preserve">
+    <value>Connessione del gateway di pacchetti host in corso…</value>
+  </data>
+  <data name="NetworkGatewayHelperFailed" xml:space="preserve">
+    <value>Impossibile avviare la rotta di rete dell'area di lavoro. Riavvia l'area di lavoro, poi riprova.</value>
+  </data>
+  <data name="NetworkGatewayHelperFailedWithGuest" xml:space="preserve">
+    <value>Impossibile avviare la rotta di rete dell'area di lavoro. Riavvia l'area di lavoro, poi riprova. Router guest: {detail}</value>
+  </data>
+  <data name="NetworkGatewayHelperMissing" xml:space="preserve">
+    <value>L'helper di rete dell'area di lavoro manca in questa installazione di Asura.</value>
+  </data>
+  <data name="NetworkGatewayHostDnsMissing" xml:space="preserve">
+    <value>Asura non è riuscito a leggere le impostazioni DNS dell'host per l'area di lavoro isolata.</value>
+  </data>
+  <data name="NetworkGatewayHostOnlyMissing" xml:space="preserve">
+    <value>L'ambiente dell'area di lavoro non dispone di una rete host-only per il relativo gateway di pacchetti.</value>
+  </data>
+  <data name="NetworkGatewayProcessStopped" xml:space="preserve">
+    <value>{component, select, router {Il router di pacchetti dell'area di lavoro si è arrestato in modo imprevisto.} anyconnect {Cisco AnyConnect si è arrestato in modo imprevisto.} other {Il gateway di pacchetti host si è arrestato in modo imprevisto.}}</value>
+  </data>
+  <data name="NetworkGatewayProcessStoppedExitCode" xml:space="preserve">
+    <value>{component, select, router {Il router di pacchetti dell'area di lavoro si è arrestato in modo imprevisto. Codice di uscita: {exitCode}.} anyconnect {Cisco AnyConnect si è arrestato in modo imprevisto. Codice di uscita: {exitCode}.} other {Il gateway di pacchetti host si è arrestato in modo imprevisto. Codice di uscita: {exitCode}.}}</value>
+  </data>
+  <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
+    <value>La connessione selezionata non ha fornito impostazioni DNS per l'area di lavoro isolata.</value>
+  </data>
+  <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
+    <value>La connessione selezionata non espone una rotta host utilizzabile dal gateway dell'area di lavoro.</value>
+  </data>
+  <data name="NetworkGatewayProviderStopped" xml:space="preserve">
+    <value>La connessione di rete dell'area di lavoro selezionata si è arrestata in modo imprevisto.</value>
+  </data>
+  <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
+    <value>Il provider di rete {kind} non è disponibile.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelAuthentication" xml:space="preserve">
+    <value>Autenticazione del canale di pacchetti non riuscita.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelMalformed" xml:space="preserve">
+    <value>Il canale di pacchetti ha ricevuto un pacchetto non valido.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelSequence" xml:space="preserve">
+    <value>Il canale di pacchetti ha perso l'ordine dei pacchetti.</value>
+  </data>
+  <data name="NetworkGatewayReasonGatewayCrashed" xml:space="preserve">
+    <value>Il gateway Ethernet host si è arrestato in modo anomalo.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestNicUnresponsive" xml:space="preserve">
+    <value>L'interfaccia di rete guest ha smesso di rispondere.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestRejectedPacket" xml:space="preserve">
+    <value>Il guest ha rifiutato un pacchetto di rete in ingresso.</value>
+  </data>
+  <data name="NetworkGatewayReasonHostChannelClosed" xml:space="preserve">
+    <value>Il canale di pacchetti tra host e area di lavoro è stato chiuso.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicCongestion" xml:space="preserve">
+    <value>L'interfaccia di rete host dell'area di lavoro ha esaurito lo spazio di buffer.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicFailed" xml:space="preserve">
+    <value>L'interfaccia di rete host dell'area di lavoro ha riscontrato un errore.</value>
+  </data>
+  <data name="NetworkGatewayReasonShortBuffer" xml:space="preserve">
+    <value>Un pacchetto di rete ha superato la dimensione del buffer della rotta.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelClosed" xml:space="preserve">
+    <value>Il canale di pacchetti tra VPN e area di lavoro è stato chiuso.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelFailed" xml:space="preserve">
+    <value>Il canale di pacchetti tra VPN e area di lavoro ha riscontrato un errore.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnHandshakeFailed" xml:space="preserve">
+    <value>Impossibile stabilire il canale di pacchetti VPN.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketCongestion" xml:space="preserve">
+    <value>Il socket di pacchetti VPN ha esaurito lo spazio di buffer.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketUnresponsive" xml:space="preserve">
+    <value>Il socket di pacchetti VPN ha smesso di rispondere.</value>
+  </data>
+  <data name="NetworkGatewayRouteIncomplete" xml:space="preserve">
+    <value>La rotta host deve trasportare il traffico TCP per ogni famiglia di indirizzi negoziata dell'area di lavoro.</value>
+  </data>
+  <data name="NetworkGatewayRouteStartCanceled" xml:space="preserve">
+    <value>L'avvio della rotta di pacchetti dell'area di lavoro è stato annullato.</value>
+  </data>
+  <data name="NetworkGatewaySocketMissing" xml:space="preserve">
+    <value>L'ambiente dell'area di lavoro non espone il relativo socket del gateway di pacchetti.</value>
+  </data>
+  <data name="NetworkGatewayStartCanceled" xml:space="preserve">
+    <value>L'avvio del gateway di pacchetti host è stato annullato.</value>
+  </data>
+  <data name="NetworkGatewayStartFailed" xml:space="preserve">
+    <value>Impossibile avviare il gateway di pacchetti host. Non è stata aperta alcuna rotta di pacchetti.</value>
+  </data>
+  <data name="NetworkGatewayStartRace" xml:space="preserve">
+    <value>La rotta di pacchetti dell'area di lavoro si è arrestata durante l'avvio.</value>
+  </data>
+  <data name="NetworkGatewayStartingProgress" xml:space="preserve">
+    <value>Avvio del gateway di pacchetti host in corso…</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyHostInvalid" xml:space="preserve">
+    <value>Un proxy HTTPS utilizzato da un'area di lavoro isolata deve avere un nome DNS o un indirizzo IPv4.</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyToolsMissing" xml:space="preserve">
+    <value>L'immagine dell'area di lavoro richiede iproute2, nftables, procps, redsocks, socat e ca-certificates per applicare questo proxy HTTPS.</value>
+  </data>
+  <data name="NetworkGuardProxyCanceled" xml:space="preserve">
+    <value>L'attivazione del proxy dell'area di lavoro isolata è stata annullata dopo l'avvio. Il traffico in uscita diretto viene considerato bloccato perché non è stato possibile confermare lo stato della protezione.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
+    <value>Il traffico DNS non è riuscito a passare attraverso il proxy. Il proxy deve consentire connessioni TCP a un resolver DNS sulla porta 53. Il traffico in uscita diretto rimane bloccato.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
+    <value>L'area di lavoro isolata non è riuscita a configurare il DNS tramite il proxy. Il traffico in uscita diretto rimane bloccato.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordControlCharacters" xml:space="preserve">
+    <value>La password del proxy non può contenere caratteri di controllo.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordNotUtf8" xml:space="preserve">
+    <value>La password del proxy deve essere testo UTF-8 valido.</value>
+  </data>
+  <data name="NetworkGuardProxyPrivilegesMissing" xml:space="preserve">
+    <value>L'utente dell'area di lavoro non può amministrare il confine di rete isolato richiesto dalla rotta proxy.</value>
+  </data>
+  <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
+    <value>L'area di lavoro isolata non è riuscita a risolvere il server proxy in un indirizzo IPv4. Il traffico in uscita diretto rimane bloccato.</value>
+  </data>
+  <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
+    <value>L'area di lavoro isolata non è riuscita ad applicare la rotta proxy. Il traffico in uscita diretto rimane bloccato.</value>
+  </data>
+  <data name="NetworkGuardProxyServiceFailed" xml:space="preserve">
+    <value>L'area di lavoro isolata non è riuscita ad avviare il proprio servizio proxy trasparente. Il traffico in uscita diretto rimane bloccato.</value>
+  </data>
+  <data name="NetworkGuardProxyStartUnconfirmed" xml:space="preserve">
+    <value>Il proxy dell'area di lavoro isolata non ha completato l'avvio. Il traffico in uscita diretto viene considerato bloccato perché non è stato possibile confermare lo stato della protezione.</value>
+  </data>
+  <data name="NetworkGuardProxyToolsMissing" xml:space="preserve">
+    <value>L'immagine dell'area di lavoro richiede iproute2, nftables, procps e redsocks per applicare questo proxy.</value>
+  </data>
+  <data name="NetworkGuardStateUnconfirmed" xml:space="preserve">
+    <value>{reason} Il traffico in uscita diretto viene considerato bloccato perché non è stato possibile confermare lo stato della protezione.</value>
+  </data>
+  <data name="NetworkKillSwitchArmFailed" xml:space="preserve">
+    <value>Impossibile abilitare il kill switch di rete dell'area di lavoro all'interno dell'ambiente isolato.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceled" xml:space="preserve">
+    <value>La modifica del kill switch di rete dell'area di lavoro è stata annullata.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceledAfterLaunch" xml:space="preserve">
+    <value>La modifica del kill switch di rete dell'area di lavoro è stata annullata dopo l'avvio. Il traffico in uscita diretto viene considerato bloccato perché non è stato possibile confermare lo stato della protezione.</value>
+  </data>
+  <data name="NetworkKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Il kill switch di rete dell'area di lavoro non è riuscito a ripristinare il traffico in uscita diretto dall'ambiente isolato.</value>
+  </data>
+  <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
+    <value>Il kill switch VPN richiede l'isolamento dell'area di lavoro; il routing dell'host non viene mai modificato.</value>
+  </data>
+  <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
+    <value>L'utente dell'area di lavoro non può amministrare il namespace di rete isolato richiesto dal kill switch.</value>
+  </data>
+  <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
+    <value>L'area di lavoro isolata richiede iproute2, nftables e procps per applicare il proprio kill switch di rete.</value>
+  </data>
+  <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
+    <value>Questo runtime di isolamento dell'area di lavoro non può applicare il kill switch VPN.</value>
+  </data>
+  <data name="NetworkPasswordNeeded" xml:space="preserve">
+    <value>{name} richiede una password per connettersi.</value>
+  </data>
+  <data name="NetworkProxyAdapterStartFailed" xml:space="preserve">
+    <value>Impossibile avviare l'adattatore proxy locale.</value>
+  </data>
+  <data name="NetworkProxyConfigurationInvalid" xml:space="preserve">
+    <value>La connessione di rete selezionata non è una configurazione proxy.</value>
+  </data>
+  <data name="NetworkProxyCredentialAuthenticationRequired" xml:space="preserve">
+    <value>È richiesta l'autenticazione per accedere alla credenziale del proxy.</value>
+  </data>
+  <data name="NetworkProxyCredentialCanceled" xml:space="preserve">
+    <value>L'accesso alla credenziale del proxy è stato annullato.</value>
+  </data>
+  <data name="NetworkProxyCredentialUnavailable" xml:space="preserve">
+    <value>La credenziale del proxy non è disponibile.</value>
+  </data>
+  <data name="NetworkProxyEnabledStatus" xml:space="preserve">
+    <value>Proxy abilitato</value>
+  </data>
+  <data name="NetworkProxyEnforcedInWorkspace" xml:space="preserve">
+    <value>Il proxy è applicato all'interno dell'ambiente dell'area di lavoro.</value>
+  </data>
+  <data name="NetworkProxyIsolatedUnavailable" xml:space="preserve">
+    <value>Il routing tramite proxy non può ancora coprire tutto il traffico di un'area di lavoro isolata.</value>
+  </data>
+  <data name="NetworkProxyPasswordRejected" xml:space="preserve">
+    <value>Il proxy ha rifiutato la password fornita.</value>
+  </data>
+  <data name="NetworkProxyPreparingProgress" xml:space="preserve">
+    <value>Preparazione dell'adattatore proxy in corso…</value>
+  </data>
+  <data name="NetworkProxyProbeDestinationRejected" xml:space="preserve">
+    <value>Il proxy ha rifiutato le connessioni ai peer pubblici di controllo integrità. Controlla le destinazioni consentite e i criteri di accesso.</value>
+  </data>
+  <data name="NetworkProxyProbeFailed" xml:space="preserve">
+    <value>Il proxy non è riuscito a trasportare il controllo integrità pubblico. Controlla indirizzo, credenziali, destinazioni consentite e firewall.</value>
+  </data>
+  <data name="NetworkProxyProbeHandshakeRejected" xml:space="preserve">
+    <value>Il proxy ha rifiutato il controllo integrità SOCKS5 di Asura.</value>
+  </data>
+  <data name="NetworkProxyProbeInvalidResponse" xml:space="preserve">
+    <value>Il traffico ha attraversato il proxy, ma il peer pubblico di controllo integrità ha restituito una risposta non valida.</value>
+  </data>
+  <data name="NetworkProxyProbeListenerUnavailable" xml:space="preserve">
+    <value>L'adattatore proxy locale si è arrestato prima che Asura potesse testarlo.</value>
+  </data>
+  <data name="NetworkProxyProbeTimedOut" xml:space="preserve">
+    <value>Il proxy è andato in timeout durante il raggiungimento dei peer pubblici di controllo integrità. Controlla indirizzo, firewall e criteri di accesso.</value>
+  </data>
+  <data name="NetworkProxyProbeTlsRejected" xml:space="preserve">
+    <value>Il traffico ha attraversato il proxy, ma la convalida TLS non è riuscita. Verifica la presenza di intercettazione TLS sulla rotta.</value>
+  </data>
+  <data name="NetworkProxyTestCanceled" xml:space="preserve">
+    <value>Il test della rotta proxy è stato annullato.</value>
+  </data>
+  <data name="NetworkProxyVerifyingProgress" xml:space="preserve">
+    <value>Verifica della raggiungibilità della rotta proxy in corso…</value>
+  </data>
+  <data name="NetworkReconnectingAutomatically" xml:space="preserve">
+    <value>{reason} Riconnessione automatica in corso.</value>
+  </data>
+  <data name="NetworkRouteCleanupFailed" xml:space="preserve">
+    <value>Impossibile chiudere in sicurezza la rotta precedente.</value>
+  </data>
+  <data name="NetworkRouteConnectCanceled" xml:space="preserve">
+    <value>La connessione della rotta è stata annullata.</value>
+  </data>
+  <data name="NetworkRouteConnectionLost" xml:space="preserve">
+    <value>La rotta ha perso la connessione.</value>
+  </data>
+  <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
+    <value>Il gateway di rete dell'area di lavoro isolata non è diventato pronto.</value>
+  </data>
+  <data name="NetworkRouteGatewayUnavailable" xml:space="preserve">
+    <value>Questa installazione non può avviare il gateway di rete dell'area di lavoro isolata.</value>
+  </data>
+  <data name="NetworkRoutePasswordRejectedWaiting" xml:space="preserve">
+    <value>Password salvata rifiutata. In attesa di una sostituzione…</value>
+  </data>
+  <data name="NetworkRouteProviderNotAvailable" xml:space="preserve">
+    <value>Il provider di rete {kind} non è disponibile.</value>
+  </data>
+  <data name="NetworkRouteProviderUnusable" xml:space="preserve">
+    <value>Il provider di rete non ha restituito una rotta utilizzabile per l'area di lavoro.</value>
+  </data>
+  <data name="NetworkRouteReconnectStopped" xml:space="preserve">
+    <value>La riconnessione automatica di rete si è arrestata in modo imprevisto. Seleziona nuovamente la rotta per riprovare.</value>
+  </data>
+  <data name="NetworkRouteWaitingForPassword" xml:space="preserve">
+    <value>In attesa della password…</value>
+  </data>
+  <data name="NetworkRouterHelperMissing" xml:space="preserve">
+    <value>Impossibile avviare il router di pacchetti dell'area di lavoro perché manca un helper necessario.</value>
+  </data>
+  <data name="NetworkRouterStartingProgress" xml:space="preserve">
+    <value>Avvio del router di pacchetti dell'area di lavoro in corso…</value>
+  </data>
+  <data name="NetworkSecretAccessCanceled" xml:space="preserve">
+    <value>L'accesso a “{secret}” è stato annullato.</value>
+  </data>
+  <data name="NetworkSecretAnyConnectCertificate" xml:space="preserve">
+    <value>certificato client Cisco AnyConnect</value>
+  </data>
+  <data name="NetworkSecretAnyConnectPassword" xml:space="preserve">
+    <value>password Cisco AnyConnect</value>
+  </data>
+  <data name="NetworkSecretAuthenticationRequired" xml:space="preserve">
+    <value>È richiesta l'autenticazione per accedere a “{secret}”.</value>
+  </data>
+  <data name="NetworkSecretOpenVpnPassword" xml:space="preserve">
+    <value>password OpenVPN</value>
+  </data>
+  <data name="NetworkSecretTailscaleAuthKey" xml:space="preserve">
+    <value>chiave di autenticazione Tailscale</value>
+  </data>
+  <data name="NetworkSecretUnavailable" xml:space="preserve">
+    <value>Il segreto “{secret}” non è disponibile o non è valido.</value>
+  </data>
+  <data name="NetworkSecretVpnConfiguration" xml:space="preserve">
+    <value>configurazione {name}</value>
+  </data>
+  <data name="NetworkSelectRouteToReconnect" xml:space="preserve">
+    <value>{reason} Seleziona di nuovo la route per riconnetterti.</value>
+  </data>
+  <data name="NetworkSettingsMenuItem" xml:space="preserve">
+    <value>Impostazioni di rete…</value>
+  </data>
+  <data name="NetworkSettingsSaveFailed" xml:space="preserve">
+    <value>Asura non è riuscito a salvare le impostazioni di rete. Riprova.</value>
+  </data>
+  <data name="NetworkSettingsSaveRefusedFallback" xml:space="preserve">
+    <value>Asura non può ancora salvare le impostazioni di rete. Scegli una route disponibile, quindi riprova.</value>
+  </data>
+  <data name="NetworkTailscaleApprovalTimedOut" xml:space="preserve">
+    <value>Tailscale non ha approvato questo dispositivo entro cinque minuti. Verifica che nella pagina di accesso sia stato usato l'account di questa tailnet e che il piano della tailnet sia attivo, quindi riconnettiti. Una chiave di autenticazione nelle impostazioni della connessione consente di accedere senza browser.</value>
+  </data>
+  <data name="NetworkTailscaleAuthenticatingProgress" xml:space="preserve">
+    <value>Autenticazione della rete Tailscale privata…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingApproval" xml:space="preserve">
+    <value>Approva questo dispositivo nella console di amministrazione di Tailscale. In attesa dell'approvazione del dispositivo…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingSignIn" xml:space="preserve">
+    <value>Completa l'accesso a Tailscale nel browser. In attesa dell'autenticazione…</value>
+  </data>
+  <data name="NetworkTailscaleBrowserUnavailable" xml:space="preserve">
+    <value>Asura non è riuscito ad aprire la pagina di accesso di Tailscale. Controlla il browser predefinito e riprova, oppure aggiungi una chiave di autenticazione nelle impostazioni della connessione.</value>
+  </data>
+  <data name="NetworkTailscaleControlSocketMissing" xml:space="preserve">
+    <value>Il daemon privato di Tailscale non ha creato il proprio socket di controllo locale.</value>
+  </data>
+  <data name="NetworkTailscaleEngineMissing" xml:space="preserve">
+    <value>Il motore di connessione Tailscale incluso è mancante o non valido. Reinstalla o aggiorna Asura per ripristinarlo.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeAmbiguous" xml:space="preserve">
+    <value>Più dispositivi visibili corrispondono a questo nome di nodo di uscita. Usa il relativo IP Tailscale o il nome MagicDNS completo.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeCheckName" xml:space="preserve">
+    <value>Verifica che il nome corrisponda a un nodo di uscita visibile e approvato nella tailnet di questo client.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeFailed" xml:space="preserve">
+    <value>Tailscale ha effettuato l'accesso, ma non è riuscito a selezionare il nodo di uscita (codice di uscita {exitCode}). {reason}</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeIsSelf" xml:space="preserve">
+    <value>L'indirizzo selezionato appartiene allo stesso client Tailscale privato di Asura. Seleziona un altro dispositivo Tailscale come nodo di uscita.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotAdvertised" xml:space="preserve">
+    <value>Tailscale ha trovato il dispositivo, ma non offre un nodo di uscita a questo client. Verifica l'annuncio del nodo di uscita e l'approvazione della route.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotVisible" xml:space="preserve">
+    <value>Il nome o l'IP selezionato non è nella mappa dei peer di questo client. Verifica la visibilità del dispositivo e l'accesso al nodo di uscita nei criteri della tailnet, oppure prova l'IP Tailscale del nodo.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeTimedOut" xml:space="preserve">
+    <value>La selezione del nodo di uscita Tailscale non ha completato in tempo il passaggio di connessione corrente.</value>
+  </data>
+  <data name="NetworkTailscaleLoginFailed" xml:space="preserve">
+    <value>Il client Tailscale privato non è riuscito ad accedere (codice di uscita {exitCode}). Controlla la chiave di autenticazione, il server di controllo e l'approvazione del dispositivo.</value>
+  </data>
+  <data name="NetworkTailscaleNotRunning" xml:space="preserve">
+    <value>Tailscale non ha segnalato alcuna sessione in esecuzione. Controlla l'approvazione del dispositivo nella console di amministrazione della tailnet, quindi riprova.</value>
+  </data>
+  <data name="NetworkTailscaleSelectingExitNodeProgress" xml:space="preserve">
+    <value>Selezione del nodo di uscita Tailscale…</value>
+  </data>
+  <data name="NetworkTailscaleSignInLinkInvalid" xml:space="preserve">
+    <value>Tailscale ha restituito un link di accesso non valido. Controlla il server di controllo nelle impostazioni della route.</value>
+  </data>
+  <data name="NetworkTailscaleSignInProcessFailed" xml:space="preserve">
+    <value>Impossibile eseguire il processo di accesso a Tailscale. Prova a connetterti di nuovo.</value>
+  </data>
+  <data name="NetworkTailscaleSignedIn" xml:space="preserve">
+    <value>Accesso effettuato alla tailnet “{tailnet}”.</value>
+  </data>
+  <data name="NetworkTailscaleSignedInDifferent" xml:space="preserve">
+    <value>Accesso effettuato alla tailnet “{tailnet}”, anziché “{previous}” usata in precedenza da questa route.</value>
+  </data>
+  <data name="NetworkTailscaleSocksUnavailable" xml:space="preserve">
+    <value>Tailscale segnala una sessione in esecuzione, ma il relativo listener SOCKS locale non è disponibile.</value>
+  </data>
+  <data name="NetworkTailscaleStartingProgress" xml:space="preserve">
+    <value>Avvio di una rete Tailscale privata in userspace…</value>
+  </data>
+  <data name="NetworkTailscaleStatusUnreadable" xml:space="preserve">
+    <value>Configurazione di Tailscale completata, ma non è stato possibile leggere il suo stato locale.</value>
+  </data>
+  <data name="NetworkTailscaleStillAwaitingSignIn" xml:space="preserve">
+    <value>Ancora in attesa che Tailscale approvi questo dispositivo. Se nella pagina di accesso è stato usato un account Tailscale diverso o una tailnet il cui piano è scaduto, Tailscale non lo approverà. Cambia account nella pagina, quindi accedi di nuovo.</value>
+  </data>
+  <data name="NetworkTailscaleWindowsUnavailable" xml:space="preserve">
+    <value>In questa build non è ancora disponibile su Windows un socket di controllo tailscaled privato limitato all'app. Asura non riutilizzerà il servizio Tailscale di sistema.</value>
+  </data>
+  <data name="NetworkVpnAuthenticationRejected" xml:space="preserve">
+    <value>{name} ha rifiutato l'autenticazione fornita.</value>
+  </data>
+  <data name="NetworkVpnConfigurationMissing" xml:space="preserve">
+    <value>La connessione selezionata non contiene una configurazione {name}.</value>
+  </data>
+  <data name="NetworkVpnConnectCanceled" xml:space="preserve">
+    <value>Connessione di {name} annullata.</value>
+  </data>
+  <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
+    <value>Connessione di {name} alla route pacchetti dell'area di lavoro…</value>
+  </data>
+  <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
+    <value>Connessione di {name} tramite la rete userspace limitata all'app…</value>
+  </data>
+  <data name="NetworkVpnEngineMissing" xml:space="preserve">
+    <value>Il motore {name} incluso è mancante. Reinstalla o aggiorna Asura.</value>
+  </data>
+  <data name="NetworkVpnEngineMissingOrInvalid" xml:space="preserve">
+    <value>Il motore {name} incluso è mancante o non valido. Reinstalla o aggiorna Asura.</value>
+  </data>
+  <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
+    <value>Le connessioni isolate dell'area di lavoro devono usare il gateway pacchetti dell'host. Non è necessario alcun software VPN all'interno dell'immagine dell'area di lavoro.</value>
+  </data>
+  <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Il kill switch VPN dell'area di lavoro non è riuscito a ripristinare il traffico in uscita diretto dell'ambiente isolato.</value>
+  </data>
+  <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
+    <value>{name} non è riuscito a stabilire la route pacchetti dell'area di lavoro.</value>
+  </data>
+  <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
+    <value>Impossibile avviare il processo userspace di {name}.</value>
+  </data>
+  <data name="NetworkVpnProcessStopped" xml:space="preserve">
+    <value>Il processo VPN limitato all'app si è arrestato inaspettatamente. Codice di uscita: {exitCode}.</value>
+  </data>
+  <data name="NetworkVpnProcessStoppedRejected" xml:space="preserve">
+    <value>Il processo VPN limitato all'app si è arrestato inaspettatamente. Codice di uscita: {exitCode}. Il server VPN ha rifiutato l'autenticazione.</value>
+  </data>
+  <data name="NetworkVpnProcessUnmonitored" xml:space="preserve">
+    <value>Non è stato più possibile monitorare il processo VPN limitato all'app.</value>
+  </data>
+  <data name="NetworkVpnSessionEstablished" xml:space="preserve">
+    <value>{name} ha stabilito la propria sessione VPN limitata all'app.</value>
+  </data>
+  <data name="NetworkVpnSocksRouteNotReady" xml:space="preserve">
+    <value>{name} non ha esposto una route SOCKS5 limitata all'app pronta.</value>
+  </data>
+  <data name="NetworkVpnStepTimedOut" xml:space="preserve">
+    <value>{name} non ha completato in tempo il passaggio di connessione corrente.</value>
+  </data>
+  <data name="NetworkingAddRouteButtonName" xml:space="preserve">
+    <value>Aggiungi una route</value>
+  </data>
+  <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
+    <value>Tutte le aree di lavoro usano questa impostazione, a meno che le loro impostazioni non la sostituiscano.</value>
+  </data>
+  <data name="NetworkingDefaultGroupHeading" xml:space="preserve">
+    <value>Predefinito per le aree di lavoro</value>
+  </data>
+  <data name="NetworkingDefaultRouteDescription" xml:space="preserve">
+    <value>Diretta usa la rete di questo computer.</value>
+  </data>
+  <data name="NetworkingDefaultRouteLabel" xml:space="preserve">
+    <value>Route</value>
+  </data>
+  <data name="NetworkingDefaultRouteName" xml:space="preserve">
+    <value>Route predefinita</value>
+  </data>
+  <data name="NetworkingDefaultRouteProblemName" xml:space="preserve">
+    <value>Problema con la route predefinita</value>
+  </data>
+  <data name="NetworkingDeleteRouteButtonName" xml:space="preserve">
+    <value>Elimina la route selezionata</value>
+  </data>
+  <data name="NetworkingDeleteRouteTooltip" xml:space="preserve">
+    <value>Elimina route…</value>
+  </data>
+  <data name="NetworkingDescription" xml:space="preserve">
+    <value>Invia il traffico dell'area di lavoro tramite un proxy o una VPN salvati. Ogni area di lavoro segue l'impostazione predefinita seguente o sceglie la propria route.</value>
+  </data>
+  <data name="NetworkingHeading" xml:space="preserve">
+    <value>Rete</value>
+  </data>
+  <data name="NetworkingKillSwitchDescription" xml:space="preserve">
+    <value>Blocca il traffico instradato quando la route non funziona invece di connettersi direttamente. I programmi che ignorano le impostazioni proxy non vengono bloccati; isola un'area di lavoro se deve esserlo ogni processo.</value>
+  </data>
+  <data name="NetworkingKillSwitchLabel" xml:space="preserve">
+    <value>Kill switch</value>
+  </data>
+  <data name="NetworkingKillSwitchName" xml:space="preserve">
+    <value>Kill switch predefinito</value>
+  </data>
+  <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
+    <value>Sposta nell'area di lavoro</value>
+  </data>
+  <data name="NetworkingNewRouteTooltip" xml:space="preserve">
+    <value>Nuova route…</value>
+  </data>
+  <data name="NetworkingNoRoutesText" xml:space="preserve">
+    <value>Aggiungi un proxy o una VPN, quindi impostalo come predefinito o rendilo disponibile per un'area di lavoro.</value>
+  </data>
+  <data name="NetworkingNoRoutesTitle" xml:space="preserve">
+    <value>Ancora nessuna route</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
+    <value>Queste mantengono route utilizzabili solo da loro. Apri le impostazioni di rete di un'area di lavoro per visualizzarle.</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
+    <value>Aree di lavoro con proprie route</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
+    <value>Queste mantengono le proprie impostazioni di rete, quindi le modifiche apportate qui non hanno effetto su di esse.</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesLabel" xml:space="preserve">
+    <value>Aree di lavoro con proprie impostazioni</value>
+  </data>
+  <data name="NetworkingRoutesDescription" xml:space="preserve">
+    <value>Proxy e VPN salvati disponibili per ogni area di lavoro. Le credenziali restano in {store}.</value>
+  </data>
+  <data name="NetworkingRoutesHeading" xml:space="preserve">
+    <value>Route</value>
+  </data>
+  <data name="NewConnectionCredentialButtonName" xml:space="preserve">
+    <value>Nuova credenziale di connessione</value>
+  </data>
+  <data name="NewConnectionEllipsis" xml:space="preserve">
+    <value>Nuova connessione…</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Nuova connessione</value>
+  </data>
+  <data name="NewCredentialButton" xml:space="preserve">
+    <value>Nuova credenziale…</value>
+  </data>
+  <data name="NewFileCredentialButtonName" xml:space="preserve">
+    <value>Nuova credenziale di connessione file</value>
+  </data>
+  <data name="NewPassphraseButton" xml:space="preserve">
+    <value>Nuova passphrase…</value>
+  </data>
+  <data name="NewPassphraseButtonName" xml:space="preserve">
+    <value>Nuova passphrase chiave privata</value>
+  </data>
+  <data name="NewRouteDefaultName" xml:space="preserve">
+    <value>Nuova route</value>
+  </data>
+  <data name="NewRouteTitle" xml:space="preserve">
+    <value>Nuova route</value>
+  </data>
+  <data name="NoCredentialDetail" xml:space="preserve">
+    <value>Non usare alcuna credenziale per questo campo.</value>
+  </data>
+  <data name="NoPassphraseOption" xml:space="preserve">
+    <value>Nessuna passphrase</value>
+  </data>
+  <data name="NoPreviouslyTrustedKey" xml:space="preserve">
+    <value>Nessuna chiave attendibile precedente</value>
+  </data>
+  <data name="NoRoutesOfferedMenuItem" xml:space="preserve">
+    <value>Nessuna route disponibile</value>
+  </data>
+  <data name="NoStoredCredentialOption" xml:space="preserve">
+    <value>Nessuna credenziale memorizzata</value>
+  </data>
+  <data name="OpenNetworkingSettingsName" xml:space="preserve">
+    <value>Apri impostazioni di rete</value>
+  </data>
+  <data name="OpenRouteBeforeSaving" xml:space="preserve">
+    <value>Apri una route prima di salvarla.</value>
+  </data>
+  <data name="OpenRouteBeforeTesting" xml:space="preserve">
+    <value>Apri una route prima di testarla.</value>
+  </data>
+  <data name="OpenVpnConfigurationHint" xml:space="preserve">
+    <value>Il file di configurazione del client, archiviato in {store}.</value>
+  </data>
+  <data name="OpenVpnPasswordHint" xml:space="preserve">
+    <value>Facoltativa. Senza una password memorizzata, viene richiesta a ogni connessione della route.</value>
+  </data>
+  <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
+    <value>Credenziale profilo OpenVPN</value>
+  </data>
+  <data name="OpenVpnProfileReferenceRequired" xml:space="preserve">
+    <value>Inserisci il riferimento alla credenziale del profilo OpenVPN.</value>
+  </data>
+  <data name="OpenVpnUsernameFieldName" xml:space="preserve">
+    <value>Nome utente OpenVPN</value>
+  </data>
+  <data name="OpenVpnUsernameHint" xml:space="preserve">
+    <value>Per l'autenticazione con password, come Proton VPN. Lascia vuoto per i profili basati solo su certificato.</value>
+  </data>
+  <data name="OpeningRepositoryStatus" xml:space="preserve">
+    <value>Apertura del repository</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Facoltativo.</value>
+  </data>
+  <data name="OptionalPlaceholder" xml:space="preserve">
+    <value>Facoltativo</value>
+  </data>
+  <data name="PanelConnectionFilterName" xml:space="preserve">
+    <value>Filtra connessioni salvate</value>
+  </data>
+  <data name="PanelConnectionFilterPlaceholder" xml:space="preserve">
+    <value>Filtra connessioni</value>
+  </data>
+  <data name="PanelConnectionNewButtonName" xml:space="preserve">
+    <value>Crea e connetti una nuova connessione</value>
+  </data>
+  <data name="PanelConnectionNoMatches" xml:space="preserve">
+    <value>Nessuna connessione salvata corrispondente.</value>
+  </data>
+  <data name="PanelConnectionSelectorName" xml:space="preserve">
+    <value>Connessione: {name}</value>
+  </data>
+  <data name="PassphraseOptionalLabel" xml:space="preserve">
+    <value>Passphrase (facoltativa)</value>
+  </data>
+  <data name="PassphraseValueHint" xml:space="preserve">
+    <value>Inserisci la passphrase che sblocca la chiave privata.</value>
+  </data>
+  <data name="PasswordNeedsUsername" xml:space="preserve">
+    <value>Una password richiede un nome utente. Inserisci il nome utente oppure rimuovi la password.</value>
+  </data>
+  <data name="PasswordPromptCanceled" xml:space="preserve">
+    <value>La richiesta della password è stata annullata.</value>
+  </data>
+  <data name="PasswordPromptFailed" xml:space="preserve">
+    <value>Asura non è riuscito a mostrare la richiesta della password. Prova a connetterti di nuovo.</value>
+  </data>
+  <data name="PasswordPromptNoWindow" xml:space="preserve">
+    <value>“{name}” richiede una password, ma non è aperta alcuna finestra di Asura per richiederla. Apri una finestra, quindi connettiti di nuovo.</value>
+  </data>
+  <data name="PasswordRequiredToConnect" xml:space="preserve">
+    <value>Inserisci una password per connetterti a “{name}”.</value>
+  </data>
+  <data name="PasswordSecretReferenceRequired" xml:space="preserve">
+    <value>Il riferimento al segreto della password è obbligatorio.</value>
+  </data>
+  <data name="PasswordValueHint" xml:space="preserve">
+    <value>Inserisci la password per questa connessione.</value>
+  </data>
+  <data name="PreparingCredentialsDetail" xml:space="preserve">
+    <value>Preparazione delle credenziali…</value>
+  </data>
+  <data name="PreviousCredentialNotReplaced" xml:space="preserve">
+    <value>Impossibile sostituire la credenziale precedente perché {store} non l'ha rimossa. Riprova.</value>
+  </data>
+  <data name="PrivateKeyPassphrasePickerName" xml:space="preserve">
+    <value>Passphrase della chiave privata</value>
+  </data>
+  <data name="PrivateKeySecretReferenceRequired" xml:space="preserve">
+    <value>Il riferimento al segreto della chiave privata è obbligatorio.</value>
+  </data>
+  <data name="PrivateKeyValueHint" xml:space="preserve">
+    <value>Incolla la chiave privata completa, incluse le righe BEGIN ed END.</value>
+  </data>
+  <data name="ProgressAuthenticating" xml:space="preserve">
+    <value>Autenticazione</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Creazione del piano di avvio</value>
+  </data>
+  <data name="ProgressCheckingCredentials" xml:space="preserve">
+    <value>Verifica delle credenziali</value>
+  </data>
+  <data name="ProgressDetectingRuntime" xml:space="preserve">
+    <value>Rilevamento del runtime</value>
+  </data>
+  <data name="ProgressInspectingHostKey" xml:space="preserve">
+    <value>Verifica della chiave host</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Verifica dell'endpoint</value>
+  </data>
+  <data name="ProgressReconnecting" xml:space="preserve">
+    <value>Riconnessione</value>
+  </data>
+  <data name="ProgressTestComplete" xml:space="preserve">
+    <value>Test completato</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Convalida del profilo</value>
+  </data>
+  <data name="PromptCredentialDetail" xml:space="preserve">
+    <value>La password viene usata solo per quella connessione e non viene memorizzata.</value>
+  </data>
+  <data name="PromptOnEachConnectionOption" xml:space="preserve">
+    <value>Chiedi a ogni connessione</value>
+  </data>
+  <data name="ProxyHostFieldName" xml:space="preserve">
+    <value>Host proxy</value>
+  </data>
+  <data name="ProxyHostInvalid" xml:space="preserve">
+    <value>Inserisci il nome host o l'indirizzo IP del proxy, senza spazi, barre o uno schema come http://.</value>
+  </data>
+  <data name="ProxyPortFieldName" xml:space="preserve">
+    <value>Porta proxy</value>
+  </data>
+  <data name="ProxyPortInvalid" xml:space="preserve">
+    <value>Inserisci una porta proxy compresa tra 1 e 65535.</value>
+  </data>
+  <data name="ProxyProtocolLabel" xml:space="preserve">
+    <value>Protocollo</value>
+  </data>
+  <data name="ProxyProtocolPickerName" xml:space="preserve">
+    <value>Protocollo proxy</value>
+  </data>
+  <data name="ProxyReadyDetail" xml:space="preserve">
+    <value>Il proxy ha superato il controllo su questo computer. Il collegamento all'area di lavoro isolata viene verificato quando la route viene selezionata in un'area di lavoro.</value>
+  </data>
+  <data name="ProxyUsernameFieldName" xml:space="preserve">
+    <value>Nome utente proxy</value>
+  </data>
+  <data name="ProxyUsernameHint" xml:space="preserve">
+    <value>Obbligatorio quando si usa una password.</value>
+  </data>
+  <data name="ReadingRouteCredentialsDetail" xml:space="preserve">
+    <value>Lettura delle credenziali di questa route da {store}…</value>
+  </data>
+  <data name="RecoveryEditProfile" xml:space="preserve">
+    <value>Modifica la connessione, quindi riprova.</value>
+  </data>
+  <data name="RecoveryGrantPermission" xml:space="preserve">
+    <value>Consenti l'accesso nelle impostazioni di sistema, quindi riprova.</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Installalo, quindi riprova.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Controlla le impostazioni di accesso, quindi riprova.</value>
+  </data>
+  <data name="RecoveryReviewHostKey" xml:space="preserve">
+    <value>Esamina la chiave host, quindi connettiti di nuovo.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Scegli un container in esecuzione, quindi riprova.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Scegli una distribuzione WSL installata, quindi riprova.</value>
+  </data>
+  <data name="RecoveryUnlockSecretStore" xml:space="preserve">
+    <value>Sblocca {store}, quindi riprova.</value>
+  </data>
+  <data name="ReferencedConnectionMissingDetail" xml:space="preserve">
+    <value>La connessione SSH salvata a cui faceva riferimento questo profilo non esiste più. Inserisci l'endpoint manualmente oppure scegli un'altra connessione salvata.</value>
+  </data>
+  <data name="ReferencedConnectionMissingStatus" xml:space="preserve">
+    <value>Connessione di riferimento mancante</value>
+  </data>
+  <data name="ReferencedConnectionNoLongerExists" xml:space="preserve">
+    <value>La connessione di riferimento non esiste più.</value>
+  </data>
+  <data name="RemoteRootLabel" xml:space="preserve">
+    <value>Root remota</value>
+  </data>
+  <data name="ReopenSignInMenuItem" xml:space="preserve">
+    <value>Riapri pagina di accesso</value>
+  </data>
+  <data name="ReopenSignInName" xml:space="preserve">
+    <value>Apri di nuovo la pagina di accesso alla rete</value>
+  </data>
+  <data name="ReplaceTrustedKeyButton" xml:space="preserve">
+    <value>Sostituisci chiave attendibile…</value>
+  </data>
+  <data name="ReplaceTrustedKeyConfirm" xml:space="preserve">
+    <value>Sostituisci chiave attendibile</value>
+  </data>
+  <data name="ReplacementValueRequired" xml:space="preserve">
+    <value>Inserisci un valore sostitutivo prima di ruotare la credenziale.</value>
+  </data>
+  <data name="RepositoryBrowseRefusedFallback" xml:space="preserve">
+    <value>Asura non può cercare un repository con queste impostazioni. Controlla i valori dell'host e dell'accesso, quindi riprova.</value>
+  </data>
+  <data name="RepositoryNotOpenedStatus" xml:space="preserve">
+    <value>Repository non aperto</value>
+  </data>
+  <data name="RepositoryOpenedDetail" xml:space="preserve">
+    <value>Repository Git in {path}.</value>
+  </data>
+  <data name="RepositoryOpenedStatus" xml:space="preserve">
+    <value>Repository aperto</value>
+  </data>
+  <data name="RepositoryPathFieldName" xml:space="preserve">
+    <value>Percorso del repository Git</value>
+  </data>
+  <data name="RepositoryPathHint" xml:space="preserve">
+    <value>La connessione si apre in questo repository.</value>
+  </data>
+  <data name="RepositoryPathLabel" xml:space="preserve">
+    <value>Percorso del repository</value>
+  </data>
+  <data name="RepositoryPathRequired" xml:space="preserve">
+    <value>Il percorso del repository è obbligatorio.</value>
+  </data>
+  <data name="ResolvingRepositoryDetail" xml:space="preserve">
+    <value>Risoluzione di {path} sulla destinazione…</value>
+  </data>
+  <data name="ReviewHostKeyButton" xml:space="preserve">
+    <value>Esamina chiave host…</value>
+  </data>
+  <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
+    <value>Un'area di lavoro è connessa con queste impostazioni Tailscale. La relativa sessione autenticata è attiva; non è necessario alcun altro accesso.</value>
+  </data>
+  <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
+    <value>Route già connessa</value>
+  </data>
+  <data name="RouteConnectFailed" xml:space="preserve">
+    <value>Asura non è riuscito a connettersi. Controlla le impostazioni della route, quindi riprova.</value>
+  </data>
+  <data name="RouteConnectionTestUnavailable" xml:space="preserve">
+    <value>I test di connessione non sono disponibili finché non potranno usare la route di rete attiva dell'area di lavoro.</value>
+  </data>
+  <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
+    <value>{store} non è riuscito a fornire i dettagli delle credenziali per questa route.</value>
+  </data>
+  <data name="RouteDeleteFailed" xml:space="preserve">
+    <value>Asura non è riuscito a eliminare la route. Riprova.</value>
+  </data>
+  <data name="RouteDeleted" xml:space="preserve">
+    <value>Eliminata {name}.</value>
+  </data>
+  <data name="RouteDeletedCredentialNotRemoved" xml:space="preserve">
+    <value>Eliminata “{name}”, ma non è stato possibile rimuovere una credenziale da {store}. Eliminala in Impostazioni › Sicurezza e segreti.</value>
+  </data>
+  <data name="RouteDraftDiscardedCredentialNotRemoved" xml:space="preserve">
+    <value>La bozza della route è stata scartata, ma non è stato possibile rimuovere una credenziale inutilizzata da {store}. Eliminala in Impostazioni › Sicurezza e segreti.</value>
+  </data>
+  <data name="RouteEditorSubtitle" xml:space="preserve">
+    <value>La connessione memorizza i riferimenti alle credenziali; i valori restano in {store}.</value>
+  </data>
+  <data name="RouteKindAnyConnectDescription" xml:space="preserve">
+    <value>Gateway compatibile con Cisco AnyConnect tramite OpenConnect.</value>
+  </data>
+  <data name="RouteKindOpenVpnDescription" xml:space="preserve">
+    <value>Profilo client OpenVPN archiviato in {store}.</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteKindProxyDescription" xml:space="preserve">
+    <value>Proxy SOCKS5, HTTP o HTTPS.</value>
+  </data>
+  <data name="RouteKindTailscaleDescription" xml:space="preserve">
+    <value>Nodo di uscita Tailscale per il traffico dell'area di lavoro.</value>
+  </data>
+  <data name="RouteKindWireGuardDescription" xml:space="preserve">
+    <value>Configurazione client WireGuard archiviata in {store}.</value>
+  </data>
+  <data name="RouteNameFieldName" xml:space="preserve">
+    <value>Nome route</value>
+  </data>
+  <data name="RouteNamePlaceholder" xml:space="preserve">
+    <value>VPN ufficio</value>
+  </data>
+  <data name="RouteNameRequired" xml:space="preserve">
+    <value>Inserisci un nome per questa route.</value>
+  </data>
+  <data name="RouteNoLongerExists" xml:space="preserve">
+    <value>Questa route non esiste più.</value>
+  </data>
+  <data name="RoutePasswordHint" xml:space="preserve">
+    <value>Una password memorizzata oppure una richiesta a ogni connessione della route.</value>
+  </data>
+  <data name="RouteSaveFailed" xml:space="preserve">
+    <value>Asura non è riuscito a salvare la route. Riprova.</value>
+  </data>
+  <data name="RouteSaveFailedCredentialNotRemoved" xml:space="preserve">
+    <value>{message} Non è stato possibile rimuovere una credenziale inutilizzata da {store}.</value>
+  </data>
+  <data name="RouteSaveRefusedFallback" xml:space="preserve">
+    <value>Asura non può salvare la route con queste impostazioni. Controlla ogni valore, quindi salva di nuovo.</value>
+  </data>
+  <data name="RouteSaved" xml:space="preserve">
+    <value>Salvata {name}.</value>
+  </data>
+  <data name="RouteSavedCredentialNotRemoved" xml:space="preserve">
+    <value>Salvata “{name}”, ma non è stato possibile rimuovere una vecchia credenziale da {store}. Eliminala in Impostazioni › Sicurezza e segreti.</value>
+  </data>
+  <data name="RouteSettingsControlCharacters" xml:space="preserve">
+    <value>Rimuovi le interruzioni di riga e gli altri caratteri di controllo dalle impostazioni della route.</value>
+  </data>
+  <data name="RouteSettingsNeedAttentionStatus" xml:space="preserve">
+    <value>Le impostazioni richiedono attenzione</value>
+  </data>
+  <data name="RouteSettingsUnusable" xml:space="preserve">
+    <value>Asura non può usare queste impostazioni della route. Controlla ogni campo, quindi riprova.</value>
+  </data>
+  <data name="RouteSettingsValid" xml:space="preserve">
+    <value>Le impostazioni della route sono valide.</value>
+  </data>
+  <data name="RouteStatusValid" xml:space="preserve">
+    <value>Valida</value>
+  </data>
+  <data name="RouteTestCanceledDetail" xml:space="preserve">
+    <value>Il test è stato annullato e la relativa connessione temporanea è stata chiusa.</value>
+  </data>
+  <data name="RouteTestCleanupFailedDetail" xml:space="preserve">
+    <value>Asura non è riuscito a chiudere completamente la connessione di test. Riavvia Asura prima di usare questa route.</value>
+  </data>
+  <data name="RouteTestCleanupFailedStatus" xml:space="preserve">
+    <value>Pulizia non riuscita</value>
+  </data>
+  <data name="RouteTestCouldNotFinish" xml:space="preserve">
+    <value>Asura non è riuscito a completare il test della route. Riprova.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedDetail" xml:space="preserve">
+    <value>Non è stato possibile rimuovere una credenziale di test temporanea da {store}. Annulla la bozza per riprovare.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedStatus" xml:space="preserve">
+    <value>Pulizia delle credenziali non riuscita</value>
+  </data>
+  <data name="RouteTestNotTestedDetail" xml:space="preserve">
+    <value>Testa la bozza corrente senza salvarla.</value>
+  </data>
+  <data name="RouteTestRefusedFallback" xml:space="preserve">
+    <value>Asura non può testare la route con queste impostazioni. Controlla ogni valore, quindi riprova il test.</value>
+  </data>
+  <data name="RouteTestResultName" xml:space="preserve">
+    <value>Risultato del test della route</value>
+  </data>
+  <data name="RouteTestUnavailableDetail" xml:space="preserve">
+    <value>Il test delle route non è disponibile in questa versione di Asura.</value>
+  </data>
+  <data name="RouteTestUnavailableStatus" xml:space="preserve">
+    <value>Test non disponibile</value>
+  </data>
+  <data name="RouteTypePickerName" xml:space="preserve">
+    <value>Tipo di route</value>
+  </data>
+  <data name="RouteUsageDefaultRoute" xml:space="preserve">
+    <value>Route predefinita</value>
+  </data>
+  <data name="RouteUsageUsedBy" xml:space="preserve">
+    <value>Usata da {names}</value>
+  </data>
+  <data name="S3BucketLabel" xml:space="preserve">
+    <value>Bucket</value>
+  </data>
+  <data name="S3CredentialValueHint" xml:space="preserve">
+    <value>Per S3, inserisci un JSON con accessKeyId, secretAccessKey e l'opzionale sessionToken.</value>
+  </data>
+  <data name="S3ForcePathStyleCheckBox" xml:space="preserve">
+    <value>Forza richieste path-style</value>
+  </data>
+  <data name="S3Heading" xml:space="preserve">
+    <value>S3 / compatibile con S3</value>
+  </data>
+  <data name="S3InitialPrefixLabel" xml:space="preserve">
+    <value>Prefisso iniziale</value>
+  </data>
+  <data name="S3InitialPrefixPlaceholder" xml:space="preserve">
+    <value>Prefisso/percorso/facoltativo</value>
+  </data>
+  <data name="S3RegionLabel" xml:space="preserve">
+    <value>Regione</value>
+  </data>
+  <data name="S3ServiceUriLabel" xml:space="preserve">
+    <value>URI del servizio</value>
+  </data>
+  <data name="S3ServiceUriPlaceholder" xml:space="preserve">
+    <value>Endpoint HTTPS facoltativo per servizi compatibili</value>
+  </data>
+  <data name="SaveConnectionCheckBox" xml:space="preserve">
+    <value>Salva connessione</value>
+  </data>
+  <data name="SaveConnectionCheckBoxName" xml:space="preserve">
+    <value>Salva questa connessione per dopo</value>
+  </data>
+  <data name="SaveRouteButton" xml:space="preserve">
+    <value>Salva route</value>
+  </data>
+  <data name="SavedCredentialHeading" xml:space="preserve">
+    <value>Credenziale salvata</value>
+  </data>
+  <data name="SavedCredentialUnavailableOption" xml:space="preserve">
+    <value>Credenziale salvata non disponibile</value>
+  </data>
+  <data name="SavedSshConnectionPickerName" xml:space="preserve">
+    <value>Usa una connessione SSH salvata</value>
+  </data>
+  <data name="SavedSshSourceManual" xml:space="preserve">
+    <value>Inserisci manualmente</value>
+  </data>
+  <data name="SavedSshSourceManualHint" xml:space="preserve">
+    <value>Inserisci di seguito l'host e le credenziali.</value>
+  </data>
+  <data name="SavedSshSourceReferenceHint" xml:space="preserve">
+    <value>Usa l'host e le credenziali di questa connessione. Le modifiche apportate si applicano anche qui.</value>
+  </data>
+  <data name="SecretEditorCredentialIdLabel" xml:space="preserve">
+    <value>ID credenziale</value>
+  </data>
+  <data name="SecretEditorLabelHint" xml:space="preserve">
+    <value>La modifica dell'etichetta non cambia i punti in cui questa credenziale viene usata.</value>
+  </data>
+  <data name="SecretEditorReplacementValueHint" xml:space="preserve">
+    <value>La rotazione sostituisce direttamente il valore memorizzato, quindi non è necessario modificare le dipendenze.</value>
+  </data>
+  <data name="SecretEditorReplacementValueLabel" xml:space="preserve">
+    <value>Valore sostitutivo</value>
+  </data>
+  <data name="SecretEditorReplacementValuePlaceholder" xml:space="preserve">
+    <value>Inserisci un nuovo valore per la rotazione</value>
+  </data>
+  <data name="SecretEditorRotateValueButton" xml:space="preserve">
+    <value>Ruota valore</value>
+  </data>
+  <data name="SecretEditorSaveLabelButton" xml:space="preserve">
+    <value>Salva etichetta</value>
+  </data>
+  <data name="SecretEditorSubtitle" xml:space="preserve">
+    <value>I valori restano in {store} e non vengono mai visualizzati.</value>
+  </data>
+  <data name="SecretEditorTitle" xml:space="preserve">
+    <value>Gestisci credenziale</value>
+  </data>
+  <data name="SecretStoreLocalVault" xml:space="preserve">
+    <value>Vault locale</value>
+  </data>
+  <data name="SecretStoreReadFailed" xml:space="preserve">
+    <value>Asura non è riuscito a leggere {store}. Verifica che sia sbloccato, quindi riprova.</value>
+  </data>
+  <data name="SecretStoreSaveIn" xml:space="preserve">
+    <value>Salva in {store}</value>
+  </data>
+  <data name="SecretStoreStoredIn" xml:space="preserve">
+    <value>Memorizzata in {store}</value>
+  </data>
+  <data name="SecretStoreUnreachable" xml:space="preserve">
+    <value>Asura non riesce a raggiungere {store}, quindi non può memorizzare la credenziale. Riprova più tardi.</value>
+  </data>
+  <data name="SftpDescription" xml:space="preserve">
+    <value>SFTP usa la stessa connessione SSH e le stesse credenziali del terminale.</value>
+  </data>
+  <data name="ShellExecutableHint" xml:space="preserve">
+    <value>Lascia vuoto per usare la shell predefinita dell'host.</value>
+  </data>
+  <data name="ShellExecutableLabel" xml:space="preserve">
+    <value>Eseguibile della shell</value>
+  </data>
+  <data name="SmbCredentialModeGuest" xml:space="preserve">
+    <value>Ospite</value>
+  </data>
+  <data name="SmbCredentialModeUsernamePassword" xml:space="preserve">
+    <value>Nome utente e password</value>
+  </data>
+  <data name="SmbDomainLabel" xml:space="preserve">
+    <value>Dominio</value>
+  </data>
+  <data name="SmbServerLabel" xml:space="preserve">
+    <value>Server</value>
+  </data>
+  <data name="SmbShareLabel" xml:space="preserve">
+    <value>Condivisione</value>
+  </data>
+  <data name="SshConnectionLabel" xml:space="preserve">
+    <value>Connessione SSH</value>
+  </data>
+  <data name="SshHostKeyPolicyAcceptNew" xml:space="preserve">
+    <value>Accetta nuove</value>
+  </data>
+  <data name="SshHostKeyPolicyInsecureIgnore" xml:space="preserve">
+    <value>Ignora (non sicuro)</value>
+  </data>
+  <data name="SshHostKeyPolicyNotApplicable" xml:space="preserve">
+    <value>Non applicabile</value>
+  </data>
+  <data name="SshHostKeyPolicyStrict" xml:space="preserve">
+    <value>Restrittivo</value>
+  </data>
+  <data name="SshHostRequired" xml:space="preserve">
+    <value>L'host SSH è obbligatorio.</value>
+  </data>
+  <data name="SshServerIdentityNeedsReview" xml:space="preserve">
+    <value>L'identità del server SSH richiede una verifica</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyChanged" xml:space="preserve">
+    <value>La chiave host del server SSH è cambiata. Esamina la connessione prima di instradare il browser.</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyUntrusted" xml:space="preserve">
+    <value>La chiave host del server SSH non è attendibile. Esamina la connessione prima di instradare il browser.</value>
+  </data>
+  <data name="SshTunnelBrowserIdentityUnverified" xml:space="preserve">
+    <value>L'identità del server SSH non è stata verificata.</value>
+  </data>
+  <data name="SshTunnelBrowserNoIdentity" xml:space="preserve">
+    <value>Nessuna identità SSH disponibile per instradare il browser.</value>
+  </data>
+  <data name="SshTunnelBrowserNotSsh" xml:space="preserve">
+    <value>“{connection}” non è una connessione SSH, quindi il browser non può usarla.</value>
+  </data>
+  <data name="SshTunnelBrowserUsernameRequired" xml:space="preserve">
+    <value>Il profilo SSH richiede un nome utente esplicito per instradare un browser.</value>
+  </data>
+  <data name="SshTunnelCredentialReadFailed" xml:space="preserve">
+    <value>Asura non è riuscito a leggere la credenziale SSH da {store}. Verifica che sia sbloccato, quindi riprova.</value>
+  </data>
+  <data name="SshTunnelCredentialsRejected" xml:space="preserve">
+    <value>Il server non ha accettato le credenziali. Controlla il nome utente e la password o la chiave nella connessione, quindi riprova.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyChanged" xml:space="preserve">
+    <value>La chiave host del server SSH è cambiata. Esamina la connessione prima di creare il tunnel.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyUntrusted" xml:space="preserve">
+    <value>La chiave host del server SSH non è attendibile. Esamina la connessione prima di creare il tunnel.</value>
+  </data>
+  <data name="SshTunnelDatabaseNoIdentity" xml:space="preserve">
+    <value>Nessuna identità SSH disponibile per eseguire il tunneling di questa connessione.</value>
+  </data>
+  <data name="SshTunnelDatabaseUsernameRequired" xml:space="preserve">
+    <value>Il profilo SSH richiede un nome utente esplicito per creare un tunnel verso un database.</value>
+  </data>
+  <data name="SshTunnelHostKeyStoreInvalid" xml:space="preserve">
+    <value>L'archivio delle chiavi host SSH attendibili non è disponibile o non è valido.</value>
+  </data>
+  <data name="SshTunnelLabel" xml:space="preserve">
+    <value>Tunnel SSH</value>
+  </data>
+  <data name="SshTunnelNoResponse" xml:space="preserve">
+    <value>Il server non ha risposto. Verifica che l'host sia raggiungibile, quindi riprova.</value>
+  </data>
+  <data name="SshTunnelOpenFailed" xml:space="preserve">
+    <value>{target, select, browser {Asura non è riuscito ad aprire la route del browser tramite “{connection}”.} other {Asura non è riuscito ad aprire il tunnel SSH tramite “{connection}”.}}</value>
+  </data>
+  <data name="SshTunnelPickerName" xml:space="preserve">
+    <value>Connessione tunnel SSH</value>
+  </data>
+  <data name="SshTunnelRetry" xml:space="preserve">
+    <value>Riprova. Se continua a non riuscire, testa la connessione nelle Impostazioni.</value>
+  </data>
+  <data name="StartupCommandLabel" xml:space="preserve">
+    <value>Comando di avvio</value>
+  </data>
+  <data name="StartupCommandPlaceholder" xml:space="preserve">
+    <value>Comando facoltativo eseguito nella shell</value>
+  </data>
+  <data name="StartupCommandSingleLine" xml:space="preserve">
+    <value>Il comando di avvio deve essere su una sola riga. Rimuovi le interruzioni di riga e le tabulazioni.</value>
+  </data>
+  <data name="StorePasswordInSecretStore" xml:space="preserve">
+    <value>Memorizza la password in {store}</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedDetail" xml:space="preserve">
+    <value>Asura non è riuscito ad aggiornare la password per “{name}”. La route potrebbe essere cambiata mentre questa finestra era aperta oppure {store} potrebbe essere bloccato.</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedHeading" xml:space="preserve">
+    <value>Password memorizzata non aggiornata</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedNotice" xml:space="preserve">
+    <value>La route resta connessa. Puoi sostituire la password memorizzata in Impostazioni › Rete.</value>
+  </data>
+  <data name="StoredPasswordNote" xml:space="preserve">
+    <value>Per questa connessione è memorizzata una password. Lasciando vuoto il campo la mantieni; memorizzandone una nuova la sostituisci.</value>
+  </data>
+  <data name="StoredPasswordRejected" xml:space="preserve">
+    <value>La password memorizzata è stata rifiutata. Inseriscine una sostitutiva per riprovare. Quando funziona, potrai scegliere se aggiornare la password memorizzata.</value>
+  </data>
+  <data name="StoredTunnelPasswordNote" xml:space="preserve">
+    <value>Per questa connessione è memorizzata una password del tunnel. Lasciando vuoto il campo la mantieni; memorizzandone una nuova la sostituisci.</value>
+  </data>
+  <data name="TailscaleAuthKeyHint" xml:space="preserve">
+    <value>Facoltativa. Senza una chiave memorizzata, accedi tramite il browser predefinito al momento della connessione.</value>
+  </data>
+  <data name="TailscaleAuthKeyLabel" xml:space="preserve">
+    <value>Chiave di autenticazione</value>
+  </data>
+  <data name="TailscaleControlServerFieldName" xml:space="preserve">
+    <value>Server di controllo Tailscale</value>
+  </data>
+  <data name="TailscaleControlServerHint" xml:space="preserve">
+    <value>URL HTTPS facoltativo per Headscale o un altro server di controllo.</value>
+  </data>
+  <data name="TailscaleControlServerLabel" xml:space="preserve">
+    <value>Server di controllo</value>
+  </data>
+  <data name="TailscaleExitNodeFieldName" xml:space="preserve">
+    <value>Nodo di uscita Tailscale</value>
+  </data>
+  <data name="TailscaleExitNodeLabel" xml:space="preserve">
+    <value>Nodo di uscita</value>
+  </data>
+  <data name="TailscaleExitNodePlaceholder" xml:space="preserve">
+    <value>nome-nodo-uscita</value>
+  </data>
+  <data name="TestButton" xml:space="preserve">
+    <value>Testa</value>
+  </data>
+  <data name="TestFailureDetailsName" xml:space="preserve">
+    <value>Dettagli errore del test</value>
+  </data>
+  <data name="TestPassedStatus" xml:space="preserve">
+    <value>Test superato</value>
+  </data>
+  <data name="TestRouteButton" xml:space="preserve">
+    <value>Testa route</value>
+  </data>
+  <data name="TestRouteButtonName" xml:space="preserve">
+    <value>Testa la route</value>
+  </data>
+  <data name="TestingConnectionStatus" xml:space="preserve">
+    <value>Test della connessione</value>
+  </data>
+  <data name="TestingEllipsis" xml:space="preserve">
+    <value>Test in corso…</value>
+  </data>
+  <data name="TestingRouteStatus" xml:space="preserve">
+    <value>Test della route</value>
+  </data>
+  <data name="TrustHostKeyButton" xml:space="preserve">
+    <value>Considera attendibile chiave host…</value>
+  </data>
+  <data name="TrustHostKeyConfirm" xml:space="preserve">
+    <value>Considera attendibile chiave host</value>
+  </data>
+  <data name="TrustHostKeyDialogTitle" xml:space="preserve">
+    <value>Considerare attendibile questa chiave host SSH?</value>
+  </data>
+  <data name="TunnelAuthenticationChoicePassword" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="TunnelAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>Agente SSH</value>
+  </data>
+  <data name="TunnelAuthenticationPickerName" xml:space="preserve">
+    <value>Autenticazione tunnel</value>
+  </data>
+  <data name="TunnelHostFieldName" xml:space="preserve">
+    <value>Host tunnel</value>
+  </data>
+  <data name="TunnelPasswordFieldName" xml:space="preserve">
+    <value>Password tunnel</value>
+  </data>
+  <data name="TunnelPortFieldName" xml:space="preserve">
+    <value>Porta tunnel</value>
+  </data>
+  <data name="TunnelUsernameFieldName" xml:space="preserve">
+    <value>Nome utente tunnel</value>
+  </data>
+  <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
+    <value>Disattiva la route dell'area di lavoro</value>
+  </data>
+  <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
+    <value>Il driver {engine} di questa build non può usare un parametro nell'URL. Scrivi invece la connessione come coppie chiave=valore.</value>
+  </data>
+  <data name="UnsupportedUrlParameters" xml:space="preserve">
+    <value>Il driver {engine} di questa build non riconosce {names}. {count, plural, one {Rimuovilo} other {Rimuovili}} dall'URL oppure scrivi la connessione come coppie chiave=valore.</value>
+  </data>
+  <data name="UpdatePasswordButton" xml:space="preserve">
+    <value>Aggiorna password</value>
+  </data>
+  <data name="UpdateStoredPasswordDetail" xml:space="preserve">
+    <value>La password sostitutiva ha funzionato.</value>
+  </data>
+  <data name="UpdateStoredPasswordHeading" xml:space="preserve">
+    <value>Aggiornare la password memorizzata per “{name}”?</value>
+  </data>
+  <data name="UpdateStoredPasswordNotice" xml:space="preserve">
+    <value>Altrimenti la password memorizzata resta invariata e questa route usa la password sostitutiva finché non si disconnette.</value>
+  </data>
+  <data name="UseConnectionName" xml:space="preserve">
+    <value>Usa la connessione {name}</value>
+  </data>
+  <data name="UseFolderButton" xml:space="preserve">
+    <value>Usa cartella</value>
+  </data>
+  <data name="UseRouteName" xml:space="preserve">
+    <value>Usa la route {name}</value>
+  </data>
+  <data name="UsernameOptionalLabel" xml:space="preserve">
+    <value>Nome utente (facoltativo)</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>Convalida del profilo…</value>
+  </data>
+  <data name="VerificationAllChecksPassed" xml:space="preserve">
+    <value>Tutti i controlli completati sono stati superati.</value>
+  </data>
+  <data name="VerificationConfigurationValid" xml:space="preserve">
+    <value>La configurazione della connessione è valida.</value>
+  </data>
+  <data name="VerificationConfigurationValidatedTerminal" xml:space="preserve">
+    <value>I riferimenti al runtime e alle credenziali sono validi. La credenziale memorizzata viene richiesta solo all'avvio di un terminale.</value>
+  </data>
+  <data name="VerificationContainerReachable" xml:space="preserve">
+    <value>Il container Docker è raggiungibile.</value>
+  </data>
+  <data name="VerificationDistributionReachable" xml:space="preserve">
+    <value>La distribuzione WSL è raggiungibile.</value>
+  </data>
+  <data name="VerificationEndpointAuthenticated" xml:space="preserve">
+    <value>L'endpoint SSH ha accettato l'autenticazione.</value>
+  </data>
+  <data name="VerificationRuntimeAvailable" xml:space="preserve">
+    <value>Il runtime locale richiesto è disponibile.</value>
+  </data>
+  <data name="WebDavBaseUriLabel" xml:space="preserve">
+    <value>URI di base</value>
+  </data>
+  <data name="WebDavUsernamePlaceholder" xml:space="preserve">
+    <value>Vuoto se l'autenticazione non è richiesta</value>
+  </data>
+  <data name="WireGuardConfigurationCredentialLabel" xml:space="preserve">
+    <value>Credenziale configurazione WireGuard</value>
+  </data>
+  <data name="WireGuardConfigurationReferenceRequired" xml:space="preserve">
+    <value>Inserisci il riferimento alla credenziale della configurazione WireGuard.</value>
+  </data>
+  <data name="WorkingDirectoryLabel" xml:space="preserve">
+    <value>Directory di lavoro</value>
+  </data>
+  <data name="WorkspaceNetworkStatusName" xml:space="preserve">
+    <value>Stato della rete dell'area di lavoro: {status}</value>
+  </data>
+  <data name="WslDistributionLabel" xml:space="preserve">
+    <value>Distribuzione</value>
+  </data>
+  <data name="WslDistributionRequired" xml:space="preserve">
+    <value>La distribuzione WSL è obbligatoria.</value>
+  </data>
+</root>

@@ -33,7 +33,7 @@ public sealed class DesktopThrowawayProfileTests
         Assert.True(editor.IsLocked);
         Assert.False(editor.CanChangeEncryption);
         Assert.True(editor.NeedsVaultEnrollment);
-        Assert.Contains("cannot be recovered", editor.LockPrompt, StringComparison.Ordinal);
+        Assert.Contains("can't be recovered", editor.LockPrompt, StringComparison.Ordinal);
         Assert.Throws<InvalidOperationException>(() => services.GetRequiredService<SqliteStorageOptions>().PasswordProvider!());
         editor.UnlockPin = "morning light through glass";
         editor.NewPinConfirmation = "different passphrase";

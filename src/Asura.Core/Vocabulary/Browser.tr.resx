@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>Tarayıcı eylemi iptal edildi.</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>Tarayıcı bu eylemi tamamlayamadı.</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>Tarayıcı bu eylemi tamamlayamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>Tarayıcı bu eylemi zamanında tamamlayamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>Tarayıcı eylemleri</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>Tarayıcı adresi</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>Tarayıcı adres önerileri</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>HTTP kimlik doğrulaması eklendi. Parola yalnızca {store} içinde saklanır.</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>HTTP kimlik doğrulaması bu profilden ayrıldı.</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>HTTP kimlik doğrulamasını eklemeden önce bir parola girin.</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, other {HTTP kimlik doğrulama parolaları # UTF-8 baytından uzun olamaz.}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>HTTP kimlik doğrulama bağlantı noktası boş bırakılmalı veya 1 ile 65535 arasında bir sayı olmalıdır.</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Asura oturum açma bilgilerini bu değerlerle kaydedemiyor. Ana bilgisayarı, bağlantı noktasını, realm değerini ve kullanıcı adını kontrol edip tekrar kaydedin.</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>HTTP kimlik doğrulaması kaldırıldı ancak parolası {store} içinden kaldırılamadı. Ayarlar › Güvenlik ve Gizli Bilgiler bölümünden silin.</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>Bu parolayı kullanmaya yetkili ağ rotasını seçin.</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>HTTP kimlik doğrulaması güncellendi. Açık tarayıcı panelleri sabitlenmiş profil sürümlerini korur.</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>HTTP kimlik doğrulaması güncellendi ancak önceki parola {store} içinden kaldırılamadı. Ayarlar › Güvenlik ve Gizli Bilgiler bölümünden silin.</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>Tarayıcı otomasyonu belirsiz veya izin verilmeyen bir eylemin ardından duraklatıldı. Sayfa korundu; otomasyona devam etmek için yeni bir sekme açın.</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>Tarayıcı başlatılamadı.</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>Tarayıcı durumu kullanılamıyor.</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>Tarayıcı durdu.</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>Yerleşik profilde her çalışma alanı için bir şifreli tarayıcı oturumu bulunur. Ayarlar diğer çalışma alanlarındaki verileri temizlemez.</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>Varsayılan tarayıcı profili açık kalmalıdır ve kayıtlı kimlik bilgilerini kullanamaz.</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>Varsayılan tarayıcı profili silinemez.</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Asura, {address} adresinin sertifikasına güvenmiyor.</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>Sertifika reddedildi</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>{fileName} dosyasının nereye kaydedileceğini seçin. Kaydedilen dosya şifreli tarayıcı profilinin dışında yer alır.</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>İndirme konumunu seçin</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>Seçilen tarayıcı veri kategorileri bu profil sürümünden temizlendi.</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>Bu profili kullanan tarayıcı sekmelerini kapatın, ardından kayıtlı web içeriğini sıfırlayın.</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>Çerezler bu tarayıcı profili sürümünden temizlendi.</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>Tarayıcı verilerini temizleme işlemi iptal edildi.</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>Kurtarma beklenirken kayıtlı tarayıcı verileri korunur. Temizlemeden önce kurtarmayı yeniden deneyin.</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>Tarayıcı verilerini temizleme özelliği Asura'nın bu sürümünde kullanılamıyor.</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>Seçilen profilin şifreli tarayıcı durumu silindi.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Tarama geçmişini temizle</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>Tarayıcı verileri temizlendi; tarama geçmişini temizleme işlemi iptal edildi.</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>Tarayıcı verileri temizlendi ancak Asura tarama geçmişini temizleyemedi. Tekrar temizlemeyi deneyin.</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>HTTP kimlik doğrulaması bu tarayıcı profili sürümünden temizlendi.</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>Bu profil sürümünde hiç tarayıcı verisi yok.</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>Gömülü tarayıcı, profil verilerinin temizlendiğini doğrulamadı.</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>Açık bir tarayıcı hâlâ bu profilin başka bir sürümünü kullanıyor. Verileri temizlemeden önce kapatın.</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>Tarayıcı profilini temizleme işlemi iptal edildi.</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>Şifreli tarayıcı profili temizlenmek üzere açılamadı.</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>Gömülü tarayıcı bu profil sürümünü temizleyemedi.</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>Sayfada bulmayı kapat</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>Bulmayı kapat</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Tarayıcı panelini kapat</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Tarayıcı bağlantısı başarısız oldu</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>Resim adresini kopyala</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>Bağlantı adresini kopyala</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>Geliştirici araçları</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>Resmi yeni sekmede aç</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>Bağlantıyı yeni panelde aç</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>Tarayıcı kullanılamıyorken kayıtlı tarayıcı verileri korunur. Kurtarmak için Tarayıcıyı yeniden dene seçeneğini kullanın.</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>Geliştirici araçları</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>Tarayıcı hazır olana kadar geliştirici araçları kullanılamaz.</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>Bu sayfa, bir iletişim kutusuyla tarayıcıyı kesintiye uğratmaya çalıştı.</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>Sayfa iletişim kutusu engellendi</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>Tarayıcı olay bildirimini kapat</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>Gezinme yetkilendirildikten sonra tarayıcı belgesi değişti.</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>Hiçbir dosya kaydedilmedi.</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>İndirme iptal edildi</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>Dosya seçtiğiniz konuma kaydedildi.</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>{fileName} seçtiğiniz konuma kaydedildi.</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>İndirme tamamlandı</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>İndirme ilerlemesi</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>{received} alındı.</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>{received} / {total} alındı.</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>{fileName} indiriliyor</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>Kalıcı tarayıcı oturum verileri uygulama çalıştırmaları arasında şifrelenir.</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>Gömülü tarayıcı motoru başarısız oldu.</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>https://example.com gibi tam bir HTTP veya HTTPS adresi girin.</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>Tarayıcı olay bildirimi</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>Ses</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>Videolar</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>Sayfada bul</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>Sayfada bul</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number} / {count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Eşleşme yok</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>Arama sonucu sayısı</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Aranıyor…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>Sayfada metin bul</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>İleri</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>Geri git</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>İleri git</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Asura tarama geçmişini temizleyemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>Tarayıcı geçmişinde sonraki kayıt yok.</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>Tarayıcı geçmişinde önceki kayıt yok.</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>Tarama geçmişi şu anda kullanılamıyor. Ziyaret ettiğiniz sayfalar geçmişe kaydedilmiyor.</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>Tarama geçmişi şu anda kullanılamıyor. Tekrar deneyin.</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>Tarayıcı, yerel işleyicisi hazır olmadan gezinti yapamaz.</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>Tarayıcı, tamamlanan üst düzey adresi bildirmedi.</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>Tarayıcıda zaten devam eden bir üst düzey gezinme var.</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>Sertifikasına güvenilemediği için sayfa engellendi.</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>Tarayıcı istenen sayfayı yükleyemedi.</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>Ağa ulaşılamadığı için sayfa kullanılamıyor.</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>Tarayıcı, onaylanan hedef ilkesinin dışındaki bir üst düzey gezinmeyi engelledi.</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>Sayfanın yanıt vermesi çok uzun sürdü.</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>Tarayıcı desteklenmeyen bir üst düzey adresi engelledi.</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>Sonraki arama eşleşmesi</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>Sonraki eşleşme</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>Bu profil için kayıtlı veya etkin web verisi yok.</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>Tarayıcı geliştirici araçlarını aç</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>Geçerli sayfayı sistem tarayıcısında aç</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>Oturum açmak için sistem tarayıcısında aç</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>Tarayıcı işlemi iptal edildi.</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>Sayfada bul…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>Sistem tarayıcısında aç</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>Sayfa beklenmedik şekilde durdu ve yeniden başlatıldı. Çerezler ve kayıtlı site verileri korundu ancak kaydedilmemiş form girişleri ve diğer sayfa durumları kayboldu.</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>Sayfa yeniden başlatıldı</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>Tarayıcı sayfayı yeniden başlatamadı. Kaydedilmemiş sayfa durumu kayboldu.</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>Sayfa durdu</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>Bu tarayıcı paneli kapandı. Yeni bir tarayıcı paneli açıp tekrar deneyin.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Tarayıcı: {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>bir tarayıcı iznini</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>kamerayı</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>panoyu</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin}, {permissions} kullanmak istedi. Asura buna izin vermedi.</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>İzin reddedildi</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>bağlı bir cihazı</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>bu bilgisayardaki dosyaları</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>konumunuzu</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>mikrofonu</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>bildirimleri</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>başka bir tarayıcı özelliğini</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>ekran kaydını</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>site depolama alanını</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>Şifreli oturum, çalıştırmalar arasında geri yüklenir</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>Gizli oturum, panel kapatıldığında silinir</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>Desteklenmeyen ilke</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>Profil: {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>Sabitlenmiş tarayıcı profili</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>Açılır pencereyi kapat</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>Açılır pencere · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>Önceki arama eşleşmesi</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>Önceki eşleşme</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>Her gizli panel kendi bellek içi oturumunu kullanır. Çerezlerini, önbelleğini ve site verilerini temizlemek için paneli kapatın.</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>Gizli tarayıcı profili oluşturuldu. Paneli kapatıldığında oturumu silinir.</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>Gömülü tarayıcı işlemi beklenmedik şekilde durdu.</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>Çalıştırmalar arasında geri yüklenen şifreli oturum</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>Bu yeni tarayıcı paneline özel</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>Desteklenmeyen tarayıcı ilkesi</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>Tarayıcı profili oluşturuldu. Oturumu şifreli depolamadan geri yüklenecek.</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, one {# açık tarayıcı oturumu} other {# açık tarayıcı oturumu}}, {panels, plural, one {bunu kullanan # panel} other {bunu kullanan # panel}}, çalıştırmalar arasında kaydedilen {bytes, plural, one {# şifreli bayt} other {# şifreli bayt}}.</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>Tarayıcı profili meta verileri silindi. Açık paneller kapatılana kadar sabitlenmiş sürümlerini korur.</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>Tarayıcı profili silindi ancak eski parolası {store} içinden kaldırılamadı. Ayarlar › Güvenlik ve Gizli Bilgiler bölümünden silin.</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>Tarayıcı profili devre dışı bırakıldı. Açık paneller sabitlenmiş sürümlerini korur.</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>Tarayıcı profili yeni paneller için etkinleştirildi.</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>Bu tarayıcı profili artık mevcut değil.</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · Yalıtılmış çalışma alanı</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, other {Satır sonu içermeyen, en fazla # karakter uzunluğunda bir profil adı girin ve tekrar oluşturun.}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>“{name}” tarayıcı profili kapalı. Etkinleştirin veya başka bir profil seçin, ardından bu paneli yeniden açın.</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>Seçilen tarayıcı profili artık mevcut değil. Tarayıcı ayarlarından başka bir profil seçin, ardından bu paneli yeniden açın.</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>Gömülü tarayıcı işleyicisi, zaman aşımına uğrayan bir belge anlık görüntüsünden kurtarılıyor.</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>Tarayıcı, yerel işleyicisi hazır olmadan yeniden yüklenemez.</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>Sayfayı yeniden yükle</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>Sayfayı yeniden yükle</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>Yeniden yükle</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>Tarayıcı işleyicisinin bağlantısı kesildi.</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>Tarayıcı işleyicisi başarısız oldu.</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>Asura'yı yeniden başlat</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>Yeniden deneniyor…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Doğrudan</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>Çalışma alanı ağı · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>Tarayıcı kurtarma eylemini çalıştır</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>Tarayıcının korumalı alan (sandbox) yardımcısı ayarlanmamış ve bu sistem ayrıcalıksız kullanıcı ad alanlarına izin vermiyor. {path} dosyasının sahibini 4755 moduyla root yapın veya Asura için kullanıcı ad alanlarına izin verin; her iki yöntem de README'nin Linux bölümünde yer alır.</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>Tarayıcı ayrıcalıksız kullanıcı ad alanlarına ihtiyaç duyuyor ancak bu sistem buna izin vermiyor. Bunun yerine .deb veya .rpm paketini yükleyin ya da Asura için kullanıcı ad alanlarına izin verin; her iki yöntem de README'nin Linux bölümünde yer alır.</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>Asura root olarak çalışırken tarayıcı çalışamaz. Asura'yı normal bir kullanıcı olarak başlatın.</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Tarayıcı oturumu kapatıldı.</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>Tarayıcı oturum durumu</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>Çalışma alanına göre ayır</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>Eski varsayılan paneller her çalışma alanı için ayrı bir şifreli tarayıcı oturumu tutar.</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>Çalışma alanları arasında paylaş</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>Eski varsayılan paneller tek bir şifreli tarayıcı oturumunu paylaşır.</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>Bu tarayıcı SOCKS proxy kullanamaz. Başka bir rota seçin.</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Asura bu bağlantıda tarayıcıyı başlatamadı. Tekrar deneyin veya bağlantı menüsünden başka bir bağlantı seçin.</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>Tarayıcı zamanında başlatılamadı. Tekrar deneyin veya bağlantı menüsünden başka bir bağlantı seçin.</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>Tarayıcı başlatılıyor…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>Tarayıcı kapanıyor.</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>Tarayıcı başlatılamadı.</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>Tarayıcı başlatılamadı. Diğer araçları kullanabilir ve tarayıcıyı tekrar denemek için Asura'yı yeniden başlatabilirsiniz.</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>Tarayıcı başlatma başarısız oldu</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>Tarayıcı profili kurtarma işlemi henüz tamamlanmadı.</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>Kayıtlı tarayıcı verileri kullanılamıyor.</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>Kayıtlı tarayıcı oturumlarının kurtarılması gerekiyor. Bu çalışma alanının açılması tamamlandığında tarayıcıyı yeniden deneyin.</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>Tarayıcı başlatılıyor. Bu paneli tekrar açmayı deneyin.</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>Tarayıcı hâlâ kullanılamıyor. Diğer araçları kullanabilir ve tekrar deneyebilirsiniz.</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>Tarayıcı kullanılamıyor. Diğer araçları kullanabilir ve kullanılabilir disk alanını kontrol ettikten sonra yeniden deneyebilirsiniz.</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>Kayıtlı web sitesi verileri geri yüklenemedi. Tekrar oturum açmanız gerekebilir.</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>Engellendi</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>Başarısız</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>Çevrimdışı</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>İşlem durdu</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Başlatılıyor</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Durdu</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>Zaman aşımına uğradı</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Bekliyor</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>Sayfa yüklemeyi durdur</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>Yüklemeyi durdur</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>Tarayıcı, yerel işleyicisi hazır olmadan durdurulamaz.</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>Gömülü tarayıcı yüzeyi gezinme tamamlanmadan önce sonlandırıldı.</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>Etkin tarayıcı paneli için gömülü Chromium içeriği.</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>Sistem tarayıcısı açılamadı.</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>Sistem tarayıcısında açmadan önce bu panelde bir HTTP veya HTTPS sayfasına gidin.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Tarayıcı kullanılamıyor</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>Tarayıcının başlatılması bekleniyor…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>Bu tarayıcı panelinin web içeriği.</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>Web tarayıcısı</value>
+  </data>
+</root>

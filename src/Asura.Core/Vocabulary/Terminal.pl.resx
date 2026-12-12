@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AgentAnnouncementsName" xml:space="preserve">
+    <value>Powiadomienia agenta AI</value>
+  </data>
+  <data name="AgentChooseTerminals" xml:space="preserve">
+    <value>{max, plural, one {Wybierz od 1 do # terminala z tej przestrzeni roboczej.} few {Wybierz od 1 do # terminali z tej przestrzeni roboczej.} many {Wybierz od 1 do # terminali z tej przestrzeni roboczej.} other {Wybierz od 1 do # terminali z tej przestrzeni roboczej.}}</value>
+  </data>
+  <data name="AgentScopeActivePanel" xml:space="preserve">
+    <value>Aktywny panel</value>
+  </data>
+  <data name="AgentScopeCurrentTab" xml:space="preserve">
+    <value>Bieżąca karta</value>
+  </data>
+  <data name="AgentScopeSelectedTerminals" xml:space="preserve">
+    <value>Wybrane terminale</value>
+  </data>
+  <data name="AgentScopeUnavailable" xml:space="preserve">
+    <value>Wybrany zakres agenta jest niedostępny.</value>
+  </data>
+  <data name="AgentScopeWorkspace" xml:space="preserve">
+    <value>Przestrzeń robocza</value>
+  </data>
+  <data name="AgentSelectAtLeastOne" xml:space="preserve">
+    <value>Wybierz co najmniej jeden połączony terminal przed wysłaniem.</value>
+  </data>
+  <data name="AgentSelectNoMore" xml:space="preserve">
+    <value>{max, plural, one {Wybierz nie więcej niż # terminal.} few {Wybierz nie więcej niż # terminale.} many {Wybierz nie więcej niż # terminali.} other {Wybierz nie więcej niż # terminali.}}</value>
+  </data>
+  <data name="AgentSelectedCount" xml:space="preserve">
+    <value>{count, plural, one {# wybrany} few {# wybrane} many {# wybranych} other {# wybranych}}</value>
+  </data>
+  <data name="AgentSelectionStale" xml:space="preserve">
+    <value>Wybrany terminal nie jest już połączony. Sprawdź wybór przed wysłaniem.</value>
+  </data>
+  <data name="AgentTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, one {Wybrano # terminal. Wybór zostanie zablokowany po rozpoczęciu przebiegu.} few {Wybrano # terminale. Wybór zostanie zablokowany po rozpoczęciu przebiegu.} many {Wybrano # terminali. Wybór zostanie zablokowany po rozpoczęciu przebiegu.} other {Wybrano # terminali. Wybór zostanie zablokowany po rozpoczęciu przebiegu.}}</value>
+  </data>
+  <data name="AgentWorkingInPanel" xml:space="preserve">
+    <value>Agent AI pracuje w tym panelu</value>
+  </data>
+  <data name="AnsiBlack" xml:space="preserve">
+    <value>Czarny</value>
+  </data>
+  <data name="AnsiBlue" xml:space="preserve">
+    <value>Niebieski</value>
+  </data>
+  <data name="AnsiCyan" xml:space="preserve">
+    <value>Cyjan</value>
+  </data>
+  <data name="AnsiGreen" xml:space="preserve">
+    <value>Zielony</value>
+  </data>
+  <data name="AnsiMagenta" xml:space="preserve">
+    <value>Magenta</value>
+  </data>
+  <data name="AnsiRed" xml:space="preserve">
+    <value>Czerwony</value>
+  </data>
+  <data name="AnsiWhite" xml:space="preserve">
+    <value>Biały</value>
+  </data>
+  <data name="AnsiYellow" xml:space="preserve">
+    <value>Żółty</value>
+  </data>
+  <data name="BackgroundColorInvalid" xml:space="preserve">
+    <value>Wprowadź kolor tła jako sześć cyfr szesnastkowych, na przykład #1E1E2E.</value>
+  </data>
+  <data name="BlankLine" xml:space="preserve">
+    <value>Pusta linia</value>
+  </data>
+  <data name="CancelConnection" xml:space="preserve">
+    <value>Anuluj połączenie</value>
+  </data>
+  <data name="CancelReconnect" xml:space="preserve">
+    <value>Anuluj ponowne łączenie</value>
+  </data>
+  <data name="CanceledDetail" xml:space="preserve">
+    <value>Terminal jest nadal rozłączony. Ponów próbę, gdy wszystko będzie gotowe.</value>
+  </data>
+  <data name="CannotClearScrollback" xml:space="preserve">
+    <value>Ten terminal nie może wyczyścić swojego bufora przewijania.</value>
+  </data>
+  <data name="CatalogKeymapMissing" xml:space="preserve">
+    <value>Wybrana mapa klawiszy terminala już nie istnieje. Wybierz inną mapę klawiszy.</value>
+  </data>
+  <data name="ChooseConnectionToStart" xml:space="preserve">
+    <value>Wybierz połączenie, aby uruchomić terminal.</value>
+  </data>
+  <data name="ChooseFont" xml:space="preserve">
+    <value>Wybierz czcionkę.</value>
+  </data>
+  <data name="ChooseSavedConnection" xml:space="preserve">
+    <value>Wybierz zapisane połączenie z listy, aby uruchomić tę kartę.</value>
+  </data>
+  <data name="ClipboardAllow" xml:space="preserve">
+    <value>Zezwól</value>
+  </data>
+  <data name="ClipboardDeny" xml:space="preserve">
+    <value>Odmów</value>
+  </data>
+  <data name="ClipboardEmptyOrOff" xml:space="preserve">
+    <value>Schowek jest pusty lub odczyt schowka jest wyłączony dla tego terminala w Ustawieniach.</value>
+  </data>
+  <data name="ClipboardWriteDetail" xml:space="preserve">
+    <value>Uruchomiony program w terminalu chce zastąpić tekst w schowku.</value>
+  </data>
+  <data name="ClipboardWriteHeading" xml:space="preserve">
+    <value>Zezwolić na zapis do schowka?</value>
+  </data>
+  <data name="CloseFindTip" xml:space="preserve">
+    <value>Zamknij pasek wyszukiwania ({key})</value>
+  </data>
+  <data name="CommandNotAvailable" xml:space="preserve">
+    <value>To polecenie nie jest dostępne w tej wersji Asury.</value>
+  </data>
+  <data name="CommandNotInTerminal" xml:space="preserve">
+    <value>{command} nie jest jeszcze dostępne w terminalu.</value>
+  </data>
+  <data name="CommandStatusName" xml:space="preserve">
+    <value>Status polecenia terminala</value>
+  </data>
+  <data name="ConfigureAgentModels" xml:space="preserve">
+    <value>Skonfiguruj modele główny, kompaktowania i tytułów w ustawieniach AI.</value>
+  </data>
+  <data name="ConnectedDetail" xml:space="preserve">
+    <value>Sesja terminala jest aktywna.</value>
+  </data>
+  <data name="ConnectedStatus" xml:space="preserve">
+    <value>Połączono</value>
+  </data>
+  <data name="ConnectionCanceledStatus" xml:space="preserve">
+    <value>Połączenie anulowane</value>
+  </data>
+  <data name="ConnectionFailedStatus" xml:space="preserve">
+    <value>Połączenie nie powiodło się</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Połączenie z terminalem nie powiodło się</value>
+  </data>
+  <data name="ConnectionUnavailableStatus" xml:space="preserve">
+    <value>Połączenie niedostępne</value>
+  </data>
+  <data name="ContainerShellName" xml:space="preserve">
+    <value>Powłoka kontenera</value>
+  </data>
+  <data name="ContinuityCleanupPending" xml:space="preserve">
+    <value>Oczekuje na wyczyszczenie</value>
+  </data>
+  <data name="ContinuityConnectionUnavailable" xml:space="preserve">
+    <value>Połączenie dla tej zarządzanej sesji zdalnej jest niedostępne.</value>
+  </data>
+  <data name="ContinuityDetachedOrActive" xml:space="preserve">
+    <value>Odłączona lub aktywna</value>
+  </data>
+  <data name="ContinuityEnabled" xml:space="preserve">
+    <value>Ciągłość włączona</value>
+  </data>
+  <data name="ContinuityLoadFailed" xml:space="preserve">
+    <value>Asura nie mogła wczytać ustawień ciągłości terminala. Zamknij Ustawienia i otwórz je ponownie.</value>
+  </data>
+  <data name="ContinuitySaveFailed" xml:space="preserve">
+    <value>Asura nie mogła zapisać ustawień ciągłości terminala. Spróbuj ponownie.</value>
+  </data>
+  <data name="ContinuityUnavailable" xml:space="preserve">
+    <value>Ciągłość terminala niedostępna</value>
+  </data>
+  <data name="ContrastAnsi" xml:space="preserve">
+    <value>{count, plural, one {# kolor ANSI ma kontrast poniżej 4,5:1 względem tła} few {# kolory ANSI mają kontrast poniżej 4,5:1 względem tła} many {# kolorów ANSI ma kontrast poniżej 4,5:1 względem tła} other {# kolorów ANSI ma kontrast poniżej 4,5:1 względem tła}}</value>
+  </data>
+  <data name="ContrastCursor" xml:space="preserve">
+    <value>kursor ma kontrast {ratio}:1; zalecane 3:1</value>
+  </data>
+  <data name="ContrastSelectedText" xml:space="preserve">
+    <value>zaznaczony tekst ma kontrast {ratio}:1; zalecane 4,5:1</value>
+  </data>
+  <data name="ContrastSelectionEdge" xml:space="preserve">
+    <value>krawędź zaznaczenia ma kontrast {ratio}:1; zalecane 3:1</value>
+  </data>
+  <data name="ContrastText" xml:space="preserve">
+    <value>tekst ma kontrast {ratio}:1; zalecane 4,5:1</value>
+  </data>
+  <data name="ContrastWarning" xml:space="preserve">
+    <value>Ostrzeżenie o kontraście: {warnings}.</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Skopiowano</value>
+  </data>
+  <data name="CopyModeHint" xml:space="preserve">
+    <value>Tryb kopiowania: {up} {down} nawigacja  ·  {selectUp} {selectDown} zaznaczanie linii  ·  {copyKey} kopiuje  ·  {exitKey} zamyka</value>
+  </data>
+  <data name="CopyModeOff" xml:space="preserve">
+    <value>Tryb kopiowania wyłączony</value>
+  </data>
+  <data name="CopyModeOn" xml:space="preserve">
+    <value>Tryb kopiowania. {line}</value>
+  </data>
+  <data name="CopyTurnedOff" xml:space="preserve">
+    <value>Kopiowanie do schowka jest wyłączone dla tego terminala w Ustawieniach.</value>
+  </data>
+  <data name="CredentialDeliveryUnavailable" xml:space="preserve">
+    <value>Przekazywanie poświadczeń niedostępne</value>
+  </data>
+  <data name="CredentialDeliveryUnavailableDetail" xml:space="preserve">
+    <value>Zapisane hasło jest gotowe, ale ta wersja Asury nie może przekazać go do terminala SSH bez jego ujawnienia. Testowanie połączenia w Ustawieniach nadal loguje się przy jego użyciu.</value>
+  </data>
+  <data name="CursorColorInvalid" xml:space="preserve">
+    <value>Wprowadź kolor kursora jako sześć cyfr szesnastkowych, na przykład #1E1E2E.</value>
+  </data>
+  <data name="DismissWithEscape" xml:space="preserve">
+    <value>Ukryj panel za pomocą globalnego skrótu, {closeKey} lub Escape.</value>
+  </data>
+  <data name="DismissWithoutEscape" xml:space="preserve">
+    <value>Ukryj panel za pomocą globalnego skrótu lub {closeKey}. Klawisz Escape trafia do terminala.</value>
+  </data>
+  <data name="DisplayActiveWindow" xml:space="preserve">
+    <value>Aktywne okno</value>
+  </data>
+  <data name="DisplayAsuraWindow" xml:space="preserve">
+    <value>Okno Asury</value>
+  </data>
+  <data name="DisplayPrimary" xml:space="preserve">
+    <value>Główny ekran</value>
+  </data>
+  <data name="FindInTerminalName" xml:space="preserve">
+    <value>Znajdź w terminalu</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>Dopasowanie {ordinal, number} z {count, number}</value>
+  </data>
+  <data name="FindMatchOrdinalTruncated" xml:space="preserve">
+    <value>Dopasowanie {ordinal, number} z {count, number} (wyszukiwanie skrócone)</value>
+  </data>
+  <data name="FindNextTip" xml:space="preserve">
+    <value>Następne dopasowanie ({key} lub {returnKey})</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Brak dopasowań</value>
+  </data>
+  <data name="FindNoMatchesInPart" xml:space="preserve">
+    <value>Brak dopasowań w przeszukanej części</value>
+  </data>
+  <data name="FindNotAvailable" xml:space="preserve">
+    <value>Wyszukiwanie nie jest dostępne dla tego terminala.</value>
+  </data>
+  <data name="FindPreviousTip" xml:space="preserve">
+    <value>Poprzednie dopasowanie ({key} lub {returnKey})</value>
+  </data>
+  <data name="FindQueryTooLong" xml:space="preserve">
+    <value>Wyszukiwanie jest ograniczone do {count, plural, one {# znaku} few {# znaków} many {# znaków} other {# znaków}}.</value>
+  </data>
+  <data name="FindResultName" xml:space="preserve">
+    <value>Wynik wyszukiwania</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Wyszukiwanie…</value>
+  </data>
+  <data name="FindUnavailable" xml:space="preserve">
+    <value>Wyszukiwanie jest niedostępne dla tego terminala.</value>
+  </data>
+  <data name="FindWatermark" xml:space="preserve">
+    <value>Znajdź</value>
+  </data>
+  <data name="FontNameOneLine" xml:space="preserve">
+    <value>Nazwa czcionki musi mieścić się w jednej linii. Wybierz czcionkę ponownie.</value>
+  </data>
+  <data name="FontSizeRange" xml:space="preserve">
+    <value>Wybierz rozmiar czcionki od 6 do 96 punktów.</value>
+  </data>
+  <data name="HideQuickTerminal" xml:space="preserve">
+    <value>Ukryj Szybki terminal</value>
+  </data>
+  <data name="InteractiveTerminalHelp" xml:space="preserve">
+    <value>Wejście i wyjście terminala dla aktywnego panelu. Zmiany stanu terminala są ogłaszane dyskretnie.</value>
+  </data>
+  <data name="InteractiveTerminalName" xml:space="preserve">
+    <value>Interaktywny terminal</value>
+  </data>
+  <data name="KeySequenceUnassigned" xml:space="preserve">
+    <value>Ta sekwencja klawiszy nie jest przypisana do żadnego polecenia.</value>
+  </data>
+  <data name="KeymapMissing" xml:space="preserve">
+    <value>{name} (brak)</value>
+  </data>
+  <data name="LeaveCopyModeToType" xml:space="preserve">
+    <value>Opuść tryb kopiowania, aby pisać lub wklejać w terminalu.</value>
+  </data>
+  <data name="LineHeightRange" xml:space="preserve">
+    <value>Wybierz wysokość linii od 0,8 do 3.</value>
+  </data>
+  <data name="LinkAddressName" xml:space="preserve">
+    <value>Adres linku</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>Wyczyść bufor przewijania</value>
+  </data>
+  <data name="MenuFind" xml:space="preserve">
+    <value>Znajdź…</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>Podziel w dół</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>Podziel w prawo</value>
+  </data>
+  <data name="MillisecondsUnit" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="MultiplexerAlreadyEnded" xml:space="preserve">
+    <value>Zdalna sesja multipleksera już się zakończyła.</value>
+  </data>
+  <data name="MultiplexerSshOnly" xml:space="preserve">
+    <value>Tylko terminale SSH mogą utrzymywać zarządzane sesje multipleksera.</value>
+  </data>
+  <data name="MultiplexerTerminated" xml:space="preserve">
+    <value>Zdalna sesja multipleksera została zakończona.</value>
+  </data>
+  <data name="MultiplexerUnreachable" xml:space="preserve">
+    <value>Nie udało się połączyć ze zdalną sesją. Asura ponowi próbę czyszczenia w sekcji Zarządzane sesje zdalne.</value>
+  </data>
+  <data name="NewLinesEndingWith" xml:space="preserve">
+    <value>{count, plural, one {# nowa linia, zakończona: {text}} few {# nowe linie, zakończone: {text}} many {# nowych linii, zakończonych: {text}} other {# nowych linii, zakończonych: {text}}}</value>
+  </data>
+  <data name="NextMatch" xml:space="preserve">
+    <value>Następne dopasowanie</value>
+  </data>
+  <data name="NoConnectedTerminals" xml:space="preserve">
+    <value>Brak połączonych sesji terminala w Szybkim terminalu.</value>
+  </data>
+  <data name="NoConnection" xml:space="preserve">
+    <value>Brak połączenia</value>
+  </data>
+  <data name="NoProfileToEdit" xml:space="preserve">
+    <value>Brak profilu terminala dostępnego do edycji.</value>
+  </data>
+  <data name="NoSelection" xml:space="preserve">
+    <value>Nie zaznaczono tekstu w terminalu.</value>
+  </data>
+  <data name="NoSelectionMouse" xml:space="preserve">
+    <value>Nie zaznaczono tekstu w terminalu. Przytrzymaj Shift podczas przeciągania, gdy uruchomiona aplikacja obsługuje mysz.</value>
+  </data>
+  <data name="NotReadyToSelect" xml:space="preserve">
+    <value>Terminal nie jest jeszcze gotowy do zaznaczania tekstu.</value>
+  </data>
+  <data name="NothingToCopy" xml:space="preserve">
+    <value>Brak zawartości do skopiowania</value>
+  </data>
+  <data name="OpenLinkName" xml:space="preserve">
+    <value>Otwórz link</value>
+  </data>
+  <data name="OpenLinkPrompt" xml:space="preserve">
+    <value>Otworzyć ten link?</value>
+  </data>
+  <data name="OpenTerminalBeforeAgent" xml:space="preserve">
+    <value>Otwórz terminal przed wysłaniem żądania do agenta.</value>
+  </data>
+  <data name="OutputName" xml:space="preserve">
+    <value>Wyjście terminala</value>
+  </data>
+  <data name="OutputReadOnly" xml:space="preserve">
+    <value>Wyjście terminala jest tylko do odczytu. Pisz, aby wysłać dane wejściowe do sesji.</value>
+  </data>
+  <data name="PaletteInvalid" xml:space="preserve">
+    <value>Wprowadź prawidłowe sześciocyfrowe wartości RGB przed zapisaniem tej palety.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Sesja terminala: {status}</value>
+  </data>
+  <data name="PinAgentPanel" xml:space="preserve">
+    <value>Przypnij do układu Szybkiego terminala</value>
+  </data>
+  <data name="PlanReadyDetail" xml:space="preserve">
+    <value>Plan połączenia jest gotowy.</value>
+  </data>
+  <data name="PlatformDefaults" xml:space="preserve">
+    <value>Domyślne ustawienia platformy</value>
+  </data>
+  <data name="PrepareFailedDetail" xml:space="preserve">
+    <value>Asura nie mogła przygotować połączenia. Spróbuj ponownie.</value>
+  </data>
+  <data name="PreparingConnection" xml:space="preserve">
+    <value>Przygotowywanie połączenia…</value>
+  </data>
+  <data name="PreparingConnectionStatus" xml:space="preserve">
+    <value>Przygotowywanie połączenia</value>
+  </data>
+  <data name="PreparingQuickTerminal" xml:space="preserve">
+    <value>Przygotowywanie Szybkiego terminala</value>
+  </data>
+  <data name="PreviousMatch" xml:space="preserve">
+    <value>Poprzednie dopasowanie</value>
+  </data>
+  <data name="ProceedWithoutContinuity" xml:space="preserve">
+    <value>Kontynuuj bez ciągłości</value>
+  </data>
+  <data name="ProfileSaveRefused" xml:space="preserve">
+    <value>Asura nie mogła zapisać profilu terminala z tymi ustawieniami. Sprawdź czcionkę, rozmiary i kolory, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Przygotowywanie terminala</value>
+  </data>
+  <data name="ProgressCompleted" xml:space="preserve">
+    <value>Połączenie przygotowane</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Testowanie punktu końcowego</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Sprawdzanie połączenia</value>
+  </data>
+  <data name="QuickTerminal" xml:space="preserve">
+    <value>Szybki terminal</value>
+  </data>
+  <data name="QuickTerminalActivationDescription" xml:space="preserve">
+    <value>Skrót pokazujący lub ukrywający Szybki terminal z poziomu dowolnej aplikacji.</value>
+  </data>
+  <data name="QuickTerminalActivationHeading" xml:space="preserve">
+    <value>Aktywacja</value>
+  </data>
+  <data name="QuickTerminalAnimateDescription" xml:space="preserve">
+    <value>Wysuwaj i wsuwaj panel płynnie zamiast natychmiastowego przeskoku.</value>
+  </data>
+  <data name="QuickTerminalAnimateLabel" xml:space="preserve">
+    <value>Animuj wysuwanie</value>
+  </data>
+  <data name="QuickTerminalAnimateName" xml:space="preserve">
+    <value>Animuj Szybki terminal</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationDescription" xml:space="preserve">
+    <value>Czas wysuwania w milisekundach, gdy animacja jest włączona.</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationLabel" xml:space="preserve">
+    <value>Czas trwania animacji</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationName" xml:space="preserve">
+    <value>Czas trwania animacji Szybkiego terminala</value>
+  </data>
+  <data name="QuickTerminalBackgroundDescription" xml:space="preserve">
+    <value>Jak bardzo pulpit prześwituje przez Szybki terminal.</value>
+  </data>
+  <data name="QuickTerminalBackgroundHeading" xml:space="preserve">
+    <value>Tło</value>
+  </data>
+  <data name="QuickTerminalBlurNote" xml:space="preserve">
+    <value>Niektóre platformy udostępniają jedynie włączenie lub wyłączenie rozmycia, więc Asura stosuje zapisany promień na najbliższym obsługiwanym poziomie.</value>
+  </data>
+  <data name="QuickTerminalConnectFailed" xml:space="preserve">
+    <value>Asura nie mogła połączyć Szybkiego terminala. Sprawdź jego połączenie w Ustawieniach i spróbuj ponownie.</value>
+  </data>
+  <data name="QuickTerminalDisplayDescription" xml:space="preserve">
+    <value>Wybierz, na którym ekranie ma pojawiać się panel i jaką część jego obszaru roboczego ma zajmować.</value>
+  </data>
+  <data name="QuickTerminalDisplayHeading" xml:space="preserve">
+    <value>Ekran i rozmiar</value>
+  </data>
+  <data name="QuickTerminalDisplayName" xml:space="preserve">
+    <value>Ekran Szybkiego terminala</value>
+  </data>
+  <data name="QuickTerminalEscapeHides" xml:space="preserve">
+    <value>Escape ukrywa Szybki terminal</value>
+  </data>
+  <data name="QuickTerminalEscapeHidesDescription" xml:space="preserve">
+    <value>Zamykaj panel klawiszem Escape. Gdy opcja jest wyłączona, Escape trafia do programu w terminalu, takiego jak vim lub less.</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutLabel" xml:space="preserve">
+    <value>Skrót globalny</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutName" xml:space="preserve">
+    <value>Skrót globalny Szybkiego terminala</value>
+  </data>
+  <data name="QuickTerminalHeightDescription" xml:space="preserve">
+    <value>Procent obszaru roboczego wybranego ekranu.</value>
+  </data>
+  <data name="QuickTerminalHeightLabel" xml:space="preserve">
+    <value>Wysokość panelu</value>
+  </data>
+  <data name="QuickTerminalHeightName" xml:space="preserve">
+    <value>Wysokość panelu Szybkiego terminala</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossDescription" xml:space="preserve">
+    <value>Zamykaj panel, gdy fokus przechodzi do innej aplikacji.</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossLabel" xml:space="preserve">
+    <value>Ukryj po utracie fokusu</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossName" xml:space="preserve">
+    <value>Ukryj Szybki terminal po utracie fokusu</value>
+  </data>
+  <data name="QuickTerminalKeepSessionDescription" xml:space="preserve">
+    <value>Zachowuj terminal i bufor przewijania między otwarciami. Wyłączenie tej opcji uruchomi świeżą powłokę przy następnym otwarciu.</value>
+  </data>
+  <data name="QuickTerminalKeepSessionLabel" xml:space="preserve">
+    <value>Zachowaj sesję terminala</value>
+  </data>
+  <data name="QuickTerminalKeepSessionName" xml:space="preserve">
+    <value>Zachowaj sesję Szybkiego terminala</value>
+  </data>
+  <data name="QuickTerminalMotionDescription" xml:space="preserve">
+    <value>Kontroluj sposób pojawiania się, znikania i zachowywania sesji panelu.</value>
+  </data>
+  <data name="QuickTerminalMotionHeading" xml:space="preserve">
+    <value>Ruch i zachowanie</value>
+  </data>
+  <data name="QuickTerminalOpacityDescription" xml:space="preserve">
+    <value>Krycie tła terminala; tekst, kursor i elementy sterujące pozostają wyraźne.</value>
+  </data>
+  <data name="QuickTerminalOpacityLabel" xml:space="preserve">
+    <value>Krycie tła</value>
+  </data>
+  <data name="QuickTerminalOpacityName" xml:space="preserve">
+    <value>Krycie tła Szybkiego terminala</value>
+  </data>
+  <data name="QuickTerminalPageDescription" xml:space="preserve">
+    <value>Globalny wysuwany terminal dostępny pod jednym skrótem klawiszowym. Skonfiguruj, gdzie się pojawia i jak działa.</value>
+  </data>
+  <data name="QuickTerminalReduceMotionDescription" xml:space="preserve">
+    <value>Wyłącz animację wysuwania nawet wtedy, gdy animacja jest włączona.</value>
+  </data>
+  <data name="QuickTerminalReduceMotionLabel" xml:space="preserve">
+    <value>Ogranicz ruch</value>
+  </data>
+  <data name="QuickTerminalReduceMotionName" xml:space="preserve">
+    <value>Ogranicz ruch Szybkiego terminala</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartDescription" xml:space="preserve">
+    <value>Ponownie otwieraj karty Szybkiego terminala i ich połączenia po uruchomieniu Asury, tak jak przywracanie sesji głównego okna.</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartLabel" xml:space="preserve">
+    <value>Przywróć przy starcie</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartName" xml:space="preserve">
+    <value>Przywróć Szybki terminal przy starcie</value>
+  </data>
+  <data name="QuickTerminalSaveRefused" xml:space="preserve">
+    <value>Asura nie mogła zapisać ustawień Szybkiego terminala. Sprawdź skrót, wysokość i krycie, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="QuickTerminalSettingsUnavailable" xml:space="preserve">
+    <value>Ustawienia Szybkiego terminala są niedostępne.</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayDescription" xml:space="preserve">
+    <value>Aktywne okno podąża za aplikacją na pierwszym planie lub za Asurą tam, gdzie nie jest to możliwe. Okno Asury podąża za Asurą. Główny ekran zawsze używa głównego monitora.</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayLabel" xml:space="preserve">
+    <value>Pokaż na ekranie</value>
+  </data>
+  <data name="QuickTerminalStartFailed" xml:space="preserve">
+    <value>Szybki terminal nie mógł się uruchomić. Ukryj go, a następnie pokaż ponownie.</value>
+  </data>
+  <data name="QuickTerminalTabsName" xml:space="preserve">
+    <value>Karty Szybkiego terminala</value>
+  </data>
+  <data name="QuickTerminalTranslucencyDescription" xml:space="preserve">
+    <value>Używaj systemowego półprzezroczystego materiału, aby pulpit prześwitywał przez terminal. Poziom rozmycia kontroluje system.</value>
+  </data>
+  <data name="QuickTerminalTranslucencyLabel" xml:space="preserve">
+    <value>Półprzezroczystość</value>
+  </data>
+  <data name="QuickTerminalTranslucencyName" xml:space="preserve">
+    <value>Półprzezroczystość Szybkiego terminala</value>
+  </data>
+  <data name="QuickTerminalUnavailable" xml:space="preserve">
+    <value>Szybki terminal niedostępny</value>
+  </data>
+  <data name="ReconnectAttempting" xml:space="preserve">
+    <value>Ponowne łączenie {attempt}/{maximum} w toku</value>
+  </data>
+  <data name="ReconnectCanceled" xml:space="preserve">
+    <value>Automatyczne ponowne łączenie anulowane</value>
+  </data>
+  <data name="ReconnectCanceledStatus" xml:space="preserve">
+    <value>Ponowne łączenie anulowane</value>
+  </data>
+  <data name="ReconnectConnected" xml:space="preserve">
+    <value>Połączenie przywrócone</value>
+  </data>
+  <data name="ReconnectExhausted" xml:space="preserve">
+    <value>Wyczerpano próby automatycznego ponownego łączenia</value>
+  </data>
+  <data name="ReconnectExhaustedDetail" xml:space="preserve">
+    <value>Wszystkie próby automatycznego ponownego łączenia nie powiodły się.</value>
+  </data>
+  <data name="ReconnectWaiting" xml:space="preserve">
+    <value>Ponowne łączenie {attempt}/{maximum} za {seconds} s</value>
+  </data>
+  <data name="ReconnectWaitingForSession" xml:space="preserve">
+    <value>Oczekiwanie na ponownie połączony terminal</value>
+  </data>
+  <data name="RecordQuickTerminalShortcutName" xml:space="preserve">
+    <value>Nagraj globalny skrót Szybkiego terminala</value>
+  </data>
+  <data name="RecordShortcut" xml:space="preserve">
+    <value>Nagraj…</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Zainstaluj program wymagany przez to połączenie, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="RecoveryMultiplexerMissing" xml:space="preserve">
+    <value>Wybierz „Kontynuuj bez ciągłości”, aby otworzyć zwykły terminal i zainstalować tmux lub GNU Screen na zdalnym hoście. Następnie otwórz nowy terminal, aby korzystać z ciągłości. Opcja „Kontynuuj bez ciągłości” dotyczy tylko tej karty. Ustawienie przestrzeni roboczej pozostaje bez zmian.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Sprawdź ustawienia logowania dla tego połączenia, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Edytuj połączenie, aby wybrać działający kontener.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Edytuj połączenie, aby wybrać zainstalowaną dystrybucję WSL.</value>
+  </data>
+  <data name="RecoverySessionMissing" xml:space="preserve">
+    <value>Aby rozpocząć nową sesję, zamknij tę niedziałającą kartę i otwórz połączenie ponownie. Opcja „Kontynuuj bez ciągłości” dotyczy tylko tej karty. Ustawienie przestrzeni roboczej pozostaje bez zmian.</value>
+  </data>
+  <data name="ResizeQuickTerminalName" xml:space="preserve">
+    <value>Zmień rozmiar Szybkiego terminala</value>
+  </data>
+  <data name="ResizeQuickTerminalTooltip" xml:space="preserve">
+    <value>Przeciągnij, aby zmienić rozmiar Szybkiego terminala</value>
+  </data>
+  <data name="RestoredConnectionGone" xml:space="preserve">
+    <value>Przywrócone połączenie nie jest już dostępne. Wybierz inne połączenie.</value>
+  </data>
+  <data name="RetryConnection" xml:space="preserve">
+    <value>Ponów połączenie</value>
+  </data>
+  <data name="SavedSessionUnavailable" xml:space="preserve">
+    <value>Zapisana sesja terminala jest niedostępna</value>
+  </data>
+  <data name="ScrollbackRange" xml:space="preserve">
+    <value>Wybierz długość bufora przewijania od 0 do 10 000 000 linii.</value>
+  </data>
+  <data name="SecretBrokerRequired" xml:space="preserve">
+    <value>To połączenie wymaga przekazywania tajnych danych, które jest niedostępne do czasu zainstalowania bezpiecznego brokera poświadczeń.</value>
+  </data>
+  <data name="SelectionColorInvalid" xml:space="preserve">
+    <value>Wprowadź kolor zaznaczenia jako sześć cyfr szesnastkowych, na przykład #1E1E2E.</value>
+  </data>
+  <data name="SessionClosedStatus" xml:space="preserve">
+    <value>Sesja terminala zamknięta.</value>
+  </data>
+  <data name="SessionEndedStatus" xml:space="preserve">
+    <value>Sesja zakończona</value>
+  </data>
+  <data name="SessionInputFailed" xml:space="preserve">
+    <value>Asura nie mogła wysłać danych wejściowych do tego terminala. Jeśli nie połączy się ponownie, zamknij kartę i otwórz nowy terminal.</value>
+  </data>
+  <data name="SessionIsClosed" xml:space="preserve">
+    <value>Sesja terminala jest zamknięta.</value>
+  </data>
+  <data name="SessionOutputFailed" xml:space="preserve">
+    <value>Asura przestała odbierać dane wyjściowe z tego terminala. Jeśli nie połączy się ponownie, zamknij kartę i otwórz nowy terminal.</value>
+  </data>
+  <data name="SessionSshEnded" xml:space="preserve">
+    <value>Sesja SSH została zakończona.</value>
+  </data>
+  <data name="SessionSshEndedNormally" xml:space="preserve">
+    <value>Sesja SSH zakończyła się normalnie.</value>
+  </data>
+  <data name="SessionSshExited" xml:space="preserve">
+    <value>Proces OpenSSH zakończył działanie.</value>
+  </data>
+  <data name="SessionSshExitedWithCode" xml:space="preserve">
+    <value>Proces OpenSSH zakończył działanie z kodem {code}.</value>
+  </data>
+  <data name="SessionTerminalExited" xml:space="preserve">
+    <value>Proces terminala zakończył działanie.</value>
+  </data>
+  <data name="SessionTerminalExitedWithCode" xml:space="preserve">
+    <value>Proces terminala zakończył działanie z kodem {code}.</value>
+  </data>
+  <data name="ShortcutBackendUnsupported" xml:space="preserve">
+    <value>Globalne skróty Szybkiego terminala nie są dostępne w tym środowisku pulpitu.</value>
+  </data>
+  <data name="ShortcutEmpty" xml:space="preserve">
+    <value>Wprowadź skrót dla Szybkiego terminala, na przykład {example}.</value>
+  </data>
+  <data name="ShortcutInUse" xml:space="preserve">
+    <value>Inna aplikacja już używa tego skrótu.</value>
+  </data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve">
+    <value>Użyj co najmniej jednego klawisza modyfikującego z klawiszem, na przykład {example}.</value>
+  </data>
+  <data name="ShortcutNotChecked" xml:space="preserve">
+    <value>Rejestracja skrótu nie została jeszcze sprawdzona.</value>
+  </data>
+  <data name="ShortcutNotPassed" xml:space="preserve">
+    <value>Nie udało się bezpiecznie przekazać skrótu do terminala.</value>
+  </data>
+  <data name="ShortcutPending" xml:space="preserve">
+    <value>Oczekiwanie na resztę skrótu terminala.</value>
+  </data>
+  <data name="ShortcutRegistered" xml:space="preserve">
+    <value>Skrót {shortcut} jest zarejestrowany globalnie.</value>
+  </data>
+  <data name="ShortcutRegistrationFailed" xml:space="preserve">
+    <value>Asura nie mogła ustawić {shortcut} jako skrótu globalnego. {reason} Szybki terminal nie ma skrótu globalnego, dopóki nie wybierzesz innego. Tymczasem otwieraj go z menu Widok.</value>
+  </data>
+  <data name="ShortcutReservedByMenu" xml:space="preserve">
+    <value>Skrót {shortcut} jest skrótem menu Asury dla „{owner}”. Skrót globalny odbierze go z menu, więc wybierz inny skrót.</value>
+  </data>
+  <data name="ShortcutReservedBySystem" xml:space="preserve">
+    <value>Skrót {shortcut} jest zarezerwowany przez system macOS dla „{owner}”. Skrót globalny odbierze go każdej aplikacji, więc wybierz inny skrót.</value>
+  </data>
+  <data name="ShortcutTimedOut" xml:space="preserve">
+    <value>Upłynął limit czasu skrótu i nie można go było bezpiecznie przekazać do terminala.</value>
+  </data>
+  <data name="ShortcutUnreadable" xml:space="preserve">
+    <value>Wprowadź jeden klawisz z co najmniej jednym klawiszem modyfikującym, na przykład {example}.</value>
+  </data>
+  <data name="ShortcutWaylandUnsupported" xml:space="preserve">
+    <value>Globalne skróty Szybkiego terminala wymagają sesji X11; ten kompozytor Wayland nie udostępnia Asurze bezpiecznego protokołu skrótów globalnych.</value>
+  </data>
+  <data name="ShortcutWindowsNotGlobal" xml:space="preserve">
+    <value>System Windows nie może użyć tego skrótu jako skrótu globalnego. Wybierz inny.</value>
+  </data>
+  <data name="ShortcutWindowsRejected" xml:space="preserve">
+    <value>System Windows nie zaakceptował tego skrótu. Wybierz inny.</value>
+  </data>
+  <data name="ShortcutWindowsRejectedRetry" xml:space="preserve">
+    <value>System Windows nie zaakceptował tego skrótu. Spróbuj ponownie lub wybierz inny.</value>
+  </data>
+  <data name="ShortcutX11DisplayUnavailable" xml:space="preserve">
+    <value>Globalne skróty Szybkiego terminala wymagają dostępnej zmiennej DISPLAY w X11.</value>
+  </data>
+  <data name="ShortcutX11NotGlobal" xml:space="preserve">
+    <value>System okien nie może użyć tego skrótu jako skrótu globalnego. Wybierz inny.</value>
+  </data>
+  <data name="ShortcutX11Rejected" xml:space="preserve">
+    <value>System okien nie zaakceptował tego skrótu. Wybierz inny.</value>
+  </data>
+  <data name="ShortcutX11RejectedRetry" xml:space="preserve">
+    <value>System okien nie zaakceptował tego skrótu. Spróbuj ponownie lub wybierz inny.</value>
+  </data>
+  <data name="Starting" xml:space="preserve">
+    <value>Uruchamianie terminala</value>
+  </data>
+  <data name="StartingReconnected" xml:space="preserve">
+    <value>Uruchamianie ponownie połączonego terminala</value>
+  </data>
+  <data name="StartingTerminal" xml:space="preserve">
+    <value>Uruchamianie terminala</value>
+  </data>
+  <data name="StartupCommandsAuditUnavailable" xml:space="preserve">
+    <value>Polecenia startowe nie zostały wysłane, ponieważ dziennik audytu jest niedostępny.</value>
+  </data>
+  <data name="StartupCommandsCanceled" xml:space="preserve">
+    <value>Wysyłanie zapisanych poleceń startowych zostało anulowane.</value>
+  </data>
+  <data name="StartupCommandsNotAcknowledged" xml:space="preserve">
+    <value>Terminal nie potwierdził zapisanych poleceń startowych. Asura ponowi próbę dla tej samej partii.</value>
+  </data>
+  <data name="StartupCommandsRejected" xml:space="preserve">
+    <value>Aktywny terminal odrzucił zapisane polecenia startowe.</value>
+  </data>
+  <data name="StartupCommandsSentAuditFailed" xml:space="preserve">
+    <value>Polecenia startowe zostały wysłane, ale nie udało się zapisać ich wpisu audytu. Nie zostaną wysłane ponownie.</value>
+  </data>
+  <data name="StatusAlternateScreen" xml:space="preserve">
+    <value>ekran alternatywny</value>
+  </data>
+  <data name="StatusCopyMode" xml:space="preserve">
+    <value>tryb kopiowania</value>
+  </data>
+  <data name="StatusExited" xml:space="preserve">
+    <value>Zakończono</value>
+  </data>
+  <data name="StatusFind" xml:space="preserve">
+    <value>zapytanie wyszukiwania ''{query}'', {status}</value>
+  </data>
+  <data name="StatusInputReady" xml:space="preserve">
+    <value>gotowy do wpisywania</value>
+  </data>
+  <data name="StatusInputUnavailable" xml:space="preserve">
+    <value>wpisywanie niedostępne</value>
+  </data>
+  <data name="StatusLive" xml:space="preserve">
+    <value>Aktywny</value>
+  </data>
+  <data name="StatusNormalScreen" xml:space="preserve">
+    <value>ekran zwykły</value>
+  </data>
+  <data name="StatusSize" xml:space="preserve">
+    <value>{rows, plural, one {# wiersz} few {# wiersze} many {# wierszy} other {# wierszy}} na {columns, plural, one {# kolumnę} few {# kolumny} many {# kolumn} other {# kolumn}}</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Uruchamianie</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Zatrzymano</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Oczekiwanie</value>
+  </data>
+  <data name="SurfaceHelp" xml:space="preserve">
+    <value>Tekst terminala stanowi jego wartość. Nowe dane wyjściowe są ogłaszane na bieżąco. Przejdź do trybu kopiowania, aby przeglądać wyjście linia po linii za pomocą klawiszy strzałek.</value>
+  </data>
+  <data name="TabOpenFailed" xml:space="preserve">
+    <value>Szybki terminal nie mógł otworzyć tej karty. Zamknij ją i spróbuj ponownie.</value>
+  </data>
+  <data name="TerminalAccessibleName" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="TerminalBellModeDisabled" xml:space="preserve">
+    <value>Wyłączony</value>
+  </data>
+  <data name="TerminalBellModeSystem" xml:space="preserve">
+    <value>Systemowy</value>
+  </data>
+  <data name="TerminalBellModeSystemAndVisual" xml:space="preserve">
+    <value>Systemowy i wizualny</value>
+  </data>
+  <data name="TerminalBellModeVisual" xml:space="preserve">
+    <value>Wizualny</value>
+  </data>
+  <data name="TerminalClipboardAccessAllow" xml:space="preserve">
+    <value>Zezwalaj</value>
+  </data>
+  <data name="TerminalClipboardAccessAsk" xml:space="preserve">
+    <value>Pytaj</value>
+  </data>
+  <data name="TerminalClipboardAccessDeny" xml:space="preserve">
+    <value>Odmawiaj</value>
+  </data>
+  <data name="TerminalCompatibilityProfileGhostty" xml:space="preserve">
+    <value>Ghostty</value>
+  </data>
+  <data name="TerminalCompatibilityProfileLegacy" xml:space="preserve">
+    <value>Starszy tryb</value>
+  </data>
+  <data name="TerminalCompatibilityProfileXterm256Color" xml:space="preserve">
+    <value>xterm-256color</value>
+  </data>
+  <data name="TerminalCouldNotStart" xml:space="preserve">
+    <value>Nie udało się uruchomić terminala.</value>
+  </data>
+  <data name="TerminalCursorStyleBar" xml:space="preserve">
+    <value>Kreska</value>
+  </data>
+  <data name="TerminalCursorStyleBlock" xml:space="preserve">
+    <value>Blok</value>
+  </data>
+  <data name="TerminalCursorStyleUnderline" xml:space="preserve">
+    <value>Podkreślenie</value>
+  </data>
+  <data name="TerminalDrawFailed" xml:space="preserve">
+    <value>Terminal nie mógł rozpocząć rysowania tekstu.</value>
+  </data>
+  <data name="TerminalLinkPolicyConfirmBeforeOpen" xml:space="preserve">
+    <value>Potwierdź przed otwarciem</value>
+  </data>
+  <data name="TerminalLinkPolicyDisabled" xml:space="preserve">
+    <value>Wyłączone</value>
+  </data>
+  <data name="TerminalLinkPolicyOpen" xml:space="preserve">
+    <value>Otwórz</value>
+  </data>
+  <data name="TerminalNotAvailable" xml:space="preserve">
+    <value>Terminal jest niedostępny.</value>
+  </data>
+  <data name="TerminalNotResponding" xml:space="preserve">
+    <value>Terminal przestał odpowiadać. Zamknij ten panel i otwórz nowy terminal.</value>
+  </data>
+  <data name="TerminalPanelTitle" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="TerminalSessionEnded" xml:space="preserve">
+    <value>Sesja terminala została zakończona.</value>
+  </data>
+  <data name="TerminalShellIntegrationModeBash" xml:space="preserve">
+    <value>Bash</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDetect" xml:space="preserve">
+    <value>Wykrywaj</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDisabled" xml:space="preserve">
+    <value>Wyłączone</value>
+  </data>
+  <data name="TerminalShellIntegrationModeElvish" xml:space="preserve">
+    <value>Elvish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeFish" xml:space="preserve">
+    <value>Fish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeNushell" xml:space="preserve">
+    <value>Nushell</value>
+  </data>
+  <data name="TerminalShellIntegrationModeZsh" xml:space="preserve">
+    <value>Zsh</value>
+  </data>
+  <data name="TerminalStartFailedClose" xml:space="preserve">
+    <value>Nie udało się uruchomić terminala. Zamknij ten panel i otwórz nowy terminal.</value>
+  </data>
+  <data name="TextColorInvalid" xml:space="preserve">
+    <value>Wprowadź kolor tekstu jako sześć cyfr szesnastkowych, na przykład #1E1E2E.</value>
+  </data>
+  <data name="TextSizeNotReady" xml:space="preserve">
+    <value>Nie można zmienić rozmiaru tekstu, dopóki terminal nie będzie gotowy.</value>
+  </data>
+  <data name="ToggleAgentPanel" xml:space="preserve">
+    <value>Pokaż lub ukryj panel agenta</value>
+  </data>
+  <data name="UnpinAgentPanel" xml:space="preserve">
+    <value>Odepnij — wyświetlaj nad Szybkim terminalem</value>
+  </data>
+  <data name="UseDefaultQuickTerminalShortcutName" xml:space="preserve">
+    <value>Użyj domyślnego skrótu globalnego Szybkiego terminala</value>
+  </data>
+  <data name="UseDefaultShortcut" xml:space="preserve">
+    <value>Użyj domyślnego</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>Sprawdzanie zapisanego profilu połączenia…</value>
+  </data>
+  <data name="WaitForActiveTerminal" xml:space="preserve">
+    <value>Poczekaj na połączenie aktywnego terminala lub wybierz szerszy zakres.</value>
+  </data>
+  <data name="WaitingToReconnect" xml:space="preserve">
+    <value>Oczekiwanie na ponowne połączenie</value>
+  </data>
+  <data name="WarningHostKeyVerificationDisabled" xml:space="preserve">
+    <value>Weryfikacja klucza hosta SSH jest wyłączona.</value>
+  </data>
+  <data name="WarningRemoteEnvironment" xml:space="preserve">
+    <value>Przekazywanie zmiennych środowiskowych SSH wymaga pasujących reguł AcceptEnv na serwerze zdalnym.</value>
+  </data>
+  <data name="WarningSecretBrokerRequired" xml:space="preserve">
+    <value>To połączenie wymaga bezpiecznego brokera poświadczeń.</value>
+  </data>
+  <data name="WarningStartupDirectory" xml:space="preserve">
+    <value>Rozpoczęcie pracy w katalogu roboczym przez SSH wymaga hosta z powłoką /bin/sh. Hosty używające Windows OpenSSH nie obsługują tej opcji.</value>
+  </data>
+  <data name="WorkspaceContextUnavailable" xml:space="preserve">
+    <value>Kontekst przestrzeni roboczej Szybkiego terminala jest tymczasowo niedostępny.</value>
+  </data>
+  <data name="WorkspaceReopenFailed" xml:space="preserve">
+    <value>Szybki terminal nie mógł ponownie otworzyć swojej przestrzeni roboczej. Otwórz Szybki terminal ponownie.</value>
+  </data>
+</root>

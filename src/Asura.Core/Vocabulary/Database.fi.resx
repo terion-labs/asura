@@ -1,0 +1,1377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFileFailed" xml:space="preserve">
+    <value>Asura ei voinut lisätä valittua tiedostoa. {reason}</value>
+  </data>
+  <data name="AddFilterConditionName" xml:space="preserve">
+    <value>Lisää suodatusehto</value>
+  </data>
+  <data name="AddFilterConditionTooltip" xml:space="preserve">
+    <value>Lisää ehto</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Lisää rivi</value>
+  </data>
+  <data name="AddRowMenuName" xml:space="preserve">
+    <value>Lisää tietokantarivi pikavalikosta</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Lisää tietokantarivi</value>
+  </data>
+  <data name="AddRowTooltip" xml:space="preserve">
+    <value>Lisää rivi</value>
+  </data>
+  <data name="ApplyCellEditorName" xml:space="preserve">
+    <value>Käytä tietokantasolun muokkaimen arvoa</value>
+  </data>
+  <data name="ApplyFilterName" xml:space="preserve">
+    <value>Käytä taulukon suodatinta</value>
+  </data>
+  <data name="CatalogExtractionTimedOut" xml:space="preserve">
+    <value>Luettelon poiminta pysähtyi {seconds} sekunnin jälkeen.</value>
+  </data>
+  <data name="CatalogFirstObjectsOnly" xml:space="preserve">
+    <value>Ladattiin vain ensimmäiset {loaded} / {total} objektia.</value>
+  </data>
+  <data name="CatalogIntrinsicLimit" xml:space="preserve">
+    <value>Sisäisten symbolien luettelo saavutti turvallisen metatietorajan.</value>
+  </data>
+  <data name="CatalogIntrinsicTimedOut" xml:space="preserve">
+    <value>Sisäisten symbolien poiminta pysähtyi {seconds} sekunnin jälkeen.</value>
+  </data>
+  <data name="CatalogIntrinsicUnavailable" xml:space="preserve">
+    <value>Sisäiset SQL-metatiedot eivät olleet saatavilla tälle yhteydelle.</value>
+  </data>
+  <data name="CatalogParameterCountLimit" xml:space="preserve">
+    <value>Rutiiniluettelo saavutti turvallisen parametrimäärärajan.</value>
+  </data>
+  <data name="CatalogRoutineArityContradicts" xml:space="preserve">
+    <value>Rutiiniluettelosta jätettiin pois ”{routine}”, koska sen argumenttimäärät ovat ristiriidassa parametrien kanssa.</value>
+  </data>
+  <data name="CatalogRoutineArityInvalid" xml:space="preserve">
+    <value>Rutiiniluettelosta jätettiin pois ”{routine}”, koska sen argumenttimäärän metatiedot ovat virheellisiä.</value>
+  </data>
+  <data name="CatalogRoutineArityTooLarge" xml:space="preserve">
+    <value>Rutiiniluettelosta jätettiin pois ”{routine}”, koska sen argumenttimäärä ylittää turvarajan.</value>
+  </data>
+  <data name="CatalogRoutineBudgetSpent" xml:space="preserve">
+    <value>Rutiiniluettelon metatietokiintiö loppui.</value>
+  </data>
+  <data name="CatalogRoutineCountLimit" xml:space="preserve">
+    <value>Rutiiniluettelo saavutti turvallisen rutiinimäärärajan.</value>
+  </data>
+  <data name="CatalogRoutineLimit" xml:space="preserve">
+    <value>Rutiiniluettelo saavutti turvallisen metatietorajan.</value>
+  </data>
+  <data name="CatalogRoutineParametersInconsistent" xml:space="preserve">
+    <value>Rutiiniluettelosta jätettiin pois ”{routine}”, koska sen parametrien metatiedot ovat epäjohdonmukaisia.</value>
+  </data>
+  <data name="CatalogRoutineSizeLimit" xml:space="preserve">
+    <value>Rutiiniluettelo saavutti turvallisen metatietojen kokorajan.</value>
+  </data>
+  <data name="CatalogRoutineTimedOut" xml:space="preserve">
+    <value>Rutiinien poiminta pysähtyi {seconds} sekunnin jälkeen.</value>
+  </data>
+  <data name="CatalogRoutinesUnavailable" xml:space="preserve">
+    <value>Rutiinien metatiedot eivät olleet saatavilla tälle yhteydelle.</value>
+  </data>
+  <data name="CatalogSizeLimit" xml:space="preserve">
+    <value>Luettelo saavutti turvallisen metatietojen kokorajan.</value>
+  </data>
+  <data name="CellEditorDialogName" xml:space="preserve">
+    <value>Tietokantasolun muokkausikkuna</value>
+  </data>
+  <data name="CellEditorTitle" xml:space="preserve">
+    <value>Solumuokkain</value>
+  </data>
+  <data name="CellEditorValueName" xml:space="preserve">
+    <value>Solumuokkaimen arvo sarakkeelle {column}</value>
+  </data>
+  <data name="ChooseFileForColumnTitle" xml:space="preserve">
+    <value>Valitse tiedosto sarakkeelle ”{column}”</value>
+  </data>
+  <data name="ChooseFilterColumnAndOperator" xml:space="preserve">
+    <value>Valitse ensin sarake ja operaattori.</value>
+  </data>
+  <data name="ClearFilterName" xml:space="preserve">
+    <value>Tyhjennä taulukon suodatin</value>
+  </data>
+  <data name="ClipboardCopyTooLarge" xml:space="preserve">
+    <value>Tiedot ovat liian suuria leikepöydälle. Vie nykyinen sivu sen sijaan tiedostoon.</value>
+  </data>
+  <data name="ClipboardNoText" xml:space="preserve">
+    <value>Leikepöydällä ei ole tekstiä.</value>
+  </data>
+  <data name="ClipboardValueTooLarge" xml:space="preserve">
+    <value>Leikepöydän arvo on suurempi kuin 16 MiB.</value>
+  </data>
+  <data name="ClipboardWriteFailed" xml:space="preserve">
+    <value>Asura ei voinut kopioida leikepöydälle. {reason}</value>
+  </data>
+  <data name="CloseCellEditorName" xml:space="preserve">
+    <value>Sulje tietokantasolun muokkain</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Sulje Tietokanta-paneeli</value>
+  </data>
+  <data name="CloseRowInspectorName" xml:space="preserve">
+    <value>Sulje rivin tarkastaja</value>
+  </data>
+  <data name="CloseRowInspectorTooltip" xml:space="preserve">
+    <value>Sulje rivin tarkastaja</value>
+  </data>
+  <data name="ColumnNotEditable" xml:space="preserve">
+    <value>Sarakkeen {column} arvoa ei voi muokata turvallisesti tässä. Muokkaa sitä sen sijaan SQL:llä.</value>
+  </data>
+  <data name="ColumnNotNullable" xml:space="preserve">
+    <value>Sarake {column} ei salli NULL-arvoa.</value>
+  </data>
+  <data name="ColumnRequiresBoolean" xml:space="preserve">
+    <value>Sarake {column} vaatii arvon true tai false.</value>
+  </data>
+  <data name="ColumnRequiresFile" xml:space="preserve">
+    <value>Sarake {column} vaatii tiedostoarvon.</value>
+  </data>
+  <data name="ColumnRequiresValue" xml:space="preserve">
+    <value>Sarake {column} vaatii arvon.</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Yhteyden nimi vaaditaan.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Yhdistetty kohteeseen {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Yhdistetään kohteeseen {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Yhteyttä kohteeseen {name} ei voitu muodostaa</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Ei yhteyttä</value>
+  </data>
+  <data name="ConnectionStringUnreadable" xml:space="preserve">
+    <value>Asura ei pysty lukemaan tätä {driver}-yhteysmerkkijonoa. Tarkista sen muoto tai valitse Parametrit ja täytä kentät sen sijaan.</value>
+  </data>
+  <data name="ConnectionSummaryName" xml:space="preserve">
+    <value>Yhteyden yhteenveto</value>
+  </data>
+  <data name="CopyCellValue" xml:space="preserve">
+    <value>Kopioi solun arvo</value>
+  </data>
+  <data name="CopyCellValueName" xml:space="preserve">
+    <value>Kopioi aktiivisen tietokantasolun arvo</value>
+  </data>
+  <data name="CopyColumnValues" xml:space="preserve">
+    <value>Kopioi kaikki sarakkeen arvot</value>
+  </data>
+  <data name="CopyColumnValuesName" xml:space="preserve">
+    <value>Kopioi kaikki aktiivisen tietokantasarakkeen arvot</value>
+  </data>
+  <data name="CopyObjectNameName" xml:space="preserve">
+    <value>Kopioi tämän objektin nimi</value>
+  </data>
+  <data name="CopyRow" xml:space="preserve">
+    <value>Kopioi rivi</value>
+  </data>
+  <data name="CopyRowAs" xml:space="preserve">
+    <value>Kopioi rivi muodossa</value>
+  </data>
+  <data name="CopyRowAsCsvName" xml:space="preserve">
+    <value>Kopioi valittu tietokantarivi CSV-muodossa</value>
+  </data>
+  <data name="CopyRowAsInsertName" xml:space="preserve">
+    <value>Kopioi valittu tietokantarivi SQL INSERT -lauseena</value>
+  </data>
+  <data name="CopyRowAsInsertTooltip" xml:space="preserve">
+    <value>Kopioi suoritettava INSERT-lause aktiiviselle tietokannalle.</value>
+  </data>
+  <data name="CopyRowAsInsertUnavailable" xml:space="preserve">
+    <value>Kopiointi INSERT-lauseena edellyttää rivejä yhdestä taulukosta.</value>
+  </data>
+  <data name="CopyRowAsJsonName" xml:space="preserve">
+    <value>Kopioi valittu tietokantarivi JSON-muodossa</value>
+  </data>
+  <data name="CopyRowAsName" xml:space="preserve">
+    <value>Kopioi valittu tietokantarivi muodossa</value>
+  </data>
+  <data name="CopyRowFailed" xml:space="preserve">
+    <value>Asura ei voinut kopioida valittua riviä. {reason}</value>
+  </data>
+  <data name="CopyRowName" xml:space="preserve">
+    <value>Kopioi valittu tietokantarivi</value>
+  </data>
+  <data name="CopyValueFailed" xml:space="preserve">
+    <value>Asura ei voinut kopioida valittua arvoa. {reason}</value>
+  </data>
+  <data name="CsvColumnNameTooLong" xml:space="preserve">
+    <value>CSV-tiedoston ensimmäisellä rivillä oleva sarakkeen nimi on pidempi kuin {limit} merkkiä. Lyhennä sitä ja tuo tiedosto uudelleen.</value>
+  </data>
+  <data name="CsvColumnNotText" xml:space="preserve">
+    <value>Sarake ”{column}” ei voi sisältää tekstiä, joten sitä ei voi tuoda CSV-tiedostosta.</value>
+  </data>
+  <data name="CsvDuplicateColumns" xml:space="preserve">
+    <value>{count, plural, one {CSV-tiedoston sarakkeiden nimien on oltava yksilöllisiä, mutta {names} esiintyy useammin kuin kerran. Nimeä toistuva sarake uudelleen ja tuo tiedosto sitten uudelleen.} other {CSV-tiedoston sarakkeiden nimien on oltava yksilöllisiä, mutta {names} esiintyvät useammin kuin kerran. Nimeä toistuvat sarakkeet uudelleen ja tuo tiedosto sitten uudelleen.}}</value>
+  </data>
+  <data name="CsvEmpty" xml:space="preserve">
+    <value>CSV-tiedosto on tyhjä. Valitse tiedosto, jonka ensimmäisellä rivillä on sarakkeiden nimet.</value>
+  </data>
+  <data name="CsvFileTooLarge" xml:space="preserve">
+    <value>CSV-tiedosto on liian suuri tuotavaksi. Tuo enintään 16 Mt:n kokoinen tiedosto tai jaa se pienempiin tiedostoihin.</value>
+  </data>
+  <data name="CsvGeneratedColumn" xml:space="preserve">
+    <value>Tietokanta täyttää CSV-sarakkeen ”{column}”, joten sitä ei voi tuoda.</value>
+  </data>
+  <data name="CsvMissingColumnName" xml:space="preserve">
+    <value>Jokaisella sarakkeella on oltava nimi CSV-tiedoston ensimmäisellä rivillä. Lisää puuttuvat nimet ja tuo tiedosto uudelleen.</value>
+  </data>
+  <data name="CsvNoRows" xml:space="preserve">
+    <value>CSV-tiedostossa ei ole datarivejä.</value>
+  </data>
+  <data name="CsvQuoteInsideValue" xml:space="preserve">
+    <value>CSV-tiedostossa on lainausmerkki lainausmerkeillä ympäröimättömän arvon sisällä merkissä {position, number}. Ympäröi arvo lainausmerkeillä ja kahdenna sen sisällä oleva lainausmerkki, ja tuo tiedosto sitten uudelleen.</value>
+  </data>
+  <data name="CsvReadFailed" xml:space="preserve">
+    <value>Asura ei voinut lukea CSV-tiedostoa. Tarkista, että se on pilkuilla erotettua tekstiä ja ensimmäisellä rivillä ovat sarakkeiden nimet, ja tuo tiedosto sitten uudelleen.</value>
+  </data>
+  <data name="CsvRowError" xml:space="preserve">
+    <value>CSV-rivi {row, number}: {error}</value>
+  </data>
+  <data name="CsvRowWidthMismatch" xml:space="preserve">
+    <value>CSV-tiedoston rivillä {row, number} on {values, plural, one {# arvo} other {# arvoa}}, mutta otsikkorivillä on {columns, plural, one {# sarake} other {# saraketta}}. Korjaa kyseinen rivi ja tuo tiedosto uudelleen.</value>
+  </data>
+  <data name="CsvTextAfterQuote" xml:space="preserve">
+    <value>CSV-tiedostossa on tekstiä lopetuslainausmerkin jälkeen merkissä {position, number}. Korjaa lainausmerkit ja tuo tiedosto uudelleen.</value>
+  </data>
+  <data name="CsvTooLargeToStage" xml:space="preserve">
+    <value>Tuonti on liian suuri valmisteltavaksi kerralla. Tuo vähemmän rivejä kerrallaan.</value>
+  </data>
+  <data name="CsvTooManyCells" xml:space="preserve">
+    <value>Tuonti muuttaisi yli {limit} solua. Tuo vähemmän rivejä kerrallaan.</value>
+  </data>
+  <data name="CsvTooManyColumns" xml:space="preserve">
+    <value>CSV-tiedoston rivillä on yli {count, plural, one {# sarake} other {# saraketta}}. Poista ylimääräiset sarakkeet ja tuo tiedosto uudelleen.</value>
+  </data>
+  <data name="CsvTooManyRows" xml:space="preserve">
+    <value>CSV-tiedostossa on yli {limit} riviä. Jaa se tiedostoihin, joissa on enintään tämä määrä rivejä, ja tuo kukin niistä erikseen.</value>
+  </data>
+  <data name="CsvUnclosedQuote" xml:space="preserve">
+    <value>CSV-tiedosto päättyy lainausmerkeillä aloitetun arvon sisällä. Lisää puuttuva lopetuslainausmerkki ja tuo tiedosto uudelleen.</value>
+  </data>
+  <data name="CsvUnknownColumn" xml:space="preserve">
+    <value>CSV-saraketta ”{column}” ei ole tässä taulukossa.</value>
+  </data>
+  <data name="CurrentDatabaseName" xml:space="preserve">
+    <value>Nykyinen tietokanta</value>
+  </data>
+  <data name="DatabasePerspectiveDiagram" xml:space="preserve">
+    <value>ER-kaavio</value>
+  </data>
+  <data name="DatabasePerspectiveDiagramName" xml:space="preserve">
+    <value>Näytä tietokannan Mermaid ER -kaavio</value>
+  </data>
+  <data name="DatabasePerspectiveName" xml:space="preserve">
+    <value>Tietokantanäkymä</value>
+  </data>
+  <data name="DatabasePerspectiveObjects" xml:space="preserve">
+    <value>Objektit</value>
+  </data>
+  <data name="DatabasePerspectiveObjectsName" xml:space="preserve">
+    <value>Näytä tietokantaobjektit</value>
+  </data>
+  <data name="DatabaseProfileValidationConnectionString" xml:space="preserve">
+    <value>Tallennettu tietokantayhteys tarvitsee yhteysmerkkijonon.</value>
+  </data>
+  <data name="DatabaseProfileValidationInlineTunnel" xml:space="preserve">
+    <value>Yhteyskohtaisen tietokantatunnelin on oltava SSH-päätepiste.</value>
+  </data>
+  <data name="DatabaseProfileValidationTunnelBoth" xml:space="preserve">
+    <value>Tietokantayhteys voi käyttää tunnelina joko tallennettua yhteyttä tai omaa tunneliaan, ei molempia.</value>
+  </data>
+  <data name="DeleteRow" xml:space="preserve">
+    <value>Poista rivi</value>
+  </data>
+  <data name="DeleteRowMenuName" xml:space="preserve">
+    <value>Poista valittu tietokantarivi pikavalikosta</value>
+  </data>
+  <data name="DeleteRowsMenu" xml:space="preserve">
+    <value>{count, plural, one {Poista # rivi} other {Poista # riviä}}</value>
+  </data>
+  <data name="DeleteRowsName" xml:space="preserve">
+    <value>Poista valitut tietokantarivit</value>
+  </data>
+  <data name="DeleteRowsTooltip" xml:space="preserve">
+    <value>Poista valitut rivit</value>
+  </data>
+  <data name="DiagramChangedWhileSaving" xml:space="preserve">
+    <value>Tietokantakaavio muuttui tallennusikkunan ollessa auki. Tallenna se uudelleen.</value>
+  </data>
+  <data name="DiagramCopyFailed" xml:space="preserve">
+    <value>Asura ei voinut kopioida kaaviota. {reason}</value>
+  </data>
+  <data name="DiagramCopySource" xml:space="preserve">
+    <value>Kopioi lähdekoodi</value>
+  </data>
+  <data name="DiagramCopySourceName" xml:space="preserve">
+    <value>Kopioi Mermaid ER -kaavion lähdekoodi</value>
+  </data>
+  <data name="DiagramCopySvg" xml:space="preserve">
+    <value>Kopioi SVG</value>
+  </data>
+  <data name="DiagramCopySvgName" xml:space="preserve">
+    <value>Kopioi renderöidyn Mermaid ER -kaavion SVG</value>
+  </data>
+  <data name="DiagramFit" xml:space="preserve">
+    <value>Sovita</value>
+  </data>
+  <data name="DiagramFitName" xml:space="preserve">
+    <value>Sovita ER-kaavio</value>
+  </data>
+  <data name="DiagramFitTooltip" xml:space="preserve">
+    <value>Sovita koko kaavio</value>
+  </data>
+  <data name="DiagramMustRenderForSvg" xml:space="preserve">
+    <value>Kaavion renderöinnin on valmistuttava, ennen kuin sen voi viedä SVG-muodossa. Valitse Mermaid Markdown viedäksesi koko skeeman ilman renderöintiä.</value>
+  </data>
+  <data name="DiagramName" xml:space="preserve">
+    <value>Renderöity Mermaid ER -kaavio</value>
+  </data>
+  <data name="DiagramRenderFailed" xml:space="preserve">
+    <value>Asura ei voinut piirtää ER-kaaviota. {reason}</value>
+  </data>
+  <data name="DiagramSave" xml:space="preserve">
+    <value>Tallenna…</value>
+  </data>
+  <data name="DiagramSaveFailed" xml:space="preserve">
+    <value>Asura ei voinut tallentaa kaaviota. {reason}</value>
+  </data>
+  <data name="DiagramSaveName" xml:space="preserve">
+    <value>Tallenna Mermaid ER -kaavio</value>
+  </data>
+  <data name="DiagramStoppedResponding" xml:space="preserve">
+    <value>Kaavio lakkasi vastaamasta. Avaa se uudelleen piirtääksesi sen uudestaan.</value>
+  </data>
+  <data name="DiagramTooLargeForClipboard" xml:space="preserve">
+    <value>Tämä kaavio on liian suuri leikepöydälle. Tallenna se tiedostoon säilyttääksesi koko kaavion.</value>
+  </data>
+  <data name="DiagramZoomInName" xml:space="preserve">
+    <value>Lähennä ER-kaaviota</value>
+  </data>
+  <data name="DiagramZoomInTooltip" xml:space="preserve">
+    <value>Lähennä</value>
+  </data>
+  <data name="DiagramZoomOutName" xml:space="preserve">
+    <value>Loitonna ER-kaaviota</value>
+  </data>
+  <data name="DiagramZoomOutTooltip" xml:space="preserve">
+    <value>Loitonna</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Katkaise yhteys</value>
+  </data>
+  <data name="DriverDatabasePathLabel" xml:space="preserve">
+    <value>Tietokannan polku</value>
+  </data>
+  <data name="DriverServiceLabel" xml:space="preserve">
+    <value>Palvelu</value>
+  </data>
+  <data name="DuplicateRow" xml:space="preserve">
+    <value>Monista rivi</value>
+  </data>
+  <data name="DuplicateRowName" xml:space="preserve">
+    <value>Monista valittu tietokantarivi</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Muokkaa tätä tietokantayhteyttä</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Muokkaa yhteyttä…</value>
+  </data>
+  <data name="EditingInnoDbOnly" xml:space="preserve">
+    <value>Vain tapahtumapohjaiset InnoDB-taulukot tukevat turvallista rivien muokkausta.</value>
+  </data>
+  <data name="EditingKeyNotParameterizable" xml:space="preserve">
+    <value>Tätä pääavaimen tyyppiä ei voida parametrisoida turvallisesti.</value>
+  </data>
+  <data name="EditingNeedsPrimaryKey" xml:space="preserve">
+    <value>Turvallinen rivien muokkaus edellyttää pääavainta.</value>
+  </data>
+  <data name="EditingNotAdvertised" xml:space="preserve">
+    <value>Tämä tietokanta ei ilmoita tukevansa turvallista rivien muokkausta.</value>
+  </data>
+  <data name="EditingRowChanged" xml:space="preserve">
+    <value>Rivi on muuttunut lataamisen jälkeen.</value>
+  </data>
+  <data name="EditingViewsReadOnly" xml:space="preserve">
+    <value>Näkymät ovat vain luku -tilassa.</value>
+  </data>
+  <data name="EmptyResultHint" xml:space="preserve">
+    <value>Muodosta yhteys ja suorita sitten lause tai valitse objekti esikatsellaksesi sen rivejä.</value>
+  </data>
+  <data name="EnterConnectionStringFirst" xml:space="preserve">
+    <value>Anna ensin yhteysmerkkijono.</value>
+  </data>
+  <data name="EnterConnectionStringOrUrl" xml:space="preserve">
+    <value>Anna ensin yhteysmerkkijono tai URL.</value>
+  </data>
+  <data name="EnterStatement" xml:space="preserve">
+    <value>Anna suoritettava lause.</value>
+  </data>
+  <data name="ErrorConnectionLost" xml:space="preserve">
+    <value>Yhteys tietokantaan katkesi.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Tietokantavirhe</value>
+  </data>
+  <data name="ErrorOutcomeUnknown" xml:space="preserve">
+    <value>Asura menetti yhteyden tietokantaan ennen tuloksen vahvistusta, joten muutos on saattanut toteutua tai jäädä tekemättä. Lataa tiedot uudelleen ja tarkista ne ennen uutta yritystä.</value>
+  </data>
+  <data name="ErrorReconnectNextStep" xml:space="preserve">
+    <value>Muodosta yhteys uudelleen ja yritä sitten uudestaan.</value>
+  </data>
+  <data name="ErrorSecureConnection" xml:space="preserve">
+    <value>Asura ei voinut muodostaa suojattua yhteyttä. Tarkista yhteyden TLS-asetukset ja yritä uudelleen.</value>
+  </data>
+  <data name="ErrorServerSaid" xml:space="preserve">
+    <value>Tietokanta vastasi: {reason}</value>
+  </data>
+  <data name="ErrorServerUnreachable" xml:space="preserve">
+    <value>Asura ei saanut yhteyttä tietokantapalvelimeen. Tarkista palvelimen osoite ja portti sekä se, että palvelin on käynnissä, ja yhdistä uudelleen.</value>
+  </data>
+  <data name="ErrorStatementsMayHaveRun" xml:space="preserve">
+    <value>Sitä edeltävät lauseet on ehkä jo suoritettu. Tarkista tietokanta ennen kuin suoritat sen uudelleen.</value>
+  </data>
+  <data name="ErrorTimedOut" xml:space="preserve">
+    <value>Tietokanta ei vastannut ajoissa.</value>
+  </data>
+  <data name="ErrorTimedOutNextStep" xml:space="preserve">
+    <value>Tarkista yhteys ja yritä uudelleen.</value>
+  </data>
+  <data name="ExpandedCellEditorName" xml:space="preserve">
+    <value>Laajennettu solumuokkain</value>
+  </data>
+  <data name="ExportChooseFolder" xml:space="preserve">
+    <value>Valitse kansio, johon sivu viedään.</value>
+  </data>
+  <data name="ExportLocationUnsafe" xml:space="preserve">
+    <value>Tätä sijaintia ei voida korvata turvallisesti. Valitse kansio tältä tietokoneelta, jotta keskeytynyt vienti ei voi vahingoittaa olemassa olevaa tiedostoa.</value>
+  </data>
+  <data name="ExportPage" xml:space="preserve">
+    <value>Vie sivu…</value>
+  </data>
+  <data name="ExportPageChanged" xml:space="preserve">
+    <value>Tietokantasivu muuttui tallennusikkunan ollessa auki. Aloita vienti uudelleen.</value>
+  </data>
+  <data name="ExportPageDialogTitle" xml:space="preserve">
+    <value>Vie sivu</value>
+  </data>
+  <data name="ExportPageFailed" xml:space="preserve">
+    <value>Asura ei voinut viedä sivua. {reason}</value>
+  </data>
+  <data name="ExportPageName" xml:space="preserve">
+    <value>Vie nykyinen tietokantasivu</value>
+  </data>
+  <data name="ExportUnsupportedExtension" xml:space="preserve">
+    <value>Asura ei voi viedä sivua ”{extension}”-tiedostona. Käytä nimeä, jonka pääte on .csv tai .json.</value>
+  </data>
+  <data name="FailedConnect" xml:space="preserve">
+    <value>Asura ei voinut yhdistää tietokantaan.</value>
+  </data>
+  <data name="FailedLoadRows" xml:space="preserve">
+    <value>Asura ei voinut ladata rivejä.</value>
+  </data>
+  <data name="FailedOpenDiagram" xml:space="preserve">
+    <value>Asura ei voinut avata kaaviota.</value>
+  </data>
+  <data name="FailedOpenValue" xml:space="preserve">
+    <value>Asura ei voinut avata koko arvoa.</value>
+  </data>
+  <data name="FailedReloadAfterSave" xml:space="preserve">
+    <value>Muutokset tallennettiin, mutta Asura ei voinut ladata rivejä uudelleen.</value>
+  </data>
+  <data name="FailedRunStatement" xml:space="preserve">
+    <value>Asura ei voinut suorittaa lausetta.</value>
+  </data>
+  <data name="FailedSaveChanges" xml:space="preserve">
+    <value>Asura ei voinut tallentaa muutoksia.</value>
+  </data>
+  <data name="FieldDatabaseLabel" xml:space="preserve">
+    <value>Tietokanta</value>
+  </data>
+  <data name="FilePathRequired" xml:space="preserve">
+    <value>Tietokantatiedoston polku vaaditaan.</value>
+  </data>
+  <data name="FileTypeCsv" xml:space="preserve">
+    <value>CSV-tiedot</value>
+  </data>
+  <data name="FileTypeJson" xml:space="preserve">
+    <value>JSON-tiedot</value>
+  </data>
+  <data name="FileTypeMermaidMarkdown" xml:space="preserve">
+    <value>Mermaid Markdown</value>
+  </data>
+  <data name="FileTypeSvgDiagram" xml:space="preserve">
+    <value>SVG-kaavio</value>
+  </data>
+  <data name="FilterColumnGone" xml:space="preserve">
+    <value>Sarake ”{column}” ei ole enää käytettävissä.</value>
+  </data>
+  <data name="FilterColumnName" xml:space="preserve">
+    <value>Suodattimen sarake</value>
+  </data>
+  <data name="FilterColumnWatermark" xml:space="preserve">
+    <value>Sarake</value>
+  </data>
+  <data name="FilterConditionEnabledName" xml:space="preserve">
+    <value>Sisällytä tämä suodatusehto</value>
+  </data>
+  <data name="FilterConditionEnabledTooltip" xml:space="preserve">
+    <value>Sisällytä tämä ehto, kun suodatin on käytössä</value>
+  </data>
+  <data name="FilterListCount" xml:space="preserve">
+    <value>IN-suodattimet vaativat 1–{max} pilkulla erotettua arvoa.</value>
+  </data>
+  <data name="FilterListTooLong" xml:space="preserve">
+    <value>Suodatinluettelot on rajoitettu 64 KiB:iin tekstiä.</value>
+  </data>
+  <data name="FilterOperatorAtLeast" xml:space="preserve">
+    <value>Vähintään</value>
+  </data>
+  <data name="FilterOperatorAtMost" xml:space="preserve">
+    <value>Enintään</value>
+  </data>
+  <data name="FilterOperatorContains" xml:space="preserve">
+    <value>Sisältää</value>
+  </data>
+  <data name="FilterOperatorEndsWith" xml:space="preserve">
+    <value>Päättyy merkkijonoon</value>
+  </data>
+  <data name="FilterOperatorEqual" xml:space="preserve">
+    <value>On yhtä kuin</value>
+  </data>
+  <data name="FilterOperatorGreaterThan" xml:space="preserve">
+    <value>Suurempi kuin</value>
+  </data>
+  <data name="FilterOperatorIn" xml:space="preserve">
+    <value>Joukossa</value>
+  </data>
+  <data name="FilterOperatorIsNotNull" xml:space="preserve">
+    <value>Ei ole NULL</value>
+  </data>
+  <data name="FilterOperatorIsNull" xml:space="preserve">
+    <value>On NULL</value>
+  </data>
+  <data name="FilterOperatorLessThan" xml:space="preserve">
+    <value>Pienempi kuin</value>
+  </data>
+  <data name="FilterOperatorName" xml:space="preserve">
+    <value>Suodattimen operaattori</value>
+  </data>
+  <data name="FilterOperatorNotContains" xml:space="preserve">
+    <value>Ei sisällä</value>
+  </data>
+  <data name="FilterOperatorNotEqual" xml:space="preserve">
+    <value>Ei ole yhtä kuin</value>
+  </data>
+  <data name="FilterOperatorNotIn" xml:space="preserve">
+    <value>Ei joukossa</value>
+  </data>
+  <data name="FilterOperatorStartsWith" xml:space="preserve">
+    <value>Alkaa merkkijonolla</value>
+  </data>
+  <data name="FilterOperatorWatermark" xml:space="preserve">
+    <value>Operaattori</value>
+  </data>
+  <data name="FilterToggle" xml:space="preserve">
+    <value>Suodata</value>
+  </data>
+  <data name="FilterValueName" xml:space="preserve">
+    <value>Suodattimen arvo</value>
+  </data>
+  <data name="ImportBusy" xml:space="preserve">
+    <value>Rivejä ei voida tuoda juuri nyt. Yritä uudelleen, kun nykyinen muutos on valmis.</value>
+  </data>
+  <data name="ImportCsv" xml:space="preserve">
+    <value>Tuo CSV…</value>
+  </data>
+  <data name="ImportCsvDialogTitle" xml:space="preserve">
+    <value>Tuo CSV-rivejä</value>
+  </data>
+  <data name="ImportCsvFailed" xml:space="preserve">
+    <value>Asura ei voinut tuoda CSV-tiedostoa. {reason}</value>
+  </data>
+  <data name="ImportCsvName" xml:space="preserve">
+    <value>Tuo tietokantarivejä CSV-tiedostosta</value>
+  </data>
+  <data name="ImportPageChangedWhileOpen" xml:space="preserve">
+    <value>Tietokantasivu muuttui CSV-tiedoston ollessa auki. Aloita tuonti uudelleen.</value>
+  </data>
+  <data name="ImportPageChangedWhileReading" xml:space="preserve">
+    <value>Tietokantasivu muuttui CSV-tiedostoa luettaessa. Aloita tuonti uudelleen.</value>
+  </data>
+  <data name="ImportedPanelNeedsConnection" xml:space="preserve">
+    <value>Tämä tuotu tietokantapaneeli tarvitsee yhteyden. Sen laitekohtaista kohdetta ja tunnistetietoja ei tuotu.</value>
+  </data>
+  <data name="IndexesColumnsHeader" xml:space="preserve">
+    <value>Sarakkeet</value>
+  </data>
+  <data name="IndexesGridName" xml:space="preserve">
+    <value>Tietokantaobjektin indeksit</value>
+  </data>
+  <data name="IndexesNameHeader" xml:space="preserve">
+    <value>Indeksi</value>
+  </data>
+  <data name="IndexesPredicateHeader" xml:space="preserve">
+    <value>Predikaatti tai lauseke</value>
+  </data>
+  <data name="IndexesStatusHeader" xml:space="preserve">
+    <value>Tila</value>
+  </data>
+  <data name="IndexesUniqueHeader" xml:space="preserve">
+    <value>Yksilöllinen</value>
+  </data>
+  <data name="InsertValueUnsafe" xml:space="preserve">
+    <value>Sarakkeen ”{column}” arvoa ei voida kirjoittaa turvallisesti INSERT-komentosarjaan. Kopioi rivit muulla tavalla, esimerkiksi CSV-muodossa.</value>
+  </data>
+  <data name="InspectorApplyFieldName" xml:space="preserve">
+    <value>Käytä kenttää {name}</value>
+  </data>
+  <data name="InspectorApplyValueTooltip" xml:space="preserve">
+    <value>Käytä (valmistelee muutoksen; Tallenna vahvistaa rivin)</value>
+  </data>
+  <data name="InspectorCopyAsCsvName" xml:space="preserve">
+    <value>Kopioi rivi CSV-muodossa</value>
+  </data>
+  <data name="InspectorCopyAsInsertName" xml:space="preserve">
+    <value>Kopioi rivi SQL INSERT -lauseena</value>
+  </data>
+  <data name="InspectorCopyAsInsertTooltip" xml:space="preserve">
+    <value>Suoritettava INSERT-lause aktiiviselle tietokannalle</value>
+  </data>
+  <data name="InspectorCopyAsJsonName" xml:space="preserve">
+    <value>Kopioi rivi JSON-muodossa</value>
+  </data>
+  <data name="InspectorCopyAsLabel" xml:space="preserve">
+    <value>Kopioi muodossa</value>
+  </data>
+  <data name="InspectorCopyAsName" xml:space="preserve">
+    <value>Kopioi rivi toisessa muodossa</value>
+  </data>
+  <data name="InspectorCopyAsTooltip" xml:space="preserve">
+    <value>Kopioi tämä rivi toisessa muodossa</value>
+  </data>
+  <data name="InspectorDraftValueName" xml:space="preserve">
+    <value>Luonnosarvo kentälle {name}</value>
+  </data>
+  <data name="InspectorEditFieldName" xml:space="preserve">
+    <value>Muokkaa kenttää {name}</value>
+  </data>
+  <data name="InspectorEditValueTooltip" xml:space="preserve">
+    <value>Muokkaa tätä arvoa</value>
+  </data>
+  <data name="InspectorRevertFieldName" xml:space="preserve">
+    <value>Palauta kenttä {name}</value>
+  </data>
+  <data name="InspectorRevertValueTooltip" xml:space="preserve">
+    <value>Kumoa tämä muokkaus</value>
+  </data>
+  <data name="InvalidValueBoolean" xml:space="preserve">
+    <value>”{value}” ei ole true tai false.</value>
+  </data>
+  <data name="InvalidValueDate" xml:space="preserve">
+    <value>”{value}” ei ole päivämäärä, kuten 2026-10-08.</value>
+  </data>
+  <data name="InvalidValueDuration" xml:space="preserve">
+    <value>”{value}” ei ole kesto, kuten 01:30:00.</value>
+  </data>
+  <data name="InvalidValueGuid" xml:space="preserve">
+    <value>”{value}” ei ole UUID.</value>
+  </data>
+  <data name="InvalidValueInteger" xml:space="preserve">
+    <value>”{value}” ei ole kokonaisluku.</value>
+  </data>
+  <data name="InvalidValueJson" xml:space="preserve">
+    <value>”{value}” ei ole kelvollista JSON:ia.</value>
+  </data>
+  <data name="InvalidValueNumber" xml:space="preserve">
+    <value>”{value}” ei ole numero.</value>
+  </data>
+  <data name="InvalidValueOther" xml:space="preserve">
+    <value>”{value}” ei ole tämän sarakkeen hyväksymä arvo.</value>
+  </data>
+  <data name="InvalidValueTime" xml:space="preserve">
+    <value>”{value}” ei ole kellonaika, kuten 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestamp" xml:space="preserve">
+    <value>”{value}” ei ole päivämäärä ja kellonaika, kuten 2026-10-08 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestampWithZone" xml:space="preserve">
+    <value>”{value}” ei ole aikavyöhykkeellinen päivämäärä ja kellonaika, kuten 2026-10-08 14:30:00+02:00.</value>
+  </data>
+  <data name="InvalidValueUnsignedInteger" xml:space="preserve">
+    <value>”{value}” ei ole kokonaisluku, joka on vähintään 0.</value>
+  </data>
+  <data name="JsonExportDuplicateColumn" xml:space="preserve">
+    <value>JSON-vienti vaatii yksilölliset sarakkeiden nimet, ja ”{column}” esiintyy useammin kuin kerran. Vie sen sijaan CSV-muodossa.</value>
+  </data>
+  <data name="KillSwitchBlocking" xml:space="preserve">
+    <value>Työtilan reitti ei ole käytettävissä, ja sen tappokytkin estää liikenteen, kunnes yhteys palaa. Yhdistä työtilan verkko uudelleen tai poista tappokytkin käytöstä Työtilan asetuksissa ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="NextPageName" xml:space="preserve">
+    <value>Näytä seuraava tietokantasivu</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Seuraava sivu</value>
+  </data>
+  <data name="NextStepCheckConnection" xml:space="preserve">
+    <value>Tarkista yhteyden asetukset ja yhdistä sitten uudelleen.</value>
+  </data>
+  <data name="NextStepCheckFilters" xml:space="preserve">
+    <value>Tarkista suodattimet ja lajittelu ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="NextStepCorrectValues" xml:space="preserve">
+    <value>Muokkauksesi säilytetään. Korjaa arvot ja tallenna sitten uudelleen.</value>
+  </data>
+  <data name="NextStepReloadTable" xml:space="preserve">
+    <value>Lataa taulukko uudelleen nähdäksesi ne.</value>
+  </data>
+  <data name="NextStepSaveAgain" xml:space="preserve">
+    <value>Muokkauksesi säilytetään. Tallenna uudelleen; jos se epäonnistuu edelleen, muodosta yhteys uudelleen.</value>
+  </data>
+  <data name="NextStepTryAgain" xml:space="preserve">
+    <value>Yritä uudelleen; jos se epäonnistuu edelleen, muodosta yhteys uudelleen.</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Ei yhteyttä — valitse yhteys yhteysvalikosta.</value>
+  </data>
+  <data name="ObjectActionsName" xml:space="preserve">
+    <value>Tietokantaobjektin toiminnot</value>
+  </data>
+  <data name="ObjectCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ei objekteja} one {# objekti} other {# objektia}}</value>
+  </data>
+  <data name="ObjectFilterName" xml:space="preserve">
+    <value>Suodata tietokantaobjekteja</value>
+  </data>
+  <data name="ObjectFilterWatermark" xml:space="preserve">
+    <value>Suodata objekteja</value>
+  </data>
+  <data name="ObjectKindTable" xml:space="preserve">
+    <value>Taulukko</value>
+  </data>
+  <data name="ObjectKindView" xml:space="preserve">
+    <value>Näkymä</value>
+  </data>
+  <data name="ObjectListSplitterName" xml:space="preserve">
+    <value>Muuta tietokantaobjektiluettelon kokoa</value>
+  </data>
+  <data name="ObjectPerspectiveData" xml:space="preserve">
+    <value>Tiedot</value>
+  </data>
+  <data name="ObjectPerspectiveDataName" xml:space="preserve">
+    <value>Näytä taulukon tiedot</value>
+  </data>
+  <data name="ObjectPerspectiveIndexes" xml:space="preserve">
+    <value>Indeksit</value>
+  </data>
+  <data name="ObjectPerspectiveIndexesName" xml:space="preserve">
+    <value>Näytä taulukon indeksit</value>
+  </data>
+  <data name="ObjectPerspectiveName" xml:space="preserve">
+    <value>Objektinäkymä</value>
+  </data>
+  <data name="ObjectPerspectiveStructure" xml:space="preserve">
+    <value>Rakenne</value>
+  </data>
+  <data name="ObjectPerspectiveStructureName" xml:space="preserve">
+    <value>Näytä taulukon rakenne</value>
+  </data>
+  <data name="ObjectPickerName" xml:space="preserve">
+    <value>Valitse tietokantaobjekti</value>
+  </data>
+  <data name="ObjectPickerPlaceholder" xml:space="preserve">
+    <value>Objektit</value>
+  </data>
+  <data name="OpenCellEditor" xml:space="preserve">
+    <value>Avaa solumuokkain…</value>
+  </data>
+  <data name="OpenCellEditorName" xml:space="preserve">
+    <value>Avaa aktiivinen tietokantasolu solumuokkaimessa</value>
+  </data>
+  <data name="OpenInNewPanel" xml:space="preserve">
+    <value>Avaa uudessa paneelissa</value>
+  </data>
+  <data name="OpenInNewPanelName" xml:space="preserve">
+    <value>Avaa tämä objekti uudessa paneelissa tämän vieressä</value>
+  </data>
+  <data name="OpenInNewTab" xml:space="preserve">
+    <value>Avaa uudessa välilehdessä</value>
+  </data>
+  <data name="OpenInNewTabName" xml:space="preserve">
+    <value>Avaa tämä objekti uuteen välilehteen</value>
+  </data>
+  <data name="OpenInViewer" xml:space="preserve">
+    <value>Avaa katselimessa</value>
+  </data>
+  <data name="OpenInViewerName" xml:space="preserve">
+    <value>Avaa tämä tietokanta Tietokanta-välilehdessä</value>
+  </data>
+  <data name="OpenInViewerTooltip" xml:space="preserve">
+    <value>Avaa tämä tietokanta täydessä katselinvälilehdessä</value>
+  </data>
+  <data name="OpenObjectName" xml:space="preserve">
+    <value>Avaa {name}</value>
+  </data>
+  <data name="OpenStructure" xml:space="preserve">
+    <value>Avaa rakenne</value>
+  </data>
+  <data name="OpenStructureName" xml:space="preserve">
+    <value>Avaa tämän objektin rakenne</value>
+  </data>
+  <data name="OracleEmptyText" xml:space="preserve">
+    <value>Oracle tallentaa tyhjän tekstin muodossa NULL. Anna arvo sarakkeelle ”{column}” tai aseta sen arvoksi NULL.</value>
+  </data>
+  <data name="OtherCount" xml:space="preserve">
+    <value>{count, plural, one {# muu} other {# muuta}}</value>
+  </data>
+  <data name="OverviewSchemaHeader" xml:space="preserve">
+    <value>Skeema</value>
+  </data>
+  <data name="PageEmptySummary" xml:space="preserve">
+    <value>Ei rivejä · {elapsed} ms</value>
+  </data>
+  <data name="PagePosition" xml:space="preserve">
+    <value>Sivu {page, number}</value>
+  </data>
+  <data name="PagePositionName" xml:space="preserve">
+    <value>Tietokantasivun sijainti</value>
+  </data>
+  <data name="PagePositionOfTotal" xml:space="preserve">
+    <value>Sivu {page, number} / {pages, number}</value>
+  </data>
+  <data name="PageSizeOutOfRange" xml:space="preserve">
+    <value>Sivukoon on oltava välillä 1–{max}.</value>
+  </data>
+  <data name="PageSummary" xml:space="preserve">
+    <value>Rivit {first, number}–{last, number} · {elapsed} ms</value>
+  </data>
+  <data name="PageTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {Ensimmäinen # rivi · sivutus vaatii pääavaimen · {elapsed} ms} other {Ensimmäiset # riviä · sivutus vaatii pääavaimen · {elapsed} ms}}</value>
+  </data>
+  <data name="PanelKindLabel" xml:space="preserve">
+    <value>Tietokanta</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Tietokantapaneeli</value>
+  </data>
+  <data name="PasswordPromptBody" xml:space="preserve">
+    <value>Tämä yhteys on tallennettu ilman salasanaa. Antamaasi salasanaa käytetään vain tässä istunnossa.</value>
+  </data>
+  <data name="PasswordPromptCancelName" xml:space="preserve">
+    <value>Peruuta salasanakehote</value>
+  </data>
+  <data name="PasswordPromptConnectName" xml:space="preserve">
+    <value>Yhdistä tällä salasanalla</value>
+  </data>
+  <data name="PasswordPromptFallbackName" xml:space="preserve">
+    <value>Tietokanta</value>
+  </data>
+  <data name="PasswordPromptFieldName" xml:space="preserve">
+    <value>Tietokannan salasana</value>
+  </data>
+  <data name="PasswordPromptFieldNameFor" xml:space="preserve">
+    <value>Yhteyden {name} salasana</value>
+  </data>
+  <data name="PasswordPromptSaveBody" xml:space="preserve">
+    <value>Käytä tätä salasanaa nykyisessä istunnossa tai tallenna se turvallisesti tulevia yhteyksiä varten.</value>
+  </data>
+  <data name="PasswordPromptSavePasswordName" xml:space="preserve">
+    <value>Tallenna salasana säilöön {store}</value>
+  </data>
+  <data name="PasswordPromptTitle" xml:space="preserve">
+    <value>Tietokannan salasana</value>
+  </data>
+  <data name="PasswordPromptTitleFor" xml:space="preserve">
+    <value>{name} – salasana</value>
+  </data>
+  <data name="PasteCell" xml:space="preserve">
+    <value>Liitä</value>
+  </data>
+  <data name="PasteCellName" xml:space="preserve">
+    <value>Liitä tietokantasolun arvo leikepöydältä</value>
+  </data>
+  <data name="PasteFailed" xml:space="preserve">
+    <value>Asura ei voinut liittää leikepöydältä. {reason}</value>
+  </data>
+  <data name="PendingChangesBeforeConnectionChange" xml:space="preserve">
+    <value>Tallenna tai kumoa odottavat rivimuutokset ennen yhteyden vaihtamista.</value>
+  </data>
+  <data name="PendingChangesBeforeDatabaseSwitch" xml:space="preserve">
+    <value>Tallenna tai kumoa odottavat rivimuutokset ennen tietokannan vaihtamista.</value>
+  </data>
+  <data name="PendingChangesBeforeDisconnect" xml:space="preserve">
+    <value>Tallenna tai kumoa odottavat rivimuutokset ennen yhteyden katkaisemista.</value>
+  </data>
+  <data name="PendingChangesBeforeDriverChange" xml:space="preserve">
+    <value>Tallenna tai kumoa odottavat rivimuutokset ennen tietokanta-ajurin vaihtamista.</value>
+  </data>
+  <data name="PendingChangesBeforeLeavingObject" xml:space="preserve">
+    <value>Tallenna tai kumoa odottavat rivimuutokset ennen tästä objektista poistumista.</value>
+  </data>
+  <data name="PendingChangesBeforeOpeningObject" xml:space="preserve">
+    <value>Tallenna tai kumoa odottavat rivimuutokset ennen toisen objektin avaamista.</value>
+  </data>
+  <data name="PendingChangesBeforeReconnect" xml:space="preserve">
+    <value>Tallenna tai kumoa odottavat rivimuutokset ennen uudelleenyhdistämistä.</value>
+  </data>
+  <data name="PendingChangesBeforeRouteChange" xml:space="preserve">
+    <value>Tallenna tai kumoa odottavat rivimuutokset ennen yhteyden reitin vaihtamista.</value>
+  </data>
+  <data name="PendingChangesBeforeRunningSql" xml:space="preserve">
+    <value>Tallenna tai kumoa odottavat rivimuutokset ennen SQL:n suorittamista.</value>
+  </data>
+  <data name="PendingChangesFirst" xml:space="preserve">
+    <value>Tallenna tai kumoa odottavat rivimuutokset ensin.</value>
+  </data>
+  <data name="PortOutOfRange" xml:space="preserve">
+    <value>Portin on oltava numero väliltä 1–65535.</value>
+  </data>
+  <data name="PreviousPageName" xml:space="preserve">
+    <value>Näytä edellinen tietokantasivu</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Edellinen sivu</value>
+  </data>
+  <data name="QueryResultsTitle" xml:space="preserve">
+    <value>Kyselyn tulokset</value>
+  </data>
+  <data name="QuerySummary" xml:space="preserve">
+    <value>{count, plural, =0 {Ei rivejä · {elapsed} ms} one {# rivi · {elapsed} ms} other {# riviä · {elapsed} ms}}</value>
+  </data>
+  <data name="QueryTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {Ensimmäinen # rivi (katkaistu) · {elapsed} ms} other {Ensimmäiset # riviä (katkaistu) · {elapsed} ms}}</value>
+  </data>
+  <data name="QuickFilter" xml:space="preserve">
+    <value>Pikasuodatin</value>
+  </data>
+  <data name="QuickFilterContains" xml:space="preserve">
+    <value>{column} sisältää {value}</value>
+  </data>
+  <data name="QuickFilterHasPrefix" xml:space="preserve">
+    <value>{column} alkaa merkkijonolla {value}</value>
+  </data>
+  <data name="QuickFilterHasSuffix" xml:space="preserve">
+    <value>{column} päättyy merkkijonoon {value}</value>
+  </data>
+  <data name="QuickFilterItemName" xml:space="preserve">
+    <value>Pikasuodata sarake {column} operaattorilla {filterOperator}</value>
+  </data>
+  <data name="QuickFilterName" xml:space="preserve">
+    <value>Pikasuodata aktiivinen tietokantasolu</value>
+  </data>
+  <data name="QuickFilterNoValue" xml:space="preserve">
+    <value>Sarake {column} ei sisällä kelvollista suodatusarvoa.</value>
+  </data>
+  <data name="QuickFilterNotContains" xml:space="preserve">
+    <value>{column} ei sisällä {value}</value>
+  </data>
+  <data name="QuickFilterUnavailable" xml:space="preserve">
+    <value>{filterOperator} ei ole käytettävissä sarakkeelle {column}.</value>
+  </data>
+  <data name="ReadOnlyDisplayOnlyKey" xml:space="preserve">
+    <value>Tätä pääavaimen arvoa ei voi muokata turvallisesti tässä. Muokkaa sitä sen sijaan SQL:llä.</value>
+  </data>
+  <data name="ReadOnlyQueryNotOneTable" xml:space="preserve">
+    <value>Tämä kyselytulos ei vastaa täsmälleen yhtä muokattavaa taulukkoa.</value>
+  </data>
+  <data name="ReadOnlyReasonName" xml:space="preserve">
+    <value>Tietokannan vain luku -tilan syy</value>
+  </data>
+  <data name="ReadOnlyRunPreview" xml:space="preserve">
+    <value>Suorita taulukon esikatselu muokataksesi rivejä.</value>
+  </data>
+  <data name="ReadOnlyStatementResult" xml:space="preserve">
+    <value>Tämän lauseen tuloksen voi kopioida tai viedä, mutta sitä ei voi suorittaa uudelleen, suodattaa, lajitella tai muokata turvallisesti.</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>Yhdistä uudelleen</value>
+  </data>
+  <data name="RecoveryError" xml:space="preserve">
+    <value>Asura ei voinut palauttaa tietokantayhteyttä. Avaa {store}-säilön lukitus ja yritä uudelleen tai valitse yhteys uudelleen.</value>
+  </data>
+  <data name="RecoveryFailed" xml:space="preserve">
+    <value>Asura ei voinut palauttaa tätä tietokantayhteyttä kohteesta {store}. Avaa {store}-säilön lukitus ja yritä uudelleen tai valitse yhteys uudelleen.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Tietokantayhteys</value>
+  </data>
+  <data name="RecoveryRestoring" xml:space="preserve">
+    <value>Palautetaan tietokantayhteyttä kohteesta {store}…</value>
+  </data>
+  <data name="RefreshPageName" xml:space="preserve">
+    <value>Päivitä nykyinen tietokantasivu</value>
+  </data>
+  <data name="RemoveFilterConditionName" xml:space="preserve">
+    <value>Poista tämä suodatusehto</value>
+  </data>
+  <data name="RemoveFilterConditionTooltip" xml:space="preserve">
+    <value>Poista tämä ehto</value>
+  </data>
+  <data name="RevertChanges" xml:space="preserve">
+    <value>Kumoa</value>
+  </data>
+  <data name="RevertChangesName" xml:space="preserve">
+    <value>Kumoa tallentamattomat tietokantamuutokset</value>
+  </data>
+  <data name="RevertChangesTooltip" xml:space="preserve">
+    <value>Kumoa tallentamattomat muutokset</value>
+  </data>
+  <data name="RowCountPlain" xml:space="preserve">
+    <value>{count, plural, one {# rivi} other {# riviä}}</value>
+  </data>
+  <data name="RowsAffectedSummary" xml:space="preserve">
+    <value>{count, plural, one {Vaikutti # riviin · {elapsed} ms} other {Vaikutti # riviin · {elapsed} ms}}</value>
+  </data>
+  <data name="RowsContextMenuName" xml:space="preserve">
+    <value>Tietokantarivien pikavalikko</value>
+  </data>
+  <data name="RowsGridName" xml:space="preserve">
+    <value>Tietokantarivit</value>
+  </data>
+  <data name="RowsPerPageHelp" xml:space="preserve">
+    <value>Anna arvo väliltä 1–5000 ja paina Enter</value>
+  </data>
+  <data name="RowsPerPageLabel" xml:space="preserve">
+    <value>Riviä sivulla:</value>
+  </data>
+  <data name="RowsPerPageName" xml:space="preserve">
+    <value>Tietokantasivun rivirajoitus</value>
+  </data>
+  <data name="RowsPerPageTooltip" xml:space="preserve">
+    <value>Riviä sivulla, 1–5000</value>
+  </data>
+  <data name="RunSqlName" xml:space="preserve">
+    <value>Suorita SQL-lause</value>
+  </data>
+  <data name="SaveChangesName" xml:space="preserve">
+    <value>Tallenna tietokantamuutokset</value>
+  </data>
+  <data name="SaveChangesTooltip" xml:space="preserve">
+    <value>Tallenna muutokset</value>
+  </data>
+  <data name="SaveConflict" xml:space="preserve">
+    <value>Rivi muuttui tietokannassa. Lataa se uudelleen ennen uutta tallennusta.</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura ei voinut tallentaa yhteyttä kohteeseen {store}. Aiemmin tallennettu yhteys on ennallaan.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura ei voinut tallentaa yhteyttä kohteeseen {store}. Aiemmin tallennettu yhteys on ennallaan. Käyttämätön palautustunniste täytyy ehkä poistaa kohdassa Tietoturva ja salaisuudet.</value>
+  </data>
+  <data name="SaveDiagramDialogTitle" xml:space="preserve">
+    <value>Tallenna ER-kaavio</value>
+  </data>
+  <data name="SavedChanges" xml:space="preserve">
+    <value>{count, plural, one {Tallennettiin # muutos} other {Tallennettiin # muutosta}}</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Valitse yhteys</value>
+  </data>
+  <data name="SelectedFileTooLarge" xml:space="preserve">
+    <value>Valittu tiedosto on suurempi kuin 16 MiB.</value>
+  </data>
+  <data name="SelectedRowTitle" xml:space="preserve">
+    <value>Rivi {row, number}</value>
+  </data>
+  <data name="SelectedRowsTitle" xml:space="preserve">
+    <value>Rivi {row, number} · {count, number} valittu</value>
+  </data>
+  <data name="ServerReasonLine" xml:space="preserve">
+    <value>rivi {line}</value>
+  </data>
+  <data name="ServerReasonPosition" xml:space="preserve">
+    <value>kohta {position}</value>
+  </data>
+  <data name="SetCellDefaultName" xml:space="preserve">
+    <value>Aseta aktiivisen tietokantasolun arvoksi DEFAULT pikavalikosta</value>
+  </data>
+  <data name="SetCellEmpty" xml:space="preserve">
+    <value>Tyhjä</value>
+  </data>
+  <data name="SetCellEmptyName" xml:space="preserve">
+    <value>Aseta aktiivisen tietokantasolun arvoksi tyhjä teksti</value>
+  </data>
+  <data name="SetCellFromFile" xml:space="preserve">
+    <value>Valitse tiedosto…</value>
+  </data>
+  <data name="SetCellFromFileName" xml:space="preserve">
+    <value>Aseta aktiivisen tietokantasolun arvo tiedostosta</value>
+  </data>
+  <data name="SetCellNullName" xml:space="preserve">
+    <value>Aseta aktiivisen tietokantasolun arvoksi NULL pikavalikosta</value>
+  </data>
+  <data name="SetCellValue" xml:space="preserve">
+    <value>Aseta arvo</value>
+  </data>
+  <data name="SetCellValueName" xml:space="preserve">
+    <value>Aseta aktiivisen tietokantasolun arvo</value>
+  </data>
+  <data name="SettingsConnectionGone" xml:space="preserve">
+    <value>Kyseistä tietokantayhteyttä ei enää ole.</value>
+  </data>
+  <data name="SettingsConnectionNameRequired" xml:space="preserve">
+    <value>Tallennettu tietokantayhteys tarvitsee nimen.</value>
+  </data>
+  <data name="SettingsDraftAlreadySaved" xml:space="preserve">
+    <value>Kyseinen tietokantaluonnos on jo tallennettu. Avaa se uudelleen ennen muokkaamista.</value>
+  </data>
+  <data name="SettingsEnterPasswordFirst" xml:space="preserve">
+    <value>Anna salasana ennen sen tallentamista.</value>
+  </data>
+  <data name="SettingsUnusedPasswordNotRemoved" xml:space="preserve">
+    <value>Asura ei voinut poistaa käyttämätöntä tietokannan salasanaa kohteesta {store}. Poista se kohdassa Asetukset › Tietoturva ja salaisuudet.</value>
+  </data>
+  <data name="ShowObjectsTooltip" xml:space="preserve">
+    <value>Näytä tietokantaobjektit</value>
+  </data>
+  <data name="ShowOverviewName" xml:space="preserve">
+    <value>Näytä tietokannan yleiskatsaus</value>
+  </data>
+  <data name="SingleRowOnly" xml:space="preserve">
+    <value>Valitse yksi rivi käyttääksesi tätä.</value>
+  </data>
+  <data name="SortHeaderHelp" xml:space="preserve">
+    <value>{state, select, ascending {{type}; nouseva} descending {{type}; laskeva} other {{type}; ei lajiteltu}}</value>
+  </data>
+  <data name="SortHeaderName" xml:space="preserve">
+    <value>{state, select, ascending {Lajittele tietokantasarake {column}, nouseva} descending {Lajittele tietokantasarake {column}, laskeva} other {Lajittele tietokantasarake {column}, ei lajiteltu}}</value>
+  </data>
+  <data name="SpreadsheetRiskName" xml:space="preserve">
+    <value>Taulukkolaskennan kaavariski</value>
+  </data>
+  <data name="SpreadsheetRiskNotice" xml:space="preserve">
+    <value>Nämä tiedot sisältävät kaavojen kaltaisia soluja tai otsikoita. Taulukkolaskentasovellukset saattavat suorittaa ne liitettäessä tai tuotaessa. Arvot ovat muuttumattomia; tarkista ne ennen taulukkolaskentasovelluksessa avaamista.</value>
+  </data>
+  <data name="SqlCompletionUnavailable" xml:space="preserve">
+    <value>SQL-täydennys ei ole käytettävissä.</value>
+  </data>
+  <data name="SqlCoverageNoFunctions" xml:space="preserve">
+    <value>Palvelimen funktioiden metatiedot eivät ole saatavilla; vahvistamattomat sisäänrakennetut funktiot jätetään pois.</value>
+  </data>
+  <data name="SqlCoverageNoIntrinsics" xml:space="preserve">
+    <value>Sisäisten operaattorien metatiedot eivät ole saatavilla; vahvistamattomat pelkät sisäänrakennetut funktiot jätetään pois.</value>
+  </data>
+  <data name="SqlCoveragePartial" xml:space="preserve">
+    <value>Palvelimen funktioiden metatiedot ovat puutteellisia; vahvistamattomat sisäänrakennetut funktiot jätetään pois.</value>
+  </data>
+  <data name="SqlCoverageUserRoutinesOnly" xml:space="preserve">
+    <value>Palvelimen metatiedot kattavat vain käyttäjän määrittämät rutiinit; vahvistamattomat sisäänrakennetut funktiot jätetään pois.</value>
+  </data>
+  <data name="SqlEditorName" xml:space="preserve">
+    <value>SQL-lause</value>
+  </data>
+  <data name="SqlErrorCount" xml:space="preserve">
+    <value>{count, plural, one {# virhe} other {# virhettä}}</value>
+  </data>
+  <data name="SqlLanguageAvailable" xml:space="preserve">
+    <value>SQL-täydennys ja -tarkistus ovat käytettävissä.</value>
+  </data>
+  <data name="SqlLanguageConnectFirst" xml:space="preserve">
+    <value>Yhdistä tietokantaan ottaaksesi SQL-täydennyksen ja -tarkistuksen käyttöön.</value>
+  </data>
+  <data name="SqlLanguageFailed" xml:space="preserve">
+    <value>SQL-täydennys ja -tarkistus eivät ole käytettävissä tälle yhteydelle. Yhdistä uudelleen yrittääksesi uudestaan.</value>
+  </data>
+  <data name="SqlLanguageKnows" xml:space="preserve">
+    <value>SQL-täydennys ja -tarkistus tuntevat {objects, plural, one {# tietokantaobjektin} other {# tietokantaobjektia}} ja {routines, plural, one {# palvelinrutiinin} other {# palvelinrutiinia}}. {coverage}</value>
+  </data>
+  <data name="SqlLanguageKnowsPartial" xml:space="preserve">
+    <value>SQL-täydennys ja -tarkistus tuntevat {objects, plural, one {# tietokantaobjektin} other {# tietokantaobjektia}} ja {routines, plural, one {# palvelinrutiinin} other {# palvelinrutiinia}} rajoitetusta luettelosta. {limitation} {coverage}</value>
+  </data>
+  <data name="SqlLanguageLoading" xml:space="preserve">
+    <value>Ladataan tietokantaluetteloa SQL-täydennystä varten…</value>
+  </data>
+  <data name="SqlLanguageNotInVersion" xml:space="preserve">
+    <value>SQL-täydennys ja -tarkistus eivät ole käytettävissä tässä Asura-versiossa.</value>
+  </data>
+  <data name="SqlLanguageNotInstalled" xml:space="preserve">
+    <value>SQL-täydennystä ja -tarkistusta ei ole asennettu tämän Asura-kopion mukana.</value>
+  </data>
+  <data name="SqlLanguageUnavailable" xml:space="preserve">
+    <value>SQL-täydennys ja -tarkistus eivät ole käytettävissä.</value>
+  </data>
+  <data name="SqlLanguageWorkerRefused" xml:space="preserve">
+    <value>SQL-täydennys ja -tarkistus eivät ole käytettävissä tälle yhteydelle.</value>
+  </data>
+  <data name="SqlLanguageWorkerStartFailed" xml:space="preserve">
+    <value>SQL-täydennys ja -tarkistus eivät voineet käynnistyä. Asura yrittää pian uudelleen.</value>
+  </data>
+  <data name="SqlLanguageWorkerStopped" xml:space="preserve">
+    <value>SQL-täydennys ja -tarkistus lakkasivat toimimasta. Asura käynnistää ne pian uudelleen.</value>
+  </data>
+  <data name="SqlLanguageWorkerTimedOut" xml:space="preserve">
+    <value>SQL-täydennyksen ja -tarkistuksen vastaaminen kesti liian kauan. Asura yrittää pian uudelleen.</value>
+  </data>
+  <data name="SqlNoteCount" xml:space="preserve">
+    <value>{count, plural, one {# huomautus} other {# huomautusta}}</value>
+  </data>
+  <data name="SqlWarningCount" xml:space="preserve">
+    <value>{count, plural, one {# varoitus} other {# varoitusta}}</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Tietokannan tila</value>
+  </data>
+  <data name="StatusConnectedObjects" xml:space="preserve">
+    <value>{count, plural, one {Yhdistetty · # objekti} other {Yhdistetty · # objektia}}</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Ei yhteyttä</value>
+  </data>
+  <data name="StatusWorking" xml:space="preserve">
+    <value>Käsitellään…</value>
+  </data>
+  <data name="StructureColumnHeader" xml:space="preserve">
+    <value>Sarake</value>
+  </data>
+  <data name="StructureDefaultHeader" xml:space="preserve">
+    <value>Oletusarvo</value>
+  </data>
+  <data name="StructureFlagsHeader" xml:space="preserve">
+    <value>Liput</value>
+  </data>
+  <data name="StructureGridName" xml:space="preserve">
+    <value>Tietokantaobjektin rakenne</value>
+  </data>
+  <data name="StructureKeyHeader" xml:space="preserve">
+    <value>Avain</value>
+  </data>
+  <data name="StructureNullableHeader" xml:space="preserve">
+    <value>Sallii NULL</value>
+  </data>
+  <data name="TestCantOpenTunnel" xml:space="preserve">
+    <value>Asura ei voi avata SSH-tunnelia tätä testiä varten. Tarkista tunnelin asetukset ja testaa uudelleen.</value>
+  </data>
+  <data name="TestCantTestSettings" xml:space="preserve">
+    <value>Asura ei voi testata yhteyttä näillä asetuksilla. Tarkista kukin arvo ja testaa uudelleen.</value>
+  </data>
+  <data name="TestConnectFailed" xml:space="preserve">
+    <value>Asura ei voinut yhdistää tietokantaan. Tarkista yhteyden asetukset ja testaa uudelleen.</value>
+  </data>
+  <data name="TestConnected" xml:space="preserve">
+    <value>Yhdistetty</value>
+  </data>
+  <data name="TestFactNoTls" xml:space="preserve">
+    <value>ei TLS:ää</value>
+  </data>
+  <data name="TestFactViaSsh" xml:space="preserve">
+    <value>SSH:n kautta ({name})</value>
+  </data>
+  <data name="TestFileUnavailable" xml:space="preserve">
+    <value>Asura ei voinut avata tietokantatiedostoa. Tarkista sen polku ja käyttöoikeudet ja testaa uudelleen.</value>
+  </data>
+  <data name="TestHostKeyNotTrusted" xml:space="preserve">
+    <value>Isäntäavaimeen ei luoteta</value>
+  </data>
+  <data name="TestHostKeyUnavailable" xml:space="preserve">
+    <value>Isäntäavain ei ole saatavilla</value>
+  </data>
+  <data name="TestNotTested" xml:space="preserve">
+    <value>Ei testattu</value>
+  </data>
+  <data name="TestOpening" xml:space="preserve">
+    <value>Avataan yhteyttä ja luetaan palvelimen tietoja…</value>
+  </data>
+  <data name="TestRefused" xml:space="preserve">
+    <value>Palvelin hylkäsi yhteyden. Tarkista käyttäjätunnus, salasana ja tietokanta ja testaa uudelleen.</value>
+  </data>
+  <data name="TestReviewHostKey" xml:space="preserve">
+    <value>Tarkista SSH-isäntäavain</value>
+  </data>
+  <data name="TestSaveWithoutTesting" xml:space="preserve">
+    <value>Voit tallentaa testaamatta.</value>
+  </data>
+  <data name="TestSecureConnection" xml:space="preserve">
+    <value>Asura ei voinut muodostaa suojattua yhteyttä. Tarkista palvelimen TLS-asetukset ja testaa uudelleen.</value>
+  </data>
+  <data name="TestServerTimedOut" xml:space="preserve">
+    <value>Palvelin ei vastannut ajoissa. Tarkista palvelimen osoite ja portti ja testaa uudelleen.</value>
+  </data>
+  <data name="TestServerUnreachable" xml:space="preserve">
+    <value>Asura ei saanut yhteyttä palvelimeen. Tarkista palvelimen osoite ja portti, varmista että palvelin on käynnissä, ja testaa uudelleen.</value>
+  </data>
+  <data name="TestTesting" xml:space="preserve">
+    <value>Testataan yhteyttä</value>
+  </data>
+  <data name="TestUnavailable" xml:space="preserve">
+    <value>Testaus ei ole käytettävissä</value>
+  </data>
+  <data name="TestValidating" xml:space="preserve">
+    <value>Tarkistetaan yhteysparametreja…</value>
+  </data>
+  <data name="TestVerifyFingerprint" xml:space="preserve">
+    <value>Vahvista sormenjälki luotettavan kanavan kautta ennen yhdistämistä.</value>
+  </data>
+  <data name="TotalRowsName" xml:space="preserve">
+    <value>Vastaavien tietokantarivien kokonaismäärä</value>
+  </data>
+  <data name="TunnelConnectionGone" xml:space="preserve">
+    <value>Tunnelia varten valittua SSH-yhteyttä ei enää ole. Valitse toinen ja testaa uudelleen.</value>
+  </data>
+  <data name="TunnelCustom" xml:space="preserve">
+    <value>Mukautettu — vain tämä yhteys</value>
+  </data>
+  <data name="TunnelHostRequired" xml:space="preserve">
+    <value>SSH-tunneli vaatii palvelimen osoitteen.</value>
+  </data>
+  <data name="TunnelMissing" xml:space="preserve">
+    <value>Puuttuu · {id}</value>
+  </data>
+  <data name="TunnelNoStoredPassword" xml:space="preserve">
+    <value>SSH-tunnelilla ei ole tallennettua salasanaa testausta varten. Anna sen salasana, tallenna yhteys ja testaa se sitten.</value>
+  </data>
+  <data name="TunnelNone" xml:space="preserve">
+    <value>Ei tunnelia</value>
+  </data>
+  <data name="TunnelPasswordRequired" xml:space="preserve">
+    <value>Anna salasana SSH-tunnelille tai vaihda se käyttämään SSH-agenttia.</value>
+  </data>
+  <data name="TunnelPasswordSavedOnSave" xml:space="preserve">
+    <value>Tunnelin salasana tallennetaan säilöön {store} tallennuksen yhteydessä. Tallenna yhteys ja testaa se sitten.</value>
+  </data>
+  <data name="TunnelPortOutOfRange" xml:space="preserve">
+    <value>Tunnelin portin on oltava numero väliltä 1–65535.</value>
+  </data>
+  <data name="UnsupportedParameter" xml:space="preserve">
+    <value>{engine} ei voi käyttää yhteys-URL:n parametria {list}. Poista se URL:sta tai kirjoita yhteys sen sijaan keyword=value-pareina.</value>
+  </data>
+  <data name="UnsupportedParameterUnnamed" xml:space="preserve">
+    <value>{engine} ei voi käyttää yhtä yhteys-URL:n parametreista. Kirjoita yhteys sen sijaan keyword=value-pareina.</value>
+  </data>
+  <data name="UnsupportedParameters" xml:space="preserve">
+    <value>{engine} ei voi käyttää yhteys-URL:n parametreja {list}. Poista ne URL:sta tai kirjoita yhteys sen sijaan keyword=value-pareina.</value>
+  </data>
+  <data name="UnsupportedParametersAndOthers" xml:space="preserve">
+    <value>{engine} ei voi käyttää joitakin yhteys-URL-osoitteen parametreja ({list} ja muita). Poista ne URL-osoitteesta tai kirjoita yhteys sen sijaan keyword=value-pareina.</value>
+  </data>
+  <data name="ValueBinaryTooLarge" xml:space="preserve">
+    <value>Binääriarvo ylittää {limit} tavun kokorajan.</value>
+  </data>
+  <data name="ValueBinaryTooLargeSized" xml:space="preserve">
+    <value>Binääriarvo ylittää {limit} tavun kokorajan ({size} tavua).</value>
+  </data>
+  <data name="ValueTooLargeForEditor" xml:space="preserve">
+    <value>Muisti ei riitä tämän arvon avaamiseen kokonaisuudessaan tekstieditorissa. Vie koko arvo tiedostoon tai vapauta muistia ja yritä uudelleen.</value>
+  </data>
+</root>

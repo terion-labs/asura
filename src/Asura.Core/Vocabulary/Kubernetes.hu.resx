@@ -1,0 +1,1608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionsTab" xml:space="preserve">
+    <value>Műveletek</value>
+  </data>
+  <data name="AddConnection" xml:space="preserve">
+    <value>Kubernetes-kapcsolat hozzáadása…</value>
+  </data>
+  <data name="AgeColumn" xml:space="preserve">
+    <value>Kor</value>
+  </data>
+  <data name="AgeJustNow" xml:space="preserve">
+    <value>épp most</value>
+  </data>
+  <data name="AllNamespaces" xml:space="preserve">
+    <value>Minden névtér</value>
+  </data>
+  <data name="AllowEmptyDirDeletion" xml:space="preserve">
+    <value>emptyDir adatok törlésének engedélyezése</value>
+  </data>
+  <data name="AllowUnmanagedPods" xml:space="preserve">
+    <value>Nem felügyelt podok engedélyezése</value>
+  </data>
+  <data name="AnnotationsToggle" xml:space="preserve">
+    <value>Annotációk</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNamespace" xml:space="preserve">
+    <value>Névtérváltás előtt alkalmazza vagy vesse el a manifest módosításait.</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNavigating" xml:space="preserve">
+    <value>Navigálás előtt alkalmazza vagy vesse el a manifest módosításait.</value>
+  </data>
+  <data name="BackToResources" xml:space="preserve">
+    <value>Vissza az erőforrásokhoz</value>
+  </data>
+  <data name="BrowseContainerFiles" xml:space="preserve">
+    <value>Konténerfájlok tallózása</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>Egy panel olyan Kubernetes-kapcsolatot használ, amely már nem létezik. Válasszon hozzá másik kapcsolatot.</value>
+  </data>
+  <data name="CatalogTunnelInvalid" xml:space="preserve">
+    <value>A Kuberneteshez használt SSH-alagútnak olyan SSH-kapcsolatnak kell lennie, amely nem halad át másik gazdagépen.</value>
+  </data>
+  <data name="ChangeReleaseTab" xml:space="preserve">
+    <value>Kiadás módosítása</value>
+  </data>
+  <data name="ChartReferenceHint" xml:space="preserve">
+    <value>@sha256:… kivonattal rögzített OCI-hivatkozás</value>
+  </data>
+  <data name="ChartReferenceLabel" xml:space="preserve">
+    <value>Chart-hivatkozás</value>
+  </data>
+  <data name="ChartReferenceName" xml:space="preserve">
+    <value>Rögzített Helm OCI-chart</value>
+  </data>
+  <data name="ChartVersionHint" xml:space="preserve">
+    <value>A telepítendő pontos verzió.</value>
+  </data>
+  <data name="ChartVersionLabel" xml:space="preserve">
+    <value>Chart-verzió</value>
+  </data>
+  <data name="ChartVersionName" xml:space="preserve">
+    <value>Helm-chart verziója</value>
+  </data>
+  <data name="ChooseContainerWatermark" xml:space="preserve">
+    <value>Válasszon konténert</value>
+  </data>
+  <data name="ChooseNamespaceTooltip" xml:space="preserve">
+    <value>Névtér választása</value>
+  </data>
+  <data name="CloseDetailsName" xml:space="preserve">
+    <value>Erőforrás részleteinek bezárása</value>
+  </data>
+  <data name="CloseDetailsTooltip" xml:space="preserve">
+    <value>Részletek bezárása</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Kubernetes-panel bezárása</value>
+  </data>
+  <data name="ConditionsHeading" xml:space="preserve">
+    <value>Feltételek</value>
+  </data>
+  <data name="ConfirmHelmChange" xml:space="preserve">
+    <value>Helm-módosítás megerősítése</value>
+  </data>
+  <data name="ConfirmNodeButton" xml:space="preserve">
+    <value>Megerősítés</value>
+  </data>
+  <data name="ConfirmOperationButton" xml:space="preserve">
+    <value>Megerősítés</value>
+  </data>
+  <data name="ConflictError" xml:space="preserve">
+    <value>Az erőforrás megváltozott a klaszteren a betöltése óta. Frissítse, tekintse át, majd próbálja újra.</value>
+  </data>
+  <data name="ConnectBody" xml:space="preserve">
+    <value>Válasszon egy mentett kapcsolatot a kapcsolatmenüből, vagy adjon hozzá egy explicit kubeconfig-kontextust. A jelenlegi kubectl-kontextusa változatlan marad.</value>
+  </data>
+  <data name="ConnectHeading" xml:space="preserve">
+    <value>Csatlakozás Kubernetes-klaszterhez</value>
+  </data>
+  <data name="ConnectSettingsError" xml:space="preserve">
+    <value>Az Asura nem tud csatlakozni a kapcsolat Kubernetes-beállításaival. Szerkessze a kapcsolatot a kontextus, a hitelesítő adatok és a szerver ellenőrzéséhez, majd frissítsen.</value>
+  </data>
+  <data name="ConnectionFailedError" xml:space="preserve">
+    <value>Az Asura nem érte el a klasztert. Ellenőrizze a munkaterület hálózati kapcsolatát és a klaszter címét, majd frissítsen.</value>
+  </data>
+  <data name="ConnectionFieldsInvalid" xml:space="preserve">
+    <value>Adjon meg nevet, kubeconfig-útvonalat, explicit kontextust és érvényes névteret.</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Ez a Kubernetes-kapcsolat már nem létezik.</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>Konténer</value>
+  </data>
+  <data name="ContainerNotReady" xml:space="preserve">
+    <value>Nem kész</value>
+  </data>
+  <data name="ContainerReady" xml:space="preserve">
+    <value>Kész</value>
+  </data>
+  <data name="ContainerRestarts" xml:space="preserve">
+    <value>Újraindítások: {count}</value>
+  </data>
+  <data name="ContainerStateExit" xml:space="preserve">
+    <value>{state} · Kilépési kód: {code}</value>
+  </data>
+  <data name="ContainersHeading" xml:space="preserve">
+    <value>Konténerek</value>
+  </data>
+  <data name="ContextDescriptionInsecure" xml:space="preserve">
+    <value>{server} · {authentication} · A TLS-ellenőrzés le van tiltva a konfigurációban</value>
+  </data>
+  <data name="ContextName" xml:space="preserve">
+    <value>Kubernetes-kontextus</value>
+  </data>
+  <data name="ControlledByColumn" xml:space="preserve">
+    <value>Vezérlő</value>
+  </data>
+  <data name="CordonNodeButton" xml:space="preserve">
+    <value>Csomópont lezárása</value>
+  </data>
+  <data name="CordonReviewed" xml:space="preserve">
+    <value>{node} lezárása. A szerveroldali próbaüzem sikerült.</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>A(z) {container} konténer CPU-előzményei az elmúlt órában</value>
+  </data>
+  <data name="CredentialCommandDetails" xml:space="preserve">
+    <value>{command}
+Környezeti változók nevei: {names}
+Ujjlenyomat: {fingerprint}</value>
+  </data>
+  <data name="CredentialFilesList" xml:space="preserve">
+    <value>Csatlakozáskor beolvasott hitelesítőadat-fájlok:
+{paths}</value>
+  </data>
+  <data name="CurrentResourceHeading" xml:space="preserve">
+    <value>Jelenlegi erőforrás</value>
+  </data>
+  <data name="CurrentResourceName" xml:space="preserve">
+    <value>Jelenlegi Kubernetes-erőforrás</value>
+  </data>
+  <data name="CurrentUsageUnavailable" xml:space="preserve">
+    <value>Az aktuális használat nem érhető el. {reason}</value>
+  </data>
+  <data name="DeclaredPorts" xml:space="preserve">
+    <value>Deklarált portok: {ports}</value>
+  </data>
+  <data name="DefaultContainer" xml:space="preserve">
+    <value>alapértelmezett konténer</value>
+  </data>
+  <data name="DeleteDescription" xml:space="preserve">
+    <value>Törlés</value>
+  </data>
+  <data name="DetailsSecretHidden" xml:space="preserve">
+    <value>A titkos értékek rejtve vannak.</value>
+  </data>
+  <data name="DetailsSelectPrompt" xml:space="preserve">
+    <value>Válasszon ki egy erőforrást a tulajdonságai megtekintéséhez.</value>
+  </data>
+  <data name="DetailsTooLarge" xml:space="preserve">
+    <value>Az erőforrás túl nagy a tulajdonságnézethez.</value>
+  </data>
+  <data name="DetailsUnavailable" xml:space="preserve">
+    <value>A strukturált tulajdonságok nem érhetők el ehhez az erőforráshoz.</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>Elvetés</value>
+  </data>
+  <data name="DiscardBeforeNamespaceChange" xml:space="preserve">
+    <value>Névtérváltás előtt vesse el vagy alkalmazza a manifest módosításait.</value>
+  </data>
+  <data name="DiscardBeforeResourceChange" xml:space="preserve">
+    <value>Erőforrásváltás előtt vesse el vagy alkalmazza a manifest módosításait.</value>
+  </data>
+  <data name="DiscardBeforeTypeChange" xml:space="preserve">
+    <value>Erőforrástípus-váltás előtt vesse el vagy alkalmazza a manifest módosításait.</value>
+  </data>
+  <data name="DiskColumn" xml:space="preserve">
+    <value>Lemez</value>
+  </data>
+  <data name="DiskRootFilesystem" xml:space="preserve">
+    <value>Lemez · gyökér fájlrendszer (/)</value>
+  </data>
+  <data name="DiskUsageDetail" xml:space="preserve">
+    <value>{used} / {capacity} használatban · Gyökér fájlrendszer (/)</value>
+  </data>
+  <data name="DiskUsageUnavailable" xml:space="preserve">
+    <value>A gyökér fájlrendszer (/) használata nem érhető el</value>
+  </data>
+  <data name="DrainBlockEmptyDir" xml:space="preserve">
+    <value>Blokkolva: emptyDir adatokat használ</value>
+  </data>
+  <data name="DrainBlockUnmanaged" xml:space="preserve">
+    <value>Blokkolva: nem vezérlő kezeli</value>
+  </data>
+  <data name="DrainBlocked" xml:space="preserve">
+    <value>A kiürítés nem indult el: néhány pod blokkolja.</value>
+  </data>
+  <data name="DrainCompleted" xml:space="preserve">
+    <value>A kiürítés befejeződött. Minden pod ki lett lakoltatva vagy ki lett hagyva.</value>
+  </data>
+  <data name="DrainHeading" xml:space="preserve">
+    <value>Kiürítés</value>
+  </data>
+  <data name="DrainNodeButton" xml:space="preserve">
+    <value>Csomópont kiürítése</value>
+  </data>
+  <data name="DrainNotDispatched" xml:space="preserve">
+    <value>A kiürítés nem indult el: nem sikerült lezárni a csomópontot.</value>
+  </data>
+  <data name="DrainOutcomeUnknown" xml:space="preserve">
+    <value>A kiürítés kimenetele ismeretlen. Újrapróbálkozás előtt vizsgálja meg a csomópontot.</value>
+  </data>
+  <data name="DrainPartial" xml:space="preserve">
+    <value>A kiürítés félbeszakadt. Új művelet indítása előtt ellenőrizze alább az egyes podokat.</value>
+  </data>
+  <data name="DrainPodBlocked" xml:space="preserve">
+    <value>Blokkolva</value>
+  </data>
+  <data name="DrainPodEvicted" xml:space="preserve">
+    <value>Kilakoltatva</value>
+  </data>
+  <data name="DrainPodEvictionAccepted" xml:space="preserve">
+    <value>Kilakoltatás elfogadva</value>
+  </data>
+  <data name="DrainPodNotEvicted" xml:space="preserve">
+    <value>Nem lett kilakoltatva</value>
+  </data>
+  <data name="DrainPodOutcomeUnknown" xml:space="preserve">
+    <value>Ismeretlen kimenetel</value>
+  </data>
+  <data name="DrainPodOutcomeWithReason" xml:space="preserve">
+    <value>{outcome}: {reason}</value>
+  </data>
+  <data name="DrainPodSkipped" xml:space="preserve">
+    <value>Kihagyva</value>
+  </data>
+  <data name="DrainReasonBlockers" xml:space="preserve">
+    <value>az előnézetben vannak a kiürítést blokkoló podok</value>
+  </data>
+  <data name="DrainReasonBudget" xml:space="preserve">
+    <value>egy megszakítási keret vagy sebességkorlát elutasította a kilakoltatást</value>
+  </data>
+  <data name="DrainReasonCanceled" xml:space="preserve">
+    <value>a kiürítést megszakították, vagy túllépte az időkorlátot</value>
+  </data>
+  <data name="DrainReasonConflict" xml:space="preserve">
+    <value>megváltozott a szerveren</value>
+  </data>
+  <data name="DrainReasonFinalCheck" xml:space="preserve">
+    <value>a csomópont végső ellenőrzése nem tudott lefutni</value>
+  </data>
+  <data name="DrainReasonForbidden" xml:space="preserve">
+    <value>hozzáférés megtagadva</value>
+  </data>
+  <data name="DrainReasonNoAnswer" xml:space="preserve">
+    <value>a kapcsolat megszakadt, mielőtt a klaszter válaszolt volna</value>
+  </data>
+  <data name="DrainReasonNotFound" xml:space="preserve">
+    <value>már nem létezik</value>
+  </data>
+  <data name="DrainReasonOther" xml:space="preserve">
+    <value>a klaszter hibát jelzett</value>
+  </data>
+  <data name="DrainReasonRateLimited" xml:space="preserve">
+    <value>a klaszter korlátozza a kérések gyakoriságát</value>
+  </data>
+  <data name="DrainReasonStillOnNode" xml:space="preserve">
+    <value>még mindig fut a csomóponton</value>
+  </data>
+  <data name="DrainReasonUncordoned" xml:space="preserve">
+    <value>a csomópont lezárását feloldották a kiürítés közben</value>
+  </data>
+  <data name="DrainReasonUnreachable" xml:space="preserve">
+    <value>a klaszter nem volt elérhető</value>
+  </data>
+  <data name="DrainResultWithReason" xml:space="preserve">
+    <value>{result} Ok: {reason}.</value>
+  </data>
+  <data name="DrainReviewed" xml:space="preserve">
+    <value>{node} kiürítése. Az előnézet {time} időpontban lejár. A kiürítés lezárja a csomópontot, és kilakoltatja a podokat; részlegesen is befejeződhet, és tiszteletben tartja a megszakítási kereteket.</value>
+  </data>
+  <data name="DrainSkipCompleted" xml:space="preserve">
+    <value>Kihagyva (már befejeződött)</value>
+  </data>
+  <data name="DrainSkipDaemonSet" xml:space="preserve">
+    <value>Kihagyva (DaemonSet)</value>
+  </data>
+  <data name="DrainSkipStaticPod" xml:space="preserve">
+    <value>Kihagyva (statikus pod)</value>
+  </data>
+  <data name="DrainSummaryWithCordon" xml:space="preserve">
+    <value>{summary} {cordon}</value>
+  </data>
+  <data name="DrainWillEvict" xml:space="preserve">
+    <value>Kilakoltatásra kerül</value>
+  </data>
+  <data name="DryRun" xml:space="preserve">
+    <value>Próbaüzem</value>
+  </data>
+  <data name="DryRunResultHeading" xml:space="preserve">
+    <value>Szerveroldali próbaüzem eredménye</value>
+  </data>
+  <data name="EmptyScopeBody" xml:space="preserve">
+    <value>Válasszon másik névteret, vagy törölje a szűrőt.</value>
+  </data>
+  <data name="EmptyScopeHeading" xml:space="preserve">
+    <value>Nincsenek erőforrások ebben a hatókörben</value>
+  </data>
+  <data name="EphemeralContainerName" xml:space="preserve">
+    <value>Ideiglenes · {name}</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Kubernetes-hiba</value>
+  </data>
+  <data name="ErrorStatusBusy" xml:space="preserve">
+    <value>A klaszter foglalt</value>
+  </data>
+  <data name="ErrorStatusConfiguration" xml:space="preserve">
+    <value>A kapcsolat beállításai ellenőrzést igényelnek</value>
+  </data>
+  <data name="ErrorStatusConflict" xml:space="preserve">
+    <value>Megváltozott a szerveren</value>
+  </data>
+  <data name="ErrorStatusConnectionFailed" xml:space="preserve">
+    <value>Nem sikerült csatlakozni a klaszterhez</value>
+  </data>
+  <data name="ErrorStatusExpired" xml:space="preserve">
+    <value>Elavult</value>
+  </data>
+  <data name="ErrorStatusFailed" xml:space="preserve">
+    <value>A kérés sikertelen</value>
+  </data>
+  <data name="ErrorStatusForbidden" xml:space="preserve">
+    <value>Hozzáférés megtagadva</value>
+  </data>
+  <data name="ErrorStatusInvalidResponse" xml:space="preserve">
+    <value>Váratlan válasz a klasztertől</value>
+  </data>
+  <data name="ErrorStatusNotFound" xml:space="preserve">
+    <value>Nem található</value>
+  </data>
+  <data name="ErrorStatusTargetChanged" xml:space="preserve">
+    <value>A klaszter megváltozott</value>
+  </data>
+  <data name="ErrorStatusTooLarge" xml:space="preserve">
+    <value>A válasz túl nagy</value>
+  </data>
+  <data name="ErrorStatusUnauthorized" xml:space="preserve">
+    <value>Bejelentkezés szükséges</value>
+  </data>
+  <data name="ErrorStatusUnavailable" xml:space="preserve">
+    <value>A klaszter nem érhető el</value>
+  </data>
+  <data name="ErrorStatusUnsupported" xml:space="preserve">
+    <value>Ez a klaszter nem támogatja</value>
+  </data>
+  <data name="EventsFirstHundred" xml:space="preserve">
+    <value>Az első 100 kapcsolódó esemény megjelenítése.</value>
+  </data>
+  <data name="EventsForbidden" xml:space="preserve">
+    <value>Nincs jogosultsága az események olvasásához ebben a névtérben.</value>
+  </data>
+  <data name="EventsHeading" xml:space="preserve">
+    <value>Események</value>
+  </data>
+  <data name="EventsLoading" xml:space="preserve">
+    <value>Kapcsolódó események betöltése…</value>
+  </data>
+  <data name="EventsNeedIdentity" xml:space="preserve">
+    <value>Az eseményekhez érvényes erőforrás-azonosító szükséges.</value>
+  </data>
+  <data name="EventsNotDiscovered" xml:space="preserve">
+    <value>Az események nem érhetők el az API-felderítésben.</value>
+  </data>
+  <data name="EventsSelectPrompt" xml:space="preserve">
+    <value>Válasszon ki egy erőforrást az eseményei megtekintéséhez.</value>
+  </data>
+  <data name="EventsUnavailable" xml:space="preserve">
+    <value>A kapcsolódó események nem érhetők el. Frissítse az erőforrást az újrapróbálkozáshoz.</value>
+  </data>
+  <data name="FilesAccessDenied" xml:space="preserve">
+    <value>A konténer felhasználója nem tudja olvasni ezt a helyet.</value>
+  </data>
+  <data name="FilesCommandFailed" xml:space="preserve">
+    <value>A konténer fájlparancsa sikertelen. Ellenőrizze az útvonalat és a szükséges konténereszközöket.</value>
+  </data>
+  <data name="FilesExecUnavailable" xml:space="preserve">
+    <value>Az Asura nem tudja olvasni ezt a konténert. Ellenőrizze, hogy a pod még létezik-e, van-e jogosultsága parancsok futtatására benne, és csatlakoztatva van-e a munkaterület.</value>
+  </data>
+  <data name="FilesFolderTooLarge" xml:space="preserve">
+    <value>Ez a mappa meghaladja a 10 000 bejegyzéses tallózási korlátot.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>A fájl helye vagy a válasz nem ehhez a konténerhez tartozik.</value>
+  </data>
+  <data name="FilesPathMissing" xml:space="preserve">
+    <value>Az útvonal hiányzik, vagy nem normál fájl vagy mappa.</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>A Kubernetes-konténerek tallózása csak olvasható.</value>
+  </data>
+  <data name="FilesReadTimedOut" xml:space="preserve">
+    <value>A konténerfájl olvasása túllépte az időkorlátot. Ellenőrizze a konténert, és próbálja újra.</value>
+  </data>
+  <data name="FilesStreamFailed" xml:space="preserve">
+    <value>A konténerfájl-adatfolyam sikertelen volt, vagy túllépte a méretkorlátot.</value>
+  </data>
+  <data name="FilesToolsMissing" xml:space="preserve">
+    <value>A konténerfájlokhoz /bin/sh és head szükséges a kiválasztott konténerben.</value>
+  </data>
+  <data name="FindBackingPods" xml:space="preserve">
+    <value>Kész háttérpodok keresése</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Követés</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Podnaplók követése</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Az újonnan érkező naplósorok folyamatos megjelenítése</value>
+  </data>
+  <data name="ForbiddenError" xml:space="preserve">
+    <value>Hozzáférés megtagadva ehhez a hatókörhöz. Adjon meg egy engedélyezett névteret és frissítsen, vagy tekintse át Kubernetes-jogosultságait.</value>
+  </data>
+  <data name="ForceOwnership" xml:space="preserve">
+    <value>Mezőtulajdonjog kényszerítése</value>
+  </data>
+  <data name="ForceOwnershipTooltip" xml:space="preserve">
+    <value>Az ütköző mezőtulajdonjog kifejezett felülírása. Új próbaüzem szükséges.</value>
+  </data>
+  <data name="ForwardAddressName" xml:space="preserve">
+    <value>Továbbítás helyi címe</value>
+  </data>
+  <data name="ForwardConnectionLostError" xml:space="preserve">
+    <value>A továbbítás leállt, mert megszakadt a kapcsolat a klaszterrel. Indítsa el újra.</value>
+  </data>
+  <data name="ForwardDatabaseCredentialsInvalid" xml:space="preserve">
+    <value>Ellenőrizze az adatbázis nevét és a felhasználónevet ehhez az illesztőprogramhoz.</value>
+  </data>
+  <data name="ForwardDatabaseDriverName" xml:space="preserve">
+    <value>Továbbított adatbázis-illesztőprogram</value>
+  </data>
+  <data name="ForwardDatabaseName" xml:space="preserve">
+    <value>Továbbított adatbázis neve</value>
+  </data>
+  <data name="ForwardDatabaseNote" xml:space="preserve">
+    <value>Ideiglenes kapcsolat. Az Asura újraindítása után nyissa meg újra a továbbítást. A hitelesítő adatok nem kerülnek mentésre.</value>
+  </data>
+  <data name="ForwardDatabaseWatermark" xml:space="preserve">
+    <value>Adatbázis</value>
+  </data>
+  <data name="ForwardDestinationInvalid" xml:space="preserve">
+    <value>Válasszon egy adott Service-célt, vagy adjon meg egy 1 és 65535 közötti podportot.</value>
+  </data>
+  <data name="ForwardForbiddenError" xml:space="preserve">
+    <value>A továbbítás leállt, mert a klaszter megtagadta a hozzáférést a podhoz. Ellenőrizze a jogosultságait, majd indítsa el újra.</value>
+  </data>
+  <data name="ForwardHint" xml:space="preserve">
+    <value>Az Asura egy szabad helyi portot választ. A továbbítások aktívak maradnak, amíg le nem állítja őket, vagy be nem zárja a munkaterületet.</value>
+  </data>
+  <data name="ForwardOpenFailed" xml:space="preserve">
+    <value>A munkaterület hálózata nem tudta megnyitni ezt a továbbítást. Ellenőrizze a munkaterület hálózati kapcsolatát, majd próbálja újra.</value>
+  </data>
+  <data name="ForwardPasswordName" xml:space="preserve">
+    <value>Továbbított adatbázis-munkamenet jelszava</value>
+  </data>
+  <data name="ForwardPasswordWatermark" xml:space="preserve">
+    <value>Munkamenet-jelszó</value>
+  </data>
+  <data name="ForwardStatusActive" xml:space="preserve">
+    <value>Aktív</value>
+  </data>
+  <data name="ForwardStatusConnectionClosed" xml:space="preserve">
+    <value>Kapcsolat lezárva</value>
+  </data>
+  <data name="ForwardStatusEnded" xml:space="preserve">
+    <value>Továbbítási kapcsolat véget ért</value>
+  </data>
+  <data name="ForwardStatusStopped" xml:space="preserve">
+    <value>Leállítva</value>
+  </data>
+  <data name="ForwardStoppedError" xml:space="preserve">
+    <value>A továbbítás leállt. Indítsa el újra.</value>
+  </data>
+  <data name="ForwardTargetGoneError" xml:space="preserve">
+    <value>A továbbítás leállt, mert a podját lecserélték vagy eltávolították. Indítson új továbbítást.</value>
+  </data>
+  <data name="ForwardUsernameName" xml:space="preserve">
+    <value>Továbbított adatbázis felhasználóneve</value>
+  </data>
+  <data name="ForwardedDatabaseTitle" xml:space="preserve">
+    <value>Továbbított adatbázis</value>
+  </data>
+  <data name="GroupAccessControl" xml:space="preserve">
+    <value>Hozzáférés-vezérlés</value>
+  </data>
+  <data name="GroupCluster" xml:space="preserve">
+    <value>Klaszter</value>
+  </data>
+  <data name="GroupConfig" xml:space="preserve">
+    <value>Konfiguráció</value>
+  </data>
+  <data name="GroupCustomResources" xml:space="preserve">
+    <value>Egyéni erőforrások</value>
+  </data>
+  <data name="GroupNetwork" xml:space="preserve">
+    <value>Hálózat</value>
+  </data>
+  <data name="GroupStorage" xml:space="preserve">
+    <value>Tárolás</value>
+  </data>
+  <data name="GroupWorkloads" xml:space="preserve">
+    <value>Munkaterhelések</value>
+  </data>
+  <data name="HelmApplied" xml:space="preserve">
+    <value>A Helm-módosítás alkalmazva lett. Az eredmény megtekintéséhez töltse be újra a kiadásokat.</value>
+  </data>
+  <data name="HelmChangeInputError" xml:space="preserve">
+    <value>Az Asura nem tudja előkészíteni ezt a Helm-módosítást. Frissítéshez adjon meg @sha256-tal és teljes kivonattal rögzített OCI-chart-hivatkozást, pontos chart-verziót, valamint az értékeket egyetlen YAML- vagy JSON-leképezésként. Ezután tekintse át újra a módosítást.</value>
+  </data>
+  <data name="HelmChangeLabel" xml:space="preserve">
+    <value>Módosítás</value>
+  </data>
+  <data name="HelmChangeName" xml:space="preserve">
+    <value>Helm-módosítás</value>
+  </data>
+  <data name="HelmChangeOther" xml:space="preserve">
+    <value>Helm-módosítás</value>
+  </data>
+  <data name="HelmChangeRollBack" xml:space="preserve">
+    <value>Visszaállítás</value>
+  </data>
+  <data name="HelmChangeStatusInitial" xml:space="preserve">
+    <value>Megerősítés előtt tekintse át a kiadás pontos módosítását.</value>
+  </data>
+  <data name="HelmChangeUninstall" xml:space="preserve">
+    <value>Eltávolítás</value>
+  </data>
+  <data name="HelmChangeUpgrade" xml:space="preserve">
+    <value>Frissítés</value>
+  </data>
+  <data name="HelmCheckedNotApplied" xml:space="preserve">
+    <value>A Helm-módosítás ellenőrizve lett, de nem lett alkalmazva. Az alkalmazáshoz tekintse át újra.</value>
+  </data>
+  <data name="HelmForbiddenError" xml:space="preserve">
+    <value>Nincs jogosultsága a Helm-kiadások olvasásához ebben a névtérben. Válasszon másik névteret, vagy tekintse át Kubernetes-jogosultságait.</value>
+  </data>
+  <data name="HelmHooksRun" xml:space="preserve">
+    <value>Hookok futnak</value>
+  </data>
+  <data name="HelmHooksSkipped" xml:space="preserve">
+    <value>Hookok kihagyva</value>
+  </data>
+  <data name="HelmInputError" xml:space="preserve">
+    <value>Az Asura nem tudja olvasni ezt a Helm-kiadást. Ellenőrizze a megadott névteret, majd frissítsen.</value>
+  </data>
+  <data name="HelmNoValues" xml:space="preserve">
+    <value>nincs</value>
+  </data>
+  <data name="HelmNotDispatched" xml:space="preserve">
+    <value>A Helm-módosítás nem lett elküldve a klaszternek. Az újrapróbálkozáshoz tekintse át újra.</value>
+  </data>
+  <data name="HelmOutcomeUnknown" xml:space="preserve">
+    <value>A Helm-művelet kimenetele ismeretlen. Újrapróbálkozás előtt töltse be újra a kiadási előzményeket.</value>
+  </data>
+  <data name="HelmReleaseCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nincs Helm-kiadás} one {# Helm-kiadás} other {# Helm-kiadás}}</value>
+  </data>
+  <data name="HelmReleasesTitle" xml:space="preserve">
+    <value>Helm-kiadások</value>
+  </data>
+  <data name="HelmReviewChart" xml:space="preserve">
+    <value>Chart: {chart} · verzió: {version}</value>
+  </data>
+  <data name="HelmReviewChartRollback" xml:space="preserve">
+    <value>Chart: {chart} · verzió: {version} · Visszaállítás a(z) {revision}. revízióra</value>
+  </data>
+  <data name="HelmReviewFooter" xml:space="preserve">
+    <value>{hooks} · {values} · Lejárat: {time}. A Helm küldés előtt ellenőrzi a revíziót; az egyidejű kiadásmódosítások még így is ütközhetnek.</value>
+  </data>
+  <data name="HelmReviewHeader" xml:space="preserve">
+    <value>{change}: {release} · {revision}. revízió.</value>
+  </data>
+  <data name="HelmRevisionNumber" xml:space="preserve">
+    <value>{number}. revízió</value>
+  </data>
+  <data name="HelmRollbackRevisionInvalid" xml:space="preserve">
+    <value>Adjon meg egy pozitív visszaállítási revíziót ebből a kiadási előzményből.</value>
+  </data>
+  <data name="HelmUnavailableError" xml:space="preserve">
+    <value>A Helm nem érhető el ott, ahol ez a munkaterület a parancsokat futtatja. Telepítse oda a Helmet, majd frissítsen.</value>
+  </data>
+  <data name="HelmUnchanged" xml:space="preserve">
+    <value>változatlan</value>
+  </data>
+  <data name="HelmValuesHash" xml:space="preserve">
+    <value>Értékek SHA256: {hash}</value>
+  </data>
+  <data name="HelmValuesKept" xml:space="preserve">
+    <value>Jelenlegi értékek megtartva</value>
+  </data>
+  <data name="HelmValuesReplaced" xml:space="preserve">
+    <value>Jelenlegi értékek lecserélve</value>
+  </data>
+  <data name="HelmViewName" xml:space="preserve">
+    <value>Helm-kiadás nézet</value>
+  </data>
+  <data name="HistoryCanceled" xml:space="preserve">
+    <value>Az előzménykérés megszakadt, vagy túllépte az időkorlátot.</value>
+  </data>
+  <data name="HistoryExpiredFinishEdits" xml:space="preserve">
+    <value>Az erőforrás-előzmények lejártak. Fejezze be a manifest szerkesztését, majd frissítsen.</value>
+  </data>
+  <data name="HistoryExpiredReloading" xml:space="preserve">
+    <value>Az erőforrás-előzmények lejártak. Újratöltés…</value>
+  </data>
+  <data name="HistoryForbidden" xml:space="preserve">
+    <value>Az előzményekhez való hozzáférés megtagadva ennél a szolgáltatásnál.</value>
+  </data>
+  <data name="HistoryLoading" xml:space="preserve">
+    <value>Az elmúlt óra adatainak betöltése…</value>
+  </data>
+  <data name="HistoryNone" xml:space="preserve">
+    <value>Ehhez a podhoz nem érhetők el előzmények ebből a szolgáltatásból.</value>
+  </data>
+  <data name="HistoryRange" xml:space="preserve">
+    <value>{start}–{end} · 1 perces minták · Tartalmazhat korábbi, azonos nevű podokat is.</value>
+  </data>
+  <data name="HistoryStatusInitial" xml:space="preserve">
+    <value>Válasszon egy klaszteren belüli Prometheus-szolgáltatást. Az előzmények erre a podnévre vonatkoznak, beleértve a lecserélt példányokat is.</value>
+  </data>
+  <data name="InitContainerName" xml:space="preserve">
+    <value>Init · {name}</value>
+  </data>
+  <data name="InspectorViewName" xml:space="preserve">
+    <value>Erőforrás részletei nézet</value>
+  </data>
+  <data name="InvalidResponseError" xml:space="preserve">
+    <value>A klaszter olyan választ küldött, amelyet az Asura nem tudott értelmezni. Frissítsen az újrapróbálkozáshoz.</value>
+  </data>
+  <data name="KubeconfigReviewFailedError" xml:space="preserve">
+    <value>Az Asura nem tudta átvizsgálni ezt a kubeconfig-fájlt. Próbálja újra.</value>
+  </data>
+  <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
+    <value>A kubeconfig-fájl átvizsgálása nem érhető el ott, ahol ez a munkaterület a parancsokat futtatja.</value>
+  </data>
+  <data name="KubeconfigUnreadableError" xml:space="preserve">
+    <value>Az Asura nem tudta beolvasni ezt a kubeconfig-fájlt. Ellenőrizze, hogy az útvonal egy olvasható kubeconfig-fájlra mutat-e, majd vizsgálja át újra.</value>
+  </data>
+  <data name="KubernetesProfileValidationConfigurationTrust" xml:space="preserve">
+    <value>A Kubernetes-konfiguráció megbízhatósági értékének SHA-256 ujjlenyomatnak kell lennie.</value>
+  </data>
+  <data name="KubernetesProfileValidationCredentialTrust" xml:space="preserve">
+    <value>A hitelesítőadat-futtatható fájl megbízhatósági értékének SHA-256 ujjlenyomatnak kell lennie.</value>
+  </data>
+  <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
+    <value>A Kubernetes-profilhoz azonosító, név és explicit kontextus szükséges.</value>
+  </data>
+  <data name="KubernetesProfileValidationKubeconfigPath" xml:space="preserve">
+    <value>A csatolt kubeconfig-útvonal érvénytelen.</value>
+  </data>
+  <data name="KubernetesProfileValidationManagedReference" xml:space="preserve">
+    <value>A felügyelt konfiguráció hivatkozása érvénytelen.</value>
+  </data>
+  <data name="KubernetesProfileValidationNamespace" xml:space="preserve">
+    <value>Az alapértelmezett Kubernetes-névtér érvénytelen.</value>
+  </data>
+  <data name="KubernetesProfileValidationSchema" xml:space="preserve">
+    <value>A Kubernetes-profil sémája nem támogatott.</value>
+  </data>
+  <data name="KubernetesProfileValidationSource" xml:space="preserve">
+    <value>Az engedélyezett Kubernetes-profilhoz pontosan egy csatolt vagy felügyelt konfigurációs forrás szükséges.</value>
+  </data>
+  <data name="KubernetesProfileValidationSshHop" xml:space="preserve">
+    <value>A Kubernetes SSH-ugrópont hivatkozása érvénytelen.</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationAnonymous" xml:space="preserve">
+    <value>Névtelen</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationCertificate" xml:space="preserve">
+    <value>Ügyféltanúsítvány</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationExec" xml:space="preserve">
+    <value>Hitelesítőadat-program</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationToken" xml:space="preserve">
+    <value>Bearer-token</value>
+  </data>
+  <data name="LabelsToggle" xml:space="preserve">
+    <value>Címkék</value>
+  </data>
+  <data name="LiveUpdatesStopped" xml:space="preserve">
+    <value>Az élő frissítések leálltak. Frissítsen az újracsatlakozáshoz.</value>
+  </data>
+  <data name="LoadMore" xml:space="preserve">
+    <value>Továbbiak betöltése</value>
+  </data>
+  <data name="LoadMoreResources" xml:space="preserve">
+    <value>További erőforrások betöltése</value>
+  </data>
+  <data name="LoadRecentLogs" xml:space="preserve">
+    <value>Legutóbbiak betöltése</value>
+  </data>
+  <data name="LoadReleases" xml:space="preserve">
+    <value>Kiadások betöltése</value>
+  </data>
+  <data name="LoadingMetricHistoryName" xml:space="preserve">
+    <value>Metrikaelőzmények betöltése</value>
+  </data>
+  <data name="LoadingMetricsName" xml:space="preserve">
+    <value>Erőforrás-metrikák betöltése</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Kubernetes-erőforrások betöltése</value>
+  </data>
+  <data name="LogContainerHint" xml:space="preserve">
+    <value>Egykonténeres podoknál nem kötelező</value>
+  </data>
+  <data name="LogContainerName" xml:space="preserve">
+    <value>Podnapló konténere</value>
+  </data>
+  <data name="LogsName" xml:space="preserve">
+    <value>Podnaplók</value>
+  </data>
+  <data name="LogsRecent" xml:space="preserve">
+    <value>A legutóbbi naplósorok megjelenítése</value>
+  </data>
+  <data name="LogsRecentTruncated" xml:space="preserve">
+    <value>A legutóbbi naplósorok megjelenítése · Régebbi sorok elhagyva</value>
+  </data>
+  <data name="LogsTab" xml:space="preserve">
+    <value>Naplók</value>
+  </data>
+  <data name="ManifestEditMode" xml:space="preserve">
+    <value>Szerkesztés</value>
+  </data>
+  <data name="ManifestEditingUnsupported" xml:space="preserve">
+    <value>A manifestek szerkesztése nem érhető el ennél a kapcsolatnál.</value>
+  </data>
+  <data name="ManifestEditorName" xml:space="preserve">
+    <value>Kubernetes-erőforrás manifest, YAML vagy JSON</value>
+  </data>
+  <data name="ManifestInputError" xml:space="preserve">
+    <value>Az Asura nem tudja alkalmazni ezt a manifestet. Ellenőrizze, hogy a kiválasztott erőforráshoz tartozó egyetlen YAML- vagy JSON-dokumentumról van-e szó, azonos típussal (kind), névvel és API-verzióval. Tegye idézőjelbe az olyan értékeket, mint a 0123 vagy a yes, amelyeket a YAML számként vagy true/false értékként értelmezhet, majd tekintse át újra.</value>
+  </data>
+  <data name="ManifestReviewMode" xml:space="preserve">
+    <value>Áttekintés</value>
+  </data>
+  <data name="ManifestReviewTooltip" xml:space="preserve">
+    <value>A szerveroldali próbaüzem a jelenlegi erőforrás mellett</value>
+  </data>
+  <data name="ManifestTab" xml:space="preserve">
+    <value>Manifest</value>
+  </data>
+  <data name="ManifestTabTooltip" xml:space="preserve">
+    <value>Az erőforrás YAML vagy JSON formátumban</value>
+  </data>
+  <data name="ManifestViewName" xml:space="preserve">
+    <value>Manifest-nézet</value>
+  </data>
+  <data name="MemoryHistoryName" xml:space="preserve">
+    <value>A(z) {container} konténer memóriaelőzményei az elmúlt órában</value>
+  </data>
+  <data name="MetricHistoryName" xml:space="preserve">
+    <value>Metrikaelőzmény-sorozat</value>
+  </data>
+  <data name="MetricsCanceled" xml:space="preserve">
+    <value>A metrikakérés megszakadt, vagy túllépte az időkorlátot.</value>
+  </data>
+  <data name="MetricsForbidden" xml:space="preserve">
+    <value>A metrikákhoz való hozzáférés megtagadva. Az erőforrások tallózása továbbra is működik.</value>
+  </data>
+  <data name="MetricsForbiddenError" xml:space="preserve">
+    <value>Nincs jogosultsága az erőforrás-használat olvasásához. Az erőforrások tallózása továbbra is működik.</value>
+  </data>
+  <data name="MetricsHeading" xml:space="preserve">
+    <value>Metrikák</value>
+  </data>
+  <data name="MetricsInputError" xml:space="preserve">
+    <value>Az Asura nem tudja olvasni a használati adatokat a kiválasztott metrikaszolgáltatásból. Válasszon másik metrikaszolgáltatást, majd frissítsen.</value>
+  </data>
+  <data name="MetricsLoading" xml:space="preserve">
+    <value>Aktuális használat betöltése…</value>
+  </data>
+  <data name="MetricsProviderName" xml:space="preserve">
+    <value>Kubernetes metrikaszolgáltató</value>
+  </data>
+  <data name="MetricsProviderWatermark" xml:space="preserve">
+    <value>Válasszon metrikaszolgáltatót</value>
+  </data>
+  <data name="MetricsStatusInitial" xml:space="preserve">
+    <value>Aktuális használat betöltése a klaszter metrika-API-jából.</value>
+  </data>
+  <data name="MetricsTimeUnknown" xml:space="preserve">
+    <value>Ismeretlen időpont</value>
+  </data>
+  <data name="MetricsTimedOut" xml:space="preserve">
+    <value>A klaszter nem jelentette időben a használatot. Frissítsen az újrapróbálkozáshoz.</value>
+  </data>
+  <data name="MetricsUnavailableError" xml:space="preserve">
+    <value>Ez a klaszter nem szolgáltat erőforrás-használati adatokat. Telepítsen egy metrics-servert a klaszterre, vagy válasszon egy metrikaszolgáltatást, majd frissítsen.</value>
+  </data>
+  <data name="MutationApplied" xml:space="preserve">
+    <value>Módosítások alkalmazva.</value>
+  </data>
+  <data name="MutationDryRunSucceeded" xml:space="preserve">
+    <value>A szerveroldali próbaüzem sikerült. Az alkalmazás pontosan ezeket a módosításokat küldi el ebbe a kontextusba.</value>
+  </data>
+  <data name="MutationNotDispatched" xml:space="preserve">
+    <value>A módosítás nem lett elküldve. Ellenőrizze a hibát, és próbálja újra.</value>
+  </data>
+  <data name="MutationOutcomeUnknown" xml:space="preserve">
+    <value>A kapcsolat megszakadt a módosítás elküldése után. Újabb módosítás előtt ellenőrizze az erőforrást.</value>
+  </data>
+  <data name="MutationStatusInitial" xml:space="preserve">
+    <value>Szerkessze a YAML-t vagy a JSON-t. Alkalmazás előtt tekintse át a szerveroldali próbaüzemet.</value>
+  </data>
+  <data name="NamespaceButtonName" xml:space="preserve">
+    <value>Kubernetes-névtér</value>
+  </data>
+  <data name="NamespaceFilterName" xml:space="preserve">
+    <value>Kubernetes-névterek szűrése</value>
+  </data>
+  <data name="NamespaceFilterWatermark" xml:space="preserve">
+    <value>Névterek szűrése</value>
+  </data>
+  <data name="NamespaceListName" xml:space="preserve">
+    <value>Kubernetes-névterek</value>
+  </data>
+  <data name="NewForwardHeading" xml:space="preserve">
+    <value>Új továbbítás</value>
+  </data>
+  <data name="NoContextSelected" xml:space="preserve">
+    <value>Nincs kiválasztott kontextus</value>
+  </data>
+  <data name="NoCredentialFiles" xml:space="preserve">
+    <value>Nincsenek külső hitelesítőadat-fájlok.</value>
+  </data>
+  <data name="NoListableTypes" xml:space="preserve">
+    <value>Nem találhatók listázható erőforrástípusok.</value>
+  </data>
+  <data name="NoResourceTypesMatch" xml:space="preserve">
+    <value>Nincs egyező erőforrástípus.</value>
+  </data>
+  <data name="NodeAllocatable" xml:space="preserve">
+    <value>Kiosztható · {resource}</value>
+  </data>
+  <data name="NodeCapacity" xml:space="preserve">
+    <value>Kapacitás · {resource}</value>
+  </data>
+  <data name="NodeChangeInputError" xml:space="preserve">
+    <value>Az Asura nem tudja előkészíteni ezt a csomópont-módosítást. Frissítsen, válassza ki a csomópontot, és tekintse át újra a módosítást.</value>
+  </data>
+  <data name="NodeChangeNotSent" xml:space="preserve">
+    <value>A módosítás nem lett elküldve. Az újrapróbálkozáshoz tekintse át újra.</value>
+  </data>
+  <data name="NodeColumn" xml:space="preserve">
+    <value>Csomópont</value>
+  </data>
+  <data name="NodeCordoned" xml:space="preserve">
+    <value>Lezárva</value>
+  </data>
+  <data name="NodeCordonedNote" xml:space="preserve">
+    <value>A csomópont le van zárva.</value>
+  </data>
+  <data name="NodeCordonedResult" xml:space="preserve">
+    <value>A csomópont lezárva. Új podok nem lesznek rá ütemezve.</value>
+  </data>
+  <data name="NodeHintAllowEmptyDir" xml:space="preserve">
+    <value>A folytatáshoz engedélyezze az emptyDir adatok törlését.</value>
+  </data>
+  <data name="NodeHintAllowUnmanaged" xml:space="preserve">
+    <value>A folytatáshoz engedélyezze a nem felügyelt podokat.</value>
+  </data>
+  <data name="NodeHintCordonOrDrain" xml:space="preserve">
+    <value>A folytatáshoz tekintse át a Csomópont lezárása vagy a Kiürítés előnézete műveletet.</value>
+  </data>
+  <data name="NodeHintPreviewExpired" xml:space="preserve">
+    <value>Az előnézet lejárt. A folytatáshoz jelenítse meg újra a kiürítés előnézetét.</value>
+  </data>
+  <data name="NodeHintUncordonOrDrain" xml:space="preserve">
+    <value>A folytatáshoz tekintse át a Lezárás feloldása vagy a Kiürítés előnézete műveletet.</value>
+  </data>
+  <data name="NodeNotCordonedNote" xml:space="preserve">
+    <value>A csomópont nincs lezárva.</value>
+  </data>
+  <data name="NodeReady" xml:space="preserve">
+    <value>Kész</value>
+  </data>
+  <data name="NodeReadyCordoned" xml:space="preserve">
+    <value>Kész / Lezárva</value>
+  </data>
+  <data name="NodeSchedulable" xml:space="preserve">
+    <value>Ütemezhető</value>
+  </data>
+  <data name="NodeStatusInitial" xml:space="preserve">
+    <value>Megerősítés előtt tekintse meg a pontos csomópont-művelet előnézetét.</value>
+  </data>
+  <data name="NodeUncordonedResult" xml:space="preserve">
+    <value>A csomópont lezárása feloldva. Új podok újra ütemezhetők rá.</value>
+  </data>
+  <data name="NodeUsageUnavailable" xml:space="preserve">
+    <value>A csomópont használata nem érhető el. A metrikaszolgáltatásnak Kubernetes-csomópontokhoz kapcsolt node-exporter mintákra van szüksége.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="NotFoundError" xml:space="preserve">
+    <value>Az erőforrás már nem létezik a klaszteren. Frissítsen, hogy lássa, mi található ott jelenleg.</value>
+  </data>
+  <data name="NotReadyStatus" xml:space="preserve">
+    <value>Nem kész</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Nincs jelentve</value>
+  </data>
+  <data name="OpenDatabase" xml:space="preserve">
+    <value>Adatbázis megnyitása</value>
+  </data>
+  <data name="OpenDatabaseThroughForward" xml:space="preserve">
+    <value>Adatbázis megnyitása ezen a továbbításon keresztül</value>
+  </data>
+  <data name="OpenInBrowser" xml:space="preserve">
+    <value>Megnyitás böngészőben</value>
+  </data>
+  <data name="OpenPodTerminal" xml:space="preserve">
+    <value>Pod-terminál megnyitása</value>
+  </data>
+  <data name="OpenTabFirst" xml:space="preserve">
+    <value>Kubernetes-panel hozzáadása előtt nyisson meg egy munkaterületlapot.</value>
+  </data>
+  <data name="OperationCompleted" xml:space="preserve">
+    <value>A művelet befejeződött. Frissítsen az aktuális erőforrás megtekintéséhez.</value>
+  </data>
+  <data name="OperationNotDispatched" xml:space="preserve">
+    <value>A művelet nem lett elküldve.</value>
+  </data>
+  <data name="OperationOutcomeUnknown" xml:space="preserve">
+    <value>A kapcsolat megszakadt a művelet elküldése után. Újabb művelet megkísérlése előtt vizsgálja meg az erőforrást.</value>
+  </data>
+  <data name="OperationReviewFailed" xml:space="preserve">
+    <value>Az Asura nem tudta előkészíteni ennek a módosításnak az áttekintését, ezért nem erősíthető meg. Próbálja újra.</value>
+  </data>
+  <data name="OperationReviewed" xml:space="preserve">
+    <value>{operation}: {resource}. A szerveroldali próbaüzem sikerült.</value>
+  </data>
+  <data name="OperationsHeading" xml:space="preserve">
+    <value>Műveletek</value>
+  </data>
+  <data name="OperationsHint" xml:space="preserve">
+    <value>Minden művelet szerveroldali próbaüzemet futtat a megerősítés előtt.</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Nem kötelező.</value>
+  </data>
+  <data name="OverviewTab" xml:space="preserve">
+    <value>Áttekintés</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Kubernetes-panel</value>
+  </data>
+  <data name="PanelOrConnectionGone" xml:space="preserve">
+    <value>A Kubernetes-panel vagy a kapcsolat már nem érhető el.</value>
+  </data>
+  <data name="PodFilesTitle" xml:space="preserve">
+    <value>{name} fájljai</value>
+  </data>
+  <data name="PodForwardTitle" xml:space="preserve">
+    <value>Podtovábbítás</value>
+  </data>
+  <data name="PodRunningNotReady" xml:space="preserve">
+    <value>Fut / Nem kész</value>
+  </data>
+  <data name="PortsTab" xml:space="preserve">
+    <value>Portok</value>
+  </data>
+  <data name="PreviewDrain" xml:space="preserve">
+    <value>Kiürítés előnézete</value>
+  </data>
+  <data name="PreviousContainerLogs" xml:space="preserve">
+    <value>Előző konténer</value>
+  </data>
+  <data name="PrometheusUsageWindow" xml:space="preserve">
+    <value>CPU-használat 5 perc átlagában; jelenlegi memória</value>
+  </data>
+  <data name="PropertiesHeading" xml:space="preserve">
+    <value>Tulajdonságok</value>
+  </data>
+  <data name="PropertyArchitecture" xml:space="preserve">
+    <value>Architektúra</value>
+  </data>
+  <data name="PropertyAvailableReplicas" xml:space="preserve">
+    <value>Elérhető replikák</value>
+  </data>
+  <data name="PropertyClusterIP" xml:space="preserve">
+    <value>Klaszter-IP</value>
+  </data>
+  <data name="PropertyContainerRuntime" xml:space="preserve">
+    <value>Konténerfuttató környezet</value>
+  </data>
+  <data name="PropertyControlledBy" xml:space="preserve">
+    <value>Vezérlő</value>
+  </data>
+  <data name="PropertyCreated" xml:space="preserve">
+    <value>Létrehozva</value>
+  </data>
+  <data name="PropertyDesiredReplicas" xml:space="preserve">
+    <value>Kívánt replikaszám</value>
+  </data>
+  <data name="PropertyDesiredScheduled" xml:space="preserve">
+    <value>Kívánt ütemezett</value>
+  </data>
+  <data name="PropertyExternalIPs" xml:space="preserve">
+    <value>Külső IP-címek</value>
+  </data>
+  <data name="PropertyExternalName" xml:space="preserve">
+    <value>Külső név</value>
+  </data>
+  <data name="PropertyExternalTrafficPolicy" xml:space="preserve">
+    <value>Külső forgalmi házirend</value>
+  </data>
+  <data name="PropertyHostIP" xml:space="preserve">
+    <value>Gazdagép IP-címe</value>
+  </data>
+  <data name="PropertyKernel" xml:space="preserve">
+    <value>Kernel</value>
+  </data>
+  <data name="PropertyLoadBalancer" xml:space="preserve">
+    <value>Terheléselosztó</value>
+  </data>
+  <data name="PropertyNode" xml:space="preserve">
+    <value>Csomópont</value>
+  </data>
+  <data name="PropertyNodeSelector" xml:space="preserve">
+    <value>Csomópont-szelektor</value>
+  </data>
+  <data name="PropertyOperatingSystem" xml:space="preserve">
+    <value>Operációs rendszer</value>
+  </data>
+  <data name="PropertyOwner" xml:space="preserve">
+    <value>Tulajdonos</value>
+  </data>
+  <data name="PropertyPodCIDR" xml:space="preserve">
+    <value>Pod CIDR</value>
+  </data>
+  <data name="PropertyPodIP" xml:space="preserve">
+    <value>Pod IP-címe</value>
+  </data>
+  <data name="PropertyPodIPs" xml:space="preserve">
+    <value>Pod IP-címei</value>
+  </data>
+  <data name="PropertyPorts" xml:space="preserve">
+    <value>Portok</value>
+  </data>
+  <data name="PropertyPriority" xml:space="preserve">
+    <value>Prioritás</value>
+  </data>
+  <data name="PropertyQoSClass" xml:space="preserve">
+    <value>QoS-osztály</value>
+  </data>
+  <data name="PropertyReady" xml:space="preserve">
+    <value>Kész</value>
+  </data>
+  <data name="PropertyReadyReplicas" xml:space="preserve">
+    <value>Kész replikák</value>
+  </data>
+  <data name="PropertyResourceVersion" xml:space="preserve">
+    <value>Erőforrás-verzió</value>
+  </data>
+  <data name="PropertyRestartPolicy" xml:space="preserve">
+    <value>Újraindítási házirend</value>
+  </data>
+  <data name="PropertyScheduling" xml:space="preserve">
+    <value>Ütemezés</value>
+  </data>
+  <data name="PropertySelector" xml:space="preserve">
+    <value>Szelektor</value>
+  </data>
+  <data name="PropertyServiceAccount" xml:space="preserve">
+    <value>Szolgáltatásfiók</value>
+  </data>
+  <data name="PropertySessionAffinity" xml:space="preserve">
+    <value>Munkamenet-affinitás</value>
+  </data>
+  <data name="PropertyStatus" xml:space="preserve">
+    <value>Állapot</value>
+  </data>
+  <data name="PropertyStrategy" xml:space="preserve">
+    <value>Stratégia</value>
+  </data>
+  <data name="PropertyTaints" xml:space="preserve">
+    <value>Taintek</value>
+  </data>
+  <data name="PropertyTolerations" xml:space="preserve">
+    <value>Toleranciák</value>
+  </data>
+  <data name="PropertyUpdatedReplicas" xml:space="preserve">
+    <value>Frissített replikák</value>
+  </data>
+  <data name="ProviderChoose" xml:space="preserve">
+    <value>Válasszon egy metrikaszolgáltatást a használati és előzmény-lekérdezések engedélyezéséhez.</value>
+  </data>
+  <data name="ProviderDiscoveryCanceled" xml:space="preserve">
+    <value>A metrikaszolgáltató felderítése megszakadt, vagy túllépte az időkorlátot.</value>
+  </data>
+  <data name="ProviderDiscoveryForbidden" xml:space="preserve">
+    <value>A metrikafelderítéshez szolgáltatáslistázási és proxy-hozzáférés szükséges.</value>
+  </data>
+  <data name="ProviderDiscoveryUnavailable" xml:space="preserve">
+    <value>A metrikaszolgáltatás-felderítés nem érhető el. Frissítsen az újrapróbálkozáshoz.</value>
+  </data>
+  <data name="ProviderLooking" xml:space="preserve">
+    <value>Klaszteren belüli metrikaszolgáltatás keresése.</value>
+  </data>
+  <data name="ProviderNoneFound" xml:space="preserve">
+    <value>Nem található Prometheus vagy VictoriaMetrics lekérdező szolgáltatás.</value>
+  </data>
+  <data name="ProviderWithTenant" xml:space="preserve">
+    <value>{service} · bérlő: {tenant}</value>
+  </data>
+  <data name="QosColumn" xml:space="preserve">
+    <value>QoS</value>
+  </data>
+  <data name="ReadyColumn" xml:space="preserve">
+    <value>Kész</value>
+  </data>
+  <data name="RedactedValue" xml:space="preserve">
+    <value>[kitakarva]</value>
+  </data>
+  <data name="RefreshResourcesName" xml:space="preserve">
+    <value>Kubernetes-erőforrások frissítése</value>
+  </data>
+  <data name="RefreshResourcesTooltip" xml:space="preserve">
+    <value>Erőforrások frissítése</value>
+  </data>
+  <data name="RelatedEventCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ehhez az erőforráshoz nincs jelentett esemény.} one {# kapcsolódó esemény} other {# kapcsolódó esemény}}</value>
+  </data>
+  <data name="RelatedResourceReplaced" xml:space="preserve">
+    <value>A kapcsolódó erőforrás le lett cserélve. Megnyitás előtt frissítsen.</value>
+  </data>
+  <data name="RemotePortName" xml:space="preserve">
+    <value>Távoli podport</value>
+  </data>
+  <data name="RemotePortWatermark" xml:space="preserve">
+    <value>Távoli podport, 1–65535</value>
+  </data>
+  <data name="ReplicaCountInvalid" xml:space="preserve">
+    <value>Adjon meg egy nemnegatív replikaszámot.</value>
+  </data>
+  <data name="ReplicasLabel" xml:space="preserve">
+    <value>Replikák</value>
+  </data>
+  <data name="ReplicasName" xml:space="preserve">
+    <value>Kívánt replikaszám</value>
+  </data>
+  <data name="RequestFailedError" xml:space="preserve">
+    <value>A klaszterkérés nem fejeződött be. Frissítsen az újrapróbálkozáshoz.</value>
+  </data>
+  <data name="RequestInputError" xml:space="preserve">
+    <value>Az Asura nem tudja elküldeni ezt a kérést. Ellenőrizze a megadott névteret és címkeszelektort, majd frissítsen.</value>
+  </data>
+  <data name="ResizeNavigatorName" xml:space="preserve">
+    <value>A Kubernetes-navigátor átméretezése</value>
+  </data>
+  <data name="ResourceApiUnavailable" xml:space="preserve">
+    <value>Ez az erőforrás-API nem érhető el a jelenlegi klaszterben.</value>
+  </data>
+  <data name="ResourceChangeInputError" xml:space="preserve">
+    <value>Az Asura nem tudja előkészíteni ezt a módosítást a kiválasztott erőforráshoz. Frissítsen, válassza ki az erőforrást, és próbálja újra.</value>
+  </data>
+  <data name="ResourceChangedDraftKept" xml:space="preserve">
+    <value>Az erőforrás megváltozott a szerveren. A piszkozata még az eredeti verziót tartalmazza; másolja ki, ha szükséges, majd vesse el a módosításait az aktuális erőforrás betöltéséhez.</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nincs erőforrás} one {# erőforrás} other {# erőforrás}}</value>
+  </data>
+  <data name="ResourceCountMore" xml:space="preserve">
+    <value>{count, plural, other {#+ erőforrás}}</value>
+  </data>
+  <data name="ResourceCountOf" xml:space="preserve">
+    <value>{shown, number} / {total, plural, one {# erőforrás} other {# erőforrás}}</value>
+  </data>
+  <data name="ResourceDetailsTitle" xml:space="preserve">
+    <value>Erőforrás részletei</value>
+  </data>
+  <data name="ResourceExpiredError" xml:space="preserve">
+    <value>A lista elavult. Frissítsen az újbóli betöltéshez.</value>
+  </data>
+  <data name="ResourceFilterName" xml:space="preserve">
+    <value>Kubernetes-erőforrások szűrése</value>
+  </data>
+  <data name="ResourceFilterWatermark" xml:space="preserve">
+    <value>Erőforrások szűrése</value>
+  </data>
+  <data name="ResourceGridName" xml:space="preserve">
+    <value>Kubernetes-erőforrások</value>
+  </data>
+  <data name="ResourceLimitReached" xml:space="preserve">
+    <value>Szűkítse a névteret vagy az erőforrástípust a további elemek megtekintéséhez</value>
+  </data>
+  <data name="ResourceTypeCSIDrivers" xml:space="preserve">
+    <value>CSI-illesztőprogramok</value>
+  </data>
+  <data name="ResourceTypeCSINodes" xml:space="preserve">
+    <value>CSI-csomópontok</value>
+  </data>
+  <data name="ResourceTypeClusterRoleBindings" xml:space="preserve">
+    <value>Klaszterszerepkör-kötések</value>
+  </data>
+  <data name="ResourceTypeClusterRoles" xml:space="preserve">
+    <value>Klaszterszerepkörök</value>
+  </data>
+  <data name="ResourceTypeConfigMaps" xml:space="preserve">
+    <value>ConfigMapek</value>
+  </data>
+  <data name="ResourceTypeCronJobs" xml:space="preserve">
+    <value>CronJobok</value>
+  </data>
+  <data name="ResourceTypeDaemonSets" xml:space="preserve">
+    <value>DaemonSetek</value>
+  </data>
+  <data name="ResourceTypeDeployments" xml:space="preserve">
+    <value>Deploymentek</value>
+  </data>
+  <data name="ResourceTypeEndpointSlices" xml:space="preserve">
+    <value>EndpointSlice-ok</value>
+  </data>
+  <data name="ResourceTypeEndpoints" xml:space="preserve">
+    <value>Végpontok</value>
+  </data>
+  <data name="ResourceTypeEvents" xml:space="preserve">
+    <value>Események</value>
+  </data>
+  <data name="ResourceTypeFilterName" xml:space="preserve">
+    <value>Kubernetes-erőforrástípusok szűrése</value>
+  </data>
+  <data name="ResourceTypeFilterWatermark" xml:space="preserve">
+    <value>Erőforrástípusok szűrése</value>
+  </data>
+  <data name="ResourceTypeHorizontalPodAutoscalers" xml:space="preserve">
+    <value>Horizontális pod-autoskálázók</value>
+  </data>
+  <data name="ResourceTypeIngressClasses" xml:space="preserve">
+    <value>Ingress-osztályok</value>
+  </data>
+  <data name="ResourceTypeIngresses" xml:space="preserve">
+    <value>Ingressek</value>
+  </data>
+  <data name="ResourceTypeJobs" xml:space="preserve">
+    <value>Jobok</value>
+  </data>
+  <data name="ResourceTypeLimitRanges" xml:space="preserve">
+    <value>Korláttartományok</value>
+  </data>
+  <data name="ResourceTypeNamespaces" xml:space="preserve">
+    <value>Névterek</value>
+  </data>
+  <data name="ResourceTypeNetworkPolicies" xml:space="preserve">
+    <value>Hálózati házirendek</value>
+  </data>
+  <data name="ResourceTypeNodes" xml:space="preserve">
+    <value>Csomópontok</value>
+  </data>
+  <data name="ResourceTypePersistentVolumeClaims" xml:space="preserve">
+    <value>Perzisztens kötetigények</value>
+  </data>
+  <data name="ResourceTypePersistentVolumes" xml:space="preserve">
+    <value>Perzisztens kötetek</value>
+  </data>
+  <data name="ResourceTypePodDisruptionBudgets" xml:space="preserve">
+    <value>Pod-megszakítási keretek</value>
+  </data>
+  <data name="ResourceTypePods" xml:space="preserve">
+    <value>Podok</value>
+  </data>
+  <data name="ResourceTypeReplicaSets" xml:space="preserve">
+    <value>ReplicaSetek</value>
+  </data>
+  <data name="ResourceTypeReplicationControllers" xml:space="preserve">
+    <value>Replikációs vezérlők</value>
+  </data>
+  <data name="ResourceTypeResourceQuotas" xml:space="preserve">
+    <value>Erőforráskvóták</value>
+  </data>
+  <data name="ResourceTypeRoleBindings" xml:space="preserve">
+    <value>Szerepkörkötések</value>
+  </data>
+  <data name="ResourceTypeRoles" xml:space="preserve">
+    <value>Szerepkörök</value>
+  </data>
+  <data name="ResourceTypeSecrets" xml:space="preserve">
+    <value>Titkok</value>
+  </data>
+  <data name="ResourceTypeServiceAccounts" xml:space="preserve">
+    <value>Szolgáltatásfiókok</value>
+  </data>
+  <data name="ResourceTypeServices" xml:space="preserve">
+    <value>Szolgáltatások</value>
+  </data>
+  <data name="ResourceTypeStatefulSets" xml:space="preserve">
+    <value>StatefulSetek</value>
+  </data>
+  <data name="ResourceTypeStorageClasses" xml:space="preserve">
+    <value>Tárolóosztályok</value>
+  </data>
+  <data name="ResourceTypeVolumeAttachments" xml:space="preserve">
+    <value>Kötetcsatolások</value>
+  </data>
+  <data name="ResourcesTitle" xml:space="preserve">
+    <value>Erőforrások</value>
+  </data>
+  <data name="ResponseTooLargeError" xml:space="preserve">
+    <value>A klaszter válasza túl nagy a megjelenítéshez. Szűkítse névtérrel vagy címkeszelektorral, majd frissítsen.</value>
+  </data>
+  <data name="RestartRolloutButton" xml:space="preserve">
+    <value>Rollout újraindítása</value>
+  </data>
+  <data name="RestartRolloutDescription" xml:space="preserve">
+    <value>Rollout újraindítása</value>
+  </data>
+  <data name="RestartsColumn" xml:space="preserve">
+    <value>Újraindítások</value>
+  </data>
+  <data name="ResultsLimited" xml:space="preserve">
+    <value>Korlátozott találatok</value>
+  </data>
+  <data name="ReuseValues" xml:space="preserve">
+    <value>Kiadás értékeinek újrafelhasználása</value>
+  </data>
+  <data name="ReviewCordon" xml:space="preserve">
+    <value>Cordon áttekintése</value>
+  </data>
+  <data name="ReviewDelete" xml:space="preserve">
+    <value>Törlés áttekintése</value>
+  </data>
+  <data name="ReviewHelmChange" xml:space="preserve">
+    <value>Helm-módosítás áttekintése</value>
+  </data>
+  <data name="ReviewRolloutRestart" xml:space="preserve">
+    <value>Rollout-újraindítás áttekintése</value>
+  </data>
+  <data name="ReviewScale" xml:space="preserve">
+    <value>Skálázás áttekintése</value>
+  </data>
+  <data name="ReviewStatusChanged" xml:space="preserve">
+    <value>A konfiguráció megváltozott. Csatlakozás előtt tekintse át a végpontot, a TLS-beállításokat és a hitelesítőadat-forrásokat.</value>
+  </data>
+  <data name="ReviewStatusContextsFound" xml:space="preserve">
+    <value>{count, plural, =0 {Nem található kontextus} one {# kontextus található} other {# kontextus található}}. Az áttekintés nem futtat hitelesítőadat-parancsokat, és nem csatlakozik.</value>
+  </data>
+  <data name="ReviewStatusInitial" xml:space="preserve">
+    <value>Tekintse át a fájlt egy kontextus kiválasztásához és a hitelesítés ellenőrzéséhez.</value>
+  </data>
+  <data name="ReviewUnavailable" xml:space="preserve">
+    <value>A konfiguráció áttekintése nem érhető el ebben a futtatási környezetben.</value>
+  </data>
+  <data name="ReviewUncordon" xml:space="preserve">
+    <value>Uncordon áttekintése</value>
+  </data>
+  <data name="RolesColumn" xml:space="preserve">
+    <value>Szerepkörök</value>
+  </data>
+  <data name="RollbackRevisionLabel" xml:space="preserve">
+    <value>Visszaállítási revízió</value>
+  </data>
+  <data name="RollbackRevisionName" xml:space="preserve">
+    <value>Helm visszaállítási revízió</value>
+  </data>
+  <data name="RunChartHooks" xml:space="preserve">
+    <value>Chart-hookok futtatása</value>
+  </data>
+  <data name="SampleLine" xml:space="preserve">
+    <value>{time} · Időablak: {window}</value>
+  </data>
+  <data name="SavedConnectionUnavailable" xml:space="preserve">
+    <value>A mentett Kubernetes-kapcsolat már nem érhető el.</value>
+  </data>
+  <data name="ScaleToReplicas" xml:space="preserve">
+    <value>{count, plural, one {Skálázás # replikára} other {Skálázás # replikára}}</value>
+  </data>
+  <data name="ScaleToReplicasTitle" xml:space="preserve">
+    <value>{count, plural, one {Skálázás # replikára} other {Skálázás # replikára}}</value>
+  </data>
+  <data name="SchedulingHeading" xml:space="preserve">
+    <value>Ütemezés</value>
+  </data>
+  <data name="SchedulingOutcomeUnknown" xml:space="preserve">
+    <value>Az ütemezés eredménye ismeretlen. Újrapróbálkozás előtt ellenőrizze a node-ot.</value>
+  </data>
+  <data name="ScreenConnectionMissing" xml:space="preserve">
+    <value>Hiányzik vagy le van tiltva · {name}</value>
+  </data>
+  <data name="SelectConnectionLabel" xml:space="preserve">
+    <value>Kapcsolat kiválasztása</value>
+  </data>
+  <data name="SelectResourcePrompt" xml:space="preserve">
+    <value>Válasszon ki egy erőforrást a megtekintéséhez.</value>
+  </data>
+  <data name="SelectedResourceDeleted" xml:space="preserve">
+    <value>A kiválasztott erőforrás törölve lett. A manifesztpiszkozat megmaradt, így kimásolhatja.</value>
+  </data>
+  <data name="ServerUnavailableError" xml:space="preserve">
+    <value>A klaszter API-kiszolgálója nem válaszolt. Ellenőrizze, hogy fut-e a klaszter, majd frissítsen.</value>
+  </data>
+  <data name="ServiceForwardChoiceLabel" xml:space="preserve">
+    <value>{pod} · Service {servicePort} → Pod {targetPort}</value>
+  </data>
+  <data name="ServiceForwardChoices" xml:space="preserve">
+    <value>{count, plural, one {# kész pod/port lehetőség} other {# kész pod/port lehetőség}}. Válassza ki a pontos célpontot.</value>
+  </data>
+  <data name="ServiceForwardChoicesFirstPage" xml:space="preserve">
+    <value>{count, plural, one {# kész pod/port lehetőség} other {# kész pod/port lehetőség}} · Csak az első oldal. Válassza ki a pontos célpontot.</value>
+  </data>
+  <data name="ServiceForwardName" xml:space="preserve">
+    <value>Service-továbbítás célpontja</value>
+  </data>
+  <data name="ServiceForwardWatermark" xml:space="preserve">
+    <value>Válasszon podot és célportot</value>
+  </data>
+  <data name="ServiceNoPorts" xml:space="preserve">
+    <value>Ez a Service nem deklarál portokat.</value>
+  </data>
+  <data name="ServiceNoReadyPods" xml:space="preserve">
+    <value>Egyetlen kész pod sem tesz közzé egyező TCP célportot ehhez a Service-hez.</value>
+  </data>
+  <data name="ServiceNoSelector" xml:space="preserve">
+    <value>Ennek a Service-nek nincs podszelektora. Porttovábbításhoz válassza ki közvetlenül a mögöttes podot.</value>
+  </data>
+  <data name="ServicePortWithNodePort" xml:space="preserve">
+    <value>{port} → {target}/{protocol} · Node {nodePort}</value>
+  </data>
+  <data name="ShellLabel" xml:space="preserve">
+    <value>Shell</value>
+  </data>
+  <data name="ShellName" xml:space="preserve">
+    <value>Pod shell futtatható fájlja</value>
+  </data>
+  <data name="ShowDryRunResult" xml:space="preserve">
+    <value>Dry run eredmény megjelenítése</value>
+  </data>
+  <data name="ShowForwardsName" xml:space="preserve">
+    <value>Aktív Kubernetes porttovábbítások megjelenítése</value>
+  </data>
+  <data name="ShowForwardsTooltip" xml:space="preserve">
+    <value>Aktív porttovábbítások megjelenítése</value>
+  </data>
+  <data name="ShowNamespaceTooltip" xml:space="preserve">
+    <value>{name} névtér megjelenítése</value>
+  </data>
+  <data name="ShowNodeTooltip" xml:space="preserve">
+    <value>{name} node megjelenítése</value>
+  </data>
+  <data name="ShowOwnerTooltip" xml:space="preserve">
+    <value>{owner} megjelenítése</value>
+  </data>
+  <data name="SomeKindsUnlisted" xml:space="preserve">
+    <value>Az Asura nem tudott listázni néhány erőforrástípust. Az elérhetők jelennek meg.</value>
+  </data>
+  <data name="StartForward" xml:space="preserve">
+    <value>Továbbítás indítása</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Kubernetes állapot</value>
+  </data>
+  <data name="StatusColumn" xml:space="preserve">
+    <value>Állapot</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Csatlakozva: {context}</value>
+  </data>
+  <data name="StatusConnectedWithProblem" xml:space="preserve">
+    <value>Csatlakozva ({context}) – probléma lépett fel</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Csatlakozás…</value>
+  </data>
+  <data name="StatusConnectingTo" xml:space="preserve">
+    <value>Csatlakozás: {context}…</value>
+  </data>
+  <data name="StatusLoadingKind" xml:space="preserve">
+    <value>{kind} betöltése…</value>
+  </data>
+  <data name="StatusNoConnection" xml:space="preserve">
+    <value>Nincs Kubernetes-kapcsolat</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Nincs csatlakozva: {context}</value>
+  </data>
+  <data name="StatusRequestNotSent" xml:space="preserve">
+    <value>A kérés nem lett elküldve</value>
+  </data>
+  <data name="StatusSelectConnection" xml:space="preserve">
+    <value>Válasszon egy mentett Kubernetes-kapcsolatot.</value>
+  </data>
+  <data name="StatusUnreachable" xml:space="preserve">
+    <value>Nem érhető el: „{context}”</value>
+  </data>
+  <data name="StopForward" xml:space="preserve">
+    <value>Továbbítás leállítása</value>
+  </data>
+  <data name="TableStatusAllNamespaces" xml:space="preserve">
+    <value>{resources} minden névtérben</value>
+  </data>
+  <data name="TableStatusCluster" xml:space="preserve">
+    <value>{resources} a teljes klaszterben</value>
+  </data>
+  <data name="TableStatusInNamespace" xml:space="preserve">
+    <value>{resources} ({namespaceName} névtér)</value>
+  </data>
+  <data name="TableStatusLive" xml:space="preserve">
+    <value>Élő</value>
+  </data>
+  <data name="TaintsColumn" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="TargetChangedError" xml:space="preserve">
+    <value>Az erőforrást lecserélték a klaszteren. A folytatás előtt válassza ki újra.</value>
+  </data>
+  <data name="TerminalContainerName" xml:space="preserve">
+    <value>Pod termináljának konténere</value>
+  </data>
+  <data name="TerminalHeading" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="TerminalHint" xml:space="preserve">
+    <value>Terminált nyit ebben a podban. A parancsok a kiválasztott konténerben futnak.</value>
+  </data>
+  <data name="TimestampUnavailable" xml:space="preserve">
+    <value>Időbélyeg nem érhető el</value>
+  </data>
+  <data name="ToggleNavigatorName" xml:space="preserve">
+    <value>Kubernetes navigátor megjelenítése vagy elrejtése</value>
+  </data>
+  <data name="ToggleNavigatorTooltip" xml:space="preserve">
+    <value>Navigátor megjelenítése vagy elrejtése</value>
+  </data>
+  <data name="TooManyRequestsError" xml:space="preserve">
+    <value>A klaszter leterhelt, és lassításra kérte az Asurát. Várjon egy pillanatot, majd frissítsen.</value>
+  </data>
+  <data name="UnauthorizedError" xml:space="preserve">
+    <value>A klaszter nem fogadta el a kapcsolat hitelesítő adatait. Jelentkezzen be újra a klaszter parancssori eszközével ott, ahol ez a munkaterület parancsokat futtat, majd frissítsen.</value>
+  </data>
+  <data name="UnavailableInEnvironment" xml:space="preserve">
+    <value>A Kubernetes nem érhető el ebben a munkaterületi futtatási környezetben.</value>
+  </data>
+  <data name="UncordonNodeButton" xml:space="preserve">
+    <value>Node uncordon</value>
+  </data>
+  <data name="UncordonReviewed" xml:space="preserve">
+    <value>Uncordon: {node}. A szerveroldali dry run sikeres volt.</value>
+  </data>
+  <data name="UnsupportedError" xml:space="preserve">
+    <value>Ez a klaszter vagy kapcsolat nem támogatja ezt a műveletet.</value>
+  </data>
+  <data name="UsageLine" xml:space="preserve">
+    <value>CPU {cpu} · Memória {memory}</value>
+  </data>
+  <data name="UsageValueUnavailable" xml:space="preserve">
+    <value>nem érhető el</value>
+  </data>
+  <data name="ValuesYamlLabel" xml:space="preserve">
+    <value>Values YAML</value>
+  </data>
+  <data name="ValuesYamlName" xml:space="preserve">
+    <value>Helm values YAML</value>
+  </data>
+  <data name="VersionColumn" xml:space="preserve">
+    <value>Verzió</value>
+  </data>
+</root>

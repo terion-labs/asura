@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AgentAnnouncementsName" xml:space="preserve">
+    <value>Meldingen van AI-agent</value>
+  </data>
+  <data name="AgentChooseTerminals" xml:space="preserve">
+    <value>{max, plural, one {Kies 1 terminal uit deze werkruimte.} other {Kies tussen 1 en # terminals uit deze werkruimte.}}</value>
+  </data>
+  <data name="AgentScopeActivePanel" xml:space="preserve">
+    <value>Actief paneel</value>
+  </data>
+  <data name="AgentScopeCurrentTab" xml:space="preserve">
+    <value>Huidig tabblad</value>
+  </data>
+  <data name="AgentScopeSelectedTerminals" xml:space="preserve">
+    <value>Geselecteerde terminals</value>
+  </data>
+  <data name="AgentScopeUnavailable" xml:space="preserve">
+    <value>Het geselecteerde bereik voor de agent is niet beschikbaar.</value>
+  </data>
+  <data name="AgentScopeWorkspace" xml:space="preserve">
+    <value>Werkruimte</value>
+  </data>
+  <data name="AgentSelectAtLeastOne" xml:space="preserve">
+    <value>Selecteer minstens één verbonden terminal voordat je verzendt.</value>
+  </data>
+  <data name="AgentSelectNoMore" xml:space="preserve">
+    <value>{max, plural, one {Selecteer maximaal # terminal.} other {Selecteer maximaal # terminals.}}</value>
+  </data>
+  <data name="AgentSelectedCount" xml:space="preserve">
+    <value>{count, plural, other {# geselecteerd}}</value>
+  </data>
+  <data name="AgentSelectionStale" xml:space="preserve">
+    <value>Een geselecteerde terminal is niet meer verbonden. Controleer de selectie voordat je verzendt.</value>
+  </data>
+  <data name="AgentTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, one {# terminal geselecteerd. De selectie wordt vergrendeld zodra de uitvoering start.} other {# terminals geselecteerd. De selectie wordt vergrendeld zodra de uitvoering start.}}</value>
+  </data>
+  <data name="AgentWorkingInPanel" xml:space="preserve">
+    <value>AI-agent actief in dit paneel</value>
+  </data>
+  <data name="AnsiBlack" xml:space="preserve">
+    <value>Zwart</value>
+  </data>
+  <data name="AnsiBlue" xml:space="preserve">
+    <value>Blauw</value>
+  </data>
+  <data name="AnsiCyan" xml:space="preserve">
+    <value>Cyaan</value>
+  </data>
+  <data name="AnsiGreen" xml:space="preserve">
+    <value>Groen</value>
+  </data>
+  <data name="AnsiMagenta" xml:space="preserve">
+    <value>Magenta</value>
+  </data>
+  <data name="AnsiRed" xml:space="preserve">
+    <value>Rood</value>
+  </data>
+  <data name="AnsiWhite" xml:space="preserve">
+    <value>Wit</value>
+  </data>
+  <data name="AnsiYellow" xml:space="preserve">
+    <value>Geel</value>
+  </data>
+  <data name="BackgroundColorInvalid" xml:space="preserve">
+    <value>Voer de achtergrondkleur in als zes hexadecimale cijfers, zoals #1E1E2E.</value>
+  </data>
+  <data name="BlankLine" xml:space="preserve">
+    <value>Lege regel</value>
+  </data>
+  <data name="CancelConnection" xml:space="preserve">
+    <value>Verbinding annuleren</value>
+  </data>
+  <data name="CancelReconnect" xml:space="preserve">
+    <value>Opnieuw verbinden annuleren</value>
+  </data>
+  <data name="CanceledDetail" xml:space="preserve">
+    <value>De terminal is nog niet verbonden. Probeer het opnieuw wanneer je klaar bent.</value>
+  </data>
+  <data name="CannotClearScrollback" xml:space="preserve">
+    <value>Deze terminal kan de scrollback niet wissen.</value>
+  </data>
+  <data name="CatalogKeymapMissing" xml:space="preserve">
+    <value>De geselecteerde terminal-keymap bestaat niet meer. Kies een andere keymap.</value>
+  </data>
+  <data name="ChooseConnectionToStart" xml:space="preserve">
+    <value>Kies een verbinding om een terminal te starten.</value>
+  </data>
+  <data name="ChooseFont" xml:space="preserve">
+    <value>Kies een lettertype.</value>
+  </data>
+  <data name="ChooseSavedConnection" xml:space="preserve">
+    <value>Kies een opgeslagen verbinding in de keuzelijst om dit tabblad te starten.</value>
+  </data>
+  <data name="ClipboardAllow" xml:space="preserve">
+    <value>Toestaan</value>
+  </data>
+  <data name="ClipboardDeny" xml:space="preserve">
+    <value>Weigeren</value>
+  </data>
+  <data name="ClipboardEmptyOrOff" xml:space="preserve">
+    <value>Het klembord is leeg, of het lezen van het klembord is voor deze terminal uitgeschakeld in Instellingen.</value>
+  </data>
+  <data name="ClipboardWriteDetail" xml:space="preserve">
+    <value>Het actieve terminalprogramma wil de tekst op je klembord vervangen.</value>
+  </data>
+  <data name="ClipboardWriteHeading" xml:space="preserve">
+    <value>Schrijven naar klembord toestaan?</value>
+  </data>
+  <data name="CloseFindTip" xml:space="preserve">
+    <value>Zoekbalk sluiten ({key})</value>
+  </data>
+  <data name="CommandNotAvailable" xml:space="preserve">
+    <value>Deze opdracht is niet beschikbaar in deze versie van Asura.</value>
+  </data>
+  <data name="CommandNotInTerminal" xml:space="preserve">
+    <value>{command} is nog niet beschikbaar in een terminal.</value>
+  </data>
+  <data name="CommandStatusName" xml:space="preserve">
+    <value>Status van terminalopdracht</value>
+  </data>
+  <data name="ConfigureAgentModels" xml:space="preserve">
+    <value>Configureer het primaire model, het compactiemodel en het titelmodel in de AI-instellingen.</value>
+  </data>
+  <data name="ConnectedDetail" xml:space="preserve">
+    <value>De terminalsessie is actief.</value>
+  </data>
+  <data name="ConnectedStatus" xml:space="preserve">
+    <value>Verbonden</value>
+  </data>
+  <data name="ConnectionCanceledStatus" xml:space="preserve">
+    <value>Verbinding geannuleerd</value>
+  </data>
+  <data name="ConnectionFailedStatus" xml:space="preserve">
+    <value>Verbinding mislukt</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Terminalverbinding mislukt</value>
+  </data>
+  <data name="ConnectionUnavailableStatus" xml:space="preserve">
+    <value>Verbinding niet beschikbaar</value>
+  </data>
+  <data name="ContainerShellName" xml:space="preserve">
+    <value>Containershell</value>
+  </data>
+  <data name="ContinuityCleanupPending" xml:space="preserve">
+    <value>Opschonen in behandeling</value>
+  </data>
+  <data name="ContinuityConnectionUnavailable" xml:space="preserve">
+    <value>De verbinding voor deze beheerde externe sessie is niet beschikbaar.</value>
+  </data>
+  <data name="ContinuityDetachedOrActive" xml:space="preserve">
+    <value>Losgekoppeld of actief</value>
+  </data>
+  <data name="ContinuityEnabled" xml:space="preserve">
+    <value>Continuïteit ingeschakeld</value>
+  </data>
+  <data name="ContinuityLoadFailed" xml:space="preserve">
+    <value>Asura kan de instellingen voor terminalcontinuïteit niet laden. Sluit Instellingen en open het opnieuw.</value>
+  </data>
+  <data name="ContinuitySaveFailed" xml:space="preserve">
+    <value>Asura kan de instellingen voor terminalcontinuïteit niet opslaan. Probeer het opnieuw.</value>
+  </data>
+  <data name="ContinuityUnavailable" xml:space="preserve">
+    <value>Terminalcontinuïteit niet beschikbaar</value>
+  </data>
+  <data name="ContrastAnsi" xml:space="preserve">
+    <value>{count, plural, one {# ANSI-kleur heeft een contrast lager dan 4,5:1 met de achtergrond} other {# ANSI-kleuren hebben een contrast lager dan 4,5:1 met de achtergrond}}</value>
+  </data>
+  <data name="ContrastCursor" xml:space="preserve">
+    <value>cursor is {ratio}:1; 3:1 wordt aanbevolen</value>
+  </data>
+  <data name="ContrastSelectedText" xml:space="preserve">
+    <value>geselecteerde tekst is {ratio}:1; 4,5:1 wordt aanbevolen</value>
+  </data>
+  <data name="ContrastSelectionEdge" xml:space="preserve">
+    <value>selectierand is {ratio}:1; 3:1 wordt aanbevolen</value>
+  </data>
+  <data name="ContrastText" xml:space="preserve">
+    <value>tekst is {ratio}:1; 4,5:1 wordt aanbevolen</value>
+  </data>
+  <data name="ContrastWarning" xml:space="preserve">
+    <value>Contrastwaarschuwing: {warnings}.</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Gekopieerd</value>
+  </data>
+  <data name="CopyModeHint" xml:space="preserve">
+    <value>Kopieermodus: {up} {down} verplaatsen  ·  {selectUp} {selectDown} regels selecteren  ·  {copyKey} kopiëren  ·  {exitKey} afsluiten</value>
+  </data>
+  <data name="CopyModeOff" xml:space="preserve">
+    <value>Kopieermodus uit</value>
+  </data>
+  <data name="CopyModeOn" xml:space="preserve">
+    <value>Kopieermodus. {line}</value>
+  </data>
+  <data name="CopyTurnedOff" xml:space="preserve">
+    <value>Kopiëren naar het klembord is voor deze terminal uitgeschakeld in Instellingen.</value>
+  </data>
+  <data name="CredentialDeliveryUnavailable" xml:space="preserve">
+    <value>Overdracht van inloggegevens niet beschikbaar</value>
+  </data>
+  <data name="CredentialDeliveryUnavailableDetail" xml:space="preserve">
+    <value>Het opgeslagen wachtwoord is klaar, maar deze versie van Asura kan het niet aan een SSH-terminal doorgeven zonder het zichtbaar te maken. Bij het testen van de verbinding in Instellingen wordt er nog wel mee ingelogd.</value>
+  </data>
+  <data name="CursorColorInvalid" xml:space="preserve">
+    <value>Voer de cursorkleur in als zes hexadecimale cijfers, zoals #1E1E2E.</value>
+  </data>
+  <data name="DismissWithEscape" xml:space="preserve">
+    <value>Verberg het paneel met de algemene sneltoets, {closeKey} of Escape.</value>
+  </data>
+  <data name="DismissWithoutEscape" xml:space="preserve">
+    <value>Verberg het paneel met de algemene sneltoets of {closeKey}. Escape gaat naar de terminal.</value>
+  </data>
+  <data name="DisplayActiveWindow" xml:space="preserve">
+    <value>Actief venster</value>
+  </data>
+  <data name="DisplayAsuraWindow" xml:space="preserve">
+    <value>Asura-venster</value>
+  </data>
+  <data name="DisplayPrimary" xml:space="preserve">
+    <value>Hoofdscherm</value>
+  </data>
+  <data name="FindInTerminalName" xml:space="preserve">
+    <value>Zoeken in terminal</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>Resultaat {ordinal, number} van {count, number}</value>
+  </data>
+  <data name="FindMatchOrdinalTruncated" xml:space="preserve">
+    <value>Resultaat {ordinal, number} van {count, number} (zoekopdracht afgekapt)</value>
+  </data>
+  <data name="FindNextTip" xml:space="preserve">
+    <value>Volgend resultaat ({key} of {returnKey})</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Geen resultaten</value>
+  </data>
+  <data name="FindNoMatchesInPart" xml:space="preserve">
+    <value>Geen resultaten in het doorzochte gedeelte</value>
+  </data>
+  <data name="FindNotAvailable" xml:space="preserve">
+    <value>Zoeken is niet beschikbaar voor deze terminal.</value>
+  </data>
+  <data name="FindPreviousTip" xml:space="preserve">
+    <value>Vorig resultaat ({key} of {returnKey})</value>
+  </data>
+  <data name="FindQueryTooLong" xml:space="preserve">
+    <value>{count, plural, one {Zoeken is beperkt tot # teken.} other {Zoeken is beperkt tot # tekens.}}</value>
+  </data>
+  <data name="FindResultName" xml:space="preserve">
+    <value>Zoekresultaat</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Zoeken…</value>
+  </data>
+  <data name="FindUnavailable" xml:space="preserve">
+    <value>Zoeken is niet beschikbaar voor deze terminal.</value>
+  </data>
+  <data name="FindWatermark" xml:space="preserve">
+    <value>Zoeken</value>
+  </data>
+  <data name="FontNameOneLine" xml:space="preserve">
+    <value>De naam van een lettertype moet op één regel passen. Kies het lettertype opnieuw.</value>
+  </data>
+  <data name="FontSizeRange" xml:space="preserve">
+    <value>Kies een lettergrootte van 6 tot 96 punten.</value>
+  </data>
+  <data name="HideQuickTerminal" xml:space="preserve">
+    <value>Quick Terminal verbergen</value>
+  </data>
+  <data name="InteractiveTerminalHelp" xml:space="preserve">
+    <value>Terminalinvoer en -uitvoer voor het actieve paneel. Statuswijzigingen van de terminal worden rustig aangekondigd.</value>
+  </data>
+  <data name="InteractiveTerminalName" xml:space="preserve">
+    <value>Interactieve terminal</value>
+  </data>
+  <data name="KeySequenceUnassigned" xml:space="preserve">
+    <value>Deze toetscombinatie is niet aan een opdracht toegewezen.</value>
+  </data>
+  <data name="KeymapMissing" xml:space="preserve">
+    <value>{name} (ontbreekt)</value>
+  </data>
+  <data name="LeaveCopyModeToType" xml:space="preserve">
+    <value>Verlaat de kopieermodus om te typen of te plakken in de terminal.</value>
+  </data>
+  <data name="LineHeightRange" xml:space="preserve">
+    <value>Kies een regelhoogte van 0,8 tot 3.</value>
+  </data>
+  <data name="LinkAddressName" xml:space="preserve">
+    <value>Linkadres</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>Scrollback wissen</value>
+  </data>
+  <data name="MenuFind" xml:space="preserve">
+    <value>Zoeken…</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>Omlaag splitsen</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>Naar rechts splitsen</value>
+  </data>
+  <data name="MillisecondsUnit" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="MultiplexerAlreadyEnded" xml:space="preserve">
+    <value>De externe multiplexersessie was al beëindigd.</value>
+  </data>
+  <data name="MultiplexerSshOnly" xml:space="preserve">
+    <value>Alleen SSH-terminals kunnen beheerde multiplexersessies hosten.</value>
+  </data>
+  <data name="MultiplexerTerminated" xml:space="preserve">
+    <value>De externe multiplexersessie is beëindigd.</value>
+  </data>
+  <data name="MultiplexerUnreachable" xml:space="preserve">
+    <value>Kan de externe sessie niet bereiken. Asura probeert opnieuw op te schonen vanuit Beheerde externe sessies.</value>
+  </data>
+  <data name="NewLinesEndingWith" xml:space="preserve">
+    <value>{count, plural, one {# nieuwe regel, eindigend op: {text}} other {# nieuwe regels, eindigend op: {text}}}</value>
+  </data>
+  <data name="NextMatch" xml:space="preserve">
+    <value>Volgend resultaat</value>
+  </data>
+  <data name="NoConnectedTerminals" xml:space="preserve">
+    <value>Er zijn geen verbonden terminalsessies beschikbaar in Quick Terminal.</value>
+  </data>
+  <data name="NoConnection" xml:space="preserve">
+    <value>Geen verbinding</value>
+  </data>
+  <data name="NoProfileToEdit" xml:space="preserve">
+    <value>Er is geen terminalprofiel beschikbaar om te bewerken.</value>
+  </data>
+  <data name="NoSelection" xml:space="preserve">
+    <value>Er is geen terminaltekst geselecteerd.</value>
+  </data>
+  <data name="NoSelectionMouse" xml:space="preserve">
+    <value>Er is geen terminaltekst geselecteerd. Houd Shift ingedrukt tijdens het slepen als het actieve programma de muis afhandelt.</value>
+  </data>
+  <data name="NotReadyToSelect" xml:space="preserve">
+    <value>De terminal is nog niet klaar om tekst te selecteren.</value>
+  </data>
+  <data name="NothingToCopy" xml:space="preserve">
+    <value>Niets om te kopiëren</value>
+  </data>
+  <data name="OpenLinkName" xml:space="preserve">
+    <value>Link openen</value>
+  </data>
+  <data name="OpenLinkPrompt" xml:space="preserve">
+    <value>Deze link openen?</value>
+  </data>
+  <data name="OpenTerminalBeforeAgent" xml:space="preserve">
+    <value>Open een terminal voordat je een verzoek naar de agent stuurt.</value>
+  </data>
+  <data name="OutputName" xml:space="preserve">
+    <value>Terminaluitvoer</value>
+  </data>
+  <data name="OutputReadOnly" xml:space="preserve">
+    <value>Terminaluitvoer is alleen-lezen. Typ om invoer naar de sessie te sturen.</value>
+  </data>
+  <data name="PaletteInvalid" xml:space="preserve">
+    <value>Voer geldige zescijferige RGB-waarden in voordat je dit palet opslaat.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Terminalsessie: {status}</value>
+  </data>
+  <data name="PinAgentPanel" xml:space="preserve">
+    <value>Vastzetten aan de indeling van Quick Terminal</value>
+  </data>
+  <data name="PlanReadyDetail" xml:space="preserve">
+    <value>Het verbindingsplan is gereed.</value>
+  </data>
+  <data name="PlatformDefaults" xml:space="preserve">
+    <value>Platformstandaarden</value>
+  </data>
+  <data name="PrepareFailedDetail" xml:space="preserve">
+    <value>Asura kan de verbinding niet voorbereiden. Probeer het opnieuw.</value>
+  </data>
+  <data name="PreparingConnection" xml:space="preserve">
+    <value>Verbinding voorbereiden…</value>
+  </data>
+  <data name="PreparingConnectionStatus" xml:space="preserve">
+    <value>Verbinding voorbereiden</value>
+  </data>
+  <data name="PreparingQuickTerminal" xml:space="preserve">
+    <value>Quick Terminal voorbereiden</value>
+  </data>
+  <data name="PreviousMatch" xml:space="preserve">
+    <value>Vorig resultaat</value>
+  </data>
+  <data name="ProceedWithoutContinuity" xml:space="preserve">
+    <value>Doorgaan zonder continuïteit</value>
+  </data>
+  <data name="ProfileSaveRefused" xml:space="preserve">
+    <value>Asura kan het terminalprofiel niet opslaan met deze instellingen. Controleer het lettertype, de groottes en de kleuren en probeer het opnieuw.</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Terminal voorbereiden</value>
+  </data>
+  <data name="ProgressCompleted" xml:space="preserve">
+    <value>Verbinding voorbereid</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Eindpunt testen</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Verbinding valideren</value>
+  </data>
+  <data name="QuickTerminal" xml:space="preserve">
+    <value>Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalActivationDescription" xml:space="preserve">
+    <value>De sneltoets waarmee je Quick Terminal vanuit elke app toont of verbergt.</value>
+  </data>
+  <data name="QuickTerminalActivationHeading" xml:space="preserve">
+    <value>Activering</value>
+  </data>
+  <data name="QuickTerminalAnimateDescription" xml:space="preserve">
+    <value>Schuif het paneel in en uit in plaats van het direct te tonen.</value>
+  </data>
+  <data name="QuickTerminalAnimateLabel" xml:space="preserve">
+    <value>Uitklapmenu animeren</value>
+  </data>
+  <data name="QuickTerminalAnimateName" xml:space="preserve">
+    <value>Quick Terminal animeren</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationDescription" xml:space="preserve">
+    <value>Duur van de schuifanimatie in milliseconden als beweging is ingeschakeld.</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationLabel" xml:space="preserve">
+    <value>Animatieduur</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationName" xml:space="preserve">
+    <value>Animatieduur van Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalBackgroundDescription" xml:space="preserve">
+    <value>Hoeveel van het bureaublad zichtbaar is door Quick Terminal heen.</value>
+  </data>
+  <data name="QuickTerminalBackgroundHeading" xml:space="preserve">
+    <value>Achtergrond</value>
+  </data>
+  <data name="QuickTerminalBlurNote" xml:space="preserve">
+    <value>Sommige platforms ondersteunen alleen vervaging aan of uit, dus past Asura de opgeslagen straal toe op het dichtstbijzijnde ondersteunde niveau.</value>
+  </data>
+  <data name="QuickTerminalConnectFailed" xml:space="preserve">
+    <value>Asura kan Quick Terminal niet verbinden. Controleer de verbinding in Instellingen en probeer het opnieuw.</value>
+  </data>
+  <data name="QuickTerminalDisplayDescription" xml:space="preserve">
+    <value>Kies welk scherm het paneel toont en hoeveel van het werkgebied het beslaat.</value>
+  </data>
+  <data name="QuickTerminalDisplayHeading" xml:space="preserve">
+    <value>Scherm en grootte</value>
+  </data>
+  <data name="QuickTerminalDisplayName" xml:space="preserve">
+    <value>Scherm voor Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalEscapeHides" xml:space="preserve">
+    <value>Escape verbergt Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalEscapeHidesDescription" xml:space="preserve">
+    <value>Sluit het paneel met Escape. Als dit uitstaat, gaat Escape naar het programma in de terminal, zoals vim of less.</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutLabel" xml:space="preserve">
+    <value>Algemene sneltoets</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutName" xml:space="preserve">
+    <value>Algemene sneltoets voor Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalHeightDescription" xml:space="preserve">
+    <value>Percentage van het werkgebied van het geselecteerde scherm.</value>
+  </data>
+  <data name="QuickTerminalHeightLabel" xml:space="preserve">
+    <value>Paneelhoogte</value>
+  </data>
+  <data name="QuickTerminalHeightName" xml:space="preserve">
+    <value>Paneelhoogte van Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossDescription" xml:space="preserve">
+    <value>Sluit het paneel wanneer de focus naar een andere applicatie verschuift.</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossLabel" xml:space="preserve">
+    <value>Verbergen bij focusverlies</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossName" xml:space="preserve">
+    <value>Quick Terminal verbergen bij focusverlies</value>
+  </data>
+  <data name="QuickTerminalKeepSessionDescription" xml:space="preserve">
+    <value>Behoud de terminal en scrollback tussen het openen door. Als je dit uitzet, wordt de volgende keer een nieuwe shell gestart.</value>
+  </data>
+  <data name="QuickTerminalKeepSessionLabel" xml:space="preserve">
+    <value>Terminalsessie behouden</value>
+  </data>
+  <data name="QuickTerminalKeepSessionName" xml:space="preserve">
+    <value>Sessie van Quick Terminal behouden</value>
+  </data>
+  <data name="QuickTerminalMotionDescription" xml:space="preserve">
+    <value>Bepaal hoe het paneel verschijnt, verdwijnt en de terminalsessie behoudt.</value>
+  </data>
+  <data name="QuickTerminalMotionHeading" xml:space="preserve">
+    <value>Beweging en gedrag</value>
+  </data>
+  <data name="QuickTerminalOpacityDescription" xml:space="preserve">
+    <value>Dekking van de terminalachtergrond; tekst, cursor en bedieningselementen blijven scherp.</value>
+  </data>
+  <data name="QuickTerminalOpacityLabel" xml:space="preserve">
+    <value>Achtergronddekking</value>
+  </data>
+  <data name="QuickTerminalOpacityName" xml:space="preserve">
+    <value>Achtergronddekking van Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalPageDescription" xml:space="preserve">
+    <value>Een algemene uitklapterminal die altijd één toetsaanslag verwijderd is. Stel in waar deze verschijnt en hoe deze zich gedraagt.</value>
+  </data>
+  <data name="QuickTerminalReduceMotionDescription" xml:space="preserve">
+    <value>Schuifanimatie uitschakelen, zelfs als animatie is ingeschakeld.</value>
+  </data>
+  <data name="QuickTerminalReduceMotionLabel" xml:space="preserve">
+    <value>Beweging verminderen</value>
+  </data>
+  <data name="QuickTerminalReduceMotionName" xml:space="preserve">
+    <value>Beweging van Quick Terminal verminderen</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartDescription" xml:space="preserve">
+    <value>Open tabbladen van Quick Terminal en hun verbindingen opnieuw bij het opstarten van Asura, net als sessieherstel in het hoofdvenster.</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartLabel" xml:space="preserve">
+    <value>Herstellen bij opstarten</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartName" xml:space="preserve">
+    <value>Quick Terminal herstellen bij opstarten</value>
+  </data>
+  <data name="QuickTerminalSaveRefused" xml:space="preserve">
+    <value>Asura kan de instellingen van Quick Terminal niet opslaan. Controleer de sneltoets, hoogte en dekking en probeer het opnieuw.</value>
+  </data>
+  <data name="QuickTerminalSettingsUnavailable" xml:space="preserve">
+    <value>Instellingen van Quick Terminal zijn niet beschikbaar.</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayDescription" xml:space="preserve">
+    <value>Actief venster volgt de app op de voorgrond, of Asura waar dat niet mogelijk is. Asura-venster volgt Asura. Hoofdscherm gebruikt altijd het primaire scherm.</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayLabel" xml:space="preserve">
+    <value>Tonen op scherm</value>
+  </data>
+  <data name="QuickTerminalStartFailed" xml:space="preserve">
+    <value>Quick Terminal kan niet starten. Verberg het paneel en toon het opnieuw.</value>
+  </data>
+  <data name="QuickTerminalTabsName" xml:space="preserve">
+    <value>Tabbladen van Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalTranslucencyDescription" xml:space="preserve">
+    <value>Gebruik het doorschijnende materiaal van het systeem zodat het bureaublad door de terminal heen schijnt. Het platform bepaalt de mate van vervaging.</value>
+  </data>
+  <data name="QuickTerminalTranslucencyLabel" xml:space="preserve">
+    <value>Doorschijnendheid</value>
+  </data>
+  <data name="QuickTerminalTranslucencyName" xml:space="preserve">
+    <value>Doorschijnendheid van Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalUnavailable" xml:space="preserve">
+    <value>Quick Terminal niet beschikbaar</value>
+  </data>
+  <data name="ReconnectAttempting" xml:space="preserve">
+    <value>Opnieuw verbinden {attempt}/{maximum} bezig</value>
+  </data>
+  <data name="ReconnectCanceled" xml:space="preserve">
+    <value>Automatisch opnieuw verbinden geannuleerd</value>
+  </data>
+  <data name="ReconnectCanceledStatus" xml:space="preserve">
+    <value>Opnieuw verbinden geannuleerd</value>
+  </data>
+  <data name="ReconnectConnected" xml:space="preserve">
+    <value>Verbinding hersteld</value>
+  </data>
+  <data name="ReconnectExhausted" xml:space="preserve">
+    <value>Alle pogingen om automatisch opnieuw te verbinden zijn mislukt</value>
+  </data>
+  <data name="ReconnectExhaustedDetail" xml:space="preserve">
+    <value>Alle automatische pogingen om opnieuw te verbinden zijn mislukt.</value>
+  </data>
+  <data name="ReconnectWaiting" xml:space="preserve">
+    <value>Opnieuw verbinden {attempt}/{maximum} over {seconds} s</value>
+  </data>
+  <data name="ReconnectWaitingForSession" xml:space="preserve">
+    <value>Wachten op de opnieuw verbonden terminal</value>
+  </data>
+  <data name="RecordQuickTerminalShortcutName" xml:space="preserve">
+    <value>Algemene sneltoets voor Quick Terminal opnemen</value>
+  </data>
+  <data name="RecordShortcut" xml:space="preserve">
+    <value>Opnemen…</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Installeer het programma dat deze verbinding nodig heeft en probeer het opnieuw.</value>
+  </data>
+  <data name="RecoveryMultiplexerMissing" xml:space="preserve">
+    <value>Kies Doorgaan zonder continuïteit om een gewone terminal te openen en tmux of GNU Screen op de externe host te installeren. Open daarna een nieuwe terminal om continuïteit te gebruiken. Doorgaan zonder continuïteit geldt alleen voor dit tabblad. De werkruimte-instelling blijft ongewijzigd.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Controleer de aanmeldinstellingen voor deze verbinding en probeer het opnieuw.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Bewerk de verbinding om een actieve container te kiezen.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Bewerk de verbinding om een geïnstalleerde WSL-distributie te kiezen.</value>
+  </data>
+  <data name="RecoverySessionMissing" xml:space="preserve">
+    <value>Sluit dit mislukte tabblad en open de verbinding opnieuw om een nieuwe sessie te starten. Doorgaan zonder continuïteit geldt alleen voor dit tabblad. De werkruimte-instelling blijft ongewijzigd.</value>
+  </data>
+  <data name="ResizeQuickTerminalName" xml:space="preserve">
+    <value>Formaat van Quick Terminal wijzigen</value>
+  </data>
+  <data name="ResizeQuickTerminalTooltip" xml:space="preserve">
+    <value>Sleep om het formaat van Quick Terminal te wijzigen</value>
+  </data>
+  <data name="RestoredConnectionGone" xml:space="preserve">
+    <value>De herstelde verbinding is niet meer beschikbaar. Kies een andere verbinding.</value>
+  </data>
+  <data name="RetryConnection" xml:space="preserve">
+    <value>Opnieuw verbinden</value>
+  </data>
+  <data name="SavedSessionUnavailable" xml:space="preserve">
+    <value>Opgeslagen terminalsessie niet beschikbaar</value>
+  </data>
+  <data name="ScrollbackRange" xml:space="preserve">
+    <value>Kies een scrollbacklengte van 0 tot 10.000.000 regels.</value>
+  </data>
+  <data name="SecretBrokerRequired" xml:space="preserve">
+    <value>Deze verbinding vereist geheime overdracht van gegevens, wat pas beschikbaar is nadat de beveiligde credential-broker is geïnstalleerd.</value>
+  </data>
+  <data name="SelectionColorInvalid" xml:space="preserve">
+    <value>Voer de selectiekleur in als zes hexadecimale cijfers, zoals #1E1E2E.</value>
+  </data>
+  <data name="SessionClosedStatus" xml:space="preserve">
+    <value>Terminalsessie gesloten.</value>
+  </data>
+  <data name="SessionEndedStatus" xml:space="preserve">
+    <value>Sessie beëindigd</value>
+  </data>
+  <data name="SessionInputFailed" xml:space="preserve">
+    <value>Asura kan geen invoer naar deze terminal sturen. Als de verbinding niet wordt hersteld, sluit je het tabblad en open je een nieuwe terminal.</value>
+  </data>
+  <data name="SessionIsClosed" xml:space="preserve">
+    <value>De terminalsessie is gesloten.</value>
+  </data>
+  <data name="SessionOutputFailed" xml:space="preserve">
+    <value>Asura ontvangt geen uitvoer meer van deze terminal. Als de verbinding niet wordt hersteld, sluit je het tabblad en open je een nieuwe terminal.</value>
+  </data>
+  <data name="SessionSshEnded" xml:space="preserve">
+    <value>De SSH-sessie is beëindigd.</value>
+  </data>
+  <data name="SessionSshEndedNormally" xml:space="preserve">
+    <value>De SSH-sessie is normaal beëindigd.</value>
+  </data>
+  <data name="SessionSshExited" xml:space="preserve">
+    <value>Het OpenSSH-proces is afgesloten.</value>
+  </data>
+  <data name="SessionSshExitedWithCode" xml:space="preserve">
+    <value>Het OpenSSH-proces is afgesloten met code {code}.</value>
+  </data>
+  <data name="SessionTerminalExited" xml:space="preserve">
+    <value>Het terminalproces is afgesloten.</value>
+  </data>
+  <data name="SessionTerminalExitedWithCode" xml:space="preserve">
+    <value>Het terminalproces is afgesloten met code {code}.</value>
+  </data>
+  <data name="ShortcutBackendUnsupported" xml:space="preserve">
+    <value>Algemene sneltoetsen voor Quick Terminal zijn niet beschikbaar op deze bureaublad-backend.</value>
+  </data>
+  <data name="ShortcutEmpty" xml:space="preserve">
+    <value>Voer een sneltoets in voor Quick Terminal, bijvoorbeeld {example}.</value>
+  </data>
+  <data name="ShortcutInUse" xml:space="preserve">
+    <value>Een andere app gebruikt deze sneltoets al.</value>
+  </data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve">
+    <value>Gebruik minstens één modificatietoets bij de toets, bijvoorbeeld {example}.</value>
+  </data>
+  <data name="ShortcutNotChecked" xml:space="preserve">
+    <value>De registratie van de sneltoets is nog niet gecontroleerd.</value>
+  </data>
+  <data name="ShortcutNotPassed" xml:space="preserve">
+    <value>De sneltoets kan niet veilig aan de terminal worden doorgegeven.</value>
+  </data>
+  <data name="ShortcutPending" xml:space="preserve">
+    <value>Wachten op de rest van de terminalsneltoets.</value>
+  </data>
+  <data name="ShortcutRegistered" xml:space="preserve">
+    <value>{shortcut} is algemeen geregistreerd.</value>
+  </data>
+  <data name="ShortcutRegistrationFailed" xml:space="preserve">
+    <value>Asura kan {shortcut} niet instellen als algemene sneltoets. {reason} Quick Terminal heeft geen algemene sneltoets totdat je een andere kiest. Toon het paneel ondertussen via het menu Weergave.</value>
+  </data>
+  <data name="ShortcutReservedByMenu" xml:space="preserve">
+    <value>{shortcut} is de menusneltoets van Asura voor {owner}. Een algemene sneltoets neemt deze over van het menu, dus kies een andere sneltoets.</value>
+  </data>
+  <data name="ShortcutReservedBySystem" xml:space="preserve">
+    <value>{shortcut} is gereserveerd door macOS voor {owner}. Een algemene sneltoets neemt deze over van elke app, dus kies een andere sneltoets.</value>
+  </data>
+  <data name="ShortcutTimedOut" xml:space="preserve">
+    <value>Er is een time-out opgetreden voor de sneltoets, waardoor deze niet veilig aan de terminal kon worden doorgegeven.</value>
+  </data>
+  <data name="ShortcutUnreadable" xml:space="preserve">
+    <value>Voer één toets in met minstens één modificatietoets, bijvoorbeeld {example}.</value>
+  </data>
+  <data name="ShortcutWaylandUnsupported" xml:space="preserve">
+    <value>Algemene sneltoetsen voor Quick Terminal vereisen een X11-sessie; deze Wayland-compositor biedt geen veilig protocol voor algemene sneltoetsen aan Asura.</value>
+  </data>
+  <data name="ShortcutWindowsNotGlobal" xml:space="preserve">
+    <value>Windows kan deze sneltoets niet als algemene sneltoets gebruiken. Kies een andere.</value>
+  </data>
+  <data name="ShortcutWindowsRejected" xml:space="preserve">
+    <value>Windows heeft deze sneltoets geweigerd. Kies een andere.</value>
+  </data>
+  <data name="ShortcutWindowsRejectedRetry" xml:space="preserve">
+    <value>Windows heeft deze sneltoets geweigerd. Probeer het opnieuw of kies een andere.</value>
+  </data>
+  <data name="ShortcutX11DisplayUnavailable" xml:space="preserve">
+    <value>Algemene sneltoetsen voor Quick Terminal vereisen een toegankelijke X11 DISPLAY.</value>
+  </data>
+  <data name="ShortcutX11NotGlobal" xml:space="preserve">
+    <value>Het venstersysteem kan deze sneltoets niet als algemene sneltoets gebruiken. Kies een andere.</value>
+  </data>
+  <data name="ShortcutX11Rejected" xml:space="preserve">
+    <value>Het venstersysteem heeft deze sneltoets geweigerd. Kies een andere.</value>
+  </data>
+  <data name="ShortcutX11RejectedRetry" xml:space="preserve">
+    <value>Het venstersysteem heeft deze sneltoets geweigerd. Probeer het opnieuw of kies een andere.</value>
+  </data>
+  <data name="Starting" xml:space="preserve">
+    <value>Terminal starten</value>
+  </data>
+  <data name="StartingReconnected" xml:space="preserve">
+    <value>Opnieuw verbonden terminal starten</value>
+  </data>
+  <data name="StartingTerminal" xml:space="preserve">
+    <value>Terminal starten</value>
+  </data>
+  <data name="StartupCommandsAuditUnavailable" xml:space="preserve">
+    <value>De opstartopdrachten zijn niet verzonden omdat het auditlogboek niet beschikbaar is.</value>
+  </data>
+  <data name="StartupCommandsCanceled" xml:space="preserve">
+    <value>Het verzenden van de opgeslagen opstartopdrachten is geannuleerd.</value>
+  </data>
+  <data name="StartupCommandsNotAcknowledged" xml:space="preserve">
+    <value>De terminal heeft de opgeslagen opstartopdrachten niet bevestigd. Asura probeert dezelfde reeks opnieuw.</value>
+  </data>
+  <data name="StartupCommandsRejected" xml:space="preserve">
+    <value>De actieve terminal heeft de opgeslagen opstartopdrachten geweigerd.</value>
+  </data>
+  <data name="StartupCommandsSentAuditFailed" xml:space="preserve">
+    <value>De opstartopdrachten zijn verzonden, maar het auditrecord kon niet worden opgeslagen. Ze worden niet opnieuw verzonden.</value>
+  </data>
+  <data name="StatusAlternateScreen" xml:space="preserve">
+    <value>alternatief scherm</value>
+  </data>
+  <data name="StatusCopyMode" xml:space="preserve">
+    <value>kopieermodus</value>
+  </data>
+  <data name="StatusExited" xml:space="preserve">
+    <value>Afgesloten</value>
+  </data>
+  <data name="StatusFind" xml:space="preserve">
+    <value>zoekopdracht ''{query}'', {status}</value>
+  </data>
+  <data name="StatusInputReady" xml:space="preserve">
+    <value>invoer gereed</value>
+  </data>
+  <data name="StatusInputUnavailable" xml:space="preserve">
+    <value>invoer niet beschikbaar</value>
+  </data>
+  <data name="StatusLive" xml:space="preserve">
+    <value>Actief</value>
+  </data>
+  <data name="StatusNormalScreen" xml:space="preserve">
+    <value>normaal scherm</value>
+  </data>
+  <data name="StatusSize" xml:space="preserve">
+    <value>{rows, plural, one {# rij} other {# rijen}} bij {columns, plural, one {# kolom} other {# kolommen}}</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Wordt gestart</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Gestopt</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Wachten</value>
+  </data>
+  <data name="SurfaceHelp" xml:space="preserve">
+    <value>De tekst van de terminal is de waarde ervan. Nieuwe uitvoer wordt aangekondigd zodra deze binnenkomt. Open de kopieermodus om de uitvoer regel voor regel te bekijken met de pijltoetsen.</value>
+  </data>
+  <data name="TabOpenFailed" xml:space="preserve">
+    <value>Quick Terminal kan dit tabblad niet openen. Sluit het en probeer het opnieuw.</value>
+  </data>
+  <data name="TerminalAccessibleName" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="TerminalBellModeDisabled" xml:space="preserve">
+    <value>Uitgeschakeld</value>
+  </data>
+  <data name="TerminalBellModeSystem" xml:space="preserve">
+    <value>Systeem</value>
+  </data>
+  <data name="TerminalBellModeSystemAndVisual" xml:space="preserve">
+    <value>Systeem en visueel</value>
+  </data>
+  <data name="TerminalBellModeVisual" xml:space="preserve">
+    <value>Visueel</value>
+  </data>
+  <data name="TerminalClipboardAccessAllow" xml:space="preserve">
+    <value>Toestaan</value>
+  </data>
+  <data name="TerminalClipboardAccessAsk" xml:space="preserve">
+    <value>Vragen</value>
+  </data>
+  <data name="TerminalClipboardAccessDeny" xml:space="preserve">
+    <value>Weigeren</value>
+  </data>
+  <data name="TerminalCompatibilityProfileGhostty" xml:space="preserve">
+    <value>Ghostty</value>
+  </data>
+  <data name="TerminalCompatibilityProfileLegacy" xml:space="preserve">
+    <value>Legacy</value>
+  </data>
+  <data name="TerminalCompatibilityProfileXterm256Color" xml:space="preserve">
+    <value>xterm-256color</value>
+  </data>
+  <data name="TerminalCouldNotStart" xml:space="preserve">
+    <value>De terminal kan niet starten.</value>
+  </data>
+  <data name="TerminalCursorStyleBar" xml:space="preserve">
+    <value>Balk</value>
+  </data>
+  <data name="TerminalCursorStyleBlock" xml:space="preserve">
+    <value>Blok</value>
+  </data>
+  <data name="TerminalCursorStyleUnderline" xml:space="preserve">
+    <value>Onderstreping</value>
+  </data>
+  <data name="TerminalDrawFailed" xml:space="preserve">
+    <value>De terminal kan geen tekst tekenen.</value>
+  </data>
+  <data name="TerminalLinkPolicyConfirmBeforeOpen" xml:space="preserve">
+    <value>Bevestigen vóór openen</value>
+  </data>
+  <data name="TerminalLinkPolicyDisabled" xml:space="preserve">
+    <value>Uitgeschakeld</value>
+  </data>
+  <data name="TerminalLinkPolicyOpen" xml:space="preserve">
+    <value>Openen</value>
+  </data>
+  <data name="TerminalNotAvailable" xml:space="preserve">
+    <value>De terminal is niet beschikbaar.</value>
+  </data>
+  <data name="TerminalNotResponding" xml:space="preserve">
+    <value>De terminal reageert niet meer. Sluit dit paneel en open een nieuwe terminal.</value>
+  </data>
+  <data name="TerminalPanelTitle" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="TerminalSessionEnded" xml:space="preserve">
+    <value>De terminalsessie is beëindigd.</value>
+  </data>
+  <data name="TerminalShellIntegrationModeBash" xml:space="preserve">
+    <value>Bash</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDetect" xml:space="preserve">
+    <value>Detecteren</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDisabled" xml:space="preserve">
+    <value>Uitgeschakeld</value>
+  </data>
+  <data name="TerminalShellIntegrationModeElvish" xml:space="preserve">
+    <value>Elvish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeFish" xml:space="preserve">
+    <value>Fish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeNushell" xml:space="preserve">
+    <value>Nushell</value>
+  </data>
+  <data name="TerminalShellIntegrationModeZsh" xml:space="preserve">
+    <value>Zsh</value>
+  </data>
+  <data name="TerminalStartFailedClose" xml:space="preserve">
+    <value>De terminal kan niet starten. Sluit dit paneel en open een nieuwe terminal.</value>
+  </data>
+  <data name="TextColorInvalid" xml:space="preserve">
+    <value>Voer de tekstkleur in als zes hexadecimale cijfers, zoals #1E1E2E.</value>
+  </data>
+  <data name="TextSizeNotReady" xml:space="preserve">
+    <value>De tekstgrootte kan niet worden gewijzigd voordat de terminal gereed is.</value>
+  </data>
+  <data name="ToggleAgentPanel" xml:space="preserve">
+    <value>Agentpaneel tonen of verbergen</value>
+  </data>
+  <data name="UnpinAgentPanel" xml:space="preserve">
+    <value>Losmaken — zwevend boven Quick Terminal</value>
+  </data>
+  <data name="UseDefaultQuickTerminalShortcutName" xml:space="preserve">
+    <value>De standaard algemene sneltoets voor Quick Terminal gebruiken</value>
+  </data>
+  <data name="UseDefaultShortcut" xml:space="preserve">
+    <value>Standaard gebruiken</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>Opgeslagen verbindingsprofiel valideren…</value>
+  </data>
+  <data name="WaitForActiveTerminal" xml:space="preserve">
+    <value>Wacht tot de actieve terminal verbinding maakt of kies een breder bereik.</value>
+  </data>
+  <data name="WaitingToReconnect" xml:space="preserve">
+    <value>Wachten om opnieuw te verbinden</value>
+  </data>
+  <data name="WarningHostKeyVerificationDisabled" xml:space="preserve">
+    <value>Verificatie van SSH-hostsleutels is uitgeschakeld.</value>
+  </data>
+  <data name="WarningRemoteEnvironment" xml:space="preserve">
+    <value>Voor het doorsturen van SSH-omgevingsvariabelen zijn overeenkomende AcceptEnv-regels op de externe server vereist.</value>
+  </data>
+  <data name="WarningSecretBrokerRequired" xml:space="preserve">
+    <value>Deze verbinding vereist de beveiligde credential-broker.</value>
+  </data>
+  <data name="WarningStartupDirectory" xml:space="preserve">
+    <value>Starten in een werkmap via SSH vereist een host met /bin/sh. Hosts met Windows OpenSSH ondersteunen deze optie niet.</value>
+  </data>
+  <data name="WorkspaceContextUnavailable" xml:space="preserve">
+    <value>De werkruimtecontext van Quick Terminal is tijdelijk niet beschikbaar.</value>
+  </data>
+  <data name="WorkspaceReopenFailed" xml:space="preserve">
+    <value>Quick Terminal kan de werkruimte niet opnieuw openen. Open Quick Terminal opnieuw.</value>
+  </data>
+</root>

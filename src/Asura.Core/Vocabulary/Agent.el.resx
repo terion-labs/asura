@@ -1,0 +1,3531 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveToolName" xml:space="preserve">
+    <value>Εργαλείο: {tool}</value>
+  </data>
+  <data name="ActiveToolRunningIn" xml:space="preserve">
+    <value>Εκτελείται στο {target}</value>
+  </data>
+  <data name="ActiveToolTarget" xml:space="preserve">
+    <value>Στόχος: {target}</value>
+  </data>
+  <data name="AgentActivityName" xml:space="preserve">
+    <value>Δραστηριότητα πράκτορα AI</value>
+  </data>
+  <data name="AgentHistoryLoading" xml:space="preserve">
+    <value>Φόρτωση στοιχείων ελέγχου ιστορικού πράκτορα…</value>
+  </data>
+  <data name="AgentPanelTitle" xml:space="preserve">
+    <value>Πράκτορας AI</value>
+  </data>
+  <data name="AgentProgressHeading" xml:space="preserve">
+    <value>Πρόοδος πράκτορα</value>
+  </data>
+  <data name="AgentProgressHelp" xml:space="preserve">
+    <value>Ζωντανή κατάσταση από το μοντέλο AI</value>
+  </data>
+  <data name="AgentProgressName" xml:space="preserve">
+    <value>Πρόοδος πράκτορα AI</value>
+  </data>
+  <data name="AgentStateChipName" xml:space="preserve">
+    <value>Κατάσταση πράκτορα AI</value>
+  </data>
+  <data name="AgentStatusName" xml:space="preserve">
+    <value>Κατάσταση πράκτορα AI</value>
+  </data>
+  <data name="AgentWorkingName" xml:space="preserve">
+    <value>Ο πράκτορας AI εργάζεται</value>
+  </data>
+  <data name="AgentWorkingStatusName" xml:space="preserve">
+    <value>Κατάσταση εργασίας πράκτορα AI</value>
+  </data>
+  <data name="AiProviderKindAnthropic" xml:space="preserve">
+    <value>Anthropic</value>
+  </data>
+  <data name="AiProviderKindBedrock" xml:space="preserve">
+    <value>Bedrock</value>
+  </data>
+  <data name="AiProviderKindDeepSeek" xml:space="preserve">
+    <value>DeepSeek</value>
+  </data>
+  <data name="AiProviderKindGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderKindGoogle" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="AiProviderKindMoonshotAi" xml:space="preserve">
+    <value>Moonshot AI</value>
+  </data>
+  <data name="AiProviderKindOllama" xml:space="preserve">
+    <value>Ollama</value>
+  </data>
+  <data name="AiProviderKindOpenAi" xml:space="preserve">
+    <value>OpenAI</value>
+  </data>
+  <data name="AiProviderKindOpenAiCompatible" xml:space="preserve">
+    <value>Συμβατό με OpenAI</value>
+  </data>
+  <data name="AiProviderKindOpenRouter" xml:space="preserve">
+    <value>OpenRouter</value>
+  </data>
+  <data name="AiProviderKindXAi" xml:space="preserve">
+    <value>xAI</value>
+  </data>
+  <data name="AiProviderProtocolAmazonBedrockConverse" xml:space="preserve">
+    <value>Amazon Bedrock Converse</value>
+  </data>
+  <data name="AiProviderProtocolAnthropicMessages" xml:space="preserve">
+    <value>Anthropic Messages</value>
+  </data>
+  <data name="AiProviderProtocolGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderProtocolGoogleGenerativeAi" xml:space="preserve">
+    <value>Google Generative AI</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiChatCompletions" xml:space="preserve">
+    <value>OpenAI Chat Completions</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiResponses" xml:space="preserve">
+    <value>OpenAI Responses API</value>
+  </data>
+  <data name="AiSettingsButton" xml:space="preserve">
+    <value>Ρυθμίσεις AI…</value>
+  </data>
+  <data name="AnnounceApproval" xml:space="preserve">
+    <value>Απαιτείται έγκριση: {tool} στο {target}</value>
+  </data>
+  <data name="AnnouncePermission" xml:space="preserve">
+    <value>Ζητήθηκε δικαίωμα: {title}</value>
+  </data>
+  <data name="AnnounceQuestion" xml:space="preserve">
+    <value>Ο πράκτορας ρωτά: {question}</value>
+  </data>
+  <data name="AnnounceResponseComplete" xml:space="preserve">
+    <value>Η απάντηση ολοκληρώθηκε</value>
+  </data>
+  <data name="AnnounceRunStarted" xml:space="preserve">
+    <value>Η εκτέλεση του πράκτορα ξεκίνησε</value>
+  </data>
+  <data name="AnnounceRunStopped" xml:space="preserve">
+    <value>Η εκτέλεση διακόπηκε</value>
+  </data>
+  <data name="ApprovalApproveOnceButton" xml:space="preserve">
+    <value>Έγκριση μία φορά</value>
+  </data>
+  <data name="ApprovalApproveOnceName" xml:space="preserve">
+    <value>Έγκριση ενέργειας πράκτορα AI μία φορά</value>
+  </data>
+  <data name="ApprovalArgumentChange" xml:space="preserve">
+    <value>Αλλαγή</value>
+  </data>
+  <data name="ApprovalArgumentDestination" xml:space="preserve">
+    <value>Προορισμός</value>
+  </data>
+  <data name="ApprovalArgumentPanel" xml:space="preserve">
+    <value>Πίνακας</value>
+  </data>
+  <data name="ApprovalArgumentPreview" xml:space="preserve">
+    <value>Προεπισκόπηση</value>
+  </data>
+  <data name="ApprovalArgumentResource" xml:space="preserve">
+    <value>Πόρος</value>
+  </data>
+  <data name="ApprovalArgumentReviewedJson" xml:space="preserve">
+    <value>Ελεγμένη αλλαγή (JSON)</value>
+  </data>
+  <data name="ApprovalArgumentSession" xml:space="preserve">
+    <value>Συνεδρία</value>
+  </data>
+  <data name="ApprovalArgumentSplit" xml:space="preserve">
+    <value>Διαίρεση</value>
+  </data>
+  <data name="ApprovalArgumentStartingAt" xml:space="preserve">
+    <value>Έναρξη από</value>
+  </data>
+  <data name="ApprovalArgumentTab" xml:space="preserve">
+    <value>Καρτέλα</value>
+  </data>
+  <data name="ApprovalArgumentUrlPattern" xml:space="preserve">
+    <value>Μοτίβο URL</value>
+  </data>
+  <data name="ApprovalArgumentWindow" xml:space="preserve">
+    <value>Παράθυρο</value>
+  </data>
+  <data name="ApprovalCardHeading" xml:space="preserve">
+    <value>Απαιτείται έγκριση</value>
+  </data>
+  <data name="ApprovalCardHelp" xml:space="preserve">
+    <value>Ελέγξτε την ενέργεια, πού εκτελείται και τα ορίσματά της πριν επιλέξετε. Τα ακριβή αναγνωριστικά βρίσκονται στις Τεχνικές λεπτομέρειες. Η έγκριση ισχύει μία φορά για αυτήν ακριβώς την ενέργεια.</value>
+  </data>
+  <data name="ApprovalCardName" xml:space="preserve">
+    <value>Απαιτείται έγκριση · {tool} · στο {target} · {risk}</value>
+  </data>
+  <data name="ApprovalDenyButton" xml:space="preserve">
+    <value>Απόρριψη</value>
+  </data>
+  <data name="ApprovalDenyName" xml:space="preserve">
+    <value>Απόρριψη ενέργειας πράκτορα AI</value>
+  </data>
+  <data name="ApprovalExactTargetLabel" xml:space="preserve">
+    <value>Ακριβής στόχος</value>
+  </data>
+  <data name="ApprovalExpiresLabel" xml:space="preserve">
+    <value>Λήγει</value>
+  </data>
+  <data name="ApprovalModeAskMenu" xml:space="preserve">
+    <value>Ερώτηση για έγκριση</value>
+  </data>
+  <data name="ApprovalModeAskTooltip" xml:space="preserve">
+    <value>Ερώτηση πριν από κάθε ενέργεια του πράκτορα που αλλάζει κάτι</value>
+  </data>
+  <data name="ApprovalModeButtonName" xml:space="preserve">
+    <value>Επιλογή τρόπου έγκρισης ενεργειών AI</value>
+  </data>
+  <data name="ApprovalModeFullAccessMenu" xml:space="preserve">
+    <value>Πλήρης πρόσβαση</value>
+  </data>
+  <data name="ApprovalModeFullAccessTooltip" xml:space="preserve">
+    <value>Να επιτρέπεται στον πράκτορα να ενεργεί χωρίς ερώτηση για το υπόλοιπο αυτής της εκτέλεσης</value>
+  </data>
+  <data name="ApprovalPermissionLabel" xml:space="preserve">
+    <value>Δικαίωμα</value>
+  </data>
+  <data name="ApprovalRiskLabel" xml:space="preserve">
+    <value>Κίνδυνος</value>
+  </data>
+  <data name="ApprovalRuntimeTargetLabel" xml:space="preserve">
+    <value>Στόχος εκτέλεσης</value>
+  </data>
+  <data name="ApprovalScopeNote" xml:space="preserve">
+    <value>Η έγκριση ισχύει μόνο για αυτήν την ενέργεια.</value>
+  </data>
+  <data name="ApprovalTargetFact" xml:space="preserve">
+    <value>Στόχος</value>
+  </data>
+  <data name="ApprovalTargetIn" xml:space="preserve">
+    <value>Στο {target}</value>
+  </data>
+  <data name="ApprovalTechnicalDetails" xml:space="preserve">
+    <value>Τεχνικές λεπτομέρειες</value>
+  </data>
+  <data name="ApprovalToolIdLabel" xml:space="preserve">
+    <value>Αναγνωριστικό εργαλείου</value>
+  </data>
+  <data name="ArgumentCount" xml:space="preserve">
+    <value>{count, plural, one {# όρισμα} other {# ορίσματα}}</value>
+  </data>
+  <data name="AttachFileName" xml:space="preserve">
+    <value>Επισύναψη αρχείου στην προτροπή του πράκτορα AI</value>
+  </data>
+  <data name="AttachFileTooltip" xml:space="preserve">
+    <value>Επισύναψη αρχείου</value>
+  </data>
+  <data name="AttachFilesTitle" xml:space="preserve">
+    <value>Επισύναψη αρχείων</value>
+  </data>
+  <data name="AttachedFilesName" xml:space="preserve">
+    <value>Αρχεία επισυναπτόμενα στο επόμενο μήνυμα</value>
+  </data>
+  <data name="AttachedImagesName" xml:space="preserve">
+    <value>Εικόνες επισυναπτόμενες στο επόμενο μήνυμα</value>
+  </data>
+  <data name="AttachmentBadName" xml:space="preserve">
+    <value>Ένα από τα αρχεία δεν μπορεί να επισυναφθεί λόγω του ονόματός του. Μετονομάστε το σε ένα απλό όνομα έως 255 χαρακτήρων και επισυνάψτε το ξανά.</value>
+  </data>
+  <data name="AttachmentClipboardTimeout" xml:space="preserve">
+    <value>Το πρόχειρο δεν αποκρίθηκε έγκαιρα. Αντιγράψτε ξανά τα στοιχεία και επικολλήστε τα.</value>
+  </data>
+  <data name="AttachmentComposerChanged" xml:space="preserve">
+    <value>Το πεδίο σύνταξης άλλαξε κατά την εισαγωγή των αρχείων. Επισυνάψτε τα ξανά.</value>
+  </data>
+  <data name="AttachmentFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να επισυνάψει τα αρχεία. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="AttachmentFileGone" xml:space="preserve">
+    <value>Ένα από τα αρχεία δεν υπάρχει πλέον εκεί. Επιλέξτε το ξανά.</value>
+  </data>
+  <data name="AttachmentFilesNotFolders" xml:space="preserve">
+    <value>Επιλέξτε αρχεία, όχι φακέλους.</value>
+  </data>
+  <data name="AttachmentImageLimit" xml:space="preserve">
+    <value>Μπορείτε να επισυνάψετε έως τέσσερις εικόνες συνολικού μεγέθους 8 MiB σε μία προτροπή.</value>
+  </data>
+  <data name="AttachmentIoFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανάγνωση ή η αποθήκευση ενός από τα αρχεία. Ελέγξτε ότι υπάρχει ακόμη και ότι ο δίσκος έχει ελεύθερο χώρο και επισυνάψτε το ξανά.</value>
+  </data>
+  <data name="AttachmentLimit" xml:space="preserve">
+    <value>Μπορείτε να προσθέσετε έως οκτώ συνημμένα σε μία προτροπή.</value>
+  </data>
+  <data name="AttachmentNoPermission" xml:space="preserve">
+    <value>Το Asura δεν έχει δικαίωμα ανάγνωσης ενός από τα αρχεία. Ελέγξτε τα δικαιώματά του και επισυνάψτε το ξανά.</value>
+  </data>
+  <data name="AttachmentProviderNoImages" xml:space="preserve">
+    <value>Ο επιλεγμένος πάροχος δεν υποστηρίζει εικόνες. Επιλέξτε έναν πάροχο που υποστηρίζει εικόνες.</value>
+  </data>
+  <data name="AttachmentStorageFull" xml:space="preserve">
+    <value>Οι συνομιλίες πράκτορα αυτού του χώρου εργασίας έχουν εξαντλήσει το 1 GiB αποθηκευτικού χώρου συνημμένων. Διαγράψτε παλαιότερες συνομιλίες από το ιστορικό συνομιλιών και επισυνάψτε ξανά τα αρχεία.</value>
+  </data>
+  <data name="AttachmentTooLarge" xml:space="preserve">
+    <value>Ένα συνημμένο δεν μπορεί να είναι μεγαλύτερο από 50 MiB.</value>
+  </data>
+  <data name="AttachmentTotalTooLarge" xml:space="preserve">
+    <value>Τα συνημμένα συνολικά δεν μπορούν να ξεπερνούν τα 200 MiB. Αφαιρέστε μερικά και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="AttachmentWaitForRun" xml:space="preserve">
+    <value>Περιμένετε να ολοκληρωθεί η τρέχουσα εκτέλεση πριν επισυνάψετε αρχεία.</value>
+  </data>
+  <data name="AttachmentWaitForRunImages" xml:space="preserve">
+    <value>Περιμένετε να ολοκληρωθεί η τρέχουσα εκτέλεση ή διακόψτε την πριν επισυνάψετε εικόνες.</value>
+  </data>
+  <data name="AuditAccessEnds" xml:space="preserve">
+    <value>Η πρόσβαση λήγει {time}</value>
+  </data>
+  <data name="AuditChanged" xml:space="preserve">
+    <value>Οι καταγεγραμμένες ενέργειες άλλαξαν. Κάντε ανανέωση για να δείτε τις πιο πρόσφατες.</value>
+  </data>
+  <data name="AuditEmpty" xml:space="preserve">
+    <value>Δεν υπάρχουν ακόμη καταγεγραμμένες ενέργειες σε αυτήν τη συνομιλία.</value>
+  </data>
+  <data name="AuditEntryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Καμία ενέργεια} one {# καταχώριση} other {# καταχωρίσεις}}</value>
+  </data>
+  <data name="AuditEntryDetailsName" xml:space="preserve">
+    <value>Λεπτομέρειες για {entry}</value>
+  </data>
+  <data name="AuditErrorCode" xml:space="preserve">
+    <value>Κωδικός σφάλματος</value>
+  </data>
+  <data name="AuditExpandToLoad" xml:space="preserve">
+    <value>Αναπτύξτε για φόρτωση των καταγεγραμμένων ενεργειών αυτής της συνομιλίας.</value>
+  </data>
+  <data name="AuditExpanderHelp" xml:space="preserve">
+    <value>Εμφάνιση καταγεγραμμένων ενεργειών για αυτήν τη συνομιλία</value>
+  </data>
+  <data name="AuditExpanderName" xml:space="preserve">
+    <value>Έλεγχος δραστηριότητας πράκτορα AI</value>
+  </data>
+  <data name="AuditHeading" xml:space="preserve">
+    <value>Καταγεγραμμένες ενέργειες</value>
+  </data>
+  <data name="AuditKindAction" xml:space="preserve">
+    <value>Ενέργεια</value>
+  </data>
+  <data name="AuditKindPermissions" xml:space="preserve">
+    <value>Δικαιώματα</value>
+  </data>
+  <data name="AuditLoadCanceled" xml:space="preserve">
+    <value>Η φόρτωση των καταγεγραμμένων ενεργειών ακυρώθηκε.</value>
+  </data>
+  <data name="AuditLoadOlderButton" xml:space="preserve">
+    <value>Φόρτωση παλαιότερων</value>
+  </data>
+  <data name="AuditLoadOlderName" xml:space="preserve">
+    <value>Φόρτωση παλαιότερων καταγεγραμμένων ενεργειών πράκτορα</value>
+  </data>
+  <data name="AuditLoading" xml:space="preserve">
+    <value>Φόρτωση καταγεγραμμένων ενεργειών…</value>
+  </data>
+  <data name="AuditLoadingName" xml:space="preserve">
+    <value>Φόρτωση δραστηριότητας πράκτορα</value>
+  </data>
+  <data name="AuditLoadingOlder" xml:space="preserve">
+    <value>Φόρτωση παλαιότερων ενεργειών…</value>
+  </data>
+  <data name="AuditNotRun" xml:space="preserve">
+    <value>Δεν εκτελέστηκε · {reason}</value>
+  </data>
+  <data name="AuditOutcomeApproved" xml:space="preserve">
+    <value>Εγκρίθηκε</value>
+  </data>
+  <data name="AuditOutcomeDenied" xml:space="preserve">
+    <value>Απορρίφθηκε</value>
+  </data>
+  <data name="AuditOutcomeFailed" xml:space="preserve">
+    <value>Απέτυχε</value>
+  </data>
+  <data name="AuditOutcomeRequested" xml:space="preserve">
+    <value>Ζητήθηκε</value>
+  </data>
+  <data name="AuditOutcomeStarted" xml:space="preserve">
+    <value>Ξεκίνησε</value>
+  </data>
+  <data name="AuditOutcomeSucceeded" xml:space="preserve">
+    <value>Επέτυχε</value>
+  </data>
+  <data name="AuditPolicyGeneration" xml:space="preserve">
+    <value>Γενιά πολιτικής</value>
+  </data>
+  <data name="AuditPrivacyNote" xml:space="preserve">
+    <value>Καταγράφονται μόνο οι ενέργειες. Το ευαίσθητο περιεχόμενο δεν εμφανίζεται.</value>
+  </data>
+  <data name="AuditReadFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να διαβάσει τις καταγεγραμμένες ενέργειες αυτής της εκτέλεσης, επομένως παραμένουν κρυφές.</value>
+  </data>
+  <data name="AuditRefreshName" xml:space="preserve">
+    <value>Ανανέωση καταγεγραμμένων ενεργειών πράκτορα</value>
+  </data>
+  <data name="AuditResultCode" xml:space="preserve">
+    <value>Κωδικός αποτελέσματος</value>
+  </data>
+  <data name="AuditResultUnknown" xml:space="preserve">
+    <value>Άγνωστο αποτέλεσμα · Το Asura τερματίστηκε πριν ολοκληρωθεί η ενέργεια</value>
+  </data>
+  <data name="AuditSendToRecord" xml:space="preserve">
+    <value>Στείλτε ένα μήνυμα για να καταγραφούν οι ενέργειες του πράκτορα.</value>
+  </data>
+  <data name="AuditShowingAll" xml:space="preserve">
+    <value>Εμφάνιση όλων των καταγεγραμμένων ενεργειών.</value>
+  </data>
+  <data name="AuditShowingNewest" xml:space="preserve">
+    <value>Εμφάνιση των νεότερων ενεργειών. Υπάρχουν διαθέσιμες παλαιότερες καταχωρίσεις.</value>
+  </data>
+  <data name="AuditStatusName" xml:space="preserve">
+    <value>Κατάσταση καταγεγραμμένων ενεργειών πράκτορα</value>
+  </data>
+  <data name="AuditTook" xml:space="preserve">
+    <value>Διήρκεσε {duration}</value>
+  </data>
+  <data name="AuditUnavailable" xml:space="preserve">
+    <value>Οι καταγεγραμμένες ενέργειες δεν είναι προσωρινά διαθέσιμες.</value>
+  </data>
+  <data name="AuditVerifiedTarget" xml:space="preserve">
+    <value>Επαληθευμένος στόχος</value>
+  </data>
+  <data name="AuthorYou" xml:space="preserve">
+    <value>Εσείς</value>
+  </data>
+  <data name="AuthorizationErrorAlreadyCompleted" xml:space="preserve">
+    <value>Επανέλαβε μια ενέργεια που είχε ήδη ολοκληρωθεί</value>
+  </data>
+  <data name="AuthorizationErrorApprovalActorMismatch" xml:space="preserve">
+    <value>Η απάντηση προήλθε εκτός αυτής της συνομιλίας</value>
+  </data>
+  <data name="AuthorizationErrorApprovalDenied" xml:space="preserve">
+    <value>Την απορρίψατε</value>
+  </data>
+  <data name="AuthorizationErrorApprovalExpired" xml:space="preserve">
+    <value>Η έγκριση έληξε</value>
+  </data>
+  <data name="AuthorizationErrorApprovalNotFound" xml:space="preserve">
+    <value>Η έγκριση δεν βρισκόταν πλέον σε αναμονή</value>
+  </data>
+  <data name="AuthorizationErrorAuditUnavailable" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να την καταγράψει</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationExpired" xml:space="preserve">
+    <value>Το δικαίωμά της έληξε</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationMismatch" xml:space="preserve">
+    <value>Η ενέργεια άλλαξε αφότου επιτράπηκε</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationNotFound" xml:space="preserve">
+    <value>Το δικαίωμά της δεν ήταν πλέον διαθέσιμο</value>
+  </data>
+  <data name="AuthorizationErrorCancelled" xml:space="preserve">
+    <value>Ακυρώθηκε</value>
+  </data>
+  <data name="AuthorizationErrorCapacityExceeded" xml:space="preserve">
+    <value>Πάρα πολλές ενέργειες βρίσκονταν σε αναμονή</value>
+  </data>
+  <data name="AuthorizationErrorDuplicateAction" xml:space="preserve">
+    <value>Η ίδια ενέργεια είχε ήδη ζητηθεί</value>
+  </data>
+  <data name="AuthorizationErrorInvalidRequest" xml:space="preserve">
+    <value>Το αίτημα δεν ήταν δυνατό να αναγνωστεί</value>
+  </data>
+  <data name="AuthorizationErrorPolicyChanged" xml:space="preserve">
+    <value>Τα δικαιώματα του πράκτορα άλλαξαν πριν εκτελεστεί</value>
+  </data>
+  <data name="AuthorizationErrorPolicyDenied" xml:space="preserve">
+    <value>Τα δικαιώματα του πράκτορα δεν το επιτρέπουν</value>
+  </data>
+  <data name="AuthorizationErrorRunActorMismatch" xml:space="preserve">
+    <value>Το αίτημα προήλθε από άλλη συνομιλία</value>
+  </data>
+  <data name="AuthorizationErrorRunAlreadyRegistered" xml:space="preserve">
+    <value>Η συνομιλία ξεκίνησε δύο φορές</value>
+  </data>
+  <data name="AuthorizationErrorRunCancelled" xml:space="preserve">
+    <value>Η συνομιλία διακόπηκε</value>
+  </data>
+  <data name="AuthorizationErrorRunNotFound" xml:space="preserve">
+    <value>Η συνομιλία είχε λήξει</value>
+  </data>
+  <data name="AuthorizationErrorRunSuspended" xml:space="preserve">
+    <value>Η συνομιλία τέθηκε σε παύση</value>
+  </data>
+  <data name="AuthorizationErrorTargetOutsideRunScope" xml:space="preserve">
+    <value>Ήταν εκτός των ορίων που μπορεί να χρησιμοποιήσει ο πράκτορας</value>
+  </data>
+  <data name="AuthorizationErrorUnknownTool" xml:space="preserve">
+    <value>Ο πράκτορας ζήτησε ένα εργαλείο που δεν διαθέτει το Asura</value>
+  </data>
+  <data name="AuthorizationErrorYoloConfirmationRequired" xml:space="preserve">
+    <value>Η πλήρης πρόσβαση δεν επιβεβαιώθηκε</value>
+  </data>
+  <data name="AuthorizedByAutoPolicy" xml:space="preserve">
+    <value>Επιτράπηκε αυτόματα</value>
+  </data>
+  <data name="AuthorizedByHumanApproval" xml:space="preserve">
+    <value>Εγκρίθηκε από εσάς</value>
+  </data>
+  <data name="AuthorizedByYoloPolicy" xml:space="preserve">
+    <value>Επιτράπηκε από πλήρη πρόσβαση</value>
+  </data>
+  <data name="BrowserToolsAvailableNotice" xml:space="preserve">
+    <value>Τα εργαλεία προγράμματος περιήγησης είναι διαθέσιμα.</value>
+  </data>
+  <data name="CancelAction" xml:space="preserve">
+    <value>Ακύρωση ενέργειας</value>
+  </data>
+  <data name="CancelActionName" xml:space="preserve">
+    <value>Πράκτορας AI · {action}</value>
+  </data>
+  <data name="CancelTerminalActionHelp" xml:space="preserve">
+    <value>Ακύρωση της τρέχουσας ενέργειας τερματικού</value>
+  </data>
+  <data name="CancelingAction" xml:space="preserve">
+    <value>Ακύρωση ενέργειας…</value>
+  </data>
+  <data name="CapabilityArtifactTransfer" xml:space="preserve">
+    <value>Μεταφορά artifact</value>
+  </data>
+  <data name="CapabilityBrowserData" xml:space="preserve">
+    <value>Δεδομένα προγράμματος περιήγησης</value>
+  </data>
+  <data name="CapabilityBrowserDiagnostics" xml:space="preserve">
+    <value>Διαγνωστικά προγράμματος περιήγησης</value>
+  </data>
+  <data name="CapabilityBrowserInteraction" xml:space="preserve">
+    <value>Αλληλεπίδραση με πρόγραμμα περιήγησης</value>
+  </data>
+  <data name="CapabilityBrowserNavigation" xml:space="preserve">
+    <value>Πλοήγηση προγράμματος περιήγησης</value>
+  </data>
+  <data name="CapabilityBrowserScripting" xml:space="preserve">
+    <value>Εκτέλεση σεναρίων στο πρόγραμμα περιήγησης</value>
+  </data>
+  <data name="CapabilityCheck" xml:space="preserve">
+    <value>Έλεγχος δυνατότητας</value>
+  </data>
+  <data name="CapabilityDatabaseRead" xml:space="preserve">
+    <value>Ανάγνωση βάσης δεδομένων</value>
+  </data>
+  <data name="CapabilityDatabaseWrite" xml:space="preserve">
+    <value>Εγγραφή βάσης δεδομένων</value>
+  </data>
+  <data name="CapabilityDescriptionArtifactTransfer" xml:space="preserve">
+    <value>Μεταφορά εγκεκριμένων artifacts προγράμματος περιήγησης και μεταξύ πινάκων.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserData" xml:space="preserve">
+    <value>Ανάγνωση κατάστασης σελίδας προγράμματος περιήγησης.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserDiagnostics" xml:space="preserve">
+    <value>Χρήση κονσόλας προγράμματος περιήγησης, δικτύου και εγκεκριμένων διαγνωστικών DevTools.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserInteraction" xml:space="preserve">
+    <value>Αλληλεπίδραση με στοιχεία ελέγχου σελίδας.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserNavigation" xml:space="preserve">
+    <value>Πλοήγηση σε πίνακες προγράμματος περιήγησης.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserScripting" xml:space="preserve">
+    <value>Εκτέλεση JavaScript σε συγκεκριμένο έγγραφο προγράμματος περιήγησης.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseRead" xml:space="preserve">
+    <value>Ανάγνωση περιορισμένων δεδομένων σχεσιακών βάσεων δεδομένων και Redis.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseWrite" xml:space="preserve">
+    <value>Τροποποίηση δεδομένων σχεσιακών βάσεων δεδομένων και Redis.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopControl" xml:space="preserve">
+    <value>Άνοιγμα, εστίαση, τερματισμός και πάτημα πλήκτρων σε άλλες εφαρμογές.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopData" xml:space="preserve">
+    <value>Ανάγνωση στοιχείων ελέγχου άλλων εφαρμογών σε αυτόν τον υπολογιστή μέσω προσβασιμότητας.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopInteraction" xml:space="preserve">
+    <value>Κλικ, πληκτρολόγηση και κύλιση σε στοιχεία ελέγχου άλλων εφαρμογών χωρίς μετακίνηση του δείκτη σας.</value>
+  </data>
+  <data name="CapabilityDescriptionDestructiveTerminalActions" xml:space="preserve">
+    <value>Εκτέλεση ενεργειών τερματικού που ταξινομούνται ως καταστροφικές.</value>
+  </data>
+  <data name="CapabilityDescriptionDocker" xml:space="preserve">
+    <value>Διαχείριση κύκλου ζωής φόρτων εργασίας Docker.</value>
+  </data>
+  <data name="CapabilityDescriptionDockerData" xml:space="preserve">
+    <value>Επιθεώρηση φόρτων εργασίας Docker χωρίς έλεγχο κύκλου ζωής.</value>
+  </data>
+  <data name="CapabilityDescriptionEditFiles" xml:space="preserve">
+    <value>Δημιουργία, τροποποίηση και διαγραφή αρχείων.</value>
+  </data>
+  <data name="CapabilityDescriptionGit" xml:space="preserve">
+    <value>Τροποποίηση αποθετηρίων Git.</value>
+  </data>
+  <data name="CapabilityDescriptionGitData" xml:space="preserve">
+    <value>Επιθεώρηση αποθετηρίων Git χωρίς τροποποίησή τους.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesControl" xml:space="preserve">
+    <value>Δοκιμαστική εκτέλεση και υποβολή ελεγμένων αλλαγών πόρων.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesData" xml:space="preserve">
+    <value>Ανάγνωση πόρων Kubernetes και περιορισμένων αρχείων καταγραφής χωρίς αλλαγή του cluster.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesExec" xml:space="preserve">
+    <value>Αποστολή εισόδου σε ρητά ανοιγμένα τερματικά pod.</value>
+  </data>
+  <data name="CapabilityDescriptionMcpTools" xml:space="preserve">
+    <value>Χρήση εργαλείων που παρέχονται από ρυθμισμένους διακομιστές MCP.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessControl" xml:space="preserve">
+    <value>Έλεγχος τοπικών διεργασιών όταν υπάρχουν διαθέσιμα εργαλεία τροποποίησης.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessData" xml:space="preserve">
+    <value>Ανάγνωση περιορισμένων πληροφοριών τοπικών διεργασιών.</value>
+  </data>
+  <data name="CapabilityDescriptionReadFiles" xml:space="preserve">
+    <value>Ανάγνωση αρχείων και εμφάνιση περιεχομένων φακέλων.</value>
+  </data>
+  <data name="CapabilityDescriptionRunCommands" xml:space="preserve">
+    <value>Αποστολή εντολών σε συνεδρίες τερματικού.</value>
+  </data>
+  <data name="CapabilityDescriptionSearch" xml:space="preserve">
+    <value>Αναζήτηση περιεχομένων αρχείων και διαδρομών.</value>
+  </data>
+  <data name="CapabilityDescriptionSecretUse" xml:space="preserve">
+    <value>Επίλυση εγκεκριμένων αναφορών μυστικών για εργαλεία.</value>
+  </data>
+  <data name="CapabilityDescriptionSystemData" xml:space="preserve">
+    <value>Ανάγνωση συγκεντρωτικών στατιστικών τοπικού συστήματος.</value>
+  </data>
+  <data name="CapabilityDescriptionTerminalRead" xml:space="preserve">
+    <value>Ανάγνωση ορατής εξόδου τερματικού.</value>
+  </data>
+  <data name="CapabilityDescriptionWebFetch" xml:space="preserve">
+    <value>Αναζήτηση και ανάκτηση πόρων από το διαδίκτυο.</value>
+  </data>
+  <data name="CapabilityDescriptionWorkspaceLayout" xml:space="preserve">
+    <value>Δημιουργία, διαίρεση και κλείσιμο καρτελών και πινάκων σε αυτόν τον χώρο εργασίας.</value>
+  </data>
+  <data name="CapabilityDesktopControl" xml:space="preserve">
+    <value>Έλεγχος εφαρμογών υπολογιστή</value>
+  </data>
+  <data name="CapabilityDesktopData" xml:space="preserve">
+    <value>Δεδομένα εφαρμογών υπολογιστή</value>
+  </data>
+  <data name="CapabilityDesktopInteraction" xml:space="preserve">
+    <value>Αλληλεπίδραση με εφαρμογές υπολογιστή</value>
+  </data>
+  <data name="CapabilityDestructiveTerminalActions" xml:space="preserve">
+    <value>Καταστροφικές ενέργειες τερματικού</value>
+  </data>
+  <data name="CapabilityDockerData" xml:space="preserve">
+    <value>Δεδομένα Docker</value>
+  </data>
+  <data name="CapabilityEditFiles" xml:space="preserve">
+    <value>Επεξεργασία αρχείων</value>
+  </data>
+  <data name="CapabilityEnableAskButton" xml:space="preserve">
+    <value>Ενεργοποίηση «Ερώτηση» για αυτήν την εκτέλεση</value>
+  </data>
+  <data name="CapabilityEnableAskHelp" xml:space="preserve">
+    <value>Αλλάζει αυτήν τη δυνατότητα από Ανενεργό σε Ερώτηση για την τρέχουσα εκτέλεση χωρίς να εγκρίνει καμία ενέργεια</value>
+  </data>
+  <data name="CapabilityEnableAskName" xml:space="preserve">
+    <value>Ενεργοποίηση «Ερώτηση» για αυτήν τη δυνατότητα σε αυτήν την εκτέλεση</value>
+  </data>
+  <data name="CapabilityGitData" xml:space="preserve">
+    <value>Δεδομένα Git</value>
+  </data>
+  <data name="CapabilityGrantWarning" xml:space="preserve">
+    <value>Η ενεργοποίηση της επιλογής «Ερώτηση» δεν εγκρίνει καμία ενέργεια. Κάθε ενέργεια τερματικού, αρχείου, προγράμματος περιήγησης ή διεργασίας εξακολουθεί να απαιτεί ξεχωριστή έγκριση.</value>
+  </data>
+  <data name="CapabilityKeepOffButton" xml:space="preserve">
+    <value>Διατήρηση ως ανενεργό</value>
+  </data>
+  <data name="CapabilityKeepOffHelp" xml:space="preserve">
+    <value>Απόρριψη αυτού του αιτήματος</value>
+  </data>
+  <data name="CapabilityKeepOffName" xml:space="preserve">
+    <value>Διατήρηση αυτής της δυνατότητας πράκτορα AI ως ανενεργής</value>
+  </data>
+  <data name="CapabilityKubernetesControl" xml:space="preserve">
+    <value>Αλλαγές Kubernetes</value>
+  </data>
+  <data name="CapabilityKubernetesData" xml:space="preserve">
+    <value>Δεδομένα Kubernetes</value>
+  </data>
+  <data name="CapabilityKubernetesExec" xml:space="preserve">
+    <value>Εντολές pod Kubernetes</value>
+  </data>
+  <data name="CapabilityMcpTools" xml:space="preserve">
+    <value>Εργαλεία MCP</value>
+  </data>
+  <data name="CapabilityProcessControl" xml:space="preserve">
+    <value>Έλεγχος διεργασιών</value>
+  </data>
+  <data name="CapabilityProcessData" xml:space="preserve">
+    <value>Δεδομένα διεργασιών</value>
+  </data>
+  <data name="CapabilityReadFiles" xml:space="preserve">
+    <value>Ανάγνωση αρχείων</value>
+  </data>
+  <data name="CapabilityRequestAllowsLabel" xml:space="preserve">
+    <value>Επιτρέπει την ερώτηση για:</value>
+  </data>
+  <data name="CapabilityRequestChange" xml:space="preserve">
+    <value>Ανενεργό → Ερώτηση</value>
+  </data>
+  <data name="CapabilityRequestDetailsName" xml:space="preserve">
+    <value>Λεπτομέρειες αιτήματος</value>
+  </data>
+  <data name="CapabilityRequestExpires" xml:space="preserve">
+    <value>Λήγει {time}</value>
+  </data>
+  <data name="CapabilityRequestHeading" xml:space="preserve">
+    <value>Αίτημα δικαιώματος</value>
+  </data>
+  <data name="CapabilityRequestName" xml:space="preserve">
+    <value>Αίτημα δυνατότητας πράκτορα AI · {title} · από Ανενεργό σε Ερώτηση για αυτήν την εκτέλεση · στόχος {target} · λήγει {time}</value>
+  </data>
+  <data name="CapabilityRunCommands" xml:space="preserve">
+    <value>Εκτέλεση εντολών</value>
+  </data>
+  <data name="CapabilitySearch" xml:space="preserve">
+    <value>Αναζήτηση</value>
+  </data>
+  <data name="CapabilitySecretUse" xml:space="preserve">
+    <value>Χρήση μυστικών</value>
+  </data>
+  <data name="CapabilitySystemData" xml:space="preserve">
+    <value>Δεδομένα συστήματος</value>
+  </data>
+  <data name="CapabilityTerminalAccess" xml:space="preserve">
+    <value>Πρόσβαση τερματικού</value>
+  </data>
+  <data name="CapabilityTerminalRead" xml:space="preserve">
+    <value>Ανάγνωση τερματικού</value>
+  </data>
+  <data name="CapabilityWebFetch" xml:space="preserve">
+    <value>Αναζήτηση και ανάκτηση ιστού</value>
+  </data>
+  <data name="CapabilityWorkspaceLayout" xml:space="preserve">
+    <value>Διάταξη χώρου εργασίας</value>
+  </data>
+  <data name="CatalogPolicyProviderMissing" xml:space="preserve">
+    <value>Οι ρυθμίσεις πράκτορα χρειάζονται έναν πάροχο AI που υπάρχει και είναι ενεργοποιημένος.</value>
+  </data>
+  <data name="CatalogProviderInUseDelete" xml:space="preserve">
+    <value>Μια αποθηκευμένη οθόνη ή χώρος εργασίας χρησιμοποιεί αυτόν τον πάροχο AI για τον πράκτορά του, επομένως δεν μπορεί να διαγραφεί.</value>
+  </data>
+  <data name="CatalogProviderInUseDisable" xml:space="preserve">
+    <value>Μια αποθηκευμένη οθόνη ή χώρος εργασίας χρησιμοποιεί αυτόν τον πάροχο AI για τον πράκτορά του, επομένως δεν μπορεί να απενεργοποιηθεί.</value>
+  </data>
+  <data name="CatalogProviderOrderTaken" xml:space="preserve">
+    <value>Κάθε πάροχος AI χρειάζεται τη δική του θέση στη λίστα.</value>
+  </data>
+  <data name="ChatSecretPlaceholder" xml:space="preserve">
+    <value>&lt;μυστικό&gt;</value>
+  </data>
+  <data name="ChooseProviderStatus" xml:space="preserve">
+    <value>Επιλέξτε πάροχο</value>
+  </data>
+  <data name="ClearAgentSessionButton" xml:space="preserve">
+    <value>Εκκαθάριση συνεδρίας πράκτορα</value>
+  </data>
+  <data name="ClearAgentSessionName" xml:space="preserve">
+    <value>Εκκαθάριση συνεδρίας πράκτορα</value>
+  </data>
+  <data name="ClearFailedRunButton" xml:space="preserve">
+    <value>Εκκαθάριση αποτυχημένης εκτέλεσης</value>
+  </data>
+  <data name="ClearFailedRunHelp" xml:space="preserve">
+    <value>Απορρίπτει αυτήν την εκτέλεση ώστε να μπορέσετε να στείλετε ξανά το μήνυμα.</value>
+  </data>
+  <data name="ClearFailedRunName" xml:space="preserve">
+    <value>Εκκαθάριση της αποτυχημένης εκτέλεσης πράκτορα AI</value>
+  </data>
+  <data name="ClearWhileWorking" xml:space="preserve">
+    <value>Δεν μπορείτε να εκκαθαρίσετε την εκτέλεση ενώ εργάζεται ο πράκτορας. Διακόψτε τον πρώτα.</value>
+  </data>
+  <data name="CloseImagePreview" xml:space="preserve">
+    <value>Κλείσιμο προεπισκόπησης εικόνας</value>
+  </data>
+  <data name="CompactContextName" xml:space="preserve">
+    <value>Σύμπτυξη περιβάλλοντος συνομιλίας τώρα</value>
+  </data>
+  <data name="CompactContextTooltip" xml:space="preserve">
+    <value>Σύνοψη παλαιότερου περιβάλλοντος με διατήρηση του τελευταίου γύρου και του ιστορικού συνομιλίας σας</value>
+  </data>
+  <data name="CompactNowLabel" xml:space="preserve">
+    <value>Σύμπτυξη τώρα</value>
+  </data>
+  <data name="CompactUnavailableBusy" xml:space="preserve">
+    <value>Μπορείτε να κάνετε σύμπτυξη μόλις ο πράκτορας ολοκληρώσει αυτήν την εκτέλεση.</value>
+  </data>
+  <data name="CompactUnavailableTooShort" xml:space="preserve">
+    <value>Δεν υπάρχει ακόμα αρκετή συνομιλία για σύμπτυξη.</value>
+  </data>
+  <data name="CompactingLabel" xml:space="preserve">
+    <value>Γίνεται σύμπτυξη…</value>
+  </data>
+  <data name="CompactionCanceled" xml:space="preserve">
+    <value>Η σύμπτυξη ακυρώθηκε.</value>
+  </data>
+  <data name="CompactionFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να συντομεύσει τη συνομιλία. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="CompactionSummarizing" xml:space="preserve">
+    <value>Σύνοψη παλαιότερου περιβάλλοντος. Το ιστορικό συνομιλίας σας παραμένει διαθέσιμο.</value>
+  </data>
+  <data name="ConnectProviderBody" xml:space="preserve">
+    <value>Προσθέστε έναν πάροχο μοντέλων για να ξεκινήσετε να χρησιμοποιείτε τον πράκτορα AI.</value>
+  </data>
+  <data name="ConnectProviderHeading" xml:space="preserve">
+    <value>Σύνδεση παρόχου AI</value>
+  </data>
+  <data name="ContextActiveWork" xml:space="preserve">
+    <value>ενεργή εργασία</value>
+  </data>
+  <data name="ContextBrowserAvailable" xml:space="preserve">
+    <value>Τα εργαλεία προγράμματος περιήγησης είναι διαθέσιμα</value>
+  </data>
+  <data name="ContextFilesRoot" xml:space="preserve">
+    <value>{profile} · αξιόπιστη ρίζα {root}</value>
+  </data>
+  <data name="ContextInspectorName" xml:space="preserve">
+    <value>Επιθεώρηση περιβάλλοντος πράκτορα · {summary}</value>
+  </data>
+  <data name="ContextItemName" xml:space="preserve">
+    <value>{title}, καρτέλα {tab}, {state}, ακριβής ταυτότητα {identity}, περιβάλλον {context}, λειτουργίες {operations}</value>
+  </data>
+  <data name="ContextNoFiles" xml:space="preserve">
+    <value>Δεν υπάρχει διαθέσιμος πίνακας Αρχείων</value>
+  </data>
+  <data name="ContextNoOperations" xml:space="preserve">
+    <value>Καμία λειτουργία πίνακα {kind}</value>
+  </data>
+  <data name="ContextNotReported" xml:space="preserve">
+    <value>Δεν αναφέρθηκε σύνδεση και κατάλογος εργασίας</value>
+  </data>
+  <data name="ContextOverBudget" xml:space="preserve">
+    <value>Χρησιμοποιήθηκαν {used} tokens. Το όριο εργασίας είναι {budget}.</value>
+  </data>
+  <data name="ContextProcessesAvailable" xml:space="preserve">
+    <value>Οι τοπικές διεργασίες είναι διαθέσιμες</value>
+  </data>
+  <data name="ContextStatisticsAvailable" xml:space="preserve">
+    <value>Τα στατιστικά τοπικών πόρων είναι διαθέσιμα</value>
+  </data>
+  <data name="ContextUsage" xml:space="preserve">
+    <value>Χρησιμοποιήθηκαν {used} / {budget} tokens. Το παλαιότερο περιβάλλον συμπτύσσεται αυτόματα.</value>
+  </data>
+  <data name="ContextUsageLocalBudget" xml:space="preserve">
+    <value>Χρησιμοποιήθηκαν {used} / {budget} tokens · Τοπικό όριο εργασίας, το όριο του μοντέλου δεν είναι διαθέσιμο. Το παλαιότερο περιβάλλον συμπτύσσεται αυτόματα.</value>
+  </data>
+  <data name="ContextWindowLabel" xml:space="preserve">
+    <value>Παράθυρο περιβάλλοντος</value>
+  </data>
+  <data name="ContextWindowName" xml:space="preserve">
+    <value>Περιβάλλον: {percent} σε χρήση</value>
+  </data>
+  <data name="ConversationDamaged" xml:space="preserve">
+    <value>Κατεστραμμένη — δεν είναι δυνατό το άνοιγμα ή η εξαγωγή · {updated}</value>
+  </data>
+  <data name="ConversationDeleteHelp" xml:space="preserve">
+    <value>Πατήστε Delete για να διαγράψετε αυτήν τη συνομιλία.</value>
+  </data>
+  <data name="ConversationDeleted" xml:space="preserve">
+    <value>Η συνομιλία και το ιστορικό ελέγχου της διαγράφηκαν.</value>
+  </data>
+  <data name="ConversationFilterName" xml:space="preserve">
+    <value>Φιλτράρισμα αποθηκευμένων συνομιλιών AI</value>
+  </data>
+  <data name="ConversationFilterWatermark" xml:space="preserve">
+    <value>Φιλτράρισμα συνομιλιών</value>
+  </data>
+  <data name="ConversationPartial" xml:space="preserve">
+    <value>Μερικά μεταδεδομένα · {updated}</value>
+  </data>
+  <data name="ConversationProviderDisabled" xml:space="preserve">
+    <value>Ο πάροχος αυτής της συνομιλίας δεν είναι πλέον ενεργοποιημένος. Επιλέξτε άλλον πάροχο για να συνεχίσετε.</value>
+  </data>
+  <data name="ConversationTemporarilyUnavailable" xml:space="preserve">
+    <value>Προσωρινά μη διαθέσιμη · {updated}</value>
+  </data>
+  <data name="ConversationUnavailable" xml:space="preserve">
+    <value>Μη διαθέσιμη · {updated}</value>
+  </data>
+  <data name="ConversationsButtonName" xml:space="preserve">
+    <value>Άνοιγμα αποθηκευμένων συνομιλιών AI</value>
+  </data>
+  <data name="ConversationsEmpty" xml:space="preserve">
+    <value>Δεν υπάρχουν ακόμη αποθηκευμένες συνομιλίες</value>
+  </data>
+  <data name="ConversationsNoMatches" xml:space="preserve">
+    <value>Δεν υπάρχουν συνομιλίες που να ταιριάζουν</value>
+  </data>
+  <data name="ConversationsTooltip" xml:space="preserve">
+    <value>Συνομιλίες</value>
+  </data>
+  <data name="CopyConversationFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αντιγράψει τη συνομιλία. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="CopyMessageName" xml:space="preserve">
+    <value>Αντιγραφή αυτού του μηνύματος</value>
+  </data>
+  <data name="CopyMessageTooltip" xml:space="preserve">
+    <value>Αντιγραφή μηνύματος</value>
+  </data>
+  <data name="CopyQuestionName" xml:space="preserve">
+    <value>Αντιγραφή ερώτησης</value>
+  </data>
+  <data name="CopyRevealedContent" xml:space="preserve">
+    <value>Αντιγραφή αποκαλυφθέντος περιεχομένου</value>
+  </data>
+  <data name="CopyYourAnswerName" xml:space="preserve">
+    <value>Αντιγραφή της απάντησής σας</value>
+  </data>
+  <data name="CurrentModelStatus" xml:space="preserve">
+    <value>Τρέχον μοντέλο</value>
+  </data>
+  <data name="DefaultPolicyCannotTurnOff" xml:space="preserve">
+    <value>Οι προεπιλεγμένες ρυθμίσεις AI δεν μπορούν να απενεργοποιηθούν. Επιλέξτε πρώτα άλλη προεπιλογή.</value>
+  </data>
+  <data name="DefaultPolicyLoadBusy" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να διαβάσει τις προεπιλεγμένες ρυθμίσεις AI επειδή ο χώρος αποθήκευσης ρυθμίσεων είναι απασχολημένος, οπότε οι δυνατότητες του πράκτορα είναι ανενεργές. Επανεκκινήστε το Asura ή ελέγξτε και αποθηκεύστε τις ρυθμίσεις για να ενεργοποιήσετε ξανά τις δυνατότητες του πράκτορα.</value>
+  </data>
+  <data name="DefaultPolicyLoadFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να διαβάσει τις αποθηκευμένες προεπιλεγμένες ρυθμίσεις AI, οπότε οι δυνατότητες του πράκτορα είναι ανενεργές. Ελέγξτε και αποθηκεύστε τις ρυθμίσεις για να ενεργοποιήσετε ξανά τις δυνατότητες του πράκτορα.</value>
+  </data>
+  <data name="DefaultPolicySaveBusy" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αποθηκεύσει τις προεπιλεγμένες ρυθμίσεις AI επειδή ο χώρος αποθήκευσης ρυθμίσεων είναι απασχολημένος. Δοκιμάστε ξανά σε λίγο.</value>
+  </data>
+  <data name="DefaultPolicySaveCanceled" xml:space="preserve">
+    <value>Η αποθήκευση των προεπιλεγμένων ρυθμίσεων AI ακυρώθηκε. Οι αλλαγές σας παραμένουν εδώ· αποθηκεύστε ξανά για να τις διατηρήσετε.</value>
+  </data>
+  <data name="DefaultPolicySaveFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αποθηκεύσει τις προεπιλεγμένες ρυθμίσεις AI. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="DefaultPolicySaveRefused" xml:space="preserve">
+    <value>Επιλέξτε έναν διαθέσιμο πάροχο AI, εισαγάγετε ένα μοντέλο και αποθηκεύστε ξανά.</value>
+  </data>
+  <data name="DefaultPolicyStorageUnavailable" xml:space="preserve">
+    <value>Ο χώρος αποθήκευσης προεπιλεγμένων ρυθμίσεων AI δεν είναι διαθέσιμος.</value>
+  </data>
+  <data name="DeleteConversationButton" xml:space="preserve">
+    <value>Διαγραφή συνομιλίας…</value>
+  </data>
+  <data name="DeleteConversationFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να διαγράψει την αποθηκευμένη συνομιλία. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="DeleteConversationHelp" xml:space="preserve">
+    <value>Διαγράφει την αποθηκευμένη συνομιλία μαζί με την αποτυχημένη εκτέλεση, μετά από επιβεβαίωσή σας.</value>
+  </data>
+  <data name="DeleteConversationWithFailedRunName" xml:space="preserve">
+    <value>Διαγραφή της συνομιλίας «{title}» μαζί με την αποτυχημένη εκτέλεση</value>
+  </data>
+  <data name="DesktopAccessAccessNotGranted" xml:space="preserve">
+    <value>Δεν έχει παραχωρηθεί πρόσβαση</value>
+  </data>
+  <data name="DesktopAccessChecking" xml:space="preserve">
+    <value>Έλεγχος…</value>
+  </data>
+  <data name="DesktopAccessCheckingDetail" xml:space="preserve">
+    <value>Το Asura διαβάζει τη ρύθμιση προσβασιμότητας του συστήματος.</value>
+  </data>
+  <data name="DesktopAccessGrantedDetail" xml:space="preserve">
+    <value>Το σύστημα επιτρέπει στο Asura να χειρίζεται άλλες εφαρμογές. Ο πράκτορας χρειάζεται επίσης τα δικαιώματα εφαρμογών υπολογιστή στην ενότητα Δικαιώματα εργαλείων.</value>
+  </data>
+  <data name="DesktopAccessHeading" xml:space="preserve">
+    <value>Δικαίωμα συστήματος</value>
+  </data>
+  <data name="DesktopAccessInstructionsMac" xml:space="preserve">
+    <value>Ο πράκτορας χρειάζεται να χρησιμοποιήσει μια άλλη εφαρμογή. Ενεργοποιήστε το Asura στις Ρυθμίσεις συστήματος › Απόρρητο και ασφάλεια › {list}. Ο πράκτορας θα συνεχίσει μόλις ενεργοποιηθεί.</value>
+  </data>
+  <data name="DesktopAccessInstructionsOther" xml:space="preserve">
+    <value>Ο πράκτορας χρειάζεται να χρησιμοποιήσει μια άλλη εφαρμογή, αλλά το σύστημα δεν επιτρέπει ακόμη στο Asura να χειρίζεται άλλες εφαρμογές. Ενεργοποιήστε την υποστήριξη προσβασιμότητας της επιφάνειας εργασίας σας και ο πράκτορας θα συνεχίσει μόλις γίνει διαθέσιμη.</value>
+  </data>
+  <data name="DesktopAccessNotGrantedDetail" xml:space="preserve">
+    <value>Το σύστημα δεν έχει δώσει ακόμη πρόσβαση προσβασιμότητας στο Asura. Ο πράκτορας θα σας τη ζητήσει όταν χρειαστεί άλλη εφαρμογή.</value>
+  </data>
+  <data name="DesktopAccessNotNowButton" xml:space="preserve">
+    <value>Όχι τώρα</value>
+  </data>
+  <data name="DesktopAccessNotNowHelp" xml:space="preserve">
+    <value>Διακόπτει την αναμονή· ο πράκτορας ενημερώνεται ότι δεν παραχωρήθηκε πρόσβαση</value>
+  </data>
+  <data name="DesktopAccessNotNowName" xml:space="preserve">
+    <value>Να μην επιτραπεί τώρα στο Asura να χειρίζεται άλλες εφαρμογές</value>
+  </data>
+  <data name="DesktopAccessOpenListName" xml:space="preserve">
+    <value>Άνοιγμα της ενότητας {list} στις Ρυθμίσεις συστήματος</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsButton" xml:space="preserve">
+    <value>Άνοιγμα Ρυθμίσεων συστήματος</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsHelp" xml:space="preserve">
+    <value>Ανοίγει τη λίστα στις Ρυθμίσεις συστήματος όπου ενεργοποιείται το Asura</value>
+  </data>
+  <data name="DesktopAccessReassurance" xml:space="preserve">
+    <value>Αυτό επιτρέπει στο Asura να βλέπει και να χρησιμοποιεί άλλες εφαρμογές. Ο πράκτορας εξακολουθεί να ρωτά πριν από κάθε ενέργεια που αλλάζει κάτι.</value>
+  </data>
+  <data name="DesktopAccessSettingsDidNotOpen" xml:space="preserve">
+    <value>Οι Ρυθμίσεις συστήματος δεν άνοιξαν. Ανοίξτε τις μόνοι σας και μεταβείτε στο Απόρρητο και ασφάλεια.</value>
+  </data>
+  <data name="DesktopAccessSettingsFailedDetail" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να ανοίξει τις Ρυθμίσεις συστήματος. Ανοίξτε τις, μεταβείτε στο Απόρρητο και ασφάλεια › {list} και ενεργοποιήστε το Asura.</value>
+  </data>
+  <data name="DesktopAccessTitle" xml:space="preserve">
+    <value>Να επιτραπεί στο Asura να χειρίζεται άλλες εφαρμογές</value>
+  </data>
+  <data name="DesktopAccessTurnOnDetail" xml:space="preserve">
+    <value>Ενεργοποιήστε το Asura στο Απόρρητο και ασφάλεια › {list} στις Ρυθμίσεις συστήματος. Μέχρι τότε, ο πράκτορας θα σας το ζητά όταν χρειάζεται άλλη εφαρμογή.</value>
+  </data>
+  <data name="DesktopAccessUnavailableDetail" xml:space="preserve">
+    <value>Αυτό το αντίγραφο του Asura δεν μπορεί να χειριστεί άλλες εφαρμογές σε αυτόν τον υπολογιστή, οπότε δεν παρέχονται στον πράκτορα τα εργαλεία εφαρμογών υπολογιστή.</value>
+  </data>
+  <data name="DesktopAccessWaitingChip" xml:space="preserve">
+    <value>Αναμονή</value>
+  </data>
+  <data name="EnabledToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {Κανένα ενεργοποιημένο εργαλείο} one {# ενεργοποιημένο εργαλείο} other {# ενεργοποιημένα εργαλεία}}</value>
+  </data>
+  <data name="ExportHistoryTitle" xml:space="preserve">
+    <value>Εξαγωγή ιστορικού πράκτορα</value>
+  </data>
+  <data name="FailureHeadingGeneric" xml:space="preserve">
+    <value>Η απάντηση απέτυχε</value>
+  </data>
+  <data name="FailureHeadingModel" xml:space="preserve">
+    <value>Το μοντέλο {model} δεν μπόρεσε να απαντήσει</value>
+  </data>
+  <data name="FavoriteAddName" xml:space="preserve">
+    <value>Προσθήκη του {model} στα αγαπημένα μοντέλα</value>
+  </data>
+  <data name="FavoriteRemoveName" xml:space="preserve">
+    <value>Αφαίρεση του {model} από τα αγαπημένα μοντέλα</value>
+  </data>
+  <data name="FavoriteSaveFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αποθηκεύσει το αγαπημένο μοντέλο. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="FileAttachmentsUnavailable" xml:space="preserve">
+    <value>Τα συνημμένα αρχεία δεν είναι διαθέσιμα σε αυτόν τον χώρο εργασίας.</value>
+  </data>
+  <data name="FileToolsScopeNotice" xml:space="preserve">
+    <value>Τα εργαλεία αρχείων έχουν πρόσβαση μόνο στον φάκελο που είναι ανοιχτός στον επιλεγμένο πίνακα Αρχείων.</value>
+  </data>
+  <data name="ForkConversationName" xml:space="preserve">
+    <value>Διακλάδωση συνομιλίας από αυτό το μήνυμα</value>
+  </data>
+  <data name="ForkConversationTooltip" xml:space="preserve">
+    <value>Διακλάδωση συνομιλίας εδώ</value>
+  </data>
+  <data name="HideRevealedContentName" xml:space="preserve">
+    <value>Απόκρυψη αποκαλυφθέντος περιεχομένου</value>
+  </data>
+  <data name="HistoryControlsCorrupt" xml:space="preserve">
+    <value>Τα στοιχεία ελέγχου ιστορικού πράκτορα δεν είναι διαθέσιμα επειδή τα διατηρημένα μεταδεδομένα είναι κατεστραμμένα.</value>
+  </data>
+  <data name="HistoryControlsUnavailable" xml:space="preserve">
+    <value>Τα στοιχεία ελέγχου ιστορικού πράκτορα δεν είναι προσωρινά διαθέσιμα.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Η εξαγωγή ιστορικού πράκτορα ακυρώθηκε.</value>
+  </data>
+  <data name="HistoryExportChooseFolder" xml:space="preserve">
+    <value>Επιλέξτε φάκελο για την εξαγωγή.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να εξαγάγει το ιστορικό του πράκτορα και δεν μπόρεσε να αφαιρέσει το προσωρινό του αρχείο. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="HistoryExportFailedNoFile" xml:space="preserve">
+    <value>Η εξαγωγή ιστορικού πράκτορα απέτυχε. Δεν δημιουργήθηκε κανένα αρχείο.</value>
+  </data>
+  <data name="HistoryExportFailedPreserved" xml:space="preserve">
+    <value>Η εξαγωγή ιστορικού πράκτορα απέτυχε. Το υπάρχον αρχείο δεν άλλαξε.</value>
+  </data>
+  <data name="HistoryExportSaveFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αποθηκεύσει το αρχείο ιστορικού πράκτορα. Επιλέξτε άλλη τοποθεσία και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="HistoryExportStoppedCorrupt" xml:space="preserve">
+    <value>Η εξαγωγή διακόπηκε: ένα διατηρημένο αρχείο καταγραφής ελέγχου είναι ελλιπές ή κατεστραμμένο.</value>
+  </data>
+  <data name="HistoryExported" xml:space="preserve">
+    <value>{count, plural, one {Εξήχθη # εκτέλεση πράκτορα μόνο με μεταδεδομένα.} other {Εξήχθησαν # εκτελέσεις πράκτορα μόνο με μεταδεδομένα.}}</value>
+  </data>
+  <data name="HistoryFileType" xml:space="preserve">
+    <value>Ιστορικό πράκτορα Asura</value>
+  </data>
+  <data name="HistoryOperationActive" xml:space="preserve">
+    <value>Μια άλλη λειτουργία ιστορικού πράκτορα είναι ενεργή.</value>
+  </data>
+  <data name="HistoryRetentionApplied" xml:space="preserve">
+    <value>Η διατήρηση εφαρμόστηκε και οι παλαιότερες εκτελέσεις αφαιρέθηκαν.</value>
+  </data>
+  <data name="HistoryRetentionBalanced" xml:space="preserve">
+    <value>Ισορροπημένη</value>
+  </data>
+  <data name="HistoryRetentionCompact" xml:space="preserve">
+    <value>Συνεπτυγμένη</value>
+  </data>
+  <data name="HistoryRetentionConflict" xml:space="preserve">
+    <value>Η διατήρηση ιστορικού πράκτορα άλλαξε αλλού. Κάντε επαναφόρτωση και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="HistoryRetentionCorrupt" xml:space="preserve">
+    <value>Η διατήρηση ιστορικού πράκτορα είναι κατεστραμμένη και δεν άλλαξε.</value>
+  </data>
+  <data name="HistoryRetentionDescription" xml:space="preserve">
+    <value>{runs, plural, one {# εκτέλεση} other {# εκτελέσεις}} · {days, plural, one {# ημέρα} other {# ημέρες}}</value>
+  </data>
+  <data name="HistoryRetentionEffect" xml:space="preserve">
+    <value>Η εφαρμογή αυτής της ρύθμισης αφαιρεί αμέσως παλαιότερες αποθηκευμένες συνομιλίες πέρα από {runs, plural, one {# εκτέλεση} other {# εκτελέσεις}} ή {days, plural, one {# ημέρα} other {# ημέρες}}. Η τρέχουσα ενεργή εκτέλεση προστατεύεται.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Εκτεταμένη</value>
+  </data>
+  <data name="HistoryRetentionFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αλλάξει τη διάρκεια διατήρησης του ιστορικού πράκτορα. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="HistoryRetentionKeeping" xml:space="preserve">
+    <value>Διατήρηση έως {runs, plural, one {# εκτέλεσης} other {# εκτελέσεων}} για {days, plural, one {# ημέρα} other {# ημέρες}}.</value>
+  </data>
+  <data name="ImageDefaultName" xml:space="preserve">
+    <value>Εικόνα</value>
+  </data>
+  <data name="ImageFallback" xml:space="preserve">
+    <value>Εικόνα · {name}</value>
+  </data>
+  <data name="ImageLimit" xml:space="preserve">
+    <value>Μπορείτε να επισυνάψετε έως τέσσερις εικόνες σε μία προτροπή.</value>
+  </data>
+  <data name="ImageLoading" xml:space="preserve">
+    <value>Φόρτωση εικόνας…</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>Η προεπισκόπηση εικόνας δεν είναι διαθέσιμη</value>
+  </data>
+  <data name="ImagePreviewUnavailableNamed" xml:space="preserve">
+    <value>Η προεπισκόπηση εικόνας δεν είναι διαθέσιμη · {name}</value>
+  </data>
+  <data name="ImageSizeLimit" xml:space="preserve">
+    <value>Οι εικόνες που έχουν επισυναφθεί σε μία προτροπή υπερβαίνουν το όριο των 8 MiB.</value>
+  </data>
+  <data name="InputYieldWarning" xml:space="preserve">
+    <value>Η έγκριση παραχωρεί προσωρινά την είσοδο του τερματικού στον πράκτορα μόνο για αυτήν την ενέργεια. Η επόμενη φυσική σας είσοδος την ανακτά αμέσως.</value>
+  </data>
+  <data name="LocalMcpAccepting" xml:space="preserve">
+    <value>Αποδοχή συνδέσεων από πράκτορες σε αυτόν τον υπολογιστή.</value>
+  </data>
+  <data name="LocalMcpActionFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να το ολοκληρώσει. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="LocalMcpApplyPortName" xml:space="preserve">
+    <value>Εφαρμογή θύρας διακομιστή MCP του Asura ή επανάληψη</value>
+  </data>
+  <data name="LocalMcpApplying" xml:space="preserve">
+    <value>Εφαρμογή ρυθμίσεων MCP…</value>
+  </data>
+  <data name="LocalMcpApplyingDetail" xml:space="preserve">
+    <value>Εφαρμογή των ρυθμίσεων…</value>
+  </data>
+  <data name="LocalMcpCopyTokenButton" xml:space="preserve">
+    <value>Αντιγραφή token</value>
+  </data>
+  <data name="LocalMcpCopyTokenName" xml:space="preserve">
+    <value>Αντιγραφή token ελέγχου ταυτότητας MCP του Asura</value>
+  </data>
+  <data name="LocalMcpCopyUrlName" xml:space="preserve">
+    <value>Αντιγραφή URL διακομιστή MCP του Asura</value>
+  </data>
+  <data name="LocalMcpCopyUrlTooltip" xml:space="preserve">
+    <value>Αντιγραφή URL διακομιστή</value>
+  </data>
+  <data name="LocalMcpDescription" xml:space="preserve">
+    <value>Επιτρέψτε σε έναν πράκτορα σε αυτόν τον υπολογιστή να καλεί τα εργαλεία του Asura μέσω MCP. Τα δικαιώματα χώρου εργασίας και οι προτροπές έγκρισης εξακολουθούν να ισχύουν.</value>
+  </data>
+  <data name="LocalMcpErrorTitle" xml:space="preserve">
+    <value>Σφάλμα διακομιστή MCP</value>
+  </data>
+  <data name="LocalMcpHeading" xml:space="preserve">
+    <value>Χρήση του Asura από άλλον πράκτορα</value>
+  </data>
+  <data name="LocalMcpListenFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εκκίνηση του διακομιστή MCP. Η θύρα ενδέχεται να χρησιμοποιείται ή το token του να μην είναι αναγνώσιμο. Επιλέξτε άλλη θύρα ή αντικαταστήστε το token και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="LocalMcpMessageName" xml:space="preserve">
+    <value>Μήνυμα διακομιστή MCP του Asura</value>
+  </data>
+  <data name="LocalMcpNotListening" xml:space="preserve">
+    <value>Δεν ακούει. Ενεργοποιήστε το για να επιτρέψετε σε έναν πράκτορα σε αυτόν τον υπολογιστή να καλεί τα εργαλεία του Asura.</value>
+  </data>
+  <data name="LocalMcpPortDescription" xml:space="preserve">
+    <value>Ακούει μόνο σε αυτόν τον υπολογιστή. Η αλλαγή της θύρας επανεκκινεί τον διακομιστή.</value>
+  </data>
+  <data name="LocalMcpPortInvalid" xml:space="preserve">
+    <value>Εισαγάγετε μια θύρα από 1024 έως 65535.</value>
+  </data>
+  <data name="LocalMcpPortName" xml:space="preserve">
+    <value>Θύρα διακομιστή MCP του Asura</value>
+  </data>
+  <data name="LocalMcpReplaceTokenButton" xml:space="preserve">
+    <value>Αντικατάσταση token</value>
+  </data>
+  <data name="LocalMcpReplaceTokenName" xml:space="preserve">
+    <value>Αντικατάσταση token ελέγχου ταυτότητας MCP του Asura</value>
+  </data>
+  <data name="LocalMcpRunningStatus" xml:space="preserve">
+    <value>Εκτελείται · δέχεται συνδέσεις σε αυτόν τον υπολογιστή</value>
+  </data>
+  <data name="LocalMcpServerLabel" xml:space="preserve">
+    <value>Διακομιστής MCP</value>
+  </data>
+  <data name="LocalMcpSettingsNotApplied" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εφαρμογή των ρυθμίσεων MCP. Ελέγξτε τη θύρα και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="LocalMcpStartFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εκκίνηση του διακομιστή MCP. Ελέγξτε τις ρυθμίσεις του και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="LocalMcpStateApplying" xml:space="preserve">
+    <value>Εφαρμογή</value>
+  </data>
+  <data name="LocalMcpStateRunning" xml:space="preserve">
+    <value>Εκτελείται</value>
+  </data>
+  <data name="LocalMcpStatusName" xml:space="preserve">
+    <value>Κατάσταση διακομιστή MCP του Asura</value>
+  </data>
+  <data name="LocalMcpToggleName" xml:space="preserve">
+    <value>Ενεργοποίηση διακομιστή MCP του Asura</value>
+  </data>
+  <data name="LocalMcpTokenCopied" xml:space="preserve">
+    <value>Το token αντιγράφηκε. Επικολλήστε το στις ρυθμίσεις ελέγχου ταυτότητας MCP του πράκτορά σας.</value>
+  </data>
+  <data name="LocalMcpTokenDescription" xml:space="preserve">
+    <value>Αποστέλλεται με κάθε αίτημα ως bearer token. Η αντικατάστασή του αποσυνδέει κάθε συνδεδεμένο πράκτορα μέχρι να χρησιμοποιήσει το νέο.</value>
+  </data>
+  <data name="LocalMcpTokenLabel" xml:space="preserve">
+    <value>Token πρόσβασης</value>
+  </data>
+  <data name="LocalMcpTokenNotReplaced" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αντικατάσταση του token MCP. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="LocalMcpTokenReplaced" xml:space="preserve">
+    <value>Το token αντικαταστάθηκε. Αντιγράψτε το νέο token για να επανασυνδέσετε τους πράκτορές σας.</value>
+  </data>
+  <data name="LocalMcpUnavailable" xml:space="preserve">
+    <value>Ο διακομιστής MCP δεν είναι διαθέσιμος.</value>
+  </data>
+  <data name="LocalMcpUrlCopied" xml:space="preserve">
+    <value>Το URL του διακομιστή αντιγράφηκε.</value>
+  </data>
+  <data name="LocalMcpUrlDescription" xml:space="preserve">
+    <value>Στις ρυθμίσεις MCP του πράκτορα, επιλέξτε Streamable HTTP και επικολλήστε αυτήν τη διεύθυνση.</value>
+  </data>
+  <data name="LocalMcpUrlLabel" xml:space="preserve">
+    <value>URL διακομιστή</value>
+  </data>
+  <data name="LocalMcpUrlName" xml:space="preserve">
+    <value>URL διακομιστή MCP του Asura</value>
+  </data>
+  <data name="MacAccessibilityListName" xml:space="preserve">
+    <value>Προσβασιμότητα</value>
+  </data>
+  <data name="MacDeviceControlListName" xml:space="preserve">
+    <value>Έλεγχος συσκευής και πρόσβαση δεδομένων</value>
+  </data>
+  <data name="McpAddArgumentButton" xml:space="preserve">
+    <value>Προσθήκη ορίσματος</value>
+  </data>
+  <data name="McpAddArgumentName" xml:space="preserve">
+    <value>Προσθήκη ορίσματος διακομιστή MCP</value>
+  </data>
+  <data name="McpAddBindingButton" xml:space="preserve">
+    <value>Προσθήκη σύνδεσης</value>
+  </data>
+  <data name="McpAddBindingName" xml:space="preserve">
+    <value>Προσθήκη σύνδεσης περιβάλλοντος MCP</value>
+  </data>
+  <data name="McpAddHeaderButton" xml:space="preserve">
+    <value>Προσθήκη κεφαλίδας</value>
+  </data>
+  <data name="McpAddHeaderName" xml:space="preserve">
+    <value>Προσθήκη σύνδεσης κεφαλίδας HTTP MCP</value>
+  </data>
+  <data name="McpAddToolButton" xml:space="preserve">
+    <value>Προσθήκη εργαλείου</value>
+  </data>
+  <data name="McpAddToolName" xml:space="preserve">
+    <value>Προσθήκη ενεργοποιημένου εργαλείου MCP</value>
+  </data>
+  <data name="McpArgumentLimit" xml:space="preserve">
+    <value>{maximum, plural, one {Ένας διακομιστής MCP δεν μπορεί να έχει περισσότερα από # όρισμα. Αφαιρέστε ένα πριν προσθέσετε άλλο.} other {Ένας διακομιστής MCP δεν μπορεί να έχει περισσότερα από # ορίσματα. Αφαιρέστε ένα πριν προσθέσετε άλλο.}}</value>
+  </data>
+  <data name="McpArgumentName" xml:space="preserve">
+    <value>Όρισμα {position, number}</value>
+  </data>
+  <data name="McpArgumentWatermark" xml:space="preserve">
+    <value>Ένα όρισμα</value>
+  </data>
+  <data name="McpArgumentsHeading" xml:space="preserve">
+    <value>Ταξινομημένα ορίσματα</value>
+  </data>
+  <data name="McpArgumentsInvalid" xml:space="preserve">
+    <value>Ο διακομιστής απέρριψε τα ορίσματα ενός εργαλείου.</value>
+  </data>
+  <data name="McpArgumentsNote" xml:space="preserve">
+    <value>Κάθε γραμμή μεταβιβάζεται στον διακομιστή ως ένα όρισμα, ακριβώς όπως έχει γραφτεί. Οι γραμμές δεν συνενώνονται ποτέ σε εντολή κελύφους.</value>
+  </data>
+  <data name="McpChangeAddLocal" xml:space="preserve">
+    <value>Προσθήκη νέας τοπικής διεργασίας διακομιστή MCP</value>
+  </data>
+  <data name="McpChangeAddRemote" xml:space="preserve">
+    <value>Προσθήκη νέου απομακρυσμένου διακομιστή MCP Streamable HTTP</value>
+  </data>
+  <data name="McpChangeArguments" xml:space="preserve">
+    <value>Αλλαγή της ταξινομημένης λίστας ορισμάτων</value>
+  </data>
+  <data name="McpChangeEnable" xml:space="preserve">
+    <value>Ενεργοποίηση αυτού του διακομιστή</value>
+  </data>
+  <data name="McpChangeEnableTool" xml:space="preserve">
+    <value>Ενεργοποίηση εργαλείου MCP «{tool}»</value>
+  </data>
+  <data name="McpChangeEnableTools" xml:space="preserve">
+    <value>{count, plural, one {Ενεργοποίηση # επιπλέον εργαλείου MCP} other {Ενεργοποίηση # επιπλέον εργαλείων MCP}}</value>
+  </data>
+  <data name="McpChangeEndpoint" xml:space="preserve">
+    <value>Αλλαγή του απομακρυσμένου τελικού σημείου</value>
+  </data>
+  <data name="McpChangeEnvironment" xml:space="preserve">
+    <value>Αλλαγή μεταβλητών περιβάλλοντος που χρησιμοποιούν αποθηκευμένα διαπιστευτήρια</value>
+  </data>
+  <data name="McpChangeExecutable" xml:space="preserve">
+    <value>Αλλαγή του εκτελέσιμου αρχείου</value>
+  </data>
+  <data name="McpChangeHeaders" xml:space="preserve">
+    <value>Αλλαγή κεφαλίδων HTTP που χρησιμοποιούν αποθηκευμένα διαπιστευτήρια</value>
+  </data>
+  <data name="McpChangeRefused" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να κάνει αυτήν την αλλαγή στον διακομιστή MCP. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="McpChangeTransport" xml:space="preserve">
+    <value>Αλλαγή της μεταφοράς διακομιστή MCP</value>
+  </data>
+  <data name="McpChangeTrustImported" xml:space="preserve">
+    <value>Εμπιστοσύνη σε αυτόν τον εισηγμένο διακομιστή</value>
+  </data>
+  <data name="McpChangeWorkingDirectory" xml:space="preserve">
+    <value>Αλλαγή του καταλόγου εργασίας</value>
+  </data>
+  <data name="McpCleanupUncertain" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να επιβεβαιώσει ότι τερματίστηκε η διεργασία του διακομιστή. Επανεκκινήστε το Asura πριν δοκιμάσετε ξανά.</value>
+  </data>
+  <data name="McpConfirmTrustBeforeSaving" xml:space="preserve">
+    <value>Επιβεβαιώστε τις αξιόπιστες λεπτομέρειες μεταφοράς MCP πριν αποθηκεύσετε αυτό το προφίλ.</value>
+  </data>
+  <data name="McpConnectedLoadedTools" xml:space="preserve">
+    <value>Συνδέθηκε και φόρτωσε τα εργαλεία του.</value>
+  </data>
+  <data name="McpCredentialAutomationName" xml:space="preserve">
+    <value>{binding} αποθηκευμένο διαπιστευτήριο: {metadata}, {state}</value>
+  </data>
+  <data name="McpCredentialAvailable" xml:space="preserve">
+    <value>Διαθέσιμο σε αυτό το προφίλ διακομιστή MCP</value>
+  </data>
+  <data name="McpCredentialIdWatermark" xml:space="preserve">
+    <value>Αποθηκευμένο αναγνωριστικό διαπιστευτηρίου</value>
+  </data>
+  <data name="McpCredentialMetadataNotFound" xml:space="preserve">
+    <value>Δεν βρέθηκαν μεταδεδομένα διαπιστευτηρίου</value>
+  </data>
+  <data name="McpCredentialMissing" xml:space="preserve">
+    <value>Λείπει διαπιστευτήριο</value>
+  </data>
+  <data name="McpCredentialNotFound" xml:space="preserve">
+    <value>Δεν βρέθηκε</value>
+  </data>
+  <data name="McpCredentialWrongScope" xml:space="preserve">
+    <value>Εσφαλμένο εύρος · μη διαθέσιμο σε αυτό το προφίλ διακομιστή MCP</value>
+  </data>
+  <data name="McpDegraded" xml:space="preserve">
+    <value>Μια κλήση εργαλείου απέτυχε. Ο διακομιστής εξακολουθεί να εκτελείται.</value>
+  </data>
+  <data name="McpDiscoveryFailed" xml:space="preserve">
+    <value>Ο διακομιστής απέτυχε κατά την εκκίνηση ή τη φόρτωση των εργαλείων του.</value>
+  </data>
+  <data name="McpEditTitle" xml:space="preserve">
+    <value>Επεξεργασία διακομιστή MCP</value>
+  </data>
+  <data name="McpEditorCancelName" xml:space="preserve">
+    <value>Ακύρωση αλλαγών διακομιστή MCP</value>
+  </data>
+  <data name="McpEditorErrorsName" xml:space="preserve">
+    <value>Σφάλματα επικύρωσης διακομιστή MCP</value>
+  </data>
+  <data name="McpEditorFooterHint" xml:space="preserve">
+    <value>Οι ρυθμίσεις του διακομιστή και τα αποθηκευμένα διαπιστευτήρια διαχειρίζονται ξεχωριστά.</value>
+  </data>
+  <data name="McpEditorReviewAndSaveButton" xml:space="preserve">
+    <value>Έλεγχος και αποθήκευση…</value>
+  </data>
+  <data name="McpEditorReviewAndSaveName" xml:space="preserve">
+    <value>Έλεγχος και αποθήκευση διακομιστή MCP</value>
+  </data>
+  <data name="McpEmptyArgument" xml:space="preserve">
+    <value>(κενό όρισμα)</value>
+  </data>
+  <data name="McpEnableCheckBox" xml:space="preserve">
+    <value>Ενεργοποίηση αυτού του διακομιστή</value>
+  </data>
+  <data name="McpEnabledToolsHeading" xml:space="preserve">
+    <value>Ενεργοποιημένα εργαλεία</value>
+  </data>
+  <data name="McpEnabledToolsMatched" xml:space="preserve">
+    <value>{count, plural, =0 {Δεν βρέθηκε κανένα ενεργοποιημένο εργαλείο που να ταιριάζει.} one {Βρέθηκε # ενεργοποιημένο εργαλείο που ταιριάζει.} other {Βρέθηκαν # ενεργοποιημένα εργαλεία που ταιριάζουν.}}</value>
+  </data>
+  <data name="McpEnabledToolsNote" xml:space="preserve">
+    <value>Στον πράκτορα προσφέρονται μόνο τα εργαλεία που αναφέρονται εδώ, με ακριβή ορθογραφία και διάκριση πεζών-κεφαλαίων.</value>
+  </data>
+  <data name="McpEndpointFieldName" xml:space="preserve">
+    <value>Τελικό σημείο Streamable HTTP MCP</value>
+  </data>
+  <data name="McpEndpointHint" xml:space="preserve">
+    <value>Χρησιμοποιήστε HTTPS. Το απλό HTTP (χωρίς κρυπτογράφηση) γίνεται δεκτό μόνο για localhost ή ακριβή διεύθυνση IP loopback.</value>
+  </data>
+  <data name="McpEndpointLabel" xml:space="preserve">
+    <value>Τελικό σημείο Streamable HTTP</value>
+  </data>
+  <data name="McpEndpointNotAbsolute" xml:space="preserve">
+    <value>Το τελικό σημείο Streamable HTTP πρέπει να είναι απόλυτο URI HTTPS.</value>
+  </data>
+  <data name="McpEndpointNotHttps" xml:space="preserve">
+    <value>Το τελικό σημείο Streamable HTTP πρέπει να χρησιμοποιεί HTTPS· το απλό HTTP επιτρέπεται μόνο για ακριβή κεντρικό υπολογιστή loopback.</value>
+  </data>
+  <data name="McpEndpointRequired" xml:space="preserve">
+    <value>Απαιτείται τελικό σημείο Streamable HTTP.</value>
+  </data>
+  <data name="McpEnvironmentCredentialHelp" xml:space="preserve">
+    <value>Επιλέξτε ένα αποθηκευμένο διαπιστευτήριο. Μην εισάγετε τη μυστική τιμή.</value>
+  </data>
+  <data name="McpEnvironmentHeading" xml:space="preserve">
+    <value>Δεσμεύσεις περιβάλλοντος</value>
+  </data>
+  <data name="McpEnvironmentLimit" xml:space="preserve">
+    <value>{maximum, plural, one {Ένας διακομιστής MCP δεν μπορεί να έχει πάνω από # δέσμευση περιβάλλοντος. Αφαιρέστε μία πριν προσθέσετε άλλη.} other {Ένας διακομιστής MCP δεν μπορεί να έχει περισσότερες από # δεσμεύσεις περιβάλλοντος. Αφαιρέστε μία πριν προσθέσετε άλλη.}}</value>
+  </data>
+  <data name="McpEnvironmentNameField" xml:space="preserve">
+    <value>Όνομα μεταβλητής δέσμευσης περιβάλλοντος {position, number}</value>
+  </data>
+  <data name="McpEnvironmentNameRequired" xml:space="preserve">
+    <value>Απαιτείται όνομα μεταβλητής περιβάλλοντος.</value>
+  </data>
+  <data name="McpEnvironmentNote" xml:space="preserve">
+    <value>Επιλέξτε ένα όνομα μεταβλητής περιβάλλοντος και το αποθηκευμένο διαπιστευτήριο που πρέπει να χρησιμοποιεί.</value>
+  </data>
+  <data name="McpEnvironmentReferenceField" xml:space="preserve">
+    <value>Αναφορά μυστικού δέσμευσης περιβάλλοντος {position, number}</value>
+  </data>
+  <data name="McpEnvironmentReferenceRequired" xml:space="preserve">
+    <value>Απαιτείται αναφορά μυστικού περιβάλλοντος.</value>
+  </data>
+  <data name="McpEnvironmentRemove" xml:space="preserve">
+    <value>Αφαίρεση δέσμευσης περιβάλλοντος {position, number}</value>
+  </data>
+  <data name="McpEnvironmentVariableNamePlaceholder" xml:space="preserve">
+    <value>ΟΝΟΜΑ_ΜΕΤΑΒΛΗΤΗΣ</value>
+  </data>
+  <data name="McpExecutableFieldName" xml:space="preserve">
+    <value>Διαδρομή εκτελέσιμου αρχείου διακομιστή MCP</value>
+  </data>
+  <data name="McpExecutableHint" xml:space="preserve">
+    <value>Εισαγάγετε μία πλήρη διαδρομή εκτελέσιμου αρχείου. Το Asura το εκκινεί απευθείας· αυτό το πεδίο δεν είναι εντολή κελύφους.</value>
+  </data>
+  <data name="McpExecutableLabel" xml:space="preserve">
+    <value>Εκτελέσιμο</value>
+  </data>
+  <data name="McpExecutableNotFullPath" xml:space="preserve">
+    <value>Το εκτελέσιμο πρέπει να είναι πλήρης τοπική διαδρομή.</value>
+  </data>
+  <data name="McpExecutableRequired" xml:space="preserve">
+    <value>Απαιτείται εκτελέσιμο.</value>
+  </data>
+  <data name="McpExecutableWatermark" xml:space="preserve">
+    <value>/απόλυτη/διαδρομή/προς/διακομιστή</value>
+  </data>
+  <data name="McpHeaderCredentialHelp" xml:space="preserve">
+    <value>Επιλέξτε ένα αποθηκευμένο διαπιστευτήριο. Μην εισάγετε την τιμή της κεφαλίδας HTTP.</value>
+  </data>
+  <data name="McpHeaderLimit" xml:space="preserve">
+    <value>{maximum, plural, one {Ένας διακομιστής MCP δεν μπορεί να έχει πάνω από # δέσμευση κεφαλίδας HTTP. Αφαιρέστε μία πριν προσθέσετε άλλη.} other {Ένας διακομιστής MCP δεν μπορεί να έχει περισσότερες από # δεσμεύσεις κεφαλίδας HTTP. Αφαιρέστε μία πριν προσθέσετε άλλη.}}</value>
+  </data>
+  <data name="McpHeaderNameField" xml:space="preserve">
+    <value>Όνομα δέσμευσης κεφαλίδας HTTP {position, number}</value>
+  </data>
+  <data name="McpHeaderNameRequired" xml:space="preserve">
+    <value>Απαιτείται όνομα κεφαλίδας HTTP.</value>
+  </data>
+  <data name="McpHeaderReferenceField" xml:space="preserve">
+    <value>Αναφορά μυστικού δέσμευσης κεφαλίδας HTTP {position, number}</value>
+  </data>
+  <data name="McpHeaderReferenceRequired" xml:space="preserve">
+    <value>Απαιτείται αναφορά μυστικού κεφαλίδας HTTP.</value>
+  </data>
+  <data name="McpHeaderRemove" xml:space="preserve">
+    <value>Αφαίρεση δέσμευσης κεφαλίδας HTTP {position, number}</value>
+  </data>
+  <data name="McpHeadersHeading" xml:space="preserve">
+    <value>Μυστικές κεφαλίδες HTTP</value>
+  </data>
+  <data name="McpHeadersNote" xml:space="preserve">
+    <value>Επιλέξτε ένα όνομα κεφαλίδας HTTP και το αποθηκευμένο διαπιστευτήριο που πρέπει να χρησιμοποιεί.</value>
+  </data>
+  <data name="McpLaunchFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εκκίνηση του διακομιστή. Ελέγξτε την εντολή και τα ορίσματά του.</value>
+  </data>
+  <data name="McpLaunchPathInvalid" xml:space="preserve">
+    <value>Η εντολή και ο φάκελος εργασίας του διακομιστή πρέπει να είναι πλήρεις διαδρομές.</value>
+  </data>
+  <data name="McpLimitExceeded" xml:space="preserve">
+    <value>Ο διακομιστής υπερέβη το όριο που έχει ορίσει το Asura για τις απαντήσεις του.</value>
+  </data>
+  <data name="McpMessageInvalid" xml:space="preserve">
+    <value>Ο διακομιστής έστειλε μια απάντηση που το Asura δεν μπόρεσε να διαβάσει.</value>
+  </data>
+  <data name="McpMessageTooLarge" xml:space="preserve">
+    <value>Ο διακομιστής έστειλε μια απάντηση μεγαλύτερη από ό,τι αποδέχεται το Asura.</value>
+  </data>
+  <data name="McpMoveArgumentDownTooltip" xml:space="preserve">
+    <value>Μετακίνηση ορίσματος προς τα κάτω</value>
+  </data>
+  <data name="McpMoveArgumentUpTooltip" xml:space="preserve">
+    <value>Μετακίνηση ορίσματος προς τα πάνω</value>
+  </data>
+  <data name="McpMoveRowDownName" xml:space="preserve">
+    <value>Μετακίνηση στοιχείου {row} προς τα κάτω</value>
+  </data>
+  <data name="McpMoveRowUpName" xml:space="preserve">
+    <value>Μετακίνηση στοιχείου {row} προς τα πάνω</value>
+  </data>
+  <data name="McpNameFieldName" xml:space="preserve">
+    <value>Όνομα διακομιστή MCP</value>
+  </data>
+  <data name="McpNameRequired" xml:space="preserve">
+    <value>Απαιτείται όνομα διακομιστή.</value>
+  </data>
+  <data name="McpNameWatermark" xml:space="preserve">
+    <value>Τοπικά εργαλεία</value>
+  </data>
+  <data name="McpNetworkKillSwitch" xml:space="preserve">
+    <value>Ο διακόπτης αποκοπής δικτύου του χώρου εργασίας αποκλείει τον διακομιστή.</value>
+  </data>
+  <data name="McpNewTitle" xml:space="preserve">
+    <value>Νέος διακομιστής MCP</value>
+  </data>
+  <data name="McpProfileNotFound" xml:space="preserve">
+    <value>Αυτός ο διακομιστής αφαιρέθηκε.</value>
+  </data>
+  <data name="McpProfileRevisionMismatch" xml:space="preserve">
+    <value>Οι ρυθμίσεις του διακομιστή άλλαξαν κατά τη διάρκεια της δοκιμής. Δοκιμάστε τον ξανά.</value>
+  </data>
+  <data name="McpProgramFolder" xml:space="preserve">
+    <value>Ο φάκελος του προγράμματος</value>
+  </data>
+  <data name="McpProtocolUnsupported" xml:space="preserve">
+    <value>Ο διακομιστής χρησιμοποιεί μια έκδοση του MCP που το Asura δεν υποστηρίζει.</value>
+  </data>
+  <data name="McpRemoteError" xml:space="preserve">
+    <value>Ο διακομιστής ανέφερε σφάλμα.</value>
+  </data>
+  <data name="McpRemoveArgumentTooltip" xml:space="preserve">
+    <value>Αφαίρεση ορίσματος</value>
+  </data>
+  <data name="McpRemoveBindingTooltip" xml:space="preserve">
+    <value>Αφαίρεση δέσμευσης περιβάλλοντος</value>
+  </data>
+  <data name="McpRemoveHeaderTooltip" xml:space="preserve">
+    <value>Αφαίρεση δέσμευσης κεφαλίδας HTTP</value>
+  </data>
+  <data name="McpRemoveRowName" xml:space="preserve">
+    <value>Αφαίρεση στοιχείου {row}</value>
+  </data>
+  <data name="McpRemoveToolTooltip" xml:space="preserve">
+    <value>Αφαίρεση ενεργοποιημένου εργαλείου</value>
+  </data>
+  <data name="McpRequestCanceled" xml:space="preserve">
+    <value>Το αίτημα ακυρώθηκε.</value>
+  </data>
+  <data name="McpRunningForAgentRun" xml:space="preserve">
+    <value>Εκτελείται για μια εκτέλεση πράκτορα.</value>
+  </data>
+  <data name="McpSaveRefused" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να αποθηκεύσει τον διακομιστή MCP με αυτές τις ρυθμίσεις. Ελέγξτε κάθε τιμή και προσπαθήστε ξανά.</value>
+  </data>
+  <data name="McpSecretInvalid" xml:space="preserve">
+    <value>Ένα διαπιστευτήριο που χρησιμοποιεί αυτός ο διακομιστής δεν είναι σε μορφή που μπορεί να σταλεί.</value>
+  </data>
+  <data name="McpSecretLimitExceeded" xml:space="preserve">
+    <value>Τα διαπιστευτήρια αυτού του διακομιστή είναι πολύ μεγάλα για να σταλούν.</value>
+  </data>
+  <data name="McpSecretUnavailable" xml:space="preserve">
+    <value>Ένα διαπιστευτήριο που χρησιμοποιεί αυτός ο διακομιστής δεν είναι διαθέσιμο.</value>
+  </data>
+  <data name="McpServerDisabled" xml:space="preserve">
+    <value>Αυτός ο διακομιστής είναι απενεργοποιημένος για εκτελέσεις πράκτορα.</value>
+  </data>
+  <data name="McpServerExited" xml:space="preserve">
+    <value>Ο διακομιστής τερματίστηκε απροσδόκητα.</value>
+  </data>
+  <data name="McpServerFailed" xml:space="preserve">
+    <value>Ο διακομιστής σταμάτησε να λειτουργεί. Δοκιμάστε τον ξανά.</value>
+  </data>
+  <data name="McpServerNoLongerExists" xml:space="preserve">
+    <value>Αυτός ο διακομιστής MCP δεν υπάρχει πλέον.</value>
+  </data>
+  <data name="McpServerPickerTitle" xml:space="preserve">
+    <value>Επιλογή διακομιστή MCP</value>
+  </data>
+  <data name="McpServerStillRunning" xml:space="preserve">
+    <value>Ο διακομιστής εξακολουθεί να εκτελείται.</value>
+  </data>
+  <data name="McpServerStopped" xml:space="preserve">
+    <value>Ο διακομιστής σταμάτησε.</value>
+  </data>
+  <data name="McpServerStoppedWithErrors" xml:space="preserve">
+    <value>Ο διακομιστής σταμάτησε αφού έγραψε στην έξοδο σφαλμάτων του.</value>
+  </data>
+  <data name="McpStartingForAgentRun" xml:space="preserve">
+    <value>Εκκίνηση του διακομιστή για εκτέλεση πράκτορα…</value>
+  </data>
+  <data name="McpStartingServer" xml:space="preserve">
+    <value>Εκκίνηση του διακομιστή…</value>
+  </data>
+  <data name="McpTestCanceled" xml:space="preserve">
+    <value>Η δοκιμή ακυρώθηκε.</value>
+  </data>
+  <data name="McpTestTimedOut" xml:space="preserve">
+    <value>Ο διακομιστής δεν ολοκλήρωσε τη φόρτωση των εργαλείων του εγκαίρως.</value>
+  </data>
+  <data name="McpTestUnfinished" xml:space="preserve">
+    <value>Η δοκιμή δεν ολοκληρώθηκε. Προσπαθήστε ξανά.</value>
+  </data>
+  <data name="McpTestingConnection" xml:space="preserve">
+    <value>Δοκιμή της σύνδεσης και φόρτωση των εργαλείων του…</value>
+  </data>
+  <data name="McpToolCallFailed" xml:space="preserve">
+    <value>Μια κλήση εργαλείου απέτυχε.</value>
+  </data>
+  <data name="McpToolCapacityExceeded" xml:space="preserve">
+    <value>Είναι ενεργοποιημένα πάρα πολλά εργαλεία για μία εκτέλεση. Απενεργοποιήστε μερικά.</value>
+  </data>
+  <data name="McpToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {Κανένα εργαλείο} one {# εργαλείο} other {# εργαλεία}}</value>
+  </data>
+  <data name="McpToolLimit" xml:space="preserve">
+    <value>{maximum, plural, one {Ένας διακομιστής MCP δεν μπορεί να έχει πάνω από # ενεργοποιημένο εργαλείο. Αφαιρέστε ένα πριν προσθέσετε άλλο.} other {Ένας διακομιστής MCP δεν μπορεί να έχει περισσότερα από # ενεργοποιημένα εργαλεία. Αφαιρέστε ένα πριν προσθέσετε άλλο.}}</value>
+  </data>
+  <data name="McpToolNameField" xml:space="preserve">
+    <value>Όνομα ενεργοποιημένου εργαλείου MCP {position, number}</value>
+  </data>
+  <data name="McpToolNamePlaceholder" xml:space="preserve">
+    <value>ακριβές.όνομα.εργαλείου</value>
+  </data>
+  <data name="McpToolNameRequired" xml:space="preserve">
+    <value>Απαιτείται όνομα ενεργοποιημένου εργαλείου.</value>
+  </data>
+  <data name="McpToolOutcomeUnknown" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να επιβεβαιώσει αν ολοκληρώθηκε η τελευταία κλήση εργαλείου.</value>
+  </data>
+  <data name="McpToolRemove" xml:space="preserve">
+    <value>Αφαίρεση ενεργοποιημένου εργαλείου MCP {position, number}</value>
+  </data>
+  <data name="McpToolsChanged" xml:space="preserve">
+    <value>Τα εργαλεία του διακομιστή άλλαξαν. Δοκιμάστε ξανά τον διακομιστή για να τα ελέγξετε.</value>
+  </data>
+  <data name="McpToolsUnsupported" xml:space="preserve">
+    <value>Ο διακομιστής δεν προσφέρει εργαλεία.</value>
+  </data>
+  <data name="McpTransportClosed" xml:space="preserve">
+    <value>Η σύνδεση με τον διακομιστή χάθηκε.</value>
+  </data>
+  <data name="McpTransportComboName" xml:space="preserve">
+    <value>Μεταφορά διακομιστή MCP</value>
+  </data>
+  <data name="McpTransportHint" xml:space="preserve">
+    <value>Επιλέξτε μια τοπική διεργασία που εκκινείται απευθείας ή ένα απομακρυσμένο τελικό σημείο Streamable HTTP.</value>
+  </data>
+  <data name="McpTransportHttp" xml:space="preserve">
+    <value>Απομακρυσμένος διακομιστής (Streamable HTTP)</value>
+  </data>
+  <data name="McpTransportHttpDetail" xml:space="preserve">
+    <value>Σύνδεση σε ένα τελικό σημείο HTTPS· το απλό HTTP περιορίζεται σε loopback.</value>
+  </data>
+  <data name="McpTransportLabel" xml:space="preserve">
+    <value>Μεταφορά</value>
+  </data>
+  <data name="McpTransportSecurityLocal" xml:space="preserve">
+    <value>Τοπική διεργασία</value>
+  </data>
+  <data name="McpTransportSecurityPlaintext" xml:space="preserve">
+    <value>Απλό loopback · με ρητή αποδοχή</value>
+  </data>
+  <data name="McpTransportSecurityTls" xml:space="preserve">
+    <value>HTTPS · απαιτείται TLS</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>Τοπική διεργασία (stdio)</value>
+  </data>
+  <data name="McpTransportStdioDetail" xml:space="preserve">
+    <value>Απευθείας εκκίνηση ενός εκτελέσιμου αρχείου με πλήρη διαδρομή.</value>
+  </data>
+  <data name="McpTransportUnsupported" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να συνδεθεί σε αυτόν τον τύπο διακομιστή.</value>
+  </data>
+  <data name="McpTrustAcknowledgeHelp" xml:space="preserve">
+    <value>Απαιτείται πριν από την αποθήκευση αυτών των αλλαγών του διακομιστή MCP</value>
+  </data>
+  <data name="McpTrustAcknowledgeName" xml:space="preserve">
+    <value>Έλεγξα αυτόν τον διακομιστή MCP, τα διαπιστευτήριά του και τα ενεργοποιημένα εργαλεία</value>
+  </data>
+  <data name="McpTrustAcknowledgeText" xml:space="preserve">
+    <value>Έλεγξα αυτόν τον διακομιστή, τα διαπιστευτήριά του και τα ενεργοποιημένα εργαλεία.</value>
+  </data>
+  <data name="McpTrustBeforeTesting" xml:space="preserve">
+    <value>Εμπιστευτείτε αυτόν τον διακομιστή πριν τον δοκιμάσετε.</value>
+  </data>
+  <data name="McpTrustBeforeUsing" xml:space="preserve">
+    <value>Εμπιστευτείτε αυτόν τον διακομιστή πριν τον χρησιμοποιήσετε.</value>
+  </data>
+  <data name="McpTrustCancelName" xml:space="preserve">
+    <value>Ακύρωση επιβεβαίωσης εμπιστοσύνης MCP</value>
+  </data>
+  <data name="McpTrustChangesHeading" xml:space="preserve">
+    <value>Αλλαγές</value>
+  </data>
+  <data name="McpTrustCredentialReference" xml:space="preserve">
+    <value>Διαπιστευτήριο · {reference}</value>
+  </data>
+  <data name="McpTrustCredentialValuesHidden" xml:space="preserve">
+    <value>Οι τιμές των διαπιστευτηρίων δεν εμφανίζονται ποτέ.</value>
+  </data>
+  <data name="McpTrustDirectLaunch" xml:space="preserve">
+    <value>Απευθείας εκκίνηση</value>
+  </data>
+  <data name="McpTrustEndpointLabel" xml:space="preserve">
+    <value>Τελικό σημείο</value>
+  </data>
+  <data name="McpTrustEndpointName" xml:space="preserve">
+    <value>Αξιόπιστο τελικό σημείο Streamable HTTP MCP</value>
+  </data>
+  <data name="McpTrustEnvironmentCredentials" xml:space="preserve">
+    <value>Διαπιστευτήρια περιβάλλοντος</value>
+  </data>
+  <data name="McpTrustExecutableName" xml:space="preserve">
+    <value>Αξιόπιστο εκτελέσιμο MCP</value>
+  </data>
+  <data name="McpTrustHeaderCredentials" xml:space="preserve">
+    <value>Διαπιστευτήρια κεφαλίδων HTTP</value>
+  </data>
+  <data name="McpTrustHeaderValuesHidden" xml:space="preserve">
+    <value>Οι τιμές των κεφαλίδων δεν εμφανίζονται ποτέ.</value>
+  </data>
+  <data name="McpTrustLocalFootnote" xml:space="preserve">
+    <value>Ελέγξτε το εκτελέσιμο, τα ορίσματα και τα ονόματα μεταβλητών πριν το επιτρέψετε.</value>
+  </data>
+  <data name="McpTrustLocalText" xml:space="preserve">
+    <value>Το Asura θα εκτελέσει αυτό το εκτελέσιμο και θα μεταβιβάσει τις επιλεγμένες μεταβλητές περιβάλλοντος.</value>
+  </data>
+  <data name="McpTrustLocalTitle" xml:space="preserve">
+    <value>Εκτέλεση τοπικού διακομιστή</value>
+  </data>
+  <data name="McpTrustNoArguments" xml:space="preserve">
+    <value>Χωρίς ορίσματα</value>
+  </data>
+  <data name="McpTrustNoEnvironmentBindings" xml:space="preserve">
+    <value>Χωρίς δεσμεύσεις περιβάλλοντος</value>
+  </data>
+  <data name="McpTrustNoHeaders" xml:space="preserve">
+    <value>Χωρίς μυστικές κεφαλίδες HTTP</value>
+  </data>
+  <data name="McpTrustNoToolsEnabled" xml:space="preserve">
+    <value>Κανένα ενεργοποιημένο εργαλείο</value>
+  </data>
+  <data name="McpTrustRemoteEndpoint" xml:space="preserve">
+    <value>Απομακρυσμένο τελικό σημείο</value>
+  </data>
+  <data name="McpTrustRemoteFootnote" xml:space="preserve">
+    <value>Ελέγξτε τη διεύθυνση και τα ονόματα κεφαλίδων πριν το επιτρέψετε.</value>
+  </data>
+  <data name="McpTrustRemoteText" xml:space="preserve">
+    <value>Το Asura θα συνδεθεί σε αυτήν τη διεύθυνση και θα στείλει τις επιλεγμένες κεφαλίδες HTTP.</value>
+  </data>
+  <data name="McpTrustRemoteTitle" xml:space="preserve">
+    <value>Σύνδεση σε απομακρυσμένο διακομιστή</value>
+  </data>
+  <data name="McpTrustSaveButton" xml:space="preserve">
+    <value>Εμπιστοσύνη και αποθήκευση</value>
+  </data>
+  <data name="McpTrustSaveName" xml:space="preserve">
+    <value>Εμπιστοσύνη και αποθήκευση αλλαγών διακομιστή MCP</value>
+  </data>
+  <data name="McpTrustSubtitle" xml:space="preserve">
+    <value>Ελέγξτε τις αλλαγές στον διακομιστή «{server}» πριν από την αποθήκευση.</value>
+  </data>
+  <data name="McpTrustTitle" xml:space="preserve">
+    <value>Να θεωρηθούν αξιόπιστες αυτές οι αλλαγές διακομιστή MCP;</value>
+  </data>
+  <data name="McpTrustTransportSecurityLabel" xml:space="preserve">
+    <value>Ασφάλεια μεταφοράς</value>
+  </data>
+  <data name="McpTrustTransportSecurityName" xml:space="preserve">
+    <value>Αξιόπιστη ασφάλεια μεταφοράς MCP</value>
+  </data>
+  <data name="McpTrustWorkingDirectoryName" xml:space="preserve">
+    <value>Αξιόπιστος κατάλογος εργασίας MCP</value>
+  </data>
+  <data name="McpWorkingDirectoryFieldName" xml:space="preserve">
+    <value>Κατάλογος εργασίας διακομιστή MCP</value>
+  </data>
+  <data name="McpWorkingDirectoryLabel" xml:space="preserve">
+    <value>Κατάλογος εργασίας</value>
+  </data>
+  <data name="McpWorkingDirectoryNotFullPath" xml:space="preserve">
+    <value>Εισαγάγετε τον κατάλογο εργασίας ως πλήρη διαδρομή σε αυτόν τον υπολογιστή.</value>
+  </data>
+  <data name="McpWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Επιλογή καταλόγου εργασίας</value>
+  </data>
+  <data name="McpWorkingDirectoryRequired" xml:space="preserve">
+    <value>Απαιτείται κατάλογος εργασίας.</value>
+  </data>
+  <data name="McpWorkingDirectoryWatermark" xml:space="preserve">
+    <value>Προαιρετική απόλυτη διαδρομή</value>
+  </data>
+  <data name="McpWorkspaceRouteUnavailable" xml:space="preserve">
+    <value>Ο διακομιστής δεν μπόρεσε να προσπελάσει το περιβάλλον του χώρου εργασίας.</value>
+  </data>
+  <data name="MessageFiles" xml:space="preserve">
+    <value>Αρχεία · {files}</value>
+  </data>
+  <data name="ModelFilterName" xml:space="preserve">
+    <value>Φιλτράρισμα διαθέσιμων μοντέλων AI</value>
+  </data>
+  <data name="ModelFilterWatermark" xml:space="preserve">
+    <value>Φιλτράρισμα μοντέλων</value>
+  </data>
+  <data name="ModelListName" xml:space="preserve">
+    <value>Μοντέλα</value>
+  </data>
+  <data name="ModelPickerButtonName" xml:space="preserve">
+    <value>Επιλογή παρόχου AI και μοντέλου</value>
+  </data>
+  <data name="ModelRowCurrentName" xml:space="preserve">
+    <value>{model}, {provider}, τρέχον μοντέλο</value>
+  </data>
+  <data name="ModelUnavailable" xml:space="preserve">
+    <value>Μοντέλο μη διαθέσιμο</value>
+  </data>
+  <data name="ModelsAvailable" xml:space="preserve">
+    <value>{count, plural, one {Είναι διαθέσιμο # μοντέλο.} other {Είναι διαθέσιμα # μοντέλα.}}</value>
+  </data>
+  <data name="ModelsNoMatches" xml:space="preserve">
+    <value>Δεν υπάρχουν μοντέλα που να ταιριάζουν</value>
+  </data>
+  <data name="NewConversationButton" xml:space="preserve">
+    <value>Νέα συνομιλία</value>
+  </data>
+  <data name="NewConversationButtonName" xml:space="preserve">
+    <value>Έναρξη νέας συνομιλίας AI</value>
+  </data>
+  <data name="NewConversationWhileWorking" xml:space="preserve">
+    <value>Δεν είναι δυνατή η έναρξη νέας συνομιλίας ενώ ο πράκτορας εργάζεται. Διακόψτε τον πρώτα.</value>
+  </data>
+  <data name="NoModel" xml:space="preserve">
+    <value>Χωρίς μοντέλο</value>
+  </data>
+  <data name="NoPanelSelected" xml:space="preserve">
+    <value>Δεν έχει επιλεγεί πίνακας</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Δεν αναφέρθηκε</value>
+  </data>
+  <data name="OpenConversationFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να ανοίξει την αποθηκευμένη συνομιλία. Προσπαθήστε ξανά.</value>
+  </data>
+  <data name="OpenConversationName" xml:space="preserve">
+    <value>Άνοιγμα συνομιλίας {title}</value>
+  </data>
+  <data name="OpenImagePreviewName" xml:space="preserve">
+    <value>Άνοιγμα προεπισκόπησης εικόνας {name}</value>
+  </data>
+  <data name="PastedImageTooBig" xml:space="preserve">
+    <value>Η επικολλημένη εικόνα υπερβαίνει τα 4 MiB. Αλλάξτε το μέγεθός της ή επισυνάψτε την ως αρχείο.</value>
+  </data>
+  <data name="PastedImageTooLarge" xml:space="preserve">
+    <value>Η επικολλημένη εικόνα είναι πολύ μεγάλη. Αλλάξτε το μέγεθός της πριν την επικολλήσετε ξανά.</value>
+  </data>
+  <data name="PendingCapabilityNotice" xml:space="preserve">
+    <value>Οι δυνατότητες επαληθεύονται σε σχέση με το εύρος του επιλεγμένου πίνακα κατά την αποστολή.</value>
+  </data>
+  <data name="PendingImagesCount" xml:space="preserve">
+    <value>{count, plural, one {# συνημμένη εικόνα} other {# συνημμένες εικόνες}}</value>
+  </data>
+  <data name="PermissionAsk" xml:space="preserve">
+    <value>Ερώτηση</value>
+  </data>
+  <data name="PermissionAuto" xml:space="preserve">
+    <value>Αυτόματα</value>
+  </data>
+  <data name="PermissionOff" xml:space="preserve">
+    <value>Ανενεργό</value>
+  </data>
+  <data name="PersistenceConversationNotSaved" xml:space="preserve">
+    <value>Η συνομιλία δεν αποθηκεύτηκε</value>
+  </data>
+  <data name="PersistenceHiddenNotSaved" xml:space="preserve">
+    <value>Το κρυφό περιεχόμενο δεν αποθηκεύτηκε</value>
+  </data>
+  <data name="PinAgentPanelName" xml:space="preserve">
+    <value>Καρφίτσωμα ή ξεκαρφίτσωμα του πίνακα πράκτορα AI</value>
+  </data>
+  <data name="PlaceAnotherWindow" xml:space="preserve">
+    <value>Άλλο παράθυρο</value>
+  </data>
+  <data name="PlacePanel" xml:space="preserve">
+    <value>Πίνακας</value>
+  </data>
+  <data name="PlacePanels" xml:space="preserve">
+    <value>Πίνακες</value>
+  </data>
+  <data name="PlaceTab" xml:space="preserve">
+    <value>Καρτέλα</value>
+  </data>
+  <data name="PlaceThisWindow" xml:space="preserve">
+    <value>Αυτό το παράθυρο</value>
+  </data>
+  <data name="PlaceUntitledPanel" xml:space="preserve">
+    <value>Πίνακας χωρίς τίτλο</value>
+  </data>
+  <data name="PlaceWindow" xml:space="preserve">
+    <value>Παράθυρο</value>
+  </data>
+  <data name="PolicyAppDefault" xml:space="preserve">
+    <value>Προεπιλογή εφαρμογής: {permission}</value>
+  </data>
+  <data name="PolicyComparisonName" xml:space="preserve">
+    <value>{capability} · γραμμή βάσης {baseline} · εκτέλεση {run} · ενεργό {effective}</value>
+  </data>
+  <data name="PolicyComparisonSummary" xml:space="preserve">
+    <value>Γραμμή βάσης → εκτέλεση → ενεργό · γενιά {generation}</value>
+  </data>
+  <data name="PolicyModeFullAccess" xml:space="preserve">
+    <value>Πλήρης πρόσβαση</value>
+  </data>
+  <data name="PolicyPermissionsDiffer" xml:space="preserve">
+    <value>{count, plural, =0 {Όλα τα δικαιώματα συμφωνούν με την προεπιλογή της εφαρμογής.} one {# δικαίωμα διαφέρει από την προεπιλογή της εφαρμογής, επισημασμένο με κουκκίδα.} other {# δικαιώματα διαφέρουν από την προεπιλογή της εφαρμογής, επισημασμένα με κουκκίδα.}}</value>
+  </data>
+  <data name="PolicyProviderDisabled" xml:space="preserve">
+    <value>Απενεργοποιημένο · {name}</value>
+  </data>
+  <data name="PolicyProviderUnavailable" xml:space="preserve">
+    <value>Μη διαθέσιμο · {id}</value>
+  </data>
+  <data name="PolicyTransitionUpdated" xml:space="preserve">
+    <value>Τα δικαιώματα άλλαξαν</value>
+  </data>
+  <data name="PolicyTransitionYoloDisabled" xml:space="preserve">
+    <value>Η πλήρης πρόσβαση απενεργοποιήθηκε</value>
+  </data>
+  <data name="PolicyTransitionYoloEnabled" xml:space="preserve">
+    <value>Η πλήρης πρόσβαση ενεργοποιήθηκε</value>
+  </data>
+  <data name="PolicyTransitionYoloExpired" xml:space="preserve">
+    <value>Η πλήρης πρόσβαση έληξε</value>
+  </data>
+  <data name="PresenceBackground" xml:space="preserve">
+    <value>Παρασκήνιο</value>
+  </data>
+  <data name="PresenceFocused" xml:space="preserve">
+    <value>Εστιασμένο</value>
+  </data>
+  <data name="PresenceVisible" xml:space="preserve">
+    <value>Ορατό</value>
+  </data>
+  <data name="ProcessAvailableNotice" xml:space="preserve">
+    <value>Οι πληροφορίες τοπικών διεργασιών είναι διαθέσιμες.</value>
+  </data>
+  <data name="ProcessDisabledNotice" xml:space="preserve">
+    <value>Τα εργαλεία διεργασιών είναι απενεργοποιημένα σε αυτόν τον χώρο εργασίας.</value>
+  </data>
+  <data name="ProgressNameInProgress" xml:space="preserve">
+    <value>Πρόοδος πράκτορα AI · {message} · σε εξέλιξη</value>
+  </data>
+  <data name="ProgressNamePercent" xml:space="preserve">
+    <value>Πρόοδος πράκτορα AI · {message} · {percent}</value>
+  </data>
+  <data name="PromptBoxName" xml:space="preserve">
+    <value>Προτροπή πράκτορα AI</value>
+  </data>
+  <data name="PromptPlaceholder" xml:space="preserve">
+    <value>Ρωτήστε το Asura…</value>
+  </data>
+  <data name="PromptPlaceholderFailed" xml:space="preserve">
+    <value>Εκκαθαρίστε την αποτυχημένη εκτέλεση για να γράψετε νέο μήνυμα</value>
+  </data>
+  <data name="ProviderAccessDenied" xml:space="preserve">
+    <value>Ο πάροχος AI απέρριψε την πρόσβαση σε αυτήν τη λειτουργία.</value>
+  </data>
+  <data name="ProviderAddApiKeyBelow" xml:space="preserve">
+    <value>Προσθέστε ένα κλειδί API παρακάτω</value>
+  </data>
+  <data name="ProviderAddNewApiKeyBelow" xml:space="preserve">
+    <value>Προσθέστε ένα νέο κλειδί API παρακάτω</value>
+  </data>
+  <data name="ProviderApiKeyWatermark" xml:space="preserve">
+    <value>Επικολλήστε ένα κλειδί API</value>
+  </data>
+  <data name="ProviderAuthApiKey" xml:space="preserve">
+    <value>Κλειδί API</value>
+  </data>
+  <data name="ProviderAuthApiKeyDetail" xml:space="preserve">
+    <value>Χρήση κλειδιού API που είναι αποθηκευμένο στο {store}.</value>
+  </data>
+  <data name="ProviderAuthAws" xml:space="preserve">
+    <value>Αλυσίδα διαπιστευτηρίων AWS</value>
+  </data>
+  <data name="ProviderAuthAwsDetail" xml:space="preserve">
+    <value>Μόνο τυποποιημένη ρύθμιση· τα αιτήματα Bedrock αποτυγχάνουν με ασφάλεια (fail closed) έως ότου γίνει διαθέσιμο το SigV4.</value>
+  </data>
+  <data name="ProviderAuthBrowser" xml:space="preserve">
+    <value>OAuth προγράμματος περιήγησης</value>
+  </data>
+  <data name="ProviderAuthBrowserDetail" xml:space="preserve">
+    <value>Συνδεθείτε μέσω του προγράμματος περιήγησής σας. Το Asura διατηρεί τη συνεδρία στο {store}.</value>
+  </data>
+  <data name="ProviderAuthDevice" xml:space="preserve">
+    <value>Εξουσιοδότηση συσκευής</value>
+  </data>
+  <data name="ProviderAuthDeviceDetail" xml:space="preserve">
+    <value>Εισαγάγετε έναν σύντομο κωδικό στη ροή προγράμματος περιήγησης του παρόχου.</value>
+  </data>
+  <data name="ProviderAuthNone" xml:space="preserve">
+    <value>Χωρίς έλεγχο ταυτότητας</value>
+  </data>
+  <data name="ProviderAuthNoneDetail" xml:space="preserve">
+    <value>Επιτρέπεται μόνο για ακριβή τελικά σημεία loopback.</value>
+  </data>
+  <data name="ProviderAuthenticationCanceled" xml:space="preserve">
+    <value>Ο έλεγχος ταυτότητας ακυρώθηκε.</value>
+  </data>
+  <data name="ProviderAuthenticationDenied" xml:space="preserve">
+    <value>Ο έλεγχος ταυτότητας απορρίφθηκε.</value>
+  </data>
+  <data name="ProviderAuthenticationFailed" xml:space="preserve">
+    <value>Ο έλεγχος ταυτότητας απέτυχε.</value>
+  </data>
+  <data name="ProviderAuthenticationFlowUnsupported" xml:space="preserve">
+    <value>Αυτός ο πάροχος δεν υποστηρίζει την επιλεγμένη ροή ελέγχου ταυτότητας.</value>
+  </data>
+  <data name="ProviderAuthenticationLabel" xml:space="preserve">
+    <value>Έλεγχος ταυτότητας</value>
+  </data>
+  <data name="ProviderAuthenticationPrompt" xml:space="preserve">
+    <value>Επιλέξτε πώς το Asura ελέγχει την ταυτότητα αυτού του παρόχου.</value>
+  </data>
+  <data name="ProviderAvailable" xml:space="preserve">
+    <value>Αυτός ο πάροχος είναι διαθέσιμος.</value>
+  </data>
+  <data name="ProviderCategoryDirect" xml:space="preserve">
+    <value>Άμεσος</value>
+  </data>
+  <data name="ProviderCategoryGateway" xml:space="preserve">
+    <value>Πύλη</value>
+  </data>
+  <data name="ProviderCategoryLocal" xml:space="preserve">
+    <value>Τοπικός</value>
+  </data>
+  <data name="ProviderChatAlreadyRunning" xml:space="preserve">
+    <value>Ο εγγενής πράκτορας επεξεργάζεται ήδη μια απάντηση.</value>
+  </data>
+  <data name="ProviderChatBusy" xml:space="preserve">
+    <value>Περιμένετε την τρέχουσα απάντηση ή ακυρώστε την.</value>
+  </data>
+  <data name="ProviderChatCanceledStatus" xml:space="preserve">
+    <value>Η απάντηση ακυρώθηκε.</value>
+  </data>
+  <data name="ProviderChatCancelingStatus" xml:space="preserve">
+    <value>Ακύρωση απάντησης…</value>
+  </data>
+  <data name="ProviderChatChooseProvider" xml:space="preserve">
+    <value>Επιλέξτε έναν πάροχο για να ξεκινήσετε μια συνεδρία μόνο συνομιλίας.</value>
+  </data>
+  <data name="ProviderChatClearBeforeSwitching" xml:space="preserve">
+    <value>Εκκαθαρίστε την τρέχουσα συνομιλία πριν αλλάξετε πάροχο.</value>
+  </data>
+  <data name="ProviderChatInvalidStream" xml:space="preserve">
+    <value>Ο πάροχος επέστρεψε μη έγκυρη απάντηση ροής.</value>
+  </data>
+  <data name="ProviderChatLimitExceeded" xml:space="preserve">
+    <value>Η απάντηση υπερέβη τα όρια ασφαλείας του εγγενούς πράκτορα.</value>
+  </data>
+  <data name="ProviderChatNotCompleted" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ολοκλήρωση της εγγενούς απάντησης συνομιλίας.</value>
+  </data>
+  <data name="ProviderChatPromptTooLarge" xml:space="preserve">
+    <value>Η προτροπή υπερβαίνει το όριο εισόδου της συνομιλίας.</value>
+  </data>
+  <data name="ProviderChatReady" xml:space="preserve">
+    <value>Έτοιμο · {name}</value>
+  </data>
+  <data name="ProviderChatRequestFailed" xml:space="preserve">
+    <value>Το αίτημα προς τον πάροχο απέτυχε. Ελέγξτε το τελικό σημείο και το διαπιστευτήριό του.</value>
+  </data>
+  <data name="ProviderChatResponseCanceled" xml:space="preserve">
+    <value>Η απάντηση συνομιλίας ακυρώθηκε.</value>
+  </data>
+  <data name="ProviderChatResponseCompleted" xml:space="preserve">
+    <value>Η απάντηση ολοκληρώθηκε.</value>
+  </data>
+  <data name="ProviderChatWaiting" xml:space="preserve">
+    <value>Αναμονή για {name}…</value>
+  </data>
+  <data name="ProviderChooseAuthentication" xml:space="preserve">
+    <value>Επιλέξτε μια μέθοδο ελέγχου ταυτότητας.</value>
+  </data>
+  <data name="ProviderCodexVersionUnavailable" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανάγνωση της εγκατεστημένης έκδοσης του Codex. Εγκαταστήστε το Codex, προσθέστε το στο PATH και προσπαθήστε ξανά.</value>
+  </data>
+  <data name="ProviderComboName" xml:space="preserve">
+    <value>Πάροχος AI</value>
+  </data>
+  <data name="ProviderComingSoon" xml:space="preserve">
+    <value>{category} · Σύντομα διαθέσιμο</value>
+  </data>
+  <data name="ProviderCompleteInBrowser" xml:space="preserve">
+    <value>Ολοκληρώστε τον έλεγχο ταυτότητας στο πρόγραμμα περιήγησης.</value>
+  </data>
+  <data name="ProviderConfigurationInvalid" xml:space="preserve">
+    <value>Η ρύθμιση παραμέτρων του παρόχου AI δεν είναι έγκυρη.</value>
+  </data>
+  <data name="ProviderConfigurationValid" xml:space="preserve">
+    <value>Έγκυρη ρύθμιση παραμέτρων</value>
+  </data>
+  <data name="ProviderConnectBeforeSaving" xml:space="preserve">
+    <value>Συνδέστε αυτόν τον πάροχο πριν αποθηκεύσετε τη μέθοδο ελέγχου ταυτότητας OAuth.</value>
+  </data>
+  <data name="ProviderConnectInBrowser" xml:space="preserve">
+    <value>Σύνδεση στο πρόγραμμα περιήγησης</value>
+  </data>
+  <data name="ProviderConnectWithDeviceCode" xml:space="preserve">
+    <value>Σύνδεση με κωδικό συσκευής</value>
+  </data>
+  <data name="ProviderConnected" xml:space="preserve">
+    <value>Ο πάροχος συνδέθηκε</value>
+  </data>
+  <data name="ProviderConnectedModels" xml:space="preserve">
+    <value>Συνδέθηκε με {name}. {count, plural, one {Είναι διαθέσιμο # μοντέλο.} other {Είναι διαθέσιμα # μοντέλα.}}</value>
+  </data>
+  <data name="ProviderConnectionDropped" xml:space="preserve">
+    <value>Η σύνδεση με τον πάροχο AI διακόπηκε πριν ολοκληρωθεί η απάντηση. Στείλτε το μήνυμα ξανά.</value>
+  </data>
+  <data name="ProviderCredentialLabel" xml:space="preserve">
+    <value>Διαπιστευτήριο</value>
+  </data>
+  <data name="ProviderCredentialMissing" xml:space="preserve">
+    <value>Λείπει · {reference}</value>
+  </data>
+  <data name="ProviderCredentialMissingStatus" xml:space="preserve">
+    <value>Λείπει διαπιστευτήριο</value>
+  </data>
+  <data name="ProviderCredentialRejected" xml:space="preserve">
+    <value>Ο πάροχος AI απέρριψε το διαπιστευτήριό του.</value>
+  </data>
+  <data name="ProviderCredentialUnavailable" xml:space="preserve">
+    <value>Το διαπιστευτήριο του παρόχου AI δεν είναι διαθέσιμο.</value>
+  </data>
+  <data name="ProviderDefaultModelLabel" xml:space="preserve">
+    <value>Προεπιλεγμένο μοντέλο</value>
+  </data>
+  <data name="ProviderDefaultModelNotReturned" xml:space="preserve">
+    <value>Το τελικό σημείο είναι προσβάσιμο, αλλά δεν επέστρεψε το ρυθμισμένο προεπιλεγμένο μοντέλο.</value>
+  </data>
+  <data name="ProviderDefaultModelRequired" xml:space="preserve">
+    <value>Απαιτείται προεπιλεγμένο μοντέλο.</value>
+  </data>
+  <data name="ProviderDefaultModelWatermark" xml:space="preserve">
+    <value>Εκτελέστε Δοκιμή για εντοπισμό μοντέλων ή εισαγάγετε ένα αναγνωριστικό μοντέλου</value>
+  </data>
+  <data name="ProviderDeviceCodeExpired" xml:space="preserve">
+    <value>Ο κωδικός συσκευής έληξε.</value>
+  </data>
+  <data name="ProviderDeviceCodeLabel" xml:space="preserve">
+    <value>Κωδικός συσκευής</value>
+  </data>
+  <data name="ProviderDisabledDetail" xml:space="preserve">
+    <value>Αυτός ο πάροχος είναι απενεργοποιημένος.</value>
+  </data>
+  <data name="ProviderDisplayOrderLabel" xml:space="preserve">
+    <value>Σειρά εμφάνισης</value>
+  </data>
+  <data name="ProviderEditTitle" xml:space="preserve">
+    <value>Επεξεργασία παρόχου AI</value>
+  </data>
+  <data name="ProviderEditorFooterHint" xml:space="preserve">
+    <value>Οι δοκιμές φορτώνουν τη λίστα μοντέλων του παρόχου.</value>
+  </data>
+  <data name="ProviderEnableCheckBox" xml:space="preserve">
+    <value>Ενεργοποίηση αυτού του παρόχου για μελλοντική επιλογή πράκτορα</value>
+  </data>
+  <data name="ProviderEndedWithoutReason" xml:space="preserve">
+    <value>Ο πάροχος AI τερμάτισε την απάντηση με σφάλμα χωρίς να αναφέρει αιτία. Στείλτε το μήνυμα ξανά.</value>
+  </data>
+  <data name="ProviderEndpointInvalid" xml:space="preserve">
+    <value>Το τελικό σημείο πρέπει να είναι απόλυτο URI HTTP(S).</value>
+  </data>
+  <data name="ProviderEndpointLabel" xml:space="preserve">
+    <value>Βασικό τελικό σημείο API</value>
+  </data>
+  <data name="ProviderEndpointPolicy" xml:space="preserve">
+    <value>Απαιτείται HTTPS, εκτός από ακριβές τελικό σημείο loopback. Οι ανακατευθύνσεις, τα ενσωματωμένα διαπιστευτήρια, τα ερωτήματα και τα τμήματα απορρίπτονται.</value>
+  </data>
+  <data name="ProviderEndpointPolicyOAuth" xml:space="preserve">
+    <value>Οι προορισμοί αιτημάτων OAuth είναι καρφιτσωμένοι στο επίσημο τελικό σημείο του παρόχου.</value>
+  </data>
+  <data name="ProviderEndpointRequired" xml:space="preserve">
+    <value>Απαιτείται τελικό σημείο.</value>
+  </data>
+  <data name="ProviderEnterApiKeyFirst" xml:space="preserve">
+    <value>Εισαγάγετε ένα κλειδί API πριν από την αποθήκευσή του.</value>
+  </data>
+  <data name="ProviderEnterDeviceCode" xml:space="preserve">
+    <value>Εισαγάγετε τον κωδικό συσκευής στο πρόγραμμα περιήγησης και στη συνέχεια επιστρέψτε εδώ.</value>
+  </data>
+  <data name="ProviderFieldLabel" xml:space="preserve">
+    <value>Πάροχος</value>
+  </data>
+  <data name="ProviderInteractiveUnavailableBuild" xml:space="preserve">
+    <value>Ο διαδραστικός έλεγχος ταυτότητας δεν είναι διαθέσιμος σε αυτήν τη δομή (build).</value>
+  </data>
+  <data name="ProviderInvalidResponse" xml:space="preserve">
+    <value>Ο πάροχος AI επέστρεψε μη υποστηριζόμενη ή μη έγκυρη απάντηση.</value>
+  </data>
+  <data name="ProviderKeyStored" xml:space="preserve">
+    <value>Το κλειδί API αποθηκεύτηκε στο {store} και επιλέχθηκε για αυτόν τον πάροχο.</value>
+  </data>
+  <data name="ProviderLastModelsLabel" xml:space="preserve">
+    <value>Μοντέλα που εντοπίστηκαν τελευταία</value>
+  </data>
+  <data name="ProviderLimitReached" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να προσθέσει άλλους παρόχους AI. Διαγράψτε έναν που δεν χρησιμοποιείτε και στη συνέχεια προσθέστε τον νέο.</value>
+  </data>
+  <data name="ProviderLoadingModels" xml:space="preserve">
+    <value>Φόρτωση της λίστας μοντέλων του παρόχου…</value>
+  </data>
+  <data name="ProviderMalformedResponse" xml:space="preserve">
+    <value>Ο πάροχος AI επέστρεψε μια απάντηση που το Asura δεν μπόρεσε να διαβάσει ({site}).</value>
+  </data>
+  <data name="ProviderMissingCredential" xml:space="preserve">
+    <value>Λείπει διαπιστευτήριο</value>
+  </data>
+  <data name="ProviderModelUnavailable" xml:space="preserve">
+    <value>Το ρυθμισμένο μοντέλο AI δεν είναι διαθέσιμο.</value>
+  </data>
+  <data name="ProviderModelsNotLoaded" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η φόρτωση μοντέλων από αυτόν τον πάροχο.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>Απαιτείται όνομα παρόχου.</value>
+  </data>
+  <data name="ProviderNameWatermark" xml:space="preserve">
+    <value>OpenAI παραγωγής</value>
+  </data>
+  <data name="ProviderNewApiKeyLabel" xml:space="preserve">
+    <value>Νέο κλειδί API</value>
+  </data>
+  <data name="ProviderNewApiKeyName" xml:space="preserve">
+    <value>Νέο κλειδί API παρόχου</value>
+  </data>
+  <data name="ProviderNewTitle" xml:space="preserve">
+    <value>Νέος πάροχος AI</value>
+  </data>
+  <data name="ProviderNoAuthenticationNotAllowed" xml:space="preserve">
+    <value>Μόνο ένας πάροχος συμβατός με OpenAI που εκτελείται σε αυτόν τον υπολογιστή μπορεί να λειτουργήσει χωρίς έλεγχο ταυτότητας. Επιλέξτε μια μέθοδο ελέγχου ταυτότητας.</value>
+  </data>
+  <data name="ProviderNoImageInput" xml:space="preserve">
+    <value>Ο επιλεγμένος πάροχος AI δεν υποστηρίζει είσοδο εικόνας.</value>
+  </data>
+  <data name="ProviderNoLongerExists" xml:space="preserve">
+    <value>Αυτός ο πάροχος AI δεν υπάρχει πλέον.</value>
+  </data>
+  <data name="ProviderNotSupported" xml:space="preserve">
+    <value>Το Asura δεν υποστηρίζει ακόμη αυτόν τον πάροχο AI, επομένως δεν μπορείτε να τον αποθηκεύσετε ή να τον δοκιμάσετε.</value>
+  </data>
+  <data name="ProviderOAuthExchangeRejected" xml:space="preserve">
+    <value>Το OpenAI απέρριψε την ανταλλαγή διακριτικού (token) OAuth. Ξεκινήστε ξανά τον έλεγχο ταυτότητας.</value>
+  </data>
+  <data name="ProviderOAuthExchangeUnavailable" xml:space="preserve">
+    <value>Η ανταλλαγή διακριτικού OAuth του OpenAI δεν είναι προσωρινά διαθέσιμη.</value>
+  </data>
+  <data name="ProviderOAuthInvalidExpiry" xml:space="preserve">
+    <value>Η απάντηση OAuth του OpenAI περιλάμβανε μη έγκυρη λήξη διακριτικού.</value>
+  </data>
+  <data name="ProviderOAuthInvalidResponse" xml:space="preserve">
+    <value>Το OpenAI επέστρεψε μη έγκυρη απάντηση διακριτικού OAuth.</value>
+  </data>
+  <data name="ProviderOAuthMissingAccessToken" xml:space="preserve">
+    <value>Η απάντηση OAuth του OpenAI δεν περιλάμβανε έγκυρο διακριτικό πρόσβασης (access token).</value>
+  </data>
+  <data name="ProviderOAuthMissingRefreshToken" xml:space="preserve">
+    <value>Η απάντηση OAuth του OpenAI δεν περιλάμβανε διακριτικό ανανέωσης (refresh token).</value>
+  </data>
+  <data name="ProviderOAuthPageComplete" xml:space="preserve">
+    <value>Ο έλεγχος ταυτότητας ολοκληρώθηκε. Επιστρέψτε στο Asura.</value>
+  </data>
+  <data name="ProviderOAuthPageFailed" xml:space="preserve">
+    <value>{reason} Επιστρέψτε στο Asura.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingAccessToken" xml:space="preserve">
+    <value>Η απάντηση OAuth του OpenAI δεν περιλάμβανε έγκυρο διακριτικό πρόσβασης (access token).</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingRefreshToken" xml:space="preserve">
+    <value>Η απάντηση OAuth του OpenAI δεν περιλάμβανε διακριτικό ανανέωσης (refresh token).</value>
+  </data>
+  <data name="ProviderOAuthSessionStored" xml:space="preserve">
+    <value>Η συνεδρία OAuth αποθηκεύτηκε στο {store}.</value>
+  </data>
+  <data name="ProviderOAuthStoreFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αποθηκεύσει τη συνεδρία OAuth στο {store}. Ελέγξτε ότι είναι ξεκλειδωμένο και προσπαθήστε ξανά.</value>
+  </data>
+  <data name="ProviderProfileDisabledNotSelected" xml:space="preserve">
+    <value>Αυτό το προφίλ παρόχου AI είναι απενεργοποιημένο και δεν θα επιλεγεί.</value>
+  </data>
+  <data name="ProviderProtocolNotImplemented" xml:space="preserve">
+    <value>Αυτό το πρωτόκολλο παρόχου AI δεν έχει υλοποιηθεί και δεν θα επιλεγεί.</value>
+  </data>
+  <data name="ProviderQuotaExceeded" xml:space="preserve">
+    <value>Ο λογαριασμός του παρόχου AI δεν έχει διαθέσιμο όριο χρήσης (quota).</value>
+  </data>
+  <data name="ProviderRateLimited" xml:space="preserve">
+    <value>Ο πάροχος AI περιόρισε προσωρινά τον ρυθμό αιτημάτων.</value>
+  </data>
+  <data name="ProviderReadyDetail" xml:space="preserve">
+    <value>Έτοιμο.</value>
+  </data>
+  <data name="ProviderReadyToAuthenticate" xml:space="preserve">
+    <value>Έτοιμο για έναρξη διαδραστικού ελέγχου ταυτότητας.</value>
+  </data>
+  <data name="ProviderRejectedWithCode" xml:space="preserve">
+    <value>Ο πάροχος AI απέρριψε το αίτημα ({code}).</value>
+  </data>
+  <data name="ProviderRequestCanceled" xml:space="preserve">
+    <value>Το αίτημα προς τον πάροχο AI ακυρώθηκε.</value>
+  </data>
+  <data name="ProviderRequestRejected" xml:space="preserve">
+    <value>Ο πάροχος AI απέρριψε το αίτημα.</value>
+  </data>
+  <data name="ProviderRequestTimedOut" xml:space="preserve">
+    <value>Έληξε το χρονικό όριο του αιτήματος προς τον πάροχο AI.</value>
+  </data>
+  <data name="ProviderRequestTooLarge" xml:space="preserve">
+    <value>Η συνομιλία και τα συνημμένα είναι πολύ μεγάλα για αποστολή. Ξεκινήστε μια νέα συνομιλία ή χρησιμοποιήστε μικρότερα συνημμένα.</value>
+  </data>
+  <data name="ProviderResponseTooLarge" xml:space="preserve">
+    <value>Η απάντηση του παρόχου AI υπερέβη το όριο ασφαλείας της.</value>
+  </data>
+  <data name="ProviderSaveButton" xml:space="preserve">
+    <value>Αποθήκευση παρόχου</value>
+  </data>
+  <data name="ProviderSaveRefused" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να αποθηκεύσει τον πάροχο με αυτές τις ρυθμίσεις. Ελέγξτε κάθε τιμή και προσπαθήστε ξανά.</value>
+  </data>
+  <data name="ProviderSecretKindApiKey" xml:space="preserve">
+    <value>Κλειδί API</value>
+  </data>
+  <data name="ProviderSelectedProfileUnavailable" xml:space="preserve">
+    <value>Το επιλεγμένο προφίλ παρόχου AI δεν είναι διαθέσιμο.</value>
+  </data>
+  <data name="ProviderSignInPageFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατό το άνοιγμα της σελίδας σύνδεσης. Προσπαθήστε ξανά.</value>
+  </data>
+  <data name="ProviderSignInSessionStored" xml:space="preserve">
+    <value>Συνδέθηκε. Η συνεδρία σύνδεσης αποθηκεύτηκε στο {store}.</value>
+  </data>
+  <data name="ProviderSignInStartFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να ξεκινήσει τη σύνδεση. Προσπαθήστε ξανά.</value>
+  </data>
+  <data name="ProviderStartingAuthentication" xml:space="preserve">
+    <value>Έναρξη ελέγχου ταυτότητας…</value>
+  </data>
+  <data name="ProviderStoreApiKeyButton" xml:space="preserve">
+    <value>Αποθήκευση κλειδιού API</value>
+  </data>
+  <data name="ProviderStoreApiKeyName" xml:space="preserve">
+    <value>Αποθήκευση του κλειδιού API στο {store}</value>
+  </data>
+  <data name="ProviderStoreApiKeyNote" xml:space="preserve">
+    <value>Οι επιλογές Αποθήκευση κλειδιού API, Δοκιμή ή Αποθήκευση παρόχου γράφουν το κλειδί που εισαγάγατε στο {store} και το επιλέγουν εδώ. Ένα αποθηκευμένο κλειδί παραμένει στο {store} αν ακυρώσετε· τα υπάρχοντα κλειδιά δεν αντικαθίστανται.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeSaving" xml:space="preserve">
+    <value>Αποθηκεύστε το κλειδί API που εισαγάγατε πριν αποθηκεύσετε τον πάροχο.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeTesting" xml:space="preserve">
+    <value>Αποθηκεύστε το κλειδί API στο {store} πριν από τη δοκιμή.</value>
+  </data>
+  <data name="ProviderStoreKeyCanceled" xml:space="preserve">
+    <value>Η αποθήκευση του κλειδιού API ακυρώθηκε.</value>
+  </data>
+  <data name="ProviderStoreKeyFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αποθηκεύσει το κλειδί API. Εισαγάγετε όνομα παρόχου και κλειδί και προσπαθήστε ξανά.</value>
+  </data>
+  <data name="ProviderStoreKeyFailedLocked" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αποθηκεύσει το κλειδί API. Ελέγξτε ότι το {store} είναι ξεκλειδωμένο και προσπαθήστε ξανά.</value>
+  </data>
+  <data name="ProviderTestButton" xml:space="preserve">
+    <value>Δοκιμή</value>
+  </data>
+  <data name="ProviderTestCanceledDetail" xml:space="preserve">
+    <value>Η δοκιμή του παρόχου ακυρώθηκε.</value>
+  </data>
+  <data name="ProviderTestCanceledStatus" xml:space="preserve">
+    <value>Η δοκιμή ακυρώθηκε</value>
+  </data>
+  <data name="ProviderTestCannotStart" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να δοκιμάσει τον πάροχο με αυτές τις ρυθμίσεις. Ελέγξτε το τελικό σημείο και τον έλεγχο ταυτότητας και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="ProviderTestDetailInitial" xml:space="preserve">
+    <value>Οι δοκιμές χρησιμοποιούν το αποθηκευμένο διαπιστευτήριο για να φορτώσουν τη λίστα μοντέλων του παρόχου.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Η δοκιμή απέτυχε</value>
+  </data>
+  <data name="ProviderTestUnfinished" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να ολοκληρώσει τη δοκιμή του παρόχου AI. Προσπαθήστε ξανά.</value>
+  </data>
+  <data name="ProviderTesting" xml:space="preserve">
+    <value>Δοκιμή παρόχου</value>
+  </data>
+  <data name="ProviderUnavailable" xml:space="preserve">
+    <value>Ο πάροχος AI δεν είναι διαθέσιμος.</value>
+  </data>
+  <data name="ProviderUnavailableName" xml:space="preserve">
+    <value>Πάροχος μη διαθέσιμος</value>
+  </data>
+  <data name="ProviderUnavailableSend" xml:space="preserve">
+    <value>Ο πάροχος AI δεν είναι διαθέσιμος. Επιλέξτε έναν ενεργοποιημένο πάροχο στον επιλογέα μοντέλου και στείλτε ξανά.</value>
+  </data>
+  <data name="ProviderUnavailableStatus" xml:space="preserve">
+    <value>Πάροχος μη διαθέσιμος</value>
+  </data>
+  <data name="ProviderUnavailableWithCode" xml:space="preserve">
+    <value>Ο πάροχος AI δεν είναι διαθέσιμος ({code}). Στείλτε το μήνυμα ξανά.</value>
+  </data>
+  <data name="ProviderUnreachable" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να επικοινωνήσει με τον πάροχο AI. Ελέγξτε τη σύνδεση δικτύου και στείλτε ξανά.</value>
+  </data>
+  <data name="ProviderUnsupportedResponsePart" xml:space="preserve">
+    <value>{kind, select, output {Ο πάροχος AI έστειλε έναν τύπο εξόδου που το Asura δεν μπορεί να διαβάσει ακόμη («{identifier}»). Ενημερώστε το Asura ή επιλέξτε άλλο μοντέλο.} stop {Ο πάροχος AI έστειλε μια αιτία πρόωρης διακοπής που το Asura δεν μπορεί να διαβάσει ακόμη («{identifier}»). Ενημερώστε το Asura ή επιλέξτε άλλο μοντέλο.} other {Ο πάροχος AI έστειλε μια απάντηση που το Asura δεν μπορεί να διαβάσει ακόμη («{identifier}»). Ενημερώστε το Asura ή επιλέξτε άλλο μοντέλο.}}</value>
+  </data>
+  <data name="ProviderUsesProtocol" xml:space="preserve">
+    <value>Χρησιμοποιεί το {protocol}.</value>
+  </data>
+  <data name="ProvidersUnavailable" xml:space="preserve">
+    <value>Οι πάροχοι AI δεν είναι διαθέσιμοι σε αυτήν την έκδοση του Asura.</value>
+  </data>
+  <data name="ProvisionalThought" xml:space="preserve">
+    <value>Σκέψη</value>
+  </data>
+  <data name="QuestionAnswerBoxName" xml:space="preserve">
+    <value>Απάντηση στην ερώτηση του πράκτορα AI</value>
+  </data>
+  <data name="QuestionAnswerInvalid" xml:space="preserve">
+    <value>Εισαγάγετε μια εκτυπώσιμη απάντηση μίας γραμμής χωρίς κωδικούς πρόσβασης, tokens, ιδιωτικά κλειδιά ή άλλα διαπιστευτήρια.</value>
+  </data>
+  <data name="QuestionAnswerLabel" xml:space="preserve">
+    <value>Η απάντησή σας</value>
+  </data>
+  <data name="QuestionCardHeading" xml:space="preserve">
+    <value>Απαιτείται εισαγωγή</value>
+  </data>
+  <data name="QuestionCardName" xml:space="preserve">
+    <value>Ερώτηση πράκτορα AI · {question} · λήγει {time}</value>
+  </data>
+  <data name="QuestionExpires" xml:space="preserve">
+    <value>Λήγει · {time}</value>
+  </data>
+  <data name="QuestionLabel" xml:space="preserve">
+    <value>Ερώτηση</value>
+  </data>
+  <data name="QuestionSendButton" xml:space="preserve">
+    <value>Αποστολή απάντησης</value>
+  </data>
+  <data name="QuestionSendName" xml:space="preserve">
+    <value>Αποστολή απάντησης στον πράκτορα AI</value>
+  </data>
+  <data name="QuestionSkipButton" xml:space="preserve">
+    <value>Παράλειψη</value>
+  </data>
+  <data name="QuestionSkipHelp" xml:space="preserve">
+    <value>Συνέχεια χωρίς απάντηση</value>
+  </data>
+  <data name="QuestionSkipName" xml:space="preserve">
+    <value>Παράλειψη της ερώτησης του πράκτορα AI</value>
+  </data>
+  <data name="QueueBlockedBySecrets" xml:space="preserve">
+    <value>Κλειδώστε τα μυστικά μηνύματος και απενεργοποιήστε την επιλογή «Αποστολή ανεπεξέργαστων μυστικών» για προσθήκη στην ουρά ή περιμένετε να ολοκληρώσει ο πράκτορας πριν στείλετε.</value>
+  </data>
+  <data name="QueueMessageButton" xml:space="preserve">
+    <value>Προσθήκη μηνύματος στην ουρά</value>
+  </data>
+  <data name="QueueMessageName" xml:space="preserve">
+    <value>Προσθήκη μηνύματος στην ουρά για τον πράκτορα AI</value>
+  </data>
+  <data name="QueuedFollowUps" xml:space="preserve">
+    <value>{count, plural, one {# επόμενο μήνυμα στην ουρά} other {# επόμενα μηνύματα στην ουρά}}</value>
+  </data>
+  <data name="QueuedMessageDeleteName" xml:space="preserve">
+    <value>Διαγραφή μηνύματος πράκτορα στην ουρά</value>
+  </data>
+  <data name="QueuedMessageDeleteTooltip" xml:space="preserve">
+    <value>Διαγραφή μηνύματος στην ουρά</value>
+  </data>
+  <data name="QueuedMessageDragName" xml:space="preserve">
+    <value>Σύρετε το μήνυμα πράκτορα στην ουρά για αναδιάταξη</value>
+  </data>
+  <data name="QueuedMessageDragTooltip" xml:space="preserve">
+    <value>Σύρετε για αναδιάταξη</value>
+  </data>
+  <data name="QueuedMessageEditMenu" xml:space="preserve">
+    <value>Επεξεργασία μηνύματος</value>
+  </data>
+  <data name="QueuedMessageEditName" xml:space="preserve">
+    <value>Επεξεργασία μηνύματος πράκτορα στην ουρά</value>
+  </data>
+  <data name="QueuedMessageOptionsName" xml:space="preserve">
+    <value>Επιλογές μηνύματος πράκτορα στην ουρά</value>
+  </data>
+  <data name="QueuedMessageOptionsTooltip" xml:space="preserve">
+    <value>Επιλογές μηνύματος στην ουρά</value>
+  </data>
+  <data name="QueuedMessageSendNextName" xml:space="preserve">
+    <value>Αποστολή αυτού του μηνύματος στην ουρά στο επόμενο ασφαλές όριο</value>
+  </data>
+  <data name="QueuedNextLabel" xml:space="preserve">
+    <value>Επόμενο</value>
+  </data>
+  <data name="QueuedSteerLabel" xml:space="preserve">
+    <value>Καθοδήγηση</value>
+  </data>
+  <data name="ReasonedEffort" xml:space="preserve">
+    <value>Συλλογισμός · {effort}</value>
+  </data>
+  <data name="ReasonedTokens" xml:space="preserve">
+    <value>Συλλογισμός · {tokens} tokens</value>
+  </data>
+  <data name="ReasoningEffortAutomatic" xml:space="preserve">
+    <value>Αυτόματο</value>
+  </data>
+  <data name="ReasoningEffortExtraHigh" xml:space="preserve">
+    <value>Πολύ υψηλό</value>
+  </data>
+  <data name="ReasoningEffortHigh" xml:space="preserve">
+    <value>Υψηλό</value>
+  </data>
+  <data name="ReasoningEffortLow" xml:space="preserve">
+    <value>Χαμηλό</value>
+  </data>
+  <data name="ReasoningEffortMax" xml:space="preserve">
+    <value>Μέγιστο</value>
+  </data>
+  <data name="ReasoningEffortMedium" xml:space="preserve">
+    <value>Μεσαίο</value>
+  </data>
+  <data name="ReasoningEffortMinimal" xml:space="preserve">
+    <value>Ελάχιστο</value>
+  </data>
+  <data name="ReasoningEffortName" xml:space="preserve">
+    <value>Ένταση συλλογισμού AI</value>
+  </data>
+  <data name="ReasoningEffortOptionExtraHigh" xml:space="preserve">
+    <value>Πολύ υψηλό</value>
+  </data>
+  <data name="ReasoningEffortTooltip" xml:space="preserve">
+    <value>Ένταση συλλογισμού</value>
+  </data>
+  <data name="ReasoningInProgressName" xml:space="preserve">
+    <value>Συλλογισμός σε εξέλιξη</value>
+  </data>
+  <data name="ReasoningInProgressSummaryName" xml:space="preserve">
+    <value>Σύνοψη συλλογισμού AI σε εξέλιξη</value>
+  </data>
+  <data name="ReasoningInProgressToggleName" xml:space="preserve">
+    <value>Εμφάνιση ή απόκρυψη συλλογισμού σε εξέλιξη</value>
+  </data>
+  <data name="ReasoningOff" xml:space="preserve">
+    <value>Συλλογισμός ανενεργός</value>
+  </data>
+  <data name="ReasoningRequested" xml:space="preserve">
+    <value>{effort, select, automatic {Ζητήθηκε αυτόματος συλλογισμός} minimal {Ζητήθηκε ελάχιστος συλλογισμός} low {Ζητήθηκε χαμηλός συλλογισμός} medium {Ζητήθηκε μεσαίος συλλογισμός} high {Ζητήθηκε υψηλός συλλογισμός} extraHigh {Ζητήθηκε πολύ υψηλός συλλογισμός} max {Ζητήθηκε μέγιστος συλλογισμός} other {Ζητήθηκε συλλογισμός}}</value>
+  </data>
+  <data name="ReasoningRequestedReported" xml:space="preserve">
+    <value>{effort, select, automatic {Ζητήθηκε αυτόματος συλλογισμός} minimal {Ζητήθηκε ελάχιστος συλλογισμός} low {Ζητήθηκε χαμηλός συλλογισμός} medium {Ζητήθηκε μεσαίος συλλογισμός} high {Ζητήθηκε υψηλός συλλογισμός} extraHigh {Ζητήθηκε πολύ υψηλός συλλογισμός} max {Ζητήθηκε μέγιστος συλλογισμός} other {Ζητήθηκε συλλογισμός}} · ο πάροχος ανέφερε {tokens} tokens συλλογισμού</value>
+  </data>
+  <data name="ReasoningStatusName" xml:space="preserve">
+    <value>Κατάσταση συλλογισμού</value>
+  </data>
+  <data name="ReasoningSummaryName" xml:space="preserve">
+    <value>Σύνοψη συλλογισμού AI</value>
+  </data>
+  <data name="ReasoningSummaryToggleName" xml:space="preserve">
+    <value>Εμφάνιση ή απόκρυψη σύνοψης συλλογισμού AI</value>
+  </data>
+  <data name="ReasoningTitle" xml:space="preserve">
+    <value>Συλλογισμός</value>
+  </data>
+  <data name="RefreshModelsTooltip" xml:space="preserve">
+    <value>Ανανέωση μοντέλων από τον πάροχο</value>
+  </data>
+  <data name="RemoveAttachedFileName" xml:space="preserve">
+    <value>Αφαίρεση συνημμένου αρχείου {file}</value>
+  </data>
+  <data name="RemoveAttachedImageName" xml:space="preserve">
+    <value>Αφαίρεση συνημμένης εικόνας {file}</value>
+  </data>
+  <data name="RemoveFileTooltip" xml:space="preserve">
+    <value>Αφαίρεση αρχείου</value>
+  </data>
+  <data name="RemoveImageTooltip" xml:space="preserve">
+    <value>Αφαίρεση εικόνας</value>
+  </data>
+  <data name="ResizeFloatingPanelHeightName" xml:space="preserve">
+    <value>Αλλαγή ύψους του αιωρούμενου πίνακα πράκτορα</value>
+  </data>
+  <data name="ResizePanelHeightTooltip" xml:space="preserve">
+    <value>Αλλαγή ύψους</value>
+  </data>
+  <data name="ResizePanelName" xml:space="preserve">
+    <value>Αλλαγή μεγέθους του πίνακα πράκτορα</value>
+  </data>
+  <data name="ResizePanelTooltip" xml:space="preserve">
+    <value>Αλλαγή μεγέθους</value>
+  </data>
+  <data name="ResponseInProgressName" xml:space="preserve">
+    <value>Απάντηση AI σε εξέλιξη</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# αποτέλεσμα} other {# αποτελέσματα}}</value>
+  </data>
+  <data name="RevealHiddenContentName" xml:space="preserve">
+    <value>Εμφάνιση κρυφού περιεχομένου {reference}</value>
+  </data>
+  <data name="RiskDestructive" xml:space="preserve">
+    <value>Μπορεί να διαγράψει δεδομένα</value>
+  </data>
+  <data name="RiskMutation" xml:space="preserve">
+    <value>Πραγματοποιεί αλλαγές</value>
+  </data>
+  <data name="RiskObservation" xml:space="preserve">
+    <value>Μόνο για ανάγνωση</value>
+  </data>
+  <data name="RiskPrivileged" xml:space="preserve">
+    <value>Απαιτεί αυξημένα δικαιώματα</value>
+  </data>
+  <data name="RiskRoutine" xml:space="preserve">
+    <value>Συνήθης ενέργεια</value>
+  </data>
+  <data name="RuntimeActionApprovedOnce" xml:space="preserve">
+    <value>Η συγκεκριμένη ενέργεια εγκρίθηκε μία φορά.</value>
+  </data>
+  <data name="RuntimeActionDenied" xml:space="preserve">
+    <value>Η συγκεκριμένη ενέργεια απορρίφθηκε.</value>
+  </data>
+  <data name="RuntimeActionDeniedReturning" xml:space="preserve">
+    <value>Η ενέργεια απορρίφθηκε· επιστροφή αυτού του αποτελέσματος στον πάροχο…</value>
+  </data>
+  <data name="RuntimeActionStillNeedsApproval" xml:space="preserve">
+    <value>Η ενέργεια εξακολουθεί να απαιτεί έγκριση.</value>
+  </data>
+  <data name="RuntimeAlreadyClearing" xml:space="preserve">
+    <value>Η εκτέλεση πράκτορα εκκαθαρίζεται ήδη.</value>
+  </data>
+  <data name="RuntimeAnswerAccepted" xml:space="preserve">
+    <value>Η απάντηση έγινε αποδεκτή· ο πράκτορας συνεχίζει.</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedChecking" xml:space="preserve">
+    <value>Η απάντηση έγινε αποδεκτή· έλεγχος του προορισμού εκτέλεσης…</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedReturning" xml:space="preserve">
+    <value>Η απάντηση έγινε αποδεκτή· επιστροφή στον πάροχο…</value>
+  </data>
+  <data name="RuntimeApplyingQueuedSteering" xml:space="preserve">
+    <value>Εφαρμογή καθοδήγησης στην ουρά…</value>
+  </data>
+  <data name="RuntimeApplyingSteering" xml:space="preserve">
+    <value>Εφαρμογή καθοδήγησης…</value>
+  </data>
+  <data name="RuntimeApprovalAcceptedPreparing" xml:space="preserve">
+    <value>Η έγκριση έγινε αποδεκτή· προετοιμασία της συγκεκριμένης ενέργειας…</value>
+  </data>
+  <data name="RuntimeApprovalCanceled" xml:space="preserve">
+    <value>Η απόφαση έγκρισης ακυρώθηκε.</value>
+  </data>
+  <data name="RuntimeApprovalCouldNotApply" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εφαρμογή της έγκρισης.</value>
+  </data>
+  <data name="RuntimeApprovalExpiredPreparing" xml:space="preserve">
+    <value>Η έγκριση έληξε· προετοιμασία νέου αιτήματος…</value>
+  </data>
+  <data name="RuntimeApprovalInProgress" xml:space="preserve">
+    <value>Εφαρμόζεται ήδη μια απόφαση έγκρισης.</value>
+  </data>
+  <data name="RuntimeApprovalModeRetry" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η επιβεβαίωση της αλλαγής λειτουργίας έγκρισης. Προσπαθήστε ξανά.</value>
+  </data>
+  <data name="RuntimeApprovalNotApplied" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εφαρμογή της έγκρισης.</value>
+  </data>
+  <data name="RuntimeApprovalNotPending" xml:space="preserve">
+    <value>Αυτή η έγκριση δεν εκκρεμεί πλέον.</value>
+  </data>
+  <data name="RuntimeApprovalServiceUnavailable" xml:space="preserve">
+    <value>Η υπηρεσία εγκρίσεων δεν είναι προσωρινά διαθέσιμη.</value>
+  </data>
+  <data name="RuntimeAuditOutcomeUnresolved" xml:space="preserve">
+    <value>Η ενέργεια ενδέχεται να ολοκληρώθηκε, αλλά το αποτέλεσμα ελέγχου της παραμένει ανεπίλυτο. Η εκτέλεση τέθηκε σε καραντίνα και πρέπει να εκκαθαριστεί πριν επαναχρησιμοποιηθεί.</value>
+  </data>
+  <data name="RuntimeCancelAlreadyRequested" xml:space="preserve">
+    <value>Έχει ήδη ζητηθεί ακύρωση για αυτήν την ενέργεια πράκτορα.</value>
+  </data>
+  <data name="RuntimeCancelRequested" xml:space="preserve">
+    <value>Ζητήθηκε ακύρωση για αυτήν την ενέργεια πράκτορα.</value>
+  </data>
+  <data name="RuntimeCancelingAction" xml:space="preserve">
+    <value>Ακύρωση αυτής της ενέργειας…</value>
+  </data>
+  <data name="RuntimeCapabilityAllowedContinuing" xml:space="preserve">
+    <value>Επιτράπηκε για αυτή την εκτέλεση. Κάθε ενέργεια εξακολουθεί να ζητά έγκριση πρώτα. Συνέχεια…</value>
+  </data>
+  <data name="RuntimeCapabilityArtifactTransfer" xml:space="preserve">
+    <value>Μεταφορές τεχνουργημάτων</value>
+  </data>
+  <data name="RuntimeCapabilityAskGranted" xml:space="preserve">
+    <value>Η δυνατότητα χρησιμοποιεί πλέον τη συνήθη έγκριση ανά ενέργεια για αυτή την εκτέλεση.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditNotPersisted" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αποθήκευση της καταγραφής ελέγχου του αιτήματος δυνατότητας.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditUnconfirmed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η επιβεβαίωση της καταγραφής ελέγχου της απόφασης δυνατότητας.</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseRead" xml:space="preserve">
+    <value>Ανάγνωση βάσης δεδομένων</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseWrite" xml:space="preserve">
+    <value>Αλλαγές βάσης δεδομένων</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionChecking" xml:space="preserve">
+    <value>Η απόφαση δυνατότητας έγινε δεκτή· έλεγχος του στόχου και της πολιτικής εκτέλεσης…</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionDiscarded" xml:space="preserve">
+    <value>Ο στόχος εκτέλεσης άλλαξε· η απόφαση δυνατότητας απορρίφθηκε.</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionInProgress" xml:space="preserve">
+    <value>Εφαρμόζεται ήδη μια απόφαση για αυτό το αίτημα δυνατότητας.</value>
+  </data>
+  <data name="RuntimeCapabilityDocker" xml:space="preserve">
+    <value>Έλεγχος Docker</value>
+  </data>
+  <data name="RuntimeCapabilityDockerData" xml:space="preserve">
+    <value>Επιθεώρηση Docker</value>
+  </data>
+  <data name="RuntimeCapabilityEditFiles" xml:space="preserve">
+    <value>Αλλαγές αρχείων</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredBeforeDecision" xml:space="preserve">
+    <value>Αυτό το αίτημα δυνατότητας έληξε πριν γίνει δεκτή η απόφαση.</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredReturning" xml:space="preserve">
+    <value>Το αίτημα δυνατότητας έληξε· επιστροφή αυτού του αποτελέσματος στον πάροχο…</value>
+  </data>
+  <data name="RuntimeCapabilityGit" xml:space="preserve">
+    <value>Αλλαγές Git</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffContinuing" xml:space="preserve">
+    <value>Η δυνατότητα παρέμεινε ανενεργή· συνέχεια του γύρου παρόχου…</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffReturning" xml:space="preserve">
+    <value>Η δυνατότητα παρέμεινε ανενεργή· επιστροφή αυτού του αποτελέσματος στον πάροχο…</value>
+  </data>
+  <data name="RuntimeCapabilityNoLongerAvailable" xml:space="preserve">
+    <value>Αυτή η δυνατότητα δεν είναι πλέον διαθέσιμη για αυτή την εκτέλεση.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChanged" xml:space="preserve">
+    <value>Η πολιτική εκτέλεσης άλλαξε πριν εφαρμοστεί η απόφαση.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChangedDiscarded" xml:space="preserve">
+    <value>Η πολιτική εκτέλεσης άλλαξε· η απόφαση δυνατότητας απορρίφθηκε.</value>
+  </data>
+  <data name="RuntimeCapabilityProcessData" xml:space="preserve">
+    <value>Επιθεώρηση διεργασιών</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantined" xml:space="preserve">
+    <value>Η ενημέρωση της πολιτικής δυνατοτήτων απέτυχε με ασφαλές κλείδωμα. Η εκτέλεση τέθηκε σε καραντίνα και η εξουσιοδότησή της ανακλήθηκε.</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantinedClear" xml:space="preserve">
+    <value>Η ενημέρωση της πολιτικής δυνατοτήτων απέτυχε με ασφαλές κλείδωμα. Εκκαθαρίστε την εκτέλεση σε καραντίνα πριν συνεχίσετε.</value>
+  </data>
+  <data name="RuntimeCapabilityReadFiles" xml:space="preserve">
+    <value>Ανάγνωση αρχείων</value>
+  </data>
+  <data name="RuntimeCapabilityRemainsOff" xml:space="preserve">
+    <value>Η δυνατότητα παραμένει ανενεργή.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestCanceled" xml:space="preserve">
+    <value>Το αίτημα δυνατότητας ακυρώθηκε.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestExpired" xml:space="preserve">
+    <value>Αυτό το αίτημα δυνατότητας έληξε.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestNotPending" xml:space="preserve">
+    <value>Αυτό το αίτημα δυνατότητας δεν εκκρεμεί πλέον.</value>
+  </data>
+  <data name="RuntimeCapabilityRunCommands" xml:space="preserve">
+    <value>Εντολές τερματικού</value>
+  </data>
+  <data name="RuntimeCapabilitySearch" xml:space="preserve">
+    <value>Αναζήτηση στον χώρο εργασίας</value>
+  </data>
+  <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
+    <value>Η δυνατότητα ορίστηκε σε «Ερώτηση» για αυτή την εκτέλεση· οι επόμενες ενέργειες εξακολουθούν να απαιτούν έγκριση.</value>
+  </data>
+  <data name="RuntimeCapabilitySystemData" xml:space="preserve">
+    <value>Στατιστικά συστήματος</value>
+  </data>
+  <data name="RuntimeCapabilityTargetChanged" xml:space="preserve">
+    <value>Ο στόχος εκτέλεσης άλλαξε πριν εφαρμοστεί η απόφαση.</value>
+  </data>
+  <data name="RuntimeCapabilityTerminalRead" xml:space="preserve">
+    <value>Ανάγνωση τερματικού</value>
+  </data>
+  <data name="RuntimeCapabilityUnavailableDiscarded" xml:space="preserve">
+    <value>Η δυνατότητα δεν είναι πλέον διαθέσιμη· η απόφαση απορρίφθηκε.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateFailedClosed" xml:space="preserve">
+    <value>Η ενημέρωση της δυνατότητας απέτυχε με ασφαλές κλείδωμα· η εκτέλεση διακόπηκε.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateUnconfirmed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η επιβεβαίωση της ενημέρωσης της πολιτικής δυνατοτήτων.</value>
+  </data>
+  <data name="RuntimeCapabilityWebFetch" xml:space="preserve">
+    <value>Πρόσβαση στον ιστό</value>
+  </data>
+  <data name="RuntimeChooseProvider" xml:space="preserve">
+    <value>Επιλέξτε ένα ενεργοποιημένο προφίλ παρόχου AI.</value>
+  </data>
+  <data name="RuntimeChooseProviderAndTerminal" xml:space="preserve">
+    <value>Επιλέξτε έναν πάροχο AI και ένα ενεργό τερματικό.</value>
+  </data>
+  <data name="RuntimeClearBeforePolicyChange" xml:space="preserve">
+    <value>Εκκαθαρίστε την τρέχουσα εκτέλεση πριν αλλάξετε την αξιόπιστη πολιτική της.</value>
+  </data>
+  <data name="RuntimeClearBeforeScopeChange" xml:space="preserve">
+    <value>Εκκαθαρίστε την τρέχουσα εκτέλεση πριν αλλάξετε την εμβέλεια πάνελ της.</value>
+  </data>
+  <data name="RuntimeClearExternalRunFirst" xml:space="preserve">
+    <value>Εκκαθαρίστε την εξωτερική εκτέλεση MCP πριν ξεκινήσετε τον εσωτερικό πράκτορα.</value>
+  </data>
+  <data name="RuntimeClearFailedRunFirst" xml:space="preserve">
+    <value>Εκκαθαρίστε την αποτυχημένη εκτέλεση πριν ξεκινήσετε μια άλλη.</value>
+  </data>
+  <data name="RuntimeCompactingStatus" xml:space="preserve">
+    <value>Σύμπτυξη της συνομιλίας…</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestReasonRetry" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η σύμπτυξη της συνομιλίας πριν από το επόμενο αίτημα παρόχου. {reason} Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestRetry" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η σύμπτυξη της συνομιλίας πριν από το επόμενο αίτημα παρόχου. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RuntimeCompactionCanceledUnchanged" xml:space="preserve">
+    <value>Η σύμπτυξη ακυρώθηκε. Η συνομιλία σας παραμένει αμετάβλητη.</value>
+  </data>
+  <data name="RuntimeCompactionCompleted" xml:space="preserve">
+    <value>Το πλαίσιο συμπτύχθηκε. Το ιστορικό συνομιλίας σας διατηρήθηκε.</value>
+  </data>
+  <data name="RuntimeCompactionFailedReasonUnchanged" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η σύμπτυξη της συνομιλίας. {reason} Η συνομιλία σας παραμένει αμετάβλητη.</value>
+  </data>
+  <data name="RuntimeCompactionFailedTryAgain" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η σύμπτυξη της συνομιλίας. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RuntimeCompactionFailedUnchanged" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η σύμπτυξη της συνομιλίας. Η συνομιλία σας παραμένει αμετάβλητη.</value>
+  </data>
+  <data name="RuntimeCompactionNeedsIdle" xml:space="preserve">
+    <value>Η σύμπτυξη απαιτεί μια αδρανή συνομιλία με ιστορικό προς περίληψη.</value>
+  </data>
+  <data name="RuntimeCompactionSaveFailed" xml:space="preserve">
+    <value>Το πλαίσιο συμπτύχθηκε, αλλά δεν ήταν δυνατή η αποθήκευση της ενημερωμένης συνομιλίας.</value>
+  </data>
+  <data name="RuntimeCompactionToFitReasonStartNew" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η σύμπτυξη της συνομιλίας ώστε να χωράει στο μοντέλο. {reason} Ξεκινήστε μια νέα συνομιλία.</value>
+  </data>
+  <data name="RuntimeCompactionToFitStartNew" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η σύμπτυξη της συνομιλίας ώστε να χωράει στο μοντέλο. Ξεκινήστε μια νέα συνομιλία.</value>
+  </data>
+  <data name="RuntimeContextOverflowCompacting" xml:space="preserve">
+    <value>Η συνομιλία ξεπέρασε το όριο πλαισίου του μοντέλου. Σύμπτυξη παλαιότερων μηνυμάτων…</value>
+  </data>
+  <data name="RuntimeContextTerminalConnections" xml:space="preserve">
+    <value>{count, plural, one {# σύνδεση τερματικού} other {# συνδέσεις τερματικού}}</value>
+  </data>
+  <data name="RuntimeContextUnavailableRetry" xml:space="preserve">
+    <value>Το επιλεγμένο πλαίσιο χώρου εργασίας δεν είναι προσωρινά διαθέσιμο. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RuntimeContextWorkingDirectories" xml:space="preserve">
+    <value>{count, plural, one {# κατάλογος εργασίας} other {# κατάλογοι εργασίας}}</value>
+  </data>
+  <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
+    <value>Η συνομιλία του πράκτορα ανήκει σε διαφορετικό χώρο εργασίας.</value>
+  </data>
+  <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
+    <value>Κατεστραμμένη συνομιλία</value>
+  </data>
+  <data name="RuntimeConversationTitleCorruptMetadata" xml:space="preserve">
+    <value>Κατεστραμμένα μεταδεδομένα συνομιλίας</value>
+  </data>
+  <data name="RuntimeConversationTitleImage" xml:space="preserve">
+    <value>Συνομιλία με εικόνα</value>
+  </data>
+  <data name="RuntimeConversationTitleUnavailable" xml:space="preserve">
+    <value>Μη διαθέσιμη συνομιλία</value>
+  </data>
+  <data name="RuntimeConversationTitleUntitled" xml:space="preserve">
+    <value>Συνομιλία χωρίς τίτλο</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevocationUnconfirmed" xml:space="preserve">
+    <value>Ο αυτοματισμός επιφάνειας εργασίας απέτυχε εσωτερικά. Η εκτέλεση διακόπηκε, αλλά δεν ήταν δυνατή η επιβεβαίωση της ανάκλησης εξουσιοδότησης του πράκτορα.</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevoked" xml:space="preserve">
+    <value>Ο αυτοματισμός επιφάνειας εργασίας απέτυχε εσωτερικά. Η εκτέλεση διακόπηκε και η εξουσιοδότησή της ανακλήθηκε· ελέγξτε την άλλη εφαρμογή πριν συνεχίσετε.</value>
+  </data>
+  <data name="RuntimeDisposed" xml:space="preserve">
+    <value>Ο χρόνος εκτέλεσης του πράκτορα αποδεσμεύτηκε.</value>
+  </data>
+  <data name="RuntimeDisposedAuthorityDiscarded" xml:space="preserve">
+    <value>Ο χρόνος εκτέλεσης του πράκτορα αποδεσμεύτηκε· η τοπική εξουσιοδότηση εκτέλεσης απορρίφθηκε.</value>
+  </data>
+  <data name="RuntimeExternalActionFinished" xml:space="preserve">
+    <value>Η εξωτερική ενέργεια MCP ολοκληρώθηκε.</value>
+  </data>
+  <data name="RuntimeExternalOutcomeUncertain" xml:space="preserve">
+    <value>Μια εξωτερική ενέργεια έχει αβέβαιο αποτέλεσμα. Επιθεωρήστε τον χώρο εργασίας και εκκαθαρίστε την εκτέλεση πριν συνεχίσετε.</value>
+  </data>
+  <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανανέωση της πολιτικής εξωτερικής ενέργειας. Δοκιμάστε ξανά την ενέργεια.</value>
+  </data>
+  <data name="RuntimeFailureRevocationUnconfirmed" xml:space="preserve">
+    <value>{message} Δεν ήταν δυνατή η επιβεβαίωση της ανάκλησης εξουσιοδότησης του πράκτορα.</value>
+  </data>
+  <data name="RuntimeFollowUpEditTooLarge" xml:space="preserve">
+    <value>Το επεξεργασμένο μήνυμα υπερβαίνει το περιορισμένο μέγεθος της ουράς.</value>
+  </data>
+  <data name="RuntimeFollowUpMoved" xml:space="preserve">
+    <value>Το μήνυμα στην ουρά μετακινήθηκε.</value>
+  </data>
+  <data name="RuntimeFollowUpNotFound" xml:space="preserve">
+    <value>Το μήνυμα στην ουρά δεν είναι πλέον διαθέσιμο.</value>
+  </data>
+  <data name="RuntimeFollowUpPositionUnavailable" xml:space="preserve">
+    <value>Η ζητούμενη θέση στην ουρά δεν είναι πλέον διαθέσιμη.</value>
+  </data>
+  <data name="RuntimeFollowUpQueueFull" xml:space="preserve">
+    <value>Η περιορισμένη ουρά μηνυμάτων συνέχειας είναι πλήρης.</value>
+  </data>
+  <data name="RuntimeFollowUpQueued" xml:space="preserve">
+    <value>Το μήνυμα συνέχειας θα εκτελεστεί όταν ο πράκτορας θα σταματούσε κανονικά.</value>
+  </data>
+  <data name="RuntimeFollowUpRemoved" xml:space="preserve">
+    <value>Το μήνυμα στην ουρά αφαιρέθηκε.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringAhead" xml:space="preserve">
+    <value>Τα μηνύματα καθοδήγησης παραμένουν πριν από τα συνήθη μηνύματα συνέχειας.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringQueued" xml:space="preserve">
+    <value>Το μήνυμα θα σταλεί στο επόμενο ασφαλές όριο του πράκτορα.</value>
+  </data>
+  <data name="RuntimeFollowUpTargetRefreshFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανανέωση του στόχου του μηνύματος συνέχειας στην ουρά και δεν ήταν δυνατή η επιβεβαίωση της ανάκλησης εξουσιοδότησης του πράκτορα.</value>
+  </data>
+  <data name="RuntimeFollowUpUnavailable" xml:space="preserve">
+    <value>Μηνύματα μπορούν να μπουν στην ουρά μόνο ενώ είναι ενεργός ένας εποπτευόμενος γύρος.</value>
+  </data>
+  <data name="RuntimeFollowUpUpdated" xml:space="preserve">
+    <value>Το μήνυμα στην ουρά ενημερώθηκε.</value>
+  </data>
+  <data name="RuntimeFullAccessAlreadyOn" xml:space="preserve">
+    <value>Η πλήρης πρόσβαση είναι ήδη ενεργοποιημένη για αυτή την εκτέλεση.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabled" xml:space="preserve">
+    <value>Η πλήρης πρόσβαση είναι ενεργοποιημένη για τις ενέργειες του πράκτορα σε αυτή την εκτέλεση.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabledStatus" xml:space="preserve">
+    <value>Η πλήρης πρόσβαση ενεργοποιήθηκε για τις ενέργειες του πράκτορα σε αυτή την εκτέλεση. Απενεργοποιήστε την ανά πάσα στιγμή ή διακόψτε την εκτέλεση.</value>
+  </data>
+  <data name="RuntimeFullAccessExpiredRetry" xml:space="preserve">
+    <value>Η πλήρης πρόσβαση έληξε, αλλά δεν ήταν δυνατή η επιβεβαίωση της αλλαγής πολιτικής. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RuntimeFullAccessRetry" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η επιβεβαίωση της πλήρους πρόσβασης. Δοκιμάστε να αλλάξετε ξανά τη λειτουργία.</value>
+  </data>
+  <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
+    <value>Επιλέξτε κρυφό περιεχόμενο από αυτή τη συνομιλία χώρου εργασίας πριν το στείλετε.</value>
+  </data>
+  <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
+    <value>Το επιλεγμένο κρυφό περιεχόμενο δεν είναι διαθέσιμο. Ξεκλειδώστε το {secretStore} ή στείλτε χωρίς τα αρχικά.</value>
+  </data>
+  <data name="RuntimeHiddenOriginalsNotStored" xml:space="preserve">
+    <value>Η συνομιλία αποθηκεύτηκε με κρυφό περιεχόμενο, αλλά ορισμένα αρχικά δεν μπόρεσαν να αποθηκευτούν στο {secretStore}. Δεν θα είναι διαθέσιμα μετά την επανεκκίνηση του Asura.</value>
+  </data>
+  <data name="RuntimeManifestNotFrozen" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ασφαλής δέσμευση της ρυθμισμένης δήλωσης εργαλείων MCP.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedQuarantined" xml:space="preserve">
+    <value>Η δήλωση MCP άλλαξε κατά τη διάρκεια της εκτέλεσης. Η συνεδρία MCP έκλεισε και η εκτέλεση τέθηκε σε καραντίνα έως ότου εκκαθαριστεί.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedRevocationUnconfirmed" xml:space="preserve">
+    <value>Η δήλωση MCP άλλαξε κατά τη διάρκεια της εκτέλεσης. Η συνεδρία MCP έκλεισε, αλλά δεν ήταν δυνατή η επιβεβαίωση της ανάκλησης εξουσιοδότησης του πράκτορα.</value>
+  </data>
+  <data name="RuntimeNamingConversation" xml:space="preserve">
+    <value>Ονοματοδοσία της συνομιλίας…</value>
+  </data>
+  <data name="RuntimeNoActionToCancel" xml:space="preserve">
+    <value>Δεν υπάρχει ενέργεια πράκτορα για ακύρωση.</value>
+  </data>
+  <data name="RuntimeNoLiveRun" xml:space="preserve">
+    <value>Δεν υπάρχει ενεργή εκτέλεση προς ενημέρωση· ο συντάκτης εφαρμόζει την επιλεγμένη λειτουργία στην επόμενη προτροπή.</value>
+  </data>
+  <data name="RuntimeNoRunToStop" xml:space="preserve">
+    <value>Δεν υπάρχει εκτέλεση πράκτορα για διακοπή.</value>
+  </data>
+  <data name="RuntimePanelMembershipChanged" xml:space="preserve">
+    <value>Η ακριβής σύνθεση πάνελ αυτής της εκτέλεσης άλλαξε. Εκκαθαρίστε την πριν συνεχίσετε.</value>
+  </data>
+  <data name="RuntimePolicyAlreadyChanging" xml:space="preserve">
+    <value>Βρίσκεται ήδη σε εξέλιξη μια άλλη αλλαγή πολιτικής πράκτορα.</value>
+  </data>
+  <data name="RuntimePolicyChangeInProgress" xml:space="preserve">
+    <value>Βρίσκεται ήδη σε εξέλιξη μια άλλη αλλαγή κύκλου ζωής ή πολιτικής πράκτορα.</value>
+  </data>
+  <data name="RuntimePolicyProviderMismatch" xml:space="preserve">
+    <value>Η αξιόπιστη πολιτική πράκτορα δεν ταιριάζει με κάποιο διαθέσιμο προφίλ παρόχου και μοντέλο.</value>
+  </data>
+  <data name="RuntimePreparingFollowUp" xml:space="preserve">
+    <value>Προετοιμασία του μηνύματος συνέχειας στην ουρά…</value>
+  </data>
+  <data name="RuntimeProviderChangedSendAgain" xml:space="preserve">
+    <value>Το προφίλ παρόχου AI άλλαξε κατά την προετοιμασία του αιτήματος. Στείλτε ξανά.</value>
+  </data>
+  <data name="RuntimeProviderMismatch" xml:space="preserve">
+    <value>Το επιλυμένο προφίλ παρόχου AI δεν ταιριάζει με το επιλεγμένο προφίλ.</value>
+  </data>
+  <data name="RuntimeProviderNotPrepared" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η προετοιμασία του επιλεγμένου παρόχου AI ή μοντέλου. Ελέγξτε την επιλογή και στείλτε ξανά.</value>
+  </data>
+  <data name="RuntimeProviderRequestFailed" xml:space="preserve">
+    <value>Το αίτημα προς τον πάροχο απέτυχε πριν ολοκληρωθεί η απάντηση.</value>
+  </data>
+  <data name="RuntimeQuestionCanceled" xml:space="preserve">
+    <value>Η ερώτηση του πράκτορα ακυρώθηκε.</value>
+  </data>
+  <data name="RuntimeQuestionExpired" xml:space="preserve">
+    <value>Αυτή η ερώτηση του πράκτορα έληξε.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredBeforeResponse" xml:space="preserve">
+    <value>Αυτή η ερώτηση έληξε πριν γίνει δεκτή η απάντηση.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredReturning" xml:space="preserve">
+    <value>Η ερώτηση έληξε· επιστροφή αυτού του αποτελέσματος στον πάροχο…</value>
+  </data>
+  <data name="RuntimeQuestionNotPending" xml:space="preserve">
+    <value>Αυτή η ερώτηση του πράκτορα δεν εκκρεμεί πλέον.</value>
+  </data>
+  <data name="RuntimeQuestionResponseDiscarded" xml:space="preserve">
+    <value>Ο στόχος εκτέλεσης άλλαξε· η απάντηση απορρίφθηκε.</value>
+  </data>
+  <data name="RuntimeQuestionResponseInProgress" xml:space="preserve">
+    <value>Εφαρμόζεται ήδη μια απάντηση σε αυτή την ερώτηση του πράκτορα.</value>
+  </data>
+  <data name="RuntimeQuestionSkipped" xml:space="preserve">
+    <value>Η ερώτηση παραλείφθηκε.</value>
+  </data>
+  <data name="RuntimeQuestionSkippedContinuing" xml:space="preserve">
+    <value>Η ερώτηση παραλείφθηκε· συνέχεια του γύρου παρόχου…</value>
+  </data>
+  <data name="RuntimeQuestionSkippedReturning" xml:space="preserve">
+    <value>Η ερώτηση παραλείφθηκε· επιστροφή αυτού του αποτελέσματος στον πάροχο…</value>
+  </data>
+  <data name="RuntimeQuestionTargetChanged" xml:space="preserve">
+    <value>Ο στόχος εκτέλεσης άλλαξε πριν εφαρμοστεί η απάντηση.</value>
+  </data>
+  <data name="RuntimeRecentMessagesNotSaved" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αποθήκευση των πρόσφατων μηνυμάτων.</value>
+  </data>
+  <data name="RuntimeResolvingScope" xml:space="preserve">
+    <value>Επίλυση της επιλεγμένης εμβέλειας πάνελ…</value>
+  </data>
+  <data name="RuntimeResumingConversation" xml:space="preserve">
+    <value>Συνέχιση της συνομιλίας…</value>
+  </data>
+  <data name="RuntimeReturningToolResult" xml:space="preserve">
+    <value>Επιστροφή του εποπτευόμενου αποτελέσματος εργαλείου στον πάροχο…</value>
+  </data>
+  <data name="RuntimeReturningToolResults" xml:space="preserve">
+    <value>Επιστροφή των εποπτευόμενων αποτελεσμάτων εργαλείων στον πάροχο…</value>
+  </data>
+  <data name="RuntimeRouteNotUpdated" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ασφαλής ενημέρωση της διαδρομής συνομιλίας.</value>
+  </data>
+  <data name="RuntimeRunNotRegistered" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η καταχώριση της εποπτευόμενης εκτέλεσης πράκτορα.</value>
+  </data>
+  <data name="RuntimeRunningTool" xml:space="preserve">
+    <value>Εκτέλεση {tool}…</value>
+  </data>
+  <data name="RuntimeSaveBlockedByCredentialFilter" xml:space="preserve">
+    <value>Το φίλτρο διαπιστευτηρίων απέκλεισε την αποθήκευση μέρους αυτής της συνομιλίας.</value>
+  </data>
+  <data name="RuntimeSaveDataInvalid" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η επικύρωση των τοπικών δεδομένων συνομιλίας.</value>
+  </data>
+  <data name="RuntimeSaveDatabaseFailed" xml:space="preserve">
+    <value>Η τοπική βάση δεδομένων δεν μπόρεσε να αποθηκεύσει αυτή τη συνομιλία.</value>
+  </data>
+  <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
+    <value>{reason} Κρατήστε αυτόν τον χώρο εργασίας ανοιχτό και αντιγράψτε όσα μηνύματα χρειάζεστε πριν την επανεκκίνηση.</value>
+  </data>
+  <data name="RuntimeSaveFailedStatus" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η τοπική αποθήκευση αυτής της συνομιλίας.</value>
+  </data>
+  <data name="RuntimeSaveInterrupted" xml:space="preserve">
+    <value>Η αποθήκευση της συνομιλίας διακόπηκε.</value>
+  </data>
+  <data name="RuntimeSaveNotReady" xml:space="preserve">
+    <value>Η συνομιλία δεν ήταν έτοιμη για αποθήκευση.</value>
+  </data>
+  <data name="RuntimeSaveOverLimits" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η προετοιμασία της συνομιλίας εντός των τοπικών ορίων αποθήκευσης.</value>
+  </data>
+  <data name="RuntimeSaveRevisionConflict" xml:space="preserve">
+    <value>Μια αντικρουόμενη αποθηκευμένη έκδοση εμπόδισε την ενημέρωση αυτής της συνομιλίας.</value>
+  </data>
+  <data name="RuntimeSavedContextNotRefreshed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ασφαλής ανανέωση του αποθηκευμένου πλαισίου συστήματος της συνομιλίας.</value>
+  </data>
+  <data name="RuntimeSavedNotResumable" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ασφαλής συνέχιση της αποθηκευμένης συνομιλίας.</value>
+  </data>
+  <data name="RuntimeSetupConversationRetry" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η προετοιμασία της συνομιλίας για αυτόν τον γύρο. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RuntimeSetupManifestRetry" xml:space="preserve">
+    <value>Ο πράκτορας δεν μπόρεσε να αρχικοποιήσει τη δήλωση εργαλείων του. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RuntimeSetupProviderRetry" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αρχικοποίηση του επιλεγμένου παρόχου AI. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RuntimeSetupRegisterRetry" xml:space="preserve">
+    <value>Ο πράκτορας δεν μπόρεσε να καταχωρίσει αυτή την εκτέλεση. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RuntimeSetupTurnRetry" xml:space="preserve">
+    <value>Ο πράκτορας δεν μπόρεσε να ξεκινήσει αυτόν τον γύρο. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RuntimeSteeringAlreadyChecking" xml:space="preserve">
+    <value>Βρίσκεται ήδη σε εξέλιξη ο έλεγχος μιας άλλης ενημέρωσης καθοδήγησης.</value>
+  </data>
+  <data name="RuntimeSteeringApplied" xml:space="preserve">
+    <value>Η ενημέρωση καθοδήγησης εφαρμόστηκε σε αυτή την απάντηση παρόχου.</value>
+  </data>
+  <data name="RuntimeSteeringAppliedWaiting" xml:space="preserve">
+    <value>Η καθοδήγηση εφαρμόστηκε · αναμονή για την αναθεωρημένη απάντηση παρόχου…</value>
+  </data>
+  <data name="RuntimeSteeringCanceled" xml:space="preserve">
+    <value>Η ενημέρωση καθοδήγησης ακυρώθηκε.</value>
+  </data>
+  <data name="RuntimeSteeringCannotRestart" xml:space="preserve">
+    <value>Ο πάροχος δεν μπορεί να ξεκινήσει την αναθεωρημένη απάντηση.</value>
+  </data>
+  <data name="RuntimeSteeringChecking" xml:space="preserve">
+    <value>Έλεγχος της ενημέρωσης καθοδήγησης έναντι της τρέχουσας εκτέλεσης…</value>
+  </data>
+  <data name="RuntimeSteeringEarlierResponse" xml:space="preserve">
+    <value>Αυτή η ενημέρωση καθοδήγησης ανήκει σε προηγούμενη απάντηση παρόχου.</value>
+  </data>
+  <data name="RuntimeSteeringInputTooLarge" xml:space="preserve">
+    <value>Η συνδυασμένη είσοδος χρήστη υπερβαίνει το όριο γύρου παρόχου.</value>
+  </data>
+  <data name="RuntimeSteeringLifecycleChanged" xml:space="preserve">
+    <value>Ο κύκλος ζωής της εκτέλεσης άλλαξε πριν εφαρμοστεί η καθοδήγηση.</value>
+  </data>
+  <data name="RuntimeSteeringOnlyWhileStreaming" xml:space="preserve">
+    <value>Η καθοδήγηση είναι διαθέσιμη μόνο κατά τη ροή της αρχικής απάντησης παρόχου.</value>
+  </data>
+  <data name="RuntimeSteeringPolicyChanged" xml:space="preserve">
+    <value>Η εποπτευόμενη πολιτική εκτέλεσης άλλαξε πριν εφαρμοστεί η καθοδήγηση.</value>
+  </data>
+  <data name="RuntimeSteeringProviderChanged" xml:space="preserve">
+    <value>Το καρφιτσωμένο προφίλ παρόχου AI άλλαξε πριν εφαρμοστεί η καθοδήγηση.</value>
+  </data>
+  <data name="RuntimeSteeringResponseFinished" xml:space="preserve">
+    <value>Η αρχική απάντηση παρόχου ολοκληρώθηκε πριν εφαρμοστεί η καθοδήγηση.</value>
+  </data>
+  <data name="RuntimeSteeringRunInactive" xml:space="preserve">
+    <value>Αυτή η εκτέλεση πράκτορα δεν είναι πλέον ενεργή.</value>
+  </data>
+  <data name="RuntimeSteeringTargetChanged" xml:space="preserve">
+    <value>Ο στόχος του πράκτορα άλλαξε πριν εφαρμοστεί η καθοδήγηση.</value>
+  </data>
+  <data name="RuntimeSteeringTargetNotRechecked" xml:space="preserve">
+    <value>Δεν ήταν δυνατός ο επανέλεγχος του ακριβούς στόχου του πράκτορα.</value>
+  </data>
+  <data name="RuntimeSteeringTargetUnavailable" xml:space="preserve">
+    <value>Ο ακριβής στόχος του πράκτορα δεν είναι πλέον διαθέσιμος.</value>
+  </data>
+  <data name="RuntimeSteeringTranscriptChanged" xml:space="preserve">
+    <value>Η καταγραφή της εκτέλεσης άλλαξε πριν εφαρμοστεί η καθοδήγηση.</value>
+  </data>
+  <data name="RuntimeStopped" xml:space="preserve">
+    <value>Ο πράκτορας διακόπηκε.</value>
+  </data>
+  <data name="RuntimeStoppedBeforeYolo" xml:space="preserve">
+    <value>Η εκτέλεση διακόπηκε πριν ενεργοποιηθεί το YOLO.</value>
+  </data>
+  <data name="RuntimeStoppedNotResumable" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ασφαλής συνέχιση της διακοπείσας συνομιλίας.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmed" xml:space="preserve">
+    <value>Ο πράκτορας διακόπηκε τοπικά· δεν ήταν δυνατή η επιβεβαίωση της ανάκλησης εξουσιοδότησης.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmedResult" xml:space="preserve">
+    <value>Ο πράκτορας διακόπηκε, αλλά δεν ήταν δυνατή η επιβεβαίωση της ανάκλησης εξουσιοδότησης.</value>
+  </data>
+  <data name="RuntimeStoppedRevoked" xml:space="preserve">
+    <value>Ο πράκτορας διακόπηκε. Η εξουσιοδότηση πάνελ του ανακλήθηκε.</value>
+  </data>
+  <data name="RuntimeStopping" xml:space="preserve">
+    <value>Διακοπή του πράκτορα και ανάκληση της εξουσιοδότησής του…</value>
+  </data>
+  <data name="RuntimeTerminalsPartlyWritable" xml:space="preserve">
+    <value>Η εποπτευόμενη είσοδος είναι διαθέσιμη σε {available, number} από {total, number} τερματικά· τα υπόλοιπα παραμένουν μόνο για ανάγνωση/αναμονή.</value>
+  </data>
+  <data name="RuntimeTerminalsReadOnly" xml:space="preserve">
+    <value>{count, plural, =1 {Αυτός ο μηχανισμός απόδοσης τερματικού υποστηρίζει προς το παρόν μόνο εποπτευόμενες αναγνώσεις και αναμονές. Η είσοδος του πράκτορα παραμένει απενεργοποιημένη έως ότου η φυσική ανθρώπινη είσοδος μπορεί να υπερισχύσει αυτής με ασφάλεια.} other {Και τα # τερματικά υποστηρίζουν προς το παρόν μόνο εποπτευόμενες αναγνώσεις και αναμονές. Η είσοδος του πράκτορα παραμένει απενεργοποιημένη έως ότου η φυσική ανθρώπινη είσοδος μπορεί να υπερισχύσει αυτής με ασφάλεια.}}</value>
+  </data>
+  <data name="RuntimeTopologyRefreshFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανανέωση της τοπολογίας του χώρου εργασίας και δεν ήταν δυνατή η επιβεβαίωση της ανάκλησης εξουσιοδότησης του πράκτορα.</value>
+  </data>
+  <data name="RuntimeTurnCanceled" xml:space="preserve">
+    <value>Ο εποπτευόμενος γύρος πράκτορα ακυρώθηκε.</value>
+  </data>
+  <data name="RuntimeTurnCompleted" xml:space="preserve">
+    <value>Ο εποπτευόμενος γύρος πράκτορα ολοκληρώθηκε.</value>
+  </data>
+  <data name="RuntimeTurnStoppedInternally" xml:space="preserve">
+    <value>Κάτι στο εσωτερικό του Asura διέκοψε τον γύρο του πράκτορα. Δοκιμάστε να στείλετε ξανά το μήνυμα.</value>
+  </data>
+  <data name="RuntimeWaitForCurrentWork" xml:space="preserve">
+    <value>Περιμένετε να ολοκληρωθεί ο τρέχων πάροχος, η ενέργεια πάνελ ή η αλλαγή πολιτικής.</value>
+  </data>
+  <data name="RuntimeWaitingForApproval" xml:space="preserve">
+    <value>Αναμονή για την έγκρισή σας μίας ενέργειας…</value>
+  </data>
+  <data name="RuntimeWaitingForCapability" xml:space="preserve">
+    <value>Αναμονή να επιτρέψετε ή να διατηρήσετε ανενεργή τη δυνατότητα «{title}»…</value>
+  </data>
+  <data name="RuntimeWaitingForClarification" xml:space="preserve">
+    <value>Αναμονή για τη μη ευαίσθητη διευκρίνισή σας…</value>
+  </data>
+  <data name="RuntimeWaitingForDesktopAccess" xml:space="preserve">
+    <value>Αναμονή να επιτρέψετε στο Asura να χειρίζεται άλλες εφαρμογές…</value>
+  </data>
+  <data name="RuntimeWorkspaceIdentityChanged" xml:space="preserve">
+    <value>Η ταυτότητα χώρου εργασίας αυτής της εκτέλεσης άλλαξε. Εκκαθαρίστε την πριν συνεχίσετε.</value>
+  </data>
+  <data name="RuntimeYoloDisabled" xml:space="preserve">
+    <value>Το YOLO απενεργοποιήθηκε.</value>
+  </data>
+  <data name="RuntimeYoloDisabledStatus" xml:space="preserve">
+    <value>Το YOLO απενεργοποιήθηκε. Η πολιτική τερματικού ανά ενέργεια είναι ξανά ενεργή.</value>
+  </data>
+  <data name="RuntimeYoloExpired" xml:space="preserve">
+    <value>Το παράθυρο YOLO έληξε.</value>
+  </data>
+  <data name="RuntimeYoloExpiredStatus" xml:space="preserve">
+    <value>Το YOLO έληξε. Η πολιτική τερματικού ανά ενέργεια είναι ξανά ενεργή.</value>
+  </data>
+  <data name="RuntimeYoloNotEnabled" xml:space="preserve">
+    <value>Το YOLO δεν είναι ενεργοποιημένο για αυτή την εκτέλεση.</value>
+  </data>
+  <data name="RuntimeYoloNotExpired" xml:space="preserve">
+    <value>Το παράθυρο YOLO δεν έχει λήξει.</value>
+  </data>
+  <data name="ScopeActingIn" xml:space="preserve">
+    <value>ενεργεί σε · {target}</value>
+  </data>
+  <data name="ScopeActivePanel" xml:space="preserve">
+    <value>Ενεργό πάνελ</value>
+  </data>
+  <data name="ScopeChooseTerminals" xml:space="preserve">
+    <value>{maximum, plural, other {Επιλέξτε από 1 έως # ενεργά τερματικά από αυτόν τον χώρο εργασίας.}}</value>
+  </data>
+  <data name="ScopeCurrentTab" xml:space="preserve">
+    <value>Τρέχουσα καρτέλα</value>
+  </data>
+  <data name="ScopeNoLiveTerminals" xml:space="preserve">
+    <value>Δεν υπάρχουν διαθέσιμες ενεργές συνεδρίες τερματικού σε αυτόν τον χώρο εργασίας.</value>
+  </data>
+  <data name="ScopeNoPanelOpen" xml:space="preserve">
+    <value>Ανοίξτε ένα πάνελ Τερματικό, Πρόγραμμα περιήγησης, Αρχεία, Στατιστικά ή Διεργασίες πριν στείλετε ένα αίτημα στον πράκτορα.</value>
+  </data>
+  <data name="ScopeSelectAtLeastOne" xml:space="preserve">
+    <value>Επιλέξτε τουλάχιστον ένα ενεργό τερματικό πριν την αποστολή.</value>
+  </data>
+  <data name="ScopeSelectCapablePanel" xml:space="preserve">
+    <value>Επιλέξτε ένα πάνελ Τερματικό, Πρόγραμμα περιήγησης, Αρχεία, Στατιστικά ή Διεργασίες ή επιλέξτε μια ευρύτερη εμβέλεια πράκτορα.</value>
+  </data>
+  <data name="ScopeSelectNoMore" xml:space="preserve">
+    <value>{maximum, plural, other {Επιλέξτε το πολύ # τερματικά.}}</value>
+  </data>
+  <data name="ScopeSelectPanel" xml:space="preserve">
+    <value>Επιλέξτε ένα ενεργό πάνελ</value>
+  </data>
+  <data name="ScopeSelectedCount" xml:space="preserve">
+    <value>{count, plural, one {# επιλεγμένο} other {# επιλεγμένα}}</value>
+  </data>
+  <data name="ScopeSelectedTerminals" xml:space="preserve">
+    <value>Επιλεγμένα τερματικά</value>
+  </data>
+  <data name="ScopeTerminalNotLive" xml:space="preserve">
+    <value>Ένα επιλεγμένο τερματικό δεν είναι πλέον ενεργό. Ελέγξτε τα επιλεγμένα τερματικά πριν την αποστολή.</value>
+  </data>
+  <data name="ScopeTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, one {# τερματικό επιλέχθηκε. Η επιλογή κλειδώνει όταν ξεκινήσει η εκτέλεση.} other {# τερματικά επιλέχθηκαν. Η επιλογή κλειδώνει όταν ξεκινήσει η εκτέλεση.}}</value>
+  </data>
+  <data name="SecretsPreviouslySent" xml:space="preserve">
+    <value>Στάλθηκαν προηγουμένως ανεπεξέργαστα μυστικά προς {destination}.</value>
+  </data>
+  <data name="SecretsWillBeSent" xml:space="preserve">
+    <value>Τα μυστικά αυτού του μηνύματος θα σταλούν προς {destination} στο επόμενο αίτημα. Κάντε κλικ για να παραμείνουν κρυφά.</value>
+  </data>
+  <data name="SecretsWillStayHidden" xml:space="preserve">
+    <value>Τα μυστικά αυτού του μηνύματος θα παραμείνουν κρυφά στο επόμενο αίτημα. Κάντε κλικ για αποστολή τους μία φορά.</value>
+  </data>
+  <data name="SelectedProviderFallback" xml:space="preserve">
+    <value>τον επιλεγμένο πάροχο</value>
+  </data>
+  <data name="SendButton" xml:space="preserve">
+    <value>Αποστολή</value>
+  </data>
+  <data name="SendFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να στείλει αυτό το μήνυμα. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="SendPromptName" xml:space="preserve">
+    <value>Αποστολή προτροπής πράκτορα AI</value>
+  </data>
+  <data name="SendRawSecretsCheckBox" xml:space="preserve">
+    <value>Αποστολή ανεπεξέργαστων μυστικών</value>
+  </data>
+  <data name="SendRawSecretsExplanation" xml:space="preserve">
+    <value>Αποστολή μυστικών σε αυτό το νέο μήνυμα προς {provider} / {model}. Απενεργοποιείται μετά την αποστολή. Χρησιμοποιήστε το κουμπί κλειδώματος ενός μηνύματος για να στείλετε τα μυστικά του στο επόμενο αίτημα. Η αποκάλυψη ενός μυστικού το εμφανίζει μόνο τοπικά.</value>
+  </data>
+  <data name="SendRawSecretsHelpOff" xml:space="preserve">
+    <value>Τα μυστικά σε αυτό το μήνυμα παραμένουν κρυφά από το μοντέλο.</value>
+  </data>
+  <data name="SendRawSecretsHelpOn" xml:space="preserve">
+    <value>Τα μυστικά σε αυτό το μήνυμα στέλνονται προς {provider} / {model}. Απενεργοποιείται μετά την αποστολή.</value>
+  </data>
+  <data name="ServiceTierComboName" xml:space="preserve">
+    <value>Επίπεδο υπηρεσίας AI</value>
+  </data>
+  <data name="ServiceTierFlex" xml:space="preserve">
+    <value>Ευέλικτο</value>
+  </data>
+  <data name="ServiceTierLabel" xml:space="preserve">
+    <value>Ταχύτητα</value>
+  </data>
+  <data name="ServiceTierPriority" xml:space="preserve">
+    <value>Προτεραιότητα</value>
+  </data>
+  <data name="ServiceTierStandard" xml:space="preserve">
+    <value>Τυπικό</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Κλειστή</value>
+  </data>
+  <data name="SessionClosing" xml:space="preserve">
+    <value>Κλείσιμο</value>
+  </data>
+  <data name="SessionConnecting" xml:space="preserve">
+    <value>Σύνδεση</value>
+  </data>
+  <data name="SessionDegraded" xml:space="preserve">
+    <value>Υποβαθμισμένη</value>
+  </data>
+  <data name="SessionEnded" xml:space="preserve">
+    <value>Τερματισμένη</value>
+  </data>
+  <data name="SessionFailed" xml:space="preserve">
+    <value>Αποτυχημένη</value>
+  </data>
+  <data name="SessionHealthy" xml:space="preserve">
+    <value>Υγιής</value>
+  </data>
+  <data name="SessionNotResponding" xml:space="preserve">
+    <value>Δεν αποκρίνεται</value>
+  </data>
+  <data name="SessionRunning" xml:space="preserve">
+    <value>Σε εκτέλεση</value>
+  </data>
+  <data name="SessionStarting" xml:space="preserve">
+    <value>Εκκίνηση</value>
+  </data>
+  <data name="SetupCredentialsHelp" xml:space="preserve">
+    <value>Επιλέξτε προεπιλογές πράκτορα και συνδέστε παρόχους AI. Τα διαπιστευτήρια παραμένουν στο {store}.</value>
+  </data>
+  <data name="SetupRequiredBody" xml:space="preserve">
+    <value>Επιλέξτε τα μοντέλα που χρησιμοποιεί ο πράκτορας στις Ρυθμίσεις AI.</value>
+  </data>
+  <data name="SetupRequiredHeading" xml:space="preserve">
+    <value>Απαιτείται ρύθμιση AI</value>
+  </data>
+  <data name="StateApproval" xml:space="preserve">
+    <value>Έγκριση</value>
+  </data>
+  <data name="StateCapabilityRequest" xml:space="preserve">
+    <value>Αίτημα δυνατότητας</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Απέτυχε</value>
+  </data>
+  <data name="StateInputNeeded" xml:space="preserve">
+    <value>Απαιτείται είσοδος</value>
+  </data>
+  <data name="StateStopped" xml:space="preserve">
+    <value>Διακόπηκε</value>
+  </data>
+  <data name="StateStopping" xml:space="preserve">
+    <value>Διακοπή</value>
+  </data>
+  <data name="StateThinking" xml:space="preserve">
+    <value>Σκέψη</value>
+  </data>
+  <data name="StateToolActive" xml:space="preserve">
+    <value>Ενεργό εργαλείο</value>
+  </data>
+  <data name="StatisticsAvailableNotice" xml:space="preserve">
+    <value>Τα τοπικά στατιστικά πόρων είναι διαθέσιμα.</value>
+  </data>
+  <data name="StatisticsDisabledNotice" xml:space="preserve">
+    <value>Τα τοπικά στατιστικά πόρων είναι απενεργοποιημένα σε αυτόν τον χώρο εργασίας.</value>
+  </data>
+  <data name="StopRunName" xml:space="preserve">
+    <value>Διακοπή εκτέλεσης πράκτορα AI</value>
+  </data>
+  <data name="StopRunTooltip" xml:space="preserve">
+    <value>Διακόψτε αυτή την εκτέλεση για να αλλάξετε το μοντέλο ή να στείλετε νέο μήνυμα</value>
+  </data>
+  <data name="StoredCredentialCount" xml:space="preserve">
+    <value>{count, plural, one {# αποθηκευμένο διαπιστευτήριο} other {# αποθηκευμένα διαπιστευτήρια}}</value>
+  </data>
+  <data name="TargetNounDatabase" xml:space="preserve">
+    <value>Βάση δεδομένων</value>
+  </data>
+  <data name="TargetNounGitRepository" xml:space="preserve">
+    <value>Αποθετήριο Git</value>
+  </data>
+  <data name="TargetNounWeb" xml:space="preserve">
+    <value>Ιστός</value>
+  </data>
+  <data name="TargetSelectedPanels" xml:space="preserve">
+    <value>επιλεγμένα πάνελ</value>
+  </data>
+  <data name="TargetSelectedPanelsIn" xml:space="preserve">
+    <value>επιλεγμένα πάνελ στον χώρο εργασίας {workspace}</value>
+  </data>
+  <data name="TargetThisConnection" xml:space="preserve">
+    <value>αυτή τη σύνδεση</value>
+  </data>
+  <data name="TargetThisPanel" xml:space="preserve">
+    <value>αυτό το πάνελ</value>
+  </data>
+  <data name="TargetThisTab" xml:space="preserve">
+    <value>αυτή την καρτέλα</value>
+  </data>
+  <data name="TargetThisWorkspace" xml:space="preserve">
+    <value>αυτόν τον χώρο εργασίας</value>
+  </data>
+  <data name="TerminalSelectionHelp" xml:space="preserve">
+    <value>Οι ετικέτες τερματικού και καρτέλας δεν είναι αξιόπιστες. Ακριβής ταυτότητα: {identity}.</value>
+  </data>
+  <data name="TerminalSelectionName" xml:space="preserve">
+    <value>Συμπερίληψη του τερματικού {panel} από την καρτέλα {tab} στην εμβέλεια του πράκτορα AI</value>
+  </data>
+  <data name="TerminalToolsAvailableNotice" xml:space="preserve">
+    <value>Τα εργαλεία τερματικού είναι διαθέσιμα.</value>
+  </data>
+  <data name="ThinkingEllipsis" xml:space="preserve">
+    <value>Σκέψη…</value>
+  </data>
+  <data name="TokenCount" xml:space="preserve">
+    <value>{count, plural, one {# token} other {# tokens}}</value>
+  </data>
+  <data name="TokenUsageName" xml:space="preserve">
+    <value>Χρήση token AI · {usage}</value>
+  </data>
+  <data name="ToolActivityName" xml:space="preserve">
+    <value>Δραστηριότητα εργαλείου πράκτορα AI</value>
+  </data>
+  <data name="ToolDetailsExpanderName" xml:space="preserve">
+    <value>Εμφάνιση λεπτομερειών εργαλείου πράκτορα AI</value>
+  </data>
+  <data name="UntitledPanel" xml:space="preserve">
+    <value>Πάνελ {kind} χωρίς τίτλο</value>
+  </data>
+  <data name="UntitledTab" xml:space="preserve">
+    <value>Καρτέλα χωρίς τίτλο</value>
+  </data>
+  <data name="UsageCached" xml:space="preserve">
+    <value>{tokens} στην cache</value>
+  </data>
+  <data name="UsageReasoning" xml:space="preserve">
+    <value>{tokens} συλλογισμού</value>
+  </data>
+  <data name="UsageTotals" xml:space="preserve">
+    <value>{total} · {inputTokens} εισόδου / {outputTokens} εξόδου</value>
+  </data>
+  <data name="YoloMinutesWindow" xml:space="preserve">
+    <value>Παράθυρο {minutes} λεπτών</value>
+  </data>
+  <data name="YoloUntilChanged" xml:space="preserve">
+    <value>Έως ότου αλλάξει ή λήξει η εκτέλεση</value>
+  </data>
+  <data name="YoloWarning" xml:space="preserve">
+    <value>Οι ενέργειες του πράκτορα μπορούν να εκτελούνται χωρίς έγκριση ανά ενέργεια. Η επιλεγμένη εμβέλεια εκτέλεσης, οι τυποποιημένες δικλίδες κεντρικού υπολογιστή, η ανθρώπινη προτεραιοποίηση, η διακοπή και η καταγραφή ελέγχου παραμένουν ενεργές.</value>
+  </data>
+  <data name="YourAnswerLabel" xml:space="preserve">
+    <value>Η απάντησή σας</value>
+  </data>
+</root>

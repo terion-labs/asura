@@ -1,0 +1,2286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddAnyConnectPasswordTitle" xml:space="preserve">
+    <value>Thêm mật khẩu AnyConnect</value>
+  </data>
+  <data name="AddClientCertificateTitle" xml:space="preserve">
+    <value>Thêm chứng chỉ máy khách</value>
+  </data>
+  <data name="AddCredentialTitle" xml:space="preserve">
+    <value>Thêm thông tin xác thực</value>
+  </data>
+  <data name="AddCredentialToRouteButton" xml:space="preserve">
+    <value>Thêm vào tuyến</value>
+  </data>
+  <data name="AddCredentialToRouteButtonName" xml:space="preserve">
+    <value>Thêm thông tin xác thực vào tuyến</value>
+  </data>
+  <data name="AddEllipsis" xml:space="preserve">
+    <value>Thêm…</value>
+  </data>
+  <data name="AddNewCredentialName" xml:space="preserve">
+    <value>Thêm {label} mới</value>
+  </data>
+  <data name="AddOpenVpnPasswordTitle" xml:space="preserve">
+    <value>Thêm mật khẩu OpenVPN</value>
+  </data>
+  <data name="AddOpenVpnProfileTitle" xml:space="preserve">
+    <value>Thêm hồ sơ OpenVPN</value>
+  </data>
+  <data name="AddPrivateKeyTitle" xml:space="preserve">
+    <value>Thêm khóa riêng tư</value>
+  </data>
+  <data name="AddProxyPasswordTitle" xml:space="preserve">
+    <value>Thêm mật khẩu proxy</value>
+  </data>
+  <data name="AddTailscaleAuthKeyTitle" xml:space="preserve">
+    <value>Thêm khóa xác thực Tailscale</value>
+  </data>
+  <data name="AddWireGuardConfigurationTitle" xml:space="preserve">
+    <value>Thêm cấu hình WireGuard</value>
+  </data>
+  <data name="AiProviderUnauthenticated" xml:space="preserve">
+    <value>Nhà cung cấp này được cấu hình cho quyền truy cập cục bộ không cần xác thực.</value>
+  </data>
+  <data name="AllowUnencryptedHttpCheckBox" xml:space="preserve">
+    <value>Cho phép HTTP không mã hóa</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupFieldName" xml:space="preserve">
+    <value>Nhóm xác thực AnyConnect</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupHint" xml:space="preserve">
+    <value>Nhóm cổng kết nối tùy chọn.</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupLabel" xml:space="preserve">
+    <value>Nhóm xác thực</value>
+  </data>
+  <data name="AnyConnectClientCertificateLabel" xml:space="preserve">
+    <value>Chứng chỉ máy khách</value>
+  </data>
+  <data name="AnyConnectGatewayFieldName" xml:space="preserve">
+    <value>Cổng kết nối AnyConnect</value>
+  </data>
+  <data name="AnyConnectGatewayHint" xml:space="preserve">
+    <value>URL HTTPS đầy đủ.</value>
+  </data>
+  <data name="AnyConnectGatewayLabel" xml:space="preserve">
+    <value>Cổng kết nối</value>
+  </data>
+  <data name="AnyConnectUsernameFieldName" xml:space="preserve">
+    <value>Tên người dùng AnyConnect</value>
+  </data>
+  <data name="AuthenticationLabel" xml:space="preserve">
+    <value>Xác thực</value>
+  </data>
+  <data name="CancelCredentialDraftButtonName" xml:space="preserve">
+    <value>Hủy thêm thông tin xác thực</value>
+  </data>
+  <data name="CancelTestBeforeAddingRoute" xml:space="preserve">
+    <value>Hủy kiểm tra trước khi thêm tuyến khác.</value>
+  </data>
+  <data name="CancelTestBeforeChangingCredentials" xml:space="preserve">
+    <value>Hủy kiểm tra trước khi thay đổi thông tin xác thực.</value>
+  </data>
+  <data name="CancelTestBeforeDeletingRoute" xml:space="preserve">
+    <value>Hủy kiểm tra trước khi xóa tuyến.</value>
+  </data>
+  <data name="CancelTestBeforeEditingRoute" xml:space="preserve">
+    <value>Hủy kiểm tra trước khi sửa tuyến khác.</value>
+  </data>
+  <data name="CancelTestBeforeSavingRoute" xml:space="preserve">
+    <value>Hủy kiểm tra trước khi lưu tuyến.</value>
+  </data>
+  <data name="CancelTestButton" xml:space="preserve">
+    <value>Hủy kiểm tra</value>
+  </data>
+  <data name="CatalogConnectsThroughOwned" xml:space="preserve">
+    <value>Mục này kết nối qua “{connection}”, vốn chỉ không gian làm việc “{workspace}” mới có thể dùng. Hãy di chuyển “{connection}” trước, hoặc chọn kết nối khác.</value>
+  </data>
+  <data name="CatalogNetworkRouteMissing" xml:space="preserve">
+    <value>Cài đặt mạng đang sử dụng một tuyến không còn tồn tại. Hãy chọn tuyến khác.</value>
+  </data>
+  <data name="CatalogNetworkSettingsDamaged" xml:space="preserve">
+    <value>Cài đặt mạng của Asura bị hỏng và không thể đọc được.</value>
+  </data>
+  <data name="CatalogNetworkSettingsUndeletable" xml:space="preserve">
+    <value>Cài đặt mạng của Asura luôn tồn tại và không thể xóa.</value>
+  </data>
+  <data name="CatalogOnlyConnectionsAndRoutes" xml:space="preserve">
+    <value>Chỉ các kết nối và tuyến mới có thể thuộc về một không gian làm việc.</value>
+  </data>
+  <data name="CatalogRouteInUse" xml:space="preserve">
+    <value>Tuyến mặc định hoặc cài đặt mạng của một không gian làm việc đang sử dụng tuyến này nên không thể xóa.</value>
+  </data>
+  <data name="CatalogRouteOfferedElsewhere" xml:space="preserve">
+    <value>Không gian làm việc “{workspace}” đang cung cấp “{route}”. Hãy bỏ chọn tuyến này trong phần cài đặt Mạng của không gian làm việc đó trước.</value>
+  </data>
+  <data name="CatalogRouteOwnedElsewhere" xml:space="preserve">
+    <value>Chỉ không gian làm việc “{workspace}” mới có thể dùng tuyến “{route}”. Hãy chọn tuyến khác, hoặc chia sẻ “{route}” với tất cả các không gian làm việc.</value>
+  </data>
+  <data name="CatalogTunnelMissing" xml:space="preserve">
+    <value>Kết nối đường hầm không còn tồn tại. Hãy chọn kết nối khác.</value>
+  </data>
+  <data name="CheckingSecretStore" xml:space="preserve">
+    <value>Đang kiểm tra {store}…</value>
+  </data>
+  <data name="CheckingStoredCredentialOption" xml:space="preserve">
+    <value>Đang kiểm tra thông tin xác thực đã lưu…</value>
+  </data>
+  <data name="ChooseCredentialOption" xml:space="preserve">
+    <value>Chọn thông tin xác thực</value>
+  </data>
+  <data name="ChooseDatabaseFileButtonName" xml:space="preserve">
+    <value>Chọn tệp cơ sở dữ liệu</value>
+  </data>
+  <data name="ChooseDatabaseFilePickerTitle" xml:space="preserve">
+    <value>Chọn cơ sở dữ liệu {driver}</value>
+  </data>
+  <data name="ChooseExistingAiProviderForCredential" xml:space="preserve">
+    <value>Chọn hồ sơ nhà cung cấp AI hiện có cho thông tin xác thực này.</value>
+  </data>
+  <data name="ChooseExistingConnectionForCredential" xml:space="preserve">
+    <value>Chọn kết nối hiện có cho thông tin xác thực này.</value>
+  </data>
+  <data name="ChooseExistingFileProviderForCredential" xml:space="preserve">
+    <value>Chọn hồ sơ nhà cung cấp tệp hiện có cho thông tin xác thực này.</value>
+  </data>
+  <data name="ChooseKubeconfigFilePickerTitle" xml:space="preserve">
+    <value>Chọn tệp Kubeconfig</value>
+  </data>
+  <data name="ChooseRepositoryPickerTitle" xml:space="preserve">
+    <value>Chọn kho lưu trữ</value>
+  </data>
+  <data name="ChooseRouteOrDirect" xml:space="preserve">
+    <value>Chọn một tuyến hoặc chọn Trực tiếp.</value>
+  </data>
+  <data name="ChooseShellPickerTitle" xml:space="preserve">
+    <value>Chọn Shell</value>
+  </data>
+  <data name="ChooseWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Chọn thư mục làm việc</value>
+  </data>
+  <data name="CloseFolderBrowserButtonName" xml:space="preserve">
+    <value>Đóng trình duyệt thư mục</value>
+  </data>
+  <data name="ConfigurationValidatedStatus" xml:space="preserve">
+    <value>Đã xác thực cấu hình</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstDetail" xml:space="preserve">
+    <value>Chưa có không gian làm việc nào kết nối qua tuyến có các cài đặt này. Hãy lưu tuyến và kết nối từ một không gian làm việc để đăng nhập, sau đó kiểm tra tại đây. Việc kiểm tra sẽ không tạo thêm thiết bị Tailscale mới.</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstStatus" xml:space="preserve">
+    <value>Kết nối trong không gian làm việc trước</value>
+  </data>
+  <data name="ConnectWorkspaceRouteName" xml:space="preserve">
+    <value>Kết nối tuyến của không gian làm việc</value>
+  </data>
+  <data name="ConnectionActionsName" xml:space="preserve">
+    <value>Thao tác cho {name}</value>
+  </data>
+  <data name="ConnectionActionsTooltip" xml:space="preserve">
+    <value>Thao tác kết nối</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePassword" xml:space="preserve">
+    <value>Mật khẩu</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePrivateKey" xml:space="preserve">
+    <value>Khóa riêng tư</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH Agent</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSystemConfiguration" xml:space="preserve">
+    <value>Cấu hình hệ thống</value>
+  </data>
+  <data name="ConnectionCredentialPickerName" xml:space="preserve">
+    <value>Thông tin xác thực kết nối</value>
+  </data>
+  <data name="ConnectionCredentialStorageHint" xml:space="preserve">
+    <value>Thông tin xác thực đã lưu vẫn được giữ trong {store} nếu bạn hủy kết nối. Quản lý chúng trong Cài đặt › Bảo mật &amp; Bí mật, hoặc trong cài đặt của không gian làm việc khi kết nối thuộc về không gian làm việc đó.</value>
+  </data>
+  <data name="ConnectionEditorSubtitle" xml:space="preserve">
+    <value>Cấu hình kết nối và thông tin xác thực.</value>
+  </data>
+  <data name="ConnectionErrorAdapterUnavailable" xml:space="preserve">
+    <value>Asura không thể mở loại kết nối này. Hãy chọn loại kết nối khác.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationFailed" xml:space="preserve">
+    <value>Máy chủ không chấp nhận tên người dùng, mật khẩu hoặc khóa.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationRequired" xml:space="preserve">
+    <value>Kết nối này yêu cầu bạn đăng nhập.</value>
+  </data>
+  <data name="ConnectionErrorCancelled" xml:space="preserve">
+    <value>Kết nối đã bị hủy.</value>
+  </data>
+  <data name="ConnectionErrorContainerNotFound" xml:space="preserve">
+    <value>Container đã chọn không tồn tại hoặc không đang chạy.</value>
+  </data>
+  <data name="ConnectionErrorDistributionNotFound" xml:space="preserve">
+    <value>Bản phân phối WSL đã chọn chưa được cài đặt.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyChanged" xml:space="preserve">
+    <value>Khóa máy chủ đã thay đổi kể từ lần kết nối trước.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyReviewExpired" xml:space="preserve">
+    <value>Quá trình xem xét khóa máy chủ đã hết thời gian chờ.</value>
+  </data>
+  <data name="ConnectionErrorInvalidProfile" xml:space="preserve">
+    <value>Một số cài đặt của kết nối này chưa đầy đủ hoặc không hợp lệ.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerMissing" xml:space="preserve">
+    <value>Đã kết nối SSH, nhưng tính năng duy trì phiên terminal yêu cầu có tmux hoặc GNU Screen trên máy chủ từ xa.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerSessionMissing" xml:space="preserve">
+    <value>Đã kết nối SSH, nhưng Asura không tìm thấy phiên tmux hoặc GNU Screen đã lưu. Có thể phiên đã kết thúc hoặc máy chủ đã khởi động lại.</value>
+  </data>
+  <data name="ConnectionErrorOffline" xml:space="preserve">
+    <value>Asura không thể kết nối tới máy chủ. Máy chủ có thể đang ngoại tuyến hoặc địa chỉ bị sai.</value>
+  </data>
+  <data name="ConnectionErrorPermissionDenied" xml:space="preserve">
+    <value>Asura không có quyền mở kết nối này.</value>
+  </data>
+  <data name="ConnectionErrorProcessFailed" xml:space="preserve">
+    <value>Kết nối đã dừng đột ngột.</value>
+  </data>
+  <data name="ConnectionErrorRuntimeMissing" xml:space="preserve">
+    <value>Một chương trình mà kết nối này cần chưa được cài đặt hoặc không thể chạy.</value>
+  </data>
+  <data name="ConnectionErrorSecretAccessDenied" xml:space="preserve">
+    <value>{store} không cho phép Asura đọc mật khẩu hoặc khóa mà kết nối này cần.</value>
+  </data>
+  <data name="ConnectionErrorSecretInvalid" xml:space="preserve">
+    <value>Mật khẩu hoặc khóa mà kết nối này cần bị hỏng hoặc sai định dạng.</value>
+  </data>
+  <data name="ConnectionErrorSecretNotFound" xml:space="preserve">
+    <value>Thiếu mật khẩu hoặc khóa mà kết nối này cần.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreFailure" xml:space="preserve">
+    <value>{store} không thể hoàn tất yêu cầu.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreUnavailable" xml:space="preserve">
+    <value>Asura không thể truy cập {store}.</value>
+  </data>
+  <data name="ConnectionErrorTimeout" xml:space="preserve">
+    <value>Máy chủ không phản hồi kịp thời.</value>
+  </data>
+  <data name="ConnectionErrorUnknownHostKey" xml:space="preserve">
+    <value>Asura chưa nhận diện được khóa máy chủ này.</value>
+  </data>
+  <data name="ConnectionErrorUnsupportedPlatform" xml:space="preserve">
+    <value>Loại kết nối này không khả dụng trên máy tính này. Hãy chọn loại kết nối khác.</value>
+  </data>
+  <data name="ConnectionFamilyDatabase" xml:space="preserve">
+    <value>Cơ sở dữ liệu</value>
+  </data>
+  <data name="ConnectionFamilyFiles" xml:space="preserve">
+    <value>Tệp</value>
+  </data>
+  <data name="ConnectionFamilyTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="ConnectionNameFieldName" xml:space="preserve">
+    <value>Tên kết nối</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Tên kết nối là bắt buộc.</value>
+  </data>
+  <data name="ConnectionNoLongerExists" xml:space="preserve">
+    <value>Kết nối đó không còn tồn tại.</value>
+  </data>
+  <data name="ConnectionProgressAuthenticating" xml:space="preserve">
+    <value>Đang xác thực với điểm cuối.</value>
+  </data>
+  <data name="ConnectionProgressBuildingPlan" xml:space="preserve">
+    <value>Đang chuẩn bị kết nối.</value>
+  </data>
+  <data name="ConnectionProgressCompleted" xml:space="preserve">
+    <value>Đã kết nối.</value>
+  </data>
+  <data name="ConnectionProgressDetectingRuntime" xml:space="preserve">
+    <value>Đang phát hiện môi trường chạy kết nối.</value>
+  </data>
+  <data name="ConnectionProgressInspectingHostKey" xml:space="preserve">
+    <value>Đang kiểm tra khóa máy chủ SSH từ xa.</value>
+  </data>
+  <data name="ConnectionProgressProbing" xml:space="preserve">
+    <value>Đang kiểm tra điểm cuối kết nối.</value>
+  </data>
+  <data name="ConnectionProgressReconnecting" xml:space="preserve">
+    <value>Đang kết nối lại tới điểm cuối.</value>
+  </data>
+  <data name="ConnectionProgressResolvingCredentials" xml:space="preserve">
+    <value>Đang xử lý thông tin xác thực.</value>
+  </data>
+  <data name="ConnectionProgressValidating" xml:space="preserve">
+    <value>Đang xác thực hồ sơ kết nối.</value>
+  </data>
+  <data name="ConnectionSaveRefusedFallback" xml:space="preserve">
+    <value>Asura không thể lưu kết nối với các cài đặt này. Hãy kiểm tra từng giá trị rồi thử lại.</value>
+  </data>
+  <data name="ConnectionSucceededStatus" xml:space="preserve">
+    <value>Kết nối thành công</value>
+  </data>
+  <data name="ConnectionTestCanceledDetail" xml:space="preserve">
+    <value>Đã hủy kiểm tra kết nối.</value>
+  </data>
+  <data name="ConnectionTestCouldNotFinish" xml:space="preserve">
+    <value>Asura không thể hoàn tất kiểm tra kết nối. Hãy thử lại.</value>
+  </data>
+  <data name="ConnectionTestCredentialsAvailable" xml:space="preserve">
+    <value>Tất cả thông tin xác thực bắt buộc đều có sẵn cho kết nối này.</value>
+  </data>
+  <data name="ConnectionTestHostKeyCheckOff" xml:space="preserve">
+    <value>Tính năng xác minh khóa máy chủ đã được tắt rõ ràng cho hồ sơ này.</value>
+  </data>
+  <data name="ConnectionTestHostKeyTrusted" xml:space="preserve">
+    <value>Khóa máy chủ SSH đáng tin cậy đã được ghim và áp dụng cho kết nối này.</value>
+  </data>
+  <data name="ConnectionTestNoCredentialNeeded" xml:space="preserve">
+    <value>Hồ sơ này không yêu cầu thông tin xác thực đã lưu.</value>
+  </data>
+  <data name="ConnectionTestNotTestedDetail" xml:space="preserve">
+    <value>Bạn có thể lưu mà không cần kiểm tra.</value>
+  </data>
+  <data name="ConnectionTestProfileValid" xml:space="preserve">
+    <value>Hồ sơ kết nối hợp lệ.</value>
+  </data>
+  <data name="ConnectionTestRefusedFallback" xml:space="preserve">
+    <value>Asura không thể kiểm tra kết nối với các cài đặt này. Hãy kiểm tra từng giá trị rồi kiểm tra lại.</value>
+  </data>
+  <data name="ConnectionTestRuntimeAvailable" xml:space="preserve">
+    <value>Môi trường chạy kết nối bắt buộc đã sẵn sàng.</value>
+  </data>
+  <data name="ConnectionTestVerifiedConfiguration" xml:space="preserve">
+    <value>Cấu hình kết nối hợp lệ.</value>
+  </data>
+  <data name="ConnectionTestVerifiedDocker" xml:space="preserve">
+    <value>Có thể kết nối tới Docker container.</value>
+  </data>
+  <data name="ConnectionTestVerifiedRuntime" xml:space="preserve">
+    <value>Môi trường chạy bắt buộc đã sẵn sàng.</value>
+  </data>
+  <data name="ConnectionTestVerifiedSsh" xml:space="preserve">
+    <value>Điểm cuối SSH đã chấp nhận xác thực.</value>
+  </data>
+  <data name="ConnectionTestVerifiedWsl" xml:space="preserve">
+    <value>Có thể kết nối tới bản phân phối WSL.</value>
+  </data>
+  <data name="ConnectionTypeKubeconfigContext" xml:space="preserve">
+    <value>Ngữ cảnh Kubeconfig</value>
+  </data>
+  <data name="ConnectionTypeLocal" xml:space="preserve">
+    <value>Cục bộ</value>
+  </data>
+  <data name="ConnectionTypeLocalFolder" xml:space="preserve">
+    <value>Thư mục cục bộ</value>
+  </data>
+  <data name="ConnectionTypeLocalRepository" xml:space="preserve">
+    <value>Kho lưu trữ cục bộ</value>
+  </data>
+  <data name="ControlServerInvalid" xml:space="preserve">
+    <value>Nhập máy chủ điều khiển dưới dạng địa chỉ HTTPS đầy đủ, chẳng hạn như https://login.example.com, hoặc để trống.</value>
+  </data>
+  <data name="CredentialAvailableDetail" xml:space="preserve">
+    <value>{kind} · {storage} · Cập nhật {updated}</value>
+  </data>
+  <data name="CredentialDependentAiProvider" xml:space="preserve">
+    <value>nhà cung cấp AI {name}</value>
+  </data>
+  <data name="CredentialDependentBrowserProfile" xml:space="preserve">
+    <value>hồ sơ trình duyệt {name}</value>
+  </data>
+  <data name="CredentialDependentConnection" xml:space="preserve">
+    <value>kết nối {name}</value>
+  </data>
+  <data name="CredentialDependentDatabase" xml:space="preserve">
+    <value>cơ sở dữ liệu {name}</value>
+  </data>
+  <data name="CredentialDependentFileProvider" xml:space="preserve">
+    <value>nhà cung cấp tệp {name}</value>
+  </data>
+  <data name="CredentialDependentKubernetesConnection" xml:space="preserve">
+    <value>kết nối Kubernetes {name}</value>
+  </data>
+  <data name="CredentialDependentMcpServer" xml:space="preserve">
+    <value>máy chủ MCP {name}</value>
+  </data>
+  <data name="CredentialDependentRoute" xml:space="preserve">
+    <value>tuyến {name}</value>
+  </data>
+  <data name="CredentialDetailsUnavailableDetail" xml:space="preserve">
+    <value>Không có thông tin chi tiết</value>
+  </data>
+  <data name="CredentialDetailsUnavailableProblem" xml:space="preserve">
+    <value>{store} không thể cung cấp chi tiết cho thông tin xác thực này.</value>
+  </data>
+  <data name="CredentialDraftCancelButtonName" xml:space="preserve">
+    <value>Hủy thông tin xác thực mới</value>
+  </data>
+  <data name="CredentialDraftDescription" xml:space="preserve">
+    <value>Giá trị này được giữ trong bộ nhớ cho đến khi bạn lưu kết nối, sau đó được chuyển vào {store} và xóa khỏi biểu mẫu này.</value>
+  </data>
+  <data name="CredentialDraftDocumentFieldName" xml:space="preserve">
+    <value>Tài liệu xác thực</value>
+  </data>
+  <data name="CredentialDraftDocumentPlaceholder" xml:space="preserve">
+    <value>Dán nội dung tệp</value>
+  </data>
+  <data name="CredentialDraftIncomplete" xml:space="preserve">
+    <value>Chọn loại thông tin xác thực, đặt nhãn và nhập giá trị.</value>
+  </data>
+  <data name="CredentialDraftLabelFieldName" xml:space="preserve">
+    <value>Nhãn thông tin xác thực</value>
+  </data>
+  <data name="CredentialDraftLabelHint" xml:space="preserve">
+    <value>Cách thông tin xác thực này được hiển thị ở đây và trong Cài đặt › Bảo mật &amp; Bí mật.</value>
+  </data>
+  <data name="CredentialDraftLabelPlaceholder" xml:space="preserve">
+    <value>Mật khẩu VPN văn phòng</value>
+  </data>
+  <data name="CredentialDraftNewValueFieldName" xml:space="preserve">
+    <value>Giá trị thông tin xác thực mới</value>
+  </data>
+  <data name="CredentialDraftSecretValueLabel" xml:space="preserve">
+    <value>Giá trị bí mật</value>
+  </data>
+  <data name="CredentialDraftValueFieldName" xml:space="preserve">
+    <value>Giá trị thông tin xác thực</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Chọn thông tin xác thực đã lưu cho kết nối này hoặc thêm mới.</value>
+  </data>
+  <data name="CredentialKindApiKey" xml:space="preserve">
+    <value>Khóa API</value>
+  </data>
+  <data name="CredentialKindCertificate" xml:space="preserve">
+    <value>Chứng chỉ</value>
+  </data>
+  <data name="CredentialKindConfiguration" xml:space="preserve">
+    <value>Cấu hình</value>
+  </data>
+  <data name="CredentialKindCredential" xml:space="preserve">
+    <value>Thông tin xác thực</value>
+  </data>
+  <data name="CredentialKindOther" xml:space="preserve">
+    <value>Khác</value>
+  </data>
+  <data name="CredentialKindPassphrase" xml:space="preserve">
+    <value>Cụm mật khẩu</value>
+  </data>
+  <data name="CredentialKindPrivateKey" xml:space="preserve">
+    <value>Khóa riêng tư</value>
+  </data>
+  <data name="CredentialKindToken" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="CredentialLabel" xml:space="preserve">
+    <value>Thông tin xác thực</value>
+  </data>
+  <data name="CredentialLabelAndValueRequired" xml:space="preserve">
+    <value>Nhập nhãn và giá trị thông tin xác thực.</value>
+  </data>
+  <data name="CredentialLabelAndValueRequiredShort" xml:space="preserve">
+    <value>Nhãn và giá trị thông tin xác thực là bắt buộc.</value>
+  </data>
+  <data name="CredentialLabelRequired" xml:space="preserve">
+    <value>Nhập nhãn cho thông tin xác thực.</value>
+  </data>
+  <data name="CredentialLabelRequiredTryAgain" xml:space="preserve">
+    <value>Nhập nhãn cho thông tin xác thực rồi thử lại.</value>
+  </data>
+  <data name="CredentialLabelTooLong" xml:space="preserve">
+    <value>Nhãn đó quá dài. Hãy dùng tối đa 256 ký tự rồi thử lại.</value>
+  </data>
+  <data name="CredentialMetadataUnavailableOption" xml:space="preserve">
+    <value>Không có siêu dữ liệu thông tin xác thực</value>
+  </data>
+  <data name="CredentialMissingDetail" xml:space="preserve">
+    <value>Bị thiếu</value>
+  </data>
+  <data name="CredentialNeverUsed" xml:space="preserve">
+    <value>Chưa từng</value>
+  </data>
+  <data name="CredentialNoLongerInStore" xml:space="preserve">
+    <value>Thông tin xác thực này không còn trong {store}. Hãy chọn mục khác hoặc thêm mới.</value>
+  </data>
+  <data name="CredentialNotAddedDetail" xml:space="preserve">
+    <value>Thêm thông tin xác thực đã nhập vào bản nháp tuyến trước khi kiểm tra.</value>
+  </data>
+  <data name="CredentialNotAddedStatus" xml:space="preserve">
+    <value>Chưa thêm thông tin xác thực</value>
+  </data>
+  <data name="CredentialNotUsedBySavedItem" xml:space="preserve">
+    <value>Không được mục đã lưu nào sử dụng</value>
+  </data>
+  <data name="CredentialOptionPending" xml:space="preserve">
+    <value>{label} · Sẵn sàng lưu</value>
+  </data>
+  <data name="CredentialPendingDetail" xml:space="preserve">
+    <value>{kind} · Được lưu khi lưu tuyến</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Asura không thể lưu thông tin xác thực. Hãy kiểm tra xem {store} đã được mở khóa chưa rồi thử lại.</value>
+  </data>
+  <data name="CredentialScopeAiProvider" xml:space="preserve">
+    <value>Cho nhà cung cấp AI</value>
+  </data>
+  <data name="CredentialScopeBrowserProfile" xml:space="preserve">
+    <value>Cho hồ sơ trình duyệt</value>
+  </data>
+  <data name="CredentialScopeConnection" xml:space="preserve">
+    <value>Cho kết nối</value>
+  </data>
+  <data name="CredentialScopeDatabaseConnection" xml:space="preserve">
+    <value>Cho kết nối cơ sở dữ liệu</value>
+  </data>
+  <data name="CredentialScopeDatabaseRecovery" xml:space="preserve">
+    <value>Cho khôi phục cơ sở dữ liệu</value>
+  </data>
+  <data name="CredentialScopeFileProvider" xml:space="preserve">
+    <value>Cho kết nối tệp</value>
+  </data>
+  <data name="CredentialScopeGlobal" xml:space="preserve">
+    <value>Toàn cục</value>
+  </data>
+  <data name="CredentialScopeKubernetesConnection" xml:space="preserve">
+    <value>Cho kết nối Kubernetes</value>
+  </data>
+  <data name="CredentialScopeMcpServer" xml:space="preserve">
+    <value>Cho máy chủ MCP</value>
+  </data>
+  <data name="CredentialScopeNetworkConnection" xml:space="preserve">
+    <value>Cho tuyến</value>
+  </data>
+  <data name="CredentialScopeOther" xml:space="preserve">
+    <value>Cho mục khác</value>
+  </data>
+  <data name="CredentialScopeWorkspaceChat" xml:space="preserve">
+    <value>Cho cuộc trò chuyện không gian làm việc</value>
+  </data>
+  <data name="CredentialStillReferenced" xml:space="preserve">
+    <value>Thông tin xác thực này vẫn đang được sử dụng bởi: {items}. Hãy thay thế trước khi xóa.</value>
+  </data>
+  <data name="CredentialStoragePassphraseVault" xml:space="preserve">
+    <value>Kho lưu trữ được bảo vệ bằng cụm mật khẩu</value>
+  </data>
+  <data name="CredentialStorageThisSession" xml:space="preserve">
+    <value>Phiên này</value>
+  </data>
+  <data name="CredentialStorageUnavailable" xml:space="preserve">
+    <value>Lưu trữ không khả dụng</value>
+  </data>
+  <data name="CredentialStoreUnavailableFallback" xml:space="preserve">
+    <value>Asura hiện không thể lưu thông tin xác thực cho kết nối này. Hãy thử lại.</value>
+  </data>
+  <data name="CredentialTargetAnyConnectPassword" xml:space="preserve">
+    <value>Mật khẩu AnyConnect</value>
+  </data>
+  <data name="CredentialTargetOpenVpnPassword" xml:space="preserve">
+    <value>Mật khẩu OpenVPN</value>
+  </data>
+  <data name="CredentialTargetOpenVpnProfile" xml:space="preserve">
+    <value>Hồ sơ OpenVPN</value>
+  </data>
+  <data name="CredentialTargetProxyPassword" xml:space="preserve">
+    <value>Mật khẩu proxy</value>
+  </data>
+  <data name="CredentialTargetTailscaleAuthKey" xml:space="preserve">
+    <value>Khóa xác thực Tailscale</value>
+  </data>
+  <data name="CredentialTargetWireGuardConfiguration" xml:space="preserve">
+    <value>Cấu hình WireGuard</value>
+  </data>
+  <data name="CredentialUnavailableOption" xml:space="preserve">
+    <value>Thông tin xác thực không khả dụng</value>
+  </data>
+  <data name="CredentialUnavailableStatus" xml:space="preserve">
+    <value>Thông tin xác thực không khả dụng</value>
+  </data>
+  <data name="CredentialUpdateRefusedFallback" xml:space="preserve">
+    <value>Asura không thể cập nhật thông tin xác thực. Hãy kiểm tra nhãn và giá trị rồi thử lại.</value>
+  </data>
+  <data name="CredentialUpdatedUnknown" xml:space="preserve">
+    <value>không rõ</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Được dùng bởi: {items}</value>
+  </data>
+  <data name="CurrentLocalUserPlaceholder" xml:space="preserve">
+    <value>Người dùng cục bộ hiện tại</value>
+  </data>
+  <data name="DatabaseConnectionStringFieldName" xml:space="preserve">
+    <value>Chuỗi kết nối hoặc URL cơ sở dữ liệu</value>
+  </data>
+  <data name="DatabaseConnectionStringHint" xml:space="preserve">
+    <value>Một URL (postgresql://…, mysql://…) hoặc chuỗi từ khóa. Khi bạn lưu trữ, mật khẩu trong chuỗi sẽ đi vào {store}, không bao giờ nằm trong kết nối đã lưu.</value>
+  </data>
+  <data name="DatabaseFilePathFieldName" xml:space="preserve">
+    <value>Đường dẫn tệp cơ sở dữ liệu</value>
+  </data>
+  <data name="DatabaseFileType" xml:space="preserve">
+    <value>Cơ sở dữ liệu {driver}</value>
+  </data>
+  <data name="DatabaseHostFieldName" xml:space="preserve">
+    <value>Máy chủ cơ sở dữ liệu</value>
+  </data>
+  <data name="DatabaseInputModeConnectionString" xml:space="preserve">
+    <value>Chuỗi kết nối</value>
+  </data>
+  <data name="DatabaseInputModeConnectionStringName" xml:space="preserve">
+    <value>Mô tả kết nối bằng một chuỗi</value>
+  </data>
+  <data name="DatabaseInputModeParameters" xml:space="preserve">
+    <value>Tham số</value>
+  </data>
+  <data name="DatabaseInputModeParametersName" xml:space="preserve">
+    <value>Mô tả kết nối bằng các trường</value>
+  </data>
+  <data name="DatabaseNameFieldName" xml:space="preserve">
+    <value>Tên cơ sở dữ liệu</value>
+  </data>
+  <data name="DatabaseNamePlaceholder" xml:space="preserve">
+    <value>Tên cơ sở dữ liệu</value>
+  </data>
+  <data name="DatabaseOptionsFieldName" xml:space="preserve">
+    <value>Tùy chọn kết nối bổ sung</value>
+  </data>
+  <data name="DatabaseOptionsLabel" xml:space="preserve">
+    <value>Tùy chọn</value>
+  </data>
+  <data name="DatabasePasswordFieldName" xml:space="preserve">
+    <value>Mật khẩu cơ sở dữ liệu</value>
+  </data>
+  <data name="DatabasePasswordNote" xml:space="preserve">
+    <value>Kết nối đã lưu không bao giờ chứa mật khẩu. Nếu mật khẩu chưa được lưu, Asura sẽ hỏi mỗi khi bạn kết nối.</value>
+  </data>
+  <data name="DatabasePortFieldName" xml:space="preserve">
+    <value>Cổng cơ sở dữ liệu</value>
+  </data>
+  <data name="DatabaseUsernameFieldName" xml:space="preserve">
+    <value>Tên người dùng cơ sở dữ liệu</value>
+  </data>
+  <data name="DefaultRouteDeleted" xml:space="preserve">
+    <value>Tuyến mặc định đã bị xóa. Hãy chọn tuyến khác hoặc chọn Trực tiếp.</value>
+  </data>
+  <data name="DefaultRouteSaved" xml:space="preserve">
+    <value>Đã lưu tuyến mặc định.</value>
+  </data>
+  <data name="DeleteConnectionMenuItem" xml:space="preserve">
+    <value>Xóa kết nối</value>
+  </data>
+  <data name="DeleteEllipsis" xml:space="preserve">
+    <value>Xóa…</value>
+  </data>
+  <data name="DockerContainerLabel" xml:space="preserve">
+    <value>Container</value>
+  </data>
+  <data name="DockerContainerRequired" xml:space="preserve">
+    <value>Docker container là bắt buộc.</value>
+  </data>
+  <data name="DockerContextOptionalLabel" xml:space="preserve">
+    <value>Ngữ cảnh Docker (tùy chọn)</value>
+  </data>
+  <data name="EditConnectionMenuItem" xml:space="preserve">
+    <value>Sửa kết nối…</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Sửa kết nối</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Sửa kết nối…</value>
+  </data>
+  <data name="EditNamedItemName" xml:space="preserve">
+    <value>Sửa {name}</value>
+  </data>
+  <data name="EditRouteTitle" xml:space="preserve">
+    <value>Sửa tuyến</value>
+  </data>
+  <data name="EditorEndpointSummary" xml:space="preserve">
+    <value>{endpoint} · cổng {port}</value>
+  </data>
+  <data name="ExitNodeRequired" xml:space="preserve">
+    <value>Nhập tên hoặc địa chỉ của exit node.</value>
+  </data>
+  <data name="FailureAuthenticationFailed" xml:space="preserve">
+    <value>Xác thực thất bại</value>
+  </data>
+  <data name="FailureAuthenticationRequired" xml:space="preserve">
+    <value>Yêu cầu xác thực</value>
+  </data>
+  <data name="FailureHostKeyChanged" xml:space="preserve">
+    <value>Khóa máy chủ đã thay đổi</value>
+  </data>
+  <data name="FailureOffline" xml:space="preserve">
+    <value>Kết nối không khả dụng</value>
+  </data>
+  <data name="FailureOther" xml:space="preserve">
+    <value>Quá trình kiểm tra phát hiện sự cố</value>
+  </data>
+  <data name="FailurePermissionDenied" xml:space="preserve">
+    <value>Bị từ chối quyền</value>
+  </data>
+  <data name="FailureTimeout" xml:space="preserve">
+    <value>Kết nối đã hết thời gian chờ</value>
+  </data>
+  <data name="FailureUnknownHostKey" xml:space="preserve">
+    <value>Khóa máy chủ không xác định</value>
+  </data>
+  <data name="FileCredentialDescription" xml:space="preserve">
+    <value>Chọn thông tin xác thực đã lưu cho kết nối này. Thông tin xác thực S3 là JSON gồm accessKeyId, secretAccessKey và tùy chọn sessionToken.</value>
+  </data>
+  <data name="FileTransferFailedTitle" xml:space="preserve">
+    <value>Truyền tệp thất bại</value>
+  </data>
+  <data name="FinishRouteBeforeAdding" xml:space="preserve">
+    <value>Lưu hoặc hủy tuyến đang mở trước khi thêm tuyến khác.</value>
+  </data>
+  <data name="FinishRouteBeforeEditing" xml:space="preserve">
+    <value>Lưu hoặc hủy tuyến đang mở trước khi sửa tuyến khác.</value>
+  </data>
+  <data name="FromSavedConnectionLabel" xml:space="preserve">
+    <value>Từ kết nối đã lưu</value>
+  </data>
+  <data name="FtpAllowPlaintextCheckBox" xml:space="preserve">
+    <value>Tôi hiểu rằng FTP văn bản thuần sẽ làm lộ thông tin xác thực và tệp</value>
+  </data>
+  <data name="FtpConnectionModeActive" xml:space="preserve">
+    <value>Chủ động</value>
+  </data>
+  <data name="FtpConnectionModeAutoPassive" xml:space="preserve">
+    <value>Thụ động tự động</value>
+  </data>
+  <data name="FtpConnectionModePassive" xml:space="preserve">
+    <value>Thụ động</value>
+  </data>
+  <data name="FtpDataConnectionLabel" xml:space="preserve">
+    <value>Kết nối dữ liệu</value>
+  </data>
+  <data name="FtpSecurityModeExplicitTls" xml:space="preserve">
+    <value>TLS tường minh</value>
+  </data>
+  <data name="FtpSecurityModeImplicitTls" xml:space="preserve">
+    <value>TLS ngầm định</value>
+  </data>
+  <data name="FtpSecurityModePlaintext" xml:space="preserve">
+    <value>Văn bản thuần</value>
+  </data>
+  <data name="FtpTlsModeLabel" xml:space="preserve">
+    <value>Chế độ TLS</value>
+  </data>
+  <data name="FtpUsernamePlaceholder" xml:space="preserve">
+    <value>Để trống nếu ẩn danh</value>
+  </data>
+  <data name="GatewayInvalid" xml:space="preserve">
+    <value>Nhập cổng kết nối dưới dạng địa chỉ HTTPS đầy đủ, chẳng hạn như https://vpn.example.com.</value>
+  </data>
+  <data name="GitUnavailableForBrowsing" xml:space="preserve">
+    <value>Git không khả dụng trong phiên bản Asura này, nên không thể duyệt kho lưu trữ.</value>
+  </data>
+  <data name="HostKeyAlgorithmHeading" xml:space="preserve">
+    <value>Thuật toán</value>
+  </data>
+  <data name="HostKeyChangedDialogTitle" xml:space="preserve">
+    <value>Khóa máy chủ SSH đã thay đổi</value>
+  </data>
+  <data name="HostKeyChangedExplanation" xml:space="preserve">
+    <value>Máy chủ đã cung cấp danh tính khác với danh tính bạn tin cậy trước đó. Điều này có thể do máy chủ được tạo lại, thay đổi điểm cuối hoặc có hành vi nghe lén.</value>
+  </data>
+  <data name="HostKeyCurrentlyTrustedHeading" xml:space="preserve">
+    <value>Đang tin cậy</value>
+  </data>
+  <data name="HostKeyFirstSeenExplanation" xml:space="preserve">
+    <value>Đây là khóa máy chủ đầu tiên mà Asura thấy đối với kết nối đã lưu này.</value>
+  </data>
+  <data name="HostKeyNotTrustedStatus" xml:space="preserve">
+    <value>Khóa máy chủ chưa được tin cậy</value>
+  </data>
+  <data name="HostKeyPolicyLabel" xml:space="preserve">
+    <value>Chính sách khóa máy chủ</value>
+  </data>
+  <data name="HostKeyPresentedHeading" xml:space="preserve">
+    <value>Được cung cấp</value>
+  </data>
+  <data name="HostKeyPreviousHeading" xml:space="preserve">
+    <value>Trước đó</value>
+  </data>
+  <data name="HostKeyReviewCanceledDetail" xml:space="preserve">
+    <value>Khóa máy chủ đáng tin cậy không thay đổi.</value>
+  </data>
+  <data name="HostKeyReviewCanceledStatus" xml:space="preserve">
+    <value>Đã hủy xem xét khóa máy chủ</value>
+  </data>
+  <data name="HostKeyReviewChangedTitle" xml:space="preserve">
+    <value>Khóa máy chủ SSH đã thay đổi</value>
+  </data>
+  <data name="HostKeyReviewEndpointLabel" xml:space="preserve">
+    <value>Điểm cuối</value>
+  </data>
+  <data name="HostKeyReviewPresentedLabel" xml:space="preserve">
+    <value>Khóa máy chủ được cung cấp</value>
+  </data>
+  <data name="HostKeyReviewPreviouslyTrustedLabel" xml:space="preserve">
+    <value>Tin cậy trước đó</value>
+  </data>
+  <data name="HostKeyReviewTrustedTitle" xml:space="preserve">
+    <value>Khóa máy chủ SSH đã được tin cậy</value>
+  </data>
+  <data name="HostKeyReviewUnknownTitle" xml:space="preserve">
+    <value>Khóa máy chủ SSH không xác định</value>
+  </data>
+  <data name="HostKeyReviewVerificationDisabledTitle" xml:space="preserve">
+    <value>Đã tắt xác minh khóa máy chủ SSH</value>
+  </data>
+  <data name="HostKeyReviewVerifyNotice" xml:space="preserve">
+    <value>Hãy xác minh dấu vân tay này qua một kênh đáng tin cậy riêng biệt trước khi tiếp tục. Asura sẽ không bao giờ tự động thay thế khóa đã bị thay đổi.</value>
+  </data>
+  <data name="HostKeyTrustCouldNotSave" xml:space="preserve">
+    <value>Asura không thể lưu lựa chọn tin cậy khóa máy chủ này. Hãy thử lại.</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>Khóa máy chủ đã được tin cậy. Hãy kiểm tra lại để xác nhận kết nối.</value>
+  </data>
+  <data name="HostKeyTrustedStatus" xml:space="preserve">
+    <value>Đã tin cậy khóa máy chủ</value>
+  </data>
+  <data name="HostProviderReadyStatus" xml:space="preserve">
+    <value>Nhà cung cấp máy chủ lưu trữ đã sẵn sàng</value>
+  </data>
+  <data name="HostVpnReadyDetail" xml:space="preserve">
+    <value>Phiên VPN trên máy chủ lưu trữ đã sẵn sàng. Việc gắn vào không gian làm việc cô lập được xác minh khi tuyến được chọn trong không gian làm việc.</value>
+  </data>
+  <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
+    <value>Kết nối {kind} không thể chạy bên trong không gian làm việc cô lập này. Hãy mở nó từ một không gian làm việc không cô lập.</value>
+  </data>
+  <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
+    <value>Không thể kiểm tra kết nối cho đến khi quá trình kiểm tra có thể chạy bên trong không gian làm việc cô lập.</value>
+  </data>
+  <data name="IsolationBindingMissing" xml:space="preserve">
+    <value>Liên kết cô lập của không gian làm việc không khả dụng. Hãy đóng và mở lại không gian làm việc trước khi khởi chạy terminal khác.</value>
+  </data>
+  <data name="IsolationScopeChanged" xml:space="preserve">
+    <value>Chế độ cô lập của không gian làm việc đã thay đổi khi không gian làm việc này đang mở. Hãy đóng và mở lại trước khi khởi chạy terminal khác.</value>
+  </data>
+  <data name="KeepAliveCheckBox" xml:space="preserve">
+    <value>Duy trì kết nối</value>
+  </data>
+  <data name="KeepAliveDescription" xml:space="preserve">
+    <value>Asura kiểm tra kết nối theo khoảng thời gian này và ngắt kết nối sau số lần kiểm tra không có phản hồi này.</value>
+  </data>
+  <data name="KeepAliveIntervalLabel" xml:space="preserve">
+    <value>Khoảng thời gian (giây)</value>
+  </data>
+  <data name="KeepAliveMaxFailuresLabel" xml:space="preserve">
+    <value>Số lần thất bại tối đa</value>
+  </data>
+  <data name="KillSwitchBlockingTraffic" xml:space="preserve">
+    <value>Công tắc ngắt mạng của không gian làm việc đang chặn lưu lượng.</value>
+  </data>
+  <data name="KillSwitchOnMenuItem" xml:space="preserve">
+    <value>Công tắc ngắt mạng đang bật</value>
+  </data>
+  <data name="KillSwitchOnTooltip" xml:space="preserve">
+    <value>Lưu lượng vẫn bị chặn nếu tuyến gặp sự cố.</value>
+  </data>
+  <data name="KubeconfigFileLabel" xml:space="preserve">
+    <value>Tệp Kubeconfig</value>
+  </data>
+  <data name="KubernetesContextFieldName" xml:space="preserve">
+    <value>Ngữ cảnh Kubernetes</value>
+  </data>
+  <data name="KubernetesContextLabel" xml:space="preserve">
+    <value>Ngữ cảnh</value>
+  </data>
+  <data name="KubernetesContextPlaceholder" xml:space="preserve">
+    <value>Tên chính xác của ngữ cảnh kubeconfig</value>
+  </data>
+  <data name="KubernetesContextsPickerName" xml:space="preserve">
+    <value>Các ngữ cảnh Kubernetes đã phát hiện</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceFieldName" xml:space="preserve">
+    <value>Namespace Kubernetes mặc định</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceLabel" xml:space="preserve">
+    <value>Namespace mặc định</value>
+  </data>
+  <data name="KubernetesReviewConfigurationButton" xml:space="preserve">
+    <value>Xem lại cấu hình</value>
+  </data>
+  <data name="KubernetesSavingDescription" xml:space="preserve">
+    <value>Việc lưu không kết nối hay chạy các plugin xác thực. Ngữ cảnh đã chọn được gắn với kết nối này; kubectl current-context vẫn giữ nguyên.</value>
+  </data>
+  <data name="KubernetesTrustConfigurationCheckBox" xml:space="preserve">
+    <value>Tin cậy điểm cuối, cấu hình TLS và các nguồn thông tin xác thực này</value>
+  </data>
+  <data name="KubernetesTrustConfigurationDescription" xml:space="preserve">
+    <value>Khi không cô lập không gian làm việc, các tệp và lệnh xác thực sẽ dùng máy tính này. Không gian làm việc cô lập sẽ xử lý thông tin xác thực bên trong không gian làm việc.</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandCheckBox" xml:space="preserve">
+    <value>Tin cậy chính xác lệnh xác thực này khi kết nối</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandDescription" xml:space="preserve">
+    <value>Khi không cô lập không gian làm việc, quá trình xác thực chạy trên máy tính này bằng các công cụ đã cài, tệp đăng nhập và mạng của máy. Lưu lượng Kubernetes sử dụng kết nối mạng của không gian làm việc. Trong không gian làm việc cô lập, quá trình xác thực chạy bên trong không gian làm việc.</value>
+  </data>
+  <data name="LocalFolderHint" xml:space="preserve">
+    <value>Asura chỉ hoạt động bên trong thư mục này và không đi theo các liên kết dẫn ra bên ngoài.</value>
+  </data>
+  <data name="McpCredentialBindingChanged" xml:space="preserve">
+    <value>Liên kết thông tin xác thực MCP đó đã thay đổi. Hãy mở lại cài đặt máy chủ.</value>
+  </data>
+  <data name="NamePlaceholderDevelopmentContainer" xml:space="preserve">
+    <value>Container phát triển</value>
+  </data>
+  <data name="NamePlaceholderLocalShell" xml:space="preserve">
+    <value>Shell cục bộ</value>
+  </data>
+  <data name="NamePlaceholderProductionCluster" xml:space="preserve">
+    <value>Cụm sản xuất</value>
+  </data>
+  <data name="NamePlaceholderProductionDatabase" xml:space="preserve">
+    <value>Cơ sở dữ liệu sản xuất</value>
+  </data>
+  <data name="NamePlaceholderProductionServer" xml:space="preserve">
+    <value>Máy chủ sản xuất</value>
+  </data>
+  <data name="NamePlaceholderProjectFiles" xml:space="preserve">
+    <value>Tệp dự án</value>
+  </data>
+  <data name="NamePlaceholderProjectRepository" xml:space="preserve">
+    <value>Kho lưu trữ dự án</value>
+  </data>
+  <data name="NamePlaceholderSharedFiles" xml:space="preserve">
+    <value>Tệp dùng chung</value>
+  </data>
+  <data name="NetworkAnyConnectConnectingProgress" xml:space="preserve">
+    <value>Đang kết nối Cisco AnyConnect qua proxy SOCKS5 trong phạm vi ứng dụng…</value>
+  </data>
+  <data name="NetworkAnyConnectEngineMissing" xml:space="preserve">
+    <value>Công cụ kết nối Cisco AnyConnect đi kèm bị thiếu hoặc không hợp lệ. Hãy cài đặt lại hoặc cập nhật Asura để khôi phục.</value>
+  </data>
+  <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
+    <value>Tuyến Cisco AnyConnect cô lập yêu cầu OpenConnect và trình trợ giúp mạng không gian làm việc đi kèm trên máy chủ lưu trữ.</value>
+  </data>
+  <data name="NetworkAnyConnectWindowsUnavailable" xml:space="preserve">
+    <value>Cisco AnyConnect trong phạm vi ứng dụng yêu cầu OpenConnect script-tun và trình trợ giúp gói tin đi kèm, vốn có tầng truyền tải socket không gian người dùng không khả dụng trên Windows.</value>
+  </data>
+  <data name="NetworkGatewayAlreadyActive" xml:space="preserve">
+    <value>Môi trường không gian làm việc này đã có một cổng gói tin máy chủ lưu trữ đang hoạt động.</value>
+  </data>
+  <data name="NetworkGatewayAnyConnectAdapterMissing" xml:space="preserve">
+    <value>Cisco AnyConnect hiện chỉ cung cấp tuyến SOCKS trên máy chủ lưu trữ. Không gian làm việc cô lập yêu cầu bộ điều hợp gói tin thô OpenConnect mà bản dựng này không có.</value>
+  </data>
+  <data name="NetworkGatewayConnectingProgress" xml:space="preserve">
+    <value>Đang kết nối cổng gói tin máy chủ lưu trữ…</value>
+  </data>
+  <data name="NetworkGatewayHelperFailed" xml:space="preserve">
+    <value>Không thể khởi chạy tuyến mạng của không gian làm việc. Hãy khởi động lại không gian làm việc rồi thử lại.</value>
+  </data>
+  <data name="NetworkGatewayHelperFailedWithGuest" xml:space="preserve">
+    <value>Không thể khởi chạy tuyến mạng của không gian làm việc. Hãy khởi động lại không gian làm việc rồi thử lại. Bộ định tuyến khách: {detail}</value>
+  </data>
+  <data name="NetworkGatewayHelperMissing" xml:space="preserve">
+    <value>Thiếu trình trợ giúp mạng không gian làm việc trong bản cài đặt Asura này.</value>
+  </data>
+  <data name="NetworkGatewayHostDnsMissing" xml:space="preserve">
+    <value>Asura không thể đọc cài đặt DNS của máy chủ lưu trữ cho không gian làm việc cô lập.</value>
+  </data>
+  <data name="NetworkGatewayHostOnlyMissing" xml:space="preserve">
+    <value>Môi trường không gian làm việc không có mạng chỉ dành cho máy chủ lưu trữ (host-only) cho cổng gói tin.</value>
+  </data>
+  <data name="NetworkGatewayProcessStopped" xml:space="preserve">
+    <value>{component, select, router {Bộ định tuyến gói tin của không gian làm việc đã dừng đột ngột.} anyconnect {Cisco AnyConnect đã dừng đột ngột.} other {Cổng gói tin máy chủ lưu trữ đã dừng đột ngột.}}</value>
+  </data>
+  <data name="NetworkGatewayProcessStoppedExitCode" xml:space="preserve">
+    <value>{component, select, router {Bộ định tuyến gói tin của không gian làm việc đã dừng đột ngột. Mã thoát: {exitCode}.} anyconnect {Cisco AnyConnect đã dừng đột ngột. Mã thoát: {exitCode}.} other {Cổng gói tin máy chủ lưu trữ đã dừng đột ngột. Mã thoát: {exitCode}.}}</value>
+  </data>
+  <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
+    <value>Kết nối đã chọn không cung cấp cài đặt DNS cho không gian làm việc cô lập.</value>
+  </data>
+  <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
+    <value>Kết nối đã chọn không cung cấp tuyến máy chủ lưu trữ mà cổng không gian làm việc có thể sử dụng.</value>
+  </data>
+  <data name="NetworkGatewayProviderStopped" xml:space="preserve">
+    <value>Kết nối mạng không gian làm việc đã chọn đã dừng đột ngột.</value>
+  </data>
+  <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
+    <value>Nhà cung cấp mạng {kind} không khả dụng.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelAuthentication" xml:space="preserve">
+    <value>Kênh gói tin xác thực thất bại.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelMalformed" xml:space="preserve">
+    <value>Kênh gói tin đã nhận một gói tin sai định dạng.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelSequence" xml:space="preserve">
+    <value>Kênh gói tin bị mất thứ tự gói tin.</value>
+  </data>
+  <data name="NetworkGatewayReasonGatewayCrashed" xml:space="preserve">
+    <value>Cổng Ethernet máy chủ lưu trữ đã gặp sự cố.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestNicUnresponsive" xml:space="preserve">
+    <value>Giao diện mạng khách đã ngừng phản hồi.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestRejectedPacket" xml:space="preserve">
+    <value>Máy khách đã từ chối một gói tin mạng đến.</value>
+  </data>
+  <data name="NetworkGatewayReasonHostChannelClosed" xml:space="preserve">
+    <value>Kênh gói tin từ máy chủ lưu trữ đến không gian làm việc đã đóng.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicCongestion" xml:space="preserve">
+    <value>Giao diện mạng không gian làm việc trên máy chủ lưu trữ đã hết vùng đệm.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicFailed" xml:space="preserve">
+    <value>Giao diện mạng không gian làm việc trên máy chủ lưu trữ gặp lỗi.</value>
+  </data>
+  <data name="NetworkGatewayReasonShortBuffer" xml:space="preserve">
+    <value>Một gói tin mạng vượt quá kích thước vùng đệm của tuyến.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelClosed" xml:space="preserve">
+    <value>Kênh gói tin từ VPN đến không gian làm việc đã đóng.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelFailed" xml:space="preserve">
+    <value>Kênh gói tin từ VPN đến không gian làm việc gặp lỗi.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnHandshakeFailed" xml:space="preserve">
+    <value>Không thể thiết lập kênh gói tin VPN.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketCongestion" xml:space="preserve">
+    <value>Socket gói tin VPN đã hết vùng đệm.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketUnresponsive" xml:space="preserve">
+    <value>Socket gói tin VPN đã ngừng phản hồi.</value>
+  </data>
+  <data name="NetworkGatewayRouteIncomplete" xml:space="preserve">
+    <value>Tuyến máy chủ lưu trữ phải truyền tải lưu lượng TCP cho mọi họ địa chỉ không gian làm việc đã thỏa thuận.</value>
+  </data>
+  <data name="NetworkGatewayRouteStartCanceled" xml:space="preserve">
+    <value>Đã hủy khởi chạy tuyến gói tin của không gian làm việc.</value>
+  </data>
+  <data name="NetworkGatewaySocketMissing" xml:space="preserve">
+    <value>Môi trường không gian làm việc không cung cấp socket cổng gói tin của nó.</value>
+  </data>
+  <data name="NetworkGatewayStartCanceled" xml:space="preserve">
+    <value>Đã hủy khởi chạy cổng gói tin máy chủ lưu trữ.</value>
+  </data>
+  <data name="NetworkGatewayStartFailed" xml:space="preserve">
+    <value>Không thể khởi chạy cổng gói tin máy chủ lưu trữ. Chưa có tuyến gói tin nào được mở.</value>
+  </data>
+  <data name="NetworkGatewayStartRace" xml:space="preserve">
+    <value>Tuyến gói tin của không gian làm việc đã dừng trong khi đang khởi chạy.</value>
+  </data>
+  <data name="NetworkGatewayStartingProgress" xml:space="preserve">
+    <value>Đang khởi chạy cổng gói tin máy chủ lưu trữ…</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyHostInvalid" xml:space="preserve">
+    <value>Proxy HTTPS dùng cho không gian làm việc cô lập phải có tên DNS hoặc địa chỉ IPv4.</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyToolsMissing" xml:space="preserve">
+    <value>Image không gian làm việc cần có iproute2, nftables, procps, redsocks, socat và ca-certificates để áp dụng proxy HTTPS này.</value>
+  </data>
+  <data name="NetworkGuardProxyCanceled" xml:space="preserve">
+    <value>Việc bật proxy cho không gian làm việc cô lập đã bị hủy sau khi khởi chạy. Lưu lượng ra trực tiếp được coi là bị chặn vì không thể xác nhận trạng thái bảo vệ.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
+    <value>DNS không thể đi qua proxy. Proxy phải cho phép kết nối TCP tới trình phân giải DNS trên cổng 53. Lưu lượng ra trực tiếp vẫn bị chặn.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
+    <value>Không gian làm việc cô lập không thể cấu hình DNS qua proxy. Lưu lượng ra trực tiếp vẫn bị chặn.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordControlCharacters" xml:space="preserve">
+    <value>Mật khẩu proxy không được chứa ký tự điều khiển.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordNotUtf8" xml:space="preserve">
+    <value>Mật khẩu proxy phải là văn bản UTF-8 hợp lệ.</value>
+  </data>
+  <data name="NetworkGuardProxyPrivilegesMissing" xml:space="preserve">
+    <value>Người dùng không gian làm việc không có quyền quản trị ranh giới mạng cô lập theo yêu cầu của tuyến proxy.</value>
+  </data>
+  <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
+    <value>Không gian làm việc cô lập không thể phân giải máy chủ proxy thành địa chỉ IPv4. Lưu lượng ra trực tiếp vẫn bị chặn.</value>
+  </data>
+  <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
+    <value>Không gian làm việc cô lập không thể áp dụng tuyến proxy. Lưu lượng ra trực tiếp vẫn bị chặn.</value>
+  </data>
+  <data name="NetworkGuardProxyServiceFailed" xml:space="preserve">
+    <value>Không gian làm việc cô lập không thể khởi chạy dịch vụ proxy trong suốt. Lưu lượng ra trực tiếp vẫn bị chặn.</value>
+  </data>
+  <data name="NetworkGuardProxyStartUnconfirmed" xml:space="preserve">
+    <value>Proxy của không gian làm việc cô lập chưa khởi chạy xong. Lưu lượng ra trực tiếp được coi là bị chặn vì không thể xác nhận trạng thái bảo vệ.</value>
+  </data>
+  <data name="NetworkGuardProxyToolsMissing" xml:space="preserve">
+    <value>Image không gian làm việc cần có iproute2, nftables, procps và redsocks để áp dụng proxy này.</value>
+  </data>
+  <data name="NetworkGuardStateUnconfirmed" xml:space="preserve">
+    <value>{reason} Lưu lượng ra trực tiếp được coi là bị chặn vì không thể xác nhận trạng thái bảo vệ.</value>
+  </data>
+  <data name="NetworkKillSwitchArmFailed" xml:space="preserve">
+    <value>Không thể bật công tắc ngắt mạng không gian làm việc bên trong môi trường cô lập.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceled" xml:space="preserve">
+    <value>Đã hủy thay đổi công tắc ngắt mạng của không gian làm việc.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceledAfterLaunch" xml:space="preserve">
+    <value>Việc thay đổi công tắc ngắt mạng của không gian làm việc đã bị hủy sau khi khởi chạy. Lưu lượng ra trực tiếp được coi là bị chặn vì không thể xác nhận trạng thái bảo vệ.</value>
+  </data>
+  <data name="NetworkKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Công tắc ngắt mạng của không gian làm việc không thể khôi phục lưu lượng ra trực tiếp trong môi trường cô lập.</value>
+  </data>
+  <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
+    <value>Công tắc ngắt mạng VPN yêu cầu cô lập không gian làm việc; định tuyến trên toàn máy chủ lưu trữ không bao giờ bị thay đổi.</value>
+  </data>
+  <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
+    <value>Người dùng không gian làm việc không có quyền quản trị namespace mạng cô lập theo yêu cầu của công tắc ngắt mạng.</value>
+  </data>
+  <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
+    <value>Không gian làm việc cô lập cần có iproute2, nftables và procps để áp dụng công tắc ngắt mạng.</value>
+  </data>
+  <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
+    <value>Môi trường cô lập không gian làm việc này không thể áp dụng công tắc ngắt mạng VPN.</value>
+  </data>
+  <data name="NetworkPasswordNeeded" xml:space="preserve">
+    <value>{name} cần mật khẩu để kết nối.</value>
+  </data>
+  <data name="NetworkProxyAdapterStartFailed" xml:space="preserve">
+    <value>Không thể khởi chạy bộ điều hợp proxy cục bộ.</value>
+  </data>
+  <data name="NetworkProxyConfigurationInvalid" xml:space="preserve">
+    <value>Kết nối mạng đã chọn không phải là cấu hình proxy.</value>
+  </data>
+  <data name="NetworkProxyCredentialAuthenticationRequired" xml:space="preserve">
+    <value>Yêu cầu xác thực để truy cập thông tin xác thực proxy.</value>
+  </data>
+  <data name="NetworkProxyCredentialCanceled" xml:space="preserve">
+    <value>Đã hủy truy cập thông tin xác thực proxy.</value>
+  </data>
+  <data name="NetworkProxyCredentialUnavailable" xml:space="preserve">
+    <value>Thông tin xác thực proxy không khả dụng.</value>
+  </data>
+  <data name="NetworkProxyEnabledStatus" xml:space="preserve">
+    <value>Đã bật proxy</value>
+  </data>
+  <data name="NetworkProxyEnforcedInWorkspace" xml:space="preserve">
+    <value>Proxy được áp dụng bên trong môi trường không gian làm việc.</value>
+  </data>
+  <data name="NetworkProxyIsolatedUnavailable" xml:space="preserve">
+    <value>Định tuyến proxy hiện chưa thể bao phủ toàn bộ lưu lượng từ không gian làm việc cô lập.</value>
+  </data>
+  <data name="NetworkProxyPasswordRejected" xml:space="preserve">
+    <value>Proxy đã từ chối mật khẩu được cung cấp.</value>
+  </data>
+  <data name="NetworkProxyPreparingProgress" xml:space="preserve">
+    <value>Đang chuẩn bị bộ điều hợp proxy…</value>
+  </data>
+  <data name="NetworkProxyProbeDestinationRejected" xml:space="preserve">
+    <value>Proxy đã từ chối kết nối tới các điểm kiểm tra sức khỏe công khai. Hãy kiểm tra đích đến được phép và chính sách truy cập.</value>
+  </data>
+  <data name="NetworkProxyProbeFailed" xml:space="preserve">
+    <value>Proxy không thể thực hiện kiểm tra sức khỏe công khai. Hãy kiểm tra địa chỉ, thông tin xác thực, đích đến được phép và tường lửa.</value>
+  </data>
+  <data name="NetworkProxyProbeHandshakeRejected" xml:space="preserve">
+    <value>Proxy đã từ chối kiểm tra sức khỏe SOCKS5 của Asura.</value>
+  </data>
+  <data name="NetworkProxyProbeInvalidResponse" xml:space="preserve">
+    <value>Lưu lượng đã đi qua proxy, nhưng điểm kiểm tra sức khỏe công khai trả về phản hồi không hợp lệ.</value>
+  </data>
+  <data name="NetworkProxyProbeListenerUnavailable" xml:space="preserve">
+    <value>Bộ điều hợp proxy cục bộ đã dừng trước khi Asura kịp kiểm tra.</value>
+  </data>
+  <data name="NetworkProxyProbeTimedOut" xml:space="preserve">
+    <value>Proxy đã hết thời gian chờ khi kết nối tới các điểm kiểm tra sức khỏe công khai. Hãy kiểm tra địa chỉ, tường lửa và chính sách truy cập.</value>
+  </data>
+  <data name="NetworkProxyProbeTlsRejected" xml:space="preserve">
+    <value>Lưu lượng đã đi qua proxy, nhưng xác thực TLS thất bại. Hãy kiểm tra xem tuyến có bị chặn TLS hay không.</value>
+  </data>
+  <data name="NetworkProxyTestCanceled" xml:space="preserve">
+    <value>Đã hủy kiểm tra tuyến proxy.</value>
+  </data>
+  <data name="NetworkProxyVerifyingProgress" xml:space="preserve">
+    <value>Đang xác minh khả năng kết nối của tuyến proxy…</value>
+  </data>
+  <data name="NetworkReconnectingAutomatically" xml:space="preserve">
+    <value>{reason} Đang tự động kết nối lại.</value>
+  </data>
+  <data name="NetworkRouteCleanupFailed" xml:space="preserve">
+    <value>Không thể đóng tuyến trước đó một cách an toàn.</value>
+  </data>
+  <data name="NetworkRouteConnectCanceled" xml:space="preserve">
+    <value>Đã hủy kết nối tuyến.</value>
+  </data>
+  <data name="NetworkRouteConnectionLost" xml:space="preserve">
+    <value>Tuyến đã bị mất kết nối.</value>
+  </data>
+  <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
+    <value>Cổng mạng của không gian làm việc cô lập chưa sẵn sàng.</value>
+  </data>
+  <data name="NetworkRouteGatewayUnavailable" xml:space="preserve">
+    <value>Bản cài đặt này không thể khởi chạy cổng mạng của không gian làm việc cô lập.</value>
+  </data>
+  <data name="NetworkRoutePasswordRejectedWaiting" xml:space="preserve">
+    <value>Mật khẩu đã lưu bị từ chối. Đang chờ mật khẩu thay thế…</value>
+  </data>
+  <data name="NetworkRouteProviderNotAvailable" xml:space="preserve">
+    <value>Nhà cung cấp mạng {kind} không khả dụng.</value>
+  </data>
+  <data name="NetworkRouteProviderUnusable" xml:space="preserve">
+    <value>Nhà cung cấp mạng không trả về tuyến không gian làm việc nào dùng được.</value>
+  </data>
+  <data name="NetworkRouteReconnectStopped" xml:space="preserve">
+    <value>Quá trình tự động kết nối lại mạng đã dừng đột ngột. Hãy chọn lại tuyến để thử lại.</value>
+  </data>
+  <data name="NetworkRouteWaitingForPassword" xml:space="preserve">
+    <value>Đang chờ mật khẩu…</value>
+  </data>
+  <data name="NetworkRouterHelperMissing" xml:space="preserve">
+    <value>Không thể khởi chạy bộ định tuyến gói tin của không gian làm việc vì thiếu trình trợ giúp bắt buộc.</value>
+  </data>
+  <data name="NetworkRouterStartingProgress" xml:space="preserve">
+    <value>Đang khởi chạy bộ định tuyến gói tin của không gian làm việc…</value>
+  </data>
+  <data name="NetworkSecretAccessCanceled" xml:space="preserve">
+    <value>Đã hủy quyền truy cập vào {secret}.</value>
+  </data>
+  <data name="NetworkSecretAnyConnectCertificate" xml:space="preserve">
+    <value>chứng chỉ máy khách Cisco AnyConnect</value>
+  </data>
+  <data name="NetworkSecretAnyConnectPassword" xml:space="preserve">
+    <value>mật khẩu Cisco AnyConnect</value>
+  </data>
+  <data name="NetworkSecretAuthenticationRequired" xml:space="preserve">
+    <value>Yêu cầu xác thực để truy cập {secret}.</value>
+  </data>
+  <data name="NetworkSecretOpenVpnPassword" xml:space="preserve">
+    <value>mật khẩu OpenVPN</value>
+  </data>
+  <data name="NetworkSecretTailscaleAuthKey" xml:space="preserve">
+    <value>khóa xác thực Tailscale</value>
+  </data>
+  <data name="NetworkSecretUnavailable" xml:space="preserve">
+    <value>Hiện {secret} không khả dụng hoặc không hợp lệ.</value>
+  </data>
+  <data name="NetworkSecretVpnConfiguration" xml:space="preserve">
+    <value>cấu hình {name}</value>
+  </data>
+  <data name="NetworkSelectRouteToReconnect" xml:space="preserve">
+    <value>{reason} Hãy chọn lại tuyến để kết nối lại.</value>
+  </data>
+  <data name="NetworkSettingsMenuItem" xml:space="preserve">
+    <value>Cài đặt mạng…</value>
+  </data>
+  <data name="NetworkSettingsSaveFailed" xml:space="preserve">
+    <value>Asura không thể lưu cài đặt mạng. Hãy thử lại.</value>
+  </data>
+  <data name="NetworkSettingsSaveRefusedFallback" xml:space="preserve">
+    <value>Asura chưa thể lưu cài đặt mạng. Hãy chọn một tuyến khả dụng rồi thử lại.</value>
+  </data>
+  <data name="NetworkTailscaleApprovalTimedOut" xml:space="preserve">
+    <value>Tailscale không phê duyệt thiết bị này trong vòng năm phút. Hãy kiểm tra xem trang đăng nhập có dùng đúng tài khoản cho tailnet này và gói dịch vụ của tailnet có đang hoạt động hay không, rồi kết nối lại. Bạn có thể dùng khóa xác thực trong cài đặt kết nối để đăng nhập mà không cần trình duyệt.</value>
+  </data>
+  <data name="NetworkTailscaleAuthenticatingProgress" xml:space="preserve">
+    <value>Đang xác thực mạng Tailscale riêng tư…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingApproval" xml:space="preserve">
+    <value>Hãy phê duyệt thiết bị này trong bảng điều khiển quản trị Tailscale. Đang chờ phê duyệt thiết bị…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingSignIn" xml:space="preserve">
+    <value>Hoàn tất đăng nhập Tailscale trong trình duyệt của bạn. Đang chờ xác thực…</value>
+  </data>
+  <data name="NetworkTailscaleBrowserUnavailable" xml:space="preserve">
+    <value>Asura không thể mở trang đăng nhập Tailscale. Hãy kiểm tra trình duyệt mặc định và thử lại, hoặc thêm khóa xác thực trong cài đặt kết nối.</value>
+  </data>
+  <data name="NetworkTailscaleControlSocketMissing" xml:space="preserve">
+    <value>Trình nền Tailscale riêng tư đã không tạo socket điều khiển cục bộ.</value>
+  </data>
+  <data name="NetworkTailscaleEngineMissing" xml:space="preserve">
+    <value>Công cụ kết nối Tailscale đi kèm bị thiếu hoặc không hợp lệ. Hãy cài đặt lại hoặc cập nhật Asura để khôi phục.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeAmbiguous" xml:space="preserve">
+    <value>Có nhiều hơn một thiết bị khả dụng khớp với tên exit node này. Hãy dùng địa chỉ IP Tailscale hoặc tên MagicDNS đầy đủ của thiết bị.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeCheckName" xml:space="preserve">
+    <value>Hãy kiểm tra xem tên đó có khớp với một exit node hiển thị và đã được phê duyệt trong tailnet của máy khách này không.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeFailed" xml:space="preserve">
+    <value>Tailscale đã đăng nhập, nhưng không thể chọn exit node (mã thoát {exitCode}). {reason}</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeIsSelf" xml:space="preserve">
+    <value>Địa chỉ đã chọn thuộc về chính máy khách Tailscale riêng tư của Asura. Hãy chọn một thiết bị Tailscale khác làm exit node.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotAdvertised" xml:space="preserve">
+    <value>Tailscale đã tìm thấy thiết bị, nhưng thiết bị này không cung cấp exit node cho máy khách này. Hãy kiểm tra việc quảng bá exit node và phê duyệt tuyến.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotVisible" xml:space="preserve">
+    <value>Tên hoặc IP đã chọn không có trong danh sách nút ngang hàng (peer map) của máy khách này. Hãy kiểm tra khả năng hiển thị thiết bị và quyền truy cập exit node trong chính sách tailnet, hoặc thử dùng IP Tailscale của nút đó.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeTimedOut" xml:space="preserve">
+    <value>Quá trình chọn exit node của Tailscale đã không hoàn tất bước kết nối hiện tại kịp thời.</value>
+  </data>
+  <data name="NetworkTailscaleLoginFailed" xml:space="preserve">
+    <value>Máy khách Tailscale riêng tư không thể đăng nhập (mã thoát {exitCode}). Hãy kiểm tra khóa xác thực, máy chủ điều khiển và trạng thái phê duyệt thiết bị.</value>
+  </data>
+  <data name="NetworkTailscaleNotRunning" xml:space="preserve">
+    <value>Tailscale chưa báo cáo phiên nào đang chạy. Hãy kiểm tra phê duyệt thiết bị trong bảng điều khiển quản trị tailnet rồi thử lại.</value>
+  </data>
+  <data name="NetworkTailscaleSelectingExitNodeProgress" xml:space="preserve">
+    <value>Đang chọn exit node của Tailscale…</value>
+  </data>
+  <data name="NetworkTailscaleSignInLinkInvalid" xml:space="preserve">
+    <value>Tailscale đã trả về liên kết đăng nhập không hợp lệ. Hãy kiểm tra máy chủ điều khiển trong cài đặt của tuyến.</value>
+  </data>
+  <data name="NetworkTailscaleSignInProcessFailed" xml:space="preserve">
+    <value>Không thể chạy tiến trình đăng nhập Tailscale. Hãy thử kết nối lại.</value>
+  </data>
+  <data name="NetworkTailscaleSignedIn" xml:space="preserve">
+    <value>Đã đăng nhập vào tailnet “{tailnet}”.</value>
+  </data>
+  <data name="NetworkTailscaleSignedInDifferent" xml:space="preserve">
+    <value>Đã đăng nhập vào tailnet “{tailnet}”, không phải “{previous}” mà tuyến này đã dùng trước đây.</value>
+  </data>
+  <data name="NetworkTailscaleSocksUnavailable" xml:space="preserve">
+    <value>Tailscale báo cáo có phiên đang chạy, nhưng trình lắng nghe SOCKS cục bộ không khả dụng.</value>
+  </data>
+  <data name="NetworkTailscaleStartingProgress" xml:space="preserve">
+    <value>Đang khởi chạy mạng không gian người dùng Tailscale riêng tư…</value>
+  </data>
+  <data name="NetworkTailscaleStatusUnreadable" xml:space="preserve">
+    <value>Thiết lập Tailscale đã hoàn tất, nhưng không thể đọc trạng thái cục bộ.</value>
+  </data>
+  <data name="NetworkTailscaleStillAwaitingSignIn" xml:space="preserve">
+    <value>Vẫn đang chờ Tailscale phê duyệt thiết bị này. Nếu trang đăng nhập dùng tài khoản Tailscale khác hoặc một tailnet có gói dịch vụ đã hết hạn, Tailscale sẽ không phê duyệt. Hãy chuyển tài khoản trên trang đó rồi đăng nhập lại.</value>
+  </data>
+  <data name="NetworkTailscaleWindowsUnavailable" xml:space="preserve">
+    <value>Socket điều khiển tailscaled riêng tư trong phạm vi ứng dụng hiện chưa khả dụng trên Windows trong bản dựng này. Asura sẽ không tái sử dụng dịch vụ Tailscale toàn hệ thống.</value>
+  </data>
+  <data name="NetworkVpnAuthenticationRejected" xml:space="preserve">
+    <value>{name} đã từ chối thông tin xác thực được cung cấp.</value>
+  </data>
+  <data name="NetworkVpnConfigurationMissing" xml:space="preserve">
+    <value>Kết nối đã chọn không chứa cấu hình {name}.</value>
+  </data>
+  <data name="NetworkVpnConnectCanceled" xml:space="preserve">
+    <value>Đã hủy kết nối {name}.</value>
+  </data>
+  <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
+    <value>Đang kết nối {name} với tuyến gói tin của không gian làm việc…</value>
+  </data>
+  <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
+    <value>Đang kết nối {name} qua mạng userspace phạm vi ứng dụng…</value>
+  </data>
+  <data name="NetworkVpnEngineMissing" xml:space="preserve">
+    <value>Thiếu thành phần xử lý {name} đi kèm. Hãy cài đặt lại hoặc cập nhật Asura.</value>
+  </data>
+  <data name="NetworkVpnEngineMissingOrInvalid" xml:space="preserve">
+    <value>Thành phần xử lý {name} đi kèm bị thiếu hoặc không hợp lệ. Hãy cài đặt lại hoặc cập nhật Asura.</value>
+  </data>
+  <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
+    <value>Các kết nối không gian làm việc cô lập phải dùng cổng gói tin của máy chủ. Không cần cài phần mềm VPN bên trong image của không gian làm việc.</value>
+  </data>
+  <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Kill switch VPN của không gian làm việc không thể khôi phục luồng ra trực tiếp ở chế độ cô lập.</value>
+  </data>
+  <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
+    <value>{name} không thể thiết lập tuyến gói tin cho không gian làm việc.</value>
+  </data>
+  <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
+    <value>Không thể khởi động tiến trình userspace của {name}.</value>
+  </data>
+  <data name="NetworkVpnProcessStopped" xml:space="preserve">
+    <value>Tiến trình VPN phạm vi ứng dụng đã dừng đột ngột. Mã thoát: {exitCode}.</value>
+  </data>
+  <data name="NetworkVpnProcessStoppedRejected" xml:space="preserve">
+    <value>Tiến trình VPN phạm vi ứng dụng đã dừng đột ngột. Mã thoát: {exitCode}. Máy chủ VPN đã từ chối xác thực.</value>
+  </data>
+  <data name="NetworkVpnProcessUnmonitored" xml:space="preserve">
+    <value>Không thể tiếp tục theo dõi tiến trình VPN phạm vi ứng dụng.</value>
+  </data>
+  <data name="NetworkVpnSessionEstablished" xml:space="preserve">
+    <value>{name} đã thiết lập phiên VPN phạm vi ứng dụng.</value>
+  </data>
+  <data name="NetworkVpnSocksRouteNotReady" xml:space="preserve">
+    <value>{name} chưa cung cấp tuyến SOCKS5 phạm vi ứng dụng sẵn sàng.</value>
+  </data>
+  <data name="NetworkVpnStepTimedOut" xml:space="preserve">
+    <value>{name} không hoàn tất bước kết nối hiện tại đúng hạn.</value>
+  </data>
+  <data name="NetworkingAddRouteButtonName" xml:space="preserve">
+    <value>Thêm tuyến</value>
+  </data>
+  <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
+    <value>Mọi không gian làm việc đều dùng cài đặt này trừ khi có thiết lập riêng thay thế.</value>
+  </data>
+  <data name="NetworkingDefaultGroupHeading" xml:space="preserve">
+    <value>Mặc định cho không gian làm việc</value>
+  </data>
+  <data name="NetworkingDefaultRouteDescription" xml:space="preserve">
+    <value>Trực tiếp sử dụng mạng riêng của máy tính này.</value>
+  </data>
+  <data name="NetworkingDefaultRouteLabel" xml:space="preserve">
+    <value>Tuyến</value>
+  </data>
+  <data name="NetworkingDefaultRouteName" xml:space="preserve">
+    <value>Tuyến mặc định</value>
+  </data>
+  <data name="NetworkingDefaultRouteProblemName" xml:space="preserve">
+    <value>Sự cố tuyến mặc định</value>
+  </data>
+  <data name="NetworkingDeleteRouteButtonName" xml:space="preserve">
+    <value>Xóa tuyến đã chọn</value>
+  </data>
+  <data name="NetworkingDeleteRouteTooltip" xml:space="preserve">
+    <value>Xóa tuyến…</value>
+  </data>
+  <data name="NetworkingDescription" xml:space="preserve">
+    <value>Gửi lưu lượng của không gian làm việc qua proxy hoặc VPN đã lưu. Mỗi không gian làm việc sẽ theo cài đặt mặc định bên dưới hoặc chọn tuyến riêng.</value>
+  </data>
+  <data name="NetworkingHeading" xml:space="preserve">
+    <value>Mạng</value>
+  </data>
+  <data name="NetworkingKillSwitchDescription" xml:space="preserve">
+    <value>Chặn lưu lượng được định tuyến khi tuyến gặp sự cố thay vì kết nối trực tiếp. Các chương trình bỏ qua cài đặt proxy sẽ không bị giữ lại; hãy cô lập không gian làm việc nếu mọi tiến trình đều phải bị chặn.</value>
+  </data>
+  <data name="NetworkingKillSwitchLabel" xml:space="preserve">
+    <value>Kill switch</value>
+  </data>
+  <data name="NetworkingKillSwitchName" xml:space="preserve">
+    <value>Kill switch mặc định</value>
+  </data>
+  <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
+    <value>Chuyển sang không gian làm việc</value>
+  </data>
+  <data name="NetworkingNewRouteTooltip" xml:space="preserve">
+    <value>Tuyến mới…</value>
+  </data>
+  <data name="NetworkingNoRoutesText" xml:space="preserve">
+    <value>Thêm proxy hoặc VPN, sau đó chọn làm mặc định hoặc cấp cho một không gian làm việc.</value>
+  </data>
+  <data name="NetworkingNoRoutesTitle" xml:space="preserve">
+    <value>Chưa có tuyến nào</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
+    <value>Các không gian làm việc này giữ tuyến chỉ riêng chúng dùng được. Mở phần cài đặt Mạng của không gian làm việc để xem.</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
+    <value>Không gian làm việc có tuyến riêng</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
+    <value>Các không gian làm việc này dùng cài đặt mạng riêng nên thay đổi tại đây sẽ không áp dụng cho chúng.</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesLabel" xml:space="preserve">
+    <value>Không gian làm việc có cài đặt riêng</value>
+  </data>
+  <data name="NetworkingRoutesDescription" xml:space="preserve">
+    <value>Proxy và VPN đã lưu có thể cấp cho mọi không gian làm việc. Thông tin xác thực được lưu trong {store}.</value>
+  </data>
+  <data name="NetworkingRoutesHeading" xml:space="preserve">
+    <value>Tuyến</value>
+  </data>
+  <data name="NewConnectionCredentialButtonName" xml:space="preserve">
+    <value>Thông tin xác thực kết nối mới</value>
+  </data>
+  <data name="NewConnectionEllipsis" xml:space="preserve">
+    <value>Kết nối mới…</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Kết nối mới</value>
+  </data>
+  <data name="NewCredentialButton" xml:space="preserve">
+    <value>Thông tin xác thực mới…</value>
+  </data>
+  <data name="NewFileCredentialButtonName" xml:space="preserve">
+    <value>Thông tin xác thực kết nối tệp mới</value>
+  </data>
+  <data name="NewPassphraseButton" xml:space="preserve">
+    <value>Cụm mật khẩu mới…</value>
+  </data>
+  <data name="NewPassphraseButtonName" xml:space="preserve">
+    <value>Cụm mật khẩu khóa riêng tư mới</value>
+  </data>
+  <data name="NewRouteDefaultName" xml:space="preserve">
+    <value>Tuyến mới</value>
+  </data>
+  <data name="NewRouteTitle" xml:space="preserve">
+    <value>Tuyến mới</value>
+  </data>
+  <data name="NoCredentialDetail" xml:space="preserve">
+    <value>Không sử dụng thông tin xác thực cho trường này.</value>
+  </data>
+  <data name="NoPassphraseOption" xml:space="preserve">
+    <value>Không có cụm mật khẩu</value>
+  </data>
+  <data name="NoPreviouslyTrustedKey" xml:space="preserve">
+    <value>Chưa có khóa đáng tin cậy nào trước đó</value>
+  </data>
+  <data name="NoRoutesOfferedMenuItem" xml:space="preserve">
+    <value>Không có tuyến nào được cấp</value>
+  </data>
+  <data name="NoStoredCredentialOption" xml:space="preserve">
+    <value>Không có thông tin xác thực đã lưu</value>
+  </data>
+  <data name="OpenNetworkingSettingsName" xml:space="preserve">
+    <value>Mở cài đặt mạng</value>
+  </data>
+  <data name="OpenRouteBeforeSaving" xml:space="preserve">
+    <value>Hãy mở một tuyến trước khi lưu.</value>
+  </data>
+  <data name="OpenRouteBeforeTesting" xml:space="preserve">
+    <value>Hãy mở một tuyến trước khi kiểm tra.</value>
+  </data>
+  <data name="OpenVpnConfigurationHint" xml:space="preserve">
+    <value>Tệp cấu hình máy khách, được lưu trong {store}.</value>
+  </data>
+  <data name="OpenVpnPasswordHint" xml:space="preserve">
+    <value>Tùy chọn. Nếu không lưu mật khẩu, bạn sẽ được hỏi mỗi lần tuyến kết nối.</value>
+  </data>
+  <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
+    <value>Thông tin xác thực hồ sơ OpenVPN</value>
+  </data>
+  <data name="OpenVpnProfileReferenceRequired" xml:space="preserve">
+    <value>Nhập tham chiếu thông tin xác thực hồ sơ OpenVPN.</value>
+  </data>
+  <data name="OpenVpnUsernameFieldName" xml:space="preserve">
+    <value>Tên người dùng OpenVPN</value>
+  </data>
+  <data name="OpenVpnUsernameHint" xml:space="preserve">
+    <value>Dùng để xác thực bằng mật khẩu, chẳng hạn như Proton VPN. Để trống đối với hồ sơ chỉ dùng chứng chỉ.</value>
+  </data>
+  <data name="OpeningRepositoryStatus" xml:space="preserve">
+    <value>Đang mở kho lưu trữ</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Tùy chọn.</value>
+  </data>
+  <data name="OptionalPlaceholder" xml:space="preserve">
+    <value>Tùy chọn</value>
+  </data>
+  <data name="PanelConnectionFilterName" xml:space="preserve">
+    <value>Lọc kết nối đã lưu</value>
+  </data>
+  <data name="PanelConnectionFilterPlaceholder" xml:space="preserve">
+    <value>Lọc kết nối</value>
+  </data>
+  <data name="PanelConnectionNewButtonName" xml:space="preserve">
+    <value>Tạo và kết nối một kết nối mới</value>
+  </data>
+  <data name="PanelConnectionNoMatches" xml:space="preserve">
+    <value>Không có kết nối đã lưu nào khớp.</value>
+  </data>
+  <data name="PanelConnectionSelectorName" xml:space="preserve">
+    <value>Kết nối: {name}</value>
+  </data>
+  <data name="PassphraseOptionalLabel" xml:space="preserve">
+    <value>Cụm mật khẩu (tùy chọn)</value>
+  </data>
+  <data name="PassphraseValueHint" xml:space="preserve">
+    <value>Nhập cụm mật khẩu để mở khóa khóa riêng tư.</value>
+  </data>
+  <data name="PasswordNeedsUsername" xml:space="preserve">
+    <value>Mật khẩu cần đi kèm tên người dùng. Hãy nhập tên người dùng hoặc xóa mật khẩu.</value>
+  </data>
+  <data name="PasswordPromptCanceled" xml:space="preserve">
+    <value>Đã hủy hộp thoại nhập mật khẩu.</value>
+  </data>
+  <data name="PasswordPromptFailed" xml:space="preserve">
+    <value>Asura không thể hiển thị hộp thoại nhập mật khẩu. Hãy thử kết nối lại.</value>
+  </data>
+  <data name="PasswordPromptNoWindow" xml:space="preserve">
+    <value>“{name}” cần mật khẩu nhưng hiện không có cửa sổ Asura nào đang mở để hỏi. Hãy mở một cửa sổ rồi kết nối lại.</value>
+  </data>
+  <data name="PasswordRequiredToConnect" xml:space="preserve">
+    <value>Nhập mật khẩu để kết nối với “{name}”.</value>
+  </data>
+  <data name="PasswordSecretReferenceRequired" xml:space="preserve">
+    <value>Cần có tham chiếu bí mật cho mật khẩu.</value>
+  </data>
+  <data name="PasswordValueHint" xml:space="preserve">
+    <value>Nhập mật khẩu cho kết nối này.</value>
+  </data>
+  <data name="PreparingCredentialsDetail" xml:space="preserve">
+    <value>Đang chuẩn bị thông tin xác thực…</value>
+  </data>
+  <data name="PreviousCredentialNotReplaced" xml:space="preserve">
+    <value>Không thể thay thế thông tin xác thực trước đó vì {store} chưa xóa được nó. Hãy thử lại.</value>
+  </data>
+  <data name="PrivateKeyPassphrasePickerName" xml:space="preserve">
+    <value>Cụm mật khẩu khóa riêng tư</value>
+  </data>
+  <data name="PrivateKeySecretReferenceRequired" xml:space="preserve">
+    <value>Cần có tham chiếu bí mật cho khóa riêng tư.</value>
+  </data>
+  <data name="PrivateKeyValueHint" xml:space="preserve">
+    <value>Dán toàn bộ khóa riêng tư, bao gồm cả các dòng BEGIN và END.</value>
+  </data>
+  <data name="ProgressAuthenticating" xml:space="preserve">
+    <value>Đang xác thực</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Đang lập kế hoạch khởi chạy</value>
+  </data>
+  <data name="ProgressCheckingCredentials" xml:space="preserve">
+    <value>Đang kiểm tra thông tin xác thực</value>
+  </data>
+  <data name="ProgressDetectingRuntime" xml:space="preserve">
+    <value>Đang phát hiện runtime</value>
+  </data>
+  <data name="ProgressInspectingHostKey" xml:space="preserve">
+    <value>Đang kiểm tra khóa máy chủ</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Đang thăm dò điểm cuối</value>
+  </data>
+  <data name="ProgressReconnecting" xml:space="preserve">
+    <value>Đang kết nối lại</value>
+  </data>
+  <data name="ProgressTestComplete" xml:space="preserve">
+    <value>Kiểm tra hoàn tất</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Đang xác thực hồ sơ</value>
+  </data>
+  <data name="PromptCredentialDetail" xml:space="preserve">
+    <value>Mật khẩu chỉ được dùng cho lần kết nối đó và không được lưu lại.</value>
+  </data>
+  <data name="PromptOnEachConnectionOption" xml:space="preserve">
+    <value>Hỏi mỗi lần kết nối</value>
+  </data>
+  <data name="ProxyHostFieldName" xml:space="preserve">
+    <value>Máy chủ proxy</value>
+  </data>
+  <data name="ProxyHostInvalid" xml:space="preserve">
+    <value>Nhập tên máy chủ hoặc địa chỉ IP của proxy, không chứa dấu cách, dấu gạch chéo hay lược đồ như http://.</value>
+  </data>
+  <data name="ProxyPortFieldName" xml:space="preserve">
+    <value>Cổng proxy</value>
+  </data>
+  <data name="ProxyPortInvalid" xml:space="preserve">
+    <value>Nhập cổng proxy trong khoảng từ 1 đến 65535.</value>
+  </data>
+  <data name="ProxyProtocolLabel" xml:space="preserve">
+    <value>Giao thức</value>
+  </data>
+  <data name="ProxyProtocolPickerName" xml:space="preserve">
+    <value>Giao thức proxy</value>
+  </data>
+  <data name="ProxyReadyDetail" xml:space="preserve">
+    <value>Proxy đã vượt qua kiểm tra trên máy tính này. Việc gắn vào không gian làm việc cô lập sẽ được xác minh khi tuyến được chọn trong một không gian làm việc.</value>
+  </data>
+  <data name="ProxyUsernameFieldName" xml:space="preserve">
+    <value>Tên người dùng proxy</value>
+  </data>
+  <data name="ProxyUsernameHint" xml:space="preserve">
+    <value>Bắt buộc khi bạn sử dụng mật khẩu.</value>
+  </data>
+  <data name="ReadingRouteCredentialsDetail" xml:space="preserve">
+    <value>Đang đọc thông tin xác thực của tuyến này từ {store}…</value>
+  </data>
+  <data name="RecoveryEditProfile" xml:space="preserve">
+    <value>Chỉnh sửa kết nối rồi thử lại.</value>
+  </data>
+  <data name="RecoveryGrantPermission" xml:space="preserve">
+    <value>Cho phép truy cập trong cài đặt hệ thống rồi thử lại.</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Cài đặt thành phần đó rồi thử lại.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Kiểm tra cài đặt đăng nhập rồi thử lại.</value>
+  </data>
+  <data name="RecoveryReviewHostKey" xml:space="preserve">
+    <value>Xem lại khóa máy chủ rồi kết nối lại.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Chọn một container đang chạy rồi thử lại.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Chọn một bản phân phối WSL đã cài đặt rồi thử lại.</value>
+  </data>
+  <data name="RecoveryUnlockSecretStore" xml:space="preserve">
+    <value>Mở khóa {store} rồi thử lại.</value>
+  </data>
+  <data name="ReferencedConnectionMissingDetail" xml:space="preserve">
+    <value>Kết nối SSH đã lưu mà hồ sơ này tham chiếu không còn tồn tại. Hãy nhập điểm cuối thủ công hoặc chọn một kết nối đã lưu khác.</value>
+  </data>
+  <data name="ReferencedConnectionMissingStatus" xml:space="preserve">
+    <value>Thiếu kết nối được tham chiếu</value>
+  </data>
+  <data name="ReferencedConnectionNoLongerExists" xml:space="preserve">
+    <value>Kết nối được tham chiếu không còn tồn tại.</value>
+  </data>
+  <data name="RemoteRootLabel" xml:space="preserve">
+    <value>Thư mục gốc từ xa</value>
+  </data>
+  <data name="ReopenSignInMenuItem" xml:space="preserve">
+    <value>Mở lại trang đăng nhập</value>
+  </data>
+  <data name="ReopenSignInName" xml:space="preserve">
+    <value>Mở lại trang đăng nhập mạng</value>
+  </data>
+  <data name="ReplaceTrustedKeyButton" xml:space="preserve">
+    <value>Thay thế khóa tin cậy…</value>
+  </data>
+  <data name="ReplaceTrustedKeyConfirm" xml:space="preserve">
+    <value>Thay thế khóa tin cậy</value>
+  </data>
+  <data name="ReplacementValueRequired" xml:space="preserve">
+    <value>Nhập giá trị thay thế trước khi xoay vòng thông tin xác thực.</value>
+  </data>
+  <data name="RepositoryBrowseRefusedFallback" xml:space="preserve">
+    <value>Asura không thể duyệt tìm kho lưu trữ với các cài đặt này. Hãy kiểm tra thông tin máy chủ và đăng nhập rồi thử lại.</value>
+  </data>
+  <data name="RepositoryNotOpenedStatus" xml:space="preserve">
+    <value>Chưa mở kho lưu trữ</value>
+  </data>
+  <data name="RepositoryOpenedDetail" xml:space="preserve">
+    <value>Kho lưu trữ Git tại {path}.</value>
+  </data>
+  <data name="RepositoryOpenedStatus" xml:space="preserve">
+    <value>Đã mở kho lưu trữ</value>
+  </data>
+  <data name="RepositoryPathFieldName" xml:space="preserve">
+    <value>Đường dẫn kho lưu trữ Git</value>
+  </data>
+  <data name="RepositoryPathHint" xml:space="preserve">
+    <value>Kết nối sẽ mở tại kho lưu trữ này.</value>
+  </data>
+  <data name="RepositoryPathLabel" xml:space="preserve">
+    <value>Đường dẫn kho lưu trữ</value>
+  </data>
+  <data name="RepositoryPathRequired" xml:space="preserve">
+    <value>Cần nhập đường dẫn kho lưu trữ.</value>
+  </data>
+  <data name="ResolvingRepositoryDetail" xml:space="preserve">
+    <value>Đang phân giải {path} trên đích…</value>
+  </data>
+  <data name="ReviewHostKeyButton" xml:space="preserve">
+    <value>Xem lại khóa máy chủ…</value>
+  </data>
+  <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
+    <value>Một không gian làm việc đang kết nối bằng cài đặt Tailscale này. Phiên đã xác thực của nó đang hoạt động; không cần đăng nhập thêm.</value>
+  </data>
+  <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
+    <value>Tuyến đã được kết nối</value>
+  </data>
+  <data name="RouteConnectFailed" xml:space="preserve">
+    <value>Asura không thể kết nối. Hãy kiểm tra cài đặt của tuyến rồi thử lại.</value>
+  </data>
+  <data name="RouteConnectionTestUnavailable" xml:space="preserve">
+    <value>Không thể kiểm tra kết nối cho đến khi có thể sử dụng tuyến mạng đang hoạt động của không gian làm việc.</value>
+  </data>
+  <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
+    <value>{store} không thể cung cấp chi tiết thông tin xác thực cho tuyến này.</value>
+  </data>
+  <data name="RouteDeleteFailed" xml:space="preserve">
+    <value>Asura không thể xóa tuyến. Hãy thử lại.</value>
+  </data>
+  <data name="RouteDeleted" xml:space="preserve">
+    <value>Đã xóa {name}.</value>
+  </data>
+  <data name="RouteDeletedCredentialNotRemoved" xml:space="preserve">
+    <value>Đã xóa “{name}”, nhưng không thể gỡ bỏ một thông tin xác thực khỏi {store}. Hãy xóa nó trong Cài đặt › Bảo mật &amp; Bí mật.</value>
+  </data>
+  <data name="RouteDraftDiscardedCredentialNotRemoved" xml:space="preserve">
+    <value>Đã hủy bản nháp tuyến, nhưng không thể gỡ bỏ một thông tin xác thực chưa dùng khỏi {store}. Hãy xóa nó trong Cài đặt › Bảo mật &amp; Bí mật.</value>
+  </data>
+  <data name="RouteEditorSubtitle" xml:space="preserve">
+    <value>Kết nối lưu tham chiếu đến thông tin xác thực; các giá trị vẫn nằm trong {store}.</value>
+  </data>
+  <data name="RouteKindAnyConnectDescription" xml:space="preserve">
+    <value>Cổng tương thích Cisco AnyConnect thông qua OpenConnect.</value>
+  </data>
+  <data name="RouteKindOpenVpnDescription" xml:space="preserve">
+    <value>Hồ sơ máy khách OpenVPN được lưu trong {store}.</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteKindProxyDescription" xml:space="preserve">
+    <value>Proxy SOCKS5, HTTP hoặc HTTPS.</value>
+  </data>
+  <data name="RouteKindTailscaleDescription" xml:space="preserve">
+    <value>Nút thoát Tailscale cho lưu lượng của không gian làm việc.</value>
+  </data>
+  <data name="RouteKindWireGuardDescription" xml:space="preserve">
+    <value>Cấu hình máy khách WireGuard được lưu trong {store}.</value>
+  </data>
+  <data name="RouteNameFieldName" xml:space="preserve">
+    <value>Tên tuyến</value>
+  </data>
+  <data name="RouteNamePlaceholder" xml:space="preserve">
+    <value>VPN văn phòng</value>
+  </data>
+  <data name="RouteNameRequired" xml:space="preserve">
+    <value>Nhập tên cho tuyến này.</value>
+  </data>
+  <data name="RouteNoLongerExists" xml:space="preserve">
+    <value>Tuyến đó không còn tồn tại.</value>
+  </data>
+  <data name="RoutePasswordHint" xml:space="preserve">
+    <value>Mật khẩu đã lưu hoặc hỏi mỗi lần tuyến kết nối.</value>
+  </data>
+  <data name="RouteSaveFailed" xml:space="preserve">
+    <value>Asura không thể lưu tuyến. Hãy thử lại.</value>
+  </data>
+  <data name="RouteSaveFailedCredentialNotRemoved" xml:space="preserve">
+    <value>{message} Không thể gỡ bỏ một thông tin xác thực chưa dùng khỏi {store}.</value>
+  </data>
+  <data name="RouteSaveRefusedFallback" xml:space="preserve">
+    <value>Asura không thể lưu tuyến với các cài đặt này. Hãy kiểm tra từng giá trị rồi lưu lại.</value>
+  </data>
+  <data name="RouteSaved" xml:space="preserve">
+    <value>Đã lưu {name}.</value>
+  </data>
+  <data name="RouteSavedCredentialNotRemoved" xml:space="preserve">
+    <value>Đã lưu “{name}”, nhưng không thể gỡ bỏ một thông tin xác thực cũ khỏi {store}. Hãy xóa nó trong Cài đặt › Bảo mật &amp; Bí mật.</value>
+  </data>
+  <data name="RouteSettingsControlCharacters" xml:space="preserve">
+    <value>Xóa ký tự ngắt dòng và các ký tự điều khiển khác khỏi cài đặt của tuyến.</value>
+  </data>
+  <data name="RouteSettingsNeedAttentionStatus" xml:space="preserve">
+    <value>Cài đặt cần kiểm tra</value>
+  </data>
+  <data name="RouteSettingsUnusable" xml:space="preserve">
+    <value>Asura không thể dùng các cài đặt tuyến này. Hãy kiểm tra từng trường rồi thử lại.</value>
+  </data>
+  <data name="RouteSettingsValid" xml:space="preserve">
+    <value>Cài đặt của tuyến hợp lệ.</value>
+  </data>
+  <data name="RouteStatusValid" xml:space="preserve">
+    <value>Hợp lệ</value>
+  </data>
+  <data name="RouteTestCanceledDetail" xml:space="preserve">
+    <value>Đã hủy kiểm tra và đóng kết nối tạm thời của nó.</value>
+  </data>
+  <data name="RouteTestCleanupFailedDetail" xml:space="preserve">
+    <value>Asura không thể đóng hoàn toàn kết nối kiểm tra. Hãy khởi động lại Asura trước khi dùng tuyến này.</value>
+  </data>
+  <data name="RouteTestCleanupFailedStatus" xml:space="preserve">
+    <value>Dọn dẹp thất bại</value>
+  </data>
+  <data name="RouteTestCouldNotFinish" xml:space="preserve">
+    <value>Asura không thể hoàn tất việc kiểm tra tuyến. Hãy thử lại.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedDetail" xml:space="preserve">
+    <value>Không thể gỡ bỏ thông tin xác thực kiểm tra tạm thời khỏi {store}. Hãy hủy bản nháp để thử lại.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedStatus" xml:space="preserve">
+    <value>Dọn dẹp thông tin xác thực thất bại</value>
+  </data>
+  <data name="RouteTestNotTestedDetail" xml:space="preserve">
+    <value>Kiểm tra bản nháp hiện tại mà không lưu.</value>
+  </data>
+  <data name="RouteTestRefusedFallback" xml:space="preserve">
+    <value>Asura không thể kiểm tra tuyến với các cài đặt này. Hãy kiểm tra từng giá trị rồi kiểm tra lại.</value>
+  </data>
+  <data name="RouteTestResultName" xml:space="preserve">
+    <value>Kết quả kiểm tra tuyến</value>
+  </data>
+  <data name="RouteTestUnavailableDetail" xml:space="preserve">
+    <value>Tính năng kiểm tra tuyến chưa khả dụng trong phiên bản Asura này.</value>
+  </data>
+  <data name="RouteTestUnavailableStatus" xml:space="preserve">
+    <value>Không thể kiểm tra</value>
+  </data>
+  <data name="RouteTypePickerName" xml:space="preserve">
+    <value>Loại tuyến</value>
+  </data>
+  <data name="RouteUsageDefaultRoute" xml:space="preserve">
+    <value>Tuyến mặc định</value>
+  </data>
+  <data name="RouteUsageUsedBy" xml:space="preserve">
+    <value>Được dùng bởi {names}</value>
+  </data>
+  <data name="S3BucketLabel" xml:space="preserve">
+    <value>Bucket</value>
+  </data>
+  <data name="S3CredentialValueHint" xml:space="preserve">
+    <value>Đối với S3, hãy nhập JSON chứa accessKeyId, secretAccessKey và tùy chọn sessionToken.</value>
+  </data>
+  <data name="S3ForcePathStyleCheckBox" xml:space="preserve">
+    <value>Bắt buộc yêu cầu dạng path-style</value>
+  </data>
+  <data name="S3Heading" xml:space="preserve">
+    <value>S3 / Tương thích S3</value>
+  </data>
+  <data name="S3InitialPrefixLabel" xml:space="preserve">
+    <value>Tiền tố ban đầu</value>
+  </data>
+  <data name="S3InitialPrefixPlaceholder" xml:space="preserve">
+    <value>tùy-chọn/đường-dẫn/tiền-tố</value>
+  </data>
+  <data name="S3RegionLabel" xml:space="preserve">
+    <value>Vùng</value>
+  </data>
+  <data name="S3ServiceUriLabel" xml:space="preserve">
+    <value>URI dịch vụ</value>
+  </data>
+  <data name="S3ServiceUriPlaceholder" xml:space="preserve">
+    <value>Điểm cuối HTTPS tùy chọn cho dịch vụ tương thích</value>
+  </data>
+  <data name="SaveConnectionCheckBox" xml:space="preserve">
+    <value>Lưu kết nối</value>
+  </data>
+  <data name="SaveConnectionCheckBoxName" xml:space="preserve">
+    <value>Lưu kết nối này để dùng sau</value>
+  </data>
+  <data name="SaveRouteButton" xml:space="preserve">
+    <value>Lưu tuyến</value>
+  </data>
+  <data name="SavedCredentialHeading" xml:space="preserve">
+    <value>Thông tin xác thực đã lưu</value>
+  </data>
+  <data name="SavedCredentialUnavailableOption" xml:space="preserve">
+    <value>Thông tin xác thực đã lưu không khả dụng</value>
+  </data>
+  <data name="SavedSshConnectionPickerName" xml:space="preserve">
+    <value>Dùng kết nối SSH đã lưu</value>
+  </data>
+  <data name="SavedSshSourceManual" xml:space="preserve">
+    <value>Nhập thủ công</value>
+  </data>
+  <data name="SavedSshSourceManualHint" xml:space="preserve">
+    <value>Nhập máy chủ và thông tin xác thực bên dưới.</value>
+  </data>
+  <data name="SavedSshSourceReferenceHint" xml:space="preserve">
+    <value>Sử dụng máy chủ và thông tin xác thực của kết nối này. Thay đổi đối với kết nối đó cũng áp dụng tại đây.</value>
+  </data>
+  <data name="SecretEditorCredentialIdLabel" xml:space="preserve">
+    <value>ID thông tin xác thực</value>
+  </data>
+  <data name="SecretEditorLabelHint" xml:space="preserve">
+    <value>Đổi nhãn sẽ không làm thay đổi nơi sử dụng thông tin xác thực này.</value>
+  </data>
+  <data name="SecretEditorReplacementValueHint" xml:space="preserve">
+    <value>Việc xoay vòng sẽ thay thế trực tiếp giá trị đã lưu nên các thành phần phụ thuộc không cần chỉnh sửa.</value>
+  </data>
+  <data name="SecretEditorReplacementValueLabel" xml:space="preserve">
+    <value>Giá trị thay thế</value>
+  </data>
+  <data name="SecretEditorReplacementValuePlaceholder" xml:space="preserve">
+    <value>Nhập giá trị mới để xoay vòng</value>
+  </data>
+  <data name="SecretEditorRotateValueButton" xml:space="preserve">
+    <value>Xoay vòng giá trị</value>
+  </data>
+  <data name="SecretEditorSaveLabelButton" xml:space="preserve">
+    <value>Lưu nhãn</value>
+  </data>
+  <data name="SecretEditorSubtitle" xml:space="preserve">
+    <value>Các giá trị được giữ trong {store} và không bao giờ hiển thị.</value>
+  </data>
+  <data name="SecretEditorTitle" xml:space="preserve">
+    <value>Quản lý thông tin xác thực</value>
+  </data>
+  <data name="SecretStoreLocalVault" xml:space="preserve">
+    <value>két cục bộ</value>
+  </data>
+  <data name="SecretStoreReadFailed" xml:space="preserve">
+    <value>Asura không thể đọc {store}. Hãy kiểm tra xem nó đã được mở khóa chưa rồi thử lại.</value>
+  </data>
+  <data name="SecretStoreSaveIn" xml:space="preserve">
+    <value>Lưu trong {store}</value>
+  </data>
+  <data name="SecretStoreStoredIn" xml:space="preserve">
+    <value>Đã lưu trong {store}</value>
+  </data>
+  <data name="SecretStoreUnreachable" xml:space="preserve">
+    <value>Asura không thể kết nối tới {store} nên không thể lưu thông tin xác thực. Hãy thử lại sau.</value>
+  </data>
+  <data name="SftpDescription" xml:space="preserve">
+    <value>SFTP sử dụng cùng kết nối SSH và thông tin xác thực như terminal.</value>
+  </data>
+  <data name="ShellExecutableHint" xml:space="preserve">
+    <value>Để trống để dùng shell mặc định của máy chủ.</value>
+  </data>
+  <data name="ShellExecutableLabel" xml:space="preserve">
+    <value>Tệp thực thi shell</value>
+  </data>
+  <data name="SmbCredentialModeGuest" xml:space="preserve">
+    <value>Khách</value>
+  </data>
+  <data name="SmbCredentialModeUsernamePassword" xml:space="preserve">
+    <value>Tên người dùng và mật khẩu</value>
+  </data>
+  <data name="SmbDomainLabel" xml:space="preserve">
+    <value>Miền</value>
+  </data>
+  <data name="SmbServerLabel" xml:space="preserve">
+    <value>Máy chủ</value>
+  </data>
+  <data name="SmbShareLabel" xml:space="preserve">
+    <value>Thư mục chia sẻ</value>
+  </data>
+  <data name="SshConnectionLabel" xml:space="preserve">
+    <value>Kết nối SSH</value>
+  </data>
+  <data name="SshHostKeyPolicyAcceptNew" xml:space="preserve">
+    <value>Chấp nhận khóa mới</value>
+  </data>
+  <data name="SshHostKeyPolicyInsecureIgnore" xml:space="preserve">
+    <value>Bỏ qua (Không an toàn)</value>
+  </data>
+  <data name="SshHostKeyPolicyNotApplicable" xml:space="preserve">
+    <value>Không áp dụng</value>
+  </data>
+  <data name="SshHostKeyPolicyStrict" xml:space="preserve">
+    <value>Nghiêm ngặt</value>
+  </data>
+  <data name="SshHostRequired" xml:space="preserve">
+    <value>Cần nhập máy chủ SSH.</value>
+  </data>
+  <data name="SshServerIdentityNeedsReview" xml:space="preserve">
+    <value>Danh tính máy chủ SSH cần được xem lại</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyChanged" xml:space="preserve">
+    <value>Khóa máy chủ SSH đã thay đổi. Hãy xem lại kết nối trước khi định tuyến trình duyệt.</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyUntrusted" xml:space="preserve">
+    <value>Khóa máy chủ SSH chưa được tin cậy. Hãy xem lại kết nối trước khi định tuyến trình duyệt.</value>
+  </data>
+  <data name="SshTunnelBrowserIdentityUnverified" xml:space="preserve">
+    <value>Danh tính máy chủ SSH chưa được xác minh.</value>
+  </data>
+  <data name="SshTunnelBrowserNoIdentity" xml:space="preserve">
+    <value>Không có danh tính SSH khả dụng để định tuyến trình duyệt.</value>
+  </data>
+  <data name="SshTunnelBrowserNotSsh" xml:space="preserve">
+    <value>“{connection}” không phải là kết nối SSH nên trình duyệt không thể đi qua nó.</value>
+  </data>
+  <data name="SshTunnelBrowserUsernameRequired" xml:space="preserve">
+    <value>Hồ sơ SSH yêu cầu tên người dùng rõ ràng để định tuyến trình duyệt.</value>
+  </data>
+  <data name="SshTunnelCredentialReadFailed" xml:space="preserve">
+    <value>Asura không thể đọc thông tin xác thực SSH từ {store}. Hãy kiểm tra xem nó đã được mở khóa chưa rồi thử lại.</value>
+  </data>
+  <data name="SshTunnelCredentialsRejected" xml:space="preserve">
+    <value>Máy chủ không chấp nhận thông tin xác thực. Hãy kiểm tra tên người dùng và mật khẩu hoặc khóa trong kết nối rồi thử lại.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyChanged" xml:space="preserve">
+    <value>Khóa máy chủ SSH đã thay đổi. Hãy xem lại kết nối trước khi tạo đường hầm.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyUntrusted" xml:space="preserve">
+    <value>Khóa máy chủ SSH chưa được tin cậy. Hãy xem lại kết nối trước khi tạo đường hầm.</value>
+  </data>
+  <data name="SshTunnelDatabaseNoIdentity" xml:space="preserve">
+    <value>Không có danh tính SSH khả dụng để tạo đường hầm cho kết nối này.</value>
+  </data>
+  <data name="SshTunnelDatabaseUsernameRequired" xml:space="preserve">
+    <value>Hồ sơ SSH yêu cầu tên người dùng rõ ràng để tạo đường hầm cho cơ sở dữ liệu.</value>
+  </data>
+  <data name="SshTunnelHostKeyStoreInvalid" xml:space="preserve">
+    <value>Kho lưu trữ khóa máy chủ SSH tin cậy không khả dụng hoặc sai định dạng.</value>
+  </data>
+  <data name="SshTunnelLabel" xml:space="preserve">
+    <value>Đường hầm SSH</value>
+  </data>
+  <data name="SshTunnelNoResponse" xml:space="preserve">
+    <value>Máy chủ không phản hồi. Hãy kiểm tra xem có thể kết nối tới máy chủ hay không rồi thử lại.</value>
+  </data>
+  <data name="SshTunnelOpenFailed" xml:space="preserve">
+    <value>{target, select, browser {Asura không thể mở tuyến trình duyệt qua “{connection}”.} other {Asura không thể mở đường hầm SSH qua “{connection}”.}}</value>
+  </data>
+  <data name="SshTunnelPickerName" xml:space="preserve">
+    <value>Kết nối đường hầm SSH</value>
+  </data>
+  <data name="SshTunnelRetry" xml:space="preserve">
+    <value>Hãy thử lại. Nếu vẫn tiếp tục thất bại, hãy kiểm tra kết nối trong Cài đặt.</value>
+  </data>
+  <data name="StartupCommandLabel" xml:space="preserve">
+    <value>Lệnh khởi động</value>
+  </data>
+  <data name="StartupCommandPlaceholder" xml:space="preserve">
+    <value>Lệnh tùy chọn chạy trong shell</value>
+  </data>
+  <data name="StartupCommandSingleLine" xml:space="preserve">
+    <value>Lệnh khởi động phải nằm trên một dòng. Hãy xóa các ký tự xuống dòng và tab khỏi lệnh.</value>
+  </data>
+  <data name="StorePasswordInSecretStore" xml:space="preserve">
+    <value>Lưu mật khẩu trong {store}</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedDetail" xml:space="preserve">
+    <value>Asura không thể cập nhật mật khẩu cho “{name}”. Tuyến có thể đã thay đổi khi cửa sổ này đang mở hoặc {store} có thể đang bị khóa.</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedHeading" xml:space="preserve">
+    <value>Chưa cập nhật mật khẩu đã lưu</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedNotice" xml:space="preserve">
+    <value>Tuyến vẫn giữ kết nối. Bạn có thể thay thế mật khẩu đã lưu trong Cài đặt › Mạng.</value>
+  </data>
+  <data name="StoredPasswordNote" xml:space="preserve">
+    <value>Kết nối này đã có mật khẩu được lưu. Để trống trường này để giữ nguyên; lưu mật khẩu mới sẽ thay thế nó.</value>
+  </data>
+  <data name="StoredPasswordRejected" xml:space="preserve">
+    <value>Mật khẩu đã lưu đã bị từ chối. Nhập mật khẩu thay thế để thử lại. Sau khi kết nối thành công, bạn có thể chọn có cập nhật mật khẩu đã lưu hay không.</value>
+  </data>
+  <data name="StoredTunnelPasswordNote" xml:space="preserve">
+    <value>Kết nối này đã có mật khẩu đường hầm được lưu. Để trống trường này để giữ nguyên; lưu mật khẩu mới sẽ thay thế nó.</value>
+  </data>
+  <data name="TailscaleAuthKeyHint" xml:space="preserve">
+    <value>Tùy chọn. Nếu không lưu khóa, hãy đăng nhập bằng trình duyệt mặc định khi kết nối.</value>
+  </data>
+  <data name="TailscaleAuthKeyLabel" xml:space="preserve">
+    <value>Khóa xác thực</value>
+  </data>
+  <data name="TailscaleControlServerFieldName" xml:space="preserve">
+    <value>Máy chủ điều khiển Tailscale</value>
+  </data>
+  <data name="TailscaleControlServerHint" xml:space="preserve">
+    <value>URL HTTPS tùy chọn cho Headscale hoặc một máy chủ điều khiển khác.</value>
+  </data>
+  <data name="TailscaleControlServerLabel" xml:space="preserve">
+    <value>Máy chủ điều khiển</value>
+  </data>
+  <data name="TailscaleExitNodeFieldName" xml:space="preserve">
+    <value>Nút thoát Tailscale</value>
+  </data>
+  <data name="TailscaleExitNodeLabel" xml:space="preserve">
+    <value>Nút thoát</value>
+  </data>
+  <data name="TailscaleExitNodePlaceholder" xml:space="preserve">
+    <value>ten-nut-thoat</value>
+  </data>
+  <data name="TestButton" xml:space="preserve">
+    <value>Kiểm tra</value>
+  </data>
+  <data name="TestFailureDetailsName" xml:space="preserve">
+    <value>Chi tiết lỗi kiểm tra</value>
+  </data>
+  <data name="TestPassedStatus" xml:space="preserve">
+    <value>Kiểm tra đạt</value>
+  </data>
+  <data name="TestRouteButton" xml:space="preserve">
+    <value>Kiểm tra tuyến</value>
+  </data>
+  <data name="TestRouteButtonName" xml:space="preserve">
+    <value>Kiểm tra tuyến</value>
+  </data>
+  <data name="TestingConnectionStatus" xml:space="preserve">
+    <value>Đang kiểm tra kết nối</value>
+  </data>
+  <data name="TestingEllipsis" xml:space="preserve">
+    <value>Đang kiểm tra…</value>
+  </data>
+  <data name="TestingRouteStatus" xml:space="preserve">
+    <value>Đang kiểm tra tuyến</value>
+  </data>
+  <data name="TrustHostKeyButton" xml:space="preserve">
+    <value>Tin cậy khóa máy chủ…</value>
+  </data>
+  <data name="TrustHostKeyConfirm" xml:space="preserve">
+    <value>Tin cậy khóa máy chủ</value>
+  </data>
+  <data name="TrustHostKeyDialogTitle" xml:space="preserve">
+    <value>Tin cậy khóa máy chủ SSH này?</value>
+  </data>
+  <data name="TunnelAuthenticationChoicePassword" xml:space="preserve">
+    <value>Mật khẩu</value>
+  </data>
+  <data name="TunnelAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH agent</value>
+  </data>
+  <data name="TunnelAuthenticationPickerName" xml:space="preserve">
+    <value>Xác thực đường hầm</value>
+  </data>
+  <data name="TunnelHostFieldName" xml:space="preserve">
+    <value>Máy chủ đường hầm</value>
+  </data>
+  <data name="TunnelPasswordFieldName" xml:space="preserve">
+    <value>Mật khẩu đường hầm</value>
+  </data>
+  <data name="TunnelPortFieldName" xml:space="preserve">
+    <value>Cổng đường hầm</value>
+  </data>
+  <data name="TunnelUsernameFieldName" xml:space="preserve">
+    <value>Tên người dùng đường hầm</value>
+  </data>
+  <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
+    <value>Tắt tuyến của không gian làm việc</value>
+  </data>
+  <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
+    <value>Trình điều khiển {engine} của bản dựng này không thể dùng một tham số trong URL. Hãy viết kết nối dưới dạng các cặp keyword=value.</value>
+  </data>
+  <data name="UnsupportedUrlParameters" xml:space="preserve">
+    <value>Trình điều khiển {engine} của bản dựng này không hiểu {names}. Hãy xóa {count, plural, other {tham số này}} khỏi URL hoặc viết kết nối dưới dạng các cặp keyword=value.</value>
+  </data>
+  <data name="UpdatePasswordButton" xml:space="preserve">
+    <value>Cập nhật mật khẩu</value>
+  </data>
+  <data name="UpdateStoredPasswordDetail" xml:space="preserve">
+    <value>Mật khẩu thay thế đã hoạt động.</value>
+  </data>
+  <data name="UpdateStoredPasswordHeading" xml:space="preserve">
+    <value>Cập nhật mật khẩu đã lưu cho “{name}”?</value>
+  </data>
+  <data name="UpdateStoredPasswordNotice" xml:space="preserve">
+    <value>Nếu không, mật khẩu đã lưu vẫn được giữ nguyên và tuyến này sẽ dùng mật khẩu thay thế cho đến khi ngắt kết nối.</value>
+  </data>
+  <data name="UseConnectionName" xml:space="preserve">
+    <value>Dùng kết nối {name}</value>
+  </data>
+  <data name="UseFolderButton" xml:space="preserve">
+    <value>Dùng thư mục</value>
+  </data>
+  <data name="UseRouteName" xml:space="preserve">
+    <value>Dùng tuyến {name}</value>
+  </data>
+  <data name="UsernameOptionalLabel" xml:space="preserve">
+    <value>Tên người dùng (tùy chọn)</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>Đang xác thực hồ sơ…</value>
+  </data>
+  <data name="VerificationAllChecksPassed" xml:space="preserve">
+    <value>Tất cả các kiểm tra đã hoàn tất đều đạt.</value>
+  </data>
+  <data name="VerificationConfigurationValid" xml:space="preserve">
+    <value>Cấu hình kết nối hợp lệ.</value>
+  </data>
+  <data name="VerificationConfigurationValidatedTerminal" xml:space="preserve">
+    <value>Tham chiếu runtime và thông tin xác thực đều hợp lệ. Thông tin xác thực đã lưu chỉ được lấy khi terminal khởi động.</value>
+  </data>
+  <data name="VerificationContainerReachable" xml:space="preserve">
+    <value>Có thể kết nối tới Docker container.</value>
+  </data>
+  <data name="VerificationDistributionReachable" xml:space="preserve">
+    <value>Có thể kết nối tới bản phân phối WSL.</value>
+  </data>
+  <data name="VerificationEndpointAuthenticated" xml:space="preserve">
+    <value>Điểm cuối SSH đã chấp nhận xác thực.</value>
+  </data>
+  <data name="VerificationRuntimeAvailable" xml:space="preserve">
+    <value>Runtime cục bộ cần thiết đã sẵn sàng.</value>
+  </data>
+  <data name="WebDavBaseUriLabel" xml:space="preserve">
+    <value>URI cơ sở</value>
+  </data>
+  <data name="WebDavUsernamePlaceholder" xml:space="preserve">
+    <value>Để trống khi không yêu cầu xác thực</value>
+  </data>
+  <data name="WireGuardConfigurationCredentialLabel" xml:space="preserve">
+    <value>Thông tin xác thực cấu hình WireGuard</value>
+  </data>
+  <data name="WireGuardConfigurationReferenceRequired" xml:space="preserve">
+    <value>Nhập tham chiếu thông tin xác thực cấu hình WireGuard.</value>
+  </data>
+  <data name="WorkingDirectoryLabel" xml:space="preserve">
+    <value>Thư mục làm việc</value>
+  </data>
+  <data name="WorkspaceNetworkStatusName" xml:space="preserve">
+    <value>Trạng thái mạng của không gian làm việc: {status}</value>
+  </data>
+  <data name="WslDistributionLabel" xml:space="preserve">
+    <value>Bản phân phối</value>
+  </data>
+  <data name="WslDistributionRequired" xml:space="preserve">
+    <value>Cần chọn bản phân phối WSL.</value>
+  </data>
+</root>

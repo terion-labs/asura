@@ -85,7 +85,7 @@ public static partial class TerminalText
     /// <summary>Cancel Reconnect</summary>
     public static string CancelReconnect => Catalog.Get(nameof(CancelReconnect));
 
-    /// <summary>The terminal remains disconnected. Retry when you are ready.</summary>
+    /// <summary>The terminal is still disconnected. Retry when you're ready.</summary>
     public static string CanceledDetail => Catalog.Get(nameof(CanceledDetail));
 
     /// <summary>This terminal can’t clear its scrollback.</summary>
@@ -325,7 +325,7 @@ public static partial class TerminalText
     /// <summary>The remote multiplexer session was terminated.</summary>
     public static string MultiplexerTerminated => Catalog.Get(nameof(MultiplexerTerminated));
 
-    /// <summary>The remote session could not be reached. Cleanup will be retried from Managed remote sessions.</summary>
+    /// <summary>Couldn't reach the remote session. Asura will retry cleanup from Managed remote sessions.</summary>
     public static string MultiplexerUnreachable => Catalog.Get(nameof(MultiplexerUnreachable));
 
     /// <summary>{count, plural, one {# new line, ending with: {text}} other {# new lines, ending with: {text}}}</summary>
@@ -370,7 +370,7 @@ public static partial class TerminalText
     /// <summary>Terminal output is read-only. Type to send input to the session.</summary>
     public static string OutputReadOnly => Catalog.Get(nameof(OutputReadOnly));
 
-    /// <summary>Enter valid six-digit RGB values before this palette can be saved.</summary>
+    /// <summary>Enter valid six-digit RGB values before saving this palette.</summary>
     public static string PaletteInvalid => Catalog.Get(nameof(PaletteInvalid));
 
     /// <summary>Terminal session: {status}</summary>
@@ -559,7 +559,7 @@ public static partial class TerminalText
     /// <summary>Quick Terminal tabs</summary>
     public static string QuickTerminalTabsName => Catalog.Get(nameof(QuickTerminalTabsName));
 
-    /// <summary>Whether the terminal sits on the platform's own material, so the desktop shows through it. The amount of blur is the platform's to decide.</summary>
+    /// <summary>Use the system's translucent material so the desktop shows through the terminal. The platform controls the amount of blur.</summary>
     public static string QuickTerminalTranslucencyDescription => Catalog.Get(nameof(QuickTerminalTranslucencyDescription));
 
     /// <summary>Translucency</summary>
@@ -586,7 +586,7 @@ public static partial class TerminalText
     /// <summary>Automatic reconnect attempts exhausted</summary>
     public static string ReconnectExhausted => Catalog.Get(nameof(ReconnectExhausted));
 
-    /// <summary>Automatic reconnect attempts were exhausted.</summary>
+    /// <summary>All automatic reconnect attempts failed.</summary>
     public static string ReconnectExhaustedDetail => Catalog.Get(nameof(ReconnectExhaustedDetail));
 
     /// <summary>Reconnect {attempt}/{maximum} in {seconds}s</summary>
@@ -676,7 +676,7 @@ public static partial class TerminalText
     /// <summary>The terminal process exited with code {code}.</summary>
     public static string SessionTerminalExitedWithCode(string code) => Catalog.Format(nameof(SessionTerminalExitedWithCode), MessageArgument.Of(code));
 
-    /// <summary>Global Quick Terminal shortcuts are not available on this desktop backend.</summary>
+    /// <summary>Global Quick Terminal shortcuts aren't available on this desktop backend.</summary>
     public static string ShortcutBackendUnsupported => Catalog.Get(nameof(ShortcutBackendUnsupported));
 
     /// <summary>Enter a shortcut for Quick Terminal, for example {example}.</summary>
@@ -715,7 +715,7 @@ public static partial class TerminalText
     /// <summary>Enter one key with at least one modifier, for example {example}.</summary>
     public static string ShortcutUnreadable(string example) => Catalog.Format(nameof(ShortcutUnreadable), MessageArgument.Of(example));
 
-    /// <summary>Global Quick Terminal shortcuts require an X11 session; this Wayland compositor does not expose a safe global-shortcut protocol to Asura.</summary>
+    /// <summary>Global Quick Terminal shortcuts require an X11 session; this Wayland compositor doesn't expose a safe global-shortcut protocol to Asura.</summary>
     public static string ShortcutWaylandUnsupported => Catalog.Get(nameof(ShortcutWaylandUnsupported));
 
     /// <summary>Windows can't use this shortcut as a global shortcut. Choose another one.</summary>
@@ -748,19 +748,19 @@ public static partial class TerminalText
     /// <summary>Starting terminal</summary>
     public static string StartingTerminal => Catalog.Get(nameof(StartingTerminal));
 
-    /// <summary>The startup commands were not sent because the audit trail is unavailable.</summary>
+    /// <summary>The startup commands weren't sent because the audit trail is unavailable.</summary>
     public static string StartupCommandsAuditUnavailable => Catalog.Get(nameof(StartupCommandsAuditUnavailable));
 
     /// <summary>Sending the saved startup commands was canceled.</summary>
     public static string StartupCommandsCanceled => Catalog.Get(nameof(StartupCommandsCanceled));
 
-    /// <summary>The terminal did not acknowledge the saved startup commands. Asura will retry the same idempotent batch.</summary>
+    /// <summary>The terminal didn't acknowledge the saved startup commands. Asura will retry the same batch.</summary>
     public static string StartupCommandsNotAcknowledged => Catalog.Get(nameof(StartupCommandsNotAcknowledged));
 
     /// <summary>The live terminal rejected the saved startup commands.</summary>
     public static string StartupCommandsRejected => Catalog.Get(nameof(StartupCommandsRejected));
 
-    /// <summary>The startup commands were sent, but their audit outcome could not be persisted. They will not be sent again.</summary>
+    /// <summary>The startup commands were sent, but their audit record couldn't be saved. They won't be sent again.</summary>
     public static string StartupCommandsSentAuditFailed => Catalog.Get(nameof(StartupCommandsSentAuditFailed));
 
     /// <summary>alternate screen</summary>

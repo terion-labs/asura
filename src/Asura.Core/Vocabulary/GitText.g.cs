@@ -118,7 +118,7 @@ public static partial class GitText
     /// <summary>Check Out as Worktree</summary>
     public static string CheckoutWorktreeTitle => Catalog.Get(nameof(CheckoutWorktreeTitle));
 
-    /// <summary>Git could not complete the authenticated operation. Check your credentials and repository access.</summary>
+    /// <summary>Git couldn't complete the authenticated operation. Check your credentials and repository access.</summary>
     public static string ClientAuthenticationFailed => Catalog.Get(nameof(ClientAuthenticationFailed));
 
     /// <summary>The operation was canceled.</summary>
@@ -136,13 +136,13 @@ public static partial class GitText
     /// <summary>This resolution exceeds the 1 MiB editable content limit. Use an external merge tool.</summary>
     public static string ClientConflictTooLarge => Catalog.Get(nameof(ClientConflictTooLarge));
 
-    /// <summary>The conflict index entries could not be read.</summary>
+    /// <summary>Couldn't read the conflict index entries.</summary>
     public static string ClientConflictUnreadable => Catalog.Get(nameof(ClientConflictUnreadable));
 
     /// <summary>The connection failed.</summary>
     public static string ClientConnectionFailed => Catalog.Get(nameof(ClientConnectionFailed));
 
-    /// <summary>The Git operation succeeded, but the credentials could not be saved.</summary>
+    /// <summary>The Git operation succeeded, but the credentials couldn't be saved.</summary>
     public static string ClientCredentialsNotSaved => Catalog.Get(nameof(ClientCredentialsNotSaved));
 
     /// <summary>Git exited with code {code}.</summary>
@@ -157,7 +157,7 @@ public static partial class GitText
     /// <summary>The saved Git Flow finish plan is invalid.</summary>
     public static string ClientFlowPlanInvalid => Catalog.Get(nameof(ClientFlowPlanInvalid));
 
-    /// <summary>The saved Git Flow finish plan could not be read.</summary>
+    /// <summary>Couldn't read the saved Git Flow finish plan.</summary>
     public static string ClientFlowPlanUnreadable => Catalog.Get(nameof(ClientFlowPlanUnreadable));
 
     /// <summary>The saved Git Flow finish request is invalid.</summary>
@@ -202,19 +202,19 @@ public static partial class GitText
     /// <summary>A force push requires a destination branch and its reviewed remote commit. Refresh and review the destination first.</summary>
     public static string ClientForcePushNeedsReview => Catalog.Get(nameof(ClientForcePushNeedsReview));
 
-    /// <summary>Sign-in succeeded, but the account could not be saved.</summary>
+    /// <summary>Sign-in succeeded, but the account couldn't be saved.</summary>
     public static string ClientHostingAccountNotSaved => Catalog.Get(nameof(ClientHostingAccountNotSaved));
 
     /// <summary>This account is unavailable in this workspace.</summary>
     public static string ClientHostingAccountUnavailable => Catalog.Get(nameof(ClientHostingAccountUnavailable));
 
-    /// <summary>Asura couldn't read your hosting accounts from {store}. Check that it is unlocked, then try again.</summary>
+    /// <summary>Asura couldn't read your hosting accounts from {store}. Check that it's unlocked, then try again.</summary>
     public static string ClientHostingAccountsUnreadable(string store) => Catalog.Format(nameof(ClientHostingAccountsUnreadable), MessageArgument.Of(store));
 
     /// <summary>Use an HTTPS API base URL without credentials, query, or fragment.</summary>
     public static string ClientHostingApiAddress => Catalog.Get(nameof(ClientHostingApiAddress));
 
-    /// <summary>The clone address does not belong to the selected hosting account.</summary>
+    /// <summary>The clone address doesn't belong to the selected hosting account.</summary>
     public static string ClientHostingCloneMismatch => Catalog.Get(nameof(ClientHostingCloneMismatch));
 
     /// <summary>Stored account credentials are invalid.</summary>
@@ -223,10 +223,10 @@ public static partial class GitText
     /// <summary>The hosting provider returned HTTP {status}.</summary>
     public static string ClientHostingHttpStatus(string status) => Catalog.Format(nameof(ClientHostingHttpStatus), MessageArgument.Of(status));
 
-    /// <summary>Could not read the hosting repository list. Check the connection and API address.</summary>
+    /// <summary>Couldn't read the hosting repository list. Check the connection and API address.</summary>
     public static string ClientHostingListUnreadable => Catalog.Get(nameof(ClientHostingListUnreadable));
 
-    /// <summary>Could not remove hosting credentials.</summary>
+    /// <summary>Couldn't remove hosting credentials.</summary>
     public static string ClientHostingRemoveFailed => Catalog.Get(nameof(ClientHostingRemoveFailed));
 
     /// <summary>The provider response exceeds the repository browser limit.</summary>
@@ -244,7 +244,7 @@ public static partial class GitText
     /// <summary>Hosting access is unavailable on this connection.</summary>
     public static string ClientHostingUnavailable => Catalog.Get(nameof(ClientHostingUnavailable));
 
-    /// <summary>Could not save {setting}; earlier fields may have been saved. {reason}</summary>
+    /// <summary>Couldn't save {setting}; earlier fields may have been saved. {reason}</summary>
     public static string ClientIdentityPartlySaved(string setting, string reason) => Catalog.Format(nameof(ClientIdentityPartlySaved), MessageArgument.Of(setting), MessageArgument.Of(reason));
 
     /// <summary>Name and email are required.</summary>
@@ -295,7 +295,7 @@ public static partial class GitText
     /// <summary>The Git operation changed. Refresh before continuing.</summary>
     public static string ClientOperationChanged => Catalog.Get(nameof(ClientOperationChanged));
 
-    /// <summary>Git operation state could not be read.</summary>
+    /// <summary>Couldn't read the Git operation state.</summary>
     public static string ClientOperationUnreadable => Catalog.Get(nameof(ClientOperationUnreadable));
 
     /// <summary>Git produced more output than the panel can read.</summary>
@@ -307,7 +307,7 @@ public static partial class GitText
     /// <summary>Git panels support local and SSH connections.</summary>
     public static string ClientPanelConnectionUnsupported => Catalog.Get(nameof(ClientPanelConnectionUnsupported));
 
-    /// <summary>The diff changed or cannot be applied partially. Refresh and select the lines again.</summary>
+    /// <summary>The diff changed or can't be applied partially. Refresh and select the lines again.</summary>
     public static string ClientPatchDiffChanged => Catalog.Get(nameof(ClientPatchDiffChanged));
 
     /// <summary>Partial actions require the canonical working diff. Show whitespace changes first.</summary>
@@ -316,7 +316,7 @@ public static partial class GitText
     /// <summary>The selected patch exceeds the 1 MiB input limit. Use whole-file actions for this change.</summary>
     public static string ClientPatchTooLarge => Catalog.Get(nameof(ClientPatchTooLarge));
 
-    /// <summary>This action does not apply to the selected side of the diff.</summary>
+    /// <summary>This action doesn't apply to the selected side of the diff.</summary>
     public static string ClientPatchWrongSide => Catalog.Get(nameof(ClientPatchWrongSide));
 
     /// <summary>HEAD changed after the rebase plan was opened. Reopen the plan before applying it.</summary>
@@ -346,7 +346,7 @@ public static partial class GitText
     /// <summary>Signature valid; key trust unknown</summary>
     public static string ClientSignatureUntrusted => Catalog.Get(nameof(ClientSignatureUntrusted));
 
-    /// <summary>Signature could not be verified</summary>
+    /// <summary>Signature couldn't be verified</summary>
     public static string ClientSignatureUnverified => Catalog.Get(nameof(ClientSignatureUnverified));
 
     /// <summary>Signature valid</summary>
@@ -388,13 +388,13 @@ public static partial class GitText
     /// <summary>Status read: {milliseconds} ms</summary>
     public static string ClientTaskStatusTiming(string milliseconds) => Catalog.Format(nameof(ClientTaskStatusTiming), MessageArgument.Of(milliseconds));
 
-    /// <summary>Git did not answer in time.</summary>
+    /// <summary>Git didn't respond in time.</summary>
     public static string ClientTimedOut => Catalog.Get(nameof(ClientTimedOut));
 
     /// <summary>Malformed tree entry.</summary>
     public static string ClientTreeEntryMalformed => Catalog.Get(nameof(ClientTreeEntryMalformed));
 
-    /// <summary>Git could not be started on this connection.</summary>
+    /// <summary>Couldn't start Git on this connection.</summary>
     public static string ClientUnavailable => Catalog.Get(nameof(ClientUnavailable));
 
     /// <summary>Clone</summary>
@@ -457,7 +457,7 @@ public static partial class GitText
     /// <summary>Common ancestor file object, stage 1: {fileObject}</summary>
     public static string ConflictBaseIdentity(string fileObject) => Catalog.Format(nameof(ConflictBaseIdentity), MessageArgument.Of(fileObject));
 
-    /// <summary>This file did not exist in the common ancestor.</summary>
+    /// <summary>This file didn't exist in the common ancestor.</summary>
     public static string ConflictBaseMissing => Catalog.Get(nameof(ConflictBaseMissing));
 
     /// <summary>Base</summary>
@@ -631,7 +631,7 @@ public static partial class GitText
     /// <summary>Password or access token</summary>
     public static string CredentialPasswordOrAccessTokenLabel => Catalog.Get(nameof(CredentialPasswordOrAccessTokenLabel));
 
-    /// <summary>The saved credentials for {host} did not work. Enter a username and password or access token to retry.</summary>
+    /// <summary>The saved credentials for {host} didn't work. Enter a username and password or access token to retry.</summary>
     public static string CredentialRejectedSubtitle(string host) => Catalog.Format(nameof(CredentialRejectedSubtitle), MessageArgument.Of(host));
 
     /// <summary>Sign In</summary>
@@ -724,7 +724,7 @@ public static partial class GitText
     /// <summary>The selected edits in “{name}” return to their last staged or committed content.</summary>
     public static string DiffDiscardLinesDetail(string name) => Catalog.Format(nameof(DiffDiscardLinesDetail), MessageArgument.Of(name));
 
-    /// <summary>The selected edits in “this file” return to their last staged or committed content.</summary>
+    /// <summary>The selected edits in this file return to their last staged or committed content.</summary>
     public static string DiffDiscardLinesDetailNoName => Catalog.Get(nameof(DiffDiscardLinesDetailNoName));
 
     /// <summary>Discard Selected Lines?</summary>
@@ -973,7 +973,7 @@ public static partial class GitText
     /// <summary>Force Push to “{remote}/{branch}”?</summary>
     public static string ForcePushHeading(string remote, string branch) => Catalog.Format(nameof(ForcePushHeading), MessageArgument.Of(remote), MessageArgument.Of(branch));
 
-    /// <summary>Force with lease needs a destination branch, so the remote revision it expects can be reviewed.</summary>
+    /// <summary>Force with lease needs a destination branch so you can review the expected remote revision.</summary>
     public static string ForcePushNeedsDestination => Catalog.Get(nameof(ForcePushNeedsDestination));
 
     /// <summary>The branch doesn’t exist on the remote yet. Git rejects the push if it appears before then.</summary>
@@ -988,7 +988,7 @@ public static partial class GitText
     /// <summary>Finish</summary>
     public static string GitFlowActionFinish => Catalog.Get(nameof(GitFlowActionFinish));
 
-    /// <summary>{action, select, Initialize {Initialize {topic}?} Start {Start {topic}?} Finish {Finish {topic}?} Publish {Publish {topic}?} CancelFinish {Discard Finish {topic}?} other {Continue {topic}?}}</summary>
+    /// <summary>{action, select, Initialize {Initialize {topic}?} Start {Start {topic}?} Finish {Finish {topic}?} Publish {Publish {topic}?} CancelFinish {Discard finish for {topic}?} other {Continue {topic}?}}</summary>
     public static string GitFlowActionHeading(string action, string topic) => Catalog.Format(nameof(GitFlowActionHeading), MessageArgument.Of(action), MessageArgument.Of(topic));
 
     /// <summary>Initialize</summary>
@@ -1021,7 +1021,7 @@ public static partial class GitText
     /// <summary>Feature prefix</summary>
     public static string GitFlowFeaturePrefixField => Catalog.Get(nameof(GitFlowFeaturePrefixField));
 
-    /// <summary>Finish merges feature branches into develop. Release/hotfix finish also merges into main and creates a version tag. Each step stops on failure; resolve conflicts before proceeding.</summary>
+    /// <summary>Finish merges feature branches into develop. Finishing a release or hotfix also merges into main and creates a version tag. Each step stops on failure; resolve conflicts before continuing.</summary>
     public static string GitFlowFormDetail => Catalog.Get(nameof(GitFlowFormDetail));
 
     /// <summary>{action, select, Initialize {Git Flow · Initialize} Start {Git Flow · Start} Finish {Git Flow · Finish} Publish {Git Flow · Publish} CancelFinish {Git Flow · Discard Finish} other {Git Flow · Continue}}</summary>
@@ -1048,7 +1048,7 @@ public static partial class GitText
     /// <summary>{kind, select, Feature {Git Flow finish · Feature {name} · {completed}/{total} steps complete} Release {Git Flow finish · Release {name} · {completed}/{total} steps complete} Hotfix {Git Flow finish · Hotfix {name} · {completed}/{total} steps complete} other {Git Flow finish · {identifier} {name} · {completed}/{total} steps complete}}</summary>
     public static string GitFlowPendingLabel(string kind, string name, string completed, string total, string identifier) => Catalog.Format(nameof(GitFlowPendingLabel), MessageArgument.Of(kind), MessageArgument.Of(name), MessageArgument.Of(completed), MessageArgument.Of(total), MessageArgument.Of(identifier));
 
-    /// <summary>The Git Flow finish couldn’t be read</summary>
+    /// <summary>Couldn't read the Git Flow finish</summary>
     public static string GitFlowPendingReadFailed => Catalog.Get(nameof(GitFlowPendingReadFailed));
 
     /// <summary>
@@ -1084,7 +1084,7 @@ public static partial class GitText
     /// <summary>Configure Git Flow: main {main}, development {develop}</summary>
     public static string GitFlowStepConfigure(string main, string develop) => Catalog.Format(nameof(GitFlowStepConfigure), MessageArgument.Of(main), MessageArgument.Of(develop));
 
-    /// <summary>Create {develop} from {main} if absent</summary>
+    /// <summary>Create {develop} from {main} if it doesn't exist</summary>
     public static string GitFlowStepCreateDevelop(string develop, string main) => Catalog.Format(nameof(GitFlowStepCreateDevelop), MessageArgument.Of(develop), MessageArgument.Of(main));
 
     /// <summary>Create and check out {topic} from {start}</summary>
@@ -1126,7 +1126,7 @@ public static partial class GitText
     /// <summary>Squash</summary>
     public static string GitRebaseActionSquash => Catalog.Get(nameof(GitRebaseActionSquash));
 
-    /// <summary>This action applies to the current checkout, {branch}. Conflicts remain available in the panel for resolution.</summary>
+    /// <summary>This action applies to the current checkout, {branch}. Any conflicts stay in the panel for you to resolve.</summary>
     public static string HistoryActionNotice(string branch) => Catalog.Format(nameof(HistoryActionNotice), MessageArgument.Of(branch));
 
     /// <summary>{action, select, SoftReset {{count, plural, =1 {Soft Reset {sha}?} other {Soft Reset # commits?}}} MixedReset {{count, plural, =1 {Mixed Reset {sha}?} other {Mixed Reset # commits?}}} HardReset {{count, plural, =1 {Hard Reset {sha}?} other {Hard Reset # commits?}}} CherryPick {{count, plural, =1 {Cherry-Pick {sha}?} other {Cherry-Pick # commits?}}} Checkout {{count, plural, =1 {Check Out {sha}?} other {Check Out # commits?}}} other {{count, plural, =1 {Revert {sha}?} other {Revert # commits?}}}}</summary>
@@ -1333,7 +1333,7 @@ public static partial class GitText
     /// <summary>Choose lines</summary>
     public static string IssueChooseLines => Catalog.Get(nameof(IssueChooseLines));
 
-    /// <summary>Repository cloned, but the credentials couldn't be saved</summary>
+    /// <summary>Repository cloned, but couldn't save credentials</summary>
     public static string IssueCloneCredentialsNotSaved => Catalog.Get(nameof(IssueCloneCredentialsNotSaved));
 
     /// <summary>Couldn't clone repository</summary>
@@ -1502,7 +1502,7 @@ public static partial class GitText
     /// <summary>LFS view</summary>
     public static string LfsLFSViewName => Catalog.Get(nameof(LfsLFSViewName));
 
-    /// <summary>The lock couldn’t be changed. Refresh, then try again.</summary>
+    /// <summary>Couldn't change the lock. Refresh, then try again.</summary>
     public static string LfsLockChangeFailed => Catalog.Get(nameof(LfsLockChangeFailed));
 
     /// <summary>Lock File</summary>
@@ -1538,7 +1538,7 @@ public static partial class GitText
     /// <summary>Pending Uploads and Summary</summary>
     public static string LfsPendingUploadsAndSummaryTab => Catalog.Get(nameof(LfsPendingUploadsAndSummaryTab));
 
-    /// <summary>Locks are verified against the remote. Ordinary unlock is available only for locks owned by your account.</summary>
+    /// <summary>Locks are verified against the remote. You can only unlock files owned by your account.</summary>
     public static string LfsSubtitle => Catalog.Get(nameof(LfsSubtitle));
 
     /// <summary>Summary</summary>
@@ -1604,7 +1604,7 @@ public static partial class GitText
     /// <summary>Branch to merge</summary>
     public static string MergeBranchField => Catalog.Get(nameof(MergeBranchField));
 
-    /// <summary>The merge commits into the current branch and rewrites the working tree. Conflicting files stay in the working set marked as conflicts until they are resolved and committed.</summary>
+    /// <summary>This merges into the current branch and rewrites the working tree. Conflicting files stay marked as conflicts until you resolve and commit them.</summary>
     public static string MergeFormDetail => Catalog.Get(nameof(MergeFormDetail));
 
     /// <summary>Merge into “{branch}”</summary>
@@ -1637,7 +1637,7 @@ public static partial class GitText
     /// <summary>No Linked Worktrees</summary>
     public static string NoLinkedWorktreesTitle => Catalog.Get(nameof(NoLinkedWorktreesTitle));
 
-    /// <summary>The selected file isn't present in the current working tree.</summary>
+    /// <summary>The selected file isn't in the current working tree.</summary>
     public static string OpenContextFileMissing => Catalog.Get(nameof(OpenContextFileMissing));
 
     /// <summary>Open a Git repository before opening its files or terminal.</summary>
@@ -1859,7 +1859,7 @@ public static partial class GitText
     /// <summary>Git Settings…</summary>
     public static string PanelGitSettingsMenu => Catalog.Get(nameof(PanelGitSettingsMenu));
 
-    /// <summary>Choices every Git panel shares, in Settings</summary>
+    /// <summary>Git settings shared by all Git panels</summary>
     public static string PanelGitSettingsTooltip => Catalog.Get(nameof(PanelGitSettingsTooltip));
 
     /// <summary>Good</summary>
@@ -1919,7 +1919,7 @@ public static partial class GitText
     /// <summary>Next conflict</summary>
     public static string PanelNextConflictTooltip => Catalog.Get(nameof(PanelNextConflictTooltip));
 
-    /// <summary>Choose a file to read it as this commit recorded it.</summary>
+    /// <summary>Choose a file to view its contents at this commit.</summary>
     public static string PanelNoFileSelectedBody => Catalog.Get(nameof(PanelNoFileSelectedBody));
 
     /// <summary>No file selected</summary>
@@ -2294,10 +2294,10 @@ public static partial class GitText
     /// <summary>Folder {name}</summary>
     public static string PickerFolderRow(string name) => Catalog.Format(nameof(PickerFolderRow), MessageArgument.Of(name));
 
-    /// <summary>A new folder named “{name}” is made inside the folder you choose.</summary>
+    /// <summary>A new folder named “{name}” will be created inside the folder you choose.</summary>
     public static string PickerNewFolderNote(string name) => Catalog.Format(nameof(PickerNewFolderNote), MessageArgument.Of(name));
 
-    /// <summary>Folders that hold a repository are marked.</summary>
+    /// <summary>Folders containing a repository are marked.</summary>
     public static string PickerRepositoriesMarked => Catalog.Get(nameof(PickerRepositoriesMarked));
 
     /// <summary>Repository {name}</summary>
@@ -2357,7 +2357,7 @@ public static partial class GitText
     /// <summary>Commit message</summary>
     public static string RebaseDialogCommitMessageName => Catalog.Get(nameof(RebaseDialogCommitMessageName));
 
-    /// <summary>Drag this commit to reorder it. The arrow buttons offer the same action.</summary>
+    /// <summary>Drag to reorder this commit, or use the arrow buttons.</summary>
     public static string RebaseDialogDragHandleTooltip => Catalog.Get(nameof(RebaseDialogDragHandleTooltip));
 
     /// <summary>Move “{subject}” to “{target}”. Release to update the plan.</summary>
@@ -2366,7 +2366,7 @@ public static partial class GitText
     /// <summary>Interactive Rebase</summary>
     public static string RebaseDialogInteractiveRebaseTitle => Catalog.Get(nameof(RebaseDialogInteractiveRebaseTitle));
 
-    /// <summary>Squash/fixup need a preceding commit. Reword needs a message.</summary>
+    /// <summary>Squash and fixup need a preceding commit. Reword needs a message.</summary>
     public static string RebaseDialogInvalidPlan => Catalog.Get(nameof(RebaseDialogInvalidPlan));
 
     /// <summary>Move earlier</summary>
@@ -2477,7 +2477,7 @@ public static partial class GitText
     /// <summary>Remote URL</summary>
     public static string RemoteEditorRemoteURLName => Catalog.Get(nameof(RemoteEditorRemoteURLName));
 
-    /// <summary>The remote's Git decides whether the URL is reachable when it is next used.</summary>
+    /// <summary>The remote's Git checks whether the URL is reachable the next time it's used.</summary>
     public static string RemoteEditorSubtitle => Catalog.Get(nameof(RemoteEditorSubtitle));
 
     /// <summary>URL</summary>
@@ -2528,7 +2528,7 @@ public static partial class GitText
     /// <summary>Repository creation was canceled. Inspect the destination before retrying.</summary>
     public static string RepositoryCreationCanceledDetail => Catalog.Get(nameof(RepositoryCreationCanceledDetail));
 
-    /// <summary>Repository files</summary>
+    /// <summary>Repository Files</summary>
     public static string RepositoryFilesTitle => Catalog.Get(nameof(RepositoryFilesTitle));
 
     /// <summary>Open Git Repository</summary>
@@ -2555,19 +2555,19 @@ public static partial class GitText
     /// <summary>Repository unavailable</summary>
     public static string RepositoryStatusUnavailable => Catalog.Get(nameof(RepositoryStatusUnavailable));
 
-    /// <summary>Repository terminal</summary>
+    /// <summary>Repository Terminal</summary>
     public static string RepositoryTerminalTitle => Catalog.Get(nameof(RepositoryTerminalTitle));
 
     /// <summary>Repository URL</summary>
     public static string RepositoryUrlField => Catalog.Get(nameof(RepositoryUrlField));
 
-    /// <summary>{mode, select, Soft {Soft reset moves {branch}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push.} Mixed {Mixed reset moves {branch}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push.} other {Hard reset moves {branch}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push.}}</summary>
+    /// <summary>{mode, select, Soft {Soft reset moves {branch}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push.} Mixed {Mixed reset moves {branch}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push.} other {Hard reset moves {branch} and discards tracked file edits. Published history may need a force-with-lease push.}}</summary>
     public static string ResetNotice(string mode, string branch) => Catalog.Format(nameof(ResetNotice), MessageArgument.Of(mode), MessageArgument.Of(branch));
 
     /// <summary>Restore File</summary>
     public static string RestoreFileAction => Catalog.Get(nameof(RestoreFileAction));
 
-    /// <summary>This replaces the file in your working tree with its recorded version. The index remains as it is.</summary>
+    /// <summary>This replaces the file in your working tree with its recorded version. The index isn't changed.</summary>
     public static string RestoreFileFormDetail => Catalog.Get(nameof(RestoreFileFormDetail));
 
     /// <summary>Restore File from Revision</summary>
@@ -2585,7 +2585,7 @@ public static partial class GitText
     /// <summary>{revisions} · more available</summary>
     public static string RevisionsMoreAvailable(string revisions) => Catalog.Format(nameof(RevisionsMoreAvailable), MessageArgument.Of(revisions));
 
-    /// <summary>The patch couldn’t be saved</summary>
+    /// <summary>Couldn't Save the Patch</summary>
     public static string SavePatchFailed => Catalog.Get(nameof(SavePatchFailed));
 
     /// <summary>Save Patch</summary>
@@ -2624,7 +2624,7 @@ public static partial class GitText
     /// <summary>Delete selected command</summary>
     public static string SettingsDeleteSelectedCommandName => Catalog.Get(nameof(SettingsDeleteSelectedCommandName));
 
-    /// <summary>How Git panels show changes. A panel's View menu changes the same choices.</summary>
+    /// <summary>How Git panels show changes. A panel's View menu updates the same settings.</summary>
     public static string SettingsDiffsDescription => Catalog.Get(nameof(SettingsDiffsDescription));
 
     /// <summary>Diffs</summary>
@@ -2744,7 +2744,7 @@ public static partial class GitText
     /// <summary>Every word was found in this dictionary.</summary>
     public static string SpellingAllFound => Catalog.Get(nameof(SpellingAllFound));
 
-    /// <summary>No file was found at this path. Choose a UTF-8 text file with one word per line.</summary>
+    /// <summary>Couldn't find a file at this path. Choose a UTF-8 text file with one word per line.</summary>
     public static string SpellingDictionaryMissing => Catalog.Get(nameof(SpellingDictionaryMissing));
 
     /// <summary>Choose Spelling Dictionary</summary>
@@ -2865,13 +2865,13 @@ public static partial class GitText
     /// <summary>Submodule {path}</summary>
     public static string SubmoduleDialogTitle(string path) => Catalog.Format(nameof(SubmoduleDialogTitle), MessageArgument.Of(path));
 
-    /// <summary>This submodule has local edits. Git may refuse to move the checkout until they are saved.</summary>
+    /// <summary>This submodule has local edits. Git may refuse to move the checkout until they're saved.</summary>
     public static string SubmoduleDirtyNotice => Catalog.Get(nameof(SubmoduleDirtyNotice));
 
     /// <summary>Submodule</summary>
     public static string SubmoduleField => Catalog.Get(nameof(SubmoduleField));
 
-    /// <summary>Update and initialize operate recursively. Removal stages deletion in the parent repository.</summary>
+    /// <summary>Update and initialize run recursively. Removing a submodule stages its deletion in the parent repository.</summary>
     public static string SubmoduleFormDetail => Catalog.Get(nameof(SubmoduleFormDetail));
 
     /// <summary>{action, select, Add {Add Submodule} Initialize {Initialize Submodule} Update {Update Submodule} Sync {Sync Submodule} other {Remove Submodule}}</summary>
@@ -2886,7 +2886,7 @@ public static partial class GitText
     /// <summary>Not checked out</summary>
     public static string SubmoduleNotCheckedOut => Catalog.Get(nameof(SubmoduleNotCheckedOut));
 
-    /// <summary>The submodule couldn’t be opened</summary>
+    /// <summary>Couldn't Open the Submodule</summary>
     public static string SubmoduleOpenFailed => Catalog.Get(nameof(SubmoduleOpenFailed));
 
     /// <summary>Open Submodule</summary>
@@ -2976,7 +2976,7 @@ public static partial class GitText
     /// <summary>Delete Tag</summary>
     public static string TagDeleteDeleteTagButton => Catalog.Get(nameof(TagDeleteDeleteTagButton));
 
-    /// <summary>The tag is removed from this repository; commits it pointed at are unaffected.</summary>
+    /// <summary>Removes the tag from this repository without affecting the commits it points to.</summary>
     public static string TagDeleteDetail => Catalog.Get(nameof(TagDeleteDetail));
 
     /// <summary>Also delete on remotes ({remotes})</summary>
@@ -3018,7 +3018,7 @@ public static partial class GitText
     /// <summary>File Blame</summary>
     public static string TaskBlameTitle => Catalog.Get(nameof(TaskBlameTitle));
 
-    /// <summary>Compute a trial merge without moving branches or changing the index and working tree.</summary>
+    /// <summary>Run a trial merge without moving branches or changing the index or working tree.</summary>
     public static string TaskConflictForecastDetail => Catalog.Get(nameof(TaskConflictForecastDetail));
 
     /// <summary>Preview Merge Conflicts</summary>
@@ -3114,10 +3114,10 @@ public static partial class GitText
     /// <summary>{count, plural, =0 {No unresolved files} one {# unresolved file} other {# unresolved files}}</summary>
     public static string UnresolvedFileCount(long count) => Catalog.Format(nameof(UnresolvedFileCount), MessageArgument.Of(count));
 
-    /// <summary>View unstaged as list</summary>
+    /// <summary>View unstaged changes as a list</summary>
     public static string UnstagedShowListTooltip => Catalog.Get(nameof(UnstagedShowListTooltip));
 
-    /// <summary>View unstaged as tree</summary>
+    /// <summary>View unstaged changes as a tree</summary>
     public static string UnstagedShowTreeTooltip => Catalog.Get(nameof(UnstagedShowTreeTooltip));
 
     /// <summary>Choose {field}</summary>
@@ -3150,7 +3150,7 @@ public static partial class GitText
     /// <summary>Remove Worktree</summary>
     public static string WorktreeRemoveAction => Catalog.Get(nameof(WorktreeRemoveAction));
 
-    /// <summary>Git removes only a clean worktree. It keeps a worktree with local edits or a lock.</summary>
+    /// <summary>Git only removes clean worktrees. Worktrees with local edits or a lock won't be removed.</summary>
     public static string WorktreeRemoveDetail => Catalog.Get(nameof(WorktreeRemoveDetail));
 
     /// <summary>Remove</summary>

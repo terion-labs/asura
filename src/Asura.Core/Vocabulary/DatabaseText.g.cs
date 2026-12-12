@@ -106,7 +106,7 @@ public static partial class DatabaseText
     /// <summary>Clear the table filter</summary>
     public static string ClearFilterName => Catalog.Get(nameof(ClearFilterName));
 
-    /// <summary>The copy is larger than the clipboard can hold. Export the current page to a file instead.</summary>
+    /// <summary>The data is too large for the clipboard. Export the current page to a file instead.</summary>
     public static string ClipboardCopyTooLarge => Catalog.Get(nameof(ClipboardCopyTooLarge));
 
     /// <summary>The clipboard doesn’t contain text.</summary>
@@ -295,7 +295,7 @@ public static partial class DatabaseText
     /// <summary>An inline database tunnel must be an SSH endpoint.</summary>
     public static string DatabaseProfileValidationInlineTunnel => Catalog.Get(nameof(DatabaseProfileValidationInlineTunnel));
 
-    /// <summary>A database connection tunnels through a saved connection or its own — not both.</summary>
+    /// <summary>A database connection can tunnel through a saved connection or its own tunnel, not both.</summary>
     public static string DatabaseProfileValidationTunnelBoth => Catalog.Get(nameof(DatabaseProfileValidationTunnelBoth));
 
     /// <summary>Delete Row</summary>
@@ -313,7 +313,7 @@ public static partial class DatabaseText
     /// <summary>Delete the selected rows</summary>
     public static string DeleteRowsTooltip => Catalog.Get(nameof(DeleteRowsTooltip));
 
-    /// <summary>The database diagram changed while the destination was open. Save it again.</summary>
+    /// <summary>The database diagram changed while the save dialog was open. Save it again.</summary>
     public static string DiagramChangedWhileSaving => Catalog.Get(nameof(DiagramChangedWhileSaving));
 
     /// <summary>Asura couldn’t copy the diagram. {reason}</summary>
@@ -340,7 +340,7 @@ public static partial class DatabaseText
     /// <summary>Fit the whole diagram</summary>
     public static string DiagramFitTooltip => Catalog.Get(nameof(DiagramFitTooltip));
 
-    /// <summary>The diagram must render before SVG can be exported. Choose Mermaid Markdown to export the complete schema without rendering.</summary>
+    /// <summary>The diagram must finish rendering before you can export it as SVG. Choose Mermaid Markdown to export the complete schema without rendering.</summary>
     public static string DiagramMustRenderForSvg => Catalog.Get(nameof(DiagramMustRenderForSvg));
 
     /// <summary>Rendered Mermaid ER diagram</summary>
@@ -400,13 +400,13 @@ public static partial class DatabaseText
     /// <summary>Only transactional InnoDB tables support safe row editing.</summary>
     public static string EditingInnoDbOnly => Catalog.Get(nameof(EditingInnoDbOnly));
 
-    /// <summary>This primary-key type cannot be parameterized safely.</summary>
+    /// <summary>This primary-key type can't be parameterized safely.</summary>
     public static string EditingKeyNotParameterizable => Catalog.Get(nameof(EditingKeyNotParameterizable));
 
     /// <summary>A primary key is required for safe row editing.</summary>
     public static string EditingNeedsPrimaryKey => Catalog.Get(nameof(EditingNeedsPrimaryKey));
 
-    /// <summary>This database does not advertise safe row editing.</summary>
+    /// <summary>This database doesn't advertise safe row editing.</summary>
     public static string EditingNotAdvertised => Catalog.Get(nameof(EditingNotAdvertised));
 
     /// <summary>The row changed since it was loaded.</summary>
@@ -469,7 +469,7 @@ public static partial class DatabaseText
     /// <summary>Export Page…</summary>
     public static string ExportPage => Catalog.Get(nameof(ExportPage));
 
-    /// <summary>The database page changed while the export destination was open. Start the export again.</summary>
+    /// <summary>The database page changed while the save dialog was open. Start the export again.</summary>
     public static string ExportPageChanged => Catalog.Get(nameof(ExportPageChanged));
 
     /// <summary>Export Page</summary>
@@ -874,7 +874,7 @@ public static partial class DatabaseText
     /// <summary>Database panel</summary>
     public static string PanelName => Catalog.Get(nameof(PanelName));
 
-    /// <summary>This connection is saved without a password. It is used for this session only.</summary>
+    /// <summary>This connection is saved without a password. The password you enter is used for this session only.</summary>
     public static string PasswordPromptBody => Catalog.Get(nameof(PasswordPromptBody));
 
     /// <summary>Cancel the password prompt</summary>
@@ -922,7 +922,7 @@ public static partial class DatabaseText
     /// <summary>Save or revert the pending row changes before disconnecting.</summary>
     public static string PendingChangesBeforeDisconnect => Catalog.Get(nameof(PendingChangesBeforeDisconnect));
 
-    /// <summary>Save or revert the pending row changes before changing database driver.</summary>
+    /// <summary>Save or revert the pending row changes before changing the database driver.</summary>
     public static string PendingChangesBeforeDriverChange => Catalog.Get(nameof(PendingChangesBeforeDriverChange));
 
     /// <summary>Save or revert the pending row changes before leaving this object.</summary>
@@ -967,10 +967,10 @@ public static partial class DatabaseText
     /// <summary>{column} Contains {value}</summary>
     public static string QuickFilterContains(string column, string value) => Catalog.Format(nameof(QuickFilterContains), MessageArgument.Of(column), MessageArgument.Of(value));
 
-    /// <summary>{column} Has prefix {value}</summary>
+    /// <summary>{column} Has Prefix {value}</summary>
     public static string QuickFilterHasPrefix(string column, string value) => Catalog.Format(nameof(QuickFilterHasPrefix), MessageArgument.Of(column), MessageArgument.Of(value));
 
-    /// <summary>{column} Has suffix {value}</summary>
+    /// <summary>{column} Ends with {value}</summary>
     public static string QuickFilterHasSuffix(string column, string value) => Catalog.Format(nameof(QuickFilterHasSuffix), MessageArgument.Of(column), MessageArgument.Of(value));
 
     /// <summary>Quick-filter {column} using {filterOperator}</summary>
@@ -982,7 +982,7 @@ public static partial class DatabaseText
     /// <summary>{column} doesn't contain a valid filter value.</summary>
     public static string QuickFilterNoValue(string column) => Catalog.Format(nameof(QuickFilterNoValue), MessageArgument.Of(column));
 
-    /// <summary>{column} Not contains {value}</summary>
+    /// <summary>{column} Doesn't contain {value}</summary>
     public static string QuickFilterNotContains(string column, string value) => Catalog.Format(nameof(QuickFilterNotContains), MessageArgument.Of(column), MessageArgument.Of(value));
 
     /// <summary>{filterOperator} isn't available for {column}.</summary>
@@ -1075,7 +1075,7 @@ public static partial class DatabaseText
     /// <summary>Asura couldn't save the connection in {store}. The previously saved connection is unchanged.</summary>
     public static string SaveConnectionFailed(string store) => Catalog.Format(nameof(SaveConnectionFailed), MessageArgument.Of(store));
 
-    /// <summary>Asura couldn't save the connection in {store}. The previously saved connection is unchanged. An unused recovery credential may need removal in Security &amp; secrets.</summary>
+    /// <summary>Asura couldn't save the connection in {store}. The previously saved connection is unchanged. You may need to remove an unused recovery credential in Security &amp; Secrets.</summary>
     public static string SaveConnectionFailedCleanup(string store) => Catalog.Format(nameof(SaveConnectionFailedCleanup), MessageArgument.Of(store));
 
     /// <summary>Save ER Diagram</summary>
@@ -1084,7 +1084,7 @@ public static partial class DatabaseText
     /// <summary>{count, plural, one {Saved # change} other {Saved # changes}}</summary>
     public static string SavedChanges(long count) => Catalog.Format(nameof(SavedChanges), MessageArgument.Of(count));
 
-    /// <summary>Select connection</summary>
+    /// <summary>Select Connection</summary>
     public static string SelectConnection => Catalog.Get(nameof(SelectConnection));
 
     /// <summary>The selected file is larger than 16 MiB.</summary>
@@ -1138,10 +1138,10 @@ public static partial class DatabaseText
     /// <summary>Enter a password before saving it.</summary>
     public static string SettingsEnterPasswordFirst => Catalog.Get(nameof(SettingsEnterPasswordFirst));
 
-    /// <summary>An unused database password couldn't be removed from {store}. Delete it in Settings › Security &amp; Secrets.</summary>
+    /// <summary>Asura couldn't remove an unused database password from {store}. Delete it in Settings › Security &amp; Secrets.</summary>
     public static string SettingsUnusedPasswordNotRemoved(string store) => Catalog.Format(nameof(SettingsUnusedPasswordNotRemoved), MessageArgument.Of(store));
 
-    /// <summary>Show the database's objects</summary>
+    /// <summary>Show database objects</summary>
     public static string ShowObjectsTooltip => Catalog.Get(nameof(ShowObjectsTooltip));
 
     /// <summary>Show the database overview</summary>
@@ -1186,7 +1186,7 @@ public static partial class DatabaseText
     /// <summary>SQL completion and validation are available.</summary>
     public static string SqlLanguageAvailable => Catalog.Get(nameof(SqlLanguageAvailable));
 
-    /// <summary>Connect a database to enable SQL completion and validation.</summary>
+    /// <summary>Connect to a database to enable SQL completion and validation.</summary>
     public static string SqlLanguageConnectFirst => Catalog.Get(nameof(SqlLanguageConnectFirst));
 
     /// <summary>SQL completion and validation aren't available for this connection. Reconnect to try again.</summary>
@@ -1288,7 +1288,7 @@ public static partial class DatabaseText
     /// <summary>Not tested</summary>
     public static string TestNotTested => Catalog.Get(nameof(TestNotTested));
 
-    /// <summary>Opening a connection and reading the server's session facts…</summary>
+    /// <summary>Opening a connection and reading server details…</summary>
     public static string TestOpening => Catalog.Get(nameof(TestOpening));
 
     /// <summary>The server refused the connection. Check the username, password, and database, then test again.</summary>
@@ -1303,10 +1303,10 @@ public static partial class DatabaseText
     /// <summary>Asura couldn’t set up a secure connection. Check the server’s TLS settings, then test again.</summary>
     public static string TestSecureConnection => Catalog.Get(nameof(TestSecureConnection));
 
-    /// <summary>The server didn’t answer in time. Check the host and port, then test again.</summary>
+    /// <summary>The server didn't respond in time. Check the host and port, then test again.</summary>
     public static string TestServerTimedOut => Catalog.Get(nameof(TestServerTimedOut));
 
-    /// <summary>Asura couldn’t reach the server. Check the host and port and that the server is running, then test again.</summary>
+    /// <summary>Asura couldn't reach the server. Check the host and port, make sure the server is running, then test again.</summary>
     public static string TestServerUnreachable => Catalog.Get(nameof(TestServerUnreachable));
 
     /// <summary>Testing connection</summary>
@@ -1342,7 +1342,7 @@ public static partial class DatabaseText
     /// <summary>No tunnel</summary>
     public static string TunnelNone => Catalog.Get(nameof(TunnelNone));
 
-    /// <summary>The SSH tunnel needs a password, or switch it to the SSH agent.</summary>
+    /// <summary>Enter a password for the SSH tunnel, or switch it to the SSH agent.</summary>
     public static string TunnelPasswordRequired => Catalog.Get(nameof(TunnelPasswordRequired));
 
     /// <summary>The tunnel password is stored in {store} when you save. Save the connection, then test it.</summary>
@@ -1360,13 +1360,13 @@ public static partial class DatabaseText
     /// <summary>{engine} can’t use the connection URL’s {list} parameters. Remove them from the URL, or write the connection as keyword=value pairs instead.</summary>
     public static string UnsupportedParameters(string engine, string list) => Catalog.Format(nameof(UnsupportedParameters), MessageArgument.Of(engine), MessageArgument.Of(list));
 
-    /// <summary>{engine} can’t use the connection URL’s {list}, and others parameters. Remove them from the URL, or write the connection as keyword=value pairs instead.</summary>
+    /// <summary>{engine} can't use some connection URL parameters ({list}, and others). Remove them from the URL, or write the connection as keyword=value pairs instead.</summary>
     public static string UnsupportedParametersAndOthers(string engine, string list) => Catalog.Format(nameof(UnsupportedParametersAndOthers), MessageArgument.Of(engine), MessageArgument.Of(list));
 
-    /// <summary>Binary value exceeds the {limit} byte materialization limit.</summary>
+    /// <summary>Binary value exceeds the {limit}-byte size limit.</summary>
     public static string ValueBinaryTooLarge(string limit) => Catalog.Format(nameof(ValueBinaryTooLarge), MessageArgument.Of(limit));
 
-    /// <summary>Binary value exceeds the {limit} byte materialization limit ({size} bytes).</summary>
+    /// <summary>Binary value exceeds the {limit}-byte size limit ({size} bytes).</summary>
     public static string ValueBinaryTooLargeSized(string limit, string size) => Catalog.Format(nameof(ValueBinaryTooLargeSized), MessageArgument.Of(limit), MessageArgument.Of(size));
 
     /// <summary>There isn't enough memory to open this complete value in the text editor. Export the full value to a file, or free some memory and try again.</summary>

@@ -100,7 +100,7 @@ public static partial class KubernetesText
     /// <summary>Confirm</summary>
     public static string ConfirmOperationButton => Catalog.Get(nameof(ConfirmOperationButton));
 
-    /// <summary>The resource changed on the cluster after you loaded it. Refresh, review it again, then try again.</summary>
+    /// <summary>The resource changed on the cluster after you loaded it. Refresh, review it, and try again.</summary>
     public static string ConflictError => Catalog.Get(nameof(ConflictError));
 
     /// <summary>Choose a saved connection from the connection menu, or add an explicit kubeconfig context. Your current kubectl context stays unchanged.</summary>
@@ -115,7 +115,7 @@ public static partial class KubernetesText
     /// <summary>Asura couldn’t reach the cluster. Check the workspace’s network connection and the cluster’s address, then refresh.</summary>
     public static string ConnectionFailedError => Catalog.Get(nameof(ConnectionFailedError));
 
-    /// <summary>Enter a name, kubeconfig path, explicit context and valid namespace.</summary>
+    /// <summary>Enter a name, kubeconfig path, explicit context, and valid namespace.</summary>
     public static string ConnectionFieldsInvalid => Catalog.Get(nameof(ConnectionFieldsInvalid));
 
     /// <summary>That Kubernetes connection no longer exists.</summary>
@@ -159,7 +159,7 @@ public static partial class KubernetesText
 
     /// <summary>
     /// {command}<br/>
-    /// Environment names: {names}<br/>
+    /// Environment variable names: {names}<br/>
     /// Fingerprint: {fingerprint}<br/>
     /// </summary>
     public static string CredentialCommandDetails(string command, string names, string fingerprint) => Catalog.Format(nameof(CredentialCommandDetails), MessageArgument.Of(command), MessageArgument.Of(names), MessageArgument.Of(fingerprint));
@@ -230,7 +230,7 @@ public static partial class KubernetesText
     /// <summary>Blocked: not managed by a controller</summary>
     public static string DrainBlockUnmanaged => Catalog.Get(nameof(DrainBlockUnmanaged));
 
-    /// <summary>Drain didn’t start: some pods block it.</summary>
+    /// <summary>Drain didn't start: some pods are blocking it.</summary>
     public static string DrainBlocked => Catalog.Get(nameof(DrainBlocked));
 
     /// <summary>Drain complete. Every pod was evicted or skipped.</summary>
@@ -242,13 +242,13 @@ public static partial class KubernetesText
     /// <summary>Drain Node</summary>
     public static string DrainNodeButton => Catalog.Get(nameof(DrainNodeButton));
 
-    /// <summary>Drain didn’t start: the node couldn’t be cordoned.</summary>
+    /// <summary>Drain didn't start: couldn't cordon the node.</summary>
     public static string DrainNotDispatched => Catalog.Get(nameof(DrainNotDispatched));
 
     /// <summary>Drain outcome unknown. Inspect the node before retrying.</summary>
     public static string DrainOutcomeUnknown => Catalog.Get(nameof(DrainOutcomeUnknown));
 
-    /// <summary>Drain stopped partway. Review each pod below before another operation.</summary>
+    /// <summary>Drain stopped partway. Review each pod below before starting another operation.</summary>
     public static string DrainPartial => Catalog.Get(nameof(DrainPartial));
 
     /// <summary>Blocked</summary>
@@ -314,7 +314,7 @@ public static partial class KubernetesText
     /// <summary>{result} Reason: {reason}.</summary>
     public static string DrainResultWithReason(string result, string reason) => Catalog.Format(nameof(DrainResultWithReason), MessageArgument.Of(result), MessageArgument.Of(reason));
 
-    /// <summary>Drain {node}. Preview expires {time}. Drain cordons the node and evicts pods; it can complete partially and respects disruption budgets.</summary>
+    /// <summary>Drain {node}. Preview expires at {time}. Drain cordons the node and evicts pods; it can complete partially and respects disruption budgets.</summary>
     public static string DrainReviewed(string node, string time) => Catalog.Format(nameof(DrainReviewed), MessageArgument.Of(node), MessageArgument.Of(time));
 
     /// <summary>Skipped (already finished)</summary>
@@ -395,7 +395,7 @@ public static partial class KubernetesText
     /// <summary>Showing the first 100 related events.</summary>
     public static string EventsFirstHundred => Catalog.Get(nameof(EventsFirstHundred));
 
-    /// <summary>Permission to read events is required for this namespace.</summary>
+    /// <summary>You don't have permission to read events in this namespace.</summary>
     public static string EventsForbidden => Catalog.Get(nameof(EventsForbidden));
 
     /// <summary>Events</summary>
@@ -488,7 +488,7 @@ public static partial class KubernetesText
     /// <summary>Database</summary>
     public static string ForwardDatabaseWatermark => Catalog.Get(nameof(ForwardDatabaseWatermark));
 
-    /// <summary>Choose a concrete Service destination or enter a pod port between 1 and 65535.</summary>
+    /// <summary>Choose a specific Service destination or enter a pod port between 1 and 65535.</summary>
     public static string ForwardDestinationInvalid => Catalog.Get(nameof(ForwardDestinationInvalid));
 
     /// <summary>The forward stopped because the cluster denied access to the pod. Check your permissions, then start it again.</summary>
@@ -512,7 +512,7 @@ public static partial class KubernetesText
     /// <summary>Connection closed</summary>
     public static string ForwardStatusConnectionClosed => Catalog.Get(nameof(ForwardStatusConnectionClosed));
 
-    /// <summary>Forward connection ended.</summary>
+    /// <summary>Forward connection ended</summary>
     public static string ForwardStatusEnded => Catalog.Get(nameof(ForwardStatusEnded));
 
     /// <summary>Stopped</summary>
@@ -527,7 +527,7 @@ public static partial class KubernetesText
     /// <summary>Forwarded database username</summary>
     public static string ForwardUsernameName => Catalog.Get(nameof(ForwardUsernameName));
 
-    /// <summary>Forwarded database</summary>
+    /// <summary>Forwarded Database</summary>
     public static string ForwardedDatabaseTitle => Catalog.Get(nameof(ForwardedDatabaseTitle));
 
     /// <summary>Access Control</summary>
@@ -599,7 +599,7 @@ public static partial class KubernetesText
     /// <summary>The Helm change wasn’t sent to the cluster. Review it again to retry.</summary>
     public static string HelmNotDispatched => Catalog.Get(nameof(HelmNotDispatched));
 
-    /// <summary>Helm outcome unknown. Reload release history before any retry.</summary>
+    /// <summary>Helm outcome unknown. Reload release history before retrying.</summary>
     public static string HelmOutcomeUnknown => Catalog.Get(nameof(HelmOutcomeUnknown));
 
     /// <summary>{count, plural, =0 {No Helm releases} one {# Helm release} other {# Helm releases}}</summary>
@@ -614,7 +614,7 @@ public static partial class KubernetesText
     /// <summary>Chart: {chart} · version {version} · Roll back to revision {revision}</summary>
     public static string HelmReviewChartRollback(string chart, string version, string revision) => Catalog.Format(nameof(HelmReviewChartRollback), MessageArgument.Of(chart), MessageArgument.Of(version), MessageArgument.Of(revision));
 
-    /// <summary>{hooks} · {values} · Expires {time}. Helm checks the revision before dispatch; concurrent release changes can still race.</summary>
+    /// <summary>{hooks} · {values} · Expires {time}. Helm checks the revision before sending; concurrent release changes can still race.</summary>
     public static string HelmReviewFooter(string hooks, string values, string time) => Catalog.Format(nameof(HelmReviewFooter), MessageArgument.Of(hooks), MessageArgument.Of(values), MessageArgument.Of(time));
 
     /// <summary>{change}: {release} · revision {revision}.</summary>
@@ -692,7 +692,7 @@ public static partial class KubernetesText
     /// <summary>Credential executable trust must be a SHA-256 fingerprint.</summary>
     public static string KubernetesProfileValidationCredentialTrust => Catalog.Get(nameof(KubernetesProfileValidationCredentialTrust));
 
-    /// <summary>A Kubernetes profile requires an identity, name and explicit context.</summary>
+    /// <summary>A Kubernetes profile requires an identity, name, and explicit context.</summary>
     public static string KubernetesProfileValidationIdentity => Catalog.Get(nameof(KubernetesProfileValidationIdentity));
 
     /// <summary>The linked kubeconfig path is invalid.</summary>
@@ -806,7 +806,7 @@ public static partial class KubernetesText
     /// <summary>Metrics request canceled or timed out.</summary>
     public static string MetricsCanceled => Catalog.Get(nameof(MetricsCanceled));
 
-    /// <summary>Metrics access denied. Resource browsing remains available.</summary>
+    /// <summary>Metrics access denied. Resource browsing still works.</summary>
     public static string MetricsForbidden => Catalog.Get(nameof(MetricsForbidden));
 
     /// <summary>You don’t have permission to read resource usage. Resource browsing still works.</summary>
@@ -845,10 +845,10 @@ public static partial class KubernetesText
     /// <summary>Server dry run succeeded. Apply sends these exact edits to this context.</summary>
     public static string MutationDryRunSucceeded => Catalog.Get(nameof(MutationDryRunSucceeded));
 
-    /// <summary>The change wasn't dispatched. Review the error and retry.</summary>
+    /// <summary>The change wasn't sent. Review the error and try again.</summary>
     public static string MutationNotDispatched => Catalog.Get(nameof(MutationNotDispatched));
 
-    /// <summary>The connection ended after dispatch. Check the resource before making another change.</summary>
+    /// <summary>The connection ended after the change was sent. Check the resource before making another change.</summary>
     public static string MutationOutcomeUnknown => Catalog.Get(nameof(MutationOutcomeUnknown));
 
     /// <summary>Edit YAML or JSON. Review the server dry run before applying.</summary>
@@ -887,7 +887,7 @@ public static partial class KubernetesText
     /// <summary>Capacity · {resource}</summary>
     public static string NodeCapacity(string resource) => Catalog.Format(nameof(NodeCapacity), MessageArgument.Of(resource));
 
-    /// <summary>Asura can’t prepare this node change. Refresh, select the node again, then review the change again.</summary>
+    /// <summary>Asura can't prepare this node change. Refresh, select the node, and review the change again.</summary>
     public static string NodeChangeInputError => Catalog.Get(nameof(NodeChangeInputError));
 
     /// <summary>The change wasn't sent. Review it again to retry.</summary>
@@ -971,10 +971,10 @@ public static partial class KubernetesText
     /// <summary>Operation completed. Refresh to inspect the current resource.</summary>
     public static string OperationCompleted => Catalog.Get(nameof(OperationCompleted));
 
-    /// <summary>The operation wasn't dispatched.</summary>
+    /// <summary>The operation wasn't sent.</summary>
     public static string OperationNotDispatched => Catalog.Get(nameof(OperationNotDispatched));
 
-    /// <summary>Connection ended after dispatch. Inspect the resource before trying another operation.</summary>
+    /// <summary>The connection ended after the operation was sent. Inspect the resource before trying another operation.</summary>
     public static string OperationOutcomeUnknown => Catalog.Get(nameof(OperationOutcomeUnknown));
 
     /// <summary>Asura couldn't prepare a review of this change, so it can't be confirmed. Try again.</summary>
@@ -1205,10 +1205,10 @@ public static partial class KubernetesText
     /// <summary>This resource API isn't available in the current cluster.</summary>
     public static string ResourceApiUnavailable => Catalog.Get(nameof(ResourceApiUnavailable));
 
-    /// <summary>Asura can’t prepare this change for the selected resource. Refresh, select the resource again, then try again.</summary>
+    /// <summary>Asura can't prepare this change for the selected resource. Refresh, select the resource, and try again.</summary>
     public static string ResourceChangeInputError => Catalog.Get(nameof(ResourceChangeInputError));
 
-    /// <summary>The resource changed on the server. Your draft retains its original version; copy it if needed, then discard edits to load the current resource.</summary>
+    /// <summary>The resource changed on the server. Your draft still has its original version; copy it if needed, then discard your edits to load the current resource.</summary>
     public static string ResourceChangedDraftKept => Catalog.Get(nameof(ResourceChangedDraftKept));
 
     /// <summary>{count, plural, =0 {No resources} one {# resource} other {# resources}}</summary>
@@ -1382,7 +1382,7 @@ public static partial class KubernetesText
     /// <summary>Review Scale</summary>
     public static string ReviewScale => Catalog.Get(nameof(ReviewScale));
 
-    /// <summary>Configuration changed. Review its endpoint, TLS settings and credential sources before connecting.</summary>
+    /// <summary>Configuration changed. Review its endpoint, TLS settings, and credential sources before connecting.</summary>
     public static string ReviewStatusChanged => Catalog.Get(nameof(ReviewStatusChanged));
 
     /// <summary>{count, plural, =0 {No contexts found} one {# context found} other {# contexts found}}. Reviewing doesn't run credential commands or connect.</summary>
@@ -1436,7 +1436,7 @@ public static partial class KubernetesText
     /// <summary>Select a resource to inspect it.</summary>
     public static string SelectResourcePrompt => Catalog.Get(nameof(SelectResourcePrompt));
 
-    /// <summary>The selected resource was deleted. Your manifest draft is retained for copying.</summary>
+    /// <summary>The selected resource was deleted. Your manifest draft is kept so you can copy it.</summary>
     public static string SelectedResourceDeleted => Catalog.Get(nameof(SelectedResourceDeleted));
 
     /// <summary>The cluster’s API server didn’t respond. Check that the cluster is running, then refresh.</summary>
@@ -1493,7 +1493,7 @@ public static partial class KubernetesText
     /// <summary>Show {owner}</summary>
     public static string ShowOwnerTooltip(string owner) => Catalog.Format(nameof(ShowOwnerTooltip), MessageArgument.Of(owner));
 
-    /// <summary>Asura couldn't list some kinds of resources. The ones it could list are shown.</summary>
+    /// <summary>Asura couldn't list some resource kinds. Showing the available ones.</summary>
     public static string SomeKindsUnlisted => Catalog.Get(nameof(SomeKindsUnlisted));
 
     /// <summary>Start Forward</summary>
@@ -1514,7 +1514,7 @@ public static partial class KubernetesText
     /// <summary>Connecting…</summary>
     public static string StatusConnecting => Catalog.Get(nameof(StatusConnecting));
 
-    /// <summary>Connecting to {context}</summary>
+    /// <summary>Connecting to {context}…</summary>
     public static string StatusConnectingTo(string context) => Catalog.Format(nameof(StatusConnectingTo), MessageArgument.Of(context));
 
     /// <summary>Loading {kind}…</summary>

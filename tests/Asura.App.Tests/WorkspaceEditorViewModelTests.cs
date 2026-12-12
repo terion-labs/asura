@@ -925,7 +925,7 @@ public sealed class WorkspaceEditorViewModelTests
         Assert.Equal("Connections", WorkspaceEditorViewModel.SectionTitle(editor.SelectedSection));
         Assert.True(editor.CanHaveOwnConnections);
         Assert.True(editor.ShowNoOwnConnections);
-        Assert.Equal("No connection is shared yet.", editor.SharedConnectionsSummary);
+        Assert.Equal("No connections are shared yet.", editor.SharedConnectionsSummary);
 
         var row = new LauncherConnectionViewModel(
             new ConnectionId("client-shell"), 1, "Client shell", "SSH", "ops@client", "Ready", true, []);
