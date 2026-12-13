@@ -44,8 +44,11 @@ export function useFilm(stage: Ref<HTMLElement | undefined>, duration: number) {
     visibility()
     document.addEventListener('visibilitychange', visibility)
     observer = new IntersectionObserver(([entry]) => {
-      visible.value = !!entry && entry.intersectionRatio >= 0.5
-    }, { threshold: 0.5 })
+      if (!entry) return
+      // A landscape phone may never fit half of the stacked workspace.
+      const shortViewport = (entry.rootBounds?.height ?? innerHeight) < entry.boundingClientRect.height / 2
+      visible.value = entry.intersectionRatio >= (shortViewport ? 0.25 : 0.5)
+    }, { threshold: [0.25, 0.5] })
     observer.observe(stage.value!)
   })
   onBeforeUnmount(() => {

@@ -1,41 +1,56 @@
 <script setup lang="ts">
 import {
-  ArrowLeft, ArrowRight, Bike, Box, Check, ChevronDown, CircleCheck, Columns2,
+  ArrowLeft, ArrowRight, Bike, Box, Check, ChevronDown, CircleAlert, CircleCheck, Cloud, Columns2,
   Database, GitBranch, Globe, Maximize, Minus, MousePointer2, Package, PanelLeft,
   Pause, Play, Plus, RefreshCw, RotateCcw, Search, Settings, SquareTerminal, X,
 } from '@lucide/vue'
 
-const duration = 16000
+const duration = 28000
 const stage = ref<HTMLElement>()
 const { time, paused, reduced, finished, toggle } = useFilm(stage, duration)
 const stamp = computed(() => Math.floor(time.value / 1000).toString().padStart(2, '0'))
 const progress = (start: number, length: number) => Math.min(1, Math.max(0, (time.value - start) / length))
 
-const openHost = 5950
-const switchHost = 7350
-const book = 10100
-const query = 13050
-const remote = computed(() => time.value >= switchHost)
+const openHost = 4250
+const switchHost = 5450
+const attempt = 7400
+const openCluster = 9700
+const ask = 10800
+const approve = 18400
+const backToApp = 22000
+const book = 23400
+const query = 25650
+
+const staging = computed(() => time.value >= switchHost)
+const cluster = computed(() => time.value >= openCluster && time.value < backToApp)
+const failed = computed(() => time.value >= attempt + 450 && time.value < book)
 const booked = computed(() => time.value >= book + 550)
+const posting = computed(() =>
+  (time.value >= attempt && time.value < attempt + 450) || (time.value >= book && !booked.value),
+)
 const refreshed = computed(() => time.value >= query + 300)
 const caption = computed(() => {
-  if (time.value < 4900) return 'Deploy the booking API and web app to staging.'
-  if (time.value < 8700) return 'Open staging’s localhost over SSH. The URL stays the same.'
-  if (time.value < 11800) return 'Book a courier and watch the request hit the API.'
-  if (!refreshed.value) return 'Refresh the staging query to check the write.'
+  if (time.value < openHost) return 'Deploy v42 from the remote dev server.'
+  if (time.value < attempt + 450) return 'Switch SSH hosts and test the booking on staging.'
+  if (time.value < openCluster) return 'Booking failed. The API returned a 500.'
+  if (time.value < ask + 3400) return 'Ask the agent to investigate in the Kubernetes tab.'
+  if (time.value < approve) return 'Review the image change before the agent applies it.'
+  if (time.value < backToApp) return 'Watch the previous version roll out across three pods.'
+  if (time.value < query - 700) return 'Retry the same booking on staging.'
+  if (!refreshed.value) return 'Check that PostgreSQL saved the booking.'
   return 'Booking #1042 matches in the browser, API log, and database.'
 })
 
 const command = './deploy staging --follow'
 const lines = [
   [2350, 'Building web + api …', 'muted'],
-  [2960, '✓ Tests passed  ·  38/38', 'ok'],
-  [3620, 'Rolling out relay:94c7e1a', ''],
-  [4370, '✓ 3/3 replicas ready', 'ok'],
-  [4900, 'Following staging logs …', 'muted'],
-  [7620, 'GET   /                200', ''],
-  [10320, 'POST  /api/bookings    201', 'ok'],
-  [10650, '↳ created booking #1042', 'highlight'],
+  [2800, '✓ Tests passed  ·  38/38', 'ok'],
+  [3420, '✓ relay:v42 deployed', 'ok'],
+  [switchHost + 270, 'GET   /                200', ''],
+  [attempt + 390, 'POST  /api/bookings    500', 'error'],
+  [approve + 2150, '✓ relay:v41 restored', 'ok'],
+  [book + 220, 'POST  /api/bookings    201', 'ok'],
+  [book + 550, '↳ created booking #1042', 'highlight'],
 ] as const
 const records = [
   ['1042', 'West End', 'booked', '$14.00'],
@@ -50,6 +65,9 @@ const scrollLines = computed(() =>
 
 // Measure the click targets in the actual layout so the same timeline works
 // on the stacked mobile view and the split desktop view, even on seek.
+const rollout = ref<{ composer: HTMLElement, approval: HTMLElement }>()
+const relayTab = ref<HTMLElement>()
+const clusterTab = ref<HTMLElement>()
 const pointer = ref<SVGSVGElement>()
 const host = ref<HTMLElement>()
 const server = ref<HTMLElement>()
@@ -76,11 +94,21 @@ function positionPointer() {
     point(element, at, 0, 0, 1, .9)
     point(element, at + 120)
   }
-  point(host.value!, openHost - 1050, -95, 74, 0)
+  point(host.value!, openHost - 1100, -75, 100, 0)
   click(host.value!, openHost)
-  point(host.value!, openHost + 500)
+  point(host.value!, openHost + 350)
   click(server.value!, switchHost)
-  point(server.value!, switchHost + 1100)
+  point(server.value!, switchHost + 650)
+  click(submit.value!, attempt)
+  point(submit.value!, attempt + 950)
+  click(clusterTab.value!, openCluster)
+  click(rollout.value!.composer, ask)
+  point(rollout.value!.composer, ask + 500, 10, 8, 0)
+  point(rollout.value!.approval, approve - 1200, -35, 60, 0)
+  click(rollout.value!.approval, approve)
+  point(rollout.value!.approval, approve + 470, 42, 32, 0)
+  point(relayTab.value!, backToApp - 1300, 80, 70, 0)
+  click(relayTab.value!, backToApp)
   click(submit.value!, book)
   point(submit.value!, book + 600, 25, 10)
   point(submit.value!, query - 1450, 25, 10)
@@ -95,6 +123,7 @@ watch(time, value => { if (movement) movement.currentTime = value })
 onMounted(() => {
   resize = new ResizeObserver(positionPointer)
   resize.observe(stage.value!)
+  resize.observe(rollout.value!.approval)
 })
 onBeforeUnmount(() => {
   resize.disconnect()
@@ -108,8 +137,8 @@ onBeforeUnmount(() => {
       <div class="chrome">
         <div class="traffic"><i /><i /><i /></div>
         <PanelLeft />
-        <span class="screen"><SquareTerminal /> Local</span>
-        <span class="screen selected"><Box /> Relay <X /></span>
+        <span ref="relayTab" class="screen" :class="{ selected: !cluster }"><Box /> Relay <X /></span>
+        <span ref="clusterTab" class="screen" :class="{ selected: cluster }"><Cloud /> Kubernetes <X /></span>
         <Plus />
         <span class="spacer" /><Globe /> Direct <Columns2 /><Search />
       </div>
@@ -117,13 +146,13 @@ onBeforeUnmount(() => {
 
       <section class="pane terminal" :class="{ active: time < openHost }">
         <div class="title">
-          <i /> local-dev <span class="spacer" /><Minus /><Maximize /><Columns2 /><X />
+          <i /> remote-dev-server <span class="spacer" /><Minus /><Maximize /><Columns2 /><X />
         </div>
         <div class="viewport">
           <div class="shell" :style="{ transform: `translateY(${-1.3 * scrollLines}em)` }">
             <div class="branch"><GitBranch /> main <span class="muted">~/relay</span></div>
             <div><b>$</b> git log -1 --oneline --stat</div>
-            <div><span class="highlight">94c7e1a</span> Add courier booking</div>
+            <div><span class="highlight">94c7e1a</span> Save delivery zones</div>
             <div class="muted"> api/bookings.ts    <b>+32</b></div>
             <div class="muted"> web/Checkout.vue   <b>+18</b></div>
             <div class="command"><b>$</b> {{ command.slice(0, Math.floor(command.length * progress(650, 1450))) }}<i v-if="time < 2350" /></div>
@@ -155,35 +184,44 @@ onBeforeUnmount(() => {
       <section class="pane browser" :class="{ active: time >= openHost && time < query }">
         <div class="title">
           <i />
-          <span ref="host" class="host">{{ remote ? 'staging-web' : 'Local' }} <ChevronDown /></span>
+          <span ref="host" class="host">{{ staging ? 'staging-web' : 'remote-dev-server' }} <ChevronDown /></span>
           <ArrowLeft class="nav" /><ArrowRight class="nav" />
           <span class="address">http://localhost:3000</span><RefreshCw /><X class="nav" />
           <div class="menu" :style="{ opacity: progress(openHost, 150) - progress(switchHost, 125) }">
-            <span><Check /> Local</span>
+            <span><Check /> remote-dev-server</span>
             <span ref="server" :class="{ chosen: time >= switchHost - 450 }"><SquareTerminal /> staging-web</span>
           </div>
         </div>
         <div class="store">
-          <div class="brand"><Bike /> Relay <span class="spacer" /><span>{{ remote ? 'Staging' : 'Development' }}</span></div>
+          <div class="brand"><Bike /> Relay <span class="spacer" /><span>{{ staging ? 'Staging' : 'Development' }}</span></div>
           <DeliveryMap
             :route="1 - progress(switchHost, 180) + progress(switchHost + 300, 950)"
             :arrival="progress(book + 600, 3300)"
           />
-          <div class="order">
+          <div class="order" :class="{ failure: failed }">
             <div class="summary">
               <strong>{{ booked ? 'Booking #1042' : 'Bike courier' }}</strong>
               <span class="spacer" />$14.00
             </div>
-            <div class="route"><Package /> West End <ArrowRight /> Old Town</div>
-            <div ref="submit" class="submit" :class="{ booked, pressed: time >= book && !booked }">
+            <div v-if="failed" class="route warning"><CircleAlert /> Booking failed. Please try again.</div>
+            <div v-else class="route"><Package /> West End <ArrowRight /> Old Town</div>
+            <div ref="submit" class="submit" :class="{ booked, pressed: posting }">
               <template v-if="booked"><CircleCheck /> Courier booked</template>
-              <template v-else-if="time >= book">Booking…</template>
+              <template v-else-if="posting">Booking…</template>
+              <template v-else-if="failed"><RefreshCw /> Try again</template>
               <template v-else>Book courier <ArrowRight /></template>
             </div>
           </div>
         </div>
-        <div class="status"><span>{{ remote ? 'SSH · staging-web' : 'Local' }}</span><span class="spacer" />{{ remote && time < 7900 ? 'Loading…' : 'Ready' }}</div>
+        <div class="status"><span>{{ staging ? 'SSH · staging-web' : 'SSH · remote-dev-server' }}</span><span class="spacer" />{{ staging && time < switchHost + 550 ? 'Loading…' : 'Ready' }}</div>
       </section>
+      <RolloutPanel
+        ref="rollout"
+        :time="time"
+        :ask="ask"
+        :approve="approve"
+        :style="{ opacity: progress(openCluster, 200) - progress(backToApp, 200) }"
+      />
       <svg v-show="!reduced" ref="pointer" class="pointer" viewBox="0 0 24 24">
         <MousePointer2 fill="white" color="#191919" :stroke-width="1.4" />
       </svg>
@@ -193,10 +231,20 @@ onBeforeUnmount(() => {
         <component :is="finished ? RotateCcw : paused ? Play : Pause" :size="16" :fill="finished ? 'none' : 'currentColor'" />
       </button>
       <span class="caption" aria-hidden="true">{{ caption }}</span>
-      <input v-model.number="time" type="range" min="0" :max="duration" step="100" :style="{ backgroundSize: `${time / duration * 100}% 3px, 100% 3px` }" aria-label="Animation position" :aria-valuetext="`${Number(stamp)} of 16 seconds`" @input="paused = true" />
-      <span class="counter">0:{{ stamp }} / 0:16</span>
+      <input
+        v-model.number="time"
+        type="range"
+        min="0"
+        :max="duration"
+        step="100"
+        :style="{ backgroundSize: `${time / duration * 100}% 3px, 100% 3px` }"
+        aria-label="Animation position"
+        :aria-valuetext="`${Number(stamp)} of ${duration / 1000} seconds`"
+        @input="paused = true"
+      />
+      <span class="counter">0:{{ stamp }} / 0:{{ duration / 1000 }}</span>
     </div>
-    <p class="description">A developer deploys a courier booking feature and selects staging-web in the browser’s SSH host menu. Booking a courier on the remote localhost returns HTTP 201 in the logs. Running the PostgreSQL query confirms booking 1042.</p>
+    <p class="description">A developer deploys v42 from remote-dev-server. Booking a courier on staging fails. In the Kubernetes tab, the agent finds a missing database column in the logs. The developer approves restoring the v41 image. The same booking succeeds and appears in PostgreSQL as booking 1042.</p>
   </div>
 </template>
 
@@ -232,6 +280,7 @@ onBeforeUnmount(() => {
 .screen { background: #242424; border-radius: .4em; padding: .45em 1em; min-width: 12em; }
 .screen.selected { background: #b96104; color: white; }
 .screen svg:last-child { margin-left: auto; }
+.screen:not(.selected) svg:last-child { visibility: hidden; }
 .rail { grid-area: rail; flex-direction: column; gap: .55em; padding: .2em 0 .3em .4em; color: #c0bdb9; }
 .stage .rail svg:not(:last-child) { padding: .43em; height: 2em; width: 2em; background: #444b56; border-radius: .4em; }
 .stage .rail svg:nth-child(2) { background: #475353; }
@@ -251,6 +300,7 @@ onBeforeUnmount(() => {
 .branch { color: #9bcbee; margin-bottom: .45em; }
 .muted { color: #aaa9a8; font-weight: 400; }
 .highlight { color: #ffba72; }
+.error { color: #ff9288; background: #402724; }
 .ok, b { color: #8de5a9; }
 .command { margin-top: .65em; }
 .command i { display: inline-block; width: .6em; height: 1em; vertical-align: middle; background: #f6f3ea; }
@@ -267,7 +317,7 @@ onBeforeUnmount(() => {
 .browser { grid-area: browser; }
 .browser .title { position: relative; gap: .55em; }
 .host, .address { padding: .3em .65em; border-radius: .38em; background: #383838; white-space: nowrap; }
-.host { width: 9em; justify-content: space-between; }
+.host { width: 12.5em; justify-content: space-between; }
 .address { flex: 1; background: #1c1c1c; font-weight: 450; }
 .menu { position: absolute; top: 95%; left: 2em; padding: .4em; border-radius: .6em; background: #292929; z-index: 1; box-shadow: 0 6px 20px #0004; }
 .menu span { padding: .6em .9em; border-radius: .4em; }
@@ -282,6 +332,9 @@ onBeforeUnmount(() => {
 .summary strong { font-size: 1.37em; }
 .route { margin-top: .6em; color: #69655e; }
 .submit { justify-content: center; border-radius: .65em; margin-top: 1.35em; padding: .9em; color: white; background: #262520; font-weight: 700; font-size: 1.08em; }
+.failure { background: #fff3ee; }
+.warning { color: #b1331b; font-weight: 650; }
+.failure .submit { background: #a3351c; }
 .booked { background: #206248; }
 .pressed { transform: scale(.97); opacity: .88; }
 .pointer { position: absolute; left: -3px; top: -3px; width: 27px; height: 27px; opacity: 0; z-index: 2; pointer-events: none; filter: drop-shadow(0 2px 3px #1115); }
@@ -334,7 +387,11 @@ onBeforeUnmount(() => {
   }
   .chrome { padding: .5em; }
   .screen { min-width: 0; }
-  .screen:not(.selected), .chrome > svg:last-child { display: none; }
+  .chrome > svg, .screen svg:last-child { display: none; }
+  .chrome { font-size: .94em; }
+  .screen { padding: .35em .6em; }
+  .host { width: 12em; }
+  .address { padding-inline: .25em; }
   .title { height: 2.5em; font-size: .96em; }
   .viewport { overflow: hidden; margin: .4em 0; }
   .shell { padding: 0 1em; line-height: 1.3; }
@@ -355,5 +412,10 @@ onBeforeUnmount(() => {
   .caption { grid-column: 2 / -1; min-height: 2.7em; display: flex; align-items: center; }
   .controls input { grid-column: 2; width: 100%; }
   .counter { font-size: 11px; }
+}
+@container (max-width: 365px) {
+  .chrome { gap: .45em; }
+  .traffic { margin-right: .25em; }
+  .browser .title { font-size: .88em; }
 }
 </style>
