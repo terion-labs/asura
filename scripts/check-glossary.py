@@ -7,6 +7,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -124,6 +125,45 @@ def validate_glossary(
     return errors
 
 
+CJK_OR_THAI_LANGS = {"ja", "ko", "zh-Hans", "zh-Hant", "th"}
+
+
+def strip_accents(text: str) -> str:
+    return "".join(
+        ch for ch in unicodedata.normalize("NFD", text) if unicodedata.category(ch) != "Mn"
+    ).lower()
+
+
+def build_glossary_matcher(
+    term: str,
+    gloss: str,
+    lang: str,
+    stem_overrides: dict[str, str],
+) -> re.Pattern[str] | list[str]:
+    override = stem_overrides.get(f"{lang}:{term}")
+    if override:
+        return re.compile(strip_accents(override))
+    normalized = strip_accents(gloss.strip())
+    if lang in CJK_OR_THAI_LANGS:
+        return re.compile(re.escape(normalized))
+    stems: list[str] = []
+    for part in re.split(r"[\s-]+", normalized):
+        if len(part) >= 7:
+            stems.append(part[:-2])
+        elif len(part) >= 5:
+            stems.append(part[:-1])
+        elif part:
+            stems.append(part)
+    return stems
+
+
+def matches_glossary_term(text: str, matcher: re.Pattern[str] | list[str]) -> bool:
+    normalized = strip_accents(text)
+    if isinstance(matcher, re.Pattern):
+        return matcher.search(normalized) is not None
+    return all(stem in normalized for stem in matcher)
+
+
 def read_resx_entries(path: Path) -> dict[str, str]:
     root = ET.parse(path).getroot()
     return {
@@ -178,7 +218,12 @@ def check_vocabulary(
         }
         compiled_rules.append((rule["term"], en_pat, en_exc, lang_pats))
 
+    en_plain_by_key: dict[tuple[str, str], str] = {}
+    tr_plain_by_lang: dict[str, dict[tuple[str, str], str]] = {lang: {} for lang in langs}
+
     for area, en_map in en_by_area.items():
+        for key, en_val in en_map.items():
+            en_plain_by_key[(area, key)] = strip_placeholders(en_val)
         for lang in langs:
             res_path = vocab_dir / f"{area}.{lang}.resx"
             if not res_path.exists():
@@ -188,14 +233,16 @@ def check_vocabulary(
 
             for key, en_val in en_map.items():
                 entry_id = f"{area}:{key}"
-                if entry_id in allowlist or f"{entry_id}:{lang}" in allowlist:
-                    continue
                 tr_val = tr_map.get(key)
                 if tr_val is None:
                     continue
 
-                en_plain = strip_placeholders(en_val)
+                en_plain = en_plain_by_key[(area, key)]
                 tr_plain = strip_placeholders(tr_val)
+                tr_plain_by_lang[lang][(area, key)] = tr_plain
+
+                if entry_id in allowlist or f"{entry_id}:{lang}" in allowlist:
+                    continue
 
                 for term in dnt_terms:
                     if not re.search(rf"\b{re.escape(term)}\b", en_plain):
@@ -231,6 +278,38 @@ def check_vocabulary(
                                 f"{res_path.name}: {key}: rejected variant '{match.group(0)}' "
                                 f"for glossary term '{term}'"
                             )
+
+    majority_cfg = checks.get("majorityCheck")
+    if majority_cfg:
+        min_messages = int(majority_cfg.get("minMessages", 5))
+        min_ratio = float(majority_cfg.get("minRatio", 0.55))
+        term_patterns: dict[str, str] = majority_cfg.get("termPatterns", {})
+        stem_overrides: dict[str, str] = majority_cfg.get("stemOverrides", {})
+        for row in rows:
+            if row["note"].strip() == "do not translate":
+                continue
+            term = row["term"].strip()
+            pat_src = term_patterns.get(term, rf"\b{re.escape(term)}s?\b")
+            en_pat = re.compile(pat_src, re.IGNORECASE)
+            matched_keys = [k for k, en_plain in en_plain_by_key.items() if en_pat.search(en_plain)]
+            if len(matched_keys) < min_messages:
+                continue
+            for lang in langs:
+                gloss = row[lang].strip()
+                matcher = build_glossary_matcher(term, gloss, lang, stem_overrides)
+                lang_map = tr_plain_by_lang[lang]
+                hits = sum(
+                    1
+                    for k in matched_keys
+                    if k in lang_map and matches_glossary_term(lang_map[k], matcher)
+                )
+                ratio = hits / len(matched_keys)
+                if ratio < min_ratio:
+                    errors.append(
+                        f"glossary.csv: '{term}' ({lang}='{gloss}') appears in only "
+                        f"{hits}/{len(matched_keys)} ({ratio:.0%}) matching messages "
+                        f"(minimum {min_ratio:.0%})"
+                    )
 
     return errors
 

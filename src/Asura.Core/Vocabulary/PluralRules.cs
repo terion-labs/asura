@@ -3,14 +3,23 @@ using System.Globalization;
 namespace Asura.Core.Vocabulary;
 
 /// <summary>
-/// CLDR cardinal plural rules for integers, one entry per language Asura ships.
-/// A language without an entry uses <see cref="PluralCategory.Other"/> for
-/// every count, which keeps a message readable but not grammatical: add the
-/// language's rule when its translation is added.
+/// CLDR cardinal plural rules for integers and decimals, one entry per language
+/// Asura ships. A language without an entry uses <see cref="PluralCategory.Other"/>
+/// for every count, which keeps a message readable but not grammatical: add the
+/// language's rule (both integer and fractional) when its translation is added.
 /// </summary>
 public static class PluralRules
 {
-    private static readonly Func<long, PluralCategory> OtherOnly = static _ => PluralCategory.Other;
+    private readonly record struct LanguageRule(
+        Func<long, PluralCategory> Integer,
+        Func<ulong, PluralCategory> Fraction);
+
+    private static readonly Func<long, PluralCategory> IntegerOtherOnly = static _ => PluralCategory.Other;
+    private static readonly Func<ulong, PluralCategory> FractionOtherOnly = static _ => PluralCategory.Other;
+    private static readonly Func<ulong, PluralCategory> FractionZeroOrOne = static integerPart =>
+        integerPart is 0 or 1 ? PluralCategory.One : PluralCategory.Other;
+    private static readonly Func<ulong, PluralCategory> FractionMany = static _ => PluralCategory.Many;
+    private static readonly Func<ulong, PluralCategory> FractionFew = static _ => PluralCategory.Few;
 
     // https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html
     private static readonly Func<long, PluralCategory> GermanicOneOther = static count =>
@@ -101,41 +110,51 @@ public static class PluralRules
         return PluralCategory.Other;
     };
 
-    private static readonly Dictionary<string, Func<long, PluralCategory>> ByLanguage = new(StringComparer.OrdinalIgnoreCase)
+    private static readonly LanguageRule FallbackRule = new(IntegerOtherOnly, FractionOtherOnly);
+    private static readonly LanguageRule GermanicRule = new(GermanicOneOther, FractionOtherOnly);
+    private static readonly LanguageRule DanishRule = new(GermanicOneOther, FractionZeroOrOne);
+    private static readonly LanguageRule RomanceRule = new(RomanceOneManyOther, FractionOtherOnly);
+    private static readonly LanguageRule FrenchPortugueseRule = new(FrenchPortugueseOneManyOther, FractionZeroOrOne);
+    private static readonly LanguageRule EastSlavicRule = new(EastSlavic, FractionOtherOnly);
+    private static readonly LanguageRule CzechRule = new(Czech, FractionMany);
+    private static readonly LanguageRule PolishRule = new(Polish, FractionOtherOnly);
+    private static readonly LanguageRule RomanianRule = new(Romanian, FractionFew);
+
+    private static readonly Dictionary<string, LanguageRule> ByLanguage = new(StringComparer.OrdinalIgnoreCase)
     {
-        ["cs"] = Czech,
-        ["da"] = GermanicOneOther,
-        ["de"] = GermanicOneOther,
-        ["el"] = GermanicOneOther,
-        ["en"] = GermanicOneOther,
-        ["es"] = RomanceOneManyOther,
-        ["fi"] = GermanicOneOther,
-        ["fr"] = FrenchPortugueseOneManyOther,
-        ["hu"] = GermanicOneOther,
-        ["id"] = OtherOnly,
-        ["it"] = RomanceOneManyOther,
-        ["ja"] = OtherOnly,
-        ["ko"] = OtherOnly,
-        ["nb"] = GermanicOneOther,
-        ["nl"] = GermanicOneOther,
-        ["pl"] = Polish,
-        ["pt"] = FrenchPortugueseOneManyOther,
-        ["pt-BR"] = FrenchPortugueseOneManyOther,
-        ["pt-PT"] = RomanceOneManyOther,
-        ["ro"] = Romanian,
-        ["ru"] = EastSlavic,
-        ["sv"] = GermanicOneOther,
-        ["th"] = OtherOnly,
-        ["tr"] = GermanicOneOther,
-        ["uk"] = EastSlavic,
-        ["vi"] = OtherOnly,
-        ["zh"] = OtherOnly,
-        ["zh-Hans"] = OtherOnly,
-        ["zh-Hant"] = OtherOnly,
+        ["cs"] = CzechRule,
+        ["da"] = DanishRule,
+        ["de"] = GermanicRule,
+        ["el"] = GermanicRule,
+        ["en"] = GermanicRule,
+        ["es"] = RomanceRule,
+        ["fi"] = GermanicRule,
+        ["fr"] = FrenchPortugueseRule,
+        ["hu"] = GermanicRule,
+        ["id"] = FallbackRule,
+        ["it"] = RomanceRule,
+        ["ja"] = FallbackRule,
+        ["ko"] = FallbackRule,
+        ["nb"] = GermanicRule,
+        ["nl"] = GermanicRule,
+        ["pl"] = PolishRule,
+        ["pt"] = FrenchPortugueseRule,
+        ["pt-BR"] = FrenchPortugueseRule,
+        ["pt-PT"] = RomanceRule,
+        ["ro"] = RomanianRule,
+        ["ru"] = EastSlavicRule,
+        ["sv"] = GermanicRule,
+        ["th"] = FallbackRule,
+        ["tr"] = GermanicRule,
+        ["uk"] = EastSlavicRule,
+        ["vi"] = FallbackRule,
+        ["zh"] = FallbackRule,
+        ["zh-Hans"] = FallbackRule,
+        ["zh-Hant"] = FallbackRule,
     };
 
     /// <summary>The category <paramref name="count"/> takes in <paramref name="language"/>.</summary>
-    public static PluralCategory Select(CultureInfo language, long count) => For(language)(count);
+    public static PluralCategory Select(CultureInfo language, long count) => RuleFor(language).Integer(count);
 
     /// <summary>
     /// The CLDR cardinal plural category for a numeric value formatted with
@@ -149,46 +168,19 @@ public static class PluralRules
             return PluralCategory.Other;
         }
 
+        var rule = RuleFor(language);
         var invariant = Math.Abs(value).ToString("0.###", CultureInfo.InvariantCulture);
         var dot = invariant.IndexOf('.', StringComparison.Ordinal);
         if (dot < 0)
         {
             return long.TryParse(invariant, NumberStyles.None, CultureInfo.InvariantCulture, out var integer)
-                ? Select(language, integer)
+                ? rule.Integer(integer)
                 : PluralCategory.Other;
         }
 
-        for (var culture = language; culture.Name.Length > 0; culture = culture.Parent)
-        {
-            if (string.Equals(culture.Name, "pt-PT", StringComparison.OrdinalIgnoreCase))
-            {
-                return PluralCategory.Other;
-            }
-
-            if (string.Equals(culture.Name, "cs", StringComparison.OrdinalIgnoreCase))
-            {
-                return PluralCategory.Many;
-            }
-
-            if (string.Equals(culture.Name, "ro", StringComparison.OrdinalIgnoreCase))
-            {
-                return PluralCategory.Few;
-            }
-
-            if (string.Equals(culture.Name, "fr", StringComparison.OrdinalIgnoreCase)
-                || string.Equals(culture.Name, "pt", StringComparison.OrdinalIgnoreCase)
-                || string.Equals(culture.Name, "pt-BR", StringComparison.OrdinalIgnoreCase))
-            {
-                return invariant[..dot] is "0" or "1" ? PluralCategory.One : PluralCategory.Other;
-            }
-
-            if (ByLanguage.ContainsKey(culture.Name))
-            {
-                return PluralCategory.Other;
-            }
-        }
-
-        return PluralCategory.Other;
+        return ulong.TryParse(invariant.AsSpan(0, dot), NumberStyles.None, CultureInfo.InvariantCulture, out var intPart)
+            ? rule.Fraction(intPart)
+            : PluralCategory.Other;
     }
 
     /// <summary>The CLDR plural keyword (<c>one</c>, <c>few</c>, <c>many</c>, <c>other</c>, …) for <paramref name="value"/> in <paramref name="language"/>.</summary>
@@ -217,8 +209,10 @@ public static class PluralRules
         return false;
     }
 
-    /// <summary>The rule of <paramref name="language"/> or the nearest parent culture that has one.</summary>
-    internal static Func<long, PluralCategory> For(CultureInfo language)
+    /// <summary>The integer rule of <paramref name="language"/> or the nearest parent culture that has one.</summary>
+    internal static Func<long, PluralCategory> For(CultureInfo language) => RuleFor(language).Integer;
+
+    private static LanguageRule RuleFor(CultureInfo language)
     {
         ArgumentNullException.ThrowIfNull(language);
         for (var culture = language; culture.Name.Length > 0; culture = culture.Parent)
@@ -229,7 +223,7 @@ public static class PluralRules
             }
         }
 
-        return OtherOnly;
+        return FallbackRule;
     }
 
     private static ulong Abs(long count) =>

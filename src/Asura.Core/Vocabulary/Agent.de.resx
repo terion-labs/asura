@@ -199,7 +199,7 @@
     <value>Vollzugriff</value>
   </data>
   <data name="ApprovalModeFullAccessTooltip" xml:space="preserve">
-    <value>Den Agenten für den Rest dieser Ausführung ohne Rückfrage handeln lassen</value>
+    <value>Den Agenten für den Rest dieses Laufs ohne Rückfrage handeln lassen</value>
   </data>
   <data name="ApprovalPermissionLabel" xml:space="preserve">
     <value>Berechtigung</value>
@@ -286,10 +286,10 @@
     <value>Alle Anhänge zusammen dürfen nicht größer als 200 MiB sein. Entfernen Sie einige und versuchen Sie es erneut.</value>
   </data>
   <data name="AttachmentWaitForRun" xml:space="preserve">
-    <value>Warten Sie, bis die aktuelle Ausführung abgeschlossen ist, bevor Sie Dateien anhängen.</value>
+    <value>Warten Sie, bis der aktuelle Lauf abgeschlossen ist, bevor Sie Dateien anhängen.</value>
   </data>
   <data name="AttachmentWaitForRunImages" xml:space="preserve">
-    <value>Warten Sie, bis die aktuelle Ausführung abgeschlossen ist, oder stoppen Sie sie, bevor Sie Bilder anhängen.</value>
+    <value>Warten Sie, bis der aktuelle Lauf abgeschlossen ist, oder stoppen Sie ihn, bevor Sie Bilder anhängen.</value>
   </data>
   <data name="AuditAccessEnds" xml:space="preserve">
     <value>Zugriff endet {time}</value>
@@ -373,7 +373,7 @@
     <value>Es werden nur die Aktionen aufgezeichnet. Sensible Inhalte werden nicht angezeigt.</value>
   </data>
   <data name="AuditReadFailed" xml:space="preserve">
-    <value>Asura konnte die aufgezeichneten Aktionen dieser Ausführung nicht lesen, daher werden sie ausgeblendet.</value>
+    <value>Asura konnte die aufgezeichneten Aktionen dieses Laufs nicht lesen, daher werden sie ausgeblendet.</value>
   </data>
   <data name="AuditRefreshName" xml:space="preserve">
     <value>Aufgezeichnete Agentenaktionen aktualisieren</value>
@@ -607,7 +607,7 @@
     <value>Dateiinhalte und Pfade durchsuchen.</value>
   </data>
   <data name="CapabilityDescriptionSecretUse" xml:space="preserve">
-    <value>Genehmigte Secret-Referenzen für Tools auflösen.</value>
+    <value>Genehmigte Geheimnisreferenzen für Tools auflösen.</value>
   </data>
   <data name="CapabilityDescriptionSystemData" xml:space="preserve">
     <value>Aggregierte lokale Systemstatistiken lesen.</value>
@@ -640,13 +640,13 @@
     <value>Dateien bearbeiten</value>
   </data>
   <data name="CapabilityEnableAskButton" xml:space="preserve">
-    <value>„Nachfragen“ für diese Ausführung aktivieren</value>
+    <value>„Nachfragen“ für diesen Lauf aktivieren</value>
   </data>
   <data name="CapabilityEnableAskHelp" xml:space="preserve">
-    <value>Ändert diese Fähigkeit für die aktuelle Ausführung von „Aus“ auf „Nachfragen“, ohne eine Aktion zu genehmigen</value>
+    <value>Ändert diese Fähigkeit für den aktuellen Lauf von „Aus“ auf „Nachfragen“, ohne eine Aktion zu genehmigen</value>
   </data>
   <data name="CapabilityEnableAskName" xml:space="preserve">
-    <value>„Nachfragen“ für diese Fähigkeit für diese Ausführung aktivieren</value>
+    <value>„Nachfragen“ für diese Fähigkeit für diesen Lauf aktivieren</value>
   </data>
   <data name="CapabilityGitData" xml:space="preserve">
     <value>Git-Daten</value>
@@ -700,7 +700,7 @@
     <value>Berechtigungsanfrage</value>
   </data>
   <data name="CapabilityRequestName" xml:space="preserve">
-    <value>Fähigkeitsanfrage des KI-Agenten · {title} · Aus zu Nachfragen für diese Ausführung · Ziel {target} · läuft ab: {time}</value>
+    <value>Fähigkeitsanfrage des KI-Agenten · {title} · Aus zu Nachfragen für diesen Lauf · Ziel {target} · läuft ab: {time}</value>
   </data>
   <data name="CapabilityRunCommands" xml:space="preserve">
     <value>Befehle ausführen</value>
@@ -709,7 +709,7 @@
     <value>Suchen</value>
   </data>
   <data name="CapabilitySecretUse" xml:space="preserve">
-    <value>Secret-Verwendung</value>
+    <value>Geheimnisverwendung</value>
   </data>
   <data name="CapabilitySystemData" xml:space="preserve">
     <value>Systemdaten</value>
@@ -751,16 +751,16 @@
     <value>Agenten-Sitzung leeren</value>
   </data>
   <data name="ClearFailedRunButton" xml:space="preserve">
-    <value>Fehlgeschlagene Ausführung verwerfen</value>
+    <value>Fehlgeschlagenen Lauf verwerfen</value>
   </data>
   <data name="ClearFailedRunHelp" xml:space="preserve">
-    <value>Verwirft diese Ausführung, damit Sie die Nachricht erneut senden können.</value>
+    <value>Verwirft diesen Lauf, damit Sie die Nachricht erneut senden können.</value>
   </data>
   <data name="ClearFailedRunName" xml:space="preserve">
-    <value>Fehlgeschlagene Ausführung des KI-Agenten verwerfen</value>
+    <value>Fehlgeschlagenen Lauf des KI-Agenten verwerfen</value>
   </data>
   <data name="ClearWhileWorking" xml:space="preserve">
-    <value>Sie können die Ausführung nicht verwerfen, während der Agent arbeitet. Stoppen Sie ihn zuerst.</value>
+    <value>Sie können den Lauf nicht verwerfen, während der Agent arbeitet. Stoppen Sie ihn zuerst.</value>
   </data>
   <data name="CloseImagePreview" xml:space="preserve">
     <value>Bildvorschau schließen</value>
@@ -775,7 +775,7 @@
     <value>Jetzt komprimieren</value>
   </data>
   <data name="CompactUnavailableBusy" xml:space="preserve">
-    <value>Sie können komprimieren, sobald der Agent diese Ausführung abgeschlossen hat.</value>
+    <value>Sie können komprimieren, sobald der Agent diesen Lauf abgeschlossen hat.</value>
   </data>
   <data name="CompactUnavailableTooShort" xml:space="preserve">
     <value>Die Unterhaltung ist noch nicht lang genug zum Komprimieren.</value>
@@ -934,10 +934,10 @@
     <value>Asura konnte die gespeicherte Unterhaltung nicht löschen. Versuchen Sie es erneut.</value>
   </data>
   <data name="DeleteConversationHelp" xml:space="preserve">
-    <value>Löscht nach Ihrer Bestätigung die gespeicherte Unterhaltung zusammen mit ihrer fehlgeschlagenen Ausführung.</value>
+    <value>Löscht nach Ihrer Bestätigung die gespeicherte Unterhaltung zusammen mit ihrem fehlgeschlagenen Lauf.</value>
   </data>
   <data name="DeleteConversationWithFailedRunName" xml:space="preserve">
-    <value>Unterhaltung „{title}“ mit ihrer fehlgeschlagenen Ausführung löschen</value>
+    <value>Unterhaltung „{title}“ mit ihrem fehlgeschlagenen Lauf löschen</value>
   </data>
   <data name="DesktopAccessAccessNotGranted" xml:space="preserve">
     <value>Zugriff nicht erteilt</value>
@@ -1093,7 +1093,7 @@
     <value>{runs, plural, one {# Ausführung} other {# Ausführungen}} · {days, plural, one {# Tag} other {# Tage}}</value>
   </data>
   <data name="HistoryRetentionEffect" xml:space="preserve">
-    <value>Durch Anwenden dieser Einstellung werden ältere gespeicherte Unterhaltungen sofort entfernt, die außerhalb von {runs, plural, one {# Ausführung} other {# Ausführungen}} oder {days, plural, one {# Tag} other {# Tagen}} liegen. Die aktuell aktive Ausführung ist geschützt.</value>
+    <value>Durch Anwenden dieser Einstellung werden ältere gespeicherte Unterhaltungen sofort entfernt, die außerhalb von {runs, plural, one {# Lauf} other {# Läufen}} oder {days, plural, one {# Tag} other {# Tagen}} liegen. Der aktuell aktive Lauf ist geschützt.</value>
   </data>
   <data name="HistoryRetentionExtended" xml:space="preserve">
     <value>Erweitert</value>
@@ -1438,10 +1438,10 @@
     <value>Wählen Sie einen Namen für die Umgebungsvariable und die zu verwendende gespeicherte Anmeldeinformation.</value>
   </data>
   <data name="McpEnvironmentReferenceField" xml:space="preserve">
-    <value>Secret-Referenz der Umgebungsbindung {position, number}</value>
+    <value>Geheimnisreferenz der Umgebungsbindung {position, number}</value>
   </data>
   <data name="McpEnvironmentReferenceRequired" xml:space="preserve">
-    <value>Eine Secret-Referenz für die Umgebung ist erforderlich.</value>
+    <value>Eine Geheimnisreferenz für die Umgebung ist erforderlich.</value>
   </data>
   <data name="McpEnvironmentRemove" xml:space="preserve">
     <value>Umgebungsbindung {position, number} entfernen</value>
@@ -1480,10 +1480,10 @@
     <value>Der HTTP-Header-Name ist erforderlich.</value>
   </data>
   <data name="McpHeaderReferenceField" xml:space="preserve">
-    <value>Secret-Referenz der HTTP-Header-Bindung {position, number}</value>
+    <value>Geheimnisreferenz der HTTP-Header-Bindung {position, number}</value>
   </data>
   <data name="McpHeaderReferenceRequired" xml:space="preserve">
-    <value>Eine Secret-Referenz für den HTTP-Header ist erforderlich.</value>
+    <value>Eine Geheimnisreferenz für den HTTP-Header ist erforderlich.</value>
   </data>
   <data name="McpHeaderRemove" xml:space="preserve">
     <value>HTTP-Header-Bindung {position, number} entfernen</value>
@@ -3325,13 +3325,13 @@
     <value>{count, plural, one {# Terminal ausgewählt. Die Auswahl wird beim Start des Laufs gesperrt.} other {# Terminals ausgewählt. Die Auswahl wird beim Start des Laufs gesperrt.}}</value>
   </data>
   <data name="SecretsPreviouslySent" xml:space="preserve">
-    <value>Klartext-Secrets wurden zuvor an {destination} gesendet.</value>
+    <value>Klartext-Geheimnisse wurden zuvor an {destination} gesendet.</value>
   </data>
   <data name="SecretsWillBeSent" xml:space="preserve">
-    <value>Die Secrets dieser Nachricht werden bei der nächsten Anfrage an {destination} gesendet. Klicken Sie, um sie verborgen zu halten.</value>
+    <value>Die Geheimnisse dieser Nachricht werden bei der nächsten Anfrage an {destination} gesendet. Klicken Sie, um sie verborgen zu halten.</value>
   </data>
   <data name="SecretsWillStayHidden" xml:space="preserve">
-    <value>Die Secrets dieser Nachricht bleiben bei der nächsten Anfrage verborgen. Klicken Sie, um sie einmalig zu senden.</value>
+    <value>Die Geheimnisse dieser Nachricht bleiben bei der nächsten Anfrage verborgen. Klicken Sie, um sie einmalig zu senden.</value>
   </data>
   <data name="SelectedProviderFallback" xml:space="preserve">
     <value>den ausgewählten Anbieter</value>
@@ -3346,16 +3346,16 @@
     <value>Prompt an KI-Agenten senden</value>
   </data>
   <data name="SendRawSecretsCheckBox" xml:space="preserve">
-    <value>Klartext-Secrets senden</value>
+    <value>Klartext-Geheimnisse senden</value>
   </data>
   <data name="SendRawSecretsExplanation" xml:space="preserve">
-    <value>Secrets in dieser neuen Nachricht an {provider} / {model} senden. Wird nach dem Senden deaktiviert. Verwenden Sie die Schloss-Schaltfläche einer Nachricht, um deren Secrets bei der nächsten Anfrage zu senden. Das Einblenden eines Secrets zeigt es nur lokal an.</value>
+    <value>Geheimnisse in dieser neuen Nachricht an {provider} / {model} senden. Wird nach dem Senden deaktiviert. Verwenden Sie die Schloss-Schaltfläche einer Nachricht, um deren Geheimnisse bei der nächsten Anfrage zu senden. Das Einblenden eines Geheimnisses zeigt es nur lokal an.</value>
   </data>
   <data name="SendRawSecretsHelpOff" xml:space="preserve">
-    <value>Secrets in dieser Nachricht bleiben vor dem Modell verborgen.</value>
+    <value>Geheimnisse in dieser Nachricht bleiben vor dem Modell verborgen.</value>
   </data>
   <data name="SendRawSecretsHelpOn" xml:space="preserve">
-    <value>Secrets in dieser Nachricht werden an {provider} / {model} gesendet. Wird nach dem Senden deaktiviert.</value>
+    <value>Geheimnisse in dieser Nachricht werden an {provider} / {model} gesendet. Wird nach dem Senden deaktiviert.</value>
   </data>
   <data name="ServiceTierComboName" xml:space="preserve">
     <value>KI-Servicestufe</value>

@@ -262,7 +262,7 @@
     <value>Zastosować i wyczyścić historię agenta?</value>
   </data>
   <data name="ConfirmAgentRetentionNotice" xml:space="preserve">
-    <value>Zapisane rozmowy i rejestry ich aktywności wykraczające poza nowy limit są usuwane od razu. Trwające uruchomienie zostaje zachowane. Eksporty nigdy nie zawierają promptów ani zawartości narzędzi.</value>
+    <value>Zapisane rozmowy i rejestry ich aktywności wykraczające poza nowy limit są usuwane od razu. Trwający przebieg zostaje zachowany. Eksporty nigdy nie zawierają promptów ani zawartości narzędzi.</value>
   </data>
   <data name="ConfirmAgentTabAccessibleName" xml:space="preserve">
     <value>Zezwól agentowi na używanie tej otwartej karty</value>
@@ -640,7 +640,7 @@
     <value>Wyczyścić zapisane dane odzyskiwania po awarii?</value>
   </data>
   <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
-    <value>Zapisane połączenia, ekrany, przestrzenie robocze, sekrety, historia sesji, aktywne sesje oraz migawka odzyskiwania bieżącego uruchomienia nie zostaną naruszone.</value>
+    <value>Zapisane połączenia, ekrany, przestrzenie robocze, sekrety, historia sesji, aktywne sesje oraz migawka odzyskiwania bieżącego przebiegu nie zostaną naruszone.</value>
   </data>
   <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
     <value>Potwierdź ponowne utworzenie środowiska przestrzeni roboczej</value>
@@ -1832,7 +1832,7 @@ Uruchamia automatycznie:
     <value>Agent w przestrzeni „{workspace}” zatrzymał się z błędem. Otwórz panel agenta, aby zobaczyć szczegóły.</value>
   </data>
   <data name="MainAgentRunFailedTitle" xml:space="preserve">
-    <value>Uruchomienie agenta nie powiodło się</value>
+    <value>Przebieg agenta nie powiódł się</value>
   </data>
   <data name="MainAgentRunning" xml:space="preserve">
     <value>Działa</value>
@@ -2744,7 +2744,7 @@ Uruchamia automatycznie:
     <value>Wyczyść migawkę</value>
   </data>
   <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
-    <value>{count, plural, one {# migawka z jednego poprzedniego uruchomienia zostanie trwale usunięta.} few {# migawki z jednego poprzedniego uruchomienia zostaną trwale usunięte.} many {# migawek z jednego poprzedniego uruchomienia zostanie trwale usuniętych.} other {# migawek z jednego poprzedniego uruchomienia zostanie trwale usuniętych.}}</value>
+    <value>{count, plural, one {# migawka z jednego poprzedniego przebiegu zostanie trwale usunięta.} few {# migawki z jednego poprzedniego przebiegu zostaną trwale usunięte.} many {# migawek z jednego poprzedniego przebiegu zostanie trwale usuniętych.} other {# migawek z jednego poprzedniego przebiegu zostanie trwale usuniętych.}}</value>
   </data>
   <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
     <value>Wyczyścić tę migawkę odzyskiwania?</value>
@@ -2762,22 +2762,22 @@ Uruchamia automatycznie:
     <value>Przejrzyj migawki odzyskiwania z poprzednich uruchomień.</value>
   </data>
   <data name="RecoveryEmptyBody" xml:space="preserve">
-    <value>Własna migawka bieżącego uruchomienia jest chroniona, dlatego nie znajduje się na liście.</value>
+    <value>Własna migawka bieżącego przebiegu jest chroniona, dlatego nie znajduje się na liście.</value>
   </data>
   <data name="RecoveryEmptyHeading" xml:space="preserve">
     <value>Brak migawek z wcześniejszych uruchomień</value>
   </data>
   <data name="RecoveryFootnote" xml:space="preserve">
-    <value>Asura przechowuje te dane, aby ponownie otworzyć Twoją pracę po awarii. Własna migawka bieżącego uruchomienia nie jest wyświetlana na liście.</value>
+    <value>Asura przechowuje te dane, aby ponownie otworzyć Twoją pracę po awarii. Własna migawka bieżącego przebiegu nie jest wyświetlana na liście.</value>
   </data>
   <data name="RecoveryHeading" xml:space="preserve">
     <value>Dane odzyskiwania po awarii</value>
   </data>
   <data name="RecoveryInventory" xml:space="preserve">
-    <value>{snapshots, plural, one {# migawka} few {# migawki} many {# migawek} other {# migawek}} z {runs, plural, one {# poprzedniego uruchomienia} few {# poprzednich uruchomień} many {# poprzednich uruchomień} other {# poprzednich uruchomień}}.</value>
+    <value>{snapshots, plural, one {# migawka} few {# migawki} many {# migawek} other {# migawek}} z {runs, plural, one {# poprzedniego przebiegu} few {# poprzednich przebiegów} many {# poprzednich przebiegów} other {# poprzednich przebiegów}}.</value>
   </data>
   <data name="RecoveryInventoryPartial" xml:space="preserve">
-    <value>Wyświetlono {snapshots, plural, one {# migawkę} few {# migawki} many {# migawek} other {# migawek}} z {runs, plural, one {# najnowszego poprzedniego uruchomienia} few {# najnowszych poprzednich uruchomień} many {# najnowszych poprzednich uruchomień} other {# najnowszych poprzednich uruchomień}}. Starsze uruchomienia odzyskiwania są również przechowywane.</value>
+    <value>Wyświetlono {snapshots, plural, one {# migawkę} few {# migawki} many {# migawek} other {# migawek}} z {runs, plural, one {# najnowszego poprzedniego przebiegu} few {# najnowszych poprzednich przebiegów} many {# najnowszych poprzednich przebiegów} other {# najnowszych poprzednich przebiegów}}. Starsze przebiegi odzyskiwania są również przechowywane.</value>
   </data>
   <data name="RecoveryLoadFailed" xml:space="preserve">
     <value>Asura nie mogła wczytać szczegółów dotyczących danych odzyskiwania po awarii. Spróbuj ponownie.</value>
@@ -2789,7 +2789,7 @@ Uruchamia automatycznie:
     <value>Nie udało się wczytać migawek odzyskiwania</value>
   </data>
   <data name="RecoveryLoadingBody" xml:space="preserve">
-    <value>Własna migawka bieżącego uruchomienia pozostaje chroniona podczas wczytywania wcześniejszych.</value>
+    <value>Własna migawka bieżącego przebiegu pozostaje chroniona podczas wczytywania wcześniejszych.</value>
   </data>
   <data name="RecoveryLoadingHeading" xml:space="preserve">
     <value>Wczytywanie migawek odzyskiwania…</value>

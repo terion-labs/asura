@@ -244,7 +244,7 @@
     <value>La ruta predeterminada ya no está disponible.</value>
   </data>
   <data name="DefaultRouteWithKillSwitch" xml:space="preserve">
-    <value>{name}, con el interruptor de corte activado.</value>
+    <value>{name}, con el interruptor de desconexión activado.</value>
   </data>
   <data name="DefaultWorkspaceDescription" xml:space="preserve">
     <value>Un espacio de trabajo de Asura.</value>
@@ -586,13 +586,13 @@
     <value>Aislamiento</value>
   </data>
   <data name="EditorKillSwitchAccessibleName" xml:space="preserve">
-    <value>Interruptor de corte del espacio de trabajo</value>
+    <value>Interruptor de desconexión del espacio de trabajo</value>
   </data>
   <data name="EditorKillSwitchDescription" xml:space="preserve">
     <value>Bloquea el tráfico enrutado si la ruta falla en lugar de conectarse directamente. Un espacio de trabajo aislado obliga a todos los programas a cumplirlo; otros programas pueden ignorar la configuración del proxy.</value>
   </data>
   <data name="EditorKillSwitchLabel" xml:space="preserve">
-    <value>Interruptor de corte</value>
+    <value>Interruptor de desconexión</value>
   </data>
   <data name="EditorKubernetesConnectionLabel" xml:space="preserve">
     <value>Conexión de Kubernetes</value>
@@ -2971,10 +2971,10 @@
     <value>Nuevo espacio de trabajo…</value>
   </data>
   <data name="ViewNoWorkspace" xml:space="preserve">
-    <value>Abre un espacio de trabajo desde el lanzador.</value>
+    <value>Abre un espacio de trabajo desde el iniciador.</value>
   </data>
   <data name="ViewOpenLauncher" xml:space="preserve">
-    <value>Abrir lanzador</value>
+    <value>Abrir iniciador</value>
   </data>
   <data name="ViewOpenTransfers" xml:space="preserve">
     <value>Abrir el administrador de transferencias</value>

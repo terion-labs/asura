@@ -247,16 +247,16 @@
     <value>เปิด</value>
   </data>
   <data name="PanelCount" xml:space="preserve">
-    <value>{count, plural, other {# แผง}}</value>
+    <value>{count, plural, other {# พาเนล}}</value>
   </data>
   <data name="PanelCountInSentence" xml:space="preserve">
-    <value>{count, plural, =0 {ไม่มีแผง} other {# แผง}}</value>
+    <value>{count, plural, =0 {ไม่มีพาเนล} other {# พาเนล}}</value>
   </data>
   <data name="PanelCountOfKind" xml:space="preserve">
-    <value>{kind, select, Terminal {{count, plural, other {แผง Terminal # แผง}}} Browser {{count, plural, other {แผง Browser # แผง}}} FileViewer {{count, plural, other {แผง Files # แผง}}} Statistics {{count, plural, other {แผง Statistics # แผง}}} ProcessMonitor {{count, plural, other {แผง Processes # แผง}}} DatabaseViewer {{count, plural, other {แผง Database # แผง}}} Docker {{count, plural, other {แผง Docker # แผง}}} Kubernetes {{count, plural, other {แผง Kubernetes # แผง}}} Git {{count, plural, other {แผง Git # แผง}}} other {{count, plural, other {# แผง}}}}</value>
+    <value>{kind, select, Terminal {{count, plural, other {พาเนล Terminal # พาเนล}}} Browser {{count, plural, other {พาเนล Browser # พาเนล}}} FileViewer {{count, plural, other {พาเนล Files # พาเนล}}} Statistics {{count, plural, other {พาเนล Statistics # พาเนล}}} ProcessMonitor {{count, plural, other {พาเนล Processes # พาเนล}}} DatabaseViewer {{count, plural, other {พาเนล Database # พาเนล}}} Docker {{count, plural, other {พาเนล Docker # พาเนล}}} Kubernetes {{count, plural, other {พาเนล Kubernetes # พาเนล}}} Git {{count, plural, other {พาเนล Git # พาเนล}}} other {{count, plural, other {# พาเนล}}}}</value>
   </data>
   <data name="PanelCountOrNone" xml:space="preserve">
-    <value>{count, plural, =0 {ไม่มีแผง} other {# แผง}}</value>
+    <value>{count, plural, =0 {ไม่มีพาเนล} other {# พาเนล}}</value>
   </data>
   <data name="Password" xml:space="preserve">
     <value>รหัสผ่าน</value>

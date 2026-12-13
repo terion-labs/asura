@@ -322,7 +322,7 @@
     <value>取消移除遠端</value>
   </data>
   <data name="ConfirmCancelGitTrustAccessibleName" xml:space="preserve">
-    <value>取消信任存放庫</value>
+    <value>取消信任儲存庫</value>
   </data>
   <data name="ConfirmCancelHistoryClearAccessibleName" xml:space="preserve">
     <value>取消清除歷史紀錄</value>
@@ -352,7 +352,7 @@
     <value>目前：{files}，{size}。開始清除時，此類別中的所有檔案都將從 Asura 的儲存資料夾中永久刪除。</value>
   </data>
   <data name="ConfirmClearArtifactNotice" xml:space="preserve">
-    <value>已儲存的工作區、畫面、連線、密鑰、歷史紀錄、復原快照、終端機內容、系統管理的資料以及使用中的工作階段均不會受到影響。</value>
+    <value>已儲存的工作區、畫面、連線、機密、歷史紀錄、復原快照、終端機內容、系統管理的資料以及使用中的工作階段均不會受到影響。</value>
   </data>
   <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
     <value>確認清除 Asura 應用程式管理的快取</value>
@@ -556,7 +556,7 @@
     <value>移除遠端</value>
   </data>
   <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
-    <value>該遠端及其遠端追蹤分支將會從此存放庫中移除。</value>
+    <value>該遠端及其遠端追蹤分支將會從此儲存庫中移除。</value>
   </data>
   <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
     <value>要移除遠端「{name}」嗎？</value>
@@ -565,19 +565,19 @@
     <value>遠端伺服器本身不會受到任何更動；重新新增該遠端即可還原。</value>
   </data>
   <data name="ConfirmGitTrustAccessibleName" xml:space="preserve">
-    <value>確認信任存放庫</value>
+    <value>確認信任儲存庫</value>
   </data>
   <data name="ConfirmGitTrustButton" xml:space="preserve">
-    <value>信任存放庫</value>
+    <value>信任儲存庫</value>
   </data>
   <data name="ConfirmGitTrustDetail" xml:space="preserve">
     <value>「{path}」的所有者與此連線登入的使用者不同，因此 Git 拒絕開啟。Asura 會為該機器上已登入的使用者執行 git config --global --add safe.directory {path}。</value>
   </data>
   <data name="ConfirmGitTrustHeading" xml:space="preserve">
-    <value>要信任此存放庫嗎？</value>
+    <value>要信任此儲存庫嗎？</value>
   </data>
   <data name="ConfirmGitTrustNotice" xml:space="preserve">
-    <value>之後 Git 將會信任此存放庫的本機設定。請僅信任由您控制的存放庫。</value>
+    <value>之後 Git 將會信任此儲存庫的本機設定。請僅信任由您控制的儲存庫。</value>
   </data>
   <data name="ConfirmHistoryClearAccessibleName" xml:space="preserve">
     <value>確認清除歷史紀錄</value>
@@ -640,7 +640,7 @@
     <value>要清除已儲存的當機復原資料嗎？</value>
   </data>
   <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
-    <value>已儲存的連線、畫面、工作區、密鑰、工作階段歷史紀錄、使用中的工作階段，以及本次執行的復原快照均不會受到影響。</value>
+    <value>已儲存的連線、畫面、工作區、機密、工作階段歷史紀錄、使用中的工作階段，以及本次執行的復原快照均不會受到影響。</value>
   </data>
   <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
     <value>確認重建工作區環境</value>
@@ -766,7 +766,7 @@
     <value>已將連結的本機畫面擷取為獨立快照。其資料庫工作階段需要重新連線，且不再隨原始已儲存畫面的更新而變動。</value>
   </data>
   <data name="DefinitionBundleMcpServerDisabled" xml:space="preserve">
-    <value>已停用匯入的 MCP 伺服器。開啟前，請先在「設定」中檢視其程式、引數、密鑰與允許的工具。</value>
+    <value>已停用匯入的 MCP 伺服器。開啟前，請先在「設定」中檢視其程式、引數、機密與允許的工具。</value>
   </data>
   <data name="DefinitionBundleModeRefused" xml:space="preserve">
     <value>Asura 無法以該方式匯入此檔案。</value>
@@ -934,7 +934,7 @@
     <value>您的設定已匯入，但 Asura 無法重新整理清單。</value>
   </data>
   <data name="DefinitionImportReplaceHint" xml:space="preserve">
-    <value>符合的項目將會一次全部取代。匯入內容絕不會包含密鑰值：AI 憑證將保持未指派狀態，且 AI 供應商與 MCP 伺服器在您檢視前會維持關閉。</value>
+    <value>符合的項目將會一次全部取代。匯入內容絕不會包含機密值：AI 憑證將保持未指派狀態，且 AI 提供者與 MCP 伺服器在您檢視前會維持關閉。</value>
   </data>
   <data name="DefinitionImportReplaceMatching" xml:space="preserve">
     <value>取代符合的項目</value>
@@ -1018,7 +1018,7 @@
     <value>請輸入名稱。</value>
   </data>
   <data name="DefinitionItemHasSecret" xml:space="preserve">
-    <value>有個項目包含密鑰資料，Asura 絕不會匯入或匯出此類資料。</value>
+    <value>有個項目包含機密資料，Asura 絕不會匯入或匯出此類資料。</value>
   </data>
   <data name="DefinitionItemKeymapUnusable" xml:space="preserve">
     <value>此按鍵對應包含此版本 Asura 無法使用的快捷鍵或基礎按鍵對應。</value>
@@ -2519,10 +2519,10 @@
     <value>將「{name}」開啟為</value>
   </data>
   <data name="OpenFolderAsNotRepository" xml:space="preserve">
-    <value>不在 Git 存放庫中</value>
+    <value>不在 Git 儲存庫中</value>
   </data>
   <data name="OpenFolderAsRepositoryAt" xml:space="preserve">
-    <value>位於 {path} 的存放庫</value>
+    <value>位於 {path} 的儲存庫</value>
   </data>
   <data name="OpenFolderAsTerminalDescription" xml:space="preserve">
     <value>在此資料夾中開啟 Shell</value>
@@ -2540,7 +2540,7 @@
     <value>開啟資料夾前，請先開啟工作區。</value>
   </data>
   <data name="OpenFolderNotRepository" xml:space="preserve">
-    <value>{path} 不在 Git 存放庫中。</value>
+    <value>{path} 不在 Git 儲存庫中。</value>
   </data>
   <data name="PaletteCloseName" xml:space="preserve">
     <value>關閉指令面板</value>
@@ -2963,7 +2963,7 @@
     <value>無法開啟工作區。請再試一次，或使用獨立的復原工作區。</value>
   </data>
   <data name="StartupWorkspaceHasSavedData" xml:space="preserve">
-    <value>此工作區已有儲存的資料。請還原其原本的密鑰儲存區或本機保管庫標頭，然後重新開啟 Asura。</value>
+    <value>此工作區已有儲存的資料。請還原其原本的機密儲存區或本機保管庫標頭，然後重新開啟 Asura。</value>
   </data>
   <data name="StartupWorkspaceStoppedDetail" xml:space="preserve">
     <value>工作區意外停止。已保留您儲存的設定檔。</value>

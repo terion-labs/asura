@@ -37,13 +37,13 @@
     <value>Εγγενής απόδοση τερματικού και ενσωμάτωση κελύφους</value>
   </data>
   <data name="ActivePanelNotTerminal" xml:space="preserve">
-    <value>Το ενεργό πλαίσιο δεν δέχεται είσοδο τερματικού.</value>
+    <value>Ο ενεργός πίνακας δεν δέχεται είσοδο τερματικού.</value>
   </data>
   <data name="ActivePanelNotTerminalShort" xml:space="preserve">
-    <value>Το ενεργό πλαίσιο δεν είναι τερματικό.</value>
+    <value>Ο ενεργός πίνακας δεν είναι τερματικό.</value>
   </data>
   <data name="AddPanelNoTab" xml:space="preserve">
-    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε ένα πλαίσιο.</value>
+    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε έναν πίνακα.</value>
   </data>
   <data name="AppMenuQuit" xml:space="preserve">
     <value>Έξοδος από το {app}</value>
@@ -187,7 +187,7 @@
     <value>Kubernetes</value>
   </data>
   <data name="CommandCategoryPanels" xml:space="preserve">
-    <value>Πλαίσια</value>
+    <value>Πίνακες</value>
   </data>
   <data name="CommandCategoryProcesses" xml:space="preserve">
     <value>Διεργασίες</value>
@@ -712,7 +712,7 @@
     <value>Είστε βέβαιοι;</value>
   </data>
   <data name="DatabaseDiscardManyMessage" xml:space="preserve">
-    <value>{count, plural, one {Οι μη αποθηκευμένες αλλαγές γραμμών σε # πλαίσιο βάσης δεδομένων θα χαθούν.} other {Οι μη αποθηκευμένες αλλαγές γραμμών σε # πλαίσια βάσης δεδομένων θα χαθούν.}}</value>
+    <value>{count, plural, one {Οι μη αποθηκευμένες αλλαγές γραμμών σε # πίνακα βάσης δεδομένων θα χαθούν.} other {Οι μη αποθηκευμένες αλλαγές γραμμών σε # πίνακες βάσης δεδομένων θα χαθούν.}}</value>
   </data>
   <data name="DatabaseDiscardOneMessage" xml:space="preserve">
     <value>Οι μη αποθηκευμένες αλλαγές γραμμών στο {name} θα χαθούν.</value>
@@ -760,7 +760,7 @@
     <value>Το εισαγόμενο προφίλ Kubernetes απενεργοποιήθηκε· τα διαχειριζόμενα διαπιστευτήρια και η εμπιστοσύνη εκτελέσιμων αποσυνδέθηκαν. Ελέγξτε το συνδεδεμένο αρχείο, το ρητό context και το βοηθητικό πρόγραμμα διαπιστευτηρίων πριν συνδεθείτε.</value>
   </data>
   <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
-    <value>Ένας παλαιού τύπου προορισμός βάσης δεδομένων δεν μπορεί να ελεγχθεί για ασφαλή εξαγωγή. Ανοίξτε και επανασυνδέστε αυτό το πλαίσιο πριν από την εξαγωγή· δεν δημιουργήθηκε καμία εξαγωγή.</value>
+    <value>Ένας παλαιού τύπου προορισμός βάσης δεδομένων δεν μπορεί να ελεγχθεί για ασφαλή εξαγωγή. Ανοίξτε και επανασυνδέστε αυτόν τον πίνακα πριν από την εξαγωγή· δεν δημιουργήθηκε καμία εξαγωγή.</value>
   </data>
   <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
     <value>Μια συνδεδεμένη τοπική οθόνη καταγράφηκε ως ξεχωριστό στιγμιότυπο. Οι συνεδρίες βάσης δεδομένων της απαιτούν επανασύνδεση και δεν ακολουθεί πλέον τις ενημερώσεις της αρχικής αποθηκευμένης οθόνης.</value>
@@ -817,7 +817,7 @@
     <value>Το Asura δεν μπόρεσε να προετοιμάσει την εξαγωγή. Προσπαθήστε ξανά.</value>
   </data>
   <data name="DefinitionExportReconnectWarning" xml:space="preserve">
-    <value>{count, plural, one {# παλαιότερο πλαίσιο βάσης δεδομένων σε αυτή την εξαγωγή χρειάζεται εκ νέου επιλογή της σύνδεσής του} other {# παλαιότερα πλαίσια βάσης δεδομένων σε αυτή την εξαγωγή χρειάζονται εκ νέου επιλογή των συνδέσεών τους}} επειδή οι αποθηκευμένες συνδέσεις τους περιέχουν διαπιστευτήρια. Οι αποθηκευμένες συνδέσεις σας σε αυτόν τον υπολογιστή παραμένουν αμετάβλητες.</value>
+    <value>{count, plural, one {# παλαιότερος πίνακας βάσης δεδομένων σε αυτή την εξαγωγή χρειάζεται εκ νέου επιλογή της σύνδεσής του} other {# παλαιότεροι πίνακες βάσης δεδομένων σε αυτή την εξαγωγή χρειάζονται εκ νέου επιλογή των συνδέσεών τους}} επειδή οι αποθηκευμένες συνδέσεις τους περιέχουν διαπιστευτήρια. Οι αποθηκευμένες συνδέσεις σας σε αυτόν τον υπολογιστή παραμένουν αμετάβλητες.</value>
   </data>
   <data name="DefinitionExportUnwritableValue" xml:space="preserve">
     <value>Οι ρυθμίσεις σας περιέχουν μια τιμή που το Asura δεν μπορεί να εγγράψει σε αρχείο εξαγωγής.</value>
@@ -1036,7 +1036,7 @@
     <value>{kind, select, connection {σύνδεση} layout {διάταξη} screen {οθόνη} workspace {χώρος εργασίας} theme {θέμα} terminalProfile {προφίλ τερματικού} keymap {αντιστοίχιση πλήκτρων} fileProvider {πάροχος αρχείων} aiProvider {πάροχος AI} mcpServer {διακομιστής MCP} browserProfile {προφίλ προγράμματος περιήγησης} kubernetesConnection {σύνδεση Kubernetes} databaseConnection {σύνδεση βάσης δεδομένων} quickTerminal {ρύθμιση Γρήγορου Τερματικού} route {διαδρομή} networkSettings {ρύθμιση δικτύου} other {στοιχείο}}</value>
   </data>
   <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
-    <value>Η οθόνη χρησιμοποιεί μια διάταξη, ένα πλαίσιο ή μια σύνδεση που δεν είναι διαθέσιμη.</value>
+    <value>Η οθόνη χρησιμοποιεί μια διάταξη, έναν πίνακα ή μια σύνδεση που δεν είναι διαθέσιμη.</value>
   </data>
   <data name="DefinitionItemSettingsConflict" xml:space="preserve">
     <value>Ορισμένες από τις ρυθμίσεις του δεν ταιριάζουν μεταξύ τους. Ελέγξτε τες και αποθηκεύστε ξανά.</value>
@@ -1081,7 +1081,7 @@
     <value>Το άνοιγμα αυτού του χώρου εργασίας εκκινεί κώδικα από αυτή την εικόνα.</value>
   </data>
   <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
-    <value>Πλαίσιο: {panelId}· σύνδεση: {connection}
+    <value>Πίνακας: {panelId}· σύνδεση: {connection}
 Προορισμός: {address}
 Το άνοιγμα αυτού του χώρου εργασίας ή της οθόνης φορτώνει αυτή τη διεύθυνση αυτόματα, συμπεριλαμβανομένων των καρτελών παρασκηνίου πριν επιλεγούν.</value>
   </data>
@@ -1111,7 +1111,7 @@
     <value>Σύνδεση βάσης δεδομένων — {name}</value>
   </data>
   <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
-    <value>Ο εμπιστευτικός προορισμός που είναι τοπικός στη συσκευή δεν εισάγεται. Επιλέξτε ξανά αυτή τη σύνδεση βάσης δεδομένων αφού ανοίξετε τον χώρο εργασίας. Αυτό το εισαγόμενο πλαίσιο δεν έχει πρόσβαση σε αποθηκευμένα διαπιστευτήρια βάσης δεδομένων ή SSH.</value>
+    <value>Ο εμπιστευτικός προορισμός που είναι τοπικός στη συσκευή δεν εισάγεται. Επιλέξτε ξανά αυτή τη σύνδεση βάσης δεδομένων αφού ανοίξετε τον χώρο εργασίας. Αυτός ο εισαγόμενος πίνακας δεν έχει πρόσβαση σε αποθηκευμένα διαπιστευτήρια βάσης δεδομένων ή SSH.</value>
   </data>
   <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
     <value>Απαιτείται επανασύνδεση βάσης δεδομένων — {owner} / {panel}</value>
@@ -1158,7 +1158,7 @@
     <value>ΕΓΓΡΑΨΙΜΗ προσάρτηση κεντρικού υπολογιστή: {hostPath} → {guestPath}</value>
   </data>
   <data name="DefinitionReviewPanelStartupDetails" xml:space="preserve">
-    <value>Πλαίσιο: {panelId}· σύνδεση: {connection}
+    <value>Πίνακας: {panelId}· σύνδεση: {connection}
 Εκτελείται αυτόματα:
 {commands}</value>
   </data>
@@ -1382,7 +1382,7 @@
     <value>Το αρχείο δεν είναι κείμενο UTF-8.</value>
   </data>
   <data name="FailurePanelConnection" xml:space="preserve">
-    <value>Το Asura δεν μπόρεσε να αλλάξει το πλαίσιο σε αυτήν τη σύνδεση. Επιλέξτε ξανά τη σύνδεση από το μενού συνδέσεων του πλαισίου.</value>
+    <value>Το Asura δεν μπόρεσε να αλλάξει τον πίνακα σε αυτήν τη σύνδεση. Επιλέξτε ξανά τη σύνδεση από το μενού συνδέσεων του πίνακα.</value>
   </data>
   <data name="FailurePathTooLong" xml:space="preserve">
     <value>Η διαδρομή του αρχείου είναι πολύ μεγάλη. Επιλέξτε μια τοποθεσία με μικρότερη διαδρομή.</value>
@@ -1616,7 +1616,7 @@
     <value>Σμίκρυνση</value>
   </data>
   <data name="KeySequenceSendFailed" xml:space="preserve">
-    <value>Το Asura δεν μπόρεσε να στείλει αυτήν τη συντόμευση στο πλαίσιο. Προσπαθήστε ξανά.</value>
+    <value>Το Asura δεν μπόρεσε να στείλει αυτήν τη συντόμευση στον πίνακα. Προσπαθήστε ξανά.</value>
   </data>
   <data name="KeySequenceStatusName" xml:space="preserve">
     <value>Κατάσταση ακολουθίας πλήκτρων εφαρμογής</value>
@@ -1631,10 +1631,10 @@
     <value>Τοπικό</value>
   </data>
   <data name="KindBadgeNewPanel" xml:space="preserve">
-    <value>Νέο πλαίσιο</value>
+    <value>Νέος πίνακας</value>
   </data>
   <data name="KubernetesDiscardMessage" xml:space="preserve">
-    <value>{count, plural, one {Θα χαθούν οι μη αποθηκευμένες αλλαγές manifest σε # πλαίσιο Kubernetes.} other {Θα χαθούν οι μη αποθηκευμένες αλλαγές manifest σε # πλαίσια Kubernetes.}}</value>
+    <value>{count, plural, one {Θα χαθούν οι μη αποθηκευμένες αλλαγές manifest σε # πίνακα Kubernetes.} other {Θα χαθούν οι μη αποθηκευμένες αλλαγές manifest σε # πίνακες Kubernetes.}}</value>
   </data>
   <data name="KubernetesDiscardTitle" xml:space="preserve">
     <value>Απόρριψη αλλαγών manifest του Kubernetes;</value>
@@ -1820,7 +1820,7 @@
     <value>Ξεκαρφίτσωμα — αιώρηση πάνω από τον χώρο εργασίας</value>
   </data>
   <data name="MainAgentPanelsClosed" xml:space="preserve">
-    <value>Ορισμένα πλαίσια στα οποία είχε οριστεί να εργάζεται ο πράκτορας έχουν κλείσει. Επιλέξτε πού πρέπει να εργαστεί και στείλτε ξανά.</value>
+    <value>Ορισμένοι πίνακες στους οποίους είχε οριστεί να εργάζεται ο πράκτορας έχουν κλείσει. Επιλέξτε πού πρέπει να εργαστεί και στείλτε ξανά.</value>
   </data>
   <data name="MainAgentPoliciesConflict" xml:space="preserve">
     <value>Οι πολιτικές πράκτορα των αποθηκευμένων οθονών που είναι ανοιχτές εδώ δεν μπορούν να συνδυαστούν. Κλείστε τις καρτέλες για τις οποίες δεν χρειάζεστε τον πράκτορα ή επεξεργαστείτε την πολιτική πράκτορα των αποθηκευμένων οθονών τους.</value>
@@ -1829,7 +1829,7 @@
     <value>Οι καρτέλες εδώ προέρχονται από αποθηκευμένες οθόνες των οποίων οι πολιτικές πράκτορα χρησιμοποιούν διαφορετικούς παρόχους ή μοντέλα AI. Κλείστε τις καρτέλες για τις οποίες δεν χρειάζεστε τον πράκτορα ή επιλέξτε τον ίδιο πάροχο και μοντέλο για αυτές τις αποθηκευμένες οθόνες.</value>
   </data>
   <data name="MainAgentRunFailedBody" xml:space="preserve">
-    <value>Ο πράκτορας στον χώρο εργασίας «{workspace}» σταμάτησε με σφάλμα. Ανοίξτε το πλαίσιο του πράκτορα για να δείτε τι πήγε στραβά.</value>
+    <value>Ο πράκτορας στον χώρο εργασίας «{workspace}» σταμάτησε με σφάλμα. Ανοίξτε τον πίνακα του πράκτορα για να δείτε τι πήγε στραβά.</value>
   </data>
   <data name="MainAgentRunFailedTitle" xml:space="preserve">
     <value>Η εκτέλεση του πράκτορα απέτυχε</value>
@@ -1898,7 +1898,7 @@
     <value>Αναμονή για άδεια συστήματος</value>
   </data>
   <data name="MainAgentWorkingInPanel" xml:space="preserve">
-    <value>Ο πράκτορας AI εργάζεται σε αυτό το πλαίσιο</value>
+    <value>Ο πράκτορας AI εργάζεται σε αυτόν τον πίνακα</value>
   </data>
   <data name="MainAppearanceAppPreviewActive" xml:space="preserve">
     <value>Η προεπισκόπηση εμφάνισης της εφαρμογής είναι ενεργή.</value>
@@ -1928,7 +1928,7 @@
     <value>Η σύνδεση του προγράμματος περιήγησης δεν βρίσκεται πλέον στον κατάλογο. Επιδιορθώστε την αποθηκευμένη οθόνη με μια τοπική σύνδεση ή σύνδεση SSH.</value>
   </data>
   <data name="MainBrowserEngineMissing" xml:space="preserve">
-    <value>Αυτή η έκδοση του Asura δεν περιλαμβάνει τη μηχανή προγράμματος περιήγησης. Εγκαταστήστε την πλήρη έκδοση για να προσθέσετε πλαίσια προγράμματος περιήγησης.</value>
+    <value>Αυτή η έκδοση του Asura δεν περιλαμβάνει τη μηχανή προγράμματος περιήγησης. Εγκαταστήστε την πλήρη έκδοση για να προσθέσετε πίνακες προγράμματος περιήγησης.</value>
   </data>
   <data name="MainBrowserLinkFailed" xml:space="preserve">
     <value>Το πρόγραμμα περιήγησης δεν μπόρεσε να ανοίξει τον σύνδεσμο. Προσπαθήστε να τον ανοίξετε ξανά.</value>
@@ -1937,7 +1937,7 @@
     <value>Ένα πρόγραμμα περιήγησης μπορεί να χρησιμοποιήσει μόνο τοπική σύνδεση ή σύνδεση SSH.</value>
   </data>
   <data name="MainBrowserNeedsTab" xml:space="preserve">
-    <value>Ανοίξτε πρώτα μια καρτέλα και, στη συνέχεια, προσθέστε ένα πλαίσιο προγράμματος περιήγησης σε αυτήν.</value>
+    <value>Ανοίξτε πρώτα μια καρτέλα και, στη συνέχεια, προσθέστε έναν πίνακα προγράμματος περιήγησης σε αυτήν.</value>
   </data>
   <data name="MainBrowserRouteGone" xml:space="preserve">
     <value>Η διαδρομή προγράμματος περιήγησης που χρησιμοποιείται από αυτήν τη σελίδα δεν είναι πλέον διαθέσιμη.</value>
@@ -1946,7 +1946,7 @@
     <value>Αυτή η διαδρομή προγράμματος περιήγησης δεν είναι τοπική σύνδεση ή σύνδεση SSH.</value>
   </data>
   <data name="MainBrowserStartFailedReopen" xml:space="preserve">
-    <value>Το πρόγραμμα περιήγησης δεν μπόρεσε να ξεκινήσει. Κλείστε το πλαίσιο και ανοίξτε το ξανά.</value>
+    <value>Το πρόγραμμα περιήγησης δεν μπόρεσε να ξεκινήσει. Κλείστε τον πίνακα και ανοίξτε τον ξανά.</value>
   </data>
   <data name="MainBrowserStartFailedRestart" xml:space="preserve">
     <value>Το πρόγραμμα περιήγησης δεν μπόρεσε να ξεκινήσει. Επανεκκινήστε το Asura και προσπαθήστε ξανά.</value>
@@ -2000,7 +2000,7 @@
     <value>Η σύνδεση «{connection}» δεν μπορεί να ανοίξει το πλαίσιο {panel}. Επιλέξτε άλλη σύνδεση.</value>
   </data>
   <data name="MainConnectionCantOpenFiles" xml:space="preserve">
-    <value>Αυτή η σύνδεση δεν μπορεί να ανοίξει πλαίσιο Αρχείων. Επιλέξτε μια σύνδεση αρχείων από τον επιλογέα πλαισίου.</value>
+    <value>Αυτή η σύνδεση δεν μπορεί να ανοίξει πίνακα Αρχείων. Επιλέξτε μια σύνδεση αρχείων από τον επιλογέα πίνακα.</value>
   </data>
   <data name="MainConnectionMissing" xml:space="preserve">
     <value>Αυτή η σύνδεση δεν υπάρχει πλέον.</value>
@@ -2021,10 +2021,10 @@
     <value>Τα προγράμματα οδήγησης βάσεων δεδομένων δεν είναι διαθέσιμα σε αυτήν την έκδοση</value>
   </data>
   <data name="MainDatabasePanelChangedBeforeSwitch" xml:space="preserve">
-    <value>Το πλαίσιο βάσης δεδομένων άλλαξε προτού γίνει αλλαγή της σύνδεσής του.</value>
+    <value>Ο πίνακας βάσης δεδομένων άλλαξε προτού γίνει αλλαγή της σύνδεσής του.</value>
   </data>
   <data name="MainDatabasePanelClosed" xml:space="preserve">
-    <value>Αυτό το πλαίσιο βάσης δεδομένων δεν είναι πλέον ανοιχτό.</value>
+    <value>Αυτός ο πίνακας βάσης δεδομένων δεν είναι πλέον ανοιχτός.</value>
   </data>
   <data name="MainDatabaseTitle" xml:space="preserve">
     <value>Βάση δεδομένων</value>
@@ -2039,16 +2039,16 @@
     <value>Κοντέινερ {container}</value>
   </data>
   <data name="MainDockerNeedsLocalOrSsh" xml:space="preserve">
-    <value>Ένα πλαίσιο Docker μπορεί να χρησιμοποιήσει μόνο τοπική σύνδεση ή σύνδεση SSH.</value>
+    <value>Ένας πίνακας Docker μπορεί να χρησιμοποιήσει μόνο τοπική σύνδεση ή σύνδεση SSH.</value>
   </data>
   <data name="MainDockerPanelClosed" xml:space="preserve">
-    <value>Αυτό το πλαίσιο Docker δεν είναι πλέον ανοιχτό.</value>
+    <value>Αυτός ο πίνακας Docker δεν είναι πλέον ανοιχτός.</value>
   </data>
   <data name="MainDockerPanelConnectionUnavailable" xml:space="preserve">
     <value>Η σύνδεση του πλαισίου Docker δεν είναι πλέον διαθέσιμη.</value>
   </data>
   <data name="MainDockerPanelsNeedLocalOrSsh" xml:space="preserve">
-    <value>Τα πλαίσια Docker μπορούν να χρησιμοποιούν μόνο τοπική σύνδεση ή σύνδεση SSH.</value>
+    <value>Οι πίνακες Docker μπορούν να χρησιμοποιούν μόνο τοπική σύνδεση ή σύνδεση SSH.</value>
   </data>
   <data name="MainDockerUnavailable" xml:space="preserve">
     <value>Η υποστήριξη Docker δεν είναι διαθέσιμη σε αυτήν την έκδοση.</value>
@@ -2072,34 +2072,34 @@
     <value>Ανοίξτε πρώτα έναν χώρο εργασίας ή αποθηκεύστε μια σύνδεση.</value>
   </data>
   <data name="MainFilesPanelChangedBeforeSwitch" xml:space="preserve">
-    <value>Το πλαίσιο Αρχείων άλλαξε προτού γίνει αλλαγή της σύνδεσής του.</value>
+    <value>Ο πίνακας Αρχείων άλλαξε προτού γίνει αλλαγή της σύνδεσής του.</value>
   </data>
   <data name="MainFilesPanelClosed" xml:space="preserve">
-    <value>Αυτό το πλαίσιο Αρχείων δεν είναι πλέον ανοιχτό.</value>
+    <value>Αυτός ο πίνακας Αρχείων δεν είναι πλέον ανοιχτός.</value>
   </data>
   <data name="MainFilesPanelNoSession" xml:space="preserve">
-    <value>Αυτό το πλαίσιο Αρχείων δεν έχει φιλοξενούμενη συνεδρία για κλείσιμο.</value>
+    <value>Αυτός ο πίνακας Αρχείων δεν έχει φιλοξενούμενη συνεδρία για κλείσιμο.</value>
   </data>
   <data name="MainGitHostConnectionMissing" xml:space="preserve">
     <value>Η αποθηκευμένη σύνδεση που χρησιμοποιεί αυτή η σύνδεση Git δεν υπάρχει πλέον. Επεξεργαστείτε τη σύνδεση Git και επιλέξτε ξανά τη σύνδεση SSH της.</value>
   </data>
   <data name="MainGitNeedsLocalOrSsh" xml:space="preserve">
-    <value>Ένα πλαίσιο Git μπορεί να χρησιμοποιήσει μόνο τοπική σύνδεση ή σύνδεση SSH.</value>
+    <value>Ένας πίνακας Git μπορεί να χρησιμοποιήσει μόνο τοπική σύνδεση ή σύνδεση SSH.</value>
   </data>
   <data name="MainGitPanelConnectionUnavailable" xml:space="preserve">
     <value>Η σύνδεση του πλαισίου Git δεν είναι πλέον διαθέσιμη.</value>
   </data>
   <data name="MainGitPanelsNeedLocalOrSsh" xml:space="preserve">
-    <value>Τα πλαίσια Git μπορούν να χρησιμοποιούν μόνο τοπική σύνδεση ή σύνδεση SSH.</value>
+    <value>Οι πίνακες Git μπορούν να χρησιμοποιούν μόνο τοπική σύνδεση ή σύνδεση SSH.</value>
   </data>
   <data name="MainGitUnavailable" xml:space="preserve">
     <value>Η υποστήριξη Git δεν είναι διαθέσιμη σε αυτήν την έκδοση.</value>
   </data>
   <data name="MainInvalidStartupLocation" xml:space="preserve">
-    <value>Αυτό το πλαίσιο έχει μη έγκυρη τοποθεσία εκκίνησης. Επιδιορθώστε την αποθηκευμένη οθόνη με μια τοποθεσία που υποστηρίζεται από τον πάροχο αρχείων της.</value>
+    <value>Αυτός ο πίνακας έχει μη έγκυρη τοποθεσία εκκίνησης. Επιδιορθώστε την αποθηκευμένη οθόνη με μια τοποθεσία που υποστηρίζεται από τον πάροχο αρχείων της.</value>
   </data>
   <data name="MainInvalidStartupUrl" xml:space="preserve">
-    <value>Αυτό το πλαίσιο έχει μη έγκυρο URL εκκίνησης. Επιδιορθώστε την αποθηκευμένη οθόνη με μια πλήρη διεύθυνση HTTP ή HTTPS.</value>
+    <value>Αυτός ο πίνακας έχει μη έγκυρο URL εκκίνησης. Επιδιορθώστε την αποθηκευμένη οθόνη με μια πλήρη διεύθυνση HTTP ή HTTPS.</value>
   </data>
   <data name="MainIsolationChangedWhileOpen" xml:space="preserve">
     <value>Η απομόνωση του χώρου εργασίας άλλαξε ενώ αυτός ο χώρος εργασίας ήταν ανοιχτός. Κλείστε τον και ανοίξτε τον ξανά για να εφαρμοστεί η νέα ρύθμιση απομόνωσης.</value>
@@ -2216,7 +2216,7 @@
     <value>Μη αξιόπιστος</value>
   </data>
   <data name="MainMonitoredConnectionNotInCatalog" xml:space="preserve">
-    <value>Η σύνδεση που παρακολουθεί αυτό το πλαίσιο δεν βρίσκεται πλέον στον κατάλογο. Επιδιορθώστε την αποθηκευμένη οθόνη με μια σύνδεση που εξακολουθεί να υπάρχει ή καταργήστε την από το πλαίσιο για να παρακολουθείτε τον τοπικό κεντρικό υπολογιστή.</value>
+    <value>Η σύνδεση που παρακολουθεί αυτός ο πίνακας δεν βρίσκεται πλέον στον κατάλογο. Επιδιορθώστε την αποθηκευμένη οθόνη με μια σύνδεση που εξακολουθεί να υπάρχει ή καταργήστε την από τον πίνακα για να παρακολουθείτε τον τοπικό κεντρικό υπολογιστή.</value>
   </data>
   <data name="MainNewWorkspace" xml:space="preserve">
     <value>Νέος χώρος εργασίας</value>
@@ -2243,37 +2243,37 @@
     <value>Άνοιγμα Στατιστικών</value>
   </data>
   <data name="MainOpenTabBeforeAddingBrowser" xml:space="preserve">
-    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε ένα πλαίσιο προγράμματος περιήγησης.</value>
+    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε έναν πίνακα προγράμματος περιήγησης.</value>
   </data>
   <data name="MainOpenTabBeforeAddingDatabase" xml:space="preserve">
-    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε ένα πλαίσιο βάσης δεδομένων.</value>
+    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε έναν πίνακα βάσης δεδομένων.</value>
   </data>
   <data name="MainOpenTabBeforeAddingDocker" xml:space="preserve">
-    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε ένα πλαίσιο Docker.</value>
+    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε έναν πίνακα Docker.</value>
   </data>
   <data name="MainOpenTabBeforeAddingFiles" xml:space="preserve">
-    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε ένα πλαίσιο Αρχείων.</value>
+    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε έναν πίνακα Αρχείων.</value>
   </data>
   <data name="MainOpenTabBeforeAddingGit" xml:space="preserve">
-    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε ένα πλαίσιο Git.</value>
+    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε έναν πίνακα Git.</value>
   </data>
   <data name="MainOpenTabBeforeAddingPanel" xml:space="preserve">
-    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε ένα πλαίσιο.</value>
+    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε έναν πίνακα.</value>
   </data>
   <data name="MainOpenTabBeforeAddingProcesses" xml:space="preserve">
-    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε ένα πλαίσιο Διεργασιών.</value>
+    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε έναν πίνακα Διεργασιών.</value>
   </data>
   <data name="MainOpenTabBeforeAddingStatistics" xml:space="preserve">
-    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε ένα πλαίσιο Στατιστικών.</value>
+    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε έναν πίνακα Στατιστικών.</value>
   </data>
   <data name="MainOpenTabBeforeSplittingPanel" xml:space="preserve">
-    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν διαιρέσετε ένα πλαίσιο.</value>
+    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν διαιρέσετε έναν πίνακα.</value>
   </data>
   <data name="MainOpenTerminal" xml:space="preserve">
     <value>Άνοιγμα Τερματικού</value>
   </data>
   <data name="MainOpenWorkspaceBeforeAddingPanel" xml:space="preserve">
-    <value>Ανοίξτε έναν χώρο εργασίας πριν προσθέσετε ένα πλαίσιο.</value>
+    <value>Ανοίξτε έναν χώρο εργασίας πριν προσθέσετε έναν πίνακα.</value>
   </data>
   <data name="MainOpenWorkspaceBeforeConnectionTab" xml:space="preserve">
     <value>Ανοίξτε έναν χώρο εργασίας πριν προσθέσετε μια αποθηκευμένη σύνδεση ως καρτέλα.</value>
@@ -2285,7 +2285,7 @@
     <value>Ανοίξτε έναν χώρο εργασίας πριν ανοίξετε μια καρτέλα βάσης δεδομένων.</value>
   </data>
   <data name="MainOpenWorkspaceBeforeObjectPanel" xml:space="preserve">
-    <value>Ανοίξτε έναν χώρο εργασίας πριν ανοίξετε ένα αντικείμενο σε πλαίσιο.</value>
+    <value>Ανοίξτε έναν χώρο εργασίας πριν ανοίξετε ένα αντικείμενο σε πίνακα.</value>
   </data>
   <data name="MainOpenWorkspaceBeforeObjectTab" xml:space="preserve">
     <value>Ανοίξτε έναν χώρο εργασίας πριν ανοίξετε ένα αντικείμενο σε καρτέλα.</value>
@@ -2297,19 +2297,19 @@
     <value>Αυτός ο τύπος πλαισίου δεν υποστηρίζει εναλλαγή σύνδεσης.</value>
   </data>
   <data name="MainPanelChangedBeforeSwitch" xml:space="preserve">
-    <value>Το πλαίσιο άλλαξε προτού γίνει αλλαγή της σύνδεσής του.</value>
+    <value>Ο πίνακας άλλαξε προτού γίνει αλλαγή της σύνδεσής του.</value>
   </data>
   <data name="MainPanelClosed" xml:space="preserve">
-    <value>Αυτό το πλαίσιο δεν είναι πλέον ανοιχτό.</value>
+    <value>Αυτός ο πίνακας δεν είναι πλέον ανοιχτός.</value>
   </data>
   <data name="MainPanelConnectionUnavailable" xml:space="preserve">
-    <value>Αυτό το πλαίσιο αναφέρεται σε μια σύνδεση που δεν είναι διαθέσιμη. Επιδιορθώστε την αποθηκευμένη οθόνη στις Ρυθμίσεις.</value>
+    <value>Αυτός ο πίνακας αναφέρεται σε μια σύνδεση που δεν είναι διαθέσιμη. Επιδιορθώστε την αποθηκευμένη οθόνη στις Ρυθμίσεις.</value>
   </data>
   <data name="MainPanelFallbackTitle" xml:space="preserve">
-    <value>Πλαίσιο</value>
+    <value>Πίνακας</value>
   </data>
   <data name="MainPanelTypeUnavailableInBuild" xml:space="preserve">
-    <value>Τα πλαίσια {panel} δεν είναι διαθέσιμα σε αυτήν την έκδοση του Asura.</value>
+    <value>Οι πίνακες {panel} δεν είναι διαθέσιμοι σε αυτήν την έκδοση του Asura.</value>
   </data>
   <data name="MainRecentKindUnsupported" xml:space="preserve">
     <value>Αυτό το είδος πρόσφατης συνεδρίας δεν μπορεί να ανοίξει ξανά εδώ.</value>
@@ -2342,7 +2342,7 @@
     <value>Αυτός ο ανακτημένος τύπος πλαισίου δεν είναι διαθέσιμος στην τρέχουσα έκδοση.</value>
   </data>
   <data name="MainRecoveredTerminalUnavailable" xml:space="preserve">
-    <value>Η ανακτημένη σύνδεση τερματικού δεν είναι πλέον διαθέσιμη. Επιδιορθώστε ή αναδημιουργήστε τη σύνδεση και, στη συνέχεια, ανοίξτε ξανά το πλαίσιο.</value>
+    <value>Η ανακτημένη σύνδεση τερματικού δεν είναι πλέον διαθέσιμη. Επιδιορθώστε ή αναδημιουργήστε τη σύνδεση και, στη συνέχεια, ανοίξτε ξανά τον πίνακα.</value>
   </data>
   <data name="MainRecoveryInvalidTarget" xml:space="preserve">
     <value>Η κατάσταση ανάκτησης περιέχει μη έγκυρο προορισμό.</value>
@@ -2405,16 +2405,16 @@
     <value>Η καρτέλα «{tab}» μετακινήθηκε στη θέση {position, number} από {count, number}.</value>
   </data>
   <data name="MainTerminalAddNeedsLocal" xml:space="preserve">
-    <value>Ανοίξτε έναν χώρο εργασίας με τοπική σύνδεση πριν προσθέσετε ένα πλαίσιο τερματικού.</value>
+    <value>Ανοίξτε έναν χώρο εργασίας με τοπική σύνδεση πριν προσθέσετε έναν πίνακα τερματικού.</value>
   </data>
   <data name="MainTerminalChangedBeforeSwitch" xml:space="preserve">
     <value>Το τερματικό άλλαξε προτού γίνει αλλαγή της σύνδεσής του.</value>
   </data>
   <data name="MainTerminalPanelClosed" xml:space="preserve">
-    <value>Αυτό το πλαίσιο τερματικού δεν είναι πλέον ανοιχτό.</value>
+    <value>Αυτός ο πίνακας τερματικού δεν είναι πλέον ανοιχτός.</value>
   </data>
   <data name="MainTerminalSplitNeedsLocal" xml:space="preserve">
-    <value>Ανοίξτε έναν χώρο εργασίας με τοπική σύνδεση πριν διαιρέσετε ένα πλαίσιο τερματικού.</value>
+    <value>Ανοίξτε έναν χώρο εργασίας με τοπική σύνδεση πριν διαιρέσετε έναν πίνακα τερματικού.</value>
   </data>
   <data name="MainTerminalTitle" xml:space="preserve">
     <value>Τερματικό</value>
@@ -2468,7 +2468,7 @@
     <value>Χωρίς περιγραφή</value>
   </data>
   <data name="MainWorkspacePanelLimit" xml:space="preserve">
-    <value>{count, plural, one {Ένας χώρος εργασίας μπορεί να περιέχει το πολύ # πλαίσιο.} other {Ένας χώρος εργασίας μπορεί να περιέχει το πολύ # πλαίσια.}}</value>
+    <value>{count, plural, one {Ένας χώρος εργασίας μπορεί να περιέχει το πολύ # πίνακα.} other {Ένας χώρος εργασίας μπορεί να περιέχει το πολύ # πίνακες.}}</value>
   </data>
   <data name="MainWorkspacePositionUnavailable" xml:space="preserve">
     <value>Η θέση {position, number} του χώρου εργασίας δεν είναι διαθέσιμη.</value>
@@ -2609,7 +2609,7 @@
     <value>Περισσότερες ενέργειες πλαισίου</value>
   </data>
   <data name="PanelMoveChangedMeanwhile" xml:space="preserve">
-    <value>Ο χώρος εργασίας άλλαξε προτού μετακινηθεί το πλαίσιο. Δοκιμάστε να το σύρετε ξανά.</value>
+    <value>Ο χώρος εργασίας άλλαξε προτού μετακινηθεί ο πίνακας. Δοκιμάστε να τον σύρετε ξανά.</value>
   </data>
   <data name="PanelMoveToTabFailed" xml:space="preserve">
     <value>Δεν ήταν δυνατή η μετακίνηση του πλαισίου σε αυτήν την καρτέλα. Προσπαθήστε ξανά.</value>
@@ -2654,7 +2654,7 @@
     <value>Πρόγραμμα περιήγησης</value>
   </data>
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
-    <value>Ιστοσελίδες σε ένα πλαίσιο δίπλα στην εργασία σας</value>
+    <value>Ιστοσελίδες σε έναν πίνακα δίπλα στην εργασία σας</value>
   </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Βάση δεδομένων</value>
@@ -2696,7 +2696,7 @@
     <value>Το προεπιλεγμένο κέλυφος σε αυτόν τον υπολογιστή</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
-    <value>Αυτό το πλαίσιο έχει μια μη αναγνωσμένη ειδοποίηση</value>
+    <value>Αυτός ο πίνακας έχει μια μη αναγνωσμένη ειδοποίηση</value>
   </data>
   <data name="PathFieldChooseFileName" xml:space="preserve">
     <value>Επιλογή αρχείου</value>
@@ -2717,7 +2717,7 @@
     <value>Κλείσιμο νέου πλαισίου</value>
   </data>
   <data name="PlaceholderPanelName" xml:space="preserve">
-    <value>Νέο πλαίσιο</value>
+    <value>Νέος πίνακας</value>
   </data>
   <data name="PortRequirement" xml:space="preserve">
     <value>Η θύρα πρέπει να είναι αριθμός από 1 έως 65535.</value>
@@ -2726,16 +2726,16 @@
     <value>Αυτή η πρόσφατη συνεδρία δεν είναι πλέον διαθέσιμη.</value>
   </data>
   <data name="RecoveryAlreadyRemoved" xml:space="preserve">
-    <value>{subject, select, run {Η αποθηκευμένη επαναφορά είχε} other {Τα αποθηκευμένα δεδομένα επαναφοράς είχαν}} ήδη αφαιρεθεί.</value>
+    <value>{subject, select, run {Η αποθηκευμένη ανάκτηση είχε} other {Τα αποθηκευμένα δεδομένα ανάκτησης είχαν}} ήδη αφαιρεθεί.</value>
   </data>
   <data name="RecoveryClearAllButton" xml:space="preserve">
     <value>Εκκαθάριση όλων…</value>
   </data>
   <data name="RecoveryClearAllName" xml:space="preserve">
-    <value>Εκκαθάριση όλων των προηγούμενων δεδομένων επαναφοράς μετά από κατάρρευση</value>
+    <value>Εκκαθάριση όλων των προηγούμενων δεδομένων ανάκτησης μετά από κατάρρευση</value>
   </data>
   <data name="RecoveryClearFailed" xml:space="preserve">
-    <value>Το Asura δεν μπόρεσε να εκκαθαρίσει {subject, select, run {την αποθηκευμένη επαναφορά} other {τα αποθηκευμένα δεδομένα επαναφοράς}}. Δοκιμάστε ξανά.</value>
+    <value>Το Asura δεν μπόρεσε να εκκαθαρίσει {subject, select, run {την αποθηκευμένη ανάκτηση} other {τα αποθηκευμένα δεδομένα ανάκτησης}}. Δοκιμάστε ξανά.</value>
   </data>
   <data name="RecoveryClearSnapshotButton" xml:space="preserve">
     <value>Εκκαθάριση…</value>
@@ -2747,19 +2747,19 @@
     <value>{count, plural, one {# στιγμιότυπο από μία προηγούμενη εκτέλεση θα διαγραφεί οριστικά.} other {# στιγμιότυπα από μία προηγούμενη εκτέλεση θα διαγραφούν οριστικά.}}</value>
   </data>
   <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
-    <value>Εκκαθάριση αυτού του στιγμιοτύπου επαναφοράς;</value>
+    <value>Εκκαθάριση αυτού του στιγμιοτύπου ανάκτησης;</value>
   </data>
   <data name="RecoveryClearedReloadFailed" xml:space="preserve">
-    <value>{status} Το Asura δεν μπόρεσε να φορτώσει λεπτομέρειες για τα υπόλοιπα δεδομένα επαναφοράς. Κάντε ανανέωση για να δοκιμάσετε ξανά.</value>
+    <value>{status} Το Asura δεν μπόρεσε να φορτώσει λεπτομέρειες για τα υπόλοιπα δεδομένα ανάκτησης. Κάντε ανανέωση για να δοκιμάσετε ξανά.</value>
   </data>
   <data name="RecoveryClearedReloading" xml:space="preserve">
-    <value>{status} Φόρτωση των υπόλοιπων μεταδεδομένων επαναφοράς…</value>
+    <value>{status} Φόρτωση των υπόλοιπων μεταδεδομένων ανάκτησης…</value>
   </data>
   <data name="RecoveryClearing" xml:space="preserve">
-    <value>Εκκαθάριση {subject, select, run {αποθηκευμένης επαναφοράς} other {αποθηκευμένων δεδομένων επαναφοράς}}…</value>
+    <value>Εκκαθάριση {subject, select, run {αποθηκευμένης ανάκτησης} other {αποθηκευμένων δεδομένων ανάκτησης}}…</value>
   </data>
   <data name="RecoveryDescription" xml:space="preserve">
-    <value>Ελέγξτε τα στιγμιότυπα επαναφοράς από προηγούμενες εκτελέσεις.</value>
+    <value>Ελέγξτε τα στιγμιότυπα ανάκτησης από προηγούμενες εκτελέσεις.</value>
   </data>
   <data name="RecoveryEmptyBody" xml:space="preserve">
     <value>Το στιγμιότυπο της τρέχουσας εκτέλεσης προστατεύεται, οπότε δεν εμφανίζεται στη λίστα.</value>
@@ -2771,55 +2771,55 @@
     <value>Το Asura τα διατηρεί για να ανοίξει ξανά την εργασία σας μετά από κατάρρευση. Το στιγμιότυπο της τρέχουσας εκτέλεσης δεν εμφανίζεται στη λίστα.</value>
   </data>
   <data name="RecoveryHeading" xml:space="preserve">
-    <value>Δεδομένα επαναφοράς μετά από κατάρρευση</value>
+    <value>Δεδομένα ανάκτησης μετά από κατάρρευση</value>
   </data>
   <data name="RecoveryInventory" xml:space="preserve">
     <value>{snapshots, plural, one {# στιγμιότυπο} other {# στιγμιότυπα}} από {runs, plural, one {# προηγούμενη εκτέλεση} other {# προηγούμενες εκτελέσεις}}.</value>
   </data>
   <data name="RecoveryInventoryPartial" xml:space="preserve">
-    <value>Εμφάνιση {snapshots, plural, one {# στιγμιοτύπου} other {# στιγμιοτύπων}} από {runs, plural, one {# νεότερη προηγούμενη εκτέλεση} other {τις # νεότερες προηγούμενες εκτελέσεις}}. Έχουν αποθηκευτεί επίσης παλαιότερες εκτελέσεις επαναφοράς.</value>
+    <value>Εμφάνιση {snapshots, plural, one {# στιγμιοτύπου} other {# στιγμιοτύπων}} από {runs, plural, one {# νεότερη προηγούμενη εκτέλεση} other {τις # νεότερες προηγούμενες εκτελέσεις}}. Έχουν αποθηκευτεί επίσης παλαιότερες εκτελέσεις ανάκτησης.</value>
   </data>
   <data name="RecoveryLoadFailed" xml:space="preserve">
-    <value>Το Asura δεν μπόρεσε να φορτώσει λεπτομέρειες σχετικά με τα δεδομένα επαναφοράς μετά από κατάρρευση. Δοκιμάστε ξανά.</value>
+    <value>Το Asura δεν μπόρεσε να φορτώσει λεπτομέρειες σχετικά με τα δεδομένα ανάκτησης μετά από κατάρρευση. Δοκιμάστε ξανά.</value>
   </data>
   <data name="RecoveryLoadFailedBody" xml:space="preserve">
     <value>Δεν αφαιρέθηκε τίποτα. Κάντε κλικ στην Ανανέωση για να δοκιμάσετε ξανά.</value>
   </data>
   <data name="RecoveryLoadFailedHeading" xml:space="preserve">
-    <value>Δεν ήταν δυνατή η φόρτωση των στιγμιοτύπων επαναφοράς</value>
+    <value>Δεν ήταν δυνατή η φόρτωση των στιγμιοτύπων ανάκτησης</value>
   </data>
   <data name="RecoveryLoadingBody" xml:space="preserve">
     <value>Το στιγμιότυπο της τρέχουσας εκτέλεσης παραμένει προστατευμένο όσο φορτώνονται τα προηγούμενα.</value>
   </data>
   <data name="RecoveryLoadingHeading" xml:space="preserve">
-    <value>Φόρτωση στιγμιοτύπων επαναφοράς…</value>
+    <value>Φόρτωση στιγμιοτύπων ανάκτησης…</value>
   </data>
   <data name="RecoveryLoadingMetadata" xml:space="preserve">
-    <value>Φόρτωση αποθηκευμένων μεταδεδομένων επαναφοράς…</value>
+    <value>Φόρτωση αποθηκευμένων μεταδεδομένων ανάκτησης…</value>
   </data>
   <data name="RecoveryMetadataUnavailable" xml:space="preserve">
-    <value>Τα μεταδεδομένα επαναφοράς μετά από κατάρρευση δεν είναι διαθέσιμα. Δεν άλλαξαν δεδομένα επαναφοράς.</value>
+    <value>Τα μεταδεδομένα ανάκτησης μετά από κατάρρευση δεν είναι διαθέσιμα. Δεν άλλαξαν δεδομένα ανάκτησης.</value>
   </data>
   <data name="RecoveryNoData" xml:space="preserve">
-    <value>Δεν υπάρχουν αποθηκευμένα δεδομένα επαναφοράς μετά από κατάρρευση από προηγούμενες εκτελέσεις.</value>
+    <value>Δεν υπάρχουν αποθηκευμένα δεδομένα ανάκτησης μετά από κατάρρευση από προηγούμενες εκτελέσεις.</value>
   </data>
   <data name="RecoveryOperationCanceled" xml:space="preserve">
-    <value>Η λειτουργία στα δεδομένα επαναφοράς ακυρώθηκε.</value>
+    <value>Η λειτουργία στα δεδομένα ανάκτησης ακυρώθηκε.</value>
   </data>
   <data name="RecoveryRefreshName" xml:space="preserve">
-    <value>Ανανέωση δεδομένων επαναφοράς μετά από κατάρρευση</value>
+    <value>Ανανέωση δεδομένων ανάκτησης μετά από κατάρρευση</value>
   </data>
   <data name="RecoveryRunClearName" xml:space="preserve">
-    <value>Εκκαθάριση αποθηκευμένης επαναφοράς {number}</value>
+    <value>Εκκαθάριση αποθηκευμένης ανάκτησης {number}</value>
   </data>
   <data name="RecoveryRunLastSaved" xml:space="preserve">
     <value>Τελευταία αποθήκευση {date}</value>
   </data>
   <data name="RecoveryRunTitle" xml:space="preserve">
-    <value>Αποθηκευμένη επαναφορά {number}</value>
+    <value>Αποθηκευμένη ανάκτηση {number}</value>
   </data>
   <data name="RecoveryStatusName" xml:space="preserve">
-    <value>Κατάσταση δεδομένων επαναφοράς μετά από κατάρρευση: {status}</value>
+    <value>Κατάσταση δεδομένων ανάκτησης μετά από κατάρρευση: {status}</value>
   </data>
   <data name="RouteDirect" xml:space="preserve">
     <value>Άμεση</value>
@@ -2927,16 +2927,16 @@
     <value>Δεν ήταν δυνατή η εκκίνηση του Asura για το άνοιγμα του φακέλου.</value>
   </data>
   <data name="StartupOpenRecoveryAutomationName" xml:space="preserve">
-    <value>Άνοιγμα ξεχωριστού χώρου εργασίας επαναφοράς</value>
+    <value>Άνοιγμα ξεχωριστού χώρου εργασίας ανάκτησης</value>
   </data>
   <data name="StartupOpenRecoveryButton" xml:space="preserve">
-    <value>Άνοιγμα χώρου εργασίας επαναφοράς</value>
+    <value>Άνοιγμα χώρου εργασίας ανάκτησης</value>
   </data>
   <data name="StartupProfileFailedTitle" xml:space="preserve">
     <value>Το Asura δεν μπόρεσε να ανοίξει αυτό το προφίλ</value>
   </data>
   <data name="StartupProfileKeptDetail" xml:space="preserve">
-    <value>Το αποθηκευμένο προφίλ σας διατηρείται. Μπορείτε να δοκιμάσετε ξανά ή να χρησιμοποιήσετε έναν ξεχωριστό χώρο εργασίας επαναφοράς. Η εργασία που γίνεται εκεί αποθηκεύεται ξεχωριστά.</value>
+    <value>Το αποθηκευμένο προφίλ σας διατηρείται. Μπορείτε να δοκιμάσετε ξανά ή να χρησιμοποιήσετε έναν ξεχωριστό χώρο εργασίας ανάκτησης. Η εργασία που γίνεται εκεί αποθηκεύεται ξεχωριστά.</value>
   </data>
   <data name="StartupQuitAutomationName" xml:space="preserve">
     <value>Τερματισμός του Asura</value>
@@ -2948,10 +2948,10 @@
     <value>Το Asura δεν μπόρεσε να ανοίξει άλλο παράθυρο. Ελέγξτε τον διαθέσιμο χώρο στον δίσκο και την πρόσβαση στην εφαρμογή και δοκιμάστε ξανά.</value>
   </data>
   <data name="StartupRecoveryWindowQualifier" xml:space="preserve">
-    <value>Χώρος εργασίας επαναφοράς</value>
+    <value>Χώρος εργασίας ανάκτησης</value>
   </data>
   <data name="StartupSavedDataFailed" xml:space="preserve">
-    <value>Δεν ήταν δυνατό το άνοιγμα των αποθηκευμένων δεδομένων. Το προφίλ σας διατηρείται. Δοκιμάστε ξανά ή χρησιμοποιήστε έναν ξεχωριστό χώρο εργασίας επαναφοράς.</value>
+    <value>Δεν ήταν δυνατό το άνοιγμα των αποθηκευμένων δεδομένων. Το προφίλ σας διατηρείται. Δοκιμάστε ξανά ή χρησιμοποιήστε έναν ξεχωριστό χώρο εργασίας ανάκτησης.</value>
   </data>
   <data name="StartupSelectedWorkspaceFailedDetail" xml:space="preserve">
     <value>Δεν ήταν δυνατό το άνοιγμα του επιλεγμένου χώρου εργασίας. Τα αποθηκευμένα δεδομένα σας διατηρούνται.</value>
@@ -2960,7 +2960,7 @@
     <value>Επανάληψη προσπάθειας ανοίγματος του αποθηκευμένου προφίλ</value>
   </data>
   <data name="StartupWorkspaceFailed" xml:space="preserve">
-    <value>Δεν ήταν δυνατό το άνοιγμα του χώρου εργασίας. Δοκιμάστε ξανά ή χρησιμοποιήστε έναν ξεχωριστό χώρο εργασίας επαναφοράς.</value>
+    <value>Δεν ήταν δυνατό το άνοιγμα του χώρου εργασίας. Δοκιμάστε ξανά ή χρησιμοποιήστε έναν ξεχωριστό χώρο εργασίας ανάκτησης.</value>
   </data>
   <data name="StartupWorkspaceHasSavedData" xml:space="preserve">
     <value>Αυτός ο χώρος εργασίας έχει ήδη αποθηκευμένα δεδομένα. Επαναφέρετε τον αρχικό χώρο φύλαξης μυστικών (secret store) ή την κεφαλίδα του τοπικού θησαυροφυλακίου και στη συνέχεια ανοίξτε ξανά το Asura.</value>
@@ -3116,7 +3116,7 @@
     <value>Τερματισμός αυτού του χώρου εργασίας και όσων εκτελούνται σε αυτόν</value>
   </data>
   <data name="WorkspaceDiscardChangesMessage" xml:space="preserve">
-    <value>Η μη αποθηκευμένη σειρά χώρων εργασίας, οι καρτέλες, τα πάνελ και οι ρυθμίσεις εκκίνησης θα χαθούν.</value>
+    <value>Η μη αποθηκευμένη σειρά χώρων εργασίας, οι καρτέλες, οι πίνακες και οι ρυθμίσεις εκκίνησης θα χαθούν.</value>
   </data>
   <data name="WorkspaceDiscardChangesTitle" xml:space="preserve">
     <value>Απόρριψη αλλαγών χώρου εργασίας;</value>
@@ -3127,7 +3127,7 @@
 {problems}</value>
   </data>
   <data name="WorkspaceDiscardOnClose" xml:space="preserve">
-    <value>Η μη αποθηκευμένη σειρά χώρων εργασίας, οι καρτέλες, τα πάνελ και οι ρυθμίσεις εκκίνησης θα χαθούν όταν {closing, select, quit {τερματιστεί το Asura} other {κλείσει αυτό το παράθυρο}}.</value>
+    <value>Η μη αποθηκευμένη σειρά χώρων εργασίας, οι καρτέλες, οι πίνακες και οι ρυθμίσεις εκκίνησης θα χαθούν όταν {closing, select, quit {τερματιστεί το Asura} other {κλείσει αυτό το παράθυρο}}.</value>
   </data>
   <data name="WorkspaceIsolationChangeCanceled" xml:space="preserve">
     <value>Η αλλαγή απομόνωσης του χώρου εργασίας ακυρώθηκε.</value>

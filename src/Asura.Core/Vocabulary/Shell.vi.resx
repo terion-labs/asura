@@ -721,7 +721,7 @@
     <value>Hủy các thay đổi cơ sở dữ liệu?</value>
   </data>
   <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
-    <value>Nhà cung cấp AI đã nhập đã bị tắt và liên kết khóa API hoặc OAuth của nó đã được tách ra. Hãy kiểm tra điểm cuối, mô hình, khả năng và xác thực trong Cài đặt trước khi bật lại.</value>
+    <value>Nhà cung cấp AI đã nhập đã bị tắt và liên kết khóa API hoặc OAuth của nó đã được tách ra. Hãy kiểm tra điểm cuối, mô hình, quyền và xác thực trong Cài đặt trước khi bật lại.</value>
   </data>
   <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
     <value>Cấu hình mạng ứng dụng đã nhập đã bị tắt. Hãy kiểm tra kết nối và thông tin xác thực đã chọn trong Cài đặt trước khi bật lại.</value>
@@ -1799,19 +1799,19 @@ Tự động chạy:
     <value>Mở khóa Asura để xem lý do.</value>
   </data>
   <data name="MainAgentChooseModels" xml:space="preserve">
-    <value>Hãy chọn các mô hình mà tác nhân sử dụng trong Cài đặt AI rồi gửi lại.</value>
+    <value>Hãy chọn các mô hình mà agent sử dụng trong Cài đặt AI rồi gửi lại.</value>
   </data>
   <data name="MainAgentFinishedBody" xml:space="preserve">
-    <value>Tác nhân trong “{workspace}” đã chạy xong và sẵn sàng để bạn xem lại.</value>
+    <value>Agent trong “{workspace}” đã hoàn tất lượt chạy và sẵn sàng để bạn xem lại.</value>
   </data>
   <data name="MainAgentFinishedTitle" xml:space="preserve">
-    <value>Tác nhân đã hoàn tất</value>
+    <value>Agent đã hoàn tất</value>
   </data>
   <data name="MainAgentMixedPolicies" xml:space="preserve">
-    <value>Một số thẻ ở đây tuân theo chính sách tác nhân riêng của màn hình đã lưu và một số khác tuân theo Cài đặt AI, nên tác nhân không thể làm việc trên tất cả cùng lúc. Hãy đóng các thẻ không cần đến hoặc đặt cùng một chính sách tác nhân cho các màn hình đã lưu đó.</value>
+    <value>Một số tab ở đây tuân theo chính sách agent riêng của màn hình đã lưu và một số khác tuân theo Cài đặt AI, nên agent không thể làm việc trên tất cả cùng lúc. Hãy đóng các tab không cần đến hoặc đặt cùng một chính sách agent cho các màn hình đã lưu đó.</value>
   </data>
   <data name="MainAgentNoTabs" xml:space="preserve">
-    <value>Không có thẻ nào đang mở để tác nhân làm việc. Hãy mở một thẻ rồi gửi lại.</value>
+    <value>Không có tab nào đang mở để agent làm việc. Hãy mở một tab rồi gửi lại.</value>
   </data>
   <data name="MainAgentPanelPinTip" xml:space="preserve">
     <value>Ghim vào bố cục không gian làm việc</value>
@@ -1820,28 +1820,28 @@ Tự động chạy:
     <value>Bỏ ghim — thả nổi trên không gian làm việc</value>
   </data>
   <data name="MainAgentPanelsClosed" xml:space="preserve">
-    <value>Một số bảng mà tác nhân được chỉ định làm việc đã bị đóng. Hãy chọn nơi tác nhân sẽ làm việc rồi gửi lại.</value>
+    <value>Một số bảng mà agent được chỉ định làm việc đã bị đóng. Hãy chọn nơi agent sẽ làm việc rồi gửi lại.</value>
   </data>
   <data name="MainAgentPoliciesConflict" xml:space="preserve">
-    <value>Chính sách tác nhân của các màn hình đã lưu đang mở tại đây không thể kết hợp với nhau. Hãy đóng các thẻ bạn không cần tác nhân hoặc chỉnh sửa chính sách tác nhân của các màn hình đã lưu đó.</value>
+    <value>Chính sách agent của các màn hình đã lưu đang mở tại đây không thể kết hợp với nhau. Hãy đóng các tab bạn không cần agent hoặc chỉnh sửa chính sách agent của các màn hình đã lưu đó.</value>
   </data>
   <data name="MainAgentPolicyModelsDiffer" xml:space="preserve">
-    <value>Các thẻ ở đây đến từ những màn hình đã lưu có chính sách tác nhân dùng nhà cung cấp hoặc mô hình AI khác nhau. Hãy đóng các thẻ bạn không cần tác nhân hoặc chọn cùng nhà cung cấp và mô hình cho các màn hình đã lưu đó.</value>
+    <value>Các tab ở đây đến từ những màn hình đã lưu có chính sách agent dùng nhà cung cấp AI hoặc mô hình khác nhau. Hãy đóng các tab bạn không cần agent hoặc chọn cùng nhà cung cấp và mô hình cho các màn hình đã lưu đó.</value>
   </data>
   <data name="MainAgentRunFailedBody" xml:space="preserve">
-    <value>Tác nhân trong “{workspace}” đã dừng do gặp lỗi. Hãy mở bảng tác nhân để xem sự cố.</value>
+    <value>Agent trong “{workspace}” đã dừng do gặp lỗi. Hãy mở bảng agent để xem sự cố.</value>
   </data>
   <data name="MainAgentRunFailedTitle" xml:space="preserve">
-    <value>Lượt chạy tác nhân thất bại</value>
+    <value>Lượt chạy agent thất bại</value>
   </data>
   <data name="MainAgentRunning" xml:space="preserve">
     <value>Đang chạy</value>
   </data>
   <data name="MainAgentScreenAllowBeforeSending" xml:space="preserve">
-    <value>Hãy mở màn hình đã lưu trong một thẻ, kiểm tra và cho phép tác nhân sử dụng trước khi gửi.</value>
+    <value>Hãy mở màn hình đã lưu trong một tab, kiểm tra và cho phép agent sử dụng trước khi gửi.</value>
   </data>
   <data name="MainAgentScreenAllowed" xml:space="preserve">
-    <value>Tác nhân có thể sử dụng “{tab}” cùng {panels} của thẻ đó. Các thay đổi sau này đối với màn hình đã lưu không làm thay đổi thẻ mà tác nhân sử dụng.</value>
+    <value>Agent có thể sử dụng “{tab}” cùng {panels} của tab đó. Các thay đổi sau này đối với màn hình đã lưu không làm thay đổi tab mà agent sử dụng.</value>
   </data>
   <data name="MainAgentScreenChanged" xml:space="preserve">
     <value>Màn hình đã lưu đã thay đổi hoặc bị xóa. Hãy chọn lại rồi kiểm tra.</value>
@@ -1850,34 +1850,34 @@ Tự động chạy:
     <value>Màn hình đã lưu đã thay đổi hoặc bị xóa. Hãy chọn lại trước khi mở trong một thẻ.</value>
   </data>
   <data name="MainAgentScreenMismatch" xml:space="preserve">
-    <value>Thẻ mới không còn khớp với màn hình đã lưu nữa, nên tác nhân không có quyền truy cập. Hãy chọn lại màn hình đã lưu.</value>
+    <value>Tab mới không còn khớp với màn hình đã lưu nữa, nên agent không có quyền truy cập. Hãy chọn lại màn hình đã lưu.</value>
   </data>
   <data name="MainAgentScreenNoAccess" xml:space="preserve">
-    <value>Việc chọn một màn hình đã lưu chưa cấp quyền truy cập cho tác nhân. Hãy mở màn hình trong một thẻ, kiểm tra thẻ đó rồi cho phép tác nhân sử dụng.</value>
+    <value>Việc chọn một màn hình đã lưu chưa cấp quyền truy cập cho agent. Hãy mở màn hình trong một tab, kiểm tra tab đó rồi cho phép agent sử dụng.</value>
   </data>
   <data name="MainAgentScreenOpenCanceled" xml:space="preserve">
-    <value>Đã hủy mở màn hình đã lưu. Tác nhân không có quyền truy cập.</value>
+    <value>Đã hủy mở màn hình đã lưu. Agent không có quyền truy cập.</value>
   </data>
   <data name="MainAgentScreenOpenFailed" xml:space="preserve">
-    <value>Asura không thể mở màn hình đã lưu trong một thẻ, nên tác nhân không có quyền truy cập. Hãy thử lại.</value>
+    <value>Asura không thể mở màn hình đã lưu trong một tab, nên agent không có quyền truy cập. Hãy thử lại.</value>
   </data>
   <data name="MainAgentScreenOpenFailedWithReason" xml:space="preserve">
-    <value>Asura không thể mở màn hình đã lưu trong một thẻ, nên tác nhân không có quyền truy cập. {reason}</value>
+    <value>Asura không thể mở màn hình đã lưu trong một tab, nên agent không có quyền truy cập. {reason}</value>
   </data>
   <data name="MainAgentScreenOpenFirst" xml:space="preserve">
-    <value>Hãy mở màn hình đã lưu trong một thẻ trước khi cho phép tác nhân sử dụng.</value>
+    <value>Hãy mở màn hình đã lưu trong một tab trước khi cho phép agent sử dụng.</value>
   </data>
   <data name="MainAgentScreenOpened" xml:space="preserve">
-    <value>Đã mở “{tab}” với {panels}. Hãy kiểm tra thẻ rồi cho phép tác nhân sử dụng.</value>
+    <value>Đã mở “{tab}” với {panels}. Hãy kiểm tra tab rồi cho phép agent sử dụng.</value>
   </data>
   <data name="MainAgentScreenOpening" xml:space="preserve">
-    <value>Đang mở “{screen}” trong một thẻ mới. Tác nhân chưa có quyền truy cập.</value>
+    <value>Đang mở “{screen}” trong một tab mới. Agent chưa có quyền truy cập.</value>
   </data>
   <data name="MainAgentScreenSelected" xml:space="preserve">
-    <value>Đã chọn “{screen}”. Tác nhân chưa có quyền truy cập. Hãy mở trong một thẻ, kiểm tra thẻ đó rồi cho phép tác nhân sử dụng.</value>
+    <value>Đã chọn “{screen}”. Agent chưa có quyền truy cập. Hãy mở trong một tab, kiểm tra tab đó rồi cho phép agent sử dụng.</value>
   </data>
   <data name="MainAgentScreenTabClosed" xml:space="preserve">
-    <value>Thẻ mà tác nhân được phép sử dụng không còn mở nữa. Hãy mở lại màn hình đã lưu và kiểm tra.</value>
+    <value>Tab mà agent được phép sử dụng không còn mở nữa. Hãy mở lại màn hình đã lưu và kiểm tra.</value>
   </data>
   <data name="MainAgentScreenTabNotVisible" xml:space="preserve">
     <value>Thẻ bạn đã kiểm tra không còn là thẻ đang hiển thị nữa. Hãy quay lại thẻ đó hoặc mở lại màn hình đã lưu.</value>
@@ -1886,7 +1886,7 @@ Tự động chạy:
     <value>Màn hình đã lưu đó không còn khả dụng nữa. Hãy chọn màn hình khác.</value>
   </data>
   <data name="MainAgentTabClosed" xml:space="preserve">
-    <value>Thẻ mà tác nhân được chỉ định làm việc đã đóng. Hãy chọn nơi tác nhân sẽ làm việc rồi gửi lại.</value>
+    <value>Tab mà agent được chỉ định làm việc đã đóng. Hãy chọn nơi agent sẽ làm việc rồi gửi lại.</value>
   </data>
   <data name="MainAgentWaitingForAnswer" xml:space="preserve">
     <value>Đang chờ câu trả lời của bạn</value>
@@ -1898,7 +1898,7 @@ Tự động chạy:
     <value>Đang chờ quyền hệ thống</value>
   </data>
   <data name="MainAgentWorkingInPanel" xml:space="preserve">
-    <value>Tác nhân AI đang làm việc trong bảng này</value>
+    <value>Agent AI đang làm việc trong bảng này</value>
   </data>
   <data name="MainAppearanceAppPreviewActive" xml:space="preserve">
     <value>Đang bật xem trước giao diện ứng dụng.</value>
@@ -2192,13 +2192,13 @@ Tự động chạy:
     <value>Kết quả kiểm tra không khớp với cài đặt máy chủ đã lưu.</value>
   </data>
   <data name="MainMcpTestOnly" xml:space="preserve">
-    <value>Bạn có thể kiểm tra máy chủ này, nhưng tác nhân không thể sử dụng nó.</value>
+    <value>Bạn có thể kiểm tra máy chủ này, nhưng agent không thể sử dụng nó.</value>
   </data>
   <data name="MainMcpTestPassedDetail" xml:space="preserve">
     <value>Đã kiểm tra vào {completed}. Tìm thấy {discovered}; {enabled}</value>
   </data>
   <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
-    <value>Đã kiểm tra vào {completed}. Tìm thấy {discovered}; {enabled} Không có công cụ nào được bật cho các lượt chạy của tác nhân.</value>
+    <value>Đã kiểm tra vào {completed}. Tìm thấy {discovered}; {enabled} Không có công cụ nào được bật cho các lượt chạy của agent.</value>
   </data>
   <data name="MainMcpTestUnavailable" xml:space="preserve">
     <value>Kiểm tra không khả dụng</value>

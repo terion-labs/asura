@@ -247,16 +247,16 @@
     <value>Άνοιγμα</value>
   </data>
   <data name="PanelCount" xml:space="preserve">
-    <value>{count, plural, one {# πλαίσιο} other {# πλαίσια}}</value>
+    <value>{count, plural, one {# πίνακας} other {# πίνακες}}</value>
   </data>
   <data name="PanelCountInSentence" xml:space="preserve">
-    <value>{count, plural, =0 {κανένα πλαίσιο} one {# πλαίσιο} other {# πλαίσια}}</value>
+    <value>{count, plural, =0 {κανέναν πίνακα} one {# πίνακα} other {# πίνακες}}</value>
   </data>
   <data name="PanelCountOfKind" xml:space="preserve">
-    <value>{kind, select, Terminal {{count, plural, one {# πλαίσιο Τερματικού} other {# πλαίσια Τερματικού}}} Browser {{count, plural, one {# πλαίσιο Περιηγητή} other {# πλαίσια Περιηγητή}}} FileViewer {{count, plural, one {# πλαίσιο Αρχείων} other {# πλαίσια Αρχείων}}} Statistics {{count, plural, one {# πλαίσιο Στατιστικών} other {# πλαίσια Στατιστικών}}} ProcessMonitor {{count, plural, one {# πλαίσιο Διεργασιών} other {# πλαίσια Διεργασιών}}} DatabaseViewer {{count, plural, one {# πλαίσιο Βάσης δεδομένων} other {# πλαίσια Βάσης δεδομένων}}} Docker {{count, plural, one {# πλαίσιο Docker} other {# πλαίσια Docker}}} Kubernetes {{count, plural, one {# πλαίσιο Kubernetes} other {# πλαίσια Kubernetes}}} Git {{count, plural, one {# πλαίσιο Git} other {# πλαίσια Git}}} other {{count, plural, one {# πλαίσιο} other {# πλαίσια}}}}</value>
+    <value>{kind, select, Terminal {{count, plural, one {# πίνακας Τερματικού} other {# πίνακες Τερματικού}}} Browser {{count, plural, one {# πίνακας Περιηγητή} other {# πίνακες Περιηγητή}}} FileViewer {{count, plural, one {# πίνακας Αρχείων} other {# πίνακες Αρχείων}}} Statistics {{count, plural, one {# πίνακας Στατιστικών} other {# πίνακες Στατιστικών}}} ProcessMonitor {{count, plural, one {# πίνακας Διεργασιών} other {# πίνακες Διεργασιών}}} DatabaseViewer {{count, plural, one {# πίνακας Βάσης δεδομένων} other {# πίνακες Βάσης δεδομένων}}} Docker {{count, plural, one {# πίνακας Docker} other {# πίνακες Docker}}} Kubernetes {{count, plural, one {# πίνακας Kubernetes} other {# πίνακες Kubernetes}}} Git {{count, plural, one {# πίνακας Git} other {# πίνακες Git}}} other {{count, plural, one {# πίνακας} other {# πίνακες}}}}</value>
   </data>
   <data name="PanelCountOrNone" xml:space="preserve">
-    <value>{count, plural, =0 {Κανένα πλαίσιο} one {# πλαίσιο} other {# πλαίσια}}</value>
+    <value>{count, plural, =0 {Κανένας πίνακας} one {# πίνακας} other {# πίνακες}}</value>
   </data>
   <data name="Password" xml:space="preserve">
     <value>Κωδικός πρόσβασης</value>

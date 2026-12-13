@@ -1273,7 +1273,7 @@
     <value>configurazione {name}</value>
   </data>
   <data name="NetworkSelectRouteToReconnect" xml:space="preserve">
-    <value>{reason} Seleziona di nuovo la route per riconnetterti.</value>
+    <value>{reason} Seleziona di nuovo la rotta per riconnetterti.</value>
   </data>
   <data name="NetworkSettingsMenuItem" xml:space="preserve">
     <value>Impostazioni di rete…</value>
@@ -1282,7 +1282,7 @@
     <value>Asura non è riuscito a salvare le impostazioni di rete. Riprova.</value>
   </data>
   <data name="NetworkSettingsSaveRefusedFallback" xml:space="preserve">
-    <value>Asura non può ancora salvare le impostazioni di rete. Scegli una route disponibile, quindi riprova.</value>
+    <value>Asura non può ancora salvare le impostazioni di rete. Scegli una rotta disponibile, quindi riprova.</value>
   </data>
   <data name="NetworkTailscaleApprovalTimedOut" xml:space="preserve">
     <value>Tailscale non ha approvato questo dispositivo entro cinque minuti. Verifica che nella pagina di accesso sia stato usato l'account di questa tailnet e che il piano della tailnet sia attivo, quindi riconnettiti. Una chiave di autenticazione nelle impostazioni della connessione consente di accedere senza browser.</value>
@@ -1318,7 +1318,7 @@
     <value>L'indirizzo selezionato appartiene allo stesso client Tailscale privato di Asura. Seleziona un altro dispositivo Tailscale come nodo di uscita.</value>
   </data>
   <data name="NetworkTailscaleExitNodeNotAdvertised" xml:space="preserve">
-    <value>Tailscale ha trovato il dispositivo, ma non offre un nodo di uscita a questo client. Verifica l'annuncio del nodo di uscita e l'approvazione della route.</value>
+    <value>Tailscale ha trovato il dispositivo, ma non offre un nodo di uscita a questo client. Verifica l'annuncio del nodo di uscita e l'approvazione della rotta.</value>
   </data>
   <data name="NetworkTailscaleExitNodeNotVisible" xml:space="preserve">
     <value>Il nome o l'IP selezionato non è nella mappa dei peer di questo client. Verifica la visibilità del dispositivo e l'accesso al nodo di uscita nei criteri della tailnet, oppure prova l'IP Tailscale del nodo.</value>
@@ -1336,7 +1336,7 @@
     <value>Selezione del nodo di uscita Tailscale…</value>
   </data>
   <data name="NetworkTailscaleSignInLinkInvalid" xml:space="preserve">
-    <value>Tailscale ha restituito un link di accesso non valido. Controlla il server di controllo nelle impostazioni della route.</value>
+    <value>Tailscale ha restituito un link di accesso non valido. Controlla il server di controllo nelle impostazioni della rotta.</value>
   </data>
   <data name="NetworkTailscaleSignInProcessFailed" xml:space="preserve">
     <value>Impossibile eseguire il processo di accesso a Tailscale. Prova a connetterti di nuovo.</value>
@@ -1345,7 +1345,7 @@
     <value>Accesso effettuato alla tailnet “{tailnet}”.</value>
   </data>
   <data name="NetworkTailscaleSignedInDifferent" xml:space="preserve">
-    <value>Accesso effettuato alla tailnet “{tailnet}”, anziché “{previous}” usata in precedenza da questa route.</value>
+    <value>Accesso effettuato alla tailnet “{tailnet}”, anziché “{previous}” usata in precedenza da questa rotta.</value>
   </data>
   <data name="NetworkTailscaleSocksUnavailable" xml:space="preserve">
     <value>Tailscale segnala una sessione in esecuzione, ma il relativo listener SOCKS locale non è disponibile.</value>
@@ -1372,7 +1372,7 @@
     <value>Connessione di {name} annullata.</value>
   </data>
   <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
-    <value>Connessione di {name} alla route pacchetti dell'area di lavoro…</value>
+    <value>Connessione di {name} alla rotta pacchetti dell'area di lavoro…</value>
   </data>
   <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
     <value>Connessione di {name} tramite la rete userspace limitata all'app…</value>
@@ -1390,7 +1390,7 @@
     <value>Il kill switch VPN dell'area di lavoro non è riuscito a ripristinare il traffico in uscita diretto dell'ambiente isolato.</value>
   </data>
   <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
-    <value>{name} non è riuscito a stabilire la route pacchetti dell'area di lavoro.</value>
+    <value>{name} non è riuscito a stabilire la rotta pacchetti dell'area di lavoro.</value>
   </data>
   <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
     <value>Impossibile avviare il processo userspace di {name}.</value>
@@ -1408,13 +1408,13 @@
     <value>{name} ha stabilito la propria sessione VPN limitata all'app.</value>
   </data>
   <data name="NetworkVpnSocksRouteNotReady" xml:space="preserve">
-    <value>{name} non ha esposto una route SOCKS5 limitata all'app pronta.</value>
+    <value>{name} non ha esposto una rotta SOCKS5 limitata all'app pronta.</value>
   </data>
   <data name="NetworkVpnStepTimedOut" xml:space="preserve">
     <value>{name} non ha completato in tempo il passaggio di connessione corrente.</value>
   </data>
   <data name="NetworkingAddRouteButtonName" xml:space="preserve">
-    <value>Aggiungi una route</value>
+    <value>Aggiungi una rotta</value>
   </data>
   <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
     <value>Tutte le aree di lavoro usano questa impostazione, a meno che le loro impostazioni non la sostituiscano.</value>
@@ -1426,28 +1426,28 @@
     <value>Diretta usa la rete di questo computer.</value>
   </data>
   <data name="NetworkingDefaultRouteLabel" xml:space="preserve">
-    <value>Route</value>
+    <value>Rotta</value>
   </data>
   <data name="NetworkingDefaultRouteName" xml:space="preserve">
-    <value>Route predefinita</value>
+    <value>Rotta predefinita</value>
   </data>
   <data name="NetworkingDefaultRouteProblemName" xml:space="preserve">
-    <value>Problema con la route predefinita</value>
+    <value>Problema con la rotta predefinita</value>
   </data>
   <data name="NetworkingDeleteRouteButtonName" xml:space="preserve">
-    <value>Elimina la route selezionata</value>
+    <value>Elimina la rotta selezionata</value>
   </data>
   <data name="NetworkingDeleteRouteTooltip" xml:space="preserve">
-    <value>Elimina route…</value>
+    <value>Elimina rotta…</value>
   </data>
   <data name="NetworkingDescription" xml:space="preserve">
-    <value>Invia il traffico dell'area di lavoro tramite un proxy o una VPN salvati. Ogni area di lavoro segue l'impostazione predefinita seguente o sceglie la propria route.</value>
+    <value>Invia il traffico dell'area di lavoro tramite un proxy o una VPN salvati. Ogni area di lavoro segue l'impostazione predefinita seguente o sceglie la propria rotta.</value>
   </data>
   <data name="NetworkingHeading" xml:space="preserve">
     <value>Rete</value>
   </data>
   <data name="NetworkingKillSwitchDescription" xml:space="preserve">
-    <value>Blocca il traffico instradato quando la route non funziona invece di connettersi direttamente. I programmi che ignorano le impostazioni proxy non vengono bloccati; isola un'area di lavoro se deve esserlo ogni processo.</value>
+    <value>Blocca il traffico instradato quando la rotta non funziona invece di connettersi direttamente. I programmi che ignorano le impostazioni proxy non vengono bloccati; isola un'area di lavoro se deve esserlo ogni processo.</value>
   </data>
   <data name="NetworkingKillSwitchLabel" xml:space="preserve">
     <value>Kill switch</value>
@@ -1459,19 +1459,19 @@
     <value>Sposta nell'area di lavoro</value>
   </data>
   <data name="NetworkingNewRouteTooltip" xml:space="preserve">
-    <value>Nuova route…</value>
+    <value>Nuova rotta…</value>
   </data>
   <data name="NetworkingNoRoutesText" xml:space="preserve">
     <value>Aggiungi un proxy o una VPN, quindi impostalo come predefinito o rendilo disponibile per un'area di lavoro.</value>
   </data>
   <data name="NetworkingNoRoutesTitle" xml:space="preserve">
-    <value>Ancora nessuna route</value>
+    <value>Ancora nessuna rotta</value>
   </data>
   <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
-    <value>Queste mantengono route utilizzabili solo da loro. Apri le impostazioni di rete di un'area di lavoro per visualizzarle.</value>
+    <value>Queste mantengono rotte utilizzabili solo da loro. Apri le impostazioni di rete di un'area di lavoro per visualizzarle.</value>
   </data>
   <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
-    <value>Aree di lavoro con proprie route</value>
+    <value>Aree di lavoro con proprie rotte</value>
   </data>
   <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
     <value>Queste mantengono le proprie impostazioni di rete, quindi le modifiche apportate qui non hanno effetto su di esse.</value>
@@ -1483,7 +1483,7 @@
     <value>Proxy e VPN salvati disponibili per ogni area di lavoro. Le credenziali restano in {store}.</value>
   </data>
   <data name="NetworkingRoutesHeading" xml:space="preserve">
-    <value>Route</value>
+    <value>Rotte</value>
   </data>
   <data name="NewConnectionCredentialButtonName" xml:space="preserve">
     <value>Nuova credenziale di connessione</value>
@@ -1507,10 +1507,10 @@
     <value>Nuova passphrase chiave privata</value>
   </data>
   <data name="NewRouteDefaultName" xml:space="preserve">
-    <value>Nuova route</value>
+    <value>Nuova rotta</value>
   </data>
   <data name="NewRouteTitle" xml:space="preserve">
-    <value>Nuova route</value>
+    <value>Nuova rotta</value>
   </data>
   <data name="NoCredentialDetail" xml:space="preserve">
     <value>Non usare alcuna credenziale per questo campo.</value>
@@ -1522,7 +1522,7 @@
     <value>Nessuna chiave attendibile precedente</value>
   </data>
   <data name="NoRoutesOfferedMenuItem" xml:space="preserve">
-    <value>Nessuna route disponibile</value>
+    <value>Nessuna rotta disponibile</value>
   </data>
   <data name="NoStoredCredentialOption" xml:space="preserve">
     <value>Nessuna credenziale memorizzata</value>
@@ -1531,16 +1531,16 @@
     <value>Apri impostazioni di rete</value>
   </data>
   <data name="OpenRouteBeforeSaving" xml:space="preserve">
-    <value>Apri una route prima di salvarla.</value>
+    <value>Apri una rotta prima di salvarla.</value>
   </data>
   <data name="OpenRouteBeforeTesting" xml:space="preserve">
-    <value>Apri una route prima di testarla.</value>
+    <value>Apri una rotta prima di testarla.</value>
   </data>
   <data name="OpenVpnConfigurationHint" xml:space="preserve">
     <value>Il file di configurazione del client, archiviato in {store}.</value>
   </data>
   <data name="OpenVpnPasswordHint" xml:space="preserve">
-    <value>Facoltativa. Senza una password memorizzata, viene richiesta a ogni connessione della route.</value>
+    <value>Facoltativa. Senza una password memorizzata, viene richiesta a ogni connessione della rotta.</value>
   </data>
   <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
     <value>Credenziale profilo OpenVPN</value>
@@ -1672,7 +1672,7 @@
     <value>Protocollo proxy</value>
   </data>
   <data name="ProxyReadyDetail" xml:space="preserve">
-    <value>Il proxy ha superato il controllo su questo computer. Il collegamento all'area di lavoro isolata viene verificato quando la route viene selezionata in un'area di lavoro.</value>
+    <value>Il proxy ha superato il controllo su questo computer. Il collegamento all'area di lavoro isolata viene verificato quando la rotta viene selezionata in un'area di lavoro.</value>
   </data>
   <data name="ProxyUsernameFieldName" xml:space="preserve">
     <value>Nome utente proxy</value>
@@ -1681,7 +1681,7 @@
     <value>Obbligatorio quando si usa una password.</value>
   </data>
   <data name="ReadingRouteCredentialsDetail" xml:space="preserve">
-    <value>Lettura delle credenziali di questa route da {store}…</value>
+    <value>Lettura delle credenziali di questa rotta da {store}…</value>
   </data>
   <data name="RecoveryEditProfile" xml:space="preserve">
     <value>Modifica la connessione, quindi riprova.</value>
@@ -1768,19 +1768,19 @@
     <value>Un'area di lavoro è connessa con queste impostazioni Tailscale. La relativa sessione autenticata è attiva; non è necessario alcun altro accesso.</value>
   </data>
   <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
-    <value>Route già connessa</value>
+    <value>Rotta già connessa</value>
   </data>
   <data name="RouteConnectFailed" xml:space="preserve">
-    <value>Asura non è riuscito a connettersi. Controlla le impostazioni della route, quindi riprova.</value>
+    <value>Asura non è riuscito a connettersi. Controlla le impostazioni della rotta, quindi riprova.</value>
   </data>
   <data name="RouteConnectionTestUnavailable" xml:space="preserve">
-    <value>I test di connessione non sono disponibili finché non potranno usare la route di rete attiva dell'area di lavoro.</value>
+    <value>I test di connessione non sono disponibili finché non potranno usare la rotta di rete attiva dell'area di lavoro.</value>
   </data>
   <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
-    <value>{store} non è riuscito a fornire i dettagli delle credenziali per questa route.</value>
+    <value>{store} non è riuscito a fornire i dettagli delle credenziali per questa rotta.</value>
   </data>
   <data name="RouteDeleteFailed" xml:space="preserve">
-    <value>Asura non è riuscito a eliminare la route. Riprova.</value>
+    <value>Asura non è riuscito a eliminare la rotta. Riprova.</value>
   </data>
   <data name="RouteDeleted" xml:space="preserve">
     <value>Eliminata {name}.</value>
@@ -1789,7 +1789,7 @@
     <value>Eliminata “{name}”, ma non è stato possibile rimuovere una credenziale da {store}. Eliminala in Impostazioni › Sicurezza e segreti.</value>
   </data>
   <data name="RouteDraftDiscardedCredentialNotRemoved" xml:space="preserve">
-    <value>La bozza della route è stata scartata, ma non è stato possibile rimuovere una credenziale inutilizzata da {store}. Eliminala in Impostazioni › Sicurezza e segreti.</value>
+    <value>La bozza della rotta è stata scartata, ma non è stato possibile rimuovere una credenziale inutilizzata da {store}. Eliminala in Impostazioni › Sicurezza e segreti.</value>
   </data>
   <data name="RouteEditorSubtitle" xml:space="preserve">
     <value>La connessione memorizza i riferimenti alle credenziali; i valori restano in {store}.</value>
@@ -1813,28 +1813,28 @@
     <value>Configurazione client WireGuard archiviata in {store}.</value>
   </data>
   <data name="RouteNameFieldName" xml:space="preserve">
-    <value>Nome route</value>
+    <value>Nome rotta</value>
   </data>
   <data name="RouteNamePlaceholder" xml:space="preserve">
     <value>VPN ufficio</value>
   </data>
   <data name="RouteNameRequired" xml:space="preserve">
-    <value>Inserisci un nome per questa route.</value>
+    <value>Inserisci un nome per questa rotta.</value>
   </data>
   <data name="RouteNoLongerExists" xml:space="preserve">
-    <value>Questa route non esiste più.</value>
+    <value>Questa rotta non esiste più.</value>
   </data>
   <data name="RoutePasswordHint" xml:space="preserve">
-    <value>Una password memorizzata oppure una richiesta a ogni connessione della route.</value>
+    <value>Una password memorizzata oppure una richiesta a ogni connessione della rotta.</value>
   </data>
   <data name="RouteSaveFailed" xml:space="preserve">
-    <value>Asura non è riuscito a salvare la route. Riprova.</value>
+    <value>Asura non è riuscito a salvare la rotta. Riprova.</value>
   </data>
   <data name="RouteSaveFailedCredentialNotRemoved" xml:space="preserve">
     <value>{message} Non è stato possibile rimuovere una credenziale inutilizzata da {store}.</value>
   </data>
   <data name="RouteSaveRefusedFallback" xml:space="preserve">
-    <value>Asura non può salvare la route con queste impostazioni. Controlla ogni valore, quindi salva di nuovo.</value>
+    <value>Asura non può salvare la rotta con queste impostazioni. Controlla ogni valore, quindi salva di nuovo.</value>
   </data>
   <data name="RouteSaved" xml:space="preserve">
     <value>Salvata {name}.</value>
@@ -1843,16 +1843,16 @@
     <value>Salvata “{name}”, ma non è stato possibile rimuovere una vecchia credenziale da {store}. Eliminala in Impostazioni › Sicurezza e segreti.</value>
   </data>
   <data name="RouteSettingsControlCharacters" xml:space="preserve">
-    <value>Rimuovi le interruzioni di riga e gli altri caratteri di controllo dalle impostazioni della route.</value>
+    <value>Rimuovi le interruzioni di riga e gli altri caratteri di controllo dalle impostazioni della rotta.</value>
   </data>
   <data name="RouteSettingsNeedAttentionStatus" xml:space="preserve">
     <value>Le impostazioni richiedono attenzione</value>
   </data>
   <data name="RouteSettingsUnusable" xml:space="preserve">
-    <value>Asura non può usare queste impostazioni della route. Controlla ogni campo, quindi riprova.</value>
+    <value>Asura non può usare queste impostazioni della rotta. Controlla ogni campo, quindi riprova.</value>
   </data>
   <data name="RouteSettingsValid" xml:space="preserve">
-    <value>Le impostazioni della route sono valide.</value>
+    <value>Le impostazioni della rotta sono valide.</value>
   </data>
   <data name="RouteStatusValid" xml:space="preserve">
     <value>Valida</value>
@@ -1861,13 +1861,13 @@
     <value>Il test è stato annullato e la relativa connessione temporanea è stata chiusa.</value>
   </data>
   <data name="RouteTestCleanupFailedDetail" xml:space="preserve">
-    <value>Asura non è riuscito a chiudere completamente la connessione di test. Riavvia Asura prima di usare questa route.</value>
+    <value>Asura non è riuscito a chiudere completamente la connessione di test. Riavvia Asura prima di usare questa rotta.</value>
   </data>
   <data name="RouteTestCleanupFailedStatus" xml:space="preserve">
     <value>Pulizia non riuscita</value>
   </data>
   <data name="RouteTestCouldNotFinish" xml:space="preserve">
-    <value>Asura non è riuscito a completare il test della route. Riprova.</value>
+    <value>Asura non è riuscito a completare il test della rotta. Riprova.</value>
   </data>
   <data name="RouteTestCredentialCleanupFailedDetail" xml:space="preserve">
     <value>Non è stato possibile rimuovere una credenziale di test temporanea da {store}. Annulla la bozza per riprovare.</value>
@@ -1879,22 +1879,22 @@
     <value>Testa la bozza corrente senza salvarla.</value>
   </data>
   <data name="RouteTestRefusedFallback" xml:space="preserve">
-    <value>Asura non può testare la route con queste impostazioni. Controlla ogni valore, quindi riprova il test.</value>
+    <value>Asura non può testare la rotta con queste impostazioni. Controlla ogni valore, quindi riprova il test.</value>
   </data>
   <data name="RouteTestResultName" xml:space="preserve">
-    <value>Risultato del test della route</value>
+    <value>Risultato del test della rotta</value>
   </data>
   <data name="RouteTestUnavailableDetail" xml:space="preserve">
-    <value>Il test delle route non è disponibile in questa versione di Asura.</value>
+    <value>Il test delle rotte non è disponibile in questa versione di Asura.</value>
   </data>
   <data name="RouteTestUnavailableStatus" xml:space="preserve">
     <value>Test non disponibile</value>
   </data>
   <data name="RouteTypePickerName" xml:space="preserve">
-    <value>Tipo di route</value>
+    <value>Tipo di rotta</value>
   </data>
   <data name="RouteUsageDefaultRoute" xml:space="preserve">
-    <value>Route predefinita</value>
+    <value>Rotta predefinita</value>
   </data>
   <data name="RouteUsageUsedBy" xml:space="preserve">
     <value>Usata da {names}</value>
@@ -1933,7 +1933,7 @@
     <value>Salva questa connessione per dopo</value>
   </data>
   <data name="SaveRouteButton" xml:space="preserve">
-    <value>Salva route</value>
+    <value>Salva rotta</value>
   </data>
   <data name="SavedCredentialHeading" xml:space="preserve">
     <value>Credenziale salvata</value>
@@ -2086,7 +2086,7 @@
     <value>Il server non ha risposto. Verifica che l'host sia raggiungibile, quindi riprova.</value>
   </data>
   <data name="SshTunnelOpenFailed" xml:space="preserve">
-    <value>{target, select, browser {Asura non è riuscito ad aprire la route del browser tramite “{connection}”.} other {Asura non è riuscito ad aprire il tunnel SSH tramite “{connection}”.}}</value>
+    <value>{target, select, browser {Asura non è riuscito ad aprire la rotta del browser tramite “{connection}”.} other {Asura non è riuscito ad aprire il tunnel SSH tramite “{connection}”.}}</value>
   </data>
   <data name="SshTunnelPickerName" xml:space="preserve">
     <value>Connessione tunnel SSH</value>
@@ -2107,13 +2107,13 @@
     <value>Memorizza la password in {store}</value>
   </data>
   <data name="StoredPasswordNotUpdatedDetail" xml:space="preserve">
-    <value>Asura non è riuscito ad aggiornare la password per “{name}”. La route potrebbe essere cambiata mentre questa finestra era aperta oppure {store} potrebbe essere bloccato.</value>
+    <value>Asura non è riuscito ad aggiornare la password per “{name}”. La rotta potrebbe essere cambiata mentre questa finestra era aperta oppure {store} potrebbe essere bloccato.</value>
   </data>
   <data name="StoredPasswordNotUpdatedHeading" xml:space="preserve">
     <value>Password memorizzata non aggiornata</value>
   </data>
   <data name="StoredPasswordNotUpdatedNotice" xml:space="preserve">
-    <value>La route resta connessa. Puoi sostituire la password memorizzata in Impostazioni › Rete.</value>
+    <value>La rotta resta connessa. Puoi sostituire la password memorizzata in Impostazioni › Rete.</value>
   </data>
   <data name="StoredPasswordNote" xml:space="preserve">
     <value>Per questa connessione è memorizzata una password. Lasciando vuoto il campo la mantieni; memorizzandone una nuova la sostituisci.</value>
@@ -2158,10 +2158,10 @@
     <value>Test superato</value>
   </data>
   <data name="TestRouteButton" xml:space="preserve">
-    <value>Testa route</value>
+    <value>Testa rotta</value>
   </data>
   <data name="TestRouteButtonName" xml:space="preserve">
-    <value>Testa la route</value>
+    <value>Testa la rotta</value>
   </data>
   <data name="TestingConnectionStatus" xml:space="preserve">
     <value>Test della connessione</value>
@@ -2170,7 +2170,7 @@
     <value>Test in corso…</value>
   </data>
   <data name="TestingRouteStatus" xml:space="preserve">
-    <value>Test della route</value>
+    <value>Test della rotta</value>
   </data>
   <data name="TrustHostKeyButton" xml:space="preserve">
     <value>Considera attendibile chiave host…</value>
@@ -2203,7 +2203,7 @@
     <value>Nome utente tunnel</value>
   </data>
   <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
-    <value>Disattiva la route dell'area di lavoro</value>
+    <value>Disattiva la rotta dell'area di lavoro</value>
   </data>
   <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
     <value>Il driver {engine} di questa build non può usare un parametro nell'URL. Scrivi invece la connessione come coppie chiave=valore.</value>
@@ -2221,7 +2221,7 @@
     <value>Aggiornare la password memorizzata per “{name}”?</value>
   </data>
   <data name="UpdateStoredPasswordNotice" xml:space="preserve">
-    <value>Altrimenti la password memorizzata resta invariata e questa route usa la password sostitutiva finché non si disconnette.</value>
+    <value>Altrimenti la password memorizzata resta invariata e questa rotta usa la password sostitutiva finché non si disconnette.</value>
   </data>
   <data name="UseConnectionName" xml:space="preserve">
     <value>Usa la connessione {name}</value>
@@ -2230,7 +2230,7 @@
     <value>Usa cartella</value>
   </data>
   <data name="UseRouteName" xml:space="preserve">
-    <value>Usa la route {name}</value>
+    <value>Usa la rotta {name}</value>
   </data>
   <data name="UsernameOptionalLabel" xml:space="preserve">
     <value>Nome utente (facoltativo)</value>

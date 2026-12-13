@@ -160,7 +160,7 @@
     <value>Valitse Kubeconfig-tiedosto</value>
   </data>
   <data name="ChooseRepositoryPickerTitle" xml:space="preserve">
-    <value>Valitse tietovarasto</value>
+    <value>Valitse arkisto</value>
   </data>
   <data name="ChooseRouteOrDirect" xml:space="preserve">
     <value>Valitse reitti tai valitse Suora.</value>
@@ -226,7 +226,7 @@
     <value>Yhteys peruutettiin.</value>
   </data>
   <data name="ConnectionErrorContainerNotFound" xml:space="preserve">
-    <value>Valittua säilöä ei ole olemassa tai se ei ole käynnissä.</value>
+    <value>Valittua säiliötä ei ole olemassa tai se ei ole käynnissä.</value>
   </data>
   <data name="ConnectionErrorDistributionNotFound" xml:space="preserve">
     <value>Valittua WSL-jakelua ei ole asennettu.</value>
@@ -367,7 +367,7 @@
     <value>Yhteyden määritys on kelvollinen.</value>
   </data>
   <data name="ConnectionTestVerifiedDocker" xml:space="preserve">
-    <value>Docker-säilö on tavoitettavissa.</value>
+    <value>Docker-säiliö on tavoitettavissa.</value>
   </data>
   <data name="ConnectionTestVerifiedRuntime" xml:space="preserve">
     <value>Vaadittu ajonaikainen ympäristö on saatavilla.</value>
@@ -388,7 +388,7 @@
     <value>Paikallinen kansio</value>
   </data>
   <data name="ConnectionTypeLocalRepository" xml:space="preserve">
-    <value>Paikallinen tietovarasto</value>
+    <value>Paikallinen arkisto</value>
   </data>
   <data name="ControlServerInvalid" xml:space="preserve">
     <value>Anna ohjauspalvelin täydellisenä HTTPS-osoitteena, kuten https://login.example.com, tai jätä kenttä tyhjäksi.</value>
@@ -409,7 +409,7 @@
     <value>tietokanta {name}</value>
   </data>
   <data name="CredentialDependentFileProvider" xml:space="preserve">
-    <value>tiedostopalveluntarjoaja {name}</value>
+    <value>tiedostontarjoaja {name}</value>
   </data>
   <data name="CredentialDependentKubernetesConnection" xml:space="preserve">
     <value>Kubernetes-yhteys {name}</value>
@@ -685,10 +685,10 @@
     <value>Poista…</value>
   </data>
   <data name="DockerContainerLabel" xml:space="preserve">
-    <value>Säilö</value>
+    <value>Säiliö</value>
   </data>
   <data name="DockerContainerRequired" xml:space="preserve">
-    <value>Docker-säilö on pakollinen.</value>
+    <value>Docker-säiliö on pakollinen.</value>
   </data>
   <data name="DockerContextOptionalLabel" xml:space="preserve">
     <value>Docker-konteksti (valinnainen)</value>
@@ -787,7 +787,7 @@
     <value>Anna yhdyskäytävä täydellisenä HTTPS-osoitteena, kuten https://vpn.example.com.</value>
   </data>
   <data name="GitUnavailableForBrowsing" xml:space="preserve">
-    <value>Git ei ole käytettävissä tässä Asuran versiossa, joten tietovarastoja ei voi selata.</value>
+    <value>Git ei ole käytettävissä tässä Asuran versiossa, joten arkistoja ei voi selata.</value>
   </data>
   <data name="HostKeyAlgorithmHeading" xml:space="preserve">
     <value>Algoritmi</value>
@@ -958,7 +958,7 @@
     <value>Projektitiedostot</value>
   </data>
   <data name="NamePlaceholderProjectRepository" xml:space="preserve">
-    <value>Projektin tietovarasto</value>
+    <value>Projektin arkisto</value>
   </data>
   <data name="NamePlaceholderSharedFiles" xml:space="preserve">
     <value>Jaetut tiedostot</value>
@@ -1555,7 +1555,7 @@
     <value>Salasanatodennukseen, kuten Proton VPN. Jätä tyhjäksi pelkkää varmennetta käyttäville profiileille.</value>
   </data>
   <data name="OpeningRepositoryStatus" xml:space="preserve">
-    <value>Avataan tietovarastoa</value>
+    <value>Avataan arkistoa</value>
   </data>
   <data name="OptionalHint" xml:space="preserve">
     <value>Valinnainen.</value>
@@ -1699,7 +1699,7 @@
     <value>Tarkista isäntäavain ja yhdistä sitten uudelleen.</value>
   </data>
   <data name="RecoverySelectContainer" xml:space="preserve">
-    <value>Valitse käynnissä oleva kontti ja yritä sitten uudelleen.</value>
+    <value>Valitse käynnissä oleva säiliö ja yritä sitten uudelleen.</value>
   </data>
   <data name="RecoverySelectDistribution" xml:space="preserve">
     <value>Valitse asennettu WSL-jakelu ja yritä sitten uudelleen.</value>
@@ -1735,28 +1735,28 @@
     <value>Syötä korvaava arvo ennen tunnistetiedon kierrättämistä.</value>
   </data>
   <data name="RepositoryBrowseRefusedFallback" xml:space="preserve">
-    <value>Asura ei voi selata tietovarastoa näillä asetuksilla. Tarkista isäntä- ja kirjautumistiedot ja yritä sitten uudelleen.</value>
+    <value>Asura ei voi selata arkistoa näillä asetuksilla. Tarkista isäntä- ja kirjautumistiedot ja yritä sitten uudelleen.</value>
   </data>
   <data name="RepositoryNotOpenedStatus" xml:space="preserve">
-    <value>Tietovarastoa ei avattu</value>
+    <value>Arkistoa ei avattu</value>
   </data>
   <data name="RepositoryOpenedDetail" xml:space="preserve">
-    <value>Git-tietovarasto sijainnissa {path}.</value>
+    <value>Git-arkisto sijainnissa {path}.</value>
   </data>
   <data name="RepositoryOpenedStatus" xml:space="preserve">
-    <value>Tietovarasto avattu</value>
+    <value>Arkisto avattu</value>
   </data>
   <data name="RepositoryPathFieldName" xml:space="preserve">
-    <value>Git-tietovaraston polku</value>
+    <value>Git-arkiston polku</value>
   </data>
   <data name="RepositoryPathHint" xml:space="preserve">
-    <value>Yhteys avautuu tässä tietovarastossa.</value>
+    <value>Yhteys avautuu tässä arkistossa.</value>
   </data>
   <data name="RepositoryPathLabel" xml:space="preserve">
-    <value>Tietovaraston polku</value>
+    <value>Arkiston polku</value>
   </data>
   <data name="RepositoryPathRequired" xml:space="preserve">
-    <value>Tietovaraston polku vaaditaan.</value>
+    <value>Arkiston polku vaaditaan.</value>
   </data>
   <data name="ResolvingRepositoryDetail" xml:space="preserve">
     <value>Selvitetään polkua {path} kohteessa…</value>
@@ -2248,7 +2248,7 @@
     <value>Suoritusympäristö- ja tunnistetietoviittaukset ovat kelvolliset. Tallennettu tunnistetieto haetaan vasta päätteen käynnistyessä.</value>
   </data>
   <data name="VerificationContainerReachable" xml:space="preserve">
-    <value>Docker-kontti on tavoitettavissa.</value>
+    <value>Docker-säiliö on tavoitettavissa.</value>
   </data>
   <data name="VerificationDistributionReachable" xml:space="preserve">
     <value>WSL-jakelu on tavoitettavissa.</value>

@@ -46,7 +46,7 @@
     <value>Takaisin resursseihin</value>
   </data>
   <data name="BrowseContainerFiles" xml:space="preserve">
-    <value>Selaa kontin tiedostoja</value>
+    <value>Selaa säiliön tiedostoja</value>
   </data>
   <data name="CatalogPanelConnectionMissing" xml:space="preserve">
     <value>Paneeli käyttää Kubernetes-yhteyttä, jota ei enää ole. Valitse sille toinen yhteys.</value>
@@ -76,7 +76,7 @@
     <value>Helm-chartin versio</value>
   </data>
   <data name="ChooseContainerWatermark" xml:space="preserve">
-    <value>Valitse kontti</value>
+    <value>Valitse säiliö</value>
   </data>
   <data name="ChooseNamespaceTooltip" xml:space="preserve">
     <value>Valitse nimiavaruus</value>
@@ -124,7 +124,7 @@
     <value>Kyseistä Kubernetes-yhteyttä ei enää ole.</value>
   </data>
   <data name="ContainerLabel" xml:space="preserve">
-    <value>Kontti</value>
+    <value>Säiliö</value>
   </data>
   <data name="ContainerNotReady" xml:space="preserve">
     <value>Ei valmis</value>
@@ -157,7 +157,7 @@
     <value>Aseta solmu {node} cordon-tilaan. Palvelimen testiajo onnistui.</value>
   </data>
   <data name="CpuHistoryName" xml:space="preserve">
-    <value>Kontin {container} CPU-historia viimeisen tunnin ajalta</value>
+    <value>Säiliön {container} CPU-historia viimeisen tunnin ajalta</value>
   </data>
   <data name="CredentialCommandDetails" xml:space="preserve">
     <value>{command}
@@ -415,34 +415,34 @@ Sormenjälki: {fingerprint}</value>
     <value>Liittyvät tapahtumat eivät ole saatavilla. Päivitä resurssi yrittääksesi uudelleen.</value>
   </data>
   <data name="FilesAccessDenied" xml:space="preserve">
-    <value>Kontin käyttäjä ei voi lukea tätä sijaintia.</value>
+    <value>Säiliön käyttäjä ei voi lukea tätä sijaintia.</value>
   </data>
   <data name="FilesCommandFailed" xml:space="preserve">
-    <value>Kontin tiedostokomento epäonnistui. Tarkista polku ja vaaditut kontin työkalut.</value>
+    <value>Säiliön tiedostokomento epäonnistui. Tarkista polku ja vaaditut säiliön työkalut.</value>
   </data>
   <data name="FilesExecUnavailable" xml:space="preserve">
-    <value>Asura ei voi lukea tätä konttia. Tarkista, että podi on yhä olemassa, että sinulla on lupa suorittaa siinä komentoja ja että työtila on yhdistetty.</value>
+    <value>Asura ei voi lukea tätä säiliötä. Tarkista, että pod on yhä olemassa, että sinulla on lupa suorittaa siinä komentoja ja että työtila on yhdistetty.</value>
   </data>
   <data name="FilesFolderTooLarge" xml:space="preserve">
     <value>Tämä kansio ylittää 10 000 kohteen selausrajan.</value>
   </data>
   <data name="FilesLocationOutside" xml:space="preserve">
-    <value>Tiedostosijainti tai vastaus ei kuulu tähän konttiin.</value>
+    <value>Tiedostosijainti tai vastaus ei kuulu tähän säiliöön.</value>
   </data>
   <data name="FilesPathMissing" xml:space="preserve">
     <value>Polku puuttuu tai ei ole tavallinen tiedosto tai kansio.</value>
   </data>
   <data name="FilesReadOnly" xml:space="preserve">
-    <value>Kubernetes-kontin selaus on vain luku -tilassa.</value>
+    <value>Kubernetes-säiliön selaus on vain luku -tilassa.</value>
   </data>
   <data name="FilesReadTimedOut" xml:space="preserve">
-    <value>Kontin tiedoston luku aikakatkaistiin. Tarkista kontti ja yritä uudelleen.</value>
+    <value>Säiliön tiedoston luku aikakatkaistiin. Tarkista säiliö ja yritä uudelleen.</value>
   </data>
   <data name="FilesStreamFailed" xml:space="preserve">
-    <value>Kontin tiedostovirta epäonnistui tai ylitti kokorajansa.</value>
+    <value>Säiliön tiedostovirta epäonnistui tai ylitti kokorajansa.</value>
   </data>
   <data name="FilesToolsMissing" xml:space="preserve">
-    <value>Kontin tiedostot vaativat ohjelmat /bin/sh ja head valitussa kontissa.</value>
+    <value>Säiliön tiedostot vaativat ohjelmat /bin/sh ja head valitussa säiliössä.</value>
   </data>
   <data name="FindBackingPods" xml:space="preserve">
     <value>Etsi valmiit taustapodit</value>
@@ -751,7 +751,7 @@ Sormenjälki: {fingerprint}</value>
     <value>Ladataan Kubernetes-resursseja</value>
   </data>
   <data name="LogContainerHint" xml:space="preserve">
-    <value>Valinnainen yhden kontin podeille</value>
+    <value>Valinnainen yhden säiliön podeille</value>
   </data>
   <data name="LogContainerName" xml:space="preserve">
     <value>Podin lokikontti</value>
@@ -796,7 +796,7 @@ Sormenjälki: {fingerprint}</value>
     <value>Manifestinäkymä</value>
   </data>
   <data name="MemoryHistoryName" xml:space="preserve">
-    <value>Kontin {container} muistihistoria viimeisen tunnin ajalta</value>
+    <value>Säiliön {container} muistihistoria viimeisen tunnin ajalta</value>
   </data>
   <data name="MetricHistoryName" xml:space="preserve">
     <value>Metriikkahistoriasarja</value>
@@ -1015,7 +1015,7 @@ Sormenjälki: {fingerprint}</value>
     <value>Esikatsele tyhjennys</value>
   </data>
   <data name="PreviousContainerLogs" xml:space="preserve">
-    <value>Edellinen kontti</value>
+    <value>Edellinen säiliö</value>
   </data>
   <data name="PrometheusUsageWindow" xml:space="preserve">
     <value>CPU-kulutus 5 min ajalta; nykyinen muisti</value>
@@ -1033,7 +1033,7 @@ Sormenjälki: {fingerprint}</value>
     <value>Klusteri-IP</value>
   </data>
   <data name="PropertyContainerRuntime" xml:space="preserve">
-    <value>Konttiajoympäristö</value>
+    <value>Säiliöajoympäristö</value>
   </data>
   <data name="PropertyControlledBy" xml:space="preserve">
     <value>Ohjaaja</value>
@@ -1561,7 +1561,7 @@ Sormenjälki: {fingerprint}</value>
     <value>Pääte</value>
   </data>
   <data name="TerminalHint" xml:space="preserve">
-    <value>Avaa päätteen tässä podissa. Komennot suoritetaan valitussa kontissa.</value>
+    <value>Avaa päätteen tässä podissa. Komennot suoritetaan valitussa säiliössä.</value>
   </data>
   <data name="TimestampUnavailable" xml:space="preserve">
     <value>Aikaleima ei ole saatavilla</value>

@@ -124,7 +124,7 @@
     <value>ปิดเครื่องมือแก้ไขเซลล์ฐานข้อมูล</value>
   </data>
   <data name="ClosePanel" xml:space="preserve">
-    <value>ปิดแผงฐานข้อมูล</value>
+    <value>ปิดพาเนลฐานข้อมูล</value>
   </data>
   <data name="CloseRowInspectorName" xml:space="preserve">
     <value>ปิดตัวตรวจสอบแถว</value>
@@ -622,7 +622,7 @@
     <value>หน้าฐานข้อมูลมีการเปลี่ยนแปลงขณะที่กำลังอ่านไฟล์ CSV โปรดเริ่มการนำเข้าใหม่อีกครั้ง</value>
   </data>
   <data name="ImportedPanelNeedsConnection" xml:space="preserve">
-    <value>แผงฐานข้อมูลที่นำเข้านี้ต้องใช้การเชื่อมต่อ เป้าหมายเฉพาะอุปกรณ์และข้อมูลประจำตัวไม่ได้ถูกนำเข้ามาด้วย</value>
+    <value>พาเนลฐานข้อมูลที่นำเข้านี้ต้องใช้การเชื่อมต่อ เป้าหมายเฉพาะอุปกรณ์และข้อมูลรับรองไม่ได้ถูกนำเข้ามาด้วย</value>
   </data>
   <data name="IndexesColumnsHeader" xml:space="preserve">
     <value>คอลัมน์</value>
@@ -727,7 +727,7 @@
     <value>การส่งออกเป็น JSON ต้องใช้ชื่อคอลัมน์ที่ไม่ซ้ำกัน และพบ “{column}” มากกว่าหนึ่งครั้ง โปรดส่งออกเป็น CSV แทน</value>
   </data>
   <data name="KillSwitchBlocking" xml:space="preserve">
-    <value>เส้นทางของพื้นที่ทำงานขัดข้อง และ Kill Switch กำลังบล็อกทราฟฟิกอยู่จนกว่าจะกลับมาใช้งานได้ โปรดเชื่อมต่อเครือข่ายของพื้นที่ทำงานใหม่ หรือปิด Kill Switch ในการตั้งค่าพื้นที่ทำงาน แล้วลองอีกครั้ง</value>
+    <value>เส้นทางของพื้นที่ทำงานขัดข้อง และสวิตช์ตัดเครือข่ายกำลังบล็อกทราฟฟิกอยู่จนกว่าจะกลับมาใช้งานได้ โปรดเชื่อมต่อเครือข่ายของพื้นที่ทำงานใหม่ หรือปิดสวิตช์ตัดเครือข่ายในการตั้งค่าพื้นที่ทำงาน แล้วลองอีกครั้ง</value>
   </data>
   <data name="NextPageName" xml:space="preserve">
     <value>แสดงหน้าฐานข้อมูลถัดไป</value>
@@ -811,10 +811,10 @@
     <value>เปิดเซลล์ฐานข้อมูลที่ใช้งานอยู่ในเครื่องมือแก้ไขเซลล์</value>
   </data>
   <data name="OpenInNewPanel" xml:space="preserve">
-    <value>เปิดในแผงใหม่</value>
+    <value>เปิดในพาเนลใหม่</value>
   </data>
   <data name="OpenInNewPanelName" xml:space="preserve">
-    <value>เปิดออบเจ็กต์นี้ในแผงใหม่ข้าง ๆ แผงนี้</value>
+    <value>เปิดออบเจ็กต์นี้ในพาเนลใหม่ข้าง ๆ พาเนลนี้</value>
   </data>
   <data name="OpenInNewTab" xml:space="preserve">
     <value>เปิดในแท็บใหม่</value>
@@ -874,7 +874,7 @@
     <value>ฐานข้อมูล</value>
   </data>
   <data name="PanelName" xml:space="preserve">
-    <value>แผงฐานข้อมูล</value>
+    <value>พาเนลฐานข้อมูล</value>
   </data>
   <data name="PasswordPromptBody" xml:space="preserve">
     <value>การเชื่อมต่อนี้บันทึกไว้โดยไม่มีรหัสผ่าน รหัสผ่านที่คุณป้อนจะใช้สำหรับเซสชันนี้เท่านั้น</value>

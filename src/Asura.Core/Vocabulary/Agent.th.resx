@@ -136,7 +136,7 @@
     <value>ปลายทาง</value>
   </data>
   <data name="ApprovalArgumentPanel" xml:space="preserve">
-    <value>แผง</value>
+    <value>พาเนล</value>
   </data>
   <data name="ApprovalArgumentPreview" xml:space="preserve">
     <value>ตัวอย่าง</value>
@@ -199,7 +199,7 @@
     <value>เข้าถึงเต็มรูปแบบ</value>
   </data>
   <data name="ApprovalModeFullAccessTooltip" xml:space="preserve">
-    <value>ให้เอเจนต์ทำงานโดยไม่ต้องถามตลอดการทำงานที่เหลือในรอบนี้</value>
+    <value>ให้เอเจนต์ทำงานโดยไม่ต้องถามตลอดส่วนที่เหลือของการรันนี้</value>
   </data>
   <data name="ApprovalPermissionLabel" xml:space="preserve">
     <value>สิทธิ์</value>
@@ -286,10 +286,10 @@
     <value>ขนาดรวมของไฟล์แนบทั้งหมดต้องไม่เกิน 200 MiB ลบบางไฟล์ออกแล้วลองใหม่อีกครั้ง</value>
   </data>
   <data name="AttachmentWaitForRun" xml:space="preserve">
-    <value>รอให้การทำงานปัจจุบันเสร็จสิ้นก่อนแนบไฟล์</value>
+    <value>รอให้การรันปัจจุบันเสร็จสิ้นก่อนแนบไฟล์</value>
   </data>
   <data name="AttachmentWaitForRunImages" xml:space="preserve">
-    <value>รอให้การทำงานปัจจุบันเสร็จสิ้นหรือหยุดการทำงานก่อนแนบรูปภาพ</value>
+    <value>รอให้การรันปัจจุบันเสร็จสิ้นหรือหยุดการรันก่อนแนบรูปภาพ</value>
   </data>
   <data name="AuditAccessEnds" xml:space="preserve">
     <value>การเข้าถึงสิ้นสุด {time}</value>
@@ -373,7 +373,7 @@
     <value>บันทึกเฉพาะการดำเนินการเท่านั้น เนื้อหาที่ละเอียดอ่อนจะไม่ถูกแสดง</value>
   </data>
   <data name="AuditReadFailed" xml:space="preserve">
-    <value>Asura ไม่สามารถอ่านการดำเนินการที่บันทึกไว้ของการทำงานนี้ได้ จึงซ่อนไว้</value>
+    <value>Asura ไม่สามารถอ่านการดำเนินการที่บันทึกไว้ของการรันนี้ได้ จึงซ่อนไว้</value>
   </data>
   <data name="AuditRefreshName" xml:space="preserve">
     <value>รีเฟรชการดำเนินการของเอเจนต์ที่บันทึกไว้</value>
@@ -529,7 +529,7 @@
     <value>การเขียนฐานข้อมูล</value>
   </data>
   <data name="CapabilityDescriptionArtifactTransfer" xml:space="preserve">
-    <value>ถ่ายโอนอาร์ติแฟกต์ของเบราว์เซอร์และข้ามแผงที่ได้รับอนุมัติแล้ว</value>
+    <value>ถ่ายโอนอาร์ติแฟกต์ของเบราว์เซอร์และข้ามพาเนลที่ได้รับอนุมัติแล้ว</value>
   </data>
   <data name="CapabilityDescriptionBrowserData" xml:space="preserve">
     <value>อ่านสถานะหน้าเว็บในเบราว์เซอร์</value>
@@ -541,7 +541,7 @@
     <value>โต้ตอบกับตัวควบคุมบนหน้าเว็บ</value>
   </data>
   <data name="CapabilityDescriptionBrowserNavigation" xml:space="preserve">
-    <value>นำทางในแผงเบราว์เซอร์</value>
+    <value>นำทางในพาเนลเบราว์เซอร์</value>
   </data>
   <data name="CapabilityDescriptionBrowserScripting" xml:space="preserve">
     <value>ประเมิน JavaScript ในเอกสารเบราว์เซอร์ที่ระบุเจาะจง</value>
@@ -574,10 +574,10 @@
     <value>สร้าง แก้ไข และลบไฟล์</value>
   </data>
   <data name="CapabilityDescriptionGit" xml:space="preserve">
-    <value>เปลี่ยนแปลงที่เก็บ Git</value>
+    <value>เปลี่ยนแปลงรีโพสิทอรี Git</value>
   </data>
   <data name="CapabilityDescriptionGitData" xml:space="preserve">
-    <value>ตรวจสอบที่เก็บ Git โดยไม่เปลี่ยนแปลงข้อมูล</value>
+    <value>ตรวจสอบรีโพสิทอรี Git โดยไม่เปลี่ยนแปลงข้อมูล</value>
   </data>
   <data name="CapabilityDescriptionKubernetesControl" xml:space="preserve">
     <value>ทดลองรัน (Dry run) และคอมมิตการเปลี่ยนแปลงทรัพยากรที่ตรวจสอบแล้ว</value>
@@ -619,7 +619,7 @@
     <value>ค้นหาและดึงข้อมูลทรัพยากรจากอินเทอร์เน็ต</value>
   </data>
   <data name="CapabilityDescriptionWorkspaceLayout" xml:space="preserve">
-    <value>สร้าง แบ่ง และปิดแท็บและแผงในพื้นที่ทำงานนี้</value>
+    <value>สร้าง แบ่ง และปิดแท็บและพาเนลในพื้นที่ทำงานนี้</value>
   </data>
   <data name="CapabilityDesktopControl" xml:space="preserve">
     <value>การควบคุมแอปเดสก์ท็อป</value>
@@ -640,13 +640,13 @@
     <value>แก้ไขไฟล์</value>
   </data>
   <data name="CapabilityEnableAskButton" xml:space="preserve">
-    <value>เปิดใช้ "ถาม" สำหรับการทำงานนี้</value>
+    <value>เปิดใช้ "ถาม" สำหรับการรันนี้</value>
   </data>
   <data name="CapabilityEnableAskHelp" xml:space="preserve">
-    <value>เปลี่ยนความสามารถนี้จาก ปิด เป็น ถาม สำหรับการทำงานปัจจุบันโดยไม่อนุมัติการดำเนินการใดๆ</value>
+    <value>เปลี่ยนความสามารถนี้จาก ปิด เป็น ถาม สำหรับการรันปัจจุบันโดยไม่อนุมัติการดำเนินการใดๆ</value>
   </data>
   <data name="CapabilityEnableAskName" xml:space="preserve">
-    <value>เปิดใช้ "ถาม" สำหรับความสามารถนี้ในการทำงานนี้</value>
+    <value>เปิดใช้ "ถาม" สำหรับความสามารถนี้ในการรันนี้</value>
   </data>
   <data name="CapabilityGitData" xml:space="preserve">
     <value>ข้อมูล Git</value>
@@ -700,7 +700,7 @@
     <value>คำขอสิทธิ์</value>
   </data>
   <data name="CapabilityRequestName" xml:space="preserve">
-    <value>คำขอความสามารถ AI เอเจนต์ · {title} · เปลี่ยนจาก ปิด เป็น ถาม สำหรับการทำงานนี้ · เป้าหมาย {target} · หมดอายุ {time}</value>
+    <value>คำขอความสามารถ AI เอเจนต์ · {title} · เปลี่ยนจาก ปิด เป็น ถาม สำหรับการรันนี้ · เป้าหมาย {target} · หมดอายุ {time}</value>
   </data>
   <data name="CapabilityRunCommands" xml:space="preserve">
     <value>รันคำสั่ง</value>
@@ -751,16 +751,16 @@
     <value>ล้างเซสชันเอเจนต์</value>
   </data>
   <data name="ClearFailedRunButton" xml:space="preserve">
-    <value>ล้างการทำงานที่ล้มเหลว</value>
+    <value>ล้างการรันที่ล้มเหลว</value>
   </data>
   <data name="ClearFailedRunHelp" xml:space="preserve">
-    <value>ละทิ้งการทำงานนี้เพื่อให้คุณส่งข้อความอีกครั้งได้</value>
+    <value>ละทิ้งการรันนี้เพื่อให้คุณส่งข้อความอีกครั้งได้</value>
   </data>
   <data name="ClearFailedRunName" xml:space="preserve">
-    <value>ล้างการทำงานของ AI เอเจนต์ที่ล้มเหลว</value>
+    <value>ล้างการรันของ AI เอเจนต์ที่ล้มเหลว</value>
   </data>
   <data name="ClearWhileWorking" xml:space="preserve">
-    <value>คุณไม่สามารถล้างการทำงานขณะที่เอเจนต์กำลังทำงานได้ กรุณาหยุดการทำงานก่อน</value>
+    <value>คุณไม่สามารถล้างการรันขณะที่เอเจนต์กำลังทำงานได้ กรุณาหยุดการรันก่อน</value>
   </data>
   <data name="CloseImagePreview" xml:space="preserve">
     <value>ปิดตัวอย่างรูปภาพ</value>
@@ -814,10 +814,10 @@
     <value>{title}; แท็บ {tab}; {state}; ข้อมูลระบุตัวตนแบบเจาะจง {identity}; บริบท {context}; การดำเนินการ {operations}</value>
   </data>
   <data name="ContextNoFiles" xml:space="preserve">
-    <value>ไม่มีแผงไฟล์ที่พร้อมใช้งาน</value>
+    <value>ไม่มีพาเนลไฟล์ที่พร้อมใช้งาน</value>
   </data>
   <data name="ContextNoOperations" xml:space="preserve">
-    <value>ไม่มีการดำเนินการของแผง {kind}</value>
+    <value>ไม่มีการดำเนินการของพาเนล {kind}</value>
   </data>
   <data name="ContextNotReported" xml:space="preserve">
     <value>ไม่ได้รายงานการเชื่อมต่อและไดเรกทอรีการทำงาน</value>
@@ -934,10 +934,10 @@
     <value>Asura ไม่สามารถลบการสนทนาที่บันทึกไว้ได้ ลองใหม่อีกครั้ง</value>
   </data>
   <data name="DeleteConversationHelp" xml:space="preserve">
-    <value>ลบการสนทนาที่บันทึกไว้พร้อมการทำงานที่ล้มเหลว หลังจากที่คุณยืนยัน</value>
+    <value>ลบการสนทนาที่บันทึกไว้พร้อมการรันที่ล้มเหลว หลังจากที่คุณยืนยัน</value>
   </data>
   <data name="DeleteConversationWithFailedRunName" xml:space="preserve">
-    <value>ลบการสนทนา “{title}” พร้อมการทำงานที่ล้มเหลว</value>
+    <value>ลบการสนทนา “{title}” พร้อมการรันที่ล้มเหลว</value>
   </data>
   <data name="DesktopAccessAccessNotGranted" xml:space="preserve">
     <value>ยังไม่ได้รับสิทธิ์การเข้าถึง</value>
@@ -1027,7 +1027,7 @@
     <value>ไม่สามารถแนบไฟล์ได้ในพื้นที่ทำงานนี้</value>
   </data>
   <data name="FileToolsScopeNotice" xml:space="preserve">
-    <value>เครื่องมือจัดการไฟล์สามารถเข้าถึงได้เฉพาะโฟลเดอร์ที่เปิดอยู่ในแผงไฟล์ที่เลือกไว้เท่านั้น</value>
+    <value>เครื่องมือจัดการไฟล์สามารถเข้าถึงได้เฉพาะโฟลเดอร์ที่เปิดอยู่ในพาเนลไฟล์ที่เลือกไว้เท่านั้น</value>
   </data>
   <data name="ForkConversationName" xml:space="preserve">
     <value>แยกสาขาการสนทนาจากข้อความนี้</value>
@@ -1093,7 +1093,7 @@
     <value>{runs, plural, other {# ครั้ง}} · {days, plural, other {# วัน}}</value>
   </data>
   <data name="HistoryRetentionEffect" xml:space="preserve">
-    <value>การใช้การตั้งค่านี้จะลบการสนทนาที่บันทึกไว้ซึ่งเก่ากว่า {runs, plural, other {# ครั้ง}} หรือ {days, plural, other {# วัน}} ออกทันที การทำงานที่กำลังดำเนินการอยู่จะได้รับการปกป้อง</value>
+    <value>การใช้การตั้งค่านี้จะลบการสนทนาที่บันทึกไว้ซึ่งเก่ากว่า {runs, plural, other {# ครั้ง}} หรือ {days, plural, other {# วัน}} ออกทันที การรันที่กำลังดำเนินการอยู่จะได้รับการปกป้อง</value>
   </data>
   <data name="HistoryRetentionExtended" xml:space="preserve">
     <value>ขยายเวลา</value>
@@ -1585,7 +1585,7 @@
     <value>ข้อมูลรับรองที่เซิร์ฟเวอร์นี้ใช้ไม่พร้อมใช้งาน</value>
   </data>
   <data name="McpServerDisabled" xml:space="preserve">
-    <value>เซิร์ฟเวอร์นี้ถูกปิดไว้สำหรับการทำงานของเอเจนต์</value>
+    <value>เซิร์ฟเวอร์นี้ถูกปิดไว้สำหรับการรันของเอเจนต์</value>
   </data>
   <data name="McpServerExited" xml:space="preserve">
     <value>เซิร์ฟเวอร์ปิดตัวลงโดยไม่คาดคิด</value>
@@ -1858,7 +1858,7 @@
     <value>ไม่มีโมเดล</value>
   </data>
   <data name="NoPanelSelected" xml:space="preserve">
-    <value>ไม่ได้เลือกแผง</value>
+    <value>ไม่ได้เลือกพาเนล</value>
   </data>
   <data name="NotReported" xml:space="preserve">
     <value>ไม่ได้รายงาน</value>
@@ -1879,7 +1879,7 @@
     <value>รูปภาพที่วางมีขนาดใหญ่เกินไป โปรดปรับขนาดก่อนวางอีกครั้ง</value>
   </data>
   <data name="PendingCapabilityNotice" xml:space="preserve">
-    <value>ระบบจะตรวจสอบความสามารถเทียบกับขอบเขตของแผงที่เลือกเมื่อคุณส่งข้อความ</value>
+    <value>ระบบจะตรวจสอบความสามารถเทียบกับขอบเขตของพาเนลที่เลือกเมื่อคุณส่งข้อความ</value>
   </data>
   <data name="PendingImagesCount" xml:space="preserve">
     <value>{count, plural, other {แนบรูปภาพแล้ว # รูป}}</value>
@@ -1900,16 +1900,16 @@
     <value>ไม่ได้บันทึกเนื้อหาที่ซ่อนอยู่</value>
   </data>
   <data name="PinAgentPanelName" xml:space="preserve">
-    <value>ปักหมุดหรือถอนหมุดแผงเอเจนต์ AI</value>
+    <value>ปักหมุดหรือถอนหมุดพาเนลเอเจนต์ AI</value>
   </data>
   <data name="PlaceAnotherWindow" xml:space="preserve">
     <value>หน้าต่างอื่น</value>
   </data>
   <data name="PlacePanel" xml:space="preserve">
-    <value>แผง</value>
+    <value>พาเนล</value>
   </data>
   <data name="PlacePanels" xml:space="preserve">
-    <value>แผง</value>
+    <value>พาเนล</value>
   </data>
   <data name="PlaceTab" xml:space="preserve">
     <value>แท็บ</value>
@@ -1918,7 +1918,7 @@
     <value>หน้าต่างนี้</value>
   </data>
   <data name="PlaceUntitledPanel" xml:space="preserve">
-    <value>แผงไม่มีชื่อ</value>
+    <value>พาเนลไม่มีชื่อ</value>
   </data>
   <data name="PlaceWindow" xml:space="preserve">
     <value>หน้าต่าง</value>
@@ -1984,7 +1984,7 @@
     <value>ถาม Asura…</value>
   </data>
   <data name="PromptPlaceholderFailed" xml:space="preserve">
-    <value>ล้างการทำงานที่ล้มเหลวเพื่อเขียนข้อความใหม่</value>
+    <value>ล้างการรันที่ล้มเหลวเพื่อเขียนข้อความใหม่</value>
   </data>
   <data name="ProviderAccessDenied" xml:space="preserve">
     <value>ผู้ให้บริการ AI ปฏิเสธการเข้าถึงการดำเนินการนี้</value>
@@ -2611,13 +2611,13 @@
     <value>ลบรูปภาพ</value>
   </data>
   <data name="ResizeFloatingPanelHeightName" xml:space="preserve">
-    <value>ปรับขนาดความสูงของแผงเอเจนต์แบบลอย</value>
+    <value>ปรับขนาดความสูงของพาเนลเอเจนต์แบบลอย</value>
   </data>
   <data name="ResizePanelHeightTooltip" xml:space="preserve">
     <value>ปรับขนาดความสูง</value>
   </data>
   <data name="ResizePanelName" xml:space="preserve">
-    <value>ปรับขนาดแผงเอเจนต์</value>
+    <value>ปรับขนาดพาเนลเอเจนต์</value>
   </data>
   <data name="ResizePanelTooltip" xml:space="preserve">
     <value>ปรับขนาด</value>
@@ -2659,13 +2659,13 @@
     <value>การดำเนินการนี้ยังคงต้องได้รับการอนุมัติ</value>
   </data>
   <data name="RuntimeAlreadyClearing" xml:space="preserve">
-    <value>กำลังล้างการทำงานของเอเจนต์อยู่แล้ว</value>
+    <value>กำลังล้างการรันของเอเจนต์อยู่แล้ว</value>
   </data>
   <data name="RuntimeAnswerAccepted" xml:space="preserve">
     <value>รับคำตอบแล้ว เอเจนต์กำลังดำเนินการต่อ</value>
   </data>
   <data name="RuntimeAnswerAcceptedChecking" xml:space="preserve">
-    <value>รับคำตอบแล้ว กำลังตรวจสอบเป้าหมายการทำงาน…</value>
+    <value>รับคำตอบแล้ว กำลังตรวจสอบเป้าหมายการรัน…</value>
   </data>
   <data name="RuntimeAnswerAcceptedReturning" xml:space="preserve">
     <value>รับคำตอบแล้ว กำลังส่งกลับไปยังผู้ให้บริการ…</value>

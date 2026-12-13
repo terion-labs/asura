@@ -25,7 +25,7 @@
     <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
-    <value>ยังไม่มีการดำเนินการในแผงนี้</value>
+    <value>ยังไม่มีการดำเนินการในพาเนลนี้</value>
   </data>
   <data name="ActivityLogTitle" xml:space="preserve">
     <value>กิจกรรม Git</value>
@@ -73,7 +73,7 @@
     <value>รีวิชันที่ทราบว่าใช้งานได้</value>
   </data>
   <data name="BranchNameField" xml:space="preserve">
-    <value>ชื่อ branch</value>
+    <value>ชื่อแบรนช์</value>
   </data>
   <data name="ChangeAccessibleSummary" xml:space="preserve">
     <value>{kind, select, Modified {แก้ไขแล้ว {path}} Added {เพิ่มแล้ว {path}} Deleted {ลบแล้ว {path}} Renamed {เปลี่ยนชื่อแล้ว {path}} Copied {คัดลอกแล้ว {path}} TypeChanged {เปลี่ยนชนิดแล้ว {path}} Untracked {ยังไม่ได้ติดตาม {path}} Conflicted {มีข้อขัดแย้ง {path}} other {เปลี่ยนแปลงแล้ว {path}}}</value>
@@ -172,7 +172,7 @@
     <value>source commit ของ Git Flow ที่บันทึกไว้ไม่ถูกต้อง</value>
   </data>
   <data name="ClientFlowSourceMoved" xml:space="preserve">
-    <value>branch ต้นทางของ Git Flow ถูกย้ายหลังจากเริ่ม finish โดยระบบได้เก็บรักษาไว้แล้ว</value>
+    <value>แบรนช์ต้นทางของ Git Flow ถูกย้ายหลังจากเริ่ม finish โดยระบบได้เก็บรักษาไว้แล้ว</value>
   </data>
   <data name="ClientFlowStopped" xml:space="preserve">
     <value>Git Flow หยุดลงหลังจากเสร็จสิ้น {count, plural, other {# ขั้นตอน}} {reason}</value>
@@ -184,10 +184,10 @@
     <value>target commit ของ Git Flow ที่บันทึกไว้ไม่ถูกต้อง</value>
   </data>
   <data name="ClientFlowTargetMoved" xml:space="preserve">
-    <value>branch เป้าหมายของ Git Flow ถูกย้ายนอกเหนือจาก merge ที่ค้างอยู่ โปรดละทิ้งแผน finish และตรวจสอบการ finish ใหม่ก่อนดำเนินการต่อ</value>
+    <value>แบรนช์เป้าหมายของ Git Flow ถูกย้ายนอกเหนือจาก merge ที่ค้างอยู่ โปรดละทิ้งแผน finish และตรวจสอบการ finish ใหม่ก่อนดำเนินการต่อ</value>
   </data>
   <data name="ClientFlowTopicBranchSame" xml:space="preserve">
-    <value>topic branch ของ Git Flow ต้องแตกต่างจาก branch หลัก (main) และ branch พัฒนา (develop)</value>
+    <value>แบรนช์ topic ของ Git Flow ต้องแตกต่างจากแบรนช์หลัก (main) และแบรนช์พัฒนา (develop)</value>
   </data>
   <data name="ClientFlowVersionTargetInvalid" xml:space="preserve">
     <value>เป้าหมายเวอร์ชันของ Git Flow ที่บันทึกไว้ไม่ถูกต้อง</value>
@@ -199,10 +199,10 @@
     <value>Asura ไม่สามารถอ่านโฟลเดอร์นั้นได้ โปรดลองอีกครั้ง</value>
   </data>
   <data name="ClientForcePushNeedsBranch" xml:space="preserve">
-    <value>เลือก branch ปลายทางสำหรับการ force push</value>
+    <value>เลือกแบรนช์ปลายทางสำหรับการ force push</value>
   </data>
   <data name="ClientForcePushNeedsReview" xml:space="preserve">
-    <value>การ force push ต้องระบุ branch ปลายทางและ remote commit ที่ตรวจสอบแล้ว โปรดรีเฟรชและตรวจสอบปลายทางก่อน</value>
+    <value>การ force push ต้องระบุแบรนช์ปลายทางและคอมมิตบน remote ที่ตรวจสอบแล้ว โปรดรีเฟรชและตรวจสอบปลายทางก่อน</value>
   </data>
   <data name="ClientHostingAccountNotSaved" xml:space="preserve">
     <value>ลงชื่อเข้าใช้สำเร็จแล้ว แต่ไม่สามารถบันทึกบัญชีได้</value>
@@ -301,13 +301,13 @@
     <value>ไม่สามารถอ่านสถานะการดำเนินการ Git ได้</value>
   </data>
   <data name="ClientOutputTooLarge" xml:space="preserve">
-    <value>Git สร้างผลลัพธ์มากกว่าที่แผงนี้สามารถอ่านได้</value>
+    <value>Git สร้างผลลัพธ์มากกว่าที่พาเนลนี้สามารถอ่านได้</value>
   </data>
   <data name="ClientOutputUnreadable" xml:space="preserve">
     <value>Git ตอบกลับด้วยผลลัพธ์ที่ Asura ไม่สามารถอ่านได้ โปรดรีเฟรชแล้วลองอีกครั้ง</value>
   </data>
   <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
-    <value>แผง Git รองรับการเชื่อมต่อแบบในเครื่องและ SSH</value>
+    <value>พาเนล Git รองรับการเชื่อมต่อแบบในเครื่องและ SSH</value>
   </data>
   <data name="ClientPatchDiffChanged" xml:space="preserve">
     <value>diff มีการเปลี่ยนแปลงหรือไม่สามารถนำไปใช้บางส่วนได้ โปรดรีเฟรชและเลือกบรรทัดใหม่อีกครั้ง</value>
@@ -499,10 +499,10 @@
     <value>ปัจจุบัน</value>
   </data>
   <data name="ConflictCurrentRebaseTip" xml:space="preserve">
-    <value>branch ที่ “{branch}” กำลังถูก rebase ทับลงไป</value>
+    <value>แบรนช์ที่ “{branch}” กำลังถูก rebase ทับลงไป</value>
   </data>
   <data name="ConflictCurrentRebaseTipNoBranch" xml:space="preserve">
-    <value>branch ที่ branch ซึ่ง check out ไว้กำลังถูก rebase ทับลงไป</value>
+    <value>แบรนช์ที่แบรนช์ซึ่ง check out ไว้กำลังถูก rebase ทับลงไป</value>
   </data>
   <data name="ConflictCurrentRevisionAndFileObjectName" xml:space="preserve">
     <value>รีวิชันและออบเจ็กต์ไฟล์ปัจจุบัน</value>
@@ -517,7 +517,7 @@
     <value>เวอร์ชันบน “{branch}”</value>
   </data>
   <data name="ConflictCurrentTipNoBranch" xml:space="preserve">
-    <value>เวอร์ชันบน branch ที่ check out ไว้</value>
+    <value>เวอร์ชันบนแบรนช์ที่ check out ไว้</value>
   </data>
   <data name="ConflictCurrentVersionName" xml:space="preserve">
     <value>เวอร์ชันปัจจุบัน</value>
@@ -601,13 +601,13 @@
     <value>ไฟล์ในสภาพเดิม ณ จุดที่ทั้งสองฝั่งแยกออกจากกัน</value>
   </data>
   <data name="CreateBranchAction" xml:space="preserve">
-    <value>สร้าง Branch</value>
+    <value>สร้างแบรนช์</value>
   </data>
   <data name="CreateBranchFormDetail" xml:space="preserve">
-    <value>สร้าง branch ที่รีวิชันที่เลือก พร้อมตัวเลือกในการ check out</value>
+    <value>สร้างแบรนช์ที่รีวิชันที่เลือก พร้อมตัวเลือกในการ check out</value>
   </data>
   <data name="CreateBranchFormTitle" xml:space="preserve">
-    <value>สร้าง Branch ที่รีวิชัน</value>
+    <value>สร้างแบรนช์ที่รีวิชัน</value>
   </data>
   <data name="CreateRepositoryConnectionDetail" xml:space="preserve">
     <value>การเชื่อมต่อ: {name}</value>
@@ -844,7 +844,7 @@
     <value>Asura ไม่สามารถกู้คืนข้อความ commit ที่คุณกำลังเขียนอยู่ได้</value>
   </data>
   <data name="DraftSaveFailed" xml:space="preserve">
-    <value>ข้อความ commit ของคุณยังคงอยู่ในแผงนี้ แต่ Asura ไม่สามารถบันทึกสำเนาไว้ได้ โปรด commit หรือคัดลอกไว้ก่อนปิดแผง</value>
+    <value>ข้อความคอมมิตของคุณยังคงอยู่ในพาเนลนี้ แต่ Asura ไม่สามารถบันทึกสำเนาไว้ได้ โปรดคอมมิตหรือคัดลอกไว้ก่อนปิดพาเนล</value>
   </data>
   <data name="EditRemoteTitle" xml:space="preserve">
     <value>แก้ไข Remote</value>
@@ -859,7 +859,7 @@
     <value>ป้อนชื่อคำสั่งหรือพาธในบรรทัดเดียว</value>
   </data>
   <data name="FetchPruneOption" xml:space="preserve">
-    <value>ลบ remote branch ที่ถูกลบไปแล้วออก (Prune)</value>
+    <value>ลบแบรนช์บน remote ที่ถูกลบไปแล้วออก (Prune)</value>
   </data>
   <data name="FileHistoryAction" xml:space="preserve">
     <value>แสดงประวัติ</value>
@@ -931,7 +931,7 @@
     <value>บันทึกรีวิชัน…</value>
   </data>
   <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
-    <value>แสดง Commit ในแผง</value>
+    <value>แสดงคอมมิตในพาเนล</value>
   </data>
   <data name="FileHistoryStartingRevisionName" xml:space="preserve">
     <value>รีวิชันเริ่มต้นของประวัติไฟล์</value>
@@ -958,7 +958,7 @@
     <value>Force Push</value>
   </data>
   <data name="ForcePushDetail" xml:space="preserve">
-    <value>{source} จะเขียนทับ remote branch ส่วน commit บน remote ที่ไม่ได้อยู่ในนี้จะถูกลบออกจาก branch</value>
+    <value>{source} จะเขียนทับแบรนช์บน remote ส่วนคอมมิตบน remote ที่ไม่ได้อยู่ในนี้จะถูกลบออกจากแบรนช์</value>
   </data>
   <data name="ForcePushEllipsisAction" xml:space="preserve">
     <value>Force Push…</value>
@@ -970,10 +970,10 @@
     <value>Force Push ไปยัง “{remote}/{branch}”?</value>
   </data>
   <data name="ForcePushNeedsDestination" xml:space="preserve">
-    <value>Force with lease ต้องระบุ branch ปลายทางเพื่อให้คุณตรวจสอบรีวิชัน remote ที่คาดหวังได้</value>
+    <value>Force with lease ต้องระบุแบรนช์ปลายทางเพื่อให้คุณตรวจสอบรีวิชัน remote ที่คาดหวังได้</value>
   </data>
   <data name="ForcePushNewBranchNotice" xml:space="preserve">
-    <value>ยังไม่มี branch นี้บน remote Git จะปฏิเสธการ push หาก branch ปรากฏขึ้นก่อนหน้านั้น</value>
+    <value>ยังไม่มีแบรนช์นี้บน remote Git จะปฏิเสธการ push หากแบรนช์ปรากฏขึ้นก่อนหน้านั้น</value>
   </data>
   <data name="GitFlowActionContinue" xml:space="preserve">
     <value>ดำเนินการต่อ</value>
@@ -997,16 +997,16 @@
     <value>เริ่ม</value>
   </data>
   <data name="GitFlowBranchKindField" xml:space="preserve">
-    <value>ชนิดของ branch</value>
+    <value>ชนิดของแบรนช์</value>
   </data>
   <data name="GitFlowCompletedSteps" xml:space="preserve">
     <value>{total, plural, other {เสร็จสิ้นแล้ว {completed, number} จาก # ขั้นตอน}}</value>
   </data>
   <data name="GitFlowDevelopBranchField" xml:space="preserve">
-    <value>Branch พัฒนา</value>
+    <value>แบรนช์พัฒนา</value>
   </data>
   <data name="GitFlowDiscardPendingHeading" xml:space="preserve">
-    <value>{kind, select, Feature {ละทิ้งการ finish feature “{name}” ที่ค้างอยู่?} Release {ละทิ้งการ finish release “{name}” ที่ค้างอยู่?} Hotfix {ละทิ้งการ finish hotfix “{name}” ที่ค้างอยู่?} other {ละทิ้งการ finish branch “{name}” ที่ค้างอยู่?}}</value>
+    <value>{kind, select, Feature {ละทิ้งการ finish feature “{name}” ที่ค้างอยู่?} Release {ละทิ้งการ finish release “{name}” ที่ค้างอยู่?} Hotfix {ละทิ้งการ finish hotfix “{name}” ที่ค้างอยู่?} other {ละทิ้งการ finish แบรนช์ “{name}” ที่ค้างอยู่?}}</value>
   </data>
   <data name="GitFlowDiscardPendingNotice" xml:space="preserve">
     <value>การดำเนินการนี้จะละทิ้งแผน finish ที่บันทึกไว้ ส่วน merge และแท็กที่เสร็จสิ้นแล้วจะยังคงอยู่ โปรดยกเลิกการดำเนินการ Git ที่ค้างอยู่แยกต่างหาก</value>
@@ -1018,7 +1018,7 @@
     <value>คำนำหน้า Feature</value>
   </data>
   <data name="GitFlowFormDetail" xml:space="preserve">
-    <value>การ Finish จะ merge feature branch เข้าสู่ develop ส่วนการ finish release หรือ hotfix จะ merge เข้าสู่ main และสร้างแท็กเวอร์ชันด้วย แต่ละขั้นตอนจะหยุดเมื่อเกิดข้อผิดพลาด โปรดแก้ไขข้อขัดแย้งก่อนดำเนินการต่อ</value>
+    <value>การ Finish จะ merge แบรนช์ feature เข้าสู่ develop ส่วนการ finish release หรือ hotfix จะ merge เข้าสู่ main และสร้างแท็กเวอร์ชันด้วย แต่ละขั้นตอนจะหยุดเมื่อเกิดข้อผิดพลาด โปรดแก้ไขข้อขัดแย้งก่อนดำเนินการต่อ</value>
   </data>
   <data name="GitFlowFormTitle" xml:space="preserve">
     <value>{action, select, Initialize {Git Flow · เริ่มต้น} Start {Git Flow · เริ่ม} Finish {Git Flow · Finish} Publish {Git Flow · เผยแพร่} CancelFinish {Git Flow · ละทิ้งการ Finish} other {Git Flow · ดำเนินการต่อ}}</value>
@@ -1036,7 +1036,7 @@
     <value>Release</value>
   </data>
   <data name="GitFlowMainBranchField" xml:space="preserve">
-    <value>Branch หลัก</value>
+    <value>แบรนช์หลัก</value>
   </data>
   <data name="GitFlowNameField" xml:space="preserve">
     <value>ชื่อ / เวอร์ชัน</value>
@@ -1060,7 +1060,7 @@
     <value>ทำ Finish ต่อ</value>
   </data>
   <data name="GitFlowResumeHeading" xml:space="preserve">
-    <value>{kind, select, Feature {ทำ finish feature “{name}” ต่อ?} Release {ทำ finish release “{name}” ต่อ?} Hotfix {ทำ finish hotfix “{name}” ต่อ?} other {ทำ finish branch “{name}” ต่อ?}}</value>
+    <value>{kind, select, Feature {ทำ finish feature “{name}” ต่อ?} Release {ทำ finish release “{name}” ต่อ?} Hotfix {ทำ finish hotfix “{name}” ต่อ?} other {ทำ finish แบรนช์ “{name}” ต่อ?}}</value>
   </data>
   <data name="GitFlowReviewAction" xml:space="preserve">
     <value>ตรวจสอบขั้นตอน…</value>
@@ -1084,7 +1084,7 @@
     <value>สร้างและ check out {topic} จาก {start}</value>
   </data>
   <data name="GitFlowStepDeleteBranch" xml:space="preserve">
-    <value>ลบ branch ในเครื่อง {topic}</value>
+    <value>ลบแบรนช์ในเครื่อง {topic}</value>
   </data>
   <data name="GitFlowStepMerge" xml:space="preserve">
     <value>Merge {topic} เข้าสู่ {branch} ด้วย merge commit</value>
@@ -1120,7 +1120,7 @@
     <value>Squash</value>
   </data>
   <data name="HistoryActionNotice" xml:space="preserve">
-    <value>การดำเนินการนี้มีผลกับ checkout ปัจจุบัน {branch} ข้อขัดแย้งใดๆ จะยังคงอยู่ในแผงเพื่อให้คุณแก้ไข</value>
+    <value>การดำเนินการนี้มีผลกับ checkout ปัจจุบัน {branch} ข้อขัดแย้งใดๆ จะยังคงอยู่ในพาเนลเพื่อให้คุณแก้ไข</value>
   </data>
   <data name="HistoryConfirmHeading" xml:space="preserve">
     <value>{action, select, SoftReset {{count, plural, =1 {Soft Reset {sha}?} other {Soft Reset # commit?}}} MixedReset {{count, plural, =1 {Mixed Reset {sha}?} other {Mixed Reset # commit?}}} HardReset {{count, plural, =1 {Hard Reset {sha}?} other {Hard Reset # commit?}}} CherryPick {{count, plural, =1 {Cherry-Pick {sha}?} other {Cherry-Pick # commit?}}} Checkout {{count, plural, =1 {Check Out {sha}?} other {Check Out # commit?}}} other {{count, plural, =1 {Revert {sha}?} other {Revert # commit?}}}}</value>
@@ -1315,7 +1315,7 @@
     <value>เริ่มต้น Repository</value>
   </data>
   <data name="InitialBranchField" xml:space="preserve">
-    <value>Branch เริ่มต้น</value>
+    <value>แบรนช์เริ่มต้น</value>
   </data>
   <data name="IssueActionNotStarted" xml:space="preserve">
     <value>การดำเนินการ Git ยังไม่ได้เริ่ม</value>
@@ -1345,7 +1345,7 @@
     <value>ที่จัดเก็บฉบับร่างไม่พร้อมใช้งาน</value>
   </data>
   <data name="IssueExportStash" xml:space="preserve">
-    <value>ไม่สามารถส่งออก stash ได้</value>
+    <value>ไม่สามารถส่งออกสแตชได้</value>
   </data>
   <data name="IssueFindCommit" xml:space="preserve">
     <value>ไม่พบ commit</value>
@@ -1357,7 +1357,7 @@
     <value>ไม่สามารถเริ่มต้น repository ได้</value>
   </data>
   <data name="IssueInspectStash" xml:space="preserve">
-    <value>ไม่สามารถตรวจสอบ stash ได้</value>
+    <value>ไม่สามารถตรวจสอบสแตชได้</value>
   </data>
   <data name="IssueOpenRepository" xml:space="preserve">
     <value>ไม่สามารถเปิด repository ได้</value>
@@ -1731,7 +1731,7 @@
     <value>โคลน…</value>
   </data>
   <data name="PanelCloseGitPanelCloseName" xml:space="preserve">
-    <value>ปิดแผง Git</value>
+    <value>ปิดพาเนล Git</value>
   </data>
   <data name="PanelCommitButton" xml:space="preserve">
     <value>คอมมิต</value>
@@ -1845,13 +1845,13 @@
     <value>Git LFS</value>
   </data>
   <data name="PanelGitPanelName" xml:space="preserve">
-    <value>แผง Git</value>
+    <value>พาเนล Git</value>
   </data>
   <data name="PanelGitSettingsMenu" xml:space="preserve">
     <value>การตั้งค่า Git…</value>
   </data>
   <data name="PanelGitSettingsTooltip" xml:space="preserve">
-    <value>การตั้งค่า Git ที่ใช้ร่วมกันในทุกแผง Git</value>
+    <value>การตั้งค่า Git ที่ใช้ร่วมกันในทุกพาเนล Git</value>
   </data>
   <data name="PanelGoodButton" xml:space="preserve">
     <value>ปกติ (Good)</value>
@@ -2616,7 +2616,7 @@
     <value>ลบคำสั่งที่เลือก</value>
   </data>
   <data name="SettingsDiffsDescription" xml:space="preserve">
-    <value>วิธีที่แผง Git แสดงการเปลี่ยนแปลง เมนูมุมมองของแต่ละแผงจะอัปเดตการตั้งค่าเดียวกันนี้</value>
+    <value>วิธีที่พาเนล Git แสดงการเปลี่ยนแปลง เมนูมุมมองของแต่ละพาเนลจะอัปเดตการตั้งค่าเดียวกันนี้</value>
   </data>
   <data name="SettingsDiffsHeading" xml:space="preserve">
     <value>Diff</value>
@@ -2628,13 +2628,13 @@
     <value>เฟตช์ในเบื้องหลัง</value>
   </data>
   <data name="SettingsGitCommandDescription" xml:space="preserve">
-    <value>ตัวเลือกที่นี่จะมีผลกับทุกแผง Git ข้อมูลประจำตัวและการเซ็นชื่อของรีโพสิทอรีจะตั้งค่าในแผงของรีโพสิทอรีนั้นที่ เครื่องมือ ▸ รีโพสิทอรี</value>
+    <value>ตัวเลือกที่นี่จะมีผลกับทุกพาเนล Git ข้อมูลประจำตัวและการเซ็นชื่อของรีโพสิทอรีจะตั้งค่าในพาเนลของรีโพสิทอรีนั้นที่ เครื่องมือ ▸ รีโพสิทอรี</value>
   </data>
   <data name="SettingsGitCommandHeading" xml:space="preserve">
     <value>คำสั่ง Git</value>
   </data>
   <data name="SettingsGitExecutableDescription" xml:space="preserve">
-    <value>โปรแกรมที่แต่ละแผง Git ใช้รันบนการเชื่อมต่อของแผงนั้นเอง เช่น ชื่อคำสั่งอย่าง git หรือพาธแบบเต็ม</value>
+    <value>โปรแกรมที่แต่ละพาเนล Git ใช้รันบนการเชื่อมต่อของพาเนลนั้นเอง เช่น ชื่อคำสั่งอย่าง git หรือพาธแบบเต็ม</value>
   </data>
   <data name="SettingsGitExecutableLabel" xml:space="preserve">
     <value>ไฟล์ปฏิบัติการ Git</value>
@@ -2658,10 +2658,10 @@
     <value>ไม่มีคำสั่งที่บันทึกไว้</value>
   </data>
   <data name="SettingsPageDescription" xml:space="preserve">
-    <value>ตัวเลือกที่มีผลกับทุกแผง Git ข้อมูลประจำตัวและการเซ็นชื่อของรีโพสิทอรีจะตั้งค่าในแผงของรีโพสิทอรีนั้นที่ เครื่องมือ ▸ รีโพสิทอรี</value>
+    <value>ตัวเลือกที่มีผลกับทุกพาเนล Git ข้อมูลประจำตัวและการเซ็นชื่อของรีโพสิทอรีจะตั้งค่าในพาเนลของรีโพสิทอรีนั้นที่ เครื่องมือ ▸ รีโพสิทอรี</value>
   </data>
   <data name="SettingsSavedCommandsDescription" xml:space="preserve">
-    <value>คำสั่งที่บันทึกจาก รันคำสั่งกำหนดเอง… ในแผง Git ทุกแผง Git จะมีคำสั่งเหล่านี้ให้เลือกใช้</value>
+    <value>คำสั่งที่บันทึกจาก รันคำสั่งกำหนดเอง… ในพาเนล Git ทุกพาเนล Git จะมีคำสั่งเหล่านี้ให้เลือกใช้</value>
   </data>
   <data name="SettingsSavedCommandsHeading" xml:space="preserve">
     <value>คำสั่งที่บันทึกไว้</value>
@@ -2777,22 +2777,22 @@
     <value>เก็บการเปลี่ยนแปลงที่ stage ไว้</value>
   </data>
   <data name="StashPatchTitle" xml:space="preserve">
-    <value>แพตช์ Stash · {reference}</value>
+    <value>แพตช์สแตช · {reference}</value>
   </data>
   <data name="StashPushMessageOptionalLabel" xml:space="preserve">
     <value>ข้อความ (ไม่บังคับ)</value>
   </data>
   <data name="StashPushStashButton" xml:space="preserve">
-    <value>Stash</value>
+    <value>สแตช</value>
   </data>
   <data name="StashPushStashChangesTitle" xml:space="preserve">
-    <value>Stash การเปลี่ยนแปลง</value>
+    <value>สแตชการเปลี่ยนแปลง</value>
   </data>
   <data name="StashPushStashMessageName" xml:space="preserve">
-    <value>ข้อความ Stash</value>
+    <value>ข้อความสแตช</value>
   </data>
   <data name="StashPushSubtitle" xml:space="preserve">
-    <value>การเปลี่ยนแปลงที่กำลังทำงานจะถูกย้ายไปยังรายการ stash และ working tree จะกลับไปที่ HEAD</value>
+    <value>การเปลี่ยนแปลงที่กำลังทำงานจะถูกย้ายไปยังรายการสแตช และ working tree จะกลับไปที่ HEAD</value>
   </data>
   <data name="StatisticsCommitsLabel" xml:space="preserve">
     <value>คอมมิต</value>
@@ -2846,7 +2846,7 @@
     <value>เปรียบเทียบรีวิชันที่บันทึกกับเช็กเอาต์</value>
   </data>
   <data name="SubmoduleComparisonNote" xml:space="preserve">
-    <value>กำลังแสดงรีวิชันที่เช็กเอาต์เทียบกับรีวิชันที่บันทึกไว้ การแก้ไขในเครื่องที่ยังไม่ได้คอมมิตจะแสดงในแผง submodule ที่เปิดอยู่</value>
+    <value>กำลังแสดงรีวิชันที่เช็กเอาต์เทียบกับรีวิชันที่บันทึกไว้ การแก้ไขในเครื่องที่ยังไม่ได้คอมมิตจะแสดงในพาเนล submodule ที่เปิดอยู่</value>
   </data>
   <data name="SubmoduleConfirmHeading" xml:space="preserve">
     <value>{action, select, Add {เพิ่ม submodule “{path}” หรือไม่} Initialize {เริ่มต้น submodule “{path}” หรือไม่} Update {อัปเดต submodule “{path}” หรือไม่} Sync {ซิงค์ submodule “{path}” หรือไม่} other {ลบ submodule “{path}” หรือไม่}}</value>

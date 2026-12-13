@@ -208,7 +208,7 @@
     <value>连接凭据</value>
   </data>
   <data name="ConnectionCredentialStorageHint" xml:space="preserve">
-    <value>即使取消此连接，已保存的凭据仍会保留在 {store} 中。你可以在“设置 › 安全与密钥”中管理它们；如果该连接属于某个工作区，也可以在该工作区的设置中管理。</value>
+    <value>即使取消此连接，已保存的凭据仍会保留在 {store} 中。你可以在“设置 › 安全与机密”中管理它们；如果该连接属于某个工作区，也可以在该工作区的设置中管理。</value>
   </data>
   <data name="ConnectionEditorSubtitle" xml:space="preserve">
     <value>配置连接及其凭据。</value>
@@ -445,7 +445,7 @@
     <value>凭据标签</value>
   </data>
   <data name="CredentialDraftLabelHint" xml:space="preserve">
-    <value>此凭据在此处及“设置 › 安全与密钥”中的显示名称。</value>
+    <value>此凭据在此处及“设置 › 安全与机密”中的显示名称。</value>
   </data>
   <data name="CredentialDraftLabelPlaceholder" xml:space="preserve">
     <value>办公室 VPN 密码</value>
@@ -1600,7 +1600,7 @@
     <value>请输入密码以连接到“{name}”。</value>
   </data>
   <data name="PasswordSecretReferenceRequired" xml:space="preserve">
-    <value>必须提供密码密钥引用。</value>
+    <value>必须提供密码机密引用。</value>
   </data>
   <data name="PasswordValueHint" xml:space="preserve">
     <value>输入此连接的密码。</value>
@@ -1786,10 +1786,10 @@
     <value>已删除 {name}。</value>
   </data>
   <data name="RouteDeletedCredentialNotRemoved" xml:space="preserve">
-    <value>已删除“{name}”，但无法从{store}中移除某个凭据。请在“设置 › 安全与密钥”中将其删除。</value>
+    <value>已删除“{name}”，但无法从{store}中移除某个凭据。请在“设置 › 安全与机密”中将其删除。</value>
   </data>
   <data name="RouteDraftDiscardedCredentialNotRemoved" xml:space="preserve">
-    <value>已丢弃路由草稿，但无法从{store}中移除某个未使用的凭据。请在“设置 › 安全与密钥”中将其删除。</value>
+    <value>已丢弃路由草稿，但无法从{store}中移除某个未使用的凭据。请在“设置 › 安全与机密”中将其删除。</value>
   </data>
   <data name="RouteEditorSubtitle" xml:space="preserve">
     <value>连接仅保存凭据引用；实际值保留在{store}中。</value>
@@ -1840,7 +1840,7 @@
     <value>已保存 {name}。</value>
   </data>
   <data name="RouteSavedCredentialNotRemoved" xml:space="preserve">
-    <value>已保存“{name}”，但无法从{store}中移除旧凭据。请在“设置 › 安全与密钥”中将其删除。</value>
+    <value>已保存“{name}”，但无法从{store}中移除旧凭据。请在“设置 › 安全与机密”中将其删除。</value>
   </data>
   <data name="RouteSettingsControlCharacters" xml:space="preserve">
     <value>请从路由设置中移除换行符和其他控制字符。</value>

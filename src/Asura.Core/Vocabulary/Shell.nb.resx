@@ -694,7 +694,7 @@
     <value>Start arbeidsområde på nytt</value>
   </data>
   <data name="ConfirmWorkspaceRestartDetail" xml:space="preserve">
-    <value>Arbeidsområdet starter på nytt for å ta i bruk de nye isolasjonsinnstillingene.</value>
+    <value>Arbeidsområdet starter på nytt for å ta i bruk de nye isoleringsinnstillingene.</value>
   </data>
   <data name="ConfirmWorkspaceRestartHeading" xml:space="preserve">
     <value>Starte «{workspace}» på nytt?</value>
@@ -1021,7 +1021,7 @@
     <value>Et element inneholder hemmelige data, som Asura aldri importerer eller eksporterer.</value>
   </data>
   <data name="DefinitionItemKeymapUnusable" xml:space="preserve">
-    <value>Tastaturoppsettet har en hurtigtast eller et grunntastaturoppsett denne versjonen av Asura ikke kan bruke.</value>
+    <value>Tastaturoppsettet har en snarvei eller et grunntastaturoppsett denne versjonen av Asura ikke kan bruke.</value>
   </data>
   <data name="DefinitionItemNamed" xml:space="preserve">
     <value>{kind, select, connection {tilkoblingen «{name}»} layout {layouten «{name}»} screen {skjermen «{name}»} workspace {arbeidsområdet «{name}»} theme {temaet «{name}»} terminalProfile {terminalprofilen «{name}»} keymap {tastaturoppsettet «{name}»} fileProvider {filleverandøren «{name}»} aiProvider {AI-leverandøren «{name}»} mcpServer {MCP-serveren «{name}»} browserProfile {nettleserprofilen «{name}»} kubernetesConnection {Kubernetes-tilkoblingen «{name}»} databaseConnection {databasetilkoblingen «{name}»} quickTerminal {Hurtigterminal-innstillingen «{name}»} route {ruten «{name}»} networkSettings {nettverksinnstillingen «{name}»} other {elementet «{name}»}}</value>
@@ -1616,7 +1616,7 @@ Kjører automatisk:
     <value>Zoom ut</value>
   </data>
   <data name="KeySequenceSendFailed" xml:space="preserve">
-    <value>Asura kunne ikke sende den hurtigtasten til panelet. Prøv på nytt.</value>
+    <value>Asura kunne ikke sende den snarveien til panelet. Prøv på nytt.</value>
   </data>
   <data name="KeySequenceStatusName" xml:space="preserve">
     <value>Status for appens tastesekvens</value>
@@ -2102,19 +2102,19 @@ Kjører automatisk:
     <value>Dette panelet har en ugyldig oppstarts-URL. Reparer den lagrede skjermen med en fullstendig HTTP- eller HTTPS-adresse.</value>
   </data>
   <data name="MainIsolationChangedWhileOpen" xml:space="preserve">
-    <value>Isolasjon for arbeidsområdet ble endret mens dette arbeidsområdet var åpent. Lukk det og åpne det på nytt for å ta i bruk den nye isolasjonsinnstillingen.</value>
+    <value>Isolering for arbeidsområdet ble endret mens dette arbeidsområdet var åpent. Lukk det og åpne det på nytt for å ta i bruk den nye isoleringsinnstillingen.</value>
   </data>
   <data name="MainIsolationChangedWhileOpening" xml:space="preserve">
-    <value>Isolasjon for arbeidsområdet eller vertsmonteringer ble endret mens arbeidsområdet åpnet. Åpne det på nytt for å bruke den lagrede konfigurasjonen.</value>
+    <value>Isolering for arbeidsområdet eller vertsmonteringer ble endret mens arbeidsområdet åpnet. Åpne det på nytt for å bruke den lagrede konfigurasjonen.</value>
   </data>
   <data name="MainIsolationChangedWhileRecovering" xml:space="preserve">
-    <value>Isolasjon for arbeidsområdet eller vertsmonteringer ble endret mens gjenopprettingen ble forberedt. Forkast gjenopprettingsøyeblikksbildet eller gjenopprett det på nytt med den lagrede konfigurasjonen.</value>
+    <value>Isolering for arbeidsområdet eller vertsmonteringer ble endret mens gjenopprettingen ble forberedt. Forkast gjenopprettingsøyeblikksbildet eller gjenopprett det på nytt med den lagrede konfigurasjonen.</value>
   </data>
   <data name="MainIsolationChangedWhileRestoring" xml:space="preserve">
-    <value>Isolasjon for arbeidsområdet eller vertsmonteringer ble endret mens arbeidsområdet ble gjenopprettet. Gjenopprett det på nytt for å bruke den lagrede konfigurasjonen.</value>
+    <value>Isolering for arbeidsområdet eller vertsmonteringer ble endret mens arbeidsområdet ble gjenopprettet. Gjenopprett det på nytt for å bruke den lagrede konfigurasjonen.</value>
   </data>
   <data name="MainIsolationRestartFailed" xml:space="preserve">
-    <value>Asura kunne ikke starte arbeidsområdet på nytt for å ta i bruk de nye isolasjonsinnstillingene. Lukk arbeidsområdet og åpne det igjen.</value>
+    <value>Asura kunne ikke starte arbeidsområdet på nytt for å ta i bruk de nye isoleringsinnstillingene. Lukk arbeidsområdet og åpne det igjen.</value>
   </data>
   <data name="MainIsolationServicesUnavailable" xml:space="preserve">
     <value>Tjenester for arbeidsområdeisolasjon er ikke tilgjengelige i dette appbygget. Ingen prosess ble startet på verten.</value>
@@ -2450,10 +2450,10 @@ Kjører automatisk:
     <value>Versjon {version} ({build})</value>
   </data>
   <data name="MainWorkspaceBusyRestoreAgain" xml:space="preserve">
-    <value>Dette arbeidsområdet åpner allerede i dette vinduet, eller så lagres isolasjonsinnstillingene for det. Vent til operasjonen er fullført, og gjenopprett på nytt.</value>
+    <value>Dette arbeidsområdet åpner allerede i dette vinduet, eller så lagres isoleringsinnstillingene for det. Vent til operasjonen er fullført, og gjenopprett på nytt.</value>
   </data>
   <data name="MainWorkspaceBusyTryAgain" xml:space="preserve">
-    <value>Dette arbeidsområdet åpner allerede i dette vinduet, eller så lagres isolasjonsinnstillingene for det. Vent til operasjonen er fullført, og prøv på nytt.</value>
+    <value>Dette arbeidsområdet åpner allerede i dette vinduet, eller så lagres isoleringsinnstillingene for det. Vent til operasjonen er fullført, og prøv på nytt.</value>
   </data>
   <data name="MainWorkspaceConnectionName" xml:space="preserve">
     <value>Arbeidsområde</value>
@@ -2519,10 +2519,10 @@ Kjører automatisk:
     <value>Åpne «{name}» som</value>
   </data>
   <data name="OpenFolderAsNotRepository" xml:space="preserve">
-    <value>Ikke i et Git-repository</value>
+    <value>Ikke i et Git-repositorium</value>
   </data>
   <data name="OpenFolderAsRepositoryAt" xml:space="preserve">
-    <value>Repositoryet i {path}</value>
+    <value>Repositoriet i {path}</value>
   </data>
   <data name="OpenFolderAsTerminalDescription" xml:space="preserve">
     <value>Et skall i denne mappen</value>
@@ -2540,7 +2540,7 @@ Kjører automatisk:
     <value>Åpne et arbeidsområde før du åpner en mappe.</value>
   </data>
   <data name="OpenFolderNotRepository" xml:space="preserve">
-    <value>{path} er ikke i et Git-repository.</value>
+    <value>{path} er ikke i et Git-repositorium.</value>
   </data>
   <data name="PaletteCloseName" xml:space="preserve">
     <value>Lukk kommandopaletten</value>
@@ -2891,10 +2891,10 @@ Kjører automatisk:
     <value>{count, plural, one {# økt{place} kjører fortsatt.} other {# økter{place} kjører fortsatt.}}</value>
   </data>
   <data name="ShortcutsDiscardOnClose" xml:space="preserve">
-    <value>De ulagrede hurtigtastene, prefikset og konfliktløsningene går tapt når {closing, select, quit {Asura avsluttes} other {dette vinduet lukkes}}.</value>
+    <value>De ulagrede snarveiene, prefikset og konfliktløsningene går tapt når {closing, select, quit {Asura avsluttes} other {dette vinduet lukkes}}.</value>
   </data>
   <data name="ShortcutsDiscardTitle" xml:space="preserve">
-    <value>Forkaste endringer i hurtigtaster?</value>
+    <value>Forkaste endringer i tastatursnarveier?</value>
   </data>
   <data name="SingleInstanceActivationCanceled" xml:space="preserve">
     <value>Aktiveringen av programmet ble avbrutt.</value>
@@ -3101,7 +3101,7 @@ Kjører automatisk:
     <value>AI-agent aktiv i dette arbeidsområdet</value>
   </data>
   <data name="WorkspaceCardIsolationEnabled" xml:space="preserve">
-    <value>Isolasjon av arbeidsområde aktivert</value>
+    <value>Isolering av arbeidsområde aktivert</value>
   </data>
   <data name="WorkspaceCardOpenName" xml:space="preserve">
     <value>Åpne dette arbeidsområdet</value>
@@ -3130,7 +3130,7 @@ Kjører automatisk:
     <value>Den ulagrede rekkefølgen på arbeidsområder, faner, paneler og oppstartsinnstillinger går tapt når {closing, select, quit {Asura avsluttes} other {dette vinduet lukkes}}.</value>
   </data>
   <data name="WorkspaceIsolationChangeCanceled" xml:space="preserve">
-    <value>Endringen av isolasjon for arbeidsområdet ble avbrutt.</value>
+    <value>Endringen av isolering for arbeidsområdet ble avbrutt.</value>
   </data>
   <data name="WorkspaceSaveBeforeRecreate" xml:space="preserve">
     <value>Lagre endringene i arbeidsområdet før du oppretter miljøet på nytt.</value>

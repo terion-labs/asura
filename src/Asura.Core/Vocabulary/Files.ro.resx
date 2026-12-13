@@ -106,7 +106,7 @@
     <value>Încarcă un fișier de pe acest computer</value>
   </data>
   <data name="AdapterLoaded" xml:space="preserve">
-    <value>Adaptor încărcat; datele de autentificare sunt rezolvate doar la utilizarea furnizorului.</value>
+    <value>Adaptor încărcat; acreditările sunt rezolvate doar la utilizarea furnizorului.</value>
   </data>
   <data name="AddProviderFirst" xml:space="preserve">
     <value>Adaugă un profil de furnizor de fișiere înainte de a deschide panoul Fișiere.</value>
@@ -178,7 +178,7 @@
     <value>Alege conexiunea SSH pe care să o folosească SFTP.</value>
   </data>
   <data name="ChooseSmbCredential" xml:space="preserve">
-    <value>Alege datele de autentificare salvate care conțin parola SMB.</value>
+    <value>Alege acreditarea salvată care conține parola SMB.</value>
   </data>
   <data name="ChooseTransferSource" xml:space="preserve">
     <value>Alege un fișier sau un dosar înainte de a crea un transfer.</value>
@@ -652,10 +652,10 @@
     <value>Nu s-a putut crea dosarul FTP.</value>
   </data>
   <data name="FtpSessionCredentialEncoding" xml:space="preserve">
-    <value>Datele de autentificare FTP sunt incompatibile cu codificarea configurată pentru canalul de control.</value>
+    <value>Acreditarea FTP este incompatibilă cu codificarea configurată pentru canalul de control.</value>
   </data>
   <data name="FtpSessionCredentialUnresolved" xml:space="preserve">
-    <value>Nu s-au putut rezolva datele de autentificare FTP.</value>
+    <value>Nu s-a putut rezolva acreditarea FTP.</value>
   </data>
   <data name="FtpSessionHandshakeFailed" xml:space="preserve">
     <value>Negocierea FTPS a eșuat.</value>
@@ -904,7 +904,7 @@
     <value>Alias</value>
   </data>
   <data name="LayoutLabel" xml:space="preserve">
-    <value>Aspect</value>
+    <value>Aranjament</value>
   </data>
   <data name="ListingFailed" xml:space="preserve">
     <value>Furnizorul de fișiere a eșuat neașteptat în timpul listării acestei locații.</value>
@@ -1198,7 +1198,7 @@
     <value>Furnizorul a eșuat neașteptat în timpul citirii metadatelor elementului.</value>
   </data>
   <data name="MissingCredential" xml:space="preserve">
-    <value>Date de autentificare lipsă</value>
+    <value>Acreditare lipsă</value>
   </data>
   <data name="MissingReference" xml:space="preserve">
     <value>Lipsă · {reference}</value>
@@ -1270,7 +1270,7 @@
     <value>Căutarea în Fișiere nu are rezultate</value>
   </data>
   <data name="NoStoredCredential" xml:space="preserve">
-    <value>Fără date de autentificare stocate</value>
+    <value>Fără acreditare stocată</value>
   </data>
   <data name="OnlyRegularItemsTransfer" xml:space="preserve">
     <value>Pot fi transferate doar fișiere și dosare obișnuite.</value>
@@ -1498,10 +1498,10 @@
     <value>Această conexiune nu descrie cine îi poate citi sau modifica fișierele.</value>
   </data>
   <data name="ProviderConfigCredentialEncoding" xml:space="preserve">
-    <value>Datele de autentificare ale furnizorului trebuie să conțină text UTF-8 valid.</value>
+    <value>Acreditarea furnizorului trebuie să conțină text UTF-8 valid.</value>
   </data>
   <data name="ProviderConfigCredentialReadFailed" xml:space="preserve">
-    <value>Asura nu a putut citi datele de autentificare ale furnizorului din {store}. Verifică dacă este deblocat, apoi încearcă din nou.</value>
+    <value>Asura nu a putut citi acreditarea furnizorului din {store}. Verifică dacă este deblocat, apoi încearcă din nou.</value>
   </data>
   <data name="ProviderConfigFtpDataMode" xml:space="preserve">
     <value>Modul conexiunii de date FTP nu este valid.</value>
@@ -1516,10 +1516,10 @@
     <value>Rădăcina furnizorului local trebuie să fie o cale absolută.</value>
   </data>
   <data name="ProviderConfigS3CredentialMissing" xml:space="preserve">
-    <value>Din datele de autentificare S3 lipsește ''{property}''.</value>
+    <value>Din acreditarea S3 lipsește ''{property}''.</value>
   </data>
   <data name="ProviderConfigS3CredentialShape" xml:space="preserve">
-    <value>Datele de autentificare S3 trebuie să fie un obiect JSON care conține accessKeyId și secretAccessKey.</value>
+    <value>Acreditarea S3 trebuie să fie un obiect JSON care conține accessKeyId și secretAccessKey.</value>
   </data>
   <data name="ProviderConfigS3PrefixEmptySegment" xml:space="preserve">
     <value>Un prefix inițial S3 nu poate conține segmente ierarhice goale.</value>
@@ -1537,7 +1537,7 @@
     <value>Operația furnizorului a fost anulată.</value>
   </data>
   <data name="ProviderDeferredInitFailed" xml:space="preserve">
-    <value>Furnizorul nu a putut fi inițializat. Verifică punctul final și datele de autentificare.</value>
+    <value>Furnizorul nu a putut fi inițializat. Verifică punctul final și acreditările.</value>
   </data>
   <data name="ProviderDeferredUnreachable" xml:space="preserve">
     <value>Furnizorul nu a putut fi inițializat sau accesat.</value>
@@ -1552,7 +1552,7 @@
     <value>Furnizorul de fișiere a repetat un token de continuare.</value>
   </data>
   <data name="ProviderRuntimeFtpPlaintext" xml:space="preserve">
-    <value>Datele de autentificare FTP și conținutul fișierelor sunt transmise fără TLS.</value>
+    <value>Acreditările FTP și conținutul fișierelor sunt transmise fără TLS.</value>
   </data>
   <data name="ProviderRuntimeIdReserved" xml:space="preserve">
     <value>ID-ul de profil 'builtin.files.home' este rezervat pentru furnizorul integrat Home.</value>
@@ -2107,7 +2107,7 @@
     <value>Conexiunea SFTP a eșuat.</value>
   </data>
   <data name="SftpSessionCredentialUnresolved" xml:space="preserve">
-    <value>Nu s-au putut obține datele de autentificare SFTP.</value>
+    <value>Nu s-a putut obține acreditarea SFTP.</value>
   </data>
   <data name="SftpSessionDenied" xml:space="preserve">
     <value>Serverul SFTP a refuzat operația.</value>

@@ -208,7 +208,7 @@
     <value>連線憑證</value>
   </data>
   <data name="ConnectionCredentialStorageHint" xml:space="preserve">
-    <value>若您取消建立連線，已儲存的憑證仍會保留在 {store} 中。您可以在「設定 › 安全性與密鑰」中管理這些憑證；若連線屬於特定工作區，也可在該工作區的設定中管理。</value>
+    <value>若您取消建立連線，已儲存的憑證仍會保留在 {store} 中。您可以在「設定 › 安全性與機密」中管理這些憑證；若連線屬於特定工作區，也可在該工作區的設定中管理。</value>
   </data>
   <data name="ConnectionEditorSubtitle" xml:space="preserve">
     <value>設定連線及其憑證。</value>
@@ -445,7 +445,7 @@
     <value>憑證標籤</value>
   </data>
   <data name="CredentialDraftLabelHint" xml:space="preserve">
-    <value>此憑證在此處及「設定 › 安全性與密鑰」中的顯示名稱。</value>
+    <value>此憑證在此處及「設定 › 安全性與機密」中的顯示名稱。</value>
   </data>
   <data name="CredentialDraftLabelPlaceholder" xml:space="preserve">
     <value>辦公室 VPN 密碼</value>
@@ -454,7 +454,7 @@
     <value>新的憑證值</value>
   </data>
   <data name="CredentialDraftSecretValueLabel" xml:space="preserve">
-    <value>密鑰值</value>
+    <value>機密值</value>
   </data>
   <data name="CredentialDraftValueFieldName" xml:space="preserve">
     <value>憑證值</value>
@@ -1555,7 +1555,7 @@
     <value>用於密碼驗證（例如 Proton VPN）。若為僅使用憑證的設定檔，請留空。</value>
   </data>
   <data name="OpeningRepositoryStatus" xml:space="preserve">
-    <value>正在開啟存放庫</value>
+    <value>正在開啟儲存庫</value>
   </data>
   <data name="OptionalHint" xml:space="preserve">
     <value>選填。</value>
@@ -1735,28 +1735,28 @@
     <value>輪替憑證前，請先輸入替代值。</value>
   </data>
   <data name="RepositoryBrowseRefusedFallback" xml:space="preserve">
-    <value>Asura 無法使用這些設定瀏覽存放庫。請檢查主機與登入資訊後再試一次。</value>
+    <value>Asura 無法使用這些設定瀏覽儲存庫。請檢查主機與登入資訊後再試一次。</value>
   </data>
   <data name="RepositoryNotOpenedStatus" xml:space="preserve">
-    <value>未開啟存放庫</value>
+    <value>未開啟儲存庫</value>
   </data>
   <data name="RepositoryOpenedDetail" xml:space="preserve">
-    <value>位於 {path} 的 Git 存放庫。</value>
+    <value>位於 {path} 的 Git 儲存庫。</value>
   </data>
   <data name="RepositoryOpenedStatus" xml:space="preserve">
-    <value>已開啟存放庫</value>
+    <value>已開啟儲存庫</value>
   </data>
   <data name="RepositoryPathFieldName" xml:space="preserve">
-    <value>Git 存放庫路徑</value>
+    <value>Git 儲存庫路徑</value>
   </data>
   <data name="RepositoryPathHint" xml:space="preserve">
-    <value>連線將會在此存放庫中開啟。</value>
+    <value>連線將會在此儲存庫中開啟。</value>
   </data>
   <data name="RepositoryPathLabel" xml:space="preserve">
-    <value>存放庫路徑</value>
+    <value>儲存庫路徑</value>
   </data>
   <data name="RepositoryPathRequired" xml:space="preserve">
-    <value>必須填寫存放庫路徑。</value>
+    <value>必須填寫儲存庫路徑。</value>
   </data>
   <data name="ResolvingRepositoryDetail" xml:space="preserve">
     <value>正在目標上解析 {path}…</value>

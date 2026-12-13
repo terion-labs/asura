@@ -1831,13 +1831,13 @@
     <value>Token</value>
   </data>
   <data name="SecretVaultAccessDenied" xml:space="preserve">
-    <value>{store} a refuzat accesul la datele de autentificare.</value>
+    <value>{store} a refuzat accesul la acreditare.</value>
   </data>
   <data name="SecretVaultAlreadyExists" xml:space="preserve">
-    <value>Aceste date de autentificare există deja în {store}. Alege-le în loc să le adaugi din nou.</value>
+    <value>Această acreditare există deja în {store}. Alege-o în loc să o adaugi din nou.</value>
   </data>
   <data name="SecretVaultAuditFailed" xml:space="preserve">
-    <value>Modificarea datelor de autentificare a reușit, dar Asura nu a putut să o înregistreze în jurnalul de audit. Verifică datele de autentificare în Setări › Securitate și secrete înainte de a încerca din nou.</value>
+    <value>Modificarea acreditării a reușit, dar Asura nu a putut să o înregistreze în jurnalul de audit. Verifică acreditarea în Setări › Securitate și secrete înainte de a încerca din nou.</value>
   </data>
   <data name="SecretVaultAuthenticationRequired" xml:space="preserve">
     <value>Deblochează {store} pentru a continua.</value>
@@ -1846,13 +1846,13 @@
     <value>Solicitarea datelor de autentificare a fost anulată.</value>
   </data>
   <data name="SecretVaultCorruptEntry" xml:space="preserve">
-    <value>Datele de autentificare stocate în {store} sunt deteriorate. Șterge-le și salvează-le din nou.</value>
+    <value>Acreditarea stocată în {store} este deteriorată. Șterge-o și salveaz-o din nou.</value>
   </data>
   <data name="SecretVaultInvalidRequest" xml:space="preserve">
     <value>Unele detalii ale datelor de autentificare lipsesc. Verifică-le, apoi încearcă din nou.</value>
   </data>
   <data name="SecretVaultNotFound" xml:space="preserve">
-    <value>Aceste date de autentificare nu se mai află în {store}. Salvează-le din nou.</value>
+    <value>Această acreditare nu se mai află în {store}. Salveaz-o din nou.</value>
   </data>
   <data name="SecretVaultPlatformFailure" xml:space="preserve">
     <value>{store} nu a putut finaliza solicitarea. Încearcă din nou.</value>
@@ -1876,19 +1876,19 @@
     <value>Anulează exportul istoricului de sesiuni</value>
   </data>
   <data name="SecurityChooseConnectionError" xml:space="preserve">
-    <value>Alege conexiunea pentru care sunt aceste date de autentificare.</value>
+    <value>Alege conexiunea pentru care este această acreditare.</value>
   </data>
   <data name="SecurityChooseConnectionWatermark" xml:space="preserve">
     <value>Alege o conexiune</value>
   </data>
   <data name="SecurityChooseFileProviderError" xml:space="preserve">
-    <value>Alege furnizorul de fișiere pentru care sunt aceste date de autentificare.</value>
+    <value>Alege furnizorul de fișiere pentru care este această acreditare.</value>
   </data>
   <data name="SecurityChooseFileProviderWatermark" xml:space="preserve">
     <value>Alege un furnizor de fișiere</value>
   </data>
   <data name="SecurityChooseKindError" xml:space="preserve">
-    <value>Alege tipul acestor date de autentificare.</value>
+    <value>Alege tipul acestei acreditări.</value>
   </data>
   <data name="SecurityChoosePINLabel" xml:space="preserve">
     <value>Alege un PIN</value>
@@ -1909,13 +1909,13 @@
     <value>Pentru conexiunile, rutele și furnizorii partajați de toate spațiile de lucru.</value>
   </data>
   <data name="SecurityCredentialIDAccessibleName" xml:space="preserve">
-    <value>ID date de autentificare</value>
+    <value>ID acreditare</value>
   </data>
   <data name="SecurityCredentialLastUsed" xml:space="preserve">
     <value>Ultima utilizare: {time}</value>
   </data>
   <data name="SecurityCredentialsWorkspacesOwnConnectionsDescription" xml:space="preserve">
-    <value>Datele de autentificare pentru conexiunile și rutele proprii ale unui spațiu de lucru sunt afișate în setările acestuia.</value>
+    <value>Acreditările pentru conexiunile și rutele proprii ale unui spațiu de lucru sunt afișate în setările acestuia.</value>
   </data>
   <data name="SecurityCurrentPINLabel" xml:space="preserve">
     <value>PIN curent</value>
@@ -1930,13 +1930,13 @@
     <value>Asura nu a putut decripta baza de date cu setări, așa că și-a păstrat cheile. Repornește Asura pentru a verifica ce cheie folosește baza de date.</value>
   </data>
   <data name="SecurityDeleteCredentialTooltip" xml:space="preserve">
-    <value>Șterge datele de autentificare…</value>
+    <value>Șterge acreditarea…</value>
   </data>
   <data name="SecurityDeleteSelectedCredentialAccessibleName" xml:space="preserve">
-    <value>Șterge datele de autentificare selectate</value>
+    <value>Șterge acreditarea selectată</value>
   </data>
   <data name="SecurityEditCredentialAccessibleName" xml:space="preserve">
-    <value>Editează datele de autentificare {label}</value>
+    <value>Editează acreditarea {label}</value>
   </data>
   <data name="SecurityEnableAppEncryptionLabel" xml:space="preserve">
     <value>Activează criptarea aplicației</value>
@@ -2023,25 +2023,25 @@
     <value>Blochează Asura la pornire și după intervalul de inactivitate selectat.</value>
   </data>
   <data name="SecurityManageAppEncryptionSavedCredentialsDescription" xml:space="preserve">
-    <value>Gestionează criptarea aplicației și datele de autentificare salvate.</value>
+    <value>Gestionează criptarea aplicației și acreditările salvate.</value>
   </data>
   <data name="SecurityNeverDisplayedAgainWatermark" xml:space="preserve">
     <value>Nu se mai afișează din nou</value>
   </data>
   <data name="SecurityNewConnectionCredentialHeading" xml:space="preserve">
-    <value>Date de autentificare noi pentru conexiune</value>
+    <value>Acreditare nouă pentru conexiune</value>
   </data>
   <data name="SecurityNewFileProviderCredentialHeading" xml:space="preserve">
-    <value>Date de autentificare noi pentru furnizor de fișiere</value>
+    <value>Acreditare nouă pentru furnizor de fișiere</value>
   </data>
   <data name="SecurityNewStartupPINAccessibleName" xml:space="preserve">
     <value>PIN nou de pornire</value>
   </data>
   <data name="SecurityNoStoredCredentialsHeading" xml:space="preserve">
-    <value>Nu există date de autentificare stocate</value>
+    <value>Nu există acreditări stocate</value>
   </data>
   <data name="SecurityOffUnlessTurnOnDescription" xml:space="preserve">
-    <value>Dezactivat dacă nu îl activezi. Când este activat, lansatorul reține ce ai deschis: doar numele și locațiile, niciodată comenzi, rezultate, variabile de mediu sau date de autentificare.</value>
+    <value>Dezactivat dacă nu îl activezi. Când este activat, lansatorul reține ce ai deschis: doar numele și locațiile, niciodată comenzi, rezultate, variabile de mediu sau acreditări.</value>
   </data>
   <data name="SecurityPassphraseRefused" xml:space="preserve">
     <value>Fraza de acces nu a putut debloca acest seif.</value>
@@ -2074,7 +2074,7 @@
     <value>Parolă producție</value>
   </data>
   <data name="SecurityProductionProviderCredentialWatermark" xml:space="preserve">
-    <value>Date de autentificare furnizor producție</value>
+    <value>Acreditare furnizor producție</value>
   </data>
   <data name="SecurityProtectionNeedsStore" xml:space="preserve">
     <value>Protecția la pornire necesită {store}, care nu este disponibil. {reason}</value>
@@ -2098,10 +2098,10 @@
     <value>Salvează mai întâi furnizorul, apoi stochează și selectează datele sale de autentificare.</value>
   </data>
   <data name="SecuritySavedCredentialsAppearHereDescription" xml:space="preserve">
-    <value>Datele de autentificare salvate apar aici.</value>
+    <value>Acreditările salvate apar aici.</value>
   </data>
   <data name="SecuritySavedCredentialsHeading" xml:space="preserve">
-    <value>Date de autentificare salvate</value>
+    <value>Acreditări salvate</value>
   </data>
   <data name="SecuritySessionHistoryHeading" xml:space="preserve">
     <value>Istoric sesiuni</value>
@@ -2137,16 +2137,16 @@
     <value>Protecția la pornire este activată.</value>
   </data>
   <data name="SecurityStoreConnectionCredentialAccessibleName" xml:space="preserve">
-    <value>Stochează datele de autentificare ale conexiunii</value>
+    <value>Stochează acreditarea conexiunii</value>
   </data>
   <data name="SecurityStoreCredentialButton" xml:space="preserve">
-    <value>Stochează datele de autentificare</value>
+    <value>Stochează acreditarea</value>
   </data>
   <data name="SecurityStoreFileProviderCredentialAccessibleName" xml:space="preserve">
-    <value>Stochează datele de autentificare ale furnizorului de fișiere</value>
+    <value>Stochează acreditarea furnizorului de fișiere</value>
   </data>
   <data name="SecurityStoredCredentialsAccessibleName" xml:space="preserve">
-    <value>Date de autentificare stocate</value>
+    <value>Acreditări stocate</value>
   </data>
   <data name="SecurityTurnOffButton" xml:space="preserve">
     <value>Dezactivează</value>
@@ -2161,7 +2161,7 @@
     <value>Activează protecția la pornire</value>
   </data>
   <data name="SecurityUseCredentialWhenEditingConnectionText" xml:space="preserve">
-    <value>Folosește aceste date de autentificare la editarea unei conexiuni.</value>
+    <value>Folosește această acreditare la editarea unei conexiuni.</value>
   </data>
   <data name="SecurityVaultAlreadyOpening" xml:space="preserve">
     <value>Seiful se deschide deja.</value>
@@ -2170,7 +2170,7 @@
     <value>Seiful este blocat.</value>
   </data>
   <data name="SecurityWorkspacesTheirOwnCredentialsLabel" xml:space="preserve">
-    <value>Spații de lucru cu date de autentificare proprii</value>
+    <value>Spații de lucru cu acreditări proprii</value>
   </data>
   <data name="SettingsWindowTitle" xml:space="preserve">
     <value>Setări</value>
@@ -2734,7 +2734,7 @@
     <value>24 de ore</value>
   </data>
   <data name="VaultDpapiStatus" xml:space="preserve">
-    <value>Datele de autentificare sunt criptate pentru contul tău de utilizator Windows.</value>
+    <value>Acreditările sunt criptate pentru contul tău de utilizator Windows.</value>
   </data>
   <data name="VaultDpapiUnavailable" xml:space="preserve">
     <value>Seiful Windows DPAPI este disponibil doar pe Windows.</value>
@@ -2746,13 +2746,13 @@
     <value>Keychain Services este disponibil doar pe macOS.</value>
   </data>
   <data name="VaultMemoryOnlyStatus" xml:space="preserve">
-    <value>Datele de autentificare sunt disponibile doar pentru procesul curent și nu se păstrează după o repornire.</value>
+    <value>Acreditările sunt disponibile doar pentru procesul curent și nu se păstrează după o repornire.</value>
   </data>
   <data name="VaultOpenFailed" xml:space="preserve">
     <value>Asura nu a putut deschide {store}. Repornește Asura, apoi încearcă din nou.</value>
   </data>
   <data name="VaultPassphraseStatus" xml:space="preserve">
-    <value>Datele de autentificare sunt criptate cu fraza de acces a seifului.</value>
+    <value>Acreditările sunt criptate cu fraza de acces a seifului.</value>
   </data>
   <data name="VaultPlatformUnsupported" xml:space="preserve">
     <value>Asura nu poate stoca parole și chei pe acest sistem de operare.</value>
@@ -2761,10 +2761,10 @@
     <value>Secret Service necesită Linux și un executabil secret-tool disponibil.</value>
   </data>
   <data name="VaultStoredInLoginStatus" xml:space="preserve">
-    <value>Datele de autentificare sunt stocate în {store} folosit la conectare.</value>
+    <value>Acreditările sunt stocate în {store} folosit la conectare.</value>
   </data>
   <data name="VaultStoredInStatus" xml:space="preserve">
-    <value>Datele de autentificare sunt stocate în {store}.</value>
+    <value>Acreditările sunt stocate în {store}.</value>
   </data>
   <data name="VaultWindowsOnly" xml:space="preserve">
     <value>{store} este disponibil doar pe Windows.</value>

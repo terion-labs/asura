@@ -412,10 +412,10 @@
     <value>Khi bật tùy chọn này, nhà cung cấp được truy cập qua tuyến của không gian làm việc này và không thể chọn các nhà cung cấp chỉ có trên máy tính này. Khi tắt, nhà cung cấp được truy cập qua mạng của máy tính này.</value>
   </data>
   <data name="EditorAgentInEnvironmentLabel" xml:space="preserve">
-    <value>Chạy tác nhân AI trong môi trường không gian làm việc</value>
+    <value>Chạy agent AI trong môi trường không gian làm việc</value>
   </data>
   <data name="EditorAiDescription" xml:space="preserve">
-    <value>Nhà cung cấp, mô hình, hướng dẫn và quyền công cụ mà tác nhân sử dụng trong không gian làm việc này.</value>
+    <value>Nhà cung cấp, mô hình, hướng dẫn và quyền công cụ mà agent sử dụng trong không gian làm việc này.</value>
   </data>
   <data name="EditorAiIncomplete" xml:space="preserve">
     <value>Hãy chọn một nhà cung cấp AI khả dụng đang được bật và nhập tên mô hình.</value>
@@ -562,7 +562,7 @@
     <value>Biểu tượng</value>
   </data>
   <data name="EditorInstructionsAccessibleName" xml:space="preserve">
-    <value>Lời nhắc hệ thống cho tác nhân của không gian làm việc</value>
+    <value>Lời nhắc hệ thống cho agent của không gian làm việc</value>
   </data>
   <data name="EditorInstructionsDescription" xml:space="preserve">
     <value>Được thêm cho mọi tab trong không gian làm việc này, trừ khi màn hình đã lưu có hướng dẫn riêng.</value>
@@ -937,16 +937,16 @@
     <value>Không gian làm việc này tuân theo mặc định cho tất cả không gian làm việc.</value>
   </data>
   <data name="GraphOperationAgentPanelCreation" xml:space="preserve">
-    <value>tạo bảng tác nhân</value>
+    <value>tạo bảng agent</value>
   </data>
   <data name="GraphOperationAgentPanelReadiness" xml:space="preserve">
-    <value>thiết lập bảng tác nhân</value>
+    <value>thiết lập bảng agent</value>
   </data>
   <data name="GraphOperationAgentPanelSplit" xml:space="preserve">
-    <value>chia bảng tác nhân</value>
+    <value>chia bảng agent</value>
   </data>
   <data name="GraphOperationAgentTabCreation" xml:space="preserve">
-    <value>tạo tab tác nhân</value>
+    <value>tạo tab agent</value>
   </data>
   <data name="GraphOperationBrowserCreation" xml:space="preserve">
     <value>tạo trình duyệt</value>
@@ -1132,7 +1132,7 @@
     <value>Đã lưu</value>
   </data>
   <data name="IconBot" xml:space="preserve">
-    <value>Tác nhân</value>
+    <value>Agent</value>
   </data>
   <data name="IconBox" xml:space="preserve">
     <value>Container</value>
@@ -2416,7 +2416,7 @@
     <value>Mạng</value>
   </data>
   <data name="NetworkModeCustomSummary" xml:space="preserve">
-    <value>Không gian làm việc này giữ riêng tuyến, kill switch và danh sách tuyến được cung cấp.</value>
+    <value>Không gian làm việc này giữ riêng tuyến, công tắc ngắt mạng và danh sách tuyến được cung cấp.</value>
   </data>
   <data name="NetworkModeDefaultSummary" xml:space="preserve">
     <value>{count, plural, =0 {Không gian làm việc này tuân theo thiết lập mặc định cho mọi không gian làm việc.} other {Không gian làm việc này tuân theo thiết lập mặc định cho mọi không gian làm việc. Nó có # tuyến riêng; hãy chọn Tùy chỉnh để sử dụng.}}</value>
@@ -2716,10 +2716,10 @@
     <value>Mô hình chính sách</value>
   </data>
   <data name="ScreenEditorPolicyNote" xml:space="preserve">
-    <value>Tắt, Hỏi và Tự động được lưu cùng màn hình này. Toàn quyền có thể được thay đổi từ tác nhân.</value>
+    <value>Tắt, Hỏi và Tự động được lưu cùng màn hình này. Toàn quyền có thể được thay đổi từ agent.</value>
   </data>
   <data name="ScreenEditorProviderProfileAccessibleName" xml:space="preserve">
-    <value>Hồ sơ nhà cung cấp của chính sách tác nhân cho màn hình đã lưu</value>
+    <value>Hồ sơ nhà cung cấp của chính sách agent cho màn hình đã lưu</value>
   </data>
   <data name="ScreenEditorSaveButton" xml:space="preserve">
     <value>Lưu màn hình</value>
@@ -2746,7 +2746,7 @@
     <value>Chọn một bố cục, sau đó thiết lập từng bảng trong bố cục đó.</value>
   </data>
   <data name="ScreenEditorSystemPromptAccessibleName" xml:space="preserve">
-    <value>Lời nhắc hệ thống của tác nhân cho màn hình đã lưu</value>
+    <value>Lời nhắc hệ thống của agent cho màn hình đã lưu</value>
   </data>
   <data name="ScreenEditorSystemPromptLabel" xml:space="preserve">
     <value>Ghi đè lời nhắc hệ thống</value>
@@ -2764,7 +2764,7 @@
     <value>Màn hình đã lưu đó không còn tồn tại.</value>
   </data>
   <data name="ScreenInvalidAgentPolicy" xml:space="preserve">
-    <value>Hãy chọn một nhà cung cấp AI khả dụng và nhập mô hình cho tác nhân của màn hình, hoặc tắt tác nhân.</value>
+    <value>Hãy chọn một nhà cung cấp AI khả dụng và nhập mô hình cho agent của màn hình, hoặc tắt agent.</value>
   </data>
   <data name="ScreenInvalidBrowserAddress" xml:space="preserve">
     <value>Hãy nhập địa chỉ khởi động HTTP hoặc HTTPS đầy đủ cho mỗi bảng trình duyệt, hoặc để trống địa chỉ.</value>
@@ -2809,7 +2809,7 @@
     <value>Không có thao tác xóa màn hình đã lưu nào để hoàn tác.</value>
   </data>
   <data name="ScreenValidationAgentPolicy" xml:space="preserve">
-    <value>Chính sách tác nhân của màn hình đã lưu phải hợp lệ. YOLO chỉ áp dụng cho lượt chạy hiện tại và không thể lưu.</value>
+    <value>Chính sách agent của màn hình đã lưu phải hợp lệ. YOLO chỉ áp dụng cho lượt chạy hiện tại và không thể lưu.</value>
   </data>
   <data name="ScreenValidationConnectionEmpty" xml:space="preserve">
     <value>Tham chiếu kết nối của bảng không được để trống.</value>
@@ -2950,7 +2950,7 @@
     <value>Thêm bảng</value>
   </data>
   <data name="ViewAgentAnnouncements" xml:space="preserve">
-    <value>Thông báo của tác nhân AI</value>
+    <value>Thông báo của agent AI</value>
   </data>
   <data name="ViewCancelTransferAccessibleName" xml:space="preserve">
     <value>Hủy truyền tệp</value>
@@ -2989,7 +2989,7 @@
     <value>Trạng thái thứ tự thẻ · {status}</value>
   </data>
   <data name="ViewToggleAgentPanel" xml:space="preserve">
-    <value>Hiện hoặc ẩn bảng tác nhân</value>
+    <value>Hiện hoặc ẩn bảng agent</value>
   </data>
   <data name="ViewTransferStatusAccessibleName" xml:space="preserve">
     <value>Trạng thái chuyển giữa không gian làm việc · {status}</value>
@@ -3016,10 +3016,10 @@
     <value>Không gian làm việc hợp lệ.</value>
   </data>
   <data name="WorkspaceValidationAgentIsolation" xml:space="preserve">
-    <value>Tác nhân AI chỉ có thể sử dụng chế độ cô lập không gian làm việc khi không gian làm việc được cô lập.</value>
+    <value>Agent AI chỉ có thể sử dụng chế độ cô lập không gian làm việc khi không gian làm việc được cô lập.</value>
   </data>
   <data name="WorkspaceValidationAgentPolicy" xml:space="preserve">
-    <value>Chính sách tác nhân của không gian làm việc đã lưu phải hợp lệ. YOLO chỉ áp dụng cho lượt chạy hiện tại và không thể lưu.</value>
+    <value>Chính sách agent của không gian làm việc đã lưu phải hợp lệ. YOLO chỉ áp dụng cho lượt chạy hiện tại và không thể lưu.</value>
   </data>
   <data name="WorkspaceValidationConnectionEntry" xml:space="preserve">
     <value>Mục kết nối của không gian làm việc cần có ID kết nối.</value>
@@ -3064,7 +3064,7 @@
     <value>Thẻ chỉ thuộc không gian làm việc cần có tên, bố cục và ít nhất một bảng.</value>
   </data>
   <data name="WorkspacesMenuAgentWorking" xml:space="preserve">
-    <value>tác nhân đang làm việc</value>
+    <value>agent đang làm việc</value>
   </data>
   <data name="WorkspacesMenuTerminate" xml:space="preserve">
     <value>Chấm dứt không gian làm việc</value>

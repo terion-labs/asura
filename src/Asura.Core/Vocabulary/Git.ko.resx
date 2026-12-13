@@ -31,7 +31,7 @@
     <value>Git 활동</value>
   </data>
   <data name="ActivityRefreshed" xml:space="preserve">
-    <value>리포지토리 상태를 새로 고쳤습니다.</value>
+    <value>저장소 상태를 새로 고쳤습니다.</value>
   </data>
   <data name="ActivitySucceeded" xml:space="preserve">
     <value>성공</value>
@@ -121,7 +121,7 @@
     <value>워크트리로 체크아웃</value>
   </data>
   <data name="ClientAuthenticationFailed" xml:space="preserve">
-    <value>Git이 인증이 필요한 작업을 완료하지 못했습니다. 자격 증명과 리포지토리 접근 권한을 확인하세요.</value>
+    <value>Git이 인증이 필요한 작업을 완료하지 못했습니다. 자격 증명과 저장소 접근 권한을 확인하세요.</value>
   </data>
   <data name="ClientCanceled" xml:space="preserve">
     <value>작업이 취소되었습니다.</value>
@@ -226,13 +226,13 @@
     <value>호스팅 공급자가 HTTP {status} 상태를 반환했습니다.</value>
   </data>
   <data name="ClientHostingListUnreadable" xml:space="preserve">
-    <value>호스팅 리포지토리 목록을 읽을 수 없습니다. 연결과 API 주소를 확인하세요.</value>
+    <value>호스팅 저장소 목록을 읽을 수 없습니다. 연결과 API 주소를 확인하세요.</value>
   </data>
   <data name="ClientHostingRemoveFailed" xml:space="preserve">
     <value>호스팅 자격 증명을 제거할 수 없습니다.</value>
   </data>
   <data name="ClientHostingResponseTooLarge" xml:space="preserve">
-    <value>공급자 응답이 리포지토리 브라우저 한도를 초과합니다.</value>
+    <value>공급자 응답이 저장소 브라우저 한도를 초과합니다.</value>
   </data>
   <data name="ClientHostingSignInCanceled" xml:space="preserve">
     <value>호스팅 로그인이 취소되었습니다.</value>
@@ -241,7 +241,7 @@
     <value>호스팅 로그인에 실패했습니다.</value>
   </data>
   <data name="ClientHostingTokenRejected" xml:space="preserve">
-    <value>호스팅 공급자가 이 토큰을 거부했습니다. 리포지토리 읽기 권한을 확인하세요.</value>
+    <value>호스팅 공급자가 이 토큰을 거부했습니다. 저장소 읽기 권한을 확인하세요.</value>
   </data>
   <data name="ClientHostingUnavailable" xml:space="preserve">
     <value>이 연결에서는 호스팅에 접근할 수 없습니다.</value>
@@ -331,7 +331,7 @@
     <value>잘못된 형식의 Reflog 항목입니다.</value>
   </data>
   <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
-    <value>Git 리포지토리에는 로컬 또는 SSH 연결이 필요합니다.</value>
+    <value>Git 저장소에는 로컬 또는 SSH 연결이 필요합니다.</value>
   </data>
   <data name="ClientSignInCanceled" xml:space="preserve">
     <value>Git 로그인이 취소되었습니다.</value>
@@ -415,7 +415,7 @@
     <value>이 폴더가 비어 있지 않습니다. 그 안의 새 폴더로 복제하려면 {path} 경로를 사용하세요.</value>
   </data>
   <data name="CloneFormTitle" xml:space="preserve">
-    <value>리포지토리 복제</value>
+    <value>저장소 복제</value>
   </data>
   <data name="CloneProtocolField" xml:space="preserve">
     <value>프로토콜</value>
@@ -535,7 +535,7 @@
     <value>“{name}”을(를) 삭제하시겠습니까?</value>
   </data>
   <data name="ConflictDeleteNotice" xml:space="preserve">
-    <value>두 버전 모두 리포지토리 기록에 유지됩니다.</value>
+    <value>두 버전 모두 저장소 기록에 유지됩니다.</value>
   </data>
   <data name="ConflictIncomingDeleted" xml:space="preserve">
     <value>이 파일은 수신 버전에서 삭제되었습니다.</value>
@@ -664,16 +664,16 @@
     <value>명령</value>
   </data>
   <data name="CustomCommandFormDetail" xml:space="preserve">
-    <value>연결: {name}. 리포지토리: {path}. 각 인수는 별도의 줄에 입력합니다. 자리 표시자: '{repository}', '{path}', '{revision}'. 리포지토리 폴더에서 직접 실행됩니다. 실행하기 전에 검토하세요.</value>
+    <value>연결: {name}. 저장소: {path}. 각 인수는 별도의 줄에 입력합니다. 자리 표시자: '{repository}', '{path}', '{revision}'. 저장소 폴더에서 직접 실행됩니다. 실행하기 전에 검토하세요.</value>
   </data>
   <data name="CustomCommandFormTitle" xml:space="preserve">
-    <value>리포지토리 명령 실행</value>
+    <value>저장소 명령 실행</value>
   </data>
   <data name="CustomCommandNewChoice" xml:space="preserve">
     <value>새 명령</value>
   </data>
   <data name="CustomCommandOutputTitle" xml:space="preserve">
-    <value>리포지토리 명령 출력</value>
+    <value>저장소 명령 출력</value>
   </data>
   <data name="CustomCommandPickAction" xml:space="preserve">
     <value>계속…</value>
@@ -682,7 +682,7 @@
     <value>저장된 명령을 선택하거나 새 명령을 구성하세요.</value>
   </data>
   <data name="CustomCommandPickTitle" xml:space="preserve">
-    <value>리포지토리 명령</value>
+    <value>저장소 명령</value>
   </data>
   <data name="CustomCommandRunAction" xml:space="preserve">
     <value>실행</value>
@@ -1048,7 +1048,7 @@
     <value>Git Flow 완료 작업을 읽을 수 없습니다</value>
   </data>
   <data name="GitFlowPreviewNotice" xml:space="preserve">
-    <value>리포지토리: {path}\nGit Flow는 실패 시 중지됩니다. 이 저장된 계획을 재개하기 전에 진행 중인 병합을 해결하고 계속하세요.</value>
+    <value>저장소: {path}\nGit Flow는 실패 시 중지됩니다. 이 저장된 계획을 재개하기 전에 진행 중인 병합을 해결하고 계속하세요.</value>
   </data>
   <data name="GitFlowReleasePrefixField" xml:space="preserve">
     <value>Release 접두사</value>
@@ -1132,7 +1132,7 @@
     <value>Asura에서 계정이 제거되었습니다.</value>
   </data>
   <data name="HostingCloneRepositoryButton" xml:space="preserve">
-    <value>리포지토리 복제…</value>
+    <value>저장소 복제…</value>
   </data>
   <data name="HostingCloneTitle" xml:space="preserve">
     <value>{name} 복제</value>
@@ -1141,10 +1141,10 @@
     <value>공급자의 HTTPS API 기본 URL을 입력하세요.</value>
   </data>
   <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
-    <value>호스팅 리포지토리 필터링</value>
+    <value>호스팅 저장소 필터링</value>
   </data>
   <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
-    <value>리포지토리 필터링</value>
+    <value>저장소 필터링</value>
   </data>
   <data name="HostingHostingAccountName" xml:space="preserve">
     <value>호스팅 계정</value>
@@ -1153,28 +1153,28 @@
     <value>호스팅 공급자</value>
   </data>
   <data name="HostingHostingRepositoriesName" xml:space="preserve">
-    <value>호스팅 리포지토리</value>
+    <value>호스팅 저장소</value>
   </data>
   <data name="HostingLoadHint" xml:space="preserve">
-    <value>이 계정의 리포지토리 목록을 보려면 리포지토리 불러오기를 선택하세요.</value>
+    <value>이 계정의 저장소 목록을 보려면 저장소 불러오기를 선택하세요.</value>
   </data>
   <data name="HostingLoadMoreButton" xml:space="preserve">
     <value>더 불러오기</value>
   </data>
   <data name="HostingLoadRepositoriesButton" xml:space="preserve">
-    <value>리포지토리 불러오기</value>
+    <value>저장소 불러오기</value>
   </data>
   <data name="HostingLoadStarredHint" xml:space="preserve">
-    <value>이 계정의 별표 표시된 리포지토리 목록을 보려면 리포지토리 불러오기를 선택하세요.</value>
+    <value>이 계정의 별표 표시된 저장소 목록을 보려면 저장소 불러오기를 선택하세요.</value>
   </data>
   <data name="HostingNoMatches" xml:space="preserve">
-    <value>“{filter}”와(과) 일치하는 리포지토리가 없습니다.</value>
+    <value>“{filter}”와(과) 일치하는 저장소가 없습니다.</value>
   </data>
   <data name="HostingNoRepositories" xml:space="preserve">
-    <value>이 계정에 리포지토리가 없습니다.</value>
+    <value>이 계정에 저장소가 없습니다.</value>
   </data>
   <data name="HostingNoStarred" xml:space="preserve">
-    <value>이 계정에 별표 표시된 리포지토리가 없습니다.</value>
+    <value>이 계정에 별표 표시된 저장소가 없습니다.</value>
   </data>
   <data name="HostingPrivateLabel" xml:space="preserve">
     <value>비공개</value>
@@ -1201,7 +1201,7 @@
     <value>{repositories} · 더 있음</value>
   </data>
   <data name="HostingRequestCanceled" xml:space="preserve">
-    <value>리포지토리 요청이 취소되었거나 시간이 초과되었습니다.</value>
+    <value>저장소 요청이 취소되었거나 시간이 초과되었습니다.</value>
   </data>
   <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
     <value>저장된 호스팅 계정</value>
@@ -1210,28 +1210,28 @@
     <value>로그인…</value>
   </data>
   <data name="HostingSignInHint" xml:space="preserve">
-    <value>리포지토리 목록을 보려면 호스팅 계정에 로그인하세요.</value>
+    <value>저장소 목록을 보려면 호스팅 계정에 로그인하세요.</value>
   </data>
   <data name="HostingStarredOnlyOption" xml:space="preserve">
     <value>별표 표시만</value>
   </data>
   <data name="HostingSubtitle" xml:space="preserve">
-    <value>계정의 리포지토리와 별표 표시한 프로젝트를 탐색하세요. 자격 증명은 {store}에 보관되며, 요청은 연결의 네트워크 경로를 사용합니다.</value>
+    <value>계정의 저장소와 별표 표시한 프로젝트를 탐색하세요. 자격 증명은 {store}에 보관되며, 요청은 연결의 네트워크 경로를 사용합니다.</value>
   </data>
   <data name="HostingTitle" xml:space="preserve">
-    <value>호스팅 계정 및 리포지토리</value>
+    <value>호스팅 계정 및 저장소</value>
   </data>
   <data name="IdentityFormDetail" xml:space="preserve">
-    <value>전역 값을 포함하여 현재 적용 중인 Git 설정입니다. 리포지토리 재정의는 이 리포지토리에만 적용됩니다. 서명에 실패해도 커밋 메시지는 유지됩니다.</value>
+    <value>전역 값을 포함하여 현재 적용 중인 Git 설정입니다. 저장소 재정의는 이 저장소에만 적용됩니다. 서명에 실패해도 커밋 메시지는 유지됩니다.</value>
   </data>
   <data name="IdentityFormTitle" xml:space="preserve">
-    <value>리포지토리 ID 및 서명</value>
+    <value>저장소 ID 및 서명</value>
   </data>
   <data name="IdentityInheritGlobal" xml:space="preserve">
     <value>전역 설정 상속</value>
   </data>
   <data name="IdentityRepositoryOverrides" xml:space="preserve">
-    <value>리포지토리 재정의</value>
+    <value>저장소 재정의</value>
   </data>
   <data name="IdentitySourceField" xml:space="preserve">
     <value>설정 원본</value>
@@ -1312,7 +1312,7 @@
     <value>초기화할 폴더 선택</value>
   </data>
   <data name="InitFormTitle" xml:space="preserve">
-    <value>리포지토리 초기화</value>
+    <value>저장소 초기화</value>
   </data>
   <data name="InitialBranchField" xml:space="preserve">
     <value>초기 브랜치</value>
@@ -1321,16 +1321,16 @@
     <value>Git 작업이 시작되지 않음</value>
   </data>
   <data name="IssueBrowseRepositories" xml:space="preserve">
-    <value>리포지토리를 탐색할 수 없음</value>
+    <value>저장소를 탐색할 수 없음</value>
   </data>
   <data name="IssueChooseLines" xml:space="preserve">
     <value>줄 선택</value>
   </data>
   <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
-    <value>리포지토리를 복제했지만 자격 증명을 저장할 수 없음</value>
+    <value>저장소를 복제했지만 자격 증명을 저장할 수 없음</value>
   </data>
   <data name="IssueCloneRepository" xml:space="preserve">
-    <value>리포지토리를 복제할 수 없음</value>
+    <value>저장소를 복제할 수 없음</value>
   </data>
   <data name="IssueCommitSavedPushFailed" xml:space="preserve">
     <value>커밋은 저장되었으나 푸시에 실패함</value>
@@ -1339,7 +1339,7 @@
     <value>리비전을 비교할 수 없음</value>
   </data>
   <data name="IssueCreateRepository" xml:space="preserve">
-    <value>리포지토리를 생성할 수 없음</value>
+    <value>저장소를 생성할 수 없음</value>
   </data>
   <data name="IssueDraftStorage" xml:space="preserve">
     <value>임시 저장소를 사용할 수 없음</value>
@@ -1354,13 +1354,13 @@
     <value>Git을 사용할 수 없음</value>
   </data>
   <data name="IssueInitializeRepository" xml:space="preserve">
-    <value>리포지토리를 초기화할 수 없음</value>
+    <value>저장소를 초기화할 수 없음</value>
   </data>
   <data name="IssueInspectStash" xml:space="preserve">
     <value>스태시를 검사할 수 없음</value>
   </data>
   <data name="IssueOpenRepository" xml:space="preserve">
-    <value>리포지토리를 열 수 없음</value>
+    <value>저장소를 열 수 없음</value>
   </data>
   <data name="IssueOperationCanceled" xml:space="preserve">
     <value>Git 작업이 취소됨</value>

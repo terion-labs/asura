@@ -199,7 +199,7 @@
     <value>Pełny dostęp</value>
   </data>
   <data name="ApprovalModeFullAccessTooltip" xml:space="preserve">
-    <value>Pozwól agentowi działać bez pytania do końca tego uruchomienia</value>
+    <value>Pozwól agentowi działać bez pytania do końca tego przebiegu</value>
   </data>
   <data name="ApprovalPermissionLabel" xml:space="preserve">
     <value>Uprawnienie</value>
@@ -286,10 +286,10 @@
     <value>Łączny rozmiar załączników nie może przekraczać 200 MiB. Usuń część z nich i spróbuj ponownie.</value>
   </data>
   <data name="AttachmentWaitForRun" xml:space="preserve">
-    <value>Poczekaj na zakończenie bieżącego uruchomienia, zanim załączysz pliki.</value>
+    <value>Poczekaj na zakończenie bieżącego przebiegu, zanim załączysz pliki.</value>
   </data>
   <data name="AttachmentWaitForRunImages" xml:space="preserve">
-    <value>Poczekaj na zakończenie bieżącego uruchomienia lub je zatrzymaj, zanim załączysz obrazy.</value>
+    <value>Poczekaj na zakończenie bieżącego przebiegu lub go zatrzymaj, zanim załączysz obrazy.</value>
   </data>
   <data name="AuditAccessEnds" xml:space="preserve">
     <value>Dostęp wygasa: {time}</value>
@@ -373,7 +373,7 @@
     <value>Rejestrowane są wyłącznie działania. Wrażliwa zawartość nie jest wyświetlana.</value>
   </data>
   <data name="AuditReadFailed" xml:space="preserve">
-    <value>Asura nie mogła odczytać zarejestrowanych działań tego uruchomienia, dlatego zostały one ukryte.</value>
+    <value>Asura nie mogła odczytać zarejestrowanych działań tego przebiegu, dlatego zostały one ukryte.</value>
   </data>
   <data name="AuditRefreshName" xml:space="preserve">
     <value>Odśwież zarejestrowane działania agenta</value>
@@ -640,13 +640,13 @@
     <value>Edycja plików</value>
   </data>
   <data name="CapabilityEnableAskButton" xml:space="preserve">
-    <value>Włącz „Pytaj” dla tego uruchomienia</value>
+    <value>Włącz „Pytaj” dla tego przebiegu</value>
   </data>
   <data name="CapabilityEnableAskHelp" xml:space="preserve">
-    <value>Zmienia to uprawnienie z „Wył.” na „Pytaj” dla bieżącego uruchomienia bez zatwierdzania żadnego działania</value>
+    <value>Zmienia to uprawnienie z „Wył.” na „Pytaj” dla bieżącego przebiegu bez zatwierdzania żadnego działania</value>
   </data>
   <data name="CapabilityEnableAskName" xml:space="preserve">
-    <value>Włącz „Pytaj” dla tego uprawnienia w tym uruchomieniu</value>
+    <value>Włącz „Pytaj” dla tego uprawnienia w tym przebiegu</value>
   </data>
   <data name="CapabilityGitData" xml:space="preserve">
     <value>Dane Git</value>
@@ -700,7 +700,7 @@
     <value>Żądanie uprawnienia</value>
   </data>
   <data name="CapabilityRequestName" xml:space="preserve">
-    <value>Żądanie uprawnienia agenta AI · {title} · z Wył. na Pytaj dla tego uruchomienia · cel {target} · wygasa {time}</value>
+    <value>Żądanie uprawnienia agenta AI · {title} · z Wył. na Pytaj dla tego przebiegu · cel {target} · wygasa {time}</value>
   </data>
   <data name="CapabilityRunCommands" xml:space="preserve">
     <value>Uruchamianie poleceń</value>
@@ -751,16 +751,16 @@
     <value>Wyczyść sesję agenta</value>
   </data>
   <data name="ClearFailedRunButton" xml:space="preserve">
-    <value>Wyczyść nieudane uruchomienie</value>
+    <value>Wyczyść nieudany przebieg</value>
   </data>
   <data name="ClearFailedRunHelp" xml:space="preserve">
-    <value>Odrzuca to uruchomienie, aby umożliwić ponowne wysłanie wiadomości.</value>
+    <value>Odrzuca ten przebieg, aby umożliwić ponowne wysłanie wiadomości.</value>
   </data>
   <data name="ClearFailedRunName" xml:space="preserve">
-    <value>Wyczyść nieudane uruchomienie agenta AI</value>
+    <value>Wyczyść nieudany przebieg agenta AI</value>
   </data>
   <data name="ClearWhileWorking" xml:space="preserve">
-    <value>Nie można wyczyścić uruchomienia, gdy agent pracuje. Najpierw go zatrzymaj.</value>
+    <value>Nie można wyczyścić przebiegu, gdy agent pracuje. Najpierw go zatrzymaj.</value>
   </data>
   <data name="CloseImagePreview" xml:space="preserve">
     <value>Zamknij podgląd obrazu</value>
@@ -775,7 +775,7 @@
     <value>Kompaktuj teraz</value>
   </data>
   <data name="CompactUnavailableBusy" xml:space="preserve">
-    <value>Możesz kompaktować po zakończeniu bieżącego uruchomienia przez agenta.</value>
+    <value>Możesz kompaktować po zakończeniu bieżącego przebiegu przez agenta.</value>
   </data>
   <data name="CompactUnavailableTooShort" xml:space="preserve">
     <value>Konwersacja jest jeszcze za krótka do kompaktowania.</value>
@@ -934,10 +934,10 @@
     <value>Asura nie mogła usunąć zapisanej konwersacji. Spróbuj ponownie.</value>
   </data>
   <data name="DeleteConversationHelp" xml:space="preserve">
-    <value>Po potwierdzeniu usuwa zapisaną konwersację wraz z jej nieudanym uruchomieniem.</value>
+    <value>Po potwierdzeniu usuwa zapisaną konwersację wraz z jej nieudanym przebiegiem.</value>
   </data>
   <data name="DeleteConversationWithFailedRunName" xml:space="preserve">
-    <value>Usuń konwersację „{title}” wraz z jej nieudanym uruchomieniem</value>
+    <value>Usuń konwersację „{title}” wraz z jej nieudanym przebiegiem</value>
   </data>
   <data name="DesktopAccessAccessNotGranted" xml:space="preserve">
     <value>Nie przyznano dostępu</value>
@@ -1066,7 +1066,7 @@
     <value>Eksport zatrzymany: zachowany dziennik audytu jest niekompletny lub uszkodzony.</value>
   </data>
   <data name="HistoryExported" xml:space="preserve">
-    <value>{count, plural, one {Wyeksportowano # uruchomienie agenta (tylko metadane).} few {Wyeksportowano # uruchomienia agenta (tylko metadane).} many {Wyeksportowano # uruchomień agenta (tylko metadane).} other {Wyeksportowano # uruchomień agenta (tylko metadane).}}</value>
+    <value>{count, plural, one {Wyeksportowano # przebieg agenta (tylko metadane).} few {Wyeksportowano # przebiegi agenta (tylko metadane).} many {Wyeksportowano # przebiegów agenta (tylko metadane).} other {Wyeksportowano # przebiegów agenta (tylko metadane).}}</value>
   </data>
   <data name="HistoryFileType" xml:space="preserve">
     <value>Historia agenta Asura</value>
@@ -1093,7 +1093,7 @@
     <value>{runs, plural, one {# uruchomienie} few {# uruchomienia} many {# uruchomień} other {# uruchomień}} · {days, plural, one {# dzień} few {# dni} many {# dni} other {# dni}}</value>
   </data>
   <data name="HistoryRetentionEffect" xml:space="preserve">
-    <value>Zastosowanie tego ustawienia natychmiast usuwa starsze zapisane konwersacje wykraczające poza {runs, plural, one {# uruchomienie} few {# uruchomienia} many {# uruchomień} other {# uruchomień}} lub {days, plural, one {# dzień} few {# dni} many {# dni} other {# dni}}. Bieżące aktywne uruchomienie jest chronione.</value>
+    <value>Zastosowanie tego ustawienia natychmiast usuwa starsze zapisane konwersacje wykraczające poza {runs, plural, one {# przebieg} few {# przebiegi} many {# przebiegów} other {# przebiegów}} lub {days, plural, one {# dzień} few {# dni} many {# dni} other {# dni}}. Bieżący aktywny przebieg jest chroniony.</value>
   </data>
   <data name="HistoryRetentionExtended" xml:space="preserve">
     <value>Rozszerzona</value>
@@ -1531,7 +1531,7 @@
     <value>Narzędzia lokalne</value>
   </data>
   <data name="McpNetworkKillSwitch" xml:space="preserve">
-    <value>Wyłącznik sieciowy przestrzeni roboczej blokuje ten serwer.</value>
+    <value>Sieciowy wyłącznik awaryjny przestrzeni roboczej blokuje ten serwer.</value>
   </data>
   <data name="McpNewTitle" xml:space="preserve">
     <value>Nowy serwer MCP</value>
@@ -1570,7 +1570,7 @@
     <value>Żądanie zostało anulowane.</value>
   </data>
   <data name="McpRunningForAgentRun" xml:space="preserve">
-    <value>Działa na potrzeby uruchomienia agenta.</value>
+    <value>Działa na potrzeby przebiegu agenta.</value>
   </data>
   <data name="McpSaveRefused" xml:space="preserve">
     <value>Asura nie może zapisać serwera MCP z tymi ustawieniami. Sprawdź każdą wartość i spróbuj ponownie.</value>
@@ -1984,7 +1984,7 @@
     <value>Zapytaj Asurę…</value>
   </data>
   <data name="PromptPlaceholderFailed" xml:space="preserve">
-    <value>Wyczyść nieudane uruchomienie, aby napisać nową wiadomość</value>
+    <value>Wyczyść nieudany przebieg, aby napisać nową wiadomość</value>
   </data>
   <data name="ProviderAccessDenied" xml:space="preserve">
     <value>Dostawca AI odmówił dostępu do tej operacji.</value>
@@ -2659,13 +2659,13 @@
     <value>To działanie nadal wymaga zatwierdzenia.</value>
   </data>
   <data name="RuntimeAlreadyClearing" xml:space="preserve">
-    <value>Uruchomienie agenta jest już czyszczone.</value>
+    <value>Przebieg agenta jest już czyszczony.</value>
   </data>
   <data name="RuntimeAnswerAccepted" xml:space="preserve">
     <value>Odpowiedź została zaakceptowana; agent kontynuuje pracę.</value>
   </data>
   <data name="RuntimeAnswerAcceptedChecking" xml:space="preserve">
-    <value>Odpowiedź zaakceptowana; sprawdzanie celu uruchomienia…</value>
+    <value>Odpowiedź zaakceptowana; sprawdzanie celu przebiegu…</value>
   </data>
   <data name="RuntimeAnswerAcceptedReturning" xml:space="preserve">
     <value>Odpowiedź zaakceptowana; zwracanie jej do dostawcy…</value>
@@ -2704,7 +2704,7 @@
     <value>Usługa zatwierdzania jest tymczasowo niedostępna.</value>
   </data>
   <data name="RuntimeAuditOutcomeUnresolved" xml:space="preserve">
-    <value>Działanie mogło zostać ukończone, ale jego wynik audytu jest nierozstrzygnięty. Uruchomienie zostało poddane kwarantannie i musi zostać wyczyszczone przed ponownym użyciem.</value>
+    <value>Działanie mogło zostać ukończone, ale jego wynik audytu jest nierozstrzygnięty. Przebieg został poddany kwarantannie i musi zostać wyczyszczony przed ponownym użyciem.</value>
   </data>
   <data name="RuntimeCancelAlreadyRequested" xml:space="preserve">
     <value>Zażądano już anulowania tego działania agenta.</value>
@@ -2932,7 +2932,7 @@
     <value>Zewnętrzna akcja MCP zakończona.</value>
   </data>
   <data name="RuntimeExternalOutcomeUncertain" xml:space="preserve">
-    <value>Wynik zewnętrznej akcji jest niepewny. Sprawdź przestrzeń roboczą i wyczyść uruchomienie przed kontynuowaniem.</value>
+    <value>Wynik zewnętrznej akcji jest niepewny. Sprawdź przestrzeń roboczą i wyczyść przebieg przed kontynuowaniem.</value>
   </data>
   <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
     <value>Nie udało się odświeżyć polityki zewnętrznej akcji. Spróbuj ponownie wykonać akcję.</value>
@@ -3262,7 +3262,7 @@
     <value>Oczekiwanie na zezwolenie aplikacji Asura na obsługę innych aplikacji…</value>
   </data>
   <data name="RuntimeWorkspaceIdentityChanged" xml:space="preserve">
-    <value>Tożsamość przestrzeni roboczej tego uruchomienia uległa zmianie. Wyczyść je przed kontynuowaniem.</value>
+    <value>Tożsamość przestrzeni roboczej tego przebiegu uległa zmianie. Wyczyść go przed kontynuowaniem.</value>
   </data>
   <data name="RuntimeYoloDisabled" xml:space="preserve">
     <value>Tryb YOLO został wyłączony.</value>

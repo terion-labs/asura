@@ -2842,7 +2842,7 @@
     <value>Εκκαθαρίστε την τρέχουσα εκτέλεση πριν αλλάξετε την αξιόπιστη πολιτική της.</value>
   </data>
   <data name="RuntimeClearBeforeScopeChange" xml:space="preserve">
-    <value>Εκκαθαρίστε την τρέχουσα εκτέλεση πριν αλλάξετε την εμβέλεια πάνελ της.</value>
+    <value>Εκκαθαρίστε την τρέχουσα εκτέλεση πριν αλλάξετε την εμβέλεια πινάκων της.</value>
   </data>
   <data name="RuntimeClearExternalRunFirst" xml:space="preserve">
     <value>Εκκαθαρίστε την εξωτερική εκτέλεση MCP πριν ξεκινήσετε τον εσωτερικό πράκτορα.</value>
@@ -3022,7 +3022,7 @@
     <value>Δεν υπάρχει εκτέλεση πράκτορα για διακοπή.</value>
   </data>
   <data name="RuntimePanelMembershipChanged" xml:space="preserve">
-    <value>Η ακριβής σύνθεση πάνελ αυτής της εκτέλεσης άλλαξε. Εκκαθαρίστε την πριν συνεχίσετε.</value>
+    <value>Η ακριβής σύνθεση πινάκων αυτής της εκτέλεσης άλλαξε. Εκκαθαρίστε την πριν συνεχίσετε.</value>
   </data>
   <data name="RuntimePolicyAlreadyChanging" xml:space="preserve">
     <value>Βρίσκεται ήδη σε εξέλιξη μια άλλη αλλαγή πολιτικής πράκτορα.</value>
@@ -3085,7 +3085,7 @@
     <value>Δεν ήταν δυνατή η αποθήκευση των πρόσφατων μηνυμάτων.</value>
   </data>
   <data name="RuntimeResolvingScope" xml:space="preserve">
-    <value>Επίλυση της επιλεγμένης εμβέλειας πάνελ…</value>
+    <value>Επίλυση της επιλεγμένης εμβέλειας πινάκων…</value>
   </data>
   <data name="RuntimeResumingConversation" xml:space="preserve">
     <value>Συνέχιση της συνομιλίας…</value>
@@ -3223,7 +3223,7 @@
     <value>Ο πράκτορας διακόπηκε, αλλά δεν ήταν δυνατή η επιβεβαίωση της ανάκλησης εξουσιοδότησης.</value>
   </data>
   <data name="RuntimeStoppedRevoked" xml:space="preserve">
-    <value>Ο πράκτορας διακόπηκε. Η εξουσιοδότηση πάνελ του ανακλήθηκε.</value>
+    <value>Ο πράκτορας διακόπηκε. Η εξουσιοδότηση πινάκων του ανακλήθηκε.</value>
   </data>
   <data name="RuntimeStopping" xml:space="preserve">
     <value>Διακοπή του πράκτορα και ανάκληση της εξουσιοδότησής του…</value>
@@ -3247,7 +3247,7 @@
     <value>Κάτι στο εσωτερικό του Asura διέκοψε τον γύρο του πράκτορα. Δοκιμάστε να στείλετε ξανά το μήνυμα.</value>
   </data>
   <data name="RuntimeWaitForCurrentWork" xml:space="preserve">
-    <value>Περιμένετε να ολοκληρωθεί ο τρέχων πάροχος, η ενέργεια πάνελ ή η αλλαγή πολιτικής.</value>
+    <value>Περιμένετε να ολοκληρωθεί ο τρέχων πάροχος, η ενέργεια πίνακα ή η αλλαγή πολιτικής.</value>
   </data>
   <data name="RuntimeWaitingForApproval" xml:space="preserve">
     <value>Αναμονή για την έγκρισή σας μίας ενέργειας…</value>
@@ -3286,7 +3286,7 @@
     <value>ενεργεί σε · {target}</value>
   </data>
   <data name="ScopeActivePanel" xml:space="preserve">
-    <value>Ενεργό πάνελ</value>
+    <value>Ενεργός πίνακας</value>
   </data>
   <data name="ScopeChooseTerminals" xml:space="preserve">
     <value>{maximum, plural, other {Επιλέξτε από 1 έως # ενεργά τερματικά από αυτόν τον χώρο εργασίας.}}</value>
@@ -3298,19 +3298,19 @@
     <value>Δεν υπάρχουν διαθέσιμες ενεργές συνεδρίες τερματικού σε αυτόν τον χώρο εργασίας.</value>
   </data>
   <data name="ScopeNoPanelOpen" xml:space="preserve">
-    <value>Ανοίξτε ένα πάνελ Τερματικό, Πρόγραμμα περιήγησης, Αρχεία, Στατιστικά ή Διεργασίες πριν στείλετε ένα αίτημα στον πράκτορα.</value>
+    <value>Ανοίξτε έναν πίνακα Τερματικό, Πρόγραμμα περιήγησης, Αρχεία, Στατιστικά ή Διεργασίες πριν στείλετε ένα αίτημα στον πράκτορα.</value>
   </data>
   <data name="ScopeSelectAtLeastOne" xml:space="preserve">
     <value>Επιλέξτε τουλάχιστον ένα ενεργό τερματικό πριν την αποστολή.</value>
   </data>
   <data name="ScopeSelectCapablePanel" xml:space="preserve">
-    <value>Επιλέξτε ένα πάνελ Τερματικό, Πρόγραμμα περιήγησης, Αρχεία, Στατιστικά ή Διεργασίες ή επιλέξτε μια ευρύτερη εμβέλεια πράκτορα.</value>
+    <value>Επιλέξτε έναν πίνακα Τερματικό, Πρόγραμμα περιήγησης, Αρχεία, Στατιστικά ή Διεργασίες ή επιλέξτε μια ευρύτερη εμβέλεια πράκτορα.</value>
   </data>
   <data name="ScopeSelectNoMore" xml:space="preserve">
     <value>{maximum, plural, other {Επιλέξτε το πολύ # τερματικά.}}</value>
   </data>
   <data name="ScopeSelectPanel" xml:space="preserve">
-    <value>Επιλέξτε ένα ενεργό πάνελ</value>
+    <value>Επιλέξτε έναν ενεργό πίνακα</value>
   </data>
   <data name="ScopeSelectedCount" xml:space="preserve">
     <value>{count, plural, one {# επιλεγμένο} other {# επιλεγμένα}}</value>
@@ -3460,16 +3460,16 @@
     <value>Ιστός</value>
   </data>
   <data name="TargetSelectedPanels" xml:space="preserve">
-    <value>επιλεγμένα πάνελ</value>
+    <value>επιλεγμένους πίνακες</value>
   </data>
   <data name="TargetSelectedPanelsIn" xml:space="preserve">
-    <value>επιλεγμένα πάνελ στον χώρο εργασίας {workspace}</value>
+    <value>επιλεγμένους πίνακες στον χώρο εργασίας {workspace}</value>
   </data>
   <data name="TargetThisConnection" xml:space="preserve">
     <value>αυτή τη σύνδεση</value>
   </data>
   <data name="TargetThisPanel" xml:space="preserve">
-    <value>αυτό το πάνελ</value>
+    <value>αυτόν τον πίνακα</value>
   </data>
   <data name="TargetThisTab" xml:space="preserve">
     <value>αυτή την καρτέλα</value>
@@ -3502,7 +3502,7 @@
     <value>Εμφάνιση λεπτομερειών εργαλείου πράκτορα AI</value>
   </data>
   <data name="UntitledPanel" xml:space="preserve">
-    <value>Πάνελ {kind} χωρίς τίτλο</value>
+    <value>Πίνακας {kind} χωρίς τίτλο</value>
   </data>
   <data name="UntitledTab" xml:space="preserve">
     <value>Καρτέλα χωρίς τίτλο</value>

@@ -121,7 +121,7 @@
     <value>Check out ca worktree</value>
   </data>
   <data name="ClientAuthenticationFailed" xml:space="preserve">
-    <value>Git nu a putut finaliza operațiunea autentificată. Verificați datele de autentificare și accesul la depozit.</value>
+    <value>Git nu a putut finaliza operațiunea autentificată. Verificați acreditările și accesul la depozit.</value>
   </data>
   <data name="ClientCanceled" xml:space="preserve">
     <value>Operațiunea a fost anulată.</value>
@@ -145,7 +145,7 @@
     <value>Conexiunea a eșuat.</value>
   </data>
   <data name="ClientCredentialsNotSaved" xml:space="preserve">
-    <value>Operațiunea Git a reușit, dar datele de autentificare nu au putut fi salvate.</value>
+    <value>Operațiunea Git a reușit, dar acreditările nu au putut fi salvate.</value>
   </data>
   <data name="ClientExitCode" xml:space="preserve">
     <value>Git s-a încheiat cu codul {code}.</value>
@@ -214,13 +214,13 @@
     <value>Asura nu a putut citi conturile de găzduire din {store}. Verificați dacă este deblocat, apoi încercați din nou.</value>
   </data>
   <data name="ClientHostingApiAddress" xml:space="preserve">
-    <value>Folosiți un URL de bază API HTTPS fără date de autentificare, interogare sau fragment.</value>
+    <value>Folosiți un URL de bază API HTTPS fără acreditări, interogare sau fragment.</value>
   </data>
   <data name="ClientHostingCloneMismatch" xml:space="preserve">
     <value>Adresa de clonare nu aparține contului de găzduire selectat.</value>
   </data>
   <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
-    <value>Datele de autentificare stocate ale contului nu sunt valide.</value>
+    <value>Acreditările stocate ale contului nu sunt valide.</value>
   </data>
   <data name="ClientHostingHttpStatus" xml:space="preserve">
     <value>Furnizorul de găzduire a returnat HTTP {status}.</value>
@@ -229,7 +229,7 @@
     <value>Nu s-a putut citi lista de depozite de găzduire. Verificați conexiunea și adresa API.</value>
   </data>
   <data name="ClientHostingRemoveFailed" xml:space="preserve">
-    <value>Nu s-au putut elimina datele de autentificare pentru găzduire.</value>
+    <value>Nu s-au putut elimina acreditările pentru găzduire.</value>
   </data>
   <data name="ClientHostingResponseTooLarge" xml:space="preserve">
     <value>Răspunsul furnizorului depășește limita browserului de depozite.</value>
@@ -630,7 +630,7 @@ Obiect fișier, etapa 3: {fileObject}</value>
     <value>Parolă sau token de acces</value>
   </data>
   <data name="CredentialRejectedSubtitle" xml:space="preserve">
-    <value>Datele de autentificare salvate pentru {host} nu au funcționat. Introduceți un nume de utilizator și o parolă sau un token de acces pentru a reîncerca.</value>
+    <value>Acreditările salvate pentru {host} nu au funcționat. Introduceți un nume de utilizator și o parolă sau un token de acces pentru a reîncerca.</value>
   </data>
   <data name="CredentialSignInButton" xml:space="preserve">
     <value>Conectează-te</value>
@@ -1219,7 +1219,7 @@ Git Flow se oprește în caz de eroare. Rezolvați și continuați o îmbinare a
     <value>Doar cu stea</value>
   </data>
   <data name="HostingSubtitle" xml:space="preserve">
-    <value>Răsfoiți depozitele și proiectele marcate cu stea ale contului dvs. Datele de autentificare rămân în {store}, iar solicitările folosesc ruta de rețea a conexiunii.</value>
+    <value>Răsfoiți depozitele și proiectele marcate cu stea ale contului dvs. Acreditările rămân în {store}, iar solicitările folosesc ruta de rețea a conexiunii.</value>
   </data>
   <data name="HostingTitle" xml:space="preserve">
     <value>Conturi de găzduire și depozite</value>
@@ -1330,7 +1330,7 @@ Git Flow se oprește în caz de eroare. Rezolvați și continuați o îmbinare a
     <value>Alegeți linii</value>
   </data>
   <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
-    <value>Depozit clonat, dar nu s-au putut salva datele de autentificare</value>
+    <value>Depozit clonat, dar nu s-au putut salva acreditările</value>
   </data>
   <data name="IssueCloneRepository" xml:space="preserve">
     <value>Nu s-a putut clona depozitul</value>

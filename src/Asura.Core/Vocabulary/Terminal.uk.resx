@@ -220,10 +220,10 @@
     <value>Введіть колір курсора у вигляді шести шістнадцяткових цифр, наприклад #1E1E2E.</value>
   </data>
   <data name="DismissWithEscape" xml:space="preserve">
-    <value>Приховайте панель глобальним сполученням клавіш, {closeKey} або клавішею Escape.</value>
+    <value>Приховайте панель глобальною комбінацією клавіш, {closeKey} або клавішею Escape.</value>
   </data>
   <data name="DismissWithoutEscape" xml:space="preserve">
-    <value>Приховайте панель глобальним сполученням клавіш або {closeKey}. Натискання Escape передається в термінал.</value>
+    <value>Приховайте панель глобальною комбінацією клавіш або {closeKey}. Натискання Escape передається в термінал.</value>
   </data>
   <data name="DisplayActiveWindow" xml:space="preserve">
     <value>Активне вікно</value>
@@ -424,7 +424,7 @@
     <value>Швидкий термінал</value>
   </data>
   <data name="QuickTerminalActivationDescription" xml:space="preserve">
-    <value>Сполучення клавіш, яке показує або приховує Швидкий термінал із будь-якої програми.</value>
+    <value>Комбінація клавіш, яка показує або приховує Швидкий термінал із будь-якої програми.</value>
   </data>
   <data name="QuickTerminalActivationHeading" xml:space="preserve">
     <value>Активація</value>
@@ -475,10 +475,10 @@
     <value>Закривати панель клавішею Escape. Коли вимкнено, натискання Escape передається програмі в терміналі, наприклад vim або less.</value>
   </data>
   <data name="QuickTerminalGlobalShortcutLabel" xml:space="preserve">
-    <value>Глобальне сполучення клавіш</value>
+    <value>Глобальна комбінація клавіш</value>
   </data>
   <data name="QuickTerminalGlobalShortcutName" xml:space="preserve">
-    <value>Глобальне сполучення клавіш Швидкого терміналу</value>
+    <value>Глобальна комбінація клавіш Швидкого терміналу</value>
   </data>
   <data name="QuickTerminalHeightDescription" xml:space="preserve">
     <value>Відсоток від робочої області вибраного екрана.</value>
@@ -544,7 +544,7 @@
     <value>Відновлювати Швидкий термінал під час запуску</value>
   </data>
   <data name="QuickTerminalSaveRefused" xml:space="preserve">
-    <value>Asura не вдалося зберегти налаштування Швидкого терміналу. Перевірте сполучення клавіш, висоту й непрозорість, а потім повторіть спробу.</value>
+    <value>Asura не вдалося зберегти налаштування Швидкого терміналу. Перевірте комбінацію клавіш, висоту й непрозорість, а потім повторіть спробу.</value>
   </data>
   <data name="QuickTerminalSettingsUnavailable" xml:space="preserve">
     <value>Налаштування Швидкого терміналу недоступні.</value>
@@ -598,7 +598,7 @@
     <value>Очікування повторно підключеного терміналу</value>
   </data>
   <data name="RecordQuickTerminalShortcutName" xml:space="preserve">
-    <value>Записати глобальне сполучення клавіш Швидкого терміналу</value>
+    <value>Записати глобальну комбінацію клавіш Швидкого терміналу</value>
   </data>
   <data name="RecordShortcut" xml:space="preserve">
     <value>Записати…</value>
@@ -679,67 +679,67 @@
     <value>Процес терміналу завершився з кодом {code}.</value>
   </data>
   <data name="ShortcutBackendUnsupported" xml:space="preserve">
-    <value>Глобальні сполучення клавіш Швидкого терміналу недоступні в цьому графічному середовищі.</value>
+    <value>Глобальні комбінації клавіш Швидкого терміналу недоступні в цьому графічному середовищі.</value>
   </data>
   <data name="ShortcutEmpty" xml:space="preserve">
-    <value>Введіть сполучення клавіш для Швидкого терміналу, наприклад {example}.</value>
+    <value>Введіть комбінацію клавіш для Швидкого терміналу, наприклад {example}.</value>
   </data>
   <data name="ShortcutInUse" xml:space="preserve">
-    <value>Це сполучення клавіш уже використовує інша програма.</value>
+    <value>Цю комбінацію клавіш уже використовує інша програма.</value>
   </data>
   <data name="ShortcutNeedsModifier" xml:space="preserve">
     <value>Використовуйте принаймні один модифікатор разом із клавішею, наприклад {example}.</value>
   </data>
   <data name="ShortcutNotChecked" xml:space="preserve">
-    <value>Реєстрацію сполучення клавіш ще не перевірено.</value>
+    <value>Реєстрацію комбінації клавіш ще не перевірено.</value>
   </data>
   <data name="ShortcutNotPassed" xml:space="preserve">
-    <value>Не вдалося безпечно передати сполучення клавіш у термінал.</value>
+    <value>Не вдалося безпечно передати комбінацію клавіш у термінал.</value>
   </data>
   <data name="ShortcutPending" xml:space="preserve">
-    <value>Очікування решти сполучення клавіш терміналу.</value>
+    <value>Очікування решти комбінації клавіш терміналу.</value>
   </data>
   <data name="ShortcutRegistered" xml:space="preserve">
     <value>{shortcut} зареєстровано глобально.</value>
   </data>
   <data name="ShortcutRegistrationFailed" xml:space="preserve">
-    <value>Asura не вдалося призначити {shortcut} як глобальне сполучення клавіш. {reason} Швидкий термінал не матиме глобального сполучення клавіш, доки ви не виберете інше. Поки що його можна відкрити з меню «Вигляд».</value>
+    <value>Asura не вдалося призначити {shortcut} як глобальну комбінацію клавіш. {reason} Швидкий термінал не матиме глобальної комбінації клавіш, доки ви не виберете іншу. Поки що його можна відкрити з меню «Вигляд».</value>
   </data>
   <data name="ShortcutReservedByMenu" xml:space="preserve">
-    <value>{shortcut} — це сполучення клавіш у меню Asura для команди «{owner}». Глобальне сполучення перехопить його в меню, тому виберіть інше сполучення клавіш.</value>
+    <value>{shortcut} — це комбінація клавіш у меню Asura для команди «{owner}». Глобальна комбінація перехопить її в меню, тому виберіть іншу комбінацію клавіш.</value>
   </data>
   <data name="ShortcutReservedBySystem" xml:space="preserve">
-    <value>{shortcut} зарезервовано в macOS для «{owner}». Глобальне сполучення перехопить його в усіх програм, тому виберіть інше сполучення клавіш.</value>
+    <value>{shortcut} зарезервовано в macOS для «{owner}». Глобальна комбінація перехопить її в усіх програм, тому виберіть іншу комбінацію клавіш.</value>
   </data>
   <data name="ShortcutTimedOut" xml:space="preserve">
-    <value>Час очікування сполучення клавіш минув, тому його не вдалося безпечно передати в термінал.</value>
+    <value>Час очікування комбінації клавіш минув, тому її не вдалося безпечно передати в термінал.</value>
   </data>
   <data name="ShortcutUnreadable" xml:space="preserve">
     <value>Введіть одну клавішу з принаймні одним модифікатором, наприклад {example}.</value>
   </data>
   <data name="ShortcutWaylandUnsupported" xml:space="preserve">
-    <value>Глобальні сполучення клавіш Швидкого терміналу потребують сеансу X11; цей композитор Wayland не надає Asura безпечного протоколу глобальних сполучень клавіш.</value>
+    <value>Глобальні комбінації клавіш Швидкого терміналу потребують сеансу X11; цей композитор Wayland не надає Asura безпечного протоколу глобальних комбінацій клавіш.</value>
   </data>
   <data name="ShortcutWindowsNotGlobal" xml:space="preserve">
-    <value>Windows не може використовувати це сполучення клавіш як глобальне. Виберіть інше.</value>
+    <value>Windows не може використовувати цю комбінацію клавіш як глобальну. Виберіть іншу.</value>
   </data>
   <data name="ShortcutWindowsRejected" xml:space="preserve">
-    <value>Windows не прийняла це сполучення клавіш. Виберіть інше.</value>
+    <value>Windows не прийняла цю комбінацію клавіш. Виберіть іншу.</value>
   </data>
   <data name="ShortcutWindowsRejectedRetry" xml:space="preserve">
-    <value>Windows не прийняла це сполучення клавіш. Повторіть спробу або виберіть інше.</value>
+    <value>Windows не прийняла цю комбінацію клавіш. Повторіть спробу або виберіть іншу.</value>
   </data>
   <data name="ShortcutX11DisplayUnavailable" xml:space="preserve">
-    <value>Глобальні сполучення клавіш Швидкого терміналу потребують доступного X11 DISPLAY.</value>
+    <value>Глобальні комбінації клавіш Швидкого терміналу потребують доступного X11 DISPLAY.</value>
   </data>
   <data name="ShortcutX11NotGlobal" xml:space="preserve">
-    <value>Віконна система не може використовувати це сполучення клавіш як глобальне. Виберіть інше.</value>
+    <value>Віконна система не може використовувати цю комбінацію клавіш як глобальну. Виберіть іншу.</value>
   </data>
   <data name="ShortcutX11Rejected" xml:space="preserve">
-    <value>Віконна система не прийняла це сполучення клавіш. Виберіть інше.</value>
+    <value>Віконна система не прийняла цю комбінацію клавіш. Виберіть іншу.</value>
   </data>
   <data name="ShortcutX11RejectedRetry" xml:space="preserve">
-    <value>Віконна система не прийняла це сполучення клавіш. Повторіть спробу або виберіть інше.</value>
+    <value>Віконна система не прийняла цю комбінацію клавіш. Повторіть спробу або виберіть іншу.</value>
   </data>
   <data name="Starting" xml:space="preserve">
     <value>Запуск терміналу</value>
@@ -913,7 +913,7 @@
     <value>Відкріпити — поверх Швидкого терміналу</value>
   </data>
   <data name="UseDefaultQuickTerminalShortcutName" xml:space="preserve">
-    <value>Використовувати типове глобальне сполучення клавіш Швидкого терміналу</value>
+    <value>Використовувати типову глобальну комбінацію клавіш Швидкого терміналу</value>
   </data>
   <data name="UseDefaultShortcut" xml:space="preserve">
     <value>Використовувати типове</value>

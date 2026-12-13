@@ -2014,7 +2014,7 @@
     <value>OAuth в браузере</value>
   </data>
   <data name="ProviderAuthBrowserDetail" xml:space="preserve">
-    <value>Войдите через браузер. Asura сохраняет сессию в {store}.</value>
+    <value>Войдите через браузер. Asura сохраняет сеанс в {store}.</value>
   </data>
   <data name="ProviderAuthDevice" xml:space="preserve">
     <value>Авторизация устройства</value>
@@ -2071,7 +2071,7 @@
     <value>Отмена ответа…</value>
   </data>
   <data name="ProviderChatChooseProvider" xml:space="preserve">
-    <value>Выберите провайдера, чтобы начать сессию только в режиме чата.</value>
+    <value>Выберите провайдера, чтобы начать сеанс только в режиме чата.</value>
   </data>
   <data name="ProviderChatClearBeforeSwitching" xml:space="preserve">
     <value>Очистите текущий чат перед переключением провайдера.</value>
@@ -2656,7 +2656,7 @@
     <value>Действие отклонено; передача результата провайдеру…</value>
   </data>
   <data name="RuntimeActionStillNeedsApproval" xml:space="preserve">
-    <value>Действие по-прежнему требует подтверждения.</value>
+    <value>Действие по-прежнему требует одобрения.</value>
   </data>
   <data name="RuntimeAlreadyClearing" xml:space="preserve">
     <value>Запуск агента уже очищается.</value>
@@ -2677,31 +2677,31 @@
     <value>Применение корректировки…</value>
   </data>
   <data name="RuntimeApprovalAcceptedPreparing" xml:space="preserve">
-    <value>Подтверждение принято; подготовка этого действия…</value>
+    <value>Одобрение принято; подготовка этого действия…</value>
   </data>
   <data name="RuntimeApprovalCanceled" xml:space="preserve">
-    <value>Решение о подтверждении отменено.</value>
+    <value>Решение об одобрении отменено.</value>
   </data>
   <data name="RuntimeApprovalCouldNotApply" xml:space="preserve">
-    <value>Не удалось применить подтверждение.</value>
+    <value>Не удалось применить одобрение.</value>
   </data>
   <data name="RuntimeApprovalExpiredPreparing" xml:space="preserve">
-    <value>Срок подтверждения истёк; подготовка нового запроса…</value>
+    <value>Срок одобрения истёк; подготовка нового запроса…</value>
   </data>
   <data name="RuntimeApprovalInProgress" xml:space="preserve">
-    <value>Решение о подтверждении уже применяется.</value>
+    <value>Решение об одобрении уже применяется.</value>
   </data>
   <data name="RuntimeApprovalModeRetry" xml:space="preserve">
     <value>Не удалось подтвердить смену режима подтверждений. Повторите попытку.</value>
   </data>
   <data name="RuntimeApprovalNotApplied" xml:space="preserve">
-    <value>Не удалось применить подтверждение.</value>
+    <value>Не удалось применить одобрение.</value>
   </data>
   <data name="RuntimeApprovalNotPending" xml:space="preserve">
-    <value>Этот запрос подтверждения больше не ожидает ответа.</value>
+    <value>Этот запрос на одобрение больше не ожидает ответа.</value>
   </data>
   <data name="RuntimeApprovalServiceUnavailable" xml:space="preserve">
-    <value>Служба подтверждений временно недоступна.</value>
+    <value>Служба одобрений временно недоступна.</value>
   </data>
   <data name="RuntimeAuditOutcomeUnresolved" xml:space="preserve">
     <value>Действие могло завершиться, но результат его аудита не определён. Запуск помещён в карантин и должен быть очищен перед повторным использованием.</value>
@@ -2722,7 +2722,7 @@
     <value>Передача артефактов</value>
   </data>
   <data name="RuntimeCapabilityAskGranted" xml:space="preserve">
-    <value>Эта возможность теперь использует обычное подтверждение каждого действия для этого запуска.</value>
+    <value>Эта возможность теперь использует обычное одобрение каждого действия для этого запуска.</value>
   </data>
   <data name="RuntimeCapabilityAuditNotPersisted" xml:space="preserve">
     <value>Не удалось сохранить запись аудита запроса возможности.</value>
@@ -2809,7 +2809,7 @@
     <value>Поиск по рабочему пространству</value>
   </data>
   <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
-    <value>Для возможности установлен режим «Спрашивать» на этот запуск; последующие действия по-прежнему требуют подтверждения.</value>
+    <value>Для возможности установлен режим «Спрашивать» на этот запуск; последующие действия по-прежнему требуют одобрения.</value>
   </data>
   <data name="RuntimeCapabilitySystemData" xml:space="preserve">
     <value>Системная статистика</value>
@@ -3295,7 +3295,7 @@
     <value>Текущая вкладка</value>
   </data>
   <data name="ScopeNoLiveTerminals" xml:space="preserve">
-    <value>В этом рабочем пространстве нет активных сессий терминала.</value>
+    <value>В этом рабочем пространстве нет активных сеансов терминала.</value>
   </data>
   <data name="ScopeNoPanelOpen" xml:space="preserve">
     <value>Перед отправкой запроса агенту откройте панель «Терминал», «Браузер», «Файлы», «Статистика» или «Процессы».</value>
@@ -3523,7 +3523,7 @@
     <value>До изменения или окончания запуска</value>
   </data>
   <data name="YoloWarning" xml:space="preserve">
-    <value>Действия агента могут выполняться без подтверждения каждого действия. Выбранная область запуска, типизированные ограничения хоста, перехват управления пользователем, остановка и аудит остаются активными.</value>
+    <value>Действия агента могут выполняться без одобрения каждого действия. Выбранная область запуска, типизированные ограничения хоста, перехват управления пользователем, остановка и аудит остаются активными.</value>
   </data>
   <data name="YourAnswerLabel" xml:space="preserve">
     <value>Ваш ответ</value>

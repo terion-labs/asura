@@ -172,13 +172,13 @@
     <value>Nachfragen</value>
   </data>
   <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
-    <value>Basisanweisungen, die jeder neuen Agenten-Konversation hinzugefügt werden. Ein Arbeitsbereich oder gespeicherter Screen kann sie überschreiben.</value>
+    <value>Basisanweisungen, die jeder neuen Agenten-Konversation hinzugefügt werden. Ein Arbeitsbereich oder gespeicherter Bildschirm kann sie überschreiben.</value>
   </data>
   <data name="AiCapabilityPermissionAccessibleName" xml:space="preserve">
     <value>Berechtigung für {name}</value>
   </data>
   <data name="AiChooseAgentDefaultsConnectDescription" xml:space="preserve">
-    <value>Legen Sie Agenten-Standards fest, verbinden Sie Modellanbieter und verwalten Sie MCP-Server. Arbeitsbereiche und gespeicherte Screens können Agenten-Standards überschreiben.</value>
+    <value>Legen Sie Agenten-Standards fest, verbinden Sie Modellanbieter und verwalten Sie MCP-Server. Arbeitsbereiche und gespeicherte Bildschirme können Agenten-Standards überschreiben.</value>
   </data>
   <data name="AiChooseAvailableProviderValidText" xml:space="preserve">
     <value>Wählen Sie einen verfügbaren Anbieter und ein gültiges Modell. Der Standard wird gespeichert, sobald beides festgelegt ist.</value>
@@ -238,7 +238,7 @@
     <value>Standard-Tool-Berechtigungen des Agenten</value>
   </data>
   <data name="AiDefaultEveryWorkspaceAgentDescription" xml:space="preserve">
-    <value>Der Standard für jeden Arbeitsbereich. Der Agent verwendet ihn, sofern der aktuelle Arbeitsbereich oder gespeicherte Screen keine eigenen KI-Einstellungen hat.</value>
+    <value>Der Standard für jeden Arbeitsbereich. Der Agent verwendet ihn, sofern der aktuelle Arbeitsbereich oder gespeicherte Bildschirm keine eigenen KI-Einstellungen hat.</value>
   </data>
   <data name="AiDefaultModelLabel" xml:space="preserve">
     <value>Standardmodell</value>
@@ -265,7 +265,7 @@
     <value>KI-Anbieter {name} bearbeiten</value>
   </data>
   <data name="AiExpandEditOffAskHelpText" xml:space="preserve">
-    <value>Erweitern, um die Berechtigungen „Aus“, „Nachfragen“ und „Auto“ für jede Funktion zu bearbeiten.</value>
+    <value>Erweitern, um die Berechtigungen „Aus“, „Nachfragen“ und „Auto“ für jede Fähigkeit zu bearbeiten.</value>
   </data>
   <data name="AiExportAgentHistoryAccessibleName" xml:space="preserve">
     <value>Agenten-Verlauf exportieren</value>
@@ -1216,7 +1216,7 @@
     <value>Diagnoseexport abbrechen</value>
   </data>
   <data name="DiagnosticsChooseDetailMessage" xml:space="preserve">
-    <value>Wählen Sie aus, wie viele zulässige Diagnosedetails aufgenommen werden sollen. Die Filterung von Secrets ist immer aktiv.</value>
+    <value>Wählen Sie aus, wie viele zulässige Diagnosedetails aufgenommen werden sollen. Die Filterung von Geheimnissen ist immer aktiv.</value>
   </data>
   <data name="DiagnosticsCollecting" xml:space="preserve">
     <value>Ausgewählte Diagnosedaten werden gesammelt.</value>
@@ -1261,7 +1261,7 @@
     <value>Diagnosedaten exportieren</value>
   </data>
   <data name="DiagnosticsFullDescription" xml:space="preserve">
-    <value>Fügt zulässige Anwendungsprotokolle und Absturzberichte hinzu; die obligatorische Filterung von Secrets gilt weiterhin.</value>
+    <value>Fügt zulässige Anwendungsprotokolle und Absturzberichte hinzu; die obligatorische Filterung von Geheimnissen gilt weiterhin.</value>
   </data>
   <data name="DiagnosticsFullOption" xml:space="preserve">
     <value>Vollständige Diagnose</value>
@@ -1288,7 +1288,7 @@
     <value>Das letzte Diagnosepaket wurde im Dateimanager angezeigt.</value>
   </data>
   <data name="DiagnosticsSafeOnlyMessage" xml:space="preserve">
-    <value>Diese Installation unterstützt nur den Export einer sicheren Zusammenfassung. Die Filterung von Secrets ist immer aktiv.</value>
+    <value>Diese Installation unterstützt nur den Export einer sicheren Zusammenfassung. Die Filterung von Geheimnissen ist immer aktiv.</value>
   </data>
   <data name="DiagnosticsSafeSummaryDescription" xml:space="preserve">
     <value>Exportiert Komponentenstatus und Leistungszusammenfassungen mit minimalen Diagnosedetails.</value>
@@ -1297,7 +1297,7 @@
     <value>Sichere Zusammenfassung</value>
   </data>
   <data name="DiagnosticsSecretsNeverIncludedTitle" xml:space="preserve">
-    <value>Secrets werden niemals aufgenommen</value>
+    <value>Geheimnisse werden niemals aufgenommen</value>
   </data>
   <data name="DiagnosticsShowFailed" xml:space="preserve">
     <value>Asura konnte die Diagnosedatei nicht anzeigen. Sie befindet sich im von Ihnen gewählten Ordner.</value>
@@ -1528,7 +1528,7 @@
     <value>Einstellungen durchsuchen</value>
   </data>
   <data name="NavSecuritySecretsLabel" xml:space="preserve">
-    <value>Sicherheit &amp; Secrets</value>
+    <value>Sicherheit &amp; Geheimnisse</value>
   </data>
   <data name="NavSettingsPagesAccessibleName" xml:space="preserve">
     <value>Einstellungsseiten</value>
@@ -2572,7 +2572,7 @@
     <value>Cache- und Protokolldetails werden geladen…</value>
   </data>
   <data name="StorageLogsDescription" xml:space="preserve">
-    <value>Protokolle früherer Asura-Ausführungen. Diese Version von Asura führt kein Protokoll der aktuellen Ausführung.</value>
+    <value>Protokolle früherer Asura-Läufe. Diese Version von Asura führt kein Protokoll des aktuellen Laufs.</value>
   </data>
   <data name="StorageLogsTitle" xml:space="preserve">
     <value>Inaktive Anwendungsprotokolle</value>
@@ -2602,7 +2602,7 @@
     <value>{status} Asura konnte die aktuellen Details zu Caches und Protokollen nicht laden. Aktualisieren Sie, um es erneut zu versuchen.</value>
   </data>
   <data name="StorageSavedWorkspacesScreensConnectionsText" xml:space="preserve">
-    <value>Gespeicherte Arbeitsbereiche, Screens, Verbindungen, Geheimnisse, Verlauf, Wiederherstellungsschnappschüsse, Terminalinhalte, System-Caches, Debug-Traces und das aktuell verwendete Protokoll werden hier niemals gelöscht.</value>
+    <value>Gespeicherte Arbeitsbereiche, Bildschirme, Verbindungen, Geheimnisse, Verlauf, Wiederherstellungsschnappschüsse, Terminalinhalte, System-Caches, Debug-Traces und das aktuell verwendete Protokoll werden hier niemals gelöscht.</value>
   </data>
   <data name="StorageStatusAccessibleName" xml:space="preserve">
     <value>Status des app-verwalteten Speichers: {status}</value>
@@ -2641,7 +2641,7 @@
     <value>Kompatibilität</value>
   </data>
   <data name="TerminalConnectionStartupSettingsLiveText" xml:space="preserve">
-    <value>Starteinstellungen für Verbindungen befinden sich direkt bei jeder gespeicherten Verbindung bzw. jedem gespeicherten Screen-Panel; dieses Profil steuert nur das Verhalten und die Darstellung des Terminals.</value>
+    <value>Starteinstellungen für Verbindungen befinden sich direkt bei jeder gespeicherten Verbindung bzw. jedem Panel eines gespeicherten Bildschirms; dieses Profil steuert nur das Verhalten und die Darstellung des Terminals.</value>
   </data>
   <data name="TerminalContinuityHeading" xml:space="preserve">
     <value>Kontinuität</value>

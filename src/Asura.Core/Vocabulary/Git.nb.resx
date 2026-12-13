@@ -31,7 +31,7 @@
     <value>Git-aktivitet</value>
   </data>
   <data name="ActivityRefreshed" xml:space="preserve">
-    <value>Tilstanden til repositoryet ble oppdatert.</value>
+    <value>Tilstanden til repositoriet ble oppdatert.</value>
   </data>
   <data name="ActivitySucceeded" xml:space="preserve">
     <value>Vellykket</value>
@@ -121,7 +121,7 @@
     <value>Sjekk ut som worktree</value>
   </data>
   <data name="ClientAuthenticationFailed" xml:space="preserve">
-    <value>Git kunne ikke fullføre den autentiserte operasjonen. Kontroller påloggingsinformasjonen og tilgangen til repositoryet.</value>
+    <value>Git kunne ikke fullføre den autentiserte operasjonen. Kontroller legitimasjonen og tilgangen til repositoriet.</value>
   </data>
   <data name="ClientCanceled" xml:space="preserve">
     <value>Operasjonen ble avbrutt.</value>
@@ -232,7 +232,7 @@
     <value>Kunne ikke fjerne påloggingsinformasjon for hosting.</value>
   </data>
   <data name="ClientHostingResponseTooLarge" xml:space="preserve">
-    <value>Svaret fra leverandøren overskrider grensen for repositoryleseren.</value>
+    <value>Svaret fra leverandøren overskrider grensen for repositorieleseren.</value>
   </data>
   <data name="ClientHostingSignInCanceled" xml:space="preserve">
     <value>Innlogging til hosting ble avbrutt.</value>
@@ -241,7 +241,7 @@
     <value>Innlogging til hosting mislyktes.</value>
   </data>
   <data name="ClientHostingTokenRejected" xml:space="preserve">
-    <value>Hostingleverandøren avviste dette tokenet. Kontroller lesetillatelsene for repositoryet.</value>
+    <value>Hostingleverandøren avviste dette tokenet. Kontroller lesetillatelsene for repositoriet.</value>
   </data>
   <data name="ClientHostingUnavailable" xml:space="preserve">
     <value>Tilgang til hosting er ikke tilgjengelig på denne tilkoblingen.</value>
@@ -331,7 +331,7 @@
     <value>Ugyldig utformet reflog-oppføring.</value>
   </data>
   <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
-    <value>Git-repositoryer krever en lokal tilkobling eller SSH-tilkobling.</value>
+    <value>Git-repositorier krever en lokal tilkobling eller SSH-tilkobling.</value>
   </data>
   <data name="ClientSignInCanceled" xml:space="preserve">
     <value>Git-innlogging ble avbrutt.</value>
@@ -415,7 +415,7 @@
     <value>Denne mappen er ikke tom. Bruk {path} for å klone til en ny mappe inni den.</value>
   </data>
   <data name="CloneFormTitle" xml:space="preserve">
-    <value>Klon repository</value>
+    <value>Klon repositorium</value>
   </data>
   <data name="CloneProtocolField" xml:space="preserve">
     <value>Protokoll</value>
@@ -536,7 +536,7 @@ Filobjekt, trinn 2: {fileObject}</value>
     <value>Slette «{name}»?</value>
   </data>
   <data name="ConflictDeleteNotice" xml:space="preserve">
-    <value>Begge versjonene beholdes i historikken til repositoryet.</value>
+    <value>Begge versjonene beholdes i historikken til repositoriet.</value>
   </data>
   <data name="ConflictIncomingDeleted" xml:space="preserve">
     <value>Denne filen ble slettet i den innkommende versjonen.</value>
@@ -666,16 +666,16 @@ Filobjekt, trinn 3: {fileObject}</value>
     <value>Kommando</value>
   </data>
   <data name="CustomCommandFormDetail" xml:space="preserve">
-    <value>Tilkobling: {name}. Repository: {path}. Hvert argument skrives på en egen linje. Plassholdere: '{repository}', '{path}', '{revision}'. Kjøres direkte i repositorymappen. Kontroller før kjøring.</value>
+    <value>Tilkobling: {name}. Repositorium: {path}. Hvert argument skrives på en egen linje. Plassholdere: '{repository}', '{path}', '{revision}'. Kjøres direkte i repositoriemappen. Kontroller før kjøring.</value>
   </data>
   <data name="CustomCommandFormTitle" xml:space="preserve">
-    <value>Kjør repositorykommando</value>
+    <value>Kjør repositoriekommando</value>
   </data>
   <data name="CustomCommandNewChoice" xml:space="preserve">
     <value>Ny kommando</value>
   </data>
   <data name="CustomCommandOutputTitle" xml:space="preserve">
-    <value>Utdata fra repositorykommando</value>
+    <value>Utdata fra repositoriekommando</value>
   </data>
   <data name="CustomCommandPickAction" xml:space="preserve">
     <value>Fortsett…</value>
@@ -684,7 +684,7 @@ Filobjekt, trinn 3: {fileObject}</value>
     <value>Velg en lagret kommando eller konfigurer en ny.</value>
   </data>
   <data name="CustomCommandPickTitle" xml:space="preserve">
-    <value>Repositorykommandoer</value>
+    <value>Repositoriekommandoer</value>
   </data>
   <data name="CustomCommandRunAction" xml:space="preserve">
     <value>Kjør</value>
@@ -1050,7 +1050,7 @@ Filobjekt, trinn 3: {fileObject}</value>
     <value>Kunne ikke lese Git Flow-fullføringen</value>
   </data>
   <data name="GitFlowPreviewNotice" xml:space="preserve">
-    <value>Repository: {path}
+    <value>Repositorium: {path}
 Git Flow stopper ved feil. Løs og fortsett en aktiv fletting før du gjenopptar denne lagrede planen.</value>
   </data>
   <data name="GitFlowReleasePrefixField" xml:space="preserve">
@@ -1135,7 +1135,7 @@ Git Flow stopper ved feil. Løs og fortsett en aktiv fletting før du gjenopptar
     <value>Kontoen ble fjernet fra Asura.</value>
   </data>
   <data name="HostingCloneRepositoryButton" xml:space="preserve">
-    <value>Klon repository…</value>
+    <value>Klon repositorium…</value>
   </data>
   <data name="HostingCloneTitle" xml:space="preserve">
     <value>Klon {name}</value>
@@ -1147,7 +1147,7 @@ Git Flow stopper ved feil. Løs og fortsett en aktiv fletting før du gjenopptar
     <value>Filtrer hostingrepositoryer</value>
   </data>
   <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
-    <value>Filtrer repositoryer</value>
+    <value>Filtrer repositorier</value>
   </data>
   <data name="HostingHostingAccountName" xml:space="preserve">
     <value>Hostingkonto</value>
@@ -1159,25 +1159,25 @@ Git Flow stopper ved feil. Løs og fortsett en aktiv fletting før du gjenopptar
     <value>Hostingrepositoryer</value>
   </data>
   <data name="HostingLoadHint" xml:space="preserve">
-    <value>Velg Last inn repositoryer for å vise denne kontoens repositoryer.</value>
+    <value>Velg Last inn repositorier for å vise denne kontoens repositorier.</value>
   </data>
   <data name="HostingLoadMoreButton" xml:space="preserve">
     <value>Last inn flere</value>
   </data>
   <data name="HostingLoadRepositoriesButton" xml:space="preserve">
-    <value>Last inn repositoryer</value>
+    <value>Last inn repositorier</value>
   </data>
   <data name="HostingLoadStarredHint" xml:space="preserve">
-    <value>Velg Last inn repositoryer for å vise denne kontoens stjernemerkede repositoryer.</value>
+    <value>Velg Last inn repositorier for å vise denne kontoens stjernemerkede repositorier.</value>
   </data>
   <data name="HostingNoMatches" xml:space="preserve">
-    <value>Ingen repositoryer samsvarer med «{filter}».</value>
+    <value>Ingen repositorier samsvarer med «{filter}».</value>
   </data>
   <data name="HostingNoRepositories" xml:space="preserve">
-    <value>Denne kontoen har ingen repositoryer.</value>
+    <value>Denne kontoen har ingen repositorier.</value>
   </data>
   <data name="HostingNoStarred" xml:space="preserve">
-    <value>Denne kontoen har ikke stjernemerket noen repositoryer.</value>
+    <value>Denne kontoen har ikke stjernemerket noen repositorier.</value>
   </data>
   <data name="HostingPrivateLabel" xml:space="preserve">
     <value>Privat</value>
@@ -1204,7 +1204,7 @@ Git Flow stopper ved feil. Løs og fortsett en aktiv fletting før du gjenopptar
     <value>{repositories} · flere tilgjengelig</value>
   </data>
   <data name="HostingRequestCanceled" xml:space="preserve">
-    <value>Repositoryforespørselen ble avbrutt eller fikk tidsavbrudd.</value>
+    <value>Repositorieforespørselen ble avbrutt eller fikk tidsavbrudd.</value>
   </data>
   <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
     <value>Lagret hostingkonto</value>
@@ -1213,28 +1213,28 @@ Git Flow stopper ved feil. Løs og fortsett en aktiv fletting før du gjenopptar
     <value>Logg inn…</value>
   </data>
   <data name="HostingSignInHint" xml:space="preserve">
-    <value>Logg inn på en hostingkonto for å vise repositoryene.</value>
+    <value>Logg inn på en hostingkonto for å vise repositoriene.</value>
   </data>
   <data name="HostingStarredOnlyOption" xml:space="preserve">
     <value>Kun stjernemerkede</value>
   </data>
   <data name="HostingSubtitle" xml:space="preserve">
-    <value>Bla gjennom kontoens repositoryer og stjernemerkede prosjekter. Påloggingsinformasjon lagres i {store}, og forespørsler bruker tilkoblingens nettverksrute.</value>
+    <value>Bla gjennom kontoens repositorier og stjernemerkede prosjekter. Legitimasjon lagres i {store}, og forespørsler bruker tilkoblingens nettverksrute.</value>
   </data>
   <data name="HostingTitle" xml:space="preserve">
-    <value>Hostingkontoer og repositoryer</value>
+    <value>Hostingkontoer og repositorier</value>
   </data>
   <data name="IdentityFormDetail" xml:space="preserve">
-    <value>Dette er de gjeldende Git-innstillingene, inkludert globale verdier. Repository-overstyringer gjelder bare for dette repositoryet. Hvis signeringen mislykkes, beholdes commit-meldingen.</value>
+    <value>Dette er de gjeldende Git-innstillingene, inkludert globale verdier. Repositorieoverstyringer gjelder bare for dette repositoriet. Hvis signeringen mislykkes, beholdes commit-meldingen.</value>
   </data>
   <data name="IdentityFormTitle" xml:space="preserve">
-    <value>Identitet og signering for repository</value>
+    <value>Identitet og signering for repositorium</value>
   </data>
   <data name="IdentityInheritGlobal" xml:space="preserve">
     <value>Arv globale innstillinger</value>
   </data>
   <data name="IdentityRepositoryOverrides" xml:space="preserve">
-    <value>Repository-overstyringer</value>
+    <value>Repositorieoverstyringer</value>
   </data>
   <data name="IdentitySourceField" xml:space="preserve">
     <value>Innstillingskilde</value>
@@ -1315,7 +1315,7 @@ Git Flow stopper ved feil. Løs og fortsett en aktiv fletting før du gjenopptar
     <value>Velg en mappe å initialisere</value>
   </data>
   <data name="InitFormTitle" xml:space="preserve">
-    <value>Initialiser repository</value>
+    <value>Initialiser repositorium</value>
   </data>
   <data name="InitialBranchField" xml:space="preserve">
     <value>Startgren</value>
@@ -1324,16 +1324,16 @@ Git Flow stopper ved feil. Løs og fortsett en aktiv fletting før du gjenopptar
     <value>Git-handlingen ble ikke startet</value>
   </data>
   <data name="IssueBrowseRepositories" xml:space="preserve">
-    <value>Kunne ikke bla gjennom repositoryer</value>
+    <value>Kunne ikke bla gjennom repositorier</value>
   </data>
   <data name="IssueChooseLines" xml:space="preserve">
     <value>Velg linjer</value>
   </data>
   <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
-    <value>Repositoryet ble klonet, men påloggingsinformasjonen kunne ikke lagres</value>
+    <value>Repositoriet ble klonet, men legitimasjonen kunne ikke lagres</value>
   </data>
   <data name="IssueCloneRepository" xml:space="preserve">
-    <value>Kunne ikke klone repositoryet</value>
+    <value>Kunne ikke klone repositoriet</value>
   </data>
   <data name="IssueCommitSavedPushFailed" xml:space="preserve">
     <value>Commit lagret; push mislyktes</value>
@@ -1342,7 +1342,7 @@ Git Flow stopper ved feil. Løs og fortsett en aktiv fletting før du gjenopptar
     <value>Kunne ikke sammenligne revisjoner</value>
   </data>
   <data name="IssueCreateRepository" xml:space="preserve">
-    <value>Kunne ikke opprette repository</value>
+    <value>Kunne ikke opprette repositorium</value>
   </data>
   <data name="IssueDraftStorage" xml:space="preserve">
     <value>Utkastlagring utilgjengelig</value>
@@ -1357,13 +1357,13 @@ Git Flow stopper ved feil. Løs og fortsett en aktiv fletting før du gjenopptar
     <value>Git utilgjengelig</value>
   </data>
   <data name="IssueInitializeRepository" xml:space="preserve">
-    <value>Kunne ikke initialisere repository</value>
+    <value>Kunne ikke initialisere repositorium</value>
   </data>
   <data name="IssueInspectStash" xml:space="preserve">
     <value>Kunne ikke inspisere stash</value>
   </data>
   <data name="IssueOpenRepository" xml:space="preserve">
-    <value>Kunne ikke åpne repository</value>
+    <value>Kunne ikke åpne repositorium</value>
   </data>
   <data name="IssueOperationCanceled" xml:space="preserve">
     <value>Git-operasjon avbrutt</value>
@@ -1626,7 +1626,7 @@ Ekstern: {remote}</value>
     <value>Ny gren</value>
   </data>
   <data name="NoLinkedWorktreesDetail" xml:space="preserve">
-    <value>Dette repositoriet har bare sitt hovedarbeidstre, som Git ikke låser eller fjerner. Legg til et arbeidstre først.</value>
+    <value>Dette repositoriet har bare sin hoved-worktree, som Git ikke låser eller fjerner. Legg til en worktree først.</value>
   </data>
   <data name="NoLinkedWorktreesTitle" xml:space="preserve">
     <value>Ingen koblede arbeidstrær</value>
@@ -1677,7 +1677,7 @@ Ekstern: {remote}</value>
     <value>Legg til submodul…</value>
   </data>
   <data name="PanelAddWorktreeMenu" xml:space="preserve">
-    <value>Legg til arbeidstre…</value>
+    <value>Legg til worktree…</value>
   </data>
   <data name="PanelAllCommitsLabel" xml:space="preserve">
     <value>Alle commits</value>
@@ -1893,7 +1893,7 @@ Ekstern: {remote}</value>
     <value>Lås fil…</value>
   </data>
   <data name="PanelLockWorktreeMenu" xml:space="preserve">
-    <value>Lås arbeidstre…</value>
+    <value>Lås worktree…</value>
   </data>
   <data name="PanelMeasureStatusReadTimeMenu" xml:space="preserve">
     <value>Mål lesetid for status…</value>
@@ -2037,7 +2037,7 @@ Ekstern: {remote}</value>
     <value>Fjern oppstrøms…</value>
   </data>
   <data name="PanelRemoveWorktreeMenu" xml:space="preserve">
-    <value>Fjern arbeidstre…</value>
+    <value>Fjern worktree…</value>
   </data>
   <data name="PanelRepositoryIdentityAndSigningMenu" xml:space="preserve">
     <value>Identitet og signering for repositorium…</value>
@@ -2223,7 +2223,7 @@ Ekstern: {remote}</value>
     <value>Lås opp fil…</value>
   </data>
   <data name="PanelUnlockWorktreeMenu" xml:space="preserve">
-    <value>Lås opp arbeidstre…</value>
+    <value>Lås opp worktree…</value>
   </data>
   <data name="PanelUnstageAllButton" xml:space="preserve">
     <value>Fjern alle fra klargjøring</value>
@@ -3122,25 +3122,25 @@ Ekstern: {remote}</value>
     <value>Velg en mappe for «{branch}»</value>
   </data>
   <data name="WorktreeChooseFolderTitle" xml:space="preserve">
-    <value>Velg en mappe for arbeidstreet</value>
+    <value>Velg en mappe for worktree-en</value>
   </data>
   <data name="WorktreeField" xml:space="preserve">
-    <value>Arbeidstre</value>
+    <value>Worktree</value>
   </data>
   <data name="WorktreeFormTitle" xml:space="preserve">
-    <value>{action, select, Lock {Lås arbeidstre} Unlock {Lås opp arbeidstre} other {Fjern arbeidstre}}</value>
+    <value>{action, select, Lock {Lås worktree} Unlock {Lås opp worktree} other {Fjern worktree}}</value>
   </data>
   <data name="WorktreeLockAction" xml:space="preserve">
     <value>Lås</value>
   </data>
   <data name="WorktreeLockDetail" xml:space="preserve">
-    <value>Et låst arbeidstre forblir registrert selv om mappen ligger på en stasjon som ikke er koblet til.</value>
+    <value>En låst worktree forblir registrert selv om mappen ligger på en stasjon som ikke er koblet til.</value>
   </data>
   <data name="WorktreePathField" xml:space="preserve">
-    <value>Sti til arbeidstre</value>
+    <value>Sti til worktree</value>
   </data>
   <data name="WorktreeRemoveAction" xml:space="preserve">
-    <value>Fjern arbeidstre</value>
+    <value>Fjern worktree</value>
   </data>
   <data name="WorktreeRemoveDetail" xml:space="preserve">
     <value>Git fjerner bare rene arbeidstrær. Arbeidstrær med lokale endringer eller en lås blir ikke fjernet.</value>

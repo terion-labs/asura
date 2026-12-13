@@ -31,7 +31,7 @@
     <value>Git 活動記錄</value>
   </data>
   <data name="ActivityRefreshed" xml:space="preserve">
-    <value>已重新整理存放庫狀態。</value>
+    <value>已重新整理儲存庫狀態。</value>
   </data>
   <data name="ActivitySucceeded" xml:space="preserve">
     <value>成功</value>
@@ -226,13 +226,13 @@
     <value>託管服務商傳回 HTTP {status}。</value>
   </data>
   <data name="ClientHostingListUnreadable" xml:space="preserve">
-    <value>無法讀取託管存放庫清單。請檢查連線與 API 位址。</value>
+    <value>無法讀取託管儲存庫清單。請檢查連線與 API 位址。</value>
   </data>
   <data name="ClientHostingRemoveFailed" xml:space="preserve">
     <value>無法移除託管憑證。</value>
   </data>
   <data name="ClientHostingResponseTooLarge" xml:space="preserve">
-    <value>服務商回應超過存放庫瀏覽器上限。</value>
+    <value>服務商回應超過儲存庫瀏覽器上限。</value>
   </data>
   <data name="ClientHostingSignInCanceled" xml:space="preserve">
     <value>已取消託管帳號登入。</value>
@@ -241,7 +241,7 @@
     <value>託管帳號登入失敗。</value>
   </data>
   <data name="ClientHostingTokenRejected" xml:space="preserve">
-    <value>託管服務商拒絕了此權杖。請檢查其存放庫讀取權限。</value>
+    <value>託管服務商拒絕了此權杖。請檢查其儲存庫讀取權限。</value>
   </data>
   <data name="ClientHostingUnavailable" xml:space="preserve">
     <value>此連線無法使用託管存取功能。</value>
@@ -331,7 +331,7 @@
     <value>Reflog 項目格式錯誤。</value>
   </data>
   <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
-    <value>Git 存放庫需要本機或 SSH 連線。</value>
+    <value>Git 儲存庫需要本機或 SSH 連線。</value>
   </data>
   <data name="ClientSignInCanceled" xml:space="preserve">
     <value>已取消 Git 登入。</value>
@@ -415,7 +415,7 @@
     <value>此資料夾不是空的。若要複製到其中的新資料夾，請使用 {path}。</value>
   </data>
   <data name="CloneFormTitle" xml:space="preserve">
-    <value>複製存放庫</value>
+    <value>複製儲存庫</value>
   </data>
   <data name="CloneProtocolField" xml:space="preserve">
     <value>通訊協定</value>
@@ -536,7 +536,7 @@
     <value>要刪除「{name}」嗎？</value>
   </data>
   <data name="ConflictDeleteNotice" xml:space="preserve">
-    <value>兩個版本都會保留在存放庫的歷史記錄中。</value>
+    <value>兩個版本都會保留在儲存庫的歷史記錄中。</value>
   </data>
   <data name="ConflictIncomingDeleted" xml:space="preserve">
     <value>此檔案在傳入版本中已被刪除。</value>
@@ -666,16 +666,16 @@
     <value>命令</value>
   </data>
   <data name="CustomCommandFormDetail" xml:space="preserve">
-    <value>連線：{name}。存放庫：{path}。每個參數獨立一行。預留位置：'{repository}'、'{path}'、'{revision}'。將直接在存放庫資料夾中執行。執行前請先確認內容。</value>
+    <value>連線：{name}。儲存庫：{path}。每個參數獨立一行。預留位置：'{repository}'、'{path}'、'{revision}'。將直接在儲存庫資料夾中執行。執行前請先確認內容。</value>
   </data>
   <data name="CustomCommandFormTitle" xml:space="preserve">
-    <value>執行存放庫命令</value>
+    <value>執行儲存庫命令</value>
   </data>
   <data name="CustomCommandNewChoice" xml:space="preserve">
     <value>新增命令</value>
   </data>
   <data name="CustomCommandOutputTitle" xml:space="preserve">
-    <value>存放庫命令輸出</value>
+    <value>儲存庫命令輸出</value>
   </data>
   <data name="CustomCommandPickAction" xml:space="preserve">
     <value>繼續…</value>
@@ -684,7 +684,7 @@
     <value>選擇已儲存的命令或設定新命令。</value>
   </data>
   <data name="CustomCommandPickTitle" xml:space="preserve">
-    <value>存放庫命令</value>
+    <value>儲存庫命令</value>
   </data>
   <data name="CustomCommandRunAction" xml:space="preserve">
     <value>執行</value>
@@ -1050,7 +1050,7 @@
     <value>無法讀取 Git Flow 完成作業</value>
   </data>
   <data name="GitFlowPreviewNotice" xml:space="preserve">
-    <value>存放庫：{path}
+    <value>儲存庫：{path}
 Git Flow 會在失敗時暫停。繼續此已儲存的計畫前，請先解決並繼續進行中的合併。</value>
   </data>
   <data name="GitFlowReleasePrefixField" xml:space="preserve">
@@ -1135,7 +1135,7 @@ Git Flow 會在失敗時暫停。繼續此已儲存的計畫前，請先解決�
     <value>已從 Asura 移除帳號。</value>
   </data>
   <data name="HostingCloneRepositoryButton" xml:space="preserve">
-    <value>複製存放庫…</value>
+    <value>複製儲存庫…</value>
   </data>
   <data name="HostingCloneTitle" xml:space="preserve">
     <value>複製 {name}</value>
@@ -1144,10 +1144,10 @@ Git Flow 會在失敗時暫停。繼續此已儲存的計畫前，請先解決�
     <value>請輸入服務商的 HTTPS API 基底 URL。</value>
   </data>
   <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
-    <value>篩選託管存放庫</value>
+    <value>篩選託管儲存庫</value>
   </data>
   <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
-    <value>篩選存放庫</value>
+    <value>篩選儲存庫</value>
   </data>
   <data name="HostingHostingAccountName" xml:space="preserve">
     <value>託管帳號</value>
@@ -1156,28 +1156,28 @@ Git Flow 會在失敗時暫停。繼續此已儲存的計畫前，請先解決�
     <value>託管服務商</value>
   </data>
   <data name="HostingHostingRepositoriesName" xml:space="preserve">
-    <value>託管存放庫</value>
+    <value>託管儲存庫</value>
   </data>
   <data name="HostingLoadHint" xml:space="preserve">
-    <value>請選擇「載入存放庫」以列出此帳號的存放庫。</value>
+    <value>請選擇「載入儲存庫」以列出此帳號的儲存庫。</value>
   </data>
   <data name="HostingLoadMoreButton" xml:space="preserve">
     <value>載入更多</value>
   </data>
   <data name="HostingLoadRepositoriesButton" xml:space="preserve">
-    <value>載入存放庫</value>
+    <value>載入儲存庫</value>
   </data>
   <data name="HostingLoadStarredHint" xml:space="preserve">
-    <value>請選擇「載入存放庫」以列出此帳號已加星號的存放庫。</value>
+    <value>請選擇「載入儲存庫」以列出此帳號已加星號的儲存庫。</value>
   </data>
   <data name="HostingNoMatches" xml:space="preserve">
-    <value>沒有符合「{filter}」的存放庫。</value>
+    <value>沒有符合「{filter}」的儲存庫。</value>
   </data>
   <data name="HostingNoRepositories" xml:space="preserve">
-    <value>此帳號沒有任何存放庫。</value>
+    <value>此帳號沒有任何儲存庫。</value>
   </data>
   <data name="HostingNoStarred" xml:space="preserve">
-    <value>此帳號尚未對任何存放庫加星號。</value>
+    <value>此帳號尚未對任何儲存庫加星號。</value>
   </data>
   <data name="HostingPrivateLabel" xml:space="preserve">
     <value>私人</value>
@@ -1204,7 +1204,7 @@ Git Flow 會在失敗時暫停。繼續此已儲存的計畫前，請先解決�
     <value>{repositories} · 尚有更多</value>
   </data>
   <data name="HostingRequestCanceled" xml:space="preserve">
-    <value>存放庫請求已取消或逾時。</value>
+    <value>儲存庫請求已取消或逾時。</value>
   </data>
   <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
     <value>已儲存的託管帳號</value>
@@ -1213,7 +1213,7 @@ Git Flow 會在失敗時暫停。繼續此已儲存的計畫前，請先解決�
     <value>登入…</value>
   </data>
   <data name="HostingSignInHint" xml:space="preserve">
-    <value>登入託管帳號以列出其存放庫。</value>
+    <value>登入託管帳號以列出其儲存庫。</value>
   </data>
   <data name="HostingStarredOnlyOption" xml:space="preserve">
     <value>僅顯示已加星號</value>
@@ -1222,19 +1222,19 @@ Git Flow 會在失敗時暫停。繼續此已儲存的計畫前，請先解決�
     <value>瀏覽您帳號的儲存庫與已加星號的專案。憑證會保留在 {store} 中，且請求會使用該連線的網路路由。</value>
   </data>
   <data name="HostingTitle" xml:space="preserve">
-    <value>託管帳號與存放庫</value>
+    <value>託管帳號與儲存庫</value>
   </data>
   <data name="IdentityFormDetail" xml:space="preserve">
-    <value>這些是目前的實際 Git 設定（包含全域值）。存放庫覆寫僅套用至此存放庫。若簽署失敗，您的提交訊息將會保留。</value>
+    <value>這些是目前的實際 Git 設定（包含全域值）。儲存庫覆寫僅套用至此儲存庫。若簽署失敗，您的提交訊息將會保留。</value>
   </data>
   <data name="IdentityFormTitle" xml:space="preserve">
-    <value>存放庫身分與簽署</value>
+    <value>儲存庫身分與簽署</value>
   </data>
   <data name="IdentityInheritGlobal" xml:space="preserve">
     <value>繼承全域設定</value>
   </data>
   <data name="IdentityRepositoryOverrides" xml:space="preserve">
-    <value>存放庫覆寫</value>
+    <value>儲存庫覆寫</value>
   </data>
   <data name="IdentitySourceField" xml:space="preserve">
     <value>設定來源</value>
@@ -1315,7 +1315,7 @@ Git Flow 會在失敗時暫停。繼續此已儲存的計畫前，請先解決�
     <value>選擇要初始化的資料夾</value>
   </data>
   <data name="InitFormTitle" xml:space="preserve">
-    <value>初始化存放庫</value>
+    <value>初始化儲存庫</value>
   </data>
   <data name="InitialBranchField" xml:space="preserve">
     <value>初始分支</value>
@@ -1324,7 +1324,7 @@ Git Flow 會在失敗時暫停。繼續此已儲存的計畫前，請先解決�
     <value>Git 操作未啟動</value>
   </data>
   <data name="IssueBrowseRepositories" xml:space="preserve">
-    <value>無法瀏覽存放庫</value>
+    <value>無法瀏覽儲存庫</value>
   </data>
   <data name="IssueChooseLines" xml:space="preserve">
     <value>請選擇行</value>
@@ -1333,7 +1333,7 @@ Git Flow 會在失敗時暫停。繼續此已儲存的計畫前，請先解決�
     <value>儲存庫已複製，但無法儲存憑證</value>
   </data>
   <data name="IssueCloneRepository" xml:space="preserve">
-    <value>無法複製存放庫</value>
+    <value>無法複製儲存庫</value>
   </data>
   <data name="IssueCommitSavedPushFailed" xml:space="preserve">
     <value>提交已儲存；推送失敗</value>
@@ -1342,7 +1342,7 @@ Git Flow 會在失敗時暫停。繼續此已儲存的計畫前，請先解決�
     <value>無法比較修訂版</value>
   </data>
   <data name="IssueCreateRepository" xml:space="preserve">
-    <value>無法建立存放庫</value>
+    <value>無法建立儲存庫</value>
   </data>
   <data name="IssueDraftStorage" xml:space="preserve">
     <value>無法使用草稿儲存區</value>
@@ -1357,13 +1357,13 @@ Git Flow 會在失敗時暫停。繼續此已儲存的計畫前，請先解決�
     <value>無法使用 Git</value>
   </data>
   <data name="IssueInitializeRepository" xml:space="preserve">
-    <value>無法初始化存放庫</value>
+    <value>無法初始化儲存庫</value>
   </data>
   <data name="IssueInspectStash" xml:space="preserve">
     <value>無法檢視儲藏</value>
   </data>
   <data name="IssueOpenRepository" xml:space="preserve">
-    <value>無法開啟存放庫</value>
+    <value>無法開啟儲存庫</value>
   </data>
   <data name="IssueOperationCanceled" xml:space="preserve">
     <value>已取消 Git 作業</value>

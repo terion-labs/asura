@@ -169,10 +169,10 @@
     <value>เลือกพื้นที่ทำงานที่จะแก้ไขก่อนบันทึก</value>
   </data>
   <data name="CloseBeforeIsolationChange" xml:space="preserve">
-    <value>ปิดพื้นที่ทำงานนี้ก่อนเปลี่ยนการแยกสภาพแวดล้อมหรือการเมานต์โฮสต์</value>
+    <value>ปิดพื้นที่ทำงานนี้ก่อนเปลี่ยนการแยกส่วนหรือการเมานต์โฮสต์</value>
   </data>
   <data name="CloseBeforeIsolationChangeDetail" xml:space="preserve">
-    <value>ปิดพื้นที่ทำงานนี้ก่อนเปลี่ยนการแยกสภาพแวดล้อมหรือการเมานต์โฮสต์ โปรเซสที่กำลังทำงานอยู่ไม่สามารถย้ายไปยังการตั้งค่าการแยกสภาพแวดล้อมใหม่ได้</value>
+    <value>ปิดพื้นที่ทำงานนี้ก่อนเปลี่ยนการแยกส่วนหรือการเมานต์โฮสต์ โปรเซสที่กำลังทำงานอยู่ไม่สามารถย้ายไปยังการตั้งค่าการแยกส่วนใหม่ได้</value>
   </data>
   <data name="CommandClearScreen" xml:space="preserve">
     <value>ล้างหน้าจอ</value>
@@ -244,7 +244,7 @@
     <value>เส้นทางเริ่มต้นไม่พร้อมใช้งานอีกต่อไป</value>
   </data>
   <data name="DefaultRouteWithKillSwitch" xml:space="preserve">
-    <value>{name} โดยเปิดใช้ kill switch</value>
+    <value>{name} โดยเปิดใช้สวิตช์ตัดเครือข่าย</value>
   </data>
   <data name="DefaultWorkspaceDescription" xml:space="preserve">
     <value>พื้นที่ทำงาน Asura</value>
@@ -580,19 +580,19 @@
     <value>แยกพื้นที่ทำงาน</value>
   </data>
   <data name="EditorIsolationDescription" xml:space="preserve">
-    <value>การแยกสภาพแวดล้อมจะรันพื้นที่ทำงานนี้ภายในสภาพแวดล้อมถาวรของตัวเอง แยกจากโฮสต์และพื้นที่ทำงานอื่น</value>
+    <value>การแยกส่วนจะรันพื้นที่ทำงานนี้ภายในสภาพแวดล้อมถาวรของตัวเอง แยกจากโฮสต์และพื้นที่ทำงานอื่น</value>
   </data>
   <data name="EditorIsolationHeading" xml:space="preserve">
-    <value>การแยกสภาพแวดล้อม</value>
+    <value>การแยกส่วน</value>
   </data>
   <data name="EditorKillSwitchAccessibleName" xml:space="preserve">
-    <value>Kill switch ของพื้นที่ทำงาน</value>
+    <value>สวิตช์ตัดเครือข่ายของพื้นที่ทำงาน</value>
   </data>
   <data name="EditorKillSwitchDescription" xml:space="preserve">
     <value>บล็อกทราฟฟิกที่กำหนดเส้นทางหากเส้นทางล้มเหลวแทนการเชื่อมต่อโดยตรง พื้นที่ทำงานที่แยกสภาพแวดล้อมจะบังคับใช้กับทุกโปรแกรม ส่วนโปรแกรมอื่นอาจละเว้นการตั้งค่าพร็อกซีได้</value>
   </data>
   <data name="EditorKillSwitchLabel" xml:space="preserve">
-    <value>Kill switch</value>
+    <value>สวิตช์ตัดเครือข่าย</value>
   </data>
   <data name="EditorKubernetesConnectionLabel" xml:space="preserve">
     <value>การเชื่อมต่อ Kubernetes</value>
@@ -937,13 +937,13 @@
     <value>พื้นที่ทำงานนี้ใช้ค่าเริ่มต้นสำหรับทุกพื้นที่ทำงาน</value>
   </data>
   <data name="GraphOperationAgentPanelCreation" xml:space="preserve">
-    <value>สร้างแผงเอเจนต์</value>
+    <value>สร้างพาเนลเอเจนต์</value>
   </data>
   <data name="GraphOperationAgentPanelReadiness" xml:space="preserve">
-    <value>ตั้งค่าแผงเอเจนต์</value>
+    <value>ตั้งค่าพาเนลเอเจนต์</value>
   </data>
   <data name="GraphOperationAgentPanelSplit" xml:space="preserve">
-    <value>แบ่งแผงเอเจนต์</value>
+    <value>แบ่งพาเนลเอเจนต์</value>
   </data>
   <data name="GraphOperationAgentTabCreation" xml:space="preserve">
     <value>สร้างแท็บเอเจนต์</value>
@@ -952,7 +952,7 @@
     <value>สร้างเบราว์เซอร์</value>
   </data>
   <data name="GraphOperationBrowserLinkPanelSplit" xml:space="preserve">
-    <value>แบ่งแผงลิงก์เบราว์เซอร์</value>
+    <value>แบ่งพาเนลลิงก์เบราว์เซอร์</value>
   </data>
   <data name="GraphOperationBrowserNewTabCreation" xml:space="preserve">
     <value>สร้างแท็บเบราว์เซอร์ใหม่</value>
@@ -985,13 +985,13 @@
     <value>สร้างแท็บออบเจกต์ฐานข้อมูล</value>
   </data>
   <data name="GraphOperationDatabasePanelCreation" xml:space="preserve">
-    <value>สร้างแผงฐานข้อมูล</value>
+    <value>สร้างพาเนลฐานข้อมูล</value>
   </data>
   <data name="GraphOperationDatabaseViewerTabCreation" xml:space="preserve">
     <value>สร้างแท็บตัวดูฐานข้อมูล</value>
   </data>
   <data name="GraphOperationDockerPanelCreation" xml:space="preserve">
-    <value>สร้างแผง Docker</value>
+    <value>สร้างพาเนล Docker</value>
   </data>
   <data name="GraphOperationFailed" xml:space="preserve">
     <value>Asura ไม่สามารถ{operation}จนเสร็จสิ้นได้ โปรดลองอีกครั้ง</value>
@@ -1003,13 +1003,13 @@
     <value>สร้างแท็บการเชื่อมต่อไฟล์</value>
   </data>
   <data name="GraphOperationFilesPanelCreation" xml:space="preserve">
-    <value>สร้างแผงไฟล์</value>
+    <value>สร้างพาเนลไฟล์</value>
   </data>
   <data name="GraphOperationFolderTabCreation" xml:space="preserve">
     <value>สร้างแท็บโฟลเดอร์</value>
   </data>
   <data name="GraphOperationGitPanelCreation" xml:space="preserve">
-    <value>สร้างแผง Git</value>
+    <value>สร้างพาเนล Git</value>
   </data>
   <data name="GraphOperationKubernetesConnectionTabCreation" xml:space="preserve">
     <value>สร้างแท็บการเชื่อมต่อ Kubernetes</value>
@@ -1024,7 +1024,7 @@
     <value>สร้างฐานข้อมูลที่ส่งต่อจาก Kubernetes</value>
   </data>
   <data name="GraphOperationKubernetesPanelCreation" xml:space="preserve">
-    <value>สร้างแผง Kubernetes</value>
+    <value>สร้างพาเนล Kubernetes</value>
   </data>
   <data name="GraphOperationKubernetesPodTerminal" xml:space="preserve">
     <value>สร้างเทอร์มินัล Pod Kubernetes</value>
@@ -1036,31 +1036,31 @@
     <value>สร้างแท็บตัวเปิด</value>
   </data>
   <data name="GraphOperationNamedPanelCreation" xml:space="preserve">
-    <value>สร้างแผง {panel}</value>
+    <value>สร้างพาเนล {panel}</value>
   </data>
   <data name="GraphOperationNotConfirmed" xml:space="preserve">
     <value>Asura ไม่สามารถยืนยันการ{operation}ได้ โปรดลองอีกครั้ง</value>
   </data>
   <data name="GraphOperationPanelActivation" xml:space="preserve">
-    <value>เปิดใช้งานแผง</value>
+    <value>เปิดใช้งานพาเนล</value>
   </data>
   <data name="GraphOperationPanelAddition" xml:space="preserve">
-    <value>เพิ่มแผง</value>
+    <value>เพิ่มพาเนล</value>
   </data>
   <data name="GraphOperationPanelCreation" xml:space="preserve">
-    <value>สร้างแผง</value>
+    <value>สร้างพาเนล</value>
   </data>
   <data name="GraphOperationPanelPlacement" xml:space="preserve">
-    <value>จัดวางแผง</value>
+    <value>จัดวางพาเนล</value>
   </data>
   <data name="GraphOperationPanelRemoval" xml:space="preserve">
-    <value>ลบแผง</value>
+    <value>ลบพาเนล</value>
   </data>
   <data name="GraphOperationPanelSplit" xml:space="preserve">
-    <value>แบ่งแผง</value>
+    <value>แบ่งพาเนล</value>
   </data>
   <data name="GraphOperationPanelTransfer" xml:space="preserve">
-    <value>ย้ายแผง</value>
+    <value>ย้ายพาเนล</value>
   </data>
   <data name="GraphOperationPanelTypeCreation" xml:space="preserve">
     <value>สร้าง {panel}</value>
@@ -1246,13 +1246,13 @@
     <value>โปรแกรมนี้ไม่พร้อมใช้งานในสภาพแวดล้อมของพื้นที่ทำงาน</value>
   </data>
   <data name="IsolationExecutableMappingUnavailableWithStep" xml:space="preserve">
-    <value>โปรแกรมนี้ไม่พร้อมใช้งานในสภาพแวดล้อมของพื้นที่ทำงาน หากต้องการรันโปรแกรมนี้ ให้ปิดการแยกสภาพแวดล้อมสำหรับพื้นที่ทำงานนี้</value>
+    <value>โปรแกรมนี้ไม่พร้อมใช้งานในสภาพแวดล้อมของพื้นที่ทำงาน หากต้องการรันโปรแกรมนี้ ให้ปิดการแยกส่วนสำหรับพื้นที่ทำงานนี้</value>
   </data>
   <data name="IsolationHostCredentialBrokerUnavailable" xml:space="preserve">
     <value>การเชื่อมต่อนี้ลงชื่อเข้าใช้ด้วยตัวช่วยบนเครื่องนี้ซึ่งสภาพแวดล้อมของพื้นที่ทำงานไม่สามารถใช้งานได้</value>
   </data>
   <data name="IsolationHostCredentialBrokerUnavailableWithStep" xml:space="preserve">
-    <value>การเชื่อมต่อนี้ลงชื่อเข้าใช้ด้วยตัวช่วยบนเครื่องนี้ซึ่งสภาพแวดล้อมของพื้นที่ทำงานไม่สามารถใช้งานได้ หากต้องการใช้งาน ให้ปิดการแยกสภาพแวดล้อมสำหรับพื้นที่ทำงานนี้</value>
+    <value>การเชื่อมต่อนี้ลงชื่อเข้าใช้ด้วยตัวช่วยบนเครื่องนี้ซึ่งสภาพแวดล้อมของพื้นที่ทำงานไม่สามารถใช้งานได้ หากต้องการใช้งาน ให้ปิดการแยกส่วนสำหรับพื้นที่ทำงานนี้</value>
   </data>
   <data name="IsolationImageDescription" xml:space="preserve">
     <value>อิมเมจระบบที่สภาพแวดล้อมจะใช้เริ่มต้น โดยต้องสามารถบูตได้ด้วยตัวเอง ค่าเริ่มต้นคือ {image} การเปลี่ยนอิมเมจจะสร้างสภาพแวดล้อมใหม่และลบทุกสิ่งที่ติดตั้งหรือบันทึกไว้เฉพาะภายในนั้นออก</value>
@@ -1279,10 +1279,10 @@
     <value>Asura ใช้ {runtime} เพื่อสร้างสภาพแวดล้อมแยกแบบถาวรของพื้นที่ทำงานนี้ ติดตั้งและเริ่มการทำงานของ {runtime} แล้วรีสตาร์ท Asura</value>
   </data>
   <data name="IsolationInstallRuntimeLabel" xml:space="preserve">
-    <value>ติดตั้ง {runtime} เพื่อเปิดใช้การแยกสภาพแวดล้อม</value>
+    <value>ติดตั้ง {runtime} เพื่อเปิดใช้การแยกส่วน</value>
   </data>
   <data name="IsolationNeedsRuntime" xml:space="preserve">
-    <value>ติดตั้งรันไทม์สำหรับแยกสภาพแวดล้อมพื้นที่ทำงานที่รองรับก่อนเปิดใช้การแยกสภาพแวดล้อม</value>
+    <value>ติดตั้งรันไทม์สำหรับการแยกส่วนพื้นที่ทำงานที่รองรับก่อนเปิดใช้การแยกส่วน</value>
   </data>
   <data name="IsolationNoInstaller" xml:space="preserve">
     <value>ไม่มีตัวติดตั้งรันไทม์สำหรับแยกสภาพแวดล้อมพื้นที่ทำงานบนโฮสต์นี้</value>
@@ -1513,19 +1513,19 @@
     <value>รันไทม์สำหรับพื้นที่ทำงานแบบแยกมีเวอร์ชันเก่าเกินไป อัปเดตในการตั้งค่าพื้นที่ทำงาน แล้วลองอีกครั้ง</value>
   </data>
   <data name="IsolationSetupFailed" xml:space="preserve">
-    <value>Asura ไม่สามารถตั้งค่าพื้นที่ทำงานแบบแยกได้ ตรวจสอบการตั้งค่าการแยกสภาพแวดล้อมของพื้นที่ทำงานแล้วลองอีกครั้ง</value>
+    <value>Asura ไม่สามารถตั้งค่าพื้นที่ทำงานแบบแยกส่วนได้ ตรวจสอบการตั้งค่าการแยกส่วนของพื้นที่ทำงานแล้วลองอีกครั้ง</value>
   </data>
   <data name="IsolationSshHostKeyTrustUnavailable" xml:space="preserve">
     <value>การเชื่อมต่อ SSH ที่ตรวจสอบคีย์โฮสต์ของเซิร์ฟเวอร์ยังไม่สามารถทำงานในพื้นที่ทำงานแบบแยกได้</value>
   </data>
   <data name="IsolationSshHostKeyTrustUnavailableWithStep" xml:space="preserve">
-    <value>การเชื่อมต่อ SSH ที่ตรวจสอบคีย์โฮสต์ของเซิร์ฟเวอร์ยังไม่สามารถทำงานในพื้นที่ทำงานแบบแยกได้ หากต้องการใช้การเชื่อมต่อนี้ ให้ปิดการแยกสภาพแวดล้อมสำหรับพื้นที่ทำงานนี้</value>
+    <value>การเชื่อมต่อ SSH ที่ตรวจสอบคีย์โฮสต์ของเซิร์ฟเวอร์ยังไม่สามารถทำงานในพื้นที่ทำงานแบบแยกส่วนได้ หากต้องการใช้การเชื่อมต่อนี้ ให้ปิดการแยกส่วนสำหรับพื้นที่ทำงานนี้</value>
   </data>
   <data name="IsolationStartFailed" xml:space="preserve">
     <value>Asura ไม่สามารถเริ่มพื้นที่ทำงานแบบแยกได้ ปิดพื้นที่ทำงานแล้วเปิดใหม่อีกครั้ง</value>
   </data>
   <data name="IsolationStartingDefaultRuntime" xml:space="preserve">
-    <value>กำลังเริ่มรันไทม์การแยกสภาพแวดล้อมของพื้นที่ทำงาน…</value>
+    <value>กำลังเริ่มรันไทม์การแยกส่วนของพื้นที่ทำงาน…</value>
   </data>
   <data name="IsolationStartingRuntime" xml:space="preserve">
     <value>กำลังเริ่ม {runtime}…</value>
@@ -1543,16 +1543,16 @@
     <value>สภาพแวดล้อมของพื้นที่ทำงานไม่ตอบสนองภายในเวลาที่กำหนด ลองใหม่อีกครั้ง</value>
   </data>
   <data name="IsolationUnavailableLabel" xml:space="preserve">
-    <value>การแยกสภาพแวดล้อมของพื้นที่ทำงานไม่พร้อมใช้งาน</value>
+    <value>การแยกส่วนของพื้นที่ทำงานไม่พร้อมใช้งาน</value>
   </data>
   <data name="IsolationUnavailableOnPlatform" xml:space="preserve">
-    <value>การแยกสภาพแวดล้อมของพื้นที่ทำงานไม่พร้อมใช้งานบนแพลตฟอร์มนี้</value>
+    <value>การแยกส่วนของพื้นที่ทำงานไม่พร้อมใช้งานบนแพลตฟอร์มนี้</value>
   </data>
   <data name="IsolationUnsupportedConnectionKind" xml:space="preserve">
     <value>การเชื่อมต่อประเภทนี้ไม่สามารถทำงานในพื้นที่ทำงานแบบแยกได้</value>
   </data>
   <data name="IsolationUnsupportedConnectionKindWithStep" xml:space="preserve">
-    <value>การเชื่อมต่อประเภทนี้ไม่สามารถทำงานในพื้นที่ทำงานแบบแยกได้ หากต้องการใช้งาน ให้ปิดการแยกสภาพแวดล้อมสำหรับพื้นที่ทำงานนี้</value>
+    <value>การเชื่อมต่อประเภทนี้ไม่สามารถทำงานในพื้นที่ทำงานแบบแยกส่วนได้ หากต้องการใช้งาน ให้ปิดการแยกส่วนสำหรับพื้นที่ทำงานนี้</value>
   </data>
   <data name="IsolationWorkingDirectoryNotMounted" xml:space="preserve">
     <value>โฟลเดอร์นี้ไม่ได้แชร์กับสภาพแวดล้อมของพื้นที่ทำงาน</value>
@@ -1567,7 +1567,7 @@
     <value>เลย์เอาต์นั้นไม่พร้อมใช้งานอีกต่อไป เลือกเลย์เอาต์อื่น</value>
   </data>
   <data name="LayoutGridSummary" xml:space="preserve">
-    <value>กริด {columns} × {rows} · {count, plural, other {# แผง}}</value>
+    <value>กริด {columns} × {rows} · {count, plural, other {# พาเนล}}</value>
   </data>
   <data name="LayoutNameRequired" xml:space="preserve">
     <value>ต้องระบุชื่อเลย์เอาต์</value>
@@ -1621,10 +1621,10 @@
     <value>เต็มหน้าจอ</value>
   </data>
   <data name="LayoutSlotOption" xml:space="preserve">
-    <value>แผง {number} · {slot}</value>
+    <value>พาเนล {number} · {slot}</value>
   </data>
   <data name="LayoutSlotsInvalid" xml:space="preserve">
-    <value>บางแผงซ้อนทับกันหรืออยู่นอกกริด ย้ายหรือปรับขนาดเพื่อให้แต่ละแผงพอดี</value>
+    <value>บางพาเนลซ้อนทับกันหรืออยู่นอกกริด ย้ายหรือปรับขนาดเพื่อให้แต่ละพาเนลพอดี</value>
   </data>
   <data name="LayoutValid" xml:space="preserve">
     <value>เลย์เอาต์ถูกต้อง</value>
@@ -1660,7 +1660,7 @@
     <value>การอัปเดตพื้นที่ทำงานแบบสดไม่พร้อมใช้งานชั่วคราว</value>
   </data>
   <data name="LostTrackOfPanels" xml:space="preserve">
-    <value>Asura สูญเสียการติดตามแผงในพื้นที่ทำงานนี้ ปิดพื้นที่ทำงานแล้วเปิดใหม่อีกครั้ง</value>
+    <value>Asura สูญเสียการติดตามพาเนลในพื้นที่ทำงานนี้ ปิดพื้นที่ทำงานแล้วเปิดใหม่อีกครั้ง</value>
   </data>
   <data name="MenuAboutAsura" xml:space="preserve">
     <value>เกี่ยวกับ Asura</value>
@@ -1669,7 +1669,7 @@
     <value>ขนาดจริง</value>
   </data>
   <data name="MenuAddPanelEllipsis" xml:space="preserve">
-    <value>เพิ่มแผง…</value>
+    <value>เพิ่มพาเนล…</value>
   </data>
   <data name="MenuAddRow" xml:space="preserve">
     <value>เพิ่มแถว</value>
@@ -1723,7 +1723,7 @@
     <value>ปิดแท็บอื่น</value>
   </data>
   <data name="MenuClosePanel" xml:space="preserve">
-    <value>ปิดแผง</value>
+    <value>ปิดพาเนล</value>
   </data>
   <data name="MenuCloseTab" xml:space="preserve">
     <value>ปิดแท็บ</value>
@@ -1924,22 +1924,22 @@
     <value>ค้นหาก่อนหน้า</value>
   </data>
   <data name="MenuFocusNextPanel" xml:space="preserve">
-    <value>โฟกัสแผงถัดไป</value>
+    <value>โฟกัสพาเนลถัดไป</value>
   </data>
   <data name="MenuFocusPanelDown" xml:space="preserve">
-    <value>โฟกัสแผงด้านล่าง</value>
+    <value>โฟกัสพาเนลด้านล่าง</value>
   </data>
   <data name="MenuFocusPanelLeft" xml:space="preserve">
-    <value>โฟกัสแผงด้านซ้าย</value>
+    <value>โฟกัสพาเนลด้านซ้าย</value>
   </data>
   <data name="MenuFocusPanelRight" xml:space="preserve">
-    <value>โฟกัสแผงด้านขวา</value>
+    <value>โฟกัสพาเนลด้านขวา</value>
   </data>
   <data name="MenuFocusPanelUp" xml:space="preserve">
-    <value>โฟกัสแผงด้านบน</value>
+    <value>โฟกัสพาเนลด้านบน</value>
   </data>
   <data name="MenuFocusPreviousPanel" xml:space="preserve">
-    <value>โฟกัสแผงก่อนหน้า</value>
+    <value>โฟกัสพาเนลก่อนหน้า</value>
   </data>
   <data name="MenuGitMenu" xml:space="preserve">
     <value>Git</value>
@@ -1954,7 +1954,7 @@
     <value>ช่วยเหลือ</value>
   </data>
   <data name="MenuHideAgentPanel" xml:space="preserve">
-    <value>ซ่อนแผงเอเจนต์</value>
+    <value>ซ่อนพาเนลเอเจนต์</value>
   </data>
   <data name="MenuHideQuickTerminal" xml:space="preserve">
     <value>ซ่อนเทอร์มินัลด่วน</value>
@@ -2008,7 +2008,7 @@
     <value>ย้ายโฟกัสไปยังพื้นที่ก่อนหน้า</value>
   </data>
   <data name="MenuMovePanelToWorkspaceMenu" xml:space="preserve">
-    <value>ย้ายแผงไปยังพื้นที่ทำงาน</value>
+    <value>ย้ายพาเนลไปยังพื้นที่ทำงาน</value>
   </data>
   <data name="MenuMoveTabLeft" xml:space="preserve">
     <value>ย้ายแท็บไปทางซ้าย</value>
@@ -2053,7 +2053,7 @@
     <value>เปิดคอมมิตบนโฮสต์</value>
   </data>
   <data name="MenuOpenInNewPanel" xml:space="preserve">
-    <value>เปิดในแผงใหม่</value>
+    <value>เปิดในพาเนลใหม่</value>
   </data>
   <data name="MenuOpenInNewTab" xml:space="preserve">
     <value>เปิดในแท็บใหม่</value>
@@ -2077,7 +2077,7 @@
     <value>เปิดเวิร์กทรี</value>
   </data>
   <data name="MenuPanelMenu" xml:space="preserve">
-    <value>แผง</value>
+    <value>พาเนล</value>
   </data>
   <data name="MenuPasteAndMatchStyle" xml:space="preserve">
     <value>วางและปรับรูปแบบให้ตรงกัน</value>
@@ -2197,7 +2197,7 @@
     <value>บันทึกเลย์เอาต์พื้นที่ทำงาน</value>
   </data>
   <data name="MenuSearchInPanel" xml:space="preserve">
-    <value>ค้นหาในแผง</value>
+    <value>ค้นหาในพาเนล</value>
   </data>
   <data name="MenuSetValueFromFileEllipsis" xml:space="preserve">
     <value>กำหนดค่าจากไฟล์…</value>
@@ -2215,7 +2215,7 @@
     <value>การตั้งค่า…</value>
   </data>
   <data name="MenuShowAgentPanel" xml:space="preserve">
-    <value>แสดงแผงเอเจนต์</value>
+    <value>แสดงพาเนลเอเจนต์</value>
   </data>
   <data name="MenuShowJson" xml:space="preserve">
     <value>แสดง JSON</value>
@@ -2341,7 +2341,7 @@
     <value>ซูม</value>
   </data>
   <data name="MenuZoomPanel" xml:space="preserve">
-    <value>ซูมแผง</value>
+    <value>ซูมพาเนล</value>
   </data>
   <data name="MissingChoiceConnection" xml:space="preserve">
     <value>การเชื่อมต่อ</value>
@@ -2362,7 +2362,7 @@
     <value>ลบเส้นทางที่ไม่พบออก จากนั้นเลือกเส้นทางที่ใช้งานได้</value>
   </data>
   <data name="MissingSetup" xml:space="preserve">
-    <value>{count, plural, other {เลือก{choices}สำหรับแผงที่ยังขาดอยู่ (# แผง) แล้วบันทึกอีกครั้ง}}</value>
+    <value>{count, plural, other {เลือก{choices}สำหรับพาเนลที่ยังขาดอยู่ (# พาเนล) แล้วบันทึกอีกครั้ง}}</value>
   </data>
   <data name="MountRemoveAccessibleName" xml:space="preserve">
     <value>ลบจุดเมาต์โฮสต์</value>
@@ -2446,7 +2446,7 @@
     <value>ระบบเครือข่ายของพื้นที่ทำงานไม่พร้อมใช้งานในบิลด์นี้</value>
   </data>
   <data name="NewScreenDescription" xml:space="preserve">
-    <value>เลย์เอาต์แผงที่นำกลับมาใช้ซ้ำได้</value>
+    <value>เลย์เอาต์พาเนลที่นำกลับมาใช้ซ้ำได้</value>
   </data>
   <data name="NewScreenName" xml:space="preserve">
     <value>หน้าจอที่บันทึกไว้</value>
@@ -2470,25 +2470,25 @@
     <value>Asura ไม่สามารถยืนยันได้ว่าพื้นที่ทำงานเปิดแล้ว ลองใหม่อีกครั้ง</value>
   </data>
   <data name="PanelAlreadyFirst" xml:space="preserve">
-    <value>แผงนี้อยู่ลำดับแรกแล้ว</value>
+    <value>พาเนลนี้อยู่ลำดับแรกแล้ว</value>
   </data>
   <data name="PanelAlreadyLast" xml:space="preserve">
-    <value>แผงนี้อยู่ลำดับสุดท้ายแล้ว</value>
+    <value>พาเนลนี้อยู่ลำดับสุดท้ายแล้ว</value>
   </data>
   <data name="PanelGoneFromTab" xml:space="preserve">
-    <value>แผงนี้ไม่ได้เป็นส่วนหนึ่งของแท็บนี้อีกต่อไป</value>
+    <value>พาเนลนี้ไม่ได้เป็นส่วนหนึ่งของแท็บนี้อีกต่อไป</value>
   </data>
   <data name="PanelMovedBetweenWorkspaces" xml:space="preserve">
-    <value>ย้ายแผง “{panel}” จาก “{source}” ไปยัง “{destination}” แล้ว</value>
+    <value>ย้ายพาเนล “{panel}” จาก “{source}” ไปยัง “{destination}” แล้ว</value>
   </data>
   <data name="PanelNoFreeSlot" xml:space="preserve">
-    <value>เลย์เอาต์ที่เลือกไม่มีช่องว่างเหลือสำหรับแผงอื่น</value>
+    <value>เลย์เอาต์ที่เลือกไม่มีช่องว่างเหลือสำหรับพาเนลอื่น</value>
   </data>
   <data name="PanelTransferWorkspacesChanged" xml:space="preserve">
-    <value>พื้นที่ทำงานรันไทม์มีการเปลี่ยนแปลงก่อนที่จะเริ่มการโอนย้ายแผงได้</value>
+    <value>พื้นที่ทำงานรันไทม์มีการเปลี่ยนแปลงก่อนที่จะเริ่มการโอนย้ายพาเนลได้</value>
   </data>
   <data name="PanelUnavailableHeading" xml:space="preserve">
-    <value>แผงไม่พร้อมใช้งาน</value>
+    <value>พาเนลไม่พร้อมใช้งาน</value>
   </data>
   <data name="PlaceholderPanelKindLabel" xml:space="preserve">
     <value>เลือก</value>
@@ -2530,7 +2530,7 @@
     <value>อิมเมจรันไทม์ของพื้นที่ทำงานเปลี่ยนแปลงไปตั้งแต่บันทึกสแนปช็อตสำหรับการกู้คืนนี้ ทิ้งสแนปช็อตแล้วเปิดพื้นที่ทำงานใหม่</value>
   </data>
   <data name="RecoveryIsolationChanged" xml:space="preserve">
-    <value>การแยกสภาพแวดล้อมของพื้นที่ทำงานเปลี่ยนแปลงไปตั้งแต่บันทึกสแนปช็อตสำหรับการกู้คืนนี้ ทิ้งสแนปช็อตแล้วเปิดพื้นที่ทำงานใหม่</value>
+    <value>การแยกส่วนของพื้นที่ทำงานเปลี่ยนแปลงไปตั้งแต่บันทึกสแนปช็อตสำหรับการกู้คืนนี้ ทิ้งสแนปช็อตแล้วเปิดพื้นที่ทำงานใหม่</value>
   </data>
   <data name="RecoveryIsolationNoIdentity" xml:space="preserve">
     <value>พื้นที่ทำงานแบบแยกที่กู้คืนมาไม่มีข้อมูลระบุตัวตนของพื้นที่ทำงานที่บันทึกไว้ ระบบจึงหยุดการกู้คืนเพื่อป้องกันการทำงานบนโฮสต์</value>
@@ -2647,7 +2647,7 @@
     <value>คำอธิบายหน้าจอที่บันทึกไว้</value>
   </data>
   <data name="ScreenEditorDiscardDetail" xml:space="preserve">
-    <value>ชื่อ คำอธิบาย การกำหนดแผง และการตั้งค่าเริ่มต้นที่ยังไม่ได้บันทึกจะสูญหาย</value>
+    <value>ชื่อ คำอธิบาย การกำหนดพาเนล และการตั้งค่าเริ่มต้นที่ยังไม่ได้บันทึกจะสูญหาย</value>
   </data>
   <data name="ScreenEditorDiscardTitle" xml:space="preserve">
     <value>ละทิ้งการเปลี่ยนแปลงหน้าจอที่บันทึกไว้หรือไม่</value>
@@ -2677,10 +2677,10 @@
     <value>โครงสร้างแบบเรียลไทม์</value>
   </data>
   <data name="ScreenEditorMissingDefinitions" xml:space="preserve">
-    <value>ก่อนบันทึก ให้เลือกตัวเลือกทดแทนสำหรับสิ่งที่ขาดหายไปใน {count, plural, other {# แผง}}</value>
+    <value>ก่อนบันทึก ให้เลือกตัวเลือกทดแทนสำหรับสิ่งที่ขาดหายไปใน {count, plural, other {# พาเนล}}</value>
   </data>
   <data name="ScreenEditorMissingDefinitionsAccessibleName" xml:space="preserve">
-    <value>เลือกตัวเลือกทดแทนสำหรับสิ่งที่ขาดหายไปใน {count, plural, other {# แผง}}</value>
+    <value>เลือกตัวเลือกทดแทนสำหรับสิ่งที่ขาดหายไปใน {count, plural, other {# พาเนล}}</value>
   </data>
   <data name="ScreenEditorNameAccessibleName" xml:space="preserve">
     <value>ชื่อหน้าจอที่บันทึกไว้</value>
@@ -2698,16 +2698,16 @@
     <value>ชื่อสำหรับ {panel}</value>
   </data>
   <data name="ScreenEditorPanelTitleLabel" xml:space="preserve">
-    <value>ชื่อแผง</value>
+    <value>ชื่อพาเนล</value>
   </data>
   <data name="ScreenEditorPanelTypeAccessibleName" xml:space="preserve">
-    <value>ประเภทแผงสำหรับ {panel}</value>
+    <value>ประเภทพาเนลสำหรับ {panel}</value>
   </data>
   <data name="ScreenEditorPanelTypeLabel" xml:space="preserve">
-    <value>ประเภทแผง</value>
+    <value>ประเภทพาเนล</value>
   </data>
   <data name="ScreenEditorPanelsHeading" xml:space="preserve">
-    <value>แผงและการเชื่อมต่อ</value>
+    <value>พาเนลและการเชื่อมต่อ</value>
   </data>
   <data name="ScreenEditorPolicyModelAccessibleName" xml:space="preserve">
     <value>โมเดลนโยบายเอเจนต์ของหน้าจอที่บันทึกไว้</value>
@@ -2809,7 +2809,7 @@
     <value>ไม่มีการลบหน้าจอที่บันทึกไว้ที่สามารถเลิกทำได้</value>
   </data>
   <data name="ScreenValidationAgentPolicy" xml:space="preserve">
-    <value>นโยบายเอเจนต์ของหน้าจอที่บันทึกไว้ต้องถูกต้อง โหมด YOLO ใช้ได้เฉพาะการทำงานปัจจุบันและไม่สามารถบันทึกได้</value>
+    <value>นโยบายเอเจนต์ของหน้าจอที่บันทึกไว้ต้องถูกต้อง โหมด YOLO ใช้ได้เฉพาะการรันปัจจุบันและไม่สามารถบันทึกได้</value>
   </data>
   <data name="ScreenValidationConnectionEmpty" xml:space="preserve">
     <value>การอ้างอิงการเชื่อมต่อของพาเนลต้องไม่ว่างเปล่า</value>
@@ -3019,7 +3019,7 @@
     <value>เอเจนต์ AI สามารถใช้การแยกส่วนพื้นที่ทำงานได้เฉพาะเมื่อพื้นที่ทำงานถูกแยกส่วนเท่านั้น</value>
   </data>
   <data name="WorkspaceValidationAgentPolicy" xml:space="preserve">
-    <value>นโยบายเอเจนต์ของพื้นที่ทำงานที่บันทึกไว้ต้องถูกต้อง โหมด YOLO ใช้ได้เฉพาะการทำงานปัจจุบันและไม่สามารถบันทึกได้</value>
+    <value>นโยบายเอเจนต์ของพื้นที่ทำงานที่บันทึกไว้ต้องถูกต้อง โหมด YOLO ใช้ได้เฉพาะการรันปัจจุบันและไม่สามารถบันทึกได้</value>
   </data>
   <data name="WorkspaceValidationConnectionEntry" xml:space="preserve">
     <value>รายการเชื่อมต่อของพื้นที่ทำงานต้องระบุ ID การเชื่อมต่อ</value>

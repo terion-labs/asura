@@ -49,6 +49,9 @@ public sealed class MonitorPanelHigConformanceTests
     [InlineData("uk-UA", 5d, "5 ядер")]
     [InlineData("cs-CZ", 5d, "5 jader")]
     [InlineData("pl-PL", 5d, "5 rdzeni")]
+    [InlineData("da-DK", 0.5d, "0,5 kerne")]
+    [InlineData("da-DK", 1.5d, "1,5 kerne")]
+    [InlineData("da-DK", 2.5d, "2,5 kerner")]
     public void Core_counts_follow_the_language_plural_rule(string culture, double value, string expected)
     {
         using var scope = new CultureScope(culture, culture);

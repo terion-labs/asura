@@ -220,10 +220,10 @@
     <value>Angi markørfargen som seks heksadesimale sifre, for eksempel #1E1E2E.</value>
   </data>
   <data name="DismissWithEscape" xml:space="preserve">
-    <value>Skjul panelet med den globale hurtigtasten, {closeKey} eller Escape.</value>
+    <value>Skjul panelet med den globale snarveien, {closeKey} eller Escape.</value>
   </data>
   <data name="DismissWithoutEscape" xml:space="preserve">
-    <value>Skjul panelet med den globale hurtigtasten eller {closeKey}. Escape sendes til terminalen.</value>
+    <value>Skjul panelet med den globale snarveien eller {closeKey}. Escape sendes til terminalen.</value>
   </data>
   <data name="DisplayActiveWindow" xml:space="preserve">
     <value>Aktivt vindu</value>
@@ -424,7 +424,7 @@
     <value>Hurtigterminal</value>
   </data>
   <data name="QuickTerminalActivationDescription" xml:space="preserve">
-    <value>Hurtigtasten som viser eller skjuler Hurtigterminal fra en hvilken som helst app.</value>
+    <value>Snarveien som viser eller skjuler Hurtigterminal fra en hvilken som helst app.</value>
   </data>
   <data name="QuickTerminalActivationHeading" xml:space="preserve">
     <value>Aktivering</value>
@@ -475,10 +475,10 @@
     <value>Lukk panelet med Escape. Når dette er av, sendes Escape til programmet i terminalen, for eksempel vim eller less.</value>
   </data>
   <data name="QuickTerminalGlobalShortcutLabel" xml:space="preserve">
-    <value>Global hurtigtast</value>
+    <value>Global snarvei</value>
   </data>
   <data name="QuickTerminalGlobalShortcutName" xml:space="preserve">
-    <value>Global hurtigtast for Hurtigterminal</value>
+    <value>Global snarvei for Hurtigterminal</value>
   </data>
   <data name="QuickTerminalHeightDescription" xml:space="preserve">
     <value>Prosentandel av arbeidsområdet på den valgte skjermen.</value>
@@ -544,7 +544,7 @@
     <value>Gjenopprett Hurtigterminal ved oppstart</value>
   </data>
   <data name="QuickTerminalSaveRefused" xml:space="preserve">
-    <value>Asura kunne ikke lagre innstillingene for Hurtigterminal. Kontroller hurtigtast, høyde og opasitet, og prøv igjen.</value>
+    <value>Asura kunne ikke lagre innstillingene for Hurtigterminal. Kontroller snarvei, høyde og opasitet, og prøv igjen.</value>
   </data>
   <data name="QuickTerminalSettingsUnavailable" xml:space="preserve">
     <value>Innstillingene for Hurtigterminal er utilgjengelige.</value>
@@ -598,7 +598,7 @@
     <value>Venter på den gjentilkoblede terminalen</value>
   </data>
   <data name="RecordQuickTerminalShortcutName" xml:space="preserve">
-    <value>Ta opp global hurtigtast for Hurtigterminal</value>
+    <value>Ta opp global snarvei for Hurtigterminal</value>
   </data>
   <data name="RecordShortcut" xml:space="preserve">
     <value>Ta opp…</value>
@@ -679,22 +679,22 @@
     <value>Terminalprosessen avsluttet med kode {code}.</value>
   </data>
   <data name="ShortcutBackendUnsupported" xml:space="preserve">
-    <value>Globale hurtigtaster for Hurtigterminal er ikke tilgjengelige i denne skrivebordsplattformen.</value>
+    <value>Globale snarveier for Hurtigterminal er ikke tilgjengelige i denne skrivebordsplattformen.</value>
   </data>
   <data name="ShortcutEmpty" xml:space="preserve">
-    <value>Angi en hurtigtast for Hurtigterminal, for eksempel {example}.</value>
+    <value>Angi en snarvei for Hurtigterminal, for eksempel {example}.</value>
   </data>
   <data name="ShortcutInUse" xml:space="preserve">
-    <value>En annen app bruker allerede denne hurtigtasten.</value>
+    <value>En annen app bruker allerede denne snarveien.</value>
   </data>
   <data name="ShortcutNeedsModifier" xml:space="preserve">
     <value>Bruk minst én modifiseringstast sammen med tasten, for eksempel {example}.</value>
   </data>
   <data name="ShortcutNotChecked" xml:space="preserve">
-    <value>Registrering av hurtigtast er ikke kontrollert ennå.</value>
+    <value>Registrering av snarvei er ikke kontrollert ennå.</value>
   </data>
   <data name="ShortcutNotPassed" xml:space="preserve">
-    <value>Hurtigtasten kunne ikke sendes trygt videre til terminalen.</value>
+    <value>Snarveien kunne ikke sendes trygt videre til terminalen.</value>
   </data>
   <data name="ShortcutPending" xml:space="preserve">
     <value>Venter på resten av terminalhurtigtasten.</value>
@@ -703,43 +703,43 @@
     <value>{shortcut} er registrert globalt.</value>
   </data>
   <data name="ShortcutRegistrationFailed" xml:space="preserve">
-    <value>Asura kunne ikke angi {shortcut} som global hurtigtast. {reason} Hurtigterminal har ingen global hurtigtast før du velger en annen. I mellomtiden kan du vise den fra Vis-menyen.</value>
+    <value>Asura kunne ikke angi {shortcut} som global snarvei. {reason} Hurtigterminal har ingen global snarvei før du velger en annen. I mellomtiden kan du vise den fra Vis-menyen.</value>
   </data>
   <data name="ShortcutReservedByMenu" xml:space="preserve">
-    <value>{shortcut} er Asuras menyhurtigtast for {owner}. En global hurtigtast tar den fra menyen, så velg en annen hurtigtast.</value>
+    <value>{shortcut} er Asuras menysnarvei for {owner}. En global snarvei tar den fra menyen, så velg en annen snarvei.</value>
   </data>
   <data name="ShortcutReservedBySystem" xml:space="preserve">
-    <value>{shortcut} er reservert av macOS for {owner}. En global hurtigtast tar den fra alle apper, så velg en annen hurtigtast.</value>
+    <value>{shortcut} er reservert av macOS for {owner}. En global snarvei tar den fra alle apper, så velg en annen snarvei.</value>
   </data>
   <data name="ShortcutTimedOut" xml:space="preserve">
-    <value>Hurtigtasten fikk tidsavbrudd og kunne ikke sendes trygt videre til terminalen.</value>
+    <value>Snarveien fikk tidsavbrudd og kunne ikke sendes trygt videre til terminalen.</value>
   </data>
   <data name="ShortcutUnreadable" xml:space="preserve">
     <value>Angi én tast med minst én modifiseringstast, for eksempel {example}.</value>
   </data>
   <data name="ShortcutWaylandUnsupported" xml:space="preserve">
-    <value>Globale hurtigtaster for Hurtigterminal krever en X11-økt; denne Wayland-kompositøren eksponerer ikke en sikker protokoll for globale hurtigtaster til Asura.</value>
+    <value>Globale snarveier for Hurtigterminal krever en X11-økt; denne Wayland-kompositøren eksponerer ikke en sikker protokoll for globale snarveier til Asura.</value>
   </data>
   <data name="ShortcutWindowsNotGlobal" xml:space="preserve">
-    <value>Windows kan ikke bruke denne hurtigtasten som en global hurtigtast. Velg en annen.</value>
+    <value>Windows kan ikke bruke denne snarveien som en global snarvei. Velg en annen.</value>
   </data>
   <data name="ShortcutWindowsRejected" xml:space="preserve">
-    <value>Windows godtok ikke denne hurtigtasten. Velg en annen.</value>
+    <value>Windows godtok ikke denne snarveien. Velg en annen.</value>
   </data>
   <data name="ShortcutWindowsRejectedRetry" xml:space="preserve">
-    <value>Windows godtok ikke denne hurtigtasten. Prøv igjen, eller velg en annen.</value>
+    <value>Windows godtok ikke denne snarveien. Prøv igjen, eller velg en annen.</value>
   </data>
   <data name="ShortcutX11DisplayUnavailable" xml:space="preserve">
-    <value>Globale hurtigtaster for Hurtigterminal krever et tilgjengelig X11 DISPLAY.</value>
+    <value>Globale snarveier for Hurtigterminal krever et tilgjengelig X11 DISPLAY.</value>
   </data>
   <data name="ShortcutX11NotGlobal" xml:space="preserve">
-    <value>Vindussystemet kan ikke bruke denne hurtigtasten som en global hurtigtast. Velg en annen.</value>
+    <value>Vindussystemet kan ikke bruke denne snarveien som en global snarvei. Velg en annen.</value>
   </data>
   <data name="ShortcutX11Rejected" xml:space="preserve">
-    <value>Vindussystemet godtok ikke denne hurtigtasten. Velg en annen.</value>
+    <value>Vindussystemet godtok ikke denne snarveien. Velg en annen.</value>
   </data>
   <data name="ShortcutX11RejectedRetry" xml:space="preserve">
-    <value>Vindussystemet godtok ikke denne hurtigtasten. Prøv igjen, eller velg en annen.</value>
+    <value>Vindussystemet godtok ikke denne snarveien. Prøv igjen, eller velg en annen.</value>
   </data>
   <data name="Starting" xml:space="preserve">
     <value>Starter terminal</value>
@@ -913,7 +913,7 @@
     <value>Løsne – flyt over Hurtigterminal</value>
   </data>
   <data name="UseDefaultQuickTerminalShortcutName" xml:space="preserve">
-    <value>Bruk standard global hurtigtast for Hurtigterminal</value>
+    <value>Bruk standard global snarvei for Hurtigterminal</value>
   </data>
   <data name="UseDefaultShortcut" xml:space="preserve">
     <value>Bruk standard</value>

@@ -1387,7 +1387,7 @@
     <value>Az izolált munkaterület-kapcsolatoknak a gazdagép csomagátjáróját kell használniuk. A munkaterület-lemezképen belül nincs szükség VPN-szoftverre.</value>
   </data>
   <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
-    <value>A munkaterület VPN kill switch funkciója nem tudta visszaállítani a közvetlen izolált kimenő forgalmat.</value>
+    <value>A munkaterület VPN-vészleállítója nem tudta visszaállítani a közvetlen izolált kimenő forgalmat.</value>
   </data>
   <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
     <value>{name} nem tudta létrehozni a munkaterület csomagútvonalát.</value>
@@ -1450,10 +1450,10 @@
     <value>Az útvonal hibája esetén blokkolja az irányított forgalmat a közvetlen csatlakozás helyett. A proxybeállításokat figyelmen kívül hagyó programokat ez nem tartja vissza; izolálja a munkaterületet, ha minden folyamatra érvényesülnie kell.</value>
   </data>
   <data name="NetworkingKillSwitchLabel" xml:space="preserve">
-    <value>Kill switch</value>
+    <value>Vészleállító</value>
   </data>
   <data name="NetworkingKillSwitchName" xml:space="preserve">
-    <value>Alapértelmezett kill switch</value>
+    <value>Alapértelmezett vészleállító</value>
   </data>
   <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
     <value>Áthelyezés munkaterületre</value>

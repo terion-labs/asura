@@ -31,7 +31,7 @@
     <value>Git-toiminta</value>
   </data>
   <data name="ActivityRefreshed" xml:space="preserve">
-    <value>Tietovaraston tila päivitetty.</value>
+    <value>Arkiston tila päivitetty.</value>
   </data>
   <data name="ActivitySucceeded" xml:space="preserve">
     <value>Onnistui</value>
@@ -121,7 +121,7 @@
     <value>Ota käyttöön työpuuna</value>
   </data>
   <data name="ClientAuthenticationFailed" xml:space="preserve">
-    <value>Git ei voinut suorittaa todennettua toimintoa loppuun. Tarkista tunnistetietosi ja tietovaraston käyttöoikeudet.</value>
+    <value>Git ei voinut suorittaa todennettua toimintoa loppuun. Tarkista tunnistetietosi ja arkiston käyttöoikeudet.</value>
   </data>
   <data name="ClientCanceled" xml:space="preserve">
     <value>Toiminto peruutettiin.</value>
@@ -226,13 +226,13 @@
     <value>Palveluntarjoaja palautti HTTP-tilakoodin {status}.</value>
   </data>
   <data name="ClientHostingListUnreadable" xml:space="preserve">
-    <value>Palvelun tietovarastoluetteloa ei voitu lukea. Tarkista yhteys ja API-osoite.</value>
+    <value>Palvelun arkistoluetteloa ei voitu lukea. Tarkista yhteys ja API-osoite.</value>
   </data>
   <data name="ClientHostingRemoveFailed" xml:space="preserve">
     <value>Palvelutilin tunnistetietoja ei voitu poistaa.</value>
   </data>
   <data name="ClientHostingResponseTooLarge" xml:space="preserve">
-    <value>Palveluntarjoajan vastaus ylittää tietovarastoselaimen rajan.</value>
+    <value>Palveluntarjoajan vastaus ylittää arkistoselaimen rajan.</value>
   </data>
   <data name="ClientHostingSignInCanceled" xml:space="preserve">
     <value>Kirjautuminen palvelutilille peruutettiin.</value>
@@ -241,7 +241,7 @@
     <value>Kirjautuminen palvelutilille epäonnistui.</value>
   </data>
   <data name="ClientHostingTokenRejected" xml:space="preserve">
-    <value>Palveluntarjoaja hylkäsi tämän tokenin. Tarkista sen tietovarastojen lukuoikeudet.</value>
+    <value>Palveluntarjoaja hylkäsi tämän tokenin. Tarkista sen arkistojen lukuoikeudet.</value>
   </data>
   <data name="ClientHostingUnavailable" xml:space="preserve">
     <value>Palvelutilien käyttö ei ole käytettävissä tässä yhteydessä.</value>
@@ -331,7 +331,7 @@
     <value>Virheellisesti muotoiltu reflog-merkintä.</value>
   </data>
   <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
-    <value>Git-tietovarastot edellyttävät paikallista yhteyttä tai SSH-yhteyttä.</value>
+    <value>Git-arkistot edellyttävät paikallista yhteyttä tai SSH-yhteyttä.</value>
   </data>
   <data name="ClientSignInCanceled" xml:space="preserve">
     <value>Git-kirjautuminen peruutettiin.</value>
@@ -415,7 +415,7 @@
     <value>Tämä kansio ei ole tyhjä. Jos haluat kloonata sen sisälle uuteen kansioon, käytä polkua {path}.</value>
   </data>
   <data name="CloneFormTitle" xml:space="preserve">
-    <value>Kloonaa tietovarasto</value>
+    <value>Kloonaa arkisto</value>
   </data>
   <data name="CloneProtocolField" xml:space="preserve">
     <value>Protokolla</value>
@@ -535,7 +535,7 @@
     <value>Poistetaanko ”{name}”?</value>
   </data>
   <data name="ConflictDeleteNotice" xml:space="preserve">
-    <value>Molemmat versiot säilyvät tietovaraston historiassa.</value>
+    <value>Molemmat versiot säilyvät arkiston historiassa.</value>
   </data>
   <data name="ConflictIncomingDeleted" xml:space="preserve">
     <value>Tämä tiedosto poistettiin saapuvassa versiossa.</value>
@@ -664,16 +664,16 @@
     <value>Komento</value>
   </data>
   <data name="CustomCommandFormDetail" xml:space="preserve">
-    <value>Yhteys: {name}. Tietovarasto: {path}. Kukin argumentti on omalla rivillään. Paikkamerkit: '{repository}', '{path}', '{revision}'. Suoritetaan suoraan tietovaraston kansiossa. Tarkista ennen suorittamista.</value>
+    <value>Yhteys: {name}. Arkisto: {path}. Kukin argumentti on omalla rivillään. Paikkamerkit: '{repository}', '{path}', '{revision}'. Suoritetaan suoraan arkiston kansiossa. Tarkista ennen suorittamista.</value>
   </data>
   <data name="CustomCommandFormTitle" xml:space="preserve">
-    <value>Suorita tietovarastokomento</value>
+    <value>Suorita arkistokomento</value>
   </data>
   <data name="CustomCommandNewChoice" xml:space="preserve">
     <value>Uusi komento</value>
   </data>
   <data name="CustomCommandOutputTitle" xml:space="preserve">
-    <value>Tietovarastokomennon tuloste</value>
+    <value>Arkistokomennon tuloste</value>
   </data>
   <data name="CustomCommandPickAction" xml:space="preserve">
     <value>Jatka…</value>
@@ -682,7 +682,7 @@
     <value>Valitse tallennettu komento tai määritä uusi.</value>
   </data>
   <data name="CustomCommandPickTitle" xml:space="preserve">
-    <value>Tietovarastokomennot</value>
+    <value>Arkistokomennot</value>
   </data>
   <data name="CustomCommandRunAction" xml:space="preserve">
     <value>Suorita</value>
@@ -1048,7 +1048,7 @@
     <value>Git Flow -viimeistelyä ei voitu lukea</value>
   </data>
   <data name="GitFlowPreviewNotice" xml:space="preserve">
-    <value>Tietovarasto: {path}\nGit Flow pysähtyy virheeseen. Ratkaise ja jatka käynnissä olevaa yhdistämistä ennen tämän tallennetun suunnitelman jatkamista.</value>
+    <value>Arkisto: {path}\nGit Flow pysähtyy virheeseen. Ratkaise ja jatka käynnissä olevaa yhdistämistä ennen tämän tallennetun suunnitelman jatkamista.</value>
   </data>
   <data name="GitFlowReleasePrefixField" xml:space="preserve">
     <value>Release-etuliite</value>
@@ -1132,7 +1132,7 @@
     <value>Tili poistettu Asurasta.</value>
   </data>
   <data name="HostingCloneRepositoryButton" xml:space="preserve">
-    <value>Kloonaa tietovarasto…</value>
+    <value>Kloonaa arkisto…</value>
   </data>
   <data name="HostingCloneTitle" xml:space="preserve">
     <value>Kloonaa {name}</value>
@@ -1141,10 +1141,10 @@
     <value>Anna palveluntarjoajan HTTPS-pohjainen API-perus-URL.</value>
   </data>
   <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
-    <value>Suodata palvelun tietovarastoja</value>
+    <value>Suodata palvelun arkistoja</value>
   </data>
   <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
-    <value>Suodata tietovarastoja</value>
+    <value>Suodata arkistoja</value>
   </data>
   <data name="HostingHostingAccountName" xml:space="preserve">
     <value>Palvelutili</value>
@@ -1153,28 +1153,28 @@
     <value>Palveluntarjoaja</value>
   </data>
   <data name="HostingHostingRepositoriesName" xml:space="preserve">
-    <value>Palvelun tietovarastot</value>
+    <value>Palvelun arkistot</value>
   </data>
   <data name="HostingLoadHint" xml:space="preserve">
-    <value>Luettele tämän tilin tietovarastot valitsemalla Lataa tietovarastot.</value>
+    <value>Luettele tämän tilin arkistot valitsemalla Lataa arkistot.</value>
   </data>
   <data name="HostingLoadMoreButton" xml:space="preserve">
     <value>Lataa lisää</value>
   </data>
   <data name="HostingLoadRepositoriesButton" xml:space="preserve">
-    <value>Lataa tietovarastot</value>
+    <value>Lataa arkistot</value>
   </data>
   <data name="HostingLoadStarredHint" xml:space="preserve">
-    <value>Luettele tämän tilin tähdellä merkityt tietovarastot valitsemalla Lataa tietovarastot.</value>
+    <value>Luettele tämän tilin tähdellä merkityt arkistot valitsemalla Lataa arkistot.</value>
   </data>
   <data name="HostingNoMatches" xml:space="preserve">
-    <value>Mikään tietovarasto ei vastaa hakua ”{filter}”.</value>
+    <value>Mikään arkisto ei vastaa hakua ”{filter}”.</value>
   </data>
   <data name="HostingNoRepositories" xml:space="preserve">
-    <value>Tällä tilillä ei ole tietovarastoja.</value>
+    <value>Tällä tilillä ei ole arkistoja.</value>
   </data>
   <data name="HostingNoStarred" xml:space="preserve">
-    <value>Tämä tili ei ole merkinnyt yhtään tietovarastoa tähdellä.</value>
+    <value>Tämä tili ei ole merkinnyt yhtään arkistoa tähdellä.</value>
   </data>
   <data name="HostingPrivateLabel" xml:space="preserve">
     <value>Yksityinen</value>
@@ -1201,7 +1201,7 @@
     <value>{repositories} · lisää saatavilla</value>
   </data>
   <data name="HostingRequestCanceled" xml:space="preserve">
-    <value>Tietovarastopyyntö peruutettiin tai aikakatkaistiin.</value>
+    <value>Arkistopyyntö peruutettiin tai aikakatkaistiin.</value>
   </data>
   <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
     <value>Tallennettu palvelutili</value>
@@ -1210,28 +1210,28 @@
     <value>Kirjaudu sisään…</value>
   </data>
   <data name="HostingSignInHint" xml:space="preserve">
-    <value>Luettele tietovarastot kirjautumalla palvelutilille.</value>
+    <value>Luettele arkistot kirjautumalla palvelutilille.</value>
   </data>
   <data name="HostingStarredOnlyOption" xml:space="preserve">
     <value>Vain tähdellä merkityt</value>
   </data>
   <data name="HostingSubtitle" xml:space="preserve">
-    <value>Selaa tilisi tietovarastoja ja tähdellä merkittyjä projekteja. Tunnistetiedot säilyvät kohteessa {store}, ja pyynnöt käyttävät yhteyden verkkoreittiä.</value>
+    <value>Selaa tilisi arkistoja ja tähdellä merkittyjä projekteja. Tunnistetiedot säilyvät kohteessa {store}, ja pyynnöt käyttävät yhteyden verkkoreittiä.</value>
   </data>
   <data name="HostingTitle" xml:space="preserve">
-    <value>Palvelutilit ja tietovarastot</value>
+    <value>Palvelutilit ja arkistot</value>
   </data>
   <data name="IdentityFormDetail" xml:space="preserve">
-    <value>Nämä ovat voimassa olevat Git-asetukset, mukaan lukien yleiset arvot. Tietovaraston ohitukset koskevat vain tätä tietovarastoa. Jos allekirjoitus epäonnistuu, commit-viestisi säilytetään.</value>
+    <value>Nämä ovat voimassa olevat Git-asetukset, mukaan lukien yleiset arvot. Arkiston ohitukset koskevat vain tätä arkistoa. Jos allekirjoitus epäonnistuu, commit-viestisi säilytetään.</value>
   </data>
   <data name="IdentityFormTitle" xml:space="preserve">
-    <value>Tietovaraston identiteetti ja allekirjoitus</value>
+    <value>Arkiston identiteetti ja allekirjoitus</value>
   </data>
   <data name="IdentityInheritGlobal" xml:space="preserve">
     <value>Peri yleiset asetukset</value>
   </data>
   <data name="IdentityRepositoryOverrides" xml:space="preserve">
-    <value>Tietovaraston ohitukset</value>
+    <value>Arkiston ohitukset</value>
   </data>
   <data name="IdentitySourceField" xml:space="preserve">
     <value>Asetusten lähde</value>
@@ -1312,7 +1312,7 @@
     <value>Valitse alustettava kansio</value>
   </data>
   <data name="InitFormTitle" xml:space="preserve">
-    <value>Alusta tietovarasto</value>
+    <value>Alusta arkisto</value>
   </data>
   <data name="InitialBranchField" xml:space="preserve">
     <value>Aloitushaara</value>
@@ -1321,16 +1321,16 @@
     <value>Git-toimintoa ei aloitettu</value>
   </data>
   <data name="IssueBrowseRepositories" xml:space="preserve">
-    <value>Tietovarastoja ei voitu selata</value>
+    <value>Arkistoja ei voitu selata</value>
   </data>
   <data name="IssueChooseLines" xml:space="preserve">
     <value>Valitse rivit</value>
   </data>
   <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
-    <value>Tietovarasto kloonattiin, mutta tunnistetietoja ei voitu tallentaa</value>
+    <value>Arkisto kloonattiin, mutta tunnistetietoja ei voitu tallentaa</value>
   </data>
   <data name="IssueCloneRepository" xml:space="preserve">
-    <value>Tietovarastoa ei voitu kloonata</value>
+    <value>Arkistoa ei voitu kloonata</value>
   </data>
   <data name="IssueCommitSavedPushFailed" xml:space="preserve">
     <value>Commit tallennettu; push epäonnistui</value>
@@ -1339,7 +1339,7 @@
     <value>Revisioita ei voitu vertailla</value>
   </data>
   <data name="IssueCreateRepository" xml:space="preserve">
-    <value>Tietovarastoa ei voitu luoda</value>
+    <value>Arkistoa ei voitu luoda</value>
   </data>
   <data name="IssueDraftStorage" xml:space="preserve">
     <value>Luonnostallennus ei ole käytettävissä</value>
@@ -1354,13 +1354,13 @@
     <value>Git ei ole käytettävissä</value>
   </data>
   <data name="IssueInitializeRepository" xml:space="preserve">
-    <value>Tietovarastoa ei voitu alustaa</value>
+    <value>Arkistoa ei voitu alustaa</value>
   </data>
   <data name="IssueInspectStash" xml:space="preserve">
     <value>Stashia ei voitu tarkastella</value>
   </data>
   <data name="IssueOpenRepository" xml:space="preserve">
-    <value>Tietovarastoa ei voitu avata</value>
+    <value>Arkistoa ei voitu avata</value>
   </data>
   <data name="IssueOperationCanceled" xml:space="preserve">
     <value>Git-toiminto peruttiin</value>

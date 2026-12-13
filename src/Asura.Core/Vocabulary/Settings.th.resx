@@ -574,7 +574,7 @@
     <value>สีตัวอักษร</value>
   </data>
   <data name="AppearanceGlassPanelsLabel" xml:space="preserve">
-    <value>แผงแบบกระจก</value>
+    <value>พาเนลแบบกระจก</value>
   </data>
   <data name="AppearanceImportDialogTitle" xml:space="preserve">
     <value>นำเข้ารูปลักษณ์</value>
@@ -583,7 +583,7 @@
     <value>ซ้าย</value>
   </data>
   <data name="AppearanceLetDesktopShowThroughDescription" xml:space="preserve">
-    <value>ให้มองเห็นเดสก์ท็อปทะลุผ่านแผงต่าง ๆ ด้วย ไม่ใช่แค่แถบด้านข้างและแถบชื่อเรื่อง</value>
+    <value>ให้มองเห็นเดสก์ท็อปทะลุผ่านพาเนลต่าง ๆ ด้วย ไม่ใช่แค่แถบด้านข้างและแถบชื่อเรื่อง</value>
   </data>
   <data name="AppearanceLightText" xml:space="preserve">
     <value>สว่าง</value>
@@ -637,7 +637,7 @@
     <value>ความหนาแน่นปกติ</value>
   </data>
   <data name="AppearanceOffLeavesMaterialsOwnDescription" xml:space="preserve">
-    <value>เมื่อปิด จะคงความโปร่งแสงเดิมของพื้นผิวไว้ เมื่อเปิด จะระบายสีหน้าต่างทับลงไป: ค่าที่ต่ำลงจะทำให้มองเห็นเดสก์ท็อปทะลุได้มากขึ้น ส่วนค่าสูงสุดจะดูเหมือนกรอบรอบแผงมากกว่ากระจก</value>
+    <value>เมื่อปิด จะคงความโปร่งแสงเดิมของพื้นผิวไว้ เมื่อเปิด จะระบายสีหน้าต่างทับลงไป: ค่าที่ต่ำลงจะทำให้มองเห็นเดสก์ท็อปทะลุได้มากขึ้น ส่วนค่าสูงสุดจะดูเหมือนกรอบรอบพาเนลมากกว่ากระจก</value>
   </data>
   <data name="AppearanceOpacityClear" xml:space="preserve">
     <value>ใส</value>
@@ -793,7 +793,7 @@
     <value>แสดงแถบแท็บ</value>
   </data>
   <data name="AppearanceShowWorkspacesPanelLabel" xml:space="preserve">
-    <value>แสดงแผงพื้นที่ทำงาน</value>
+    <value>แสดงพาเนลพื้นที่ทำงาน</value>
   </data>
   <data name="AppearanceSizeLabel" xml:space="preserve">
     <value>ขนาด</value>
@@ -904,13 +904,13 @@
     <value>แหล่งที่มาของสีเน้นอินเทอร์เฟซ</value>
   </data>
   <data name="AppearanceWhereTabStripSitsDescription" xml:space="preserve">
-    <value>ตำแหน่งของแถบแท็บ รวมถึงการจัดวางแผงพื้นที่ทำงาน</value>
+    <value>ตำแหน่งของแถบแท็บ รวมถึงการจัดวางพาเนลพื้นที่ทำงาน</value>
   </data>
   <data name="AppearanceWhereTabStripSitsDescription2" xml:space="preserve">
     <value>ตำแหน่งของแถบแท็บ</value>
   </data>
   <data name="AppearanceWhichEdgeWorkspacesPanelDescription" xml:space="preserve">
-    <value>ขอบด้านที่วางแผงพื้นที่ทำงาน</value>
+    <value>ขอบด้านที่วางพาเนลพื้นที่ทำงาน</value>
   </data>
   <data name="AppearanceWhichSystemsLookMatchDescription" xml:space="preserve">
     <value>สไตล์ระบบที่ต้องการอิงตาม ทั้งปุ่มควบคุมหน้าต่าง รัศมีมุม และความหนาแน่น</value>
@@ -919,13 +919,13 @@
     <value>มุมหน้าต่าง ความหนาแน่น และพฤติกรรมของอินเทอร์เฟซ</value>
   </data>
   <data name="AppearanceWorkspacesPanelOnLeftAccessibleName" xml:space="preserve">
-    <value>แผงพื้นที่ทำงานอยู่ด้านซ้าย</value>
+    <value>พาเนลพื้นที่ทำงานอยู่ด้านซ้าย</value>
   </data>
   <data name="AppearanceWorkspacesPanelOnRightAccessibleName" xml:space="preserve">
-    <value>แผงพื้นที่ทำงานอยู่ด้านขวา</value>
+    <value>พาเนลพื้นที่ทำงานอยู่ด้านขวา</value>
   </data>
   <data name="AppearanceWorkspacesPanelPlacementLabel" xml:space="preserve">
-    <value>ตำแหน่งแผงพื้นที่ทำงาน</value>
+    <value>ตำแหน่งพาเนลพื้นที่ทำงาน</value>
   </data>
   <data name="ArtifactCount" xml:space="preserve">
     <value>{count, plural, other {# อาร์ติแฟกต์}}</value>
@@ -982,7 +982,7 @@
     <value>ล้างคุกกี้</value>
   </data>
   <data name="BrowserClearCookiesHTTPAuthenticationDescription" xml:space="preserve">
-    <value>ล้างเฉพาะคุกกี้หรือการยืนยันตัวตน HTTP ของโปรไฟล์ที่เลือก หากต้องการรีเซ็ตข้อมูลทั้งหมด ให้ปิดแผงเบราว์เซอร์ทั้งหมดที่ใช้โปรไฟล์นี้ก่อน ระบบจะบล็อกการดาวน์โหลด และการล้างข้อมูลจะไม่แตะต้องไฟล์ของคุณ</value>
+    <value>ล้างเฉพาะคุกกี้หรือการยืนยันตัวตน HTTP ของโปรไฟล์ที่เลือก หากต้องการรีเซ็ตข้อมูลทั้งหมด ให้ปิดพาเนลเบราว์เซอร์ทั้งหมดที่ใช้โปรไฟล์นี้ก่อน ระบบจะบล็อกการดาวน์โหลด และการล้างข้อมูลจะไม่แตะต้องไฟล์ของคุณ</value>
   </data>
   <data name="BrowserClearCookiesSelectedBrowserProfileAccessibleName" xml:space="preserve">
     <value>ล้างคุกกี้สำหรับโปรไฟล์เบราว์เซอร์ที่เลือก</value>
@@ -1033,7 +1033,7 @@
     <value>ละทิ้งการเปลี่ยนแปลงการยืนยันตัวตน HTTP หรือไม่?</value>
   </data>
   <data name="BrowserDiscardedWhenPanelClosesTooltip" xml:space="preserve">
-    <value>ละทิ้งเมื่อปิดแผงของโปรไฟล์</value>
+    <value>ละทิ้งเมื่อปิดพาเนลของโปรไฟล์</value>
   </data>
   <data name="BrowserEnableProfileAccessibleName" xml:space="preserve">
     <value>เปิดใช้โปรไฟล์เบราว์เซอร์ {name}</value>
@@ -1048,7 +1048,7 @@
     <value>เก็บรักษาไว้ระหว่างการใช้งาน และเข้ารหัสเมื่อออกจาก Asura</value>
   </data>
   <data name="BrowserLeavePasswordEmptyKeepText" xml:space="preserve">
-    <value>เว้นรหัสผ่านว่างไว้เพื่อใช้รหัสผ่านที่จัดเก็บไว้เดิม โปรไฟล์ในตัวไม่สามารถจัดเก็บการยืนยันตัวตนได้ แผงเบราว์เซอร์ที่เปิดอยู่จะคงการตั้งค่าโปรไฟล์ตอนเริ่มต้นไว้จนกว่าจะปิด</value>
+    <value>เว้นรหัสผ่านว่างไว้เพื่อใช้รหัสผ่านที่จัดเก็บไว้เดิม โปรไฟล์ในตัวไม่สามารถจัดเก็บการยืนยันตัวตนได้ พาเนลเบราว์เซอร์ที่เปิดอยู่จะคงการตั้งค่าโปรไฟล์ตอนเริ่มต้นไว้จนกว่าจะปิด</value>
   </data>
   <data name="BrowserManageBrowserProfilesPersistentDescription" xml:space="preserve">
     <value>จัดการโปรไฟล์เบราว์เซอร์ โปรไฟล์ถาวรจะเก็บคุกกี้ พื้นที่จัดเก็บของเว็บไซต์ แคช และประวัติไว้ในที่เก็บข้อมูลที่เข้ารหัสระหว่างการใช้งาน คำขออนุญาตและการดาวน์โหลดจะถูกบล็อก</value>
@@ -1069,7 +1069,7 @@
     <value>Operations</value>
   </data>
   <data name="BrowserPersistentProfilesEncryptedWhenDescription" xml:space="preserve">
-    <value>โปรไฟล์ถาวรจะถูกเข้ารหัสเมื่อออกจาก Asura และกู้คืนในครั้งถัดไปที่เปิด ส่วนโปรไฟล์ส่วนตัวจะถูกละทิ้งเมื่อปิดแผง เลือกโปรไฟล์เพื่อจัดการการยืนยันตัวตนและข้อมูลที่บันทึกไว้ด้านล่าง</value>
+    <value>โปรไฟล์ถาวรจะถูกเข้ารหัสเมื่อออกจาก Asura และกู้คืนในครั้งถัดไปที่เปิด ส่วนโปรไฟล์ส่วนตัวจะถูกละทิ้งเมื่อปิดพาเนล เลือกโปรไฟล์เพื่อจัดการการยืนยันตัวตนและข้อมูลที่บันทึกไว้ด้านล่าง</value>
   </data>
   <data name="BrowserPersistentProfilesKeepCookiesDescription" xml:space="preserve">
     <value>โปรไฟล์ถาวรจะเก็บคุกกี้ พื้นที่จัดเก็บของเว็บไซต์ แคช และประวัติไว้ในที่เก็บข้อมูลที่เข้ารหัสระหว่างการใช้งาน คำขออนุญาตและการดาวน์โหลดจะถูกบล็อก</value>
@@ -1108,10 +1108,10 @@
     <value>Scheme</value>
   </data>
   <data name="BrowserUsedNewBrowserPanelsDescription" xml:space="preserve">
-    <value>ใช้โดยแผงเบราว์เซอร์ใหม่ หากปิดใช้งานหรือไม่มีอยู่ แผงจะแจ้งให้ทราบแทนการใช้โปรไฟล์อื่น</value>
+    <value>ใช้โดยพาเนลเบราว์เซอร์ใหม่ หากปิดใช้งานหรือไม่มีอยู่ พาเนลจะแจ้งให้ทราบแทนการใช้โปรไฟล์อื่น</value>
   </data>
   <data name="BrowserWhetherBrowserPanelsUseDescription" xml:space="preserve">
-    <value>กำหนดให้แผงเบราว์เซอร์ที่ใช้โปรไฟล์เริ่มต้นในตัวแชร์เซสชันเดียวกันข้ามพื้นที่ทำงาน หรือแยกเซสชันสำหรับแต่ละพื้นที่ทำงาน</value>
+    <value>กำหนดให้พาเนลเบราว์เซอร์ที่ใช้โปรไฟล์เริ่มต้นในตัวแชร์เซสชันเดียวกันข้ามพื้นที่ทำงาน หรือแยกเซสชันสำหรับแต่ละพื้นที่ทำงาน</value>
   </data>
   <data name="ClearedSnapshots" xml:space="preserve">
     <value>{count, plural, other {ล้างสแนปช็อต # รายการแล้ว}}</value>
@@ -1165,7 +1165,7 @@
     <value>การเชื่อมต่อที่บันทึกไว้</value>
   </data>
   <data name="ConnectionsSharedAllWorkspacesAnyDescription" xml:space="preserve">
-    <value>ใช้ร่วมกันในทุกพื้นที่ทำงาน: พื้นที่ทำงานใดก็สามารถเปิดได้ในแท็บหรือแผง</value>
+    <value>ใช้ร่วมกันในทุกพื้นที่ทำงาน: พื้นที่ทำงานใดก็สามารถเปิดได้ในแท็บหรือพาเนล</value>
   </data>
   <data name="ConnectionsTheseKeepConnectionsOnlyDescription" xml:space="preserve">
     <value>พื้นที่ทำงานเหล่านี้เก็บการเชื่อมต่อของตัวเองไว้ เปิดการตั้งค่าของพื้นที่ทำงานเพื่อดูรายการ</value>
@@ -1519,7 +1519,7 @@
     <value>การแจ้งเตือน</value>
   </data>
   <data name="NavPanelsText" xml:space="preserve">
-    <value>แผง</value>
+    <value>พาเนล</value>
   </data>
   <data name="NavQuickTerminalLabel" xml:space="preserve">
     <value>เทอร์มินัลด่วน</value>
@@ -1558,7 +1558,7 @@
     <value>การรันเอเจนต์ล้มเหลว</value>
   </data>
   <data name="NotificationsAgentRunFinishesFailsDescription" xml:space="preserve">
-    <value>การรันเอเจนต์ที่เสร็จสิ้นหรือล้มเหลวในขณะที่แผงของเอเจนต์ไม่ได้อยู่ในสายตา</value>
+    <value>การรันของเอเจนต์ที่เสร็จสิ้นหรือล้มเหลวในขณะที่พาเนลของเอเจนต์ไม่ได้อยู่ในสายตา</value>
   </data>
   <data name="NotificationsAgentRunNotificationsAccessibleName" xml:space="preserve">
     <value>การแจ้งเตือนการรันเอเจนต์</value>
@@ -2185,7 +2185,7 @@
     <value>โมดอล</value>
   </data>
   <data name="ShortcutContextPanel" xml:space="preserve">
-    <value>แผง</value>
+    <value>พาเนล</value>
   </data>
   <data name="ShortcutContextQuickTerminal" xml:space="preserve">
     <value>เทอร์มินัลด่วน</value>
@@ -2209,34 +2209,34 @@
     <value>หน้าต่างแอปพลิเคชัน</value>
   </data>
   <data name="ShortcutOwnerBrowserReload" xml:space="preserve">
-    <value>โหลดหน้าซ้ำในแผงเบราว์เซอร์</value>
+    <value>โหลดหน้าซ้ำในพาเนลเบราว์เซอร์</value>
   </data>
   <data name="ShortcutOwnerCharacterViewer" xml:space="preserve">
     <value>ตัวแสดงอักขระ</value>
   </data>
   <data name="ShortcutOwnerDatabaseAddRow" xml:space="preserve">
-    <value>เพิ่มแถวในแผงฐานข้อมูล</value>
+    <value>เพิ่มแถวในพาเนลฐานข้อมูล</value>
   </data>
   <data name="ShortcutOwnerDatabaseCellEditor" xml:space="preserve">
-    <value>เปิดตัวแก้ไขเซลล์… ในแผงฐานข้อมูล</value>
+    <value>เปิดตัวแก้ไขเซลล์… ในพาเนลฐานข้อมูล</value>
   </data>
   <data name="ShortcutOwnerDatabaseCopyCell" xml:space="preserve">
-    <value>คัดลอกค่าเซลล์ในแผงฐานข้อมูล</value>
+    <value>คัดลอกค่าเซลล์ในพาเนลฐานข้อมูล</value>
   </data>
   <data name="ShortcutOwnerDatabaseRefresh" xml:space="preserve">
-    <value>รีเฟรชในแผงฐานข้อมูล</value>
+    <value>รีเฟรชในพาเนลฐานข้อมูล</value>
   </data>
   <data name="ShortcutOwnerDock" xml:space="preserve">
     <value>แสดงหรือซ่อน Dock</value>
   </data>
   <data name="ShortcutOwnerFilesMoveToTrash" xml:space="preserve">
-    <value>ย้ายไปที่ถังขยะในแผงไฟล์</value>
+    <value>ย้ายไปที่ถังขยะในพาเนลไฟล์</value>
   </data>
   <data name="ShortcutOwnerFilesNewFolder" xml:space="preserve">
-    <value>โฟลเดอร์ใหม่… ในแผงไฟล์</value>
+    <value>โฟลเดอร์ใหม่… ในพาเนลไฟล์</value>
   </data>
   <data name="ShortcutOwnerFilesOpen" xml:space="preserve">
-    <value>เปิดในแผงไฟล์</value>
+    <value>เปิดในพาเนลไฟล์</value>
   </data>
   <data name="ShortcutOwnerFocusDock" xml:space="preserve">
     <value>ย้ายโฟกัสไปที่ Dock</value>
@@ -2572,7 +2572,7 @@
     <value>กำลังโหลดรายละเอียดแคชและบันทึก…</value>
   </data>
   <data name="StorageLogsDescription" xml:space="preserve">
-    <value>บันทึกที่จัดเก็บไว้จากการทำงานครั้งก่อนๆ ของ Asura Asura เวอร์ชันนี้ไม่ได้เก็บบันทึกของการทำงานปัจจุบัน</value>
+    <value>บันทึกที่จัดเก็บไว้จากการรันครั้งก่อนๆ ของ Asura Asura เวอร์ชันนี้ไม่ได้เก็บบันทึกของการรันปัจจุบัน</value>
   </data>
   <data name="StorageLogsTitle" xml:space="preserve">
     <value>บันทึกแอปพลิเคชันที่ไม่ได้ใช้งาน</value>
@@ -2641,7 +2641,7 @@
     <value>ความเข้ากันได้</value>
   </data>
   <data name="TerminalConnectionStartupSettingsLiveText" xml:space="preserve">
-    <value>การตั้งค่าเริ่มต้นของการเชื่อมต่อจะอยู่กับแต่ละการเชื่อมต่อที่บันทึกไว้หรือแผงหน้าจอที่บันทึกไว้ โปรไฟล์นี้ควบคุมเฉพาะพฤติกรรมและการแสดงผลของเทอร์มินัลเท่านั้น</value>
+    <value>การตั้งค่าเริ่มต้นของการเชื่อมต่อจะอยู่กับแต่ละการเชื่อมต่อที่บันทึกไว้หรือพาเนลหน้าจอที่บันทึกไว้ โปรไฟล์นี้ควบคุมเฉพาะพฤติกรรมและการแสดงผลของเทอร์มินัลเท่านั้น</value>
   </data>
   <data name="TerminalContinuityHeading" xml:space="preserve">
     <value>ความต่อเนื่อง</value>
@@ -2686,7 +2686,7 @@
     <value>มัลติเพล็กซ์เทอร์มินัล SSH</value>
   </data>
   <data name="TerminalNewSSHTerminalsUseDescription" xml:space="preserve">
-    <value>เทอร์มินัล SSH ใหม่จะใช้เซสชัน tmux ที่จัดการโดยแอป โดยมี GNU Screen เป็นตัวสำรอง การตัดการเชื่อมต่อหรือปิด Asura จะยังคงรักษาเซสชันไว้ การปิดแผง แท็บ หรือพื้นที่ทำงานโดยตรงจะสิ้นสุดเซสชัน</value>
+    <value>เทอร์มินัล SSH ใหม่จะใช้เซสชัน tmux ที่จัดการโดยแอป โดยมี GNU Screen เป็นตัวสำรอง การตัดการเชื่อมต่อหรือปิด Asura จะยังคงรักษาเซสชันไว้ การปิดพาเนล แท็บ หรือพื้นที่ทำงานโดยตรงจะสิ้นสุดเซสชัน</value>
   </data>
   <data name="TerminalNoManagedRemoteSessionsText" xml:space="preserve">
     <value>ไม่มีเซสชันระยะไกลที่มีการจัดการ</value>
@@ -2713,7 +2713,7 @@
     <value>รูปแบบเวลา</value>
   </data>
   <data name="TipAddPanel" xml:space="preserve">
-    <value>เพิ่มแผง</value>
+    <value>เพิ่มพาเนล</value>
   </data>
   <data name="TipCloseTab" xml:space="preserve">
     <value>ปิดแท็บ</value>
@@ -2725,7 +2725,7 @@
     <value>รันคำสั่ง</value>
   </data>
   <data name="TipToggleAgentPanel" xml:space="preserve">
-    <value>แสดงหรือซ่อนแผงเอเจนต์</value>
+    <value>แสดงหรือซ่อนพาเนลเอเจนต์</value>
   </data>
   <data name="TwelveHour" xml:space="preserve">
     <value>12 ชั่วโมง</value>
@@ -2902,7 +2902,7 @@
     <value>{name} มีการตั้งค่าเครือข่ายของตัวเอง</value>
   </data>
   <data name="WorkspacesReopenTabsPanelsConnectionsDescription" xml:space="preserve">
-    <value>เปิดแท็บ แผง การเชื่อมต่อ และตำแหน่งจากเซสชันก่อนหน้าขึ้นมาใหม่</value>
+    <value>เปิดแท็บ พาเนล การเชื่อมต่อ และตำแหน่งจากเซสชันก่อนหน้าขึ้นมาใหม่</value>
   </data>
   <data name="WorkspacesRestoreSavedScreenJustDeletedHelpText" xml:space="preserve">
     <value>กู้คืนหน้าจอที่บันทึกไว้ที่คุณเพิ่งลบ</value>

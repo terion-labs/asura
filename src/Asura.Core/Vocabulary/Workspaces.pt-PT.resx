@@ -46,7 +46,7 @@
     <value>Ligações</value>
   </data>
   <data name="AddPanelLauncher" xml:space="preserve">
-    <value>Lançador</value>
+    <value>Iniciador</value>
   </data>
   <data name="AddPanelNeedsTabBrowser" xml:space="preserve">
     <value>Abra um espaço de trabalho ou ligação antes de adicionar um painel Navegador.</value>
@@ -115,10 +115,10 @@
     <value>Este espaço de trabalho tem o seu próprio fornecedor, modelo, instruções e permissões de ferramentas.</value>
   </data>
   <data name="AutoSaveNotReady" xml:space="preserve">
-    <value>A disposição do espaço de trabalho ainda não está pronta para ser guardada. Aguarde que os painéis terminem de abrir e tente novamente.</value>
+    <value>O esquema do espaço de trabalho ainda não está pronto para ser guardado. Aguarde que os painéis terminem de abrir e tente novamente.</value>
   </data>
   <data name="AutoSaveSecretStoreLocked" xml:space="preserve">
-    <value>A disposição do espaço de trabalho não foi guardada porque não foi possível proteger uma ligação à base de dados. Desbloqueie o {store} ou restaure a ligação e tente novamente. O espaço de trabalho anterior mantém-se inalterado.</value>
+    <value>O esquema do espaço de trabalho não foi guardado porque não foi possível proteger uma ligação à base de dados. Desbloqueie o {store} ou restaure a ligação e tente novamente. O espaço de trabalho anterior mantém-se inalterado.</value>
   </data>
   <data name="BrowserProfileDescription" xml:space="preserve">
     <value>Partilhe cookies e armazenamento de sites com outros espaços de trabalho nesta sessão da aplicação ou mantenha este espaço de trabalho isolado.</value>
@@ -154,7 +154,7 @@
     <value>Esta alteração quebraria o ecrã guardado «{screen}». Altere o ecrã primeiro e volte a guardar o esquema.</value>
   </data>
   <data name="CatalogWorkspaceDependencyMissing" xml:space="preserve">
-    <value>{kind, select, connection {O espaço de trabalho utiliza uma ligação que já não existe. Escolha outra ligação ou remova-a do espaço de trabalho.} screen {O espaço de trabalho utiliza um ecrã guardado que já não existe. Escolha outro ecrã guardado ou remova-o do espaço de trabalho.} layout {O espaço de trabalho utiliza uma disposição que já não existe. Escolha outra disposição ou remova-a do espaço de trabalho.} fileProvider {O espaço de trabalho utiliza um fornecedor de ficheiros que já não existe. Escolha outro fornecedor de ficheiros ou remova-o do espaço de trabalho.} other {O espaço de trabalho utiliza algo que já não existe. Remova-o do espaço de trabalho.}}</value>
+    <value>{kind, select, connection {O espaço de trabalho utiliza uma ligação que já não existe. Escolha outra ligação ou remova-a do espaço de trabalho.} screen {O espaço de trabalho utiliza um ecrã guardado que já não existe. Escolha outro ecrã guardado ou remova-o do espaço de trabalho.} layout {O espaço de trabalho utiliza um esquema que já não existe. Escolha outro esquema ou remova-o do espaço de trabalho.} fileProvider {O espaço de trabalho utiliza um fornecedor de ficheiros que já não existe. Escolha outro fornecedor de ficheiros ou remova-o do espaço de trabalho.} other {O espaço de trabalho utiliza algo que já não existe. Remova-o do espaço de trabalho.}}</value>
   </data>
   <data name="CatalogWorkspaceGoneNothingAdded" xml:space="preserve">
     <value>Esse espaço de trabalho já não existe, pelo que não é possível adicionar-lhe nada.</value>
@@ -430,7 +430,7 @@
     <value>IA</value>
   </data>
   <data name="EditorAppearanceDescription" xml:space="preserve">
-    <value>Como este espaço de trabalho é identificado — no respetivo separador, na barra lateral e no lançador.</value>
+    <value>Como este espaço de trabalho é identificado — no respetivo separador, na barra lateral e no iniciador.</value>
   </data>
   <data name="EditorAppearanceHeading" xml:space="preserve">
     <value>Aspeto</value>
@@ -520,7 +520,7 @@
     <value>Descrição do espaço de trabalho</value>
   </data>
   <data name="EditorDescriptionDescription" xml:space="preserve">
-    <value>Para que serve este espaço de trabalho. Aparece no lançador e nas definições.</value>
+    <value>Para que serve este espaço de trabalho. Aparece no iniciador e nas definições.</value>
   </data>
   <data name="EditorDescriptionWatermark" xml:space="preserve">
     <value>Monitorização de lançamentos da API de produção</value>
@@ -1033,7 +1033,7 @@
     <value>remoção do último separador</value>
   </data>
   <data name="GraphOperationLauncherTabCreation" xml:space="preserve">
-    <value>criação do separador do lançador</value>
+    <value>criação do separador do iniciador</value>
   </data>
   <data name="GraphOperationNamedPanelCreation" xml:space="preserve">
     <value>criação do painel {panel}</value>
@@ -1564,13 +1564,13 @@
     <value>Novo separador</value>
   </data>
   <data name="LayoutGone" xml:space="preserve">
-    <value>Essa disposição já não está disponível. Escolha outra disposição.</value>
+    <value>Esse esquema já não está disponível. Escolha outro esquema.</value>
   </data>
   <data name="LayoutGridSummary" xml:space="preserve">
     <value>Grelha de {columns} × {rows} · {count, plural, one {# painel} other {# painéis}}</value>
   </data>
   <data name="LayoutNameRequired" xml:space="preserve">
-    <value>É necessário um nome para a disposição.</value>
+    <value>É necessário um nome para o esquema.</value>
   </data>
   <data name="LayoutPositionBottom" xml:space="preserve">
     <value>Inferior</value>
@@ -1627,31 +1627,31 @@
     <value>Alguns painéis sobrepõem-se ou ficam fora da grelha. Mova-os ou redimensione-os para que cada um caiba.</value>
   </data>
   <data name="LayoutValid" xml:space="preserve">
-    <value>A disposição é válida.</value>
+    <value>O esquema é válido.</value>
   </data>
   <data name="LayoutValidationGridEmpty" xml:space="preserve">
-    <value>A grelha de uma disposição tem de ter pelo menos uma coluna e uma linha.</value>
+    <value>A grelha de um esquema tem de ter pelo menos uma coluna e uma linha.</value>
   </data>
   <data name="LayoutValidationIdRequired" xml:space="preserve">
-    <value>É necessário um ID de disposição.</value>
+    <value>É necessário um ID de esquema.</value>
   </data>
   <data name="LayoutValidationNoSlots" xml:space="preserve">
-    <value>Uma disposição tem de conter pelo menos um espaço.</value>
+    <value>Um esquema tem de conter pelo menos um espaço.</value>
   </data>
   <data name="LayoutValidationSchemaVersion" xml:space="preserve">
-    <value>A versão do esquema da disposição tem de ser pelo menos um.</value>
+    <value>A versão da estrutura do esquema tem de ser pelo menos um.</value>
   </data>
   <data name="LayoutValidationSlotBounds" xml:space="preserve">
     <value>Os limites de um espaço requerem origens não negativas e extensões positivas.</value>
   </data>
   <data name="LayoutValidationSlotIdsUnique" xml:space="preserve">
-    <value>Os IDs dos espaços da disposição têm de estar presentes e ser únicos.</value>
+    <value>Os IDs dos espaços do esquema têm de estar presentes e ser únicos.</value>
   </data>
   <data name="LayoutValidationSlotMinimumSize" xml:space="preserve">
-    <value>O tamanho mínimo de um espaço da disposição tem de ser finito e positivo.</value>
+    <value>O tamanho mínimo de um espaço do esquema tem de ser finito e positivo.</value>
   </data>
   <data name="LayoutValidationSlotOutsideGrid" xml:space="preserve">
-    <value>Um espaço da disposição estende-se para além da grelha lógica.</value>
+    <value>Um espaço do esquema estende-se para além da grelha lógica.</value>
   </data>
   <data name="LayoutValidationSlotsOverlap" xml:space="preserve">
     <value>Os espaços “{first}” e “{second}” sobrepõem-se.</value>
@@ -1987,7 +1987,7 @@
     <value>Kubernetes</value>
   </data>
   <data name="MenuLayoutDesignerEllipsis" xml:space="preserve">
-    <value>Criador de disposições…</value>
+    <value>Criador de esquemas…</value>
   </data>
   <data name="MenuLockWorktreeEllipsis" xml:space="preserve">
     <value>Bloquear worktree…</value>
@@ -2194,7 +2194,7 @@
     <value>Guardar patch…</value>
   </data>
   <data name="MenuSaveWorkspaceLayout" xml:space="preserve">
-    <value>Guardar disposição do espaço de trabalho</value>
+    <value>Guardar esquema do espaço de trabalho</value>
   </data>
   <data name="MenuSearchInPanel" xml:space="preserve">
     <value>Pesquisar no painel</value>

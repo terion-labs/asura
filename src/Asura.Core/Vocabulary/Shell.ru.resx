@@ -91,7 +91,7 @@
     <value>{coverage, select, partial {Остальные проверить не удалось. } other {}}Выход завершит {target, select, it {её} other {их}}.</value>
   </data>
   <data name="CensusUnconfirmed" xml:space="preserve">
-    <value>Asura не смогла подтвердить, что все сессии бездействуют. Выход завершит все ещё работающие сессии.</value>
+    <value>Asura не смогла подтвердить, что все сеансы бездействуют. Выход завершит все ещё работающие сеансы.</value>
   </data>
   <data name="ChartLatest" xml:space="preserve">
     <value>Последнее: {value}</value>
@@ -136,16 +136,16 @@
     <value>Asura не смогла сохранить этот параметр, поэтому продолжит запрашивать подтверждение перед закрытием.</value>
   </data>
   <data name="CloseFailedDeadline" xml:space="preserve">
-    <value>Сессия не закрылась вовремя и всё ещё открыта. Попробуйте закрыть её снова.</value>
+    <value>Сеанс не закрылся вовремя и всё ещё открыт. Попробуйте закрыть его снова.</value>
   </data>
   <data name="CloseFailedSessions" xml:space="preserve">
-    <value>Asura не смогла закрыть сессии, и они всё ещё открыты. Попробуйте закрыть их снова.</value>
+    <value>Asura не смогла закрыть сеансы, и они всё ещё открыты. Попробуйте закрыть их снова.</value>
   </data>
   <data name="CloseFailedUnconfirmed" xml:space="preserve">
-    <value>Asura не смогла подтвердить закрытие всех сессий. Попробуйте закрыть снова.</value>
+    <value>Asura не смогла подтвердить закрытие всех сеансов. Попробуйте закрыть снова.</value>
   </data>
   <data name="CloseNeedsConfirmation" xml:space="preserve">
-    <value>Перед закрытием одной из сессий требуется ваше подтверждение.</value>
+    <value>Перед закрытием одного из сеансов требуется ваше подтверждение.</value>
   </data>
   <data name="ClosedTabNone" xml:space="preserve">
     <value>В этом рабочем пространстве нет закрытых вкладок для повторного открытия.</value>
@@ -217,7 +217,7 @@
     <value>Позиция открытого рабочего пространства должна быть от 0 до 8.</value>
   </data>
   <data name="CommandResourceUnavailable" xml:space="preserve">
-    <value>Asura не смогла завершить эту команду, так как нужный файл или сессия оказались недоступны. Повторите попытку.</value>
+    <value>Asura не смогла завершить эту команду, так как нужный файл или сеанс оказались недоступны. Повторите попытку.</value>
   </data>
   <data name="CommandSplitOrientationUnsupported" xml:space="preserve">
     <value>Эта ориентация разделения не поддерживается.</value>
@@ -352,7 +352,7 @@
     <value>Сейчас: {files}, {size}. Все файлы в этой категории на момент начала очистки будут безвозвратно удалены из собственной папки хранения Asura.</value>
   </data>
   <data name="ConfirmClearArtifactNotice" xml:space="preserve">
-    <value>Сохранённые рабочие пространства, экраны, подключения, секреты, история, снимки восстановления, содержимое терминала, системные данные и активные сессии затронуты не будут.</value>
+    <value>Сохранённые рабочие пространства, экраны, подключения, секреты, история, снимки восстановления, содержимое терминала, системные данные и активные сеансы затронуты не будут.</value>
   </data>
   <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
     <value>Подтвердить очистку кэша приложения Asura</value>
@@ -385,7 +385,7 @@
     <value>Всё равно закрыть</value>
   </data>
   <data name="ConfirmCloseDetail" xml:space="preserve">
-    <value>{sessions, plural, =0 {Закрытие завершит активные сессии. Несохранённые данные могут быть потеряны.} one {Asura не смогла подтвердить, что # сессия бездействует. Закрытие завершит её.} few {Asura не смогла подтвердить, что # сессии бездействуют. Закрытие завершит их.} many {Asura не смогла подтвердить, что # сессий бездействуют. Закрытие завершит их.} other {Asura не смогла подтвердить, что # сессий бездействуют. Закрытие завершит их.}}</value>
+    <value>{sessions, plural, =0 {Закрытие завершит активные сеансы. Несохранённые данные могут быть потеряны.} one {Asura не смогла подтвердить, что # сеанс бездействует. Закрытие завершит его.} few {Asura не смогла подтвердить, что # сеанса бездействуют. Закрытие завершит их.} many {Asura не смогла подтвердить, что # сеансов бездействуют. Закрытие завершит их.} other {Asura не смогла подтвердить, что # сеансов бездействуют. Закрытие завершит их.}}</value>
   </data>
   <data name="ConfirmCloseErrorHeading" xml:space="preserve">
     <value>Не удалось завершить закрытие</value>
@@ -394,10 +394,10 @@
     <value>Закрыть эту панель?</value>
   </data>
   <data name="ConfirmCloseSessionHeading" xml:space="preserve">
-    <value>Закрыть эту сессию?</value>
+    <value>Закрыть этот сеанс?</value>
   </data>
   <data name="ConfirmCloseSessionsHeading" xml:space="preserve">
-    <value>Закрыть активные сессии?</value>
+    <value>Закрыть активные сеансы?</value>
   </data>
   <data name="ConfirmCloseTabHeading" xml:space="preserve">
     <value>Закрыть эту вкладку?</value>
@@ -586,10 +586,10 @@
     <value>Список недавно открытых рабочих пространств, экранов и подключений будет очищен.</value>
   </data>
   <data name="ConfirmHistoryClearHeading" xml:space="preserve">
-    <value>Очистить недавние сессии?</value>
+    <value>Очистить недавние сеансы?</value>
   </data>
   <data name="ConfirmHistoryClearNotice" xml:space="preserve">
-    <value>Это не закроет активные сессии и не удалит сохранённые подключения, экраны или рабочие пространства. Содержимое терминала и команды здесь никогда не хранились.</value>
+    <value>Это не закроет активные сеансы и не удалит сохранённые подключения, экраны или рабочие пространства. Содержимое терминала и команды здесь никогда не хранились.</value>
   </data>
   <data name="ConfirmHistoryResetAccessibleName" xml:space="preserve">
     <value>Подтвердить сброс нечитаемой истории</value>
@@ -598,13 +598,13 @@
     <value>Сбросить историю</value>
   </data>
   <data name="ConfirmHistoryResetDetail" xml:space="preserve">
-    <value>Asura не смогла прочитать сохранённую историю сессий. Сброс удалит её полностью, включая повреждённые записи, чтобы начать историю с чистого листа.</value>
+    <value>Asura не смогла прочитать сохранённую историю сеансов. Сброс удалит её полностью, включая повреждённые записи, чтобы начать историю с чистого листа.</value>
   </data>
   <data name="ConfirmHistoryResetHeading" xml:space="preserve">
     <value>Сбросить нечитаемую историю?</value>
   </data>
   <data name="ConfirmHistoryResetNotice" xml:space="preserve">
-    <value>Это не закроет активные сессии и не удалит сохранённые подключения, экраны или рабочие пространства. Ограничиться показанными записями нельзя, так как повреждённые записи невозможно отобразить.</value>
+    <value>Это не закроет активные сеансы и не удалит сохранённые подключения, экраны или рабочие пространства. Ограничиться показанными записями нельзя, так как повреждённые записи невозможно отобразить.</value>
   </data>
   <data name="ConfirmHistoryRetentionAccessibleName" xml:space="preserve">
     <value>Подтвердить изменение срока хранения истории</value>
@@ -613,13 +613,13 @@
     <value>Применить более строгий срок хранения истории?</value>
   </data>
   <data name="ConfirmHistoryRetentionNotice" xml:space="preserve">
-    <value>История за пределами нового лимита будет удалена сразу без возможности восстановления. Активные сессии останутся открытыми, а сохранённые подключения, экраны и рабочие пространства не изменятся.</value>
+    <value>История за пределами нового лимита будет удалена сразу без возможности восстановления. Активные сеансы останутся открытыми, а сохранённые подключения, экраны и рабочие пространства не изменятся.</value>
   </data>
   <data name="ConfirmKeepEditingAccessibleName" xml:space="preserve">
     <value>Продолжить редактирование</value>
   </data>
   <data name="ConfirmQuitAccessibleName" xml:space="preserve">
-    <value>Выйти из Asura и завершить запущенные сессии</value>
+    <value>Выйти из Asura и завершить запущенные сеансы</value>
   </data>
   <data name="ConfirmQuitButton" xml:space="preserve">
     <value>Выйти</value>
@@ -640,7 +640,7 @@
     <value>Очистить сохранённые данные восстановления после сбоя?</value>
   </data>
   <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
-    <value>Сохранённые подключения, экраны, рабочие пространства, секреты, история сессий, активные сессии и снимок восстановления текущего запуска затронуты не будут.</value>
+    <value>Сохранённые подключения, экраны, рабочие пространства, секреты, история сеансов, активные сеансы и снимок восстановления текущего запуска затронуты не будут.</value>
   </data>
   <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
     <value>Подтвердить пересоздание среды рабочего пространства</value>
@@ -682,7 +682,7 @@
     <value>Подтвердить завершение рабочего пространства</value>
   </data>
   <data name="ConfirmTerminateWorkspaceDetail" xml:space="preserve">
-    <value>{tabs, plural, =0 {Рабочее пространство остановится.} one {Закроется # вкладка, и все запущенные в ней сессии завершатся.} few {Закроются # вкладки, и все запущенные в них сессии завершатся.} many {Закроются # вкладок, и все запущенные в них сессии завершатся.} other {Закроются # вкладок, и все запущенные в них сессии завершатся.}} Рабочее пространство останется на боковой панели, и его можно будет открыть снова.</value>
+    <value>{tabs, plural, =0 {Рабочее пространство остановится.} one {Закроется # вкладка, и все запущенные в ней сеансы завершатся.} few {Закроются # вкладки, и все запущенные в них сеансы завершатся.} many {Закроются # вкладок, и все запущенные в них сеансы завершатся.} other {Закроются # вкладок, и все запущенные в них сеансы завершатся.}} Рабочее пространство останется на боковой панели, и его можно будет открыть снова.</value>
   </data>
   <data name="ConfirmTerminateWorkspaceHeading" xml:space="preserve">
     <value>Завершить «{workspace}»?</value>
@@ -736,7 +736,7 @@
     <value>Asura не смогла проверить этот импорт. Повторите попытку.</value>
   </data>
   <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
-    <value>Это рабочее пространство содержит локальные для устройства сессии баз данных. Их конфиденциальные адреса и учётные данные не импортируются; выберите эти подключения к БД заново после открытия.</value>
+    <value>Это рабочее пространство содержит локальные для устройства сеансы баз данных. Их конфиденциальные адреса и учётные данные не импортируются; выберите эти подключения к БД заново после открытия.</value>
   </data>
   <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
     <value>Файл содержит один и тот же элемент несколько раз.</value>
@@ -763,7 +763,7 @@
     <value>Устаревшую цель базы данных невозможно проверить на безопасность экспорта. Откройте и переподключите эту панель перед экспортом; экспорт не создан.</value>
   </data>
   <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
-    <value>Связанный локальный экран сохранён как отдельный снимок. Его сессии баз данных требуют переподключения, и он больше не отслеживает обновления исходного сохранённого экрана.</value>
+    <value>Связанный локальный экран сохранён как отдельный снимок. Его сеансы баз данных требуют переподключения, и он больше не отслеживает обновления исходного сохранённого экрана.</value>
   </data>
   <data name="DefinitionBundleMcpServerDisabled" xml:space="preserve">
     <value>Импортированный MCP-сервер отключён. Перед включением проверьте его программу, аргументы, секреты и разрешённые инструменты в Настройках.</value>
@@ -1169,10 +1169,10 @@
     <value>Выполняется автоматически: {command}</value>
   </data>
   <data name="DefinitionReviewScreenCopyDetails" xml:space="preserve">
-    <value>Эта импортированная запись использует отдельную копию сохранённого экрана, не связанную с будущими обновлениями исходного экрана. Копия сохраняет собственную политику агента и макет экрана, но локальные сессии баз данных на этом устройстве требуют переподключения; исходный сохранённый экран остаётся без изменений.</value>
+    <value>Эта импортированная запись использует отдельную копию сохранённого экрана, не связанную с будущими обновлениями исходного экрана. Копия сохраняет собственную политику агента и макет экрана, но локальные сеансы баз данных на этом устройстве требуют переподключения; исходный сохранённый экран остаётся без изменений.</value>
   </data>
   <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
-    <value>Эта импортированная запись становится локальным снимком рабочего пространства, не связанным с будущими обновлениями привязанного сохранённого экрана. Локальные сессии баз данных на этом устройстве требуют переподключения; исходный сохранённый экран остаётся без изменений.</value>
+    <value>Эта импортированная запись становится локальным снимком рабочего пространства, не связанным с будущими обновлениями привязанного сохранённого экрана. Локальные сеансы баз данных на этом устройстве требуют переподключения; исходный сохранённый экран остаётся без изменений.</value>
   </data>
   <data name="DefinitionReviewScreenSnapshotHeading" xml:space="preserve">
     <value>Локальный снимок экрана — {workspace} / {screen}</value>
@@ -1397,28 +1397,28 @@
     <value>Asura не удалось сохранить рабочее пространство. Проверьте его параметры и повторите сохранение.</value>
   </data>
   <data name="HistoryChangeAlreadyRunning" xml:space="preserve">
-    <value>Другое изменение истории сессий уже выполняется.</value>
+    <value>Другое изменение истории сеансов уже выполняется.</value>
   </data>
   <data name="HistoryExportCanceled" xml:space="preserve">
-    <value>Экспорт истории сессий отменён.</value>
+    <value>Экспорт истории сеансов отменён.</value>
   </data>
   <data name="HistoryExportCleanupFailed" xml:space="preserve">
-    <value>История сессий не была экспортирована, а в выбранной папке остался временный файл. Удалите его и повторите попытку.</value>
+    <value>История сеансов не была экспортирована, а в выбранной папке остался временный файл. Удалите его и повторите попытку.</value>
   </data>
   <data name="HistoryExportDamaged" xml:space="preserve">
-    <value>Не удалось экспортировать историю сессий, так как одна из записей повреждена.</value>
+    <value>Не удалось экспортировать историю сеансов, так как одна из записей повреждена.</value>
   </data>
   <data name="HistoryExportDone" xml:space="preserve">
-    <value>Экспортировано в «{file}»: {count, plural, =0 {ни одной записи истории сессий} one {# запись истории сессий} few {# записи истории сессий} many {# записей истории сессий} other {# записей истории сессий}}.</value>
+    <value>Экспортировано в «{file}»: {count, plural, =0 {ни одной записи истории сеансов} one {# запись истории сеансов} few {# записи истории сеансов} many {# записей истории сеансов} other {# записей истории сеансов}}.</value>
   </data>
   <data name="HistoryExportFailed" xml:space="preserve">
-    <value>Не удалось экспортировать историю сессий. Выберите другое место назначения и повторите попытку.</value>
+    <value>Не удалось экспортировать историю сеансов. Выберите другое место назначения и повторите попытку.</value>
   </data>
   <data name="HistoryExportLocalOnly" xml:space="preserve">
-    <value>Историю сессий можно экспортировать только в локальный путь файловой системы.</value>
+    <value>Историю сеансов можно экспортировать только в локальный путь файловой системы.</value>
   </data>
   <data name="HistoryExportNothing" xml:space="preserve">
-    <value>Нет истории сессий для экспорта.</value>
+    <value>Нет истории сеансов для экспорта.</value>
   </data>
   <data name="HistoryExportPreparing" xml:space="preserve">
     <value>Подготовка экспорта истории (только метаданные)…</value>
@@ -1427,16 +1427,16 @@
     <value>Экспорт истории содержит только названия, время и аналогичные сведения. Команды и вывод терминала не включаются.</value>
   </data>
   <data name="HistoryExportTooMany" xml:space="preserve">
-    <value>История сессий слишком велика для одного экспорта.</value>
+    <value>История сеансов слишком велика для одного экспорта.</value>
   </data>
   <data name="HistoryExportUnavailable" xml:space="preserve">
-    <value>Экспорт истории сессий недоступен.</value>
+    <value>Экспорт истории сеансов недоступен.</value>
   </data>
   <data name="HistoryFileCleanupFailed" xml:space="preserve">
     <value>Экспорт не завершился, и Asura не удалось удалить временный файл «{file}». Удалите его из выбранной папки и повторите попытку.</value>
   </data>
   <data name="HistoryFileExportCanceled" xml:space="preserve">
-    <value>Экспорт истории сессий был отменён.</value>
+    <value>Экспорт истории сеансов был отменён.</value>
   </data>
   <data name="HistoryFileSaveFailed" xml:space="preserve">
     <value>Asura не удалось сохранить файл истории. Выберите другое расположение и повторите попытку.</value>
@@ -1466,19 +1466,19 @@
     <value>Asura не удалось завершить сохранение недавней истории. Повторите попытку.</value>
   </data>
   <data name="HistoryPersistenceWaitCanceled" xml:space="preserve">
-    <value>Ожидание сохранения недавних сессий было отменено.</value>
+    <value>Ожидание сохранения недавних сеансов было отменено.</value>
   </data>
   <data name="HistoryPickerFileType" xml:space="preserve">
-    <value>История сессий Asura</value>
+    <value>История сеансов Asura</value>
   </data>
   <data name="HistoryReconcileCanceled" xml:space="preserve">
-    <value>Сверка прерванных недавних сессий была отменена.</value>
+    <value>Сверка прерванных недавних сеансов была отменена.</value>
   </data>
   <data name="HistoryReopenAvailable" xml:space="preserve">
     <value>Повторное открытие загружает рабочее пространство или экран в текущем сохранённом виде. В истории хранятся названия и время, а не содержимое экрана.</value>
   </data>
   <data name="HistoryReopenUnavailable" xml:space="preserve">
-    <value>Рабочее пространство или экран, из которого была открыта эта сессия, больше не существует или недоступен на этом компьютере. Подробности остаются здесь для просмотра.</value>
+    <value>Рабочее пространство или экран, из которого был открыт этот сеанс, больше не существует или недоступен на этом компьютере. Подробности остаются здесь для просмотра.</value>
   </data>
   <data name="HistoryResultCountMatched" xml:space="preserve">
     <value>Совпадений: {count, number}</value>
@@ -1496,7 +1496,7 @@
     <value>Хранить не более {entries, number} записей в течение не более {days} дн.</value>
   </data>
   <data name="HistoryRetentionDisabledSummary" xml:space="preserve">
-    <value>История сессий отключена; новые открытые сессии сохраняться не будут.</value>
+    <value>История сеансов отключена; новые открытые сеансы сохраняться не будут.</value>
   </data>
   <data name="HistoryRetentionExtended" xml:space="preserve">
     <value>Расширенный · 500 / 90 дн.</value>
@@ -1514,7 +1514,7 @@
     <value>Хранить не более 1 000 записей в течение до 365 дней.</value>
   </data>
   <data name="HistoryRetentionOffDescription" xml:space="preserve">
-    <value>Не сохранять метаданные сессий. Существующая история удаляется.</value>
+    <value>Не сохранять метаданные сеансов. Существующая история удаляется.</value>
   </data>
   <data name="HistoryRetentionPrivate" xml:space="preserve">
     <value>Приватный · 20 / 7 дн.</value>
@@ -1523,7 +1523,7 @@
     <value>Хранить не более 20 записей в течение до 7 дней.</value>
   </data>
   <data name="HistoryRetentionSaveCanceled" xml:space="preserve">
-    <value>Сохранение настроек срока хранения недавних сессий было отменено.</value>
+    <value>Сохранение настроек срока хранения недавних сеансов было отменено.</value>
   </data>
   <data name="HistoryRetentionSaveFailed" xml:space="preserve">
     <value>Asura не удалось сохранить настройки конфиденциальности истории. Повторите попытку.</value>
@@ -1535,7 +1535,7 @@
     <value>Настройки конфиденциальности истории сохранены; {count, plural, one {удалена # сохранённая запись} few {удалено # сохранённые записи} many {удалено # сохранённых записей} other {удалено # сохранённых записей}}.</value>
   </data>
   <data name="HistoryRetentionSettingsUnavailable" xml:space="preserve">
-    <value>Настройки хранения недавних сессий недоступны.</value>
+    <value>Настройки хранения недавних сеансов недоступны.</value>
   </data>
   <data name="HistoryRetentionStandard" xml:space="preserve">
     <value>Стандартный · 100 / 30 дн.</value>
@@ -1550,10 +1550,10 @@
     <value>Настройки конфиденциальности истории недоступны ({code}).</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura не удалось сохранить список недавних сессий. {reason}</value>
+    <value>Asura не удалось сохранить список недавних сеансов. {reason}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
-    <value>Нет сохранённых сессий, соответствующих запросу «{query}».</value>
+    <value>Нет сохранённых сеансов, соответствующих запросу «{query}».</value>
   </data>
   <data name="HistorySourceConnection" xml:space="preserve">
     <value>Подключение</value>
@@ -1565,19 +1565,19 @@
     <value>Рабочее пространство</value>
   </data>
   <data name="HistoryStatusDisabled" xml:space="preserve">
-    <value>История сессий отключена в локальных настройках конфиденциальности.</value>
+    <value>История сеансов отключена в локальных настройках конфиденциальности.</value>
   </data>
   <data name="HistoryStatusEmpty" xml:space="preserve">
-    <value>Открытые вами сессии будут отображаться здесь без сохранения содержимого терминала и команд.</value>
+    <value>Открытые вами сеансы будут отображаться здесь без сохранения содержимого терминала и команд.</value>
   </data>
   <data name="HistoryStatusListed" xml:space="preserve">
-    <value>Недавние сессии сохраняют только названия, время и аналогичные сведения. Команды и вывод терминала не сохраняются.</value>
+    <value>Недавние сеансы сохраняют только названия, время и аналогичные сведения. Команды и вывод терминала не сохраняются.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Метаданные недавних сессий временно недоступны ({code}).</value>
+    <value>Метаданные недавних сеансов временно недоступны ({code}).</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Метаданные недавних сессий недоступны ({code}).</value>
+    <value>Метаданные недавних сеансов недоступны ({code}).</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>Операция была отменена.</value>
@@ -1643,7 +1643,7 @@
     <value>Добавить подключение…</value>
   </data>
   <data name="LauncherCloseName" xml:space="preserve">
-    <value>Закрыть меню новой вкладки или запуска сессий</value>
+    <value>Закрыть лаунчер новой вкладки или сеанса</value>
   </data>
   <data name="LauncherCloseTooltip" xml:space="preserve">
     <value>Закрыть окно запуска</value>
@@ -1658,13 +1658,13 @@
     <value>Состояние подготовки к работе</value>
   </data>
   <data name="LauncherHistoryFilterHelp" xml:space="preserve">
-    <value>Поиск по названию, источнику, типу, результату или ID сессии.</value>
+    <value>Поиск по названию, источнику, типу, результату или ID сеанса.</value>
   </data>
   <data name="LauncherHistoryFilterName" xml:space="preserve">
-    <value>Фильтровать историю сессий</value>
+    <value>Фильтровать историю сеансов</value>
   </data>
   <data name="LauncherHistoryFilterTooltip" xml:space="preserve">
-    <value>Фильтр по названию, источнику, типу, результату или ID сессии</value>
+    <value>Фильтр по названию, источнику, типу, результату или ID сеанса</value>
   </data>
   <data name="LauncherHistoryFilterWatermark" xml:space="preserve">
     <value>Фильтр истории</value>
@@ -1685,7 +1685,7 @@
     <value>Открыть сохранённый экран «{name}» во вкладке</value>
   </data>
   <data name="LauncherReopenSessionName" xml:space="preserve">
-    <value>Повторно открыть сессию «{title}»</value>
+    <value>Повторно открыть сеанс «{title}»</value>
   </data>
   <data name="LauncherSavedConnectionsHeading" xml:space="preserve">
     <value>Сохранённые подключения</value>
@@ -1697,7 +1697,7 @@
     <value>Сохранённые рабочие пространства</value>
   </data>
   <data name="LauncherSearchName" xml:space="preserve">
-    <value>Поиск по командам, подключениям, экранам, рабочим пространствам и истории сессий</value>
+    <value>Поиск по командам, подключениям, экранам, рабочим пространствам и истории сеансов</value>
   </data>
   <data name="LauncherSearchPrompt" xml:space="preserve">
     <value>Поиск…</value>
@@ -1892,7 +1892,7 @@
     <value>Ожидание вашего ответа</value>
   </data>
   <data name="MainAgentWaitingForApproval" xml:space="preserve">
-    <value>Ожидание подтверждения</value>
+    <value>Ожидание одобрения</value>
   </data>
   <data name="MainAgentWaitingForPermission" xml:space="preserve">
     <value>Ожидание системного разрешения</value>
@@ -2078,7 +2078,7 @@
     <value>Эта панель «Файлы» больше не открыта.</value>
   </data>
   <data name="MainFilesPanelNoSession" xml:space="preserve">
-    <value>У этой панели «Файлы» нет активной сессии для закрытия.</value>
+    <value>У этой панели «Файлы» нет активного сеанса для закрытия.</value>
   </data>
   <data name="MainGitHostConnectionMissing" xml:space="preserve">
     <value>Сохранённое подключение, которое использует это подключение Git, больше не существует. Измените подключение Git и заново выберите его SSH-подключение.</value>

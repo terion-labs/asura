@@ -1387,7 +1387,7 @@
     <value>Yalıtılmış çalışma alanı bağlantıları ana makine paket ağ geçidini kullanmalıdır. Çalışma alanı imajı içinde VPN yazılımı gerekmez.</value>
   </data>
   <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
-    <value>Çalışma alanı VPN acil kesme anahtarı doğrudan yalıtılmış çıkışı geri yükleyemedi.</value>
+    <value>Çalışma alanı VPN ağ kesicisi doğrudan yalıtılmış çıkışı geri yükleyemedi.</value>
   </data>
   <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
     <value>{name}, çalışma alanı paket rotasını kuramadı.</value>
@@ -1450,10 +1450,10 @@
     <value>Rota başarısız olduğunda doğrudan bağlanmak yerine yönlendirilen trafiği engelleyin. Proxy ayarlarını yok sayan programlar durdurulmaz; her işlemin kısıtlanması gerektiğinde çalışma alanını yalıtın.</value>
   </data>
   <data name="NetworkingKillSwitchLabel" xml:space="preserve">
-    <value>Acil kesme anahtarı</value>
+    <value>Ağ kesici</value>
   </data>
   <data name="NetworkingKillSwitchName" xml:space="preserve">
-    <value>Varsayılan acil kesme anahtarı</value>
+    <value>Varsayılan ağ kesici</value>
   </data>
   <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
     <value>Çalışma alanına taşı</value>
@@ -2185,7 +2185,7 @@
     <value>Parola</value>
   </data>
   <data name="TunnelAuthenticationChoiceSshAgent" xml:space="preserve">
-    <value>SSH aracısı</value>
+    <value>SSH ajanı</value>
   </data>
   <data name="TunnelAuthenticationPickerName" xml:space="preserve">
     <value>Tünel kimlik doğrulaması</value>

@@ -37,13 +37,13 @@
     <value>การเรนเดอร์เทอร์มินัลแบบเนทีฟและการเชื่อมต่อกับเชลล์</value>
   </data>
   <data name="ActivePanelNotTerminal" xml:space="preserve">
-    <value>แผงที่ใช้งานอยู่ไม่รองรับการป้อนข้อมูลแบบเทอร์มินัล</value>
+    <value>พาเนลที่ใช้งานอยู่ไม่รองรับการป้อนข้อมูลแบบเทอร์มินัล</value>
   </data>
   <data name="ActivePanelNotTerminalShort" xml:space="preserve">
-    <value>แผงที่ใช้งานอยู่ไม่ใช่เทอร์มินัล</value>
+    <value>พาเนลที่ใช้งานอยู่ไม่ใช่เทอร์มินัล</value>
   </data>
   <data name="AddPanelNoTab" xml:space="preserve">
-    <value>เปิดแท็บพื้นที่ทำงานก่อนเพิ่มแผง</value>
+    <value>เปิดแท็บพื้นที่ทำงานก่อนเพิ่มพาเนล</value>
   </data>
   <data name="AppMenuQuit" xml:space="preserve">
     <value>ออกจาก {app}</value>
@@ -187,7 +187,7 @@
     <value>Kubernetes</value>
   </data>
   <data name="CommandCategoryPanels" xml:space="preserve">
-    <value>แผง</value>
+    <value>พาเนล</value>
   </data>
   <data name="CommandCategoryProcesses" xml:space="preserve">
     <value>โพรเซส</value>
@@ -211,7 +211,7 @@
     <value>พื้นที่ทำงาน</value>
   </data>
   <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
-    <value>ไม่รองรับทิศทางการโฟกัสแผงนี้</value>
+    <value>ไม่รองรับทิศทางการโฟกัสพาเนลนี้</value>
   </data>
   <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
     <value>ตำแหน่งพื้นที่ทำงานที่เปิดอยู่ต้องอยู่ระหว่าง 0 ถึง 8</value>
@@ -262,7 +262,7 @@
     <value>ใช้งานและลบประวัติเอเจนต์ส่วนเกินหรือไม่</value>
   </data>
   <data name="ConfirmAgentRetentionNotice" xml:space="preserve">
-    <value>การสนทนาที่บันทึกไว้และบันทึกกิจกรรมที่อยู่นอกขีดจำกัดใหม่จะถูกลบออกทันที การทำงานที่กำลังดำเนินอยู่จะถูกเก็บไว้ การส่งออกจะไม่รวมพรอมต์หรือเนื้อหาของเครื่องมือ</value>
+    <value>การสนทนาที่บันทึกไว้และบันทึกกิจกรรมที่อยู่นอกขีดจำกัดใหม่จะถูกลบออกทันที การรันที่กำลังดำเนินอยู่จะถูกเก็บไว้ การส่งออกจะไม่รวมพรอมต์หรือเนื้อหาของเครื่องมือ</value>
   </data>
   <data name="ConfirmAgentTabAccessibleName" xml:space="preserve">
     <value>อนุญาตให้เอเจนต์ใช้แท็บที่เปิดอยู่นี้</value>
@@ -307,7 +307,7 @@
     <value>ยกเลิกการละทิ้งการเปลี่ยนแปลง</value>
   </data>
   <data name="ConfirmCancelGitDropStashAccessibleName" xml:space="preserve">
-    <value>ยกเลิกการทิ้ง Stash</value>
+    <value>ยกเลิกการทิ้งสแตช</value>
   </data>
   <data name="ConfirmCancelGitMergeAccessibleName" xml:space="preserve">
     <value>ยกเลิกการ Merge บรานช์</value>
@@ -322,7 +322,7 @@
     <value>ยกเลิกการลบรีโมต</value>
   </data>
   <data name="ConfirmCancelGitTrustAccessibleName" xml:space="preserve">
-    <value>ยกเลิกการเชื่อถือที่เก็บโค้ด</value>
+    <value>ยกเลิกการเชื่อถือรีโพสิทอรี</value>
   </data>
   <data name="ConfirmCancelHistoryClearAccessibleName" xml:space="preserve">
     <value>ยกเลิกการล้างประวัติ</value>
@@ -391,7 +391,7 @@
     <value>ไม่สามารถปิดให้เสร็จสมบูรณ์ได้</value>
   </data>
   <data name="ConfirmClosePanelHeading" xml:space="preserve">
-    <value>ปิดแผงนี้หรือไม่</value>
+    <value>ปิดพาเนลนี้หรือไม่</value>
   </data>
   <data name="ConfirmCloseSessionHeading" xml:space="preserve">
     <value>ปิดเซสชันนี้หรือไม่</value>
@@ -442,7 +442,7 @@
     <value>ละทิ้งการเปลี่ยนแปลงที่ยังไม่ได้บันทึก</value>
   </data>
   <data name="ConfirmDiscardLayoutDetail" xml:space="preserve">
-    <value>การเปลี่ยนแปลงที่ยังไม่ได้บันทึกต่อตารางกริด ขนาดแผง ลำดับ และขนาดต่ำสุดจะสูญหาย</value>
+    <value>การเปลี่ยนแปลงที่ยังไม่ได้บันทึกต่อตารางกริด ขนาดพาเนล ลำดับ และขนาดต่ำสุดจะสูญหาย</value>
   </data>
   <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
     <value>ละทิ้งการเปลี่ยนแปลงเลย์เอาต์หรือไม่</value>
@@ -493,19 +493,19 @@
     <value>Asura ไม่สามารถเลิกทำการละทิ้งการเปลี่ยนแปลงใน working tree ได้</value>
   </data>
   <data name="ConfirmGitDropStashAccessibleName" xml:space="preserve">
-    <value>ยืนยันการทิ้ง Stash</value>
+    <value>ยืนยันการทิ้งสแตช</value>
   </data>
   <data name="ConfirmGitDropStashButton" xml:space="preserve">
-    <value>ทิ้ง Stash</value>
+    <value>ทิ้งสแตช</value>
   </data>
   <data name="ConfirmGitDropStashDetail" xml:space="preserve">
-    <value>“{subject}” จะถูกลบออกจากรายการ Stash โดยไม่ถูกนำไปใช้</value>
+    <value>“{subject}” จะถูกลบออกจากรายการสแตชโดยไม่ถูกนำไปใช้</value>
   </data>
   <data name="ConfirmGitDropStashHeading" xml:space="preserve">
-    <value>ทิ้ง Stash นี้หรือไม่</value>
+    <value>ทิ้งสแตชนี้หรือไม่</value>
   </data>
   <data name="ConfirmGitDropStashNotice" xml:space="preserve">
-    <value>Asura ไม่สามารถเลิกทำการทิ้ง Stash ได้ บันทึกของมันจะคงอยู่จนกว่า Git จะล้างออกเท่านั้น</value>
+    <value>Asura ไม่สามารถเลิกทำการทิ้งสแตชได้ บันทึกของมันจะคงอยู่จนกว่า Git จะล้างออกเท่านั้น</value>
   </data>
   <data name="ConfirmGitMergeAccessibleName" xml:space="preserve">
     <value>ยืนยันการ Merge บรานช์</value>
@@ -556,7 +556,7 @@
     <value>ลบรีโมต</value>
   </data>
   <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
-    <value>รีโมตและบรานช์ที่ติดตามรีโมตจะถูกลบออกจากที่เก็บโค้ดนี้</value>
+    <value>รีโมตและแบรนช์ที่ติดตามรีโมตจะถูกลบออกจากรีโพสิทอรีนี้</value>
   </data>
   <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
     <value>ลบรีโมต “{name}” หรือไม่</value>
@@ -565,19 +565,19 @@
     <value>ไม่มีสิ่งใดบนเซิร์ฟเวอร์รีโมตเองถูกแตะต้อง การเพิ่มรีโมตอีกครั้งจะกู้คืนกลับคืนมาได้</value>
   </data>
   <data name="ConfirmGitTrustAccessibleName" xml:space="preserve">
-    <value>ยืนยันการเชื่อถือที่เก็บโค้ด</value>
+    <value>ยืนยันการเชื่อถือรีโพสิทอรี</value>
   </data>
   <data name="ConfirmGitTrustButton" xml:space="preserve">
-    <value>เชื่อถือที่เก็บโค้ด</value>
+    <value>เชื่อถือรีโพสิทอรี</value>
   </data>
   <data name="ConfirmGitTrustDetail" xml:space="preserve">
     <value>“{path}” เป็นของผู้ใช้อื่นที่ไม่ใช่ผู้ใช้ที่การเชื่อมต่อนี้ลงชื่อเข้าใช้ Git จึงปฏิเสธที่จะเปิด Asura จะรัน git config --global --add safe.directory {path} สำหรับผู้ใช้ที่ลงชื่อเข้าใช้บนเครื่องนั้น</value>
   </data>
   <data name="ConfirmGitTrustHeading" xml:space="preserve">
-    <value>เชื่อถือที่เก็บโค้ดนี้หรือไม่</value>
+    <value>เชื่อถือรีโพสิทอรีนี้หรือไม่</value>
   </data>
   <data name="ConfirmGitTrustNotice" xml:space="preserve">
-    <value>จากนั้น Git จะเชื่อถือการกำหนดค่าภายในของที่เก็บโค้ดนี้ โปรดเชื่อถือเฉพาะที่เก็บโค้ดที่คุณควบคุมเท่านั้น</value>
+    <value>จากนั้น Git จะเชื่อถือการกำหนดค่าภายในของรีโพสิทอรีนี้ โปรดเชื่อถือเฉพาะรีโพสิทอรีที่คุณควบคุมเท่านั้น</value>
   </data>
   <data name="ConfirmHistoryClearAccessibleName" xml:space="preserve">
     <value>ยืนยันการล้างประวัติ</value>
@@ -634,13 +634,13 @@
     <value>ล้างข้อมูลกู้คืน</value>
   </data>
   <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
-    <value>สแนปช็อตสำหรับกู้คืนจากการทำงานครั้งก่อนหน้าจะถูกลบอย่างถาวร</value>
+    <value>สแนปช็อตสำหรับกู้คืนจากการรันครั้งก่อนหน้าจะถูกลบอย่างถาวร</value>
   </data>
   <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
     <value>ล้างข้อมูลกู้คืนเมื่อแอปขัดข้องที่บันทึกไว้หรือไม่</value>
   </data>
   <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
-    <value>การเชื่อมต่อ หน้าจอ พื้นที่ทำงาน ข้อมูลลับ ประวัติเซสชัน เซสชันที่ทำงานอยู่ และสแนปช็อตสำหรับกู้คืนของการทำงานครั้งนี้จะไม่ได้รับผลกระทบ</value>
+    <value>การเชื่อมต่อ หน้าจอ พื้นที่ทำงาน ข้อมูลลับ ประวัติเซสชัน เซสชันที่ทำงานอยู่ และสแนปช็อตสำหรับกู้คืนของการรันครั้งนี้จะไม่ได้รับผลกระทบ</value>
   </data>
   <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
     <value>ยืนยันการสร้างสภาพแวดล้อมพื้นที่ทำงานใหม่</value>
@@ -712,7 +712,7 @@
     <value>แน่ใจหรือไม่</value>
   </data>
   <data name="DatabaseDiscardManyMessage" xml:space="preserve">
-    <value>{count, plural, other {การเปลี่ยนแปลงแถวที่ยังไม่ได้บันทึกในแผงฐานข้อมูล # แผงจะสูญหาย}}</value>
+    <value>{count, plural, other {การเปลี่ยนแปลงแถวที่ยังไม่ได้บันทึกในพาเนลฐานข้อมูล # พาเนลจะสูญหาย}}</value>
   </data>
   <data name="DatabaseDiscardOneMessage" xml:space="preserve">
     <value>การเปลี่ยนแปลงแถวที่ยังไม่ได้บันทึกใน {name} จะสูญหาย</value>
@@ -760,7 +760,7 @@
     <value>โปรไฟล์ Kubernetes ที่นำเข้าถูกปิดใช้งานไว้ และถอดข้อมูลรับรองที่จัดการกับความเชื่อถือไฟล์รันได้ออกแล้ว โปรดตรวจสอบไฟล์ที่เชื่อมโยง บริบทที่ระบุ และตัวช่วยข้อมูลรับรองก่อนเชื่อมต่อ</value>
   </data>
   <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
-    <value>ไม่สามารถตรวจสอบเป้าหมายฐานข้อมูลรุ่นเก่าเพื่อการส่งออกที่ปลอดภัยได้ โปรดเปิดและเชื่อมต่อแผงนั้นใหม่ก่อนส่งออก ไม่มีการสร้างไฟล์ส่งออก</value>
+    <value>ไม่สามารถตรวจสอบเป้าหมายฐานข้อมูลรุ่นเก่าเพื่อการส่งออกที่ปลอดภัยได้ โปรดเปิดและเชื่อมต่อพาเนลนั้นใหม่ก่อนส่งออก ไม่มีการสร้างไฟล์ส่งออก</value>
   </data>
   <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
     <value>หน้าจอภายในเครื่องที่เชื่อมโยงถูกบันทึกแยกเป็นสแนปช็อตต่างหาก เซสชันฐานข้อมูลของหน้าจอนั้นจำเป็นต้องเชื่อมต่อใหม่ และจะไม่ติดตามการอัปเดตของหน้าจอที่บันทึกไว้ต้นฉบับอีกต่อไป</value>
@@ -817,7 +817,7 @@
     <value>Asura ไม่สามารถเตรียมการส่งออกได้ โปรดลองอีกครั้ง</value>
   </data>
   <data name="DefinitionExportReconnectWarning" xml:space="preserve">
-    <value>{count, plural, other {แผงฐานข้อมูลรุ่นเก่า # แผงในการส่งออกนี้จำเป็นต้องเลือกการเชื่อมต่อใหม่อีกครั้ง}} เนื่องจากการเชื่อมต่อที่บันทึกไว้มีข้อมูลรับรองอยู่ การเชื่อมต่อที่บันทึกไว้บนคอมพิวเตอร์เครื่องนี้จะไม่มีการเปลี่ยนแปลง</value>
+    <value>{count, plural, other {พาเนลฐานข้อมูลรุ่นเก่า # พาเนลในการส่งออกนี้จำเป็นต้องเลือกการเชื่อมต่อใหม่อีกครั้ง}} เนื่องจากการเชื่อมต่อที่บันทึกไว้มีข้อมูลรับรองอยู่ การเชื่อมต่อที่บันทึกไว้บนคอมพิวเตอร์เครื่องนี้จะไม่มีการเปลี่ยนแปลง</value>
   </data>
   <data name="DefinitionExportUnwritableValue" xml:space="preserve">
     <value>ชุดการตั้งค่าของคุณมีค่าที่ Asura ไม่สามารถเขียนลงในไฟล์ส่งออกได้</value>
@@ -961,7 +961,7 @@
     <value>ปลอดภัยที่สุด รายการที่คุณมีอยู่แล้วจะไม่ถูกแทนที่เลย</value>
   </data>
   <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
-    <value>ฉันได้ตรวจสอบและเชื่อถือคำสั่ง อิมเมจ การเมานต์โฮสต์ และปลายทางการเชื่อมต่อเหล่านี้ การเปิดพื้นที่ทำงานหรือแผงที่นำเข้าอาจรันโค้ดนี้หรือเชื่อมต่อด้วยการตั้งค่าเหล่านี้</value>
+    <value>ฉันได้ตรวจสอบและเชื่อถือคำสั่ง อิมเมจ การเมานต์โฮสต์ และปลายทางการเชื่อมต่อเหล่านี้ การเปิดพื้นที่ทำงานหรือพาเนลที่นำเข้าอาจรันโค้ดนี้หรือเชื่อมต่อด้วยการตั้งค่าเหล่านี้</value>
   </data>
   <data name="DefinitionImportUnknownFormat" xml:space="preserve">
     <value>ไฟล์ที่เลือกใช้รูปแบบที่ Asura เวอร์ชันนี้ไม่สามารถอ่านได้</value>
@@ -1036,7 +1036,7 @@
     <value>{kind, select, connection {การเชื่อมต่อ} layout {เลย์เอาต์} screen {หน้าจอ} workspace {พื้นที่ทำงาน} theme {ธีม} terminalProfile {โปรไฟล์เทอร์มินัล} keymap {คีย์แมป} fileProvider {ผู้ให้บริการไฟล์} aiProvider {ผู้ให้บริการ AI} mcpServer {เซิร์ฟเวอร์ MCP} browserProfile {โปรไฟล์เบราว์เซอร์} kubernetesConnection {การเชื่อมต่อ Kubernetes} databaseConnection {การเชื่อมต่อฐานข้อมูล} quickTerminal {การตั้งค่า Quick Terminal} route {เส้นทาง} networkSettings {การตั้งค่าเครือข่าย} other {รายการ}}</value>
   </data>
   <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
-    <value>หน้าจอใช้เลย์เอาต์ แผง หรือการเชื่อมต่อที่ไม่พร้อมใช้งาน</value>
+    <value>หน้าจอใช้เลย์เอาต์ พาเนล หรือการเชื่อมต่อที่ไม่พร้อมใช้งาน</value>
   </data>
   <data name="DefinitionItemSettingsConflict" xml:space="preserve">
     <value>การตั้งค่าบางอย่างขัดแย้งกัน โปรดตรวจสอบแล้วบันทึกอีกครั้ง</value>
@@ -1081,7 +1081,7 @@
     <value>การเปิดพื้นที่ทำงานนี้จะบูตโค้ดจากอิมเมจนั้น</value>
   </data>
   <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
-    <value>แผง: {panelId}; การเชื่อมต่อ: {connection}\nปลายทาง: {address}\nการเปิดพื้นที่ทำงานหรือหน้าจอนี้จะโหลดที่อยู่นี้โดยอัตโนมัติ รวมถึงในแท็บเบื้องหลังก่อนที่จะถูกเลือกด้วย</value>
+    <value>พาเนล: {panelId}; การเชื่อมต่อ: {connection}\nปลายทาง: {address}\nการเปิดพื้นที่ทำงานหรือหน้าจอนี้จะโหลดที่อยู่นี้โดยอัตโนมัติ รวมถึงในแท็บเบื้องหลังก่อนที่จะถูกเลือกด้วย</value>
   </data>
   <data name="DefinitionReviewBrowserStartupHeading" xml:space="preserve">
     <value>การเริ่มต้นเบราว์เซอร์ — {owner} / {panel}</value>
@@ -1096,19 +1096,19 @@
     <value>การอ้างอิงข้อมูลรับรองที่เก็บไว้: {reference}</value>
   </data>
   <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
-    <value>เป้าหมาย/ตัวเลือก: {target}\nการเปิดแผงนี้จะเชื่อมต่อโดยอัตโนมัติ การยืนยันตัวตนแบบผสานรวมอาจใช้สิทธิ์บัญชีของคอมพิวเตอร์เครื่องนี้</value>
+    <value>เป้าหมาย/ตัวเลือก: {target}\nการเปิดพาเนลนี้จะเชื่อมต่อโดยอัตโนมัติ การยืนยันตัวตนแบบผสานรวมอาจใช้สิทธิ์บัญชีของคอมพิวเตอร์เครื่องนี้</value>
   </data>
   <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
     <value>การเชื่อมต่อฐานข้อมูลอัตโนมัติ — {owner} / {panel}</value>
   </data>
   <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
-    <value>การเปิดแผงฐานข้อมูลสามารถเชื่อมต่อโดยอัตโนมัติได้ การยืนยันตัวตนแบบผสานรวมจะใช้สิทธิ์บัญชีของคอมพิวเตอร์เครื่องนี้เมื่อกำหนดค่าไว้</value>
+    <value>การเปิดพาเนลฐานข้อมูลสามารถเชื่อมต่อโดยอัตโนมัติได้ การยืนยันตัวตนแบบผสานรวมจะใช้สิทธิ์บัญชีของคอมพิวเตอร์เครื่องนี้เมื่อกำหนดค่าไว้</value>
   </data>
   <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
     <value>การเชื่อมต่อฐานข้อมูล — {name}</value>
   </data>
   <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
-    <value>เป้าหมายที่เป็นความลับเฉพาะเครื่องจะไม่ถูกนำเข้า โปรดเลือกการเชื่อมต่อฐานข้อมูลนี้อีกครั้งหลังจากเปิดพื้นที่ทำงาน แผงที่นำเข้านี้ไม่สามารถเข้าถึงข้อมูลรับรองฐานข้อมูลหรือ SSH ที่เก็บไว้ได้</value>
+    <value>เป้าหมายที่เป็นความลับเฉพาะเครื่องจะไม่ถูกนำเข้า โปรดเลือกการเชื่อมต่อฐานข้อมูลนี้อีกครั้งหลังจากเปิดพื้นที่ทำงาน พาเนลที่นำเข้านี้ไม่สามารถเข้าถึงข้อมูลรับรองฐานข้อมูลหรือ SSH ที่เก็บไว้ได้</value>
   </data>
   <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
     <value>ต้องเชื่อมต่อฐานข้อมูลใหม่ — {owner} / {panel}</value>
@@ -1153,10 +1153,10 @@
     <value>โฮสต์เมานต์ [เขียนได้]: {hostPath} → {guestPath}</value>
   </data>
   <data name="DefinitionReviewPanelStartupDetails" xml:space="preserve">
-    <value>แผง: {panelId}; การเชื่อมต่อ: {connection}\nรันอัตโนมัติ:\n{commands}</value>
+    <value>พาเนล: {panelId}; การเชื่อมต่อ: {connection}\nรันอัตโนมัติ:\n{commands}</value>
   </data>
   <data name="DefinitionReviewPanelStartupHeading" xml:space="preserve">
-    <value>การเริ่มต้นแผง — {owner} / {panel}</value>
+    <value>การเริ่มต้นพาเนล — {owner} / {panel}</value>
   </data>
   <data name="DefinitionReviewRunsLine" xml:space="preserve">
     <value>รันอัตโนมัติ: {command}</value>
@@ -1636,10 +1636,10 @@
     <value>เพิ่มการเชื่อมต่อ…</value>
   </data>
   <data name="LauncherCloseName" xml:space="preserve">
-    <value>ปิดตัวเรียกใช้งานแท็บใหม่หรือเซสชัน</value>
+    <value>ปิดตัวเปิดแท็บใหม่หรือเซสชัน</value>
   </data>
   <data name="LauncherCloseTooltip" xml:space="preserve">
-    <value>ปิดตัวเรียกใช้งาน</value>
+    <value>ปิดตัวเปิด</value>
   </data>
   <data name="LauncherDefaultTerminal" xml:space="preserve">
     <value>เทอร์มินัลเริ่มต้น</value>
@@ -1825,7 +1825,7 @@
     <value>เอเจนต์ใน “{workspace}” หยุดทำงานเนื่องจากเกิดข้อผิดพลาด โปรดเปิดพาเนลเอเจนต์เพื่อดูรายละเอียด</value>
   </data>
   <data name="MainAgentRunFailedTitle" xml:space="preserve">
-    <value>การทำงานของเอเจนต์ล้มเหลว</value>
+    <value>การรันของเอเจนต์ล้มเหลว</value>
   </data>
   <data name="MainAgentRunning" xml:space="preserve">
     <value>กำลังทำงาน</value>
@@ -2149,7 +2149,7 @@
     <value>ประสิทธิภาพลดลง</value>
   </data>
   <data name="MainMcpEnabledForRuns" xml:space="preserve">
-    <value>เปิดใช้งานสำหรับการทำงานใหม่แล้ว</value>
+    <value>เปิดใช้งานสำหรับการรันใหม่แล้ว</value>
   </data>
   <data name="MainMcpFailed" xml:space="preserve">
     <value>ล้มเหลว</value>
@@ -2191,7 +2191,7 @@
     <value>ทดสอบเมื่อ {completed} พบ {discovered}; {enabled}</value>
   </data>
   <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
-    <value>ทดสอบเมื่อ {completed} พบ {discovered}; {enabled} ไม่มีเครื่องมือใดเปิดใช้งานสำหรับการทำงานของเอเจนต์</value>
+    <value>ทดสอบเมื่อ {completed} พบ {discovered}; {enabled} ไม่มีเครื่องมือใดเปิดใช้งานสำหรับการรันของเอเจนต์</value>
   </data>
   <data name="MainMcpTestUnavailable" xml:space="preserve">
     <value>ไม่สามารถทดสอบได้</value>
@@ -2554,7 +2554,7 @@
     <value>ไม่มีผลลัพธ์</value>
   </data>
   <data name="PaletteNoResultsName" xml:space="preserve">
-    <value>การค้นหาในตัวเรียกใช้งานไม่มีผลลัพธ์</value>
+    <value>การค้นหาในตัวเปิดไม่มีผลลัพธ์</value>
   </data>
   <data name="PaletteNoTargets" xml:space="preserve">
     <value>ไม่มีคำสั่งหรือเป้าหมายที่บันทึกไว้ที่พร้อมใช้งาน</value>
@@ -2737,7 +2737,7 @@
     <value>ล้างสแนปช็อต</value>
   </data>
   <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
-    <value>{count, plural, other {สแนปช็อต # รายการจากการทำงานก่อนหน้า 1 ครั้งจะถูกลบอย่างถาวร}}</value>
+    <value>{count, plural, other {สแนปช็อต # รายการจากการรันก่อนหน้า 1 ครั้งจะถูกลบอย่างถาวร}}</value>
   </data>
   <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
     <value>ล้างสแนปช็อตกู้คืนนี้หรือไม่?</value>
@@ -2752,25 +2752,25 @@
     <value>กำลังล้าง{subject, select, run {รายการกู้คืนที่บันทึกไว้} other {ข้อมูลกู้คืนที่บันทึกไว้ทั้งหมด}}…</value>
   </data>
   <data name="RecoveryDescription" xml:space="preserve">
-    <value>ตรวจสอบสแนปช็อตกู้คืนจากการทำงานก่อนหน้า</value>
+    <value>ตรวจสอบสแนปช็อตกู้คืนจากการรันก่อนหน้า</value>
   </data>
   <data name="RecoveryEmptyBody" xml:space="preserve">
-    <value>สแนปช็อตของการทำงานรอบนี้ได้รับการปกป้องไว้ จึงไม่แสดงอยู่ในรายการ</value>
+    <value>สแนปช็อตของการรันรอบนี้ได้รับการปกป้องไว้ จึงไม่แสดงอยู่ในรายการ</value>
   </data>
   <data name="RecoveryEmptyHeading" xml:space="preserve">
     <value>ไม่มีสแนปช็อตจากการทำงานก่อนหน้า</value>
   </data>
   <data name="RecoveryFootnote" xml:space="preserve">
-    <value>Asura เก็บข้อมูลเหล่านี้ไว้เพื่อเปิดงานของคุณขึ้นมาใหม่หลังจากโปรแกรมขัดข้อง สแนปช็อตของการทำงานรอบนี้จะไม่แสดงในรายการ</value>
+    <value>Asura เก็บข้อมูลเหล่านี้ไว้เพื่อเปิดงานของคุณขึ้นมาใหม่หลังจากโปรแกรมขัดข้อง สแนปช็อตของการรันรอบนี้จะไม่แสดงในรายการ</value>
   </data>
   <data name="RecoveryHeading" xml:space="preserve">
     <value>ข้อมูลกู้คืนหลังโปรแกรมขัดข้อง</value>
   </data>
   <data name="RecoveryInventory" xml:space="preserve">
-    <value>{snapshots, plural, other {# สแนปช็อต}} จาก{runs, plural, other {การทำงานก่อนหน้า # ครั้ง}}</value>
+    <value>{snapshots, plural, other {# สแนปช็อต}} จาก{runs, plural, other {การรันก่อนหน้า # ครั้ง}}</value>
   </data>
   <data name="RecoveryInventoryPartial" xml:space="preserve">
-    <value>กำลังแสดง {snapshots, plural, other {# สแนปช็อต}} จาก{runs, plural, other {การทำงานก่อนหน้าล่าสุด # ครั้ง}} โดยข้อมูลกู้คืนที่เก่ากว่ายังคงถูกเก็บไว้</value>
+    <value>กำลังแสดง {snapshots, plural, other {# สแนปช็อต}} จาก{runs, plural, other {การรันก่อนหน้าล่าสุด # ครั้ง}} โดยข้อมูลกู้คืนที่เก่ากว่ายังคงถูกเก็บไว้</value>
   </data>
   <data name="RecoveryLoadFailed" xml:space="preserve">
     <value>Asura ไม่สามารถโหลดรายละเอียดเกี่ยวกับข้อมูลกู้คืนหลังโปรแกรมขัดข้องได้ โปรดลองอีกครั้ง</value>
@@ -2782,7 +2782,7 @@
     <value>ไม่สามารถโหลดสแนปช็อตกู้คืนได้</value>
   </data>
   <data name="RecoveryLoadingBody" xml:space="preserve">
-    <value>สแนปช็อตของการทำงานรอบนี้จะยังคงได้รับการปกป้องไว้ในขณะที่โหลดสแนปช็อตก่อนหน้า</value>
+    <value>สแนปช็อตของการรันรอบนี้จะยังคงได้รับการปกป้องไว้ในขณะที่โหลดสแนปช็อตก่อนหน้า</value>
   </data>
   <data name="RecoveryLoadingHeading" xml:space="preserve">
     <value>กำลังโหลดสแนปช็อตกู้คืน…</value>
@@ -2794,7 +2794,7 @@
     <value>เมทาดาทาการกู้คืนหลังโปรแกรมขัดข้องไม่พร้อมใช้งาน ไม่มีการเปลี่ยนแปลงข้อมูลกู้คืนใด ๆ</value>
   </data>
   <data name="RecoveryNoData" xml:space="preserve">
-    <value>ไม่มีข้อมูลกู้คืนหลังโปรแกรมขัดข้องที่บันทึกไว้จากการทำงานก่อนหน้า</value>
+    <value>ไม่มีข้อมูลกู้คืนหลังโปรแกรมขัดข้องที่บันทึกไว้จากการรันก่อนหน้า</value>
   </data>
   <data name="RecoveryOperationCanceled" xml:space="preserve">
     <value>การดำเนินการเกี่ยวกับข้อมูลกู้คืนถูกยกเลิก</value>

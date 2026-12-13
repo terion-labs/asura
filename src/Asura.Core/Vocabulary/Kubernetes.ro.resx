@@ -112,7 +112,7 @@
     <value>Conectează un cluster Kubernetes</value>
   </data>
   <data name="ConnectSettingsError" xml:space="preserve">
-    <value>Asura nu se poate conecta cu setările Kubernetes ale acestei conexiuni. Editează conexiunea pentru a verifica contextul, datele de autentificare și serverul, apoi reîmprospătează.</value>
+    <value>Asura nu se poate conecta cu setările Kubernetes ale acestei conexiuni. Editează conexiunea pentru a verifica contextul, acreditările și serverul, apoi reîmprospătează.</value>
   </data>
   <data name="ConnectionFailedError" xml:space="preserve">
     <value>Asura nu a putut contacta clusterul. Verifică conexiunea la rețea a spațiului de lucru și adresa clusterului, apoi reîmprospătează.</value>
@@ -481,7 +481,7 @@ Amprentă: {fingerprint}</value>
     <value>Numele bazei de date redirecționate</value>
   </data>
   <data name="ForwardDatabaseNote" xml:space="preserve">
-    <value>Conexiune temporară. Redeschide redirecționarea după repornirea Asura. Datele de autentificare nu sunt salvate.</value>
+    <value>Conexiune temporară. Redeschide redirecționarea după repornirea Asura. Acreditările nu sunt salvate.</value>
   </data>
   <data name="ForwardDatabaseWatermark" xml:space="preserve">
     <value>Bază de date</value>
@@ -1384,7 +1384,7 @@ Amprentă: {fingerprint}</value>
     <value>Configurația s-a modificat. Verifică endpointul, setările TLS și sursele datelor de autentificare înainte de conectare.</value>
   </data>
   <data name="ReviewStatusContextsFound" xml:space="preserve">
-    <value>{count, plural, =0 {Niciun context găsit} one {# context găsit} few {# contexte găsite} other {# de contexte găsite}}. Verificarea nu rulează comenzi pentru date de autentificare și nu se conectează.</value>
+    <value>{count, plural, =0 {Niciun context găsit} one {# context găsit} few {# contexte găsite} other {# de contexte găsite}}. Verificarea nu rulează comenzi de acreditare și nu se conectează.</value>
   </data>
   <data name="ReviewStatusInitial" xml:space="preserve">
     <value>Verifică fișierul pentru a alege un context și a-i inspecta autentificarea.</value>
@@ -1576,7 +1576,7 @@ Amprentă: {fingerprint}</value>
     <value>Clusterul este ocupat și a solicitat aplicației Asura să reducă ritmul. Așteaptă un moment, apoi reîmprospătează.</value>
   </data>
   <data name="UnauthorizedError" xml:space="preserve">
-    <value>Clusterul nu a acceptat datele de autentificare ale conexiunii. Autentifică-te din nou cu instrumentul în linie de comandă al clusterului acolo unde acest spațiu de lucru rulează comenzi, apoi reîmprospătează.</value>
+    <value>Clusterul nu a acceptat acreditările conexiunii. Autentifică-te din nou cu instrumentul în linie de comandă al clusterului acolo unde acest spațiu de lucru rulează comenzi, apoi reîmprospătează.</value>
   </data>
   <data name="UnavailableInEnvironment" xml:space="preserve">
     <value>Kubernetes nu este disponibil în acest mediu de execuție al spațiului de lucru.</value>

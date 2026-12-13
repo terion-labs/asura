@@ -1420,7 +1420,7 @@
     <value>必须填写 Streamable HTTP 端点。</value>
   </data>
   <data name="McpEnvironmentCredentialHelp" xml:space="preserve">
-    <value>请选择已保存的凭据，不要直接输入密钥值。</value>
+    <value>请选择已保存的凭据，不要直接输入机密值。</value>
   </data>
   <data name="McpEnvironmentHeading" xml:space="preserve">
     <value>环境变量绑定</value>
@@ -1438,10 +1438,10 @@
     <value>选择环境变量名及其应使用的已保存凭据。</value>
   </data>
   <data name="McpEnvironmentReferenceField" xml:space="preserve">
-    <value>环境变量绑定 {position, number} 密钥引用</value>
+    <value>环境变量绑定 {position, number} 机密引用</value>
   </data>
   <data name="McpEnvironmentReferenceRequired" xml:space="preserve">
-    <value>必须填写环境变量密钥引用。</value>
+    <value>必须填写环境变量机密引用。</value>
   </data>
   <data name="McpEnvironmentRemove" xml:space="preserve">
     <value>移除环境变量绑定 {position, number}</value>
@@ -1480,10 +1480,10 @@
     <value>必须填写 HTTP 请求头名称。</value>
   </data>
   <data name="McpHeaderReferenceField" xml:space="preserve">
-    <value>HTTP 请求头绑定 {position, number} 密钥引用</value>
+    <value>HTTP 请求头绑定 {position, number} 机密引用</value>
   </data>
   <data name="McpHeaderReferenceRequired" xml:space="preserve">
-    <value>必须填写 HTTP 请求头密钥引用。</value>
+    <value>必须填写 HTTP 请求头机密引用。</value>
   </data>
   <data name="McpHeaderRemove" xml:space="preserve">
     <value>移除 HTTP 请求头绑定 {position, number}</value>

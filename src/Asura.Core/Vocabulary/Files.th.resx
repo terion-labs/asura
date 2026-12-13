@@ -109,7 +109,7 @@
     <value>โหลดอะแดปเตอร์แล้ว ข้อมูลรับรองจะถูกดึงมาใช้เมื่อมีการใช้งานผู้ให้บริการเท่านั้น</value>
   </data>
   <data name="AddProviderFirst" xml:space="preserve">
-    <value>เพิ่มโปรไฟล์ผู้ให้บริการไฟล์ก่อนเปิดแผงไฟล์</value>
+    <value>เพิ่มโปรไฟล์ผู้ให้บริการไฟล์ก่อนเปิดพาเนลไฟล์</value>
   </data>
   <data name="ApplyPermissionChangesName" xml:space="preserve">
     <value>ใช้การเปลี่ยนแปลงสิทธิ์</value>
@@ -154,7 +154,7 @@
     <value>คุณไม่สามารถอัปโหลดไฟล์ที่นี่ได้ โปรดเลือกตำแหน่งอื่น</value>
   </data>
   <data name="CatalogPanelProviderMissing" xml:space="preserve">
-    <value>แผงนี้ใช้ผู้ให้บริการไฟล์ที่ไม่มีอยู่แล้ว โปรดเลือกผู้ให้บริการไฟล์อื่นให้แผงนี้</value>
+    <value>พาเนลนี้ใช้ผู้ให้บริการไฟล์ที่ไม่มีอยู่แล้ว โปรดเลือกผู้ให้บริการไฟล์อื่นให้พาเนลนี้</value>
   </data>
   <data name="CatalogSftpNeedsSsh" xml:space="preserve">
     <value>ผู้ให้บริการไฟล์ SFTP จำเป็นต้องใช้การเชื่อมต่อ SSH โปรดเลือกการเชื่อมต่อแล้วบันทึกอีกครั้ง</value>
@@ -190,7 +190,7 @@
     <value>ล้างหรือเปลี่ยนตัวกรองเพื่อดูรายการในตำแหน่งนี้</value>
   </data>
   <data name="ClosePanel" xml:space="preserve">
-    <value>ปิดแผงไฟล์</value>
+    <value>ปิดพาเนลไฟล์</value>
   </data>
   <data name="CompareFingerprints" xml:space="preserve">
     <value>เปรียบเทียบลายนิ้วมือทั้งสองก่อนแทนที่คีย์ที่เชื่อถือโดยเจตนา</value>
@@ -1219,7 +1219,7 @@
     <value>ไม่สามารถย้ายไปที่ถังขยะได้</value>
   </data>
   <data name="MustBindStartupLocation" xml:space="preserve">
-    <value>แผงไฟล์นี้ต้องผูกกับตำแหน่งเริ่มต้นที่บันทึกไว้ให้ตรงกันก่อนจึงจะนำทางไปยังที่อื่นได้</value>
+    <value>พาเนลไฟล์นี้ต้องผูกกับตำแหน่งเริ่มต้นที่บันทึกไว้ให้ตรงกันก่อนจึงจะนำทางไปยังที่อื่นได้</value>
   </data>
   <data name="NameRefused" xml:space="preserve">
     <value>ไม่สามารถใช้ชื่อนั้นได้ ชื่อต้องไม่เป็น “.” หรือ “..” หรือมี “/” หรืออักขระ null โปรดเลือกชื่ออื่น</value>
@@ -1246,7 +1246,7 @@
     <value>หน้า PDF ถัดไป</value>
   </data>
   <data name="NoHostedSession" xml:space="preserve">
-    <value>ไม่มีเซสชันผู้ให้บริการไฟล์ที่โฮสต์ไว้สำหรับแผงนี้</value>
+    <value>ไม่มีเซสชันผู้ให้บริการไฟล์ที่โฮสต์ไว้สำหรับพาเนลนี้</value>
   </data>
   <data name="NoItems" xml:space="preserve">
     <value>ไม่มีรายการ</value>
@@ -1291,7 +1291,7 @@
     <value>กำลังเปิดการเชื่อมต่อที่บันทึกไว้…</value>
   </data>
   <data name="PanelAccessRequiredName" xml:space="preserve">
-    <value>ต้องมีสิทธิ์เข้าถึงแผงไฟล์</value>
+    <value>ต้องมีสิทธิ์เข้าถึงพาเนลไฟล์</value>
   </data>
   <data name="PanelClientContainerRoot" xml:space="preserve">
     <value>รากของคอนเทนเนอร์</value>
@@ -1333,31 +1333,31 @@
     <value>Asura ไม่สามารถระบุได้ว่าต้องแก้ไขเวอร์ชันใดของรายการนี้</value>
   </data>
   <data name="PanelContentsName" xml:space="preserve">
-    <value>เนื้อหาแผงไฟล์</value>
+    <value>เนื้อหาพาเนลไฟล์</value>
   </data>
   <data name="PanelEmptyLocationName" xml:space="preserve">
-    <value>ตำแหน่งว่างของแผงไฟล์</value>
+    <value>ตำแหน่งว่างของพาเนลไฟล์</value>
   </data>
   <data name="PanelLoadingName" xml:space="preserve">
-    <value>กำลังโหลดแผงไฟล์</value>
+    <value>กำลังโหลดพาเนลไฟล์</value>
   </data>
   <data name="PanelNoSearchResultsName" xml:space="preserve">
-    <value>การค้นหาในแผงไฟล์ไม่พบผลลัพธ์</value>
+    <value>การค้นหาในพาเนลไฟล์ไม่พบผลลัพธ์</value>
   </data>
   <data name="PanelRecoverableErrorName" xml:space="preserve">
-    <value>ข้อผิดพลาดที่กู้คืนได้ของแผงไฟล์</value>
+    <value>ข้อผิดพลาดที่กู้คืนได้ของพาเนลไฟล์</value>
   </data>
   <data name="PanelSessionClosed" xml:space="preserve">
-    <value>เซสชันแผงไฟล์ถูกปิดแล้ว</value>
+    <value>เซสชันพาเนลไฟล์ถูกปิดแล้ว</value>
   </data>
   <data name="PanelSessionTransferNotOwned" xml:space="preserve">
-    <value>การถ่ายโอนนี้ไม่ได้เป็นของเซสชันแผงไฟล์นี้</value>
+    <value>การถ่ายโอนนี้ไม่ได้เป็นของเซสชันพาเนลไฟล์นี้</value>
   </data>
   <data name="PanelUnavailableName" xml:space="preserve">
-    <value>แผงไฟล์ไม่พร้อมใช้งาน</value>
+    <value>พาเนลไฟล์ไม่พร้อมใช้งาน</value>
   </data>
   <data name="PanelUnsupportedName" xml:space="preserve">
-    <value>ไม่รองรับตำแหน่งของแผงไฟล์</value>
+    <value>ไม่รองรับตำแหน่งของพาเนลไฟล์</value>
   </data>
   <data name="ParentFolder" xml:space="preserve">
     <value>โฟลเดอร์ชั้นบน</value>
@@ -2047,19 +2047,19 @@
     <value>เวอร์ชันของออบเจ็กต์ S3 ที่ร้องขอล้าสมัยแล้ว</value>
   </data>
   <data name="SavedProviderNotAvailableNow" xml:space="preserve">
-    <value>ผู้ให้บริการไฟล์ของแผงนี้ไม่พร้อมใช้งานในขณะนี้</value>
+    <value>ผู้ให้บริการไฟล์ของพาเนลนี้ไม่พร้อมใช้งานในขณะนี้</value>
   </data>
   <data name="SavedProviderUnavailable" xml:space="preserve">
     <value>ผู้ให้บริการไฟล์ที่บันทึกไว้ไม่พร้อมใช้งาน</value>
   </data>
   <data name="SavedProviderUnavailableDetail" xml:space="preserve">
-    <value>ผู้ให้บริการไฟล์ของแผงนี้ไม่พร้อมใช้งาน เลือกผู้ให้บริการไฟล์อื่นสำหรับหน้าจอที่บันทึกไว้ในการตั้งค่า หรือตรวจสอบการตั้งค่าของผู้ให้บริการไฟล์</value>
+    <value>ผู้ให้บริการไฟล์ของพาเนลนี้ไม่พร้อมใช้งาน เลือกผู้ให้บริการไฟล์อื่นสำหรับหน้าจอที่บันทึกไว้ในการตั้งค่า หรือตรวจสอบการตั้งค่าของผู้ให้บริการไฟล์</value>
   </data>
   <data name="SavedStartupLocationInvalid" xml:space="preserve">
     <value>ตำแหน่งเริ่มต้นที่บันทึกไว้ไม่ถูกต้อง</value>
   </data>
   <data name="SavedStartupLocationInvalidDetail" xml:space="preserve">
-    <value>ไม่มีโฟลเดอร์เริ่มต้นของแผงนี้บนผู้ให้บริการไฟล์ เลือกโฟลเดอร์เริ่มต้นอื่นสำหรับหน้าจอที่บันทึกไว้ในการตั้งค่า แล้วเปิดใหม่อีกครั้ง</value>
+    <value>ไม่มีโฟลเดอร์เริ่มต้นของพาเนลนี้บนผู้ให้บริการไฟล์ เลือกโฟลเดอร์เริ่มต้นอื่นสำหรับหน้าจอที่บันทึกไว้ในการตั้งค่า แล้วเปิดใหม่อีกครั้ง</value>
   </data>
   <data name="SearchFailed" xml:space="preserve">
     <value>ผู้ให้บริการไฟล์ล้มเหลวโดยไม่คาดคิดขณะค้นหาตำแหน่งนี้</value>
@@ -2530,7 +2530,7 @@
     <value>กำลังรอผู้ให้บริการไฟล์ที่บันทึกไว้</value>
   </data>
   <data name="WaitingForSavedProviderDetail" xml:space="preserve">
-    <value>แผงไฟล์นี้ยังคงรอผู้ให้บริการไฟล์ที่บันทึกไว้ และจะไม่สลับไปยังผู้ให้บริการไฟล์อื่นในระหว่างที่รอ</value>
+    <value>พาเนลไฟล์นี้ยังคงรอผู้ให้บริการไฟล์ที่บันทึกไว้ และจะไม่สลับไปยังผู้ให้บริการไฟล์อื่นในระหว่างที่รอ</value>
   </data>
   <data name="WatchStopped" xml:space="preserve">
     <value>การอัปเดตไฟล์อัตโนมัติหยุดทำงานโดยไม่คาดคิด รีเฟรชตำแหน่งเพื่อลองใหม่</value>

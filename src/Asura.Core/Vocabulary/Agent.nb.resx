@@ -1831,7 +1831,7 @@
     <value>Modeller</value>
   </data>
   <data name="ModelPickerButtonName" xml:space="preserve">
-    <value>Velg KI-leverandør og modell</value>
+    <value>Velg AI-leverandør og modell</value>
   </data>
   <data name="ModelRowCurrentName" xml:space="preserve">
     <value>{model}, {provider}, gjeldende modell</value>
@@ -1987,7 +1987,7 @@
     <value>Tøm den mislykkede kjøringen for å skrive en ny melding</value>
   </data>
   <data name="ProviderAccessDenied" xml:space="preserve">
-    <value>KI-leverandøren nektet tilgang til denne operasjonen.</value>
+    <value>AI-leverandøren nektet tilgang til denne operasjonen.</value>
   </data>
   <data name="ProviderAddApiKeyBelow" xml:space="preserve">
     <value>Legg til en API-nøkkel nedenfor</value>
@@ -2110,7 +2110,7 @@
     <value>Kunne ikke lese den installerte Codex-versjonen. Installer Codex og legg den til i PATH, og prøv deretter på nytt.</value>
   </data>
   <data name="ProviderComboName" xml:space="preserve">
-    <value>KI-leverandør</value>
+    <value>AI-leverandør</value>
   </data>
   <data name="ProviderComingSoon" xml:space="preserve">
     <value>{category} · Kommer snart</value>
@@ -2140,7 +2140,7 @@
     <value>Koblet til {name}. {count, plural, one {# modell er tilgjengelig.} other {# modeller er tilgjengelige.}}</value>
   </data>
   <data name="ProviderConnectionDropped" xml:space="preserve">
-    <value>Tilkoblingen til KI-leverandøren ble brutt før svaret var ferdig. Send meldingen på nytt.</value>
+    <value>Tilkoblingen til AI-leverandøren ble brutt før svaret var ferdig. Send meldingen på nytt.</value>
   </data>
   <data name="ProviderCredentialLabel" xml:space="preserve">
     <value>Legitimasjon</value>
@@ -2152,7 +2152,7 @@
     <value>Legitimasjon mangler</value>
   </data>
   <data name="ProviderCredentialRejected" xml:space="preserve">
-    <value>KI-leverandøren avviste legitimasjonen.</value>
+    <value>AI-leverandøren avviste legitimasjonen.</value>
   </data>
   <data name="ProviderCredentialUnavailable" xml:space="preserve">
     <value>Legitimasjonen for KI-leverandøren er utilgjengelig.</value>
@@ -2182,7 +2182,7 @@
     <value>Visningsrekkefølge</value>
   </data>
   <data name="ProviderEditTitle" xml:space="preserve">
-    <value>Rediger KI-leverandør</value>
+    <value>Rediger AI-leverandør</value>
   </data>
   <data name="ProviderEditorFooterHint" xml:space="preserve">
     <value>Tester laster leverandørens modelliste.</value>
@@ -2191,7 +2191,7 @@
     <value>Aktiver denne leverandøren for fremtidig agentvalg</value>
   </data>
   <data name="ProviderEndedWithoutReason" xml:space="preserve">
-    <value>KI-leverandøren avsluttet svaret med en feil uten å oppgi årsak. Send meldingen på nytt.</value>
+    <value>AI-leverandøren avsluttet svaret med en feil uten å oppgi årsak. Send meldingen på nytt.</value>
   </data>
   <data name="ProviderEndpointInvalid" xml:space="preserve">
     <value>Endepunktet må være en absolutt HTTP(S)-URI.</value>
@@ -2221,7 +2221,7 @@
     <value>Interaktiv autentisering er ikke tilgjengelig i denne versjonen.</value>
   </data>
   <data name="ProviderInvalidResponse" xml:space="preserve">
-    <value>KI-leverandøren returnerte et ugyldig eller ikke-støttet svar.</value>
+    <value>AI-leverandøren returnerte et ugyldig eller ikke-støttet svar.</value>
   </data>
   <data name="ProviderKeyStored" xml:space="preserve">
     <value>API-nøkkelen er lagret i {store} og valgt for denne leverandøren.</value>
@@ -2230,13 +2230,13 @@
     <value>Sist oppdagede modeller</value>
   </data>
   <data name="ProviderLimitReached" xml:space="preserve">
-    <value>Asura kan ikke legge til flere KI-leverandører. Slett én du ikke bruker, og legg deretter til den nye.</value>
+    <value>Asura kan ikke legge til flere AI-leverandører. Slett én du ikke bruker, og legg deretter til den nye.</value>
   </data>
   <data name="ProviderLoadingModels" xml:space="preserve">
     <value>Laster leverandørens modelliste…</value>
   </data>
   <data name="ProviderMalformedResponse" xml:space="preserve">
-    <value>KI-leverandøren returnerte et svar Asura ikke kunne lese ({site}).</value>
+    <value>AI-leverandøren returnerte et svar Asura ikke kunne lese ({site}).</value>
   </data>
   <data name="ProviderMissingCredential" xml:space="preserve">
     <value>Manglende legitimasjon</value>
@@ -2260,19 +2260,19 @@
     <value>Ny API-nøkkel for leverandør</value>
   </data>
   <data name="ProviderNewTitle" xml:space="preserve">
-    <value>Ny KI-leverandør</value>
+    <value>Ny AI-leverandør</value>
   </data>
   <data name="ProviderNoAuthenticationNotAllowed" xml:space="preserve">
     <value>Bare en OpenAI-kompatibel leverandør som kjører på denne datamaskinen, kan fungere uten autentisering. Velg en autentiseringsmetode.</value>
   </data>
   <data name="ProviderNoImageInput" xml:space="preserve">
-    <value>Den valgte KI-leverandøren støtter ikke bildeinndata.</value>
+    <value>Den valgte AI-leverandøren støtter ikke bildeinndata.</value>
   </data>
   <data name="ProviderNoLongerExists" xml:space="preserve">
-    <value>Den KI-leverandøren finnes ikke lenger.</value>
+    <value>Den AI-leverandøren finnes ikke lenger.</value>
   </data>
   <data name="ProviderNotSupported" xml:space="preserve">
-    <value>Asura støtter ikke denne KI-leverandøren ennå, så du kan ikke lagre eller teste den.</value>
+    <value>Asura støtter ikke denne AI-leverandøren ennå, så du kan ikke lagre eller teste den.</value>
   </data>
   <data name="ProviderOAuthExchangeRejected" xml:space="preserve">
     <value>OpenAI avviste OAuth-tokenutvekslingen. Start autentiseringen på nytt.</value>
@@ -2320,7 +2320,7 @@
     <value>KI-leverandørkontoen har ingen tilgjengelig kvote.</value>
   </data>
   <data name="ProviderRateLimited" xml:space="preserve">
-    <value>KI-leverandøren begrenset forespørselen midlertidig på grunn av hastighetsgrense.</value>
+    <value>AI-leverandøren begrenset forespørselen midlertidig på grunn av hastighetsgrense.</value>
   </data>
   <data name="ProviderReadyDetail" xml:space="preserve">
     <value>Klar.</value>
@@ -2329,13 +2329,13 @@
     <value>Klar til å starte interaktiv autentisering.</value>
   </data>
   <data name="ProviderRejectedWithCode" xml:space="preserve">
-    <value>KI-leverandøren avviste forespørselen ({code}).</value>
+    <value>AI-leverandøren avviste forespørselen ({code}).</value>
   </data>
   <data name="ProviderRequestCanceled" xml:space="preserve">
     <value>Forespørselen til KI-leverandøren ble avbrutt.</value>
   </data>
   <data name="ProviderRequestRejected" xml:space="preserve">
-    <value>KI-leverandøren avviste forespørselen.</value>
+    <value>AI-leverandøren avviste forespørselen.</value>
   </data>
   <data name="ProviderRequestTimedOut" xml:space="preserve">
     <value>Forespørselen til KI-leverandøren fikk tidsavbrudd.</value>
@@ -2413,37 +2413,37 @@
     <value>Test mislyktes</value>
   </data>
   <data name="ProviderTestUnfinished" xml:space="preserve">
-    <value>Asura kunne ikke fullføre testingen av KI-leverandøren. Prøv på nytt.</value>
+    <value>Asura kunne ikke fullføre testingen av AI-leverandøren. Prøv på nytt.</value>
   </data>
   <data name="ProviderTesting" xml:space="preserve">
     <value>Tester leverandør</value>
   </data>
   <data name="ProviderUnavailable" xml:space="preserve">
-    <value>KI-leverandøren er utilgjengelig.</value>
+    <value>AI-leverandøren er utilgjengelig.</value>
   </data>
   <data name="ProviderUnavailableName" xml:space="preserve">
     <value>Leverandør utilgjengelig</value>
   </data>
   <data name="ProviderUnavailableSend" xml:space="preserve">
-    <value>KI-leverandøren er utilgjengelig. Velg en aktivert leverandør i modellvelgeren, og send på nytt.</value>
+    <value>AI-leverandøren er utilgjengelig. Velg en aktivert leverandør i modellvelgeren, og send på nytt.</value>
   </data>
   <data name="ProviderUnavailableStatus" xml:space="preserve">
     <value>Leverandør utilgjengelig</value>
   </data>
   <data name="ProviderUnavailableWithCode" xml:space="preserve">
-    <value>KI-leverandøren er utilgjengelig ({code}). Send meldingen på nytt.</value>
+    <value>AI-leverandøren er utilgjengelig ({code}). Send meldingen på nytt.</value>
   </data>
   <data name="ProviderUnreachable" xml:space="preserve">
-    <value>Asura nådde ikke KI-leverandøren. Kontroller nettverkstilkoblingen, og send på nytt.</value>
+    <value>Asura nådde ikke AI-leverandøren. Kontroller nettverkstilkoblingen, og send på nytt.</value>
   </data>
   <data name="ProviderUnsupportedResponsePart" xml:space="preserve">
-    <value>{kind, select, output {KI-leverandøren sendte en type utdata Asura ikke kan lese ennå («{identifier}»). Oppdater Asura, eller velg en annen modell.} stop {KI-leverandøren sendte en årsak til tidlig stopp Asura ikke kan lese ennå («{identifier}»). Oppdater Asura, eller velg en annen modell.} other {KI-leverandøren sendte et svar Asura ikke kan lese ennå («{identifier}»). Oppdater Asura, eller velg en annen modell.}}</value>
+    <value>{kind, select, output {AI-leverandøren sendte en type utdata Asura ikke kan lese ennå («{identifier}»). Oppdater Asura, eller velg en annen modell.} stop {AI-leverandøren sendte en årsak til tidlig stopp Asura ikke kan lese ennå («{identifier}»). Oppdater Asura, eller velg en annen modell.} other {AI-leverandøren sendte et svar Asura ikke kan lese ennå («{identifier}»). Oppdater Asura, eller velg en annen modell.}}</value>
   </data>
   <data name="ProviderUsesProtocol" xml:space="preserve">
     <value>Bruker {protocol}.</value>
   </data>
   <data name="ProvidersUnavailable" xml:space="preserve">
-    <value>KI-leverandører er ikke tilgjengelige i denne versjonen av Asura.</value>
+    <value>AI-leverandører er ikke tilgjengelige i denne versjonen av Asura.</value>
   </data>
   <data name="ProvisionalThought" xml:space="preserve">
     <value>Tenkte</value>

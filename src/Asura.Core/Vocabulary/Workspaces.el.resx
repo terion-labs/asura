@@ -244,7 +244,7 @@
     <value>Η προεπιλεγμένη διαδρομή δεν είναι πλέον διαθέσιμη.</value>
   </data>
   <data name="DefaultRouteWithKillSwitch" xml:space="preserve">
-    <value>{name}, με ενεργοποιημένο το kill switch.</value>
+    <value>{name}, με ενεργοποιημένο τον διακόπτη αποκοπής.</value>
   </data>
   <data name="DefaultWorkspaceDescription" xml:space="preserve">
     <value>Ένας χώρος εργασίας Asura.</value>
@@ -586,13 +586,13 @@
     <value>Απομόνωση</value>
   </data>
   <data name="EditorKillSwitchAccessibleName" xml:space="preserve">
-    <value>Kill switch χώρου εργασίας</value>
+    <value>Διακόπτης αποκοπής χώρου εργασίας</value>
   </data>
   <data name="EditorKillSwitchDescription" xml:space="preserve">
     <value>Αποκλεισμός της δρομολογημένης κίνησης εάν αποτύχει η διαδρομή, αντί για απευθείας σύνδεση. Ένας απομονωμένος χώρος εργασίας υποχρεώνει κάθε πρόγραμμα να την ακολουθεί· άλλα προγράμματα ενδέχεται να αγνοήσουν τις ρυθμίσεις διακομιστή μεσολάβησης (proxy).</value>
   </data>
   <data name="EditorKillSwitchLabel" xml:space="preserve">
-    <value>Kill switch</value>
+    <value>Διακόπτης αποκοπής</value>
   </data>
   <data name="EditorKubernetesConnectionLabel" xml:space="preserve">
     <value>Σύνδεση Kubernetes</value>
@@ -1567,7 +1567,7 @@
     <value>Αυτή η διάταξη δεν είναι πλέον διαθέσιμη. Επιλέξτε άλλη διάταξη.</value>
   </data>
   <data name="LayoutGridSummary" xml:space="preserve">
-    <value>Πλέγμα {columns} × {rows} · {count, plural, one {# πάνελ} other {# πάνελ}}</value>
+    <value>Πλέγμα {columns} × {rows} · {count, plural, one {# πίνακας} other {# πίνακες}}</value>
   </data>
   <data name="LayoutNameRequired" xml:space="preserve">
     <value>Απαιτείται όνομα διάταξης.</value>
@@ -1621,10 +1621,10 @@
     <value>Ολόκληρη οθόνη</value>
   </data>
   <data name="LayoutSlotOption" xml:space="preserve">
-    <value>Πάνελ {number} · {slot}</value>
+    <value>Πίνακας {number} · {slot}</value>
   </data>
   <data name="LayoutSlotsInvalid" xml:space="preserve">
-    <value>Ορισμένα πάνελ επικαλύπτονται ή βρίσκονται εκτός του πλέγματος. Μετακινήστε τα ή αλλάξτε το μέγεθός τους ώστε να χωράει το καθένα.</value>
+    <value>Ορισμένοι πίνακες επικαλύπτονται ή βρίσκονται εκτός του πλέγματος. Μετακινήστε τους ή αλλάξτε το μέγεθός τους ώστε να χωράει ο καθένας.</value>
   </data>
   <data name="LayoutValid" xml:space="preserve">
     <value>Η διάταξη είναι έγκυρη.</value>
@@ -1660,7 +1660,7 @@
     <value>Οι ζωντανές ενημερώσεις χώρου εργασίας δεν είναι προσωρινά διαθέσιμες.</value>
   </data>
   <data name="LostTrackOfPanels" xml:space="preserve">
-    <value>Το Asura έχασε την παρακολούθηση των πάνελ σε αυτόν τον χώρο εργασίας. Κλείστε τον χώρο εργασίας και ανοίξτε τον ξανά.</value>
+    <value>Το Asura έχασε την παρακολούθηση των πινάκων σε αυτόν τον χώρο εργασίας. Κλείστε τον χώρο εργασίας και ανοίξτε τον ξανά.</value>
   </data>
   <data name="MenuAboutAsura" xml:space="preserve">
     <value>Σχετικά με το Asura</value>
@@ -1669,7 +1669,7 @@
     <value>Πραγματικό μέγεθος</value>
   </data>
   <data name="MenuAddPanelEllipsis" xml:space="preserve">
-    <value>Προσθήκη πάνελ…</value>
+    <value>Προσθήκη πίνακα…</value>
   </data>
   <data name="MenuAddRow" xml:space="preserve">
     <value>Προσθήκη γραμμής</value>
@@ -1723,7 +1723,7 @@
     <value>Κλείσιμο άλλων καρτελών</value>
   </data>
   <data name="MenuClosePanel" xml:space="preserve">
-    <value>Κλείσιμο πάνελ</value>
+    <value>Κλείσιμο πίνακα</value>
   </data>
   <data name="MenuCloseTab" xml:space="preserve">
     <value>Κλείσιμο καρτέλας</value>
@@ -1924,22 +1924,22 @@
     <value>Εύρεση προηγούμενου</value>
   </data>
   <data name="MenuFocusNextPanel" xml:space="preserve">
-    <value>Εστίαση στο επόμενο πάνελ</value>
+    <value>Εστίαση στον επόμενο πίνακα</value>
   </data>
   <data name="MenuFocusPanelDown" xml:space="preserve">
-    <value>Εστίαση στο κάτω πάνελ</value>
+    <value>Εστίαση στον κάτω πίνακα</value>
   </data>
   <data name="MenuFocusPanelLeft" xml:space="preserve">
-    <value>Εστίαση στο αριστερό πάνελ</value>
+    <value>Εστίαση στον αριστερό πίνακα</value>
   </data>
   <data name="MenuFocusPanelRight" xml:space="preserve">
-    <value>Εστίαση στο δεξί πάνελ</value>
+    <value>Εστίαση στον δεξιό πίνακα</value>
   </data>
   <data name="MenuFocusPanelUp" xml:space="preserve">
-    <value>Εστίαση στο πάνω πάνελ</value>
+    <value>Εστίαση στον πάνω πίνακα</value>
   </data>
   <data name="MenuFocusPreviousPanel" xml:space="preserve">
-    <value>Εστίαση στο προηγούμενο πάνελ</value>
+    <value>Εστίαση στον προηγούμενο πίνακα</value>
   </data>
   <data name="MenuGitMenu" xml:space="preserve">
     <value>Git</value>
@@ -1954,7 +1954,7 @@
     <value>Βοήθεια</value>
   </data>
   <data name="MenuHideAgentPanel" xml:space="preserve">
-    <value>Απόκρυψη πάνελ πράκτορα</value>
+    <value>Απόκρυψη πίνακα πράκτορα</value>
   </data>
   <data name="MenuHideQuickTerminal" xml:space="preserve">
     <value>Απόκρυψη γρήγορου τερματικού</value>
@@ -2008,7 +2008,7 @@
     <value>Μετακίνηση εστίασης στην προηγούμενη περιοχή</value>
   </data>
   <data name="MenuMovePanelToWorkspaceMenu" xml:space="preserve">
-    <value>Μετακίνηση πάνελ σε χώρο εργασίας</value>
+    <value>Μετακίνηση πίνακα σε χώρο εργασίας</value>
   </data>
   <data name="MenuMoveTabLeft" xml:space="preserve">
     <value>Μετακίνηση καρτέλας αριστερά</value>
@@ -2053,7 +2053,7 @@
     <value>Άνοιγμα commit στον διακομιστή φιλοξενίας</value>
   </data>
   <data name="MenuOpenInNewPanel" xml:space="preserve">
-    <value>Άνοιγμα σε νέο πάνελ</value>
+    <value>Άνοιγμα σε νέο πίνακα</value>
   </data>
   <data name="MenuOpenInNewTab" xml:space="preserve">
     <value>Άνοιγμα σε νέα καρτέλα</value>
@@ -2068,7 +2068,7 @@
     <value>Άνοιγμα δομής</value>
   </data>
   <data name="MenuOpenSubmodule" xml:space="preserve">
-    <value>Άνοιγμα submodule</value>
+    <value>Άνοιγμα υπομονάδας</value>
   </data>
   <data name="MenuOpenWithDefaultApp" xml:space="preserve">
     <value>Άνοιγμα με την προεπιλεγμένη εφαρμογή</value>
@@ -2077,7 +2077,7 @@
     <value>Άνοιγμα worktree</value>
   </data>
   <data name="MenuPanelMenu" xml:space="preserve">
-    <value>Πάνελ</value>
+    <value>Πίνακας</value>
   </data>
   <data name="MenuPasteAndMatchStyle" xml:space="preserve">
     <value>Επικόλληση και αντιστοίχιση στυλ</value>
@@ -2143,7 +2143,7 @@
     <value>Κατάργηση απομακρυσμένου…</value>
   </data>
   <data name="MenuRemoveSubmoduleEllipsis" xml:space="preserve">
-    <value>Κατάργηση submodule…</value>
+    <value>Κατάργηση υπομονάδας…</value>
   </data>
   <data name="MenuRemoveWorktreeEllipsis" xml:space="preserve">
     <value>Κατάργηση worktree…</value>
@@ -2197,7 +2197,7 @@
     <value>Αποθήκευση διάταξης χώρου εργασίας</value>
   </data>
   <data name="MenuSearchInPanel" xml:space="preserve">
-    <value>Αναζήτηση στο πάνελ</value>
+    <value>Αναζήτηση στον πίνακα</value>
   </data>
   <data name="MenuSetValueFromFileEllipsis" xml:space="preserve">
     <value>Ορισμός τιμής από αρχείο…</value>
@@ -2215,7 +2215,7 @@
     <value>Ρυθμίσεις…</value>
   </data>
   <data name="MenuShowAgentPanel" xml:space="preserve">
-    <value>Εμφάνιση πάνελ πράκτορα</value>
+    <value>Εμφάνιση πίνακα πράκτορα</value>
   </data>
   <data name="MenuShowJson" xml:space="preserve">
     <value>Εμφάνιση JSON</value>
@@ -2275,13 +2275,13 @@
     <value>Διακοπή όλων</value>
   </data>
   <data name="MenuSubmoduleDetailsEllipsis" xml:space="preserve">
-    <value>Λεπτομέρειες submodule…</value>
+    <value>Λεπτομέρειες υπομονάδας…</value>
   </data>
   <data name="MenuSubmoduleMenu" xml:space="preserve">
-    <value>Submodule</value>
+    <value>Υπομονάδα</value>
   </data>
   <data name="MenuSyncSubmoduleEllipsis" xml:space="preserve">
-    <value>Συγχρονισμός submodule…</value>
+    <value>Συγχρονισμός υπομονάδας…</value>
   </data>
   <data name="MenuSyncWithRemote" xml:space="preserve">
     <value>Συγχρονισμός με απομακρυσμένο</value>
@@ -2311,7 +2311,7 @@
     <value>Αναίρεση ετοιμασίας τμήματος (hunk)</value>
   </data>
   <data name="MenuUpdateSubmoduleEllipsis" xml:space="preserve">
-    <value>Ενημέρωση submodule…</value>
+    <value>Ενημέρωση υπομονάδας…</value>
   </data>
   <data name="MenuUploadEllipsis" xml:space="preserve">
     <value>Μεταφόρτωση…</value>
@@ -2341,7 +2341,7 @@
     <value>Μεγέθυνση</value>
   </data>
   <data name="MenuZoomPanel" xml:space="preserve">
-    <value>Μεγέθυνση πάνελ</value>
+    <value>Μεγέθυνση πίνακα</value>
   </data>
   <data name="MissingChoiceConnection" xml:space="preserve">
     <value>μια σύνδεση</value>
@@ -2362,7 +2362,7 @@
     <value>Καταργήστε τις διαδρομές που λείπουν και έπειτα επιλέξτε μια διαθέσιμη.</value>
   </data>
   <data name="MissingSetup" xml:space="preserve">
-    <value>{count, plural, one {Επιλέξτε {choices} για το πάνελ από το οποίο λείπει και έπειτα αποθηκεύστε ξανά.} other {Επιλέξτε {choices} για καθένα από τα # πάνελ από τα οποία λείπει και έπειτα αποθηκεύστε ξανά.}}</value>
+    <value>{count, plural, one {Επιλέξτε {choices} για τον πίνακα από τον οποίο λείπει και έπειτα αποθηκεύστε ξανά.} other {Επιλέξτε {choices} για καθέναν από τους # πίνακες από τους οποίους λείπει και έπειτα αποθηκεύστε ξανά.}}</value>
   </data>
   <data name="MountRemoveAccessibleName" xml:space="preserve">
     <value>Κατάργηση προσάρτησης κεντρικού υπολογιστή</value>
@@ -2416,7 +2416,7 @@
     <value>Δίκτυο</value>
   </data>
   <data name="NetworkModeCustomSummary" xml:space="preserve">
-    <value>Αυτός ο χώρος εργασίας διατηρεί τη δική του διαδρομή, διακόπτη ασφαλείας (kill switch) και λίστα προσφερόμενων διαδρομών.</value>
+    <value>Αυτός ο χώρος εργασίας διατηρεί τη δική του διαδρομή, διακόπτη αποκοπής και λίστα προσφερόμενων διαδρομών.</value>
   </data>
   <data name="NetworkModeDefaultSummary" xml:space="preserve">
     <value>{count, plural, =0 {Αυτός ο χώρος εργασίας ακολουθεί την προεπιλογή για όλους τους χώρους εργασίας.} one {Αυτός ο χώρος εργασίας ακολουθεί την προεπιλογή για όλους τους χώρους εργασίας. Διαθέτει μία δική του διαδρομή· επιλέξτε «Προσαρμοσμένη» για να τη χρησιμοποιήσετε.} other {Αυτός ο χώρος εργασίας ακολουθεί την προεπιλογή για όλους τους χώρους εργασίας. Διαθέτει # δικές του διαδρομές· επιλέξτε «Προσαρμοσμένη» για να τις χρησιμοποιήσετε.}}</value>
@@ -2446,7 +2446,7 @@
     <value>Η δικτύωση χώρου εργασίας δεν είναι διαθέσιμη σε αυτή την έκδοση (build).</value>
   </data>
   <data name="NewScreenDescription" xml:space="preserve">
-    <value>Επαναχρησιμοποιήσιμη διάταξη πάνελ.</value>
+    <value>Επαναχρησιμοποιήσιμη διάταξη πινάκων.</value>
   </data>
   <data name="NewScreenName" xml:space="preserve">
     <value>Αποθηκευμένη οθόνη</value>
@@ -2470,25 +2470,25 @@
     <value>Το Asura δεν μπόρεσε να επιβεβαιώσει ότι άνοιξε ο χώρος εργασίας. Δοκιμάστε ξανά.</value>
   </data>
   <data name="PanelAlreadyFirst" xml:space="preserve">
-    <value>Το πάνελ είναι ήδη πρώτο.</value>
+    <value>Ο πίνακας είναι ήδη πρώτος.</value>
   </data>
   <data name="PanelAlreadyLast" xml:space="preserve">
-    <value>Το πάνελ είναι ήδη τελευταίο.</value>
+    <value>Ο πίνακας είναι ήδη τελευταίος.</value>
   </data>
   <data name="PanelGoneFromTab" xml:space="preserve">
-    <value>Το πάνελ δεν αποτελεί πλέον μέρος αυτής της καρτέλας.</value>
+    <value>Ο πίνακας δεν αποτελεί πλέον μέρος αυτής της καρτέλας.</value>
   </data>
   <data name="PanelMovedBetweenWorkspaces" xml:space="preserve">
-    <value>Το πάνελ «{panel}» μετακινήθηκε από «{source}» σε «{destination}».</value>
+    <value>Ο πίνακας «{panel}» μετακινήθηκε από «{source}» σε «{destination}».</value>
   </data>
   <data name="PanelNoFreeSlot" xml:space="preserve">
-    <value>Η επιλεγμένη διάταξη δεν έχει ελεύθερη θέση για άλλο πάνελ.</value>
+    <value>Η επιλεγμένη διάταξη δεν έχει ελεύθερη θέση για άλλον πίνακα.</value>
   </data>
   <data name="PanelTransferWorkspacesChanged" xml:space="preserve">
-    <value>Οι χώροι εργασίας εκτέλεσης άλλαξαν πριν μπορέσει να ξεκινήσει η μεταφορά του πάνελ.</value>
+    <value>Οι χώροι εργασίας εκτέλεσης άλλαξαν πριν μπορέσει να ξεκινήσει η μεταφορά του πίνακα.</value>
   </data>
   <data name="PanelUnavailableHeading" xml:space="preserve">
-    <value>Το πάνελ δεν είναι διαθέσιμο</value>
+    <value>Ο πίνακας δεν είναι διαθέσιμος</value>
   </data>
   <data name="PlaceholderPanelKindLabel" xml:space="preserve">
     <value>ΕΠΙΛΟΓΗ</value>
@@ -2647,7 +2647,7 @@
     <value>Περιγραφή αποθηκευμένης οθόνης</value>
   </data>
   <data name="ScreenEditorDiscardDetail" xml:space="preserve">
-    <value>Το μη αποθηκευμένο όνομα, η περιγραφή, οι αντιστοιχίσεις πάνελ και οι ρυθμίσεις εκκίνησης θα χαθούν.</value>
+    <value>Το μη αποθηκευμένο όνομα, η περιγραφή, οι αντιστοιχίσεις πινάκων και οι ρυθμίσεις εκκίνησης θα χαθούν.</value>
   </data>
   <data name="ScreenEditorDiscardTitle" xml:space="preserve">
     <value>Απόρριψη αλλαγών αποθηκευμένης οθόνης;</value>
@@ -2677,10 +2677,10 @@
     <value>Ζωντανή δομή</value>
   </data>
   <data name="ScreenEditorMissingDefinitions" xml:space="preserve">
-    <value>Πριν από την αποθήκευση, επιλέξτε αντικατάσταση για ό,τι λείπει σε {count, plural, one {# πάνελ} other {# πάνελ}}.</value>
+    <value>Πριν από την αποθήκευση, επιλέξτε αντικατάσταση για ό,τι λείπει σε {count, plural, one {# πίνακα} other {# πίνακες}}.</value>
   </data>
   <data name="ScreenEditorMissingDefinitionsAccessibleName" xml:space="preserve">
-    <value>Επιλέξτε αντικατάσταση για ό,τι λείπει σε {count, plural, one {# πάνελ} other {# πάνελ}}</value>
+    <value>Επιλέξτε αντικατάσταση για ό,τι λείπει σε {count, plural, one {# πίνακα} other {# πίνακες}}</value>
   </data>
   <data name="ScreenEditorNameAccessibleName" xml:space="preserve">
     <value>Όνομα αποθηκευμένης οθόνης</value>
@@ -2698,16 +2698,16 @@
     <value>Τίτλος για {panel}</value>
   </data>
   <data name="ScreenEditorPanelTitleLabel" xml:space="preserve">
-    <value>Τίτλος πάνελ</value>
+    <value>Τίτλος πίνακα</value>
   </data>
   <data name="ScreenEditorPanelTypeAccessibleName" xml:space="preserve">
-    <value>Τύπος πάνελ για {panel}</value>
+    <value>Τύπος πίνακα για {panel}</value>
   </data>
   <data name="ScreenEditorPanelTypeLabel" xml:space="preserve">
-    <value>Τύπος πάνελ</value>
+    <value>Τύπος πίνακα</value>
   </data>
   <data name="ScreenEditorPanelsHeading" xml:space="preserve">
-    <value>Πάνελ και συνδέσεις</value>
+    <value>Πίνακες και συνδέσεις</value>
   </data>
   <data name="ScreenEditorPolicyModelAccessibleName" xml:space="preserve">
     <value>Μοντέλο πολιτικής πράκτορα αποθηκευμένης οθόνης</value>
@@ -2725,7 +2725,7 @@
     <value>Αποθήκευση οθόνης</value>
   </data>
   <data name="ScreenEditorSaveRefused" xml:space="preserve">
-    <value>Το Asura δεν μπόρεσε να αποθηκεύσει την οθόνη. Ελέγξτε τη διάταξη και τα πάνελ της και αποθηκεύστε ξανά.</value>
+    <value>Το Asura δεν μπόρεσε να αποθηκεύσει την οθόνη. Ελέγξτε τη διάταξη και τους πίνακές της και αποθηκεύστε ξανά.</value>
   </data>
   <data name="ScreenEditorSavedLayoutLabel" xml:space="preserve">
     <value>Αποθηκευμένη διάταξη</value>
@@ -2743,7 +2743,7 @@
     <value>Κατάσταση επεξεργαστή αποθηκευμένης οθόνης: {status}</value>
   </data>
   <data name="ScreenEditorSubtitle" xml:space="preserve">
-    <value>Επιλέξτε μια διάταξη και έπειτα ρυθμίστε καθένα από τα πάνελ της.</value>
+    <value>Επιλέξτε μια διάταξη και έπειτα ρυθμίστε καθέναν από τους πίνακές της.</value>
   </data>
   <data name="ScreenEditorSystemPromptAccessibleName" xml:space="preserve">
     <value>Προτροπή συστήματος πράκτορα αποθηκευμένης οθόνης</value>
@@ -2767,7 +2767,7 @@
     <value>Επιλέξτε έναν διαθέσιμο πάροχο AI και εισαγάγετε ένα μοντέλο για τον πράκτορα της οθόνης ή απενεργοποιήστε τον πράκτορα.</value>
   </data>
   <data name="ScreenInvalidBrowserAddress" xml:space="preserve">
-    <value>Εισαγάγετε μια πλήρη διεύθυνση εκκίνησης HTTP ή HTTPS για κάθε πάνελ προγράμματος περιήγησης ή αφήστε τη διεύθυνση κενή.</value>
+    <value>Εισαγάγετε μια πλήρη διεύθυνση εκκίνησης HTTP ή HTTPS για κάθε πίνακα προγράμματος περιήγησης ή αφήστε τη διεύθυνση κενή.</value>
   </data>
   <data name="ScreenLayoutRequired" xml:space="preserve">
     <value>Επιλέξτε μια διαθέσιμη διάταξη πριν από την αποθήκευση.</value>
@@ -2812,22 +2812,22 @@
     <value>Η πολιτική πράκτορα μιας αποθηκευμένης οθόνης πρέπει να είναι έγκυρη. Η λειτουργία YOLO ισχύει μόνο για την τρέχουσα εκτέλεση και δεν μπορεί να αποθηκευτεί.</value>
   </data>
   <data name="ScreenValidationConnectionEmpty" xml:space="preserve">
-    <value>Μια αναφορά σύνδεσης πάνελ δεν μπορεί να είναι κενή.</value>
+    <value>Μια αναφορά σύνδεσης πίνακα δεν μπορεί να είναι κενή.</value>
   </data>
   <data name="ScreenValidationDeliveryPolicyKind" xml:space="preserve">
-    <value>Μόνο τα πάνελ τερματικού υποστηρίζουν μη προεπιλεγμένη πολιτική αποτυχίας παράδοσης εντολών εκκίνησης.</value>
+    <value>Μόνο οι πίνακες τερματικού υποστηρίζουν μη προεπιλεγμένη πολιτική αποτυχίας παράδοσης εντολών εκκίνησης.</value>
   </data>
   <data name="ScreenValidationFileProviderEmpty" xml:space="preserve">
-    <value>Μια αναφορά προφίλ παρόχου αρχείων πάνελ δεν μπορεί να είναι κενή.</value>
+    <value>Μια αναφορά προφίλ παρόχου αρχείων πίνακα δεν μπορεί να είναι κενή.</value>
   </data>
   <data name="ScreenValidationFileProviderKind" xml:space="preserve">
-    <value>Μόνο τα πάνελ «Αρχεία» μπορούν να συνδεθούν με ένα προφίλ παρόχου αρχείων.</value>
+    <value>Μόνο οι πίνακες «Αρχεία» μπορούν να συνδεθούν με ένα προφίλ παρόχου αρχείων.</value>
   </data>
   <data name="ScreenValidationIdRequired" xml:space="preserve">
     <value>Απαιτείται αναγνωριστικό οθόνης.</value>
   </data>
   <data name="ScreenValidationKubernetesTarget" xml:space="preserve">
-    <value>Μόνο τα πάνελ Kubernetes μπορούν να συνδεθούν με έναν στόχο Kubernetes και απαιτούν έναν έγκυρο στόχο χωρίς σύνδεση κελύφους.</value>
+    <value>Μόνο οι πίνακες Kubernetes μπορούν να συνδεθούν με έναν στόχο Kubernetes και απαιτούν έναν έγκυρο στόχο χωρίς σύνδεση κελύφους.</value>
   </data>
   <data name="ScreenValidationLayoutMismatch" xml:space="preserve">
     <value>Η παρεχόμενη διάταξη δεν αντιστοιχεί στο αναγνωριστικό διάταξης της οθόνης.</value>
@@ -2839,37 +2839,37 @@
     <value>Απαιτείται όνομα οθόνης.</value>
   </data>
   <data name="ScreenValidationPanelIdentity" xml:space="preserve">
-    <value>Ένα πάνελ οθόνης απαιτεί τόσο αναγνωριστικό πάνελ όσο και αναγνωριστικό θέσης διάταξης.</value>
+    <value>Ένας πίνακας οθόνης απαιτεί τόσο αναγνωριστικό πίνακα όσο και αναγνωριστικό θέσης διάταξης.</value>
   </data>
   <data name="ScreenValidationPanelIdsUnique" xml:space="preserve">
-    <value>Τα αναγνωριστικά πάνελ οθόνης πρέπει να υπάρχουν και να είναι μοναδικά.</value>
+    <value>Τα αναγνωριστικά πινάκων οθόνης πρέπει να υπάρχουν και να είναι μοναδικά.</value>
   </data>
   <data name="ScreenValidationPanelKindUnknown" xml:space="preserve">
-    <value>Ένας τύπος πάνελ οθόνης δεν αναγνωρίζεται.</value>
+    <value>Ένας τύπος πίνακα οθόνης δεν αναγνωρίζεται.</value>
   </data>
   <data name="ScreenValidationSchemaVersion" xml:space="preserve">
     <value>Η έκδοση σχήματος οθόνης πρέπει να είναι τουλάχιστον ένα.</value>
   </data>
   <data name="ScreenValidationSlotMappedOnce" xml:space="preserve">
-    <value>Κάθε θέση διάταξης μπορεί να αντιστοιχιστεί μόνο σε ένα πάνελ οθόνης.</value>
+    <value>Κάθε θέση διάταξης μπορεί να αντιστοιχιστεί μόνο σε έναν πίνακα οθόνης.</value>
   </data>
   <data name="ScreenValidationSlotNotInLayout" xml:space="preserve">
-    <value>Ένα πάνελ χρησιμοποιεί μια θέση που δεν περιλαμβάνεται στην επιλεγμένη διάταξη.</value>
+    <value>Ένας πίνακας χρησιμοποιεί μια θέση που δεν περιλαμβάνεται στην επιλεγμένη διάταξη.</value>
   </data>
   <data name="ScreenValidationSlotUnmapped" xml:space="preserve">
-    <value>Κάθε θέση διάταξης πρέπει να έχει αντιστοίχιση με ένα πάνελ οθόνης.</value>
+    <value>Κάθε θέση διάταξης πρέπει να έχει αντιστοίχιση με έναν πίνακα οθόνης.</value>
   </data>
   <data name="ScreenValidationStartupCommandsEmpty" xml:space="preserve">
-    <value>Οι εντολές εκκίνησης πάνελ δεν μπορούν να είναι κενές.</value>
+    <value>Οι εντολές εκκίνησης πίνακα δεν μπορούν να είναι κενές.</value>
   </data>
   <data name="ScreenValidationStartupCommandsKind" xml:space="preserve">
-    <value>Μόνο τα πάνελ τερματικού υποστηρίζουν εντολές εκκίνησης.</value>
+    <value>Μόνο οι πίνακες τερματικού υποστηρίζουν εντολές εκκίνησης.</value>
   </data>
   <data name="ScreenValidationStartupLocationKind" xml:space="preserve">
-    <value>Αυτός ο τύπος πάνελ δεν υποστηρίζει τοποθεσία εκκίνησης.</value>
+    <value>Αυτός ο τύπος πίνακα δεν υποστηρίζει τοποθεσία εκκίνησης.</value>
   </data>
   <data name="ScreenValidationStartupRequired" xml:space="preserve">
-    <value>Ένα πάνελ οθόνης απαιτεί συμπεριφορά εκκίνησης.</value>
+    <value>Ένας πίνακας οθόνης απαιτεί συμπεριφορά εκκίνησης.</value>
   </data>
   <data name="ScreenValidationTagsUnique" xml:space="preserve">
     <value>Οι ετικέτες οθόνης πρέπει να μην είναι κενές και να είναι μοναδικές.</value>
@@ -2932,13 +2932,13 @@
     <value>Δημιουργήστε μια σύνδεση πριν ανοίξετε ένα τερματικό.</value>
   </data>
   <data name="TooManyPanels" xml:space="preserve">
-    <value>{count, plural, one {Ένας χώρος εργασίας μπορεί να περιέχει το πολύ # πάνελ.} other {Ένας χώρος εργασίας μπορεί να περιέχει το πολύ # πάνελ.}}</value>
+    <value>{count, plural, one {Ένας χώρος εργασίας μπορεί να περιέχει το πολύ # πίνακα.} other {Ένας χώρος εργασίας μπορεί να περιέχει το πολύ # πίνακες.}}</value>
   </data>
   <data name="TooManySharedFolders" xml:space="preserve">
     <value>Ένας χώρος εργασίας δεν μπορεί να έχει περισσότερους από {count, plural, one {# κοινόχρηστο φάκελο} other {# κοινόχρηστους φακέλους}}. Αφαιρέστε έναν και έπειτα προσθέστε αυτόν.</value>
   </data>
   <data name="TransferIsolationMismatch" xml:space="preserve">
-    <value>Οι ανοιχτές καρτέλες και τα πάνελ δεν μπορούν να μετακινηθούν μεταξύ χώρων εργασίας με διαφορετική απομόνωση. Ανοίξτε ξανά το στοιχείο στον άλλο χώρο εργασίας.</value>
+    <value>Οι ανοιχτές καρτέλες και οι πίνακες δεν μπορούν να μετακινηθούν μεταξύ χώρων εργασίας με διαφορετική απομόνωση. Ανοίξτε ξανά το στοιχείο στον άλλο χώρο εργασίας.</value>
   </data>
   <data name="UntitledLayoutName" xml:space="preserve">
     <value>Διάταξη χωρίς τίτλο</value>
@@ -2947,7 +2947,7 @@
     <value>Χώρος εργασίας χωρίς τίτλο</value>
   </data>
   <data name="ViewAddPanel" xml:space="preserve">
-    <value>Προσθήκη πάνελ</value>
+    <value>Προσθήκη πίνακα</value>
   </data>
   <data name="ViewAgentAnnouncements" xml:space="preserve">
     <value>Ανακοινώσεις πράκτορα AI</value>
@@ -2989,7 +2989,7 @@
     <value>Κατάσταση σειράς καρτελών · {status}</value>
   </data>
   <data name="ViewToggleAgentPanel" xml:space="preserve">
-    <value>Εμφάνιση ή απόκρυψη του πάνελ πράκτορα</value>
+    <value>Εμφάνιση ή απόκρυψη του πίνακα πράκτορα</value>
   </data>
   <data name="ViewTransferStatusAccessibleName" xml:space="preserve">
     <value>Κατάσταση μεταφοράς χώρου εργασίας · {status}</value>
@@ -3058,10 +3058,10 @@
     <value>Μια καταχώριση οθόνης χώρου εργασίας απαιτεί αναγνωριστικό οθόνης.</value>
   </data>
   <data name="WorkspaceValidationTabIdsUnique" xml:space="preserve">
-    <value>Τα αναγνωριστικά πάνελ και θέσεων καρτελών μόνο για τον χώρο εργασίας πρέπει να είναι μοναδικά.</value>
+    <value>Τα αναγνωριστικά πινάκων και θέσεων καρτελών μόνο για τον χώρο εργασίας πρέπει να είναι μοναδικά.</value>
   </data>
   <data name="WorkspaceValidationTabIncomplete" xml:space="preserve">
-    <value>Μια καρτέλα μόνο για τον χώρο εργασίας απαιτεί όνομα, διάταξη και τουλάχιστον ένα πάνελ.</value>
+    <value>Μια καρτέλα μόνο για τον χώρο εργασίας απαιτεί όνομα, διάταξη και τουλάχιστον έναν πίνακα.</value>
   </data>
   <data name="WorkspacesMenuAgentWorking" xml:space="preserve">
     <value>ο πράκτορας εργάζεται</value>

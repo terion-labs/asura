@@ -107,6 +107,68 @@ class GlossaryCheckTests(unittest.TestCase):
             self.assertTrue(any("missing language columns: uk" in e for e in errors))
             self.assertTrue(any("do not translate" in e for e in errors))
 
+    def test_enforces_majority_term_usage_against_pack(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            vocab = root / "vocab"
+            vocab.mkdir()
+            glossary = vocab / "glossary.csv"
+            glossary.write_text(
+                "term,note,de\n"
+                "shortcut,A keyboard combination bound to an action,Tastenkürzel\n",
+                encoding="utf-8",
+            )
+            checks = root / "checks.json"
+            checks.write_text(
+                json.dumps(
+                    {
+                        "doNotTranslate": {"stems": {}, "allowlist": {}, "rejected": {}},
+                        "rules": [],
+                        "majorityCheck": {
+                            "minMessages": 5,
+                            "minRatio": 0.55,
+                            "termPatterns": {},
+                            "stemOverrides": {},
+                        },
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            write_resx(
+                vocab / "Common.resx",
+                [(f"K{i}", f"Edit shortcut {i}") for i in range(6)],
+            )
+            write_resx(
+                vocab / "Common.de.resx",
+                [(f"K{i}", f"Kurzbefehl {i} bearbeiten") for i in range(5)]
+                + [("K5", "Tastenkürzel 5 bearbeiten")],
+            )
+
+            errors = check_glossary.check_vocabulary(
+                vocab_dir=vocab,
+                glossary_path=glossary,
+                checks_path=checks,
+                shipped_languages=["de"],
+            )
+            self.assertEqual(len(errors), 1)
+            self.assertIn("glossary.csv: 'shortcut' (de='Tastenkürzel')", errors[0])
+            self.assertIn("1/6", errors[0])
+
+            # Updating glossary.csv to the pack's majority makes the check pass.
+            glossary.write_text(
+                "term,note,de\n"
+                "shortcut,A keyboard combination bound to an action,Kurzbefehl\n",
+                encoding="utf-8",
+            )
+            errors_after = check_glossary.check_vocabulary(
+                vocab_dir=vocab,
+                glossary_path=glossary,
+                checks_path=checks,
+                shipped_languages=["de"],
+            )
+            self.assertEqual(errors_after, [])
+
 
 if __name__ == "__main__":
     unittest.main()

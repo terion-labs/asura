@@ -520,7 +520,7 @@
     <value>Thực thi script trên trình duyệt</value>
   </data>
   <data name="CapabilityCheck" xml:space="preserve">
-    <value>Kiểm tra khả năng</value>
+    <value>Kiểm tra quyền</value>
   </data>
   <data name="CapabilityDatabaseRead" xml:space="preserve">
     <value>Đọc cơ sở dữ liệu</value>
@@ -643,10 +643,10 @@
     <value>Bật Hỏi cho lượt chạy này</value>
   </data>
   <data name="CapabilityEnableAskHelp" xml:space="preserve">
-    <value>Chuyển khả năng này từ Tắt sang Hỏi cho lượt chạy hiện tại mà không phê duyệt bất kỳ hành động nào</value>
+    <value>Chuyển quyền này từ Tắt sang Hỏi cho lượt chạy hiện tại mà không phê duyệt bất kỳ hành động nào</value>
   </data>
   <data name="CapabilityEnableAskName" xml:space="preserve">
-    <value>Bật Hỏi cho khả năng này trong lượt chạy này</value>
+    <value>Bật Hỏi cho quyền này trong lượt chạy này</value>
   </data>
   <data name="CapabilityGitData" xml:space="preserve">
     <value>Dữ liệu Git</value>
@@ -661,7 +661,7 @@
     <value>Từ chối yêu cầu này</value>
   </data>
   <data name="CapabilityKeepOffName" xml:space="preserve">
-    <value>Giữ khả năng AI agent này ở trạng thái Tắt</value>
+    <value>Giữ quyền AI agent này ở trạng thái Tắt</value>
   </data>
   <data name="CapabilityKubernetesControl" xml:space="preserve">
     <value>Thay đổi Kubernetes</value>
@@ -700,7 +700,7 @@
     <value>Yêu cầu quyền</value>
   </data>
   <data name="CapabilityRequestName" xml:space="preserve">
-    <value>Yêu cầu khả năng AI agent · {title} · Tắt sang Hỏi cho lượt chạy này · mục tiêu {target} · hết hạn {time}</value>
+    <value>Yêu cầu quyền AI agent · {title} · Tắt sang Hỏi cho lượt chạy này · mục tiêu {target} · hết hạn {time}</value>
   </data>
   <data name="CapabilityRunCommands" xml:space="preserve">
     <value>Chạy lệnh</value>
@@ -907,10 +907,10 @@
     <value>Không thể tắt cài đặt AI mặc định. Hãy chọn một cài đặt mặc định khác trước.</value>
   </data>
   <data name="DefaultPolicyLoadBusy" xml:space="preserve">
-    <value>Asura không thể đọc cài đặt AI mặc định vì bộ lưu trữ cài đặt đang bận, nên các khả năng của agent đang tắt. Hãy khởi động lại Asura, hoặc xem lại cài đặt và lưu để bật lại các khả năng của agent.</value>
+    <value>Asura không thể đọc cài đặt AI mặc định vì bộ lưu trữ cài đặt đang bận, nên các quyền của agent đang tắt. Hãy khởi động lại Asura, hoặc xem lại cài đặt và lưu để bật lại các quyền của agent.</value>
   </data>
   <data name="DefaultPolicyLoadFailed" xml:space="preserve">
-    <value>Asura không thể đọc cài đặt AI mặc định đã lưu, nên các khả năng của agent đang tắt. Hãy xem lại cài đặt và lưu để bật lại các khả năng của agent.</value>
+    <value>Asura không thể đọc cài đặt AI mặc định đã lưu, nên các quyền của agent đang tắt. Hãy xem lại cài đặt và lưu để bật lại các quyền của agent.</value>
   </data>
   <data name="DefaultPolicySaveBusy" xml:space="preserve">
     <value>Asura không thể lưu cài đặt AI mặc định vì bộ lưu trữ cài đặt đang bận. Hãy thử lại sau giây lát.</value>
@@ -1399,7 +1399,7 @@
     <value>{count, plural, =0 {Không có công cụ đã bật nào khớp.} other {Có # công cụ đã bật khớp.}}</value>
   </data>
   <data name="McpEnabledToolsNote" xml:space="preserve">
-    <value>Tác nhân chỉ được cung cấp các công cụ có tên tại đây, đúng chính tả và phân biệt chữ hoa chữ thường.</value>
+    <value>Agent chỉ được cung cấp các công cụ có tên tại đây, đúng chính tả và phân biệt chữ hoa chữ thường.</value>
   </data>
   <data name="McpEndpointFieldName" xml:space="preserve">
     <value>Điểm cuối Streamable HTTP của MCP</value>
@@ -1570,7 +1570,7 @@
     <value>Yêu cầu đã bị hủy.</value>
   </data>
   <data name="McpRunningForAgentRun" xml:space="preserve">
-    <value>Đang chạy cho một lượt chạy tác nhân.</value>
+    <value>Đang chạy cho một lượt chạy agent.</value>
   </data>
   <data name="McpSaveRefused" xml:space="preserve">
     <value>Asura không thể lưu máy chủ MCP với các cài đặt này. Hãy kiểm tra từng giá trị rồi thử lại.</value>
@@ -1585,7 +1585,7 @@
     <value>Một thông tin xác thực mà máy chủ này sử dụng không khả dụng.</value>
   </data>
   <data name="McpServerDisabled" xml:space="preserve">
-    <value>Máy chủ này đã bị tắt cho các lượt chạy tác nhân.</value>
+    <value>Máy chủ này đã bị tắt cho các lượt chạy agent.</value>
   </data>
   <data name="McpServerExited" xml:space="preserve">
     <value>Máy chủ đã thoát đột ngột.</value>
@@ -1609,7 +1609,7 @@
     <value>Máy chủ đã dừng sau khi ghi ra đầu ra lỗi.</value>
   </data>
   <data name="McpStartingForAgentRun" xml:space="preserve">
-    <value>Đang khởi động máy chủ cho một lượt chạy tác nhân…</value>
+    <value>Đang khởi động máy chủ cho một lượt chạy agent…</value>
   </data>
   <data name="McpStartingServer" xml:space="preserve">
     <value>Đang khởi động máy chủ…</value>
@@ -1852,7 +1852,7 @@
     <value>Bắt đầu cuộc trò chuyện AI mới</value>
   </data>
   <data name="NewConversationWhileWorking" xml:space="preserve">
-    <value>Không thể bắt đầu cuộc trò chuyện mới khi tác nhân đang làm việc. Hãy dừng tác nhân trước.</value>
+    <value>Không thể bắt đầu cuộc trò chuyện mới khi agent đang làm việc. Hãy dừng agent trước.</value>
   </data>
   <data name="NoModel" xml:space="preserve">
     <value>Không có mô hình</value>
@@ -1879,7 +1879,7 @@
     <value>Hình ảnh đã dán quá lớn. Hãy đổi kích thước trước khi dán lại.</value>
   </data>
   <data name="PendingCapabilityNotice" xml:space="preserve">
-    <value>Các quyền năng sẽ được xác minh theo phạm vi bảng đã chọn khi bạn gửi.</value>
+    <value>Các quyền sẽ được xác minh theo phạm vi bảng đã chọn khi bạn gửi.</value>
   </data>
   <data name="PendingImagesCount" xml:space="preserve">
     <value>{count, plural, other {Đã đính kèm # hình ảnh}}</value>
@@ -1900,7 +1900,7 @@
     <value>Chưa lưu nội dung ẩn</value>
   </data>
   <data name="PinAgentPanelName" xml:space="preserve">
-    <value>Ghim hoặc bỏ ghim bảng tác nhân AI</value>
+    <value>Ghim hoặc bỏ ghim bảng agent AI</value>
   </data>
   <data name="PlaceAnotherWindow" xml:space="preserve">
     <value>Cửa sổ khác</value>
@@ -1972,13 +1972,13 @@
     <value>Các công cụ tiến trình bị tắt trong không gian làm việc này.</value>
   </data>
   <data name="ProgressNameInProgress" xml:space="preserve">
-    <value>Tiến trình tác nhân AI · {message} · đang thực hiện</value>
+    <value>Tiến trình agent AI · {message} · đang thực hiện</value>
   </data>
   <data name="ProgressNamePercent" xml:space="preserve">
-    <value>Tiến trình tác nhân AI · {message} · {percent}</value>
+    <value>Tiến trình agent AI · {message} · {percent}</value>
   </data>
   <data name="PromptBoxName" xml:space="preserve">
-    <value>Ô nhập lệnh tác nhân AI</value>
+    <value>Ô nhập lệnh agent AI</value>
   </data>
   <data name="PromptPlaceholder" xml:space="preserve">
     <value>Hỏi Asura…</value>
@@ -2059,7 +2059,7 @@
     <value>Cục bộ</value>
   </data>
   <data name="ProviderChatAlreadyRunning" xml:space="preserve">
-    <value>Tác nhân gốc đang xử lý một phản hồi.</value>
+    <value>Agent gốc đang xử lý một phản hồi.</value>
   </data>
   <data name="ProviderChatBusy" xml:space="preserve">
     <value>Hãy đợi phản hồi hiện tại hoặc hủy phản hồi đó.</value>
@@ -2080,7 +2080,7 @@
     <value>Nhà cung cấp đã trả về một phản hồi truyền phát không hợp lệ.</value>
   </data>
   <data name="ProviderChatLimitExceeded" xml:space="preserve">
-    <value>Phản hồi đã vượt quá giới hạn an toàn của tác nhân gốc.</value>
+    <value>Phản hồi đã vượt quá giới hạn an toàn của agent gốc.</value>
   </data>
   <data name="ProviderChatNotCompleted" xml:space="preserve">
     <value>Không thể hoàn tất phản hồi trò chuyện gốc.</value>
@@ -2188,7 +2188,7 @@
     <value>Kiểm tra sẽ tải danh sách mô hình của nhà cung cấp.</value>
   </data>
   <data name="ProviderEnableCheckBox" xml:space="preserve">
-    <value>Bật nhà cung cấp này cho các lựa chọn tác nhân sau này</value>
+    <value>Bật nhà cung cấp này cho các lựa chọn agent sau này</value>
   </data>
   <data name="ProviderEndedWithoutReason" xml:space="preserve">
     <value>Nhà cung cấp AI đã kết thúc phản hồi kèm lỗi và không nêu lý do. Hãy gửi lại tin nhắn.</value>
@@ -2449,7 +2449,7 @@
     <value>Đã suy luận</value>
   </data>
   <data name="QuestionAnswerBoxName" xml:space="preserve">
-    <value>Trả lời câu hỏi của tác nhân AI</value>
+    <value>Trả lời câu hỏi của agent AI</value>
   </data>
   <data name="QuestionAnswerInvalid" xml:space="preserve">
     <value>Nhập câu trả lời một dòng có thể in được, không chứa mật khẩu, mã thông báo, khóa riêng tư hoặc thông tin xác thực khác.</value>
@@ -2461,7 +2461,7 @@
     <value>Cần nhập thông tin</value>
   </data>
   <data name="QuestionCardName" xml:space="preserve">
-    <value>Câu hỏi của tác nhân AI · {question} · hết hạn lúc {time}</value>
+    <value>Câu hỏi của agent AI · {question} · hết hạn lúc {time}</value>
   </data>
   <data name="QuestionExpires" xml:space="preserve">
     <value>Hết hạn · {time}</value>
@@ -2473,7 +2473,7 @@
     <value>Gửi câu trả lời</value>
   </data>
   <data name="QuestionSendName" xml:space="preserve">
-    <value>Gửi câu trả lời tới tác nhân AI</value>
+    <value>Gửi câu trả lời tới agent AI</value>
   </data>
   <data name="QuestionSkipButton" xml:space="preserve">
     <value>Bỏ qua</value>
@@ -2482,28 +2482,28 @@
     <value>Tiếp tục mà không trả lời</value>
   </data>
   <data name="QuestionSkipName" xml:space="preserve">
-    <value>Bỏ qua câu hỏi của tác nhân AI</value>
+    <value>Bỏ qua câu hỏi của agent AI</value>
   </data>
   <data name="QueueBlockedBySecrets" xml:space="preserve">
-    <value>Hãy khóa các bí mật trong tin nhắn và tắt tùy chọn Gửi bí mật thô để đưa vào hàng đợi, hoặc đợi tác nhân chạy xong trước khi gửi.</value>
+    <value>Hãy khóa các bí mật trong tin nhắn và tắt tùy chọn Gửi bí mật thô để đưa vào hàng đợi, hoặc đợi agent chạy xong trước khi gửi.</value>
   </data>
   <data name="QueueMessageButton" xml:space="preserve">
     <value>Xếp hàng tin nhắn</value>
   </data>
   <data name="QueueMessageName" xml:space="preserve">
-    <value>Đưa tin nhắn vào hàng đợi cho tác nhân AI</value>
+    <value>Đưa tin nhắn vào hàng đợi cho agent AI</value>
   </data>
   <data name="QueuedFollowUps" xml:space="preserve">
     <value>{count, plural, other {Có # tin nhắn nối tiếp trong hàng đợi}}</value>
   </data>
   <data name="QueuedMessageDeleteName" xml:space="preserve">
-    <value>Xóa tin nhắn tác nhân trong hàng đợi</value>
+    <value>Xóa tin nhắn agent trong hàng đợi</value>
   </data>
   <data name="QueuedMessageDeleteTooltip" xml:space="preserve">
     <value>Xóa tin nhắn trong hàng đợi</value>
   </data>
   <data name="QueuedMessageDragName" xml:space="preserve">
-    <value>Kéo tin nhắn tác nhân trong hàng đợi để sắp xếp lại</value>
+    <value>Kéo tin nhắn agent trong hàng đợi để sắp xếp lại</value>
   </data>
   <data name="QueuedMessageDragTooltip" xml:space="preserve">
     <value>Kéo để sắp xếp lại</value>
@@ -2512,10 +2512,10 @@
     <value>Chỉnh sửa tin nhắn</value>
   </data>
   <data name="QueuedMessageEditName" xml:space="preserve">
-    <value>Chỉnh sửa tin nhắn tác nhân trong hàng đợi</value>
+    <value>Chỉnh sửa tin nhắn agent trong hàng đợi</value>
   </data>
   <data name="QueuedMessageOptionsName" xml:space="preserve">
-    <value>Tùy chọn tin nhắn tác nhân trong hàng đợi</value>
+    <value>Tùy chọn tin nhắn agent trong hàng đợi</value>
   </data>
   <data name="QueuedMessageOptionsTooltip" xml:space="preserve">
     <value>Tùy chọn tin nhắn trong hàng đợi</value>
@@ -2611,13 +2611,13 @@
     <value>Xóa hình ảnh</value>
   </data>
   <data name="ResizeFloatingPanelHeightName" xml:space="preserve">
-    <value>Thay đổi chiều cao bảng tác nhân nổi</value>
+    <value>Thay đổi chiều cao bảng agent nổi</value>
   </data>
   <data name="ResizePanelHeightTooltip" xml:space="preserve">
     <value>Đổi kích thước chiều cao</value>
   </data>
   <data name="ResizePanelName" xml:space="preserve">
-    <value>Thay đổi kích thước bảng tác nhân</value>
+    <value>Thay đổi kích thước bảng agent</value>
   </data>
   <data name="ResizePanelTooltip" xml:space="preserve">
     <value>Đổi kích thước</value>
@@ -2659,10 +2659,10 @@
     <value>Thao tác này vẫn cần được phê duyệt.</value>
   </data>
   <data name="RuntimeAlreadyClearing" xml:space="preserve">
-    <value>Lượt chạy tác nhân đang được dọn dẹp rồi.</value>
+    <value>Lượt chạy agent đang được dọn dẹp rồi.</value>
   </data>
   <data name="RuntimeAnswerAccepted" xml:space="preserve">
-    <value>Câu trả lời đã được chấp nhận; tác nhân đang tiếp tục.</value>
+    <value>Câu trả lời đã được chấp nhận; agent đang tiếp tục.</value>
   </data>
   <data name="RuntimeAnswerAcceptedChecking" xml:space="preserve">
     <value>Đã chấp nhận câu trả lời; đang kiểm tra đích chạy…</value>
@@ -2707,10 +2707,10 @@
     <value>Thao tác có thể đã hoàn tất, nhưng kết quả kiểm toán vẫn chưa được giải quyết. Lượt chạy đã bị cách ly và phải được xóa trước khi dùng lại.</value>
   </data>
   <data name="RuntimeCancelAlreadyRequested" xml:space="preserve">
-    <value>Yêu cầu hủy đã được gửi trước đó cho thao tác tác nhân này.</value>
+    <value>Yêu cầu hủy đã được gửi trước đó cho thao tác agent này.</value>
   </data>
   <data name="RuntimeCancelRequested" xml:space="preserve">
-    <value>Đã yêu cầu hủy thao tác tác nhân này.</value>
+    <value>Đã yêu cầu hủy thao tác agent này.</value>
   </data>
   <data name="RuntimeCancelingAction" xml:space="preserve">
     <value>Đang hủy hành động này…</value>
