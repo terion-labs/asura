@@ -65,13 +65,21 @@
       <Setter Property="Background" Value="Transparent" />
     </Style>
     <!-- Logical groups of pages stand a little apart, as the host's do,
-         each under its name. -->
+         each under its name. A name too long for the sidebar, in a
+         language with longer words or at a large text size, goes on to a
+         second line. -->
     <Style Selector="StackPanel#SettingsNavigation > TextBlock.SidebarGroupHeader">
       <Setter Property="Margin" Value="{DynamicResource ShellSettingsSidebarGroupHeaderInset}" />
       <Setter Property="FontSize" Value="{DynamicResource ShellFontSize11}" />
       <Setter Property="FontWeight" Value="SemiBold" />
       <Setter Property="Foreground" Value="{DynamicResource ShellMutedBrush}" />
-      <Setter Property="TextTrimming" Value="CharacterEllipsis" />
+      <Setter Property="TextWrapping" Value="Wrap" />
+    </Style>
+    <!-- A page that opens with a group's heading has that heading as its
+         top edge, and a view clips to its bounds: the marks above a Thai
+         heading's line were cut. The scrolling viewport clips the pages. -->
+    <Style Selector="ScrollViewer#SettingsPageScroll :is(UserControl)">
+      <Setter Property="ClipToBounds" Value="False" />
     </Style>
     <Style Selector="StackPanel#SettingsNavigation > TextBlock.SidebarGroupHeader.First">
       <Setter Property="Margin" Value="{DynamicResource ShellSettingsSidebarFirstGroupHeaderInset}" />
@@ -817,7 +825,9 @@
                       <TextBlock Text="{Binding KeybindingEditorSession.Name}" />
                       <Border Classes="Keycap"><TextBlock Text="{Binding SelectedKeybindingProfile.StateLabel}" /></Border>
                     </StackPanel>
-                    <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding KeybindingEditorSession.StateSummary}" />
+                    <!-- A sentence beside the two chips: it wraps under itself
+                         rather than running under them in longer languages. -->
+                    <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding KeybindingEditorSession.StateSummary}" TextWrapping="Wrap" />
                   </StackPanel>
                   <controls:StatusChip Grid.Column="1" VerticalAlignment="Center" Content="{Binding KeybindingEditorSession.ConflictCount, Converter={x:Static views:CountLabel.Conflicts}}" />
                   <controls:StatusChip Grid.Column="2" VerticalAlignment="Center" Content="{Binding KeybindingEditorSession.WarningCount, Converter={x:Static views:CountLabel.Warnings}}" />
@@ -951,7 +961,10 @@
                                   <ColumnDefinition Width="Auto" SharedSizeGroup="KeybindingActions" />
                                 </Grid.ColumnDefinitions>
                                 <TextBlock VerticalAlignment="Center" MaxWidth="140" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Category}" TextTrimming="CharacterEllipsis" />
-                                <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{Binding Title}" TextTrimming="CharacterEllipsis" />
+                                <!-- A command's name is ours, not the person's: a long
+                                     one ("Переместить вкладку в рабочее пространство 1")
+                                     takes a second line and the row grows to hold it. -->
+                                <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{Binding Title}" TextWrapping="Wrap" />
                                 <TextBlock Grid.Column="2" VerticalAlignment="Center" MaxWidth="200" Classes="Shortcut" Text="{Binding Shortcut}" TextTrimming="CharacterEllipsis" />
                                 <TextBlock Grid.Column="3" VerticalAlignment="Center" MaxWidth="140" Classes="Muted MiddleTruncated" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Contexts}" />
                                 <TextBlock Grid.Column="4" VerticalAlignment="Center" Classes="Eyebrow" Text="{Binding Status}" />
@@ -1350,7 +1363,8 @@
                     <TextBlock
                         VerticalAlignment="Center"
                         Classes="Muted"
-                        Text="{x:Static v:SettingsText.TerminalNoManagedRemoteSessionsText}" />
+                        Text="{x:Static v:SettingsText.TerminalNoManagedRemoteSessionsText}"
+                        TextWrapping="Wrap" />
                   </Border>
                   <ItemsControl Classes="Separated StretchItems" ItemsSource="{Binding ManagedRemoteSessions}">
                     <ItemsControl.ItemTemplate>

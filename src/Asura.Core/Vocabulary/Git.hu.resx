@@ -46,7 +46,7 @@
     <value>Worktree hozzáadása</value>
   </data>
   <data name="AddWorktreeDetail" xml:space="preserve">
-    <value>A Git létrehoz egy csatolt worktree-t ezen az útvonalon, és oda veszi ki a kezdő revíziót.</value>
+    <value>A Git létrehoz egy csatolt worktree-t ezen az elérési úton, és oda veszi ki a kezdő revíziót.</value>
   </data>
   <data name="AddWorktreeTitle" xml:space="preserve">
     <value>Worktree hozzáadása</value>
@@ -115,7 +115,7 @@
     <value>Worktree létrehozása</value>
   </data>
   <data name="CheckoutWorktreeDescription" xml:space="preserve">
-    <value>A(z) „{branch}” ág egy új csatolt worktree-be lesz kivéve ezen az útvonalon.</value>
+    <value>A(z) „{branch}” ág egy új csatolt worktree-be lesz kivéve ezen az elérési úton.</value>
   </data>
   <data name="CheckoutWorktreeTitle" xml:space="preserve">
     <value>Kivétel worktree-ként</value>
@@ -361,7 +361,7 @@
     <value>Az aláírókulcs visszavonva</value>
   </data>
   <data name="ClientSubmoduleGone" xml:space="preserve">
-    <value>A kiválasztott útvonal már nem rögzített almodul.</value>
+    <value>A kiválasztott elérési út már nem rögzített almodul.</value>
   </data>
   <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
     <value>A Git érvénytelen almodul-indexbejegyzést adott vissza.</value>
@@ -406,7 +406,7 @@
     <value>Mappa kiválasztása a klónozáshoz</value>
   </data>
   <data name="CloneDestinationField" xml:space="preserve">
-    <value>Célútvonal</value>
+    <value>Cél elérési útja</value>
   </data>
   <data name="CloneDestinationNotEmpty" xml:space="preserve">
     <value>Ez a mappa nem üres. Válasszon egy üres mappát vagy egy új mappanevet.</value>
@@ -852,13 +852,13 @@ Fájlobjektum, 3. fázis: {fileObject}</value>
     <value>Távoli tároló szerkesztése</value>
   </data>
   <data name="ExecutableEmpty" xml:space="preserve">
-    <value>Adjon meg egy parancsnevet (például git) vagy egy teljes útvonalat.</value>
+    <value>Adjon meg egy parancsnevet (például git) vagy egy teljes elérési utat.</value>
   </data>
   <data name="ExecutableHyphen" xml:space="preserve">
-    <value>Adjon meg egy parancsnevet vagy útvonalat. Nem kezdődhet kötőjellel.</value>
+    <value>Adjon meg egy parancsnevet vagy elérési utat. Nem kezdődhet kötőjellel.</value>
   </data>
   <data name="ExecutableLineBreak" xml:space="preserve">
-    <value>Egysoros parancsnevet vagy útvonalat adjon meg.</value>
+    <value>Egysoros parancsnevet vagy elérési utat adjon meg.</value>
   </data>
   <data name="FetchPruneOption" xml:space="preserve">
     <value>Törölt távoli ágak eltávolítása (prune)</value>
@@ -942,7 +942,7 @@ Fájlobjektum, 3. fázis: {fileObject}</value>
     <value>Revíziók követése, módosítások összehasonlítása és sorok visszakövetése a commitjaikig.</value>
   </data>
   <data name="FilePathField" xml:space="preserve">
-    <value>Fájlútvonal</value>
+    <value>Fájl elérési útja</value>
   </data>
   <data name="FirstLineField" xml:space="preserve">
     <value>Első sor</value>
@@ -1641,7 +1641,7 @@ Távoli tároló: {remote}</value>
     <value>Tároló megnyitása</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal folyamatban · {files}} Merge {Merge folyamatban · {files}} Rebase {Rebase folyamatban · {files}} CherryPick {CherryPick folyamatban · {files}} Revert {Revert folyamatban · {files}} other {Bisect folyamatban · {files}}}</value>
+    <value>{kind, select, Normal {Művelet folyamatban · {files}} Merge {Merge folyamatban · {files}} Rebase {Rebase folyamatban · {files}} CherryPick {Cherry-pick folyamatban · {files}} Revert {Revert folyamatban · {files}} other {Bisect folyamatban · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Git-művelet kimenete</value>

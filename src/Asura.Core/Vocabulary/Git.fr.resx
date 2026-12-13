@@ -1641,7 +1641,7 @@ Dépôt distant : {remote}</value>
     <value>Ouvrir un dépôt</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal en cours · {files}} Merge {Merge en cours · {files}} Rebase {Rebase en cours · {files}} CherryPick {CherryPick en cours · {files}} Revert {Revert en cours · {files}} other {Bisect en cours · {files}}}</value>
+    <value>{kind, select, Normal {Opération en cours · {files}} Merge {Fusion en cours · {files}} Rebase {Rebasage en cours · {files}} CherryPick {Cherry-pick en cours · {files}} Revert {Revert en cours · {files}} other {Bisect en cours · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Sortie de l'opération Git</value>

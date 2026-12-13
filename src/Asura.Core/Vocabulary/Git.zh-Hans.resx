@@ -1641,7 +1641,7 @@ Git Flow 会在失败时停止。请先解决冲突并继续正在进行的合�
     <value>打开仓库</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal 正在进行 · {files}} Merge {Merge 正在进行 · {files}} Rebase {Rebase 正在进行 · {files}} CherryPick {CherryPick 正在进行 · {files}} Revert {Revert 正在进行 · {files}} other {Bisect 正在进行 · {files}}}</value>
+    <value>{kind, select, Normal {操作正在进行 · {files}} Merge {合并正在进行 · {files}} Rebase {变基正在进行 · {files}} CherryPick {拣选正在进行 · {files}} Revert {还原正在进行 · {files}} other {二分查找正在进行 · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Git 操作输出</value>

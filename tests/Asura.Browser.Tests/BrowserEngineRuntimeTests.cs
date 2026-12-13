@@ -1,3 +1,5 @@
+using System.Globalization;
+using Asura.Application.Localization;
 using Asura.SecurityCampaign.Tests;
 using Exclr8Cef;
 
@@ -97,6 +99,71 @@ public sealed class BrowserEngineRuntimeTests
         Assert.Equal(options.ProfileDirectory, settings.RootCachePath);
         Assert.True(settings.PersistSessionCookies);
         Assert.Equal(Cef.CefLogSeverity.Disable, settings.LogSeverity);
+    }
+
+    [Theory]
+    [InlineData("en", "en-US")]
+    [InlineData("en-US", "en-US")]
+    [InlineData("en-GB", "en-GB")]
+    [InlineData("de", "de")]
+    [InlineData("de-AT", "de")]
+    [InlineData("nb-NO", "nb")]
+    [InlineData("pt", "pt-BR")]
+    [InlineData("pt-BR", "pt-BR")]
+    [InlineData("pt-PT", "pt-PT")]
+    [InlineData("zh-Hans", "zh-CN")]
+    [InlineData("zh-Hans-CN", "zh-CN")]
+    [InlineData("zh-Hant", "zh-TW")]
+    [InlineData("zh-TW", "zh-TW")]
+    public void TheBrowserLocaleFollowsTheAppLanguage(string language, string expected)
+    {
+        Assert.Equal(expected, BrowserEngineLocale.For(CultureInfo.GetCultureInfo(language)));
+    }
+
+    [Fact]
+    public void EveryShippedLanguageHasAChromiumLocale()
+    {
+        // The locale files of the pinned CEF runtime, without the grammatical
+        // gender variants Chromium loads beside each one.
+        string[] chromium =
+        [
+            "af", "am", "ar", "bg", "bn", "ca", "cs", "da", "de", "el", "en-GB", "en-US", "es", "es-419",
+            "et", "fa", "fi", "fil", "fr", "gu", "he", "hi", "hr", "hu", "id", "it", "ja", "kn", "ko", "lt",
+            "lv", "ml", "mr", "ms", "nb", "nl", "pl", "pt-BR", "pt-PT", "ro", "ru", "sk", "sl", "sr", "sv",
+            "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "zh-CN", "zh-TW",
+        ];
+
+        foreach (var language in LocaleResolution.ShippedLanguages(productionBuild: true))
+        {
+            Assert.Contains(BrowserEngineLocale.For(CultureInfo.GetCultureInfo(language)), chromium, StringComparer.Ordinal);
+        }
+    }
+
+    [Fact]
+    public void TheBrowserLocaleIsLeftToChromiumWithoutALanguage()
+    {
+        Assert.Null(BrowserEngineLocale.For(CultureInfo.InvariantCulture));
+    }
+
+    [Fact]
+    public void RuntimeSettingsCarryTheAppLanguage()
+    {
+        var previous = CultureInfo.CurrentUICulture;
+        try
+        {
+            CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("zh-Hant");
+            var settings = BrowserEngineRuntime.CreateSettings(new BrowserEngineRuntimeOptions(
+                Path.Combine("relative", "profile"),
+                Path.Combine("relative", "logs", "cef.log"),
+                "1.0.0"));
+
+            Assert.Equal("zh-TW", settings.Locale);
+            Assert.Null(settings.AcceptLanguageList);
+        }
+        finally
+        {
+            CultureInfo.CurrentUICulture = previous;
+        }
     }
 
     [Fact(DisplayName = "secrecy.cef-console-adapter managed CEF callback redacts shared canaries")]

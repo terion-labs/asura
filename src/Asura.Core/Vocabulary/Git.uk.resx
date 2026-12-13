@@ -1641,7 +1641,7 @@ ID блокування: {id}
     <value>Відкрити репозиторій</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Виконується Normal · {files}} Merge {Виконується Merge · {files}} Rebase {Виконується Rebase · {files}} CherryPick {Виконується CherryPick · {files}} Revert {Виконується Revert · {files}} other {Виконується Bisect · {files}}}</value>
+    <value>{kind, select, Normal {Виконується операція · {files}} Merge {Виконується злиття · {files}} Rebase {Виконується перебазування · {files}} CherryPick {Виконується cherry-pick · {files}} Revert {Виконується відкат · {files}} other {Виконується bisect · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Вивід операції Git</value>

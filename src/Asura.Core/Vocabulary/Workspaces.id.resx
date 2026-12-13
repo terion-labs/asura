@@ -49,10 +49,10 @@
     <value>Peluncur</value>
   </data>
   <data name="AddPanelNeedsTabBrowser" xml:space="preserve">
-    <value>Buka ruang kerja atau koneksi sebelum menambahkan panel Peramban.</value>
+    <value>Buka ruang kerja atau koneksi sebelum menambahkan panel Browser.</value>
   </data>
   <data name="AddPanelNeedsTabDatabase" xml:space="preserve">
-    <value>Buka ruang kerja atau koneksi sebelum menambahkan panel Basis Data.</value>
+    <value>Buka ruang kerja atau koneksi sebelum menambahkan panel Database.</value>
   </data>
   <data name="AddPanelNeedsTabFiles" xml:space="preserve">
     <value>Buka ruang kerja atau koneksi sebelum menambahkan panel File.</value>
@@ -118,7 +118,7 @@
     <value>Tata letak ruang kerja belum siap disimpan. Tunggu hingga semua panelnya selesai dibuka lalu coba lagi.</value>
   </data>
   <data name="AutoSaveSecretStoreLocked" xml:space="preserve">
-    <value>Tata letak ruang kerja tidak disimpan karena koneksi basis data tidak dapat dilindungi. Buka kunci {store} atau pulihkan koneksi tersebut, lalu coba lagi. Ruang kerja sebelumnya tidak berubah.</value>
+    <value>Tata letak ruang kerja tidak disimpan karena koneksi database tidak dapat dilindungi. Buka kunci {store} atau pulihkan koneksi tersebut, lalu coba lagi. Ruang kerja sebelumnya tidak berubah.</value>
   </data>
   <data name="BrowserProfileDescription" xml:space="preserve">
     <value>Bagikan cookie dan penyimpanan situs dengan ruang kerja lain selama sesi aplikasi ini, atau biarkan ruang kerja ini tetap terisolasi.</value>
@@ -355,7 +355,7 @@
     <value>Salinan layar tersimpan</value>
   </data>
   <data name="EditorAddBrowser" xml:space="preserve">
-    <value>Tambah Peramban</value>
+    <value>Tambah Browser</value>
   </data>
   <data name="EditorAddConnectionAccessibleName" xml:space="preserve">
     <value>Tambahkan koneksi ke ruang kerja ini</value>
@@ -364,7 +364,7 @@
     <value>Tambah koneksi…</value>
   </data>
   <data name="EditorAddDatabase" xml:space="preserve">
-    <value>Tambah Basis Data</value>
+    <value>Tambah Database</value>
   </data>
   <data name="EditorAddDocker" xml:space="preserve">
     <value>Tambah Docker</value>
@@ -445,10 +445,10 @@
     <value>Simpan otomatis</value>
   </data>
   <data name="EditorBrowserProfileAccessibleName" xml:space="preserve">
-    <value>Profil peramban ruang kerja</value>
+    <value>Profil browser ruang kerja</value>
   </data>
   <data name="EditorBrowserProfileLabel" xml:space="preserve">
-    <value>Profil peramban</value>
+    <value>Profil browser</value>
   </data>
   <data name="EditorChangeDefaultAiAccessibleName" xml:space="preserve">
     <value>Ubah default di pengaturan AI</value>
@@ -865,7 +865,7 @@
     <value>Gunakan Default Aplikasi mengikuti pengaturan tingkat aplikasi di Pengaturan.</value>
   </data>
   <data name="EditorTerminalsBrowserHeading" xml:space="preserve">
-    <value>Terminal dan peramban</value>
+    <value>Terminal dan browser</value>
   </data>
   <data name="EditorThisWorkspaceOnly" xml:space="preserve">
     <value>Hanya ruang kerja ini</value>
@@ -949,13 +949,13 @@
     <value>pembuatan tab agen</value>
   </data>
   <data name="GraphOperationBrowserCreation" xml:space="preserve">
-    <value>pembuatan peramban</value>
+    <value>pembuatan browser</value>
   </data>
   <data name="GraphOperationBrowserLinkPanelSplit" xml:space="preserve">
-    <value>pembagian panel tautan peramban</value>
+    <value>pembagian panel tautan browser</value>
   </data>
   <data name="GraphOperationBrowserNewTabCreation" xml:space="preserve">
-    <value>pembuatan tab baru peramban</value>
+    <value>pembuatan tab baru browser</value>
   </data>
   <data name="GraphOperationChangedBeforeRetry" xml:space="preserve">
     <value>Ruang kerja berubah sebelum {operation} dapat dicoba ulang. Coba lagi.</value>
@@ -979,16 +979,16 @@
     <value>pembuatan tab shell kontainer</value>
   </data>
   <data name="GraphOperationDatabaseConnectionTabCreation" xml:space="preserve">
-    <value>pembuatan tab koneksi basis data</value>
+    <value>pembuatan tab koneksi database</value>
   </data>
   <data name="GraphOperationDatabaseObjectTabCreation" xml:space="preserve">
-    <value>pembuatan tab objek basis data</value>
+    <value>pembuatan tab objek database</value>
   </data>
   <data name="GraphOperationDatabasePanelCreation" xml:space="preserve">
-    <value>pembuatan panel Basis Data</value>
+    <value>pembuatan panel Database</value>
   </data>
   <data name="GraphOperationDatabaseViewerTabCreation" xml:space="preserve">
-    <value>pembuatan tab penampil basis data</value>
+    <value>pembuatan tab penampil database</value>
   </data>
   <data name="GraphOperationDockerPanelCreation" xml:space="preserve">
     <value>pembuatan panel Docker</value>
@@ -1018,10 +1018,10 @@
     <value>pembuatan file kontainer Kubernetes</value>
   </data>
   <data name="GraphOperationKubernetesForwardBrowser" xml:space="preserve">
-    <value>pembuatan peramban penerusan Kubernetes</value>
+    <value>pembuatan browser penerusan Kubernetes</value>
   </data>
   <data name="GraphOperationKubernetesForwardDatabase" xml:space="preserve">
-    <value>pembuatan basis data penerusan Kubernetes</value>
+    <value>pembuatan database penerusan Kubernetes</value>
   </data>
   <data name="GraphOperationKubernetesPanelCreation" xml:space="preserve">
     <value>pembuatan panel Kubernetes</value>
@@ -1156,7 +1156,7 @@
     <value>Kode</value>
   </data>
   <data name="IconDatabase" xml:space="preserve">
-    <value>Basis Data</value>
+    <value>Database</value>
   </data>
   <data name="IconDesktop" xml:space="preserve">
     <value>Lokal</value>

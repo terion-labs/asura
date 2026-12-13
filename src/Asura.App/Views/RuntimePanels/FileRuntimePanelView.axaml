@@ -662,7 +662,11 @@
                     IsVisible="{Binding HasPreviewToggles}">
                   <ItemsControl ItemsSource="{Binding PreviewToggles}">
                     <ItemsControl.ItemsPanel>
-                      <ItemsPanelTemplate><StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceMd}" /></ItemsPanelTemplate>
+                      <!-- A wrap panel hands the strips the card's width, so a
+                           strip whose labels are longer in a language
+                           ("Προεπισκόπηση") narrows its segments to fit
+                           instead of running past the card's edge. -->
+                      <ItemsPanelTemplate><WrapPanel Orientation="Horizontal" ItemSpacing="{DynamicResource ShellSpaceMd}" LineSpacing="{DynamicResource ShellSpaceXs}" /></ItemsPanelTemplate>
                     </ItemsControl.ItemsPanel>
                     <ItemsControl.ItemTemplate>
                       <DataTemplate x:DataType="vm:PreviewToggleViewModel">

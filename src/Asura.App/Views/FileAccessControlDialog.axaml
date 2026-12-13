@@ -26,17 +26,26 @@
          window takes the height of what it holds. An object store can carry
          up to a hundred grants, so past about ten rows the table scrolls
          inside its card and the heading and mode line stay in view. -->
-    <Grid RowDefinitions="Auto,Auto,Auto">
-      <Grid ColumnDefinitions="*,150,Auto" Margin="{controls:Inset Horizontal=Md, Bottom=Xs}">
+    <!-- The heading and every row share their privilege and run columns, so
+         a column takes the width of the widest thing in it, heading or
+         control, and the heading stays over its controls in every language. -->
+    <Grid RowDefinitions="Auto,Auto,Auto" Grid.IsSharedSizeScope="True">
+      <Grid Margin="{controls:Inset Horizontal=Md, Bottom=Xs}">
+        <Grid.ColumnDefinitions>
+          <ColumnDefinition Width="*" />
+          <ColumnDefinition Width="Auto" SharedSizeGroup="AccessPrivilege" />
+          <ColumnDefinition Width="Auto" SharedSizeGroup="AccessRun" />
+        </Grid.ColumnDefinitions>
         <TextBlock Classes="Eyebrow" Text="{x:Static v:CommonText.Name}" />
         <TextBlock Grid.Column="1" Classes="Eyebrow" Text="{x:Static v:FilesText.AccessControlPrivilegeColumn}" />
-        <!-- Sized to the checkbox below it rather than to the word, so the two
-             line up and the column takes no more room than the control needs.
-             Hidden, it measures nothing and the column closes up entirely,
-             which is what an object store's table wants. -->
+        <!-- At least as wide as the checkbox below it, so the two line up
+             and the column takes no more room than the control needs; a
+             longer word ("Ausführen") widens the column for both. Hidden, it
+             measures nothing and the column closes up entirely, which is
+             what an object store's table wants. -->
         <TextBlock
             Grid.Column="2"
-            Width="38"
+            MinWidth="38"
             Classes="Eyebrow"
             Text="{x:Static v:FilesText.AccessControlExecuteColumn}"
             TextAlignment="Center"
@@ -49,12 +58,20 @@
             <ItemsControl.ItemTemplate>
               <DataTemplate DataType="vm:FileAccessRowViewModel">
                 <!-- Every row one line at the control height, so the table keeps
-                     one rhythm whether or not a party has an account id. -->
+                     one rhythm whether or not a party has an account id. The
+                     privilege picker is at least 150 wide and grows to the
+                     choice it shows rather than trimming it ("Lesen &
+                     Schreiben"); the shared column keeps every row's picker
+                     the same width. -->
                 <Grid
                     MinHeight="{DynamicResource ShellControlMinHeight}"
                     Margin="{controls:Inset Horizontal=Md, Vertical=Xs}"
-                    ColumnDefinitions="*,150,Auto"
                     ColumnSpacing="{DynamicResource ShellSpaceSm}">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" SharedSizeGroup="AccessPrivilege" />
+                    <ColumnDefinition Width="Auto" SharedSizeGroup="AccessRun" />
+                  </Grid.ColumnDefinitions>
                   <TextBlock
                       VerticalAlignment="Center"
                       Classes="MiddleTruncated"
@@ -62,6 +79,7 @@
                       ToolTip.Tip="{Binding NameTip}" />
                   <ComboBox
                       Grid.Column="1"
+                      MinWidth="150"
                       HorizontalAlignment="Stretch"
                       ItemsSource="{Binding Choices}"
                       SelectedItem="{Binding Privilege, Mode=TwoWay}"

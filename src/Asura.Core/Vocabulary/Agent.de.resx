@@ -1846,13 +1846,13 @@
     <value>Keine passenden Modelle</value>
   </data>
   <data name="NewConversationButton" xml:space="preserve">
-    <value>Neue Konversation</value>
+    <value>Neue Unterhaltung</value>
   </data>
   <data name="NewConversationButtonName" xml:space="preserve">
-    <value>Neue KI-Konversation starten</value>
+    <value>Neue KI-Unterhaltung starten</value>
   </data>
   <data name="NewConversationWhileWorking" xml:space="preserve">
-    <value>Während der Agent arbeitet, kann keine neue Konversation gestartet werden. Stoppen Sie ihn zuerst.</value>
+    <value>Während der Agent arbeitet, kann keine neue Unterhaltung gestartet werden. Stoppen Sie ihn zuerst.</value>
   </data>
   <data name="NoModel" xml:space="preserve">
     <value>Kein Modell</value>
@@ -1864,10 +1864,10 @@
     <value>Nicht gemeldet</value>
   </data>
   <data name="OpenConversationFailed" xml:space="preserve">
-    <value>Asura konnte die gespeicherte Konversation nicht öffnen. Versuchen Sie es erneut.</value>
+    <value>Asura konnte die gespeicherte Unterhaltung nicht öffnen. Versuchen Sie es erneut.</value>
   </data>
   <data name="OpenConversationName" xml:space="preserve">
-    <value>Konversation {title} öffnen</value>
+    <value>Unterhaltung {title} öffnen</value>
   </data>
   <data name="OpenImagePreviewName" xml:space="preserve">
     <value>Bildvorschau {name} öffnen</value>
@@ -1879,7 +1879,7 @@
     <value>Das eingefügte Bild ist zu groß. Verkleinern Sie es, bevor Sie es erneut einfügen.</value>
   </data>
   <data name="PendingCapabilityNotice" xml:space="preserve">
-    <value>Fähigkeiten werden beim Senden anhand des ausgewählten Panel-Umfangs überprüft.</value>
+    <value>Fähigkeiten werden beim Senden anhand des ausgewählten Panel-Geltungsbereichs überprüft.</value>
   </data>
   <data name="PendingImagesCount" xml:space="preserve">
     <value>{count, plural, other {# Bilder angehängt}}</value>
@@ -1894,7 +1894,7 @@
     <value>Aus</value>
   </data>
   <data name="PersistenceConversationNotSaved" xml:space="preserve">
-    <value>Konversation nicht gespeichert</value>
+    <value>Unterhaltung nicht gespeichert</value>
   </data>
   <data name="PersistenceHiddenNotSaved" xml:space="preserve">
     <value>Verborgener Inhalt nicht gespeichert</value>
@@ -2842,7 +2842,7 @@
     <value>Setzen Sie den aktuellen Lauf zurück, bevor Sie seine vertrauenswürdige Richtlinie ändern.</value>
   </data>
   <data name="RuntimeClearBeforeScopeChange" xml:space="preserve">
-    <value>Setzen Sie den aktuellen Lauf zurück, bevor Sie seinen Panel-Umfang ändern.</value>
+    <value>Setzen Sie den aktuellen Lauf zurück, bevor Sie seinen Panel-Geltungsbereich ändern.</value>
   </data>
   <data name="RuntimeClearExternalRunFirst" xml:space="preserve">
     <value>Setzen Sie den externen MCP-Lauf zurück, bevor Sie den internen Agenten starten.</value>
@@ -3085,7 +3085,7 @@
     <value>Die letzten Nachrichten konnten nicht gespeichert werden.</value>
   </data>
   <data name="RuntimeResolvingScope" xml:space="preserve">
-    <value>Ausgewählter Panel-Umfang wird aufgelöst…</value>
+    <value>Ausgewählter Panel-Geltungsbereich wird aufgelöst…</value>
   </data>
   <data name="RuntimeResumingConversation" xml:space="preserve">
     <value>Unterhaltung wird fortgesetzt…</value>
@@ -3304,7 +3304,7 @@
     <value>Wählen Sie vor dem Senden mindestens ein aktives Terminal aus.</value>
   </data>
   <data name="ScopeSelectCapablePanel" xml:space="preserve">
-    <value>Wählen Sie ein Panel vom Typ „Terminal“, „Browser“, „Dateien“, „Statistiken“ oder „Prozesse“ oder einen größeren Agenten-Umfang aus.</value>
+    <value>Wählen Sie ein Panel vom Typ „Terminal“, „Browser“, „Dateien“, „Statistiken“ oder „Prozesse“ oder einen größeren Agent-Geltungsbereich aus.</value>
   </data>
   <data name="ScopeSelectNoMore" xml:space="preserve">
     <value>{maximum, plural, one {Wählen Sie höchstens # Terminal aus.} other {Wählen Sie höchstens # Terminals aus.}}</value>

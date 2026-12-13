@@ -46,6 +46,8 @@ public sealed partial class KubernetesRuntimePanelView : UserControl, IPanelComm
         DataContextChanged += OnDataContextChanged;
         NavigationList.AddHandler(TextInputEvent, OnNavigationTextInput, RoutingStrategies.Tunnel);
         ResourceList.AddHandler(TextInputEvent, OnResourceTextInput, RoutingStrategies.Tunnel);
+        ResourceList.SizeChanged += (_, _) => FitColumnsToHeadings();
+        NamespacePicker.SizeChanged += (_, _) => FitNamespacePickerToAllNamespaces();
     }
 
     public event EventHandler<KubernetesForwardViewModel>? ForwardBrowserRequested;
@@ -124,6 +126,82 @@ public sealed partial class KubernetesRuntimePanelView : UserControl, IPanelComm
     }
 
     private void UpdateLayoutMode() => _observed?.SetViewportWidth(Bounds.Width);
+
+    /// <summary>
+    /// The picker's cap keeps a long namespace name from claiming the
+    /// toolbar, and a name past it is cut in the middle as data is. "All
+    /// namespaces" is not a name but the app's own words, so the cap is
+    /// never narrower than those words in the language shown ("Wszystkie
+    /// przestrzenie nazw"); in English they fit well inside it.
+    /// </summary>
+    private void FitNamespacePickerToAllNamespaces()
+    {
+        var label = NamespaceSelectionLabel;
+        if (NamespacePicker.Bounds.Width <= 0 || label.Bounds.Width <= 0)
+        {
+            return;
+        }
+
+        using var layout = new Avalonia.Media.TextFormatting.TextLayout(
+            Asura.Core.Vocabulary.KubernetesText.AllNamespaces,
+            new Avalonia.Media.Typeface(label.FontFamily, label.FontStyle, label.FontWeight, label.FontStretch),
+            label.FontSize,
+            label.Foreground,
+            textWrapping: Avalonia.Media.TextWrapping.NoWrap);
+        // Whatever of the picker's width its label does not get: insets,
+        // the chevron and the gap before it.
+        var chrome = NamespacePicker.Bounds.Width - label.Bounds.Width;
+        var needed = Math.Ceiling(layout.WidthIncludingTrailingWhitespace + chrome);
+        if (needed > NamespacePicker.MaxWidth)
+        {
+            NamespacePicker.MaxWidth = needed;
+        }
+    }
+
+    /// <summary>
+    /// The table's fixed columns are sized for their English headings and
+    /// their values. A heading that is longer in the language shown
+    /// ("Uudelleenkäynnistykset", "Kontrolowany przez") widens its column
+    /// to read whole, sort chevron included, rather than running under the
+    /// next heading; a column whose heading already fits keeps its width.
+    /// </summary>
+    private void FitColumnsToHeadings()
+    {
+        if (ResourceList.GetVisualDescendants().OfType<DataGridColumnHeader>().FirstOrDefault() is not { } header)
+        {
+            return;
+        }
+
+        var typeface = new Avalonia.Media.Typeface(header.FontFamily, header.FontStyle, header.FontWeight, header.FontStretch);
+        var chevron = this.TryFindResource("ShellSpaceMd", out var value) && value is double space ? space : 0;
+        // The insets, the room the sort chevron keeps clear, and the divider.
+        var chrome = header.Padding.Left + header.Padding.Right + chevron + 1;
+        foreach (var column in ResourceList.Columns)
+        {
+            if (column.Header is not string { Length: > 0 } heading)
+            {
+                continue;
+            }
+
+            using var layout = new Avalonia.Media.TextFormatting.TextLayout(
+                heading,
+                typeface,
+                header.FontSize,
+                header.Foreground,
+                textWrapping: Avalonia.Media.TextWrapping.NoWrap);
+            var needed = Math.Ceiling(layout.WidthIncludingTrailingWhitespace + chrome);
+            if (needed <= column.MinWidth)
+            {
+                continue;
+            }
+
+            column.MinWidth = needed;
+            if (column.Width.IsAbsolute && column.Width.Value < needed)
+            {
+                column.Width = new DataGridLength(needed);
+            }
+        }
+    }
 
     private void OnToggleNavigatorClick(object? sender, RoutedEventArgs e) => _observed?.ToggleNavigator();
 

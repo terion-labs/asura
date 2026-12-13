@@ -1639,7 +1639,7 @@ O Git Flow para em caso de falha. Resolva e continue um merge ativo antes de ret
     <value>Abrir repositório</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal em andamento · {files}} Merge {Merge em andamento · {files}} Rebase {Rebase em andamento · {files}} CherryPick {CherryPick em andamento · {files}} Revert {Revert em andamento · {files}} other {Bisect em andamento · {files}}}</value>
+    <value>{kind, select, Normal {Operação em andamento · {files}} Merge {Merge em andamento · {files}} Rebase {Rebase em andamento · {files}} CherryPick {Cherry-pick em andamento · {files}} Revert {Revert em andamento · {files}} other {Bisect em andamento · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Saída da operação do Git</value>

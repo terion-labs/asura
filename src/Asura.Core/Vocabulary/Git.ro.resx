@@ -1641,7 +1641,7 @@ Remote: {remote}</value>
     <value>Deschide depozit</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal în curs · {files}} Merge {Merge în curs · {files}} Rebase {Rebase în curs · {files}} CherryPick {CherryPick în curs · {files}} Revert {Revert în curs · {files}} other {Bisect în curs · {files}}}</value>
+    <value>{kind, select, Normal {Operațiune în curs · {files}} Merge {Îmbinare în curs · {files}} Rebase {Rebase în curs · {files}} CherryPick {Cherry-pick în curs · {files}} Revert {Revert în curs · {files}} other {Bisect în curs · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Rezultat operațiune Git</value>

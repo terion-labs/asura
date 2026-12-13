@@ -1,4 +1,5 @@
 using System.Diagnostics;
+using System.Globalization;
 using System.Runtime.InteropServices;
 using Asura.Application;
 using Avalonia;
@@ -343,6 +344,9 @@ public static class BrowserEngineRuntime
             // receive child cache paths under this owner-private working root.
             CachePath = null,
             RootCachePath = options.ProfileDirectory,
+            // The language is fixed for the life of the process, so the
+            // browser takes the one the rest of the app is already in.
+            Locale = BrowserEngineLocale.For(CultureInfo.CurrentUICulture),
             // Leave Chromium's user agent and client hints consistent. CEF's
             // UserAgentProduct replaces the Chrome/version token; it does not
             // append application branding to the default user agent.

@@ -146,9 +146,22 @@ public sealed class SettingsSystemLayoutHeadlessTests
                 Assert.Equal(white, Color(Part<SymbolIcon>(item, "NavigationIcon").Foreground));
 
                 // A 32-point row standing 10 in from both of the sidebar's
-                // edges, its tile 9 in from the row's.
+                // edges, its tile 9 in from the row's. A name the sidebar is
+                // too narrow for takes a second line and the row grows for
+                // it; the headless platform's wide glyphs wrap the longer
+                // English names, which the product's font does not.
                 var row = Part<Button>(item, "NavigationButton");
-                Assert.Equal(32, row.Bounds.Height, precision: 0);
+                var title = row.GetVisualDescendants().OfType<TextBlock>().Single();
+                Assert.InRange(title.TextLayout.TextLines.Count, 1, 2);
+                if (title.TextLayout.TextLines.Count == 1)
+                {
+                    Assert.Equal(32, row.Bounds.Height, precision: 0);
+                }
+                else
+                {
+                    Assert.Equal(title.Bounds.Height + 8, row.Bounds.Height, precision: 0);
+                }
+
                 var origin = row.TranslatePoint(default, sidebar)!.Value;
                 Assert.Equal(10, origin.X, precision: 0);
                 Assert.Equal(sidebar.Bounds.Width - 20, row.Bounds.Width, precision: 0);

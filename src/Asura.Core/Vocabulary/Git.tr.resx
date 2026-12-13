@@ -1638,7 +1638,7 @@ Uzak depo: {remote}</value>
     <value>Depo aç</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal devam ediyor · {files}} Merge {Merge devam ediyor · {files}} Rebase {Rebase devam ediyor · {files}} CherryPick {CherryPick devam ediyor · {files}} Revert {Revert devam ediyor · {files}} other {Bisect devam ediyor · {files}}}</value>
+    <value>{kind, select, Normal {İşlem devam ediyor · {files}} Merge {Birleştirme devam ediyor · {files}} Rebase {Rebase devam ediyor · {files}} CherryPick {Cherry-pick devam ediyor · {files}} Revert {Geri alma devam ediyor · {files}} other {Bisect devam ediyor · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Git işlem çıktısı</value>

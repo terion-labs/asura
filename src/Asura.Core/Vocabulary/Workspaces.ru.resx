@@ -412,7 +412,7 @@
     <value>Когда этот параметр включён, обращение к провайдеру идёт через маршрут этого рабочего пространства, и провайдеры, доступные только на этом компьютере, выбрать нельзя. Когда выключен — используется сеть этого компьютера.</value>
   </data>
   <data name="EditorAgentInEnvironmentLabel" xml:space="preserve">
-    <value>Запускать ИИ-агента в окружении рабочего пространства</value>
+    <value>Запускать ИИ-агента в среде рабочего пространства</value>
   </data>
   <data name="EditorAiDescription" xml:space="preserve">
     <value>Провайдер, модель, инструкции и разрешения для инструментов, которые агент использует в этом рабочем пространстве.</value>
@@ -472,7 +472,7 @@
     <value>Цвет</value>
   </data>
   <data name="EditorCompactionModelAccessibleName" xml:space="preserve">
-    <value>Модель сжатия переписки в рабочем пространстве</value>
+    <value>Модель сжатия диалогов в рабочем пространстве</value>
   </data>
   <data name="EditorCompactionModelLabel" xml:space="preserve">
     <value>Модель сжатия</value>
@@ -544,10 +544,10 @@
     <value>Общие</value>
   </data>
   <data name="EditorGuestPathAccessibleName" xml:space="preserve">
-    <value>Путь внутри окружения</value>
+    <value>Путь внутри среды</value>
   </data>
   <data name="EditorGuestPathWatermark" xml:space="preserve">
-    <value>Путь внутри окружения, например /workspace</value>
+    <value>Путь внутри среды, например /workspace</value>
   </data>
   <data name="EditorHostFolderAccessibleName" xml:space="preserve">
     <value>Папка на хосте</value>
@@ -574,13 +574,13 @@
     <value>Оставьте пустым, чтобы использовать инструкции приложения.</value>
   </data>
   <data name="EditorIsolateDescription" xml:space="preserve">
-    <value>Это рабочее пространство запускается в собственном Linux-окружении, которое сохраняет установленные пакеты. Его панели, подключения и терминалы работают там и выходят в сеть оттуда.</value>
+    <value>Это рабочее пространство запускается в собственной Linux-среде, которая сохраняет установленные пакеты. Его панели, подключения и терминалы работают там и выходят в сеть оттуда.</value>
   </data>
   <data name="EditorIsolateLabel" xml:space="preserve">
     <value>Изолировать рабочее пространство</value>
   </data>
   <data name="EditorIsolationDescription" xml:space="preserve">
-    <value>Изоляция запускает это рабочее пространство в его собственном постоянном окружении, отдельно от хоста и других рабочих пространств.</value>
+    <value>Изоляция запускает это рабочее пространство в его собственной постоянной среде, отдельно от хоста и других рабочих пространств.</value>
   </data>
   <data name="EditorIsolationHeading" xml:space="preserve">
     <value>Изоляция</value>
@@ -685,7 +685,7 @@
     <value>Сохранённых маршрутов пока нет.</value>
   </data>
   <data name="EditorNoSharedFolders" xml:space="preserve">
-    <value>Общих папок нет. Окружение хранит свои файлы изолированно, пока вы не добавите папку.</value>
+    <value>Общих папок нет. Среда хранит свои файлы изолированно, пока вы не добавите папку.</value>
   </data>
   <data name="EditorNoTabSelected" xml:space="preserve">
     <value>Выберите вкладку выше, чтобы задать её название, открываемый элемент и панели.</value>
@@ -742,19 +742,19 @@
     <value>Профиль провайдера</value>
   </data>
   <data name="EditorReadWriteNote" xml:space="preserve">
-    <value>Режим чтения и записи позволяет программам в окружении изменять эти файлы.</value>
+    <value>Режим чтения и записи позволяет программам в среде изменять эти файлы.</value>
   </data>
   <data name="EditorRecreateAccessibleName" xml:space="preserve">
-    <value>Пересоздать окружение рабочего пространства</value>
+    <value>Пересоздать среду рабочего пространства</value>
   </data>
   <data name="EditorRecreateButton" xml:space="preserve">
-    <value>Пересоздать окружение…</value>
+    <value>Пересоздать среду…</value>
   </data>
   <data name="EditorRecreateDescription" xml:space="preserve">
-    <value>Начать заново с указанного выше образа. Всё, что установлено или сохранено только внутри окружения, будет удалено; ваши папки на этом компьютере останутся нетронутыми.</value>
+    <value>Начать заново с указанного выше образа. Всё, что установлено или сохранено только внутри среды, будет удалено; ваши папки на этом компьютере останутся нетронутыми.</value>
   </data>
   <data name="EditorRecreateLabel" xml:space="preserve">
-    <value>Пересоздать окружение</value>
+    <value>Пересоздать среду</value>
   </data>
   <data name="EditorRemovePanel" xml:space="preserve">
     <value>Удалить панель</value>
@@ -784,7 +784,7 @@
     <value>Маршрут</value>
   </data>
   <data name="EditorRuntimeImageAccessibleName" xml:space="preserve">
-    <value>Образ окружения рабочего пространства</value>
+    <value>Образ среды рабочего пространства</value>
   </data>
   <data name="EditorRuntimeImageLabel" xml:space="preserve">
     <value>Образ среды выполнения</value>
@@ -820,7 +820,7 @@
     <value>Общие подключения</value>
   </data>
   <data name="EditorSharedFoldersDescription" xml:space="preserve">
-    <value>Внутри окружения видны только эти папки на этом компьютере — каждая по заданному вами пути. Сохранение изменений здесь перезапустит открытое рабочее пространство после подтверждения.</value>
+    <value>Внутри среды видны только эти папки на этом компьютере — каждая по заданному вами пути. Сохранение изменений здесь перезапустит открытое рабочее пространство после подтверждения.</value>
   </data>
   <data name="EditorSharedFoldersLabel" xml:space="preserve">
     <value>Общие папки</value>
@@ -871,7 +871,7 @@
     <value>Только для этого рабочего пространства</value>
   </data>
   <data name="EditorTitleModelAccessibleName" xml:space="preserve">
-    <value>Модель заголовков переписки в рабочем пространстве</value>
+    <value>Модель заголовков диалогов в рабочем пространстве</value>
   </data>
   <data name="EditorTitleModelLabel" xml:space="preserve">
     <value>Модель заголовков</value>

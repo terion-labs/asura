@@ -1641,7 +1641,7 @@ ID блокировки: {id}
     <value>Открыть репозиторий</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Выполняется Normal · {files}} Merge {Выполняется Merge · {files}} Rebase {Выполняется Rebase · {files}} CherryPick {Выполняется CherryPick · {files}} Revert {Выполняется Revert · {files}} other {Выполняется Bisect · {files}}}</value>
+    <value>{kind, select, Normal {Выполняется операция · {files}} Merge {Выполняется слияние · {files}} Rebase {Выполняется перебазирование · {files}} CherryPick {Выполняется cherry-pick · {files}} Revert {Выполняется откат · {files}} other {Выполняется bisect · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Вывод операции Git</value>

@@ -589,7 +589,7 @@
     <value>Bemenet küldése kifejezetten megnyitott pod-terminálokba.</value>
   </data>
   <data name="CapabilityDescriptionMcpTools" xml:space="preserve">
-    <value>A beállított MCP-szerverek által közzétett eszközök használata.</value>
+    <value>A beállított MCP-kiszolgálók által közzétett eszközök használata.</value>
   </data>
   <data name="CapabilityDescriptionProcessControl" xml:space="preserve">
     <value>Helyi folyamatok vezérlése, amikor módosító eszközök érhetők el.</value>
@@ -1135,7 +1135,7 @@
     <value>Az Asura nem tudta befejezni a műveletet. Próbálja újra.</value>
   </data>
   <data name="LocalMcpApplyPortName" xml:space="preserve">
-    <value>Asura MCP-szerver portjának alkalmazása vagy újrapróbálkozás</value>
+    <value>Asura MCP-kiszolgáló portjának alkalmazása vagy újrapróbálkozás</value>
   </data>
   <data name="LocalMcpApplying" xml:space="preserve">
     <value>MCP-beállítások alkalmazása…</value>
@@ -1150,37 +1150,37 @@
     <value>Asura MCP-hitelesítési token másolása</value>
   </data>
   <data name="LocalMcpCopyUrlName" xml:space="preserve">
-    <value>Asura MCP-szerver URL-jének másolása</value>
+    <value>Asura MCP-kiszolgáló URL-jének másolása</value>
   </data>
   <data name="LocalMcpCopyUrlTooltip" xml:space="preserve">
-    <value>Szerver-URL másolása</value>
+    <value>Kiszolgáló-URL másolása</value>
   </data>
   <data name="LocalMcpDescription" xml:space="preserve">
     <value>Engedélyezi az ezen a számítógépen futó ügynököknek, hogy MCP-n keresztül hívják meg az Asura eszközeit. A munkaterületi engedélyek és jóváhagyási kérések továbbra is érvényesek.</value>
   </data>
   <data name="LocalMcpErrorTitle" xml:space="preserve">
-    <value>MCP-szerverhiba</value>
+    <value>MCP-kiszolgálóhiba</value>
   </data>
   <data name="LocalMcpHeading" xml:space="preserve">
     <value>Az Asura használata másik ügynökből</value>
   </data>
   <data name="LocalMcpListenFailed" xml:space="preserve">
-    <value>Nem sikerült elindítani az MCP-szervert. A port használatban lehet, vagy a tokenje olvashatatlan. Válasszon másik portot vagy cserélje le a tokent, majd próbálja újra.</value>
+    <value>Nem sikerült elindítani az MCP-kiszolgálót. A port használatban lehet, vagy a tokenje olvashatatlan. Válasszon másik portot vagy cserélje le a tokent, majd próbálja újra.</value>
   </data>
   <data name="LocalMcpMessageName" xml:space="preserve">
-    <value>Asura MCP-szerver üzenete</value>
+    <value>Asura MCP-kiszolgáló üzenete</value>
   </data>
   <data name="LocalMcpNotListening" xml:space="preserve">
     <value>Nem figyel. Kapcsolja be, hogy az ezen a számítógépen futó ügynökök meghívhassák az Asura eszközeit.</value>
   </data>
   <data name="LocalMcpPortDescription" xml:space="preserve">
-    <value>Csak ezen a számítógépen figyel. A port módosítása újraindítja a szervert.</value>
+    <value>Csak ezen a számítógépen figyel. A port módosítása újraindítja a kiszolgálót.</value>
   </data>
   <data name="LocalMcpPortInvalid" xml:space="preserve">
     <value>Adjon meg egy portot 1024 és 65535 között.</value>
   </data>
   <data name="LocalMcpPortName" xml:space="preserve">
-    <value>Asura MCP-szerver portja</value>
+    <value>Asura MCP-kiszolgáló portja</value>
   </data>
   <data name="LocalMcpReplaceTokenButton" xml:space="preserve">
     <value>Token cseréje</value>
@@ -1192,13 +1192,13 @@
     <value>Fut · kapcsolatokat fogad ezen a számítógépen</value>
   </data>
   <data name="LocalMcpServerLabel" xml:space="preserve">
-    <value>MCP-szerver</value>
+    <value>MCP-kiszolgáló</value>
   </data>
   <data name="LocalMcpSettingsNotApplied" xml:space="preserve">
     <value>Nem sikerült alkalmazni az MCP-beállításokat. Ellenőrizze a portot, és próbálja újra.</value>
   </data>
   <data name="LocalMcpStartFailed" xml:space="preserve">
-    <value>Nem sikerült elindítani az MCP-szervert. Ellenőrizze a beállításait, és próbálja újra.</value>
+    <value>Nem sikerült elindítani az MCP-kiszolgálót. Ellenőrizze a beállításait, és próbálja újra.</value>
   </data>
   <data name="LocalMcpStateApplying" xml:space="preserve">
     <value>Alkalmazás</value>
@@ -1207,10 +1207,10 @@
     <value>Fut</value>
   </data>
   <data name="LocalMcpStatusName" xml:space="preserve">
-    <value>Asura MCP-szerver állapota</value>
+    <value>Asura MCP-kiszolgáló állapota</value>
   </data>
   <data name="LocalMcpToggleName" xml:space="preserve">
-    <value>Asura MCP-szerver engedélyezése</value>
+    <value>Asura MCP-kiszolgáló engedélyezése</value>
   </data>
   <data name="LocalMcpTokenCopied" xml:space="preserve">
     <value>Token másolva. Illessze be az ügynöke MCP-hitelesítési beállításaiba.</value>
@@ -1228,19 +1228,19 @@
     <value>Token lecserélve. Másolja át az új tokent az ügynökök újracsatlakoztatásához.</value>
   </data>
   <data name="LocalMcpUnavailable" xml:space="preserve">
-    <value>Az MCP-szerver nem érhető el.</value>
+    <value>Az MCP-kiszolgáló nem érhető el.</value>
   </data>
   <data name="LocalMcpUrlCopied" xml:space="preserve">
-    <value>Szerver-URL másolva.</value>
+    <value>Kiszolgáló-URL másolva.</value>
   </data>
   <data name="LocalMcpUrlDescription" xml:space="preserve">
     <value>Az ügynök MCP-beállításaiban válassza a Streamable HTTP lehetőséget, és illessze be ezt a címet.</value>
   </data>
   <data name="LocalMcpUrlLabel" xml:space="preserve">
-    <value>Szerver-URL</value>
+    <value>Kiszolgáló-URL</value>
   </data>
   <data name="LocalMcpUrlName" xml:space="preserve">
-    <value>Asura MCP-szerver URL-je</value>
+    <value>Asura MCP-kiszolgáló URL-je</value>
   </data>
   <data name="MacAccessibilityListName" xml:space="preserve">
     <value>Kisegítő lehetőségek</value>
@@ -1252,7 +1252,7 @@
     <value>Argumentum hozzáadása</value>
   </data>
   <data name="McpAddArgumentName" xml:space="preserve">
-    <value>MCP-szerver argumentum hozzáadása</value>
+    <value>MCP-kiszolgáló argumentum hozzáadása</value>
   </data>
   <data name="McpAddBindingButton" xml:space="preserve">
     <value>Kötés hozzáadása</value>
@@ -1273,7 +1273,7 @@
     <value>Engedélyezett MCP-eszköz hozzáadása</value>
   </data>
   <data name="McpArgumentLimit" xml:space="preserve">
-    <value>{maximum, plural, other {Egy MCP-szervernek nem lehet több mint # argumentuma. Új hozzáadása előtt távolítson el egyet.}}</value>
+    <value>{maximum, plural, other {Egy MCP-kiszolgálónak nem lehet több mint # argumentuma. Új hozzáadása előtt távolítson el egyet.}}</value>
   </data>
   <data name="McpArgumentName" xml:space="preserve">
     <value>{position, number}. argumentum</value>
@@ -1285,22 +1285,22 @@
     <value>Rendezett argumentumok</value>
   </data>
   <data name="McpArgumentsInvalid" xml:space="preserve">
-    <value>A szerver elutasította az egyik eszköz argumentumait.</value>
+    <value>A kiszolgáló elutasította az egyik eszköz argumentumait.</value>
   </data>
   <data name="McpArgumentsNote" xml:space="preserve">
-    <value>Minden sor egyetlen argumentumként kerül átadásra a szervernek, pontosan úgy, ahogy le van írva. A sorok soha nem lesznek shell-parancssá összefűzve.</value>
+    <value>Minden sor egyetlen argumentumként kerül átadásra a kiszolgálónak, pontosan úgy, ahogy le van írva. A sorok soha nem lesznek shell-parancssá összefűzve.</value>
   </data>
   <data name="McpChangeAddLocal" xml:space="preserve">
-    <value>Új helyi MCP-szerverfolyamat hozzáadása</value>
+    <value>Új helyi MCP-kiszolgálófolyamat hozzáadása</value>
   </data>
   <data name="McpChangeAddRemote" xml:space="preserve">
-    <value>Új távoli Streamable HTTP MCP-szerver hozzáadása</value>
+    <value>Új távoli Streamable HTTP MCP-kiszolgáló hozzáadása</value>
   </data>
   <data name="McpChangeArguments" xml:space="preserve">
     <value>A rendezett argumentumlista módosítása</value>
   </data>
   <data name="McpChangeEnable" xml:space="preserve">
-    <value>A szerver engedélyezése</value>
+    <value>A kiszolgáló engedélyezése</value>
   </data>
   <data name="McpChangeEnableTool" xml:space="preserve">
     <value>A(z) „{tool}” MCP-eszköz engedélyezése</value>
@@ -1321,19 +1321,19 @@
     <value>Tárolt hitelesítő adatokat használó HTTP-fejlécek módosítása</value>
   </data>
   <data name="McpChangeRefused" xml:space="preserve">
-    <value>Az Asura nem tudta végrehajtani ezt a módosítást az MCP-szerveren. Próbálja újra.</value>
+    <value>Az Asura nem tudta végrehajtani ezt a módosítást az MCP-kiszolgálón. Próbálja újra.</value>
   </data>
   <data name="McpChangeTransport" xml:space="preserve">
-    <value>Az MCP-szerver átviteli módjának módosítása</value>
+    <value>Az MCP-kiszolgáló átviteli módjának módosítása</value>
   </data>
   <data name="McpChangeTrustImported" xml:space="preserve">
-    <value>Megbízás ebben az importált szerverben</value>
+    <value>Megbízás ebben az importált kiszolgálóban</value>
   </data>
   <data name="McpChangeWorkingDirectory" xml:space="preserve">
     <value>A munkakönyvtár módosítása</value>
   </data>
   <data name="McpCleanupUncertain" xml:space="preserve">
-    <value>Az Asura nem tudta megerősíteni, hogy a szerver folyamata leállt. Újrapróbálkozás előtt indítsa újra az Asurát.</value>
+    <value>Az Asura nem tudta megerősíteni, hogy a kiszolgáló folyamata leállt. Újrapróbálkozás előtt indítsa újra az Asurát.</value>
   </data>
   <data name="McpConfirmTrustBeforeSaving" xml:space="preserve">
     <value>A profil mentése előtt erősítse meg a megbízható MCP-átviteli adatokat.</value>
@@ -1345,7 +1345,7 @@
     <value>{binding} tárolt hitelesítő adat: {metadata}; {state}</value>
   </data>
   <data name="McpCredentialAvailable" xml:space="preserve">
-    <value>Elérhető ehhez az MCP-szerverprofilhoz</value>
+    <value>Elérhető ehhez az MCP-kiszolgálóprofilhoz</value>
   </data>
   <data name="McpCredentialIdWatermark" xml:space="preserve">
     <value>Mentett hitelesítőadat-azonosító</value>
@@ -1360,7 +1360,7 @@
     <value>Nem található</value>
   </data>
   <data name="McpCredentialWrongScope" xml:space="preserve">
-    <value>Helytelen hatókör · nem érhető el ehhez az MCP-szerverprofilhoz</value>
+    <value>Helytelen hatókör · nem érhető el ehhez az MCP-kiszolgálóprofilhoz</value>
   </data>
   <data name="McpDegraded" xml:space="preserve">
     <value>Egy eszközhívás sikertelen volt. A kiszolgáló még fut.</value>

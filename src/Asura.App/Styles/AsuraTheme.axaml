@@ -957,6 +957,31 @@
     <Setter Property="BorderBrush" Value="{Binding $parent[ComboBox].BorderBrush}" />
   </Style>
 
+  <!-- The chosen value's holder is as tall as its line, and as a templated
+       control it clips to that: the marks over a Thai or Vietnamese value, or
+       over a capital such as É, lost their tops. The value clips itself
+       sideways, and the pop-up button still clips whatever is in it. -->
+  <Style Selector="ComboBox /template/ ContentControl#ContentPresenter">
+    <Setter Property="ClipToBounds" Value="False" />
+  </Style>
+
+  <!-- The buttons of an action row that has stacked are as wide as the row,
+       and a title longer than that takes a second line where it was cut off
+       at the button's edge. -->
+  <Style Selector="controls|ActionRow:stacked > Button">
+    <Setter Property="HorizontalAlignment" Value="Stretch" />
+  </Style>
+  <Style Selector="controls|ActionRow:stacked > Button /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="TextAlignment" Value="Center" />
+    <Setter Property="TextWrapping" Value="Wrap" />
+  </Style>
+
+  <!-- A prompt longer than the pop-up button ends in an ellipsis, as a chosen
+       value does, where it was cut off at the chevron. -->
+  <Style Selector="ComboBox /template/ TextBlock#PlaceholderTextBlock">
+    <Setter Property="TextTrimming" Value="CharacterEllipsis" />
+  </Style>
+
   <Style Selector="ComboBox:disabled /template/ ContentControl#ContentPresenter">
     <Setter Property="Foreground" Value="{Binding $parent[ComboBox].Foreground}" />
   </Style>
@@ -1811,6 +1836,9 @@
     <Setter Property="BorderThickness" Value="0" />
     <Setter Property="Padding" Value="0" />
     <Setter Property="MinHeight" Value="0" />
+    <!-- With no chrome of its own the header's label is the expander's top
+         edge, where a templated control's clip cut the marks over it. -->
+    <Setter Property="ClipToBounds" Value="False" />
   </Style>
   <!-- The header toggle and the content host are named differently across
        Avalonia's themes, so both are matched by type rather than by part name. -->
@@ -1847,8 +1875,12 @@
        header theme paints its Border#ToggleButtonBackground on hover and on
        press with a near-black fill and an edge, and the shell's template
        carried that name, so the rule reached through. The highlight is a
-       part of its own, so a surface that wants it inset can say so. -->
+       part of its own, so a surface that wants it inset can say so.
+       The header is as tall as its label and no taller, and a templated
+       control clips to its bounds: left to, it cuts the marks over a
+       Vietnamese or Thai label that TextInkRoom lets stand above the line. -->
   <Style Selector="Expander /template/ ToggleButton#ExpanderHeader">
+    <Setter Property="ClipToBounds" Value="False" />
     <Setter Property="HorizontalAlignment" Value="Stretch" />
     <Setter Property="HorizontalContentAlignment" Value="Stretch" />
     <Setter Property="controls:SettledTransitions.IsEnabled" Value="True" />
@@ -2005,10 +2037,14 @@
             CornerRadius="{DynamicResource ShellInnerCornerRadius}"
             controls:Concentric.IsEnabled="True"
             Padding="{TemplateBinding Padding}">
+          <!-- A strip squeezed below its labels' widths, in a narrow panel or
+               at a large text size, ends each in an ellipsis; without it a
+               label was cut off mid-letter at the segment's edge. -->
           <ContentPresenter
               Content="{TemplateBinding Content}"
               HorizontalAlignment="Center"
-              VerticalAlignment="Center" />
+              VerticalAlignment="Center"
+              TextTrimming="CharacterEllipsis" />
         </Border>
       </ControlTemplate>
     </Setter>
@@ -2077,7 +2113,11 @@
             Background="Transparent"
             CornerRadius="{DynamicResource ShellControlCornerRadius}"
             Padding="{TemplateBinding Padding}">
-          <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
+          <!-- A grid rather than a horizontal stack, so the label is offered
+               the width the disclosure was given and can wrap or trim inside
+               it; a stack measured it unbounded and a longer language's label
+               ran out of the disclosure into whatever sat beside it. -->
+          <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceXs}">
             <Panel VerticalAlignment="Center">
               <icons:SymbolIcon
                   Name="Chevron"
@@ -2086,8 +2126,8 @@
                   RenderTransformOrigin="50%,50%"
                   RenderTransform="rotate(0deg)" />
             </Panel>
-            <ContentPresenter VerticalAlignment="Center" Content="{TemplateBinding Content}" />
-          </StackPanel>
+            <ContentPresenter Grid.Column="1" VerticalAlignment="Center" Content="{TemplateBinding Content}" />
+          </Grid>
         </Border>
       </ControlTemplate>
     </Setter>

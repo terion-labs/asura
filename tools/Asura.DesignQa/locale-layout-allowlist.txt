@@ -1,0 +1,30 @@
+# Places where a language has less room than English and that is accepted.
+# One per line: view, kind, the last three steps of the element's path, tab-separated.
+# Say why above each, and name the issue when the place is waiting for a fix.
+
+# The status chip in the agent panel's header shortens before it pushes the
+# header's buttons out; its tooltip has the whole status.
+AgentWorkspaceView	trimmed	Border#PART_Surface[0]/ContentPresenter[0]/TextBlock[0]
+
+# The address bar shows a URL, which is data: it ends in an ellipsis at rest
+# and is whole and editable when the field has focus.
+BrowserRuntimePanelView	trimmed	Grid[0]/Border[0]/TextBlock#AddressDisplay[0]
+
+# In the narrowest Files panel the Size and Modified headings give way to the
+# name column, and the preview's Preview/Source strip is narrower than its
+# labels. asura-z756.
+FileRuntimePanelView	trimmed	ContentPresenter#PART_ContentPresenter[0]/Grid[0]/TextBlock[0]
+FileRuntimePanelView	trimmed	Border#SegmentRoot[0]/ContentPresenter[0]/TextBlock[0]
+
+# In the narrowest Kubernetes inspector the metrics-provider prompt and the
+# five tabs are wider than the inspector. asura-z756.
+KubernetesInspectorOverviewView	trimmed	ContentPresenter#PART_ContentPresenter[0]/Grid[0]/TextBlock#PlaceholderTextBlock[0]
+KubernetesRuntimePanelView	trimmed	Border#SegmentRoot[0]/ContentPresenter[0]/TextBlock[0]
+
+# A resource's name is data and shortens in the middle when a language's
+# longer column headings take more of the table.
+KubernetesRuntimePanelView	trimmed	Grid#PART_CellRoot[0]/ContentPresenter[0]/TextBlock[0]
+
+# The narrow chooser cuts its last row in English too; a longer description
+# moves the cut up into the tile's title. asura-w0l1.
+LauncherView	cut	Border#PART_Surface[0]/StackPanel[0]/TextBlock#PART_Title[0]

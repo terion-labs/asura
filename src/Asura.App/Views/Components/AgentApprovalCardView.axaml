@@ -21,8 +21,10 @@
       <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
         <icons:SymbolIcon Symbol="Shield" FontSize="{DynamicResource ShellIconSizeSm}"
             Foreground="{DynamicResource ShellMutedBrush}" VerticalAlignment="Center" />
+        <!-- Wraps: beside the risk chip the heading runs out of room in the
+             longer languages, and the card can grow downwards. -->
         <TextBlock Grid.Column="1" Classes="Muted" Text="{x:Static v:AgentText.ApprovalCardHeading}"
-            FontSize="{DynamicResource ShellSecondaryFontSize}" VerticalAlignment="Center" />
+            FontSize="{DynamicResource ShellSecondaryFontSize}" VerticalAlignment="Center" TextWrapping="Wrap" />
         <controls:StatusChip Grid.Column="2" Classes.Warning="True"
             IsVisible="{Binding AgentChat.PendingApproval.IsHighRisk}"
             Content="{Binding AgentChat.PendingApproval.Risk}" />
@@ -153,7 +155,7 @@
           IsVisible="{Binding AgentChat.PendingApproval.TemporarilyYieldsTerminalInput}" />
       <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}"
           Text="{x:Static v:AgentText.ApprovalScopeNote}" TextWrapping="Wrap" />
-      <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+      <controls:ActionRow Fill="Equal" Spacing="{DynamicResource ShellSpaceSm}">
         <Button
             Classes="SecondaryButton"
             HorizontalAlignment="Stretch"
@@ -163,7 +165,6 @@
             KeyboardNavigation.TabIndex="0"
             AutomationProperties.Name="{x:Static v:AgentText.ApprovalDenyName}" />
         <Button
-            Grid.Column="1"
             Classes="PrimaryButton"
             HorizontalAlignment="Stretch"
             Click="OnApproveClick"
@@ -171,7 +172,7 @@
             IsEnabled="{Binding AgentChat.CanDecideApproval}"
             KeyboardNavigation.TabIndex="1"
             AutomationProperties.Name="{x:Static v:AgentText.ApprovalApproveOnceName}" />
-      </Grid>
+      </controls:ActionRow>
     </StackPanel>
   </controls:SurfaceCard>
 </UserControl>

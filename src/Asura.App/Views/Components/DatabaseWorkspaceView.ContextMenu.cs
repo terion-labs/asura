@@ -565,7 +565,7 @@ public sealed partial class DatabaseWorkspaceView
 
         // One trailing row, the default action rightmost, as in a sheet:
         // the buttons never wrap onto a second line out of step.
-        var actions = new CellEditorActionRow { Spacing = smallSpace };
+        var actions = new ActionRow { Spacing = smallSpace };
         var close = new Button
         {
             Content = canEdit ? CommonText.Cancel : CommonText.Close,
@@ -1366,67 +1366,4 @@ public sealed partial class DatabaseWorkspaceView
         DatabaseObjectId? ObjectId,
         IReadOnlyList<DatabaseResultColumnViewModel> Columns,
         IReadOnlyList<DatabaseResultRowViewModel> Rows);
-
-    /// <summary>
-    /// The cell editor's buttons on one trailing row, right-aligned at their
-    /// own widths with the default action rightmost. When the editor is too
-    /// narrow for both side by side they stack at its full width, the
-    /// default action first, as a narrow alert lays out its buttons — rather
-    /// than wrapping out of step or clipping their titles.
-    /// </summary>
-    private sealed class CellEditorActionRow : Panel
-    {
-        private bool _fits = true;
-
-        public double Spacing { get; init; }
-
-        protected override Size MeasureOverride(Size availableSize)
-        {
-            if (Children.Count == 0)
-            {
-                return default;
-            }
-
-            var width = Spacing * (Children.Count - 1);
-            var rowHeight = 0.0;
-            var stackHeight = Spacing * (Children.Count - 1);
-            foreach (var child in Children)
-            {
-                child.Measure(Size.Infinity);
-                width += child.DesiredSize.Width;
-                rowHeight = Math.Max(rowHeight, child.DesiredSize.Height);
-                stackHeight += child.DesiredSize.Height;
-            }
-
-            _fits = width <= availableSize.Width;
-            return _fits
-                ? new Size(width, rowHeight)
-                : new Size(availableSize.Width, stackHeight);
-        }
-
-        protected override Size ArrangeOverride(Size finalSize)
-        {
-            if (_fits)
-            {
-                var x = finalSize.Width + Spacing
-                    - Children.Sum(child => child.DesiredSize.Width + Spacing);
-                foreach (var child in Children)
-                {
-                    child.Arrange(new Rect(Math.Max(0, x), 0, child.DesiredSize.Width, finalSize.Height));
-                    x += child.DesiredSize.Width + Spacing;
-                }
-
-                return finalSize;
-            }
-
-            var y = 0.0;
-            foreach (var child in Children.Reverse())
-            {
-                child.Arrange(new Rect(0, y, finalSize.Width, child.DesiredSize.Height));
-                y += child.DesiredSize.Height + Spacing;
-            }
-
-            return finalSize;
-        }
-    }
 }

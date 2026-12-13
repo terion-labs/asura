@@ -232,7 +232,7 @@
     <value>Tidak dapat menghapus kredensial hosting.</value>
   </data>
   <data name="ClientHostingResponseTooLarge" xml:space="preserve">
-    <value>Respons penyedia melebihi batas peramban repositori.</value>
+    <value>Respons penyedia melebihi batas browser repositori.</value>
   </data>
   <data name="ClientHostingSignInCanceled" xml:space="preserve">
     <value>Proses masuk hosting dibatalkan.</value>
@@ -1641,7 +1641,7 @@ Remote: {remote}</value>
     <value>Buka Repositori</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal sedang berlangsung · {files}} Merge {Merge sedang berlangsung · {files}} Rebase {Rebase sedang berlangsung · {files}} CherryPick {CherryPick sedang berlangsung · {files}} Revert {Revert sedang berlangsung · {files}} other {Bisect sedang berlangsung · {files}}}</value>
+    <value>{kind, select, Normal {Operasi sedang berlangsung · {files}} Merge {Merge sedang berlangsung · {files}} Rebase {Rebase sedang berlangsung · {files}} CherryPick {Cherry-Pick sedang berlangsung · {files}} Revert {Revert sedang berlangsung · {files}} other {Bisect sedang berlangsung · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Output operasi Git</value>

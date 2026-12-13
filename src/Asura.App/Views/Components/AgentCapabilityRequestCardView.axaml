@@ -32,12 +32,15 @@
             Symbol="Shield"
             FontSize="{DynamicResource ShellIconSizeMd}"
             Foreground="{DynamicResource ShellMutedBrush}" />
+        <!-- Wraps: beside the change chip the heading runs out of room in the
+             longer languages, and the card can grow downwards. -->
         <TextBlock
             Grid.Column="1"
             VerticalAlignment="Center"
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
-            Text="{x:Static v:AgentText.CapabilityRequestHeading}" />
+            Text="{x:Static v:AgentText.CapabilityRequestHeading}"
+            TextWrapping="Wrap" />
         <controls:StatusChip Grid.Column="2" VerticalAlignment="Center" Classes.Warning="True" Content="{x:Static v:AgentText.CapabilityRequestChange}" />
       </Grid>
       <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
@@ -98,7 +101,7 @@
           Tone="Notice"
           Glyph="Info"
           Text="{Binding AgentChat.PendingCapabilityRequest.GrantWarning}" />
-      <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+      <controls:ActionRow Fill="Last" Spacing="{DynamicResource ShellSpaceSm}">
         <Button
             Classes="SecondaryButton"
             Click="OnKeepAgentCapabilityOffClick"
@@ -108,7 +111,6 @@
             AutomationProperties.Name="{x:Static v:AgentText.CapabilityKeepOffName}"
             AutomationProperties.HelpText="{x:Static v:AgentText.CapabilityKeepOffHelp}" />
         <Button
-            Grid.Column="1"
             Classes="PrimaryButton"
             Click="OnEnableAgentCapabilityAskClick"
             Content="{x:Static v:AgentText.CapabilityEnableAskButton}"
@@ -116,7 +118,7 @@
             TabIndex="1"
             AutomationProperties.Name="{x:Static v:AgentText.CapabilityEnableAskName}"
             AutomationProperties.HelpText="{x:Static v:AgentText.CapabilityEnableAskHelp}" />
-      </Grid>
+      </controls:ActionRow>
     </StackPanel>
   </controls:SurfaceCard>
 </UserControl>

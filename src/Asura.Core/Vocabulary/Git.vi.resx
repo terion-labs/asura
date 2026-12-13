@@ -1641,7 +1641,7 @@ Remote: {remote}</value>
     <value>Mở kho lưu trữ</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Đang tiến hành Normal · {files}} Merge {Đang tiến hành Merge · {files}} Rebase {Đang tiến hành Rebase · {files}} CherryPick {Đang tiến hành CherryPick · {files}} Revert {Đang tiến hành Revert · {files}} other {Đang tiến hành Bisect · {files}}}</value>
+    <value>{kind, select, Normal {Đang tiến hành thao tác · {files}} Merge {Đang tiến hành merge · {files}} Rebase {Đang tiến hành rebase · {files}} CherryPick {Đang tiến hành cherry-pick · {files}} Revert {Đang tiến hành revert · {files}} other {Đang tiến hành bisect · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Kết quả thao tác Git</value>

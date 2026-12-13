@@ -1638,7 +1638,7 @@ Etäarkisto: {remote}</value>
     <value>Avaa arkisto</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal käynnissä · {files}} Merge {Merge käynnissä · {files}} Rebase {Rebase käynnissä · {files}} CherryPick {CherryPick käynnissä · {files}} Revert {Revert käynnissä · {files}} other {Bisect käynnissä · {files}}}</value>
+    <value>{kind, select, Normal {Toiminto käynnissä · {files}} Merge {Yhdistäminen käynnissä · {files}} Rebase {Rebase käynnissä · {files}} CherryPick {Cherry-pick käynnissä · {files}} Revert {Palautus käynnissä · {files}} other {Bisect käynnissä · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Git-toiminnon tuloste</value>

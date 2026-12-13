@@ -22,6 +22,15 @@ bd sync               # Sync with git
 - Never bypass or weaken an analyzer, banned API, lock file, or test to make a gate pass. Fix the issue or add the narrowest documented boundary exception.
 - Install the checked-in Git hooks with `./scripts/install-hooks.sh`; bootstrap does this automatically.
 
+## Translations
+
+The app ships in English and 26 other languages. All of its text is in `src/Asura.Core/Vocabulary`; read `docs/translating.md` before changing any of it.
+
+- Never put text a person reads in a view or view model. Add a message to the area's English `.resx` and use the generated member.
+- A new or reworded English message needs its translation updated in all 26 language files in the same change. Then run `./.dotnet/dotnet run --project tools/Asura.Vocabulary` and `python3 scripts/check-translations.py --accept`.
+- Use the terms in `src/Asura.Core/Vocabulary/glossary.csv`. Do not accept a changed English message without revisiting its translations, and do not widen a rule in `scripts/glossary-checks.json` to make a translation pass.
+- After changing a view's layout or a translation's length, run `./scripts/check-design-qa-locales.sh` for the languages affected (`de ru fi ja th vi` covers long words, tall marks and wide glyphs) and fix what it reports.
+
 ## Landing the Plane (Session Completion)
 
 **When ending a work session**, you MUST complete ALL steps below. Work is NOT complete until `git push` succeeds.

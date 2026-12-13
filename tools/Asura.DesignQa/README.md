@@ -78,6 +78,18 @@ clipped bracket is a layout that does not grow with its text:
 ./.dotnet/dotnet run --project tools/Asura.DesignQa -- --culture qps-Ploc artifacts/design-qa/pseudo settings-appearance
 ```
 
+`--culture de` draws a shipped language the same way. `--product-font`, also
+before the output directory, draws text in SF Pro, the face the app gets from
+macOS, where the headless platform would use Skia's Helvetica; the files are
+found as the website export finds them. Text is measured in the face it is
+drawn in, so use it whenever the question is what fits.
+
+Every run also writes `layout.json` beside its captures: the text blocks shown
+with an ellipsis, wider than their box, broken in the middle of a word, or with
+ink cut by what clips them, and the controls laid out beyond their parent. `./scripts/check-design-qa-locales.sh`
+draws English and each shipped language and reports what a language has that
+English does not; see [docs/translating.md](../../docs/translating.md).
+
 ## Supported coherence gate
 
 The full repository check runs a native, deterministic visual gate over every

@@ -1303,7 +1303,7 @@ Git Flow stopt bij een fout. Los een actieve merge op en zet deze voort voordat 
     <value>geen</value>
   </data>
   <data name="ImageDiffUnreadable" xml:space="preserve">
-    <value>Dit bestand kan niet als afbeelding worden weergegeven. Als het in Git LFS is opgeslagen, download het dan via Hulpmiddelen › Git LFS › Checkout-objecten downloaden.</value>
+    <value>Dit bestand kan niet als afbeelding worden weergegeven. Als het in Git LFS is opgeslagen, download het dan via Tools › Git LFS › Checkout-objecten downloaden.</value>
   </data>
   <data name="IncomingRevisionField" xml:space="preserve">
     <value>Inkomende revisie</value>
@@ -1641,7 +1641,7 @@ Remote: {remote}</value>
     <value>Repository openen</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal bezig · {files}} Merge {Merge bezig · {files}} Rebase {Rebase bezig · {files}} CherryPick {CherryPick bezig · {files}} Revert {Revert bezig · {files}} other {Bisect bezig · {files}}}</value>
+    <value>{kind, select, Normal {Bewerking bezig · {files}} Merge {Merge bezig · {files}} Rebase {Rebase bezig · {files}} CherryPick {Cherry-pick bezig · {files}} Revert {Revert bezig · {files}} other {Bisect bezig · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Uitvoer van Git-bewerking</value>
@@ -2202,13 +2202,13 @@ Remote: {remote}</value>
     <value>Terminal</value>
   </data>
   <data name="PanelToolsLabel" xml:space="preserve">
-    <value>Hulpmiddelen</value>
+    <value>Tools</value>
   </data>
   <data name="PanelToolsMenuTooltip" xml:space="preserve">
-    <value>Hulpmiddelen voor inspectie, patches en repository</value>
+    <value>Tools voor inspectie, patches en repository</value>
   </data>
   <data name="PanelToolsName" xml:space="preserve">
-    <value>Hulpmiddelen</value>
+    <value>Tools</value>
   </data>
   <data name="PanelTrackPatternMenu" xml:space="preserve">
     <value>Patroon volgen…</value>
@@ -2631,7 +2631,7 @@ Remote: {remote}</value>
     <value>Op de achtergrond fetchen</value>
   </data>
   <data name="SettingsGitCommandDescription" xml:space="preserve">
-    <value>Keuzes hier gelden voor elk Git-paneel. De identiteit en ondertekening van een repository worden ingesteld in het bijbehorende paneel, via Extra ▸ Repository.</value>
+    <value>Keuzes hier gelden voor elk Git-paneel. De identiteit en ondertekening van een repository worden ingesteld in het bijbehorende paneel, via Tools ▸ Repository.</value>
   </data>
   <data name="SettingsGitCommandHeading" xml:space="preserve">
     <value>Git-commando</value>
@@ -2661,7 +2661,7 @@ Remote: {remote}</value>
     <value>Geen opgeslagen commando's.</value>
   </data>
   <data name="SettingsPageDescription" xml:space="preserve">
-    <value>Keuzes die voor elk Git-paneel gelden. De identiteit en ondertekening van een repository worden ingesteld in het bijbehorende paneel, via Extra ▸ Repository.</value>
+    <value>Keuzes die voor elk Git-paneel gelden. De identiteit en ondertekening van een repository worden ingesteld in het bijbehorende paneel, via Tools ▸ Repository.</value>
   </data>
   <data name="SettingsSavedCommandsDescription" xml:space="preserve">
     <value>Commando's die zijn opgeslagen vanuit Aangepast commando uitvoeren… in een Git-paneel. Elk Git-paneel biedt ze aan.</value>

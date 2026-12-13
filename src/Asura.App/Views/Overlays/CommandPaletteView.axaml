@@ -35,7 +35,7 @@
       HorizontalAlignment="Center"
       VerticalAlignment="Center"
       KeyboardNavigation.TabNavigation="Cycle">
-    <Grid RowDefinitions="58,*,44">
+    <Grid RowDefinitions="58,*,Auto">
       <!-- The host's search field: its own magnifier, a clear button once
            there is text, and Escape that clears before it closes. -->
       <Grid Margin="{controls:Inset Horizontal=Lg}" ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
@@ -108,9 +108,12 @@
         <TextBlock HorizontalAlignment="Center" FontWeight="SemiBold" Text="{x:Static v:ShellText.PaletteNoResults}" />
         <TextBlock MaxWidth="420" HorizontalAlignment="Center" Classes="Muted" TextAlignment="Center" Text="{Binding LauncherSearchEmptyState}" TextWrapping="Wrap" />
       </StackPanel>
-      <Border Grid.Row="2" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,1,0,0">
-        <Grid Margin="{controls:Inset Horizontal=Md}" ColumnDefinitions="*,Auto">
-          <TextBlock VerticalAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:ShellText.PaletteDimmedResultsHint}" />
+      <!-- The hint wraps beside the key hints rather than running under them,
+           and the band grows past its 44 to hold it, in the languages where
+           the sentence is longer than the room the key hints leave. -->
+      <Border Grid.Row="2" MinHeight="44" Padding="{controls:Inset Vertical=Xs}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,1,0,0">
+        <Grid Margin="{controls:Inset Horizontal=Md}" ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceMd}">
+          <TextBlock VerticalAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:ShellText.PaletteDimmedResultsHint}" TextWrapping="Wrap" />
           <TextBlock Grid.Column="1" VerticalAlignment="Center" Classes="Muted Shortcut" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static overlays:CommandPaletteView.KeyHintText}" />
         </Grid>
       </Border>

@@ -9,6 +9,18 @@
     Width="560"
     Height="620"
     CanResize="False">
+  <controls:DialogWindow.Styles>
+    <!-- The new-screen row's name and line about it are our own sentences, and
+         beside the badge they run past the row in longer languages, so they
+         wrap. A connection's or a screen's name is the person's and keeps the
+         list's ellipsis. -->
+    <Style Selector="controls|ListItem.NewScreenRow /template/ TextBlock#PART_Title">
+      <Setter Property="TextWrapping" Value="Wrap" />
+    </Style>
+    <Style Selector="controls|ListItem.NewScreenRow /template/ TextBlock#PART_Detail">
+      <Setter Property="TextWrapping" Value="Wrap" />
+    </Style>
+  </controls:DialogWindow.Styles>
   <!--
     One list, because a tab holds one thing. The three flyouts this replaces
     made the choice look like three unrelated actions, and put "create one just
@@ -45,6 +57,7 @@
           <DataTemplate x:DataType="views:TabSourceRow">
             <controls:ListItem
                 Margin="{controls:Inset Vertical=Xs}"
+                Classes.NewScreenRow="{Binding IsNewScreen}"
                 Title="{Binding Title}"
                 Detail="{Binding Detail}">
               <controls:ListItem.Leading>

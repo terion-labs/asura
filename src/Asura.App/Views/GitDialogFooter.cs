@@ -42,8 +42,12 @@ internal static class GitDialogFooter
     {
         // On its own line the cluster spans the row and keeps to the trailing
         // edge, so its width no longer counts against the leading column. The
-        // second row only takes a gap while the cluster is on it.
-        var wraps = leading.DesiredSize.Width + row.ColumnSpacing + trailing.DesiredSize.Width > row.Width;
+        // second row only takes a gap while the cluster is on it. The row keeps
+        // a gap on each side of its empty middle column, so both count: with
+        // one, a cluster a gap too wide stayed on the line and ran past the
+        // trailing inset.
+        var gaps = row.ColumnSpacing * Math.Max(0, row.ColumnDefinitions.Count - 1);
+        var wraps = leading.DesiredSize.Width + gaps + trailing.DesiredSize.Width > row.Width;
         var lastColumn = row.ColumnDefinitions.Count - 1;
         Grid.SetRow(trailing, wraps ? 1 : 0);
         Grid.SetColumn(trailing, wraps ? 0 : lastColumn);

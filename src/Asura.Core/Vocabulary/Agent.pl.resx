@@ -277,7 +277,7 @@
     <value>Wybrany dostawca nie obsługuje obrazów. Wybierz dostawcę, który obsługuje obrazy.</value>
   </data>
   <data name="AttachmentStorageFull" xml:space="preserve">
-    <value>Konwersacje agenta w tej przestrzeni roboczej wykorzystały cały 1 GiB przestrzeni na załączniki. Usuń starsze konwersacje z historii, a następnie załącz pliki ponownie.</value>
+    <value>Rozmowy agenta w tej przestrzeni roboczej wykorzystały cały 1 GiB przestrzeni na załączniki. Usuń starsze rozmowy z historii, a następnie załącz pliki ponownie.</value>
   </data>
   <data name="AttachmentTooLarge" xml:space="preserve">
     <value>Rozmiar pojedynczego załącznika nie może przekraczać 50 MiB.</value>
@@ -298,7 +298,7 @@
     <value>Zarejestrowane działania uległy zmianie. Odśwież, aby zobaczyć najnowsze.</value>
   </data>
   <data name="AuditEmpty" xml:space="preserve">
-    <value>Brak zarejestrowanych działań w tej konwersacji.</value>
+    <value>Brak zarejestrowanych działań w tej rozmowie.</value>
   </data>
   <data name="AuditEntryCount" xml:space="preserve">
     <value>{count, plural, =0 {Brak działań} one {# wpis} few {# wpisy} many {# wpisów} other {# wpisów}}</value>
@@ -310,10 +310,10 @@
     <value>Kod błędu</value>
   </data>
   <data name="AuditExpandToLoad" xml:space="preserve">
-    <value>Rozwiń, aby załadować zarejestrowane działania dla tej konwersacji.</value>
+    <value>Rozwiń, aby załadować zarejestrowane działania dla tej rozmowy.</value>
   </data>
   <data name="AuditExpanderHelp" xml:space="preserve">
-    <value>Pokaż zarejestrowane działania dla tej konwersacji</value>
+    <value>Pokaż zarejestrowane działania dla tej rozmowy</value>
   </data>
   <data name="AuditExpanderName" xml:space="preserve">
     <value>Przeglądaj aktywność agenta AI</value>
@@ -412,7 +412,7 @@
     <value>Powtórzono działanie, które zostało już zakończone</value>
   </data>
   <data name="AuthorizationErrorApprovalActorMismatch" xml:space="preserve">
-    <value>Odpowiedź pochodziła spoza tej konwersacji</value>
+    <value>Odpowiedź pochodziła spoza tej rozmowy</value>
   </data>
   <data name="AuthorizationErrorApprovalDenied" xml:space="preserve">
     <value>Odrzucono przez Ciebie</value>
@@ -454,19 +454,19 @@
     <value>Uprawnienia agenta na to nie zezwalają</value>
   </data>
   <data name="AuthorizationErrorRunActorMismatch" xml:space="preserve">
-    <value>Żądanie pochodziło z innej konwersacji</value>
+    <value>Żądanie pochodziło z innej rozmowy</value>
   </data>
   <data name="AuthorizationErrorRunAlreadyRegistered" xml:space="preserve">
-    <value>Konwersacja została uruchomiona dwukrotnie</value>
+    <value>Rozmowa została uruchomiona dwukrotnie</value>
   </data>
   <data name="AuthorizationErrorRunCancelled" xml:space="preserve">
-    <value>Konwersacja została zatrzymana</value>
+    <value>Rozmowa została zatrzymana</value>
   </data>
   <data name="AuthorizationErrorRunNotFound" xml:space="preserve">
-    <value>Konwersacja została zakończona</value>
+    <value>Rozmowa została zakończona</value>
   </data>
   <data name="AuthorizationErrorRunSuspended" xml:space="preserve">
-    <value>Konwersacja została wstrzymana</value>
+    <value>Rozmowa została wstrzymana</value>
   </data>
   <data name="AuthorizationErrorTargetOutsideRunScope" xml:space="preserve">
     <value>Było poza zakresem dostępnym dla agenta</value>
@@ -766,7 +766,7 @@
     <value>Zamknij podgląd obrazu</value>
   </data>
   <data name="CompactContextName" xml:space="preserve">
-    <value>Skompaktuj kontekst konwersacji teraz</value>
+    <value>Skompaktuj kontekst rozmowy teraz</value>
   </data>
   <data name="CompactContextTooltip" xml:space="preserve">
     <value>Podsumuj starszy kontekst, zachowując ostatnią turę oraz historię czatu</value>
@@ -778,7 +778,7 @@
     <value>Możesz kompaktować po zakończeniu bieżącego przebiegu przez agenta.</value>
   </data>
   <data name="CompactUnavailableTooShort" xml:space="preserve">
-    <value>Konwersacja jest jeszcze za krótka do kompaktowania.</value>
+    <value>Rozmowa jest jeszcze za krótka do kompaktowania.</value>
   </data>
   <data name="CompactingLabel" xml:space="preserve">
     <value>Kompaktowanie…</value>
@@ -787,7 +787,7 @@
     <value>Kompaktowanie anulowane.</value>
   </data>
   <data name="CompactionFailed" xml:space="preserve">
-    <value>Asura nie mogła skrócić konwersacji. Spróbuj ponownie.</value>
+    <value>Asura nie mogła skrócić rozmowy. Spróbuj ponownie.</value>
   </data>
   <data name="CompactionSummarizing" xml:space="preserve">
     <value>Podsumowywanie starszego kontekstu. Historia czatu pozostaje dostępna.</value>
@@ -847,22 +847,22 @@
     <value>Uszkodzona — nie można otworzyć ani wyeksportować · {updated}</value>
   </data>
   <data name="ConversationDeleteHelp" xml:space="preserve">
-    <value>Naciśnij Delete, aby usunąć tę konwersację.</value>
+    <value>Naciśnij Delete, aby usunąć tę rozmowę.</value>
   </data>
   <data name="ConversationDeleted" xml:space="preserve">
-    <value>Usunięto konwersację wraz z historią audytu.</value>
+    <value>Usunięto rozmowę wraz z historią audytu.</value>
   </data>
   <data name="ConversationFilterName" xml:space="preserve">
-    <value>Filtruj zapisane konwersacje AI</value>
+    <value>Filtruj zapisane rozmowy AI</value>
   </data>
   <data name="ConversationFilterWatermark" xml:space="preserve">
-    <value>Filtruj konwersacje</value>
+    <value>Filtruj rozmowy</value>
   </data>
   <data name="ConversationPartial" xml:space="preserve">
     <value>Częściowe metadane · {updated}</value>
   </data>
   <data name="ConversationProviderDisabled" xml:space="preserve">
-    <value>Dostawca tej konwersacji nie jest już włączony. Wybierz innego dostawcę, aby kontynuować.</value>
+    <value>Dostawca tej rozmowy nie jest już włączony. Wybierz innego dostawcę, aby kontynuować.</value>
   </data>
   <data name="ConversationTemporarilyUnavailable" xml:space="preserve">
     <value>Tymczasowo niedostępna · {updated}</value>
@@ -871,19 +871,19 @@
     <value>Niedostępna · {updated}</value>
   </data>
   <data name="ConversationsButtonName" xml:space="preserve">
-    <value>Otwórz zapisane konwersacje AI</value>
+    <value>Otwórz zapisane rozmowy AI</value>
   </data>
   <data name="ConversationsEmpty" xml:space="preserve">
-    <value>Brak zapisanych konwersacji</value>
+    <value>Brak zapisanych rozmów</value>
   </data>
   <data name="ConversationsNoMatches" xml:space="preserve">
-    <value>Brak pasujących konwersacji</value>
+    <value>Brak pasujących rozmów</value>
   </data>
   <data name="ConversationsTooltip" xml:space="preserve">
-    <value>Konwersacje</value>
+    <value>Rozmowy</value>
   </data>
   <data name="CopyConversationFailed" xml:space="preserve">
-    <value>Asura nie mogła skopiować konwersacji. Spróbuj ponownie.</value>
+    <value>Asura nie mogła skopiować rozmowy. Spróbuj ponownie.</value>
   </data>
   <data name="CopyMessageName" xml:space="preserve">
     <value>Kopiuj tę wiadomość</value>
@@ -928,16 +928,16 @@
     <value>Magazyn domyślnej konfiguracji AI jest niedostępny.</value>
   </data>
   <data name="DeleteConversationButton" xml:space="preserve">
-    <value>Usuń konwersację…</value>
+    <value>Usuń rozmowę…</value>
   </data>
   <data name="DeleteConversationFailed" xml:space="preserve">
-    <value>Asura nie mogła usunąć zapisanej konwersacji. Spróbuj ponownie.</value>
+    <value>Asura nie mogła usunąć zapisanej rozmowy. Spróbuj ponownie.</value>
   </data>
   <data name="DeleteConversationHelp" xml:space="preserve">
-    <value>Po potwierdzeniu usuwa zapisaną konwersację wraz z jej nieudanym przebiegiem.</value>
+    <value>Po potwierdzeniu usuwa zapisaną rozmowę wraz z jej nieudanym przebiegiem.</value>
   </data>
   <data name="DeleteConversationWithFailedRunName" xml:space="preserve">
-    <value>Usuń konwersację „{title}” wraz z jej nieudanym przebiegiem</value>
+    <value>Usuń rozmowę „{title}” wraz z jej nieudanym przebiegiem</value>
   </data>
   <data name="DesktopAccessAccessNotGranted" xml:space="preserve">
     <value>Nie przyznano dostępu</value>
@@ -1030,10 +1030,10 @@
     <value>Narzędzia plikowe mają dostęp wyłącznie do folderu otwartego w wybranym panelu Pliki.</value>
   </data>
   <data name="ForkConversationName" xml:space="preserve">
-    <value>Rozgałęź konwersację od tej wiadomości</value>
+    <value>Rozgałęź rozmowę od tej wiadomości</value>
   </data>
   <data name="ForkConversationTooltip" xml:space="preserve">
-    <value>Rozgałęź konwersację tutaj</value>
+    <value>Rozgałęź rozmowę tutaj</value>
   </data>
   <data name="HideRevealedContentName" xml:space="preserve">
     <value>Ukryj ujawnioną treść</value>
@@ -1093,7 +1093,7 @@
     <value>{runs, plural, one {# uruchomienie} few {# uruchomienia} many {# uruchomień} other {# uruchomień}} · {days, plural, one {# dzień} few {# dni} many {# dni} other {# dni}}</value>
   </data>
   <data name="HistoryRetentionEffect" xml:space="preserve">
-    <value>Zastosowanie tego ustawienia natychmiast usuwa starsze zapisane konwersacje wykraczające poza {runs, plural, one {# przebieg} few {# przebiegi} many {# przebiegów} other {# przebiegów}} lub {days, plural, one {# dzień} few {# dni} many {# dni} other {# dni}}. Bieżący aktywny przebieg jest chroniony.</value>
+    <value>Zastosowanie tego ustawienia natychmiast usuwa starsze zapisane rozmowy wykraczające poza {runs, plural, one {# przebieg} few {# przebiegi} many {# przebiegów} other {# przebiegów}} lub {days, plural, one {# dzień} few {# dni} many {# dni} other {# dni}}. Bieżący aktywny przebieg jest chroniony.</value>
   </data>
   <data name="HistoryRetentionExtended" xml:space="preserve">
     <value>Rozszerzona</value>
@@ -1846,13 +1846,13 @@
     <value>Brak pasujących modeli</value>
   </data>
   <data name="NewConversationButton" xml:space="preserve">
-    <value>Nowa konwersacja</value>
+    <value>Nowa rozmowa</value>
   </data>
   <data name="NewConversationButtonName" xml:space="preserve">
-    <value>Rozpocznij nową konwersację AI</value>
+    <value>Rozpocznij nową rozmowę AI</value>
   </data>
   <data name="NewConversationWhileWorking" xml:space="preserve">
-    <value>Nie można rozpocząć nowej konwersacji, gdy agent pracuje. Najpierw go zatrzymaj.</value>
+    <value>Nie można rozpocząć nowej rozmowy, gdy agent pracuje. Najpierw go zatrzymaj.</value>
   </data>
   <data name="NoModel" xml:space="preserve">
     <value>Brak modelu</value>
@@ -1864,10 +1864,10 @@
     <value>Nie zgłoszono</value>
   </data>
   <data name="OpenConversationFailed" xml:space="preserve">
-    <value>Asura nie mogła otworzyć zapisanej konwersacji. Spróbuj ponownie.</value>
+    <value>Asura nie mogła otworzyć zapisanej rozmowy. Spróbuj ponownie.</value>
   </data>
   <data name="OpenConversationName" xml:space="preserve">
-    <value>Otwórz konwersację {title}</value>
+    <value>Otwórz rozmowę {title}</value>
   </data>
   <data name="OpenImagePreviewName" xml:space="preserve">
     <value>Otwórz podgląd obrazu {name}</value>
@@ -1894,7 +1894,7 @@
     <value>Wyłączone</value>
   </data>
   <data name="PersistenceConversationNotSaved" xml:space="preserve">
-    <value>Konwersacja nie została zapisana</value>
+    <value>Rozmowa nie została zapisana</value>
   </data>
   <data name="PersistenceHiddenNotSaved" xml:space="preserve">
     <value>Ukryta zawartość nie została zapisana</value>
@@ -2341,7 +2341,7 @@
     <value>Upłynął limit czasu żądania do dostawcy AI.</value>
   </data>
   <data name="ProviderRequestTooLarge" xml:space="preserve">
-    <value>Konwersacja i załączniki są zbyt duże, aby je wysłać. Rozpocznij nowy czat lub użyj mniejszych załączników.</value>
+    <value>Rozmowa i załączniki są zbyt duże, aby je wysłać. Rozpocznij nowy czat lub użyj mniejszych załączników.</value>
   </data>
   <data name="ProviderResponseTooLarge" xml:space="preserve">
     <value>Odpowiedź dostawcy AI przekroczyła limit bezpieczeństwa.</value>

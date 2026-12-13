@@ -1,9 +1,10 @@
 # Internationalization plan
 
-Status: accepted 2026-12-09, with the decisions in section 9. English is the
-only language in this milestone: the work is to move the existing text into
-vocabularies and make formats follow the region. Real translations come
-later.
+Status: accepted 2026-12-09, with the decisions in section 9, and carried out:
+the text is in vocabularies, formats follow the region, and the app ships in
+English and 26 other languages. The sections below are the plan as written,
+with what each phase did. [translating.md](translating.md) is the guide for
+changing text today.
 
 The goal of this milestone is to make Asura translatable and locale-correct
 without changing what an English user sees: every string a person reads comes
@@ -258,13 +259,18 @@ the separate 24-hour switch (`AppleICUForce24HourTime` and
 Linux and Windows have not been measured: their probes are written against
 pure, tested parsing and are unverified on a real system.
 
-Deferred to the first translation:
+Done with the first translations:
 
-- `CFBundleLocalizations` in `Info.plist`, so System Settings lists Asura
-  under per-app languages.
-- Writing the app's `AppleLanguages` when the Language override is set, so
-  the open and save panels and AppKit's own menu items match.
-- CEF locale files (`locales/*.pak`) and starting CEF with the language.
+- `CFBundleLocalizations` in `Info.plist` names every shipped language, so
+  System Settings lists Asura under per-app languages and AppKit draws its own
+  panels and menu items in the language in use.
+- CEF starts in the app's language (`BrowserEngineLocale`), which sets the
+  embedded browser's own menus and error pages and the languages it asks
+  sites for. The locale files ship in full with the runtime.
+
+Still open: when the Language override in Settings differs from the system
+language, AppKit's own panels follow the system. Writing the override to the
+app's `AppleLanguages` would fix that, and needs a check in the packaged app.
 
 ### 2.6 Formats and other locale-sensitive behavior
 
@@ -343,9 +349,9 @@ Other items the survey turned up:
 
 ## 4. Phases
 
-The work ships as two pull requests: phases 0 and 1 together, then phase 2.
-Phase 3 is outside this milestone. English users see no change apart from the
-fixes noted.
+Phases 0 and 1 shipped together, then phase 2, then phase 3 in two parts
+(the translations, then the checks and layout work around them). English users
+see no change apart from the fixes noted.
 
 **Phase 0. Foundations.** ADR. The vocabulary in `Asura.Core`, the generator tool, the
 MessageFormat subset and plural table. Culture bootstrap in `Program.Main`,
@@ -382,11 +388,11 @@ move:
   the interrupted-turn notice, hidden-content markers, terminal boundary
   labels such as "Local: {name}", and the agent target titles the app
   parses ("Current tab · 2").
-- A few values are still shown as their identifier: the Git operation in
-  progress ("CherryPick"), Git and history error codes, route type names
-  inside network messages, and the status words Kubernetes and Helm report
-  ("Running", "Available", "Deployed"). Kubernetes ages are written as
-  kubectl writes them ("75d").
+- A few values are still shown as their identifier: Git and history error
+  codes, route type names inside network messages, the kind of an
+  unsupported isolated connection, and the status words Kubernetes and Helm
+  report ("Running", "Available", "Deployed"). Kubernetes ages are written
+  as kubectl writes them ("75d").
 - An approval card labels an argument the app has no name for by tidying
   the tool's own key ("maximum_matches" becomes "Maximum matches").
 - SMB failures are built from operation fragments in English.
@@ -402,29 +408,20 @@ pseudo-language capture: `tools/Asura.DesignQa -- --culture qps-Ploc <dir>`
 draws every message with accents and brackets, and anything still in plain
 English did not come from the vocabulary.
 
-That capture also shows where longer text does not fit yet. These are left
-for phase 3, when a real language shows the true lengths:
+That capture also showed where longer text did not fit. Phase 3 replaced it,
+for that purpose, with a check against the real languages:
+`./scripts/check-design-qa-locales.sh` draws every capture in English and in
+each shipped language and fails on a place where the English fits and the
+language does not ([translating.md](translating.md)).
 
-- agent chat: the capability and approval buttons, the panel title beside
-  the capability badge, the "AI Settings…" button on a failed turn, the
-  usage line under a reasoning block
-- Docker: the section list beside its count chips, two inspect labels
-- Kubernetes: the detail tabs, the Age column and the metrics provider
-  placeholder at narrow widths
-- Database: "Rows per page" runs under Save in the one-row pager
-- Files: the Preview and Source toggle, the Size column and the Modified
-  header in a narrow pane
-- Processes: the Memory column; Git: the Commits header in Statistics
-- Settings: sidebar items at 200% and 250% scale, the workspace editor's
-  row of Add buttons and its delivery-failure picker, the credential picker
-  in the network editor, the keep-alive interval label
-- the layout designer's hint line, and the filter placeholders in Git and
-  Kubernetes
-
-**Phase 3. First language.** Translate, review in the app, ship the CEF
-locale file, `Info.plist`, `.desktop` and AppStream entries. Design QA
-captures. `docs/translating.md` for contributors. Fix what the pseudo-language
-and the real language show to be clipped.
+**Phase 3. Languages.** Done. 26 languages are translated, held to a glossary
+(`scripts/check-glossary.py`) and to the English they were made from
+(`scripts/check-translations.py`). The embedded browser starts in the app's
+language; `Info.plist`, the desktop entry and the AppStream summary name every
+language; the packaging scripts refuse a build that does not carry them all.
+The layouts the languages showed to be too tight were given room, and text no
+longer loses the marks that stand above its line. `docs/translating.md` is the
+guide for anyone changing text.
 
 **Later.** Right-to-left, CJK font fallback, the website, more languages.
 

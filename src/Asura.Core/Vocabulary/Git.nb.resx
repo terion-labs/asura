@@ -46,7 +46,7 @@
     <value>Legg til worktree</value>
   </data>
   <data name="AddWorktreeDetail" xml:space="preserve">
-    <value>Git oppretter et koblet worktree på denne stien og sjekker ut startrevisjonen der.</value>
+    <value>Git oppretter et koblet worktree på denne banen og sjekker ut startrevisjonen der.</value>
   </data>
   <data name="AddWorktreeTitle" xml:space="preserve">
     <value>Legg til worktree</value>
@@ -115,7 +115,7 @@
     <value>Opprett worktree</value>
   </data>
   <data name="CheckoutWorktreeDescription" xml:space="preserve">
-    <value>«{branch}» sjekkes ut til et nytt koblet worktree på denne stien.</value>
+    <value>«{branch}» sjekkes ut til et nytt koblet worktree på denne banen.</value>
   </data>
   <data name="CheckoutWorktreeTitle" xml:space="preserve">
     <value>Sjekk ut som worktree</value>
@@ -361,7 +361,7 @@
     <value>Signeringsnøkkel tilbakekalt</value>
   </data>
   <data name="ClientSubmoduleGone" xml:space="preserve">
-    <value>Den valgte stien er ikke lenger en registrert undermodul.</value>
+    <value>Den valgte banen er ikke lenger en registrert undermodul.</value>
   </data>
   <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
     <value>Git returnerte en ugyldig indeksoppføring for undermodul.</value>
@@ -406,7 +406,7 @@
     <value>Velg en mappe for kloningen</value>
   </data>
   <data name="CloneDestinationField" xml:space="preserve">
-    <value>Målsti</value>
+    <value>Målbane</value>
   </data>
   <data name="CloneDestinationNotEmpty" xml:space="preserve">
     <value>Denne mappen er ikke tom. Velg en tom mappe eller et nytt mappenavn.</value>
@@ -852,13 +852,13 @@ Filobjekt, trinn 3: {fileObject}</value>
     <value>Rediger remote</value>
   </data>
   <data name="ExecutableEmpty" xml:space="preserve">
-    <value>Skriv inn et kommandonavn, for eksempel git, eller en full sti.</value>
+    <value>Skriv inn et kommandonavn, for eksempel git, eller en full bane.</value>
   </data>
   <data name="ExecutableHyphen" xml:space="preserve">
-    <value>Skriv inn et kommandonavn eller en sti. Det kan ikke begynne med bindestrek.</value>
+    <value>Skriv inn et kommandonavn eller en bane. Det kan ikke begynne med bindestrek.</value>
   </data>
   <data name="ExecutableLineBreak" xml:space="preserve">
-    <value>Skriv inn et kommandonavn eller en sti på én linje.</value>
+    <value>Skriv inn et kommandonavn eller en bane på én linje.</value>
   </data>
   <data name="FetchPruneOption" xml:space="preserve">
     <value>Rydd opp i slettede eksterne grener</value>
@@ -942,7 +942,7 @@ Filobjekt, trinn 3: {fileObject}</value>
     <value>Følg revisjoner, sammenlign endringer og spor linjer tilbake til commitene sine.</value>
   </data>
   <data name="FilePathField" xml:space="preserve">
-    <value>Filsti</value>
+    <value>Filbane</value>
   </data>
   <data name="FirstLineField" xml:space="preserve">
     <value>Første linje</value>
@@ -1462,13 +1462,13 @@ Git Flow stopper ved feil. Løs og fortsett en aktiv fletting før du gjenopptar
     <value>Endrede LFS-filer</value>
   </data>
   <data name="LfsEnterPath" xml:space="preserve">
-    <value>Skriv inn filstien som skal låses.</value>
+    <value>Skriv inn filbanen som skal låses.</value>
   </data>
   <data name="LfsFilePathToLockName" xml:space="preserve">
-    <value>Filsti som skal låses</value>
+    <value>Filbane som skal låses</value>
   </data>
   <data name="LfsFilePathToLockWatermark" xml:space="preserve">
-    <value>Filsti som skal låses</value>
+    <value>Filbane som skal låses</value>
   </data>
   <data name="LfsForceUnlockConfirm" xml:space="preserve">
     <value>Tving opplåsing</value>
@@ -1557,10 +1557,10 @@ Ekstern: {remote}</value>
     <value>Skriv inn et linjenummer på 1 eller høyere.</value>
   </data>
   <data name="LineRangePathEmpty" xml:space="preserve">
-    <value>Skriv inn stien til en fil i repositoriet.</value>
+    <value>Skriv inn banen til en fil i repositoriet.</value>
   </data>
   <data name="LineRangePathOutside" xml:space="preserve">
-    <value>Skriv inn filens sti i repositoriet, for eksempel src/app.cs.</value>
+    <value>Skriv inn filens bane i repositoriet, for eksempel src/app.cs.</value>
   </data>
   <data name="LineRangeReversed" xml:space="preserve">
     <value>Skriv inn en siste linje som er lik eller etter første linje.</value>
@@ -1641,7 +1641,7 @@ Ekstern: {remote}</value>
     <value>Åpne repositorium</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal pågår · {files}} Merge {Merge pågår · {files}} Rebase {Rebase pågår · {files}} CherryPick {CherryPick pågår · {files}} Revert {Revert pågår · {files}} other {Bisect pågår · {files}}}</value>
+    <value>{kind, select, Normal {Operasjon pågår · {files}} Merge {Merge pågår · {files}} Rebase {Rebase pågår · {files}} CherryPick {Cherry-pick pågår · {files}} Revert {Revert pågår · {files}} other {Bisect pågår · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Utdata fra Git-operasjon</value>
@@ -2046,13 +2046,13 @@ Ekstern: {remote}</value>
     <value>Repositorium</value>
   </data>
   <data name="PanelRepositoryPathLabel" xml:space="preserve">
-    <value>Sti til repositorium</value>
+    <value>Bane til repositorium</value>
   </data>
   <data name="PanelRepositoryPathName" xml:space="preserve">
-    <value>Sti til repositorium</value>
+    <value>Bane til repositorium</value>
   </data>
   <data name="PanelRepositoryPathPlaceholder" xml:space="preserve">
-    <value>/sti/til/repositorium</value>
+    <value>/bane/til/repositorium</value>
   </data>
   <data name="PanelRepositorySectionName" xml:space="preserve">
     <value>Repositorieseksjon</value>
@@ -2274,7 +2274,7 @@ Ekstern: {remote}</value>
     <value>Denne patchen overskrider grensen for forhåndsvisning. Eksporter commit-området i stedet.</value>
   </data>
   <data name="PathPatternField" xml:space="preserve">
-    <value>Stimønster</value>
+    <value>Banemønster</value>
   </data>
   <data name="PickerBrowsingConnection" xml:space="preserve">
     <value>Blar i «{name}».</value>
@@ -2439,13 +2439,13 @@ Ekstern: {remote}</value>
     <value>Asura kan ikke lese historikken for denne filen ved den revisjonen. Velg en annen revisjon og prøv på nytt.</value>
   </data>
   <data name="RefusalHistoryFilter" xml:space="preserve">
-    <value>Asura kan ikke søke i historikken med det filteret. Kontroller gren, forfatter, sti og tekst, og prøv på nytt.</value>
+    <value>Asura kan ikke søke i historikken med det filteret. Kontroller gren, forfatter, bane og tekst, og prøv på nytt.</value>
   </data>
   <data name="RefusalHostedRepositories" xml:space="preserve">
     <value>Asura kunne ikke liste opp repositoriene for denne kontoen. Kontroller HTTPS API-adressen og kontoen, og prøv på nytt.</value>
   </data>
   <data name="RefusalOpenRepository" xml:space="preserve">
-    <value>Asura kan ikke åpne et repositorium på den stien. Velg repositoriets mappe og prøv på nytt.</value>
+    <value>Asura kan ikke åpne et repositorium på den banen. Velg repositoriets mappe og prøv på nytt.</value>
   </data>
   <data name="RefusalOperation" xml:space="preserve">
     <value>Asura startet ikke den Git-handlingen fordi deler av den ikke lenger passer til repositoriet. Oppdater, kontroller grenene, committene eller filene du valgte, og prøv på nytt.</value>
@@ -2496,7 +2496,7 @@ Ekstern: {remote}</value>
     <value>Åpne denne mappen som repositorium, eller gå ett nivå opp.</value>
   </data>
   <data name="RepositoryBrowserFolderPathName" xml:space="preserve">
-    <value>Mappesti</value>
+    <value>Mappebane</value>
   </data>
   <data name="RepositoryBrowserFoldersName" xml:space="preserve">
     <value>Mapper</value>
@@ -2637,7 +2637,7 @@ Ekstern: {remote}</value>
     <value>Git-kommando</value>
   </data>
   <data name="SettingsGitExecutableDescription" xml:space="preserve">
-    <value>Programmet hvert Git-panel kjører, på panelets egen tilkobling: et kommandonavn som git, eller en fullstendig sti.</value>
+    <value>Programmet hvert Git-panel kjører, på panelets egen tilkobling: et kommandonavn som git, eller en fullstendig bane.</value>
   </data>
   <data name="SettingsGitExecutableLabel" xml:space="preserve">
     <value>Kjørbar Git-fil</value>
@@ -2739,7 +2739,7 @@ Ekstern: {remote}</value>
     <value>Alle ordene ble funnet i denne ordlisten.</value>
   </data>
   <data name="SpellingDictionaryMissing" xml:space="preserve">
-    <value>Fant ingen fil på denne stien. Velg en UTF-8-tekstfil med ett ord per linje.</value>
+    <value>Fant ingen fil på denne banen. Velg en UTF-8-tekstfil med ett ord per linje.</value>
   </data>
   <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
     <value>Velg stavekontrollordliste</value>
@@ -2885,7 +2885,7 @@ Ekstern: {remote}</value>
     <value>Åpne undermodul</value>
   </data>
   <data name="SubmodulePathField" xml:space="preserve">
-    <value>Undermodulsti</value>
+    <value>Undermodulbane</value>
   </data>
   <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
     <value>Registrert revisjon: {revision}</value>
@@ -3137,7 +3137,7 @@ Ekstern: {remote}</value>
     <value>En låst worktree forblir registrert selv om mappen ligger på en stasjon som ikke er koblet til.</value>
   </data>
   <data name="WorktreePathField" xml:space="preserve">
-    <value>Sti til worktree</value>
+    <value>Bane til worktree</value>
   </data>
   <data name="WorktreeRemoveAction" xml:space="preserve">
     <value>Fjern worktree</value>

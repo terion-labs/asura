@@ -736,7 +736,7 @@
     <value>Asura не смогла проверить этот импорт. Повторите попытку.</value>
   </data>
   <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
-    <value>Это рабочее пространство содержит локальные для устройства сеансы баз данных. Их конфиденциальные адреса и учётные данные не импортируются; выберите эти подключения к БД заново после открытия.</value>
+    <value>Это рабочее пространство содержит локальные для устройства сеансы баз данных. Их конфиденциальные адреса и учётные данные не импортируются; выберите эти подключения к базам данных заново после открытия.</value>
   </data>
   <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
     <value>Файл содержит один и тот же элемент несколько раз.</value>
@@ -1024,16 +1024,16 @@
     <value>Схема клавиш содержит сочетание или базовую схему, которые эта версия Asura не может использовать.</value>
   </data>
   <data name="DefinitionItemNamed" xml:space="preserve">
-    <value>{kind, select, connection {подключение «{name}»} layout {макет «{name}»} screen {экран «{name}»} workspace {рабочее пространство «{name}»} theme {тема «{name}»} terminalProfile {профиль терминала «{name}»} keymap {схема клавиш «{name}»} fileProvider {файловый провайдер «{name}»} aiProvider {ИИ-провайдер «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {профиль браузера «{name}»} kubernetesConnection {подключение Kubernetes «{name}»} databaseConnection {подключение к БД «{name}»} quickTerminal {настройка быстрого терминала «{name}»} route {маршрут «{name}»} networkSettings {настройка сети «{name}»} other {элемент «{name}»}}</value>
+    <value>{kind, select, connection {подключение «{name}»} layout {макет «{name}»} screen {экран «{name}»} workspace {рабочее пространство «{name}»} theme {тема «{name}»} terminalProfile {профиль терминала «{name}»} keymap {схема клавиш «{name}»} fileProvider {файловый провайдер «{name}»} aiProvider {ИИ-провайдер «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {профиль браузера «{name}»} kubernetesConnection {подключение Kubernetes «{name}»} databaseConnection {подключение к базе данных «{name}»} quickTerminal {настройка быстрого терминала «{name}»} route {маршрут «{name}»} networkSettings {настройка сети «{name}»} other {элемент «{name}»}}</value>
   </data>
   <data name="DefinitionItemNamedAtStart" xml:space="preserve">
-    <value>{kind, select, connection {Подключение «{name}»} layout {Макет «{name}»} screen {Экран «{name}»} workspace {Рабочее пространство «{name}»} theme {Тема «{name}»} terminalProfile {Профиль терминала «{name}»} keymap {Схема клавиш «{name}»} fileProvider {Файловый провайдер «{name}»} aiProvider {ИИ-провайдер «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {Профиль браузера «{name}»} kubernetesConnection {Подключение Kubernetes «{name}»} databaseConnection {Подключение к БД «{name}»} quickTerminal {Настройка быстрого терминала «{name}»} route {Маршрут «{name}»} networkSettings {Настройка сети «{name}»} other {Элемент «{name}»}}</value>
+    <value>{kind, select, connection {Подключение «{name}»} layout {Макет «{name}»} screen {Экран «{name}»} workspace {Рабочее пространство «{name}»} theme {Тема «{name}»} terminalProfile {Профиль терминала «{name}»} keymap {Схема клавиш «{name}»} fileProvider {Файловый провайдер «{name}»} aiProvider {ИИ-провайдер «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {Профиль браузера «{name}»} kubernetesConnection {Подключение Kubernetes «{name}»} databaseConnection {Подключение к базе данных «{name}»} quickTerminal {Настройка быстрого терминала «{name}»} route {Маршрут «{name}»} networkSettings {Настройка сети «{name}»} other {Элемент «{name}»}}</value>
   </data>
   <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
     <value>Эта версия Asura не может прочитать один из элементов. Обновите Asura и повторите попытку.</value>
   </data>
   <data name="DefinitionItemNoun" xml:space="preserve">
-    <value>{kind, select, connection {подключение} layout {макет} screen {экран} workspace {рабочее пространство} theme {тема} terminalProfile {профиль терминала} keymap {схема клавиш} fileProvider {файловый провайдер} aiProvider {ИИ-провайдер} mcpServer {MCP-сервер} browserProfile {профиль браузера} kubernetesConnection {подключение Kubernetes} databaseConnection {подключение к БД} quickTerminal {настройка быстрого терминала} route {маршрут} networkSettings {настройка сети} other {элемент}}</value>
+    <value>{kind, select, connection {подключение} layout {макет} screen {экран} workspace {рабочее пространство} theme {тема} terminalProfile {профиль терминала} keymap {схема клавиш} fileProvider {файловый провайдер} aiProvider {ИИ-провайдер} mcpServer {MCP-сервер} browserProfile {профиль браузера} kubernetesConnection {подключение Kubernetes} databaseConnection {подключение к базе данных} quickTerminal {настройка быстрого терминала} route {маршрут} networkSettings {настройка сети} other {элемент}}</value>
   </data>
   <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
     <value>Экран использует макет, панель или подключение, которые недоступны.</value>
@@ -1045,7 +1045,7 @@
     <value>Профилю терминала требуется схема клавиш. Выберите её и сохраните снова.</value>
   </data>
   <data name="DefinitionItemThis" xml:space="preserve">
-    <value>{kind, select, connection {Это подключение} layout {Этот макет} screen {Этот экран} workspace {Это рабочее пространство} theme {Эта тема} terminalProfile {Этот профиль терминала} keymap {Эта схема клавиш} fileProvider {Этот файловый провайдер} aiProvider {Этот ИИ-провайдер} mcpServer {Этот MCP-сервер} browserProfile {Этот профиль браузера} kubernetesConnection {Это подключение Kubernetes} databaseConnection {Это подключение к БД} quickTerminal {Эта настройка быстрого терминала} route {Этот маршрут} networkSettings {Эта настройка сети} other {Этот элемент}}</value>
+    <value>{kind, select, connection {Это подключение} layout {Этот макет} screen {Этот экран} workspace {Это рабочее пространство} theme {Эта тема} terminalProfile {Этот профиль терминала} keymap {Эта схема клавиш} fileProvider {Этот файловый провайдер} aiProvider {Этот ИИ-провайдер} mcpServer {Этот MCP-сервер} browserProfile {Этот профиль браузера} kubernetesConnection {Это подключение Kubernetes} databaseConnection {Это подключение к базе данных} quickTerminal {Эта настройка быстрого терминала} route {Этот маршрут} networkSettings {Эта настройка сети} other {Этот элемент}}</value>
   </data>
   <data name="DefinitionItemTooLarge" xml:space="preserve">
     <value>Элемент слишком велик для импорта или экспорта.</value>
@@ -1054,10 +1054,10 @@
     <value>Используется параметр, который эта версия Asura не распознаёт.</value>
   </data>
   <data name="DefinitionItemWithArticle" xml:space="preserve">
-    <value>{kind, select, connection {подключение} layout {макет} screen {экран} workspace {рабочее пространство} theme {тема} terminalProfile {профиль терминала} keymap {схема клавиш} fileProvider {файловый провайдер} aiProvider {ИИ-провайдер} mcpServer {MCP-сервер} browserProfile {профиль браузера} kubernetesConnection {подключение Kubernetes} databaseConnection {подключение к БД} quickTerminal {настройка быстрого терминала} route {маршрут} networkSettings {настройка сети} other {элемент}}</value>
+    <value>{kind, select, connection {подключение} layout {макет} screen {экран} workspace {рабочее пространство} theme {тема} terminalProfile {профиль терминала} keymap {схема клавиш} fileProvider {файловый провайдер} aiProvider {ИИ-провайдер} mcpServer {MCP-сервер} browserProfile {профиль браузера} kubernetesConnection {подключение Kubernetes} databaseConnection {подключение к базе данных} quickTerminal {настройка быстрого терминала} route {маршрут} networkSettings {настройка сети} other {элемент}}</value>
   </data>
   <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
-    <value>{kind, select, connection {Подключение} layout {Макет} screen {Экран} workspace {Рабочее пространство} theme {Тема} terminalProfile {Профиль терминала} keymap {Схема клавиш} fileProvider {Файловый провайдер} aiProvider {ИИ-провайдер} mcpServer {MCP-сервер} browserProfile {Профиль браузера} kubernetesConnection {Подключение Kubernetes} databaseConnection {Подключение к БД} quickTerminal {Настройка быстрого терминала} route {Маршрут} networkSettings {Настройка сети} other {Элемент}}</value>
+    <value>{kind, select, connection {Подключение} layout {Макет} screen {Экран} workspace {Рабочее пространство} theme {Тема} terminalProfile {Профиль терминала} keymap {Схема клавиш} fileProvider {Файловый провайдер} aiProvider {ИИ-провайдер} mcpServer {MCP-сервер} browserProfile {Профиль браузера} kubernetesConnection {Подключение Kubernetes} databaseConnection {Подключение к базе данных} quickTerminal {Настройка быстрого терминала} route {Маршрут} networkSettings {Настройка сети} other {Элемент}}</value>
   </data>
   <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
     <value>Режим YOLO применяется только к одному запуску и не может быть сохранён в политике агента.</value>
@@ -2459,7 +2459,7 @@
     <value>Рабочее пространство</value>
   </data>
   <data name="MainWorkspaceEnvironmentName" xml:space="preserve">
-    <value>Окружение рабочего пространства</value>
+    <value>Среда рабочего пространства</value>
   </data>
   <data name="MainWorkspaceMissing" xml:space="preserve">
     <value>Это рабочее пространство больше не существует.</value>
@@ -2489,7 +2489,7 @@
     <value>Открыть ссылку</value>
   </data>
   <data name="McpBindingEnvironment" xml:space="preserve">
-    <value>Переменная окружения</value>
+    <value>Переменная среды</value>
   </data>
   <data name="McpBindingHttpHeader" xml:space="preserve">
     <value>HTTP-заголовок</value>
@@ -3133,7 +3133,7 @@
     <value>Изменение изоляции рабочего пространства отменено.</value>
   </data>
   <data name="WorkspaceSaveBeforeRecreate" xml:space="preserve">
-    <value>Сохраните изменения рабочего пространства перед пересозданием его окружения.</value>
+    <value>Сохраните изменения рабочего пространства перед пересозданием его среды.</value>
   </data>
   <data name="WorkspaceStartCancelName" xml:space="preserve">
     <value>Отменить запуск рабочего пространства</value>

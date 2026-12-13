@@ -1638,7 +1638,7 @@
     <value>저장소 열기</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal 진행 중 · {files}} Merge {Merge 진행 중 · {files}} Rebase {Rebase 진행 중 · {files}} CherryPick {CherryPick 진행 중 · {files}} Revert {Revert 진행 중 · {files}} other {Bisect 진행 중 · {files}}}</value>
+    <value>{kind, select, Normal {작업 진행 중 · {files}} Merge {병합 진행 중 · {files}} Rebase {리베이스 진행 중 · {files}} CherryPick {체리픽 진행 중 · {files}} Revert {리버트 진행 중 · {files}} other {Bisect 진행 중 · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Git 작업 출력</value>

@@ -1638,7 +1638,7 @@
     <value>リポジトリを開く</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal 進行中 · {files}} Merge {Merge 進行中 · {files}} Rebase {Rebase 進行中 · {files}} CherryPick {CherryPick 進行中 · {files}} Revert {Revert 進行中 · {files}} other {Bisect 進行中 · {files}}}</value>
+    <value>{kind, select, Normal {操作進行中 · {files}} Merge {マージ進行中 · {files}} Rebase {リベース進行中 · {files}} CherryPick {チェリーピック進行中 · {files}} Revert {リバート進行中 · {files}} other {バイセクト進行中 · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Git 操作の出力</value>
