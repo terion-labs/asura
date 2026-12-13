@@ -23,6 +23,11 @@
     0 0 0 6px rgba(57, 40, 24, 0.16);
 }
 
+html[data-theme="dark"] .showcase__frame {
+  border-color: #56514b;
+  box-shadow: 0 26px 64px -18px #000a, 0 0 0 5px #14141490, 0 0 0 6px #fff2;
+}
+
 @media (max-width: 1100px) {
   .showcase { width: 94%; margin-top: 32px; }
 }

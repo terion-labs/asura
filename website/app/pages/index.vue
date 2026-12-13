@@ -90,13 +90,13 @@ const faqs = [
   <main>
     <div class="landscape">
       <div class="intro">
-        <img
+        <div
           class="ridge"
-          :src="`${base}ridge.webp`"
-          alt=""
-          fetchpriority="high"
-          width="1774"
-          height="887"
+          aria-hidden="true"
+          :style="{
+            '--day': `url(${base}ridge.webp)`,
+            '--night': `url(${base}ridge-night.webp)`,
+          }"
         />
         <section class="hero">
           <h1>Terminals, servers, and data<br /><em>in one native window.</em></h1>
@@ -401,9 +401,20 @@ const faqs = [
   top: -84px;
   left: 0;
   width: 100%;
-  height: auto;
+  aspect-ratio: 2;
+  background: var(--day) center / cover no-repeat;
   mask-image: linear-gradient(black 82%, transparent);
 }
+
+html[data-theme="dark"] .ridge {
+  background-image: var(--night);
+}
+html[data-theme="dark"] .secondary {
+  background: var(--surface);
+  border-color: var(--faint);
+}
+html[data-theme="dark"] .secondary:hover { background: var(--surface-2); }
+html[data-theme="dark"] .availability { background: #171615d9; }
 
 .hero {
   padding: clamp(44px, 4.2vw, 88px) 16px 0;
@@ -422,7 +433,7 @@ h1 em { font-weight: 410; }
 
 .hero p {
   margin: 22px auto 0;
-  color: #463f36;
+  color: var(--hero-copy);
   max-width: 660px;
   font-size: clamp(16.5px, 1.28vw, 19px);
   line-height: 1.54;
@@ -447,7 +458,7 @@ h1 em { font-weight: 410; }
   justify-content: center;
   flex-wrap: wrap;
   gap: 10px;
-  color: #4b4338;
+  color: var(--hero-copy);
   margin: 18px auto 0;
   padding: 6px 15px;
   border-radius: 999px;
@@ -802,7 +813,7 @@ h1 em { font-weight: 410; }
 }
 
 @media (max-width: 1100px) {
-  .landscape { isolation: isolate; background: linear-gradient(#fbefdd, var(--bg) 75%); }
+  .landscape { isolation: isolate; background: linear-gradient(var(--sky), var(--bg) 75%); }
   .ridge { top: 16px; mask-image: linear-gradient(transparent, black 14% 80%, transparent); }
 }
 
@@ -835,7 +846,7 @@ h1 em { font-weight: 410; }
 @media (max-width: 820px) {
   .ridge { top: auto; bottom: -26vw; }
   .hero { padding-top: 38px; }
-  h1 { font-size: clamp(34px, 9.6vw, 64px); }
+  h1 { font-size: clamp(34px, 9.6vw, 64px); text-wrap: balance; }
   .hero p { width: 92%; font-size: 16px; }
   .why-card { padding: 22px; }
 }

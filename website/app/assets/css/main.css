@@ -21,6 +21,11 @@
 }
 
 :root {
+  color-scheme: light;
+  --success: #28613c;
+  --primary-hover: #393530;
+  --hero-copy: #463f36;
+  --sky: #fbefdd;
   --bg: #fcf9f2;
   --bg-alt: #f4efe5;
   --surface: #fffcf5;
@@ -38,6 +43,25 @@
   --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
   --wrap: 1180px;
   --radius: 12px;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #151515;
+  --bg-alt: #1c1c1b;
+  --surface: #242423;
+  --surface-2: #30302e;
+  --line: #4d4a45;
+  --line-soft: #383633;
+  --text: #f7f2e9;
+  --muted: #cfc9bf;
+  --faint: #b2ada5;
+  --accent: #ff9060;
+  --accent-soft: #48291e;
+  --success: #88dbaa;
+  --primary-hover: #fbd6bb;
+  --hero-copy: #e2dcd4;
+  --sky: #161719;
 }
 
 button { font: inherit; cursor: pointer; color: inherit; }
@@ -99,7 +123,7 @@ code {
   color: var(--text);
 }
 
-::selection { background: var(--accent); color: white; }
+::selection { background: var(--accent); color: var(--bg); }
 
 :focus-visible {
   outline: 2px solid var(--accent);
@@ -157,7 +181,7 @@ code {
   transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
 }
 
-.btn:hover { background: var(--surface-2); border-color: #3a3a41; }
+.btn:hover { background: var(--surface-2); border-color: var(--faint); }
 .btn:active { transform: translateY(1px); }
 
 .btn--primary {
@@ -167,7 +191,7 @@ code {
   font-weight: 600;
 }
 
-.btn--primary:hover { background: #393530; border-color: #393530; }
+.btn--primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); }
 
 .btn__sub {
   font-family: var(--mono);

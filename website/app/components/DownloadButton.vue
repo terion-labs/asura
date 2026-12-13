@@ -152,7 +152,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
 .dl__toggle {
   border-top-left-radius: 0;
   border-bottom-left-radius: 0;
-  border-left: 1px solid rgba(255,255,255,.25);
+  border-left: 1px solid color-mix(in srgb, var(--surface) 30%, transparent);
   padding: 12px 13px;
   cursor: pointer;
 }

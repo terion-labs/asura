@@ -6,10 +6,18 @@ export function useFilm(stage: Ref<HTMLElement | undefined>, duration: number) {
   const visible = ref(false)
   const foreground = ref(true)
   const finished = computed(() => time.value >= duration)
+  // Both scenes hold their result before the end. Dim only the changing
+  // content over the seam, leaving the transport and frame in place.
+  const wrapped = ref(false)
+  const sceneOpacity = computed(() => {
+    if (reduced.value || paused.value) return 1
+    return Math.min(wrapped.value ? time.value / 200 : 1, (duration - time.value) / 200)
+  })
   const playing = computed(() => !paused.value && !finished.value && visible.value && foreground.value)
 
   function toggle() {
     if (finished.value) {
+      wrapped.value = false
       time.value = 0
       paused.value = false
     } else {
@@ -23,7 +31,9 @@ export function useFilm(stage: Ref<HTMLElement | undefined>, duration: number) {
     if (!run) return
     let previous = performance.now()
     function advance(now: number) {
-      time.value = Math.min(duration, time.value + Math.max(0, now - previous))
+      const next = time.value + Math.max(0, now - previous)
+      if (next >= duration && !reduced.value) wrapped.value = true
+      time.value = reduced.value ? Math.min(duration, next) : next % duration
       previous = now
       if (playing.value) frame = requestAnimationFrame(advance)
     }
@@ -58,5 +68,5 @@ export function useFilm(stage: Ref<HTMLElement | undefined>, duration: number) {
     document.removeEventListener('visibilitychange', visibility)
   })
 
-  return { time, paused, reduced, finished, toggle }
+  return { time, paused, reduced, finished, toggle, sceneOpacity }
 }

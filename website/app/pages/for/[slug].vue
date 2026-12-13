@@ -198,7 +198,7 @@ const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
 }
 
 .compare-row--before {
-  background: #f8f4ec;
+  background: color-mix(in srgb, var(--surface) 45%, var(--bg-alt));
   border-bottom: 1px solid var(--line-soft);
 }
 

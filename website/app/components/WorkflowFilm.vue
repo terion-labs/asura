@@ -7,7 +7,7 @@ import {
 
 const duration = 22000
 const stage = ref<HTMLElement>()
-const { time, paused, reduced, finished, toggle } = useFilm(stage, duration)
+const { time, paused, reduced, finished, toggle, sceneOpacity } = useFilm(stage, duration)
 const stamp = computed(() => Math.floor(time.value / 1000).toString().padStart(2, '0'))
 const progress = (start: number, length: number) => Math.min(1, Math.max(0, (time.value - start) / length))
 
@@ -156,7 +156,7 @@ onBeforeUnmount(() => {
 
 <template>
   <div class="film" role="group" aria-label="Animated example of a full-stack deployment">
-    <div ref="stage" class="stage" aria-hidden="true">
+    <div ref="stage" class="stage" :style="{ opacity: sceneOpacity }" aria-hidden="true">
       <div class="chrome">
         <div class="traffic"><i /><i /><i /></div>
         <PanelLeft />
@@ -403,6 +403,12 @@ onBeforeUnmount(() => {
 .warning { color: #b1331b; font-weight: 650; }
 .failure .submit { background: #a3351c; }
 .booked { background: #206248; }
+html[data-theme="dark"] .store { background: #1c232c; color: #f9f8f6; }
+html[data-theme="dark"] .brand span:last-child,
+html[data-theme="dark"] .route { color: #bdc8d3; }
+html[data-theme="dark"] .submit:not(.booked) { background: #ff824c; color: #231a15; }
+html[data-theme="dark"] .failure { background: #36201f; }
+html[data-theme="dark"] .warning { color: #ffac99; }
 .pressed { transform: scale(.97); opacity: .88; }
 .pointer { position: absolute; left: -3px; top: -3px; width: 27px; height: 27px; opacity: 0; z-index: 2; pointer-events: none; filter: drop-shadow(0 2px 3px #1115); }
 .controls { gap: 16px; background: #111; border-top: 1px solid #333; padding: 10px 18px; font-size: 14px; }

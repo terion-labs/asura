@@ -2,7 +2,7 @@
 import { Laptop, Pause, Play, RotateCcw, Server, SquareTerminal, Wifi, WifiOff } from '@lucide/vue'
 
 const stage = ref<HTMLElement>()
-const { time, paused, finished, toggle } = useFilm(stage, 8000)
+const { time, paused, finished, toggle, sceneOpacity } = useFilm(stage, 8000)
 const offline = computed(() => time.value >= 2200 && time.value < 5200)
 const attached = computed(() => time.value >= 5200)
 const built = computed(() => time.value >= 4400)
@@ -26,7 +26,7 @@ const caption = computed(() => {
           <SquareTerminal :size="16" /> remote-dev-server
           <span :class="{ warning: offline }">{{ offline ? 'Reconnecting…' : attached ? 'Reattached' : 'Connected' }}</span>
         </div>
-        <div class="output">
+        <div class="output" :style="{ opacity: sceneOpacity }">
           <div class="path">~/relay <span>main</span></div>
           <div><b>$</b> pnpm build</div>
           <div class="dim">Building for production…</div>
@@ -65,7 +65,7 @@ const caption = computed(() => {
 .link { padding: 0 .25em 1.1em; font-weight: 600; }
 .link svg { width: 1.3em; height: 1.3em; }
 .link i { flex: 1; border-top: 1px solid #948775; }
-.link > svg { color: #287346; }
+.link > svg { color: var(--success); }
 .offline > svg { color: var(--accent); }
 .offline i { border-top-style: dashed; }
 .machine {
@@ -85,9 +85,9 @@ const caption = computed(() => {
 .path span, .dim { color: #b2b1af; }
 .session { font: .82em var(--mono); color: #c1c1bf; }
 .job { font-size: .9em; margin-top: 1.65em; font-weight: 600; }
-.track { flex: 1; height: .36em; background: #dad1c2; border-radius: 1em; overflow: hidden; }
-.track i { display: block; background: #317747; height: 100%; }
-.job strong { color: #28613c; min-width: 5em; text-align: right; }
+.track { flex: 1; height: .36em; background: var(--line); border-radius: 1em; overflow: hidden; }
+.track i { display: block; background: var(--success); height: 100%; }
+.job strong { color: var(--success); min-width: 5em; text-align: right; }
 figcaption { color: var(--muted); font-size: 15px; margin-top: 1.1em; min-height: 3.2em; }
 button { display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); width: 36px; height: 36px; flex: none; }
 .description { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
