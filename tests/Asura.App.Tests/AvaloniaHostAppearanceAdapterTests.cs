@@ -219,7 +219,7 @@ public sealed class AvaloniaHostAppearanceAdapterTests
         Assert.Equal(16.25, resources.SecondaryFontSize);
         Assert.Equal(FontFamily.Default, resources.FontFamily);
         Assert.True(resources.AdvancedMaterialsEnabled);
-        Assert.Contains("Windows11", resources.AppearanceStatus, StringComparison.Ordinal);
+        Assert.Contains("Windows 11", resources.AppearanceStatus, StringComparison.Ordinal);
     }
 
     /// <summary>

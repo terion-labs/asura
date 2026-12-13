@@ -1,0 +1,1377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFileFailed" xml:space="preserve">
+    <value>Asura kon het geselecteerde bestand niet toevoegen. {reason}</value>
+  </data>
+  <data name="AddFilterConditionName" xml:space="preserve">
+    <value>Een filtervoorwaarde toevoegen</value>
+  </data>
+  <data name="AddFilterConditionTooltip" xml:space="preserve">
+    <value>Voorwaarde toevoegen</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Rij toevoegen</value>
+  </data>
+  <data name="AddRowMenuName" xml:space="preserve">
+    <value>Een databaserij toevoegen via het contextmenu</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Een databaserij toevoegen</value>
+  </data>
+  <data name="AddRowTooltip" xml:space="preserve">
+    <value>Rij toevoegen</value>
+  </data>
+  <data name="ApplyCellEditorName" xml:space="preserve">
+    <value>De waarde van de database-celeditor toepassen</value>
+  </data>
+  <data name="ApplyFilterName" xml:space="preserve">
+    <value>Het tabelfilter toepassen</value>
+  </data>
+  <data name="CatalogExtractionTimedOut" xml:space="preserve">
+    <value>Het ophalen van de catalogus is na {seconds} seconden gestopt.</value>
+  </data>
+  <data name="CatalogFirstObjectsOnly" xml:space="preserve">
+    <value>Alleen de eerste {loaded} van de {total} objecten zijn geladen.</value>
+  </data>
+  <data name="CatalogIntrinsicLimit" xml:space="preserve">
+    <value>De catalogus met intrinsieke symbolen heeft de veilige metadatalimiet bereikt.</value>
+  </data>
+  <data name="CatalogIntrinsicTimedOut" xml:space="preserve">
+    <value>Het ophalen van intrinsieke symbolen is na {seconds} seconden gestopt.</value>
+  </data>
+  <data name="CatalogIntrinsicUnavailable" xml:space="preserve">
+    <value>Intrinsieke SQL-metadata was niet beschikbaar voor deze verbinding.</value>
+  </data>
+  <data name="CatalogParameterCountLimit" xml:space="preserve">
+    <value>De routinecatalogus heeft de veilige limiet voor het aantal parameters bereikt.</value>
+  </data>
+  <data name="CatalogRoutineArityContradicts" xml:space="preserve">
+    <value>In de routinelijst is “{routine}” weggelaten omdat het aantal argumenten in tegenspraak is met de parameters.</value>
+  </data>
+  <data name="CatalogRoutineArityInvalid" xml:space="preserve">
+    <value>In de routinelijst is “{routine}” weggelaten omdat de metadata voor het aantal argumenten ongeldig is.</value>
+  </data>
+  <data name="CatalogRoutineArityTooLarge" xml:space="preserve">
+    <value>In de routinelijst is “{routine}” weggelaten omdat het aantal argumenten de veiligheidsgrens overschrijdt.</value>
+  </data>
+  <data name="CatalogRoutineBudgetSpent" xml:space="preserve">
+    <value>De routinecatalogus had geen resterend metadatabudget meer.</value>
+  </data>
+  <data name="CatalogRoutineCountLimit" xml:space="preserve">
+    <value>De routinecatalogus heeft de veilige limiet voor het aantal routines bereikt.</value>
+  </data>
+  <data name="CatalogRoutineLimit" xml:space="preserve">
+    <value>De routinecatalogus heeft de veilige metadatalimiet bereikt.</value>
+  </data>
+  <data name="CatalogRoutineParametersInconsistent" xml:space="preserve">
+    <value>In de routinelijst is “{routine}” weggelaten omdat de parametermetadata inconsistent is.</value>
+  </data>
+  <data name="CatalogRoutineSizeLimit" xml:space="preserve">
+    <value>De routinecatalogus heeft de veilige groottelimiet voor metadata bereikt.</value>
+  </data>
+  <data name="CatalogRoutineTimedOut" xml:space="preserve">
+    <value>Het ophalen van routines is na {seconds} seconden gestopt.</value>
+  </data>
+  <data name="CatalogRoutinesUnavailable" xml:space="preserve">
+    <value>Routinemetadata was niet beschikbaar voor deze verbinding.</value>
+  </data>
+  <data name="CatalogSizeLimit" xml:space="preserve">
+    <value>De catalogus heeft de veilige groottelimiet voor metadata bereikt.</value>
+  </data>
+  <data name="CellEditorDialogName" xml:space="preserve">
+    <value>Dialoogvenster database-celeditor</value>
+  </data>
+  <data name="CellEditorTitle" xml:space="preserve">
+    <value>Celeditor</value>
+  </data>
+  <data name="CellEditorValueName" xml:space="preserve">
+    <value>Celeditorwaarde voor {column}</value>
+  </data>
+  <data name="ChooseFileForColumnTitle" xml:space="preserve">
+    <value>Bestand kiezen voor “{column}”</value>
+  </data>
+  <data name="ChooseFilterColumnAndOperator" xml:space="preserve">
+    <value>Kies eerst een kolom en een operator.</value>
+  </data>
+  <data name="ClearFilterName" xml:space="preserve">
+    <value>Het tabelfilter wissen</value>
+  </data>
+  <data name="ClipboardCopyTooLarge" xml:space="preserve">
+    <value>De gegevens zijn te groot voor het klembord. Exporteer de huidige pagina in plaats daarvan naar een bestand.</value>
+  </data>
+  <data name="ClipboardNoText" xml:space="preserve">
+    <value>Het klembord bevat geen tekst.</value>
+  </data>
+  <data name="ClipboardValueTooLarge" xml:space="preserve">
+    <value>De klembordwaarde is groter dan 16 MiB.</value>
+  </data>
+  <data name="ClipboardWriteFailed" xml:space="preserve">
+    <value>Asura kon niet naar het klembord kopiëren. {reason}</value>
+  </data>
+  <data name="CloseCellEditorName" xml:space="preserve">
+    <value>De database-celeditor sluiten</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Databasepaneel sluiten</value>
+  </data>
+  <data name="CloseRowInspectorName" xml:space="preserve">
+    <value>De rij-inspector sluiten</value>
+  </data>
+  <data name="CloseRowInspectorTooltip" xml:space="preserve">
+    <value>Rij-inspector sluiten</value>
+  </data>
+  <data name="ColumnNotEditable" xml:space="preserve">
+    <value>{column} vereist een waarde die hier niet veilig kan worden bewerkt. Bewerk deze in plaats daarvan met SQL.</value>
+  </data>
+  <data name="ColumnNotNullable" xml:space="preserve">
+    <value>{column} staat geen NULL toe.</value>
+  </data>
+  <data name="ColumnRequiresBoolean" xml:space="preserve">
+    <value>{column} vereist true of false.</value>
+  </data>
+  <data name="ColumnRequiresFile" xml:space="preserve">
+    <value>{column} vereist een bestandswaarde.</value>
+  </data>
+  <data name="ColumnRequiresValue" xml:space="preserve">
+    <value>{column} vereist een waarde.</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Verbindingsnaam is vereist.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Verbonden met {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Verbinden met {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Kan geen verbinding maken met {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Geen verbinding</value>
+  </data>
+  <data name="ConnectionStringUnreadable" xml:space="preserve">
+    <value>Asura kan deze verbindingsreeks voor {driver} niet lezen. Controleer de indeling of kies Parameters en vul in plaats daarvan de velden in.</value>
+  </data>
+  <data name="ConnectionSummaryName" xml:space="preserve">
+    <value>Verbindingsoverzicht</value>
+  </data>
+  <data name="CopyCellValue" xml:space="preserve">
+    <value>Celwaarde kopiëren</value>
+  </data>
+  <data name="CopyCellValueName" xml:space="preserve">
+    <value>De actieve databasecelwaarde kopiëren</value>
+  </data>
+  <data name="CopyColumnValues" xml:space="preserve">
+    <value>Alle kolomwaarden kopiëren</value>
+  </data>
+  <data name="CopyColumnValuesName" xml:space="preserve">
+    <value>Alle waarden in de actieve databasekolom kopiëren</value>
+  </data>
+  <data name="CopyObjectNameName" xml:space="preserve">
+    <value>De naam van dit object kopiëren</value>
+  </data>
+  <data name="CopyRow" xml:space="preserve">
+    <value>Rij kopiëren</value>
+  </data>
+  <data name="CopyRowAs" xml:space="preserve">
+    <value>Rij kopiëren als</value>
+  </data>
+  <data name="CopyRowAsCsvName" xml:space="preserve">
+    <value>De geselecteerde databaserij kopiëren als CSV</value>
+  </data>
+  <data name="CopyRowAsInsertName" xml:space="preserve">
+    <value>De geselecteerde databaserij kopiëren als een SQL INSERT-instructie</value>
+  </data>
+  <data name="CopyRowAsInsertTooltip" xml:space="preserve">
+    <value>Een uitvoerbare INSERT voor de actieve database kopiëren.</value>
+  </data>
+  <data name="CopyRowAsInsertUnavailable" xml:space="preserve">
+    <value>Kopiëren als INSERT vereist rijen uit één enkele tabel.</value>
+  </data>
+  <data name="CopyRowAsJsonName" xml:space="preserve">
+    <value>De geselecteerde databaserij kopiëren als JSON</value>
+  </data>
+  <data name="CopyRowAsName" xml:space="preserve">
+    <value>De geselecteerde databaserij kopiëren als</value>
+  </data>
+  <data name="CopyRowFailed" xml:space="preserve">
+    <value>Asura kon de geselecteerde rij niet kopiëren. {reason}</value>
+  </data>
+  <data name="CopyRowName" xml:space="preserve">
+    <value>De geselecteerde databaserij kopiëren</value>
+  </data>
+  <data name="CopyValueFailed" xml:space="preserve">
+    <value>Asura kon de geselecteerde waarde niet kopiëren. {reason}</value>
+  </data>
+  <data name="CsvColumnNameTooLong" xml:space="preserve">
+    <value>Een kolomnaam in de eerste rij van het CSV-bestand is langer dan {limit} tekens. Kort deze in en importeer opnieuw.</value>
+  </data>
+  <data name="CsvColumnNotText" xml:space="preserve">
+    <value>De kolom “{column}” kan geen tekst bevatten en kan daarom niet vanuit CSV worden geïmporteerd.</value>
+  </data>
+  <data name="CsvDuplicateColumns" xml:space="preserve">
+    <value>{count, plural, one {Kolomnamen in een CSV-bestand moeten uniek zijn, maar {names} komt vaker dan één keer voor. Hernoem de dubbele kolommen en importeer opnieuw.} other {Kolomnamen in een CSV-bestand moeten uniek zijn, maar {names} komen vaker dan één keer voor. Hernoem de dubbele kolommen en importeer opnieuw.}}</value>
+  </data>
+  <data name="CsvEmpty" xml:space="preserve">
+    <value>Het CSV-bestand is leeg. Kies een bestand waarvan de eerste rij de kolomnamen bevat.</value>
+  </data>
+  <data name="CsvFileTooLarge" xml:space="preserve">
+    <value>Het CSV-bestand is te groot om te importeren. Importeer een bestand van maximaal 16 MB of splits het op in kleinere bestanden.</value>
+  </data>
+  <data name="CsvGeneratedColumn" xml:space="preserve">
+    <value>De CSV-kolom “{column}” wordt door de database ingevuld en kan daarom niet worden geïmporteerd.</value>
+  </data>
+  <data name="CsvMissingColumnName" xml:space="preserve">
+    <value>Elke kolom moet een naam hebben in de eerste rij van het CSV-bestand. Voeg de ontbrekende namen toe en importeer opnieuw.</value>
+  </data>
+  <data name="CsvNoRows" xml:space="preserve">
+    <value>Het CSV-bestand bevat geen gegevensrijen.</value>
+  </data>
+  <data name="CsvQuoteInsideValue" xml:space="preserve">
+    <value>Het CSV-bestand bevat een aanhalingsteken in een waarde zonder aanhalingstekens, bij teken {position, number}. Zet de waarde tussen aanhalingstekens, verdubbel het aanhalingsteken erin en importeer opnieuw.</value>
+  </data>
+  <data name="CsvReadFailed" xml:space="preserve">
+    <value>Asura kon het CSV-bestand niet lezen. Controleer of het kommagescheiden tekst is met de kolomnamen in de eerste rij en importeer opnieuw.</value>
+  </data>
+  <data name="CsvRowError" xml:space="preserve">
+    <value>CSV-rij {row, number}: {error}</value>
+  </data>
+  <data name="CsvRowWidthMismatch" xml:space="preserve">
+    <value>Rij {row, number} van het CSV-bestand heeft {values, plural, one {# waarde} other {# waarden}}, maar de koptekst heeft {columns, plural, one {# kolom} other {# kolommen}}. Herstel die rij en importeer opnieuw.</value>
+  </data>
+  <data name="CsvTextAfterQuote" xml:space="preserve">
+    <value>Het CSV-bestand bevat tekst na een sluitend aanhalingsteken, bij teken {position, number}. Herstel de aanhalingstekens en importeer opnieuw.</value>
+  </data>
+  <data name="CsvTooLargeToStage" xml:space="preserve">
+    <value>De import is te groot om in één keer klaar te zetten. Importeer minder rijen tegelijk.</value>
+  </data>
+  <data name="CsvTooManyCells" xml:space="preserve">
+    <value>De import zou meer dan {limit} cellen wijzigen. Importeer minder rijen tegelijk.</value>
+  </data>
+  <data name="CsvTooManyColumns" xml:space="preserve">
+    <value>Een rij in het CSV-bestand heeft meer dan {count, plural, one {# kolom} other {# kolommen}}. Verwijder de extra kolommen en importeer opnieuw.</value>
+  </data>
+  <data name="CsvTooManyRows" xml:space="preserve">
+    <value>Het CSV-bestand heeft meer dan {limit} rijen. Splits het op in bestanden met maximaal dat aantal rijen en importeer ze afzonderlijk.</value>
+  </data>
+  <data name="CsvUnclosedQuote" xml:space="preserve">
+    <value>Het CSV-bestand eindigt binnen een waarde tussen aanhalingstekens. Voeg het ontbrekende sluitende aanhalingsteken toe en importeer opnieuw.</value>
+  </data>
+  <data name="CsvUnknownColumn" xml:space="preserve">
+    <value>De CSV-kolom “{column}” komt niet voor in deze tabel.</value>
+  </data>
+  <data name="CurrentDatabaseName" xml:space="preserve">
+    <value>Huidige database</value>
+  </data>
+  <data name="DatabasePerspectiveDiagram" xml:space="preserve">
+    <value>ER-diagram</value>
+  </data>
+  <data name="DatabasePerspectiveDiagramName" xml:space="preserve">
+    <value>Mermaid ER-diagram van database weergeven</value>
+  </data>
+  <data name="DatabasePerspectiveName" xml:space="preserve">
+    <value>Databaseweergave</value>
+  </data>
+  <data name="DatabasePerspectiveObjects" xml:space="preserve">
+    <value>Objecten</value>
+  </data>
+  <data name="DatabasePerspectiveObjectsName" xml:space="preserve">
+    <value>Databaseobjecten weergeven</value>
+  </data>
+  <data name="DatabaseProfileValidationConnectionString" xml:space="preserve">
+    <value>Een opgeslagen databaseverbinding vereist een verbindingsreeks.</value>
+  </data>
+  <data name="DatabaseProfileValidationInlineTunnel" xml:space="preserve">
+    <value>Een inline databasetunnel moet een SSH-endpoint zijn.</value>
+  </data>
+  <data name="DatabaseProfileValidationTunnelBoth" xml:space="preserve">
+    <value>Een databaseverbinding kan tunnelen via een opgeslagen verbinding of via een eigen tunnel, maar niet beide.</value>
+  </data>
+  <data name="DeleteRow" xml:space="preserve">
+    <value>Rij verwijderen</value>
+  </data>
+  <data name="DeleteRowMenuName" xml:space="preserve">
+    <value>De geselecteerde databaserij verwijderen via het contextmenu</value>
+  </data>
+  <data name="DeleteRowsMenu" xml:space="preserve">
+    <value>{count, plural, one {# rij verwijderen} other {# rijen verwijderen}}</value>
+  </data>
+  <data name="DeleteRowsName" xml:space="preserve">
+    <value>De geselecteerde databaserijen verwijderen</value>
+  </data>
+  <data name="DeleteRowsTooltip" xml:space="preserve">
+    <value>Geselecteerde rijen verwijderen</value>
+  </data>
+  <data name="DiagramChangedWhileSaving" xml:space="preserve">
+    <value>Het databasediagram is gewijzigd terwijl het opslagvenster geopend was. Sla het opnieuw op.</value>
+  </data>
+  <data name="DiagramCopyFailed" xml:space="preserve">
+    <value>Asura kon het diagram niet kopiëren. {reason}</value>
+  </data>
+  <data name="DiagramCopySource" xml:space="preserve">
+    <value>Broncode kopiëren</value>
+  </data>
+  <data name="DiagramCopySourceName" xml:space="preserve">
+    <value>De broncode van het Mermaid ER-diagram kopiëren</value>
+  </data>
+  <data name="DiagramCopySvg" xml:space="preserve">
+    <value>SVG kopiëren</value>
+  </data>
+  <data name="DiagramCopySvgName" xml:space="preserve">
+    <value>De gerenderde SVG van het Mermaid ER-diagram kopiëren</value>
+  </data>
+  <data name="DiagramFit" xml:space="preserve">
+    <value>Passend</value>
+  </data>
+  <data name="DiagramFitName" xml:space="preserve">
+    <value>Het ER-diagram passend maken</value>
+  </data>
+  <data name="DiagramFitTooltip" xml:space="preserve">
+    <value>Het hele diagram passend weergeven</value>
+  </data>
+  <data name="DiagramMustRenderForSvg" xml:space="preserve">
+    <value>Het diagram moet eerst klaar zijn met renderen voordat je het als SVG kunt exporteren. Kies Mermaid Markdown om het volledige schema zonder renderen te exporteren.</value>
+  </data>
+  <data name="DiagramName" xml:space="preserve">
+    <value>Gerenderd Mermaid ER-diagram</value>
+  </data>
+  <data name="DiagramRenderFailed" xml:space="preserve">
+    <value>Asura kon het ER-diagram niet tekenen. {reason}</value>
+  </data>
+  <data name="DiagramSave" xml:space="preserve">
+    <value>Opslaan…</value>
+  </data>
+  <data name="DiagramSaveFailed" xml:space="preserve">
+    <value>Asura kon het diagram niet opslaan. {reason}</value>
+  </data>
+  <data name="DiagramSaveName" xml:space="preserve">
+    <value>Het Mermaid ER-diagram opslaan</value>
+  </data>
+  <data name="DiagramStoppedResponding" xml:space="preserve">
+    <value>Het diagram reageert niet meer. Open het opnieuw om het weer te tekenen.</value>
+  </data>
+  <data name="DiagramTooLargeForClipboard" xml:space="preserve">
+    <value>Dit diagram is te groot voor het klembord. Sla het op in een bestand om het volledige diagram te bewaren.</value>
+  </data>
+  <data name="DiagramZoomInName" xml:space="preserve">
+    <value>Inzoomen op het ER-diagram</value>
+  </data>
+  <data name="DiagramZoomInTooltip" xml:space="preserve">
+    <value>Inzoomen</value>
+  </data>
+  <data name="DiagramZoomOutName" xml:space="preserve">
+    <value>Uitzoomen op het ER-diagram</value>
+  </data>
+  <data name="DiagramZoomOutTooltip" xml:space="preserve">
+    <value>Uitzoomen</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Verbinding verbreken</value>
+  </data>
+  <data name="DriverDatabasePathLabel" xml:space="preserve">
+    <value>Databasepad</value>
+  </data>
+  <data name="DriverServiceLabel" xml:space="preserve">
+    <value>Service</value>
+  </data>
+  <data name="DuplicateRow" xml:space="preserve">
+    <value>Rij dupliceren</value>
+  </data>
+  <data name="DuplicateRowName" xml:space="preserve">
+    <value>De geselecteerde databaserij dupliceren</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Deze databaseverbinding bewerken</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Verbinding bewerken…</value>
+  </data>
+  <data name="EditingInnoDbOnly" xml:space="preserve">
+    <value>Alleen transactionele InnoDB-tabellen ondersteunen veilig bewerken van rijen.</value>
+  </data>
+  <data name="EditingKeyNotParameterizable" xml:space="preserve">
+    <value>Dit type primaire sleutel kan niet veilig worden geparametriseerd.</value>
+  </data>
+  <data name="EditingNeedsPrimaryKey" xml:space="preserve">
+    <value>Er is een primaire sleutel vereist om rijen veilig te kunnen bewerken.</value>
+  </data>
+  <data name="EditingNotAdvertised" xml:space="preserve">
+    <value>Deze database geeft niet aan dat veilig bewerken van rijen wordt ondersteund.</value>
+  </data>
+  <data name="EditingRowChanged" xml:space="preserve">
+    <value>De rij is gewijzigd nadat deze is geladen.</value>
+  </data>
+  <data name="EditingViewsReadOnly" xml:space="preserve">
+    <value>Views zijn alleen-lezen.</value>
+  </data>
+  <data name="EmptyResultHint" xml:space="preserve">
+    <value>Maak verbinding en voer daarna een instructie uit of kies een object om de rijen te bekijken.</value>
+  </data>
+  <data name="EnterConnectionStringFirst" xml:space="preserve">
+    <value>Voer eerst een verbindingsreeks in.</value>
+  </data>
+  <data name="EnterConnectionStringOrUrl" xml:space="preserve">
+    <value>Voer eerst een verbindingsreeks of URL in.</value>
+  </data>
+  <data name="EnterStatement" xml:space="preserve">
+    <value>Voer een instructie in om uit te voeren.</value>
+  </data>
+  <data name="ErrorConnectionLost" xml:space="preserve">
+    <value>De verbinding met de database is verbroken.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Databasefout</value>
+  </data>
+  <data name="ErrorOutcomeUnknown" xml:space="preserve">
+    <value>Asura heeft het contact met de database verloren voordat het resultaat werd bevestigd, dus de wijziging is mogelijk wel of niet doorgevoerd. Laad de gegevens opnieuw en controleer ze voordat je het opnieuw probeert.</value>
+  </data>
+  <data name="ErrorReconnectNextStep" xml:space="preserve">
+    <value>Maak opnieuw verbinding en probeer het daarna opnieuw.</value>
+  </data>
+  <data name="ErrorSecureConnection" xml:space="preserve">
+    <value>Asura kon geen beveiligde verbinding tot stand brengen. Controleer de TLS-instellingen van de verbinding en probeer het opnieuw.</value>
+  </data>
+  <data name="ErrorServerSaid" xml:space="preserve">
+    <value>De database meldde: {reason}</value>
+  </data>
+  <data name="ErrorServerUnreachable" xml:space="preserve">
+    <value>Asura kon de databaseserver niet bereiken. Controleer de host en poort en of de server actief is, en maak daarna opnieuw verbinding.</value>
+  </data>
+  <data name="ErrorStatementsMayHaveRun" xml:space="preserve">
+    <value>Voorafgaande instructies zijn mogelijk al uitgevoerd. Controleer de database voordat je het opnieuw uitvoert.</value>
+  </data>
+  <data name="ErrorTimedOut" xml:space="preserve">
+    <value>De database heeft niet op tijd gereageerd.</value>
+  </data>
+  <data name="ErrorTimedOutNextStep" xml:space="preserve">
+    <value>Controleer de verbinding en probeer het opnieuw.</value>
+  </data>
+  <data name="ExpandedCellEditorName" xml:space="preserve">
+    <value>Uitgevouwen celeditor</value>
+  </data>
+  <data name="ExportChooseFolder" xml:space="preserve">
+    <value>Kies een map om de pagina naar te exporteren.</value>
+  </data>
+  <data name="ExportLocationUnsafe" xml:space="preserve">
+    <value>Deze locatie kan niet veilig worden overschreven. Kies een map op deze computer zodat een onderbroken export geen bestaand bestand kan beschadigen.</value>
+  </data>
+  <data name="ExportPage" xml:space="preserve">
+    <value>Pagina exporteren…</value>
+  </data>
+  <data name="ExportPageChanged" xml:space="preserve">
+    <value>De databasepagina is gewijzigd terwijl het opslagvenster geopend was. Start de export opnieuw.</value>
+  </data>
+  <data name="ExportPageDialogTitle" xml:space="preserve">
+    <value>Pagina exporteren</value>
+  </data>
+  <data name="ExportPageFailed" xml:space="preserve">
+    <value>Asura kon de pagina niet exporteren. {reason}</value>
+  </data>
+  <data name="ExportPageName" xml:space="preserve">
+    <value>De huidige databasepagina exporteren</value>
+  </data>
+  <data name="ExportUnsupportedExtension" xml:space="preserve">
+    <value>Asura kan een pagina niet exporteren als een “{extension}”-bestand. Gebruik een naam die eindigt op .csv of .json.</value>
+  </data>
+  <data name="FailedConnect" xml:space="preserve">
+    <value>Asura kon geen verbinding maken met de database.</value>
+  </data>
+  <data name="FailedLoadRows" xml:space="preserve">
+    <value>Asura kon de rijen niet laden.</value>
+  </data>
+  <data name="FailedOpenDiagram" xml:space="preserve">
+    <value>Asura kon het diagram niet openen.</value>
+  </data>
+  <data name="FailedOpenValue" xml:space="preserve">
+    <value>Asura kon de volledige waarde niet openen.</value>
+  </data>
+  <data name="FailedReloadAfterSave" xml:space="preserve">
+    <value>De wijzigingen zijn opgeslagen, maar Asura kon de rijen niet opnieuw laden.</value>
+  </data>
+  <data name="FailedRunStatement" xml:space="preserve">
+    <value>Asura kon de instructie niet uitvoeren.</value>
+  </data>
+  <data name="FailedSaveChanges" xml:space="preserve">
+    <value>Asura kon de wijzigingen niet opslaan.</value>
+  </data>
+  <data name="FieldDatabaseLabel" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="FilePathRequired" xml:space="preserve">
+    <value>Pad naar databasebestand is vereist.</value>
+  </data>
+  <data name="FileTypeCsv" xml:space="preserve">
+    <value>CSV-gegevens</value>
+  </data>
+  <data name="FileTypeJson" xml:space="preserve">
+    <value>JSON-gegevens</value>
+  </data>
+  <data name="FileTypeMermaidMarkdown" xml:space="preserve">
+    <value>Mermaid Markdown</value>
+  </data>
+  <data name="FileTypeSvgDiagram" xml:space="preserve">
+    <value>SVG-diagram</value>
+  </data>
+  <data name="FilterColumnGone" xml:space="preserve">
+    <value>De kolom “{column}” is niet meer beschikbaar.</value>
+  </data>
+  <data name="FilterColumnName" xml:space="preserve">
+    <value>Filterkolom</value>
+  </data>
+  <data name="FilterColumnWatermark" xml:space="preserve">
+    <value>Kolom</value>
+  </data>
+  <data name="FilterConditionEnabledName" xml:space="preserve">
+    <value>Deze filtervoorwaarde opnemen</value>
+  </data>
+  <data name="FilterConditionEnabledTooltip" xml:space="preserve">
+    <value>Deze voorwaarde meenemen wanneer het filter wordt toegepast</value>
+  </data>
+  <data name="FilterListCount" xml:space="preserve">
+    <value>IN-filters vereisen tussen 1 en {max} door komma's gescheiden waarden.</value>
+  </data>
+  <data name="FilterListTooLong" xml:space="preserve">
+    <value>Filterlijsten zijn beperkt tot 64 KiB aan tekst.</value>
+  </data>
+  <data name="FilterOperatorAtLeast" xml:space="preserve">
+    <value>Minimaal</value>
+  </data>
+  <data name="FilterOperatorAtMost" xml:space="preserve">
+    <value>Maximaal</value>
+  </data>
+  <data name="FilterOperatorContains" xml:space="preserve">
+    <value>Bevat</value>
+  </data>
+  <data name="FilterOperatorEndsWith" xml:space="preserve">
+    <value>Eindigt op</value>
+  </data>
+  <data name="FilterOperatorEqual" xml:space="preserve">
+    <value>Is gelijk aan</value>
+  </data>
+  <data name="FilterOperatorGreaterThan" xml:space="preserve">
+    <value>Groter dan</value>
+  </data>
+  <data name="FilterOperatorIn" xml:space="preserve">
+    <value>In</value>
+  </data>
+  <data name="FilterOperatorIsNotNull" xml:space="preserve">
+    <value>Is niet NULL</value>
+  </data>
+  <data name="FilterOperatorIsNull" xml:space="preserve">
+    <value>Is NULL</value>
+  </data>
+  <data name="FilterOperatorLessThan" xml:space="preserve">
+    <value>Kleiner dan</value>
+  </data>
+  <data name="FilterOperatorName" xml:space="preserve">
+    <value>Filteroperator</value>
+  </data>
+  <data name="FilterOperatorNotContains" xml:space="preserve">
+    <value>Bevat niet</value>
+  </data>
+  <data name="FilterOperatorNotEqual" xml:space="preserve">
+    <value>Is niet gelijk aan</value>
+  </data>
+  <data name="FilterOperatorNotIn" xml:space="preserve">
+    <value>Niet in</value>
+  </data>
+  <data name="FilterOperatorStartsWith" xml:space="preserve">
+    <value>Begint met</value>
+  </data>
+  <data name="FilterOperatorWatermark" xml:space="preserve">
+    <value>Operator</value>
+  </data>
+  <data name="FilterToggle" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="FilterValueName" xml:space="preserve">
+    <value>Filterwaarde</value>
+  </data>
+  <data name="ImportBusy" xml:space="preserve">
+    <value>Rijen kunnen nu niet worden geïmporteerd. Probeer het opnieuw zodra de huidige wijziging is voltooid.</value>
+  </data>
+  <data name="ImportCsv" xml:space="preserve">
+    <value>CSV importeren…</value>
+  </data>
+  <data name="ImportCsvDialogTitle" xml:space="preserve">
+    <value>CSV-rijen importeren</value>
+  </data>
+  <data name="ImportCsvFailed" xml:space="preserve">
+    <value>Asura kon het CSV-bestand niet importeren. {reason}</value>
+  </data>
+  <data name="ImportCsvName" xml:space="preserve">
+    <value>Databaserijen importeren uit CSV</value>
+  </data>
+  <data name="ImportPageChangedWhileOpen" xml:space="preserve">
+    <value>De databasepagina is gewijzigd terwijl het CSV-bestand geopend was. Start de import opnieuw.</value>
+  </data>
+  <data name="ImportPageChangedWhileReading" xml:space="preserve">
+    <value>De databasepagina is gewijzigd terwijl het CSV-bestand werd gelezen. Start de import opnieuw.</value>
+  </data>
+  <data name="ImportedPanelNeedsConnection" xml:space="preserve">
+    <value>Dit geïmporteerde databasepaneel heeft een verbinding nodig. Het apparaatspecifieke doel en de inloggegevens zijn niet geïmporteerd.</value>
+  </data>
+  <data name="IndexesColumnsHeader" xml:space="preserve">
+    <value>Kolommen</value>
+  </data>
+  <data name="IndexesGridName" xml:space="preserve">
+    <value>Indexen van databaseobject</value>
+  </data>
+  <data name="IndexesNameHeader" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="IndexesPredicateHeader" xml:space="preserve">
+    <value>Predicaat of expressie</value>
+  </data>
+  <data name="IndexesStatusHeader" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="IndexesUniqueHeader" xml:space="preserve">
+    <value>Uniek</value>
+  </data>
+  <data name="InsertValueUnsafe" xml:space="preserve">
+    <value>De waarde in “{column}” kan niet veilig naar een INSERT-script worden geschreven. Kopieer de rijen op een andere manier, bijvoorbeeld als CSV.</value>
+  </data>
+  <data name="InspectorApplyFieldName" xml:space="preserve">
+    <value>{name} toepassen</value>
+  </data>
+  <data name="InspectorApplyValueTooltip" xml:space="preserve">
+    <value>Toepassen (zet de wijziging klaar; Opslaan legt de rij vast)</value>
+  </data>
+  <data name="InspectorCopyAsCsvName" xml:space="preserve">
+    <value>De rij kopiëren als CSV</value>
+  </data>
+  <data name="InspectorCopyAsInsertName" xml:space="preserve">
+    <value>De rij kopiëren als een SQL INSERT-instructie</value>
+  </data>
+  <data name="InspectorCopyAsInsertTooltip" xml:space="preserve">
+    <value>Een uitvoerbare INSERT voor de actieve database</value>
+  </data>
+  <data name="InspectorCopyAsJsonName" xml:space="preserve">
+    <value>De rij kopiëren als JSON</value>
+  </data>
+  <data name="InspectorCopyAsLabel" xml:space="preserve">
+    <value>Kopiëren als</value>
+  </data>
+  <data name="InspectorCopyAsName" xml:space="preserve">
+    <value>De rij kopiëren in een andere indeling</value>
+  </data>
+  <data name="InspectorCopyAsTooltip" xml:space="preserve">
+    <value>Deze rij kopiëren in een andere indeling</value>
+  </data>
+  <data name="InspectorDraftValueName" xml:space="preserve">
+    <value>Conceptwaarde voor {name}</value>
+  </data>
+  <data name="InspectorEditFieldName" xml:space="preserve">
+    <value>{name} bewerken</value>
+  </data>
+  <data name="InspectorEditValueTooltip" xml:space="preserve">
+    <value>Deze waarde bewerken</value>
+  </data>
+  <data name="InspectorRevertFieldName" xml:space="preserve">
+    <value>{name} terugdraaien</value>
+  </data>
+  <data name="InspectorRevertValueTooltip" xml:space="preserve">
+    <value>Deze bewerking terugdraaien</value>
+  </data>
+  <data name="InvalidValueBoolean" xml:space="preserve">
+    <value>“{value}” is geen true of false.</value>
+  </data>
+  <data name="InvalidValueDate" xml:space="preserve">
+    <value>“{value}” is geen datum, zoals 2026-10-08.</value>
+  </data>
+  <data name="InvalidValueDuration" xml:space="preserve">
+    <value>“{value}” is geen tijdsduur, zoals 01:30:00.</value>
+  </data>
+  <data name="InvalidValueGuid" xml:space="preserve">
+    <value>“{value}” is geen UUID.</value>
+  </data>
+  <data name="InvalidValueInteger" xml:space="preserve">
+    <value>“{value}” is geen geheel getal.</value>
+  </data>
+  <data name="InvalidValueJson" xml:space="preserve">
+    <value>“{value}” is geen geldige JSON.</value>
+  </data>
+  <data name="InvalidValueNumber" xml:space="preserve">
+    <value>“{value}” is geen getal.</value>
+  </data>
+  <data name="InvalidValueOther" xml:space="preserve">
+    <value>“{value}” is geen waarde die deze kolom accepteert.</value>
+  </data>
+  <data name="InvalidValueTime" xml:space="preserve">
+    <value>“{value}” is geen tijd, zoals 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestamp" xml:space="preserve">
+    <value>“{value}” is geen datum en tijd, zoals 2026-10-08 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestampWithZone" xml:space="preserve">
+    <value>“{value}” is geen datum en tijd met tijdzone, zoals 2026-10-08 14:30:00+02:00.</value>
+  </data>
+  <data name="InvalidValueUnsignedInteger" xml:space="preserve">
+    <value>“{value}” is geen geheel getal van 0 of hoger.</value>
+  </data>
+  <data name="JsonExportDuplicateColumn" xml:space="preserve">
+    <value>JSON-export vereist unieke kolomnamen, en “{column}” komt vaker dan één keer voor. Exporteer in plaats daarvan als CSV.</value>
+  </data>
+  <data name="KillSwitchBlocking" xml:space="preserve">
+    <value>De route van de werkruimte is offline en de kill switch blokkeert het verkeer totdat deze weer beschikbaar is. Verbind het netwerk van de werkruimte opnieuw of schakel de kill switch uit in Werkruimte-instellingen en probeer het daarna opnieuw.</value>
+  </data>
+  <data name="NextPageName" xml:space="preserve">
+    <value>De volgende databasepagina weergeven</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Volgende pagina</value>
+  </data>
+  <data name="NextStepCheckConnection" xml:space="preserve">
+    <value>Controleer de verbindingsinstellingen en maak daarna opnieuw verbinding.</value>
+  </data>
+  <data name="NextStepCheckFilters" xml:space="preserve">
+    <value>Controleer de filters en sortering en probeer het opnieuw.</value>
+  </data>
+  <data name="NextStepCorrectValues" xml:space="preserve">
+    <value>Je bewerkingen blijven behouden. Corrigeer de waarden en sla opnieuw op.</value>
+  </data>
+  <data name="NextStepReloadTable" xml:space="preserve">
+    <value>Laad de tabel opnieuw om ze te zien.</value>
+  </data>
+  <data name="NextStepSaveAgain" xml:space="preserve">
+    <value>Je bewerkingen blijven behouden. Sla opnieuw op; maak opnieuw verbinding als het blijft mislukken.</value>
+  </data>
+  <data name="NextStepTryAgain" xml:space="preserve">
+    <value>Probeer het opnieuw; maak opnieuw verbinding als het blijft mislukken.</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Geen verbinding — kies er een in het verbindingsmenu.</value>
+  </data>
+  <data name="ObjectActionsName" xml:space="preserve">
+    <value>Acties voor databaseobject</value>
+  </data>
+  <data name="ObjectCount" xml:space="preserve">
+    <value>{count, plural, =0 {Geen objecten} one {# object} other {# objecten}}</value>
+  </data>
+  <data name="ObjectFilterName" xml:space="preserve">
+    <value>Databaseobjecten filteren</value>
+  </data>
+  <data name="ObjectFilterWatermark" xml:space="preserve">
+    <value>Objecten filteren</value>
+  </data>
+  <data name="ObjectKindTable" xml:space="preserve">
+    <value>Tabel</value>
+  </data>
+  <data name="ObjectKindView" xml:space="preserve">
+    <value>View</value>
+  </data>
+  <data name="ObjectListSplitterName" xml:space="preserve">
+    <value>Grootte van de lijst met databaseobjecten wijzigen</value>
+  </data>
+  <data name="ObjectPerspectiveData" xml:space="preserve">
+    <value>Gegevens</value>
+  </data>
+  <data name="ObjectPerspectiveDataName" xml:space="preserve">
+    <value>Tabelgegevens weergeven</value>
+  </data>
+  <data name="ObjectPerspectiveIndexes" xml:space="preserve">
+    <value>Indexen</value>
+  </data>
+  <data name="ObjectPerspectiveIndexesName" xml:space="preserve">
+    <value>Tabelindexen weergeven</value>
+  </data>
+  <data name="ObjectPerspectiveName" xml:space="preserve">
+    <value>Objectweergave</value>
+  </data>
+  <data name="ObjectPerspectiveStructure" xml:space="preserve">
+    <value>Structuur</value>
+  </data>
+  <data name="ObjectPerspectiveStructureName" xml:space="preserve">
+    <value>Tabelstructuur weergeven</value>
+  </data>
+  <data name="ObjectPickerName" xml:space="preserve">
+    <value>Een databaseobject kiezen</value>
+  </data>
+  <data name="ObjectPickerPlaceholder" xml:space="preserve">
+    <value>Objecten</value>
+  </data>
+  <data name="OpenCellEditor" xml:space="preserve">
+    <value>Celeditor openen…</value>
+  </data>
+  <data name="OpenCellEditorName" xml:space="preserve">
+    <value>De actieve databasecel openen in de celeditor</value>
+  </data>
+  <data name="OpenInNewPanel" xml:space="preserve">
+    <value>Openen in nieuw paneel</value>
+  </data>
+  <data name="OpenInNewPanelName" xml:space="preserve">
+    <value>Dit object openen in een nieuw paneel hiernaast</value>
+  </data>
+  <data name="OpenInNewTab" xml:space="preserve">
+    <value>Openen in nieuw tabblad</value>
+  </data>
+  <data name="OpenInNewTabName" xml:space="preserve">
+    <value>Dit object openen in een nieuw tabblad</value>
+  </data>
+  <data name="OpenInViewer" xml:space="preserve">
+    <value>Openen in viewer</value>
+  </data>
+  <data name="OpenInViewerName" xml:space="preserve">
+    <value>Deze database openen in een Databasetabblad</value>
+  </data>
+  <data name="OpenInViewerTooltip" xml:space="preserve">
+    <value>Deze database openen in een volledig viewertabblad</value>
+  </data>
+  <data name="OpenObjectName" xml:space="preserve">
+    <value>{name} openen</value>
+  </data>
+  <data name="OpenStructure" xml:space="preserve">
+    <value>Structuur openen</value>
+  </data>
+  <data name="OpenStructureName" xml:space="preserve">
+    <value>De structuur van dit object openen</value>
+  </data>
+  <data name="OracleEmptyText" xml:space="preserve">
+    <value>Oracle slaat lege tekst op als NULL. Voer een waarde in voor “{column}” of stel deze in op NULL.</value>
+  </data>
+  <data name="OtherCount" xml:space="preserve">
+    <value>{count, plural, one {# andere} other {# andere}}</value>
+  </data>
+  <data name="OverviewSchemaHeader" xml:space="preserve">
+    <value>Schema</value>
+  </data>
+  <data name="PageEmptySummary" xml:space="preserve">
+    <value>Geen rijen · {elapsed} ms</value>
+  </data>
+  <data name="PagePosition" xml:space="preserve">
+    <value>Pagina {page, number}</value>
+  </data>
+  <data name="PagePositionName" xml:space="preserve">
+    <value>Positie van databasepagina</value>
+  </data>
+  <data name="PagePositionOfTotal" xml:space="preserve">
+    <value>Pagina {page, number} van {pages, number}</value>
+  </data>
+  <data name="PageSizeOutOfRange" xml:space="preserve">
+    <value>Paginagrootte moet tussen 1 en {max} liggen.</value>
+  </data>
+  <data name="PageSummary" xml:space="preserve">
+    <value>Rijen {first, number}–{last, number} · {elapsed} ms</value>
+  </data>
+  <data name="PageTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {Eerste # rij · pagineren vereist een primaire sleutel · {elapsed} ms} other {Eerste # rijen · pagineren vereist een primaire sleutel · {elapsed} ms}}</value>
+  </data>
+  <data name="PanelKindLabel" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Databasepaneel</value>
+  </data>
+  <data name="PasswordPromptBody" xml:space="preserve">
+    <value>Deze verbinding is opgeslagen zonder wachtwoord. Het wachtwoord dat je invoert wordt alleen voor deze sessie gebruikt.</value>
+  </data>
+  <data name="PasswordPromptCancelName" xml:space="preserve">
+    <value>De wachtwoordvraag annuleren</value>
+  </data>
+  <data name="PasswordPromptConnectName" xml:space="preserve">
+    <value>Verbinden met dit wachtwoord</value>
+  </data>
+  <data name="PasswordPromptFallbackName" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="PasswordPromptFieldName" xml:space="preserve">
+    <value>Databasewachtwoord</value>
+  </data>
+  <data name="PasswordPromptFieldNameFor" xml:space="preserve">
+    <value>Wachtwoord voor {name}</value>
+  </data>
+  <data name="PasswordPromptSaveBody" xml:space="preserve">
+    <value>Gebruik dit wachtwoord voor de huidige sessie of sla het veilig op voor toekomstige verbindingen.</value>
+  </data>
+  <data name="PasswordPromptSavePasswordName" xml:space="preserve">
+    <value>Het wachtwoord opslaan in {store}</value>
+  </data>
+  <data name="PasswordPromptTitle" xml:space="preserve">
+    <value>Databasewachtwoord</value>
+  </data>
+  <data name="PasswordPromptTitleFor" xml:space="preserve">
+    <value>Wachtwoord voor {name}</value>
+  </data>
+  <data name="PasteCell" xml:space="preserve">
+    <value>Plakken</value>
+  </data>
+  <data name="PasteCellName" xml:space="preserve">
+    <value>Een databasecelwaarde plakken vanaf het klembord</value>
+  </data>
+  <data name="PasteFailed" xml:space="preserve">
+    <value>Asura kon niet plakken vanaf het klembord. {reason}</value>
+  </data>
+  <data name="PendingChangesBeforeConnectionChange" xml:space="preserve">
+    <value>Sla de openstaande rijwijzigingen op of draai ze terug voordat je de verbinding wijzigt.</value>
+  </data>
+  <data name="PendingChangesBeforeDatabaseSwitch" xml:space="preserve">
+    <value>Sla de openstaande rijwijzigingen op of draai ze terug voordat je van database wisselt.</value>
+  </data>
+  <data name="PendingChangesBeforeDisconnect" xml:space="preserve">
+    <value>Sla de openstaande rijwijzigingen op of draai ze terug voordat je de verbinding verbreekt.</value>
+  </data>
+  <data name="PendingChangesBeforeDriverChange" xml:space="preserve">
+    <value>Sla de openstaande rijwijzigingen op of draai ze terug voordat je de databasedriver wijzigt.</value>
+  </data>
+  <data name="PendingChangesBeforeLeavingObject" xml:space="preserve">
+    <value>Sla de openstaande rijwijzigingen op of draai ze terug voordat je dit object verlaat.</value>
+  </data>
+  <data name="PendingChangesBeforeOpeningObject" xml:space="preserve">
+    <value>Sla de openstaande rijwijzigingen op of draai ze terug voordat je een ander object opent.</value>
+  </data>
+  <data name="PendingChangesBeforeReconnect" xml:space="preserve">
+    <value>Sla de openstaande rijwijzigingen op of draai ze terug voordat je opnieuw verbinding maakt.</value>
+  </data>
+  <data name="PendingChangesBeforeRouteChange" xml:space="preserve">
+    <value>Sla de openstaande rijwijzigingen op of draai ze terug voordat je de verbindingsroute wijzigt.</value>
+  </data>
+  <data name="PendingChangesBeforeRunningSql" xml:space="preserve">
+    <value>Sla de openstaande rijwijzigingen op of draai ze terug voordat je SQL uitvoert.</value>
+  </data>
+  <data name="PendingChangesFirst" xml:space="preserve">
+    <value>Sla eerst de openstaande rijwijzigingen op of draai ze terug.</value>
+  </data>
+  <data name="PortOutOfRange" xml:space="preserve">
+    <value>Poort moet een getal tussen 1 en 65535 zijn.</value>
+  </data>
+  <data name="PreviousPageName" xml:space="preserve">
+    <value>De vorige databasepagina weergeven</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Vorige pagina</value>
+  </data>
+  <data name="QueryResultsTitle" xml:space="preserve">
+    <value>Queryresultaten</value>
+  </data>
+  <data name="QuerySummary" xml:space="preserve">
+    <value>{count, plural, =0 {Geen rijen · {elapsed} ms} one {# rij · {elapsed} ms} other {# rijen · {elapsed} ms}}</value>
+  </data>
+  <data name="QueryTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {Eerste # rij (afgekapt) · {elapsed} ms} other {Eerste # rijen (afgekapt) · {elapsed} ms}}</value>
+  </data>
+  <data name="QuickFilter" xml:space="preserve">
+    <value>Snelfilter</value>
+  </data>
+  <data name="QuickFilterContains" xml:space="preserve">
+    <value>{column} bevat {value}</value>
+  </data>
+  <data name="QuickFilterHasPrefix" xml:space="preserve">
+    <value>{column} begint met {value}</value>
+  </data>
+  <data name="QuickFilterHasSuffix" xml:space="preserve">
+    <value>{column} eindigt op {value}</value>
+  </data>
+  <data name="QuickFilterItemName" xml:space="preserve">
+    <value>{column} snelfilteren met {filterOperator}</value>
+  </data>
+  <data name="QuickFilterName" xml:space="preserve">
+    <value>De actieve databasecel snelfilteren</value>
+  </data>
+  <data name="QuickFilterNoValue" xml:space="preserve">
+    <value>{column} bevat geen geldige filterwaarde.</value>
+  </data>
+  <data name="QuickFilterNotContains" xml:space="preserve">
+    <value>{column} bevat niet {value}</value>
+  </data>
+  <data name="QuickFilterUnavailable" xml:space="preserve">
+    <value>{filterOperator} is niet beschikbaar voor {column}.</value>
+  </data>
+  <data name="ReadOnlyDisplayOnlyKey" xml:space="preserve">
+    <value>Deze primaire-sleutelwaarde kan hier niet veilig worden bewerkt. Bewerk deze in plaats daarvan met SQL.</value>
+  </data>
+  <data name="ReadOnlyQueryNotOneTable" xml:space="preserve">
+    <value>Dit queryresultaat komt niet exact overeen met één bewerkbare tabel.</value>
+  </data>
+  <data name="ReadOnlyReasonName" xml:space="preserve">
+    <value>Reden waarom database alleen-lezen is</value>
+  </data>
+  <data name="ReadOnlyRunPreview" xml:space="preserve">
+    <value>Open een tabelvoorbeeld om rijen te bewerken.</value>
+  </data>
+  <data name="ReadOnlyStatementResult" xml:space="preserve">
+    <value>Dit instructieresultaat kan worden gekopieerd of geëxporteerd, maar niet opnieuw worden uitgevoerd, gefilterd, gesorteerd of veilig bewerkt.</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>Opnieuw verbinden</value>
+  </data>
+  <data name="RecoveryError" xml:space="preserve">
+    <value>Asura kon de databaseverbinding niet herstellen. Ontgrendel {store} en probeer het opnieuw, of kies de verbinding opnieuw.</value>
+  </data>
+  <data name="RecoveryFailed" xml:space="preserve">
+    <value>Asura kon deze databaseverbinding niet herstellen vanuit {store}. Ontgrendel {store} en probeer het opnieuw, of kies de verbinding opnieuw.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Databaseverbinding</value>
+  </data>
+  <data name="RecoveryRestoring" xml:space="preserve">
+    <value>Databaseverbinding herstellen vanuit {store}…</value>
+  </data>
+  <data name="RefreshPageName" xml:space="preserve">
+    <value>De huidige databasepagina vernieuwen</value>
+  </data>
+  <data name="RemoveFilterConditionName" xml:space="preserve">
+    <value>Deze filtervoorwaarde verwijderen</value>
+  </data>
+  <data name="RemoveFilterConditionTooltip" xml:space="preserve">
+    <value>Deze voorwaarde verwijderen</value>
+  </data>
+  <data name="RevertChanges" xml:space="preserve">
+    <value>Terugdraaien</value>
+  </data>
+  <data name="RevertChangesName" xml:space="preserve">
+    <value>Niet-opgeslagen databasewijzigingen terugdraaien</value>
+  </data>
+  <data name="RevertChangesTooltip" xml:space="preserve">
+    <value>Niet-opgeslagen wijzigingen terugdraaien</value>
+  </data>
+  <data name="RowCountPlain" xml:space="preserve">
+    <value>{count, plural, one {# rij} other {# rijen}}</value>
+  </data>
+  <data name="RowsAffectedSummary" xml:space="preserve">
+    <value>{count, plural, one {# rij beïnvloed · {elapsed} ms} other {# rijen beïnvloed · {elapsed} ms}}</value>
+  </data>
+  <data name="RowsContextMenuName" xml:space="preserve">
+    <value>Contextmenu voor databaserijen</value>
+  </data>
+  <data name="RowsGridName" xml:space="preserve">
+    <value>Databaserijen</value>
+  </data>
+  <data name="RowsPerPageHelp" xml:space="preserve">
+    <value>Voer een waarde van 1 tot 5000 in en druk op Enter</value>
+  </data>
+  <data name="RowsPerPageLabel" xml:space="preserve">
+    <value>Rijen per pagina:</value>
+  </data>
+  <data name="RowsPerPageName" xml:space="preserve">
+    <value>Rijlimiet voor databasepagina</value>
+  </data>
+  <data name="RowsPerPageTooltip" xml:space="preserve">
+    <value>Rijen per pagina, van 1 tot 5000</value>
+  </data>
+  <data name="RunSqlName" xml:space="preserve">
+    <value>De SQL-instructie uitvoeren</value>
+  </data>
+  <data name="SaveChangesName" xml:space="preserve">
+    <value>Databasewijzigingen opslaan</value>
+  </data>
+  <data name="SaveChangesTooltip" xml:space="preserve">
+    <value>Wijzigingen opslaan</value>
+  </data>
+  <data name="SaveConflict" xml:space="preserve">
+    <value>De rij is gewijzigd in de database. Laad de rij opnieuw voordat je weer opslaat.</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura kon de verbinding niet opslaan in {store}. De eerder opgeslagen verbinding is ongewijzigd.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura kon de verbinding niet opslaan in {store}. De eerder opgeslagen verbinding is ongewijzigd. Mogelijk moet je ongebruikte herstelinloggegevens verwijderen in Beveiliging &amp; geheimen.</value>
+  </data>
+  <data name="SaveDiagramDialogTitle" xml:space="preserve">
+    <value>ER-diagram opslaan</value>
+  </data>
+  <data name="SavedChanges" xml:space="preserve">
+    <value>{count, plural, one {# wijziging opgeslagen} other {# wijzigingen opgeslagen}}</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Verbinding selecteren</value>
+  </data>
+  <data name="SelectedFileTooLarge" xml:space="preserve">
+    <value>Het geselecteerde bestand is groter dan 16 MiB.</value>
+  </data>
+  <data name="SelectedRowTitle" xml:space="preserve">
+    <value>Rij {row, number}</value>
+  </data>
+  <data name="SelectedRowsTitle" xml:space="preserve">
+    <value>Rij {row, number} · {count, number} geselecteerd</value>
+  </data>
+  <data name="ServerReasonLine" xml:space="preserve">
+    <value>regel {line}</value>
+  </data>
+  <data name="ServerReasonPosition" xml:space="preserve">
+    <value>positie {position}</value>
+  </data>
+  <data name="SetCellDefaultName" xml:space="preserve">
+    <value>De actieve databasecel instellen op DEFAULT via het contextmenu</value>
+  </data>
+  <data name="SetCellEmpty" xml:space="preserve">
+    <value>Leeg</value>
+  </data>
+  <data name="SetCellEmptyName" xml:space="preserve">
+    <value>De actieve databasecel instellen op lege tekst</value>
+  </data>
+  <data name="SetCellFromFile" xml:space="preserve">
+    <value>Bestand kiezen…</value>
+  </data>
+  <data name="SetCellFromFileName" xml:space="preserve">
+    <value>De actieve databasecel vullen vanuit een bestand</value>
+  </data>
+  <data name="SetCellNullName" xml:space="preserve">
+    <value>De actieve databasecel instellen op NULL via het contextmenu</value>
+  </data>
+  <data name="SetCellValue" xml:space="preserve">
+    <value>Waarde instellen</value>
+  </data>
+  <data name="SetCellValueName" xml:space="preserve">
+    <value>De waarde van de actieve databasecel instellen</value>
+  </data>
+  <data name="SettingsConnectionGone" xml:space="preserve">
+    <value>Die databaseverbinding bestaat niet meer.</value>
+  </data>
+  <data name="SettingsConnectionNameRequired" xml:space="preserve">
+    <value>Een opgeslagen databaseverbinding heeft een naam nodig.</value>
+  </data>
+  <data name="SettingsDraftAlreadySaved" xml:space="preserve">
+    <value>Dat databaseconcept is al opgeslagen. Open het opnieuw voordat je het bewerkt.</value>
+  </data>
+  <data name="SettingsEnterPasswordFirst" xml:space="preserve">
+    <value>Voer een wachtwoord in voordat je het opslaat.</value>
+  </data>
+  <data name="SettingsUnusedPasswordNotRemoved" xml:space="preserve">
+    <value>Asura kon een ongebruikt databasewachtwoord niet verwijderen uit {store}. Verwijder het in Instellingen › Beveiliging &amp; geheimen.</value>
+  </data>
+  <data name="ShowObjectsTooltip" xml:space="preserve">
+    <value>Databaseobjecten weergeven</value>
+  </data>
+  <data name="ShowOverviewName" xml:space="preserve">
+    <value>Het databaseoverzicht weergeven</value>
+  </data>
+  <data name="SingleRowOnly" xml:space="preserve">
+    <value>Selecteer één enkele rij om dit te gebruiken.</value>
+  </data>
+  <data name="SortHeaderHelp" xml:space="preserve">
+    <value>{state, select, ascending {{type}; oplopend} descending {{type}; aflopend} other {{type}; niet gesorteerd}}</value>
+  </data>
+  <data name="SortHeaderName" xml:space="preserve">
+    <value>{state, select, ascending {Databasekolom {column} sorteren, oplopend} descending {Databasekolom {column} sorteren, aflopend} other {Databasekolom {column} sorteren, niet gesorteerd}}</value>
+  </data>
+  <data name="SpreadsheetRiskName" xml:space="preserve">
+    <value>Risico op spreadsheetformules</value>
+  </data>
+  <data name="SpreadsheetRiskNotice" xml:space="preserve">
+    <value>Deze gegevens bevatten formule-achtige cellen of koppen. Spreadsheet-apps kunnen deze uitvoeren wanneer ze worden geplakt of geïmporteerd. De waarden zijn ongewijzigd; controleer ze voordat je ze in een spreadsheet opent.</value>
+  </data>
+  <data name="SqlCompletionUnavailable" xml:space="preserve">
+    <value>SQL-aanvulling is niet beschikbaar.</value>
+  </data>
+  <data name="SqlCoverageNoFunctions" xml:space="preserve">
+    <value>Metadata van serverfuncties is niet beschikbaar; niet-geverifieerde ingebouwde functies worden weggelaten.</value>
+  </data>
+  <data name="SqlCoverageNoIntrinsics" xml:space="preserve">
+    <value>Metadata van intrinsieke operatoren is niet beschikbaar; niet-geverifieerde losse ingebouwde functies worden weggelaten.</value>
+  </data>
+  <data name="SqlCoveragePartial" xml:space="preserve">
+    <value>Metadata van serverfuncties is onvolledig; niet-geverifieerde ingebouwde functies worden weggelaten.</value>
+  </data>
+  <data name="SqlCoverageUserRoutinesOnly" xml:space="preserve">
+    <value>Servermetadata omvat alleen door de gebruiker gedefinieerde routines; niet-geverifieerde ingebouwde functies worden weggelaten.</value>
+  </data>
+  <data name="SqlEditorName" xml:space="preserve">
+    <value>SQL-instructie</value>
+  </data>
+  <data name="SqlErrorCount" xml:space="preserve">
+    <value>{count, plural, one {# fout} other {# fouten}}</value>
+  </data>
+  <data name="SqlLanguageAvailable" xml:space="preserve">
+    <value>SQL-aanvulling en -validatie zijn beschikbaar.</value>
+  </data>
+  <data name="SqlLanguageConnectFirst" xml:space="preserve">
+    <value>Maak verbinding met een database om SQL-aanvulling en -validatie in te schakelen.</value>
+  </data>
+  <data name="SqlLanguageFailed" xml:space="preserve">
+    <value>SQL-aanvulling en -validatie zijn niet beschikbaar voor deze verbinding. Maak opnieuw verbinding om het nogmaals te proberen.</value>
+  </data>
+  <data name="SqlLanguageKnows" xml:space="preserve">
+    <value>SQL-aanvulling en -validatie kennen {objects, plural, one {# databaseobject} other {# databaseobjecten}} en {routines, plural, one {# serverroutine} other {# serverroutines}}. {coverage}</value>
+  </data>
+  <data name="SqlLanguageKnowsPartial" xml:space="preserve">
+    <value>SQL-aanvulling en -validatie kennen {objects, plural, one {# databaseobject} other {# databaseobjecten}} en {routines, plural, one {# serverroutine} other {# serverroutines}} uit een beperkte catalogus. {limitation} {coverage}</value>
+  </data>
+  <data name="SqlLanguageLoading" xml:space="preserve">
+    <value>Databasecatalogus laden voor SQL-aanvulling…</value>
+  </data>
+  <data name="SqlLanguageNotInVersion" xml:space="preserve">
+    <value>SQL-aanvulling en -validatie zijn niet beschikbaar in deze versie van Asura.</value>
+  </data>
+  <data name="SqlLanguageNotInstalled" xml:space="preserve">
+    <value>SQL-aanvulling en -validatie zijn niet geïnstalleerd bij deze kopie van Asura.</value>
+  </data>
+  <data name="SqlLanguageUnavailable" xml:space="preserve">
+    <value>SQL-aanvulling en -validatie zijn niet beschikbaar.</value>
+  </data>
+  <data name="SqlLanguageWorkerRefused" xml:space="preserve">
+    <value>SQL-aanvulling en -validatie zijn niet beschikbaar voor deze verbinding.</value>
+  </data>
+  <data name="SqlLanguageWorkerStartFailed" xml:space="preserve">
+    <value>SQL-aanvulling en -validatie konden niet starten. Asura probeert het binnenkort opnieuw.</value>
+  </data>
+  <data name="SqlLanguageWorkerStopped" xml:space="preserve">
+    <value>SQL-aanvulling en -validatie zijn gestopt. Asura start ze binnenkort opnieuw.</value>
+  </data>
+  <data name="SqlLanguageWorkerTimedOut" xml:space="preserve">
+    <value>SQL-aanvulling en -validatie reageerden te traag. Asura probeert het binnenkort opnieuw.</value>
+  </data>
+  <data name="SqlNoteCount" xml:space="preserve">
+    <value>{count, plural, one {# opmerking} other {# opmerkingen}}</value>
+  </data>
+  <data name="SqlWarningCount" xml:space="preserve">
+    <value>{count, plural, one {# waarschuwing} other {# waarschuwingen}}</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Databasestatus</value>
+  </data>
+  <data name="StatusConnectedObjects" xml:space="preserve">
+    <value>{count, plural, one {Verbonden · # object} other {Verbonden · # objecten}}</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Niet verbonden</value>
+  </data>
+  <data name="StatusWorking" xml:space="preserve">
+    <value>Bezig…</value>
+  </data>
+  <data name="StructureColumnHeader" xml:space="preserve">
+    <value>Kolom</value>
+  </data>
+  <data name="StructureDefaultHeader" xml:space="preserve">
+    <value>Standaard</value>
+  </data>
+  <data name="StructureFlagsHeader" xml:space="preserve">
+    <value>Vlaggen</value>
+  </data>
+  <data name="StructureGridName" xml:space="preserve">
+    <value>Structuur van databaseobject</value>
+  </data>
+  <data name="StructureKeyHeader" xml:space="preserve">
+    <value>Sleutel</value>
+  </data>
+  <data name="StructureNullableHeader" xml:space="preserve">
+    <value>Nullable</value>
+  </data>
+  <data name="TestCantOpenTunnel" xml:space="preserve">
+    <value>Asura kan de SSH-tunnel voor deze test niet openen. Controleer de tunnelinstellingen en test opnieuw.</value>
+  </data>
+  <data name="TestCantTestSettings" xml:space="preserve">
+    <value>Asura kan de verbinding niet testen met deze instellingen. Controleer elke waarde en test opnieuw.</value>
+  </data>
+  <data name="TestConnectFailed" xml:space="preserve">
+    <value>Asura kon geen verbinding maken met de database. Controleer de verbindingsinstellingen en test opnieuw.</value>
+  </data>
+  <data name="TestConnected" xml:space="preserve">
+    <value>Verbonden</value>
+  </data>
+  <data name="TestFactNoTls" xml:space="preserve">
+    <value>geen TLS</value>
+  </data>
+  <data name="TestFactViaSsh" xml:space="preserve">
+    <value>via SSH ({name})</value>
+  </data>
+  <data name="TestFileUnavailable" xml:space="preserve">
+    <value>Asura kon het databasebestand niet openen. Controleer het pad en de rechten en test opnieuw.</value>
+  </data>
+  <data name="TestHostKeyNotTrusted" xml:space="preserve">
+    <value>Hostsleutel niet vertrouwd</value>
+  </data>
+  <data name="TestHostKeyUnavailable" xml:space="preserve">
+    <value>Hostsleutel niet beschikbaar</value>
+  </data>
+  <data name="TestNotTested" xml:space="preserve">
+    <value>Niet getest</value>
+  </data>
+  <data name="TestOpening" xml:space="preserve">
+    <value>Verbinding openen en servergegevens lezen…</value>
+  </data>
+  <data name="TestRefused" xml:space="preserve">
+    <value>De server heeft de verbinding geweigerd. Controleer de gebruikersnaam, het wachtwoord en de database en test opnieuw.</value>
+  </data>
+  <data name="TestReviewHostKey" xml:space="preserve">
+    <value>SSH-hostsleutel controleren</value>
+  </data>
+  <data name="TestSaveWithoutTesting" xml:space="preserve">
+    <value>Je kunt opslaan zonder te testen.</value>
+  </data>
+  <data name="TestSecureConnection" xml:space="preserve">
+    <value>Asura kon geen beveiligde verbinding tot stand brengen. Controleer de TLS-instellingen van de server en test opnieuw.</value>
+  </data>
+  <data name="TestServerTimedOut" xml:space="preserve">
+    <value>De server reageerde niet op tijd. Controleer de host en poort en test opnieuw.</value>
+  </data>
+  <data name="TestServerUnreachable" xml:space="preserve">
+    <value>Asura kon de server niet bereiken. Controleer de host en poort, zorg ervoor dat de server actief is en test opnieuw.</value>
+  </data>
+  <data name="TestTesting" xml:space="preserve">
+    <value>Verbinding testen</value>
+  </data>
+  <data name="TestUnavailable" xml:space="preserve">
+    <value>Test niet beschikbaar</value>
+  </data>
+  <data name="TestValidating" xml:space="preserve">
+    <value>Verbindingsparameters valideren…</value>
+  </data>
+  <data name="TestVerifyFingerprint" xml:space="preserve">
+    <value>Controleer de vingerafdruk via een vertrouwd kanaal voordat je verbinding maakt.</value>
+  </data>
+  <data name="TotalRowsName" xml:space="preserve">
+    <value>Totaal aantal overeenkomende databaserijen</value>
+  </data>
+  <data name="TunnelConnectionGone" xml:space="preserve">
+    <value>De gekozen SSH-verbinding voor de tunnel bestaat niet meer. Kies een andere en test opnieuw.</value>
+  </data>
+  <data name="TunnelCustom" xml:space="preserve">
+    <value>Aangepast — alleen voor deze verbinding</value>
+  </data>
+  <data name="TunnelHostRequired" xml:space="preserve">
+    <value>De SSH-tunnel vereist een host.</value>
+  </data>
+  <data name="TunnelMissing" xml:space="preserve">
+    <value>Ontbreekt · {id}</value>
+  </data>
+  <data name="TunnelNoStoredPassword" xml:space="preserve">
+    <value>De SSH-tunnel heeft geen opgeslagen wachtwoord om mee te testen. Voer het wachtwoord in, sla de verbinding op en test deze vervolgens.</value>
+  </data>
+  <data name="TunnelNone" xml:space="preserve">
+    <value>Geen tunnel</value>
+  </data>
+  <data name="TunnelPasswordRequired" xml:space="preserve">
+    <value>Voer een wachtwoord in voor de SSH-tunnel of schakel over naar de SSH-agent.</value>
+  </data>
+  <data name="TunnelPasswordSavedOnSave" xml:space="preserve">
+    <value>Het tunnelwachtwoord wordt bij het opslaan bewaard in {store}. Sla de verbinding op en test deze vervolgens.</value>
+  </data>
+  <data name="TunnelPortOutOfRange" xml:space="preserve">
+    <value>De tunnelpoort moet een getal tussen 1 en 65535 zijn.</value>
+  </data>
+  <data name="UnsupportedParameter" xml:space="preserve">
+    <value>{engine} kan de parameter {list} van de verbindings-URL niet gebruiken. Verwijder deze uit de URL of schrijf de verbinding in plaats daarvan als keyword=value-paren.</value>
+  </data>
+  <data name="UnsupportedParameterUnnamed" xml:space="preserve">
+    <value>{engine} kan een van de parameters van de verbindings-URL niet gebruiken. Schrijf de verbinding in plaats daarvan als keyword=value-paren.</value>
+  </data>
+  <data name="UnsupportedParameters" xml:space="preserve">
+    <value>{engine} kan de parameters {list} van de verbindings-URL niet gebruiken. Verwijder ze uit de URL of schrijf de verbinding in plaats daarvan als keyword=value-paren.</value>
+  </data>
+  <data name="UnsupportedParametersAndOthers" xml:space="preserve">
+    <value>{engine} kan bepaalde parameters van de verbindings-URL niet gebruiken ({list} en andere). Verwijder ze uit de URL of schrijf de verbinding in plaats daarvan als keyword=value-paren.</value>
+  </data>
+  <data name="ValueBinaryTooLarge" xml:space="preserve">
+    <value>Binaire waarde overschrijdt de groottelimiet van {limit} bytes.</value>
+  </data>
+  <data name="ValueBinaryTooLargeSized" xml:space="preserve">
+    <value>Binaire waarde overschrijdt de groottelimiet van {limit} bytes ({size} bytes).</value>
+  </data>
+  <data name="ValueTooLargeForEditor" xml:space="preserve">
+    <value>Er is niet genoeg geheugen om deze volledige waarde in de teksteditor te openen. Exporteer de volledige waarde naar een bestand of maak wat geheugen vrij en probeer het opnieuw.</value>
+  </data>
+</root>

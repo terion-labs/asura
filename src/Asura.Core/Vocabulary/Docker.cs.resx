@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BlockIo" xml:space="preserve">
+    <value>Blokové I/O</value>
+  </data>
+  <data name="ChooseViewTooltip" xml:space="preserve">
+    <value>Vybrat zobrazení</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Zavřít panel Docker</value>
+  </data>
+  <data name="CollapseStack" xml:space="preserve">
+    <value>Sbalit {name}</value>
+  </data>
+  <data name="ConnectionLabel" xml:space="preserve">
+    <value>Připojení · {name}</value>
+  </data>
+  <data name="ConnectionLocal" xml:space="preserve">
+    <value>Místní</value>
+  </data>
+  <data name="ContainerActionDone" xml:space="preserve">
+    <value>{action, select, start {Kontejner spuštěn} stop {Kontejner zastaven} restart {Kontejner restartován} pause {Kontejner pozastaven} resume {Kontejner obnoven} other {Kontejner aktualizován}}</value>
+  </data>
+  <data name="ContainerActionFailed" xml:space="preserve">
+    <value>{action, select, start {Kontejner se nepodařilo spustit} stop {Kontejner se nepodařilo zastavit} restart {Kontejner se nepodařilo restartovat} pause {Kontejner se nepodařilo pozastavit} resume {Kontejner se nepodařilo obnovit} other {Kontejner se nepodařilo aktualizovat}}</value>
+  </data>
+  <data name="ContainersNavName" xml:space="preserve">
+    <value>Kontejnery, {count, number}</value>
+  </data>
+  <data name="ContainersSection" xml:space="preserve">
+    <value>Kontejnery</value>
+  </data>
+  <data name="DownloadLogs" xml:space="preserve">
+    <value>Stáhnout všechny protokoly kontejneru</value>
+  </data>
+  <data name="DownloadLogsNoSelection" xml:space="preserve">
+    <value>Před stažením protokolů vyberte kontejner.</value>
+  </data>
+  <data name="EmptySectionBody" xml:space="preserve">
+    <value>Vyberte jiný typ prostředku nebo obnovte engine.</value>
+  </data>
+  <data name="EmptySectionHeading" xml:space="preserve">
+    <value>V této sekci nejsou žádné prostředky</value>
+  </data>
+  <data name="EngineCanceled" xml:space="preserve">
+    <value>Operace Dockeru byla zrušena.</value>
+  </data>
+  <data name="EngineCommandFailed" xml:space="preserve">
+    <value>Docker nemohl tuto operaci dokončit.</value>
+  </data>
+  <data name="EngineConnectFailed" xml:space="preserve">
+    <value>Asura se k tomuto cíli nemohla připojit.</value>
+  </data>
+  <data name="EngineConnectedStatus" xml:space="preserve">
+    <value>Docker engine připojen · {name}</value>
+  </data>
+  <data name="EngineConnectingStatus" xml:space="preserve">
+    <value>Připojování k Docker enginu · {name}</value>
+  </data>
+  <data name="EngineConnectionUnsupported" xml:space="preserve">
+    <value>Panely Docker podporují místní připojení a připojení přes SSH.</value>
+  </data>
+  <data name="EngineFileProbeInvalid" xml:space="preserve">
+    <value>Sonda souborového systému kontejneru vrátila neplatnou odpověď.</value>
+  </data>
+  <data name="EngineHeading" xml:space="preserve">
+    <value>Engine</value>
+  </data>
+  <data name="EngineLogSliceTooLarge" xml:space="preserve">
+    <value>Vybraná část protokolu překračuje limit zobrazení 16 MB. Zužte hledání nebo stáhněte celý protokol.</value>
+  </data>
+  <data name="EngineNetworkNoFilesystem" xml:space="preserve">
+    <value>Sítě Dockeru nemají souborový systém.</value>
+  </data>
+  <data name="EngineNoBrowseShell" xml:space="preserve">
+    <value>Tento prostředek Dockeru nemá podporovaný POSIX shell pro základní procházení souborového systému.</value>
+  </data>
+  <data name="EngineNoShell" xml:space="preserve">
+    <value>Kontejner nemá žádný z podporovaných interaktivních shellů: {shells}.</value>
+  </data>
+  <data name="EngineNotConnectedStatus" xml:space="preserve">
+    <value>Docker engine není připojen · {name}</value>
+  </data>
+  <data name="EngineOutputTooLarge" xml:space="preserve">
+    <value>Docker vrátil více než {megabytes} MB dat.</value>
+  </data>
+  <data name="EnginePlatformUnknown" xml:space="preserve">
+    <value>Docker engine</value>
+  </data>
+  <data name="EngineResponseUnreadable" xml:space="preserve">
+    <value>Docker vrátil odpověď, kterou Asura nemohla přečíst.</value>
+  </data>
+  <data name="EngineRunningStatus" xml:space="preserve">
+    <value>{count, number} běží · Docker {version}</value>
+  </data>
+  <data name="EngineRuntimeUnavailable" xml:space="preserve">
+    <value>Docker není v tomto prostředí nainstalován nebo jeho démon neběží. Nainstalujte nebo spusťte Docker a zkuste to znovu.</value>
+  </data>
+  <data name="EngineTimedOut" xml:space="preserve">
+    <value>Docker neodpověděl před vypršením časového limitu operace.</value>
+  </data>
+  <data name="EngineUnavailableStatus" xml:space="preserve">
+    <value>Docker engine není k dispozici · {name}</value>
+  </data>
+  <data name="EngineVersionLabel" xml:space="preserve">
+    <value>Docker {version}</value>
+  </data>
+  <data name="EngineVolumeNeedsImage" xml:space="preserve">
+    <value>Procházení svazku vyžaduje místní obraz Dockeru pro jeho připojení. Stáhněte nebo sestavte obraz a zkuste to znovu.</value>
+  </data>
+  <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
+    <value>Procházení svazku vyžaduje místní obraz s podporovaným POSIX shellem.</value>
+  </data>
+  <data name="ExpandStack" xml:space="preserve">
+    <value>Rozbalit {name}</value>
+  </data>
+  <data name="FilesBrowserTitle" xml:space="preserve">
+    <value>Soubory – {name}</value>
+  </data>
+  <data name="FilesContinuationInvalid" xml:space="preserve">
+    <value>Token pro pokračování výpisu souborů Dockeru je neplatný.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Toto umístění nepatří k vybranému prostředku Dockeru.</value>
+  </data>
+  <data name="FilesNeedResume" xml:space="preserve">
+    <value>Obnovte kontejner, abyste mohli procházet jeho soubory</value>
+  </data>
+  <data name="FilesNeedStart" xml:space="preserve">
+    <value>Spusťte kontejner, abyste mohli procházet jeho soubory</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Procházení prostředků Dockeru je pouze pro čtení.</value>
+  </data>
+  <data name="FilesView" xml:space="preserve">
+    <value>Soubory</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Sledovat</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Sledovat protokoly kontejneru</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Průběžně zobrazovat nové řádky protokolu, jak přicházejí</value>
+  </data>
+  <data name="ImagesNavName" xml:space="preserve">
+    <value>Obrazy, {count, number}</value>
+  </data>
+  <data name="ImagesSection" xml:space="preserve">
+    <value>Obrazy</value>
+  </data>
+  <data name="InfoView" xml:space="preserve">
+    <value>Informace</value>
+  </data>
+  <data name="InlineShellMessage" xml:space="preserve">
+    <value>Tento shell zůstává v panelu Docker. Chcete-li ho mít vedle další práce, použijte na panelu nástrojů možnost „Otevřít shell na nové kartě“.</value>
+  </data>
+  <data name="InspectCommand" xml:space="preserve">
+    <value>Příkaz</value>
+  </data>
+  <data name="InspectCreated" xml:space="preserve">
+    <value>Vytvořeno</value>
+  </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>Ovladač</value>
+  </data>
+  <data name="InspectEntrypoint" xml:space="preserve">
+    <value>Entrypoint</value>
+  </data>
+  <data name="InspectFailedTitle" xml:space="preserve">
+    <value>Nepodařilo se zkontrolovat prostředek</value>
+  </data>
+  <data name="InspectHostName" xml:space="preserve">
+    <value>Název hostitele</value>
+  </data>
+  <data name="InspectId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="InspectImage" xml:space="preserve">
+    <value>Obraz</value>
+  </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>Interní</value>
+  </data>
+  <data name="InspectIpAddress" xml:space="preserve">
+    <value>IP adresa</value>
+  </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>Štítky</value>
+  </data>
+  <data name="InspectMountPoint" xml:space="preserve">
+    <value>Přípojný bod</value>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>Název</value>
+  </data>
+  <data name="InspectNetworkMode" xml:space="preserve">
+    <value>Síťový režim</value>
+  </data>
+  <data name="InspectOs" xml:space="preserve">
+    <value>OS</value>
+  </data>
+  <data name="InspectRunning" xml:space="preserve">
+    <value>Běží</value>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>Rozsah</value>
+  </data>
+  <data name="InspectStarted" xml:space="preserve">
+    <value>Spuštěno</value>
+  </data>
+  <data name="InspectState" xml:space="preserve">
+    <value>Stav</value>
+  </data>
+  <data name="InspectSubnets" xml:space="preserve">
+    <value>Podsítě</value>
+  </data>
+  <data name="InspectTimeNeverSet" xml:space="preserve">
+    <value>Nikdy</value>
+  </data>
+  <data name="InspectWorkingDirectory" xml:space="preserve">
+    <value>Pracovní adresář</value>
+  </data>
+  <data name="InstallDocker" xml:space="preserve">
+    <value>Nainstalovat Docker</value>
+  </data>
+  <data name="InstallGuideName" xml:space="preserve">
+    <value>Otevřít průvodce instalací Dockeru</value>
+  </data>
+  <data name="LoadedRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Žádné načtené řádky} one {# načtený řádek} few {# načtené řádky} other {# načtených řádků}}</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Načítání prostředků Dockeru</value>
+  </data>
+  <data name="LogFileTypeName" xml:space="preserve">
+    <value>Protokoly kontejneru</value>
+  </data>
+  <data name="LogSearchContextLabel" xml:space="preserve">
+    <value>Kontext</value>
+  </data>
+  <data name="LogSearchContextName" xml:space="preserve">
+    <value>Řádky kontextu hledání</value>
+  </data>
+  <data name="LogSearchTooltip" xml:space="preserve">
+    <value>Prohledat protokoly tohoto kontejneru na hostiteli Dockeru. Stisknutím klávesy Enter spustíte hledání.</value>
+  </data>
+  <data name="LogSearchWatermark" xml:space="preserve">
+    <value>Prohledat protokoly tohoto kontejneru</value>
+  </data>
+  <data name="LogsErrorTitle" xml:space="preserve">
+    <value>Protokoly Dockeru</value>
+  </data>
+  <data name="LogsView" xml:space="preserve">
+    <value>Protokoly</value>
+  </data>
+  <data name="MatchingRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Žádné odpovídající řádky} one {# odpovídající řádek} few {# odpovídající řádky} other {# odpovídajících řádků}}</value>
+  </data>
+  <data name="NetworkIo" xml:space="preserve">
+    <value>Síťové I/O</value>
+  </data>
+  <data name="NetworksNavName" xml:space="preserve">
+    <value>Sítě, {count, number}</value>
+  </data>
+  <data name="NetworksSection" xml:space="preserve">
+    <value>Sítě</value>
+  </data>
+  <data name="NoLogRowsBody" xml:space="preserve">
+    <value>Tento kontejner nemá pro aktuální zobrazení žádné protokoly.</value>
+  </data>
+  <data name="NoLogRowsHeading" xml:space="preserve">
+    <value>Žádné řádky protokolu</value>
+  </data>
+  <data name="OpenShellInNewTab" xml:space="preserve">
+    <value>Otevřít shell na nové kartě</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Panel Docker</value>
+  </data>
+  <data name="PauseContainer" xml:space="preserve">
+    <value>Pozastavit kontejner</value>
+  </data>
+  <data name="PauseStackName" xml:space="preserve">
+    <value>Pozastavit {stack}</value>
+  </data>
+  <data name="PauseStackTooltip" xml:space="preserve">
+    <value>Pozastavit běžící kontejnery v {stack}</value>
+  </data>
+  <data name="ReadingResourcesBody" xml:space="preserve">
+    <value>Docker funguje stejně na tomto počítači i přes uložené připojení SSH.</value>
+  </data>
+  <data name="ReadingResourcesHeading" xml:space="preserve">
+    <value>Načítání prostředků Dockeru…</value>
+  </data>
+  <data name="RefreshResources" xml:space="preserve">
+    <value>Obnovit prostředky Dockeru</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Žádné prostředky} one {# prostředek} few {# prostředky} other {# prostředků}}</value>
+  </data>
+  <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
+    <value>{count, plural, =0 {Žádné prostředky} one {# prostředek} few {# prostředky} other {# prostředků}} · Načítání velikostí…</value>
+  </data>
+  <data name="ResourceTypesName" xml:space="preserve">
+    <value>Typy prostředků Dockeru</value>
+  </data>
+  <data name="ResourceViewName" xml:space="preserve">
+    <value>Zobrazení prostředku</value>
+  </data>
+  <data name="RestartContainer" xml:space="preserve">
+    <value>Restartovat kontejner</value>
+  </data>
+  <data name="RestartStackName" xml:space="preserve">
+    <value>Restartovat {stack}</value>
+  </data>
+  <data name="RestartStackTooltip" xml:space="preserve">
+    <value>Restartovat běžící kontejnery v {stack}</value>
+  </data>
+  <data name="ResumeContainer" xml:space="preserve">
+    <value>Obnovit kontejner</value>
+  </data>
+  <data name="ResumeStackName" xml:space="preserve">
+    <value>Obnovit {stack}</value>
+  </data>
+  <data name="ResumeStackTooltip" xml:space="preserve">
+    <value>Obnovit pozastavené kontejnery v {stack}</value>
+  </data>
+  <data name="RunningContainerCount" xml:space="preserve">
+    <value>{count, number} běží</value>
+  </data>
+  <data name="SaveLogsDialogTitle" xml:space="preserve">
+    <value>Uložit protokoly kontejneru</value>
+  </data>
+  <data name="SectionListName" xml:space="preserve">
+    <value>{section, select, Containers {Kontejnery Dockeru} Images {Obrazy Dockeru} Volumes {Svazky Dockeru} Networks {Sítě Dockeru} other {Docker}}</value>
+  </data>
+  <data name="ShellFindingMessage" xml:space="preserve">
+    <value>Kontrola běžných cest k interaktivním shellům uvnitř tohoto kontejneru.</value>
+  </data>
+  <data name="ShellFindingTitle" xml:space="preserve">
+    <value>Hledání shellu kontejneru…</value>
+  </data>
+  <data name="ShellNeedsResume" xml:space="preserve">
+    <value>Obnovte kontejner, abyste mohli otevřít shell</value>
+  </data>
+  <data name="ShellNeedsStart" xml:space="preserve">
+    <value>Spusťte kontejner, abyste mohli otevřít shell</value>
+  </data>
+  <data name="ShellNotFoundTitle" xml:space="preserve">
+    <value>Nebyl nalezen žádný interaktivní shell</value>
+  </data>
+  <data name="ShellNotRunningMessage" xml:space="preserve">
+    <value>Spusťte tento kontejner, abyste v něm mohli otevřít shell.</value>
+  </data>
+  <data name="ShellNotRunningTitle" xml:space="preserve">
+    <value>Kontejner neběží</value>
+  </data>
+  <data name="ShellOpeningTitle" xml:space="preserve">
+    <value>Otevírání shellu kontejneru…</value>
+  </data>
+  <data name="ShellUnavailableTitle" xml:space="preserve">
+    <value>Shell kontejneru není k dispozici</value>
+  </data>
+  <data name="ShellView" xml:space="preserve">
+    <value>Shell</value>
+  </data>
+  <data name="StackActionDone" xml:space="preserve">
+    <value>{action, select, start {{stack}: spuštěno · {count, plural, one {# kontejner} few {# kontejnery} other {# kontejnerů}}} stop {{stack}: zastaveno · {count, plural, one {# kontejner} few {# kontejnery} other {# kontejnerů}}} restart {{stack}: restartováno · {count, plural, one {# kontejner} few {# kontejnery} other {# kontejnerů}}} pause {{stack}: pozastaveno · {count, plural, one {# kontejner} few {# kontejnery} other {# kontejnerů}}} resume {{stack}: obnoveno · {count, plural, one {# kontejner} few {# kontejnery} other {# kontejnerů}}} other {{stack}: aktualizováno · {count, plural, one {# kontejner} few {# kontejnery} other {# kontejnerů}}}}</value>
+  </data>
+  <data name="StackActionFailed" xml:space="preserve">
+    <value>{action, select, start {Nepodařilo se spustit všechny kontejnery v {stack}} stop {Nepodařilo se zastavit všechny kontejnery v {stack}} restart {Nepodařilo se restartovat všechny kontejnery v {stack}} pause {Nepodařilo se pozastavit všechny kontejnery v {stack}} resume {Nepodařilo se obnovit všechny kontejnery v {stack}} other {Nepodařilo se aktualizovat všechny kontejnery v {stack}}}</value>
+  </data>
+  <data name="StackRunningSummary" xml:space="preserve">
+    <value>{running, number}/{count, number} běží</value>
+  </data>
+  <data name="StackStandaloneContainers" xml:space="preserve">
+    <value>Samostatné kontejnery</value>
+  </data>
+  <data name="StackStoppedSummary" xml:space="preserve">
+    <value>{count, number} zastaveno</value>
+  </data>
+  <data name="StartContainer" xml:space="preserve">
+    <value>Spustit kontejner</value>
+  </data>
+  <data name="StartStackName" xml:space="preserve">
+    <value>Spustit {stack}</value>
+  </data>
+  <data name="StartStackTooltip" xml:space="preserve">
+    <value>Spustit všechny kontejnery v {stack}</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Připojování k Dockeru…</value>
+  </data>
+  <data name="StatusRetryAvailable" xml:space="preserve">
+    <value>Lze zkusit znovu</value>
+  </data>
+  <data name="StopContainer" xml:space="preserve">
+    <value>Zastavit kontejner</value>
+  </data>
+  <data name="StopStackName" xml:space="preserve">
+    <value>Zastavit {stack}</value>
+  </data>
+  <data name="StopStackTooltip" xml:space="preserve">
+    <value>Zastavit všechny kontejnery v {stack}</value>
+  </data>
+  <data name="UnavailableBody" xml:space="preserve">
+    <value>Pro novou kontrolu použijte možnost Zkusit znovu.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Prostředky Dockeru nejsou k dispozici</value>
+  </data>
+  <data name="UnavailableTitle" xml:space="preserve">
+    <value>Docker není k dispozici</value>
+  </data>
+  <data name="VolumesNavName" xml:space="preserve">
+    <value>Svazky, {count, number}</value>
+  </data>
+  <data name="VolumesSection" xml:space="preserve">
+    <value>Svazky</value>
+  </data>
+</root>

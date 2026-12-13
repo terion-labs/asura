@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AgentAnnouncementsName" xml:space="preserve">
+    <value>Pengumuman agen AI</value>
+  </data>
+  <data name="AgentChooseTerminals" xml:space="preserve">
+    <value>{max, plural, other {Pilih antara 1 dan # terminal dari ruang kerja ini.}}</value>
+  </data>
+  <data name="AgentScopeActivePanel" xml:space="preserve">
+    <value>Panel aktif</value>
+  </data>
+  <data name="AgentScopeCurrentTab" xml:space="preserve">
+    <value>Tab saat ini</value>
+  </data>
+  <data name="AgentScopeSelectedTerminals" xml:space="preserve">
+    <value>Terminal terpilih</value>
+  </data>
+  <data name="AgentScopeUnavailable" xml:space="preserve">
+    <value>Cakupan agen yang dipilih tidak tersedia.</value>
+  </data>
+  <data name="AgentScopeWorkspace" xml:space="preserve">
+    <value>Ruang kerja</value>
+  </data>
+  <data name="AgentSelectAtLeastOne" xml:space="preserve">
+    <value>Pilih setidaknya satu terminal yang terhubung sebelum mengirim.</value>
+  </data>
+  <data name="AgentSelectNoMore" xml:space="preserve">
+    <value>{max, plural, other {Pilih tidak lebih dari # terminal.}}</value>
+  </data>
+  <data name="AgentSelectedCount" xml:space="preserve">
+    <value>{count, plural, other {# dipilih}}</value>
+  </data>
+  <data name="AgentSelectionStale" xml:space="preserve">
+    <value>Terminal yang dipilih tidak lagi terhubung. Tinjau pilihan sebelum mengirim.</value>
+  </data>
+  <data name="AgentTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, other {# terminal dipilih. Pilihan dikunci saat proses berjalan dimulai.}}</value>
+  </data>
+  <data name="AgentWorkingInPanel" xml:space="preserve">
+    <value>Agen AI sedang bekerja di panel ini</value>
+  </data>
+  <data name="AnsiBlack" xml:space="preserve">
+    <value>Hitam</value>
+  </data>
+  <data name="AnsiBlue" xml:space="preserve">
+    <value>Biru</value>
+  </data>
+  <data name="AnsiCyan" xml:space="preserve">
+    <value>Sian</value>
+  </data>
+  <data name="AnsiGreen" xml:space="preserve">
+    <value>Hijau</value>
+  </data>
+  <data name="AnsiMagenta" xml:space="preserve">
+    <value>Magenta</value>
+  </data>
+  <data name="AnsiRed" xml:space="preserve">
+    <value>Merah</value>
+  </data>
+  <data name="AnsiWhite" xml:space="preserve">
+    <value>Putih</value>
+  </data>
+  <data name="AnsiYellow" xml:space="preserve">
+    <value>Kuning</value>
+  </data>
+  <data name="BackgroundColorInvalid" xml:space="preserve">
+    <value>Masukkan warna latar belakang sebagai enam digit heksadesimal, seperti #1E1E2E.</value>
+  </data>
+  <data name="BlankLine" xml:space="preserve">
+    <value>Baris kosong</value>
+  </data>
+  <data name="CancelConnection" xml:space="preserve">
+    <value>Batalkan Koneksi</value>
+  </data>
+  <data name="CancelReconnect" xml:space="preserve">
+    <value>Batalkan Sambung Ulang</value>
+  </data>
+  <data name="CanceledDetail" xml:space="preserve">
+    <value>Terminal masih terputus. Coba lagi saat Anda siap.</value>
+  </data>
+  <data name="CannotClearScrollback" xml:space="preserve">
+    <value>Terminal ini tidak dapat menghapus scrollback-nya.</value>
+  </data>
+  <data name="CatalogKeymapMissing" xml:space="preserve">
+    <value>Keymap terminal yang dipilih tidak ada lagi. Pilih keymap lain.</value>
+  </data>
+  <data name="ChooseConnectionToStart" xml:space="preserve">
+    <value>Pilih koneksi untuk memulai terminal.</value>
+  </data>
+  <data name="ChooseFont" xml:space="preserve">
+    <value>Pilih font.</value>
+  </data>
+  <data name="ChooseSavedConnection" xml:space="preserve">
+    <value>Pilih koneksi tersimpan dari pemilih untuk memulai tab ini.</value>
+  </data>
+  <data name="ClipboardAllow" xml:space="preserve">
+    <value>Izinkan</value>
+  </data>
+  <data name="ClipboardDeny" xml:space="preserve">
+    <value>Tolak</value>
+  </data>
+  <data name="ClipboardEmptyOrOff" xml:space="preserve">
+    <value>Clipboard kosong, atau pembacaan clipboard dinonaktifkan untuk terminal ini di Pengaturan.</value>
+  </data>
+  <data name="ClipboardWriteDetail" xml:space="preserve">
+    <value>Program terminal yang sedang berjalan ingin mengganti teks di clipboard Anda.</value>
+  </data>
+  <data name="ClipboardWriteHeading" xml:space="preserve">
+    <value>Izinkan Penulisan ke Clipboard?</value>
+  </data>
+  <data name="CloseFindTip" xml:space="preserve">
+    <value>Tutup bilah pencarian ({key})</value>
+  </data>
+  <data name="CommandNotAvailable" xml:space="preserve">
+    <value>Perintah tersebut tidak tersedia di Asura versi ini.</value>
+  </data>
+  <data name="CommandNotInTerminal" xml:space="preserve">
+    <value>{command} belum tersedia di terminal.</value>
+  </data>
+  <data name="CommandStatusName" xml:space="preserve">
+    <value>Status perintah terminal</value>
+  </data>
+  <data name="ConfigureAgentModels" xml:space="preserve">
+    <value>Konfigurasikan model utama, pemadatan, dan judul di pengaturan AI.</value>
+  </data>
+  <data name="ConnectedDetail" xml:space="preserve">
+    <value>Sesi terminal aktif.</value>
+  </data>
+  <data name="ConnectedStatus" xml:space="preserve">
+    <value>Terhubung</value>
+  </data>
+  <data name="ConnectionCanceledStatus" xml:space="preserve">
+    <value>Koneksi dibatalkan</value>
+  </data>
+  <data name="ConnectionFailedStatus" xml:space="preserve">
+    <value>Koneksi gagal</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Koneksi terminal gagal</value>
+  </data>
+  <data name="ConnectionUnavailableStatus" xml:space="preserve">
+    <value>Koneksi tidak tersedia</value>
+  </data>
+  <data name="ContainerShellName" xml:space="preserve">
+    <value>Shell kontainer</value>
+  </data>
+  <data name="ContinuityCleanupPending" xml:space="preserve">
+    <value>Pembersihan tertunda</value>
+  </data>
+  <data name="ContinuityConnectionUnavailable" xml:space="preserve">
+    <value>Koneksi untuk sesi jarak jauh terkelola ini tidak tersedia.</value>
+  </data>
+  <data name="ContinuityDetachedOrActive" xml:space="preserve">
+    <value>Terlepas atau aktif</value>
+  </data>
+  <data name="ContinuityEnabled" xml:space="preserve">
+    <value>Kontinuitas diaktifkan</value>
+  </data>
+  <data name="ContinuityLoadFailed" xml:space="preserve">
+    <value>Asura tidak dapat memuat pengaturan kontinuitas terminal. Tutup Pengaturan dan buka kembali.</value>
+  </data>
+  <data name="ContinuitySaveFailed" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan pengaturan kontinuitas terminal. Coba lagi.</value>
+  </data>
+  <data name="ContinuityUnavailable" xml:space="preserve">
+    <value>Kontinuitas terminal tidak tersedia</value>
+  </data>
+  <data name="ContrastAnsi" xml:space="preserve">
+    <value>{count, plural, other {# warna ANSI berada di bawah 4,5:1 terhadap latar belakang}}</value>
+  </data>
+  <data name="ContrastCursor" xml:space="preserve">
+    <value>kursor adalah {ratio}:1; 3:1 direkomendasikan</value>
+  </data>
+  <data name="ContrastSelectedText" xml:space="preserve">
+    <value>teks yang dipilih adalah {ratio}:1; 4,5:1 direkomendasikan</value>
+  </data>
+  <data name="ContrastSelectionEdge" xml:space="preserve">
+    <value>tepi seleksi adalah {ratio}:1; 3:1 direkomendasikan</value>
+  </data>
+  <data name="ContrastText" xml:space="preserve">
+    <value>teks adalah {ratio}:1; 4,5:1 direkomendasikan</value>
+  </data>
+  <data name="ContrastWarning" xml:space="preserve">
+    <value>Peringatan kontras: {warnings}.</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Disalin</value>
+  </data>
+  <data name="CopyModeHint" xml:space="preserve">
+    <value>Mode salin: {up} {down} pindah  ·  {selectUp} {selectDown} pilih baris  ·  {copyKey} salin  ·  {exitKey} keluar</value>
+  </data>
+  <data name="CopyModeOff" xml:space="preserve">
+    <value>Mode salin nonaktif</value>
+  </data>
+  <data name="CopyModeOn" xml:space="preserve">
+    <value>Mode salin. {line}</value>
+  </data>
+  <data name="CopyTurnedOff" xml:space="preserve">
+    <value>Menyalin ke clipboard dinonaktifkan untuk terminal ini di Pengaturan.</value>
+  </data>
+  <data name="CredentialDeliveryUnavailable" xml:space="preserve">
+    <value>Pengiriman kredensial tidak tersedia</value>
+  </data>
+  <data name="CredentialDeliveryUnavailableDetail" xml:space="preserve">
+    <value>Kata sandi tersimpan sudah siap, tetapi Asura versi ini tidak dapat meneruskannya ke terminal SSH tanpa mengeksposnya. Pengujian koneksi di Pengaturan tetap masuk menggunakan kata sandi tersebut.</value>
+  </data>
+  <data name="CursorColorInvalid" xml:space="preserve">
+    <value>Masukkan warna kursor sebagai enam digit heksadesimal, seperti #1E1E2E.</value>
+  </data>
+  <data name="DismissWithEscape" xml:space="preserve">
+    <value>Sembunyikan panel dengan pintasan globalnya, {closeKey}, atau Escape.</value>
+  </data>
+  <data name="DismissWithoutEscape" xml:space="preserve">
+    <value>Sembunyikan panel dengan pintasan globalnya atau {closeKey}. Escape dikirim ke terminal.</value>
+  </data>
+  <data name="DisplayActiveWindow" xml:space="preserve">
+    <value>Jendela aktif</value>
+  </data>
+  <data name="DisplayAsuraWindow" xml:space="preserve">
+    <value>Jendela Asura</value>
+  </data>
+  <data name="DisplayPrimary" xml:space="preserve">
+    <value>Layar utama</value>
+  </data>
+  <data name="FindInTerminalName" xml:space="preserve">
+    <value>Cari di terminal</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>Kecocokan {ordinal, number} dari {count, number}</value>
+  </data>
+  <data name="FindMatchOrdinalTruncated" xml:space="preserve">
+    <value>Kecocokan {ordinal, number} dari {count, number} (pencarian terpotong)</value>
+  </data>
+  <data name="FindNextTip" xml:space="preserve">
+    <value>Kecocokan berikutnya ({key} atau {returnKey})</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Tidak ada kecocokan</value>
+  </data>
+  <data name="FindNoMatchesInPart" xml:space="preserve">
+    <value>Tidak ada kecocokan di bagian yang dicari</value>
+  </data>
+  <data name="FindNotAvailable" xml:space="preserve">
+    <value>Pencarian tidak tersedia untuk terminal ini.</value>
+  </data>
+  <data name="FindPreviousTip" xml:space="preserve">
+    <value>Kecocokan sebelumnya ({key} atau {returnKey})</value>
+  </data>
+  <data name="FindQueryTooLong" xml:space="preserve">
+    <value>Pencarian dibatasi hingga {count, plural, other {# karakter}}.</value>
+  </data>
+  <data name="FindResultName" xml:space="preserve">
+    <value>Hasil pencarian</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Mencari…</value>
+  </data>
+  <data name="FindUnavailable" xml:space="preserve">
+    <value>Pencarian tidak tersedia untuk terminal ini.</value>
+  </data>
+  <data name="FindWatermark" xml:space="preserve">
+    <value>Cari</value>
+  </data>
+  <data name="FontNameOneLine" xml:space="preserve">
+    <value>Nama font harus muat dalam satu baris. Pilih font lagi.</value>
+  </data>
+  <data name="FontSizeRange" xml:space="preserve">
+    <value>Pilih ukuran font dari 6 hingga 96 poin.</value>
+  </data>
+  <data name="HideQuickTerminal" xml:space="preserve">
+    <value>Sembunyikan Quick Terminal</value>
+  </data>
+  <data name="InteractiveTerminalHelp" xml:space="preserve">
+    <value>Input dan output terminal untuk panel aktif. Perubahan status terminal diumumkan tanpa menyela.</value>
+  </data>
+  <data name="InteractiveTerminalName" xml:space="preserve">
+    <value>Terminal interaktif</value>
+  </data>
+  <data name="KeySequenceUnassigned" xml:space="preserve">
+    <value>Urutan tombol tersebut belum ditetapkan ke perintah apa pun.</value>
+  </data>
+  <data name="KeymapMissing" xml:space="preserve">
+    <value>{name} (hilang)</value>
+  </data>
+  <data name="LeaveCopyModeToType" xml:space="preserve">
+    <value>Keluar dari mode salin untuk mengetik atau menempel ke terminal.</value>
+  </data>
+  <data name="LineHeightRange" xml:space="preserve">
+    <value>Pilih tinggi baris dari 0,8 hingga 3.</value>
+  </data>
+  <data name="LinkAddressName" xml:space="preserve">
+    <value>Alamat tautan</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>Hapus Scrollback</value>
+  </data>
+  <data name="MenuFind" xml:space="preserve">
+    <value>Cari…</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>Bagi ke Bawah</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>Bagi ke Kanan</value>
+  </data>
+  <data name="MillisecondsUnit" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="MultiplexerAlreadyEnded" xml:space="preserve">
+    <value>Sesi multiplexer jarak jauh telah berakhir.</value>
+  </data>
+  <data name="MultiplexerSshOnly" xml:space="preserve">
+    <value>Hanya terminal SSH yang dapat menjadi host sesi multiplexer terkelola.</value>
+  </data>
+  <data name="MultiplexerTerminated" xml:space="preserve">
+    <value>Sesi multiplexer jarak jauh dihentikan.</value>
+  </data>
+  <data name="MultiplexerUnreachable" xml:space="preserve">
+    <value>Tidak dapat menjangkau sesi jarak jauh. Asura akan mencoba ulang pembersihan dari Sesi jarak jauh terkelola.</value>
+  </data>
+  <data name="NewLinesEndingWith" xml:space="preserve">
+    <value>{count, plural, other {# baris baru, diakhiri dengan: {text}}}</value>
+  </data>
+  <data name="NextMatch" xml:space="preserve">
+    <value>Kecocokan berikutnya</value>
+  </data>
+  <data name="NoConnectedTerminals" xml:space="preserve">
+    <value>Tidak ada sesi terminal terhubung yang tersedia di Quick Terminal.</value>
+  </data>
+  <data name="NoConnection" xml:space="preserve">
+    <value>Tidak ada koneksi</value>
+  </data>
+  <data name="NoProfileToEdit" xml:space="preserve">
+    <value>Tidak ada profil terminal yang tersedia untuk diedit.</value>
+  </data>
+  <data name="NoSelection" xml:space="preserve">
+    <value>Tidak ada teks terminal yang dipilih.</value>
+  </data>
+  <data name="NoSelectionMouse" xml:space="preserve">
+    <value>Tidak ada teks terminal yang dipilih. Tahan Shift saat menyeret ketika aplikasi yang berjalan menangani mouse.</value>
+  </data>
+  <data name="NotReadyToSelect" xml:space="preserve">
+    <value>Terminal belum siap untuk memilih teks.</value>
+  </data>
+  <data name="NothingToCopy" xml:space="preserve">
+    <value>Tidak ada yang disalin</value>
+  </data>
+  <data name="OpenLinkName" xml:space="preserve">
+    <value>Buka tautan</value>
+  </data>
+  <data name="OpenLinkPrompt" xml:space="preserve">
+    <value>Buka tautan ini?</value>
+  </data>
+  <data name="OpenTerminalBeforeAgent" xml:space="preserve">
+    <value>Buka terminal sebelum mengirim permintaan ke agen.</value>
+  </data>
+  <data name="OutputName" xml:space="preserve">
+    <value>Output terminal</value>
+  </data>
+  <data name="OutputReadOnly" xml:space="preserve">
+    <value>Output terminal bersifat baca-saja. Ketik untuk mengirim input ke sesi.</value>
+  </data>
+  <data name="PaletteInvalid" xml:space="preserve">
+    <value>Masukkan nilai RGB enam digit yang valid sebelum menyimpan palet ini.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Sesi terminal: {status}</value>
+  </data>
+  <data name="PinAgentPanel" xml:space="preserve">
+    <value>Sematkan ke tata letak Quick Terminal</value>
+  </data>
+  <data name="PlanReadyDetail" xml:space="preserve">
+    <value>Rencana koneksi sudah siap.</value>
+  </data>
+  <data name="PlatformDefaults" xml:space="preserve">
+    <value>Default platform</value>
+  </data>
+  <data name="PrepareFailedDetail" xml:space="preserve">
+    <value>Asura tidak dapat menyiapkan koneksi. Coba lagi.</value>
+  </data>
+  <data name="PreparingConnection" xml:space="preserve">
+    <value>Menyiapkan koneksi…</value>
+  </data>
+  <data name="PreparingConnectionStatus" xml:space="preserve">
+    <value>Menyiapkan koneksi</value>
+  </data>
+  <data name="PreparingQuickTerminal" xml:space="preserve">
+    <value>Menyiapkan Quick Terminal</value>
+  </data>
+  <data name="PreviousMatch" xml:space="preserve">
+    <value>Kecocokan sebelumnya</value>
+  </data>
+  <data name="ProceedWithoutContinuity" xml:space="preserve">
+    <value>Lanjutkan Tanpa Kontinuitas</value>
+  </data>
+  <data name="ProfileSaveRefused" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan profil terminal dengan pengaturan ini. Periksa font, ukuran, dan warna, lalu coba lagi.</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Menyiapkan terminal</value>
+  </data>
+  <data name="ProgressCompleted" xml:space="preserve">
+    <value>Koneksi disiapkan</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Menguji endpoint</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Memvalidasi koneksi</value>
+  </data>
+  <data name="QuickTerminal" xml:space="preserve">
+    <value>Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalActivationDescription" xml:space="preserve">
+    <value>Pintasan yang menampilkan atau menyembunyikan Quick Terminal dari aplikasi mana pun.</value>
+  </data>
+  <data name="QuickTerminalActivationHeading" xml:space="preserve">
+    <value>Aktivasi</value>
+  </data>
+  <data name="QuickTerminalAnimateDescription" xml:space="preserve">
+    <value>Geser panel masuk dan keluar alih-alih langsung muncul.</value>
+  </data>
+  <data name="QuickTerminalAnimateLabel" xml:space="preserve">
+    <value>Animasikan drop-down</value>
+  </data>
+  <data name="QuickTerminalAnimateName" xml:space="preserve">
+    <value>Animasikan Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationDescription" xml:space="preserve">
+    <value>Durasi geser dalam milidetik saat gerakan diaktifkan.</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationLabel" xml:space="preserve">
+    <value>Durasi animasi</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationName" xml:space="preserve">
+    <value>Durasi animasi Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalBackgroundDescription" xml:space="preserve">
+    <value>Seberapa banyak desktop yang terlihat menembus Quick Terminal.</value>
+  </data>
+  <data name="QuickTerminalBackgroundHeading" xml:space="preserve">
+    <value>Latar belakang</value>
+  </data>
+  <data name="QuickTerminalBlurNote" xml:space="preserve">
+    <value>Beberapa platform hanya menyediakan blur aktif/nonaktif, sehingga Asura menerapkan radius yang disimpan pada tingkat terdekat yang didukung.</value>
+  </data>
+  <data name="QuickTerminalConnectFailed" xml:space="preserve">
+    <value>Asura tidak dapat menghubungkan Quick Terminal. Periksa koneksinya di Pengaturan, lalu coba lagi.</value>
+  </data>
+  <data name="QuickTerminalDisplayDescription" xml:space="preserve">
+    <value>Pilih layar mana yang menerima panel dan seberapa besar area kerjanya yang ditutupi.</value>
+  </data>
+  <data name="QuickTerminalDisplayHeading" xml:space="preserve">
+    <value>Layar &amp; ukuran</value>
+  </data>
+  <data name="QuickTerminalDisplayName" xml:space="preserve">
+    <value>Layar Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalEscapeHides" xml:space="preserve">
+    <value>Escape menyembunyikan Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalEscapeHidesDescription" xml:space="preserve">
+    <value>Tutup panel dengan Escape. Jika nonaktif, Escape diteruskan ke program di terminal, seperti vim atau less.</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutLabel" xml:space="preserve">
+    <value>Pintasan global</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutName" xml:space="preserve">
+    <value>Pintasan global Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalHeightDescription" xml:space="preserve">
+    <value>Persentase dari area kerja layar yang dipilih.</value>
+  </data>
+  <data name="QuickTerminalHeightLabel" xml:space="preserve">
+    <value>Tinggi panel</value>
+  </data>
+  <data name="QuickTerminalHeightName" xml:space="preserve">
+    <value>Tinggi panel Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossDescription" xml:space="preserve">
+    <value>Tutup panel saat fokus berpindah ke aplikasi lain.</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossLabel" xml:space="preserve">
+    <value>Sembunyikan saat fokus hilang</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossName" xml:space="preserve">
+    <value>Sembunyikan Quick Terminal saat fokus hilang</value>
+  </data>
+  <data name="QuickTerminalKeepSessionDescription" xml:space="preserve">
+    <value>Pertahankan terminal dan scrollback di antara waktu buka. Menonaktifkan ini akan memulai shell baru di waktu berikutnya.</value>
+  </data>
+  <data name="QuickTerminalKeepSessionLabel" xml:space="preserve">
+    <value>Pertahankan sesi terminal</value>
+  </data>
+  <data name="QuickTerminalKeepSessionName" xml:space="preserve">
+    <value>Pertahankan sesi Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalMotionDescription" xml:space="preserve">
+    <value>Atur cara panel masuk, keluar, dan mempertahankan sesi terminalnya.</value>
+  </data>
+  <data name="QuickTerminalMotionHeading" xml:space="preserve">
+    <value>Gerakan &amp; perilaku</value>
+  </data>
+  <data name="QuickTerminalOpacityDescription" xml:space="preserve">
+    <value>Opasitas latar belakang terminal; teks, kursor, dan kontrol tetap tajam.</value>
+  </data>
+  <data name="QuickTerminalOpacityLabel" xml:space="preserve">
+    <value>Opasitas latar belakang</value>
+  </data>
+  <data name="QuickTerminalOpacityName" xml:space="preserve">
+    <value>Opasitas latar belakang Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalPageDescription" xml:space="preserve">
+    <value>Terminal drop-down global yang selalu siap dengan satu penekanan tombol. Atur tempat kemunculan dan perilakunya.</value>
+  </data>
+  <data name="QuickTerminalReduceMotionDescription" xml:space="preserve">
+    <value>Nonaktifkan animasi geser meskipun animasi diaktifkan.</value>
+  </data>
+  <data name="QuickTerminalReduceMotionLabel" xml:space="preserve">
+    <value>Kurangi gerakan</value>
+  </data>
+  <data name="QuickTerminalReduceMotionName" xml:space="preserve">
+    <value>Kurangi gerakan Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartDescription" xml:space="preserve">
+    <value>Buka kembali tab Quick Terminal dan koneksinya saat Asura dimulai, seperti pemulihan sesi jendela utama.</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartLabel" xml:space="preserve">
+    <value>Pulihkan saat mulai</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartName" xml:space="preserve">
+    <value>Pulihkan Quick Terminal saat mulai</value>
+  </data>
+  <data name="QuickTerminalSaveRefused" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan pengaturan Quick Terminal. Periksa pintasan, tinggi, dan opasitas, lalu coba lagi.</value>
+  </data>
+  <data name="QuickTerminalSettingsUnavailable" xml:space="preserve">
+    <value>Pengaturan Quick Terminal tidak tersedia.</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayDescription" xml:space="preserve">
+    <value>Jendela aktif mengikuti aplikasi mana pun yang berada di depan, atau Asura jika hal itu tidak memungkinkan. Jendela Asura mengikuti Asura. Layar utama selalu menggunakan tampilan utama.</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayLabel" xml:space="preserve">
+    <value>Tampilkan di layar</value>
+  </data>
+  <data name="QuickTerminalStartFailed" xml:space="preserve">
+    <value>Quick Terminal tidak dapat dimulai. Sembunyikan, lalu tampilkan kembali.</value>
+  </data>
+  <data name="QuickTerminalTabsName" xml:space="preserve">
+    <value>Tab Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalTranslucencyDescription" xml:space="preserve">
+    <value>Gunakan material tembus pandang sistem sehingga desktop terlihat menembus terminal. Platform mengatur tingkat blur.</value>
+  </data>
+  <data name="QuickTerminalTranslucencyLabel" xml:space="preserve">
+    <value>Translusensi</value>
+  </data>
+  <data name="QuickTerminalTranslucencyName" xml:space="preserve">
+    <value>Translusensi Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalUnavailable" xml:space="preserve">
+    <value>Quick Terminal tidak tersedia</value>
+  </data>
+  <data name="ReconnectAttempting" xml:space="preserve">
+    <value>Menyambung ulang {attempt}/{maximum} sedang berlangsung</value>
+  </data>
+  <data name="ReconnectCanceled" xml:space="preserve">
+    <value>Sambung ulang otomatis dibatalkan</value>
+  </data>
+  <data name="ReconnectCanceledStatus" xml:space="preserve">
+    <value>Sambung ulang dibatalkan</value>
+  </data>
+  <data name="ReconnectConnected" xml:space="preserve">
+    <value>Koneksi dipulihkan</value>
+  </data>
+  <data name="ReconnectExhausted" xml:space="preserve">
+    <value>Upaya sambung ulang otomatis habis</value>
+  </data>
+  <data name="ReconnectExhaustedDetail" xml:space="preserve">
+    <value>Semua upaya sambung ulang otomatis gagal.</value>
+  </data>
+  <data name="ReconnectWaiting" xml:space="preserve">
+    <value>Sambung ulang {attempt}/{maximum} dalam {seconds} dtk</value>
+  </data>
+  <data name="ReconnectWaitingForSession" xml:space="preserve">
+    <value>Menunggu terminal yang tersambung ulang</value>
+  </data>
+  <data name="RecordQuickTerminalShortcutName" xml:space="preserve">
+    <value>Rekam pintasan global Quick Terminal</value>
+  </data>
+  <data name="RecordShortcut" xml:space="preserve">
+    <value>Rekam…</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Pasang program yang dibutuhkan koneksi ini, lalu coba lagi.</value>
+  </data>
+  <data name="RecoveryMultiplexerMissing" xml:space="preserve">
+    <value>Lanjutkan Tanpa Kontinuitas untuk membuka terminal biasa dan memasang tmux atau GNU Screen di host jarak jauh. Kemudian buka terminal baru untuk menggunakan kontinuitas. Lanjutkan Tanpa Kontinuitas hanya berlaku untuk tab ini. Pengaturan ruang kerja Anda tetap tidak berubah.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Periksa pengaturan masuk untuk koneksi ini, lalu coba lagi.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Edit koneksi untuk memilih kontainer yang sedang berjalan.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Edit koneksi untuk memilih distribusi WSL yang terpasang.</value>
+  </data>
+  <data name="RecoverySessionMissing" xml:space="preserve">
+    <value>Untuk memulai sesi baru, tutup tab yang gagal ini dan buka kembali koneksi. Lanjutkan Tanpa Kontinuitas hanya berlaku untuk tab ini. Pengaturan ruang kerja Anda tetap tidak berubah.</value>
+  </data>
+  <data name="ResizeQuickTerminalName" xml:space="preserve">
+    <value>Ubah ukuran Quick Terminal</value>
+  </data>
+  <data name="ResizeQuickTerminalTooltip" xml:space="preserve">
+    <value>Seret untuk mengubah ukuran Quick Terminal</value>
+  </data>
+  <data name="RestoredConnectionGone" xml:space="preserve">
+    <value>Koneksi yang dipulihkan tidak lagi tersedia. Pilih koneksi lain.</value>
+  </data>
+  <data name="RetryConnection" xml:space="preserve">
+    <value>Coba Sambung Lagi</value>
+  </data>
+  <data name="SavedSessionUnavailable" xml:space="preserve">
+    <value>Sesi terminal tersimpan tidak tersedia</value>
+  </data>
+  <data name="ScrollbackRange" xml:space="preserve">
+    <value>Pilih panjang scrollback dari 0 hingga 10.000.000 baris.</value>
+  </data>
+  <data name="SecretBrokerRequired" xml:space="preserve">
+    <value>Koneksi ini memerlukan pengiriman rahasia, yang tidak tersedia sampai broker kredensial aman terpasang.</value>
+  </data>
+  <data name="SelectionColorInvalid" xml:space="preserve">
+    <value>Masukkan warna seleksi sebagai enam digit heksadesimal, seperti #1E1E2E.</value>
+  </data>
+  <data name="SessionClosedStatus" xml:space="preserve">
+    <value>Sesi terminal ditutup.</value>
+  </data>
+  <data name="SessionEndedStatus" xml:space="preserve">
+    <value>Sesi berakhir</value>
+  </data>
+  <data name="SessionInputFailed" xml:space="preserve">
+    <value>Asura tidak dapat mengirim input ke terminal ini. Jika tidak menyambung ulang, tutup tab dan buka terminal baru.</value>
+  </data>
+  <data name="SessionIsClosed" xml:space="preserve">
+    <value>Sesi terminal ditutup.</value>
+  </data>
+  <data name="SessionOutputFailed" xml:space="preserve">
+    <value>Asura berhenti menerima output dari terminal ini. Jika tidak menyambung ulang, tutup tab dan buka terminal baru.</value>
+  </data>
+  <data name="SessionSshEnded" xml:space="preserve">
+    <value>Sesi SSH berakhir.</value>
+  </data>
+  <data name="SessionSshEndedNormally" xml:space="preserve">
+    <value>Sesi SSH berakhir dengan normal.</value>
+  </data>
+  <data name="SessionSshExited" xml:space="preserve">
+    <value>Proses OpenSSH keluar.</value>
+  </data>
+  <data name="SessionSshExitedWithCode" xml:space="preserve">
+    <value>Proses OpenSSH keluar dengan kode {code}.</value>
+  </data>
+  <data name="SessionTerminalExited" xml:space="preserve">
+    <value>Proses terminal keluar.</value>
+  </data>
+  <data name="SessionTerminalExitedWithCode" xml:space="preserve">
+    <value>Proses terminal keluar dengan kode {code}.</value>
+  </data>
+  <data name="ShortcutBackendUnsupported" xml:space="preserve">
+    <value>Pintasan global Quick Terminal tidak tersedia pada backend desktop ini.</value>
+  </data>
+  <data name="ShortcutEmpty" xml:space="preserve">
+    <value>Masukkan pintasan untuk Quick Terminal, misalnya {example}.</value>
+  </data>
+  <data name="ShortcutInUse" xml:space="preserve">
+    <value>Aplikasi lain sudah menggunakan pintasan ini.</value>
+  </data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve">
+    <value>Gunakan setidaknya satu tombol pengubah bersama tombol tersebut, misalnya {example}.</value>
+  </data>
+  <data name="ShortcutNotChecked" xml:space="preserve">
+    <value>Pendaftaran pintasan belum diperiksa.</value>
+  </data>
+  <data name="ShortcutNotPassed" xml:space="preserve">
+    <value>Pintasan tidak dapat diteruskan ke terminal dengan aman.</value>
+  </data>
+  <data name="ShortcutPending" xml:space="preserve">
+    <value>Menunggu sisa pintasan terminal.</value>
+  </data>
+  <data name="ShortcutRegistered" xml:space="preserve">
+    <value>{shortcut} terdaftar secara global.</value>
+  </data>
+  <data name="ShortcutRegistrationFailed" xml:space="preserve">
+    <value>Asura tidak dapat menetapkan {shortcut} sebagai pintasan global. {reason} Quick Terminal tidak memiliki pintasan global hingga Anda memilih yang lain. Sementara itu, tampilkan dari menu Tampilan.</value>
+  </data>
+  <data name="ShortcutReservedByMenu" xml:space="preserve">
+    <value>{shortcut} adalah pintasan menu Asura untuk {owner}. Pintasan global mengambilnya dari menu, jadi pilih pintasan lain.</value>
+  </data>
+  <data name="ShortcutReservedBySystem" xml:space="preserve">
+    <value>{shortcut} dicadangkan oleh macOS untuk {owner}. Pintasan global mengambilnya dari setiap aplikasi, jadi pilih pintasan lain.</value>
+  </data>
+  <data name="ShortcutTimedOut" xml:space="preserve">
+    <value>Waktu pintasan habis dan tidak dapat diteruskan ke terminal dengan aman.</value>
+  </data>
+  <data name="ShortcutUnreadable" xml:space="preserve">
+    <value>Masukkan satu tombol dengan setidaknya satu tombol pengubah, misalnya {example}.</value>
+  </data>
+  <data name="ShortcutWaylandUnsupported" xml:space="preserve">
+    <value>Pintasan global Quick Terminal memerlukan sesi X11; kompositor Wayland ini tidak mengekspos protokol pintasan global yang aman ke Asura.</value>
+  </data>
+  <data name="ShortcutWindowsNotGlobal" xml:space="preserve">
+    <value>Windows tidak dapat menggunakan pintasan ini sebagai pintasan global. Pilih yang lain.</value>
+  </data>
+  <data name="ShortcutWindowsRejected" xml:space="preserve">
+    <value>Windows tidak menerima pintasan ini. Pilih yang lain.</value>
+  </data>
+  <data name="ShortcutWindowsRejectedRetry" xml:space="preserve">
+    <value>Windows tidak menerima pintasan ini. Coba lagi, atau pilih yang lain.</value>
+  </data>
+  <data name="ShortcutX11DisplayUnavailable" xml:space="preserve">
+    <value>Pintasan global Quick Terminal memerlukan DISPLAY X11 yang dapat diakses.</value>
+  </data>
+  <data name="ShortcutX11NotGlobal" xml:space="preserve">
+    <value>Sistem jendela tidak dapat menggunakan pintasan ini sebagai pintasan global. Pilih yang lain.</value>
+  </data>
+  <data name="ShortcutX11Rejected" xml:space="preserve">
+    <value>Sistem jendela tidak menerima pintasan ini. Pilih yang lain.</value>
+  </data>
+  <data name="ShortcutX11RejectedRetry" xml:space="preserve">
+    <value>Sistem jendela tidak menerima pintasan ini. Coba lagi, atau pilih yang lain.</value>
+  </data>
+  <data name="Starting" xml:space="preserve">
+    <value>Memulai terminal</value>
+  </data>
+  <data name="StartingReconnected" xml:space="preserve">
+    <value>Memulai terminal yang tersambung ulang</value>
+  </data>
+  <data name="StartingTerminal" xml:space="preserve">
+    <value>Memulai terminal</value>
+  </data>
+  <data name="StartupCommandsAuditUnavailable" xml:space="preserve">
+    <value>Perintah startup tidak dikirim karena jejak audit tidak tersedia.</value>
+  </data>
+  <data name="StartupCommandsCanceled" xml:space="preserve">
+    <value>Pengiriman perintah startup tersimpan dibatalkan.</value>
+  </data>
+  <data name="StartupCommandsNotAcknowledged" xml:space="preserve">
+    <value>Terminal tidak mengonfirmasi perintah startup tersimpan. Asura akan mencoba ulang batch yang sama.</value>
+  </data>
+  <data name="StartupCommandsRejected" xml:space="preserve">
+    <value>Terminal aktif menolak perintah startup tersimpan.</value>
+  </data>
+  <data name="StartupCommandsSentAuditFailed" xml:space="preserve">
+    <value>Perintah startup telah dikirim, tetapi catatan auditnya tidak dapat disimpan. Perintah tidak akan dikirim lagi.</value>
+  </data>
+  <data name="StatusAlternateScreen" xml:space="preserve">
+    <value>layar alternatif</value>
+  </data>
+  <data name="StatusCopyMode" xml:space="preserve">
+    <value>mode salin</value>
+  </data>
+  <data name="StatusExited" xml:space="preserve">
+    <value>Keluar</value>
+  </data>
+  <data name="StatusFind" xml:space="preserve">
+    <value>kueri pencarian ''{query}'', {status}</value>
+  </data>
+  <data name="StatusInputReady" xml:space="preserve">
+    <value>input siap</value>
+  </data>
+  <data name="StatusInputUnavailable" xml:space="preserve">
+    <value>input tidak tersedia</value>
+  </data>
+  <data name="StatusLive" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="StatusNormalScreen" xml:space="preserve">
+    <value>layar normal</value>
+  </data>
+  <data name="StatusSize" xml:space="preserve">
+    <value>{rows, plural, other {# baris}} kali {columns, plural, other {# kolom}}</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Memulai</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Dihentikan</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Menunggu</value>
+  </data>
+  <data name="SurfaceHelp" xml:space="preserve">
+    <value>Teks terminal adalah nilainya. Output baru diumumkan saat tiba. Masuk ke mode salin untuk meninjau output baris demi baris dengan tombol panah.</value>
+  </data>
+  <data name="TabOpenFailed" xml:space="preserve">
+    <value>Quick Terminal tidak dapat membuka tab ini. Tutup dan coba lagi.</value>
+  </data>
+  <data name="TerminalAccessibleName" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="TerminalBellModeDisabled" xml:space="preserve">
+    <value>Nonaktif</value>
+  </data>
+  <data name="TerminalBellModeSystem" xml:space="preserve">
+    <value>Sistem</value>
+  </data>
+  <data name="TerminalBellModeSystemAndVisual" xml:space="preserve">
+    <value>Sistem dan Visual</value>
+  </data>
+  <data name="TerminalBellModeVisual" xml:space="preserve">
+    <value>Visual</value>
+  </data>
+  <data name="TerminalClipboardAccessAllow" xml:space="preserve">
+    <value>Izinkan</value>
+  </data>
+  <data name="TerminalClipboardAccessAsk" xml:space="preserve">
+    <value>Tanyakan</value>
+  </data>
+  <data name="TerminalClipboardAccessDeny" xml:space="preserve">
+    <value>Tolak</value>
+  </data>
+  <data name="TerminalCompatibilityProfileGhostty" xml:space="preserve">
+    <value>Ghostty</value>
+  </data>
+  <data name="TerminalCompatibilityProfileLegacy" xml:space="preserve">
+    <value>Legacy</value>
+  </data>
+  <data name="TerminalCompatibilityProfileXterm256Color" xml:space="preserve">
+    <value>xterm-256color</value>
+  </data>
+  <data name="TerminalCouldNotStart" xml:space="preserve">
+    <value>Terminal tidak dapat dimulai.</value>
+  </data>
+  <data name="TerminalCursorStyleBar" xml:space="preserve">
+    <value>Bar</value>
+  </data>
+  <data name="TerminalCursorStyleBlock" xml:space="preserve">
+    <value>Blok</value>
+  </data>
+  <data name="TerminalCursorStyleUnderline" xml:space="preserve">
+    <value>Garis Bawah</value>
+  </data>
+  <data name="TerminalDrawFailed" xml:space="preserve">
+    <value>Terminal tidak dapat mulai menggambar teksnya.</value>
+  </data>
+  <data name="TerminalLinkPolicyConfirmBeforeOpen" xml:space="preserve">
+    <value>Konfirmasi Sebelum Membuka</value>
+  </data>
+  <data name="TerminalLinkPolicyDisabled" xml:space="preserve">
+    <value>Nonaktif</value>
+  </data>
+  <data name="TerminalLinkPolicyOpen" xml:space="preserve">
+    <value>Buka</value>
+  </data>
+  <data name="TerminalNotAvailable" xml:space="preserve">
+    <value>Terminal tidak tersedia.</value>
+  </data>
+  <data name="TerminalNotResponding" xml:space="preserve">
+    <value>Terminal berhenti merespons. Tutup panel ini dan buka terminal baru.</value>
+  </data>
+  <data name="TerminalPanelTitle" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="TerminalSessionEnded" xml:space="preserve">
+    <value>Sesi terminal berakhir.</value>
+  </data>
+  <data name="TerminalShellIntegrationModeBash" xml:space="preserve">
+    <value>Bash</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDetect" xml:space="preserve">
+    <value>Deteksi</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDisabled" xml:space="preserve">
+    <value>Nonaktif</value>
+  </data>
+  <data name="TerminalShellIntegrationModeElvish" xml:space="preserve">
+    <value>Elvish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeFish" xml:space="preserve">
+    <value>Fish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeNushell" xml:space="preserve">
+    <value>Nushell</value>
+  </data>
+  <data name="TerminalShellIntegrationModeZsh" xml:space="preserve">
+    <value>Zsh</value>
+  </data>
+  <data name="TerminalStartFailedClose" xml:space="preserve">
+    <value>Terminal tidak dapat dimulai. Tutup panel ini dan buka terminal baru.</value>
+  </data>
+  <data name="TextColorInvalid" xml:space="preserve">
+    <value>Masukkan warna teks sebagai enam digit heksadesimal, seperti #1E1E2E.</value>
+  </data>
+  <data name="TextSizeNotReady" xml:space="preserve">
+    <value>Ukuran teks tidak dapat diubah sampai terminal siap.</value>
+  </data>
+  <data name="ToggleAgentPanel" xml:space="preserve">
+    <value>Tampilkan atau sembunyikan panel agen</value>
+  </data>
+  <data name="UnpinAgentPanel" xml:space="preserve">
+    <value>Lepas sematan — mengambang di atas Quick Terminal</value>
+  </data>
+  <data name="UseDefaultQuickTerminalShortcutName" xml:space="preserve">
+    <value>Gunakan pintasan global Quick Terminal default</value>
+  </data>
+  <data name="UseDefaultShortcut" xml:space="preserve">
+    <value>Gunakan Default</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>Memvalidasi profil koneksi tersimpan…</value>
+  </data>
+  <data name="WaitForActiveTerminal" xml:space="preserve">
+    <value>Tunggu terminal aktif terhubung, atau pilih cakupan yang lebih luas.</value>
+  </data>
+  <data name="WaitingToReconnect" xml:space="preserve">
+    <value>Menunggu untuk menyambung ulang</value>
+  </data>
+  <data name="WarningHostKeyVerificationDisabled" xml:space="preserve">
+    <value>Verifikasi kunci host SSH dinonaktifkan.</value>
+  </data>
+  <data name="WarningRemoteEnvironment" xml:space="preserve">
+    <value>Penerusan environment SSH memerlukan aturan AcceptEnv yang cocok di server jarak jauh.</value>
+  </data>
+  <data name="WarningSecretBrokerRequired" xml:space="preserve">
+    <value>Koneksi ini memerlukan broker kredensial aman.</value>
+  </data>
+  <data name="WarningStartupDirectory" xml:space="preserve">
+    <value>Memulai di direktori kerja melalui SSH memerlukan host dengan /bin/sh. Host yang menjalankan Windows OpenSSH tidak mendukung opsi ini.</value>
+  </data>
+  <data name="WorkspaceContextUnavailable" xml:space="preserve">
+    <value>Konteks ruang kerja Quick Terminal untuk sementara tidak tersedia.</value>
+  </data>
+  <data name="WorkspaceReopenFailed" xml:space="preserve">
+    <value>Quick Terminal tidak dapat membuka kembali ruang kerjanya. Buka Quick Terminal lagi.</value>
+  </data>
+</root>

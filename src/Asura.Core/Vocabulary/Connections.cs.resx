@@ -1,0 +1,2286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddAnyConnectPasswordTitle" xml:space="preserve">
+    <value>Přidat heslo AnyConnect</value>
+  </data>
+  <data name="AddClientCertificateTitle" xml:space="preserve">
+    <value>Přidat klientský certifikát</value>
+  </data>
+  <data name="AddCredentialTitle" xml:space="preserve">
+    <value>Přidat přihlašovací údaj</value>
+  </data>
+  <data name="AddCredentialToRouteButton" xml:space="preserve">
+    <value>Přidat k trase</value>
+  </data>
+  <data name="AddCredentialToRouteButtonName" xml:space="preserve">
+    <value>Přidat přihlašovací údaj k trase</value>
+  </data>
+  <data name="AddEllipsis" xml:space="preserve">
+    <value>Přidat…</value>
+  </data>
+  <data name="AddNewCredentialName" xml:space="preserve">
+    <value>Přidat nový údaj: {label}</value>
+  </data>
+  <data name="AddOpenVpnPasswordTitle" xml:space="preserve">
+    <value>Přidat heslo OpenVPN</value>
+  </data>
+  <data name="AddOpenVpnProfileTitle" xml:space="preserve">
+    <value>Přidat profil OpenVPN</value>
+  </data>
+  <data name="AddPrivateKeyTitle" xml:space="preserve">
+    <value>Přidat soukromý klíč</value>
+  </data>
+  <data name="AddProxyPasswordTitle" xml:space="preserve">
+    <value>Přidat heslo proxy</value>
+  </data>
+  <data name="AddTailscaleAuthKeyTitle" xml:space="preserve">
+    <value>Přidat ověřovací klíč Tailscale</value>
+  </data>
+  <data name="AddWireGuardConfigurationTitle" xml:space="preserve">
+    <value>Přidat konfiguraci WireGuard</value>
+  </data>
+  <data name="AiProviderUnauthenticated" xml:space="preserve">
+    <value>Tento poskytovatel je nakonfigurován pro místní neověřený přístup.</value>
+  </data>
+  <data name="AllowUnencryptedHttpCheckBox" xml:space="preserve">
+    <value>Povolit nešifrované HTTP</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupFieldName" xml:space="preserve">
+    <value>Ověřovací skupina AnyConnect</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupHint" xml:space="preserve">
+    <value>Volitelná skupina brány.</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupLabel" xml:space="preserve">
+    <value>Ověřovací skupina</value>
+  </data>
+  <data name="AnyConnectClientCertificateLabel" xml:space="preserve">
+    <value>Klientský certifikát</value>
+  </data>
+  <data name="AnyConnectGatewayFieldName" xml:space="preserve">
+    <value>Brána AnyConnect</value>
+  </data>
+  <data name="AnyConnectGatewayHint" xml:space="preserve">
+    <value>Absolutní HTTPS URL.</value>
+  </data>
+  <data name="AnyConnectGatewayLabel" xml:space="preserve">
+    <value>Brána</value>
+  </data>
+  <data name="AnyConnectUsernameFieldName" xml:space="preserve">
+    <value>Uživatelské jméno AnyConnect</value>
+  </data>
+  <data name="AuthenticationLabel" xml:space="preserve">
+    <value>Ověření</value>
+  </data>
+  <data name="CancelCredentialDraftButtonName" xml:space="preserve">
+    <value>Zrušit přidávání přihlašovacího údaje</value>
+  </data>
+  <data name="CancelTestBeforeAddingRoute" xml:space="preserve">
+    <value>Před přidáním další trasy zrušte probíhající test.</value>
+  </data>
+  <data name="CancelTestBeforeChangingCredentials" xml:space="preserve">
+    <value>Před změnou přihlašovacích údajů zrušte probíhající test.</value>
+  </data>
+  <data name="CancelTestBeforeDeletingRoute" xml:space="preserve">
+    <value>Před smazáním trasy zrušte probíhající test.</value>
+  </data>
+  <data name="CancelTestBeforeEditingRoute" xml:space="preserve">
+    <value>Před úpravou další trasy zrušte probíhající test.</value>
+  </data>
+  <data name="CancelTestBeforeSavingRoute" xml:space="preserve">
+    <value>Před uložením trasy zrušte probíhající test.</value>
+  </data>
+  <data name="CancelTestButton" xml:space="preserve">
+    <value>Zrušit test</value>
+  </data>
+  <data name="CatalogConnectsThroughOwned" xml:space="preserve">
+    <value>Toto připojení vede přes „{connection}“, které může používat pouze pracovní prostor „{workspace}“. Nejprve přesuňte „{connection}“, nebo vyberte jiné připojení.</value>
+  </data>
+  <data name="CatalogNetworkRouteMissing" xml:space="preserve">
+    <value>Nastavení sítě používá trasu, která už neexistuje. Vyberte jinou trasu.</value>
+  </data>
+  <data name="CatalogNetworkSettingsDamaged" xml:space="preserve">
+    <value>Síťové nastavení aplikace Asura je poškozené a nelze jej načíst.</value>
+  </data>
+  <data name="CatalogNetworkSettingsUndeletable" xml:space="preserve">
+    <value>Síťové nastavení aplikace Asura existuje vždy a nelze jej smazat.</value>
+  </data>
+  <data name="CatalogOnlyConnectionsAndRoutes" xml:space="preserve">
+    <value>Do pracovního prostoru mohou patřit pouze připojení a trasy.</value>
+  </data>
+  <data name="CatalogRouteInUse" xml:space="preserve">
+    <value>Tuto trasu používá výchozí trasa nebo síťové nastavení některého pracovního prostoru, takže ji nelze smazat.</value>
+  </data>
+  <data name="CatalogRouteOfferedElsewhere" xml:space="preserve">
+    <value>Pracovní prostor „{workspace}“ nabízí trasu „{route}“. Nejprve ji zrušte v nastavení sítě daného pracovního prostoru.</value>
+  </data>
+  <data name="CatalogRouteOwnedElsewhere" xml:space="preserve">
+    <value>Trasu „{route}“ může používat pouze pracovní prostor „{workspace}“. Vyberte jinou trasu, nebo sdílejte „{route}“ se všemi pracovními prostory.</value>
+  </data>
+  <data name="CatalogTunnelMissing" xml:space="preserve">
+    <value>Připojení tunelu už neexistuje. Vyberte jiné připojení.</value>
+  </data>
+  <data name="CheckingSecretStore" xml:space="preserve">
+    <value>Kontrola úložiště {store}…</value>
+  </data>
+  <data name="CheckingStoredCredentialOption" xml:space="preserve">
+    <value>Kontrola uloženého přihlašovacího údaje…</value>
+  </data>
+  <data name="ChooseCredentialOption" xml:space="preserve">
+    <value>Vyberte přihlašovací údaj</value>
+  </data>
+  <data name="ChooseDatabaseFileButtonName" xml:space="preserve">
+    <value>Vybrat soubor databáze</value>
+  </data>
+  <data name="ChooseDatabaseFilePickerTitle" xml:space="preserve">
+    <value>Vybrat databázi {driver}</value>
+  </data>
+  <data name="ChooseExistingAiProviderForCredential" xml:space="preserve">
+    <value>Vyberte existující profil poskytovatele AI pro tento přihlašovací údaj.</value>
+  </data>
+  <data name="ChooseExistingConnectionForCredential" xml:space="preserve">
+    <value>Vyberte existující připojení pro tento přihlašovací údaj.</value>
+  </data>
+  <data name="ChooseExistingFileProviderForCredential" xml:space="preserve">
+    <value>Vyberte existující profil poskytovatele souborů pro tento přihlašovací údaj.</value>
+  </data>
+  <data name="ChooseKubeconfigFilePickerTitle" xml:space="preserve">
+    <value>Vybrat soubor kubeconfig</value>
+  </data>
+  <data name="ChooseRepositoryPickerTitle" xml:space="preserve">
+    <value>Vybrat repozitář</value>
+  </data>
+  <data name="ChooseRouteOrDirect" xml:space="preserve">
+    <value>Vyberte trasu, nebo zvolte Přímo.</value>
+  </data>
+  <data name="ChooseShellPickerTitle" xml:space="preserve">
+    <value>Vybrat shell</value>
+  </data>
+  <data name="ChooseWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Vybrat pracovní adresář</value>
+  </data>
+  <data name="CloseFolderBrowserButtonName" xml:space="preserve">
+    <value>Zavřít prohlížeč složek</value>
+  </data>
+  <data name="ConfigurationValidatedStatus" xml:space="preserve">
+    <value>Konfigurace ověřena</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstDetail" xml:space="preserve">
+    <value>Žádný pracovní prostor není připojen přes trasu s tímto nastavením. Uložte trasu, připojte se z pracovního prostoru pro přihlášení a poté ji otestujte zde. Testování nevytvoří další zařízení Tailscale.</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstStatus" xml:space="preserve">
+    <value>Nejprve se připojte v pracovním prostoru</value>
+  </data>
+  <data name="ConnectWorkspaceRouteName" xml:space="preserve">
+    <value>Připojit trasu pracovního prostoru</value>
+  </data>
+  <data name="ConnectionActionsName" xml:space="preserve">
+    <value>Akce pro {name}</value>
+  </data>
+  <data name="ConnectionActionsTooltip" xml:space="preserve">
+    <value>Akce připojení</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePassword" xml:space="preserve">
+    <value>Heslo</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePrivateKey" xml:space="preserve">
+    <value>Soukromý klíč</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH agent</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSystemConfiguration" xml:space="preserve">
+    <value>Systémová konfigurace</value>
+  </data>
+  <data name="ConnectionCredentialPickerName" xml:space="preserve">
+    <value>Přihlašovací údaj připojení</value>
+  </data>
+  <data name="ConnectionCredentialStorageHint" xml:space="preserve">
+    <value>Uložené přihlašovací údaje zůstanou v úložišti {store}, i když připojení zrušíte. Spravovat je můžete v Nastavení › Zabezpečení a tajné údaje, případně v nastavení pracovního prostoru, pokud do něj připojení patří.</value>
+  </data>
+  <data name="ConnectionEditorSubtitle" xml:space="preserve">
+    <value>Nakonfigurujte připojení a jeho přihlašovací údaje.</value>
+  </data>
+  <data name="ConnectionErrorAdapterUnavailable" xml:space="preserve">
+    <value>Asura nemůže otevřít tento typ připojení. Vyberte jiný typ připojení.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationFailed" xml:space="preserve">
+    <value>Server nepřijal uživatelské jméno, heslo ani klíč.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationRequired" xml:space="preserve">
+    <value>Toto připojení vyžaduje přihlášení.</value>
+  </data>
+  <data name="ConnectionErrorCancelled" xml:space="preserve">
+    <value>Připojení bylo zrušeno.</value>
+  </data>
+  <data name="ConnectionErrorContainerNotFound" xml:space="preserve">
+    <value>Vybraný kontejner neexistuje nebo neběží.</value>
+  </data>
+  <data name="ConnectionErrorDistributionNotFound" xml:space="preserve">
+    <value>Vybraná distribuce WSL není nainstalována.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyChanged" xml:space="preserve">
+    <value>Klíč hostitele serveru se od posledního připojení změnil.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyReviewExpired" xml:space="preserve">
+    <value>Časový limit pro kontrolu klíče hostitele vypršel.</value>
+  </data>
+  <data name="ConnectionErrorInvalidProfile" xml:space="preserve">
+    <value>Některá nastavení tohoto připojení jsou neúplná nebo neplatná.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerMissing" xml:space="preserve">
+    <value>Připojení SSH bylo navázáno, ale zachování relace terminálu vyžaduje tmux nebo GNU Screen na vzdáleném hostiteli.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerSessionMissing" xml:space="preserve">
+    <value>Připojení SSH bylo navázáno, ale Asura nenašla uloženou relaci tmux nebo GNU Screen. Možná skončila nebo se server restartoval.</value>
+  </data>
+  <data name="ConnectionErrorOffline" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo se serverem spojit. Možná je offline nebo je adresa nesprávná.</value>
+  </data>
+  <data name="ConnectionErrorPermissionDenied" xml:space="preserve">
+    <value>Asura nemá oprávnění otevřít toto připojení.</value>
+  </data>
+  <data name="ConnectionErrorProcessFailed" xml:space="preserve">
+    <value>Připojení bylo neočekávaně ukončeno.</value>
+  </data>
+  <data name="ConnectionErrorRuntimeMissing" xml:space="preserve">
+    <value>Program potřebný pro toto připojení není nainstalován nebo jej nelze spustit.</value>
+  </data>
+  <data name="ConnectionErrorSecretAccessDenied" xml:space="preserve">
+    <value>Úložiště {store} nepovolilo aplikaci Asura přečíst heslo nebo klíč potřebný pro toto připojení.</value>
+  </data>
+  <data name="ConnectionErrorSecretInvalid" xml:space="preserve">
+    <value>Heslo nebo klíč potřebný pro toto připojení je poškozený nebo v nesprávném formátu.</value>
+  </data>
+  <data name="ConnectionErrorSecretNotFound" xml:space="preserve">
+    <value>Chybí heslo nebo klíč potřebný pro toto připojení.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreFailure" xml:space="preserve">
+    <value>Úložiště {store} nemohlo požadavek dokončit.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreUnavailable" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo spojit s úložištěm {store}.</value>
+  </data>
+  <data name="ConnectionErrorTimeout" xml:space="preserve">
+    <value>Server neodpověděl včas.</value>
+  </data>
+  <data name="ConnectionErrorUnknownHostKey" xml:space="preserve">
+    <value>Asura zatím klíč hostitele tohoto serveru nezná.</value>
+  </data>
+  <data name="ConnectionErrorUnsupportedPlatform" xml:space="preserve">
+    <value>Tento typ připojení není na tomto počítači k dispozici. Vyberte jiný typ připojení.</value>
+  </data>
+  <data name="ConnectionFamilyDatabase" xml:space="preserve">
+    <value>Databáze</value>
+  </data>
+  <data name="ConnectionFamilyFiles" xml:space="preserve">
+    <value>Soubory</value>
+  </data>
+  <data name="ConnectionFamilyTerminal" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="ConnectionNameFieldName" xml:space="preserve">
+    <value>Název připojení</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Název připojení je povinný.</value>
+  </data>
+  <data name="ConnectionNoLongerExists" xml:space="preserve">
+    <value>Toto připojení už neexistuje.</value>
+  </data>
+  <data name="ConnectionProgressAuthenticating" xml:space="preserve">
+    <value>Ověřování u koncového bodu.</value>
+  </data>
+  <data name="ConnectionProgressBuildingPlan" xml:space="preserve">
+    <value>Příprava připojení.</value>
+  </data>
+  <data name="ConnectionProgressCompleted" xml:space="preserve">
+    <value>Připojeno.</value>
+  </data>
+  <data name="ConnectionProgressDetectingRuntime" xml:space="preserve">
+    <value>Zjišťování běhového prostředí připojení.</value>
+  </data>
+  <data name="ConnectionProgressInspectingHostKey" xml:space="preserve">
+    <value>Kontrola vzdáleného klíče hostitele SSH.</value>
+  </data>
+  <data name="ConnectionProgressProbing" xml:space="preserve">
+    <value>Testování koncového bodu připojení.</value>
+  </data>
+  <data name="ConnectionProgressReconnecting" xml:space="preserve">
+    <value>Opětovné připojování ke koncovému bodu.</value>
+  </data>
+  <data name="ConnectionProgressResolvingCredentials" xml:space="preserve">
+    <value>Získávání přihlašovacích údajů.</value>
+  </data>
+  <data name="ConnectionProgressValidating" xml:space="preserve">
+    <value>Ověřování profilu připojení.</value>
+  </data>
+  <data name="ConnectionSaveRefusedFallback" xml:space="preserve">
+    <value>Asura nemůže uložit připojení s tímto nastavením. Zkontrolujte všechny hodnoty a zkuste to znovu.</value>
+  </data>
+  <data name="ConnectionSucceededStatus" xml:space="preserve">
+    <value>Připojení bylo úspěšné</value>
+  </data>
+  <data name="ConnectionTestCanceledDetail" xml:space="preserve">
+    <value>Test připojení byl zrušen.</value>
+  </data>
+  <data name="ConnectionTestCouldNotFinish" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo dokončit test připojení. Zkuste to znovu.</value>
+  </data>
+  <data name="ConnectionTestCredentialsAvailable" xml:space="preserve">
+    <value>Všechny požadované přihlašovací údaje pro toto připojení jsou k dispozici.</value>
+  </data>
+  <data name="ConnectionTestHostKeyCheckOff" xml:space="preserve">
+    <value>Ověřování klíče hostitele je u tohoto profilu explicitně vypnuto.</value>
+  </data>
+  <data name="ConnectionTestHostKeyTrusted" xml:space="preserve">
+    <value>Důvěryhodný klíč hostitele SSH je připnut a pro toto připojení vynucen.</value>
+  </data>
+  <data name="ConnectionTestNoCredentialNeeded" xml:space="preserve">
+    <value>Tento profil nevyžaduje uložený přihlašovací údaj.</value>
+  </data>
+  <data name="ConnectionTestNotTestedDetail" xml:space="preserve">
+    <value>Můžete uložit i bez testování.</value>
+  </data>
+  <data name="ConnectionTestProfileValid" xml:space="preserve">
+    <value>Profil připojení je platný.</value>
+  </data>
+  <data name="ConnectionTestRefusedFallback" xml:space="preserve">
+    <value>Asura nemůže otestovat připojení s tímto nastavením. Zkontrolujte všechny hodnoty a zkuste test spustit znovu.</value>
+  </data>
+  <data name="ConnectionTestRuntimeAvailable" xml:space="preserve">
+    <value>Požadované běhové prostředí připojení je k dispozici.</value>
+  </data>
+  <data name="ConnectionTestVerifiedConfiguration" xml:space="preserve">
+    <value>Konfigurace připojení je platná.</value>
+  </data>
+  <data name="ConnectionTestVerifiedDocker" xml:space="preserve">
+    <value>Kontejner Docker je dosažitelný.</value>
+  </data>
+  <data name="ConnectionTestVerifiedRuntime" xml:space="preserve">
+    <value>Požadované běhové prostředí je k dispozici.</value>
+  </data>
+  <data name="ConnectionTestVerifiedSsh" xml:space="preserve">
+    <value>Koncový bod SSH přijal ověření.</value>
+  </data>
+  <data name="ConnectionTestVerifiedWsl" xml:space="preserve">
+    <value>Distribuce WSL je dosažitelná.</value>
+  </data>
+  <data name="ConnectionTypeKubeconfigContext" xml:space="preserve">
+    <value>Kontext kubeconfig</value>
+  </data>
+  <data name="ConnectionTypeLocal" xml:space="preserve">
+    <value>Místní</value>
+  </data>
+  <data name="ConnectionTypeLocalFolder" xml:space="preserve">
+    <value>Místní složka</value>
+  </data>
+  <data name="ConnectionTypeLocalRepository" xml:space="preserve">
+    <value>Místní repozitář</value>
+  </data>
+  <data name="ControlServerInvalid" xml:space="preserve">
+    <value>Zadejte řídicí server jako úplnou adresu HTTPS, například https://login.example.com, nebo pole ponechte prázdné.</value>
+  </data>
+  <data name="CredentialAvailableDetail" xml:space="preserve">
+    <value>{kind} · {storage} · Aktualizováno {updated}</value>
+  </data>
+  <data name="CredentialDependentAiProvider" xml:space="preserve">
+    <value>poskytovatel AI {name}</value>
+  </data>
+  <data name="CredentialDependentBrowserProfile" xml:space="preserve">
+    <value>profil prohlížeče {name}</value>
+  </data>
+  <data name="CredentialDependentConnection" xml:space="preserve">
+    <value>připojení {name}</value>
+  </data>
+  <data name="CredentialDependentDatabase" xml:space="preserve">
+    <value>databáze {name}</value>
+  </data>
+  <data name="CredentialDependentFileProvider" xml:space="preserve">
+    <value>poskytovatel souborů {name}</value>
+  </data>
+  <data name="CredentialDependentKubernetesConnection" xml:space="preserve">
+    <value>připojení Kubernetes {name}</value>
+  </data>
+  <data name="CredentialDependentMcpServer" xml:space="preserve">
+    <value>server MCP {name}</value>
+  </data>
+  <data name="CredentialDependentRoute" xml:space="preserve">
+    <value>trasa {name}</value>
+  </data>
+  <data name="CredentialDetailsUnavailableDetail" xml:space="preserve">
+    <value>Podrobnosti nejsou k dispozici</value>
+  </data>
+  <data name="CredentialDetailsUnavailableProblem" xml:space="preserve">
+    <value>Úložiště {store} nemohlo poskytnout podrobnosti o tomto přihlašovacím údaji.</value>
+  </data>
+  <data name="CredentialDraftCancelButtonName" xml:space="preserve">
+    <value>Zrušit nový přihlašovací údaj</value>
+  </data>
+  <data name="CredentialDraftDescription" xml:space="preserve">
+    <value>Hodnota zůstane v paměti, dokud připojení neuložíte; poté se přesune do úložiště {store} a z tohoto formuláře se vymaže.</value>
+  </data>
+  <data name="CredentialDraftDocumentFieldName" xml:space="preserve">
+    <value>Dokument přihlašovacího údaje</value>
+  </data>
+  <data name="CredentialDraftDocumentPlaceholder" xml:space="preserve">
+    <value>Vložte obsah souboru</value>
+  </data>
+  <data name="CredentialDraftIncomplete" xml:space="preserve">
+    <value>Vyberte typ přihlašovacího údaje, pojmenujte jej a zadejte jeho hodnotu.</value>
+  </data>
+  <data name="CredentialDraftLabelFieldName" xml:space="preserve">
+    <value>Popisek přihlašovacího údaje</value>
+  </data>
+  <data name="CredentialDraftLabelHint" xml:space="preserve">
+    <value>Pod tímto názvem se přihlašovací údaj zobrazuje zde a v Nastavení › Zabezpečení a tajné údaje.</value>
+  </data>
+  <data name="CredentialDraftLabelPlaceholder" xml:space="preserve">
+    <value>Heslo k firemní VPN</value>
+  </data>
+  <data name="CredentialDraftNewValueFieldName" xml:space="preserve">
+    <value>Nová hodnota přihlašovacího údaje</value>
+  </data>
+  <data name="CredentialDraftSecretValueLabel" xml:space="preserve">
+    <value>Tajná hodnota</value>
+  </data>
+  <data name="CredentialDraftValueFieldName" xml:space="preserve">
+    <value>Hodnota přihlašovacího údaje</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Vyberte uložený přihlašovací údaj pro toto připojení, nebo přidejte nový.</value>
+  </data>
+  <data name="CredentialKindApiKey" xml:space="preserve">
+    <value>Klíč API</value>
+  </data>
+  <data name="CredentialKindCertificate" xml:space="preserve">
+    <value>Certifikát</value>
+  </data>
+  <data name="CredentialKindConfiguration" xml:space="preserve">
+    <value>Konfigurace</value>
+  </data>
+  <data name="CredentialKindCredential" xml:space="preserve">
+    <value>Přihlašovací údaj</value>
+  </data>
+  <data name="CredentialKindOther" xml:space="preserve">
+    <value>Jiné</value>
+  </data>
+  <data name="CredentialKindPassphrase" xml:space="preserve">
+    <value>Heslová fráze</value>
+  </data>
+  <data name="CredentialKindPrivateKey" xml:space="preserve">
+    <value>Soukromý klíč</value>
+  </data>
+  <data name="CredentialKindToken" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="CredentialLabel" xml:space="preserve">
+    <value>Přihlašovací údaj</value>
+  </data>
+  <data name="CredentialLabelAndValueRequired" xml:space="preserve">
+    <value>Zadejte popisek a hodnotu přihlašovacího údaje.</value>
+  </data>
+  <data name="CredentialLabelAndValueRequiredShort" xml:space="preserve">
+    <value>Popisek a hodnota přihlašovacího údaje jsou povinné.</value>
+  </data>
+  <data name="CredentialLabelRequired" xml:space="preserve">
+    <value>Zadejte popisek přihlašovacího údaje.</value>
+  </data>
+  <data name="CredentialLabelRequiredTryAgain" xml:space="preserve">
+    <value>Zadejte popisek přihlašovacího údaje a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialLabelTooLong" xml:space="preserve">
+    <value>Tento popisek je příliš dlouhý. Použijte nejvýše 256 znaků a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialMetadataUnavailableOption" xml:space="preserve">
+    <value>Metadata přihlašovacího údaje nejsou k dispozici</value>
+  </data>
+  <data name="CredentialMissingDetail" xml:space="preserve">
+    <value>Chybí</value>
+  </data>
+  <data name="CredentialNeverUsed" xml:space="preserve">
+    <value>Nikdy</value>
+  </data>
+  <data name="CredentialNoLongerInStore" xml:space="preserve">
+    <value>Tento přihlašovací údaj už v úložišti {store} není. Vyberte jiný nebo přidejte nový.</value>
+  </data>
+  <data name="CredentialNotAddedDetail" xml:space="preserve">
+    <value>Před testováním přidejte zadaný přihlašovací údaj do návrhu trasy.</value>
+  </data>
+  <data name="CredentialNotAddedStatus" xml:space="preserve">
+    <value>Přihlašovací údaj nebyl přidán</value>
+  </data>
+  <data name="CredentialNotUsedBySavedItem" xml:space="preserve">
+    <value>Nepoužívá žádná uložená položka</value>
+  </data>
+  <data name="CredentialOptionPending" xml:space="preserve">
+    <value>{label} · Připraveno k uložení</value>
+  </data>
+  <data name="CredentialPendingDetail" xml:space="preserve">
+    <value>{kind} · Uloží se při uložení trasy</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo uložit přihlašovací údaj. Zkontrolujte, zda je úložiště {store} odemčené, a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialScopeAiProvider" xml:space="preserve">
+    <value>Pro poskytovatele AI</value>
+  </data>
+  <data name="CredentialScopeBrowserProfile" xml:space="preserve">
+    <value>Pro profil prohlížeče</value>
+  </data>
+  <data name="CredentialScopeConnection" xml:space="preserve">
+    <value>Pro připojení</value>
+  </data>
+  <data name="CredentialScopeDatabaseConnection" xml:space="preserve">
+    <value>Pro databázové připojení</value>
+  </data>
+  <data name="CredentialScopeDatabaseRecovery" xml:space="preserve">
+    <value>Pro obnovení databáze</value>
+  </data>
+  <data name="CredentialScopeFileProvider" xml:space="preserve">
+    <value>Pro souborové připojení</value>
+  </data>
+  <data name="CredentialScopeGlobal" xml:space="preserve">
+    <value>Globální</value>
+  </data>
+  <data name="CredentialScopeKubernetesConnection" xml:space="preserve">
+    <value>Pro připojení Kubernetes</value>
+  </data>
+  <data name="CredentialScopeMcpServer" xml:space="preserve">
+    <value>Pro server MCP</value>
+  </data>
+  <data name="CredentialScopeNetworkConnection" xml:space="preserve">
+    <value>Pro trasu</value>
+  </data>
+  <data name="CredentialScopeOther" xml:space="preserve">
+    <value>Pro jinou položku</value>
+  </data>
+  <data name="CredentialScopeWorkspaceChat" xml:space="preserve">
+    <value>Pro chat pracovního prostoru</value>
+  </data>
+  <data name="CredentialStillReferenced" xml:space="preserve">
+    <value>Tento přihlašovací údaj stále používá: {items}. Před smazáním jej nahraďte.</value>
+  </data>
+  <data name="CredentialStoragePassphraseVault" xml:space="preserve">
+    <value>Trezor chráněný heslovou frází</value>
+  </data>
+  <data name="CredentialStorageThisSession" xml:space="preserve">
+    <value>Tato relace</value>
+  </data>
+  <data name="CredentialStorageUnavailable" xml:space="preserve">
+    <value>Úložiště není k dispozici</value>
+  </data>
+  <data name="CredentialStoreUnavailableFallback" xml:space="preserve">
+    <value>Asura momentálně nemůže uložit přihlašovací údaj pro toto připojení. Zkuste to znovu.</value>
+  </data>
+  <data name="CredentialTargetAnyConnectPassword" xml:space="preserve">
+    <value>Heslo AnyConnect</value>
+  </data>
+  <data name="CredentialTargetOpenVpnPassword" xml:space="preserve">
+    <value>Heslo OpenVPN</value>
+  </data>
+  <data name="CredentialTargetOpenVpnProfile" xml:space="preserve">
+    <value>Profil OpenVPN</value>
+  </data>
+  <data name="CredentialTargetProxyPassword" xml:space="preserve">
+    <value>Heslo proxy</value>
+  </data>
+  <data name="CredentialTargetTailscaleAuthKey" xml:space="preserve">
+    <value>Ověřovací klíč Tailscale</value>
+  </data>
+  <data name="CredentialTargetWireGuardConfiguration" xml:space="preserve">
+    <value>Konfigurace WireGuard</value>
+  </data>
+  <data name="CredentialUnavailableOption" xml:space="preserve">
+    <value>Přihlašovací údaj není k dispozici</value>
+  </data>
+  <data name="CredentialUnavailableStatus" xml:space="preserve">
+    <value>Přihlašovací údaj není k dispozici</value>
+  </data>
+  <data name="CredentialUpdateRefusedFallback" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo aktualizovat přihlašovací údaj. Zkontrolujte popisek a hodnotu a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialUpdatedUnknown" xml:space="preserve">
+    <value>neznámo</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Používá: {items}</value>
+  </data>
+  <data name="CurrentLocalUserPlaceholder" xml:space="preserve">
+    <value>Aktuální místní uživatel</value>
+  </data>
+  <data name="DatabaseConnectionStringFieldName" xml:space="preserve">
+    <value>Připojovací řetězec nebo URL databáze</value>
+  </data>
+  <data name="DatabaseConnectionStringHint" xml:space="preserve">
+    <value>URL (postgresql://…, mysql://…) nebo řetězec klíčových slov. Při uložení se heslo z řetězce uloží do úložiště {store}, nikdy ne do uloženého připojení.</value>
+  </data>
+  <data name="DatabaseFilePathFieldName" xml:space="preserve">
+    <value>Cesta k souboru databáze</value>
+  </data>
+  <data name="DatabaseFileType" xml:space="preserve">
+    <value>Databáze {driver}</value>
+  </data>
+  <data name="DatabaseHostFieldName" xml:space="preserve">
+    <value>Hostitel databáze</value>
+  </data>
+  <data name="DatabaseInputModeConnectionString" xml:space="preserve">
+    <value>Připojovací řetězec</value>
+  </data>
+  <data name="DatabaseInputModeConnectionStringName" xml:space="preserve">
+    <value>Popsat připojení jedním řetězcem</value>
+  </data>
+  <data name="DatabaseInputModeParameters" xml:space="preserve">
+    <value>Parametry</value>
+  </data>
+  <data name="DatabaseInputModeParametersName" xml:space="preserve">
+    <value>Popsat připojení pomocí polí</value>
+  </data>
+  <data name="DatabaseNameFieldName" xml:space="preserve">
+    <value>Název databáze</value>
+  </data>
+  <data name="DatabaseNamePlaceholder" xml:space="preserve">
+    <value>Název databáze</value>
+  </data>
+  <data name="DatabaseOptionsFieldName" xml:space="preserve">
+    <value>Další možnosti připojení</value>
+  </data>
+  <data name="DatabaseOptionsLabel" xml:space="preserve">
+    <value>Možnosti</value>
+  </data>
+  <data name="DatabasePasswordFieldName" xml:space="preserve">
+    <value>Heslo databáze</value>
+  </data>
+  <data name="DatabasePasswordNote" xml:space="preserve">
+    <value>Uložené připojení nikdy neobsahuje heslo. Pokud není uloženo, Asura se na něj zeptá při každém připojení.</value>
+  </data>
+  <data name="DatabasePortFieldName" xml:space="preserve">
+    <value>Port databáze</value>
+  </data>
+  <data name="DatabaseUsernameFieldName" xml:space="preserve">
+    <value>Uživatelské jméno databáze</value>
+  </data>
+  <data name="DefaultRouteDeleted" xml:space="preserve">
+    <value>Výchozí trasa byla smazána. Vyberte jinou trasu, nebo zvolte Přímo.</value>
+  </data>
+  <data name="DefaultRouteSaved" xml:space="preserve">
+    <value>Výchozí trasa byla uložena.</value>
+  </data>
+  <data name="DeleteConnectionMenuItem" xml:space="preserve">
+    <value>Smazat připojení</value>
+  </data>
+  <data name="DeleteEllipsis" xml:space="preserve">
+    <value>Smazat…</value>
+  </data>
+  <data name="DockerContainerLabel" xml:space="preserve">
+    <value>Kontejner</value>
+  </data>
+  <data name="DockerContainerRequired" xml:space="preserve">
+    <value>Kontejner Docker je povinný.</value>
+  </data>
+  <data name="DockerContextOptionalLabel" xml:space="preserve">
+    <value>Kontext Docker (volitelné)</value>
+  </data>
+  <data name="EditConnectionMenuItem" xml:space="preserve">
+    <value>Upravit připojení…</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Upravit připojení</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Upravit připojení…</value>
+  </data>
+  <data name="EditNamedItemName" xml:space="preserve">
+    <value>Upravit {name}</value>
+  </data>
+  <data name="EditRouteTitle" xml:space="preserve">
+    <value>Upravit trasu</value>
+  </data>
+  <data name="EditorEndpointSummary" xml:space="preserve">
+    <value>{endpoint} · port {port}</value>
+  </data>
+  <data name="ExitNodeRequired" xml:space="preserve">
+    <value>Zadejte název nebo adresu výstupního uzlu.</value>
+  </data>
+  <data name="FailureAuthenticationFailed" xml:space="preserve">
+    <value>Ověření selhalo</value>
+  </data>
+  <data name="FailureAuthenticationRequired" xml:space="preserve">
+    <value>Vyžadováno ověření</value>
+  </data>
+  <data name="FailureHostKeyChanged" xml:space="preserve">
+    <value>Klíč hostitele se změnil</value>
+  </data>
+  <data name="FailureOffline" xml:space="preserve">
+    <value>Připojení není k dispozici</value>
+  </data>
+  <data name="FailureOther" xml:space="preserve">
+    <value>Test zjistil problém</value>
+  </data>
+  <data name="FailurePermissionDenied" xml:space="preserve">
+    <value>Přístup odepřen</value>
+  </data>
+  <data name="FailureTimeout" xml:space="preserve">
+    <value>Časový limit připojení vypršel</value>
+  </data>
+  <data name="FailureUnknownHostKey" xml:space="preserve">
+    <value>Neznámý klíč hostitele</value>
+  </data>
+  <data name="FileCredentialDescription" xml:space="preserve">
+    <value>Vyberte přihlašovací údaj uložený pro toto připojení. Přihlašovací údaj pro S3 je JSON obsahující accessKeyId, secretAccessKey a volitelně sessionToken.</value>
+  </data>
+  <data name="FileTransferFailedTitle" xml:space="preserve">
+    <value>Přenos souboru selhal</value>
+  </data>
+  <data name="FinishRouteBeforeAdding" xml:space="preserve">
+    <value>Před přidáním další trasy uložte nebo zrušte otevřenou trasu.</value>
+  </data>
+  <data name="FinishRouteBeforeEditing" xml:space="preserve">
+    <value>Před úpravou další trasy uložte nebo zrušte otevřenou trasu.</value>
+  </data>
+  <data name="FromSavedConnectionLabel" xml:space="preserve">
+    <value>Z uloženého připojení</value>
+  </data>
+  <data name="FtpAllowPlaintextCheckBox" xml:space="preserve">
+    <value>Beru na vědomí, že nešifrované FTP vystavuje přihlašovací údaje a soubory riziku</value>
+  </data>
+  <data name="FtpConnectionModeActive" xml:space="preserve">
+    <value>Aktivní</value>
+  </data>
+  <data name="FtpConnectionModeAutoPassive" xml:space="preserve">
+    <value>Automaticky pasivní</value>
+  </data>
+  <data name="FtpConnectionModePassive" xml:space="preserve">
+    <value>Pasivní</value>
+  </data>
+  <data name="FtpDataConnectionLabel" xml:space="preserve">
+    <value>Datové připojení</value>
+  </data>
+  <data name="FtpSecurityModeExplicitTls" xml:space="preserve">
+    <value>Explicitní TLS</value>
+  </data>
+  <data name="FtpSecurityModeImplicitTls" xml:space="preserve">
+    <value>Implicitní TLS</value>
+  </data>
+  <data name="FtpSecurityModePlaintext" xml:space="preserve">
+    <value>Nešifrované</value>
+  </data>
+  <data name="FtpTlsModeLabel" xml:space="preserve">
+    <value>Režim TLS</value>
+  </data>
+  <data name="FtpUsernamePlaceholder" xml:space="preserve">
+    <value>Prázdné pro anonymní přihlášení</value>
+  </data>
+  <data name="GatewayInvalid" xml:space="preserve">
+    <value>Zadejte bránu jako úplnou adresu HTTPS, například https://vpn.example.com.</value>
+  </data>
+  <data name="GitUnavailableForBrowsing" xml:space="preserve">
+    <value>Git není v této verzi aplikace Asura dostupný, proto nelze procházet repozitáře.</value>
+  </data>
+  <data name="HostKeyAlgorithmHeading" xml:space="preserve">
+    <value>Algoritmus</value>
+  </data>
+  <data name="HostKeyChangedDialogTitle" xml:space="preserve">
+    <value>Klíč hostitele SSH se změnil</value>
+  </data>
+  <data name="HostKeyChangedExplanation" xml:space="preserve">
+    <value>Server předložil jinou identitu než tu, které jste dříve důvěřovali. To může znamenat přeinstalaci serveru, změnu koncového bodu nebo pokus o zachycení komunikace.</value>
+  </data>
+  <data name="HostKeyCurrentlyTrustedHeading" xml:space="preserve">
+    <value>Aktuálně důvěryhodný</value>
+  </data>
+  <data name="HostKeyFirstSeenExplanation" xml:space="preserve">
+    <value>Toto je první klíč hostitele, který Asura u tohoto uloženého připojení zaznamenala.</value>
+  </data>
+  <data name="HostKeyNotTrustedStatus" xml:space="preserve">
+    <value>Klíč hostitele není důvěryhodný</value>
+  </data>
+  <data name="HostKeyPolicyLabel" xml:space="preserve">
+    <value>Zásady klíče hostitele</value>
+  </data>
+  <data name="HostKeyPresentedHeading" xml:space="preserve">
+    <value>Předložený</value>
+  </data>
+  <data name="HostKeyPreviousHeading" xml:space="preserve">
+    <value>Předchozí</value>
+  </data>
+  <data name="HostKeyReviewCanceledDetail" xml:space="preserve">
+    <value>Důvěryhodný klíč hostitele nebyl změněn.</value>
+  </data>
+  <data name="HostKeyReviewCanceledStatus" xml:space="preserve">
+    <value>Kontrola klíče hostitele zrušena</value>
+  </data>
+  <data name="HostKeyReviewChangedTitle" xml:space="preserve">
+    <value>Klíč hostitele SSH se změnil</value>
+  </data>
+  <data name="HostKeyReviewEndpointLabel" xml:space="preserve">
+    <value>Koncový bod</value>
+  </data>
+  <data name="HostKeyReviewPresentedLabel" xml:space="preserve">
+    <value>Předložený klíč hostitele</value>
+  </data>
+  <data name="HostKeyReviewPreviouslyTrustedLabel" xml:space="preserve">
+    <value>Dříve důvěryhodný</value>
+  </data>
+  <data name="HostKeyReviewTrustedTitle" xml:space="preserve">
+    <value>Klíč hostitele SSH označen jako důvěryhodný</value>
+  </data>
+  <data name="HostKeyReviewUnknownTitle" xml:space="preserve">
+    <value>Neznámý klíč hostitele SSH</value>
+  </data>
+  <data name="HostKeyReviewVerificationDisabledTitle" xml:space="preserve">
+    <value>Ověřování klíče hostitele SSH vypnuto</value>
+  </data>
+  <data name="HostKeyReviewVerifyNotice" xml:space="preserve">
+    <value>Před pokračováním ověřte tento otisk jiným důvěryhodným kanálem. Asura nikdy nenahradí změněný klíč automaticky.</value>
+  </data>
+  <data name="HostKeyTrustCouldNotSave" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo uložit vaši volbu důvěřovat tomuto klíči hostitele. Zkuste to znovu.</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>Klíč hostitele je důvěryhodný. Opakujte test pro kontrolu připojení.</value>
+  </data>
+  <data name="HostKeyTrustedStatus" xml:space="preserve">
+    <value>Klíč hostitele je důvěryhodný</value>
+  </data>
+  <data name="HostProviderReadyStatus" xml:space="preserve">
+    <value>Poskytovatel hostitele je připraven</value>
+  </data>
+  <data name="HostVpnReadyDetail" xml:space="preserve">
+    <value>Relace VPN hostitele je připravena. Připojení izolovaného pracovního prostoru se ověří při výběru trasy v pracovním prostoru.</value>
+  </data>
+  <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
+    <value>Připojení typu {kind} nelze spustit uvnitř tohoto izolovaného pracovního prostoru. Otevřete jej z pracovního prostoru bez izolace.</value>
+  </data>
+  <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
+    <value>Testy připojení nejsou k dispozici, dokud je nebude možné spustit uvnitř izolovaného pracovního prostoru.</value>
+  </data>
+  <data name="IsolationBindingMissing" xml:space="preserve">
+    <value>Vazba izolace pracovního prostoru není k dispozici. Před spuštěním dalšího terminálu pracovní prostor zavřete a znovu otevřete.</value>
+  </data>
+  <data name="IsolationScopeChanged" xml:space="preserve">
+    <value>Izolace pracovního prostoru se změnila, když byl tento pracovní prostor otevřený. Před spuštěním dalšího terminálu jej zavřete a znovu otevřete.</value>
+  </data>
+  <data name="KeepAliveCheckBox" xml:space="preserve">
+    <value>Udržovat připojení aktivní</value>
+  </data>
+  <data name="KeepAliveDescription" xml:space="preserve">
+    <value>Asura kontroluje připojení v tomto intervalu a odpojí se po uvedeném počtu nezodpovězených kontrol.</value>
+  </data>
+  <data name="KeepAliveIntervalLabel" xml:space="preserve">
+    <value>Interval (sekundy)</value>
+  </data>
+  <data name="KeepAliveMaxFailuresLabel" xml:space="preserve">
+    <value>Max. počet selhání</value>
+  </data>
+  <data name="KillSwitchBlockingTraffic" xml:space="preserve">
+    <value>Síťový kill switch pracovního prostoru blokuje provoz.</value>
+  </data>
+  <data name="KillSwitchOnMenuItem" xml:space="preserve">
+    <value>Kill switch zapnut</value>
+  </data>
+  <data name="KillSwitchOnTooltip" xml:space="preserve">
+    <value>Pokud trasa selže, provoz zůstane zablokovaný.</value>
+  </data>
+  <data name="KubeconfigFileLabel" xml:space="preserve">
+    <value>Soubor kubeconfig</value>
+  </data>
+  <data name="KubernetesContextFieldName" xml:space="preserve">
+    <value>Kontext Kubernetes</value>
+  </data>
+  <data name="KubernetesContextLabel" xml:space="preserve">
+    <value>Kontext</value>
+  </data>
+  <data name="KubernetesContextPlaceholder" xml:space="preserve">
+    <value>Přesný název kontextu kubeconfig</value>
+  </data>
+  <data name="KubernetesContextsPickerName" xml:space="preserve">
+    <value>Nalezené kontexty Kubernetes</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceFieldName" xml:space="preserve">
+    <value>Výchozí jmenný prostor Kubernetes</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceLabel" xml:space="preserve">
+    <value>Výchozí jmenný prostor</value>
+  </data>
+  <data name="KubernetesReviewConfigurationButton" xml:space="preserve">
+    <value>Zkontrolovat konfiguraci</value>
+  </data>
+  <data name="KubernetesSavingDescription" xml:space="preserve">
+    <value>Uložení nenaváže připojení ani nespustí moduly plug-in pro přihlašovací údaje. Vybraný kontext je svázán s tímto připojením; kubectl current-context zůstane nezměněn.</value>
+  </data>
+  <data name="KubernetesTrustConfigurationCheckBox" xml:space="preserve">
+    <value>Důvěřovat tomuto koncovému bodu, konfiguraci TLS a zdrojům přihlašovacích údajů</value>
+  </data>
+  <data name="KubernetesTrustConfigurationDescription" xml:space="preserve">
+    <value>Bez izolace pracovního prostoru používají soubory a příkazy pro přihlašovací údaje tento počítač. Izolované pracovní prostory vyhodnocují přihlašovací údaje uvnitř pracovního prostoru.</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandCheckBox" xml:space="preserve">
+    <value>Při připojování důvěřovat tomuto přesnému příkazu pro přihlašovací údaje</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandDescription" xml:space="preserve">
+    <value>Bez izolace pracovního prostoru probíhá ověření na tomto počítači pomocí jeho nainstalovaných nástrojů, přihlašovacích souborů a sítě. Provoz Kubernetes využívá síťové připojení pracovního prostoru. V izolovaných pracovních prostorech probíhá ověření uvnitř pracovního prostoru.</value>
+  </data>
+  <data name="LocalFolderHint" xml:space="preserve">
+    <value>Asura zůstává uvnitř této složky a nenásleduje odkazy, které vedou mimo ni.</value>
+  </data>
+  <data name="McpCredentialBindingChanged" xml:space="preserve">
+    <value>Tato vazba přihlašovacího údaje MCP se změnila. Znovu otevřete nastavení serveru.</value>
+  </data>
+  <data name="NamePlaceholderDevelopmentContainer" xml:space="preserve">
+    <value>Vývojový kontejner</value>
+  </data>
+  <data name="NamePlaceholderLocalShell" xml:space="preserve">
+    <value>Místní shell</value>
+  </data>
+  <data name="NamePlaceholderProductionCluster" xml:space="preserve">
+    <value>Produkční cluster</value>
+  </data>
+  <data name="NamePlaceholderProductionDatabase" xml:space="preserve">
+    <value>Produkční databáze</value>
+  </data>
+  <data name="NamePlaceholderProductionServer" xml:space="preserve">
+    <value>Produkční server</value>
+  </data>
+  <data name="NamePlaceholderProjectFiles" xml:space="preserve">
+    <value>Soubory projektu</value>
+  </data>
+  <data name="NamePlaceholderProjectRepository" xml:space="preserve">
+    <value>Repozitář projektu</value>
+  </data>
+  <data name="NamePlaceholderSharedFiles" xml:space="preserve">
+    <value>Sdílené soubory</value>
+  </data>
+  <data name="NetworkAnyConnectConnectingProgress" xml:space="preserve">
+    <value>Připojování Cisco AnyConnect přes proxy SOCKS5 vyhrazenou pro aplikaci…</value>
+  </data>
+  <data name="NetworkAnyConnectEngineMissing" xml:space="preserve">
+    <value>Přibalený modul připojení Cisco AnyConnect chybí nebo je neplatný. Pro jeho obnovení aplikaci Asura přeinstalujte nebo aktualizujte.</value>
+  </data>
+  <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
+    <value>Izolovaná trasa Cisco AnyConnect vyžaduje na hostiteli OpenConnect a přibalený pomocný program sítě pracovního prostoru.</value>
+  </data>
+  <data name="NetworkAnyConnectWindowsUnavailable" xml:space="preserve">
+    <value>Cisco AnyConnect vyhrazené pro aplikaci vyžaduje OpenConnect script-tun a přibalený pomocný program paketů, jehož přenos soketů v uživatelském prostoru není v systému Windows dostupný.</value>
+  </data>
+  <data name="NetworkGatewayAlreadyActive" xml:space="preserve">
+    <value>Toto prostředí pracovního prostoru už má aktivní hostitelskou paketovou bránu.</value>
+  </data>
+  <data name="NetworkGatewayAnyConnectAdapterMissing" xml:space="preserve">
+    <value>Cisco AnyConnect aktuálně zpřístupňuje pouze hostitelskou trasu SOCKS. Izolované pracovní prostory vyžadují adaptér OpenConnect pro hrubé pakety, který toto sestavení neobsahuje.</value>
+  </data>
+  <data name="NetworkGatewayConnectingProgress" xml:space="preserve">
+    <value>Připojování hostitelské paketové brány…</value>
+  </data>
+  <data name="NetworkGatewayHelperFailed" xml:space="preserve">
+    <value>Síťovou trasu pracovního prostoru se nepodařilo spustit. Restartujte pracovní prostor a zkuste to znovu.</value>
+  </data>
+  <data name="NetworkGatewayHelperFailedWithGuest" xml:space="preserve">
+    <value>Síťovou trasu pracovního prostoru se nepodařilo spustit. Restartujte pracovní prostor a zkuste to znovu. Směrovač hosta: {detail}</value>
+  </data>
+  <data name="NetworkGatewayHelperMissing" xml:space="preserve">
+    <value>V této instalaci aplikace Asura chybí pomocný program sítě pracovního prostoru.</value>
+  </data>
+  <data name="NetworkGatewayHostDnsMissing" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo načíst nastavení DNS hostitele pro izolovaný pracovní prostor.</value>
+  </data>
+  <data name="NetworkGatewayHostOnlyMissing" xml:space="preserve">
+    <value>Prostředí pracovního prostoru nemá žádnou síť pouze pro hostitele (host-only) pro svou paketovou bránu.</value>
+  </data>
+  <data name="NetworkGatewayProcessStopped" xml:space="preserve">
+    <value>{component, select, router {Paketový směrovač pracovního prostoru se neočekávaně zastavil.} anyconnect {Klient Cisco AnyConnect se neočekávaně zastavil.} other {Hostitelská paketová brána se neočekávaně zastavila.}}</value>
+  </data>
+  <data name="NetworkGatewayProcessStoppedExitCode" xml:space="preserve">
+    <value>{component, select, router {Paketový směrovač pracovního prostoru se neočekávaně zastavil. Návratový kód: {exitCode}.} anyconnect {Klient Cisco AnyConnect se neočekávaně zastavil. Návratový kód: {exitCode}.} other {Hostitelská paketová brána se neočekávaně zastavila. Návratový kód: {exitCode}.}}</value>
+  </data>
+  <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
+    <value>Vybrané připojení neposkytlo nastavení DNS pro izolovaný pracovní prostor.</value>
+  </data>
+  <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
+    <value>Vybrané připojení nezpřístupňuje hostitelskou trasu, kterou by brána pracovního prostoru mohla použít.</value>
+  </data>
+  <data name="NetworkGatewayProviderStopped" xml:space="preserve">
+    <value>Vybrané síťové připojení pracovního prostoru se neočekávaně zastavilo.</value>
+  </data>
+  <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
+    <value>Poskytovatel sítě {kind} není k dispozici.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelAuthentication" xml:space="preserve">
+    <value>Paketový kanál selhal při ověřování.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelMalformed" xml:space="preserve">
+    <value>Paketový kanál přijal poškozený paket.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelSequence" xml:space="preserve">
+    <value>Paketový kanál ztratil pořadí paketů.</value>
+  </data>
+  <data name="NetworkGatewayReasonGatewayCrashed" xml:space="preserve">
+    <value>Hostitelská ethernetová brána havarovala.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestNicUnresponsive" xml:space="preserve">
+    <value>Síťové rozhraní hosta přestalo odpovídat.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestRejectedPacket" xml:space="preserve">
+    <value>Host odmítl příchozí síťový paket.</value>
+  </data>
+  <data name="NetworkGatewayReasonHostChannelClosed" xml:space="preserve">
+    <value>Paketový kanál mezi hostitelem a pracovním prostorem se uzavřel.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicCongestion" xml:space="preserve">
+    <value>Hostitelskému síťovému rozhraní pracovního prostoru došlo místo ve vyrovnávací paměti.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicFailed" xml:space="preserve">
+    <value>Hostitelské síťové rozhraní pracovního prostoru selhalo.</value>
+  </data>
+  <data name="NetworkGatewayReasonShortBuffer" xml:space="preserve">
+    <value>Síťový paket překročil velikost vyrovnávací paměti trasy.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelClosed" xml:space="preserve">
+    <value>Paketový kanál mezi VPN a pracovním prostorem se uzavřel.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelFailed" xml:space="preserve">
+    <value>Paketový kanál mezi VPN a pracovním prostorem selhal.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnHandshakeFailed" xml:space="preserve">
+    <value>Nepodařilo se navázat paketový kanál VPN.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketCongestion" xml:space="preserve">
+    <value>Paketovému soketu VPN došlo místo ve vyrovnávací paměti.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketUnresponsive" xml:space="preserve">
+    <value>Paketový soket VPN přestal odpovídat.</value>
+  </data>
+  <data name="NetworkGatewayRouteIncomplete" xml:space="preserve">
+    <value>Hostitelská trasa musí přenášet provoz TCP pro každou vyjednanou rodinu adres pracovního prostoru.</value>
+  </data>
+  <data name="NetworkGatewayRouteStartCanceled" xml:space="preserve">
+    <value>Spouštění paketové trasy pracovního prostoru bylo zrušeno.</value>
+  </data>
+  <data name="NetworkGatewaySocketMissing" xml:space="preserve">
+    <value>Prostředí pracovního prostoru nezpřístupňuje soket své paketové brány.</value>
+  </data>
+  <data name="NetworkGatewayStartCanceled" xml:space="preserve">
+    <value>Spouštění hostitelské paketové brány bylo zrušeno.</value>
+  </data>
+  <data name="NetworkGatewayStartFailed" xml:space="preserve">
+    <value>Nepodařilo se spustit hostitelskou paketovou bránu. Nebyla otevřena žádná paketová trasa.</value>
+  </data>
+  <data name="NetworkGatewayStartRace" xml:space="preserve">
+    <value>Paketová trasa pracovního prostoru se během spouštění zastavila.</value>
+  </data>
+  <data name="NetworkGatewayStartingProgress" xml:space="preserve">
+    <value>Spouštění hostitelské paketové brány…</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyHostInvalid" xml:space="preserve">
+    <value>HTTPS proxy používaná izolovaným pracovním prostorem musí mít název DNS nebo adresu IPv4.</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyToolsMissing" xml:space="preserve">
+    <value>Obraz pracovního prostoru potřebuje k vynucení této HTTPS proxy balíčky iproute2, nftables, procps, redsocks, socat a ca-certificates.</value>
+  </data>
+  <data name="NetworkGuardProxyCanceled" xml:space="preserve">
+    <value>Povolení proxy izolovaného pracovního prostoru bylo po spuštění zrušeno. Přímý odchozí provoz je považován za blokovaný, protože se nepodařilo potvrdit stav ochrany.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
+    <value>Provoz DNS nemohl projít přes proxy. Proxy musí povolovat připojení TCP k DNS resolveru na portu 53. Přímý odchozí provoz zůstává zablokován.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
+    <value>Izolovanému pracovnímu prostoru se nepodařilo nakonfigurovat DNS přes proxy. Přímý odchozí provoz zůstává zablokován.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordControlCharacters" xml:space="preserve">
+    <value>Heslo proxy nesmí obsahovat řídicí znaky.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordNotUtf8" xml:space="preserve">
+    <value>Heslo proxy musí být platný text v kódování UTF-8.</value>
+  </data>
+  <data name="NetworkGuardProxyPrivilegesMissing" xml:space="preserve">
+    <value>Uživatel pracovního prostoru nemůže spravovat izolovanou síťovou hranici vyžadovanou trasou proxy.</value>
+  </data>
+  <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
+    <value>Izolovanému pracovnímu prostoru se nepodařilo přeložit server proxy na adresu IPv4. Přímý odchozí provoz zůstává zablokován.</value>
+  </data>
+  <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
+    <value>Izolovanému pracovnímu prostoru se nepodařilo vynutit trasu proxy. Přímý odchozí provoz zůstává zablokován.</value>
+  </data>
+  <data name="NetworkGuardProxyServiceFailed" xml:space="preserve">
+    <value>Izolovanému pracovnímu prostoru se nepodařilo spustit službu transparentní proxy. Přímý odchozí provoz zůstává zablokován.</value>
+  </data>
+  <data name="NetworkGuardProxyStartUnconfirmed" xml:space="preserve">
+    <value>Proxy izolovaného pracovního prostoru nedokončila spuštění. Přímý odchozí provoz je považován za blokovaný, protože se nepodařilo potvrdit stav ochrany.</value>
+  </data>
+  <data name="NetworkGuardProxyToolsMissing" xml:space="preserve">
+    <value>Obraz pracovního prostoru potřebuje k vynucení této proxy balíčky iproute2, nftables, procps a redsocks.</value>
+  </data>
+  <data name="NetworkGuardStateUnconfirmed" xml:space="preserve">
+    <value>{reason} Přímý odchozí provoz je považován za blokovaný, protože se nepodařilo potvrdit stav ochrany.</value>
+  </data>
+  <data name="NetworkKillSwitchArmFailed" xml:space="preserve">
+    <value>Nepodařilo se zapnout síťový kill switch pracovního prostoru uvnitř izolovaného prostředí.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceled" xml:space="preserve">
+    <value>Změna síťového kill switche pracovního prostoru byla zrušena.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceledAfterLaunch" xml:space="preserve">
+    <value>Změna síťového kill switche pracovního prostoru byla po spuštění zrušena. Přímý odchozí provoz je považován za blokovaný, protože se nepodařilo potvrdit stav ochrany.</value>
+  </data>
+  <data name="NetworkKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Síťový kill switch pracovního prostoru nemohl obnovit přímý odchozí provoz izolovaného prostředí.</value>
+  </data>
+  <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
+    <value>Kill switch VPN vyžaduje izolaci pracovního prostoru; směrování celého hostitele se nikdy nemění.</value>
+  </data>
+  <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
+    <value>Uživatel pracovního prostoru nemůže spravovat izolovaný síťový jmenný prostor vyžadovaný kill switchem.</value>
+  </data>
+  <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
+    <value>Izolovaný pracovní prostor potřebuje k vynucení síťového kill switche balíčky iproute2, nftables a procps.</value>
+  </data>
+  <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
+    <value>Toto běhové prostředí izolace pracovního prostoru nemůže vynutit kill switch VPN.</value>
+  </data>
+  <data name="NetworkPasswordNeeded" xml:space="preserve">
+    <value>Trasa {name} vyžaduje pro připojení heslo.</value>
+  </data>
+  <data name="NetworkProxyAdapterStartFailed" xml:space="preserve">
+    <value>Nepodařilo se spustit místní adaptér proxy.</value>
+  </data>
+  <data name="NetworkProxyConfigurationInvalid" xml:space="preserve">
+    <value>Vybrané síťové připojení není konfigurací proxy.</value>
+  </data>
+  <data name="NetworkProxyCredentialAuthenticationRequired" xml:space="preserve">
+    <value>Pro přístup k přihlašovacímu údaji proxy je vyžadováno ověření.</value>
+  </data>
+  <data name="NetworkProxyCredentialCanceled" xml:space="preserve">
+    <value>Přístup k přihlašovacímu údaji proxy byl zrušen.</value>
+  </data>
+  <data name="NetworkProxyCredentialUnavailable" xml:space="preserve">
+    <value>Přihlašovací údaj proxy není k dispozici.</value>
+  </data>
+  <data name="NetworkProxyEnabledStatus" xml:space="preserve">
+    <value>Proxy povolena</value>
+  </data>
+  <data name="NetworkProxyEnforcedInWorkspace" xml:space="preserve">
+    <value>Proxy je vynucena uvnitř prostředí pracovního prostoru.</value>
+  </data>
+  <data name="NetworkProxyIsolatedUnavailable" xml:space="preserve">
+    <value>Směrování přes proxy zatím nemůže pokrýt veškerý provoz z izolovaného pracovního prostoru.</value>
+  </data>
+  <data name="NetworkProxyPasswordRejected" xml:space="preserve">
+    <value>Proxy odmítla zadané heslo.</value>
+  </data>
+  <data name="NetworkProxyPreparingProgress" xml:space="preserve">
+    <value>Příprava adaptéru proxy…</value>
+  </data>
+  <data name="NetworkProxyProbeDestinationRejected" xml:space="preserve">
+    <value>Proxy odmítla připojení k veřejným uzlům pro kontrolu stavu. Zkontrolujte povolené cíle a zásady přístupu.</value>
+  </data>
+  <data name="NetworkProxyProbeFailed" xml:space="preserve">
+    <value>Proxy nemohla přenést veřejnou kontrolu stavu. Zkontrolujte její adresu, přihlašovací údaje, povolené cíle a firewall.</value>
+  </data>
+  <data name="NetworkProxyProbeHandshakeRejected" xml:space="preserve">
+    <value>Proxy odmítla kontrolu stavu SOCKS5 aplikace Asura.</value>
+  </data>
+  <data name="NetworkProxyProbeInvalidResponse" xml:space="preserve">
+    <value>Provoz prošel přes proxy, ale veřejný uzel pro kontrolu stavu vrátil neplatnou odpověď.</value>
+  </data>
+  <data name="NetworkProxyProbeListenerUnavailable" xml:space="preserve">
+    <value>Místní adaptér proxy se zastavil dříve, než jej Asura stačila otestovat.</value>
+  </data>
+  <data name="NetworkProxyProbeTimedOut" xml:space="preserve">
+    <value>Proxy vypršel časový limit při pokusu o spojení s veřejnými uzly pro kontrolu stavu. Zkontrolujte její adresu, firewall a zásady přístupu.</value>
+  </data>
+  <data name="NetworkProxyProbeTlsRejected" xml:space="preserve">
+    <value>Provoz prošel přes proxy, ale ověření TLS selhalo. Zkontrolujte, zda na trase nedochází k zachycování TLS.</value>
+  </data>
+  <data name="NetworkProxyTestCanceled" xml:space="preserve">
+    <value>Testování trasy proxy bylo zrušeno.</value>
+  </data>
+  <data name="NetworkProxyVerifyingProgress" xml:space="preserve">
+    <value>Ověřování dosažitelnosti trasy proxy…</value>
+  </data>
+  <data name="NetworkReconnectingAutomatically" xml:space="preserve">
+    <value>{reason} Automatické opětovné připojování.</value>
+  </data>
+  <data name="NetworkRouteCleanupFailed" xml:space="preserve">
+    <value>Předchozí trasu se nepodařilo bezpečně ukončit.</value>
+  </data>
+  <data name="NetworkRouteConnectCanceled" xml:space="preserve">
+    <value>Připojování trasy bylo zrušeno.</value>
+  </data>
+  <data name="NetworkRouteConnectionLost" xml:space="preserve">
+    <value>Trasa ztratila připojení.</value>
+  </data>
+  <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
+    <value>Síťová brána izolovaného pracovního prostoru se nepřipravila.</value>
+  </data>
+  <data name="NetworkRouteGatewayUnavailable" xml:space="preserve">
+    <value>Tato instalace nemůže spustit síťovou bránu izolovaného pracovního prostoru.</value>
+  </data>
+  <data name="NetworkRoutePasswordRejectedWaiting" xml:space="preserve">
+    <value>Uložené heslo bylo odmítnuto. Čekání na nové heslo…</value>
+  </data>
+  <data name="NetworkRouteProviderNotAvailable" xml:space="preserve">
+    <value>Poskytovatel sítě {kind} není k dispozici.</value>
+  </data>
+  <data name="NetworkRouteProviderUnusable" xml:space="preserve">
+    <value>Poskytovatel sítě nevrátil použitelnou trasu pracovního prostoru.</value>
+  </data>
+  <data name="NetworkRouteReconnectStopped" xml:space="preserve">
+    <value>Automatické opětovné připojení k síti se neočekávaně zastavilo. Pro opakování trasu vyberte znovu.</value>
+  </data>
+  <data name="NetworkRouteWaitingForPassword" xml:space="preserve">
+    <value>Čekání na heslo…</value>
+  </data>
+  <data name="NetworkRouterHelperMissing" xml:space="preserve">
+    <value>Paketový směrovač pracovního prostoru se nepodařilo spustit, protože chybí požadovaný pomocný program.</value>
+  </data>
+  <data name="NetworkRouterStartingProgress" xml:space="preserve">
+    <value>Spouštění paketového směrovače pracovního prostoru…</value>
+  </data>
+  <data name="NetworkSecretAccessCanceled" xml:space="preserve">
+    <value>Přístup k tajnému údaji „{secret}“ byl zrušen.</value>
+  </data>
+  <data name="NetworkSecretAnyConnectCertificate" xml:space="preserve">
+    <value>klientský certifikát Cisco AnyConnect</value>
+  </data>
+  <data name="NetworkSecretAnyConnectPassword" xml:space="preserve">
+    <value>heslo Cisco AnyConnect</value>
+  </data>
+  <data name="NetworkSecretAuthenticationRequired" xml:space="preserve">
+    <value>Pro přístup k tajnému údaji „{secret}“ je vyžadováno ověření.</value>
+  </data>
+  <data name="NetworkSecretOpenVpnPassword" xml:space="preserve">
+    <value>heslo OpenVPN</value>
+  </data>
+  <data name="NetworkSecretTailscaleAuthKey" xml:space="preserve">
+    <value>ověřovací klíč Tailscale</value>
+  </data>
+  <data name="NetworkSecretUnavailable" xml:space="preserve">
+    <value>Tajný údaj „{secret}“ není k dispozici nebo je neplatný.</value>
+  </data>
+  <data name="NetworkSecretVpnConfiguration" xml:space="preserve">
+    <value>konfigurace {name}</value>
+  </data>
+  <data name="NetworkSelectRouteToReconnect" xml:space="preserve">
+    <value>{reason} Pro opětovné připojení vyberte trasu znovu.</value>
+  </data>
+  <data name="NetworkSettingsMenuItem" xml:space="preserve">
+    <value>Nastavení sítě…</value>
+  </data>
+  <data name="NetworkSettingsSaveFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo uložit nastavení sítě. Zkuste to znovu.</value>
+  </data>
+  <data name="NetworkSettingsSaveRefusedFallback" xml:space="preserve">
+    <value>Asura zatím nemůže uložit nastavení sítě. Vyberte dostupnou trasu a zkuste to znovu.</value>
+  </data>
+  <data name="NetworkTailscaleApprovalTimedOut" xml:space="preserve">
+    <value>Tailscale toto zařízení neschválil do pěti minut. Zkontrolujte, zda byl na přihlašovací stránce použit účet pro tento tailnet a zda je tarif tailnetu aktivní, a poté se připojte znovu. Ověřovací klíč v nastavení připojení umožní přihlášení bez prohlížeče.</value>
+  </data>
+  <data name="NetworkTailscaleAuthenticatingProgress" xml:space="preserve">
+    <value>Ověřování soukromé sítě Tailscale…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingApproval" xml:space="preserve">
+    <value>Schvalte toto zařízení v konzoli správce Tailscale. Čekání na schválení zařízení…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingSignIn" xml:space="preserve">
+    <value>Dokončete přihlášení k Tailscale v prohlížeči. Čekání na ověření…</value>
+  </data>
+  <data name="NetworkTailscaleBrowserUnavailable" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo otevřít přihlašovací stránku Tailscale. Zkontrolujte výchozí prohlížeč a zkuste to znovu, nebo do nastavení připojení přidejte ověřovací klíč.</value>
+  </data>
+  <data name="NetworkTailscaleControlSocketMissing" xml:space="preserve">
+    <value>Soukromý démon Tailscale nevytvořil svůj místní řídicí soket.</value>
+  </data>
+  <data name="NetworkTailscaleEngineMissing" xml:space="preserve">
+    <value>Přibalený modul připojení Tailscale chybí nebo je neplatný. Pro jeho obnovení aplikaci Asura přeinstalujte nebo aktualizujte.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeAmbiguous" xml:space="preserve">
+    <value>Tomuto názvu výstupního uzlu odpovídá více než jedno viditelné zařízení. Použijte jeho IP adresu Tailscale nebo úplný název MagicDNS.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeCheckName" xml:space="preserve">
+    <value>Zkontrolujte, zda jeho název odpovídá viditelnému a schválenému výstupnímu uzlu v tailnetu tohoto klienta.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeFailed" xml:space="preserve">
+    <value>Tailscale se přihlásil, ale nepodařilo se vybrat výstupní uzel (návratový kód {exitCode}). {reason}</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeIsSelf" xml:space="preserve">
+    <value>Vybraná adresa patří samotnému soukromému klientovi Tailscale v aplikaci Asura. Jako výstupní uzel vyberte jiné zařízení Tailscale.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotAdvertised" xml:space="preserve">
+    <value>Tailscale zařízení našel, ale nenabízí tomuto klientovi výstupní uzel. Zkontrolujte oznamování výstupního uzlu a schválení trasy.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotVisible" xml:space="preserve">
+    <value>Vybraný název nebo IP adresa není v mapě protějšků tohoto klienta. Zkontrolujte viditelnost zařízení a přístup k výstupním uzlům v zásadách tailnetu, nebo zkuste IP adresu Tailscale tohoto uzlu.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeTimedOut" xml:space="preserve">
+    <value>Výběr výstupního uzlu Tailscale nedokončil aktuální krok připojení včas.</value>
+  </data>
+  <data name="NetworkTailscaleLoginFailed" xml:space="preserve">
+    <value>Soukromému klientovi Tailscale se nepodařilo přihlásit (návratový kód {exitCode}). Zkontrolujte ověřovací klíč, řídicí server a schválení zařízení.</value>
+  </data>
+  <data name="NetworkTailscaleNotRunning" xml:space="preserve">
+    <value>Tailscale nehlásí běžící relaci. Zkontrolujte schválení zařízení v konzoli správce tailnetu a zkuste to znovu.</value>
+  </data>
+  <data name="NetworkTailscaleSelectingExitNodeProgress" xml:space="preserve">
+    <value>Výběr výstupního uzlu Tailscale…</value>
+  </data>
+  <data name="NetworkTailscaleSignInLinkInvalid" xml:space="preserve">
+    <value>Tailscale vrátil neplatný přihlašovací odkaz. Zkontrolujte řídicí server v nastavení trasy.</value>
+  </data>
+  <data name="NetworkTailscaleSignInProcessFailed" xml:space="preserve">
+    <value>Proces přihlášení k Tailscale se nepodařilo spustit. Zkuste se připojit znovu.</value>
+  </data>
+  <data name="NetworkTailscaleSignedIn" xml:space="preserve">
+    <value>Přihlášeno k tailnetu „{tailnet}“.</value>
+  </data>
+  <data name="NetworkTailscaleSignedInDifferent" xml:space="preserve">
+    <value>Přihlášeno k tailnetu „{tailnet}“, nikoli k „{previous}“, který tato trasa používala dříve.</value>
+  </data>
+  <data name="NetworkTailscaleSocksUnavailable" xml:space="preserve">
+    <value>Tailscale hlásí běžící relaci, ale jeho místní naslouchací soket SOCKS není k dispozici.</value>
+  </data>
+  <data name="NetworkTailscaleStartingProgress" xml:space="preserve">
+    <value>Spouštění soukromé sítě Tailscale v uživatelském prostoru…</value>
+  </data>
+  <data name="NetworkTailscaleStatusUnreadable" xml:space="preserve">
+    <value>Nastavení Tailscale bylo dokončeno, ale jeho místní stav se nepodařilo načíst.</value>
+  </data>
+  <data name="NetworkTailscaleStillAwaitingSignIn" xml:space="preserve">
+    <value>Stále se čeká, až Tailscale toto zařízení schválí. Pokud byl na přihlašovací stránce použit jiný účet Tailscale nebo tailnet, jehož tarif skončil, Tailscale je neschválí. Přepněte na stránce účet a přihlaste se znovu.</value>
+  </data>
+  <data name="NetworkTailscaleWindowsUnavailable" xml:space="preserve">
+    <value>Soukromý řídicí soket tailscaled vyhrazený pro aplikaci zatím není v systému Windows v tomto sestavení dostupný. Asura nebude znovu používat celosystémovou službu Tailscale.</value>
+  </data>
+  <data name="NetworkVpnAuthenticationRejected" xml:space="preserve">
+    <value>{name} odmítl zadané ověření.</value>
+  </data>
+  <data name="NetworkVpnConfigurationMissing" xml:space="preserve">
+    <value>Vybrané připojení neobsahuje konfiguraci {name}.</value>
+  </data>
+  <data name="NetworkVpnConnectCanceled" xml:space="preserve">
+    <value>Připojování {name} bylo zrušeno.</value>
+  </data>
+  <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
+    <value>Připojování {name} k paketové trase pracovního prostoru…</value>
+  </data>
+  <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
+    <value>Připojování {name} přes uživatelskou síť v rámci aplikace…</value>
+  </data>
+  <data name="NetworkVpnEngineMissing" xml:space="preserve">
+    <value>Přibalený modul {name} chybí. Přeinstalujte nebo aktualizujte aplikaci Asura.</value>
+  </data>
+  <data name="NetworkVpnEngineMissingOrInvalid" xml:space="preserve">
+    <value>Přibalený modul {name} chybí nebo je neplatný. Přeinstalujte nebo aktualizujte aplikaci Asura.</value>
+  </data>
+  <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
+    <value>Připojení izolovaného pracovního prostoru musí používat paketovou bránu hostitele. Uvnitř obrazu pracovního prostoru není vyžadován žádný software VPN.</value>
+  </data>
+  <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
+    <value>VPN kill switch pracovního prostoru nedokázal obnovit přímý odchozí provoz izolovaného prostředí.</value>
+  </data>
+  <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
+    <value>{name} nedokázal navázat paketovou trasu pracovního prostoru.</value>
+  </data>
+  <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
+    <value>Nepodařilo se spustit uživatelský proces {name}.</value>
+  </data>
+  <data name="NetworkVpnProcessStopped" xml:space="preserve">
+    <value>Proces VPN v rámci aplikace se neočekávaně ukončil. Ukončovací kód: {exitCode}.</value>
+  </data>
+  <data name="NetworkVpnProcessStoppedRejected" xml:space="preserve">
+    <value>Proces VPN v rámci aplikace se neočekávaně ukončil. Ukončovací kód: {exitCode}. Server VPN odmítl ověření.</value>
+  </data>
+  <data name="NetworkVpnProcessUnmonitored" xml:space="preserve">
+    <value>Proces VPN v rámci aplikace již nebylo možné monitorovat.</value>
+  </data>
+  <data name="NetworkVpnSessionEstablished" xml:space="preserve">
+    <value>{name} navázal relaci VPN v rámci aplikace.</value>
+  </data>
+  <data name="NetworkVpnSocksRouteNotReady" xml:space="preserve">
+    <value>{name} nezpřístupnil připravenou trasu SOCKS5 v rámci aplikace.</value>
+  </data>
+  <data name="NetworkVpnStepTimedOut" xml:space="preserve">
+    <value>{name} nedokončil aktuální krok připojení včas.</value>
+  </data>
+  <data name="NetworkingAddRouteButtonName" xml:space="preserve">
+    <value>Přidat trasu</value>
+  </data>
+  <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
+    <value>Používá jej každý pracovní prostor, pokud jej nenahradí jeho vlastní nastavení.</value>
+  </data>
+  <data name="NetworkingDefaultGroupHeading" xml:space="preserve">
+    <value>Výchozí pro pracovní prostory</value>
+  </data>
+  <data name="NetworkingDefaultRouteDescription" xml:space="preserve">
+    <value>Přímé připojení používá vlastní síť tohoto počítače.</value>
+  </data>
+  <data name="NetworkingDefaultRouteLabel" xml:space="preserve">
+    <value>Trasa</value>
+  </data>
+  <data name="NetworkingDefaultRouteName" xml:space="preserve">
+    <value>Výchozí trasa</value>
+  </data>
+  <data name="NetworkingDefaultRouteProblemName" xml:space="preserve">
+    <value>Problém s výchozí trasou</value>
+  </data>
+  <data name="NetworkingDeleteRouteButtonName" xml:space="preserve">
+    <value>Smazat vybranou trasu</value>
+  </data>
+  <data name="NetworkingDeleteRouteTooltip" xml:space="preserve">
+    <value>Smazat trasu…</value>
+  </data>
+  <data name="NetworkingDescription" xml:space="preserve">
+    <value>Směrujte síťový provoz pracovního prostoru přes uloženou proxy nebo VPN. Každý pracovní prostor se řídí výchozím nastavením níže, nebo si vybere vlastní trasu.</value>
+  </data>
+  <data name="NetworkingHeading" xml:space="preserve">
+    <value>Síť</value>
+  </data>
+  <data name="NetworkingKillSwitchDescription" xml:space="preserve">
+    <value>Pokud trasa selže, zablokujte směrovaný provoz místo přímého připojení. Programy, které ignorují nastavení proxy, nebudou omezeny; pokud musí být omezen každý proces, izolujte pracovní prostor.</value>
+  </data>
+  <data name="NetworkingKillSwitchLabel" xml:space="preserve">
+    <value>Kill switch</value>
+  </data>
+  <data name="NetworkingKillSwitchName" xml:space="preserve">
+    <value>Výchozí kill switch</value>
+  </data>
+  <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
+    <value>Přesunout do pracovního prostoru</value>
+  </data>
+  <data name="NetworkingNewRouteTooltip" xml:space="preserve">
+    <value>Nová trasa…</value>
+  </data>
+  <data name="NetworkingNoRoutesText" xml:space="preserve">
+    <value>Přidejte proxy nebo VPN a poté ji vyberte jako výchozí nebo ji nabídněte pracovnímu prostoru.</value>
+  </data>
+  <data name="NetworkingNoRoutesTitle" xml:space="preserve">
+    <value>Zatím žádné trasy</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
+    <value>Tyto prostory uchovávají trasy, které mohou používat jen ony. Zobrazíte je v nastavení sítě daného pracovního prostoru.</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
+    <value>Pracovní prostory s vlastními trasami</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
+    <value>Tyto prostory mají vlastní síťová nastavení, takže změny provedené zde se v nich neprojeví.</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesLabel" xml:space="preserve">
+    <value>Pracovní prostory s vlastními nastaveními</value>
+  </data>
+  <data name="NetworkingRoutesDescription" xml:space="preserve">
+    <value>Uložené proxy a VPN, které lze nabídnout každému pracovnímu prostoru. Přihlašovací údaje zůstávají v úložišti {store}.</value>
+  </data>
+  <data name="NetworkingRoutesHeading" xml:space="preserve">
+    <value>Trasy</value>
+  </data>
+  <data name="NewConnectionCredentialButtonName" xml:space="preserve">
+    <value>Nový přihlašovací údaj připojení</value>
+  </data>
+  <data name="NewConnectionEllipsis" xml:space="preserve">
+    <value>Nové připojení…</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Nové připojení</value>
+  </data>
+  <data name="NewCredentialButton" xml:space="preserve">
+    <value>Nový přihlašovací údaj…</value>
+  </data>
+  <data name="NewFileCredentialButtonName" xml:space="preserve">
+    <value>Nový souborový přihlašovací údaj připojení</value>
+  </data>
+  <data name="NewPassphraseButton" xml:space="preserve">
+    <value>Nová heslová fráze…</value>
+  </data>
+  <data name="NewPassphraseButtonName" xml:space="preserve">
+    <value>Nová heslová fráze soukromého klíče</value>
+  </data>
+  <data name="NewRouteDefaultName" xml:space="preserve">
+    <value>Nová trasa</value>
+  </data>
+  <data name="NewRouteTitle" xml:space="preserve">
+    <value>Nová trasa</value>
+  </data>
+  <data name="NoCredentialDetail" xml:space="preserve">
+    <value>Pro toto pole nepoužívat přihlašovací údaj.</value>
+  </data>
+  <data name="NoPassphraseOption" xml:space="preserve">
+    <value>Bez heslové fráze</value>
+  </data>
+  <data name="NoPreviouslyTrustedKey" xml:space="preserve">
+    <value>Žádný dříve důvěryhodný klíč</value>
+  </data>
+  <data name="NoRoutesOfferedMenuItem" xml:space="preserve">
+    <value>Žádné nabízené trasy</value>
+  </data>
+  <data name="NoStoredCredentialOption" xml:space="preserve">
+    <value>Žádný uložený přihlašovací údaj</value>
+  </data>
+  <data name="OpenNetworkingSettingsName" xml:space="preserve">
+    <value>Otevřít nastavení sítě</value>
+  </data>
+  <data name="OpenRouteBeforeSaving" xml:space="preserve">
+    <value>Před uložením trasu otevřete.</value>
+  </data>
+  <data name="OpenRouteBeforeTesting" xml:space="preserve">
+    <value>Před testováním trasu otevřete.</value>
+  </data>
+  <data name="OpenVpnConfigurationHint" xml:space="preserve">
+    <value>Konfigurační soubor klienta uložený v úložišti {store}.</value>
+  </data>
+  <data name="OpenVpnPasswordHint" xml:space="preserve">
+    <value>Volitelné. Bez uloženého hesla budete vyzváni při každém připojení trasy.</value>
+  </data>
+  <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
+    <value>Přihlašovací údaj profilu OpenVPN</value>
+  </data>
+  <data name="OpenVpnProfileReferenceRequired" xml:space="preserve">
+    <value>Zadejte odkaz na přihlašovací údaj profilu OpenVPN.</value>
+  </data>
+  <data name="OpenVpnUsernameFieldName" xml:space="preserve">
+    <value>Uživatelské jméno OpenVPN</value>
+  </data>
+  <data name="OpenVpnUsernameHint" xml:space="preserve">
+    <value>Pro ověření heslem, například u Proton VPN. U profilů pouze s certifikátem ponechte prázdné.</value>
+  </data>
+  <data name="OpeningRepositoryStatus" xml:space="preserve">
+    <value>Otevírání repozitáře</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Volitelné.</value>
+  </data>
+  <data name="OptionalPlaceholder" xml:space="preserve">
+    <value>Volitelné</value>
+  </data>
+  <data name="PanelConnectionFilterName" xml:space="preserve">
+    <value>Filtrovat uložená připojení</value>
+  </data>
+  <data name="PanelConnectionFilterPlaceholder" xml:space="preserve">
+    <value>Filtrovat připojení</value>
+  </data>
+  <data name="PanelConnectionNewButtonName" xml:space="preserve">
+    <value>Vytvořit a připojit nové připojení</value>
+  </data>
+  <data name="PanelConnectionNoMatches" xml:space="preserve">
+    <value>Žádná odpovídající uložená připojení.</value>
+  </data>
+  <data name="PanelConnectionSelectorName" xml:space="preserve">
+    <value>Připojení: {name}</value>
+  </data>
+  <data name="PassphraseOptionalLabel" xml:space="preserve">
+    <value>Heslová fráze (volitelné)</value>
+  </data>
+  <data name="PassphraseValueHint" xml:space="preserve">
+    <value>Zadejte heslovou frázi, která odemkne soukromý klíč.</value>
+  </data>
+  <data name="PasswordNeedsUsername" xml:space="preserve">
+    <value>Heslo vyžaduje uživatelské jméno. Zadejte uživatelské jméno, nebo heslo odeberte.</value>
+  </data>
+  <data name="PasswordPromptCanceled" xml:space="preserve">
+    <value>Výzva k zadání hesla byla zrušena.</value>
+  </data>
+  <data name="PasswordPromptFailed" xml:space="preserve">
+    <value>Asura nemohla zobrazit výzvu k zadání hesla. Zkuste se připojit znovu.</value>
+  </data>
+  <data name="PasswordPromptNoWindow" xml:space="preserve">
+    <value>„{name}“ vyžaduje heslo, ale není otevřené žádné okno aplikace Asura, ve kterém by bylo možné o něj požádat. Otevřete okno a připojte se znovu.</value>
+  </data>
+  <data name="PasswordRequiredToConnect" xml:space="preserve">
+    <value>Zadejte heslo pro připojení k „{name}“.</value>
+  </data>
+  <data name="PasswordSecretReferenceRequired" xml:space="preserve">
+    <value>Odkaz na tajný údaj hesla je povinný.</value>
+  </data>
+  <data name="PasswordValueHint" xml:space="preserve">
+    <value>Zadejte heslo pro toto připojení.</value>
+  </data>
+  <data name="PreparingCredentialsDetail" xml:space="preserve">
+    <value>Příprava přihlašovacích údajů…</value>
+  </data>
+  <data name="PreviousCredentialNotReplaced" xml:space="preserve">
+    <value>Předchozí přihlašovací údaj se nepodařilo nahradit, protože jej úložiště {store} neodstranilo. Zkuste to znovu.</value>
+  </data>
+  <data name="PrivateKeyPassphrasePickerName" xml:space="preserve">
+    <value>Heslová fráze soukromého klíče</value>
+  </data>
+  <data name="PrivateKeySecretReferenceRequired" xml:space="preserve">
+    <value>Odkaz na tajný údaj soukromého klíče je povinný.</value>
+  </data>
+  <data name="PrivateKeyValueHint" xml:space="preserve">
+    <value>Vložte celý soukromý klíč včetně řádků BEGIN a END.</value>
+  </data>
+  <data name="ProgressAuthenticating" xml:space="preserve">
+    <value>Ověřování</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Sestavování plánu spuštění</value>
+  </data>
+  <data name="ProgressCheckingCredentials" xml:space="preserve">
+    <value>Kontrola přihlašovacích údajů</value>
+  </data>
+  <data name="ProgressDetectingRuntime" xml:space="preserve">
+    <value>Detekce běhového prostředí</value>
+  </data>
+  <data name="ProgressInspectingHostKey" xml:space="preserve">
+    <value>Kontrola klíče hostitele</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Testování koncového bodu</value>
+  </data>
+  <data name="ProgressReconnecting" xml:space="preserve">
+    <value>Opětovné připojování</value>
+  </data>
+  <data name="ProgressTestComplete" xml:space="preserve">
+    <value>Test dokončen</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Ověřování profilu</value>
+  </data>
+  <data name="PromptCredentialDetail" xml:space="preserve">
+    <value>Heslo se použije pouze pro toto připojení a neukládá se.</value>
+  </data>
+  <data name="PromptOnEachConnectionOption" xml:space="preserve">
+    <value>Dotázat se při každém připojení</value>
+  </data>
+  <data name="ProxyHostFieldName" xml:space="preserve">
+    <value>Hostitel proxy</value>
+  </data>
+  <data name="ProxyHostInvalid" xml:space="preserve">
+    <value>Zadejte název hostitele nebo IP adresu proxy bez mezer, lomítek a schématu, například http://.</value>
+  </data>
+  <data name="ProxyPortFieldName" xml:space="preserve">
+    <value>Port proxy</value>
+  </data>
+  <data name="ProxyPortInvalid" xml:space="preserve">
+    <value>Zadejte port proxy v rozsahu od 1 do 65535.</value>
+  </data>
+  <data name="ProxyProtocolLabel" xml:space="preserve">
+    <value>Protokol</value>
+  </data>
+  <data name="ProxyProtocolPickerName" xml:space="preserve">
+    <value>Protokol proxy</value>
+  </data>
+  <data name="ProxyReadyDetail" xml:space="preserve">
+    <value>Proxy úspěšně prošla kontrolou na tomto počítači. Připojení k izolovanému pracovnímu prostoru se ověří při výběru trasy v pracovním prostoru.</value>
+  </data>
+  <data name="ProxyUsernameFieldName" xml:space="preserve">
+    <value>Uživatelské jméno proxy</value>
+  </data>
+  <data name="ProxyUsernameHint" xml:space="preserve">
+    <value>Vyžadováno při použití hesla.</value>
+  </data>
+  <data name="ReadingRouteCredentialsDetail" xml:space="preserve">
+    <value>Načítání přihlašovacích údajů této trasy z úložiště {store}…</value>
+  </data>
+  <data name="RecoveryEditProfile" xml:space="preserve">
+    <value>Upravte připojení a zkuste to znovu.</value>
+  </data>
+  <data name="RecoveryGrantPermission" xml:space="preserve">
+    <value>Povolte přístup v nastavení systému a zkuste to znovu.</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Nainstalujte jej a zkuste to znovu.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Zkontrolujte nastavení přihlášení a zkuste to znovu.</value>
+  </data>
+  <data name="RecoveryReviewHostKey" xml:space="preserve">
+    <value>Zkontrolujte klíč hostitele a připojte se znovu.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Vyberte spuštěný kontejner a zkuste to znovu.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Vyberte nainstalovanou distribuci WSL a zkuste to znovu.</value>
+  </data>
+  <data name="RecoveryUnlockSecretStore" xml:space="preserve">
+    <value>Odemkněte úložiště {store} a zkuste to znovu.</value>
+  </data>
+  <data name="ReferencedConnectionMissingDetail" xml:space="preserve">
+    <value>Uložené připojení SSH, na které tento profil odkazoval, již neexistuje. Zadejte koncový bod ručně nebo vyberte jiné uložené připojení.</value>
+  </data>
+  <data name="ReferencedConnectionMissingStatus" xml:space="preserve">
+    <value>Odkazované připojení chybí</value>
+  </data>
+  <data name="ReferencedConnectionNoLongerExists" xml:space="preserve">
+    <value>Odkazované připojení již neexistuje.</value>
+  </data>
+  <data name="RemoteRootLabel" xml:space="preserve">
+    <value>Vzdálený kořenový adresář</value>
+  </data>
+  <data name="ReopenSignInMenuItem" xml:space="preserve">
+    <value>Znovu otevřít přihlašovací stránku</value>
+  </data>
+  <data name="ReopenSignInName" xml:space="preserve">
+    <value>Znovu otevřít přihlašovací stránku sítě</value>
+  </data>
+  <data name="ReplaceTrustedKeyButton" xml:space="preserve">
+    <value>Nahradit důvěryhodný klíč…</value>
+  </data>
+  <data name="ReplaceTrustedKeyConfirm" xml:space="preserve">
+    <value>Nahradit důvěryhodný klíč</value>
+  </data>
+  <data name="ReplacementValueRequired" xml:space="preserve">
+    <value>Před obměnou přihlašovacího údaje zadejte náhradní hodnotu.</value>
+  </data>
+  <data name="RepositoryBrowseRefusedFallback" xml:space="preserve">
+    <value>Asura nemůže s tímto nastavením procházet repozitáře. Zkontrolujte hostitele a přihlašovací údaje a zkuste to znovu.</value>
+  </data>
+  <data name="RepositoryNotOpenedStatus" xml:space="preserve">
+    <value>Repozitář neotevřen</value>
+  </data>
+  <data name="RepositoryOpenedDetail" xml:space="preserve">
+    <value>Repozitář Git v {path}.</value>
+  </data>
+  <data name="RepositoryOpenedStatus" xml:space="preserve">
+    <value>Repozitář otevřen</value>
+  </data>
+  <data name="RepositoryPathFieldName" xml:space="preserve">
+    <value>Cesta k repozitáři Git</value>
+  </data>
+  <data name="RepositoryPathHint" xml:space="preserve">
+    <value>Připojení se otevře v tomto repozitáři.</value>
+  </data>
+  <data name="RepositoryPathLabel" xml:space="preserve">
+    <value>Cesta k repozitáři</value>
+  </data>
+  <data name="RepositoryPathRequired" xml:space="preserve">
+    <value>Cesta k repozitáři je povinná.</value>
+  </data>
+  <data name="ResolvingRepositoryDetail" xml:space="preserve">
+    <value>Zjišťování {path} na cílovém systému…</value>
+  </data>
+  <data name="ReviewHostKeyButton" xml:space="preserve">
+    <value>Zkontrolovat klíč hostitele…</value>
+  </data>
+  <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
+    <value>Pracovní prostor je připojen s těmito nastaveními Tailscale. Jeho ověřená relace je aktivní; není potřeba žádné další přihlášení.</value>
+  </data>
+  <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
+    <value>Trasa je již připojena</value>
+  </data>
+  <data name="RouteConnectFailed" xml:space="preserve">
+    <value>Asura se nemohla připojit. Zkontrolujte nastavení trasy a zkuste to znovu.</value>
+  </data>
+  <data name="RouteConnectionTestUnavailable" xml:space="preserve">
+    <value>Testy připojení nejsou dostupné, dokud nebudou moci použít aktivní síťovou trasu pracovního prostoru.</value>
+  </data>
+  <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
+    <value>Úložiště {store} nemohlo poskytnout podrobnosti o přihlašovacích údajích pro tuto trasu.</value>
+  </data>
+  <data name="RouteDeleteFailed" xml:space="preserve">
+    <value>Asura nemohla trasu smazat. Zkuste to znovu.</value>
+  </data>
+  <data name="RouteDeleted" xml:space="preserve">
+    <value>Trasa {name} byla smazána.</value>
+  </data>
+  <data name="RouteDeletedCredentialNotRemoved" xml:space="preserve">
+    <value>Trasa „{name}“ byla smazána, ale přihlašovací údaj se nepodařilo odstranit z úložiště {store}. Smažte jej v Nastavení › Zabezpečení a tajné údaje.</value>
+  </data>
+  <data name="RouteDraftDiscardedCredentialNotRemoved" xml:space="preserve">
+    <value>Koncept trasy byl zahozen, ale nepoužitý přihlašovací údaj se nepodařilo odstranit z úložiště {store}. Smažte jej v Nastavení › Zabezpečení a tajné údaje.</value>
+  </data>
+  <data name="RouteEditorSubtitle" xml:space="preserve">
+    <value>Připojení ukládá odkazy na přihlašovací údaje; samotné hodnoty zůstávají v úložišti {store}.</value>
+  </data>
+  <data name="RouteKindAnyConnectDescription" xml:space="preserve">
+    <value>Brána kompatibilní se systémem Cisco AnyConnect prostřednictvím OpenConnect.</value>
+  </data>
+  <data name="RouteKindOpenVpnDescription" xml:space="preserve">
+    <value>Klientský profil OpenVPN uložený v úložišti {store}.</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteKindProxyDescription" xml:space="preserve">
+    <value>Proxy SOCKS5, HTTP nebo HTTPS.</value>
+  </data>
+  <data name="RouteKindTailscaleDescription" xml:space="preserve">
+    <value>Výstupní uzel Tailscale pro provoz pracovního prostoru.</value>
+  </data>
+  <data name="RouteKindWireGuardDescription" xml:space="preserve">
+    <value>Klientská konfigurace WireGuard uložená v úložišti {store}.</value>
+  </data>
+  <data name="RouteNameFieldName" xml:space="preserve">
+    <value>Název trasy</value>
+  </data>
+  <data name="RouteNamePlaceholder" xml:space="preserve">
+    <value>Firemní VPN</value>
+  </data>
+  <data name="RouteNameRequired" xml:space="preserve">
+    <value>Zadejte název této trasy.</value>
+  </data>
+  <data name="RouteNoLongerExists" xml:space="preserve">
+    <value>Tato trasa již neexistuje.</value>
+  </data>
+  <data name="RoutePasswordHint" xml:space="preserve">
+    <value>Uložené heslo nebo výzva při každém připojení trasy.</value>
+  </data>
+  <data name="RouteSaveFailed" xml:space="preserve">
+    <value>Asura nemohla trasu uložit. Zkuste to znovu.</value>
+  </data>
+  <data name="RouteSaveFailedCredentialNotRemoved" xml:space="preserve">
+    <value>{message} Nepoužitý přihlašovací údaj se nepodařilo odstranit z úložiště {store}.</value>
+  </data>
+  <data name="RouteSaveRefusedFallback" xml:space="preserve">
+    <value>Asura nemůže trasu s tímto nastavením uložit. Zkontrolujte jednotlivé hodnoty a uložte ji znovu.</value>
+  </data>
+  <data name="RouteSaved" xml:space="preserve">
+    <value>Trasa {name} byla uložena.</value>
+  </data>
+  <data name="RouteSavedCredentialNotRemoved" xml:space="preserve">
+    <value>Trasa „{name}“ byla uložena, ale starý přihlašovací údaj se nepodařilo odstranit z úložiště {store}. Smažte jej v Nastavení › Zabezpečení a tajné údaje.</value>
+  </data>
+  <data name="RouteSettingsControlCharacters" xml:space="preserve">
+    <value>Odstraňte z nastavení trasy zalomení řádků a další řídicí znaky.</value>
+  </data>
+  <data name="RouteSettingsNeedAttentionStatus" xml:space="preserve">
+    <value>Nastavení vyžaduje pozornost</value>
+  </data>
+  <data name="RouteSettingsUnusable" xml:space="preserve">
+    <value>Asura nemůže tato nastavení trasy použít. Zkontrolujte všechna pole a zkuste to znovu.</value>
+  </data>
+  <data name="RouteSettingsValid" xml:space="preserve">
+    <value>Nastavení trasy jsou platná.</value>
+  </data>
+  <data name="RouteStatusValid" xml:space="preserve">
+    <value>Platné</value>
+  </data>
+  <data name="RouteTestCanceledDetail" xml:space="preserve">
+    <value>Test byl zrušen a jeho dočasné připojení bylo ukončeno.</value>
+  </data>
+  <data name="RouteTestCleanupFailedDetail" xml:space="preserve">
+    <value>Asura nemohla testovací připojení zcela ukončit. Před použitím této trasy aplikaci Asura restartujte.</value>
+  </data>
+  <data name="RouteTestCleanupFailedStatus" xml:space="preserve">
+    <value>Vyčištění selhalo</value>
+  </data>
+  <data name="RouteTestCouldNotFinish" xml:space="preserve">
+    <value>Asura nemohla testování trasy dokončit. Zkuste to znovu.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedDetail" xml:space="preserve">
+    <value>Dočasný testovací přihlašovací údaj se nepodařilo odstranit z úložiště {store}. Zrušte koncept a zkuste to znovu.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedStatus" xml:space="preserve">
+    <value>Vyčištění přihlašovacího údaje selhalo</value>
+  </data>
+  <data name="RouteTestNotTestedDetail" xml:space="preserve">
+    <value>Otestuje aktuální koncept bez jeho uložení.</value>
+  </data>
+  <data name="RouteTestRefusedFallback" xml:space="preserve">
+    <value>Asura nemůže trasu s tímto nastavením otestovat. Zkontrolujte jednotlivé hodnoty a otestujte ji znovu.</value>
+  </data>
+  <data name="RouteTestResultName" xml:space="preserve">
+    <value>Výsledek testu trasy</value>
+  </data>
+  <data name="RouteTestUnavailableDetail" xml:space="preserve">
+    <value>Testování trasy není v této verzi aplikace Asura dostupné.</value>
+  </data>
+  <data name="RouteTestUnavailableStatus" xml:space="preserve">
+    <value>Test není dostupný</value>
+  </data>
+  <data name="RouteTypePickerName" xml:space="preserve">
+    <value>Typ trasy</value>
+  </data>
+  <data name="RouteUsageDefaultRoute" xml:space="preserve">
+    <value>Výchozí trasa</value>
+  </data>
+  <data name="RouteUsageUsedBy" xml:space="preserve">
+    <value>Používá: {names}</value>
+  </data>
+  <data name="S3BucketLabel" xml:space="preserve">
+    <value>Bucket</value>
+  </data>
+  <data name="S3CredentialValueHint" xml:space="preserve">
+    <value>Pro S3 zadejte JSON s vlastnostmi accessKeyId, secretAccessKey a volitelně sessionToken.</value>
+  </data>
+  <data name="S3ForcePathStyleCheckBox" xml:space="preserve">
+    <value>Vynutit požadavky ve stylu path-style</value>
+  </data>
+  <data name="S3Heading" xml:space="preserve">
+    <value>S3 / kompatibilní se S3</value>
+  </data>
+  <data name="S3InitialPrefixLabel" xml:space="preserve">
+    <value>Počáteční prefix</value>
+  </data>
+  <data name="S3InitialPrefixPlaceholder" xml:space="preserve">
+    <value>Volitelná/cesta/prefix</value>
+  </data>
+  <data name="S3RegionLabel" xml:space="preserve">
+    <value>Region</value>
+  </data>
+  <data name="S3ServiceUriLabel" xml:space="preserve">
+    <value>URI služby</value>
+  </data>
+  <data name="S3ServiceUriPlaceholder" xml:space="preserve">
+    <value>Volitelný koncový bod HTTPS pro kompatibilní služby</value>
+  </data>
+  <data name="SaveConnectionCheckBox" xml:space="preserve">
+    <value>Uložit připojení</value>
+  </data>
+  <data name="SaveConnectionCheckBoxName" xml:space="preserve">
+    <value>Uložit toto připojení na později</value>
+  </data>
+  <data name="SaveRouteButton" xml:space="preserve">
+    <value>Uložit trasu</value>
+  </data>
+  <data name="SavedCredentialHeading" xml:space="preserve">
+    <value>Uložený přihlašovací údaj</value>
+  </data>
+  <data name="SavedCredentialUnavailableOption" xml:space="preserve">
+    <value>Uložený přihlašovací údaj není dostupný</value>
+  </data>
+  <data name="SavedSshConnectionPickerName" xml:space="preserve">
+    <value>Použít uložené připojení SSH</value>
+  </data>
+  <data name="SavedSshSourceManual" xml:space="preserve">
+    <value>Zadat ručně</value>
+  </data>
+  <data name="SavedSshSourceManualHint" xml:space="preserve">
+    <value>Níže zadejte hostitele a přihlašovací údaje.</value>
+  </data>
+  <data name="SavedSshSourceReferenceHint" xml:space="preserve">
+    <value>Používá hostitele a přihlašovací údaje tohoto připojení. Jeho změny se projeví i zde.</value>
+  </data>
+  <data name="SecretEditorCredentialIdLabel" xml:space="preserve">
+    <value>ID přihlašovacího údaje</value>
+  </data>
+  <data name="SecretEditorLabelHint" xml:space="preserve">
+    <value>Změna popisku neovlivní místa, kde se tento přihlašovací údaj používá.</value>
+  </data>
+  <data name="SecretEditorReplacementValueHint" xml:space="preserve">
+    <value>Obměna nahradí uloženou hodnotu na místě, takže závislosti není nutné upravovat.</value>
+  </data>
+  <data name="SecretEditorReplacementValueLabel" xml:space="preserve">
+    <value>Náhradní hodnota</value>
+  </data>
+  <data name="SecretEditorReplacementValuePlaceholder" xml:space="preserve">
+    <value>Zadejte novou hodnotu pro obměnu</value>
+  </data>
+  <data name="SecretEditorRotateValueButton" xml:space="preserve">
+    <value>Obměnit hodnotu</value>
+  </data>
+  <data name="SecretEditorSaveLabelButton" xml:space="preserve">
+    <value>Uložit popisek</value>
+  </data>
+  <data name="SecretEditorSubtitle" xml:space="preserve">
+    <value>Hodnoty zůstávají v úložišti {store} a nikdy se nezobrazují.</value>
+  </data>
+  <data name="SecretEditorTitle" xml:space="preserve">
+    <value>Správa přihlašovacího údaje</value>
+  </data>
+  <data name="SecretStoreLocalVault" xml:space="preserve">
+    <value>místní trezor</value>
+  </data>
+  <data name="SecretStoreReadFailed" xml:space="preserve">
+    <value>Asura nemohla číst z úložiště {store}. Zkontrolujte, zda je odemčené, a zkuste to znovu.</value>
+  </data>
+  <data name="SecretStoreSaveIn" xml:space="preserve">
+    <value>Uložit do úložiště {store}</value>
+  </data>
+  <data name="SecretStoreStoredIn" xml:space="preserve">
+    <value>Uloženo v úložišti {store}</value>
+  </data>
+  <data name="SecretStoreUnreachable" xml:space="preserve">
+    <value>Asura se nemůže spojit s úložištěm {store}, takže nemůže přihlašovací údaj uložit. Zkuste to znovu později.</value>
+  </data>
+  <data name="SftpDescription" xml:space="preserve">
+    <value>SFTP používá stejné připojení SSH a přihlašovací údaje jako terminál.</value>
+  </data>
+  <data name="ShellExecutableHint" xml:space="preserve">
+    <value>Ponechte prázdné pro použití výchozího shellu hostitele.</value>
+  </data>
+  <data name="ShellExecutableLabel" xml:space="preserve">
+    <value>Spustitelný soubor shellu</value>
+  </data>
+  <data name="SmbCredentialModeGuest" xml:space="preserve">
+    <value>Host</value>
+  </data>
+  <data name="SmbCredentialModeUsernamePassword" xml:space="preserve">
+    <value>Uživatelské jméno a heslo</value>
+  </data>
+  <data name="SmbDomainLabel" xml:space="preserve">
+    <value>Doména</value>
+  </data>
+  <data name="SmbServerLabel" xml:space="preserve">
+    <value>Server</value>
+  </data>
+  <data name="SmbShareLabel" xml:space="preserve">
+    <value>Sdílená složka</value>
+  </data>
+  <data name="SshConnectionLabel" xml:space="preserve">
+    <value>Připojení SSH</value>
+  </data>
+  <data name="SshHostKeyPolicyAcceptNew" xml:space="preserve">
+    <value>Přijmout nové</value>
+  </data>
+  <data name="SshHostKeyPolicyInsecureIgnore" xml:space="preserve">
+    <value>Ignorovat (nezabezpečené)</value>
+  </data>
+  <data name="SshHostKeyPolicyNotApplicable" xml:space="preserve">
+    <value>Nepoužije se</value>
+  </data>
+  <data name="SshHostKeyPolicyStrict" xml:space="preserve">
+    <value>Přísné</value>
+  </data>
+  <data name="SshHostRequired" xml:space="preserve">
+    <value>Hostitel SSH je povinný.</value>
+  </data>
+  <data name="SshServerIdentityNeedsReview" xml:space="preserve">
+    <value>Identita serveru SSH vyžaduje kontrolu</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyChanged" xml:space="preserve">
+    <value>Klíč hostitele serveru SSH se změnil. Před směrováním prohlížeče zkontrolujte připojení.</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyUntrusted" xml:space="preserve">
+    <value>Klíč hostitele serveru SSH není důvěryhodný. Před směrováním prohlížeče zkontrolujte připojení.</value>
+  </data>
+  <data name="SshTunnelBrowserIdentityUnverified" xml:space="preserve">
+    <value>Identita serveru SSH nebyla ověřena.</value>
+  </data>
+  <data name="SshTunnelBrowserNoIdentity" xml:space="preserve">
+    <value>Pro směrování prohlížeče není dostupná žádná identita SSH.</value>
+  </data>
+  <data name="SshTunnelBrowserNotSsh" xml:space="preserve">
+    <value>„{connection}“ není připojení SSH, takže přes něj prohlížeč nemůže vést provoz.</value>
+  </data>
+  <data name="SshTunnelBrowserUsernameRequired" xml:space="preserve">
+    <value>Profil SSH vyžaduje pro směrování prohlížeče explicitně zadané uživatelské jméno.</value>
+  </data>
+  <data name="SshTunnelCredentialReadFailed" xml:space="preserve">
+    <value>Asura nemohla přečíst přihlašovací údaj SSH z úložiště {store}. Zkontrolujte, zda je odemčené, a zkuste to znovu.</value>
+  </data>
+  <data name="SshTunnelCredentialsRejected" xml:space="preserve">
+    <value>Server nepřijal přihlašovací údaje. Zkontrolujte uživatelské jméno a heslo nebo klíč v připojení a zkuste to znovu.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyChanged" xml:space="preserve">
+    <value>Klíč hostitele serveru SSH se změnil. Před tunelováním zkontrolujte připojení.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyUntrusted" xml:space="preserve">
+    <value>Klíč hostitele serveru SSH není důvěryhodný. Před tunelováním zkontrolujte připojení.</value>
+  </data>
+  <data name="SshTunnelDatabaseNoIdentity" xml:space="preserve">
+    <value>Pro tunelování tohoto připojení není dostupná žádná identita SSH.</value>
+  </data>
+  <data name="SshTunnelDatabaseUsernameRequired" xml:space="preserve">
+    <value>Profil SSH vyžaduje pro tunelování databáze explicitně zadané uživatelské jméno.</value>
+  </data>
+  <data name="SshTunnelHostKeyStoreInvalid" xml:space="preserve">
+    <value>Úložiště důvěryhodných klíčů hostitelů SSH není dostupné nebo je poškozené.</value>
+  </data>
+  <data name="SshTunnelLabel" xml:space="preserve">
+    <value>SSH tunel</value>
+  </data>
+  <data name="SshTunnelNoResponse" xml:space="preserve">
+    <value>Server neodpověděl. Zkontrolujte, zda je hostitel dostupný, a zkuste to znovu.</value>
+  </data>
+  <data name="SshTunnelOpenFailed" xml:space="preserve">
+    <value>{target, select, browser {Asura nemohla otevřít trasu prohlížeče přes „{connection}“.} other {Asura nemohla otevřít SSH tunel přes „{connection}“.}}</value>
+  </data>
+  <data name="SshTunnelPickerName" xml:space="preserve">
+    <value>Připojení SSH tunelu</value>
+  </data>
+  <data name="SshTunnelRetry" xml:space="preserve">
+    <value>Zkuste to znovu. Pokud chyba přetrvává, otestujte připojení v Nastavení.</value>
+  </data>
+  <data name="StartupCommandLabel" xml:space="preserve">
+    <value>Příkaz při spuštění</value>
+  </data>
+  <data name="StartupCommandPlaceholder" xml:space="preserve">
+    <value>Volitelný příkaz spuštěný v shellu</value>
+  </data>
+  <data name="StartupCommandSingleLine" xml:space="preserve">
+    <value>Příkaz při spuštění musí být na jednom řádku. Odstraňte z něj zalomení řádků a tabulátory.</value>
+  </data>
+  <data name="StorePasswordInSecretStore" xml:space="preserve">
+    <value>Uložit heslo do úložiště {store}</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedDetail" xml:space="preserve">
+    <value>Asura nemohla aktualizovat heslo pro „{name}“. Trasa se mohla změnit, když bylo toto okno otevřené, nebo může být úložiště {store} uzamčené.</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedHeading" xml:space="preserve">
+    <value>Uložené heslo nebylo aktualizováno</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedNotice" xml:space="preserve">
+    <value>Trasa zůstává připojena. Uložené heslo můžete nahradit v Nastavení › Síť.</value>
+  </data>
+  <data name="StoredPasswordNote" xml:space="preserve">
+    <value>Pro toto připojení je uloženo heslo. Pokud pole ponecháte prázdné, zůstane zachováno; uložením nového jej nahradíte.</value>
+  </data>
+  <data name="StoredPasswordRejected" xml:space="preserve">
+    <value>Uložené heslo bylo odmítnuto. Zadejte náhradní heslo a zkuste to znovu. Jakmile bude fungovat, můžete si vybrat, zda chcete uložené heslo aktualizovat.</value>
+  </data>
+  <data name="StoredTunnelPasswordNote" xml:space="preserve">
+    <value>Pro toto připojení je uloženo heslo tunelu. Pokud pole ponecháte prázdné, zůstane zachováno; uložením nového jej nahradíte.</value>
+  </data>
+  <data name="TailscaleAuthKeyHint" xml:space="preserve">
+    <value>Volitelné. Bez uloženého klíče se při připojování přihlásíte pomocí výchozího prohlížeče.</value>
+  </data>
+  <data name="TailscaleAuthKeyLabel" xml:space="preserve">
+    <value>Ověřovací klíč</value>
+  </data>
+  <data name="TailscaleControlServerFieldName" xml:space="preserve">
+    <value>Řídicí server Tailscale</value>
+  </data>
+  <data name="TailscaleControlServerHint" xml:space="preserve">
+    <value>Volitelná HTTPS URL pro Headscale nebo jiný řídicí server.</value>
+  </data>
+  <data name="TailscaleControlServerLabel" xml:space="preserve">
+    <value>Řídicí server</value>
+  </data>
+  <data name="TailscaleExitNodeFieldName" xml:space="preserve">
+    <value>Výstupní uzel Tailscale</value>
+  </data>
+  <data name="TailscaleExitNodeLabel" xml:space="preserve">
+    <value>Výstupní uzel</value>
+  </data>
+  <data name="TailscaleExitNodePlaceholder" xml:space="preserve">
+    <value>nazev-vystupniho-uzlu</value>
+  </data>
+  <data name="TestButton" xml:space="preserve">
+    <value>Otestovat</value>
+  </data>
+  <data name="TestFailureDetailsName" xml:space="preserve">
+    <value>Podrobnosti selhání testu</value>
+  </data>
+  <data name="TestPassedStatus" xml:space="preserve">
+    <value>Test úspěšný</value>
+  </data>
+  <data name="TestRouteButton" xml:space="preserve">
+    <value>Otestovat trasu</value>
+  </data>
+  <data name="TestRouteButtonName" xml:space="preserve">
+    <value>Otestovat trasu</value>
+  </data>
+  <data name="TestingConnectionStatus" xml:space="preserve">
+    <value>Testování připojení</value>
+  </data>
+  <data name="TestingEllipsis" xml:space="preserve">
+    <value>Testování…</value>
+  </data>
+  <data name="TestingRouteStatus" xml:space="preserve">
+    <value>Testování trasy</value>
+  </data>
+  <data name="TrustHostKeyButton" xml:space="preserve">
+    <value>Důvěřovat klíči hostitele…</value>
+  </data>
+  <data name="TrustHostKeyConfirm" xml:space="preserve">
+    <value>Důvěřovat klíči hostitele</value>
+  </data>
+  <data name="TrustHostKeyDialogTitle" xml:space="preserve">
+    <value>Důvěřovat tomuto klíči hostitele SSH?</value>
+  </data>
+  <data name="TunnelAuthenticationChoicePassword" xml:space="preserve">
+    <value>Heslo</value>
+  </data>
+  <data name="TunnelAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH agent</value>
+  </data>
+  <data name="TunnelAuthenticationPickerName" xml:space="preserve">
+    <value>Ověření tunelu</value>
+  </data>
+  <data name="TunnelHostFieldName" xml:space="preserve">
+    <value>Hostitel tunelu</value>
+  </data>
+  <data name="TunnelPasswordFieldName" xml:space="preserve">
+    <value>Heslo tunelu</value>
+  </data>
+  <data name="TunnelPortFieldName" xml:space="preserve">
+    <value>Port tunelu</value>
+  </data>
+  <data name="TunnelUsernameFieldName" xml:space="preserve">
+    <value>Uživatelské jméno tunelu</value>
+  </data>
+  <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
+    <value>Vypnout trasu pracovního prostoru</value>
+  </data>
+  <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
+    <value>Ovladač {engine} v tomto sestavení nemůže použít parametr v adrese URL. Připojení místo toho zapište jako dvojice klíč=hodnota.</value>
+  </data>
+  <data name="UnsupportedUrlParameters" xml:space="preserve">
+    <value>Ovladač {engine} v tomto sestavení nezná {names}. Odeberte {count, plural, one {jej} few {je} other {je}} z adresy URL, nebo připojení místo toho zapište jako dvojice klíč=hodnota.</value>
+  </data>
+  <data name="UpdatePasswordButton" xml:space="preserve">
+    <value>Aktualizovat heslo</value>
+  </data>
+  <data name="UpdateStoredPasswordDetail" xml:space="preserve">
+    <value>Náhradní heslo fungovalo.</value>
+  </data>
+  <data name="UpdateStoredPasswordHeading" xml:space="preserve">
+    <value>Aktualizovat uložené heslo pro „{name}“?</value>
+  </data>
+  <data name="UpdateStoredPasswordNotice" xml:space="preserve">
+    <value>Jinak uložené heslo zůstává nezměněno a tato trasa používá náhradní heslo, dokud se neodpojí.</value>
+  </data>
+  <data name="UseConnectionName" xml:space="preserve">
+    <value>Použít připojení {name}</value>
+  </data>
+  <data name="UseFolderButton" xml:space="preserve">
+    <value>Použít složku</value>
+  </data>
+  <data name="UseRouteName" xml:space="preserve">
+    <value>Použít trasu {name}</value>
+  </data>
+  <data name="UsernameOptionalLabel" xml:space="preserve">
+    <value>Uživatelské jméno (volitelné)</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>Ověřování profilu…</value>
+  </data>
+  <data name="VerificationAllChecksPassed" xml:space="preserve">
+    <value>Všechny dokončené kontroly byly úspěšné.</value>
+  </data>
+  <data name="VerificationConfigurationValid" xml:space="preserve">
+    <value>Konfigurace připojení je platná.</value>
+  </data>
+  <data name="VerificationConfigurationValidatedTerminal" xml:space="preserve">
+    <value>Běhové prostředí a odkazy na přihlašovací údaje jsou platné. Uložený přihlašovací údaj se vyžádá až při spuštění terminálu.</value>
+  </data>
+  <data name="VerificationContainerReachable" xml:space="preserve">
+    <value>Kontejner Docker je dostupný.</value>
+  </data>
+  <data name="VerificationDistributionReachable" xml:space="preserve">
+    <value>Distribuce WSL je dostupná.</value>
+  </data>
+  <data name="VerificationEndpointAuthenticated" xml:space="preserve">
+    <value>Koncový bod SSH přijal ověření.</value>
+  </data>
+  <data name="VerificationRuntimeAvailable" xml:space="preserve">
+    <value>Požadované místní běhové prostředí je dostupné.</value>
+  </data>
+  <data name="WebDavBaseUriLabel" xml:space="preserve">
+    <value>Základní URI</value>
+  </data>
+  <data name="WebDavUsernamePlaceholder" xml:space="preserve">
+    <value>Prázdné, pokud ověření není vyžadováno</value>
+  </data>
+  <data name="WireGuardConfigurationCredentialLabel" xml:space="preserve">
+    <value>Přihlašovací údaj konfigurace WireGuard</value>
+  </data>
+  <data name="WireGuardConfigurationReferenceRequired" xml:space="preserve">
+    <value>Zadejte odkaz na přihlašovací údaj konfigurace WireGuard.</value>
+  </data>
+  <data name="WorkingDirectoryLabel" xml:space="preserve">
+    <value>Pracovní adresář</value>
+  </data>
+  <data name="WorkspaceNetworkStatusName" xml:space="preserve">
+    <value>Stav sítě pracovního prostoru: {status}</value>
+  </data>
+  <data name="WslDistributionLabel" xml:space="preserve">
+    <value>Distribuce</value>
+  </data>
+  <data name="WslDistributionRequired" xml:space="preserve">
+    <value>Distribuce WSL je povinná.</value>
+  </data>
+</root>

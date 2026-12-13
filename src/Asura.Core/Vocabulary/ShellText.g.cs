@@ -37,7 +37,7 @@ public static partial class ShellText
     /// <summary>The active panel doesn’t accept terminal input.</summary>
     public static string ActivePanelNotTerminal => Catalog.Get(nameof(ActivePanelNotTerminal));
 
-    /// <summary>The active panel is not a terminal.</summary>
+    /// <summary>The active panel isn't a terminal.</summary>
     public static string ActivePanelNotTerminalShort => Catalog.Get(nameof(ActivePanelNotTerminalShort));
 
     /// <summary>Open a workspace tab before adding a panel.</summary>
@@ -112,7 +112,7 @@ public static partial class ShellText
     /// <summary>Latest {latest}, lowest {lowest}, highest {highest}, {trend, select, rising {rising} falling {falling} other {steady}}</summary>
     public static string ChartSummary(string latest, string lowest, string highest, string trend) => Catalog.Format(nameof(ChartSummary), MessageArgument.Of(latest), MessageArgument.Of(lowest), MessageArgument.Of(highest), MessageArgument.Of(trend));
 
-    /// <summary>The command line tool could not be installed: {reason}</summary>
+    /// <summary>Couldn't install the command line tool: {reason}</summary>
     public static string CliInstallFailedReason(string reason) => Catalog.Format(nameof(CliInstallFailedReason), MessageArgument.Of(reason));
 
     /// <summary>Couldn’t Install the Command Line Tool</summary>
@@ -121,7 +121,7 @@ public static partial class ShellText
     /// <summary>The command line tool can be installed only from the Asura app on a Mac.</summary>
     public static string CliInstallMacOnly => Catalog.Get(nameof(CliInstallMacOnly));
 
-    /// <summary>The command line tool was not installed. An administrator's permission is needed to write to /usr/local/bin.</summary>
+    /// <summary>The command line tool wasn't installed. Administrator permission is needed to write to /usr/local/bin.</summary>
     public static string CliInstallNeedsAdministrator => Catalog.Get(nameof(CliInstallNeedsAdministrator));
 
     /// <summary>Run “{command}” in a terminal to open a folder in Asura as a terminal there, or add “{filesOption}” or “{gitOption}”.</summary>
@@ -145,7 +145,7 @@ public static partial class ShellText
     /// <summary>A session still needs your confirmation before it can close.</summary>
     public static string CloseNeedsConfirmation => Catalog.Get(nameof(CloseNeedsConfirmation));
 
-    /// <summary>There is no closed tab to reopen in this workspace.</summary>
+    /// <summary>There's no closed tab to reopen in this workspace.</summary>
     public static string ClosedTabNone => Catalog.Get(nameof(ClosedTabNone));
 
     /// <summary>SQL diagnostics</summary>
@@ -274,7 +274,7 @@ public static partial class ShellText
     /// <summary>Let the agent use the tab “{tab}”?</summary>
     public static string ConfirmAgentTabHeading(string tab) => Catalog.Format(nameof(ConfirmAgentTabHeading), MessageArgument.Of(tab));
 
-    /// <summary>Only this open tab is allowed. The saved screen allows nothing by itself, and later edits to it can’t point this permission at another tab.</summary>
+    /// <summary>Only this open tab is allowed. The saved screen doesn't grant permission on its own, and later edits to it can't point this permission at another tab.</summary>
     public static string ConfirmAgentTabNotice => Catalog.Get(nameof(ConfirmAgentTabNotice));
 
     /// <summary>Apply and Prune</summary>
@@ -349,7 +349,7 @@ public static partial class ShellText
     /// <summary>Now: {files}, {size}. Every file in this category when clearing starts will be deleted permanently from Asura’s own storage folder.</summary>
     public static string ConfirmClearArtifactDetail(string files, string size) => Catalog.Format(nameof(ConfirmClearArtifactDetail), MessageArgument.Of(files), MessageArgument.Of(size));
 
-    /// <summary>Saved workspaces, screens, and connections, secrets, history, recovery snapshots, terminal content, data the system manages, and active sessions aren’t affected.</summary>
+    /// <summary>Saved workspaces, screens, connections, secrets, history, recovery snapshots, terminal content, system-managed data, and active sessions aren't affected.</summary>
     public static string ConfirmClearArtifactNotice => Catalog.Get(nameof(ConfirmClearArtifactNotice));
 
     /// <summary>Confirm clear Asura app-managed cache</summary>
@@ -409,7 +409,7 @@ public static partial class ShellText
     /// <summary>“{name}” will be deleted permanently. Asura can’t undo this.</summary>
     public static string ConfirmDefinitionDeleteDetail(string name) => Catalog.Format(nameof(ConfirmDefinitionDeleteDetail), MessageArgument.Of(name));
 
-    /// <summary>Anything still in use elsewhere is kept and isn’t deleted.</summary>
+    /// <summary>Anything still in use elsewhere is kept.</summary>
     public static string ConfirmDefinitionDeleteNotice => Catalog.Get(nameof(ConfirmDefinitionDeleteNotice));
 
     /// <summary>Confirm delete</summary>
@@ -517,7 +517,7 @@ public static partial class ShellText
     /// <summary>Merge “{source}” into “{target}”?</summary>
     public static string ConfirmGitMergeHeading(string source, string target) => Catalog.Format(nameof(ConfirmGitMergeHeading), MessageArgument.Of(source), MessageArgument.Of(target));
 
-    /// <summary>Conflicting files stay in the working set marked as conflicts until they are resolved and committed.</summary>
+    /// <summary>Conflicting files stay in the working set marked as conflicts until they're resolved and committed.</summary>
     public static string ConfirmGitMergeNotice => Catalog.Get(nameof(ConfirmGitMergeNotice));
 
     /// <summary>Confirm push branch</summary>
@@ -652,7 +652,7 @@ public static partial class ShellText
     /// <summary>Recreate the “{workspace}” Environment?</summary>
     public static string ConfirmRecreateEnvironmentHeading(string workspace) => Catalog.Format(nameof(ConfirmRecreateEnvironmentHeading), MessageArgument.Of(workspace));
 
-    /// <summary>Installed packages and guest-only files will be permanently removed. Host-mounted files are not removed.</summary>
+    /// <summary>Installed packages and guest-only files will be permanently removed. Host-mounted files aren't removed.</summary>
     public static string ConfirmRecreateEnvironmentNotice => Catalog.Get(nameof(ConfirmRecreateEnvironmentNotice));
 
     /// <summary>Save changes</summary>
@@ -700,7 +700,7 @@ public static partial class ShellText
     /// <summary>All connections and local terminals running in this workspace will stop. The workspace reopens with its saved settings.</summary>
     public static string ConfirmWorkspaceRestartNotice => Catalog.Get(nameof(ConfirmWorkspaceRestartNotice));
 
-    /// <summary>All workspace connections will stop. Changing the runtime image removes installed packages and guest-only files before the workspace reopens. Host-mounted files are not removed.</summary>
+    /// <summary>All workspace connections will stop. Changing the runtime image removes installed packages and guest-only files before the workspace reopens. Host-mounted files aren't removed.</summary>
     public static string ConfirmWorkspaceRestartNoticeRebuild => Catalog.Get(nameof(ConfirmWorkspaceRestartNoticeRebuild));
 
     /// <summary>This action needs a second look before it runs.</summary>
@@ -715,7 +715,7 @@ public static partial class ShellText
     /// <summary>The unsaved row changes in {name} will be lost.</summary>
     public static string DatabaseDiscardOneMessage(string name) => Catalog.Format(nameof(DatabaseDiscardOneMessage), MessageArgument.Of(name));
 
-    /// <summary>Discard database changes?</summary>
+    /// <summary>Discard Database Changes?</summary>
     public static string DatabaseDiscardTitle => Catalog.Get(nameof(DatabaseDiscardTitle));
 
     /// <summary>The imported AI provider was disabled and its API-key or OAuth binding was detached. Review its endpoint, model, capabilities, and authentication in Settings before enabling it.</summary>
@@ -733,7 +733,7 @@ public static partial class ShellText
     /// <summary>Asura couldn't check this import. Try again.</summary>
     public static string DefinitionBundleCheckFailed => Catalog.Get(nameof(DefinitionBundleCheckFailed));
 
-    /// <summary>This workspace contains device-local database sessions. Their confidential targets and credentials are not imported; choose those database connections again after opening it.</summary>
+    /// <summary>This workspace contains device-local database sessions. Their confidential targets and credentials aren't imported; choose those database connections again after opening it.</summary>
     public static string DefinitionBundleDatabaseSessionsLocal => Catalog.Get(nameof(DefinitionBundleDatabaseSessionsLocal));
 
     /// <summary>The file contains the same item more than once.</summary>
@@ -757,7 +757,7 @@ public static partial class ShellText
     /// <summary>The imported Kubernetes profile was disabled; managed credentials and executable trust were detached. Review the linked file, explicit context and credential helper before connecting.</summary>
     public static string DefinitionBundleKubernetesDetached => Catalog.Get(nameof(DefinitionBundleKubernetesDetached));
 
-    /// <summary>A legacy database target cannot be checked for safe export. Open and reconnect that panel before exporting; no export was created.</summary>
+    /// <summary>A legacy database target can't be checked for safe export. Open and reconnect that panel before exporting; no export was created.</summary>
     public static string DefinitionBundleLegacyDatabaseTarget => Catalog.Get(nameof(DefinitionBundleLegacyDatabaseTarget));
 
     /// <summary>A linked local screen was captured as a separate snapshot. Its database sessions require reconnection and it no longer follows updates to the original saved screen.</summary>
@@ -883,7 +883,7 @@ public static partial class ShellText
     /// <summary>This change would break {item}, which uses it. {reason}</summary>
     public static string DefinitionGraphWouldBreak(string item, string reason) => Catalog.Format(nameof(DefinitionGraphWouldBreak), MessageArgument.Of(item), MessageArgument.Of(reason));
 
-    /// <summary>The selected file contains a layout that is too large or damaged.</summary>
+    /// <summary>The selected file contains a layout that's too large or damaged.</summary>
     public static string DefinitionImportBadLayout => Catalog.Get(nameof(DefinitionImportBadLayout));
 
     /// <summary>Asura can't open that location. Choose another file.</summary>
@@ -1057,7 +1057,7 @@ public static partial class ShellText
     /// <summary>{kind, select, connection {A connection} layout {A layout} screen {A screen} workspace {A workspace} theme {A theme} terminalProfile {A terminal profile} keymap {A keymap} fileProvider {A file provider} aiProvider {An AI provider} mcpServer {An MCP server} browserProfile {A browser profile} kubernetesConnection {A Kubernetes connection} databaseConnection {A database connection} quickTerminal {A Quick Terminal setting} route {A route} networkSettings {A network setting} other {An item}}</summary>
     public static string DefinitionItemWithArticleAtStart(string kind) => Catalog.Format(nameof(DefinitionItemWithArticleAtStart), MessageArgument.Of(kind));
 
-    /// <summary>YOLO is run-local and cannot be persisted in a saved agent policy.</summary>
+    /// <summary>YOLO mode only applies to a single run and can't be saved in an agent policy.</summary>
     public static string DefinitionItemYoloNotSaved => Catalog.Get(nameof(DefinitionItemYoloNotSaved));
 
     /// <summary>host SSH agent (may authenticate with loaded keys)</summary>
@@ -1081,7 +1081,7 @@ public static partial class ShellText
     /// <summary>
     /// Panel: {panelId}; connection: {connection}<br/>
     /// Destination: {address}<br/>
-    /// Opening this workspace or screen loads this address automatically, including in background tabs before they are selected.<br/>
+    /// Opening this workspace or screen loads this address automatically, including in background tabs before they're selected.<br/>
     /// </summary>
     public static string DefinitionReviewBrowserStartupDetails(string panelId, string connection, string address) => Catalog.Format(nameof(DefinitionReviewBrowserStartupDetails), MessageArgument.Of(panelId), MessageArgument.Of(connection), MessageArgument.Of(address));
 
@@ -1112,7 +1112,7 @@ public static partial class ShellText
     /// <summary>Database connection — {name}</summary>
     public static string DefinitionReviewDatabaseHeading(string name) => Catalog.Format(nameof(DefinitionReviewDatabaseHeading), MessageArgument.Of(name));
 
-    /// <summary>The device-local confidential target is not imported. Choose this database connection again after opening the workspace. No stored database or SSH credential is accessed by this imported panel.</summary>
+    /// <summary>The device-local confidential target isn't imported. Choose this database connection again after opening the workspace. This imported panel doesn't access any stored database or SSH credentials.</summary>
     public static string DefinitionReviewDatabaseReconnectDetails => Catalog.Get(nameof(DefinitionReviewDatabaseReconnectDetails));
 
     /// <summary>Database reconnect required — {owner} / {panel}</summary>
@@ -1146,7 +1146,7 @@ public static partial class ShellText
     /// </summary>
     public static string DefinitionReviewKubernetesDetails(string context, string configuration) => Catalog.Format(nameof(DefinitionReviewKubernetesDetails), MessageArgument.Of(context), MessageArgument.Of(configuration));
 
-    /// <summary>Kubernetes connection - {name}</summary>
+    /// <summary>Kubernetes connection — {name}</summary>
     public static string DefinitionReviewKubernetesHeading(string name) => Catalog.Format(nameof(DefinitionReviewKubernetesHeading), MessageArgument.Of(name));
 
     /// <summary>managed configuration must be supplied</summary>
@@ -1216,7 +1216,7 @@ public static partial class ShellText
     /// <summary>Stored dependency metadata is corrupt.</summary>
     public static string DefinitionStoreDependenciesCorrupt => Catalog.Get(nameof(DefinitionStoreDependenciesCorrupt));
 
-    /// <summary>The graph save was canceled and rolled back.</summary>
+    /// <summary>Saving the layout and its related items was canceled and rolled back.</summary>
     public static string DefinitionStoreGraphSaveCanceled => Catalog.Get(nameof(DefinitionStoreGraphSaveCanceled));
 
     /// <summary>A saved item is damaged and can't be read.</summary>
@@ -1228,7 +1228,7 @@ public static partial class ShellText
     /// <summary>Asura couldn't save the layout. Try again.</summary>
     public static string DefinitionStoreLayoutSaveFailed => Catalog.Get(nameof(DefinitionStoreLayoutSaveFailed));
 
-    /// <summary>The layout cannot be serialized by this application version.</summary>
+    /// <summary>This version of Asura can't save this layout.</summary>
     public static string DefinitionStoreLayoutUnwritable => Catalog.Get(nameof(DefinitionStoreLayoutUnwritable));
 
     /// <summary>Loading was canceled.</summary>
@@ -1246,7 +1246,7 @@ public static partial class ShellText
     /// <summary>Asura couldn't save the change. Reopen it and try again.</summary>
     public static string DefinitionStoreSaveFailedReopen => Catalog.Get(nameof(DefinitionStoreSaveFailedReopen));
 
-    /// <summary>A reconciled screen cannot be serialized by this application version.</summary>
+    /// <summary>This version of Asura can't save one of the screens using this layout.</summary>
     public static string DefinitionStoreScreenUnwritable => Catalog.Get(nameof(DefinitionStoreScreenUnwritable));
 
     /// <summary>Asura can't store this kind of item.</summary>
@@ -1276,7 +1276,7 @@ public static partial class ShellText
     /// <summary>Its isolate and installed packages are kept; remove them with the platform runtime.</summary>
     public static string DeleteUndoIsolateKept => Catalog.Get(nameof(DeleteUndoIsolateKept));
 
-    /// <summary>No deletion is available to undo.</summary>
+    /// <summary>There's no deletion to undo.</summary>
     public static string DeleteUndoNothing => Catalog.Get(nameof(DeleteUndoNothing));
 
     /// <summary>Restoring “{name}” was canceled. Try again, or dismiss this undo.</summary>
@@ -1471,7 +1471,7 @@ public static partial class ShellText
     /// <summary>Asura couldn't finish saving recent history. Try again.</summary>
     public static string HistoryPersistenceFailed => Catalog.Get(nameof(HistoryPersistenceFailed));
 
-    /// <summary>Waiting for recent-session persistence was canceled.</summary>
+    /// <summary>Waiting to save recent sessions was canceled.</summary>
     public static string HistoryPersistenceWaitCanceled => Catalog.Get(nameof(HistoryPersistenceWaitCanceled));
 
     /// <summary>Asura session history</summary>
@@ -1558,7 +1558,7 @@ public static partial class ShellText
     /// <summary>Asura couldn't save the list of recent sessions. {reason}</summary>
     public static string HistorySaveListFailed(string reason) => Catalog.Format(nameof(HistorySaveListFailed), MessageArgument.Of(reason));
 
-    /// <summary>No retained sessions match ‘{query}’.</summary>
+    /// <summary>No retained sessions match “{query}”.</summary>
     public static string HistorySearchNoMatch(string query) => Catalog.Format(nameof(HistorySearchNoMatch), MessageArgument.Of(query));
 
     /// <summary>Connection</summary>
@@ -1642,7 +1642,7 @@ public static partial class ShellText
     /// <summary>{count, plural, other {Unsaved manifest edits in # Kubernetes panels will be lost.}}</summary>
     public static string KubernetesDiscardMessage(long count) => Catalog.Format(nameof(KubernetesDiscardMessage), MessageArgument.Of(count));
 
-    /// <summary>Discard Kubernetes manifest edits?</summary>
+    /// <summary>Discard Kubernetes Manifest Edits?</summary>
     public static string KubernetesDiscardTitle => Catalog.Get(nameof(KubernetesDiscardTitle));
 
     /// <summary>Add Connection…</summary>
@@ -1723,13 +1723,13 @@ public static partial class ShellText
     /// <summary>unlock Asura</summary>
     public static string LockBiometricReason => Catalog.Get(nameof(LockBiometricReason));
 
-    /// <summary>Create encrypted vault</summary>
+    /// <summary>Create Encrypted Vault</summary>
     public static string LockEnrollAction => Catalog.Get(nameof(LockEnrollAction));
 
     /// <summary>Protect your local vault</summary>
     public static string LockEnrollHeading => Catalog.Get(nameof(LockEnrollHeading));
 
-    /// <summary>Asura couldn’t reach {store}. Choose a passphrase of at least {length, number} characters to encrypt this workspace’s credentials. If you lose it, they cannot be recovered.</summary>
+    /// <summary>Asura couldn't reach {store}. Choose a passphrase of at least {length, number} characters to encrypt this workspace's credentials. If you lose it, they can't be recovered.</summary>
     public static string LockEnrollPrompt(string store, long length) => Catalog.Format(nameof(LockEnrollPrompt), MessageArgument.Of(store), MessageArgument.Of(length));
 
     /// <summary>Asura is locked</summary>
@@ -1753,7 +1753,7 @@ public static partial class ShellText
     /// <summary>Enter your PIN to continue.</summary>
     public static string LockPinPrompt => Catalog.Get(nameof(LockPinPrompt));
 
-    /// <summary>That PIN was refused.</summary>
+    /// <summary>That PIN wasn't accepted.</summary>
     public static string LockPinRefused => Catalog.Get(nameof(LockPinRefused));
 
     /// <summary>Repeat vault passphrase</summary>
@@ -1858,7 +1858,7 @@ public static partial class ShellText
     /// <summary>The new tab doesn't match the saved screen anymore, so the agent has no access. Choose the saved screen again.</summary>
     public static string MainAgentScreenMismatch => Catalog.Get(nameof(MainAgentScreenMismatch));
 
-    /// <summary>Choosing a saved screen gives the agent no access. Open it in a tab, review the tab, then allow the agent to use it.</summary>
+    /// <summary>Choosing a saved screen doesn't give the agent access. Open it in a tab, review the tab, then allow the agent to use it.</summary>
     public static string MainAgentScreenNoAccess => Catalog.Get(nameof(MainAgentScreenNoAccess));
 
     /// <summary>Opening the saved screen was canceled. The agent has no access.</summary>
@@ -2059,7 +2059,7 @@ public static partial class ShellText
     /// <summary>Docker support is unavailable in this build.</summary>
     public static string MainDockerUnavailable => Catalog.Get(nameof(MainDockerUnavailable));
 
-    /// <summary>Workspace environment recreation was canceled.</summary>
+    /// <summary>Recreating the workspace environment was canceled.</summary>
     public static string MainEnvironmentRecreateCanceled => Catalog.Get(nameof(MainEnvironmentRecreateCanceled));
 
     /// <summary>Asura couldn't set up the workspace again. Close the workspace and open it again.</summary>
@@ -2086,7 +2086,7 @@ public static partial class ShellText
     /// <summary>This Files panel has no hosted session to close.</summary>
     public static string MainFilesPanelNoSession => Catalog.Get(nameof(MainFilesPanelNoSession));
 
-    /// <summary>The saved connection this Git connection references no longer exists. Edit the Git connection and choose its SSH connection again.</summary>
+    /// <summary>The saved connection this Git connection uses no longer exists. Edit the Git connection and choose its SSH connection again.</summary>
     public static string MainGitHostConnectionMissing => Catalog.Get(nameof(MainGitHostConnectionMissing));
 
     /// <summary>A Git panel can use only a local or SSH connection.</summary>
@@ -2152,7 +2152,7 @@ public static partial class ShellText
     /// <summary>Cleanup uncertain</summary>
     public static string MainMcpCleanupUncertain => Catalog.Get(nameof(MainMcpCleanupUncertain));
 
-    /// <summary>A previous MCP process may still be alive. Restart Asura before retrying.</summary>
+    /// <summary>A previous MCP process may still be running. Restart Asura before trying again.</summary>
     public static string MainMcpCleanupUncertainDetail => Catalog.Get(nameof(MainMcpCleanupUncertainDetail));
 
     /// <summary>Credential missing</summary>
@@ -2350,7 +2350,7 @@ public static partial class ShellText
     /// <summary>The recovered terminal connection is no longer available. Repair or recreate the connection, then reopen the panel.</summary>
     public static string MainRecoveredTerminalUnavailable => Catalog.Get(nameof(MainRecoveredTerminalUnavailable));
 
-    /// <summary>Runtime recovery state contains an invalid target.</summary>
+    /// <summary>The recovery state contains an invalid target.</summary>
     public static string MainRecoveryInvalidTarget => Catalog.Get(nameof(MainRecoveryInvalidTarget));
 
     /// <summary>Asura couldn't reopen what was open before. Open your workspaces again from the sidebar.</summary>
@@ -2545,7 +2545,7 @@ public static partial class ShellText
     /// <summary>Open a workspace before opening a folder.</summary>
     public static string OpenFolderNoWorkspace => Catalog.Get(nameof(OpenFolderNoWorkspace));
 
-    /// <summary>{path} is not in a Git repository.</summary>
+    /// <summary>{path} isn't in a Git repository.</summary>
     public static string OpenFolderNotRepository(string path) => Catalog.Format(nameof(OpenFolderNotRepository), MessageArgument.Of(path));
 
     /// <summary>Close command palette</summary>
@@ -2560,7 +2560,7 @@ public static partial class ShellText
     /// <summary>Commands and launch targets</summary>
     public static string PaletteListName => Catalog.Get(nameof(PaletteListName));
 
-    /// <summary>No commands or launch targets match ‘{query}’.</summary>
+    /// <summary>No commands or launch targets match “{query}”.</summary>
     public static string PaletteNoMatch(string query) => Catalog.Format(nameof(PaletteNoMatch), MessageArgument.Of(query));
 
     /// <summary>No results</summary>
@@ -2617,7 +2617,7 @@ public static partial class ShellText
     /// <summary>The workspace changed before the panel could move. Try dragging it again.</summary>
     public static string PanelMoveChangedMeanwhile => Catalog.Get(nameof(PanelMoveChangedMeanwhile));
 
-    /// <summary>The panel couldn’t be moved to that tab. Try again.</summary>
+    /// <summary>Couldn't move the panel to that tab. Try again.</summary>
     public static string PanelMoveToTabFailed => Catalog.Get(nameof(PanelMoveToTabFailed));
 
     /// <summary>Move to Its Own Window</summary>
@@ -2791,7 +2791,7 @@ public static partial class ShellText
     /// <summary>Nothing was removed. Click Refresh to try again.</summary>
     public static string RecoveryLoadFailedBody => Catalog.Get(nameof(RecoveryLoadFailedBody));
 
-    /// <summary>Recovery snapshots couldn’t be loaded</summary>
+    /// <summary>Couldn't load recovery snapshots</summary>
     public static string RecoveryLoadFailedHeading => Catalog.Get(nameof(RecoveryLoadFailedHeading));
 
     /// <summary>This run’s own snapshot stays protected while earlier ones load.</summary>
@@ -2845,7 +2845,7 @@ public static partial class ShellText
     /// <summary>OpenVPN profile from {store}</summary>
     public static string RouteOpenVpnSummary(string store) => Catalog.Format(nameof(RouteOpenVpnSummary), MessageArgument.Of(store));
 
-    /// <summary>Remove the missing routes, then choose one that is available before saving.</summary>
+    /// <summary>Remove the missing routes, then choose an available route before saving.</summary>
     public static string RouteRemoveMissingFirst => Catalog.Get(nameof(RouteRemoveMissingFirst));
 
     /// <summary>Traffic connects directly.</summary>
@@ -2878,16 +2878,16 @@ public static partial class ShellText
     /// <summary>Asura doesn’t have permission to save there. Choose another folder.</summary>
     public static string SaveFailureNoPermission => Catalog.Get(nameof(SaveFailureNoPermission));
 
-    /// <summary>That location can’t be saved to. Choose a folder on this computer.</summary>
+    /// <summary>Asura can't save to that location. Choose a folder on this computer.</summary>
     public static string SaveFailureUnsupportedLocation => Catalog.Get(nameof(SaveFailureUnsupportedLocation));
 
-    /// <summary>The file couldn’t be written. Check that the disk has room, then try again.</summary>
+    /// <summary>Couldn't write the file. Check that the disk has room, then try again.</summary>
     public static string SaveFailureWriteFailed => Catalog.Get(nameof(SaveFailureWriteFailed));
 
     /// <summary>Clear search</summary>
     public static string SearchFieldClearName => Catalog.Get(nameof(SearchFieldClearName));
 
-    /// <summary>A session couldn’t be closed, so it’s still open. Try closing it again.</summary>
+    /// <summary>Couldn't close a session, so it's still open. Try closing it again.</summary>
     public static string SessionCloseFailed => Catalog.Get(nameof(SessionCloseFailed));
 
     /// <summary>A session still has work running, so it wasn’t closed. Close it again to confirm.</summary>
@@ -2929,7 +2929,7 @@ public static partial class ShellText
     /// <summary>Asura couldn’t read this local vault. Check the profile files or restore them from a backup, then reopen Asura.</summary>
     public static string StartupLocalVaultUnreadable => Catalog.Get(nameof(StartupLocalVaultUnreadable));
 
-    /// <summary>Asura could not be started to open the folder.</summary>
+    /// <summary>Couldn't start Asura to open the folder.</summary>
     public static string StartupOpenFolderFailed => Catalog.Get(nameof(StartupOpenFolderFailed));
 
     /// <summary>Open a separate recovery workspace</summary>
@@ -2938,7 +2938,7 @@ public static partial class ShellText
     /// <summary>Open Recovery Workspace</summary>
     public static string StartupOpenRecoveryButton => Catalog.Get(nameof(StartupOpenRecoveryButton));
 
-    /// <summary>Asura could not open this profile</summary>
+    /// <summary>Asura couldn't open this profile</summary>
     public static string StartupProfileFailedTitle => Catalog.Get(nameof(StartupProfileFailedTitle));
 
     /// <summary>Your saved profile is kept. You can try again or use a separate recovery workspace. Work done there is saved separately.</summary>
@@ -2950,22 +2950,22 @@ public static partial class ShellText
     /// <summary>Asura needs to recover</summary>
     public static string StartupRecoverTitle => Catalog.Get(nameof(StartupRecoverTitle));
 
-    /// <summary>Asura could not start another window. You can try again after checking available disk space and access to the app.</summary>
+    /// <summary>Asura couldn't start another window. Check available disk space and access to the app, then try again.</summary>
     public static string StartupRecoveryLaunchFailed => Catalog.Get(nameof(StartupRecoveryLaunchFailed));
 
     /// <summary>Recovery Workspace</summary>
     public static string StartupRecoveryWindowQualifier => Catalog.Get(nameof(StartupRecoveryWindowQualifier));
 
-    /// <summary>Saved data could not be opened. Your profile is kept. Try again or use a separate recovery workspace.</summary>
+    /// <summary>Couldn't open saved data. Your profile is kept. Try again or use a separate recovery workspace.</summary>
     public static string StartupSavedDataFailed => Catalog.Get(nameof(StartupSavedDataFailed));
 
-    /// <summary>The selected workspace could not be opened. Your saved data is kept.</summary>
+    /// <summary>Couldn't open the selected workspace. Your saved data is kept.</summary>
     public static string StartupSelectedWorkspaceFailedDetail => Catalog.Get(nameof(StartupSelectedWorkspaceFailedDetail));
 
     /// <summary>Try opening saved profile again</summary>
     public static string StartupTryAgainAutomationName => Catalog.Get(nameof(StartupTryAgainAutomationName));
 
-    /// <summary>The workspace could not be opened. Try again or use a separate recovery workspace.</summary>
+    /// <summary>Couldn't open the workspace. Try again or use a separate recovery workspace.</summary>
     public static string StartupWorkspaceFailed => Catalog.Get(nameof(StartupWorkspaceFailed));
 
     /// <summary>This workspace already has saved data. Restore its original secret store or local vault header, then reopen Asura.</summary>
@@ -3025,7 +3025,7 @@ public static partial class ShellText
     /// <summary>Sample the workspace color from the screen</summary>
     public static string SwatchPickerSampleWorkspaceColorName => Catalog.Get(nameof(SwatchPickerSampleWorkspaceColorName));
 
-    /// <summary>Drag to reorder. Middle-click closes. The context menu renames, changes the icon, moves, or closes the tab.</summary>
+    /// <summary>Drag to reorder, or middle-click to close. Open the context menu to rename, change the icon, move, or close the tab.</summary>
     public static string TabButtonHelp => Catalog.Get(nameof(TabButtonHelp));
 
     /// <summary>Closes this tab. A tab with running sessions asks first.</summary>
@@ -3070,7 +3070,7 @@ public static partial class ShellText
     /// <summary>Rename Tab…</summary>
     public static string TabMenuRename => Catalog.Get(nameof(TabMenuRename));
 
-    /// <summary>The tab couldn’t be moved there. Try again.</summary>
+    /// <summary>Couldn't move the tab there. Try again.</summary>
     public static string TabMoveFailed => Catalog.Get(nameof(TabMoveFailed));
 
     /// <summary>Asura couldn't move the tab to a new window. Try again.</summary>
@@ -3100,7 +3100,7 @@ public static partial class ShellText
     /// <summary>Unavailable while Reduce Transparency is on.</summary>
     public static string TerminalTranslucencyReducedTransparency => Catalog.Get(nameof(TerminalTranslucencyReducedTransparency));
 
-    /// <summary>Unavailable because this system does not offer window translucency.</summary>
+    /// <summary>Unavailable because this system doesn't support window translucency.</summary>
     public static string TerminalTranslucencyUnsupported => Catalog.Get(nameof(TerminalTranslucencyUnsupported));
 
     /// <summary>AI agent active in this workspace</summary>

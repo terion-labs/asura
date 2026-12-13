@@ -66,10 +66,10 @@
     <value>The Docker operation was canceled.</value>
   </data>
   <data name="EngineCommandFailed" xml:space="preserve">
-    <value>Docker could not complete this operation.</value>
+    <value>Docker couldn't complete this operation.</value>
   </data>
   <data name="EngineConnectFailed" xml:space="preserve">
-    <value>Asura could not connect to this target.</value>
+    <value>Asura couldn't connect to this target.</value>
   </data>
   <data name="EngineConnectedStatus" xml:space="preserve">
     <value>Docker engine connected · {name}</value>
@@ -93,13 +93,13 @@
     <value>The selected log slice exceeds the 16 MB display limit. Narrow the search or download the complete log.</value>
   </data>
   <data name="EngineNetworkNoFilesystem" xml:space="preserve">
-    <value>Docker networks do not have a filesystem.</value>
+    <value>Docker networks don't have a filesystem.</value>
   </data>
   <data name="EngineNoBrowseShell" xml:space="preserve">
     <value>This Docker resource has no supported POSIX shell for shallow filesystem browsing.</value>
   </data>
   <data name="EngineNoShell" xml:space="preserve">
-    <value>The container has none of the supported interactive shells: {shells}.</value>
+    <value>The container doesn't have any of the supported interactive shells: {shells}.</value>
     <comment>shells: a comma-separated list of shell paths, such as /bin/bash, /bin/sh.</comment>
   </data>
   <data name="EngineNotConnectedStatus" xml:space="preserve">
@@ -115,17 +115,17 @@
     <comment>Shown in place of the engine platform when it is not known yet.</comment>
   </data>
   <data name="EngineResponseUnreadable" xml:space="preserve">
-    <value>Docker returned a response Asura could not read.</value>
+    <value>Docker returned a response Asura couldn't read.</value>
   </data>
   <data name="EngineRunningStatus" xml:space="preserve">
     <value>{count, number} running · Docker {version}</value>
     <comment>count is how many containers run; version is the engine version.</comment>
   </data>
   <data name="EngineRuntimeUnavailable" xml:space="preserve">
-    <value>Docker is not installed in this environment, or its daemon is not running. Install or start Docker, then retry.</value>
+    <value>Docker isn't installed in this environment, or its daemon isn't running. Install or start Docker, then retry.</value>
   </data>
   <data name="EngineTimedOut" xml:space="preserve">
-    <value>Docker did not respond before the operation timed out.</value>
+    <value>Docker didn't respond before the operation timed out.</value>
   </data>
   <data name="EngineUnavailableStatus" xml:space="preserve">
     <value>Docker engine unavailable · {name}</value>
@@ -136,10 +136,10 @@
     <comment>Heading of the Docker engine details. version: the engine version, such as 27.1.1.</comment>
   </data>
   <data name="EngineVolumeNeedsImage" xml:space="preserve">
-    <value>Browsing a volume needs one local Docker image to mount it. Pull or build an image, then retry.</value>
+    <value>Browsing a volume needs a local Docker image to mount it. Pull or build an image, then retry.</value>
   </data>
   <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
-    <value>Browsing a volume needs one local image with a supported POSIX shell.</value>
+    <value>Browsing a volume needs a local image with a supported POSIX shell.</value>
   </data>
   <data name="ExpandStack" xml:space="preserve">
     <value>Expand {name}</value>
@@ -502,7 +502,7 @@
     <comment>stack is a Compose project name.</comment>
   </data>
   <data name="UnavailableBody" xml:space="preserve">
-    <value>Use Retry to request the current state.</value>
+    <value>Use Retry to check again.</value>
   </data>
   <data name="UnavailableHeading" xml:space="preserve">
     <value>Docker resources unavailable</value>

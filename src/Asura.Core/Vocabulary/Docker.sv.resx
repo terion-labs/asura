@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BlockIo" xml:space="preserve">
+    <value>Block-I/O</value>
+  </data>
+  <data name="ChooseViewTooltip" xml:space="preserve">
+    <value>Välj en vy</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Stäng Docker-panelen</value>
+  </data>
+  <data name="CollapseStack" xml:space="preserve">
+    <value>Fäll ihop {name}</value>
+  </data>
+  <data name="ConnectionLabel" xml:space="preserve">
+    <value>Anslutning · {name}</value>
+  </data>
+  <data name="ConnectionLocal" xml:space="preserve">
+    <value>Lokal</value>
+  </data>
+  <data name="ContainerActionDone" xml:space="preserve">
+    <value>{action, select, start {Container startad} stop {Container stoppad} restart {Container omstartad} pause {Container pausad} resume {Container återupptagen} other {Container uppdaterad}}</value>
+  </data>
+  <data name="ContainerActionFailed" xml:space="preserve">
+    <value>{action, select, start {Det gick inte att starta containern} stop {Det gick inte att stoppa containern} restart {Det gick inte att starta om containern} pause {Det gick inte att pausa containern} resume {Det gick inte att återuppta containern} other {Det gick inte att uppdatera containern}}</value>
+  </data>
+  <data name="ContainersNavName" xml:space="preserve">
+    <value>Containrar, {count, number}</value>
+  </data>
+  <data name="ContainersSection" xml:space="preserve">
+    <value>Containrar</value>
+  </data>
+  <data name="DownloadLogs" xml:space="preserve">
+    <value>Ladda ned alla containerloggar</value>
+  </data>
+  <data name="DownloadLogsNoSelection" xml:space="preserve">
+    <value>Välj en container innan du laddar ned loggar.</value>
+  </data>
+  <data name="EmptySectionBody" xml:space="preserve">
+    <value>Välj en annan resurstyp eller uppdatera motorn.</value>
+  </data>
+  <data name="EmptySectionHeading" xml:space="preserve">
+    <value>Inga resurser i det här avsnittet</value>
+  </data>
+  <data name="EngineCanceled" xml:space="preserve">
+    <value>Docker-åtgärden avbröts.</value>
+  </data>
+  <data name="EngineCommandFailed" xml:space="preserve">
+    <value>Docker kunde inte slutföra den här åtgärden.</value>
+  </data>
+  <data name="EngineConnectFailed" xml:space="preserve">
+    <value>Asura kunde inte ansluta till det här målet.</value>
+  </data>
+  <data name="EngineConnectedStatus" xml:space="preserve">
+    <value>Docker-motor ansluten · {name}</value>
+  </data>
+  <data name="EngineConnectingStatus" xml:space="preserve">
+    <value>Ansluter till Docker-motorn · {name}</value>
+  </data>
+  <data name="EngineConnectionUnsupported" xml:space="preserve">
+    <value>Docker-paneler stöder lokala anslutningar och SSH-anslutningar.</value>
+  </data>
+  <data name="EngineFileProbeInvalid" xml:space="preserve">
+    <value>Kontrollen av containerns filsystem returnerade ett ogiltigt svar.</value>
+  </data>
+  <data name="EngineHeading" xml:space="preserve">
+    <value>Motor</value>
+  </data>
+  <data name="EngineLogSliceTooLarge" xml:space="preserve">
+    <value>Den valda loggdelen överskrider visningsgränsen på 16 MB. Begränsa sökningen eller ladda ned hela loggen.</value>
+  </data>
+  <data name="EngineNetworkNoFilesystem" xml:space="preserve">
+    <value>Docker-nätverk har inget filsystem.</value>
+  </data>
+  <data name="EngineNoBrowseShell" xml:space="preserve">
+    <value>Den här Docker-resursen saknar ett POSIX-skal som stöds för ytlig bläddring i filsystemet.</value>
+  </data>
+  <data name="EngineNoShell" xml:space="preserve">
+    <value>Containern har inget av de interaktiva skal som stöds: {shells}.</value>
+  </data>
+  <data name="EngineNotConnectedStatus" xml:space="preserve">
+    <value>Docker-motor inte ansluten · {name}</value>
+  </data>
+  <data name="EngineOutputTooLarge" xml:space="preserve">
+    <value>Docker returnerade mer än {megabytes} MB data.</value>
+  </data>
+  <data name="EnginePlatformUnknown" xml:space="preserve">
+    <value>Docker-motor</value>
+  </data>
+  <data name="EngineResponseUnreadable" xml:space="preserve">
+    <value>Docker returnerade ett svar som Asura inte kunde läsa.</value>
+  </data>
+  <data name="EngineRunningStatus" xml:space="preserve">
+    <value>{count, number} körs · Docker {version}</value>
+  </data>
+  <data name="EngineRuntimeUnavailable" xml:space="preserve">
+    <value>Docker är inte installerat i den här miljön, eller så körs inte dess daemon. Installera eller starta Docker och försök igen.</value>
+  </data>
+  <data name="EngineTimedOut" xml:space="preserve">
+    <value>Docker svarade inte innan tidsgränsen för åtgärden löpte ut.</value>
+  </data>
+  <data name="EngineUnavailableStatus" xml:space="preserve">
+    <value>Docker-motor otillgänglig · {name}</value>
+  </data>
+  <data name="EngineVersionLabel" xml:space="preserve">
+    <value>Docker {version}</value>
+  </data>
+  <data name="EngineVolumeNeedsImage" xml:space="preserve">
+    <value>För att bläddra i en volym krävs en lokal Docker-avbildning för att montera den. Hämta eller bygg en avbildning och försök igen.</value>
+  </data>
+  <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
+    <value>För att bläddra i en volym krävs en lokal avbildning med ett POSIX-skal som stöds.</value>
+  </data>
+  <data name="ExpandStack" xml:space="preserve">
+    <value>Expandera {name}</value>
+  </data>
+  <data name="FilesBrowserTitle" xml:space="preserve">
+    <value>Filer i {name}</value>
+  </data>
+  <data name="FilesContinuationInvalid" xml:space="preserve">
+    <value>Fortsättningstoken för Docker-filen är ogiltig.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Den här platsen tillhör inte den valda Docker-resursen.</value>
+  </data>
+  <data name="FilesNeedResume" xml:space="preserve">
+    <value>Återuppta containern för att bläddra bland dess filer</value>
+  </data>
+  <data name="FilesNeedStart" xml:space="preserve">
+    <value>Starta containern för att bläddra bland dess filer</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Bläddring i Docker-resurser är skrivskyddad.</value>
+  </data>
+  <data name="FilesView" xml:space="preserve">
+    <value>Filer</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Följ</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Följ containerloggar</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Fortsätt visa nya loggrader när de kommer in</value>
+  </data>
+  <data name="ImagesNavName" xml:space="preserve">
+    <value>Avbildningar, {count, number}</value>
+  </data>
+  <data name="ImagesSection" xml:space="preserve">
+    <value>Avbildningar</value>
+  </data>
+  <data name="InfoView" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="InlineShellMessage" xml:space="preserve">
+    <value>Det här skalet stannar i Docker-panelen. Om du vill ha det bredvid annat arbete använder du ”Öppna skal i ny flik” i verktygsfältet.</value>
+  </data>
+  <data name="InspectCommand" xml:space="preserve">
+    <value>Kommando</value>
+  </data>
+  <data name="InspectCreated" xml:space="preserve">
+    <value>Skapad</value>
+  </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>Drivrutin</value>
+  </data>
+  <data name="InspectEntrypoint" xml:space="preserve">
+    <value>Startpunkt</value>
+  </data>
+  <data name="InspectFailedTitle" xml:space="preserve">
+    <value>Det gick inte att inspektera resursen</value>
+  </data>
+  <data name="InspectHostName" xml:space="preserve">
+    <value>Värdnamn</value>
+  </data>
+  <data name="InspectId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="InspectImage" xml:space="preserve">
+    <value>Avbildning</value>
+  </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>Internt</value>
+  </data>
+  <data name="InspectIpAddress" xml:space="preserve">
+    <value>IP-adress</value>
+  </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>Etiketter</value>
+  </data>
+  <data name="InspectMountPoint" xml:space="preserve">
+    <value>Monteringspunkt</value>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>Namn</value>
+  </data>
+  <data name="InspectNetworkMode" xml:space="preserve">
+    <value>Nätverksläge</value>
+  </data>
+  <data name="InspectOs" xml:space="preserve">
+    <value>OS</value>
+  </data>
+  <data name="InspectRunning" xml:space="preserve">
+    <value>Körs</value>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>Omfång</value>
+  </data>
+  <data name="InspectStarted" xml:space="preserve">
+    <value>Startad</value>
+  </data>
+  <data name="InspectState" xml:space="preserve">
+    <value>Tillstånd</value>
+  </data>
+  <data name="InspectSubnets" xml:space="preserve">
+    <value>Undernät</value>
+  </data>
+  <data name="InspectTimeNeverSet" xml:space="preserve">
+    <value>Aldrig</value>
+  </data>
+  <data name="InspectWorkingDirectory" xml:space="preserve">
+    <value>Arbetskatalog</value>
+  </data>
+  <data name="InstallDocker" xml:space="preserve">
+    <value>Installera Docker</value>
+  </data>
+  <data name="InstallGuideName" xml:space="preserve">
+    <value>Öppna installationsguiden för Docker</value>
+  </data>
+  <data name="LoadedRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Inga inlästa rader} one {# inläst rad} other {# inlästa rader}}</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Läser in Docker-resurser</value>
+  </data>
+  <data name="LogFileTypeName" xml:space="preserve">
+    <value>Containerloggar</value>
+  </data>
+  <data name="LogSearchContextLabel" xml:space="preserve">
+    <value>Kontext</value>
+  </data>
+  <data name="LogSearchContextName" xml:space="preserve">
+    <value>Kontextrader för sökning</value>
+  </data>
+  <data name="LogSearchTooltip" xml:space="preserve">
+    <value>Sök i den här containerns loggar på Docker-värden. Tryck på Retur för att söka.</value>
+  </data>
+  <data name="LogSearchWatermark" xml:space="preserve">
+    <value>Sök i den här containerns loggar</value>
+  </data>
+  <data name="LogsErrorTitle" xml:space="preserve">
+    <value>Docker-loggar</value>
+  </data>
+  <data name="LogsView" xml:space="preserve">
+    <value>Loggar</value>
+  </data>
+  <data name="MatchingRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Inga matchande rader} one {# matchande rad} other {# matchande rader}}</value>
+  </data>
+  <data name="NetworkIo" xml:space="preserve">
+    <value>Nätverks-I/O</value>
+  </data>
+  <data name="NetworksNavName" xml:space="preserve">
+    <value>Nätverk, {count, number}</value>
+  </data>
+  <data name="NetworksSection" xml:space="preserve">
+    <value>Nätverk</value>
+  </data>
+  <data name="NoLogRowsBody" xml:space="preserve">
+    <value>Den här containern har inga loggar för den aktuella vyn.</value>
+  </data>
+  <data name="NoLogRowsHeading" xml:space="preserve">
+    <value>Inga loggrader</value>
+  </data>
+  <data name="OpenShellInNewTab" xml:space="preserve">
+    <value>Öppna skal i ny flik</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Docker-panel</value>
+  </data>
+  <data name="PauseContainer" xml:space="preserve">
+    <value>Pausa container</value>
+  </data>
+  <data name="PauseStackName" xml:space="preserve">
+    <value>Pausa {stack}</value>
+  </data>
+  <data name="PauseStackTooltip" xml:space="preserve">
+    <value>Pausa de containrar som körs i {stack}</value>
+  </data>
+  <data name="ReadingResourcesBody" xml:space="preserve">
+    <value>Docker fungerar på samma sätt på den här datorn och över en sparad SSH-anslutning.</value>
+  </data>
+  <data name="ReadingResourcesHeading" xml:space="preserve">
+    <value>Läser Docker-resurser…</value>
+  </data>
+  <data name="RefreshResources" xml:space="preserve">
+    <value>Uppdatera Docker-resurser</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Inga resurser} one {# resurs} other {# resurser}}</value>
+  </data>
+  <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
+    <value>{count, plural, =0 {Inga resurser} one {# resurs} other {# resurser}} · Läser in storlekar…</value>
+  </data>
+  <data name="ResourceTypesName" xml:space="preserve">
+    <value>Resurstyper för Docker</value>
+  </data>
+  <data name="ResourceViewName" xml:space="preserve">
+    <value>Resursvy</value>
+  </data>
+  <data name="RestartContainer" xml:space="preserve">
+    <value>Starta om container</value>
+  </data>
+  <data name="RestartStackName" xml:space="preserve">
+    <value>Starta om {stack}</value>
+  </data>
+  <data name="RestartStackTooltip" xml:space="preserve">
+    <value>Starta om de containrar som körs i {stack}</value>
+  </data>
+  <data name="ResumeContainer" xml:space="preserve">
+    <value>Återuppta container</value>
+  </data>
+  <data name="ResumeStackName" xml:space="preserve">
+    <value>Återuppta {stack}</value>
+  </data>
+  <data name="ResumeStackTooltip" xml:space="preserve">
+    <value>Återuppta de pausade containrarna i {stack}</value>
+  </data>
+  <data name="RunningContainerCount" xml:space="preserve">
+    <value>{count, number} körs</value>
+  </data>
+  <data name="SaveLogsDialogTitle" xml:space="preserve">
+    <value>Spara containerloggar</value>
+  </data>
+  <data name="SectionListName" xml:space="preserve">
+    <value>{section, select, Containers {Docker-containrar} Images {Docker-avbildningar} Volumes {Docker-volymer} Networks {Docker-nätverk} other {Docker}}</value>
+  </data>
+  <data name="ShellFindingMessage" xml:space="preserve">
+    <value>Kontrollerar vanliga sökvägar för interaktiva skal i den här containern.</value>
+  </data>
+  <data name="ShellFindingTitle" xml:space="preserve">
+    <value>Söker efter ett containerskal…</value>
+  </data>
+  <data name="ShellNeedsResume" xml:space="preserve">
+    <value>Återuppta containern för att öppna ett skal</value>
+  </data>
+  <data name="ShellNeedsStart" xml:space="preserve">
+    <value>Starta containern för att öppna ett skal</value>
+  </data>
+  <data name="ShellNotFoundTitle" xml:space="preserve">
+    <value>Inget interaktivt skal hittades</value>
+  </data>
+  <data name="ShellNotRunningMessage" xml:space="preserve">
+    <value>Starta den här containern för att öppna ett skal i den.</value>
+  </data>
+  <data name="ShellNotRunningTitle" xml:space="preserve">
+    <value>Containern körs inte</value>
+  </data>
+  <data name="ShellOpeningTitle" xml:space="preserve">
+    <value>Öppnar containerskal…</value>
+  </data>
+  <data name="ShellUnavailableTitle" xml:space="preserve">
+    <value>Containerskal otillgängligt</value>
+  </data>
+  <data name="ShellView" xml:space="preserve">
+    <value>Skal</value>
+  </data>
+  <data name="StackActionDone" xml:space="preserve">
+    <value>{action, select, start {{stack} startad · {count, plural, one {# container} other {# containrar}}} stop {{stack} stoppad · {count, plural, one {# container} other {# containrar}}} restart {{stack} omstartad · {count, plural, one {# container} other {# containrar}}} pause {{stack} pausad · {count, plural, one {# container} other {# containrar}}} resume {{stack} återupptagen · {count, plural, one {# container} other {# containrar}}} other {{stack} uppdaterad · {count, plural, one {# container} other {# containrar}}}}</value>
+  </data>
+  <data name="StackActionFailed" xml:space="preserve">
+    <value>{action, select, start {Det gick inte att starta alla containrar i {stack}} stop {Det gick inte att stoppa alla containrar i {stack}} restart {Det gick inte att starta om alla containrar i {stack}} pause {Det gick inte att pausa alla containrar i {stack}} resume {Det gick inte att återuppta alla containrar i {stack}} other {Det gick inte att uppdatera alla containrar i {stack}}}</value>
+  </data>
+  <data name="StackRunningSummary" xml:space="preserve">
+    <value>{running, number}/{count, number} körs</value>
+  </data>
+  <data name="StackStandaloneContainers" xml:space="preserve">
+    <value>Fristående containrar</value>
+  </data>
+  <data name="StackStoppedSummary" xml:space="preserve">
+    <value>{count, number} stoppade</value>
+  </data>
+  <data name="StartContainer" xml:space="preserve">
+    <value>Starta container</value>
+  </data>
+  <data name="StartStackName" xml:space="preserve">
+    <value>Starta {stack}</value>
+  </data>
+  <data name="StartStackTooltip" xml:space="preserve">
+    <value>Starta alla containrar i {stack}</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Ansluter till Docker…</value>
+  </data>
+  <data name="StatusRetryAvailable" xml:space="preserve">
+    <value>Nytt försök tillgängligt</value>
+  </data>
+  <data name="StopContainer" xml:space="preserve">
+    <value>Stoppa container</value>
+  </data>
+  <data name="StopStackName" xml:space="preserve">
+    <value>Stoppa {stack}</value>
+  </data>
+  <data name="StopStackTooltip" xml:space="preserve">
+    <value>Stoppa alla containrar i {stack}</value>
+  </data>
+  <data name="UnavailableBody" xml:space="preserve">
+    <value>Använd Försök igen för att kontrollera på nytt.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Docker-resurser otillgängliga</value>
+  </data>
+  <data name="UnavailableTitle" xml:space="preserve">
+    <value>Docker otillgängligt</value>
+  </data>
+  <data name="VolumesNavName" xml:space="preserve">
+    <value>Volymer, {count, number}</value>
+  </data>
+  <data name="VolumesSection" xml:space="preserve">
+    <value>Volymer</value>
+  </data>
+</root>

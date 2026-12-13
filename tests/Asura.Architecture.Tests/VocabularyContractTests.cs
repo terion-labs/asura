@@ -1,4 +1,6 @@
+using System.Globalization;
 using System.Xml.Linq;
+using Asura.Application.Localization;
 using Asura.Core.Vocabulary;
 using Asura.Vocabulary;
 
@@ -48,6 +50,18 @@ public sealed class VocabularyContractTests
         // Keys, placeholder names, and translations against English.
         errors.AddRange(VocabularyGenerator.Generate(VocabularyDirectory).Errors);
         Assert.True(errors.Count == 0, string.Join('\n', errors.Distinct(StringComparer.Ordinal)));
+    }
+
+    [Fact]
+    public void Every_shipped_language_has_an_explicit_cldr_plural_rule()
+    {
+        foreach (var language in LocaleResolution.ShippedLanguages(productionBuild: true))
+        {
+            var culture = CultureInfo.GetCultureInfo(language);
+            Assert.True(
+                PluralRules.HasRule(culture),
+                $"Shipped language '{language}' has no CLDR plural rule registered in PluralRules.");
+        }
     }
 
     [Fact]

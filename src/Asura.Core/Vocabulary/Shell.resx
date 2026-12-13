@@ -48,7 +48,7 @@
     <value>The active panel doesn’t accept terminal input.</value>
   </data>
   <data name="ActivePanelNotTerminalShort" xml:space="preserve">
-    <value>The active panel is not a terminal.</value>
+    <value>The active panel isn't a terminal.</value>
   </data>
   <data name="AddPanelNoTab" xml:space="preserve">
     <value>Open a workspace tab before adding a panel.</value>
@@ -135,7 +135,7 @@
     <comment>Spoken status of a chart. {latest}, {lowest} and {highest} are samples with their unit. {trend}: whether the values are rising, falling or steady.</comment>
   </data>
   <data name="CliInstallFailedReason" xml:space="preserve">
-    <value>The command line tool could not be installed: {reason}</value>
+    <value>Couldn't install the command line tool: {reason}</value>
     <comment>Command line tool install problem; {reason} is a system error message.</comment>
   </data>
   <data name="CliInstallFailedTitle" xml:space="preserve">
@@ -145,7 +145,7 @@
     <value>The command line tool can be installed only from the Asura app on a Mac.</value>
   </data>
   <data name="CliInstallNeedsAdministrator" xml:space="preserve">
-    <value>The command line tool was not installed. An administrator's permission is needed to write to /usr/local/bin.</value>
+    <value>The command line tool wasn't installed. Administrator permission is needed to write to /usr/local/bin.</value>
     <comment>Command line tool install problem.</comment>
   </data>
   <data name="CliInstalledDetail" xml:space="preserve">
@@ -171,7 +171,7 @@
     <value>A session still needs your confirmation before it can close.</value>
   </data>
   <data name="ClosedTabNone" xml:space="preserve">
-    <value>There is no closed tab to reopen in this workspace.</value>
+    <value>There's no closed tab to reopen in this workspace.</value>
   </data>
   <data name="CodeEditorSqlDiagnosticsName" xml:space="preserve">
     <value>SQL diagnostics</value>
@@ -325,7 +325,7 @@
     <comment>tab: the open tab's name.</comment>
   </data>
   <data name="ConfirmAgentTabNotice" xml:space="preserve">
-    <value>Only this open tab is allowed. The saved screen allows nothing by itself, and later edits to it can’t point this permission at another tab.</value>
+    <value>Only this open tab is allowed. The saved screen doesn't grant permission on its own, and later edits to it can't point this permission at another tab.</value>
   </data>
   <data name="ConfirmApplyAndPruneButton" xml:space="preserve">
     <value>Apply and Prune</value>
@@ -403,7 +403,7 @@
     <comment>files: a file count such as "12 files"; size: a formatted size such as "4.2 MB".</comment>
   </data>
   <data name="ConfirmClearArtifactNotice" xml:space="preserve">
-    <value>Saved workspaces, screens, and connections, secrets, history, recovery snapshots, terminal content, data the system manages, and active sessions aren’t affected.</value>
+    <value>Saved workspaces, screens, connections, secrets, history, recovery snapshots, terminal content, system-managed data, and active sessions aren't affected.</value>
   </data>
   <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
     <value>Confirm clear Asura app-managed cache</value>
@@ -465,7 +465,7 @@
     <comment>Detail of the confirmation before deleting a saved item such as a browser profile or a route. name: the item’s name.</comment>
   </data>
   <data name="ConfirmDefinitionDeleteNotice" xml:space="preserve">
-    <value>Anything still in use elsewhere is kept and isn’t deleted.</value>
+    <value>Anything still in use elsewhere is kept.</value>
     <comment>Notice under the confirmation before deleting a saved item such as a browser profile or a route.</comment>
   </data>
   <data name="ConfirmDeleteAccessibleName" xml:space="preserve">
@@ -587,7 +587,7 @@
     <comment>source: the branch being merged; target: the current branch.</comment>
   </data>
   <data name="ConfirmGitMergeNotice" xml:space="preserve">
-    <value>Conflicting files stay in the working set marked as conflicts until they are resolved and committed.</value>
+    <value>Conflicting files stay in the working set marked as conflicts until they're resolved and committed.</value>
   </data>
   <data name="ConfirmGitPushAccessibleName" xml:space="preserve">
     <value>Confirm push branch</value>
@@ -732,7 +732,7 @@
     <comment>workspace: the workspace name.</comment>
   </data>
   <data name="ConfirmRecreateEnvironmentNotice" xml:space="preserve">
-    <value>Installed packages and guest-only files will be permanently removed. Host-mounted files are not removed.</value>
+    <value>Installed packages and guest-only files will be permanently removed. Host-mounted files aren't removed.</value>
   </data>
   <data name="ConfirmSaveChangesAccessibleName" xml:space="preserve">
     <value>Save changes</value>
@@ -789,7 +789,7 @@
     <value>All connections and local terminals running in this workspace will stop. The workspace reopens with its saved settings.</value>
   </data>
   <data name="ConfirmWorkspaceRestartNoticeRebuild" xml:space="preserve">
-    <value>All workspace connections will stop. Changing the runtime image removes installed packages and guest-only files before the workspace reopens. Host-mounted files are not removed.</value>
+    <value>All workspace connections will stop. Changing the runtime image removes installed packages and guest-only files before the workspace reopens. Host-mounted files aren't removed.</value>
   </data>
   <data name="ConfirmationDefaultDetail" xml:space="preserve">
     <value>This action needs a second look before it runs.</value>
@@ -808,7 +808,7 @@
     <comment>{name} is the table or object open in the database panel.</comment>
   </data>
   <data name="DatabaseDiscardTitle" xml:space="preserve">
-    <value>Discard database changes?</value>
+    <value>Discard Database Changes?</value>
   </data>
   <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
     <value>The imported AI provider was disabled and its API-key or OAuth binding was detached. Review its endpoint, model, capabilities, and authentication in Settings before enabling it.</value>
@@ -831,7 +831,7 @@
     <comment>Import error.</comment>
   </data>
   <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
-    <value>This workspace contains device-local database sessions. Their confidential targets and credentials are not imported; choose those database connections again after opening it.</value>
+    <value>This workspace contains device-local database sessions. Their confidential targets and credentials aren't imported; choose those database connections again after opening it.</value>
     <comment>Import notice.</comment>
   </data>
   <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
@@ -863,7 +863,7 @@
     <comment>Import notice.</comment>
   </data>
   <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
-    <value>A legacy database target cannot be checked for safe export. Open and reconnect that panel before exporting; no export was created.</value>
+    <value>A legacy database target can't be checked for safe export. Open and reconnect that panel before exporting; no export was created.</value>
     <comment>Export error for an older database panel whose connection target can't be checked for secrets.</comment>
   </data>
   <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
@@ -1020,7 +1020,7 @@
     <comment>Error when saving an item in Settings. {item} is a saved item named by kind and name, such as “the screen “Ops”” or “a screen”; {reason} is a second sentence that says what is wrong with it.</comment>
   </data>
   <data name="DefinitionImportBadLayout" xml:space="preserve">
-    <value>The selected file contains a layout that is too large or damaged.</value>
+    <value>The selected file contains a layout that's too large or damaged.</value>
   </data>
   <data name="DefinitionImportBadLocation" xml:space="preserve">
     <value>Asura can't open that location. Choose another file.</value>
@@ -1213,7 +1213,7 @@
     <comment>Kind of saved item (connection, screen, AI provider, …) named in Settings errors about saved items; with its indefinite article, at the start of a sentence.</comment>
   </data>
   <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
-    <value>YOLO is run-local and cannot be persisted in a saved agent policy.</value>
+    <value>YOLO mode only applies to a single run and can't be saved in an agent policy.</value>
     <comment>YOLO is the agent mode that runs every action without asking; it lasts for one run only.</comment>
   </data>
   <data name="DefinitionReviewAuthenticationAgent" xml:space="preserve">
@@ -1243,7 +1243,7 @@
   <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
     <value>Panel: {panelId}; connection: {connection}
 Destination: {address}
-Opening this workspace or screen loads this address automatically, including in background tabs before they are selected.</value>
+Opening this workspace or screen loads this address automatically, including in background tabs before they're selected.</value>
     <comment>Import review (the list of commands and connections an import adds, shown before importing): details; {panelId} is the panel's internal ID; {connection} is a connection's internal ID or “local”; {address} is a web address.</comment>
   </data>
   <data name="DefinitionReviewBrowserStartupHeading" xml:space="preserve">
@@ -1280,7 +1280,7 @@ Opening this panel connects automatically; integrated authentication may use thi
     <comment>Import review (the list of commands and connections an import adds, shown before importing): heading; {name} is the database connection's name.</comment>
   </data>
   <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
-    <value>The device-local confidential target is not imported. Choose this database connection again after opening the workspace. No stored database or SSH credential is accessed by this imported panel.</value>
+    <value>The device-local confidential target isn't imported. Choose this database connection again after opening the workspace. This imported panel doesn't access any stored database or SSH credentials.</value>
     <comment>Import review (the list of commands and connections an import adds, shown before importing): details.</comment>
   </data>
   <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
@@ -1322,7 +1322,7 @@ Imported profiles remain disabled. Review credential executables and local file 
     <comment>Import review (the list of commands and connections an import adds, shown before importing): details; {context} is the kubeconfig context; {configuration} is the kubeconfig path, or the text “managed configuration must be supplied”.</comment>
   </data>
   <data name="DefinitionReviewKubernetesHeading" xml:space="preserve">
-    <value>Kubernetes connection - {name}</value>
+    <value>Kubernetes connection — {name}</value>
     <comment>Import review (the list of commands and connections an import adds, shown before importing): heading; {name} is the Kubernetes connection's name.</comment>
   </data>
   <data name="DefinitionReviewKubernetesManagedConfiguration" xml:space="preserve">
@@ -1412,7 +1412,7 @@ Automatically runs:
     <comment>Error from saved settings when the record of which items use which is damaged.</comment>
   </data>
   <data name="DefinitionStoreGraphSaveCanceled" xml:space="preserve">
-    <value>The graph save was canceled and rolled back.</value>
+    <value>Saving the layout and its related items was canceled and rolled back.</value>
     <comment>Error when saving a layout together with the screens and workspaces that use it.</comment>
   </data>
   <data name="DefinitionStoreItemDamaged" xml:space="preserve">
@@ -1426,7 +1426,7 @@ Automatically runs:
     <value>Asura couldn't save the layout. Try again.</value>
   </data>
   <data name="DefinitionStoreLayoutUnwritable" xml:space="preserve">
-    <value>The layout cannot be serialized by this application version.</value>
+    <value>This version of Asura can't save this layout.</value>
     <comment>Error when saving a layout in a format this version can't write.</comment>
   </data>
   <data name="DefinitionStoreLoadCanceled" xml:space="preserve">
@@ -1449,7 +1449,7 @@ Automatically runs:
     <comment>Error from saved settings.</comment>
   </data>
   <data name="DefinitionStoreScreenUnwritable" xml:space="preserve">
-    <value>A reconciled screen cannot be serialized by this application version.</value>
+    <value>This version of Asura can't save one of the screens using this layout.</value>
     <comment>Error when saving a layout whose screens this version can't write.</comment>
   </data>
   <data name="DefinitionStoreUnsupportedKind" xml:space="preserve">
@@ -1486,7 +1486,7 @@ Automatically runs:
     <comment>"Its" is the deleted workspace.</comment>
   </data>
   <data name="DeleteUndoNothing" xml:space="preserve">
-    <value>No deletion is available to undo.</value>
+    <value>There's no deletion to undo.</value>
   </data>
   <data name="DeleteUndoRestoreCanceled" xml:space="preserve">
     <value>Restoring “{name}” was canceled. Try again, or dismiss this undo.</value>
@@ -1702,7 +1702,7 @@ Automatically runs:
     <value>Asura couldn't finish saving recent history. Try again.</value>
   </data>
   <data name="HistoryPersistenceWaitCanceled" xml:space="preserve">
-    <value>Waiting for recent-session persistence was canceled.</value>
+    <value>Waiting to save recent sessions was canceled.</value>
   </data>
   <data name="HistoryPickerFileType" xml:space="preserve">
     <value>Asura session history</value>
@@ -1802,7 +1802,7 @@ Automatically runs:
     <comment>{reason} is a sentence that says what went wrong.</comment>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
-    <value>No retained sessions match ‘{query}’.</value>
+    <value>No retained sessions match “{query}”.</value>
     <comment>{query} is the filter text.</comment>
   </data>
   <data name="HistorySourceConnection" xml:space="preserve">
@@ -1898,7 +1898,7 @@ Automatically runs:
     <comment>{count} is how many Kubernetes panels have unsaved edits.</comment>
   </data>
   <data name="KubernetesDiscardTitle" xml:space="preserve">
-    <value>Discard Kubernetes manifest edits?</value>
+    <value>Discard Kubernetes Manifest Edits?</value>
   </data>
   <data name="LauncherAddConnection" xml:space="preserve">
     <value>Add Connection…</value>
@@ -1985,13 +1985,13 @@ Automatically runs:
     <comment>Reason the system shows in the biometric prompt, after the app name: "Asura is trying to unlock Asura".</comment>
   </data>
   <data name="LockEnrollAction" xml:space="preserve">
-    <value>Create encrypted vault</value>
+    <value>Create Encrypted Vault</value>
   </data>
   <data name="LockEnrollHeading" xml:space="preserve">
     <value>Protect your local vault</value>
   </data>
   <data name="LockEnrollPrompt" xml:space="preserve">
-    <value>Asura couldn’t reach {store}. Choose a passphrase of at least {length, number} characters to encrypt this workspace’s credentials. If you lose it, they cannot be recovered.</value>
+    <value>Asura couldn't reach {store}. Choose a passphrase of at least {length, number} characters to encrypt this workspace's credentials. If you lose it, they can't be recovered.</value>
     <comment>{store} names the system credential store, such as "the macOS Keychain"; {length} is the minimum passphrase length.</comment>
   </data>
   <data name="LockHeading" xml:space="preserve">
@@ -2016,7 +2016,7 @@ Automatically runs:
     <value>Enter your PIN to continue.</value>
   </data>
   <data name="LockPinRefused" xml:space="preserve">
-    <value>That PIN was refused.</value>
+    <value>That PIN wasn't accepted.</value>
   </data>
   <data name="LockRepeatPassphraseName" xml:space="preserve">
     <value>Repeat vault passphrase</value>
@@ -2139,7 +2139,7 @@ Automatically runs:
     <value>The new tab doesn't match the saved screen anymore, so the agent has no access. Choose the saved screen again.</value>
   </data>
   <data name="MainAgentScreenNoAccess" xml:space="preserve">
-    <value>Choosing a saved screen gives the agent no access. Open it in a tab, review the tab, then allow the agent to use it.</value>
+    <value>Choosing a saved screen doesn't give the agent access. Open it in a tab, review the tab, then allow the agent to use it.</value>
   </data>
   <data name="MainAgentScreenOpenCanceled" xml:space="preserve">
     <value>Opening the saved screen was canceled. The agent has no access.</value>
@@ -2359,7 +2359,7 @@ Automatically runs:
     <value>Docker support is unavailable in this build.</value>
   </data>
   <data name="MainEnvironmentRecreateCanceled" xml:space="preserve">
-    <value>Workspace environment recreation was canceled.</value>
+    <value>Recreating the workspace environment was canceled.</value>
   </data>
   <data name="MainEnvironmentRecreateFailed" xml:space="preserve">
     <value>Asura couldn't set up the workspace again. Close the workspace and open it again.</value>
@@ -2387,7 +2387,7 @@ Automatically runs:
     <value>This Files panel has no hosted session to close.</value>
   </data>
   <data name="MainGitHostConnectionMissing" xml:space="preserve">
-    <value>The saved connection this Git connection references no longer exists. Edit the Git connection and choose its SSH connection again.</value>
+    <value>The saved connection this Git connection uses no longer exists. Edit the Git connection and choose its SSH connection again.</value>
   </data>
   <data name="MainGitNeedsLocalOrSsh" xml:space="preserve">
     <value>A Git panel can use only a local or SSH connection.</value>
@@ -2457,7 +2457,7 @@ Automatically runs:
     <comment>Status of an MCP server whose previous process may still be running.</comment>
   </data>
   <data name="MainMcpCleanupUncertainDetail" xml:space="preserve">
-    <value>A previous MCP process may still be alive. Restart Asura before retrying.</value>
+    <value>A previous MCP process may still be running. Restart Asura before trying again.</value>
   </data>
   <data name="MainMcpCredentialMissing" xml:space="preserve">
     <value>Credential missing</value>
@@ -2683,7 +2683,7 @@ Automatically runs:
     <value>The recovered terminal connection is no longer available. Repair or recreate the connection, then reopen the panel.</value>
   </data>
   <data name="MainRecoveryInvalidTarget" xml:space="preserve">
-    <value>Runtime recovery state contains an invalid target.</value>
+    <value>The recovery state contains an invalid target.</value>
   </data>
   <data name="MainRecoveryReopenFailed" xml:space="preserve">
     <value>Asura couldn't reopen what was open before. Open your workspaces again from the sidebar.</value>
@@ -2916,7 +2916,7 @@ Automatically runs:
     <value>Open a workspace before opening a folder.</value>
   </data>
   <data name="OpenFolderNotRepository" xml:space="preserve">
-    <value>{path} is not in a Git repository.</value>
+    <value>{path} isn't in a Git repository.</value>
     <comment>{path} is a folder path.</comment>
   </data>
   <data name="PaletteCloseName" xml:space="preserve">
@@ -2933,7 +2933,7 @@ Automatically runs:
     <value>Commands and launch targets</value>
   </data>
   <data name="PaletteNoMatch" xml:space="preserve">
-    <value>No commands or launch targets match ‘{query}’.</value>
+    <value>No commands or launch targets match “{query}”.</value>
     <comment>{query} is the search text.</comment>
   </data>
   <data name="PaletteNoResults" xml:space="preserve">
@@ -2995,7 +2995,7 @@ Automatically runs:
     <value>The workspace changed before the panel could move. Try dragging it again.</value>
   </data>
   <data name="PanelMoveToTabFailed" xml:space="preserve">
-    <value>The panel couldn’t be moved to that tab. Try again.</value>
+    <value>Couldn't move the panel to that tab. Try again.</value>
   </data>
   <data name="PanelPopOutMenuItem" xml:space="preserve">
     <value>Move to Its Own Window</value>
@@ -3190,7 +3190,7 @@ Automatically runs:
     <value>Nothing was removed. Click Refresh to try again.</value>
   </data>
   <data name="RecoveryLoadFailedHeading" xml:space="preserve">
-    <value>Recovery snapshots couldn’t be loaded</value>
+    <value>Couldn't load recovery snapshots</value>
   </data>
   <data name="RecoveryLoadingBody" xml:space="preserve">
     <value>This run’s own snapshot stays protected while earlier ones load.</value>
@@ -3253,7 +3253,7 @@ Automatically runs:
     <comment>{store} names the system credential store, such as "the macOS Keychain".</comment>
   </data>
   <data name="RouteRemoveMissingFirst" xml:space="preserve">
-    <value>Remove the missing routes, then choose one that is available before saving.</value>
+    <value>Remove the missing routes, then choose an available route before saving.</value>
   </data>
   <data name="RouteSummaryDirect" xml:space="preserve">
     <value>Traffic connects directly.</value>
@@ -3293,16 +3293,16 @@ Automatically runs:
     <value>Asura doesn’t have permission to save there. Choose another folder.</value>
   </data>
   <data name="SaveFailureUnsupportedLocation" xml:space="preserve">
-    <value>That location can’t be saved to. Choose a folder on this computer.</value>
+    <value>Asura can't save to that location. Choose a folder on this computer.</value>
   </data>
   <data name="SaveFailureWriteFailed" xml:space="preserve">
-    <value>The file couldn’t be written. Check that the disk has room, then try again.</value>
+    <value>Couldn't write the file. Check that the disk has room, then try again.</value>
   </data>
   <data name="SearchFieldClearName" xml:space="preserve">
     <value>Clear search</value>
   </data>
   <data name="SessionCloseFailed" xml:space="preserve">
-    <value>A session couldn’t be closed, so it’s still open. Try closing it again.</value>
+    <value>Couldn't close a session, so it's still open. Try closing it again.</value>
   </data>
   <data name="SessionCloseNeedsConfirmation" xml:space="preserve">
     <value>A session still has work running, so it wasn’t closed. Close it again to confirm.</value>
@@ -3355,7 +3355,7 @@ Automatically runs:
     <comment>Startup failure alert message.</comment>
   </data>
   <data name="StartupOpenFolderFailed" xml:space="preserve">
-    <value>Asura could not be started to open the folder.</value>
+    <value>Couldn't start Asura to open the folder.</value>
     <comment>Startup failure alert message.</comment>
   </data>
   <data name="StartupOpenRecoveryAutomationName" xml:space="preserve">
@@ -3367,7 +3367,7 @@ Automatically runs:
     <comment>Startup failure alert button.</comment>
   </data>
   <data name="StartupProfileFailedTitle" xml:space="preserve">
-    <value>Asura could not open this profile</value>
+    <value>Asura couldn't open this profile</value>
     <comment>Startup failure alert title.</comment>
   </data>
   <data name="StartupProfileKeptDetail" xml:space="preserve">
@@ -3383,7 +3383,7 @@ Automatically runs:
     <comment>Startup failure alert title.</comment>
   </data>
   <data name="StartupRecoveryLaunchFailed" xml:space="preserve">
-    <value>Asura could not start another window. You can try again after checking available disk space and access to the app.</value>
+    <value>Asura couldn't start another window. Check available disk space and access to the app, then try again.</value>
     <comment>Startup failure alert message.</comment>
   </data>
   <data name="StartupRecoveryWindowQualifier" xml:space="preserve">
@@ -3391,11 +3391,11 @@ Automatically runs:
     <comment>Added to window titles of a recovery workspace.</comment>
   </data>
   <data name="StartupSavedDataFailed" xml:space="preserve">
-    <value>Saved data could not be opened. Your profile is kept. Try again or use a separate recovery workspace.</value>
+    <value>Couldn't open saved data. Your profile is kept. Try again or use a separate recovery workspace.</value>
     <comment>Startup failure alert message.</comment>
   </data>
   <data name="StartupSelectedWorkspaceFailedDetail" xml:space="preserve">
-    <value>The selected workspace could not be opened. Your saved data is kept.</value>
+    <value>Couldn't open the selected workspace. Your saved data is kept.</value>
     <comment>Startup failure alert message.</comment>
   </data>
   <data name="StartupTryAgainAutomationName" xml:space="preserve">
@@ -3403,7 +3403,7 @@ Automatically runs:
     <comment>Accessible name of the Try Again button.</comment>
   </data>
   <data name="StartupWorkspaceFailed" xml:space="preserve">
-    <value>The workspace could not be opened. Try again or use a separate recovery workspace.</value>
+    <value>Couldn't open the workspace. Try again or use a separate recovery workspace.</value>
     <comment>Startup failure alert message.</comment>
   </data>
   <data name="StartupWorkspaceHasSavedData" xml:space="preserve">
@@ -3481,7 +3481,7 @@ Automatically runs:
     <comment>Accessibility name of the eyedropper button beside the workspace color swatches.</comment>
   </data>
   <data name="TabButtonHelp" xml:space="preserve">
-    <value>Drag to reorder. Middle-click closes. The context menu renames, changes the icon, moves, or closes the tab.</value>
+    <value>Drag to reorder, or middle-click to close. Open the context menu to rename, change the icon, move, or close the tab.</value>
   </data>
   <data name="TabCloseButtonHelp" xml:space="preserve">
     <value>Closes this tab. A tab with running sessions asks first.</value>
@@ -3531,7 +3531,7 @@ Automatically runs:
     <value>Rename Tab…</value>
   </data>
   <data name="TabMoveFailed" xml:space="preserve">
-    <value>The tab couldn’t be moved there. Try again.</value>
+    <value>Couldn't move the tab there. Try again.</value>
   </data>
   <data name="TabMoveToNewWindowFailed" xml:space="preserve">
     <value>Asura couldn't move the tab to a new window. Try again.</value>
@@ -3563,7 +3563,7 @@ Automatically runs:
     <comment>Reduce Transparency is the system accessibility setting.</comment>
   </data>
   <data name="TerminalTranslucencyUnsupported" xml:space="preserve">
-    <value>Unavailable because this system does not offer window translucency.</value>
+    <value>Unavailable because this system doesn't support window translucency.</value>
   </data>
   <data name="WorkspaceCardAgentActive" xml:space="preserve">
     <value>AI agent active in this workspace</value>

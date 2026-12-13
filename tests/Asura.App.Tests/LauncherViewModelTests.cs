@@ -142,7 +142,7 @@ public sealed class LauncherViewModelTests
             new LauncherSearchTarget.Connection(new ConnectionId("beta")),
             launcher.SelectedSearchResult?.Target);
         Assert.Equal(
-            "No commands or launch targets match ‘beta’.",
+            "No commands or launch targets match “beta”.",
             launcher.SearchEmptyState);
     }
 

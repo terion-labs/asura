@@ -115,7 +115,7 @@
     <comment>An item of a pop-up menu: the AiProviderProtocol value GoogleGenerativeAi. Title case, as menu items are.</comment>
   </data>
   <data name="AiProviderProtocolOpenAiChatCompletions" xml:space="preserve">
-    <value>Open AI Chat Completions</value>
+    <value>OpenAI Chat Completions</value>
     <comment>An item of a pop-up menu: the AiProviderProtocol value OpenAiChatCompletions. Title case, as menu items are.</comment>
   </data>
   <data name="AiProviderProtocolOpenAiResponses" xml:space="preserve">
@@ -308,19 +308,19 @@
     <value>Choose files, not folders.</value>
   </data>
   <data name="AttachmentImageLimit" xml:space="preserve">
-    <value>At most four images totaling 8 MiB can be attached to one prompt.</value>
+    <value>You can attach up to four images totaling 8 MiB to one prompt.</value>
   </data>
   <data name="AttachmentIoFailed" xml:space="preserve">
     <value>Couldn’t read or save one of the files. Check that it still exists and that the disk has free space, then attach it again.</value>
   </data>
   <data name="AttachmentLimit" xml:space="preserve">
-    <value>At most eight attachments can be added to one prompt.</value>
+    <value>You can add up to eight attachments to one prompt.</value>
   </data>
   <data name="AttachmentNoPermission" xml:space="preserve">
     <value>Asura doesn’t have permission to read one of the files. Check its permissions, then attach it again.</value>
   </data>
   <data name="AttachmentProviderNoImages" xml:space="preserve">
-    <value>The selected provider does not support images. Choose an image-capable provider.</value>
+    <value>The selected provider doesn't support images. Choose a provider that supports images.</value>
   </data>
   <data name="AttachmentStorageFull" xml:space="preserve">
     <value>This workspace’s agent conversations have used all 1 GiB of attachment storage. Delete older conversations from the conversation history, then attach the files again.</value>
@@ -663,7 +663,7 @@
     <comment>Description of an agent capability.</comment>
   </data>
   <data name="CapabilityDescriptionDesktopControl" xml:space="preserve">
-    <value>Press keys in, focus, open, and quit other apps.</value>
+    <value>Open, focus, quit, and press keys in other apps.</value>
     <comment>Description of an agent capability.</comment>
   </data>
   <data name="CapabilityDescriptionDesktopData" xml:space="preserve">
@@ -782,7 +782,7 @@
     <value>Enable Ask for This Run</value>
   </data>
   <data name="CapabilityEnableAskHelp" xml:space="preserve">
-    <value>Changes this one capability from Off to Ask for the current run; it approves no action</value>
+    <value>Changes this capability from Off to Ask for the current run without approving any action</value>
   </data>
   <data name="CapabilityEnableAskName" xml:space="preserve">
     <value>Enable Ask for this capability for this run</value>
@@ -792,7 +792,7 @@
     <comment>Name of an agent capability (permission area).</comment>
   </data>
   <data name="CapabilityGrantWarning" xml:space="preserve">
-    <value>Enabling Ask grants no action. Every later terminal, file, browser, or process operation still needs its ordinary exact approval.</value>
+    <value>Enabling Ask doesn't approve any action. Each terminal, file, browser, or process action still requires its own approval.</value>
     <comment>Off and Ask are permission levels.</comment>
   </data>
   <data name="CapabilityKeepOffButton" xml:space="preserve">
@@ -919,7 +919,7 @@
     <value>Clear the failed AI agent run</value>
   </data>
   <data name="ClearWhileWorking" xml:space="preserve">
-    <value>The agent run can't be cleared while the agent is working. Stop it first.</value>
+    <value>You can't clear the run while the agent is working. Stop it first.</value>
   </data>
   <data name="CloseImagePreview" xml:space="preserve">
     <value>Close image preview</value>
@@ -1021,7 +1021,7 @@
     <value>Press Delete to delete this conversation.</value>
   </data>
   <data name="ConversationDeleted" xml:space="preserve">
-    <value>Conversation and its retained audit history were deleted.</value>
+    <value>Deleted the conversation and its audit history.</value>
   </data>
   <data name="ConversationFilterName" xml:space="preserve">
     <value>Filter saved AI conversations</value>
@@ -1066,7 +1066,7 @@
     <value>Copy message</value>
   </data>
   <data name="CopyQuestionName" xml:space="preserve">
-    <value>Copy Question</value>
+    <value>Copy question</value>
     <comment>Accessibility name of the copy button on an agent question.</comment>
   </data>
   <data name="CopyRevealedContent" xml:space="preserve">
@@ -1074,7 +1074,7 @@
     <comment>Menu item.</comment>
   </data>
   <data name="CopyYourAnswerName" xml:space="preserve">
-    <value>Copy Your answer</value>
+    <value>Copy your answer</value>
     <comment>Accessibility name of the copy button on the person's answer.</comment>
   </data>
   <data name="CurrentModelStatus" xml:space="preserve">
@@ -1137,11 +1137,11 @@
     <value>System permission</value>
   </data>
   <data name="DesktopAccessInstructionsMac" xml:space="preserve">
-    <value>The agent needs to use another app. Turn on Asura in System Settings › Privacy &amp; Security › {list}. The agent goes on as soon as it’s on.</value>
+    <value>The agent needs to use another app. Turn on Asura in System Settings › Privacy &amp; Security › {list}. The agent will continue as soon as it's turned on.</value>
     <comment>{list} is the name of the list in System Settings, such as Accessibility.</comment>
   </data>
   <data name="DesktopAccessInstructionsOther" xml:space="preserve">
-    <value>The agent needs to use another app, but the system doesn’t let Asura operate other apps yet. Turn on your desktop’s accessibility support, and the agent goes on as soon as it’s available.</value>
+    <value>The agent needs to use another app, but the system doesn't let Asura operate other apps yet. Turn on your desktop's accessibility support, and the agent will continue as soon as it's available.</value>
   </data>
   <data name="DesktopAccessNotGrantedDetail" xml:space="preserve">
     <value>The system hasn’t given Asura accessibility access yet. The agent asks you for it when it needs another app.</value>
@@ -1248,10 +1248,10 @@
     <value>Asura couldn't export the agent history, and couldn't remove its temporary file. Try again.</value>
   </data>
   <data name="HistoryExportFailedNoFile" xml:space="preserve">
-    <value>Agent history export failed; no destination file was published.</value>
+    <value>Agent history export failed. No file was created.</value>
   </data>
   <data name="HistoryExportFailedPreserved" xml:space="preserve">
-    <value>Agent history export failed; the existing destination was preserved.</value>
+    <value>Agent history export failed. The existing file wasn't changed.</value>
   </data>
   <data name="HistoryExportSaveFailed" xml:space="preserve">
     <value>Asura couldn't save the agent history file. Choose another location, then try again.</value>
@@ -1312,7 +1312,7 @@
     <comment>Shown in place of an image thumbnail. {name} is the file name.</comment>
   </data>
   <data name="ImageLimit" xml:space="preserve">
-    <value>At most four images can be attached to one prompt.</value>
+    <value>You can attach up to four images to one prompt.</value>
   </data>
   <data name="ImageLoading" xml:space="preserve">
     <value>Loading image…</value>
@@ -1368,7 +1368,7 @@
     <value>Use Asura from another agent</value>
   </data>
   <data name="LocalMcpListenFailed" xml:space="preserve">
-    <value>MCP server could not start. The port may be in use or its token may be unreadable. Choose another port or replace the token, then retry.</value>
+    <value>Couldn't start the MCP server. The port may be in use or its token may be unreadable. Choose another port or replace the token, then try again.</value>
     <comment>Settings › Agent, local MCP server status when the listener failed to start.</comment>
   </data>
   <data name="LocalMcpMessageName" xml:space="preserve">
@@ -1399,11 +1399,11 @@
     <value>MCP server</value>
   </data>
   <data name="LocalMcpSettingsNotApplied" xml:space="preserve">
-    <value>MCP settings could not be applied. Check the port and try again.</value>
+    <value>Couldn't apply the MCP settings. Check the port and try again.</value>
     <comment>Settings › Agent, local MCP server status.</comment>
   </data>
   <data name="LocalMcpStartFailed" xml:space="preserve">
-    <value>MCP server could not start. Check its settings and try again.</value>
+    <value>Couldn't start the MCP server. Check its settings and try again.</value>
     <comment>Settings › Agent, local MCP server status when its saved settings could not be read at startup.</comment>
   </data>
   <data name="LocalMcpStateApplying" xml:space="preserve">
@@ -1430,7 +1430,7 @@
     <value>Access token</value>
   </data>
   <data name="LocalMcpTokenNotReplaced" xml:space="preserve">
-    <value>The MCP token could not be replaced. Try again.</value>
+    <value>Couldn't replace the MCP token. Try again.</value>
     <comment>Settings › Agent, local MCP server status.</comment>
   </data>
   <data name="LocalMcpTokenReplaced" xml:space="preserve">
@@ -1443,7 +1443,7 @@
     <value>Server URL copied.</value>
   </data>
   <data name="LocalMcpUrlDescription" xml:space="preserve">
-    <value>In the agent's MCP settings choose Streamable HTTP and paste this address.</value>
+    <value>In the agent's MCP settings, choose Streamable HTTP and paste this address.</value>
   </data>
   <data name="LocalMcpUrlLabel" xml:space="preserve">
     <value>Server URL</value>
@@ -1608,7 +1608,7 @@
     <comment>Dialog title.</comment>
   </data>
   <data name="McpEditorCancelName" xml:space="preserve">
-    <value>Cancel MCP-server changes</value>
+    <value>Cancel MCP server changes</value>
   </data>
   <data name="McpEditorErrorsName" xml:space="preserve">
     <value>MCP server validation errors</value>
@@ -1657,7 +1657,7 @@
     <value>Streamable HTTP endpoint is required.</value>
   </data>
   <data name="McpEnvironmentCredentialHelp" xml:space="preserve">
-    <value>Select a saved credential; do not enter the secret value.</value>
+    <value>Select a saved credential. Don't enter the secret value.</value>
   </data>
   <data name="McpEnvironmentHeading" xml:space="preserve">
     <value>Environment bindings</value>
@@ -1694,7 +1694,7 @@
     <value>MCP server executable path</value>
   </data>
   <data name="McpExecutableHint" xml:space="preserve">
-    <value>Enter one fully qualified executable path. Asura launches it directly; this field is not a shell command.</value>
+    <value>Enter one fully qualified executable path. Asura launches it directly; this field isn't a shell command.</value>
   </data>
   <data name="McpExecutableLabel" xml:space="preserve">
     <value>Executable</value>
@@ -1710,7 +1710,7 @@
     <comment>Example executable path shown as a watermark.</comment>
   </data>
   <data name="McpHeaderCredentialHelp" xml:space="preserve">
-    <value>Select a saved credential; do not enter the HTTP header value.</value>
+    <value>Select a saved credential. Don't enter the HTTP header value.</value>
   </data>
   <data name="McpHeaderLimit" xml:space="preserve">
     <value>{maximum, plural, other {An MCP server can't have more than # HTTP header bindings. Remove one before adding another.}}</value>
@@ -2155,7 +2155,7 @@
     <value>Start a new AI conversation</value>
   </data>
   <data name="NewConversationWhileWorking" xml:space="preserve">
-    <value>A new conversation can't start while the agent is working. Stop it first.</value>
+    <value>Can't start a new conversation while the agent is working. Stop it first.</value>
   </data>
   <data name="NoModel" xml:space="preserve">
     <value>No model</value>
@@ -2383,7 +2383,7 @@
     <value>Authentication failed.</value>
   </data>
   <data name="ProviderAuthenticationFlowUnsupported" xml:space="preserve">
-    <value>This provider does not support the selected authentication flow.</value>
+    <value>This provider doesn't support the selected authentication flow.</value>
     <comment>Provider authentication status.</comment>
   </data>
   <data name="ProviderAuthenticationLabel" xml:space="preserve">
@@ -2440,7 +2440,7 @@
     <comment>Chat-only status.</comment>
   </data>
   <data name="ProviderChatNotCompleted" xml:space="preserve">
-    <value>The native chat response could not be completed.</value>
+    <value>Couldn't complete the native chat response.</value>
     <comment>Chat-only status.</comment>
   </data>
   <data name="ProviderChatPromptTooLarge" xml:space="preserve">
@@ -2471,7 +2471,7 @@
     <value>Choose an authentication method.</value>
   </data>
   <data name="ProviderCodexVersionUnavailable" xml:space="preserve">
-    <value>Could not read the installed Codex version. Install Codex and make it available on PATH, then retry.</value>
+    <value>Couldn't read the installed Codex version. Install Codex and add it to PATH, then try again.</value>
     <comment>Model discovery result.</comment>
   </data>
   <data name="ProviderComboName" xml:space="preserve">
@@ -2538,7 +2538,7 @@
     <value>Default model</value>
   </data>
   <data name="ProviderDefaultModelNotReturned" xml:space="preserve">
-    <value>The endpoint is reachable, but the configured default model was not returned.</value>
+    <value>The endpoint is reachable, but it didn't return the configured default model.</value>
     <comment>Provider test result.</comment>
   </data>
   <data name="ProviderDefaultModelRequired" xml:space="preserve">
@@ -2629,7 +2629,7 @@
     <comment>AI provider failure.</comment>
   </data>
   <data name="ProviderModelsNotLoaded" xml:space="preserve">
-    <value>Models could not be loaded from this provider.</value>
+    <value>Couldn't load models from this provider.</value>
     <comment>Model discovery result.</comment>
   </data>
   <data name="ProviderNameRequired" xml:space="preserve">
@@ -2688,11 +2688,11 @@
     <comment>Shown on the OAuth return page in the web browser; {reason} is a failure sentence.</comment>
   </data>
   <data name="ProviderOAuthResponseMissingAccessToken" xml:space="preserve">
-    <value>OpenAI's OAuth response did not include a valid access token.</value>
+    <value>OpenAI's OAuth response didn't include a valid access token.</value>
     <comment>Shown on the OAuth return page in the web browser.</comment>
   </data>
   <data name="ProviderOAuthResponseMissingRefreshToken" xml:space="preserve">
-    <value>OpenAI's OAuth response did not include a refresh token.</value>
+    <value>OpenAI's OAuth response didn't include a refresh token.</value>
     <comment>Shown on the OAuth return page in the web browser.</comment>
   </data>
   <data name="ProviderOAuthSessionStored" xml:space="preserve">
@@ -2704,11 +2704,11 @@
     <comment>{store} is the system secret store, such as Keychain.</comment>
   </data>
   <data name="ProviderProfileDisabledNotSelected" xml:space="preserve">
-    <value>This AI-provider profile is disabled and will not be selected.</value>
+    <value>This AI-provider profile is disabled and won't be selected.</value>
     <comment>Provider settings diagnostic.</comment>
   </data>
   <data name="ProviderProtocolNotImplemented" xml:space="preserve">
-    <value>This AI-provider protocol is not implemented and will not be selected.</value>
+    <value>This AI-provider protocol isn't implemented and won't be selected.</value>
     <comment>Provider settings diagnostic.</comment>
   </data>
   <data name="ProviderQuotaExceeded" xml:space="preserve">
@@ -2785,7 +2785,7 @@
     <comment>Accessibility name of the Store API Key button. {store} is the system secret store, such as Keychain.</comment>
   </data>
   <data name="ProviderStoreApiKeyNote" xml:space="preserve">
-    <value>Store, Test, or Save writes the entered key to {store} and selects it here. A stored key stays in {store} if you cancel; existing keys are not overwritten.</value>
+    <value>Store, Test, or Save writes the entered key to {store} and selects it here. A stored key stays in {store} if you cancel; existing keys aren't overwritten.</value>
     <comment>{store} is the system secret store, such as Keychain. Store, Test and Save are button names.</comment>
   </data>
   <data name="ProviderStoreKeyBeforeSaving" xml:space="preserve">
@@ -3149,7 +3149,7 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeApprovalCouldNotApply" xml:space="preserve">
-    <value>The approval could not be applied.</value>
+    <value>Couldn't apply the approval.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeApprovalExpiredPreparing" xml:space="preserve">
@@ -3161,11 +3161,11 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeApprovalModeRetry" xml:space="preserve">
-    <value>The approval mode change could not be confirmed. Retry.</value>
+    <value>Couldn't confirm the approval mode change. Try again.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeApprovalNotApplied" xml:space="preserve">
-    <value>Approval could not be applied.</value>
+    <value>Couldn't apply the approval.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeApprovalNotPending" xml:space="preserve">
@@ -3205,11 +3205,11 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeCapabilityAuditNotPersisted" xml:space="preserve">
-    <value>The capability request audit could not be persisted.</value>
+    <value>Couldn't save the capability request audit.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeCapabilityAuditUnconfirmed" xml:space="preserve">
-    <value>The capability decision audit could not be confirmed.</value>
+    <value>Couldn't confirm the capability decision audit.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeCapabilityDatabaseRead" xml:space="preserve">
@@ -3341,7 +3341,7 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeCapabilityUpdateUnconfirmed" xml:space="preserve">
-    <value>The capability policy update could not be confirmed.</value>
+    <value>Couldn't confirm the capability policy update.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeCapabilityWebFetch" xml:space="preserve">
@@ -3377,11 +3377,11 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeCompactionBeforeRequestReasonRetry" xml:space="preserve">
-    <value>The conversation could not be compacted before the next provider request. {reason} Retry.</value>
+    <value>Couldn't compact the conversation before the next provider request. {reason} Try again.</value>
     <comment>{reason} is a sentence explaining why.</comment>
   </data>
   <data name="RuntimeCompactionBeforeRequestRetry" xml:space="preserve">
-    <value>The conversation could not be compacted before the next provider request. Retry.</value>
+    <value>Couldn't compact the conversation before the next provider request. Try again.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeCompactionCanceledUnchanged" xml:space="preserve">
@@ -3393,15 +3393,15 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeCompactionFailedReasonUnchanged" xml:space="preserve">
-    <value>The conversation could not be compacted. {reason} Your conversation is unchanged.</value>
+    <value>Couldn't compact the conversation. {reason} Your conversation is unchanged.</value>
     <comment>{reason} is a sentence explaining why.</comment>
   </data>
   <data name="RuntimeCompactionFailedTryAgain" xml:space="preserve">
-    <value>The conversation could not be compacted. Try again.</value>
+    <value>Couldn't compact the conversation. Try again.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeCompactionFailedUnchanged" xml:space="preserve">
-    <value>The conversation could not be compacted. Your conversation is unchanged.</value>
+    <value>Couldn't compact the conversation. Your conversation is unchanged.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeCompactionNeedsIdle" xml:space="preserve">
@@ -3409,15 +3409,15 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeCompactionSaveFailed" xml:space="preserve">
-    <value>Context compacted, but the updated conversation could not be saved.</value>
+    <value>Context compacted, but the updated conversation couldn't be saved.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeCompactionToFitReasonStartNew" xml:space="preserve">
-    <value>The conversation could not be compacted to fit the model. {reason} Start a new chat.</value>
+    <value>Couldn't compact the conversation to fit the model. {reason} Start a new chat.</value>
     <comment>{reason} is a sentence explaining why.</comment>
   </data>
   <data name="RuntimeCompactionToFitStartNew" xml:space="preserve">
-    <value>The conversation could not be compacted to fit the model. Start a new chat.</value>
+    <value>Couldn't compact the conversation to fit the model. Start a new chat.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeContextOverflowCompacting" xml:space="preserve">
@@ -3429,7 +3429,7 @@
     <comment>Shared context summary; count is at least 2.</comment>
   </data>
   <data name="RuntimeContextUnavailableRetry" xml:space="preserve">
-    <value>The selected workspace context is temporarily unavailable. Retry.</value>
+    <value>The selected workspace context is temporarily unavailable. Try again.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeContextWorkingDirectories" xml:space="preserve">
@@ -3461,7 +3461,7 @@
     <comment>Conversation title shown in history when the conversation has no user message yet.</comment>
   </data>
   <data name="RuntimeDesktopFaultedRevocationUnconfirmed" xml:space="preserve">
-    <value>Desktop automation failed internally. The run was stopped, but agent authority revocation could not be confirmed.</value>
+    <value>Desktop automation failed internally. The run was stopped, but agent authority revocation couldn't be confirmed.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeDesktopFaultedRevoked" xml:space="preserve">
@@ -3485,11 +3485,11 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
-    <value>The external action policy could not be refreshed. Retry the action.</value>
+    <value>Couldn't refresh the external action policy. Try the action again.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeFailureRevocationUnconfirmed" xml:space="preserve">
-    <value>{message} Agent authority revocation could not be confirmed.</value>
+    <value>{message} Agent authority revocation couldn't be confirmed.</value>
     <comment>{message} is a full failure sentence shown before this one.</comment>
   </data>
   <data name="RuntimeFollowUpEditTooLarge" xml:space="preserve">
@@ -3529,7 +3529,7 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeFollowUpTargetRefreshFailed" xml:space="preserve">
-    <value>The queued follow-up target could not be refreshed, and agent authority revocation could not be confirmed.</value>
+    <value>Couldn't refresh the queued follow-up target, and agent authority revocation couldn't be confirmed.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeFollowUpUnavailable" xml:space="preserve">
@@ -3553,11 +3553,11 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeFullAccessExpiredRetry" xml:space="preserve">
-    <value>Full access expired, but the policy change could not be confirmed. Retry.</value>
+    <value>Full access expired, but the policy change couldn't be confirmed. Try again.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeFullAccessRetry" xml:space="preserve">
-    <value>Full access could not be confirmed. Retry the mode change.</value>
+    <value>Couldn't confirm full access. Try changing the mode again.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
@@ -3573,7 +3573,7 @@
     <comment>{secretStore} is the platform secret store name, e.g. Keychain.</comment>
   </data>
   <data name="RuntimeManifestNotFrozen" xml:space="preserve">
-    <value>The configured MCP tool manifest could not be frozen safely.</value>
+    <value>Couldn't safely freeze the configured MCP tool manifest.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeMcpManifestChangedQuarantined" xml:space="preserve">
@@ -3581,7 +3581,7 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeMcpManifestChangedRevocationUnconfirmed" xml:space="preserve">
-    <value>The MCP manifest changed during the run. The MCP session was closed, but agent authority revocation could not be confirmed.</value>
+    <value>The MCP manifest changed during the run. The MCP session was closed, but agent authority revocation couldn't be confirmed.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeNamingConversation" xml:space="preserve">
@@ -3589,15 +3589,15 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeNoActionToCancel" xml:space="preserve">
-    <value>There is no agent action to cancel.</value>
+    <value>There's no agent action to cancel.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeNoLiveRun" xml:space="preserve">
-    <value>There is no live run to update; the composer applies its selected mode to the next prompt.</value>
+    <value>There's no live run to update; the composer applies its selected mode to the next prompt.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeNoRunToStop" xml:space="preserve">
-    <value>There is no agent run to stop.</value>
+    <value>There's no agent run to stop.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimePanelMembershipChanged" xml:space="preserve">
@@ -3613,7 +3613,7 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimePolicyProviderMismatch" xml:space="preserve">
-    <value>The trusted agent policy does not match an available provider profile and model.</value>
+    <value>The trusted agent policy doesn't match an available provider profile and model.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimePreparingFollowUp" xml:space="preserve">
@@ -3625,11 +3625,11 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeProviderMismatch" xml:space="preserve">
-    <value>The resolved AI-provider profile does not match the selected profile.</value>
+    <value>The resolved AI-provider profile doesn't match the selected profile.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeProviderNotPrepared" xml:space="preserve">
-    <value>The selected AI provider or model could not be prepared. Check the selection and send again.</value>
+    <value>Couldn't prepare the selected AI provider or model. Check the selection and send again.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeProviderRequestFailed" xml:space="preserve">
@@ -3681,7 +3681,7 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeRecentMessagesNotSaved" xml:space="preserve">
-    <value>Recent messages could not be saved.</value>
+    <value>Couldn't save recent messages.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeResolvingScope" xml:space="preserve">
@@ -3701,11 +3701,11 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeRouteNotUpdated" xml:space="preserve">
-    <value>The conversation route could not be updated safely.</value>
+    <value>Couldn't safely update the conversation route.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeRunNotRegistered" xml:space="preserve">
-    <value>The governed agent run could not be registered.</value>
+    <value>Couldn't register the governed agent run.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeRunningTool" xml:space="preserve">
@@ -3717,11 +3717,11 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSaveDataInvalid" xml:space="preserve">
-    <value>The local conversation data could not be validated.</value>
+    <value>Couldn't validate the local conversation data.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSaveDatabaseFailed" xml:space="preserve">
-    <value>The local database could not save this conversation.</value>
+    <value>The local database couldn't save this conversation.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
@@ -3729,7 +3729,7 @@
     <comment>{reason} is a sentence explaining why the save failed.</comment>
   </data>
   <data name="RuntimeSaveFailedStatus" xml:space="preserve">
-    <value>This conversation could not be saved locally.</value>
+    <value>Couldn't save this conversation locally.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSaveInterrupted" xml:space="preserve">
@@ -3737,11 +3737,11 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSaveNotReady" xml:space="preserve">
-    <value>The conversation was not ready to be saved.</value>
+    <value>The conversation wasn't ready to be saved.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSaveOverLimits" xml:space="preserve">
-    <value>The conversation could not be prepared within the local save limits.</value>
+    <value>Couldn't prepare the conversation within the local save limits.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSaveRevisionConflict" xml:space="preserve">
@@ -3749,31 +3749,31 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSavedContextNotRefreshed" xml:space="preserve">
-    <value>The saved conversation system context could not be refreshed safely.</value>
+    <value>Couldn't safely refresh the saved conversation system context.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSavedNotResumable" xml:space="preserve">
-    <value>The saved conversation could not be resumed safely.</value>
+    <value>Couldn't safely resume the saved conversation.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSetupConversationRetry" xml:space="preserve">
-    <value>The conversation could not be prepared for this turn. Retry.</value>
+    <value>Couldn't prepare the conversation for this turn. Try again.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSetupManifestRetry" xml:space="preserve">
-    <value>The agent could not initialize its tool manifest. Retry.</value>
+    <value>The agent couldn't initialize its tool manifest. Try again.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSetupProviderRetry" xml:space="preserve">
-    <value>The selected AI provider could not be initialized. Retry.</value>
+    <value>Couldn't initialize the selected AI provider. Try again.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSetupRegisterRetry" xml:space="preserve">
-    <value>The agent could not register this run. Retry.</value>
+    <value>The agent couldn't register this run. Try again.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSetupTurnRetry" xml:space="preserve">
-    <value>The agent could not start this turn. Retry.</value>
+    <value>The agent couldn't start this turn. Try again.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSteeringAlreadyChecking" xml:space="preserve">
@@ -3793,7 +3793,7 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSteeringCannotRestart" xml:space="preserve">
-    <value>The provider cannot start the revised response.</value>
+    <value>The provider can't start the revised response.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSteeringChecking" xml:space="preserve">
@@ -3837,7 +3837,7 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSteeringTargetNotRechecked" xml:space="preserve">
-    <value>The exact agent target could not be rechecked.</value>
+    <value>Couldn't recheck the exact agent target.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeSteeringTargetUnavailable" xml:space="preserve">
@@ -3857,15 +3857,15 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeStoppedNotResumable" xml:space="preserve">
-    <value>The stopped conversation could not be resumed safely.</value>
+    <value>Couldn't safely resume the stopped conversation.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeStoppedRevocationUnconfirmed" xml:space="preserve">
-    <value>Agent stopped locally; authority revocation could not be confirmed.</value>
+    <value>Agent stopped locally; authority revocation couldn't be confirmed.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeStoppedRevocationUnconfirmedResult" xml:space="preserve">
-    <value>The agent stopped, but authority revocation could not be confirmed.</value>
+    <value>The agent stopped, but authority revocation couldn't be confirmed.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeStoppedRevoked" xml:space="preserve">
@@ -3885,7 +3885,7 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeTopologyRefreshFailed" xml:space="preserve">
-    <value>The workspace topology could not be refreshed, and agent authority revocation could not be confirmed.</value>
+    <value>Couldn't refresh the workspace topology, and agent authority revocation couldn't be confirmed.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeTurnCanceled" xml:space="preserve">
@@ -3941,11 +3941,11 @@
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeYoloNotEnabled" xml:space="preserve">
-    <value>YOLO is not enabled for this run.</value>
+    <value>YOLO isn't enabled for this run.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="RuntimeYoloNotExpired" xml:space="preserve">
-    <value>The YOLO window has not expired.</value>
+    <value>The YOLO window hasn't expired.</value>
     <comment>Agent run status or result message.</comment>
   </data>
   <data name="ScopeActingIn" xml:space="preserve">

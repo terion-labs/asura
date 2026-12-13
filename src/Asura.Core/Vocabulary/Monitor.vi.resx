@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CapturedAt" xml:space="preserve">
+    <value>Đã thu thập lúc {time}</value>
+  </data>
+  <data name="ChartLastTwoMinutes" xml:space="preserve">
+    <value>2 phút trước</value>
+  </data>
+  <data name="ChartNow" xml:space="preserve">
+    <value>Hiện tại</value>
+  </data>
+  <data name="CloseProcessesPanel" xml:space="preserve">
+    <value>Đóng bảng Tiến trình</value>
+  </data>
+  <data name="CloseStatisticsPanel" xml:space="preserve">
+    <value>Đóng bảng Thống kê</value>
+  </data>
+  <data name="CollectingStatistics" xml:space="preserve">
+    <value>Đang thu thập thống kê tài nguyên…</value>
+  </data>
+  <data name="CopyProcessId" xml:space="preserve">
+    <value>Sao chép ID tiến trình</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>Lịch sử sử dụng CPU trong hai phút qua</value>
+  </data>
+  <data name="CpuUsageDescription" xml:space="preserve">
+    <value>Đã chuẩn hóa theo các bộ xử lý logic</value>
+  </data>
+  <data name="CpuUsageHeading" xml:space="preserve">
+    <value>Mức sử dụng CPU</value>
+  </data>
+  <data name="HostUptimeLabel" xml:space="preserve">
+    <value>Thời gian hoạt động của máy chủ</value>
+  </data>
+  <data name="LiveStatus" xml:space="preserve">
+    <value>Trực tiếp · {connection}</value>
+  </data>
+  <data name="LogicalProcessorCount" xml:space="preserve">
+    <value>{count} bộ xử lý logic</value>
+  </data>
+  <data name="MonitorErrorAccessDenied" xml:space="preserve">
+    <value>Hệ điều hành đã từ chối quyền truy cập giám sát.</value>
+  </data>
+  <data name="MonitorErrorCancelled" xml:space="preserve">
+    <value>Đã hủy giám sát.</value>
+  </data>
+  <data name="MonitorErrorCaptureFailed" xml:space="preserve">
+    <value>Không thể chụp ảnh trạng thái hệ thống.</value>
+  </data>
+  <data name="MonitorErrorInvalidQuery" xml:space="preserve">
+    <value>Truy vấn giám sát không hợp lệ.</value>
+  </data>
+  <data name="MonitorErrorSessionClosed" xml:space="preserve">
+    <value>Phiên giám sát đã đóng.</value>
+  </data>
+  <data name="MonitorErrorUnavailable" xml:space="preserve">
+    <value>Giám sát hệ thống không khả dụng.</value>
+  </data>
+  <data name="MonitoringStopped" xml:space="preserve">
+    <value>Đã dừng giám sát</value>
+  </data>
+  <data name="NetworkAcrossInterfaces" xml:space="preserve">
+    <value>Trên các giao diện không phải loopback</value>
+  </data>
+  <data name="NetworkReceiveHeading" xml:space="preserve">
+    <value>Mạng nhận</value>
+  </data>
+  <data name="NetworkReceiveHistoryName" xml:space="preserve">
+    <value>Lịch sử mạng nhận trong hai phút qua</value>
+  </data>
+  <data name="NetworkSendHeading" xml:space="preserve">
+    <value>Mạng gửi</value>
+  </data>
+  <data name="NetworkSendHistoryName" xml:space="preserve">
+    <value>Lịch sử mạng gửi trong hai phút qua</value>
+  </data>
+  <data name="NoProcesses" xml:space="preserve">
+    <value>Không có tiến trình nào</value>
+  </data>
+  <data name="NoProcessesMatch" xml:space="preserve">
+    <value>Không có tiến trình nào khớp</value>
+  </data>
+  <data name="NoProcessesMatchBody" xml:space="preserve">
+    <value>Hãy kiểm tra chính tả, hoặc tìm kiếm theo tên hoặc ID tiến trình khác.</value>
+  </data>
+  <data name="NoReadableProcesses" xml:space="preserve">
+    <value>Máy chủ không báo cáo tiến trình nào mà Asura có thể đọc.</value>
+  </data>
+  <data name="NoSampleCaptured" xml:space="preserve">
+    <value>Chưa thu thập mẫu nào</value>
+  </data>
+  <data name="PidColumn" xml:space="preserve">
+    <value>PID</value>
+  </data>
+  <data name="ProcessAccessibleSummary" xml:space="preserve">
+    <value>PID {pid}, {name}, CPU {cpu}, bộ nhớ {memory}, bắt đầu lúc {started}.</value>
+  </data>
+  <data name="ProcessColumnSortedAscending" xml:space="preserve">
+    <value>{column}, sắp xếp tăng dần</value>
+  </data>
+  <data name="ProcessColumnSortedDescending" xml:space="preserve">
+    <value>{column}, sắp xếp giảm dần</value>
+  </data>
+  <data name="ProcessCount" xml:space="preserve">
+    <value>{count, plural, other {# tiến trình}}</value>
+  </data>
+  <data name="ProcessDetailsUnavailable" xml:space="preserve">
+    <value>Chi tiết tiến trình không khả dụng</value>
+  </data>
+  <data name="ProcessFilterName" xml:space="preserve">
+    <value>Lọc tiến trình</value>
+  </data>
+  <data name="ProcessFilterWatermark" xml:space="preserve">
+    <value>Lọc theo tên hoặc PID</value>
+  </data>
+  <data name="ProcessListName" xml:space="preserve">
+    <value>Danh sách tiến trình</value>
+  </data>
+  <data name="ProcessMemoryDescription" xml:space="preserve">
+    <value>Bộ nhớ đang được các tiến trình mà Asura có thể đọc sử dụng</value>
+  </data>
+  <data name="ProcessMemoryHeading" xml:space="preserve">
+    <value>Bộ nhớ tiến trình</value>
+  </data>
+  <data name="ProcessMemoryHistoryName" xml:space="preserve">
+    <value>Lịch sử bộ nhớ tiến trình trong hai phút qua</value>
+  </data>
+  <data name="ProcessRefreshFailed" xml:space="preserve">
+    <value>Làm mới tiến trình thất bại</value>
+  </data>
+  <data name="ProcessRefreshStatusName" xml:space="preserve">
+    <value>Trạng thái làm mới tiến trình</value>
+  </data>
+  <data name="ProcessesLoadFailed" xml:space="preserve">
+    <value>Asura không thể tải các tiến trình trên “{connection}”. Hãy kiểm tra kết nối rồi thử lại.</value>
+  </data>
+  <data name="ProcessesLoadingName" xml:space="preserve">
+    <value>Đang tải tiến trình</value>
+  </data>
+  <data name="ProcessesPanelName" xml:space="preserve">
+    <value>Bảng Tiến trình</value>
+  </data>
+  <data name="ProcessesPrivacyNote" xml:space="preserve">
+    <value>Dòng lệnh, người dùng, môi trường và các tệp đang mở không được hiển thị.</value>
+  </data>
+  <data name="ProcessesStartFailed" xml:space="preserve">
+    <value>Asura không thể khởi chạy Tiến trình cho “{connection}”. Hãy kiểm tra kết nối rồi thử lại.</value>
+  </data>
+  <data name="ProcessesStateName" xml:space="preserve">
+    <value>Trạng thái Tiến trình</value>
+  </data>
+  <data name="ProcessesStopped" xml:space="preserve">
+    <value>Tiến trình đã dừng</value>
+  </data>
+  <data name="ProcessesStoppedBody" xml:space="preserve">
+    <value>Bảng này đã dừng trước khi lấy mẫu đầu tiên. Hãy mở bảng Tiến trình mới để bắt đầu lại.</value>
+  </data>
+  <data name="ProcessesUnavailableName" xml:space="preserve">
+    <value>Tiến trình không khả dụng</value>
+  </data>
+  <data name="ProcessesUnavailableTitle" xml:space="preserve">
+    <value>Tiến trình không khả dụng</value>
+  </data>
+  <data name="RefreshProcesses" xml:space="preserve">
+    <value>Làm mới tiến trình</value>
+  </data>
+  <data name="RefreshStatistics" xml:space="preserve">
+    <value>Làm mới thống kê</value>
+  </data>
+  <data name="ResourceDetailsForAll" xml:space="preserve">
+    <value>Có chi tiết tài nguyên cho tất cả tiến trình</value>
+  </data>
+  <data name="ResourceDetailsForSome" xml:space="preserve">
+    <value>Có chi tiết tài nguyên cho {observed, number}/{total, number} tiến trình</value>
+  </data>
+  <data name="RetryProcessListName" xml:space="preserve">
+    <value>Thử lại danh sách tiến trình</value>
+  </data>
+  <data name="RetryStatisticsName" xml:space="preserve">
+    <value>Thử lại thống kê</value>
+  </data>
+  <data name="RunningProcessesLabel" xml:space="preserve">
+    <value>Tiến trình đang chạy</value>
+  </data>
+  <data name="SpokenUnavailable" xml:space="preserve">
+    <value>không khả dụng</value>
+  </data>
+  <data name="StaleStatus" xml:space="preserve">
+    <value>Dữ liệu cũ · có thể thử lại</value>
+  </data>
+  <data name="StartedColumn" xml:space="preserve">
+    <value>Bắt đầu</value>
+  </data>
+  <data name="StartingProcesses" xml:space="preserve">
+    <value>Đang khởi chạy tiến trình · {connection}…</value>
+  </data>
+  <data name="StartingStatistics" xml:space="preserve">
+    <value>Đang khởi chạy thống kê · {connection}…</value>
+  </data>
+  <data name="StatisticsLoadingName" xml:space="preserve">
+    <value>Đang tải thống kê</value>
+  </data>
+  <data name="StatisticsPanelName" xml:space="preserve">
+    <value>Bảng Thống kê</value>
+  </data>
+  <data name="StatisticsReadFailed" xml:space="preserve">
+    <value>Asura không thể đọc thống kê từ “{connection}”. Hãy kiểm tra kết nối rồi thử lại.</value>
+  </data>
+  <data name="StatisticsRefreshFailed" xml:space="preserve">
+    <value>Làm mới thống kê thất bại</value>
+  </data>
+  <data name="StatisticsRefreshStatusName" xml:space="preserve">
+    <value>Trạng thái làm mới thống kê</value>
+  </data>
+  <data name="StatisticsStartFailed" xml:space="preserve">
+    <value>Asura không thể khởi chạy Thống kê cho “{connection}”. Hãy kiểm tra kết nối rồi thử lại.</value>
+  </data>
+  <data name="StatisticsStateName" xml:space="preserve">
+    <value>Trạng thái Thống kê</value>
+  </data>
+  <data name="StatisticsStopped" xml:space="preserve">
+    <value>Thống kê đã dừng</value>
+  </data>
+  <data name="StatisticsStoppedBody" xml:space="preserve">
+    <value>Bảng này đã dừng trước khi lấy mẫu đầu tiên. Hãy mở bảng Thống kê mới để bắt đầu lại.</value>
+  </data>
+  <data name="StatisticsUnavailableName" xml:space="preserve">
+    <value>Thống kê không khả dụng</value>
+  </data>
+  <data name="StatisticsUnavailableTitle" xml:space="preserve">
+    <value>Thống kê không khả dụng</value>
+  </data>
+  <data name="WaitingForFirstSample" xml:space="preserve">
+    <value>Đang chờ mẫu đầu tiên…</value>
+  </data>
+</root>

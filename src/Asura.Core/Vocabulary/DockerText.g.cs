@@ -55,10 +55,10 @@ public static partial class DockerText
     /// <summary>The Docker operation was canceled.</summary>
     public static string EngineCanceled => Catalog.Get(nameof(EngineCanceled));
 
-    /// <summary>Docker could not complete this operation.</summary>
+    /// <summary>Docker couldn't complete this operation.</summary>
     public static string EngineCommandFailed => Catalog.Get(nameof(EngineCommandFailed));
 
-    /// <summary>Asura could not connect to this target.</summary>
+    /// <summary>Asura couldn't connect to this target.</summary>
     public static string EngineConnectFailed => Catalog.Get(nameof(EngineConnectFailed));
 
     /// <summary>Docker engine connected · {name}</summary>
@@ -79,13 +79,13 @@ public static partial class DockerText
     /// <summary>The selected log slice exceeds the 16 MB display limit. Narrow the search or download the complete log.</summary>
     public static string EngineLogSliceTooLarge => Catalog.Get(nameof(EngineLogSliceTooLarge));
 
-    /// <summary>Docker networks do not have a filesystem.</summary>
+    /// <summary>Docker networks don't have a filesystem.</summary>
     public static string EngineNetworkNoFilesystem => Catalog.Get(nameof(EngineNetworkNoFilesystem));
 
     /// <summary>This Docker resource has no supported POSIX shell for shallow filesystem browsing.</summary>
     public static string EngineNoBrowseShell => Catalog.Get(nameof(EngineNoBrowseShell));
 
-    /// <summary>The container has none of the supported interactive shells: {shells}.</summary>
+    /// <summary>The container doesn't have any of the supported interactive shells: {shells}.</summary>
     public static string EngineNoShell(string shells) => Catalog.Format(nameof(EngineNoShell), MessageArgument.Of(shells));
 
     /// <summary>Docker engine not connected · {name}</summary>
@@ -97,16 +97,16 @@ public static partial class DockerText
     /// <summary>Docker engine</summary>
     public static string EnginePlatformUnknown => Catalog.Get(nameof(EnginePlatformUnknown));
 
-    /// <summary>Docker returned a response Asura could not read.</summary>
+    /// <summary>Docker returned a response Asura couldn't read.</summary>
     public static string EngineResponseUnreadable => Catalog.Get(nameof(EngineResponseUnreadable));
 
     /// <summary>{count, number} running · Docker {version}</summary>
     public static string EngineRunningStatus(long count, string version) => Catalog.Format(nameof(EngineRunningStatus), MessageArgument.Of(count), MessageArgument.Of(version));
 
-    /// <summary>Docker is not installed in this environment, or its daemon is not running. Install or start Docker, then retry.</summary>
+    /// <summary>Docker isn't installed in this environment, or its daemon isn't running. Install or start Docker, then retry.</summary>
     public static string EngineRuntimeUnavailable => Catalog.Get(nameof(EngineRuntimeUnavailable));
 
-    /// <summary>Docker did not respond before the operation timed out.</summary>
+    /// <summary>Docker didn't respond before the operation timed out.</summary>
     public static string EngineTimedOut => Catalog.Get(nameof(EngineTimedOut));
 
     /// <summary>Docker engine unavailable · {name}</summary>
@@ -115,10 +115,10 @@ public static partial class DockerText
     /// <summary>Docker {version}</summary>
     public static string EngineVersionLabel(string version) => Catalog.Format(nameof(EngineVersionLabel), MessageArgument.Of(version));
 
-    /// <summary>Browsing a volume needs one local Docker image to mount it. Pull or build an image, then retry.</summary>
+    /// <summary>Browsing a volume needs a local Docker image to mount it. Pull or build an image, then retry.</summary>
     public static string EngineVolumeNeedsImage => Catalog.Get(nameof(EngineVolumeNeedsImage));
 
-    /// <summary>Browsing a volume needs one local image with a supported POSIX shell.</summary>
+    /// <summary>Browsing a volume needs a local image with a supported POSIX shell.</summary>
     public static string EngineVolumeNeedsShellImage => Catalog.Get(nameof(EngineVolumeNeedsShellImage));
 
     /// <summary>Expand {name}</summary>
@@ -415,7 +415,7 @@ public static partial class DockerText
     /// <summary>Stop every container in {stack}</summary>
     public static string StopStackTooltip(string stack) => Catalog.Format(nameof(StopStackTooltip), MessageArgument.Of(stack));
 
-    /// <summary>Use Retry to request the current state.</summary>
+    /// <summary>Use Retry to check again.</summary>
     public static string UnavailableBody => Catalog.Get(nameof(UnavailableBody));
 
     /// <summary>Docker resources unavailable</summary>

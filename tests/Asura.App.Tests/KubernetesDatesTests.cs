@@ -19,7 +19,7 @@ public sealed class KubernetesDatesTests
     [Fact]
     public void Created_is_written_in_local_time_and_the_current_culture()
     {
-        using var culture = new CultureScope("de-DE");
+        using var culture = new CultureScope("de-DE", "en-US");
         var created = new DateTimeOffset(2026, 9, 16, 10, 30, 0, TimeSpan.Zero);
         var pod = Document("""{"metadata":{"creationTimestamp":"2026-09-16T10:30:00Z"}}""");
 

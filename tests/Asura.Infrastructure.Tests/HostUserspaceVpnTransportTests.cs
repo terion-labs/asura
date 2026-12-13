@@ -741,13 +741,13 @@ public sealed class HostUserspaceVpnTransportTests
     }
 
     [Theory]
-    [InlineData(1, 0, "could not log in", 1, "sensitive server output", "tailscale_login_failed")]
-    [InlineData(0, 1, "could not select the exit node", 2, "sensitive peer output", "tailscale_exit_node_failed")]
-    [InlineData(0, 1, "absent from this client's peer map", 2,
+    [InlineData(1, 0, "couldn't sign in", 1, "sensitive server output", "tailscale_login_failed")]
+    [InlineData(0, 1, "couldn't select the exit node", 2, "sensitive peer output", "tailscale_exit_node_failed")]
+    [InlineData(0, 1, "isn't in this client's peer map", 2,
         "invalid value \"sensitive-node\" for --exit-node; must be IP or hostname", "tailscale_exit_node_not_visible")]
-    [InlineData(0, 1, "absent from this client's peer map", 2,
+    [InlineData(0, 1, "isn't in this client's peer map", 2,
         "no node found in netmap with IP 100.64.0.9", "tailscale_exit_node_not_visible")]
-    [InlineData(0, 1, "does not offer an exit node", 2,
+    [InlineData(0, 1, "doesn't offer an exit node", 2,
         "node \"sensitive-node\" is not advertising an exit node", "tailscale_exit_node_not_advertised")]
     [InlineData(0, 1, "More than one visible device", 2,
         "ambiguous exit node name \"sensitive-node\"", "tailscale_exit_node_ambiguous")]

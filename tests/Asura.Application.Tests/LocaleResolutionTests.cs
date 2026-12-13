@@ -22,18 +22,45 @@ public sealed class LocaleResolutionTests
     [Fact]
     public void TheFirstPreferredLanguageThatShipsWins()
     {
-        var resolved = LocaleResolution.Resolve(LocalePreferences.Default, System("uk-UA", "uk-UA", "ru-RU", "en-US"), Production);
+        var resolved = LocaleResolution.Resolve(LocalePreferences.Default, System("uk-UA", "sw-KE", "uk-UA", "ru-RU", "en-US"), Production);
 
-        Assert.Equal("en", resolved.Language);
+        Assert.Equal("uk", resolved.Language);
         Assert.Equal("uk-UA", resolved.Region);
     }
 
     [Fact]
     public void NoShippedPreferredLanguageFallsBackToEnglish()
     {
-        var resolved = LocaleResolution.Resolve(LocalePreferences.Default, System("ja-JP", "ja-JP", "not a culture"), Production);
+        var resolved = LocaleResolution.Resolve(LocalePreferences.Default, System("ja-JP", "sw-KE", "not a culture"), Production);
 
         Assert.Equal("en", resolved.Language);
+    }
+
+    [Theory]
+    [InlineData("pt-BR", "pt-BR")]
+    [InlineData("pt-PT", "pt-PT")]
+    [InlineData("pt", "pt-PT")]
+    [InlineData("pt-AO", "pt-PT")]
+    [InlineData("pt-CV", "pt-PT")]
+    [InlineData("pt-GQ", "pt-PT")]
+    [InlineData("pt-GW", "pt-PT")]
+    [InlineData("pt-LU", "pt-PT")]
+    [InlineData("pt-MO", "pt-PT")]
+    [InlineData("pt-MZ", "pt-PT")]
+    [InlineData("pt-ST", "pt-PT")]
+    [InlineData("pt-TL", "pt-PT")]
+    public void PortugueseVariantsKeepBrazilianAndFallBackOthersToEuropeanPortuguese(string preferred, string expected)
+    {
+        var resolved = LocaleResolution.Resolve(LocalePreferences.Default, System(preferred, preferred), Production);
+
+        Assert.Equal(expected, resolved.Language);
+    }
+
+    [Fact]
+    public void PortugueseFallbackRespectsWhichVariantsShip()
+    {
+        Assert.Equal("pt-BR", LocaleResolution.MatchShipped("pt-AO", ["en", "pt-BR"]));
+        Assert.Null(LocaleResolution.MatchShipped("pt-AO", ["en"]));
     }
 
     [Fact]
@@ -43,7 +70,8 @@ public sealed class LocaleResolutionTests
 
         Assert.Equal("qps-Ploc", LocaleResolution.Resolve(pseudo, System("en-US", "en-US"), Development).Language);
         Assert.Equal("en", LocaleResolution.Resolve(pseudo, System("en-US", "en-US"), Production).Language);
-        Assert.Equal("en", LocaleResolution.Resolve(pseudo with { Language = "de" }, System("en-US", "en-US"), Development).Language);
+        Assert.Equal("de", LocaleResolution.Resolve(pseudo with { Language = "de" }, System("en-US", "en-US"), Production).Language);
+        Assert.Equal("en", LocaleResolution.Resolve(pseudo with { Language = "sw" }, System("en-US", "en-US"), Development).Language);
     }
 
     [Fact]
@@ -125,8 +153,9 @@ public sealed class LocaleResolutionTests
     [Fact]
     public void ProductionShipsNoPseudoLanguage()
     {
-        Assert.Equal(["en"], Production);
-        Assert.Equal(["en", "qps-Ploc"], Development);
+        Assert.Contains("en", Production, StringComparer.Ordinal);
+        Assert.DoesNotContain("qps-Ploc", Production, StringComparer.Ordinal);
+        Assert.Equal([.. Production, "qps-Ploc"], Development, StringComparer.Ordinal);
     }
 
     [Fact]
@@ -144,7 +173,7 @@ public sealed class LocaleResolutionTests
     [InlineData("")]
     [InlineData("en|de-DE")]
     [InlineData("en|de-DE|13")]
-    [InlineData("de|de-DE|")]
+    [InlineData("sw|de-DE|")]
     [InlineData("en|xx-YY|")]
     [InlineData("qps-Ploc|en-US|")]
     public void AHelperIgnoresWhatItCannotApply(string? value) =>

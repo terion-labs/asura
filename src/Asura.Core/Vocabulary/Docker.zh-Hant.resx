@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BlockIo" xml:space="preserve">
+    <value>區塊 I/O</value>
+  </data>
+  <data name="ChooseViewTooltip" xml:space="preserve">
+    <value>選擇檢視</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>關閉 Docker 面板</value>
+  </data>
+  <data name="CollapseStack" xml:space="preserve">
+    <value>收合 {name}</value>
+  </data>
+  <data name="ConnectionLabel" xml:space="preserve">
+    <value>連線 · {name}</value>
+  </data>
+  <data name="ConnectionLocal" xml:space="preserve">
+    <value>本機</value>
+  </data>
+  <data name="ContainerActionDone" xml:space="preserve">
+    <value>{action, select, start {容器已啟動} stop {容器已停止} restart {容器已重新啟動} pause {容器已暫停} resume {容器已繼續} other {容器已更新}}</value>
+  </data>
+  <data name="ContainerActionFailed" xml:space="preserve">
+    <value>{action, select, start {無法啟動容器} stop {無法停止容器} restart {無法重新啟動容器} pause {無法暫停容器} resume {無法繼續容器} other {無法更新容器}}</value>
+  </data>
+  <data name="ContainersNavName" xml:space="preserve">
+    <value>容器，{count, number}</value>
+  </data>
+  <data name="ContainersSection" xml:space="preserve">
+    <value>容器</value>
+  </data>
+  <data name="DownloadLogs" xml:space="preserve">
+    <value>下載所有容器日誌</value>
+  </data>
+  <data name="DownloadLogsNoSelection" xml:space="preserve">
+    <value>下載日誌前請先選取容器。</value>
+  </data>
+  <data name="EmptySectionBody" xml:space="preserve">
+    <value>請選擇其他資源類型，或重新整理引擎。</value>
+  </data>
+  <data name="EmptySectionHeading" xml:space="preserve">
+    <value>此區段沒有資源</value>
+  </data>
+  <data name="EngineCanceled" xml:space="preserve">
+    <value>已取消 Docker 作業。</value>
+  </data>
+  <data name="EngineCommandFailed" xml:space="preserve">
+    <value>Docker 無法完成此作業。</value>
+  </data>
+  <data name="EngineConnectFailed" xml:space="preserve">
+    <value>Asura 無法連線至此目標。</value>
+  </data>
+  <data name="EngineConnectedStatus" xml:space="preserve">
+    <value>已連線至 Docker 引擎 · {name}</value>
+  </data>
+  <data name="EngineConnectingStatus" xml:space="preserve">
+    <value>正在連線至 Docker 引擎 · {name}</value>
+  </data>
+  <data name="EngineConnectionUnsupported" xml:space="preserve">
+    <value>Docker 面板支援本機與 SSH 連線。</value>
+  </data>
+  <data name="EngineFileProbeInvalid" xml:space="preserve">
+    <value>容器檔案系統探測傳回無效的回應。</value>
+  </data>
+  <data name="EngineHeading" xml:space="preserve">
+    <value>引擎</value>
+  </data>
+  <data name="EngineLogSliceTooLarge" xml:space="preserve">
+    <value>所選的日誌區段超過 16 MB 顯示上限。請縮小搜尋範圍，或下載完整日誌。</value>
+  </data>
+  <data name="EngineNetworkNoFilesystem" xml:space="preserve">
+    <value>Docker 網路沒有檔案系統。</value>
+  </data>
+  <data name="EngineNoBrowseShell" xml:space="preserve">
+    <value>此 Docker 資源沒有可用於淺層檔案系統瀏覽的受支援 POSIX Shell。</value>
+  </data>
+  <data name="EngineNoShell" xml:space="preserve">
+    <value>此容器未安裝任何受支援的互動式 Shell：{shells}。</value>
+  </data>
+  <data name="EngineNotConnectedStatus" xml:space="preserve">
+    <value>未連線至 Docker 引擎 · {name}</value>
+  </data>
+  <data name="EngineOutputTooLarge" xml:space="preserve">
+    <value>Docker 傳回超過 {megabytes} MB 的資料。</value>
+  </data>
+  <data name="EnginePlatformUnknown" xml:space="preserve">
+    <value>Docker 引擎</value>
+  </data>
+  <data name="EngineResponseUnreadable" xml:space="preserve">
+    <value>Docker 傳回了 Asura 無法讀取的回應。</value>
+  </data>
+  <data name="EngineRunningStatus" xml:space="preserve">
+    <value>{count, number} 個執行中 · Docker {version}</value>
+  </data>
+  <data name="EngineRuntimeUnavailable" xml:space="preserve">
+    <value>此環境未安裝 Docker，或其背景服務未在執行。請安裝或啟動 Docker 後再重試。</value>
+  </data>
+  <data name="EngineTimedOut" xml:space="preserve">
+    <value>Docker 在作業逾時前未回應。</value>
+  </data>
+  <data name="EngineUnavailableStatus" xml:space="preserve">
+    <value>Docker 引擎無法使用 · {name}</value>
+  </data>
+  <data name="EngineVersionLabel" xml:space="preserve">
+    <value>Docker {version}</value>
+  </data>
+  <data name="EngineVolumeNeedsImage" xml:space="preserve">
+    <value>瀏覽磁碟區需要本機 Docker 映像檔來進行掛載。請提取或建置映像檔後再重試。</value>
+  </data>
+  <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
+    <value>瀏覽磁碟區需要包含受支援 POSIX Shell 的本機映像檔。</value>
+  </data>
+  <data name="ExpandStack" xml:space="preserve">
+    <value>展開 {name}</value>
+  </data>
+  <data name="FilesBrowserTitle" xml:space="preserve">
+    <value>{name} 的檔案</value>
+  </data>
+  <data name="FilesContinuationInvalid" xml:space="preserve">
+    <value>Docker 檔案接續權杖無效。</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>此位置不屬於所選的 Docker 資源。</value>
+  </data>
+  <data name="FilesNeedResume" xml:space="preserve">
+    <value>繼續容器以瀏覽其檔案</value>
+  </data>
+  <data name="FilesNeedStart" xml:space="preserve">
+    <value>啟動容器以瀏覽其檔案</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Docker 資源瀏覽為唯讀模式。</value>
+  </data>
+  <data name="FilesView" xml:space="preserve">
+    <value>檔案</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>追蹤</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>追蹤容器日誌</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>持續顯示新產生的日誌內容</value>
+  </data>
+  <data name="ImagesNavName" xml:space="preserve">
+    <value>映像檔，{count, number}</value>
+  </data>
+  <data name="ImagesSection" xml:space="preserve">
+    <value>映像檔</value>
+  </data>
+  <data name="InfoView" xml:space="preserve">
+    <value>資訊</value>
+  </data>
+  <data name="InlineShellMessage" xml:space="preserve">
+    <value>此 Shell 會保留在 Docker 面板中。若要將其並排於其他工作旁，請使用工具列中的「在新分頁中開啟 Shell」。</value>
+  </data>
+  <data name="InspectCommand" xml:space="preserve">
+    <value>命令</value>
+  </data>
+  <data name="InspectCreated" xml:space="preserve">
+    <value>建立時間</value>
+  </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>驅動程式</value>
+  </data>
+  <data name="InspectEntrypoint" xml:space="preserve">
+    <value>進入點</value>
+  </data>
+  <data name="InspectFailedTitle" xml:space="preserve">
+    <value>無法檢查資源</value>
+  </data>
+  <data name="InspectHostName" xml:space="preserve">
+    <value>主機名稱</value>
+  </data>
+  <data name="InspectId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="InspectImage" xml:space="preserve">
+    <value>映像檔</value>
+  </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>內部網路</value>
+  </data>
+  <data name="InspectIpAddress" xml:space="preserve">
+    <value>IP 位址</value>
+  </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>標籤</value>
+  </data>
+  <data name="InspectMountPoint" xml:space="preserve">
+    <value>掛載點</value>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>名稱</value>
+  </data>
+  <data name="InspectNetworkMode" xml:space="preserve">
+    <value>網路模式</value>
+  </data>
+  <data name="InspectOs" xml:space="preserve">
+    <value>作業系統</value>
+  </data>
+  <data name="InspectRunning" xml:space="preserve">
+    <value>執行中</value>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>範圍</value>
+  </data>
+  <data name="InspectStarted" xml:space="preserve">
+    <value>啟動時間</value>
+  </data>
+  <data name="InspectState" xml:space="preserve">
+    <value>狀態</value>
+  </data>
+  <data name="InspectSubnets" xml:space="preserve">
+    <value>子網路</value>
+  </data>
+  <data name="InspectTimeNeverSet" xml:space="preserve">
+    <value>從未</value>
+  </data>
+  <data name="InspectWorkingDirectory" xml:space="preserve">
+    <value>工作目錄</value>
+  </data>
+  <data name="InstallDocker" xml:space="preserve">
+    <value>安裝 Docker</value>
+  </data>
+  <data name="InstallGuideName" xml:space="preserve">
+    <value>開啟 Docker 安裝指南</value>
+  </data>
+  <data name="LoadedRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {尚未載入任何列} other {已載入 # 列}}</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>正在載入 Docker 資源</value>
+  </data>
+  <data name="LogFileTypeName" xml:space="preserve">
+    <value>容器日誌</value>
+  </data>
+  <data name="LogSearchContextLabel" xml:space="preserve">
+    <value>前後文</value>
+  </data>
+  <data name="LogSearchContextName" xml:space="preserve">
+    <value>搜尋前後文行數</value>
+  </data>
+  <data name="LogSearchTooltip" xml:space="preserve">
+    <value>在 Docker 主機上搜尋此容器的日誌。按下 Return 鍵開始搜尋。</value>
+  </data>
+  <data name="LogSearchWatermark" xml:space="preserve">
+    <value>搜尋此容器的日誌</value>
+  </data>
+  <data name="LogsErrorTitle" xml:space="preserve">
+    <value>Docker 日誌</value>
+  </data>
+  <data name="LogsView" xml:space="preserve">
+    <value>日誌</value>
+  </data>
+  <data name="MatchingRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {沒有符合的列} other {# 列符合}}</value>
+  </data>
+  <data name="NetworkIo" xml:space="preserve">
+    <value>網路 I/O</value>
+  </data>
+  <data name="NetworksNavName" xml:space="preserve">
+    <value>網路，{count, number}</value>
+  </data>
+  <data name="NetworksSection" xml:space="preserve">
+    <value>網路</value>
+  </data>
+  <data name="NoLogRowsBody" xml:space="preserve">
+    <value>此容器在目前檢視中沒有任何日誌。</value>
+  </data>
+  <data name="NoLogRowsHeading" xml:space="preserve">
+    <value>沒有日誌列</value>
+  </data>
+  <data name="OpenShellInNewTab" xml:space="preserve">
+    <value>在新分頁中開啟 Shell</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Docker 面板</value>
+  </data>
+  <data name="PauseContainer" xml:space="preserve">
+    <value>暫停容器</value>
+  </data>
+  <data name="PauseStackName" xml:space="preserve">
+    <value>暫停 {stack}</value>
+  </data>
+  <data name="PauseStackTooltip" xml:space="preserve">
+    <value>暫停 {stack} 中執行中的容器</value>
+  </data>
+  <data name="ReadingResourcesBody" xml:space="preserve">
+    <value>Docker 在本機電腦與已儲存的 SSH 連線上的運作方式完全相同。</value>
+  </data>
+  <data name="ReadingResourcesHeading" xml:space="preserve">
+    <value>正在讀取 Docker 資源…</value>
+  </data>
+  <data name="RefreshResources" xml:space="preserve">
+    <value>重新整理 Docker 資源</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {沒有資源} other {# 個資源}}</value>
+  </data>
+  <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
+    <value>{count, plural, =0 {沒有資源} other {# 個資源}} · 正在載入大小…</value>
+  </data>
+  <data name="ResourceTypesName" xml:space="preserve">
+    <value>Docker 資源類型</value>
+  </data>
+  <data name="ResourceViewName" xml:space="preserve">
+    <value>資源檢視</value>
+  </data>
+  <data name="RestartContainer" xml:space="preserve">
+    <value>重新啟動容器</value>
+  </data>
+  <data name="RestartStackName" xml:space="preserve">
+    <value>重新啟動 {stack}</value>
+  </data>
+  <data name="RestartStackTooltip" xml:space="preserve">
+    <value>重新啟動 {stack} 中執行中的容器</value>
+  </data>
+  <data name="ResumeContainer" xml:space="preserve">
+    <value>繼續容器</value>
+  </data>
+  <data name="ResumeStackName" xml:space="preserve">
+    <value>繼續 {stack}</value>
+  </data>
+  <data name="ResumeStackTooltip" xml:space="preserve">
+    <value>繼續 {stack} 中已暫停的容器</value>
+  </data>
+  <data name="RunningContainerCount" xml:space="preserve">
+    <value>{count, number} 個執行中</value>
+  </data>
+  <data name="SaveLogsDialogTitle" xml:space="preserve">
+    <value>儲存容器日誌</value>
+  </data>
+  <data name="SectionListName" xml:space="preserve">
+    <value>{section, select, Containers {Docker 容器} Images {Docker 映像檔} Volumes {Docker 磁碟區} Networks {Docker 網路} other {Docker}}</value>
+  </data>
+  <data name="ShellFindingMessage" xml:space="preserve">
+    <value>正在檢查此容器內常見的互動式 Shell 路徑。</value>
+  </data>
+  <data name="ShellFindingTitle" xml:space="preserve">
+    <value>正在尋找容器 Shell…</value>
+  </data>
+  <data name="ShellNeedsResume" xml:space="preserve">
+    <value>繼續容器以開啟 Shell</value>
+  </data>
+  <data name="ShellNeedsStart" xml:space="preserve">
+    <value>啟動容器以開啟 Shell</value>
+  </data>
+  <data name="ShellNotFoundTitle" xml:space="preserve">
+    <value>找不到互動式 Shell</value>
+  </data>
+  <data name="ShellNotRunningMessage" xml:space="preserve">
+    <value>啟動此容器以在其中開啟 Shell。</value>
+  </data>
+  <data name="ShellNotRunningTitle" xml:space="preserve">
+    <value>容器未在執行</value>
+  </data>
+  <data name="ShellOpeningTitle" xml:space="preserve">
+    <value>正在開啟容器 Shell…</value>
+  </data>
+  <data name="ShellUnavailableTitle" xml:space="preserve">
+    <value>無法使用容器 Shell</value>
+  </data>
+  <data name="ShellView" xml:space="preserve">
+    <value>Shell</value>
+  </data>
+  <data name="StackActionDone" xml:space="preserve">
+    <value>{action, select, start {{stack} 已啟動 · {count, plural, other {# 個容器}}} stop {{stack} 已停止 · {count, plural, other {# 個容器}}} restart {{stack} 已重新啟動 · {count, plural, other {# 個容器}}} pause {{stack} 已暫停 · {count, plural, other {# 個容器}}} resume {{stack} 已繼續 · {count, plural, other {# 個容器}}} other {{stack} 已更新 · {count, plural, other {# 個容器}}}}</value>
+  </data>
+  <data name="StackActionFailed" xml:space="preserve">
+    <value>{action, select, start {無法啟動 {stack} 中的所有容器} stop {無法停止 {stack} 中的所有容器} restart {無法重新啟動 {stack} 中的所有容器} pause {無法暫停 {stack} 中的所有容器} resume {無法繼續 {stack} 中的所有容器} other {無法更新 {stack} 中的所有容器}}</value>
+  </data>
+  <data name="StackRunningSummary" xml:space="preserve">
+    <value>{running, number}/{count, number} 個執行中</value>
+  </data>
+  <data name="StackStandaloneContainers" xml:space="preserve">
+    <value>獨立容器</value>
+  </data>
+  <data name="StackStoppedSummary" xml:space="preserve">
+    <value>{count, number} 個已停止</value>
+  </data>
+  <data name="StartContainer" xml:space="preserve">
+    <value>啟動容器</value>
+  </data>
+  <data name="StartStackName" xml:space="preserve">
+    <value>啟動 {stack}</value>
+  </data>
+  <data name="StartStackTooltip" xml:space="preserve">
+    <value>啟動 {stack} 中的所有容器</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>正在連線至 Docker…</value>
+  </data>
+  <data name="StatusRetryAvailable" xml:space="preserve">
+    <value>可重試</value>
+  </data>
+  <data name="StopContainer" xml:space="preserve">
+    <value>停止容器</value>
+  </data>
+  <data name="StopStackName" xml:space="preserve">
+    <value>停止 {stack}</value>
+  </data>
+  <data name="StopStackTooltip" xml:space="preserve">
+    <value>停止 {stack} 中的所有容器</value>
+  </data>
+  <data name="UnavailableBody" xml:space="preserve">
+    <value>請使用「重試」再次檢查。</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Docker 資源無法使用</value>
+  </data>
+  <data name="UnavailableTitle" xml:space="preserve">
+    <value>Docker 無法使用</value>
+  </data>
+  <data name="VolumesNavName" xml:space="preserve">
+    <value>磁碟區，{count, number}</value>
+  </data>
+  <data name="VolumesSection" xml:space="preserve">
+    <value>磁碟區</value>
+  </data>
+</root>

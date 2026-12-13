@@ -272,7 +272,7 @@ public sealed class KubernetesResourceDetailsTests
         await panel.Initialization;
         panel.SelectedResource = Assert.Single(panel.Resources);
         await panel.SelectionLoading;
-        Assert.Contains("Permission", panel.EventsStatus, StringComparison.Ordinal);
+        Assert.Contains("permission", panel.EventsStatus, StringComparison.Ordinal);
         Assert.Equal("fixture", Assert.Single(panel.DetailProperties, row => row.Label == "Name").Value);
         Assert.Empty(panel.RelatedEvents);
     }

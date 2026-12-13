@@ -89,7 +89,7 @@
     <value>The browser stopped.</value>
   </data>
   <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
-    <value>The built-in profile has one encrypted browser session per workspace. Settings won't issue a broad cross-workspace clear.</value>
+    <value>The built-in profile has one encrypted browser session per workspace. Settings won't clear data across workspaces.</value>
   </data>
   <data name="CatalogDefaultProfileRules" xml:space="preserve">
     <value>The default browser profile must stay on and can't use saved credentials.</value>
@@ -158,23 +158,23 @@
     <comment>Clear browser data result.</comment>
   </data>
   <data name="ClearNotConfirmed" xml:space="preserve">
-    <value>The embedded browser did not confirm that profile data was cleared.</value>
+    <value>The embedded browser didn't confirm that profile data was cleared.</value>
     <comment>Clear browser data result.</comment>
   </data>
   <data name="ClearOtherRevisionOpen" xml:space="preserve">
-    <value>An open browser still owns another revision of this profile. Close it before clearing data.</value>
+    <value>An open browser is still using another revision of this profile. Close it before clearing data.</value>
     <comment>Clear browser data result.</comment>
   </data>
   <data name="ClearProfileCanceled" xml:space="preserve">
-    <value>Browser profile clearing was canceled.</value>
+    <value>Clearing the browser profile was canceled.</value>
     <comment>Clear browser data result.</comment>
   </data>
   <data name="ClearProfileNotOpened" xml:space="preserve">
-    <value>The encrypted browser profile could not be opened for clearing.</value>
+    <value>Couldn't open the encrypted browser profile to clear it.</value>
     <comment>Clear browser data result.</comment>
   </data>
   <data name="ClearRevisionFailed" xml:space="preserve">
-    <value>The embedded browser could not clear this exact profile revision.</value>
+    <value>The embedded browser couldn't clear this exact profile revision.</value>
     <comment>Clear browser data result.</comment>
   </data>
   <data name="CloseFindName" xml:space="preserve">
@@ -232,7 +232,7 @@
     <comment>Browser panel failure.</comment>
   </data>
   <data name="DownloadCanceledBody" xml:space="preserve">
-    <value>No file was saved by this download.</value>
+    <value>No file was saved.</value>
   </data>
   <data name="DownloadCanceledTitle" xml:space="preserve">
     <value>Download canceled</value>
@@ -320,11 +320,11 @@
     <value>Asura couldn't clear the browsing history. Try again.</value>
   </data>
   <data name="HistoryNoNext" xml:space="preserve">
-    <value>No next browser history entry is available.</value>
+    <value>There's no next entry in browser history.</value>
     <comment>Browser panel failure.</comment>
   </data>
   <data name="HistoryNoPrevious" xml:space="preserve">
-    <value>No previous browser history entry is available.</value>
+    <value>There's no previous entry in browser history.</value>
     <comment>Browser panel failure.</comment>
   </data>
   <data name="HistoryUnavailableNotSaving" xml:space="preserve">
@@ -334,11 +334,11 @@
     <value>Browsing history isn't available right now. Try again.</value>
   </data>
   <data name="NavigateNotReady" xml:space="preserve">
-    <value>The browser cannot navigate before its native renderer is ready.</value>
+    <value>The browser can't navigate before its native renderer is ready.</value>
     <comment>Browser panel failure.</comment>
   </data>
   <data name="NavigationAddressMissing" xml:space="preserve">
-    <value>The browser did not report the completed top-level address.</value>
+    <value>The browser didn't report the completed top-level address.</value>
     <comment>Browser panel failure.</comment>
   </data>
   <data name="NavigationAlreadyInProgress" xml:space="preserve">
@@ -346,15 +346,15 @@
     <comment>Browser panel failure.</comment>
   </data>
   <data name="NavigationCertificateRejected" xml:space="preserve">
-    <value>The page was blocked because its certificate could not be trusted.</value>
+    <value>The page was blocked because its certificate couldn't be trusted.</value>
     <comment>Browser panel failure.</comment>
   </data>
   <data name="NavigationLoadFailed" xml:space="preserve">
-    <value>The browser could not load the requested page.</value>
+    <value>The browser couldn't load the requested page.</value>
     <comment>Browser panel failure.</comment>
   </data>
   <data name="NavigationNetworkUnavailable" xml:space="preserve">
-    <value>The page is unavailable because the network connection could not be reached.</value>
+    <value>The page is unavailable because the network couldn't be reached.</value>
     <comment>Browser panel failure.</comment>
   </data>
   <data name="NavigationPolicyBlocked" xml:space="preserve">
@@ -490,7 +490,7 @@
     <comment>Button that closes a web page pop-up.</comment>
   </data>
   <data name="PopupOrigin" xml:space="preserve">
-    <value>Popup · {origin}</value>
+    <value>Pop-up · {origin}</value>
     <comment>Pop-up header; {origin} is the page's scheme and host, e.g. https://example.com.</comment>
   </data>
   <data name="PreviousFindMatchName" xml:space="preserve">
@@ -500,7 +500,7 @@
     <value>Previous match</value>
   </data>
   <data name="PrivatePanelsOwnContext" xml:space="preserve">
-    <value>Each private panel owns a different in-memory context. Close that panel to destroy its cookies, cache, and site data.</value>
+    <value>Each private panel uses its own in-memory session. Close the panel to clear its cookies, cache, and site data.</value>
   </data>
   <data name="PrivateProfileCreated" xml:space="preserve">
     <value>Private browser profile created. Its session is discarded when its panel closes.</value>
@@ -564,7 +564,7 @@
     <comment>Browser panel failure.</comment>
   </data>
   <data name="ReloadNotReady" xml:space="preserve">
-    <value>The browser cannot reload before its native renderer is ready.</value>
+    <value>The browser can't reload before its native renderer is ready.</value>
     <comment>Browser panel failure.</comment>
   </data>
   <data name="ReloadPage" xml:space="preserve">
@@ -654,18 +654,18 @@
     <comment>Browser startup failure.</comment>
   </data>
   <data name="StartupCouldNotStart" xml:space="preserve">
-    <value>The browser could not start.</value>
+    <value>The browser couldn't start.</value>
     <comment>Browser startup failure.</comment>
   </data>
   <data name="StartupCouldNotStartRestart" xml:space="preserve">
-    <value>The browser could not start. You can use the other tools and restart Asura to try the browser again.</value>
+    <value>The browser couldn't start. You can use the other tools and restart Asura to try the browser again.</value>
     <comment>Browser startup recovery message.</comment>
   </data>
   <data name="StartupFailedTitle" xml:space="preserve">
     <value>Browser startup failed</value>
   </data>
   <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
-    <value>Browser profile recovery has not finished.</value>
+    <value>Browser profile recovery hasn't finished.</value>
     <comment>Browser startup failure.</comment>
   </data>
   <data name="StartupSavedDataUnavailable" xml:space="preserve">
@@ -689,7 +689,7 @@
     <comment>Browser startup recovery message.</comment>
   </data>
   <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
-    <value>Saved website data could not be restored. You may need to sign in again.</value>
+    <value>Couldn't restore saved website data. You may need to sign in again.</value>
     <comment>Browser startup recovery message.</comment>
   </data>
   <data name="StatusBlocked" xml:space="preserve">
@@ -731,7 +731,7 @@
     <value>Stop loading</value>
   </data>
   <data name="StopNotReady" xml:space="preserve">
-    <value>The browser cannot stop before its native renderer is ready.</value>
+    <value>The browser can't stop before its native renderer is ready.</value>
     <comment>Browser panel failure.</comment>
   </data>
   <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
@@ -743,7 +743,7 @@
     <comment>Accessible help text of the web page area.</comment>
   </data>
   <data name="SystemBrowserFailed" xml:space="preserve">
-    <value>The system browser couldn’t be opened.</value>
+    <value>Couldn't open the system browser.</value>
   </data>
   <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
     <value>Navigate this panel to an HTTP or HTTPS page before opening it in the system browser.</value>

@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>ยกเลิกการทำงานของเบราว์เซอร์แล้ว</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>เบราว์เซอร์ไม่สามารถดำเนินการนั้นให้เสร็จสิ้นได้</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>เบราว์เซอร์ไม่สามารถดำเนินการนั้นให้เสร็จสิ้นได้ ลองใหม่อีกครั้ง</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>เบราว์เซอร์ดำเนินการนั้นไม่ทันเวลา ลองใหม่อีกครั้ง</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>การทำงานของเบราว์เซอร์</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>ที่อยู่เบราว์เซอร์</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>คำแนะนำที่อยู่เบราว์เซอร์</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>เพิ่มการยืนยันตัวตน HTTP แล้ว รหัสผ่านถูกจัดเก็บไว้ใน {store} เท่านั้น</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>ยกเลิกการผูกการยืนยันตัวตน HTTP ออกจากโปรไฟล์นี้แล้ว</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>ป้อนรหัสผ่านก่อนผูกการยืนยันตัวตน HTTP</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, other {รหัสผ่านการยืนยันตัวตน HTTP ต้องยาวไม่เกิน # ไบต์ UTF-8}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>พอร์ตสำหรับการยืนยันตัวตน HTTP ต้องเว้นว่างไว้หรือเป็นตัวเลขตั้งแต่ 1 ถึง 65535</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Asura ไม่สามารถบันทึกข้อมูลลงชื่อเข้าใช้ด้วยค่าเหล่านี้ได้ ตรวจสอบโฮสต์ พอร์ต realm และชื่อผู้ใช้ แล้วบันทึกอีกครั้ง</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>ลบการยืนยันตัวตน HTTP แล้ว แต่ไม่สามารถลบรหัสผ่านออกจาก {store} ได้ โปรดลบออกในการตั้งค่า › ความปลอดภัยและข้อมูลลับ</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>เลือกเส้นทางเครือข่ายที่ได้รับอนุญาตให้ใช้รหัสผ่านนี้</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>อัปเดตการยืนยันตัวตน HTTP แล้ว พาเนลเบราว์เซอร์ที่เปิดอยู่จะยังคงใช้รีวิชันโปรไฟล์ที่ปักหมุดไว้</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>อัปเดตการยืนยันตัวตน HTTP แล้ว แต่ไม่สามารถลบรหัสผ่านก่อนหน้าออกจาก {store} ได้ โปรดลบออกในการตั้งค่า › ความปลอดภัยและข้อมูลลับ</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>ระบบอัตโนมัติของเบราว์เซอร์หยุดชั่วคราวหลังเกิดการทำงานที่ไม่แน่นอนหรือไม่ได้รับอนุญาต หน้าเว็บนี้ถูกเก็บรักษาไว้แล้ว เปิดแท็บใหม่เพื่อดำเนินการอัตโนมัติต่อ</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>ไม่สามารถเริ่มการทำงานของเบราว์เซอร์ได้</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>สถานะของเบราว์เซอร์ไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>เบราว์เซอร์หยุดทำงานแล้ว</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>โปรไฟล์ในตัวมีเซสชันเบราว์เซอร์ที่เข้ารหัสหนึ่งเซสชันต่อพื้นที่ทำงาน การตั้งค่าจะไม่ล้างข้อมูลข้ามพื้นที่ทำงาน</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>โปรไฟล์เบราว์เซอร์เริ่มต้นต้องเปิดใช้งานไว้เสมอ และไม่สามารถใช้ข้อมูลรับรองที่บันทึกไว้ได้</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>ไม่สามารถลบโปรไฟล์เบราว์เซอร์เริ่มต้นได้</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Asura ไม่เชื่อถือใบรับรองสำหรับ {address}</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>ใบรับรองถูกปฏิเสธ</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>เลือกตำแหน่งสำหรับบันทึก {fileName} ไฟล์ที่บันทึกจะอยู่นอกโปรไฟล์เบราว์เซอร์ที่เข้ารหัส</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>เลือกตำแหน่งดาวน์โหลด</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>ล้างหมวดหมู่ข้อมูลเบราว์เซอร์ที่เลือกออกจากรีวิชันโปรไฟล์นี้แล้ว</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>ปิดแท็บเบราว์เซอร์ที่ใช้โปรไฟล์นี้ แล้วรีเซ็ตเนื้อหาเว็บที่บันทึกไว้</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>ล้างคุกกี้ออกจากรีวิชันโปรไฟล์เบราว์เซอร์นี้แล้ว</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>ยกเลิกการล้างข้อมูลเบราว์เซอร์แล้ว</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>ข้อมูลเบราว์เซอร์ที่บันทึกไว้จะถูกเก็บไว้ระหว่างรอการกู้คืน โปรดลองกู้คืนอีกครั้งก่อนล้างข้อมูล</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>การล้างข้อมูลเบราว์เซอร์ยังไม่พร้อมใช้งานใน Asura เวอร์ชันนี้</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>ลบสถานะเบราว์เซอร์ที่เข้ารหัสของโปรไฟล์ที่เลือกแล้ว</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>ล้างประวัติการเข้าชม</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>ล้างข้อมูลเบราว์เซอร์แล้ว แต่การล้างประวัติการเข้าชมถูกยกเลิก</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>ล้างข้อมูลเบราว์เซอร์แล้ว แต่ Asura ไม่สามารถล้างประวัติการเข้าชมได้ โปรดลองล้างอีกครั้ง</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>ล้างการยืนยันตัวตน HTTP ออกจากรีวิชันโปรไฟล์เบราว์เซอร์นี้แล้ว</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>รีวิชันโปรไฟล์นี้ไม่มีข้อมูลเบราว์เซอร์</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>เบราว์เซอร์ในตัวไม่ได้ยืนยันว่าข้อมูลโปรไฟล์ถูกล้างแล้ว</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>เบราว์เซอร์ที่เปิดอยู่ยังคงใช้รีวิชันอื่นของโปรไฟล์นี้ โปรดปิดก่อนล้างข้อมูล</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>ยกเลิกการล้างโปรไฟล์เบราว์เซอร์แล้ว</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>ไม่สามารถเปิดโปรไฟล์เบราว์เซอร์ที่เข้ารหัสเพื่อล้างข้อมูลได้</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>เบราว์เซอร์ในตัวไม่สามารถล้างรีวิชันโปรไฟล์นี้ได้</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>ปิดการค้นหาในหน้า</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>ปิดการค้นหา</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>ปิดพาเนลเบราว์เซอร์</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>การเชื่อมต่อเบราว์เซอร์ล้มเหลว</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>คัดลอกที่อยู่รูปภาพ</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>คัดลอกที่อยู่ลิงก์</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>เครื่องมือสำหรับนักพัฒนา</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>เปิดรูปภาพในแท็บใหม่</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>เปิดลิงก์ในพาเนลใหม่</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>ข้อมูลเบราว์เซอร์ที่บันทึกไว้จะถูกเก็บไว้ในขณะที่เบราว์เซอร์ไม่พร้อมใช้งาน ใช้ “ลองเปิดเบราว์เซอร์ใหม่” เพื่อกู้คืนข้อมูล</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>เครื่องมือสำหรับนักพัฒนา</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>เครื่องมือสำหรับนักพัฒนาจะยังไม่พร้อมใช้งานจนกว่าเบราว์เซอร์จะพร้อม</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>หน้านี้พยายามขัดจังหวะเบราว์เซอร์ด้วยกล่องโต้ตอบ</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>บล็อกกล่องโต้ตอบของหน้าเว็บแล้ว</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>ปิดการแจ้งเตือนเหตุการณ์ของเบราว์เซอร์</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>เอกสารในเบราว์เซอร์เปลี่ยนแปลงหลังจากได้รับอนุญาตให้นำทางแล้ว</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>ไม่มีไฟล์ที่ถูกบันทึก</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>ยกเลิกการดาวน์โหลดแล้ว</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>บันทึกไฟล์ไปยังตำแหน่งที่คุณเลือกแล้ว</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>บันทึก {fileName} ไปยังตำแหน่งที่คุณเลือกแล้ว</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>ดาวน์โหลดเสร็จสมบูรณ์</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>ความคืบหน้าการดาวน์โหลด</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>ได้รับแล้ว {received}</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>ได้รับแล้ว {received} จาก {total}</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>กำลังดาวน์โหลด {fileName}</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>ข้อมูลเซสชันเบราว์เซอร์แบบถาวรจะถูกเข้ารหัสไว้ระหว่างการเปิดใช้งานแอป</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>เอนจินเบราว์เซอร์ในตัวทำงานล้มเหลว</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>ป้อนที่อยู่ HTTP หรือ HTTPS แบบเต็ม เช่น https://example.com</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>การแจ้งเตือนเหตุการณ์เบราว์เซอร์</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>เสียง</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>วิดีโอ</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>ค้นหาในหน้า</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>ค้นหาในหน้า</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number} จาก {count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>ไม่พบรายการที่ตรงกัน</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>จำนวนผลการค้นหา</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>กำลังค้นหา…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>ค้นหาข้อความในหน้า</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>ไปข้างหน้า</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>ย้อนกลับ</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>ไปข้างหน้า</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Asura ไม่สามารถล้างประวัติการเข้าชมได้ ลองใหม่อีกครั้ง</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>ไม่มีรายการถัดไปในประวัติเบราว์เซอร์</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>ไม่มีรายการก่อนหน้าในประวัติเบราว์เซอร์</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>ประวัติการเข้าชมไม่พร้อมใช้งานในขณะนี้ หน้าที่คุณเข้าชมจะไม่ถูกบันทึกไว้</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>ประวัติการเข้าชมไม่พร้อมใช้งานในขณะนี้ ลองใหม่อีกครั้ง</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>เบราว์เซอร์ไม่สามารถนำทางได้ก่อนที่ตัวเรนเดอร์เนทีฟจะพร้อม</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>เบราว์เซอร์ไม่ได้รายงานที่อยู่ระดับบนสุดที่โหลดเสร็จสมบูรณ์</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>เบราว์เซอร์กำลังดำเนินการนำทางระดับบนสุดอยู่แล้ว</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>หน้านี้ถูกบล็อกเนื่องจากไม่สามารถเชื่อถือใบรับรองได้</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>เบราว์เซอร์ไม่สามารถโหลดหน้าเว็บที่ร้องขอได้</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>หน้านี้ไม่พร้อมใช้งานเนื่องจากไม่สามารถเชื่อมต่อเครือข่ายได้</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>เบราว์เซอร์บล็อกการนำทางระดับบนสุดที่อยู่นอกเหนือนโยบายปลายทางที่ได้รับอนุญาต</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>หน้าเว็บใช้เวลาตอบสนองนานเกินไป</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>เบราว์เซอร์บล็อกที่อยู่ระดับบนสุดที่ไม่รองรับ</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>ผลลัพธ์ที่ตรงกันถัดไป</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>รายการถัดไป</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>ไม่มีข้อมูลเว็บที่บันทึกไว้หรือที่ใช้งานอยู่สำหรับโปรไฟล์นี้</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>เปิดเครื่องมือสำหรับนักพัฒนาของเบราว์เซอร์</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>เปิดหน้าปัจจุบันในเบราว์เซอร์ของระบบ</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>เปิดในเบราว์เซอร์ของระบบเพื่อลงชื่อเข้าใช้</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>ยกเลิกการทำงานของเบราว์เซอร์แล้ว</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>ค้นหาในหน้า…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>เปิดในเบราว์เซอร์ของระบบ</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>หน้าเว็บหยุดทำงานโดยไม่คาดคิดและถูกรีสตาร์ตใหม่แล้ว คุกกี้และข้อมูลเว็บไซต์ที่บันทึกไว้ยังคงอยู่ แต่ข้อมูลฟอร์มที่ยังไม่ได้บันทึกและสถานะอื่นของหน้าเว็บสูญหายไปแล้ว</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>รีสตาร์ตหน้าเว็บแล้ว</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>เบราว์เซอร์ไม่สามารถรีสตาร์ตหน้าเว็บได้ สถานะหน้าเว็บที่ยังไม่ได้บันทึกสูญหายไปแล้ว</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>หน้าเว็บหยุดทำงาน</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>พาเนลเบราว์เซอร์นี้ปิดไปแล้ว เปิดพาเนลเบราว์เซอร์ใหม่แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>เบราว์เซอร์: {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>สิทธิ์ของเบราว์เซอร์</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>กล้อง</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>คลิปบอร์ด</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin} ขอใช้{permissions} แต่ Asura ไม่อนุญาต</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>ปฏิเสธสิทธิ์แล้ว</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>อุปกรณ์ที่เชื่อมต่ออยู่</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>ไฟล์บนคอมพิวเตอร์เครื่องนี้</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>ตำแหน่งของคุณ</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>ไมโครโฟน</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>การแจ้งเตือน</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>ฟีเจอร์อื่นของเบราว์เซอร์</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>การบันทึกหน้าจอ</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>พื้นที่จัดเก็บข้อมูลของเว็บไซต์</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>เซสชันที่เข้ารหัส กู้คืนเมื่อเปิดแอปใหม่</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>เซสชันส่วนตัว ลบทิ้งเมื่อปิดพาเนล</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>นโยบายที่ไม่รองรับ</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>โปรไฟล์: {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>โปรไฟล์เบราว์เซอร์ที่ปักหมุดไว้</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>ปิดป๊อปอัป</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>ป๊อปอัป · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>ผลลัพธ์ที่ตรงกันก่อนหน้า</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>รายการก่อนหน้า</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>พาเนลส่วนตัวแต่ละอันจะใช้เซสชันในหน่วยความจำของตนเอง ปิดพาเนลเพื่อล้างคุกกี้ แคช และข้อมูลเว็บไซต์ของพาเนลนั้น</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>สร้างโปรไฟล์เบราว์เซอร์ส่วนตัวแล้ว เซสชันจะถูกลบทิ้งเมื่อปิดพาเนล</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>โพรเซสของเบราว์เซอร์ในตัวหยุดทำงานโดยไม่คาดคิด</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>เซสชันที่เข้ารหัส กู้คืนระหว่างการเปิดใช้งาน</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>ใช้เฉพาะในพาเนลเบราว์เซอร์ใหม่นี้เท่านั้น</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>นโยบายเบราว์เซอร์ที่ไม่รองรับ</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>สร้างโปรไฟล์เบราว์เซอร์แล้ว เซสชันจะถูกกู้คืนจากที่จัดเก็บข้อมูลที่เข้ารหัส</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, other {# เซสชันเบราว์เซอร์ที่เปิดอยู่}}, {panels, plural, other {# พาเนลที่ใช้อยู่}}, บันทึกข้อมูลที่เข้ารหัสไว้ {bytes, plural, other {# ไบต์}} ระหว่างการเปิดใช้งาน</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>ลบเมตาดาตาของโปรไฟล์เบราว์เซอร์แล้ว พาเนลที่เปิดอยู่จะยังคงใช้รีวิชันที่ปักหมุดไว้จนกว่าจะปิด</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>ลบโปรไฟล์เบราว์เซอร์แล้ว แต่ไม่สามารถลบรหัสผ่านเดิมออกจาก {store} ได้ โปรดลบออกในการตั้งค่า › ความปลอดภัยและข้อมูลลับ</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>ปิดใช้งานโปรไฟล์เบราว์เซอร์แล้ว พาเนลที่เปิดอยู่จะยังคงใช้รีวิชันที่ปักหมุดไว้</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>เปิดใช้งานโปรไฟล์เบราว์เซอร์สำหรับพาเนลใหม่แล้ว</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>ไม่มีโปรไฟล์เบราว์เซอร์นั้นอยู่อีกต่อไป</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · พื้นที่ทำงานแบบแยก</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, other {ป้อนชื่อโปรไฟล์ความยาวไม่เกิน # ตัวอักษรโดยไม่มีการขึ้นบรรทัดใหม่ แล้วสร้างอีกครั้ง}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>โปรไฟล์เบราว์เซอร์ “{name}” ถูกปิดอยู่ เปิดใช้งานหรือเลือกโปรไฟล์อื่น แล้วเปิดพาเนลนี้อีกครั้ง</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>ไม่มีโปรไฟล์เบราว์เซอร์ที่เลือกอยู่อีกต่อไป เลือกโปรไฟล์อื่นในการตั้งค่าเบราว์เซอร์ แล้วเปิดพาเนลนี้อีกครั้ง</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>ตัวเรนเดอร์เบราว์เซอร์ในตัวกำลังกู้คืนจากสแนปช็อตเอกสารที่หมดเวลา</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>เบราว์เซอร์ไม่สามารถโหลดซ้ำได้ก่อนที่ตัวเรนเดอร์เนทีฟจะพร้อม</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>โหลดหน้าใหม่</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>โหลดหน้าใหม่</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>โหลดใหม่</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>ตัวเรนเดอร์ของเบราว์เซอร์ถูกตัดการเชื่อมต่อ</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>ตัวเรนเดอร์ของเบราว์เซอร์ทำงานล้มเหลว</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>รีสตาร์ต Asura</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>กำลังลองใหม่…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>โดยตรง</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>เครือข่ายพื้นที่ทำงาน · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>เรียกใช้การดำเนินการกู้คืนเบราว์เซอร์</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>ยังไม่ได้ตั้งค่าตัวช่วยแซนด์บ็อกซ์ของเบราว์เซอร์ และระบบนี้ไม่อนุญาตให้ใช้ user namespaces แบบไม่มีสิทธิ์พิเศษ กำหนดให้ root เป็นเจ้าของ {path} ด้วยโหมด 4755 หรืออนุญาต user namespaces สำหรับ Asura ดูวิธีทั้งสองแบบได้ในส่วน Linux ของ README</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>เบราว์เซอร์ต้องใช้ user namespaces แบบไม่มีสิทธิ์พิเศษ ซึ่งระบบนี้ไม่อนุญาต ให้ติดตั้งแพ็กเกจ .deb หรือ .rpm แทน หรืออนุญาต user namespaces สำหรับ Asura ดูวิธีทั้งสองแบบได้ในส่วน Linux ของ README</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>เบราว์เซอร์ไม่สามารถทำงานได้ในขณะที่ Asura รันด้วยสิทธิ์ root โปรดเปิด Asura ด้วยผู้ใช้ทั่วไป</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>เซสชันเบราว์เซอร์ถูกปิดแล้ว</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>สถานะเซสชันเบราว์เซอร์</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>แยกตามพื้นที่ทำงาน</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>พาเนลเริ่มต้นแบบเดิมจะแยกเก็บเซสชันเบราว์เซอร์ที่เข้ารหัสสำหรับแต่ละพื้นที่ทำงาน</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>ใช้ร่วมกันทุกพื้นที่ทำงาน</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>พาเนลเริ่มต้นแบบเดิมจะใช้เซสชันเบราว์เซอร์ที่เข้ารหัสชุดเดียวกัน</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>เบราว์เซอร์นี้ไม่สามารถใช้พร็อกซี SOCKS ได้ โปรดเลือกเส้นทางอื่น</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Asura ไม่สามารถเริ่มเบราว์เซอร์ในการเชื่อมต่อนี้ได้ ลองใหม่อีกครั้ง หรือเลือกการเชื่อมต่ออื่นจากเมนูการเชื่อมต่อ</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>เบราว์เซอร์เริ่มทำงานไม่ทันเวลา ลองใหม่อีกครั้ง หรือเลือกการเชื่อมต่ออื่นจากเมนูการเชื่อมต่อ</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>กำลังเริ่มเบราว์เซอร์…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>เบราว์เซอร์กำลังปิดตัวลง</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>ไม่สามารถเริ่มการทำงานของเบราว์เซอร์ได้</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>ไม่สามารถเริ่มการทำงานของเบราว์เซอร์ได้ คุณสามารถใช้เครื่องมืออื่นได้ตามปกติ และรีสตาร์ต Asura เพื่อลองเปิดเบราว์เซอร์อีกครั้ง</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>เริ่มการทำงานของเบราว์เซอร์ล้มเหลว</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>การกู้คืนโปรไฟล์เบราว์เซอร์ยังไม่เสร็จสิ้น</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>ข้อมูลเบราว์เซอร์ที่บันทึกไว้ไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>เซสชันเบราว์เซอร์ที่บันทึกไว้จำเป็นต้องได้รับการกู้คืน ลองเปิดเบราว์เซอร์ใหม่เมื่อพื้นที่ทำงานนี้เปิดเสร็จแล้ว</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>เบราว์เซอร์กำลังเริ่มทำงาน ลองเปิดพาเนลนี้อีกครั้ง</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>เบราว์เซอร์ยังไม่พร้อมใช้งาน คุณสามารถใช้เครื่องมืออื่นได้ตามปกติแล้วลองใหม่อีกครั้ง</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>เบราว์เซอร์ไม่พร้อมใช้งาน คุณสามารถใช้เครื่องมืออื่นได้ตามปกติ และลองใหม่หลังจากตรวจสอบพื้นที่ว่างบนดิสก์</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>ไม่สามารถกู้คืนข้อมูลเว็บไซต์ที่บันทึกไว้ได้ คุณอาจต้องลงชื่อเข้าใช้อีกครั้ง</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>ถูกบล็อก</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>ล้มเหลว</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>ออฟไลน์</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>โพรเซสหยุดทำงาน</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>กำลังเริ่ม</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>หยุดทำงาน</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>หมดเวลา</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>กำลังรอ</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>หยุดโหลดหน้า</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>หยุดโหลด</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>เบราว์เซอร์ไม่สามารถหยุดได้ก่อนที่ตัวเรนเดอร์เนทีฟจะพร้อม</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>พื้นที่แสดงผลของเบราว์เซอร์ในตัวถูกทำลายก่อนที่การนำทางจะเสร็จสมบูรณ์</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>เนื้อหา Chromium ในตัวสำหรับพาเนลเบราว์เซอร์ที่ใช้งานอยู่</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>ไม่สามารถเปิดเบราว์เซอร์ของระบบได้</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>นำทางพาเนลนี้ไปยังหน้า HTTP หรือ HTTPS ก่อนเปิดในเบราว์เซอร์ของระบบ</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>เบราว์เซอร์ไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>กำลังรอให้เบราว์เซอร์เริ่มทำงาน…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>เนื้อหาเว็บสำหรับพาเนลเบราว์เซอร์นี้</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>เว็บเบราว์เซอร์</value>
+  </data>
+</root>

@@ -1,0 +1,1608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionsTab" xml:space="preserve">
+    <value>Acties</value>
+  </data>
+  <data name="AddConnection" xml:space="preserve">
+    <value>Kubernetes-verbinding toevoegen…</value>
+  </data>
+  <data name="AgeColumn" xml:space="preserve">
+    <value>Leeftijd</value>
+  </data>
+  <data name="AgeJustNow" xml:space="preserve">
+    <value>zojuist</value>
+  </data>
+  <data name="AllNamespaces" xml:space="preserve">
+    <value>Alle namespaces</value>
+  </data>
+  <data name="AllowEmptyDirDeletion" xml:space="preserve">
+    <value>Verwijderen van emptyDir-gegevens toestaan</value>
+  </data>
+  <data name="AllowUnmanagedPods" xml:space="preserve">
+    <value>Niet-beheerde pods toestaan</value>
+  </data>
+  <data name="AnnotationsToggle" xml:space="preserve">
+    <value>Annotaties</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNamespace" xml:space="preserve">
+    <value>Pas je manifestbewerkingen toe of verwerp ze voordat je van namespace wisselt.</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNavigating" xml:space="preserve">
+    <value>Pas je manifestbewerkingen toe of verwerp ze voordat je navigeert.</value>
+  </data>
+  <data name="BackToResources" xml:space="preserve">
+    <value>Terug naar resources</value>
+  </data>
+  <data name="BrowseContainerFiles" xml:space="preserve">
+    <value>Door containerbestanden bladeren</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>Een paneel gebruikt een Kubernetes-verbinding die niet meer bestaat. Kies een andere verbinding.</value>
+  </data>
+  <data name="CatalogTunnelInvalid" xml:space="preserve">
+    <value>De SSH-tunnel voor Kubernetes moet een SSH-verbinding zijn die niet via een andere host loopt.</value>
+  </data>
+  <data name="ChangeReleaseTab" xml:space="preserve">
+    <value>Release wijzigen</value>
+  </data>
+  <data name="ChartReferenceHint" xml:space="preserve">
+    <value>Een OCI-referentie vastgezet met @sha256:…</value>
+  </data>
+  <data name="ChartReferenceLabel" xml:space="preserve">
+    <value>Chartreferentie</value>
+  </data>
+  <data name="ChartReferenceName" xml:space="preserve">
+    <value>Vastgezette Helm OCI-chart</value>
+  </data>
+  <data name="ChartVersionHint" xml:space="preserve">
+    <value>De exacte versie om te installeren.</value>
+  </data>
+  <data name="ChartVersionLabel" xml:space="preserve">
+    <value>Chartversie</value>
+  </data>
+  <data name="ChartVersionName" xml:space="preserve">
+    <value>Helm-chartversie</value>
+  </data>
+  <data name="ChooseContainerWatermark" xml:space="preserve">
+    <value>Kies container</value>
+  </data>
+  <data name="ChooseNamespaceTooltip" xml:space="preserve">
+    <value>Kies namespace</value>
+  </data>
+  <data name="CloseDetailsName" xml:space="preserve">
+    <value>Resourcedetails sluiten</value>
+  </data>
+  <data name="CloseDetailsTooltip" xml:space="preserve">
+    <value>Details sluiten</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Kubernetes-paneel sluiten</value>
+  </data>
+  <data name="ConditionsHeading" xml:space="preserve">
+    <value>Condities</value>
+  </data>
+  <data name="ConfirmHelmChange" xml:space="preserve">
+    <value>Helm-wijziging bevestigen</value>
+  </data>
+  <data name="ConfirmNodeButton" xml:space="preserve">
+    <value>Bevestigen</value>
+  </data>
+  <data name="ConfirmOperationButton" xml:space="preserve">
+    <value>Bevestigen</value>
+  </data>
+  <data name="ConflictError" xml:space="preserve">
+    <value>De resource is op het cluster gewijzigd nadat je deze hebt geladen. Vernieuw, controleer de resource en probeer het opnieuw.</value>
+  </data>
+  <data name="ConnectBody" xml:space="preserve">
+    <value>Kies een opgeslagen verbinding uit het verbindingsmenu of voeg een expliciete kubeconfig-context toe. Je huidige kubectl-context blijft ongewijzigd.</value>
+  </data>
+  <data name="ConnectHeading" xml:space="preserve">
+    <value>Verbind een Kubernetes-cluster</value>
+  </data>
+  <data name="ConnectSettingsError" xml:space="preserve">
+    <value>Asura kan geen verbinding maken met de Kubernetes-instellingen van deze verbinding. Bewerk de verbinding om de context, inloggegevens en server te controleren en vernieuw daarna.</value>
+  </data>
+  <data name="ConnectionFailedError" xml:space="preserve">
+    <value>Asura kon het cluster niet bereiken. Controleer de netwerkverbinding van de werkruimte en het adres van het cluster en vernieuw daarna.</value>
+  </data>
+  <data name="ConnectionFieldsInvalid" xml:space="preserve">
+    <value>Voer een naam, kubeconfig-pad, expliciete context en geldige namespace in.</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Die Kubernetes-verbinding bestaat niet meer.</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>Container</value>
+  </data>
+  <data name="ContainerNotReady" xml:space="preserve">
+    <value>Niet gereed</value>
+  </data>
+  <data name="ContainerReady" xml:space="preserve">
+    <value>Gereed</value>
+  </data>
+  <data name="ContainerRestarts" xml:space="preserve">
+    <value>Herstarts: {count}</value>
+  </data>
+  <data name="ContainerStateExit" xml:space="preserve">
+    <value>{state} · Exitcode {code}</value>
+  </data>
+  <data name="ContainersHeading" xml:space="preserve">
+    <value>Containers</value>
+  </data>
+  <data name="ContextDescriptionInsecure" xml:space="preserve">
+    <value>{server} · {authentication} · TLS-verificatie uitgeschakeld in configuratie</value>
+  </data>
+  <data name="ContextName" xml:space="preserve">
+    <value>Kubernetes-context</value>
+  </data>
+  <data name="ControlledByColumn" xml:space="preserve">
+    <value>Beheerd door</value>
+  </data>
+  <data name="CordonNodeButton" xml:space="preserve">
+    <value>Node op cordon zetten</value>
+  </data>
+  <data name="CordonReviewed" xml:space="preserve">
+    <value>Cordon voor {node}. Dry-run op server geslaagd.</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>CPU-geschiedenis van container {container} van het afgelopen uur</value>
+  </data>
+  <data name="CredentialCommandDetails" xml:space="preserve">
+    <value>{command}
+Namen van omgevingsvariabelen: {names}
+Vingerafdruk: {fingerprint}</value>
+  </data>
+  <data name="CredentialFilesList" xml:space="preserve">
+    <value>Bestanden met inloggegevens die bij het verbinden worden gelezen:
+{paths}</value>
+  </data>
+  <data name="CurrentResourceHeading" xml:space="preserve">
+    <value>Huidige resource</value>
+  </data>
+  <data name="CurrentResourceName" xml:space="preserve">
+    <value>Huidige Kubernetes-resource</value>
+  </data>
+  <data name="CurrentUsageUnavailable" xml:space="preserve">
+    <value>Huidig gebruik niet beschikbaar. {reason}</value>
+  </data>
+  <data name="DeclaredPorts" xml:space="preserve">
+    <value>Gedeclareerde poorten: {ports}</value>
+  </data>
+  <data name="DefaultContainer" xml:space="preserve">
+    <value>standaardcontainer</value>
+  </data>
+  <data name="DeleteDescription" xml:space="preserve">
+    <value>Verwijderen</value>
+  </data>
+  <data name="DetailsSecretHidden" xml:space="preserve">
+    <value>Geheime waarden zijn verborgen.</value>
+  </data>
+  <data name="DetailsSelectPrompt" xml:space="preserve">
+    <value>Selecteer een resource om de eigenschappen te bekijken.</value>
+  </data>
+  <data name="DetailsTooLarge" xml:space="preserve">
+    <value>Resource is te groot voor de eigenschappenweergave.</value>
+  </data>
+  <data name="DetailsUnavailable" xml:space="preserve">
+    <value>Gestructureerde eigenschappen zijn niet beschikbaar voor deze resource.</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>Verwerpen</value>
+  </data>
+  <data name="DiscardBeforeNamespaceChange" xml:space="preserve">
+    <value>Verwerp manifestbewerkingen of pas ze toe voordat je van namespace wisselt.</value>
+  </data>
+  <data name="DiscardBeforeResourceChange" xml:space="preserve">
+    <value>Verwerp manifestbewerkingen of pas ze toe voordat je van resource wisselt.</value>
+  </data>
+  <data name="DiscardBeforeTypeChange" xml:space="preserve">
+    <value>Verwerp manifestbewerkingen of pas ze toe voordat je van resourcetype wisselt.</value>
+  </data>
+  <data name="DiskColumn" xml:space="preserve">
+    <value>Schijf</value>
+  </data>
+  <data name="DiskRootFilesystem" xml:space="preserve">
+    <value>Schijf · root-bestandssysteem (/)</value>
+  </data>
+  <data name="DiskUsageDetail" xml:space="preserve">
+    <value>{used} / {capacity} gebruikt · Root-bestandssysteem (/)</value>
+  </data>
+  <data name="DiskUsageUnavailable" xml:space="preserve">
+    <value>Gebruik van root-bestandssysteem (/) niet beschikbaar</value>
+  </data>
+  <data name="DrainBlockEmptyDir" xml:space="preserve">
+    <value>Geblokkeerd: gebruikt emptyDir-gegevens</value>
+  </data>
+  <data name="DrainBlockUnmanaged" xml:space="preserve">
+    <value>Geblokkeerd: niet beheerd door een controller</value>
+  </data>
+  <data name="DrainBlocked" xml:space="preserve">
+    <value>Drain is niet gestart: sommige pods blokkeren deze.</value>
+  </data>
+  <data name="DrainCompleted" xml:space="preserve">
+    <value>Drain voltooid. Elke pod is geëvicteerd of overgeslagen.</value>
+  </data>
+  <data name="DrainHeading" xml:space="preserve">
+    <value>Drain</value>
+  </data>
+  <data name="DrainNodeButton" xml:space="preserve">
+    <value>Node drainen</value>
+  </data>
+  <data name="DrainNotDispatched" xml:space="preserve">
+    <value>Drain is niet gestart: kon de node niet op cordon zetten.</value>
+  </data>
+  <data name="DrainOutcomeUnknown" xml:space="preserve">
+    <value>Uitkomst van drain onbekend. Inspecteer de node voordat je het opnieuw probeert.</value>
+  </data>
+  <data name="DrainPartial" xml:space="preserve">
+    <value>Drain is halverwege gestopt. Controleer elke pod hieronder voordat je een andere bewerking start.</value>
+  </data>
+  <data name="DrainPodBlocked" xml:space="preserve">
+    <value>Geblokkeerd</value>
+  </data>
+  <data name="DrainPodEvicted" xml:space="preserve">
+    <value>Geëvicteerd</value>
+  </data>
+  <data name="DrainPodEvictionAccepted" xml:space="preserve">
+    <value>Evictie geaccepteerd</value>
+  </data>
+  <data name="DrainPodNotEvicted" xml:space="preserve">
+    <value>Niet geëvicteerd</value>
+  </data>
+  <data name="DrainPodOutcomeUnknown" xml:space="preserve">
+    <value>Uitkomst onbekend</value>
+  </data>
+  <data name="DrainPodOutcomeWithReason" xml:space="preserve">
+    <value>{outcome}: {reason}</value>
+  </data>
+  <data name="DrainPodSkipped" xml:space="preserve">
+    <value>Overgeslagen</value>
+  </data>
+  <data name="DrainReasonBlockers" xml:space="preserve">
+    <value>het voorbeeld bevat pods die de drain blokkeren</value>
+  </data>
+  <data name="DrainReasonBudget" xml:space="preserve">
+    <value>een disruption budget of snelheidslimiet heeft de evictie geweigerd</value>
+  </data>
+  <data name="DrainReasonCanceled" xml:space="preserve">
+    <value>de drain is geannuleerd of kreeg een time-out</value>
+  </data>
+  <data name="DrainReasonConflict" xml:space="preserve">
+    <value>gewijzigd op de server</value>
+  </data>
+  <data name="DrainReasonFinalCheck" xml:space="preserve">
+    <value>de eindcontrole van de node kon niet worden uitgevoerd</value>
+  </data>
+  <data name="DrainReasonForbidden" xml:space="preserve">
+    <value>toegang geweigerd</value>
+  </data>
+  <data name="DrainReasonNoAnswer" xml:space="preserve">
+    <value>de verbinding is verbroken voordat het cluster antwoordde</value>
+  </data>
+  <data name="DrainReasonNotFound" xml:space="preserve">
+    <value>bestaat niet meer</value>
+  </data>
+  <data name="DrainReasonOther" xml:space="preserve">
+    <value>het cluster heeft een fout gemeld</value>
+  </data>
+  <data name="DrainReasonRateLimited" xml:space="preserve">
+    <value>het cluster beperkt het aantal aanvragen</value>
+  </data>
+  <data name="DrainReasonStillOnNode" xml:space="preserve">
+    <value>draait nog op de node</value>
+  </data>
+  <data name="DrainReasonUncordoned" xml:space="preserve">
+    <value>het cordon van de node is tijdens de drain opgeheven</value>
+  </data>
+  <data name="DrainReasonUnreachable" xml:space="preserve">
+    <value>het cluster kon niet worden bereikt</value>
+  </data>
+  <data name="DrainResultWithReason" xml:space="preserve">
+    <value>{result} Reden: {reason}.</value>
+  </data>
+  <data name="DrainReviewed" xml:space="preserve">
+    <value>{node} drainen. Voorbeeld verloopt om {time}. Drain zet de node op cordon en evicteert pods; het kan gedeeltelijk worden voltooid en respecteert disruption budgets.</value>
+  </data>
+  <data name="DrainSkipCompleted" xml:space="preserve">
+    <value>Overgeslagen (al voltooid)</value>
+  </data>
+  <data name="DrainSkipDaemonSet" xml:space="preserve">
+    <value>Overgeslagen (DaemonSet)</value>
+  </data>
+  <data name="DrainSkipStaticPod" xml:space="preserve">
+    <value>Overgeslagen (statische pod)</value>
+  </data>
+  <data name="DrainSummaryWithCordon" xml:space="preserve">
+    <value>{summary} {cordon}</value>
+  </data>
+  <data name="DrainWillEvict" xml:space="preserve">
+    <value>Wordt geëvicteerd</value>
+  </data>
+  <data name="DryRun" xml:space="preserve">
+    <value>Dry-run</value>
+  </data>
+  <data name="DryRunResultHeading" xml:space="preserve">
+    <value>Resultaat van server dry-run</value>
+  </data>
+  <data name="EmptyScopeBody" xml:space="preserve">
+    <value>Kies een andere namespace of wis het filter.</value>
+  </data>
+  <data name="EmptyScopeHeading" xml:space="preserve">
+    <value>Geen resources in dit bereik</value>
+  </data>
+  <data name="EphemeralContainerName" xml:space="preserve">
+    <value>Ephemeral · {name}</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Kubernetes-fout</value>
+  </data>
+  <data name="ErrorStatusBusy" xml:space="preserve">
+    <value>Het cluster is bezet</value>
+  </data>
+  <data name="ErrorStatusConfiguration" xml:space="preserve">
+    <value>Verbindingsinstellingen vereisen aandacht</value>
+  </data>
+  <data name="ErrorStatusConflict" xml:space="preserve">
+    <value>Gewijzigd op de server</value>
+  </data>
+  <data name="ErrorStatusConnectionFailed" xml:space="preserve">
+    <value>Kan geen verbinding maken met het cluster</value>
+  </data>
+  <data name="ErrorStatusExpired" xml:space="preserve">
+    <value>Verouderd</value>
+  </data>
+  <data name="ErrorStatusFailed" xml:space="preserve">
+    <value>Aanvraag mislukt</value>
+  </data>
+  <data name="ErrorStatusForbidden" xml:space="preserve">
+    <value>Toegang geweigerd</value>
+  </data>
+  <data name="ErrorStatusInvalidResponse" xml:space="preserve">
+    <value>Onverwacht antwoord van het cluster</value>
+  </data>
+  <data name="ErrorStatusNotFound" xml:space="preserve">
+    <value>Niet gevonden</value>
+  </data>
+  <data name="ErrorStatusTargetChanged" xml:space="preserve">
+    <value>Het cluster is gewijzigd</value>
+  </data>
+  <data name="ErrorStatusTooLarge" xml:space="preserve">
+    <value>Antwoord te groot</value>
+  </data>
+  <data name="ErrorStatusUnauthorized" xml:space="preserve">
+    <value>Inloggen vereist</value>
+  </data>
+  <data name="ErrorStatusUnavailable" xml:space="preserve">
+    <value>Cluster niet beschikbaar</value>
+  </data>
+  <data name="ErrorStatusUnsupported" xml:space="preserve">
+    <value>Niet ondersteund door dit cluster</value>
+  </data>
+  <data name="EventsFirstHundred" xml:space="preserve">
+    <value>De eerste 100 gerelateerde events worden weergegeven.</value>
+  </data>
+  <data name="EventsForbidden" xml:space="preserve">
+    <value>Je hebt geen toestemming om events in deze namespace te lezen.</value>
+  </data>
+  <data name="EventsHeading" xml:space="preserve">
+    <value>Events</value>
+  </data>
+  <data name="EventsLoading" xml:space="preserve">
+    <value>Gerelateerde events laden…</value>
+  </data>
+  <data name="EventsNeedIdentity" xml:space="preserve">
+    <value>Events vereisen een geldige resource-identiteit.</value>
+  </data>
+  <data name="EventsNotDiscovered" xml:space="preserve">
+    <value>Events zijn niet beschikbaar in API-discovery.</value>
+  </data>
+  <data name="EventsSelectPrompt" xml:space="preserve">
+    <value>Selecteer een resource om de events te bekijken.</value>
+  </data>
+  <data name="EventsUnavailable" xml:space="preserve">
+    <value>Gerelateerde events zijn niet beschikbaar. Vernieuw de resource om het opnieuw te proberen.</value>
+  </data>
+  <data name="FilesAccessDenied" xml:space="preserve">
+    <value>De gebruiker van de container kan deze locatie niet lezen.</value>
+  </data>
+  <data name="FilesCommandFailed" xml:space="preserve">
+    <value>De bestandsopdracht van de container is mislukt. Controleer het pad en de vereiste containertools.</value>
+  </data>
+  <data name="FilesExecUnavailable" xml:space="preserve">
+    <value>Asura kan deze container niet lezen. Controleer of de pod nog bestaat, of je opdrachten erin mag uitvoeren en of de werkruimte verbonden is.</value>
+  </data>
+  <data name="FilesFolderTooLarge" xml:space="preserve">
+    <value>Deze map overschrijdt de bladerlimiet van 10.000 items.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>De bestandslocatie of het antwoord hoort niet bij deze container.</value>
+  </data>
+  <data name="FilesPathMissing" xml:space="preserve">
+    <value>Het pad ontbreekt of is geen regulier bestand of reguliere map.</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Bladeren door Kubernetes-containers is alleen-lezen.</value>
+  </data>
+  <data name="FilesReadTimedOut" xml:space="preserve">
+    <value>Time-out bij het lezen van het containerbestand. Controleer de container en probeer het opnieuw.</value>
+  </data>
+  <data name="FilesStreamFailed" xml:space="preserve">
+    <value>De bestandsstream van de container is mislukt of heeft de groottelimiet overschreden.</value>
+  </data>
+  <data name="FilesToolsMissing" xml:space="preserve">
+    <value>Containerbestanden vereisen /bin/sh en head in de geselecteerde container.</value>
+  </data>
+  <data name="FindBackingPods" xml:space="preserve">
+    <value>Onderliggende pods zoeken die gereed zijn</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Volgen</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Podlogs volgen</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Nieuwe logregels blijven tonen zodra ze binnenkomen</value>
+  </data>
+  <data name="ForbiddenError" xml:space="preserve">
+    <value>Toegang geweigerd voor dit bereik. Voer een toegestane namespace in en vernieuw, of controleer je Kubernetes-rechten.</value>
+  </data>
+  <data name="ForceOwnership" xml:space="preserve">
+    <value>Veldeigenaarschap forceren</value>
+  </data>
+  <data name="ForceOwnershipTooltip" xml:space="preserve">
+    <value>Conflicterend veldeigenaarschap expliciet vervangen. Een nieuwe dry-run is vereist.</value>
+  </data>
+  <data name="ForwardAddressName" xml:space="preserve">
+    <value>Lokaal forward-adres</value>
+  </data>
+  <data name="ForwardConnectionLostError" xml:space="preserve">
+    <value>De port-forward is gestopt omdat de verbinding met het cluster is verbroken. Start deze opnieuw.</value>
+  </data>
+  <data name="ForwardDatabaseCredentialsInvalid" xml:space="preserve">
+    <value>Controleer de databasenaam en gebruikersnaam voor deze driver.</value>
+  </data>
+  <data name="ForwardDatabaseDriverName" xml:space="preserve">
+    <value>Doorgestuurde databasedriver</value>
+  </data>
+  <data name="ForwardDatabaseName" xml:space="preserve">
+    <value>Doorgestuurde databasenaam</value>
+  </data>
+  <data name="ForwardDatabaseNote" xml:space="preserve">
+    <value>Tijdelijke verbinding. Open de port-forward opnieuw na het herstarten van Asura. Inloggegevens worden niet opgeslagen.</value>
+  </data>
+  <data name="ForwardDatabaseWatermark" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="ForwardDestinationInvalid" xml:space="preserve">
+    <value>Kies een specifieke Service-bestemming of voer een podpoort tussen 1 en 65535 in.</value>
+  </data>
+  <data name="ForwardForbiddenError" xml:space="preserve">
+    <value>De port-forward is gestopt omdat het cluster de toegang tot de pod heeft geweigerd. Controleer je rechten en start deze opnieuw.</value>
+  </data>
+  <data name="ForwardHint" xml:space="preserve">
+    <value>Asura kiest een vrije lokale poort. Port-forwards blijven actief totdat je ze stopt of de werkruimte sluit.</value>
+  </data>
+  <data name="ForwardOpenFailed" xml:space="preserve">
+    <value>Het werkruimtenetwerk kon deze port-forward niet openen. Controleer de netwerkverbinding van de werkruimte en probeer het opnieuw.</value>
+  </data>
+  <data name="ForwardPasswordName" xml:space="preserve">
+    <value>Sessiewachtwoord van doorgestuurde database</value>
+  </data>
+  <data name="ForwardPasswordWatermark" xml:space="preserve">
+    <value>Sessiewachtwoord</value>
+  </data>
+  <data name="ForwardStatusActive" xml:space="preserve">
+    <value>Actief</value>
+  </data>
+  <data name="ForwardStatusConnectionClosed" xml:space="preserve">
+    <value>Verbinding gesloten</value>
+  </data>
+  <data name="ForwardStatusEnded" xml:space="preserve">
+    <value>Forward-verbinding beëindigd</value>
+  </data>
+  <data name="ForwardStatusStopped" xml:space="preserve">
+    <value>Gestopt</value>
+  </data>
+  <data name="ForwardStoppedError" xml:space="preserve">
+    <value>De port-forward is gestopt. Start deze opnieuw.</value>
+  </data>
+  <data name="ForwardTargetGoneError" xml:space="preserve">
+    <value>De port-forward is gestopt omdat de pod is vervangen of verwijderd. Start een nieuwe port-forward.</value>
+  </data>
+  <data name="ForwardUsernameName" xml:space="preserve">
+    <value>Gebruikersnaam van doorgestuurde database</value>
+  </data>
+  <data name="ForwardedDatabaseTitle" xml:space="preserve">
+    <value>Doorgestuurde database</value>
+  </data>
+  <data name="GroupAccessControl" xml:space="preserve">
+    <value>Toegangsbeheer</value>
+  </data>
+  <data name="GroupCluster" xml:space="preserve">
+    <value>Cluster</value>
+  </data>
+  <data name="GroupConfig" xml:space="preserve">
+    <value>Configuratie</value>
+  </data>
+  <data name="GroupCustomResources" xml:space="preserve">
+    <value>Custom Resources</value>
+  </data>
+  <data name="GroupNetwork" xml:space="preserve">
+    <value>Netwerk</value>
+  </data>
+  <data name="GroupStorage" xml:space="preserve">
+    <value>Opslag</value>
+  </data>
+  <data name="GroupWorkloads" xml:space="preserve">
+    <value>Workloads</value>
+  </data>
+  <data name="HelmApplied" xml:space="preserve">
+    <value>De Helm-wijziging is toegepast. Laad de releases opnieuw om het resultaat te bekijken.</value>
+  </data>
+  <data name="HelmChangeInputError" xml:space="preserve">
+    <value>Asura kan deze Helm-wijziging niet voorbereiden. Voer voor een upgrade een OCI-chartreferentie in die is vastgezet met @sha256 en de volledige digest, een exacte chartversie en waarden als één YAML- of JSON-mapping. Controleer de wijziging daarna opnieuw.</value>
+  </data>
+  <data name="HelmChangeLabel" xml:space="preserve">
+    <value>Wijziging</value>
+  </data>
+  <data name="HelmChangeName" xml:space="preserve">
+    <value>Helm-wijziging</value>
+  </data>
+  <data name="HelmChangeOther" xml:space="preserve">
+    <value>Helm-wijziging</value>
+  </data>
+  <data name="HelmChangeRollBack" xml:space="preserve">
+    <value>Terugdraaien</value>
+  </data>
+  <data name="HelmChangeStatusInitial" xml:space="preserve">
+    <value>Controleer de exacte releasewijziging voordat je bevestigt.</value>
+  </data>
+  <data name="HelmChangeUninstall" xml:space="preserve">
+    <value>Deïnstalleren</value>
+  </data>
+  <data name="HelmChangeUpgrade" xml:space="preserve">
+    <value>Upgraden</value>
+  </data>
+  <data name="HelmCheckedNotApplied" xml:space="preserve">
+    <value>De Helm-wijziging is gecontroleerd maar niet toegepast. Controleer deze opnieuw om toe te passen.</value>
+  </data>
+  <data name="HelmForbiddenError" xml:space="preserve">
+    <value>Je hebt geen toestemming om Helm-releases in deze namespace te lezen. Kies een andere namespace of controleer je Kubernetes-rechten.</value>
+  </data>
+  <data name="HelmHooksRun" xml:space="preserve">
+    <value>Hooks worden uitgevoerd</value>
+  </data>
+  <data name="HelmHooksSkipped" xml:space="preserve">
+    <value>Hooks overgeslagen</value>
+  </data>
+  <data name="HelmInputError" xml:space="preserve">
+    <value>Asura kan deze Helm-release niet lezen. Controleer de ingevoerde namespace en vernieuw daarna.</value>
+  </data>
+  <data name="HelmNoValues" xml:space="preserve">
+    <value>geen</value>
+  </data>
+  <data name="HelmNotDispatched" xml:space="preserve">
+    <value>De Helm-wijziging is niet naar het cluster verzonden. Controleer deze opnieuw om nogmaals te proberen.</value>
+  </data>
+  <data name="HelmOutcomeUnknown" xml:space="preserve">
+    <value>Helm-uitkomst onbekend. Laad de releasegeschiedenis opnieuw voordat je het nogmaals probeert.</value>
+  </data>
+  <data name="HelmReleaseCount" xml:space="preserve">
+    <value>{count, plural, =0 {Geen Helm-releases} one {# Helm-release} other {# Helm-releases}}</value>
+  </data>
+  <data name="HelmReleasesTitle" xml:space="preserve">
+    <value>Helm-releases</value>
+  </data>
+  <data name="HelmReviewChart" xml:space="preserve">
+    <value>Chart: {chart} · versie {version}</value>
+  </data>
+  <data name="HelmReviewChartRollback" xml:space="preserve">
+    <value>Chart: {chart} · versie {version} · Terugdraaien naar revisie {revision}</value>
+  </data>
+  <data name="HelmReviewFooter" xml:space="preserve">
+    <value>{hooks} · {values} · Verloopt om {time}. Helm controleert de revisie voor het verzenden; gelijktijdige releasewijzigingen kunnen nog steeds een raceconditie veroorzaken.</value>
+  </data>
+  <data name="HelmReviewHeader" xml:space="preserve">
+    <value>{change}: {release} · revisie {revision}.</value>
+  </data>
+  <data name="HelmRevisionNumber" xml:space="preserve">
+    <value>Revisie {number}</value>
+  </data>
+  <data name="HelmRollbackRevisionInvalid" xml:space="preserve">
+    <value>Voer een positieve revisie uit deze releasegeschiedenis in om terug te draaien.</value>
+  </data>
+  <data name="HelmUnavailableError" xml:space="preserve">
+    <value>Helm is niet beschikbaar waar deze werkruimte opdrachten uitvoert. Installeer Helm daar en vernieuw daarna.</value>
+  </data>
+  <data name="HelmUnchanged" xml:space="preserve">
+    <value>ongewijzigd</value>
+  </data>
+  <data name="HelmValuesHash" xml:space="preserve">
+    <value>SHA256 van waarden: {hash}</value>
+  </data>
+  <data name="HelmValuesKept" xml:space="preserve">
+    <value>Huidige waarden behouden</value>
+  </data>
+  <data name="HelmValuesReplaced" xml:space="preserve">
+    <value>Huidige waarden vervangen</value>
+  </data>
+  <data name="HelmViewName" xml:space="preserve">
+    <value>Helm-releaseweergave</value>
+  </data>
+  <data name="HistoryCanceled" xml:space="preserve">
+    <value>Geschiedenisaanvraag geannuleerd of time-out opgetreden.</value>
+  </data>
+  <data name="HistoryExpiredFinishEdits" xml:space="preserve">
+    <value>Resourcegeschiedenis verlopen. Rond je manifestbewerkingen af en vernieuw daarna.</value>
+  </data>
+  <data name="HistoryExpiredReloading" xml:space="preserve">
+    <value>Resourcegeschiedenis verlopen. Opnieuw laden…</value>
+  </data>
+  <data name="HistoryForbidden" xml:space="preserve">
+    <value>Toegang tot geschiedenis geweigerd voor deze service.</value>
+  </data>
+  <data name="HistoryLoading" xml:space="preserve">
+    <value>Afgelopen uur laden…</value>
+  </data>
+  <data name="HistoryNone" xml:space="preserve">
+    <value>Geen geschiedenis beschikbaar van deze service voor deze pod.</value>
+  </data>
+  <data name="HistoryRange" xml:space="preserve">
+    <value>{start}–{end} · Metingen per minuut · Kan eerdere pods met deze naam bevatten.</value>
+  </data>
+  <data name="HistoryStatusInitial" xml:space="preserve">
+    <value>Kies een in-cluster Prometheus-service. De geschiedenis omvat deze podnaam, inclusief vervangingen.</value>
+  </data>
+  <data name="InitContainerName" xml:space="preserve">
+    <value>Init · {name}</value>
+  </data>
+  <data name="InspectorViewName" xml:space="preserve">
+    <value>Resourcedetailweergave</value>
+  </data>
+  <data name="InvalidResponseError" xml:space="preserve">
+    <value>Het cluster heeft een antwoord gestuurd dat Asura niet kon lezen. Vernieuw om het opnieuw te proberen.</value>
+  </data>
+  <data name="KubeconfigReviewFailedError" xml:space="preserve">
+    <value>Asura kon dat kubeconfig-bestand niet controleren. Probeer het opnieuw.</value>
+  </data>
+  <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
+    <value>Het controleren van een kubeconfig-bestand is niet beschikbaar waar deze werkruimte opdrachten uitvoert.</value>
+  </data>
+  <data name="KubeconfigUnreadableError" xml:space="preserve">
+    <value>Asura kon dat kubeconfig-bestand niet lezen. Controleer of het pad verwijst naar een leesbaar kubeconfig-bestand en controleer het opnieuw.</value>
+  </data>
+  <data name="KubernetesProfileValidationConfigurationTrust" xml:space="preserve">
+    <value>Vertrouwen in Kubernetes-configuratie moet een SHA-256-vingerafdruk zijn.</value>
+  </data>
+  <data name="KubernetesProfileValidationCredentialTrust" xml:space="preserve">
+    <value>Vertrouwen in uitvoerbaar bestand voor inloggegevens moet een SHA-256-vingerafdruk zijn.</value>
+  </data>
+  <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
+    <value>Een Kubernetes-profiel vereist een identiteit, naam en expliciete context.</value>
+  </data>
+  <data name="KubernetesProfileValidationKubeconfigPath" xml:space="preserve">
+    <value>Het gekoppelde kubeconfig-pad is ongeldig.</value>
+  </data>
+  <data name="KubernetesProfileValidationManagedReference" xml:space="preserve">
+    <value>De beheerde configuratiereferentie is ongeldig.</value>
+  </data>
+  <data name="KubernetesProfileValidationNamespace" xml:space="preserve">
+    <value>De standaard-namespace van Kubernetes is ongeldig.</value>
+  </data>
+  <data name="KubernetesProfileValidationSchema" xml:space="preserve">
+    <value>Het Kubernetes-profielschema wordt niet ondersteund.</value>
+  </data>
+  <data name="KubernetesProfileValidationSource" xml:space="preserve">
+    <value>Een ingeschakeld Kubernetes-profiel vereist precies één gekoppelde of beheerde configuratiebron.</value>
+  </data>
+  <data name="KubernetesProfileValidationSshHop" xml:space="preserve">
+    <value>De Kubernetes SSH-hopreferentie is ongeldig.</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationAnonymous" xml:space="preserve">
+    <value>Anoniem</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationCertificate" xml:space="preserve">
+    <value>Clientcertificaat</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationExec" xml:space="preserve">
+    <value>Uitvoerbaar bestand voor inloggegevens</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationToken" xml:space="preserve">
+    <value>Bearer-token</value>
+  </data>
+  <data name="LabelsToggle" xml:space="preserve">
+    <value>Labels</value>
+  </data>
+  <data name="LiveUpdatesStopped" xml:space="preserve">
+    <value>Live-updates gestopt. Vernieuw om opnieuw verbinding te maken.</value>
+  </data>
+  <data name="LoadMore" xml:space="preserve">
+    <value>Meer laden</value>
+  </data>
+  <data name="LoadMoreResources" xml:space="preserve">
+    <value>Meer resources laden</value>
+  </data>
+  <data name="LoadRecentLogs" xml:space="preserve">
+    <value>Recente laden</value>
+  </data>
+  <data name="LoadReleases" xml:space="preserve">
+    <value>Releases laden</value>
+  </data>
+  <data name="LoadingMetricHistoryName" xml:space="preserve">
+    <value>Metriekgeschiedenis laden</value>
+  </data>
+  <data name="LoadingMetricsName" xml:space="preserve">
+    <value>Resourcemetrieken laden</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Kubernetes-resources laden</value>
+  </data>
+  <data name="LogContainerHint" xml:space="preserve">
+    <value>Optioneel voor pods met één container</value>
+  </data>
+  <data name="LogContainerName" xml:space="preserve">
+    <value>Container voor podlogs</value>
+  </data>
+  <data name="LogsName" xml:space="preserve">
+    <value>Podlogs</value>
+  </data>
+  <data name="LogsRecent" xml:space="preserve">
+    <value>Meest recente logregels worden weergegeven</value>
+  </data>
+  <data name="LogsRecentTruncated" xml:space="preserve">
+    <value>Meest recente logregels worden weergegeven · Oudere regels weggelaten</value>
+  </data>
+  <data name="LogsTab" xml:space="preserve">
+    <value>Logs</value>
+  </data>
+  <data name="ManifestEditMode" xml:space="preserve">
+    <value>Bewerken</value>
+  </data>
+  <data name="ManifestEditingUnsupported" xml:space="preserve">
+    <value>Het bewerken van manifesten is niet beschikbaar voor deze verbinding.</value>
+  </data>
+  <data name="ManifestEditorName" xml:space="preserve">
+    <value>Kubernetes-resourcemanifest, YAML of JSON</value>
+  </data>
+  <data name="ManifestInputError" xml:space="preserve">
+    <value>Asura kan dit manifest niet toepassen. Controleer of het één YAML- of JSON-document is voor de geselecteerde resource, met dezelfde soort, naam en API-versie. Plaats aanhalingstekens rond waarden zoals 0123 of yes die YAML als een getal of true/false kan interpreteren, en controleer het daarna opnieuw.</value>
+  </data>
+  <data name="ManifestReviewMode" xml:space="preserve">
+    <value>Controleren</value>
+  </data>
+  <data name="ManifestReviewTooltip" xml:space="preserve">
+    <value>De server dry-run naast de huidige resource</value>
+  </data>
+  <data name="ManifestTab" xml:space="preserve">
+    <value>Manifest</value>
+  </data>
+  <data name="ManifestTabTooltip" xml:space="preserve">
+    <value>De resource als YAML of JSON</value>
+  </data>
+  <data name="ManifestViewName" xml:space="preserve">
+    <value>Manifestweergave</value>
+  </data>
+  <data name="MemoryHistoryName" xml:space="preserve">
+    <value>Geheugengeschiedenis van container {container} van het afgelopen uur</value>
+  </data>
+  <data name="MetricHistoryName" xml:space="preserve">
+    <value>Reeks met metriekgeschiedenis</value>
+  </data>
+  <data name="MetricsCanceled" xml:space="preserve">
+    <value>Metriekaanvraag geannuleerd of time-out opgetreden.</value>
+  </data>
+  <data name="MetricsForbidden" xml:space="preserve">
+    <value>Toegang tot metrieken geweigerd. Bladeren door resources werkt nog steeds.</value>
+  </data>
+  <data name="MetricsForbiddenError" xml:space="preserve">
+    <value>Je hebt geen toestemming om resourcegebruik te lezen. Bladeren door resources werkt nog steeds.</value>
+  </data>
+  <data name="MetricsHeading" xml:space="preserve">
+    <value>Metrieken</value>
+  </data>
+  <data name="MetricsInputError" xml:space="preserve">
+    <value>Asura kan het gebruik niet lezen van de geselecteerde metriekenservice. Kies een andere metriekenservice en vernieuw daarna.</value>
+  </data>
+  <data name="MetricsLoading" xml:space="preserve">
+    <value>Huidig gebruik laden…</value>
+  </data>
+  <data name="MetricsProviderName" xml:space="preserve">
+    <value>Kubernetes-metriekenprovider</value>
+  </data>
+  <data name="MetricsProviderWatermark" xml:space="preserve">
+    <value>Kies metriekenprovider</value>
+  </data>
+  <data name="MetricsStatusInitial" xml:space="preserve">
+    <value>Laad het huidige gebruik vanuit de cluster-metrieken-API.</value>
+  </data>
+  <data name="MetricsTimeUnknown" xml:space="preserve">
+    <value>Tijd onbekend</value>
+  </data>
+  <data name="MetricsTimedOut" xml:space="preserve">
+    <value>Het cluster heeft het gebruik niet op tijd gerapporteerd. Vernieuw om het opnieuw te proberen.</value>
+  </data>
+  <data name="MetricsUnavailableError" xml:space="preserve">
+    <value>Dit cluster biedt geen resourcegebruik. Installeer een metrics server op het cluster of kies een metriekenservice en vernieuw daarna.</value>
+  </data>
+  <data name="MutationApplied" xml:space="preserve">
+    <value>Wijzigingen toegepast.</value>
+  </data>
+  <data name="MutationDryRunSucceeded" xml:space="preserve">
+    <value>Server dry-run geslaagd. Toepassen stuurt deze exacte bewerkingen naar deze context.</value>
+  </data>
+  <data name="MutationNotDispatched" xml:space="preserve">
+    <value>De wijziging is niet verzonden. Controleer de fout en probeer het opnieuw.</value>
+  </data>
+  <data name="MutationOutcomeUnknown" xml:space="preserve">
+    <value>De verbinding is verbroken nadat de wijziging was verzonden. Controleer de resource voordat je een nieuwe wijziging aanbrengt.</value>
+  </data>
+  <data name="MutationStatusInitial" xml:space="preserve">
+    <value>Bewerk YAML of JSON. Controleer de server dry-run voordat je toepast.</value>
+  </data>
+  <data name="NamespaceButtonName" xml:space="preserve">
+    <value>Kubernetes-namespace</value>
+  </data>
+  <data name="NamespaceFilterName" xml:space="preserve">
+    <value>Kubernetes-namespaces filteren</value>
+  </data>
+  <data name="NamespaceFilterWatermark" xml:space="preserve">
+    <value>Namespaces filteren</value>
+  </data>
+  <data name="NamespaceListName" xml:space="preserve">
+    <value>Kubernetes-namespaces</value>
+  </data>
+  <data name="NewForwardHeading" xml:space="preserve">
+    <value>Nieuwe port-forward</value>
+  </data>
+  <data name="NoContextSelected" xml:space="preserve">
+    <value>Geen context geselecteerd</value>
+  </data>
+  <data name="NoCredentialFiles" xml:space="preserve">
+    <value>Geen externe bestanden met inloggegevens.</value>
+  </data>
+  <data name="NoListableTypes" xml:space="preserve">
+    <value>Er zijn geen weergeefbare resourcetypen ontdekt.</value>
+  </data>
+  <data name="NoResourceTypesMatch" xml:space="preserve">
+    <value>Geen overeenkomende resourcetypen.</value>
+  </data>
+  <data name="NodeAllocatable" xml:space="preserve">
+    <value>Toewijsbaar · {resource}</value>
+  </data>
+  <data name="NodeCapacity" xml:space="preserve">
+    <value>Capaciteit · {resource}</value>
+  </data>
+  <data name="NodeChangeInputError" xml:space="preserve">
+    <value>Asura kan deze nodewijziging niet voorbereiden. Vernieuw, selecteer de node en controleer de wijziging opnieuw.</value>
+  </data>
+  <data name="NodeChangeNotSent" xml:space="preserve">
+    <value>De wijziging is niet verzonden. Controleer deze opnieuw om nogmaals te proberen.</value>
+  </data>
+  <data name="NodeColumn" xml:space="preserve">
+    <value>Node</value>
+  </data>
+  <data name="NodeCordoned" xml:space="preserve">
+    <value>Cordoned</value>
+  </data>
+  <data name="NodeCordonedNote" xml:space="preserve">
+    <value>De node staat op cordon.</value>
+  </data>
+  <data name="NodeCordonedResult" xml:space="preserve">
+    <value>Node op cordon gezet. Nieuwe pods worden er niet op ingepland.</value>
+  </data>
+  <data name="NodeHintAllowEmptyDir" xml:space="preserve">
+    <value>Sta het verwijderen van emptyDir-gegevens toe om door te gaan.</value>
+  </data>
+  <data name="NodeHintAllowUnmanaged" xml:space="preserve">
+    <value>Sta niet-beheerde pods toe om door te gaan.</value>
+  </data>
+  <data name="NodeHintCordonOrDrain" xml:space="preserve">
+    <value>Controleer Cordon of Drain voorvertonen om door te gaan.</value>
+  </data>
+  <data name="NodeHintPreviewExpired" xml:space="preserve">
+    <value>Het voorbeeld is verlopen. Bekijk het drain-voorbeeld opnieuw om door te gaan.</value>
+  </data>
+  <data name="NodeHintUncordonOrDrain" xml:space="preserve">
+    <value>Controleer Uncordon of Drain voorvertonen om door te gaan.</value>
+  </data>
+  <data name="NodeNotCordonedNote" xml:space="preserve">
+    <value>De node staat niet op cordon.</value>
+  </data>
+  <data name="NodeReady" xml:space="preserve">
+    <value>Gereed</value>
+  </data>
+  <data name="NodeReadyCordoned" xml:space="preserve">
+    <value>Gereed / Cordoned</value>
+  </data>
+  <data name="NodeSchedulable" xml:space="preserve">
+    <value>Inplanbaar</value>
+  </data>
+  <data name="NodeStatusInitial" xml:space="preserve">
+    <value>Bekijk een voorbeeld van de exacte nodebewerking voordat je bevestigt.</value>
+  </data>
+  <data name="NodeUncordonedResult" xml:space="preserve">
+    <value>Cordon van node opgeheven. Nieuwe pods kunnen er weer op worden ingepland.</value>
+  </data>
+  <data name="NodeUsageUnavailable" xml:space="preserve">
+    <value>Nodegebruik niet beschikbaar. De metriekenservice heeft node-exporter-metingen nodig die aan Kubernetes-nodes zijn gekoppeld.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>N.v.t.</value>
+  </data>
+  <data name="NotFoundError" xml:space="preserve">
+    <value>De resource bestaat niet meer op het cluster. Vernieuw om te zien wat er nu is.</value>
+  </data>
+  <data name="NotReadyStatus" xml:space="preserve">
+    <value>Niet gereed</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Niet gerapporteerd</value>
+  </data>
+  <data name="OpenDatabase" xml:space="preserve">
+    <value>Database openen</value>
+  </data>
+  <data name="OpenDatabaseThroughForward" xml:space="preserve">
+    <value>Database openen via deze port-forward</value>
+  </data>
+  <data name="OpenInBrowser" xml:space="preserve">
+    <value>Openen in browser</value>
+  </data>
+  <data name="OpenPodTerminal" xml:space="preserve">
+    <value>Podterminal openen</value>
+  </data>
+  <data name="OpenTabFirst" xml:space="preserve">
+    <value>Open een werkruimtetabblad voordat je een Kubernetes-paneel toevoegt.</value>
+  </data>
+  <data name="OperationCompleted" xml:space="preserve">
+    <value>Bewerking voltooid. Vernieuw om de huidige resource te bekijken.</value>
+  </data>
+  <data name="OperationNotDispatched" xml:space="preserve">
+    <value>De bewerking is niet verzonden.</value>
+  </data>
+  <data name="OperationOutcomeUnknown" xml:space="preserve">
+    <value>De verbinding is verbroken nadat de bewerking was verzonden. Inspecteer de resource voordat je een andere bewerking probeert.</value>
+  </data>
+  <data name="OperationReviewFailed" xml:space="preserve">
+    <value>Asura kon geen controle van deze wijziging voorbereiden, dus deze kan niet worden bevestigd. Probeer het opnieuw.</value>
+  </data>
+  <data name="OperationReviewed" xml:space="preserve">
+    <value>{operation}: {resource}. Server dry-run geslaagd.</value>
+  </data>
+  <data name="OperationsHeading" xml:space="preserve">
+    <value>Bewerkingen</value>
+  </data>
+  <data name="OperationsHint" xml:space="preserve">
+    <value>Elke bewerking voert een server dry-run uit vóór bevestiging.</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Optioneel.</value>
+  </data>
+  <data name="OverviewTab" xml:space="preserve">
+    <value>Overzicht</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Kubernetes-paneel</value>
+  </data>
+  <data name="PanelOrConnectionGone" xml:space="preserve">
+    <value>Het Kubernetes-paneel of de verbinding is niet meer beschikbaar.</value>
+  </data>
+  <data name="PodFilesTitle" xml:space="preserve">
+    <value>Bestanden van {name}</value>
+  </data>
+  <data name="PodForwardTitle" xml:space="preserve">
+    <value>Pod-forward</value>
+  </data>
+  <data name="PodRunningNotReady" xml:space="preserve">
+    <value>Actief / Niet gereed</value>
+  </data>
+  <data name="PortsTab" xml:space="preserve">
+    <value>Poorten</value>
+  </data>
+  <data name="PreviewDrain" xml:space="preserve">
+    <value>Drain voorvertonen</value>
+  </data>
+  <data name="PreviousContainerLogs" xml:space="preserve">
+    <value>Vorige container</value>
+  </data>
+  <data name="PrometheusUsageWindow" xml:space="preserve">
+    <value>CPU-snelheid over 5m; huidig geheugen</value>
+  </data>
+  <data name="PropertiesHeading" xml:space="preserve">
+    <value>Eigenschappen</value>
+  </data>
+  <data name="PropertyArchitecture" xml:space="preserve">
+    <value>Architectuur</value>
+  </data>
+  <data name="PropertyAvailableReplicas" xml:space="preserve">
+    <value>Beschikbare replica's</value>
+  </data>
+  <data name="PropertyClusterIP" xml:space="preserve">
+    <value>Cluster-IP</value>
+  </data>
+  <data name="PropertyContainerRuntime" xml:space="preserve">
+    <value>Container-runtime</value>
+  </data>
+  <data name="PropertyControlledBy" xml:space="preserve">
+    <value>Beheerd door</value>
+  </data>
+  <data name="PropertyCreated" xml:space="preserve">
+    <value>Aangemaakt</value>
+  </data>
+  <data name="PropertyDesiredReplicas" xml:space="preserve">
+    <value>Gewenste replica's</value>
+  </data>
+  <data name="PropertyDesiredScheduled" xml:space="preserve">
+    <value>Gewenst ingepland</value>
+  </data>
+  <data name="PropertyExternalIPs" xml:space="preserve">
+    <value>Externe IP's</value>
+  </data>
+  <data name="PropertyExternalName" xml:space="preserve">
+    <value>Externe naam</value>
+  </data>
+  <data name="PropertyExternalTrafficPolicy" xml:space="preserve">
+    <value>Beleid voor extern verkeer</value>
+  </data>
+  <data name="PropertyHostIP" xml:space="preserve">
+    <value>Host-IP</value>
+  </data>
+  <data name="PropertyKernel" xml:space="preserve">
+    <value>Kernel</value>
+  </data>
+  <data name="PropertyLoadBalancer" xml:space="preserve">
+    <value>Load balancer</value>
+  </data>
+  <data name="PropertyNode" xml:space="preserve">
+    <value>Node</value>
+  </data>
+  <data name="PropertyNodeSelector" xml:space="preserve">
+    <value>Nodeselector</value>
+  </data>
+  <data name="PropertyOperatingSystem" xml:space="preserve">
+    <value>Besturingssysteem</value>
+  </data>
+  <data name="PropertyOwner" xml:space="preserve">
+    <value>Eigenaar</value>
+  </data>
+  <data name="PropertyPodCIDR" xml:space="preserve">
+    <value>Pod-CIDR</value>
+  </data>
+  <data name="PropertyPodIP" xml:space="preserve">
+    <value>Pod-IP</value>
+  </data>
+  <data name="PropertyPodIPs" xml:space="preserve">
+    <value>Pod-IP's</value>
+  </data>
+  <data name="PropertyPorts" xml:space="preserve">
+    <value>Poorten</value>
+  </data>
+  <data name="PropertyPriority" xml:space="preserve">
+    <value>Prioriteit</value>
+  </data>
+  <data name="PropertyQoSClass" xml:space="preserve">
+    <value>QoS-klasse</value>
+  </data>
+  <data name="PropertyReady" xml:space="preserve">
+    <value>Gereed</value>
+  </data>
+  <data name="PropertyReadyReplicas" xml:space="preserve">
+    <value>Replica's gereed</value>
+  </data>
+  <data name="PropertyResourceVersion" xml:space="preserve">
+    <value>Resourceversie</value>
+  </data>
+  <data name="PropertyRestartPolicy" xml:space="preserve">
+    <value>Herstartbeleid</value>
+  </data>
+  <data name="PropertyScheduling" xml:space="preserve">
+    <value>Inplanning</value>
+  </data>
+  <data name="PropertySelector" xml:space="preserve">
+    <value>Selector</value>
+  </data>
+  <data name="PropertyServiceAccount" xml:space="preserve">
+    <value>Serviceaccount</value>
+  </data>
+  <data name="PropertySessionAffinity" xml:space="preserve">
+    <value>Sessie-affiniteit</value>
+  </data>
+  <data name="PropertyStatus" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="PropertyStrategy" xml:space="preserve">
+    <value>Strategie</value>
+  </data>
+  <data name="PropertyTaints" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="PropertyTolerations" xml:space="preserve">
+    <value>Tolerations</value>
+  </data>
+  <data name="PropertyUpdatedReplicas" xml:space="preserve">
+    <value>Bijgewerkte replica's</value>
+  </data>
+  <data name="ProviderChoose" xml:space="preserve">
+    <value>Kies een metriekenservice om gebruiks- en geschiedenisquery's toe te staan.</value>
+  </data>
+  <data name="ProviderDiscoveryCanceled" xml:space="preserve">
+    <value>Ontdekken van metriekenprovider geannuleerd of time-out opgetreden.</value>
+  </data>
+  <data name="ProviderDiscoveryForbidden" xml:space="preserve">
+    <value>Het ontdekken van metrieken vereist toegang tot de servicelijst en proxy.</value>
+  </data>
+  <data name="ProviderDiscoveryUnavailable" xml:space="preserve">
+    <value>Ontdekken van metriekenservice is niet beschikbaar. Vernieuw om opnieuw te proberen.</value>
+  </data>
+  <data name="ProviderLooking" xml:space="preserve">
+    <value>Zoeken naar een in-cluster metriekenservice.</value>
+  </data>
+  <data name="ProviderNoneFound" xml:space="preserve">
+    <value>Geen Prometheus- of VictoriaMetrics-queryservice gevonden.</value>
+  </data>
+  <data name="ProviderWithTenant" xml:space="preserve">
+    <value>{service} · tenant {tenant}</value>
+  </data>
+  <data name="QosColumn" xml:space="preserve">
+    <value>QoS</value>
+  </data>
+  <data name="ReadyColumn" xml:space="preserve">
+    <value>Gereed</value>
+  </data>
+  <data name="RedactedValue" xml:space="preserve">
+    <value>[afgeschermd]</value>
+  </data>
+  <data name="RefreshResourcesName" xml:space="preserve">
+    <value>Kubernetes-resources vernieuwen</value>
+  </data>
+  <data name="RefreshResourcesTooltip" xml:space="preserve">
+    <value>Resources vernieuwen</value>
+  </data>
+  <data name="RelatedEventCount" xml:space="preserve">
+    <value>{count, plural, =0 {Geen events gemeld voor deze resource.} one {# gerelateerd event} other {# gerelateerde events}}</value>
+  </data>
+  <data name="RelatedResourceReplaced" xml:space="preserve">
+    <value>De gerelateerde resource is vervangen. Vernieuw voordat je deze opent.</value>
+  </data>
+  <data name="RemotePortName" xml:space="preserve">
+    <value>Externe podpoort</value>
+  </data>
+  <data name="RemotePortWatermark" xml:space="preserve">
+    <value>Externe podpoort, 1–65535</value>
+  </data>
+  <data name="ReplicaCountInvalid" xml:space="preserve">
+    <value>Voer een niet-negatief aantal replica's in.</value>
+  </data>
+  <data name="ReplicasLabel" xml:space="preserve">
+    <value>Replica's</value>
+  </data>
+  <data name="ReplicasName" xml:space="preserve">
+    <value>Gewenst aantal replica's</value>
+  </data>
+  <data name="RequestFailedError" xml:space="preserve">
+    <value>De clusteraanvraag is niet voltooid. Vernieuw om het opnieuw te proberen.</value>
+  </data>
+  <data name="RequestInputError" xml:space="preserve">
+    <value>Asura kan deze aanvraag niet verzenden. Controleer de ingevoerde namespace en labelselector en vernieuw daarna.</value>
+  </data>
+  <data name="ResizeNavigatorName" xml:space="preserve">
+    <value>Formaat van de Kubernetes-navigator wijzigen</value>
+  </data>
+  <data name="ResourceApiUnavailable" xml:space="preserve">
+    <value>Deze resource-API is niet beschikbaar in het huidige cluster.</value>
+  </data>
+  <data name="ResourceChangeInputError" xml:space="preserve">
+    <value>Asura kan deze wijziging niet voorbereiden voor de geselecteerde resource. Vernieuw, selecteer de resource en probeer het opnieuw.</value>
+  </data>
+  <data name="ResourceChangedDraftKept" xml:space="preserve">
+    <value>De resource is op de server gewijzigd. Je concept bevat nog de oorspronkelijke versie; kopieer het indien nodig en verwerp vervolgens je bewerkingen om de huidige resource te laden.</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Geen resources} one {# resource} other {# resources}}</value>
+  </data>
+  <data name="ResourceCountMore" xml:space="preserve">
+    <value>{count, plural, other {#+ resources}}</value>
+  </data>
+  <data name="ResourceCountOf" xml:space="preserve">
+    <value>{shown, number} van {total, plural, one {# resource} other {# resources}}</value>
+  </data>
+  <data name="ResourceDetailsTitle" xml:space="preserve">
+    <value>Resourcedetails</value>
+  </data>
+  <data name="ResourceExpiredError" xml:space="preserve">
+    <value>De lijst is verouderd. Vernieuw om deze opnieuw te laden.</value>
+  </data>
+  <data name="ResourceFilterName" xml:space="preserve">
+    <value>Kubernetes-resources filteren</value>
+  </data>
+  <data name="ResourceFilterWatermark" xml:space="preserve">
+    <value>Resources filteren</value>
+  </data>
+  <data name="ResourceGridName" xml:space="preserve">
+    <value>Kubernetes-resources</value>
+  </data>
+  <data name="ResourceLimitReached" xml:space="preserve">
+    <value>Beperk de namespace of het resourcetype om meer te zien</value>
+  </data>
+  <data name="ResourceTypeCSIDrivers" xml:space="preserve">
+    <value>CSI Drivers</value>
+  </data>
+  <data name="ResourceTypeCSINodes" xml:space="preserve">
+    <value>CSI Nodes</value>
+  </data>
+  <data name="ResourceTypeClusterRoleBindings" xml:space="preserve">
+    <value>Cluster Role Bindings</value>
+  </data>
+  <data name="ResourceTypeClusterRoles" xml:space="preserve">
+    <value>Cluster Roles</value>
+  </data>
+  <data name="ResourceTypeConfigMaps" xml:space="preserve">
+    <value>Config Maps</value>
+  </data>
+  <data name="ResourceTypeCronJobs" xml:space="preserve">
+    <value>Cron Jobs</value>
+  </data>
+  <data name="ResourceTypeDaemonSets" xml:space="preserve">
+    <value>Daemon Sets</value>
+  </data>
+  <data name="ResourceTypeDeployments" xml:space="preserve">
+    <value>Deployments</value>
+  </data>
+  <data name="ResourceTypeEndpointSlices" xml:space="preserve">
+    <value>Endpoint Slices</value>
+  </data>
+  <data name="ResourceTypeEndpoints" xml:space="preserve">
+    <value>Endpoints</value>
+  </data>
+  <data name="ResourceTypeEvents" xml:space="preserve">
+    <value>Events</value>
+  </data>
+  <data name="ResourceTypeFilterName" xml:space="preserve">
+    <value>Kubernetes-resourcetypen filteren</value>
+  </data>
+  <data name="ResourceTypeFilterWatermark" xml:space="preserve">
+    <value>Resourcetypen filteren</value>
+  </data>
+  <data name="ResourceTypeHorizontalPodAutoscalers" xml:space="preserve">
+    <value>Horizontal Pod Autoscalers</value>
+  </data>
+  <data name="ResourceTypeIngressClasses" xml:space="preserve">
+    <value>Ingress Classes</value>
+  </data>
+  <data name="ResourceTypeIngresses" xml:space="preserve">
+    <value>Ingresses</value>
+  </data>
+  <data name="ResourceTypeJobs" xml:space="preserve">
+    <value>Jobs</value>
+  </data>
+  <data name="ResourceTypeLimitRanges" xml:space="preserve">
+    <value>Limit Ranges</value>
+  </data>
+  <data name="ResourceTypeNamespaces" xml:space="preserve">
+    <value>Namespaces</value>
+  </data>
+  <data name="ResourceTypeNetworkPolicies" xml:space="preserve">
+    <value>Network Policies</value>
+  </data>
+  <data name="ResourceTypeNodes" xml:space="preserve">
+    <value>Nodes</value>
+  </data>
+  <data name="ResourceTypePersistentVolumeClaims" xml:space="preserve">
+    <value>Persistent Volume Claims</value>
+  </data>
+  <data name="ResourceTypePersistentVolumes" xml:space="preserve">
+    <value>Persistent Volumes</value>
+  </data>
+  <data name="ResourceTypePodDisruptionBudgets" xml:space="preserve">
+    <value>Pod Disruption Budgets</value>
+  </data>
+  <data name="ResourceTypePods" xml:space="preserve">
+    <value>Pods</value>
+  </data>
+  <data name="ResourceTypeReplicaSets" xml:space="preserve">
+    <value>Replica Sets</value>
+  </data>
+  <data name="ResourceTypeReplicationControllers" xml:space="preserve">
+    <value>Replication Controllers</value>
+  </data>
+  <data name="ResourceTypeResourceQuotas" xml:space="preserve">
+    <value>Resource Quotas</value>
+  </data>
+  <data name="ResourceTypeRoleBindings" xml:space="preserve">
+    <value>Role Bindings</value>
+  </data>
+  <data name="ResourceTypeRoles" xml:space="preserve">
+    <value>Roles</value>
+  </data>
+  <data name="ResourceTypeSecrets" xml:space="preserve">
+    <value>Secrets</value>
+  </data>
+  <data name="ResourceTypeServiceAccounts" xml:space="preserve">
+    <value>Service Accounts</value>
+  </data>
+  <data name="ResourceTypeServices" xml:space="preserve">
+    <value>Services</value>
+  </data>
+  <data name="ResourceTypeStatefulSets" xml:space="preserve">
+    <value>Stateful Sets</value>
+  </data>
+  <data name="ResourceTypeStorageClasses" xml:space="preserve">
+    <value>Storage Classes</value>
+  </data>
+  <data name="ResourceTypeVolumeAttachments" xml:space="preserve">
+    <value>Volume Attachments</value>
+  </data>
+  <data name="ResourcesTitle" xml:space="preserve">
+    <value>Resources</value>
+  </data>
+  <data name="ResponseTooLargeError" xml:space="preserve">
+    <value>De respons van het cluster is te groot om weer te geven. Beperk deze met een namespace of labelselector en vernieuw daarna.</value>
+  </data>
+  <data name="RestartRolloutButton" xml:space="preserve">
+    <value>Rollout herstarten</value>
+  </data>
+  <data name="RestartRolloutDescription" xml:space="preserve">
+    <value>Rollout herstarten</value>
+  </data>
+  <data name="RestartsColumn" xml:space="preserve">
+    <value>Herstarts</value>
+  </data>
+  <data name="ResultsLimited" xml:space="preserve">
+    <value>Resultaten beperkt</value>
+  </data>
+  <data name="ReuseValues" xml:space="preserve">
+    <value>Releasewaarden hergebruiken</value>
+  </data>
+  <data name="ReviewCordon" xml:space="preserve">
+    <value>Cordon controleren</value>
+  </data>
+  <data name="ReviewDelete" xml:space="preserve">
+    <value>Verwijderen controleren</value>
+  </data>
+  <data name="ReviewHelmChange" xml:space="preserve">
+    <value>Helm-wijziging controleren</value>
+  </data>
+  <data name="ReviewRolloutRestart" xml:space="preserve">
+    <value>Rollout-herstart controleren</value>
+  </data>
+  <data name="ReviewScale" xml:space="preserve">
+    <value>Schalen controleren</value>
+  </data>
+  <data name="ReviewStatusChanged" xml:space="preserve">
+    <value>Configuratie gewijzigd. Controleer het endpoint, de TLS-instellingen en de bronnen voor inloggegevens voordat je verbinding maakt.</value>
+  </data>
+  <data name="ReviewStatusContextsFound" xml:space="preserve">
+    <value>{count, plural, =0 {Geen contexten gevonden} one {# context gevonden} other {# contexten gevonden}}. Controleren voert geen opdrachten voor inloggegevens uit en maakt geen verbinding.</value>
+  </data>
+  <data name="ReviewStatusInitial" xml:space="preserve">
+    <value>Controleer het bestand om een context te kiezen en de authenticatie te bekijken.</value>
+  </data>
+  <data name="ReviewUnavailable" xml:space="preserve">
+    <value>Configuratiecontrole is niet beschikbaar in deze uitvoeringsomgeving.</value>
+  </data>
+  <data name="ReviewUncordon" xml:space="preserve">
+    <value>Uncordon controleren</value>
+  </data>
+  <data name="RolesColumn" xml:space="preserve">
+    <value>Rollen</value>
+  </data>
+  <data name="RollbackRevisionLabel" xml:space="preserve">
+    <value>Rollback-revisie</value>
+  </data>
+  <data name="RollbackRevisionName" xml:space="preserve">
+    <value>Helm-rollbackrevisie</value>
+  </data>
+  <data name="RunChartHooks" xml:space="preserve">
+    <value>Chart-hooks uitvoeren</value>
+  </data>
+  <data name="SampleLine" xml:space="preserve">
+    <value>{time} · Tijdvenster {window}</value>
+  </data>
+  <data name="SavedConnectionUnavailable" xml:space="preserve">
+    <value>De opgeslagen Kubernetes-verbinding is niet meer beschikbaar.</value>
+  </data>
+  <data name="ScaleToReplicas" xml:space="preserve">
+    <value>{count, plural, one {Schalen naar # replica} other {Schalen naar # replica's}}</value>
+  </data>
+  <data name="ScaleToReplicasTitle" xml:space="preserve">
+    <value>{count, plural, one {Schalen naar # replica} other {Schalen naar # replica's}}</value>
+  </data>
+  <data name="SchedulingHeading" xml:space="preserve">
+    <value>Scheduling</value>
+  </data>
+  <data name="SchedulingOutcomeUnknown" xml:space="preserve">
+    <value>Resultaat van scheduling onbekend. Inspecteer de node voordat je het opnieuw probeert.</value>
+  </data>
+  <data name="ScreenConnectionMissing" xml:space="preserve">
+    <value>Ontbreekt of uitgeschakeld · {name}</value>
+  </data>
+  <data name="SelectConnectionLabel" xml:space="preserve">
+    <value>Selecteer verbinding</value>
+  </data>
+  <data name="SelectResourcePrompt" xml:space="preserve">
+    <value>Selecteer een resource om deze te inspecteren.</value>
+  </data>
+  <data name="SelectedResourceDeleted" xml:space="preserve">
+    <value>De geselecteerde resource is verwijderd. Je manifestconcept blijft bewaard zodat je het kunt kopiëren.</value>
+  </data>
+  <data name="ServerUnavailableError" xml:space="preserve">
+    <value>De API-server van het cluster reageerde niet. Controleer of het cluster actief is en vernieuw daarna.</value>
+  </data>
+  <data name="ServiceForwardChoiceLabel" xml:space="preserve">
+    <value>{pod} · Service {servicePort} → Pod {targetPort}</value>
+  </data>
+  <data name="ServiceForwardChoices" xml:space="preserve">
+    <value>{count, plural, one {# gereedstaande pod-/poortoptie} other {# gereedstaande pod-/poortopties}}. Kies de exacte bestemming.</value>
+  </data>
+  <data name="ServiceForwardChoicesFirstPage" xml:space="preserve">
+    <value>{count, plural, one {# gereedstaande pod-/poortoptie} other {# gereedstaande pod-/poortopties}} · Alleen eerste pagina. Kies de exacte bestemming.</value>
+  </data>
+  <data name="ServiceForwardName" xml:space="preserve">
+    <value>Bestemming voor Service-forward</value>
+  </data>
+  <data name="ServiceForwardWatermark" xml:space="preserve">
+    <value>Kies pod en doelpoort</value>
+  </data>
+  <data name="ServiceNoPorts" xml:space="preserve">
+    <value>Deze Service declareert geen poorten.</value>
+  </data>
+  <data name="ServiceNoReadyPods" xml:space="preserve">
+    <value>Geen enkele gereedstaande pod biedt een overeenkomende TCP-doelpoort voor deze Service.</value>
+  </data>
+  <data name="ServiceNoSelector" xml:space="preserve">
+    <value>Deze Service heeft geen podselector. Selecteer expliciet de onderliggende pod om een poort door te sturen.</value>
+  </data>
+  <data name="ServicePortWithNodePort" xml:space="preserve">
+    <value>{port} → {target}/{protocol} · Node {nodePort}</value>
+  </data>
+  <data name="ShellLabel" xml:space="preserve">
+    <value>Shell</value>
+  </data>
+  <data name="ShellName" xml:space="preserve">
+    <value>Shell-programma van pod</value>
+  </data>
+  <data name="ShowDryRunResult" xml:space="preserve">
+    <value>Resultaat van dry run tonen</value>
+  </data>
+  <data name="ShowForwardsName" xml:space="preserve">
+    <value>Actieve Kubernetes-port-forwards tonen</value>
+  </data>
+  <data name="ShowForwardsTooltip" xml:space="preserve">
+    <value>Actieve port-forwards tonen</value>
+  </data>
+  <data name="ShowNamespaceTooltip" xml:space="preserve">
+    <value>Namespace {name} tonen</value>
+  </data>
+  <data name="ShowNodeTooltip" xml:space="preserve">
+    <value>Node {name} tonen</value>
+  </data>
+  <data name="ShowOwnerTooltip" xml:space="preserve">
+    <value>{owner} tonen</value>
+  </data>
+  <data name="SomeKindsUnlisted" xml:space="preserve">
+    <value>Asura kon niet alle resourcetypen ophalen. De beschikbare worden weergegeven.</value>
+  </data>
+  <data name="StartForward" xml:space="preserve">
+    <value>Forward starten</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Kubernetes-status</value>
+  </data>
+  <data name="StatusColumn" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Verbonden met {context}</value>
+  </data>
+  <data name="StatusConnectedWithProblem" xml:space="preserve">
+    <value>Verbonden met {context} met een probleem</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Verbinden…</value>
+  </data>
+  <data name="StatusConnectingTo" xml:space="preserve">
+    <value>Verbinden met {context}…</value>
+  </data>
+  <data name="StatusLoadingKind" xml:space="preserve">
+    <value>{kind} laden…</value>
+  </data>
+  <data name="StatusNoConnection" xml:space="preserve">
+    <value>Geen Kubernetes-verbinding</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Niet verbonden met {context}</value>
+  </data>
+  <data name="StatusRequestNotSent" xml:space="preserve">
+    <value>Verzoek niet verzonden</value>
+  </data>
+  <data name="StatusSelectConnection" xml:space="preserve">
+    <value>Selecteer een opgeslagen Kubernetes-verbinding.</value>
+  </data>
+  <data name="StatusUnreachable" xml:space="preserve">
+    <value>Kan “{context}” niet bereiken</value>
+  </data>
+  <data name="StopForward" xml:space="preserve">
+    <value>Forward stoppen</value>
+  </data>
+  <data name="TableStatusAllNamespaces" xml:space="preserve">
+    <value>{resources} in alle namespaces</value>
+  </data>
+  <data name="TableStatusCluster" xml:space="preserve">
+    <value>{resources} in het hele cluster</value>
+  </data>
+  <data name="TableStatusInNamespace" xml:space="preserve">
+    <value>{resources} in {namespaceName}</value>
+  </data>
+  <data name="TableStatusLive" xml:space="preserve">
+    <value>Live</value>
+  </data>
+  <data name="TaintsColumn" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="TargetChangedError" xml:space="preserve">
+    <value>De resource is op het cluster vervangen. Selecteer deze opnieuw voordat je doorgaat.</value>
+  </data>
+  <data name="TerminalContainerName" xml:space="preserve">
+    <value>Container voor podterminal</value>
+  </data>
+  <data name="TerminalHeading" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="TerminalHint" xml:space="preserve">
+    <value>Opent een terminal in deze pod. Opdrachten worden uitgevoerd in de geselecteerde container.</value>
+  </data>
+  <data name="TimestampUnavailable" xml:space="preserve">
+    <value>Tijdstempel niet beschikbaar</value>
+  </data>
+  <data name="ToggleNavigatorName" xml:space="preserve">
+    <value>Kubernetes-navigator tonen of verbergen</value>
+  </data>
+  <data name="ToggleNavigatorTooltip" xml:space="preserve">
+    <value>Navigator tonen of verbergen</value>
+  </data>
+  <data name="TooManyRequestsError" xml:space="preserve">
+    <value>Het cluster is druk en heeft Asura gevraagd om minder snel verzoeken te sturen. Wacht een moment en vernieuw daarna.</value>
+  </data>
+  <data name="UnauthorizedError" xml:space="preserve">
+    <value>Het cluster heeft de inloggegevens van de verbinding niet geaccepteerd. Meld je opnieuw aan met de opdrachtregeltool van het cluster op de plek waar deze werkruimte opdrachten uitvoert en vernieuw daarna.</value>
+  </data>
+  <data name="UnavailableInEnvironment" xml:space="preserve">
+    <value>Kubernetes is niet beschikbaar in deze uitvoeringsomgeving van de werkruimte.</value>
+  </data>
+  <data name="UncordonNodeButton" xml:space="preserve">
+    <value>Node uncordonnen</value>
+  </data>
+  <data name="UncordonReviewed" xml:space="preserve">
+    <value>Uncordon op {node}. Server dry run geslaagd.</value>
+  </data>
+  <data name="UnsupportedError" xml:space="preserve">
+    <value>Dit cluster of deze verbinding ondersteunt die actie niet.</value>
+  </data>
+  <data name="UsageLine" xml:space="preserve">
+    <value>CPU {cpu} · Geheugen {memory}</value>
+  </data>
+  <data name="UsageValueUnavailable" xml:space="preserve">
+    <value>niet beschikbaar</value>
+  </data>
+  <data name="ValuesYamlLabel" xml:space="preserve">
+    <value>Values YAML</value>
+  </data>
+  <data name="ValuesYamlName" xml:space="preserve">
+    <value>Helm values YAML</value>
+  </data>
+  <data name="VersionColumn" xml:space="preserve">
+    <value>Versie</value>
+  </data>
+</root>

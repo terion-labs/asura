@@ -52,10 +52,10 @@ public static partial class MonitorText
     /// <summary>The operating system denied monitoring access.</summary>
     public static string MonitorErrorAccessDenied => Catalog.Get(nameof(MonitorErrorAccessDenied));
 
-    /// <summary>The monitoring operation was canceled.</summary>
+    /// <summary>Monitoring was canceled.</summary>
     public static string MonitorErrorCancelled => Catalog.Get(nameof(MonitorErrorCancelled));
 
-    /// <summary>The system snapshot could not be captured.</summary>
+    /// <summary>Couldn't capture the system snapshot.</summary>
     public static string MonitorErrorCaptureFailed => Catalog.Get(nameof(MonitorErrorCaptureFailed));
 
     /// <summary>The monitoring query is invalid.</summary>
@@ -94,7 +94,7 @@ public static partial class MonitorText
     /// <summary>Check the spelling, or search by another name or process ID.</summary>
     public static string NoProcessesMatchBody => Catalog.Get(nameof(NoProcessesMatchBody));
 
-    /// <summary>The host reported no processes Asura can read.</summary>
+    /// <summary>The host didn't report any processes Asura can read.</summary>
     public static string NoReadableProcesses => Catalog.Get(nameof(NoReadableProcesses));
 
     /// <summary>No sample captured</summary>

@@ -1,0 +1,1377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFileFailed" xml:space="preserve">
+    <value>Asura nemohla přidat vybraný soubor. {reason}</value>
+  </data>
+  <data name="AddFilterConditionName" xml:space="preserve">
+    <value>Přidat podmínku filtru</value>
+  </data>
+  <data name="AddFilterConditionTooltip" xml:space="preserve">
+    <value>Přidat podmínku</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Přidat řádek</value>
+  </data>
+  <data name="AddRowMenuName" xml:space="preserve">
+    <value>Přidat řádek databáze z kontextové nabídky</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Přidat řádek databáze</value>
+  </data>
+  <data name="AddRowTooltip" xml:space="preserve">
+    <value>Přidat řádek</value>
+  </data>
+  <data name="ApplyCellEditorName" xml:space="preserve">
+    <value>Použít hodnotu z editoru buňky databáze</value>
+  </data>
+  <data name="ApplyFilterName" xml:space="preserve">
+    <value>Použít filtr tabulky</value>
+  </data>
+  <data name="CatalogExtractionTimedOut" xml:space="preserve">
+    <value>Extrakce katalogu byla zastavena po {seconds} s.</value>
+  </data>
+  <data name="CatalogFirstObjectsOnly" xml:space="preserve">
+    <value>Z {total} objektů bylo načteno pouze prvních {loaded}.</value>
+  </data>
+  <data name="CatalogIntrinsicLimit" xml:space="preserve">
+    <value>Katalog interních symbolů dosáhl bezpečného limitu metadat.</value>
+  </data>
+  <data name="CatalogIntrinsicTimedOut" xml:space="preserve">
+    <value>Extrakce interních symbolů byla zastavena po {seconds} s.</value>
+  </data>
+  <data name="CatalogIntrinsicUnavailable" xml:space="preserve">
+    <value>Interní metadata SQL nebyla pro toto připojení dostupná.</value>
+  </data>
+  <data name="CatalogParameterCountLimit" xml:space="preserve">
+    <value>Katalog rutin dosáhl bezpečného limitu počtu parametrů.</value>
+  </data>
+  <data name="CatalogRoutineArityContradicts" xml:space="preserve">
+    <value>Seznam rutin vynechává „{routine}“, protože počet argumentů si protiřečí s jejími parametry.</value>
+  </data>
+  <data name="CatalogRoutineArityInvalid" xml:space="preserve">
+    <value>Seznam rutin vynechává „{routine}“, protože metadata počtu argumentů jsou neplatná.</value>
+  </data>
+  <data name="CatalogRoutineArityTooLarge" xml:space="preserve">
+    <value>Seznam rutin vynechává „{routine}“, protože počet jejích argumentů překračuje bezpečnostní limit.</value>
+  </data>
+  <data name="CatalogRoutineBudgetSpent" xml:space="preserve">
+    <value>Katalog rutin vyčerpal dostupný rozpočet metadat.</value>
+  </data>
+  <data name="CatalogRoutineCountLimit" xml:space="preserve">
+    <value>Katalog rutin dosáhl bezpečného limitu počtu rutin.</value>
+  </data>
+  <data name="CatalogRoutineLimit" xml:space="preserve">
+    <value>Katalog rutin dosáhl bezpečného limitu metadat.</value>
+  </data>
+  <data name="CatalogRoutineParametersInconsistent" xml:space="preserve">
+    <value>Seznam rutin vynechává „{routine}“, protože metadata jejích parametrů jsou nekonzistentní.</value>
+  </data>
+  <data name="CatalogRoutineSizeLimit" xml:space="preserve">
+    <value>Katalog rutin dosáhl bezpečného limitu velikosti metadat.</value>
+  </data>
+  <data name="CatalogRoutineTimedOut" xml:space="preserve">
+    <value>Extrakce rutin byla zastavena po {seconds} s.</value>
+  </data>
+  <data name="CatalogRoutinesUnavailable" xml:space="preserve">
+    <value>Metadata rutin nebyla pro toto připojení dostupná.</value>
+  </data>
+  <data name="CatalogSizeLimit" xml:space="preserve">
+    <value>Katalog dosáhl bezpečného limitu velikosti metadat.</value>
+  </data>
+  <data name="CellEditorDialogName" xml:space="preserve">
+    <value>Dialog editoru buňky databáze</value>
+  </data>
+  <data name="CellEditorTitle" xml:space="preserve">
+    <value>Editor buňky</value>
+  </data>
+  <data name="CellEditorValueName" xml:space="preserve">
+    <value>Hodnota v editoru buňky pro sloupec {column}</value>
+  </data>
+  <data name="ChooseFileForColumnTitle" xml:space="preserve">
+    <value>Vybrat soubor pro „{column}“</value>
+  </data>
+  <data name="ChooseFilterColumnAndOperator" xml:space="preserve">
+    <value>Nejprve vyberte sloupec a operátor.</value>
+  </data>
+  <data name="ClearFilterName" xml:space="preserve">
+    <value>Vymazat filtr tabulky</value>
+  </data>
+  <data name="ClipboardCopyTooLarge" xml:space="preserve">
+    <value>Data jsou pro schránku příliš velká. Exportujte raději aktuální stránku do souboru.</value>
+  </data>
+  <data name="ClipboardNoText" xml:space="preserve">
+    <value>Schránka neobsahuje text.</value>
+  </data>
+  <data name="ClipboardValueTooLarge" xml:space="preserve">
+    <value>Hodnota ve schránce je větší než 16 MiB.</value>
+  </data>
+  <data name="ClipboardWriteFailed" xml:space="preserve">
+    <value>Asura nemohla zkopírovat data do schránky. {reason}</value>
+  </data>
+  <data name="CloseCellEditorName" xml:space="preserve">
+    <value>Zavřít editor buňky databáze</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Zavřít panel Databáze</value>
+  </data>
+  <data name="CloseRowInspectorName" xml:space="preserve">
+    <value>Zavřít inspektor řádku</value>
+  </data>
+  <data name="CloseRowInspectorTooltip" xml:space="preserve">
+    <value>Zavřít inspektor řádku</value>
+  </data>
+  <data name="ColumnNotEditable" xml:space="preserve">
+    <value>Sloupec {column} vyžaduje hodnotu, kterou zde nelze bezpečně upravit. Upravte ji raději pomocí SQL.</value>
+  </data>
+  <data name="ColumnNotNullable" xml:space="preserve">
+    <value>Sloupec {column} nepovoluje hodnotu NULL.</value>
+  </data>
+  <data name="ColumnRequiresBoolean" xml:space="preserve">
+    <value>Sloupec {column} vyžaduje hodnotu true nebo false.</value>
+  </data>
+  <data name="ColumnRequiresFile" xml:space="preserve">
+    <value>Sloupec {column} vyžaduje hodnotu ze souboru.</value>
+  </data>
+  <data name="ColumnRequiresValue" xml:space="preserve">
+    <value>Sloupec {column} vyžaduje hodnotu.</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Název připojení je povinný.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Připojeno k {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Připojování k {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Nepodařilo se připojit k {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Žádné připojení</value>
+  </data>
+  <data name="ConnectionStringUnreadable" xml:space="preserve">
+    <value>Asura nedokáže přečíst tento připojovací řetězec pro {driver}. Zkontrolujte jeho formát, nebo vyberte Parametry a vyplňte pole ručně.</value>
+  </data>
+  <data name="ConnectionSummaryName" xml:space="preserve">
+    <value>Souhrn připojení</value>
+  </data>
+  <data name="CopyCellValue" xml:space="preserve">
+    <value>Kopírovat hodnotu buňky</value>
+  </data>
+  <data name="CopyCellValueName" xml:space="preserve">
+    <value>Kopírovat hodnotu aktivní buňky databáze</value>
+  </data>
+  <data name="CopyColumnValues" xml:space="preserve">
+    <value>Kopírovat všechny hodnoty sloupce</value>
+  </data>
+  <data name="CopyColumnValuesName" xml:space="preserve">
+    <value>Kopírovat všechny hodnoty v aktivním sloupci databáze</value>
+  </data>
+  <data name="CopyObjectNameName" xml:space="preserve">
+    <value>Kopírovat název tohoto objektu</value>
+  </data>
+  <data name="CopyRow" xml:space="preserve">
+    <value>Kopírovat řádek</value>
+  </data>
+  <data name="CopyRowAs" xml:space="preserve">
+    <value>Kopírovat řádek jako</value>
+  </data>
+  <data name="CopyRowAsCsvName" xml:space="preserve">
+    <value>Kopírovat vybraný řádek databáze jako CSV</value>
+  </data>
+  <data name="CopyRowAsInsertName" xml:space="preserve">
+    <value>Kopírovat vybraný řádek databáze jako příkaz SQL INSERT</value>
+  </data>
+  <data name="CopyRowAsInsertTooltip" xml:space="preserve">
+    <value>Kopírovat spustitelný příkaz INSERT pro aktivní databázi.</value>
+  </data>
+  <data name="CopyRowAsInsertUnavailable" xml:space="preserve">
+    <value>Kopírování jako INSERT vyžaduje řádky z jedné tabulky.</value>
+  </data>
+  <data name="CopyRowAsJsonName" xml:space="preserve">
+    <value>Kopírovat vybraný řádek databáze jako JSON</value>
+  </data>
+  <data name="CopyRowAsName" xml:space="preserve">
+    <value>Kopírovat vybraný řádek databáze jako</value>
+  </data>
+  <data name="CopyRowFailed" xml:space="preserve">
+    <value>Asura nemohla zkopírovat vybraný řádek. {reason}</value>
+  </data>
+  <data name="CopyRowName" xml:space="preserve">
+    <value>Kopírovat vybraný řádek databáze</value>
+  </data>
+  <data name="CopyValueFailed" xml:space="preserve">
+    <value>Asura nemohla zkopírovat vybranou hodnotu. {reason}</value>
+  </data>
+  <data name="CsvColumnNameTooLong" xml:space="preserve">
+    <value>Název sloupce na prvním řádku souboru CSV je delší než {limit} znaků. Zkraťte jej a importujte soubor znovu.</value>
+  </data>
+  <data name="CsvColumnNotText" xml:space="preserve">
+    <value>Sloupec „{column}“ nemůže obsahovat text, takže jej nelze importovat z CSV.</value>
+  </data>
+  <data name="CsvDuplicateColumns" xml:space="preserve">
+    <value>{count, plural, one {Názvy sloupců v souboru CSV musí být jedinečné, ale název {names} se vyskytuje vícekrát. Přejmenujte opakující se sloupce a importujte soubor znovu.} few {Názvy sloupců v souboru CSV musí být jedinečné, ale názvy {names} se vyskytují vícekrát. Přejmenujte opakující se sloupce a importujte soubor znovu.} other {Názvy sloupců v souboru CSV musí být jedinečné, ale názvy {names} se vyskytují vícekrát. Přejmenujte opakující se sloupce a importujte soubor znovu.}}</value>
+  </data>
+  <data name="CsvEmpty" xml:space="preserve">
+    <value>Soubor CSV je prázdný. Vyberte soubor, jehož první řádek obsahuje názvy sloupců.</value>
+  </data>
+  <data name="CsvFileTooLarge" xml:space="preserve">
+    <value>Soubor CSV je pro import příliš velký. Importujte soubor do velikosti 16 MB, nebo jej rozdělte na menší soubory.</value>
+  </data>
+  <data name="CsvGeneratedColumn" xml:space="preserve">
+    <value>Sloupec CSV „{column}“ vyplňuje databáze automaticky, takže jej nelze importovat.</value>
+  </data>
+  <data name="CsvMissingColumnName" xml:space="preserve">
+    <value>Každý sloupec musí mít na prvním řádku souboru CSV název. Doplňte chybějící názvy a importujte soubor znovu.</value>
+  </data>
+  <data name="CsvNoRows" xml:space="preserve">
+    <value>Soubor CSV neobsahuje žádné datové řádky.</value>
+  </data>
+  <data name="CsvQuoteInsideValue" xml:space="preserve">
+    <value>Soubor CSV obsahuje uvozovku uvnitř hodnoty bez uvozovek na znaku {position, number}. Uzavřete hodnotu do uvozovek, vnitřní uvozovku zdvojte a importujte soubor znovu.</value>
+  </data>
+  <data name="CsvReadFailed" xml:space="preserve">
+    <value>Asura nemohla přečíst soubor CSV. Zkontrolujte, zda jde o text oddělený čárkami s názvy sloupců na prvním řádku, a importujte soubor znovu.</value>
+  </data>
+  <data name="CsvRowError" xml:space="preserve">
+    <value>Řádek CSV {row, number}: {error}</value>
+  </data>
+  <data name="CsvRowWidthMismatch" xml:space="preserve">
+    <value>Řádek {row, number} souboru CSV má {values, plural, one {# hodnotu} few {# hodnoty} other {# hodnot}}, ale hlavička má {columns, plural, one {# sloupec} few {# sloupce} other {# sloupců}}. Opravte tento řádek a importujte soubor znovu.</value>
+  </data>
+  <data name="CsvTextAfterQuote" xml:space="preserve">
+    <value>Soubor CSV obsahuje text za uzavírací uvozovkou na znaku {position, number}. Opravte uvozovky a importujte soubor znovu.</value>
+  </data>
+  <data name="CsvTooLargeToStage" xml:space="preserve">
+    <value>Import je příliš velký na to, aby jej šlo připravit najednou. Importujte méně řádků najednou.</value>
+  </data>
+  <data name="CsvTooManyCells" xml:space="preserve">
+    <value>Import by změnil více než {limit} buněk. Importujte méně řádků najednou.</value>
+  </data>
+  <data name="CsvTooManyColumns" xml:space="preserve">
+    <value>Řádek souboru CSV má více než {count, plural, one {# sloupec} few {# sloupce} other {# sloupců}}. Odeberte přebytečné sloupce a importujte soubor znovu.</value>
+  </data>
+  <data name="CsvTooManyRows" xml:space="preserve">
+    <value>Soubor CSV má více než {limit} řádků. Rozdělte jej na soubory s nejvýše tímto počtem řádků a každý z nich importujte samostatně.</value>
+  </data>
+  <data name="CsvUnclosedQuote" xml:space="preserve">
+    <value>Soubor CSV končí uvnitř hodnoty v uvozovkách. Doplňte chybějící uzavírací uvozovku a importujte soubor znovu.</value>
+  </data>
+  <data name="CsvUnknownColumn" xml:space="preserve">
+    <value>Sloupec CSV „{column}“ v této tabulce neexistuje.</value>
+  </data>
+  <data name="CurrentDatabaseName" xml:space="preserve">
+    <value>Aktuální databáze</value>
+  </data>
+  <data name="DatabasePerspectiveDiagram" xml:space="preserve">
+    <value>ER diagram</value>
+  </data>
+  <data name="DatabasePerspectiveDiagramName" xml:space="preserve">
+    <value>Zobrazit ER diagram databáze Mermaid</value>
+  </data>
+  <data name="DatabasePerspectiveName" xml:space="preserve">
+    <value>Zobrazení databáze</value>
+  </data>
+  <data name="DatabasePerspectiveObjects" xml:space="preserve">
+    <value>Objekty</value>
+  </data>
+  <data name="DatabasePerspectiveObjectsName" xml:space="preserve">
+    <value>Zobrazit objekty databáze</value>
+  </data>
+  <data name="DatabaseProfileValidationConnectionString" xml:space="preserve">
+    <value>Uložené připojení k databázi vyžaduje připojovací řetězec.</value>
+  </data>
+  <data name="DatabaseProfileValidationInlineTunnel" xml:space="preserve">
+    <value>Vložený databázový tunel musí být koncový bod SSH.</value>
+  </data>
+  <data name="DatabaseProfileValidationTunnelBoth" xml:space="preserve">
+    <value>Připojení k databázi může tunelovat přes uložené připojení nebo přes vlastní tunel, nikoli obojí současně.</value>
+  </data>
+  <data name="DeleteRow" xml:space="preserve">
+    <value>Smazat řádek</value>
+  </data>
+  <data name="DeleteRowMenuName" xml:space="preserve">
+    <value>Smazat vybraný řádek databáze z kontextové nabídky</value>
+  </data>
+  <data name="DeleteRowsMenu" xml:space="preserve">
+    <value>{count, plural, one {Smazat # řádek} few {Smazat # řádky} other {Smazat # řádků}}</value>
+  </data>
+  <data name="DeleteRowsName" xml:space="preserve">
+    <value>Smazat vybrané řádky databáze</value>
+  </data>
+  <data name="DeleteRowsTooltip" xml:space="preserve">
+    <value>Smazat vybrané řádky</value>
+  </data>
+  <data name="DiagramChangedWhileSaving" xml:space="preserve">
+    <value>Diagram databáze se změnil, zatímco byl otevřený dialog pro uložení. Uložte jej znovu.</value>
+  </data>
+  <data name="DiagramCopyFailed" xml:space="preserve">
+    <value>Asura nemohla zkopírovat diagram. {reason}</value>
+  </data>
+  <data name="DiagramCopySource" xml:space="preserve">
+    <value>Kopírovat zdrojový kód</value>
+  </data>
+  <data name="DiagramCopySourceName" xml:space="preserve">
+    <value>Kopírovat zdrojový kód ER diagramu Mermaid</value>
+  </data>
+  <data name="DiagramCopySvg" xml:space="preserve">
+    <value>Kopírovat SVG</value>
+  </data>
+  <data name="DiagramCopySvgName" xml:space="preserve">
+    <value>Kopírovat vykreslený ER diagram Mermaid jako SVG</value>
+  </data>
+  <data name="DiagramFit" xml:space="preserve">
+    <value>Přizpůsobit</value>
+  </data>
+  <data name="DiagramFitName" xml:space="preserve">
+    <value>Přizpůsobit ER diagram</value>
+  </data>
+  <data name="DiagramFitTooltip" xml:space="preserve">
+    <value>Přizpůsobit celý diagram</value>
+  </data>
+  <data name="DiagramMustRenderForSvg" xml:space="preserve">
+    <value>Než budete moci diagram exportovat jako SVG, musí se dokončit jeho vykreslení. Pro export kompletního schématu bez vykreslení vyberte Mermaid Markdown.</value>
+  </data>
+  <data name="DiagramName" xml:space="preserve">
+    <value>Vykreslený ER diagram Mermaid</value>
+  </data>
+  <data name="DiagramRenderFailed" xml:space="preserve">
+    <value>Asura nemohla vykreslit ER diagram. {reason}</value>
+  </data>
+  <data name="DiagramSave" xml:space="preserve">
+    <value>Uložit…</value>
+  </data>
+  <data name="DiagramSaveFailed" xml:space="preserve">
+    <value>Asura nemohla uložit diagram. {reason}</value>
+  </data>
+  <data name="DiagramSaveName" xml:space="preserve">
+    <value>Uložit ER diagram Mermaid</value>
+  </data>
+  <data name="DiagramStoppedResponding" xml:space="preserve">
+    <value>Diagram přestal odpovídat. Otevřete jej znovu, aby se opět vykreslil.</value>
+  </data>
+  <data name="DiagramTooLargeForClipboard" xml:space="preserve">
+    <value>Tento diagram je pro schránku příliš velký. Chcete-li zachovat celý diagram, uložte jej do souboru.</value>
+  </data>
+  <data name="DiagramZoomInName" xml:space="preserve">
+    <value>Přiblížit ER diagram</value>
+  </data>
+  <data name="DiagramZoomInTooltip" xml:space="preserve">
+    <value>Přiblížit</value>
+  </data>
+  <data name="DiagramZoomOutName" xml:space="preserve">
+    <value>Oddálit ER diagram</value>
+  </data>
+  <data name="DiagramZoomOutTooltip" xml:space="preserve">
+    <value>Oddálit</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Odpojit</value>
+  </data>
+  <data name="DriverDatabasePathLabel" xml:space="preserve">
+    <value>Cesta k databázi</value>
+  </data>
+  <data name="DriverServiceLabel" xml:space="preserve">
+    <value>Služba</value>
+  </data>
+  <data name="DuplicateRow" xml:space="preserve">
+    <value>Duplikovat řádek</value>
+  </data>
+  <data name="DuplicateRowName" xml:space="preserve">
+    <value>Duplikovat vybraný řádek databáze</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Upravit toto připojení k databázi</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Upravit připojení…</value>
+  </data>
+  <data name="EditingInnoDbOnly" xml:space="preserve">
+    <value>Bezpečné úpravy řádků podporují pouze transakční tabulky InnoDB.</value>
+  </data>
+  <data name="EditingKeyNotParameterizable" xml:space="preserve">
+    <value>Tento typ primárního klíče nelze bezpečně parametrizovat.</value>
+  </data>
+  <data name="EditingNeedsPrimaryKey" xml:space="preserve">
+    <value>Pro bezpečné úpravy řádků je vyžadován primární klíč.</value>
+  </data>
+  <data name="EditingNotAdvertised" xml:space="preserve">
+    <value>Tato databáze neoznamuje podporu bezpečných úprav řádků.</value>
+  </data>
+  <data name="EditingRowChanged" xml:space="preserve">
+    <value>Řádek se od posledního načtení změnil.</value>
+  </data>
+  <data name="EditingViewsReadOnly" xml:space="preserve">
+    <value>Pohledy jsou pouze pro čtení.</value>
+  </data>
+  <data name="EmptyResultHint" xml:space="preserve">
+    <value>Připojte se a poté spusťte příkaz nebo vyberte objekt pro náhled jeho řádků.</value>
+  </data>
+  <data name="EnterConnectionStringFirst" xml:space="preserve">
+    <value>Nejprve zadejte připojovací řetězec.</value>
+  </data>
+  <data name="EnterConnectionStringOrUrl" xml:space="preserve">
+    <value>Nejprve zadejte připojovací řetězec nebo URL.</value>
+  </data>
+  <data name="EnterStatement" xml:space="preserve">
+    <value>Zadejte příkaz ke spuštění.</value>
+  </data>
+  <data name="ErrorConnectionLost" xml:space="preserve">
+    <value>Připojení k databázi bylo ztraceno.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Chyba databáze</value>
+  </data>
+  <data name="ErrorOutcomeUnknown" xml:space="preserve">
+    <value>Asura ztratila spojení s databází dříve, než potvrdila výsledek, takže změna mohla nebo nemusela být provedena. Než to zkusíte znovu, data znovu načtěte a zkontrolujte.</value>
+  </data>
+  <data name="ErrorReconnectNextStep" xml:space="preserve">
+    <value>Znovu se připojte a zkuste to znovu.</value>
+  </data>
+  <data name="ErrorSecureConnection" xml:space="preserve">
+    <value>Asura nemohla navázat zabezpečené připojení. Zkontrolujte nastavení TLS připojení a zkuste to znovu.</value>
+  </data>
+  <data name="ErrorServerSaid" xml:space="preserve">
+    <value>Databáze odpověděla: {reason}</value>
+  </data>
+  <data name="ErrorServerUnreachable" xml:space="preserve">
+    <value>Asura se nemohla spojit s databázovým serverem. Zkontrolujte hostitele, port a zda server běží, a poté se připojte znovu.</value>
+  </data>
+  <data name="ErrorStatementsMayHaveRun" xml:space="preserve">
+    <value>Předchozí příkazy již mohly být provedeny. Před dalším spuštěním databázi zkontrolujte.</value>
+  </data>
+  <data name="ErrorTimedOut" xml:space="preserve">
+    <value>Databáze neodpověděla včas.</value>
+  </data>
+  <data name="ErrorTimedOutNextStep" xml:space="preserve">
+    <value>Zkontrolujte připojení a zkuste to znovu.</value>
+  </data>
+  <data name="ExpandedCellEditorName" xml:space="preserve">
+    <value>Rozbalený editor buňky</value>
+  </data>
+  <data name="ExportChooseFolder" xml:space="preserve">
+    <value>Vyberte složku, do které chcete stránku exportovat.</value>
+  </data>
+  <data name="ExportLocationUnsafe" xml:space="preserve">
+    <value>Toto umístění nelze bezpečně přepsat. Vyberte složku v tomto počítači, aby přerušený export nemohl poškodit existující soubor.</value>
+  </data>
+  <data name="ExportPage" xml:space="preserve">
+    <value>Exportovat stránku…</value>
+  </data>
+  <data name="ExportPageChanged" xml:space="preserve">
+    <value>Stránka databáze se změnila, zatímco byl otevřený dialog pro uložení. Spusťte export znovu.</value>
+  </data>
+  <data name="ExportPageDialogTitle" xml:space="preserve">
+    <value>Exportovat stránku</value>
+  </data>
+  <data name="ExportPageFailed" xml:space="preserve">
+    <value>Asura nemohla exportovat stránku. {reason}</value>
+  </data>
+  <data name="ExportPageName" xml:space="preserve">
+    <value>Exportovat aktuální stránku databáze</value>
+  </data>
+  <data name="ExportUnsupportedExtension" xml:space="preserve">
+    <value>Asura nemůže exportovat stránku jako soubor „{extension}“. Použijte název končící na .csv nebo .json.</value>
+  </data>
+  <data name="FailedConnect" xml:space="preserve">
+    <value>Asura se nemohla připojit k databázi.</value>
+  </data>
+  <data name="FailedLoadRows" xml:space="preserve">
+    <value>Asura nemohla načíst řádky.</value>
+  </data>
+  <data name="FailedOpenDiagram" xml:space="preserve">
+    <value>Asura nemohla otevřít diagram.</value>
+  </data>
+  <data name="FailedOpenValue" xml:space="preserve">
+    <value>Asura nemohla otevřít celou hodnotu.</value>
+  </data>
+  <data name="FailedReloadAfterSave" xml:space="preserve">
+    <value>Změny byly uloženy, ale Asura nemohla řádky znovu načíst.</value>
+  </data>
+  <data name="FailedRunStatement" xml:space="preserve">
+    <value>Asura nemohla spustit příkaz.</value>
+  </data>
+  <data name="FailedSaveChanges" xml:space="preserve">
+    <value>Asura nemohla uložit změny.</value>
+  </data>
+  <data name="FieldDatabaseLabel" xml:space="preserve">
+    <value>Databáze</value>
+  </data>
+  <data name="FilePathRequired" xml:space="preserve">
+    <value>Cesta k souboru databáze je povinná.</value>
+  </data>
+  <data name="FileTypeCsv" xml:space="preserve">
+    <value>Data CSV</value>
+  </data>
+  <data name="FileTypeJson" xml:space="preserve">
+    <value>Data JSON</value>
+  </data>
+  <data name="FileTypeMermaidMarkdown" xml:space="preserve">
+    <value>Mermaid Markdown</value>
+  </data>
+  <data name="FileTypeSvgDiagram" xml:space="preserve">
+    <value>Diagram SVG</value>
+  </data>
+  <data name="FilterColumnGone" xml:space="preserve">
+    <value>Sloupec „{column}“ již není k dispozici.</value>
+  </data>
+  <data name="FilterColumnName" xml:space="preserve">
+    <value>Sloupec filtru</value>
+  </data>
+  <data name="FilterColumnWatermark" xml:space="preserve">
+    <value>Sloupec</value>
+  </data>
+  <data name="FilterConditionEnabledName" xml:space="preserve">
+    <value>Zahrnout tuto podmínku filtru</value>
+  </data>
+  <data name="FilterConditionEnabledTooltip" xml:space="preserve">
+    <value>Zahrnout tuto podmínku při použití filtru</value>
+  </data>
+  <data name="FilterListCount" xml:space="preserve">
+    <value>Filtry IN vyžadují 1 až {max} hodnot oddělených čárkou.</value>
+  </data>
+  <data name="FilterListTooLong" xml:space="preserve">
+    <value>Seznamy filtrů jsou omezeny na 64 KiB textu.</value>
+  </data>
+  <data name="FilterOperatorAtLeast" xml:space="preserve">
+    <value>Alespoň</value>
+  </data>
+  <data name="FilterOperatorAtMost" xml:space="preserve">
+    <value>Nejvýše</value>
+  </data>
+  <data name="FilterOperatorContains" xml:space="preserve">
+    <value>Obsahuje</value>
+  </data>
+  <data name="FilterOperatorEndsWith" xml:space="preserve">
+    <value>Končí na</value>
+  </data>
+  <data name="FilterOperatorEqual" xml:space="preserve">
+    <value>Rovná se</value>
+  </data>
+  <data name="FilterOperatorGreaterThan" xml:space="preserve">
+    <value>Větší než</value>
+  </data>
+  <data name="FilterOperatorIn" xml:space="preserve">
+    <value>V seznamu</value>
+  </data>
+  <data name="FilterOperatorIsNotNull" xml:space="preserve">
+    <value>Není NULL</value>
+  </data>
+  <data name="FilterOperatorIsNull" xml:space="preserve">
+    <value>Je NULL</value>
+  </data>
+  <data name="FilterOperatorLessThan" xml:space="preserve">
+    <value>Menší než</value>
+  </data>
+  <data name="FilterOperatorName" xml:space="preserve">
+    <value>Operátor filtru</value>
+  </data>
+  <data name="FilterOperatorNotContains" xml:space="preserve">
+    <value>Neobsahuje</value>
+  </data>
+  <data name="FilterOperatorNotEqual" xml:space="preserve">
+    <value>Nerovná se</value>
+  </data>
+  <data name="FilterOperatorNotIn" xml:space="preserve">
+    <value>Není v seznamu</value>
+  </data>
+  <data name="FilterOperatorStartsWith" xml:space="preserve">
+    <value>Začíná na</value>
+  </data>
+  <data name="FilterOperatorWatermark" xml:space="preserve">
+    <value>Operátor</value>
+  </data>
+  <data name="FilterToggle" xml:space="preserve">
+    <value>Filtr</value>
+  </data>
+  <data name="FilterValueName" xml:space="preserve">
+    <value>Hodnota filtru</value>
+  </data>
+  <data name="ImportBusy" xml:space="preserve">
+    <value>Řádky nelze právě teď importovat. Zkuste to znovu po dokončení aktuální změny.</value>
+  </data>
+  <data name="ImportCsv" xml:space="preserve">
+    <value>Importovat CSV…</value>
+  </data>
+  <data name="ImportCsvDialogTitle" xml:space="preserve">
+    <value>Importovat řádky z CSV</value>
+  </data>
+  <data name="ImportCsvFailed" xml:space="preserve">
+    <value>Asura nemohla importovat soubor CSV. {reason}</value>
+  </data>
+  <data name="ImportCsvName" xml:space="preserve">
+    <value>Importovat řádky databáze z CSV</value>
+  </data>
+  <data name="ImportPageChangedWhileOpen" xml:space="preserve">
+    <value>Stránka databáze se změnila, zatímco byl soubor CSV otevřený. Spusťte import znovu.</value>
+  </data>
+  <data name="ImportPageChangedWhileReading" xml:space="preserve">
+    <value>Stránka databáze se změnila během čtení souboru CSV. Spusťte import znovu.</value>
+  </data>
+  <data name="ImportedPanelNeedsConnection" xml:space="preserve">
+    <value>Tento importovaný panel databáze vyžaduje připojení. Jeho lokální cíl a přihlašovací údaje z původního zařízení nebyly importovány.</value>
+  </data>
+  <data name="IndexesColumnsHeader" xml:space="preserve">
+    <value>Sloupce</value>
+  </data>
+  <data name="IndexesGridName" xml:space="preserve">
+    <value>Indexy objektu databáze</value>
+  </data>
+  <data name="IndexesNameHeader" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="IndexesPredicateHeader" xml:space="preserve">
+    <value>Predikát nebo výraz</value>
+  </data>
+  <data name="IndexesStatusHeader" xml:space="preserve">
+    <value>Stav</value>
+  </data>
+  <data name="IndexesUniqueHeader" xml:space="preserve">
+    <value>Jedinečný</value>
+  </data>
+  <data name="InsertValueUnsafe" xml:space="preserve">
+    <value>Hodnotu ve sloupci „{column}“ nelze bezpečně zapsat do skriptu INSERT. Zkopírujte řádky jiným způsobem, například jako CSV.</value>
+  </data>
+  <data name="InspectorApplyFieldName" xml:space="preserve">
+    <value>Použít {name}</value>
+  </data>
+  <data name="InspectorApplyValueTooltip" xml:space="preserve">
+    <value>Použít (připraví změnu; Uložit potvrdí řádek)</value>
+  </data>
+  <data name="InspectorCopyAsCsvName" xml:space="preserve">
+    <value>Kopírovat řádek jako CSV</value>
+  </data>
+  <data name="InspectorCopyAsInsertName" xml:space="preserve">
+    <value>Kopírovat řádek jako příkaz SQL INSERT</value>
+  </data>
+  <data name="InspectorCopyAsInsertTooltip" xml:space="preserve">
+    <value>Spustitelný příkaz INSERT pro aktivní databázi</value>
+  </data>
+  <data name="InspectorCopyAsJsonName" xml:space="preserve">
+    <value>Kopírovat řádek jako JSON</value>
+  </data>
+  <data name="InspectorCopyAsLabel" xml:space="preserve">
+    <value>Kopírovat jako</value>
+  </data>
+  <data name="InspectorCopyAsName" xml:space="preserve">
+    <value>Kopírovat řádek v jiném formátu</value>
+  </data>
+  <data name="InspectorCopyAsTooltip" xml:space="preserve">
+    <value>Kopírovat tento řádek v jiném formátu</value>
+  </data>
+  <data name="InspectorDraftValueName" xml:space="preserve">
+    <value>Koncept hodnoty pro {name}</value>
+  </data>
+  <data name="InspectorEditFieldName" xml:space="preserve">
+    <value>Upravit {name}</value>
+  </data>
+  <data name="InspectorEditValueTooltip" xml:space="preserve">
+    <value>Upravit tuto hodnotu</value>
+  </data>
+  <data name="InspectorRevertFieldName" xml:space="preserve">
+    <value>Vrátit {name}</value>
+  </data>
+  <data name="InspectorRevertValueTooltip" xml:space="preserve">
+    <value>Vrátit tuto úpravu</value>
+  </data>
+  <data name="InvalidValueBoolean" xml:space="preserve">
+    <value>„{value}“ není true ani false.</value>
+  </data>
+  <data name="InvalidValueDate" xml:space="preserve">
+    <value>„{value}“ není datum, například 2026-10-08.</value>
+  </data>
+  <data name="InvalidValueDuration" xml:space="preserve">
+    <value>„{value}“ není doba trvání, například 01:30:00.</value>
+  </data>
+  <data name="InvalidValueGuid" xml:space="preserve">
+    <value>„{value}“ není platné UUID.</value>
+  </data>
+  <data name="InvalidValueInteger" xml:space="preserve">
+    <value>„{value}“ není celé číslo.</value>
+  </data>
+  <data name="InvalidValueJson" xml:space="preserve">
+    <value>„{value}“ není platný JSON.</value>
+  </data>
+  <data name="InvalidValueNumber" xml:space="preserve">
+    <value>„{value}“ není číslo.</value>
+  </data>
+  <data name="InvalidValueOther" xml:space="preserve">
+    <value>„{value}“ není hodnota, kterou tento sloupec přijímá.</value>
+  </data>
+  <data name="InvalidValueTime" xml:space="preserve">
+    <value>„{value}“ není čas, například 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestamp" xml:space="preserve">
+    <value>„{value}“ není datum a čas, například 2026-10-08 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestampWithZone" xml:space="preserve">
+    <value>„{value}“ není datum a čas s časovým pásmem, například 2026-10-08 14:30:00+02:00.</value>
+  </data>
+  <data name="InvalidValueUnsignedInteger" xml:space="preserve">
+    <value>„{value}“ není celé číslo větší nebo rovno 0.</value>
+  </data>
+  <data name="JsonExportDuplicateColumn" xml:space="preserve">
+    <value>Export do JSON vyžaduje jedinečné názvy sloupců a „{column}“ se vyskytuje vícekrát. Exportujte data raději jako CSV.</value>
+  </data>
+  <data name="KillSwitchBlocking" xml:space="preserve">
+    <value>Trasa pracovního prostoru je nedostupná a jeho kill switch blokuje provoz, dokud se neobnoví. Znovu připojte síť pracovního prostoru nebo vypněte kill switch v Nastavení pracovního prostoru a zkuste to znovu.</value>
+  </data>
+  <data name="NextPageName" xml:space="preserve">
+    <value>Zobrazit další stránku databáze</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Další stránka</value>
+  </data>
+  <data name="NextStepCheckConnection" xml:space="preserve">
+    <value>Zkontrolujte nastavení připojení a připojte se znovu.</value>
+  </data>
+  <data name="NextStepCheckFilters" xml:space="preserve">
+    <value>Zkontrolujte filtry a řazení a zkuste to znovu.</value>
+  </data>
+  <data name="NextStepCorrectValues" xml:space="preserve">
+    <value>Vaše úpravy zůstávají zachovány. Opravte hodnoty a uložte změny znovu.</value>
+  </data>
+  <data name="NextStepReloadTable" xml:space="preserve">
+    <value>Pro jejich zobrazení tabulku znovu načtěte.</value>
+  </data>
+  <data name="NextStepSaveAgain" xml:space="preserve">
+    <value>Vaše úpravy zůstávají zachovány. Uložte je znovu; pokud to bude nadále selhávat, připojte se znovu.</value>
+  </data>
+  <data name="NextStepTryAgain" xml:space="preserve">
+    <value>Zkuste to znovu; pokud to bude nadále selhávat, připojte se znovu.</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Žádné připojení — vyberte některé z nabídky připojení.</value>
+  </data>
+  <data name="ObjectActionsName" xml:space="preserve">
+    <value>Akce objektu databáze</value>
+  </data>
+  <data name="ObjectCount" xml:space="preserve">
+    <value>{count, plural, =0 {Žádné objekty} one {# objekt} few {# objekty} other {# objektů}}</value>
+  </data>
+  <data name="ObjectFilterName" xml:space="preserve">
+    <value>Filtrovat objekty databáze</value>
+  </data>
+  <data name="ObjectFilterWatermark" xml:space="preserve">
+    <value>Filtrovat objekty</value>
+  </data>
+  <data name="ObjectKindTable" xml:space="preserve">
+    <value>Tabulka</value>
+  </data>
+  <data name="ObjectKindView" xml:space="preserve">
+    <value>Pohled</value>
+  </data>
+  <data name="ObjectListSplitterName" xml:space="preserve">
+    <value>Změnit velikost seznamu objektů databáze</value>
+  </data>
+  <data name="ObjectPerspectiveData" xml:space="preserve">
+    <value>Data</value>
+  </data>
+  <data name="ObjectPerspectiveDataName" xml:space="preserve">
+    <value>Zobrazit data tabulky</value>
+  </data>
+  <data name="ObjectPerspectiveIndexes" xml:space="preserve">
+    <value>Indexy</value>
+  </data>
+  <data name="ObjectPerspectiveIndexesName" xml:space="preserve">
+    <value>Zobrazit indexy tabulky</value>
+  </data>
+  <data name="ObjectPerspectiveName" xml:space="preserve">
+    <value>Zobrazení objektu</value>
+  </data>
+  <data name="ObjectPerspectiveStructure" xml:space="preserve">
+    <value>Struktura</value>
+  </data>
+  <data name="ObjectPerspectiveStructureName" xml:space="preserve">
+    <value>Zobrazit strukturu tabulky</value>
+  </data>
+  <data name="ObjectPickerName" xml:space="preserve">
+    <value>Vybrat objekt databáze</value>
+  </data>
+  <data name="ObjectPickerPlaceholder" xml:space="preserve">
+    <value>Objekty</value>
+  </data>
+  <data name="OpenCellEditor" xml:space="preserve">
+    <value>Otevřít editor buňky…</value>
+  </data>
+  <data name="OpenCellEditorName" xml:space="preserve">
+    <value>Otevřít aktivní buňku databáze v editoru buňky</value>
+  </data>
+  <data name="OpenInNewPanel" xml:space="preserve">
+    <value>Otevřít v novém panelu</value>
+  </data>
+  <data name="OpenInNewPanelName" xml:space="preserve">
+    <value>Otevřít tento objekt v novém panelu vedle tohoto</value>
+  </data>
+  <data name="OpenInNewTab" xml:space="preserve">
+    <value>Otevřít na nové kartě</value>
+  </data>
+  <data name="OpenInNewTabName" xml:space="preserve">
+    <value>Otevřít tento objekt na nové kartě</value>
+  </data>
+  <data name="OpenInViewer" xml:space="preserve">
+    <value>Otevřít v prohlížeči</value>
+  </data>
+  <data name="OpenInViewerName" xml:space="preserve">
+    <value>Otevřít tuto databázi na kartě Databáze</value>
+  </data>
+  <data name="OpenInViewerTooltip" xml:space="preserve">
+    <value>Otevřít tuto databázi na samostatné kartě prohlížeče</value>
+  </data>
+  <data name="OpenObjectName" xml:space="preserve">
+    <value>Otevřít {name}</value>
+  </data>
+  <data name="OpenStructure" xml:space="preserve">
+    <value>Otevřít strukturu</value>
+  </data>
+  <data name="OpenStructureName" xml:space="preserve">
+    <value>Otevřít strukturu tohoto objektu</value>
+  </data>
+  <data name="OracleEmptyText" xml:space="preserve">
+    <value>Oracle ukládá prázdný text jako NULL. Zadejte hodnotu pro „{column}“, nebo jej nastavte na NULL.</value>
+  </data>
+  <data name="OtherCount" xml:space="preserve">
+    <value>{count, plural, one {# další} few {# další} other {# dalších}}</value>
+  </data>
+  <data name="OverviewSchemaHeader" xml:space="preserve">
+    <value>Schéma</value>
+  </data>
+  <data name="PageEmptySummary" xml:space="preserve">
+    <value>Žádné řádky · {elapsed} ms</value>
+  </data>
+  <data name="PagePosition" xml:space="preserve">
+    <value>Stránka {page, number}</value>
+  </data>
+  <data name="PagePositionName" xml:space="preserve">
+    <value>Pozice stránky databáze</value>
+  </data>
+  <data name="PagePositionOfTotal" xml:space="preserve">
+    <value>Stránka {page, number} z {pages, number}</value>
+  </data>
+  <data name="PageSizeOutOfRange" xml:space="preserve">
+    <value>Velikost stránky musí být mezi 1 a {max}.</value>
+  </data>
+  <data name="PageSummary" xml:space="preserve">
+    <value>Řádky {first, number}–{last, number} · {elapsed} ms</value>
+  </data>
+  <data name="PageTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {První # řádek · stránkování vyžaduje primární klíč · {elapsed} ms} few {První # řádky · stránkování vyžaduje primární klíč · {elapsed} ms} other {Prvních # řádků · stránkování vyžaduje primární klíč · {elapsed} ms}}</value>
+  </data>
+  <data name="PanelKindLabel" xml:space="preserve">
+    <value>Databáze</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Panel Databáze</value>
+  </data>
+  <data name="PasswordPromptBody" xml:space="preserve">
+    <value>Toto připojení je uloženo bez hesla. Zadané heslo bude použito pouze pro tuto relaci.</value>
+  </data>
+  <data name="PasswordPromptCancelName" xml:space="preserve">
+    <value>Zrušit výzvu k zadání hesla</value>
+  </data>
+  <data name="PasswordPromptConnectName" xml:space="preserve">
+    <value>Připojit se tímto heslem</value>
+  </data>
+  <data name="PasswordPromptFallbackName" xml:space="preserve">
+    <value>Databáze</value>
+  </data>
+  <data name="PasswordPromptFieldName" xml:space="preserve">
+    <value>Heslo databáze</value>
+  </data>
+  <data name="PasswordPromptFieldNameFor" xml:space="preserve">
+    <value>Heslo pro {name}</value>
+  </data>
+  <data name="PasswordPromptSaveBody" xml:space="preserve">
+    <value>Použijte toto heslo pro aktuální relaci, nebo jej bezpečně uložte pro budoucí připojení.</value>
+  </data>
+  <data name="PasswordPromptSavePasswordName" xml:space="preserve">
+    <value>Uložit heslo do {store}</value>
+  </data>
+  <data name="PasswordPromptTitle" xml:space="preserve">
+    <value>Heslo databáze</value>
+  </data>
+  <data name="PasswordPromptTitleFor" xml:space="preserve">
+    <value>Heslo pro {name}</value>
+  </data>
+  <data name="PasteCell" xml:space="preserve">
+    <value>Vložit</value>
+  </data>
+  <data name="PasteCellName" xml:space="preserve">
+    <value>Vložit hodnotu buňky databáze ze schránky</value>
+  </data>
+  <data name="PasteFailed" xml:space="preserve">
+    <value>Asura nemohla vložit data ze schránky. {reason}</value>
+  </data>
+  <data name="PendingChangesBeforeConnectionChange" xml:space="preserve">
+    <value>Před změnou připojení uložte nebo vraťte čekající změny řádků.</value>
+  </data>
+  <data name="PendingChangesBeforeDatabaseSwitch" xml:space="preserve">
+    <value>Před přepnutím databáze uložte nebo vraťte čekající změny řádků.</value>
+  </data>
+  <data name="PendingChangesBeforeDisconnect" xml:space="preserve">
+    <value>Před odpojením uložte nebo vraťte čekající změny řádků.</value>
+  </data>
+  <data name="PendingChangesBeforeDriverChange" xml:space="preserve">
+    <value>Před změnou ovladače databáze uložte nebo vraťte čekající změny řádků.</value>
+  </data>
+  <data name="PendingChangesBeforeLeavingObject" xml:space="preserve">
+    <value>Před opuštěním tohoto objektu uložte nebo vraťte čekající změny řádků.</value>
+  </data>
+  <data name="PendingChangesBeforeOpeningObject" xml:space="preserve">
+    <value>Před otevřením jiného objektu uložte nebo vraťte čekající změny řádků.</value>
+  </data>
+  <data name="PendingChangesBeforeReconnect" xml:space="preserve">
+    <value>Před opětovným připojením uložte nebo vraťte čekající změny řádků.</value>
+  </data>
+  <data name="PendingChangesBeforeRouteChange" xml:space="preserve">
+    <value>Před změnou trasy připojení uložte nebo vraťte čekající změny řádků.</value>
+  </data>
+  <data name="PendingChangesBeforeRunningSql" xml:space="preserve">
+    <value>Před spuštěním SQL uložte nebo vraťte čekající změny řádků.</value>
+  </data>
+  <data name="PendingChangesFirst" xml:space="preserve">
+    <value>Nejprve uložte nebo vraťte čekající změny řádků.</value>
+  </data>
+  <data name="PortOutOfRange" xml:space="preserve">
+    <value>Port musí být číslo mezi 1 a 65535.</value>
+  </data>
+  <data name="PreviousPageName" xml:space="preserve">
+    <value>Zobrazit předchozí stránku databáze</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Předchozí stránka</value>
+  </data>
+  <data name="QueryResultsTitle" xml:space="preserve">
+    <value>Výsledky dotazu</value>
+  </data>
+  <data name="QuerySummary" xml:space="preserve">
+    <value>{count, plural, =0 {Žádné řádky · {elapsed} ms} one {# řádek · {elapsed} ms} few {# řádky · {elapsed} ms} other {# řádků · {elapsed} ms}}</value>
+  </data>
+  <data name="QueryTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {První # řádek (zkráceno) · {elapsed} ms} few {První # řádky (zkráceno) · {elapsed} ms} other {Prvních # řádků (zkráceno) · {elapsed} ms}}</value>
+  </data>
+  <data name="QuickFilter" xml:space="preserve">
+    <value>Rychlý filtr</value>
+  </data>
+  <data name="QuickFilterContains" xml:space="preserve">
+    <value>{column} obsahuje {value}</value>
+  </data>
+  <data name="QuickFilterHasPrefix" xml:space="preserve">
+    <value>{column} začíná na {value}</value>
+  </data>
+  <data name="QuickFilterHasSuffix" xml:space="preserve">
+    <value>{column} končí na {value}</value>
+  </data>
+  <data name="QuickFilterItemName" xml:space="preserve">
+    <value>Rychle filtrovat {column} pomocí operátoru {filterOperator}</value>
+  </data>
+  <data name="QuickFilterName" xml:space="preserve">
+    <value>Rychle filtrovat aktivní buňku databáze</value>
+  </data>
+  <data name="QuickFilterNoValue" xml:space="preserve">
+    <value>Sloupec {column} neobsahuje platnou hodnotu pro filtr.</value>
+  </data>
+  <data name="QuickFilterNotContains" xml:space="preserve">
+    <value>{column} neobsahuje {value}</value>
+  </data>
+  <data name="QuickFilterUnavailable" xml:space="preserve">
+    <value>Operátor {filterOperator} není pro sloupec {column} k dispozici.</value>
+  </data>
+  <data name="ReadOnlyDisplayOnlyKey" xml:space="preserve">
+    <value>Tuto hodnotu primárního klíče zde nelze bezpečně upravit. Upravte ji raději pomocí SQL.</value>
+  </data>
+  <data name="ReadOnlyQueryNotOneTable" xml:space="preserve">
+    <value>Tento výsledek dotazu neodpovídá přesně jedné upravitelné tabulce.</value>
+  </data>
+  <data name="ReadOnlyReasonName" xml:space="preserve">
+    <value>Důvod režimu pouze pro čtení v databázi</value>
+  </data>
+  <data name="ReadOnlyRunPreview" xml:space="preserve">
+    <value>Pro úpravu řádků spusťte náhled tabulky.</value>
+  </data>
+  <data name="ReadOnlyStatementResult" xml:space="preserve">
+    <value>Tento výsledek příkazu lze zkopírovat nebo exportovat, ale nelze jej bezpečně znovu spustit, filtrovat, řadit ani upravovat.</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>Znovu připojit</value>
+  </data>
+  <data name="RecoveryError" xml:space="preserve">
+    <value>Asura nemohla obnovit připojení k databázi. Odemkněte úložiště {store} a zkuste to znovu, nebo připojení vyberte znovu.</value>
+  </data>
+  <data name="RecoveryFailed" xml:space="preserve">
+    <value>Asura nemohla obnovit toto připojení k databázi z úložiště {store}. Odemkněte úložiště {store} a zkuste to znovu, nebo připojení vyberte znovu.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Připojení k databázi</value>
+  </data>
+  <data name="RecoveryRestoring" xml:space="preserve">
+    <value>Obnovování připojení k databázi z úložiště {store}…</value>
+  </data>
+  <data name="RefreshPageName" xml:space="preserve">
+    <value>Obnovit aktuální stránku databáze</value>
+  </data>
+  <data name="RemoveFilterConditionName" xml:space="preserve">
+    <value>Odebrat tuto podmínku filtru</value>
+  </data>
+  <data name="RemoveFilterConditionTooltip" xml:space="preserve">
+    <value>Odebrat tuto podmínku</value>
+  </data>
+  <data name="RevertChanges" xml:space="preserve">
+    <value>Vrátit</value>
+  </data>
+  <data name="RevertChangesName" xml:space="preserve">
+    <value>Vrátit neuložené změny databáze</value>
+  </data>
+  <data name="RevertChangesTooltip" xml:space="preserve">
+    <value>Vrátit neuložené změny</value>
+  </data>
+  <data name="RowCountPlain" xml:space="preserve">
+    <value>{count, plural, one {# řádek} few {# řádky} other {# řádků}}</value>
+  </data>
+  <data name="RowsAffectedSummary" xml:space="preserve">
+    <value>{count, plural, one {Ovlivněn # řádek · {elapsed} ms} few {Ovlivněny # řádky · {elapsed} ms} other {Ovlivněno # řádků · {elapsed} ms}}</value>
+  </data>
+  <data name="RowsContextMenuName" xml:space="preserve">
+    <value>Kontextová nabídka řádků databáze</value>
+  </data>
+  <data name="RowsGridName" xml:space="preserve">
+    <value>Řádky databáze</value>
+  </data>
+  <data name="RowsPerPageHelp" xml:space="preserve">
+    <value>Zadejte hodnotu od 1 do 5000 a stiskněte Enter</value>
+  </data>
+  <data name="RowsPerPageLabel" xml:space="preserve">
+    <value>Řádků na stránku:</value>
+  </data>
+  <data name="RowsPerPageName" xml:space="preserve">
+    <value>Limit řádků na stránce databáze</value>
+  </data>
+  <data name="RowsPerPageTooltip" xml:space="preserve">
+    <value>Řádků na stránku, od 1 do 5000</value>
+  </data>
+  <data name="RunSqlName" xml:space="preserve">
+    <value>Spustit příkaz SQL</value>
+  </data>
+  <data name="SaveChangesName" xml:space="preserve">
+    <value>Uložit změny databáze</value>
+  </data>
+  <data name="SaveChangesTooltip" xml:space="preserve">
+    <value>Uložit změny</value>
+  </data>
+  <data name="SaveConflict" xml:space="preserve">
+    <value>Řádek se v databázi změnil. Před dalším uložením jej znovu načtěte.</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura nemohla uložit připojení do úložiště {store}. Dříve uložené připojení zůstalo beze změny.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura nemohla uložit připojení do úložiště {store}. Dříve uložené připojení zůstalo beze změny. Možná bude nutné odebrat nepoužívaný přihlašovací údaj pro obnovení v části Zabezpečení a tajné údaje.</value>
+  </data>
+  <data name="SaveDiagramDialogTitle" xml:space="preserve">
+    <value>Uložit ER diagram</value>
+  </data>
+  <data name="SavedChanges" xml:space="preserve">
+    <value>{count, plural, one {Uložena # změna} few {Uloženy # změny} other {Uloženo # změn}}</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Vybrat připojení</value>
+  </data>
+  <data name="SelectedFileTooLarge" xml:space="preserve">
+    <value>Vybraný soubor je větší než 16 MiB.</value>
+  </data>
+  <data name="SelectedRowTitle" xml:space="preserve">
+    <value>Řádek {row, number}</value>
+  </data>
+  <data name="SelectedRowsTitle" xml:space="preserve">
+    <value>Řádek {row, number} · vybráno {count, number}</value>
+  </data>
+  <data name="ServerReasonLine" xml:space="preserve">
+    <value>řádek {line}</value>
+  </data>
+  <data name="ServerReasonPosition" xml:space="preserve">
+    <value>pozice {position}</value>
+  </data>
+  <data name="SetCellDefaultName" xml:space="preserve">
+    <value>Nastavit aktivní buňku databáze na DEFAULT z kontextové nabídky</value>
+  </data>
+  <data name="SetCellEmpty" xml:space="preserve">
+    <value>Prázdné</value>
+  </data>
+  <data name="SetCellEmptyName" xml:space="preserve">
+    <value>Nastavit aktivní buňku databáze na prázdný text</value>
+  </data>
+  <data name="SetCellFromFile" xml:space="preserve">
+    <value>Vybrat soubor…</value>
+  </data>
+  <data name="SetCellFromFileName" xml:space="preserve">
+    <value>Nastavit aktivní buňku databáze ze souboru</value>
+  </data>
+  <data name="SetCellNullName" xml:space="preserve">
+    <value>Nastavit aktivní buňku databáze na NULL z kontextové nabídky</value>
+  </data>
+  <data name="SetCellValue" xml:space="preserve">
+    <value>Nastavit hodnotu</value>
+  </data>
+  <data name="SetCellValueName" xml:space="preserve">
+    <value>Nastavit hodnotu aktivní buňky databáze</value>
+  </data>
+  <data name="SettingsConnectionGone" xml:space="preserve">
+    <value>Toto připojení k databázi již neexistuje.</value>
+  </data>
+  <data name="SettingsConnectionNameRequired" xml:space="preserve">
+    <value>Uložené připojení k databázi musí mít název.</value>
+  </data>
+  <data name="SettingsDraftAlreadySaved" xml:space="preserve">
+    <value>Tento koncept databáze již byl uložen. Před úpravami jej znovu otevřete.</value>
+  </data>
+  <data name="SettingsEnterPasswordFirst" xml:space="preserve">
+    <value>Před uložením zadejte heslo.</value>
+  </data>
+  <data name="SettingsUnusedPasswordNotRemoved" xml:space="preserve">
+    <value>Asura nemohla odebrat nepoužívané heslo databáze z úložiště {store}. Smažte jej v Nastavení › Zabezpečení a tajné údaje.</value>
+  </data>
+  <data name="ShowObjectsTooltip" xml:space="preserve">
+    <value>Zobrazit objekty databáze</value>
+  </data>
+  <data name="ShowOverviewName" xml:space="preserve">
+    <value>Zobrazit přehled databáze</value>
+  </data>
+  <data name="SingleRowOnly" xml:space="preserve">
+    <value>Pro použití této akce vyberte jeden řádek.</value>
+  </data>
+  <data name="SortHeaderHelp" xml:space="preserve">
+    <value>{state, select, ascending {{type}; vzestupně} descending {{type}; sestupně} other {{type}; neseřazeno}}</value>
+  </data>
+  <data name="SortHeaderName" xml:space="preserve">
+    <value>{state, select, ascending {Seřadit sloupec databáze {column}, vzestupně} descending {Seřadit sloupec databáze {column}, sestupně} other {Seřadit sloupec databáze {column}, neseřazeno}}</value>
+  </data>
+  <data name="SpreadsheetRiskName" xml:space="preserve">
+    <value>Riziko vzorců v tabulkovém procesoru</value>
+  </data>
+  <data name="SpreadsheetRiskNotice" xml:space="preserve">
+    <value>Tato data obsahují buňky nebo záhlaví připomínající vzorce. Tabulkové aplikace je mohou při vložení nebo importu spustit. Hodnoty jsou nezměněny; před otevřením v tabulkovém procesoru je zkontrolujte.</value>
+  </data>
+  <data name="SqlCompletionUnavailable" xml:space="preserve">
+    <value>Doplňování SQL není k dispozici.</value>
+  </data>
+  <data name="SqlCoverageNoFunctions" xml:space="preserve">
+    <value>Metadata serverových funkcí nejsou k dispozici; neověřené vestavěné funkce jsou vynechány.</value>
+  </data>
+  <data name="SqlCoverageNoIntrinsics" xml:space="preserve">
+    <value>Metadata interních operátorů nejsou k dispozici; neověřené základní vestavěné prvky jsou vynechány.</value>
+  </data>
+  <data name="SqlCoveragePartial" xml:space="preserve">
+    <value>Metadata serverových funkcí jsou neúplná; neověřené vestavěné funkce jsou vynechány.</value>
+  </data>
+  <data name="SqlCoverageUserRoutinesOnly" xml:space="preserve">
+    <value>Metadata serveru pokrývají pouze uživatelem definované rutiny; neověřené vestavěné funkce jsou vynechány.</value>
+  </data>
+  <data name="SqlEditorName" xml:space="preserve">
+    <value>Příkaz SQL</value>
+  </data>
+  <data name="SqlErrorCount" xml:space="preserve">
+    <value>{count, plural, one {# chyba} few {# chyby} other {# chyb}}</value>
+  </data>
+  <data name="SqlLanguageAvailable" xml:space="preserve">
+    <value>Doplňování a ověřování SQL jsou k dispozici.</value>
+  </data>
+  <data name="SqlLanguageConnectFirst" xml:space="preserve">
+    <value>Pro zapnutí doplňování a ověřování SQL se připojte k databázi.</value>
+  </data>
+  <data name="SqlLanguageFailed" xml:space="preserve">
+    <value>Doplňování a ověřování SQL nejsou pro toto připojení k dispozici. Zkuste se znovu připojit.</value>
+  </data>
+  <data name="SqlLanguageKnows" xml:space="preserve">
+    <value>Doplňování a ověřování SQL znají {objects, plural, one {# objekt databáze} few {# objekty databáze} other {# objektů databáze}} a {routines, plural, one {# serverovou rutinu} few {# serverové rutiny} other {# serverových rutin}}. {coverage}</value>
+  </data>
+  <data name="SqlLanguageKnowsPartial" xml:space="preserve">
+    <value>Doplňování a ověřování SQL znají {objects, plural, one {# objekt databáze} few {# objekty databáze} other {# objektů databáze}} a {routines, plural, one {# serverovou rutinu} few {# serverové rutiny} other {# serverových rutin}} z omezeného katalogu. {limitation} {coverage}</value>
+  </data>
+  <data name="SqlLanguageLoading" xml:space="preserve">
+    <value>Načítání katalogu databáze pro doplňování SQL…</value>
+  </data>
+  <data name="SqlLanguageNotInVersion" xml:space="preserve">
+    <value>Doplňování a ověřování SQL nejsou v této verzi aplikace Asura k dispozici.</value>
+  </data>
+  <data name="SqlLanguageNotInstalled" xml:space="preserve">
+    <value>Doplňování a ověřování SQL nejsou v této instalaci aplikace Asura nainstalovány.</value>
+  </data>
+  <data name="SqlLanguageUnavailable" xml:space="preserve">
+    <value>Doplňování a ověřování SQL nejsou k dispozici.</value>
+  </data>
+  <data name="SqlLanguageWorkerRefused" xml:space="preserve">
+    <value>Doplňování a ověřování SQL nejsou pro toto připojení k dispozici.</value>
+  </data>
+  <data name="SqlLanguageWorkerStartFailed" xml:space="preserve">
+    <value>Doplňování a ověřování SQL se nepodařilo spustit. Asura to za chvíli zkusí znovu.</value>
+  </data>
+  <data name="SqlLanguageWorkerStopped" xml:space="preserve">
+    <value>Doplňování a ověřování SQL přestaly fungovat. Asura je za chvíli restartuje.</value>
+  </data>
+  <data name="SqlLanguageWorkerTimedOut" xml:space="preserve">
+    <value>Doplňování a ověřování SQL odpovídaly příliš dlouho. Asura to za chvíli zkusí znovu.</value>
+  </data>
+  <data name="SqlNoteCount" xml:space="preserve">
+    <value>{count, plural, one {# poznámka} few {# poznámky} other {# poznámek}}</value>
+  </data>
+  <data name="SqlWarningCount" xml:space="preserve">
+    <value>{count, plural, one {# varování} few {# varování} other {# varování}}</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Stav databáze</value>
+  </data>
+  <data name="StatusConnectedObjects" xml:space="preserve">
+    <value>{count, plural, one {Připojeno · # objekt} few {Připojeno · # objekty} other {Připojeno · # objektů}}</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Nepřipojeno</value>
+  </data>
+  <data name="StatusWorking" xml:space="preserve">
+    <value>Pracuji…</value>
+  </data>
+  <data name="StructureColumnHeader" xml:space="preserve">
+    <value>Sloupec</value>
+  </data>
+  <data name="StructureDefaultHeader" xml:space="preserve">
+    <value>Výchozí</value>
+  </data>
+  <data name="StructureFlagsHeader" xml:space="preserve">
+    <value>Příznaky</value>
+  </data>
+  <data name="StructureGridName" xml:space="preserve">
+    <value>Struktura objektu databáze</value>
+  </data>
+  <data name="StructureKeyHeader" xml:space="preserve">
+    <value>Klíč</value>
+  </data>
+  <data name="StructureNullableHeader" xml:space="preserve">
+    <value>Povoluje NULL</value>
+  </data>
+  <data name="TestCantOpenTunnel" xml:space="preserve">
+    <value>Asura nemůže pro tento test otevřít tunel SSH. Zkontrolujte nastavení tunelu a otestujte připojení znovu.</value>
+  </data>
+  <data name="TestCantTestSettings" xml:space="preserve">
+    <value>Asura nemůže otestovat připojení s tímto nastavením. Zkontrolujte všechny hodnoty a otestujte připojení znovu.</value>
+  </data>
+  <data name="TestConnectFailed" xml:space="preserve">
+    <value>Asura se nemohla připojit k databázi. Zkontrolujte nastavení připojení a otestujte jej znovu.</value>
+  </data>
+  <data name="TestConnected" xml:space="preserve">
+    <value>Připojeno</value>
+  </data>
+  <data name="TestFactNoTls" xml:space="preserve">
+    <value>bez TLS</value>
+  </data>
+  <data name="TestFactViaSsh" xml:space="preserve">
+    <value>přes SSH ({name})</value>
+  </data>
+  <data name="TestFileUnavailable" xml:space="preserve">
+    <value>Asura nemohla otevřít soubor databáze. Zkontrolujte cestu a oprávnění a otestujte připojení znovu.</value>
+  </data>
+  <data name="TestHostKeyNotTrusted" xml:space="preserve">
+    <value>Klíč hostitele není důvěryhodný</value>
+  </data>
+  <data name="TestHostKeyUnavailable" xml:space="preserve">
+    <value>Klíč hostitele není k dispozici</value>
+  </data>
+  <data name="TestNotTested" xml:space="preserve">
+    <value>Neotestováno</value>
+  </data>
+  <data name="TestOpening" xml:space="preserve">
+    <value>Navazování připojení a načítání podrobností serveru…</value>
+  </data>
+  <data name="TestRefused" xml:space="preserve">
+    <value>Server odmítl připojení. Zkontrolujte uživatelské jméno, heslo a databázi a otestujte připojení znovu.</value>
+  </data>
+  <data name="TestReviewHostKey" xml:space="preserve">
+    <value>Zkontrolovat klíč hostitele SSH</value>
+  </data>
+  <data name="TestSaveWithoutTesting" xml:space="preserve">
+    <value>Můžete uložit i bez testování.</value>
+  </data>
+  <data name="TestSecureConnection" xml:space="preserve">
+    <value>Asura nemohla navázat zabezpečené připojení. Zkontrolujte nastavení TLS serveru a otestujte připojení znovu.</value>
+  </data>
+  <data name="TestServerTimedOut" xml:space="preserve">
+    <value>Server neodpověděl včas. Zkontrolujte hostitele a port a otestujte připojení znovu.</value>
+  </data>
+  <data name="TestServerUnreachable" xml:space="preserve">
+    <value>Asura se nemohla spojit se serverem. Zkontrolujte hostitele a port, ujistěte se, že server běží, a otestujte připojení znovu.</value>
+  </data>
+  <data name="TestTesting" xml:space="preserve">
+    <value>Testování připojení</value>
+  </data>
+  <data name="TestUnavailable" xml:space="preserve">
+    <value>Test není k dispozici</value>
+  </data>
+  <data name="TestValidating" xml:space="preserve">
+    <value>Ověřování parametrů připojení…</value>
+  </data>
+  <data name="TestVerifyFingerprint" xml:space="preserve">
+    <value>Před připojením ověřte otisk prostřednictvím důvěryhodného kanálu.</value>
+  </data>
+  <data name="TotalRowsName" xml:space="preserve">
+    <value>Celkový počet odpovídajících řádků databáze</value>
+  </data>
+  <data name="TunnelConnectionGone" xml:space="preserve">
+    <value>Připojení SSH vybrané pro tunel již neexistuje. Vyberte jiné a otestujte připojení znovu.</value>
+  </data>
+  <data name="TunnelCustom" xml:space="preserve">
+    <value>Vlastní — pouze pro toto připojení</value>
+  </data>
+  <data name="TunnelHostRequired" xml:space="preserve">
+    <value>Tunel SSH vyžaduje hostitele.</value>
+  </data>
+  <data name="TunnelMissing" xml:space="preserve">
+    <value>Chybí · {id}</value>
+  </data>
+  <data name="TunnelNoStoredPassword" xml:space="preserve">
+    <value>Tunel SSH nemá uložené heslo pro testování. Zadejte heslo, uložte připojení a poté jej otestujte.</value>
+  </data>
+  <data name="TunnelNone" xml:space="preserve">
+    <value>Bez tunelu</value>
+  </data>
+  <data name="TunnelPasswordRequired" xml:space="preserve">
+    <value>Zadejte heslo pro tunel SSH, nebo jej přepněte na agenta SSH.</value>
+  </data>
+  <data name="TunnelPasswordSavedOnSave" xml:space="preserve">
+    <value>Heslo tunelu se při uložení uloží do úložiště {store}. Uložte připojení a poté jej otestujte.</value>
+  </data>
+  <data name="TunnelPortOutOfRange" xml:space="preserve">
+    <value>Port tunelu musí být číslo mezi 1 a 65535.</value>
+  </data>
+  <data name="UnsupportedParameter" xml:space="preserve">
+    <value>{engine} nemůže použít parametr {list} v URL připojení. Odeberte jej z URL, nebo připojení zapište jako dvojice keyword=value.</value>
+  </data>
+  <data name="UnsupportedParameterUnnamed" xml:space="preserve">
+    <value>{engine} nemůže použít jeden z parametrů v URL připojení. Zapište připojení jako dvojice keyword=value.</value>
+  </data>
+  <data name="UnsupportedParameters" xml:space="preserve">
+    <value>{engine} nemůže použít parametry {list} v URL připojení. Odeberte je z URL, nebo připojení zapište jako dvojice keyword=value.</value>
+  </data>
+  <data name="UnsupportedParametersAndOthers" xml:space="preserve">
+    <value>{engine} nemůže použít některé parametry URL připojení ({list} a další). Odeberte je z URL, nebo připojení zapište jako dvojice keyword=value.</value>
+  </data>
+  <data name="ValueBinaryTooLarge" xml:space="preserve">
+    <value>Binární hodnota překračuje limit velikosti {limit} B.</value>
+  </data>
+  <data name="ValueBinaryTooLargeSized" xml:space="preserve">
+    <value>Binární hodnota překračuje limit velikosti {limit} B ({size} B).</value>
+  </data>
+  <data name="ValueTooLargeForEditor" xml:space="preserve">
+    <value>Není dostatek paměti k otevření celé této hodnoty v textovém editoru. Exportujte celou hodnotu do souboru, nebo uvolněte část paměti a zkuste to znovu.</value>
+  </data>
+</root>

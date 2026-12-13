@@ -79,7 +79,7 @@
     <value>Asura is up to date.</value>
   </data>
   <data name="AboutUpdateApplyFailed" xml:space="preserve">
-    <value>Asura couldn't restart to finish the update, so the update wasn't applied. Try again.</value>
+    <value>Asura couldn't restart to finish the update, so it wasn't applied. Try again.</value>
   </data>
   <data name="AboutUpdateAvailable" xml:space="preserve">
     <value>Version {version} is available.</value>
@@ -92,7 +92,7 @@
     <value>Checking for updates…</value>
   </data>
   <data name="AboutUpdateDownloadFailed" xml:space="preserve">
-    <value>The update download failed. Try the download again.</value>
+    <value>Couldn't download the update. Try again.</value>
   </data>
   <data name="AboutUpdateDownloadProgressAccessibleName" xml:space="preserve">
     <value>Update download progress</value>
@@ -105,7 +105,7 @@
     <value>Asura couldn't update. Try again.</value>
   </data>
   <data name="AboutUpdateIdle" xml:space="preserve">
-    <value>No check has run yet. Asura checks shortly after it starts, then every few hours.</value>
+    <value>Asura hasn't checked for updates yet. It checks shortly after starting, then every few hours.</value>
   </data>
   <data name="AboutUpdateManagedExternally" xml:space="preserve">
     <value>Your install source checks, downloads, and applies updates.</value>
@@ -193,7 +193,7 @@
     <value>Choose agent defaults, connect model providers, and manage MCP servers. Workspaces and saved screens can override agent defaults.</value>
   </data>
   <data name="AiChooseAvailableProviderValidText" xml:space="preserve">
-    <value>Choose an available provider and a valid model. The default is saved once it is complete.</value>
+    <value>Choose an available provider and a valid model. The default saves once both are set.</value>
   </data>
   <data name="AiChooseCredentialBindingAboveText" xml:space="preserve">
     <value>Choose a credential binding above.</value>
@@ -291,7 +291,7 @@
     <value>Keep history</value>
   </data>
   <data name="AiLongConversationsCompactAutomaticallyDescription" xml:space="preserve">
-    <value>Long conversations compact automatically before the provider context limit.</value>
+    <value>Long conversations compact automatically before reaching the provider's context limit.</value>
   </data>
   <data name="AiMCPCredentialBindingAccessibleName" xml:space="preserve">
     <value>MCP credential binding</value>
@@ -384,7 +384,7 @@
     <comment>{name} is an MCP server name.</comment>
   </data>
   <data name="AiTheseKeepAISettingsDescription" xml:space="preserve">
-    <value>These keep AI settings of their own, so changes here don’t reach them.</value>
+    <value>These have their own AI settings, so changes here don't affect them.</value>
   </data>
   <data name="AiTitleModelLabel" xml:space="preserve">
     <value>Title model</value>
@@ -441,7 +441,7 @@
     <value>Applies only when the source is Custom.</value>
   </data>
   <data name="AppearanceAsuraFollowsSystemsAppearanceDescription" xml:space="preserve">
-    <value>Asura follows the system's appearance. Override it only when this app has to differ.</value>
+    <value>Asura follows the system's appearance. Override it only when you want Asura to look different.</value>
   </data>
   <data name="AppearanceAsuraOrangeButton" xml:space="preserve">
     <value>Asura Orange</value>
@@ -543,13 +543,13 @@
     <value>Density</value>
   </data>
   <data name="AppearanceDensityTranslucencyHasBeenTooltip" xml:space="preserve">
-    <value>Density or translucency has been changed from what this profile arrives with.</value>
+    <value>Density or translucency differs from this profile's defaults.</value>
   </data>
   <data name="AppearanceDiscardChangesButton" xml:space="preserve">
     <value>Discard Changes</value>
   </data>
   <data name="AppearanceDiscardChangesDetail" xml:space="preserve">
-    <value>Some appearance changes couldn't be saved. If you discard them, the appearance goes back to how it was last saved.</value>
+    <value>Some appearance changes couldn't be saved. Discarding them restores the last saved appearance.</value>
   </data>
   <data name="AppearanceDiscardChangesHeading" xml:space="preserve">
     <value>Discard Appearance Changes?</value>
@@ -578,7 +578,7 @@
     <value>Export Appearance</value>
   </data>
   <data name="AppearanceExportFailed" xml:space="preserve">
-    <value>The appearance theme couldn’t be exported.</value>
+    <value>Couldn't export the appearance theme.</value>
   </data>
   <data name="AppearanceExportWaitForSave" xml:space="preserve">
     <value>Wait for the appearance to finish saving, then export it.</value>
@@ -597,7 +597,7 @@
     <value>Asura doesn’t have permission to open that file.</value>
   </data>
   <data name="AppearanceFileUnreadable" xml:space="preserve">
-    <value>The appearance theme couldn’t be read. Check that the file is still there, then try again.</value>
+    <value>Couldn't read the appearance theme. Check that the file is still there, then try again.</value>
   </data>
   <data name="AppearanceFineTuneTerminalPaletteDescription" xml:space="preserve">
     <value>Fine-tune the terminal palette and review its ANSI colors.</value>
@@ -720,7 +720,7 @@
     <value>Pick a custom accent color</value>
   </data>
   <data name="AppearancePickPresetStartCustomDescription" xml:space="preserve">
-    <value>Pick a preset or start from a custom palette. Every terminal shows a change as it’s made.</value>
+    <value>Pick a preset or start from a custom palette. Changes apply to all terminals immediately.</value>
   </data>
   <data name="AppearancePickTerminalBackgroundColorAccessibleName" xml:space="preserve">
     <value>Pick the terminal background color</value>
@@ -763,7 +763,7 @@
     <value>Profile settings changed</value>
   </data>
   <data name="AppearancePutsBackTerminalPaletteHelpText" xml:space="preserve">
-    <value>Puts back the terminal palette and font as they were when this page opened.</value>
+    <value>Restores the terminal palette and font from when this page opened.</value>
   </data>
   <data name="AppearanceResetAppDefaultsButton" xml:space="preserve">
     <value>Reset App Defaults</value>
@@ -811,7 +811,7 @@
     <value>Sample the terminal selection color from the window</value>
   </data>
   <data name="AppearanceSaveCanceled" xml:space="preserve">
-    <value>Appearance changes weren't saved because saving was canceled.</value>
+    <value>Canceled saving appearance changes.</value>
   </data>
   <data name="AppearanceSaveChangesFailed" xml:space="preserve">
     <value>Asura couldn't save the appearance changes. Try again.</value>
@@ -899,7 +899,7 @@
     <value>Tab strip at the top</value>
   </data>
   <data name="AppearanceTabsWorkspacesHeading" xml:space="preserve">
-    <value>Tabs &amp; Workspaces</value>
+    <value>Tabs &amp; workspaces</value>
   </data>
   <data name="AppearanceTerminalBackgroundColorAccessibleName" xml:space="preserve">
     <value>Terminal background color</value>
@@ -929,13 +929,13 @@
     <value>The terminal profile's typeface, size, and line height.</value>
   </data>
   <data name="AppearanceTerminalSaveFailed" xml:space="preserve">
-    <value>The terminal appearance couldn’t be saved.</value>
+    <value>Couldn't save the terminal appearance.</value>
   </data>
   <data name="AppearanceTerminalSaveRefused" xml:space="preserve">
     <value>Asura couldn’t save the terminal’s appearance. Check the font, sizes, and colors, then try again.</value>
   </data>
   <data name="AppearanceTerminalSavesAutomatically" xml:space="preserve">
-    <value>Terminal appearance saves automatically. Revert puts back the palette and font this page opened with.</value>
+    <value>Terminal appearance saves automatically. Revert restores the palette and font from when this page opened.</value>
   </data>
   <data name="AppearanceTerminalSelectionColorAccessibleName" xml:space="preserve">
     <value>Terminal selection color</value>
@@ -1209,7 +1209,7 @@
     <comment>How many shortcut conflicts the keyboard editor found. # is the number.</comment>
   </data>
   <data name="ConnectionsAddConnectionAccessibleName" xml:space="preserve">
-    <value>Add Connection…</value>
+    <value>Add connection</value>
   </data>
   <data name="ConnectionsAddConnectionReachServerDescription" xml:space="preserve">
     <value>Add a connection to reach a server, a cluster, a database, or remote files.</value>
@@ -1259,7 +1259,7 @@
     <value>Shared by all workspaces: any workspace can open one in a tab or a panel.</value>
   </data>
   <data name="ConnectionsTheseKeepConnectionsOnlyDescription" xml:space="preserve">
-    <value>These keep connections only they list. Open a workspace’s settings to see them.</value>
+    <value>These workspaces keep their own connections. Open a workspace's settings to see them.</value>
   </data>
   <data name="ConnectionsWorkspacesTheirOwnConnectionsLabel" xml:space="preserve">
     <value>Workspaces with their own connections</value>
@@ -1483,7 +1483,7 @@
     <comment>Unit: megabytes.</comment>
   </data>
   <data name="FilesMostDiskPreviewCacheDescription" xml:space="preserve">
-    <value>The most disk the preview cache may hold. When it fills, the copies you haven't looked at longest are removed first. This bounds the cache; it never fails a preview.</value>
+    <value>Maximum disk space the preview cache can use. When it fills up, the least recently viewed copies are removed first. This limits cache size and never prevents a preview.</value>
   </data>
   <data name="FilesPreviewCacheLabel" xml:space="preserve">
     <value>Preview cache</value>
@@ -1550,7 +1550,7 @@
     <comment>Keyboard shortcut error. shortcut: the shortcut as written.</comment>
   </data>
   <data name="KeymapIssuePrefixCollision" xml:space="preserve">
-    <value>“{first}” and “{second}” cannot both resolve while their contexts overlap.</value>
+    <value>“{first}” and “{second}” can't both resolve while their contexts overlap.</value>
     <comment>Keyboard shortcut error: one shortcut starts the other. first, second: the two shortcuts as written.</comment>
   </data>
   <data name="KeymapIssueShadowedBinding" xml:space="preserve">
@@ -1562,7 +1562,7 @@
     <comment>Keyboard shortcut warning. shortcut: the shortcut as written. owner: what macOS does with it, such as Spotlight.</comment>
   </data>
   <data name="KeymapIssueTerminalSequence" xml:space="preserve">
-    <value>Terminal shortcut “{shortcut}” must contain exactly one key stroke. Multi-stroke sequences are available in application keymaps.</value>
+    <value>Terminal shortcut “{shortcut}” must contain exactly one keystroke. Multi-stroke sequences are available in application keymaps.</value>
     <comment>Keyboard shortcut error. shortcut: the shortcut as written, such as ⌘K ⌘S.</comment>
   </data>
   <data name="KeymapIssueUnknownCommand" xml:space="preserve">
@@ -1570,7 +1570,7 @@
     <comment>Keyboard shortcut warning. command: the command's identifier, such as tab.new.</comment>
   </data>
   <data name="KeymapIssueUnsupportedTerminalKey" xml:space="preserve">
-    <value>Terminal key “{key}” is not supported by every desktop renderer.</value>
+    <value>Terminal key “{key}” isn't supported by every desktop renderer.</value>
     <comment>Keyboard shortcut error. key: the key, such as F13.</comment>
   </data>
   <data name="LanguageLabel" xml:space="preserve">
@@ -1708,7 +1708,7 @@
     <comment>State of the system permission for Asura's notifications.</comment>
   </data>
   <data name="NotificationsAsuraPostsSystemsNotificationDescription" xml:space="preserve">
-    <value>Asura posts to the system's notification center while you work in another app. While Asura is in front, it shows the same news as attention marks on the panel, tab, and workspace instead of a banner.</value>
+    <value>Asura posts to the system's notification center while you work in another app. While Asura is in front, it shows attention marks on the panel, tab, and workspace instead of a banner.</value>
   </data>
   <data name="NotificationsAuthorizedDetail" xml:space="preserve">
     <value>The system shows Asura's notifications. How they look is set in System Settings.</value>
@@ -1726,7 +1726,7 @@
     <comment>Body of a system notification.</comment>
   </data>
   <data name="NotificationsChooseWhatAsuraPostsDescription" xml:space="preserve">
-    <value>Choose what Asura posts to the system's notification center while you work in another app. While Asura is in front, it shows the same news as attention marks on the panel, tab, and workspace instead of a banner.</value>
+    <value>Choose what Asura posts to the system's notification center while you work in another app. While Asura is in front, it shows attention marks on the panel, tab, and workspace instead of a banner.</value>
   </data>
   <data name="NotificationsDefaultBody" xml:space="preserve">
     <value>New notification</value>
@@ -1758,7 +1758,7 @@
     <value>Notifications for Asura</value>
   </data>
   <data name="NotificationsNotificationsProgramsSendTerminalDescription" xml:space="preserve">
-    <value>Notifications that programs send from the terminal, the bell when the terminal profile sends it to the system, and work that finishes in a workspace behind the one on show.</value>
+    <value>Notifications that programs send from the terminal, the bell when the terminal profile sends it to the system, and work that finishes in a background workspace.</value>
   </data>
   <data name="NotificationsOpenNotificationSettingsAsuraAccessibleName" xml:space="preserve">
     <value>Open notification settings for Asura in System Settings</value>
@@ -1885,23 +1885,23 @@
     <comment>An item of a pop-up menu: the PlatformProfile value Custom. Title case, as menu items are.</comment>
   </data>
   <data name="PlatformProfileGnome" xml:space="preserve">
-    <value>Gnome</value>
+    <value>GNOME</value>
     <comment>An item of a pop-up menu: the PlatformProfile value Gnome. Title case, as menu items are.</comment>
   </data>
   <data name="PlatformProfileKde" xml:space="preserve">
-    <value>Kde</value>
+    <value>KDE</value>
     <comment>An item of a pop-up menu: the PlatformProfile value Kde. Title case, as menu items are.</comment>
   </data>
   <data name="PlatformProfileMacOsClassic" xml:space="preserve">
-    <value>Mac OS Classic</value>
+    <value>macOS Classic</value>
     <comment>An item of a pop-up menu: the PlatformProfile value MacOsClassic. Title case, as menu items are.</comment>
   </data>
   <data name="PlatformProfileMacOsLiquidGlass" xml:space="preserve">
-    <value>Mac OS Liquid Glass</value>
+    <value>macOS Liquid Glass</value>
     <comment>An item of a pop-up menu: the PlatformProfile value MacOsLiquidGlass. Title case, as menu items are.</comment>
   </data>
   <data name="PlatformProfileWindows11" xml:space="preserve">
-    <value>Windows11</value>
+    <value>Windows 11</value>
     <comment>An item of a pop-up menu: the PlatformProfile value Windows11. Title case, as menu items are.</comment>
   </data>
   <data name="PseudoLanguageName" xml:space="preserve">
@@ -2012,7 +2012,7 @@
     <comment>{store} is the name of the system's secret store, such as Keychain or Credential Manager</comment>
   </data>
   <data name="SecretVaultAuditFailed" xml:space="preserve">
-    <value>The credential change happened, but Asura couldn't record it in the audit log. Check the credential in Settings › Security &amp; Secrets before trying again.</value>
+    <value>The credential change succeeded, but Asura couldn't record it in the audit log. Check the credential in Settings › Security &amp; Secrets before trying again.</value>
   </data>
   <data name="SecretVaultAuthenticationRequired" xml:space="preserve">
     <value>Unlock {store} to continue.</value>
@@ -2048,7 +2048,7 @@
     <comment>Settings › Security, application encryption: {store} is the system's secret store, such as “Keychain”, or “the local vault”.</comment>
   </data>
   <data name="SecurityBackupKeyNotKept" xml:space="preserve">
-    <value>Encrypted migration backups still depend on the active configuration key, and {store} didn't keep it. Check that it is unlocked, then try again.</value>
+    <value>Encrypted migration backups still depend on the active configuration key, and {store} didn't keep it. Check that it's unlocked, then try again.</value>
     <comment>Settings › Security, application encryption: {store} is the system's secret store, such as “Keychain”, or “the local vault”.</comment>
   </data>
   <data name="SecurityCancelExportButton" xml:space="preserve">
@@ -2082,14 +2082,14 @@
     <value>Clear session history</value>
   </data>
   <data name="SecurityConfigKeyUnavailable" xml:space="preserve">
-    <value>The configuration database key is not available.</value>
+    <value>The configuration database key isn't available.</value>
     <comment>Settings › Security, application encryption: </comment>
   </data>
   <data name="SecurityConfirmLockAppNowDescription" xml:space="preserve">
     <value>Confirm it to lock the app now or to turn protection off.</value>
   </data>
   <data name="SecurityConnectionsRoutesProvidersEveryDescription" xml:space="preserve">
-    <value>For the connections, routes and providers every workspace shares.</value>
+    <value>For the connections, routes, and providers every workspace shares.</value>
   </data>
   <data name="SecurityCredentialIDAccessibleName" xml:space="preserve">
     <value>Credential ID</value>
@@ -2145,7 +2145,7 @@
     <comment>Settings › Security, application encryption: </comment>
   </data>
   <data name="SecurityEncryptionUnverified" xml:space="preserve">
-    <value>The previous encryption change could not be verified. Restart Asura so the database and retained keys can be reconciled safely.</value>
+    <value>Asura couldn't verify the previous encryption change. Restart Asura to safely reconcile the database and retained keys.</value>
     <comment>Settings › Security, application encryption: </comment>
   </data>
   <data name="SecurityEncryptsConfigurationDatabasePreviewDescription" xml:space="preserve">
@@ -2182,7 +2182,7 @@
     <value>Keep session history</value>
   </data>
   <data name="SecurityKeysNotAccepted" xml:space="preserve">
-    <value>{store} didn't accept the encryption keys. Check that it is unlocked, then try again.</value>
+    <value>{store} didn't accept the encryption keys. Check that it's unlocked, then try again.</value>
     <comment>Settings › Security, application encryption: {store} is the system's secret store, such as “Keychain”, or “the local vault”.</comment>
   </data>
   <data name="SecurityKeysNotSaved" xml:space="preserve">
@@ -2241,7 +2241,7 @@
     <value>Off unless you turn it on. When on, the launcher remembers what you opened: names and locations only, never commands, output, environment values, or credentials.</value>
   </data>
   <data name="SecurityPassphraseRefused" xml:space="preserve">
-    <value>The passphrase could not unlock this vault.</value>
+    <value>The passphrase couldn't unlock this vault.</value>
     <comment>Local vault unlock window.</comment>
   </data>
   <data name="SecurityPassphraseTooShort" xml:space="preserve">
@@ -2249,19 +2249,19 @@
     <comment>Local vault setup window.</comment>
   </data>
   <data name="SecurityPinKeyMissing" xml:space="preserve">
-    <value>{store} didn't return the PIN protection key. Check that it is unlocked, then try again.</value>
+    <value>{store} didn't return the PIN protection key. Check that it's unlocked, then try again.</value>
     <comment>Settings › Security, startup protection (PIN): {store} is the system's secret store, such as “Keychain”, or “the local vault”.</comment>
   </data>
   <data name="SecurityPinKeyNotAccepted" xml:space="preserve">
-    <value>{store} didn't accept the PIN protection key. Check that it is unlocked, then try again.</value>
+    <value>{store} didn't accept the PIN protection key. Check that it's unlocked, then try again.</value>
     <comment>Settings › Security, startup protection (PIN): {store} is the system's secret store, such as “Keychain”, or “the local vault”.</comment>
   </data>
   <data name="SecurityPinRefused" xml:space="preserve">
-    <value>That PIN was refused.</value>
+    <value>Incorrect PIN.</value>
     <comment>Settings › Security, startup protection (PIN): </comment>
   </data>
   <data name="SecurityPinRefusedRetry" xml:space="preserve">
-    <value>That PIN was refused; the next attempt can be made in {seconds}s.</value>
+    <value>Incorrect PIN. Try again in {seconds}s.</value>
     <comment>Settings › Security, startup protection (PIN): {seconds} is a number of seconds; “s” abbreviates seconds.</comment>
   </data>
   <data name="SecurityPinSavedCopiesRemain" xml:space="preserve">
@@ -2335,7 +2335,7 @@
     <comment>Shown when Asura can't open its profile at startup. </comment>
   </data>
   <data name="SecurityStartupDatabaseTruncated" xml:space="preserve">
-    <value>The configuration database is truncated and cannot be opened safely. Your data is kept. Try again or open a separate recovery workspace.</value>
+    <value>The configuration database is truncated and can't be opened safely. Your data is kept. Try again, or open a separate recovery workspace.</value>
     <comment>Shown when Asura can't open its profile at startup. </comment>
   </data>
   <data name="SecurityStartupDatabaseUnencrypted" xml:space="preserve">
@@ -2902,14 +2902,14 @@
     <comment>{status} is the sentence that says what was cleared.</comment>
   </data>
   <data name="StorageSavedWorkspacesScreensConnectionsText" xml:space="preserve">
-    <value>Saved workspaces, screens, and connections, secrets, history, recovery snapshots, terminal content, system caches, debug traces, and the log in use are never cleared here.</value>
+    <value>Saved workspaces, screens, connections, secrets, history, recovery snapshots, terminal content, system caches, debug traces, and the log in use are never cleared here.</value>
   </data>
   <data name="StorageStatusAccessibleName" xml:space="preserve">
     <value>App-managed storage status: {status}</value>
     <comment>{status} is the current storage status sentence.</comment>
   </data>
   <data name="StorageStorageCouldntCheckedHeading" xml:space="preserve">
-    <value>Storage couldn’t be checked</value>
+    <value>Couldn't check storage</value>
   </data>
   <data name="StrokesOfMaximum" xml:space="preserve">
     <value>{count, number} of {maximum, plural, one {# stroke} other {# strokes}}</value>
@@ -3005,7 +3005,7 @@
     <value>Scrollback lines</value>
   </data>
   <data name="TerminalSessionsCreatedAsuraRemainDescription" xml:space="preserve">
-    <value>Sessions created by Asura remain here until they are ended or deliberately forgotten.</value>
+    <value>Sessions created by Asura remain here until you end or forget them.</value>
   </data>
   <data name="TerminalShellIntegrationLabel" xml:space="preserve">
     <value>Shell integration</value>
@@ -3065,7 +3065,7 @@
     <comment>Credential storage status in Settings › Secrets and network settings. Keychain Services is Apple's name.</comment>
   </data>
   <data name="VaultMemoryOnlyStatus" xml:space="preserve">
-    <value>Credentials are available only for the current process and will not survive restart.</value>
+    <value>Credentials are available only for the current process and won't survive a restart.</value>
     <comment>Credential storage status in Settings › Secrets and network settings. </comment>
   </data>
   <data name="VaultOpenFailed" xml:space="preserve">
@@ -3156,10 +3156,10 @@
     <value>Export and import</value>
   </data>
   <data name="WorkspacesHasAISettingsOwnTooltip" xml:space="preserve">
-    <value>Has AI settings of its own instead of the app default</value>
+    <value>Uses its own AI settings instead of the app default</value>
   </data>
   <data name="WorkspacesHasNetworkSettingsOwnTooltip" xml:space="preserve">
-    <value>Has network settings of its own instead of the app default</value>
+    <value>Uses its own network settings instead of the app default</value>
   </data>
   <data name="WorkspacesImportAsuraSetupAccessibleName" xml:space="preserve">
     <value>Import an Asura setup</value>
@@ -3214,13 +3214,13 @@
     <value>Move your Asura setup</value>
   </data>
   <data name="WorkspacesNewSavedScreenAccessibleName" xml:space="preserve">
-    <value>New Saved Screen…</value>
+    <value>New saved screen</value>
   </data>
   <data name="WorkspacesNewSavedScreenTooltip" xml:space="preserve">
     <value>New saved screen…</value>
   </data>
   <data name="WorkspacesNewWorkspaceAccessibleName" xml:space="preserve">
-    <value>New Workspace…</value>
+    <value>New workspace</value>
   </data>
   <data name="WorkspacesNewWorkspaceTooltip" xml:space="preserve">
     <value>New workspace…</value>
@@ -3262,14 +3262,14 @@
     <comment>Heading: settings for when Asura starts.</comment>
   </data>
   <data name="WorkspacesUndoBringsBackSavedHelpText" xml:space="preserve">
-    <value>Undo brings back the saved screen exactly as it was. Tabs that already show it are not changed.</value>
+    <value>Undo brings back the saved screen exactly as it was. Tabs that already show it aren't changed.</value>
   </data>
   <data name="WorkspacesUndoButton" xml:space="preserve">
     <value>Undo</value>
     <comment>Button: bring back the saved screen just deleted.</comment>
   </data>
   <data name="WorkspacesUndoDeletedSavedScreenAccessibleName" xml:space="preserve">
-    <value>Undo deleted saved screen</value>
+    <value>Undo deleting saved screen</value>
   </data>
   <data name="WorkspacesWorkspacesHeading" xml:space="preserve">
     <value>Workspaces</value>

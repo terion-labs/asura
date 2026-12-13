@@ -1,0 +1,2691 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccessControlExecuteColumn" xml:space="preserve">
+    <value>Spuštění</value>
+  </data>
+  <data name="AccessControlPrivilegeColumn" xml:space="preserve">
+    <value>Oprávnění</value>
+  </data>
+  <data name="AccessListOn" xml:space="preserve">
+    <value>Seznam řízení přístupu pro {connection}</value>
+  </data>
+  <data name="AccessReadOnlyReason" xml:space="preserve">
+    <value>Toto připojení uvádí, kdo má přístup, ale neumožňuje jej zde měnit.</value>
+  </data>
+  <data name="AccountCanRunName" xml:space="preserve">
+    <value>{name} může tuto položku spustit</value>
+  </data>
+  <data name="ActionCopyDescription" xml:space="preserve">
+    <value>Zkopírovat vybrané položky pro vložení do jiné složky</value>
+  </data>
+  <data name="ActionCopyNameDescription" xml:space="preserve">
+    <value>Zkopírovat název vybrané položky</value>
+  </data>
+  <data name="ActionCopyPath" xml:space="preserve">
+    <value>Kopírovat cestu</value>
+  </data>
+  <data name="ActionCopyPathDescription" xml:space="preserve">
+    <value>Zkopírovat cestu k vybrané položce</value>
+  </data>
+  <data name="ActionCutDescription" xml:space="preserve">
+    <value>Vyjmout vybrané položky pro přesunutí do jiné složky</value>
+  </data>
+  <data name="ActionDelete" xml:space="preserve">
+    <value>Smazat…</value>
+  </data>
+  <data name="ActionDeleteDescription" xml:space="preserve">
+    <value>Trvale smazat vybranou položku</value>
+  </data>
+  <data name="ActionDownload" xml:space="preserve">
+    <value>Stáhnout…</value>
+  </data>
+  <data name="ActionDownloadDescription" xml:space="preserve">
+    <value>Stáhnout vybrané položky do složky</value>
+  </data>
+  <data name="ActionMoveToTrash" xml:space="preserve">
+    <value>Přesunout do koše</value>
+  </data>
+  <data name="ActionMoveToTrashDescription" xml:space="preserve">
+    <value>Přesunout vybrané položky do koše</value>
+  </data>
+  <data name="ActionNewFolder" xml:space="preserve">
+    <value>Nová složka…</value>
+  </data>
+  <data name="ActionNewFolderDescription" xml:space="preserve">
+    <value>Vytvořit zde složku</value>
+  </data>
+  <data name="ActionOpenDescription" xml:space="preserve">
+    <value>Otevřít vybranou položku</value>
+  </data>
+  <data name="ActionOpenExternally" xml:space="preserve">
+    <value>Otevřít ve výchozí aplikaci</value>
+  </data>
+  <data name="ActionOpenExternallyDescription" xml:space="preserve">
+    <value>Otevřít vybraný soubor ve výchozí aplikaci</value>
+  </data>
+  <data name="ActionPasteDescription" xml:space="preserve">
+    <value>Vložit do této složky zkopírované nebo vyjmuté položky</value>
+  </data>
+  <data name="ActionPermissions" xml:space="preserve">
+    <value>Oprávnění…</value>
+  </data>
+  <data name="ActionPermissionsDescription" xml:space="preserve">
+    <value>Zobrazit, kdo může vybranou položku číst nebo měnit</value>
+  </data>
+  <data name="ActionRefreshDescription" xml:space="preserve">
+    <value>Znovu načíst tuto složku</value>
+  </data>
+  <data name="ActionRename" xml:space="preserve">
+    <value>Přejmenovat…</value>
+  </data>
+  <data name="ActionRenameDescription" xml:space="preserve">
+    <value>Přejmenovat vybranou položku</value>
+  </data>
+  <data name="ActionTransfer" xml:space="preserve">
+    <value>Přenést…</value>
+  </data>
+  <data name="ActionTransferDescription" xml:space="preserve">
+    <value>Přenést vybranou položku</value>
+  </data>
+  <data name="ActionUpload" xml:space="preserve">
+    <value>Nahrát…</value>
+  </data>
+  <data name="ActionUploadDescription" xml:space="preserve">
+    <value>Nahrát soubor z tohoto počítače</value>
+  </data>
+  <data name="AdapterLoaded" xml:space="preserve">
+    <value>Adaptér načten; přihlašovací údaje se vyhodnotí až při použití poskytovatele.</value>
+  </data>
+  <data name="AddProviderFirst" xml:space="preserve">
+    <value>Před otevřením panelu Soubory přidejte profil poskytovatele souborů.</value>
+  </data>
+  <data name="ApplyPermissionChangesName" xml:space="preserve">
+    <value>Použít změny oprávnění</value>
+  </data>
+  <data name="ArchiveFileCount" xml:space="preserve">
+    <value>{count, plural, one {# soubor} few {# soubory} other {# souborů}}</value>
+  </data>
+  <data name="ArchivePageSummary" xml:space="preserve">
+    <value>Stránka {page, number} · {summary}</value>
+  </data>
+  <data name="ArchivePermissionDenied" xml:space="preserve">
+    <value>Nemáte oprávnění ke čtení tohoto archivu.</value>
+  </data>
+  <data name="ArchivePreviewUnavailable" xml:space="preserve">
+    <value>Náhledy archivů nejsou na tomto počítači k dispozici.</value>
+  </data>
+  <data name="ArchiveReadFailed" xml:space="preserve">
+    <value>Asura nemohla tento archiv přečíst. Může být poškozený nebo se mohl změnit. Zkuste to znovu.</value>
+  </data>
+  <data name="ArchiveSummaryUnpacked" xml:space="preserve">
+    <value>{files}, rozbaleno {size}</value>
+  </data>
+  <data name="ArchiveUnreadable" xml:space="preserve">
+    <value>Asura nemohla tento soubor přečíst jako archiv. Může být poškozený nebo ve formátu, který Asura nepodporuje.</value>
+  </data>
+  <data name="AutoPreviewName" xml:space="preserve">
+    <value>Automaticky zobrazovat náhled souborů pod stanoveným limitem velikosti</value>
+  </data>
+  <data name="AutoPreviewThreshold" xml:space="preserve">
+    <value>Automatický náhled souborů &lt; {size}</value>
+  </data>
+  <data name="BrowserPreviewFailed" xml:space="preserve">
+    <value>Náhled v prohlížeči se nepodařilo spustit.</value>
+  </data>
+  <data name="BucketNameRequired" xml:space="preserve">
+    <value>Název bucketu je povinný.</value>
+  </data>
+  <data name="CannotCreateFolderHere" xml:space="preserve">
+    <value>Zde nelze vytvořit složku. Vyberte jiné umístění.</value>
+  </data>
+  <data name="CannotUploadHere" xml:space="preserve">
+    <value>Sem nelze nahrávat soubory. Vyberte jiné umístění.</value>
+  </data>
+  <data name="CatalogPanelProviderMissing" xml:space="preserve">
+    <value>Panel používá poskytovatele souborů, který již neexistuje. Vyberte pro něj jiného poskytovatele souborů.</value>
+  </data>
+  <data name="CatalogSftpNeedsSsh" xml:space="preserve">
+    <value>Poskytovatel souborů SFTP vyžaduje připojení SSH. Vyberte nějaké a znovu uložte.</value>
+  </data>
+  <data name="ChooseAnotherLocation" xml:space="preserve">
+    <value>Vyberte jiné umístění.</value>
+  </data>
+  <data name="ChooseDeletableItem" xml:space="preserve">
+    <value>Vyberte položku, kterou tento poskytovatel může smazat.</value>
+  </data>
+  <data name="ChooseProviderFirst" xml:space="preserve">
+    <value>Nejprve vyberte profil poskytovatele souborů.</value>
+  </data>
+  <data name="ChooseRegularFileForDownload" xml:space="preserve">
+    <value>Před vytvořením stahování vyberte běžný soubor.</value>
+  </data>
+  <data name="ChooseRenamableItem" xml:space="preserve">
+    <value>Vyberte položku, kterou tento poskytovatel může přejmenovat.</value>
+  </data>
+  <data name="ChooseSftpConnection" xml:space="preserve">
+    <value>Vyberte připojení SSH, které má SFTP použít.</value>
+  </data>
+  <data name="ChooseSmbCredential" xml:space="preserve">
+    <value>Vyberte uložené přihlašovací údaje obsahující heslo SMB.</value>
+  </data>
+  <data name="ChooseTransferSource" xml:space="preserve">
+    <value>Před vytvořením přenosu vyberte soubor nebo složku.</value>
+  </data>
+  <data name="ChooseTrashableItem" xml:space="preserve">
+    <value>Vyberte položku, kterou lze přesunout do koše.</value>
+  </data>
+  <data name="ClearFilterAction" xml:space="preserve">
+    <value>Vymažte nebo změňte filtr, abyste viděli položky v tomto umístění.</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Zavřít panel Soubory</value>
+  </data>
+  <data name="CompareFingerprints" xml:space="preserve">
+    <value>Před výslovným nahrazením důvěryhodného klíče porovnejte oba otisky.</value>
+  </data>
+  <data name="ConfirmFingerprint" xml:space="preserve">
+    <value>Před přijetím tohoto otisku jej ověřte přes jiný důvěryhodný kanál.</value>
+  </data>
+  <data name="ConflictKeepBoth" xml:space="preserve">
+    <value>Ponechat obě</value>
+  </data>
+  <data name="ConflictReplace" xml:space="preserve">
+    <value>Nahradit</value>
+  </data>
+  <data name="ConflictSkip" xml:space="preserve">
+    <value>Přeskočit položku</value>
+  </data>
+  <data name="ConflictStop" xml:space="preserve">
+    <value>Zastavit přenos</value>
+  </data>
+  <data name="ConnectedTo" xml:space="preserve">
+    <value>Připojeno k {connection}</value>
+  </data>
+  <data name="ConnectingToStatus" xml:space="preserve">
+    <value>Připojování k {connection}</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Toto připojení k souborům již neexistuje.</value>
+  </data>
+  <data name="ConnectionTrustChanged" xml:space="preserve">
+    <value>{detail} Důvěryhodnost připojení se změnila; spusťte test znovu.</value>
+  </data>
+  <data name="ConnectionUnavailable" xml:space="preserve">
+    <value>{connection} není k dispozici</value>
+  </data>
+  <data name="ConnectionsUnavailable" xml:space="preserve">
+    <value>Připojení k souborům nejsou v této verzi aplikace Asura k dispozici.</value>
+  </data>
+  <data name="DatabaseOpenFailed" xml:space="preserve">
+    <value>Asura nemohla databázi otevřít. Může být poškozená nebo se právě používá.</value>
+  </data>
+  <data name="DatabasePreviewReadOnly" xml:space="preserve">
+    <value>Náhledy databázových souborů jsou pouze pro čtení.</value>
+  </data>
+  <data name="DatabasePreviewUnavailable" xml:space="preserve">
+    <value>Náhledy databází nejsou v této verzi aplikace Asura k dispozici.</value>
+  </data>
+  <data name="DestinationCannotHold" xml:space="preserve">
+    <value>Tento cíl nemůže obsahovat soubory ani složky. Vyberte jiný.</value>
+  </data>
+  <data name="DestinationCannotHoldItem" xml:space="preserve">
+    <value>Tento cíl nemůže obsahovat tento typ položky. Vyberte jiný cíl.</value>
+  </data>
+  <data name="DestinationIsItself" xml:space="preserve">
+    <value>Cílem je samotná položka. Vyberte jiný cíl.</value>
+  </data>
+  <data name="DownloadAndPreviewName" xml:space="preserve">
+    <value>Stáhnout tento soubor a zobrazit jeho náhled</value>
+  </data>
+  <data name="DownloadAndPreviewTooltip" xml:space="preserve">
+    <value>Stáhnout a zobrazit náhled (Mezerník)</value>
+  </data>
+  <data name="DownloadItemsToFolder" xml:space="preserve">
+    <value>{count, plural, one {Stáhnout # položku do složky} few {Stáhnout # položky do složky} other {Stáhnout # položek do složky}}</value>
+  </data>
+  <data name="DownloadNamedToFolder" xml:space="preserve">
+    <value>Stáhnout „{name}“ do složky</value>
+  </data>
+  <data name="DownloadPickerTitle" xml:space="preserve">
+    <value>Stáhnout do složky</value>
+  </data>
+  <data name="DownloadSelectedItems" xml:space="preserve">
+    <value>Stáhnout vybrané položky</value>
+  </data>
+  <data name="DragFrom" xml:space="preserve">
+    <value>Z {source}</value>
+  </data>
+  <data name="DropFolderOutsideDestination" xml:space="preserve">
+    <value>Cílová složka přetažení nepatří k vybranému cíli.</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Upravit připojení k souborům</value>
+  </data>
+  <data name="EditableLocationName" xml:space="preserve">
+    <value>Upravitelné umístění souborů</value>
+  </data>
+  <data name="EmptyLocationBody" xml:space="preserve">
+    <value>Nejsou zde uloženy žádné soubory ani složky.</value>
+  </data>
+  <data name="EmptyLocationCreateAction" xml:space="preserve">
+    <value>Vytvořte zde složku nebo vyberte jiné umístění.</value>
+  </data>
+  <data name="EmptyLocationName" xml:space="preserve">
+    <value>Prázdné umístění souborů</value>
+  </data>
+  <data name="EnterName" xml:space="preserve">
+    <value>Zadejte název.</value>
+  </data>
+  <data name="EntriesCompactListName" xml:space="preserve">
+    <value>Soubory a složky, kompaktní seznam</value>
+  </data>
+  <data name="EntriesGridName" xml:space="preserve">
+    <value>Soubory a složky, mřížka</value>
+  </data>
+  <data name="EntriesListName" xml:space="preserve">
+    <value>Soubory a složky</value>
+  </data>
+  <data name="EnvironmentCommandFailed" xml:space="preserve">
+    <value>Prostředí pracovního prostoru nemohlo dokončit operaci se souborem.</value>
+  </data>
+  <data name="EnvironmentInvalidMetadata" xml:space="preserve">
+    <value>Prostředí vrátilo neplatná metadata souboru.</value>
+  </data>
+  <data name="EnvironmentOutsideLocation" xml:space="preserve">
+    <value>Toto umístění nepatří do prostředí pracovního prostoru.</value>
+  </data>
+  <data name="EnvironmentPreviewFailed" xml:space="preserve">
+    <value>Soubor se nepodařilo načíst z prostředí pracovního prostoru.</value>
+  </data>
+  <data name="EnvironmentRootFixed" xml:space="preserve">
+    <value>Kořenovou složku prostředí pracovního prostoru nelze změnit.</value>
+  </data>
+  <data name="FallbackThisProvider" xml:space="preserve">
+    <value>tento poskytovatel</value>
+  </data>
+  <data name="FileAccessControlUnsupported" xml:space="preserve">
+    <value>Toto připojení neuvádí, kdo může číst nebo měnit jeho soubory.</value>
+  </data>
+  <data name="FileBackendListingExpired" xml:space="preserve">
+    <value>Výpis souborů vypršel po ukončení připojení. Chcete-li pokračovat, obnovte složku.</value>
+  </data>
+  <data name="FileBackendListingStale" xml:space="preserve">
+    <value>Výpis souborů patří k předchozímu připojení. Chcete-li pokračovat, obnovte složku.</value>
+  </data>
+  <data name="FileBackendMutationUnconfirmed" xml:space="preserve">
+    <value>Souborový backend se zastavil před potvrzením změny. Změny se přesto mohly provést. Před dalším pokusem obsah obnovte a ověřte.</value>
+  </data>
+  <data name="FileBackendReadFailed" xml:space="preserve">
+    <value>Souborový backend nemohl dokončit operaci čtení.</value>
+  </data>
+  <data name="FileBrowserViewModeDetails" xml:space="preserve">
+    <value>Podrobnosti</value>
+  </data>
+  <data name="FileBrowserViewModeGrid" xml:space="preserve">
+    <value>Mřížka</value>
+  </data>
+  <data name="FileBrowserViewModeList" xml:space="preserve">
+    <value>Seznam</value>
+  </data>
+  <data name="FileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Žádné soubory} one {# soubor} few {# soubory} other {# souborů}}</value>
+  </data>
+  <data name="FileEntrySortDirectionAscending" xml:space="preserve">
+    <value>Vzestupně</value>
+  </data>
+  <data name="FileEntrySortDirectionDescending" xml:space="preserve">
+    <value>Sestupně</value>
+  </data>
+  <data name="FileEntrySortFieldKind" xml:space="preserve">
+    <value>Druh</value>
+  </data>
+  <data name="FileEntrySortFieldModified" xml:space="preserve">
+    <value>Změněno</value>
+  </data>
+  <data name="FileEntrySortFieldName" xml:space="preserve">
+    <value>Název</value>
+  </data>
+  <data name="FileEntrySortFieldSize" xml:space="preserve">
+    <value>Velikost</value>
+  </data>
+  <data name="FileKindAacAudio" xml:space="preserve">
+    <value>Zvuk AAC</value>
+  </data>
+  <data name="FileKindAiffAudio" xml:space="preserve">
+    <value>Zvuk AIFF</value>
+  </data>
+  <data name="FileKindAviVideo" xml:space="preserve">
+    <value>Video AVI</value>
+  </data>
+  <data name="FileKindBinaryData" xml:space="preserve">
+    <value>Binární data</value>
+  </data>
+  <data name="FileKindBmpImage" xml:space="preserve">
+    <value>Obrázek BMP</value>
+  </data>
+  <data name="FileKindByExtension" xml:space="preserve">
+    <value>Soubor {extension}</value>
+  </data>
+  <data name="FileKindBzip2Archive" xml:space="preserve">
+    <value>Archiv Bzip2</value>
+  </data>
+  <data name="FileKindCSharpSource" xml:space="preserve">
+    <value>Zdrojový kód C#</value>
+  </data>
+  <data name="FileKindCSource" xml:space="preserve">
+    <value>Zdrojový kód C</value>
+  </data>
+  <data name="FileKindCppSource" xml:space="preserve">
+    <value>Zdrojový kód C++</value>
+  </data>
+  <data name="FileKindCssStyleSheet" xml:space="preserve">
+    <value>Kaskádový styl CSS</value>
+  </data>
+  <data name="FileKindCsvDocument" xml:space="preserve">
+    <value>Dokument CSV</value>
+  </data>
+  <data name="FileKindDiskImage" xml:space="preserve">
+    <value>Obraz disku</value>
+  </data>
+  <data name="FileKindDocument" xml:space="preserve">
+    <value>Dokument</value>
+  </data>
+  <data name="FileKindDynamicLibrary" xml:space="preserve">
+    <value>Dynamická knihovna</value>
+  </data>
+  <data name="FileKindExcelSpreadsheet" xml:space="preserve">
+    <value>Tabulka Excel</value>
+  </data>
+  <data name="FileKindExecutable" xml:space="preserve">
+    <value>Spustitelný soubor</value>
+  </data>
+  <data name="FileKindFigmaDocument" xml:space="preserve">
+    <value>Dokument Figma</value>
+  </data>
+  <data name="FileKindFlacAudio" xml:space="preserve">
+    <value>Zvuk FLAC</value>
+  </data>
+  <data name="FileKindGifImage" xml:space="preserve">
+    <value>Obrázek GIF</value>
+  </data>
+  <data name="FileKindGimpImage" xml:space="preserve">
+    <value>Obrázek GIMP</value>
+  </data>
+  <data name="FileKindGitPack" xml:space="preserve">
+    <value>Balíček Git</value>
+  </data>
+  <data name="FileKindGoSource" xml:space="preserve">
+    <value>Zdrojový kód Go</value>
+  </data>
+  <data name="FileKindGzipArchive" xml:space="preserve">
+    <value>Archiv Gzip</value>
+  </data>
+  <data name="FileKindGzippedTarArchive" xml:space="preserve">
+    <value>Archiv tar komprimovaný pomocí gzip</value>
+  </data>
+  <data name="FileKindHeicImage" xml:space="preserve">
+    <value>Obrázek HEIC</value>
+  </data>
+  <data name="FileKindHtmlDocument" xml:space="preserve">
+    <value>Dokument HTML</value>
+  </data>
+  <data name="FileKindIcon" xml:space="preserve">
+    <value>Ikona</value>
+  </data>
+  <data name="FileKindIllustratorDocument" xml:space="preserve">
+    <value>Dokument Illustrator</value>
+  </data>
+  <data name="FileKindJavaArchive" xml:space="preserve">
+    <value>Archiv Java</value>
+  </data>
+  <data name="FileKindJavaScript" xml:space="preserve">
+    <value>JavaScript</value>
+  </data>
+  <data name="FileKindJavaSource" xml:space="preserve">
+    <value>Zdrojový kód Java</value>
+  </data>
+  <data name="FileKindJpegImage" xml:space="preserve">
+    <value>Obrázek JPEG</value>
+  </data>
+  <data name="FileKindJsonDocument" xml:space="preserve">
+    <value>Dokument JSON</value>
+  </data>
+  <data name="FileKindMSBuildProject" xml:space="preserve">
+    <value>Projekt MSBuild</value>
+  </data>
+  <data name="FileKindMarkdownDocument" xml:space="preserve">
+    <value>Dokument Markdown</value>
+  </data>
+  <data name="FileKindMatroskaVideo" xml:space="preserve">
+    <value>Video Matroska</value>
+  </data>
+  <data name="FileKindMp3Audio" xml:space="preserve">
+    <value>Zvuk MP3</value>
+  </data>
+  <data name="FileKindMpeg4Movie" xml:space="preserve">
+    <value>Film MPEG-4</value>
+  </data>
+  <data name="FileKindObjectFile" xml:space="preserve">
+    <value>Objektový soubor</value>
+  </data>
+  <data name="FileKindObjectiveCSource" xml:space="preserve">
+    <value>Zdrojový kód Objective-C</value>
+  </data>
+  <data name="FileKindOggAudio" xml:space="preserve">
+    <value>Zvuk Ogg</value>
+  </data>
+  <data name="FileKindOpenDocumentSpreadsheet" xml:space="preserve">
+    <value>Tabulka OpenDocument</value>
+  </data>
+  <data name="FileKindOpenDocumentText" xml:space="preserve">
+    <value>Textový dokument OpenDocument</value>
+  </data>
+  <data name="FileKindOpenTypeFont" xml:space="preserve">
+    <value>Písmo OpenType</value>
+  </data>
+  <data name="FileKindPdfDocument" xml:space="preserve">
+    <value>Dokument PDF</value>
+  </data>
+  <data name="FileKindPhotoshopDocument" xml:space="preserve">
+    <value>Dokument Photoshop</value>
+  </data>
+  <data name="FileKindPlainTextDocument" xml:space="preserve">
+    <value>Prostý textový dokument</value>
+  </data>
+  <data name="FileKindPngImage" xml:space="preserve">
+    <value>Obrázek PNG</value>
+  </data>
+  <data name="FileKindPowerPointPresentation" xml:space="preserve">
+    <value>Prezentace PowerPoint</value>
+  </data>
+  <data name="FileKindPythonScript" xml:space="preserve">
+    <value>Skript Python</value>
+  </data>
+  <data name="FileKindQuickTimeMovie" xml:space="preserve">
+    <value>Film QuickTime</value>
+  </data>
+  <data name="FileKindRarArchive" xml:space="preserve">
+    <value>Archiv RAR</value>
+  </data>
+  <data name="FileKindRichTextDocument" xml:space="preserve">
+    <value>Formátovaný textový dokument</value>
+  </data>
+  <data name="FileKindRustSource" xml:space="preserve">
+    <value>Zdrojový kód Rust</value>
+  </data>
+  <data name="FileKindSQLiteDatabase" xml:space="preserve">
+    <value>Databáze SQLite</value>
+  </data>
+  <data name="FileKindSevenZipArchive" xml:space="preserve">
+    <value>Archiv 7-Zip</value>
+  </data>
+  <data name="FileKindShellScript" xml:space="preserve">
+    <value>Shellový skript</value>
+  </data>
+  <data name="FileKindSketchDocument" xml:space="preserve">
+    <value>Dokument Sketch</value>
+  </data>
+  <data name="FileKindSqlFile" xml:space="preserve">
+    <value>Soubor SQL</value>
+  </data>
+  <data name="FileKindStaticLibrary" xml:space="preserve">
+    <value>Statická knihovna</value>
+  </data>
+  <data name="FileKindSvgImage" xml:space="preserve">
+    <value>Obrázek SVG</value>
+  </data>
+  <data name="FileKindSwiftSource" xml:space="preserve">
+    <value>Zdrojový kód Swift</value>
+  </data>
+  <data name="FileKindTarArchive" xml:space="preserve">
+    <value>Archiv Tar</value>
+  </data>
+  <data name="FileKindTiffImage" xml:space="preserve">
+    <value>Obrázek TIFF</value>
+  </data>
+  <data name="FileKindTomlDocument" xml:space="preserve">
+    <value>Dokument TOML</value>
+  </data>
+  <data name="FileKindTrueTypeFont" xml:space="preserve">
+    <value>Písmo TrueType</value>
+  </data>
+  <data name="FileKindTsvDocument" xml:space="preserve">
+    <value>Dokument TSV</value>
+  </data>
+  <data name="FileKindTypeScript" xml:space="preserve">
+    <value>TypeScript</value>
+  </data>
+  <data name="FileKindWavAudio" xml:space="preserve">
+    <value>Zvuk WAV</value>
+  </data>
+  <data name="FileKindWebAssemblyModule" xml:space="preserve">
+    <value>Modul WebAssembly</value>
+  </data>
+  <data name="FileKindWebFont" xml:space="preserve">
+    <value>Webové písmo</value>
+  </data>
+  <data name="FileKindWebMVideo" xml:space="preserve">
+    <value>Video WebM</value>
+  </data>
+  <data name="FileKindWebPImage" xml:space="preserve">
+    <value>Obrázek WebP</value>
+  </data>
+  <data name="FileKindWindowsMediaVideo" xml:space="preserve">
+    <value>Video Windows Media</value>
+  </data>
+  <data name="FileKindWordDocument" xml:space="preserve">
+    <value>Dokument Word</value>
+  </data>
+  <data name="FileKindXmlDocument" xml:space="preserve">
+    <value>Dokument XML</value>
+  </data>
+  <data name="FileKindXzArchive" xml:space="preserve">
+    <value>Archiv XZ</value>
+  </data>
+  <data name="FileKindYamlDocument" xml:space="preserve">
+    <value>Dokument YAML</value>
+  </data>
+  <data name="FileKindZipArchive" xml:space="preserve">
+    <value>Archiv ZIP</value>
+  </data>
+  <data name="FileListContinuationRepeated" xml:space="preserve">
+    <value>Poskytovatel souborů při procházení umístění zopakoval token pokračování.</value>
+  </data>
+  <data name="FileMutationUnsupported" xml:space="preserve">
+    <value>Toto připojení tuto operaci se souborem nepodporuje.</value>
+  </data>
+  <data name="FileNameDialogSubtitle" xml:space="preserve">
+    <value>Umístění před provedením jakýchkoli změn zkontroluje název.</value>
+  </data>
+  <data name="FileOperationFailedTitle" xml:space="preserve">
+    <value>Operace se souborem selhala</value>
+  </data>
+  <data name="FilePreviewBinaryFile" xml:space="preserve">
+    <value>Binární soubor</value>
+  </data>
+  <data name="FilePreviewHexFirstPart" xml:space="preserve">
+    <value>Prvních {size} souboru</value>
+  </data>
+  <data name="FilePreviewNoPreview" xml:space="preserve">
+    <value>Pro tento druh souboru není k dispozici žádný náhled</value>
+  </data>
+  <data name="FilterFolderName" xml:space="preserve">
+    <value>Filtrovat tuto složku</value>
+  </data>
+  <data name="FilterWatermark" xml:space="preserve">
+    <value>Filtr</value>
+  </data>
+  <data name="FolderIntoItself" xml:space="preserve">
+    <value>Složku nelze zkopírovat ani přesunout do ní samotné. Vyberte jiný cíl.</value>
+  </data>
+  <data name="FtpHostRequired" xml:space="preserve">
+    <value>Hostitel FTP je povinný.</value>
+  </data>
+  <data name="FtpSessionAdapterFailed" xml:space="preserve">
+    <value>Adaptér FTP selhal.</value>
+  </data>
+  <data name="FtpSessionAmbiguousRejection" xml:space="preserve">
+    <value>Server FTP nejednoznačně odmítl operaci se souborem.</value>
+  </data>
+  <data name="FtpSessionAuthenticationFailed" xml:space="preserve">
+    <value>Ověření FTP selhalo.</value>
+  </data>
+  <data name="FtpSessionAuthenticationRejected" xml:space="preserve">
+    <value>Server FTP odmítl ověření.</value>
+  </data>
+  <data name="FtpSessionCertificateRejected" xml:space="preserve">
+    <value>Certifikát FTPS byl odmítnut.</value>
+  </data>
+  <data name="FtpSessionCreateFolderFailed" xml:space="preserve">
+    <value>Nepodařilo se vytvořit složku FTP.</value>
+  </data>
+  <data name="FtpSessionCredentialEncoding" xml:space="preserve">
+    <value>Přihlašovací údaje FTP nejsou kompatibilní s nastaveným kódováním řídicího kanálu.</value>
+  </data>
+  <data name="FtpSessionCredentialUnresolved" xml:space="preserve">
+    <value>Nepodařilo se vyhodnotit přihlašovací údaje FTP.</value>
+  </data>
+  <data name="FtpSessionHandshakeFailed" xml:space="preserve">
+    <value>Navázání spojení FTPS selhalo.</value>
+  </data>
+  <data name="FtpSessionNetworkFailed" xml:space="preserve">
+    <value>Síťové připojení FTP selhalo.</value>
+  </data>
+  <data name="FtpSessionNoTls" xml:space="preserve">
+    <value>Server FTP nenavázal požadovaný přenos TLS.</value>
+  </data>
+  <data name="FtpSessionPathNotFound" xml:space="preserve">
+    <value>Cesta FTP nebyla nalezena.</value>
+  </data>
+  <data name="FtpSessionRangeOffset" xml:space="preserve">
+    <value>Server FTP nemůže efektivně vyhovět požadovanému posunu rozsahu.</value>
+  </data>
+  <data name="FtpSessionRejected" xml:space="preserve">
+    <value>Server FTP operaci odmítl.</value>
+  </data>
+  <data name="FtpSessionRemoveFolderRefused" xml:space="preserve">
+    <value>Server FTP odmítl odebrat prázdnou složku.</value>
+  </data>
+  <data name="FtpSessionScanLimit" xml:space="preserve">
+    <value>Složka FTP překračuje limit pro omezené prohledávání metadat.</value>
+  </data>
+  <data name="FtpSessionStreamFailed" xml:space="preserve">
+    <value>Datový proud FTP selhal.</value>
+  </data>
+  <data name="FtpSessionTemporaryRejection" xml:space="preserve">
+    <value>Server FTP operaci dočasně odmítl.</value>
+  </data>
+  <data name="FtpSessionTimedOut" xml:space="preserve">
+    <value>Vypršel časový limit operace FTP.</value>
+  </data>
+  <data name="FtpSessionTlsModeUnsupported" xml:space="preserve">
+    <value>Server FTP nepodporuje požadovaný režim TLS.</value>
+  </data>
+  <data name="FtpSessionUnsupported" xml:space="preserve">
+    <value>Server FTP tuto operaci nepodporuje.</value>
+  </data>
+  <data name="HexBytesListName" xml:space="preserve">
+    <value>Bajty souboru</value>
+  </data>
+  <data name="HostActionUnsupported" xml:space="preserve">
+    <value>Toto umístění tuto akci nepodporuje.</value>
+  </data>
+  <data name="HostCanceled" xml:space="preserve">
+    <value>Operace se souborem byla zrušena.</value>
+  </data>
+  <data name="HostConnectionClosed" xml:space="preserve">
+    <value>Připojení k těmto souborům bylo ukončeno.</value>
+  </data>
+  <data name="HostFailed" xml:space="preserve">
+    <value>Asura nemohla dokončit práci se soubory.</value>
+  </data>
+  <data name="HostFilesChanged" xml:space="preserve">
+    <value>Soubory se během práce aplikace Asura změnily.</value>
+  </data>
+  <data name="HostInvalidLocation" xml:space="preserve">
+    <value>Asura nemůže toto umístění v tomto připojení otevřít.</value>
+  </data>
+  <data name="HostKeyChangedTitle" xml:space="preserve">
+    <value>Klíč hostitele SSH se změnil</value>
+  </data>
+  <data name="HostKeyCheckFailed" xml:space="preserve">
+    <value>{detail} Asura nemohla ověřit klíč hostitele serveru. {reason}</value>
+  </data>
+  <data name="HostKeyReviewCanceled" xml:space="preserve">
+    <value>Klíči hostitele nebyla udělena důvěra, protože kontrola byla zrušena.</value>
+  </data>
+  <data name="HostKeyReviewTitle" xml:space="preserve">
+    <value>Kontrola klíče hostitele SSH</value>
+  </data>
+  <data name="HostKeyTrustRefused" xml:space="preserve">
+    <value>Asura nemůže klíči hostitele důvěřovat, dokud nebude nastavení poskytovatele kompletní. Zkontrolujte všechny hodnoty a zkuste to znovu.</value>
+  </data>
+  <data name="HostKeyTrusted" xml:space="preserve">
+    <value>Klíč hostitele je důvěryhodný</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>Klíč hostitele serveru je důvěryhodný. Opětovné testování umístění souborů…</value>
+  </data>
+  <data name="HostKeyUnknownTitle" xml:space="preserve">
+    <value>Neznámý klíč hostitele SSH</value>
+  </data>
+  <data name="HostNotAllowed" xml:space="preserve">
+    <value>Asura nyní nemá oprávnění tyto soubory měnit.</value>
+  </data>
+  <data name="HostTimedOut" xml:space="preserve">
+    <value>Operace se souborem neskončila včas.</value>
+  </data>
+  <data name="ImageOpenFailed" xml:space="preserve">
+    <value>Asura nemohla obrázek otevřít. Zkuste to znovu.</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>Náhledy obrázků nejsou pro toto umístění k dispozici.</value>
+  </data>
+  <data name="ImageUnreadable" xml:space="preserve">
+    <value>Asura nemohla tento obrázek zobrazit. Může být poškozený nebo ve formátu, který Asura nepodporuje.</value>
+  </data>
+  <data name="IssueAlreadyExists" xml:space="preserve">
+    <value>Cíl již existuje</value>
+  </data>
+  <data name="IssueAlreadyExistsAction" xml:space="preserve">
+    <value>Vyberte Přeskočit, Nahradit nebo Ponechat obě a zkuste to znovu.</value>
+  </data>
+  <data name="IssueAuthenticationFailed" xml:space="preserve">
+    <value>Ověření selhalo</value>
+  </data>
+  <data name="IssueAuthenticationFailedAction" xml:space="preserve">
+    <value>Zkontrolujte způsob přihlašování tohoto připojení a zkuste to znovu.</value>
+  </data>
+  <data name="IssueCanceledAction" xml:space="preserve">
+    <value>Zkuste to znovu, až budete připraveni.</value>
+  </data>
+  <data name="IssueChanged" xml:space="preserve">
+    <value>Položka se změnila</value>
+  </data>
+  <data name="IssueChangedAction" xml:space="preserve">
+    <value>Obnovte zobrazení a zkuste to znovu.</value>
+  </data>
+  <data name="IssueConfiguration" xml:space="preserve">
+    <value>Umístění souborů není k dispozici</value>
+  </data>
+  <data name="IssueConfigurationAction" xml:space="preserve">
+    <value>Vyberte umístění souborů nebo jej nastavte v Nastavení.</value>
+  </data>
+  <data name="IssueConflict" xml:space="preserve">
+    <value>Konflikt souborů</value>
+  </data>
+  <data name="IssueConflictAction" xml:space="preserve">
+    <value>Obnovte zobrazení a poté vyberte, zda položku nahradit, přejmenovat nebo přeskočit.</value>
+  </data>
+  <data name="IssueFolderNotEmpty" xml:space="preserve">
+    <value>Složka není prázdná</value>
+  </data>
+  <data name="IssueFolderNotEmptyAction" xml:space="preserve">
+    <value>Nejprve odeberte obsah složky nebo zvolte rekurzivní smazání, které odstraní i její obsah.</value>
+  </data>
+  <data name="IssueInUse" xml:space="preserve">
+    <value>Soubor se používá</value>
+  </data>
+  <data name="IssueInUseAction" xml:space="preserve">
+    <value>Ukončete aplikaci nebo zastavte proces, který položku používá, a zkuste to znovu.</value>
+  </data>
+  <data name="IssueInvalidLocation" xml:space="preserve">
+    <value>Umístění není k dispozici</value>
+  </data>
+  <data name="IssueInvalidLocationAction" xml:space="preserve">
+    <value>Zkontrolujte cestu nebo přejděte do nadřazené složky a vyberte položku tam.</value>
+  </data>
+  <data name="IssueInvalidName" xml:space="preserve">
+    <value>Nepovolený název</value>
+  </data>
+  <data name="IssueInvalidNameAction" xml:space="preserve">
+    <value>Zvolte kratší název bez lomítek a znaků, které toto umístění nepřijímá.</value>
+  </data>
+  <data name="IssueNotFound" xml:space="preserve">
+    <value>Položka nenalezena</value>
+  </data>
+  <data name="IssueNotFoundAction" xml:space="preserve">
+    <value>Možná byla přesunuta nebo smazána. Obnovte zobrazení, abyste viděli aktuální obsah složky.</value>
+  </data>
+  <data name="IssueOffline" xml:space="preserve">
+    <value>Připojení je offline</value>
+  </data>
+  <data name="IssueOfflineAction" xml:space="preserve">
+    <value>Zkontrolujte připojení a zkuste to znovu.</value>
+  </data>
+  <data name="IssueOutsideRoot" xml:space="preserve">
+    <value>Mimo toto připojení</value>
+  </data>
+  <data name="IssueOutsideRootAction" xml:space="preserve">
+    <value>Vyberte umístění uvnitř kořenové složky připojení nebo kořenovou složku připojení upravte.</value>
+  </data>
+  <data name="IssuePartial" xml:space="preserve">
+    <value>Nedokončeno</value>
+  </data>
+  <data name="IssuePartialAction" xml:space="preserve">
+    <value>Zkuste to znovu a před pokračováním zkontrolujte cíl.</value>
+  </data>
+  <data name="IssuePermissionDenied" xml:space="preserve">
+    <value>Přístup odepřen</value>
+  </data>
+  <data name="IssuePermissionDeniedAction" xml:space="preserve">
+    <value>Zkontrolujte oprávnění položky nebo vyberte jiné umístění.</value>
+  </data>
+  <data name="IssueQuotaExceeded" xml:space="preserve">
+    <value>Dosažen limit úložiště</value>
+  </data>
+  <data name="IssueQuotaExceededAction" xml:space="preserve">
+    <value>Uvolněte místo nebo vyberte jiný cíl.</value>
+  </data>
+  <data name="IssueTooLarge" xml:space="preserve">
+    <value>Příliš velké</value>
+  </data>
+  <data name="IssueTooLargeAction" xml:space="preserve">
+    <value>Vyberte méně položek nebo menší položky a zkuste to znovu.</value>
+  </data>
+  <data name="IssueTrustRequired" xml:space="preserve">
+    <value>Vyžadováno ověření důvěryhodnosti</value>
+  </data>
+  <data name="IssueTrustRequiredAction" xml:space="preserve">
+    <value>Zkontrolujte certifikát nebo klíč hostitele připojení a zkuste to znovu.</value>
+  </data>
+  <data name="IssueUnexpectedAction" xml:space="preserve">
+    <value>Zkontrolujte připojení v Nastavení a zkuste to znovu.</value>
+  </data>
+  <data name="IssueUnexpectedRetryAction" xml:space="preserve">
+    <value>Zkuste to znovu. Pokud chyba přetrvává, zkontrolujte připojení v Nastavení.</value>
+  </data>
+  <data name="IssueUnknownProfile" xml:space="preserve">
+    <value>Umístění souborů nenalezeno</value>
+  </data>
+  <data name="IssueUnknownProfileAction" xml:space="preserve">
+    <value>Vyberte jiné umístění souborů nebo jej nastavte v Nastavení.</value>
+  </data>
+  <data name="IssueUnsupported" xml:space="preserve">
+    <value>Zde není podporováno</value>
+  </data>
+  <data name="IssueUnsupportedAction" xml:space="preserve">
+    <value>Zkuste jinou akci nebo umístění.</value>
+  </data>
+  <data name="IssueValidation" xml:space="preserve">
+    <value>Zkontrolujte podrobnosti souboru</value>
+  </data>
+  <data name="IssueValidationAction" xml:space="preserve">
+    <value>Opravte zvýrazněnou hodnotu a zkuste to znovu.</value>
+  </data>
+  <data name="ItemAlreadyInDestination" xml:space="preserve">
+    <value>Položka se již v tomto cíli nachází.</value>
+  </data>
+  <data name="ItemCountAtLeast" xml:space="preserve">
+    <value>{count, plural, one {#+ položka} few {#+ položky} other {#+ položek}}</value>
+  </data>
+  <data name="ItemCountName" xml:space="preserve">
+    <value>Počet položek v souborech</value>
+  </data>
+  <data name="ItemsLoaded" xml:space="preserve">
+    <value>{count, plural, one {Načtena # položka…} few {Načteny # položky…} other {Načteno # položek…}}</value>
+  </data>
+  <data name="ItemsLoadedSoFar" xml:space="preserve">
+    <value>{count, plural, one {Načtena # položka} few {Načteny # položky} other {Načteno # položek}}</value>
+  </data>
+  <data name="KindAlias" xml:space="preserve">
+    <value>Alias</value>
+  </data>
+  <data name="LayoutLabel" xml:space="preserve">
+    <value>Rozvržení</value>
+  </data>
+  <data name="ListingFailed" xml:space="preserve">
+    <value>Poskytovatel souborů neočekávaně selhal při výpisu tohoto umístění.</value>
+  </data>
+  <data name="LoadingFilesBody" xml:space="preserve">
+    <value>Načítání tohoto umístění od vybraného poskytovatele.</value>
+  </data>
+  <data name="LoadingFilesHeading" xml:space="preserve">
+    <value>Načítání souborů</value>
+  </data>
+  <data name="LoadingFolder" xml:space="preserve">
+    <value>Načítání složky…</value>
+  </data>
+  <data name="LoadingFolderName" xml:space="preserve">
+    <value>Načítání složky v souborech</value>
+  </data>
+  <data name="LoadingName" xml:space="preserve">
+    <value>Načítání souborů</value>
+  </data>
+  <data name="LocalProviderAccessDenied" xml:space="preserve">
+    <value>Nemáte oprávnění k provedení této akce s touto položkou.</value>
+  </data>
+  <data name="LocalProviderAtomicFolderReplace" xml:space="preserve">
+    <value>Atomické nahrazení složky není podporováno.</value>
+  </data>
+  <data name="LocalProviderBufferTooLarge" xml:space="preserve">
+    <value>Požadovaná vyrovnávací paměť překračuje limit poskytovatele.</value>
+  </data>
+  <data name="LocalProviderCanceled" xml:space="preserve">
+    <value>Operace se souborem byla zrušena.</value>
+  </data>
+  <data name="LocalProviderChangePermissionsFailed" xml:space="preserve">
+    <value>Nepodařilo se změnit oprávnění.</value>
+  </data>
+  <data name="LocalProviderContinuationInvalid" xml:space="preserve">
+    <value>Token pokračování seznamu je neplatný.</value>
+  </data>
+  <data name="LocalProviderCreateFolderFailed" xml:space="preserve">
+    <value>Nepodařilo se vytvořit složku.</value>
+  </data>
+  <data name="LocalProviderDeleteFailed" xml:space="preserve">
+    <value>Nepodařilo se smazat položku.</value>
+  </data>
+  <data name="LocalProviderDestinationExists" xml:space="preserve">
+    <value>Cíl již existuje.</value>
+  </data>
+  <data name="LocalProviderDestinationMissing" xml:space="preserve">
+    <value>Cíl neexistuje.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionMissing" xml:space="preserve">
+    <value>Verze cíle nemůže odpovídat, protože cíl neexistuje.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionStale" xml:space="preserve">
+    <value>Verze cíle je zastaralá.</value>
+  </data>
+  <data name="LocalProviderDiskFull" xml:space="preserve">
+    <value>Není dostatek volného místa.</value>
+  </data>
+  <data name="LocalProviderFolderGone" xml:space="preserve">
+    <value>Složka již neexistuje. Mohla být přesunuta nebo smazána.</value>
+  </data>
+  <data name="LocalProviderFolderNotEmpty" xml:space="preserve">
+    <value>Složka není prázdná.</value>
+  </data>
+  <data name="LocalProviderFolderOverLink" xml:space="preserve">
+    <value>Složka nemůže nahradit odkaz ani spojovací bod.</value>
+  </data>
+  <data name="LocalProviderFolderReplaceFile" xml:space="preserve">
+    <value>Složku nelze nahradit souborem.</value>
+  </data>
+  <data name="LocalProviderIoFailed" xml:space="preserve">
+    <value>Asura nemohla dokončit práci s položkou.</value>
+  </data>
+  <data name="LocalProviderItemGone" xml:space="preserve">
+    <value>Položka již neexistuje. Mohla být přesunuta nebo smazána.</value>
+  </data>
+  <data name="LocalProviderLinksNotFollowed" xml:space="preserve">
+    <value>Tento poskytovatel neumožňuje sledovat symbolické odkazy ani spojovací body.</value>
+  </data>
+  <data name="LocalProviderListFoldersOnly" xml:space="preserve">
+    <value>Vypisovat lze pouze složky.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>Položky byly zkopírovány do cíle, ale odebrání originálů bylo zrušeno. Pokud je již nepotřebujete, smažte originály ručně.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteDenied" xml:space="preserve">
+    <value>Položky byly zkopírovány do cíle, ale nemáte oprávnění odebrat originály.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteFailed" xml:space="preserve">
+    <value>Položky byly zkopírovány do cíle, ale Asura nemohla originály odebrat. Zkontrolujte, zda nejsou otevřené v jiné aplikaci, a poté je smažte.</value>
+  </data>
+  <data name="LocalProviderNameExists" xml:space="preserve">
+    <value>Položka s tímto názvem již existuje.</value>
+  </data>
+  <data name="LocalProviderNonFolderExists" xml:space="preserve">
+    <value>V cíli již existuje položka, která není složkou.</value>
+  </data>
+  <data name="LocalProviderOpenParentFailed" xml:space="preserve">
+    <value>Nepodařilo se otevřít nadřazenou složku.</value>
+  </data>
+  <data name="LocalProviderOpenRootFailed" xml:space="preserve">
+    <value>Nepodařilo se otevřít kořenovou složku umístění.</value>
+  </data>
+  <data name="LocalProviderOtherProfile" xml:space="preserve">
+    <value>Umístění patří k jinému profilu poskytovatele souborů nebo jiné autoritě.</value>
+  </data>
+  <data name="LocalProviderOutsideRoot" xml:space="preserve">
+    <value>Vyhodnocené umístění se nachází mimo nastavenou kořenovou složku poskytovatele.</value>
+  </data>
+  <data name="LocalProviderPageTooLarge" xml:space="preserve">
+    <value>Požadovaná velikost stránky překračuje limit poskytovatele.</value>
+  </data>
+  <data name="LocalProviderParentNotFolder" xml:space="preserve">
+    <value>Nadřazená položka cíle není složka.</value>
+  </data>
+  <data name="LocalProviderPathRequired" xml:space="preserve">
+    <value>Místní poskytovatel souborů vyžaduje umístění s hierarchickou cestou.</value>
+  </data>
+  <data name="LocalProviderPathTooLong" xml:space="preserve">
+    <value>Cesta je příliš dlouhá. Použijte kratší název nebo složku blíže ke kořenu.</value>
+  </data>
+  <data name="LocalProviderPermissionBitsOnly" xml:space="preserve">
+    <value>Místní souborový systém je popsán bity oprávnění, nikoli seznamem udělených oprávnění.</value>
+  </data>
+  <data name="LocalProviderPermissionsDenied" xml:space="preserve">
+    <value>Tento účet nemá oprávnění měnit oprávnění této položky.</value>
+  </data>
+  <data name="LocalProviderPermissionsFailed" xml:space="preserve">
+    <value>Souborový systém odmítl přečíst nebo změnit oprávnění této položky.</value>
+  </data>
+  <data name="LocalProviderPermissionsItemGone" xml:space="preserve">
+    <value>Tato položka tam již není.</value>
+  </data>
+  <data name="LocalProviderPermissionsUnsupported" xml:space="preserve">
+    <value>Tento souborový systém neuchovává oprávnění.</value>
+  </data>
+  <data name="LocalProviderReadFolder" xml:space="preserve">
+    <value>Složku nelze číst jako soubor.</value>
+  </data>
+  <data name="LocalProviderReadOffset" xml:space="preserve">
+    <value>Požadovaná pozice čtení je za koncem souboru.</value>
+  </data>
+  <data name="LocalProviderReadSpecial" xml:space="preserve">
+    <value>Tento poskytovatel nemůže otevírat odkazy ani speciální soubory.</value>
+  </data>
+  <data name="LocalProviderReadTooLarge" xml:space="preserve">
+    <value>Požadované čtení překračuje limit čtení nebo vyrovnávací paměti poskytovatele.</value>
+  </data>
+  <data name="LocalProviderRenameIntoDescendant" xml:space="preserve">
+    <value>Složku nelze přejmenovat do jedné z jejích podsložek.</value>
+  </data>
+  <data name="LocalProviderRenameOverLink" xml:space="preserve">
+    <value>Přejmenování nemůže nahradit odkaz ani spojovací bod.</value>
+  </data>
+  <data name="LocalProviderRenameSame" xml:space="preserve">
+    <value>Zdroj a cíl přejmenování jsou totožná umístění.</value>
+  </data>
+  <data name="LocalProviderRootCreate" xml:space="preserve">
+    <value>Kořenovou složku poskytovatele nelze vytvořit ani nahradit.</value>
+  </data>
+  <data name="LocalProviderRootDelete" xml:space="preserve">
+    <value>Nastavenou kořenovou složku poskytovatele nelze smazat.</value>
+  </data>
+  <data name="LocalProviderRootRename" xml:space="preserve">
+    <value>Kořenovou složku poskytovatele nelze přejmenovat ani nahradit.</value>
+  </data>
+  <data name="LocalProviderRootReplaceFile" xml:space="preserve">
+    <value>Kořenovou složku poskytovatele nelze nahradit souborem.</value>
+  </data>
+  <data name="LocalProviderRootUnchangeable" xml:space="preserve">
+    <value>Kořenovou složku tohoto umístění nelze změnit.</value>
+  </data>
+  <data name="LocalProviderSharingViolation" xml:space="preserve">
+    <value>Položku používá jiná aplikace.</value>
+  </data>
+  <data name="LocalProviderSourceChanged" xml:space="preserve">
+    <value>Zdroj se během čtení změnil.</value>
+  </data>
+  <data name="LocalProviderSourceEnded" xml:space="preserve">
+    <value>Zdroj skončil před deklarovanou délkou obsahu.</value>
+  </data>
+  <data name="LocalProviderTransferFolderWithLink" xml:space="preserve">
+    <value>Složku obsahující odkaz nebo spojovací bod nelze přenést.</value>
+  </data>
+  <data name="LocalProviderTransferIntoDescendant" xml:space="preserve">
+    <value>Složku nelze přenést do jedné z jejích podsložek.</value>
+  </data>
+  <data name="LocalProviderTransferOverFolder" xml:space="preserve">
+    <value>Přenos souboru nemůže nahradit složku.</value>
+  </data>
+  <data name="LocalProviderTransferOverLink" xml:space="preserve">
+    <value>Přenos nemůže nahradit odkaz ani spojovací bod.</value>
+  </data>
+  <data name="LocalProviderTransferRoot" xml:space="preserve">
+    <value>Přenos nemůže přesunout ani nahradit nastavenou kořenovou složku poskytovatele.</value>
+  </data>
+  <data name="LocalProviderTransferSame" xml:space="preserve">
+    <value>Zdroj a cíl přenosu jsou totožná umístění.</value>
+  </data>
+  <data name="LocalProviderTransferSizeChanged" xml:space="preserve">
+    <value>Velikost zdroje se během přenosu změnila.</value>
+  </data>
+  <data name="LocalProviderTransferSourceChanged" xml:space="preserve">
+    <value>Zdroj přenosu se změnil dříve, než mohl být cíl zapsán.</value>
+  </data>
+  <data name="LocalProviderTransferSpecial" xml:space="preserve">
+    <value>Odkazy, spojovací body a speciální soubory nelze přenášet.</value>
+  </data>
+  <data name="LocalProviderVersionStale" xml:space="preserve">
+    <value>Požadovaná verze umístění je zastaralá.</value>
+  </data>
+  <data name="LocalProviderVersionedDestination" xml:space="preserve">
+    <value>Verzovaný cíl vyžaduje stejnou podmínku shody verze.</value>
+  </data>
+  <data name="LocalProviderWindowsInvalidName" xml:space="preserve">
+    <value>Umístění obsahuje název, který je v systému Windows neplatný.</value>
+  </data>
+  <data name="LocalProviderWriteOverLink" xml:space="preserve">
+    <value>Odkaz nebo spojovací bod nelze nahradit operací zápisu.</value>
+  </data>
+  <data name="LocalProviderWriteOverSpecial" xml:space="preserve">
+    <value>Cíl je speciální soubor, který tento poskytovatel nemůže nahradit.</value>
+  </data>
+  <data name="LocalRootRequired" xml:space="preserve">
+    <value>Místní kořenová složka je povinná.</value>
+  </data>
+  <data name="LocationConnected" xml:space="preserve">
+    <value>Umístění souborů připojeno</value>
+  </data>
+  <data name="LocationEmpty" xml:space="preserve">
+    <value>Toto umístění je prázdné</value>
+  </data>
+  <data name="LocationNotTypeable" xml:space="preserve">
+    <value>Umístění pro tohoto poskytovatele nelze zadávat ručně. Vyberte místo toho složku ze seznamu.</value>
+  </data>
+  <data name="LocationRefused" xml:space="preserve">
+    <value>Asura nemůže toto umístění otevřít. Složka v něm se nesmí jmenovat „.“ ani „..“ a nesmí obsahovat nulový znak. Zkontrolujte umístění a zkuste to znovu.</value>
+  </data>
+  <data name="LocationUnavailableBody" xml:space="preserve">
+    <value>Chcete-li toto umístění načíst znovu, použijte Opakovat.</value>
+  </data>
+  <data name="LocationUnavailableHeading" xml:space="preserve">
+    <value>Umístění není k dispozici</value>
+  </data>
+  <data name="LocationUnavailableStatus" xml:space="preserve">
+    <value>Umístění není k dispozici</value>
+  </data>
+  <data name="MarkdownCopyAll" xml:space="preserve">
+    <value>Kopírovat veškerý Markdown</value>
+  </data>
+  <data name="MarkdownDocumentName" xml:space="preserve">
+    <value>Dokument Markdown, posunutím zobrazíte všechny bloky</value>
+  </data>
+  <data name="MarkdownLargeBlock" xml:space="preserve">
+    <value>Velký blok je zobrazen jako posuvný zdrojový text. Veškerý text je zachován.</value>
+  </data>
+  <data name="MarkdownNextColumns" xml:space="preserve">
+    <value>Další sloupce</value>
+  </data>
+  <data name="MarkdownNextRows" xml:space="preserve">
+    <value>Další řádky</value>
+  </data>
+  <data name="MarkdownPlainTextName" xml:space="preserve">
+    <value>Zpráva zobrazená jako prostý text</value>
+  </data>
+  <data name="MarkdownPreviousColumns" xml:space="preserve">
+    <value>Předchozí sloupce</value>
+  </data>
+  <data name="MarkdownPreviousRows" xml:space="preserve">
+    <value>Předchozí řádky</value>
+  </data>
+  <data name="MarkdownRendering" xml:space="preserve">
+    <value>Vykreslování zprávy…</value>
+  </data>
+  <data name="MarkdownRenderingName" xml:space="preserve">
+    <value>Vykreslování zprávy Markdown</value>
+  </data>
+  <data name="MarkdownTableHelp" xml:space="preserve">
+    <value>Pro zobrazení všech sloupců tabulky posouvejte vodorovně.</value>
+  </data>
+  <data name="MarkdownTableName" xml:space="preserve">
+    <value>Posuvná tabulka Markdown</value>
+  </data>
+  <data name="MarkdownTableRange" xml:space="preserve">
+    <value>Řádky tabulky {firstRow, number}–{lastRow, number} z {rowCount, number}; sloupce {firstColumn, number}–{lastColumn, number} z {columnCount, number}.</value>
+  </data>
+  <data name="MermaidDiagramName" xml:space="preserve">
+    <value>Vykreslený diagram Mermaid</value>
+  </data>
+  <data name="MetadataFailed" xml:space="preserve">
+    <value>Poskytovatel neočekávaně selhal při čtení metadat položky.</value>
+  </data>
+  <data name="MissingCredential" xml:space="preserve">
+    <value>Chybějící přihlašovací údaje</value>
+  </data>
+  <data name="MissingReference" xml:space="preserve">
+    <value>Chybí · {reference}</value>
+  </data>
+  <data name="MoreActionsTooltip" xml:space="preserve">
+    <value>Další akce se soubory</value>
+  </data>
+  <data name="MoveToTrashDenied" xml:space="preserve">
+    <value>Položku „{name}“ se nepodařilo přesunout do koše, protože nemáte oprávnění ji změnit.</value>
+  </data>
+  <data name="MoveToTrashFailed" xml:space="preserve">
+    <value>Položku „{name}“ se nepodařilo přesunout do koše. Zkontrolujte, zda není otevřená v jiné aplikaci, a zkuste to znovu.</value>
+  </data>
+  <data name="MoveToTrashFailedAction" xml:space="preserve">
+    <value>Zkontrolujte, zda můžete tuto složku měnit, a zkuste to znovu.</value>
+  </data>
+  <data name="MoveToTrashFailedTitle" xml:space="preserve">
+    <value>Nepodařilo se přesunout do koše</value>
+  </data>
+  <data name="MustBindStartupLocation" xml:space="preserve">
+    <value>Tento panel Soubory musí nejprve připojit své přesné uložené úvodní umístění, než přejde jinam.</value>
+  </data>
+  <data name="NameRefused" xml:space="preserve">
+    <value>Tento název nelze použít. Název nesmí být „.“ ani „..“ a nesmí obsahovat „/“ ani nulový znak. Zvolte jiný název.</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Nové připojení k souborům</value>
+  </data>
+  <data name="NewFolderButton" xml:space="preserve">
+    <value>Vytvořit</value>
+  </data>
+  <data name="NewFolderTitle" xml:space="preserve">
+    <value>Nová složka</value>
+  </data>
+  <data name="NextArchivePageName" xml:space="preserve">
+    <value>Další stránka archivu</value>
+  </data>
+  <data name="NextPage" xml:space="preserve">
+    <value>Další stránka</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Další stránka</value>
+  </data>
+  <data name="NextPdfPageName" xml:space="preserve">
+    <value>Další stránka PDF</value>
+  </data>
+  <data name="NoHostedSession" xml:space="preserve">
+    <value>Pro tento panel není k dispozici žádná hostovaná relace poskytovatele souborů.</value>
+  </data>
+  <data name="NoItems" xml:space="preserve">
+    <value>Žádné položky</value>
+  </data>
+  <data name="NoLocalProviderForDownload" xml:space="preserve">
+    <value>Tato relace nemá žádného místního poskytovatele, do kterého by bylo možné stahovat.</value>
+  </data>
+  <data name="NoLongerInTrash" xml:space="preserve">
+    <value>Položka „{name}“ již není v koši.</value>
+  </data>
+  <data name="NoMatchesForFilter" xml:space="preserve">
+    <value>Dotazu „{filter}“ neodpovídají žádné soubory ani složky.</value>
+  </data>
+  <data name="NoMatchingItems" xml:space="preserve">
+    <value>Žádné odpovídající položky</value>
+  </data>
+  <data name="NoProvidersConfigured" xml:space="preserve">
+    <value>Nejsou nastaveni žádní poskytovatelé souborů</value>
+  </data>
+  <data name="NoSearchResultsName" xml:space="preserve">
+    <value>Vyhledávání v souborech bez výsledků</value>
+  </data>
+  <data name="NoStoredCredential" xml:space="preserve">
+    <value>Žádné uložené přihlašovací údaje</value>
+  </data>
+  <data name="OnlyRegularItemsTransfer" xml:space="preserve">
+    <value>Přenášet lze pouze běžné soubory a složky.</value>
+  </data>
+  <data name="OpenExternallyFailed" xml:space="preserve">
+    <value>Soubor se nepodařilo otevřít ve výchozí aplikaci.</value>
+  </data>
+  <data name="OpenMoreActionsName" xml:space="preserve">
+    <value>Otevřít další akce se soubory</value>
+  </data>
+  <data name="OpenSortAndViewOptionsName" xml:space="preserve">
+    <value>Otevřít možnosti řazení a zobrazení souborů</value>
+  </data>
+  <data name="OpenSshConnectionToReview" xml:space="preserve">
+    <value>{detail} Otevřete odkazované připojení SSH a zkontrolujte jeho klíč hostitele.</value>
+  </data>
+  <data name="OpeningSavedConnection" xml:space="preserve">
+    <value>Otevírání uloženého připojení…</value>
+  </data>
+  <data name="PanelAccessRequiredName" xml:space="preserve">
+    <value>Vyžadován přístup k panelu Soubory</value>
+  </data>
+  <data name="PanelClientContainerRoot" xml:space="preserve">
+    <value>Kořen kontejneru</value>
+  </data>
+  <data name="PanelClientFileTooLargeToOpen" xml:space="preserve">
+    <value>Tento soubor má {size} bajtů; jeho otevření zde je omezeno na {limit} bajtů.</value>
+  </data>
+  <data name="PanelClientItem" xml:space="preserve">
+    <value>Položka</value>
+  </data>
+  <data name="PanelClientLocationGone" xml:space="preserve">
+    <value>Toto umístění souborů již neexistuje.</value>
+  </data>
+  <data name="PanelClientLocationUnavailable" xml:space="preserve">
+    <value>Asura nemůže toto umístění v tomto připojení otevřít.</value>
+  </data>
+  <data name="PanelClientLostPlace" xml:space="preserve">
+    <value>Asura ztratila pozici v seznamu položek složky.</value>
+  </data>
+  <data name="PanelClientOpenLimit" xml:space="preserve">
+    <value>Otevření tohoto souboru zde je omezeno na {limit} bajtů.</value>
+  </data>
+  <data name="PanelClientPageTooLarge" xml:space="preserve">
+    <value>Požadovaná velikost stránky překračuje limit tohoto poskytovatele.</value>
+  </data>
+  <data name="PanelClientPreviewCacheFailed" xml:space="preserve">
+    <value>Soubor se nepodařilo uchovat v mezipaměti náhledů.</value>
+  </data>
+  <data name="PanelClientPreviewTooLarge" xml:space="preserve">
+    <value>Náhled je větší, než toto umístění umožňuje.</value>
+  </data>
+  <data name="PanelClientPreviewUnconfirmed" xml:space="preserve">
+    <value>Umístění vrátilo náhled, který Asura nemohla potvrdit.</value>
+  </data>
+  <data name="PanelClientRenameSameLocation" xml:space="preserve">
+    <value>Položku lze přejmenovat pouze v rámci jejího vlastního umístění.</value>
+  </data>
+  <data name="PanelClientVersionUnknown" xml:space="preserve">
+    <value>Asura nedokázala určit, kterou verzi položky změnit.</value>
+  </data>
+  <data name="PanelContentsName" xml:space="preserve">
+    <value>Obsah panelu Soubory</value>
+  </data>
+  <data name="PanelEmptyLocationName" xml:space="preserve">
+    <value>Prázdné umístění panelu Soubory</value>
+  </data>
+  <data name="PanelLoadingName" xml:space="preserve">
+    <value>Načítání panelu Soubory</value>
+  </data>
+  <data name="PanelNoSearchResultsName" xml:space="preserve">
+    <value>Vyhledávání v panelu Soubory bez výsledků</value>
+  </data>
+  <data name="PanelRecoverableErrorName" xml:space="preserve">
+    <value>Obnovitelná chyba panelu Soubory</value>
+  </data>
+  <data name="PanelSessionClosed" xml:space="preserve">
+    <value>Relace panelu souborů je uzavřena.</value>
+  </data>
+  <data name="PanelSessionTransferNotOwned" xml:space="preserve">
+    <value>Přenos nepatří k této relaci panelu souborů.</value>
+  </data>
+  <data name="PanelUnavailableName" xml:space="preserve">
+    <value>Panel Soubory není k dispozici</value>
+  </data>
+  <data name="PanelUnsupportedName" xml:space="preserve">
+    <value>Nepodporované umístění panelu Soubory</value>
+  </data>
+  <data name="ParentFolder" xml:space="preserve">
+    <value>Nadřazená složka</value>
+  </data>
+  <data name="PartiesOn" xml:space="preserve">
+    <value>{parties} na {connection}</value>
+  </data>
+  <data name="PartyAuthenticatedUsers" xml:space="preserve">
+    <value>Ověření uživatelé</value>
+  </data>
+  <data name="PartyEveryone" xml:space="preserve">
+    <value>Všichni</value>
+  </data>
+  <data name="PartyGroup" xml:space="preserve">
+    <value>Skupina</value>
+  </data>
+  <data name="PartyLogDelivery" xml:space="preserve">
+    <value>Doručování protokolů</value>
+  </data>
+  <data name="PartyOwner" xml:space="preserve">
+    <value>Vlastník</value>
+  </data>
+  <data name="PasteNothing" xml:space="preserve">
+    <value>Nejprve zkopírujte nebo vyjměte soubor či složku.</value>
+  </data>
+  <data name="PdfOpenFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo otevřít PDF. Zkuste to znovu.</value>
+  </data>
+  <data name="PdfPageFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo zobrazit tuto stránku. Zkuste jinou stránku.</value>
+  </data>
+  <data name="PdfPageStatus" xml:space="preserve">
+    <value>Stránka {page, number} z {count, number}</value>
+  </data>
+  <data name="PdfPreviewUnavailable" xml:space="preserve">
+    <value>Náhledy PDF nejsou v této verzi aplikace Asura k dispozici.</value>
+  </data>
+  <data name="PdfUnreadable" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo otevřít toto PDF. Soubor může být poškozený nebo chráněný heslem.</value>
+  </data>
+  <data name="PermissionBitsName" xml:space="preserve">
+    <value>Bity oprávnění</value>
+  </data>
+  <data name="PermissionBitsOn" xml:space="preserve">
+    <value>Bity oprávnění na {connection}</value>
+  </data>
+  <data name="PermissionsTitle" xml:space="preserve">
+    <value>Oprávnění pro „{name}“</value>
+  </data>
+  <data name="PreparingPreviewName" xml:space="preserve">
+    <value>Příprava náhledu</value>
+  </data>
+  <data name="PreparingProvider" xml:space="preserve">
+    <value>Příprava poskytovatele souborů</value>
+  </data>
+  <data name="PressSpaceToPreview" xml:space="preserve">
+    <value>Stisknutím mezerníku zobrazíte náhled</value>
+  </data>
+  <data name="PreviewCacheOnDisk" xml:space="preserve">
+    <value>Aktuálně {size} na disku.</value>
+  </data>
+  <data name="PreviewDownloadFile" xml:space="preserve">
+    <value>Náhled stáhne tento soubor do dočasného umístění.</value>
+  </data>
+  <data name="PreviewDownloadSize" xml:space="preserve">
+    <value>Náhled stáhne {size} do dočasného umístění.</value>
+  </data>
+  <data name="PreviewFailed" xml:space="preserve">
+    <value>Náhled se neočekávaně nezdařil.</value>
+  </data>
+  <data name="PreviewHidden" xml:space="preserve">
+    <value>Náhled skrytý</value>
+  </data>
+  <data name="PreviewOrHexName" xml:space="preserve">
+    <value>Zobrazit náhled nebo hex</value>
+  </data>
+  <data name="PreviewOrOtherName" xml:space="preserve">
+    <value>Zobrazit náhled nebo {label}</value>
+  </data>
+  <data name="PreviewOrSourceName" xml:space="preserve">
+    <value>Zobrazit náhled nebo zdroj</value>
+  </data>
+  <data name="PreviewSegment" xml:space="preserve">
+    <value>Náhled</value>
+  </data>
+  <data name="PreviewSegmentHex" xml:space="preserve">
+    <value>Hex</value>
+  </data>
+  <data name="PreviewSegmentSource" xml:space="preserve">
+    <value>Zdroj</value>
+  </data>
+  <data name="PreviewTableColumn" xml:space="preserve">
+    <value>Sloupec {number, number}</value>
+  </data>
+  <data name="PreviewTableRowsName" xml:space="preserve">
+    <value>Řádky</value>
+  </data>
+  <data name="PreviewTitle" xml:space="preserve">
+    <value>Náhled</value>
+  </data>
+  <data name="PreviewVisible" xml:space="preserve">
+    <value>Náhled viditelný</value>
+  </data>
+  <data name="PreviewsNotCached" xml:space="preserve">
+    <value>Náhledy se neukládají do mezipaměti.</value>
+  </data>
+  <data name="PreviousArchivePageName" xml:space="preserve">
+    <value>Předchozí stránka archivu</value>
+  </data>
+  <data name="PreviousPage" xml:space="preserve">
+    <value>Předchozí stránka</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Předchozí stránka</value>
+  </data>
+  <data name="PreviousPdfPageName" xml:space="preserve">
+    <value>Předchozí stránka PDF</value>
+  </data>
+  <data name="PrivilegeFullControl" xml:space="preserve">
+    <value>Úplné řízení</value>
+  </data>
+  <data name="PrivilegeNone" xml:space="preserve">
+    <value>Bez přístupu</value>
+  </data>
+  <data name="PrivilegeOfParty" xml:space="preserve">
+    <value>Co má {name} povoleno</value>
+  </data>
+  <data name="PrivilegeReadOnly" xml:space="preserve">
+    <value>Pouze ke čtení</value>
+  </data>
+  <data name="PrivilegeReadWrite" xml:space="preserve">
+    <value>Čtení a zápis</value>
+  </data>
+  <data name="PrivilegeWriteOnly" xml:space="preserve">
+    <value>Pouze k zápisu</value>
+  </data>
+  <data name="ProviderAccessControlUnsupported" xml:space="preserve">
+    <value>Toto připojení nepopisuje, kdo může číst nebo měnit jeho soubory.</value>
+  </data>
+  <data name="ProviderConfigCredentialEncoding" xml:space="preserve">
+    <value>Přihlašovací údaj poskytovatele musí obsahovat platný text v kódování UTF-8.</value>
+  </data>
+  <data name="ProviderConfigCredentialReadFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo načíst přihlašovací údaj poskytovatele z úložiště {store}. Zkontrolujte, zda je odemčeno, a zkuste to znovu.</value>
+  </data>
+  <data name="ProviderConfigFtpDataMode" xml:space="preserve">
+    <value>Režim datového připojení FTP je neplatný.</value>
+  </data>
+  <data name="ProviderConfigFtpSecurity" xml:space="preserve">
+    <value>Režim zabezpečení přenosu FTP je neplatný.</value>
+  </data>
+  <data name="ProviderConfigKindUnsupported" xml:space="preserve">
+    <value>Typ poskytovatele souborů není podporován.</value>
+  </data>
+  <data name="ProviderConfigLocalRootAbsolute" xml:space="preserve">
+    <value>Kořen místního poskytovatele musí být absolutní cesta.</value>
+  </data>
+  <data name="ProviderConfigS3CredentialMissing" xml:space="preserve">
+    <value>V přihlašovacím údaji S3 chybí vlastnost ''{property}''.</value>
+  </data>
+  <data name="ProviderConfigS3CredentialShape" xml:space="preserve">
+    <value>Přihlašovací údaj S3 musí být objekt JSON obsahující accessKeyId a secretAccessKey.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixEmptySegment" xml:space="preserve">
+    <value>Počáteční prefix S3 nesmí obsahovat prázdné hierarchické segmenty.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixSlash" xml:space="preserve">
+    <value>Počáteční prefix S3 nesmí začínat znakem '/'; klíče s úvodním lomítkem nejsou hierarchické kořeny prohlížeče.</value>
+  </data>
+  <data name="ProviderConfigSftpConnection" xml:space="preserve">
+    <value>Poskytovatel SFTP odkazuje na nedostupný profil připojení nebo na profil, který není typu SSH.</value>
+  </data>
+  <data name="ProviderConfigSmbAuthentication" xml:space="preserve">
+    <value>Režim ověřování SMB je neplatný.</value>
+  </data>
+  <data name="ProviderDeferredCanceled" xml:space="preserve">
+    <value>Operace poskytovatele byla zrušena.</value>
+  </data>
+  <data name="ProviderDeferredInitFailed" xml:space="preserve">
+    <value>Poskytovatele se nepodařilo inicializovat. Zkontrolujte jeho koncový bod a přihlašovací údaje.</value>
+  </data>
+  <data name="ProviderDeferredUnreachable" xml:space="preserve">
+    <value>Poskytovatele se nepodařilo inicializovat ani se s ním spojit.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>Název poskytovatele je povinný.</value>
+  </data>
+  <data name="ProviderProfileMissing" xml:space="preserve">
+    <value>Vybraný profil poskytovatele souborů již neexistuje.</value>
+  </data>
+  <data name="ProviderRepeatedToken" xml:space="preserve">
+    <value>Poskytovatel souborů zopakoval pokračovací token.</value>
+  </data>
+  <data name="ProviderRuntimeFtpPlaintext" xml:space="preserve">
+    <value>Přihlašovací údaje FTP a obsah souborů se přenášejí bez TLS.</value>
+  </data>
+  <data name="ProviderRuntimeIdReserved" xml:space="preserve">
+    <value>ID profilu 'builtin.files.home' je vyhrazeno pro vestavěného poskytovatele Home.</value>
+  </data>
+  <data name="ProviderRuntimeOpenFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo otevřít toto umístění souborů. Zkontrolujte jeho nastavení a zkuste to znovu.</value>
+  </data>
+  <data name="ProviderRuntimeReloadFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo znovu načíst uložená umístění souborů, takže nadále používá ta dříve načtená.</value>
+  </data>
+  <data name="ProviderRuntimeRootDenied" xml:space="preserve">
+    <value>Asura nemá oprávnění k otevření kořenové složky tohoto umístění. Zkontrolujte její oprávnění nebo vyberte jinou složku.</value>
+  </data>
+  <data name="ProviderRuntimeRootMissing" xml:space="preserve">
+    <value>Kořenová složka tohoto umístění neexistuje. Vyberte v Nastavení jinou složku.</value>
+  </data>
+  <data name="ProviderRuntimeS3Prefix" xml:space="preserve">
+    <value>Kořenový prefix S3 určuje počáteční umístění prohlížeče; přístup na úrovni bucketu se řídí zásadami přihlašovacích údajů.</value>
+  </data>
+  <data name="ProviderRuntimeSettingsInvalid" xml:space="preserve">
+    <value>Některá nastavení tohoto umístění souborů nejsou úplná nebo platná. Zkontrolujte je a zkuste to znovu.</value>
+  </data>
+  <data name="ProviderRuntimeTestCanceled" xml:space="preserve">
+    <value>Test byl zrušen.</value>
+  </data>
+  <data name="ProviderRuntimeTestSucceeded" xml:space="preserve">
+    <value>Připojeno k {location} a vypsán jeho nakonfigurovaný kořen.</value>
+  </data>
+  <data name="ProviderRuntimeUnreachable" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo spojit s tímto umístěním souborů. Zkontrolujte jeho adresu a přihlašovací údaje a otestujte připojení znovu.</value>
+  </data>
+  <data name="ProviderTestCanceled" xml:space="preserve">
+    <value>Test poskytovatele byl zrušen.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo dokončit test poskytovatele souborů. Zkuste to znovu.</value>
+  </data>
+  <data name="ProviderTestHint" xml:space="preserve">
+    <value>Můžete uložit bez testování.</value>
+  </data>
+  <data name="ProviderTestRefused" xml:space="preserve">
+    <value>Asura nemůže otestovat poskytovatele souborů s tímto nastavením. Zkontrolujte jednotlivé hodnoty a otestujte připojení znovu.</value>
+  </data>
+  <data name="PutBackByHandAction" xml:space="preserve">
+    <value>Použijte příkaz Vrátit zpět v Koši nebo položku přesuňte zpět ručně.</value>
+  </data>
+  <data name="PutBackDenied" xml:space="preserve">
+    <value>Položku „{name}“ nebylo možné vrátit zpět, protože nemáte oprávnění měnit složku, ze které pochází. Zkontrolujte oprávnění složky a poté zvolte znovu Zpět.</value>
+  </data>
+  <data name="PutBackFailed" xml:space="preserve">
+    <value>Položku „{name}“ nebylo možné vrátit zpět z Koše. Zvolte znovu Zpět, nebo otevřete Koš a vraťte ji odtud.</value>
+  </data>
+  <data name="PutBackFailedTitle" xml:space="preserve">
+    <value>Nepodařilo se vrátit zpět z Koše</value>
+  </data>
+  <data name="PutBackNameTaken" xml:space="preserve">
+    <value>Položku „{name}“ nebylo možné vrátit zpět, protože v původní složce již existuje položka s tímto názvem. Přejmenujte nebo přesuňte tuto položku a poté zvolte znovu Zpět.</value>
+  </data>
+  <data name="PutBackNotInTrash" xml:space="preserve">
+    <value>Položku „{name}“ nebylo možné vrátit zpět, protože již není v Koši. Obnovte složku a zkontrolujte, zda už není zpět.</value>
+  </data>
+  <data name="PutBackRestAction" xml:space="preserve">
+    <value>Zvolte znovu Zpět pro vrácení zbytku, nebo použijte příkaz Vrátit zpět v Koši.</value>
+  </data>
+  <data name="QueueTransfer" xml:space="preserve">
+    <value>Zařadit přenos do fronty</value>
+  </data>
+  <data name="ReadingPreviewHeading" xml:space="preserve">
+    <value>Načítání náhledu…</value>
+  </data>
+  <data name="RefreshFilesName" xml:space="preserve">
+    <value>Obnovit soubory</value>
+  </data>
+  <data name="RefreshLocationTooltip" xml:space="preserve">
+    <value>Obnovit umístění</value>
+  </data>
+  <data name="RemoteDatabasePreviewUnavailable" xml:space="preserve">
+    <value>Náhledy databázových souborů na jiných počítačích nejsou v této verzi aplikace Asura k dispozici.</value>
+  </data>
+  <data name="RemoteProviderBufferLimit" xml:space="preserve">
+    <value>Požadovaná vyrovnávací paměť překračuje limit poskytovatele {limit} bajtů.</value>
+  </data>
+  <data name="RemoteProviderCanceled" xml:space="preserve">
+    <value>Operace {protocol} byla zrušena.</value>
+  </data>
+  <data name="RemoteProviderCommittedFileMissing" xml:space="preserve">
+    <value>Vzdálený server nezpřístupnil potvrzený soubor.</value>
+  </data>
+  <data name="RemoteProviderComponentLink" xml:space="preserve">
+    <value>Část vzdálené cesty je symbolický odkaz.</value>
+  </data>
+  <data name="RemoteProviderComponentMissing" xml:space="preserve">
+    <value>Část vzdálené cesty nebyla nalezena.</value>
+  </data>
+  <data name="RemoteProviderComponentNotFolder" xml:space="preserve">
+    <value>Část vzdálené cesty není složka.</value>
+  </data>
+  <data name="RemoteProviderContinuationInvalid" xml:space="preserve">
+    <value>Pokračovací token {protocol} je pro tuto složku neplatný.</value>
+  </data>
+  <data name="RemoteProviderCopyLink" xml:space="preserve">
+    <value>Symbolické odkazy nelze kopírovat přes hranici poskytovatele souborů.</value>
+  </data>
+  <data name="RemoteProviderCopySpecial" xml:space="preserve">
+    <value>Speciální vzdálené položky nelze kopírovat přes hranici poskytovatele souborů.</value>
+  </data>
+  <data name="RemoteProviderCreatedFolderMissing" xml:space="preserve">
+    <value>Vzdálený server nezpřístupnil vytvořenou složku.</value>
+  </data>
+  <data name="RemoteProviderDeleteLink" xml:space="preserve">
+    <value>Tento poskytovatel nepodporuje mazání symbolických odkazů.</value>
+  </data>
+  <data name="RemoteProviderDeleteSpecial" xml:space="preserve">
+    <value>Tento poskytovatel nepodporuje mazání speciálních vzdálených položek.</value>
+  </data>
+  <data name="RemoteProviderDestinationExists" xml:space="preserve">
+    <value>Vzdálený cíl již existuje.</value>
+  </data>
+  <data name="RemoteProviderDestinationFolder" xml:space="preserve">
+    <value>Cíl je složka.</value>
+  </data>
+  <data name="RemoteProviderDestinationMissing" xml:space="preserve">
+    <value>Vzdálený cíl neexistuje.</value>
+  </data>
+  <data name="RemoteProviderDestinationNotWritable" xml:space="preserve">
+    <value>Cílový stream není zapisovatelný.</value>
+  </data>
+  <data name="RemoteProviderDestinationVersionStale" xml:space="preserve">
+    <value>Verze vzdáleného cíle je zastaralá.</value>
+  </data>
+  <data name="RemoteProviderEntryNotFound" xml:space="preserve">
+    <value>Vzdálená položka nebyla nalezena.</value>
+  </data>
+  <data name="RemoteProviderFileChanged" xml:space="preserve">
+    <value>Vzdálený soubor se během omezeného čtení změnil nebo skončil.</value>
+  </data>
+  <data name="RemoteProviderFileNotFound" xml:space="preserve">
+    <value>Vzdálený soubor nebyl nalezen.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootLink" xml:space="preserve">
+    <value>Kořen vzdáleného souborového systému je symbolický odkaz.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootMissing" xml:space="preserve">
+    <value>Kořen vzdáleného souborového systému nebyl nalezen.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootNotFolder" xml:space="preserve">
+    <value>Kořen vzdáleného souborového systému není složka.</value>
+  </data>
+  <data name="RemoteProviderFolderNotEmpty" xml:space="preserve">
+    <value>Vzdálená složka není prázdná.</value>
+  </data>
+  <data name="RemoteProviderFolderNotFound" xml:space="preserve">
+    <value>Vzdálená složka nebyla nalezena.</value>
+  </data>
+  <data name="RemoteProviderFolderTransfer" xml:space="preserve">
+    <value>Tento poskytovatel nepodporuje přenosy složek.</value>
+  </data>
+  <data name="RemoteProviderInvalidRevision" xml:space="preserve">
+    <value>Server {protocol} vrátil neplatnou revizi metadat.</value>
+  </data>
+  <data name="RemoteProviderLocationIsFolder" xml:space="preserve">
+    <value>Vzdálené umístění je složka.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>Cíl byl potvrzen, ale smazání vzdáleného zdroje bylo zrušeno.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteFailed" xml:space="preserve">
+    <value>Cíl byl potvrzen, ale vzdálený zdroj se nepodařilo smazat.</value>
+  </data>
+  <data name="RemoteProviderNoFileSize" xml:space="preserve">
+    <value>Server {protocol} nenahlásil omezenou velikost souboru.</value>
+  </data>
+  <data name="RemoteProviderNoPermissions" xml:space="preserve">
+    <value>Server {protocol} nenahlásil oprávnění pro tuto položku.</value>
+  </data>
+  <data name="RemoteProviderNoSourceSize" xml:space="preserve">
+    <value>Server {protocol} nenahlásil omezenou velikost zdroje.</value>
+  </data>
+  <data name="RemoteProviderNonFolderExists" xml:space="preserve">
+    <value>V cíli již existuje položka, která není složka.</value>
+  </data>
+  <data name="RemoteProviderNotFolder" xml:space="preserve">
+    <value>Vzdálené umístění není složka.</value>
+  </data>
+  <data name="RemoteProviderOffsetBeyondEnd" xml:space="preserve">
+    <value>Požadovaný posun je za koncem vzdáleného souboru.</value>
+  </data>
+  <data name="RemoteProviderOtherLocation" xml:space="preserve">
+    <value>Umístění nepatří tomuto poskytovateli {protocol}.</value>
+  </data>
+  <data name="RemoteProviderPageTooLarge" xml:space="preserve">
+    <value>Požadovaná stránka seznamu {protocol} je příliš velká.</value>
+  </data>
+  <data name="RemoteProviderPermissionBitsOnly" xml:space="preserve">
+    <value>Souborový systém {protocol} je popsán svými bity oprávnění, nikoli seznamem udělených oprávnění.</value>
+  </data>
+  <data name="RemoteProviderReadLink" xml:space="preserve">
+    <value>Symbolické odkazy nelze číst přes hranici poskytovatele souborů.</value>
+  </data>
+  <data name="RemoteProviderReadSpecial" xml:space="preserve">
+    <value>Speciální vzdálené položky nelze číst přes hranici poskytovatele souborů.</value>
+  </data>
+  <data name="RemoteProviderReadTooLarge" xml:space="preserve">
+    <value>Požadované čtení překračuje limit omezeného čtení poskytovatele.</value>
+  </data>
+  <data name="RemoteProviderRecursiveLink" xml:space="preserve">
+    <value>Rekurzivní mazání se zastavilo na symbolickém odkazu.</value>
+  </data>
+  <data name="RemoteProviderRecursiveSpecial" xml:space="preserve">
+    <value>Rekurzivní mazání se zastavilo na speciální vzdálené položce.</value>
+  </data>
+  <data name="RemoteProviderRecursiveUnsafeName" xml:space="preserve">
+    <value>Vzdálený server vrátil nebezpečný název pro rekurzivní mazání.</value>
+  </data>
+  <data name="RemoteProviderRenameIntoDescendant" xml:space="preserve">
+    <value>Vzdálenou položku nelze přejmenovat do jejího vlastního potomka.</value>
+  </data>
+  <data name="RemoteProviderRenameLink" xml:space="preserve">
+    <value>Symbolický odkaz nelze prostřednictvím tohoto poskytovatele přejmenovat.</value>
+  </data>
+  <data name="RemoteProviderRenameOverFolder" xml:space="preserve">
+    <value>Vzdálenou složku nelze nahradit přejmenováním.</value>
+  </data>
+  <data name="RemoteProviderRenameOverLink" xml:space="preserve">
+    <value>Symbolický odkaz nelze nahradit přejmenováním.</value>
+  </data>
+  <data name="RemoteProviderRenameOverSpecial" xml:space="preserve">
+    <value>Speciální vzdálenou položku nelze nahradit přejmenováním.</value>
+  </data>
+  <data name="RemoteProviderRenameSame" xml:space="preserve">
+    <value>Zdroj a cíl vzdáleného přejmenování mohou označovat stejnou položku.</value>
+  </data>
+  <data name="RemoteProviderRenameSpecial" xml:space="preserve">
+    <value>Speciální vzdálenou položku nelze prostřednictvím tohoto poskytovatele přejmenovat.</value>
+  </data>
+  <data name="RemoteProviderRenamedEntryMissing" xml:space="preserve">
+    <value>Vzdálený server nezpřístupnil přejmenovanou položku.</value>
+  </data>
+  <data name="RemoteProviderRootCreate" xml:space="preserve">
+    <value>Nakonfigurovaný vzdálený kořen nelze vytvořit ani nahradit.</value>
+  </data>
+  <data name="RemoteProviderRootDelete" xml:space="preserve">
+    <value>Nakonfigurovaný vzdálený kořen nelze smazat.</value>
+  </data>
+  <data name="RemoteProviderRootMissing" xml:space="preserve">
+    <value>Nakonfigurovaný vzdálený kořen nebyl nalezen.</value>
+  </data>
+  <data name="RemoteProviderRootRename" xml:space="preserve">
+    <value>Nakonfigurovaný vzdálený kořen nelze přejmenovat ani nahradit.</value>
+  </data>
+  <data name="RemoteProviderRootReplaceFile" xml:space="preserve">
+    <value>Nakonfigurovaný vzdálený kořen nelze nahradit souborem.</value>
+  </data>
+  <data name="RemoteProviderSnapshotLimit" xml:space="preserve">
+    <value>Vzdálená složka překračuje limit omezeného snímku {entries} položek nebo {bytes} bajtů názvu v UTF-8.</value>
+  </data>
+  <data name="RemoteProviderSourceChanged" xml:space="preserve">
+    <value>Vzdálený zdroj se změnil před potvrzením cíle.</value>
+  </data>
+  <data name="RemoteProviderSourceNotFound" xml:space="preserve">
+    <value>Vzdálený zdroj nebyl nalezen.</value>
+  </data>
+  <data name="RemoteProviderSourceNotReadable" xml:space="preserve">
+    <value>Zdrojový stream není čitelný.</value>
+  </data>
+  <data name="RemoteProviderStreamEnded" xml:space="preserve">
+    <value>Stream {protocol} skončil před deklarovaným počtem bajtů.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLink" xml:space="preserve">
+    <value>Symbolický odkaz nelze nahradit přenosem.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLinkStream" xml:space="preserve">
+    <value>Symbolický odkaz nelze nahradit přenosem.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecial" xml:space="preserve">
+    <value>Speciální vzdálenou položku nelze nahradit přenosem.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecialStream" xml:space="preserve">
+    <value>Speciální vzdálenou položku nelze nahradit přenosem.</value>
+  </data>
+  <data name="RemoteProviderTransferRoot" xml:space="preserve">
+    <value>Nakonfigurovaný vzdálený kořen nelze přenést ani nahradit.</value>
+  </data>
+  <data name="RemoteProviderTransferSame" xml:space="preserve">
+    <value>Zdroj a cíl vzdáleného přenosu musí být odlišné cesty.</value>
+  </data>
+  <data name="RemoteProviderTransportFailed" xml:space="preserve">
+    <value>Transport {protocol} selhal.</value>
+  </data>
+  <data name="RemoteProviderUnrepresentableName" xml:space="preserve">
+    <value>Server {protocol} vrátil nereprezentovatelný název souboru.</value>
+  </data>
+  <data name="RemoteProviderUnsafeName" xml:space="preserve">
+    <value>Server {protocol} vrátil nebezpečný název souboru.</value>
+  </data>
+  <data name="RemoteProviderUnsupportedName" xml:space="preserve">
+    <value>Cesta obsahuje název, který tento poskytovatel {protocol} nepodporuje.</value>
+  </data>
+  <data name="RemoteProviderVersionStale" xml:space="preserve">
+    <value>Verze vzdáleného umístění je zastaralá.</value>
+  </data>
+  <data name="RemoteProviderVersionedDestination" xml:space="preserve">
+    <value>Verzovaný cíl vyžaduje stejnou vstupní podmínku shody verze.</value>
+  </data>
+  <data name="RemoteProviderWriteOverLink" xml:space="preserve">
+    <value>Symbolický odkaz nelze nahradit zápisem.</value>
+  </data>
+  <data name="RemoteProviderWriteOverSpecial" xml:space="preserve">
+    <value>Speciální vzdálenou položku nelze nahradit zápisem.</value>
+  </data>
+  <data name="RemoteRootRequired" xml:space="preserve">
+    <value>Vzdálený kořen je povinný.</value>
+  </data>
+  <data name="RemoteServiceBadRequest" xml:space="preserve">
+    <value>{service, select, s3 {Služba S3 nepřijala toto umístění nebo požadavek.} other {Server WebDAV nepřijal toto umístění nebo požadavek.}}</value>
+  </data>
+  <data name="RemoteServiceBusy" xml:space="preserve">
+    <value>{service, select, s3 {Služba S3 je zaneprázdněná a požádala aplikaci Asura o posečkání.} other {Server WebDAV je zaneprázdněný a požádal aplikaci Asura o posečkání.}}</value>
+  </data>
+  <data name="RemoteServiceClosedEarly" xml:space="preserve">
+    <value>{service, select, s3 {Připojení ke službě S3 bylo ukončeno před dokončením přenosu.} other {Připojení k serveru WebDAV bylo ukončeno před dokončením přenosu.}}</value>
+  </data>
+  <data name="RemoteServiceConflict" xml:space="preserve">
+    <value>{service, select, s3 {Služba S3 nemohla změnu provést, protože se ve stejnou dobu změnilo něco jiného nebo chybí nadřazená složka.} other {Server WebDAV nemohl změnu provést, protože se ve stejnou dobu změnilo něco jiného nebo chybí nadřazená složka.}}</value>
+  </data>
+  <data name="RemoteServiceFailed" xml:space="preserve">
+    <value>{service, select, s3 {Služba S3 nemohla dokončit požadavek.} other {Server WebDAV nemohl dokončit požadavek.}}</value>
+  </data>
+  <data name="RemoteServiceForbidden" xml:space="preserve">
+    <value>{service, select, s3 {Služba S3 tuto akci pro tento účet nepovoluje.} other {Server WebDAV tuto akci pro tento účet nepovoluje.}}</value>
+  </data>
+  <data name="RemoteServiceInterrupted" xml:space="preserve">
+    <value>{service, select, s3 {Připojení ke službě S3 bylo přerušeno.} other {Připojení k serveru WebDAV bylo přerušeno.}}</value>
+  </data>
+  <data name="RemoteServiceItemChanged" xml:space="preserve">
+    <value>{service, select, s3 {Položka se ve službě S3 změnila od posledního čtení aplikací Asura.} other {Položka se na serveru WebDAV změnila od posledního čtení aplikací Asura.}}</value>
+  </data>
+  <data name="RemoteServiceItemGone" xml:space="preserve">
+    <value>{service, select, s3 {Položka už ve službě S3 není.} other {Položka už na serveru WebDAV není.}}</value>
+  </data>
+  <data name="RemoteServiceItemLocked" xml:space="preserve">
+    <value>{service, select, s3 {Položka je ve službě S3 uzamčena.} other {Položka je na serveru WebDAV uzamčena.}}</value>
+  </data>
+  <data name="RemoteServiceNameExists" xml:space="preserve">
+    <value>{service, select, s3 {Položka s tímto názvem již ve službě S3 existuje.} other {Položka s tímto názvem již na serveru WebDAV existuje.}}</value>
+  </data>
+  <data name="RemoteServicePartial" xml:space="preserve">
+    <value>{service, select, s3 {Služba S3 dokončila pouze část změny.} other {Server WebDAV dokončil pouze část změny.}}</value>
+  </data>
+  <data name="RemoteServiceRangeUnavailable" xml:space="preserve">
+    <value>{service, select, s3 {Služba S3 nemohla tuto část souboru vrátit.} other {Server WebDAV nemohl tuto část souboru vrátit.}}</value>
+  </data>
+  <data name="RemoteServiceServerError" xml:space="preserve">
+    <value>{service, select, s3 {U služby S3 došlo k problému a nemohla požadavek dokončit.} other {Na serveru WebDAV došlo k problému a nemohl požadavek dokončit.}}</value>
+  </data>
+  <data name="RemoteServiceSignInRejected" xml:space="preserve">
+    <value>{service, select, s3 {Služba S3 nepřijala přihlašovací údaje.} other {Server WebDAV nepřijal přihlašovací údaje.}}</value>
+  </data>
+  <data name="RemoteServiceStorageFull" xml:space="preserve">
+    <value>{service, select, s3 {Služba S3 nemá volné místo v úložišti.} other {Server WebDAV nemá volné místo v úložišti.}}</value>
+  </data>
+  <data name="RemoteServiceTimedOut" xml:space="preserve">
+    <value>{service, select, s3 {Služba S3 neodpověděla včas.} other {Server WebDAV neodpověděl včas.}}</value>
+  </data>
+  <data name="RemoteServiceUnreachable" xml:space="preserve">
+    <value>{service, select, s3 {Aplikaci Asura se nepodařilo spojit se službou S3.} other {Aplikaci Asura se nepodařilo spojit se serverem WebDAV.}}</value>
+  </data>
+  <data name="RemoteServiceUnreadableReply" xml:space="preserve">
+    <value>{service, select, s3 {Služba S3 odeslala odpověď, kterou Asura nedokázala přečíst.} other {Server WebDAV odeslal odpověď, kterou Asura nedokázala přečíst.}}</value>
+  </data>
+  <data name="RemoteServiceUnsupported" xml:space="preserve">
+    <value>{service, select, s3 {Služba S3 tuto akci nepodporuje.} other {Server WebDAV tuto akci nepodporuje.}}</value>
+  </data>
+  <data name="RenameTitle" xml:space="preserve">
+    <value>Přejmenovat položku</value>
+  </data>
+  <data name="ReplaceTrustedKey" xml:space="preserve">
+    <value>Nahradit důvěryhodný klíč…</value>
+  </data>
+  <data name="ReplacingHostKey" xml:space="preserve">
+    <value>Nahrazování přesného zkontrolovaného klíče hostitele…</value>
+  </data>
+  <data name="ResizeNameSizeColumnsName" xml:space="preserve">
+    <value>Změnit šířku sloupců názvu a velikosti souboru</value>
+  </data>
+  <data name="ResizePreviewName" xml:space="preserve">
+    <value>Změnit velikost náhledu souboru</value>
+  </data>
+  <data name="ResizeSizeModifiedColumnsName" xml:space="preserve">
+    <value>Změnit šířku sloupců velikosti souboru a data změny</value>
+  </data>
+  <data name="RestoreNameTaken" xml:space="preserve">
+    <value>Položka s názvem „{name}“ již v této složce existuje.</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# výsledek} few {# výsledky} other {# výsledků}}</value>
+  </data>
+  <data name="ResultCountAtLeast" xml:space="preserve">
+    <value>{count, plural, one {#+ výsledek} few {#+ výsledky} other {#+ výsledků}}</value>
+  </data>
+  <data name="RetryLocationName" xml:space="preserve">
+    <value>Zkusit znovu načíst toto umístění</value>
+  </data>
+  <data name="S3ProviderBucketRoot" xml:space="preserve">
+    <value>Kořen bucketu S3 není objekt.</value>
+  </data>
+  <data name="S3ProviderCanceled" xml:space="preserve">
+    <value>Operace S3 byla zrušena.</value>
+  </data>
+  <data name="S3ProviderContinuationInvalid" xml:space="preserve">
+    <value>Pokračovací token S3 je pro tento prefix neplatný.</value>
+  </data>
+  <data name="S3ProviderCopySame" xml:space="preserve">
+    <value>Zdroj a cíl kopírování S3 mají stejný klíč objektu.</value>
+  </data>
+  <data name="S3ProviderDeleteExists" xml:space="preserve">
+    <value>Objekt S3 existuje, ale odstranění vyžadovalo, aby neexistoval.</value>
+  </data>
+  <data name="S3ProviderGrantsOnly" xml:space="preserve">
+    <value>Objektové úložiště je popsáno tím, komu jsou jaká práva udělena, nikoli bity oprávnění.</value>
+  </data>
+  <data name="S3ProviderInvalidETag" xml:space="preserve">
+    <value>Služba S3 vrátila neplatný nebo chybějící ETag.</value>
+  </data>
+  <data name="S3ProviderKeyEncoding" xml:space="preserve">
+    <value>Klíč objektu S3 musí být platný text Unicode s přesnou reprezentací v UTF-8.</value>
+  </data>
+  <data name="S3ProviderKeyLength" xml:space="preserve">
+    <value>Klíč objektu S3 musí obsahovat 1 až 1 024 bajtů v UTF-8.</value>
+  </data>
+  <data name="S3ProviderKeyNotPrefix" xml:space="preserve">
+    <value>Přesný klíč objektu S3 není procházitelný prefix.</value>
+  </data>
+  <data name="S3ProviderNoFolders" xml:space="preserve">
+    <value>Buckety S3 nepodporují vytváření složek.</value>
+  </data>
+  <data name="S3ProviderNoMove" xml:space="preserve">
+    <value>S3 nepodporuje přímé přesuny, protože operace zkopírovat-a-smazat může dokončit jen jednu stranu.</value>
+  </data>
+  <data name="S3ProviderNoPrefixCopy" xml:space="preserve">
+    <value>Kopírování prefixů S3 není podporováno.</value>
+  </data>
+  <data name="S3ProviderNoPrefixDelete" xml:space="preserve">
+    <value>Smazání prefixu S3 by vyžadovalo neomezenou operaci nad více objekty.</value>
+  </data>
+  <data name="S3ProviderNoRename" xml:space="preserve">
+    <value>Přenositelné přejmenování v S3 není napříč službami kompatibilními se S3 k dispozici.</value>
+  </data>
+  <data name="S3ProviderObjectChanged" xml:space="preserve">
+    <value>Objekt S3 se změnil před načtením požadovaného rozsahu.</value>
+  </data>
+  <data name="S3ProviderOtherLocation" xml:space="preserve">
+    <value>Umístění patří jinému profilu S3 nebo autoritě bucketu.</value>
+  </data>
+  <data name="S3ProviderPageTooLarge" xml:space="preserve">
+    <value>Požadovaná stránka seznamu S3 je příliš velká.</value>
+  </data>
+  <data name="S3ProviderPrefixEmpty" xml:space="preserve">
+    <value>Prefix S3 neobsahuje žádné objekty.</value>
+  </data>
+  <data name="S3ProviderPrefixVersionInvalid" xml:space="preserve">
+    <value>Verze umístění prefixu S3 je neplatná.</value>
+  </data>
+  <data name="S3ProviderRangeEnded" xml:space="preserve">
+    <value>Odpověď rozsahu S3 skončila před přijetím všech deklarovaných bajtů.</value>
+  </data>
+  <data name="S3ProviderReadOffset" xml:space="preserve">
+    <value>Požadovaný posun čtení je za koncem objektu S3.</value>
+  </data>
+  <data name="S3ProviderReadPrefix" xml:space="preserve">
+    <value>Prefix S3 nelze číst jako objekt.</value>
+  </data>
+  <data name="S3ProviderReadTooLarge" xml:space="preserve">
+    <value>Požadované čtení překračuje limit omezeného čtení poskytovatele.</value>
+  </data>
+  <data name="S3ProviderRepeatedToken" xml:space="preserve">
+    <value>Služba S3 při výpisu tohoto prefixu zopakovala pokračovací token.</value>
+  </data>
+  <data name="S3ProviderTooLarge" xml:space="preserve">
+    <value>Služba S3 nepřijala požadavek, protože položka je příliš velká nebo požadavek překračuje limit služby.</value>
+  </data>
+  <data name="S3ProviderTooManyEntries" xml:space="preserve">
+    <value>Služba S3 vrátila více položek, než bylo požadováno.</value>
+  </data>
+  <data name="S3ProviderTruncatedList" xml:space="preserve">
+    <value>Služba S3 zkrátila odpověď výpisu bez pokračovacího tokenu.</value>
+  </data>
+  <data name="S3ProviderUploadIncomplete" xml:space="preserve">
+    <value>Transport S3 nezpracoval deklarovaný obsah objektu.</value>
+  </data>
+  <data name="S3ProviderVersionStale" xml:space="preserve">
+    <value>Požadovaná verze objektu S3 je zastaralá.</value>
+  </data>
+  <data name="SavedProviderNotAvailableNow" xml:space="preserve">
+    <value>Poskytovatel souborů tohoto panelu není momentálně k dispozici.</value>
+  </data>
+  <data name="SavedProviderUnavailable" xml:space="preserve">
+    <value>Uložený poskytovatel souborů není k dispozici</value>
+  </data>
+  <data name="SavedProviderUnavailableDetail" xml:space="preserve">
+    <value>Poskytovatel souborů tohoto panelu není k dispozici. Vyberte pro uloženou obrazovku jiného poskytovatele souborů v Nastavení, nebo zkontrolujte nastavení poskytovatele souborů.</value>
+  </data>
+  <data name="SavedStartupLocationInvalid" xml:space="preserve">
+    <value>Uložené počáteční umístění je neplatné</value>
+  </data>
+  <data name="SavedStartupLocationInvalidDetail" xml:space="preserve">
+    <value>Počáteční složka tohoto panelu u jeho poskytovatele souborů neexistuje. Vyberte pro uloženou obrazovku jinou počáteční složku v Nastavení a poté ji znovu otevřete.</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>Poskytovatel souborů při prohledávání tohoto umístění neočekávaně selhal.</value>
+  </data>
+  <data name="SearchLocationName" xml:space="preserve">
+    <value>Prohledat toto umístění</value>
+  </data>
+  <data name="SearchResultCount" xml:space="preserve">
+    <value>{count, plural, one {# výsledek hledání} few {# výsledky hledání} other {# výsledků hledání}}</value>
+  </data>
+  <data name="SearchResultsFound" xml:space="preserve">
+    <value>{count, plural, one {Nalezen # výsledek hledání…} few {Nalezeny # výsledky hledání…} other {Nalezeno # výsledků hledání…}}</value>
+  </data>
+  <data name="SearchWatermark" xml:space="preserve">
+    <value>Hledat</value>
+  </data>
+  <data name="SelectFileToPreview" xml:space="preserve">
+    <value>Vyberte soubor pro zobrazení jeho náhledu.</value>
+  </data>
+  <data name="SelectItemToDownload" xml:space="preserve">
+    <value>Vyberte soubor nebo složku ke stažení.</value>
+  </data>
+  <data name="SelectedFileGone" xml:space="preserve">
+    <value>Vybraný soubor již neexistuje. Vyberte jej znovu.</value>
+  </data>
+  <data name="SelectionOutsideComputer" xml:space="preserve">
+    <value>Výběr obsahuje položku mimo soubory tohoto počítače.</value>
+  </data>
+  <data name="ServiceUriAbsolute" xml:space="preserve">
+    <value>URI služby musí být absolutní URI.</value>
+  </data>
+  <data name="ServiceUriRequired" xml:space="preserve">
+    <value>URI služby je povinné.</value>
+  </data>
+  <data name="SftpEndpoint" xml:space="preserve">
+    <value>Připojení SSH {connection} · {root}</value>
+  </data>
+  <data name="SftpSessionAdapterFailed" xml:space="preserve">
+    <value>Adaptér SFTP selhal.</value>
+  </data>
+  <data name="SftpSessionAuthenticationFailed" xml:space="preserve">
+    <value>Ověření SFTP selhalo.</value>
+  </data>
+  <data name="SftpSessionConnectionFailed" xml:space="preserve">
+    <value>Připojení SFTP selhalo.</value>
+  </data>
+  <data name="SftpSessionCredentialUnresolved" xml:space="preserve">
+    <value>Nepodařilo se získat přihlašovací údaj SFTP.</value>
+  </data>
+  <data name="SftpSessionDenied" xml:space="preserve">
+    <value>Server SFTP operaci odepřel.</value>
+  </data>
+  <data name="SftpSessionHostKeyChanged" xml:space="preserve">
+    <value>Klíč hostitele serveru SFTP se změnil. Před opětovným připojením zkontrolujte poskytovatele SFTP.</value>
+  </data>
+  <data name="SftpSessionHostKeyStoreInvalid" xml:space="preserve">
+    <value>Úložiště důvěryhodných klíčů hostitelů SSH je nedostupné nebo poškozené.</value>
+  </data>
+  <data name="SftpSessionHostKeyUntrusted" xml:space="preserve">
+    <value>Klíč hostitele serveru SFTP není důvěryhodný. Před opětovným připojením zkontrolujte poskytovatele SFTP.</value>
+  </data>
+  <data name="SftpSessionIsFolder" xml:space="preserve">
+    <value>Tato položka je složka.</value>
+  </data>
+  <data name="SftpSessionNetworkFailed" xml:space="preserve">
+    <value>Síťové připojení SFTP selhalo.</value>
+  </data>
+  <data name="SftpSessionNoIdentity" xml:space="preserve">
+    <value>Sdílený transport připojení nemá k dispozici žádnou identitu SSH.</value>
+  </data>
+  <data name="SftpSessionNotFolder" xml:space="preserve">
+    <value>Tato položka není složka.</value>
+  </data>
+  <data name="SftpSessionPathNotFound" xml:space="preserve">
+    <value>Cesta SFTP nebyla nalezena.</value>
+  </data>
+  <data name="SftpSessionRejected" xml:space="preserve">
+    <value>Server SFTP operaci odmítl.</value>
+  </data>
+  <data name="SftpSessionStreamFailed" xml:space="preserve">
+    <value>Stream SFTP selhal.</value>
+  </data>
+  <data name="SftpSessionTimedOut" xml:space="preserve">
+    <value>Časový limit operace SFTP vypršel.</value>
+  </data>
+  <data name="SftpSessionTooManyItems" xml:space="preserve">
+    <value>Složka obsahuje příliš mnoho položek na to, aby je Asura mohla zkontrolovat.</value>
+  </data>
+  <data name="SftpSessionUnsupported" xml:space="preserve">
+    <value>Server SFTP tuto operaci nepodporuje.</value>
+  </data>
+  <data name="SftpSessionUsernameRequired" xml:space="preserve">
+    <value>Profil SSH vyžaduje pro SFTP explicitní uživatelské jméno.</value>
+  </data>
+  <data name="ShowHiddenFiles" xml:space="preserve">
+    <value>Zobrazit skryté soubory</value>
+  </data>
+  <data name="ShownOfTotal" xml:space="preserve">
+    <value>{shown, number} z {total}</value>
+  </data>
+  <data name="SmbServerRequired" xml:space="preserve">
+    <value>Server SMB je povinný.</value>
+  </data>
+  <data name="SmbSessionAdapterFailed" xml:space="preserve">
+    <value>Adaptér SMB selhal.</value>
+  </data>
+  <data name="SmbSessionAuthenticationRejected" xml:space="preserve">
+    <value>Server SMB odmítl ověření.</value>
+  </data>
+  <data name="SmbSessionCredentialUnavailable" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo získat přihlašovací údaje pro toto připojení SMB.</value>
+  </data>
+  <data name="SmbSessionExtraBytes" xml:space="preserve">
+    <value>Server SMB vrátil více bajtů, než bylo požadováno.</value>
+  </data>
+  <data name="SmbSessionInvalidTransferSize" xml:space="preserve">
+    <value>Server SMB vyjednal neplatnou velikost přenosu.</value>
+  </data>
+  <data name="SmbSessionInvalidWriteLength" xml:space="preserve">
+    <value>Server SMB nahlásil neplatnou délku zápisu.</value>
+  </data>
+  <data name="SmbSessionNetworkFailed" xml:space="preserve">
+    <value>Síťové připojení SMB selhalo.</value>
+  </data>
+  <data name="SmbSessionOpenFailed" xml:space="preserve">
+    <value>Adaptéru SMB se nepodařilo otevřít relaci.</value>
+  </data>
+  <data name="SmbSessionPasswordEncoding" xml:space="preserve">
+    <value>Heslo SMB musí být uloženo jako platný text v kódování UTF-8.</value>
+  </data>
+  <data name="SmbSessionPathInvalid" xml:space="preserve">
+    <value>Cesta SMB je neplatná.</value>
+  </data>
+  <data name="SmbSessionPathTooLong" xml:space="preserve">
+    <value>Cesta SMB překračuje podporovanou délku.</value>
+  </data>
+  <data name="SmbSessionTransportFailed" xml:space="preserve">
+    <value>Transport SMB selhal.</value>
+  </data>
+  <data name="SmbSessionUnavailable" xml:space="preserve">
+    <value>Připojení SMB již není k dispozici.</value>
+  </data>
+  <data name="SmbSessionUnreachable" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo spojit se serverem SMB.</value>
+  </data>
+  <data name="SmbSessionUnsupportedIdentity" xml:space="preserve">
+    <value>Server SMB vrátil nepodporovanou identitu položky.</value>
+  </data>
+  <data name="SmbSessionUnsupportedMetadata" xml:space="preserve">
+    <value>Server SMB vrátil nepodporovaná metadata.</value>
+  </data>
+  <data name="SmbSessionUnsupportedName" xml:space="preserve">
+    <value>Cesta SMB obsahuje nepodporovaný název.</value>
+  </data>
+  <data name="SmbShareRequired" xml:space="preserve">
+    <value>Sdílená složka SMB je povinná.</value>
+  </data>
+  <data name="SmbUsernameRequired" xml:space="preserve">
+    <value>Uživatelské jméno SMB je povinné.</value>
+  </data>
+  <data name="SortAndViewOptionsTooltip" xml:space="preserve">
+    <value>Možnosti řazení a zobrazení</value>
+  </data>
+  <data name="SortByLabel" xml:space="preserve">
+    <value>Seřadit podle</value>
+  </data>
+  <data name="SortByModifiedName" xml:space="preserve">
+    <value>Seřadit soubory podle data změny</value>
+  </data>
+  <data name="SortByNameName" xml:space="preserve">
+    <value>Seřadit soubory podle názvu</value>
+  </data>
+  <data name="SortBySizeName" xml:space="preserve">
+    <value>Seřadit soubory podle velikosti</value>
+  </data>
+  <data name="SortDirectionName" xml:space="preserve">
+    <value>Směr řazení souborů</value>
+  </data>
+  <data name="SortFieldName" xml:space="preserve">
+    <value>Pole řazení souborů</value>
+  </data>
+  <data name="SortOrderLabel" xml:space="preserve">
+    <value>Pořadí</value>
+  </data>
+  <data name="SortedAscending" xml:space="preserve">
+    <value>Seřazeno vzestupně</value>
+  </data>
+  <data name="SortedDescending" xml:space="preserve">
+    <value>Seřazeno sestupně</value>
+  </data>
+  <data name="SshAgentUnavailable" xml:space="preserve">
+    <value>Systémový SSH agent není k dispozici.</value>
+  </data>
+  <data name="SshBridgeAuthenticationFailed" xml:space="preserve">
+    <value>Sdílenému transportu připojení se nepodařilo toto připojení SSH ověřit.</value>
+  </data>
+  <data name="SshBridgeHostKeyChanged" xml:space="preserve">
+    <value>Klíč hostitele serveru SSH se změnil.</value>
+  </data>
+  <data name="SshBridgeHostKeyUntrusted" xml:space="preserve">
+    <value>Klíč hostitele serveru SSH není důvěryhodný.</value>
+  </data>
+  <data name="SshBridgeUnavailable" xml:space="preserve">
+    <value>Sdílený transport připojení SSH není k dispozici.</value>
+  </data>
+  <data name="SshBridgeUnreachable" xml:space="preserve">
+    <value>Sdílenému transportu připojení se nepodařilo spojit se serverem SSH.</value>
+  </data>
+  <data name="TestingLocation" xml:space="preserve">
+    <value>Testování umístění souborů</value>
+  </data>
+  <data name="TestingLocationDetail" xml:space="preserve">
+    <value>Připojování a výpis počáteční složky…</value>
+  </data>
+  <data name="TogglePreviewName" xml:space="preserve">
+    <value>Zobrazit nebo skrýt náhled souboru</value>
+  </data>
+  <data name="TogglePreviewTooltip" xml:space="preserve">
+    <value>Zobrazit nebo skrýt náhled</value>
+  </data>
+  <data name="TrackedFileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Žádné sledované soubory} one {# sledovaný soubor} few {# sledované soubory} other {# sledovaných souborů}}</value>
+  </data>
+  <data name="TransferCompletedNotification" xml:space="preserve">
+    <value>Přenos souboru dokončen</value>
+  </data>
+  <data name="TransferConflictLabel" xml:space="preserve">
+    <value>Když cíl existuje</value>
+  </data>
+  <data name="TransferCount" xml:space="preserve">
+    <value>{count, plural, one {# přenos} few {# přenosy} other {# přenosů}}</value>
+  </data>
+  <data name="TransferDestinationLocationHint" xml:space="preserve">
+    <value>Asura tuto hodnotu čte jako umístění v cíli, nikdy jako součást příkazu.</value>
+  </data>
+  <data name="TransferDestinationLocationLabel" xml:space="preserve">
+    <value>Cílové umístění</value>
+  </data>
+  <data name="TransferDestinationProviderLabel" xml:space="preserve">
+    <value>Cílový poskytovatel</value>
+  </data>
+  <data name="TransferDialogSubtitle" xml:space="preserve">
+    <value>Zkontrolujte a spravujte přenosy souborů.</value>
+  </data>
+  <data name="TransferDialogTitle" xml:space="preserve">
+    <value>Zařadit přenos souboru do fronty</value>
+  </data>
+  <data name="TransferDropTargetName" xml:space="preserve">
+    <value>Cíl přetažení pro přenos souborů</value>
+  </data>
+  <data name="TransferFailedNotification" xml:space="preserve">
+    <value>Přenos souboru selhal</value>
+  </data>
+  <data name="TransferInProgress" xml:space="preserve">
+    <value>Probíhá přenos</value>
+  </data>
+  <data name="TransferOperationCopy" xml:space="preserve">
+    <value>Kopírovat</value>
+  </data>
+  <data name="TransferOperationLabel" xml:space="preserve">
+    <value>Operace</value>
+  </data>
+  <data name="TransferOperationMove" xml:space="preserve">
+    <value>Přesunout</value>
+  </data>
+  <data name="TransferProgress" xml:space="preserve">
+    <value>Přenos · {percent}</value>
+  </data>
+  <data name="TransferQueueAlreadyFinished" xml:space="preserve">
+    <value>Tento přenos již skončil.</value>
+  </data>
+  <data name="TransferQueueCanceled" xml:space="preserve">
+    <value>Přenos byl zrušen.</value>
+  </data>
+  <data name="TransferQueueDestinationFailed" xml:space="preserve">
+    <value>Cílový stream selhal před dokončením přenosu.</value>
+  </data>
+  <data name="TransferQueueFolderTooLarge" xml:space="preserve">
+    <value>Složka obsahuje příliš mnoho položek pro jeden přenos ve frontě.</value>
+  </data>
+  <data name="TransferQueueFolderUnsupported" xml:space="preserve">
+    <value>Přenos složky vyžaduje výpis a čtení ve zdroji a dále vytváření složek a streamovaný zápis v cíli.</value>
+  </data>
+  <data name="TransferQueueIncompatible" xml:space="preserve">
+    <value>Asura nemůže přenášet soubory mezi těmito dvěma umístěními.</value>
+  </data>
+  <data name="TransferQueueIntoDescendant" xml:space="preserve">
+    <value>Složku nelze přenést do jedné z jejích vlastních podsložek.</value>
+  </data>
+  <data name="TransferQueueKeepBothExhausted" xml:space="preserve">
+    <value>Nepodařilo se najít volný název pro zachování obou položek.</value>
+  </data>
+  <data name="TransferQueueKeepBothUnavailable" xml:space="preserve">
+    <value>Tento cíl nedokáže vygenerovat bezpečný název pro zachování obou položek.</value>
+  </data>
+  <data name="TransferQueueNameless" xml:space="preserve">
+    <value>Položka v této složce nemá přenositelný název.</value>
+  </data>
+  <data name="TransferQueueNoLongerActive" xml:space="preserve">
+    <value>Požadovaný přenos již není aktivní.</value>
+  </data>
+  <data name="TransferQueueNotInQueue" xml:space="preserve">
+    <value>Požadovaný přenos již není ve frontě.</value>
+  </data>
+  <data name="TransferQueueNotRetryable" xml:space="preserve">
+    <value>Opakovat lze pouze neúspěšné nebo zrušené přenosy.</value>
+  </data>
+  <data name="TransferQueueOperationCanceled" xml:space="preserve">
+    <value>Operace se souborem byla zrušena.</value>
+  </data>
+  <data name="TransferQueueSizeMissing" xml:space="preserve">
+    <value>Zdrojové umístění nenahlásilo velikost souboru, takže jej Asura nemůže přenést.</value>
+  </data>
+  <data name="TransferQueueSizeRequired" xml:space="preserve">
+    <value>Mezi těmito umístěními může Asura přenášet pouze soubory, jejichž velikost je známá.</value>
+  </data>
+  <data name="TransferQueueSourceEnded" xml:space="preserve">
+    <value>Zdrojový stream skončil před nahlášenou velikostí souboru.</value>
+  </data>
+  <data name="TransferQueueSourceFailed" xml:space="preserve">
+    <value>Zdrojový stream selhal před dokončením přenosu.</value>
+  </data>
+  <data name="TransferQueueSourceFolderNotDeleted" xml:space="preserve">
+    <value>Cíl byl zapsán, ale zdrojovou složku se nepodařilo bezpečně smazat.</value>
+  </data>
+  <data name="TransferQueueSourceNotDeleted" xml:space="preserve">
+    <value>Cíl byl zapsán, ale zdroj se nepodařilo bezpečně smazat.</value>
+  </data>
+  <data name="TransferQueueSpecialEntries" xml:space="preserve">
+    <value>Přenos složek podporuje pouze běžné soubory a složky.</value>
+  </data>
+  <data name="TransferQueueUnavailable" xml:space="preserve">
+    <value>Fronta přenosů není k dispozici.</value>
+  </data>
+  <data name="TransferQueueUnexpected" xml:space="preserve">
+    <value>Přenos se zastavil kvůli neočekávanému problému.</value>
+  </data>
+  <data name="TransferQueueUnsupported" xml:space="preserve">
+    <value>Toto umístění tento přenos nepodporuje.</value>
+  </data>
+  <data name="TransferQueued" xml:space="preserve">
+    <value>Přenos zařazen do fronty</value>
+  </data>
+  <data name="TransferSkippedExists" xml:space="preserve">
+    <value>Přenos přeskočen, protože cíl již existuje</value>
+  </data>
+  <data name="TransferSourceHeading" xml:space="preserve">
+    <value>Zdroj</value>
+  </data>
+  <data name="TransferStageCanceled" xml:space="preserve">
+    <value>Zrušeno</value>
+  </data>
+  <data name="TransferStageCanceling" xml:space="preserve">
+    <value>Rušení</value>
+  </data>
+  <data name="TransferStageCompleted" xml:space="preserve">
+    <value>Dokončeno</value>
+  </data>
+  <data name="TransferStageCreatingFolders" xml:space="preserve">
+    <value>Vytváření složek</value>
+  </data>
+  <data name="TransferStageDeletingSource" xml:space="preserve">
+    <value>Mazání zdroje</value>
+  </data>
+  <data name="TransferStageFailed" xml:space="preserve">
+    <value>Selhalo</value>
+  </data>
+  <data name="TransferStageFinishing" xml:space="preserve">
+    <value>Dokončování</value>
+  </data>
+  <data name="TransferStagePreparing" xml:space="preserve">
+    <value>Příprava přenosu</value>
+  </data>
+  <data name="TransferStageQueued" xml:space="preserve">
+    <value>Ve frontě</value>
+  </data>
+  <data name="TransferStageReading" xml:space="preserve">
+    <value>Čtení zdroje</value>
+  </data>
+  <data name="TransferStageSkipped" xml:space="preserve">
+    <value>Existující cíl přeskočen</value>
+  </data>
+  <data name="TransferStageWriting" xml:space="preserve">
+    <value>Zápis do cíle</value>
+  </data>
+  <data name="TransferStateDone" xml:space="preserve">
+    <value>Hotovo</value>
+  </data>
+  <data name="TransferStateFailed" xml:space="preserve">
+    <value>Selhalo</value>
+  </data>
+  <data name="TransferStateQueued" xml:space="preserve">
+    <value>Ve frontě</value>
+  </data>
+  <data name="TransferStateRunning" xml:space="preserve">
+    <value>Probíhá</value>
+  </data>
+  <data name="TransferStateSkipped" xml:space="preserve">
+    <value>Přeskočeno</value>
+  </data>
+  <data name="TransferredBytes" xml:space="preserve">
+    <value>{transferred, plural, one {# bajt} few {# bajty} other {# bajtů}}</value>
+  </data>
+  <data name="TransferredOfTotal" xml:space="preserve">
+    <value>{transferred, number} / {total, plural, one {# bajt} few {# bajty} other {# bajtů}}</value>
+  </data>
+  <data name="TransfersActive" xml:space="preserve">
+    <value>{count, plural, one {Probíhá # přenos souboru.} few {Probíhají # přenosy souborů.} other {Probíhá # přenosů souborů.}}</value>
+  </data>
+  <data name="TransfersComplete" xml:space="preserve">
+    <value>Přenosy dokončeny</value>
+  </data>
+  <data name="TransfersFailed" xml:space="preserve">
+    <value>{count, plural, one {# přenos selhal} few {# přenosy selhaly} other {# přenosů selhalo}}</value>
+  </data>
+  <data name="TrashFolderAction" xml:space="preserve">
+    <value>Nastavte složku Koše jako svou a soukromou a zkuste to znovu. Obvykle se nachází v .local/share ve vaší domovské složce.</value>
+  </data>
+  <data name="TrashLostItem" xml:space="preserve">
+    <value>Koš nevrátil informaci, kam byla položka „{name}“ přesunuta.</value>
+  </data>
+  <data name="TrashMoveFailed" xml:space="preserve">
+    <value>Položku „{name}“ se nepodařilo přesunout do Koše. Zkuste to znovu.</value>
+  </data>
+  <data name="TrashNoFreeName" xml:space="preserve">
+    <value>V Koši není žádný volný název pro „{name}“.</value>
+  </data>
+  <data name="TrashOtherDisk" xml:space="preserve">
+    <value>Položka „{name}“ je na jiném disku než Koš, takže nebyla přesunuta. Místo toho ji smažte.</value>
+  </data>
+  <data name="TrashOwnedByOther" xml:space="preserve">
+    <value>Koš patří jinému uživateli, takže do něj nebylo nic přesunuto.</value>
+  </data>
+  <data name="TrashPermissionDenied" xml:space="preserve">
+    <value>Položku „{name}“ se nepodařilo přesunout do Koše. Zkontrolujte její oprávnění a zkuste to znovu.</value>
+  </data>
+  <data name="TrashRefused" xml:space="preserve">
+    <value>Koš položku „{name}“ odmítl.</value>
+  </data>
+  <data name="TrashWritableByOthers" xml:space="preserve">
+    <value>Ostatní uživatelé tohoto počítače mohou Koš měnit, takže do něj nebylo nic přesunuto.</value>
+  </data>
+  <data name="TrustThisKey" xml:space="preserve">
+    <value>Důvěřovat tomuto klíči…</value>
+  </data>
+  <data name="TrustingHostKey" xml:space="preserve">
+    <value>Přidávání přesného zkontrolovaného klíče hostitele mezi důvěryhodné…</value>
+  </data>
+  <data name="UnsupportedProvider" xml:space="preserve">
+    <value>Nepodporovaný poskytovatel</value>
+  </data>
+  <data name="UploadPickerTitle" xml:space="preserve">
+    <value>Nahrát soubor</value>
+  </data>
+  <data name="VersionHeader" xml:space="preserve">
+    <value>Verze</value>
+  </data>
+  <data name="ViewModeName" xml:space="preserve">
+    <value>Režim zobrazení souborů</value>
+  </data>
+  <data name="ViewOptionsHeading" xml:space="preserve">
+    <value>Možnosti zobrazení</value>
+  </data>
+  <data name="WaitForDestinationLoad" xml:space="preserve">
+    <value>Počkejte na dokončení načítání cílové složky.</value>
+  </data>
+  <data name="WaitingForSavedProvider" xml:space="preserve">
+    <value>Čekání na uloženého poskytovatele souborů</value>
+  </data>
+  <data name="WaitingForSavedProviderDetail" xml:space="preserve">
+    <value>Tento panel Soubory stále čeká na svého uloženého poskytovatele souborů. Během čekání se nepřepne na jiného poskytovatele.</value>
+  </data>
+  <data name="WatchStopped" xml:space="preserve">
+    <value>Automatické aktualizace souborů se neočekávaně zastavily. Opakujte akci obnovením umístění.</value>
+  </data>
+  <data name="WebDavProviderCanceled" xml:space="preserve">
+    <value>Operace WebDAV byla zrušena.</value>
+  </data>
+  <data name="WebDavProviderCollectionMissing" xml:space="preserve">
+    <value>Kolekce WebDAV vyžadovaná vstupní podmínkou neexistuje.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMismatch" xml:space="preserve">
+    <value>Existující kolekce WebDAV neodpovídá požadované verzi.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMissing" xml:space="preserve">
+    <value>Verze kolekce WebDAV nemůže odpovídat, protože neexistuje.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionStale" xml:space="preserve">
+    <value>Požadovaná verze kolekce WebDAV je zastaralá.</value>
+  </data>
+  <data name="WebDavProviderContinuationInvalid" xml:space="preserve">
+    <value>Pokračovací token WebDAV je pro tuto kolekci neplatný.</value>
+  </data>
+  <data name="WebDavProviderDeleteExists" xml:space="preserve">
+    <value>Prostředek WebDAV existuje, ale odstranění vyžadovalo, aby neexistoval.</value>
+  </data>
+  <data name="WebDavProviderHrefBasePath" xml:space="preserve">
+    <value>Odkaz href v odpovědi WebDAV směřoval mimo nakonfigurovanou základní cestu.</value>
+  </data>
+  <data name="WebDavProviderHrefOrigin" xml:space="preserve">
+    <value>Odkaz href v odpovědi WebDAV směřoval mimo nakonfigurovaný origin.</value>
+  </data>
+  <data name="WebDavProviderInvalidLength" xml:space="preserve">
+    <value>Soubor WebDAV vrátil neplatnou délku obsahu.</value>
+  </data>
+  <data name="WebDavProviderNoHref" xml:space="preserve">
+    <value>Odpověď vlastností WebDAV vynechala hodnotu href.</value>
+  </data>
+  <data name="WebDavProviderNoRecursiveTransfer" xml:space="preserve">
+    <value>Přenosy WebDAV nepodporují rekurzivní operace COPY ani MOVE pro kolekce.</value>
+  </data>
+  <data name="WebDavProviderNoSelfDescription" xml:space="preserve">
+    <value>Kolekce WebDAV neposkytla vlastní popis.</value>
+  </data>
+  <data name="WebDavProviderNoShallowDelete" xml:space="preserve">
+    <value>Operace DELETE podle RFC 4918 je pro kolekce rekurzivní; mělké smazání bez souběhů není k dispozici.</value>
+  </data>
+  <data name="WebDavProviderNoStrongETag" xml:space="preserve">
+    <value>Prostředek WebDAV neposkytl silný ETag vyžadovaný pro bezpečné úpravy.</value>
+  </data>
+  <data name="WebDavProviderNonCollectionExists" xml:space="preserve">
+    <value>V cíli WebDAV již existuje prostředek, který není kolekcí.</value>
+  </data>
+  <data name="WebDavProviderNotCollection" xml:space="preserve">
+    <value>Umístění WebDAV není kolekce.</value>
+  </data>
+  <data name="WebDavProviderOtherLocation" xml:space="preserve">
+    <value>Umístění patří jinému profilu nebo autoritě WebDAV.</value>
+  </data>
+  <data name="WebDavProviderPageTooLarge" xml:space="preserve">
+    <value>Požadovaná stránka seznamu WebDAV je příliš velká.</value>
+  </data>
+  <data name="WebDavProviderPathRequired" xml:space="preserve">
+    <value>WebDAV vyžaduje hierarchickou adresu umístění.</value>
+  </data>
+  <data name="WebDavProviderRangeIgnored" xml:space="preserve">
+    <value>Server WebDAV ignoroval nenulový rozsah bajtů; zpracování celého prefixu by porušilo limit čtení.</value>
+  </data>
+  <data name="WebDavProviderRangeMismatch" xml:space="preserve">
+    <value>Server WebDAV vrátil částečnou odpověď pro jiný rozsah bajtů.</value>
+  </data>
+  <data name="WebDavProviderReadCollection" xml:space="preserve">
+    <value>Kolekci WebDAV nelze číst jako soubor.</value>
+  </data>
+  <data name="WebDavProviderReadOffset" xml:space="preserve">
+    <value>Požadovaný posun je za koncem prostředku WebDAV.</value>
+  </data>
+  <data name="WebDavProviderReadTooLarge" xml:space="preserve">
+    <value>Požadované čtení překračuje limit omezeného čtení poskytovatele.</value>
+  </data>
+  <data name="WebDavProviderRedirectBasePath" xml:space="preserve">
+    <value>Požadavek WebDAV byl přesměrován mimo nakonfigurovanou základní cestu.</value>
+  </data>
+  <data name="WebDavProviderRedirectOrigin" xml:space="preserve">
+    <value>Požadavek WebDAV byl přesměrován mimo nakonfigurovaný origin.</value>
+  </data>
+  <data name="WebDavProviderRenameSame" xml:space="preserve">
+    <value>Zdroj a cíl přejmenování WebDAV jsou totožné.</value>
+  </data>
+  <data name="WebDavProviderResourceChanged" xml:space="preserve">
+    <value>Prostředek WebDAV se změnil před načtením požadovaného rozsahu.</value>
+  </data>
+  <data name="WebDavProviderResourceMissing" xml:space="preserve">
+    <value>Prostředek WebDAV nebyl nalezen v odpovědi jeho vlastností.</value>
+  </data>
+  <data name="WebDavProviderResourceVersionStale" xml:space="preserve">
+    <value>Požadovaná verze prostředku WebDAV je zastaralá.</value>
+  </data>
+  <data name="WebDavProviderResponseEnded" xml:space="preserve">
+    <value>Odpověď WebDAV skončila před přijetím všech požadovaných bajtů.</value>
+  </data>
+  <data name="WebDavProviderResponseTooLarge" xml:space="preserve">
+    <value>Odpověď vlastností WebDAV překračuje nakonfigurovaný limit.</value>
+  </data>
+  <data name="WebDavProviderResponseTooManyEntries" xml:space="preserve">
+    <value>Odpověď vlastností WebDAV obsahuje příliš mnoho položek.</value>
+  </data>
+  <data name="WebDavProviderRootCreate" xml:space="preserve">
+    <value>Kořen poskytovatele WebDAV nelze vytvořit ani nahradit.</value>
+  </data>
+  <data name="WebDavProviderRootDelete" xml:space="preserve">
+    <value>Kořen poskytovatele WebDAV nelze smazat.</value>
+  </data>
+  <data name="WebDavProviderRootRename" xml:space="preserve">
+    <value>Kořen poskytovatele WebDAV nelze přejmenovat ani nahradit.</value>
+  </data>
+  <data name="WebDavProviderRootReplaceFile" xml:space="preserve">
+    <value>Kořen poskytovatele WebDAV nelze nahradit souborem.</value>
+  </data>
+  <data name="WebDavProviderRootTransfer" xml:space="preserve">
+    <value>Kořen poskytovatele WebDAV nelze přenést ani nahradit.</value>
+  </data>
+  <data name="WebDavProviderTooManyEntries" xml:space="preserve">
+    <value>Kolekce WebDAV obsahuje více než {count} omezených položek.</value>
+  </data>
+  <data name="WebDavProviderTransferSame" xml:space="preserve">
+    <value>Zdroj a cíl přenosu WebDAV jsou totožné.</value>
+  </data>
+  <data name="WebDavProviderUnencodablePath" xml:space="preserve">
+    <value>Cesta WebDAV obsahuje text, který nelze zakódovat jako segment URI.</value>
+  </data>
+  <data name="WebDavProviderUnreadableVersion" xml:space="preserve">
+    <value>Server WebDAV odeslal značku verze, kterou Asura nedokázala přečíst. Obnovte zobrazení a zkuste to znovu.</value>
+  </data>
+  <data name="WebDavProviderUnsafeName" xml:space="preserve">
+    <value>Odkaz href WebDAV obsahuje název, který nelze bezpečně reprezentovat.</value>
+  </data>
+  <data name="WebDavProviderUploadIncomplete" xml:space="preserve">
+    <value>Transport WebDAV nezpracoval deklarovaný obsah nahrávání.</value>
+  </data>
+  <data name="WebDavUriAbsolute" xml:space="preserve">
+    <value>Základní URI WebDAV musí být absolutní URI.</value>
+  </data>
+  <data name="WebDavUriRequired" xml:space="preserve">
+    <value>Základní URI WebDAV je povinné.</value>
+  </data>
+  <data name="WebPageOpenFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo otevřít webovou stránku. Zkuste to znovu.</value>
+  </data>
+  <data name="WebPagePreviewUnavailable" xml:space="preserve">
+    <value>Náhledy webových stránek nejsou pro toto umístění k dispozici.</value>
+  </data>
+  <data name="WebPreviewUnavailable" xml:space="preserve">
+    <value>Webové stránky nelze na tomto počítači zobrazit v náhledu.</value>
+  </data>
+  <data name="WholeFileUnsupported" xml:space="preserve">
+    <value>Celé soubory nelze z tohoto umístění otevírat.</value>
+  </data>
+</root>

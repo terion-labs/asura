@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFields" xml:space="preserve">
+    <value>Alan ekle</value>
+  </data>
+  <data name="AddHeadingEntry" xml:space="preserve">
+    <value>Yeni girdi</value>
+  </data>
+  <data name="AddHeadingFields" xml:space="preserve">
+    <value>Yeni alanlar</value>
+  </data>
+  <data name="AddHeadingJson" xml:space="preserve">
+    <value>Yeni json</value>
+  </data>
+  <data name="AddHeadingMembers" xml:space="preserve">
+    <value>Yeni üyeler</value>
+  </data>
+  <data name="AddHeadingSample" xml:space="preserve">
+    <value>Yeni örnek</value>
+  </data>
+  <data name="AddHeadingValue" xml:space="preserve">
+    <value>Yeni değer</value>
+  </data>
+  <data name="AddHeadingValues" xml:space="preserve">
+    <value>Yeni değerler</value>
+  </data>
+  <data name="AddMembers" xml:space="preserve">
+    <value>Üye ekle</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Satır ekle</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Başka bir girdi ekle</value>
+  </data>
+  <data name="AddSample" xml:space="preserve">
+    <value>Örnek ekle</value>
+  </data>
+  <data name="AddValueName" xml:space="preserve">
+    <value>Eklenecek Redis değeri</value>
+  </data>
+  <data name="Append" xml:space="preserve">
+    <value>Sona ekle</value>
+  </data>
+  <data name="AppendEntry" xml:space="preserve">
+    <value>Girdi ekle</value>
+  </data>
+  <data name="ApplyTtlName" xml:space="preserve">
+    <value>Redis yaşam süresini uygula</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Redis panelini kapat</value>
+  </data>
+  <data name="ClusterDatabaseZeroOnly" xml:space="preserve">
+    <value>Redis Cluster yalnızca 0 numaralı veritabanına sahiptir. Devam etmek için 0 numaralı veritabanını seçin.</value>
+  </data>
+  <data name="CommandFailed" xml:space="preserve">
+    <value>Asura bu Redis komutunu tamamlayamadı. Tekrar deneyin; başarısız olmaya devam ederse yeniden bağlanın.</value>
+  </data>
+  <data name="CommandOutOfMemory" xml:space="preserve">
+    <value>Redis sunucusunun belleği doldu ve yazma işlemini reddetti. Sunucuda biraz bellek açıp tekrar deneyin.</value>
+  </data>
+  <data name="CommandPermission" xml:space="preserve">
+    <value>Bu Redis kullanıcısının bu komutu çalıştırma izni yok. Sunucu yöneticisinden erişim isteyin veya başka bir kullanıcı olarak bağlanın.</value>
+  </data>
+  <data name="CommandReadOnly" xml:space="preserve">
+    <value>Bu Redis sunucusu salt okunurdur. Değişiklik yapmak için birincil sunucuya bağlanın.</value>
+  </data>
+  <data name="CommandRefused" xml:space="preserve">
+    <value>Redis komutu reddetti. Girdiğiniz değerleri kontrol edip tekrar deneyin.</value>
+  </data>
+  <data name="CommandTimedOut" xml:space="preserve">
+    <value>Redis sunucusu zamanında yanıt vermedi. Tekrar deneyin veya isteği daraltın.</value>
+  </data>
+  <data name="CommandTls" xml:space="preserve">
+    <value>Redis sunucusuna güvenli bağlantı kurulamadı. Yeniden bağlanıp tekrar deneyin.</value>
+  </data>
+  <data name="CommandUnreachable" xml:space="preserve">
+    <value>Redis sunucusuyla bağlantı kesildi. Yeniden bağlanıp tekrar deneyin.</value>
+  </data>
+  <data name="CommandWrongType" xml:space="preserve">
+    <value>Bu anahtar artık farklı türde bir değer tutuyor. Anahtarı yenileyip tekrar deneyin.</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>Silmeyi onayla</value>
+  </data>
+  <data name="ConnectDescription" xml:space="preserve">
+    <value>Redis’e bağlan</value>
+  </data>
+  <data name="ConnectFailed" xml:space="preserve">
+    <value>Asura, Redis sunucusuna bağlanamadı. Bağlantı ayarlarını kontrol edip tekrar deneyin.</value>
+  </data>
+  <data name="ConnectPermission" xml:space="preserve">
+    <value>Bu Redis kullanıcısının bağlanma izni yok. Kullanıcı adını kontrol edin veya sunucu yöneticisinden erişim isteyin.</value>
+  </data>
+  <data name="ConnectRefused" xml:space="preserve">
+    <value>Redis sunucusu bağlantıyı reddetti. Bağlantı ayarlarını kontrol edip tekrar deneyin.</value>
+  </data>
+  <data name="ConnectTimedOut" xml:space="preserve">
+    <value>Redis sunucusu zamanında yanıt vermedi. Bağlantıyı kontrol edip tekrar deneyin.</value>
+  </data>
+  <data name="ConnectTls" xml:space="preserve">
+    <value>Asura, Redis sunucusuyla güvenli bir bağlantı kuramadı. Bağlantının TLS ayarlarını kontrol edip tekrar deneyin.</value>
+  </data>
+  <data name="ConnectUnreachable" xml:space="preserve">
+    <value>Asura, Redis sunucusuna ulaşamadı. Sunucunun çalıştığından ve ana bilgisayar ile bağlantı noktasının doğru olduğundan emin olup tekrar deneyin.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>{name} bağlantısı kuruldu</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>{name} bağlantısı kuruluyor</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>{name} ile bağlantı kurulamadı</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Bağlantı yok</value>
+  </data>
+  <data name="ConnectionStatusNotConnected" xml:space="preserve">
+    <value>Bağlı değil</value>
+  </data>
+  <data name="ConnectionStatusPasswordRequired" xml:space="preserve">
+    <value>{name} parola gerektiriyor</value>
+  </data>
+  <data name="CreateKey" xml:space="preserve">
+    <value>Anahtar oluştur</value>
+  </data>
+  <data name="CreateKeySubmitName" xml:space="preserve">
+    <value>Redis anahtarı oluştur</value>
+  </data>
+  <data name="DatabaseOutOfRange" xml:space="preserve">
+    <value>Bu Redis sunucusunda 0 ile {last} arasında veritabanları bulunur. Devam etmek için bunlardan birini seçin.</value>
+  </data>
+  <data name="DeleteKey" xml:space="preserve">
+    <value>Anahtarı sil</value>
+  </data>
+  <data name="DeleteKeyName" xml:space="preserve">
+    <value>Seçili Redis anahtarını sil</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Bağlantıyı kes</value>
+  </data>
+  <data name="DisconnectDescription" xml:space="preserve">
+    <value>Redis bağlantısını kes</value>
+  </data>
+  <data name="DriverDatabaseLabel" xml:space="preserve">
+    <value>Mantıksal veritabanı</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Redis bağlantısını düzenle</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Bağlantıyı düzenle…</value>
+  </data>
+  <data name="EditJsonName" xml:space="preserve">
+    <value>Geri yazılacak Redis JSON belgesi</value>
+  </data>
+  <data name="EditValueName" xml:space="preserve">
+    <value>Geri yazılacak Redis değeri</value>
+  </data>
+  <data name="EnterAtLeastOneEntry" xml:space="preserve">
+    <value>En az bir girdi girin.</value>
+  </data>
+  <data name="EnterConnectionString" xml:space="preserve">
+    <value>Bir Redis bağlantı dizesi veya URL girin, ardından tekrar bağlanın.</value>
+  </data>
+  <data name="EnterDatabaseNumber" xml:space="preserve">
+    <value>0 veya daha büyük bir veritabanı numarası girin, ardından tekrar bağlanın.</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>Bir alan adı girin.</value>
+  </data>
+  <data name="EnterFieldNameEveryRow" xml:space="preserve">
+    <value>Her satır için bir alan adı girin.</value>
+  </data>
+  <data name="EnterHost" xml:space="preserve">
+    <value>Redis sunucusunun ana bilgisayar adını veya adresini girin, ardından tekrar bağlanın.</value>
+  </data>
+  <data name="EnterKeyName" xml:space="preserve">
+    <value>Bir anahtar adı girin.</value>
+  </data>
+  <data name="EnterNewKeyFieldName" xml:space="preserve">
+    <value>Yeni anahtar için bir alan adı girin.</value>
+  </data>
+  <data name="EnterSampleValue" xml:space="preserve">
+    <value>Geçerli bir zaman serisi örnek değeri girin.</value>
+  </data>
+  <data name="EnterScoreEveryRow" xml:space="preserve">
+    <value>Her satır için geçerli bir sıralı küme skoru girin.</value>
+  </data>
+  <data name="EnterSortedSetScore" xml:space="preserve">
+    <value>Geçerli bir sıralı küme skoru girin.</value>
+  </data>
+  <data name="EntriesFields" xml:space="preserve">
+    <value>Alanlar</value>
+  </data>
+  <data name="EntriesMembers" xml:space="preserve">
+    <value>Üyeler</value>
+  </data>
+  <data name="EntriesNotRemovable" xml:space="preserve">
+    <value>Bu türdeki girdiler tek tek kaldırılamaz. Bunun yerine anahtarın tamamını silin.</value>
+  </data>
+  <data name="EntriesValues" xml:space="preserve">
+    <value>Değerler</value>
+  </data>
+  <data name="EntryChanged" xml:space="preserve">
+    <value>Redis girdisi görüntülendikten sonra değişti. Asura, girdiyi silmek yerine değerini yeniledi.</value>
+  </data>
+  <data name="EntryHeadingDocument" xml:space="preserve">
+    <value>Belge</value>
+  </data>
+  <data name="EntryHeadingSelected" xml:space="preserve">
+    <value>Seçili girdi</value>
+  </data>
+  <data name="EntryHeadingValue" xml:space="preserve">
+    <value>Değer</value>
+  </data>
+  <data name="EntryNotEditable" xml:space="preserve">
+    <value>Bu girdi yerinde değiştirilemez. Silip yeniden ekleyin.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Redis hatası</value>
+  </data>
+  <data name="ExpiryNotPositive" xml:space="preserve">
+    <value>Süre sonu pozitif bir saniye sayısı olmalıdır.</value>
+  </data>
+  <data name="FieldHeader" xml:space="preserve">
+    <value>Alan</value>
+  </data>
+  <data name="FormFieldLabel" xml:space="preserve">
+    <value>Alan</value>
+  </data>
+  <data name="FormMemberLabel" xml:space="preserve">
+    <value>Üye</value>
+  </data>
+  <data name="FormSampleLabel" xml:space="preserve">
+    <value>Örnek</value>
+  </data>
+  <data name="FormScoreLabel" xml:space="preserve">
+    <value>Skor</value>
+  </data>
+  <data name="FormValueLabel" xml:space="preserve">
+    <value>Değer</value>
+  </data>
+  <data name="IdentityEntry" xml:space="preserve">
+    <value>Girdi</value>
+  </data>
+  <data name="IdentityField" xml:space="preserve">
+    <value>Alan</value>
+  </data>
+  <data name="IdentityHeader" xml:space="preserve">
+    <value>Kimlik</value>
+  </data>
+  <data name="IdentityMember" xml:space="preserve">
+    <value>Üye</value>
+  </data>
+  <data name="IdentityPosition" xml:space="preserve">
+    <value>Konum</value>
+  </data>
+  <data name="KeyCount" xml:space="preserve">
+    <value>{count, plural, one {# anahtar} other {# anahtar}}</value>
+  </data>
+  <data name="KeyFilterName" xml:space="preserve">
+    <value>Redis anahtarlarını filtrele</value>
+  </data>
+  <data name="KeyFilterTooltip" xml:space="preserve">
+    <value>Glob deseni; anahtar listesini filtrelemek için Return tuşuna basın</value>
+  </data>
+  <data name="KeyFilterWatermark" xml:space="preserve">
+    <value>Anahtarları filtrele, ör. user:*</value>
+  </data>
+  <data name="KeyListSplitterName" xml:space="preserve">
+    <value>Redis anahtarları listesini yeniden boyutlandır</value>
+  </data>
+  <data name="KeyPersistent" xml:space="preserve">
+    <value>kalıcı</value>
+  </data>
+  <data name="KeyRowName" xml:space="preserve">
+    <value>Redis anahtarı {name}</value>
+  </data>
+  <data name="KeySizeUnknown" xml:space="preserve">
+    <value>boyut bilinmiyor</value>
+  </data>
+  <data name="KeySnapshotGone" xml:space="preserve">
+    <value>Anahtar artık mevcut değil.</value>
+  </data>
+  <data name="KeySnapshotJsonLimit" xml:space="preserve">
+    <value>JSON önizlemesi {limit} karakter ile sınırlıdır.</value>
+  </data>
+  <data name="KeyTimeToLive" xml:space="preserve">
+    <value>TTL {remaining}</value>
+  </data>
+  <data name="KeyValueName" xml:space="preserve">
+    <value>Redis anahtar değeri</value>
+  </data>
+  <data name="KeysListName" xml:space="preserve">
+    <value>Redis anahtarları</value>
+  </data>
+  <data name="KeysView" xml:space="preserve">
+    <value>Anahtarlar</value>
+  </data>
+  <data name="KeysViewName" xml:space="preserve">
+    <value>Redis anahtarlarına göz at</value>
+  </data>
+  <data name="ListElementByPosition" xml:space="preserve">
+    <value>Bir liste öğesine konumuyla erişilir.</value>
+  </data>
+  <data name="LoadMoreKeys" xml:space="preserve">
+    <value>Daha fazla anahtar yükle</value>
+  </data>
+  <data name="LoadMoreKeysName" xml:space="preserve">
+    <value>Daha fazla Redis anahtarı yükle</value>
+  </data>
+  <data name="LogicalDatabaseName" xml:space="preserve">
+    <value>Redis mantıksal veritabanı</value>
+  </data>
+  <data name="LogicalDatabaseOption" xml:space="preserve">
+    <value>DB {index}</value>
+  </data>
+  <data name="MessageChannelHeader" xml:space="preserve">
+    <value>Kanal</value>
+  </data>
+  <data name="MessagePayloadHeader" xml:space="preserve">
+    <value>Veri yükü</value>
+  </data>
+  <data name="MessageTimeHeader" xml:space="preserve">
+    <value>Zaman</value>
+  </data>
+  <data name="MessagesListName" xml:space="preserve">
+    <value>Redis mesajları</value>
+  </data>
+  <data name="NewKeyAddRowName" xml:space="preserve">
+    <value>Başka bir yeni anahtar girdisi ekle</value>
+  </data>
+  <data name="NewKeyJsonName" xml:space="preserve">
+    <value>Yeni Redis JSON belgesi</value>
+  </data>
+  <data name="NewKeyName" xml:space="preserve">
+    <value>Bir Redis anahtarı oluştur</value>
+  </data>
+  <data name="NewKeyNameLabel" xml:space="preserve">
+    <value>Anahtar</value>
+  </data>
+  <data name="NewKeyNameName" xml:space="preserve">
+    <value>Yeni Redis anahtar adı</value>
+  </data>
+  <data name="NewKeyRemoveRowName" xml:space="preserve">
+    <value>Bu yeni anahtar girdisini kaldır</value>
+  </data>
+  <data name="NewKeyTitle" xml:space="preserve">
+    <value>Yeni anahtar</value>
+  </data>
+  <data name="NewKeyTooltip" xml:space="preserve">
+    <value>Yeni anahtar…</value>
+  </data>
+  <data name="NewKeyTtlHint" xml:space="preserve">
+    <value>Süre sınırı olmaması için boş bırakın.</value>
+  </data>
+  <data name="NewKeyTtlName" xml:space="preserve">
+    <value>Saniye cinsinden yeni Redis anahtarı yaşam süresi</value>
+  </data>
+  <data name="NewKeyTypeName" xml:space="preserve">
+    <value>Yeni Redis anahtar türü</value>
+  </data>
+  <data name="NewKeyValueName" xml:space="preserve">
+    <value>Yeni Redis anahtar değeri</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Bağlantı yok — bağlantı menüsünden birini seçin.</value>
+  </data>
+  <data name="NoEntriesBody" xml:space="preserve">
+    <value>Bu anahtarda bu sayfada gösterilecek girdi yok.</value>
+  </data>
+  <data name="NoEntriesHeading" xml:space="preserve">
+    <value>Girdi yok</value>
+  </data>
+  <data name="NoKeySelectedBody" xml:space="preserve">
+    <value>Değerler her seferinde bir sayfa olarak yüklenir ve düzenleme her anahtar türüne uygun şekilde yapılır.</value>
+  </data>
+  <data name="NoKeySelectedHeading" xml:space="preserve">
+    <value>Bir Redis anahtarı seçin</value>
+  </data>
+  <data name="NoKeysBody" xml:space="preserve">
+    <value>Bağlanın ve ardından tarayın. Yalnızca yukarıdaki desenle eşleşen anahtarlar okunur.</value>
+  </data>
+  <data name="NoKeysHeading" xml:space="preserve">
+    <value>Henüz anahtar yok</value>
+  </data>
+  <data name="NoMessagesBody" xml:space="preserve">
+    <value>En yeniler en üstte. Panel aldığı en son 500 mesajı saklar.</value>
+  </data>
+  <data name="NoMessagesHeading" xml:space="preserve">
+    <value>Mesaj yok</value>
+  </data>
+  <data name="NoResultsBody" xml:space="preserve">
+    <value>Bir dizin seçin ve bir sorgu çalıştırın.</value>
+  </data>
+  <data name="NoResultsHeading" xml:space="preserve">
+    <value>Sonuç yok</value>
+  </data>
+  <data name="NoSshTunnels" xml:space="preserve">
+    <value>Asura’nın bu derlemesi SSH tünelleri açamıyor. Bunun yerine Redis sunucusuna doğrudan bağlantı seçin.</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Redis paneli</value>
+  </data>
+  <data name="PubSubDeliveryNote" xml:space="preserve">
+    <value>En fazla bir kez: Abone olunmadığı sırada gönderilen mesajlar kaybolur.</value>
+  </data>
+  <data name="PubSubView" xml:space="preserve">
+    <value>Pub/Sub</value>
+  </data>
+  <data name="PubSubViewName" xml:space="preserve">
+    <value>Redis yayınla ve abone ol (Pub/Sub) görünümünü göster</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>Yayınla</value>
+  </data>
+  <data name="PublishChannelName" xml:space="preserve">
+    <value>Yayınlanacak Redis kanalı</value>
+  </data>
+  <data name="PublishChannelWatermark" xml:space="preserve">
+    <value>Kanal</value>
+  </data>
+  <data name="PublishHeading" xml:space="preserve">
+    <value>Yayınla</value>
+  </data>
+  <data name="PublishName" xml:space="preserve">
+    <value>Redis mesajını yayınla</value>
+  </data>
+  <data name="PublishPayloadName" xml:space="preserve">
+    <value>Redis mesaj veri yükü</value>
+  </data>
+  <data name="PublishPayloadWatermark" xml:space="preserve">
+    <value>Veri yükü</value>
+  </data>
+  <data name="PublishSharded" xml:space="preserve">
+    <value>Parçalı</value>
+  </data>
+  <data name="PublishShardedName" xml:space="preserve">
+    <value>Shard kanalına yayınla</value>
+  </data>
+  <data name="RedisSubscriptionKindChannel" xml:space="preserve">
+    <value>Kanal</value>
+  </data>
+  <data name="RedisSubscriptionKindPattern" xml:space="preserve">
+    <value>Desen</value>
+  </data>
+  <data name="RedisSubscriptionKindShard" xml:space="preserve">
+    <value>Shard</value>
+  </data>
+  <data name="RefreshIndexes" xml:space="preserve">
+    <value>Dizinleri yenile</value>
+  </data>
+  <data name="RefreshIndexesName" xml:space="preserve">
+    <value>Redis arama dizinlerini yenile</value>
+  </data>
+  <data name="RemoveEntry" xml:space="preserve">
+    <value>Girdiyi kaldır</value>
+  </data>
+  <data name="RemoveEntryName" xml:space="preserve">
+    <value>Seçili Redis girdisini kaldır</value>
+  </data>
+  <data name="RemoveField" xml:space="preserve">
+    <value>Alanı kaldır</value>
+  </data>
+  <data name="RemoveMember" xml:space="preserve">
+    <value>Üyeyi kaldır</value>
+  </data>
+  <data name="RemoveRowName" xml:space="preserve">
+    <value>Bu girdiyi kaldır</value>
+  </data>
+  <data name="RemoveRowTooltip" xml:space="preserve">
+    <value>Bu satırı kaldır</value>
+  </data>
+  <data name="RemoveValue" xml:space="preserve">
+    <value>Değeri kaldır</value>
+  </data>
+  <data name="ReplaceDocument" xml:space="preserve">
+    <value>Belgeyi değiştir</value>
+  </data>
+  <data name="ReplaceMember" xml:space="preserve">
+    <value>Üyeyi değiştir</value>
+  </data>
+  <data name="RestartScanName" xml:space="preserve">
+    <value>Redis anahtar taramasını yeniden başlat</value>
+  </data>
+  <data name="RestartScanTooltip" xml:space="preserve">
+    <value>Taramayı yeniden başlat</value>
+  </data>
+  <data name="RunSearchName" xml:space="preserve">
+    <value>Redis aramasını çalıştır</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura bağlantıyı {store} deposuna kaydedemedi. Önceden kaydedilen bağlantı değişmedi.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura bağlantıyı {store} deposuna kaydedemedi. Önceden kaydedilen bağlantı değişmedi. Güvenlik ve gizli anahtarlar bölümünden kullanılmayan bir kurtarma kimlik bilgisini kaldırmanız gerekebilir.</value>
+  </data>
+  <data name="SaveField" xml:space="preserve">
+    <value>Alanı kaydet</value>
+  </data>
+  <data name="SaveMember" xml:space="preserve">
+    <value>Üyeyi kaydet</value>
+  </data>
+  <data name="SaveValue" xml:space="preserve">
+    <value>Değeri kaydet</value>
+  </data>
+  <data name="ScanComplete" xml:space="preserve">
+    <value>{count, plural, one {Tarama tamamlandı · # anahtar yüklendi} other {Tarama tamamlandı · # anahtar yüklendi}}</value>
+  </data>
+  <data name="ScanLive" xml:space="preserve">
+    <value>{count, plural, one {# anahtar yüklendi · canlı SCAN} other {# anahtar yüklendi · canlı SCAN}}</value>
+  </data>
+  <data name="ScanProgressName" xml:space="preserve">
+    <value>Redis anahtar tarama ilerlemesi</value>
+  </data>
+  <data name="ScoreHeader" xml:space="preserve">
+    <value>Skor</value>
+  </data>
+  <data name="SearchDocumentHeader" xml:space="preserve">
+    <value>Belge</value>
+  </data>
+  <data name="SearchIndexLabel" xml:space="preserve">
+    <value>Dizin</value>
+  </data>
+  <data name="SearchIndexName" xml:space="preserve">
+    <value>Redis arama dizini</value>
+  </data>
+  <data name="SearchMatched" xml:space="preserve">
+    <value>Arama {total, number} eşleşme buldu</value>
+  </data>
+  <data name="SearchMatchedTruncated" xml:space="preserve">
+    <value>Arama {total, number} eşleşme buldu; ilk 200 tanesi gösteriliyor</value>
+  </data>
+  <data name="SearchQueryLabel" xml:space="preserve">
+    <value>Sorgu</value>
+  </data>
+  <data name="SearchQueryName" xml:space="preserve">
+    <value>Redis arama sorgusu</value>
+  </data>
+  <data name="SearchResultHeader" xml:space="preserve">
+    <value>Sonuç</value>
+  </data>
+  <data name="SearchResultsName" xml:space="preserve">
+    <value>Redis arama sonuçları</value>
+  </data>
+  <data name="SearchUnavailableBody" xml:space="preserve">
+    <value>Bu sunucu FT.SEARCH komutunu desteklemiyor veya Redis kullanıcınız hangi komutların desteklendiğini kontrol edemiyor.</value>
+  </data>
+  <data name="SearchUnavailableHeading" xml:space="preserve">
+    <value>Redis Search kullanılamıyor</value>
+  </data>
+  <data name="SearchView" xml:space="preserve">
+    <value>Arama</value>
+  </data>
+  <data name="SearchViewName" xml:space="preserve">
+    <value>Bir Redis arama dizinini sorgula</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Bağlantı seç</value>
+  </data>
+  <data name="SelectKeyHint" xml:space="preserve">
+    <value>Değerini incelemek için bir anahtar seçin.</value>
+  </data>
+  <data name="SelectRowHint" xml:space="preserve">
+    <value>Düzenlemek için yukarıdan bir satır seçin.</value>
+  </data>
+  <data name="SelectedEntryName" xml:space="preserve">
+    <value>Seçili Redis girdisi</value>
+  </data>
+  <data name="SelectedKeyName" xml:space="preserve">
+    <value>Seçili Redis anahtarı</value>
+  </data>
+  <data name="ServerFacts" xml:space="preserve">
+    <value>Redis {version} · {topology} · DB {database}</value>
+  </data>
+  <data name="ServerSummaryName" xml:space="preserve">
+    <value>Redis sunucu özeti</value>
+  </data>
+  <data name="SetValue" xml:space="preserve">
+    <value>Değeri ayarla</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Redis durumu</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Bağlandı</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Bağlanıyor</value>
+  </data>
+  <data name="StatusConnectionFailed" xml:space="preserve">
+    <value>Bağlantı başarısız</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>Bağlantı kesildi</value>
+  </data>
+  <data name="StatusPasswordRequired" xml:space="preserve">
+    <value>Parola gerekli</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>Abone ol</value>
+  </data>
+  <data name="SubscribeHeading" xml:space="preserve">
+    <value>Abone ol</value>
+  </data>
+  <data name="SubscribeName" xml:space="preserve">
+    <value>Bir Redis kanalına abone ol</value>
+  </data>
+  <data name="SubscribeTargetName" xml:space="preserve">
+    <value>Redis kanalı veya deseni</value>
+  </data>
+  <data name="SubscribeTargetWatermark" xml:space="preserve">
+    <value>Kanal veya desen</value>
+  </data>
+  <data name="SubscriptionKindName" xml:space="preserve">
+    <value>Redis abonelik türü</value>
+  </data>
+  <data name="SubscriptionsListName" xml:space="preserve">
+    <value>Redis abonelikleri</value>
+  </data>
+  <data name="TcpOnly" xml:space="preserve">
+    <value>Asura, Redis’e yalnızca TCP üzerinden bağlanır. Sunucunun ana bilgisayarını ve bağlantı noktasını girin.</value>
+  </data>
+  <data name="TopologyCluster" xml:space="preserve">
+    <value>Cluster</value>
+  </data>
+  <data name="TopologySentinel" xml:space="preserve">
+    <value>Sentinel</value>
+  </data>
+  <data name="TopologyStandalone" xml:space="preserve">
+    <value>Tekil</value>
+  </data>
+  <data name="TopologyUnknown" xml:space="preserve">
+    <value>Bilinmiyor</value>
+  </data>
+  <data name="TtlName" xml:space="preserve">
+    <value>Saniye cinsinden Redis yaşam süresi</value>
+  </data>
+  <data name="TtlSecondsLabel" xml:space="preserve">
+    <value>TTL (saniye)</value>
+  </data>
+  <data name="TtlTooltip" xml:space="preserve">
+    <value>Anahtarın süresinin dolmasına kalan saniye. Süre sınırını kaldırmak için boş bırakın.</value>
+  </data>
+  <data name="UnknownVersion" xml:space="preserve">
+    <value>bilinmiyor</value>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>Abonelikten çık</value>
+  </data>
+  <data name="UnsubscribeName" xml:space="preserve">
+    <value>Seçili Redis aboneliğinden çık</value>
+  </data>
+  <data name="UnsupportedNewKeyType" xml:space="preserve">
+    <value>Asura bu türde bir anahtar oluşturamıyor. Başka bir tür seçin.</value>
+  </data>
+  <data name="ViewPickerName" xml:space="preserve">
+    <value>Redis görünümü</value>
+  </data>
+  <data name="WithServerReply" xml:space="preserve">
+    <value>{message} Redis yanıtı: {reply}</value>
+  </data>
+  <data name="WriteBackName" xml:space="preserve">
+    <value>Düzenlenen Redis değerini geri yaz</value>
+  </data>
+  <data name="WriteValueName" xml:space="preserve">
+    <value>Redis değerini yaz</value>
+  </data>
+</root>

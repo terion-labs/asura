@@ -305,7 +305,7 @@ public sealed class SystemMonitorRuntimePanelViewModelTests
         Assert.Equal("Stale · retry available", panel.StatusText);
         Assert.Equal("Statistics refresh failed", panel.IssueTitle);
         Assert.Contains(
-            "could not be captured",
+            "couldn't capture",
             panel.IssueMessage,
             StringComparison.OrdinalIgnoreCase);
     }

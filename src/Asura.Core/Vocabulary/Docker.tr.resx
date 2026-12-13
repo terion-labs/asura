@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BlockIo" xml:space="preserve">
+    <value>Blok G/Ç</value>
+  </data>
+  <data name="ChooseViewTooltip" xml:space="preserve">
+    <value>Görünüm seçin</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Docker panelini kapat</value>
+  </data>
+  <data name="CollapseStack" xml:space="preserve">
+    <value>{name} öğesini daralt</value>
+  </data>
+  <data name="ConnectionLabel" xml:space="preserve">
+    <value>Bağlantı · {name}</value>
+  </data>
+  <data name="ConnectionLocal" xml:space="preserve">
+    <value>Yerel</value>
+  </data>
+  <data name="ContainerActionDone" xml:space="preserve">
+    <value>{action, select, start {Konteyner başlatıldı} stop {Konteyner durduruldu} restart {Konteyner yeniden başlatıldı} pause {Konteyner duraklatıldı} resume {Konteyner devam ettirildi} other {Konteyner güncellendi}}</value>
+  </data>
+  <data name="ContainerActionFailed" xml:space="preserve">
+    <value>{action, select, start {Konteyner başlatılamadı} stop {Konteyner durdurulamadı} restart {Konteyner yeniden başlatılamadı} pause {Konteyner duraklatılamadı} resume {Konteyner devam ettirilemedi} other {Konteyner güncellenemedi}}</value>
+  </data>
+  <data name="ContainersNavName" xml:space="preserve">
+    <value>Konteynerler, {count, number}</value>
+  </data>
+  <data name="ContainersSection" xml:space="preserve">
+    <value>Konteynerler</value>
+  </data>
+  <data name="DownloadLogs" xml:space="preserve">
+    <value>Tüm konteyner günlüklerini indir</value>
+  </data>
+  <data name="DownloadLogsNoSelection" xml:space="preserve">
+    <value>Günlükleri indirmeden önce bir konteyner seçin.</value>
+  </data>
+  <data name="EmptySectionBody" xml:space="preserve">
+    <value>Başka bir kaynak türü seçin veya motoru yenileyin.</value>
+  </data>
+  <data name="EmptySectionHeading" xml:space="preserve">
+    <value>Bu bölümde kaynak yok</value>
+  </data>
+  <data name="EngineCanceled" xml:space="preserve">
+    <value>Docker işlemi iptal edildi.</value>
+  </data>
+  <data name="EngineCommandFailed" xml:space="preserve">
+    <value>Docker bu işlemi tamamlayamadı.</value>
+  </data>
+  <data name="EngineConnectFailed" xml:space="preserve">
+    <value>Asura bu hedefe bağlanamadı.</value>
+  </data>
+  <data name="EngineConnectedStatus" xml:space="preserve">
+    <value>Docker motoru bağlı · {name}</value>
+  </data>
+  <data name="EngineConnectingStatus" xml:space="preserve">
+    <value>Docker motoruna bağlanılıyor · {name}</value>
+  </data>
+  <data name="EngineConnectionUnsupported" xml:space="preserve">
+    <value>Docker panelleri yerel ve SSH bağlantılarını destekler.</value>
+  </data>
+  <data name="EngineFileProbeInvalid" xml:space="preserve">
+    <value>Konteyner dosya sistemi yoklaması geçersiz bir yanıt döndürdü.</value>
+  </data>
+  <data name="EngineHeading" xml:space="preserve">
+    <value>Motor</value>
+  </data>
+  <data name="EngineLogSliceTooLarge" xml:space="preserve">
+    <value>Seçilen günlük dilimi 16 MB görüntüleme sınırını aşıyor. Aramayı daraltın veya tüm günlüğü indirin.</value>
+  </data>
+  <data name="EngineNetworkNoFilesystem" xml:space="preserve">
+    <value>Docker ağlarının dosya sistemi yoktur.</value>
+  </data>
+  <data name="EngineNoBrowseShell" xml:space="preserve">
+    <value>Bu Docker kaynağında yüzeysel dosya sistemi gezintisi için desteklenen bir POSIX kabuğu yok.</value>
+  </data>
+  <data name="EngineNoShell" xml:space="preserve">
+    <value>Konteynerde desteklenen etkileşimli kabuklardan hiçbiri yok: {shells}.</value>
+  </data>
+  <data name="EngineNotConnectedStatus" xml:space="preserve">
+    <value>Docker motoru bağlı değil · {name}</value>
+  </data>
+  <data name="EngineOutputTooLarge" xml:space="preserve">
+    <value>Docker {megabytes} MB üzerinde veri döndürdü.</value>
+  </data>
+  <data name="EnginePlatformUnknown" xml:space="preserve">
+    <value>Docker motoru</value>
+  </data>
+  <data name="EngineResponseUnreadable" xml:space="preserve">
+    <value>Docker, Asura'nın okuyamadığı bir yanıt döndürdü.</value>
+  </data>
+  <data name="EngineRunningStatus" xml:space="preserve">
+    <value>{count, number} çalışıyor · Docker {version}</value>
+  </data>
+  <data name="EngineRuntimeUnavailable" xml:space="preserve">
+    <value>Docker bu ortamda yüklü değil veya arka plan hizmeti çalışmıyor. Docker'ı yükleyin veya başlatın, ardından yeniden deneyin.</value>
+  </data>
+  <data name="EngineTimedOut" xml:space="preserve">
+    <value>İşlem zaman aşımına uğramadan önce Docker yanıt vermedi.</value>
+  </data>
+  <data name="EngineUnavailableStatus" xml:space="preserve">
+    <value>Docker motoru kullanılamıyor · {name}</value>
+  </data>
+  <data name="EngineVersionLabel" xml:space="preserve">
+    <value>Docker {version}</value>
+  </data>
+  <data name="EngineVolumeNeedsImage" xml:space="preserve">
+    <value>Bir birime göz atmak için onu bağlayacak yerel bir Docker imajı gerekir. Bir imaj çekin veya derleyin, ardından yeniden deneyin.</value>
+  </data>
+  <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
+    <value>Bir birime göz atmak için desteklenen bir POSIX kabuğuna sahip yerel bir imaj gerekir.</value>
+  </data>
+  <data name="ExpandStack" xml:space="preserve">
+    <value>{name} öğesini genişlet</value>
+  </data>
+  <data name="FilesBrowserTitle" xml:space="preserve">
+    <value>{name} dosyaları</value>
+  </data>
+  <data name="FilesContinuationInvalid" xml:space="preserve">
+    <value>Docker dosya devam belirteci geçersiz.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Bu konum seçilen Docker kaynağına ait değil.</value>
+  </data>
+  <data name="FilesNeedResume" xml:space="preserve">
+    <value>Dosyalarına göz atmak için konteyneri devam ettirin</value>
+  </data>
+  <data name="FilesNeedStart" xml:space="preserve">
+    <value>Dosyalarına göz atmak için konteyneri başlatın</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Docker kaynağına göz atma işlemi salt okunurdur.</value>
+  </data>
+  <data name="FilesView" xml:space="preserve">
+    <value>Dosyalar</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Takip et</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Konteyner günlüklerini takip et</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Yeni günlük satırları geldikçe göstermeye devam et</value>
+  </data>
+  <data name="ImagesNavName" xml:space="preserve">
+    <value>İmajlar, {count, number}</value>
+  </data>
+  <data name="ImagesSection" xml:space="preserve">
+    <value>İmajlar</value>
+  </data>
+  <data name="InfoView" xml:space="preserve">
+    <value>Bilgi</value>
+  </data>
+  <data name="InlineShellMessage" xml:space="preserve">
+    <value>Bu kabuk Docker panelinde kalır. Diğer çalışmaların yanında tutmak için araç çubuğundaki “Kabuğu yeni sekmede aç” seçeneğini kullanın.</value>
+  </data>
+  <data name="InspectCommand" xml:space="preserve">
+    <value>Komut</value>
+  </data>
+  <data name="InspectCreated" xml:space="preserve">
+    <value>Oluşturulma</value>
+  </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>Sürücü</value>
+  </data>
+  <data name="InspectEntrypoint" xml:space="preserve">
+    <value>Giriş noktası</value>
+  </data>
+  <data name="InspectFailedTitle" xml:space="preserve">
+    <value>Kaynak incelenemedi</value>
+  </data>
+  <data name="InspectHostName" xml:space="preserve">
+    <value>Ana bilgisayar adı</value>
+  </data>
+  <data name="InspectId" xml:space="preserve">
+    <value>Kimlik</value>
+  </data>
+  <data name="InspectImage" xml:space="preserve">
+    <value>İmaj</value>
+  </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>Dahili</value>
+  </data>
+  <data name="InspectIpAddress" xml:space="preserve">
+    <value>IP adresi</value>
+  </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>Etiketler</value>
+  </data>
+  <data name="InspectMountPoint" xml:space="preserve">
+    <value>Bağlama noktası</value>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>Ad</value>
+  </data>
+  <data name="InspectNetworkMode" xml:space="preserve">
+    <value>Ağ modu</value>
+  </data>
+  <data name="InspectOs" xml:space="preserve">
+    <value>İşletim sistemi</value>
+  </data>
+  <data name="InspectRunning" xml:space="preserve">
+    <value>Çalışıyor</value>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>Kapsam</value>
+  </data>
+  <data name="InspectStarted" xml:space="preserve">
+    <value>Başlatılma</value>
+  </data>
+  <data name="InspectState" xml:space="preserve">
+    <value>Durum</value>
+  </data>
+  <data name="InspectSubnets" xml:space="preserve">
+    <value>Alt ağlar</value>
+  </data>
+  <data name="InspectTimeNeverSet" xml:space="preserve">
+    <value>Hiçbir zaman</value>
+  </data>
+  <data name="InspectWorkingDirectory" xml:space="preserve">
+    <value>Çalışma dizini</value>
+  </data>
+  <data name="InstallDocker" xml:space="preserve">
+    <value>Docker'ı yükle</value>
+  </data>
+  <data name="InstallGuideName" xml:space="preserve">
+    <value>Docker kurulum kılavuzunu aç</value>
+  </data>
+  <data name="LoadedRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Yüklü satır yok} one {# yüklü satır} other {# yüklü satır}}</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Docker kaynakları yükleniyor</value>
+  </data>
+  <data name="LogFileTypeName" xml:space="preserve">
+    <value>Konteyner günlükleri</value>
+  </data>
+  <data name="LogSearchContextLabel" xml:space="preserve">
+    <value>Bağlam</value>
+  </data>
+  <data name="LogSearchContextName" xml:space="preserve">
+    <value>Arama bağlam satırları</value>
+  </data>
+  <data name="LogSearchTooltip" xml:space="preserve">
+    <value>Bu konteynerin günlüklerini Docker ana bilgisayarında arayın. Aramak için Return tuşuna basın.</value>
+  </data>
+  <data name="LogSearchWatermark" xml:space="preserve">
+    <value>Bu konteynerin günlüklerinde ara</value>
+  </data>
+  <data name="LogsErrorTitle" xml:space="preserve">
+    <value>Docker günlükleri</value>
+  </data>
+  <data name="LogsView" xml:space="preserve">
+    <value>Günlükler</value>
+  </data>
+  <data name="MatchingRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Eşleşen satır yok} one {# eşleşen satır} other {# eşleşen satır}}</value>
+  </data>
+  <data name="NetworkIo" xml:space="preserve">
+    <value>Ağ G/Ç</value>
+  </data>
+  <data name="NetworksNavName" xml:space="preserve">
+    <value>Ağlar, {count, number}</value>
+  </data>
+  <data name="NetworksSection" xml:space="preserve">
+    <value>Ağlar</value>
+  </data>
+  <data name="NoLogRowsBody" xml:space="preserve">
+    <value>Bu konteynerin geçerli görünüm için günlüğü yok.</value>
+  </data>
+  <data name="NoLogRowsHeading" xml:space="preserve">
+    <value>Günlük satırı yok</value>
+  </data>
+  <data name="OpenShellInNewTab" xml:space="preserve">
+    <value>Kabuğu yeni sekmede aç</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Docker paneli</value>
+  </data>
+  <data name="PauseContainer" xml:space="preserve">
+    <value>Konteyneri duraklat</value>
+  </data>
+  <data name="PauseStackName" xml:space="preserve">
+    <value>{stack} yığınını duraklat</value>
+  </data>
+  <data name="PauseStackTooltip" xml:space="preserve">
+    <value>{stack} içindeki çalışan konteynerleri duraklat</value>
+  </data>
+  <data name="ReadingResourcesBody" xml:space="preserve">
+    <value>Docker bu bilgisayarda ve kayıtlı bir SSH bağlantısı üzerinden aynı şekilde çalışır.</value>
+  </data>
+  <data name="ReadingResourcesHeading" xml:space="preserve">
+    <value>Docker kaynakları okunuyor…</value>
+  </data>
+  <data name="RefreshResources" xml:space="preserve">
+    <value>Docker kaynaklarını yenile</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Kaynak yok} one {# kaynak} other {# kaynak}}</value>
+  </data>
+  <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
+    <value>{count, plural, =0 {Kaynak yok} one {# kaynak} other {# kaynak}} · Boyutlar yükleniyor…</value>
+  </data>
+  <data name="ResourceTypesName" xml:space="preserve">
+    <value>Docker kaynak türleri</value>
+  </data>
+  <data name="ResourceViewName" xml:space="preserve">
+    <value>Kaynak görünümü</value>
+  </data>
+  <data name="RestartContainer" xml:space="preserve">
+    <value>Konteyneri yeniden başlat</value>
+  </data>
+  <data name="RestartStackName" xml:space="preserve">
+    <value>{stack} yığınını yeniden başlat</value>
+  </data>
+  <data name="RestartStackTooltip" xml:space="preserve">
+    <value>{stack} içindeki çalışan konteynerleri yeniden başlat</value>
+  </data>
+  <data name="ResumeContainer" xml:space="preserve">
+    <value>Konteyneri devam ettir</value>
+  </data>
+  <data name="ResumeStackName" xml:space="preserve">
+    <value>{stack} yığınını devam ettir</value>
+  </data>
+  <data name="ResumeStackTooltip" xml:space="preserve">
+    <value>{stack} içindeki duraklatılmış konteynerleri devam ettir</value>
+  </data>
+  <data name="RunningContainerCount" xml:space="preserve">
+    <value>{count, number} çalışıyor</value>
+  </data>
+  <data name="SaveLogsDialogTitle" xml:space="preserve">
+    <value>Konteyner günlüklerini kaydet</value>
+  </data>
+  <data name="SectionListName" xml:space="preserve">
+    <value>{section, select, Containers {Docker konteynerleri} Images {Docker imajları} Volumes {Docker birimleri} Networks {Docker ağları} other {Docker}}</value>
+  </data>
+  <data name="ShellFindingMessage" xml:space="preserve">
+    <value>Bu konteyner içindeki yaygın etkileşimli kabuk yolları denetleniyor.</value>
+  </data>
+  <data name="ShellFindingTitle" xml:space="preserve">
+    <value>Konteyner kabuğu aranıyor…</value>
+  </data>
+  <data name="ShellNeedsResume" xml:space="preserve">
+    <value>Kabuk açmak için konteyneri devam ettirin</value>
+  </data>
+  <data name="ShellNeedsStart" xml:space="preserve">
+    <value>Kabuk açmak için konteyneri başlatın</value>
+  </data>
+  <data name="ShellNotFoundTitle" xml:space="preserve">
+    <value>Etkileşimli kabuk bulunamadı</value>
+  </data>
+  <data name="ShellNotRunningMessage" xml:space="preserve">
+    <value>İçinde kabuk açmak için bu konteyneri başlatın.</value>
+  </data>
+  <data name="ShellNotRunningTitle" xml:space="preserve">
+    <value>Konteyner çalışmıyor</value>
+  </data>
+  <data name="ShellOpeningTitle" xml:space="preserve">
+    <value>Konteyner kabuğu açılıyor…</value>
+  </data>
+  <data name="ShellUnavailableTitle" xml:space="preserve">
+    <value>Konteyner kabuğu kullanılamıyor</value>
+  </data>
+  <data name="ShellView" xml:space="preserve">
+    <value>Kabuk</value>
+  </data>
+  <data name="StackActionDone" xml:space="preserve">
+    <value>{action, select, start {{stack} başlatıldı · {count, plural, one {# konteyner} other {# konteyner}}} stop {{stack} durduruldu · {count, plural, one {# konteyner} other {# konteyner}}} restart {{stack} yeniden başlatıldı · {count, plural, one {# konteyner} other {# konteyner}}} pause {{stack} duraklatıldı · {count, plural, one {# konteyner} other {# konteyner}}} resume {{stack} devam ettirildi · {count, plural, one {# konteyner} other {# konteyner}}} other {{stack} güncellendi · {count, plural, one {# konteyner} other {# konteyner}}}}</value>
+  </data>
+  <data name="StackActionFailed" xml:space="preserve">
+    <value>{action, select, start {{stack} içindeki tüm konteynerler başlatılamadı} stop {{stack} içindeki tüm konteynerler durdurulamadı} restart {{stack} içindeki tüm konteynerler yeniden başlatılamadı} pause {{stack} içindeki tüm konteynerler duraklatılamadı} resume {{stack} içindeki tüm konteynerler devam ettirilemedi} other {{stack} içindeki tüm konteynerler güncellenemedi}}</value>
+  </data>
+  <data name="StackRunningSummary" xml:space="preserve">
+    <value>{running, number}/{count, number} çalışıyor</value>
+  </data>
+  <data name="StackStandaloneContainers" xml:space="preserve">
+    <value>Bağımsız konteynerler</value>
+  </data>
+  <data name="StackStoppedSummary" xml:space="preserve">
+    <value>{count, number} durduruldu</value>
+  </data>
+  <data name="StartContainer" xml:space="preserve">
+    <value>Konteyneri başlat</value>
+  </data>
+  <data name="StartStackName" xml:space="preserve">
+    <value>{stack} yığınını başlat</value>
+  </data>
+  <data name="StartStackTooltip" xml:space="preserve">
+    <value>{stack} içindeki tüm konteynerleri başlat</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Docker'a bağlanılıyor…</value>
+  </data>
+  <data name="StatusRetryAvailable" xml:space="preserve">
+    <value>Yeniden denenebilir</value>
+  </data>
+  <data name="StopContainer" xml:space="preserve">
+    <value>Konteyneri durdur</value>
+  </data>
+  <data name="StopStackName" xml:space="preserve">
+    <value>{stack} yığınını durdur</value>
+  </data>
+  <data name="StopStackTooltip" xml:space="preserve">
+    <value>{stack} içindeki tüm konteynerleri durdur</value>
+  </data>
+  <data name="UnavailableBody" xml:space="preserve">
+    <value>Tekrar kontrol etmek için Yeniden dene seçeneğini kullanın.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Docker kaynakları kullanılamıyor</value>
+  </data>
+  <data name="UnavailableTitle" xml:space="preserve">
+    <value>Docker kullanılamıyor</value>
+  </data>
+  <data name="VolumesNavName" xml:space="preserve">
+    <value>Birimler, {count, number}</value>
+  </data>
+  <data name="VolumesSection" xml:space="preserve">
+    <value>Birimler</value>
+  </data>
+</root>

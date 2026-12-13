@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BlockIo" xml:space="preserve">
+    <value>Block I/O</value>
+  </data>
+  <data name="ChooseViewTooltip" xml:space="preserve">
+    <value>เลือกมุมมอง</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>ปิดพาเนล Docker</value>
+  </data>
+  <data name="CollapseStack" xml:space="preserve">
+    <value>ยุบ {name}</value>
+  </data>
+  <data name="ConnectionLabel" xml:space="preserve">
+    <value>การเชื่อมต่อ · {name}</value>
+  </data>
+  <data name="ConnectionLocal" xml:space="preserve">
+    <value>ในเครื่อง</value>
+  </data>
+  <data name="ContainerActionDone" xml:space="preserve">
+    <value>{action, select, start {เริ่มคอนเทนเนอร์แล้ว} stop {หยุดคอนเทนเนอร์แล้ว} restart {รีสตาร์ทคอนเทนเนอร์แล้ว} pause {หยุดคอนเทนเนอร์ชั่วคราวแล้ว} resume {คอนเทนเนอร์กลับมาทำงานต่อแล้ว} other {อัปเดตคอนเทนเนอร์แล้ว}}</value>
+  </data>
+  <data name="ContainerActionFailed" xml:space="preserve">
+    <value>{action, select, start {ไม่สามารถเริ่มคอนเทนเนอร์ได้} stop {ไม่สามารถหยุดคอนเทนเนอร์ได้} restart {ไม่สามารถรีสตาร์ทคอนเทนเนอร์ได้} pause {ไม่สามารถหยุดคอนเทนเนอร์ชั่วคราวได้} resume {ไม่สามารถให้คอนเทนเนอร์ทำงานต่อได้} other {ไม่สามารถอัปเดตคอนเทนเนอร์ได้}}</value>
+  </data>
+  <data name="ContainersNavName" xml:space="preserve">
+    <value>คอนเทนเนอร์, {count, number}</value>
+  </data>
+  <data name="ContainersSection" xml:space="preserve">
+    <value>คอนเทนเนอร์</value>
+  </data>
+  <data name="DownloadLogs" xml:space="preserve">
+    <value>ดาวน์โหลดล็อกทั้งหมดของคอนเทนเนอร์</value>
+  </data>
+  <data name="DownloadLogsNoSelection" xml:space="preserve">
+    <value>เลือกคอนเทนเนอร์ก่อนดาวน์โหลดล็อก</value>
+  </data>
+  <data name="EmptySectionBody" xml:space="preserve">
+    <value>เลือกประเภททรัพยากรอื่นหรือรีเฟรชเอ็นจิน</value>
+  </data>
+  <data name="EmptySectionHeading" xml:space="preserve">
+    <value>ไม่มีทรัพยากรในส่วนนี้</value>
+  </data>
+  <data name="EngineCanceled" xml:space="preserve">
+    <value>การดำเนินการของ Docker ถูกยกเลิก</value>
+  </data>
+  <data name="EngineCommandFailed" xml:space="preserve">
+    <value>Docker ไม่สามารถดำเนินการนี้ให้เสร็จสมบูรณ์ได้</value>
+  </data>
+  <data name="EngineConnectFailed" xml:space="preserve">
+    <value>Asura ไม่สามารถเชื่อมต่อกับเป้าหมายนี้ได้</value>
+  </data>
+  <data name="EngineConnectedStatus" xml:space="preserve">
+    <value>เชื่อมต่อเอ็นจิน Docker แล้ว · {name}</value>
+  </data>
+  <data name="EngineConnectingStatus" xml:space="preserve">
+    <value>กำลังเชื่อมต่อเอ็นจิน Docker · {name}</value>
+  </data>
+  <data name="EngineConnectionUnsupported" xml:space="preserve">
+    <value>พาเนล Docker รองรับการเชื่อมต่อในเครื่องและผ่าน SSH</value>
+  </data>
+  <data name="EngineFileProbeInvalid" xml:space="preserve">
+    <value>การตรวจสอบระบบไฟล์ของคอนเทนเนอร์ส่งค่าตอบกลับที่ไม่ถูกต้อง</value>
+  </data>
+  <data name="EngineHeading" xml:space="preserve">
+    <value>เอ็นจิน</value>
+  </data>
+  <data name="EngineLogSliceTooLarge" xml:space="preserve">
+    <value>ช่วงล็อกที่เลือกมีขนาดเกินขีดจำกัดการแสดงผล 16 MB ให้จำกัดขอบเขตการค้นหาให้แคบลงหรือดาวน์โหลดล็อกฉบับเต็ม</value>
+  </data>
+  <data name="EngineNetworkNoFilesystem" xml:space="preserve">
+    <value>เครือข่าย Docker ไม่มีระบบไฟล์</value>
+  </data>
+  <data name="EngineNoBrowseShell" xml:space="preserve">
+    <value>ทรัพยากร Docker นี้ไม่มีเชลล์ POSIX ที่รองรับสำหรับการเรียกดูระบบไฟล์แบบตื้น</value>
+  </data>
+  <data name="EngineNoShell" xml:space="preserve">
+    <value>คอนเทนเนอร์ไม่มีเชลล์แบบโต้ตอบที่รองรับใดๆ เลย: {shells}</value>
+  </data>
+  <data name="EngineNotConnectedStatus" xml:space="preserve">
+    <value>ยังไม่ได้เชื่อมต่อเอ็นจิน Docker · {name}</value>
+  </data>
+  <data name="EngineOutputTooLarge" xml:space="preserve">
+    <value>Docker ส่งข้อมูลกลับมามากกว่า {megabytes} MB</value>
+  </data>
+  <data name="EnginePlatformUnknown" xml:space="preserve">
+    <value>เอ็นจิน Docker</value>
+  </data>
+  <data name="EngineResponseUnreadable" xml:space="preserve">
+    <value>Docker ส่งคำตอบกลับมาในรูปแบบที่ Asura อ่านไม่ได้</value>
+  </data>
+  <data name="EngineRunningStatus" xml:space="preserve">
+    <value>กำลังทำงาน {count, number} รายการ · Docker {version}</value>
+  </data>
+  <data name="EngineRuntimeUnavailable" xml:space="preserve">
+    <value>ไม่ได้ติดตั้ง Docker ในสภาพแวดล้อมนี้ หรือ daemon ยังไม่ทำงาน ติดตั้งหรือเริ่ม Docker แล้วลองใหม่</value>
+  </data>
+  <data name="EngineTimedOut" xml:space="preserve">
+    <value>Docker ไม่ตอบสนองก่อนหมดเวลาการดำเนินการ</value>
+  </data>
+  <data name="EngineUnavailableStatus" xml:space="preserve">
+    <value>เอ็นจิน Docker ไม่พร้อมใช้งาน · {name}</value>
+  </data>
+  <data name="EngineVersionLabel" xml:space="preserve">
+    <value>Docker {version}</value>
+  </data>
+  <data name="EngineVolumeNeedsImage" xml:space="preserve">
+    <value>การเรียกดูวอลุ่มต้องใช้อิมเมจ Docker ในเครื่องเพื่อเมานต์ ดึงหรือสร้างอิมเมจแล้วลองใหม่</value>
+  </data>
+  <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
+    <value>การเรียกดูวอลุ่มต้องใช้อิมเมจในเครื่องที่มีเชลล์ POSIX ที่รองรับ</value>
+  </data>
+  <data name="ExpandStack" xml:space="preserve">
+    <value>ขยาย {name}</value>
+  </data>
+  <data name="FilesBrowserTitle" xml:space="preserve">
+    <value>ไฟล์ของ {name}</value>
+  </data>
+  <data name="FilesContinuationInvalid" xml:space="preserve">
+    <value>โทเค็นสำหรับโหลดไฟล์ Docker เพิ่มเติมไม่ถูกต้อง</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>ตำแหน่งนี้ไม่ได้อยู่ในทรัพยากร Docker ที่เลือก</value>
+  </data>
+  <data name="FilesNeedResume" xml:space="preserve">
+    <value>ให้คอนเทนเนอร์ทำงานต่อเพื่อเรียกดูไฟล์</value>
+  </data>
+  <data name="FilesNeedStart" xml:space="preserve">
+    <value>เริ่มคอนเทนเนอร์เพื่อเรียกดูไฟล์</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>การเรียกดูทรัพยากร Docker เป็นแบบอ่านอย่างเดียว</value>
+  </data>
+  <data name="FilesView" xml:space="preserve">
+    <value>ไฟล์</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>ติดตาม</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>ติดตามล็อกคอนเทนเนอร์</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>แสดงบรรทัดล็อกใหม่ต่อเนื่องเมื่อมีข้อมูลเข้ามา</value>
+  </data>
+  <data name="ImagesNavName" xml:space="preserve">
+    <value>อิมเมจ, {count, number}</value>
+  </data>
+  <data name="ImagesSection" xml:space="preserve">
+    <value>อิมเมจ</value>
+  </data>
+  <data name="InfoView" xml:space="preserve">
+    <value>ข้อมูล</value>
+  </data>
+  <data name="InlineShellMessage" xml:space="preserve">
+    <value>เชลล์นี้จะอยู่ในพาเนล Docker หากต้องการเปิดเคียงข้างกับงานอื่น ให้ใช้ “เปิดเชลล์ในแท็บใหม่” บนแถบเครื่องมือ</value>
+  </data>
+  <data name="InspectCommand" xml:space="preserve">
+    <value>คำสั่ง</value>
+  </data>
+  <data name="InspectCreated" xml:space="preserve">
+    <value>สร้างเมื่อ</value>
+  </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>ไดรเวอร์</value>
+  </data>
+  <data name="InspectEntrypoint" xml:space="preserve">
+    <value>Entrypoint</value>
+  </data>
+  <data name="InspectFailedTitle" xml:space="preserve">
+    <value>ไม่สามารถตรวจสอบทรัพยากรได้</value>
+  </data>
+  <data name="InspectHostName" xml:space="preserve">
+    <value>ชื่อโฮสต์</value>
+  </data>
+  <data name="InspectId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="InspectImage" xml:space="preserve">
+    <value>อิมเมจ</value>
+  </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>ภายใน</value>
+  </data>
+  <data name="InspectIpAddress" xml:space="preserve">
+    <value>ที่อยู่ IP</value>
+  </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>ป้ายกำกับ</value>
+  </data>
+  <data name="InspectMountPoint" xml:space="preserve">
+    <value>จุดเมานต์</value>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>ชื่อ</value>
+  </data>
+  <data name="InspectNetworkMode" xml:space="preserve">
+    <value>โหมดเครือข่าย</value>
+  </data>
+  <data name="InspectOs" xml:space="preserve">
+    <value>ระบบปฏิบัติการ</value>
+  </data>
+  <data name="InspectRunning" xml:space="preserve">
+    <value>กำลังทำงาน</value>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>ขอบเขต</value>
+  </data>
+  <data name="InspectStarted" xml:space="preserve">
+    <value>เริ่มเมื่อ</value>
+  </data>
+  <data name="InspectState" xml:space="preserve">
+    <value>สถานะ</value>
+  </data>
+  <data name="InspectSubnets" xml:space="preserve">
+    <value>ซับเน็ต</value>
+  </data>
+  <data name="InspectTimeNeverSet" xml:space="preserve">
+    <value>ไม่เคย</value>
+  </data>
+  <data name="InspectWorkingDirectory" xml:space="preserve">
+    <value>ไดเรกทอรีทำงาน</value>
+  </data>
+  <data name="InstallDocker" xml:space="preserve">
+    <value>ติดตั้ง Docker</value>
+  </data>
+  <data name="InstallGuideName" xml:space="preserve">
+    <value>เปิดคู่มือการติดตั้ง Docker</value>
+  </data>
+  <data name="LoadedRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {ไม่มีแถวที่โหลด} other {โหลดแล้ว # แถว}}</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>กำลังโหลดทรัพยากร Docker</value>
+  </data>
+  <data name="LogFileTypeName" xml:space="preserve">
+    <value>ล็อกคอนเทนเนอร์</value>
+  </data>
+  <data name="LogSearchContextLabel" xml:space="preserve">
+    <value>บริบท</value>
+  </data>
+  <data name="LogSearchContextName" xml:space="preserve">
+    <value>จำนวนบรรทัดบริบทการค้นหา</value>
+  </data>
+  <data name="LogSearchTooltip" xml:space="preserve">
+    <value>ค้นหาล็อกของคอนเทนเนอร์นี้บนโฮสต์ Docker กด Return เพื่อค้นหา</value>
+  </data>
+  <data name="LogSearchWatermark" xml:space="preserve">
+    <value>ค้นหาล็อกของคอนเทนเนอร์นี้</value>
+  </data>
+  <data name="LogsErrorTitle" xml:space="preserve">
+    <value>ล็อก Docker</value>
+  </data>
+  <data name="LogsView" xml:space="preserve">
+    <value>ล็อก</value>
+  </data>
+  <data name="MatchingRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {ไม่มีแถวที่ตรงกัน} other {ตรงกัน # แถว}}</value>
+  </data>
+  <data name="NetworkIo" xml:space="preserve">
+    <value>Network I/O</value>
+  </data>
+  <data name="NetworksNavName" xml:space="preserve">
+    <value>เครือข่าย, {count, number}</value>
+  </data>
+  <data name="NetworksSection" xml:space="preserve">
+    <value>เครือข่าย</value>
+  </data>
+  <data name="NoLogRowsBody" xml:space="preserve">
+    <value>คอนเทนเนอร์นี้ไม่มีล็อกสำหรับมุมมองปัจจุบัน</value>
+  </data>
+  <data name="NoLogRowsHeading" xml:space="preserve">
+    <value>ไม่มีแถวล็อก</value>
+  </data>
+  <data name="OpenShellInNewTab" xml:space="preserve">
+    <value>เปิดเชลล์ในแท็บใหม่</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>พาเนล Docker</value>
+  </data>
+  <data name="PauseContainer" xml:space="preserve">
+    <value>หยุดคอนเทนเนอร์ชั่วคราว</value>
+  </data>
+  <data name="PauseStackName" xml:space="preserve">
+    <value>หยุด {stack} ชั่วคราว</value>
+  </data>
+  <data name="PauseStackTooltip" xml:space="preserve">
+    <value>หยุดคอนเทนเนอร์ที่กำลังทำงานใน {stack} ชั่วคราว</value>
+  </data>
+  <data name="ReadingResourcesBody" xml:space="preserve">
+    <value>Docker ทำงานแบบเดียวกันทั้งบนเครื่องนี้และผ่านการเชื่อมต่อ SSH ที่บันทึกไว้</value>
+  </data>
+  <data name="ReadingResourcesHeading" xml:space="preserve">
+    <value>กำลังอ่านทรัพยากร Docker…</value>
+  </data>
+  <data name="RefreshResources" xml:space="preserve">
+    <value>รีเฟรชทรัพยากร Docker</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {ไม่มีทรัพยากร} other {# ทรัพยากร}}</value>
+  </data>
+  <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
+    <value>{count, plural, =0 {ไม่มีทรัพยากร} other {# ทรัพยากร}} · กำลังโหลดขนาด…</value>
+  </data>
+  <data name="ResourceTypesName" xml:space="preserve">
+    <value>ประเภททรัพยากร Docker</value>
+  </data>
+  <data name="ResourceViewName" xml:space="preserve">
+    <value>มุมมองทรัพยากร</value>
+  </data>
+  <data name="RestartContainer" xml:space="preserve">
+    <value>รีสตาร์ทคอนเทนเนอร์</value>
+  </data>
+  <data name="RestartStackName" xml:space="preserve">
+    <value>รีสตาร์ท {stack}</value>
+  </data>
+  <data name="RestartStackTooltip" xml:space="preserve">
+    <value>รีสตาร์ทคอนเทนเนอร์ที่กำลังทำงานใน {stack}</value>
+  </data>
+  <data name="ResumeContainer" xml:space="preserve">
+    <value>ให้คอนเทนเนอร์ทำงานต่อ</value>
+  </data>
+  <data name="ResumeStackName" xml:space="preserve">
+    <value>ให้ {stack} ทำงานต่อ</value>
+  </data>
+  <data name="ResumeStackTooltip" xml:space="preserve">
+    <value>ให้คอนเทนเนอร์ที่หยุดชั่วคราวใน {stack} ทำงานต่อ</value>
+  </data>
+  <data name="RunningContainerCount" xml:space="preserve">
+    <value>กำลังทำงาน {count, number} รายการ</value>
+  </data>
+  <data name="SaveLogsDialogTitle" xml:space="preserve">
+    <value>บันทึกล็อกคอนเทนเนอร์</value>
+  </data>
+  <data name="SectionListName" xml:space="preserve">
+    <value>{section, select, Containers {คอนเทนเนอร์ Docker} Images {อิมเมจ Docker} Volumes {วอลุ่ม Docker} Networks {เครือข่าย Docker} other {Docker}}</value>
+  </data>
+  <data name="ShellFindingMessage" xml:space="preserve">
+    <value>กำลังตรวจสอบพาธเชลล์แบบโต้ตอบทั่วไปภายในคอนเทนเนอร์นี้</value>
+  </data>
+  <data name="ShellFindingTitle" xml:space="preserve">
+    <value>กำลังค้นหาเชลล์ของคอนเทนเนอร์…</value>
+  </data>
+  <data name="ShellNeedsResume" xml:space="preserve">
+    <value>ให้คอนเทนเนอร์ทำงานต่อเพื่อเปิดเชลล์</value>
+  </data>
+  <data name="ShellNeedsStart" xml:space="preserve">
+    <value>เริ่มคอนเทนเนอร์เพื่อเปิดเชลล์</value>
+  </data>
+  <data name="ShellNotFoundTitle" xml:space="preserve">
+    <value>ไม่พบเชลล์แบบโต้ตอบ</value>
+  </data>
+  <data name="ShellNotRunningMessage" xml:space="preserve">
+    <value>เริ่มคอนเทนเนอร์นี้เพื่อเปิดเชลล์ภายใน</value>
+  </data>
+  <data name="ShellNotRunningTitle" xml:space="preserve">
+    <value>คอนเทนเนอร์ไม่ได้ทำงานอยู่</value>
+  </data>
+  <data name="ShellOpeningTitle" xml:space="preserve">
+    <value>กำลังเปิดเชลล์ของคอนเทนเนอร์…</value>
+  </data>
+  <data name="ShellUnavailableTitle" xml:space="preserve">
+    <value>เชลล์ของคอนเทนเนอร์ไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="ShellView" xml:space="preserve">
+    <value>เชลล์</value>
+  </data>
+  <data name="StackActionDone" xml:space="preserve">
+    <value>{action, select, start {เริ่ม {stack} แล้ว · {count, plural, other {# คอนเทนเนอร์}}} stop {หยุด {stack} แล้ว · {count, plural, other {# คอนเทนเนอร์}}} restart {รีสตาร์ท {stack} แล้ว · {count, plural, other {# คอนเทนเนอร์}}} pause {หยุด {stack} ชั่วคราวแล้ว · {count, plural, other {# คอนเทนเนอร์}}} resume {{stack} กลับมาทำงานต่อแล้ว · {count, plural, other {# คอนเทนเนอร์}}} other {อัปเดต {stack} แล้ว · {count, plural, other {# คอนเทนเนอร์}}}}</value>
+  </data>
+  <data name="StackActionFailed" xml:space="preserve">
+    <value>{action, select, start {ไม่สามารถเริ่มทุกคอนเทนเนอร์ใน {stack} ได้} stop {ไม่สามารถหยุดทุกคอนเทนเนอร์ใน {stack} ได้} restart {ไม่สามารถรีสตาร์ททุกคอนเทนเนอร์ใน {stack} ได้} pause {ไม่สามารถหยุดทุกคอนเทนเนอร์ใน {stack} ชั่วคราวได้} resume {ไม่สามารถให้ทุกคอนเทนเนอร์ใน {stack} ทำงานต่อได้} other {ไม่สามารถอัปเดตทุกคอนเทนเนอร์ใน {stack} ได้}}</value>
+  </data>
+  <data name="StackRunningSummary" xml:space="preserve">
+    <value>กำลังทำงาน {running, number}/{count, number}</value>
+  </data>
+  <data name="StackStandaloneContainers" xml:space="preserve">
+    <value>คอนเทนเนอร์แบบเดี่ยว</value>
+  </data>
+  <data name="StackStoppedSummary" xml:space="preserve">
+    <value>หยุดแล้ว {count, number} รายการ</value>
+  </data>
+  <data name="StartContainer" xml:space="preserve">
+    <value>เริ่มคอนเทนเนอร์</value>
+  </data>
+  <data name="StartStackName" xml:space="preserve">
+    <value>เริ่ม {stack}</value>
+  </data>
+  <data name="StartStackTooltip" xml:space="preserve">
+    <value>เริ่มทุกคอนเทนเนอร์ใน {stack}</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>กำลังเชื่อมต่อ Docker…</value>
+  </data>
+  <data name="StatusRetryAvailable" xml:space="preserve">
+    <value>สามารถลองใหม่ได้</value>
+  </data>
+  <data name="StopContainer" xml:space="preserve">
+    <value>หยุดคอนเทนเนอร์</value>
+  </data>
+  <data name="StopStackName" xml:space="preserve">
+    <value>หยุด {stack}</value>
+  </data>
+  <data name="StopStackTooltip" xml:space="preserve">
+    <value>หยุดทุกคอนเทนเนอร์ใน {stack}</value>
+  </data>
+  <data name="UnavailableBody" xml:space="preserve">
+    <value>ใช้ ลองใหม่ เพื่อตรวจสอบอีกครั้ง</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>ทรัพยากร Docker ไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="UnavailableTitle" xml:space="preserve">
+    <value>Docker ไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="VolumesNavName" xml:space="preserve">
+    <value>วอลุ่ม, {count, number}</value>
+  </data>
+  <data name="VolumesSection" xml:space="preserve">
+    <value>วอลุ่ม</value>
+  </data>
+</root>

@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>Tindakan peramban dibatalkan.</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>Peramban tidak dapat menyelesaikan tindakan tersebut.</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>Peramban tidak dapat menyelesaikan tindakan tersebut. Coba lagi.</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>Peramban tidak menyelesaikan tindakan tersebut tepat waktu. Coba lagi.</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>Tindakan peramban</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>Alamat peramban</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>Saran alamat peramban</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>Autentikasi HTTP ditambahkan. Kata sandi hanya disimpan di {store}.</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>Autentikasi HTTP dilepas dari profil ini.</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>Masukkan kata sandi sebelum melampirkan autentikasi HTTP.</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, other {Kata sandi autentikasi HTTP tidak boleh lebih dari # byte UTF-8.}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>Port autentikasi HTTP harus kosong atau berupa angka dari 1 hingga 65535.</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan info masuk dengan nilai ini. Periksa host, port, realm, dan nama pengguna, lalu simpan lagi.</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>Autentikasi HTTP dihapus, tetapi kata sandinya tidak dapat dihapus dari {store}. Hapus di Pengaturan › Keamanan &amp; Rahasia.</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>Pilih rute jaringan yang diizinkan untuk menggunakan kata sandi ini.</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>Autentikasi HTTP diperbarui. Panel peramban yang terbuka tetap menggunakan revisi profil yang disematkan.</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>Autentikasi HTTP diperbarui, tetapi kata sandi sebelumnya tidak dapat dihapus dari {store}. Hapus di Pengaturan › Keamanan &amp; Rahasia.</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>Otomatisasi peramban dijeda setelah tindakan yang tidak pasti atau tidak diizinkan. Halaman tetap dipertahankan; buka tab baru untuk melanjutkan otomatisasi.</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>Peramban tidak dapat dijalankan.</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>Status peramban tidak tersedia.</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>Peramban berhenti.</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>Profil bawaan memiliki satu sesi peramban terenkripsi per ruang kerja. Pengaturan tidak akan menghapus data lintas ruang kerja.</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>Profil peramban default harus tetap aktif dan tidak dapat menggunakan kredensial tersimpan.</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>Profil peramban default tidak dapat dihapus.</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Asura tidak memercayai sertifikat untuk {address}.</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>Sertifikat ditolak</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>Pilih tempat menyimpan {fileName}. File yang disimpan berada di luar profil peramban terenkripsi.</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>Pilih lokasi unduhan</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>Kategori data peramban yang dipilih telah dihapus dari revisi profil ini.</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>Tutup tab peramban yang menggunakan profil persis ini, lalu atur ulang konten web tersimpannya.</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>Cookie telah dihapus dari revisi profil peramban ini.</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>Penghapusan data peramban dibatalkan.</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>Data peramban tersimpan dipertahankan selama pemulihan tertunda. Coba pulihkan lagi sebelum menghapusnya.</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>Penghapusan data peramban tidak tersedia di versi Asura ini.</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>Status peramban terenkripsi dari profil yang dipilih telah dihapus.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Hapus riwayat penjelajahan</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>Data peramban telah dihapus; penghapusan riwayat penjelajahan dibatalkan.</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>Data peramban telah dihapus, tetapi Asura tidak dapat menghapus riwayat penjelajahan. Coba hapus lagi.</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>Autentikasi HTTP telah dihapus dari revisi profil peramban ini.</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>Revisi profil ini tidak memiliki data peramban.</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>Peramban tertanam tidak mengonfirmasi bahwa data profil telah dihapus.</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>Peramban yang terbuka masih menggunakan revisi lain dari profil ini. Tutup terlebih dahulu sebelum menghapus data.</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>Penghapusan profil peramban dibatalkan.</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>Tidak dapat membuka profil peramban terenkripsi untuk menghapusnya.</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>Peramban tertanam tidak dapat menghapus revisi profil ini.</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>Tutup pencarian di halaman</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>Tutup pencarian</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Tutup panel Peramban</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Koneksi peramban gagal</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>Salin Alamat Gambar</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>Salin Alamat Tautan</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>Alat Pengembang</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>Buka Gambar di Tab Baru</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>Buka Tautan di Panel Baru</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>Data peramban tersimpan dipertahankan saat peramban tidak tersedia. Gunakan Coba lagi peramban untuk memulihkannya.</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>Alat pengembang</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>Alat pengembang tidak tersedia sebelum peramban siap.</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>Halaman ini mencoba menginterupsi peramban dengan dialog.</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>Dialog halaman diblokir</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>Tutup pemberitahuan peristiwa peramban</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>Dokumen peramban berubah setelah navigasi diizinkan.</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>Tidak ada file yang disimpan.</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>Unduhan dibatalkan</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>File disimpan ke lokasi yang Anda pilih.</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>{fileName} disimpan ke lokasi yang Anda pilih.</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>Unduhan selesai</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>Progres unduhan</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>Diterima {received}.</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>Diterima {received} dari {total}.</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>Mengunduh {fileName}</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>Data sesi peramban persisten dienkripsi antarpeluncuran aplikasi.</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>Mesin peramban tertanam gagal.</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>Masukkan alamat HTTP atau HTTPS lengkap, seperti https://example.com.</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>Pemberitahuan peristiwa peramban</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>Cari di halaman</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>Cari di halaman</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number} dari {count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Tidak ada yang cocok</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>Jumlah hasil pencarian</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Mencari…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>Cari teks di halaman</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>Maju</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>Kembali</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>Maju</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Asura tidak dapat menghapus riwayat penjelajahan. Coba lagi.</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>Tidak ada entri berikutnya dalam riwayat peramban.</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>Tidak ada entri sebelumnya dalam riwayat peramban.</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>Riwayat penjelajahan tidak tersedia saat ini. Halaman yang Anda kunjungi tidak disimpan ke dalamnya.</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>Riwayat penjelajahan tidak tersedia saat ini. Coba lagi.</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>Peramban tidak dapat menavigasi sebelum renderer aslinya siap.</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>Peramban tidak melaporkan alamat tingkat atas yang selesai dimuat.</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>Peramban sudah memiliki navigasi tingkat atas yang sedang berlangsung.</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>Halaman diblokir karena sertifikatnya tidak dapat dipercaya.</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>Peramban tidak dapat memuat halaman yang diminta.</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>Halaman tidak tersedia karena jaringan tidak dapat dijangkau.</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>Peramban memblokir navigasi tingkat atas di luar kebijakan tujuan yang disetujui.</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>Halaman terlalu lama merespons.</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>Peramban memblokir alamat tingkat atas yang tidak didukung.</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>Hasil pencarian berikutnya</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>Hasil berikutnya</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>Tidak ada data web tersimpan atau aktif untuk profil ini.</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>Buka alat pengembang peramban</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>Buka halaman saat ini di peramban sistem</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>Buka di peramban sistem untuk masuk</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>Operasi peramban dibatalkan.</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>Cari di Halaman…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>Buka di Peramban Sistem</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>Halaman berhenti secara tak terduga dan dimulai ulang. Cookie dan data situs tersimpan tetap ada, tetapi input formulir yang belum disimpan dan status halaman lainnya hilang.</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>Halaman dimulai ulang</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>Peramban tidak dapat memulai ulang halaman. Status halaman yang belum disimpan hilang.</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>Halaman berhenti</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>Panel peramban ini telah ditutup. Buka panel peramban baru, lalu coba lagi.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Peramban: {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>suatu izin peramban</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>kamera</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>papan klip</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin} meminta untuk menggunakan {permissions}. Asura tidak mengizinkannya.</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>Izin ditolak</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>perangkat yang terhubung</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>file di komputer ini</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>lokasi Anda</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>mikrofon</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>notifikasi</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>fitur peramban lainnya</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>perekaman layar</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>penyimpanan situs</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>Sesi terenkripsi, dipulihkan antarpeluncuran</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>Sesi privat, dibuang saat panel ditutup</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>Kebijakan tidak didukung</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>Profil: {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>Profil peramban yang disematkan</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>Tutup Pop-Up</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>Pop-up · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>Hasil pencarian sebelumnya</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>Hasil sebelumnya</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>Setiap panel privat menggunakan sesi dalam memorinya sendiri. Tutup panel untuk menghapus cookie, cache, dan data situsnya.</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>Profil peramban privat dibuat. Sesinya akan dibuang saat panelnya ditutup.</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>Proses peramban tertanam berhenti secara tak terduga.</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>Sesi terenkripsi dipulihkan antarpeluncuran</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>Privat untuk panel peramban baru ini</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>Kebijakan peramban tidak didukung</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>Profil peramban dibuat. Sesinya akan dipulihkan dari penyimpanan terenkripsi.</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, other {# sesi peramban terbuka}}, {panels, plural, other {# panel yang menggunakannya}}, {bytes, plural, other {# byte terenkripsi}} disimpan antarpeluncuran.</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>Metadata profil peramban dihapus. Panel yang terbuka tetap menggunakan revisi yang disematkan hingga ditutup.</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>Profil peramban telah dihapus, tetapi kata sandi lamanya tidak dapat dihapus dari {store}. Hapus di Pengaturan › Keamanan &amp; Rahasia.</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>Profil peramban dinonaktifkan. Panel yang terbuka tetap menggunakan revisi yang disematkan.</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>Profil peramban diaktifkan untuk panel baru.</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>Profil peramban tersebut sudah tidak ada.</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · Ruang kerja terisolasi</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, other {Masukkan nama profil hingga # karakter tanpa jeda baris, lalu buat lagi.}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>Profil peramban “{name}” dinonaktifkan. Aktifkan atau pilih profil lain, lalu buka kembali panel ini.</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>Profil peramban yang dipilih sudah tidak ada. Pilih profil lain di pengaturan Peramban, lalu buka kembali panel ini.</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>Renderer peramban tertanam sedang memulihkan diri dari snapshot dokumen yang kehabisan waktu.</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>Peramban tidak dapat memuat ulang sebelum renderer aslinya siap.</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>Muat Ulang Halaman</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>Muat ulang halaman</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>Muat ulang</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>Renderer peramban terlepas.</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>Renderer peramban gagal.</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>Mulai Ulang Asura</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>Mencoba lagi…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Langsung</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>Jaringan ruang kerja · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>Jalankan tindakan pemulihan peramban</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>Helper sandbox peramban belum disiapkan dan sistem ini tidak mengizinkan user namespace tanpa hak istimewa. Ubah kepemilikan {path} menjadi root dengan mode 4755, atau izinkan user namespace untuk Asura; bagian Linux di README menjelaskan keduanya.</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>Peramban memerlukan user namespace tanpa hak istimewa, yang tidak diizinkan oleh sistem ini. Sebagai gantinya, instal paket .deb atau .rpm, atau izinkan user namespace untuk Asura; bagian Linux di README menjelaskan keduanya.</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>Peramban tidak dapat berjalan saat Asura dijalankan sebagai root. Jalankan Asura sebagai pengguna biasa.</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Sesi peramban ditutup.</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>Status sesi peramban</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>Pisahkan per Ruang Kerja</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>Panel default lama mempertahankan sesi peramban terenkripsi terpisah untuk setiap ruang kerja.</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>Dibagikan Lintas Ruang Kerja</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>Panel default lama berbagi satu sesi peramban terenkripsi.</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>Peramban ini tidak dapat menggunakan proxy SOCKS. Pilih rute lain.</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Asura tidak dapat menjalankan peramban pada koneksi ini. Coba lagi, atau pilih koneksi lain dari menu koneksi.</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>Peramban tidak berhasil mulai tepat waktu. Coba lagi, atau pilih koneksi lain dari menu koneksi.</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>Memulai peramban…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>Peramban sedang ditutup.</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>Peramban tidak dapat dijalankan.</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>Peramban tidak dapat dijalankan. Anda dapat menggunakan alat lainnya dan memulai ulang Asura untuk mencoba peramban lagi.</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>Gagal memulai peramban</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>Pemulihan profil peramban belum selesai.</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>Data peramban tersimpan tidak tersedia.</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>Sesi peramban tersimpan memerlukan pemulihan. Coba lagi peramban setelah ruang kerja ini selesai dibuka.</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>Peramban sedang dimulai. Coba buka panel ini lagi.</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>Peramban masih tidak tersedia. Anda dapat menggunakan alat lainnya dan mencoba lagi.</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>Peramban tidak tersedia. Anda dapat menggunakan alat lainnya dan mencoba lagi setelah memeriksa ruang disk yang tersedia.</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>Tidak dapat memulihkan data situs web tersimpan. Anda mungkin perlu masuk lagi.</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>Diblokir</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>Gagal</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>Offline</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>Proses berhenti</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Memulai</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Berhenti</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>Waktu habis</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Menunggu</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>Hentikan pemuatan halaman</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>Hentikan pemuatan</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>Peramban tidak dapat berhenti sebelum renderer aslinya siap.</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>Permukaan peramban tertanam dilepaskan sebelum navigasi selesai.</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>Konten Chromium tertanam untuk panel peramban yang aktif.</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>Tidak dapat membuka peramban sistem.</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>Arahkan panel ini ke halaman HTTP atau HTTPS sebelum membukanya di peramban sistem.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Peramban tidak tersedia</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>Menunggu peramban dimulai…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>Konten web untuk panel peramban ini.</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>Peramban web</value>
+  </data>
+</root>

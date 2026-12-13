@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BlockIo" xml:space="preserve">
+    <value>ブロック I/O</value>
+  </data>
+  <data name="ChooseViewTooltip" xml:space="preserve">
+    <value>表示を選択</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Docker パネルを閉じる</value>
+  </data>
+  <data name="CollapseStack" xml:space="preserve">
+    <value>{name} を折りたたむ</value>
+  </data>
+  <data name="ConnectionLabel" xml:space="preserve">
+    <value>接続 · {name}</value>
+  </data>
+  <data name="ConnectionLocal" xml:space="preserve">
+    <value>ローカル</value>
+  </data>
+  <data name="ContainerActionDone" xml:space="preserve">
+    <value>{action, select, start {コンテナを起動しました} stop {コンテナを停止しました} restart {コンテナを再起動しました} pause {コンテナを一時停止しました} resume {コンテナを再開しました} other {コンテナを更新しました}}</value>
+  </data>
+  <data name="ContainerActionFailed" xml:space="preserve">
+    <value>{action, select, start {コンテナを起動できませんでした} stop {コンテナを停止できませんでした} restart {コンテナを再起動できませんでした} pause {コンテナを一時停止できませんでした} resume {コンテナを再開できませんでした} other {コンテナを更新できませんでした}}</value>
+  </data>
+  <data name="ContainersNavName" xml:space="preserve">
+    <value>コンテナ、{count, number}</value>
+  </data>
+  <data name="ContainersSection" xml:space="preserve">
+    <value>コンテナ</value>
+  </data>
+  <data name="DownloadLogs" xml:space="preserve">
+    <value>すべてのコンテナログをダウンロード</value>
+  </data>
+  <data name="DownloadLogsNoSelection" xml:space="preserve">
+    <value>ログをダウンロードする前にコンテナを選択してください。</value>
+  </data>
+  <data name="EmptySectionBody" xml:space="preserve">
+    <value>別のリソースの種類を選択するか、エンジンを更新してください。</value>
+  </data>
+  <data name="EmptySectionHeading" xml:space="preserve">
+    <value>このセクションにリソースはありません</value>
+  </data>
+  <data name="EngineCanceled" xml:space="preserve">
+    <value>Docker 操作がキャンセルされました。</value>
+  </data>
+  <data name="EngineCommandFailed" xml:space="preserve">
+    <value>Docker はこの操作を完了できませんでした。</value>
+  </data>
+  <data name="EngineConnectFailed" xml:space="preserve">
+    <value>Asura はこのターゲットに接続できませんでした。</value>
+  </data>
+  <data name="EngineConnectedStatus" xml:space="preserve">
+    <value>Docker エンジン接続済み · {name}</value>
+  </data>
+  <data name="EngineConnectingStatus" xml:space="preserve">
+    <value>Docker エンジンに接続中 · {name}</value>
+  </data>
+  <data name="EngineConnectionUnsupported" xml:space="preserve">
+    <value>Docker パネルはローカル接続と SSH 接続に対応しています。</value>
+  </data>
+  <data name="EngineFileProbeInvalid" xml:space="preserve">
+    <value>コンテナのファイルシステムプローブが無効な応答を返しました。</value>
+  </data>
+  <data name="EngineHeading" xml:space="preserve">
+    <value>エンジン</value>
+  </data>
+  <data name="EngineLogSliceTooLarge" xml:space="preserve">
+    <value>選択したログの範囲が 16 MB の表示上限を超えています。検索条件を絞り込むか、完全なログをダウンロードしてください。</value>
+  </data>
+  <data name="EngineNetworkNoFilesystem" xml:space="preserve">
+    <value>Docker ネットワークにはファイルシステムがありません。</value>
+  </data>
+  <data name="EngineNoBrowseShell" xml:space="preserve">
+    <value>この Docker リソースには、簡易ファイルシステム参照用の対応 POSIX シェルがありません。</value>
+  </data>
+  <data name="EngineNoShell" xml:space="preserve">
+    <value>このコンテナには、対応している対話型シェル（{shells}）がいずれもありません。</value>
+  </data>
+  <data name="EngineNotConnectedStatus" xml:space="preserve">
+    <value>Docker エンジン未接続 · {name}</value>
+  </data>
+  <data name="EngineOutputTooLarge" xml:space="preserve">
+    <value>Docker が {megabytes} MB を超えるデータを返しました。</value>
+  </data>
+  <data name="EnginePlatformUnknown" xml:space="preserve">
+    <value>Docker エンジン</value>
+  </data>
+  <data name="EngineResponseUnreadable" xml:space="preserve">
+    <value>Docker から Asura が読み取れない応答が返されました。</value>
+  </data>
+  <data name="EngineRunningStatus" xml:space="preserve">
+    <value>{count, number} 件実行中 · Docker {version}</value>
+  </data>
+  <data name="EngineRuntimeUnavailable" xml:space="preserve">
+    <value>この環境に Docker がインストールされていないか、デーモンが起動していません。Docker をインストールまたは起動してから再試行してください。</value>
+  </data>
+  <data name="EngineTimedOut" xml:space="preserve">
+    <value>操作がタイムアウトするまでに Docker から応答がありませんでした。</value>
+  </data>
+  <data name="EngineUnavailableStatus" xml:space="preserve">
+    <value>Docker エンジン利用不可 · {name}</value>
+  </data>
+  <data name="EngineVersionLabel" xml:space="preserve">
+    <value>Docker {version}</value>
+  </data>
+  <data name="EngineVolumeNeedsImage" xml:space="preserve">
+    <value>ボリュームを参照するには、マウント用のローカル Docker イメージが必要です。イメージをプルまたはビルドしてから再試行してください。</value>
+  </data>
+  <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
+    <value>ボリュームを参照するには、対応する POSIX シェルを含むローカルイメージが必要です。</value>
+  </data>
+  <data name="ExpandStack" xml:space="preserve">
+    <value>{name} を展開</value>
+  </data>
+  <data name="FilesBrowserTitle" xml:space="preserve">
+    <value>{name} のファイル</value>
+  </data>
+  <data name="FilesContinuationInvalid" xml:space="preserve">
+    <value>Docker ファイルの継続トークンが無効です。</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>この場所は選択した Docker リソースに属していません。</value>
+  </data>
+  <data name="FilesNeedResume" xml:space="preserve">
+    <value>ファイルを参照するにはコンテナを再開してください</value>
+  </data>
+  <data name="FilesNeedStart" xml:space="preserve">
+    <value>ファイルを参照するにはコンテナを起動してください</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Docker リソースの参照は読み取り専用です。</value>
+  </data>
+  <data name="FilesView" xml:space="preserve">
+    <value>ファイル</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>追従</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>コンテナログを追従</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>新しいログ行が届き次第表示し続けます</value>
+  </data>
+  <data name="ImagesNavName" xml:space="preserve">
+    <value>イメージ、{count, number}</value>
+  </data>
+  <data name="ImagesSection" xml:space="preserve">
+    <value>イメージ</value>
+  </data>
+  <data name="InfoView" xml:space="preserve">
+    <value>情報</value>
+  </data>
+  <data name="InlineShellMessage" xml:space="preserve">
+    <value>このシェルは Docker パネル内に表示されます。他の作業と並べて表示するには、ツールバーの「新しいタブでシェルを開く」を使用してください。</value>
+  </data>
+  <data name="InspectCommand" xml:space="preserve">
+    <value>コマンド</value>
+  </data>
+  <data name="InspectCreated" xml:space="preserve">
+    <value>作成日時</value>
+  </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>ドライバー</value>
+  </data>
+  <data name="InspectEntrypoint" xml:space="preserve">
+    <value>エントリーポイント</value>
+  </data>
+  <data name="InspectFailedTitle" xml:space="preserve">
+    <value>リソースを検査できませんでした</value>
+  </data>
+  <data name="InspectHostName" xml:space="preserve">
+    <value>ホスト名</value>
+  </data>
+  <data name="InspectId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="InspectImage" xml:space="preserve">
+    <value>イメージ</value>
+  </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>内部ネットワーク</value>
+  </data>
+  <data name="InspectIpAddress" xml:space="preserve">
+    <value>IP アドレス</value>
+  </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>ラベル</value>
+  </data>
+  <data name="InspectMountPoint" xml:space="preserve">
+    <value>マウントポイント</value>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>名前</value>
+  </data>
+  <data name="InspectNetworkMode" xml:space="preserve">
+    <value>ネットワークモード</value>
+  </data>
+  <data name="InspectOs" xml:space="preserve">
+    <value>OS</value>
+  </data>
+  <data name="InspectRunning" xml:space="preserve">
+    <value>実行中</value>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>スコープ</value>
+  </data>
+  <data name="InspectStarted" xml:space="preserve">
+    <value>開始日時</value>
+  </data>
+  <data name="InspectState" xml:space="preserve">
+    <value>状態</value>
+  </data>
+  <data name="InspectSubnets" xml:space="preserve">
+    <value>サブネット</value>
+  </data>
+  <data name="InspectTimeNeverSet" xml:space="preserve">
+    <value>未設定</value>
+  </data>
+  <data name="InspectWorkingDirectory" xml:space="preserve">
+    <value>作業ディレクトリ</value>
+  </data>
+  <data name="InstallDocker" xml:space="preserve">
+    <value>Docker をインストール</value>
+  </data>
+  <data name="InstallGuideName" xml:space="preserve">
+    <value>Docker インストールガイドを開く</value>
+  </data>
+  <data name="LoadedRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {読み込まれた行はありません} other {# 行読み込み済み}}</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Docker リソースを読み込み中</value>
+  </data>
+  <data name="LogFileTypeName" xml:space="preserve">
+    <value>コンテナログ</value>
+  </data>
+  <data name="LogSearchContextLabel" xml:space="preserve">
+    <value>コンテキスト</value>
+  </data>
+  <data name="LogSearchContextName" xml:space="preserve">
+    <value>検索コンテキスト行</value>
+  </data>
+  <data name="LogSearchTooltip" xml:space="preserve">
+    <value>Docker ホスト上のこのコンテナのログを検索します。Return キーで検索します。</value>
+  </data>
+  <data name="LogSearchWatermark" xml:space="preserve">
+    <value>このコンテナのログを検索</value>
+  </data>
+  <data name="LogsErrorTitle" xml:space="preserve">
+    <value>Docker ログ</value>
+  </data>
+  <data name="LogsView" xml:space="preserve">
+    <value>ログ</value>
+  </data>
+  <data name="MatchingRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {一致する行はありません} other {# 行一致}}</value>
+  </data>
+  <data name="NetworkIo" xml:space="preserve">
+    <value>ネットワーク I/O</value>
+  </data>
+  <data name="NetworksNavName" xml:space="preserve">
+    <value>ネットワーク、{count, number}</value>
+  </data>
+  <data name="NetworksSection" xml:space="preserve">
+    <value>ネットワーク</value>
+  </data>
+  <data name="NoLogRowsBody" xml:space="preserve">
+    <value>現在の表示条件に該当するこのコンテナのログはありません。</value>
+  </data>
+  <data name="NoLogRowsHeading" xml:space="preserve">
+    <value>ログ行がありません</value>
+  </data>
+  <data name="OpenShellInNewTab" xml:space="preserve">
+    <value>新しいタブでシェルを開く</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Docker パネル</value>
+  </data>
+  <data name="PauseContainer" xml:space="preserve">
+    <value>コンテナを一時停止</value>
+  </data>
+  <data name="PauseStackName" xml:space="preserve">
+    <value>{stack} を一時停止</value>
+  </data>
+  <data name="PauseStackTooltip" xml:space="preserve">
+    <value>{stack} 内の実行中のコンテナを一時停止します</value>
+  </data>
+  <data name="ReadingResourcesBody" xml:space="preserve">
+    <value>Docker はこのコンピュータ上でも、保存済みの SSH 接続経由でも同じように動作します。</value>
+  </data>
+  <data name="ReadingResourcesHeading" xml:space="preserve">
+    <value>Docker リソースを読み取り中…</value>
+  </data>
+  <data name="RefreshResources" xml:space="preserve">
+    <value>Docker リソースを更新</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {リソースはありません} other {# 件のリソース}}</value>
+  </data>
+  <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
+    <value>{count, plural, =0 {リソースはありません} other {# 件のリソース}} · サイズを読み込み中…</value>
+  </data>
+  <data name="ResourceTypesName" xml:space="preserve">
+    <value>Docker リソースの種類</value>
+  </data>
+  <data name="ResourceViewName" xml:space="preserve">
+    <value>リソース表示</value>
+  </data>
+  <data name="RestartContainer" xml:space="preserve">
+    <value>コンテナを再起動</value>
+  </data>
+  <data name="RestartStackName" xml:space="preserve">
+    <value>{stack} を再起動</value>
+  </data>
+  <data name="RestartStackTooltip" xml:space="preserve">
+    <value>{stack} 内の実行中のコンテナを再起動します</value>
+  </data>
+  <data name="ResumeContainer" xml:space="preserve">
+    <value>コンテナを再開</value>
+  </data>
+  <data name="ResumeStackName" xml:space="preserve">
+    <value>{stack} を再開</value>
+  </data>
+  <data name="ResumeStackTooltip" xml:space="preserve">
+    <value>{stack} 内の一時停止中のコンテナを再開します</value>
+  </data>
+  <data name="RunningContainerCount" xml:space="preserve">
+    <value>{count, number} 件実行中</value>
+  </data>
+  <data name="SaveLogsDialogTitle" xml:space="preserve">
+    <value>コンテナログを保存</value>
+  </data>
+  <data name="SectionListName" xml:space="preserve">
+    <value>{section, select, Containers {Docker コンテナ} Images {Docker イメージ} Volumes {Docker ボリューム} Networks {Docker ネットワーク} other {Docker}}</value>
+  </data>
+  <data name="ShellFindingMessage" xml:space="preserve">
+    <value>このコンテナ内の一般的な対話型シェルパスを確認しています。</value>
+  </data>
+  <data name="ShellFindingTitle" xml:space="preserve">
+    <value>コンテナシェルを検索中…</value>
+  </data>
+  <data name="ShellNeedsResume" xml:space="preserve">
+    <value>シェルを開くにはコンテナを再開してください</value>
+  </data>
+  <data name="ShellNeedsStart" xml:space="preserve">
+    <value>シェルを開くにはコンテナを起動してください</value>
+  </data>
+  <data name="ShellNotFoundTitle" xml:space="preserve">
+    <value>対話型シェルが見つかりません</value>
+  </data>
+  <data name="ShellNotRunningMessage" xml:space="preserve">
+    <value>このコンテナでシェルを開くには、まずコンテナを起動してください。</value>
+  </data>
+  <data name="ShellNotRunningTitle" xml:space="preserve">
+    <value>コンテナは実行中ではありません</value>
+  </data>
+  <data name="ShellOpeningTitle" xml:space="preserve">
+    <value>コンテナシェルを開いています…</value>
+  </data>
+  <data name="ShellUnavailableTitle" xml:space="preserve">
+    <value>コンテナシェルを利用できません</value>
+  </data>
+  <data name="ShellView" xml:space="preserve">
+    <value>シェル</value>
+  </data>
+  <data name="StackActionDone" xml:space="preserve">
+    <value>{action, select, start {{stack} を起動しました · {count, plural, other {# 件のコンテナ}}} stop {{stack} を停止しました · {count, plural, other {# 件のコンテナ}}} restart {{stack} を再起動しました · {count, plural, other {# 件のコンテナ}}} pause {{stack} を一時停止しました · {count, plural, other {# 件のコンテナ}}} resume {{stack} を再開しました · {count, plural, other {# 件のコンテナ}}} other {{stack} を更新しました · {count, plural, other {# 件のコンテナ}}}}</value>
+  </data>
+  <data name="StackActionFailed" xml:space="preserve">
+    <value>{action, select, start {{stack} 内のすべてのコンテナを起動できませんでした} stop {{stack} 内のすべてのコンテナを停止できませんでした} restart {{stack} 内のすべてのコンテナを再起動できませんでした} pause {{stack} 内のすべてのコンテナを一時停止できませんでした} resume {{stack} 内のすべてのコンテナを再開できませんでした} other {{stack} 内のすべてのコンテナを更新できませんでした}}</value>
+  </data>
+  <data name="StackRunningSummary" xml:space="preserve">
+    <value>{running, number}/{count, number} 件実行中</value>
+  </data>
+  <data name="StackStandaloneContainers" xml:space="preserve">
+    <value>スタンドアロンコンテナ</value>
+  </data>
+  <data name="StackStoppedSummary" xml:space="preserve">
+    <value>{count, number} 件停止中</value>
+  </data>
+  <data name="StartContainer" xml:space="preserve">
+    <value>コンテナを起動</value>
+  </data>
+  <data name="StartStackName" xml:space="preserve">
+    <value>{stack} を起動</value>
+  </data>
+  <data name="StartStackTooltip" xml:space="preserve">
+    <value>{stack} 内のすべてのコンテナを起動します</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Docker に接続中…</value>
+  </data>
+  <data name="StatusRetryAvailable" xml:space="preserve">
+    <value>再試行可能</value>
+  </data>
+  <data name="StopContainer" xml:space="preserve">
+    <value>コンテナを停止</value>
+  </data>
+  <data name="StopStackName" xml:space="preserve">
+    <value>{stack} を停止</value>
+  </data>
+  <data name="StopStackTooltip" xml:space="preserve">
+    <value>{stack} 内のすべてのコンテナを停止します</value>
+  </data>
+  <data name="UnavailableBody" xml:space="preserve">
+    <value>「再試行」を使用してもう一度確認してください。</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Docker リソースを利用できません</value>
+  </data>
+  <data name="UnavailableTitle" xml:space="preserve">
+    <value>Docker を利用できません</value>
+  </data>
+  <data name="VolumesNavName" xml:space="preserve">
+    <value>ボリューム、{count, number}</value>
+  </data>
+  <data name="VolumesSection" xml:space="preserve">
+    <value>ボリューム</value>
+  </data>
+</root>

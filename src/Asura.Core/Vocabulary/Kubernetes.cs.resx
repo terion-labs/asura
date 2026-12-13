@@ -1,0 +1,1608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionsTab" xml:space="preserve">
+    <value>Akce</value>
+  </data>
+  <data name="AddConnection" xml:space="preserve">
+    <value>Přidat připojení Kubernetes…</value>
+  </data>
+  <data name="AgeColumn" xml:space="preserve">
+    <value>Stáří</value>
+  </data>
+  <data name="AgeJustNow" xml:space="preserve">
+    <value>právě teď</value>
+  </data>
+  <data name="AllNamespaces" xml:space="preserve">
+    <value>Všechny jmenné prostory</value>
+  </data>
+  <data name="AllowEmptyDirDeletion" xml:space="preserve">
+    <value>Povolit smazání dat emptyDir</value>
+  </data>
+  <data name="AllowUnmanagedPods" xml:space="preserve">
+    <value>Povolit nespravované pody</value>
+  </data>
+  <data name="AnnotationsToggle" xml:space="preserve">
+    <value>Anotace</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNamespace" xml:space="preserve">
+    <value>Před změnou jmenného prostoru změny manifestu použijte, nebo je zahoďte.</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNavigating" xml:space="preserve">
+    <value>Před přechodem jinam změny manifestu použijte, nebo je zahoďte.</value>
+  </data>
+  <data name="BackToResources" xml:space="preserve">
+    <value>Zpět na zdroje</value>
+  </data>
+  <data name="BrowseContainerFiles" xml:space="preserve">
+    <value>Procházet soubory kontejneru</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>Panel používá připojení Kubernetes, které již neexistuje. Vyberte pro něj jiné připojení.</value>
+  </data>
+  <data name="CatalogTunnelInvalid" xml:space="preserve">
+    <value>SSH tunel pro Kubernetes musí být SSH připojení, které neprochází přes jiného hostitele.</value>
+  </data>
+  <data name="ChangeReleaseTab" xml:space="preserve">
+    <value>Změnit vydání</value>
+  </data>
+  <data name="ChartReferenceHint" xml:space="preserve">
+    <value>Reference OCI připnutá pomocí @sha256:…</value>
+  </data>
+  <data name="ChartReferenceLabel" xml:space="preserve">
+    <value>Reference chartu</value>
+  </data>
+  <data name="ChartReferenceName" xml:space="preserve">
+    <value>Připnutý OCI chart Helm</value>
+  </data>
+  <data name="ChartVersionHint" xml:space="preserve">
+    <value>Přesná verze k instalaci.</value>
+  </data>
+  <data name="ChartVersionLabel" xml:space="preserve">
+    <value>Verze chartu</value>
+  </data>
+  <data name="ChartVersionName" xml:space="preserve">
+    <value>Verze chartu Helm</value>
+  </data>
+  <data name="ChooseContainerWatermark" xml:space="preserve">
+    <value>Vybrat kontejner</value>
+  </data>
+  <data name="ChooseNamespaceTooltip" xml:space="preserve">
+    <value>Vybrat jmenný prostor</value>
+  </data>
+  <data name="CloseDetailsName" xml:space="preserve">
+    <value>Zavřít detail zdroje</value>
+  </data>
+  <data name="CloseDetailsTooltip" xml:space="preserve">
+    <value>Zavřít detail</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Zavřít panel Kubernetes</value>
+  </data>
+  <data name="ConditionsHeading" xml:space="preserve">
+    <value>Podmínky</value>
+  </data>
+  <data name="ConfirmHelmChange" xml:space="preserve">
+    <value>Potvrdit změnu Helmu</value>
+  </data>
+  <data name="ConfirmNodeButton" xml:space="preserve">
+    <value>Potvrdit</value>
+  </data>
+  <data name="ConfirmOperationButton" xml:space="preserve">
+    <value>Potvrdit</value>
+  </data>
+  <data name="ConflictError" xml:space="preserve">
+    <value>Zdroj se v clusteru změnil poté, co jste jej načetli. Obnovte jej, zkontrolujte a zkuste to znovu.</value>
+  </data>
+  <data name="ConnectBody" xml:space="preserve">
+    <value>Vyberte uložené připojení z nabídky připojení nebo přidejte explicitní kontext kubeconfig. Váš aktuální kontext kubectl zůstane nezměněn.</value>
+  </data>
+  <data name="ConnectHeading" xml:space="preserve">
+    <value>Připojit cluster Kubernetes</value>
+  </data>
+  <data name="ConnectSettingsError" xml:space="preserve">
+    <value>Asura se nemůže připojit s tímto nastavením Kubernetes. Upravte připojení, zkontrolujte jeho kontext, přihlašovací údaje a server a poté aktualizujte.</value>
+  </data>
+  <data name="ConnectionFailedError" xml:space="preserve">
+    <value>Asuře se nepodařilo spojit s clusterem. Zkontrolujte síťové připojení pracovního prostoru a adresu clusteru a poté aktualizujte.</value>
+  </data>
+  <data name="ConnectionFieldsInvalid" xml:space="preserve">
+    <value>Zadejte název, cestu k souboru kubeconfig, explicitní kontext a platný jmenný prostor.</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Toto připojení Kubernetes již neexistuje.</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>Kontejner</value>
+  </data>
+  <data name="ContainerNotReady" xml:space="preserve">
+    <value>Nepřipraven</value>
+  </data>
+  <data name="ContainerReady" xml:space="preserve">
+    <value>Připraven</value>
+  </data>
+  <data name="ContainerRestarts" xml:space="preserve">
+    <value>Restarty: {count}</value>
+  </data>
+  <data name="ContainerStateExit" xml:space="preserve">
+    <value>{state} · Kód ukončení {code}</value>
+  </data>
+  <data name="ContainersHeading" xml:space="preserve">
+    <value>Kontejnery</value>
+  </data>
+  <data name="ContextDescriptionInsecure" xml:space="preserve">
+    <value>{server} · {authentication} · Ověření TLS vypnuto v konfiguraci</value>
+  </data>
+  <data name="ContextName" xml:space="preserve">
+    <value>Kontext Kubernetes</value>
+  </data>
+  <data name="ControlledByColumn" xml:space="preserve">
+    <value>Řízeno</value>
+  </data>
+  <data name="CordonNodeButton" xml:space="preserve">
+    <value>Izolovat uzel</value>
+  </data>
+  <data name="CordonReviewed" xml:space="preserve">
+    <value>Izolovat {node}. Zkušební spuštění na serveru proběhlo úspěšně.</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>Historie CPU kontejneru {container} za poslední hodinu</value>
+  </data>
+  <data name="CredentialCommandDetails" xml:space="preserve">
+    <value>{command}
+Názvy proměnných prostředí: {names}
+Otisk: {fingerprint}</value>
+  </data>
+  <data name="CredentialFilesList" xml:space="preserve">
+    <value>Soubory s přihlašovacími údaji načítané při připojení:
+{paths}</value>
+  </data>
+  <data name="CurrentResourceHeading" xml:space="preserve">
+    <value>Aktuální zdroj</value>
+  </data>
+  <data name="CurrentResourceName" xml:space="preserve">
+    <value>Aktuální zdroj Kubernetes</value>
+  </data>
+  <data name="CurrentUsageUnavailable" xml:space="preserve">
+    <value>Aktuální využití není k dispozici. {reason}</value>
+  </data>
+  <data name="DeclaredPorts" xml:space="preserve">
+    <value>Deklarované porty: {ports}</value>
+  </data>
+  <data name="DefaultContainer" xml:space="preserve">
+    <value>výchozí kontejner</value>
+  </data>
+  <data name="DeleteDescription" xml:space="preserve">
+    <value>Smazat</value>
+  </data>
+  <data name="DetailsSecretHidden" xml:space="preserve">
+    <value>Hodnoty tajných klíčů jsou skryté.</value>
+  </data>
+  <data name="DetailsSelectPrompt" xml:space="preserve">
+    <value>Vyberte zdroj a zobrazte jeho vlastnosti.</value>
+  </data>
+  <data name="DetailsTooLarge" xml:space="preserve">
+    <value>Zdroj je pro zobrazení vlastností příliš velký.</value>
+  </data>
+  <data name="DetailsUnavailable" xml:space="preserve">
+    <value>Strukturované vlastnosti nejsou pro tento zdroj k dispozici.</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>Zahodit</value>
+  </data>
+  <data name="DiscardBeforeNamespaceChange" xml:space="preserve">
+    <value>Před změnou jmenného prostoru úpravy manifestu zahoďte nebo použijte.</value>
+  </data>
+  <data name="DiscardBeforeResourceChange" xml:space="preserve">
+    <value>Před změnou zdroje úpravy manifestu zahoďte nebo použijte.</value>
+  </data>
+  <data name="DiscardBeforeTypeChange" xml:space="preserve">
+    <value>Před změnou typu zdroje úpravy manifestu zahoďte nebo použijte.</value>
+  </data>
+  <data name="DiskColumn" xml:space="preserve">
+    <value>Disk</value>
+  </data>
+  <data name="DiskRootFilesystem" xml:space="preserve">
+    <value>Disk · kořenový souborový systém (/)</value>
+  </data>
+  <data name="DiskUsageDetail" xml:space="preserve">
+    <value>Využito {used} / {capacity} · Kořenový souborový systém (/)</value>
+  </data>
+  <data name="DiskUsageUnavailable" xml:space="preserve">
+    <value>Využití kořenového souborového systému (/) není k dispozici</value>
+  </data>
+  <data name="DrainBlockEmptyDir" xml:space="preserve">
+    <value>Zablokován: používá data emptyDir</value>
+  </data>
+  <data name="DrainBlockUnmanaged" xml:space="preserve">
+    <value>Zablokován: není spravován řadičem</value>
+  </data>
+  <data name="DrainBlocked" xml:space="preserve">
+    <value>Vyprazdňování nezačalo: blokují jej některé pody.</value>
+  </data>
+  <data name="DrainCompleted" xml:space="preserve">
+    <value>Vyprázdnění dokončeno. Všechny pody byly vystěhovány nebo přeskočeny.</value>
+  </data>
+  <data name="DrainHeading" xml:space="preserve">
+    <value>Vyprázdnění</value>
+  </data>
+  <data name="DrainNodeButton" xml:space="preserve">
+    <value>Vyprázdnit uzel</value>
+  </data>
+  <data name="DrainNotDispatched" xml:space="preserve">
+    <value>Vyprazdňování nezačalo: uzel se nepodařilo izolovat.</value>
+  </data>
+  <data name="DrainOutcomeUnknown" xml:space="preserve">
+    <value>Výsledek vyprazdňování je neznámý. Před dalším pokusem uzel zkontrolujte.</value>
+  </data>
+  <data name="DrainPartial" xml:space="preserve">
+    <value>Vyprazdňování se zastavilo v průběhu. Před zahájením další operace zkontrolujte každý pod níže.</value>
+  </data>
+  <data name="DrainPodBlocked" xml:space="preserve">
+    <value>Zablokován</value>
+  </data>
+  <data name="DrainPodEvicted" xml:space="preserve">
+    <value>Vystěhován</value>
+  </data>
+  <data name="DrainPodEvictionAccepted" xml:space="preserve">
+    <value>Vystěhování přijato</value>
+  </data>
+  <data name="DrainPodNotEvicted" xml:space="preserve">
+    <value>Nevystěhován</value>
+  </data>
+  <data name="DrainPodOutcomeUnknown" xml:space="preserve">
+    <value>Výsledek neznámý</value>
+  </data>
+  <data name="DrainPodOutcomeWithReason" xml:space="preserve">
+    <value>{outcome}: {reason}</value>
+  </data>
+  <data name="DrainPodSkipped" xml:space="preserve">
+    <value>Přeskočen</value>
+  </data>
+  <data name="DrainReasonBlockers" xml:space="preserve">
+    <value>náhled obsahuje pody, které vyprazdňování blokují</value>
+  </data>
+  <data name="DrainReasonBudget" xml:space="preserve">
+    <value>rozpočet přerušení nebo limit rychlosti vystěhování zamítl</value>
+  </data>
+  <data name="DrainReasonCanceled" xml:space="preserve">
+    <value>vyprazdňování bylo zrušeno nebo vypršel časový limit</value>
+  </data>
+  <data name="DrainReasonConflict" xml:space="preserve">
+    <value>změněno na serveru</value>
+  </data>
+  <data name="DrainReasonFinalCheck" xml:space="preserve">
+    <value>závěrečnou kontrolu uzlu se nepodařilo spustit</value>
+  </data>
+  <data name="DrainReasonForbidden" xml:space="preserve">
+    <value>přístup odepřen</value>
+  </data>
+  <data name="DrainReasonNoAnswer" xml:space="preserve">
+    <value>spojení skončilo dříve, než cluster odpověděl</value>
+  </data>
+  <data name="DrainReasonNotFound" xml:space="preserve">
+    <value>již neexistuje</value>
+  </data>
+  <data name="DrainReasonOther" xml:space="preserve">
+    <value>cluster nahlásil chybu</value>
+  </data>
+  <data name="DrainReasonRateLimited" xml:space="preserve">
+    <value>cluster omezuje rychlost požadavků</value>
+  </data>
+  <data name="DrainReasonStillOnNode" xml:space="preserve">
+    <value>stále běží na uzlu</value>
+  </data>
+  <data name="DrainReasonUncordoned" xml:space="preserve">
+    <value>izolace uzlu byla během vyprazdňování zrušena</value>
+  </data>
+  <data name="DrainReasonUnreachable" xml:space="preserve">
+    <value>s clusterem se nepodařilo spojit</value>
+  </data>
+  <data name="DrainResultWithReason" xml:space="preserve">
+    <value>{result} Důvod: {reason}.</value>
+  </data>
+  <data name="DrainReviewed" xml:space="preserve">
+    <value>Vyprázdnit {node}. Náhled vyprší: {time}. Vyprázdnění izoluje uzel a vystěhuje pody; může se dokončit částečně a respektuje rozpočty přerušení.</value>
+  </data>
+  <data name="DrainSkipCompleted" xml:space="preserve">
+    <value>Přeskočen (již dokončen)</value>
+  </data>
+  <data name="DrainSkipDaemonSet" xml:space="preserve">
+    <value>Přeskočen (DaemonSet)</value>
+  </data>
+  <data name="DrainSkipStaticPod" xml:space="preserve">
+    <value>Přeskočen (statický pod)</value>
+  </data>
+  <data name="DrainSummaryWithCordon" xml:space="preserve">
+    <value>{summary} {cordon}</value>
+  </data>
+  <data name="DrainWillEvict" xml:space="preserve">
+    <value>Bude vystěhován</value>
+  </data>
+  <data name="DryRun" xml:space="preserve">
+    <value>Zkušební spuštění</value>
+  </data>
+  <data name="DryRunResultHeading" xml:space="preserve">
+    <value>Výsledek zkušebního spuštění na serveru</value>
+  </data>
+  <data name="EmptyScopeBody" xml:space="preserve">
+    <value>Vyberte jiný jmenný prostor nebo vymažte filtr.</value>
+  </data>
+  <data name="EmptyScopeHeading" xml:space="preserve">
+    <value>V tomto rozsahu nejsou žádné zdroje</value>
+  </data>
+  <data name="EphemeralContainerName" xml:space="preserve">
+    <value>Efemérní · {name}</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Chyba Kubernetes</value>
+  </data>
+  <data name="ErrorStatusBusy" xml:space="preserve">
+    <value>Cluster je zaneprázdněný</value>
+  </data>
+  <data name="ErrorStatusConfiguration" xml:space="preserve">
+    <value>Nastavení připojení vyžaduje pozornost</value>
+  </data>
+  <data name="ErrorStatusConflict" xml:space="preserve">
+    <value>Změněno na serveru</value>
+  </data>
+  <data name="ErrorStatusConnectionFailed" xml:space="preserve">
+    <value>Nelze se připojit k clusteru</value>
+  </data>
+  <data name="ErrorStatusExpired" xml:space="preserve">
+    <value>Neaktuální</value>
+  </data>
+  <data name="ErrorStatusFailed" xml:space="preserve">
+    <value>Požadavek selhal</value>
+  </data>
+  <data name="ErrorStatusForbidden" xml:space="preserve">
+    <value>Přístup odepřen</value>
+  </data>
+  <data name="ErrorStatusInvalidResponse" xml:space="preserve">
+    <value>Neočekávaná odpověď z clusteru</value>
+  </data>
+  <data name="ErrorStatusNotFound" xml:space="preserve">
+    <value>Nenalezeno</value>
+  </data>
+  <data name="ErrorStatusTargetChanged" xml:space="preserve">
+    <value>Cluster se změnil</value>
+  </data>
+  <data name="ErrorStatusTooLarge" xml:space="preserve">
+    <value>Odpověď je příliš velká</value>
+  </data>
+  <data name="ErrorStatusUnauthorized" xml:space="preserve">
+    <value>Vyžadováno přihlášení</value>
+  </data>
+  <data name="ErrorStatusUnavailable" xml:space="preserve">
+    <value>Cluster není k dispozici</value>
+  </data>
+  <data name="ErrorStatusUnsupported" xml:space="preserve">
+    <value>Tento cluster tuto funkci nepodporuje</value>
+  </data>
+  <data name="EventsFirstHundred" xml:space="preserve">
+    <value>Zobrazuje se prvních 100 souvisejících událostí.</value>
+  </data>
+  <data name="EventsForbidden" xml:space="preserve">
+    <value>Nemáte oprávnění číst události v tomto jmenném prostoru.</value>
+  </data>
+  <data name="EventsHeading" xml:space="preserve">
+    <value>Události</value>
+  </data>
+  <data name="EventsLoading" xml:space="preserve">
+    <value>Načítání souvisejících událostí…</value>
+  </data>
+  <data name="EventsNeedIdentity" xml:space="preserve">
+    <value>Události vyžadují platnou identitu zdroje.</value>
+  </data>
+  <data name="EventsNotDiscovered" xml:space="preserve">
+    <value>Události nejsou v zjišťování API k dispozici.</value>
+  </data>
+  <data name="EventsSelectPrompt" xml:space="preserve">
+    <value>Vyberte zdroj a zobrazte jeho události.</value>
+  </data>
+  <data name="EventsUnavailable" xml:space="preserve">
+    <value>Související události nejsou k dispozici. Obnovte zdroj a zkuste to znovu.</value>
+  </data>
+  <data name="FilesAccessDenied" xml:space="preserve">
+    <value>Uživatel kontejneru nemůže toto umístění číst.</value>
+  </data>
+  <data name="FilesCommandFailed" xml:space="preserve">
+    <value>Příkaz pro soubory kontejneru selhal. Zkontrolujte cestu a požadované nástroje v kontejneru.</value>
+  </data>
+  <data name="FilesExecUnavailable" xml:space="preserve">
+    <value>Asura nemůže tento kontejner přečíst. Zkontrolujte, zda pod stále existuje, zda v něm máte oprávnění spouštět příkazy a zda je pracovní prostor připojený.</value>
+  </data>
+  <data name="FilesFolderTooLarge" xml:space="preserve">
+    <value>Tato složka překračuje limit 10 000 položek pro procházení.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Umístění souboru nebo odpověď nepatří tomuto kontejneru.</value>
+  </data>
+  <data name="FilesPathMissing" xml:space="preserve">
+    <value>Cesta chybí nebo nejde o běžný soubor či složku.</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Procházení kontejnerů Kubernetes je pouze pro čtení.</value>
+  </data>
+  <data name="FilesReadTimedOut" xml:space="preserve">
+    <value>Časový limit čtení souboru v kontejneru vypršel. Zkontrolujte kontejner a zkuste to znovu.</value>
+  </data>
+  <data name="FilesStreamFailed" xml:space="preserve">
+    <value>Datový proud souboru kontejneru selhal nebo překročil limit velikosti.</value>
+  </data>
+  <data name="FilesToolsMissing" xml:space="preserve">
+    <value>Soubory kontejneru vyžadují ve vybraném kontejneru programy /bin/sh a head.</value>
+  </data>
+  <data name="FindBackingPods" xml:space="preserve">
+    <value>Najít připravené obslužné pody</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Sledovat</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Sledovat logy podu</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Průběžně zobrazovat nové řádky logů</value>
+  </data>
+  <data name="ForbiddenError" xml:space="preserve">
+    <value>Přístup pro tento rozsah byl odepřen. Zadejte povolený jmenný prostor a aktualizujte, nebo zkontrolujte svá oprávnění v Kubernetes.</value>
+  </data>
+  <data name="ForceOwnership" xml:space="preserve">
+    <value>Vynutit vlastnictví polí</value>
+  </data>
+  <data name="ForceOwnershipTooltip" xml:space="preserve">
+    <value>Explicitně nahradit konfliktní vlastnictví polí. Je nutné nové zkušební spuštění.</value>
+  </data>
+  <data name="ForwardAddressName" xml:space="preserve">
+    <value>Místní adresa přesměrování</value>
+  </data>
+  <data name="ForwardConnectionLostError" xml:space="preserve">
+    <value>Přesměrování se zastavilo, protože spojení s clusterem bylo ztraceno. Spusťte jej znovu.</value>
+  </data>
+  <data name="ForwardDatabaseCredentialsInvalid" xml:space="preserve">
+    <value>Zkontrolujte název databáze a uživatelské jméno pro tento ovladač.</value>
+  </data>
+  <data name="ForwardDatabaseDriverName" xml:space="preserve">
+    <value>Ovladač přesměrované databáze</value>
+  </data>
+  <data name="ForwardDatabaseName" xml:space="preserve">
+    <value>Název přesměrované databáze</value>
+  </data>
+  <data name="ForwardDatabaseNote" xml:space="preserve">
+    <value>Dočasné připojení. Po restartu Asury přesměrování znovu otevřete. Přihlašovací údaje se neukládají.</value>
+  </data>
+  <data name="ForwardDatabaseWatermark" xml:space="preserve">
+    <value>Databáze</value>
+  </data>
+  <data name="ForwardDestinationInvalid" xml:space="preserve">
+    <value>Vyberte konkrétní cíl služby nebo zadejte port podu od 1 do 65535.</value>
+  </data>
+  <data name="ForwardForbiddenError" xml:space="preserve">
+    <value>Přesměrování se zastavilo, protože cluster odepřel přístup k podu. Zkontrolujte svá oprávnění a spusťte jej znovu.</value>
+  </data>
+  <data name="ForwardHint" xml:space="preserve">
+    <value>Asura vybere volný místní port. Přesměrování zůstávají aktivní, dokud je nezastavíte nebo nezavřete pracovní prostor.</value>
+  </data>
+  <data name="ForwardOpenFailed" xml:space="preserve">
+    <value>Síť pracovního prostoru nemohla toto přesměrování otevřít. Zkontrolujte síťové připojení pracovního prostoru a zkuste to znovu.</value>
+  </data>
+  <data name="ForwardPasswordName" xml:space="preserve">
+    <value>Heslo relace přesměrované databáze</value>
+  </data>
+  <data name="ForwardPasswordWatermark" xml:space="preserve">
+    <value>Heslo relace</value>
+  </data>
+  <data name="ForwardStatusActive" xml:space="preserve">
+    <value>Aktivní</value>
+  </data>
+  <data name="ForwardStatusConnectionClosed" xml:space="preserve">
+    <value>Spojení uzavřeno</value>
+  </data>
+  <data name="ForwardStatusEnded" xml:space="preserve">
+    <value>Přesměrované spojení skončilo</value>
+  </data>
+  <data name="ForwardStatusStopped" xml:space="preserve">
+    <value>Zastaveno</value>
+  </data>
+  <data name="ForwardStoppedError" xml:space="preserve">
+    <value>Přesměrování se zastavilo. Spusťte jej znovu.</value>
+  </data>
+  <data name="ForwardTargetGoneError" xml:space="preserve">
+    <value>Přesměrování se zastavilo, protože jeho pod byl nahrazen nebo odebrán. Spusťte nové přesměrování.</value>
+  </data>
+  <data name="ForwardUsernameName" xml:space="preserve">
+    <value>Uživatelské jméno přesměrované databáze</value>
+  </data>
+  <data name="ForwardedDatabaseTitle" xml:space="preserve">
+    <value>Přesměrovaná databáze</value>
+  </data>
+  <data name="GroupAccessControl" xml:space="preserve">
+    <value>Řízení přístupu</value>
+  </data>
+  <data name="GroupCluster" xml:space="preserve">
+    <value>Cluster</value>
+  </data>
+  <data name="GroupConfig" xml:space="preserve">
+    <value>Konfigurace</value>
+  </data>
+  <data name="GroupCustomResources" xml:space="preserve">
+    <value>Vlastní zdroje</value>
+  </data>
+  <data name="GroupNetwork" xml:space="preserve">
+    <value>Síť</value>
+  </data>
+  <data name="GroupStorage" xml:space="preserve">
+    <value>Úložiště</value>
+  </data>
+  <data name="GroupWorkloads" xml:space="preserve">
+    <value>Pracovní zátěže</value>
+  </data>
+  <data name="HelmApplied" xml:space="preserve">
+    <value>Změna Helmu byla použita. Chcete-li zobrazit výsledek, znovu načtěte vydání.</value>
+  </data>
+  <data name="HelmChangeInputError" xml:space="preserve">
+    <value>Asura nemůže tuto změnu Helmu připravit. Pro upgrade zadejte referenci OCI chartu připnutou pomocí @sha256 s celým otiskem, přesnou verzi chartu a hodnoty jako jedno mapování YAML nebo JSON. Poté změnu znovu zkontrolujte.</value>
+  </data>
+  <data name="HelmChangeLabel" xml:space="preserve">
+    <value>Změna</value>
+  </data>
+  <data name="HelmChangeName" xml:space="preserve">
+    <value>Změna Helmu</value>
+  </data>
+  <data name="HelmChangeOther" xml:space="preserve">
+    <value>Změna Helmu</value>
+  </data>
+  <data name="HelmChangeRollBack" xml:space="preserve">
+    <value>Vrátit zpět</value>
+  </data>
+  <data name="HelmChangeStatusInitial" xml:space="preserve">
+    <value>Před potvrzením zkontrolujte přesnou změnu vydání.</value>
+  </data>
+  <data name="HelmChangeUninstall" xml:space="preserve">
+    <value>Odinstalovat</value>
+  </data>
+  <data name="HelmChangeUpgrade" xml:space="preserve">
+    <value>Upgrade</value>
+  </data>
+  <data name="HelmCheckedNotApplied" xml:space="preserve">
+    <value>Změna Helmu byla zkontrolována, ale nebyla použita. Chcete-li ji použít, znovu ji zkontrolujte.</value>
+  </data>
+  <data name="HelmForbiddenError" xml:space="preserve">
+    <value>Nemáte oprávnění číst vydání Helmu v tomto jmenném prostoru. Vyberte jiný jmenný prostor nebo zkontrolujte svá oprávnění v Kubernetes.</value>
+  </data>
+  <data name="HelmHooksRun" xml:space="preserve">
+    <value>Hooky se spustí</value>
+  </data>
+  <data name="HelmHooksSkipped" xml:space="preserve">
+    <value>Hooky přeskočeny</value>
+  </data>
+  <data name="HelmInputError" xml:space="preserve">
+    <value>Asura nemůže toto vydání Helmu načíst. Zkontrolujte zadaný jmenný prostor a poté aktualizujte.</value>
+  </data>
+  <data name="HelmNoValues" xml:space="preserve">
+    <value>žádné</value>
+  </data>
+  <data name="HelmNotDispatched" xml:space="preserve">
+    <value>Změna Helmu nebyla odeslána do clusteru. Chcete-li akci opakovat, znovu ji zkontrolujte.</value>
+  </data>
+  <data name="HelmOutcomeUnknown" xml:space="preserve">
+    <value>Výsledek operace Helm je neznámý. Před dalším pokusem znovu načtěte historii vydání.</value>
+  </data>
+  <data name="HelmReleaseCount" xml:space="preserve">
+    <value>{count, plural, =0 {Žádná vydání Helmu} one {# vydání Helmu} few {# vydání Helmu} other {# vydání Helmu}}</value>
+  </data>
+  <data name="HelmReleasesTitle" xml:space="preserve">
+    <value>Vydání Helmu</value>
+  </data>
+  <data name="HelmReviewChart" xml:space="preserve">
+    <value>Chart: {chart} · verze {version}</value>
+  </data>
+  <data name="HelmReviewChartRollback" xml:space="preserve">
+    <value>Chart: {chart} · verze {version} · Vrátit na revizi {revision}</value>
+  </data>
+  <data name="HelmReviewFooter" xml:space="preserve">
+    <value>{hooks} · {values} · Vyprší: {time}. Helm před odesláním kontroluje revizi; souběžné změny vydání se přesto mohou dostat do konfliktu.</value>
+  </data>
+  <data name="HelmReviewHeader" xml:space="preserve">
+    <value>{change}: {release} · revize {revision}.</value>
+  </data>
+  <data name="HelmRevisionNumber" xml:space="preserve">
+    <value>Revize {number}</value>
+  </data>
+  <data name="HelmRollbackRevisionInvalid" xml:space="preserve">
+    <value>Zadejte kladné číslo revize z historie tohoto vydání, na kterou se má vrátit.</value>
+  </data>
+  <data name="HelmUnavailableError" xml:space="preserve">
+    <value>Helm není k dispozici v prostředí, kde tento pracovní prostor spouští příkazy. Nainstalujte tam Helm a poté aktualizujte.</value>
+  </data>
+  <data name="HelmUnchanged" xml:space="preserve">
+    <value>nezměněno</value>
+  </data>
+  <data name="HelmValuesHash" xml:space="preserve">
+    <value>SHA256 hodnot: {hash}</value>
+  </data>
+  <data name="HelmValuesKept" xml:space="preserve">
+    <value>Aktuální hodnoty zachovány</value>
+  </data>
+  <data name="HelmValuesReplaced" xml:space="preserve">
+    <value>Aktuální hodnoty nahrazeny</value>
+  </data>
+  <data name="HelmViewName" xml:space="preserve">
+    <value>Zobrazení vydání Helmu</value>
+  </data>
+  <data name="HistoryCanceled" xml:space="preserve">
+    <value>Požadavek na historii byl zrušen nebo vypršel jeho časový limit.</value>
+  </data>
+  <data name="HistoryExpiredFinishEdits" xml:space="preserve">
+    <value>Historie zdroje vypršela. Dokončete úpravy manifestu a poté aktualizujte.</value>
+  </data>
+  <data name="HistoryExpiredReloading" xml:space="preserve">
+    <value>Historie zdroje vypršela. Znovu se načítá…</value>
+  </data>
+  <data name="HistoryForbidden" xml:space="preserve">
+    <value>Přístup k historii byl pro tuto službu odepřen.</value>
+  </data>
+  <data name="HistoryLoading" xml:space="preserve">
+    <value>Načítání poslední hodiny…</value>
+  </data>
+  <data name="HistoryNone" xml:space="preserve">
+    <value>Od této služby není pro tento pod k dispozici žádná historie.</value>
+  </data>
+  <data name="HistoryRange" xml:space="preserve">
+    <value>{start}–{end} · 1minutové vzorky · Může zahrnovat dřívější pody s tímto názvem.</value>
+  </data>
+  <data name="HistoryStatusInitial" xml:space="preserve">
+    <value>Vyberte službu Prometheus v clusteru. Historie pokrývá tento název podu včetně jeho náhrad.</value>
+  </data>
+  <data name="InitContainerName" xml:space="preserve">
+    <value>Init · {name}</value>
+  </data>
+  <data name="InspectorViewName" xml:space="preserve">
+    <value>Zobrazení detailu zdroje</value>
+  </data>
+  <data name="InvalidResponseError" xml:space="preserve">
+    <value>Cluster odeslal odpověď, kterou Asura nemohla přečíst. Aktualizujte a zkuste to znovu.</value>
+  </data>
+  <data name="KubeconfigReviewFailedError" xml:space="preserve">
+    <value>Asura nemohla tento soubor kubeconfig zkontrolovat. Zkuste to znovu.</value>
+  </data>
+  <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
+    <value>Kontrola souboru kubeconfig není k dispozici v prostředí, kde tento pracovní prostor spouští příkazy.</value>
+  </data>
+  <data name="KubeconfigUnreadableError" xml:space="preserve">
+    <value>Asura nemohla tento soubor kubeconfig přečíst. Zkontrolujte, zda cesta vede ke čitelnému souboru kubeconfig, a poté jej znovu zkontrolujte.</value>
+  </data>
+  <data name="KubernetesProfileValidationConfigurationTrust" xml:space="preserve">
+    <value>Důvěryhodnost konfigurace Kubernetes musí být otisk SHA-256.</value>
+  </data>
+  <data name="KubernetesProfileValidationCredentialTrust" xml:space="preserve">
+    <value>Důvěryhodnost spustitelného souboru pro přihlašovací údaje musí být otisk SHA-256.</value>
+  </data>
+  <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
+    <value>Profil Kubernetes vyžaduje identitu, název a explicitní kontext.</value>
+  </data>
+  <data name="KubernetesProfileValidationKubeconfigPath" xml:space="preserve">
+    <value>Propojená cesta k souboru kubeconfig je neplatná.</value>
+  </data>
+  <data name="KubernetesProfileValidationManagedReference" xml:space="preserve">
+    <value>Reference na spravovanou konfiguraci je neplatná.</value>
+  </data>
+  <data name="KubernetesProfileValidationNamespace" xml:space="preserve">
+    <value>Výchozí jmenný prostor Kubernetes je neplatný.</value>
+  </data>
+  <data name="KubernetesProfileValidationSchema" xml:space="preserve">
+    <value>Schéma profilu Kubernetes není podporováno.</value>
+  </data>
+  <data name="KubernetesProfileValidationSource" xml:space="preserve">
+    <value>Povolený profil Kubernetes vyžaduje právě jeden propojený nebo spravovaný zdroj konfigurace.</value>
+  </data>
+  <data name="KubernetesProfileValidationSshHop" xml:space="preserve">
+    <value>Reference SSH skoku pro Kubernetes je neplatná.</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationAnonymous" xml:space="preserve">
+    <value>Anonymní</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationCertificate" xml:space="preserve">
+    <value>Klientský certifikát</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationExec" xml:space="preserve">
+    <value>Spustitelný soubor pro přihlašovací údaje</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationToken" xml:space="preserve">
+    <value>Bearer token</value>
+  </data>
+  <data name="LabelsToggle" xml:space="preserve">
+    <value>Štítky</value>
+  </data>
+  <data name="LiveUpdatesStopped" xml:space="preserve">
+    <value>Živé aktualizace se zastavily. Obnovte pro opětovné připojení.</value>
+  </data>
+  <data name="LoadMore" xml:space="preserve">
+    <value>Načíst další</value>
+  </data>
+  <data name="LoadMoreResources" xml:space="preserve">
+    <value>Načíst další zdroje</value>
+  </data>
+  <data name="LoadRecentLogs" xml:space="preserve">
+    <value>Načíst nedávné</value>
+  </data>
+  <data name="LoadReleases" xml:space="preserve">
+    <value>Načíst vydání</value>
+  </data>
+  <data name="LoadingMetricHistoryName" xml:space="preserve">
+    <value>Načítání historie metrik</value>
+  </data>
+  <data name="LoadingMetricsName" xml:space="preserve">
+    <value>Načítání metrik zdroje</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Načítání zdrojů Kubernetes</value>
+  </data>
+  <data name="LogContainerHint" xml:space="preserve">
+    <value>Volitelné pro jednokontejnerové pody</value>
+  </data>
+  <data name="LogContainerName" xml:space="preserve">
+    <value>Kontejner pro logy podu</value>
+  </data>
+  <data name="LogsName" xml:space="preserve">
+    <value>Logy podu</value>
+  </data>
+  <data name="LogsRecent" xml:space="preserve">
+    <value>Zobrazují se nejnovější řádky logů</value>
+  </data>
+  <data name="LogsRecentTruncated" xml:space="preserve">
+    <value>Zobrazují se nejnovější řádky logů · Starší řádky vynechány</value>
+  </data>
+  <data name="LogsTab" xml:space="preserve">
+    <value>Logy</value>
+  </data>
+  <data name="ManifestEditMode" xml:space="preserve">
+    <value>Úpravy</value>
+  </data>
+  <data name="ManifestEditingUnsupported" xml:space="preserve">
+    <value>Úprava manifestů není pro toto připojení k dispozici.</value>
+  </data>
+  <data name="ManifestEditorName" xml:space="preserve">
+    <value>Manifest zdroje Kubernetes, YAML nebo JSON</value>
+  </data>
+  <data name="ManifestInputError" xml:space="preserve">
+    <value>Asura nemůže tento manifest použít. Zkontrolujte, zda jde o jeden dokument YAML nebo JSON pro vybraný zdroj se stejným typem, názvem a verzí API. Hodnoty jako 0123 nebo yes, které by YAML mohl vyhodnotit jako číslo nebo true/false, uzavřete do uvozovek a poté jej znovu zkontrolujte.</value>
+  </data>
+  <data name="ManifestReviewMode" xml:space="preserve">
+    <value>Kontrola</value>
+  </data>
+  <data name="ManifestReviewTooltip" xml:space="preserve">
+    <value>Zkušební spuštění na serveru vedle aktuálního zdroje</value>
+  </data>
+  <data name="ManifestTab" xml:space="preserve">
+    <value>Manifest</value>
+  </data>
+  <data name="ManifestTabTooltip" xml:space="preserve">
+    <value>Zdroj ve formátu YAML nebo JSON</value>
+  </data>
+  <data name="ManifestViewName" xml:space="preserve">
+    <value>Zobrazení manifestu</value>
+  </data>
+  <data name="MemoryHistoryName" xml:space="preserve">
+    <value>Historie paměti kontejneru {container} za poslední hodinu</value>
+  </data>
+  <data name="MetricHistoryName" xml:space="preserve">
+    <value>Řada historie metrik</value>
+  </data>
+  <data name="MetricsCanceled" xml:space="preserve">
+    <value>Požadavek na metriky byl zrušen nebo vypršel jeho časový limit.</value>
+  </data>
+  <data name="MetricsForbidden" xml:space="preserve">
+    <value>Přístup k metrikám odepřen. Procházení zdrojů nadále funguje.</value>
+  </data>
+  <data name="MetricsForbiddenError" xml:space="preserve">
+    <value>Nemáte oprávnění číst využití zdrojů. Procházení zdrojů nadále funguje.</value>
+  </data>
+  <data name="MetricsHeading" xml:space="preserve">
+    <value>Metriky</value>
+  </data>
+  <data name="MetricsInputError" xml:space="preserve">
+    <value>Asura nemůže načíst využití z vybrané služby metrik. Vyberte jinou službu metrik a poté aktualizujte.</value>
+  </data>
+  <data name="MetricsLoading" xml:space="preserve">
+    <value>Načítání aktuálního využití…</value>
+  </data>
+  <data name="MetricsProviderName" xml:space="preserve">
+    <value>Poskytovatel metrik Kubernetes</value>
+  </data>
+  <data name="MetricsProviderWatermark" xml:space="preserve">
+    <value>Vybrat poskytovatele metrik</value>
+  </data>
+  <data name="MetricsStatusInitial" xml:space="preserve">
+    <value>Načíst aktuální využití z rozhraní API metrik clusteru.</value>
+  </data>
+  <data name="MetricsTimeUnknown" xml:space="preserve">
+    <value>Neznámý čas</value>
+  </data>
+  <data name="MetricsTimedOut" xml:space="preserve">
+    <value>Cluster nenahlásil využití včas. Aktualizujte a zkuste to znovu.</value>
+  </data>
+  <data name="MetricsUnavailableError" xml:space="preserve">
+    <value>Tento cluster neposkytuje údaje o využití zdrojů. Nainstalujte do clusteru server metrik nebo vyberte službu metrik a poté aktualizujte.</value>
+  </data>
+  <data name="MutationApplied" xml:space="preserve">
+    <value>Změny použity.</value>
+  </data>
+  <data name="MutationDryRunSucceeded" xml:space="preserve">
+    <value>Zkušební spuštění na serveru proběhlo úspěšně. Použití odešle přesně tyto úpravy do tohoto kontextu.</value>
+  </data>
+  <data name="MutationNotDispatched" xml:space="preserve">
+    <value>Změna nebyla odeslána. Zkontrolujte chybu a zkuste to znovu.</value>
+  </data>
+  <data name="MutationOutcomeUnknown" xml:space="preserve">
+    <value>Spojení skončilo po odeslání změny. Před provedením další změny zdroj zkontrolujte.</value>
+  </data>
+  <data name="MutationStatusInitial" xml:space="preserve">
+    <value>Upravte YAML nebo JSON. Před použitím zkontrolujte zkušební spuštění na serveru.</value>
+  </data>
+  <data name="NamespaceButtonName" xml:space="preserve">
+    <value>Jmenný prostor Kubernetes</value>
+  </data>
+  <data name="NamespaceFilterName" xml:space="preserve">
+    <value>Filtrovat jmenné prostory Kubernetes</value>
+  </data>
+  <data name="NamespaceFilterWatermark" xml:space="preserve">
+    <value>Filtrovat jmenné prostory</value>
+  </data>
+  <data name="NamespaceListName" xml:space="preserve">
+    <value>Jmenné prostory Kubernetes</value>
+  </data>
+  <data name="NewForwardHeading" xml:space="preserve">
+    <value>Nové přesměrování</value>
+  </data>
+  <data name="NoContextSelected" xml:space="preserve">
+    <value>Není vybrán žádný kontext</value>
+  </data>
+  <data name="NoCredentialFiles" xml:space="preserve">
+    <value>Žádné externí soubory s přihlašovacími údaji.</value>
+  </data>
+  <data name="NoListableTypes" xml:space="preserve">
+    <value>Nebyly nalezeny žádné vypsatelné typy zdrojů.</value>
+  </data>
+  <data name="NoResourceTypesMatch" xml:space="preserve">
+    <value>Žádné typy zdrojů neodpovídají.</value>
+  </data>
+  <data name="NodeAllocatable" xml:space="preserve">
+    <value>Alokovatelné · {resource}</value>
+  </data>
+  <data name="NodeCapacity" xml:space="preserve">
+    <value>Kapacita · {resource}</value>
+  </data>
+  <data name="NodeChangeInputError" xml:space="preserve">
+    <value>Asura nemůže tuto změnu uzlu připravit. Obnovte seznam, vyberte uzel a změnu znovu zkontrolujte.</value>
+  </data>
+  <data name="NodeChangeNotSent" xml:space="preserve">
+    <value>Změna nebyla odeslána. Chcete-li akci opakovat, znovu ji zkontrolujte.</value>
+  </data>
+  <data name="NodeColumn" xml:space="preserve">
+    <value>Uzel</value>
+  </data>
+  <data name="NodeCordoned" xml:space="preserve">
+    <value>Izolován</value>
+  </data>
+  <data name="NodeCordonedNote" xml:space="preserve">
+    <value>Uzel je izolován.</value>
+  </data>
+  <data name="NodeCordonedResult" xml:space="preserve">
+    <value>Uzel byl izolován. Nové pody na něm nebudou plánovány.</value>
+  </data>
+  <data name="NodeHintAllowEmptyDir" xml:space="preserve">
+    <value>Chcete-li pokračovat, povolte smazání dat emptyDir.</value>
+  </data>
+  <data name="NodeHintAllowUnmanaged" xml:space="preserve">
+    <value>Chcete-li pokračovat, povolte nespravované pody.</value>
+  </data>
+  <data name="NodeHintCordonOrDrain" xml:space="preserve">
+    <value>Chcete-li pokračovat, zkontrolujte izolaci nebo náhled vyprázdnění.</value>
+  </data>
+  <data name="NodeHintPreviewExpired" xml:space="preserve">
+    <value>Náhled vypršel. Chcete-li pokračovat, spusťte náhled vyprázdnění znovu.</value>
+  </data>
+  <data name="NodeHintUncordonOrDrain" xml:space="preserve">
+    <value>Chcete-li pokračovat, zkontrolujte zrušení izolace nebo náhled vyprázdnění.</value>
+  </data>
+  <data name="NodeNotCordonedNote" xml:space="preserve">
+    <value>Uzel není izolován.</value>
+  </data>
+  <data name="NodeReady" xml:space="preserve">
+    <value>Připraven</value>
+  </data>
+  <data name="NodeReadyCordoned" xml:space="preserve">
+    <value>Připraven / Izolován</value>
+  </data>
+  <data name="NodeSchedulable" xml:space="preserve">
+    <value>Plánovatelný</value>
+  </data>
+  <data name="NodeStatusInitial" xml:space="preserve">
+    <value>Před potvrzením si zobrazte náhled přesné operace s uzlem.</value>
+  </data>
+  <data name="NodeUncordonedResult" xml:space="preserve">
+    <value>Izolace uzlu zrušena. Nové pody na něm mohou být plánovány.</value>
+  </data>
+  <data name="NodeUsageUnavailable" xml:space="preserve">
+    <value>Využití uzlu není k dispozici. Služba metrik potřebuje vzorky z node-exporteru propojené s uzly Kubernetes.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="NotFoundError" xml:space="preserve">
+    <value>Zdroj již v clusteru neexistuje. Aktualizujte, abyste viděli aktuální stav.</value>
+  </data>
+  <data name="NotReadyStatus" xml:space="preserve">
+    <value>Nepřipraven</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Neohlášeno</value>
+  </data>
+  <data name="OpenDatabase" xml:space="preserve">
+    <value>Otevřít databázi</value>
+  </data>
+  <data name="OpenDatabaseThroughForward" xml:space="preserve">
+    <value>Otevřít databázi přes toto přesměrování</value>
+  </data>
+  <data name="OpenInBrowser" xml:space="preserve">
+    <value>Otevřít v prohlížeči</value>
+  </data>
+  <data name="OpenPodTerminal" xml:space="preserve">
+    <value>Otevřít terminál podu</value>
+  </data>
+  <data name="OpenTabFirst" xml:space="preserve">
+    <value>Před přidáním panelu Kubernetes otevřete kartu pracovního prostoru.</value>
+  </data>
+  <data name="OperationCompleted" xml:space="preserve">
+    <value>Operace dokončena. Obnovte zdroj, abyste viděli aktuální stav.</value>
+  </data>
+  <data name="OperationNotDispatched" xml:space="preserve">
+    <value>Operace nebyla odeslána.</value>
+  </data>
+  <data name="OperationOutcomeUnknown" xml:space="preserve">
+    <value>Spojení skončilo po odeslání operace. Před zahájením další operace zdroj zkontrolujte.</value>
+  </data>
+  <data name="OperationReviewFailed" xml:space="preserve">
+    <value>Asura nemohla připravit kontrolu této změny, proto ji nelze potvrdit. Zkuste to znovu.</value>
+  </data>
+  <data name="OperationReviewed" xml:space="preserve">
+    <value>{operation}: {resource}. Zkušební spuštění na serveru proběhlo úspěšně.</value>
+  </data>
+  <data name="OperationsHeading" xml:space="preserve">
+    <value>Operace</value>
+  </data>
+  <data name="OperationsHint" xml:space="preserve">
+    <value>Každá operace před potvrzením provede zkušební spuštění na serveru.</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Volitelné.</value>
+  </data>
+  <data name="OverviewTab" xml:space="preserve">
+    <value>Přehled</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Panel Kubernetes</value>
+  </data>
+  <data name="PanelOrConnectionGone" xml:space="preserve">
+    <value>Panel nebo připojení Kubernetes již není k dispozici.</value>
+  </data>
+  <data name="PodFilesTitle" xml:space="preserve">
+    <value>Soubory {name}</value>
+  </data>
+  <data name="PodForwardTitle" xml:space="preserve">
+    <value>Přesměrování podu</value>
+  </data>
+  <data name="PodRunningNotReady" xml:space="preserve">
+    <value>Běží / Nepřipraven</value>
+  </data>
+  <data name="PortsTab" xml:space="preserve">
+    <value>Porty</value>
+  </data>
+  <data name="PreviewDrain" xml:space="preserve">
+    <value>Náhled vyprázdnění</value>
+  </data>
+  <data name="PreviousContainerLogs" xml:space="preserve">
+    <value>Předchozí kontejner</value>
+  </data>
+  <data name="PrometheusUsageWindow" xml:space="preserve">
+    <value>Průměr CPU za 5 min; aktuální paměť</value>
+  </data>
+  <data name="PropertiesHeading" xml:space="preserve">
+    <value>Vlastnosti</value>
+  </data>
+  <data name="PropertyArchitecture" xml:space="preserve">
+    <value>Architektura</value>
+  </data>
+  <data name="PropertyAvailableReplicas" xml:space="preserve">
+    <value>Dostupné repliky</value>
+  </data>
+  <data name="PropertyClusterIP" xml:space="preserve">
+    <value>IP clusteru</value>
+  </data>
+  <data name="PropertyContainerRuntime" xml:space="preserve">
+    <value>Kontejnerový runtime</value>
+  </data>
+  <data name="PropertyControlledBy" xml:space="preserve">
+    <value>Řízeno</value>
+  </data>
+  <data name="PropertyCreated" xml:space="preserve">
+    <value>Vytvořeno</value>
+  </data>
+  <data name="PropertyDesiredReplicas" xml:space="preserve">
+    <value>Požadované repliky</value>
+  </data>
+  <data name="PropertyDesiredScheduled" xml:space="preserve">
+    <value>Požadované naplánované</value>
+  </data>
+  <data name="PropertyExternalIPs" xml:space="preserve">
+    <value>Externí IP adresy</value>
+  </data>
+  <data name="PropertyExternalName" xml:space="preserve">
+    <value>Externí název</value>
+  </data>
+  <data name="PropertyExternalTrafficPolicy" xml:space="preserve">
+    <value>Zásada externího provozu</value>
+  </data>
+  <data name="PropertyHostIP" xml:space="preserve">
+    <value>IP hostitele</value>
+  </data>
+  <data name="PropertyKernel" xml:space="preserve">
+    <value>Jádro</value>
+  </data>
+  <data name="PropertyLoadBalancer" xml:space="preserve">
+    <value>Load balancer</value>
+  </data>
+  <data name="PropertyNode" xml:space="preserve">
+    <value>Uzel</value>
+  </data>
+  <data name="PropertyNodeSelector" xml:space="preserve">
+    <value>Selektor uzlu</value>
+  </data>
+  <data name="PropertyOperatingSystem" xml:space="preserve">
+    <value>Operační systém</value>
+  </data>
+  <data name="PropertyOwner" xml:space="preserve">
+    <value>Vlastník</value>
+  </data>
+  <data name="PropertyPodCIDR" xml:space="preserve">
+    <value>CIDR podů</value>
+  </data>
+  <data name="PropertyPodIP" xml:space="preserve">
+    <value>IP podu</value>
+  </data>
+  <data name="PropertyPodIPs" xml:space="preserve">
+    <value>IP adresy podu</value>
+  </data>
+  <data name="PropertyPorts" xml:space="preserve">
+    <value>Porty</value>
+  </data>
+  <data name="PropertyPriority" xml:space="preserve">
+    <value>Priorita</value>
+  </data>
+  <data name="PropertyQoSClass" xml:space="preserve">
+    <value>Třída QoS</value>
+  </data>
+  <data name="PropertyReady" xml:space="preserve">
+    <value>Připraveno</value>
+  </data>
+  <data name="PropertyReadyReplicas" xml:space="preserve">
+    <value>Připravené repliky</value>
+  </data>
+  <data name="PropertyResourceVersion" xml:space="preserve">
+    <value>Verze zdroje</value>
+  </data>
+  <data name="PropertyRestartPolicy" xml:space="preserve">
+    <value>Zásada restartování</value>
+  </data>
+  <data name="PropertyScheduling" xml:space="preserve">
+    <value>Plánování</value>
+  </data>
+  <data name="PropertySelector" xml:space="preserve">
+    <value>Selektor</value>
+  </data>
+  <data name="PropertyServiceAccount" xml:space="preserve">
+    <value>Účet služby</value>
+  </data>
+  <data name="PropertySessionAffinity" xml:space="preserve">
+    <value>Afinita relace</value>
+  </data>
+  <data name="PropertyStatus" xml:space="preserve">
+    <value>Stav</value>
+  </data>
+  <data name="PropertyStrategy" xml:space="preserve">
+    <value>Strategie</value>
+  </data>
+  <data name="PropertyTaints" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="PropertyTolerations" xml:space="preserve">
+    <value>Tolerance</value>
+  </data>
+  <data name="PropertyUpdatedReplicas" xml:space="preserve">
+    <value>Aktualizované repliky</value>
+  </data>
+  <data name="ProviderChoose" xml:space="preserve">
+    <value>Vyberte službu metrik, aby bylo možné dotazovat využití a historii.</value>
+  </data>
+  <data name="ProviderDiscoveryCanceled" xml:space="preserve">
+    <value>Zjišťování poskytovatele metrik bylo zrušeno nebo vypršel jeho časový limit.</value>
+  </data>
+  <data name="ProviderDiscoveryForbidden" xml:space="preserve">
+    <value>Zjišťování metrik vyžaduje přístup k výpisu služeb a proxy.</value>
+  </data>
+  <data name="ProviderDiscoveryUnavailable" xml:space="preserve">
+    <value>Zjišťování služeb metrik není k dispozici. Aktualizujte a zkuste to znovu.</value>
+  </data>
+  <data name="ProviderLooking" xml:space="preserve">
+    <value>Vyhledávání služby metrik v clusteru.</value>
+  </data>
+  <data name="ProviderNoneFound" xml:space="preserve">
+    <value>Nebyla nalezena žádná dotazovací služba Prometheus ani VictoriaMetrics.</value>
+  </data>
+  <data name="ProviderWithTenant" xml:space="preserve">
+    <value>{service} · tenant {tenant}</value>
+  </data>
+  <data name="QosColumn" xml:space="preserve">
+    <value>QoS</value>
+  </data>
+  <data name="ReadyColumn" xml:space="preserve">
+    <value>Připraveno</value>
+  </data>
+  <data name="RedactedValue" xml:space="preserve">
+    <value>[skryto]</value>
+  </data>
+  <data name="RefreshResourcesName" xml:space="preserve">
+    <value>Obnovit zdroje Kubernetes</value>
+  </data>
+  <data name="RefreshResourcesTooltip" xml:space="preserve">
+    <value>Obnovit zdroje</value>
+  </data>
+  <data name="RelatedEventCount" xml:space="preserve">
+    <value>{count, plural, =0 {Pro tento zdroj nebyly hlášeny žádné události.} one {# související událost} few {# související události} other {# souvisejících událostí}}</value>
+  </data>
+  <data name="RelatedResourceReplaced" xml:space="preserve">
+    <value>Související zdroj byl nahrazen. Před jeho otevřením aktualizujte.</value>
+  </data>
+  <data name="RemotePortName" xml:space="preserve">
+    <value>Vzdálený port podu</value>
+  </data>
+  <data name="RemotePortWatermark" xml:space="preserve">
+    <value>Vzdálený port podu, 1–65535</value>
+  </data>
+  <data name="ReplicaCountInvalid" xml:space="preserve">
+    <value>Zadejte nezáporný počet replik.</value>
+  </data>
+  <data name="ReplicasLabel" xml:space="preserve">
+    <value>Repliky</value>
+  </data>
+  <data name="ReplicasName" xml:space="preserve">
+    <value>Požadovaný počet replik</value>
+  </data>
+  <data name="RequestFailedError" xml:space="preserve">
+    <value>Požadavek na cluster nebyl dokončen. Aktualizujte a zkuste to znovu.</value>
+  </data>
+  <data name="RequestInputError" xml:space="preserve">
+    <value>Asura nemůže tento požadavek odeslat. Zkontrolujte zadaný jmenný prostor a selektor štítků a poté aktualizujte.</value>
+  </data>
+  <data name="ResizeNavigatorName" xml:space="preserve">
+    <value>Změnit velikost navigátoru Kubernetes</value>
+  </data>
+  <data name="ResourceApiUnavailable" xml:space="preserve">
+    <value>Toto rozhraní API zdroje není v aktuálním clusteru k dispozici.</value>
+  </data>
+  <data name="ResourceChangeInputError" xml:space="preserve">
+    <value>Asura nemůže tuto změnu pro vybraný zdroj připravit. Obnovte, vyberte zdroj a zkuste to znovu.</value>
+  </data>
+  <data name="ResourceChangedDraftKept" xml:space="preserve">
+    <value>Zdroj se na serveru změnil. Váš koncept stále obsahuje původní verzi; v případě potřeby jej zkopírujte a poté úpravy zahoďte, aby se načetl aktuální zdroj.</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Žádné zdroje} one {# zdroj} few {# zdroje} other {# zdrojů}}</value>
+  </data>
+  <data name="ResourceCountMore" xml:space="preserve">
+    <value>{count, plural, one {#+ zdroj} few {#+ zdroje} other {#+ zdrojů}}</value>
+  </data>
+  <data name="ResourceCountOf" xml:space="preserve">
+    <value>{shown, number} z {total, plural, one {# zdroje} few {# zdrojů} other {# zdrojů}}</value>
+  </data>
+  <data name="ResourceDetailsTitle" xml:space="preserve">
+    <value>Detail zdroje</value>
+  </data>
+  <data name="ResourceExpiredError" xml:space="preserve">
+    <value>Seznam je neaktuální. Aktualizujte, aby se načetl znovu.</value>
+  </data>
+  <data name="ResourceFilterName" xml:space="preserve">
+    <value>Filtrovat zdroje Kubernetes</value>
+  </data>
+  <data name="ResourceFilterWatermark" xml:space="preserve">
+    <value>Filtrovat zdroje</value>
+  </data>
+  <data name="ResourceGridName" xml:space="preserve">
+    <value>Zdroje Kubernetes</value>
+  </data>
+  <data name="ResourceLimitReached" xml:space="preserve">
+    <value>Zužte jmenný prostor nebo typ zdroje, aby se zobrazilo více položek</value>
+  </data>
+  <data name="ResourceTypeCSIDrivers" xml:space="preserve">
+    <value>Ovladače CSI</value>
+  </data>
+  <data name="ResourceTypeCSINodes" xml:space="preserve">
+    <value>Uzly CSI</value>
+  </data>
+  <data name="ResourceTypeClusterRoleBindings" xml:space="preserve">
+    <value>Vazby rolí clusteru</value>
+  </data>
+  <data name="ResourceTypeClusterRoles" xml:space="preserve">
+    <value>Role clusteru</value>
+  </data>
+  <data name="ResourceTypeConfigMaps" xml:space="preserve">
+    <value>ConfigMaps</value>
+  </data>
+  <data name="ResourceTypeCronJobs" xml:space="preserve">
+    <value>CronJobs</value>
+  </data>
+  <data name="ResourceTypeDaemonSets" xml:space="preserve">
+    <value>DaemonSets</value>
+  </data>
+  <data name="ResourceTypeDeployments" xml:space="preserve">
+    <value>Deployments</value>
+  </data>
+  <data name="ResourceTypeEndpointSlices" xml:space="preserve">
+    <value>EndpointSlices</value>
+  </data>
+  <data name="ResourceTypeEndpoints" xml:space="preserve">
+    <value>Endpoints</value>
+  </data>
+  <data name="ResourceTypeEvents" xml:space="preserve">
+    <value>Události</value>
+  </data>
+  <data name="ResourceTypeFilterName" xml:space="preserve">
+    <value>Filtrovat typy zdrojů Kubernetes</value>
+  </data>
+  <data name="ResourceTypeFilterWatermark" xml:space="preserve">
+    <value>Filtrovat typy zdrojů</value>
+  </data>
+  <data name="ResourceTypeHorizontalPodAutoscalers" xml:space="preserve">
+    <value>Horizontální autoscalery podů</value>
+  </data>
+  <data name="ResourceTypeIngressClasses" xml:space="preserve">
+    <value>Třídy Ingress</value>
+  </data>
+  <data name="ResourceTypeIngresses" xml:space="preserve">
+    <value>Ingress</value>
+  </data>
+  <data name="ResourceTypeJobs" xml:space="preserve">
+    <value>Úlohy</value>
+  </data>
+  <data name="ResourceTypeLimitRanges" xml:space="preserve">
+    <value>Rozsahy limitů</value>
+  </data>
+  <data name="ResourceTypeNamespaces" xml:space="preserve">
+    <value>Jmenné prostory</value>
+  </data>
+  <data name="ResourceTypeNetworkPolicies" xml:space="preserve">
+    <value>Síťové zásady</value>
+  </data>
+  <data name="ResourceTypeNodes" xml:space="preserve">
+    <value>Uzly</value>
+  </data>
+  <data name="ResourceTypePersistentVolumeClaims" xml:space="preserve">
+    <value>Požadavky na trvalé svazky</value>
+  </data>
+  <data name="ResourceTypePersistentVolumes" xml:space="preserve">
+    <value>Trvalé svazky</value>
+  </data>
+  <data name="ResourceTypePodDisruptionBudgets" xml:space="preserve">
+    <value>Rozpočty přerušení podů</value>
+  </data>
+  <data name="ResourceTypePods" xml:space="preserve">
+    <value>Pody</value>
+  </data>
+  <data name="ResourceTypeReplicaSets" xml:space="preserve">
+    <value>ReplicaSets</value>
+  </data>
+  <data name="ResourceTypeReplicationControllers" xml:space="preserve">
+    <value>Řadiče replikace</value>
+  </data>
+  <data name="ResourceTypeResourceQuotas" xml:space="preserve">
+    <value>Kvóty zdrojů</value>
+  </data>
+  <data name="ResourceTypeRoleBindings" xml:space="preserve">
+    <value>Vazby rolí</value>
+  </data>
+  <data name="ResourceTypeRoles" xml:space="preserve">
+    <value>Role</value>
+  </data>
+  <data name="ResourceTypeSecrets" xml:space="preserve">
+    <value>Tajné klíče</value>
+  </data>
+  <data name="ResourceTypeServiceAccounts" xml:space="preserve">
+    <value>Účty služeb</value>
+  </data>
+  <data name="ResourceTypeServices" xml:space="preserve">
+    <value>Služby</value>
+  </data>
+  <data name="ResourceTypeStatefulSets" xml:space="preserve">
+    <value>StatefulSets</value>
+  </data>
+  <data name="ResourceTypeStorageClasses" xml:space="preserve">
+    <value>Třídy úložiště</value>
+  </data>
+  <data name="ResourceTypeVolumeAttachments" xml:space="preserve">
+    <value>Připojení svazků</value>
+  </data>
+  <data name="ResourcesTitle" xml:space="preserve">
+    <value>Zdroje</value>
+  </data>
+  <data name="ResponseTooLargeError" xml:space="preserve">
+    <value>Odpověď clusteru je pro zobrazení příliš velká. Zužte ji pomocí jmenného prostoru nebo selektoru štítků a poté aktualizujte.</value>
+  </data>
+  <data name="RestartRolloutButton" xml:space="preserve">
+    <value>Restartovat rollout</value>
+  </data>
+  <data name="RestartRolloutDescription" xml:space="preserve">
+    <value>Restartovat rollout</value>
+  </data>
+  <data name="RestartsColumn" xml:space="preserve">
+    <value>Restarty</value>
+  </data>
+  <data name="ResultsLimited" xml:space="preserve">
+    <value>Výsledky jsou omezené</value>
+  </data>
+  <data name="ReuseValues" xml:space="preserve">
+    <value>Znovu použít hodnoty vydání</value>
+  </data>
+  <data name="ReviewCordon" xml:space="preserve">
+    <value>Zkontrolovat cordon</value>
+  </data>
+  <data name="ReviewDelete" xml:space="preserve">
+    <value>Zkontrolovat smazání</value>
+  </data>
+  <data name="ReviewHelmChange" xml:space="preserve">
+    <value>Zkontrolovat změnu Helm</value>
+  </data>
+  <data name="ReviewRolloutRestart" xml:space="preserve">
+    <value>Zkontrolovat rollout restart</value>
+  </data>
+  <data name="ReviewScale" xml:space="preserve">
+    <value>Zkontrolovat škálování</value>
+  </data>
+  <data name="ReviewStatusChanged" xml:space="preserve">
+    <value>Konfigurace se změnila. Před připojením zkontrolujte koncový bod, nastavení TLS a zdroje přihlašovacích údajů.</value>
+  </data>
+  <data name="ReviewStatusContextsFound" xml:space="preserve">
+    <value>{count, plural, =0 {Nenalezen žádný kontext} one {Nalezen # kontext} few {Nalezeny # kontexty} other {Nalezeno # kontextů}}. Kontrola nespouští příkazy pro přihlašovací údaje ani se nepřipojuje.</value>
+  </data>
+  <data name="ReviewStatusInitial" xml:space="preserve">
+    <value>Zkontrolujte soubor, abyste mohli vybrat kontext a prohlédnout si způsob jeho ověřování.</value>
+  </data>
+  <data name="ReviewUnavailable" xml:space="preserve">
+    <value>Kontrola konfigurace není v tomto spouštěcím prostředí dostupná.</value>
+  </data>
+  <data name="ReviewUncordon" xml:space="preserve">
+    <value>Zkontrolovat uncordon</value>
+  </data>
+  <data name="RolesColumn" xml:space="preserve">
+    <value>Role</value>
+  </data>
+  <data name="RollbackRevisionLabel" xml:space="preserve">
+    <value>Revize pro vrácení</value>
+  </data>
+  <data name="RollbackRevisionName" xml:space="preserve">
+    <value>Revize pro vrácení Helm</value>
+  </data>
+  <data name="RunChartHooks" xml:space="preserve">
+    <value>Spustit hooky chartu</value>
+  </data>
+  <data name="SampleLine" xml:space="preserve">
+    <value>{time} · Okno {window}</value>
+  </data>
+  <data name="SavedConnectionUnavailable" xml:space="preserve">
+    <value>Uložené připojení Kubernetes již není dostupné.</value>
+  </data>
+  <data name="ScaleToReplicas" xml:space="preserve">
+    <value>{count, plural, one {Škálovat na # repliku} few {Škálovat na # repliky} other {Škálovat na # replik}}</value>
+  </data>
+  <data name="ScaleToReplicasTitle" xml:space="preserve">
+    <value>{count, plural, one {Škálovat na # repliku} few {Škálovat na # repliky} other {Škálovat na # replik}}</value>
+  </data>
+  <data name="SchedulingHeading" xml:space="preserve">
+    <value>Plánování</value>
+  </data>
+  <data name="SchedulingOutcomeUnknown" xml:space="preserve">
+    <value>Výsledek plánování není znám. Před dalším pokusem uzel zkontrolujte.</value>
+  </data>
+  <data name="ScreenConnectionMissing" xml:space="preserve">
+    <value>Chybí nebo je zakázáno · {name}</value>
+  </data>
+  <data name="SelectConnectionLabel" xml:space="preserve">
+    <value>Vybrat připojení</value>
+  </data>
+  <data name="SelectResourcePrompt" xml:space="preserve">
+    <value>Vyberte prostředek, který chcete prozkoumat.</value>
+  </data>
+  <data name="SelectedResourceDeleted" xml:space="preserve">
+    <value>Vybraný prostředek byl smazán. Koncept manifestu zůstal zachován, takže jej můžete zkopírovat.</value>
+  </data>
+  <data name="ServerUnavailableError" xml:space="preserve">
+    <value>API server clusteru neodpověděl. Zkontrolujte, zda cluster běží, a poté zobrazení obnovte.</value>
+  </data>
+  <data name="ServiceForwardChoiceLabel" xml:space="preserve">
+    <value>{pod} · Service {servicePort} → Pod {targetPort}</value>
+  </data>
+  <data name="ServiceForwardChoices" xml:space="preserve">
+    <value>{count, plural, one {# připravená možnost pod/port} few {# připravené možnosti pod/port} other {# připravených možností pod/port}}. Vyberte přesný cíl.</value>
+  </data>
+  <data name="ServiceForwardChoicesFirstPage" xml:space="preserve">
+    <value>{count, plural, one {# připravená možnost pod/port} few {# připravené možnosti pod/port} other {# připravených možností pod/port}} · Pouze první stránka. Vyberte přesný cíl.</value>
+  </data>
+  <data name="ServiceForwardName" xml:space="preserve">
+    <value>Cíl přesměrování Service</value>
+  </data>
+  <data name="ServiceForwardWatermark" xml:space="preserve">
+    <value>Vyberte pod a cílový port</value>
+  </data>
+  <data name="ServiceNoPorts" xml:space="preserve">
+    <value>Tato Service nedeklaruje žádné porty.</value>
+  </data>
+  <data name="ServiceNoReadyPods" xml:space="preserve">
+    <value>Žádný připravený pod nevystavuje odpovídající cílový TCP port pro tuto Service.</value>
+  </data>
+  <data name="ServiceNoSelector" xml:space="preserve">
+    <value>Tato Service nemá selektor podů. Chcete-li přesměrovat port, vyberte její cílový pod explicitně.</value>
+  </data>
+  <data name="ServicePortWithNodePort" xml:space="preserve">
+    <value>{port} → {target}/{protocol} · Uzel {nodePort}</value>
+  </data>
+  <data name="ShellLabel" xml:space="preserve">
+    <value>Shell</value>
+  </data>
+  <data name="ShellName" xml:space="preserve">
+    <value>Spustitelný soubor shellu podu</value>
+  </data>
+  <data name="ShowDryRunResult" xml:space="preserve">
+    <value>Zobrazit výsledek dry run</value>
+  </data>
+  <data name="ShowForwardsName" xml:space="preserve">
+    <value>Zobrazit aktivní přesměrování portů Kubernetes</value>
+  </data>
+  <data name="ShowForwardsTooltip" xml:space="preserve">
+    <value>Zobrazit aktivní přesměrování portů</value>
+  </data>
+  <data name="ShowNamespaceTooltip" xml:space="preserve">
+    <value>Zobrazit jmenný prostor {name}</value>
+  </data>
+  <data name="ShowNodeTooltip" xml:space="preserve">
+    <value>Zobrazit uzel {name}</value>
+  </data>
+  <data name="ShowOwnerTooltip" xml:space="preserve">
+    <value>Zobrazit {owner}</value>
+  </data>
+  <data name="SomeKindsUnlisted" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo vypsat některé druhy prostředků. Zobrazují se dostupné.</value>
+  </data>
+  <data name="StartForward" xml:space="preserve">
+    <value>Spustit přesměrování</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Stav Kubernetes</value>
+  </data>
+  <data name="StatusColumn" xml:space="preserve">
+    <value>Stav</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Připojeno ke kontextu {context}</value>
+  </data>
+  <data name="StatusConnectedWithProblem" xml:space="preserve">
+    <value>Připojeno ke kontextu {context} s problémem</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Připojování…</value>
+  </data>
+  <data name="StatusConnectingTo" xml:space="preserve">
+    <value>Připojování ke kontextu {context}…</value>
+  </data>
+  <data name="StatusLoadingKind" xml:space="preserve">
+    <value>Načítání {kind}…</value>
+  </data>
+  <data name="StatusNoConnection" xml:space="preserve">
+    <value>Žádné připojení Kubernetes</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Nepřipojeno ke kontextu {context}</value>
+  </data>
+  <data name="StatusRequestNotSent" xml:space="preserve">
+    <value>Požadavek nebyl odeslán</value>
+  </data>
+  <data name="StatusSelectConnection" xml:space="preserve">
+    <value>Vyberte uložené připojení Kubernetes.</value>
+  </data>
+  <data name="StatusUnreachable" xml:space="preserve">
+    <value>Nelze se spojit s kontextem „{context}“</value>
+  </data>
+  <data name="StopForward" xml:space="preserve">
+    <value>Zastavit přesměrování</value>
+  </data>
+  <data name="TableStatusAllNamespaces" xml:space="preserve">
+    <value>{resources} ve všech jmenných prostorech</value>
+  </data>
+  <data name="TableStatusCluster" xml:space="preserve">
+    <value>{resources} napříč clusterem</value>
+  </data>
+  <data name="TableStatusInNamespace" xml:space="preserve">
+    <value>{resources} ve jmenném prostoru {namespaceName}</value>
+  </data>
+  <data name="TableStatusLive" xml:space="preserve">
+    <value>Živě</value>
+  </data>
+  <data name="TaintsColumn" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="TargetChangedError" xml:space="preserve">
+    <value>Prostředek byl v clusteru nahrazen. Než budete pokračovat, vyberte jej znovu.</value>
+  </data>
+  <data name="TerminalContainerName" xml:space="preserve">
+    <value>Kontejner terminálu podu</value>
+  </data>
+  <data name="TerminalHeading" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="TerminalHint" xml:space="preserve">
+    <value>Otevře terminál v tomto podu. Příkazy se spouštějí ve vybraném kontejneru.</value>
+  </data>
+  <data name="TimestampUnavailable" xml:space="preserve">
+    <value>Časové razítko nedostupné</value>
+  </data>
+  <data name="ToggleNavigatorName" xml:space="preserve">
+    <value>Zobrazit nebo skrýt navigátor Kubernetes</value>
+  </data>
+  <data name="ToggleNavigatorTooltip" xml:space="preserve">
+    <value>Zobrazit nebo skrýt navigátor</value>
+  </data>
+  <data name="TooManyRequestsError" xml:space="preserve">
+    <value>Cluster je zaneprázdněn a požádal aplikaci Asura o zpomalení. Chvíli počkejte a poté zobrazení obnovte.</value>
+  </data>
+  <data name="UnauthorizedError" xml:space="preserve">
+    <value>Cluster nepřijal přihlašovací údaje připojení. Přihlaste se znovu pomocí nástroje příkazového řádku clusteru tam, kde tento pracovní prostor spouští příkazy, a poté zobrazení obnovte.</value>
+  </data>
+  <data name="UnavailableInEnvironment" xml:space="preserve">
+    <value>Kubernetes není v tomto spouštěcím prostředí pracovního prostoru dostupný.</value>
+  </data>
+  <data name="UncordonNodeButton" xml:space="preserve">
+    <value>Uncordon uzlu</value>
+  </data>
+  <data name="UncordonReviewed" xml:space="preserve">
+    <value>Uncordon uzlu {node}. Serverový dry run proběhl úspěšně.</value>
+  </data>
+  <data name="UnsupportedError" xml:space="preserve">
+    <value>Tento cluster nebo připojení tuto akci nepodporuje.</value>
+  </data>
+  <data name="UsageLine" xml:space="preserve">
+    <value>CPU {cpu} · Paměť {memory}</value>
+  </data>
+  <data name="UsageValueUnavailable" xml:space="preserve">
+    <value>nedostupné</value>
+  </data>
+  <data name="ValuesYamlLabel" xml:space="preserve">
+    <value>Hodnoty YAML</value>
+  </data>
+  <data name="ValuesYamlName" xml:space="preserve">
+    <value>Hodnoty YAML pro Helm</value>
+  </data>
+  <data name="VersionColumn" xml:space="preserve">
+    <value>Verze</value>
+  </data>
+</root>

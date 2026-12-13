@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>A böngészőművelet megszakítva.</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>A böngésző nem tudta befejezni ezt a műveletet.</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>A böngésző nem tudta befejezni ezt a műveletet. Próbálja újra.</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>A böngésző nem fejezte be időben ezt a műveletet. Próbálja újra.</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>Böngészőműveletek</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>Böngésző címe</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>Böngésző címjavaslatai</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>HTTP-hitelesítés hozzáadva. A jelszót kizárólag a(z) {store} tárolja.</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>A HTTP-hitelesítés leválasztva erről a profilról.</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>Adjon meg egy jelszót a HTTP-hitelesítés csatolása előtt.</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, other {A HTTP-hitelesítési jelszavak nem lehetnek hosszabbak # UTF-8 bájtnál.}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>A HTTP-hitelesítés portja csak üres vagy 1 és 65535 közötti szám lehet.</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Az Asura nem tudja menteni a bejelentkezést ezekkel az értékekkel. Ellenőrizze az állomást, a portot, a tartományt és a felhasználónevet, majd mentse újra.</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>A HTTP-hitelesítés el lett távolítva, de a jelszavát nem sikerült eltávolítani innen: {store}. Törölje a Beállítások › Biztonság és titkok menüpontban.</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>Válassza ki a jelszó használatára jogosult hálózati útvonalat.</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>HTTP-hitelesítés frissítve. A nyitott böngészőpanelek megtartják a rögzített profilverziójukat.</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>A HTTP-hitelesítés frissítve lett, de az előző jelszót nem sikerült eltávolítani innen: {store}. Törölje a Beállítások › Biztonság és titkok menüpontban.</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>A böngészőautomatizálás egy bizonytalan vagy nem engedélyezett művelet után szünetel. Az oldal megmaradt; az automatizálás folytatásához nyisson egy új lapot.</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>A böngésző nem tudott elindulni.</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>A böngésző állapota nem érhető el.</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>A böngésző leállt.</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>A beépített profil munkaterületenként egy titkosított böngésző-munkamenettel rendelkezik. A beállítások nem törlik az adatokat a többi munkaterületen.</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>Az alapértelmezett böngészőprofilnak bekapcsolva kell maradnia, és nem használhat mentett hitelesítő adatokat.</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>Az alapértelmezett böngészőprofil nem törölhető.</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Az Asura nem bízik a(z) {address} címhez tartozó tanúsítványban.</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>Tanúsítvány elutasítva</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>Válassza ki a(z) {fileName} mentési helyét. A mentett fájl a titkosított böngészőprofilon kívülre kerül.</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>Letöltési hely kiválasztása</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>A kijelölt böngészőadat-kategóriák törölve lettek ebből a pontos profilverzióból.</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>Zárja be az ezt a pontos profilt használó böngészőlapokat, majd állítsa alaphelyzetbe a mentett webes tartalmát.</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>A sütik törölve lettek ebből a pontos böngészőprofil-verzióból.</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>A böngészőadatok törlése megszakítva.</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>A mentett böngészőadatok megmaradnak, amíg a helyreállítás függőben van. Törlés előtt próbálja meg újra a helyreállítást.</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>A böngészőadatok törlése nem érhető el az Asura ezen verziójában.</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>A kijelölt profil titkosított böngészőállapota törölve lett.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Böngészési előzmények törlése</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>A böngészőadatok törölve lettek; a böngészési előzmények törlése megszakítva.</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>A böngészőadatok törölve lettek, de az Asura nem tudta törölni a böngészési előzményeket. Próbálja meg újra törölni.</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>A HTTP-hitelesítés törölve lett ebből a pontos böngészőprofil-verzióból.</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>Ehhez a pontos profilverzióhoz nem tartoznak böngészőadatok.</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>A beágyazott böngésző nem erősítette meg a profiladatok törlését.</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>Egy nyitott böngésző még használja ennek a profilnak egy másik verzióját. Zárja be az adatok törlése előtt.</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>A böngészőprofil törlése megszakítva.</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>Nem sikerült megnyitni a titkosított böngészőprofilt a törléshez.</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>A beágyazott böngésző nem tudta törölni ezt a pontos profilverziót.</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>Oldalon belüli keresés bezárása</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>Keresés bezárása</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Böngészőpanel bezárása</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>A böngésző csatlakozása sikertelen</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>Kép címének másolása</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>Hivatkozás címének másolása</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>Fejlesztői eszközök</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>Kép megnyitása új lapon</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>Hivatkozás megnyitása új panelen</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>A mentett böngészőadatok megmaradnak, amíg a böngésző nem érhető el. A helyreállításhoz használja a Böngésző újrapróbálása lehetőséget.</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>Fejlesztői eszközök</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>A fejlesztői eszközök nem érhetők el, amíg a böngésző nincs készen.</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>Ez az oldal egy párbeszédpanellel próbálta megszakítani a böngészőt.</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>Oldal párbeszédpanele blokkolva</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>Böngészőesemény-értesítés bezárása</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>A böngésződokumentum megváltozott a navigáció engedélyezése után.</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>Nem lett fájl mentve.</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>Letöltés megszakítva</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>A fájl a kiválasztott helyre lett mentve.</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>A(z) {fileName} a kiválasztott helyre lett mentve.</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>Letöltés kész</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>Letöltés állapota</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>Fogadva: {received}.</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>Fogadva: {received} / {total}.</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>{fileName} letöltése</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>A tartós böngésző-munkamenet adatai titkosítva vannak az alkalmazás futásai között.</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>A beágyazott böngészőmotor meghibásodott.</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>Adjon meg egy teljes HTTP- vagy HTTPS-címet, például: https://example.com.</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>Böngészőesemény-értesítés</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>Audió</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>Videók</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>Keresés az oldalon</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>Keresés az oldalon</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number} / {count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Nincs találat</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>Keresési találatok száma</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Keresés…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>Szöveg keresése az oldalon</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>Előre</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>Visszalépés</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>Előrelépés</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Az Asura nem tudta törölni a böngészési előzményeket. Próbálja újra.</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>Nincs következő bejegyzés a böngészési előzményekben.</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>Nincs előző bejegyzés a böngészési előzményekben.</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>A böngészési előzmények jelenleg nem érhetők el. A meglátogatott oldalak nem kerülnek mentésre.</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>A böngészési előzmények jelenleg nem érhetők el. Próbálja újra.</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>A böngésző nem tud navigálni, amíg a natív megjelenítője nincs készen.</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>A böngésző nem jelentette a befejezett legfelső szintű címet.</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>A böngészőben már folyamatban van egy legfelső szintű navigáció.</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>Az oldal blokkolva lett, mert a tanúsítványa nem megbízható.</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>A böngésző nem tudta betölteni a kért oldalt.</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>Az oldal nem érhető el, mert a hálózat nem volt elérhető.</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>A böngésző blokkolt egy, a jóváhagyott célházirenden kívüli legfelső szintű navigációt.</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>Az oldal túl sokáig nem válaszolt.</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>A böngésző blokkolt egy nem támogatott legfelső szintű címet.</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>Következő találat</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>Következő találat</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>Nincs mentett vagy aktív webes adat ehhez a profilhoz.</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>Böngésző fejlesztői eszközeinek megnyitása</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>Jelenlegi oldal megnyitása a rendszerböngészőben</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>Megnyitás a rendszerböngészőben a bejelentkezéshez</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>A böngészőművelet megszakítva.</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>Keresés az oldalon…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>Megnyitás a rendszerböngészőben</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>Az oldal váratlanul leállt, és újraindult. A sütik és a mentett webhelyadatok megmaradtak, de a nem mentett űrlapadatok és az oldal egyéb állapotai elvesztek.</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>Oldal újraindítva</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>A böngésző nem tudta újraindítani az oldalt. A nem mentett oldalállapot elveszett.</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>Az oldal leállt</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>Ez a böngészőpanel bezárult. Nyisson egy új böngészőpanelt, majd próbálja újra.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Böngésző: {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>egy böngészői jogosultság</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>a kamera</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>a vágólap</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin} {permissions} használatára kért engedélyt. Az Asura nem engedélyezte.</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>Engedély megtagadva</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>egy csatlakoztatott eszköz</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>a számítógépen található fájlok</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>a tartózkodási helye</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>a mikrofon</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>az értesítések</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>egy másik böngészőfunkció</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>a képernyőrögzítés</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>a webhelytárhely</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>Titkosított munkamenet, futások között visszaállítva</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>Privát munkamenet, a panel bezárásakor elvetve</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>Nem támogatott házirend</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>Profil: {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>Rögzített böngészőprofil</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>Felugró ablak bezárása</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>Felugró ablak · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>Előző találat</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>Előző találat</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>Minden privát panel saját, memóriában tárolt munkamenetet használ. Zárja be a panelt a sütik, a gyorsítótár és a webhelyadatok törléséhez.</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>Privát böngészőprofil létrehozva. A munkamenete a panel bezárásakor törlődik.</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>A beágyazott böngészőfolyamat váratlanul leállt.</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>Futások között visszaállított titkosított munkamenet</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>Ehhez az új böngészőpanelhez tartozó privát munkamenet</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>Nem támogatott böngészőházirend</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>Böngészőprofil létrehozva. A munkamenete titkosított tárhelyről lesz visszaállítva.</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, one {# nyitott böngésző-munkamenet} other {# nyitott böngésző-munkamenet}}, {panels, plural, one {# panel használja} other {# panel használja}}, {bytes, plural, one {# titkosított bájt} other {# titkosított bájt}} mentve a futások között.</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>A böngészőprofil metaadatai törölve. A nyitott panelek a bezárásukig megtartják a rögzített verziójukat.</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>A böngészőprofil törölve lett, de a régi jelszavát nem sikerült eltávolítani innen: {store}. Törölje a Beállítások › Biztonság és titkok menüpontban.</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>Böngészőprofil letiltva. A nyitott panelek megtartják a rögzített verziójukat.</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>A böngészőprofil engedélyezve az új panelekhez.</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>Ez a böngészőprofil már nem létezik.</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · Elkülönített munkaterület</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, other {Adjon meg egy legfeljebb # karakterből álló, sortörések nélküli profilnevet, majd hozza létre újra.}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>A(z) „{name}” böngészőprofil ki van kapcsolva. Kapcsolja be, vagy válasszon másik profilt, majd nyissa meg újra ezt a panelt.</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>A kijelölt böngészőprofil már nem létezik. Válasszon másik profilt a Böngésző beállításaiban, majd nyissa meg újra ezt a panelt.</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>A beágyazott böngésző megjelenítője helyreáll egy időtúllépéssel végződött dokumentum-pillanatképből.</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>A böngésző nem tud újratölteni, amíg a natív megjelenítője nincs készen.</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>Oldal újratöltése</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>Oldal újratöltése</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>Újratöltés</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>A böngésző megjelenítője le van választva.</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>A böngésző megjelenítője meghibásodott.</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>Asura újraindítása</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>Újrapróbálkozás…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Közvetlen</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>Munkaterületi hálózat · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>Böngésző-helyreállítási művelet futtatása</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>A böngésző sandbox-segédprogramja nincs beállítva, és ez a rendszer nem engedélyezi a jogosultság nélküli felhasználói névtereket. Állítsa a(z) {path} tulajdonosát root felhasználóra 4755-ös jogosultsággal, vagy engedélyezze a felhasználói névtereket az Asura számára; a README Linux szakasza mindkettőt tartalmazza.</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>A böngészőnek jogosultság nélküli felhasználói névterekre van szüksége, amelyeket ez a rendszer nem engedélyez. Telepítse helyette a .deb vagy .rpm csomagot, vagy engedélyezze a felhasználói névtereket az Asura számára; a README Linux szakasza mindkettőt tartalmazza.</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>A böngésző nem futtatható, amíg az Asura root felhasználóként fut. Indítsa el az Asurát normál felhasználóként.</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>A böngésző-munkamenet le van zárva.</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>Böngésző-munkamenet állapota</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>Elkülönítés munkaterületenként</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>A régi alapértelmezett panelek minden munkaterülethez külön titkosított böngésző-munkamenetet tartanak fenn.</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>Megosztva a munkaterületek között</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>A régi alapértelmezett panelek egy közös titkosított böngésző-munkameneten osztoznak.</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>Ez a böngésző nem tud SOCKS-proxyt használni. Válasszon másik útvonalat.</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Az Asura nem tudta elindítani a böngészőt ezen a kapcsolaton. Próbálja újra, vagy válasszon másik kapcsolatot a kapcsolatmenüből.</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>A böngésző nem indult el időben. Próbálja újra, vagy válasszon másik kapcsolatot a kapcsolatmenüből.</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>Böngésző indítása…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>A böngésző bezárul.</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>A böngésző nem tudott elindulni.</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>A böngésző nem tudott elindulni. A többi eszközt használhatja, a böngésző újbóli megpróbálásához pedig indítsa újra az Asurát.</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>A böngésző indítása sikertelen</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>A böngészőprofil helyreállítása még nem fejeződött be.</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>A mentett böngészőadatok nem érhetők el.</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>A mentett böngésző-munkamenetek helyreállításra szorulnak. Próbálja meg újra elindítani a böngészőt, miután ez a munkaterület befejezte a megnyitást.</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>A böngésző éppen indul. Próbálja meg újra megnyitni ezt a panelt.</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>A böngésző továbbra sem érhető el. A többi eszközt használhatja, majd próbálja újra.</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>A böngésző nem érhető el. A többi eszközt használhatja, majd a szabad lemezterület ellenőrzése után próbálja újra.</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>Nem sikerült visszaállítani a mentett webhelyadatokat. Lehet, hogy újra be kell jelentkeznie.</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>Blokkolva</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>Sikertelen</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>Offline</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>Folyamat leállt</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Indítás</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Leállítva</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>Időtúllépés</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Várakozás</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>Oldal betöltésének leállítása</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>Betöltés leállítása</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>A böngésző nem tud leállni, amíg a natív megjelenítője nincs készen.</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>A beágyazott böngészőfelület felszabadult a navigáció befejezése előtt.</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>Beágyazott Chromium-tartalom az aktív böngészőpanelhez.</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>Nem sikerült megnyitni a rendszerböngészőt.</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>Navigáljon ezzel a panellal egy HTTP- vagy HTTPS-oldalra, mielőtt megnyitná a rendszerböngészőben.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>A böngésző nem érhető el</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>Várakozás a böngésző indulására…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>Webes tartalom ehhez a böngészőpanelhez.</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>Webböngésző</value>
+  </data>
+</root>

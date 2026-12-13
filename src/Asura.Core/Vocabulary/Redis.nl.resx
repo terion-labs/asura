@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFields" xml:space="preserve">
+    <value>Velden toevoegen</value>
+  </data>
+  <data name="AddHeadingEntry" xml:space="preserve">
+    <value>Nieuw item</value>
+  </data>
+  <data name="AddHeadingFields" xml:space="preserve">
+    <value>Nieuwe velden</value>
+  </data>
+  <data name="AddHeadingJson" xml:space="preserve">
+    <value>Nieuwe json</value>
+  </data>
+  <data name="AddHeadingMembers" xml:space="preserve">
+    <value>Nieuwe leden</value>
+  </data>
+  <data name="AddHeadingSample" xml:space="preserve">
+    <value>Nieuwe sample</value>
+  </data>
+  <data name="AddHeadingValue" xml:space="preserve">
+    <value>Nieuwe waarde</value>
+  </data>
+  <data name="AddHeadingValues" xml:space="preserve">
+    <value>Nieuwe waarden</value>
+  </data>
+  <data name="AddMembers" xml:space="preserve">
+    <value>Leden toevoegen</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Rij toevoegen</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Nog een item toevoegen</value>
+  </data>
+  <data name="AddSample" xml:space="preserve">
+    <value>Sample toevoegen</value>
+  </data>
+  <data name="AddValueName" xml:space="preserve">
+    <value>Toe te voegen Redis-waarde</value>
+  </data>
+  <data name="Append" xml:space="preserve">
+    <value>Toevoegen</value>
+  </data>
+  <data name="AppendEntry" xml:space="preserve">
+    <value>Item toevoegen</value>
+  </data>
+  <data name="ApplyTtlName" xml:space="preserve">
+    <value>De Redis-geldigheidsduur toepassen</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Redis-paneel sluiten</value>
+  </data>
+  <data name="ClusterDatabaseZeroOnly" xml:space="preserve">
+    <value>Redis Cluster heeft alleen database 0. Kies database 0 om door te gaan.</value>
+  </data>
+  <data name="CommandFailed" xml:space="preserve">
+    <value>Asura kon dat Redis-commando niet voltooien. Probeer het opnieuw; maak opnieuw verbinding als het blijft mislukken.</value>
+  </data>
+  <data name="CommandOutOfMemory" xml:space="preserve">
+    <value>De Redis-server heeft onvoldoende geheugen en heeft de schrijfbewerking geweigerd. Maak wat geheugen vrij op de server en probeer het opnieuw.</value>
+  </data>
+  <data name="CommandPermission" xml:space="preserve">
+    <value>Deze Redis-gebruiker mag dat commando niet uitvoeren. Vraag de serverbeheerder om toegang of maak verbinding als een andere gebruiker.</value>
+  </data>
+  <data name="CommandReadOnly" xml:space="preserve">
+    <value>Deze Redis-server is alleen-lezen. Maak verbinding met de primaire server om wijzigingen aan te brengen.</value>
+  </data>
+  <data name="CommandRefused" xml:space="preserve">
+    <value>Redis heeft het commando geweigerd. Controleer de ingevoerde waarden en probeer het opnieuw.</value>
+  </data>
+  <data name="CommandTimedOut" xml:space="preserve">
+    <value>De Redis-server heeft niet op tijd gereageerd. Probeer het opnieuw of beperk het verzoek.</value>
+  </data>
+  <data name="CommandTls" xml:space="preserve">
+    <value>De beveiligde verbinding met de Redis-server is mislukt. Maak opnieuw verbinding en probeer het opnieuw.</value>
+  </data>
+  <data name="CommandUnreachable" xml:space="preserve">
+    <value>De verbinding met de Redis-server is verbroken. Maak opnieuw verbinding en probeer het opnieuw.</value>
+  </data>
+  <data name="CommandWrongType" xml:space="preserve">
+    <value>Die sleutel bevat nu een ander type waarde. Vernieuw de sleutel en probeer het opnieuw.</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>Verwijderen bevestigen</value>
+  </data>
+  <data name="ConnectDescription" xml:space="preserve">
+    <value>Verbinding maken met Redis</value>
+  </data>
+  <data name="ConnectFailed" xml:space="preserve">
+    <value>Asura kon geen verbinding maken met de Redis-server. Controleer de verbindingsinstellingen en probeer het opnieuw.</value>
+  </data>
+  <data name="ConnectPermission" xml:space="preserve">
+    <value>Deze Redis-gebruiker mag geen verbinding maken. Controleer de gebruikersnaam of vraag de serverbeheerder om toegang.</value>
+  </data>
+  <data name="ConnectRefused" xml:space="preserve">
+    <value>De Redis-server heeft de verbinding geweigerd. Controleer de verbindingsinstellingen en probeer het opnieuw.</value>
+  </data>
+  <data name="ConnectTimedOut" xml:space="preserve">
+    <value>De Redis-server heeft niet op tijd gereageerd. Controleer de verbinding en probeer het opnieuw.</value>
+  </data>
+  <data name="ConnectTls" xml:space="preserve">
+    <value>Asura kon geen beveiligde verbinding met de Redis-server tot stand brengen. Controleer de TLS-instellingen van de verbinding en probeer het opnieuw.</value>
+  </data>
+  <data name="ConnectUnreachable" xml:space="preserve">
+    <value>Asura kon de Redis-server niet bereiken. Controleer of de server actief is en of de host en poort juist zijn, en probeer het opnieuw.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Verbonden met {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Verbinding maken met {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Kan geen verbinding maken met {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Geen verbinding</value>
+  </data>
+  <data name="ConnectionStatusNotConnected" xml:space="preserve">
+    <value>Niet verbonden</value>
+  </data>
+  <data name="ConnectionStatusPasswordRequired" xml:space="preserve">
+    <value>Voor {name} is een wachtwoord vereist</value>
+  </data>
+  <data name="CreateKey" xml:space="preserve">
+    <value>Sleutel aanmaken</value>
+  </data>
+  <data name="CreateKeySubmitName" xml:space="preserve">
+    <value>Redis-sleutel aanmaken</value>
+  </data>
+  <data name="DatabaseOutOfRange" xml:space="preserve">
+    <value>Deze Redis-server heeft databases 0 tot en met {last}. Kies een van deze databases om door te gaan.</value>
+  </data>
+  <data name="DeleteKey" xml:space="preserve">
+    <value>Sleutel verwijderen</value>
+  </data>
+  <data name="DeleteKeyName" xml:space="preserve">
+    <value>De geselecteerde Redis-sleutel verwijderen</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Verbinding verbreken</value>
+  </data>
+  <data name="DisconnectDescription" xml:space="preserve">
+    <value>Verbinding met Redis verbreken</value>
+  </data>
+  <data name="DriverDatabaseLabel" xml:space="preserve">
+    <value>Logische database</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Redis-verbinding bewerken</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Verbinding bewerken…</value>
+  </data>
+  <data name="EditJsonName" xml:space="preserve">
+    <value>Het terug te schrijven Redis-JSON-document</value>
+  </data>
+  <data name="EditValueName" xml:space="preserve">
+    <value>De terug te schrijven Redis-waarde</value>
+  </data>
+  <data name="EnterAtLeastOneEntry" xml:space="preserve">
+    <value>Voer ten minste één item in.</value>
+  </data>
+  <data name="EnterConnectionString" xml:space="preserve">
+    <value>Voer een Redis-verbindingsreeks of -URL in en maak opnieuw verbinding.</value>
+  </data>
+  <data name="EnterDatabaseNumber" xml:space="preserve">
+    <value>Voer een databasenummer van 0 of hoger in en maak opnieuw verbinding.</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>Voer een veldnaam in.</value>
+  </data>
+  <data name="EnterFieldNameEveryRow" xml:space="preserve">
+    <value>Voer voor elke rij een veldnaam in.</value>
+  </data>
+  <data name="EnterHost" xml:space="preserve">
+    <value>Voer de hostnaam of het adres van de Redis-server in en maak opnieuw verbinding.</value>
+  </data>
+  <data name="EnterKeyName" xml:space="preserve">
+    <value>Voer een sleutelnaam in.</value>
+  </data>
+  <data name="EnterNewKeyFieldName" xml:space="preserve">
+    <value>Voer een veldnaam in voor de nieuwe sleutel.</value>
+  </data>
+  <data name="EnterSampleValue" xml:space="preserve">
+    <value>Voer een geldige samplewaarde voor de tijdreeks in.</value>
+  </data>
+  <data name="EnterScoreEveryRow" xml:space="preserve">
+    <value>Voer voor elke rij een geldige score voor de gesorteerde set in.</value>
+  </data>
+  <data name="EnterSortedSetScore" xml:space="preserve">
+    <value>Voer een geldige score voor de gesorteerde set in.</value>
+  </data>
+  <data name="EntriesFields" xml:space="preserve">
+    <value>Velden</value>
+  </data>
+  <data name="EntriesMembers" xml:space="preserve">
+    <value>Leden</value>
+  </data>
+  <data name="EntriesNotRemovable" xml:space="preserve">
+    <value>Items van dit type kunnen niet één voor één worden verwijderd. Verwijder in plaats daarvan de hele sleutel.</value>
+  </data>
+  <data name="EntriesValues" xml:space="preserve">
+    <value>Waarden</value>
+  </data>
+  <data name="EntryChanged" xml:space="preserve">
+    <value>Het Redis-item is gewijzigd nadat het werd weergegeven. Asura heeft de waarde vernieuwd in plaats van deze te verwijderen.</value>
+  </data>
+  <data name="EntryHeadingDocument" xml:space="preserve">
+    <value>Document</value>
+  </data>
+  <data name="EntryHeadingSelected" xml:space="preserve">
+    <value>Geselecteerd item</value>
+  </data>
+  <data name="EntryHeadingValue" xml:space="preserve">
+    <value>Waarde</value>
+  </data>
+  <data name="EntryNotEditable" xml:space="preserve">
+    <value>Dit item kan niet direct worden gewijzigd. Verwijder het en voeg het opnieuw toe.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Redis-fout</value>
+  </data>
+  <data name="ExpiryNotPositive" xml:space="preserve">
+    <value>De vervaltijd moet een positief aantal seconden zijn.</value>
+  </data>
+  <data name="FieldHeader" xml:space="preserve">
+    <value>Veld</value>
+  </data>
+  <data name="FormFieldLabel" xml:space="preserve">
+    <value>Veld</value>
+  </data>
+  <data name="FormMemberLabel" xml:space="preserve">
+    <value>Lid</value>
+  </data>
+  <data name="FormSampleLabel" xml:space="preserve">
+    <value>Sample</value>
+  </data>
+  <data name="FormScoreLabel" xml:space="preserve">
+    <value>Score</value>
+  </data>
+  <data name="FormValueLabel" xml:space="preserve">
+    <value>Waarde</value>
+  </data>
+  <data name="IdentityEntry" xml:space="preserve">
+    <value>Item</value>
+  </data>
+  <data name="IdentityField" xml:space="preserve">
+    <value>Veld</value>
+  </data>
+  <data name="IdentityHeader" xml:space="preserve">
+    <value>Identiteit</value>
+  </data>
+  <data name="IdentityMember" xml:space="preserve">
+    <value>Lid</value>
+  </data>
+  <data name="IdentityPosition" xml:space="preserve">
+    <value>Positie</value>
+  </data>
+  <data name="KeyCount" xml:space="preserve">
+    <value>{count, plural, one {# sleutel} other {# sleutels}}</value>
+  </data>
+  <data name="KeyFilterName" xml:space="preserve">
+    <value>Redis-sleutels filteren</value>
+  </data>
+  <data name="KeyFilterTooltip" xml:space="preserve">
+    <value>Glob-patroon; druk op Return om de sleutellijst te filteren</value>
+  </data>
+  <data name="KeyFilterWatermark" xml:space="preserve">
+    <value>Sleutels filteren, bijv. user:*</value>
+  </data>
+  <data name="KeyListSplitterName" xml:space="preserve">
+    <value>Grootte van de Redis-sleutellijst wijzigen</value>
+  </data>
+  <data name="KeyPersistent" xml:space="preserve">
+    <value>permanent</value>
+  </data>
+  <data name="KeyRowName" xml:space="preserve">
+    <value>Redis-sleutel {name}</value>
+  </data>
+  <data name="KeySizeUnknown" xml:space="preserve">
+    <value>grootte onbekend</value>
+  </data>
+  <data name="KeySnapshotGone" xml:space="preserve">
+    <value>De sleutel bestaat niet meer.</value>
+  </data>
+  <data name="KeySnapshotJsonLimit" xml:space="preserve">
+    <value>JSON-voorvertoning is beperkt tot {limit} tekens.</value>
+  </data>
+  <data name="KeyTimeToLive" xml:space="preserve">
+    <value>TTL {remaining}</value>
+  </data>
+  <data name="KeyValueName" xml:space="preserve">
+    <value>Waarde van Redis-sleutel</value>
+  </data>
+  <data name="KeysListName" xml:space="preserve">
+    <value>Redis-sleutels</value>
+  </data>
+  <data name="KeysView" xml:space="preserve">
+    <value>Sleutels</value>
+  </data>
+  <data name="KeysViewName" xml:space="preserve">
+    <value>Door Redis-sleutels bladeren</value>
+  </data>
+  <data name="ListElementByPosition" xml:space="preserve">
+    <value>Een lijstelement wordt op basis van zijn positie benaderd.</value>
+  </data>
+  <data name="LoadMoreKeys" xml:space="preserve">
+    <value>Meer sleutels laden</value>
+  </data>
+  <data name="LoadMoreKeysName" xml:space="preserve">
+    <value>Meer Redis-sleutels laden</value>
+  </data>
+  <data name="LogicalDatabaseName" xml:space="preserve">
+    <value>Logische Redis-database</value>
+  </data>
+  <data name="LogicalDatabaseOption" xml:space="preserve">
+    <value>DB {index}</value>
+  </data>
+  <data name="MessageChannelHeader" xml:space="preserve">
+    <value>Kanaal</value>
+  </data>
+  <data name="MessagePayloadHeader" xml:space="preserve">
+    <value>Payload</value>
+  </data>
+  <data name="MessageTimeHeader" xml:space="preserve">
+    <value>Tijd</value>
+  </data>
+  <data name="MessagesListName" xml:space="preserve">
+    <value>Redis-berichten</value>
+  </data>
+  <data name="NewKeyAddRowName" xml:space="preserve">
+    <value>Nog een item voor de nieuwe sleutel toevoegen</value>
+  </data>
+  <data name="NewKeyJsonName" xml:space="preserve">
+    <value>Nieuw Redis-JSON-document</value>
+  </data>
+  <data name="NewKeyName" xml:space="preserve">
+    <value>Een Redis-sleutel aanmaken</value>
+  </data>
+  <data name="NewKeyNameLabel" xml:space="preserve">
+    <value>Sleutel</value>
+  </data>
+  <data name="NewKeyNameName" xml:space="preserve">
+    <value>Naam van nieuwe Redis-sleutel</value>
+  </data>
+  <data name="NewKeyRemoveRowName" xml:space="preserve">
+    <value>Dit item voor de nieuwe sleutel verwijderen</value>
+  </data>
+  <data name="NewKeyTitle" xml:space="preserve">
+    <value>Nieuwe sleutel</value>
+  </data>
+  <data name="NewKeyTooltip" xml:space="preserve">
+    <value>Nieuwe sleutel…</value>
+  </data>
+  <data name="NewKeyTtlHint" xml:space="preserve">
+    <value>Laat leeg voor geen vervaltijd.</value>
+  </data>
+  <data name="NewKeyTtlName" xml:space="preserve">
+    <value>Geldigheidsduur van de nieuwe Redis-sleutel in seconden</value>
+  </data>
+  <data name="NewKeyTypeName" xml:space="preserve">
+    <value>Type van de nieuwe Redis-sleutel</value>
+  </data>
+  <data name="NewKeyValueName" xml:space="preserve">
+    <value>Waarde van de nieuwe Redis-sleutel</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Geen verbinding — kies er een uit het verbindingsmenu.</value>
+  </data>
+  <data name="NoEntriesBody" xml:space="preserve">
+    <value>Deze sleutel heeft geen items om op deze pagina weer te geven.</value>
+  </data>
+  <data name="NoEntriesHeading" xml:space="preserve">
+    <value>Geen items</value>
+  </data>
+  <data name="NoKeySelectedBody" xml:space="preserve">
+    <value>Waarden worden per pagina geladen, met bewerking afgestemd op elk sleuteltype.</value>
+  </data>
+  <data name="NoKeySelectedHeading" xml:space="preserve">
+    <value>Selecteer een Redis-sleutel</value>
+  </data>
+  <data name="NoKeysBody" xml:space="preserve">
+    <value>Maak verbinding en scan vervolgens. Alleen sleutels die overeenkomen met het bovenstaande patroon worden gelezen.</value>
+  </data>
+  <data name="NoKeysHeading" xml:space="preserve">
+    <value>Nog geen sleutels</value>
+  </data>
+  <data name="NoMessagesBody" xml:space="preserve">
+    <value>Nieuwste eerst. Het paneel bewaart de 500 laatst ontvangen berichten.</value>
+  </data>
+  <data name="NoMessagesHeading" xml:space="preserve">
+    <value>Geen berichten</value>
+  </data>
+  <data name="NoResultsBody" xml:space="preserve">
+    <value>Kies een index en voer een query uit.</value>
+  </data>
+  <data name="NoResultsHeading" xml:space="preserve">
+    <value>Geen resultaten</value>
+  </data>
+  <data name="NoSshTunnels" xml:space="preserve">
+    <value>Deze build van Asura kan geen SSH-tunnels openen. Kies in plaats daarvan een directe verbinding met de Redis-server.</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Redis-paneel</value>
+  </data>
+  <data name="PubSubDeliveryNote" xml:space="preserve">
+    <value>At-most-once: berichten die worden verzonden terwijl je niet geabonneerd bent, gaan verloren.</value>
+  </data>
+  <data name="PubSubView" xml:space="preserve">
+    <value>Pub/Sub</value>
+  </data>
+  <data name="PubSubViewName" xml:space="preserve">
+    <value>Redis publish en subscribe weergeven</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>Publiceren</value>
+  </data>
+  <data name="PublishChannelName" xml:space="preserve">
+    <value>Redis-kanaal om naar te publiceren</value>
+  </data>
+  <data name="PublishChannelWatermark" xml:space="preserve">
+    <value>Kanaal</value>
+  </data>
+  <data name="PublishHeading" xml:space="preserve">
+    <value>Publiceren</value>
+  </data>
+  <data name="PublishName" xml:space="preserve">
+    <value>Het Redis-bericht publiceren</value>
+  </data>
+  <data name="PublishPayloadName" xml:space="preserve">
+    <value>Payload van het Redis-bericht</value>
+  </data>
+  <data name="PublishPayloadWatermark" xml:space="preserve">
+    <value>Payload</value>
+  </data>
+  <data name="PublishSharded" xml:space="preserve">
+    <value>Sharded</value>
+  </data>
+  <data name="PublishShardedName" xml:space="preserve">
+    <value>Publiceren naar het shard-kanaal</value>
+  </data>
+  <data name="RedisSubscriptionKindChannel" xml:space="preserve">
+    <value>Kanaal</value>
+  </data>
+  <data name="RedisSubscriptionKindPattern" xml:space="preserve">
+    <value>Patroon</value>
+  </data>
+  <data name="RedisSubscriptionKindShard" xml:space="preserve">
+    <value>Shard</value>
+  </data>
+  <data name="RefreshIndexes" xml:space="preserve">
+    <value>Indexen vernieuwen</value>
+  </data>
+  <data name="RefreshIndexesName" xml:space="preserve">
+    <value>De Redis-zoekindexen vernieuwen</value>
+  </data>
+  <data name="RemoveEntry" xml:space="preserve">
+    <value>Item verwijderen</value>
+  </data>
+  <data name="RemoveEntryName" xml:space="preserve">
+    <value>Geselecteerd Redis-item verwijderen</value>
+  </data>
+  <data name="RemoveField" xml:space="preserve">
+    <value>Veld verwijderen</value>
+  </data>
+  <data name="RemoveMember" xml:space="preserve">
+    <value>Lid verwijderen</value>
+  </data>
+  <data name="RemoveRowName" xml:space="preserve">
+    <value>Dit item verwijderen</value>
+  </data>
+  <data name="RemoveRowTooltip" xml:space="preserve">
+    <value>Deze rij verwijderen</value>
+  </data>
+  <data name="RemoveValue" xml:space="preserve">
+    <value>Waarde verwijderen</value>
+  </data>
+  <data name="ReplaceDocument" xml:space="preserve">
+    <value>Document vervangen</value>
+  </data>
+  <data name="ReplaceMember" xml:space="preserve">
+    <value>Lid vervangen</value>
+  </data>
+  <data name="RestartScanName" xml:space="preserve">
+    <value>Redis-sleutelscan opnieuw starten</value>
+  </data>
+  <data name="RestartScanTooltip" xml:space="preserve">
+    <value>Scan opnieuw starten</value>
+  </data>
+  <data name="RunSearchName" xml:space="preserve">
+    <value>De Redis-zoekopdracht uitvoeren</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura kon de verbinding niet opslaan in {store}. De eerder opgeslagen verbinding is ongewijzigd.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura kon de verbinding niet opslaan in {store}. De eerder opgeslagen verbinding is ongewijzigd. Mogelijk moet je ongebruikte herstelinloggegevens verwijderen in Beveiliging en geheimen.</value>
+  </data>
+  <data name="SaveField" xml:space="preserve">
+    <value>Veld opslaan</value>
+  </data>
+  <data name="SaveMember" xml:space="preserve">
+    <value>Lid opslaan</value>
+  </data>
+  <data name="SaveValue" xml:space="preserve">
+    <value>Waarde opslaan</value>
+  </data>
+  <data name="ScanComplete" xml:space="preserve">
+    <value>{count, plural, one {Scan voltooid · # sleutel geladen} other {Scan voltooid · # sleutels geladen}}</value>
+  </data>
+  <data name="ScanLive" xml:space="preserve">
+    <value>{count, plural, one {# sleutel geladen · live SCAN} other {# sleutels geladen · live SCAN}}</value>
+  </data>
+  <data name="ScanProgressName" xml:space="preserve">
+    <value>Voortgang van Redis-sleutelscan</value>
+  </data>
+  <data name="ScoreHeader" xml:space="preserve">
+    <value>Score</value>
+  </data>
+  <data name="SearchDocumentHeader" xml:space="preserve">
+    <value>Document</value>
+  </data>
+  <data name="SearchIndexLabel" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="SearchIndexName" xml:space="preserve">
+    <value>Redis-zoekindex</value>
+  </data>
+  <data name="SearchMatched" xml:space="preserve">
+    <value>Resultaten: {total, number}</value>
+  </data>
+  <data name="SearchMatchedTruncated" xml:space="preserve">
+    <value>Resultaten: {total, number}; eerste 200 weergegeven</value>
+  </data>
+  <data name="SearchQueryLabel" xml:space="preserve">
+    <value>Query</value>
+  </data>
+  <data name="SearchQueryName" xml:space="preserve">
+    <value>Redis-zoekquery</value>
+  </data>
+  <data name="SearchResultHeader" xml:space="preserve">
+    <value>Resultaat</value>
+  </data>
+  <data name="SearchResultsName" xml:space="preserve">
+    <value>Redis-zoekresultaten</value>
+  </data>
+  <data name="SearchUnavailableBody" xml:space="preserve">
+    <value>Deze server ondersteunt FT.SEARCH niet, of je Redis-gebruiker kan niet controleren welke commando’s worden ondersteund.</value>
+  </data>
+  <data name="SearchUnavailableHeading" xml:space="preserve">
+    <value>Redis Search is niet beschikbaar</value>
+  </data>
+  <data name="SearchView" xml:space="preserve">
+    <value>Zoeken</value>
+  </data>
+  <data name="SearchViewName" xml:space="preserve">
+    <value>Een Redis-zoekindex doorzoeken</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Verbinding selecteren</value>
+  </data>
+  <data name="SelectKeyHint" xml:space="preserve">
+    <value>Selecteer een sleutel om de waarde te bekijken.</value>
+  </data>
+  <data name="SelectRowHint" xml:space="preserve">
+    <value>Selecteer hierboven een rij om deze te bewerken.</value>
+  </data>
+  <data name="SelectedEntryName" xml:space="preserve">
+    <value>Het geselecteerde Redis-item</value>
+  </data>
+  <data name="SelectedKeyName" xml:space="preserve">
+    <value>Geselecteerde Redis-sleutel</value>
+  </data>
+  <data name="ServerFacts" xml:space="preserve">
+    <value>Redis {version} · {topology} · DB {database}</value>
+  </data>
+  <data name="ServerSummaryName" xml:space="preserve">
+    <value>Overzicht van Redis-server</value>
+  </data>
+  <data name="SetValue" xml:space="preserve">
+    <value>Waarde instellen</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Redis-status</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Verbonden</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Verbinding maken</value>
+  </data>
+  <data name="StatusConnectionFailed" xml:space="preserve">
+    <value>Verbinding mislukt</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>Verbinding verbroken</value>
+  </data>
+  <data name="StatusPasswordRequired" xml:space="preserve">
+    <value>Wachtwoord vereist</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>Abonneren</value>
+  </data>
+  <data name="SubscribeHeading" xml:space="preserve">
+    <value>Abonneren</value>
+  </data>
+  <data name="SubscribeName" xml:space="preserve">
+    <value>Abonneren op een Redis-kanaal</value>
+  </data>
+  <data name="SubscribeTargetName" xml:space="preserve">
+    <value>Redis-kanaal of -patroon</value>
+  </data>
+  <data name="SubscribeTargetWatermark" xml:space="preserve">
+    <value>Kanaal of patroon</value>
+  </data>
+  <data name="SubscriptionKindName" xml:space="preserve">
+    <value>Type Redis-abonnement</value>
+  </data>
+  <data name="SubscriptionsListName" xml:space="preserve">
+    <value>Redis-abonnementen</value>
+  </data>
+  <data name="TcpOnly" xml:space="preserve">
+    <value>Asura maakt alleen verbinding met Redis via TCP. Voer de host en poort van de server in.</value>
+  </data>
+  <data name="TopologyCluster" xml:space="preserve">
+    <value>Cluster</value>
+  </data>
+  <data name="TopologySentinel" xml:space="preserve">
+    <value>Sentinel</value>
+  </data>
+  <data name="TopologyStandalone" xml:space="preserve">
+    <value>Standalone</value>
+  </data>
+  <data name="TopologyUnknown" xml:space="preserve">
+    <value>Onbekend</value>
+  </data>
+  <data name="TtlName" xml:space="preserve">
+    <value>Redis-geldigheidsduur in seconden</value>
+  </data>
+  <data name="TtlSecondsLabel" xml:space="preserve">
+    <value>TTL in seconden</value>
+  </data>
+  <data name="TtlTooltip" xml:space="preserve">
+    <value>Seconden tot de sleutel verloopt. Laat leeg om de vervaltijd te verwijderen.</value>
+  </data>
+  <data name="UnknownVersion" xml:space="preserve">
+    <value>onbekend</value>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>Afmelden</value>
+  </data>
+  <data name="UnsubscribeName" xml:space="preserve">
+    <value>Afmelden voor het geselecteerde Redis-abonnement</value>
+  </data>
+  <data name="UnsupportedNewKeyType" xml:space="preserve">
+    <value>Asura kan geen sleutel van dat type aanmaken. Kies een ander type.</value>
+  </data>
+  <data name="ViewPickerName" xml:space="preserve">
+    <value>Redis-weergave</value>
+  </data>
+  <data name="WithServerReply" xml:space="preserve">
+    <value>{message} Redis antwoordde: {reply}</value>
+  </data>
+  <data name="WriteBackName" xml:space="preserve">
+    <value>De bewerkte Redis-waarde terugschrijven</value>
+  </data>
+  <data name="WriteValueName" xml:space="preserve">
+    <value>De Redis-waarde schrijven</value>
+  </data>
+</root>

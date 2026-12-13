@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CapturedAt" xml:space="preserve">
+    <value>Capturado às {time}</value>
+  </data>
+  <data name="ChartLastTwoMinutes" xml:space="preserve">
+    <value>Últimos 2 min</value>
+  </data>
+  <data name="ChartNow" xml:space="preserve">
+    <value>Agora</value>
+  </data>
+  <data name="CloseProcessesPanel" xml:space="preserve">
+    <value>Fechar painel Processos</value>
+  </data>
+  <data name="CloseStatisticsPanel" xml:space="preserve">
+    <value>Fechar painel Estatísticas</value>
+  </data>
+  <data name="CollectingStatistics" xml:space="preserve">
+    <value>Coletando estatísticas de recursos…</value>
+  </data>
+  <data name="CopyProcessId" xml:space="preserve">
+    <value>Copiar ID do processo</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>Histórico de uso da CPU nos últimos dois minutos</value>
+  </data>
+  <data name="CpuUsageDescription" xml:space="preserve">
+    <value>Normalizado entre processadores lógicos</value>
+  </data>
+  <data name="CpuUsageHeading" xml:space="preserve">
+    <value>Uso da CPU</value>
+  </data>
+  <data name="HostUptimeLabel" xml:space="preserve">
+    <value>Tempo de atividade do host</value>
+  </data>
+  <data name="LiveStatus" xml:space="preserve">
+    <value>Ao vivo · {connection}</value>
+  </data>
+  <data name="LogicalProcessorCount" xml:space="preserve">
+    <value>{count} processadores lógicos</value>
+  </data>
+  <data name="MonitorErrorAccessDenied" xml:space="preserve">
+    <value>O sistema operacional negou o acesso ao monitoramento.</value>
+  </data>
+  <data name="MonitorErrorCancelled" xml:space="preserve">
+    <value>O monitoramento foi cancelado.</value>
+  </data>
+  <data name="MonitorErrorCaptureFailed" xml:space="preserve">
+    <value>Não foi possível capturar o instantâneo do sistema.</value>
+  </data>
+  <data name="MonitorErrorInvalidQuery" xml:space="preserve">
+    <value>A consulta de monitoramento é inválida.</value>
+  </data>
+  <data name="MonitorErrorSessionClosed" xml:space="preserve">
+    <value>A sessão de monitoramento está fechada.</value>
+  </data>
+  <data name="MonitorErrorUnavailable" xml:space="preserve">
+    <value>O monitoramento do sistema está indisponível.</value>
+  </data>
+  <data name="MonitoringStopped" xml:space="preserve">
+    <value>Monitoramento interrompido</value>
+  </data>
+  <data name="NetworkAcrossInterfaces" xml:space="preserve">
+    <value>Entre interfaces não loopback</value>
+  </data>
+  <data name="NetworkReceiveHeading" xml:space="preserve">
+    <value>Recebimento de rede</value>
+  </data>
+  <data name="NetworkReceiveHistoryName" xml:space="preserve">
+    <value>Histórico de recebimento de rede nos últimos dois minutos</value>
+  </data>
+  <data name="NetworkSendHeading" xml:space="preserve">
+    <value>Envio de rede</value>
+  </data>
+  <data name="NetworkSendHistoryName" xml:space="preserve">
+    <value>Histórico de envio de rede nos últimos dois minutos</value>
+  </data>
+  <data name="NoProcesses" xml:space="preserve">
+    <value>Nenhum processo</value>
+  </data>
+  <data name="NoProcessesMatch" xml:space="preserve">
+    <value>Nenhum processo correspondente</value>
+  </data>
+  <data name="NoProcessesMatchBody" xml:space="preserve">
+    <value>Verifique a ortografia ou pesquise por outro nome ou ID de processo.</value>
+  </data>
+  <data name="NoReadableProcesses" xml:space="preserve">
+    <value>O host não informou nenhum processo que o Asura possa ler.</value>
+  </data>
+  <data name="NoSampleCaptured" xml:space="preserve">
+    <value>Nenhuma amostra capturada</value>
+  </data>
+  <data name="PidColumn" xml:space="preserve">
+    <value>PID</value>
+  </data>
+  <data name="ProcessAccessibleSummary" xml:space="preserve">
+    <value>PID {pid}, {name}, CPU {cpu}, memória {memory}, iniciado em {started}.</value>
+  </data>
+  <data name="ProcessColumnSortedAscending" xml:space="preserve">
+    <value>{column}, em ordem crescente</value>
+  </data>
+  <data name="ProcessColumnSortedDescending" xml:space="preserve">
+    <value>{column}, em ordem decrescente</value>
+  </data>
+  <data name="ProcessCount" xml:space="preserve">
+    <value>{count, plural, one {# processo} other {# processos}}</value>
+  </data>
+  <data name="ProcessDetailsUnavailable" xml:space="preserve">
+    <value>Detalhes do processo indisponíveis</value>
+  </data>
+  <data name="ProcessFilterName" xml:space="preserve">
+    <value>Filtrar processos</value>
+  </data>
+  <data name="ProcessFilterWatermark" xml:space="preserve">
+    <value>Filtrar por nome ou PID</value>
+  </data>
+  <data name="ProcessListName" xml:space="preserve">
+    <value>Lista de processos</value>
+  </data>
+  <data name="ProcessMemoryDescription" xml:space="preserve">
+    <value>Memória em uso pelos processos que o Asura pode ler</value>
+  </data>
+  <data name="ProcessMemoryHeading" xml:space="preserve">
+    <value>Memória dos processos</value>
+  </data>
+  <data name="ProcessMemoryHistoryName" xml:space="preserve">
+    <value>Histórico de memória dos processos nos últimos dois minutos</value>
+  </data>
+  <data name="ProcessRefreshFailed" xml:space="preserve">
+    <value>Falha ao atualizar processos</value>
+  </data>
+  <data name="ProcessRefreshStatusName" xml:space="preserve">
+    <value>Status da atualização de processos</value>
+  </data>
+  <data name="ProcessesLoadFailed" xml:space="preserve">
+    <value>O Asura não conseguiu carregar os processos em “{connection}”. Verifique a conexão e tente novamente.</value>
+  </data>
+  <data name="ProcessesLoadingName" xml:space="preserve">
+    <value>Carregamento de processos</value>
+  </data>
+  <data name="ProcessesPanelName" xml:space="preserve">
+    <value>Painel Processos</value>
+  </data>
+  <data name="ProcessesPrivacyNote" xml:space="preserve">
+    <value>Linhas de comando, usuários, ambientes e arquivos abertos não são exibidos.</value>
+  </data>
+  <data name="ProcessesStartFailed" xml:space="preserve">
+    <value>O Asura não conseguiu iniciar Processos para “{connection}”. Verifique a conexão e tente novamente.</value>
+  </data>
+  <data name="ProcessesStateName" xml:space="preserve">
+    <value>Estado de processos</value>
+  </data>
+  <data name="ProcessesStopped" xml:space="preserve">
+    <value>Processos interrompidos</value>
+  </data>
+  <data name="ProcessesStoppedBody" xml:space="preserve">
+    <value>Este painel foi interrompido antes da primeira amostra. Abra um novo painel Processos para começar novamente.</value>
+  </data>
+  <data name="ProcessesUnavailableName" xml:space="preserve">
+    <value>Processos indisponíveis</value>
+  </data>
+  <data name="ProcessesUnavailableTitle" xml:space="preserve">
+    <value>Processos indisponíveis</value>
+  </data>
+  <data name="RefreshProcesses" xml:space="preserve">
+    <value>Atualizar processos</value>
+  </data>
+  <data name="RefreshStatistics" xml:space="preserve">
+    <value>Atualizar estatísticas</value>
+  </data>
+  <data name="ResourceDetailsForAll" xml:space="preserve">
+    <value>Detalhes de recursos disponíveis para todos os processos</value>
+  </data>
+  <data name="ResourceDetailsForSome" xml:space="preserve">
+    <value>Detalhes de recursos disponíveis para {observed, number} de {total, number}</value>
+  </data>
+  <data name="RetryProcessListName" xml:space="preserve">
+    <value>Tentar novamente a lista de processos</value>
+  </data>
+  <data name="RetryStatisticsName" xml:space="preserve">
+    <value>Tentar novamente as estatísticas</value>
+  </data>
+  <data name="RunningProcessesLabel" xml:space="preserve">
+    <value>Processos em execução</value>
+  </data>
+  <data name="SpokenUnavailable" xml:space="preserve">
+    <value>indisponível</value>
+  </data>
+  <data name="StaleStatus" xml:space="preserve">
+    <value>Desatualizado · nova tentativa disponível</value>
+  </data>
+  <data name="StartedColumn" xml:space="preserve">
+    <value>Iniciado</value>
+  </data>
+  <data name="StartingProcesses" xml:space="preserve">
+    <value>Iniciando processos · {connection}…</value>
+  </data>
+  <data name="StartingStatistics" xml:space="preserve">
+    <value>Iniciando estatísticas · {connection}…</value>
+  </data>
+  <data name="StatisticsLoadingName" xml:space="preserve">
+    <value>Carregamento de estatísticas</value>
+  </data>
+  <data name="StatisticsPanelName" xml:space="preserve">
+    <value>Painel Estatísticas</value>
+  </data>
+  <data name="StatisticsReadFailed" xml:space="preserve">
+    <value>O Asura não conseguiu ler as estatísticas de “{connection}”. Verifique a conexão e tente novamente.</value>
+  </data>
+  <data name="StatisticsRefreshFailed" xml:space="preserve">
+    <value>Falha ao atualizar estatísticas</value>
+  </data>
+  <data name="StatisticsRefreshStatusName" xml:space="preserve">
+    <value>Status da atualização de estatísticas</value>
+  </data>
+  <data name="StatisticsStartFailed" xml:space="preserve">
+    <value>O Asura não conseguiu iniciar Estatísticas para “{connection}”. Verifique a conexão e tente novamente.</value>
+  </data>
+  <data name="StatisticsStateName" xml:space="preserve">
+    <value>Estado das estatísticas</value>
+  </data>
+  <data name="StatisticsStopped" xml:space="preserve">
+    <value>Estatísticas interrompidas</value>
+  </data>
+  <data name="StatisticsStoppedBody" xml:space="preserve">
+    <value>Este painel foi interrompido antes da primeira amostra. Abra um novo painel Estatísticas para começar novamente.</value>
+  </data>
+  <data name="StatisticsUnavailableName" xml:space="preserve">
+    <value>Estatísticas indisponíveis</value>
+  </data>
+  <data name="StatisticsUnavailableTitle" xml:space="preserve">
+    <value>Estatísticas indisponíveis</value>
+  </data>
+  <data name="WaitingForFirstSample" xml:space="preserve">
+    <value>Aguardando a primeira amostra…</value>
+  </data>
+</root>

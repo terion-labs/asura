@@ -134,7 +134,7 @@ public sealed class BrowserProfileSettingsEditorViewModelTests
 
         Assert.False(editor.ClearCookiesCommand.CanExecute(null));
         Assert.False(editor.ResetEphemeralContentCommand.CanExecute(null));
-        Assert.Contains("Close that panel", editor.StateText, StringComparison.Ordinal);
+        Assert.Contains("Close the panel", editor.StateText, StringComparison.Ordinal);
     }
 
     [Fact]
@@ -152,7 +152,7 @@ public sealed class BrowserProfileSettingsEditorViewModelTests
 
         Assert.False(editor.ClearAuthenticationCommand.CanExecute(null));
         Assert.Contains("per workspace", editor.StateText, StringComparison.Ordinal);
-        Assert.Contains("won't issue a broad", editor.StateText, StringComparison.Ordinal);
+        Assert.Contains("won't clear data across workspaces", editor.StateText, StringComparison.Ordinal);
     }
 
     [Fact]

@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFields" xml:space="preserve">
+    <value>Lisää kenttiä</value>
+  </data>
+  <data name="AddHeadingEntry" xml:space="preserve">
+    <value>Uusi merkintä</value>
+  </data>
+  <data name="AddHeadingFields" xml:space="preserve">
+    <value>Uudet kentät</value>
+  </data>
+  <data name="AddHeadingJson" xml:space="preserve">
+    <value>Uusi json</value>
+  </data>
+  <data name="AddHeadingMembers" xml:space="preserve">
+    <value>Uudet jäsenet</value>
+  </data>
+  <data name="AddHeadingSample" xml:space="preserve">
+    <value>Uusi näyte</value>
+  </data>
+  <data name="AddHeadingValue" xml:space="preserve">
+    <value>Uusi arvo</value>
+  </data>
+  <data name="AddHeadingValues" xml:space="preserve">
+    <value>Uudet arvot</value>
+  </data>
+  <data name="AddMembers" xml:space="preserve">
+    <value>Lisää jäseniä</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Lisää rivi</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Lisää toinen merkintä</value>
+  </data>
+  <data name="AddSample" xml:space="preserve">
+    <value>Lisää näyte</value>
+  </data>
+  <data name="AddValueName" xml:space="preserve">
+    <value>Lisättävä Redis-arvo</value>
+  </data>
+  <data name="Append" xml:space="preserve">
+    <value>Lisää loppuun</value>
+  </data>
+  <data name="AppendEntry" xml:space="preserve">
+    <value>Lisää merkintä</value>
+  </data>
+  <data name="ApplyTtlName" xml:space="preserve">
+    <value>Ota Rediksen elinaika käyttöön</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Sulje Redis-paneeli</value>
+  </data>
+  <data name="ClusterDatabaseZeroOnly" xml:space="preserve">
+    <value>Redis Clusterissa on vain tietokanta 0. Jatka valitsemalla tietokanta 0.</value>
+  </data>
+  <data name="CommandFailed" xml:space="preserve">
+    <value>Asura ei voinut suorittaa Redis-komentoa loppuun. Yritä uudelleen; jos se epäonnistuu edelleen, muodosta yhteys uudelleen.</value>
+  </data>
+  <data name="CommandOutOfMemory" xml:space="preserve">
+    <value>Redis-palvelimen muisti on lopussa, ja se hylkäsi kirjoituksen. Vapauta muistia palvelimella ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="CommandPermission" xml:space="preserve">
+    <value>Tällä Redis-käyttäjällä ei ole oikeutta suorittaa tätä komentoa. Pyydä pääsyä palvelimen ylläpitäjältä tai yhdistä toisena käyttäjänä.</value>
+  </data>
+  <data name="CommandReadOnly" xml:space="preserve">
+    <value>Tämä Redis-palvelin on vain luku -tilassa. Tee muutokset yhdistämällä ensisijaiseen palvelimeen.</value>
+  </data>
+  <data name="CommandRefused" xml:space="preserve">
+    <value>Redis hylkäsi komennon. Tarkista syöttämäsi arvot ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="CommandTimedOut" xml:space="preserve">
+    <value>Redis-palvelin ei vastannut ajoissa. Yritä uudelleen tai rajaa pyyntöä.</value>
+  </data>
+  <data name="CommandTls" xml:space="preserve">
+    <value>Suojattu yhteys Redis-palvelimeen epäonnistui. Muodosta yhteys uudelleen ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="CommandUnreachable" xml:space="preserve">
+    <value>Yhteys Redis-palvelimeen katkesi. Muodosta yhteys uudelleen ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="CommandWrongType" xml:space="preserve">
+    <value>Kyseisessä avaimessa on nyt erityyppinen arvo. Päivitä avain ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>Vahvista poisto</value>
+  </data>
+  <data name="ConnectDescription" xml:space="preserve">
+    <value>Yhdistä Redikseen</value>
+  </data>
+  <data name="ConnectFailed" xml:space="preserve">
+    <value>Asura ei voinut yhdistää Redis-palvelimeen. Tarkista yhteysasetukset ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="ConnectPermission" xml:space="preserve">
+    <value>Tällä Redis-käyttäjällä ei ole oikeutta yhdistää. Tarkista käyttäjänimi tai pyydä pääsyä palvelimen ylläpitäjältä.</value>
+  </data>
+  <data name="ConnectRefused" xml:space="preserve">
+    <value>Redis-palvelin hylkäsi yhteyden. Tarkista yhteysasetukset ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="ConnectTimedOut" xml:space="preserve">
+    <value>Redis-palvelin ei vastannut ajoissa. Tarkista yhteys ja yritä uudelleen.</value>
+  </data>
+  <data name="ConnectTls" xml:space="preserve">
+    <value>Asura ei voinut muodostaa suojattua yhteyttä Redis-palvelimeen. Tarkista yhteyden TLS-asetukset ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="ConnectUnreachable" xml:space="preserve">
+    <value>Asura ei saanut yhteyttä Redis-palvelimeen. Tarkista, että se on käynnissä ja että isäntänimi ja portti ovat oikein, ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Yhdistetty kohteeseen {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Yhdistetään kohteeseen {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Yhteyttä kohteeseen {name} ei voitu muodostaa</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Ei yhteyttä</value>
+  </data>
+  <data name="ConnectionStatusNotConnected" xml:space="preserve">
+    <value>Ei yhdistetty</value>
+  </data>
+  <data name="ConnectionStatusPasswordRequired" xml:space="preserve">
+    <value>{name} vaatii salasanan</value>
+  </data>
+  <data name="CreateKey" xml:space="preserve">
+    <value>Luo avain</value>
+  </data>
+  <data name="CreateKeySubmitName" xml:space="preserve">
+    <value>Luo Redis-avain</value>
+  </data>
+  <data name="DatabaseOutOfRange" xml:space="preserve">
+    <value>Tällä Redis-palvelimella on tietokannat 0–{last}. Jatka valitsemalla jokin niistä.</value>
+  </data>
+  <data name="DeleteKey" xml:space="preserve">
+    <value>Poista avain</value>
+  </data>
+  <data name="DeleteKeyName" xml:space="preserve">
+    <value>Poista valittu Redis-avain</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Katkaise yhteys</value>
+  </data>
+  <data name="DisconnectDescription" xml:space="preserve">
+    <value>Katkaise yhteys Redikseen</value>
+  </data>
+  <data name="DriverDatabaseLabel" xml:space="preserve">
+    <value>Looginen tietokanta</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Muokkaa Redis-yhteyttä</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Muokkaa yhteyttä…</value>
+  </data>
+  <data name="EditJsonName" xml:space="preserve">
+    <value>Takaisin kirjoitettava Redis JSON -dokumentti</value>
+  </data>
+  <data name="EditValueName" xml:space="preserve">
+    <value>Takaisin kirjoitettava Redis-arvo</value>
+  </data>
+  <data name="EnterAtLeastOneEntry" xml:space="preserve">
+    <value>Syötä vähintään yksi merkintä.</value>
+  </data>
+  <data name="EnterConnectionString" xml:space="preserve">
+    <value>Syötä Rediksen yhteysmerkkijono tai URL ja yhdistä sitten uudelleen.</value>
+  </data>
+  <data name="EnterDatabaseNumber" xml:space="preserve">
+    <value>Syötä tietokannan numero, joka on vähintään 0, ja yhdistä sitten uudelleen.</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>Syötä kentän nimi.</value>
+  </data>
+  <data name="EnterFieldNameEveryRow" xml:space="preserve">
+    <value>Syötä kentän nimi jokaiselle riville.</value>
+  </data>
+  <data name="EnterHost" xml:space="preserve">
+    <value>Syötä Redis-palvelimen isäntänimi tai osoite ja yhdistä sitten uudelleen.</value>
+  </data>
+  <data name="EnterKeyName" xml:space="preserve">
+    <value>Syötä avaimen nimi.</value>
+  </data>
+  <data name="EnterNewKeyFieldName" xml:space="preserve">
+    <value>Syötä uuden avaimen kentän nimi.</value>
+  </data>
+  <data name="EnterSampleValue" xml:space="preserve">
+    <value>Syötä kelvollinen aikasarjan näytearvo.</value>
+  </data>
+  <data name="EnterScoreEveryRow" xml:space="preserve">
+    <value>Syötä kelvollinen järjestetyn joukon pistearvo jokaiselle riville.</value>
+  </data>
+  <data name="EnterSortedSetScore" xml:space="preserve">
+    <value>Syötä kelvollinen järjestetyn joukon pistearvo.</value>
+  </data>
+  <data name="EntriesFields" xml:space="preserve">
+    <value>Kentät</value>
+  </data>
+  <data name="EntriesMembers" xml:space="preserve">
+    <value>Jäsenet</value>
+  </data>
+  <data name="EntriesNotRemovable" xml:space="preserve">
+    <value>Tämän tyyppisiä merkintöjä ei voi poistaa yksitellen. Poista sen sijaan koko avain.</value>
+  </data>
+  <data name="EntriesValues" xml:space="preserve">
+    <value>Arvot</value>
+  </data>
+  <data name="EntryChanged" xml:space="preserve">
+    <value>Redis-merkintä muuttui sen näyttämisen jälkeen. Asura päivitti arvon sen poistamisen sijaan.</value>
+  </data>
+  <data name="EntryHeadingDocument" xml:space="preserve">
+    <value>Dokumentti</value>
+  </data>
+  <data name="EntryHeadingSelected" xml:space="preserve">
+    <value>Valittu merkintä</value>
+  </data>
+  <data name="EntryHeadingValue" xml:space="preserve">
+    <value>Arvo</value>
+  </data>
+  <data name="EntryNotEditable" xml:space="preserve">
+    <value>Tätä merkintää ei voi muokata suoraan. Poista se ja lisää se uudelleen.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Redis-virhe</value>
+  </data>
+  <data name="ExpiryNotPositive" xml:space="preserve">
+    <value>Vanhentumisajan on oltava positiivinen määrä sekunteja.</value>
+  </data>
+  <data name="FieldHeader" xml:space="preserve">
+    <value>Kenttä</value>
+  </data>
+  <data name="FormFieldLabel" xml:space="preserve">
+    <value>Kenttä</value>
+  </data>
+  <data name="FormMemberLabel" xml:space="preserve">
+    <value>Jäsen</value>
+  </data>
+  <data name="FormSampleLabel" xml:space="preserve">
+    <value>Näyte</value>
+  </data>
+  <data name="FormScoreLabel" xml:space="preserve">
+    <value>Pistearvo</value>
+  </data>
+  <data name="FormValueLabel" xml:space="preserve">
+    <value>Arvo</value>
+  </data>
+  <data name="IdentityEntry" xml:space="preserve">
+    <value>Merkintä</value>
+  </data>
+  <data name="IdentityField" xml:space="preserve">
+    <value>Kenttä</value>
+  </data>
+  <data name="IdentityHeader" xml:space="preserve">
+    <value>Tunniste</value>
+  </data>
+  <data name="IdentityMember" xml:space="preserve">
+    <value>Jäsen</value>
+  </data>
+  <data name="IdentityPosition" xml:space="preserve">
+    <value>Sijainti</value>
+  </data>
+  <data name="KeyCount" xml:space="preserve">
+    <value>{count, plural, one {# avain} other {# avainta}}</value>
+  </data>
+  <data name="KeyFilterName" xml:space="preserve">
+    <value>Suodata Redis-avaimet</value>
+  </data>
+  <data name="KeyFilterTooltip" xml:space="preserve">
+    <value>Glob-kuvio; suodata avainlista painamalla Return-näppäintä</value>
+  </data>
+  <data name="KeyFilterWatermark" xml:space="preserve">
+    <value>Suodata avaimet, esim. user:*</value>
+  </data>
+  <data name="KeyListSplitterName" xml:space="preserve">
+    <value>Muuta Redis-avainlistan kokoa</value>
+  </data>
+  <data name="KeyPersistent" xml:space="preserve">
+    <value>pysyvä</value>
+  </data>
+  <data name="KeyRowName" xml:space="preserve">
+    <value>Redis-avain {name}</value>
+  </data>
+  <data name="KeySizeUnknown" xml:space="preserve">
+    <value>koko tuntematon</value>
+  </data>
+  <data name="KeySnapshotGone" xml:space="preserve">
+    <value>Avainta ei enää ole.</value>
+  </data>
+  <data name="KeySnapshotJsonLimit" xml:space="preserve">
+    <value>JSON-esikatselu on rajoitettu {limit} merkkiin.</value>
+  </data>
+  <data name="KeyTimeToLive" xml:space="preserve">
+    <value>TTL {remaining}</value>
+  </data>
+  <data name="KeyValueName" xml:space="preserve">
+    <value>Redis-avaimen arvo</value>
+  </data>
+  <data name="KeysListName" xml:space="preserve">
+    <value>Redis-avaimet</value>
+  </data>
+  <data name="KeysView" xml:space="preserve">
+    <value>Avaimet</value>
+  </data>
+  <data name="KeysViewName" xml:space="preserve">
+    <value>Selaa Redis-avaimia</value>
+  </data>
+  <data name="ListElementByPosition" xml:space="preserve">
+    <value>Listan alkioon viitataan sen sijainnilla.</value>
+  </data>
+  <data name="LoadMoreKeys" xml:space="preserve">
+    <value>Lataa lisää avaimia</value>
+  </data>
+  <data name="LoadMoreKeysName" xml:space="preserve">
+    <value>Lataa lisää Redis-avaimia</value>
+  </data>
+  <data name="LogicalDatabaseName" xml:space="preserve">
+    <value>Rediksen looginen tietokanta</value>
+  </data>
+  <data name="LogicalDatabaseOption" xml:space="preserve">
+    <value>DB {index}</value>
+  </data>
+  <data name="MessageChannelHeader" xml:space="preserve">
+    <value>Kanava</value>
+  </data>
+  <data name="MessagePayloadHeader" xml:space="preserve">
+    <value>Sisältö</value>
+  </data>
+  <data name="MessageTimeHeader" xml:space="preserve">
+    <value>Aika</value>
+  </data>
+  <data name="MessagesListName" xml:space="preserve">
+    <value>Redis-viestit</value>
+  </data>
+  <data name="NewKeyAddRowName" xml:space="preserve">
+    <value>Lisää toinen uuden avaimen merkintä</value>
+  </data>
+  <data name="NewKeyJsonName" xml:space="preserve">
+    <value>Uusi Redis JSON -dokumentti</value>
+  </data>
+  <data name="NewKeyName" xml:space="preserve">
+    <value>Luo Redis-avain</value>
+  </data>
+  <data name="NewKeyNameLabel" xml:space="preserve">
+    <value>Avain</value>
+  </data>
+  <data name="NewKeyNameName" xml:space="preserve">
+    <value>Uuden Redis-avaimen nimi</value>
+  </data>
+  <data name="NewKeyRemoveRowName" xml:space="preserve">
+    <value>Poista tämä uuden avaimen merkintä</value>
+  </data>
+  <data name="NewKeyTitle" xml:space="preserve">
+    <value>Uusi avain</value>
+  </data>
+  <data name="NewKeyTooltip" xml:space="preserve">
+    <value>Uusi avain…</value>
+  </data>
+  <data name="NewKeyTtlHint" xml:space="preserve">
+    <value>Jätä tyhjäksi, jos avain ei vanhene.</value>
+  </data>
+  <data name="NewKeyTtlName" xml:space="preserve">
+    <value>Uuden Redis-avaimen elinaika sekunteina</value>
+  </data>
+  <data name="NewKeyTypeName" xml:space="preserve">
+    <value>Uuden Redis-avaimen tyyppi</value>
+  </data>
+  <data name="NewKeyValueName" xml:space="preserve">
+    <value>Uuden Redis-avaimen arvo</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Ei yhteyttä — valitse yhteys yhteysvalikosta.</value>
+  </data>
+  <data name="NoEntriesBody" xml:space="preserve">
+    <value>Tällä avaimella ei ole tällä sivulla näytettäviä merkintöjä.</value>
+  </data>
+  <data name="NoEntriesHeading" xml:space="preserve">
+    <value>Ei merkintöjä</value>
+  </data>
+  <data name="NoKeySelectedBody" xml:space="preserve">
+    <value>Arvot ladataan sivu kerrallaan, ja muokkaus mukautuu kunkin avaintyypin mukaan.</value>
+  </data>
+  <data name="NoKeySelectedHeading" xml:space="preserve">
+    <value>Valitse Redis-avain</value>
+  </data>
+  <data name="NoKeysBody" xml:space="preserve">
+    <value>Yhdistä ja skannaa sitten. Vain yllä olevaa kuviota vastaavat avaimet luetaan.</value>
+  </data>
+  <data name="NoKeysHeading" xml:space="preserve">
+    <value>Ei vielä avaimia</value>
+  </data>
+  <data name="NoMessagesBody" xml:space="preserve">
+    <value>Uusin ensin. Paneeli säilyttää 500 viimeisintä vastaanotettua viestiä.</value>
+  </data>
+  <data name="NoMessagesHeading" xml:space="preserve">
+    <value>Ei viestejä</value>
+  </data>
+  <data name="NoResultsBody" xml:space="preserve">
+    <value>Valitse indeksi ja suorita kysely.</value>
+  </data>
+  <data name="NoResultsHeading" xml:space="preserve">
+    <value>Ei tuloksia</value>
+  </data>
+  <data name="NoSshTunnels" xml:space="preserve">
+    <value>Tämä Asuran koontiversio ei voi avata SSH-tunneleita. Valitse sen sijaan suora yhteys Redis-palvelimeen.</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Redis-paneeli</value>
+  </data>
+  <data name="PubSubDeliveryNote" xml:space="preserve">
+    <value>Enintään kerran: tilauksen ulkopuolella lähetetyt viestit katoavat.</value>
+  </data>
+  <data name="PubSubView" xml:space="preserve">
+    <value>Pub/Sub</value>
+  </data>
+  <data name="PubSubViewName" xml:space="preserve">
+    <value>Näytä Rediksen julkaisu ja tilaus</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>Julkaise</value>
+  </data>
+  <data name="PublishChannelName" xml:space="preserve">
+    <value>Redis-kanava, jolle julkaistaan</value>
+  </data>
+  <data name="PublishChannelWatermark" xml:space="preserve">
+    <value>Kanava</value>
+  </data>
+  <data name="PublishHeading" xml:space="preserve">
+    <value>Julkaisu</value>
+  </data>
+  <data name="PublishName" xml:space="preserve">
+    <value>Julkaise Redis-viesti</value>
+  </data>
+  <data name="PublishPayloadName" xml:space="preserve">
+    <value>Redis-viestin sisältö</value>
+  </data>
+  <data name="PublishPayloadWatermark" xml:space="preserve">
+    <value>Sisältö</value>
+  </data>
+  <data name="PublishSharded" xml:space="preserve">
+    <value>Ositettu</value>
+  </data>
+  <data name="PublishShardedName" xml:space="preserve">
+    <value>Julkaise shard-kanavalle</value>
+  </data>
+  <data name="RedisSubscriptionKindChannel" xml:space="preserve">
+    <value>Kanava</value>
+  </data>
+  <data name="RedisSubscriptionKindPattern" xml:space="preserve">
+    <value>Kuvio</value>
+  </data>
+  <data name="RedisSubscriptionKindShard" xml:space="preserve">
+    <value>Shard</value>
+  </data>
+  <data name="RefreshIndexes" xml:space="preserve">
+    <value>Päivitä indeksit</value>
+  </data>
+  <data name="RefreshIndexesName" xml:space="preserve">
+    <value>Päivitä Rediksen hakuindeksit</value>
+  </data>
+  <data name="RemoveEntry" xml:space="preserve">
+    <value>Poista merkintä</value>
+  </data>
+  <data name="RemoveEntryName" xml:space="preserve">
+    <value>Poista valittu Redis-merkintä</value>
+  </data>
+  <data name="RemoveField" xml:space="preserve">
+    <value>Poista kenttä</value>
+  </data>
+  <data name="RemoveMember" xml:space="preserve">
+    <value>Poista jäsen</value>
+  </data>
+  <data name="RemoveRowName" xml:space="preserve">
+    <value>Poista tämä merkintä</value>
+  </data>
+  <data name="RemoveRowTooltip" xml:space="preserve">
+    <value>Poista tämä rivi</value>
+  </data>
+  <data name="RemoveValue" xml:space="preserve">
+    <value>Poista arvo</value>
+  </data>
+  <data name="ReplaceDocument" xml:space="preserve">
+    <value>Korvaa dokumentti</value>
+  </data>
+  <data name="ReplaceMember" xml:space="preserve">
+    <value>Korvaa jäsen</value>
+  </data>
+  <data name="RestartScanName" xml:space="preserve">
+    <value>Käynnistä Redis-avainten skannaus uudelleen</value>
+  </data>
+  <data name="RestartScanTooltip" xml:space="preserve">
+    <value>Aloita skannaus uudelleen</value>
+  </data>
+  <data name="RunSearchName" xml:space="preserve">
+    <value>Suorita Redis-haku</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura ei voinut tallentaa yhteyttä kohteeseen {store}. Aiemmin tallennettu yhteys on ennallaan.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura ei voinut tallentaa yhteyttä kohteeseen {store}. Aiemmin tallennettu yhteys on ennallaan. Saatat joutua poistamaan käyttämättömän palautustunnisteen kohdasta Suojaus ja salaisuudet.</value>
+  </data>
+  <data name="SaveField" xml:space="preserve">
+    <value>Tallenna kenttä</value>
+  </data>
+  <data name="SaveMember" xml:space="preserve">
+    <value>Tallenna jäsen</value>
+  </data>
+  <data name="SaveValue" xml:space="preserve">
+    <value>Tallenna arvo</value>
+  </data>
+  <data name="ScanComplete" xml:space="preserve">
+    <value>{count, plural, one {Skannaus valmis · # avain ladattu} other {Skannaus valmis · # avainta ladattu}}</value>
+  </data>
+  <data name="ScanLive" xml:space="preserve">
+    <value>{count, plural, one {# avain ladattu · reaaliaikainen SCAN} other {# avainta ladattu · reaaliaikainen SCAN}}</value>
+  </data>
+  <data name="ScanProgressName" xml:space="preserve">
+    <value>Redis-avainten skannauksen edistyminen</value>
+  </data>
+  <data name="ScoreHeader" xml:space="preserve">
+    <value>Pistearvo</value>
+  </data>
+  <data name="SearchDocumentHeader" xml:space="preserve">
+    <value>Dokumentti</value>
+  </data>
+  <data name="SearchIndexLabel" xml:space="preserve">
+    <value>Indeksi</value>
+  </data>
+  <data name="SearchIndexName" xml:space="preserve">
+    <value>Rediksen hakuindeksi</value>
+  </data>
+  <data name="SearchMatched" xml:space="preserve">
+    <value>Hakutuloksia: {total, number}</value>
+  </data>
+  <data name="SearchMatchedTruncated" xml:space="preserve">
+    <value>Hakutuloksia: {total, number}; näytetään ensimmäiset 200</value>
+  </data>
+  <data name="SearchQueryLabel" xml:space="preserve">
+    <value>Kysely</value>
+  </data>
+  <data name="SearchQueryName" xml:space="preserve">
+    <value>Rediksen hakukysely</value>
+  </data>
+  <data name="SearchResultHeader" xml:space="preserve">
+    <value>Tulos</value>
+  </data>
+  <data name="SearchResultsName" xml:space="preserve">
+    <value>Rediksen hakutulokset</value>
+  </data>
+  <data name="SearchUnavailableBody" xml:space="preserve">
+    <value>Tämä palvelin ei tue FT.SEARCH-komentoa, tai Redis-käyttäjäsi ei voi tarkistaa, mitä komentoja se tukee.</value>
+  </data>
+  <data name="SearchUnavailableHeading" xml:space="preserve">
+    <value>Redis Search ei ole käytettävissä</value>
+  </data>
+  <data name="SearchView" xml:space="preserve">
+    <value>Haku</value>
+  </data>
+  <data name="SearchViewName" xml:space="preserve">
+    <value>Tee kysely Rediksen hakuindeksiin</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Valitse yhteys</value>
+  </data>
+  <data name="SelectKeyHint" xml:space="preserve">
+    <value>Tarkastele arvoa valitsemalla avain.</value>
+  </data>
+  <data name="SelectRowHint" xml:space="preserve">
+    <value>Muokkaa riviä valitsemalla se yltä.</value>
+  </data>
+  <data name="SelectedEntryName" xml:space="preserve">
+    <value>Valittu Redis-merkintä</value>
+  </data>
+  <data name="SelectedKeyName" xml:space="preserve">
+    <value>Valittu Redis-avain</value>
+  </data>
+  <data name="ServerFacts" xml:space="preserve">
+    <value>Redis {version} · {topology} · DB {database}</value>
+  </data>
+  <data name="ServerSummaryName" xml:space="preserve">
+    <value>Redis-palvelimen yhteenveto</value>
+  </data>
+  <data name="SetValue" xml:space="preserve">
+    <value>Aseta arvo</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Rediksen tila</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Yhdistetty</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Yhdistetään</value>
+  </data>
+  <data name="StatusConnectionFailed" xml:space="preserve">
+    <value>Yhteys epäonnistui</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>Yhteys katkaistu</value>
+  </data>
+  <data name="StatusPasswordRequired" xml:space="preserve">
+    <value>Salasana vaaditaan</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>Tilaa</value>
+  </data>
+  <data name="SubscribeHeading" xml:space="preserve">
+    <value>Tilaus</value>
+  </data>
+  <data name="SubscribeName" xml:space="preserve">
+    <value>Tilaa Redis-kanava</value>
+  </data>
+  <data name="SubscribeTargetName" xml:space="preserve">
+    <value>Redis-kanava tai -kuvio</value>
+  </data>
+  <data name="SubscribeTargetWatermark" xml:space="preserve">
+    <value>Kanava tai kuvio</value>
+  </data>
+  <data name="SubscriptionKindName" xml:space="preserve">
+    <value>Redis-tilauksen tyyppi</value>
+  </data>
+  <data name="SubscriptionsListName" xml:space="preserve">
+    <value>Redis-tilaukset</value>
+  </data>
+  <data name="TcpOnly" xml:space="preserve">
+    <value>Asura yhdistää Redikseen vain TCP:n kautta. Syötä palvelimen isäntänimi ja portti.</value>
+  </data>
+  <data name="TopologyCluster" xml:space="preserve">
+    <value>Cluster</value>
+  </data>
+  <data name="TopologySentinel" xml:space="preserve">
+    <value>Sentinel</value>
+  </data>
+  <data name="TopologyStandalone" xml:space="preserve">
+    <value>Standalone</value>
+  </data>
+  <data name="TopologyUnknown" xml:space="preserve">
+    <value>Tuntematon</value>
+  </data>
+  <data name="TtlName" xml:space="preserve">
+    <value>Rediksen elinaika sekunteina</value>
+  </data>
+  <data name="TtlSecondsLabel" xml:space="preserve">
+    <value>TTL sekunteina</value>
+  </data>
+  <data name="TtlTooltip" xml:space="preserve">
+    <value>Sekuntia avaimen vanhenemiseen. Poista vanheneminen jättämällä tyhjäksi.</value>
+  </data>
+  <data name="UnknownVersion" xml:space="preserve">
+    <value>tuntematon</value>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>Lopeta tilaus</value>
+  </data>
+  <data name="UnsubscribeName" xml:space="preserve">
+    <value>Lopeta valittu Redis-tilaus</value>
+  </data>
+  <data name="UnsupportedNewKeyType" xml:space="preserve">
+    <value>Asura ei voi luoda tämän tyyppistä avainta. Valitse toinen tyyppi.</value>
+  </data>
+  <data name="ViewPickerName" xml:space="preserve">
+    <value>Redis-näkymä</value>
+  </data>
+  <data name="WithServerReply" xml:space="preserve">
+    <value>{message} Redis vastasi: {reply}</value>
+  </data>
+  <data name="WriteBackName" xml:space="preserve">
+    <value>Kirjoita muokattu Redis-arvo takaisin</value>
+  </data>
+  <data name="WriteValueName" xml:space="preserve">
+    <value>Kirjoita Redis-arvo</value>
+  </data>
+</root>

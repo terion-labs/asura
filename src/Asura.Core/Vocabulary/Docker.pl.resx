@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BlockIo" xml:space="preserve">
+    <value>Blokowe I/O</value>
+  </data>
+  <data name="ChooseViewTooltip" xml:space="preserve">
+    <value>Wybierz widok</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Zamknij panel Dockera</value>
+  </data>
+  <data name="CollapseStack" xml:space="preserve">
+    <value>Zwiń {name}</value>
+  </data>
+  <data name="ConnectionLabel" xml:space="preserve">
+    <value>Połączenie · {name}</value>
+  </data>
+  <data name="ConnectionLocal" xml:space="preserve">
+    <value>Lokalne</value>
+  </data>
+  <data name="ContainerActionDone" xml:space="preserve">
+    <value>{action, select, start {Uruchomiono kontener} stop {Zatrzymano kontener} restart {Uruchomiono ponownie kontener} pause {Wstrzymano kontener} resume {Wznowiono kontener} other {Zaktualizowano kontener}}</value>
+  </data>
+  <data name="ContainerActionFailed" xml:space="preserve">
+    <value>{action, select, start {Nie udało się uruchomić kontenera} stop {Nie udało się zatrzymać kontenera} restart {Nie udało się ponownie uruchomić kontenera} pause {Nie udało się wstrzymać kontenera} resume {Nie udało się wznowić kontenera} other {Nie udało się zaktualizować kontenera}}</value>
+  </data>
+  <data name="ContainersNavName" xml:space="preserve">
+    <value>Kontenery, {count, number}</value>
+  </data>
+  <data name="ContainersSection" xml:space="preserve">
+    <value>Kontenery</value>
+  </data>
+  <data name="DownloadLogs" xml:space="preserve">
+    <value>Pobierz wszystkie logi kontenera</value>
+  </data>
+  <data name="DownloadLogsNoSelection" xml:space="preserve">
+    <value>Wybierz kontener przed pobraniem logów.</value>
+  </data>
+  <data name="EmptySectionBody" xml:space="preserve">
+    <value>Wybierz inny typ zasobu lub odśwież silnik.</value>
+  </data>
+  <data name="EmptySectionHeading" xml:space="preserve">
+    <value>Brak zasobów w tej sekcji</value>
+  </data>
+  <data name="EngineCanceled" xml:space="preserve">
+    <value>Operacja Dockera została anulowana.</value>
+  </data>
+  <data name="EngineCommandFailed" xml:space="preserve">
+    <value>Docker nie mógł ukończyć tej operacji.</value>
+  </data>
+  <data name="EngineConnectFailed" xml:space="preserve">
+    <value>Asura nie mogła połączyć się z tym celem.</value>
+  </data>
+  <data name="EngineConnectedStatus" xml:space="preserve">
+    <value>Silnik Dockera połączony · {name}</value>
+  </data>
+  <data name="EngineConnectingStatus" xml:space="preserve">
+    <value>Łączenie z silnikiem Dockera · {name}</value>
+  </data>
+  <data name="EngineConnectionUnsupported" xml:space="preserve">
+    <value>Panele Dockera obsługują połączenia lokalne i SSH.</value>
+  </data>
+  <data name="EngineFileProbeInvalid" xml:space="preserve">
+    <value>Sonda systemu plików kontenera zwróciła nieprawidłową odpowiedź.</value>
+  </data>
+  <data name="EngineHeading" xml:space="preserve">
+    <value>Silnik</value>
+  </data>
+  <data name="EngineLogSliceTooLarge" xml:space="preserve">
+    <value>Wybrany fragment logów przekracza limit wyświetlania 16 MB. Zawęź wyszukiwanie lub pobierz kompletny log.</value>
+  </data>
+  <data name="EngineNetworkNoFilesystem" xml:space="preserve">
+    <value>Sieci Dockera nie mają systemu plików.</value>
+  </data>
+  <data name="EngineNoBrowseShell" xml:space="preserve">
+    <value>Ten zasób Dockera nie ma obsługiwanej powłoki POSIX do podstawowego przeglądania systemu plików.</value>
+  </data>
+  <data name="EngineNoShell" xml:space="preserve">
+    <value>Kontener nie ma żadnej z obsługiwanych powłok interaktywnych: {shells}.</value>
+  </data>
+  <data name="EngineNotConnectedStatus" xml:space="preserve">
+    <value>Silnik Dockera niepołączony · {name}</value>
+  </data>
+  <data name="EngineOutputTooLarge" xml:space="preserve">
+    <value>Docker zwrócił ponad {megabytes} MB danych.</value>
+  </data>
+  <data name="EnginePlatformUnknown" xml:space="preserve">
+    <value>Silnik Dockera</value>
+  </data>
+  <data name="EngineResponseUnreadable" xml:space="preserve">
+    <value>Docker zwrócił odpowiedź, której Asura nie mogła odczytać.</value>
+  </data>
+  <data name="EngineRunningStatus" xml:space="preserve">
+    <value>Uruchomione: {count, number} · Docker {version}</value>
+  </data>
+  <data name="EngineRuntimeUnavailable" xml:space="preserve">
+    <value>Docker nie jest zainstalowany w tym środowisku lub jego demon nie działa. Zainstaluj lub uruchom Dockera, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="EngineTimedOut" xml:space="preserve">
+    <value>Docker nie odpowiedział przed upływem limitu czasu operacji.</value>
+  </data>
+  <data name="EngineUnavailableStatus" xml:space="preserve">
+    <value>Silnik Dockera niedostępny · {name}</value>
+  </data>
+  <data name="EngineVersionLabel" xml:space="preserve">
+    <value>Docker {version}</value>
+  </data>
+  <data name="EngineVolumeNeedsImage" xml:space="preserve">
+    <value>Przeglądanie wolumenu wymaga lokalnego obrazu Dockera do jego zamontowania. Pobierz lub zbuduj obraz, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
+    <value>Przeglądanie wolumenu wymaga lokalnego obrazu z obsługiwaną powłoką POSIX.</value>
+  </data>
+  <data name="ExpandStack" xml:space="preserve">
+    <value>Rozwiń {name}</value>
+  </data>
+  <data name="FilesBrowserTitle" xml:space="preserve">
+    <value>Pliki: {name}</value>
+  </data>
+  <data name="FilesContinuationInvalid" xml:space="preserve">
+    <value>Token kontynuacji plików Dockera jest nieprawidłowy.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Ta lokalizacja nie należy do wybranego zasobu Dockera.</value>
+  </data>
+  <data name="FilesNeedResume" xml:space="preserve">
+    <value>Wznów kontener, aby przeglądać jego pliki</value>
+  </data>
+  <data name="FilesNeedStart" xml:space="preserve">
+    <value>Uruchom kontener, aby przeglądać jego pliki</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Przeglądanie zasobów Dockera jest tylko do odczytu.</value>
+  </data>
+  <data name="FilesView" xml:space="preserve">
+    <value>Pliki</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Śledź</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Śledź logi kontenera</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Wyświetlaj na bieżąco nowe wiersze logów</value>
+  </data>
+  <data name="ImagesNavName" xml:space="preserve">
+    <value>Obrazy, {count, number}</value>
+  </data>
+  <data name="ImagesSection" xml:space="preserve">
+    <value>Obrazy</value>
+  </data>
+  <data name="InfoView" xml:space="preserve">
+    <value>Informacje</value>
+  </data>
+  <data name="InlineShellMessage" xml:space="preserve">
+    <value>Ta powłoka pozostaje w panelu Dockera. Aby otworzyć ją obok innych zadań, użyj opcji „Otwórz powłokę w nowej karcie” na pasku narzędzi.</value>
+  </data>
+  <data name="InspectCommand" xml:space="preserve">
+    <value>Polecenie</value>
+  </data>
+  <data name="InspectCreated" xml:space="preserve">
+    <value>Utworzono</value>
+  </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>Sterownik</value>
+  </data>
+  <data name="InspectEntrypoint" xml:space="preserve">
+    <value>Punkt wejścia</value>
+  </data>
+  <data name="InspectFailedTitle" xml:space="preserve">
+    <value>Nie udało się zbadać zasobu</value>
+  </data>
+  <data name="InspectHostName" xml:space="preserve">
+    <value>Nazwa hosta</value>
+  </data>
+  <data name="InspectId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="InspectImage" xml:space="preserve">
+    <value>Obraz</value>
+  </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>Wewnętrzna</value>
+  </data>
+  <data name="InspectIpAddress" xml:space="preserve">
+    <value>Adres IP</value>
+  </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>Etykiety</value>
+  </data>
+  <data name="InspectMountPoint" xml:space="preserve">
+    <value>Punkt montowania</value>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>Nazwa</value>
+  </data>
+  <data name="InspectNetworkMode" xml:space="preserve">
+    <value>Tryb sieci</value>
+  </data>
+  <data name="InspectOs" xml:space="preserve">
+    <value>System operacyjny</value>
+  </data>
+  <data name="InspectRunning" xml:space="preserve">
+    <value>Uruchomiony</value>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>Zakres</value>
+  </data>
+  <data name="InspectStarted" xml:space="preserve">
+    <value>Uruchomiono</value>
+  </data>
+  <data name="InspectState" xml:space="preserve">
+    <value>Stan</value>
+  </data>
+  <data name="InspectSubnets" xml:space="preserve">
+    <value>Podsieci</value>
+  </data>
+  <data name="InspectTimeNeverSet" xml:space="preserve">
+    <value>Nigdy</value>
+  </data>
+  <data name="InspectWorkingDirectory" xml:space="preserve">
+    <value>Katalog roboczy</value>
+  </data>
+  <data name="InstallDocker" xml:space="preserve">
+    <value>Zainstaluj Dockera</value>
+  </data>
+  <data name="InstallGuideName" xml:space="preserve">
+    <value>Otwórz przewodnik instalacji Dockera</value>
+  </data>
+  <data name="LoadedRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Brak wczytanych wierszy} one {# wczytany wiersz} few {# wczytane wiersze} many {# wczytanych wierszy} other {# wczytanych wierszy}}</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Wczytywanie zasobów Dockera</value>
+  </data>
+  <data name="LogFileTypeName" xml:space="preserve">
+    <value>Logi kontenera</value>
+  </data>
+  <data name="LogSearchContextLabel" xml:space="preserve">
+    <value>Kontekst</value>
+  </data>
+  <data name="LogSearchContextName" xml:space="preserve">
+    <value>Wiersze kontekstu wyszukiwania</value>
+  </data>
+  <data name="LogSearchTooltip" xml:space="preserve">
+    <value>Przeszukuj logi tego kontenera na hoście Docker. Naciśnij klawisz Return, aby wyszukać.</value>
+  </data>
+  <data name="LogSearchWatermark" xml:space="preserve">
+    <value>Szukaj w logach tego kontenera</value>
+  </data>
+  <data name="LogsErrorTitle" xml:space="preserve">
+    <value>Logi Dockera</value>
+  </data>
+  <data name="LogsView" xml:space="preserve">
+    <value>Logi</value>
+  </data>
+  <data name="MatchingRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Brak pasujących wierszy} one {# pasujący wiersz} few {# pasujące wiersze} many {# pasujących wierszy} other {# pasujących wierszy}}</value>
+  </data>
+  <data name="NetworkIo" xml:space="preserve">
+    <value>Sieciowe I/O</value>
+  </data>
+  <data name="NetworksNavName" xml:space="preserve">
+    <value>Sieci, {count, number}</value>
+  </data>
+  <data name="NetworksSection" xml:space="preserve">
+    <value>Sieci</value>
+  </data>
+  <data name="NoLogRowsBody" xml:space="preserve">
+    <value>Ten kontener nie ma logów dla bieżącego widoku.</value>
+  </data>
+  <data name="NoLogRowsHeading" xml:space="preserve">
+    <value>Brak wierszy logów</value>
+  </data>
+  <data name="OpenShellInNewTab" xml:space="preserve">
+    <value>Otwórz powłokę w nowej karcie</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Panel Dockera</value>
+  </data>
+  <data name="PauseContainer" xml:space="preserve">
+    <value>Wstrzymaj kontener</value>
+  </data>
+  <data name="PauseStackName" xml:space="preserve">
+    <value>Wstrzymaj {stack}</value>
+  </data>
+  <data name="PauseStackTooltip" xml:space="preserve">
+    <value>Wstrzymaj działające kontenery w stosie {stack}</value>
+  </data>
+  <data name="ReadingResourcesBody" xml:space="preserve">
+    <value>Docker działa tak samo na tym komputerze, jak i przez zapisane połączenie SSH.</value>
+  </data>
+  <data name="ReadingResourcesHeading" xml:space="preserve">
+    <value>Odczytywanie zasobów Dockera…</value>
+  </data>
+  <data name="RefreshResources" xml:space="preserve">
+    <value>Odśwież zasoby Dockera</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Brak zasobów} one {# zasób} few {# zasoby} many {# zasobów} other {# zasobów}}</value>
+  </data>
+  <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
+    <value>{count, plural, =0 {Brak zasobów} one {# zasób} few {# zasoby} many {# zasobów} other {# zasobów}} · Wczytywanie rozmiarów…</value>
+  </data>
+  <data name="ResourceTypesName" xml:space="preserve">
+    <value>Typy zasobów Dockera</value>
+  </data>
+  <data name="ResourceViewName" xml:space="preserve">
+    <value>Widok zasobu</value>
+  </data>
+  <data name="RestartContainer" xml:space="preserve">
+    <value>Uruchom ponownie kontener</value>
+  </data>
+  <data name="RestartStackName" xml:space="preserve">
+    <value>Uruchom ponownie {stack}</value>
+  </data>
+  <data name="RestartStackTooltip" xml:space="preserve">
+    <value>Uruchom ponownie działające kontenery w stosie {stack}</value>
+  </data>
+  <data name="ResumeContainer" xml:space="preserve">
+    <value>Wznów kontener</value>
+  </data>
+  <data name="ResumeStackName" xml:space="preserve">
+    <value>Wznów {stack}</value>
+  </data>
+  <data name="ResumeStackTooltip" xml:space="preserve">
+    <value>Wznów wstrzymane kontenery w stosie {stack}</value>
+  </data>
+  <data name="RunningContainerCount" xml:space="preserve">
+    <value>Uruchomione: {count, number}</value>
+  </data>
+  <data name="SaveLogsDialogTitle" xml:space="preserve">
+    <value>Zapisz logi kontenera</value>
+  </data>
+  <data name="SectionListName" xml:space="preserve">
+    <value>{section, select, Containers {Kontenery Dockera} Images {Obrazy Dockera} Volumes {Wolumeny Dockera} Networks {Sieci Dockera} other {Docker}}</value>
+  </data>
+  <data name="ShellFindingMessage" xml:space="preserve">
+    <value>Sprawdzanie typowych ścieżek powłok interaktywnych wewnątrz tego kontenera.</value>
+  </data>
+  <data name="ShellFindingTitle" xml:space="preserve">
+    <value>Wyszukiwanie powłoki kontenera…</value>
+  </data>
+  <data name="ShellNeedsResume" xml:space="preserve">
+    <value>Wznów kontener, aby otworzyć powłokę</value>
+  </data>
+  <data name="ShellNeedsStart" xml:space="preserve">
+    <value>Uruchom kontener, aby otworzyć powłokę</value>
+  </data>
+  <data name="ShellNotFoundTitle" xml:space="preserve">
+    <value>Nie znaleziono powłoki interaktywnej</value>
+  </data>
+  <data name="ShellNotRunningMessage" xml:space="preserve">
+    <value>Uruchom ten kontener, aby otworzyć w nim powłokę.</value>
+  </data>
+  <data name="ShellNotRunningTitle" xml:space="preserve">
+    <value>Kontener nie działa</value>
+  </data>
+  <data name="ShellOpeningTitle" xml:space="preserve">
+    <value>Otwieranie powłoki kontenera…</value>
+  </data>
+  <data name="ShellUnavailableTitle" xml:space="preserve">
+    <value>Powłoka kontenera niedostępna</value>
+  </data>
+  <data name="ShellView" xml:space="preserve">
+    <value>Powłoka</value>
+  </data>
+  <data name="StackActionDone" xml:space="preserve">
+    <value>{action, select, start {Uruchomiono {stack} · {count, plural, one {# kontener} few {# kontenery} many {# kontenerów} other {# kontenerów}}} stop {Zatrzymano {stack} · {count, plural, one {# kontener} few {# kontenery} many {# kontenerów} other {# kontenerów}}} restart {Uruchomiono ponownie {stack} · {count, plural, one {# kontener} few {# kontenery} many {# kontenerów} other {# kontenerów}}} pause {Wstrzymano {stack} · {count, plural, one {# kontener} few {# kontenery} many {# kontenerów} other {# kontenerów}}} resume {Wznowiono {stack} · {count, plural, one {# kontener} few {# kontenery} many {# kontenerów} other {# kontenerów}}} other {Zaktualizowano {stack} · {count, plural, one {# kontener} few {# kontenery} many {# kontenerów} other {# kontenerów}}}}</value>
+  </data>
+  <data name="StackActionFailed" xml:space="preserve">
+    <value>{action, select, start {Nie udało się uruchomić wszystkich kontenerów w stosie {stack}} stop {Nie udało się zatrzymać wszystkich kontenerów w stosie {stack}} restart {Nie udało się ponownie uruchomić wszystkich kontenerów w stosie {stack}} pause {Nie udało się wstrzymać wszystkich kontenerów w stosie {stack}} resume {Nie udało się wznowić wszystkich kontenerów w stosie {stack}} other {Nie udało się zaktualizować wszystkich kontenerów w stosie {stack}}}</value>
+  </data>
+  <data name="StackRunningSummary" xml:space="preserve">
+    <value>Uruchomione: {running, number}/{count, number}</value>
+  </data>
+  <data name="StackStandaloneContainers" xml:space="preserve">
+    <value>Niezależne kontenery</value>
+  </data>
+  <data name="StackStoppedSummary" xml:space="preserve">
+    <value>Zatrzymane: {count, number}</value>
+  </data>
+  <data name="StartContainer" xml:space="preserve">
+    <value>Uruchom kontener</value>
+  </data>
+  <data name="StartStackName" xml:space="preserve">
+    <value>Uruchom {stack}</value>
+  </data>
+  <data name="StartStackTooltip" xml:space="preserve">
+    <value>Uruchom wszystkie kontenery w stosie {stack}</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Łączenie z Dockerem…</value>
+  </data>
+  <data name="StatusRetryAvailable" xml:space="preserve">
+    <value>Można ponowić próbę</value>
+  </data>
+  <data name="StopContainer" xml:space="preserve">
+    <value>Zatrzymaj kontener</value>
+  </data>
+  <data name="StopStackName" xml:space="preserve">
+    <value>Zatrzymaj {stack}</value>
+  </data>
+  <data name="StopStackTooltip" xml:space="preserve">
+    <value>Zatrzymaj wszystkie kontenery w stosie {stack}</value>
+  </data>
+  <data name="UnavailableBody" xml:space="preserve">
+    <value>Użyj opcji Ponów, aby sprawdzić ponownie.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Zasoby Dockera niedostępne</value>
+  </data>
+  <data name="UnavailableTitle" xml:space="preserve">
+    <value>Docker niedostępny</value>
+  </data>
+  <data name="VolumesNavName" xml:space="preserve">
+    <value>Wolumeny, {count, number}</value>
+  </data>
+  <data name="VolumesSection" xml:space="preserve">
+    <value>Wolumeny</value>
+  </data>
+</root>

@@ -1,0 +1,1377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFileFailed" xml:space="preserve">
+    <value>Asura seçilen dosyayı ekleyemedi. {reason}</value>
+  </data>
+  <data name="AddFilterConditionName" xml:space="preserve">
+    <value>Filtre koşulu ekle</value>
+  </data>
+  <data name="AddFilterConditionTooltip" xml:space="preserve">
+    <value>Koşul ekle</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Satır ekle</value>
+  </data>
+  <data name="AddRowMenuName" xml:space="preserve">
+    <value>Bağlam menüsünden veritabanı satırı ekle</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Veritabanı satırı ekle</value>
+  </data>
+  <data name="AddRowTooltip" xml:space="preserve">
+    <value>Satır ekle</value>
+  </data>
+  <data name="ApplyCellEditorName" xml:space="preserve">
+    <value>Veritabanı hücre düzenleyici değerini uygula</value>
+  </data>
+  <data name="ApplyFilterName" xml:space="preserve">
+    <value>Tablo filtresini uygula</value>
+  </data>
+  <data name="CatalogExtractionTimedOut" xml:space="preserve">
+    <value>Katalog çıkarma işlemi {seconds} saniye sonra durduruldu.</value>
+  </data>
+  <data name="CatalogFirstObjectsOnly" xml:space="preserve">
+    <value>{total} nesneden yalnızca ilk {loaded} tanesi yüklendi.</value>
+  </data>
+  <data name="CatalogIntrinsicLimit" xml:space="preserve">
+    <value>Yerleşik sembol kataloğu güvenli meta veri sınırına ulaştı.</value>
+  </data>
+  <data name="CatalogIntrinsicTimedOut" xml:space="preserve">
+    <value>Yerleşik sembol çıkarma işlemi {seconds} saniye sonra durduruldu.</value>
+  </data>
+  <data name="CatalogIntrinsicUnavailable" xml:space="preserve">
+    <value>Bu bağlantı için yerleşik SQL meta verileri kullanılamadı.</value>
+  </data>
+  <data name="CatalogParameterCountLimit" xml:space="preserve">
+    <value>Yordam kataloğu güvenli parametre sayısı sınırına ulaştı.</value>
+  </data>
+  <data name="CatalogRoutineArityContradicts" xml:space="preserve">
+    <value>Yordam listesi, bağımsız değişken sayıları parametreleriyle çeliştiği için “{routine}” yordamını hariç tutuyor.</value>
+  </data>
+  <data name="CatalogRoutineArityInvalid" xml:space="preserve">
+    <value>Yordam listesi, bağımsız değişken sayısı meta verisi geçersiz olduğu için “{routine}” yordamını hariç tutuyor.</value>
+  </data>
+  <data name="CatalogRoutineArityTooLarge" xml:space="preserve">
+    <value>Yordam listesi, bağımsız değişken sayısı güvenlik sınırını aştığı için “{routine}” yordamını hariç tutuyor.</value>
+  </data>
+  <data name="CatalogRoutineBudgetSpent" xml:space="preserve">
+    <value>Yordam kataloğunun kalan meta veri bütçesi tükendi.</value>
+  </data>
+  <data name="CatalogRoutineCountLimit" xml:space="preserve">
+    <value>Yordam kataloğu güvenli yordam sayısı sınırına ulaştı.</value>
+  </data>
+  <data name="CatalogRoutineLimit" xml:space="preserve">
+    <value>Yordam kataloğu güvenli meta veri sınırına ulaştı.</value>
+  </data>
+  <data name="CatalogRoutineParametersInconsistent" xml:space="preserve">
+    <value>Yordam listesi, parametre meta verisi tutarsız olduğu için “{routine}” yordamını hariç tutuyor.</value>
+  </data>
+  <data name="CatalogRoutineSizeLimit" xml:space="preserve">
+    <value>Yordam kataloğu güvenli meta veri boyutu sınırına ulaştı.</value>
+  </data>
+  <data name="CatalogRoutineTimedOut" xml:space="preserve">
+    <value>Yordam çıkarma işlemi {seconds} saniye sonra durduruldu.</value>
+  </data>
+  <data name="CatalogRoutinesUnavailable" xml:space="preserve">
+    <value>Bu bağlantı için yordam meta verileri kullanılamadı.</value>
+  </data>
+  <data name="CatalogSizeLimit" xml:space="preserve">
+    <value>Katalog güvenli meta veri boyutu sınırına ulaştı.</value>
+  </data>
+  <data name="CellEditorDialogName" xml:space="preserve">
+    <value>Veritabanı hücre düzenleyici iletişim kutusu</value>
+  </data>
+  <data name="CellEditorTitle" xml:space="preserve">
+    <value>Hücre düzenleyici</value>
+  </data>
+  <data name="CellEditorValueName" xml:space="preserve">
+    <value>{column} için hücre düzenleyici değeri</value>
+  </data>
+  <data name="ChooseFileForColumnTitle" xml:space="preserve">
+    <value>“{column}” için dosya seç</value>
+  </data>
+  <data name="ChooseFilterColumnAndOperator" xml:space="preserve">
+    <value>Önce bir sütun ve operatör seçin.</value>
+  </data>
+  <data name="ClearFilterName" xml:space="preserve">
+    <value>Tablo filtresini temizle</value>
+  </data>
+  <data name="ClipboardCopyTooLarge" xml:space="preserve">
+    <value>Veriler pano için çok büyük. Bunun yerine geçerli sayfayı bir dosyaya aktarın.</value>
+  </data>
+  <data name="ClipboardNoText" xml:space="preserve">
+    <value>Panoda metin yok.</value>
+  </data>
+  <data name="ClipboardValueTooLarge" xml:space="preserve">
+    <value>Panodaki değer 16 MiB’den büyük.</value>
+  </data>
+  <data name="ClipboardWriteFailed" xml:space="preserve">
+    <value>Asura panoya kopyalayamadı. {reason}</value>
+  </data>
+  <data name="CloseCellEditorName" xml:space="preserve">
+    <value>Veritabanı hücre düzenleyiciyi kapat</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Veritabanı panelini kapat</value>
+  </data>
+  <data name="CloseRowInspectorName" xml:space="preserve">
+    <value>Satır denetçisini kapat</value>
+  </data>
+  <data name="CloseRowInspectorTooltip" xml:space="preserve">
+    <value>Satır denetçisini kapat</value>
+  </data>
+  <data name="ColumnNotEditable" xml:space="preserve">
+    <value>{column} burada güvenli bir şekilde düzenlenemeyen bir değer gerektiriyor. Bunun yerine SQL ile düzenleyin.</value>
+  </data>
+  <data name="ColumnNotNullable" xml:space="preserve">
+    <value>{column} sütunu NULL değerine izin vermiyor.</value>
+  </data>
+  <data name="ColumnRequiresBoolean" xml:space="preserve">
+    <value>{column} için true veya false değeri gerekir.</value>
+  </data>
+  <data name="ColumnRequiresFile" xml:space="preserve">
+    <value>{column} için bir dosya değeri gerekir.</value>
+  </data>
+  <data name="ColumnRequiresValue" xml:space="preserve">
+    <value>{column} için bir değer gerekir.</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Bağlantı adı gereklidir.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>{name} bağlantısı kuruldu</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>{name} bağlantısı kuruluyor</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>{name} bağlantısı kurulamadı</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Bağlantı yok</value>
+  </data>
+  <data name="ConnectionStringUnreadable" xml:space="preserve">
+    <value>Asura, {driver} için bu bağlantı dizesini okuyamıyor. Biçimini kontrol edin veya Parametreler seçeneğini seçip alanları doldurun.</value>
+  </data>
+  <data name="ConnectionSummaryName" xml:space="preserve">
+    <value>Bağlantı özeti</value>
+  </data>
+  <data name="CopyCellValue" xml:space="preserve">
+    <value>Hücre değerini kopyala</value>
+  </data>
+  <data name="CopyCellValueName" xml:space="preserve">
+    <value>Etkin veritabanı hücresi değerini kopyala</value>
+  </data>
+  <data name="CopyColumnValues" xml:space="preserve">
+    <value>Tüm sütun değerlerini kopyala</value>
+  </data>
+  <data name="CopyColumnValuesName" xml:space="preserve">
+    <value>Etkin veritabanı sütunundaki tüm değerleri kopyala</value>
+  </data>
+  <data name="CopyObjectNameName" xml:space="preserve">
+    <value>Bu nesnenin adını kopyala</value>
+  </data>
+  <data name="CopyRow" xml:space="preserve">
+    <value>Satırı kopyala</value>
+  </data>
+  <data name="CopyRowAs" xml:space="preserve">
+    <value>Satırı farklı kopyala</value>
+  </data>
+  <data name="CopyRowAsCsvName" xml:space="preserve">
+    <value>Seçili veritabanı satırını CSV olarak kopyala</value>
+  </data>
+  <data name="CopyRowAsInsertName" xml:space="preserve">
+    <value>Seçili veritabanı satırını SQL INSERT deyimi olarak kopyala</value>
+  </data>
+  <data name="CopyRowAsInsertTooltip" xml:space="preserve">
+    <value>Etkin veritabanı için çalıştırılabilir bir INSERT deyimi kopyala.</value>
+  </data>
+  <data name="CopyRowAsInsertUnavailable" xml:space="preserve">
+    <value>INSERT olarak kopyalamak için tek bir tablodan satırlar gerekir.</value>
+  </data>
+  <data name="CopyRowAsJsonName" xml:space="preserve">
+    <value>Seçili veritabanı satırını JSON olarak kopyala</value>
+  </data>
+  <data name="CopyRowAsName" xml:space="preserve">
+    <value>Seçili veritabanı satırını farklı biçimde kopyala</value>
+  </data>
+  <data name="CopyRowFailed" xml:space="preserve">
+    <value>Asura seçili satırı kopyalayamadı. {reason}</value>
+  </data>
+  <data name="CopyRowName" xml:space="preserve">
+    <value>Seçili veritabanı satırını kopyala</value>
+  </data>
+  <data name="CopyValueFailed" xml:space="preserve">
+    <value>Asura seçili değeri kopyalayamadı. {reason}</value>
+  </data>
+  <data name="CsvColumnNameTooLong" xml:space="preserve">
+    <value>CSV dosyasının ilk satırındaki bir sütun adı {limit} karakterden uzun. Adı kısaltıp yeniden içe aktarın.</value>
+  </data>
+  <data name="CsvColumnNotText" xml:space="preserve">
+    <value>“{column}” sütunu metin tutamadığı için CSV’den içe aktarılamaz.</value>
+  </data>
+  <data name="CsvDuplicateColumns" xml:space="preserve">
+    <value>{count, plural, one {CSV dosyasındaki sütun adları benzersiz olmalıdır, ancak {names} birden fazla kez geçiyor. Yinelenen sütunu yeniden adlandırıp yeniden içe aktarın.} other {CSV dosyasındaki sütun adları benzersiz olmalıdır, ancak {names} birden fazla kez geçiyor. Yinelenen sütunları yeniden adlandırıp yeniden içe aktarın.}}</value>
+  </data>
+  <data name="CsvEmpty" xml:space="preserve">
+    <value>CSV dosyası boş. İlk satırında sütun adlarını içeren bir dosya seçin.</value>
+  </data>
+  <data name="CsvFileTooLarge" xml:space="preserve">
+    <value>CSV dosyası içe aktarılamayacak kadar büyük. En fazla 16 MB boyutunda bir dosya içe aktarın veya dosyayı daha küçük dosyalara bölün.</value>
+  </data>
+  <data name="CsvGeneratedColumn" xml:space="preserve">
+    <value>“{column}” CSV sütunu veritabanı tarafından doldurulduğu için içe aktarılamaz.</value>
+  </data>
+  <data name="CsvMissingColumnName" xml:space="preserve">
+    <value>CSV dosyasının ilk satırında her sütunun bir adı olmalıdır. Eksik adları ekleyip yeniden içe aktarın.</value>
+  </data>
+  <data name="CsvNoRows" xml:space="preserve">
+    <value>CSV dosyasında veri satırı yok.</value>
+  </data>
+  <data name="CsvQuoteInsideValue" xml:space="preserve">
+    <value>CSV dosyasının {position, number}. karakterinde tırnak içine alınmamış bir değer içinde tırnak işareti var. Değeri tırnak içine alın ve içindeki tırnak işaretini çiftleyin, ardından yeniden içe aktarın.</value>
+  </data>
+  <data name="CsvReadFailed" xml:space="preserve">
+    <value>Asura CSV dosyasını okuyamadı. İlk satırında sütun adları bulunan virgülle ayrılmış metin olduğunu doğrulayıp yeniden içe aktarın.</value>
+  </data>
+  <data name="CsvRowError" xml:space="preserve">
+    <value>CSV satırı {row, number}: {error}</value>
+  </data>
+  <data name="CsvRowWidthMismatch" xml:space="preserve">
+    <value>CSV dosyasının {row, number}. satırında {values, plural, one {# değer} other {# değer}} var, ancak başlık satırında {columns, plural, one {# sütun} other {# sütun}} bulunuyor. Bu satırı düzeltip yeniden içe aktarın.</value>
+  </data>
+  <data name="CsvTextAfterQuote" xml:space="preserve">
+    <value>CSV dosyasının {position, number}. karakterinde kapanış tırnak işaretinden sonra metin var. Tırnaklamayı düzeltip yeniden içe aktarın.</value>
+  </data>
+  <data name="CsvTooLargeToStage" xml:space="preserve">
+    <value>İçe aktarma işlemi tek seferde hazırlanmak için çok büyük. Tek seferde daha az satır içe aktarın.</value>
+  </data>
+  <data name="CsvTooManyCells" xml:space="preserve">
+    <value>İçe aktarma işlemi {limit} adetten fazla hücreyi değiştirecek. Tek seferde daha az satır içe aktarın.</value>
+  </data>
+  <data name="CsvTooManyColumns" xml:space="preserve">
+    <value>CSV dosyasının bir satırında {count, plural, one {# sütundan} other {# sütundan}} fazla sütun var. Fazla sütunları kaldırıp yeniden içe aktarın.</value>
+  </data>
+  <data name="CsvTooManyRows" xml:space="preserve">
+    <value>CSV dosyasında {limit} adetten fazla satır var. Dosyayı en fazla bu kadar satır içeren dosyalara bölüp her birini ayrı içe aktarın.</value>
+  </data>
+  <data name="CsvUnclosedQuote" xml:space="preserve">
+    <value>CSV dosyası tırnak içine alınmış bir değerin içinde sona eriyor. Eksik kapanış tırnak işaretini ekleyip yeniden içe aktarın.</value>
+  </data>
+  <data name="CsvUnknownColumn" xml:space="preserve">
+    <value>“{column}” CSV sütunu bu tabloda yok.</value>
+  </data>
+  <data name="CurrentDatabaseName" xml:space="preserve">
+    <value>Geçerli veritabanı</value>
+  </data>
+  <data name="DatabasePerspectiveDiagram" xml:space="preserve">
+    <value>ER diyagramı</value>
+  </data>
+  <data name="DatabasePerspectiveDiagramName" xml:space="preserve">
+    <value>Veritabanı Mermaid ER diyagramını göster</value>
+  </data>
+  <data name="DatabasePerspectiveName" xml:space="preserve">
+    <value>Veritabanı görünümü</value>
+  </data>
+  <data name="DatabasePerspectiveObjects" xml:space="preserve">
+    <value>Nesneler</value>
+  </data>
+  <data name="DatabasePerspectiveObjectsName" xml:space="preserve">
+    <value>Veritabanı nesnelerini göster</value>
+  </data>
+  <data name="DatabaseProfileValidationConnectionString" xml:space="preserve">
+    <value>Kayıtlı bir veritabanı bağlantısı için bağlantı dizesi gerekir.</value>
+  </data>
+  <data name="DatabaseProfileValidationInlineTunnel" xml:space="preserve">
+    <value>Satır içi veritabanı tüneli bir SSH uç noktası olmalıdır.</value>
+  </data>
+  <data name="DatabaseProfileValidationTunnelBoth" xml:space="preserve">
+    <value>Bir veritabanı bağlantısı kayıtlı bir bağlantı üzerinden veya kendi tüneli üzerinden tünellenebilir; her ikisi birden kullanılamaz.</value>
+  </data>
+  <data name="DeleteRow" xml:space="preserve">
+    <value>Satırı sil</value>
+  </data>
+  <data name="DeleteRowMenuName" xml:space="preserve">
+    <value>Seçili veritabanı satırını bağlam menüsünden sil</value>
+  </data>
+  <data name="DeleteRowsMenu" xml:space="preserve">
+    <value>{count, plural, one {# satırı sil} other {# satırı sil}}</value>
+  </data>
+  <data name="DeleteRowsName" xml:space="preserve">
+    <value>Seçili veritabanı satırlarını sil</value>
+  </data>
+  <data name="DeleteRowsTooltip" xml:space="preserve">
+    <value>Seçili satırları sil</value>
+  </data>
+  <data name="DiagramChangedWhileSaving" xml:space="preserve">
+    <value>Kaydet iletişim kutusu açıkken veritabanı diyagramı değişti. Yeniden kaydedin.</value>
+  </data>
+  <data name="DiagramCopyFailed" xml:space="preserve">
+    <value>Asura diyagramı kopyalayamadı. {reason}</value>
+  </data>
+  <data name="DiagramCopySource" xml:space="preserve">
+    <value>Kaynağı kopyala</value>
+  </data>
+  <data name="DiagramCopySourceName" xml:space="preserve">
+    <value>Mermaid ER diyagramı kaynağını kopyala</value>
+  </data>
+  <data name="DiagramCopySvg" xml:space="preserve">
+    <value>SVG’yi kopyala</value>
+  </data>
+  <data name="DiagramCopySvgName" xml:space="preserve">
+    <value>Oluşturulan Mermaid ER diyagramı SVG’sini kopyala</value>
+  </data>
+  <data name="DiagramFit" xml:space="preserve">
+    <value>Sığdır</value>
+  </data>
+  <data name="DiagramFitName" xml:space="preserve">
+    <value>ER diyagramını sığdır</value>
+  </data>
+  <data name="DiagramFitTooltip" xml:space="preserve">
+    <value>Tüm diyagramı sığdır</value>
+  </data>
+  <data name="DiagramMustRenderForSvg" xml:space="preserve">
+    <value>Diyagramı SVG olarak dışa aktarmadan önce çiziminin tamamlanması gerekir. Çizmeden tüm şemayı dışa aktarmak için Mermaid Markdown’ı seçin.</value>
+  </data>
+  <data name="DiagramName" xml:space="preserve">
+    <value>Çizilmiş Mermaid ER diyagramı</value>
+  </data>
+  <data name="DiagramRenderFailed" xml:space="preserve">
+    <value>Asura ER diyagramını çizemedi. {reason}</value>
+  </data>
+  <data name="DiagramSave" xml:space="preserve">
+    <value>Kaydet…</value>
+  </data>
+  <data name="DiagramSaveFailed" xml:space="preserve">
+    <value>Asura diyagramı kaydedemedi. {reason}</value>
+  </data>
+  <data name="DiagramSaveName" xml:space="preserve">
+    <value>Mermaid ER diyagramını kaydet</value>
+  </data>
+  <data name="DiagramStoppedResponding" xml:space="preserve">
+    <value>Diyagram yanıt vermeyi durdurdu. Yeniden çizmek için tekrar açın.</value>
+  </data>
+  <data name="DiagramTooLargeForClipboard" xml:space="preserve">
+    <value>Bu diyagram pano için çok büyük. Diyagramın tamamını saklamak için bir dosyaya kaydedin.</value>
+  </data>
+  <data name="DiagramZoomInName" xml:space="preserve">
+    <value>ER diyagramına yakınlaş</value>
+  </data>
+  <data name="DiagramZoomInTooltip" xml:space="preserve">
+    <value>Yakınlaştır</value>
+  </data>
+  <data name="DiagramZoomOutName" xml:space="preserve">
+    <value>ER diyagramından uzaklaş</value>
+  </data>
+  <data name="DiagramZoomOutTooltip" xml:space="preserve">
+    <value>Uzaklaştır</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Bağlantıyı kes</value>
+  </data>
+  <data name="DriverDatabasePathLabel" xml:space="preserve">
+    <value>Veritabanı yolu</value>
+  </data>
+  <data name="DriverServiceLabel" xml:space="preserve">
+    <value>Servis</value>
+  </data>
+  <data name="DuplicateRow" xml:space="preserve">
+    <value>Satırı çoğalt</value>
+  </data>
+  <data name="DuplicateRowName" xml:space="preserve">
+    <value>Seçili veritabanı satırını çoğalt</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Bu veritabanı bağlantısını düzenle</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Bağlantıyı düzenle…</value>
+  </data>
+  <data name="EditingInnoDbOnly" xml:space="preserve">
+    <value>Yalnızca işlemsel InnoDB tabloları güvenli satır düzenlemeyi destekler.</value>
+  </data>
+  <data name="EditingKeyNotParameterizable" xml:space="preserve">
+    <value>Bu birincil anahtar türü güvenli bir şekilde parametreleştirilemez.</value>
+  </data>
+  <data name="EditingNeedsPrimaryKey" xml:space="preserve">
+    <value>Güvenli satır düzenleme için birincil anahtar gerekir.</value>
+  </data>
+  <data name="EditingNotAdvertised" xml:space="preserve">
+    <value>Bu veritabanı güvenli satır düzenlemeyi desteklediğini bildirmiyor.</value>
+  </data>
+  <data name="EditingRowChanged" xml:space="preserve">
+    <value>Satır yüklendiğinden bu yana değişti.</value>
+  </data>
+  <data name="EditingViewsReadOnly" xml:space="preserve">
+    <value>Görünümler salt okunurdur.</value>
+  </data>
+  <data name="EmptyResultHint" xml:space="preserve">
+    <value>Bağlanın, ardından bir deyim çalıştırın veya satırlarını önizlemek için bir nesne seçin.</value>
+  </data>
+  <data name="EnterConnectionStringFirst" xml:space="preserve">
+    <value>Önce bir bağlantı dizesi girin.</value>
+  </data>
+  <data name="EnterConnectionStringOrUrl" xml:space="preserve">
+    <value>Önce bir bağlantı dizesi veya URL girin.</value>
+  </data>
+  <data name="EnterStatement" xml:space="preserve">
+    <value>Çalıştırmak için bir deyim girin.</value>
+  </data>
+  <data name="ErrorConnectionLost" xml:space="preserve">
+    <value>Veritabanı bağlantısı kesildi.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Veritabanı hatası</value>
+  </data>
+  <data name="ErrorOutcomeUnknown" xml:space="preserve">
+    <value>Asura, sonucu onaylayamadan veritabanıyla bağlantıyı kaybetti; bu nedenle değişiklik yapılmış da olabilir yapılmamış da. Yeniden denemeden önce verileri yeniden yükleyip kontrol edin.</value>
+  </data>
+  <data name="ErrorReconnectNextStep" xml:space="preserve">
+    <value>Yeniden bağlanıp tekrar deneyin.</value>
+  </data>
+  <data name="ErrorSecureConnection" xml:space="preserve">
+    <value>Asura güvenli bir bağlantı kuramadı. Bağlantının TLS ayarlarını kontrol edip tekrar deneyin.</value>
+  </data>
+  <data name="ErrorServerSaid" xml:space="preserve">
+    <value>Veritabanı yanıtı: {reason}</value>
+  </data>
+  <data name="ErrorServerUnreachable" xml:space="preserve">
+    <value>Asura veritabanı sunucusuna ulaşamadı. Ana bilgisayarı, portu ve sunucunun çalıştığını kontrol edip yeniden bağlanın.</value>
+  </data>
+  <data name="ErrorStatementsMayHaveRun" xml:space="preserve">
+    <value>Bundan önceki deyimler zaten çalıştırılmış olabilir. Yeniden çalıştırmadan önce veritabanını kontrol edin.</value>
+  </data>
+  <data name="ErrorTimedOut" xml:space="preserve">
+    <value>Veritabanı zamanında yanıt vermedi.</value>
+  </data>
+  <data name="ErrorTimedOutNextStep" xml:space="preserve">
+    <value>Bağlantıyı kontrol edip tekrar deneyin.</value>
+  </data>
+  <data name="ExpandedCellEditorName" xml:space="preserve">
+    <value>Genişletilmiş hücre düzenleyici</value>
+  </data>
+  <data name="ExportChooseFolder" xml:space="preserve">
+    <value>Sayfanın dışa aktarılacağı bir klasör seçin.</value>
+  </data>
+  <data name="ExportLocationUnsafe" xml:space="preserve">
+    <value>Bu konum güvenli bir şekilde değiştirilemez. Kesintiye uğrayan bir dışa aktarmanın mevcut bir dosyaya zarar vermemesi için bu bilgisayarda bir klasör seçin.</value>
+  </data>
+  <data name="ExportPage" xml:space="preserve">
+    <value>Sayfayı dışa aktar…</value>
+  </data>
+  <data name="ExportPageChanged" xml:space="preserve">
+    <value>Kaydet iletişim kutusu açıkken veritabanı sayfası değişti. Dışa aktarmayı yeniden başlatın.</value>
+  </data>
+  <data name="ExportPageDialogTitle" xml:space="preserve">
+    <value>Sayfayı dışa aktar</value>
+  </data>
+  <data name="ExportPageFailed" xml:space="preserve">
+    <value>Asura sayfayı dışa aktaramadı. {reason}</value>
+  </data>
+  <data name="ExportPageName" xml:space="preserve">
+    <value>Geçerli veritabanı sayfasını dışa aktar</value>
+  </data>
+  <data name="ExportUnsupportedExtension" xml:space="preserve">
+    <value>Asura bir sayfayı “{extension}” dosyası olarak dışa aktaramaz. Sonu .csv veya .json ile biten bir ad kullanın.</value>
+  </data>
+  <data name="FailedConnect" xml:space="preserve">
+    <value>Asura veritabanına bağlanamadı.</value>
+  </data>
+  <data name="FailedLoadRows" xml:space="preserve">
+    <value>Asura satırları yükleyemedi.</value>
+  </data>
+  <data name="FailedOpenDiagram" xml:space="preserve">
+    <value>Asura diyagramı açamadı.</value>
+  </data>
+  <data name="FailedOpenValue" xml:space="preserve">
+    <value>Asura tam değeri açamadı.</value>
+  </data>
+  <data name="FailedReloadAfterSave" xml:space="preserve">
+    <value>Değişiklikler kaydedildi ancak Asura satırları yeniden yükleyemedi.</value>
+  </data>
+  <data name="FailedRunStatement" xml:space="preserve">
+    <value>Asura deyimi çalıştıramadı.</value>
+  </data>
+  <data name="FailedSaveChanges" xml:space="preserve">
+    <value>Asura değişiklikleri kaydedemedi.</value>
+  </data>
+  <data name="FieldDatabaseLabel" xml:space="preserve">
+    <value>Veritabanı</value>
+  </data>
+  <data name="FilePathRequired" xml:space="preserve">
+    <value>Veritabanı dosya yolu gereklidir.</value>
+  </data>
+  <data name="FileTypeCsv" xml:space="preserve">
+    <value>CSV verileri</value>
+  </data>
+  <data name="FileTypeJson" xml:space="preserve">
+    <value>JSON verileri</value>
+  </data>
+  <data name="FileTypeMermaidMarkdown" xml:space="preserve">
+    <value>Mermaid Markdown</value>
+  </data>
+  <data name="FileTypeSvgDiagram" xml:space="preserve">
+    <value>SVG diyagramı</value>
+  </data>
+  <data name="FilterColumnGone" xml:space="preserve">
+    <value>“{column}” sütunu artık kullanılamıyor.</value>
+  </data>
+  <data name="FilterColumnName" xml:space="preserve">
+    <value>Filtre sütunu</value>
+  </data>
+  <data name="FilterColumnWatermark" xml:space="preserve">
+    <value>Sütun</value>
+  </data>
+  <data name="FilterConditionEnabledName" xml:space="preserve">
+    <value>Bu filtre koşulunu dahil et</value>
+  </data>
+  <data name="FilterConditionEnabledTooltip" xml:space="preserve">
+    <value>Filtre uygulandığında bu koşulu dahil et</value>
+  </data>
+  <data name="FilterListCount" xml:space="preserve">
+    <value>IN filtreleri virgülle ayrılmış 1 ila {max} değer gerektirir.</value>
+  </data>
+  <data name="FilterListTooLong" xml:space="preserve">
+    <value>Filtre listeleri en fazla 64 KiB metinle sınırlıdır.</value>
+  </data>
+  <data name="FilterOperatorAtLeast" xml:space="preserve">
+    <value>En az</value>
+  </data>
+  <data name="FilterOperatorAtMost" xml:space="preserve">
+    <value>En fazla</value>
+  </data>
+  <data name="FilterOperatorContains" xml:space="preserve">
+    <value>İçerir</value>
+  </data>
+  <data name="FilterOperatorEndsWith" xml:space="preserve">
+    <value>Şununla biter</value>
+  </data>
+  <data name="FilterOperatorEqual" xml:space="preserve">
+    <value>Eşittir</value>
+  </data>
+  <data name="FilterOperatorGreaterThan" xml:space="preserve">
+    <value>Büyüktür</value>
+  </data>
+  <data name="FilterOperatorIn" xml:space="preserve">
+    <value>İçinde</value>
+  </data>
+  <data name="FilterOperatorIsNotNull" xml:space="preserve">
+    <value>NULL değil</value>
+  </data>
+  <data name="FilterOperatorIsNull" xml:space="preserve">
+    <value>NULL</value>
+  </data>
+  <data name="FilterOperatorLessThan" xml:space="preserve">
+    <value>Küçüktür</value>
+  </data>
+  <data name="FilterOperatorName" xml:space="preserve">
+    <value>Filtre operatörü</value>
+  </data>
+  <data name="FilterOperatorNotContains" xml:space="preserve">
+    <value>İçermez</value>
+  </data>
+  <data name="FilterOperatorNotEqual" xml:space="preserve">
+    <value>Eşit değildir</value>
+  </data>
+  <data name="FilterOperatorNotIn" xml:space="preserve">
+    <value>İçinde değil</value>
+  </data>
+  <data name="FilterOperatorStartsWith" xml:space="preserve">
+    <value>Şununla başlar</value>
+  </data>
+  <data name="FilterOperatorWatermark" xml:space="preserve">
+    <value>Operatör</value>
+  </data>
+  <data name="FilterToggle" xml:space="preserve">
+    <value>Filtrele</value>
+  </data>
+  <data name="FilterValueName" xml:space="preserve">
+    <value>Filtre değeri</value>
+  </data>
+  <data name="ImportBusy" xml:space="preserve">
+    <value>Satırlar şu anda içe aktarılamıyor. Geçerli değişiklik tamamlandığında yeniden deneyin.</value>
+  </data>
+  <data name="ImportCsv" xml:space="preserve">
+    <value>CSV içe aktar…</value>
+  </data>
+  <data name="ImportCsvDialogTitle" xml:space="preserve">
+    <value>CSV satırlarını içe aktar</value>
+  </data>
+  <data name="ImportCsvFailed" xml:space="preserve">
+    <value>Asura CSV dosyasını içe aktaramadı. {reason}</value>
+  </data>
+  <data name="ImportCsvName" xml:space="preserve">
+    <value>Veritabanı satırlarını CSV’den içe aktar</value>
+  </data>
+  <data name="ImportPageChangedWhileOpen" xml:space="preserve">
+    <value>CSV dosyası açıkken veritabanı sayfası değişti. İçe aktarmayı yeniden başlatın.</value>
+  </data>
+  <data name="ImportPageChangedWhileReading" xml:space="preserve">
+    <value>CSV dosyası okunurken veritabanı sayfası değişti. İçe aktarmayı yeniden başlatın.</value>
+  </data>
+  <data name="ImportedPanelNeedsConnection" xml:space="preserve">
+    <value>Bu içe aktarılan veritabanı paneli için bir bağlantı gerekiyor. Cihaza özel hedefi ve kimlik bilgileri içe aktarılmadı.</value>
+  </data>
+  <data name="IndexesColumnsHeader" xml:space="preserve">
+    <value>Sütunlar</value>
+  </data>
+  <data name="IndexesGridName" xml:space="preserve">
+    <value>Veritabanı nesnesi indeksleri</value>
+  </data>
+  <data name="IndexesNameHeader" xml:space="preserve">
+    <value>İndeks</value>
+  </data>
+  <data name="IndexesPredicateHeader" xml:space="preserve">
+    <value>Koşul veya ifade</value>
+  </data>
+  <data name="IndexesStatusHeader" xml:space="preserve">
+    <value>Durum</value>
+  </data>
+  <data name="IndexesUniqueHeader" xml:space="preserve">
+    <value>Benzersiz</value>
+  </data>
+  <data name="InsertValueUnsafe" xml:space="preserve">
+    <value>“{column}” sütunundaki değer bir INSERT betiğine güvenli bir şekilde yazılamıyor. Satırları CSV gibi başka bir yolla kopyalayın.</value>
+  </data>
+  <data name="InspectorApplyFieldName" xml:space="preserve">
+    <value>{name} değerini uygula</value>
+  </data>
+  <data name="InspectorApplyValueTooltip" xml:space="preserve">
+    <value>Uygula (değişikliği hazırlar; Kaydet satırı işler)</value>
+  </data>
+  <data name="InspectorCopyAsCsvName" xml:space="preserve">
+    <value>Satırı CSV olarak kopyala</value>
+  </data>
+  <data name="InspectorCopyAsInsertName" xml:space="preserve">
+    <value>Satırı SQL INSERT deyimi olarak kopyala</value>
+  </data>
+  <data name="InspectorCopyAsInsertTooltip" xml:space="preserve">
+    <value>Etkin veritabanı için çalıştırılabilir bir INSERT deyimi</value>
+  </data>
+  <data name="InspectorCopyAsJsonName" xml:space="preserve">
+    <value>Satırı JSON olarak kopyala</value>
+  </data>
+  <data name="InspectorCopyAsLabel" xml:space="preserve">
+    <value>Farklı kopyala</value>
+  </data>
+  <data name="InspectorCopyAsName" xml:space="preserve">
+    <value>Satırı başka bir biçimde kopyala</value>
+  </data>
+  <data name="InspectorCopyAsTooltip" xml:space="preserve">
+    <value>Bu satırı başka bir biçimde kopyala</value>
+  </data>
+  <data name="InspectorDraftValueName" xml:space="preserve">
+    <value>{name} için taslak değer</value>
+  </data>
+  <data name="InspectorEditFieldName" xml:space="preserve">
+    <value>{name} değerini düzenle</value>
+  </data>
+  <data name="InspectorEditValueTooltip" xml:space="preserve">
+    <value>Bu değeri düzenle</value>
+  </data>
+  <data name="InspectorRevertFieldName" xml:space="preserve">
+    <value>{name} değerini geri al</value>
+  </data>
+  <data name="InspectorRevertValueTooltip" xml:space="preserve">
+    <value>Bu düzenlemeyi geri al</value>
+  </data>
+  <data name="InvalidValueBoolean" xml:space="preserve">
+    <value>“{value}”, true veya false değil.</value>
+  </data>
+  <data name="InvalidValueDate" xml:space="preserve">
+    <value>“{value}”, 2026-10-08 gibi bir tarih değil.</value>
+  </data>
+  <data name="InvalidValueDuration" xml:space="preserve">
+    <value>“{value}”, 01:30:00 gibi bir süre değil.</value>
+  </data>
+  <data name="InvalidValueGuid" xml:space="preserve">
+    <value>“{value}” bir UUID değil.</value>
+  </data>
+  <data name="InvalidValueInteger" xml:space="preserve">
+    <value>“{value}” bir tam sayı değil.</value>
+  </data>
+  <data name="InvalidValueJson" xml:space="preserve">
+    <value>“{value}” geçerli bir JSON değil.</value>
+  </data>
+  <data name="InvalidValueNumber" xml:space="preserve">
+    <value>“{value}” bir sayı değil.</value>
+  </data>
+  <data name="InvalidValueOther" xml:space="preserve">
+    <value>“{value}” bu sütunun kabul ettiği bir değer değil.</value>
+  </data>
+  <data name="InvalidValueTime" xml:space="preserve">
+    <value>“{value}”, 14:30:00 gibi bir saat değil.</value>
+  </data>
+  <data name="InvalidValueTimestamp" xml:space="preserve">
+    <value>“{value}”, 2026-10-08 14:30:00 gibi bir tarih ve saat değil.</value>
+  </data>
+  <data name="InvalidValueTimestampWithZone" xml:space="preserve">
+    <value>“{value}”, 2026-10-08 14:30:00+02:00 gibi saat dilimli bir tarih ve saat değil.</value>
+  </data>
+  <data name="InvalidValueUnsignedInteger" xml:space="preserve">
+    <value>“{value}”, 0 veya daha büyük bir tam sayı değil.</value>
+  </data>
+  <data name="JsonExportDuplicateColumn" xml:space="preserve">
+    <value>JSON dışa aktarımı için benzersiz sütun adları gerekir, ancak “{column}” birden fazla kez geçiyor. Bunun yerine CSV olarak dışa aktarın.</value>
+  </data>
+  <data name="KillSwitchBlocking" xml:space="preserve">
+    <value>Çalışma alanının rotası kesildi ve acil durdurma anahtarı rota geri gelene kadar trafiği engelliyor. Çalışma alanının ağını yeniden bağlayın veya Çalışma Alanı Ayarları’ndan acil durdurma anahtarını kapatıp tekrar deneyin.</value>
+  </data>
+  <data name="NextPageName" xml:space="preserve">
+    <value>Sonraki veritabanı sayfasını göster</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Sonraki sayfa</value>
+  </data>
+  <data name="NextStepCheckConnection" xml:space="preserve">
+    <value>Bağlantı ayarlarını kontrol edip yeniden bağlanın.</value>
+  </data>
+  <data name="NextStepCheckFilters" xml:space="preserve">
+    <value>Filtreleri ve sıralamayı kontrol edip tekrar deneyin.</value>
+  </data>
+  <data name="NextStepCorrectValues" xml:space="preserve">
+    <value>Düzenlemeleriniz korundu. Değerleri düzeltip yeniden kaydedin.</value>
+  </data>
+  <data name="NextStepReloadTable" xml:space="preserve">
+    <value>Görmek için tabloyu yeniden yükleyin.</value>
+  </data>
+  <data name="NextStepSaveAgain" xml:space="preserve">
+    <value>Düzenlemeleriniz korundu. Yeniden kaydedin; başarısız olmaya devam ederse yeniden bağlanın.</value>
+  </data>
+  <data name="NextStepTryAgain" xml:space="preserve">
+    <value>Tekrar deneyin; başarısız olmaya devam ederse yeniden bağlanın.</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Bağlantı yok — bağlantı menüsünden bir tane seçin.</value>
+  </data>
+  <data name="ObjectActionsName" xml:space="preserve">
+    <value>Veritabanı nesnesi eylemleri</value>
+  </data>
+  <data name="ObjectCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nesne yok} one {# nesne} other {# nesne}}</value>
+  </data>
+  <data name="ObjectFilterName" xml:space="preserve">
+    <value>Veritabanı nesnelerini filtrele</value>
+  </data>
+  <data name="ObjectFilterWatermark" xml:space="preserve">
+    <value>Nesneleri filtrele</value>
+  </data>
+  <data name="ObjectKindTable" xml:space="preserve">
+    <value>Tablo</value>
+  </data>
+  <data name="ObjectKindView" xml:space="preserve">
+    <value>Görünüm</value>
+  </data>
+  <data name="ObjectListSplitterName" xml:space="preserve">
+    <value>Veritabanı nesneleri listesini yeniden boyutlandır</value>
+  </data>
+  <data name="ObjectPerspectiveData" xml:space="preserve">
+    <value>Veri</value>
+  </data>
+  <data name="ObjectPerspectiveDataName" xml:space="preserve">
+    <value>Tablo verilerini göster</value>
+  </data>
+  <data name="ObjectPerspectiveIndexes" xml:space="preserve">
+    <value>İndeksler</value>
+  </data>
+  <data name="ObjectPerspectiveIndexesName" xml:space="preserve">
+    <value>Tablo indekslerini göster</value>
+  </data>
+  <data name="ObjectPerspectiveName" xml:space="preserve">
+    <value>Nesne görünümü</value>
+  </data>
+  <data name="ObjectPerspectiveStructure" xml:space="preserve">
+    <value>Yapı</value>
+  </data>
+  <data name="ObjectPerspectiveStructureName" xml:space="preserve">
+    <value>Tablo yapısını göster</value>
+  </data>
+  <data name="ObjectPickerName" xml:space="preserve">
+    <value>Bir veritabanı nesnesi seç</value>
+  </data>
+  <data name="ObjectPickerPlaceholder" xml:space="preserve">
+    <value>Nesneler</value>
+  </data>
+  <data name="OpenCellEditor" xml:space="preserve">
+    <value>Hücre düzenleyiciyi aç…</value>
+  </data>
+  <data name="OpenCellEditorName" xml:space="preserve">
+    <value>Etkin veritabanı hücresini hücre düzenleyicide aç</value>
+  </data>
+  <data name="OpenInNewPanel" xml:space="preserve">
+    <value>Yeni panelde aç</value>
+  </data>
+  <data name="OpenInNewPanelName" xml:space="preserve">
+    <value>Bu nesneyi bunun yanındaki yeni bir panelde aç</value>
+  </data>
+  <data name="OpenInNewTab" xml:space="preserve">
+    <value>Yeni sekmede aç</value>
+  </data>
+  <data name="OpenInNewTabName" xml:space="preserve">
+    <value>Bu nesneyi yeni bir sekmede aç</value>
+  </data>
+  <data name="OpenInViewer" xml:space="preserve">
+    <value>Görüntüleyicide aç</value>
+  </data>
+  <data name="OpenInViewerName" xml:space="preserve">
+    <value>Bu veritabanını bir Veritabanı sekmesinde aç</value>
+  </data>
+  <data name="OpenInViewerTooltip" xml:space="preserve">
+    <value>Bu veritabanını tam görüntüleyici sekmesinde aç</value>
+  </data>
+  <data name="OpenObjectName" xml:space="preserve">
+    <value>{name} nesnesini aç</value>
+  </data>
+  <data name="OpenStructure" xml:space="preserve">
+    <value>Yapıyı aç</value>
+  </data>
+  <data name="OpenStructureName" xml:space="preserve">
+    <value>Bu nesnenin yapısını aç</value>
+  </data>
+  <data name="OracleEmptyText" xml:space="preserve">
+    <value>Oracle boş metni NULL olarak saklar. “{column}” için bir değer girin veya NULL olarak ayarlayın.</value>
+  </data>
+  <data name="OtherCount" xml:space="preserve">
+    <value>{count, plural, one {# diğer öğe} other {# diğer öğe}}</value>
+  </data>
+  <data name="OverviewSchemaHeader" xml:space="preserve">
+    <value>Şema</value>
+  </data>
+  <data name="PageEmptySummary" xml:space="preserve">
+    <value>Satır yok · {elapsed} ms</value>
+  </data>
+  <data name="PagePosition" xml:space="preserve">
+    <value>Sayfa {page, number}</value>
+  </data>
+  <data name="PagePositionName" xml:space="preserve">
+    <value>Veritabanı sayfa konumu</value>
+  </data>
+  <data name="PagePositionOfTotal" xml:space="preserve">
+    <value>Sayfa {page, number} / {pages, number}</value>
+  </data>
+  <data name="PageSizeOutOfRange" xml:space="preserve">
+    <value>Sayfa boyutu 1 ile {max} arasında olmalıdır.</value>
+  </data>
+  <data name="PageSummary" xml:space="preserve">
+    <value>Satırlar {first, number}–{last, number} · {elapsed} ms</value>
+  </data>
+  <data name="PageTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {İlk # satır · sayfalama için birincil anahtar gerekir · {elapsed} ms} other {İlk # satır · sayfalama için birincil anahtar gerekir · {elapsed} ms}}</value>
+  </data>
+  <data name="PanelKindLabel" xml:space="preserve">
+    <value>Veritabanı</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Veritabanı paneli</value>
+  </data>
+  <data name="PasswordPromptBody" xml:space="preserve">
+    <value>Bu bağlantı parolasız olarak kaydedilmiş. Girdiğiniz parola yalnızca bu oturum için kullanılır.</value>
+  </data>
+  <data name="PasswordPromptCancelName" xml:space="preserve">
+    <value>Parola istemini iptal et</value>
+  </data>
+  <data name="PasswordPromptConnectName" xml:space="preserve">
+    <value>Bu parolayla bağlan</value>
+  </data>
+  <data name="PasswordPromptFallbackName" xml:space="preserve">
+    <value>Veritabanı</value>
+  </data>
+  <data name="PasswordPromptFieldName" xml:space="preserve">
+    <value>Veritabanı parolası</value>
+  </data>
+  <data name="PasswordPromptFieldNameFor" xml:space="preserve">
+    <value>{name} parolası</value>
+  </data>
+  <data name="PasswordPromptSaveBody" xml:space="preserve">
+    <value>Bu parolayı geçerli oturum için kullanın veya gelecekteki bağlantılar için güvenli bir şekilde kaydedin.</value>
+  </data>
+  <data name="PasswordPromptSavePasswordName" xml:space="preserve">
+    <value>Parolayı {store} konumuna kaydet</value>
+  </data>
+  <data name="PasswordPromptTitle" xml:space="preserve">
+    <value>Veritabanı parolası</value>
+  </data>
+  <data name="PasswordPromptTitleFor" xml:space="preserve">
+    <value>{name} parolası</value>
+  </data>
+  <data name="PasteCell" xml:space="preserve">
+    <value>Yapıştır</value>
+  </data>
+  <data name="PasteCellName" xml:space="preserve">
+    <value>Panodan bir veritabanı hücresi değeri yapıştır</value>
+  </data>
+  <data name="PasteFailed" xml:space="preserve">
+    <value>Asura panodan yapıştıramadı. {reason}</value>
+  </data>
+  <data name="PendingChangesBeforeConnectionChange" xml:space="preserve">
+    <value>Bağlantıyı değiştirmeden önce bekleyen satır değişikliklerini kaydedin veya geri alın.</value>
+  </data>
+  <data name="PendingChangesBeforeDatabaseSwitch" xml:space="preserve">
+    <value>Veritabanlarını değiştirmeden önce bekleyen satır değişikliklerini kaydedin veya geri alın.</value>
+  </data>
+  <data name="PendingChangesBeforeDisconnect" xml:space="preserve">
+    <value>Bağlantıyı kesmeden önce bekleyen satır değişikliklerini kaydedin veya geri alın.</value>
+  </data>
+  <data name="PendingChangesBeforeDriverChange" xml:space="preserve">
+    <value>Veritabanı sürücüsünü değiştirmeden önce bekleyen satır değişikliklerini kaydedin veya geri alın.</value>
+  </data>
+  <data name="PendingChangesBeforeLeavingObject" xml:space="preserve">
+    <value>Bu nesneden ayrılmadan önce bekleyen satır değişikliklerini kaydedin veya geri alın.</value>
+  </data>
+  <data name="PendingChangesBeforeOpeningObject" xml:space="preserve">
+    <value>Başka bir nesneyi açmadan önce bekleyen satır değişikliklerini kaydedin veya geri alın.</value>
+  </data>
+  <data name="PendingChangesBeforeReconnect" xml:space="preserve">
+    <value>Yeniden bağlanmadan önce bekleyen satır değişikliklerini kaydedin veya geri alın.</value>
+  </data>
+  <data name="PendingChangesBeforeRouteChange" xml:space="preserve">
+    <value>Bağlantı rotasını değiştirmeden önce bekleyen satır değişikliklerini kaydedin veya geri alın.</value>
+  </data>
+  <data name="PendingChangesBeforeRunningSql" xml:space="preserve">
+    <value>SQL çalıştırmadan önce bekleyen satır değişikliklerini kaydedin veya geri alın.</value>
+  </data>
+  <data name="PendingChangesFirst" xml:space="preserve">
+    <value>Önce bekleyen satır değişikliklerini kaydedin veya geri alın.</value>
+  </data>
+  <data name="PortOutOfRange" xml:space="preserve">
+    <value>Port 1 ile 65535 arasında bir sayı olmalıdır.</value>
+  </data>
+  <data name="PreviousPageName" xml:space="preserve">
+    <value>Önceki veritabanı sayfasını göster</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Önceki sayfa</value>
+  </data>
+  <data name="QueryResultsTitle" xml:space="preserve">
+    <value>Sorgu sonuçları</value>
+  </data>
+  <data name="QuerySummary" xml:space="preserve">
+    <value>{count, plural, =0 {Satır yok · {elapsed} ms} one {# satır · {elapsed} ms} other {# satır · {elapsed} ms}}</value>
+  </data>
+  <data name="QueryTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {İlk # satır (kısaltıldı) · {elapsed} ms} other {İlk # satır (kısaltıldı) · {elapsed} ms}}</value>
+  </data>
+  <data name="QuickFilter" xml:space="preserve">
+    <value>Hızlı filtre</value>
+  </data>
+  <data name="QuickFilterContains" xml:space="preserve">
+    <value>{column} şunu içerir: {value}</value>
+  </data>
+  <data name="QuickFilterHasPrefix" xml:space="preserve">
+    <value>{column} şununla başlar: {value}</value>
+  </data>
+  <data name="QuickFilterHasSuffix" xml:space="preserve">
+    <value>{column} şununla biter: {value}</value>
+  </data>
+  <data name="QuickFilterItemName" xml:space="preserve">
+    <value>{column} sütununu {filterOperator} kullanarak hızlı filtrele</value>
+  </data>
+  <data name="QuickFilterName" xml:space="preserve">
+    <value>Etkin veritabanı hücresini hızlı filtrele</value>
+  </data>
+  <data name="QuickFilterNoValue" xml:space="preserve">
+    <value>{column} geçerli bir filtre değeri içermiyor.</value>
+  </data>
+  <data name="QuickFilterNotContains" xml:space="preserve">
+    <value>{column} şunu içermez: {value}</value>
+  </data>
+  <data name="QuickFilterUnavailable" xml:space="preserve">
+    <value>{filterOperator}, {column} için kullanılamıyor.</value>
+  </data>
+  <data name="ReadOnlyDisplayOnlyKey" xml:space="preserve">
+    <value>Bu birincil anahtar değeri burada güvenli bir şekilde düzenlenemez. Bunun yerine SQL ile düzenleyin.</value>
+  </data>
+  <data name="ReadOnlyQueryNotOneTable" xml:space="preserve">
+    <value>Bu sorgu sonucu tek bir düzenlenebilir tabloyla tam olarak eşleşmiyor.</value>
+  </data>
+  <data name="ReadOnlyReasonName" xml:space="preserve">
+    <value>Veritabanı salt okunur olma nedeni</value>
+  </data>
+  <data name="ReadOnlyRunPreview" xml:space="preserve">
+    <value>Satırları düzenlemek için bir tablo önizlemesi çalıştırın.</value>
+  </data>
+  <data name="ReadOnlyStatementResult" xml:space="preserve">
+    <value>Bu deyim sonucu kopyalanabilir veya dışa aktarılabilir, ancak güvenli bir şekilde yeniden çalıştırılamaz, filtrelenemez, sıralanamaz veya düzenlenemez.</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>Yeniden bağlan</value>
+  </data>
+  <data name="RecoveryError" xml:space="preserve">
+    <value>Asura veritabanı bağlantısını geri yükleyemedi. {store} kilidini açıp tekrar deneyin veya bağlantıyı yeniden seçin.</value>
+  </data>
+  <data name="RecoveryFailed" xml:space="preserve">
+    <value>Asura bu veritabanı bağlantısını {store} üzerinden geri yükleyemedi. {store} kilidini açıp tekrar deneyin veya bağlantıyı yeniden seçin.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Veritabanı bağlantısı</value>
+  </data>
+  <data name="RecoveryRestoring" xml:space="preserve">
+    <value>Veritabanı bağlantısı {store} üzerinden geri yükleniyor…</value>
+  </data>
+  <data name="RefreshPageName" xml:space="preserve">
+    <value>Geçerli veritabanı sayfasını yenile</value>
+  </data>
+  <data name="RemoveFilterConditionName" xml:space="preserve">
+    <value>Bu filtre koşulunu kaldır</value>
+  </data>
+  <data name="RemoveFilterConditionTooltip" xml:space="preserve">
+    <value>Bu koşulu kaldır</value>
+  </data>
+  <data name="RevertChanges" xml:space="preserve">
+    <value>Geri al</value>
+  </data>
+  <data name="RevertChangesName" xml:space="preserve">
+    <value>Kaydedilmemiş veritabanı değişikliklerini geri al</value>
+  </data>
+  <data name="RevertChangesTooltip" xml:space="preserve">
+    <value>Kaydedilmemiş değişiklikleri geri al</value>
+  </data>
+  <data name="RowCountPlain" xml:space="preserve">
+    <value>{count, plural, one {# satır} other {# satır}}</value>
+  </data>
+  <data name="RowsAffectedSummary" xml:space="preserve">
+    <value>{count, plural, one {# satır etkilendi · {elapsed} ms} other {# satır etkilendi · {elapsed} ms}}</value>
+  </data>
+  <data name="RowsContextMenuName" xml:space="preserve">
+    <value>Veritabanı satırları bağlam menüsü</value>
+  </data>
+  <data name="RowsGridName" xml:space="preserve">
+    <value>Veritabanı satırları</value>
+  </data>
+  <data name="RowsPerPageHelp" xml:space="preserve">
+    <value>1 ile 5000 arasında bir değer girip Enter tuşuna basın</value>
+  </data>
+  <data name="RowsPerPageLabel" xml:space="preserve">
+    <value>Sayfa başına satır:</value>
+  </data>
+  <data name="RowsPerPageName" xml:space="preserve">
+    <value>Veritabanı sayfası satır sınırı</value>
+  </data>
+  <data name="RowsPerPageTooltip" xml:space="preserve">
+    <value>Sayfa başına satır, 1 ile 5000 arası</value>
+  </data>
+  <data name="RunSqlName" xml:space="preserve">
+    <value>SQL deyimini çalıştır</value>
+  </data>
+  <data name="SaveChangesName" xml:space="preserve">
+    <value>Veritabanı değişikliklerini kaydet</value>
+  </data>
+  <data name="SaveChangesTooltip" xml:space="preserve">
+    <value>Değişiklikleri kaydet</value>
+  </data>
+  <data name="SaveConflict" xml:space="preserve">
+    <value>Satır veritabanında değişti. Yeniden kaydetmeden önce satırı yeniden yükleyin.</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura bağlantıyı {store} içine kaydedemedi. Önceden kaydedilmiş bağlantı değişmedi.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura bağlantıyı {store} içine kaydedemedi. Önceden kaydedilmiş bağlantı değişmedi. Güvenlik ve Gizli Bilgiler bölümünden kullanılmayan bir kurtarma kimlik bilgisini kaldırmanız gerekebilir.</value>
+  </data>
+  <data name="SaveDiagramDialogTitle" xml:space="preserve">
+    <value>ER diyagramını kaydet</value>
+  </data>
+  <data name="SavedChanges" xml:space="preserve">
+    <value>{count, plural, one {# değişiklik kaydedildi} other {# değişiklik kaydedildi}}</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Bağlantı seç</value>
+  </data>
+  <data name="SelectedFileTooLarge" xml:space="preserve">
+    <value>Seçilen dosya 16 MiB’den büyük.</value>
+  </data>
+  <data name="SelectedRowTitle" xml:space="preserve">
+    <value>Satır {row, number}</value>
+  </data>
+  <data name="SelectedRowsTitle" xml:space="preserve">
+    <value>Satır {row, number} · {count, number} seçili</value>
+  </data>
+  <data name="ServerReasonLine" xml:space="preserve">
+    <value>satır {line}</value>
+  </data>
+  <data name="ServerReasonPosition" xml:space="preserve">
+    <value>konum {position}</value>
+  </data>
+  <data name="SetCellDefaultName" xml:space="preserve">
+    <value>Etkin veritabanı hücresini bağlam menüsünden DEFAULT olarak ayarla</value>
+  </data>
+  <data name="SetCellEmpty" xml:space="preserve">
+    <value>Boş</value>
+  </data>
+  <data name="SetCellEmptyName" xml:space="preserve">
+    <value>Etkin veritabanı hücresini boş metin olarak ayarla</value>
+  </data>
+  <data name="SetCellFromFile" xml:space="preserve">
+    <value>Dosya seç…</value>
+  </data>
+  <data name="SetCellFromFileName" xml:space="preserve">
+    <value>Etkin veritabanı hücresini bir dosyadan ayarla</value>
+  </data>
+  <data name="SetCellNullName" xml:space="preserve">
+    <value>Etkin veritabanı hücresini bağlam menüsünden NULL olarak ayarla</value>
+  </data>
+  <data name="SetCellValue" xml:space="preserve">
+    <value>Değer ayarla</value>
+  </data>
+  <data name="SetCellValueName" xml:space="preserve">
+    <value>Etkin veritabanı hücresi değerini ayarla</value>
+  </data>
+  <data name="SettingsConnectionGone" xml:space="preserve">
+    <value>Bu veritabanı bağlantısı artık mevcut değil.</value>
+  </data>
+  <data name="SettingsConnectionNameRequired" xml:space="preserve">
+    <value>Kayıtlı bir veritabanı bağlantısı için bir ad gerekir.</value>
+  </data>
+  <data name="SettingsDraftAlreadySaved" xml:space="preserve">
+    <value>Bu veritabanı taslağı zaten kaydedilmiş. Düzenlemeden önce yeniden açın.</value>
+  </data>
+  <data name="SettingsEnterPasswordFirst" xml:space="preserve">
+    <value>Kaydetmeden önce bir parola girin.</value>
+  </data>
+  <data name="SettingsUnusedPasswordNotRemoved" xml:space="preserve">
+    <value>Asura kullanılmayan bir veritabanı parolasını {store} içinden kaldıramadı. Ayarlar › Güvenlik ve Gizli Bilgiler’den silin.</value>
+  </data>
+  <data name="ShowObjectsTooltip" xml:space="preserve">
+    <value>Veritabanı nesnelerini göster</value>
+  </data>
+  <data name="ShowOverviewName" xml:space="preserve">
+    <value>Veritabanı genel bakışını göster</value>
+  </data>
+  <data name="SingleRowOnly" xml:space="preserve">
+    <value>Bunu kullanmak için tek bir satır seçin.</value>
+  </data>
+  <data name="SortHeaderHelp" xml:space="preserve">
+    <value>{state, select, ascending {{type}; artan} descending {{type}; azalan} other {{type}; sıralı değil}}</value>
+  </data>
+  <data name="SortHeaderName" xml:space="preserve">
+    <value>{state, select, ascending {{column} veritabanı sütununu sırala, artan} descending {{column} veritabanı sütununu sırala, azalan} other {{column} veritabanı sütununu sırala, sıralı değil}}</value>
+  </data>
+  <data name="SpreadsheetRiskName" xml:space="preserve">
+    <value>Hesap tablosu formül riski</value>
+  </data>
+  <data name="SpreadsheetRiskNotice" xml:space="preserve">
+    <value>Bu veriler formül benzeri hücreler veya başlıklar içeriyor. Hesap tablosu uygulamaları yapıştırıldığında veya içe aktarıldığında bunları çalıştırabilir. Değerler değiştirilmemiştir; bir hesap tablosunda açmadan önce inceleyin.</value>
+  </data>
+  <data name="SqlCompletionUnavailable" xml:space="preserve">
+    <value>SQL tamamlama kullanılamıyor.</value>
+  </data>
+  <data name="SqlCoverageNoFunctions" xml:space="preserve">
+    <value>Sunucu işlevi meta verileri kullanılamıyor; doğrulanmamış yerleşik işlevler dahil edilmedi.</value>
+  </data>
+  <data name="SqlCoverageNoIntrinsics" xml:space="preserve">
+    <value>Yerleşik operatör meta verileri kullanılamıyor; doğrulanmamış yalın yerleşik öğeler dahil edilmedi.</value>
+  </data>
+  <data name="SqlCoveragePartial" xml:space="preserve">
+    <value>Sunucu işlevi meta verileri eksik; doğrulanmamış yerleşik işlevler dahil edilmedi.</value>
+  </data>
+  <data name="SqlCoverageUserRoutinesOnly" xml:space="preserve">
+    <value>Sunucu meta verileri yalnızca kullanıcı tanımlı yordamları kapsıyor; doğrulanmamış yerleşik öğeler dahil edilmedi.</value>
+  </data>
+  <data name="SqlEditorName" xml:space="preserve">
+    <value>SQL deyimi</value>
+  </data>
+  <data name="SqlErrorCount" xml:space="preserve">
+    <value>{count, plural, one {# hata} other {# hata}}</value>
+  </data>
+  <data name="SqlLanguageAvailable" xml:space="preserve">
+    <value>SQL tamamlama ve doğrulama kullanılabilir.</value>
+  </data>
+  <data name="SqlLanguageConnectFirst" xml:space="preserve">
+    <value>SQL tamamlama ve doğrulamayı etkinleştirmek için bir veritabanına bağlanın.</value>
+  </data>
+  <data name="SqlLanguageFailed" xml:space="preserve">
+    <value>Bu bağlantı için SQL tamamlama ve doğrulama kullanılamıyor. Tekrar denemek için yeniden bağlanın.</value>
+  </data>
+  <data name="SqlLanguageKnows" xml:space="preserve">
+    <value>SQL tamamlama ve doğrulama {objects, plural, one {# veritabanı nesnesini} other {# veritabanı nesnesini}} ve {routines, plural, one {# sunucu yordamını} other {# sunucu yordamını}} tanıyor. {coverage}</value>
+  </data>
+  <data name="SqlLanguageKnowsPartial" xml:space="preserve">
+    <value>SQL tamamlama ve doğrulama sınırlı bir katalogdan {objects, plural, one {# veritabanı nesnesini} other {# veritabanı nesnesini}} ve {routines, plural, one {# sunucu yordamını} other {# sunucu yordamını}} tanıyor. {limitation} {coverage}</value>
+  </data>
+  <data name="SqlLanguageLoading" xml:space="preserve">
+    <value>SQL tamamlama için veritabanı kataloğu yükleniyor…</value>
+  </data>
+  <data name="SqlLanguageNotInVersion" xml:space="preserve">
+    <value>SQL tamamlama ve doğrulama, Asura’nın bu sürümünde kullanılamıyor.</value>
+  </data>
+  <data name="SqlLanguageNotInstalled" xml:space="preserve">
+    <value>SQL tamamlama ve doğrulama, Asura’nın bu kopyasıyla yüklü değil.</value>
+  </data>
+  <data name="SqlLanguageUnavailable" xml:space="preserve">
+    <value>SQL tamamlama ve doğrulama kullanılamıyor.</value>
+  </data>
+  <data name="SqlLanguageWorkerRefused" xml:space="preserve">
+    <value>Bu bağlantı için SQL tamamlama ve doğrulama kullanılamıyor.</value>
+  </data>
+  <data name="SqlLanguageWorkerStartFailed" xml:space="preserve">
+    <value>SQL tamamlama ve doğrulama başlatılamadı. Asura kısa süre içinde yeniden deneyecek.</value>
+  </data>
+  <data name="SqlLanguageWorkerStopped" xml:space="preserve">
+    <value>SQL tamamlama ve doğrulama çalışmayı durdurdu. Asura kısa süre içinde bunları yeniden başlatacak.</value>
+  </data>
+  <data name="SqlLanguageWorkerTimedOut" xml:space="preserve">
+    <value>SQL tamamlama ve doğrulamanın yanıt vermesi çok uzun sürdü. Asura kısa süre içinde yeniden deneyecek.</value>
+  </data>
+  <data name="SqlNoteCount" xml:space="preserve">
+    <value>{count, plural, one {# not} other {# not}}</value>
+  </data>
+  <data name="SqlWarningCount" xml:space="preserve">
+    <value>{count, plural, one {# uyarı} other {# uyarı}}</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Veritabanı durumu</value>
+  </data>
+  <data name="StatusConnectedObjects" xml:space="preserve">
+    <value>{count, plural, one {Bağlı · # nesne} other {Bağlı · # nesne}}</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Bağlı değil</value>
+  </data>
+  <data name="StatusWorking" xml:space="preserve">
+    <value>Çalışıyor…</value>
+  </data>
+  <data name="StructureColumnHeader" xml:space="preserve">
+    <value>Sütun</value>
+  </data>
+  <data name="StructureDefaultHeader" xml:space="preserve">
+    <value>Varsayılan</value>
+  </data>
+  <data name="StructureFlagsHeader" xml:space="preserve">
+    <value>Bayraklar</value>
+  </data>
+  <data name="StructureGridName" xml:space="preserve">
+    <value>Veritabanı nesnesi yapısı</value>
+  </data>
+  <data name="StructureKeyHeader" xml:space="preserve">
+    <value>Anahtar</value>
+  </data>
+  <data name="StructureNullableHeader" xml:space="preserve">
+    <value>NULL olabilir</value>
+  </data>
+  <data name="TestCantOpenTunnel" xml:space="preserve">
+    <value>Asura bu test için SSH tünelini açamıyor. Tünel ayarlarını kontrol edip yeniden test edin.</value>
+  </data>
+  <data name="TestCantTestSettings" xml:space="preserve">
+    <value>Asura bağlantıyı bu ayarlarla test edemiyor. Her değeri kontrol edip yeniden test edin.</value>
+  </data>
+  <data name="TestConnectFailed" xml:space="preserve">
+    <value>Asura veritabanına bağlanamadı. Bağlantı ayarlarını kontrol edip yeniden test edin.</value>
+  </data>
+  <data name="TestConnected" xml:space="preserve">
+    <value>Bağlandı</value>
+  </data>
+  <data name="TestFactNoTls" xml:space="preserve">
+    <value>TLS yok</value>
+  </data>
+  <data name="TestFactViaSsh" xml:space="preserve">
+    <value>SSH üzerinden ({name})</value>
+  </data>
+  <data name="TestFileUnavailable" xml:space="preserve">
+    <value>Asura veritabanı dosyasını açamadı. Yolunu ve izinlerini kontrol edip yeniden test edin.</value>
+  </data>
+  <data name="TestHostKeyNotTrusted" xml:space="preserve">
+    <value>Ana bilgisayar anahtarına güvenilmiyor</value>
+  </data>
+  <data name="TestHostKeyUnavailable" xml:space="preserve">
+    <value>Ana bilgisayar anahtarı kullanılamıyor</value>
+  </data>
+  <data name="TestNotTested" xml:space="preserve">
+    <value>Test edilmedi</value>
+  </data>
+  <data name="TestOpening" xml:space="preserve">
+    <value>Bağlantı açılıyor ve sunucu ayrıntıları okunuyor…</value>
+  </data>
+  <data name="TestRefused" xml:space="preserve">
+    <value>Sunucu bağlantıyı reddetti. Kullanıcı adını, parolayı ve veritabanını kontrol edip yeniden test edin.</value>
+  </data>
+  <data name="TestReviewHostKey" xml:space="preserve">
+    <value>SSH ana bilgisayar anahtarını incele</value>
+  </data>
+  <data name="TestSaveWithoutTesting" xml:space="preserve">
+    <value>Test etmeden kaydedebilirsiniz.</value>
+  </data>
+  <data name="TestSecureConnection" xml:space="preserve">
+    <value>Asura güvenli bir bağlantı kuramadı. Sunucunun TLS ayarlarını kontrol edip yeniden test edin.</value>
+  </data>
+  <data name="TestServerTimedOut" xml:space="preserve">
+    <value>Sunucu zamanında yanıt vermedi. Ana bilgisayarı ve portu kontrol edip yeniden test edin.</value>
+  </data>
+  <data name="TestServerUnreachable" xml:space="preserve">
+    <value>Asura sunucuya ulaşamadı. Ana bilgisayarı ve portu kontrol edin, sunucunun çalıştığından emin olun ve yeniden test edin.</value>
+  </data>
+  <data name="TestTesting" xml:space="preserve">
+    <value>Bağlantı test ediliyor</value>
+  </data>
+  <data name="TestUnavailable" xml:space="preserve">
+    <value>Test kullanılamıyor</value>
+  </data>
+  <data name="TestValidating" xml:space="preserve">
+    <value>Bağlantı parametreleri doğrulanıyor…</value>
+  </data>
+  <data name="TestVerifyFingerprint" xml:space="preserve">
+    <value>Bağlanmadan önce parmak izini güvenilir bir kanal üzerinden doğrulayın.</value>
+  </data>
+  <data name="TotalRowsName" xml:space="preserve">
+    <value>Eşleşen toplam veritabanı satırı</value>
+  </data>
+  <data name="TunnelConnectionGone" xml:space="preserve">
+    <value>Tünel için seçilen SSH bağlantısı artık mevcut değil. Başka bir tane seçip yeniden test edin.</value>
+  </data>
+  <data name="TunnelCustom" xml:space="preserve">
+    <value>Özel — yalnızca bu bağlantı</value>
+  </data>
+  <data name="TunnelHostRequired" xml:space="preserve">
+    <value>SSH tüneli için bir ana bilgisayar gerekir.</value>
+  </data>
+  <data name="TunnelMissing" xml:space="preserve">
+    <value>Eksik · {id}</value>
+  </data>
+  <data name="TunnelNoStoredPassword" xml:space="preserve">
+    <value>SSH tünelinde test için kayıtlı bir parola yok. Parolasını girin, bağlantıyı kaydedin ve ardından test edin.</value>
+  </data>
+  <data name="TunnelNone" xml:space="preserve">
+    <value>Tünel yok</value>
+  </data>
+  <data name="TunnelPasswordRequired" xml:space="preserve">
+    <value>SSH tüneli için bir parola girin veya SSH aracısına geçirin.</value>
+  </data>
+  <data name="TunnelPasswordSavedOnSave" xml:space="preserve">
+    <value>Kaydettiğinizde tünel parolası {store} içinde saklanır. Bağlantıyı kaydedip test edin.</value>
+  </data>
+  <data name="TunnelPortOutOfRange" xml:space="preserve">
+    <value>Tünel portu 1 ile 65535 arasında bir sayı olmalıdır.</value>
+  </data>
+  <data name="UnsupportedParameter" xml:space="preserve">
+    <value>{engine}, bağlantı URL’sinin {list} parametresini kullanamıyor. URL’den kaldırın veya bağlantıyı keyword=value çiftleri olarak yazın.</value>
+  </data>
+  <data name="UnsupportedParameterUnnamed" xml:space="preserve">
+    <value>{engine}, bağlantı URL’sinin parametrelerinden birini kullanamıyor. Bağlantıyı keyword=value çiftleri olarak yazın.</value>
+  </data>
+  <data name="UnsupportedParameters" xml:space="preserve">
+    <value>{engine}, bağlantı URL’sinin {list} parametrelerini kullanamıyor. Bunları URL’den kaldırın veya bağlantıyı keyword=value çiftleri olarak yazın.</value>
+  </data>
+  <data name="UnsupportedParametersAndOthers" xml:space="preserve">
+    <value>{engine}, bazı bağlantı URL'si parametrelerini ({list} ve diğerleri) kullanamıyor. Bunları URL'den kaldırın veya bağlantıyı keyword=value çiftleri olarak yazın.</value>
+  </data>
+  <data name="ValueBinaryTooLarge" xml:space="preserve">
+    <value>İkili değer {limit} baytlık boyut sınırını aşıyor.</value>
+  </data>
+  <data name="ValueBinaryTooLargeSized" xml:space="preserve">
+    <value>İkili değer {limit} baytlık boyut sınırını aşıyor ({size} bayt).</value>
+  </data>
+  <data name="ValueTooLargeForEditor" xml:space="preserve">
+    <value>Bu değerin tamamını metin düzenleyicide açmak için yeterli bellek yok. Değerin tamamını bir dosyaya dışa aktarın veya biraz bellek boşaltıp yeniden deneyin.</value>
+  </data>
+</root>

@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>L’action du navigateur a été annulée.</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>Le navigateur n’a pas pu terminer cette action.</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>Le navigateur n’a pas pu terminer cette action. Réessayez.</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>Le navigateur n’a pas terminé cette action à temps. Réessayez.</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>Actions du navigateur</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>Adresse du navigateur</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>Suggestions d’adresse du navigateur</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>Authentification HTTP ajoutée. Le mot de passe est uniquement stocké dans {store}.</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>Authentification HTTP détachée de ce profil.</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>Saisissez un mot de passe avant d’attacher l’authentification HTTP.</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, other {Les mots de passe d’authentification HTTP ne peuvent pas dépasser # octets UTF-8.}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>Le port d’authentification HTTP doit être vide ou compris entre 1 et 65535.</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Asura ne peut pas enregistrer la connexion avec ces valeurs. Vérifiez l’hôte, le port, le domaine (realm) et le nom d’utilisateur, puis enregistrez à nouveau.</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>L’authentification HTTP a été supprimée, mais son mot de passe n’a pas pu être retiré de {store}. Supprimez-le dans Paramètres › Sécurité et secrets.</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>Sélectionnez la route réseau autorisée à utiliser ce mot de passe.</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>Authentification HTTP mise à jour. Les panneaux de navigateur ouverts conservent leur révision de profil épinglée.</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>L’authentification HTTP a été mise à jour, mais le mot de passe précédent n’a pas pu être retiré de {store}. Supprimez-le dans Paramètres › Sécurité et secrets.</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>L’automatisation du navigateur est en pause après une action incertaine ou non autorisée. La page a été conservée ; ouvrez un nouvel onglet pour continuer l’automatisation.</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>Le navigateur n’a pas pu démarrer.</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>L’état du navigateur est indisponible.</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>Le navigateur s’est arrêté.</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>Le profil intégré dispose d’une session de navigateur chiffrée par espace de travail. Les paramètres n’effacent pas les données d’un espace de travail à l’autre.</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>Le profil de navigateur par défaut doit rester activé et ne peut pas utiliser d’identifiants enregistrés.</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>Le profil de navigateur par défaut ne peut pas être supprimé.</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Asura ne fait pas confiance au certificat pour {address}.</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>Certificat rejeté</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>Sélectionnez où enregistrer {fileName}. Le fichier enregistré se trouve en dehors du profil de navigateur chiffré.</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>Choisir l’emplacement de téléchargement</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>Les catégories de données de navigation sélectionnées ont été effacées de cette révision exacte du profil.</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>Fermez les onglets du navigateur utilisant ce profil exact, puis réinitialisez son contenu web enregistré.</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>Les cookies ont été effacés de cette révision exacte du profil de navigateur.</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>L’effacement des données de navigation a été annulé.</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>Les données de navigation enregistrées sont conservées tant que la récupération est en attente. Réessayez la récupération avant de les effacer.</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>L’effacement des données de navigation n’est pas disponible dans cette version d’Asura.</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>L’état chiffré du navigateur pour le profil sélectionné a été supprimé.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Effacer l’historique de navigation</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>Les données de navigation ont été effacées ; l’effacement de l’historique de navigation a été annulé.</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>Les données de navigation ont été effacées, mais Asura n’a pas pu effacer l’historique de navigation. Réessayez de l’effacer.</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>L’authentification HTTP a été effacée de cette révision exacte du profil de navigateur.</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>Cette révision exacte du profil ne contient aucune donnée de navigation.</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>Le navigateur intégré n’a pas confirmé l’effacement des données du profil.</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>Un navigateur ouvert utilise encore une autre révision de ce profil. Fermez-le avant d’effacer les données.</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>L’effacement du profil de navigateur a été annulé.</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>Impossible d’ouvrir le profil de navigateur chiffré pour l’effacer.</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>Le navigateur intégré n’a pas pu effacer cette révision exacte du profil.</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>Fermer la recherche dans la page</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>Fermer la recherche</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Fermer le panneau Navigateur</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Échec de la connexion du navigateur</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>Copier l’adresse de l’image</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>Copier l’adresse du lien</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>Outils de développement</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>Ouvrir l’image dans un nouvel onglet</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>Ouvrir le lien dans un nouveau panneau</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>Les données de navigation enregistrées sont conservées tant que le navigateur est indisponible. Utilisez Réessayer le navigateur pour les récupérer.</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>Outils de développement</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>Les outils de développement sont indisponibles tant que le navigateur n’est pas prêt.</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>Cette page a tenté d’interrompre le navigateur avec une boîte de dialogue.</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>Boîte de dialogue de la page bloquée</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>Ignorer la notification d’événement du navigateur</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>Le document du navigateur a changé après l’autorisation de la navigation.</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>Aucun fichier n’a été enregistré.</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>Téléchargement annulé</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>Le fichier a été enregistré à l’emplacement sélectionné.</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>{fileName} a été enregistré à l’emplacement sélectionné.</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>Téléchargement terminé</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>Progression du téléchargement</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>Reçu : {received}.</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>Reçu : {received} sur {total}.</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>Téléchargement de {fileName}</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>Les données de session durables du navigateur sont chiffrées entre les exécutions de l’application.</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>Le moteur de navigateur intégré a échoué.</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>Saisissez une adresse HTTP ou HTTPS complète, par exemple https://example.com.</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>Notification d’événement du navigateur</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>Vidéos</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>Rechercher dans la page</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>Rechercher dans la page</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number} sur {count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Aucun résultat</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>Nombre de résultats de recherche</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Recherche…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>Rechercher du texte dans la page</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>Page suivante</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>Revenir à la page précédente</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>Aller à la page suivante</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Asura n’a pas pu effacer l’historique de navigation. Réessayez.</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>Il n’y a aucune entrée suivante dans l’historique du navigateur.</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>Il n’y a aucune entrée précédente dans l’historique du navigateur.</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>L’historique de navigation est indisponible pour le moment. Les pages que vous visitez n’y sont pas enregistrées.</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>L’historique de navigation est indisponible pour le moment. Réessayez.</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>Le navigateur ne peut pas naviguer tant que son moteur de rendu natif n’est pas prêt.</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>Le navigateur n’a pas signalé l’adresse de premier niveau terminée.</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>Le navigateur a déjà une navigation de premier niveau en cours.</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>La page a été bloquée car son certificat n’est pas digne de confiance.</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>Le navigateur n’a pas pu charger la page demandée.</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>La page est indisponible car le réseau est inaccessible.</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>Le navigateur a bloqué une navigation de premier niveau en dehors de la politique de destinations approuvées.</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>La page a mis trop de temps à répondre.</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>Le navigateur a bloqué une adresse de premier niveau non prise en charge.</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>Résultat de recherche suivant</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>Résultat suivant</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>Aucune donnée web enregistrée ou active pour ce profil.</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>Ouvrir les outils de développement du navigateur</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>Ouvrir la page actuelle dans le navigateur système</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>Ouvrir dans le navigateur système pour se connecter</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>L’opération du navigateur a été annulée.</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>Rechercher dans la page…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>Ouvrir dans le navigateur système</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>La page s’est arrêtée de manière inattendue et a été redémarrée. Les cookies et les données de site enregistrées sont conservés, mais les saisies de formulaire non enregistrées et le reste de l’état de la page ont été perdus.</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>Page redémarrée</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>Le navigateur n’a pas pu redémarrer la page. L’état non enregistré de la page a été perdu.</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>Page arrêtée</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>Ce panneau de navigateur s’est fermé. Ouvrez un nouveau panneau de navigateur, puis réessayez.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Navigateur : {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>une autorisation du navigateur</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>la caméra</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>le presse-papiers</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin} a demandé à utiliser {permissions}. Asura ne l’a pas autorisé.</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>Autorisation refusée</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>un appareil connecté</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>des fichiers sur cet ordinateur</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>votre position</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>le microphone</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>les notifications</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>une autre fonctionnalité du navigateur</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>l’enregistrement d’écran</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>le stockage du site</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>Session chiffrée, restaurée entre les exécutions</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>Session privée, supprimée à la fermeture du panneau</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>Politique non prise en charge</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>Profil : {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>Profil de navigateur épinglé</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>Fermer le pop-up</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>Pop-up · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>Résultat de recherche précédent</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>Résultat précédent</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>Chaque panneau privé utilise sa propre session en mémoire. Fermez le panneau pour effacer ses cookies, son cache et ses données de site.</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>Profil de navigateur privé créé. Sa session est supprimée à la fermeture de son panneau.</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>Le processus du navigateur intégré s’est arrêté de manière inattendue.</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>Session chiffrée restaurée entre les exécutions</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>Privé pour ce nouveau panneau de navigateur</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>Politique de navigateur non prise en charge</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>Profil de navigateur créé. Sa session sera restaurée depuis le stockage chiffré.</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, one {# session de navigateur ouverte} other {# sessions de navigateur ouvertes}}, {panels, plural, one {# panneau l’utilisant} other {# panneaux l’utilisant}}, {bytes, plural, one {# octet chiffré enregistré} other {# octets chiffrés enregistrés}} entre les exécutions.</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>Métadonnées du profil de navigateur supprimées. Les panneaux ouverts conservent leur révision épinglée jusqu’à leur fermeture.</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>Le profil de navigateur a été supprimé, mais son ancien mot de passe n’a pas pu être retiré de {store}. Supprimez-le dans Paramètres › Sécurité et secrets.</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>Profil de navigateur désactivé. Les panneaux ouverts conservent leur révision épinglée.</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>Profil de navigateur activé pour les nouveaux panneaux.</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>Ce profil de navigateur n’existe plus.</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · Espace de travail isolé</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, other {Saisissez un nom de profil d’au plus # caractères sans saut de ligne, puis recréez-le.}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>Le profil de navigateur « {name} » est désactivé. Activez-le ou choisissez un autre profil, puis rouvrez ce panneau.</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>Le profil de navigateur sélectionné n’existe plus. Choisissez un autre profil dans les paramètres du navigateur, puis rouvrez ce panneau.</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>Le moteur de rendu du navigateur intégré récupère à partir d’un instantané de document ayant expiré.</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>Le navigateur ne peut pas actualiser tant que son moteur de rendu natif n’est pas prêt.</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>Actualiser la page</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>Actualiser la page</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>Actualiser</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>Le moteur de rendu du navigateur est détaché.</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>Le moteur de rendu du navigateur a échoué.</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>Redémarrer Asura</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>Nouvelle tentative…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Direct</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>Réseau de l’espace de travail · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>Exécuter l’action de récupération du navigateur</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>L’assistant de bac à sable du navigateur n’est pas configuré et ce système n’autorise pas les espaces de noms utilisateur sans privilèges. Rendez {path} propriété de root avec le mode 4755, ou autorisez les espaces de noms utilisateur pour Asura ; la section Linux du README explique les deux méthodes.</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>Le navigateur nécessite des espaces de noms utilisateur sans privilèges, ce que ce système n’autorise pas. Installez plutôt le paquet .deb ou .rpm, ou autorisez les espaces de noms utilisateur pour Asura ; la section Linux du README explique les deux méthodes.</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>Le navigateur ne peut pas s’exécuter lorsque Asura fonctionne en tant que root. Démarrez Asura avec un utilisateur standard.</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>La session du navigateur est fermée.</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>État de la session du navigateur</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>Séparé par espace de travail</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>Les anciens panneaux par défaut conservent une session de navigateur chiffrée distincte pour chaque espace de travail.</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>Partagé entre les espaces de travail</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>Les anciens panneaux par défaut partagent une même session de navigateur chiffrée.</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>Ce navigateur ne peut pas utiliser de proxy SOCKS. Choisissez une autre route.</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Asura n’a pas pu démarrer le navigateur sur cette connexion. Réessayez ou choisissez une autre connexion dans le menu de connexion.</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>Le navigateur n’a pas démarré à temps. Réessayez ou choisissez une autre connexion dans le menu de connexion.</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>Démarrage du navigateur…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>Le navigateur est en cours de fermeture.</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>Le navigateur n’a pas pu démarrer.</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>Le navigateur n’a pas pu démarrer. Vous pouvez utiliser les autres outils et redémarrer Asura pour réessayer d’utiliser le navigateur.</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>Échec du démarrage du navigateur</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>La récupération du profil du navigateur n’est pas terminée.</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>Les données enregistrées du navigateur sont indisponibles.</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>Les sessions de navigateur enregistrées doivent être récupérées. Réessayez d’ouvrir le navigateur une fois l’ouverture de cet espace de travail terminée.</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>Le navigateur est en cours de démarrage. Essayez de rouvrir ce panneau.</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>Le navigateur est toujours indisponible. Vous pouvez utiliser les autres outils et réessayer.</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>Le navigateur est indisponible. Vous pouvez utiliser les autres outils et réessayer après avoir vérifié l’espace disque disponible.</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>Impossible de restaurer les données enregistrées des sites web. Vous devrez peut-être vous reconnecter.</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>Bloqué</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>Échec</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>Hors ligne</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>Processus arrêté</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Démarrage en cours</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Arrêté</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>Délai expiré</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>En attente</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>Arrêter le chargement de la page</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>Arrêter le chargement</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>Le navigateur ne peut pas s’arrêter avant que son moteur de rendu natif ne soit prêt.</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>La surface du navigateur intégré a été libérée avant la fin de la navigation.</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>Contenu Chromium intégré pour le panneau de navigateur actif.</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>Impossible d’ouvrir le navigateur système.</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>Accédez à une page HTTP ou HTTPS dans ce panneau avant de l’ouvrir dans le navigateur système.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Navigateur indisponible</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>En attente du démarrage du navigateur…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>Contenu web de ce panneau de navigateur.</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>Navigateur web</value>
+  </data>
+</root>

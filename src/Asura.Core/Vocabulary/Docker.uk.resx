@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BlockIo" xml:space="preserve">
+    <value>Блоковий ввід/вивід</value>
+  </data>
+  <data name="ChooseViewTooltip" xml:space="preserve">
+    <value>Вибрати подання</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Закрити панель Docker</value>
+  </data>
+  <data name="CollapseStack" xml:space="preserve">
+    <value>Згорнути {name}</value>
+  </data>
+  <data name="ConnectionLabel" xml:space="preserve">
+    <value>Підключення · {name}</value>
+  </data>
+  <data name="ConnectionLocal" xml:space="preserve">
+    <value>Локальне</value>
+  </data>
+  <data name="ContainerActionDone" xml:space="preserve">
+    <value>{action, select, start {Контейнер запущено} stop {Контейнер зупинено} restart {Контейнер перезапущено} pause {Контейнер призупинено} resume {Контейнер відновлено} other {Контейнер оновлено}}</value>
+  </data>
+  <data name="ContainerActionFailed" xml:space="preserve">
+    <value>{action, select, start {Не вдалося запустити контейнер} stop {Не вдалося зупинити контейнер} restart {Не вдалося перезапустити контейнер} pause {Не вдалося призупинити контейнер} resume {Не вдалося відновити контейнер} other {Не вдалося оновити контейнер}}</value>
+  </data>
+  <data name="ContainersNavName" xml:space="preserve">
+    <value>Контейнери, {count, number}</value>
+  </data>
+  <data name="ContainersSection" xml:space="preserve">
+    <value>Контейнери</value>
+  </data>
+  <data name="DownloadLogs" xml:space="preserve">
+    <value>Завантажити всі журнали контейнера</value>
+  </data>
+  <data name="DownloadLogsNoSelection" xml:space="preserve">
+    <value>Виберіть контейнер перед завантаженням журналів.</value>
+  </data>
+  <data name="EmptySectionBody" xml:space="preserve">
+    <value>Виберіть інший тип ресурсу або оновіть рушій.</value>
+  </data>
+  <data name="EmptySectionHeading" xml:space="preserve">
+    <value>У цьому розділі немає ресурсів</value>
+  </data>
+  <data name="EngineCanceled" xml:space="preserve">
+    <value>Операцію Docker скасовано.</value>
+  </data>
+  <data name="EngineCommandFailed" xml:space="preserve">
+    <value>Docker не вдалося завершити цю операцію.</value>
+  </data>
+  <data name="EngineConnectFailed" xml:space="preserve">
+    <value>Asura не вдалося підключитися до цієї цілі.</value>
+  </data>
+  <data name="EngineConnectedStatus" xml:space="preserve">
+    <value>Рушій Docker підключено · {name}</value>
+  </data>
+  <data name="EngineConnectingStatus" xml:space="preserve">
+    <value>Підключення до рушія Docker · {name}</value>
+  </data>
+  <data name="EngineConnectionUnsupported" xml:space="preserve">
+    <value>Панелі Docker підтримують локальні та SSH-підключення.</value>
+  </data>
+  <data name="EngineFileProbeInvalid" xml:space="preserve">
+    <value>Перевірка файлової системи контейнера повернула некоректну відповідь.</value>
+  </data>
+  <data name="EngineHeading" xml:space="preserve">
+    <value>Рушій</value>
+  </data>
+  <data name="EngineLogSliceTooLarge" xml:space="preserve">
+    <value>Вибраний фрагмент журналу перевищує ліміт відображення в 16 МБ. Уточніть пошуковий запит або завантажте повний журнал.</value>
+  </data>
+  <data name="EngineNetworkNoFilesystem" xml:space="preserve">
+    <value>Мережі Docker не мають файлової системи.</value>
+  </data>
+  <data name="EngineNoBrowseShell" xml:space="preserve">
+    <value>У цьому ресурсі Docker немає підтримуваної оболонки POSIX для базового перегляду файлової системи.</value>
+  </data>
+  <data name="EngineNoShell" xml:space="preserve">
+    <value>У контейнері немає жодної з підтримуваних інтерактивних оболонок: {shells}.</value>
+  </data>
+  <data name="EngineNotConnectedStatus" xml:space="preserve">
+    <value>Рушій Docker не підключено · {name}</value>
+  </data>
+  <data name="EngineOutputTooLarge" xml:space="preserve">
+    <value>Docker повернув понад {megabytes} МБ даних.</value>
+  </data>
+  <data name="EnginePlatformUnknown" xml:space="preserve">
+    <value>Рушій Docker</value>
+  </data>
+  <data name="EngineResponseUnreadable" xml:space="preserve">
+    <value>Docker повернув відповідь, яку Asura не вдалося прочитати.</value>
+  </data>
+  <data name="EngineRunningStatus" xml:space="preserve">
+    <value>{count, number} запущено · Docker {version}</value>
+  </data>
+  <data name="EngineRuntimeUnavailable" xml:space="preserve">
+    <value>У цьому середовищі не встановлено Docker або не запущено його демон. Установіть або запустіть Docker і повторіть спробу.</value>
+  </data>
+  <data name="EngineTimedOut" xml:space="preserve">
+    <value>Docker не відповів до завершення часу очікування операції.</value>
+  </data>
+  <data name="EngineUnavailableStatus" xml:space="preserve">
+    <value>Рушій Docker недоступний · {name}</value>
+  </data>
+  <data name="EngineVersionLabel" xml:space="preserve">
+    <value>Docker {version}</value>
+  </data>
+  <data name="EngineVolumeNeedsImage" xml:space="preserve">
+    <value>Для перегляду тому потрібен локальний образ Docker, щоб змонтувати його. Завантажте або зберіть образ і повторіть спробу.</value>
+  </data>
+  <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
+    <value>Для перегляду тому потрібен локальний образ із підтримуваною оболонкою POSIX.</value>
+  </data>
+  <data name="ExpandStack" xml:space="preserve">
+    <value>Розгорнути {name}</value>
+  </data>
+  <data name="FilesBrowserTitle" xml:space="preserve">
+    <value>Файли {name}</value>
+  </data>
+  <data name="FilesContinuationInvalid" xml:space="preserve">
+    <value>Токен продовження для файлів Docker недійсний.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Це розташування не належить вибраному ресурсу Docker.</value>
+  </data>
+  <data name="FilesNeedResume" xml:space="preserve">
+    <value>Відновіть контейнер, щоб переглядати його файли</value>
+  </data>
+  <data name="FilesNeedStart" xml:space="preserve">
+    <value>Запустіть контейнер, щоб переглядати його файли</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Перегляд ресурсів Docker доступний лише для читання.</value>
+  </data>
+  <data name="FilesView" xml:space="preserve">
+    <value>Файли</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Стежити</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Стежити за журналами контейнера</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Показувати нові рядки журналу в міру їх надходження</value>
+  </data>
+  <data name="ImagesNavName" xml:space="preserve">
+    <value>Образи, {count, number}</value>
+  </data>
+  <data name="ImagesSection" xml:space="preserve">
+    <value>Образи</value>
+  </data>
+  <data name="InfoView" xml:space="preserve">
+    <value>Інформація</value>
+  </data>
+  <data name="InlineShellMessage" xml:space="preserve">
+    <value>Ця оболонка залишається на панелі Docker. Щоб тримати її поруч з іншою роботою, скористайтеся кнопкою «Відкрити оболонку в новій вкладці» на панелі інструментів.</value>
+  </data>
+  <data name="InspectCommand" xml:space="preserve">
+    <value>Команда</value>
+  </data>
+  <data name="InspectCreated" xml:space="preserve">
+    <value>Створено</value>
+  </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>Драйвер</value>
+  </data>
+  <data name="InspectEntrypoint" xml:space="preserve">
+    <value>Точка входу</value>
+  </data>
+  <data name="InspectFailedTitle" xml:space="preserve">
+    <value>Не вдалося інспектувати ресурс</value>
+  </data>
+  <data name="InspectHostName" xml:space="preserve">
+    <value>Ім’я хоста</value>
+  </data>
+  <data name="InspectId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="InspectImage" xml:space="preserve">
+    <value>Образ</value>
+  </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>Внутрішня</value>
+  </data>
+  <data name="InspectIpAddress" xml:space="preserve">
+    <value>IP-адреса</value>
+  </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>Мітки</value>
+  </data>
+  <data name="InspectMountPoint" xml:space="preserve">
+    <value>Точка монтування</value>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>Назва</value>
+  </data>
+  <data name="InspectNetworkMode" xml:space="preserve">
+    <value>Режим мережі</value>
+  </data>
+  <data name="InspectOs" xml:space="preserve">
+    <value>ОС</value>
+  </data>
+  <data name="InspectRunning" xml:space="preserve">
+    <value>Працює</value>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>Область дії</value>
+  </data>
+  <data name="InspectStarted" xml:space="preserve">
+    <value>Запущено</value>
+  </data>
+  <data name="InspectState" xml:space="preserve">
+    <value>Стан</value>
+  </data>
+  <data name="InspectSubnets" xml:space="preserve">
+    <value>Підмережі</value>
+  </data>
+  <data name="InspectTimeNeverSet" xml:space="preserve">
+    <value>Ніколи</value>
+  </data>
+  <data name="InspectWorkingDirectory" xml:space="preserve">
+    <value>Робочий каталог</value>
+  </data>
+  <data name="InstallDocker" xml:space="preserve">
+    <value>Установити Docker</value>
+  </data>
+  <data name="InstallGuideName" xml:space="preserve">
+    <value>Відкрити посібник із встановлення Docker</value>
+  </data>
+  <data name="LoadedRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Немає завантажених рядків} one {# завантажений рядок} few {# завантажені рядки} many {# завантажених рядків} other {# завантажених рядків}}</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Завантаження ресурсів Docker</value>
+  </data>
+  <data name="LogFileTypeName" xml:space="preserve">
+    <value>Журнали контейнера</value>
+  </data>
+  <data name="LogSearchContextLabel" xml:space="preserve">
+    <value>Контекст</value>
+  </data>
+  <data name="LogSearchContextName" xml:space="preserve">
+    <value>Рядки контексту пошуку</value>
+  </data>
+  <data name="LogSearchTooltip" xml:space="preserve">
+    <value>Пошук у журналах цього контейнера на хості Docker. Натисніть Return для пошуку.</value>
+  </data>
+  <data name="LogSearchWatermark" xml:space="preserve">
+    <value>Пошук у журналах цього контейнера</value>
+  </data>
+  <data name="LogsErrorTitle" xml:space="preserve">
+    <value>Журнали Docker</value>
+  </data>
+  <data name="LogsView" xml:space="preserve">
+    <value>Журнали</value>
+  </data>
+  <data name="MatchingRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Немає відповідних рядків} one {# відповідний рядок} few {# відповідні рядки} many {# відповідних рядків} other {# відповідних рядків}}</value>
+  </data>
+  <data name="NetworkIo" xml:space="preserve">
+    <value>Мережевий ввід/вивід</value>
+  </data>
+  <data name="NetworksNavName" xml:space="preserve">
+    <value>Мережі, {count, number}</value>
+  </data>
+  <data name="NetworksSection" xml:space="preserve">
+    <value>Мережі</value>
+  </data>
+  <data name="NoLogRowsBody" xml:space="preserve">
+    <value>У цього контейнера немає журналів для поточного подання.</value>
+  </data>
+  <data name="NoLogRowsHeading" xml:space="preserve">
+    <value>Немає рядків журналу</value>
+  </data>
+  <data name="OpenShellInNewTab" xml:space="preserve">
+    <value>Відкрити оболонку в новій вкладці</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Панель Docker</value>
+  </data>
+  <data name="PauseContainer" xml:space="preserve">
+    <value>Призупинити контейнер</value>
+  </data>
+  <data name="PauseStackName" xml:space="preserve">
+    <value>Призупинити {stack}</value>
+  </data>
+  <data name="PauseStackTooltip" xml:space="preserve">
+    <value>Призупинити запущені контейнери в {stack}</value>
+  </data>
+  <data name="ReadingResourcesBody" xml:space="preserve">
+    <value>Docker працює однаково на цьому комп’ютері та через збережене SSH-підключення.</value>
+  </data>
+  <data name="ReadingResourcesHeading" xml:space="preserve">
+    <value>Зчитування ресурсів Docker…</value>
+  </data>
+  <data name="RefreshResources" xml:space="preserve">
+    <value>Оновити ресурси Docker</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Немає ресурсів} one {# ресурс} few {# ресурси} many {# ресурсів} other {# ресурсів}}</value>
+  </data>
+  <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
+    <value>{count, plural, =0 {Немає ресурсів} one {# ресурс} few {# ресурси} many {# ресурсів} other {# ресурсів}} · Завантаження розмірів…</value>
+  </data>
+  <data name="ResourceTypesName" xml:space="preserve">
+    <value>Типи ресурсів Docker</value>
+  </data>
+  <data name="ResourceViewName" xml:space="preserve">
+    <value>Подання ресурсу</value>
+  </data>
+  <data name="RestartContainer" xml:space="preserve">
+    <value>Перезапустити контейнер</value>
+  </data>
+  <data name="RestartStackName" xml:space="preserve">
+    <value>Перезапустити {stack}</value>
+  </data>
+  <data name="RestartStackTooltip" xml:space="preserve">
+    <value>Перезапустити запущені контейнери в {stack}</value>
+  </data>
+  <data name="ResumeContainer" xml:space="preserve">
+    <value>Відновити контейнер</value>
+  </data>
+  <data name="ResumeStackName" xml:space="preserve">
+    <value>Відновити {stack}</value>
+  </data>
+  <data name="ResumeStackTooltip" xml:space="preserve">
+    <value>Відновити призупинені контейнери в {stack}</value>
+  </data>
+  <data name="RunningContainerCount" xml:space="preserve">
+    <value>{count, number} запущено</value>
+  </data>
+  <data name="SaveLogsDialogTitle" xml:space="preserve">
+    <value>Зберегти журнали контейнера</value>
+  </data>
+  <data name="SectionListName" xml:space="preserve">
+    <value>{section, select, Containers {Контейнери Docker} Images {Образи Docker} Volumes {Томи Docker} Networks {Мережі Docker} other {Docker}}</value>
+  </data>
+  <data name="ShellFindingMessage" xml:space="preserve">
+    <value>Перевірка типових шляхів до інтерактивних оболонок усередині цього контейнера.</value>
+  </data>
+  <data name="ShellFindingTitle" xml:space="preserve">
+    <value>Пошук оболонки контейнера…</value>
+  </data>
+  <data name="ShellNeedsResume" xml:space="preserve">
+    <value>Відновіть контейнер, щоб відкрити оболонку</value>
+  </data>
+  <data name="ShellNeedsStart" xml:space="preserve">
+    <value>Запустіть контейнер, щоб відкрити оболонку</value>
+  </data>
+  <data name="ShellNotFoundTitle" xml:space="preserve">
+    <value>Інтерактивну оболонку не знайдено</value>
+  </data>
+  <data name="ShellNotRunningMessage" xml:space="preserve">
+    <value>Запустіть цей контейнер, щоб відкрити в ньому оболонку.</value>
+  </data>
+  <data name="ShellNotRunningTitle" xml:space="preserve">
+    <value>Контейнер не запущено</value>
+  </data>
+  <data name="ShellOpeningTitle" xml:space="preserve">
+    <value>Відкриття оболонки контейнера…</value>
+  </data>
+  <data name="ShellUnavailableTitle" xml:space="preserve">
+    <value>Оболонка контейнера недоступна</value>
+  </data>
+  <data name="ShellView" xml:space="preserve">
+    <value>Оболонка</value>
+  </data>
+  <data name="StackActionDone" xml:space="preserve">
+    <value>{action, select, start {{stack} запущено · {count, plural, one {# контейнер} few {# контейнери} many {# контейнерів} other {# контейнерів}}} stop {{stack} зупинено · {count, plural, one {# контейнер} few {# контейнери} many {# контейнерів} other {# контейнерів}}} restart {{stack} перезапущено · {count, plural, one {# контейнер} few {# контейнери} many {# контейнерів} other {# контейнерів}}} pause {{stack} призупинено · {count, plural, one {# контейнер} few {# контейнери} many {# контейнерів} other {# контейнерів}}} resume {{stack} відновлено · {count, plural, one {# контейнер} few {# контейнери} many {# контейнерів} other {# контейнерів}}} other {{stack} оновлено · {count, plural, one {# контейнер} few {# контейнери} many {# контейнерів} other {# контейнерів}}}}</value>
+  </data>
+  <data name="StackActionFailed" xml:space="preserve">
+    <value>{action, select, start {Не вдалося запустити всі контейнери в {stack}} stop {Не вдалося зупинити всі контейнери в {stack}} restart {Не вдалося перезапустити всі контейнери в {stack}} pause {Не вдалося призупинити всі контейнери в {stack}} resume {Не вдалося відновити всі контейнери в {stack}} other {Не вдалося оновити всі контейнери в {stack}}}</value>
+  </data>
+  <data name="StackRunningSummary" xml:space="preserve">
+    <value>{running, number}/{count, number} запущено</value>
+  </data>
+  <data name="StackStandaloneContainers" xml:space="preserve">
+    <value>Окремі контейнери</value>
+  </data>
+  <data name="StackStoppedSummary" xml:space="preserve">
+    <value>{count, number} зупинено</value>
+  </data>
+  <data name="StartContainer" xml:space="preserve">
+    <value>Запустити контейнер</value>
+  </data>
+  <data name="StartStackName" xml:space="preserve">
+    <value>Запустити {stack}</value>
+  </data>
+  <data name="StartStackTooltip" xml:space="preserve">
+    <value>Запустити всі контейнери в {stack}</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Підключення до Docker…</value>
+  </data>
+  <data name="StatusRetryAvailable" xml:space="preserve">
+    <value>Доступна повторна спроба</value>
+  </data>
+  <data name="StopContainer" xml:space="preserve">
+    <value>Зупинити контейнер</value>
+  </data>
+  <data name="StopStackName" xml:space="preserve">
+    <value>Зупинити {stack}</value>
+  </data>
+  <data name="StopStackTooltip" xml:space="preserve">
+    <value>Зупинити всі контейнери в {stack}</value>
+  </data>
+  <data name="UnavailableBody" xml:space="preserve">
+    <value>Натисніть «Повторити», щоб перевірити ще раз.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Ресурси Docker недоступні</value>
+  </data>
+  <data name="UnavailableTitle" xml:space="preserve">
+    <value>Docker недоступний</value>
+  </data>
+  <data name="VolumesNavName" xml:space="preserve">
+    <value>Томи, {count, number}</value>
+  </data>
+  <data name="VolumesSection" xml:space="preserve">
+    <value>Томи</value>
+  </data>
+</root>

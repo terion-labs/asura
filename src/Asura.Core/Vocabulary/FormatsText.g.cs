@@ -10,8 +10,8 @@ public static partial class FormatsText
 {
     private static readonly MessageCatalog Catalog = new("Asura.Core.Vocabulary.Formats", typeof(FormatsText).Assembly);
 
-    /// <summary>{value, select, 1 {1 core} other {{cores} cores}}</summary>
-    public static string CpuCores(string value, string cores) => Catalog.Format(nameof(CpuCores), MessageArgument.Of(value), MessageArgument.Of(cores));
+    /// <summary>{category, select, one {{cores} core} other {{cores} cores}}</summary>
+    public static string CpuCores(string category, string cores) => Catalog.Format(nameof(CpuCores), MessageArgument.Of(category), MessageArgument.Of(cores));
 
     /// <summary>{days} d {hours} hr</summary>
     public static string DurationAbbreviatedDaysHours(string days, string hours) => Catalog.Format(nameof(DurationAbbreviatedDaysHours), MessageArgument.Of(days), MessageArgument.Of(hours));

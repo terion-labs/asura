@@ -13,8 +13,8 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="CpuCores" xml:space="preserve">
-    <value>{value, select, 1 {1 core} other {{cores} cores}}</value>
-    <comment>An amount of processor time in CPU cores, such as 0.25 cores. {value} and {cores} are the same number, already written for the region; keep the branch key 1 as it is.</comment>
+    <value>{category, select, one {{cores} core} other {{cores} cores}}</value>
+    <comment>An amount of processor time in CPU cores, such as 0.25 cores or 2 cores. {category} is the CLDR plural category keyword (one, few, many, other) and {cores} is the formatted number; keep the category keys as CLDR keywords.</comment>
   </data>
   <data name="DurationAbbreviatedDaysHours" xml:space="preserve">
     <value>{days} d {hours} hr</value>

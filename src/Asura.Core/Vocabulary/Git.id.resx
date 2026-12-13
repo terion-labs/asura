@@ -1,0 +1,3154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AbortOperationConfirm" xml:space="preserve">
+    <value>Batalkan Operasi</value>
+  </data>
+  <data name="AbortOperationDetail" xml:space="preserve">
+    <value>Git akan memulihkan kondisi sebelum operasi ini. Suntingan penyelesaian konflik mungkin hilang.</value>
+  </data>
+  <data name="AbortOperationHeading" xml:space="preserve">
+    <value>{kind, select, Merge {Batalkan Merge?} Rebase {Batalkan Rebase?} CherryPick {Batalkan Cherry-Pick?} Revert {Batalkan Revert?} Bisect {Batalkan Bisect?} other {Batalkan Operasi?}}</value>
+  </data>
+  <data name="ActivityFailureOutcome" xml:space="preserve">
+    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+  </data>
+  <data name="ActivityLogEmpty" xml:space="preserve">
+    <value>Belum ada operasi di panel ini.</value>
+  </data>
+  <data name="ActivityLogTitle" xml:space="preserve">
+    <value>Aktivitas Git</value>
+  </data>
+  <data name="ActivityRefreshed" xml:space="preserve">
+    <value>Status repositori diperbarui.</value>
+  </data>
+  <data name="ActivitySucceeded" xml:space="preserve">
+    <value>Berhasil</value>
+  </data>
+  <data name="AddRemoteAction" xml:space="preserve">
+    <value>Tambah Remote</value>
+  </data>
+  <data name="AddRemoteTitle" xml:space="preserve">
+    <value>Tambah Remote</value>
+  </data>
+  <data name="AddWorktreeAction" xml:space="preserve">
+    <value>Tambah Worktree</value>
+  </data>
+  <data name="AddWorktreeDetail" xml:space="preserve">
+    <value>Git membuat worktree tertaut di jalur ini dan melakukan check out revisi awal di sana.</value>
+  </data>
+  <data name="AddWorktreeTitle" xml:space="preserve">
+    <value>Tambah Worktree</value>
+  </data>
+  <data name="AuthorEmailField" xml:space="preserve">
+    <value>Email penulis</value>
+  </data>
+  <data name="AuthorNameField" xml:space="preserve">
+    <value>Nama penulis</value>
+  </data>
+  <data name="BaseRevisionField" xml:space="preserve">
+    <value>Revisi dasar</value>
+  </data>
+  <data name="BisectBadRevisionField" xml:space="preserve">
+    <value>Revisi bermasalah yang diketahui</value>
+  </data>
+  <data name="BisectCandidate" xml:space="preserve">
+    <value>Kandidat bisect: {sha}</value>
+  </data>
+  <data name="BisectFirstBad" xml:space="preserve">
+    <value>Bisect menemukan commit bermasalah pertama: {sha}</value>
+  </data>
+  <data name="BisectGoodRevisionField" xml:space="preserve">
+    <value>Revisi baik yang diketahui</value>
+  </data>
+  <data name="BranchNameField" xml:space="preserve">
+    <value>Nama branch</value>
+  </data>
+  <data name="ChangeAccessibleSummary" xml:space="preserve">
+    <value>{kind, select, Modified {Diubah {path}} Added {Ditambahkan {path}} Deleted {Dihapus {path}} Renamed {Diganti nama {path}} Copied {Disalin {path}} TypeChanged {Tipe berubah {path}} Untracked {Belum dilacak {path}} Conflicted {Konflik {path}} other {Berubah {path}}}</value>
+  </data>
+  <data name="ChangeCount" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada perubahan} other {# perubahan}}</value>
+  </data>
+  <data name="ChangeKindAdded" xml:space="preserve">
+    <value>Ditambahkan</value>
+  </data>
+  <data name="ChangeKindChanged" xml:space="preserve">
+    <value>Berubah</value>
+  </data>
+  <data name="ChangeKindConflicted" xml:space="preserve">
+    <value>Konflik</value>
+  </data>
+  <data name="ChangeKindCopied" xml:space="preserve">
+    <value>Disalin</value>
+  </data>
+  <data name="ChangeKindDeleted" xml:space="preserve">
+    <value>Dihapus</value>
+  </data>
+  <data name="ChangeKindModified" xml:space="preserve">
+    <value>Diubah</value>
+  </data>
+  <data name="ChangeKindRenamed" xml:space="preserve">
+    <value>Diganti nama</value>
+  </data>
+  <data name="ChangeKindTypeChanged" xml:space="preserve">
+    <value>Tipe berubah</value>
+  </data>
+  <data name="ChangeKindUntracked" xml:space="preserve">
+    <value>Belum dilacak</value>
+  </data>
+  <data name="ChangeOriginDetail" xml:space="preserve">
+    <value>dari {path}</value>
+  </data>
+  <data name="CheckoutWorktreeAction" xml:space="preserve">
+    <value>Buat Worktree</value>
+  </data>
+  <data name="CheckoutWorktreeDescription" xml:space="preserve">
+    <value>“{branch}” di-check out ke worktree tertaut baru di jalur ini.</value>
+  </data>
+  <data name="CheckoutWorktreeTitle" xml:space="preserve">
+    <value>Check Out sebagai Worktree</value>
+  </data>
+  <data name="ClientAuthenticationFailed" xml:space="preserve">
+    <value>Git tidak dapat menyelesaikan operasi terautentikasi. Periksa kredensial dan akses repositori Anda.</value>
+  </data>
+  <data name="ClientCanceled" xml:space="preserve">
+    <value>Operasi dibatalkan.</value>
+  </data>
+  <data name="ClientComparisonCommitInvalid" xml:space="preserve">
+    <value>Git mengembalikan commit pembanding yang tidak valid.</value>
+  </data>
+  <data name="ClientConflictChanged" xml:space="preserve">
+    <value>Konflik berubah setelah penyelesai dibuka. Buka kembali sebelum menyimpan penyelesaian.</value>
+  </data>
+  <data name="ClientConflictResolved" xml:space="preserve">
+    <value>File ini tidak lagi memiliki konflik yang belum diselesaikan.</value>
+  </data>
+  <data name="ClientConflictTooLarge" xml:space="preserve">
+    <value>Penyelesaian ini melebihi batas konten yang dapat diedit sebesar 1 MiB. Gunakan alat merge eksternal.</value>
+  </data>
+  <data name="ClientConflictUnreadable" xml:space="preserve">
+    <value>Tidak dapat membaca entri indeks konflik.</value>
+  </data>
+  <data name="ClientConnectionFailed" xml:space="preserve">
+    <value>Koneksi gagal.</value>
+  </data>
+  <data name="ClientCredentialsNotSaved" xml:space="preserve">
+    <value>Operasi Git berhasil, tetapi kredensial tidak dapat disimpan.</value>
+  </data>
+  <data name="ClientExitCode" xml:space="preserve">
+    <value>Git keluar dengan kode {code}.</value>
+  </data>
+  <data name="ClientFlowFinishPending" xml:space="preserve">
+    <value>Penyelesaian Git Flow lain masih tertunda di worktree ini. Lanjutkan penyelesaian tersebut atau buang rencana penyelesaiannya terlebih dahulu.</value>
+  </data>
+  <data name="ClientFlowFinishStopped" xml:space="preserve">
+    <value>Penyelesaian Git Flow berhenti setelah {count, plural, other {# langkah selesai}}. Lanjutkan penyelesaian yang sama setelah masalah teratasi. {reason}</value>
+  </data>
+  <data name="ClientFlowPlanInvalid" xml:space="preserve">
+    <value>Rencana penyelesaian Git Flow yang tersimpan tidak valid.</value>
+  </data>
+  <data name="ClientFlowPlanUnreadable" xml:space="preserve">
+    <value>Tidak dapat membaca rencana penyelesaian Git Flow yang tersimpan.</value>
+  </data>
+  <data name="ClientFlowRequestInvalid" xml:space="preserve">
+    <value>Permintaan penyelesaian Git Flow yang tersimpan tidak valid.</value>
+  </data>
+  <data name="ClientFlowResolveFirst" xml:space="preserve">
+    <value>Selesaikan dan lanjutkan atau batalkan operasi Git saat ini sebelum melanjutkan penyelesaian Git Flow ini.</value>
+  </data>
+  <data name="ClientFlowSourceInvalid" xml:space="preserve">
+    <value>Commit sumber Git Flow yang tersimpan tidak valid.</value>
+  </data>
+  <data name="ClientFlowSourceMoved" xml:space="preserve">
+    <value>Branch sumber Git Flow berpindah setelah penyelesaian dimulai. Branch tersebut dipertahankan.</value>
+  </data>
+  <data name="ClientFlowStopped" xml:space="preserve">
+    <value>Git Flow berhenti setelah {count, plural, other {# langkah selesai}}. {reason}</value>
+  </data>
+  <data name="ClientFlowTagMoved" xml:space="preserve">
+    <value>Tag versi sudah mengarah ke commit yang berbeda. Tag tersebut dipertahankan.</value>
+  </data>
+  <data name="ClientFlowTargetInvalid" xml:space="preserve">
+    <value>Commit target Git Flow yang tersimpan tidak valid.</value>
+  </data>
+  <data name="ClientFlowTargetMoved" xml:space="preserve">
+    <value>Branch target Git Flow berpindah di luar merge yang tertunda. Buang rencana penyelesaian dan tinjau penyelesaian baru sebelum melanjutkan.</value>
+  </data>
+  <data name="ClientFlowTopicBranchSame" xml:space="preserve">
+    <value>Branch topik Git Flow harus berbeda dari branch utama dan pengembangan.</value>
+  </data>
+  <data name="ClientFlowVersionTargetInvalid" xml:space="preserve">
+    <value>Target versi Git Flow yang tersimpan tidak valid.</value>
+  </data>
+  <data name="ClientFolderUnavailable" xml:space="preserve">
+    <value>Folder tersebut tidak dapat dibuka pada koneksi ini.</value>
+  </data>
+  <data name="ClientFolderUnreadable" xml:space="preserve">
+    <value>Asura tidak dapat membaca folder tersebut. Coba lagi.</value>
+  </data>
+  <data name="ClientForcePushNeedsBranch" xml:space="preserve">
+    <value>Pilih branch tujuan untuk force push.</value>
+  </data>
+  <data name="ClientForcePushNeedsReview" xml:space="preserve">
+    <value>Force push memerlukan branch tujuan dan commit remote-nya yang sudah ditinjau. Muat ulang dan tinjau tujuannya terlebih dahulu.</value>
+  </data>
+  <data name="ClientHostingAccountNotSaved" xml:space="preserve">
+    <value>Berhasil masuk, tetapi akun tidak dapat disimpan.</value>
+  </data>
+  <data name="ClientHostingAccountUnavailable" xml:space="preserve">
+    <value>Akun ini tidak tersedia di ruang kerja ini.</value>
+  </data>
+  <data name="ClientHostingAccountsUnreadable" xml:space="preserve">
+    <value>Asura tidak dapat membaca akun hosting Anda dari {store}. Pastikan tidak terkunci, lalu coba lagi.</value>
+  </data>
+  <data name="ClientHostingApiAddress" xml:space="preserve">
+    <value>Gunakan URL dasar API HTTPS tanpa kredensial, kueri, atau fragmen.</value>
+  </data>
+  <data name="ClientHostingCloneMismatch" xml:space="preserve">
+    <value>Alamat klon tidak sesuai dengan akun hosting yang dipilih.</value>
+  </data>
+  <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
+    <value>Kredensial akun yang tersimpan tidak valid.</value>
+  </data>
+  <data name="ClientHostingHttpStatus" xml:space="preserve">
+    <value>Penyedia hosting mengembalikan HTTP {status}.</value>
+  </data>
+  <data name="ClientHostingListUnreadable" xml:space="preserve">
+    <value>Tidak dapat membaca daftar repositori hosting. Periksa koneksi dan alamat API.</value>
+  </data>
+  <data name="ClientHostingRemoveFailed" xml:space="preserve">
+    <value>Tidak dapat menghapus kredensial hosting.</value>
+  </data>
+  <data name="ClientHostingResponseTooLarge" xml:space="preserve">
+    <value>Respons penyedia melebihi batas peramban repositori.</value>
+  </data>
+  <data name="ClientHostingSignInCanceled" xml:space="preserve">
+    <value>Proses masuk hosting dibatalkan.</value>
+  </data>
+  <data name="ClientHostingSignInFailed" xml:space="preserve">
+    <value>Gagal masuk ke hosting.</value>
+  </data>
+  <data name="ClientHostingTokenRejected" xml:space="preserve">
+    <value>Penyedia hosting menolak token ini. Periksa izin baca repositorinya.</value>
+  </data>
+  <data name="ClientHostingUnavailable" xml:space="preserve">
+    <value>Akses hosting tidak tersedia pada koneksi ini.</value>
+  </data>
+  <data name="ClientIdentityPartlySaved" xml:space="preserve">
+    <value>Tidak dapat menyimpan {setting}; kolom sebelumnya mungkin telah tersimpan. {reason}</value>
+  </data>
+  <data name="ClientIdentityRequired" xml:space="preserve">
+    <value>Nama dan email wajib diisi.</value>
+  </data>
+  <data name="ClientImageIndex" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="ClientImageTooLarge" xml:space="preserve">
+    <value>Gambar melebihi batas pratinjau 16 MiB.</value>
+  </data>
+  <data name="ClientImageWorkingTree" xml:space="preserve">
+    <value>Working tree</value>
+  </data>
+  <data name="ClientLfsForceReviewedOnly" xml:space="preserve">
+    <value>Paksa hanya berlaku untuk membuka kunci yang telah ditinjau.</value>
+  </data>
+  <data name="ClientLfsLockChanged" xml:space="preserve">
+    <value>Kunci yang ditinjau telah berubah. Muat ulang daftar kunci sebelum membukanya.</value>
+  </data>
+  <data name="ClientLfsLockOwned" xml:space="preserve">
+    <value>Kunci ini dimiliki oleh {owner}. Tinjau pembukaan paksa untuk menghapusnya.</value>
+  </data>
+  <data name="ClientLfsLocksInvalid" xml:space="preserve">
+    <value>Git LFS mengembalikan daftar kunci yang tidak valid.</value>
+  </data>
+  <data name="ClientLfsNoRemote" xml:space="preserve">
+    <value>Tidak ada remote Git yang dikonfigurasi untuk LFS. Tambahkan remote sebelum mengunduh objek atau mengelola kunci.</value>
+  </data>
+  <data name="ClientLfsRemoteAmbiguous" xml:space="preserve">
+    <value>Remote LFS ambigu. Pilih remote atau konfigurasikan remote.lfsdefault.</value>
+  </data>
+  <data name="ClientLfsRemoteGone" xml:space="preserve">
+    <value>Remote LFS yang dipilih sudah tidak ada.</value>
+  </data>
+  <data name="ClientLfsReviewLock" xml:space="preserve">
+    <value>Pilih dan tinjau kunci saat ini sebelum membukanya.</value>
+  </data>
+  <data name="ClientLfsStatusInvalid" xml:space="preserve">
+    <value>Git LFS mengembalikan daftar status yang tidak valid.</value>
+  </data>
+  <data name="ClientLfsUnknownOwner" xml:space="preserve">
+    <value>Pemilik tidak diketahui</value>
+  </data>
+  <data name="ClientNotSigned" xml:space="preserve">
+    <value>Tidak ditandatangani</value>
+  </data>
+  <data name="ClientOperationChanged" xml:space="preserve">
+    <value>Operasi Git telah berubah. Muat ulang sebelum melanjutkan.</value>
+  </data>
+  <data name="ClientOperationUnreadable" xml:space="preserve">
+    <value>Tidak dapat membaca status operasi Git.</value>
+  </data>
+  <data name="ClientOutputTooLarge" xml:space="preserve">
+    <value>Git menghasilkan output melebihi batas yang dapat dibaca panel.</value>
+  </data>
+  <data name="ClientOutputUnreadable" xml:space="preserve">
+    <value>Git memberikan output yang tidak dapat dibaca Asura. Muat ulang, lalu coba lagi.</value>
+  </data>
+  <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
+    <value>Panel Git mendukung koneksi lokal dan SSH.</value>
+  </data>
+  <data name="ClientPatchDiffChanged" xml:space="preserve">
+    <value>Diff telah berubah atau tidak dapat diterapkan sebagian. Muat ulang dan pilih barisnya kembali.</value>
+  </data>
+  <data name="ClientPatchNeedsCanonicalDiff" xml:space="preserve">
+    <value>Tindakan parsial memerlukan diff kerja kanonis. Tampilkan perubahan spasi putih terlebih dahulu.</value>
+  </data>
+  <data name="ClientPatchTooLarge" xml:space="preserve">
+    <value>Patch yang dipilih melebihi batas input 1 MiB. Gunakan tindakan seluruh file untuk perubahan ini.</value>
+  </data>
+  <data name="ClientPatchWrongSide" xml:space="preserve">
+    <value>Tindakan ini tidak berlaku untuk sisi diff yang dipilih.</value>
+  </data>
+  <data name="ClientRebaseHeadChanged" xml:space="preserve">
+    <value>HEAD berubah setelah rencana rebase dibuka. Buka kembali rencana sebelum menerapkannya.</value>
+  </data>
+  <data name="ClientRebaseRangeChanged" xml:space="preserve">
+    <value>Rentang rebase berubah setelah rencana dibuka. Buka kembali rencana sebelum menerapkannya.</value>
+  </data>
+  <data name="ClientReflogMalformed" xml:space="preserve">
+    <value>Entri reflog rusak.</value>
+  </data>
+  <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
+    <value>Repositori Git memerlukan koneksi lokal atau SSH.</value>
+  </data>
+  <data name="ClientSignInCanceled" xml:space="preserve">
+    <value>Proses masuk Git dibatalkan.</value>
+  </data>
+  <data name="ClientSignatureExpired" xml:space="preserve">
+    <value>Tanda tangan kedaluwarsa</value>
+  </data>
+  <data name="ClientSignatureInvalid" xml:space="preserve">
+    <value>Tanda tangan tidak valid</value>
+  </data>
+  <data name="ClientSignatureUnavailable" xml:space="preserve">
+    <value>Status tanda tangan tidak tersedia</value>
+  </data>
+  <data name="ClientSignatureUntrusted" xml:space="preserve">
+    <value>Tanda tangan valid; kepercayaan kunci tidak diketahui</value>
+  </data>
+  <data name="ClientSignatureUnverified" xml:space="preserve">
+    <value>Tanda tangan tidak dapat diverifikasi</value>
+  </data>
+  <data name="ClientSignatureValid" xml:space="preserve">
+    <value>Tanda tangan valid</value>
+  </data>
+  <data name="ClientSigningKeyExpired" xml:space="preserve">
+    <value>Kunci penandatanganan kedaluwarsa</value>
+  </data>
+  <data name="ClientSigningKeyRevoked" xml:space="preserve">
+    <value>Kunci penandatanganan dicabut</value>
+  </data>
+  <data name="ClientSubmoduleGone" xml:space="preserve">
+    <value>Jalur yang dipilih bukan lagi submodule yang tercatat.</value>
+  </data>
+  <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
+    <value>Git mengembalikan entri indeks submodule yang tidak valid.</value>
+  </data>
+  <data name="ClientSubmoduleIndexTooLarge" xml:space="preserve">
+    <value>Indeks submodule melebihi batas output-nya.</value>
+  </data>
+  <data name="ClientSubmoduleNotInitialized" xml:space="preserve">
+    <value>Inisialisasi submodule sebelum membuka atau membandingkan revisinya.</value>
+  </data>
+  <data name="ClientSubmoduleReplaced" xml:space="preserve">
+    <value>Folder submodule telah diganti atau berupa symbolic link. Muat ulang sebelum membukanya.</value>
+  </data>
+  <data name="ClientTaskAuthenticated" xml:space="preserve">
+    <value>Git menyelesaikan operasi terautentikasi.</value>
+  </data>
+  <data name="ClientTaskOneIgnorePattern" xml:space="preserve">
+    <value>Masukkan satu pola abaikan.</value>
+  </data>
+  <data name="ClientTaskPastePatch" xml:space="preserve">
+    <value>Tempelkan patch terlebih dahulu.</value>
+  </data>
+  <data name="ClientTaskPatchTooLarge" xml:space="preserve">
+    <value>Patch ini melebihi batas input 1 MiB.</value>
+  </data>
+  <data name="ClientTaskStatusTiming" xml:space="preserve">
+    <value>Pembacaan status: {milliseconds} ms</value>
+  </data>
+  <data name="ClientTimedOut" xml:space="preserve">
+    <value>Git tidak merespons tepat waktu.</value>
+  </data>
+  <data name="ClientTreeEntryMalformed" xml:space="preserve">
+    <value>Entri tree rusak.</value>
+  </data>
+  <data name="ClientUnavailable" xml:space="preserve">
+    <value>Tidak dapat menjalankan Git pada koneksi ini.</value>
+  </data>
+  <data name="CloneAction" xml:space="preserve">
+    <value>Klon</value>
+  </data>
+  <data name="CloneChooseFolderTitle" xml:space="preserve">
+    <value>Pilih Folder untuk Klon</value>
+  </data>
+  <data name="CloneDestinationField" xml:space="preserve">
+    <value>Jalur tujuan</value>
+  </data>
+  <data name="CloneDestinationNotEmpty" xml:space="preserve">
+    <value>Folder ini tidak kosong. Pilih folder kosong atau nama folder baru.</value>
+  </data>
+  <data name="CloneDestinationNotEmptyUseFolder" xml:space="preserve">
+    <value>Folder ini tidak kosong. Untuk mengklon ke folder baru di dalamnya, gunakan {path}.</value>
+  </data>
+  <data name="CloneFormTitle" xml:space="preserve">
+    <value>Klon Repositori</value>
+  </data>
+  <data name="CloneProtocolField" xml:space="preserve">
+    <value>Protokol</value>
+  </data>
+  <data name="CommitAccessibleSummary" xml:space="preserve">
+    <value>{subject} oleh {author}, {date}, {sha}</value>
+  </data>
+  <data name="CommitCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {tidak ada commit} other {# commit}}</value>
+  </data>
+  <data name="CommitNoSubject" xml:space="preserve">
+    <value>(tanpa subjek)</value>
+  </data>
+  <data name="CommitSpellingTitle" xml:space="preserve">
+    <value>Ejaan Commit</value>
+  </data>
+  <data name="CommitSubjectGuide" xml:space="preserve">
+    <value>{length}/{guide} karakter · hanya panduan</value>
+  </data>
+  <data name="CompareAction" xml:space="preserve">
+    <value>Bandingkan</value>
+  </data>
+  <data name="CompareFormDetail" xml:space="preserve">
+    <value>Tampilan perubahan akan menampilkan target terhadap basis.</value>
+  </data>
+  <data name="CompareFormTitle" xml:space="preserve">
+    <value>Bandingkan Revisi</value>
+  </data>
+  <data name="ComparisonLabel" xml:space="preserve">
+    <value>Membandingkan {baseRevision} → {target}</value>
+  </data>
+  <data name="ComparisonLocalChanges" xml:space="preserve">
+    <value>perubahan lokal</value>
+  </data>
+  <data name="ConflictAcceptCurrentDeletionButton" xml:space="preserve">
+    <value>Terima Penghapusan Saat Ini</value>
+  </data>
+  <data name="ConflictAcceptIncomingDeletionButton" xml:space="preserve">
+    <value>Terima Penghapusan Masuk</value>
+  </data>
+  <data name="ConflictBaseIdentity" xml:space="preserve">
+    <value>Objek file leluhur bersama, tahap 1: {fileObject}</value>
+  </data>
+  <data name="ConflictBaseMissing" xml:space="preserve">
+    <value>File ini tidak ada di leluhur bersama.</value>
+  </data>
+  <data name="ConflictBaseName" xml:space="preserve">
+    <value>Basis</value>
+  </data>
+  <data name="ConflictBaseSegment" xml:space="preserve">
+    <value>Basis</value>
+  </data>
+  <data name="ConflictBaseTab" xml:space="preserve">
+    <value>Basis</value>
+  </data>
+  <data name="ConflictBinaryPath" xml:space="preserve">
+    <value>{path} · file biner; pertahankan satu versi atau hapus</value>
+  </data>
+  <data name="ConflictCombineCurrentAndIncomingButton" xml:space="preserve">
+    <value>Gabungkan Saat Ini dan Masuk</value>
+  </data>
+  <data name="ConflictCombineTooltip" xml:space="preserve">
+    <value>Ganti hasil dengan versi saat ini diikuti versi masuk</value>
+  </data>
+  <data name="ConflictCommonAncestorFileObjectName" xml:space="preserve">
+    <value>Objek file leluhur bersama</value>
+  </data>
+  <data name="ConflictCommonAncestorName" xml:space="preserve">
+    <value>Leluhur bersama</value>
+  </data>
+  <data name="ConflictConflictVersionName" xml:space="preserve">
+    <value>Versi konflik</value>
+  </data>
+  <data name="ConflictCurrentDeleted" xml:space="preserve">
+    <value>File ini dihapus pada versi saat ini.</value>
+  </data>
+  <data name="ConflictCurrentIdentity" xml:space="preserve">
+    <value>Revisi: {revision}
+Objek file, tahap 2: {fileObject}</value>
+  </data>
+  <data name="ConflictCurrentName" xml:space="preserve">
+    <value>Saat Ini</value>
+  </data>
+  <data name="ConflictCurrentRebaseTip" xml:space="preserve">
+    <value>Branch tujuan rebase untuk “{branch}”</value>
+  </data>
+  <data name="ConflictCurrentRebaseTipNoBranch" xml:space="preserve">
+    <value>Branch tujuan rebase untuk branch yang sedang di-check out</value>
+  </data>
+  <data name="ConflictCurrentRevisionAndFileObjectName" xml:space="preserve">
+    <value>Revisi dan objek file saat ini</value>
+  </data>
+  <data name="ConflictCurrentSegment" xml:space="preserve">
+    <value>Saat Ini</value>
+  </data>
+  <data name="ConflictCurrentTab" xml:space="preserve">
+    <value>Saat Ini</value>
+  </data>
+  <data name="ConflictCurrentTip" xml:space="preserve">
+    <value>Versi pada “{branch}”</value>
+  </data>
+  <data name="ConflictCurrentTipNoBranch" xml:space="preserve">
+    <value>Versi pada branch yang sedang di-check out</value>
+  </data>
+  <data name="ConflictCurrentVersionName" xml:space="preserve">
+    <value>Versi saat ini</value>
+  </data>
+  <data name="ConflictDeleteConfirm" xml:space="preserve">
+    <value>Hapus File</value>
+  </data>
+  <data name="ConflictDeleteDetail" xml:space="preserve">
+    <value>File dihapus dari working tree dan penghapusan tersebut ditandai sebagai penyelesaian.</value>
+  </data>
+  <data name="ConflictDeleteFileButton" xml:space="preserve">
+    <value>Hapus File…</value>
+  </data>
+  <data name="ConflictDeleteHeading" xml:space="preserve">
+    <value>Hapus “{name}”?</value>
+  </data>
+  <data name="ConflictDeleteNotice" xml:space="preserve">
+    <value>Kedua versi tetap ada dalam riwayat repositori.</value>
+  </data>
+  <data name="ConflictIncomingDeleted" xml:space="preserve">
+    <value>File ini dihapus pada versi masuk.</value>
+  </data>
+  <data name="ConflictIncomingIdentity" xml:space="preserve">
+    <value>Revisi: {revision}
+Objek file, tahap 3: {fileObject}</value>
+  </data>
+  <data name="ConflictIncomingName" xml:space="preserve">
+    <value>Masuk</value>
+  </data>
+  <data name="ConflictIncomingRebaseTip" xml:space="preserve">
+    <value>Commit yang sedang diterapkan ulang</value>
+  </data>
+  <data name="ConflictIncomingRevisionAndFileObjectName" xml:space="preserve">
+    <value>Revisi dan objek file masuk</value>
+  </data>
+  <data name="ConflictIncomingSegment" xml:space="preserve">
+    <value>Masuk</value>
+  </data>
+  <data name="ConflictIncomingTab" xml:space="preserve">
+    <value>Masuk</value>
+  </data>
+  <data name="ConflictIncomingTip" xml:space="preserve">
+    <value>Versi dari sisi lain konflik</value>
+  </data>
+  <data name="ConflictIncomingVersionName" xml:space="preserve">
+    <value>Versi masuk</value>
+  </data>
+  <data name="ConflictKeepCurrentButton" xml:space="preserve">
+    <value>Pertahankan Saat Ini</value>
+  </data>
+  <data name="ConflictKeepIncomingButton" xml:space="preserve">
+    <value>Pertahankan Masuk</value>
+  </data>
+  <data name="ConflictNoIncomingCommit" xml:space="preserve">
+    <value>tidak terkait dengan commit masuk yang diketahui</value>
+  </data>
+  <data name="ConflictNotAvailable" xml:space="preserve">
+    <value>tidak tersedia</value>
+  </data>
+  <data name="ConflictObjectAbsent" xml:space="preserve">
+    <value>tidak ada</value>
+  </data>
+  <data name="ConflictResolveConflictTitle" xml:space="preserve">
+    <value>Selesaikan Konflik</value>
+  </data>
+  <data name="ConflictResolvedFileContentName" xml:space="preserve">
+    <value>Konten file yang diselesaikan</value>
+  </data>
+  <data name="ConflictResultName" xml:space="preserve">
+    <value>Hasil</value>
+  </data>
+  <data name="ConflictResultSegment" xml:space="preserve">
+    <value>Hasil</value>
+  </data>
+  <data name="ConflictResultTab" xml:space="preserve">
+    <value>Hasil</value>
+  </data>
+  <data name="ConflictSaveAndMarkResolvedButton" xml:space="preserve">
+    <value>Simpan dan Tandai Selesai</value>
+  </data>
+  <data name="ConflictTheFileAsItWasWhereTooltip" xml:space="preserve">
+    <value>File sebagaimana adanya saat kedua sisi bercabang</value>
+  </data>
+  <data name="CreateBranchAction" xml:space="preserve">
+    <value>Buat Branch</value>
+  </data>
+  <data name="CreateBranchFormDetail" xml:space="preserve">
+    <value>Buat branch pada revisi yang dipilih, dengan check out opsional.</value>
+  </data>
+  <data name="CreateBranchFormTitle" xml:space="preserve">
+    <value>Buat Branch pada Revisi</value>
+  </data>
+  <data name="CreateRepositoryConnectionDetail" xml:space="preserve">
+    <value>Koneksi: {name}</value>
+  </data>
+  <data name="CredentialGitPasswordOrAccessTokenName" xml:space="preserve">
+    <value>Kata sandi atau token akses Git</value>
+  </data>
+  <data name="CredentialGitUsernameName" xml:space="preserve">
+    <value>Nama pengguna Git</value>
+  </data>
+  <data name="CredentialPasswordEmpty" xml:space="preserve">
+    <value>Masukkan kata sandi atau token.</value>
+  </data>
+  <data name="CredentialPasswordLineBreak" xml:space="preserve">
+    <value>Masukkan kata sandi atau token tanpa jeda baris.</value>
+  </data>
+  <data name="CredentialPasswordOrAccessTokenLabel" xml:space="preserve">
+    <value>Kata sandi atau token akses</value>
+  </data>
+  <data name="CredentialRejectedSubtitle" xml:space="preserve">
+    <value>Kredensial yang tersimpan untuk {host} tidak berfungsi. Masukkan nama pengguna dan kata sandi atau token akses untuk mencoba lagi.</value>
+  </data>
+  <data name="CredentialSignInButton" xml:space="preserve">
+    <value>Masuk</value>
+  </data>
+  <data name="CredentialSignInToGitTitle" xml:space="preserve">
+    <value>Masuk ke Git</value>
+  </data>
+  <data name="CredentialSubtitle" xml:space="preserve">
+    <value>Masukkan nama pengguna dan kata sandi atau token akses pribadi Anda untuk {host} guna melanjutkan.</value>
+  </data>
+  <data name="CredentialUsernameEmpty" xml:space="preserve">
+    <value>Masukkan nama pengguna.</value>
+  </data>
+  <data name="CredentialUsernameLineBreak" xml:space="preserve">
+    <value>Masukkan nama pengguna tanpa jeda baris.</value>
+  </data>
+  <data name="CurrentRevisionField" xml:space="preserve">
+    <value>Revisi saat ini</value>
+  </data>
+  <data name="CustomCommandArgumentsField" xml:space="preserve">
+    <value>Argumen, satu per baris</value>
+  </data>
+  <data name="CustomCommandDeleteAction" xml:space="preserve">
+    <value>Hapus Perintah</value>
+  </data>
+  <data name="CustomCommandDeleteChoice" xml:space="preserve">
+    <value>Hapus Perintah Tersimpan</value>
+  </data>
+  <data name="CustomCommandExecutableField" xml:space="preserve">
+    <value>Executable</value>
+  </data>
+  <data name="CustomCommandField" xml:space="preserve">
+    <value>Perintah</value>
+  </data>
+  <data name="CustomCommandFormDetail" xml:space="preserve">
+    <value>Koneksi: {name}. Repositori: {path}. Setiap argumen ditulis pada baris terpisah. Placeholder: '{repository}', '{path}', '{revision}'. Dijalankan langsung di folder repositori. Tinjau sebelum menjalankan.</value>
+  </data>
+  <data name="CustomCommandFormTitle" xml:space="preserve">
+    <value>Jalankan Perintah Repositori</value>
+  </data>
+  <data name="CustomCommandNewChoice" xml:space="preserve">
+    <value>Perintah Baru</value>
+  </data>
+  <data name="CustomCommandOutputTitle" xml:space="preserve">
+    <value>Output Perintah Repositori</value>
+  </data>
+  <data name="CustomCommandPickAction" xml:space="preserve">
+    <value>Lanjutkan…</value>
+  </data>
+  <data name="CustomCommandPickDetail" xml:space="preserve">
+    <value>Pilih perintah tersimpan atau konfigurasikan perintah baru.</value>
+  </data>
+  <data name="CustomCommandPickTitle" xml:space="preserve">
+    <value>Perintah Repositori</value>
+  </data>
+  <data name="CustomCommandRunAction" xml:space="preserve">
+    <value>Jalankan</value>
+  </data>
+  <data name="CustomCommandRunChoice" xml:space="preserve">
+    <value>Jalankan</value>
+  </data>
+  <data name="CustomCommandSaveAsField" xml:space="preserve">
+    <value>Simpan sebagai (opsional)</value>
+  </data>
+  <data name="CustomCommandSaveChoice" xml:space="preserve">
+    <value>Simpan Tanpa Menjalankan</value>
+  </data>
+  <data name="CustomCommandWhenDoneField" xml:space="preserve">
+    <value>Setelah selesai</value>
+  </data>
+  <data name="DiffAddedLineSummary" xml:space="preserve">
+    <value>Baris ditambahkan {line}: {text}</value>
+  </data>
+  <data name="DiffBinaryFileDetail" xml:space="preserve">
+    <value>Perubahan ini tidak memiliki perbandingan baris demi baris.</value>
+  </data>
+  <data name="DiffBinaryFileTitle" xml:space="preserve">
+    <value>File biner</value>
+  </data>
+  <data name="DiffContextLineSummary" xml:space="preserve">
+    <value>Konteks, baris lama {oldLine}, baris baru {newLine}: {text}</value>
+  </data>
+  <data name="DiffDiffLinesName" xml:space="preserve">
+    <value>Baris diff</value>
+  </data>
+  <data name="DiffDiscardLinesConfirm" xml:space="preserve">
+    <value>Buang Pilihan</value>
+  </data>
+  <data name="DiffDiscardLinesDetail" xml:space="preserve">
+    <value>Suntingan yang dipilih di “{name}” akan dikembalikan ke konten terakhir yang di-stage atau di-commit.</value>
+  </data>
+  <data name="DiffDiscardLinesDetailNoName" xml:space="preserve">
+    <value>Suntingan yang dipilih di file ini akan dikembalikan ke konten terakhir yang di-stage atau di-commit.</value>
+  </data>
+  <data name="DiffDiscardLinesHeading" xml:space="preserve">
+    <value>Buang Baris Terpilih?</value>
+  </data>
+  <data name="DiffDiscardLinesNotice" xml:space="preserve">
+    <value>Anda tidak dapat mengurungkan tindakan ini.</value>
+  </data>
+  <data name="DiffDiscardSelectionButton" xml:space="preserve">
+    <value>Buang Pilihan…</value>
+  </data>
+  <data name="DiffFindInDiffName" xml:space="preserve">
+    <value>Cari di diff</value>
+  </data>
+  <data name="DiffFindInDiffWatermark" xml:space="preserve">
+    <value>Cari di diff</value>
+  </data>
+  <data name="DiffHighlightWordChangesMenu" xml:space="preserve">
+    <value>Sorot Perubahan Kata</value>
+  </data>
+  <data name="DiffHowTheComparisonIsDrawnTooltip" xml:space="preserve">
+    <value>Cara perbandingan ditampilkan</value>
+  </data>
+  <data name="DiffHunkHeaderSummary" xml:space="preserve">
+    <value>Header hunk: {text}</value>
+  </data>
+  <data name="DiffHunkSummary" xml:space="preserve">
+    <value>Hunk {number, number}: {text}</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesName" xml:space="preserve">
+    <value>Abaikan perubahan spasi putih</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesTooltip" xml:space="preserve">
+    <value>Abaikan perubahan spasi putih</value>
+  </data>
+  <data name="DiffNextChangeName" xml:space="preserve">
+    <value>Perubahan Berikutnya</value>
+  </data>
+  <data name="DiffNextFileName" xml:space="preserve">
+    <value>File Berikutnya</value>
+  </data>
+  <data name="DiffNextMatchName" xml:space="preserve">
+    <value>Kecocokan Berikutnya</value>
+  </data>
+  <data name="DiffNoDiffSelectedBody" xml:space="preserve">
+    <value>Pilih perubahan untuk membandingkan versinya.</value>
+  </data>
+  <data name="DiffNoDiffSelectedHeading" xml:space="preserve">
+    <value>Tidak ada diff yang dipilih</value>
+  </data>
+  <data name="DiffPreviousChangeName" xml:space="preserve">
+    <value>Perubahan Sebelumnya</value>
+  </data>
+  <data name="DiffPreviousFileName" xml:space="preserve">
+    <value>File Sebelumnya</value>
+  </data>
+  <data name="DiffPreviousMatchName" xml:space="preserve">
+    <value>Kecocokan Sebelumnya</value>
+  </data>
+  <data name="DiffReadingDiffHeading" xml:space="preserve">
+    <value>Membaca diff…</value>
+  </data>
+  <data name="DiffRemovedLineSummary" xml:space="preserve">
+    <value>Baris dihapus {line}: {text}</value>
+  </data>
+  <data name="DiffShowInvisibleCharactersMenu" xml:space="preserve">
+    <value>Tampilkan Karakter Tak Terlihat</value>
+  </data>
+  <data name="DiffShowWholeFileMenu" xml:space="preserve">
+    <value>Tampilkan Seluruh File</value>
+  </data>
+  <data name="DiffSideAddedNewLine" xml:space="preserve">
+    <value>Baris baru ditambahkan {line}: {text}</value>
+  </data>
+  <data name="DiffSideBySideComparisonName" xml:space="preserve">
+    <value>Perbandingan berdampingan</value>
+  </data>
+  <data name="DiffSideBySideComparisonTooltip" xml:space="preserve">
+    <value>Perbandingan berdampingan</value>
+  </data>
+  <data name="DiffSideBySideDiffLinesName" xml:space="preserve">
+    <value>Baris diff berdampingan</value>
+  </data>
+  <data name="DiffSideContextNewLine" xml:space="preserve">
+    <value>Konteks baris baru {line}: {text}</value>
+  </data>
+  <data name="DiffSideContextOldLine" xml:space="preserve">
+    <value>Konteks baris lama {line}: {text}</value>
+  </data>
+  <data name="DiffSideRemovedOldLine" xml:space="preserve">
+    <value>Baris lama dihapus {line}: {text}</value>
+  </data>
+  <data name="DiffStageSelectionButton" xml:space="preserve">
+    <value>Stage Pilihan</value>
+  </data>
+  <data name="DiffTruncatedChip" xml:space="preserve">
+    <value>Terpotong</value>
+  </data>
+  <data name="DiffUnstageSelectionButton" xml:space="preserve">
+    <value>Unstage Pilihan</value>
+  </data>
+  <data name="DiffViewLabel" xml:space="preserve">
+    <value>Tampilan</value>
+  </data>
+  <data name="DiffViewName" xml:space="preserve">
+    <value>Tampilan</value>
+  </data>
+  <data name="DiffWrapLinesMenu" xml:space="preserve">
+    <value>Bungkus Baris</value>
+  </data>
+  <data name="DiscardChangesButton" xml:space="preserve">
+    <value>{count, plural, other {Buang Perubahan}}</value>
+  </data>
+  <data name="DiscardChangesDetail" xml:space="preserve">
+    <value>{count, plural, =1 {“{path}” kembali ke konten terakhir yang di-stage atau di-commit; file yang belum dilacak akan dihapus.} other {“{path}” dan {more, number} lainnya kembali ke konten terakhir yang di-stage atau di-commit; file yang belum dilacak akan dihapus.}}</value>
+  </data>
+  <data name="DiscardChangesHeading" xml:space="preserve">
+    <value>{count, plural, other {Buang # Perubahan?}}</value>
+  </data>
+  <data name="DraftRestoreFailed" xml:space="preserve">
+    <value>Asura tidak dapat memulihkan pesan commit yang sedang Anda tulis.</value>
+  </data>
+  <data name="DraftSaveFailed" xml:space="preserve">
+    <value>Pesan commit Anda masih ada di panel ini, tetapi Asura tidak dapat menyimpan salinannya. Commit atau salin pesan tersebut sebelum menutup panel.</value>
+  </data>
+  <data name="EditRemoteTitle" xml:space="preserve">
+    <value>Edit Remote</value>
+  </data>
+  <data name="ExecutableEmpty" xml:space="preserve">
+    <value>Masukkan nama perintah, seperti git, atau jalur lengkap.</value>
+  </data>
+  <data name="ExecutableHyphen" xml:space="preserve">
+    <value>Masukkan nama perintah atau jalur. Tidak boleh diawali tanda hubung.</value>
+  </data>
+  <data name="ExecutableLineBreak" xml:space="preserve">
+    <value>Masukkan nama perintah atau jalur dalam satu baris.</value>
+  </data>
+  <data name="FetchPruneOption" xml:space="preserve">
+    <value>Prune branch remote yang dihapus</value>
+  </data>
+  <data name="FileHistoryAction" xml:space="preserve">
+    <value>Tampilkan Riwayat</value>
+  </data>
+  <data name="FileHistoryBinary" xml:space="preserve">
+    <value>File biner. Gunakan perbandingan gambar atau simpan revisi ini.</value>
+  </data>
+  <data name="FileHistoryBlameName" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameSegment" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameTab" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryChangesName" xml:space="preserve">
+    <value>Perubahan</value>
+  </data>
+  <data name="FileHistoryChangesSegment" xml:space="preserve">
+    <value>Perubahan</value>
+  </data>
+  <data name="FileHistoryChangesTab" xml:space="preserve">
+    <value>Perubahan</value>
+  </data>
+  <data name="FileHistoryCopyPatchButton" xml:space="preserve">
+    <value>Salin Patch</value>
+  </data>
+  <data name="FileHistoryFileHistoryTitle" xml:space="preserve">
+    <value>Riwayat File</value>
+  </data>
+  <data name="FileHistoryFileName" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="FileHistoryFileRevisionsName" xml:space="preserve">
+    <value>Revisi file</value>
+  </data>
+  <data name="FileHistoryFileSegment" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="FileHistoryFileTab" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="FileHistoryFolder" xml:space="preserve">
+    <value>Riwayat folder. Pilih file di pohon Git untuk memeriksa konten tercatat atau blame-nya.</value>
+  </data>
+  <data name="FileHistoryFormDetail" xml:space="preserve">
+    <value>Ikuti satu file yang dilacak melewati penggantian nama.</value>
+  </data>
+  <data name="FileHistoryFormTitle" xml:space="preserve">
+    <value>Riwayat File</value>
+  </data>
+  <data name="FileHistoryHistoryOfSelectedLinesButton" xml:space="preserve">
+    <value>Riwayat Baris Terpilih…</value>
+  </data>
+  <data name="FileHistoryLineAttributionName" xml:space="preserve">
+    <value>Atribusi baris</value>
+  </data>
+  <data name="FileHistoryLoadMoreRevisionsButton" xml:space="preserve">
+    <value>Muat Lebih Banyak Revisi</value>
+  </data>
+  <data name="FileHistoryOpenResponsibleCommitName" xml:space="preserve">
+    <value>Buka commit terkait</value>
+  </data>
+  <data name="FileHistoryRevisionViewName" xml:space="preserve">
+    <value>Tampilan revisi</value>
+  </data>
+  <data name="FileHistorySaveRevisionButton" xml:space="preserve">
+    <value>Simpan Revisi…</value>
+  </data>
+  <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
+    <value>Tampilkan Commit di Panel</value>
+  </data>
+  <data name="FileHistoryStartingRevisionName" xml:space="preserve">
+    <value>Revisi awal riwayat file</value>
+  </data>
+  <data name="FileHistorySubtitle" xml:space="preserve">
+    <value>Ikuti revisi, bandingkan perubahan, dan telusuri baris ke commit-nya.</value>
+  </data>
+  <data name="FilePathField" xml:space="preserve">
+    <value>Jalur file</value>
+  </data>
+  <data name="FirstLineField" xml:space="preserve">
+    <value>Baris pertama</value>
+  </data>
+  <data name="FolderPickerChooseButton" xml:space="preserve">
+    <value>Pilih</value>
+  </data>
+  <data name="FolderSummaryCollapsed" xml:space="preserve">
+    <value>Folder {path}, diciutkan</value>
+  </data>
+  <data name="FolderSummaryExpanded" xml:space="preserve">
+    <value>Folder {path}, diperluas</value>
+  </data>
+  <data name="ForcePushConfirm" xml:space="preserve">
+    <value>Force Push</value>
+  </data>
+  <data name="ForcePushDetail" xml:space="preserve">
+    <value>{source} menggantikan branch remote. Commit di remote yang tidak ada di dalamnya akan dihapus dari branch.</value>
+  </data>
+  <data name="ForcePushEllipsisAction" xml:space="preserve">
+    <value>Force Push…</value>
+  </data>
+  <data name="ForcePushExpectedNotice" xml:space="preserve">
+    <value>Revisi remote yang diharapkan: {sha}. Git menolak push jika revisi tersebut berubah.</value>
+  </data>
+  <data name="ForcePushHeading" xml:space="preserve">
+    <value>Force Push ke “{remote}/{branch}”?</value>
+  </data>
+  <data name="ForcePushNeedsDestination" xml:space="preserve">
+    <value>Force with lease memerlukan branch tujuan agar Anda dapat meninjau revisi remote yang diharapkan.</value>
+  </data>
+  <data name="ForcePushNewBranchNotice" xml:space="preserve">
+    <value>Branch tersebut belum ada di remote. Git menolak push jika branch muncul sebelum push dilakukan.</value>
+  </data>
+  <data name="GitFlowActionContinue" xml:space="preserve">
+    <value>Lanjutkan</value>
+  </data>
+  <data name="GitFlowActionDiscardFinish" xml:space="preserve">
+    <value>Buang Penyelesaian</value>
+  </data>
+  <data name="GitFlowActionFinish" xml:space="preserve">
+    <value>Selesaikan</value>
+  </data>
+  <data name="GitFlowActionHeading" xml:space="preserve">
+    <value>{action, select, Initialize {Inisialisasi {topic}?} Start {Mulai {topic}?} Finish {Selesaikan {topic}?} Publish {Terbitkan {topic}?} CancelFinish {Buang penyelesaian untuk {topic}?} other {Lanjutkan {topic}?}}</value>
+  </data>
+  <data name="GitFlowActionInitialize" xml:space="preserve">
+    <value>Inisialisasi</value>
+  </data>
+  <data name="GitFlowActionPublish" xml:space="preserve">
+    <value>Terbitkan</value>
+  </data>
+  <data name="GitFlowActionStart" xml:space="preserve">
+    <value>Mulai</value>
+  </data>
+  <data name="GitFlowBranchKindField" xml:space="preserve">
+    <value>Jenis branch</value>
+  </data>
+  <data name="GitFlowCompletedSteps" xml:space="preserve">
+    <value>{total, plural, other {{completed, number} dari # langkah sudah selesai.}}</value>
+  </data>
+  <data name="GitFlowDevelopBranchField" xml:space="preserve">
+    <value>Branch pengembangan</value>
+  </data>
+  <data name="GitFlowDiscardPendingHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Buang penyelesaian tertunda untuk fitur “{name}”?} Release {Buang penyelesaian tertunda untuk rilis “{name}”?} Hotfix {Buang penyelesaian tertunda untuk hotfix “{name}”?} other {Buang penyelesaian tertunda untuk branch “{name}”?}}</value>
+  </data>
+  <data name="GitFlowDiscardPendingNotice" xml:space="preserve">
+    <value>Tindakan ini membuang rencana penyelesaian yang tersimpan. Merge dan tag yang sudah selesai tetap ada. Batalkan operasi Git yang aktif secara terpisah.</value>
+  </data>
+  <data name="GitFlowDiscardPlanConfirm" xml:space="preserve">
+    <value>Buang Rencana</value>
+  </data>
+  <data name="GitFlowFeaturePrefixField" xml:space="preserve">
+    <value>Prefiks fitur</value>
+  </data>
+  <data name="GitFlowFormDetail" xml:space="preserve">
+    <value>Penyelesaian menggabungkan branch fitur ke develop. Menyelesaikan rilis atau hotfix juga menggabungkannya ke main dan membuat tag versi. Setiap langkah berhenti jika gagal; selesaikan konflik sebelum melanjutkan.</value>
+  </data>
+  <data name="GitFlowFormTitle" xml:space="preserve">
+    <value>{action, select, Initialize {Git Flow · Inisialisasi} Start {Git Flow · Mulai} Finish {Git Flow · Selesaikan} Publish {Git Flow · Terbitkan} CancelFinish {Git Flow · Buang Penyelesaian} other {Git Flow · Lanjutkan}}</value>
+  </data>
+  <data name="GitFlowHotfixPrefixField" xml:space="preserve">
+    <value>Prefiks hotfix</value>
+  </data>
+  <data name="GitFlowKindFeature" xml:space="preserve">
+    <value>Fitur</value>
+  </data>
+  <data name="GitFlowKindHotfix" xml:space="preserve">
+    <value>Hotfix</value>
+  </data>
+  <data name="GitFlowKindRelease" xml:space="preserve">
+    <value>Rilis</value>
+  </data>
+  <data name="GitFlowMainBranchField" xml:space="preserve">
+    <value>Branch utama</value>
+  </data>
+  <data name="GitFlowNameField" xml:space="preserve">
+    <value>Nama / versi</value>
+  </data>
+  <data name="GitFlowPendingLabel" xml:space="preserve">
+    <value>{kind, select, Feature {Penyelesaian Git Flow · Feature {name} · {completed}/{total} langkah selesai} Release {Penyelesaian Git Flow · Release {name} · {completed}/{total} langkah selesai} Hotfix {Penyelesaian Git Flow · Hotfix {name} · {completed}/{total} langkah selesai} other {Penyelesaian Git Flow · {identifier} {name} · {completed}/{total} langkah selesai}}</value>
+  </data>
+  <data name="GitFlowPendingReadFailed" xml:space="preserve">
+    <value>Tidak dapat membaca penyelesaian Git Flow</value>
+  </data>
+  <data name="GitFlowPreviewNotice" xml:space="preserve">
+    <value>Repositori: {path}
+Git Flow berhenti jika gagal. Selesaikan dan lanjutkan merge yang aktif sebelum melanjutkan rencana tersimpan ini.</value>
+  </data>
+  <data name="GitFlowReleasePrefixField" xml:space="preserve">
+    <value>Prefiks rilis</value>
+  </data>
+  <data name="GitFlowRemoteField" xml:space="preserve">
+    <value>Remote publikasi</value>
+  </data>
+  <data name="GitFlowResumeFinishConfirm" xml:space="preserve">
+    <value>Lanjutkan Penyelesaian</value>
+  </data>
+  <data name="GitFlowResumeHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Lanjutkan penyelesaian fitur “{name}”?} Release {Lanjutkan penyelesaian rilis “{name}”?} Hotfix {Lanjutkan penyelesaian hotfix “{name}”?} other {Lanjutkan penyelesaian branch “{name}”?}}</value>
+  </data>
+  <data name="GitFlowReviewAction" xml:space="preserve">
+    <value>Tinjau Langkah…</value>
+  </data>
+  <data name="GitFlowReviewedSource" xml:space="preserve">
+    <value>Sumber yang ditinjau: {revision}</value>
+  </data>
+  <data name="GitFlowStepCheckOut" xml:space="preserve">
+    <value>Check out {branch}</value>
+  </data>
+  <data name="GitFlowStepCompleted" xml:space="preserve">
+    <value>Selesai · {step}</value>
+  </data>
+  <data name="GitFlowStepConfigure" xml:space="preserve">
+    <value>Konfigurasi Git Flow: branch utama {main}, pengembangan {develop}</value>
+  </data>
+  <data name="GitFlowStepCreateDevelop" xml:space="preserve">
+    <value>Buat {develop} dari {main} jika belum ada</value>
+  </data>
+  <data name="GitFlowStepCreateTopic" xml:space="preserve">
+    <value>Buat dan check out {topic} dari {start}</value>
+  </data>
+  <data name="GitFlowStepDeleteBranch" xml:space="preserve">
+    <value>Hapus branch lokal {topic}</value>
+  </data>
+  <data name="GitFlowStepMerge" xml:space="preserve">
+    <value>Merge {topic} ke {branch} dengan merge commit</value>
+  </data>
+  <data name="GitFlowStepPublish" xml:space="preserve">
+    <value>Push {topic} ke {remote} dan atur upstream-nya</value>
+  </data>
+  <data name="GitFlowStepTag" xml:space="preserve">
+    <value>Buat tag beranotasi {name} pada merge main yang telah selesai</value>
+  </data>
+  <data name="GitHostingProviderGitHub" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="GitHostingProviderGitLab" xml:space="preserve">
+    <value>GitLab</value>
+  </data>
+  <data name="GitRebaseActionDrop" xml:space="preserve">
+    <value>Buang</value>
+  </data>
+  <data name="GitRebaseActionEdit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="GitRebaseActionFixup" xml:space="preserve">
+    <value>Fixup</value>
+  </data>
+  <data name="GitRebaseActionPick" xml:space="preserve">
+    <value>Pilih</value>
+  </data>
+  <data name="GitRebaseActionReword" xml:space="preserve">
+    <value>Ubah Pesan</value>
+  </data>
+  <data name="GitRebaseActionSquash" xml:space="preserve">
+    <value>Squash</value>
+  </data>
+  <data name="HistoryActionNotice" xml:space="preserve">
+    <value>Tindakan ini berlaku pada check out saat ini, {branch}. Setiap konflik tetap ada di panel untuk Anda selesaikan.</value>
+  </data>
+  <data name="HistoryConfirmHeading" xml:space="preserve">
+    <value>{action, select, SoftReset {{count, plural, =1 {Soft Reset {sha}?} other {Soft Reset # commit?}}} MixedReset {{count, plural, =1 {Mixed Reset {sha}?} other {Mixed Reset # commit?}}} HardReset {{count, plural, =1 {Hard Reset {sha}?} other {Hard Reset # commit?}}} CherryPick {{count, plural, =1 {Cherry-Pick {sha}?} other {Cherry-Pick # commit?}}} Checkout {{count, plural, =1 {Check Out {sha}?} other {Check Out # commit?}}} other {{count, plural, =1 {Revert {sha}?} other {Revert # commit?}}}}</value>
+  </data>
+  <data name="HistoryConfirmVerb" xml:space="preserve">
+    <value>{action, select, SoftReset {Soft Reset} MixedReset {Mixed Reset} HardReset {Hard Reset} CherryPick {Cherry-Pick} Checkout {Check Out} other {Revert}}</value>
+  </data>
+  <data name="HostingAccountRemoved" xml:space="preserve">
+    <value>Akun dihapus dari Asura.</value>
+  </data>
+  <data name="HostingCloneRepositoryButton" xml:space="preserve">
+    <value>Klon Repositori…</value>
+  </data>
+  <data name="HostingCloneTitle" xml:space="preserve">
+    <value>Klon {name}</value>
+  </data>
+  <data name="HostingEnterApiAddress" xml:space="preserve">
+    <value>Masukkan URL dasar API HTTPS penyedia.</value>
+  </data>
+  <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
+    <value>Filter repositori hosting</value>
+  </data>
+  <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
+    <value>Filter repositori</value>
+  </data>
+  <data name="HostingHostingAccountName" xml:space="preserve">
+    <value>Akun hosting</value>
+  </data>
+  <data name="HostingHostingProviderName" xml:space="preserve">
+    <value>Penyedia hosting</value>
+  </data>
+  <data name="HostingHostingRepositoriesName" xml:space="preserve">
+    <value>Repositori hosting</value>
+  </data>
+  <data name="HostingLoadHint" xml:space="preserve">
+    <value>Pilih Muat Repositori untuk menampilkan daftar repositori akun ini.</value>
+  </data>
+  <data name="HostingLoadMoreButton" xml:space="preserve">
+    <value>Muat Lebih Banyak</value>
+  </data>
+  <data name="HostingLoadRepositoriesButton" xml:space="preserve">
+    <value>Muat Repositori</value>
+  </data>
+  <data name="HostingLoadStarredHint" xml:space="preserve">
+    <value>Pilih Muat Repositori untuk menampilkan daftar repositori yang dibintangi akun ini.</value>
+  </data>
+  <data name="HostingNoMatches" xml:space="preserve">
+    <value>Tidak ada repositori yang cocok dengan “{filter}”.</value>
+  </data>
+  <data name="HostingNoRepositories" xml:space="preserve">
+    <value>Akun ini tidak memiliki repositori.</value>
+  </data>
+  <data name="HostingNoStarred" xml:space="preserve">
+    <value>Akun ini belum membintangi repositori apa pun.</value>
+  </data>
+  <data name="HostingPrivateLabel" xml:space="preserve">
+    <value>Privat</value>
+  </data>
+  <data name="HostingProviderAPIBaseURLName" xml:space="preserve">
+    <value>URL dasar API penyedia</value>
+  </data>
+  <data name="HostingRemoveAccountButton" xml:space="preserve">
+    <value>Hapus Akun…</value>
+  </data>
+  <data name="HostingRemoveAccountConfirm" xml:space="preserve">
+    <value>Hapus Akun</value>
+  </data>
+  <data name="HostingRemoveAccountDetail" xml:space="preserve">
+    <value>Asura melupakan akun {provider} ini dan menghapus tokennya dari {store}.</value>
+  </data>
+  <data name="HostingRemoveAccountHeading" xml:space="preserve">
+    <value>Hapus “{username}” dari Asura?</value>
+  </data>
+  <data name="HostingRemoveAccountNotice" xml:space="preserve">
+    <value>Akun di host tidak berubah. Masuk kembali untuk menambahkannya lagi.</value>
+  </data>
+  <data name="HostingRepositoriesMoreAvailable" xml:space="preserve">
+    <value>{repositories} · lainnya tersedia</value>
+  </data>
+  <data name="HostingRequestCanceled" xml:space="preserve">
+    <value>Permintaan repositori dibatalkan atau kehabisan waktu.</value>
+  </data>
+  <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
+    <value>Akun hosting tersimpan</value>
+  </data>
+  <data name="HostingSignInButton" xml:space="preserve">
+    <value>Masuk…</value>
+  </data>
+  <data name="HostingSignInHint" xml:space="preserve">
+    <value>Masuk ke akun hosting untuk melihat daftar repositorinya.</value>
+  </data>
+  <data name="HostingStarredOnlyOption" xml:space="preserve">
+    <value>Hanya yang dibintangi</value>
+  </data>
+  <data name="HostingSubtitle" xml:space="preserve">
+    <value>Telusuri repositori dan proyek yang dibintangi akun Anda. Kredensial tetap berada di {store}, dan permintaan menggunakan rute jaringan koneksi.</value>
+  </data>
+  <data name="HostingTitle" xml:space="preserve">
+    <value>Akun dan Repositori Hosting</value>
+  </data>
+  <data name="IdentityFormDetail" xml:space="preserve">
+    <value>Ini adalah pengaturan Git yang berlaku, termasuk nilai global. Penimpaan repositori hanya berlaku untuk repositori ini. Jika penandatanganan gagal, pesan commit Anda tetap disimpan.</value>
+  </data>
+  <data name="IdentityFormTitle" xml:space="preserve">
+    <value>Identitas dan Penandatanganan Repositori</value>
+  </data>
+  <data name="IdentityInheritGlobal" xml:space="preserve">
+    <value>Warisi Pengaturan Global</value>
+  </data>
+  <data name="IdentityRepositoryOverrides" xml:space="preserve">
+    <value>Penimpaan Repositori</value>
+  </data>
+  <data name="IdentitySourceField" xml:space="preserve">
+    <value>Sumber pengaturan</value>
+  </data>
+  <data name="IgnoreFilesAction" xml:space="preserve">
+    <value>Tambahkan ke .gitignore</value>
+  </data>
+  <data name="IgnoreFilesFormDetail" xml:space="preserve">
+    <value>Tambahkan pola ini ke .gitignore. File yang sudah dilacak tetap dilacak.</value>
+  </data>
+  <data name="IgnoreFilesFormTitle" xml:space="preserve">
+    <value>Abaikan File Kerja</value>
+  </data>
+  <data name="IgnorePatternField" xml:space="preserve">
+    <value>Pola abaikan</value>
+  </data>
+  <data name="ImageDiffChangedPixels" xml:space="preserve">
+    <value>Piksel yang berubah pada pratinjau yang ditampilkan, termasuk transparansi</value>
+  </data>
+  <data name="ImageDiffComparing" xml:space="preserve">
+    <value>Membandingkan piksel pratinjau…</value>
+  </data>
+  <data name="ImageDiffComparisonUnavailable" xml:space="preserve">
+    <value>Perbandingan piksel memerlukan dimensi yang sama dan maksimal empat juta piksel.</value>
+  </data>
+  <data name="ImageDiffDescription" xml:space="preserve">
+    <value>{width} × {height}, {bytes, plural, other {# byte}} · {format}</value>
+  </data>
+  <data name="ImageDiffDownloadLFSObjectsButton" xml:space="preserve">
+    <value>Unduh Objek LFS</value>
+  </data>
+  <data name="ImageDiffFormatFallback" xml:space="preserve">
+    <value>gambar</value>
+  </data>
+  <data name="ImageDiffImageComparisonModeName" xml:space="preserve">
+    <value>Mode perbandingan gambar</value>
+  </data>
+  <data name="ImageDiffImageOverlayOpacityName" xml:space="preserve">
+    <value>Opasitas overlay gambar</value>
+  </data>
+  <data name="ImageDiffImageZoomName" xml:space="preserve">
+    <value>Perbesaran gambar</value>
+  </data>
+  <data name="ImageDiffInfo" xml:space="preserve">
+    <value>Sebelum: {before} · Sesudah: {after}</value>
+  </data>
+  <data name="ImageDiffLfsPointer" xml:space="preserve">
+    <value>di Git LFS, belum diunduh</value>
+  </data>
+  <data name="ImageDiffModeOnionSkin" xml:space="preserve">
+    <value>Onion Skin</value>
+  </data>
+  <data name="ImageDiffModePixelDifference" xml:space="preserve">
+    <value>Perbedaan Piksel</value>
+  </data>
+  <data name="ImageDiffModeSideBySide" xml:space="preserve">
+    <value>Berdampingan</value>
+  </data>
+  <data name="ImageDiffModeSwipe" xml:space="preserve">
+    <value>Geser</value>
+  </data>
+  <data name="ImageDiffNoPreview" xml:space="preserve">
+    <value>terlalu besar untuk pratinjau, atau bukan gambar yang didukung</value>
+  </data>
+  <data name="ImageDiffNone" xml:space="preserve">
+    <value>tidak ada</value>
+  </data>
+  <data name="ImageDiffUnreadable" xml:space="preserve">
+    <value>File ini tidak dapat ditampilkan sebagai gambar. Jika disimpan di Git LFS, unduh melalui Alat › Git LFS › Unduh Objek Checkout.</value>
+  </data>
+  <data name="IncomingRevisionField" xml:space="preserve">
+    <value>Revisi masuk</value>
+  </data>
+  <data name="InitAction" xml:space="preserve">
+    <value>Inisialisasi</value>
+  </data>
+  <data name="InitChooseFolderTitle" xml:space="preserve">
+    <value>Pilih Folder untuk Diinisialisasi</value>
+  </data>
+  <data name="InitFormTitle" xml:space="preserve">
+    <value>Inisialisasi Repositori</value>
+  </data>
+  <data name="InitialBranchField" xml:space="preserve">
+    <value>Branch awal</value>
+  </data>
+  <data name="IssueActionNotStarted" xml:space="preserve">
+    <value>Tindakan Git tidak dimulai</value>
+  </data>
+  <data name="IssueBrowseRepositories" xml:space="preserve">
+    <value>Tidak dapat menelusuri repositori</value>
+  </data>
+  <data name="IssueChooseLines" xml:space="preserve">
+    <value>Pilih baris</value>
+  </data>
+  <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
+    <value>Repositori diklon, tetapi kredensial tidak dapat disimpan</value>
+  </data>
+  <data name="IssueCloneRepository" xml:space="preserve">
+    <value>Tidak dapat mengklon repositori</value>
+  </data>
+  <data name="IssueCommitSavedPushFailed" xml:space="preserve">
+    <value>Commit tersimpan; push gagal</value>
+  </data>
+  <data name="IssueCompareRevisions" xml:space="preserve">
+    <value>Tidak dapat membandingkan revisi</value>
+  </data>
+  <data name="IssueCreateRepository" xml:space="preserve">
+    <value>Tidak dapat membuat repositori</value>
+  </data>
+  <data name="IssueDraftStorage" xml:space="preserve">
+    <value>Penyimpanan draf tidak tersedia</value>
+  </data>
+  <data name="IssueExportStash" xml:space="preserve">
+    <value>Tidak dapat mengekspor stash</value>
+  </data>
+  <data name="IssueFindCommit" xml:space="preserve">
+    <value>Tidak dapat menemukan commit</value>
+  </data>
+  <data name="IssueGitUnavailable" xml:space="preserve">
+    <value>Git tidak tersedia</value>
+  </data>
+  <data name="IssueInitializeRepository" xml:space="preserve">
+    <value>Tidak dapat menginisialisasi repositori</value>
+  </data>
+  <data name="IssueInspectStash" xml:space="preserve">
+    <value>Tidak dapat memeriksa stash</value>
+  </data>
+  <data name="IssueOpenRepository" xml:space="preserve">
+    <value>Tidak dapat membuka repositori</value>
+  </data>
+  <data name="IssueOperationCanceled" xml:space="preserve">
+    <value>Operasi Git dibatalkan</value>
+  </data>
+  <data name="IssueOperationCanceledDetail" xml:space="preserve">
+    <value>Operasi dibatalkan. Repositori telah dimuat ulang; periksa keadaannya sebelum mencoba lagi.</value>
+  </data>
+  <data name="IssueOperationFailed" xml:space="preserve">
+    <value>Operasi Git gagal</value>
+  </data>
+  <data name="IssuePatchIncomplete" xml:space="preserve">
+    <value>Patch tidak lengkap</value>
+  </data>
+  <data name="IssuePlanRebase" xml:space="preserve">
+    <value>Tidak dapat merencanakan rebase</value>
+  </data>
+  <data name="IssuePrepareRebase" xml:space="preserve">
+    <value>Tidak dapat menyiapkan rebase</value>
+  </data>
+  <data name="IssueReadCommit" xml:space="preserve">
+    <value>Tidak dapat membaca commit</value>
+  </data>
+  <data name="IssueReadConflict" xml:space="preserve">
+    <value>Tidak dapat membaca konflik</value>
+  </data>
+  <data name="IssueReadDiff" xml:space="preserve">
+    <value>Tidak dapat membaca diff</value>
+  </data>
+  <data name="IssueReadFile" xml:space="preserve">
+    <value>Tidak dapat membaca file</value>
+  </data>
+  <data name="IssueReadGitFlowSettings" xml:space="preserve">
+    <value>Tidak dapat membaca pengaturan Git Flow</value>
+  </data>
+  <data name="IssueReadHistory" xml:space="preserve">
+    <value>Tidak dapat membaca riwayat</value>
+  </data>
+  <data name="IssueReadIdentity" xml:space="preserve">
+    <value>Tidak dapat membaca identitas Git</value>
+  </data>
+  <data name="IssueReadOperationState" xml:space="preserve">
+    <value>Tidak dapat membaca status operasi</value>
+  </data>
+  <data name="IssueReadPatch" xml:space="preserve">
+    <value>Tidak dapat membaca patch</value>
+  </data>
+  <data name="IssueReadRebaseHead" xml:space="preserve">
+    <value>Tidak dapat membaca HEAD rebase</value>
+  </data>
+  <data name="IssueReadRebaseMessage" xml:space="preserve">
+    <value>Tidak dapat membaca pesan commit rebase</value>
+  </data>
+  <data name="IssueReadRebaseRange" xml:space="preserve">
+    <value>Tidak dapat membaca rentang rebase</value>
+  </data>
+  <data name="IssueReadReflog" xml:space="preserve">
+    <value>Tidak dapat membaca reflog</value>
+  </data>
+  <data name="IssueReadStagedChanges" xml:space="preserve">
+    <value>Tidak dapat membaca perubahan yang di-stage</value>
+  </data>
+  <data name="IssueReadStatistics" xml:space="preserve">
+    <value>Tidak dapat membaca statistik</value>
+  </data>
+  <data name="IssueReadTree" xml:space="preserve">
+    <value>Tidak dapat membaca tree</value>
+  </data>
+  <data name="IssueRecentRepositories" xml:space="preserve">
+    <value>Repositori terbaru tidak tersedia</value>
+  </data>
+  <data name="IssueRepositoryCreationCanceled" xml:space="preserve">
+    <value>Pembuatan repositori dibatalkan</value>
+  </data>
+  <data name="IssueSearchHistory" xml:space="preserve">
+    <value>Tidak dapat mencari riwayat</value>
+  </data>
+  <data name="IssueStagedDiffTooLarge" xml:space="preserve">
+    <value>Diff yang di-stage terlalu besar</value>
+  </data>
+  <data name="IssueStashNoNewFiles" xml:space="preserve">
+    <value>Stash ini tidak memiliki revisi file baru</value>
+  </data>
+  <data name="IssueTrustRepository" xml:space="preserve">
+    <value>Tidak dapat memercayai repositori</value>
+  </data>
+  <data name="LastLineField" xml:space="preserve">
+    <value>Baris terakhir</value>
+  </data>
+  <data name="LfsChangedFilesSegment" xml:space="preserve">
+    <value>File yang Diubah</value>
+  </data>
+  <data name="LfsChangedLFSFilesName" xml:space="preserve">
+    <value>File LFS yang diubah</value>
+  </data>
+  <data name="LfsChangedLFSFilesTab" xml:space="preserve">
+    <value>File LFS yang Diubah</value>
+  </data>
+  <data name="LfsEnterPath" xml:space="preserve">
+    <value>Masukkan jalur file untuk dikunci.</value>
+  </data>
+  <data name="LfsFilePathToLockName" xml:space="preserve">
+    <value>Jalur file untuk dikunci</value>
+  </data>
+  <data name="LfsFilePathToLockWatermark" xml:space="preserve">
+    <value>Jalur file untuk dikunci</value>
+  </data>
+  <data name="LfsForceUnlockConfirm" xml:space="preserve">
+    <value>Paksa Buka Kunci</value>
+  </data>
+  <data name="LfsForceUnlockDetail" xml:space="preserve">
+    <value>Pemilik: {owner}
+ID Kunci: {id}
+Remote: {remote}</value>
+  </data>
+  <data name="LfsForceUnlockHeading" xml:space="preserve">
+    <value>Paksa Buka Kunci “{path}”?</value>
+  </data>
+  <data name="LfsForceUnlockNotice" xml:space="preserve">
+    <value>Tindakan ini menghapus kunci meskipun dimiliki akun lain, dan pekerjaan orang tersebut pada file tersebut tidak lagi terlindungi.</value>
+  </data>
+  <data name="LfsForceUnlockSelectedButton" xml:space="preserve">
+    <value>Paksa Buka Kunci yang Dipilih…</value>
+  </data>
+  <data name="LfsLFSRemoteName" xml:space="preserve">
+    <value>Remote LFS</value>
+  </data>
+  <data name="LfsLFSStatusAndPendingUploadsName" xml:space="preserve">
+    <value>Status LFS dan unggahan tertunda</value>
+  </data>
+  <data name="LfsLFSViewName" xml:space="preserve">
+    <value>Tampilan LFS</value>
+  </data>
+  <data name="LfsLockChangeFailed" xml:space="preserve">
+    <value>Tidak dapat mengubah kunci. Muat ulang, lalu coba lagi.</value>
+  </data>
+  <data name="LfsLockFileButton" xml:space="preserve">
+    <value>Kunci File</value>
+  </data>
+  <data name="LfsLockIdTooltip" xml:space="preserve">
+    <value>ID Kunci {id}</value>
+  </data>
+  <data name="LfsLockOther" xml:space="preserve">
+    <value>Kunci akun lain</value>
+  </data>
+  <data name="LfsLockOwnerUnknown" xml:space="preserve">
+    <value>Pemilik tidak diketahui</value>
+  </data>
+  <data name="LfsLockYours" xml:space="preserve">
+    <value>Kunci Anda</value>
+  </data>
+  <data name="LfsLocksName" xml:space="preserve">
+    <value>Kunci</value>
+  </data>
+  <data name="LfsLocksSegment" xml:space="preserve">
+    <value>Kunci</value>
+  </data>
+  <data name="LfsLocksTab" xml:space="preserve">
+    <value>Kunci</value>
+  </data>
+  <data name="LfsNoLocks" xml:space="preserve">
+    <value>Tidak ada kunci di remote ini.</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryName" xml:space="preserve">
+    <value>Unggahan tertunda dan ringkasan</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryTab" xml:space="preserve">
+    <value>Unggahan Tertunda dan Ringkasan</value>
+  </data>
+  <data name="LfsSubtitle" xml:space="preserve">
+    <value>Kunci diverifikasi terhadap remote. Anda hanya dapat membuka kunci file yang dimiliki oleh akun Anda.</value>
+  </data>
+  <data name="LfsSummarySegment" xml:space="preserve">
+    <value>Ringkasan</value>
+  </data>
+  <data name="LfsTitle" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="LfsUnlockSelectedButton" xml:space="preserve">
+    <value>Buka Kunci yang Dipilih</value>
+  </data>
+  <data name="LfsVerifiedLFSLocksName" xml:space="preserve">
+    <value>Kunci LFS terverifikasi</value>
+  </data>
+  <data name="LineHistoryFormDetail" xml:space="preserve">
+    <value>Lacak baris-baris ini di {path} dari revisi yang dipilih.</value>
+  </data>
+  <data name="LineHistoryFormTitle" xml:space="preserve">
+    <value>Riwayat Baris</value>
+  </data>
+  <data name="LineNumberTooSmall" xml:space="preserve">
+    <value>Masukkan nomor baris 1 atau lebih.</value>
+  </data>
+  <data name="LineRangePathEmpty" xml:space="preserve">
+    <value>Masukkan jalur file di dalam repositori.</value>
+  </data>
+  <data name="LineRangePathOutside" xml:space="preserve">
+    <value>Masukkan jalur file di dalam repositori, seperti src/app.cs.</value>
+  </data>
+  <data name="LineRangeReversed" xml:space="preserve">
+    <value>Masukkan baris terakhir yang sama dengan atau setelah baris pertama.</value>
+  </data>
+  <data name="LinesNotSelectedDetail" xml:space="preserve">
+    <value>Pilih baris yang diubah atau header hunk terlebih dahulu.</value>
+  </data>
+  <data name="LocalBranchField" xml:space="preserve">
+    <value>Branch lokal</value>
+  </data>
+  <data name="LocalConnectionName" xml:space="preserve">
+    <value>Lokal</value>
+  </data>
+  <data name="MainlineAction" xml:space="preserve">
+    <value>Gunakan Induk</value>
+  </data>
+  <data name="MainlineField" xml:space="preserve">
+    <value>Induk mainline</value>
+  </data>
+  <data name="MainlineFormDetail" xml:space="preserve">
+    <value>Perubahan dihitung terhadap induk ini dari setiap commit merge yang dipilih. Induk 1 mengikuti branch yang menerima merge. Commit yang dipilih dijalankan sebagai satu urutan dan berhenti jika terjadi konflik.</value>
+  </data>
+  <data name="MainlineFormTitle" xml:space="preserve">
+    <value>Pilih Induk Merge</value>
+  </data>
+  <data name="MainlineRootCommitDetail" xml:space="preserve">
+    <value>Commit root dan commit merge tidak dapat berbagi pilihan mainline. Terapkan commit root secara terpisah.</value>
+  </data>
+  <data name="MainlineRootCommitTitle" xml:space="preserve">
+    <value>Pilih urutan commit yang berbeda</value>
+  </data>
+  <data name="MergeAction" xml:space="preserve">
+    <value>Merge</value>
+  </data>
+  <data name="MergeBranchField" xml:space="preserve">
+    <value>Branch untuk di-merge</value>
+  </data>
+  <data name="MergeFormDetail" xml:space="preserve">
+    <value>Tindakan ini melakukan merge ke branch saat ini dan menulis ulang working tree. File yang berkonflik tetap ditandai sebagai konflik hingga Anda menyelesaikannya dan melakukan commit.</value>
+  </data>
+  <data name="MergeFormTitle" xml:space="preserve">
+    <value>Merge ke “{branch}”</value>
+  </data>
+  <data name="MessageField" xml:space="preserve">
+    <value>Pesan</value>
+  </data>
+  <data name="NetworkAction" xml:space="preserve">
+    <value>{action, select, Fetch {Fetch} Pull {Pull} other {Push}}</value>
+  </data>
+  <data name="NetworkFormDetail" xml:space="preserve">
+    <value>Repositori: {path}. Tinjau sumber dan tujuan sebelum melanjutkan.</value>
+  </data>
+  <data name="NetworkIncludeTagsOption" xml:space="preserve">
+    <value>Sertakan tag</value>
+  </data>
+  <data name="NewBranchDescription" xml:space="preserve">
+    <value>Branch dibuat pada HEAD dan langsung di-checkout. Git memvalidasi namanya.</value>
+  </data>
+  <data name="NewBranchNameField" xml:space="preserve">
+    <value>Nama branch baru (opsional)</value>
+  </data>
+  <data name="NewBranchTitle" xml:space="preserve">
+    <value>Branch Baru</value>
+  </data>
+  <data name="NoLinkedWorktreesDetail" xml:space="preserve">
+    <value>Repositori ini hanya memiliki worktree utamanya, yang tidak dikunci atau dihapus oleh Git. Tambahkan worktree terlebih dahulu.</value>
+  </data>
+  <data name="NoLinkedWorktreesTitle" xml:space="preserve">
+    <value>Tidak Ada Worktree Tertaut</value>
+  </data>
+  <data name="OpenContextFileMissing" xml:space="preserve">
+    <value>File yang dipilih tidak ada di working tree saat ini.</value>
+  </data>
+  <data name="OpenContextNoRepository" xml:space="preserve">
+    <value>Buka repositori Git sebelum membuka file atau terminalnya.</value>
+  </data>
+  <data name="OpenRepositoryPickerTitle" xml:space="preserve">
+    <value>Buka Repositori</value>
+  </data>
+  <data name="OperationInProgress" xml:space="preserve">
+    <value>{kind, select, Normal {Normal sedang berlangsung · {files}} Merge {Merge sedang berlangsung · {files}} Rebase {Rebase sedang berlangsung · {files}} CherryPick {CherryPick sedang berlangsung · {files}} Revert {Revert sedang berlangsung · {files}} other {Bisect sedang berlangsung · {files}}}</value>
+  </data>
+  <data name="OutputGitOperationOutputName" xml:space="preserve">
+    <value>Output operasi Git</value>
+  </data>
+  <data name="OutputSaveButton" xml:space="preserve">
+    <value>Simpan…</value>
+  </data>
+  <data name="OutputSavePickerTitle" xml:space="preserve">
+    <value>Simpan Output Git</value>
+  </data>
+  <data name="PanelAbortButton" xml:space="preserve">
+    <value>Batalkan…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesButton" xml:space="preserve">
+    <value>Akun dan Repositori…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesMenu" xml:space="preserve">
+    <value>Akun dan Repositori…</value>
+  </data>
+  <data name="PanelActivityLogMenu" xml:space="preserve">
+    <value>Log Aktivitas…</value>
+  </data>
+  <data name="PanelAddIgnorePatternMenu" xml:space="preserve">
+    <value>Tambahkan Pola Abaikan…</value>
+  </data>
+  <data name="PanelAddRemoteName" xml:space="preserve">
+    <value>Tambahkan remote</value>
+  </data>
+  <data name="PanelAddRemoteTooltip" xml:space="preserve">
+    <value>Tambahkan remote…</value>
+  </data>
+  <data name="PanelAddSubmoduleMenu" xml:space="preserve">
+    <value>Tambahkan Submodule…</value>
+  </data>
+  <data name="PanelAddWorktreeMenu" xml:space="preserve">
+    <value>Tambahkan Worktree…</value>
+  </data>
+  <data name="PanelAllCommitsLabel" xml:space="preserve">
+    <value>Semua Commit</value>
+  </data>
+  <data name="PanelAllCommitsName" xml:space="preserve">
+    <value>Semua Commit</value>
+  </data>
+  <data name="PanelAllCommitsSegment" xml:space="preserve">
+    <value>Semua Commit</value>
+  </data>
+  <data name="PanelAmendOption" xml:space="preserve">
+    <value>Amend</value>
+  </data>
+  <data name="PanelApplyPatchMenu" xml:space="preserve">
+    <value>Terapkan Patch…</value>
+  </data>
+  <data name="PanelAuthorLabel" xml:space="preserve">
+    <value>Penulis</value>
+  </data>
+  <data name="PanelBadButton" xml:space="preserve">
+    <value>Buruk</value>
+  </data>
+  <data name="PanelBinaryFileDetail" xml:space="preserve">
+    <value>File ini tidak memiliki pratinjau teks.</value>
+  </data>
+  <data name="PanelBinaryFileTitle" xml:space="preserve">
+    <value>File biner</value>
+  </data>
+  <data name="PanelBranchLabel" xml:space="preserve">
+    <value>Branch</value>
+  </data>
+  <data name="PanelBranchMenuTooltip" xml:space="preserve">
+    <value>Perintah branch, riwayat, dan worktree</value>
+  </data>
+  <data name="PanelBranchName" xml:space="preserve">
+    <value>Branch</value>
+  </data>
+  <data name="PanelBranchesLabel" xml:space="preserve">
+    <value>Branch</value>
+  </data>
+  <data name="PanelBranchesName" xml:space="preserve">
+    <value>Branch</value>
+  </data>
+  <data name="PanelCancelOperationButton" xml:space="preserve">
+    <value>Batalkan Operasi</value>
+  </data>
+  <data name="PanelChangesSegment" xml:space="preserve">
+    <value>Perubahan</value>
+  </data>
+  <data name="PanelChooseRepositoryFolderName" xml:space="preserve">
+    <value>Pilih folder repositori</value>
+  </data>
+  <data name="PanelCloneButton" xml:space="preserve">
+    <value>Clone…</value>
+  </data>
+  <data name="PanelCloseGitPanelCloseName" xml:space="preserve">
+    <value>Tutup panel Git</value>
+  </data>
+  <data name="PanelCommitButton" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="PanelCommitChangesName" xml:space="preserve">
+    <value>Commit perubahan</value>
+  </data>
+  <data name="PanelCommitDescriptionName" xml:space="preserve">
+    <value>Deskripsi commit</value>
+  </data>
+  <data name="PanelCommitDetailViewName" xml:space="preserve">
+    <value>Tampilan detail commit</value>
+  </data>
+  <data name="PanelCommitFileTreeName" xml:space="preserve">
+    <value>Pohon file commit</value>
+  </data>
+  <data name="PanelCommitHistoryName" xml:space="preserve">
+    <value>Riwayat commit</value>
+  </data>
+  <data name="PanelCommitSegment" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="PanelCommitSignatureMenu" xml:space="preserve">
+    <value>Tanda Tangan Commit…</value>
+  </data>
+  <data name="PanelCommitSubjectName" xml:space="preserve">
+    <value>Subjek commit</value>
+  </data>
+  <data name="PanelCommitSubjectWatermark" xml:space="preserve">
+    <value>Subjek commit</value>
+  </data>
+  <data name="PanelCompareRevisionsMenu" xml:space="preserve">
+    <value>Bandingkan Revisi…</value>
+  </data>
+  <data name="PanelCopySelectedPatchMenu" xml:space="preserve">
+    <value>Salin Patch yang Dipilih</value>
+  </data>
+  <data name="PanelCreateTagName" xml:space="preserve">
+    <value>Buat tag</value>
+  </data>
+  <data name="PanelCreateTagTooltip" xml:space="preserve">
+    <value>Buat tag…</value>
+  </data>
+  <data name="PanelCurrentBranchTooltip" xml:space="preserve">
+    <value>Branch saat ini</value>
+  </data>
+  <data name="PanelDescriptionOptionalWatermark" xml:space="preserve">
+    <value>Deskripsi (opsional)</value>
+  </data>
+  <data name="PanelDiffToolMenu" xml:space="preserve">
+    <value>Alat Diff…</value>
+  </data>
+  <data name="PanelDiffToolTooltip" xml:space="preserve">
+    <value>Bandingkan pilihan di alat diff yang dikonfigurasi</value>
+  </data>
+  <data name="PanelDiscardPendingFinishMenu" xml:space="preserve">
+    <value>Buang Penyelesaian Tertunda…</value>
+  </data>
+  <data name="PanelDiscardPendingPlanButton" xml:space="preserve">
+    <value>Buang Rencana Tertunda…</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesName" xml:space="preserve">
+    <value>Buang perubahan yang dipilih</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesTooltip" xml:space="preserve">
+    <value>Buang perubahan yang dipilih</value>
+  </data>
+  <data name="PanelDownloadCheckoutObjectsMenu" xml:space="preserve">
+    <value>Unduh Objek Checkout</value>
+  </data>
+  <data name="PanelExpandFolderName" xml:space="preserve">
+    <value>Luaskan folder</value>
+  </data>
+  <data name="PanelExportPatchMenu" xml:space="preserve">
+    <value>Ekspor Patch…</value>
+  </data>
+  <data name="PanelFetchMenu" xml:space="preserve">
+    <value>Fetch…</value>
+  </data>
+  <data name="PanelFetchObjectsMenu" xml:space="preserve">
+    <value>Fetch Objek</value>
+  </data>
+  <data name="PanelFileHistoryAndBlameMenu" xml:space="preserve">
+    <value>Riwayat File dan Blame…</value>
+  </data>
+  <data name="PanelFileTreeSegment" xml:space="preserve">
+    <value>Pohon File</value>
+  </data>
+  <data name="PanelFilesMenu" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsName" xml:space="preserve">
+    <value>Filter branch dan tag</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsWatermark" xml:space="preserve">
+    <value>Filter branch dan tag</value>
+  </data>
+  <data name="PanelFinishMenu" xml:space="preserve">
+    <value>Selesaikan…</value>
+  </data>
+  <data name="PanelFooterConnection" xml:space="preserve">
+    <value>Koneksi · {name}</value>
+  </data>
+  <data name="PanelFooterGitUser" xml:space="preserve">
+    <value>· git sebagai {user}</value>
+  </data>
+  <data name="PanelGitFlowMenu" xml:space="preserve">
+    <value>Git Flow</value>
+  </data>
+  <data name="PanelGitLFSMenu" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="PanelGitPanelName" xml:space="preserve">
+    <value>Panel Git</value>
+  </data>
+  <data name="PanelGitSettingsMenu" xml:space="preserve">
+    <value>Pengaturan Git…</value>
+  </data>
+  <data name="PanelGitSettingsTooltip" xml:space="preserve">
+    <value>Pengaturan Git yang digunakan bersama oleh semua panel Git</value>
+  </data>
+  <data name="PanelGoodButton" xml:space="preserve">
+    <value>Baik</value>
+  </data>
+  <data name="PanelInitializeButton" xml:space="preserve">
+    <value>Inisialisasi…</value>
+  </data>
+  <data name="PanelInitializeMenu" xml:space="preserve">
+    <value>Inisialisasi…</value>
+  </data>
+  <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
+    <value>Inisialisasi Submodule…</value>
+  </data>
+  <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
+    <value>Rebase Interaktif…</value>
+  </data>
+  <data name="PanelInvestigateMenu" xml:space="preserve">
+    <value>Selidiki</value>
+  </data>
+  <data name="PanelLineHistoryMenu" xml:space="preserve">
+    <value>Riwayat Baris…</value>
+  </data>
+  <data name="PanelLoadMoreCommitsButton" xml:space="preserve">
+    <value>Muat Lebih Banyak Commit</value>
+  </data>
+  <data name="PanelLocalChangesLabel" xml:space="preserve">
+    <value>Perubahan Lokal</value>
+  </data>
+  <data name="PanelLocalChangesName" xml:space="preserve">
+    <value>Perubahan Lokal</value>
+  </data>
+  <data name="PanelLocalChangesSegment" xml:space="preserve">
+    <value>Perubahan Lokal</value>
+  </data>
+  <data name="PanelLockFileMenu" xml:space="preserve">
+    <value>Kunci File…</value>
+  </data>
+  <data name="PanelLockWorktreeMenu" xml:space="preserve">
+    <value>Kunci Worktree…</value>
+  </data>
+  <data name="PanelMeasureStatusReadTimeMenu" xml:space="preserve">
+    <value>Ukur Waktu Baca Status…</value>
+  </data>
+  <data name="PanelMergeToolMenu" xml:space="preserve">
+    <value>Alat Merge…</value>
+  </data>
+  <data name="PanelMergeToolTooltip" xml:space="preserve">
+    <value>Selesaikan konflik yang dipilih di alat merge yang dikonfigurasi</value>
+  </data>
+  <data name="PanelNewBranchAtRevisionMenu" xml:space="preserve">
+    <value>Branch Baru pada Revisi…</value>
+  </data>
+  <data name="PanelNextConflictName" xml:space="preserve">
+    <value>Konflik berikutnya</value>
+  </data>
+  <data name="PanelNextConflictTooltip" xml:space="preserve">
+    <value>Konflik berikutnya</value>
+  </data>
+  <data name="PanelNoFileSelectedBody" xml:space="preserve">
+    <value>Pilih file untuk melihat isinya pada commit ini.</value>
+  </data>
+  <data name="PanelNoFileSelectedHeading" xml:space="preserve">
+    <value>Tidak ada file yang dipilih</value>
+  </data>
+  <data name="PanelOpenARecentlyUsedRepositoryTooltip" xml:space="preserve">
+    <value>Buka repositori yang baru digunakan</value>
+  </data>
+  <data name="PanelOpenARepositoryLabel" xml:space="preserve">
+    <value>Buka repositori</value>
+  </data>
+  <data name="PanelOpenCurrentBranchOnHostMenu" xml:space="preserve">
+    <value>Buka Branch Saat Ini di Host</value>
+  </data>
+  <data name="PanelOpenInMenu" xml:space="preserve">
+    <value>Buka di</value>
+  </data>
+  <data name="PanelOpenNotificationsMenu" xml:space="preserve">
+    <value>Buka Notifikasi</value>
+  </data>
+  <data name="PanelOpenPullRequestMenu" xml:space="preserve">
+    <value>Buka Pull Request…</value>
+  </data>
+  <data name="PanelOpenRecentLabel" xml:space="preserve">
+    <value>Buka Terbaru</value>
+  </data>
+  <data name="PanelOpenRecentName" xml:space="preserve">
+    <value>Buka Terbaru</value>
+  </data>
+  <data name="PanelOpenRepositoryButton" xml:space="preserve">
+    <value>Buka Repositori</value>
+  </data>
+  <data name="PanelOpenRepositoryDescription" xml:space="preserve">
+    <value>Pilih folder repositori pada koneksi ini. Asura menggunakan Git yang terpasang di sana.</value>
+  </data>
+  <data name="PanelOpenRepositoryOnHostMenu" xml:space="preserve">
+    <value>Buka Repositori di Host</value>
+  </data>
+  <data name="PanelOpenSelectedCommitOnHostMenu" xml:space="preserve">
+    <value>Buka Commit yang Dipilih di Host</value>
+  </data>
+  <data name="PanelParentsLabel" xml:space="preserve">
+    <value>Induk</value>
+  </data>
+  <data name="PanelPatchesMenu" xml:space="preserve">
+    <value>Patch</value>
+  </data>
+  <data name="PanelPreviewMergeConflictsMenu" xml:space="preserve">
+    <value>Pratinjau Konflik Merge…</value>
+  </data>
+  <data name="PanelPreviousConflictName" xml:space="preserve">
+    <value>Konflik sebelumnya</value>
+  </data>
+  <data name="PanelPreviousConflictTooltip" xml:space="preserve">
+    <value>Konflik sebelumnya</value>
+  </data>
+  <data name="PanelPruneStaleRemoteBranchesMenu" xml:space="preserve">
+    <value>Pangkas Branch Remote Usang…</value>
+  </data>
+  <data name="PanelPublishMenu" xml:space="preserve">
+    <value>Publikasikan…</value>
+  </data>
+  <data name="PanelPullMenu" xml:space="preserve">
+    <value>Pull…</value>
+  </data>
+  <data name="PanelPullName" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="PanelPullThenPushName" xml:space="preserve">
+    <value>Pull, lalu push</value>
+  </data>
+  <data name="PanelPullThenPushTooltip" xml:space="preserve">
+    <value>Pull, lalu push</value>
+  </data>
+  <data name="PanelPullTooltip" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="PanelPushMenu" xml:space="preserve">
+    <value>Push…</value>
+  </data>
+  <data name="PanelPushName" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="PanelPushTooltip" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="PanelReadingFileHeading" xml:space="preserve">
+    <value>Membaca file…</value>
+  </data>
+  <data name="PanelRecoverFromReflogMenu" xml:space="preserve">
+    <value>Pulihkan dari Reflog…</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateName" xml:space="preserve">
+    <value>Muat ulang status repositori</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateTooltip" xml:space="preserve">
+    <value>Muat ulang status repositori</value>
+  </data>
+  <data name="PanelRefsLabel" xml:space="preserve">
+    <value>Ref</value>
+  </data>
+  <data name="PanelRemoteLabel" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="PanelRemoteMenuTooltip" xml:space="preserve">
+    <value>Perintah remote dan hosting</value>
+  </data>
+  <data name="PanelRemoteName" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="PanelRemotesLabel" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="PanelRemotesName" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
+    <value>Hapus Submodule…</value>
+  </data>
+  <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
+    <value>Hapus Upstream…</value>
+  </data>
+  <data name="PanelRemoveWorktreeMenu" xml:space="preserve">
+    <value>Hapus Worktree…</value>
+  </data>
+  <data name="PanelRepositoryIdentityAndSigningMenu" xml:space="preserve">
+    <value>Identitas dan Penandatanganan Repositori…</value>
+  </data>
+  <data name="PanelRepositoryMenu" xml:space="preserve">
+    <value>Repositori</value>
+  </data>
+  <data name="PanelRepositoryPathLabel" xml:space="preserve">
+    <value>Jalur repositori</value>
+  </data>
+  <data name="PanelRepositoryPathName" xml:space="preserve">
+    <value>Jalur repositori</value>
+  </data>
+  <data name="PanelRepositoryPathPlaceholder" xml:space="preserve">
+    <value>/jalur/ke/repositori</value>
+  </data>
+  <data name="PanelRepositorySectionName" xml:space="preserve">
+    <value>Bagian repositori</value>
+  </data>
+  <data name="PanelRepositorySectionsName" xml:space="preserve">
+    <value>Bagian repositori</value>
+  </data>
+  <data name="PanelRepositoryStatisticsMenu" xml:space="preserve">
+    <value>Statistik Repositori…</value>
+  </data>
+  <data name="PanelResetBisectButton" xml:space="preserve">
+    <value>Atur Ulang Bisect</value>
+  </data>
+  <data name="PanelResizeCommitDetailsName" xml:space="preserve">
+    <value>Ubah ukuran detail commit</value>
+  </data>
+  <data name="PanelResizeCommitDiffName" xml:space="preserve">
+    <value>Ubah ukuran diff commit</value>
+  </data>
+  <data name="PanelResizeDiffName" xml:space="preserve">
+    <value>Ubah ukuran diff</value>
+  </data>
+  <data name="PanelResizeRepositorySidebarName" xml:space="preserve">
+    <value>Ubah ukuran bilah samping repositori</value>
+  </data>
+  <data name="PanelResolveConflictButton" xml:space="preserve">
+    <value>Selesaikan Konflik…</value>
+  </data>
+  <data name="PanelRestoreFileFromRevisionMenu" xml:space="preserve">
+    <value>Pulihkan File dari Revisi…</value>
+  </data>
+  <data name="PanelResumePendingFinishMenu" xml:space="preserve">
+    <value>Lanjutkan Penyelesaian Tertunda…</value>
+  </data>
+  <data name="PanelReviewAndResumeFinishButton" xml:space="preserve">
+    <value>Tinjau dan Lanjutkan Penyelesaian…</value>
+  </data>
+  <data name="PanelReviewSelectionWithAgentMenu" xml:space="preserve">
+    <value>Tinjau Pilihan dengan Agen</value>
+  </data>
+  <data name="PanelRunCustomCommandMenu" xml:space="preserve">
+    <value>Jalankan Perintah Kustom…</value>
+  </data>
+  <data name="PanelSHALabel" xml:space="preserve">
+    <value>SHA</value>
+  </data>
+  <data name="PanelSaveSelectedPatchMenu" xml:space="preserve">
+    <value>Simpan Patch yang Dipilih…</value>
+  </data>
+  <data name="PanelSelectedFileMenu" xml:space="preserve">
+    <value>File yang Dipilih</value>
+  </data>
+  <data name="PanelSetUpForRepositoryMenu" xml:space="preserve">
+    <value>Siapkan untuk Repositori</value>
+  </data>
+  <data name="PanelSetUpstreamMenu" xml:space="preserve">
+    <value>Atur Upstream…</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersChangesTooltip" xml:space="preserve">
+    <value>Tampilkan atau sembunyikan perubahan folder ini</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersFilesTooltip" xml:space="preserve">
+    <value>Tampilkan atau sembunyikan file folder ini</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersRefsTooltip" xml:space="preserve">
+    <value>Tampilkan atau sembunyikan ref folder ini</value>
+  </data>
+  <data name="PanelSkipButton" xml:space="preserve">
+    <value>Lewati</value>
+  </data>
+  <data name="PanelSkipCandidateButton" xml:space="preserve">
+    <value>Lewati Kandidat</value>
+  </data>
+  <data name="PanelStageAllButton" xml:space="preserve">
+    <value>Stage Semua</value>
+  </data>
+  <data name="PanelStageAllName" xml:space="preserve">
+    <value>Stage Semua</value>
+  </data>
+  <data name="PanelStageButton" xml:space="preserve">
+    <value>Stage</value>
+  </data>
+  <data name="PanelStageEveryUnstagedChangeTooltip" xml:space="preserve">
+    <value>Stage semua perubahan yang belum di-stage</value>
+  </data>
+  <data name="PanelStageSelectedChangesName" xml:space="preserve">
+    <value>Stage perubahan yang dipilih</value>
+  </data>
+  <data name="PanelStageSelectedChangesTooltip" xml:space="preserve">
+    <value>Stage perubahan yang dipilih</value>
+  </data>
+  <data name="PanelStagedChangesName" xml:space="preserve">
+    <value>Perubahan yang di-stage</value>
+  </data>
+  <data name="PanelStagedChangesTreeName" xml:space="preserve">
+    <value>Pohon perubahan yang di-stage</value>
+  </data>
+  <data name="PanelStagedLabel" xml:space="preserve">
+    <value>Di-stage</value>
+  </data>
+  <data name="PanelStartBisectMenu" xml:space="preserve">
+    <value>Mulai Bisect…</value>
+  </data>
+  <data name="PanelStartMenu" xml:space="preserve">
+    <value>Mulai…</value>
+  </data>
+  <data name="PanelStashSelectedFilesMenu" xml:space="preserve">
+    <value>Stash File yang Dipilih…</value>
+  </data>
+  <data name="PanelStashWorkingChangesName" xml:space="preserve">
+    <value>Stash perubahan kerja</value>
+  </data>
+  <data name="PanelStashWorkingChangesTooltip" xml:space="preserve">
+    <value>Stash perubahan kerja</value>
+  </data>
+  <data name="PanelStashesLabel" xml:space="preserve">
+    <value>Stash</value>
+  </data>
+  <data name="PanelStashesName" xml:space="preserve">
+    <value>Stash</value>
+  </data>
+  <data name="PanelStatusAndLocksMenu" xml:space="preserve">
+    <value>Status dan Kunci…</value>
+  </data>
+  <data name="PanelStatusNoRepository" xml:space="preserve">
+    <value>Buka repositori</value>
+  </data>
+  <data name="PanelSubmodulesLabel" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="PanelSubmodulesMenu" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="PanelSubmodulesName" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
+    <value>Sinkronkan Submodule…</value>
+  </data>
+  <data name="PanelTagsLabel" xml:space="preserve">
+    <value>Tag</value>
+  </data>
+  <data name="PanelTagsName" xml:space="preserve">
+    <value>Tag</value>
+  </data>
+  <data name="PanelTerminalMenu" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="PanelToolsLabel" xml:space="preserve">
+    <value>Alat</value>
+  </data>
+  <data name="PanelToolsMenuTooltip" xml:space="preserve">
+    <value>Alat inspeksi, patch, dan repositori</value>
+  </data>
+  <data name="PanelToolsName" xml:space="preserve">
+    <value>Alat</value>
+  </data>
+  <data name="PanelTrackPatternMenu" xml:space="preserve">
+    <value>Lacak Pola…</value>
+  </data>
+  <data name="PanelTrackingMenu" xml:space="preserve">
+    <value>Pelacakan</value>
+  </data>
+  <data name="PanelTrustRepositoryButton" xml:space="preserve">
+    <value>Percayai Repositori…</value>
+  </data>
+  <data name="PanelUnlockFileMenu" xml:space="preserve">
+    <value>Buka Kunci File…</value>
+  </data>
+  <data name="PanelUnlockWorktreeMenu" xml:space="preserve">
+    <value>Buka Kunci Worktree…</value>
+  </data>
+  <data name="PanelUnstageAllButton" xml:space="preserve">
+    <value>Unstage Semua</value>
+  </data>
+  <data name="PanelUnstageAllName" xml:space="preserve">
+    <value>Unstage Semua</value>
+  </data>
+  <data name="PanelUnstageButton" xml:space="preserve">
+    <value>Unstage</value>
+  </data>
+  <data name="PanelUnstageEveryStagedChangeTooltip" xml:space="preserve">
+    <value>Unstage semua perubahan yang di-stage</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesName" xml:space="preserve">
+    <value>Unstage perubahan yang dipilih</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesTooltip" xml:space="preserve">
+    <value>Unstage perubahan yang dipilih</value>
+  </data>
+  <data name="PanelUnstagedChangesName" xml:space="preserve">
+    <value>Perubahan yang belum di-stage</value>
+  </data>
+  <data name="PanelUnstagedChangesTreeName" xml:space="preserve">
+    <value>Pohon perubahan yang belum di-stage</value>
+  </data>
+  <data name="PanelUnstagedLabel" xml:space="preserve">
+    <value>Belum Di-stage</value>
+  </data>
+  <data name="PanelUntrackPatternMenu" xml:space="preserve">
+    <value>Hentikan Pelacakan Pola…</value>
+  </data>
+  <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
+    <value>Perbarui Submodule…</value>
+  </data>
+  <data name="PanelWorktreesLabel" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="PanelWorktreesMenu" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="PanelWorktreesName" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="PatchContentField" xml:space="preserve">
+    <value>Konten patch</value>
+  </data>
+  <data name="PatchTooLargeDetail" xml:space="preserve">
+    <value>Patch ini melebihi batas pratinjau. Ekspor rentang commit sebagai gantinya.</value>
+  </data>
+  <data name="PathPatternField" xml:space="preserve">
+    <value>Pola jalur</value>
+  </data>
+  <data name="PickerBrowsingConnection" xml:space="preserve">
+    <value>Menjelajahi “{name}”.</value>
+  </data>
+  <data name="PickerBrowsingThisComputer" xml:space="preserve">
+    <value>Menjelajahi komputer ini.</value>
+  </data>
+  <data name="PickerBrowsingThisMac" xml:space="preserve">
+    <value>Menjelajahi Mac ini.</value>
+  </data>
+  <data name="PickerFolderRow" xml:space="preserve">
+    <value>Folder {name}</value>
+  </data>
+  <data name="PickerNewFolderNote" xml:space="preserve">
+    <value>Folder baru bernama “{name}” akan dibuat di dalam folder yang Anda pilih.</value>
+  </data>
+  <data name="PickerRepositoriesMarked" xml:space="preserve">
+    <value>Folder yang berisi repositori ditandai.</value>
+  </data>
+  <data name="PickerRepositoryRow" xml:space="preserve">
+    <value>Repositori {name}</value>
+  </data>
+  <data name="PullAutostashOption" xml:space="preserve">
+    <value>Stash suntingan lokal terlebih dahulu dan pulihkan setelahnya</value>
+  </data>
+  <data name="PullRequestAction" xml:space="preserve">
+    <value>Buka Pull Request</value>
+  </data>
+  <data name="PullRequestFormDetail" xml:space="preserve">
+    <value>Situs hosting akan terbuka dengan branch-branch ini. Tinjau dan kirim pull request di sana.</value>
+  </data>
+  <data name="PullRequestFormTitle" xml:space="preserve">
+    <value>Buka Pull Request</value>
+  </data>
+  <data name="PullRequestSourceField" xml:space="preserve">
+    <value>Branch sumber</value>
+  </data>
+  <data name="PullRequestTargetField" xml:space="preserve">
+    <value>Branch target</value>
+  </data>
+  <data name="PullSourceField" xml:space="preserve">
+    <value>Branch remote (opsional)</value>
+  </data>
+  <data name="PullStrategyFastForward" xml:space="preserve">
+    <value>Hanya Fast-Forward</value>
+  </data>
+  <data name="PullStrategyField" xml:space="preserve">
+    <value>Strategi pull</value>
+  </data>
+  <data name="PullStrategyMerge" xml:space="preserve">
+    <value>Merge</value>
+  </data>
+  <data name="PullStrategyRebase" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="PushDestinationField" xml:space="preserve">
+    <value>Branch tujuan (opsional)</value>
+  </data>
+  <data name="PushForceOption" xml:space="preserve">
+    <value>Force with lease</value>
+  </data>
+  <data name="PushSourceField" xml:space="preserve">
+    <value>Branch atau revisi sumber (opsional)</value>
+  </data>
+  <data name="RebaseAction" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="RebaseDialogAutostashOption" xml:space="preserve">
+    <value>Stash suntingan lokal dan pulihkan setelahnya</value>
+  </data>
+  <data name="RebaseDialogBaseLabel" xml:space="preserve">
+    <value>Rebase ke {revision}</value>
+  </data>
+  <data name="RebaseDialogCommitMessageName" xml:space="preserve">
+    <value>Pesan commit</value>
+  </data>
+  <data name="RebaseDialogDragHandleTooltip" xml:space="preserve">
+    <value>Seret untuk mengurutkan ulang commit ini, atau gunakan tombol panah.</value>
+  </data>
+  <data name="RebaseDialogDragHint" xml:space="preserve">
+    <value>Pindahkan “{subject}” ke “{target}”. Lepaskan untuk memperbarui rencana.</value>
+  </data>
+  <data name="RebaseDialogInteractiveRebaseTitle" xml:space="preserve">
+    <value>Rebase Interaktif</value>
+  </data>
+  <data name="RebaseDialogInvalidPlan" xml:space="preserve">
+    <value>Squash dan fixup memerlukan commit sebelumnya. Reword memerlukan pesan.</value>
+  </data>
+  <data name="RebaseDialogMoveEarlierTooltip" xml:space="preserve">
+    <value>Pindah ke lebih awal</value>
+  </data>
+  <data name="RebaseDialogMoveLaterTooltip" xml:space="preserve">
+    <value>Pindah ke lebih akhir</value>
+  </data>
+  <data name="RebaseDialogRebaseActionName" xml:space="preserve">
+    <value>Tindakan rebase</value>
+  </data>
+  <data name="RebaseDialogRebaseButton" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="RebaseDialogRebaseStepsName" xml:space="preserve">
+    <value>Langkah rebase</value>
+  </data>
+  <data name="RebaseDialogSubtitle" xml:space="preserve">
+    <value>Commit dijalankan dari atas ke bawah. Tindakan ini menulis ulang riwayat; commit yang sudah dipublikasikan mungkin memerlukan push dengan force-with-lease.</value>
+  </data>
+  <data name="RebaseDialogUpdateAffectedBranchesOption" xml:space="preserve">
+    <value>Perbarui branch yang terpengaruh</value>
+  </data>
+  <data name="RebaseFormDetail" xml:space="preserve">
+    <value>Commit yang unik untuk “{branch}” diputar ulang di atas branch yang dipilih, menulis ulang identitasnya. Rebase yang menemui konflik akan dibatalkan, membiarkan branch seperti semula.</value>
+  </data>
+  <data name="RebaseFormTitle" xml:space="preserve">
+    <value>Rebase “{branch}”</value>
+  </data>
+  <data name="RebaseMoveEarlierName" xml:space="preserve">
+    <value>Pindahkan “{subject}” ke lebih awal</value>
+  </data>
+  <data name="RebaseMoveLaterName" xml:space="preserve">
+    <value>Pindahkan “{subject}” ke lebih akhir</value>
+  </data>
+  <data name="RebaseOntoField" xml:space="preserve">
+    <value>Ke branch</value>
+  </data>
+  <data name="RebaseRangeAction" xml:space="preserve">
+    <value>Edit Rencana Rebase…</value>
+  </data>
+  <data name="RebaseRangeDetail" xml:space="preserve">
+    <value>Commit setelah basis ini, hingga HEAD, terbuka di editor rencana rebase.</value>
+  </data>
+  <data name="RebaseRangeTitle" xml:space="preserve">
+    <value>Pilih Rentang Rebase</value>
+  </data>
+  <data name="RebaseRangeUnsupported" xml:space="preserve">
+    <value>Pilih hingga 1.000 commit tanpa commit merge di antaranya. Untuk me-rebase commit merge, jalankan rebase di Terminal.</value>
+  </data>
+  <data name="RecoveryBranchField" xml:space="preserve">
+    <value>Nama branch pemulihan</value>
+  </data>
+  <data name="RefCurrentBranch" xml:space="preserve">
+    <value>Branch saat ini</value>
+  </data>
+  <data name="ReflogCreateBranchAction" xml:space="preserve">
+    <value>Buat Branch</value>
+  </data>
+  <data name="ReflogEntryField" xml:space="preserve">
+    <value>Entri reflog</value>
+  </data>
+  <data name="ReflogFormDetail" xml:space="preserve">
+    <value>Pilih entri untuk dipertahankan sebagai branch baru.</value>
+  </data>
+  <data name="ReflogFormTitle" xml:space="preserve">
+    <value>Pulihkan dari Reflog</value>
+  </data>
+  <data name="RefusalCommit" xml:space="preserve">
+    <value>Asura tidak dapat menemukan commit tersebut. Periksa ID-nya, lalu coba lagi.</value>
+  </data>
+  <data name="RefusalComparison" xml:space="preserve">
+    <value>Asura tidak dapat membandingkan revisi-revisi tersebut. Pilih kembali, lalu coba lagi.</value>
+  </data>
+  <data name="RefusalFileHistory" xml:space="preserve">
+    <value>Asura tidak dapat membaca riwayat file ini pada revisi tersebut. Pilih revisi lain, lalu coba lagi.</value>
+  </data>
+  <data name="RefusalHistoryFilter" xml:space="preserve">
+    <value>Asura tidak dapat mencari riwayat dengan filter tersebut. Periksa branch, penulis, jalur, dan teksnya, lalu coba lagi.</value>
+  </data>
+  <data name="RefusalHostedRepositories" xml:space="preserve">
+    <value>Asura tidak dapat menampilkan daftar repositori untuk akun ini. Periksa alamat API HTTPS dan akunnya, lalu coba lagi.</value>
+  </data>
+  <data name="RefusalOpenRepository" xml:space="preserve">
+    <value>Asura tidak dapat membuka repositori di jalur tersebut. Pilih folder repositorinya, lalu coba lagi.</value>
+  </data>
+  <data name="RefusalOperation" xml:space="preserve">
+    <value>Asura tidak memulai tindakan Git tersebut karena sebagian di antaranya tidak lagi sesuai dengan repositori. Muat ulang, periksa branch, commit, atau file yang Anda pilih, lalu coba lagi.</value>
+  </data>
+  <data name="RefusalRebaseRange" xml:space="preserve">
+    <value>Asura tidak dapat merencanakan rebase untuk commit-commit tersebut. Pilih kembali commit-nya, lalu coba lagi.</value>
+  </data>
+  <data name="RefusalRecentRepositories" xml:space="preserve">
+    <value>Asura tidak dapat membaca daftar repositori terbaru. Buka repositori dengan memilih foldernya sebagai gantinya.</value>
+  </data>
+  <data name="RefusalRepositoryDestination" xml:space="preserve">
+    <value>Asura tidak dapat membuat repositori di sana. Pilih folder kosong yang dapat Anda tulisi, dan nama branch yang valid, lalu coba lagi.</value>
+  </data>
+  <data name="RefusalSpecialist" xml:space="preserve">
+    <value>Asura tidak dapat memuat tampilan ini untuk pilihan saat ini. Muat ulang, lalu pilih lagi.</value>
+  </data>
+  <data name="RemoteEditorNameEmpty" xml:space="preserve">
+    <value>Masukkan nama untuk remote.</value>
+  </data>
+  <data name="RemoteEditorNameName" xml:space="preserve">
+    <value>Nama remote</value>
+  </data>
+  <data name="RemoteEditorRemoteURLName" xml:space="preserve">
+    <value>URL remote</value>
+  </data>
+  <data name="RemoteEditorSubtitle" xml:space="preserve">
+    <value>Git di remote akan memeriksa apakah URL dapat dijangkau saat berikutnya digunakan.</value>
+  </data>
+  <data name="RemoteEditorURLLabel" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="RemoteEditorUrlEmpty" xml:space="preserve">
+    <value>Masukkan URL remote.</value>
+  </data>
+  <data name="RemoteField" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="RenameBranchAction" xml:space="preserve">
+    <value>Ubah Nama</value>
+  </data>
+  <data name="RenameBranchDescription" xml:space="preserve">
+    <value>Hanya nama branch itu sendiri yang berubah; upstream-nya tetap mengarah ke tempat yang sama.</value>
+  </data>
+  <data name="RenameBranchTitle" xml:space="preserve">
+    <value>Ubah Nama Branch</value>
+  </data>
+  <data name="RepositoryBrowserEmptyBody" xml:space="preserve">
+    <value>Buka folder ini sebagai repositori, atau naik satu tingkat.</value>
+  </data>
+  <data name="RepositoryBrowserFolderPathName" xml:space="preserve">
+    <value>Jalur folder</value>
+  </data>
+  <data name="RepositoryBrowserFoldersName" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="RepositoryBrowserGoToParentFolderName" xml:space="preserve">
+    <value>Buka folder induk</value>
+  </data>
+  <data name="RepositoryBrowserNoFoldersHereHeading" xml:space="preserve">
+    <value>Tidak ada folder di sini</value>
+  </data>
+  <data name="RepositoryBrowserParentFolderTooltip" xml:space="preserve">
+    <value>Folder induk</value>
+  </data>
+  <data name="RepositoryBrowserReadingFolderHeading" xml:space="preserve">
+    <value>Membaca folder…</value>
+  </data>
+  <data name="RepositoryBrowserRepositoryChip" xml:space="preserve">
+    <value>Repositori</value>
+  </data>
+  <data name="RepositoryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada repositori} other {# repositori}}</value>
+  </data>
+  <data name="RepositoryCreationCanceledDetail" xml:space="preserve">
+    <value>Pembuatan repositori dibatalkan. Periksa tujuan sebelum mencoba lagi.</value>
+  </data>
+  <data name="RepositoryFilesTitle" xml:space="preserve">
+    <value>File Repositori</value>
+  </data>
+  <data name="RepositoryPickerOpenGitRepositoryTitle" xml:space="preserve">
+    <value>Buka Repositori Git</value>
+  </data>
+  <data name="RepositoryStatusAccessibleName" xml:space="preserve">
+    <value>Status repositori: {status}</value>
+  </data>
+  <data name="RepositoryStatusConflicts" xml:space="preserve">
+    <value>Konflik belum diselesaikan</value>
+  </data>
+  <data name="RepositoryStatusNone" xml:space="preserve">
+    <value>Tidak ada repositori terbuka</value>
+  </data>
+  <data name="RepositoryStatusOpening" xml:space="preserve">
+    <value>Membuka repositori</value>
+  </data>
+  <data name="RepositoryStatusReady" xml:space="preserve">
+    <value>Repositori siap</value>
+  </data>
+  <data name="RepositoryStatusRunning" xml:space="preserve">
+    <value>Menjalankan operasi Git</value>
+  </data>
+  <data name="RepositoryStatusUnavailable" xml:space="preserve">
+    <value>Repositori tidak tersedia</value>
+  </data>
+  <data name="RepositoryTerminalTitle" xml:space="preserve">
+    <value>Terminal Repositori</value>
+  </data>
+  <data name="RepositoryUrlField" xml:space="preserve">
+    <value>URL repositori</value>
+  </data>
+  <data name="ResetNotice" xml:space="preserve">
+    <value>{mode, select, Soft {Soft reset memindahkan {branch}. Hard reset juga membuang suntingan file terlacak. Riwayat yang sudah dipublikasikan mungkin memerlukan push dengan force-with-lease.} Mixed {Mixed reset memindahkan {branch}. Hard reset juga membuang suntingan file terlacak. Riwayat yang sudah dipublikasikan mungkin memerlukan push dengan force-with-lease.} other {Hard reset memindahkan {branch} dan membuang suntingan file terlacak. Riwayat yang sudah dipublikasikan mungkin memerlukan push dengan force-with-lease.}}</value>
+  </data>
+  <data name="RestoreFileAction" xml:space="preserve">
+    <value>Pulihkan File</value>
+  </data>
+  <data name="RestoreFileFormDetail" xml:space="preserve">
+    <value>Tindakan ini mengganti file di working tree Anda dengan versi yang tercatat. Index tidak diubah.</value>
+  </data>
+  <data name="RestoreFileFormTitle" xml:space="preserve">
+    <value>Pulihkan File dari Revisi</value>
+  </data>
+  <data name="RevisionCount" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada revisi} other {# revisi}}</value>
+  </data>
+  <data name="RevisionField" xml:space="preserve">
+    <value>Revisi</value>
+  </data>
+  <data name="RevisionRangeField" xml:space="preserve">
+    <value>Rentang revisi</value>
+  </data>
+  <data name="RevisionsMoreAvailable" xml:space="preserve">
+    <value>{revisions} · lebih banyak tersedia</value>
+  </data>
+  <data name="SavePatchFailed" xml:space="preserve">
+    <value>Tidak Dapat Menyimpan Patch</value>
+  </data>
+  <data name="SavePatchPickerTitle" xml:space="preserve">
+    <value>Simpan Patch</value>
+  </data>
+  <data name="SaveRevisionFailed" xml:space="preserve">
+    <value>Tidak Dapat Menyimpan Revisi</value>
+  </data>
+  <data name="SaveRevisionPickerTitle" xml:space="preserve">
+    <value>Simpan Revisi</value>
+  </data>
+  <data name="SaveStashAction" xml:space="preserve">
+    <value>Simpan Stash</value>
+  </data>
+  <data name="SaveStashDetail" xml:space="preserve">
+    <value>{count, plural, =0 {Stash semua perubahan kerja.} other {Stash # file yang dipilih.}}</value>
+  </data>
+  <data name="SaveStashTitle" xml:space="preserve">
+    <value>Simpan Stash</value>
+  </data>
+  <data name="SettingsBackgroundFetchDescription" xml:space="preserve">
+    <value>Melakukan fetch dari setiap remote setiap lima menit saat repositori terbuka.</value>
+  </data>
+  <data name="SettingsCharactersLabel" xml:space="preserve">
+    <value>karakter</value>
+  </data>
+  <data name="SettingsChooseSpellingDictionaryFileName" xml:space="preserve">
+    <value>Pilih file kamus ejaan</value>
+  </data>
+  <data name="SettingsCommitMessagesHeading" xml:space="preserve">
+    <value>Pesan commit</value>
+  </data>
+  <data name="SettingsDeleteCommandTooltip" xml:space="preserve">
+    <value>Hapus perintah</value>
+  </data>
+  <data name="SettingsDeleteSelectedCommandName" xml:space="preserve">
+    <value>Hapus perintah yang dipilih</value>
+  </data>
+  <data name="SettingsDiffsDescription" xml:space="preserve">
+    <value>Cara panel Git menampilkan perubahan. Menu Tampilan panel memperbarui pengaturan yang sama.</value>
+  </data>
+  <data name="SettingsDiffsHeading" xml:space="preserve">
+    <value>Diff</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundLabel" xml:space="preserve">
+    <value>Fetch di latar belakang</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundName" xml:space="preserve">
+    <value>Fetch di latar belakang</value>
+  </data>
+  <data name="SettingsGitCommandDescription" xml:space="preserve">
+    <value>Pilihan di sini berlaku untuk setiap panel Git. Identitas dan penandatanganan repositori diatur di panelnya, dari Alat ▸ Repositori.</value>
+  </data>
+  <data name="SettingsGitCommandHeading" xml:space="preserve">
+    <value>Perintah Git</value>
+  </data>
+  <data name="SettingsGitExecutableDescription" xml:space="preserve">
+    <value>Program yang dijalankan oleh setiap panel Git, pada koneksi panel itu sendiri: nama perintah seperti git, atau jalur lengkap.</value>
+  </data>
+  <data name="SettingsGitExecutableLabel" xml:space="preserve">
+    <value>Executable Git</value>
+  </data>
+  <data name="SettingsGitExecutableName" xml:space="preserve">
+    <value>Executable Git</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsInDiffsName" xml:space="preserve">
+    <value>Sorot kata yang berubah di diff</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsLabel" xml:space="preserve">
+    <value>Sorot kata yang berubah</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesInDiffsName" xml:space="preserve">
+    <value>Abaikan perubahan whitespace di diff</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesLabel" xml:space="preserve">
+    <value>Abaikan perubahan whitespace</value>
+  </data>
+  <data name="SettingsNoSavedCommandsLabel" xml:space="preserve">
+    <value>Tidak ada perintah tersimpan.</value>
+  </data>
+  <data name="SettingsPageDescription" xml:space="preserve">
+    <value>Pilihan yang berlaku untuk setiap panel Git. Identitas dan penandatanganan repositori diatur di panelnya, dari Alat ▸ Repositori.</value>
+  </data>
+  <data name="SettingsSavedCommandsDescription" xml:space="preserve">
+    <value>Perintah yang disimpan dari Jalankan Perintah Kustom… di panel Git. Setiap panel Git menawarkannya.</value>
+  </data>
+  <data name="SettingsSavedCommandsHeading" xml:space="preserve">
+    <value>Perintah tersimpan</value>
+  </data>
+  <data name="SettingsSavedCommandsName" xml:space="preserve">
+    <value>Perintah tersimpan</value>
+  </data>
+  <data name="SettingsShowDiffsSideBySideName" xml:space="preserve">
+    <value>Tampilkan diff berdampingan</value>
+  </data>
+  <data name="SettingsShowSideBySideLabel" xml:space="preserve">
+    <value>Tampilkan berdampingan</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersInDiffsName" xml:space="preserve">
+    <value>Tampilkan karakter whitespace di diff</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersLabel" xml:space="preserve">
+    <value>Tampilkan karakter whitespace</value>
+  </data>
+  <data name="SettingsSpellingDictionaryDescription" xml:space="preserve">
+    <value>File teks UTF-8 di komputer ini dengan satu kata per baris. Periksa Ejaan mencari kata-kata pesan commit di dalamnya.</value>
+  </data>
+  <data name="SettingsSpellingDictionaryFileName" xml:space="preserve">
+    <value>File kamus ejaan</value>
+  </data>
+  <data name="SettingsSpellingDictionaryLabel" xml:space="preserve">
+    <value>Kamus ejaan</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideDescription" xml:space="preserve">
+    <value>Jumlah yang ditampilkan saat Anda mengetik subjek. Hanya sebagai panduan; tidak pernah memblokir commit.</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideInCharactersName" xml:space="preserve">
+    <value>Panduan panjang subjek dalam karakter</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideLabel" xml:space="preserve">
+    <value>Panduan panjang subjek</value>
+  </data>
+  <data name="SettingsWrapLongLinesInDiffsName" xml:space="preserve">
+    <value>Bungkus baris panjang di diff</value>
+  </data>
+  <data name="SettingsWrapLongLinesLabel" xml:space="preserve">
+    <value>Bungkus baris panjang</value>
+  </data>
+  <data name="SignCommitsOption" xml:space="preserve">
+    <value>Tanda tangani commit</value>
+  </data>
+  <data name="SignatureUnavailable" xml:space="preserve">
+    <value>Verifikasi tanda tangan tidak tersedia</value>
+  </data>
+  <data name="SigningKeyField" xml:space="preserve">
+    <value>Sidik jari atau pengidentifikasi kunci penandatanganan</value>
+  </data>
+  <data name="SigningKeyManualChoice" xml:space="preserve">
+    <value>Masukkan Kunci di Bawah</value>
+  </data>
+  <data name="SigningKeysField" xml:space="preserve">
+    <value>Kunci penandatanganan yang tersedia</value>
+  </data>
+  <data name="SourceRevisionField" xml:space="preserve">
+    <value>Revisi sumber</value>
+  </data>
+  <data name="SpecialistLoadingCanceled" xml:space="preserve">
+    <value>Pemuatan dibatalkan.</value>
+  </data>
+  <data name="SpecialistRepositoryChanged" xml:space="preserve">
+    <value>Repositori berubah saat dimuat. Segarkan tampilan ini.</value>
+  </data>
+  <data name="SpecialistRepositoryClosed" xml:space="preserve">
+    <value>Repositori tidak lagi terbuka.</value>
+  </data>
+  <data name="SpellingAllFound" xml:space="preserve">
+    <value>Semua kata ditemukan di kamus ini.</value>
+  </data>
+  <data name="SpellingDictionaryMissing" xml:space="preserve">
+    <value>Tidak dapat menemukan file di path ini. Pilih file teks UTF-8 dengan satu kata per baris.</value>
+  </data>
+  <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
+    <value>Pilih Kamus Ejaan</value>
+  </data>
+  <data name="SpellingDictionaryTooLarge" xml:space="preserve">
+    <value>Pilih kamus ejaan berukuran kurang dari 8 MiB.</value>
+  </data>
+  <data name="SpellingNoDictionary" xml:space="preserve">
+    <value>Pilih kamus ejaan di Pengaturan ▸ Git. Gunakan file UTF-8 dengan satu kata per baris.</value>
+  </data>
+  <data name="SpellingReadFailed" xml:space="preserve">
+    <value>Asura tidak dapat membaca kamus ejaan. Pastikan file kamus masih ada, lalu coba lagi.</value>
+  </data>
+  <data name="SpellingWordsToReview" xml:space="preserve">
+    <value>Kata yang perlu ditinjau (nama diri dan pengidentifikasi kode mungkin disengaja):
+
+{words}</value>
+  </data>
+  <data name="StagedDiffTooLargeDetail" xml:space="preserve">
+    <value>Perubahan yang di-stage melebihi batas bantuan. Pilih commit yang lebih kecil.</value>
+  </data>
+  <data name="StagedShowListTooltip" xml:space="preserve">
+    <value>Lihat perubahan di-stage sebagai daftar</value>
+  </data>
+  <data name="StagedShowTreeTooltip" xml:space="preserve">
+    <value>Lihat perubahan di-stage sebagai pohon</value>
+  </data>
+  <data name="StartingBranchField" xml:space="preserve">
+    <value>Branch atau revisi awal</value>
+  </data>
+  <data name="StartingRevisionField" xml:space="preserve">
+    <value>Revisi awal</value>
+  </data>
+  <data name="StashIncludeNewFilesOption" xml:space="preserve">
+    <value>Sertakan file baru</value>
+  </data>
+  <data name="StashKeepStagedOption" xml:space="preserve">
+    <value>Pertahankan perubahan yang di-stage</value>
+  </data>
+  <data name="StashPatchTitle" xml:space="preserve">
+    <value>Patch Stash · {reference}</value>
+  </data>
+  <data name="StashPushMessageOptionalLabel" xml:space="preserve">
+    <value>Pesan (opsional)</value>
+  </data>
+  <data name="StashPushStashButton" xml:space="preserve">
+    <value>Stash</value>
+  </data>
+  <data name="StashPushStashChangesTitle" xml:space="preserve">
+    <value>Stash Perubahan</value>
+  </data>
+  <data name="StashPushStashMessageName" xml:space="preserve">
+    <value>Pesan stash</value>
+  </data>
+  <data name="StashPushSubtitle" xml:space="preserve">
+    <value>Perubahan kerja dipindahkan ke daftar stash dan working tree kembali ke HEAD.</value>
+  </data>
+  <data name="StatisticsCommitsLabel" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="StatisticsContributorLabel" xml:space="preserve">
+    <value>Kontributor</value>
+  </data>
+  <data name="StatisticsContributorsByCommitCountName" xml:space="preserve">
+    <value>Kontributor berdasarkan jumlah commit</value>
+  </data>
+  <data name="StatisticsNoCommitsYetLabel" xml:space="preserve">
+    <value>Belum ada commit.</value>
+  </data>
+  <data name="StatisticsRepositorySizeTreemapName" xml:space="preserve">
+    <value>Treemap ukuran repositori</value>
+  </data>
+  <data name="StatisticsRepositoryStatisticsTitle" xml:space="preserve">
+    <value>Statistik Repositori</value>
+  </data>
+  <data name="StatisticsSubtitle" xml:space="preserve">
+    <value>Ukuran blob yang dilacak pada HEAD. Setiap persegi panjang mewakili folder tingkat atas; isi submodule dihitung di repositorinya sendiri.</value>
+  </data>
+  <data name="SubjectGuideRange" xml:space="preserve">
+    <value>Masukkan bilangan bulat dari {minimum} hingga {maximum}.</value>
+  </data>
+  <data name="SubmoduleAction" xml:space="preserve">
+    <value>{action, select, Add {Tambah} Initialize {Inisialisasi} Update {Perbarui} Sync {Sinkronkan} other {Hapus}}</value>
+  </data>
+  <data name="SubmoduleActionFailed" xml:space="preserve">
+    <value>Tindakan submodule tidak dapat diselesaikan. Segarkan, lalu coba lagi.</value>
+  </data>
+  <data name="SubmoduleActionsLabel" xml:space="preserve">
+    <value>Tindakan</value>
+  </data>
+  <data name="SubmoduleActionsName" xml:space="preserve">
+    <value>Tindakan</value>
+  </data>
+  <data name="SubmoduleActionsTooltip" xml:space="preserve">
+    <value>Segarkan, perbarui, atau bandingkan submodule ini</value>
+  </data>
+  <data name="SubmoduleCheckedOutRevisionLabel" xml:space="preserve">
+    <value>Revisi yang di-checkout</value>
+  </data>
+  <data name="SubmoduleCheckoutRevisionName" xml:space="preserve">
+    <value>Revisi submodule yang di-checkout</value>
+  </data>
+  <data name="SubmoduleCompareHint" xml:space="preserve">
+    <value>Pilih Bandingkan Tercatat dan Checkout dari Tindakan untuk melihat daftar file yang berbeda.</value>
+  </data>
+  <data name="SubmoduleCompareRecordedAndCheckoutMenu" xml:space="preserve">
+    <value>Bandingkan Tercatat dan Checkout</value>
+  </data>
+  <data name="SubmoduleComparisonNote" xml:space="preserve">
+    <value>Menampilkan revisi yang di-checkout dibandingkan dengan revisi tercatat. Suntingan lokal yang belum di-commit ditampilkan di panel submodule yang dibuka.</value>
+  </data>
+  <data name="SubmoduleConfirmHeading" xml:space="preserve">
+    <value>{action, select, Add {Tambah Submodule “{path}”?} Initialize {Inisialisasi Submodule “{path}”?} Update {Perbarui Submodule “{path}”?} Sync {Sinkronkan Submodule “{path}”?} other {Hapus Submodule “{path}”?}}</value>
+  </data>
+  <data name="SubmoduleDialogTitle" xml:space="preserve">
+    <value>Submodule {path}</value>
+  </data>
+  <data name="SubmoduleDirtyNotice" xml:space="preserve">
+    <value>Submodule ini memiliki suntingan lokal. Git mungkin menolak memindahkan checkout hingga perubahan tersebut disimpan.</value>
+  </data>
+  <data name="SubmoduleField" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="SubmoduleFormDetail" xml:space="preserve">
+    <value>Pembaruan dan inisialisasi dijalankan secara rekursif. Menghapus submodule akan men-stage penghapusannya di repositori induk.</value>
+  </data>
+  <data name="SubmoduleFormTitle" xml:space="preserve">
+    <value>{action, select, Add {Tambah Submodule} Initialize {Inisialisasi Submodule} Update {Perbarui Submodule} Sync {Sinkronkan Submodule} other {Hapus Submodule}}</value>
+  </data>
+  <data name="SubmoduleInitializeMenu" xml:space="preserve">
+    <value>Inisialisasi…</value>
+  </data>
+  <data name="SubmoduleNoLongerRecorded" xml:space="preserve">
+    <value>Submodule ini tidak lagi tercatat di repositori.</value>
+  </data>
+  <data name="SubmoduleNotCheckedOut" xml:space="preserve">
+    <value>Belum di-checkout</value>
+  </data>
+  <data name="SubmoduleOpenFailed" xml:space="preserve">
+    <value>Tidak Dapat Membuka Submodule</value>
+  </data>
+  <data name="SubmoduleOpenSubmoduleButton" xml:space="preserve">
+    <value>Buka Submodule</value>
+  </data>
+  <data name="SubmodulePathField" xml:space="preserve">
+    <value>Path submodule</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
+    <value>Revisi tercatat: {revision}</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionLabel" xml:space="preserve">
+    <value>Revisi tercatat</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionName" xml:space="preserve">
+    <value>Revisi submodule yang tercatat di index induk</value>
+  </data>
+  <data name="SubmoduleRecursiveNotice" xml:space="preserve">
+    <value>Tindakan ini berlaku secara rekursif untuk submodule ini.</value>
+  </data>
+  <data name="SubmoduleSameFiles" xml:space="preserve">
+    <value>Revisi tercatat dan revisi yang di-checkout berisi file yang sama.</value>
+  </data>
+  <data name="SubmoduleSelectFileHint" xml:space="preserve">
+    <value>Pilih file untuk melihat perubahannya.</value>
+  </data>
+  <data name="SubmoduleSelectedSubmoduleFilePatchName" xml:space="preserve">
+    <value>Patch file submodule yang dipilih</value>
+  </data>
+  <data name="SubmoduleStateClean" xml:space="preserve">
+    <value>Diinisialisasi · bersih</value>
+  </data>
+  <data name="SubmoduleStateCleanMoved" xml:space="preserve">
+    <value>Diinisialisasi · bersih · checkout berbeda dari revisi tercatat</value>
+  </data>
+  <data name="SubmoduleStateDirty" xml:space="preserve">
+    <value>Diinisialisasi · terdapat perubahan lokal</value>
+  </data>
+  <data name="SubmoduleStateDirtyMoved" xml:space="preserve">
+    <value>Diinisialisasi · terdapat perubahan lokal · checkout berbeda dari revisi tercatat</value>
+  </data>
+  <data name="SubmoduleStateNotInitialized" xml:space="preserve">
+    <value>Belum diinisialisasi</value>
+  </data>
+  <data name="SubmoduleSubmoduleRevisionChangesName" xml:space="preserve">
+    <value>Perubahan revisi submodule</value>
+  </data>
+  <data name="SubmoduleSubmoduleTitle" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="SubmoduleSyncConfiguredURLMenu" xml:space="preserve">
+    <value>Sinkronkan URL Terkonfigurasi…</value>
+  </data>
+  <data name="SubmoduleUpdateCheckoutMenu" xml:space="preserve">
+    <value>Perbarui Checkout…</value>
+  </data>
+  <data name="SwitchToNewBranchOption" xml:space="preserve">
+    <value>Beralih ke branch baru</value>
+  </data>
+  <data name="TagCreateCreateTagButton" xml:space="preserve">
+    <value>Buat Tag</value>
+  </data>
+  <data name="TagCreateCreateTagTitle" xml:space="preserve">
+    <value>Buat Tag</value>
+  </data>
+  <data name="TagCreateMessageOptionalLabel" xml:space="preserve">
+    <value>Pesan (opsional)</value>
+  </data>
+  <data name="TagCreateNameEmpty" xml:space="preserve">
+    <value>Masukkan nama untuk tag.</value>
+  </data>
+  <data name="TagCreateSubtitle" xml:space="preserve">
+    <value>Tag menandai commit HEAD saat ini. Pesan akan menjadikannya annotated tag.</value>
+  </data>
+  <data name="TagCreateTagMessageName" xml:space="preserve">
+    <value>Pesan tag</value>
+  </data>
+  <data name="TagCreateTagNameName" xml:space="preserve">
+    <value>Nama tag</value>
+  </data>
+  <data name="TagDeleteAlsoDeleteTheTagOnRemotesName" xml:space="preserve">
+    <value>Hapus juga tag di remote</value>
+  </data>
+  <data name="TagDeleteConfirmDeleteTagName" xml:space="preserve">
+    <value>Konfirmasi hapus tag</value>
+  </data>
+  <data name="TagDeleteDeleteTagButton" xml:space="preserve">
+    <value>Hapus Tag</value>
+  </data>
+  <data name="TagDeleteDetail" xml:space="preserve">
+    <value>Menghapus tag dari repositori ini tanpa memengaruhi commit yang dituju.</value>
+  </data>
+  <data name="TagDeleteRemotesOption" xml:space="preserve">
+    <value>Hapus juga di remote ({remotes})</value>
+  </data>
+  <data name="TagDeleteTitle" xml:space="preserve">
+    <value>Hapus Tag “{name}”?</value>
+  </data>
+  <data name="TargetRevisionField" xml:space="preserve">
+    <value>Revisi target</value>
+  </data>
+  <data name="TaskAddPatternAction" xml:space="preserve">
+    <value>Tambah Pola</value>
+  </data>
+  <data name="TaskApplyPatchAction" xml:space="preserve">
+    <value>Terapkan Patch</value>
+  </data>
+  <data name="TaskApplyPatchDetail" xml:space="preserve">
+    <value>Terapkan unified patch ke working tree. Git memeriksa konteksnya sebelum menulis file.</value>
+  </data>
+  <data name="TaskApplyPatchTitle" xml:space="preserve">
+    <value>Terapkan Patch</value>
+  </data>
+  <data name="TaskBenchmarkTitle" xml:space="preserve">
+    <value>Waktu Baca Status</value>
+  </data>
+  <data name="TaskBisectStartAction" xml:space="preserve">
+    <value>Mulai Bisect</value>
+  </data>
+  <data name="TaskBisectStartDetail" xml:space="preserve">
+    <value>Git akan men-checkout kandidat di antara revisi ini. Tandai masing-masing sebagai baik, buruk, atau dilewati di kontrol operasi.</value>
+  </data>
+  <data name="TaskBisectStartTitle" xml:space="preserve">
+    <value>Mulai Bisect</value>
+  </data>
+  <data name="TaskBlameAction" xml:space="preserve">
+    <value>Tampilkan Blame</value>
+  </data>
+  <data name="TaskBlameTitle" xml:space="preserve">
+    <value>Blame File</value>
+  </data>
+  <data name="TaskConflictForecastDetail" xml:space="preserve">
+    <value>Jalankan uji coba merge tanpa memindahkan branch atau mengubah index maupun working tree.</value>
+  </data>
+  <data name="TaskConflictForecastTitle" xml:space="preserve">
+    <value>Pratinjau Konflik Merge</value>
+  </data>
+  <data name="TaskDefaultDetail" xml:space="preserve">
+    <value>Tinjau cakupan operasi ini sebelum menjalankannya.</value>
+  </data>
+  <data name="TaskExportPatchAction" xml:space="preserve">
+    <value>Ekspor Patch</value>
+  </data>
+  <data name="TaskExportPatchTitle" xml:space="preserve">
+    <value>Ekspor Patch</value>
+  </data>
+  <data name="TaskExternalDiffAction" xml:space="preserve">
+    <value>Buka Alat Diff</value>
+  </data>
+  <data name="TaskExternalDiffTitle" xml:space="preserve">
+    <value>Alat Diff Eksternal</value>
+  </data>
+  <data name="TaskExternalMergeAction" xml:space="preserve">
+    <value>Buka Alat Merge</value>
+  </data>
+  <data name="TaskExternalMergeTitle" xml:space="preserve">
+    <value>Alat Merge Eksternal</value>
+  </data>
+  <data name="TaskIgnorePatternDetail" xml:space="preserve">
+    <value>Tambahkan satu pola ke .gitignore. File yang dilacak tetap dilacak.</value>
+  </data>
+  <data name="TaskIgnorePatternTitle" xml:space="preserve">
+    <value>Tambah Pola Ignore</value>
+  </data>
+  <data name="TaskLfsLockAction" xml:space="preserve">
+    <value>Kunci</value>
+  </data>
+  <data name="TaskLfsTitle" xml:space="preserve">
+    <value>{task, select, LfsInstall {Git LFS · Instal} LfsFetch {Git LFS · Fetch} LfsPull {Git LFS · Pull} LfsTrack {Git LFS · Lacak} LfsUntrack {Git LFS · Berhenti Lacak} LfsLock {Git LFS · Kunci} LfsUnlock {Git LFS · Buka Kunci} other {Git LFS · Status}}</value>
+  </data>
+  <data name="TaskLfsTrackAction" xml:space="preserve">
+    <value>Lacak</value>
+  </data>
+  <data name="TaskLfsUnlockAction" xml:space="preserve">
+    <value>Buka Kunci</value>
+  </data>
+  <data name="TaskLfsUntrackAction" xml:space="preserve">
+    <value>Berhenti Lacak</value>
+  </data>
+  <data name="TaskPreviewAction" xml:space="preserve">
+    <value>Pratinjau</value>
+  </data>
+  <data name="TaskPruneAction" xml:space="preserve">
+    <value>Prune</value>
+  </data>
+  <data name="TaskPruneRemoteTitle" xml:space="preserve">
+    <value>Prune Branch Remote</value>
+  </data>
+  <data name="TaskRangeHistoryAction" xml:space="preserve">
+    <value>Tampilkan Riwayat</value>
+  </data>
+  <data name="TaskRangeHistoryTitle" xml:space="preserve">
+    <value>Riwayat Baris</value>
+  </data>
+  <data name="TaskRunAction" xml:space="preserve">
+    <value>Jalankan</value>
+  </data>
+  <data name="TaskSetUpstreamAction" xml:space="preserve">
+    <value>Atur Tracking Branch</value>
+  </data>
+  <data name="TaskSetUpstreamTitle" xml:space="preserve">
+    <value>Atur Tracking Branch</value>
+  </data>
+  <data name="TaskSignatureAction" xml:space="preserve">
+    <value>Verifikasi Tanda Tangan</value>
+  </data>
+  <data name="TaskSignatureTitle" xml:space="preserve">
+    <value>Tanda Tangan Commit</value>
+  </data>
+  <data name="TaskStatisticsTitle" xml:space="preserve">
+    <value>Statistik Repositori</value>
+  </data>
+  <data name="TaskUnsetUpstreamAction" xml:space="preserve">
+    <value>Hapus Tracking Branch</value>
+  </data>
+  <data name="TaskUnsetUpstreamTitle" xml:space="preserve">
+    <value>Hapus Tracking Branch</value>
+  </data>
+  <data name="TrackingBranchField" xml:space="preserve">
+    <value>Tracking branch</value>
+  </data>
+  <data name="UnbornBranchStatus" xml:space="preserve">
+    <value>{branch} (belum ada commit)</value>
+  </data>
+  <data name="UnresolvedFileCount" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada file yang belum diselesaikan} other {# file belum diselesaikan}}</value>
+  </data>
+  <data name="UnstagedShowListTooltip" xml:space="preserve">
+    <value>Lihat perubahan yang belum di-stage sebagai daftar</value>
+  </data>
+  <data name="UnstagedShowTreeTooltip" xml:space="preserve">
+    <value>Lihat perubahan yang belum di-stage sebagai pohon</value>
+  </data>
+  <data name="WorkflowChooseFieldName" xml:space="preserve">
+    <value>Pilih {field}</value>
+  </data>
+  <data name="WorkflowValueRequired" xml:space="preserve">
+    <value>Masukkan nilai untuk melanjutkan.</value>
+  </data>
+  <data name="WorktreeChooseFolderForBranchTitle" xml:space="preserve">
+    <value>Pilih Folder untuk “{branch}”</value>
+  </data>
+  <data name="WorktreeChooseFolderTitle" xml:space="preserve">
+    <value>Pilih Folder untuk Worktree</value>
+  </data>
+  <data name="WorktreeField" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="WorktreeFormTitle" xml:space="preserve">
+    <value>{action, select, Lock {Kunci Worktree} Unlock {Buka Kunci Worktree} other {Hapus Worktree}}</value>
+  </data>
+  <data name="WorktreeLockAction" xml:space="preserve">
+    <value>Kunci</value>
+  </data>
+  <data name="WorktreeLockDetail" xml:space="preserve">
+    <value>Worktree yang dikunci tetap terdaftar meskipun foldernya berada di drive yang tidak terhubung.</value>
+  </data>
+  <data name="WorktreePathField" xml:space="preserve">
+    <value>Path worktree</value>
+  </data>
+  <data name="WorktreeRemoveAction" xml:space="preserve">
+    <value>Hapus Worktree</value>
+  </data>
+  <data name="WorktreeRemoveDetail" xml:space="preserve">
+    <value>Git hanya menghapus worktree yang bersih. Worktree dengan suntingan lokal atau yang dikunci tidak akan dihapus.</value>
+  </data>
+  <data name="WorktreeRemoveVerb" xml:space="preserve">
+    <value>Hapus</value>
+  </data>
+  <data name="WorktreeUnlockAction" xml:space="preserve">
+    <value>Buka Kunci</value>
+  </data>
+</root>

@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CapturedAt" xml:space="preserve">
+    <value>Capturat la {time}</value>
+  </data>
+  <data name="ChartLastTwoMinutes" xml:space="preserve">
+    <value>Ultimele 2 min</value>
+  </data>
+  <data name="ChartNow" xml:space="preserve">
+    <value>Acum</value>
+  </data>
+  <data name="CloseProcessesPanel" xml:space="preserve">
+    <value>Închide panoul Procese</value>
+  </data>
+  <data name="CloseStatisticsPanel" xml:space="preserve">
+    <value>Închide panoul Statistici</value>
+  </data>
+  <data name="CollectingStatistics" xml:space="preserve">
+    <value>Se colectează statisticile de resurse…</value>
+  </data>
+  <data name="CopyProcessId" xml:space="preserve">
+    <value>Copiază ID-ul procesului</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>Istoricul utilizării CPU în ultimele două minute</value>
+  </data>
+  <data name="CpuUsageDescription" xml:space="preserve">
+    <value>Normalizat pe procesoarele logice</value>
+  </data>
+  <data name="CpuUsageHeading" xml:space="preserve">
+    <value>Utilizare CPU</value>
+  </data>
+  <data name="HostUptimeLabel" xml:space="preserve">
+    <value>Timp de funcționare gazdă</value>
+  </data>
+  <data name="LiveStatus" xml:space="preserve">
+    <value>În timp real · {connection}</value>
+  </data>
+  <data name="LogicalProcessorCount" xml:space="preserve">
+    <value>{count} procesoare logice</value>
+  </data>
+  <data name="MonitorErrorAccessDenied" xml:space="preserve">
+    <value>Sistemul de operare a refuzat accesul la monitorizare.</value>
+  </data>
+  <data name="MonitorErrorCancelled" xml:space="preserve">
+    <value>Monitorizarea a fost anulată.</value>
+  </data>
+  <data name="MonitorErrorCaptureFailed" xml:space="preserve">
+    <value>Nu s-a putut captura instantaneul de sistem.</value>
+  </data>
+  <data name="MonitorErrorInvalidQuery" xml:space="preserve">
+    <value>Interogarea de monitorizare este nevalidă.</value>
+  </data>
+  <data name="MonitorErrorSessionClosed" xml:space="preserve">
+    <value>Sesiunea de monitorizare este închisă.</value>
+  </data>
+  <data name="MonitorErrorUnavailable" xml:space="preserve">
+    <value>Monitorizarea sistemului este indisponibilă.</value>
+  </data>
+  <data name="MonitoringStopped" xml:space="preserve">
+    <value>Monitorizare oprită</value>
+  </data>
+  <data name="NetworkAcrossInterfaces" xml:space="preserve">
+    <value>Pe interfețele non-loopback</value>
+  </data>
+  <data name="NetworkReceiveHeading" xml:space="preserve">
+    <value>Recepție rețea</value>
+  </data>
+  <data name="NetworkReceiveHistoryName" xml:space="preserve">
+    <value>Istoricul recepției de rețea în ultimele două minute</value>
+  </data>
+  <data name="NetworkSendHeading" xml:space="preserve">
+    <value>Transmisie rețea</value>
+  </data>
+  <data name="NetworkSendHistoryName" xml:space="preserve">
+    <value>Istoricul transmisiei de rețea în ultimele două minute</value>
+  </data>
+  <data name="NoProcesses" xml:space="preserve">
+    <value>Niciun proces</value>
+  </data>
+  <data name="NoProcessesMatch" xml:space="preserve">
+    <value>Niciun proces nu se potrivește</value>
+  </data>
+  <data name="NoProcessesMatchBody" xml:space="preserve">
+    <value>Verifică ortografia sau caută după alt nume ori ID de proces.</value>
+  </data>
+  <data name="NoReadableProcesses" xml:space="preserve">
+    <value>Gazda nu a raportat niciun proces pe care Asura să îl poată citi.</value>
+  </data>
+  <data name="NoSampleCaptured" xml:space="preserve">
+    <value>Niciun eșantion capturat</value>
+  </data>
+  <data name="PidColumn" xml:space="preserve">
+    <value>PID</value>
+  </data>
+  <data name="ProcessAccessibleSummary" xml:space="preserve">
+    <value>PID {pid}, {name}, CPU {cpu}, memorie {memory}, pornit {started}.</value>
+  </data>
+  <data name="ProcessColumnSortedAscending" xml:space="preserve">
+    <value>{column}, sortat crescător</value>
+  </data>
+  <data name="ProcessColumnSortedDescending" xml:space="preserve">
+    <value>{column}, sortat descrescător</value>
+  </data>
+  <data name="ProcessCount" xml:space="preserve">
+    <value>{count, plural, one {# proces} few {# procese} other {# de procese}}</value>
+  </data>
+  <data name="ProcessDetailsUnavailable" xml:space="preserve">
+    <value>Detalii proces indisponibile</value>
+  </data>
+  <data name="ProcessFilterName" xml:space="preserve">
+    <value>Filtrează procesele</value>
+  </data>
+  <data name="ProcessFilterWatermark" xml:space="preserve">
+    <value>Filtrează după nume sau PID</value>
+  </data>
+  <data name="ProcessListName" xml:space="preserve">
+    <value>Listă de procese</value>
+  </data>
+  <data name="ProcessMemoryDescription" xml:space="preserve">
+    <value>Memoria utilizată de procesele pe care Asura le poate citi</value>
+  </data>
+  <data name="ProcessMemoryHeading" xml:space="preserve">
+    <value>Memorie procese</value>
+  </data>
+  <data name="ProcessMemoryHistoryName" xml:space="preserve">
+    <value>Istoricul memoriei proceselor în ultimele două minute</value>
+  </data>
+  <data name="ProcessRefreshFailed" xml:space="preserve">
+    <value>Reîmprospătarea proceselor a eșuat</value>
+  </data>
+  <data name="ProcessRefreshStatusName" xml:space="preserve">
+    <value>Stare reîmprospătare procese</value>
+  </data>
+  <data name="ProcessesLoadFailed" xml:space="preserve">
+    <value>Asura nu a putut încărca procesele de pe „{connection}”. Verifică conexiunea, apoi încearcă din nou.</value>
+  </data>
+  <data name="ProcessesLoadingName" xml:space="preserve">
+    <value>Se încarcă procesele</value>
+  </data>
+  <data name="ProcessesPanelName" xml:space="preserve">
+    <value>Panoul Procese</value>
+  </data>
+  <data name="ProcessesPrivacyNote" xml:space="preserve">
+    <value>Liniile de comandă, utilizatorii, mediile și fișierele deschise nu sunt afișate.</value>
+  </data>
+  <data name="ProcessesStartFailed" xml:space="preserve">
+    <value>Asura nu a putut porni Procese pentru „{connection}”. Verifică conexiunea, apoi încearcă din nou.</value>
+  </data>
+  <data name="ProcessesStateName" xml:space="preserve">
+    <value>Stare Procese</value>
+  </data>
+  <data name="ProcessesStopped" xml:space="preserve">
+    <value>Panoul Procese oprit</value>
+  </data>
+  <data name="ProcessesStoppedBody" xml:space="preserve">
+    <value>Acest panou s-a oprit înainte de primul eșantion. Deschide un nou panou Procese pentru a porni din nou.</value>
+  </data>
+  <data name="ProcessesUnavailableName" xml:space="preserve">
+    <value>Panoul Procese indisponibil</value>
+  </data>
+  <data name="ProcessesUnavailableTitle" xml:space="preserve">
+    <value>Panoul Procese indisponibil</value>
+  </data>
+  <data name="RefreshProcesses" xml:space="preserve">
+    <value>Reîmprospătează procesele</value>
+  </data>
+  <data name="RefreshStatistics" xml:space="preserve">
+    <value>Reîmprospătează statisticile</value>
+  </data>
+  <data name="ResourceDetailsForAll" xml:space="preserve">
+    <value>Detalii despre resurse disponibile pentru toate procesele</value>
+  </data>
+  <data name="ResourceDetailsForSome" xml:space="preserve">
+    <value>Detalii despre resurse disponibile pentru {observed, number} din {total, number}</value>
+  </data>
+  <data name="RetryProcessListName" xml:space="preserve">
+    <value>Reîncearcă lista de procese</value>
+  </data>
+  <data name="RetryStatisticsName" xml:space="preserve">
+    <value>Reîncearcă statisticile</value>
+  </data>
+  <data name="RunningProcessesLabel" xml:space="preserve">
+    <value>Procese în execuție</value>
+  </data>
+  <data name="SpokenUnavailable" xml:space="preserve">
+    <value>indisponibil</value>
+  </data>
+  <data name="StaleStatus" xml:space="preserve">
+    <value>Date vechi · reîncercare disponibilă</value>
+  </data>
+  <data name="StartedColumn" xml:space="preserve">
+    <value>Pornit</value>
+  </data>
+  <data name="StartingProcesses" xml:space="preserve">
+    <value>Pornire Procese · {connection}…</value>
+  </data>
+  <data name="StartingStatistics" xml:space="preserve">
+    <value>Pornire Statistici · {connection}…</value>
+  </data>
+  <data name="StatisticsLoadingName" xml:space="preserve">
+    <value>Se încarcă statisticile</value>
+  </data>
+  <data name="StatisticsPanelName" xml:space="preserve">
+    <value>Panoul Statistici</value>
+  </data>
+  <data name="StatisticsReadFailed" xml:space="preserve">
+    <value>Asura nu a putut citi statisticile de pe „{connection}”. Verifică conexiunea, apoi încearcă din nou.</value>
+  </data>
+  <data name="StatisticsRefreshFailed" xml:space="preserve">
+    <value>Reîmprospătarea statisticilor a eșuat</value>
+  </data>
+  <data name="StatisticsRefreshStatusName" xml:space="preserve">
+    <value>Stare reîmprospătare statistici</value>
+  </data>
+  <data name="StatisticsStartFailed" xml:space="preserve">
+    <value>Asura nu a putut porni Statistici pentru „{connection}”. Verifică conexiunea, apoi încearcă din nou.</value>
+  </data>
+  <data name="StatisticsStateName" xml:space="preserve">
+    <value>Stare Statistici</value>
+  </data>
+  <data name="StatisticsStopped" xml:space="preserve">
+    <value>Panoul Statistici oprit</value>
+  </data>
+  <data name="StatisticsStoppedBody" xml:space="preserve">
+    <value>Acest panou s-a oprit înainte de primul eșantion. Deschide un nou panou Statistici pentru a porni din nou.</value>
+  </data>
+  <data name="StatisticsUnavailableName" xml:space="preserve">
+    <value>Panoul Statistici indisponibil</value>
+  </data>
+  <data name="StatisticsUnavailableTitle" xml:space="preserve">
+    <value>Panoul Statistici indisponibil</value>
+  </data>
+  <data name="WaitingForFirstSample" xml:space="preserve">
+    <value>Se așteaptă primul eșantion…</value>
+  </data>
+</root>

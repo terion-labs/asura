@@ -54,7 +54,7 @@ public sealed class OpenFolderHeadlessTests : IDisposable
             // and opens nothing.
             var tabs = workspace.Tabs.Count;
             Assert.False(await viewModel.OpenLocalFolderAsync(plain, OpenFolderView.Git));
-            Assert.Contains("not in a Git repository", viewModel.OperationError, StringComparison.Ordinal);
+            Assert.Contains("isn't in a Git repository", viewModel.OperationError, StringComparison.Ordinal);
             Assert.False(await viewModel.OpenLocalFolderAsync(Path.Combine(_root, "gone"), OpenFolderView.Files));
             Assert.Equal(tabs, workspace.Tabs.Count);
             return true;

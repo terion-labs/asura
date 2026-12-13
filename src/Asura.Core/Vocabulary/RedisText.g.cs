@@ -214,7 +214,7 @@ public static partial class RedisText
     /// <summary>Values</summary>
     public static string EntriesValues => Catalog.Get(nameof(EntriesValues));
 
-    /// <summary>The Redis entry changed after it was displayed. The value was refreshed without deleting it.</summary>
+    /// <summary>The Redis entry changed after it was displayed. Asura refreshed the value instead of deleting it.</summary>
     public static string EntryChanged => Catalog.Get(nameof(EntryChanged));
 
     /// <summary>Document</summary>
@@ -232,7 +232,7 @@ public static partial class RedisText
     /// <summary>Redis error</summary>
     public static string ErrorNoticeTitle => Catalog.Get(nameof(ErrorNoticeTitle));
 
-    /// <summary>Expiry must be a positive number of seconds.</summary>
+    /// <summary>Expiration must be a positive number of seconds.</summary>
     public static string ExpiryNotPositive => Catalog.Get(nameof(ExpiryNotPositive));
 
     /// <summary>Field</summary>
@@ -274,7 +274,7 @@ public static partial class RedisText
     /// <summary>Filter Redis keys</summary>
     public static string KeyFilterName => Catalog.Get(nameof(KeyFilterName));
 
-    /// <summary>A glob pattern; Return filters the key list</summary>
+    /// <summary>Glob pattern; press Return to filter the key list</summary>
     public static string KeyFilterTooltip => Catalog.Get(nameof(KeyFilterTooltip));
 
     /// <summary>Filter keys, e.g. user:*</summary>
@@ -364,7 +364,7 @@ public static partial class RedisText
     /// <summary>New key…</summary>
     public static string NewKeyTooltip => Catalog.Get(nameof(NewKeyTooltip));
 
-    /// <summary>Empty: no deadline.</summary>
+    /// <summary>Leave empty for no expiration.</summary>
     public static string NewKeyTtlHint => Catalog.Get(nameof(NewKeyTtlHint));
 
     /// <summary>New Redis key time to live in seconds</summary>
@@ -379,7 +379,7 @@ public static partial class RedisText
     /// <summary>No connection — choose one from the connection menu.</summary>
     public static string NoConnectionHint => Catalog.Get(nameof(NoConnectionHint));
 
-    /// <summary>This key holds no value the current page can show.</summary>
+    /// <summary>This key has no entries to show on this page.</summary>
     public static string NoEntriesBody => Catalog.Get(nameof(NoEntriesBody));
 
     /// <summary>No entries</summary>
@@ -505,7 +505,7 @@ public static partial class RedisText
     /// <summary>Asura couldn't save the connection in {store}. The previously saved connection is unchanged.</summary>
     public static string SaveConnectionFailed(string store) => Catalog.Format(nameof(SaveConnectionFailed), MessageArgument.Of(store));
 
-    /// <summary>Asura couldn't save the connection in {store}. The previously saved connection is unchanged. An unused recovery credential may need removal in Security &amp; secrets.</summary>
+    /// <summary>Asura couldn't save the connection in {store}. The previously saved connection is unchanged. You may need to remove an unused recovery credential in Security &amp; secrets.</summary>
     public static string SaveConnectionFailedCleanup(string store) => Catalog.Format(nameof(SaveConnectionFailedCleanup), MessageArgument.Of(store));
 
     /// <summary>Save Field</summary>
@@ -568,7 +568,7 @@ public static partial class RedisText
     /// <summary>Query a Redis search index</summary>
     public static string SearchViewName => Catalog.Get(nameof(SearchViewName));
 
-    /// <summary>Select connection</summary>
+    /// <summary>Select Connection</summary>
     public static string SelectConnection => Catalog.Get(nameof(SelectConnection));
 
     /// <summary>Select a key to inspect its value.</summary>
@@ -652,7 +652,7 @@ public static partial class RedisText
     /// <summary>TTL seconds</summary>
     public static string TtlSecondsLabel => Catalog.Get(nameof(TtlSecondsLabel));
 
-    /// <summary>Seconds until the key expires. Empty removes the deadline.</summary>
+    /// <summary>Seconds until the key expires. Leave empty to remove expiration.</summary>
     public static string TtlTooltip => Catalog.Get(nameof(TtlTooltip));
 
     /// <summary>unknown</summary>

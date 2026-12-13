@@ -16,12 +16,55 @@ public static class LocaleResolution
 
     private const string FallbackRegion = "en-US";
 
+    private static readonly string[] ProductionLanguages =
+    [
+        English,
+        "cs",
+        "da",
+        "de",
+        "el",
+        "es",
+        "fi",
+        "fr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "nb",
+        "nl",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "ru",
+        "sv",
+        "th",
+        "tr",
+        "uk",
+        "vi",
+        "zh-Hans",
+        "zh-Hant",
+    ];
+
+    private static readonly Dictionary<string, string[]> FallbackShipped = new(StringComparer.OrdinalIgnoreCase)
+    {
+        ["pt"] = ["pt-PT", "pt-BR"],
+    };
+
+    private static readonly string[] DevelopmentLanguages =
+    [
+        .. ProductionLanguages,
+        PseudoLocalization.CultureName,
+    ];
+
     /// <summary>
-    /// The languages this build ships: English, and in development builds
-    /// the pseudo-language, which a production build must never apply.
+    /// The languages this build ships: English and all translated packs, plus
+    /// the pseudo-language in development builds (which a production build must
+    /// never apply).
     /// </summary>
     public static IReadOnlyList<string> ShippedLanguages(bool productionBuild) =>
-        productionBuild ? [English] : [English, PseudoLocalization.CultureName];
+        productionBuild ? ProductionLanguages : DevelopmentLanguages;
 
     /// <summary>The languages of the build this code is part of.</summary>
     public static IReadOnlyList<string> ShippedLanguagesOfThisBuild { get; } =
@@ -54,7 +97,8 @@ public static class LocaleResolution
 
     /// <summary>
     /// The shipped language a preferred language falls back to through its
-    /// parents (<c>en-GB</c>, then <c>en</c>), or null.
+    /// parents (<c>en-GB</c>, then <c>en</c>) or regional fallback (<c>pt-AO</c>
+    /// to <c>pt-PT</c>), or null.
     /// </summary>
     public static string? MatchShipped(string? candidate, IReadOnlyList<string> shippedLanguages)
     {
@@ -69,6 +113,17 @@ public static class LocaleResolution
             if (ShippedName(culture.Name, shippedLanguages) is { } shipped)
             {
                 return shipped;
+            }
+
+            if (FallbackShipped.TryGetValue(culture.Name, out var fallbacks))
+            {
+                foreach (var fallback in fallbacks)
+                {
+                    if (ShippedName(fallback, shippedLanguages) is { } fallbackShipped)
+                    {
+                        return fallbackShipped;
+                    }
+                }
             }
 
             culture = culture.Parent;

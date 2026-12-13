@@ -245,7 +245,7 @@
     <comment>Label of the rows of values in the add form of a list.</comment>
   </data>
   <data name="EntryChanged" xml:space="preserve">
-    <value>The Redis entry changed after it was displayed. The value was refreshed without deleting it.</value>
+    <value>The Redis entry changed after it was displayed. Asura refreshed the value instead of deleting it.</value>
   </data>
   <data name="EntryHeadingDocument" xml:space="preserve">
     <value>Document</value>
@@ -267,7 +267,7 @@
     <comment>Title of the error notice of the Redis panel.</comment>
   </data>
   <data name="ExpiryNotPositive" xml:space="preserve">
-    <value>Expiry must be a positive number of seconds.</value>
+    <value>Expiration must be a positive number of seconds.</value>
   </data>
   <data name="FieldHeader" xml:space="preserve">
     <value>Field</value>
@@ -321,7 +321,7 @@
     <value>Filter Redis keys</value>
   </data>
   <data name="KeyFilterTooltip" xml:space="preserve">
-    <value>A glob pattern; Return filters the key list</value>
+    <value>Glob pattern; press Return to filter the key list</value>
   </data>
   <data name="KeyFilterWatermark" xml:space="preserve">
     <value>Filter keys, e.g. user:*</value>
@@ -424,7 +424,7 @@
     <value>New key…</value>
   </data>
   <data name="NewKeyTtlHint" xml:space="preserve">
-    <value>Empty: no deadline.</value>
+    <value>Leave empty for no expiration.</value>
   </data>
   <data name="NewKeyTtlName" xml:space="preserve">
     <value>New Redis key time to live in seconds</value>
@@ -439,7 +439,7 @@
     <value>No connection — choose one from the connection menu.</value>
   </data>
   <data name="NoEntriesBody" xml:space="preserve">
-    <value>This key holds no value the current page can show.</value>
+    <value>This key has no entries to show on this page.</value>
   </data>
   <data name="NoEntriesHeading" xml:space="preserve">
     <value>No entries</value>
@@ -581,7 +581,7 @@
     <comment>{store} is the system's secret store, such as the macOS Keychain.</comment>
   </data>
   <data name="SaveConnectionFailedCleanup" xml:space="preserve">
-    <value>Asura couldn't save the connection in {store}. The previously saved connection is unchanged. An unused recovery credential may need removal in Security &amp; secrets.</value>
+    <value>Asura couldn't save the connection in {store}. The previously saved connection is unchanged. You may need to remove an unused recovery credential in Security &amp; secrets.</value>
     <comment>{store} is the system's secret store, such as the macOS Keychain. Security &amp; secrets is a Settings section.</comment>
   </data>
   <data name="SaveField" xml:space="preserve">
@@ -658,7 +658,7 @@
     <value>Query a Redis search index</value>
   </data>
   <data name="SelectConnection" xml:space="preserve">
-    <value>Select connection</value>
+    <value>Select Connection</value>
     <comment>Connection button label when the panel has nothing to connect to yet.</comment>
   </data>
   <data name="SelectKeyHint" xml:space="preserve">
@@ -757,7 +757,7 @@
     <comment>Label of the time-to-live box, in seconds. TTL is the Redis term.</comment>
   </data>
   <data name="TtlTooltip" xml:space="preserve">
-    <value>Seconds until the key expires. Empty removes the deadline.</value>
+    <value>Seconds until the key expires. Leave empty to remove expiration.</value>
   </data>
   <data name="UnknownVersion" xml:space="preserve">
     <value>unknown</value>

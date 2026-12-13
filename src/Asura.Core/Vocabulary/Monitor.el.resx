@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CapturedAt" xml:space="preserve">
+    <value>Λήψη στις {time}</value>
+  </data>
+  <data name="ChartLastTwoMinutes" xml:space="preserve">
+    <value>Τελευταία 2 λεπτά</value>
+  </data>
+  <data name="ChartNow" xml:space="preserve">
+    <value>Τώρα</value>
+  </data>
+  <data name="CloseProcessesPanel" xml:space="preserve">
+    <value>Κλείσιμο πίνακα Διεργασιών</value>
+  </data>
+  <data name="CloseStatisticsPanel" xml:space="preserve">
+    <value>Κλείσιμο πίνακα Στατιστικών</value>
+  </data>
+  <data name="CollectingStatistics" xml:space="preserve">
+    <value>Συλλογή στατιστικών πόρων…</value>
+  </data>
+  <data name="CopyProcessId" xml:space="preserve">
+    <value>Αντιγραφή ID διεργασίας</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>Ιστορικό χρήσης CPU τα τελευταία δύο λεπτά</value>
+  </data>
+  <data name="CpuUsageDescription" xml:space="preserve">
+    <value>Κανονικοποιημένη σε όλους τους λογικούς επεξεργαστές</value>
+  </data>
+  <data name="CpuUsageHeading" xml:space="preserve">
+    <value>Χρήση CPU</value>
+  </data>
+  <data name="HostUptimeLabel" xml:space="preserve">
+    <value>Χρόνος λειτουργίας κεντρικού υπολογιστή</value>
+  </data>
+  <data name="LiveStatus" xml:space="preserve">
+    <value>Ζωντανά · {connection}</value>
+  </data>
+  <data name="LogicalProcessorCount" xml:space="preserve">
+    <value>Λογικοί επεξεργαστές: {count}</value>
+  </data>
+  <data name="MonitorErrorAccessDenied" xml:space="preserve">
+    <value>Το λειτουργικό σύστημα απέρριψε την πρόσβαση παρακολούθησης.</value>
+  </data>
+  <data name="MonitorErrorCancelled" xml:space="preserve">
+    <value>Η παρακολούθηση ακυρώθηκε.</value>
+  </data>
+  <data name="MonitorErrorCaptureFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η λήψη του στιγμιοτύπου συστήματος.</value>
+  </data>
+  <data name="MonitorErrorInvalidQuery" xml:space="preserve">
+    <value>Το ερώτημα παρακολούθησης δεν είναι έγκυρο.</value>
+  </data>
+  <data name="MonitorErrorSessionClosed" xml:space="preserve">
+    <value>Η συνεδρία παρακολούθησης είναι κλειστή.</value>
+  </data>
+  <data name="MonitorErrorUnavailable" xml:space="preserve">
+    <value>Η παρακολούθηση συστήματος δεν είναι διαθέσιμη.</value>
+  </data>
+  <data name="MonitoringStopped" xml:space="preserve">
+    <value>Η παρακολούθηση διακόπηκε</value>
+  </data>
+  <data name="NetworkAcrossInterfaces" xml:space="preserve">
+    <value>Σε όλες τις διεπαφές εκτός loopback</value>
+  </data>
+  <data name="NetworkReceiveHeading" xml:space="preserve">
+    <value>Λήψη δικτύου</value>
+  </data>
+  <data name="NetworkReceiveHistoryName" xml:space="preserve">
+    <value>Ιστορικό λήψης δικτύου τα τελευταία δύο λεπτά</value>
+  </data>
+  <data name="NetworkSendHeading" xml:space="preserve">
+    <value>Αποστολή δικτύου</value>
+  </data>
+  <data name="NetworkSendHistoryName" xml:space="preserve">
+    <value>Ιστορικό αποστολής δικτύου τα τελευταία δύο λεπτά</value>
+  </data>
+  <data name="NoProcesses" xml:space="preserve">
+    <value>Δεν υπάρχουν διεργασίες</value>
+  </data>
+  <data name="NoProcessesMatch" xml:space="preserve">
+    <value>Καμία διεργασία δεν ταιριάζει</value>
+  </data>
+  <data name="NoProcessesMatchBody" xml:space="preserve">
+    <value>Ελέγξτε την ορθογραφία ή αναζητήστε με άλλο όνομα ή ID διεργασίας.</value>
+  </data>
+  <data name="NoReadableProcesses" xml:space="preserve">
+    <value>Ο κεντρικός υπολογιστής δεν ανέφερε διεργασίες που να μπορεί να διαβάσει το Asura.</value>
+  </data>
+  <data name="NoSampleCaptured" xml:space="preserve">
+    <value>Δεν ελήφθη δείγμα</value>
+  </data>
+  <data name="PidColumn" xml:space="preserve">
+    <value>PID</value>
+  </data>
+  <data name="ProcessAccessibleSummary" xml:space="preserve">
+    <value>PID {pid}, {name}, CPU {cpu}, μνήμη {memory}, έναρξη {started}.</value>
+  </data>
+  <data name="ProcessColumnSortedAscending" xml:space="preserve">
+    <value>{column}, αύξουσα ταξινόμηση</value>
+  </data>
+  <data name="ProcessColumnSortedDescending" xml:space="preserve">
+    <value>{column}, φθίνουσα ταξινόμηση</value>
+  </data>
+  <data name="ProcessCount" xml:space="preserve">
+    <value>{count, plural, one {# διεργασία} other {# διεργασίες}}</value>
+  </data>
+  <data name="ProcessDetailsUnavailable" xml:space="preserve">
+    <value>Οι λεπτομέρειες διεργασίας δεν είναι διαθέσιμες</value>
+  </data>
+  <data name="ProcessFilterName" xml:space="preserve">
+    <value>Φιλτράρισμα διεργασιών</value>
+  </data>
+  <data name="ProcessFilterWatermark" xml:space="preserve">
+    <value>Φιλτράρισμα κατά όνομα ή PID</value>
+  </data>
+  <data name="ProcessListName" xml:space="preserve">
+    <value>Λίστα διεργασιών</value>
+  </data>
+  <data name="ProcessMemoryDescription" xml:space="preserve">
+    <value>Μνήμη που χρησιμοποιείται από τις διεργασίες που μπορεί να διαβάσει το Asura</value>
+  </data>
+  <data name="ProcessMemoryHeading" xml:space="preserve">
+    <value>Μνήμη διεργασιών</value>
+  </data>
+  <data name="ProcessMemoryHistoryName" xml:space="preserve">
+    <value>Ιστορικό μνήμης διεργασιών τα τελευταία δύο λεπτά</value>
+  </data>
+  <data name="ProcessRefreshFailed" xml:space="preserve">
+    <value>Η ανανέωση διεργασιών απέτυχε</value>
+  </data>
+  <data name="ProcessRefreshStatusName" xml:space="preserve">
+    <value>Κατάσταση ανανέωσης διεργασιών</value>
+  </data>
+  <data name="ProcessesLoadFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να φορτώσει τις διεργασίες στο «{connection}». Ελέγξτε τη σύνδεση και προσπαθήστε ξανά.</value>
+  </data>
+  <data name="ProcessesLoadingName" xml:space="preserve">
+    <value>Φόρτωση διεργασιών</value>
+  </data>
+  <data name="ProcessesPanelName" xml:space="preserve">
+    <value>Πίνακας Διεργασιών</value>
+  </data>
+  <data name="ProcessesPrivacyNote" xml:space="preserve">
+    <value>Δεν εμφανίζονται γραμμές εντολών, χρήστες, περιβάλλοντα και ανοιχτά αρχεία.</value>
+  </data>
+  <data name="ProcessesStartFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να εκκινήσει τις Διεργασίες για το «{connection}». Ελέγξτε τη σύνδεση και προσπαθήστε ξανά.</value>
+  </data>
+  <data name="ProcessesStateName" xml:space="preserve">
+    <value>Κατάσταση διεργασιών</value>
+  </data>
+  <data name="ProcessesStopped" xml:space="preserve">
+    <value>Οι Διεργασίες διακόπηκαν</value>
+  </data>
+  <data name="ProcessesStoppedBody" xml:space="preserve">
+    <value>Αυτός ο πίνακας διακόπηκε πριν από το πρώτο δείγμα. Ανοίξτε έναν νέο πίνακα Διεργασιών για να ξεκινήσετε ξανά.</value>
+  </data>
+  <data name="ProcessesUnavailableName" xml:space="preserve">
+    <value>Οι Διεργασίες δεν είναι διαθέσιμες</value>
+  </data>
+  <data name="ProcessesUnavailableTitle" xml:space="preserve">
+    <value>Οι Διεργασίες δεν είναι διαθέσιμες</value>
+  </data>
+  <data name="RefreshProcesses" xml:space="preserve">
+    <value>Ανανέωση διεργασιών</value>
+  </data>
+  <data name="RefreshStatistics" xml:space="preserve">
+    <value>Ανανέωση στατιστικών</value>
+  </data>
+  <data name="ResourceDetailsForAll" xml:space="preserve">
+    <value>Διαθέσιμες λεπτομέρειες πόρων για όλες τις διεργασίες</value>
+  </data>
+  <data name="ResourceDetailsForSome" xml:space="preserve">
+    <value>Διαθέσιμες λεπτομέρειες πόρων για {observed, number} από {total, number}</value>
+  </data>
+  <data name="RetryProcessListName" xml:space="preserve">
+    <value>Επανάληψη λίστας διεργασιών</value>
+  </data>
+  <data name="RetryStatisticsName" xml:space="preserve">
+    <value>Επανάληψη στατιστικών</value>
+  </data>
+  <data name="RunningProcessesLabel" xml:space="preserve">
+    <value>Εκτελούμενες διεργασίες</value>
+  </data>
+  <data name="SpokenUnavailable" xml:space="preserve">
+    <value>μη διαθέσιμο</value>
+  </data>
+  <data name="StaleStatus" xml:space="preserve">
+    <value>Παλιά δεδομένα · διαθέσιμη επανάληψη</value>
+  </data>
+  <data name="StartedColumn" xml:space="preserve">
+    <value>Έναρξη</value>
+  </data>
+  <data name="StartingProcesses" xml:space="preserve">
+    <value>Εκκίνηση διεργασιών · {connection}…</value>
+  </data>
+  <data name="StartingStatistics" xml:space="preserve">
+    <value>Εκκίνηση στατιστικών · {connection}…</value>
+  </data>
+  <data name="StatisticsLoadingName" xml:space="preserve">
+    <value>Φόρτωση στατιστικών</value>
+  </data>
+  <data name="StatisticsPanelName" xml:space="preserve">
+    <value>Πίνακας Στατιστικών</value>
+  </data>
+  <data name="StatisticsReadFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να διαβάσει στατιστικά από το «{connection}». Ελέγξτε τη σύνδεση και προσπαθήστε ξανά.</value>
+  </data>
+  <data name="StatisticsRefreshFailed" xml:space="preserve">
+    <value>Η ανανέωση στατιστικών απέτυχε</value>
+  </data>
+  <data name="StatisticsRefreshStatusName" xml:space="preserve">
+    <value>Κατάσταση ανανέωσης στατιστικών</value>
+  </data>
+  <data name="StatisticsStartFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να εκκινήσει τα Στατιστικά για το «{connection}». Ελέγξτε τη σύνδεση και προσπαθήστε ξανά.</value>
+  </data>
+  <data name="StatisticsStateName" xml:space="preserve">
+    <value>Κατάσταση στατιστικών</value>
+  </data>
+  <data name="StatisticsStopped" xml:space="preserve">
+    <value>Τα Στατιστικά διακόπηκαν</value>
+  </data>
+  <data name="StatisticsStoppedBody" xml:space="preserve">
+    <value>Αυτός ο πίνακας διακόπηκε πριν από το πρώτο δείγμα. Ανοίξτε έναν νέο πίνακα Στατιστικών για να ξεκινήσετε ξανά.</value>
+  </data>
+  <data name="StatisticsUnavailableName" xml:space="preserve">
+    <value>Τα Στατιστικά δεν είναι διαθέσιμα</value>
+  </data>
+  <data name="StatisticsUnavailableTitle" xml:space="preserve">
+    <value>Τα Στατιστικά δεν είναι διαθέσιμα</value>
+  </data>
+  <data name="WaitingForFirstSample" xml:space="preserve">
+    <value>Αναμονή για το πρώτο δείγμα…</value>
+  </data>
+</root>

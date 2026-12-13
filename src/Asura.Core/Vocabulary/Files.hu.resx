@@ -1,0 +1,2691 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccessControlExecuteColumn" xml:space="preserve">
+    <value>Futtatás</value>
+  </data>
+  <data name="AccessControlPrivilegeColumn" xml:space="preserve">
+    <value>Jogosultság</value>
+  </data>
+  <data name="AccessListOn" xml:space="preserve">
+    <value>Hozzáférés-vezérlési lista: {connection}</value>
+  </data>
+  <data name="AccessReadOnlyReason" xml:space="preserve">
+    <value>Ez a kapcsolat jelzi, kinek van hozzáférése, de itt nem fogad el módosításokat.</value>
+  </data>
+  <data name="AccountCanRunName" xml:space="preserve">
+    <value>{name} futtathatja ezt</value>
+  </data>
+  <data name="ActionCopyDescription" xml:space="preserve">
+    <value>A kijelölt elemek másolása egy másik mappába való beillesztéshez</value>
+  </data>
+  <data name="ActionCopyNameDescription" xml:space="preserve">
+    <value>A kijelölt elem nevének másolása</value>
+  </data>
+  <data name="ActionCopyPath" xml:space="preserve">
+    <value>Útvonal másolása</value>
+  </data>
+  <data name="ActionCopyPathDescription" xml:space="preserve">
+    <value>A kijelölt elem útvonalának másolása</value>
+  </data>
+  <data name="ActionCutDescription" xml:space="preserve">
+    <value>A kijelölt elemek kivágása egy másik mappába való áthelyezéshez</value>
+  </data>
+  <data name="ActionDelete" xml:space="preserve">
+    <value>Törlés…</value>
+  </data>
+  <data name="ActionDeleteDescription" xml:space="preserve">
+    <value>A kijelölt elem végleges törlése</value>
+  </data>
+  <data name="ActionDownload" xml:space="preserve">
+    <value>Letöltés…</value>
+  </data>
+  <data name="ActionDownloadDescription" xml:space="preserve">
+    <value>A kijelölt elemek letöltése egy mappába</value>
+  </data>
+  <data name="ActionMoveToTrash" xml:space="preserve">
+    <value>Áthelyezés a Lomtárba</value>
+  </data>
+  <data name="ActionMoveToTrashDescription" xml:space="preserve">
+    <value>A kijelölt elemek áthelyezése a Lomtárba</value>
+  </data>
+  <data name="ActionNewFolder" xml:space="preserve">
+    <value>Új mappa…</value>
+  </data>
+  <data name="ActionNewFolderDescription" xml:space="preserve">
+    <value>Mappa létrehozása itt</value>
+  </data>
+  <data name="ActionOpenDescription" xml:space="preserve">
+    <value>A kijelölt elem megnyitása</value>
+  </data>
+  <data name="ActionOpenExternally" xml:space="preserve">
+    <value>Megnyitás az alapértelmezett alkalmazással</value>
+  </data>
+  <data name="ActionOpenExternallyDescription" xml:space="preserve">
+    <value>A kijelölt fájl megnyitása az alapértelmezett alkalmazásában</value>
+  </data>
+  <data name="ActionPasteDescription" xml:space="preserve">
+    <value>A másolt vagy kivágott elemek beillesztése ebbe a mappába</value>
+  </data>
+  <data name="ActionPermissions" xml:space="preserve">
+    <value>Engedélyek…</value>
+  </data>
+  <data name="ActionPermissionsDescription" xml:space="preserve">
+    <value>Annak megjelenítése, ki olvashatja vagy módosíthatja a kijelölt elemet</value>
+  </data>
+  <data name="ActionRefreshDescription" xml:space="preserve">
+    <value>A mappa újbóli beolvasása</value>
+  </data>
+  <data name="ActionRename" xml:space="preserve">
+    <value>Átnevezés…</value>
+  </data>
+  <data name="ActionRenameDescription" xml:space="preserve">
+    <value>A kijelölt elem átnevezése</value>
+  </data>
+  <data name="ActionTransfer" xml:space="preserve">
+    <value>Átvitel…</value>
+  </data>
+  <data name="ActionTransferDescription" xml:space="preserve">
+    <value>A kijelölt elem átvitele</value>
+  </data>
+  <data name="ActionUpload" xml:space="preserve">
+    <value>Feltöltés…</value>
+  </data>
+  <data name="ActionUploadDescription" xml:space="preserve">
+    <value>Fájl feltöltése erről a gépről</value>
+  </data>
+  <data name="AdapterLoaded" xml:space="preserve">
+    <value>Az adapter betöltve; a hitelesítő adatok feloldása csak a szolgáltató használatakor történik.</value>
+  </data>
+  <data name="AddProviderFirst" xml:space="preserve">
+    <value>A Fájlok panel megnyitása előtt adjon hozzá egy fájlszolgáltatói profilt.</value>
+  </data>
+  <data name="ApplyPermissionChangesName" xml:space="preserve">
+    <value>Engedélymódosítások alkalmazása</value>
+  </data>
+  <data name="ArchiveFileCount" xml:space="preserve">
+    <value>{count, plural, one {# fájl} other {# fájl}}</value>
+  </data>
+  <data name="ArchivePageSummary" xml:space="preserve">
+    <value>{page, number}. oldal · {summary}</value>
+  </data>
+  <data name="ArchivePermissionDenied" xml:space="preserve">
+    <value>Nincs engedélye az archívum olvasására.</value>
+  </data>
+  <data name="ArchivePreviewUnavailable" xml:space="preserve">
+    <value>Az archívum-előnézetek nem érhetők el ezen a számítógépen.</value>
+  </data>
+  <data name="ArchiveReadFailed" xml:space="preserve">
+    <value>Az Asura nem tudta beolvasni ezt az archívumot. Lehet, hogy sérült vagy megváltozott. Próbálja újra.</value>
+  </data>
+  <data name="ArchiveSummaryUnpacked" xml:space="preserve">
+    <value>{files}, {size} kibontva</value>
+  </data>
+  <data name="ArchiveUnreadable" xml:space="preserve">
+    <value>Az Asura nem tudta archívumként beolvasni ezt a fájlt. Lehet, hogy sérült, vagy az Asura által nem támogatott formátumú.</value>
+  </data>
+  <data name="AutoPreviewName" xml:space="preserve">
+    <value>A méretkorlát alatti fájlok automatikus előnézete</value>
+  </data>
+  <data name="AutoPreviewThreshold" xml:space="preserve">
+    <value>Fájlok automatikus előnézete &lt; {size}</value>
+  </data>
+  <data name="BrowserPreviewFailed" xml:space="preserve">
+    <value>A böngésző-előnézet nem indult el.</value>
+  </data>
+  <data name="BucketNameRequired" xml:space="preserve">
+    <value>A bucket neve kötelező.</value>
+  </data>
+  <data name="CannotCreateFolderHere" xml:space="preserve">
+    <value>Itt nem hozhat létre mappát. Válasszon másik helyet.</value>
+  </data>
+  <data name="CannotUploadHere" xml:space="preserve">
+    <value>Ide nem tölthet fel fájlokat. Válasszon másik helyet.</value>
+  </data>
+  <data name="CatalogPanelProviderMissing" xml:space="preserve">
+    <value>Egy panel olyan fájlszolgáltatót használ, amely már nem létezik. Válasszon másik fájlszolgáltatót hozzá.</value>
+  </data>
+  <data name="CatalogSftpNeedsSsh" xml:space="preserve">
+    <value>Az SFTP fájlszolgáltatónak SSH-kapcsolatra van szüksége. Válasszon egyet, majd mentse újra.</value>
+  </data>
+  <data name="ChooseAnotherLocation" xml:space="preserve">
+    <value>Válasszon másik helyet.</value>
+  </data>
+  <data name="ChooseDeletableItem" xml:space="preserve">
+    <value>Válasszon egy olyan elemet, amelyet ez a szolgáltató törölni tud.</value>
+  </data>
+  <data name="ChooseProviderFirst" xml:space="preserve">
+    <value>Először válasszon egy fájlszolgáltatói profilt.</value>
+  </data>
+  <data name="ChooseRegularFileForDownload" xml:space="preserve">
+    <value>Letöltés létrehozása előtt válasszon egy normál fájlt.</value>
+  </data>
+  <data name="ChooseRenamableItem" xml:space="preserve">
+    <value>Válasszon egy olyan elemet, amelyet ez a szolgáltató át tud nevezni.</value>
+  </data>
+  <data name="ChooseSftpConnection" xml:space="preserve">
+    <value>Válassza ki az SFTP által használandó SSH-kapcsolatot.</value>
+  </data>
+  <data name="ChooseSmbCredential" xml:space="preserve">
+    <value>Válassza ki az SMB-jelszót tároló mentett hitelesítő adatot.</value>
+  </data>
+  <data name="ChooseTransferSource" xml:space="preserve">
+    <value>Átvitel létrehozása előtt válasszon egy fájlt vagy mappát.</value>
+  </data>
+  <data name="ChooseTrashableItem" xml:space="preserve">
+    <value>Válasszon egy olyan elemet, amely áthelyezhető a Lomtárba.</value>
+  </data>
+  <data name="ClearFilterAction" xml:space="preserve">
+    <value>Törölje vagy módosítsa a szűrőt a hely elemeinek megtekintéséhez.</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Fájlok panel bezárása</value>
+  </data>
+  <data name="CompareFingerprints" xml:space="preserve">
+    <value>Hasonlítsa össze mindkét ujjlenyomatot, mielőtt kifejezetten lecseréli a megbízható kulcsot.</value>
+  </data>
+  <data name="ConfirmFingerprint" xml:space="preserve">
+    <value>Elfogadás előtt egy külön megbízható csatornán keresztül erősítse meg ezt az ujjlenyomatot.</value>
+  </data>
+  <data name="ConflictKeepBoth" xml:space="preserve">
+    <value>Mindkettő megtartása</value>
+  </data>
+  <data name="ConflictReplace" xml:space="preserve">
+    <value>Csere</value>
+  </data>
+  <data name="ConflictSkip" xml:space="preserve">
+    <value>Elem kihagyása</value>
+  </data>
+  <data name="ConflictStop" xml:space="preserve">
+    <value>Átvitel leállítása</value>
+  </data>
+  <data name="ConnectedTo" xml:space="preserve">
+    <value>Csatlakozva ehhez: {connection}</value>
+  </data>
+  <data name="ConnectingToStatus" xml:space="preserve">
+    <value>Csatlakozás ehhez: {connection}</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Ez a fájlkapcsolat már nem létezik.</value>
+  </data>
+  <data name="ConnectionTrustChanged" xml:space="preserve">
+    <value>{detail} A kapcsolat megbízhatósága megváltozott; futtassa újra a tesztet.</value>
+  </data>
+  <data name="ConnectionUnavailable" xml:space="preserve">
+    <value>{connection} nem érhető el</value>
+  </data>
+  <data name="ConnectionsUnavailable" xml:space="preserve">
+    <value>A fájlkapcsolatok nem érhetők el az Asura ezen verziójában.</value>
+  </data>
+  <data name="DatabaseOpenFailed" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni az adatbázist. Lehet, hogy sérült vagy használatban van.</value>
+  </data>
+  <data name="DatabasePreviewReadOnly" xml:space="preserve">
+    <value>Az adatbázisfájlok előnézetei csak olvashatók.</value>
+  </data>
+  <data name="DatabasePreviewUnavailable" xml:space="preserve">
+    <value>Az adatbázis-előnézetek nem érhetők el az Asura ezen verziójában.</value>
+  </data>
+  <data name="DestinationCannotHold" xml:space="preserve">
+    <value>Ez a célhely nem tárolhat fájlokat vagy mappákat. Válasszon másikat.</value>
+  </data>
+  <data name="DestinationCannotHoldItem" xml:space="preserve">
+    <value>Ez a célhely nem tárolhat ilyen típusú elemet. Válasszon másik célhelyet.</value>
+  </data>
+  <data name="DestinationIsItself" xml:space="preserve">
+    <value>A célhely maga az elem. Válasszon másik célhelyet.</value>
+  </data>
+  <data name="DownloadAndPreviewName" xml:space="preserve">
+    <value>Fájl letöltése és előnézete</value>
+  </data>
+  <data name="DownloadAndPreviewTooltip" xml:space="preserve">
+    <value>Letöltés és előnézet (Szóköz)</value>
+  </data>
+  <data name="DownloadItemsToFolder" xml:space="preserve">
+    <value>{count, plural, one {# elem letöltése mappába} other {# elem letöltése mappába}}</value>
+  </data>
+  <data name="DownloadNamedToFolder" xml:space="preserve">
+    <value>„{name}” letöltése mappába</value>
+  </data>
+  <data name="DownloadPickerTitle" xml:space="preserve">
+    <value>Letöltés mappába</value>
+  </data>
+  <data name="DownloadSelectedItems" xml:space="preserve">
+    <value>Kijelölt elemek letöltése</value>
+  </data>
+  <data name="DragFrom" xml:space="preserve">
+    <value>Forrás: {source}</value>
+  </data>
+  <data name="DropFolderOutsideDestination" xml:space="preserve">
+    <value>Az elhelyezési mappa nem tartozik a kijelölt célhelyhez.</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Fájlkapcsolat szerkesztése</value>
+  </data>
+  <data name="EditableLocationName" xml:space="preserve">
+    <value>Szerkeszthető fájlhely</value>
+  </data>
+  <data name="EmptyLocationBody" xml:space="preserve">
+    <value>Itt nincsenek fájlok vagy mappák tárolva.</value>
+  </data>
+  <data name="EmptyLocationCreateAction" xml:space="preserve">
+    <value>Hozzon létre itt egy mappát, vagy válasszon másik helyet.</value>
+  </data>
+  <data name="EmptyLocationName" xml:space="preserve">
+    <value>Üres fájlhely</value>
+  </data>
+  <data name="EnterName" xml:space="preserve">
+    <value>Adjon meg egy nevet.</value>
+  </data>
+  <data name="EntriesCompactListName" xml:space="preserve">
+    <value>Fájlok és mappák, kompakt lista</value>
+  </data>
+  <data name="EntriesGridName" xml:space="preserve">
+    <value>Fájlok és mappák, rács</value>
+  </data>
+  <data name="EntriesListName" xml:space="preserve">
+    <value>Fájlok és mappák</value>
+  </data>
+  <data name="EnvironmentCommandFailed" xml:space="preserve">
+    <value>A munkaterületi környezet nem tudta befejezni a fájlműveletet.</value>
+  </data>
+  <data name="EnvironmentInvalidMetadata" xml:space="preserve">
+    <value>A környezet érvénytelen fájlmetaadatokat adott vissza.</value>
+  </data>
+  <data name="EnvironmentOutsideLocation" xml:space="preserve">
+    <value>Ez a hely nem tartozik a munkaterületi környezethez.</value>
+  </data>
+  <data name="EnvironmentPreviewFailed" xml:space="preserve">
+    <value>Nem sikerült beolvasni a fájlt a munkaterületi környezetből.</value>
+  </data>
+  <data name="EnvironmentRootFixed" xml:space="preserve">
+    <value>A munkaterületi környezet gyökere nem módosítható.</value>
+  </data>
+  <data name="FallbackThisProvider" xml:space="preserve">
+    <value>ez a szolgáltató</value>
+  </data>
+  <data name="FileAccessControlUnsupported" xml:space="preserve">
+    <value>Ez a kapcsolat nem adja meg, ki olvashatja vagy módosíthatja a fájljait.</value>
+  </data>
+  <data name="FileBackendListingExpired" xml:space="preserve">
+    <value>A fájllista lejárt, amikor a kapcsolat bezárult. A folytatáshoz frissítse a mappát.</value>
+  </data>
+  <data name="FileBackendListingStale" xml:space="preserve">
+    <value>A fájllista egy korábbi kapcsolathoz tartozik. A folytatáshoz frissítse a mappát.</value>
+  </data>
+  <data name="FileBackendMutationUnconfirmed" xml:space="preserve">
+    <value>A fájl-háttérrendszer leállt, mielőtt megerősítette volna a változtatást. A módosítások megtörténhettek. Frissítsen és ellenőrizze, mielőtt újra próbálkozik.</value>
+  </data>
+  <data name="FileBackendReadFailed" xml:space="preserve">
+    <value>A fájl-háttérrendszer nem tudta befejezni az olvasási műveletet.</value>
+  </data>
+  <data name="FileBrowserViewModeDetails" xml:space="preserve">
+    <value>Részletek</value>
+  </data>
+  <data name="FileBrowserViewModeGrid" xml:space="preserve">
+    <value>Rács</value>
+  </data>
+  <data name="FileBrowserViewModeList" xml:space="preserve">
+    <value>Lista</value>
+  </data>
+  <data name="FileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Nincsenek fájlok} one {# fájl} other {# fájl}}</value>
+  </data>
+  <data name="FileEntrySortDirectionAscending" xml:space="preserve">
+    <value>Növekvő</value>
+  </data>
+  <data name="FileEntrySortDirectionDescending" xml:space="preserve">
+    <value>Csökkenő</value>
+  </data>
+  <data name="FileEntrySortFieldKind" xml:space="preserve">
+    <value>Típus</value>
+  </data>
+  <data name="FileEntrySortFieldModified" xml:space="preserve">
+    <value>Módosítva</value>
+  </data>
+  <data name="FileEntrySortFieldName" xml:space="preserve">
+    <value>Név</value>
+  </data>
+  <data name="FileEntrySortFieldSize" xml:space="preserve">
+    <value>Méret</value>
+  </data>
+  <data name="FileKindAacAudio" xml:space="preserve">
+    <value>AAC hangfájl</value>
+  </data>
+  <data name="FileKindAiffAudio" xml:space="preserve">
+    <value>AIFF hangfájl</value>
+  </data>
+  <data name="FileKindAviVideo" xml:space="preserve">
+    <value>AVI videó</value>
+  </data>
+  <data name="FileKindBinaryData" xml:space="preserve">
+    <value>Bináris adat</value>
+  </data>
+  <data name="FileKindBmpImage" xml:space="preserve">
+    <value>BMP kép</value>
+  </data>
+  <data name="FileKindByExtension" xml:space="preserve">
+    <value>{extension} fájl</value>
+  </data>
+  <data name="FileKindBzip2Archive" xml:space="preserve">
+    <value>Bzip2 archívum</value>
+  </data>
+  <data name="FileKindCSharpSource" xml:space="preserve">
+    <value>C# forráskód</value>
+  </data>
+  <data name="FileKindCSource" xml:space="preserve">
+    <value>C forráskód</value>
+  </data>
+  <data name="FileKindCppSource" xml:space="preserve">
+    <value>C++ forráskód</value>
+  </data>
+  <data name="FileKindCssStyleSheet" xml:space="preserve">
+    <value>CSS stíluslap</value>
+  </data>
+  <data name="FileKindCsvDocument" xml:space="preserve">
+    <value>CSV dokumentum</value>
+  </data>
+  <data name="FileKindDiskImage" xml:space="preserve">
+    <value>Lemezkép</value>
+  </data>
+  <data name="FileKindDocument" xml:space="preserve">
+    <value>Dokumentum</value>
+  </data>
+  <data name="FileKindDynamicLibrary" xml:space="preserve">
+    <value>Dinamikus függvénytár</value>
+  </data>
+  <data name="FileKindExcelSpreadsheet" xml:space="preserve">
+    <value>Excel táblázat</value>
+  </data>
+  <data name="FileKindExecutable" xml:space="preserve">
+    <value>Futtatható fájl</value>
+  </data>
+  <data name="FileKindFigmaDocument" xml:space="preserve">
+    <value>Figma dokumentum</value>
+  </data>
+  <data name="FileKindFlacAudio" xml:space="preserve">
+    <value>FLAC hangfájl</value>
+  </data>
+  <data name="FileKindGifImage" xml:space="preserve">
+    <value>GIF kép</value>
+  </data>
+  <data name="FileKindGimpImage" xml:space="preserve">
+    <value>GIMP kép</value>
+  </data>
+  <data name="FileKindGitPack" xml:space="preserve">
+    <value>Git csomag</value>
+  </data>
+  <data name="FileKindGoSource" xml:space="preserve">
+    <value>Go forráskód</value>
+  </data>
+  <data name="FileKindGzipArchive" xml:space="preserve">
+    <value>Gzip archívum</value>
+  </data>
+  <data name="FileKindGzippedTarArchive" xml:space="preserve">
+    <value>Gzippel tömörített tar archívum</value>
+  </data>
+  <data name="FileKindHeicImage" xml:space="preserve">
+    <value>HEIC kép</value>
+  </data>
+  <data name="FileKindHtmlDocument" xml:space="preserve">
+    <value>HTML dokumentum</value>
+  </data>
+  <data name="FileKindIcon" xml:space="preserve">
+    <value>Ikon</value>
+  </data>
+  <data name="FileKindIllustratorDocument" xml:space="preserve">
+    <value>Illustrator dokumentum</value>
+  </data>
+  <data name="FileKindJavaArchive" xml:space="preserve">
+    <value>Java archívum</value>
+  </data>
+  <data name="FileKindJavaScript" xml:space="preserve">
+    <value>JavaScript</value>
+  </data>
+  <data name="FileKindJavaSource" xml:space="preserve">
+    <value>Java forráskód</value>
+  </data>
+  <data name="FileKindJpegImage" xml:space="preserve">
+    <value>JPEG kép</value>
+  </data>
+  <data name="FileKindJsonDocument" xml:space="preserve">
+    <value>JSON dokumentum</value>
+  </data>
+  <data name="FileKindMSBuildProject" xml:space="preserve">
+    <value>MSBuild projekt</value>
+  </data>
+  <data name="FileKindMarkdownDocument" xml:space="preserve">
+    <value>Markdown dokumentum</value>
+  </data>
+  <data name="FileKindMatroskaVideo" xml:space="preserve">
+    <value>Matroska videó</value>
+  </data>
+  <data name="FileKindMp3Audio" xml:space="preserve">
+    <value>MP3 hangfájl</value>
+  </data>
+  <data name="FileKindMpeg4Movie" xml:space="preserve">
+    <value>MPEG-4 videó</value>
+  </data>
+  <data name="FileKindObjectFile" xml:space="preserve">
+    <value>Tárgykódú fájl</value>
+  </data>
+  <data name="FileKindObjectiveCSource" xml:space="preserve">
+    <value>Objective-C forráskód</value>
+  </data>
+  <data name="FileKindOggAudio" xml:space="preserve">
+    <value>Ogg hangfájl</value>
+  </data>
+  <data name="FileKindOpenDocumentSpreadsheet" xml:space="preserve">
+    <value>OpenDocument táblázat</value>
+  </data>
+  <data name="FileKindOpenDocumentText" xml:space="preserve">
+    <value>OpenDocument szöveg</value>
+  </data>
+  <data name="FileKindOpenTypeFont" xml:space="preserve">
+    <value>OpenType betűtípus</value>
+  </data>
+  <data name="FileKindPdfDocument" xml:space="preserve">
+    <value>PDF dokumentum</value>
+  </data>
+  <data name="FileKindPhotoshopDocument" xml:space="preserve">
+    <value>Photoshop dokumentum</value>
+  </data>
+  <data name="FileKindPlainTextDocument" xml:space="preserve">
+    <value>Egyszerű szöveges dokumentum</value>
+  </data>
+  <data name="FileKindPngImage" xml:space="preserve">
+    <value>PNG kép</value>
+  </data>
+  <data name="FileKindPowerPointPresentation" xml:space="preserve">
+    <value>PowerPoint bemutató</value>
+  </data>
+  <data name="FileKindPythonScript" xml:space="preserve">
+    <value>Python szkript</value>
+  </data>
+  <data name="FileKindQuickTimeMovie" xml:space="preserve">
+    <value>QuickTime videó</value>
+  </data>
+  <data name="FileKindRarArchive" xml:space="preserve">
+    <value>RAR archívum</value>
+  </data>
+  <data name="FileKindRichTextDocument" xml:space="preserve">
+    <value>Formázott szöveges dokumentum</value>
+  </data>
+  <data name="FileKindRustSource" xml:space="preserve">
+    <value>Rust forráskód</value>
+  </data>
+  <data name="FileKindSQLiteDatabase" xml:space="preserve">
+    <value>SQLite adatbázis</value>
+  </data>
+  <data name="FileKindSevenZipArchive" xml:space="preserve">
+    <value>7-Zip archívum</value>
+  </data>
+  <data name="FileKindShellScript" xml:space="preserve">
+    <value>Shell szkript</value>
+  </data>
+  <data name="FileKindSketchDocument" xml:space="preserve">
+    <value>Sketch dokumentum</value>
+  </data>
+  <data name="FileKindSqlFile" xml:space="preserve">
+    <value>SQL fájl</value>
+  </data>
+  <data name="FileKindStaticLibrary" xml:space="preserve">
+    <value>Statikus függvénytár</value>
+  </data>
+  <data name="FileKindSvgImage" xml:space="preserve">
+    <value>SVG kép</value>
+  </data>
+  <data name="FileKindSwiftSource" xml:space="preserve">
+    <value>Swift forráskód</value>
+  </data>
+  <data name="FileKindTarArchive" xml:space="preserve">
+    <value>Tar archívum</value>
+  </data>
+  <data name="FileKindTiffImage" xml:space="preserve">
+    <value>TIFF kép</value>
+  </data>
+  <data name="FileKindTomlDocument" xml:space="preserve">
+    <value>TOML dokumentum</value>
+  </data>
+  <data name="FileKindTrueTypeFont" xml:space="preserve">
+    <value>TrueType betűtípus</value>
+  </data>
+  <data name="FileKindTsvDocument" xml:space="preserve">
+    <value>TSV dokumentum</value>
+  </data>
+  <data name="FileKindTypeScript" xml:space="preserve">
+    <value>TypeScript</value>
+  </data>
+  <data name="FileKindWavAudio" xml:space="preserve">
+    <value>WAV hangfájl</value>
+  </data>
+  <data name="FileKindWebAssemblyModule" xml:space="preserve">
+    <value>WebAssembly modul</value>
+  </data>
+  <data name="FileKindWebFont" xml:space="preserve">
+    <value>Webes betűtípus</value>
+  </data>
+  <data name="FileKindWebMVideo" xml:space="preserve">
+    <value>WebM videó</value>
+  </data>
+  <data name="FileKindWebPImage" xml:space="preserve">
+    <value>WebP kép</value>
+  </data>
+  <data name="FileKindWindowsMediaVideo" xml:space="preserve">
+    <value>Windows Media videó</value>
+  </data>
+  <data name="FileKindWordDocument" xml:space="preserve">
+    <value>Word dokumentum</value>
+  </data>
+  <data name="FileKindXmlDocument" xml:space="preserve">
+    <value>XML dokumentum</value>
+  </data>
+  <data name="FileKindXzArchive" xml:space="preserve">
+    <value>XZ archívum</value>
+  </data>
+  <data name="FileKindYamlDocument" xml:space="preserve">
+    <value>YAML dokumentum</value>
+  </data>
+  <data name="FileKindZipArchive" xml:space="preserve">
+    <value>ZIP archívum</value>
+  </data>
+  <data name="FileListContinuationRepeated" xml:space="preserve">
+    <value>A fájlszolgáltató megismételt egy folytatási tokent a hely bejárása közben.</value>
+  </data>
+  <data name="FileMutationUnsupported" xml:space="preserve">
+    <value>Ez a kapcsolat nem támogatja ezt a fájlműveletet.</value>
+  </data>
+  <data name="FileNameDialogSubtitle" xml:space="preserve">
+    <value>A hely ellenőrzi a nevet, mielőtt bármi megváltozna.</value>
+  </data>
+  <data name="FileOperationFailedTitle" xml:space="preserve">
+    <value>A fájlművelet sikertelen</value>
+  </data>
+  <data name="FilePreviewBinaryFile" xml:space="preserve">
+    <value>Bináris fájl</value>
+  </data>
+  <data name="FilePreviewHexFirstPart" xml:space="preserve">
+    <value>A fájl eleje (első {size})</value>
+  </data>
+  <data name="FilePreviewNoPreview" xml:space="preserve">
+    <value>Ehhez a fájltípushoz nincs előnézet</value>
+  </data>
+  <data name="FilterFolderName" xml:space="preserve">
+    <value>Mappa szűrése</value>
+  </data>
+  <data name="FilterWatermark" xml:space="preserve">
+    <value>Szűrés</value>
+  </data>
+  <data name="FolderIntoItself" xml:space="preserve">
+    <value>Egy mappa nem másolható és nem helyezhető át önmagába. Válasszon másik célhelyet.</value>
+  </data>
+  <data name="FtpHostRequired" xml:space="preserve">
+    <value>Az FTP-állomás megadása kötelező.</value>
+  </data>
+  <data name="FtpSessionAdapterFailed" xml:space="preserve">
+    <value>Az FTP-adapter hibát jelzett.</value>
+  </data>
+  <data name="FtpSessionAmbiguousRejection" xml:space="preserve">
+    <value>Az FTP-szerver nem egyértelmű okból elutasította a fájlműveletet.</value>
+  </data>
+  <data name="FtpSessionAuthenticationFailed" xml:space="preserve">
+    <value>Az FTP-hitelesítés sikertelen.</value>
+  </data>
+  <data name="FtpSessionAuthenticationRejected" xml:space="preserve">
+    <value>Az FTP-szerver elutasította a hitelesítést.</value>
+  </data>
+  <data name="FtpSessionCertificateRejected" xml:space="preserve">
+    <value>Az FTPS-tanúsítvány elutasítva.</value>
+  </data>
+  <data name="FtpSessionCreateFolderFailed" xml:space="preserve">
+    <value>Nem sikerült létrehozni az FTP-mappát.</value>
+  </data>
+  <data name="FtpSessionCredentialEncoding" xml:space="preserve">
+    <value>Az FTP hitelesítő adat nem kompatibilis a beállított vezérlőcsatorna-kódolással.</value>
+  </data>
+  <data name="FtpSessionCredentialUnresolved" xml:space="preserve">
+    <value>Nem sikerült feloldani az FTP hitelesítő adatot.</value>
+  </data>
+  <data name="FtpSessionHandshakeFailed" xml:space="preserve">
+    <value>Az FTPS-kézfogás sikertelen.</value>
+  </data>
+  <data name="FtpSessionNetworkFailed" xml:space="preserve">
+    <value>Az FTP hálózati kapcsolat sikertelen.</value>
+  </data>
+  <data name="FtpSessionNoTls" xml:space="preserve">
+    <value>Az FTP-szerver nem hozta létre a szükséges TLS-átvitelt.</value>
+  </data>
+  <data name="FtpSessionPathNotFound" xml:space="preserve">
+    <value>Az FTP-útvonal nem található.</value>
+  </data>
+  <data name="FtpSessionRangeOffset" xml:space="preserve">
+    <value>Az FTP-szerver nem tudja hatékonyan teljesíteni a kért tartományeltolást.</value>
+  </data>
+  <data name="FtpSessionRejected" xml:space="preserve">
+    <value>Az FTP-szerver elutasította a műveletet.</value>
+  </data>
+  <data name="FtpSessionRemoveFolderRefused" xml:space="preserve">
+    <value>Az FTP-szerver megtagadta az üres mappa eltávolítását.</value>
+  </data>
+  <data name="FtpSessionScanLimit" xml:space="preserve">
+    <value>Az FTP-mappa túllépi a korlátozott metaadat-beolvasási határértéket.</value>
+  </data>
+  <data name="FtpSessionStreamFailed" xml:space="preserve">
+    <value>Az FTP-adatfolyam sikertelen.</value>
+  </data>
+  <data name="FtpSessionTemporaryRejection" xml:space="preserve">
+    <value>Az FTP-szerver átmenetileg elutasította a műveletet.</value>
+  </data>
+  <data name="FtpSessionTimedOut" xml:space="preserve">
+    <value>Az FTP-művelet időtúllépés miatt megszakadt.</value>
+  </data>
+  <data name="FtpSessionTlsModeUnsupported" xml:space="preserve">
+    <value>Az FTP-szerver nem támogatja a szükséges TLS-módot.</value>
+  </data>
+  <data name="FtpSessionUnsupported" xml:space="preserve">
+    <value>Az FTP-szerver nem támogatja ezt a műveletet.</value>
+  </data>
+  <data name="HexBytesListName" xml:space="preserve">
+    <value>Fájlbájtok</value>
+  </data>
+  <data name="HostActionUnsupported" xml:space="preserve">
+    <value>Ez a hely nem támogatja ezt a műveletet.</value>
+  </data>
+  <data name="HostCanceled" xml:space="preserve">
+    <value>A fájlművelet megszakítva.</value>
+  </data>
+  <data name="HostConnectionClosed" xml:space="preserve">
+    <value>A fájlokhoz vezető kapcsolat bezárult.</value>
+  </data>
+  <data name="HostFailed" xml:space="preserve">
+    <value>Az Asura nem tudta befejezni a fájlokkal végzett munkát.</value>
+  </data>
+  <data name="HostFilesChanged" xml:space="preserve">
+    <value>A fájlok megváltoztak, miközben az Asura dolgozott velük.</value>
+  </data>
+  <data name="HostInvalidLocation" xml:space="preserve">
+    <value>Az Asura nem tudja megnyitni ezt a helyet ezen a kapcsolaton.</value>
+  </data>
+  <data name="HostKeyChangedTitle" xml:space="preserve">
+    <value>Az SSH-állomáskulcs megváltozott</value>
+  </data>
+  <data name="HostKeyCheckFailed" xml:space="preserve">
+    <value>{detail} Az Asura nem tudta ellenőrizni a szerver állomáskulcsát. {reason}</value>
+  </data>
+  <data name="HostKeyReviewCanceled" xml:space="preserve">
+    <value>Az állomáskulcs nem kapott bizalmat, mert az ellenőrzést megszakították.</value>
+  </data>
+  <data name="HostKeyReviewTitle" xml:space="preserve">
+    <value>SSH-állomáskulcs ellenőrzése</value>
+  </data>
+  <data name="HostKeyTrustRefused" xml:space="preserve">
+    <value>Az Asura nem tud megbízni az állomáskulcsban, amíg a szolgáltató beállításai nem teljesek. Ellenőrizzen minden értéket, majd próbálja újra.</value>
+  </data>
+  <data name="HostKeyTrusted" xml:space="preserve">
+    <value>Állomáskulcs megbízhatónak jelölve</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>A szerver állomáskulcsa megbízható. A fájlhely újbóli tesztelése…</value>
+  </data>
+  <data name="HostKeyUnknownTitle" xml:space="preserve">
+    <value>Ismeretlen SSH-állomáskulcs</value>
+  </data>
+  <data name="HostNotAllowed" xml:space="preserve">
+    <value>Az Asura jelenleg nem módosíthatja ezeket a fájlokat.</value>
+  </data>
+  <data name="HostTimedOut" xml:space="preserve">
+    <value>A fájlművelet nem fejeződött be időben.</value>
+  </data>
+  <data name="ImageOpenFailed" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni a képet. Próbálja újra.</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>A kép-előnézetek nem érhetők el ehhez a helyhez.</value>
+  </data>
+  <data name="ImageUnreadable" xml:space="preserve">
+    <value>Az Asura nem tudta megjeleníteni ezt a képet. Lehet, hogy sérült, vagy az Asura által nem támogatott formátumú.</value>
+  </data>
+  <data name="IssueAlreadyExists" xml:space="preserve">
+    <value>A célhely már létezik</value>
+  </data>
+  <data name="IssueAlreadyExistsAction" xml:space="preserve">
+    <value>Válassza az Elem kihagyása, a Csere vagy a Mindkettő megtartása lehetőséget, majd próbálja újra.</value>
+  </data>
+  <data name="IssueAuthenticationFailed" xml:space="preserve">
+    <value>Sikertelen hitelesítés</value>
+  </data>
+  <data name="IssueAuthenticationFailedAction" xml:space="preserve">
+    <value>Ellenőrizze, hogyan jelentkezik be ez a kapcsolat, majd próbálja újra.</value>
+  </data>
+  <data name="IssueCanceledAction" xml:space="preserve">
+    <value>Próbálja újra, amikor készen áll.</value>
+  </data>
+  <data name="IssueChanged" xml:space="preserve">
+    <value>Az elem megváltozott</value>
+  </data>
+  <data name="IssueChangedAction" xml:space="preserve">
+    <value>Frissítsen, majd próbálja újra.</value>
+  </data>
+  <data name="IssueConfiguration" xml:space="preserve">
+    <value>A fájlhely nem érhető el</value>
+  </data>
+  <data name="IssueConfigurationAction" xml:space="preserve">
+    <value>Válasszon egy fájlhelyet, vagy állítson be egyet a Beállításokban.</value>
+  </data>
+  <data name="IssueConflict" xml:space="preserve">
+    <value>Fájlkonfliktus</value>
+  </data>
+  <data name="IssueConflictAction" xml:space="preserve">
+    <value>Frissítsen, majd válassza ki, hogy lecseréli, átnevezi vagy kihagyja.</value>
+  </data>
+  <data name="IssueFolderNotEmpty" xml:space="preserve">
+    <value>A mappa nem üres</value>
+  </data>
+  <data name="IssueFolderNotEmptyAction" xml:space="preserve">
+    <value>Először távolítsa el a mappa tartalmát, vagy válasszon rekurzív törlést, amely a tartalmát is törli.</value>
+  </data>
+  <data name="IssueInUse" xml:space="preserve">
+    <value>A fájl használatban van</value>
+  </data>
+  <data name="IssueInUseAction" xml:space="preserve">
+    <value>Lépjen ki az elemet használó alkalmazásból, vagy állítsa le a folyamatot, majd próbálja újra.</value>
+  </data>
+  <data name="IssueInvalidLocation" xml:space="preserve">
+    <value>A hely nem érhető el</value>
+  </data>
+  <data name="IssueInvalidLocationAction" xml:space="preserve">
+    <value>Ellenőrizze az útvonalat, vagy lépjen fel a szülőmappába, és válassza ki ott az elemet.</value>
+  </data>
+  <data name="IssueInvalidName" xml:space="preserve">
+    <value>A név nem engedélyezett</value>
+  </data>
+  <data name="IssueInvalidNameAction" xml:space="preserve">
+    <value>Válasszon rövidebb nevet, perjelek és a hely által nem elfogadott karakterek nélkül.</value>
+  </data>
+  <data name="IssueNotFound" xml:space="preserve">
+    <value>Az elem nem található</value>
+  </data>
+  <data name="IssueNotFoundAction" xml:space="preserve">
+    <value>Lehet, hogy áthelyezték vagy törölték. Frissítsen, hogy lássa, mi van most a mappában.</value>
+  </data>
+  <data name="IssueOffline" xml:space="preserve">
+    <value>A kapcsolat offline</value>
+  </data>
+  <data name="IssueOfflineAction" xml:space="preserve">
+    <value>Ellenőrizze a kapcsolatot, majd próbálja újra.</value>
+  </data>
+  <data name="IssueOutsideRoot" xml:space="preserve">
+    <value>A kapcsolaton kívül esik</value>
+  </data>
+  <data name="IssueOutsideRootAction" xml:space="preserve">
+    <value>Válasszon egy helyet a kapcsolat gyökérmappáján belül, vagy módosítsa a kapcsolat gyökerét.</value>
+  </data>
+  <data name="IssuePartial" xml:space="preserve">
+    <value>Nincs befejezve</value>
+  </data>
+  <data name="IssuePartialAction" xml:space="preserve">
+    <value>Próbálja újra, majd a folytatás előtt ellenőrizze a célhelyet.</value>
+  </data>
+  <data name="IssuePermissionDenied" xml:space="preserve">
+    <value>Hozzáférés megtagadva</value>
+  </data>
+  <data name="IssuePermissionDeniedAction" xml:space="preserve">
+    <value>Ellenőrizze az elem engedélyeit, vagy válasszon másik helyet.</value>
+  </data>
+  <data name="IssueQuotaExceeded" xml:space="preserve">
+    <value>Tárhelykorlát elérve</value>
+  </data>
+  <data name="IssueQuotaExceededAction" xml:space="preserve">
+    <value>Szabadítson fel helyet, vagy válasszon másik célhelyet.</value>
+  </data>
+  <data name="IssueTooLarge" xml:space="preserve">
+    <value>Túl nagy</value>
+  </data>
+  <data name="IssueTooLargeAction" xml:space="preserve">
+    <value>Válasszon kevesebb vagy kisebb elemet, majd próbálja újra.</value>
+  </data>
+  <data name="IssueTrustRequired" xml:space="preserve">
+    <value>Bizalom szükséges</value>
+  </data>
+  <data name="IssueTrustRequiredAction" xml:space="preserve">
+    <value>Ellenőrizze a kapcsolat tanúsítványát vagy állomáskulcsát, majd próbálja újra.</value>
+  </data>
+  <data name="IssueUnexpectedAction" xml:space="preserve">
+    <value>Ellenőrizze a kapcsolatot a Beállításokban, majd próbálja újra.</value>
+  </data>
+  <data name="IssueUnexpectedRetryAction" xml:space="preserve">
+    <value>Próbálja újra. Ha továbbra is sikertelen, ellenőrizze a kapcsolatot a Beállításokban.</value>
+  </data>
+  <data name="IssueUnknownProfile" xml:space="preserve">
+    <value>A fájlhely nem található</value>
+  </data>
+  <data name="IssueUnknownProfileAction" xml:space="preserve">
+    <value>Válasszon másik fájlhelyet, vagy állítson be egyet a Beállításokban.</value>
+  </data>
+  <data name="IssueUnsupported" xml:space="preserve">
+    <value>Itt nem támogatott</value>
+  </data>
+  <data name="IssueUnsupportedAction" xml:space="preserve">
+    <value>Próbáljon meg másik műveletet vagy helyet.</value>
+  </data>
+  <data name="IssueValidation" xml:space="preserve">
+    <value>Ellenőrizze a fájl részleteit</value>
+  </data>
+  <data name="IssueValidationAction" xml:space="preserve">
+    <value>Javítsa ki a kiemelt értéket, majd próbálja újra.</value>
+  </data>
+  <data name="ItemAlreadyInDestination" xml:space="preserve">
+    <value>Az elem már ezen a célhelyen van.</value>
+  </data>
+  <data name="ItemCountAtLeast" xml:space="preserve">
+    <value>{count, plural, other {#+ elem}}</value>
+  </data>
+  <data name="ItemCountName" xml:space="preserve">
+    <value>Fájlok elemszáma</value>
+  </data>
+  <data name="ItemsLoaded" xml:space="preserve">
+    <value>{count, plural, one {# elem betöltve…} other {# elem betöltve…}}</value>
+  </data>
+  <data name="ItemsLoadedSoFar" xml:space="preserve">
+    <value>{count, plural, one {# elem betöltve} other {# elem betöltve}}</value>
+  </data>
+  <data name="KindAlias" xml:space="preserve">
+    <value>Alias</value>
+  </data>
+  <data name="LayoutLabel" xml:space="preserve">
+    <value>Elrendezés</value>
+  </data>
+  <data name="ListingFailed" xml:space="preserve">
+    <value>A fájlszolgáltató váratlan hibát jelzett a hely listázása közben.</value>
+  </data>
+  <data name="LoadingFilesBody" xml:space="preserve">
+    <value>A hely beolvasása a kiválasztott szolgáltatóból.</value>
+  </data>
+  <data name="LoadingFilesHeading" xml:space="preserve">
+    <value>Fájlok betöltése</value>
+  </data>
+  <data name="LoadingFolder" xml:space="preserve">
+    <value>Mappa betöltése…</value>
+  </data>
+  <data name="LoadingFolderName" xml:space="preserve">
+    <value>Fájlok: mappa betöltése</value>
+  </data>
+  <data name="LoadingName" xml:space="preserve">
+    <value>Fájlok betöltése</value>
+  </data>
+  <data name="LocalProviderAccessDenied" xml:space="preserve">
+    <value>Nincs engedélye erre a műveletre ezzel az elemmel.</value>
+  </data>
+  <data name="LocalProviderAtomicFolderReplace" xml:space="preserve">
+    <value>Az atomi mappacsere nem támogatott.</value>
+  </data>
+  <data name="LocalProviderBufferTooLarge" xml:space="preserve">
+    <value>A kért puffer túllépi a szolgáltató korlátját.</value>
+  </data>
+  <data name="LocalProviderCanceled" xml:space="preserve">
+    <value>A fájlművelet megszakítva.</value>
+  </data>
+  <data name="LocalProviderChangePermissionsFailed" xml:space="preserve">
+    <value>Nem sikerült módosítani az engedélyeket.</value>
+  </data>
+  <data name="LocalProviderContinuationInvalid" xml:space="preserve">
+    <value>A lista folytatási tokenje érvénytelen.</value>
+  </data>
+  <data name="LocalProviderCreateFolderFailed" xml:space="preserve">
+    <value>Nem sikerült létrehozni a mappát.</value>
+  </data>
+  <data name="LocalProviderDeleteFailed" xml:space="preserve">
+    <value>Nem sikerült törölni az elemet.</value>
+  </data>
+  <data name="LocalProviderDestinationExists" xml:space="preserve">
+    <value>A célhely már létezik.</value>
+  </data>
+  <data name="LocalProviderDestinationMissing" xml:space="preserve">
+    <value>A célhely nem létezik.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionMissing" xml:space="preserve">
+    <value>A célhely verziója nem egyezhet, mert a célhely nem létezik.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionStale" xml:space="preserve">
+    <value>A célhely verziója elavult.</value>
+  </data>
+  <data name="LocalProviderDiskFull" xml:space="preserve">
+    <value>Nincs elég szabad hely.</value>
+  </data>
+  <data name="LocalProviderFolderGone" xml:space="preserve">
+    <value>A mappa már nem létezik. Lehet, hogy áthelyezték vagy törölték.</value>
+  </data>
+  <data name="LocalProviderFolderNotEmpty" xml:space="preserve">
+    <value>A mappa nem üres.</value>
+  </data>
+  <data name="LocalProviderFolderOverLink" xml:space="preserve">
+    <value>Egy mappa nem cserélhet le hivatkozást vagy újrafeldolgozási pontot.</value>
+  </data>
+  <data name="LocalProviderFolderReplaceFile" xml:space="preserve">
+    <value>Egy mappa nem cserélhető le fájlra.</value>
+  </data>
+  <data name="LocalProviderIoFailed" xml:space="preserve">
+    <value>Az Asura nem tudta befejezni az elemmel végzett munkát.</value>
+  </data>
+  <data name="LocalProviderItemGone" xml:space="preserve">
+    <value>Az elem már nem létezik. Lehet, hogy áthelyezték vagy törölték.</value>
+  </data>
+  <data name="LocalProviderLinksNotFollowed" xml:space="preserve">
+    <value>Ez a szolgáltató nem engedélyezi a szimbolikus linkek vagy újrafeldolgozási pontok követését.</value>
+  </data>
+  <data name="LocalProviderListFoldersOnly" xml:space="preserve">
+    <value>Csak mappák listázhatók.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>Az elemek átmásolódtak a célhelyre, de az eredetik eltávolítását megszakították. Ha már nincs szüksége rájuk, törölje az eredetiket manuálisan.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteDenied" xml:space="preserve">
+    <value>Az elemek átmásolódtak a célhelyre, de nincs engedélye az eredetik eltávolítására.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteFailed" xml:space="preserve">
+    <value>Az elemek átmásolódtak a célhelyre, de az Asura nem tudta eltávolítani az eredetiket. Ellenőrizze, hogy nincsenek-e megnyitva másik alkalmazásban, majd törölje őket.</value>
+  </data>
+  <data name="LocalProviderNameExists" xml:space="preserve">
+    <value>Már létezik ilyen nevű elem.</value>
+  </data>
+  <data name="LocalProviderNonFolderExists" xml:space="preserve">
+    <value>A célhelyen már létezik egy elem, amely nem mappa.</value>
+  </data>
+  <data name="LocalProviderOpenParentFailed" xml:space="preserve">
+    <value>Nem sikerült megnyitni a szülőmappát.</value>
+  </data>
+  <data name="LocalProviderOpenRootFailed" xml:space="preserve">
+    <value>Nem sikerült megnyitni a hely gyökérmappáját.</value>
+  </data>
+  <data name="LocalProviderOtherProfile" xml:space="preserve">
+    <value>A hely egy másik fájlszolgáltatói profilhoz vagy jogosultsági körhöz tartozik.</value>
+  </data>
+  <data name="LocalProviderOutsideRoot" xml:space="preserve">
+    <value>A feloldott hely a beállított szolgáltatói gyökéren kívül esik.</value>
+  </data>
+  <data name="LocalProviderPageTooLarge" xml:space="preserve">
+    <value>A kért oldalméret túllépi a szolgáltató korlátját.</value>
+  </data>
+  <data name="LocalProviderParentNotFolder" xml:space="preserve">
+    <value>A cél szülőeleme nem mappa.</value>
+  </data>
+  <data name="LocalProviderPathRequired" xml:space="preserve">
+    <value>A helyi fájlszolgáltató hierarchikus útvonalat igényel.</value>
+  </data>
+  <data name="LocalProviderPathTooLong" xml:space="preserve">
+    <value>Az útvonal túl hosszú. Használjon rövidebb nevet vagy a gyökérhez közelebbi mappát.</value>
+  </data>
+  <data name="LocalProviderPermissionBitsOnly" xml:space="preserve">
+    <value>A helyi fájlrendszert az engedélybitjei írják le, nem pedig jogosultsági lista.</value>
+  </data>
+  <data name="LocalProviderPermissionsDenied" xml:space="preserve">
+    <value>Ez a fiók nem módosíthatja ennek az elemnek az engedélyeit.</value>
+  </data>
+  <data name="LocalProviderPermissionsFailed" xml:space="preserve">
+    <value>A fájlrendszer megtagadta az elem engedélyeinek olvasását vagy módosítását.</value>
+  </data>
+  <data name="LocalProviderPermissionsItemGone" xml:space="preserve">
+    <value>Ez az elem már nincs ott.</value>
+  </data>
+  <data name="LocalProviderPermissionsUnsupported" xml:space="preserve">
+    <value>Ez a fájlrendszer nem tárol engedélyeket.</value>
+  </data>
+  <data name="LocalProviderReadFolder" xml:space="preserve">
+    <value>Egy mappa nem olvasható fájlként.</value>
+  </data>
+  <data name="LocalProviderReadOffset" xml:space="preserve">
+    <value>A kért olvasási eltolás a fájl végén túl mutat.</value>
+  </data>
+  <data name="LocalProviderReadSpecial" xml:space="preserve">
+    <value>Ez a szolgáltató nem tud megnyitni hivatkozásokat vagy speciális fájlokat.</value>
+  </data>
+  <data name="LocalProviderReadTooLarge" xml:space="preserve">
+    <value>A kért olvasás túllépi a szolgáltató olvasási vagy pufferkorlátját.</value>
+  </data>
+  <data name="LocalProviderRenameIntoDescendant" xml:space="preserve">
+    <value>Egy mappa nem nevezhető át a saját egyik almappájába.</value>
+  </data>
+  <data name="LocalProviderRenameOverLink" xml:space="preserve">
+    <value>Átnevezéssel nem cserélhető le hivatkozás vagy újrafeldolgozási pont.</value>
+  </data>
+  <data name="LocalProviderRenameSame" xml:space="preserve">
+    <value>Az átnevezés forrása és célja ugyanaz a hely.</value>
+  </data>
+  <data name="LocalProviderRootCreate" xml:space="preserve">
+    <value>A szolgáltató gyökere nem hozható létre és nem cserélhető le.</value>
+  </data>
+  <data name="LocalProviderRootDelete" xml:space="preserve">
+    <value>A beállított szolgáltatói gyökér nem törölhető.</value>
+  </data>
+  <data name="LocalProviderRootRename" xml:space="preserve">
+    <value>A szolgáltató gyökere nem nevezhető át és nem cserélhető le.</value>
+  </data>
+  <data name="LocalProviderRootReplaceFile" xml:space="preserve">
+    <value>A szolgáltató gyökere nem cserélhető le fájlra.</value>
+  </data>
+  <data name="LocalProviderRootUnchangeable" xml:space="preserve">
+    <value>Ennek a helynek a gyökérmappája nem módosítható.</value>
+  </data>
+  <data name="LocalProviderSharingViolation" xml:space="preserve">
+    <value>Egy másik alkalmazás használja az elemet.</value>
+  </data>
+  <data name="LocalProviderSourceChanged" xml:space="preserve">
+    <value>A forrás megváltozott az olvasás közben.</value>
+  </data>
+  <data name="LocalProviderSourceEnded" xml:space="preserve">
+    <value>A forrás a megadott tartalomhossz előtt véget ért.</value>
+  </data>
+  <data name="LocalProviderTransferFolderWithLink" xml:space="preserve">
+    <value>Hivatkozást vagy újrafeldolgozási pontot tartalmazó mappa nem vihető át.</value>
+  </data>
+  <data name="LocalProviderTransferIntoDescendant" xml:space="preserve">
+    <value>Egy mappa nem vihető át a saját egyik almappájába.</value>
+  </data>
+  <data name="LocalProviderTransferOverFolder" xml:space="preserve">
+    <value>Fájlátvitel nem cserélhet le mappát.</value>
+  </data>
+  <data name="LocalProviderTransferOverLink" xml:space="preserve">
+    <value>Átvitel nem cserélhet le hivatkozást vagy újrafeldolgozási pontot.</value>
+  </data>
+  <data name="LocalProviderTransferRoot" xml:space="preserve">
+    <value>Átvitellel nem helyezhető át és nem cserélhető le a beállított szolgáltatói gyökér.</value>
+  </data>
+  <data name="LocalProviderTransferSame" xml:space="preserve">
+    <value>Az átvitel forrása és célja ugyanaz a hely.</value>
+  </data>
+  <data name="LocalProviderTransferSizeChanged" xml:space="preserve">
+    <value>A forrás mérete megváltozott az átvitel közben.</value>
+  </data>
+  <data name="LocalProviderTransferSourceChanged" xml:space="preserve">
+    <value>Az átvitel forrása megváltozott, mielőtt a célhely véglegesíthető lett volna.</value>
+  </data>
+  <data name="LocalProviderTransferSpecial" xml:space="preserve">
+    <value>Hivatkozások, újrafeldolgozási pontok és speciális fájlok nem vihetők át.</value>
+  </data>
+  <data name="LocalProviderVersionStale" xml:space="preserve">
+    <value>A kért hely verziója elavult.</value>
+  </data>
+  <data name="LocalProviderVersionedDestination" xml:space="preserve">
+    <value>A verziózott célhely ugyanazt a verzióegyezési előfeltételt igényli.</value>
+  </data>
+  <data name="LocalProviderWindowsInvalidName" xml:space="preserve">
+    <value>A hely olyan nevet tartalmaz, amely Windows rendszeren érvénytelen.</value>
+  </data>
+  <data name="LocalProviderWriteOverLink" xml:space="preserve">
+    <value>Hivatkozás vagy újrafeldolgozási pont nem cserélhető le írási művelettel.</value>
+  </data>
+  <data name="LocalProviderWriteOverSpecial" xml:space="preserve">
+    <value>A célhely egy speciális fájl, amelyet ez a szolgáltató nem tud lecserélni.</value>
+  </data>
+  <data name="LocalRootRequired" xml:space="preserve">
+    <value>A helyi gyökér megadása kötelező.</value>
+  </data>
+  <data name="LocationConnected" xml:space="preserve">
+    <value>Fájlhely csatlakoztatva</value>
+  </data>
+  <data name="LocationEmpty" xml:space="preserve">
+    <value>Ez a hely üres</value>
+  </data>
+  <data name="LocationNotTypeable" xml:space="preserve">
+    <value>Ennek a szolgáltatónak a helyei nem gépelhetők be. Válasszon inkább egy mappát a listából.</value>
+  </data>
+  <data name="LocationRefused" xml:space="preserve">
+    <value>Az Asura nem tudja megnyitni ezt a helyet. A benne lévő mappák neve nem lehet „.” vagy „..”, és nem tartalmazhat null karaktert. Ellenőrizze a helyet, majd próbálja újra.</value>
+  </data>
+  <data name="LocationUnavailableBody" xml:space="preserve">
+    <value>A hely újbóli beolvasásához használja az Újra gombot.</value>
+  </data>
+  <data name="LocationUnavailableHeading" xml:space="preserve">
+    <value>A hely nem érhető el</value>
+  </data>
+  <data name="LocationUnavailableStatus" xml:space="preserve">
+    <value>A hely nem érhető el</value>
+  </data>
+  <data name="MarkdownCopyAll" xml:space="preserve">
+    <value>Összes Markdown másolása</value>
+  </data>
+  <data name="MarkdownDocumentName" xml:space="preserve">
+    <value>Markdown-dokumentum, görgessen az összes blokk elolvasásához</value>
+  </data>
+  <data name="MarkdownLargeBlock" xml:space="preserve">
+    <value>Nagy blokk görgethető forrásként megjelenítve. A teljes szöveg megmaradt.</value>
+  </data>
+  <data name="MarkdownNextColumns" xml:space="preserve">
+    <value>Következő oszlopok</value>
+  </data>
+  <data name="MarkdownNextRows" xml:space="preserve">
+    <value>Következő sorok</value>
+  </data>
+  <data name="MarkdownPlainTextName" xml:space="preserve">
+    <value>Egyszerű szövegként megjelenített üzenet</value>
+  </data>
+  <data name="MarkdownPreviousColumns" xml:space="preserve">
+    <value>Előző oszlopok</value>
+  </data>
+  <data name="MarkdownPreviousRows" xml:space="preserve">
+    <value>Előző sorok</value>
+  </data>
+  <data name="MarkdownRendering" xml:space="preserve">
+    <value>Üzenet megjelenítése…</value>
+  </data>
+  <data name="MarkdownRenderingName" xml:space="preserve">
+    <value>Markdown-üzenet megjelenítése</value>
+  </data>
+  <data name="MarkdownTableHelp" xml:space="preserve">
+    <value>Görgessen vízszintesen a táblázat összes oszlopának elolvasásához.</value>
+  </data>
+  <data name="MarkdownTableName" xml:space="preserve">
+    <value>Görgethető Markdown-táblázat</value>
+  </data>
+  <data name="MarkdownTableRange" xml:space="preserve">
+    <value>A táblázat {firstRow, number}–{lastRow, number}. sora (összesen {rowCount, number}); {firstColumn, number}–{lastColumn, number}. oszlopa (összesen {columnCount, number}).</value>
+  </data>
+  <data name="MermaidDiagramName" xml:space="preserve">
+    <value>Megjelenített Mermaid-diagram</value>
+  </data>
+  <data name="MetadataFailed" xml:space="preserve">
+    <value>A szolgáltató váratlan hibát jelzett az elem metaadatainak olvasása közben.</value>
+  </data>
+  <data name="MissingCredential" xml:space="preserve">
+    <value>Hiányzó hitelesítő adat</value>
+  </data>
+  <data name="MissingReference" xml:space="preserve">
+    <value>Hiányzik · {reference}</value>
+  </data>
+  <data name="MoreActionsTooltip" xml:space="preserve">
+    <value>További fájlműveletek</value>
+  </data>
+  <data name="MoveToTrashDenied" xml:space="preserve">
+    <value>„{name}” nem helyezhető át a Lomtárba, mert nincs engedélye a módosítására.</value>
+  </data>
+  <data name="MoveToTrashFailed" xml:space="preserve">
+    <value>„{name}” nem helyezhető át a Lomtárba. Ellenőrizze, hogy nincs-e megnyitva másik alkalmazásban, majd próbálja újra.</value>
+  </data>
+  <data name="MoveToTrashFailedAction" xml:space="preserve">
+    <value>Ellenőrizze, hogy módosíthatja-e ezt a mappát, majd próbálja újra.</value>
+  </data>
+  <data name="MoveToTrashFailedTitle" xml:space="preserve">
+    <value>Nem sikerült áthelyezni a Lomtárba</value>
+  </data>
+  <data name="MustBindStartupLocation" xml:space="preserve">
+    <value>Ennek a Fájlok panelnek először a pontos mentett kezdőhelyéhez kell kapcsolódnia, mielőtt máshová navigálna.</value>
+  </data>
+  <data name="NameRefused" xml:space="preserve">
+    <value>Ez a név nem használható. A név nem lehet „.” vagy „..”, és nem tartalmazhat „/” jelet vagy null karaktert. Válasszon másik nevet.</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Új fájlkapcsolat</value>
+  </data>
+  <data name="NewFolderButton" xml:space="preserve">
+    <value>Létrehozás</value>
+  </data>
+  <data name="NewFolderTitle" xml:space="preserve">
+    <value>Új mappa</value>
+  </data>
+  <data name="NextArchivePageName" xml:space="preserve">
+    <value>Következő archívumoldal</value>
+  </data>
+  <data name="NextPage" xml:space="preserve">
+    <value>Következő oldal</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Következő oldal</value>
+  </data>
+  <data name="NextPdfPageName" xml:space="preserve">
+    <value>Következő PDF-oldal</value>
+  </data>
+  <data name="NoHostedSession" xml:space="preserve">
+    <value>Nem érhető el kiszolgált fájlszolgáltatói munkamenet ehhez a panelhez.</value>
+  </data>
+  <data name="NoItems" xml:space="preserve">
+    <value>Nincsenek elemek</value>
+  </data>
+  <data name="NoLocalProviderForDownload" xml:space="preserve">
+    <value>Ennek a munkamenetnek nincs helyi szolgáltatója, amelybe le lehetne tölteni.</value>
+  </data>
+  <data name="NoLongerInTrash" xml:space="preserve">
+    <value>„{name}” már nincs a Lomtárban.</value>
+  </data>
+  <data name="NoMatchesForFilter" xml:space="preserve">
+    <value>Egyetlen fájl vagy mappa sem felel meg a következő szűrőnek: „{filter}”.</value>
+  </data>
+  <data name="NoMatchingItems" xml:space="preserve">
+    <value>Nincsenek egyező elemek</value>
+  </data>
+  <data name="NoProvidersConfigured" xml:space="preserve">
+    <value>Nincsenek konfigurált fájlszolgáltatók</value>
+  </data>
+  <data name="NoSearchResultsName" xml:space="preserve">
+    <value>A fájlkeresés nem hozott eredményt</value>
+  </data>
+  <data name="NoStoredCredential" xml:space="preserve">
+    <value>Nincs tárolt hitelesítő adat</value>
+  </data>
+  <data name="OnlyRegularItemsTransfer" xml:space="preserve">
+    <value>Csak normál fájlok és mappák vihetők át.</value>
+  </data>
+  <data name="OpenExternallyFailed" xml:space="preserve">
+    <value>Nem sikerült megnyitni a fájlt az alapértelmezett alkalmazással.</value>
+  </data>
+  <data name="OpenMoreActionsName" xml:space="preserve">
+    <value>További fájlműveletek megnyitása</value>
+  </data>
+  <data name="OpenSortAndViewOptionsName" xml:space="preserve">
+    <value>Fájlrendezési és nézetbeállítások megnyitása</value>
+  </data>
+  <data name="OpenSshConnectionToReview" xml:space="preserve">
+    <value>{detail} Nyissa meg a hivatkozott SSH-kapcsolatot az állomáskulcs ellenőrzéséhez.</value>
+  </data>
+  <data name="OpeningSavedConnection" xml:space="preserve">
+    <value>Mentett kapcsolat megnyitása…</value>
+  </data>
+  <data name="PanelAccessRequiredName" xml:space="preserve">
+    <value>Fájlok panel: hozzáférés szükséges</value>
+  </data>
+  <data name="PanelClientContainerRoot" xml:space="preserve">
+    <value>Tároló gyökere</value>
+  </data>
+  <data name="PanelClientFileTooLargeToOpen" xml:space="preserve">
+    <value>Ez a fájl {size} bájt méretű; az itt történő megnyitás legfeljebb {limit} bájtra van korlátozva.</value>
+  </data>
+  <data name="PanelClientItem" xml:space="preserve">
+    <value>Elem</value>
+  </data>
+  <data name="PanelClientLocationGone" xml:space="preserve">
+    <value>Ez a fájlhely már nem létezik.</value>
+  </data>
+  <data name="PanelClientLocationUnavailable" xml:space="preserve">
+    <value>Az Asura nem tudja megnyitni ezt a helyet ezen a kapcsolaton.</value>
+  </data>
+  <data name="PanelClientLostPlace" xml:space="preserve">
+    <value>Az Asura elvesztette a pozícióját a mappa elemlistájában.</value>
+  </data>
+  <data name="PanelClientOpenLimit" xml:space="preserve">
+    <value>A fájl itt történő megnyitása legfeljebb {limit} bájtra van korlátozva.</value>
+  </data>
+  <data name="PanelClientPageTooLarge" xml:space="preserve">
+    <value>A kért oldalméret túllépi ennek a szolgáltatónak a korlátját.</value>
+  </data>
+  <data name="PanelClientPreviewCacheFailed" xml:space="preserve">
+    <value>Nem sikerült megtartani a fájlt az előnézeti gyorsítótárban.</value>
+  </data>
+  <data name="PanelClientPreviewTooLarge" xml:space="preserve">
+    <value>Az előnézet nagyobb, mint amit ez a hely engedélyez.</value>
+  </data>
+  <data name="PanelClientPreviewUnconfirmed" xml:space="preserve">
+    <value>A hely olyan előnézetet adott vissza, amelyet az Asura nem tudott megerősíteni.</value>
+  </data>
+  <data name="PanelClientRenameSameLocation" xml:space="preserve">
+    <value>Egy elem csak a saját helyén belül nevezhető át.</value>
+  </data>
+  <data name="PanelClientVersionUnknown" xml:space="preserve">
+    <value>Az Asura nem tudta megállapítani, az elem melyik verzióját kell módosítani.</value>
+  </data>
+  <data name="PanelContentsName" xml:space="preserve">
+    <value>Fájlok panel tartalma</value>
+  </data>
+  <data name="PanelEmptyLocationName" xml:space="preserve">
+    <value>Fájlok panel: üres hely</value>
+  </data>
+  <data name="PanelLoadingName" xml:space="preserve">
+    <value>Fájlok panel betöltése</value>
+  </data>
+  <data name="PanelNoSearchResultsName" xml:space="preserve">
+    <value>Fájlok panel: a keresés nem hozott eredményt</value>
+  </data>
+  <data name="PanelRecoverableErrorName" xml:space="preserve">
+    <value>Fájlok panel: helyreállítható hiba</value>
+  </data>
+  <data name="PanelSessionClosed" xml:space="preserve">
+    <value>A fájlpanel munkamenete lezárult.</value>
+  </data>
+  <data name="PanelSessionTransferNotOwned" xml:space="preserve">
+    <value>Az átvitel nem ehhez a fájlpanel-munkamenethez tartozik.</value>
+  </data>
+  <data name="PanelUnavailableName" xml:space="preserve">
+    <value>Fájlok panel nem érhető el</value>
+  </data>
+  <data name="PanelUnsupportedName" xml:space="preserve">
+    <value>Fájlok panel: nem támogatott hely</value>
+  </data>
+  <data name="ParentFolder" xml:space="preserve">
+    <value>Szülőmappa</value>
+  </data>
+  <data name="PartiesOn" xml:space="preserve">
+    <value>{parties} a(z) {connection} kapcsolaton</value>
+  </data>
+  <data name="PartyAuthenticatedUsers" xml:space="preserve">
+    <value>Hitelesített felhasználók</value>
+  </data>
+  <data name="PartyEveryone" xml:space="preserve">
+    <value>Mindenki</value>
+  </data>
+  <data name="PartyGroup" xml:space="preserve">
+    <value>Csoport</value>
+  </data>
+  <data name="PartyLogDelivery" xml:space="preserve">
+    <value>Naplókézbesítés</value>
+  </data>
+  <data name="PartyOwner" xml:space="preserve">
+    <value>Tulajdonos</value>
+  </data>
+  <data name="PasteNothing" xml:space="preserve">
+    <value>Először másoljon vagy vágjon ki egy fájlt vagy mappát.</value>
+  </data>
+  <data name="PdfOpenFailed" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni a PDF-et. Próbálja újra.</value>
+  </data>
+  <data name="PdfPageFailed" xml:space="preserve">
+    <value>Az Asura nem tudta megjeleníteni ezt az oldalt. Próbáljon másik oldalt.</value>
+  </data>
+  <data name="PdfPageStatus" xml:space="preserve">
+    <value>{page, number} / {count, number}. oldal</value>
+  </data>
+  <data name="PdfPreviewUnavailable" xml:space="preserve">
+    <value>A PDF-előnézet nem érhető el az Asura jelenlegi verziójában.</value>
+  </data>
+  <data name="PdfUnreadable" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni ezt a PDF-et. Lehet, hogy sérült vagy jelszóval védett.</value>
+  </data>
+  <data name="PermissionBitsName" xml:space="preserve">
+    <value>Engedélybitek</value>
+  </data>
+  <data name="PermissionBitsOn" xml:space="preserve">
+    <value>Engedélybitek a(z) {connection} kapcsolaton</value>
+  </data>
+  <data name="PermissionsTitle" xml:space="preserve">
+    <value>„{name}” engedélyei</value>
+  </data>
+  <data name="PreparingPreviewName" xml:space="preserve">
+    <value>Előnézet előkészítése</value>
+  </data>
+  <data name="PreparingProvider" xml:space="preserve">
+    <value>Fájlszolgáltató előkészítése</value>
+  </data>
+  <data name="PressSpaceToPreview" xml:space="preserve">
+    <value>Nyomja meg a Szóköz billentyűt az előnézethez</value>
+  </data>
+  <data name="PreviewCacheOnDisk" xml:space="preserve">
+    <value>Jelenleg {size} a lemezen.</value>
+  </data>
+  <data name="PreviewDownloadFile" xml:space="preserve">
+    <value>Az előnézet egy ideiglenes helyre fogja letölteni ezt a fájlt.</value>
+  </data>
+  <data name="PreviewDownloadSize" xml:space="preserve">
+    <value>Az előnézet {size} adatot fog letölteni egy ideiglenes helyre.</value>
+  </data>
+  <data name="PreviewFailed" xml:space="preserve">
+    <value>Az előnézet megjelenítése váratlanul meghiúsult.</value>
+  </data>
+  <data name="PreviewHidden" xml:space="preserve">
+    <value>Előnézet elrejtve</value>
+  </data>
+  <data name="PreviewOrHexName" xml:space="preserve">
+    <value>Előnézet vagy hexadecimális nézet megjelenítése</value>
+  </data>
+  <data name="PreviewOrOtherName" xml:space="preserve">
+    <value>Előnézet vagy {label} megjelenítése</value>
+  </data>
+  <data name="PreviewOrSourceName" xml:space="preserve">
+    <value>Előnézet vagy forrás megjelenítése</value>
+  </data>
+  <data name="PreviewSegment" xml:space="preserve">
+    <value>Előnézet</value>
+  </data>
+  <data name="PreviewSegmentHex" xml:space="preserve">
+    <value>Hex</value>
+  </data>
+  <data name="PreviewSegmentSource" xml:space="preserve">
+    <value>Forrás</value>
+  </data>
+  <data name="PreviewTableColumn" xml:space="preserve">
+    <value>{number, number}. oszlop</value>
+  </data>
+  <data name="PreviewTableRowsName" xml:space="preserve">
+    <value>Sorok</value>
+  </data>
+  <data name="PreviewTitle" xml:space="preserve">
+    <value>Előnézet</value>
+  </data>
+  <data name="PreviewVisible" xml:space="preserve">
+    <value>Előnézet látható</value>
+  </data>
+  <data name="PreviewsNotCached" xml:space="preserve">
+    <value>Az előnézetek nincsenek gyorsítótárazva.</value>
+  </data>
+  <data name="PreviousArchivePageName" xml:space="preserve">
+    <value>Előző archívumoldal</value>
+  </data>
+  <data name="PreviousPage" xml:space="preserve">
+    <value>Előző oldal</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Előző oldal</value>
+  </data>
+  <data name="PreviousPdfPageName" xml:space="preserve">
+    <value>Előző PDF-oldal</value>
+  </data>
+  <data name="PrivilegeFullControl" xml:space="preserve">
+    <value>Teljes hozzáférés</value>
+  </data>
+  <data name="PrivilegeNone" xml:space="preserve">
+    <value>Nincs hozzáférés</value>
+  </data>
+  <data name="PrivilegeOfParty" xml:space="preserve">
+    <value>{name} jogosultságai</value>
+  </data>
+  <data name="PrivilegeReadOnly" xml:space="preserve">
+    <value>Csak olvasás</value>
+  </data>
+  <data name="PrivilegeReadWrite" xml:space="preserve">
+    <value>Olvasás és írás</value>
+  </data>
+  <data name="PrivilegeWriteOnly" xml:space="preserve">
+    <value>Csak írás</value>
+  </data>
+  <data name="ProviderAccessControlUnsupported" xml:space="preserve">
+    <value>Ez a kapcsolat nem írja le, ki olvashatja vagy módosíthatja a fájljait.</value>
+  </data>
+  <data name="ProviderConfigCredentialEncoding" xml:space="preserve">
+    <value>A szolgáltató hitelesítő adatának érvényes UTF-8 szöveget kell tartalmaznia.</value>
+  </data>
+  <data name="ProviderConfigCredentialReadFailed" xml:space="preserve">
+    <value>Az Asura nem tudta kiolvasni a szolgáltató hitelesítő adatát innen: {store}. Ellenőrizze, hogy fel van-e oldva, majd próbálja újra.</value>
+  </data>
+  <data name="ProviderConfigFtpDataMode" xml:space="preserve">
+    <value>Az FTP adatkapcsolati mód érvénytelen.</value>
+  </data>
+  <data name="ProviderConfigFtpSecurity" xml:space="preserve">
+    <value>Az FTP átvitelbiztonsági mód érvénytelen.</value>
+  </data>
+  <data name="ProviderConfigKindUnsupported" xml:space="preserve">
+    <value>A fájlszolgáltató típusa nem támogatott.</value>
+  </data>
+  <data name="ProviderConfigLocalRootAbsolute" xml:space="preserve">
+    <value>A helyi szolgáltató gyökerének abszolút elérési útnak kell lennie.</value>
+  </data>
+  <data name="ProviderConfigS3CredentialMissing" xml:space="preserve">
+    <value>Az S3 hitelesítő adatból hiányzik a(z) ''{property}'' tulajdonság.</value>
+  </data>
+  <data name="ProviderConfigS3CredentialShape" xml:space="preserve">
+    <value>Az S3 hitelesítő adatnak az accessKeyId és secretAccessKey mezőket tartalmazó JSON-objektumnak kell lennie.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixEmptySegment" xml:space="preserve">
+    <value>Az S3 kezdő előtag nem tartalmazhat üres hierarchikus szegmenseket.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixSlash" xml:space="preserve">
+    <value>Az S3 kezdő előtag nem kezdődhet „/” jellel; a kezdő perjellel rendelkező pontos kulcsok nem hierarchikus böngészőgyökerek.</value>
+  </data>
+  <data name="ProviderConfigSftpConnection" xml:space="preserve">
+    <value>Az SFTP-szolgáltató nem elérhető vagy nem SSH-kapcsolati profilra hivatkozik.</value>
+  </data>
+  <data name="ProviderConfigSmbAuthentication" xml:space="preserve">
+    <value>Az SMB-hitelesítési mód érvénytelen.</value>
+  </data>
+  <data name="ProviderDeferredCanceled" xml:space="preserve">
+    <value>A szolgáltatói művelet megszakítva.</value>
+  </data>
+  <data name="ProviderDeferredInitFailed" xml:space="preserve">
+    <value>Nem sikerült inicializálni a szolgáltatót. Ellenőrizze a végpontot és a hitelesítő adatokat.</value>
+  </data>
+  <data name="ProviderDeferredUnreachable" xml:space="preserve">
+    <value>Nem sikerült inicializálni vagy elérni a szolgáltatót.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>A szolgáltató neve kötelező.</value>
+  </data>
+  <data name="ProviderProfileMissing" xml:space="preserve">
+    <value>A kiválasztott fájlszolgáltató-profil már nem létezik.</value>
+  </data>
+  <data name="ProviderRepeatedToken" xml:space="preserve">
+    <value>A fájlszolgáltató megismételt egy folytatási tokent.</value>
+  </data>
+  <data name="ProviderRuntimeFtpPlaintext" xml:space="preserve">
+    <value>Az FTP hitelesítő adatok és fájltartalmak TLS nélkül kerülnek továbbításra.</value>
+  </data>
+  <data name="ProviderRuntimeIdReserved" xml:space="preserve">
+    <value>A „builtin.files.home” profilazonosító a beépített Saját mappa szolgáltató számára van fenntartva.</value>
+  </data>
+  <data name="ProviderRuntimeOpenFailed" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni ezt a fájlhelyet. Ellenőrizze a beállításait, majd próbálja újra.</value>
+  </data>
+  <data name="ProviderRuntimeReloadFailed" xml:space="preserve">
+    <value>Az Asura nem tudta újratölteni a mentett fájlhelyeket, ezért továbbra is a korábban betöltötteket használja.</value>
+  </data>
+  <data name="ProviderRuntimeRootDenied" xml:space="preserve">
+    <value>Az Asura nem rendelkezik engedéllyel a hely gyökérmappájának megnyitásához. Ellenőrizze az engedélyeket, vagy válasszon másik mappát.</value>
+  </data>
+  <data name="ProviderRuntimeRootMissing" xml:space="preserve">
+    <value>A hely gyökérmappája nem létezik. Válasszon másik mappát a Beállításokban.</value>
+  </data>
+  <data name="ProviderRuntimeS3Prefix" xml:space="preserve">
+    <value>Az S3 gyökér-előtag választja ki a kezdeti böngészési helyet; a gyűjtőszintű hozzáférést a hitelesítő adat szabályzata határozza meg.</value>
+  </data>
+  <data name="ProviderRuntimeSettingsInvalid" xml:space="preserve">
+    <value>Ennek a fájlhelynek néhány beállítása hiányos vagy érvénytelen. Ellenőrizze őket, majd próbálja újra.</value>
+  </data>
+  <data name="ProviderRuntimeTestCanceled" xml:space="preserve">
+    <value>A teszt megszakítva.</value>
+  </data>
+  <data name="ProviderRuntimeTestSucceeded" xml:space="preserve">
+    <value>Csatlakozva a(z) {location} helyhez, és listázva annak beállított gyökere.</value>
+  </data>
+  <data name="ProviderRuntimeUnreachable" xml:space="preserve">
+    <value>Az Asura nem tudta elérni ezt a fájlhelyet. Ellenőrizze a címét és a bejelentkezési adatait, majd tesztelje újra.</value>
+  </data>
+  <data name="ProviderTestCanceled" xml:space="preserve">
+    <value>A szolgáltató tesztelése megszakítva.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Az Asura nem tudta befejezni a fájlszolgáltató tesztelését. Próbálja újra.</value>
+  </data>
+  <data name="ProviderTestHint" xml:space="preserve">
+    <value>Tesztelés nélkül is menthet.</value>
+  </data>
+  <data name="ProviderTestRefused" xml:space="preserve">
+    <value>Az Asura nem tudja tesztelni a fájlszolgáltatót ezekkel a beállításokkal. Ellenőrizze az egyes értékeket, majd tesztelje újra.</value>
+  </data>
+  <data name="PutBackByHandAction" xml:space="preserve">
+    <value>Használja a Visszahelyezés parancsot a Kukában, vagy helyezze vissza az elemet kézzel.</value>
+  </data>
+  <data name="PutBackDenied" xml:space="preserve">
+    <value>„{name}” nem helyezhető vissza, mert nincs jogosultsága az eredeti mappa módosításához. Ellenőrizze a mappa engedélyeit, majd válassza újra a Visszavonást.</value>
+  </data>
+  <data name="PutBackFailed" xml:space="preserve">
+    <value>„{name}” nem helyezhető vissza a Kukából. Válassza újra a Visszavonást, vagy nyissa meg a Kukát, és helyezze vissza onnan.</value>
+  </data>
+  <data name="PutBackFailedTitle" xml:space="preserve">
+    <value>Nem sikerült visszahelyezni a Kukából</value>
+  </data>
+  <data name="PutBackNameTaken" xml:space="preserve">
+    <value>„{name}” nem helyezhető vissza, mert már létezik ilyen nevű elem az eredeti mappában. Nevezze át vagy helyezze át azt az elemet, majd válassza újra a Visszavonást.</value>
+  </data>
+  <data name="PutBackNotInTrash" xml:space="preserve">
+    <value>„{name}” nem helyezhető vissza, mert már nincs a Kukában. Frissítse a mappát, hogy lássa, visszakerült-e már.</value>
+  </data>
+  <data name="PutBackRestAction" xml:space="preserve">
+    <value>Válassza újra a Visszavonást a többi visszahelyezéséhez, vagy használja a Visszahelyezést a Kukában.</value>
+  </data>
+  <data name="QueueTransfer" xml:space="preserve">
+    <value>Átvitel sorba állítása</value>
+  </data>
+  <data name="ReadingPreviewHeading" xml:space="preserve">
+    <value>Előnézet olvasása…</value>
+  </data>
+  <data name="RefreshFilesName" xml:space="preserve">
+    <value>Fájlok frissítése</value>
+  </data>
+  <data name="RefreshLocationTooltip" xml:space="preserve">
+    <value>Hely frissítése</value>
+  </data>
+  <data name="RemoteDatabasePreviewUnavailable" xml:space="preserve">
+    <value>A más számítógépeken található adatbázisfájlok előnézete nem érhető el az Asura jelenlegi verziójában.</value>
+  </data>
+  <data name="RemoteProviderBufferLimit" xml:space="preserve">
+    <value>A kért puffer meghaladja a szolgáltató {limit} bájtos korlátját.</value>
+  </data>
+  <data name="RemoteProviderCanceled" xml:space="preserve">
+    <value>A(z) {protocol} művelet megszakítva.</value>
+  </data>
+  <data name="RemoteProviderCommittedFileMissing" xml:space="preserve">
+    <value>A távoli kiszolgáló nem tette elérhetővé a véglegesített fájlt.</value>
+  </data>
+  <data name="RemoteProviderComponentLink" xml:space="preserve">
+    <value>A távoli elérési út egyik eleme szimbolikus hivatkozás.</value>
+  </data>
+  <data name="RemoteProviderComponentMissing" xml:space="preserve">
+    <value>A távoli elérési út egyik eleme nem található.</value>
+  </data>
+  <data name="RemoteProviderComponentNotFolder" xml:space="preserve">
+    <value>A távoli elérési út egyik eleme nem mappa.</value>
+  </data>
+  <data name="RemoteProviderContinuationInvalid" xml:space="preserve">
+    <value>A(z) {protocol} folytatási token érvénytelen ehhez a mappához.</value>
+  </data>
+  <data name="RemoteProviderCopyLink" xml:space="preserve">
+    <value>A szimbolikus hivatkozások nem másolhatók a fájlszolgáltatói határon keresztül.</value>
+  </data>
+  <data name="RemoteProviderCopySpecial" xml:space="preserve">
+    <value>A speciális távoli bejegyzések nem másolhatók a fájlszolgáltatói határon keresztül.</value>
+  </data>
+  <data name="RemoteProviderCreatedFolderMissing" xml:space="preserve">
+    <value>A távoli kiszolgáló nem tette elérhetővé a létrehozott mappát.</value>
+  </data>
+  <data name="RemoteProviderDeleteLink" xml:space="preserve">
+    <value>Ez a szolgáltató nem támogatja a szimbolikus hivatkozások törlését.</value>
+  </data>
+  <data name="RemoteProviderDeleteSpecial" xml:space="preserve">
+    <value>Ez a szolgáltató nem támogatja a speciális távoli bejegyzések törlését.</value>
+  </data>
+  <data name="RemoteProviderDestinationExists" xml:space="preserve">
+    <value>A távoli cél már létezik.</value>
+  </data>
+  <data name="RemoteProviderDestinationFolder" xml:space="preserve">
+    <value>A cél egy mappa.</value>
+  </data>
+  <data name="RemoteProviderDestinationMissing" xml:space="preserve">
+    <value>A távoli cél nem létezik.</value>
+  </data>
+  <data name="RemoteProviderDestinationNotWritable" xml:space="preserve">
+    <value>A céladatfolyam nem írható.</value>
+  </data>
+  <data name="RemoteProviderDestinationVersionStale" xml:space="preserve">
+    <value>A távoli cél verziója elavult.</value>
+  </data>
+  <data name="RemoteProviderEntryNotFound" xml:space="preserve">
+    <value>A távoli bejegyzés nem található.</value>
+  </data>
+  <data name="RemoteProviderFileChanged" xml:space="preserve">
+    <value>A távoli fájl megváltozott vagy véget ért a korlátozott olvasás közben.</value>
+  </data>
+  <data name="RemoteProviderFileNotFound" xml:space="preserve">
+    <value>A távoli fájl nem található.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootLink" xml:space="preserve">
+    <value>A távoli fájlrendszer gyökere szimbolikus hivatkozás.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootMissing" xml:space="preserve">
+    <value>A távoli fájlrendszer gyökere nem található.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootNotFolder" xml:space="preserve">
+    <value>A távoli fájlrendszer gyökere nem mappa.</value>
+  </data>
+  <data name="RemoteProviderFolderNotEmpty" xml:space="preserve">
+    <value>A távoli mappa nem üres.</value>
+  </data>
+  <data name="RemoteProviderFolderNotFound" xml:space="preserve">
+    <value>A távoli mappa nem található.</value>
+  </data>
+  <data name="RemoteProviderFolderTransfer" xml:space="preserve">
+    <value>Ez a szolgáltató nem támogatja a mappák átvitelét.</value>
+  </data>
+  <data name="RemoteProviderInvalidRevision" xml:space="preserve">
+    <value>A(z) {protocol} kiszolgáló érvénytelen metaadat-revíziót adott vissza.</value>
+  </data>
+  <data name="RemoteProviderLocationIsFolder" xml:space="preserve">
+    <value>A távoli hely egy mappa.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>A cél véglegesítve lett, de a távoli forrás törlése megszakadt.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteFailed" xml:space="preserve">
+    <value>A cél véglegesítve lett, de a távoli forrást nem sikerült törölni.</value>
+  </data>
+  <data name="RemoteProviderNoFileSize" xml:space="preserve">
+    <value>A(z) {protocol} kiszolgáló nem közölt korlátozott fájlméretet.</value>
+  </data>
+  <data name="RemoteProviderNoPermissions" xml:space="preserve">
+    <value>A(z) {protocol} kiszolgáló nem közölt engedélyeket ehhez az elemhez.</value>
+  </data>
+  <data name="RemoteProviderNoSourceSize" xml:space="preserve">
+    <value>A(z) {protocol} kiszolgáló nem közölt korlátozott forrásméretet.</value>
+  </data>
+  <data name="RemoteProviderNonFolderExists" xml:space="preserve">
+    <value>Már létezik egy nem mappa típusú elem a célhelyen.</value>
+  </data>
+  <data name="RemoteProviderNotFolder" xml:space="preserve">
+    <value>A távoli hely nem mappa.</value>
+  </data>
+  <data name="RemoteProviderOffsetBeyondEnd" xml:space="preserve">
+    <value>A kért eltolás túlmutat a távoli fájl végén.</value>
+  </data>
+  <data name="RemoteProviderOtherLocation" xml:space="preserve">
+    <value>A hely nem ehhez a(z) {protocol}-szolgáltatóhoz tartozik.</value>
+  </data>
+  <data name="RemoteProviderPageTooLarge" xml:space="preserve">
+    <value>A kért {protocol}-listaoldal túl nagy.</value>
+  </data>
+  <data name="RemoteProviderPermissionBitsOnly" xml:space="preserve">
+    <value>A(z) {protocol}-fájlrendszert az engedélybitjei írják le, nem pedig jogosultsági lista.</value>
+  </data>
+  <data name="RemoteProviderReadLink" xml:space="preserve">
+    <value>A szimbolikus hivatkozások nem olvashatók a fájlszolgáltatói határon keresztül.</value>
+  </data>
+  <data name="RemoteProviderReadSpecial" xml:space="preserve">
+    <value>A speciális távoli bejegyzések nem olvashatók a fájlszolgáltatói határon keresztül.</value>
+  </data>
+  <data name="RemoteProviderReadTooLarge" xml:space="preserve">
+    <value>A kért olvasás meghaladja a szolgáltató korlátozott olvasási határát.</value>
+  </data>
+  <data name="RemoteProviderRecursiveLink" xml:space="preserve">
+    <value>A rekurzív törlés megállt egy szimbolikus hivatkozásnál.</value>
+  </data>
+  <data name="RemoteProviderRecursiveSpecial" xml:space="preserve">
+    <value>A rekurzív törlés megállt egy speciális távoli bejegyzésnél.</value>
+  </data>
+  <data name="RemoteProviderRecursiveUnsafeName" xml:space="preserve">
+    <value>A távoli kiszolgáló nem biztonságos nevet adott vissza a rekurzív törléshez.</value>
+  </data>
+  <data name="RemoteProviderRenameIntoDescendant" xml:space="preserve">
+    <value>Egy távoli bejegyzés nem nevezhető át a saját leszármazottjába.</value>
+  </data>
+  <data name="RemoteProviderRenameLink" xml:space="preserve">
+    <value>A szimbolikus hivatkozás nem nevezhető át ezen a szolgáltatón keresztül.</value>
+  </data>
+  <data name="RemoteProviderRenameOverFolder" xml:space="preserve">
+    <value>A távoli mappa nem cserélhető le átnevezéssel.</value>
+  </data>
+  <data name="RemoteProviderRenameOverLink" xml:space="preserve">
+    <value>A szimbolikus hivatkozás nem cserélhető le átnevezéssel.</value>
+  </data>
+  <data name="RemoteProviderRenameOverSpecial" xml:space="preserve">
+    <value>A speciális távoli bejegyzés nem cserélhető le átnevezéssel.</value>
+  </data>
+  <data name="RemoteProviderRenameSame" xml:space="preserve">
+    <value>A távoli átnevezés forrása és célja ugyanazt a bejegyzést azonosíthatja.</value>
+  </data>
+  <data name="RemoteProviderRenameSpecial" xml:space="preserve">
+    <value>A speciális távoli bejegyzés nem nevezhető át ezen a szolgáltatón keresztül.</value>
+  </data>
+  <data name="RemoteProviderRenamedEntryMissing" xml:space="preserve">
+    <value>A távoli kiszolgáló nem tette elérhetővé az átnevezett bejegyzést.</value>
+  </data>
+  <data name="RemoteProviderRootCreate" xml:space="preserve">
+    <value>A beállított távoli gyökér nem hozható létre és nem cserélhető le.</value>
+  </data>
+  <data name="RemoteProviderRootDelete" xml:space="preserve">
+    <value>A beállított távoli gyökér nem törölhető.</value>
+  </data>
+  <data name="RemoteProviderRootMissing" xml:space="preserve">
+    <value>A beállított távoli gyökér nem található.</value>
+  </data>
+  <data name="RemoteProviderRootRename" xml:space="preserve">
+    <value>A beállított távoli gyökér nem nevezhető át és nem cserélhető le.</value>
+  </data>
+  <data name="RemoteProviderRootReplaceFile" xml:space="preserve">
+    <value>A beállított távoli gyökér nem cserélhető le fájlra.</value>
+  </data>
+  <data name="RemoteProviderSnapshotLimit" xml:space="preserve">
+    <value>A távoli mappa meghaladja a(z) {entries} bejegyzéses vagy {bytes} UTF-8 névbájtos korlátozott pillanatkép-határértéket.</value>
+  </data>
+  <data name="RemoteProviderSourceChanged" xml:space="preserve">
+    <value>A távoli forrás megváltozott, mielőtt a cél véglegesíthető lett volna.</value>
+  </data>
+  <data name="RemoteProviderSourceNotFound" xml:space="preserve">
+    <value>A távoli forrás nem található.</value>
+  </data>
+  <data name="RemoteProviderSourceNotReadable" xml:space="preserve">
+    <value>A forrásadatfolyam nem olvasható.</value>
+  </data>
+  <data name="RemoteProviderStreamEnded" xml:space="preserve">
+    <value>A(z) {protocol}-adatfolyam véget ért a deklarált bájtszám előtt.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLink" xml:space="preserve">
+    <value>A szimbolikus hivatkozás nem cserélhető le átvitellel.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLinkStream" xml:space="preserve">
+    <value>A szimbolikus hivatkozás nem cserélhető le átvitellel.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecial" xml:space="preserve">
+    <value>A speciális távoli bejegyzés nem cserélhető le átvitellel.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecialStream" xml:space="preserve">
+    <value>A speciális távoli bejegyzés nem cserélhető le átvitellel.</value>
+  </data>
+  <data name="RemoteProviderTransferRoot" xml:space="preserve">
+    <value>A beállított távoli gyökér nem vihető át és nem cserélhető le.</value>
+  </data>
+  <data name="RemoteProviderTransferSame" xml:space="preserve">
+    <value>A távoli átvitel forrásának és céljának különböző elérési utaknak kell lenniük.</value>
+  </data>
+  <data name="RemoteProviderTransportFailed" xml:space="preserve">
+    <value>A(z) {protocol}-átvitel sikertelen.</value>
+  </data>
+  <data name="RemoteProviderUnrepresentableName" xml:space="preserve">
+    <value>A(z) {protocol} kiszolgáló nem ábrázolható fájlnevet adott vissza.</value>
+  </data>
+  <data name="RemoteProviderUnsafeName" xml:space="preserve">
+    <value>A(z) {protocol} kiszolgáló nem biztonságos fájlnevet adott vissza.</value>
+  </data>
+  <data name="RemoteProviderUnsupportedName" xml:space="preserve">
+    <value>Az elérési út olyan nevet tartalmaz, amelyet ez a(z) {protocol}-szolgáltató nem támogat.</value>
+  </data>
+  <data name="RemoteProviderVersionStale" xml:space="preserve">
+    <value>A távoli hely verziója elavult.</value>
+  </data>
+  <data name="RemoteProviderVersionedDestination" xml:space="preserve">
+    <value>A verziózott cél ugyanazt a verzióegyezési előfeltételt igényli.</value>
+  </data>
+  <data name="RemoteProviderWriteOverLink" xml:space="preserve">
+    <value>A szimbolikus hivatkozás nem cserélhető le írással.</value>
+  </data>
+  <data name="RemoteProviderWriteOverSpecial" xml:space="preserve">
+    <value>A speciális távoli bejegyzés nem cserélhető le írással.</value>
+  </data>
+  <data name="RemoteRootRequired" xml:space="preserve">
+    <value>A távoli gyökér megadása kötelező.</value>
+  </data>
+  <data name="RemoteServiceBadRequest" xml:space="preserve">
+    <value>{service, select, s3 {Az S3 szolgáltatás nem fogadta el ezt a helyet vagy kérést.} other {A WebDAV-kiszolgáló nem fogadta el ezt a helyet vagy kérést.}}</value>
+  </data>
+  <data name="RemoteServiceBusy" xml:space="preserve">
+    <value>{service, select, s3 {Az S3 szolgáltatás foglalt, és várakozást kért az Asurától.} other {A WebDAV-kiszolgáló foglalt, és várakozást kért az Asurától.}}</value>
+  </data>
+  <data name="RemoteServiceClosedEarly" xml:space="preserve">
+    <value>{service, select, s3 {Az S3 szolgáltatáshoz vezető kapcsolat az átvitel befejezése előtt lezárult.} other {A WebDAV-kiszolgálóhoz vezető kapcsolat az átvitel befejezése előtt lezárult.}}</value>
+  </data>
+  <data name="RemoteServiceConflict" xml:space="preserve">
+    <value>{service, select, s3 {Az S3 szolgáltatás nem tudta végrehajtani a módosítást, mert közben valami más is megváltozott, vagy hiányzik egy szülőmappa.} other {A WebDAV-kiszolgáló nem tudta végrehajtani a módosítást, mert közben valami más is megváltozott, vagy hiányzik egy szülőmappa.}}</value>
+  </data>
+  <data name="RemoteServiceFailed" xml:space="preserve">
+    <value>{service, select, s3 {Az S3 szolgáltatás nem tudta teljesíteni a kérést.} other {A WebDAV-kiszolgáló nem tudta teljesíteni a kérést.}}</value>
+  </data>
+  <data name="RemoteServiceForbidden" xml:space="preserve">
+    <value>{service, select, s3 {Az S3 szolgáltatás nem engedélyezi ezt a műveletet ehhez a fiókhoz.} other {A WebDAV-kiszolgáló nem engedélyezi ezt a műveletet ehhez a fiókhoz.}}</value>
+  </data>
+  <data name="RemoteServiceInterrupted" xml:space="preserve">
+    <value>{service, select, s3 {Az S3 szolgáltatáshoz vezető kapcsolat megszakadt.} other {A WebDAV-kiszolgálóhoz vezető kapcsolat megszakadt.}}</value>
+  </data>
+  <data name="RemoteServiceItemChanged" xml:space="preserve">
+    <value>{service, select, s3 {Az elem megváltozott az S3 szolgáltatásban, miután az Asura utoljára olvasta.} other {Az elem megváltozott a WebDAV-kiszolgálón, miután az Asura utoljára olvasta.}}</value>
+  </data>
+  <data name="RemoteServiceItemGone" xml:space="preserve">
+    <value>{service, select, s3 {Az elem már nincs az S3 szolgáltatásban.} other {Az elem már nincs a WebDAV-kiszolgálón.}}</value>
+  </data>
+  <data name="RemoteServiceItemLocked" xml:space="preserve">
+    <value>{service, select, s3 {Az elem zárolva van az S3 szolgáltatásban.} other {Az elem zárolva van a WebDAV-kiszolgálón.}}</value>
+  </data>
+  <data name="RemoteServiceNameExists" xml:space="preserve">
+    <value>{service, select, s3 {Már létezik ilyen nevű elem az S3 szolgáltatásban.} other {Már létezik ilyen nevű elem a WebDAV-kiszolgálón.}}</value>
+  </data>
+  <data name="RemoteServicePartial" xml:space="preserve">
+    <value>{service, select, s3 {Az S3 szolgáltatás csak a módosítás egy részét hajtotta végre.} other {A WebDAV-kiszolgáló csak a módosítás egy részét hajtotta végre.}}</value>
+  </data>
+  <data name="RemoteServiceRangeUnavailable" xml:space="preserve">
+    <value>{service, select, s3 {Az S3 szolgáltatás nem tudta visszaadni a fájl ezen részét.} other {A WebDAV-kiszolgáló nem tudta visszaadni a fájl ezen részét.}}</value>
+  </data>
+  <data name="RemoteServiceServerError" xml:space="preserve">
+    <value>{service, select, s3 {Az S3 szolgáltatásban hiba történt, ezért nem tudta teljesíteni a kérést.} other {A WebDAV-kiszolgálón hiba történt, ezért nem tudta teljesíteni a kérést.}}</value>
+  </data>
+  <data name="RemoteServiceSignInRejected" xml:space="preserve">
+    <value>{service, select, s3 {Az S3 szolgáltatás nem fogadta el a bejelentkezési adatokat.} other {A WebDAV-kiszolgáló nem fogadta el a bejelentkezési adatokat.}}</value>
+  </data>
+  <data name="RemoteServiceStorageFull" xml:space="preserve">
+    <value>{service, select, s3 {Az S3 szolgáltatás tárhelye megtelt.} other {A WebDAV-kiszolgáló tárhelye megtelt.}}</value>
+  </data>
+  <data name="RemoteServiceTimedOut" xml:space="preserve">
+    <value>{service, select, s3 {Az S3 szolgáltatás nem válaszolt időben.} other {A WebDAV-kiszolgáló nem válaszolt időben.}}</value>
+  </data>
+  <data name="RemoteServiceUnreachable" xml:space="preserve">
+    <value>{service, select, s3 {Az Asura nem tudta elérni az S3 szolgáltatást.} other {Az Asura nem tudta elérni a WebDAV-kiszolgálót.}}</value>
+  </data>
+  <data name="RemoteServiceUnreadableReply" xml:space="preserve">
+    <value>{service, select, s3 {Az S3 szolgáltatás olyan választ küldött, amelyet az Asura nem tudott olvasni.} other {A WebDAV-kiszolgáló olyan választ küldött, amelyet az Asura nem tudott olvasni.}}</value>
+  </data>
+  <data name="RemoteServiceUnsupported" xml:space="preserve">
+    <value>{service, select, s3 {Az S3 szolgáltatás nem támogatja ezt a műveletet.} other {A WebDAV-kiszolgáló nem támogatja ezt a műveletet.}}</value>
+  </data>
+  <data name="RenameTitle" xml:space="preserve">
+    <value>Elem átnevezése</value>
+  </data>
+  <data name="ReplaceTrustedKey" xml:space="preserve">
+    <value>Megbízható kulcs cseréje…</value>
+  </data>
+  <data name="ReplacingHostKey" xml:space="preserve">
+    <value>A pontosan ellenőrzött állomáskulcs cseréje…</value>
+  </data>
+  <data name="ResizeNameSizeColumnsName" xml:space="preserve">
+    <value>Fájlnév- és méretoszlopok átméretezése</value>
+  </data>
+  <data name="ResizePreviewName" xml:space="preserve">
+    <value>Fájlelőnézet átméretezése</value>
+  </data>
+  <data name="ResizeSizeModifiedColumnsName" xml:space="preserve">
+    <value>Fájlméret- és módosítási dátum oszlopok átméretezése</value>
+  </data>
+  <data name="RestoreNameTaken" xml:space="preserve">
+    <value>Már van „{name}” nevű elem abban a mappában.</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# találat} other {# találat}}</value>
+  </data>
+  <data name="ResultCountAtLeast" xml:space="preserve">
+    <value>{count, plural, other {#+ találat}}</value>
+  </data>
+  <data name="RetryLocationName" xml:space="preserve">
+    <value>Hely olvasásának újrapróbálása</value>
+  </data>
+  <data name="S3ProviderBucketRoot" xml:space="preserve">
+    <value>Az S3-gyűjtő gyökere nem objektum.</value>
+  </data>
+  <data name="S3ProviderCanceled" xml:space="preserve">
+    <value>Az S3-művelet megszakítva.</value>
+  </data>
+  <data name="S3ProviderContinuationInvalid" xml:space="preserve">
+    <value>Az S3 folytatási token érvénytelen ehhez az előtaghoz.</value>
+  </data>
+  <data name="S3ProviderCopySame" xml:space="preserve">
+    <value>Az S3-másolás forrása és célja ugyanaz az objektumkulcs.</value>
+  </data>
+  <data name="S3ProviderDeleteExists" xml:space="preserve">
+    <value>Az S3-objektum létezik, de a törléshez az kellett volna, hogy ne létezzen.</value>
+  </data>
+  <data name="S3ProviderGrantsOnly" xml:space="preserve">
+    <value>Az objektumtárolót az írja le, hogy ki milyen jogosultságot kap, nem pedig engedélybitek.</value>
+  </data>
+  <data name="S3ProviderInvalidETag" xml:space="preserve">
+    <value>Az S3 szolgáltatás érvénytelen vagy hiányzó ETag-et adott vissza.</value>
+  </data>
+  <data name="S3ProviderKeyEncoding" xml:space="preserve">
+    <value>Az S3 objektumkulcsnak pontos UTF-8 reprezentációval rendelkező érvényes Unicode-szövegnek kell lennie.</value>
+  </data>
+  <data name="S3ProviderKeyLength" xml:space="preserve">
+    <value>Az S3 objektumkulcsnak 1 és 1024 közötti UTF-8 bájtot kell tartalmaznia.</value>
+  </data>
+  <data name="S3ProviderKeyNotPrefix" xml:space="preserve">
+    <value>A pontos S3 objektumkulcs nem navigálható előtag.</value>
+  </data>
+  <data name="S3ProviderNoFolders" xml:space="preserve">
+    <value>Az S3-gyűjtők nem támogatják mappák létrehozását.</value>
+  </data>
+  <data name="S3ProviderNoMove" xml:space="preserve">
+    <value>Az S3 nem támogatja a közvetlen áthelyezést, mert a másolás-majd-törlés csak az egyik oldalt tudja befejezni.</value>
+  </data>
+  <data name="S3ProviderNoPrefixCopy" xml:space="preserve">
+    <value>Az S3 előtagok másolása nem támogatott.</value>
+  </data>
+  <data name="S3ProviderNoPrefixDelete" xml:space="preserve">
+    <value>Egy S3 előtag törlése korlátlan, több objektumot érintő műveletet igényelne.</value>
+  </data>
+  <data name="S3ProviderNoRename" xml:space="preserve">
+    <value>A hordozható S3-átnevezés nem érhető el az S3-kompatibilis szolgáltatások között.</value>
+  </data>
+  <data name="S3ProviderObjectChanged" xml:space="preserve">
+    <value>Az S3-objektum megváltozott a kért tartomány beolvasása előtt.</value>
+  </data>
+  <data name="S3ProviderOtherLocation" xml:space="preserve">
+    <value>A hely egy másik S3-profilhoz vagy gyűjtőhatósághoz tartozik.</value>
+  </data>
+  <data name="S3ProviderPageTooLarge" xml:space="preserve">
+    <value>A kért S3-listaoldal túl nagy.</value>
+  </data>
+  <data name="S3ProviderPrefixEmpty" xml:space="preserve">
+    <value>Az S3 előtag nem tartalmaz objektumokat.</value>
+  </data>
+  <data name="S3ProviderPrefixVersionInvalid" xml:space="preserve">
+    <value>Az S3 előtaghely verziója érvénytelen.</value>
+  </data>
+  <data name="S3ProviderRangeEnded" xml:space="preserve">
+    <value>Az S3 tartományválasz véget ért, mielőtt az összes deklarált bájt megérkezett volna.</value>
+  </data>
+  <data name="S3ProviderReadOffset" xml:space="preserve">
+    <value>A kért olvasási eltolás túlmutat az S3-objektum végén.</value>
+  </data>
+  <data name="S3ProviderReadPrefix" xml:space="preserve">
+    <value>Az S3 előtag nem olvasható objektumként.</value>
+  </data>
+  <data name="S3ProviderReadTooLarge" xml:space="preserve">
+    <value>A kért olvasás meghaladja a szolgáltató korlátozott olvasási határát.</value>
+  </data>
+  <data name="S3ProviderRepeatedToken" xml:space="preserve">
+    <value>Az S3 szolgáltatás megismételt egy folytatási tokent az előtag listázása közben.</value>
+  </data>
+  <data name="S3ProviderTooLarge" xml:space="preserve">
+    <value>Az S3 szolgáltatás nem fogadta el a kérést, mert az elem túl nagy, vagy a kérés túllép egy szolgáltatási korlátot.</value>
+  </data>
+  <data name="S3ProviderTooManyEntries" xml:space="preserve">
+    <value>Az S3 szolgáltatás a kértnél több bejegyzést adott vissza.</value>
+  </data>
+  <data name="S3ProviderTruncatedList" xml:space="preserve">
+    <value>Az S3 szolgáltatás folytatási token nélkül csonkította a listaválaszt.</value>
+  </data>
+  <data name="S3ProviderUploadIncomplete" xml:space="preserve">
+    <value>Az S3-átvitel nem használta fel a deklarált objektumtartalmat.</value>
+  </data>
+  <data name="S3ProviderVersionStale" xml:space="preserve">
+    <value>A kért S3-objektumverzió elavult.</value>
+  </data>
+  <data name="SavedProviderNotAvailableNow" xml:space="preserve">
+    <value>Ennek a panelnek a fájlszolgáltatója jelenleg nem érhető el.</value>
+  </data>
+  <data name="SavedProviderUnavailable" xml:space="preserve">
+    <value>A mentett fájlszolgáltató nem érhető el</value>
+  </data>
+  <data name="SavedProviderUnavailableDetail" xml:space="preserve">
+    <value>Ennek a panelnek a fájlszolgáltatója nem érhető el. Válasszon másik fájlszolgáltatót a mentett képernyőhöz a Beállításokban, vagy ellenőrizze a fájlszolgáltató beállításait.</value>
+  </data>
+  <data name="SavedStartupLocationInvalid" xml:space="preserve">
+    <value>A mentett kezdőhely érvénytelen</value>
+  </data>
+  <data name="SavedStartupLocationInvalidDetail" xml:space="preserve">
+    <value>Ennek a panelnek a kezdőmappája nem létezik a fájlszolgáltatóján. Válasszon másik kezdőmappát a mentett képernyőhöz a Beállításokban, majd nyissa meg újra.</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>A fájlszolgáltató váratlanul hibát jelzett a hely keresése közben.</value>
+  </data>
+  <data name="SearchLocationName" xml:space="preserve">
+    <value>Keresés ezen a helyen</value>
+  </data>
+  <data name="SearchResultCount" xml:space="preserve">
+    <value>{count, plural, one {# keresési találat} other {# keresési találat}}</value>
+  </data>
+  <data name="SearchResultsFound" xml:space="preserve">
+    <value>{count, plural, one {# keresési találat eddig…} other {# keresési találat eddig…}}</value>
+  </data>
+  <data name="SearchWatermark" xml:space="preserve">
+    <value>Keresés</value>
+  </data>
+  <data name="SelectFileToPreview" xml:space="preserve">
+    <value>Válasszon ki egy fájlt az előnézethez.</value>
+  </data>
+  <data name="SelectItemToDownload" xml:space="preserve">
+    <value>Válasszon ki egy fájlt vagy mappát a letöltéshez.</value>
+  </data>
+  <data name="SelectedFileGone" xml:space="preserve">
+    <value>A kiválasztott fájl már nem létezik. Válassza ki újra.</value>
+  </data>
+  <data name="SelectionOutsideComputer" xml:space="preserve">
+    <value>A kijelölés olyan elemet tartalmaz, amely a számítógép fájljain kívül esik.</value>
+  </data>
+  <data name="ServiceUriAbsolute" xml:space="preserve">
+    <value>A szolgáltatás URI-jának abszolút URI-nak kell lennie.</value>
+  </data>
+  <data name="ServiceUriRequired" xml:space="preserve">
+    <value>A szolgáltatás URI-ja kötelező.</value>
+  </data>
+  <data name="SftpEndpoint" xml:space="preserve">
+    <value>SSH-kapcsolat: {connection} · {root}</value>
+  </data>
+  <data name="SftpSessionAdapterFailed" xml:space="preserve">
+    <value>Az SFTP-adapter meghibásodott.</value>
+  </data>
+  <data name="SftpSessionAuthenticationFailed" xml:space="preserve">
+    <value>Az SFTP-hitelesítés sikertelen.</value>
+  </data>
+  <data name="SftpSessionConnectionFailed" xml:space="preserve">
+    <value>Az SFTP-kapcsolat sikertelen.</value>
+  </data>
+  <data name="SftpSessionCredentialUnresolved" xml:space="preserve">
+    <value>Nem sikerült feloldani az SFTP hitelesítő adatot.</value>
+  </data>
+  <data name="SftpSessionDenied" xml:space="preserve">
+    <value>Az SFTP-kiszolgáló megtagadta a műveletet.</value>
+  </data>
+  <data name="SftpSessionHostKeyChanged" xml:space="preserve">
+    <value>Az SFTP-kiszolgáló állomáskulcsa megváltozott. Újracsatlakozás előtt ellenőrizze az SFTP-szolgáltatót.</value>
+  </data>
+  <data name="SftpSessionHostKeyStoreInvalid" xml:space="preserve">
+    <value>A megbízható SSH-állomáskulcs-tároló nem érhető el vagy hibás formátumú.</value>
+  </data>
+  <data name="SftpSessionHostKeyUntrusted" xml:space="preserve">
+    <value>Az SFTP-kiszolgáló állomáskulcsa nem megbízható. Újracsatlakozás előtt ellenőrizze az SFTP-szolgáltatót.</value>
+  </data>
+  <data name="SftpSessionIsFolder" xml:space="preserve">
+    <value>Ez az elem egy mappa.</value>
+  </data>
+  <data name="SftpSessionNetworkFailed" xml:space="preserve">
+    <value>Az SFTP hálózati kapcsolat sikertelen.</value>
+  </data>
+  <data name="SftpSessionNoIdentity" xml:space="preserve">
+    <value>Nem áll rendelkezésre SSH-identitás a megosztott kapcsolatátvitel számára.</value>
+  </data>
+  <data name="SftpSessionNotFolder" xml:space="preserve">
+    <value>Ez az elem nem mappa.</value>
+  </data>
+  <data name="SftpSessionPathNotFound" xml:space="preserve">
+    <value>Az SFTP elérési út nem található.</value>
+  </data>
+  <data name="SftpSessionRejected" xml:space="preserve">
+    <value>Az SFTP-kiszolgáló elutasította a műveletet.</value>
+  </data>
+  <data name="SftpSessionStreamFailed" xml:space="preserve">
+    <value>Az SFTP-adatfolyam meghibásodott.</value>
+  </data>
+  <data name="SftpSessionTimedOut" xml:space="preserve">
+    <value>Az SFTP-művelet időtúllépés miatt megszakadt.</value>
+  </data>
+  <data name="SftpSessionTooManyItems" xml:space="preserve">
+    <value>A mappa túl sok elemet tartalmaz ahhoz, hogy az Asura ellenőrizni tudja.</value>
+  </data>
+  <data name="SftpSessionUnsupported" xml:space="preserve">
+    <value>Az SFTP-kiszolgáló nem támogatja a műveletet.</value>
+  </data>
+  <data name="SftpSessionUsernameRequired" xml:space="preserve">
+    <value>Az SSH-profil kifejezett felhasználónevet igényel az SFTP-hez.</value>
+  </data>
+  <data name="ShowHiddenFiles" xml:space="preserve">
+    <value>Rejtett fájlok megjelenítése</value>
+  </data>
+  <data name="ShownOfTotal" xml:space="preserve">
+    <value>{shown, number} / {total}</value>
+  </data>
+  <data name="SmbServerRequired" xml:space="preserve">
+    <value>Az SMB-kiszolgáló megadása kötelező.</value>
+  </data>
+  <data name="SmbSessionAdapterFailed" xml:space="preserve">
+    <value>Az SMB-adapter meghibásodott.</value>
+  </data>
+  <data name="SmbSessionAuthenticationRejected" xml:space="preserve">
+    <value>Az SMB-kiszolgáló elutasította a hitelesítést.</value>
+  </data>
+  <data name="SmbSessionCredentialUnavailable" xml:space="preserve">
+    <value>Az Asura nem tudta lekérni a bejelentkezési adatokat ehhez az SMB-kapcsolathoz.</value>
+  </data>
+  <data name="SmbSessionExtraBytes" xml:space="preserve">
+    <value>Az SMB-kiszolgáló a kértnél több bájtot adott vissza.</value>
+  </data>
+  <data name="SmbSessionInvalidTransferSize" xml:space="preserve">
+    <value>Az SMB-kiszolgáló érvénytelen átviteli méretet egyeztetett ki.</value>
+  </data>
+  <data name="SmbSessionInvalidWriteLength" xml:space="preserve">
+    <value>Az SMB-kiszolgáló érvénytelen írási hosszt jelentett.</value>
+  </data>
+  <data name="SmbSessionNetworkFailed" xml:space="preserve">
+    <value>Az SMB hálózati kapcsolat sikertelen.</value>
+  </data>
+  <data name="SmbSessionOpenFailed" xml:space="preserve">
+    <value>Az SMB-adapter nem tudott munkamenetet nyitni.</value>
+  </data>
+  <data name="SmbSessionPasswordEncoding" xml:space="preserve">
+    <value>Az SMB-jelszót érvényes UTF-8 szövegként kell tárolni.</value>
+  </data>
+  <data name="SmbSessionPathInvalid" xml:space="preserve">
+    <value>Az SMB elérési út érvénytelen.</value>
+  </data>
+  <data name="SmbSessionPathTooLong" xml:space="preserve">
+    <value>Az SMB elérési út meghaladja a támogatott hosszt.</value>
+  </data>
+  <data name="SmbSessionTransportFailed" xml:space="preserve">
+    <value>Az SMB-átvitel sikertelen.</value>
+  </data>
+  <data name="SmbSessionUnavailable" xml:space="preserve">
+    <value>Az SMB-kapcsolat már nem érhető el.</value>
+  </data>
+  <data name="SmbSessionUnreachable" xml:space="preserve">
+    <value>Az Asura nem tudta elérni az SMB-kiszolgálót.</value>
+  </data>
+  <data name="SmbSessionUnsupportedIdentity" xml:space="preserve">
+    <value>Az SMB-kiszolgáló nem támogatott bejegyzés-identitást adott vissza.</value>
+  </data>
+  <data name="SmbSessionUnsupportedMetadata" xml:space="preserve">
+    <value>Az SMB-kiszolgáló nem támogatott metaadatokat adott vissza.</value>
+  </data>
+  <data name="SmbSessionUnsupportedName" xml:space="preserve">
+    <value>Az SMB elérési út olyan nevet tartalmaz, amely nem támogatott.</value>
+  </data>
+  <data name="SmbShareRequired" xml:space="preserve">
+    <value>Az SMB-megosztás megadása kötelező.</value>
+  </data>
+  <data name="SmbUsernameRequired" xml:space="preserve">
+    <value>Az SMB-felhasználónév megadása kötelező.</value>
+  </data>
+  <data name="SortAndViewOptionsTooltip" xml:space="preserve">
+    <value>Rendezési és nézetbeállítások</value>
+  </data>
+  <data name="SortByLabel" xml:space="preserve">
+    <value>Rendezés alapja</value>
+  </data>
+  <data name="SortByModifiedName" xml:space="preserve">
+    <value>Fájlok rendezése módosítás dátuma szerint</value>
+  </data>
+  <data name="SortByNameName" xml:space="preserve">
+    <value>Fájlok rendezése név szerint</value>
+  </data>
+  <data name="SortBySizeName" xml:space="preserve">
+    <value>Fájlok rendezése méret szerint</value>
+  </data>
+  <data name="SortDirectionName" xml:space="preserve">
+    <value>Fájlrendezés iránya</value>
+  </data>
+  <data name="SortFieldName" xml:space="preserve">
+    <value>Fájlrendezési mező</value>
+  </data>
+  <data name="SortOrderLabel" xml:space="preserve">
+    <value>Sorrend</value>
+  </data>
+  <data name="SortedAscending" xml:space="preserve">
+    <value>Növekvő sorrendben rendezve</value>
+  </data>
+  <data name="SortedDescending" xml:space="preserve">
+    <value>Csökkenő sorrendben rendezve</value>
+  </data>
+  <data name="SshAgentUnavailable" xml:space="preserve">
+    <value>A rendszer SSH-ügynöke nem érhető el.</value>
+  </data>
+  <data name="SshBridgeAuthenticationFailed" xml:space="preserve">
+    <value>A megosztott kapcsolatátvitel nem tudta hitelesíteni ezt az SSH-kapcsolatot.</value>
+  </data>
+  <data name="SshBridgeHostKeyChanged" xml:space="preserve">
+    <value>Az SSH-kiszolgáló állomáskulcsa megváltozott.</value>
+  </data>
+  <data name="SshBridgeHostKeyUntrusted" xml:space="preserve">
+    <value>Az SSH-kiszolgáló állomáskulcsa nem megbízható.</value>
+  </data>
+  <data name="SshBridgeUnavailable" xml:space="preserve">
+    <value>A megosztott SSH-kapcsolatátvitel nem érhető el.</value>
+  </data>
+  <data name="SshBridgeUnreachable" xml:space="preserve">
+    <value>A megosztott kapcsolatátvitel nem tudta elérni az SSH-kiszolgálót.</value>
+  </data>
+  <data name="TestingLocation" xml:space="preserve">
+    <value>Fájlhely tesztelése</value>
+  </data>
+  <data name="TestingLocationDetail" xml:space="preserve">
+    <value>Csatlakozás és a kezdőmappa listázása…</value>
+  </data>
+  <data name="TogglePreviewName" xml:space="preserve">
+    <value>Fájlelőnézet megjelenítése vagy elrejtése</value>
+  </data>
+  <data name="TogglePreviewTooltip" xml:space="preserve">
+    <value>Előnézet megjelenítése vagy elrejtése</value>
+  </data>
+  <data name="TrackedFileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Nincs követett fájl} one {# követett fájl} other {# követett fájl}}</value>
+  </data>
+  <data name="TransferCompletedNotification" xml:space="preserve">
+    <value>Fájlátvitel befejezve</value>
+  </data>
+  <data name="TransferConflictLabel" xml:space="preserve">
+    <value>Ha a cél már létezik</value>
+  </data>
+  <data name="TransferCount" xml:space="preserve">
+    <value>{count, plural, one {# átvitel} other {# átvitel}}</value>
+  </data>
+  <data name="TransferDestinationLocationHint" xml:space="preserve">
+    <value>Az Asura ezt célhelyként értelmezi, soha nem egy parancs részeként.</value>
+  </data>
+  <data name="TransferDestinationLocationLabel" xml:space="preserve">
+    <value>Célhely</value>
+  </data>
+  <data name="TransferDestinationProviderLabel" xml:space="preserve">
+    <value>Célszolgáltató</value>
+  </data>
+  <data name="TransferDialogSubtitle" xml:space="preserve">
+    <value>Fájlátvitelek áttekintése és kezelése.</value>
+  </data>
+  <data name="TransferDialogTitle" xml:space="preserve">
+    <value>Fájlátvitel sorba állítása</value>
+  </data>
+  <data name="TransferDropTargetName" xml:space="preserve">
+    <value>Fájlátvitel ejtési célja</value>
+  </data>
+  <data name="TransferFailedNotification" xml:space="preserve">
+    <value>Fájlátvitel sikertelen</value>
+  </data>
+  <data name="TransferInProgress" xml:space="preserve">
+    <value>Átvitel folyamatban</value>
+  </data>
+  <data name="TransferOperationCopy" xml:space="preserve">
+    <value>Másolás</value>
+  </data>
+  <data name="TransferOperationLabel" xml:space="preserve">
+    <value>Művelet</value>
+  </data>
+  <data name="TransferOperationMove" xml:space="preserve">
+    <value>Áthelyezés</value>
+  </data>
+  <data name="TransferProgress" xml:space="preserve">
+    <value>Átvitel · {percent}</value>
+  </data>
+  <data name="TransferQueueAlreadyFinished" xml:space="preserve">
+    <value>Ez az átvitel már befejeződött.</value>
+  </data>
+  <data name="TransferQueueCanceled" xml:space="preserve">
+    <value>Az átvitel megszakítva.</value>
+  </data>
+  <data name="TransferQueueDestinationFailed" xml:space="preserve">
+    <value>A céladatfolyam meghibásodott az átvitel befejezése előtt.</value>
+  </data>
+  <data name="TransferQueueFolderTooLarge" xml:space="preserve">
+    <value>A mappa túl sok bejegyzést tartalmaz egyetlen sorba állított átvitelhez.</value>
+  </data>
+  <data name="TransferQueueFolderUnsupported" xml:space="preserve">
+    <value>A mappaátvitelhez listázásra és olvasásra van szükség a forrásnál, valamint mappalétrehozásra és folyamatos írásra a célnál.</value>
+  </data>
+  <data name="TransferQueueIncompatible" xml:space="preserve">
+    <value>Az Asura nem tud fájlokat átvinni e két hely között.</value>
+  </data>
+  <data name="TransferQueueIntoDescendant" xml:space="preserve">
+    <value>Egy mappa nem vihető át a saját almappájába.</value>
+  </data>
+  <data name="TransferQueueKeepBothExhausted" xml:space="preserve">
+    <value>Nem található szabad név mindkét elem megtartásához.</value>
+  </data>
+  <data name="TransferQueueKeepBothUnavailable" xml:space="preserve">
+    <value>Ez a cél nem tud biztonságos nevet létrehozni mindkét elem megtartásához.</value>
+  </data>
+  <data name="TransferQueueNameless" xml:space="preserve">
+    <value>A mappa egyik elemének nincs átvihető neve.</value>
+  </data>
+  <data name="TransferQueueNoLongerActive" xml:space="preserve">
+    <value>A kért átvitel már nem aktív.</value>
+  </data>
+  <data name="TransferQueueNotInQueue" xml:space="preserve">
+    <value>A kért átvitel már nincs a várólistán.</value>
+  </data>
+  <data name="TransferQueueNotRetryable" xml:space="preserve">
+    <value>Csak a sikertelen vagy megszakított átvitelek próbálhatók meg újra.</value>
+  </data>
+  <data name="TransferQueueOperationCanceled" xml:space="preserve">
+    <value>A fájlművelet megszakítva.</value>
+  </data>
+  <data name="TransferQueueSizeMissing" xml:space="preserve">
+    <value>A forráshely nem közölte a fájl méretét, ezért az Asura nem tudja átvinni.</value>
+  </data>
+  <data name="TransferQueueSizeRequired" xml:space="preserve">
+    <value>Ezek között a helyek között az Asura csak ismert méretű fájlokat tud átvinni.</value>
+  </data>
+  <data name="TransferQueueSourceEnded" xml:space="preserve">
+    <value>A forrásadatfolyam véget ért a közölt fájlméret előtt.</value>
+  </data>
+  <data name="TransferQueueSourceFailed" xml:space="preserve">
+    <value>A forrásadatfolyam meghibásodott az átvitel befejezése előtt.</value>
+  </data>
+  <data name="TransferQueueSourceFolderNotDeleted" xml:space="preserve">
+    <value>A cél kiírása sikerült, de a forrásmappát nem sikerült biztonságosan törölni.</value>
+  </data>
+  <data name="TransferQueueSourceNotDeleted" xml:space="preserve">
+    <value>A cél kiírása sikerült, de a forrást nem sikerült biztonságosan törölni.</value>
+  </data>
+  <data name="TransferQueueSpecialEntries" xml:space="preserve">
+    <value>A mappaátvitel csak normál fájlokat és mappákat támogat.</value>
+  </data>
+  <data name="TransferQueueUnavailable" xml:space="preserve">
+    <value>Az átviteli várólista nem érhető el.</value>
+  </data>
+  <data name="TransferQueueUnexpected" xml:space="preserve">
+    <value>Az átvitel váratlan hiba miatt leállt.</value>
+  </data>
+  <data name="TransferQueueUnsupported" xml:space="preserve">
+    <value>Ez a hely nem támogatja ezt az átvitelt.</value>
+  </data>
+  <data name="TransferQueued" xml:space="preserve">
+    <value>Átvitel sorba állítva</value>
+  </data>
+  <data name="TransferSkippedExists" xml:space="preserve">
+    <value>Átvitel kihagyva, mert a cél már létezik</value>
+  </data>
+  <data name="TransferSourceHeading" xml:space="preserve">
+    <value>Forrás</value>
+  </data>
+  <data name="TransferStageCanceled" xml:space="preserve">
+    <value>Megszakítva</value>
+  </data>
+  <data name="TransferStageCanceling" xml:space="preserve">
+    <value>Megszakítás</value>
+  </data>
+  <data name="TransferStageCompleted" xml:space="preserve">
+    <value>Befejezve</value>
+  </data>
+  <data name="TransferStageCreatingFolders" xml:space="preserve">
+    <value>Mappák létrehozása</value>
+  </data>
+  <data name="TransferStageDeletingSource" xml:space="preserve">
+    <value>Forrás törlése</value>
+  </data>
+  <data name="TransferStageFailed" xml:space="preserve">
+    <value>Sikertelen</value>
+  </data>
+  <data name="TransferStageFinishing" xml:space="preserve">
+    <value>Befejezés</value>
+  </data>
+  <data name="TransferStagePreparing" xml:space="preserve">
+    <value>Átvitel előkészítése</value>
+  </data>
+  <data name="TransferStageQueued" xml:space="preserve">
+    <value>Sorban áll</value>
+  </data>
+  <data name="TransferStageReading" xml:space="preserve">
+    <value>Forrás olvasása</value>
+  </data>
+  <data name="TransferStageSkipped" xml:space="preserve">
+    <value>Meglévő cél kihagyva</value>
+  </data>
+  <data name="TransferStageWriting" xml:space="preserve">
+    <value>Cél írása</value>
+  </data>
+  <data name="TransferStateDone" xml:space="preserve">
+    <value>Kész</value>
+  </data>
+  <data name="TransferStateFailed" xml:space="preserve">
+    <value>Sikertelen</value>
+  </data>
+  <data name="TransferStateQueued" xml:space="preserve">
+    <value>Sorban áll</value>
+  </data>
+  <data name="TransferStateRunning" xml:space="preserve">
+    <value>Folyamatban</value>
+  </data>
+  <data name="TransferStateSkipped" xml:space="preserve">
+    <value>Kihagyva</value>
+  </data>
+  <data name="TransferredBytes" xml:space="preserve">
+    <value>{transferred, plural, other {# bájt}}</value>
+  </data>
+  <data name="TransferredOfTotal" xml:space="preserve">
+    <value>{transferred, number} / {total, plural, other {# bájt}}</value>
+  </data>
+  <data name="TransfersActive" xml:space="preserve">
+    <value>{count, plural, one {# fájlátvitel aktív.} other {# fájlátvitel aktív.}}</value>
+  </data>
+  <data name="TransfersComplete" xml:space="preserve">
+    <value>Átvitelek befejezve</value>
+  </data>
+  <data name="TransfersFailed" xml:space="preserve">
+    <value>{count, plural, one {# átvitel sikertelen} other {# átvitel sikertelen}}</value>
+  </data>
+  <data name="TrashFolderAction" xml:space="preserve">
+    <value>Állítsa be a Kuka mappát sajátjaként és csak az Ön számára hozzáférhetővé, majd próbálja újra. Általában a saját mappájában, a .local/share alatt található.</value>
+  </data>
+  <data name="TrashLostItem" xml:space="preserve">
+    <value>A Kuka nem közölte, hová került „{name}”.</value>
+  </data>
+  <data name="TrashMoveFailed" xml:space="preserve">
+    <value>„{name}” nem helyezhető át a Kukába. Próbálja újra.</value>
+  </data>
+  <data name="TrashNoFreeName" xml:space="preserve">
+    <value>A Kukában nincs szabad név „{name}” számára.</value>
+  </data>
+  <data name="TrashOtherDisk" xml:space="preserve">
+    <value>„{name}” másik lemezen található, mint a Kuka, ezért nem lett áthelyezve. Inkább törölje.</value>
+  </data>
+  <data name="TrashOwnedByOther" xml:space="preserve">
+    <value>A Kuka egy másik felhasználóhoz tartozik, ezért semmi sem került bele.</value>
+  </data>
+  <data name="TrashPermissionDenied" xml:space="preserve">
+    <value>„{name}” nem helyezhető át a Kukába. Ellenőrizze az engedélyeit, majd próbálja újra.</value>
+  </data>
+  <data name="TrashRefused" xml:space="preserve">
+    <value>A Kuka elutasította „{name}” befogadását.</value>
+  </data>
+  <data name="TrashWritableByOthers" xml:space="preserve">
+    <value>A számítógép más felhasználói is módosíthatják a Kukát, ezért semmi sem került bele.</value>
+  </data>
+  <data name="TrustThisKey" xml:space="preserve">
+    <value>Megbízás ebben a kulcsban…</value>
+  </data>
+  <data name="TrustingHostKey" xml:space="preserve">
+    <value>Megbízás a pontosan ellenőrzött állomáskulcsban…</value>
+  </data>
+  <data name="UnsupportedProvider" xml:space="preserve">
+    <value>Nem támogatott szolgáltató</value>
+  </data>
+  <data name="UploadPickerTitle" xml:space="preserve">
+    <value>Fájl feltöltése</value>
+  </data>
+  <data name="VersionHeader" xml:space="preserve">
+    <value>Verzió</value>
+  </data>
+  <data name="ViewModeName" xml:space="preserve">
+    <value>Fájlnézet mód</value>
+  </data>
+  <data name="ViewOptionsHeading" xml:space="preserve">
+    <value>Nézetbeállítások</value>
+  </data>
+  <data name="WaitForDestinationLoad" xml:space="preserve">
+    <value>Várja meg, amíg a célmappa betöltése befejeződik.</value>
+  </data>
+  <data name="WaitingForSavedProvider" xml:space="preserve">
+    <value>Várakozás a mentett fájlszolgáltatóra</value>
+  </data>
+  <data name="WaitingForSavedProviderDetail" xml:space="preserve">
+    <value>Ez a Fájlok panel még vár a mentett fájlszolgáltatójára. Várakozás közben nem vált át másik fájlszolgáltatóra.</value>
+  </data>
+  <data name="WatchStopped" xml:space="preserve">
+    <value>Az automatikus fájlfrissítés váratlanul leállt. Az újrapróbálkozáshoz frissítse a helyet.</value>
+  </data>
+  <data name="WebDavProviderCanceled" xml:space="preserve">
+    <value>A WebDAV-művelet megszakítva.</value>
+  </data>
+  <data name="WebDavProviderCollectionMissing" xml:space="preserve">
+    <value>Az előfeltétel által megkövetelt WebDAV-gyűjtemény nem létezik.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMismatch" xml:space="preserve">
+    <value>A meglévő WebDAV-gyűjtemény nem egyezik a kért verzióval.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMissing" xml:space="preserve">
+    <value>A WebDAV-gyűjtemény verziója nem egyezhet, mert nem létezik.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionStale" xml:space="preserve">
+    <value>A kért WebDAV-gyűjtemény-verzió elavult.</value>
+  </data>
+  <data name="WebDavProviderContinuationInvalid" xml:space="preserve">
+    <value>A WebDAV folytatási token érvénytelen ehhez a gyűjteményhez.</value>
+  </data>
+  <data name="WebDavProviderDeleteExists" xml:space="preserve">
+    <value>A WebDAV-erőforrás létezik, de a törléshez az kellett volna, hogy ne létezzen.</value>
+  </data>
+  <data name="WebDavProviderHrefBasePath" xml:space="preserve">
+    <value>Egy WebDAV-válasz href értéke kilépett a beállított alapútvonalból.</value>
+  </data>
+  <data name="WebDavProviderHrefOrigin" xml:space="preserve">
+    <value>Egy WebDAV-válasz href értéke kilépett a beállított eredetből.</value>
+  </data>
+  <data name="WebDavProviderInvalidLength" xml:space="preserve">
+    <value>Egy WebDAV-fájl érvénytelen tartalomhosszt adott vissza.</value>
+  </data>
+  <data name="WebDavProviderNoHref" xml:space="preserve">
+    <value>Egy WebDAV-tulajdonságválasz kihagyta a href értékét.</value>
+  </data>
+  <data name="WebDavProviderNoRecursiveTransfer" xml:space="preserve">
+    <value>A WebDAV-átvitelek nem támogatják a gyűjtemények rekurzív COPY vagy MOVE műveletét.</value>
+  </data>
+  <data name="WebDavProviderNoSelfDescription" xml:space="preserve">
+    <value>A WebDAV-gyűjtemény nem írta le önmagát.</value>
+  </data>
+  <data name="WebDavProviderNoShallowDelete" xml:space="preserve">
+    <value>Az RFC 4918 DELETE rekurzív a gyűjteményekre nézve; versenyhelyzet-mentes sekély törlés nem érhető el.</value>
+  </data>
+  <data name="WebDavProviderNoStrongETag" xml:space="preserve">
+    <value>A WebDAV-erőforrás nem adott meg a biztonságos módosításokhoz szükséges erős ETag-et.</value>
+  </data>
+  <data name="WebDavProviderNonCollectionExists" xml:space="preserve">
+    <value>Már létezik egy nem gyűjtemény típusú erőforrás a WebDAV-célhelyen.</value>
+  </data>
+  <data name="WebDavProviderNotCollection" xml:space="preserve">
+    <value>A WebDAV-hely nem gyűjtemény.</value>
+  </data>
+  <data name="WebDavProviderOtherLocation" xml:space="preserve">
+    <value>A hely egy másik WebDAV-profilhoz vagy hatósághoz tartozik.</value>
+  </data>
+  <data name="WebDavProviderPageTooLarge" xml:space="preserve">
+    <value>A kért WebDAV-listaoldal túl nagy.</value>
+  </data>
+  <data name="WebDavProviderPathRequired" xml:space="preserve">
+    <value>A WebDAV hierarchikus helycímet igényel.</value>
+  </data>
+  <data name="WebDavProviderRangeIgnored" xml:space="preserve">
+    <value>A WebDAV-kiszolgáló figyelmen kívül hagyott egy nem nulla bájttartományt; a teljes előtag feldolgozása sértené az olvasási korlátot.</value>
+  </data>
+  <data name="WebDavProviderRangeMismatch" xml:space="preserve">
+    <value>A WebDAV-kiszolgáló egy másik bájttartományra adott vissza részleges választ.</value>
+  </data>
+  <data name="WebDavProviderReadCollection" xml:space="preserve">
+    <value>A WebDAV-gyűjtemény nem olvasható fájlként.</value>
+  </data>
+  <data name="WebDavProviderReadOffset" xml:space="preserve">
+    <value>A kért eltolás túlmutat a WebDAV-erőforrás végén.</value>
+  </data>
+  <data name="WebDavProviderReadTooLarge" xml:space="preserve">
+    <value>A kért olvasás meghaladja a szolgáltató korlátozott olvasási határát.</value>
+  </data>
+  <data name="WebDavProviderRedirectBasePath" xml:space="preserve">
+    <value>A WebDAV-kérést a beállított alapútvonalán kívülre irányították át.</value>
+  </data>
+  <data name="WebDavProviderRedirectOrigin" xml:space="preserve">
+    <value>A WebDAV-kérést a beállított eredetén kívülre irányították át.</value>
+  </data>
+  <data name="WebDavProviderRenameSame" xml:space="preserve">
+    <value>A WebDAV-átnevezés forrása és célja azonos.</value>
+  </data>
+  <data name="WebDavProviderResourceChanged" xml:space="preserve">
+    <value>A WebDAV-erőforrás megváltozott a kért tartomány beolvasása előtt.</value>
+  </data>
+  <data name="WebDavProviderResourceMissing" xml:space="preserve">
+    <value>A WebDAV-erőforrás nem található a tulajdonságválaszában.</value>
+  </data>
+  <data name="WebDavProviderResourceVersionStale" xml:space="preserve">
+    <value>A kért WebDAV-erőforrás-verzió elavult.</value>
+  </data>
+  <data name="WebDavProviderResponseEnded" xml:space="preserve">
+    <value>A WebDAV-válasz véget ért, mielőtt az összes kért bájt megérkezett volna.</value>
+  </data>
+  <data name="WebDavProviderResponseTooLarge" xml:space="preserve">
+    <value>A WebDAV-tulajdonságválasz meghaladja a beállított korlátot.</value>
+  </data>
+  <data name="WebDavProviderResponseTooManyEntries" xml:space="preserve">
+    <value>A WebDAV-tulajdonságválasz túl sok bejegyzést tartalmaz.</value>
+  </data>
+  <data name="WebDavProviderRootCreate" xml:space="preserve">
+    <value>A WebDAV-szolgáltató gyökere nem hozható létre és nem cserélhető le.</value>
+  </data>
+  <data name="WebDavProviderRootDelete" xml:space="preserve">
+    <value>A WebDAV-szolgáltató gyökere nem törölhető.</value>
+  </data>
+  <data name="WebDavProviderRootRename" xml:space="preserve">
+    <value>A WebDAV-szolgáltató gyökere nem nevezhető át és nem cserélhető le.</value>
+  </data>
+  <data name="WebDavProviderRootReplaceFile" xml:space="preserve">
+    <value>A WebDAV-szolgáltató gyökere nem cserélhető le fájlra.</value>
+  </data>
+  <data name="WebDavProviderRootTransfer" xml:space="preserve">
+    <value>A WebDAV-szolgáltató gyökere nem vihető át és nem cserélhető le.</value>
+  </data>
+  <data name="WebDavProviderTooManyEntries" xml:space="preserve">
+    <value>A WebDAV-gyűjtemény több mint {count} korlátozott bejegyzést tartalmaz.</value>
+  </data>
+  <data name="WebDavProviderTransferSame" xml:space="preserve">
+    <value>A WebDAV-átvitel forrása és célja azonos.</value>
+  </data>
+  <data name="WebDavProviderUnencodablePath" xml:space="preserve">
+    <value>A WebDAV elérési út olyan szöveget tartalmaz, amely nem kódolható URI-szegmensként.</value>
+  </data>
+  <data name="WebDavProviderUnreadableVersion" xml:space="preserve">
+    <value>A WebDAV-kiszolgáló olyan verziócímkét küldött, amelyet az Asura nem tudott olvasni. Frissítse, majd próbálja újra.</value>
+  </data>
+  <data name="WebDavProviderUnsafeName" xml:space="preserve">
+    <value>Egy WebDAV href olyan nevet tartalmaz, amely nem ábrázolható biztonságosan.</value>
+  </data>
+  <data name="WebDavProviderUploadIncomplete" xml:space="preserve">
+    <value>A WebDAV-átvitel nem használta fel a deklarált feltöltési tartalmat.</value>
+  </data>
+  <data name="WebDavUriAbsolute" xml:space="preserve">
+    <value>A WebDAV alap URI-jának abszolút URI-nak kell lennie.</value>
+  </data>
+  <data name="WebDavUriRequired" xml:space="preserve">
+    <value>A WebDAV alap URI-ja kötelező.</value>
+  </data>
+  <data name="WebPageOpenFailed" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni a weboldalt. Próbálja újra.</value>
+  </data>
+  <data name="WebPagePreviewUnavailable" xml:space="preserve">
+    <value>A weboldal-előnézetek nem érhetők el ezen a helyen.</value>
+  </data>
+  <data name="WebPreviewUnavailable" xml:space="preserve">
+    <value>A weboldalak nem tekinthetők meg előnézetben ezen a számítógépen.</value>
+  </data>
+  <data name="WholeFileUnsupported" xml:space="preserve">
+    <value>Erről a helyről nem nyithatók meg teljes fájlok.</value>
+  </data>
+</root>

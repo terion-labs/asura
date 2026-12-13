@@ -721,7 +721,7 @@ public sealed class DialogContractHeadlessTests
             dialog.Show();
             await Idle();
 
-            Assert.EndsWith("A new folder named “engine” is made inside the folder you choose.", picker.Subtitle, StringComparison.Ordinal);
+            Assert.EndsWith("A new folder named “engine” will be created inside the folder you choose.", picker.Subtitle, StringComparison.Ordinal);
             Assert.Equal("/srv/empty/engine", GitRuntimePanelView.RemoteChosenDestination("/srv/empty/", "engine"));
             Assert.Equal("/srv/empty", GitRuntimePanelView.RemoteChosenDestination("/srv/empty", null));
             dialog.Close();

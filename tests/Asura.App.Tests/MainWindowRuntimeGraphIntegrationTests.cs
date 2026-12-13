@@ -6913,7 +6913,7 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         };
         Assert.False(await viewModel.AddSavedConnectionPanelAsync(shortcut.DefaultLaunch));
         Assert.Contains(
-            "references no longer exists",
+            "uses no longer exists",
             viewModel.OperationError,
             StringComparison.Ordinal);
     }
@@ -8576,7 +8576,7 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.Null(viewModel.AgentSavedScreenLiveTarget);
         Assert.False(viewModel.HasAuthorizedAgentSavedScreenTarget);
         Assert.Contains(
-            "gives the agent no access",
+            "doesn't give the agent access",
             viewModel.AgentSavedScreenTargetStatus,
             StringComparison.Ordinal);
     }

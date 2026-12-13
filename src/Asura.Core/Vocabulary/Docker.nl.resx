@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BlockIo" xml:space="preserve">
+    <value>Block-I/O</value>
+  </data>
+  <data name="ChooseViewTooltip" xml:space="preserve">
+    <value>Kies een weergave</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Docker-paneel sluiten</value>
+  </data>
+  <data name="CollapseStack" xml:space="preserve">
+    <value>{name} samenvouwen</value>
+  </data>
+  <data name="ConnectionLabel" xml:space="preserve">
+    <value>Verbinding · {name}</value>
+  </data>
+  <data name="ConnectionLocal" xml:space="preserve">
+    <value>Lokaal</value>
+  </data>
+  <data name="ContainerActionDone" xml:space="preserve">
+    <value>{action, select, start {Container gestart} stop {Container gestopt} restart {Container herstart} pause {Container gepauzeerd} resume {Container hervat} other {Container bijgewerkt}}</value>
+  </data>
+  <data name="ContainerActionFailed" xml:space="preserve">
+    <value>{action, select, start {Kan container niet starten} stop {Kan container niet stoppen} restart {Kan container niet herstarten} pause {Kan container niet pauzeren} resume {Kan container niet hervatten} other {Kan container niet bijwerken}}</value>
+  </data>
+  <data name="ContainersNavName" xml:space="preserve">
+    <value>Containers, {count, number}</value>
+  </data>
+  <data name="ContainersSection" xml:space="preserve">
+    <value>Containers</value>
+  </data>
+  <data name="DownloadLogs" xml:space="preserve">
+    <value>Alle containerlogs downloaden</value>
+  </data>
+  <data name="DownloadLogsNoSelection" xml:space="preserve">
+    <value>Selecteer een container voordat je logs downloadt.</value>
+  </data>
+  <data name="EmptySectionBody" xml:space="preserve">
+    <value>Kies een ander resourcetype of vernieuw de engine.</value>
+  </data>
+  <data name="EmptySectionHeading" xml:space="preserve">
+    <value>Geen resources in deze sectie</value>
+  </data>
+  <data name="EngineCanceled" xml:space="preserve">
+    <value>De Docker-bewerking is geannuleerd.</value>
+  </data>
+  <data name="EngineCommandFailed" xml:space="preserve">
+    <value>Docker kon deze bewerking niet voltooien.</value>
+  </data>
+  <data name="EngineConnectFailed" xml:space="preserve">
+    <value>Asura kon geen verbinding maken met dit doel.</value>
+  </data>
+  <data name="EngineConnectedStatus" xml:space="preserve">
+    <value>Docker-engine verbonden · {name}</value>
+  </data>
+  <data name="EngineConnectingStatus" xml:space="preserve">
+    <value>Verbinding maken met de Docker-engine · {name}</value>
+  </data>
+  <data name="EngineConnectionUnsupported" xml:space="preserve">
+    <value>Docker-panelen ondersteunen lokale verbindingen en SSH-verbindingen.</value>
+  </data>
+  <data name="EngineFileProbeInvalid" xml:space="preserve">
+    <value>De controle van het containerbestandssysteem heeft een ongeldig antwoord geretourneerd.</value>
+  </data>
+  <data name="EngineHeading" xml:space="preserve">
+    <value>Engine</value>
+  </data>
+  <data name="EngineLogSliceTooLarge" xml:space="preserve">
+    <value>Het geselecteerde logfragment overschrijdt de weergavelimiet van 16 MB. Verfijn de zoekopdracht of download het volledige logbestand.</value>
+  </data>
+  <data name="EngineNetworkNoFilesystem" xml:space="preserve">
+    <value>Docker-netwerken hebben geen bestandssysteem.</value>
+  </data>
+  <data name="EngineNoBrowseShell" xml:space="preserve">
+    <value>Deze Docker-resource heeft geen ondersteunde POSIX-shell om eenvoudig door het bestandssysteem te bladeren.</value>
+  </data>
+  <data name="EngineNoShell" xml:space="preserve">
+    <value>De container heeft geen van de ondersteunde interactieve shells: {shells}.</value>
+  </data>
+  <data name="EngineNotConnectedStatus" xml:space="preserve">
+    <value>Docker-engine niet verbonden · {name}</value>
+  </data>
+  <data name="EngineOutputTooLarge" xml:space="preserve">
+    <value>Docker heeft meer dan {megabytes} MB aan gegevens geretourneerd.</value>
+  </data>
+  <data name="EnginePlatformUnknown" xml:space="preserve">
+    <value>Docker-engine</value>
+  </data>
+  <data name="EngineResponseUnreadable" xml:space="preserve">
+    <value>Docker heeft een antwoord geretourneerd dat Asura niet kon lezen.</value>
+  </data>
+  <data name="EngineRunningStatus" xml:space="preserve">
+    <value>{count, number} actief · Docker {version}</value>
+  </data>
+  <data name="EngineRuntimeUnavailable" xml:space="preserve">
+    <value>Docker is niet geïnstalleerd in deze omgeving of de daemon wordt niet uitgevoerd. Installeer of start Docker en probeer het opnieuw.</value>
+  </data>
+  <data name="EngineTimedOut" xml:space="preserve">
+    <value>Docker reageerde niet voordat de time-out van de bewerking verstreek.</value>
+  </data>
+  <data name="EngineUnavailableStatus" xml:space="preserve">
+    <value>Docker-engine niet beschikbaar · {name}</value>
+  </data>
+  <data name="EngineVersionLabel" xml:space="preserve">
+    <value>Docker {version}</value>
+  </data>
+  <data name="EngineVolumeNeedsImage" xml:space="preserve">
+    <value>Om door een volume te bladeren is een lokaal Docker-image nodig om het te koppelen. Haal een image op of bouw er een en probeer het opnieuw.</value>
+  </data>
+  <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
+    <value>Om door een volume te bladeren is een lokaal image met een ondersteunde POSIX-shell nodig.</value>
+  </data>
+  <data name="ExpandStack" xml:space="preserve">
+    <value>{name} uitvouwen</value>
+  </data>
+  <data name="FilesBrowserTitle" xml:space="preserve">
+    <value>Bestanden van {name}</value>
+  </data>
+  <data name="FilesContinuationInvalid" xml:space="preserve">
+    <value>Het vervolgtoken voor het Docker-bestand is ongeldig.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Deze locatie behoort niet tot de geselecteerde Docker-resource.</value>
+  </data>
+  <data name="FilesNeedResume" xml:space="preserve">
+    <value>Hervat de container om door de bestanden te bladeren</value>
+  </data>
+  <data name="FilesNeedStart" xml:space="preserve">
+    <value>Start de container om door de bestanden te bladeren</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Bladeren door Docker-resources is alleen-lezen.</value>
+  </data>
+  <data name="FilesView" xml:space="preserve">
+    <value>Bestanden</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Volgen</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Containerlogs volgen</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Blijf nieuwe logregels tonen zodra ze binnenkomen</value>
+  </data>
+  <data name="ImagesNavName" xml:space="preserve">
+    <value>Images, {count, number}</value>
+  </data>
+  <data name="ImagesSection" xml:space="preserve">
+    <value>Images</value>
+  </data>
+  <data name="InfoView" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="InlineShellMessage" xml:space="preserve">
+    <value>Deze shell blijft in het Docker-paneel. Gebruik “Shell openen in nieuw tabblad” in de werkbalk om deze naast ander werk te houden.</value>
+  </data>
+  <data name="InspectCommand" xml:space="preserve">
+    <value>Opdracht</value>
+  </data>
+  <data name="InspectCreated" xml:space="preserve">
+    <value>Aangemaakt</value>
+  </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>Driver</value>
+  </data>
+  <data name="InspectEntrypoint" xml:space="preserve">
+    <value>Entrypoint</value>
+  </data>
+  <data name="InspectFailedTitle" xml:space="preserve">
+    <value>Kan resource niet inspecteren</value>
+  </data>
+  <data name="InspectHostName" xml:space="preserve">
+    <value>Hostnaam</value>
+  </data>
+  <data name="InspectId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="InspectImage" xml:space="preserve">
+    <value>Image</value>
+  </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>Intern</value>
+  </data>
+  <data name="InspectIpAddress" xml:space="preserve">
+    <value>IP-adres</value>
+  </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>Labels</value>
+  </data>
+  <data name="InspectMountPoint" xml:space="preserve">
+    <value>Koppelpunt</value>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>Naam</value>
+  </data>
+  <data name="InspectNetworkMode" xml:space="preserve">
+    <value>Netwerkmodus</value>
+  </data>
+  <data name="InspectOs" xml:space="preserve">
+    <value>OS</value>
+  </data>
+  <data name="InspectRunning" xml:space="preserve">
+    <value>Actief</value>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>Bereik</value>
+  </data>
+  <data name="InspectStarted" xml:space="preserve">
+    <value>Gestart</value>
+  </data>
+  <data name="InspectState" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="InspectSubnets" xml:space="preserve">
+    <value>Subnetten</value>
+  </data>
+  <data name="InspectTimeNeverSet" xml:space="preserve">
+    <value>Nooit</value>
+  </data>
+  <data name="InspectWorkingDirectory" xml:space="preserve">
+    <value>Werkmap</value>
+  </data>
+  <data name="InstallDocker" xml:space="preserve">
+    <value>Docker installeren</value>
+  </data>
+  <data name="InstallGuideName" xml:space="preserve">
+    <value>De Docker-installatiehandleiding openen</value>
+  </data>
+  <data name="LoadedRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Geen geladen regels} one {# geladen regel} other {# geladen regels}}</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Docker-resources laden</value>
+  </data>
+  <data name="LogFileTypeName" xml:space="preserve">
+    <value>Containerlogs</value>
+  </data>
+  <data name="LogSearchContextLabel" xml:space="preserve">
+    <value>Context</value>
+  </data>
+  <data name="LogSearchContextName" xml:space="preserve">
+    <value>Contextregels bij zoeken</value>
+  </data>
+  <data name="LogSearchTooltip" xml:space="preserve">
+    <value>Doorzoek de logs van deze container op de Docker-host. Druk op Enter om te zoeken.</value>
+  </data>
+  <data name="LogSearchWatermark" xml:space="preserve">
+    <value>Logs van deze container doorzoeken</value>
+  </data>
+  <data name="LogsErrorTitle" xml:space="preserve">
+    <value>Docker-logs</value>
+  </data>
+  <data name="LogsView" xml:space="preserve">
+    <value>Logs</value>
+  </data>
+  <data name="MatchingRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Geen overeenkomende regels} one {# overeenkomende regel} other {# overeenkomende regels}}</value>
+  </data>
+  <data name="NetworkIo" xml:space="preserve">
+    <value>Netwerk-I/O</value>
+  </data>
+  <data name="NetworksNavName" xml:space="preserve">
+    <value>Netwerken, {count, number}</value>
+  </data>
+  <data name="NetworksSection" xml:space="preserve">
+    <value>Netwerken</value>
+  </data>
+  <data name="NoLogRowsBody" xml:space="preserve">
+    <value>Deze container heeft geen logs voor de huidige weergave.</value>
+  </data>
+  <data name="NoLogRowsHeading" xml:space="preserve">
+    <value>Geen logregels</value>
+  </data>
+  <data name="OpenShellInNewTab" xml:space="preserve">
+    <value>Shell openen in nieuw tabblad</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Docker-paneel</value>
+  </data>
+  <data name="PauseContainer" xml:space="preserve">
+    <value>Container pauzeren</value>
+  </data>
+  <data name="PauseStackName" xml:space="preserve">
+    <value>{stack} pauzeren</value>
+  </data>
+  <data name="PauseStackTooltip" xml:space="preserve">
+    <value>De actieve containers in {stack} pauzeren</value>
+  </data>
+  <data name="ReadingResourcesBody" xml:space="preserve">
+    <value>Docker werkt op dezelfde manier op deze computer en via een opgeslagen SSH-verbinding.</value>
+  </data>
+  <data name="ReadingResourcesHeading" xml:space="preserve">
+    <value>Docker-resources lezen…</value>
+  </data>
+  <data name="RefreshResources" xml:space="preserve">
+    <value>Docker-resources vernieuwen</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Geen resources} one {# resource} other {# resources}}</value>
+  </data>
+  <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
+    <value>{count, plural, =0 {Geen resources} one {# resource} other {# resources}} · Groottes laden…</value>
+  </data>
+  <data name="ResourceTypesName" xml:space="preserve">
+    <value>Typen Docker-resources</value>
+  </data>
+  <data name="ResourceViewName" xml:space="preserve">
+    <value>Resourceweergave</value>
+  </data>
+  <data name="RestartContainer" xml:space="preserve">
+    <value>Container herstarten</value>
+  </data>
+  <data name="RestartStackName" xml:space="preserve">
+    <value>{stack} herstarten</value>
+  </data>
+  <data name="RestartStackTooltip" xml:space="preserve">
+    <value>De actieve containers in {stack} herstarten</value>
+  </data>
+  <data name="ResumeContainer" xml:space="preserve">
+    <value>Container hervatten</value>
+  </data>
+  <data name="ResumeStackName" xml:space="preserve">
+    <value>{stack} hervatten</value>
+  </data>
+  <data name="ResumeStackTooltip" xml:space="preserve">
+    <value>De gepauzeerde containers in {stack} hervatten</value>
+  </data>
+  <data name="RunningContainerCount" xml:space="preserve">
+    <value>{count, number} actief</value>
+  </data>
+  <data name="SaveLogsDialogTitle" xml:space="preserve">
+    <value>Containerlogs opslaan</value>
+  </data>
+  <data name="SectionListName" xml:space="preserve">
+    <value>{section, select, Containers {Docker-containers} Images {Docker-images} Volumes {Docker-volumes} Networks {Docker-netwerken} other {Docker}}</value>
+  </data>
+  <data name="ShellFindingMessage" xml:space="preserve">
+    <value>Veelvoorkomende paden voor interactieve shells in deze container controleren.</value>
+  </data>
+  <data name="ShellFindingTitle" xml:space="preserve">
+    <value>Containershell zoeken…</value>
+  </data>
+  <data name="ShellNeedsResume" xml:space="preserve">
+    <value>Hervat de container om een shell te openen</value>
+  </data>
+  <data name="ShellNeedsStart" xml:space="preserve">
+    <value>Start de container om een shell te openen</value>
+  </data>
+  <data name="ShellNotFoundTitle" xml:space="preserve">
+    <value>Geen interactieve shell gevonden</value>
+  </data>
+  <data name="ShellNotRunningMessage" xml:space="preserve">
+    <value>Start deze container om er een shell in te openen.</value>
+  </data>
+  <data name="ShellNotRunningTitle" xml:space="preserve">
+    <value>Container is niet actief</value>
+  </data>
+  <data name="ShellOpeningTitle" xml:space="preserve">
+    <value>Containershell openen…</value>
+  </data>
+  <data name="ShellUnavailableTitle" xml:space="preserve">
+    <value>Containershell niet beschikbaar</value>
+  </data>
+  <data name="ShellView" xml:space="preserve">
+    <value>Shell</value>
+  </data>
+  <data name="StackActionDone" xml:space="preserve">
+    <value>{action, select, start {{stack} gestart · {count, plural, one {# container} other {# containers}}} stop {{stack} gestopt · {count, plural, one {# container} other {# containers}}} restart {{stack} herstart · {count, plural, one {# container} other {# containers}}} pause {{stack} gepauzeerd · {count, plural, one {# container} other {# containers}}} resume {{stack} hervat · {count, plural, one {# container} other {# containers}}} other {{stack} bijgewerkt · {count, plural, one {# container} other {# containers}}}}</value>
+  </data>
+  <data name="StackActionFailed" xml:space="preserve">
+    <value>{action, select, start {Kan niet elke container in {stack} starten} stop {Kan niet elke container in {stack} stoppen} restart {Kan niet elke container in {stack} herstarten} pause {Kan niet elke container in {stack} pauzeren} resume {Kan niet elke container in {stack} hervatten} other {Kan niet elke container in {stack} bijwerken}}</value>
+  </data>
+  <data name="StackRunningSummary" xml:space="preserve">
+    <value>{running, number}/{count, number} actief</value>
+  </data>
+  <data name="StackStandaloneContainers" xml:space="preserve">
+    <value>Losstaande containers</value>
+  </data>
+  <data name="StackStoppedSummary" xml:space="preserve">
+    <value>{count, number} gestopt</value>
+  </data>
+  <data name="StartContainer" xml:space="preserve">
+    <value>Container starten</value>
+  </data>
+  <data name="StartStackName" xml:space="preserve">
+    <value>{stack} starten</value>
+  </data>
+  <data name="StartStackTooltip" xml:space="preserve">
+    <value>Elke container in {stack} starten</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Verbinding maken met Docker…</value>
+  </data>
+  <data name="StatusRetryAvailable" xml:space="preserve">
+    <value>Opnieuw proberen beschikbaar</value>
+  </data>
+  <data name="StopContainer" xml:space="preserve">
+    <value>Container stoppen</value>
+  </data>
+  <data name="StopStackName" xml:space="preserve">
+    <value>{stack} stoppen</value>
+  </data>
+  <data name="StopStackTooltip" xml:space="preserve">
+    <value>Elke container in {stack} stoppen</value>
+  </data>
+  <data name="UnavailableBody" xml:space="preserve">
+    <value>Gebruik Opnieuw proberen om opnieuw te controleren.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Docker-resources niet beschikbaar</value>
+  </data>
+  <data name="UnavailableTitle" xml:space="preserve">
+    <value>Docker niet beschikbaar</value>
+  </data>
+  <data name="VolumesNavName" xml:space="preserve">
+    <value>Volumes, {count, number}</value>
+  </data>
+  <data name="VolumesSection" xml:space="preserve">
+    <value>Volumes</value>
+  </data>
+</root>

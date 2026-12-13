@@ -41,6 +41,25 @@ public sealed class MonitorPanelHigConformanceTests
     }
 
     [Theory]
+    [InlineData("ru-RU", 1d, "1 ядро")]
+    [InlineData("ru-RU", 2d, "2 ядра")]
+    [InlineData("ru-RU", 5d, "5 ядер")]
+    [InlineData("ru-RU", 21d, "21 ядро")]
+    [InlineData("ru-RU", 0.25d, "0,25 ядра")]
+    [InlineData("uk-UA", 5d, "5 ядер")]
+    [InlineData("cs-CZ", 5d, "5 jader")]
+    [InlineData("pl-PL", 5d, "5 rdzeni")]
+    [InlineData("da-DK", 0.5d, "0,5 kerne")]
+    [InlineData("da-DK", 1.5d, "1,5 kerne")]
+    [InlineData("da-DK", 2.5d, "2,5 kerner")]
+    public void Core_counts_follow_the_language_plural_rule(string culture, double value, string expected)
+    {
+        using var scope = new CultureScope(culture, culture);
+
+        Assert.Equal(expected, TimeSeriesChart.Format(value, TimeSeriesUnit.Cores));
+    }
+
+    [Theory]
     [InlineData(1_850_000_000d, 2_000_000_000d)]
     [InlineData(700d, 1000d)]
     [InlineData(300d, 500d)]

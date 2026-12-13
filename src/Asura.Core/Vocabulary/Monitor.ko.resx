@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CapturedAt" xml:space="preserve">
+    <value>{time}에 캡처됨</value>
+  </data>
+  <data name="ChartLastTwoMinutes" xml:space="preserve">
+    <value>최근 2분</value>
+  </data>
+  <data name="ChartNow" xml:space="preserve">
+    <value>현재</value>
+  </data>
+  <data name="CloseProcessesPanel" xml:space="preserve">
+    <value>프로세스 패널 닫기</value>
+  </data>
+  <data name="CloseStatisticsPanel" xml:space="preserve">
+    <value>통계 패널 닫기</value>
+  </data>
+  <data name="CollectingStatistics" xml:space="preserve">
+    <value>리소스 통계 수집 중…</value>
+  </data>
+  <data name="CopyProcessId" xml:space="preserve">
+    <value>프로세스 ID 복사</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>최근 2분간 CPU 사용량 기록</value>
+  </data>
+  <data name="CpuUsageDescription" xml:space="preserve">
+    <value>논리 프로세서 기준 정규화</value>
+  </data>
+  <data name="CpuUsageHeading" xml:space="preserve">
+    <value>CPU 사용량</value>
+  </data>
+  <data name="HostUptimeLabel" xml:space="preserve">
+    <value>호스트 가동 시간</value>
+  </data>
+  <data name="LiveStatus" xml:space="preserve">
+    <value>실시간 · {connection}</value>
+  </data>
+  <data name="LogicalProcessorCount" xml:space="preserve">
+    <value>논리 프로세서: {count}</value>
+  </data>
+  <data name="MonitorErrorAccessDenied" xml:space="preserve">
+    <value>운영 체제에서 모니터링 액세스를 거부했습니다.</value>
+  </data>
+  <data name="MonitorErrorCancelled" xml:space="preserve">
+    <value>모니터링이 취소되었습니다.</value>
+  </data>
+  <data name="MonitorErrorCaptureFailed" xml:space="preserve">
+    <value>시스템 스냅샷을 캡처할 수 없습니다.</value>
+  </data>
+  <data name="MonitorErrorInvalidQuery" xml:space="preserve">
+    <value>모니터링 쿼리가 잘못되었습니다.</value>
+  </data>
+  <data name="MonitorErrorSessionClosed" xml:space="preserve">
+    <value>모니터링 세션이 닫혔습니다.</value>
+  </data>
+  <data name="MonitorErrorUnavailable" xml:space="preserve">
+    <value>시스템 모니터링을 사용할 수 없습니다.</value>
+  </data>
+  <data name="MonitoringStopped" xml:space="preserve">
+    <value>모니터링 중지됨</value>
+  </data>
+  <data name="NetworkAcrossInterfaces" xml:space="preserve">
+    <value>비루프백 인터페이스 전체</value>
+  </data>
+  <data name="NetworkReceiveHeading" xml:space="preserve">
+    <value>네트워크 수신</value>
+  </data>
+  <data name="NetworkReceiveHistoryName" xml:space="preserve">
+    <value>최근 2분간 네트워크 수신 기록</value>
+  </data>
+  <data name="NetworkSendHeading" xml:space="preserve">
+    <value>네트워크 송신</value>
+  </data>
+  <data name="NetworkSendHistoryName" xml:space="preserve">
+    <value>최근 2분간 네트워크 송신 기록</value>
+  </data>
+  <data name="NoProcesses" xml:space="preserve">
+    <value>프로세스 없음</value>
+  </data>
+  <data name="NoProcessesMatch" xml:space="preserve">
+    <value>일치하는 프로세스 없음</value>
+  </data>
+  <data name="NoProcessesMatchBody" xml:space="preserve">
+    <value>철자를 확인하거나 다른 이름 또는 프로세스 ID로 검색하세요.</value>
+  </data>
+  <data name="NoReadableProcesses" xml:space="preserve">
+    <value>호스트에서 Asura가 읽을 수 있는 프로세스를 보고하지 않았습니다.</value>
+  </data>
+  <data name="NoSampleCaptured" xml:space="preserve">
+    <value>캡처된 샘플 없음</value>
+  </data>
+  <data name="PidColumn" xml:space="preserve">
+    <value>PID</value>
+  </data>
+  <data name="ProcessAccessibleSummary" xml:space="preserve">
+    <value>PID {pid}, {name}, CPU {cpu}, 메모리 {memory}, 시작 시간 {started}.</value>
+  </data>
+  <data name="ProcessColumnSortedAscending" xml:space="preserve">
+    <value>{column}, 오름차순 정렬됨</value>
+  </data>
+  <data name="ProcessColumnSortedDescending" xml:space="preserve">
+    <value>{column}, 내림차순 정렬됨</value>
+  </data>
+  <data name="ProcessCount" xml:space="preserve">
+    <value>{count, plural, other {프로세스 #개}}</value>
+  </data>
+  <data name="ProcessDetailsUnavailable" xml:space="preserve">
+    <value>프로세스 세부 정보를 사용할 수 없음</value>
+  </data>
+  <data name="ProcessFilterName" xml:space="preserve">
+    <value>프로세스 필터링</value>
+  </data>
+  <data name="ProcessFilterWatermark" xml:space="preserve">
+    <value>이름 또는 PID로 필터링</value>
+  </data>
+  <data name="ProcessListName" xml:space="preserve">
+    <value>프로세스 목록</value>
+  </data>
+  <data name="ProcessMemoryDescription" xml:space="preserve">
+    <value>Asura가 읽을 수 있는 프로세스에서 사용 중인 메모리</value>
+  </data>
+  <data name="ProcessMemoryHeading" xml:space="preserve">
+    <value>프로세스 메모리</value>
+  </data>
+  <data name="ProcessMemoryHistoryName" xml:space="preserve">
+    <value>최근 2분간 프로세스 메모리 기록</value>
+  </data>
+  <data name="ProcessRefreshFailed" xml:space="preserve">
+    <value>프로세스 새로 고침 실패</value>
+  </data>
+  <data name="ProcessRefreshStatusName" xml:space="preserve">
+    <value>프로세스 새로 고침 상태</value>
+  </data>
+  <data name="ProcessesLoadFailed" xml:space="preserve">
+    <value>Asura가 “{connection}”의 프로세스를 불러올 수 없습니다. 연결을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="ProcessesLoadingName" xml:space="preserve">
+    <value>프로세스 불러오는 중</value>
+  </data>
+  <data name="ProcessesPanelName" xml:space="preserve">
+    <value>프로세스 패널</value>
+  </data>
+  <data name="ProcessesPrivacyNote" xml:space="preserve">
+    <value>명령줄, 사용자, 환경 및 열린 파일은 표시되지 않습니다.</value>
+  </data>
+  <data name="ProcessesStartFailed" xml:space="preserve">
+    <value>Asura가 “{connection}”의 프로세스를 시작할 수 없습니다. 연결을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="ProcessesStateName" xml:space="preserve">
+    <value>프로세스 상태</value>
+  </data>
+  <data name="ProcessesStopped" xml:space="preserve">
+    <value>프로세스 중지됨</value>
+  </data>
+  <data name="ProcessesStoppedBody" xml:space="preserve">
+    <value>첫 번째 샘플이 수집되기 전에 이 패널이 중지되었습니다. 다시 시작하려면 새 프로세스 패널을 여세요.</value>
+  </data>
+  <data name="ProcessesUnavailableName" xml:space="preserve">
+    <value>프로세스를 사용할 수 없음</value>
+  </data>
+  <data name="ProcessesUnavailableTitle" xml:space="preserve">
+    <value>프로세스를 사용할 수 없음</value>
+  </data>
+  <data name="RefreshProcesses" xml:space="preserve">
+    <value>프로세스 새로 고침</value>
+  </data>
+  <data name="RefreshStatistics" xml:space="preserve">
+    <value>통계 새로 고침</value>
+  </data>
+  <data name="ResourceDetailsForAll" xml:space="preserve">
+    <value>모든 프로세스의 리소스 세부 정보를 사용할 수 있음</value>
+  </data>
+  <data name="ResourceDetailsForSome" xml:space="preserve">
+    <value>{total, number}개 중 {observed, number}개의 리소스 세부 정보를 사용할 수 있음</value>
+  </data>
+  <data name="RetryProcessListName" xml:space="preserve">
+    <value>프로세스 목록 다시 시도</value>
+  </data>
+  <data name="RetryStatisticsName" xml:space="preserve">
+    <value>통계 다시 시도</value>
+  </data>
+  <data name="RunningProcessesLabel" xml:space="preserve">
+    <value>실행 중인 프로세스</value>
+  </data>
+  <data name="SpokenUnavailable" xml:space="preserve">
+    <value>사용할 수 없음</value>
+  </data>
+  <data name="StaleStatus" xml:space="preserve">
+    <value>오래된 데이터 · 다시 시도 가능</value>
+  </data>
+  <data name="StartedColumn" xml:space="preserve">
+    <value>시작 시간</value>
+  </data>
+  <data name="StartingProcesses" xml:space="preserve">
+    <value>프로세스 시작 중 · {connection}…</value>
+  </data>
+  <data name="StartingStatistics" xml:space="preserve">
+    <value>통계 시작 중 · {connection}…</value>
+  </data>
+  <data name="StatisticsLoadingName" xml:space="preserve">
+    <value>통계 불러오는 중</value>
+  </data>
+  <data name="StatisticsPanelName" xml:space="preserve">
+    <value>통계 패널</value>
+  </data>
+  <data name="StatisticsReadFailed" xml:space="preserve">
+    <value>Asura가 “{connection}”에서 통계를 읽을 수 없습니다. 연결을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="StatisticsRefreshFailed" xml:space="preserve">
+    <value>통계 새로 고침 실패</value>
+  </data>
+  <data name="StatisticsRefreshStatusName" xml:space="preserve">
+    <value>통계 새로 고침 상태</value>
+  </data>
+  <data name="StatisticsStartFailed" xml:space="preserve">
+    <value>Asura가 “{connection}”의 통계를 시작할 수 없습니다. 연결을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="StatisticsStateName" xml:space="preserve">
+    <value>통계 상태</value>
+  </data>
+  <data name="StatisticsStopped" xml:space="preserve">
+    <value>통계 중지됨</value>
+  </data>
+  <data name="StatisticsStoppedBody" xml:space="preserve">
+    <value>첫 번째 샘플이 수집되기 전에 이 패널이 중지되었습니다. 다시 시작하려면 새 통계 패널을 여세요.</value>
+  </data>
+  <data name="StatisticsUnavailableName" xml:space="preserve">
+    <value>통계를 사용할 수 없음</value>
+  </data>
+  <data name="StatisticsUnavailableTitle" xml:space="preserve">
+    <value>통계를 사용할 수 없음</value>
+  </data>
+  <data name="WaitingForFirstSample" xml:space="preserve">
+    <value>첫 번째 샘플 대기 중…</value>
+  </data>
+</root>

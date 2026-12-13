@@ -32,7 +32,7 @@
     <comment>Accessibility name of the execute checkbox; name is the account or group</comment>
   </data>
   <data name="ActionCopyDescription" xml:space="preserve">
-    <value>Copy the selected items, to paste into another folder</value>
+    <value>Copy the selected items to paste into another folder</value>
   </data>
   <data name="ActionCopyNameDescription" xml:space="preserve">
     <value>Copy the selected item's name</value>
@@ -44,7 +44,7 @@
     <value>Copy the selected item's path</value>
   </data>
   <data name="ActionCutDescription" xml:space="preserve">
-    <value>Cut the selected items, to move into another folder</value>
+    <value>Cut the selected items to move into another folder</value>
   </data>
   <data name="ActionDelete" xml:space="preserve">
     <value>Delete…</value>
@@ -150,7 +150,7 @@
     <comment>size is a formatted file size, such as 10 MB</comment>
   </data>
   <data name="BrowserPreviewFailed" xml:space="preserve">
-    <value>The browser preview could not start.</value>
+    <value>The browser preview couldn't start.</value>
   </data>
   <data name="BucketNameRequired" xml:space="preserve">
     <value>Bucket name is required.</value>
@@ -317,7 +317,7 @@
     <value>Files and folders</value>
   </data>
   <data name="EnvironmentCommandFailed" xml:space="preserve">
-    <value>The workspace environment could not complete the file operation.</value>
+    <value>The workspace environment couldn't complete the file operation.</value>
     <comment>File panel error.</comment>
   </data>
   <data name="EnvironmentInvalidMetadata" xml:space="preserve">
@@ -325,15 +325,15 @@
     <comment>File panel error.</comment>
   </data>
   <data name="EnvironmentOutsideLocation" xml:space="preserve">
-    <value>This location does not belong to the workspace environment.</value>
+    <value>This location doesn't belong to the workspace environment.</value>
     <comment>File panel error.</comment>
   </data>
   <data name="EnvironmentPreviewFailed" xml:space="preserve">
-    <value>The file could not be read from the workspace environment.</value>
+    <value>Couldn't read the file from the workspace environment.</value>
     <comment>File panel error.</comment>
   </data>
   <data name="EnvironmentRootFixed" xml:space="preserve">
-    <value>The workspace environment root cannot be changed.</value>
+    <value>The workspace environment root can't be changed.</value>
     <comment>File panel error.</comment>
   </data>
   <data name="FallbackThisProvider" xml:space="preserve">
@@ -341,7 +341,7 @@
     <comment>Stands in for a file provider name inside a sentence when it has none</comment>
   </data>
   <data name="FileAccessControlUnsupported" xml:space="preserve">
-    <value>This connection does not describe who can read or change its files.</value>
+    <value>This connection doesn't describe who can read or change its files.</value>
   </data>
   <data name="FileBackendListingExpired" xml:space="preserve">
     <value>The file listing expired when its connection closed. Refresh the folder to continue.</value>
@@ -352,11 +352,11 @@
     <comment>File panel error when loading more of a folder listing opened over an earlier connection.</comment>
   </data>
   <data name="FileBackendMutationUnconfirmed" xml:space="preserve">
-    <value>The file backend stopped before confirming the mutation. Changes may have completed. Reload and verify before retrying.</value>
+    <value>The file backend stopped before confirming the change. Changes may have completed. Refresh and verify before trying again.</value>
     <comment>File panel error after the connection's file backend stopped during a change (copy, move, delete, write).</comment>
   </data>
   <data name="FileBackendReadFailed" xml:space="preserve">
-    <value>The file backend could not complete the read operation.</value>
+    <value>The file backend couldn't complete the read operation.</value>
     <comment>File panel error after the connection's file backend stopped during a read.</comment>
   </data>
   <data name="FileBrowserViewModeDetails" xml:space="preserve">
@@ -723,7 +723,7 @@
     <value>The file provider repeated a continuation token while traversing the location.</value>
   </data>
   <data name="FileMutationUnsupported" xml:space="preserve">
-    <value>This connection does not support this file mutation.</value>
+    <value>This connection doesn't support this file operation.</value>
   </data>
   <data name="FileNameDialogSubtitle" xml:space="preserve">
     <value>The location checks the name before anything changes.</value>
@@ -771,13 +771,13 @@
     <value>The FTPS certificate was rejected.</value>
   </data>
   <data name="FtpSessionCreateFolderFailed" xml:space="preserve">
-    <value>The FTP folder could not be created.</value>
+    <value>Couldn't create the FTP folder.</value>
   </data>
   <data name="FtpSessionCredentialEncoding" xml:space="preserve">
     <value>The FTP credential is incompatible with the configured control-channel encoding.</value>
   </data>
   <data name="FtpSessionCredentialUnresolved" xml:space="preserve">
-    <value>The FTP credential could not be resolved.</value>
+    <value>Couldn't resolve the FTP credential.</value>
   </data>
   <data name="FtpSessionHandshakeFailed" xml:space="preserve">
     <value>The FTPS handshake failed.</value>
@@ -786,13 +786,13 @@
     <value>The FTP network connection failed.</value>
   </data>
   <data name="FtpSessionNoTls" xml:space="preserve">
-    <value>The FTP server did not establish the required TLS transport.</value>
+    <value>The FTP server didn't establish the required TLS transport.</value>
   </data>
   <data name="FtpSessionPathNotFound" xml:space="preserve">
-    <value>The FTP path was not found.</value>
+    <value>The FTP path wasn't found.</value>
   </data>
   <data name="FtpSessionRangeOffset" xml:space="preserve">
-    <value>The FTP server cannot efficiently satisfy the requested range offset.</value>
+    <value>The FTP server can't efficiently satisfy the requested range offset.</value>
   </data>
   <data name="FtpSessionRejected" xml:space="preserve">
     <value>The FTP server rejected the operation.</value>
@@ -813,10 +813,10 @@
     <value>The FTP operation timed out.</value>
   </data>
   <data name="FtpSessionTlsModeUnsupported" xml:space="preserve">
-    <value>The FTP server does not support the required TLS mode.</value>
+    <value>The FTP server doesn't support the required TLS mode.</value>
   </data>
   <data name="FtpSessionUnsupported" xml:space="preserve">
-    <value>The FTP server does not support the operation.</value>
+    <value>The FTP server doesn't support the operation.</value>
   </data>
   <data name="HexBytesListName" xml:space="preserve">
     <value>File bytes</value>
@@ -1057,7 +1057,7 @@
     <value>You don't have permission to do that with this item.</value>
   </data>
   <data name="LocalProviderAtomicFolderReplace" xml:space="preserve">
-    <value>Atomic folder replacement is not supported.</value>
+    <value>Atomic folder replacement isn't supported.</value>
   </data>
   <data name="LocalProviderBufferTooLarge" xml:space="preserve">
     <value>The requested buffer exceeds the provider limit.</value>
@@ -1081,10 +1081,10 @@
     <value>The destination already exists.</value>
   </data>
   <data name="LocalProviderDestinationMissing" xml:space="preserve">
-    <value>The destination does not exist.</value>
+    <value>The destination doesn't exist.</value>
   </data>
   <data name="LocalProviderDestinationVersionMissing" xml:space="preserve">
-    <value>The destination version cannot match because the destination does not exist.</value>
+    <value>The destination version can't match because the destination doesn't exist.</value>
   </data>
   <data name="LocalProviderDestinationVersionStale" xml:space="preserve">
     <value>The destination version is stale.</value>
@@ -1099,10 +1099,10 @@
     <value>The folder isn't empty.</value>
   </data>
   <data name="LocalProviderFolderOverLink" xml:space="preserve">
-    <value>A folder cannot replace a link or reparse point.</value>
+    <value>A folder can't replace a link or reparse point.</value>
   </data>
   <data name="LocalProviderFolderReplaceFile" xml:space="preserve">
-    <value>A folder cannot be replaced with a file.</value>
+    <value>A folder can't be replaced with a file.</value>
   </data>
   <data name="LocalProviderIoFailed" xml:space="preserve">
     <value>Asura couldn't finish working with the item.</value>
@@ -1111,7 +1111,7 @@
     <value>The item no longer exists. It may have been moved or deleted.</value>
   </data>
   <data name="LocalProviderLinksNotFollowed" xml:space="preserve">
-    <value>Following symbolic links or reparse points is not allowed by this provider.</value>
+    <value>This provider doesn't allow following symbolic links or reparse points.</value>
   </data>
   <data name="LocalProviderListFoldersOnly" xml:space="preserve">
     <value>Only folders can be listed.</value>
@@ -1147,7 +1147,7 @@
     <value>The requested page size exceeds the provider limit.</value>
   </data>
   <data name="LocalProviderParentNotFolder" xml:space="preserve">
-    <value>The destination parent is not a folder.</value>
+    <value>The destination parent isn't a folder.</value>
   </data>
   <data name="LocalProviderPathRequired" xml:space="preserve">
     <value>The local file provider requires a hierarchical path location.</value>
@@ -1159,7 +1159,7 @@
     <value>A local filesystem is described by its permission bits, not by a list of grants.</value>
   </data>
   <data name="LocalProviderPermissionsDenied" xml:space="preserve">
-    <value>This account is not allowed to change this item's permissions.</value>
+    <value>This account isn't allowed to change this item's permissions.</value>
   </data>
   <data name="LocalProviderPermissionsFailed" xml:space="preserve">
     <value>The file system refused to read or change this item's permissions.</value>
@@ -1171,37 +1171,37 @@
     <value>This file system doesn't keep permissions.</value>
   </data>
   <data name="LocalProviderReadFolder" xml:space="preserve">
-    <value>A folder cannot be read as a file.</value>
+    <value>A folder can't be read as a file.</value>
   </data>
   <data name="LocalProviderReadOffset" xml:space="preserve">
     <value>The requested read offset is beyond the end of the file.</value>
   </data>
   <data name="LocalProviderReadSpecial" xml:space="preserve">
-    <value>Links and special files cannot be opened by this provider.</value>
+    <value>This provider can't open links or special files.</value>
   </data>
   <data name="LocalProviderReadTooLarge" xml:space="preserve">
     <value>The requested read exceeds the provider's read or buffer limit.</value>
   </data>
   <data name="LocalProviderRenameIntoDescendant" xml:space="preserve">
-    <value>A folder cannot be renamed into one of its descendants.</value>
+    <value>A folder can't be renamed into one of its descendants.</value>
   </data>
   <data name="LocalProviderRenameOverLink" xml:space="preserve">
-    <value>A rename cannot replace a link or reparse point.</value>
+    <value>A rename can't replace a link or reparse point.</value>
   </data>
   <data name="LocalProviderRenameSame" xml:space="preserve">
     <value>The rename source and destination are the same location.</value>
   </data>
   <data name="LocalProviderRootCreate" xml:space="preserve">
-    <value>The provider root cannot be created or replaced.</value>
+    <value>The provider root can't be created or replaced.</value>
   </data>
   <data name="LocalProviderRootDelete" xml:space="preserve">
-    <value>The configured provider root cannot be deleted.</value>
+    <value>The configured provider root can't be deleted.</value>
   </data>
   <data name="LocalProviderRootRename" xml:space="preserve">
-    <value>The provider root cannot be renamed or replaced.</value>
+    <value>The provider root can't be renamed or replaced.</value>
   </data>
   <data name="LocalProviderRootReplaceFile" xml:space="preserve">
-    <value>The provider root cannot be replaced with a file.</value>
+    <value>The provider root can't be replaced with a file.</value>
   </data>
   <data name="LocalProviderRootUnchangeable" xml:space="preserve">
     <value>The root folder of this location can't be changed.</value>
@@ -1216,19 +1216,19 @@
     <value>The source ended before its declared content length.</value>
   </data>
   <data name="LocalProviderTransferFolderWithLink" xml:space="preserve">
-    <value>A folder containing a link or reparse point cannot be transferred.</value>
+    <value>A folder containing a link or reparse point can't be transferred.</value>
   </data>
   <data name="LocalProviderTransferIntoDescendant" xml:space="preserve">
-    <value>A folder cannot be transferred into one of its descendants.</value>
+    <value>A folder can't be transferred into one of its descendants.</value>
   </data>
   <data name="LocalProviderTransferOverFolder" xml:space="preserve">
-    <value>A file transfer cannot replace a folder.</value>
+    <value>A file transfer can't replace a folder.</value>
   </data>
   <data name="LocalProviderTransferOverLink" xml:space="preserve">
-    <value>A transfer cannot replace a link or reparse point.</value>
+    <value>A transfer can't replace a link or reparse point.</value>
   </data>
   <data name="LocalProviderTransferRoot" xml:space="preserve">
-    <value>A transfer cannot move or replace the configured provider root.</value>
+    <value>A transfer can't move or replace the configured provider root.</value>
   </data>
   <data name="LocalProviderTransferSame" xml:space="preserve">
     <value>The transfer source and destination are the same location.</value>
@@ -1240,7 +1240,7 @@
     <value>The transfer source changed before the destination could be committed.</value>
   </data>
   <data name="LocalProviderTransferSpecial" xml:space="preserve">
-    <value>Links, reparse points, and special files cannot be transferred.</value>
+    <value>Links, reparse points, and special files can't be transferred.</value>
   </data>
   <data name="LocalProviderVersionStale" xml:space="preserve">
     <value>The requested location version is stale.</value>
@@ -1252,10 +1252,10 @@
     <value>The location contains a name that is invalid on Windows.</value>
   </data>
   <data name="LocalProviderWriteOverLink" xml:space="preserve">
-    <value>A link or reparse point cannot be replaced through a write operation.</value>
+    <value>A link or reparse point can't be replaced through a write operation.</value>
   </data>
   <data name="LocalProviderWriteOverSpecial" xml:space="preserve">
-    <value>The destination is a special file that this provider cannot replace.</value>
+    <value>The destination is a special file that this provider can't replace.</value>
   </data>
   <data name="LocalRootRequired" xml:space="preserve">
     <value>Local root is required.</value>
@@ -1416,7 +1416,7 @@
     <value>Only regular files and folders can be transferred.</value>
   </data>
   <data name="OpenExternallyFailed" xml:space="preserve">
-    <value>The file couldn’t be opened with its default app.</value>
+    <value>Couldn't open the file with its default app.</value>
   </data>
   <data name="OpenMoreActionsName" xml:space="preserve">
     <value>Open more file actions</value>
@@ -1463,7 +1463,7 @@
     <value>The requested page size exceeds this provider's limit.</value>
   </data>
   <data name="PanelClientPreviewCacheFailed" xml:space="preserve">
-    <value>The file could not be kept in the preview cache.</value>
+    <value>Couldn't keep the file in the preview cache.</value>
   </data>
   <data name="PanelClientPreviewTooLarge" xml:space="preserve">
     <value>The preview is larger than this location allows.</value>
@@ -1496,7 +1496,7 @@
     <value>The file panel session is closed.</value>
   </data>
   <data name="PanelSessionTransferNotOwned" xml:space="preserve">
-    <value>The transfer does not belong to this file panel session.</value>
+    <value>The transfer doesn't belong to this file panel session.</value>
   </data>
   <data name="PanelUnavailableName" xml:space="preserve">
     <value>Files panel unavailable</value>
@@ -1658,13 +1658,13 @@
     <value>Write only</value>
   </data>
   <data name="ProviderAccessControlUnsupported" xml:space="preserve">
-    <value>This connection does not describe who can read or change its files.</value>
+    <value>This connection doesn't describe who can read or change its files.</value>
   </data>
   <data name="ProviderConfigCredentialEncoding" xml:space="preserve">
     <value>The provider credential must contain valid UTF-8 text.</value>
   </data>
   <data name="ProviderConfigCredentialReadFailed" xml:space="preserve">
-    <value>Asura couldn't read the provider's credential from {store}. Check that it is unlocked, then try again.</value>
+    <value>Asura couldn't read the provider's credential from {store}. Check that it's unlocked, then try again.</value>
     <comment>store: the system's secret store, such as Keychain, or “the local vault”.</comment>
   </data>
   <data name="ProviderConfigFtpDataMode" xml:space="preserve">
@@ -1674,7 +1674,7 @@
     <value>The FTP transport-security mode is invalid.</value>
   </data>
   <data name="ProviderConfigKindUnsupported" xml:space="preserve">
-    <value>The file-provider kind is not supported.</value>
+    <value>The file-provider kind isn't supported.</value>
   </data>
   <data name="ProviderConfigLocalRootAbsolute" xml:space="preserve">
     <value>The local provider root must be an absolute path.</value>
@@ -1687,10 +1687,10 @@
     <value>The S3 credential must be a JSON object containing accessKeyId and secretAccessKey.</value>
   </data>
   <data name="ProviderConfigS3PrefixEmptySegment" xml:space="preserve">
-    <value>An S3 initial prefix cannot contain empty hierarchical segments.</value>
+    <value>An S3 initial prefix can't contain empty hierarchical segments.</value>
   </data>
   <data name="ProviderConfigS3PrefixSlash" xml:space="preserve">
-    <value>An S3 initial prefix cannot start with '/'; exact leading-slash keys are not hierarchical browser roots.</value>
+    <value>An S3 initial prefix can't start with '/'; exact leading-slash keys aren't hierarchical browser roots.</value>
   </data>
   <data name="ProviderConfigSftpConnection" xml:space="preserve">
     <value>The SFTP provider references an unavailable or non-SSH connection profile.</value>
@@ -1702,10 +1702,10 @@
     <value>The provider operation was canceled.</value>
   </data>
   <data name="ProviderDeferredInitFailed" xml:space="preserve">
-    <value>The provider could not be initialized. Review its endpoint and credentials.</value>
+    <value>Couldn't initialize the provider. Review its endpoint and credentials.</value>
   </data>
   <data name="ProviderDeferredUnreachable" xml:space="preserve">
-    <value>The provider could not be initialized or reached.</value>
+    <value>Couldn't initialize or reach the provider.</value>
   </data>
   <data name="ProviderNameRequired" xml:space="preserve">
     <value>Provider name is required.</value>
@@ -1814,35 +1814,35 @@
     <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
   </data>
   <data name="RemoteProviderCommittedFileMissing" xml:space="preserve">
-    <value>The remote server did not expose the committed file.</value>
+    <value>The remote server didn't expose the committed file.</value>
   </data>
   <data name="RemoteProviderComponentLink" xml:space="preserve">
     <value>A remote path component is a symbolic link.</value>
   </data>
   <data name="RemoteProviderComponentMissing" xml:space="preserve">
-    <value>A remote path component was not found.</value>
+    <value>A remote path component wasn't found.</value>
   </data>
   <data name="RemoteProviderComponentNotFolder" xml:space="preserve">
-    <value>A remote path component is not a folder.</value>
+    <value>A remote path component isn't a folder.</value>
   </data>
   <data name="RemoteProviderContinuationInvalid" xml:space="preserve">
     <value>The {protocol} continuation token is invalid for this folder.</value>
     <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
   </data>
   <data name="RemoteProviderCopyLink" xml:space="preserve">
-    <value>Symbolic links cannot be copied through the file-provider boundary.</value>
+    <value>Symbolic links can't be copied through the file-provider boundary.</value>
   </data>
   <data name="RemoteProviderCopySpecial" xml:space="preserve">
-    <value>Special remote entries cannot be copied through the file-provider boundary.</value>
+    <value>Special remote entries can't be copied through the file-provider boundary.</value>
   </data>
   <data name="RemoteProviderCreatedFolderMissing" xml:space="preserve">
-    <value>The remote server did not expose the created folder.</value>
+    <value>The remote server didn't expose the created folder.</value>
   </data>
   <data name="RemoteProviderDeleteLink" xml:space="preserve">
-    <value>Symbolic-link deletion is not supported by this provider.</value>
+    <value>This provider doesn't support deleting symbolic links.</value>
   </data>
   <data name="RemoteProviderDeleteSpecial" xml:space="preserve">
-    <value>Special remote entry deletion is not supported by this provider.</value>
+    <value>This provider doesn't support deleting special remote entries.</value>
   </data>
   <data name="RemoteProviderDestinationExists" xml:space="preserve">
     <value>The remote destination already exists.</value>
@@ -1851,40 +1851,40 @@
     <value>The destination is a folder.</value>
   </data>
   <data name="RemoteProviderDestinationMissing" xml:space="preserve">
-    <value>The remote destination does not exist.</value>
+    <value>The remote destination doesn't exist.</value>
   </data>
   <data name="RemoteProviderDestinationNotWritable" xml:space="preserve">
-    <value>The destination stream is not writable.</value>
+    <value>The destination stream isn't writable.</value>
   </data>
   <data name="RemoteProviderDestinationVersionStale" xml:space="preserve">
     <value>The remote destination version is stale.</value>
   </data>
   <data name="RemoteProviderEntryNotFound" xml:space="preserve">
-    <value>The remote entry was not found.</value>
+    <value>The remote entry wasn't found.</value>
   </data>
   <data name="RemoteProviderFileChanged" xml:space="preserve">
     <value>The remote file changed or ended during the bounded read.</value>
   </data>
   <data name="RemoteProviderFileNotFound" xml:space="preserve">
-    <value>The remote file was not found.</value>
+    <value>The remote file wasn't found.</value>
   </data>
   <data name="RemoteProviderFilesystemRootLink" xml:space="preserve">
     <value>The remote filesystem root is a symbolic link.</value>
   </data>
   <data name="RemoteProviderFilesystemRootMissing" xml:space="preserve">
-    <value>The remote filesystem root was not found.</value>
+    <value>The remote filesystem root wasn't found.</value>
   </data>
   <data name="RemoteProviderFilesystemRootNotFolder" xml:space="preserve">
-    <value>The remote filesystem root is not a folder.</value>
+    <value>The remote filesystem root isn't a folder.</value>
   </data>
   <data name="RemoteProviderFolderNotEmpty" xml:space="preserve">
-    <value>The remote folder is not empty.</value>
+    <value>The remote folder isn't empty.</value>
   </data>
   <data name="RemoteProviderFolderNotFound" xml:space="preserve">
-    <value>The remote folder was not found.</value>
+    <value>The remote folder wasn't found.</value>
   </data>
   <data name="RemoteProviderFolderTransfer" xml:space="preserve">
-    <value>Folder transfer is not supported by this provider.</value>
+    <value>This provider doesn't support folder transfers.</value>
   </data>
   <data name="RemoteProviderInvalidRevision" xml:space="preserve">
     <value>The {protocol} server returned an invalid metadata revision.</value>
@@ -1897,31 +1897,31 @@
     <value>The destination committed, but deleting the remote source was canceled.</value>
   </data>
   <data name="RemoteProviderMoveDeleteFailed" xml:space="preserve">
-    <value>The destination committed, but the remote source could not be deleted.</value>
+    <value>The destination committed, but the remote source couldn't be deleted.</value>
   </data>
   <data name="RemoteProviderNoFileSize" xml:space="preserve">
-    <value>The {protocol} server did not report a bounded file size.</value>
+    <value>The {protocol} server didn't report a bounded file size.</value>
     <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
   </data>
   <data name="RemoteProviderNoPermissions" xml:space="preserve">
-    <value>The {protocol} server did not report permissions for this item.</value>
+    <value>The {protocol} server didn't report permissions for this item.</value>
     <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
   </data>
   <data name="RemoteProviderNoSourceSize" xml:space="preserve">
-    <value>The {protocol} server did not report a bounded source size.</value>
+    <value>The {protocol} server didn't report a bounded source size.</value>
     <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
   </data>
   <data name="RemoteProviderNonFolderExists" xml:space="preserve">
     <value>An item that isn't a folder already exists at the destination.</value>
   </data>
   <data name="RemoteProviderNotFolder" xml:space="preserve">
-    <value>The remote location is not a folder.</value>
+    <value>The remote location isn't a folder.</value>
   </data>
   <data name="RemoteProviderOffsetBeyondEnd" xml:space="preserve">
     <value>The requested offset is beyond the remote file.</value>
   </data>
   <data name="RemoteProviderOtherLocation" xml:space="preserve">
-    <value>The location does not belong to this {protocol} provider.</value>
+    <value>The location doesn't belong to this {protocol} provider.</value>
     <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
   </data>
   <data name="RemoteProviderPageTooLarge" xml:space="preserve">
@@ -1933,10 +1933,10 @@
     <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
   </data>
   <data name="RemoteProviderReadLink" xml:space="preserve">
-    <value>Symbolic links cannot be read through the file-provider boundary.</value>
+    <value>Symbolic links can't be read through the file-provider boundary.</value>
   </data>
   <data name="RemoteProviderReadSpecial" xml:space="preserve">
-    <value>Special remote entries cannot be read through the file-provider boundary.</value>
+    <value>Special remote entries can't be read through the file-provider boundary.</value>
   </data>
   <data name="RemoteProviderReadTooLarge" xml:space="preserve">
     <value>The requested read exceeds the provider's bounded-read limit.</value>
@@ -1951,43 +1951,43 @@
     <value>The remote server returned an unsafe recursive-delete name.</value>
   </data>
   <data name="RemoteProviderRenameIntoDescendant" xml:space="preserve">
-    <value>A remote entry cannot be renamed into its own descendant.</value>
+    <value>A remote entry can't be renamed into its own descendant.</value>
   </data>
   <data name="RemoteProviderRenameLink" xml:space="preserve">
-    <value>A symbolic link cannot be renamed through this provider.</value>
+    <value>A symbolic link can't be renamed through this provider.</value>
   </data>
   <data name="RemoteProviderRenameOverFolder" xml:space="preserve">
-    <value>A remote folder cannot be replaced by rename.</value>
+    <value>A remote folder can't be replaced by a rename.</value>
   </data>
   <data name="RemoteProviderRenameOverLink" xml:space="preserve">
-    <value>A symbolic link cannot be replaced by rename.</value>
+    <value>A symbolic link can't be replaced by a rename.</value>
   </data>
   <data name="RemoteProviderRenameOverSpecial" xml:space="preserve">
-    <value>A special remote entry cannot be replaced by rename.</value>
+    <value>A special remote entry can't be replaced by a rename.</value>
   </data>
   <data name="RemoteProviderRenameSame" xml:space="preserve">
     <value>The remote rename source and destination may identify the same entry.</value>
   </data>
   <data name="RemoteProviderRenameSpecial" xml:space="preserve">
-    <value>A special remote entry cannot be renamed through this provider.</value>
+    <value>A special remote entry can't be renamed through this provider.</value>
   </data>
   <data name="RemoteProviderRenamedEntryMissing" xml:space="preserve">
-    <value>The remote server did not expose the renamed entry.</value>
+    <value>The remote server didn't expose the renamed entry.</value>
   </data>
   <data name="RemoteProviderRootCreate" xml:space="preserve">
-    <value>The configured remote root cannot be created or replaced.</value>
+    <value>The configured remote root can't be created or replaced.</value>
   </data>
   <data name="RemoteProviderRootDelete" xml:space="preserve">
-    <value>The configured remote root cannot be deleted.</value>
+    <value>The configured remote root can't be deleted.</value>
   </data>
   <data name="RemoteProviderRootMissing" xml:space="preserve">
-    <value>The configured remote root was not found.</value>
+    <value>The configured remote root wasn't found.</value>
   </data>
   <data name="RemoteProviderRootRename" xml:space="preserve">
-    <value>The configured remote root cannot be renamed or replaced.</value>
+    <value>The configured remote root can't be renamed or replaced.</value>
   </data>
   <data name="RemoteProviderRootReplaceFile" xml:space="preserve">
-    <value>The configured remote root cannot be replaced with a file.</value>
+    <value>The configured remote root can't be replaced with a file.</value>
   </data>
   <data name="RemoteProviderSnapshotLimit" xml:space="preserve">
     <value>The remote folder exceeds the bounded snapshot limit of {entries} entries or {bytes} UTF-8 name bytes.</value>
@@ -1997,29 +1997,29 @@
     <value>The remote source changed before the destination could be committed.</value>
   </data>
   <data name="RemoteProviderSourceNotFound" xml:space="preserve">
-    <value>The remote source was not found.</value>
+    <value>The remote source wasn't found.</value>
   </data>
   <data name="RemoteProviderSourceNotReadable" xml:space="preserve">
-    <value>The source stream is not readable.</value>
+    <value>The source stream isn't readable.</value>
   </data>
   <data name="RemoteProviderStreamEnded" xml:space="preserve">
     <value>The {protocol} stream ended before the declared byte count.</value>
     <comment>protocol: the file protocol, such as SFTP, FTP or SMB.</comment>
   </data>
   <data name="RemoteProviderTransferOverLink" xml:space="preserve">
-    <value>A symbolic link cannot be replaced by transfer.</value>
+    <value>A symbolic link can't be replaced by a transfer.</value>
   </data>
   <data name="RemoteProviderTransferOverLinkStream" xml:space="preserve">
-    <value>A symbolic link cannot be replaced by a transfer.</value>
+    <value>A symbolic link can't be replaced by a transfer.</value>
   </data>
   <data name="RemoteProviderTransferOverSpecial" xml:space="preserve">
-    <value>A special remote entry cannot be replaced by transfer.</value>
+    <value>A special remote entry can't be replaced by a transfer.</value>
   </data>
   <data name="RemoteProviderTransferOverSpecialStream" xml:space="preserve">
-    <value>A special remote entry cannot be replaced by a transfer.</value>
+    <value>A special remote entry can't be replaced by a transfer.</value>
   </data>
   <data name="RemoteProviderTransferRoot" xml:space="preserve">
-    <value>The configured remote root cannot be transferred or replaced.</value>
+    <value>The configured remote root can't be transferred or replaced.</value>
   </data>
   <data name="RemoteProviderTransferSame" xml:space="preserve">
     <value>The remote transfer source and destination must be different paths.</value>
@@ -2047,10 +2047,10 @@
     <value>A versioned destination requires the same version-match precondition.</value>
   </data>
   <data name="RemoteProviderWriteOverLink" xml:space="preserve">
-    <value>A symbolic link cannot be replaced through a write.</value>
+    <value>A symbolic link can't be replaced through a write.</value>
   </data>
   <data name="RemoteProviderWriteOverSpecial" xml:space="preserve">
-    <value>A special remote entry cannot be replaced through a write.</value>
+    <value>A special remote entry can't be replaced through a write.</value>
   </data>
   <data name="RemoteRootRequired" xml:space="preserve">
     <value>Remote root is required.</value>
@@ -2170,7 +2170,7 @@
     <value>Retry reading this location</value>
   </data>
   <data name="S3ProviderBucketRoot" xml:space="preserve">
-    <value>The S3 bucket root is not an object.</value>
+    <value>The S3 bucket root isn't an object.</value>
   </data>
   <data name="S3ProviderCanceled" xml:space="preserve">
     <value>The S3 operation was canceled.</value>
@@ -2197,22 +2197,22 @@
     <value>An S3 object key must contain between 1 and 1,024 UTF-8 bytes.</value>
   </data>
   <data name="S3ProviderKeyNotPrefix" xml:space="preserve">
-    <value>An exact S3 object key is not a navigable prefix.</value>
+    <value>An exact S3 object key isn't a navigable prefix.</value>
   </data>
   <data name="S3ProviderNoFolders" xml:space="preserve">
     <value>S3 buckets don't support creating folders.</value>
   </data>
   <data name="S3ProviderNoMove" xml:space="preserve">
-    <value>S3 move is not claimed because copy-then-delete can commit only one side.</value>
+    <value>S3 doesn't support direct moves because copy-then-delete can complete only one side.</value>
   </data>
   <data name="S3ProviderNoPrefixCopy" xml:space="preserve">
-    <value>S3 prefix copies are not supported by the object transfer contract.</value>
+    <value>Copying S3 prefixes isn't supported.</value>
   </data>
   <data name="S3ProviderNoPrefixDelete" xml:space="preserve">
     <value>Deleting an S3 prefix would require an unbounded multi-object operation.</value>
   </data>
   <data name="S3ProviderNoRename" xml:space="preserve">
-    <value>Portable S3 rename semantics are not available across S3-compatible services.</value>
+    <value>Portable S3 renames aren't available across S3-compatible services.</value>
   </data>
   <data name="S3ProviderObjectChanged" xml:space="preserve">
     <value>The S3 object changed before its requested range was read.</value>
@@ -2224,7 +2224,7 @@
     <value>The requested S3 list page is too large.</value>
   </data>
   <data name="S3ProviderPrefixEmpty" xml:space="preserve">
-    <value>The S3 prefix does not contain any objects.</value>
+    <value>The S3 prefix doesn't contain any objects.</value>
   </data>
   <data name="S3ProviderPrefixVersionInvalid" xml:space="preserve">
     <value>The S3 prefix location version is invalid.</value>
@@ -2236,7 +2236,7 @@
     <value>The requested read offset is beyond the end of the S3 object.</value>
   </data>
   <data name="S3ProviderReadPrefix" xml:space="preserve">
-    <value>An S3 prefix cannot be read as an object.</value>
+    <value>An S3 prefix can't be read as an object.</value>
   </data>
   <data name="S3ProviderReadTooLarge" xml:space="preserve">
     <value>The requested read exceeds the provider's bounded-read limit.</value>
@@ -2254,7 +2254,7 @@
     <value>The S3 service truncated a list response without a continuation token.</value>
   </data>
   <data name="S3ProviderUploadIncomplete" xml:space="preserve">
-    <value>The S3 transport did not consume the declared object content.</value>
+    <value>The S3 transport didn't consume the declared object content.</value>
   </data>
   <data name="S3ProviderVersionStale" xml:space="preserve">
     <value>The requested S3 object version is stale.</value>
@@ -2324,7 +2324,7 @@
     <value>The SFTP connection failed.</value>
   </data>
   <data name="SftpSessionCredentialUnresolved" xml:space="preserve">
-    <value>The SFTP credential could not be resolved.</value>
+    <value>Couldn't resolve the SFTP credential.</value>
   </data>
   <data name="SftpSessionDenied" xml:space="preserve">
     <value>The SFTP server denied the operation.</value>
@@ -2336,7 +2336,7 @@
     <value>The trusted SSH host-key store is unavailable or malformed.</value>
   </data>
   <data name="SftpSessionHostKeyUntrusted" xml:space="preserve">
-    <value>The SFTP server host key is not trusted. Review the SFTP provider before reconnecting.</value>
+    <value>The SFTP server host key isn't trusted. Review the SFTP provider before reconnecting.</value>
   </data>
   <data name="SftpSessionIsFolder" xml:space="preserve">
     <value>That item is a folder.</value>
@@ -2351,7 +2351,7 @@
     <value>That item isn't a folder.</value>
   </data>
   <data name="SftpSessionPathNotFound" xml:space="preserve">
-    <value>The SFTP path was not found.</value>
+    <value>The SFTP path wasn't found.</value>
   </data>
   <data name="SftpSessionRejected" xml:space="preserve">
     <value>The SFTP server rejected the operation.</value>
@@ -2366,7 +2366,7 @@
     <value>The folder has too many items for Asura to check.</value>
   </data>
   <data name="SftpSessionUnsupported" xml:space="preserve">
-    <value>The SFTP server does not support the operation.</value>
+    <value>The SFTP server doesn't support the operation.</value>
   </data>
   <data name="SftpSessionUsernameRequired" xml:space="preserve">
     <value>The SSH profile requires an explicit username for SFTP.</value>
@@ -2430,7 +2430,7 @@
     <value>The SMB server returned unsupported metadata.</value>
   </data>
   <data name="SmbSessionUnsupportedName" xml:space="preserve">
-    <value>The SMB path contains a name unsupported by the portable provider boundary.</value>
+    <value>The SMB path contains a name that isn't supported.</value>
   </data>
   <data name="SmbShareRequired" xml:space="preserve">
     <value>SMB share is required.</value>
@@ -2475,19 +2475,19 @@
     <value>The system SSH agent is unavailable.</value>
   </data>
   <data name="SshBridgeAuthenticationFailed" xml:space="preserve">
-    <value>The shared connection transport could not authenticate this SSH connection.</value>
+    <value>The shared connection transport couldn't authenticate this SSH connection.</value>
   </data>
   <data name="SshBridgeHostKeyChanged" xml:space="preserve">
     <value>The SSH server host key changed.</value>
   </data>
   <data name="SshBridgeHostKeyUntrusted" xml:space="preserve">
-    <value>The SSH server host key is not trusted.</value>
+    <value>The SSH server host key isn't trusted.</value>
   </data>
   <data name="SshBridgeUnavailable" xml:space="preserve">
     <value>The shared SSH connection transport is unavailable.</value>
   </data>
   <data name="SshBridgeUnreachable" xml:space="preserve">
-    <value>The shared connection transport could not reach the SSH server.</value>
+    <value>The shared connection transport couldn't reach the SSH server.</value>
   </data>
   <data name="TestingLocation" xml:space="preserve">
     <value>Testing file location</value>
@@ -2558,7 +2558,7 @@
     <comment>percent is the progress, such as 42%</comment>
   </data>
   <data name="TransferQueueAlreadyFinished" xml:space="preserve">
-    <value>This transfer has already reached a terminal state.</value>
+    <value>This transfer has already finished.</value>
   </data>
   <data name="TransferQueueCanceled" xml:space="preserve">
     <value>The transfer was canceled.</value>
@@ -2576,16 +2576,16 @@
     <value>Asura can't transfer files between these two locations.</value>
   </data>
   <data name="TransferQueueIntoDescendant" xml:space="preserve">
-    <value>A folder cannot be transferred into one of its descendants.</value>
+    <value>A folder can't be transferred into one of its own subfolders.</value>
   </data>
   <data name="TransferQueueKeepBothExhausted" xml:space="preserve">
-    <value>No available keep-both name could be reserved.</value>
+    <value>Couldn't find an available name to keep both items.</value>
   </data>
   <data name="TransferQueueKeepBothUnavailable" xml:space="preserve">
-    <value>This destination shape cannot generate a safe keep-both name.</value>
+    <value>This destination can't generate a safe name to keep both items.</value>
   </data>
   <data name="TransferQueueNameless" xml:space="preserve">
-    <value>A listed child does not expose a transferable name.</value>
+    <value>An item in this folder doesn't have a transferable name.</value>
   </data>
   <data name="TransferQueueNoLongerActive" xml:space="preserve">
     <value>The requested transfer is no longer active.</value>
@@ -2612,10 +2612,10 @@
     <value>The source stream failed before the transfer completed.</value>
   </data>
   <data name="TransferQueueSourceFolderNotDeleted" xml:space="preserve">
-    <value>The destination was written, but the source folder could not be deleted safely.</value>
+    <value>The destination was written, but the source folder couldn't be deleted safely.</value>
   </data>
   <data name="TransferQueueSourceNotDeleted" xml:space="preserve">
-    <value>The destination was written, but the source could not be deleted safely.</value>
+    <value>The destination was written, but the source couldn't be deleted safely.</value>
   </data>
   <data name="TransferQueueSpecialEntries" xml:space="preserve">
     <value>Folder transfer supports regular files and folders only.</value>
@@ -2726,7 +2726,7 @@
     <value>{count, plural, one {# transfer failed} other {# transfers failed}}</value>
   </data>
   <data name="TrashFolderAction" xml:space="preserve">
-    <value>Make the Trash folder yours and private to you, then try again. It is usually in .local/share in your home folder.</value>
+    <value>Make the Trash folder yours and private to you, then try again. It's usually in .local/share in your home folder.</value>
   </data>
   <data name="TrashLostItem" xml:space="preserve">
     <value>The Trash didn't say where “{name}” went.</value>
@@ -2797,13 +2797,13 @@
     <value>The WebDAV operation was canceled.</value>
   </data>
   <data name="WebDavProviderCollectionMissing" xml:space="preserve">
-    <value>The WebDAV collection required by the precondition does not exist.</value>
+    <value>The WebDAV collection required by the precondition doesn't exist.</value>
   </data>
   <data name="WebDavProviderCollectionVersionMismatch" xml:space="preserve">
-    <value>The existing WebDAV collection does not match the requested version.</value>
+    <value>The existing WebDAV collection doesn't match the requested version.</value>
   </data>
   <data name="WebDavProviderCollectionVersionMissing" xml:space="preserve">
-    <value>The WebDAV collection version cannot match because it does not exist.</value>
+    <value>The WebDAV collection version can't match because it doesn't exist.</value>
   </data>
   <data name="WebDavProviderCollectionVersionStale" xml:space="preserve">
     <value>The requested WebDAV collection version is stale.</value>
@@ -2827,22 +2827,22 @@
     <value>A WebDAV property response omitted its href.</value>
   </data>
   <data name="WebDavProviderNoRecursiveTransfer" xml:space="preserve">
-    <value>WebDAV transfer does not claim recursive collection COPY or MOVE.</value>
+    <value>WebDAV transfers don't support recursive collection COPY or MOVE.</value>
   </data>
   <data name="WebDavProviderNoSelfDescription" xml:space="preserve">
-    <value>The WebDAV collection did not describe itself.</value>
+    <value>The WebDAV collection didn't describe itself.</value>
   </data>
   <data name="WebDavProviderNoShallowDelete" xml:space="preserve">
     <value>RFC 4918 DELETE is recursive for collections; a race-free shallow delete is unavailable.</value>
   </data>
   <data name="WebDavProviderNoStrongETag" xml:space="preserve">
-    <value>The WebDAV resource did not provide a strong ETag required for safe mutations.</value>
+    <value>The WebDAV resource didn't provide a strong ETag required for safe mutations.</value>
   </data>
   <data name="WebDavProviderNonCollectionExists" xml:space="preserve">
     <value>A non-collection resource already exists at the WebDAV destination.</value>
   </data>
   <data name="WebDavProviderNotCollection" xml:space="preserve">
-    <value>The WebDAV location is not a collection.</value>
+    <value>The WebDAV location isn't a collection.</value>
   </data>
   <data name="WebDavProviderOtherLocation" xml:space="preserve">
     <value>The location belongs to another WebDAV profile or authority.</value>
@@ -2860,7 +2860,7 @@
     <value>The WebDAV server returned a partial response for a different byte range.</value>
   </data>
   <data name="WebDavProviderReadCollection" xml:space="preserve">
-    <value>A WebDAV collection cannot be read as a file.</value>
+    <value>A WebDAV collection can't be read as a file.</value>
   </data>
   <data name="WebDavProviderReadOffset" xml:space="preserve">
     <value>The requested offset is beyond the end of the WebDAV resource.</value>
@@ -2881,7 +2881,7 @@
     <value>The WebDAV resource changed before its requested range was read.</value>
   </data>
   <data name="WebDavProviderResourceMissing" xml:space="preserve">
-    <value>The WebDAV resource was not found in its property response.</value>
+    <value>The WebDAV resource wasn't found in its property response.</value>
   </data>
   <data name="WebDavProviderResourceVersionStale" xml:space="preserve">
     <value>The requested WebDAV resource version is stale.</value>
@@ -2896,19 +2896,19 @@
     <value>The WebDAV property response contains too many entries.</value>
   </data>
   <data name="WebDavProviderRootCreate" xml:space="preserve">
-    <value>The WebDAV provider root cannot be created or replaced.</value>
+    <value>The WebDAV provider root can't be created or replaced.</value>
   </data>
   <data name="WebDavProviderRootDelete" xml:space="preserve">
-    <value>The WebDAV provider root cannot be deleted.</value>
+    <value>The WebDAV provider root can't be deleted.</value>
   </data>
   <data name="WebDavProviderRootRename" xml:space="preserve">
-    <value>The WebDAV provider root cannot be renamed or replaced.</value>
+    <value>The WebDAV provider root can't be renamed or replaced.</value>
   </data>
   <data name="WebDavProviderRootReplaceFile" xml:space="preserve">
-    <value>The WebDAV provider root cannot be replaced with a file.</value>
+    <value>The WebDAV provider root can't be replaced with a file.</value>
   </data>
   <data name="WebDavProviderRootTransfer" xml:space="preserve">
-    <value>The WebDAV provider root cannot be transferred or replaced.</value>
+    <value>The WebDAV provider root can't be transferred or replaced.</value>
   </data>
   <data name="WebDavProviderTooManyEntries" xml:space="preserve">
     <value>The WebDAV collection contains more than {count} bounded entries.</value>
@@ -2918,16 +2918,16 @@
     <value>The WebDAV transfer source and destination are identical.</value>
   </data>
   <data name="WebDavProviderUnencodablePath" xml:space="preserve">
-    <value>The WebDAV path contains text that cannot be encoded as a URI segment.</value>
+    <value>The WebDAV path contains text that can't be encoded as a URI segment.</value>
   </data>
   <data name="WebDavProviderUnreadableVersion" xml:space="preserve">
     <value>The WebDAV server sent a version tag Asura couldn't read. Refresh, then try again.</value>
   </data>
   <data name="WebDavProviderUnsafeName" xml:space="preserve">
-    <value>A WebDAV href contains a name that cannot be represented safely.</value>
+    <value>A WebDAV href contains a name that can't be represented safely.</value>
   </data>
   <data name="WebDavProviderUploadIncomplete" xml:space="preserve">
-    <value>The WebDAV transport did not consume the declared upload content.</value>
+    <value>The WebDAV transport didn't consume the declared upload content.</value>
   </data>
   <data name="WebDavUriAbsolute" xml:space="preserve">
     <value>WebDAV base URI must be an absolute URI.</value>

@@ -86,7 +86,7 @@ public sealed partial class GovernedAgentRuntimeTests
         var result = await fixture.Runtime.SendAsync(fixture.Prompt("Latest question"), CancellationToken.None);
 
         Assert.False(result.IsSuccess);
-        Assert.Contains("could not be compacted", result.Message, StringComparison.Ordinal);
+        Assert.Contains("Couldn't compact the conversation", result.Message, StringComparison.Ordinal);
         Assert.Contains("The AI-provider request timed out.", result.Message, StringComparison.Ordinal);
     }
 
@@ -104,7 +104,7 @@ public sealed partial class GovernedAgentRuntimeTests
 
         Assert.False(result.IsSuccess);
         Assert.Equal(
-            "The conversation could not be compacted. The AI-provider request timed out. Your conversation is unchanged.",
+            "Couldn't compact the conversation. The AI-provider request timed out. Your conversation is unchanged.",
             result.Message);
         Assert.Equal(result.Message, fixture.Runtime.Snapshot.Status);
     }
