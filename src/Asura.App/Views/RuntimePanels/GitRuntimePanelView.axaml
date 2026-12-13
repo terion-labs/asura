@@ -98,6 +98,11 @@
     <Style Selector="StackPanel#GitSidebarSections ToggleButton.SectionDisclosure">
       <Setter Property="MinHeight" Value="{DynamicResource ShellRowMinHeight}" />
     </Style>
+    <!-- A header wraps inside its disclosure in a narrow sidebar rather than
+         running under the add button beside it, as Remotes does in Russian. -->
+    <Style Selector="StackPanel#GitSidebarSections ToggleButton.SectionDisclosure TextBlock.Eyebrow">
+      <Setter Property="TextWrapping" Value="Wrap" />
+    </Style>
     <Style Selector="TextBox.GitRefFilter">
       <Setter Property="MinHeight" Value="{DynamicResource ShellRowMinHeight}" />
       <Setter Property="Padding" Value="{controls:Inset Horizontal=Sm}" />
@@ -730,7 +735,9 @@
                 <ListBoxItem AutomationProperties.Name="{x:Static v:GitText.PanelLocalChangesName}">
                   <Grid VerticalAlignment="Center" ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                     <icons:SymbolIcon VerticalAlignment="Center" Symbol="Edit" />
-                    <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{x:Static v:GitText.PanelLocalChangesLabel}" />
+                    <!-- Wraps rather than running under the count in a narrow
+                         sidebar, where a longer language's name for it does. -->
+                    <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{x:Static v:GitText.PanelLocalChangesLabel}" TextWrapping="Wrap" />
                     <Border Grid.Column="2" HorizontalAlignment="Right" Classes="GitCountBadge">
                       <TextBlock Text="{Binding UnstagedCount}" />
                     </Border>
@@ -1178,45 +1185,52 @@
                   Classes="PanelToolbar"
                   MinHeight="{DynamicResource ShellControlMinHeight}"
                   Padding="{controls:Inset Horizontal=Md, Vertical=Xs}">
-                <Grid VerticalAlignment="Center" ColumnDefinitions="Auto,Auto,*,Auto,Auto,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
+                <!-- The commands keep to the trailing edge and wrap to a second
+                     line, still trailing, when a longer language's Stage and
+                     Stage All no longer fit beside the heading; as a row of
+                     Auto columns they ran out of the band. -->
+                <Grid VerticalAlignment="Center" ColumnDefinitions="Auto,Auto,*" ColumnSpacing="{DynamicResource ShellSpaceXs}">
                   <TextBlock VerticalAlignment="Center" FontWeight="SemiBold" Text="{x:Static v:GitText.PanelUnstagedLabel}" />
                   <Border Grid.Column="1" Classes="GitCountBadge">
                     <TextBlock Text="{Binding UnstagedCount}" />
                   </Border>
-                  <Button
-                      Grid.Column="3"
-                      Classes="IconButton"
-                      Click="OnUnstagedViewToggleClick"
-                      ToolTip.Tip="{Binding UnstagedViewToggleLabel}"
-                      AutomationProperties.Name="{Binding UnstagedViewToggleLabel}">
-                    <Panel>
-                      <icons:SymbolIcon Symbol="Folder" FontSize="{DynamicResource ShellIconSizeSm}" IsVisible="{Binding !UnstagedViewIsTree}" />
-                      <icons:SymbolIcon Symbol="Navigation" FontSize="{DynamicResource ShellIconSizeSm}" IsVisible="{Binding UnstagedViewIsTree}" />
-                    </Panel>
-                  </Button>
-                  <Button
-                      Grid.Column="4"
-                      Classes="IconButton Danger"
-                      Click="OnDiscardClick"
-                      IsEnabled="{Binding HasUnstagedSelection}"
-                      ToolTip.Tip="{x:Static v:GitText.PanelDiscardSelectedChangesTooltip}"
-                      AutomationProperties.Name="{x:Static v:GitText.PanelDiscardSelectedChangesName}">
-                    <icons:SymbolIcon Symbol="Delete" FontSize="{DynamicResource ShellIconSizeSm}" />
-                  </Button>
-                  <Button
-                      Grid.Column="5"
-                      Classes="SecondaryButton Dense"
-                      Command="{Binding StageCommand}"
-                      Content="{x:Static v:GitText.PanelStageButton}"
-                      ToolTip.Tip="{x:Static v:GitText.PanelStageSelectedChangesTooltip}"
-                      AutomationProperties.Name="{x:Static v:GitText.PanelStageSelectedChangesName}" />
-                  <Button
-                      Grid.Column="6"
-                      Classes="SecondaryButton Dense"
-                      Command="{Binding StageAllCommand}"
-                      Content="{x:Static v:GitText.PanelStageAllButton}"
-                      ToolTip.Tip="{x:Static v:GitText.PanelStageEveryUnstagedChangeTooltip}"
-                      AutomationProperties.Name="{x:Static v:GitText.PanelStageAllName}" />
+                  <WrapPanel
+                      Grid.Column="2"
+                      VerticalAlignment="Center"
+                      ItemsAlignment="End"
+                      ItemSpacing="{DynamicResource ShellSpaceXs}"
+                      LineSpacing="{DynamicResource ShellSpaceXs}">
+                    <Button
+                        Classes="IconButton"
+                        Click="OnUnstagedViewToggleClick"
+                        ToolTip.Tip="{Binding UnstagedViewToggleLabel}"
+                        AutomationProperties.Name="{Binding UnstagedViewToggleLabel}">
+                      <Panel>
+                        <icons:SymbolIcon Symbol="Folder" FontSize="{DynamicResource ShellIconSizeSm}" IsVisible="{Binding !UnstagedViewIsTree}" />
+                        <icons:SymbolIcon Symbol="Navigation" FontSize="{DynamicResource ShellIconSizeSm}" IsVisible="{Binding UnstagedViewIsTree}" />
+                      </Panel>
+                    </Button>
+                    <Button
+                        Classes="IconButton Danger"
+                        Click="OnDiscardClick"
+                        IsEnabled="{Binding HasUnstagedSelection}"
+                        ToolTip.Tip="{x:Static v:GitText.PanelDiscardSelectedChangesTooltip}"
+                        AutomationProperties.Name="{x:Static v:GitText.PanelDiscardSelectedChangesName}">
+                      <icons:SymbolIcon Symbol="Delete" FontSize="{DynamicResource ShellIconSizeSm}" />
+                    </Button>
+                    <Button
+                        Classes="SecondaryButton Dense"
+                        Command="{Binding StageCommand}"
+                        Content="{x:Static v:GitText.PanelStageButton}"
+                        ToolTip.Tip="{x:Static v:GitText.PanelStageSelectedChangesTooltip}"
+                        AutomationProperties.Name="{x:Static v:GitText.PanelStageSelectedChangesName}" />
+                    <Button
+                        Classes="SecondaryButton Dense"
+                        Command="{Binding StageAllCommand}"
+                        Content="{x:Static v:GitText.PanelStageAllButton}"
+                        ToolTip.Tip="{x:Static v:GitText.PanelStageEveryUnstagedChangeTooltip}"
+                        AutomationProperties.Name="{x:Static v:GitText.PanelStageAllName}" />
+                  </WrapPanel>
                 </Grid>
               </Border>
               <ListBox
@@ -1342,36 +1356,42 @@
                   Classes="PanelToolbar"
                   MinHeight="{DynamicResource ShellControlMinHeight}"
                   Padding="{controls:Inset Horizontal=Md, Vertical=Xs}">
-                <Grid VerticalAlignment="Center" ColumnDefinitions="Auto,Auto,*,Auto,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
+                <!-- Wraps its commands to a trailing second line as the band
+                     above does. -->
+                <Grid VerticalAlignment="Center" ColumnDefinitions="Auto,Auto,*" ColumnSpacing="{DynamicResource ShellSpaceXs}">
                   <TextBlock VerticalAlignment="Center" FontWeight="SemiBold" Text="{x:Static v:GitText.PanelStagedLabel}" />
                   <Border Grid.Column="1" Classes="GitCountBadge">
                     <TextBlock Text="{Binding StagedCount}" />
                   </Border>
-                  <Button
-                      Grid.Column="3"
-                      Classes="IconButton"
-                      Click="OnStagedViewToggleClick"
-                      ToolTip.Tip="{Binding StagedViewToggleLabel}"
-                      AutomationProperties.Name="{Binding StagedViewToggleLabel}">
-                    <Panel>
-                      <icons:SymbolIcon Symbol="Folder" FontSize="{DynamicResource ShellIconSizeSm}" IsVisible="{Binding !StagedViewIsTree}" />
-                      <icons:SymbolIcon Symbol="Navigation" FontSize="{DynamicResource ShellIconSizeSm}" IsVisible="{Binding StagedViewIsTree}" />
-                    </Panel>
-                  </Button>
-                  <Button
-                      Grid.Column="4"
-                      Classes="SecondaryButton Dense"
-                      Command="{Binding UnstageCommand}"
-                      Content="{x:Static v:GitText.PanelUnstageButton}"
-                      ToolTip.Tip="{x:Static v:GitText.PanelUnstageSelectedChangesTooltip}"
-                      AutomationProperties.Name="{x:Static v:GitText.PanelUnstageSelectedChangesName}" />
-                  <Button
-                      Grid.Column="5"
-                      Classes="SecondaryButton Dense"
-                      Command="{Binding UnstageAllCommand}"
-                      Content="{x:Static v:GitText.PanelUnstageAllButton}"
-                      ToolTip.Tip="{x:Static v:GitText.PanelUnstageEveryStagedChangeTooltip}"
-                      AutomationProperties.Name="{x:Static v:GitText.PanelUnstageAllName}" />
+                  <WrapPanel
+                      Grid.Column="2"
+                      VerticalAlignment="Center"
+                      ItemsAlignment="End"
+                      ItemSpacing="{DynamicResource ShellSpaceXs}"
+                      LineSpacing="{DynamicResource ShellSpaceXs}">
+                    <Button
+                        Classes="IconButton"
+                        Click="OnStagedViewToggleClick"
+                        ToolTip.Tip="{Binding StagedViewToggleLabel}"
+                        AutomationProperties.Name="{Binding StagedViewToggleLabel}">
+                      <Panel>
+                        <icons:SymbolIcon Symbol="Folder" FontSize="{DynamicResource ShellIconSizeSm}" IsVisible="{Binding !StagedViewIsTree}" />
+                        <icons:SymbolIcon Symbol="Navigation" FontSize="{DynamicResource ShellIconSizeSm}" IsVisible="{Binding StagedViewIsTree}" />
+                      </Panel>
+                    </Button>
+                    <Button
+                        Classes="SecondaryButton Dense"
+                        Command="{Binding UnstageCommand}"
+                        Content="{x:Static v:GitText.PanelUnstageButton}"
+                        ToolTip.Tip="{x:Static v:GitText.PanelUnstageSelectedChangesTooltip}"
+                        AutomationProperties.Name="{x:Static v:GitText.PanelUnstageSelectedChangesName}" />
+                    <Button
+                        Classes="SecondaryButton Dense"
+                        Command="{Binding UnstageAllCommand}"
+                        Content="{x:Static v:GitText.PanelUnstageAllButton}"
+                        ToolTip.Tip="{x:Static v:GitText.PanelUnstageEveryStagedChangeTooltip}"
+                        AutomationProperties.Name="{x:Static v:GitText.PanelUnstageAllName}" />
+                  </WrapPanel>
                 </Grid>
               </Border>
               <ListBox

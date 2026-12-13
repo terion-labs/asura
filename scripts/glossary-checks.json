@@ -432,6 +432,106 @@
         "ru": ["выполнени\\w*\\s+агент\\w*"],
         "th": ["การทำงาน"]
       }
+    },
+    {
+      "term": "terminal",
+      "en_pattern": "\\bterminals?\\b",
+      "languages": {
+        "fi": ["terminaal\\w*"],
+        "tr": ["\\buçbirim\\w*"]
+      }
+    },
+    {
+      "term": "browser",
+      "en_pattern": "\\bbrowsers?\\b",
+      "languages": {
+        "id": ["\\bperamban\\w*"]
+      }
+    },
+    {
+      "term": "server",
+      "en_pattern": "\\bservers?\\b",
+      "languages": {
+        "hu": ["szerver\\w*"]
+      }
+    },
+    {
+      "term": "database",
+      "en_pattern": "\\bdatabases?\\b",
+      "languages": {
+        "id": ["\\bbasis\\s+data\\b"],
+        "ru": ["\\bБД\\b"]
+      }
+    },
+    {
+      "term": "history",
+      "en_pattern": "\\bhistor(?:y|ies)\\b",
+      "languages": {
+        "zh-Hant": ["紀錄"]
+      }
+    },
+    {
+      "term": "tool",
+      "en_pattern": "\\btools?\\b",
+      "en_exclude": "\\bsecret-tool\\b",
+      "languages": {
+        "de": ["werkzeug\\w*"],
+        "nl": ["\\bhulpmiddel\\w*", "hulpprogramma\\w*"]
+      }
+    },
+    {
+      "term": "conversation",
+      "en_pattern": "\\bconversations?\\b",
+      "en_exclude": "\\bchat\\b",
+      "languages": {
+        "de": ["konversation\\w*"],
+        "pl": ["konwersac\\w*"],
+        "ru": ["\\bбесед\\w*", "\\bпереписк\\w*"],
+        "tr": ["\\bsohbet\\w*", "\\bgörüşme\\w*"],
+        "th": ["บทสนทนา"],
+        "vi": ["hội\\s+thoại"]
+      }
+    },
+    {
+      "term": "window",
+      "en_pattern": "\\bwindow\\b|\\b(?-i:windows)\\b",
+      "en_exclude": "\\bYOLO\\b|\\bmin\\s+window\\b|\\bwindow\\s+system\\b|·\\s*Window\\b",
+      "languages": {
+        "ja": ["ウインドウ"],
+        "ko": ["윈도우"]
+      }
+    },
+    {
+      "term": "path",
+      "en_pattern": "\\bpaths?\\b",
+      "en_exclude": "\\broutes?\\b|\\bredirect\\w*|\\bpath-style\\b|/path\\b|\\bpath/|(?-i:\\bPATH\\b)",
+      "languages": {
+        "hu": ["útvonal\\w*"],
+        "nb": ["\\b\\w*sti(?:en|er|ene)?\\b"],
+        "th": ["เส้นทาง"]
+      }
+    },
+    {
+      "term": "resource",
+      "en_pattern": "\\bresources?\\b",
+      "languages": {
+        "cs": ["\\bprostřed(?:ek|ku|ky|ků|kům|kem|cích)\\b"]
+      }
+    },
+    {
+      "term": "authentication",
+      "en_pattern": "\\bauthentication\\b",
+      "languages": {
+        "cs": ["\\bověřování\\w*"],
+        "th": ["ตรวจสอบสิทธิ์"]
+      }
+    },
+    {
+      "term": "environment",
+      "en_pattern": "\\benvironments?\\b",
+      "languages": {
+        "ru": ["\\bокружени\\w*"]
+      }
     }
   ],
   "allowlist": [
@@ -458,7 +558,9 @@
       "file provider": "\\bfile\\s+providers?\\b",
       "AI provider": "\\bAI\\s+providers?\\b",
       "settings": "\\bsettings\\b",
-      "isolation": "\\bisolation\\b"
+      "isolation": "\\bisolation\\b",
+      "terminal": "(?<!Quick )\\bterminals?\\b",
+      "window": "\\bwindow\\b|\\b(?-i:windows)\\b"
     },
     "termExcludes": {
       "container": "\\bApple\\s+Container\\b",
@@ -497,7 +599,21 @@
       "uk:shortcut": "комбінац",
       "vi:run": "chay",
       "fr:AI provider": "fournisseur\\w*.*\\bia\\b",
-      "it:AI provider": "provider\\w*.*\\bia\\b"
+      "it:AI provider": "provider\\w*.*\\bia\\b",
+      "ro:database": "\\bbaz(?:a|e|ei|ele|elor)?\\s+de\\s+date\\b",
+      "ru:database": "\\bбаз(?:а|ы|е|у|ои|ах|ами|ам)?\\s+данных\\b",
+      "pl:database": "\\bbaz(?:a|y|ie|e|ach|ami|om)?\\s+danych\\b",
+      "uk:database": "\\bбаз(?:а|и|і|у|ою|ах|ами|ам)?\\s+даних\\b",
+      "ro:command": "\\bcom(?:anda|enzi|enzile|enzilor|enzii)\\b",
+      "cs:window": "\\bok(?:no|na|nu|nem|en|nech|nům|ny)\\b",
+      "pl:window": "\\bok(?:no|na|nie|nem|ien|nach|nom|nami)\\b",
+      "ro:window": "\\bfere(?:astra|strei|strele|strelor|stre)\\b",
+      "ru:window": "\\bок(?:но|на|не|ну|ном|он|нах|нам|нами)\\b",
+      "fi:network": "\\bverk(?:ko|o)\\w*",
+      "ru:network": "\\bсет(?:ь|и|ью|еи|ям|ями|ях|ев\\w+)\\b",
+      "fi:path": "pol(?:ku|un|ut|ussa|usta|ulla|ulta|ulle|kua|kuja|kujen|uissa|uista|uihin|kuun)",
+      "ru:path": "\\bпут(?:ь|и|ем|ям|ях|ями)\\b",
+      "el:resource": "\\bπορ(?:ος|ου|ο|οι|ων|ους)\\b"
     }
   }
 }

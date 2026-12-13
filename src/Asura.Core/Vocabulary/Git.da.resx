@@ -1641,7 +1641,7 @@ Remote: {remote}</value>
     <value>Åbn repository</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal i gang · {files}} Merge {Merge i gang · {files}} Rebase {Rebase i gang · {files}} CherryPick {CherryPick i gang · {files}} Revert {Revert i gang · {files}} other {Bisect i gang · {files}}}</value>
+    <value>{kind, select, Normal {Handling i gang · {files}} Merge {Merge i gang · {files}} Rebase {Rebase i gang · {files}} CherryPick {Cherry-pick i gang · {files}} Revert {Revert i gang · {files}} other {Bisect i gang · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Output fra Git-handling</value>

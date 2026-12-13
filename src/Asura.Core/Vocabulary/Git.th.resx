@@ -1638,7 +1638,7 @@
     <value>เปิดรีโพสิทอรี</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {กำลังดำเนินการ Normal · {files}} Merge {กำลังดำเนินการ Merge · {files}} Rebase {กำลังดำเนินการ Rebase · {files}} CherryPick {กำลังดำเนินการ CherryPick · {files}} Revert {กำลังดำเนินการ Revert · {files}} other {กำลังดำเนินการ Bisect · {files}}}</value>
+    <value>{kind, select, Normal {กำลังดำเนินการ · {files}} Merge {กำลังดำเนินการ Merge · {files}} Rebase {กำลังดำเนินการ Rebase · {files}} CherryPick {กำลังดำเนินการ Cherry-Pick · {files}} Revert {กำลังดำเนินการ Revert · {files}} other {กำลังดำเนินการ Bisect · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>ผลลัพธ์การทำงานของ Git</value>
@@ -2736,7 +2736,7 @@
     <value>พบทุกคำในพจนานุกรมนี้</value>
   </data>
   <data name="SpellingDictionaryMissing" xml:space="preserve">
-    <value>ไม่พบไฟล์ที่เส้นทางนี้ เลือกไฟล์ข้อความ UTF-8 ที่มีหนึ่งคำต่อบรรทัด</value>
+    <value>ไม่พบไฟล์ที่พาธนี้ เลือกไฟล์ข้อความ UTF-8 ที่มีหนึ่งคำต่อบรรทัด</value>
   </data>
   <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
     <value>เลือกพจนานุกรมตรวจตัวสะกด</value>
@@ -2882,7 +2882,7 @@
     <value>เปิด Submodule</value>
   </data>
   <data name="SubmodulePathField" xml:space="preserve">
-    <value>เส้นทาง Submodule</value>
+    <value>พาธ Submodule</value>
   </data>
   <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
     <value>รีวิชันที่บันทึกไว้: {revision}</value>
@@ -3134,7 +3134,7 @@
     <value>worktree ที่ถูกล็อกจะยังคงลงทะเบียนอยู่ แม้ว่าโฟลเดอร์จะอยู่ในไดรฟ์ที่ไม่ได้เชื่อมต่อก็ตาม</value>
   </data>
   <data name="WorktreePathField" xml:space="preserve">
-    <value>เส้นทาง Worktree</value>
+    <value>พาธ Worktree</value>
   </data>
   <data name="WorktreeRemoveAction" xml:space="preserve">
     <value>ลบ Worktree</value>

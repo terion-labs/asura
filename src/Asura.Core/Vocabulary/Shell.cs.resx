@@ -721,7 +721,7 @@
     <value>Zahodit změny v databázi?</value>
   </data>
   <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
-    <value>Importovaný poskytovatel AI byl vypnut a jeho vazba na API klíč nebo OAuth byla odpojena. Před jeho zapnutím zkontrolujte v Nastavení koncový bod, model, funkce a ověřování.</value>
+    <value>Importovaný poskytovatel AI byl vypnut a jeho vazba na API klíč nebo OAuth byla odpojena. Před jeho zapnutím zkontrolujte v Nastavení koncový bod, model, funkce a ověření.</value>
   </data>
   <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
     <value>Importované síťové nastavení aplikace bylo vypnuto. Před zapnutím zkontrolujte v Nastavení vybrané připojení a přihlašovací údaje.</value>
@@ -1075,7 +1075,7 @@
     <value>odkaz na uložené heslo {reference}</value>
   </data>
   <data name="DefinitionReviewAuthenticationUnknown" xml:space="preserve">
-    <value>neznámé ověřování</value>
+    <value>neznámé ověření</value>
   </data>
   <data name="DefinitionReviewBootsImage" xml:space="preserve">
     <value>Otevřením tohoto pracovního prostoru se spustí kód z tohoto obrazu.</value>
@@ -1099,13 +1099,13 @@ Otevřením tohoto pracovního prostoru nebo obrazovky se tato adresa automatick
   </data>
   <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
     <value>Cíl/možnosti: {target}
-Otevřením tohoto panelu se automaticky naváže připojení; integrované ověřování může použít oprávnění účtu v tomto počítači.</value>
+Otevřením tohoto panelu se automaticky naváže připojení; integrované ověření může použít oprávnění účtu v tomto počítači.</value>
   </data>
   <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
     <value>Automatické připojení k databázi — {owner} / {panel}</value>
   </data>
   <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
-    <value>Otevření databázového panelu může automaticky navázat připojení. Pokud je nakonfigurováno integrované ověřování, použije oprávnění účtu v tomto počítači.</value>
+    <value>Otevření databázového panelu může automaticky navázat připojení. Pokud je nakonfigurováno integrované ověření, použije oprávnění účtu v tomto počítači.</value>
   </data>
   <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
     <value>Databázové připojení — {name}</value>
@@ -1120,7 +1120,7 @@ Otevřením tohoto panelu se automaticky naváže připojení; integrované ově
     <value>Ovladač: {driver}</value>
   </data>
   <data name="DefinitionReviewEndpointLine" xml:space="preserve">
-    <value>Koncový bod: {endpoint}; ověřování: {authentication}</value>
+    <value>Koncový bod: {endpoint}; ověření: {authentication}</value>
   </data>
   <data name="DefinitionReviewEndpointLocal" xml:space="preserve">
     <value>Místní shell {shell}</value>
@@ -1132,7 +1132,7 @@ Otevřením tohoto panelu se automaticky naváže připojení; integrované ově
     <value>Obraz prostředí: {image}</value>
   </data>
   <data name="DefinitionReviewInlineSshEndpointLine" xml:space="preserve">
-    <value>Vnořený koncový bod SSH: {endpoint}; ověřování: {authentication}</value>
+    <value>Vnořený koncový bod SSH: {endpoint}; ověření: {authentication}</value>
   </data>
   <data name="DefinitionReviewIsolatedHeading" xml:space="preserve">
     <value>Izolovaný pracovní prostor — {name}</value>
@@ -1178,7 +1178,7 @@ Automaticky spouští:
     <value>Místní snímek obrazovky — {workspace} / {screen}</value>
   </data>
   <data name="DefinitionReviewSshEndpointLine" xml:space="preserve">
-    <value>Koncový bod SSH: {endpoint}; ověřování: {authentication}</value>
+    <value>Koncový bod SSH: {endpoint}; ověření: {authentication}</value>
   </data>
   <data name="DefinitionReviewSshRouteLine" xml:space="preserve">
     <value>Používá uloženou trasu SSH: {route}</value>
@@ -2675,7 +2675,7 @@ Automaticky spouští:
     <value>Připravovat změny, commitovat a procházet historii</value>
   </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
-    <value>Prostředky clusteru, manifesty a logy podů</value>
+    <value>Zdroje clusteru, manifesty a logy podů</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Procesy</value>

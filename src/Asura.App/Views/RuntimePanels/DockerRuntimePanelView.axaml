@@ -216,8 +216,13 @@
     <Style Selector="runtimePanels|DockerRuntimePanelView.narrowPanel Border.DockerFamilyRail">
       <Setter Property="IsVisible" Value="False" />
     </Style>
+    <!-- A floor rather than a fixed width: a language whose resource
+         names are longer ("Näköistiedostot") widens the rail instead of
+         running its name under the count. The ceiling keeps an engine
+         string from the daemon from claiming the panel. -->
     <Style Selector="Border.DockerFamilyRail">
-      <Setter Property="Width" Value="180" />
+      <Setter Property="MinWidth" Value="180" />
+      <Setter Property="MaxWidth" Value="240" />
     </Style>
     <Style Selector="Grid.DockerResourceColumn">
       <Setter Property="Width" Value="280" />
@@ -421,7 +426,7 @@
                         </Button>
                         <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceXs}">
                           <TextBlock Classes="Headline MiddleTruncated" Text="{Binding Name}" />
-                          <TextBlock Classes="Muted DockerStackSummary" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Summary}" />
+                          <TextBlock Classes="Muted DockerStackSummary" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Summary}" TextWrapping="Wrap" />
                         </StackPanel>
                         <StackPanel Grid.Column="2" HorizontalAlignment="Right" VerticalAlignment="Center" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}" IsVisible="{Binding HasLifecycleControls}">
                           <Grid Width="28" Height="28">
@@ -607,7 +612,10 @@
                   <ItemsControl.ItemTemplate>
                     <DataTemplate>
                       <Grid MinHeight="38" Margin="{controls:Inset Horizontal=Md}" ColumnDefinitions="120,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
-                        <TextBlock Margin="{controls:Inset Vertical=Xs}" VerticalAlignment="Center" Classes="Muted" LineHeight="{DynamicResource ShellLineHeight13}" Text="{Binding Name}" />
+                        <!-- The name wraps within its column: "Répertoire de travail"
+                             takes two lines and the row grows, rather than
+                             running under the value. -->
+                        <TextBlock Margin="{controls:Inset Vertical=Xs}" VerticalAlignment="Center" Classes="Muted" LineHeight="{DynamicResource ShellLineHeight13}" Text="{Binding Name}" TextWrapping="Wrap" />
                         <TextBlock Grid.Column="1" Margin="{controls:Inset Vertical=Xs}" HorizontalAlignment="Stretch" VerticalAlignment="Center" Classes="DockerPropertyValue" LineHeight="{DynamicResource ShellLineHeight13}" Text="{Binding Value}" TextAlignment="Right" TextWrapping="Wrap" />
                       </Grid>
                     </DataTemplate>

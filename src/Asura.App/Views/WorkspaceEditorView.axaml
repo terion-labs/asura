@@ -651,8 +651,12 @@
                                 <TextBox Text="{Binding StartupLocation, Mode=TwoWay}" PlaceholderText="{x:Static v:WorkspacesText.EditorStartupLocationWatermark}" />
                               </controls:LabeledField>
 
+                              <!-- Two even columns, as Title and Layout slot above
+                                   them: an Auto column measured the delivery
+                                   hint as one unwrapped line, took the card's
+                                   width for it and left the commands field none. -->
                               <Grid
-                                  ColumnDefinitions="*,Auto"
+                                  ColumnDefinitions="*,*"
                                   ColumnSpacing="{DynamicResource ShellSpaceMd}"
                                   IsVisible="{Binding IsTerminal}">
                                 <controls:LabeledField Label="{x:Static v:WorkspacesText.EditorStartupCommandsLabel}">
@@ -852,10 +856,13 @@
                 x:Name="NetworkSection"
                 Spacing="{DynamicResource ShellSpaceXl}"
                 IsVisible="{Binding IsNetworkSection}">
+              <!-- The control column is as wide as its control, as the AI
+                   tab's is: a 360-point column held "Use App Default" and
+                   "Custom" in English and squeezed both past their words in
+                   Spanish, Greek, Polish and Russian. -->
               <controls:SettingsGroup
                   Heading="{x:Static v:WorkspacesText.EditorNetworkTab}"
-                  Description="{x:Static v:WorkspacesText.EditorNetworkDescription}"
-                  ControlWidth="360">
+                  Description="{x:Static v:WorkspacesText.EditorNetworkDescription}">
                 <controls:SettingRow
                     Label="{x:Static v:WorkspacesText.EditorNetworkSettingsLabel}"
                     Description="{Binding NetworkModeSummary}">

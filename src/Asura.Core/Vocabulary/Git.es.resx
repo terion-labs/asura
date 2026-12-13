@@ -1640,7 +1640,7 @@ Remoto: {remote}</value>
     <value>Abrir repositorio</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal en curso · {files}} Merge {Merge en curso · {files}} Rebase {Rebase en curso · {files}} CherryPick {CherryPick en curso · {files}} Revert {Revert en curso · {files}} other {Bisect en curso · {files}}}</value>
+    <value>{kind, select, Normal {Operación en curso · {files}} Merge {Fusión en curso · {files}} Rebase {Rebase en curso · {files}} CherryPick {Cherry-pick en curso · {files}} Revert {Reversión en curso · {files}} other {Bisect en curso · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Salida de la operación de Git</value>

@@ -544,10 +544,10 @@
     <value>Generelt</value>
   </data>
   <data name="EditorGuestPathAccessibleName" xml:space="preserve">
-    <value>Sti inne i miljøet</value>
+    <value>Bane inne i miljøet</value>
   </data>
   <data name="EditorGuestPathWatermark" xml:space="preserve">
-    <value>Sti inni, for eksempel /workspace</value>
+    <value>Bane inni, for eksempel /workspace</value>
   </data>
   <data name="EditorHostFolderAccessibleName" xml:space="preserve">
     <value>Vertsmappe</value>
@@ -820,7 +820,7 @@
     <value>Delte tilkoblinger</value>
   </data>
   <data name="EditorSharedFoldersDescription" xml:space="preserve">
-    <value>Bare disse mappene på denne datamaskinen er synlige inne i miljøet, hver på stien du angir. Lagring av endringer her starter et åpent arbeidsområde på nytt etter å ha spurt.</value>
+    <value>Bare disse mappene på denne datamaskinen er synlige inne i miljøet, hver på banen du angir. Lagring av endringer her starter et åpent arbeidsområde på nytt etter å ha spurt.</value>
   </data>
   <data name="EditorSharedFoldersLabel" xml:space="preserve">
     <value>Delte mapper</value>
@@ -2737,7 +2737,7 @@
     <value>Oppstartsplassering for {panel}</value>
   </data>
   <data name="ScreenEditorStartupLocationWatermark" xml:space="preserve">
-    <value>Arbeidsmappe, URL eller leverandørsti</value>
+    <value>Arbeidsmappe, URL eller leverandørbane</value>
   </data>
   <data name="ScreenEditorStatusAccessibleName" xml:space="preserve">
     <value>Status for redigering av lagret skjerm: {status}</value>
@@ -3040,13 +3040,13 @@
     <value>Et arbeidsområde kan ha høyst {count, plural, one {# vertsmontering} other {# vertsmonteringer}}.</value>
   </data>
   <data name="WorkspaceValidationMountGuestPath" xml:space="preserve">
-    <value>Hver vertsmontering trenger en absolutt gjestesti utenfor gjestens systemmapper.</value>
+    <value>Hver vertsmontering trenger en absolutt gjestebane utenfor gjestens systemmapper.</value>
   </data>
   <data name="WorkspaceValidationMountGuestPathDuplicate" xml:space="preserve">
-    <value>Mer enn én vertsmontering bruker gjestestien «{path}».</value>
+    <value>Mer enn én vertsmontering bruker gjestebanen «{path}».</value>
   </data>
   <data name="WorkspaceValidationMountHostPath" xml:space="preserve">
-    <value>Hver vertsmontering trenger en absolutt vertssti.</value>
+    <value>Hver vertsmontering trenger en absolutt vertsbane.</value>
   </data>
   <data name="WorkspaceValidationNameRequired" xml:space="preserve">
     <value>Et arbeidsområdenavn er påkrevd.</value>

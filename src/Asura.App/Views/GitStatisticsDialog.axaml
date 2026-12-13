@@ -2,7 +2,7 @@
   <!-- An inspector: consulted while working, so it opens beside the panel
        without blocking it and closes with ⌘W or Escape, like any window. -->
   <controls:DialogShell Title="{x:Static v:GitText.StatisticsRepositoryStatisticsTitle}" Scrolls="False" Subtitle="{x:Static v:GitText.StatisticsSubtitle}">
-    <Grid RowDefinitions="Auto,2*,Auto,*" RowSpacing="{DynamicResource ShellSpaceSm}">
+    <Grid Grid.IsSharedSizeScope="True" RowDefinitions="Auto,2*,Auto,*" RowSpacing="{DynamicResource ShellSpaceSm}">
       <TextBlock x:Name="Summary" />
       <Canvas x:Name="Treemap" Grid.Row="1" SizeChanged="OnTreemapSize" AutomationProperties.Name="{x:Static v:GitText.StatisticsRepositorySizeTreemapName}" />
       <!-- Contributors as a two-column table: the commit count right-aligned
@@ -11,15 +11,25 @@
            down the column and sit on the author's baseline; the data face's
            taller line box dropped them below it. Each row keeps a step
            above and below, as the list's other rows do, so two contributors
-           never read as one wrapped line. -->
-      <Grid Grid.Row="2" ColumnDefinitions="64,*" ColumnSpacing="{DynamicResource ShellSpaceMd}" Margin="{controls:Inset Horizontal=Sm}">
+           never read as one wrapped line. The count column is 64 wide and
+           grows, for the heading and every row together, when the heading
+           is a longer word in the language shown ("Commit sayısı"). -->
+      <Grid Grid.Row="2" ColumnSpacing="{DynamicResource ShellSpaceMd}" Margin="{controls:Inset Horizontal=Sm}">
+        <Grid.ColumnDefinitions>
+          <ColumnDefinition Width="Auto" MinWidth="64" SharedSizeGroup="GitStatisticsCommits" />
+          <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
         <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" TextAlignment="Right" Text="{x:Static v:GitText.StatisticsCommitsLabel}" />
         <TextBlock Grid.Column="1" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:GitText.StatisticsContributorLabel}" />
       </Grid>
       <ListBox x:Name="Contributors" Grid.Row="3" Classes="Rows" AutomationProperties.Name="{x:Static v:GitText.StatisticsContributorsByCommitCountName}">
         <ListBox.ItemTemplate>
           <DataTemplate x:DataType="views:GitContributorRow">
-            <Grid ColumnDefinitions="64,*" ColumnSpacing="{DynamicResource ShellSpaceMd}" Margin="{controls:Inset Vertical=Xs}" AutomationProperties.Name="{Binding AccessibleName}">
+            <Grid ColumnSpacing="{DynamicResource ShellSpaceMd}" Margin="{controls:Inset Vertical=Xs}" AutomationProperties.Name="{Binding AccessibleName}">
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" MinWidth="64" SharedSizeGroup="GitStatisticsCommits" />
+                <ColumnDefinition Width="*" />
+              </Grid.ColumnDefinitions>
               <TextBlock x:Name="CommitCount" TextAlignment="Right" FontFeatures="+tnum,+lnum" Text="{Binding CommitsText}" />
               <TextBlock Grid.Column="1" Text="{Binding Author}" TextTrimming="CharacterEllipsis" />
             </Grid>

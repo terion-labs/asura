@@ -2855,13 +2855,13 @@ Suorittaa automaattisesti:
     <value>WireGuard-määritys kohteesta {store}</value>
   </data>
   <data name="RunningInQuickTerminal" xml:space="preserve">
-    <value> pikaterminaalissa</value>
+    <value> pikapäätteessä</value>
   </data>
   <data name="RunningInWindows" xml:space="preserve">
     <value>{count, plural, one { # ikkunassa} other { # ikkunassa}}</value>
   </data>
   <data name="RunningInWindowsAndQuickTerminal" xml:space="preserve">
-    <value>{count, plural, one { # ikkunassa ja pikaterminaalissa} other { # ikkunassa ja pikaterminaalissa}}</value>
+    <value>{count, plural, one { # ikkunassa ja pikapäätteessä} other { # ikkunassa ja pikapäätteessä}}</value>
   </data>
   <data name="SaveChangesInvalidDetail" xml:space="preserve">
     <value>Näitä muutoksia ei voi vielä tallentaa: {problems}</value>
@@ -3083,7 +3083,7 @@ Suorittaa automaattisesti:
     <value>Välilehdet</value>
   </data>
   <data name="TerminalTranslucencyEnabled" xml:space="preserve">
-    <value>Anna ikkunan materiaalin kuultaa terminaalien läpi taustan peittävyydellä.</value>
+    <value>Anna ikkunan materiaalin kuultaa päätteiden läpi taustan peittävyydellä.</value>
   </data>
   <data name="TerminalTranslucencyHighContrast" xml:space="preserve">
     <value>Ei käytettävissä, kun Lisää kontrastia on käytössä.</value>

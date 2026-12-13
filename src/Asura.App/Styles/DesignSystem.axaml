@@ -894,6 +894,8 @@
 
     <ControlTheme x:Key="{x:Type controls:ListItem}" TargetType="controls:ListItem">
       <Setter Property="VerticalAlignment" Value="Center" />
+      <!-- Its title is its top edge. See the note on LabeledField. -->
+      <Setter Property="ClipToBounds" Value="False" />
       <Setter Property="Template">
         <ControlTemplate>
           <Grid
@@ -1124,6 +1126,11 @@
 
     <ControlTheme x:Key="{x:Type controls:LabeledField}" TargetType="controls:LabeledField">
       <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+      <!-- The label is the field's top edge, and a templated control clips
+           to its bounds unless told otherwise: the marks that stand above a
+           Thai or Vietnamese label's line lost their tops. Nothing in a
+           labeled field needs cutting off. -->
+      <Setter Property="ClipToBounds" Value="False" />
       <Setter Property="Template">
         <ControlTemplate>
           <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
@@ -1429,6 +1436,10 @@
          (SettingsStyles), where a plate without a heading stands only the
          gap between two plates. -->
     <ControlTheme x:Key="{x:Type controls:SettingsGroup}" TargetType="controls:SettingsGroup">
+      <!-- The heading is the group's top edge. A templated control clips to
+           its bounds, which cut the marks that stand above a Thai heading's
+           line; the plate clips its own rows. -->
+      <Setter Property="ClipToBounds" Value="False" />
       <!-- Rows draw their own hairline; anything else in the plate — a row
            of pictures, a disclosure, a notice — is parted from its
            neighbours by the panel, so the plate reads as one list. -->

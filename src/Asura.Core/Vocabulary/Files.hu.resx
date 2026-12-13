@@ -34,10 +34,10 @@
     <value>A kijelölt elem nevének másolása</value>
   </data>
   <data name="ActionCopyPath" xml:space="preserve">
-    <value>Útvonal másolása</value>
+    <value>Elérési út másolása</value>
   </data>
   <data name="ActionCopyPathDescription" xml:space="preserve">
-    <value>A kijelölt elem útvonalának másolása</value>
+    <value>A kijelölt elem elérési útjának másolása</value>
   </data>
   <data name="ActionCutDescription" xml:space="preserve">
     <value>A kijelölt elemek kivágása egy másik mappába való áthelyezéshez</value>
@@ -637,13 +637,13 @@
     <value>Az FTP-adapter hibát jelzett.</value>
   </data>
   <data name="FtpSessionAmbiguousRejection" xml:space="preserve">
-    <value>Az FTP-szerver nem egyértelmű okból elutasította a fájlműveletet.</value>
+    <value>Az FTP-kiszolgáló nem egyértelmű okból elutasította a fájlműveletet.</value>
   </data>
   <data name="FtpSessionAuthenticationFailed" xml:space="preserve">
     <value>Az FTP-hitelesítés sikertelen.</value>
   </data>
   <data name="FtpSessionAuthenticationRejected" xml:space="preserve">
-    <value>Az FTP-szerver elutasította a hitelesítést.</value>
+    <value>Az FTP-kiszolgáló elutasította a hitelesítést.</value>
   </data>
   <data name="FtpSessionCertificateRejected" xml:space="preserve">
     <value>Az FTPS-tanúsítvány elutasítva.</value>
@@ -664,19 +664,19 @@
     <value>Az FTP hálózati kapcsolat sikertelen.</value>
   </data>
   <data name="FtpSessionNoTls" xml:space="preserve">
-    <value>Az FTP-szerver nem hozta létre a szükséges TLS-átvitelt.</value>
+    <value>Az FTP-kiszolgáló nem hozta létre a szükséges TLS-átvitelt.</value>
   </data>
   <data name="FtpSessionPathNotFound" xml:space="preserve">
-    <value>Az FTP-útvonal nem található.</value>
+    <value>Az FTP elérési út nem található.</value>
   </data>
   <data name="FtpSessionRangeOffset" xml:space="preserve">
-    <value>Az FTP-szerver nem tudja hatékonyan teljesíteni a kért tartományeltolást.</value>
+    <value>Az FTP-kiszolgáló nem tudja hatékonyan teljesíteni a kért tartományeltolást.</value>
   </data>
   <data name="FtpSessionRejected" xml:space="preserve">
-    <value>Az FTP-szerver elutasította a műveletet.</value>
+    <value>Az FTP-kiszolgáló elutasította a műveletet.</value>
   </data>
   <data name="FtpSessionRemoveFolderRefused" xml:space="preserve">
-    <value>Az FTP-szerver megtagadta az üres mappa eltávolítását.</value>
+    <value>Az FTP-kiszolgáló megtagadta az üres mappa eltávolítását.</value>
   </data>
   <data name="FtpSessionScanLimit" xml:space="preserve">
     <value>Az FTP-mappa túllépi a korlátozott metaadat-beolvasási határértéket.</value>
@@ -685,16 +685,16 @@
     <value>Az FTP-adatfolyam sikertelen.</value>
   </data>
   <data name="FtpSessionTemporaryRejection" xml:space="preserve">
-    <value>Az FTP-szerver átmenetileg elutasította a műveletet.</value>
+    <value>Az FTP-kiszolgáló átmenetileg elutasította a műveletet.</value>
   </data>
   <data name="FtpSessionTimedOut" xml:space="preserve">
     <value>Az FTP-művelet időtúllépés miatt megszakadt.</value>
   </data>
   <data name="FtpSessionTlsModeUnsupported" xml:space="preserve">
-    <value>Az FTP-szerver nem támogatja a szükséges TLS-módot.</value>
+    <value>Az FTP-kiszolgáló nem támogatja a szükséges TLS-módot.</value>
   </data>
   <data name="FtpSessionUnsupported" xml:space="preserve">
-    <value>Az FTP-szerver nem támogatja ezt a műveletet.</value>
+    <value>Az FTP-kiszolgáló nem támogatja ezt a műveletet.</value>
   </data>
   <data name="HexBytesListName" xml:space="preserve">
     <value>Fájlbájtok</value>
@@ -721,7 +721,7 @@
     <value>Az SSH-állomáskulcs megváltozott</value>
   </data>
   <data name="HostKeyCheckFailed" xml:space="preserve">
-    <value>{detail} Az Asura nem tudta ellenőrizni a szerver állomáskulcsát. {reason}</value>
+    <value>{detail} Az Asura nem tudta ellenőrizni a kiszolgáló állomáskulcsát. {reason}</value>
   </data>
   <data name="HostKeyReviewCanceled" xml:space="preserve">
     <value>Az állomáskulcs nem kapott bizalmat, mert az ellenőrzést megszakították.</value>
@@ -736,7 +736,7 @@
     <value>Állomáskulcs megbízhatónak jelölve</value>
   </data>
   <data name="HostKeyTrustedDetail" xml:space="preserve">
-    <value>A szerver állomáskulcsa megbízható. A fájlhely újbóli tesztelése…</value>
+    <value>A kiszolgáló állomáskulcsa megbízható. A fájlhely újbóli tesztelése…</value>
   </data>
   <data name="HostKeyUnknownTitle" xml:space="preserve">
     <value>Ismeretlen SSH-állomáskulcs</value>
@@ -805,7 +805,7 @@
     <value>A hely nem érhető el</value>
   </data>
   <data name="IssueInvalidLocationAction" xml:space="preserve">
-    <value>Ellenőrizze az útvonalat, vagy lépjen fel a szülőmappába, és válassza ki ott az elemet.</value>
+    <value>Ellenőrizze az elérési utat, vagy lépjen fel a szülőmappába, és válassza ki ott az elemet.</value>
   </data>
   <data name="IssueInvalidName" xml:space="preserve">
     <value>A név nem engedélyezett</value>
@@ -1021,10 +1021,10 @@
     <value>A cél szülőeleme nem mappa.</value>
   </data>
   <data name="LocalProviderPathRequired" xml:space="preserve">
-    <value>A helyi fájlszolgáltató hierarchikus útvonalat igényel.</value>
+    <value>A helyi fájlszolgáltató hierarchikus elérési utat igényel.</value>
   </data>
   <data name="LocalProviderPathTooLong" xml:space="preserve">
-    <value>Az útvonal túl hosszú. Használjon rövidebb nevet vagy a gyökérhez közelebbi mappát.</value>
+    <value>Az elérési út túl hosszú. Használjon rövidebb nevet vagy a gyökérhez közelebbi mappát.</value>
   </data>
   <data name="LocalProviderPermissionBitsOnly" xml:space="preserve">
     <value>A helyi fájlrendszert az engedélybitjei írják le, nem pedig jogosultsági lista.</value>
@@ -2557,7 +2557,7 @@
     <value>A WebDAV-erőforrás létezik, de a törléshez az kellett volna, hogy ne létezzen.</value>
   </data>
   <data name="WebDavProviderHrefBasePath" xml:space="preserve">
-    <value>Egy WebDAV-válasz href értéke kilépett a beállított alapútvonalból.</value>
+    <value>Egy WebDAV-válasz href értéke kilépett a beállított alap elérési útból.</value>
   </data>
   <data name="WebDavProviderHrefOrigin" xml:space="preserve">
     <value>Egy WebDAV-válasz href értéke kilépett a beállított eredetből.</value>
@@ -2611,7 +2611,7 @@
     <value>A kért olvasás meghaladja a szolgáltató korlátozott olvasási határát.</value>
   </data>
   <data name="WebDavProviderRedirectBasePath" xml:space="preserve">
-    <value>A WebDAV-kérést a beállított alapútvonalán kívülre irányították át.</value>
+    <value>A WebDAV-kérést a beállított alap elérési útján kívülre irányították át.</value>
   </data>
   <data name="WebDavProviderRedirectOrigin" xml:space="preserve">
     <value>A WebDAV-kérést a beállított eredetén kívülre irányították át.</value>

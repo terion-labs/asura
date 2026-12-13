@@ -116,6 +116,10 @@ public sealed partial class App : Avalonia.Application
         // not pop one per tab.
         RestingToolTips.Install();
 
+        // A text block clips sideways only, so a mark that stands above its
+        // line box is drawn whole.
+        TextInkRoom.Install();
+
         // A dock splitter is laid out by its Width or Height, while its panel
         // reserves the current Thickness. Dock copies Thickness to the active
         // axis when the splitter joins a panel, but those values can drift in

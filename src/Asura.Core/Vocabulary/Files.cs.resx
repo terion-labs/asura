@@ -1531,7 +1531,7 @@
     <value>Poskytovatel SFTP odkazuje na nedostupný profil připojení nebo na profil, který není typu SSH.</value>
   </data>
   <data name="ProviderConfigSmbAuthentication" xml:space="preserve">
-    <value>Režim ověřování SMB je neplatný.</value>
+    <value>Režim ověření SMB je neplatný.</value>
   </data>
   <data name="ProviderDeferredCanceled" xml:space="preserve">
     <value>Operace poskytovatele byla zrušena.</value>
@@ -2554,7 +2554,7 @@
     <value>Pokračovací token WebDAV je pro tuto kolekci neplatný.</value>
   </data>
   <data name="WebDavProviderDeleteExists" xml:space="preserve">
-    <value>Prostředek WebDAV existuje, ale odstranění vyžadovalo, aby neexistoval.</value>
+    <value>Zdroj WebDAV existuje, ale odstranění vyžadovalo, aby neexistoval.</value>
   </data>
   <data name="WebDavProviderHrefBasePath" xml:space="preserve">
     <value>Odkaz href v odpovědi WebDAV směřoval mimo nakonfigurovanou základní cestu.</value>
@@ -2578,10 +2578,10 @@
     <value>Operace DELETE podle RFC 4918 je pro kolekce rekurzivní; mělké smazání bez souběhů není k dispozici.</value>
   </data>
   <data name="WebDavProviderNoStrongETag" xml:space="preserve">
-    <value>Prostředek WebDAV neposkytl silný ETag vyžadovaný pro bezpečné úpravy.</value>
+    <value>Zdroj WebDAV neposkytl silný ETag vyžadovaný pro bezpečné úpravy.</value>
   </data>
   <data name="WebDavProviderNonCollectionExists" xml:space="preserve">
-    <value>V cíli WebDAV již existuje prostředek, který není kolekcí.</value>
+    <value>V cíli WebDAV již existuje zdroj, který není kolekcí.</value>
   </data>
   <data name="WebDavProviderNotCollection" xml:space="preserve">
     <value>Umístění WebDAV není kolekce.</value>
@@ -2605,7 +2605,7 @@
     <value>Kolekci WebDAV nelze číst jako soubor.</value>
   </data>
   <data name="WebDavProviderReadOffset" xml:space="preserve">
-    <value>Požadovaný posun je za koncem prostředku WebDAV.</value>
+    <value>Požadovaný posun je za koncem zdroje WebDAV.</value>
   </data>
   <data name="WebDavProviderReadTooLarge" xml:space="preserve">
     <value>Požadované čtení překračuje limit omezeného čtení poskytovatele.</value>
@@ -2620,13 +2620,13 @@
     <value>Zdroj a cíl přejmenování WebDAV jsou totožné.</value>
   </data>
   <data name="WebDavProviderResourceChanged" xml:space="preserve">
-    <value>Prostředek WebDAV se změnil před načtením požadovaného rozsahu.</value>
+    <value>Zdroj WebDAV se změnil před načtením požadovaného rozsahu.</value>
   </data>
   <data name="WebDavProviderResourceMissing" xml:space="preserve">
-    <value>Prostředek WebDAV nebyl nalezen v odpovědi jeho vlastností.</value>
+    <value>Zdroj WebDAV nebyl nalezen v odpovědi jeho vlastností.</value>
   </data>
   <data name="WebDavProviderResourceVersionStale" xml:space="preserve">
-    <value>Požadovaná verze prostředku WebDAV je zastaralá.</value>
+    <value>Požadovaná verze zdroje WebDAV je zastaralá.</value>
   </data>
   <data name="WebDavProviderResponseEnded" xml:space="preserve">
     <value>Odpověď WebDAV skončila před přijetím všech požadovaných bajtů.</value>

@@ -1641,7 +1641,7 @@ Fjärrarkiv: {remote}</value>
     <value>Öppna arkiv</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal pågår · {files}} Merge {Merge pågår · {files}} Rebase {Rebase pågår · {files}} CherryPick {CherryPick pågår · {files}} Revert {Revert pågår · {files}} other {Bisect pågår · {files}}}</value>
+    <value>{kind, select, Normal {Åtgärd pågår · {files}} Merge {Sammanfogning pågår · {files}} Rebase {Rebase pågår · {files}} CherryPick {Cherry-pick pågår · {files}} Revert {Återkallning pågår · {files}} other {Bisect pågår · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Utdata från Git-åtgärd</value>

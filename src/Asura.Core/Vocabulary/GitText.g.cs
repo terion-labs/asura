@@ -1646,7 +1646,7 @@ public static partial class GitText
     /// <summary>Open Repository</summary>
     public static string OpenRepositoryPickerTitle => Catalog.Get(nameof(OpenRepositoryPickerTitle));
 
-    /// <summary>{kind, select, Normal {Normal in progress · {files}} Merge {Merge in progress · {files}} Rebase {Rebase in progress · {files}} CherryPick {CherryPick in progress · {files}} Revert {Revert in progress · {files}} other {Bisect in progress · {files}}}</summary>
+    /// <summary>{kind, select, Normal {Normal in progress · {files}} Merge {Merge in progress · {files}} Rebase {Rebase in progress · {files}} CherryPick {Cherry-pick in progress · {files}} Revert {Revert in progress · {files}} other {Bisect in progress · {files}}}</summary>
     public static string OperationInProgress(string kind, string files) => Catalog.Format(nameof(OperationInProgress), MessageArgument.Of(kind), MessageArgument.Of(files));
 
     /// <summary>Git operation output</summary>

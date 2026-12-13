@@ -406,12 +406,16 @@
                 <ItemsControl.ItemTemplate>
                   <DataTemplate x:DataType="vm:KubernetesNavigationGroup">
                     <StackPanel Margin="{controls:Inset Bottom=Xs}" IsVisible="{Binding HasVisibleItems}">
+                      <!-- The group's name wraps inside the navigator rather
+                           than running past its edge: "Benutzerdefinierte
+                           Ressourcen" is wider than the rail's default. -->
                       <ToggleButton
                           Margin="{controls:Inset Horizontal=Xs}"
                           Classes="SectionDisclosure"
-                          Content="{Binding Title}"
                           IsChecked="{Binding IsExpanded, Mode=TwoWay}"
-                          AutomationProperties.Name="{Binding Title}" />
+                          AutomationProperties.Name="{Binding Title}">
+                        <TextBlock Text="{Binding Title}" TextWrapping="Wrap" />
+                      </ToggleButton>
                       <ItemsControl IsVisible="{Binding IsOpen}" ItemsSource="{Binding Items}">
                         <ItemsControl.ItemTemplate>
                           <DataTemplate x:DataType="vm:KubernetesNavigationItem">
@@ -496,6 +500,7 @@
                         AutomationProperties.Name="{x:Static v:KubernetesText.NamespaceButtonName}">
                       <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                         <TextBlock
+                            x:Name="NamespaceSelectionLabel"
                             VerticalAlignment="Center"
                             Classes="MiddleTruncated"
                             Text="{Binding NamespaceSelection}" />

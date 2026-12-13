@@ -679,8 +679,10 @@
                        width, so the strip always fits and nothing is clipped
                        behind a scroll. One push-button style for the whole
                        strip: a filled Save beside a plain-text Delete read as
-                       three kinds of control. -->
-                  <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
+                       three kinds of control. The strip wraps rather than
+                       runs under the pager when a language's labels are
+                       longer than the room the pager leaves it. -->
+                  <WrapPanel VerticalAlignment="Center" Orientation="Horizontal" ItemSpacing="{DynamicResource ShellSpaceXs}" LineSpacing="{DynamicResource ShellSpaceXs}">
                     <Button
                         Classes="SecondaryButton Dense"
                         Click="OnAddRowClick"
@@ -729,7 +731,7 @@
                         <icons:SymbolIcon Classes="rowActionGlyph" Symbol="Save" FontSize="{DynamicResource ShellIconSizeSm}" />
                       </Panel>
                     </Button>
-                  </StackPanel>
+                  </WrapPanel>
 
                   <!-- Paging belongs at the edge: it is about the result set,
                        not about editing rows. The arrows sit together after

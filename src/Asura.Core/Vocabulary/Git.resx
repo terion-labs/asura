@@ -1865,8 +1865,8 @@ Remote: {remote}</value>
     <value>Open Repository</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal in progress · {files}} Merge {Merge in progress · {files}} Rebase {Rebase in progress · {files}} CherryPick {CherryPick in progress · {files}} Revert {Revert in progress · {files}} other {Bisect in progress · {files}}}</value>
-    <comment>{files} is a count such as “2 unresolved files”. The keys and the operation names inside the braces are Git operation identifiers shown as they are.</comment>
+    <value>{kind, select, Normal {Normal in progress · {files}} Merge {Merge in progress · {files}} Rebase {Rebase in progress · {files}} CherryPick {Cherry-pick in progress · {files}} Revert {Revert in progress · {files}} other {Bisect in progress · {files}}}</value>
+    <comment>{files} is a count such as “2 unresolved files”. The keys are fixed Git operations; translate the text in braces, naming each operation as the other Git messages do. Normal means no operation and is never shown.</comment>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Git operation output</value>

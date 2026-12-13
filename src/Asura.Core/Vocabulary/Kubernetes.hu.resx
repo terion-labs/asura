@@ -112,13 +112,13 @@
     <value>Csatlakozás Kubernetes-klaszterhez</value>
   </data>
   <data name="ConnectSettingsError" xml:space="preserve">
-    <value>Az Asura nem tud csatlakozni a kapcsolat Kubernetes-beállításaival. Szerkessze a kapcsolatot a kontextus, a hitelesítő adatok és a szerver ellenőrzéséhez, majd frissítsen.</value>
+    <value>Az Asura nem tud csatlakozni a kapcsolat Kubernetes-beállításaival. Szerkessze a kapcsolatot a kontextus, a hitelesítő adatok és a kiszolgáló ellenőrzéséhez, majd frissítsen.</value>
   </data>
   <data name="ConnectionFailedError" xml:space="preserve">
     <value>Az Asura nem érte el a klasztert. Ellenőrizze a munkaterület hálózati kapcsolatát és a klaszter címét, majd frissítsen.</value>
   </data>
   <data name="ConnectionFieldsInvalid" xml:space="preserve">
-    <value>Adjon meg nevet, kubeconfig-útvonalat, explicit kontextust és érvényes névteret.</value>
+    <value>Adjon meg nevet, kubeconfig elérési utat, explicit kontextust és érvényes névteret.</value>
   </data>
   <data name="ConnectionGone" xml:space="preserve">
     <value>Ez a Kubernetes-kapcsolat már nem létezik.</value>
@@ -154,7 +154,7 @@
     <value>Csomópont lezárása</value>
   </data>
   <data name="CordonReviewed" xml:space="preserve">
-    <value>{node} lezárása. A szerveroldali próbaüzem sikerült.</value>
+    <value>{node} lezárása. A kiszolgálóoldali próbaüzem sikerült.</value>
   </data>
   <data name="CpuHistoryName" xml:space="preserve">
     <value>A(z) {container} konténer CPU-előzményei az elmúlt órában</value>
@@ -280,7 +280,7 @@ Ujjlenyomat: {fingerprint}</value>
     <value>a kiürítést megszakították, vagy túllépte az időkorlátot</value>
   </data>
   <data name="DrainReasonConflict" xml:space="preserve">
-    <value>megváltozott a szerveren</value>
+    <value>megváltozott a kiszolgálón</value>
   </data>
   <data name="DrainReasonFinalCheck" xml:space="preserve">
     <value>a csomópont végső ellenőrzése nem tudott lefutni</value>
@@ -334,7 +334,7 @@ Ujjlenyomat: {fingerprint}</value>
     <value>Próbaüzem</value>
   </data>
   <data name="DryRunResultHeading" xml:space="preserve">
-    <value>Szerveroldali próbaüzem eredménye</value>
+    <value>Kiszolgálóoldali próbaüzem eredménye</value>
   </data>
   <data name="EmptyScopeBody" xml:space="preserve">
     <value>Válasszon másik névteret, vagy törölje a szűrőt.</value>
@@ -355,7 +355,7 @@ Ujjlenyomat: {fingerprint}</value>
     <value>A kapcsolat beállításai ellenőrzést igényelnek</value>
   </data>
   <data name="ErrorStatusConflict" xml:space="preserve">
-    <value>Megváltozott a szerveren</value>
+    <value>Megváltozott a kiszolgálón</value>
   </data>
   <data name="ErrorStatusConnectionFailed" xml:space="preserve">
     <value>Nem sikerült csatlakozni a klaszterhez</value>
@@ -418,7 +418,7 @@ Ujjlenyomat: {fingerprint}</value>
     <value>A konténer felhasználója nem tudja olvasni ezt a helyet.</value>
   </data>
   <data name="FilesCommandFailed" xml:space="preserve">
-    <value>A konténer fájlparancsa sikertelen. Ellenőrizze az útvonalat és a szükséges konténereszközöket.</value>
+    <value>A konténer fájlparancsa sikertelen. Ellenőrizze az elérési utat és a szükséges konténereszközöket.</value>
   </data>
   <data name="FilesExecUnavailable" xml:space="preserve">
     <value>Az Asura nem tudja olvasni ezt a konténert. Ellenőrizze, hogy a pod még létezik-e, van-e jogosultsága parancsok futtatására benne, és csatlakoztatva van-e a munkaterület.</value>
@@ -430,7 +430,7 @@ Ujjlenyomat: {fingerprint}</value>
     <value>A fájl helye vagy a válasz nem ehhez a konténerhez tartozik.</value>
   </data>
   <data name="FilesPathMissing" xml:space="preserve">
-    <value>Az útvonal hiányzik, vagy nem normál fájl vagy mappa.</value>
+    <value>Az elérési út hiányzik, vagy nem normál fájl vagy mappa.</value>
   </data>
   <data name="FilesReadOnly" xml:space="preserve">
     <value>A Kubernetes-konténerek tallózása csak olvasható.</value>
@@ -682,7 +682,7 @@ Ujjlenyomat: {fingerprint}</value>
     <value>A kubeconfig-fájl átvizsgálása nem érhető el ott, ahol ez a munkaterület a parancsokat futtatja.</value>
   </data>
   <data name="KubeconfigUnreadableError" xml:space="preserve">
-    <value>Az Asura nem tudta beolvasni ezt a kubeconfig-fájlt. Ellenőrizze, hogy az útvonal egy olvasható kubeconfig-fájlra mutat-e, majd vizsgálja át újra.</value>
+    <value>Az Asura nem tudta beolvasni ezt a kubeconfig-fájlt. Ellenőrizze, hogy az elérési út egy olvasható kubeconfig-fájlra mutat-e, majd vizsgálja át újra.</value>
   </data>
   <data name="KubernetesProfileValidationConfigurationTrust" xml:space="preserve">
     <value>A Kubernetes-konfiguráció megbízhatósági értékének SHA-256 ujjlenyomatnak kell lennie.</value>
@@ -694,7 +694,7 @@ Ujjlenyomat: {fingerprint}</value>
     <value>A Kubernetes-profilhoz azonosító, név és explicit kontextus szükséges.</value>
   </data>
   <data name="KubernetesProfileValidationKubeconfigPath" xml:space="preserve">
-    <value>A csatolt kubeconfig-útvonal érvénytelen.</value>
+    <value>A csatolt kubeconfig elérési útja érvénytelen.</value>
   </data>
   <data name="KubernetesProfileValidationManagedReference" xml:space="preserve">
     <value>A felügyelt konfiguráció hivatkozása érvénytelen.</value>
@@ -784,7 +784,7 @@ Ujjlenyomat: {fingerprint}</value>
     <value>Áttekintés</value>
   </data>
   <data name="ManifestReviewTooltip" xml:space="preserve">
-    <value>A szerveroldali próbaüzem a jelenlegi erőforrás mellett</value>
+    <value>A kiszolgálóoldali próbaüzem a jelenlegi erőforrás mellett</value>
   </data>
   <data name="ManifestTab" xml:space="preserve">
     <value>Manifest</value>
@@ -841,7 +841,7 @@ Ujjlenyomat: {fingerprint}</value>
     <value>Módosítások alkalmazva.</value>
   </data>
   <data name="MutationDryRunSucceeded" xml:space="preserve">
-    <value>A szerveroldali próbaüzem sikerült. Az alkalmazás pontosan ezeket a módosításokat küldi el ebbe a kontextusba.</value>
+    <value>A kiszolgálóoldali próbaüzem sikerült. Az alkalmazás pontosan ezeket a módosításokat küldi el ebbe a kontextusba.</value>
   </data>
   <data name="MutationNotDispatched" xml:space="preserve">
     <value>A módosítás nem lett elküldve. Ellenőrizze a hibát, és próbálja újra.</value>
@@ -850,7 +850,7 @@ Ujjlenyomat: {fingerprint}</value>
     <value>A kapcsolat megszakadt a módosítás elküldése után. Újabb módosítás előtt ellenőrizze az erőforrást.</value>
   </data>
   <data name="MutationStatusInitial" xml:space="preserve">
-    <value>Szerkessze a YAML-t vagy a JSON-t. Alkalmazás előtt tekintse át a szerveroldali próbaüzemet.</value>
+    <value>Szerkessze a YAML-t vagy a JSON-t. Alkalmazás előtt tekintse át a kiszolgálóoldali próbaüzemet.</value>
   </data>
   <data name="NamespaceButtonName" xml:space="preserve">
     <value>Kubernetes-névtér</value>
@@ -979,13 +979,13 @@ Ujjlenyomat: {fingerprint}</value>
     <value>Az Asura nem tudta előkészíteni ennek a módosításnak az áttekintését, ezért nem erősíthető meg. Próbálja újra.</value>
   </data>
   <data name="OperationReviewed" xml:space="preserve">
-    <value>{operation}: {resource}. A szerveroldali próbaüzem sikerült.</value>
+    <value>{operation}: {resource}. A kiszolgálóoldali próbaüzem sikerült.</value>
   </data>
   <data name="OperationsHeading" xml:space="preserve">
     <value>Műveletek</value>
   </data>
   <data name="OperationsHint" xml:space="preserve">
-    <value>Minden művelet szerveroldali próbaüzemet futtat a megerősítés előtt.</value>
+    <value>Minden művelet kiszolgálóoldali próbaüzemet futtat a megerősítés előtt.</value>
   </data>
   <data name="OptionalHint" xml:space="preserve">
     <value>Nem kötelező.</value>
@@ -1207,7 +1207,7 @@ Ujjlenyomat: {fingerprint}</value>
     <value>Az Asura nem tudja előkészíteni ezt a módosítást a kiválasztott erőforráshoz. Frissítsen, válassza ki az erőforrást, és próbálja újra.</value>
   </data>
   <data name="ResourceChangedDraftKept" xml:space="preserve">
-    <value>Az erőforrás megváltozott a szerveren. A piszkozata még az eredeti verziót tartalmazza; másolja ki, ha szükséges, majd vesse el a módosításait az aktuális erőforrás betöltéséhez.</value>
+    <value>Az erőforrás megváltozott a kiszolgálón. A piszkozata még az eredeti verziót tartalmazza; másolja ki, ha szükséges, majd vesse el a módosításait az aktuális erőforrás betöltéséhez.</value>
   </data>
   <data name="ResourceCount" xml:space="preserve">
     <value>{count, plural, =0 {Nincs erőforrás} one {# erőforrás} other {# erőforrás}}</value>
@@ -1585,7 +1585,7 @@ Ujjlenyomat: {fingerprint}</value>
     <value>Node uncordon</value>
   </data>
   <data name="UncordonReviewed" xml:space="preserve">
-    <value>Uncordon: {node}. A szerveroldali dry run sikeres volt.</value>
+    <value>Uncordon: {node}. A kiszolgálóoldali dry run sikeres volt.</value>
   </data>
   <data name="UnsupportedError" xml:space="preserve">
     <value>Ez a klaszter vagy kapcsolat nem támogatja ezt a műveletet.</value>

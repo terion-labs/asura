@@ -1077,7 +1077,9 @@ public sealed class RuntimeTabStripSideDockHeadlessTests
             Assert.True(Concentric.GetIsEnabled(showAll));
             Assert.NotNull(derivedRadius);
             Assert.Equal(derivedRadius.Value, showAll.CornerRadius);
-            Assert.Equal(38, showAll.Width);
+            // As wide as an icon's tile, and wider only for a language
+            // whose word for "All" needs it.
+            Assert.Equal(38, showAll.MinWidth);
             Assert.Equal(38, showAll.Height);
 
             var initialRadius = showAll.CornerRadius;

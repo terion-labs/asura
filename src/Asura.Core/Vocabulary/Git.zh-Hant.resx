@@ -1641,7 +1641,7 @@ Git Flow 會在失敗時暫停。繼續此已儲存的計畫前，請先解決�
     <value>開啟儲存庫</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal 進行中 · {files}} Merge {Merge 進行中 · {files}} Rebase {Rebase 進行中 · {files}} CherryPick {CherryPick 進行中 · {files}} Revert {Revert 進行中 · {files}} other {Bisect 進行中 · {files}}}</value>
+    <value>{kind, select, Normal {操作進行中 · {files}} Merge {合併進行中 · {files}} Rebase {變基進行中 · {files}} CherryPick {揀選進行中 · {files}} Revert {還原進行中 · {files}} other {二分搜尋進行中 · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Git 作業輸出</value>

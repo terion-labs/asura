@@ -1641,7 +1641,7 @@ Vzdálený repozitář: {remote}</value>
     <value>Otevřít repozitář</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Probíhá Normal · {files}} Merge {Probíhá Merge · {files}} Rebase {Probíhá Rebase · {files}} CherryPick {Probíhá CherryPick · {files}} Revert {Probíhá Revert · {files}} other {Probíhá Bisect · {files}}}</value>
+    <value>{kind, select, Normal {Probíhá operace · {files}} Merge {Probíhá sloučení · {files}} Rebase {Probíhá rebase · {files}} CherryPick {Probíhá cherry-pick · {files}} Revert {Probíhá revert · {files}} other {Probíhá bisect · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Výstup operace Gitu</value>

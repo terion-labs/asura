@@ -1303,7 +1303,7 @@ Git Flow stoppt bei einem Fehler. Lösen Sie einen aktiven Merge und setzen Sie 
     <value>keins</value>
   </data>
   <data name="ImageDiffUnreadable" xml:space="preserve">
-    <value>Diese Datei kann nicht als Bild angezeigt werden. Wenn sie in Git LFS gespeichert ist, laden Sie sie über „Werkzeuge › Git LFS › Checkout-Objekte herunterladen“ herunter.</value>
+    <value>Diese Datei kann nicht als Bild angezeigt werden. Wenn sie in Git LFS gespeichert ist, laden Sie sie über „Tools › Git LFS › Checkout-Objekte herunterladen“ herunter.</value>
   </data>
   <data name="IncomingRevisionField" xml:space="preserve">
     <value>Eingehende Revision</value>
@@ -1639,7 +1639,7 @@ Git Flow stoppt bei einem Fehler. Lösen Sie einen aktiven Merge und setzen Sie 
     <value>Repository öffnen</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal läuft · {files}} Merge {Merge läuft · {files}} Rebase {Rebase läuft · {files}} CherryPick {CherryPick läuft · {files}} Revert {Revert läuft · {files}} other {Bisect läuft · {files}}}</value>
+    <value>{kind, select, Normal {Vorgang läuft · {files}} Merge {Merge läuft · {files}} Rebase {Rebase läuft · {files}} CherryPick {Cherry-Pick läuft · {files}} Revert {Revert läuft · {files}} other {Bisect läuft · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Ausgabe der Git-Operation</value>
@@ -2200,13 +2200,13 @@ Git Flow stoppt bei einem Fehler. Lösen Sie einen aktiven Merge und setzen Sie 
     <value>Terminal</value>
   </data>
   <data name="PanelToolsLabel" xml:space="preserve">
-    <value>Werkzeuge</value>
+    <value>Tools</value>
   </data>
   <data name="PanelToolsMenuTooltip" xml:space="preserve">
-    <value>Inspektions-, Patch- und Repository-Werkzeuge</value>
+    <value>Inspektions-, Patch- und Repository-Tools</value>
   </data>
   <data name="PanelToolsName" xml:space="preserve">
-    <value>Werkzeuge</value>
+    <value>Tools</value>
   </data>
   <data name="PanelTrackPatternMenu" xml:space="preserve">
     <value>Muster verfolgen…</value>
@@ -2629,7 +2629,7 @@ Git Flow stoppt bei einem Fehler. Lösen Sie einen aktiven Merge und setzen Sie 
     <value>Im Hintergrund fetchen</value>
   </data>
   <data name="SettingsGitCommandDescription" xml:space="preserve">
-    <value>Die Einstellungen hier gelten für jedes Git-Panel. Identität und Signierung eines Repositorys werden im jeweiligen Panel unter „Werkzeuge ▸ Repository“ festgelegt.</value>
+    <value>Die Einstellungen hier gelten für jedes Git-Panel. Identität und Signierung eines Repositorys werden im jeweiligen Panel unter „Tools ▸ Repository“ festgelegt.</value>
   </data>
   <data name="SettingsGitCommandHeading" xml:space="preserve">
     <value>Git-Befehl</value>
@@ -2659,7 +2659,7 @@ Git Flow stoppt bei einem Fehler. Lösen Sie einen aktiven Merge und setzen Sie 
     <value>Keine gespeicherten Befehle.</value>
   </data>
   <data name="SettingsPageDescription" xml:space="preserve">
-    <value>Einstellungen, die für jedes Git-Panel gelten. Identität und Signierung eines Repositorys werden im jeweiligen Panel unter „Werkzeuge ▸ Repository“ festgelegt.</value>
+    <value>Einstellungen, die für jedes Git-Panel gelten. Identität und Signierung eines Repositorys werden im jeweiligen Panel unter „Tools ▸ Repository“ festgelegt.</value>
   </data>
   <data name="SettingsSavedCommandsDescription" xml:space="preserve">
     <value>Befehle, die über „Benutzerdefinierten Befehl ausführen…“ in einem Git-Panel gespeichert wurden. Sie stehen in jedem Git-Panel zur Verfügung.</value>

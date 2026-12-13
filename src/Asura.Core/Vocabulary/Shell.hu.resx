@@ -571,7 +571,7 @@
     <value>Tároló megbízhatónak jelölése</value>
   </data>
   <data name="ConfirmGitTrustDetail" xml:space="preserve">
-    <value>A következő útvonal egy másik felhasználóhoz tartozik, mint amellyel ez a kapcsolat bejelentkezik, ezért a Git megtagadja a megnyitását: „{path}”. Az Asura a bejelentkezett felhasználó nevében futtatja a git config --global --add safe.directory {path} parancsot azon a gépen.</value>
+    <value>A következő elérési út egy másik felhasználóhoz tartozik, mint amellyel ez a kapcsolat bejelentkezik, ezért a Git megtagadja a megnyitását: „{path}”. Az Asura a bejelentkezett felhasználó nevében futtatja a git config --global --add safe.directory {path} parancsot azon a gépen.</value>
   </data>
   <data name="ConfirmGitTrustHeading" xml:space="preserve">
     <value>Megbízhatónak jelöli ezt a tárolót?</value>
@@ -1373,7 +1373,7 @@ Automatikusan futtatja:
     <value>Az Asura nem tudta várólistára tenni az átvitelt. Ellenőrizze a célhelyet, majd próbálja újra.</value>
   </data>
   <data name="FailureMcpServerEditor" xml:space="preserve">
-    <value>Az Asura nem tudta megnyitni vagy menteni az MCP-szervert. Próbálja újra.</value>
+    <value>Az Asura nem tudta megnyitni vagy menteni az MCP-kiszolgálót. Próbálja újra.</value>
   </data>
   <data name="FailureNoPermission" xml:space="preserve">
     <value>Az Asura nem rendelkezik jogosultsággal a fájl használatához. Válasszon másik helyet, vagy ellenőrizze a fájl jogosultságait.</value>
@@ -2138,10 +2138,10 @@ Automatikusan futtatja:
     <value>{count, plural, one {Adja hozzá a hiányzó hitelesítő adatot.} other {Adjon hozzá # hiányzó hitelesítő adatot.}}</value>
   </data>
   <data name="MainMcpChangedBeforeTest" xml:space="preserve">
-    <value>Az MCP-szerver módosult, mielőtt a teszt elindulhatott volna.</value>
+    <value>Az MCP-kiszolgáló módosult, mielőtt a teszt elindulhatott volna.</value>
   </data>
   <data name="MainMcpChooseTool" xml:space="preserve">
-    <value>Válasszon ki legalább egy eszközt a szerver engedélyezése előtt.</value>
+    <value>Válasszon ki legalább egy eszközt a kiszolgáló engedélyezése előtt.</value>
   </data>
   <data name="MainMcpCleanupUncertain" xml:space="preserve">
     <value>Bizonytalan leállítás</value>
@@ -2174,7 +2174,7 @@ Automatikusan futtatja:
     <value>Kész.</value>
   </data>
   <data name="MainMcpReviewSettings" xml:space="preserve">
-    <value>Ellenőrizze a szerver beállításait a tesztelés vagy a bekapcsolás előtt.</value>
+    <value>Ellenőrizze a kiszolgáló beállításait a tesztelés vagy a bekapcsolás előtt.</value>
   </data>
   <data name="MainMcpStarting" xml:space="preserve">
     <value>Indul</value>
@@ -2183,16 +2183,16 @@ Automatikusan futtatja:
     <value>Leállítva</value>
   </data>
   <data name="MainMcpTestCanceled" xml:space="preserve">
-    <value>Az MCP-szerver tesztelése megszakítva.</value>
+    <value>Az MCP-kiszolgáló tesztelése megszakítva.</value>
   </data>
   <data name="MainMcpTestFailed" xml:space="preserve">
-    <value>Az Asura nem tudta befejezni az MCP-szerver tesztelését. Próbálja újra.</value>
+    <value>Az Asura nem tudta befejezni az MCP-kiszolgáló tesztelését. Próbálja újra.</value>
   </data>
   <data name="MainMcpTestMismatch" xml:space="preserve">
-    <value>A teszt eredménye nem egyezik a mentett szerverbeállításokkal.</value>
+    <value>A teszt eredménye nem egyezik a mentett kiszolgálóbeállításokkal.</value>
   </data>
   <data name="MainMcpTestOnly" xml:space="preserve">
-    <value>Tesztelheti ezt a szervert, de az ügynök nem használhatja.</value>
+    <value>Tesztelheti ezt a kiszolgálót, de az ügynök nem használhatja.</value>
   </data>
   <data name="MainMcpTestPassedDetail" xml:space="preserve">
     <value>Tesztelve: {completed}. Találat: {discovered}; {enabled}</value>

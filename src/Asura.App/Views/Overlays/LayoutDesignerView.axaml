@@ -141,7 +141,9 @@
                 AutomationProperties.Name="{x:Static v:WorkspacesText.DesignerCanvasName}" />
           </Border>
           <Border Grid.Row="1" HorizontalAlignment="Center" Padding="{controls:Inset Horizontal=Md, Vertical=Sm}" Background="{DynamicResource ShellSurfaceRaisedBrush}" CornerRadius="{DynamicResource ShellPillCornerRadius}">
-            <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding LayoutDesignerEditor.GridHint}" />
+            <!-- Wraps, centred, where a longer language's three steps no longer
+                 fit on one line under the canvas. -->
+            <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding LayoutDesignerEditor.GridHint}" TextAlignment="Center" TextWrapping="Wrap" />
           </Border>
         </Grid>
       </Border>

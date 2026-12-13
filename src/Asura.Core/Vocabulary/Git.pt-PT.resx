@@ -1638,7 +1638,7 @@ Remoto: {remote}</value>
     <value>Abrir repositório</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal em curso · {files}} Merge {Merge em curso · {files}} Rebase {Rebase em curso · {files}} CherryPick {CherryPick em curso · {files}} Revert {Revert em curso · {files}} other {Bisect em curso · {files}}}</value>
+    <value>{kind, select, Normal {Operação em curso · {files}} Merge {Merge em curso · {files}} Rebase {Rebase em curso · {files}} CherryPick {Cherry-pick em curso · {files}} Revert {Reversão em curso · {files}} other {Bisect em curso · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Saída da operação do Git</value>

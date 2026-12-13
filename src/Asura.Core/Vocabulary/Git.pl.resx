@@ -1638,7 +1638,7 @@ Zdalne repozytorium: {remote}</value>
     <value>Otwórz repozytorium</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal w toku · {files}} Merge {Merge w toku · {files}} Rebase {Rebase w toku · {files}} CherryPick {CherryPick w toku · {files}} Revert {Revert w toku · {files}} other {Bisect w toku · {files}}}</value>
+    <value>{kind, select, Normal {Operacja w toku · {files}} Merge {Scalanie w toku · {files}} Rebase {Rebase w toku · {files}} CherryPick {Cherry-pick w toku · {files}} Revert {Wycofywanie w toku · {files}} other {Bisect w toku · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Wyjście operacji Git</value>

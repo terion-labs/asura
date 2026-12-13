@@ -269,7 +269,13 @@ internal sealed class SettingRow : ContentControl
             wanted = _control.DesiredSize.Width;
         }
 
-        var wrap = spare < Math.Min(wanted, ControlMinimumWidth);
+        // A column of a set width gives way down to the control's minimum. An
+        // automatic one is as wide as its control and cannot: a pop-up button
+        // holding a long translated value, at a large text size, took the row
+        // and left the label nothing. It moves under the label instead.
+        var wrap = columnWidth.IsAuto
+            ? spare < wanted
+            : spare < Math.Min(wanted, ControlMinimumWidth);
         IsWrapped = wrap;
         Grid.SetRow(_control, wrap ? 1 : 0);
         Grid.SetColumn(_control, wrap ? 0 : 1);

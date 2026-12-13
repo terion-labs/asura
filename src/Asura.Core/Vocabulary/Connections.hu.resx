@@ -217,7 +217,7 @@
     <value>Az Asura nem tud ilyen típusú kapcsolatot megnyitni. Válassz másik kapcsolattípust.</value>
   </data>
   <data name="ConnectionErrorAuthenticationFailed" xml:space="preserve">
-    <value>A szerver nem fogadta el a felhasználónevet, jelszót vagy kulcsot.</value>
+    <value>A kiszolgáló nem fogadta el a felhasználónevet, jelszót vagy kulcsot.</value>
   </data>
   <data name="ConnectionErrorAuthenticationRequired" xml:space="preserve">
     <value>Ehhez a kapcsolathoz be kell jelentkezned.</value>
@@ -232,7 +232,7 @@
     <value>A kiválasztott WSL-disztribúció nincs telepítve.</value>
   </data>
   <data name="ConnectionErrorHostKeyChanged" xml:space="preserve">
-    <value>A szerver hosztkulcsa megváltozott az utolsó csatlakozás óta.</value>
+    <value>A kiszolgáló hosztkulcsa megváltozott az utolsó csatlakozás óta.</value>
   </data>
   <data name="ConnectionErrorHostKeyReviewExpired" xml:space="preserve">
     <value>A hosztkulcs ellenőrzése túllépte az időkorlátot.</value>
@@ -244,10 +244,10 @@
     <value>Az SSH-kapcsolat létrejött, de a terminál folytonosságához tmux vagy GNU Screen szükséges a távoli gazdagépen.</value>
   </data>
   <data name="ConnectionErrorMultiplexerSessionMissing" xml:space="preserve">
-    <value>Az SSH-kapcsolat létrejött, de az Asura nem találta a mentett tmux vagy GNU Screen munkamenetet. Lehet, hogy véget ért, vagy a szerver újraindult.</value>
+    <value>Az SSH-kapcsolat létrejött, de az Asura nem találta a mentett tmux vagy GNU Screen munkamenetet. Lehet, hogy véget ért, vagy a kiszolgáló újraindult.</value>
   </data>
   <data name="ConnectionErrorOffline" xml:space="preserve">
-    <value>Az Asura nem érte el a szervert. Lehet, hogy offline, vagy hibás a cím.</value>
+    <value>Az Asura nem érte el a kiszolgálót. Lehet, hogy offline, vagy hibás a cím.</value>
   </data>
   <data name="ConnectionErrorPermissionDenied" xml:space="preserve">
     <value>Az Asurának nincs jogosultsága a kapcsolat megnyitásához.</value>
@@ -274,10 +274,10 @@
     <value>Az Asura nem érte el a {store} tárolót.</value>
   </data>
   <data name="ConnectionErrorTimeout" xml:space="preserve">
-    <value>A szerver nem válaszolt időben.</value>
+    <value>A kiszolgáló nem válaszolt időben.</value>
   </data>
   <data name="ConnectionErrorUnknownHostKey" xml:space="preserve">
-    <value>Az Asura még nem ismeri a szerver hosztkulcsát.</value>
+    <value>Az Asura még nem ismeri a kiszolgáló hosztkulcsát.</value>
   </data>
   <data name="ConnectionErrorUnsupportedPlatform" xml:space="preserve">
     <value>Ez a kapcsolattípus nem érhető el ezen a számítógépen. Válassz másik kapcsolattípust.</value>
@@ -391,7 +391,7 @@
     <value>Helyi tároló</value>
   </data>
   <data name="ControlServerInvalid" xml:space="preserve">
-    <value>Add meg a vezérlőszervert teljes HTTPS-címként, például https://login.example.com, vagy hagyd üresen.</value>
+    <value>Add meg a vezérlőkiszolgálót teljes HTTPS-címként, például https://login.example.com, vagy hagyd üresen.</value>
   </data>
   <data name="CredentialAvailableDetail" xml:space="preserve">
     <value>{kind} · {storage} · Frissítve: {updated}</value>
@@ -415,7 +415,7 @@
     <value>Kubernetes-kapcsolat: {name}</value>
   </data>
   <data name="CredentialDependentMcpServer" xml:space="preserve">
-    <value>MCP-szerver: {name}</value>
+    <value>MCP-kiszolgáló: {name}</value>
   </data>
   <data name="CredentialDependentRoute" xml:space="preserve">
     <value>útvonal: {name}</value>
@@ -559,7 +559,7 @@
     <value>Kubernetes-kapcsolathoz</value>
   </data>
   <data name="CredentialScopeMcpServer" xml:space="preserve">
-    <value>MCP-szerverhez</value>
+    <value>MCP-kiszolgálóhoz</value>
   </data>
   <data name="CredentialScopeNetworkConnection" xml:space="preserve">
     <value>Útvonalhoz</value>
@@ -796,7 +796,7 @@
     <value>Az SSH-hosztkulcs megváltozott</value>
   </data>
   <data name="HostKeyChangedExplanation" xml:space="preserve">
-    <value>A szerver a korábban megbízhatónak jelölttől eltérő identitást mutatott fel. Ez utalhat újraépített szerverre, végpontváltozásra vagy lehallgatási kísérletre.</value>
+    <value>A kiszolgáló a korábban megbízhatónak jelölttől eltérő identitást mutatott fel. Ez utalhat újraépített kiszolgálóra, végpontváltozásra vagy lehallgatási kísérletre.</value>
   </data>
   <data name="HostKeyCurrentlyTrustedHeading" xml:space="preserve">
     <value>Jelenleg megbízható</value>
@@ -937,7 +937,7 @@
     <value>Az Asura ezen a mappán belül marad, és nem követi a rajta kívülre mutató hivatkozásokat.</value>
   </data>
   <data name="McpCredentialBindingChanged" xml:space="preserve">
-    <value>Az MCP hitelesítőadat-kötése megváltozott. Nyisd meg újra a szerver beállításait.</value>
+    <value>Az MCP hitelesítőadat-kötése megváltozott. Nyisd meg újra a kiszolgáló beállításait.</value>
   </data>
   <data name="NamePlaceholderDevelopmentContainer" xml:space="preserve">
     <value>Fejlesztői konténer</value>
@@ -952,7 +952,7 @@
     <value>Éles adatbázis</value>
   </data>
   <data name="NamePlaceholderProductionServer" xml:space="preserve">
-    <value>Éles szerver</value>
+    <value>Éles kiszolgáló</value>
   </data>
   <data name="NamePlaceholderProjectFiles" xml:space="preserve">
     <value>Projektfájlok</value>
@@ -1108,7 +1108,7 @@
     <value>A munkaterület felhasználója nem jogosult a proxyútvonalhoz szükséges elkülönített hálózati határ kezelésére.</value>
   </data>
   <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
-    <value>Az elkülönített munkaterület nem tudta feloldani a proxyszervert IPv4-címre. A közvetlen kimenő forgalom továbbra is blokkolva marad.</value>
+    <value>Az elkülönített munkaterület nem tudta feloldani a proxykiszolgálót IPv4-címre. A közvetlen kimenő forgalom továbbra is blokkolva marad.</value>
   </data>
   <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
     <value>Az elkülönített munkaterület nem tudta érvényesíteni a proxyútvonalat. A közvetlen kimenő forgalom továbbra is blokkolva marad.</value>
@@ -1327,7 +1327,7 @@
     <value>A Tailscale kilépési csomópont kiválasztása nem fejezte be időben az aktuális csatlakozási lépést.</value>
   </data>
   <data name="NetworkTailscaleLoginFailed" xml:space="preserve">
-    <value>A privát Tailscale-kliens nem tudott bejelentkezni (kilépési kód: {exitCode}). Ellenőrizd a hitelesítési kulcsot, a vezérlőszervert és az eszköz jóváhagyását.</value>
+    <value>A privát Tailscale-kliens nem tudott bejelentkezni (kilépési kód: {exitCode}). Ellenőrizd a hitelesítési kulcsot, a vezérlőkiszolgálót és az eszköz jóváhagyását.</value>
   </data>
   <data name="NetworkTailscaleNotRunning" xml:space="preserve">
     <value>A Tailscale nem jelentett futó munkamenetet. Ellenőrizd az eszköz jóváhagyását a tailnet felügyeleti konzolon, majd próbáld újra.</value>
@@ -1336,7 +1336,7 @@
     <value>Tailscale kilépési csomópont kiválasztása…</value>
   </data>
   <data name="NetworkTailscaleSignInLinkInvalid" xml:space="preserve">
-    <value>A Tailscale érvénytelen bejelentkezési hivatkozást adott vissza. Ellenőrizd a vezérlőszervert az útvonal beállításaiban.</value>
+    <value>A Tailscale érvénytelen bejelentkezési hivatkozást adott vissza. Ellenőrizd a vezérlőkiszolgálót az útvonal beállításaiban.</value>
   </data>
   <data name="NetworkTailscaleSignInProcessFailed" xml:space="preserve">
     <value>A Tailscale bejelentkezési folyamata nem tudott lefutni. Próbálj újra csatlakozni.</value>
@@ -1399,7 +1399,7 @@
     <value>Az alkalmazásszintű VPN-folyamat váratlanul leállt. Kilépési kód: {exitCode}.</value>
   </data>
   <data name="NetworkVpnProcessStoppedRejected" xml:space="preserve">
-    <value>Az alkalmazásszintű VPN-folyamat váratlanul leállt. Kilépési kód: {exitCode}. A VPN-szerver elutasította a hitelesítést.</value>
+    <value>Az alkalmazásszintű VPN-folyamat váratlanul leállt. Kilépési kód: {exitCode}. A VPN-kiszolgáló elutasította a hitelesítést.</value>
   </data>
   <data name="NetworkVpnProcessUnmonitored" xml:space="preserve">
     <value>Az alkalmazásszintű VPN-folyamat figyelése már nem lehetséges.</value>
@@ -2014,7 +2014,7 @@
     <value>Tartomány</value>
   </data>
   <data name="SmbServerLabel" xml:space="preserve">
-    <value>Szerver</value>
+    <value>Kiszolgáló</value>
   </data>
   <data name="SmbShareLabel" xml:space="preserve">
     <value>Megosztás</value>
@@ -2038,16 +2038,16 @@
     <value>Az SSH-állomás megadása kötelező.</value>
   </data>
   <data name="SshServerIdentityNeedsReview" xml:space="preserve">
-    <value>Az SSH-szerver identitása áttekintést igényel</value>
+    <value>Az SSH-kiszolgáló identitása áttekintést igényel</value>
   </data>
   <data name="SshTunnelBrowserHostKeyChanged" xml:space="preserve">
-    <value>Az SSH-szerver állomáskulcsa megváltozott. A böngésző átirányítása előtt tekintse át a kapcsolatot.</value>
+    <value>Az SSH-kiszolgáló állomáskulcsa megváltozott. A böngésző átirányítása előtt tekintse át a kapcsolatot.</value>
   </data>
   <data name="SshTunnelBrowserHostKeyUntrusted" xml:space="preserve">
-    <value>Az SSH-szerver állomáskulcsa nem megbízható. A böngésző átirányítása előtt tekintse át a kapcsolatot.</value>
+    <value>Az SSH-kiszolgáló állomáskulcsa nem megbízható. A böngésző átirányítása előtt tekintse át a kapcsolatot.</value>
   </data>
   <data name="SshTunnelBrowserIdentityUnverified" xml:space="preserve">
-    <value>Az SSH-szerver identitása nincs ellenőrizve.</value>
+    <value>Az SSH-kiszolgáló identitása nincs ellenőrizve.</value>
   </data>
   <data name="SshTunnelBrowserNoIdentity" xml:space="preserve">
     <value>Nem érhető el SSH-identitás a böngésző átirányításához.</value>
@@ -2062,13 +2062,13 @@
     <value>Az Asura nem tudta beolvasni az SSH hitelesítő adatot innen: {store}. Ellenőrizze, hogy fel van-e oldva, majd próbálja újra.</value>
   </data>
   <data name="SshTunnelCredentialsRejected" xml:space="preserve">
-    <value>A szerver nem fogadta el a hitelesítő adatokat. Ellenőrizze a kapcsolat felhasználónevét és jelszavát vagy kulcsát, majd próbálja újra.</value>
+    <value>A kiszolgáló nem fogadta el a hitelesítő adatokat. Ellenőrizze a kapcsolat felhasználónevét és jelszavát vagy kulcsát, majd próbálja újra.</value>
   </data>
   <data name="SshTunnelDatabaseHostKeyChanged" xml:space="preserve">
-    <value>Az SSH-szerver állomáskulcsa megváltozott. Az alagút létrehozása előtt tekintse át a kapcsolatot.</value>
+    <value>Az SSH-kiszolgáló állomáskulcsa megváltozott. Az alagút létrehozása előtt tekintse át a kapcsolatot.</value>
   </data>
   <data name="SshTunnelDatabaseHostKeyUntrusted" xml:space="preserve">
-    <value>Az SSH-szerver állomáskulcsa nem megbízható. Az alagút létrehozása előtt tekintse át a kapcsolatot.</value>
+    <value>Az SSH-kiszolgáló állomáskulcsa nem megbízható. Az alagút létrehozása előtt tekintse át a kapcsolatot.</value>
   </data>
   <data name="SshTunnelDatabaseNoIdentity" xml:space="preserve">
     <value>Nem érhető el SSH-identitás a kapcsolat alagúton keresztüli továbbításához.</value>
@@ -2083,7 +2083,7 @@
     <value>SSH-alagút</value>
   </data>
   <data name="SshTunnelNoResponse" xml:space="preserve">
-    <value>A szerver nem válaszolt. Ellenőrizze, hogy az állomás elérhető-e, majd próbálja újra.</value>
+    <value>A kiszolgáló nem válaszolt. Ellenőrizze, hogy az állomás elérhető-e, majd próbálja újra.</value>
   </data>
   <data name="SshTunnelOpenFailed" xml:space="preserve">
     <value>{target, select, browser {Az Asura nem tudta megnyitni a böngésző útvonalát „{connection}” kapcsolaton keresztül.} other {Az Asura nem tudta megnyitni az SSH-alagutat „{connection}” kapcsolaton keresztül.}}</value>
@@ -2131,13 +2131,13 @@
     <value>Hitelesítési kulcs</value>
   </data>
   <data name="TailscaleControlServerFieldName" xml:space="preserve">
-    <value>Tailscale vezérlőszerver</value>
+    <value>Tailscale vezérlőkiszolgáló</value>
   </data>
   <data name="TailscaleControlServerHint" xml:space="preserve">
-    <value>Opcionális HTTPS URL Headscale-hez vagy másik vezérlőszerverhez.</value>
+    <value>Opcionális HTTPS URL Headscale-hez vagy másik vezérlőkiszolgálóhoz.</value>
   </data>
   <data name="TailscaleControlServerLabel" xml:space="preserve">
-    <value>Vezérlőszerver</value>
+    <value>Vezérlőkiszolgáló</value>
   </data>
   <data name="TailscaleExitNodeFieldName" xml:space="preserve">
     <value>Tailscale kilépési csomópont</value>
