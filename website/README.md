@@ -7,26 +7,30 @@ files to `.output/public`.
 
 ## Structure
 
-- `/` introduces the infrastructure workspace, the 502 simulation,
-  workflow directory, client networks and control over agent actions.
-  The [marketing plan](../docs/website-strategy.md) explains the positioning.
-- `/workflows/<slug>` guides a visitor through a specific problem.
-  Each entry in `app/content/workflows.ts` pairs prerequisites, steps
-  and a way to verify the outcome with screenshots from the desktop app.
-- `/workspace` covers panel selection, persistence, isolation and compatibility.
-- `/ai` explains permission levels, model choice, data flow and MCP.
-- `/start` contains the builds, first SSH session and troubleshooting.
+- `/` presents Asura directly: a real multi-view app showcase, why Asura
+  replaces a stack of separate tools, real-world use cases, the interactive
+  10-panel tour, session continuity (`tmux`/Screen reconnects, saved screens,
+  command palette, Quick Terminal), per-workspace VPNs and VM isolation, the
+  optional AI agent with explicit approvals, platform downloads, and FAQ.
+- `/for/<slug>` provides standalone use-case and ad landing pages
+  (`remote-servers`, `devops`, `client-work`, `full-stack`, `ai-agent`)
+  defined in `app/content/use-cases.ts`, each with a tailored hero,
+  before/after comparison, three concrete real-world examples, direct
+  downloads, and audience-specific FAQ.
+- `/workspace` covers all 10 panels, session continuity and saved screens,
+  network and VM isolation boundaries, local encryption and Keychain storage,
+  and full database/protocol/platform compatibility.
+- `/ai` explains how the optional in-process AI agent works inside terminals
+  and SSH-routed browsers, permission levels (`Off`, `Ask`, `Auto`,
+  `Full access`), instant keyboard takeover, Keychain secret handling,
+  model providers, and the opt-in localhost MCP server.
+- `/start` provides macOS and Linux downloads, copy-paste Linux package
+  install commands, a 2-minute SSH localhost walkthrough, and platform FAQ.
   `app/content/facts.ts` lists assets, providers, databases and routes.
   Keep it in sync with the registries named in its comments.
 
-The homepage demo is an illustration with local state and synthetic data.
-It executes no commands. The ink landscape is `public/ridge.webp`, and
-`public/share.png` is a browser capture of the introduction. Newsreader and
-DM Sans are bundled through Fontsource.
-
-The former `/for/` routes are absent from this proposal. Check published
-inbound links before deployment. GitHub Pages does not automatically redirect
-removed paths.
+The ink landscape is `public/ridge.webp`, and `public/share.png` is the
+social preview image. Newsreader and DM Sans are bundled through Fontsource.
 
 ## Develop
 

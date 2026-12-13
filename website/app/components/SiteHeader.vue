@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { ArrowUpRight, ChevronDown, Menu, X } from '@lucide/vue'
+import { ChevronDown, Menu, X } from '@lucide/vue'
 import { repoUrl } from '~/content/facts'
-import { workflows } from '~/content/workflows'
+import { useCases } from '~/content/use-cases'
 
 const open = ref(false)
 const cases = ref<HTMLDetailsElement>()
@@ -36,24 +36,34 @@ onBeforeUnmount(() => {
   <header class="header" @keydown.esc="close(); trigger?.focus()" @click="followLink">
     <div class="wrap bar">
       <NuxtLink class="brand" to="/" aria-label="Asura home"><AsuraLogo /> Asura</NuxtLink>
-      <button ref="trigger" class="toggle" aria-label="Navigation" aria-controls="navigation" :aria-expanded="open" @click="open = !open">
+      <button
+        ref="trigger"
+        class="toggle"
+        aria-label="Navigation"
+        aria-controls="navigation"
+        :aria-expanded="open"
+        @click="open = !open"
+      >
         <component :is="open ? X : Menu" :size="23" />
       </button>
       <nav id="navigation" :class="{ open }" aria-label="Main">
         <NuxtLink to="/workspace">Workspace</NuxtLink>
         <details ref="cases">
-          <summary>Workflows <ChevronDown :size="14" /></summary>
+          <summary>Use Cases <ChevronDown :size="14" aria-hidden="true" /></summary>
           <div class="links">
-            <NuxtLink v-for="c in workflows" :key="c.slug" :to="`/workflows/${c.slug}`">{{ c.title }}</NuxtLink>
+            <NuxtLink v-for="c in useCases" :key="c.slug" :to="`/for/${c.slug}`" class="drop-link">
+              <strong>{{ c.label }}</strong>
+              <span>{{ c.audience }}</span>
+            </NuxtLink>
           </div>
         </details>
-        <NuxtLink to="/ai">AI &amp; permissions</NuxtLink>
-        <NuxtLink to="/start">Get started</NuxtLink>
+        <NuxtLink to="/ai">AI &amp; Safety</NuxtLink>
+        <NuxtLink to="/start">Get Started</NuxtLink>
       </nav>
       <a class="github" :href="repoUrl" aria-label="Asura on GitHub">
-          <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
-            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
-          </svg>
+        <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
+          <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+        </svg>
         <span>GitHub</span>
       </a>
       <NuxtLink class="btn btn--primary" to="/start#download">Download</NuxtLink>
@@ -69,7 +79,7 @@ nav > a.router-link-active { color: var(--accent); }
 a { gap: 5px; text-decoration: none; }
 .brand { font-size: 26px; font-weight: 750; letter-spacing: -.055em; gap: 9px; }
 .brand svg { width: 34px; color: #ed4d14; }
-nav { gap: clamp(16px,2.5vw,36px); margin: 0 auto; }
+nav { gap: clamp(16px, 2.5vw, 36px); margin: 0 auto; }
 summary { list-style: none; cursor: pointer; gap: 6px; }
 summary::-webkit-details-marker { display: none; }
 nav a:hover, summary:hover, .github:hover { color: var(--accent); }
@@ -85,7 +95,30 @@ details { position: relative; }
   left: -14px;
   width: max-content;
 }
-.links a { padding: 9px 12px; }
+.drop-link {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 9px 14px;
+  border-radius: 8px;
+}
+.drop-link:hover {
+  background: var(--surface-2);
+}
+.drop-link strong {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+.drop-link:hover strong {
+  color: var(--accent);
+}
+.drop-link span {
+  font-size: 12px;
+  font-weight: 450;
+  color: var(--faint);
+}
 .github { gap: 8px; }
 .btn { padding: 8px 18px; font-size: 14px; }
 .toggle { display: none; background: none; border: 0; padding: 6px; }
@@ -97,7 +130,7 @@ details { position: relative; }
   .github span, nav { display: none; }
   .btn { padding: 7px 13px; font-size: 13px; }
   nav.open { display: block; left: 4%; width: 92%; top: 94%; }
-  nav a, summary { padding: 10px 15px; }
-  .links { width: auto; position: static; box-shadow: none; border: none; padding: 0 14px; }
+  nav > a, summary { padding: 10px 15px; }
+  .links { width: auto; position: static; box-shadow: none; border: none; padding: 0 10px 6px; }
 }
 </style>

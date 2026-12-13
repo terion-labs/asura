@@ -265,7 +265,7 @@ html.has-reveal [data-reveal].in {
   justify-content: center;
 }
 
-.site { isolation: isolate; }
+.site { isolation: isolate; overflow-x: clip; }
 .more { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; text-decoration: none; }
 .more:hover { color: var(--accent); }
 .more svg { flex: none; }

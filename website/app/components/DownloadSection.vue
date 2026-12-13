@@ -2,6 +2,12 @@
 import { ArrowUpRight } from '@lucide/vue'
 import { builds, linuxInstallUrl, releasesUrl, repoUrl } from '~/content/facts'
 
+const props = withDefaults(defineProps<{
+  headingTag?: 'h1' | 'h2'
+}>(), {
+  headingTag: 'h1',
+})
+
 const cpu = ref<'x64' | 'arm64'>('x64')
 const { current } = useDetectedBuild()
 watch(current, build => {
@@ -14,8 +20,8 @@ const linux = computed(() => builds.filter(build => build.arch === cpu.value))
   <section id="download" class="section section--alt">
     <div class="wrap">
       <AsuraLogo class="mark" />
-      <h1 class="section-title">Download Asura</h1>
-      <p class="section-lede">Free and open source. Early alpha for macOS and Linux. Windows is planned.</p>
+      <component :is="props.headingTag" class="section-title">Download Asura</component>
+      <p class="section-lede">Free and open source (AGPL-3.0-only). Early alpha for macOS and Linux. Windows is on the way.</p>
       <div class="options">
         <div>
           <h3>macOS</h3>

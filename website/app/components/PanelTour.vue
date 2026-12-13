@@ -1,4 +1,5 @@
 <script setup lang="ts">
+const props = defineProps<{ initial?: string }>()
 const base = useRuntimeConfig().app.baseURL
 
 // Fluent System Icons (20/regular), the same set the app's panel launcher uses.
@@ -29,23 +30,23 @@ const panels = [
     icon: 'terminal',
     shot: 'workspace-terminals.webp',
     alt: 'Four terminal panels in a grid: two SSH hosts, a local shell, and a Docker container',
-    text: 'Open a local shell or SSH session in a native terminal powered by Ghostty. Follow links, view inline images and jump between commands in your scrollback.',
+    text: 'Native terminals powered by Ghostty (libghostty-vt) rendered directly in Avalonia. Supports Kitty graphics, clickable links, semantic prompt jumps, and tmux or GNU Screen reconnects over SSH.',
   },
   {
     id: 'browser',
     label: 'Browser',
     icon: 'globe',
-    shot: 'workspace-browser.webp',
-    alt: 'Embedded Chromium browser panel inside an Asura workspace',
-    text: 'Embedded Chromium as an ordinary panel, with developer tools and WebAuthn. Bind it to an SSH connection and it routes through that tunnel, so remote localhost ports and private subnet addresses load like local pages. Profiles are per workspace and encrypted.',
+    shot: 'workspace-browser-remote.webp',
+    alt: 'Embedded Chromium browser panel pointed at production-api over SSH loading localhost:3000',
+    text: 'Embedded Chromium with DevTools and WebAuthn. Select an SSH connection in the host picker and load remote localhost ports or internal hostnames directly through the tunnel. Browser cookies stay isolated per workspace.',
   },
   {
     id: 'database',
     label: 'Database',
     icon: 'database',
     shot: 'workspace-database.webp',
-    alt: 'Database panel showing a table grid and SQL editor',
-    text: 'PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, ClickHouse, DuckDB, Oracle, Firebird, CockroachDB, Amazon Redshift. Browse tables, edit rows inline, draw the schema, export a page, and write SQL with completion that knows your schema. Remote databases connect through the same SSH tunnels.',
+    alt: 'Database panel showing a PostgreSQL table grid, inline row editor, and SQL bar',
+    text: 'PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, ClickHouse, DuckDB, Oracle, Firebird, CockroachDB, and Amazon Redshift. Browse tables, edit rows inline, and run schema-aware SQL locally or over your SSH tunnels.',
   },
   {
     id: 'redis',
@@ -105,7 +106,7 @@ const panels = [
   },
 ]
 
-const active = ref(panels[0]!)
+const active = ref(panels.find(p => p.id === props.initial) ?? panels[0]!)
 </script>
 
 <template>
@@ -135,7 +136,6 @@ const active = ref(panels[0]!)
           :alt="active.alt"
           width="1760"
           height="1100"
-          loading="lazy"
         />
       </Transition>
     </a>
