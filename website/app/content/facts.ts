@@ -101,6 +101,5 @@ export const networkRoutes = [
 export const platforms = {
   shipped: 'macOS 13 or later on Apple silicon',
   linux: 'Linux on x64 and arm64, on X11 or through XWayland',
-  isolation: 'macOS 26 on Apple silicon',
   upcoming: 'A Windows build is on the way',
 }

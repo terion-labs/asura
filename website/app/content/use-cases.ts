@@ -1,4 +1,4 @@
-import { databases, fileProviders, networkRoutes, platforms, providers } from '~/content/facts'
+import { databases, fileProviders, networkRoutes, providers } from '~/content/facts'
 
 export interface UseCaseComparison {
   before: string
@@ -245,7 +245,7 @@ export const useCases: UseCase[] = [
       },
       {
         before: 'Installing one client’s SDKs, CLI tools, and certificates onto your host OS alongside everyone else’s.',
-        after: `On ${platforms.isolation}, flip one switch to isolate a client workspace inside its own persistent Linux VM with only the folders you mount.`,
+        after: 'Give each client a persistent Linux VM and mount only their project folders.',
       },
     ],
     examples: [
@@ -268,7 +268,7 @@ export const useCases: UseCase[] = [
         scenario:
           'A client repo requires specific Linux toolchains or strict host separation. Turn on Isolate workspace in Workspace Settings to run that workspace’s terminals, browser traffic, files, and database sessions inside a dedicated Linux VM.',
         points: [
-          `Persistent by design on ${platforms.isolation}: closing the workspace stops the VM, not its disk, so installed packages stay put.`,
+          'Closing the workspace stops the VM. Its disk keeps your packages and files for the next session.',
           'Mount only the host folders you choose — read-only or read-write — or mount nothing at all.',
           'Pair VM isolation with a workspace VPN and every process inside the VM can only exit through that tunnel.',
         ],
@@ -299,8 +299,8 @@ export const useCases: UseCase[] = [
         a: 'With the kill switch enabled, routed traffic in that workspace stops rather than silently falling back to your direct connection. Inside an isolated Linux VM, the VM itself has no other route out.',
       },
       {
-        q: 'Which platforms support per-workspace VPNs and VM isolation?',
-        a: `Per-workspace userspace network routes work on supported macOS and Linux builds. Persistent Linux VM isolation currently requires ${platforms.isolation}; Linux and Windows VM backends are planned.`,
+        q: 'When do I need a VM as well as a VPN?',
+        a: 'A workspace VPN routes traffic for that client. Add a VM when the project also needs its own Linux toolchain, filesystem, or a limit on which host folders it can see.',
       },
     ],
   },
@@ -329,7 +329,7 @@ export const useCases: UseCase[] = [
       },
       {
         before: 'Fighting conflicting Node, Python, or Postgres versions across projects on your laptop.',
-        after: 'Isolate conflicting projects into persistent Linux VMs (on macOS 26+) so each project keeps its own clean environment.',
+        after: 'Give each project a persistent Linux VM with its own dependencies and tools.',
       },
       {
         before: 'Paying for separate subscriptions just to browse SQL tables, Redis keys, and SFTP servers.',

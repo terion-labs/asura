@@ -2,13 +2,11 @@
 import {
   ArrowRight,
   ArrowUpRight,
-  Command,
   Globe,
   HardDrive,
   KeyRound,
   Layers,
   Network,
-  PanelsTopLeft,
   RefreshCw,
   ShieldCheck,
   Terminal,
@@ -46,23 +44,9 @@ const advantages = [
     icon: Network,
     title: 'Separate VPNs and VMs per workspace',
     before: 'Usually: switching system-wide VPNs and leaking state between clients',
-    text: 'Put one workspace on WireGuard, another on Tailscale or Cisco AnyConnect, at the same time — without touching your laptop’s routing table. On macOS 26+, run a workspace in its own persistent Linux VM.',
+    text: 'Put one workspace on WireGuard, another on Tailscale or Cisco AnyConnect, at the same time — without touching your laptop’s routing table. You can also run a workspace in its own persistent Linux VM.',
   },
 ]
-
-const continuityTab = ref<'palette' | 'screens'>('palette')
-const continuityShots = {
-  palette: {
-    shot: 'overlay-command-palette.webp',
-    alt: 'Asura command palette searching panels, connections, saved screens, workspaces, and recent sessions',
-    caption: 'Jump to any panel, SSH host, saved screen, or running session from the keyboard — or drop a Quick Terminal over any app.',
-  },
-  screens: {
-    shot: 'settings-workspaces.webp',
-    alt: 'Asura Workspaces and Screens settings listing named workspaces, restore sessions on start, and saved multi-panel layouts',
-    caption: 'Restore open sessions on launch, reopen closed tabs, and save multi-panel screens per project or service.',
-  },
-} as const
 
 const isolationTab = ref<'network' | 'vm'>('network')
 const isolationShots = {
@@ -74,7 +58,7 @@ const isolationShots = {
   vm: {
     shot: 'settings-workspace-editor-isolated.webp',
     alt: 'Asura workspace editor showing the Isolate workspace switch, ubuntu:24.04 image, and explicit host folder mounts',
-    caption: `Persistent Linux VM isolation on ${platforms.isolation}: own kernel, filesystem, and network namespace.`,
+    caption: 'An isolated workspace gets its own kernel, filesystem, and network namespace.',
   },
 } as const
 
@@ -97,7 +81,7 @@ const faqs = [
   },
   {
     q: 'Which platforms are supported right now?',
-    a: `Asura is in early alpha with signed, notarized builds for ${platforms.shipped}, plus unsigned builds (.deb, .rpm, AppImage, .tar.gz) for ${platforms.linux}. On Linux, Docker is currently read-only, while Git and VM isolation are macOS-only (VM isolation requires ${platforms.isolation}). ${platforms.upcoming}.`,
+    a: `Asura is in early alpha with signed, notarized builds for ${platforms.shipped}, plus unsigned builds (.deb, .rpm, AppImage, .tar.gz) for ${platforms.linux}. The Linux Docker panel is read-only. The Git panel currently ships on macOS. ${platforms.upcoming}.`,
   },
 ]
 </script>
@@ -246,11 +230,6 @@ const faqs = [
               SQL, and log layout in one click. Closed tabs reopen and crash recovery restores your
               workspace.
             </li>
-            <li>
-              <strong>Command palette &amp; global Quick Terminal:</strong> Search every command,
-              connection, saved screen, and recent session — or drop a shell over any app with a
-              global hotkey (macOS &amp; Linux X11).
-            </li>
           </ul>
 
           <NuxtLink class="more" to="/for/remote-servers">
@@ -259,41 +238,7 @@ const faqs = [
         </div>
 
         <div class="split-feature__visual">
-          <div class="seg" role="tablist" aria-label="Session continuity views">
-            <button
-              type="button"
-              role="tab"
-              :aria-selected="continuityTab === 'palette'"
-              :class="{ on: continuityTab === 'palette' }"
-              @click="continuityTab = 'palette'"
-            >
-              <Command :size="15" aria-hidden="true" /> Command palette
-            </button>
-            <button
-              type="button"
-              role="tab"
-              :aria-selected="continuityTab === 'screens'"
-              :class="{ on: continuityTab === 'screens' }"
-              @click="continuityTab = 'screens'"
-            >
-              <PanelsTopLeft :size="15" aria-hidden="true" /> Saved screens
-            </button>
-          </div>
-
-          <a
-            class="shot split-feature__shot"
-            :href="`${base}shots/${continuityShots[continuityTab].shot}`"
-            target="_blank"
-            rel="noopener"
-          >
-            <img
-              :src="`${base}shots/${continuityShots[continuityTab].shot}`"
-              :alt="continuityShots[continuityTab].alt"
-              width="1760"
-              height="1100"
-            />
-          </a>
-          <p class="split-feature__caption">{{ continuityShots[continuityTab].caption }}</p>
+          <SessionContinuity />
         </div>
       </div>
     </section>
@@ -320,9 +265,8 @@ const faqs = [
               stops instead of silently falling back to your direct connection.
             </li>
             <li>
-              <strong>Optional Linux VM isolation:</strong> On {{ platforms.isolation }}, flip one
-              switch to run a workspace inside its own persistent Linux VM with only the host
-              folders you explicitly mount.
+              <strong>Optional Linux VM isolation:</strong> Run a workspace in its own persistent Linux VM.
+              Only the host folders you mount are visible inside it.
             </li>
           </ul>
 
@@ -681,6 +625,7 @@ h1 em { font-weight: 410; }
 }
 
 .split-feature--flip {
+  align-items: center;
   grid-template-columns: minmax(0, 1fr) minmax(0, 42%);
 }
 

@@ -26,7 +26,7 @@ const boundaries = [
     title: 'Isolated persistent Linux VM',
     shot: 'settings-workspace-editor-isolated',
     alt: 'Workspace editor showing Isolate workspace enabled with ubuntu:24.04 and mounted host folders',
-    text: `On ${platforms.isolation}, run the entire workspace inside its own lightweight Linux VM (ubuntu:24.04 or any bootable OCI image) with only the host folders you mount.`,
+    text: 'Run the workspace inside its own persistent Linux VM. Choose a bootable OCI image such as ubuntu:24.04 and mount only the folders that project needs.',
   },
 ]
 </script>
@@ -226,9 +226,9 @@ const boundaries = [
             <h3>Desktop platforms</h3>
             <p>
               <strong>macOS:</strong> {{ platforms.shipped }} (signed &amp; notarized, in-app
-              updates; VM isolation needs {{ platforms.isolation }}).<br />
+              updates).<br />
               <strong>Linux:</strong> {{ platforms.linux }} (unsigned early alpha; Docker panel is
-              currently read-only, Git panel and VM isolation are macOS-only).<br />
+              currently read-only, Git panel currently available on macOS).<br />
               <strong>Windows:</strong> {{ platforms.upcoming }}.
             </p>
             <NuxtLink class="more" to="/start#download">

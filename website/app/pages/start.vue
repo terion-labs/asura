@@ -42,7 +42,7 @@ const troubleshooting = [
   },
   {
     q: 'What are the current platform differences between macOS and Linux?',
-    a: `macOS (${platforms.shipped}) has the full panel set, signed builds, and in-app updates; VM isolation requires ${platforms.isolation}. Linux (${platforms.linux}) currently ships unsigned early builds with read-only Docker, while Git and VM isolation are macOS-only. ${platforms.upcoming}.`,
+    a: `Asura for ${platforms.shipped} includes the Git panel, signed builds, and in-app updates. Early builds for ${platforms.linux} are unsigned and include a read-only Docker panel. ${platforms.upcoming}.`,
   },
   {
     q: 'Can I use Asura purely locally without any remote servers or AI?',
