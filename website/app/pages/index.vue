@@ -701,7 +701,7 @@ h1 em { font-weight: 410; }
 /* Dark AI section */
 .authority {
   background: #1a1816;
-  color: var(--bg);
+  color: #faf7f0;
   border-top-color: #2c2824;
 }
 

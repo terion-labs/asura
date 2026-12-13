@@ -344,7 +344,7 @@ onBeforeUnmount(() => {
 .traffic i:nth-child(2) { background: #ffbd39; }
 .traffic i:last-child, .title i { background: #63d88a; }
 .screen { background: #242424; border-radius: .4em; padding: .45em 1em; min-width: 12em; }
-.screen.selected { background: #b96104; color: white; }
+.screen.selected { background: #b35d04; color: white; }
 .screen svg:last-child { margin-left: auto; }
 .screen:not(.selected) svg:last-child { visibility: hidden; }
 .rail { grid-area: rail; flex-direction: column; gap: .55em; padding: .2em 0 .3em .4em; color: #c0bdb9; }
