@@ -90,7 +90,10 @@ internal static class LauncherSearchProjection
             return titleScore;
         }
 
+        // The group label is in the current language, so "Verbindung" finds a
+        // connection as "connection" does.
         var secondaryScore = candidate.SearchTerms
+            .Prepend(candidate.Group)
             .Select(term => MatchScore(term, query))
             .DefaultIfEmpty(NoMatch)
             .Min();

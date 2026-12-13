@@ -1547,10 +1547,10 @@
     <value>ローカルメタデータの保持: 最大{entries, number}件（{days}日間）。</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>履歴プライバシー設定を利用できません（{code}）。</value>
+    <value>{code, select, InvalidRecord {履歴プライバシー設定を利用できません。セッションのレコードが無効です。} InvalidHistoryData {履歴プライバシー設定を利用できません。保存済みの履歴が破損しています。} InvalidRetentionData {履歴プライバシー設定を利用できません。保存済みの設定が破損しています。} Conflict {履歴プライバシー設定が別の場所で変更されました。もう一度お試しください。} StorageUnavailable {履歴プライバシー設定を利用できません。データが使用中かロックされています。しばらくしてからもう一度お試しください。} StorageFailure {履歴プライバシー設定を利用できません。Asura はデータを読み書きできませんでした。} Cancelled {履歴プライバシー設定の読み込みがキャンセルされました。} other {履歴プライバシー設定を利用できません。}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>最近のセッション一覧を保存できませんでした。{reason}</value>
+    <value>{code, select, InvalidRecord {最近のセッション一覧を保存できませんでした。セッションのレコードが無効です。} InvalidHistoryData {最近のセッション一覧を保存できませんでした。保存済みの履歴が破損しています。} InvalidRetentionData {最近のセッション一覧を保存できませんでした。保存済みの履歴プライバシー設定が破損しています。} Conflict {最近のセッション一覧を保存できませんでした。一覧が別の場所で変更されました。もう一度お試しください。} StorageUnavailable {最近のセッション一覧を保存できませんでした。データが使用中かロックされています。しばらくしてからもう一度お試しください。} StorageFailure {最近のセッション一覧を保存できませんでした。Asura はデータを読み書きできませんでした。} Cancelled {最近のセッション一覧の保存がキャンセルされました。} other {最近のセッション一覧を保存できませんでした。}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>「{query}」に一致する保持済みセッションはありません。</value>
@@ -1574,10 +1574,10 @@
     <value>最近のセッションでは名前、時刻、および同様の詳細のみが保持されます。ターミナルのコマンドと出力は保存されません。</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>最近のセッションのメタデータは一時的に利用できません（{code}）。</value>
+    <value>最近のセッションのメタデータは一時的に利用できません。</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>最近のセッションのメタデータは利用できません（{code}）。</value>
+    <value>{code, select, InvalidRecord {最近のセッションのメタデータは利用できません。セッションのレコードが無効です。} InvalidHistoryData {最近のセッションのメタデータは利用できません。保存済みの履歴が破損しています。} InvalidRetentionData {最近のセッションのメタデータは利用できません。保存済みの履歴プライバシー設定が破損しています。} Conflict {最近のセッションのメタデータが別の場所で変更されました。もう一度お試しください。} StorageUnavailable {最近のセッションのメタデータは利用できません。データが使用中かロックされています。しばらくしてからもう一度お試しください。} StorageFailure {最近のセッションのメタデータは利用できません。Asura はデータを読み書きできませんでした。} Cancelled {最近のセッションのメタデータの読み込みがキャンセルされました。} other {最近のセッションのメタデータは利用できません。}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>操作がキャンセルされました。</value>
@@ -2656,14 +2656,26 @@
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>作業の横のパネルで Web ページを表示</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>ブラウザ ウェブ</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>作成 新規 新しい パネル</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>データベース</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>SQLite、PostgreSQL、MySQL にクエリを実行</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>データベース</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>コンテナ、イメージ、ボリューム、ネットワーク</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>コンテナ イメージ ボリューム ネットワーク</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>ファイル</value>
@@ -2671,11 +2683,20 @@
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>ローカルまたは保存済み接続上のファイルを参照</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>ファイル ファイルビューア</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>ステージング、コミット、履歴の閲覧</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>リポジトリ コミット ブランチ 差分</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>クラスターリソース、マニフェスト、Pod ログ</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>クラスター オーケストレーション</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>プロセス</value>
@@ -2683,17 +2704,26 @@
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>このコンピューターで実行中のプロセスを監視</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>プロセス プロセスモニタ タスクマネージャー</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>統計</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>CPU、メモリ、ディスク、ネットワークのリアルタイム使用状況</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>統計 メトリクス ローカル</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>ターミナル</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>このコンピューターのデフォルトシェル</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>ターミナル ローカル シェル タブ</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>このパネルに未読の通知があります</value>
@@ -2827,9 +2857,6 @@
   <data name="RouteKindMissing" xml:space="preserve">
     <value>見つかりません</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>プロキシ</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>保存する前にこの利用できないルートを削除してください。</value>
   </data>
@@ -2912,13 +2939,13 @@
     <value>ローカルエージェントの監査証跡が利用できないか無効です。</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>保存済みの接続とワークスペースが利用できません ({code})。</value>
+    <value>{code, select, StorageUnavailable {保存済みの接続とワークスペースが利用できません。データが使用中かロックされています。別の Asura が実行中の場合は終了してから、もう一度お試しください。} StorageFailure {保存済みの接続とワークスペースが利用できません。Asura はデータを読み書きできませんでした。} InvalidDefinition {保存済みの接続とワークスペースが利用できません。一部の保存済みデータが破損しています。} UnsupportedSchema {保存済みの接続とワークスペースが利用できません。データは、このバージョンの Asura では読み取れない形式で保存されています。} other {保存済みの接続とワークスペースが利用できません。}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>復旧するワークスペースを選択</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>ローカルアプリケーションデータが利用できません ({code})。</value>
+    <value>{code, select, StorageUnavailable {ローカルアプリケーションデータが利用できません。データが使用中かロックされています。別の Asura が実行中の場合は終了してから、もう一度お試しください。} StorageFailure {ローカルアプリケーションデータが利用できません。Asura はデータを読み書きできませんでした。} other {ローカルアプリケーションデータが利用できません。}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>このローカルボールトを読み取れませんでした。プロファイルファイルを確認するかバックアップから復元してから、Asura を再度開いてください。</value>

@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Batalkan Merge?} Rebase {Batalkan Rebase?} CherryPick {Batalkan Cherry-Pick?} Revert {Batalkan Revert?} Bisect {Batalkan Bisect?} other {Batalkan Operasi?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Tidak didukung di sini} GitUnavailable {Git tidak tersedia} NotARepository {Bukan repositori Git} CommandFailed {Git melaporkan kesalahan} InvalidResponse {Output Git tidak terbaca} ConnectionFailed {Tidak dapat terhubung} TimedOut {Waktu habis} Cancelled {Dibatalkan} OwnershipUntrusted {Pemilik repositori tidak tepercaya} CredentialStorageFailed {Kredensial tidak disimpan} AuthenticationRequired {Perlu masuk} other {Gagal}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>Belum ada operasi di panel ini.</value>
@@ -1044,7 +1044,7 @@ Objek file, tahap 3: {fileObject}</value>
     <value>Nama / versi</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Penyelesaian Git Flow · Feature {name} · {completed}/{total} langkah selesai} Release {Penyelesaian Git Flow · Release {name} · {completed}/{total} langkah selesai} Hotfix {Penyelesaian Git Flow · Hotfix {name} · {completed}/{total} langkah selesai} other {Penyelesaian Git Flow · {identifier} {name} · {completed}/{total} langkah selesai}}</value>
+    <value>{kind, select, Feature {Penyelesaian Git Flow · fitur “{name}” · {completed}/{total} langkah selesai} Release {Penyelesaian Git Flow · rilis “{name}” · {completed}/{total} langkah selesai} Hotfix {Penyelesaian Git Flow · hotfix “{name}” · {completed}/{total} langkah selesai} other {Penyelesaian Git Flow · branch “{name}” · {completed}/{total} langkah selesai}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Tidak dapat membaca penyelesaian Git Flow</value>

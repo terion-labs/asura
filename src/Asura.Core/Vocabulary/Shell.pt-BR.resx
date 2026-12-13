@@ -1540,10 +1540,10 @@
     <value>Retenção local de metadados: até {entries, number} registros por {days} dias.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>As configurações de privacidade do histórico estão indisponíveis ({code}).</value>
+    <value>{code, select, InvalidRecord {As configurações de privacidade do histórico estão indisponíveis. Um registro de sessão é inválido.} InvalidHistoryData {As configurações de privacidade do histórico estão indisponíveis. O histórico salvo está danificado.} InvalidRetentionData {As configurações de privacidade do histórico estão indisponíveis. As configurações salvas estão danificadas.} Conflict {As configurações de privacidade do histórico foram alteradas em outro lugar. Tente novamente.} StorageUnavailable {As configurações de privacidade do histórico estão indisponíveis. Os dados estão em uso ou bloqueados. Tente novamente em instantes.} StorageFailure {As configurações de privacidade do histórico estão indisponíveis. O Asura não conseguiu ler nem gravar os dados.} Cancelled {O carregamento das configurações de privacidade do histórico foi cancelado.} other {As configurações de privacidade do histórico estão indisponíveis.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>O Asura não conseguiu salvar a lista de sessões recentes. {reason}</value>
+    <value>{code, select, InvalidRecord {O Asura não conseguiu salvar a lista de sessões recentes. Um registro de sessão é inválido.} InvalidHistoryData {O Asura não conseguiu salvar a lista de sessões recentes. O histórico salvo está danificado.} InvalidRetentionData {O Asura não conseguiu salvar a lista de sessões recentes. As configurações de privacidade do histórico salvas estão danificadas.} Conflict {O Asura não conseguiu salvar a lista de sessões recentes. A lista foi alterada em outro lugar. Tente novamente.} StorageUnavailable {O Asura não conseguiu salvar a lista de sessões recentes. Os dados estão em uso ou bloqueados. Tente novamente em instantes.} StorageFailure {O Asura não conseguiu salvar a lista de sessões recentes. O Asura não conseguiu ler nem gravar os dados.} Cancelled {O salvamento da lista de sessões recentes foi cancelado.} other {O Asura não conseguiu salvar a lista de sessões recentes.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>Nenhuma sessão retida corresponde a “{query}”.</value>
@@ -1567,10 +1567,10 @@
     <value>As sessões recentes mantêm apenas nomes, horários e detalhes semelhantes. Comandos e saídas do terminal não são armazenados.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Os metadados de sessões recentes estão temporariamente indisponíveis ({code}).</value>
+    <value>Os metadados de sessões recentes estão temporariamente indisponíveis.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Os metadados de sessões recentes estão indisponíveis ({code}).</value>
+    <value>{code, select, InvalidRecord {Os metadados de sessões recentes estão indisponíveis. Um registro de sessão é inválido.} InvalidHistoryData {Os metadados de sessões recentes estão indisponíveis. O histórico salvo está danificado.} InvalidRetentionData {Os metadados de sessões recentes estão indisponíveis. As configurações de privacidade do histórico salvas estão danificadas.} Conflict {Os metadados de sessões recentes foram alterados em outro lugar. Tente novamente.} StorageUnavailable {Os metadados de sessões recentes estão indisponíveis. Os dados estão em uso ou bloqueados. Tente novamente em instantes.} StorageFailure {Os metadados de sessões recentes estão indisponíveis. O Asura não conseguiu ler nem gravar os dados.} Cancelled {O carregamento dos metadados de sessões recentes foi cancelado.} other {Os metadados de sessões recentes estão indisponíveis.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>Foi cancelada.</value>
@@ -2649,14 +2649,26 @@
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Páginas web em um painel ao lado do seu trabalho</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>navegador</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>criar novo nova painel</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Banco de dados</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>Consulte SQLite, PostgreSQL ou MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>banco de dados</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Contêineres, imagens, volumes e redes</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>contêiner imagem rede</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>Arquivos</value>
@@ -2664,11 +2676,20 @@
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Navegue pelos arquivos aqui ou em uma conexão salva</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>arquivo arquivos visualizador de arquivos</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Faça stage, commit e navegue pelo histórico</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>repositório diferenças</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Recursos de cluster, manifestos e logs de pods</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>orquestração</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Processos</value>
@@ -2676,17 +2697,26 @@
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Acompanhe os processos em execução neste computador</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>processo processos monitor de processos gerenciador de tarefas</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Estatísticas</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Uso em tempo real de CPU, memória, disco e rede</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>estatísticas métricas local</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Terminal</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Seu shell padrão neste computador</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>local console aba</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>Este painel tem uma notificação não lida</value>
@@ -2820,9 +2850,6 @@
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Ausente</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Remova esta rota indisponível antes de salvar.</value>
   </data>
@@ -2905,13 +2932,13 @@
     <value>A trilha de auditoria do agente local está indisponível ou inválida.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>As conexões e os espaços de trabalho salvos estão indisponíveis ({code}).</value>
+    <value>{code, select, StorageUnavailable {As conexões e os espaços de trabalho salvos estão indisponíveis. Os dados estão em uso ou bloqueados. Se outra cópia do Asura estiver em execução, feche-a e tente novamente.} StorageFailure {As conexões e os espaços de trabalho salvos estão indisponíveis. O Asura não conseguiu ler nem gravar os dados.} InvalidDefinition {As conexões e os espaços de trabalho salvos estão indisponíveis. Alguns dados salvos estão danificados.} UnsupportedSchema {As conexões e os espaços de trabalho salvos estão indisponíveis. Os dados estão salvos em um formato que esta versão do Asura não consegue ler.} other {As conexões e os espaços de trabalho salvos estão indisponíveis.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Escolha um espaço de trabalho para recuperar</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>Os dados locais do aplicativo estão indisponíveis ({code}).</value>
+    <value>{code, select, StorageUnavailable {Os dados locais do aplicativo estão indisponíveis. Os dados estão em uso ou bloqueados. Se outra cópia do Asura estiver em execução, feche-a e tente novamente.} StorageFailure {Os dados locais do aplicativo estão indisponíveis. O Asura não conseguiu ler nem gravar os dados.} other {Os dados locais do aplicativo estão indisponíveis.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>O Asura não conseguiu ler este cofre local. Verifique os arquivos do perfil ou restaure-os de um backup e reabra o Asura.</value>

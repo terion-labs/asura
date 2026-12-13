@@ -164,18 +164,29 @@
       <TextBlock Grid.Column="1" VerticalAlignment="Center" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" IsVisible="{Binding HasNoWorkspaces}" Text="{x:Static v:ShellText.LauncherNoSavedWorkspaces}" />
     </Grid>
 
-    <Grid Grid.Row="4" VerticalAlignment="Top" ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceLg}">
+    <!-- Side by side while each has room for its rows, one under the other
+         in a narrow panel. A heading's links take the line under it when the
+         line is too short for both, as a translation makes it sooner. -->
+    <controls:CardGridPanel
+        Grid.Row="4"
+        VerticalAlignment="Top"
+        MinItemWidth="{controls:TextScaled 320}"
+        MaxColumns="2"
+        Spacing="{DynamicResource ShellSpaceLg}">
       <Grid RowDefinitions="Auto,*" RowSpacing="{DynamicResource ShellSpaceSm}">
-        <Grid ColumnDefinitions="*,Auto">
+        <!-- The links stand flush with the card's edges, with only the
+             room above and below that a stacked mark needs: with none, the
+             button cut the top of a Vietnamese or Thai title. -->
+        <controls:SplitRow Spacing="{DynamicResource ShellSpaceMd}" LineSpacing="{DynamicResource ShellSpaceXs}">
           <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
             <TextBlock VerticalAlignment="Center" Classes="Headline" Text="{x:Static v:ShellText.LauncherSavedConnectionsHeading}" />
             <components:CountPill Value="{Binding SavedConnectionShortcutCount}" />
           </StackPanel>
-          <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceMd}">
-            <Button Classes="TextButton" Click="OnManageConnectionsClick" Content="{x:Static v:ShellText.LauncherManageConnections}" AutomationProperties.Name="{x:Static v:ShellText.LauncherManageConnections}" />
-            <Button Classes="TextButton" Click="OnAddConnectionClick" Content="{x:Static v:ShellText.LauncherAddConnection}" AutomationProperties.Name="{x:Static v:ShellText.LauncherAddConnection}" />
-          </StackPanel>
-        </Grid>
+          <WrapPanel VerticalAlignment="Center" Orientation="Horizontal" ItemSpacing="{DynamicResource ShellSpaceMd}" LineSpacing="{DynamicResource ShellSpaceXs}">
+            <Button MinHeight="0" Padding="{controls:Inset Vertical=Xs}" Classes="TextButton" Click="OnManageConnectionsClick" Content="{x:Static v:ShellText.LauncherManageConnections}" AutomationProperties.Name="{x:Static v:ShellText.LauncherManageConnections}" />
+            <Button MinHeight="0" Padding="{controls:Inset Vertical=Xs}" Classes="TextButton" Click="OnAddConnectionClick" Content="{x:Static v:ShellText.LauncherAddConnection}" AutomationProperties.Name="{x:Static v:ShellText.LauncherAddConnection}" />
+          </WrapPanel>
+        </controls:SplitRow>
         <controls:SurfaceCard Tone="Sunken" ClipsContent="True" Padding="0" Grid.Row="1" VerticalAlignment="Top" MaxHeight="420">
           <ScrollViewer HorizontalScrollBarVisibility="Disabled">
             <ItemsControl Classes="StretchItems" ItemsSource="{Binding SavedConnectionShortcuts}">
@@ -192,14 +203,14 @@
         </controls:SurfaceCard>
       </Grid>
 
-      <Grid Grid.Column="1" RowDefinitions="Auto,*" RowSpacing="{DynamicResource ShellSpaceSm}">
-        <Grid ColumnDefinitions="*,Auto">
+      <Grid RowDefinitions="Auto,*" RowSpacing="{DynamicResource ShellSpaceSm}">
+        <controls:SplitRow Spacing="{DynamicResource ShellSpaceMd}" LineSpacing="{DynamicResource ShellSpaceXs}">
           <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
             <TextBlock VerticalAlignment="Center" Classes="Headline" Text="{x:Static v:ShellText.LauncherSavedScreensHeading}" />
             <components:CountPill Value="{Binding Screens.Count}" />
           </StackPanel>
-          <Button Grid.Column="1" VerticalAlignment="Center" MinHeight="0" Padding="0" Classes="TextButton" Click="OnShowLayoutDesignerClick" Content="{x:Static v:ShellText.LauncherLayoutDesigner}" AutomationProperties.Name="{x:Static v:ShellText.LauncherLayoutDesigner}" />
-        </Grid>
+          <Button VerticalAlignment="Center" MinHeight="0" Padding="{controls:Inset Vertical=Xs}" Classes="TextButton" Click="OnShowLayoutDesignerClick" Content="{x:Static v:ShellText.LauncherLayoutDesigner}" AutomationProperties.Name="{x:Static v:ShellText.LauncherLayoutDesigner}" />
+        </controls:SplitRow>
         <controls:SurfaceCard Tone="Sunken" ClipsContent="True" Padding="0" Grid.Row="1" VerticalAlignment="Top" MaxHeight="420">
           <ScrollViewer HorizontalScrollBarVisibility="Disabled">
             <ItemsControl Classes="StretchItems" ItemsSource="{Binding Screens}">
@@ -238,7 +249,7 @@
           </ScrollViewer>
         </controls:SurfaceCard>
       </Grid>
-    </Grid>
+    </controls:CardGridPanel>
 
     <!-- What has been open before, beside what can be opened now. One answer to
          "what do I open", rather than a shortcut list here and a browser for it

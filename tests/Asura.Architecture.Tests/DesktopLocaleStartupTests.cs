@@ -196,6 +196,43 @@ public sealed class DesktopLocaleStartupTests
         Assert.NotNull(LocaleResolution.SpecificRegion(system.FormatLocale));
     }
 
+    [Fact]
+    public void Only_a_language_chosen_in_settings_is_handed_to_the_system_frameworks()
+    {
+        var system = new SystemLocale(["en-US"], "en-US", ClockPreference.System);
+        IReadOnlyList<string> shipped = ["en", "de"];
+        LocaleStartup Startup(string? chosen)
+        {
+            var preferences = new LocalePreferences(chosen, null, ClockPreference.System);
+            return new LocaleStartup(preferences, system, shipped, LocaleResolution.Resolve(preferences, system, shipped));
+        }
+
+        Assert.Equal("de", DesktopLocaleStartup.SystemFrameworkLanguage(Startup("de")));
+        Assert.Null(DesktopLocaleStartup.SystemFrameworkLanguage(Startup(null)));
+    }
+
+    [Fact]
+    public void The_macos_language_override_is_what_the_frameworks_read_until_it_is_withdrawn()
+    {
+        if (!OperatingSystem.IsMacOS())
+        {
+            return;
+        }
+
+        var before = MacOsSystemLocale.TryRead()?.PreferredLanguages;
+        try
+        {
+            Assert.True(MacOsSystemLocale.PreferLanguage("de"));
+            Assert.Equal(["de"], MacOsSystemLocale.TryRead()?.PreferredLanguages);
+        }
+        finally
+        {
+            MacOsSystemLocale.PreferLanguage(null);
+        }
+
+        Assert.Equal(before, MacOsSystemLocale.TryRead()?.PreferredLanguages);
+    }
+
     private static string FindRepositoryRoot()
     {
         for (var directory = new DirectoryInfo(AppContext.BaseDirectory); directory is not null; directory = directory.Parent)

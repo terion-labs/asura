@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Keskeytetäänkö yhdistäminen?} Rebase {Keskeytetäänkö rebase?} CherryPick {Keskeytetäänkö cherry-pick?} Revert {Keskeytetäänkö palautus?} Bisect {Keskeytetäänkö bisect?} other {Keskeytetäänkö toiminto?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Ei tuettu tässä} GitUnavailable {Git ei ole käytettävissä} NotARepository {Ei Git-arkisto} CommandFailed {Git ilmoitti virheestä} InvalidResponse {Lukukelvoton Git-tuloste} ConnectionFailed {Yhteyttä ei voitu muodostaa} TimedOut {Aikakatkaisu} Cancelled {Peruutettu} OwnershipUntrusted {Arkiston omistajaan ei luoteta} CredentialStorageFailed {Tunnistetietoja ei tallennettu} AuthenticationRequired {Kirjautuminen vaaditaan} other {Epäonnistui}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>Tässä paneelissa ei ole vielä toimintoja.</value>
@@ -1042,7 +1042,7 @@
     <value>Nimi / versio</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Git Flow -viimeistely · Feature {name} · {completed}/{total} vaihetta suoritettu} Release {Git Flow -viimeistely · Release {name} · {completed}/{total} vaihetta suoritettu} Hotfix {Git Flow -viimeistely · Hotfix {name} · {completed}/{total} vaihetta suoritettu} other {Git Flow -viimeistely · {identifier} {name} · {completed}/{total} vaihetta suoritettu}}</value>
+    <value>{kind, select, Feature {Git Flow -viimeistely · feature-haara ”{name}” · {completed}/{total} vaihetta suoritettu} Release {Git Flow -viimeistely · release-haara ”{name}” · {completed}/{total} vaihetta suoritettu} Hotfix {Git Flow -viimeistely · hotfix-haara ”{name}” · {completed}/{total} vaihetta suoritettu} other {Git Flow -viimeistely · haara ”{name}” · {completed}/{total} vaihetta suoritettu}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Git Flow -viimeistelyä ei voitu lukea</value>

@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Merge megszakítása?} Rebase {Rebase megszakítása?} CherryPick {Cherry-pick megszakítása?} Revert {Revert megszakítása?} Bisect {Bisect megszakítása?} other {Művelet megszakítása?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Itt nem támogatott} GitUnavailable {A Git nem érhető el} NotARepository {Nem Git-tároló} CommandFailed {A Git hibát jelzett} InvalidResponse {Olvashatatlan Git-kimenet} ConnectionFailed {Nem sikerült csatlakozni} TimedOut {Időtúllépés} Cancelled {Megszakítva} OwnershipUntrusted {A tároló tulajdonosa nem megbízható} CredentialStorageFailed {A hitelesítő adatok nincsenek mentve} AuthenticationRequired {Bejelentkezés szükséges} other {Sikertelen}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>Még nincsenek műveletek ezen a panelen.</value>
@@ -1044,7 +1044,7 @@ Fájlobjektum, 3. fázis: {fileObject}</value>
     <value>Név / verzió</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Git Flow befejezés · Feature {name} · {completed}/{total} lépés kész} Release {Git Flow befejezés · Release {name} · {completed}/{total} lépés kész} Hotfix {Git Flow befejezés · Hotfix {name} · {completed}/{total} lépés kész} other {Git Flow befejezés · {identifier} {name} · {completed}/{total} lépés kész}}</value>
+    <value>{kind, select, Feature {Git Flow befejezés · „{name}” feature · {completed}/{total} lépés kész} Release {Git Flow befejezés · „{name}” kiadás · {completed}/{total} lépés kész} Hotfix {Git Flow befejezés · „{name}” hotfix · {completed}/{total} lépés kész} other {Git Flow befejezés · „{name}” ág · {completed}/{total} lépés kész}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Nem sikerült beolvasni a Git Flow-befejezést</value>

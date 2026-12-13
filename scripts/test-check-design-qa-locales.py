@@ -61,8 +61,8 @@ class LocaleLayoutTests(unittest.TestCase):
         self.assertEqual(findings[key].captures, {"settings-appearance", "settings-about"})
         self.assertIn("de: Erscheinungsbild", findings[key].texts)
 
-    def test_a_capture_at_an_enlarged_text_size_is_not_compared(self) -> None:
-        self.write("en", [])
+    def test_a_capture_at_an_enlarged_text_size_is_compared_like_the_rest(self) -> None:
+        self.write("en", [place("settings-terminal-scale-200", "trimmed", "SettingsView", TITLE, "Appearance")])
         self.write(
             "de",
             [
@@ -70,7 +70,12 @@ class LocaleLayoutTests(unittest.TestCase):
                 place("settings-terminal-scale-200", "trimmed", "SettingsView", TITLE, "Erscheinungsbild"),
             ],
         )
-        self.assertEqual(locales.compare(self.root, set()), {})
+
+        findings = locales.compare(self.root, set())
+
+        key = ("SettingsView", "broken", "SettingsView[0]/Grid[0]/TextBlock[0]")
+        self.assertEqual(list(findings), [key])
+        self.assertEqual(findings[key].captures, {"settings-appearance-scale-250"})
 
     def test_an_accepted_place_is_not_reported(self) -> None:
         self.write("en", [])

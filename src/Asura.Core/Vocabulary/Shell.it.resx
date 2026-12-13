@@ -1547,10 +1547,10 @@ Esegue automaticamente:
     <value>Conservazione metadati locali: fino a {entries, number} record per {days} giorni.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>Le impostazioni sulla privacy della cronologia non sono disponibili ({code}).</value>
+    <value>{code, select, InvalidRecord {Le impostazioni sulla privacy della cronologia non sono disponibili. Un record di sessione non è valido.} InvalidHistoryData {Le impostazioni sulla privacy della cronologia non sono disponibili. La cronologia salvata è danneggiata.} InvalidRetentionData {Le impostazioni sulla privacy della cronologia non sono disponibili. Le impostazioni salvate sono danneggiate.} Conflict {Le impostazioni sulla privacy della cronologia sono state modificate altrove. Riprova.} StorageUnavailable {Le impostazioni sulla privacy della cronologia non sono disponibili. I dati sono in uso o bloccati. Riprova tra poco.} StorageFailure {Le impostazioni sulla privacy della cronologia non sono disponibili. Asura non è riuscito a leggere o scrivere i dati.} Cancelled {Il caricamento delle impostazioni sulla privacy della cronologia è stato annullato.} other {Le impostazioni sulla privacy della cronologia non sono disponibili.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura non ha potuto salvare l'elenco delle sessioni recenti. {reason}</value>
+    <value>{code, select, InvalidRecord {Asura non ha potuto salvare l'elenco delle sessioni recenti. Un record di sessione non è valido.} InvalidHistoryData {Asura non ha potuto salvare l'elenco delle sessioni recenti. La cronologia salvata è danneggiata.} InvalidRetentionData {Asura non ha potuto salvare l'elenco delle sessioni recenti. Le impostazioni sulla privacy della cronologia salvate sono danneggiate.} Conflict {Asura non ha potuto salvare l'elenco delle sessioni recenti. L'elenco è stato modificato altrove. Riprova.} StorageUnavailable {Asura non ha potuto salvare l'elenco delle sessioni recenti. I dati sono in uso o bloccati. Riprova tra poco.} StorageFailure {Asura non ha potuto salvare l'elenco delle sessioni recenti. Asura non è riuscito a leggere o scrivere i dati.} Cancelled {Il salvataggio dell'elenco delle sessioni recenti è stato annullato.} other {Asura non ha potuto salvare l'elenco delle sessioni recenti.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>Nessuna sessione conservata corrisponde a “{query}”.</value>
@@ -1574,10 +1574,10 @@ Esegue automaticamente:
     <value>Le sessioni recenti conservano solo nomi, orari e dettagli simili. I comandi e l'output del terminale non vengono memorizzati.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>I metadati delle sessioni recenti non sono temporaneamente disponibili ({code}).</value>
+    <value>I metadati delle sessioni recenti non sono temporaneamente disponibili.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>I metadati delle sessioni recenti non sono disponibili ({code}).</value>
+    <value>{code, select, InvalidRecord {I metadati delle sessioni recenti non sono disponibili. Un record di sessione non è valido.} InvalidHistoryData {I metadati delle sessioni recenti non sono disponibili. La cronologia salvata è danneggiata.} InvalidRetentionData {I metadati delle sessioni recenti non sono disponibili. Le impostazioni sulla privacy della cronologia salvate sono danneggiate.} Conflict {I metadati delle sessioni recenti sono stati modificati altrove. Riprova.} StorageUnavailable {I metadati delle sessioni recenti non sono disponibili. I dati sono in uso o bloccati. Riprova tra poco.} StorageFailure {I metadati delle sessioni recenti non sono disponibili. Asura non è riuscito a leggere o scrivere i dati.} Cancelled {Il caricamento dei metadati delle sessioni recenti è stato annullato.} other {I metadati delle sessioni recenti non sono disponibili.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>L'operazione è stata annullata.</value>
@@ -2656,14 +2656,26 @@ Esegue automaticamente:
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Pagine web in un pannello accanto al tuo lavoro</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>navigazione</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>crea nuovo nuova pannello</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Database</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>Esegui query su SQLite, PostgreSQL o MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>base dati</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Container, immagini, volumi e reti</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>contenitore immagine rete</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>File</value>
@@ -2671,11 +2683,20 @@ Esegue automaticamente:
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Esplora i file qui o su una connessione salvata</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>visualizzatore di file</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Esegui stage, commit e sfoglia la cronologia</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>ramo differenze</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Risorse del cluster, manifest e log dei pod</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>orchestrazione</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Processi</value>
@@ -2683,17 +2704,26 @@ Esegue automaticamente:
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Monitora i processi in esecuzione su questo computer</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>processo processi monitor processi gestione attività</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Statistiche</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Utilizzo in tempo reale di CPU, memoria, disco e rete</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>statistiche metriche locale</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Terminale</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>La tua shell predefinita su questo computer</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>locale console scheda</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>Questo pannello ha una notifica non letta</value>
@@ -2827,9 +2857,6 @@ Esegue automaticamente:
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Mancante</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Rimuovi questo percorso non disponibile prima di salvare.</value>
   </data>
@@ -2912,13 +2939,13 @@ Esegue automaticamente:
     <value>Il registro di audit dell'agente locale non è disponibile o non è valido.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>Le connessioni e le aree di lavoro salvate non sono disponibili ({code}).</value>
+    <value>{code, select, StorageUnavailable {Le connessioni e le aree di lavoro salvate non sono disponibili. I dati sono in uso o bloccati. Se è in esecuzione un'altra copia di Asura, chiudila e riprova.} StorageFailure {Le connessioni e le aree di lavoro salvate non sono disponibili. Asura non è riuscito a leggere o scrivere i dati.} InvalidDefinition {Le connessioni e le aree di lavoro salvate non sono disponibili. Alcuni dati salvati sono danneggiati.} UnsupportedSchema {Le connessioni e le aree di lavoro salvate non sono disponibili. I dati sono salvati in un formato che questa versione di Asura non sa leggere.} other {Le connessioni e le aree di lavoro salvate non sono disponibili.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Scegli un'area di lavoro da ripristinare</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>I dati locali dell'applicazione non sono disponibili ({code}).</value>
+    <value>{code, select, StorageUnavailable {I dati locali dell'applicazione non sono disponibili. I dati sono in uso o bloccati. Se è in esecuzione un'altra copia di Asura, chiudila e riprova.} StorageFailure {I dati locali dell'applicazione non sono disponibili. Asura non è riuscito a leggere o scrivere i dati.} other {I dati locali dell'applicazione non sono disponibili.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura non è riuscito a leggere questo vault locale. Controlla i file del profilo o ripristinali da un backup, quindi riapri Asura.</value>

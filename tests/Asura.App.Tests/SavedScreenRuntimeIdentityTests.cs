@@ -1472,10 +1472,9 @@ public sealed class SavedScreenRuntimeIdentityTests
 
         Assert.False(drain.IsSuccess);
         Assert.Equal(ApplicationRunErrorCode.StorageFailure, drain.Error!.Code);
-        Assert.Contains(
-            "Completion persistence failed",
-            drain.Error.Message,
-            StringComparison.Ordinal);
+        Assert.Equal(
+            "Asura couldn't save the list of recent sessions. Asura couldn't read or write the data.",
+            drain.Error.Message);
         Assert.Equal(RecentSessionOutcome.Active, Assert.Single(store.Snapshot).Outcome);
     }
 

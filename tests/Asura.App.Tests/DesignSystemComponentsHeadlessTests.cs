@@ -450,6 +450,131 @@ public sealed class DesignSystemComponentsHeadlessTests
         Assert.Equal([50d, 100d], SegmentStripPanel.SegmentWidths([100, 200], 150));
     }
 
+    /// <summary>
+    /// Short of room for every label at its comfortable padding, the segments
+    /// give up the padding they can spare, equally, and only past that their
+    /// labels' width, in proportion.
+    /// </summary>
+    [Fact]
+    public void Squeezed_segments_give_up_padding_before_their_labels()
+    {
+        Assert.Equal([90d, 190d], SegmentStripPanel.SegmentWidths([100, 200], 280, [16, 16]));
+        Assert.Equal([50d, 100d], SegmentStripPanel.SegmentWidths([116, 216], 150, [16, 16]));
+    }
+
+    /// <summary>
+    /// Five tabs in a strip narrower than their padded widths keep their
+    /// whole labels while the padding can pay for the difference.
+    /// </summary>
+    [Fact]
+    public Task A_squeezed_strip_keeps_every_label_whole_while_its_padding_can_give() =>
+        RunHeadlessAsync(window =>
+        {
+            var segmented = new SegmentedControl
+            {
+                ItemsSource = new[] { "Overview", "Manifest", "Logs", "Ports", "Actions" },
+                HorizontalAlignment = Avalonia.Layout.HorizontalAlignment.Left,
+            };
+            Show(window, segmented);
+            Dispatcher.UIThread.RunJobs();
+            window.UpdateLayout();
+            // With room to spare the strip is five equal shares; its natural
+            // width is the five segments' own, inside the track.
+            var strip = segmented.GetVisualDescendants().OfType<SegmentStripPanel>().Single();
+            var natural = strip.Children.Sum(segment => segment.DesiredSize.Width)
+                + segmented.Bounds.Width - strip.Bounds.Width;
+            var labels = segmented.GetVisualDescendants().OfType<TextBlock>().ToArray();
+            Assert.Equal(5, labels.Length);
+            var wanted = labels.Select(label => label.DesiredSize.Width).ToArray();
+            // The room a label is given is its presenter's, inside the padding.
+            double[] Room() => [.. labels.Select(label => Assert.IsAssignableFrom<Visual>(label.GetVisualParent()).Bounds.Width)];
+
+            // Each of the five can spare its padding down to the minimum on both sides.
+            var spare = segmented.GetVisualDescendants().OfType<YieldingInset>()
+                .Sum(inset => YieldingInset.Slack(inset.Padding));
+            Assert.True(spare > 0);
+            segmented.Width = natural - spare;
+            window.UpdateLayout();
+
+            Assert.All(Room().Zip(wanted), pair => Assert.True(pair.First >= pair.Second - 0.01));
+
+            segmented.Width = natural - spare - 40;
+            window.UpdateLayout();
+
+            Assert.All(Room().Zip(wanted), pair => Assert.True(pair.First < pair.Second));
+        });
+
+    /// <summary>
+    /// In a settings row a strip whose labels are wider than the row stands
+    /// its segments one under another, each label whole, and goes back to one
+    /// line when the row has the width again.
+    /// </summary>
+    [Fact]
+    public Task A_strip_in_a_settings_row_stacks_when_its_labels_do_not_fit() =>
+        RunHeadlessAsync(window =>
+        {
+            var segmented = new SegmentedControl
+            {
+                ItemsSource = new[] { "Kompakt", "Normal", "Geräumig" },
+                HorizontalAlignment = Avalonia.Layout.HorizontalAlignment.Left,
+            };
+            Show(window, new SettingRow { Label = "Density", Content = segmented });
+            Dispatcher.UIThread.RunJobs();
+            window.UpdateLayout();
+            var strip = segmented.GetVisualDescendants().OfType<SegmentStripPanel>().Single();
+            Assert.True(strip.StacksWhenShort);
+            var segments = strip.Children.ToArray();
+            Assert.All(segments, segment => Assert.Equal(segments[0].Bounds.Y, segment.Bounds.Y));
+            var labels = segmented.GetVisualDescendants().OfType<TextBlock>().ToArray();
+
+            // Narrower than the three labels at their least padding.
+            segmented.Width = labels.Sum(label => label.DesiredSize.Width);
+            window.UpdateLayout();
+
+            Assert.True(segments[1].Bounds.Y >= segments[0].Bounds.Bottom);
+            Assert.True(segments[2].Bounds.Y >= segments[1].Bounds.Bottom);
+            Assert.All(labels, label => Assert.DoesNotContain(label.TextLayout.TextLines, line => line.HasCollapsed));
+
+            segmented.Width = double.NaN;
+            window.UpdateLayout();
+
+            Assert.All(segments, segment => Assert.Equal(segments[0].Bounds.Y, segment.Bounds.Y));
+        });
+
+    /// <summary>
+    /// A heading keeps its links at the trailing end of its line while both
+    /// fit, and puts them on the next line from the leading edge when they
+    /// do not.
+    /// </summary>
+    [Fact]
+    public Task A_heading_puts_its_links_on_the_next_line_when_the_row_is_too_short() =>
+        RunHeadlessAsync(window =>
+        {
+            var heading = new TextBlock { Text = "Saved connections" };
+            var links = new TextBlock { Text = "Manage Connections…" };
+            var row = new SplitRow { Spacing = 12, LineSpacing = 4, Children = { heading, links } };
+            var host = new Border
+            {
+                Width = 600,
+                HorizontalAlignment = Avalonia.Layout.HorizontalAlignment.Left,
+                VerticalAlignment = Avalonia.Layout.VerticalAlignment.Top,
+                Child = row,
+            };
+            Show(window, host);
+            Dispatcher.UIThread.RunJobs();
+            window.UpdateLayout();
+
+            Assert.Equal(0, links.Bounds.Y);
+            Assert.Equal(600, links.Bounds.Right, 3);
+
+            host.Width = heading.DesiredSize.Width + links.DesiredSize.Width;
+            window.UpdateLayout();
+
+            Assert.Equal(0, links.Bounds.X);
+            Assert.Equal(heading.Bounds.Bottom + 4, links.Bounds.Y, 3);
+            Assert.Equal(heading.DesiredSize.Height + 4 + links.DesiredSize.Height, row.Bounds.Height, 3);
+        });
+
     [Fact]
     public Task Arrow_keys_move_the_segment_and_skip_disabled_ones() =>
         RunHeadlessAsync(window =>

@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Перервати злиття?} Rebase {Перервати перебазування?} CherryPick {Перервати cherry-pick?} Revert {Перервати відкат?} Bisect {Перервати bisect?} other {Перервати операцію?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Тут не підтримується} GitUnavailable {Git недоступний} NotARepository {Не репозиторій Git} CommandFailed {Git повідомив про помилку} InvalidResponse {Нечитабельний вивід Git} ConnectionFailed {Не вдалося підключитися} TimedOut {Минув час очікування} Cancelled {Скасовано} OwnershipUntrusted {Власник репозиторію не є довіреним} CredentialStorageFailed {Облікові дані не збережено} AuthenticationRequired {Потрібен вхід} other {Помилка}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>На цій панелі ще немає операцій.</value>
@@ -1044,7 +1044,7 @@
     <value>Назва / версія</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Завершення Git Flow · Feature {name} · виконано {completed}/{total} кроків} Release {Завершення Git Flow · Release {name} · виконано {completed}/{total} кроків} Hotfix {Завершення Git Flow · Hotfix {name} · виконано {completed}/{total} кроків} other {Завершення Git Flow · {identifier} {name} · виконано {completed}/{total} кроків}}</value>
+    <value>{kind, select, Feature {Завершення Git Flow · функція «{name}» · виконано {completed}/{total} кроків} Release {Завершення Git Flow · реліз «{name}» · виконано {completed}/{total} кроків} Hotfix {Завершення Git Flow · виправлення «{name}» · виконано {completed}/{total} кроків} other {Завершення Git Flow · гілка «{name}» · виконано {completed}/{total} кроків}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Не вдалося прочитати завершення Git Flow</value>

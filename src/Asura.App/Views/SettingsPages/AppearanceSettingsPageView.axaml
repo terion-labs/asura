@@ -142,7 +142,9 @@
         Heading="{x:Static v:SettingsText.AppearanceTerminalPaletteHeading}"
         Description="{x:Static v:SettingsText.AppearancePickPresetStartCustomDescription}">
       <controls:SettingRow Label="{x:Static v:SettingsText.AppearancePaletteLabel}">
-        <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
+        <!-- Wraps, so a long palette name at a large text size goes under
+             the button instead of past the row's edge. -->
+        <WrapPanel HorizontalAlignment="Right" VerticalAlignment="Center" Orientation="Horizontal" ItemSpacing="{DynamicResource ShellSpaceSm}" LineSpacing="{DynamicResource ShellSpaceSm}">
           <Button
               x:Name="RevertTerminalButton"
               VerticalAlignment="Center"
@@ -153,7 +155,7 @@
               AutomationProperties.Name="{x:Static v:SettingsText.AppearanceRevertTerminalPaletteFontAccessibleName}"
               AutomationProperties.HelpText="{x:Static v:SettingsText.AppearancePutsBackTerminalPaletteHelpText}" />
           <controls:StatusChip Shape="Rounded" Tone="Default" IsOutlined="False" VerticalAlignment="Center" Content="{Binding TerminalSettingsEditor.PaletteName}" />
-        </StackPanel>
+        </WrapPanel>
       </controls:SettingRow>
       <!-- The presets fill the plate's width: as many to a row as fit,
            spread evenly so every row is as full as the next — six in one
@@ -309,7 +311,9 @@
         Heading="{x:Static v:SettingsText.AppearanceAccentHeading}"
         Description="{x:Static v:SettingsText.AppearanceWhereInterfaceAccentComesDescription}">
       <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceSourceLabel}">
-        <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
+        <!-- The pop-up button and what follows it take a second line when
+             the row is narrower than both. -->
+        <WrapPanel HorizontalAlignment="Right" VerticalAlignment="Center" Orientation="Horizontal" ItemSpacing="{DynamicResource ShellSpaceSm}" LineSpacing="{DynamicResource ShellSpaceSm}">
           <ComboBox
               x:Name="AccentModePicker"
               SelectionChanged="OnAccentModeSelectionChanged"
@@ -324,7 +328,7 @@
               VerticalAlignment="Center"
               Classes="Swatch AccentDot"
               Background="{DynamicResource ShellAccentBrush}" />
-        </StackPanel>
+        </WrapPanel>
       </controls:SettingRow>
       <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceCustomColorLabel}" Description="{x:Static v:SettingsText.AppearanceAppliesOnlyWhenSourceCustomDescription}">
         <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
@@ -557,7 +561,7 @@
         </controls:CardGridPanel>
       </controls:SettingRow>
       <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceWorkspacesPanelPlacementLabel}" Description="{x:Static v:SettingsText.AppearanceWhichEdgeWorkspacesPanelDescription}" IsStacked="True">
-        <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
+        <controls:CardGridPanel MinItemWidth="{controls:TextScaled 96}" MaxColumns="2" Spacing="{DynamicResource ShellSpaceMd}">
           <RadioButton x:Name="WorkspacePanelLeft" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceWorkspacesPanelOnLeftAccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <Border Height="56" Background="{DynamicResource ShellBackgroundBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Xs}">
@@ -570,7 +574,7 @@
               <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceLeftText}" />
             </StackPanel>
           </RadioButton>
-          <RadioButton x:Name="WorkspacePanelRight" Grid.Column="1" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceWorkspacesPanelOnRightAccessibleName}">
+          <RadioButton x:Name="WorkspacePanelRight" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceWorkspacesPanelOnRightAccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <Border Height="56" Background="{DynamicResource ShellBackgroundBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Xs}">
                 <StackPanel HorizontalAlignment="Right" Spacing="{DynamicResource ShellSpaceXs}">
@@ -582,7 +586,7 @@
               <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceRightText}" />
             </StackPanel>
           </RadioButton>
-        </Grid>
+        </controls:CardGridPanel>
       </controls:SettingRow>
     </controls:SettingsGroup>
 

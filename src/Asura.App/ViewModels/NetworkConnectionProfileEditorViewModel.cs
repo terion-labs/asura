@@ -152,11 +152,11 @@ public sealed class NetworkConnectionProfileEditorViewModel : ObservableObject
     {
         KindOptions =
         [
-            new(NetworkConnectionKind.Proxy, ConnectionsText.RouteKindProxy, ConnectionsText.RouteKindProxyDescription),
-            new(NetworkConnectionKind.WireGuard, "WireGuard", ConnectionsText.RouteKindWireGuardDescription(PlatformTerms.SecretStore)),
-            new(NetworkConnectionKind.OpenVpn, "OpenVPN", ConnectionsText.RouteKindOpenVpnDescription(PlatformTerms.SecretStore)),
-            new(NetworkConnectionKind.AnyConnect, "AnyConnect", ConnectionsText.RouteKindAnyConnectDescription),
-            new(NetworkConnectionKind.Tailscale, "Tailscale", ConnectionsText.RouteKindTailscaleDescription),
+            new(NetworkConnectionKind.Proxy, RouteKindLabel.For(NetworkConnectionKind.Proxy), ConnectionsText.RouteKindProxyDescription),
+            new(NetworkConnectionKind.WireGuard, RouteKindLabel.For(NetworkConnectionKind.WireGuard), ConnectionsText.RouteKindWireGuardDescription(PlatformTerms.SecretStore)),
+            new(NetworkConnectionKind.OpenVpn, RouteKindLabel.For(NetworkConnectionKind.OpenVpn), ConnectionsText.RouteKindOpenVpnDescription(PlatformTerms.SecretStore)),
+            new(NetworkConnectionKind.AnyConnect, RouteKindLabel.For(NetworkConnectionKind.AnyConnect), ConnectionsText.RouteKindAnyConnectDescription),
+            new(NetworkConnectionKind.Tailscale, RouteKindLabel.For(NetworkConnectionKind.Tailscale), ConnectionsText.RouteKindTailscaleDescription),
         ];
         ProxyProtocolOptions =
         [

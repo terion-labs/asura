@@ -79,6 +79,20 @@ public sealed partial class SettingsView : UserControl
         set => SetValue(CurrentSettingsPageProperty, value);
     }
 
+    /// <summary>
+    /// Holds the sidebar, which widens with the text size, to its share of
+    /// the window, and never under its width at 100% text.
+    /// </summary>
+    protected override Size MeasureOverride(Size availableSize)
+    {
+        SettingsSidebar.MaxWidth = double.IsInfinity(availableSize.Width)
+            ? double.PositiveInfinity
+            : Math.Max(
+                SettingsChromeTokens.SidebarWidth,
+                Math.Round(availableSize.Width * SettingsChromeTokens.MaximumSidebarShare));
+        return base.MeasureOverride(availableSize);
+    }
+
     public SettingsView()
     {
         InitializeComponent();

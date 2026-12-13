@@ -97,16 +97,20 @@
         </StackPanel>
         <TextBlock Classes="SectionNote" Text="{Binding MetricsStatus}" />
 
-        <Grid
+        <!-- The picker takes the line and the series switch its end. In a
+             narrow inspector, or where "Memory" is a longer word, the switch
+             goes under the picker instead of cutting its prompt short. -->
+        <controls:SplitRow
             Margin="{controls:Inset Left=Md, Right=Md, Top=Sm}"
-            ColumnDefinitions="*,Auto"
-            ColumnSpacing="{DynamicResource ShellSpaceSm}"
+            Spacing="{DynamicResource ShellSpaceSm}"
+            LineSpacing="{DynamicResource ShellSpaceSm}"
             IsVisible="{Binding HasMetricsProviderChoices}">
           <ComboBox
               HorizontalAlignment="Stretch"
               ItemsSource="{Binding PrometheusProviders}"
               SelectedItem="{Binding SelectedPrometheusProvider, Mode=TwoWay}"
               PlaceholderText="{x:Static v:KubernetesText.MetricsProviderWatermark}"
+              ToolTip.Tip="{x:Static v:KubernetesText.MetricsProviderName}"
               AutomationProperties.Name="{x:Static v:KubernetesText.MetricsProviderName}">
             <ComboBox.ItemTemplate>
               <DataTemplate x:DataType="vm:KubernetesMetricsProviderOption">
@@ -117,14 +121,13 @@
           <!-- Which series the history draws: the shell's one segmented
                control, so it is announced and keyed like every other. -->
           <controls:SegmentedControl
-              Grid.Column="1"
               IsVisible="{Binding HasMetricHistory}"
               SelectedIndex="{Binding HistorySeriesIndex, Mode=TwoWay}"
               AutomationProperties.Name="{x:Static v:KubernetesText.MetricHistoryName}">
             <RadioButton Content="{x:Static v:CommonText.Cpu}" AutomationProperties.Name="{x:Static v:CommonText.Cpu}" />
             <RadioButton Content="{x:Static v:CommonText.Memory}" AutomationProperties.Name="{x:Static v:CommonText.Memory}" />
           </controls:SegmentedControl>
-        </Grid>
+        </controls:SplitRow>
       </StackPanel>
 
       <StackPanel IsVisible="{Binding HasMetricHistory}">

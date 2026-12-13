@@ -1547,10 +1547,10 @@ Tự động chạy:
     <value>Lưu giữ siêu dữ liệu cục bộ: tối đa {entries, number} bản ghi trong {days} ngày.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>Cài đặt quyền riêng tư lịch sử không khả dụng ({code}).</value>
+    <value>{code, select, InvalidRecord {Cài đặt quyền riêng tư lịch sử không khả dụng. Một bản ghi phiên không hợp lệ.} InvalidHistoryData {Cài đặt quyền riêng tư lịch sử không khả dụng. Lịch sử đã lưu bị hỏng.} InvalidRetentionData {Cài đặt quyền riêng tư lịch sử không khả dụng. Cài đặt đã lưu bị hỏng.} Conflict {Cài đặt quyền riêng tư lịch sử đã thay đổi ở nơi khác. Hãy thử lại.} StorageUnavailable {Cài đặt quyền riêng tư lịch sử không khả dụng. Dữ liệu đang được sử dụng hoặc bị khóa. Hãy thử lại sau giây lát.} StorageFailure {Cài đặt quyền riêng tư lịch sử không khả dụng. Asura không thể đọc hoặc ghi dữ liệu.} Cancelled {Đã hủy tải cài đặt quyền riêng tư lịch sử.} other {Cài đặt quyền riêng tư lịch sử không khả dụng.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura không thể lưu danh sách các phiên gần đây. {reason}</value>
+    <value>{code, select, InvalidRecord {Asura không thể lưu danh sách các phiên gần đây. Một bản ghi phiên không hợp lệ.} InvalidHistoryData {Asura không thể lưu danh sách các phiên gần đây. Lịch sử đã lưu bị hỏng.} InvalidRetentionData {Asura không thể lưu danh sách các phiên gần đây. Cài đặt quyền riêng tư lịch sử đã lưu bị hỏng.} Conflict {Asura không thể lưu danh sách các phiên gần đây. Danh sách đã thay đổi ở nơi khác. Hãy thử lại.} StorageUnavailable {Asura không thể lưu danh sách các phiên gần đây. Dữ liệu đang được sử dụng hoặc bị khóa. Hãy thử lại sau giây lát.} StorageFailure {Asura không thể lưu danh sách các phiên gần đây. Asura không thể đọc hoặc ghi dữ liệu.} Cancelled {Đã hủy lưu danh sách các phiên gần đây.} other {Asura không thể lưu danh sách các phiên gần đây.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>Không có phiên được lưu giữ nào khớp với “{query}”.</value>
@@ -1574,10 +1574,10 @@ Tự động chạy:
     <value>Các phiên gần đây chỉ giữ lại tên, thời gian và các chi tiết tương tự. Các lệnh và kết quả trên terminal không được lưu trữ.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Siêu dữ liệu phiên gần đây tạm thời không khả dụng ({code}).</value>
+    <value>Siêu dữ liệu phiên gần đây tạm thời không khả dụng.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Siêu dữ liệu phiên gần đây không khả dụng ({code}).</value>
+    <value>{code, select, InvalidRecord {Siêu dữ liệu phiên gần đây không khả dụng. Một bản ghi phiên không hợp lệ.} InvalidHistoryData {Siêu dữ liệu phiên gần đây không khả dụng. Lịch sử đã lưu bị hỏng.} InvalidRetentionData {Siêu dữ liệu phiên gần đây không khả dụng. Cài đặt quyền riêng tư lịch sử đã lưu bị hỏng.} Conflict {Siêu dữ liệu phiên gần đây đã thay đổi ở nơi khác. Hãy thử lại.} StorageUnavailable {Siêu dữ liệu phiên gần đây không khả dụng. Dữ liệu đang được sử dụng hoặc bị khóa. Hãy thử lại sau giây lát.} StorageFailure {Siêu dữ liệu phiên gần đây không khả dụng. Asura không thể đọc hoặc ghi dữ liệu.} Cancelled {Đã hủy tải siêu dữ liệu phiên gần đây.} other {Siêu dữ liệu phiên gần đây không khả dụng.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>Thao tác đã bị hủy.</value>
@@ -2656,14 +2656,26 @@ Tự động chạy:
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Các trang web trong một bảng ngay cạnh công việc của bạn</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>trình duyệt</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>tạo mới bảng</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Cơ sở dữ liệu</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>Truy vấn SQLite, PostgreSQL hoặc MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>cơ sở dữ liệu</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Container, image, volume và mạng</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>vùng chứa ảnh ổ đĩa mạng</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>Tệp</value>
@@ -2671,11 +2683,20 @@ Tự động chạy:
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Duyệt tệp tại đây hoặc trên một kết nối đã lưu</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>tệp trình xem tệp</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Stage, commit và duyệt lịch sử</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>kho lưu trữ nhánh khác biệt</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Tài nguyên cụm, manifest và nhật ký pod</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>cụm điều phối</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Tiến trình</value>
@@ -2683,17 +2704,26 @@ Tự động chạy:
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Theo dõi các tiến trình đang chạy trên máy tính này</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>tiến trình trình theo dõi tiến trình trình quản lý tác vụ</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Thống kê</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Mức sử dụng CPU, bộ nhớ, ổ đĩa và mạng theo thời gian thực</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>thống kê chỉ số cục bộ</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Terminal</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Shell mặc định của bạn trên máy tính này</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>thiết bị đầu cuối cục bộ dòng lệnh</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>Bảng này có thông báo chưa đọc</value>
@@ -2827,9 +2857,6 @@ Tự động chạy:
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Bị thiếu</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Hãy xóa tuyến không khả dụng này trước khi lưu.</value>
   </data>
@@ -2912,13 +2939,13 @@ Tự động chạy:
     <value>Nhật ký kiểm toán agent cục bộ không khả dụng hoặc không hợp lệ.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>Các kết nối và không gian làm việc đã lưu không khả dụng ({code}).</value>
+    <value>{code, select, StorageUnavailable {Các kết nối và không gian làm việc đã lưu không khả dụng. Dữ liệu đang được sử dụng hoặc bị khóa. Nếu một bản Asura khác đang chạy, hãy thoát bản đó rồi thử lại.} StorageFailure {Các kết nối và không gian làm việc đã lưu không khả dụng. Asura không thể đọc hoặc ghi dữ liệu.} InvalidDefinition {Các kết nối và không gian làm việc đã lưu không khả dụng. Một số dữ liệu đã lưu bị hỏng.} UnsupportedSchema {Các kết nối và không gian làm việc đã lưu không khả dụng. Dữ liệu được lưu ở định dạng mà phiên bản Asura này không đọc được.} other {Các kết nối và không gian làm việc đã lưu không khả dụng.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Chọn không gian làm việc để khôi phục</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>Dữ liệu ứng dụng cục bộ không khả dụng ({code}).</value>
+    <value>{code, select, StorageUnavailable {Dữ liệu ứng dụng cục bộ không khả dụng. Dữ liệu đang được sử dụng hoặc bị khóa. Nếu một bản Asura khác đang chạy, hãy thoát bản đó rồi thử lại.} StorageFailure {Dữ liệu ứng dụng cục bộ không khả dụng. Asura không thể đọc hoặc ghi dữ liệu.} other {Dữ liệu ứng dụng cục bộ không khả dụng.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura không thể đọc kho lưu trữ cục bộ này. Hãy kiểm tra các tệp hồ sơ hoặc khôi phục từ bản sao lưu rồi mở lại Asura.</value>

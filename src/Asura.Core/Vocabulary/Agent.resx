@@ -1213,6 +1213,10 @@
     <value>Remove {model} from favorite models</value>
     <comment>{model} is a model name.</comment>
   </data>
+  <data name="FavoriteLimitReached" xml:space="preserve">
+    <value>You've reached the limit of {count, number} favorite models. Remove one, then try again.</value>
+    <comment>Shown when a model can’t be added to favorites because the list is full. {count} is the most favorite models there can be.</comment>
+  </data>
   <data name="FavoriteSaveFailed" xml:space="preserve">
     <value>Asura couldn't save the favorite model. Try again.</value>
   </data>

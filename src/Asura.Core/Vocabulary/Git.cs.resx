@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Přerušit sloučení?} Rebase {Přerušit rebase?} CherryPick {Přerušit cherry-pick?} Revert {Přerušit revert?} Bisect {Přerušit bisect?} other {Přerušit operaci?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Zde není podporováno} GitUnavailable {Git není k dispozici} NotARepository {Není repozitář Git} CommandFailed {Git ohlásil chybu} InvalidResponse {Nečitelný výstup Gitu} ConnectionFailed {Nelze se připojit} TimedOut {Vypršel časový limit} Cancelled {Zrušeno} OwnershipUntrusted {Vlastník repozitáře není důvěryhodný} CredentialStorageFailed {Přihlašovací údaje nebyly uloženy} AuthenticationRequired {Je nutné přihlášení} other {Neúspěšné}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>V tomto panelu zatím nejsou žádné operace.</value>
@@ -1044,7 +1044,7 @@ Objekt souboru, fáze 3: {fileObject}</value>
     <value>Název / verze</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Dokončení Git Flow · Feature {name} · dokončeno {completed}/{total} kroků} Release {Dokončení Git Flow · Release {name} · dokončeno {completed}/{total} kroků} Hotfix {Dokončení Git Flow · Hotfix {name} · dokončeno {completed}/{total} kroků} other {Dokončení Git Flow · {identifier} {name} · dokončeno {completed}/{total} kroků}}</value>
+    <value>{kind, select, Feature {Dokončení Git Flow · větev feature „{name}“ · dokončeno {completed}/{total} kroků} Release {Dokončení Git Flow · vydání „{name}“ · dokončeno {completed}/{total} kroků} Hotfix {Dokončení Git Flow · oprava hotfix „{name}“ · dokončeno {completed}/{total} kroků} other {Dokončení Git Flow · větev „{name}“ · dokončeno {completed}/{total} kroků}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Nepodařilo se přečíst dokončení Git Flow</value>

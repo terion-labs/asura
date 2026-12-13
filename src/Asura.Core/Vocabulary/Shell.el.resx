@@ -1547,10 +1547,10 @@
     <value>Τοπική διατήρηση μεταδεδομένων: έως {entries, number} εγγραφές για {days} ημέρες.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>Οι ρυθμίσεις απορρήτου ιστορικού δεν είναι διαθέσιμες ({code}).</value>
+    <value>{code, select, InvalidRecord {Οι ρυθμίσεις απορρήτου ιστορικού δεν είναι διαθέσιμες. Μια εγγραφή συνεδρίας δεν είναι έγκυρη.} InvalidHistoryData {Οι ρυθμίσεις απορρήτου ιστορικού δεν είναι διαθέσιμες. Το αποθηκευμένο ιστορικό είναι κατεστραμμένο.} InvalidRetentionData {Οι ρυθμίσεις απορρήτου ιστορικού δεν είναι διαθέσιμες. Οι αποθηκευμένες ρυθμίσεις είναι κατεστραμμένες.} Conflict {Οι ρυθμίσεις απορρήτου ιστορικού άλλαξαν αλλού. Δοκιμάστε ξανά.} StorageUnavailable {Οι ρυθμίσεις απορρήτου ιστορικού δεν είναι διαθέσιμες. Τα δεδομένα χρησιμοποιούνται ή είναι κλειδωμένα. Δοκιμάστε ξανά σε λίγο.} StorageFailure {Οι ρυθμίσεις απορρήτου ιστορικού δεν είναι διαθέσιμες. Το Asura δεν μπόρεσε να διαβάσει ή να γράψει τα δεδομένα.} Cancelled {Η φόρτωση των ρυθμίσεων απορρήτου ιστορικού ακυρώθηκε.} other {Οι ρυθμίσεις απορρήτου ιστορικού δεν είναι διαθέσιμες.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Το Asura δεν μπόρεσε να αποθηκεύσει τη λίστα πρόσφατων συνεδριών. {reason}</value>
+    <value>{code, select, InvalidRecord {Το Asura δεν μπόρεσε να αποθηκεύσει τη λίστα πρόσφατων συνεδριών. Μια εγγραφή συνεδρίας δεν είναι έγκυρη.} InvalidHistoryData {Το Asura δεν μπόρεσε να αποθηκεύσει τη λίστα πρόσφατων συνεδριών. Το αποθηκευμένο ιστορικό είναι κατεστραμμένο.} InvalidRetentionData {Το Asura δεν μπόρεσε να αποθηκεύσει τη λίστα πρόσφατων συνεδριών. Οι αποθηκευμένες ρυθμίσεις απορρήτου ιστορικού είναι κατεστραμμένες.} Conflict {Το Asura δεν μπόρεσε να αποθηκεύσει τη λίστα πρόσφατων συνεδριών. Η λίστα άλλαξε αλλού. Δοκιμάστε ξανά.} StorageUnavailable {Το Asura δεν μπόρεσε να αποθηκεύσει τη λίστα πρόσφατων συνεδριών. Τα δεδομένα χρησιμοποιούνται ή είναι κλειδωμένα. Δοκιμάστε ξανά σε λίγο.} StorageFailure {Το Asura δεν μπόρεσε να αποθηκεύσει τη λίστα πρόσφατων συνεδριών. Το Asura δεν μπόρεσε να διαβάσει ή να γράψει τα δεδομένα.} Cancelled {Η αποθήκευση της λίστας πρόσφατων συνεδριών ακυρώθηκε.} other {Το Asura δεν μπόρεσε να αποθηκεύσει τη λίστα πρόσφατων συνεδριών.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>Καμία διατηρημένη συνεδρία δεν ταιριάζει με το «{query}».</value>
@@ -1574,10 +1574,10 @@
     <value>Οι πρόσφατες συνεδρίες διατηρούν μόνο ονόματα, ώρες και παρόμοιες λεπτομέρειες. Οι εντολές και η έξοδος του τερματικού δεν αποθηκεύονται.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Τα μεταδεδομένα πρόσφατων συνεδριών δεν είναι προσωρινά διαθέσιμα ({code}).</value>
+    <value>Τα μεταδεδομένα πρόσφατων συνεδριών δεν είναι προσωρινά διαθέσιμα.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Τα μεταδεδομένα πρόσφατων συνεδριών δεν είναι διαθέσιμα ({code}).</value>
+    <value>{code, select, InvalidRecord {Τα μεταδεδομένα πρόσφατων συνεδριών δεν είναι διαθέσιμα. Μια εγγραφή συνεδρίας δεν είναι έγκυρη.} InvalidHistoryData {Τα μεταδεδομένα πρόσφατων συνεδριών δεν είναι διαθέσιμα. Το αποθηκευμένο ιστορικό είναι κατεστραμμένο.} InvalidRetentionData {Τα μεταδεδομένα πρόσφατων συνεδριών δεν είναι διαθέσιμα. Οι αποθηκευμένες ρυθμίσεις απορρήτου ιστορικού είναι κατεστραμμένες.} Conflict {Τα μεταδεδομένα πρόσφατων συνεδριών άλλαξαν αλλού. Δοκιμάστε ξανά.} StorageUnavailable {Τα μεταδεδομένα πρόσφατων συνεδριών δεν είναι διαθέσιμα. Τα δεδομένα χρησιμοποιούνται ή είναι κλειδωμένα. Δοκιμάστε ξανά σε λίγο.} StorageFailure {Τα μεταδεδομένα πρόσφατων συνεδριών δεν είναι διαθέσιμα. Το Asura δεν μπόρεσε να διαβάσει ή να γράψει τα δεδομένα.} Cancelled {Η φόρτωση των μεταδεδομένων πρόσφατων συνεδριών ακυρώθηκε.} other {Τα μεταδεδομένα πρόσφατων συνεδριών δεν είναι διαθέσιμα.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>Ακυρώθηκε.</value>
@@ -2656,14 +2656,26 @@
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Ιστοσελίδες σε έναν πίνακα δίπλα στην εργασία σας</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>πρόγραμμα περιήγησης</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>δημιουργία νέο νέα πίνακας</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Βάση δεδομένων</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>Ερωτήματα σε SQLite, PostgreSQL ή MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>βάση δεδομένων</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Κοντέινερ, εικόνες, τόμοι και δίκτυα</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>κοντέινερ εικόνα τόμος δίκτυο</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>Αρχεία</value>
@@ -2671,11 +2683,20 @@
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Περιηγηθείτε σε αρχεία εδώ ή σε μια αποθηκευμένη σύνδεση</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>αρχείο αρχεία προβολή αρχείων</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Stage, commit και περιήγηση στο ιστορικό</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>αποθετήριο κλάδος διαφορές</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Πόροι συμπλέγματος, manifests και αρχεία καταγραφής pod</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>σύμπλεγμα ενορχήστρωση</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Διεργασίες</value>
@@ -2683,17 +2704,26 @@
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Παρακολουθήστε τις διεργασίες που εκτελούνται σε αυτόν τον υπολογιστή</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>διεργασία διεργασίες παρακολούθηση διεργασιών</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Στατιστικά</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Ζωντανή χρήση CPU, μνήμης, δίσκου και δικτύου</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>στατιστικά μετρήσεις τοπικό</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Τερματικό</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Το προεπιλεγμένο κέλυφος σε αυτόν τον υπολογιστή</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>τερματικό τοπικό κέλυφος καρτέλα</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>Αυτός ο πίνακας έχει μια μη αναγνωσμένη ειδοποίηση</value>
@@ -2827,9 +2857,6 @@
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Λείπει</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Αφαιρέστε αυτή τη μη διαθέσιμη διαδρομή πριν από την αποθήκευση.</value>
   </data>
@@ -2912,13 +2939,13 @@
     <value>Το τοπικό ιστορικό ελέγχου του πράκτορα δεν είναι διαθέσιμο ή δεν είναι έγκυρο.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>Οι αποθηκευμένες συνδέσεις και οι χώροι εργασίας δεν είναι διαθέσιμοι ({code}).</value>
+    <value>{code, select, StorageUnavailable {Οι αποθηκευμένες συνδέσεις και οι χώροι εργασίας δεν είναι διαθέσιμοι. Τα δεδομένα χρησιμοποιούνται ή είναι κλειδωμένα. Αν εκτελείται άλλο αντίγραφο του Asura, κλείστε το και δοκιμάστε ξανά.} StorageFailure {Οι αποθηκευμένες συνδέσεις και οι χώροι εργασίας δεν είναι διαθέσιμοι. Το Asura δεν μπόρεσε να διαβάσει ή να γράψει τα δεδομένα.} InvalidDefinition {Οι αποθηκευμένες συνδέσεις και οι χώροι εργασίας δεν είναι διαθέσιμοι. Ορισμένα αποθηκευμένα δεδομένα είναι κατεστραμμένα.} UnsupportedSchema {Οι αποθηκευμένες συνδέσεις και οι χώροι εργασίας δεν είναι διαθέσιμοι. Τα δεδομένα είναι αποθηκευμένα σε μορφή που αυτή η έκδοση του Asura δεν μπορεί να διαβάσει.} other {Οι αποθηκευμένες συνδέσεις και οι χώροι εργασίας δεν είναι διαθέσιμοι.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Επιλέξτε έναν χώρο εργασίας για επαναφορά</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>Τα τοπικά δεδομένα της εφαρμογής δεν είναι διαθέσιμα ({code}).</value>
+    <value>{code, select, StorageUnavailable {Τα τοπικά δεδομένα της εφαρμογής δεν είναι διαθέσιμα. Τα δεδομένα χρησιμοποιούνται ή είναι κλειδωμένα. Αν εκτελείται άλλο αντίγραφο του Asura, κλείστε το και δοκιμάστε ξανά.} StorageFailure {Τα τοπικά δεδομένα της εφαρμογής δεν είναι διαθέσιμα. Το Asura δεν μπόρεσε να διαβάσει ή να γράψει τα δεδομένα.} other {Τα τοπικά δεδομένα της εφαρμογής δεν είναι διαθέσιμα.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Το Asura δεν μπόρεσε να διαβάσει αυτό το τοπικό θησαυροφυλάκιο. Ελέγξτε τα αρχεία του προφίλ ή επαναφέρετέ τα από εφεδρικό αντίγραφο και στη συνέχεια ανοίξτε ξανά το Asura.</value>

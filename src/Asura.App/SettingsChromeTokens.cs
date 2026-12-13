@@ -63,8 +63,13 @@ internal static class SettingsChromeTokens
     /// <summary>A theme tile's width at 100% text.</summary>
     internal const double ModeTileWidth = 212;
 
-    /// <summary>How far the sidebar may grow with the text size.</summary>
-    private const double MaximumSidebarScale = 1.5;
+    /// <summary>
+    /// How much of the window the sidebar may take as it grows with the text
+    /// size. A cap on the growth itself, at half again the width, held the
+    /// sidebar to 348 points at 200% and 250% however wide the window was,
+    /// and a page's name was broken in the middle of a word.
+    /// </summary>
+    internal const double MaximumSidebarShare = 0.45;
 
     /// <summary>
     /// How much of the label colour each tone carries over the window: the
@@ -91,7 +96,7 @@ internal static class SettingsChromeTokens
         // corners as one axis: System Settings' radii on the 8-point grid.
         var cornerStep = spacing.Small / 8;
 
-        publish("ShellSettingsSidebarWidth", Math.Round(SidebarWidth * Math.Min(Math.Max(scale, 1), MaximumSidebarScale)));
+        publish("ShellSettingsSidebarWidth", Math.Round(SidebarWidth * Math.Max(scale, 1)));
         publish("ShellSettingsTitleBandHeight", TitleBandHeight);
         publish("ShellSettingsSidebarRowHeight", App.RowMinHeight(resources, SidebarRowHeight));
         var searchHeight = Math.Round(SearchFieldHeight * scale);

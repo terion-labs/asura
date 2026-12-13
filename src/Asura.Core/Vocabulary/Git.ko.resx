@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {병합을 중단하시겠습니까?} Rebase {리베이스를 중단하시겠습니까?} CherryPick {체리픽을 중단하시겠습니까?} Revert {리버트를 중단하시겠습니까?} Bisect {Bisect를 중단하시겠습니까?} other {작업을 중단하시겠습니까?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {여기서는 지원되지 않음} GitUnavailable {Git을 사용할 수 없음} NotARepository {Git 저장소가 아님} CommandFailed {Git에서 오류를 보고함} InvalidResponse {Git 출력을 읽을 수 없음} ConnectionFailed {연결할 수 없음} TimedOut {시간 초과} Cancelled {취소됨} OwnershipUntrusted {저장소 소유자를 신뢰할 수 없음} CredentialStorageFailed {자격 증명이 저장되지 않음} AuthenticationRequired {로그인 필요} other {실패}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>이 패널에 아직 작업 기록이 없습니다.</value>
@@ -1042,7 +1042,7 @@
     <value>이름 / 버전</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Git Flow 완료 · Feature {name} · {completed}/{total}단계 완료} Release {Git Flow 완료 · Release {name} · {completed}/{total}단계 완료} Hotfix {Git Flow 완료 · Hotfix {name} · {completed}/{total}단계 완료} other {Git Flow 완료 · {identifier} {name} · {completed}/{total}단계 완료}}</value>
+    <value>{kind, select, Feature {Git Flow 완료 · Feature “{name}” · {completed}/{total}단계 완료} Release {Git Flow 완료 · Release “{name}” · {completed}/{total}단계 완료} Hotfix {Git Flow 완료 · Hotfix “{name}” · {completed}/{total}단계 완료} other {Git Flow 완료 · “{name}” 브랜치 · {completed}/{total}단계 완료}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Git Flow 완료 작업을 읽을 수 없습니다</value>

@@ -1547,10 +1547,10 @@
     <value>本地元数据保留：最多 {entries, number} 条记录，保留 {days} 天。</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>历史记录隐私设置不可用（{code}）。</value>
+    <value>{code, select, InvalidRecord {历史记录隐私设置不可用。某条会话记录无效。} InvalidHistoryData {历史记录隐私设置不可用。已保存的历史记录已损坏。} InvalidRetentionData {历史记录隐私设置不可用。已保存的设置已损坏。} Conflict {历史记录隐私设置已在别处更改。请重试。} StorageUnavailable {历史记录隐私设置不可用。数据正在使用或已锁定。请稍后重试。} StorageFailure {历史记录隐私设置不可用。Asura 无法读取或写入数据。} Cancelled {已取消加载历史记录隐私设置。} other {历史记录隐私设置不可用。}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura 无法保存最近会话列表。{reason}</value>
+    <value>{code, select, InvalidRecord {Asura 无法保存最近会话列表。某条会话记录无效。} InvalidHistoryData {Asura 无法保存最近会话列表。已保存的历史记录已损坏。} InvalidRetentionData {Asura 无法保存最近会话列表。已保存的历史记录隐私设置已损坏。} Conflict {Asura 无法保存最近会话列表。列表已在别处更改。请重试。} StorageUnavailable {Asura 无法保存最近会话列表。数据正在使用或已锁定。请稍后重试。} StorageFailure {Asura 无法保存最近会话列表。Asura 无法读取或写入数据。} Cancelled {已取消保存最近会话列表。} other {Asura 无法保存最近会话列表。}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>没有与“{query}”匹配的保留会话。</value>
@@ -1574,10 +1574,10 @@
     <value>最近会话仅保留名称、时间及类似详细信息。不会存储终端命令和输出。</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>最近会话元数据暂时不可用（{code}）。</value>
+    <value>最近会话元数据暂时不可用。</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>最近会话元数据不可用（{code}）。</value>
+    <value>{code, select, InvalidRecord {最近会话元数据不可用。某条会话记录无效。} InvalidHistoryData {最近会话元数据不可用。已保存的历史记录已损坏。} InvalidRetentionData {最近会话元数据不可用。已保存的历史记录隐私设置已损坏。} Conflict {最近会话元数据已在别处更改。请重试。} StorageUnavailable {最近会话元数据不可用。数据正在使用或已锁定。请稍后重试。} StorageFailure {最近会话元数据不可用。Asura 无法读取或写入数据。} Cancelled {已取消加载最近会话元数据。} other {最近会话元数据不可用。}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>该操作已取消。</value>
@@ -2656,14 +2656,26 @@
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>在工作旁边的面板中浏览网页</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>浏览器 网页</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>创建 新建 新 面板</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>数据库</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>查询 SQLite、PostgreSQL 或 MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>数据库</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>容器、镜像、卷和网络</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>容器 镜像 卷 网络</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>文件</value>
@@ -2671,11 +2683,20 @@
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>浏览本地或已保存连接上的文件</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>文件 文件查看器</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>暂存、提交以及浏览历史记录</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>仓库 提交 分支 差异</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>集群资源、清单以及 Pod 日志</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>集群 编排</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>进程</value>
@@ -2683,17 +2704,26 @@
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>查看此计算机上正在运行的进程</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>进程 进程监视器 任务管理器</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>统计信息</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>实时 CPU、内存、磁盘和网络使用情况</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>统计 指标 本地</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>终端</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>此计算机上的默认 Shell</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>终端 本地 命令行 标签页</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>此面板有未读通知</value>
@@ -2827,9 +2857,6 @@
   <data name="RouteKindMissing" xml:space="preserve">
     <value>缺失</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>代理</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>保存前请先移除此不可用路由。</value>
   </data>
@@ -2912,13 +2939,13 @@
     <value>本地智能体审计日志不可用或无效。</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>已保存的连接和工作区不可用 ({code})。</value>
+    <value>{code, select, StorageUnavailable {已保存的连接和工作区不可用。数据正在使用或已锁定。如果另一个 Asura 正在运行，请退出它后重试。} StorageFailure {已保存的连接和工作区不可用。Asura 无法读取或写入数据。} InvalidDefinition {已保存的连接和工作区不可用。部分已保存的数据已损坏。} UnsupportedSchema {已保存的连接和工作区不可用。数据的保存格式是此版本 Asura 无法读取的。} other {已保存的连接和工作区不可用。}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>选择要恢复的工作区</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>本地应用数据不可用 ({code})。</value>
+    <value>{code, select, StorageUnavailable {本地应用数据不可用。数据正在使用或已锁定。如果另一个 Asura 正在运行，请退出它后重试。} StorageFailure {本地应用数据不可用。Asura 无法读取或写入数据。} other {本地应用数据不可用。}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura 无法读取此本地保险库。请检查配置文件或从备份恢复，然后重新打开 Asura。</value>

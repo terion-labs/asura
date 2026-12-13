@@ -1547,10 +1547,10 @@ Menjalankan otomatis:
     <value>Retensi metadata lokal: hingga {entries, number} catatan selama {days} hari.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>Pengaturan privasi riwayat tidak tersedia ({code}).</value>
+    <value>{code, select, InvalidRecord {Pengaturan privasi riwayat tidak tersedia. Sebuah catatan sesi tidak valid.} InvalidHistoryData {Pengaturan privasi riwayat tidak tersedia. Riwayat tersimpan rusak.} InvalidRetentionData {Pengaturan privasi riwayat tidak tersedia. Pengaturan tersimpan rusak.} Conflict {Pengaturan privasi riwayat diubah di tempat lain. Coba lagi.} StorageUnavailable {Pengaturan privasi riwayat tidak tersedia. Data sedang digunakan atau terkunci. Coba lagi sebentar lagi.} StorageFailure {Pengaturan privasi riwayat tidak tersedia. Asura tidak dapat membaca atau menulis data.} Cancelled {Pemuatan pengaturan privasi riwayat dibatalkan.} other {Pengaturan privasi riwayat tidak tersedia.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura tidak dapat menyimpan daftar sesi terbaru. {reason}</value>
+    <value>{code, select, InvalidRecord {Asura tidak dapat menyimpan daftar sesi terbaru. Sebuah catatan sesi tidak valid.} InvalidHistoryData {Asura tidak dapat menyimpan daftar sesi terbaru. Riwayat tersimpan rusak.} InvalidRetentionData {Asura tidak dapat menyimpan daftar sesi terbaru. Pengaturan privasi riwayat yang tersimpan rusak.} Conflict {Asura tidak dapat menyimpan daftar sesi terbaru. Daftar diubah di tempat lain. Coba lagi.} StorageUnavailable {Asura tidak dapat menyimpan daftar sesi terbaru. Data sedang digunakan atau terkunci. Coba lagi sebentar lagi.} StorageFailure {Asura tidak dapat menyimpan daftar sesi terbaru. Asura tidak dapat membaca atau menulis data.} Cancelled {Penyimpanan daftar sesi terbaru dibatalkan.} other {Asura tidak dapat menyimpan daftar sesi terbaru.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>Tidak ada sesi tersimpan yang cocok dengan “{query}”.</value>
@@ -1574,10 +1574,10 @@ Menjalankan otomatis:
     <value>Sesi terbaru hanya menyimpan nama, waktu, dan detail serupa. Perintah dan output terminal tidak disimpan.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Metadata sesi terbaru sementara tidak tersedia ({code}).</value>
+    <value>Metadata sesi terbaru sementara tidak tersedia.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Metadata sesi terbaru tidak tersedia ({code}).</value>
+    <value>{code, select, InvalidRecord {Metadata sesi terbaru tidak tersedia. Sebuah catatan sesi tidak valid.} InvalidHistoryData {Metadata sesi terbaru tidak tersedia. Riwayat tersimpan rusak.} InvalidRetentionData {Metadata sesi terbaru tidak tersedia. Pengaturan privasi riwayat yang tersimpan rusak.} Conflict {Metadata sesi terbaru diubah di tempat lain. Coba lagi.} StorageUnavailable {Metadata sesi terbaru tidak tersedia. Data sedang digunakan atau terkunci. Coba lagi sebentar lagi.} StorageFailure {Metadata sesi terbaru tidak tersedia. Asura tidak dapat membaca atau menulis data.} Cancelled {Pemuatan metadata sesi terbaru dibatalkan.} other {Metadata sesi terbaru tidak tersedia.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>Perubahan dibatalkan.</value>
@@ -2656,14 +2656,26 @@ Menjalankan otomatis:
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Halaman web di panel di samping pekerjaan Anda</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>penjelajah web</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>buat baru panel</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Database</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>Kueri SQLite, PostgreSQL, atau MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>kueri tabel</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Kontainer, image, volume, dan jaringan</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>kontainer jaringan volume</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>File</value>
@@ -2671,11 +2683,20 @@ Menjalankan otomatis:
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Telusuri file di sini atau di koneksi tersimpan</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>berkas penampil file</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Stage, commit, dan telusuri riwayat</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>repositori cabang perbedaan</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Sumber daya klaster, manifes, dan log pod</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>klaster orkestrasi</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Proses</value>
@@ -2683,17 +2704,26 @@ Menjalankan otomatis:
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Pantau proses yang berjalan di komputer ini</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>proses pemantau proses pengelola tugas</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Statistik</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Penggunaan CPU, memori, disk, dan jaringan secara langsung</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>statistik metrik lokal</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Terminal</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Shell default Anda di komputer ini</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>lokal konsol</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>Panel ini memiliki notifikasi yang belum dibaca</value>
@@ -2827,9 +2857,6 @@ Menjalankan otomatis:
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Hilang</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Hapus rute yang tidak tersedia ini sebelum menyimpan.</value>
   </data>
@@ -2912,13 +2939,13 @@ Menjalankan otomatis:
     <value>Jejak audit agen lokal tidak tersedia atau tidak valid.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>Koneksi dan ruang kerja tersimpan tidak tersedia ({code}).</value>
+    <value>{code, select, StorageUnavailable {Koneksi dan ruang kerja tersimpan tidak tersedia. Data sedang digunakan atau terkunci. Jika salinan Asura lain sedang berjalan, tutup salinan itu, lalu coba lagi.} StorageFailure {Koneksi dan ruang kerja tersimpan tidak tersedia. Asura tidak dapat membaca atau menulis data.} InvalidDefinition {Koneksi dan ruang kerja tersimpan tidak tersedia. Sebagian data tersimpan rusak.} UnsupportedSchema {Koneksi dan ruang kerja tersimpan tidak tersedia. Data disimpan dalam format yang tidak dapat dibaca oleh versi Asura ini.} other {Koneksi dan ruang kerja tersimpan tidak tersedia.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Pilih ruang kerja untuk dipulihkan</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>Data aplikasi lokal tidak tersedia ({code}).</value>
+    <value>{code, select, StorageUnavailable {Data aplikasi lokal tidak tersedia. Data sedang digunakan atau terkunci. Jika salinan Asura lain sedang berjalan, tutup salinan itu, lalu coba lagi.} StorageFailure {Data aplikasi lokal tidak tersedia. Asura tidak dapat membaca atau menulis data.} other {Data aplikasi lokal tidak tersedia.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura tidak dapat membaca vault lokal ini. Periksa file profil atau pulihkan dari cadangan, lalu buka kembali Asura.</value>

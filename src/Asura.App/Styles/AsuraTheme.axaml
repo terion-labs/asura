@@ -963,6 +963,10 @@
        sideways, and the pop-up button still clips whatever is in it. -->
   <Style Selector="ComboBox /template/ ContentControl#ContentPresenter">
     <Setter Property="ClipToBounds" Value="False" />
+    <!-- A value wider than the pop-up button ends in an ellipsis whatever
+         template draws it; one drawn by a template of its own ran on under
+         the chevrons. -->
+    <Setter Property="TextBlock.TextTrimming" Value="CharacterEllipsis" />
   </Style>
 
   <!-- The buttons of an action row that has stacked are as wide as the row,
@@ -2035,19 +2039,30 @@
             Name="SegmentRoot"
             Background="Transparent"
             CornerRadius="{DynamicResource ShellInnerCornerRadius}"
-            controls:Concentric.IsEnabled="True"
-            Padding="{TemplateBinding Padding}">
+            controls:Concentric.IsEnabled="True">
           <!-- A strip squeezed below its labels' widths, in a narrow panel or
-               at a large text size, ends each in an ellipsis; without it a
-               label was cut off mid-letter at the segment's edge. -->
-          <ContentPresenter
-              Content="{TemplateBinding Content}"
-              HorizontalAlignment="Center"
-              VerticalAlignment="Center"
-              TextTrimming="CharacterEllipsis" />
+               at a large text size, takes the room from the padding first.
+               Past that each label ends in an ellipsis; without it a label
+               was cut off mid-letter at the segment's edge. -->
+          <controls:YieldingInset Padding="{TemplateBinding Padding}">
+            <ContentPresenter
+                Content="{TemplateBinding Content}"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                TextTrimming="CharacterEllipsis" />
+          </controls:YieldingInset>
         </Border>
       </ControlTemplate>
     </Setter>
+  </Style>
+
+  <!-- In a settings row, and under a file's details, the segments stand one
+       under another when their labels are wider than the row, which a large
+       text size or a narrow preview makes them: three choices cut to "Com…",
+       "Nor…" and "Spa…" could not be told apart. Both have the height to
+       give; a strip in a toolbar has not, and shortens its labels. -->
+  <Style Selector="controls|SettingRow controls|SegmentedControl /template/ controls|SegmentStripPanel, controls|SegmentedControl.FilePreviewMode /template/ controls|SegmentStripPanel">
+    <Setter Property="StacksWhenShort" Value="True" />
   </Style>
 
   <Style Selector="RadioButton.Segment:pointerover /template/ Border#SegmentRoot">

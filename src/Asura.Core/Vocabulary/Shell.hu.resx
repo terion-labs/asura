@@ -1547,10 +1547,10 @@ Automatikusan futtatja:
     <value>Helyi metaadat-megőrzés: legfeljebb {entries, number} bejegyzés {days} napig.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>Az előzmények adatvédelmi beállításai nem érhetők el ({code}).</value>
+    <value>{code, select, InvalidRecord {Az előzmények adatvédelmi beállításai nem érhetők el. Egy munkamenet-rekord érvénytelen.} InvalidHistoryData {Az előzmények adatvédelmi beállításai nem érhetők el. A mentett előzmények sérültek.} InvalidRetentionData {Az előzmények adatvédelmi beállításai nem érhetők el. A mentett beállítások sérültek.} Conflict {Az előzmények adatvédelmi beállításai máshol módosultak. Próbálja újra.} StorageUnavailable {Az előzmények adatvédelmi beállításai nem érhetők el. Az adatok használatban vannak vagy zárolva vannak. Próbálja újra egy kis idő múlva.} StorageFailure {Az előzmények adatvédelmi beállításai nem érhetők el. Az Asura nem tudta olvasni vagy írni az adatokat.} Cancelled {Az előzmények adatvédelmi beállításainak betöltése megszakítva.} other {Az előzmények adatvédelmi beállításai nem érhetők el.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Az Asura nem tudta menteni a legutóbbi munkamenetek listáját. {reason}</value>
+    <value>{code, select, InvalidRecord {Az Asura nem tudta menteni a legutóbbi munkamenetek listáját. Egy munkamenet-rekord érvénytelen.} InvalidHistoryData {Az Asura nem tudta menteni a legutóbbi munkamenetek listáját. A mentett előzmények sérültek.} InvalidRetentionData {Az Asura nem tudta menteni a legutóbbi munkamenetek listáját. Az előzmények mentett adatvédelmi beállításai sérültek.} Conflict {Az Asura nem tudta menteni a legutóbbi munkamenetek listáját. A lista máshol módosult. Próbálja újra.} StorageUnavailable {Az Asura nem tudta menteni a legutóbbi munkamenetek listáját. Az adatok használatban vannak vagy zárolva vannak. Próbálja újra egy kis idő múlva.} StorageFailure {Az Asura nem tudta menteni a legutóbbi munkamenetek listáját. Az Asura nem tudta olvasni vagy írni az adatokat.} Cancelled {A legutóbbi munkamenetek listájának mentése megszakítva.} other {Az Asura nem tudta menteni a legutóbbi munkamenetek listáját.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>Egyetlen megőrzött munkamenet sem egyezik a következővel: „{query}”.</value>
@@ -1574,10 +1574,10 @@ Automatikusan futtatja:
     <value>A legutóbbi munkamenetek csak neveket, időpontokat és hasonló adatokat őriznek meg. A terminálparancsok és a kimenetek nem kerülnek tárolásra.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>A legutóbbi munkamenetek metaadatai ideiglenesen nem érhetők el ({code}).</value>
+    <value>A legutóbbi munkamenetek metaadatai ideiglenesen nem érhetők el.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>A legutóbbi munkamenetek metaadatai nem érhetők el ({code}).</value>
+    <value>{code, select, InvalidRecord {A legutóbbi munkamenetek metaadatai nem érhetők el. Egy munkamenet-rekord érvénytelen.} InvalidHistoryData {A legutóbbi munkamenetek metaadatai nem érhetők el. A mentett előzmények sérültek.} InvalidRetentionData {A legutóbbi munkamenetek metaadatai nem érhetők el. Az előzmények mentett adatvédelmi beállításai sérültek.} Conflict {A legutóbbi munkamenetek metaadatai máshol módosultak. Próbálja újra.} StorageUnavailable {A legutóbbi munkamenetek metaadatai nem érhetők el. Az adatok használatban vannak vagy zárolva vannak. Próbálja újra egy kis idő múlva.} StorageFailure {A legutóbbi munkamenetek metaadatai nem érhetők el. Az Asura nem tudta olvasni vagy írni az adatokat.} Cancelled {A legutóbbi munkamenetek metaadatainak betöltése megszakítva.} other {A legutóbbi munkamenetek metaadatai nem érhetők el.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>Meg lett szakítva.</value>
@@ -2656,14 +2656,26 @@ Automatikusan futtatja:
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Weboldalak egy panelben a munkája mellett</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>böngésző</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>létrehozás új panel</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Adatbázis</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>SQLite-, PostgreSQL- vagy MySQL-lekérdezések</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>adatbázis</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Konténerek, lemezképek, kötetek és hálózatok</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>konténer lemezkép kötet hálózat</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>Fájlok</value>
@@ -2671,11 +2683,20 @@ Automatikusan futtatja:
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Fájlok tallózása helyben vagy egy mentett kapcsolaton</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>fájl fájlok fájlnézegető</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Előkészítés, commitolás és előzmények böngészése</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>tároló ág eltérések</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Klasztererőforrások, manifesztok és podnaplók</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>klaszter vezénylés</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Folyamatok</value>
@@ -2683,17 +2704,26 @@ Automatikusan futtatja:
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>A számítógépen futó folyamatok figyelése</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>folyamat folyamatok folyamatfigyelő feladatkezelő</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Statisztikák</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Élő CPU-, memória-, lemez- és hálózathasználat</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>statisztika metrikák helyi</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Terminál</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Az alapértelmezett shell ezen a számítógépen</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>helyi héj lap konzol</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>Ennek a panelnek olvasatlan értesítése van</value>
@@ -2827,9 +2857,6 @@ Automatikusan futtatja:
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Hiányzó</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Mentés előtt távolítsa el ezt a nem elérhető útvonalat.</value>
   </data>
@@ -2912,13 +2939,13 @@ Automatikusan futtatja:
     <value>A helyi ügynök auditnaplója nem érhető el vagy érvénytelen.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>A mentett kapcsolatok és munkaterületek nem érhetők el ({code}).</value>
+    <value>{code, select, StorageUnavailable {A mentett kapcsolatok és munkaterületek nem érhetők el. Az adatok használatban vannak vagy zárolva vannak. Ha az Asura egy másik példánya fut, lépjen ki belőle, és próbálja újra.} StorageFailure {A mentett kapcsolatok és munkaterületek nem érhetők el. Az Asura nem tudta olvasni vagy írni az adatokat.} InvalidDefinition {A mentett kapcsolatok és munkaterületek nem érhetők el. Néhány mentett adat sérült.} UnsupportedSchema {A mentett kapcsolatok és munkaterületek nem érhetők el. Az adatok olyan formátumban vannak mentve, amelyet az Asura ezen verziója nem tud olvasni.} other {A mentett kapcsolatok és munkaterületek nem érhetők el.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Válasszon egy munkaterületet a helyreállításhoz</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>A helyi alkalmazásadatok nem érhetők el ({code}).</value>
+    <value>{code, select, StorageUnavailable {A helyi alkalmazásadatok nem érhetők el. Az adatok használatban vannak vagy zárolva vannak. Ha az Asura egy másik példánya fut, lépjen ki belőle, és próbálja újra.} StorageFailure {A helyi alkalmazásadatok nem érhetők el. Az Asura nem tudta olvasni vagy írni az adatokat.} other {A helyi alkalmazásadatok nem érhetők el.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Az Asura nem tudta beolvasni ezt a helyi tárolót. Ellenőrizze a profilfájlokat, vagy állítsa vissza őket biztonsági mentésből, majd nyissa meg újra az Asurát.</value>

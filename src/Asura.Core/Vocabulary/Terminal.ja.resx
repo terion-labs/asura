@@ -687,6 +687,15 @@
   <data name="ShortcutInUse" xml:space="preserve">
     <value>別のアプリがすでにこのショートカットを使用しています。</value>
   </data>
+  <data name="ShortcutMacNotGlobal" xml:space="preserve">
+    <value>macOSではこのショートカットをグローバルショートカットとして使用できません。別のショートカットを選択してください。</value>
+  </data>
+  <data name="ShortcutMacRejected" xml:space="preserve">
+    <value>macOSはこのショートカットを受け付けませんでした。別のショートカットを選択してください。</value>
+  </data>
+  <data name="ShortcutMacRejectedRetry" xml:space="preserve">
+    <value>macOSはこのショートカットを受け付けませんでした。もう一度試すか、別のショートカットを選択してください。</value>
+  </data>
   <data name="ShortcutNeedsModifier" xml:space="preserve">
     <value>{example} のように、キーと組み合わせて少なくとも1つの修飾キーを使用してください。</value>
   </data>

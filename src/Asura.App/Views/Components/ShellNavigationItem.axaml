@@ -22,9 +22,11 @@
       AutomationProperties.Name="{Binding AutomationName, ElementName=Root}">
     <!-- A grid, not a stack: the name is given what the row has left. A name
          too long for it, in a language with long words or at a large text
-         size, takes a second line; only a third would end in an ellipsis. The
-         space above and below is for those two lines: the tile with it is
-         shorter than the row, so a row of one line keeps its height. -->
+         size, takes a second line, and at the largest sizes a third
+         ("Рабочие пространства и экраны" at 250%); only a fourth would end
+         in an ellipsis. The space above and below is for those lines: the
+         tile with it is shorter than the row, so a row of one line keeps its
+         height. -->
     <Grid Margin="{controls:Inset Vertical=Xs}" ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
       <Border
           x:Name="NavigationTile"
@@ -47,7 +49,7 @@
           Grid.Column="1"
           VerticalAlignment="Center"
           FontSize="{DynamicResource ShellFontSize13}"
-          MaxLines="2"
+          MaxLines="3"
           Text="{Binding Label, ElementName=Root}"
           TextTrimming="CharacterEllipsis"
           TextWrapping="Wrap" />

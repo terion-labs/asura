@@ -131,7 +131,9 @@ public sealed class RecentSessionHistoryViewModelTests
 
         Assert.False(first.IsSuccess);
         Assert.False(second.IsSuccess);
-        Assert.Contains("write failed", second.Error!.Message, StringComparison.OrdinalIgnoreCase);
+        Assert.Equal(
+            "Asura couldn't save the list of recent sessions. Asura couldn't read or write the data.",
+            second.Error!.Message);
         viewModel.Dispose();
         viewModel.Dispose();
     }

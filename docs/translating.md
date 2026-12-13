@@ -95,9 +95,8 @@ pushes a control out of its row, and English does not.
 `ASURA_DESIGN_QA_ROUTES="settings-about git-conflict"` draws only those
 routes, which takes seconds and is the way to check one view.
 
-Captures at an enlarged text size (`…-scale-200`, `…-scale-250`) are not
-compared. They hold English to its layout at those sizes; long words at 250%
-need a layout that reflows for text size, which is separate work.
+Captures at an enlarged text size (`…-scale-200`, `…-scale-250`) are compared
+too: what holds in English at 250% has to hold in the language.
 
 Fix the view so the text has room (let it wrap, let the column grow,
 or shorten the translation if it is longer than it needs to be). A place that

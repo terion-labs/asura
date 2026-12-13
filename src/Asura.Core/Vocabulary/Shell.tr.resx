@@ -1540,10 +1540,10 @@
     <value>Yerel üst veri saklama: {days} gün boyunca en fazla {entries, number} kayıt.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>Geçmiş gizlilik ayarları kullanılamıyor ({code}).</value>
+    <value>{code, select, InvalidRecord {Geçmiş gizlilik ayarları kullanılamıyor. Bir oturum kaydı geçersiz.} InvalidHistoryData {Geçmiş gizlilik ayarları kullanılamıyor. Kayıtlı geçmiş bozuk.} InvalidRetentionData {Geçmiş gizlilik ayarları kullanılamıyor. Kayıtlı ayarlar bozuk.} Conflict {Geçmiş gizlilik ayarları başka bir yerde değiştirildi. Tekrar deneyin.} StorageUnavailable {Geçmiş gizlilik ayarları kullanılamıyor. Veriler kullanımda veya kilitli. Biraz sonra tekrar deneyin.} StorageFailure {Geçmiş gizlilik ayarları kullanılamıyor. Asura verileri okuyamadı veya yazamadı.} Cancelled {Geçmiş gizlilik ayarlarının yüklenmesi iptal edildi.} other {Geçmiş gizlilik ayarları kullanılamıyor.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura son oturum listesini kaydedemedi. {reason}</value>
+    <value>{code, select, InvalidRecord {Asura son oturum listesini kaydedemedi. Bir oturum kaydı geçersiz.} InvalidHistoryData {Asura son oturum listesini kaydedemedi. Kayıtlı geçmiş bozuk.} InvalidRetentionData {Asura son oturum listesini kaydedemedi. Kayıtlı geçmiş gizlilik ayarları bozuk.} Conflict {Asura son oturum listesini kaydedemedi. Liste başka bir yerde değiştirildi. Tekrar deneyin.} StorageUnavailable {Asura son oturum listesini kaydedemedi. Veriler kullanımda veya kilitli. Biraz sonra tekrar deneyin.} StorageFailure {Asura son oturum listesini kaydedemedi. Asura verileri okuyamadı veya yazamadı.} Cancelled {Son oturum listesinin kaydedilmesi iptal edildi.} other {Asura son oturum listesini kaydedemedi.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>“{query}” ile eşleşen saklanmış oturum yok.</value>
@@ -1567,10 +1567,10 @@
     <value>Son oturumlar yalnızca adları, zamanları ve benzeri ayrıntıları tutar. Terminal komutları ve çıktıları saklanmaz.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Son oturum üst verileri geçici olarak kullanılamıyor ({code}).</value>
+    <value>Son oturum üst verileri geçici olarak kullanılamıyor.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Son oturum üst verileri kullanılamıyor ({code}).</value>
+    <value>{code, select, InvalidRecord {Son oturum üst verileri kullanılamıyor. Bir oturum kaydı geçersiz.} InvalidHistoryData {Son oturum üst verileri kullanılamıyor. Kayıtlı geçmiş bozuk.} InvalidRetentionData {Son oturum üst verileri kullanılamıyor. Kayıtlı geçmiş gizlilik ayarları bozuk.} Conflict {Son oturum üst verileri başka bir yerde değiştirildi. Tekrar deneyin.} StorageUnavailable {Son oturum üst verileri kullanılamıyor. Veriler kullanımda veya kilitli. Biraz sonra tekrar deneyin.} StorageFailure {Son oturum üst verileri kullanılamıyor. Asura verileri okuyamadı veya yazamadı.} Cancelled {Son oturum üst verilerinin yüklenmesi iptal edildi.} other {Son oturum üst verileri kullanılamıyor.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>İşlem iptal edildi.</value>
@@ -2649,14 +2649,26 @@
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Çalışmanızın yanındaki bir panelde web sayfaları</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>tarayıcı</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>oluştur yeni panel</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Veritabanı</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>SQLite, PostgreSQL veya MySQL sorgulayın</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>veritabanı</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Konteynerler, imajlar, birimler ve ağlar</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>konteyner görüntü birim ağ</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>Dosyalar</value>
@@ -2664,11 +2676,20 @@
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Buradaki veya kayıtlı bir bağlantıdaki dosyalara göz atın</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>dosya dosyalar dosya görüntüleyici</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Hazırlayın, commit atın ve geçmişe göz atın</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>depo dal farklar</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Küme kaynakları, manifestler ve pod günlükleri</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>küme orkestrasyon</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>İşlemler</value>
@@ -2676,17 +2697,26 @@
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Bu bilgisayarda çalışan işlemleri izleyin</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>işlem işlemler işlem izleyici görev yöneticisi</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>İstatistikler</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Canlı CPU, bellek, disk ve ağ kullanımı</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>istatistik metrikler yerel</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Terminal</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Bu bilgisayardaki varsayılan kabuğunuz</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>yerel kabuk sekme konsol</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>Bu panelde okunmamış bir bildirim var</value>
@@ -2820,9 +2850,6 @@
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Eksik</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Kaydetmeden önce bu kullanılamayan rotayı kaldırın.</value>
   </data>
@@ -2905,13 +2932,13 @@
     <value>Yerel ajan denetim kaydı kullanılamıyor veya geçersiz.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>Kayıtlı bağlantılar ve çalışma alanları kullanılamıyor ({code}).</value>
+    <value>{code, select, StorageUnavailable {Kayıtlı bağlantılar ve çalışma alanları kullanılamıyor. Veriler kullanımda veya kilitli. Başka bir Asura kopyası çalışıyorsa onu kapatıp tekrar deneyin.} StorageFailure {Kayıtlı bağlantılar ve çalışma alanları kullanılamıyor. Asura verileri okuyamadı veya yazamadı.} InvalidDefinition {Kayıtlı bağlantılar ve çalışma alanları kullanılamıyor. Kayıtlı verilerin bir kısmı bozuk.} UnsupportedSchema {Kayıtlı bağlantılar ve çalışma alanları kullanılamıyor. Veriler, Asura'nın bu sürümünün okuyamadığı bir biçimde kaydedilmiş.} other {Kayıtlı bağlantılar ve çalışma alanları kullanılamıyor.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Kurtarılacak çalışma alanını seçin</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>Yerel uygulama verileri kullanılamıyor ({code}).</value>
+    <value>{code, select, StorageUnavailable {Yerel uygulama verileri kullanılamıyor. Veriler kullanımda veya kilitli. Başka bir Asura kopyası çalışıyorsa onu kapatıp tekrar deneyin.} StorageFailure {Yerel uygulama verileri kullanılamıyor. Asura verileri okuyamadı veya yazamadı.} other {Yerel uygulama verileri kullanılamıyor.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura bu yerel kasayı okuyamadı. Profil dosyalarını kontrol edin veya yedekten geri yükleyin, ardından Asura'yı yeniden açın.</value>

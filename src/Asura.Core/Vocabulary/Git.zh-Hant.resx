@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {要中止合併嗎？} Rebase {要中止變基嗎？} CherryPick {要中止揀選嗎？} Revert {要中止還原嗎？} Bisect {要中止二分搜尋嗎？} other {要中止操作嗎？}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {此處不支援} GitUnavailable {無法使用 Git} NotARepository {不是 Git 儲存庫} CommandFailed {Git 回報了錯誤} InvalidResponse {無法讀取 Git 輸出} ConnectionFailed {無法連線} TimedOut {已逾時} Cancelled {已取消} OwnershipUntrusted {不信任儲存庫擁有者} CredentialStorageFailed {未儲存憑證} AuthenticationRequired {需要登入} other {失敗}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>此面板尚無任何操作記錄。</value>
@@ -1044,7 +1044,7 @@
     <value>名稱 / 版本</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Git Flow 完成 · Feature {name} · 已完成 {completed}/{total} 個步驟} Release {Git Flow 完成 · Release {name} · 已完成 {completed}/{total} 個步驟} Hotfix {Git Flow 完成 · Hotfix {name} · 已完成 {completed}/{total} 個步驟} other {Git Flow 完成 · {identifier} {name} · 已完成 {completed}/{total} 個步驟}}</value>
+    <value>{kind, select, Feature {Git Flow 完成 · 功能分支「{name}」 · 已完成 {completed}/{total} 個步驟} Release {Git Flow 完成 · 發佈分支「{name}」 · 已完成 {completed}/{total} 個步驟} Hotfix {Git Flow 完成 · 緊急修復分支「{name}」 · 已完成 {completed}/{total} 個步驟} other {Git Flow 完成 · 分支「{name}」 · 已完成 {completed}/{total} 個步驟}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>無法讀取 Git Flow 完成作業</value>

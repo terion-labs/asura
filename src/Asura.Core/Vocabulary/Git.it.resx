@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Interrompere il merge?} Rebase {Interrompere il rebase?} CherryPick {Interrompere il cherry-pick?} Revert {Interrompere il revert?} Bisect {Interrompere il bisect?} other {Interrompere l'operazione?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Non supportata qui} GitUnavailable {Git non disponibile} NotARepository {Non è un repository Git} CommandFailed {Git ha segnalato un errore} InvalidResponse {Output di Git illeggibile} ConnectionFailed {Impossibile connettersi} TimedOut {Tempo scaduto} Cancelled {Annullata} OwnershipUntrusted {Proprietario del repository non attendibile} CredentialStorageFailed {Credenziali non salvate} AuthenticationRequired {Accesso richiesto} other {Non riuscita}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>Nessuna operazione in questo pannello.</value>
@@ -1044,7 +1044,7 @@ Oggetto file, fase 3: {fileObject}</value>
     <value>Nome / versione</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Completamento Git Flow · Feature {name} · {completed}/{total} passaggi completati} Release {Completamento Git Flow · Release {name} · {completed}/{total} passaggi completati} Hotfix {Completamento Git Flow · Hotfix {name} · {completed}/{total} passaggi completati} other {Completamento Git Flow · {identifier} {name} · {completed}/{total} passaggi completati}}</value>
+    <value>{kind, select, Feature {Completamento Git Flow · feature “{name}” · {completed}/{total} passaggi completati} Release {Completamento Git Flow · release “{name}” · {completed}/{total} passaggi completati} Hotfix {Completamento Git Flow · hotfix “{name}” · {completed}/{total} passaggi completati} other {Completamento Git Flow · branch “{name}” · {completed}/{total} passaggi completati}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Impossibile leggere il completamento Git Flow</value>

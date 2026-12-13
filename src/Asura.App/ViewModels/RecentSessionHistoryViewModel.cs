@@ -692,7 +692,7 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
                 error.Code == RecentSessionStoreErrorCode.StorageUnavailable
                     ? ApplicationRunErrorCode.StorageUnavailable
                     : ApplicationRunErrorCode.StorageFailure,
-                ShellText.HistorySaveListFailed(error.Message)));
+                ShellText.HistorySaveListFailed(error.Code.ToString())));
     }
 
     private Task QueueOperation(Func<CancellationToken, Task> operation)
@@ -728,7 +728,7 @@ public sealed class RecentSessionHistoryViewModel : ObservableObject, IDisposabl
         {
             var error = new RecentSessionStoreError(
                 RecentSessionStoreErrorCode.StorageFailure,
-                ShellText.HistoryTemporarilyUnavailable(exception.GetType().Name));
+                ShellText.HistoryTemporarilyUnavailable);
             SecretSafeDiagnostics.WriteTraceAndStandardError(
                 "history.queued-operation.failed",
                 exception);

@@ -1120,110 +1120,218 @@ public static partial class WorkspacesText
     /// <summary>Archive</summary>
     public static string IconArchive => Catalog.Get(nameof(IconArchive));
 
+    /// <summary>cold storage retired</summary>
+    public static string IconArchiveKeywords => Catalog.Get(nameof(IconArchiveKeywords));
+
     /// <summary>Experiments</summary>
     public static string IconBeaker => Catalog.Get(nameof(IconBeaker));
+
+    /// <summary>lab test staging trial</summary>
+    public static string IconBeakerKeywords => Catalog.Get(nameof(IconBeakerKeywords));
 
     /// <summary>Documentation</summary>
     public static string IconBook => Catalog.Get(nameof(IconBook));
 
+    /// <summary>docs notes reference</summary>
+    public static string IconBookKeywords => Catalog.Get(nameof(IconBookKeywords));
+
     /// <summary>Saved</summary>
     public static string IconBookmark => Catalog.Get(nameof(IconBookmark));
+
+    /// <summary>pinned keep</summary>
+    public static string IconBookmarkKeywords => Catalog.Get(nameof(IconBookmarkKeywords));
 
     /// <summary>Agent</summary>
     public static string IconBot => Catalog.Get(nameof(IconBot));
 
+    /// <summary>ai assistant automation</summary>
+    public static string IconBotKeywords => Catalog.Get(nameof(IconBotKeywords));
+
     /// <summary>Containers</summary>
     public static string IconBox => Catalog.Get(nameof(IconBox));
+
+    /// <summary>docker image package</summary>
+    public static string IconBoxKeywords => Catalog.Get(nameof(IconBoxKeywords));
 
     /// <summary>Branch</summary>
     public static string IconBranch => Catalog.Get(nameof(IconBranch));
 
+    /// <summary>git version control</summary>
+    public static string IconBranchKeywords => Catalog.Get(nameof(IconBranchKeywords));
+
     /// <summary>Debugging</summary>
     public static string IconBug => Catalog.Get(nameof(IconBug));
+
+    /// <summary>issue defect triage</summary>
+    public static string IconBugKeywords => Catalog.Get(nameof(IconBugKeywords));
 
     /// <summary>Organization</summary>
     public static string IconBuilding => Catalog.Get(nameof(IconBuilding));
 
+    /// <summary>company office team</summary>
+    public static string IconBuildingKeywords => Catalog.Get(nameof(IconBuildingKeywords));
+
     /// <summary>Schedule</summary>
     public static string IconCalendar => Catalog.Get(nameof(IconCalendar));
+
+    /// <summary>date plan cron</summary>
+    public static string IconCalendarKeywords => Catalog.Get(nameof(IconCalendarKeywords));
 
     /// <summary>Cloud</summary>
     public static string IconCloud => Catalog.Get(nameof(IconCloud));
 
+    /// <summary>remote hosted aws azure</summary>
+    public static string IconCloudKeywords => Catalog.Get(nameof(IconCloudKeywords));
+
     /// <summary>Code</summary>
     public static string IconCode => Catalog.Get(nameof(IconCode));
+
+    /// <summary>develop source repo</summary>
+    public static string IconCodeKeywords => Catalog.Get(nameof(IconCodeKeywords));
 
     /// <summary>Database</summary>
     public static string IconDatabase => Catalog.Get(nameof(IconDatabase));
 
+    /// <summary>db sql storage postgres</summary>
+    public static string IconDatabaseKeywords => Catalog.Get(nameof(IconDatabaseKeywords));
+
     /// <summary>Local</summary>
     public static string IconDesktop => Catalog.Get(nameof(IconDesktop));
+
+    /// <summary>workstation machine</summary>
+    public static string IconDesktopKeywords => Catalog.Get(nameof(IconDesktopKeywords));
 
     /// <summary>Incidents</summary>
     public static string IconFire => Catalog.Get(nameof(IconFire));
 
+    /// <summary>urgent outage oncall</summary>
+    public static string IconFireKeywords => Catalog.Get(nameof(IconFireKeywords));
+
     /// <summary>Milestones</summary>
     public static string IconFlag => Catalog.Get(nameof(IconFlag));
+
+    /// <summary>marker release</summary>
+    public static string IconFlagKeywords => Catalog.Get(nameof(IconFlagKeywords));
 
     /// <summary>Automation</summary>
     public static string IconFlash => Catalog.Get(nameof(IconFlash));
 
+    /// <summary>fast job trigger</summary>
+    public static string IconFlashKeywords => Catalog.Get(nameof(IconFlashKeywords));
+
     /// <summary>Folder</summary>
     public static string IconFolder => Catalog.Get(nameof(IconFolder));
+
+    /// <summary>files directory</summary>
+    public static string IconFolderKeywords => Catalog.Get(nameof(IconFolderKeywords));
 
     /// <summary>Performance</summary>
     public static string IconGauge => Catalog.Get(nameof(IconGauge));
 
+    /// <summary>speed load benchmark</summary>
+    public static string IconGaugeKeywords => Catalog.Get(nameof(IconGaugeKeywords));
+
     /// <summary>Globe</summary>
     public static string IconGlobe => Catalog.Get(nameof(IconGlobe));
+
+    /// <summary>web internet public</summary>
+    public static string IconGlobeKeywords => Catalog.Get(nameof(IconGlobeKeywords));
 
     /// <summary>Screens</summary>
     public static string IconGrid => Catalog.Get(nameof(IconGrid));
 
+    /// <summary>layout panels</summary>
+    public static string IconGridKeywords => Catalog.Get(nameof(IconGridKeywords));
+
     /// <summary>Favorites</summary>
     public static string IconHeart => Catalog.Get(nameof(IconHeart));
+
+    /// <summary>liked favorite</summary>
+    public static string IconHeartKeywords => Catalog.Get(nameof(IconHeartKeywords));
 
     /// <summary>Home</summary>
     public static string IconHome => Catalog.Get(nameof(IconHome));
 
+    /// <summary>personal main</summary>
+    public static string IconHomeKeywords => Catalog.Get(nameof(IconHomeKeywords));
+
     /// <summary>Credentials</summary>
     public static string IconKey => Catalog.Get(nameof(IconKey));
+
+    /// <summary>secret vault password</summary>
+    public static string IconKeyKeywords => Catalog.Get(nameof(IconKeyKeywords));
 
     /// <summary>Stack</summary>
     public static string IconLayers => Catalog.Get(nameof(IconLayers));
 
+    /// <summary>tiers environment</summary>
+    public static string IconLayersKeywords => Catalog.Get(nameof(IconLayersKeywords));
+
     /// <summary>Team</summary>
     public static string IconPeople => Catalog.Get(nameof(IconPeople));
+
+    /// <summary>group shared colleagues</summary>
+    public static string IconPeopleKeywords => Catalog.Get(nameof(IconPeopleKeywords));
 
     /// <summary>Monitoring</summary>
     public static string IconPulse => Catalog.Get(nameof(IconPulse));
 
+    /// <summary>metrics health observability uptime</summary>
+    public static string IconPulseKeywords => Catalog.Get(nameof(IconPulseKeywords));
+
     /// <summary>Rocket</summary>
     public static string IconRocket => Catalog.Get(nameof(IconRocket));
+
+    /// <summary>production launch deploy release prod</summary>
+    public static string IconRocketKeywords => Catalog.Get(nameof(IconRocketKeywords));
 
     /// <summary>Server</summary>
     public static string IconServer => Catalog.Get(nameof(IconServer));
 
+    /// <summary>host machine backend</summary>
+    public static string IconServerKeywords => Catalog.Get(nameof(IconServerKeywords));
+
     /// <summary>Security</summary>
     public static string IconShield => Catalog.Get(nameof(IconShield));
+
+    /// <summary>safety auth hardening</summary>
+    public static string IconShieldKeywords => Catalog.Get(nameof(IconShieldKeywords));
 
     /// <summary>Star</summary>
     public static string IconStar => Catalog.Get(nameof(IconStar));
 
+    /// <summary>favourite favorite</summary>
+    public static string IconStarKeywords => Catalog.Get(nameof(IconStarKeywords));
+
     /// <summary>Storage</summary>
     public static string IconStorage => Catalog.Get(nameof(IconStorage));
+
+    /// <summary>disk volume capacity</summary>
+    public static string IconStorageKeywords => Catalog.Get(nameof(IconStorageKeywords));
 
     /// <summary>Terminal</summary>
     public static string IconTerminal => Catalog.Get(nameof(IconTerminal));
 
+    /// <summary>shell console command</summary>
+    public static string IconTerminalKeywords => Catalog.Get(nameof(IconTerminalKeywords));
+
     /// <summary>Timers</summary>
     public static string IconTimer => Catalog.Get(nameof(IconTimer));
+
+    /// <summary>clock duration cron</summary>
+    public static string IconTimerKeywords => Catalog.Get(nameof(IconTimerKeywords));
 
     /// <summary>Workspace</summary>
     public static string IconWorkspace => Catalog.Get(nameof(IconWorkspace));
 
+    /// <summary>default general</summary>
+    public static string IconWorkspaceKeywords => Catalog.Get(nameof(IconWorkspaceKeywords));
+
     /// <summary>Maintenance</summary>
     public static string IconWrench => Catalog.Get(nameof(IconWrench));
+
+    /// <summary>tools fix ops</summary>
+    public static string IconWrenchKeywords => Catalog.Get(nameof(IconWrenchKeywords));
 
     /// <summary>Choose an enabled AI provider and a valid default model for this workspace.</summary>
     public static string InvalidAgentPolicy => Catalog.Get(nameof(InvalidAgentPolicy));
@@ -2554,7 +2662,7 @@ public static partial class WorkspacesText
     /// <summary>Asura couldn't save what it needs to reopen your tabs after a restart. Your work is unaffected.</summary>
     public static string RecoverySaveFailed => Catalog.Get(nameof(RecoverySaveFailed));
 
-    /// <summary>Runtime recovery is unavailable ({code}).</summary>
+    /// <summary>{code, select, RunMismatch {Asura stopped saving what it needs to reopen your tabs after a restart. Restart Asura to resume. Your work is unaffected.} StorageUnavailable {Asura couldn't save what it needs to reopen your tabs after a restart. The data is in use or locked. Your work is unaffected.} Cancelled {Saving what Asura needs to reopen your tabs after a restart was canceled. Your work is unaffected.} other {Asura couldn't save what it needs to reopen your tabs after a restart. Your work is unaffected.}}</summary>
     public static string RecoveryUnavailable(string code) => Catalog.Format(nameof(RecoveryUnavailable), MessageArgument.Of(code));
 
     /// <summary>Asura couldn't refresh the workspace. Try again.</summary>
@@ -2577,9 +2685,6 @@ public static partial class WorkspacesText
 
     /// <summary>route</summary>
     public static string RouteFallbackName => Catalog.Get(nameof(RouteFallbackName));
-
-    /// <summary>Proxy</summary>
-    public static string RouteKindProxy => Catalog.Get(nameof(RouteKindProxy));
 
     /// <summary>Save or discard the current workspace changes before creating another workspace.</summary>
     public static string SaveBeforeCreatingAnother => Catalog.Get(nameof(SaveBeforeCreatingAnother));

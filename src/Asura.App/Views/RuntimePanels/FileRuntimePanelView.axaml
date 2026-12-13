@@ -333,6 +333,7 @@
                 </Grid.ColumnDefinitions>
                 <Button
                     Classes="FileColumnHeader"
+                    ToolTip.Tip="{x:Static v:CommonText.Name}"
                     Classes.sorted="{Binding IsSortingByName}"
                     Classes.descending="{Binding IsSortDescending}"
                     HorizontalContentAlignment="Stretch"
@@ -369,6 +370,7 @@
                 <Button
                     Grid.Column="2"
                     Classes="FileColumnHeader"
+                    ToolTip.Tip="{x:Static v:CommonText.Size}"
                     Classes.sorted="{Binding IsSortingBySize}"
                     Classes.descending="{Binding IsSortDescending}"
                     HorizontalContentAlignment="Stretch"
@@ -406,6 +408,7 @@
                     x:Name="ModifiedColumnHeader"
                     Grid.Column="4"
                     Classes="FileColumnHeader"
+                    ToolTip.Tip="{x:Static v:CommonText.Modified}"
                     Classes.sorted="{Binding IsSortingByModified}"
                     Classes.descending="{Binding IsSortDescending}"
                     HorizontalContentAlignment="Stretch"

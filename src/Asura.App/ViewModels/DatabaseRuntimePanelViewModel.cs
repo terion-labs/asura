@@ -1994,7 +1994,9 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
             candidate.Operator == filterOperator);
         if (option is null)
         {
-            ErrorMessage = DatabaseText.QuickFilterUnavailable(filterOperator.ToString(), cell.Column.Name);
+            ErrorMessage = DatabaseText.QuickFilterUnavailable(
+                AllFilterOperators.First(candidate => candidate.Operator == filterOperator).Label,
+                cell.Column.Name);
             return;
         }
 

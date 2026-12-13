@@ -466,7 +466,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 agentRunAuditReader,
                 agentModelFavoriteStore,
                 AgentDesktopAccessSettingsViewModel.OpenMacSystemSettingsOnThisPlatform,
-                AgentDesktopAccessSettingsViewModel.MacSystemSettingsListOnThisPlatform)
+                AgentDesktopAccessSettingsViewModel.MacSystemSettingsListOnThisPlatform,
+                FileProviderName)
             : null;
         AgentWorkspaceScope = new AgentWorkspaceScopeViewModel(
             WindowId,
@@ -1765,7 +1766,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                         _agentRunAuditReader,
                         _agentModelFavoriteStore,
                         AgentDesktopAccessSettingsViewModel.OpenMacSystemSettingsOnThisPlatform,
-                        AgentDesktopAccessSettingsViewModel.MacSystemSettingsListOnThisPlatform),
+                        AgentDesktopAccessSettingsViewModel.MacSystemSettingsListOnThisPlatform,
+                        FileProviderName),
                     () => NotifyAgentRunFinished(id),
                     NotifyAgentRunningStateChanged,
                     isNewDecision => OnAgentDecisionChanged(id, isNewDecision),
@@ -9992,53 +9994,54 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         var canStartDatabase = _databaseConnectionCatalog is not null;
 
         // One row per panel type, by the name and sentence the launcher and
-        // the Add Panel chooser use. The old names stay searchable.
+        // the Add Panel chooser use. The old names stay searchable, and the
+        // search words match in English as well as in the current language.
         candidates.AddRange(
         [
             CreatePanelResult(
                 PanelKind.Terminal,
                 unavailableReason: null,
-                ["create", "new", "terminal", "local", "shell", "pty", "panel", "tab"]),
+                PanelSearchTerms(() => ShellText.PanelTypeTerminalKeywords)),
             CreatePanelResult(
                 PanelKind.Browser,
                 BrowserSessionUnavailableReason,
-                ["create", "new", "browser", "web", "chromium", "panel"]),
+                PanelSearchTerms(() => ShellText.PanelTypeBrowserKeywords)),
             CreatePanelResult(
                 PanelKind.FileViewer,
                 canStartFileViewer
                     ? null
                     : ShellText.MainFilesNeedWorkspaceOrConnection,
-                ["create", "new", "file", "files", "viewer", "file viewer", "panel"]),
+                PanelSearchTerms(() => ShellText.PanelTypeFilesKeywords)),
             CreatePanelResult(
                 PanelKind.Statistics,
                 unavailableReason: null,
-                ["create", "new", "statistics", "stats", "metrics", "local", "host", "panel"]),
+                PanelSearchTerms(() => ShellText.PanelTypeStatisticsKeywords)),
             CreatePanelResult(
                 PanelKind.ProcessMonitor,
                 unavailableReason: null,
-                ["create", "new", "process", "processes", "process monitor", "local", "host", "panel"]),
+                PanelSearchTerms(() => ShellText.PanelTypeProcessesKeywords)),
             CreatePanelResult(
                 PanelKind.DatabaseViewer,
                 canStartDatabase
                     ? null
                     : ShellText.MainBuildLacksDatabase,
-                ["create", "new", "database", "sql", "sqlite", "postgres", "mysql", "panel"]),
+                PanelSearchTerms(() => ShellText.PanelTypeDatabaseKeywords)),
             CreatePanelResult(
                 PanelKind.Kubernetes,
                 unavailableReason: null,
-                ["create", "new", "kubernetes", "k8s", "cluster", "panel"]),
+                PanelSearchTerms(() => ShellText.PanelTypeKubernetesKeywords)),
             CreatePanelResult(
                 PanelKind.Docker,
                 _dockerEngineClient is null
                     ? ShellText.MainBuildLacksDocker
                     : null,
-                ["create", "new", "docker", "container", "image", "volume", "network", "panel"]),
+                PanelSearchTerms(() => ShellText.PanelTypeDockerKeywords)),
             CreatePanelResult(
                 PanelKind.Git,
                 _gitRepositoryClient is null
                     ? ShellText.MainBuildLacksGit
                     : null,
-                ["create", "new", "git", "repository", "commit", "branch", "diff", "panel"]),
+                PanelSearchTerms(() => ShellText.PanelTypeGitKeywords)),
         ]);
 
         // Captured once: the window reads the focused element's facts, which
@@ -10225,6 +10228,19 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     }
 
     /// <summary>
+    /// The words a panel type is found by, its own and the ones every type
+    /// shares ("create", "new"), in the current language and in English: each
+    /// list whole, so "file viewer" still matches, and word by word.
+    /// </summary>
+    private static IReadOnlyList<string> PanelSearchTerms(Func<string> keywords)
+    {
+        var shared = () => ShellText.PanelTypeCreateKeywords;
+        return [.. new[] { keywords(), shared(), EnglishText.Of(keywords), EnglishText.Of(shared) }
+            .SelectMany(text => text.Split(' ', StringSplitOptions.RemoveEmptyEntries).Prepend(text))
+            .Distinct(StringComparer.Ordinal)];
+    }
+
+    /// <summary>
     /// A palette row that opens a new tab of one panel type. It is named and
     /// described as the launcher and the Add Panel chooser name it.
     /// </summary>
@@ -10336,6 +10352,10 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             // Both verbs find it: "hide" and "show" each reach Show Sidebar.
             searchTerms.Add(stateTitle.Title);
         }
+
+        // The English titles find it in every language, as the English
+        // category does; the row still shows the title in the current one.
+        searchTerms.AddRange(BuiltInCommands.EnglishTitles(command.Id, arguments));
 
         // Named for the current state, as the menu bar names it.
         var title = command.TitleFor(arguments, captured);
@@ -11749,6 +11769,12 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 ? ShellText.MainWorkspaceEnvironmentName
                 : connection.Name;
     }
+
+    // The agent's context list names a file provider as the Files panel does.
+    private string? FileProviderName(string profileId) =>
+        _filePanelClient.Profiles
+            .FirstOrDefault(profile => string.Equals(profile.Id, profileId, StringComparison.Ordinal))
+            ?.Name;
 
     private string? WorkspaceConnectionDisplayName(
         WorkspaceInstanceId workspaceId,

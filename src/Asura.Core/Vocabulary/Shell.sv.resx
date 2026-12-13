@@ -1540,10 +1540,10 @@
     <value>Lokal lagring av metadata: upp till {entries, number} poster i {days} dagar.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>Sekretessinställningarna för historik är inte tillgängliga ({code}).</value>
+    <value>{code, select, InvalidRecord {Sekretessinställningarna för historik är inte tillgängliga. En sessionspost är ogiltig.} InvalidHistoryData {Sekretessinställningarna för historik är inte tillgängliga. Den sparade historiken är skadad.} InvalidRetentionData {Sekretessinställningarna för historik är inte tillgängliga. De sparade inställningarna är skadade.} Conflict {Sekretessinställningarna för historik ändrades på annat håll. Försök igen.} StorageUnavailable {Sekretessinställningarna för historik är inte tillgängliga. Data används eller är låsta. Försök igen om en stund.} StorageFailure {Sekretessinställningarna för historik är inte tillgängliga. Asura kunde inte läsa eller skriva data.} Cancelled {Inläsningen av sekretessinställningarna för historik avbröts.} other {Sekretessinställningarna för historik är inte tillgängliga.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura kunde inte spara listan över senaste sessioner. {reason}</value>
+    <value>{code, select, InvalidRecord {Asura kunde inte spara listan över senaste sessioner. En sessionspost är ogiltig.} InvalidHistoryData {Asura kunde inte spara listan över senaste sessioner. Den sparade historiken är skadad.} InvalidRetentionData {Asura kunde inte spara listan över senaste sessioner. De sparade sekretessinställningarna för historik är skadade.} Conflict {Asura kunde inte spara listan över senaste sessioner. Listan ändrades på annat håll. Försök igen.} StorageUnavailable {Asura kunde inte spara listan över senaste sessioner. Data används eller är låsta. Försök igen om en stund.} StorageFailure {Asura kunde inte spara listan över senaste sessioner. Asura kunde inte läsa eller skriva data.} Cancelled {Sparandet av listan över senaste sessioner avbröts.} other {Asura kunde inte spara listan över senaste sessioner.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>Inga sparade sessioner matchar ”{query}”.</value>
@@ -1567,10 +1567,10 @@
     <value>Senaste sessioner sparar endast namn, tider och liknande uppgifter. Terminalkommandon och utdata lagras inte.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Metadata för senaste sessioner är tillfälligt inte tillgänglig ({code}).</value>
+    <value>Metadata för senaste sessioner är tillfälligt inte tillgänglig.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Metadata för senaste sessioner är inte tillgänglig ({code}).</value>
+    <value>{code, select, InvalidRecord {Metadata för senaste sessioner är inte tillgänglig. En sessionspost är ogiltig.} InvalidHistoryData {Metadata för senaste sessioner är inte tillgänglig. Den sparade historiken är skadad.} InvalidRetentionData {Metadata för senaste sessioner är inte tillgänglig. De sparade sekretessinställningarna för historik är skadade.} Conflict {Metadata för senaste sessioner ändrades på annat håll. Försök igen.} StorageUnavailable {Metadata för senaste sessioner är inte tillgänglig. Data används eller är låsta. Försök igen om en stund.} StorageFailure {Metadata för senaste sessioner är inte tillgänglig. Asura kunde inte läsa eller skriva data.} Cancelled {Inläsningen av metadata för senaste sessioner avbröts.} other {Metadata för senaste sessioner är inte tillgänglig.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>Åtgärden avbröts.</value>
@@ -2649,14 +2649,26 @@
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Webbsidor i en panel bredvid ditt arbete</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>webbläsare</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>skapa ny nytt panel</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Databas</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>Ställ frågor mot SQLite, PostgreSQL eller MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>databas</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Containrar, avbildningar, volymer och nätverk</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>avbild volym nätverk</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>Filer</value>
@@ -2664,11 +2676,20 @@
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Bläddra bland filer här eller på en sparad anslutning</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>fil filer filvisare</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Förbered, committa och bläddra i historiken</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>arkiv gren skillnader</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Klusterresurser, manifest och poddloggar</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>kluster orkestrering</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Processer</value>
@@ -2676,17 +2697,26 @@
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Övervaka processerna som körs på den här datorn</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>process processer processövervakare aktivitetshanterare</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Statistik</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Realtidsanvändning av CPU, minne, disk och nätverk</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>statistik mått lokal</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Terminal</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Ditt standardskal på den här datorn</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>lokal skal flik</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>Den här panelen har en oläst avisering</value>
@@ -2820,9 +2850,6 @@
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Saknas</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Ta bort den här otillgängliga rutten innan du sparar.</value>
   </data>
@@ -2905,13 +2932,13 @@
     <value>Den lokala agentens granskningslogg är otillgänglig eller ogiltig.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>Sparade anslutningar och arbetsytor är otillgängliga ({code}).</value>
+    <value>{code, select, StorageUnavailable {Sparade anslutningar och arbetsytor är otillgängliga. Data används eller är låsta. Om en annan kopia av Asura körs avslutar du den och försöker igen.} StorageFailure {Sparade anslutningar och arbetsytor är otillgängliga. Asura kunde inte läsa eller skriva data.} InvalidDefinition {Sparade anslutningar och arbetsytor är otillgängliga. Vissa sparade data är skadade.} UnsupportedSchema {Sparade anslutningar och arbetsytor är otillgängliga. Data är sparade i ett format som den här versionen av Asura inte kan läsa.} other {Sparade anslutningar och arbetsytor är otillgängliga.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Välj en arbetsyta att återställa</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>Lokala programdata är otillgängliga ({code}).</value>
+    <value>{code, select, StorageUnavailable {Lokala programdata är otillgängliga. Data används eller är låsta. Om en annan kopia av Asura körs avslutar du den och försöker igen.} StorageFailure {Lokala programdata är otillgängliga. Asura kunde inte läsa eller skriva data.} other {Lokala programdata är otillgängliga.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura kunde inte läsa det här lokala valvet. Kontrollera profilfilerna eller återställ dem från en säkerhetskopia och öppna sedan Asura igen.</value>

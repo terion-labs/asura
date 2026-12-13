@@ -685,6 +685,15 @@ public static partial class TerminalText
     /// <summary>Another app already uses this shortcut.</summary>
     public static string ShortcutInUse => Catalog.Get(nameof(ShortcutInUse));
 
+    /// <summary>macOS can't use this shortcut as a global shortcut. Choose another one.</summary>
+    public static string ShortcutMacNotGlobal => Catalog.Get(nameof(ShortcutMacNotGlobal));
+
+    /// <summary>macOS didn't accept this shortcut. Choose another one.</summary>
+    public static string ShortcutMacRejected => Catalog.Get(nameof(ShortcutMacRejected));
+
+    /// <summary>macOS didn't accept this shortcut. Try again, or choose another one.</summary>
+    public static string ShortcutMacRejectedRetry => Catalog.Get(nameof(ShortcutMacRejectedRetry));
+
     /// <summary>Use at least one modifier with the key, for example {example}.</summary>
     public static string ShortcutNeedsModifier(string example) => Catalog.Format(nameof(ShortcutNeedsModifier), MessageArgument.Of(example));
 

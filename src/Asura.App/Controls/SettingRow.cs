@@ -4,6 +4,8 @@ using Avalonia.Controls.Metadata;
 using Avalonia.Controls.Presenters;
 using Avalonia.Controls.Primitives;
 using Avalonia.Interactivity;
+using Avalonia.Media;
+using Avalonia.Media.TextFormatting;
 
 namespace Asura.App.Controls;
 
@@ -255,7 +257,7 @@ internal sealed class SettingRow : ContentControl
             ? labelColumn.Margin.Left + labelColumn.Margin.Right
             : 0;
         var spare = double.IsFinite(width)
-            ? width - Padding.Left - Padding.Right - row.ColumnSpacing - labelInset - LabelMinimumWidth
+            ? width - Padding.Left - Padding.Right - row.ColumnSpacing - labelInset - LabelNeed()
             : double.PositiveInfinity;
         var columnWidth = ControlColumnWidth;
         double wanted;
@@ -290,6 +292,51 @@ internal sealed class SettingRow : ContentControl
                 : columnWidth;
         PseudoClasses.Set(":wrapped", wrap);
     }
+
+    /// <summary>
+    /// The least width the label keeps beside its control: the minimum every
+    /// row has, or its longest word when that is wider. At a large text size
+    /// one long compound ("Terminaltastaturgenveje") is wider than the
+    /// minimum, and beside a control it was broken in the middle; the control
+    /// goes under the label instead, where the word has the row.
+    /// </summary>
+    private double LabelNeed()
+    {
+        // A switch is so narrow that a word too long to stand beside it is
+        // nearly too long for the row as well; it stays at the trailing edge.
+        if (Content is ToggleSwitch || _label is not { Text: { Length: > 0 } text } label)
+        {
+            return LabelMinimumWidth;
+        }
+
+        var typeface = new Typeface(label.FontFamily, label.FontStyle, label.FontWeight, label.FontStretch);
+        if (!string.Equals(_measuredLabel, text, StringComparison.Ordinal)
+            || _measuredFontSize != label.FontSize
+            || _measuredTypeface != typeface)
+        {
+            _measuredLabel = text;
+            _measuredFontSize = label.FontSize;
+            _measuredTypeface = typeface;
+            _longestWord = 0;
+            foreach (var word in text.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries))
+            {
+                // Thai, Chinese, Japanese and Korean break between any two
+                // characters or syllables, so they have no word to keep whole.
+                if (word.Length > 1 && !word.Any(character => character >= '\u0E00'))
+                {
+                    using var layout = new TextLayout(word, typeface, fontSize: label.FontSize, foreground: null);
+                    _longestWord = Math.Max(_longestWord, Math.Ceiling(layout.WidthIncludingTrailingWhitespace));
+                }
+            }
+        }
+
+        return Math.Max(LabelMinimumWidth, _longestWord);
+    }
+
+    private string? _measuredLabel;
+    private double _measuredFontSize;
+    private Typeface _measuredTypeface;
+    private double _longestWord;
 
     /// <summary>
     /// A leading row's checkbox takes the setting's name as its title, so the

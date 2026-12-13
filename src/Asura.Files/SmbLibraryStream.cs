@@ -142,7 +142,7 @@ internal sealed class SmbLibraryStream : Stream
     {
         if (Interlocked.Exchange(ref _disposed, 1) == 0)
         {
-            await _session.CloseAsync(_handle).ConfigureAwait(false);
+            await _session.CloseAsync(_handle, _writable ? SmbOperation.Save : SmbOperation.Read).ConfigureAwait(false);
         }
 
         await base.DisposeAsync().ConfigureAwait(false);

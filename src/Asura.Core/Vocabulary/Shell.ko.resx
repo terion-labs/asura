@@ -1547,10 +1547,10 @@
     <value>로컬 메타데이터 보관: 최대 {days}일 동안 최대 {entries, number}개 기록</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>기록 개인정보 설정을 사용할 수 없습니다({code}).</value>
+    <value>{code, select, InvalidRecord {기록 개인정보 설정을 사용할 수 없습니다. 세션 레코드가 올바르지 않습니다.} InvalidHistoryData {기록 개인정보 설정을 사용할 수 없습니다. 저장된 기록이 손상되었습니다.} InvalidRetentionData {기록 개인정보 설정을 사용할 수 없습니다. 저장된 설정이 손상되었습니다.} Conflict {기록 개인정보 설정이 다른 곳에서 변경되었습니다. 다시 시도하세요.} StorageUnavailable {기록 개인정보 설정을 사용할 수 없습니다. 데이터가 사용 중이거나 잠겨 있습니다. 잠시 후 다시 시도하세요.} StorageFailure {기록 개인정보 설정을 사용할 수 없습니다. Asura가 데이터를 읽거나 쓰지 못했습니다.} Cancelled {기록 개인정보 설정 불러오기가 취소되었습니다.} other {기록 개인정보 설정을 사용할 수 없습니다.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura가 최근 세션 목록을 저장할 수 없습니다. {reason}</value>
+    <value>{code, select, InvalidRecord {Asura가 최근 세션 목록을 저장할 수 없습니다. 세션 레코드가 올바르지 않습니다.} InvalidHistoryData {Asura가 최근 세션 목록을 저장할 수 없습니다. 저장된 기록이 손상되었습니다.} InvalidRetentionData {Asura가 최근 세션 목록을 저장할 수 없습니다. 저장된 기록 개인정보 설정이 손상되었습니다.} Conflict {Asura가 최근 세션 목록을 저장할 수 없습니다. 목록이 다른 곳에서 변경되었습니다. 다시 시도하세요.} StorageUnavailable {Asura가 최근 세션 목록을 저장할 수 없습니다. 데이터가 사용 중이거나 잠겨 있습니다. 잠시 후 다시 시도하세요.} StorageFailure {Asura가 최근 세션 목록을 저장할 수 없습니다. Asura가 데이터를 읽거나 쓰지 못했습니다.} Cancelled {최근 세션 목록 저장이 취소되었습니다.} other {Asura가 최근 세션 목록을 저장할 수 없습니다.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>“{query}”에 일치하는 보관된 세션이 없습니다.</value>
@@ -1574,10 +1574,10 @@
     <value>최근 세션에는 이름, 시간 및 유사한 세부 정보만 보관됩니다. 터미널 명령과 출력은 저장되지 않습니다.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>최근 세션 메타데이터를 일시적으로 사용할 수 없습니다({code}).</value>
+    <value>최근 세션 메타데이터를 일시적으로 사용할 수 없습니다.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>최근 세션 메타데이터를 사용할 수 없습니다({code}).</value>
+    <value>{code, select, InvalidRecord {최근 세션 메타데이터를 사용할 수 없습니다. 세션 레코드가 올바르지 않습니다.} InvalidHistoryData {최근 세션 메타데이터를 사용할 수 없습니다. 저장된 기록이 손상되었습니다.} InvalidRetentionData {최근 세션 메타데이터를 사용할 수 없습니다. 저장된 기록 개인정보 설정이 손상되었습니다.} Conflict {최근 세션 메타데이터가 다른 곳에서 변경되었습니다. 다시 시도하세요.} StorageUnavailable {최근 세션 메타데이터를 사용할 수 없습니다. 데이터가 사용 중이거나 잠겨 있습니다. 잠시 후 다시 시도하세요.} StorageFailure {최근 세션 메타데이터를 사용할 수 없습니다. Asura가 데이터를 읽거나 쓰지 못했습니다.} Cancelled {최근 세션 메타데이터 불러오기가 취소되었습니다.} other {최근 세션 메타데이터를 사용할 수 없습니다.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>작업이 취소되었습니다.</value>
@@ -2656,14 +2656,26 @@
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>작업 옆 패널에서 웹 페이지 보기</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>브라우저 웹</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>만들기 새 새로운 패널</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>데이터베이스</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>SQLite, PostgreSQL 또는 MySQL 쿼리</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>데이터베이스</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>컨테이너, 이미지, 볼륨 및 네트워크</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>컨테이너 이미지 볼륨 네트워크</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>파일</value>
@@ -2671,11 +2683,20 @@
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>이 컴퓨터 또는 저장된 연결의 파일 탐색</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>파일 파일 뷰어</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>스테이징, 커밋 및 기록 탐색</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>저장소 커밋 브랜치 차이</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>클러스터 리소스, 매니페스트 및 Pod 로그</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>클러스터 오케스트레이션</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>프로세스</value>
@@ -2683,17 +2704,26 @@
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>이 컴퓨터에서 실행 중인 프로세스 모니터링</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>프로세스 프로세스 모니터 작업 관리자</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>통계</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>실시간 CPU, 메모리, 디스크 및 네트워크 사용량</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>통계 지표 로컬</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>터미널</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>이 컴퓨터의 기본 셸</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>터미널 로컬 셸 탭</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>이 패널에 읽지 않은 알림이 있습니다</value>
@@ -2827,9 +2857,6 @@
   <data name="RouteKindMissing" xml:space="preserve">
     <value>누락됨</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>프록시</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>저장하기 전에 사용할 수 없는 이 경로를 제거하세요.</value>
   </data>
@@ -2912,13 +2939,13 @@
     <value>로컬 에이전트 감사 추적을 사용할 수 없거나 유효하지 않습니다.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>저장된 연결 및 작업 공간을 사용할 수 없습니다({code}).</value>
+    <value>{code, select, StorageUnavailable {저장된 연결 및 작업 공간을 사용할 수 없습니다. 데이터가 사용 중이거나 잠겨 있습니다. 다른 Asura가 실행 중이면 종료한 후 다시 시도하세요.} StorageFailure {저장된 연결 및 작업 공간을 사용할 수 없습니다. Asura가 데이터를 읽거나 쓰지 못했습니다.} InvalidDefinition {저장된 연결 및 작업 공간을 사용할 수 없습니다. 저장된 데이터 일부가 손상되었습니다.} UnsupportedSchema {저장된 연결 및 작업 공간을 사용할 수 없습니다. 데이터가 이 버전의 Asura에서 읽을 수 없는 형식으로 저장되어 있습니다.} other {저장된 연결 및 작업 공간을 사용할 수 없습니다.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>복구할 작업 공간 선택</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>로컬 애플리케이션 데이터를 사용할 수 없습니다({code}).</value>
+    <value>{code, select, StorageUnavailable {로컬 애플리케이션 데이터를 사용할 수 없습니다. 데이터가 사용 중이거나 잠겨 있습니다. 다른 Asura가 실행 중이면 종료한 후 다시 시도하세요.} StorageFailure {로컬 애플리케이션 데이터를 사용할 수 없습니다. Asura가 데이터를 읽거나 쓰지 못했습니다.} other {로컬 애플리케이션 데이터를 사용할 수 없습니다.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura에서 이 로컬 보관함을 읽을 수 없습니다. 프로필 파일을 확인하거나 백업에서 복원한 후 Asura를 다시 여세요.</value>

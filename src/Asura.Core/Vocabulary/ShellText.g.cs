@@ -1552,11 +1552,11 @@ public static partial class ShellText
     /// <summary>Local metadata retention: up to {entries, number} records for {days} days.</summary>
     public static string HistoryRetentionSummary(long entries, string days) => Catalog.Format(nameof(HistoryRetentionSummary), MessageArgument.Of(entries), MessageArgument.Of(days));
 
-    /// <summary>History privacy settings are unavailable ({code}).</summary>
+    /// <summary>{code, select, InvalidRecord {History privacy settings are unavailable. A session record isn't valid.} InvalidHistoryData {History privacy settings are unavailable. The saved history is damaged.} InvalidRetentionData {History privacy settings are unavailable. The saved settings are damaged.} Conflict {History privacy settings changed elsewhere. Try again.} StorageUnavailable {History privacy settings are unavailable. The data is in use or locked. Try again in a moment.} StorageFailure {History privacy settings are unavailable. Asura couldn't read or write the data.} Cancelled {Loading history privacy settings was canceled.} other {History privacy settings are unavailable.}}</summary>
     public static string HistoryRetentionUnavailable(string code) => Catalog.Format(nameof(HistoryRetentionUnavailable), MessageArgument.Of(code));
 
-    /// <summary>Asura couldn't save the list of recent sessions. {reason}</summary>
-    public static string HistorySaveListFailed(string reason) => Catalog.Format(nameof(HistorySaveListFailed), MessageArgument.Of(reason));
+    /// <summary>{code, select, InvalidRecord {Asura couldn't save the list of recent sessions. A session record isn't valid.} InvalidHistoryData {Asura couldn't save the list of recent sessions. The saved history is damaged.} InvalidRetentionData {Asura couldn't save the list of recent sessions. The saved history privacy settings are damaged.} Conflict {Asura couldn't save the list of recent sessions. The list changed elsewhere. Try again.} StorageUnavailable {Asura couldn't save the list of recent sessions. The data is in use or locked. Try again in a moment.} StorageFailure {Asura couldn't save the list of recent sessions. Asura couldn't read or write the data.} Cancelled {Saving the list of recent sessions was canceled.} other {Asura couldn't save the list of recent sessions.}}</summary>
+    public static string HistorySaveListFailed(string code) => Catalog.Format(nameof(HistorySaveListFailed), MessageArgument.Of(code));
 
     /// <summary>No retained sessions match “{query}”.</summary>
     public static string HistorySearchNoMatch(string query) => Catalog.Format(nameof(HistorySearchNoMatch), MessageArgument.Of(query));
@@ -1579,10 +1579,10 @@ public static partial class ShellText
     /// <summary>Recent sessions keep only names, times, and similar details. Terminal commands and output aren't stored.</summary>
     public static string HistoryStatusListed => Catalog.Get(nameof(HistoryStatusListed));
 
-    /// <summary>Recent-session metadata is temporarily unavailable ({code}).</summary>
-    public static string HistoryTemporarilyUnavailable(string code) => Catalog.Format(nameof(HistoryTemporarilyUnavailable), MessageArgument.Of(code));
+    /// <summary>Recent-session metadata is temporarily unavailable.</summary>
+    public static string HistoryTemporarilyUnavailable => Catalog.Get(nameof(HistoryTemporarilyUnavailable));
 
-    /// <summary>Recent-session metadata is unavailable ({code}).</summary>
+    /// <summary>{code, select, InvalidRecord {Recent-session metadata is unavailable. A session record isn't valid.} InvalidHistoryData {Recent-session metadata is unavailable. The saved history is damaged.} InvalidRetentionData {Recent-session metadata is unavailable. The saved history privacy settings are damaged.} Conflict {Recent-session metadata changed elsewhere. Try again.} StorageUnavailable {Recent-session metadata is unavailable. The data is in use or locked. Try again in a moment.} StorageFailure {Recent-session metadata is unavailable. Asura couldn't read or write the data.} Cancelled {Loading recent-session metadata was canceled.} other {Recent-session metadata is unavailable.}}</summary>
     public static string HistoryUnavailable(string code) => Catalog.Format(nameof(HistoryUnavailable), MessageArgument.Of(code));
 
     /// <summary>It was canceled.</summary>
@@ -2662,14 +2662,26 @@ public static partial class ShellText
     /// <summary>Web pages in a panel beside your work</summary>
     public static string PanelTypeBrowserDescription => Catalog.Get(nameof(PanelTypeBrowserDescription));
 
+    /// <summary>browser web chromium</summary>
+    public static string PanelTypeBrowserKeywords => Catalog.Get(nameof(PanelTypeBrowserKeywords));
+
+    /// <summary>create new panel</summary>
+    public static string PanelTypeCreateKeywords => Catalog.Get(nameof(PanelTypeCreateKeywords));
+
     /// <summary>Database</summary>
     public static string PanelTypeDatabase => Catalog.Get(nameof(PanelTypeDatabase));
 
     /// <summary>Query SQLite, PostgreSQL, or MySQL</summary>
     public static string PanelTypeDatabaseDescription => Catalog.Get(nameof(PanelTypeDatabaseDescription));
 
+    /// <summary>database sql sqlite postgres mysql</summary>
+    public static string PanelTypeDatabaseKeywords => Catalog.Get(nameof(PanelTypeDatabaseKeywords));
+
     /// <summary>Containers, images, volumes, and networks</summary>
     public static string PanelTypeDockerDescription => Catalog.Get(nameof(PanelTypeDockerDescription));
+
+    /// <summary>docker container image volume network</summary>
+    public static string PanelTypeDockerKeywords => Catalog.Get(nameof(PanelTypeDockerKeywords));
 
     /// <summary>Files</summary>
     public static string PanelTypeFiles => Catalog.Get(nameof(PanelTypeFiles));
@@ -2677,11 +2689,20 @@ public static partial class ShellText
     /// <summary>Browse files here or on a saved connection</summary>
     public static string PanelTypeFilesDescription => Catalog.Get(nameof(PanelTypeFilesDescription));
 
+    /// <summary>file files viewer file viewer</summary>
+    public static string PanelTypeFilesKeywords => Catalog.Get(nameof(PanelTypeFilesKeywords));
+
     /// <summary>Stage, commit, and browse history</summary>
     public static string PanelTypeGitDescription => Catalog.Get(nameof(PanelTypeGitDescription));
 
+    /// <summary>git repository commit branch diff</summary>
+    public static string PanelTypeGitKeywords => Catalog.Get(nameof(PanelTypeGitKeywords));
+
     /// <summary>Cluster resources, manifests, and pod logs</summary>
     public static string PanelTypeKubernetesDescription => Catalog.Get(nameof(PanelTypeKubernetesDescription));
+
+    /// <summary>kubernetes k8s cluster</summary>
+    public static string PanelTypeKubernetesKeywords => Catalog.Get(nameof(PanelTypeKubernetesKeywords));
 
     /// <summary>Processes</summary>
     public static string PanelTypeProcesses => Catalog.Get(nameof(PanelTypeProcesses));
@@ -2689,17 +2710,26 @@ public static partial class ShellText
     /// <summary>Watch the processes running on this computer</summary>
     public static string PanelTypeProcessesDescription => Catalog.Get(nameof(PanelTypeProcessesDescription));
 
+    /// <summary>process processes process monitor local host</summary>
+    public static string PanelTypeProcessesKeywords => Catalog.Get(nameof(PanelTypeProcessesKeywords));
+
     /// <summary>Statistics</summary>
     public static string PanelTypeStatistics => Catalog.Get(nameof(PanelTypeStatistics));
 
     /// <summary>Live CPU, memory, disk, and network use</summary>
     public static string PanelTypeStatisticsDescription => Catalog.Get(nameof(PanelTypeStatisticsDescription));
 
+    /// <summary>statistics stats metrics local host</summary>
+    public static string PanelTypeStatisticsKeywords => Catalog.Get(nameof(PanelTypeStatisticsKeywords));
+
     /// <summary>Terminal</summary>
     public static string PanelTypeTerminal => Catalog.Get(nameof(PanelTypeTerminal));
 
     /// <summary>Your default shell on this computer</summary>
     public static string PanelTypeTerminalDescription => Catalog.Get(nameof(PanelTypeTerminalDescription));
+
+    /// <summary>terminal local shell pty tab</summary>
+    public static string PanelTypeTerminalKeywords => Catalog.Get(nameof(PanelTypeTerminalKeywords));
 
     /// <summary>This panel has an unread notification</summary>
     public static string PanelUnreadNotificationTooltip => Catalog.Get(nameof(PanelUnreadNotificationTooltip));
@@ -2833,9 +2863,6 @@ public static partial class ShellText
     /// <summary>Missing</summary>
     public static string RouteKindMissing => Catalog.Get(nameof(RouteKindMissing));
 
-    /// <summary>Proxy</summary>
-    public static string RouteKindProxy => Catalog.Get(nameof(RouteKindProxy));
-
     /// <summary>Remove this unavailable route before saving.</summary>
     public static string RouteMissingDetail => Catalog.Get(nameof(RouteMissingDetail));
 
@@ -2917,13 +2944,13 @@ public static partial class ShellText
     /// <summary>The local agent audit trail is unavailable or invalid.</summary>
     public static string StartupAuditTrailUnavailable => Catalog.Get(nameof(StartupAuditTrailUnavailable));
 
-    /// <summary>Saved connections and workspaces are unavailable ({code}).</summary>
+    /// <summary>{code, select, StorageUnavailable {Saved connections and workspaces are unavailable. The data is in use or locked. If another copy of Asura is running, quit it and try again.} StorageFailure {Saved connections and workspaces are unavailable. Asura couldn't read or write the data.} InvalidDefinition {Saved connections and workspaces are unavailable. Some saved data is damaged.} UnsupportedSchema {Saved connections and workspaces are unavailable. The data is saved in a format this version of Asura can't read.} other {Saved connections and workspaces are unavailable.}}</summary>
     public static string StartupCatalogUnavailable(string code) => Catalog.Format(nameof(StartupCatalogUnavailable), MessageArgument.Of(code));
 
     /// <summary>Choose a workspace to recover</summary>
     public static string StartupChooseRecoveryTitle => Catalog.Get(nameof(StartupChooseRecoveryTitle));
 
-    /// <summary>Local application data is unavailable ({code}).</summary>
+    /// <summary>{code, select, StorageUnavailable {Local application data is unavailable. The data is in use or locked. If another copy of Asura is running, quit it and try again.} StorageFailure {Local application data is unavailable. Asura couldn't read or write the data.} other {Local application data is unavailable.}}</summary>
     public static string StartupLocalDataUnavailable(string code) => Catalog.Format(nameof(StartupLocalDataUnavailable), MessageArgument.Of(code));
 
     /// <summary>Asura couldn’t read this local vault. Check the profile files or restore them from a backup, then reopen Asura.</summary>

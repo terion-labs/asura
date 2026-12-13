@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Merge afbreken?} Rebase {Rebase afbreken?} CherryPick {Cherry-pick afbreken?} Revert {Revert afbreken?} Bisect {Bisect afbreken?} other {Bewerking afbreken?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Hier niet ondersteund} GitUnavailable {Git niet beschikbaar} NotARepository {Geen Git-repository} CommandFailed {Git meldde een fout} InvalidResponse {Onleesbare Git-uitvoer} ConnectionFailed {Kan geen verbinding maken} TimedOut {Time-out} Cancelled {Geannuleerd} OwnershipUntrusted {Eigenaar van repository niet vertrouwd} CredentialStorageFailed {Inloggegevens niet opgeslagen} AuthenticationRequired {Inloggen vereist} other {Mislukt}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>Nog geen bewerkingen in dit paneel.</value>
@@ -1044,7 +1044,7 @@ Bestandsobject, fase 3: {fileObject}</value>
     <value>Naam / versie</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Git Flow-afronding · Feature {name} · {completed}/{total} stappen voltooid} Release {Git Flow-afronding · Release {name} · {completed}/{total} stappen voltooid} Hotfix {Git Flow-afronding · Hotfix {name} · {completed}/{total} stappen voltooid} other {Git Flow-afronding · {identifier} {name} · {completed}/{total} stappen voltooid}}</value>
+    <value>{kind, select, Feature {Git Flow-afronding · feature “{name}” · {completed}/{total} stappen voltooid} Release {Git Flow-afronding · release “{name}” · {completed}/{total} stappen voltooid} Hotfix {Git Flow-afronding · hotfix “{name}” · {completed}/{total} stappen voltooid} other {Git Flow-afronding · branch “{name}” · {completed}/{total} stappen voltooid}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Kon de Git Flow-afronding niet lezen</value>
