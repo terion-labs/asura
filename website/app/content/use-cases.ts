@@ -85,8 +85,8 @@ export const useCases: UseCase[] = [
       },
       {
         eyebrow: 'The agent, remotely',
-        title: 'An agent on the server with zero footprint',
-        lede: 'The agent runs inside Asura on your Mac and reaches the server through the SSH session you already opened. It reads the terminal screen, types real keystrokes, and waits for prompts, so it can drive installers, vim, and cloud CLI wizards. Every change waits for your approval.',
+        title: 'Reach the server over ordinary SSH',
+        lede: 'The agent runs inside Asura on your computer and reaches the server through the SSH session you already opened. It reads the terminal screen, types real keystrokes, and waits for prompts, so it can drive installers, vim, and cloud CLI wizards. In Ask mode, you review proposed changes.',
         points: [
           'The remote host sees keystrokes in an SSH session. There is no sidecar, no extra port, no binary to audit.',
           'Touch the keyboard and the agent loses its input lease at once.',
@@ -115,14 +115,14 @@ export const useCases: UseCase[] = [
     slug: 'ai-agent',
     label: 'AI agent',
     teaser:
-      'An agent that types into real terminals and reads real pages, with each change run only after you approve it. Bring your own model.',
+      'An agent that types into real terminals and reads real pages, with permissions you set by capability. Bring your own model.',
     title: 'An AI agent for terminals, browsers, and servers',
     description:
-      'The Asura agent runs in-process, works through the panels you already have open, and needs your approval for every change. Anthropic, OpenAI, xAI, DeepSeek, OpenRouter, GitHub Copilot, Ollama, and OpenAI-compatible endpoints.',
+      'The Asura agent runs in-process, works through the panels you already have open, and asks before changes in Ask mode. Anthropic, OpenAI, xAI, DeepSeek, OpenRouter, GitHub Copilot, Ollama, and OpenAI-compatible endpoints.',
     hero: {
       eyebrow: 'For agent work in terminals and browsers',
       title: 'An agent inside your terminals, browser, and servers',
-      lede: 'Ask it to fix a failed deploy and it reads the logs in your terminal, checks the service, and proposes the command. It runs inside the app, native .NET with no Node sidecar. Each command, click, or write it proposes runs after you approve it.',
+      lede: 'Ask it to fix a failed deploy and it reads the logs in your terminal, checks the service, and proposes the command. It runs inside the app, native .NET with no Node sidecar. Use Ask mode to review commands, clicks and file edits before they run.',
       shot: 'workspace-agent.webp',
       alt: 'The docked agent panel beside an SSH terminal and a browser',
     },
@@ -207,7 +207,7 @@ export const useCases: UseCase[] = [
     hero: {
       eyebrow: 'For DevOps',
       title: 'Containers, clusters, and the shells between them',
-      lede: 'Docker engines, local or reached over SSH, and Kubernetes clusters from your kubeconfig open as panels next to the terminal. A deploy you started keeps running when the laptop sleeps. The agent reads logs and proposes changes; each mutation waits for your approval.',
+      lede: 'Docker engines, local or reached over SSH, and Kubernetes clusters from your kubeconfig open as panels next to the terminal. Use tmux or GNU Screen to keep a remote deployment running when your laptop sleeps. Review proposed changes in Ask mode.',
       shot: 'workspace-kubernetes.webp',
       alt: 'Kubernetes panel listing pods across namespaces with CPU and memory',
     },
@@ -215,7 +215,7 @@ export const useCases: UseCase[] = [
       {
         eyebrow: 'Docker',
         title: 'Containers, logs, shells, and files, local or remote',
-        lede: 'Containers, images, volumes, and networks for a local daemon or a remote engine over SSH. Start, stop, restart, pause, and remove. Stream logs and search them, open a shell inline or in a new tab, and browse the files inside a container or a volume.',
+        lede: 'Containers, images, volumes, and networks for a local daemon or a remote engine over SSH. Linux offers read-only access. On macOS you can also manage containers. Stream logs and search them, open a shell inline or in a new tab, and browse the files inside a container or a volume.',
         points: [
           'Compose project and service labels show which stack a container belongs to.',
           'Per-container stats from the engine; inspect output as JSON.',
@@ -297,8 +297,8 @@ export const useCases: UseCase[] = [
       'Give each client a workspace with its own Linux VM, its own VPN or proxy, its own browser profile, and its own connections. The corporate AnyConnect for one client and your homelab Tailscale for another, at the same time, without touching the rest of your Mac.',
     hero: {
       eyebrow: 'For client work',
-      title: 'Prod, staging, client A, and client B never meet',
-      lede: 'A workspace holds its own connections, tabs, saved screens, browser identity, and network route. Add isolation and the whole workspace runs in a persistent Linux VM that reaches the network only through the tunnel you chose.',
+      title: 'Give each client a separate workspace',
+      lede: 'A workspace holds its own connections, tabs, saved screens, browser identity, and network route. On Apple silicon with macOS 26, add isolation and the whole workspace runs in a persistent Linux VM that reaches the network only through the tunnel you chose.',
       shot: 'settings-workspaces.webp',
       alt: 'Workspace settings listing separate workspaces, one marked Isolated',
     },
@@ -310,7 +310,7 @@ export const useCases: UseCase[] = [
         points: [
           'Different workspaces can be on different tunnels at the same time.',
           'A switch in the title bar swaps or pauses the route without editing anything.',
-          'A kill switch stops the workspace\'s traffic if the tunnel drops instead of sliding back to your direct connection.',
+          'A kill switch stops routed traffic if the tunnel drops. Outside an isolated VM, programs that ignore proxy settings can bypass the route.',
           'VPN configs, keys, and passwords live in your Keychain. A password you would rather not store is asked for at connect time.',
         ],
         shot: 'settings-networking.webp',
@@ -395,13 +395,13 @@ export const useCases: UseCase[] = [
       {
         eyebrow: 'Docker',
         title: 'Containers, logs, shells, and files',
-        lede: 'Containers, images, volumes, and networks for a local daemon or a remote engine over SSH. Start, stop, restart, pause, and remove. Stream and search logs, open a shell inline or in a new tab, and browse files inside a container or a volume.',
+        lede: 'Containers, images, volumes, and networks for a local daemon or a remote engine over SSH. Linux offers read-only access. On macOS you can also manage containers. Stream and search logs, open a shell inline or in a new tab, and browse files inside a container or a volume.',
         shot: 'workspace-docker-logs.webp',
         alt: 'Docker panel streaming and searching container logs',
       },
       {
         eyebrow: 'Git',
-        title: 'The repository, not a bundled copy of it',
+        title: 'Review changes in your repository on macOS',
         lede: 'Stage hunks, write commits, and walk history on a commit graph. Branches, tags, stash, merge, rebase including interactive, cherry-pick, revert, reset, bisect, reflog, blame, and file history. Conflicts open a resolution dialog. Submodules, LFS locks, git-flow, and commit signing are there when you need them.',
         points: [
           'Clone from your GitHub or GitLab account with a repository browser.',

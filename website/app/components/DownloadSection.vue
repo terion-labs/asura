@@ -1,69 +1,62 @@
 <script setup lang="ts">
-import { linuxInstallUrl, platforms, releasesUrl, repoUrl } from '~/content/facts'
+import { ArrowUpRight } from '@lucide/vue'
+import { builds, linuxInstallUrl, releasesUrl, repoUrl } from '~/content/facts'
 
-const base = useRuntimeConfig().app.baseURL
+const cpu = ref<'x64' | 'arm64'>('x64')
+const { current } = useDetectedBuild()
+watch(current, build => {
+  if (build?.arch === 'arm64') cpu.value = 'arm64'
+})
+const linux = computed(() => builds.filter(build => build.arch === cpu.value))
 </script>
 
 <template>
-  <section id="download" class="section section--alt download">
-    <div class="wrap download__inner">
-      <img
-        class="download__icon"
-        :src="`${base}icon.png`"
-        alt=""
-        width="96"
-        height="96"
-        loading="lazy"
-      />
-      <h2 data-reveal class="section-title download__title">Get Asura</h2>
-      <p data-reveal style="--rd: 1" class="section-lede download__lede">
-        Free and open source under AGPL-3.0-only. A signed and notarized
-        build for {{ platforms.shipped }}, and an early build for
-        {{ platforms.linux }}. {{ platforms.upcoming }}.
-      </p>
-      <div class="ctas download__ctas">
-        <DownloadButton />
-        <a class="btn" :href="repoUrl">Source on GitHub</a>
+  <section id="download" class="section section--alt">
+    <div class="wrap">
+      <AsuraLogo class="mark" />
+      <h2 class="section-title">Download Asura</h2>
+      <p class="section-lede">Free and open source. Early alpha for macOS and Linux. Windows is planned.</p>
+      <div class="options">
+        <div>
+          <h3>macOS</h3>
+          <p>Apple silicon · macOS 13 or later</p>
+          <a class="btn btn--primary" :href="builds[0]!.url">Download .zip <ArrowUpRight :size="16" /></a>
+          <p>Signed and notarized. Updates in the app.</p>
+        </div>
+        <div>
+          <div class="row">
+            <h3>Linux</h3>
+            <div role="group" aria-label="Processor architecture">
+              <button v-for="arch in (['x64', 'arm64'] as const)" :key="arch" :aria-pressed="cpu === arch" @click="cpu = arch">{{ arch }}</button>
+            </div>
+          </div>
+          <p>Unsigned builds · X11 or XWayland</p>
+          <div class="files">
+            <a v-for="build in linux" :key="build.id" class="btn" :href="build.url" :title="build.fits">{{ build.file }}</a>
+          </div>
+          <p>Only the AppImage updates in the app. <a :href="linuxInstallUrl">Install guide</a></p>
+        </div>
       </div>
-      <p class="download__checksum">
-        Every download has a SHA-256 checksum next to it on the
-        <a :href="releasesUrl">release</a>. On macOS and in the Linux
-        AppImage, updates arrive in-app: Settings, About, Check for Updates.
-        The Linux .deb and .rpm packages install the app, its libraries and
-        the browser sandbox; they are unsigned and have no updater. The
-        <a :href="linuxInstallUrl">install steps</a> cover the AppImage and
-        the portable archive.
-      </p>
+      <p class="release"><a :href="releasesUrl">Release notes and SHA-256 checksums</a> · <a :href="`${repoUrl}#build-from-source`">Build from source</a></p>
     </div>
   </section>
 </template>
 
 <style scoped>
-.download__inner {
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+.wrap { max-width: 1020px; }
+.mark { width: 44px; color: var(--accent); margin-bottom: 20px; }
+.options { display: grid; grid-template-columns: 4fr 5fr; gap: 32px; margin: 44px 0; }
+.options > div { border-top: 1px solid var(--line); padding-top: 22px; }
+.row, .files { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.row { justify-content: space-between; }
+h3 { font-size: 26px; line-height: 36px; }
+button { border: 1px solid transparent; background: none; border-radius: 6px; padding: 6px 12px; font: 13px var(--mono); }
+button[aria-pressed=true] { background: var(--surface); border-color: var(--line); }
+.options p, .release { font-size: 14px; color: var(--muted); margin-top: 10px; }
+.btn { margin-block: 22px 6px; }
+@media (max-width: 900px) {
+  .options { grid-template-columns: 1fr; }
+  .files { margin-block: 22px 6px; }
+  .files .btn { margin: 0; }
 }
-
-.download__icon {
-  width: 96px;
-  height: 96px;
-  border-radius: 22px;
-  margin-bottom: 26px;
-  filter: drop-shadow(0 18px 40px rgba(195, 117, 41, 0.28));
-}
-
-.download__title { max-width: none; }
-.download__lede { text-align: center; }
-.download__ctas { margin-top: 30px; }
-
-.download__checksum {
-  margin-top: 18px;
-  font-size: 12.5px;
-  color: var(--faint);
-  max-width: 60ch;
-}
-
-.download__checksum a { color: var(--muted); }
 </style>

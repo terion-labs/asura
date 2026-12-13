@@ -13,7 +13,7 @@ const year = new Date().getFullYear()
         <AsuraLogo class="footer__logo" />
         <div>
           <div class="footer__name"><b>Asura</b></div>
-          <p class="footer__tag">Terminals, servers, and an agent in one window.</p>
+          <p class="footer__tag">An open-source workspace for infrastructure.</p>
         </div>
       </div>
       <nav class="footer__links" aria-label="Use cases">
@@ -35,7 +35,7 @@ const year = new Date().getFullYear()
       </nav>
     </div>
     <div class="wrap footer__meta">
-      <span>© {{ year }} Terion</span>
+      <span>© {{ year }} Terion Labs</span>
       <span>Built with .NET, Avalonia, libghostty-vt, and Chromium.</span>
     </div>
   </footer>

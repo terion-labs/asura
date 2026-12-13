@@ -7,9 +7,15 @@ files to `.output/public`.
 
 ## Structure
 
-- `/` sells the whole product: hero, use-case cards, the four differentiators,
-  the agent, the panel tour, session continuity, workspaces, isolation,
-  networking, security, FAQ, download.
+- `/` introduces the infrastructure workspace through a five-step 502
+  simulation, three workflows, panel screenshots, MCP access, FAQ and
+  platform-specific downloads. `app/components/IncidentDemo.vue` is a
+  scripted, local example. It has no shell, model or network connection.
+  The later screenshots are exports of the app. See the
+  [positioning and launch proposal](../docs/website-strategy.md).
+- The generated ink landscape lives in `public/ridge.webp`. The social
+  preview in `public/share.png` is a 1200 × 630 browser capture of the hero.
+  Newsreader and DM Sans are bundled locally through Fontsource.
 - `/for/<slug>` is one landing per kind of reader (servers over SSH, the AI
   agent, Kubernetes, client work, full-stack development). Each is one
   argument: hero, three or four split sections with a screenshot, its own

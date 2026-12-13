@@ -29,7 +29,7 @@ const panels = [
     icon: 'terminal',
     shot: 'workspace-terminals.webp',
     alt: 'Four terminal panels in a grid: two SSH hosts, a local shell, and a Docker container',
-    text: 'The Ghostty engine, rendered natively. Inline images, clickable links, scrollback that knows where each command starts and ends. A local shell, an SSH session, a Docker container, and a WSL distribution are the same panel with a different host.',
+    text: 'Open a local shell or SSH session in a native terminal powered by Ghostty. Follow links, view inline images and jump between commands in your scrollback.',
   },
   {
     id: 'browser',
@@ -61,7 +61,7 @@ const panels = [
     icon: 'box',
     shot: 'workspace-docker-logs.webp',
     alt: 'Docker panel streaming and searching container logs',
-    text: 'Containers, images, volumes, and networks for a local daemon or a remote engine. Start, stop, restart, pause, remove. Stream and search logs, open a shell, browse the files inside a container or a volume.',
+    text: 'Containers, images, volumes, and networks for a local daemon or a remote engine. The Linux panel is read-only. On macOS, you can also manage containers. Stream and search logs or inspect container details.',
   },
   {
     id: 'kubernetes',
@@ -77,7 +77,7 @@ const panels = [
     icon: 'branch',
     shot: 'workspace-git.webp',
     alt: 'Git panel with staged files and a diff view',
-    text: 'Stage hunks, write commits, walk history on a commit graph. Branches, stash, rebase, cherry-pick, bisect, blame, conflicts, submodules, and signing. It works against the repository, not a bundled copy of it.',
+    text: 'On macOS, stage hunks, write commits and follow the commit graph. Branches, stash, rebase, cherry-pick, bisect, blame, conflicts, submodules, and signing. Work directly in your repository.',
   },
   {
     id: 'files',
@@ -110,12 +110,11 @@ const active = ref(panels[0]!)
 
 <template>
   <div class="tour">
-    <div class="tour__tabs" role="tablist" aria-label="Panels">
+    <div class="tour__tabs" role="group" aria-label="Panels">
       <button
         v-for="p in panels"
         :key="p.id"
-        role="tab"
-        :aria-selected="active.id === p.id"
+        :aria-pressed="active.id === p.id"
         :class="['tour__tab', { 'tour__tab--on': active.id === p.id }]"
         @click="active = p"
       >
@@ -128,7 +127,7 @@ const active = ref(panels[0]!)
     <Transition name="swap" mode="out-in">
       <p :key="active.id" class="tour__text">{{ active.text }}</p>
     </Transition>
-    <div class="shot tour__shot">
+    <a class="shot tour__shot" :href="`${base}shots/${active.shot}`" :aria-label="`Enlarge ${active.label} screenshot`">
       <Transition name="shotswap" mode="out-in">
         <img
           :key="active.id"
@@ -139,7 +138,7 @@ const active = ref(panels[0]!)
           loading="lazy"
         />
       </Transition>
-    </div>
+    </a>
   </div>
 </template>
 
@@ -161,7 +160,7 @@ const active = ref(panels[0]!)
   color: var(--muted);
   background: var(--surface);
   border: 1px solid var(--line-soft);
-  border-radius: 999px;
+  border-radius: 7px;
   padding: 7px 15px 7px 12px;
   cursor: pointer;
   transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
@@ -190,7 +189,7 @@ const active = ref(panels[0]!)
   margin-bottom: 24px;
 }
 
-.tour__shot { aspect-ratio: 8 / 5; }
+.tour__shot { display: block; cursor: zoom-in; aspect-ratio: 8 / 5; }
 
 .tour__shot img {
   width: 100%;
