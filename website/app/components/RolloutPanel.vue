@@ -163,10 +163,10 @@ const applied = computed(() => props.time >= props.approve + 1300)
   align-items: center;
   gap: .6em;
 }
-.bar { padding: 0 1em; height: 3em; flex: none; font-weight: 600; background: #262626; }
+.bar { padding: 0 1em; height: var(--panel-header-height); font-size: var(--header-font-size); flex: none; font-weight: 600; background: #262626; }
 .bar span:first-of-type { flex: 1; }
 .bar i { width: .65em; height: .65em; border-radius: 50%; background: #63d88a; }
-.resources { display: grid; grid-template-columns: 24% 76%; height: calc(100% - 3em); }
+.resources { display: grid; grid-template-columns: 24% 76%; height: calc(100% - var(--panel-header-height)); }
 aside, .inspector { padding: 1em; }
 aside { border-right: 1px solid #363636; }
 aside div { padding: .5em 0 .5em 1em; }
@@ -214,7 +214,6 @@ strong, .search, .mode { background: #3a3a3a; border-radius: .35em; padding: .35
   .expanded .row { padding-block: .7em; }
   .expanded .logs { line-height: 2; }
   .node, .inspector b, .tabs, .tools .search, .resources .tools { display: none; }
-  .bar { height: 2.45em; }
   .row { grid-template-columns: 2fr .78fr 1fr; padding-block: .3em; }
   .inspector { padding: .5em 1em; }
   .cluster:not(.expanded) .row { display: none; }

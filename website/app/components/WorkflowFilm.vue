@@ -2,7 +2,7 @@
 import {
   ArrowLeft, ArrowRight, Bike, Bot, Box, Check, ChevronDown, CircleAlert, CircleCheck, Cloud, Columns2,
   Database, GitBranch, Globe, Maximize, Minus, MousePointer2, Package, PanelLeft,
-  Pause, Play, Plus, RefreshCw, RotateCcw, Search, Settings, SquareTerminal, X,
+  Pause, Play, Plus, RefreshCw, RotateCcw, Search, Settings, Shield, SquareTerminal, X,
 } from '@lucide/vue'
 
 const duration = 22000
@@ -163,7 +163,8 @@ onBeforeUnmount(() => {
         <span ref="relayTab" class="screen" :class="{ selected: !cluster }"><Box /> Relay <X /></span>
         <span ref="clusterTab" class="screen" :class="{ selected: cluster }"><Cloud /> Kubernetes <X /></span>
         <Plus />
-        <span class="spacer" /><Globe /><span class="connection">Direct</span>
+        <span class="spacer" />
+        <span class="connection"><span class="network-mark"><Globe /><Shield /></span> Tailnet</span>
         <span ref="agentButton" class="agent-button" :class="{ lit: agentOn || agentHover }">
           <Bot :style="{ color: activity ? '#eee' : undefined }" />
           <Bot v-if="activity" class="pulse" :style="{ opacity: activity.icon }" />
@@ -277,7 +278,7 @@ onBeforeUnmount(() => {
       />
       <span class="counter">0:{{ stamp }} / 0:{{ duration / 1000 }}</span>
     </div>
-    <p class="description">A developer deploys v42 from remote-dev-server. Booking a courier on staging fails. The developer switches to Kubernetes and opens the AI agent from the toolbar. The agent finds a missing database column in the logs. The developer approves the pending migration in the staging pod terminal. The app stays on v42. The retry succeeds. PostgreSQL shows booking 1042 with zone_id 7.</p>
+    <p class="description">A developer deploys v42 from remote-dev-server over Tailnet. Booking a courier on staging fails. The developer switches to Kubernetes and opens the AI agent from the toolbar. The agent finds a missing database column in the logs. The developer approves the pending migration in the staging pod terminal. The app stays on v42. The retry succeeds. PostgreSQL shows booking 1042 with zone_id 7.</p>
   </div>
 </template>
 
@@ -290,12 +291,14 @@ onBeforeUnmount(() => {
   font-variant-numeric: tabular-nums;
 }
 .stage {
+  --panel-header-height: clamp(26px, 2.5cqw, 30px);
+  --header-font-size: clamp(10.5px, 1cqw, 12px);
   position: relative;
   display: grid;
-  grid-template: 'chrome chrome chrome' 3em 'rail terminal browser' 1fr 'rail sql browser' auto / 2.6em 0.96fr 1.04fr;
+  grid-template: 'chrome chrome chrome' 1.8em 'rail terminal browser' 1fr 'rail sql browser' auto / 2.05em 0.96fr 1.04fr;
   font-size: clamp(12px, 1.34cqw, 15px);
   padding: 0 .6em .6em 0;
-  gap: .5em;
+  gap: .4em;
 }
 .chrome, .title, .status, .traffic, .screen, .rail, .statement, .branch,
 .host, .menu span, .brand, .summary, .route, .submit, .controls {
@@ -305,18 +308,29 @@ onBeforeUnmount(() => {
 }
 .stage :deep(svg.lucide) { width: 1.1em; height: 1.1em; flex: none; }
 .spacer { flex: 1; }
-.chrome { grid-area: chrome; padding: .5em 1em 0; font-size: .9em; color: #ccc; }
+.chrome { grid-area: chrome; padding: .45em .6em 0 1.3em; font-size: var(--header-font-size); color: #ccc; }
+.connection { display: flex; align-items: center; gap: .4em; }
+.network-mark { position: relative; display: flex; color: #63d88a; }
+.stage .network-mark svg:last-child {
+  position: absolute;
+  right: -.16em;
+  bottom: -.14em;
+  width: .72em;
+  height: .72em;
+  stroke-width: 3;
+  fill: #1c1c1c;
+}
 .agent-button {
   display: grid;
   place-items: center;
   position: relative;
   z-index: 2;
   color: #ffa83e;
-  width: 2.25em;
-  height: 2.25em;
+  width: 1.95em;
+  height: 1.95em;
   border-radius: .42em;
 }
-.stage .agent-button svg { width: 1.5em; height: 1.5em; }
+.stage .agent-button svg { width: 1.35em; height: 1.35em; }
 .agent-button .pulse { position: absolute; color: #ff8400; }
 .decision {
   position: absolute;
@@ -339,22 +353,23 @@ onBeforeUnmount(() => {
   border-radius: .4em;
   white-space: nowrap;
 }
-.traffic { gap: .55em; margin-right: 1em; }
-.traffic i, .title i { width: .85em; height: .85em; border-radius: 50%; background: #ff655c; }
+.traffic { gap: .65em; margin-right: 2.4em; }
+.traffic i, .title i { width: .77em; height: .77em; border-radius: 50%; background: #ff655c; }
 .traffic i:nth-child(2) { background: #ffbd39; }
 .traffic i:last-child, .title i { background: #63d88a; }
-.screen { background: #242424; border-radius: .4em; padding: .45em 1em; min-width: 12em; }
+.screen { background: #242424; border-radius: .4em; height: 1.95em; padding: 0 .8em; min-width: 11em; gap: .45em; }
+.stage .screen svg { width: .9em; height: .9em; }
 .screen.selected { background: #b35d04; color: white; }
 .screen svg:last-child { margin-left: auto; }
 .screen:not(.selected) svg:last-child { visibility: hidden; }
-.rail { grid-area: rail; flex-direction: column; gap: .55em; padding: .2em 0 .3em .4em; color: #c0bdb9; }
-.stage .rail svg:not(:last-child) { padding: .43em; height: 2em; width: 2em; background: #444b56; border-radius: .4em; }
+.rail { grid-area: rail; flex-direction: column; gap: .4em; padding: 0 0 .3em .4em; color: #c0bdb9; }
+.stage .rail svg:not(:last-child) { padding: .32em; height: 1.55em; width: 1.55em; background: #444b56; border-radius: .4em; }
 .stage .rail svg:nth-child(2) { background: #475353; }
 .stage .rail svg:nth-child(3) { background: #cd863e; color: #241e16; }
 .stage .rail svg:nth-child(4) { background: #272727; }
 .pane { display: flex; flex-direction: column; overflow: hidden; border-radius: .75em; border: 1px solid #414141; }
 .active { border-color: #cc7a24; }
-.title, .status { font-weight: 600; font-size: .89em; padding: 0 .85em; background: #262626; height: 3em; flex: none; }
+.title, .status { font-weight: 600; font-size: var(--header-font-size); padding: 0 .85em; background: #262626; height: var(--panel-header-height); flex: none; }
 .title i { width: .66em; height: .66em; }
 .title svg { color: #b4b4b4; }
 .terminal { grid-area: terminal; }
@@ -383,7 +398,7 @@ onBeforeUnmount(() => {
 .rows .record:first-child { color: #a4f3c1; background: #223c30; }
 .browser { grid-area: browser; }
 .browser .title { position: relative; gap: .55em; }
-.host, .address { padding: .3em .65em; border-radius: .38em; background: #383838; white-space: nowrap; }
+.host, .address { padding: .2em .65em; border-radius: .38em; background: #383838; white-space: nowrap; }
 .host { width: 12.5em; justify-content: space-between; }
 .address { flex: 1; background: #1c1c1c; font-weight: 450; }
 .menu { position: absolute; top: 95%; left: 2em; padding: .4em; border-radius: .6em; background: #292929; z-index: 1; box-shadow: 0 6px 20px #0004; }
@@ -455,17 +470,15 @@ html[data-theme="dark"] .warning { color: #ffac99; }
 @container (max-width: 695px) {
   .stage {
     padding-left: .6em;
-    grid-template: 'chrome' 2.6em 'terminal' 11.3em 'browser' auto 'sql' auto / 1fr;
+    grid-template: 'chrome' 2.15em 'terminal' 11.3em 'browser' auto 'sql' auto / 1fr;
     font-size: clamp(11px, 3.1cqw, 13px);
   }
-  .chrome { padding: .5em; }
-  .screen { min-width: 0; }
-  .connection, .chrome > svg:not(:last-child), .screen svg:last-child { display: none; }
-  .chrome { font-size: .94em; }
-  .screen { padding: .35em .6em; }
+  .chrome { padding: .4em .7em 0 0; gap: .5em; }
+  .traffic { margin-right: .3em; }
+  .screen { min-width: 0; padding-inline: .6em; }
+  .chrome > svg, .screen svg:last-child { display: none; }
   .host { width: 12em; }
   .address { padding-inline: .25em; }
-  .title { height: 2.5em; font-size: .96em; }
   .viewport { overflow: hidden; margin: .4em 0; }
   .shell { padding: 0 1em; line-height: 1.3; }
   .command { margin-top: 0; }
@@ -487,9 +500,10 @@ html[data-theme="dark"] .warning { color: #ffac99; }
   .controls input { grid-column: 2; width: 100%; }
   .counter { font-size: 11px; }
 }
+@container (max-width: 340px) {
+  .traffic { display: none; }
+}
 @container (max-width: 365px) {
-  .chrome { gap: .45em; }
-  .traffic { margin-right: .25em; }
   .browser .title { font-size: .88em; }
 }
 </style>
