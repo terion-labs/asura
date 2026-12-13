@@ -20,7 +20,7 @@ export default defineNuxtConfig({
         { rel: 'apple-touch-icon', href: `${baseURL}icon.png` },
       ],
       meta: [
-        { name: 'theme-color', content: '#f3f5f5' },
+        { name: 'theme-color', content: '#f7f8f8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
       ],
     },

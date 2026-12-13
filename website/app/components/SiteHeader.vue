@@ -21,7 +21,7 @@ useHead({
       document.documentElement.dataset.theme = theme;
     })()`,
   }],
-  meta: [{ name: 'theme-color', content: () => dark.value ? '#0b1014' : '#f3f5f5' }],
+  meta: [{ name: 'theme-color', content: () => dark.value ? '#0e1215' : '#f7f8f8' }],
 })
 
 function applyTheme(isDark: boolean) {
@@ -121,7 +121,7 @@ onBeforeUnmount(() => {
         </svg>
         <span>GitHub</span>
       </a>
-      <NuxtLink class="btn btn--primary" to="/start#download">Download</NuxtLink>
+      <NuxtLink class="btn" to="/start#download">Download</NuxtLink>
     </div>
   </header>
 </template>
@@ -180,14 +180,14 @@ details { position: relative; }
   flex: none;
   width: 36px;
   height: 36px;
-  border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--surface) 65%, transparent);
+  border: 0;
+  background: transparent;
   border-radius: var(--radius);
 }
 .theme .sun, html[data-theme="dark"] .theme .moon { display: none; }
 html[data-theme="dark"] .theme .sun { display: block; }
 @media (hover: hover) and (pointer: fine) {
-  .theme:hover { border-color: var(--faint); color: var(--accent); }
+  .theme:hover { background: var(--surface-2); }
 }
 .github { gap: 8px; }
 .btn { padding: 8px 18px; font-size: 14px; }

@@ -95,7 +95,7 @@ const faqs = [
           }"
         />
         <div class="hero-copy">
-          <h1>Terminals, servers,<br />and data in one<br /><em>native window.</em></h1>
+          <h1>Terminals, servers, and data<br /> in one native window.</h1>
           <p>
             Ghostty terminals with automatic reconnects, an SSH-routed browser, SQL &amp; Redis
             clients, Docker, Kubernetes, per-workspace VPNs, and an optional AI agent — built
@@ -360,29 +360,22 @@ const faqs = [
 </template>
 
 <style scoped>
-.intro {
-  position: relative;
-  isolation: isolate;
-  --fog: #f3f5f5;
-  --copy: #293b46;
-}
-
-html[data-theme="dark"] .intro {
-  --fog: #0c1216;
-  --copy: #d1dce1;
-}
+.intro { isolation: isolate; }
 
 .hero {
   position: relative;
-  padding-block: clamp(48px, 4.6vw, 84px) 58px;
+  padding-block: clamp(42px, 4.5vw, 72px) clamp(32px, 3vw, 52px);
+  text-align: center;
 }
 
 .city {
   position: absolute;
   z-index: -1;
-  inset: 0 0 -126px;
-  background: var(--day) center 12% / cover no-repeat;
-  mask-image: linear-gradient(black 73%, transparent);
+  inset: 0 0 -200px;
+  background: var(--day) 65% center / cover no-repeat;
+  filter: saturate(.52);
+  opacity: .46;
+  mask-image: linear-gradient(transparent, #0005 32%, black 70%, transparent);
 }
 
 html[data-theme="dark"] .city { background-image: var(--night); }
@@ -391,56 +384,46 @@ html[data-theme="dark"] .city { background-image: var(--night); }
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg,
-    var(--fog) 8%,
-    color-mix(in srgb, var(--fog) 84%, transparent) 38%,
-    transparent 61%);
+  background: radial-gradient(ellipse 52% 76% at 50% 34%, var(--bg) 10%, transparent 90%);
 }
 
 h1 {
-  font-size: clamp(46px, 5vw, 74px);
-  line-height: 1.03;
-  font-weight: 560;
-  letter-spacing: -.06em;
+  font-size: clamp(34px, 4.9vw, 70px);
+  line-height: 1.05;
+  font-weight: 540;
+  letter-spacing: -.058em;
+  text-wrap: balance;
 }
 
 .hero p {
-  margin-top: 19px;
-  color: var(--copy);
-  width: min(46vw, 532px);
-  font-size: clamp(16px, 1.2vw, 18px);
+  max-width: 66ch;
+  margin: 20px auto 0;
+  color: var(--muted);
+  font-size: clamp(16px, 1.18vw, 18px);
   line-height: 1.6;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 
-.ctas {
-  justify-content: flex-start;
-  margin-top: 30px;
-}
-
-.secondary {
-  color: var(--text);
-  background: color-mix(in srgb, var(--bg) 70%, transparent);
-  border-color: color-mix(in srgb, var(--text) 42%, transparent);
-  backdrop-filter: blur(7px);
-}
-
-.secondary:hover { border-color: var(--accent); background: var(--surface); }
+.ctas { margin-top: 26px; }
+.secondary { background: color-mix(in srgb, var(--surface) 72%, transparent); }
+.secondary:hover { background: var(--surface-2); }
 
 .availability {
   display: flex;
   align-items: center;
+  justify-content: center;
   flex-wrap: wrap;
   gap: 10px;
-  margin-top: 18px;
-  font-size: 13px;
-  color: var(--copy);
+  margin-top: 16px;
+  font-size: 12.5px;
+  color: var(--faint);
 }
 
 .availability i {
   width: 3px;
   height: 3px;
-  background: var(--signal);
+  background: currentColor;
+  border-radius: 50%;
 }
 
 /* Why switch */
@@ -518,7 +501,7 @@ h1 {
 .uc-card:hover { background: var(--accent-soft); }
 .uc-card svg {
   grid-area: arrow;
-  color: var(--signal);
+  color: var(--faint);
   align-self: center;
   transition: transform .16s ease;
 }
@@ -721,19 +704,6 @@ h1 {
   padding-top: 22px;
 }
 
-@media (min-width: 1700px) {
-  .city { background-position: center 14%; }
-}
-
-@media (max-width: 1100px) {
-  .city { background-position: 70% 10%; }
-  .city::before {
-    background: linear-gradient(90deg, var(--fog) 4%, color-mix(in srgb, var(--fog) 83%, transparent) 42%, transparent 62%);
-  }
-  .availability .chip { display: none; }
-  .hero p { width: 48vw; }
-}
-
 @media (max-width: 960px) {
   .why-grid { grid-template-columns: 1fr; }
   .split-feature,
@@ -757,33 +727,23 @@ h1 {
 
 @media (max-width: 820px) {
   .why-card { padding: 22px; }
-  .city { background-position: 68% center; }
-  .city::before {
-    background: linear-gradient(90deg, var(--fog) 5%, color-mix(in srgb, var(--fog) 80%, transparent) 51%, transparent 70%);
-  }
-  .hero p { width: min(54vw, 420px); }
-  h1 { font-size: 5.8vw; }
+  .availability .chip { display: none; }
   .ctas { gap: 9px; }
   .ctas :deep(.btn) { font-size: 14px; padding-inline: 12px; }
 }
 
-@media (max-width: 700px) {
-  .hero { padding-block: min(47vw, 258px) 36px; }
-  .city {
-    height: min(72vw, 400px);
-    background-position: 91% center;
-    mask-image: linear-gradient(black 40%, transparent 81%);
-  }
-  .city::before { display: none; }
-  h1 { font-size: clamp(30px, 10vw, 58px); }
-  .hero p { width: 100%; margin-top: 15px; }
+@media (max-width: 620px) {
+  .hero p { margin-top: 16px; }
   .ctas { margin-top: 22px; }
   .availability { font-size: clamp(10px, 3vw, 12px); gap: 7px; }
+  .city { background-position: 70% center; }
+  .city::before { background: linear-gradient(var(--bg), transparent 76%); }
 }
 
-@media (max-width: 470px) {
+@media (max-width: 500px) {
+  h1 { font-size: clamp(32px, 9vw, 42px); }
+  h1 br { display: none; }
   .ctas :deep(.dl) { width: 100%; }
   .ctas :deep(.dl__main), .ctas :deep(.dl__choose), .secondary { flex: 1; justify-content: center; }
-  .availability { justify-content: center; }
 }
 </style>

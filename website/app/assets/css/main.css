@@ -21,8 +21,8 @@
 
 :root {
   color-scheme: light;
-  --bg: #f3f5f5;
-  --bg-alt: #e9eef0;
+  --bg: #f7f8f8;
+  --bg-alt: #eceff0;
   --surface: #fbfefd;
   --surface-2: #e0eaed;
   --line: #aabac2;
@@ -35,19 +35,17 @@
   --accent-soft: #dce9ed;
   --success: #006b52;
   --orange: #ff692e;
-  --primary-hover: #ff874d;
-  --signal: #ae380e;
   --sans: 'DM Sans', sans-serif;
   --mono: 'IBM Plex Mono', ui-monospace, monospace;
   --content-width: 1140px;
   --gutter: clamp(16px, 4vw, 24px);
-  --radius: 4px;
+  --radius: 7px;
 }
 
 html[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0b1014;
-  --bg-alt: #11191f;
+  --bg: #0e1215;
+  --bg-alt: #13191d;
   --surface: #152027;
   --surface-2: #203039;
   --line: #3a4d59;
@@ -55,11 +53,10 @@ html[data-theme="dark"] {
   --text: #f5f8fa;
   --muted: #c0cfd7;
   --faint: #98acb8;
-  --accent: #a1d6e6;
-  --emphasis: #b3cdd8;
+  --accent: #afc6d1;
+  --emphasis: #b9c8d1;
   --accent-soft: #1a323e;
   --success: #80eec6;
-  --signal: #ff8851;
 }
 
 button { font: inherit; cursor: pointer; color: inherit; }
@@ -171,13 +168,17 @@ code {
 .btn:active { transform: translateY(1px); }
 
 .btn--primary {
-  background: var(--orange);
-  border-color: var(--orange);
-  color: #100e0b;
-  font-weight: 700;
+  background: var(--text);
+  border-color: var(--text);
+  color: var(--bg);
+  font-weight: 600;
 }
 
-.btn--primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); }
+.btn--primary:hover {
+  --primary-hover: color-mix(in srgb, var(--text) 86%, var(--bg));
+  background: var(--primary-hover);
+  border-color: var(--primary-hover);
+}
 
 .btn__sub {
   font-family: var(--mono);
