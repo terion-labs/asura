@@ -1,28 +1,46 @@
 <script setup lang="ts">
 import {
-  ArrowLeft, ArrowRight, Bike, Box, Check, ChevronDown, CircleAlert, CircleCheck, Cloud, Columns2,
+  ArrowLeft, ArrowRight, Bike, Bot, Box, Check, ChevronDown, CircleAlert, CircleCheck, Cloud, Columns2,
   Database, GitBranch, Globe, Maximize, Minus, MousePointer2, Package, PanelLeft,
   Pause, Play, Plus, RefreshCw, RotateCcw, Search, Settings, SquareTerminal, X,
 } from '@lucide/vue'
 
-const duration = 28000
+const duration = 22000
 const stage = ref<HTMLElement>()
 const { time, paused, reduced, finished, toggle } = useFilm(stage, duration)
 const stamp = computed(() => Math.floor(time.value / 1000).toString().padStart(2, '0'))
 const progress = (start: number, length: number) => Math.min(1, Math.max(0, (time.value - start) / length))
 
-const openHost = 4250
-const switchHost = 5450
-const attempt = 7400
-const openCluster = 9700
-const ask = 10800
-const approve = 18400
-const backToApp = 22000
-const book = 23400
-const query = 25650
+const openHost = 3000
+const switchHost = 3900
+const attempt = 5350
+const openCluster = 7250
+const openAgent = 8650
+const ask = 9450
+const approve = 14950
+const backToApp = 17300
+const book = 18300
+const query = 20100
 
 const staging = computed(() => time.value >= switchHost)
 const cluster = computed(() => time.value >= openCluster && time.value < backToApp)
+const agentOn = computed(() => cluster.value && time.value >= openAgent)
+const agentHover = computed(() => time.value >= openAgent - 390 && time.value < openAgent)
+// Match PanelAgentGlow and AgentToolbarActivityPulse in DesignSystem.axaml.
+// No panel is under agent control while a decision belongs to the user.
+const review = ask + 3100
+const waiting = computed(() => time.value >= review && time.value < approve)
+const activity = computed(() => {
+  const start = time.value < approve ? ask + 1500 : approve
+  const end = time.value < approve ? review : approve + 1500
+  const elapsed = time.value - start
+  if (elapsed < 0 || time.value >= end) return null
+  const pulse = (period: number) => 1 - Math.abs(2 * (elapsed % period) / period - 1)
+  return {
+    glow: reduced.value ? 1 : (0.38 + 0.62 * pulse(5000)) * Math.min(1, (end - time.value) / 150),
+    icon: reduced.value ? 1 : pulse(2500),
+  }
+})
 const failed = computed(() => time.value >= attempt + 450 && time.value < book)
 const booked = computed(() => time.value >= book + 550)
 const posting = computed(() =>
@@ -33,7 +51,7 @@ const caption = computed(() => {
   if (time.value < openHost) return 'Deploy v42 from the remote dev server.'
   if (time.value < attempt + 450) return 'Switch SSH hosts and test the booking on staging.'
   if (time.value < openCluster) return 'Booking failed. The API returned a 500.'
-  if (time.value < ask + 3400) return 'Ask the agent to investigate in the Kubernetes tab.'
+  if (time.value < ask + 2200) return 'Ask the AI agent to investigate in Kubernetes.'
   if (time.value < approve) return 'Review the image change before the agent applies it.'
   if (time.value < backToApp) return 'Watch the previous version roll out across three pods.'
   if (time.value < query - 700) return 'Retry the same booking on staging.'
@@ -43,12 +61,12 @@ const caption = computed(() => {
 
 const command = './deploy staging --follow'
 const lines = [
-  [2350, 'Building web + api …', 'muted'],
-  [2800, '✓ Tests passed  ·  38/38', 'ok'],
-  [3420, '✓ relay:v42 deployed', 'ok'],
+  [1700, 'Building web + api …', 'muted'],
+  [2100, '✓ Tests passed  ·  38/38', 'ok'],
+  [2530, '✓ relay:v42 deployed', 'ok'],
   [switchHost + 270, 'GET   /                200', ''],
   [attempt + 390, 'POST  /api/bookings    500', 'error'],
-  [approve + 2150, '✓ relay:v41 restored', 'ok'],
+  [approve + 1530, '✓ relay:v41 restored', 'ok'],
   [book + 220, 'POST  /api/bookings    201', 'ok'],
   [book + 550, '↳ created booking #1042', 'highlight'],
 ] as const
@@ -66,6 +84,7 @@ const scrollLines = computed(() =>
 // Measure the click targets in the actual layout so the same timeline works
 // on the stacked mobile view and the split desktop view, even on seek.
 const rollout = ref<{ composer: HTMLElement, approval: HTMLElement }>()
+const agentButton = ref<HTMLElement>()
 const relayTab = ref<HTMLElement>()
 const clusterTab = ref<HTMLElement>()
 const pointer = ref<SVGSVGElement>()
@@ -94,24 +113,26 @@ function positionPointer() {
     point(element, at, 0, 0, 1, .9)
     point(element, at + 120)
   }
-  point(host.value!, openHost - 1100, -75, 100, 0)
+  point(host.value!, openHost - 850, -75, 100, 0)
   click(host.value!, openHost)
-  point(host.value!, openHost + 350)
+  point(host.value!, openHost + 200)
   click(server.value!, switchHost)
-  point(server.value!, switchHost + 650)
+  point(server.value!, switchHost + 280)
   click(submit.value!, attempt)
-  point(submit.value!, attempt + 950)
+  point(submit.value!, attempt + 670)
   click(clusterTab.value!, openCluster)
+  point(agentButton.value!, openAgent - 390)
+  click(agentButton.value!, openAgent)
   click(rollout.value!.composer, ask)
   point(rollout.value!.composer, ask + 500, 10, 8, 0)
-  point(rollout.value!.approval, approve - 1200, -35, 60, 0)
+  point(rollout.value!.approval, approve - 940, -35, 60, 0)
   click(rollout.value!.approval, approve)
   point(rollout.value!.approval, approve + 470, 42, 32, 0)
-  point(relayTab.value!, backToApp - 1300, 80, 70, 0)
+  point(relayTab.value!, backToApp - 950, 80, 70, 0)
   click(relayTab.value!, backToApp)
   click(submit.value!, book)
-  point(submit.value!, book + 600, 25, 10)
-  point(submit.value!, query - 1450, 25, 10)
+  point(submit.value!, book + 410, 25, 10)
+  point(submit.value!, query - 970, 25, 10)
   click(run.value!, query)
   point(run.value!, query + 600, 15, 15, 0)
   movement?.cancel()
@@ -119,6 +140,8 @@ function positionPointer() {
   movement.pause()
   movement.currentTime = time.value
 }
+// On phones the sidebar opens below the logs and shifts its click targets.
+watch(agentOn, positionPointer, { flush: 'post' })
 watch(time, value => { if (movement) movement.currentTime = value })
 onMounted(() => {
   resize = new ResizeObserver(positionPointer)
@@ -140,7 +163,14 @@ onBeforeUnmount(() => {
         <span ref="relayTab" class="screen" :class="{ selected: !cluster }"><Box /> Relay <X /></span>
         <span ref="clusterTab" class="screen" :class="{ selected: cluster }"><Cloud /> Kubernetes <X /></span>
         <Plus />
-        <span class="spacer" /><Globe /> Direct <Columns2 /><Search />
+        <span class="spacer" /><Globe /><span class="connection">Direct</span>
+        <span ref="agentButton" class="agent-button" :class="{ lit: agentOn || agentHover }">
+          <Bot :style="{ color: activity ? '#eee' : undefined }" />
+          <Bot v-if="activity" class="pulse" :style="{ opacity: activity.icon }" />
+          <i v-if="waiting" class="decision" />
+          <span v-if="agentHover" class="tooltip">AI Agent</span>
+        </span>
+        <Columns2 /><Search />
       </div>
       <div class="rail"><Database /><SquareTerminal /><Box /><Plus /><span class="spacer" /><Settings /></div>
 
@@ -155,7 +185,7 @@ onBeforeUnmount(() => {
             <div><span class="highlight">94c7e1a</span> Save delivery zones</div>
             <div class="muted"> api/bookings.ts    <b>+32</b></div>
             <div class="muted"> web/Checkout.vue   <b>+18</b></div>
-            <div class="command"><b>$</b> {{ command.slice(0, Math.floor(command.length * progress(650, 1450))) }}<i v-if="time < 2350" /></div>
+            <div class="command"><b>$</b> {{ command.slice(0, Math.floor(command.length * progress(350, 1150))) }}<i v-if="time < 1700" /></div>
             <div v-for="[at, text, tone] in lines" :key="at" :class="tone" :style="{ opacity: progress(at, 160) }">{{ text }}</div>
           </div>
         </div>
@@ -195,8 +225,8 @@ onBeforeUnmount(() => {
         <div class="store">
           <div class="brand"><Bike /> Relay <span class="spacer" /><span>{{ staging ? 'Staging' : 'Development' }}</span></div>
           <DeliveryMap
-            :route="1 - progress(switchHost, 180) + progress(switchHost + 300, 950)"
-            :arrival="progress(book + 600, 3300)"
+            :route="1 - progress(switchHost, 180) + progress(switchHost + 210, 680)"
+            :arrival="progress(book + 500, 2300)"
           />
           <div class="order" :class="{ failure: failed }">
             <div class="summary">
@@ -218,6 +248,9 @@ onBeforeUnmount(() => {
       <RolloutPanel
         ref="rollout"
         :time="time"
+        :open-agent="openAgent"
+        :glow="activity?.glow ?? 0"
+        :review="review"
         :ask="ask"
         :approve="approve"
         :style="{ opacity: progress(openCluster, 200) - progress(backToApp, 200) }"
@@ -244,7 +277,7 @@ onBeforeUnmount(() => {
       />
       <span class="counter">0:{{ stamp }} / 0:{{ duration / 1000 }}</span>
     </div>
-    <p class="description">A developer deploys v42 from remote-dev-server. Booking a courier on staging fails. In the Kubernetes tab, the agent finds a missing database column in the logs. The developer approves restoring the v41 image. The same booking succeeds and appears in PostgreSQL as booking 1042.</p>
+    <p class="description">A developer deploys v42 from remote-dev-server. Booking a courier on staging fails. The developer switches to Kubernetes and opens the AI agent from the toolbar. The agent finds a missing database column in the logs. The developer approves restoring the v41 image. The same booking succeeds and appears in PostgreSQL as booking 1042.</p>
   </div>
 </template>
 
@@ -273,6 +306,39 @@ onBeforeUnmount(() => {
 .stage :deep(svg.lucide) { width: 1.1em; height: 1.1em; flex: none; }
 .spacer { flex: 1; }
 .chrome { grid-area: chrome; padding: .5em 1em 0; font-size: .9em; color: #ccc; }
+.agent-button {
+  display: grid;
+  place-items: center;
+  position: relative;
+  z-index: 2;
+  color: #ffa83e;
+  width: 2.25em;
+  height: 2.25em;
+  border-radius: .42em;
+}
+.stage .agent-button svg { width: 1.5em; height: 1.5em; }
+.agent-button .pulse { position: absolute; color: #ff8400; }
+.decision {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: .3em;
+  border: 1px solid #1c1c1c;
+  border-radius: 50%;
+  background: #ff8400;
+}
+.agent-button.lit { background: #57391b; color: #ffc170; }
+.tooltip {
+  position: absolute;
+  top: calc(100% + .35em);
+  right: 0;
+  padding: .35em .7em;
+  color: white;
+  background: #353535;
+  border: 1px solid #555;
+  border-radius: .4em;
+  white-space: nowrap;
+}
 .traffic { gap: .55em; margin-right: 1em; }
 .traffic i, .title i { width: .85em; height: .85em; border-radius: 50%; background: #ff655c; }
 .traffic i:nth-child(2) { background: #ffbd39; }
@@ -387,7 +453,7 @@ onBeforeUnmount(() => {
   }
   .chrome { padding: .5em; }
   .screen { min-width: 0; }
-  .chrome > svg, .screen svg:last-child { display: none; }
+  .connection, .chrome > svg:not(:last-child), .screen svg:last-child { display: none; }
   .chrome { font-size: .94em; }
   .screen { padding: .35em .6em; }
   .host { width: 12em; }

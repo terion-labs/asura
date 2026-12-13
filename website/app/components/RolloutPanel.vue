@@ -4,27 +4,28 @@ import {
   Maximize, Minus, RefreshCw, Search, Shield, X,
 } from '@lucide/vue'
 
-const props = defineProps<{ time: number, ask: number, approve: number }>()
+const props = defineProps<{ time: number, openAgent: number, ask: number, review: number, approve: number, glow: number }>()
 const approval = ref<HTMLElement>()
 const composer = ref<HTMLElement>()
 defineExpose({ approval, composer })
 
 const prompt = 'Bookings fail after deploy. Fix staging.'
 const progress = (start: number, length = 200) => Math.min(1, Math.max(0, (props.time - start) / length))
-const sent = computed(() => props.time >= props.ask + 2000)
+const sent = computed(() => props.time >= props.ask + 1300)
 const approved = computed(() => props.time >= props.approve)
 const pods = [
   { id: 'k4h2s', previous: 'gnf8x', node: 'worker-01' },
   { id: 'q69cx', previous: 'vh9wp', node: 'worker-02' },
   { id: 'f8dzn', previous: 'sw5dk', node: 'worker-03' },
 ]
-const replaced = computed(() => Math.floor(progress(props.approve, 2100) * pods.length))
+const replaced = computed(() => Math.floor(progress(props.approve, 1500) * pods.length))
 const healthy = computed(() => replaced.value === pods.length)
 </script>
 
 <template>
-  <div class="cluster">
+  <div class="cluster" :class="{ expanded: time < openAgent }">
     <div class="workload">
+      <div v-if="glow" class="takeover" :style="{ opacity: glow }" />
       <div class="bar">
         <i /><strong>Staging <ChevronDown /></strong> Kubernetes
         <span /><RefreshCw /><Minus /><Maximize /><Columns2 /><X />
@@ -64,20 +65,26 @@ const healthy = computed(() => replaced.value === pods.length)
       </div>
     </div>
 
-    <div class="agent">
+    <div
+      class="agent"
+      :style="{
+        opacity: progress(openAgent, 180),
+        clipPath: `inset(0 0 0 ${(1 - progress(openAgent, 260)) ** 3 * 100}%)`,
+      }"
+    >
       <div class="bar">
         <Bot class="amber" /> AI Agent <span /><span class="mode">Ask</span>
       </div>
       <div class="thread">
         <p class="question" :style="{
-          opacity: progress(ask + 2000),
-          transform: `translateY(${(1 - progress(ask + 2000)) * 14}px)`,
+          opacity: progress(ask + 1300),
+          transform: `translateY(${(1 - progress(ask + 1300)) * 14}px)`,
         }">{{ prompt }}</p>
-        <div class="activity" :style="{ opacity: progress(ask + 2250) }">
-          <Check v-if="time >= ask + 3400" /><Search v-else /> {{ time < ask + 3400 ? 'Reading pod logs…' : 'Read logs · deployment/relay' }}
+        <div class="activity" :style="{ opacity: progress(ask + 1500) }">
+          <Check v-if="time >= ask + 2200" /><Search v-else /> {{ time < ask + 2200 ? 'Reading pod logs…' : 'Read logs · deployment/relay' }}
         </div>
-        <p :style="{ opacity: progress(ask + 3400) }">v42 needs a <b>zone_id</b> column that staging lacks. I can restore v41 and leave the database untouched.</p>
-        <div class="review" :style="{ opacity: progress(ask + 4800) }">
+        <p :style="{ opacity: progress(ask + 2200) }">v42 needs a <b>zone_id</b> column that staging lacks. I can restore v41 and leave the database untouched.</p>
+        <div class="review" :style="{ opacity: progress(review) }">
           <b :class="approved ? 'ok' : 'amber'">
             <component :is="approved ? CircleCheck : Shield" />
             {{ approved ? 'Approved once' : 'Approval required' }}
@@ -96,7 +103,7 @@ const healthy = computed(() => replaced.value === pods.length)
       </div>
       <div ref="composer" class="composer">
         <span v-if="time < ask || sent" class="faint">Ask Asura…</span>
-        <span v-else>{{ prompt.slice(0, Math.floor(prompt.length * progress(ask, 1750))) }}▏</span>
+        <span v-else>{{ prompt.slice(0, Math.floor(prompt.length * progress(ask, 1150))) }}▏</span>
         <ArrowUp />
       </div>
     </div>
@@ -115,6 +122,23 @@ const healthy = computed(() => replaced.value === pods.length)
   min-height: 0;
   overflow: hidden;
 }
+.workload { grid-area: 1 / 1; position: relative; }
+/* ShellAgentPanelGlowShadow scaled with the simulated panel's type size. */
+.takeover {
+  position: absolute;
+  inset: 0;
+  border: 2px solid #ff8400;
+  border-radius: inherit;
+  pointer-events: none;
+  background: #ff840010;
+  box-shadow:
+    inset 0 0 14em #ff840046,
+    inset 0 0 7em #ff84005c,
+    inset 0 0 3.2em #ff84007a,
+    inset 0 0 1.1em #ff8400c0;
+}
+.expanded .workload { grid-column: 1 / -1; }
+.agent { grid-area: 1 / 2; }
 .workload, .agent { background: #141414; border: 1px solid #cc7a24; border-radius: .75em; overflow: hidden; }
 .agent { display: flex; flex-direction: column; background: #232323; border-color: #414141; }
 .bar, .tools, .tabs, .rollout, aside div, strong, b, .search, .activity, .buttons, .composer {
@@ -169,6 +193,12 @@ strong, .search, .mode { background: #3a3a3a; border-radius: .35em; padding: .35
 }
 @container (max-width: 695px) {
   .cluster { grid-column: 1; grid-template-columns: 1fr; grid-template-rows: auto 1fr; font-size: 1em; }
+  .agent { grid-area: 2 / 1; }
+  .expanded .workload { grid-row: 1 / -1; }
+  .expanded .inspector { padding: 1em; }
+  .expanded .inspector b, .expanded .tabs, .expanded .inspector .tools, .expanded .list > .tools { display: flex; }
+  .expanded .row { padding-block: .7em; }
+  .expanded .logs { line-height: 2; }
   .node, .inspector b, .inspector .tools, .tabs, .extra, .tools .search, .resources .tools { display: none; }
   .bar { height: 2.45em; }
   .row { grid-template-columns: 2fr .78fr 1fr; padding-block: .3em; }
@@ -182,5 +212,9 @@ strong, .search, .mode { background: #3a3a3a; border-radius: .35em; padding: .35
   .rollout { bottom: .6em; }
   .change { margin: .45em 0; padding: .4em .7em; }
   .composer { padding: .55em; min-height: 3.6em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .agent { clip-path: none !important; }
+  .takeover { background: transparent; box-shadow: none; }
 }
 </style>
