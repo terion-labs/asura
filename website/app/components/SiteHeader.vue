@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ArrowUpRight, ChevronDown, Menu, X } from '@lucide/vue'
-import { releasesUrl, repoUrl } from '~/content/facts'
-import { useCases } from '~/content/use-cases'
+import { repoUrl } from '~/content/facts'
+import { workflows } from '~/content/workflows'
 
 const open = ref(false)
 const cases = ref<HTMLDetailsElement>()
@@ -40,16 +40,15 @@ onBeforeUnmount(() => {
         <component :is="open ? X : Menu" :size="23" />
       </button>
       <nav id="navigation" :class="{ open }" aria-label="Main">
-        <NuxtLink to="/#panels">Product</NuxtLink>
+        <NuxtLink to="/workspace">Workspace</NuxtLink>
         <details ref="cases">
-          <summary>Use cases <ChevronDown :size="14" /></summary>
+          <summary>Workflows <ChevronDown :size="14" /></summary>
           <div class="links">
-            <NuxtLink v-for="c in useCases" :key="c.slug" :to="`/for/${c.slug}`">{{ c.label }}</NuxtLink>
+            <NuxtLink v-for="c in workflows" :key="c.slug" :to="`/workflows/${c.slug}`">{{ c.title }}</NuxtLink>
           </div>
         </details>
-        <a :href="`${repoUrl}#getting-started`">Docs <ArrowUpRight :size="14" /></a>
-        <a :href="releasesUrl">Releases <ArrowUpRight :size="14" /></a>
-        <NuxtLink to="/#faq">FAQ</NuxtLink>
+        <NuxtLink to="/ai">AI &amp; permissions</NuxtLink>
+        <NuxtLink to="/start">Get started</NuxtLink>
       </nav>
       <a class="github" :href="repoUrl" aria-label="Asura on GitHub">
           <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
@@ -57,13 +56,14 @@ onBeforeUnmount(() => {
           </svg>
         <span>GitHub</span>
       </a>
-      <a class="btn btn--primary" href="#download">Download</a>
+      <NuxtLink class="btn btn--primary" to="/start#download">Download</NuxtLink>
     </div>
   </header>
 </template>
 
 <style scoped>
 .header { position: relative; z-index: 30; }
+nav > a.router-link-active { color: var(--accent); }
 .bar, nav, a, summary { display: flex; align-items: center; }
 .bar { max-width: 1296px; height: 84px; gap: 28px; font-size: 14px; font-weight: 550; }
 a { gap: 5px; text-decoration: none; }
@@ -89,7 +89,7 @@ details { position: relative; }
 .github { gap: 8px; }
 .btn { padding: 8px 18px; font-size: 14px; }
 .toggle { display: none; background: none; border: 0; padding: 6px; }
-@media (max-width: 860px) {
+@media (max-width: 940px) {
   .bar { height: 70px; gap: 14px; padding-inline: 18px; }
   .brand { margin-right: auto; font-size: 23px; }
   .brand svg { width: 29px; }
@@ -98,6 +98,6 @@ details { position: relative; }
   .btn { padding: 7px 13px; font-size: 13px; }
   nav.open { display: block; left: 4%; width: 92%; top: 94%; }
   nav a, summary { padding: 10px 15px; }
-  .links { position: static; box-shadow: none; border: none; padding: 0 14px; }
+  .links { width: auto; position: static; box-shadow: none; border: none; padding: 0 14px; }
 }
 </style>

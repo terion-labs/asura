@@ -1,8 +1,7 @@
 <script setup lang="ts">
 import { releasesUrl, repoUrl } from '~/content/facts'
-import { useCases } from '~/content/use-cases'
+import { workflows } from '~/content/workflows'
 
-const base = useRuntimeConfig().app.baseURL
 const year = new Date().getFullYear()
 </script>
 
@@ -16,15 +15,22 @@ const year = new Date().getFullYear()
           <p class="footer__tag">An open-source workspace for infrastructure.</p>
         </div>
       </div>
-      <nav class="footer__links" aria-label="Use cases">
-        <span class="footer__heading">Use cases</span>
+      <nav class="footer__links" aria-label="Workflows">
+        <span class="footer__heading">Workflows</span>
         <NuxtLink
-          v-for="c in useCases"
+          v-for="c in workflows"
           :key="c.slug"
-          :to="`/for/${c.slug}`"
+          :to="`/workflows/${c.slug}`"
         >
-          {{ c.label }}
+          {{ c.title }}
         </NuxtLink>
+      </nav>
+      <nav class="footer__links" aria-label="Product">
+        <span class="footer__heading">Asura</span>
+        <NuxtLink to="/workspace">Workspace</NuxtLink>
+        <NuxtLink to="/ai">AI &amp; permissions</NuxtLink>
+        <NuxtLink to="/start">Get started</NuxtLink>
+        <NuxtLink to="/start#download">Download</NuxtLink>
       </nav>
       <nav class="footer__links" aria-label="Project">
         <span class="footer__heading">Project</span>

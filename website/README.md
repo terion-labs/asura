@@ -7,26 +7,26 @@ files to `.output/public`.
 
 ## Structure
 
-- `/` introduces the infrastructure workspace through a five-step 502
-  simulation, three workflows, panel screenshots, MCP access, FAQ and
-  platform-specific downloads. `app/components/IncidentDemo.vue` is a
-  scripted, local example. It has no shell, model or network connection.
-  The later screenshots are exports of the app. See the
-  [positioning and launch proposal](../docs/website-strategy.md).
-- The generated ink landscape lives in `public/ridge.webp`. The social
-  preview in `public/share.png` is a 1200 × 630 browser capture of the hero.
-  Newsreader and DM Sans are bundled locally through Fontsource.
-- `/for/<slug>` is one landing per kind of reader (servers over SSH, the AI
-  agent, Kubernetes, client work, full-stack development). Each is one
-  argument: hero, three or four split sections with a screenshot, its own
-  FAQ, links to the other landings, download.
+- `/` introduces the infrastructure workspace, the 502 simulation,
+  workflow directory, client networks and control over agent actions.
+  The [marketing plan](../docs/website-strategy.md) explains the positioning.
+- `/workflows/<slug>` guides a visitor through a specific problem.
+  Each entry in `app/content/workflows.ts` pairs prerequisites, steps
+  and a way to verify the outcome with screenshots from the desktop app.
+- `/workspace` covers panel selection, persistence, isolation and compatibility.
+- `/ai` explains permission levels, model choice, data flow and MCP.
+- `/start` contains the builds, first SSH session and troubleshooting.
+  `app/content/facts.ts` lists assets, providers, databases and routes.
+  Keep it in sync with the registries named in its comments.
 
-Copy lives in `app/content/`: `use-cases.ts` holds every landing, and
-`facts.ts` holds the lists both the home page and the landings print
-(providers, databases, file providers, network routes, platforms). Each list
-names the registry in `src/` it mirrors; update the list when the registry
-changes, not the prose. Claims on the site are checked against the code; the
-writing follows `docs/ui-writing-guide.md` where it applies.
+The homepage demo is an illustration with local state and synthetic data.
+It executes no commands. The ink landscape is `public/ridge.webp`, and
+`public/share.png` is a browser capture of the introduction. Newsreader and
+DM Sans are bundled through Fontsource.
+
+The former `/for/` routes are absent from this proposal. Check published
+inbound links before deployment. GitHub Pages does not automatically redirect
+removed paths.
 
 ## Develop
 

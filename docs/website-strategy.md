@@ -40,11 +40,24 @@ These are first-party descriptions reviewed on 13 December, not independent perf
 
 ## Website decisions
 
-The old first screen stacked an alpha banner, a category label, a long inventory and five badges ahead of the app. Its first screenshot put an example page beside a terminal. The claim about four things a visitor’s terminal cannot do is particularly fragile given cmux and Wave. Preserve the useful technical depth and the five existing URLs.
+The old first screen stacked an alpha banner, a category label, a long inventory and five badges ahead of the app. Its first screenshot put an example page beside a terminal. The claim about four things a visitor’s terminal cannot do is particularly fragile given cmux and Wave. Give each visit a purpose and move the deep technical inventory to a dedicated evaluation page.
 
-- **Homepage** — “Your infrastructure, in one workspace.” The large type and ink landscape make the project recognizable in a shared screenshot. The dark workspace is the focal point. A direct download and an interactive example support readers with different levels of intent.
-- **Proof** — The five-step 502 simulation shows a Postgres port mismatch, a rollback approval and a 200 response. It is a teaching example with synthetic data. It executes nothing and measures no model performance. The real app captures below it come from the design QA harness. Use the first three stories to explain remote access, intervention and network separation.
-- **Discovery** — Link a remote localhost clip to [/for/remote-servers](../website/app/content/use-cases.ts), a cluster incident to /for/devops, approval and MCP to /for/ai-agent, VPNs to /for/client-work, and SQL or Redis to /for/full-stack. Match the first screenshot to the question in each post. Keep the installer, source and release history public.
+- **Homepage** — “The AI workspace for infrastructure.” The large type and ink landscape make the project recognizable in a shared screenshot. The dark workspace is the focal point. A direct download and an interactive example support readers with different levels of intent.
+- **Proof** — The five-step 502 simulation shows a Postgres port mismatch, a rollback approval and a 200 response. It is a teaching example with synthetic data. It executes nothing and measures no model performance. The real app captures below it come from the design QA harness. Follow it with a directory of specific jobs, a two-client network example and a clear explanation of how to take control.
+- **Discovery** — Each clip should lead straight to the task it shows. The shared [workflow content](../website/app/content/workflows.ts) defines the prerequisites, steps and successful result. The first screenshot changes with the selected step. The proposal retires the audience-based URLs. Review incoming links before deployment and map any high-traffic old links to the relevant guide.
+- **Evaluation** — Give visitors who already have a working setup a way to check what they can keep, what will run locally and what will leave the machine.
+- **Activation** — Put platform selection and the first SSH exercise together. The first useful result is seeing a browser refresh arrive in a remote log. It requires no AI account.
+
+| Visitor’s question | Entry point | Next action |
+| --- | --- | --- |
+| Why did the gateway start returning 502s? | /workflows/failed-deploy | Check the previous logs and the release revision |
+| Can I reach my server’s localhost? | /workflows/remote-localhost | Select the SSH host in Browser |
+| How do I work on two private networks? | /workflows/client-networks | Verify both tenants and review the isolation boundary |
+| Why did an order keep its old status? | /workflows/stale-data | Compare the row, the cached key and the request |
+| Does it fit my stack? | /workspace | Inspect the panels, session and routing options |
+| Can I trust an agent with production? | /ai | Review permission levels, data flow and MCP |
+| What can I try today? | /start | Install a build and verify one private request |
+
 - **Copy experiments** — Test “Debug a 502 without leaving your workspace” with on-call engineers and “Two clients. Two VPNs. One desktop.” with consultants. Compare “Try the 502 demo” against “Walk through a failed deploy”. Keep the platform download unchanged so each test has one variable.
 
 ## Launch in three stages

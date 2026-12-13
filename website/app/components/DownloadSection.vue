@@ -14,7 +14,7 @@ const linux = computed(() => builds.filter(build => build.arch === cpu.value))
   <section id="download" class="section section--alt">
     <div class="wrap">
       <AsuraLogo class="mark" />
-      <h2 class="section-title">Download Asura</h2>
+      <h1 class="section-title">Download Asura</h1>
       <p class="section-lede">Free and open source. Early alpha for macOS and Linux. Windows is planned.</p>
       <div class="options">
         <div>

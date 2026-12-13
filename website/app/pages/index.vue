@@ -1,138 +1,138 @@
 <script setup lang="ts">
-import { ArrowUpRight, Globe, Network, Play, ShieldCheck, Sparkles } from '@lucide/vue'
-import { networkRoutes, platforms, providers, repoUrl, siteUrl } from '~/content/facts'
+import { ArrowRight, ArrowUpRight, Cable, Database, Globe, PanelsTopLeft, Play, Server, SquareTerminal } from '@lucide/vue'
+import { workflows } from '~/content/workflows'
 
+useSitePage('The AI workspace for infrastructure', 'Follow a failed request from a private dashboard to Kubernetes logs and a database. Use Asura’s native desktop tools over SSH, with your own AI model or by hand.')
 const base = useRuntimeConfig().app.baseURL
 const demo = ref<{ start: () => void }>()
-const title = 'Asura — The open-source AI workspace for infrastructure'
-const description = 'Troubleshoot across SSH, Kubernetes, databases and private dashboards in one native desktop app. Bring your own AI model. No Asura software on your servers.'
-
-useHead({ link: [{ rel: 'canonical', href: `${siteUrl}/` }] })
-useSeoMeta({
-  title, description,
-  ogTitle: title, ogDescription: description, ogType: 'website',
-  ogUrl: `${siteUrl}/`, ogSiteName: 'Asura',
-  ogImage: `${siteUrl}/share.png`, ogImageWidth: 1200, ogImageHeight: 630,
-  ogImageAlt: 'Asura infrastructure workspace with an SSH terminal, private dashboard and AI agent',
-  twitterCard: 'summary_large_image', twitterTitle: title,
-  twitterDescription: description, twitterImage: `${siteUrl}/share.png`,
-})
-
-const workflows = [
-  {
-    id: 'remote', icon: Globe, title: 'Open a server’s localhost.',
-    text: 'Pick an SSH host in the browser panel. Type localhost:3000 and you’ll see the app running on that server. Asura routes the request through SSH, so there’s no port forward to configure by hand.',
-    link: '/for/remote-servers', label: 'Explore remote access',
-    shot: 'workspace-browser-remote', alt: 'The browser panel showing localhost:3000 on production-api',
-  },
-  {
-    id: 'agent', icon: Sparkles, title: 'Take over with a keystroke.',
-    text: 'Ask your model to investigate a failing deploy. It can read logs, inspect the page and propose a command. Review the action in Ask mode. Start typing in its terminal to take control immediately.',
-    link: '/for/ai-agent', label: 'See agent permissions',
-    shot: 'workspace-agent-approval', alt: 'An agent request waiting for approval to navigate the browser',
-  },
-  {
-    id: 'networking', icon: Network, title: 'Keep two VPNs open at once.',
-    text: 'Use WireGuard for staging and Tailscale for your lab. Each workspace can have its own route and browser login. Your other apps keep their usual connection.',
-    link: '/for/client-work', label: 'Separate client work',
-    shot: 'settings-networking', alt: 'The available VPN and proxy routes in Asura settings',
-  },
-]
-
-const faqs = [
-  {
-    q: 'What do I need on the server?',
-    a: 'A working SSH login is enough for a shell and a browser routed through that host, provided the server allows TCP forwarding. Asura installs no remote service. Use tmux or GNU Screen on the host if you want a session to survive disconnects.',
-  },
-  {
-    q: 'Can I work without AI?',
-    a: `Yes. All panels work on their own. If you want an agent, configure a provider or use a local model with Ollama. Supported options include ${providers.slice(0, -1).join(', ')} and other OpenAI-compatible endpoints. Provider charges may apply.`,
-  },
-  {
-    q: 'What can the agent do without asking?',
-    a: 'You set permissions by capability. Ask mode pauses for approval before changes. Auto allows more actions and Full access is time-limited. Kubernetes and desktop control start off. You can also connect an external agent through the optional local MCP server. The same workspace permissions and audit apply.',
-  },
-  {
-    q: 'Where do credentials and model requests go?',
-    a: 'Saved credentials use the macOS Keychain or Linux Secret Service. The agent can use a connected session through a handle. Messages, terminal output and other context you share with a model can go to the provider you choose, so review what you share.',
-  },
-  {
-    q: 'Can I isolate an entire workspace?',
-    a: `On ${platforms.isolation}, you can run a workspace in its own persistent Linux VM and choose which folders to mount. You can also assign a network route such as ${networkRoutes.join(', ')}. Outside a VM, programs that ignore proxy settings can bypass the workspace route.`,
-  },
-  {
-    q: 'What works on Linux today?',
-    a: 'The early Linux build includes terminals, browser, files, databases, Kubernetes and the agent. Docker is read-only. The Git panel and isolated workspaces currently require macOS. Linux needs X11 or XWayland and a session D-Bus.',
-  },
+const environments = [
+  { name: 'Client A', network: 'WireGuard', login: 'admin@north', host: 'north-api', data: 'Postgres · north' },
+  { name: 'Client B', network: 'Tailscale', login: 'ops@south', host: 'south-web', data: 'MySQL · south' },
 ]
 </script>
 
 <template>
-  <div>
-    <main>
-      <div class="landscape">
-        <div class="intro">
-          <img class="ridge" :src="`${base}ridge.webp`" alt="" fetchpriority="high" width="1774" height="887" />
-          <SiteHeader />
-          <section class="hero">
-            <h1>Your infrastructure,<br /><em>in one workspace.</em></h1>
-            <p>Open private dashboards over SSH. Check Kubernetes logs and databases with your own AI model. Nothing to install on your servers.</p>
-            <div class="ctas">
-              <DownloadButton />
-              <button class="btn try" @click="demo?.start()">
-                <Play :size="15" fill="currentColor" /> Try the 502 demo
-              </button>
-            </div>
-            <div class="availability">Open source <i /> Early alpha <i /> <span>macOS<span class="chip"> (Apple silicon)</span> &amp; Linux</span></div>
-          </section>
-        </div>
-        <IncidentDemo ref="demo" />
-      </div>
-
-      <section id="workspaces" class="wrap stories">
-        <article v-for="item in workflows" :id="item.id" :key="item.id">
-          <div>
-            <span v-if="item.id === 'networking'" id="isolation" />
-            <component :is="item.icon" class="symbol" :size="32" :stroke-width="1.5" />
-            <h2 class="section-title">{{ item.title }}</h2>
-            <p class="section-lede">{{ item.text }}</p>
-            <NuxtLink :to="item.link">{{ item.label }} <ArrowUpRight :size="17" /></NuxtLink>
+  <main>
+    <div class="landscape">
+      <div class="intro">
+        <img class="ridge" :src="`${base}ridge.webp`" alt="" fetchpriority="high" width="1774" height="887" />
+        <section class="hero">
+          <h1>The AI workspace<br /><em>for infrastructure.</em></h1>
+          <p>Trace a failed request from a private dashboard to the pod logs and the database. Asura runs on your desktop and reaches your servers over SSH.</p>
+          <div class="ctas">
+            <DownloadButton />
+            <button class="btn try" @click="demo?.start()">
+              <Play :size="15" fill="currentColor" /> Try the 502 demo
+            </button>
           </div>
-          <a class="shot" :href="`${base}shots/${item.shot}.webp`" :aria-label="`Enlarge screenshot — ${item.alt}`">
-            <img :src="`${base}shots/${item.shot}.webp`" :alt="item.alt" loading="lazy" width="1760" height="1100" />
-          </a>
-        </article>
-      </section>
+          <div class="availability">Open source <i /> Early alpha <i /> <span>macOS<span class="chip"> (Apple silicon)</span> &amp; Linux</span></div>
+        </section>
+      </div>
+      <IncidentDemo ref="demo" />
+    </div>
 
-      <section id="panels" class="section section--alt">
-        <div class="wrap">
-          <p class="eyebrow">Inside Asura</p>
-          <h2 class="section-title">Build your own layout.</h2>
-          <p class="section-lede">Split and stack panels, then save the layout. Explore the app screenshots below.</p>
-          <PanelTour />
+    <section id="workflows" class="wrap jobs">
+      <p class="eyebrow">Field guides</p>
+      <h2 class="section-title">What brought you here?</h2>
+      <NuxtLink v-for="(guide, i) in workflows" :key="guide.slug" :to="`/workflows/${guide.slug}`">
+        <span>0{{ i + 1 }}</span>
+        <h3>{{ guide.title }}</h3>
+        <small>{{ guide.tools }}</small>
+        <ArrowUpRight />
+      </NuxtLink>
+    </section>
+
+    <section class="section section--alt">
+      <div class="wrap context">
+        <div>
+          <p class="eyebrow">Inside a workspace</p>
+          <h2 class="section-title">Same address.<br /><em>Different clients.</em></h2>
+          <p class="section-lede">Both clients call their dashboard <code>admin.internal</code>. One needs WireGuard. The other uses Tailscale. Give each a workspace with its own route, browser session and saved layout.</p>
+          <p class="section-lede">Keep both signed in. Your laptop’s other apps stay on their usual network.</p>
+          <NuxtLink class="more" to="/workspace">Explore the workspace <ArrowRight :size="17" /></NuxtLink>
         </div>
-      </section>
+        <div class="routes">
+          <div v-for="env in environments" :key="env.name">
+            <h3><PanelsTopLeft /> {{ env.name }}</h3>
+            <p><Cable /> {{ env.network }}</p>
+            <p><Globe /> admin.internal<br />{{ env.login }}</p>
+            <p><SquareTerminal /> {{ env.host }}</p>
+            <p><Database /> {{ env.data }}</p>
+          </div>
+          <small><Server :size="16" /> Example setup on one laptop</small>
+        </div>
+      </div>
+    </section>
 
-      <section id="security" class="wrap trust">
-        <ShieldCheck :size="34" :stroke-width="1.5" />
-        <h2 class="section-title">See what the agent can access.</h2>
-        <p class="section-lede">Connect your own tools over MCP, or let another agent work inside Asura. Each tool call goes through the workspace’s permission checks and leaves an audit record.</p>
-        <a :href="`${repoUrl}/blob/main/docs/agent-tool-sequences-and-mcp.md`">Read the MCP guide <ArrowUpRight :size="17" /></a>
-      </section>
-      <FaqList :faqs="faqs" title="Common questions" />
-      <DownloadSection />
-    </main>
-    <SiteFooter />
-  </div>
+    <section class="section authority">
+      <div class="wrap chapter">
+        <div>
+          <p class="eyebrow">Working with AI</p>
+          <h2 class="section-title">Hand over the investigation.<br /><em>Keep the keyboard.</em></h2>
+          <NuxtLink class="more" to="/ai">How permissions work <ArrowRight :size="17" /></NuxtLink>
+        </div>
+        <div class="rows">
+          <div><h3>Start with the session you already opened.</h3><p>The agent can read terminal output and inspect your private browser page through Asura. Your servers need no Asura software.</p></div>
+          <div><h3>Review the change where it will run.</h3><p>In Ask mode, inspect the proposed action and its target. Type into the terminal to take control of input immediately.</p></div>
+          <div><h3>Choose who sees the context.</h3><p>Connect your own provider, run a local model with Ollama or use another agent over MCP. Every panel works without AI too.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap finish">
+      <p class="eyebrow">Your first session</p>
+      <h2 class="section-title">Start with one server.</h2>
+      <p class="section-lede">Open its localhost beside an SSH terminal and watch the request arrive in the logs. You’ll need a test host with forwarding enabled and a running web service.</p>
+      <NuxtLink class="btn btn--primary" to="/start">Download and connect <ArrowRight :size="16" /></NuxtLink>
+    </section>
+  </main>
 </template>
 
 <style scoped>
 .intro { position: relative; }
-.landscape { isolation: isolate; }
+.jobs { padding-block: clamp(64px, 8vw, 116px); }
+.jobs h2 { margin-bottom: 40px; }
+.jobs a { display: grid; grid-template-columns: 48px 1fr 35% auto; align-items: center; border-top: 1px solid var(--line); padding-block: 26px; gap: 14px; text-decoration: none; }
+.jobs a:last-child { border-bottom: 1px solid var(--line); }
+.jobs span { font: 14px var(--mono); color: var(--accent); }
+.jobs h3 { font: 480 clamp(26px, 2.65vw, 38px)/1.1 var(--serif); letter-spacing: -.04em; }
+.jobs small { font-size: 15px; color: var(--muted); }
+.jobs a:hover, .more:hover { color: var(--accent); }
+.context { display: grid; grid-template-columns: 40% minmax(0,1fr); align-items: center; gap: 7%; }
+.routes { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+.routes div { border: 1px solid var(--line); background: var(--surface); border-radius: 12px; box-shadow: 0 10px 22px -13px #5f3f201c; }
+.routes h3, .routes p, .routes small { display: flex; align-items: center; gap: 10px; }
+.routes h3 { font-weight: 600; font-size: 18px; background: var(--accent-soft); color: #993009; border-radius: 11px 11px 0 0; padding: 18px 20px; }
+.routes div:nth-child(2) h3 { background: #dde8e3; color: #286052; }
+.routes p { font: 13px/1.7 var(--mono); border-bottom: 1px solid var(--line-soft); margin-inline: 20px; padding-block: 18px; }
+.routes p:last-child { border: 0; }
+.routes svg { flex: none; width: 18px; }
+.routes small { justify-content: center; grid-column: 1/-1; color: var(--faint); }
+.more { margin-top: 30px; }
+.authority { background: var(--text); color: var(--bg); }
+.authority .eyebrow, .authority .more { color: #fc9b72; }
+.authority .chapter .rows p { color: #d2cdc5; }
+.authority .rows > * { border-color: #ffffff30; }
+.authority .more:hover { color: white; }
+.finish { padding-block: 96px; text-align: center; }
+.finish :is(h2,.section-lede) { margin-inline: auto; }
+.finish .btn { margin-top: 28px; }
+@media (max-width: 900px) {
+  .context { grid-template-columns: 1fr; gap: 42px; }
+  .jobs a { grid-template-columns: 26px 1fr auto; row-gap: 6px; }
+  .jobs small { grid-column: 2; font-size: 13px; }
+  .jobs svg { grid-column: 3; grid-row: 1; }
+}
+@media (max-width: 540px) {
+  .routes { gap: 8px; }
+  .routes h3 { padding: 12px; font-size: 16px; }
+  .routes p { display: block; margin-inline: 10px; font-size: clamp(10px, 2.8vw, 13px); overflow-wrap: anywhere; }
+  .routes p svg { display: block; margin-bottom: 4px; }
+}
 .ridge {
   position: absolute;
   z-index: -1;
-  top: 0;
+  top: -84px;
   left: 0;
   width: 100%;
   height: auto;
@@ -154,29 +154,15 @@ h1 em { font-weight: 410; }
 .try:hover { background: #fffaf0; border-color: #40322599; }
 .availability { display: flex; align-items: center; justify-content: center; gap: 10px; color: #605648; margin-top: 16px; font-size: 13px; }
 i { width: 3px; height: 3px; border-radius: 50%; background: currentColor; }
-article { display: grid; grid-template-columns: 4fr 6fr; gap: 8%; align-items: center; padding-block: 86px; }
-article + article { border-top: 1px solid var(--line); }
-article:nth-child(even) { grid-template-columns: 6fr 4fr; }
-article:nth-child(even) .shot { order: -1; }
-article h2 { font-size: clamp(38px,3.7vw,54px); max-width: 15ch; }
-.symbol, .trust > svg { color: var(--accent); margin-bottom: 22px; }
-article a:not(.shot), .trust a { display: inline-flex; align-items: center; gap: 5px; margin-top: 24px; font-size: 15px; text-decoration: none; font-weight: 650; }
-article a:hover, .trust a:hover { color: var(--accent); }
-.shot { cursor: zoom-in; }
-.tour { margin-top: 36px; }
-.trust { padding-block: 94px; text-align: center; }
-.trust :is(h2,p) { margin-inline: auto; }
 @media (min-width: 1800px) {
-  .ridge { top: calc(835px - 49vw); }
+  .ridge { top: calc(751px - 49vw); }
 }
 @media (max-width: 1100px) {
-  .landscape { background: linear-gradient(#fbefdd, var(--bg) 75%); }
-  .ridge { top: 100px; mask-image: linear-gradient(transparent, black 14% 80%, transparent); }
+  .landscape { isolation: isolate; background: linear-gradient(#fbefdd, var(--bg) 75%); }
+  .ridge { top: 16px; mask-image: linear-gradient(transparent, black 14% 80%, transparent); }
   .hero p { width: 56%; }
 }
 @media (max-width: 820px) {
-  article, article:nth-child(even) { grid-template-columns: 1fr; gap: 32px; padding-block: 56px; }
-  article:nth-child(even) .shot { order: 0; }
   .ridge { top: auto; bottom: -32vw; }
   .hero { padding-top: 44px; }
   h1 { font-size: clamp(33px,10.5vw,68px); }
