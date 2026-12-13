@@ -106,7 +106,7 @@
     <value>Скасувати перевірку</value>
   </data>
   <data name="CatalogConnectsThroughOwned" xml:space="preserve">
-    <value>Підключення відбувається через «{connection}», яке може використовувати лише робочий простір «{workspace}». Спочатку перемістіть «{connection}» або виберіть інше з’єднання.</value>
+    <value>Підключення відбувається через «{connection}», яке може використовувати лише робочий простір «{workspace}». Спочатку перемістіть «{connection}» або виберіть інше підключення.</value>
   </data>
   <data name="CatalogNetworkRouteMissing" xml:space="preserve">
     <value>У налаштуваннях мережі використовується маршрут, якого більше не існує. Виберіть інший маршрут.</value>
@@ -118,7 +118,7 @@
     <value>Мережеві налаштування Asura існують завжди і не можуть бути видалені.</value>
   </data>
   <data name="CatalogOnlyConnectionsAndRoutes" xml:space="preserve">
-    <value>Лише з’єднання та маршрути можуть належати робочому простору.</value>
+    <value>Лише підключення та маршрути можуть належати робочому простору.</value>
   </data>
   <data name="CatalogRouteInUse" xml:space="preserve">
     <value>Цей маршрут використовується як маршрут за замовчуванням або в налаштуваннях мережі робочого простору, тому його не можна видалити.</value>
@@ -130,7 +130,7 @@
     <value>Лише робочий простір «{workspace}» може використовувати маршрут «{route}». Виберіть інший маршрут або надайте спільний доступ до «{route}» усім робочим просторам.</value>
   </data>
   <data name="CatalogTunnelMissing" xml:space="preserve">
-    <value>Тунельного з’єднання більше не існує. Виберіть інше з’єднання.</value>
+    <value>Тунельного підключення більше не існує. Виберіть інше підключення.</value>
   </data>
   <data name="CheckingSecretStore" xml:space="preserve">
     <value>Перевірка {store}…</value>
@@ -151,7 +151,7 @@
     <value>Виберіть наявний профіль ШІ-провайдера для цих облікових даних.</value>
   </data>
   <data name="ChooseExistingConnectionForCredential" xml:space="preserve">
-    <value>Виберіть наявне з’єднання для цих облікових даних.</value>
+    <value>Виберіть наявне підключення для цих облікових даних.</value>
   </data>
   <data name="ChooseExistingFileProviderForCredential" xml:space="preserve">
     <value>Виберіть наявний профіль файлового провайдера для цих облікових даних.</value>
@@ -190,7 +190,7 @@
     <value>Дії для {name}</value>
   </data>
   <data name="ConnectionActionsTooltip" xml:space="preserve">
-    <value>Дії зі з’єднанням</value>
+    <value>Дії з підключенням</value>
   </data>
   <data name="ConnectionAuthenticationChoicePassword" xml:space="preserve">
     <value>Пароль</value>
@@ -205,25 +205,25 @@
     <value>Системна конфігурація</value>
   </data>
   <data name="ConnectionCredentialPickerName" xml:space="preserve">
-    <value>Облікові дані з’єднання</value>
+    <value>Облікові дані підключення</value>
   </data>
   <data name="ConnectionCredentialStorageHint" xml:space="preserve">
-    <value>Збережені облікові дані залишаються в {store}, якщо ви скасуєте створення з’єднання. Керуйте ними в розділі «Налаштування › Безпека та секрети» або в налаштуваннях робочого простору, якщо з’єднання належить йому.</value>
+    <value>Збережені облікові дані залишаються в {store}, якщо ви скасуєте створення підключення. Керуйте ними в розділі «Налаштування › Безпека та секрети» або в налаштуваннях робочого простору, якщо підключення належить йому.</value>
   </data>
   <data name="ConnectionEditorSubtitle" xml:space="preserve">
-    <value>Налаштуйте з’єднання та його облікові дані.</value>
+    <value>Налаштуйте підключення та його облікові дані.</value>
   </data>
   <data name="ConnectionErrorAdapterUnavailable" xml:space="preserve">
-    <value>Asura не може відкрити цей тип з’єднання. Виберіть інший тип з’єднання.</value>
+    <value>Asura не може відкрити цей тип підключення. Виберіть інший тип підключення.</value>
   </data>
   <data name="ConnectionErrorAuthenticationFailed" xml:space="preserve">
     <value>Сервер не прийняв ім’я користувача, пароль або ключ.</value>
   </data>
   <data name="ConnectionErrorAuthenticationRequired" xml:space="preserve">
-    <value>Це з’єднання потребує входу.</value>
+    <value>Це підключення потребує входу.</value>
   </data>
   <data name="ConnectionErrorCancelled" xml:space="preserve">
-    <value>З’єднання скасовано.</value>
+    <value>Підключення скасовано.</value>
   </data>
   <data name="ConnectionErrorContainerNotFound" xml:space="preserve">
     <value>Вибраний контейнер не існує або не запущений.</value>
@@ -238,7 +238,7 @@
     <value>Час очікування перевірки ключа хоста вичерпано.</value>
   </data>
   <data name="ConnectionErrorInvalidProfile" xml:space="preserve">
-    <value>Деякі налаштування цього з’єднання неповні або недійсні.</value>
+    <value>Деякі налаштування цього підключення неповні або недійсні.</value>
   </data>
   <data name="ConnectionErrorMultiplexerMissing" xml:space="preserve">
     <value>SSH-з’єднання встановлено, але для неперервності термінала на віддаленому хості потрібен tmux або GNU Screen.</value>
@@ -250,22 +250,22 @@
     <value>Asura не змогла зв’язатися із сервером. Можливо, він не в мережі або адреса вказана неправильно.</value>
   </data>
   <data name="ConnectionErrorPermissionDenied" xml:space="preserve">
-    <value>Asura не має дозволу на відкриття цього з’єднання.</value>
+    <value>Asura не має дозволу на відкриття цього підключення.</value>
   </data>
   <data name="ConnectionErrorProcessFailed" xml:space="preserve">
-    <value>З’єднання несподівано перервалося.</value>
+    <value>Підключення несподівано перервалося.</value>
   </data>
   <data name="ConnectionErrorRuntimeMissing" xml:space="preserve">
-    <value>Програма, необхідна для цього з’єднання, не встановлена або не може запуститися.</value>
+    <value>Програма, необхідна для цього підключення, не встановлена або не може запуститися.</value>
   </data>
   <data name="ConnectionErrorSecretAccessDenied" xml:space="preserve">
-    <value>{store} не дозволив Asura прочитати пароль або ключ, необхідний для цього з’єднання.</value>
+    <value>{store} не дозволив Asura прочитати пароль або ключ, необхідний для цього підключення.</value>
   </data>
   <data name="ConnectionErrorSecretInvalid" xml:space="preserve">
-    <value>Пароль або ключ, необхідний для цього з’єднання, пошкоджений або має неправильний формат.</value>
+    <value>Пароль або ключ, необхідний для цього підключення, пошкоджений або має неправильний формат.</value>
   </data>
   <data name="ConnectionErrorSecretNotFound" xml:space="preserve">
-    <value>Пароль або ключ, необхідний для цього з’єднання, відсутній.</value>
+    <value>Пароль або ключ, необхідний для цього підключення, відсутній.</value>
   </data>
   <data name="ConnectionErrorSecretStoreFailure" xml:space="preserve">
     <value>{store} не зміг виконати запит.</value>
@@ -280,7 +280,7 @@
     <value>Asura ще не розпізнає ключ хоста цього сервера.</value>
   </data>
   <data name="ConnectionErrorUnsupportedPlatform" xml:space="preserve">
-    <value>Цей тип з’єднання недоступний на цьому комп’ютері. Виберіть інший тип з’єднання.</value>
+    <value>Цей тип підключення недоступний на цьому комп’ютері. Виберіть інший тип підключення.</value>
   </data>
   <data name="ConnectionFamilyDatabase" xml:space="preserve">
     <value>База даних</value>
@@ -292,31 +292,31 @@
     <value>Термінал</value>
   </data>
   <data name="ConnectionNameFieldName" xml:space="preserve">
-    <value>Назва з’єднання</value>
+    <value>Назва підключення</value>
   </data>
   <data name="ConnectionNameRequired" xml:space="preserve">
-    <value>Потрібно вказати назву з’єднання.</value>
+    <value>Потрібно вказати назву підключення.</value>
   </data>
   <data name="ConnectionNoLongerExists" xml:space="preserve">
-    <value>Цього з’єднання більше не існує.</value>
+    <value>Цього підключення більше не існує.</value>
   </data>
   <data name="ConnectionProgressAuthenticating" xml:space="preserve">
     <value>Автентифікація на кінцевій точці.</value>
   </data>
   <data name="ConnectionProgressBuildingPlan" xml:space="preserve">
-    <value>Підготовка з’єднання.</value>
+    <value>Підготовка підключення.</value>
   </data>
   <data name="ConnectionProgressCompleted" xml:space="preserve">
     <value>Підключено.</value>
   </data>
   <data name="ConnectionProgressDetectingRuntime" xml:space="preserve">
-    <value>Визначення середовища виконання для з’єднання.</value>
+    <value>Визначення середовища виконання для підключення.</value>
   </data>
   <data name="ConnectionProgressInspectingHostKey" xml:space="preserve">
     <value>Перевірка ключа віддаленого SSH-хоста.</value>
   </data>
   <data name="ConnectionProgressProbing" xml:space="preserve">
-    <value>Перевірка кінцевої точки з’єднання.</value>
+    <value>Перевірка кінцевої точки підключення.</value>
   </data>
   <data name="ConnectionProgressReconnecting" xml:space="preserve">
     <value>Повторне підключення до кінцевої точки.</value>
@@ -325,28 +325,28 @@
     <value>Отримання облікових даних.</value>
   </data>
   <data name="ConnectionProgressValidating" xml:space="preserve">
-    <value>Перевірка профілю з’єднання.</value>
+    <value>Перевірка профілю підключення.</value>
   </data>
   <data name="ConnectionSaveRefusedFallback" xml:space="preserve">
-    <value>Asura не може зберегти з’єднання з такими налаштуваннями. Перевірте кожне значення й повторіть спробу.</value>
+    <value>Asura не може зберегти підключення з такими налаштуваннями. Перевірте кожне значення й повторіть спробу.</value>
   </data>
   <data name="ConnectionSucceededStatus" xml:space="preserve">
-    <value>З’єднання успішне</value>
+    <value>Підключення успішне</value>
   </data>
   <data name="ConnectionTestCanceledDetail" xml:space="preserve">
-    <value>Перевірку з’єднання скасовано.</value>
+    <value>Перевірку підключення скасовано.</value>
   </data>
   <data name="ConnectionTestCouldNotFinish" xml:space="preserve">
-    <value>Asura не змогла завершити перевірку з’єднання. Повторіть спробу.</value>
+    <value>Asura не змогла завершити перевірку підключення. Повторіть спробу.</value>
   </data>
   <data name="ConnectionTestCredentialsAvailable" xml:space="preserve">
-    <value>Усі необхідні облікові дані доступні для цього з’єднання.</value>
+    <value>Усі необхідні облікові дані доступні для цього підключення.</value>
   </data>
   <data name="ConnectionTestHostKeyCheckOff" xml:space="preserve">
     <value>Перевірку ключа хоста явно вимкнено для цього профілю.</value>
   </data>
   <data name="ConnectionTestHostKeyTrusted" xml:space="preserve">
-    <value>Довірений ключ SSH-хоста закріплено й застосовується для цього з’єднання.</value>
+    <value>Довірений ключ SSH-хоста закріплено й застосовується для цього підключення.</value>
   </data>
   <data name="ConnectionTestNoCredentialNeeded" xml:space="preserve">
     <value>Цей профіль не потребує збережених облікових даних.</value>
@@ -355,16 +355,16 @@
     <value>Можна зберегти без перевірки.</value>
   </data>
   <data name="ConnectionTestProfileValid" xml:space="preserve">
-    <value>Профіль з’єднання дійсний.</value>
+    <value>Профіль підключення дійсний.</value>
   </data>
   <data name="ConnectionTestRefusedFallback" xml:space="preserve">
-    <value>Asura не може перевірити з’єднання з такими налаштуваннями. Перевірте кожне значення й повторіть перевірку.</value>
+    <value>Asura не може перевірити підключення з такими налаштуваннями. Перевірте кожне значення й повторіть перевірку.</value>
   </data>
   <data name="ConnectionTestRuntimeAvailable" xml:space="preserve">
-    <value>Необхідне середовище виконання з’єднання доступне.</value>
+    <value>Необхідне середовище виконання підключення доступне.</value>
   </data>
   <data name="ConnectionTestVerifiedConfiguration" xml:space="preserve">
-    <value>Конфігурація з’єднання дійсна.</value>
+    <value>Конфігурація підключення дійсна.</value>
   </data>
   <data name="ConnectionTestVerifiedDocker" xml:space="preserve">
     <value>Контейнер Docker доступний.</value>
@@ -403,16 +403,16 @@
     <value>профіль браузера {name}</value>
   </data>
   <data name="CredentialDependentConnection" xml:space="preserve">
-    <value>з’єднання {name}</value>
+    <value>підключення {name}</value>
   </data>
   <data name="CredentialDependentDatabase" xml:space="preserve">
     <value>база даних {name}</value>
   </data>
   <data name="CredentialDependentFileProvider" xml:space="preserve">
-    <value>файловий постачальник {name}</value>
+    <value>постачальник файлів {name}</value>
   </data>
   <data name="CredentialDependentKubernetesConnection" xml:space="preserve">
-    <value>з’єднання Kubernetes {name}</value>
+    <value>підключення Kubernetes {name}</value>
   </data>
   <data name="CredentialDependentMcpServer" xml:space="preserve">
     <value>MCP-сервер {name}</value>
@@ -430,7 +430,7 @@
     <value>Скасувати нові облікові дані</value>
   </data>
   <data name="CredentialDraftDescription" xml:space="preserve">
-    <value>Значення залишається в пам’яті, доки ви не збережете з’єднання, після чого переноситься до {store} і очищується з цієї форми.</value>
+    <value>Значення залишається в пам’яті, доки ви не збережете підключення, після чого переноситься до {store} і очищується з цієї форми.</value>
   </data>
   <data name="CredentialDraftDocumentFieldName" xml:space="preserve">
     <value>Документ облікових даних</value>
@@ -460,7 +460,7 @@
     <value>Значення облікових даних</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Виберіть збережені облікові дані для цього з’єднання або додайте нові.</value>
+    <value>Виберіть збережені облікові дані для цього підключення або додайте нові.</value>
   </data>
   <data name="CredentialKindApiKey" xml:space="preserve">
     <value>Ключ API</value>
@@ -541,22 +541,22 @@
     <value>Для профілю браузера</value>
   </data>
   <data name="CredentialScopeConnection" xml:space="preserve">
-    <value>Для з’єднання</value>
+    <value>Для підключення</value>
   </data>
   <data name="CredentialScopeDatabaseConnection" xml:space="preserve">
-    <value>Для з’єднання з базою даних</value>
+    <value>Для підключення до бази даних</value>
   </data>
   <data name="CredentialScopeDatabaseRecovery" xml:space="preserve">
     <value>Для відновлення бази даних</value>
   </data>
   <data name="CredentialScopeFileProvider" xml:space="preserve">
-    <value>Для файлового з’єднання</value>
+    <value>Для файлового підключення</value>
   </data>
   <data name="CredentialScopeGlobal" xml:space="preserve">
     <value>Глобальні</value>
   </data>
   <data name="CredentialScopeKubernetesConnection" xml:space="preserve">
-    <value>Для з’єднання Kubernetes</value>
+    <value>Для підключення Kubernetes</value>
   </data>
   <data name="CredentialScopeMcpServer" xml:space="preserve">
     <value>Для MCP-сервера</value>
@@ -583,7 +583,7 @@
     <value>Сховище недоступне</value>
   </data>
   <data name="CredentialStoreUnavailableFallback" xml:space="preserve">
-    <value>Asura зараз не може зберегти облікові дані для цього з’єднання. Повторіть спробу.</value>
+    <value>Asura зараз не може зберегти облікові дані для цього підключення. Повторіть спробу.</value>
   </data>
   <data name="CredentialTargetAnyConnectPassword" xml:space="preserve">
     <value>Пароль AnyConnect</value>
@@ -625,7 +625,7 @@
     <value>Рядок підключення або URL бази даних</value>
   </data>
   <data name="DatabaseConnectionStringHint" xml:space="preserve">
-    <value>URL (postgresql://…, mysql://…) або рядок із ключовими словами. Під час збереження пароль із рядка потрапляє до {store}, а не до збереженого з’єднання.</value>
+    <value>URL (postgresql://…, mysql://…) або рядок із ключовими словами. Під час збереження пароль із рядка потрапляє до {store}, а не до збереженого підключення.</value>
   </data>
   <data name="DatabaseFilePathFieldName" xml:space="preserve">
     <value>Шлях до файлу бази даних</value>
@@ -640,13 +640,13 @@
     <value>Рядок підключення</value>
   </data>
   <data name="DatabaseInputModeConnectionStringName" xml:space="preserve">
-    <value>Описати з’єднання одним рядком</value>
+    <value>Описати підключення одним рядком</value>
   </data>
   <data name="DatabaseInputModeParameters" xml:space="preserve">
     <value>Параметри</value>
   </data>
   <data name="DatabaseInputModeParametersName" xml:space="preserve">
-    <value>Описати з’єднання за полями</value>
+    <value>Описати підключення за полями</value>
   </data>
   <data name="DatabaseNameFieldName" xml:space="preserve">
     <value>Назва бази даних</value>
@@ -655,7 +655,7 @@
     <value>Назва бази даних</value>
   </data>
   <data name="DatabaseOptionsFieldName" xml:space="preserve">
-    <value>Додаткові параметри з’єднання</value>
+    <value>Додаткові параметри підключення</value>
   </data>
   <data name="DatabaseOptionsLabel" xml:space="preserve">
     <value>Параметри</value>
@@ -664,7 +664,7 @@
     <value>Пароль бази даних</value>
   </data>
   <data name="DatabasePasswordNote" xml:space="preserve">
-    <value>Збережене з’єднання ніколи не містить пароля. Якщо його не збережено, Asura запитуватиме його під час кожного підключення.</value>
+    <value>Збережене підключення ніколи не містить пароля. Якщо його не збережено, Asura запитуватиме його під час кожного підключення.</value>
   </data>
   <data name="DatabasePortFieldName" xml:space="preserve">
     <value>Порт бази даних</value>
@@ -679,7 +679,7 @@
     <value>Маршрут за замовчуванням збережено.</value>
   </data>
   <data name="DeleteConnectionMenuItem" xml:space="preserve">
-    <value>Видалити з’єднання</value>
+    <value>Видалити підключення</value>
   </data>
   <data name="DeleteEllipsis" xml:space="preserve">
     <value>Видалити…</value>
@@ -694,13 +694,13 @@
     <value>Контекст Docker (необов’язково)</value>
   </data>
   <data name="EditConnectionMenuItem" xml:space="preserve">
-    <value>Редагувати з’єднання…</value>
+    <value>Редагувати підключення…</value>
   </data>
   <data name="EditConnectionTitle" xml:space="preserve">
-    <value>Редагувати з’єднання</value>
+    <value>Редагувати підключення</value>
   </data>
   <data name="EditConnectionTooltip" xml:space="preserve">
-    <value>Редагувати з’єднання…</value>
+    <value>Редагувати підключення…</value>
   </data>
   <data name="EditNamedItemName" xml:space="preserve">
     <value>Редагувати {name}</value>
@@ -724,7 +724,7 @@
     <value>Ключ хоста змінився</value>
   </data>
   <data name="FailureOffline" xml:space="preserve">
-    <value>З’єднання недоступне</value>
+    <value>Підключення недоступне</value>
   </data>
   <data name="FailureOther" xml:space="preserve">
     <value>Під час перевірки виявлено проблему</value>
@@ -733,13 +733,13 @@
     <value>У доступі відмовлено</value>
   </data>
   <data name="FailureTimeout" xml:space="preserve">
-    <value>Час очікування з’єднання вичерпано</value>
+    <value>Час очікування підключення вичерпано</value>
   </data>
   <data name="FailureUnknownHostKey" xml:space="preserve">
     <value>Невідомий ключ хоста</value>
   </data>
   <data name="FileCredentialDescription" xml:space="preserve">
-    <value>Виберіть облікові дані, збережені для цього з’єднання. Облікові дані S3 — це JSON із полями accessKeyId, secretAccessKey і необов’язковим sessionToken.</value>
+    <value>Виберіть облікові дані, збережені для цього підключення. Облікові дані S3 — це JSON із полями accessKeyId, secretAccessKey і необов’язковим sessionToken.</value>
   </data>
   <data name="FileTransferFailedTitle" xml:space="preserve">
     <value>Помилка передавання файлу</value>
@@ -751,7 +751,7 @@
     <value>Збережіть або скасуйте відкритий маршрут, перш ніж редагувати інший.</value>
   </data>
   <data name="FromSavedConnectionLabel" xml:space="preserve">
-    <value>Зі збереженого з’єднання</value>
+    <value>Зі збереженого підключення</value>
   </data>
   <data name="FtpAllowPlaintextCheckBox" xml:space="preserve">
     <value>Я розумію, що незашифрований FTP відкриває облікові дані та файли</value>
@@ -766,7 +766,7 @@
     <value>Пасивний</value>
   </data>
   <data name="FtpDataConnectionLabel" xml:space="preserve">
-    <value>З’єднання даних</value>
+    <value>Підключення даних</value>
   </data>
   <data name="FtpSecurityModeExplicitTls" xml:space="preserve">
     <value>Явний TLS</value>
@@ -802,7 +802,7 @@
     <value>Поточний довірений</value>
   </data>
   <data name="HostKeyFirstSeenExplanation" xml:space="preserve">
-    <value>Це перший ключ хоста, який Asura бачить для цього збереженого з’єднання.</value>
+    <value>Це перший ключ хоста, який Asura бачить для цього збереженого підключення.</value>
   </data>
   <data name="HostKeyNotTrustedStatus" xml:space="preserve">
     <value>Ключ хоста не є довіреним</value>
@@ -850,7 +850,7 @@
     <value>Asura не змогла зберегти ваш вибір довіряти цьому ключу хоста. Повторіть спробу.</value>
   </data>
   <data name="HostKeyTrustedDetail" xml:space="preserve">
-    <value>Ключу хоста надано довіру. Виконайте перевірку ще раз, щоб перевірити з’єднання.</value>
+    <value>Ключу хоста надано довіру. Виконайте перевірку ще раз, щоб перевірити підключення.</value>
   </data>
   <data name="HostKeyTrustedStatus" xml:space="preserve">
     <value>Ключу хоста надано довіру</value>
@@ -862,10 +862,10 @@
     <value>VPN-сеанс хоста готовий. Підключення ізольованого робочого простору перевіряється, коли маршрут вибрано в робочому просторі.</value>
   </data>
   <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
-    <value>З’єднання {kind} не може працювати всередині цього ізольованого робочого простору. Відкрийте його з робочого простору без ізоляції.</value>
+    <value>Підключення {kind} не може працювати всередині цього ізольованого робочого простору. Відкрийте його з робочого простору без ізоляції.</value>
   </data>
   <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
-    <value>Перевірки з’єднання недоступні, доки їх не можна буде виконувати всередині ізольованого робочого простору.</value>
+    <value>Перевірки підключення недоступні, доки їх не можна буде виконувати всередині ізольованого робочого простору.</value>
   </data>
   <data name="IsolationBindingMissing" xml:space="preserve">
     <value>Прив’язка ізоляції робочого простору недоступна. Закрийте й знову відкрийте робочий простір, перш ніж запускати інший термінал.</value>
@@ -874,10 +874,10 @@
     <value>Ізоляція робочого простору змінилася, поки він був відкритий. Закрийте й знову відкрийте його, перш ніж запускати інший термінал.</value>
   </data>
   <data name="KeepAliveCheckBox" xml:space="preserve">
-    <value>Підтримувати з’єднання активним</value>
+    <value>Підтримувати підключення активним</value>
   </data>
   <data name="KeepAliveDescription" xml:space="preserve">
-    <value>Asura перевіряє з’єднання з цим інтервалом і відключається після вказаної кількості перевірок без відповіді.</value>
+    <value>Asura перевіряє підключення з цим інтервалом і відключається після вказаної кількості перевірок без відповіді.</value>
   </data>
   <data name="KeepAliveIntervalLabel" xml:space="preserve">
     <value>Інтервал (секунд)</value>
@@ -919,7 +919,7 @@
     <value>Переглянути конфігурацію</value>
   </data>
   <data name="KubernetesSavingDescription" xml:space="preserve">
-    <value>Збереження не виконує підключення та не запускає плагіни облікових даних. Вибраний контекст прив’язується до цього з’єднання; kubectl current-context залишається незмінним.</value>
+    <value>Збереження не виконує підключення та не запускає плагіни облікових даних. Вибраний контекст прив’язується до цього підключення; kubectl current-context залишається незмінним.</value>
   </data>
   <data name="KubernetesTrustConfigurationCheckBox" xml:space="preserve">
     <value>Довіряти цій кінцевій точці, конфігурації TLS і джерелам облікових даних</value>
@@ -931,7 +931,7 @@
     <value>Довіряти саме цій команді облікових даних під час підключення</value>
   </data>
   <data name="KubernetesTrustCredentialCommandDescription" xml:space="preserve">
-    <value>Без ізоляції робочого простору автентифікація виконується на цьому комп’ютері з використанням установлених на ньому інструментів, файлів входу та мережі. Трафік Kubernetes використовує мережеве з’єднання робочого простору. В ізольованих робочих просторах автентифікація виконується всередині робочого простору.</value>
+    <value>Без ізоляції робочого простору автентифікація виконується на цьому комп’ютері з використанням установлених на ньому інструментів, файлів входу та мережі. Трафік Kubernetes використовує мережеве підключення робочого простору. В ізольованих робочих просторах автентифікація виконується всередині робочого простору.</value>
   </data>
   <data name="LocalFolderHint" xml:space="preserve">
     <value>Asura залишається в межах цієї папки й не переходить за посиланнями, що ведуть за її межі.</value>
@@ -967,7 +967,7 @@
     <value>Підключення Cisco AnyConnect через проксі SOCKS5 на рівні застосунку…</value>
   </data>
   <data name="NetworkAnyConnectEngineMissing" xml:space="preserve">
-    <value>Вбудований рушій з’єднання Cisco AnyConnect відсутній або пошкоджений. Перевстановіть або оновіть Asura, щоб відновити його.</value>
+    <value>Вбудований рушій підключення Cisco AnyConnect відсутній або пошкоджений. Перевстановіть або оновіть Asura, щоб відновити його.</value>
   </data>
   <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
     <value>Ізольований маршрут Cisco AnyConnect потребує OpenConnect і вбудованого мережевого помічника робочого простору на хості.</value>
@@ -1006,13 +1006,13 @@
     <value>{component, select, router {Пакетний маршрутизатор робочого простору несподівано зупинився. Код завершення: {exitCode}.} anyconnect {Cisco AnyConnect несподівано зупинився. Код завершення: {exitCode}.} other {Пакетний шлюз хоста несподівано зупинився. Код завершення: {exitCode}.}}</value>
   </data>
   <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
-    <value>Вибране з’єднання не надало налаштувань DNS для ізольованого робочого простору.</value>
+    <value>Вибране підключення не надало налаштувань DNS для ізольованого робочого простору.</value>
   </data>
   <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
-    <value>Вибране з’єднання не надає маршруту хоста, який міг би використовувати шлюз робочого простору.</value>
+    <value>Вибране підключення не надає маршруту хоста, який міг би використовувати шлюз робочого простору.</value>
   </data>
   <data name="NetworkGatewayProviderStopped" xml:space="preserve">
-    <value>Вибране мережеве з’єднання робочого простору несподівано зупинилося.</value>
+    <value>Вибране мережеве підключення робочого простору несподівано зупинилося.</value>
   </data>
   <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
     <value>Мережевий провайдер {kind} недоступний.</value>
@@ -1093,7 +1093,7 @@
     <value>Увімкнення проксі ізольованого робочого простору було скасовано після запуску. Прямий вихідний трафік вважається заблокованим, оскільки не вдалося підтвердити стан захисту.</value>
   </data>
   <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
-    <value>DNS не зміг пройти через проксі. Проксі має дозволяти TCP-з’єднання з DNS-резолвером на порту 53. Прямий вихідний трафік залишається заблокованим.</value>
+    <value>DNS не зміг пройти через проксі. Проксі має дозволяти TCP-підключення до DNS-резолвера на порту 53. Прямий вихідний трафік залишається заблокованим.</value>
   </data>
   <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
     <value>Ізольований робочий простір не зміг налаштувати DNS через проксі. Прямий вихідний трафік залишається заблокованим.</value>
@@ -1156,7 +1156,7 @@
     <value>Не вдалося запустити локальний проксі-адаптер.</value>
   </data>
   <data name="NetworkProxyConfigurationInvalid" xml:space="preserve">
-    <value>Вибране мережеве з’єднання не є конфігурацією проксі.</value>
+    <value>Вибране мережеве підключення не є конфігурацією проксі.</value>
   </data>
   <data name="NetworkProxyCredentialAuthenticationRequired" xml:space="preserve">
     <value>Для доступу до облікових даних проксі потрібна автентифікація.</value>
@@ -1219,7 +1219,7 @@
     <value>Підключення маршруту скасовано.</value>
   </data>
   <data name="NetworkRouteConnectionLost" xml:space="preserve">
-    <value>Маршрут втратив з’єднання.</value>
+    <value>Маршрут втратив підключення.</value>
   </data>
   <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
     <value>Мережевий шлюз ізольованого робочого простору не перейшов у стан готовності.</value>
@@ -1285,7 +1285,7 @@
     <value>Asura поки не може зберегти налаштування мережі. Виберіть доступний маршрут і повторіть спробу.</value>
   </data>
   <data name="NetworkTailscaleApprovalTimedOut" xml:space="preserve">
-    <value>Tailscale не схвалив цей пристрій протягом п’яти хвилин. Перевірте, чи на сторінці входу використано обліковий запис для цієї мережі tailnet і чи активний тарифний план tailnet, а потім підключіться знову. Ключ авторизації в налаштуваннях з’єднання дає змогу увійти без браузера.</value>
+    <value>Tailscale не схвалив цей пристрій протягом п’яти хвилин. Перевірте, чи на сторінці входу використано обліковий запис для цієї мережі tailnet і чи активний тарифний план tailnet, а потім підключіться знову. Ключ авторизації в налаштуваннях підключення дає змогу увійти без браузера.</value>
   </data>
   <data name="NetworkTailscaleAuthenticatingProgress" xml:space="preserve">
     <value>Автентифікація в приватній мережі Tailscale…</value>
@@ -1297,13 +1297,13 @@
     <value>Завершіть вхід у Tailscale у браузері. Очікування автентифікації…</value>
   </data>
   <data name="NetworkTailscaleBrowserUnavailable" xml:space="preserve">
-    <value>Asura не змогла відкрити сторінку входу Tailscale. Перевірте браузер за замовчуванням і повторіть спробу або додайте ключ авторизації в налаштуваннях з’єднання.</value>
+    <value>Asura не змогла відкрити сторінку входу Tailscale. Перевірте браузер за замовчуванням і повторіть спробу або додайте ключ авторизації в налаштуваннях підключення.</value>
   </data>
   <data name="NetworkTailscaleControlSocketMissing" xml:space="preserve">
     <value>Приватний демон Tailscale не створив локальний керуючий сокет.</value>
   </data>
   <data name="NetworkTailscaleEngineMissing" xml:space="preserve">
-    <value>Вбудований рушій з’єднання Tailscale відсутній або пошкоджений. Перевстановіть або оновіть Asura, щоб відновити його.</value>
+    <value>Вбудований рушій підключення Tailscale відсутній або пошкоджений. Перевстановіть або оновіть Asura, щоб відновити його.</value>
   </data>
   <data name="NetworkTailscaleExitNodeAmbiguous" xml:space="preserve">
     <value>Цій назві вихідного вузла відповідає кілька видимих пристроїв. Використайте його IP-адресу Tailscale або повне ім’я MagicDNS.</value>

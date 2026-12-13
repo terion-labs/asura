@@ -244,7 +244,7 @@
     <value>默认路由已不可用。</value>
   </data>
   <data name="DefaultRouteWithKillSwitch" xml:space="preserve">
-    <value>{name}（已开启断网保护）。</value>
+    <value>{name}（已开启终止开关）。</value>
   </data>
   <data name="DefaultWorkspaceDescription" xml:space="preserve">
     <value>一个 Asura 工作区。</value>
@@ -586,13 +586,13 @@
     <value>隔离</value>
   </data>
   <data name="EditorKillSwitchAccessibleName" xml:space="preserve">
-    <value>工作区断网保护开关</value>
+    <value>工作区终止开关</value>
   </data>
   <data name="EditorKillSwitchDescription" xml:space="preserve">
     <value>当路由失效时阻止经由该路由的流量，而不是转为直连。隔离工作区会约束其中的所有程序；其他程序可能会忽略代理设置。</value>
   </data>
   <data name="EditorKillSwitchLabel" xml:space="preserve">
-    <value>断网保护</value>
+    <value>终止开关</value>
   </data>
   <data name="EditorKubernetesConnectionLabel" xml:space="preserve">
     <value>Kubernetes 连接</value>
@@ -2416,7 +2416,7 @@
     <value>网络</value>
   </data>
   <data name="NetworkModeCustomSummary" xml:space="preserve">
-    <value>此工作区保留自己的路由、断网保护开关和可用路由列表。</value>
+    <value>此工作区保留自己的路由、终止开关和可用路由列表。</value>
   </data>
   <data name="NetworkModeDefaultSummary" xml:space="preserve">
     <value>{count, plural, =0 {此工作区遵循所有工作区的默认设置。} other {此工作区遵循所有工作区的默认设置。它有 # 条专用路由；选择“自定义”即可使用。}}</value>

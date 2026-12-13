@@ -184,7 +184,7 @@
     <value>Velg en tilgjengelig leverandør og en gyldig modell. Standarden lagres så snart begge er angitt.</value>
   </data>
   <data name="AiChooseCredentialBindingAboveText" xml:space="preserve">
-    <value>Velg en tilknytning for påloggingsinformasjon ovenfor.</value>
+    <value>Velg en tilknytning for legitimasjon ovenfor.</value>
   </data>
   <data name="AiChooseHowMuchAgentDescription" xml:space="preserve">
     <value>Velg hvor mye agenthistorikk som skal beholdes, eller eksporter en oversikt over tidligere kjøringer.</value>
@@ -196,7 +196,7 @@
     <value>Velg en leverandør</value>
   </data>
   <data name="AiChooseServerSettingError" xml:space="preserve">
-    <value>Velg serverinnstillingen som denne påloggingsinformasjonen fyller ut.</value>
+    <value>Velg serverinnstillingen som denne legitimasjonen fyller ut.</value>
   </data>
   <data name="AiChooseServerSettingWatermark" xml:space="preserve">
     <value>Velg en server og innstilling</value>
@@ -220,7 +220,7 @@
     <value>Tilkoblede servere</value>
   </data>
   <data name="AiCredentialBindingLabel" xml:space="preserve">
-    <value>Tilknytning for påloggingsinformasjon</value>
+    <value>Tilknytning for legitimasjon</value>
   </data>
   <data name="AiDefaultAIModelAccessibleName" xml:space="preserve">
     <value>Standard AI-modell</value>
@@ -280,19 +280,19 @@
     <value>Lange samtaler komprimeres automatisk før de når leverandørens kontekstgrense.</value>
   </data>
   <data name="AiMCPCredentialBindingAccessibleName" xml:space="preserve">
-    <value>Tilknytning for MCP-påloggingsinformasjon</value>
+    <value>Tilknytning for MCP-legitimasjon</value>
   </data>
   <data name="AiMCPCredentialKindAccessibleName" xml:space="preserve">
-    <value>Type MCP-påloggingsinformasjon</value>
+    <value>Type MCP-legitimasjon</value>
   </data>
   <data name="AiMCPCredentialLabelAccessibleName" xml:space="preserve">
-    <value>Etikett for MCP-påloggingsinformasjon</value>
+    <value>Etikett for MCP-legitimasjon</value>
   </data>
   <data name="AiMCPCredentialValueAccessibleName" xml:space="preserve">
-    <value>Verdi for MCP-påloggingsinformasjon</value>
+    <value>Verdi for MCP-legitimasjon</value>
   </data>
   <data name="AiMcpCredentialDescription" xml:space="preserve">
-    <value>Lagre påloggingsinformasjon for en lagret MCP-server. Verdiene forblir i {store}.</value>
+    <value>Lagre legitimasjon for en lagret MCP-server. Verdiene forblir i {store}.</value>
   </data>
   <data name="AiMcpServerAccessibleName" xml:space="preserve">
     <value>MCP-server {name}</value>
@@ -349,10 +349,10 @@
     <value>Servere som agenten kan kalle. Hver server viser verktøyene den tilbyr; aktiver bare de du ønsker.</value>
   </data>
   <data name="AiStoreAIProviderCredentialAccessibleName" xml:space="preserve">
-    <value>Lagre påloggingsinformasjon for AI-leverandør</value>
+    <value>Lagre legitimasjon for AI-leverandør</value>
   </data>
   <data name="AiStoreMCPCredentialHeading" xml:space="preserve">
-    <value>Lagre MCP-påloggingsinformasjon</value>
+    <value>Lagre MCP-legitimasjon</value>
   </data>
   <data name="AiSystemPromptHeading" xml:space="preserve">
     <value>Systemprompt</value>
@@ -1129,7 +1129,7 @@
     <value>Legg til tilkobling…</value>
   </data>
   <data name="ConnectionsCredentialsStayIn" xml:space="preserve">
-    <value>Påloggingsinformasjon for lagrede tilkoblinger forblir i {store}.</value>
+    <value>Legitimasjon for lagrede tilkoblinger forblir i {store}.</value>
   </data>
   <data name="ConnectionsDeleteConnectionTooltip" xml:space="preserve">
     <value>Slett tilkobling</value>
@@ -1177,7 +1177,7 @@
     <value>Gjeldende personvern for økthistorikk</value>
   </data>
   <data name="DataExportSupportInformationWithoutDescription" xml:space="preserve">
-    <value>Eksporter støtteinformasjon uten terminalinnhold, kommandoer, påloggingsinformasjon eller miljøverdier.</value>
+    <value>Eksporter støtteinformasjon uten terminalinnhold, kommandoer, legitimasjon eller miljøverdier.</value>
   </data>
   <data name="DataGettingStartedLocalPrivacyLabel" xml:space="preserve">
     <value>Kom i gang og lokalt personvern</value>
@@ -1330,7 +1330,7 @@
     <value>Status for diagnoseeksport: {message}</value>
   </data>
   <data name="DiagnosticsTerminalContentsCommandsCredentialsFootnote" xml:space="preserve">
-    <value>Terminalinnhold, kommandoer, påloggingsinformasjon, miljøverdier og andre hemmeligheter legges aldri til i pakken.</value>
+    <value>Terminalinnhold, kommandoer, legitimasjon, miljøverdier og andre hemmeligheter legges aldri til i pakken.</value>
   </data>
   <data name="DiagnosticsTooLarge" xml:space="preserve">
     <value>Den valgte diagnostikken overskrider grensene for trygg eksportstørrelse.</value>
@@ -2734,7 +2734,7 @@
     <value>24-timers</value>
   </data>
   <data name="VaultDpapiStatus" xml:space="preserve">
-    <value>Påloggingsinformasjon er kryptert for Windows-brukerkontoen din.</value>
+    <value>Legitimasjon er kryptert for Windows-brukerkontoen din.</value>
   </data>
   <data name="VaultDpapiUnavailable" xml:space="preserve">
     <value>Windows DPAPI-hvelvet er bare tilgjengelig på Windows.</value>
@@ -2746,13 +2746,13 @@
     <value>Keychain Services er bare tilgjengelig på macOS.</value>
   </data>
   <data name="VaultMemoryOnlyStatus" xml:space="preserve">
-    <value>Påloggingsinformasjon er bare tilgjengelig for den gjeldende prosessen og beholdes ikke etter omstart.</value>
+    <value>Legitimasjon er bare tilgjengelig for den gjeldende prosessen og beholdes ikke etter omstart.</value>
   </data>
   <data name="VaultOpenFailed" xml:space="preserve">
     <value>Asura kunne ikke åpne {store}. Start Asura på nytt, og prøv igjen.</value>
   </data>
   <data name="VaultPassphraseStatus" xml:space="preserve">
-    <value>Påloggingsinformasjon er kryptert med passfrasen for hvelvet.</value>
+    <value>Legitimasjon er kryptert med passfrasen for hvelvet.</value>
   </data>
   <data name="VaultPlatformUnsupported" xml:space="preserve">
     <value>Asura kan ikke lagre passord og nøkler på dette operativsystemet.</value>
@@ -2761,10 +2761,10 @@
     <value>Secret Service krever Linux og en tilgjengelig kjørbar fil for secret-tool.</value>
   </data>
   <data name="VaultStoredInLoginStatus" xml:space="preserve">
-    <value>Påloggingsinformasjon lagres i din påloggings-{store}.</value>
+    <value>Legitimasjon lagres i din påloggings-{store}.</value>
   </data>
   <data name="VaultStoredInStatus" xml:space="preserve">
-    <value>Påloggingsinformasjon lagres i {store}.</value>
+    <value>Legitimasjon lagres i {store}.</value>
   </data>
   <data name="VaultWindowsOnly" xml:space="preserve">
     <value>{store} er bare tilgjengelig på Windows.</value>

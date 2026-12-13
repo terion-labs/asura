@@ -520,10 +520,10 @@
     <value>Εκτέλεση ενέργειας ανάκτησης προγράμματος περιήγησης</value>
   </data>
   <data name="SandboxHelperNotSetUp" xml:space="preserve">
-    <value>Το βοηθητικό πρόγραμμα sandbox του προγράμματος περιήγησης δεν έχει ρυθμιστεί και αυτό το σύστημα δεν επιτρέπει μη προνομιούχους χώρους ονομάτων χρηστών (user namespaces). Ορίστε ως κάτοχο του {path} τον root με δικαιώματα 4755 ή επιτρέψτε τα user namespaces για το Asura· η ενότητα Linux του README περιέχει και τις δύο οδηγίες.</value>
+    <value>Το βοηθητικό πρόγραμμα sandbox του προγράμματος περιήγησης δεν έχει ρυθμιστεί και αυτό το σύστημα δεν επιτρέπει μη προνομιούχα user namespaces. Ορίστε ως κάτοχο του {path} τον root με δικαιώματα 4755 ή επιτρέψτε τα user namespaces για το Asura· η ενότητα Linux του README περιέχει και τις δύο οδηγίες.</value>
   </data>
   <data name="SandboxNoUserNamespaces" xml:space="preserve">
-    <value>Το πρόγραμμα περιήγησης χρειάζεται μη προνομιούχους χώρους ονομάτων χρηστών (user namespaces), τους οποίους αυτό το σύστημα δεν επιτρέπει. Εγκαταστήστε αντ' αυτού το πακέτο .deb ή .rpm ή επιτρέψτε τα user namespaces για το Asura· η ενότητα Linux του README περιέχει και τις δύο οδηγίες.</value>
+    <value>Το πρόγραμμα περιήγησης χρειάζεται μη προνομιούχα user namespaces, τα οποία αυτό το σύστημα δεν επιτρέπει. Εγκαταστήστε αντ' αυτού το πακέτο .deb ή .rpm ή επιτρέψτε τα user namespaces για το Asura· η ενότητα Linux του README περιέχει και τις δύο οδηγίες.</value>
   </data>
   <data name="SandboxRunningAsRoot" xml:space="preserve">
     <value>Το πρόγραμμα περιήγησης δεν μπορεί να εκτελεστεί όσο το Asura εκτελείται ως root. Εκκινήστε το Asura ως κανονικός χρήστης.</value>

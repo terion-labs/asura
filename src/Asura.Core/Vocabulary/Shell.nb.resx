@@ -445,7 +445,7 @@
     <value>Ulagrede endringer i rutenett, panelstørrelser, rekkefølge og minimumsstørrelser går tapt.</value>
   </data>
   <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
-    <value>Forkaste endringer i layout?</value>
+    <value>Forkaste endringer i oppsettet?</value>
   </data>
   <data name="ConfirmDismissErrorAccessibleName" xml:space="preserve">
     <value>Lukk feilmelding</value>
@@ -661,10 +661,10 @@
     <value>Lagre endringer</value>
   </data>
   <data name="ConfirmSaveLayoutHeading" xml:space="preserve">
-    <value>Vil du lagre endringene i layouten «{name}»?</value>
+    <value>Vil du lagre endringene i oppsettet «{name}»?</value>
   </data>
   <data name="ConfirmSaveNewLayoutHeading" xml:space="preserve">
-    <value>Vil du lagre endringene i den nye layouten?</value>
+    <value>Vil du lagre endringene i det nye oppsettet?</value>
   </data>
   <data name="ConfirmSaveNewWorkspaceHeading" xml:space="preserve">
     <value>Vil du lagre endringene i det nye arbeidsområdet?</value>
@@ -868,10 +868,10 @@
     <value>Asura fant ikke {item} som bruker dette elementet. Prøv igjen. Hvis det fortsetter å skje, må du starte Asura på nytt.</value>
   </data>
   <data name="DefinitionGraphScreenLayoutMissing" xml:space="preserve">
-    <value>{item} bruker en layout som ikke finnes lenger. Velg en annen layout.</value>
+    <value>{item} bruker et oppsett som ikke finnes lenger. Velg et annet oppsett.</value>
   </data>
   <data name="DefinitionGraphTabLayoutMissing" xml:space="preserve">
-    <value>Fanen «{tab}» i {workspace} bruker en layout som ikke finnes lenger. Velg en annen layout.</value>
+    <value>Fanen «{tab}» i {workspace} bruker et oppsett som ikke finnes lenger. Velg et annet oppsett.</value>
   </data>
   <data name="DefinitionGraphTerminalNeedsKeymap" xml:space="preserve">
     <value>{item} trenger et terminaltastaturoppsett. Velg ett, og lagre på nytt.</value>
@@ -886,7 +886,7 @@
     <value>Denne endringen vil ødelegge {item}, som bruker det. {reason}</value>
   </data>
   <data name="DefinitionImportBadLayout" xml:space="preserve">
-    <value>Den valgte filen inneholder en layout som er for stor eller skadet.</value>
+    <value>Den valgte filen inneholder et oppsett som er for stort eller skadet.</value>
   </data>
   <data name="DefinitionImportBadLocation" xml:space="preserve">
     <value>Asura kan ikke åpne den plasseringen. Velg en annen fil.</value>
@@ -1024,19 +1024,19 @@
     <value>Tastaturoppsettet har en snarvei eller et grunntastaturoppsett denne versjonen av Asura ikke kan bruke.</value>
   </data>
   <data name="DefinitionItemNamed" xml:space="preserve">
-    <value>{kind, select, connection {tilkoblingen «{name}»} layout {layouten «{name}»} screen {skjermen «{name}»} workspace {arbeidsområdet «{name}»} theme {temaet «{name}»} terminalProfile {terminalprofilen «{name}»} keymap {tastaturoppsettet «{name}»} fileProvider {filleverandøren «{name}»} aiProvider {AI-leverandøren «{name}»} mcpServer {MCP-serveren «{name}»} browserProfile {nettleserprofilen «{name}»} kubernetesConnection {Kubernetes-tilkoblingen «{name}»} databaseConnection {databasetilkoblingen «{name}»} quickTerminal {Hurtigterminal-innstillingen «{name}»} route {ruten «{name}»} networkSettings {nettverksinnstillingen «{name}»} other {elementet «{name}»}}</value>
+    <value>{kind, select, connection {tilkoblingen «{name}»} layout {oppsettet «{name}»} screen {skjermen «{name}»} workspace {arbeidsområdet «{name}»} theme {temaet «{name}»} terminalProfile {terminalprofilen «{name}»} keymap {tastaturoppsettet «{name}»} fileProvider {filleverandøren «{name}»} aiProvider {AI-leverandøren «{name}»} mcpServer {MCP-serveren «{name}»} browserProfile {nettleserprofilen «{name}»} kubernetesConnection {Kubernetes-tilkoblingen «{name}»} databaseConnection {databasetilkoblingen «{name}»} quickTerminal {Hurtigterminal-innstillingen «{name}»} route {ruten «{name}»} networkSettings {nettverksinnstillingen «{name}»} other {elementet «{name}»}}</value>
   </data>
   <data name="DefinitionItemNamedAtStart" xml:space="preserve">
-    <value>{kind, select, connection {Tilkoblingen «{name}»} layout {Layouten «{name}»} screen {Skjermen «{name}»} workspace {Arbeidsområdet «{name}»} theme {Temaet «{name}»} terminalProfile {Terminalprofilen «{name}»} keymap {Tastaturoppsettet «{name}»} fileProvider {Filleverandøren «{name}»} aiProvider {AI-leverandøren «{name}»} mcpServer {MCP-serveren «{name}»} browserProfile {Nettleserprofilen «{name}»} kubernetesConnection {Kubernetes-tilkoblingen «{name}»} databaseConnection {Databasetilkoblingen «{name}»} quickTerminal {Hurtigterminal-innstillingen «{name}»} route {Ruten «{name}»} networkSettings {Nettverksinnstillingen «{name}»} other {Elementet «{name}»}}</value>
+    <value>{kind, select, connection {Tilkoblingen «{name}»} layout {Oppsettet «{name}»} screen {Skjermen «{name}»} workspace {Arbeidsområdet «{name}»} theme {Temaet «{name}»} terminalProfile {Terminalprofilen «{name}»} keymap {Tastaturoppsettet «{name}»} fileProvider {Filleverandøren «{name}»} aiProvider {AI-leverandøren «{name}»} mcpServer {MCP-serveren «{name}»} browserProfile {Nettleserprofilen «{name}»} kubernetesConnection {Kubernetes-tilkoblingen «{name}»} databaseConnection {Databasetilkoblingen «{name}»} quickTerminal {Hurtigterminal-innstillingen «{name}»} route {Ruten «{name}»} networkSettings {Nettverksinnstillingen «{name}»} other {Elementet «{name}»}}</value>
   </data>
   <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
     <value>Denne versjonen av Asura kan ikke lese ett av elementene. Oppdater Asura, og prøv igjen.</value>
   </data>
   <data name="DefinitionItemNoun" xml:space="preserve">
-    <value>{kind, select, connection {tilkobling} layout {layout} screen {skjerm} workspace {arbeidsområde} theme {tema} terminalProfile {terminalprofil} keymap {tastaturoppsett} fileProvider {filleverandør} aiProvider {AI-leverandør} mcpServer {MCP-server} browserProfile {nettleserprofil} kubernetesConnection {Kubernetes-tilkobling} databaseConnection {databasetilkobling} quickTerminal {Hurtigterminal-innstilling} route {rute} networkSettings {nettverksinnstilling} other {element}}</value>
+    <value>{kind, select, connection {tilkobling} layout {oppsett} screen {skjerm} workspace {arbeidsområde} theme {tema} terminalProfile {terminalprofil} keymap {tastaturoppsett} fileProvider {filleverandør} aiProvider {AI-leverandør} mcpServer {MCP-server} browserProfile {nettleserprofil} kubernetesConnection {Kubernetes-tilkobling} databaseConnection {databasetilkobling} quickTerminal {Hurtigterminal-innstilling} route {rute} networkSettings {nettverksinnstilling} other {element}}</value>
   </data>
   <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
-    <value>Skjermen bruker en layout, et panel eller en tilkobling som ikke er tilgjengelig.</value>
+    <value>Skjermen bruker et oppsett, et panel eller en tilkobling som ikke er tilgjengelig.</value>
   </data>
   <data name="DefinitionItemSettingsConflict" xml:space="preserve">
     <value>Noen av innstillingene passer ikke sammen. Kontroller dem, og lagre på nytt.</value>
@@ -1045,7 +1045,7 @@
     <value>Terminalprofilen trenger et tastaturoppsett. Velg ett, og lagre på nytt.</value>
   </data>
   <data name="DefinitionItemThis" xml:space="preserve">
-    <value>{kind, select, connection {Denne tilkoblingen} layout {Denne layouten} screen {Denne skjermen} workspace {Dette arbeidsområdet} theme {Dette temaet} terminalProfile {Denne terminalprofilen} keymap {Dette tastaturoppsettet} fileProvider {Denne filleverandøren} aiProvider {Denne AI-leverandøren} mcpServer {Denne MCP-serveren} browserProfile {Denne nettleserprofilen} kubernetesConnection {Denne Kubernetes-tilkoblingen} databaseConnection {Denne databasetilkoblingen} quickTerminal {Denne Hurtigterminal-innstillingen} route {Denne ruten} networkSettings {Denne nettverksinnstillingen} other {Dette elementet}}</value>
+    <value>{kind, select, connection {Denne tilkoblingen} layout {Dette oppsettet} screen {Denne skjermen} workspace {Dette arbeidsområdet} theme {Dette temaet} terminalProfile {Denne terminalprofilen} keymap {Dette tastaturoppsettet} fileProvider {Denne filleverandøren} aiProvider {Denne AI-leverandøren} mcpServer {Denne MCP-serveren} browserProfile {Denne nettleserprofilen} kubernetesConnection {Denne Kubernetes-tilkoblingen} databaseConnection {Denne databasetilkoblingen} quickTerminal {Denne Hurtigterminal-innstillingen} route {Denne ruten} networkSettings {Denne nettverksinnstillingen} other {Dette elementet}}</value>
   </data>
   <data name="DefinitionItemTooLarge" xml:space="preserve">
     <value>Et element er for stort til å importeres eller eksporteres.</value>
@@ -1054,10 +1054,10 @@
     <value>Det bruker en innstilling denne versjonen av Asura ikke gjenkjenner.</value>
   </data>
   <data name="DefinitionItemWithArticle" xml:space="preserve">
-    <value>{kind, select, connection {en tilkobling} layout {en layout} screen {en skjerm} workspace {et arbeidsområde} theme {et tema} terminalProfile {en terminalprofil} keymap {et tastaturoppsett} fileProvider {en filleverandør} aiProvider {en AI-leverandør} mcpServer {en MCP-server} browserProfile {en nettleserprofil} kubernetesConnection {en Kubernetes-tilkobling} databaseConnection {en databasetilkobling} quickTerminal {en Hurtigterminal-innstilling} route {en rute} networkSettings {en nettverksinnstilling} other {et element}}</value>
+    <value>{kind, select, connection {en tilkobling} layout {et oppsett} screen {en skjerm} workspace {et arbeidsområde} theme {et tema} terminalProfile {en terminalprofil} keymap {et tastaturoppsett} fileProvider {en filleverandør} aiProvider {en AI-leverandør} mcpServer {en MCP-server} browserProfile {en nettleserprofil} kubernetesConnection {en Kubernetes-tilkobling} databaseConnection {en databasetilkobling} quickTerminal {en Hurtigterminal-innstilling} route {en rute} networkSettings {en nettverksinnstilling} other {et element}}</value>
   </data>
   <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
-    <value>{kind, select, connection {En tilkobling} layout {En layout} screen {En skjerm} workspace {Et arbeidsområde} theme {Et tema} terminalProfile {En terminalprofil} keymap {Et tastaturoppsett} fileProvider {En filleverandør} aiProvider {En AI-leverandør} mcpServer {En MCP-server} browserProfile {En nettleserprofil} kubernetesConnection {En Kubernetes-tilkobling} databaseConnection {En databasetilkobling} quickTerminal {En Hurtigterminal-innstilling} route {En rute} networkSettings {En nettverksinnstilling} other {Et element}}</value>
+    <value>{kind, select, connection {En tilkobling} layout {Et oppsett} screen {En skjerm} workspace {Et arbeidsområde} theme {Et tema} terminalProfile {En terminalprofil} keymap {Et tastaturoppsett} fileProvider {En filleverandør} aiProvider {En AI-leverandør} mcpServer {En MCP-server} browserProfile {En nettleserprofil} kubernetesConnection {En Kubernetes-tilkobling} databaseConnection {En databasetilkobling} quickTerminal {En Hurtigterminal-innstilling} route {En rute} networkSettings {En nettverksinnstilling} other {Et element}}</value>
   </data>
   <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
     <value>YOLO-modus gjelder bare for én enkelt kjøring og kan ikke lagres i en agentpolicy.</value>
@@ -1169,7 +1169,7 @@ Kjører automatisk:
     <value>Kjører automatisk: {command}</value>
   </data>
   <data name="DefinitionReviewScreenCopyDetails" xml:space="preserve">
-    <value>Denne importerte oppføringen bruker en egen kopi av den lagrede skjermen, frakoblet fremtidige oppdateringer av den opprinnelige skjermen. Kopien beholder sin skjermspesifikke agentpolicy og layout, men de enhetslokale databaseøktene krever ny tilkobling; den opprinnelige lagrede skjermen er uendret.</value>
+    <value>Denne importerte oppføringen bruker en egen kopi av den lagrede skjermen, frakoblet fremtidige oppdateringer av den opprinnelige skjermen. Kopien beholder sin skjermspesifikke agentpolicy og sitt oppsett, men de enhetslokale databaseøktene krever ny tilkobling; den opprinnelige lagrede skjermen er uendret.</value>
   </data>
   <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
     <value>Denne importerte oppføringen blir et arbeidsområdelokalt øyeblikksbilde, frakoblet fremtidige oppdateringer av den koblede lagrede skjermen. De enhetslokale databaseøktene krever ny tilkobling; den opprinnelige lagrede skjermen er uendret.</value>
@@ -1211,19 +1211,19 @@ Kjører automatisk:
     <value>Lagrede avhengighetsmetadata er skadet.</value>
   </data>
   <data name="DefinitionStoreGraphSaveCanceled" xml:space="preserve">
-    <value>Lagringen av layouten og tilhørende elementer ble avbrutt og rullet tilbake.</value>
+    <value>Lagringen av oppsettet og tilhørende elementer ble avbrutt og rullet tilbake.</value>
   </data>
   <data name="DefinitionStoreItemDamaged" xml:space="preserve">
     <value>Et lagret element er skadet og kan ikke leses.</value>
   </data>
   <data name="DefinitionStoreLayoutSaveCanceled" xml:space="preserve">
-    <value>Lagringen av layouten ble avbrutt og rullet tilbake.</value>
+    <value>Lagringen av oppsettet ble avbrutt og rullet tilbake.</value>
   </data>
   <data name="DefinitionStoreLayoutSaveFailed" xml:space="preserve">
-    <value>Asura kunne ikke lagre layouten. Prøv igjen.</value>
+    <value>Asura kunne ikke lagre oppsettet. Prøv igjen.</value>
   </data>
   <data name="DefinitionStoreLayoutUnwritable" xml:space="preserve">
-    <value>Denne versjonen av Asura kan ikke lagre denne layouten.</value>
+    <value>Denne versjonen av Asura kan ikke lagre dette oppsettet.</value>
   </data>
   <data name="DefinitionStoreLoadCanceled" xml:space="preserve">
     <value>Innlastingen ble avbrutt.</value>
@@ -1241,7 +1241,7 @@ Kjører automatisk:
     <value>Asura kunne ikke lagre endringen. Åpne den på nytt og prøv igjen.</value>
   </data>
   <data name="DefinitionStoreScreenUnwritable" xml:space="preserve">
-    <value>Denne versjonen av Asura kan ikke lagre én av skjermene som bruker denne layouten.</value>
+    <value>Denne versjonen av Asura kan ikke lagre én av skjermene som bruker dette oppsettet.</value>
   </data>
   <data name="DefinitionStoreUnsupportedKind" xml:space="preserve">
     <value>Asura kan ikke lagre denne typen element.</value>
@@ -1310,13 +1310,13 @@ Kjører automatisk:
     <value>Rediger lagret skjerm</value>
   </data>
   <data name="EditorTitleLayout" xml:space="preserve">
-    <value>Layout</value>
+    <value>Oppsett</value>
   </data>
   <data name="EditorTitleLayoutDesigner" xml:space="preserve">
-    <value>Layoutdesigner</value>
+    <value>Oppsettdesigner</value>
   </data>
   <data name="EditorTitleNewLayout" xml:space="preserve">
-    <value>Ny layout</value>
+    <value>Nytt oppsett</value>
   </data>
   <data name="EditorTitleNewWorkspace" xml:space="preserve">
     <value>Nytt arbeidsområde</value>
@@ -1724,7 +1724,7 @@ Kjører automatisk:
     <value>Beskytt det lokale hvelvet</value>
   </data>
   <data name="LockEnrollPrompt" xml:space="preserve">
-    <value>Asura fikk ikke kontakt med {store}. Velg en passfrase på minst {length, number} tegn for å kryptere påloggingsinformasjonen i dette arbeidsområdet. Hvis du mister den, kan den ikke gjenopprettes.</value>
+    <value>Asura fikk ikke kontakt med {store}. Velg en passfrase på minst {length, number} tegn for å kryptere legitimasjonen i dette arbeidsområdet. Hvis du mister den, kan den ikke gjenopprettes.</value>
   </data>
   <data name="LockHeading" xml:space="preserve">
     <value>Asura er låst</value>
@@ -2033,7 +2033,7 @@ Kjører automatisk:
     <value>Standard lokalt skall</value>
   </data>
   <data name="MainDefinitionBundleIntro" xml:space="preserve">
-    <value>Eksporter inkluderer lagrede innstillinger, men ikke påloggingsinformasjon eller terminalinnhold.</value>
+    <value>Eksporter inkluderer lagrede innstillinger, men ikke legitimasjon eller terminalinnhold.</value>
   </data>
   <data name="MainDockerContainerDetail" xml:space="preserve">
     <value>Container {container}</value>
@@ -2135,7 +2135,7 @@ Kjører automatisk:
     <value>Lokalt system</value>
   </data>
   <data name="MainMcpAddMissingCredentials" xml:space="preserve">
-    <value>{count, plural, one {Legg til den manglende påloggingsopplysningen.} other {Legg til # manglende påloggingsopplysninger.}}</value>
+    <value>{count, plural, one {Legg til den manglende legitimasjonen.} other {Legg til # manglende legitimasjoner.}}</value>
   </data>
   <data name="MainMcpChangedBeforeTest" xml:space="preserve">
     <value>MCP-serveren ble endret før testen kunne starte.</value>
@@ -2150,7 +2150,7 @@ Kjører automatisk:
     <value>En tidligere MCP-prosess kjører kanskje fortsatt. Start Asura på nytt før du prøver igjen.</value>
   </data>
   <data name="MainMcpCredentialMissing" xml:space="preserve">
-    <value>Påloggingsopplysning mangler</value>
+    <value>Legitimasjon mangler</value>
   </data>
   <data name="MainMcpDegraded" xml:space="preserve">
     <value>Redusert</value>

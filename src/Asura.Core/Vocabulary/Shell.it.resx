@@ -418,7 +418,7 @@
     <value>Conferma eliminazione</value>
   </data>
   <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
-    <value>Eliminare il provider AI?</value>
+    <value>Eliminare il provider IA?</value>
   </data>
   <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
     <value>Eliminare il profilo browser?</value>
@@ -721,7 +721,7 @@
     <value>Scartare le modifiche al database?</value>
   </data>
   <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
-    <value>Il provider AI importato è stato disabilitato e la relativa associazione alla chiave API o OAuth è stata scollegata. Verifica endpoint, modello, funzionalità e autenticazione nelle Impostazioni prima di abilitarlo.</value>
+    <value>Il provider IA importato è stato disabilitato e la relativa associazione alla chiave API o OAuth è stata scollegata. Verifica endpoint, modello, capacità e autenticazione nelle Impostazioni prima di abilitarlo.</value>
   </data>
   <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
     <value>La rete dell’applicazione importata è stata disabilitata. Verifica la connessione selezionata e le credenziali nelle Impostazioni prima di abilitarla.</value>
@@ -826,16 +826,16 @@
     <value>Asura non ha potuto scrivere il file di esportazione. Verifica di poter salvare in quella cartella, poi riprova.</value>
   </data>
   <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
-    <value>Le impostazioni dell’agente per {item} usano un provider AI che non esiste più. Scegli un altro provider AI, poi salva di nuovo.</value>
+    <value>Le impostazioni dell’agente per {item} usano un provider IA che non esiste più. Scegli un altro provider IA, poi salva di nuovo.</value>
   </data>
   <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
-    <value>Le impostazioni dell’agente per {item} usano il provider AI “{provider}”, che è disattivato. Attivalo oppure scegli un altro provider AI.</value>
+    <value>Le impostazioni dell’agente per {item} usano il provider IA “{provider}”, che è disattivato. Attivalo oppure scegli un altro provider IA.</value>
   </data>
   <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
-    <value>Un provider AI salvato è danneggiato e non può essere letto. Rimuovilo in Impostazioni › Provider AI, poi aggiungilo di nuovo.</value>
+    <value>Un provider IA salvato è danneggiato e non può essere letto. Rimuovilo in Impostazioni › Provider IA, poi aggiungilo di nuovo.</value>
   </data>
   <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
-    <value>I provider AI “{first}” e “{second}” occupano la stessa posizione nell’elenco. Spostane uno, poi salva di nuovo.</value>
+    <value>I provider IA “{first}” e “{second}” occupano la stessa posizione nell’elenco. Spostane uno, poi salva di nuovo.</value>
   </data>
   <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
     <value>{item} richiede una connessione SSH, ma utilizza {connection}. Scegli una connessione SSH, poi salva di nuovo.</value>
@@ -934,7 +934,7 @@
     <value>La configurazione è stata importata, ma Asura non ha potuto aggiornare i propri elenchi.</value>
   </data>
   <data name="DefinitionImportReplaceHint" xml:space="preserve">
-    <value>Gli elementi corrispondenti vengono sostituiti tutti insieme. Le importazioni non includono mai valori segreti: le credenziali AI restano non assegnate e i provider AI e i server MCP restano disattivati finché non li esamini.</value>
+    <value>Gli elementi corrispondenti vengono sostituiti tutti insieme. Le importazioni non includono mai valori segreti: le credenziali IA restano non assegnate e i provider IA e i server MCP restano disattivati finché non li esamini.</value>
   </data>
   <data name="DefinitionImportReplaceMatching" xml:space="preserve">
     <value>Sostituisci gli elementi corrispondenti</value>
@@ -952,7 +952,7 @@
     <value>Esamina importazione</value>
   </data>
   <data name="DefinitionImportStopHint" xml:space="preserve">
-    <value>Tutto viene importato in una sola volta e gli elementi che hai già restano invariati. Le credenziali AI restano non assegnate e i provider AI e i server MCP restano disattivati finché non li esamini.</value>
+    <value>Tutto viene importato in una sola volta e gli elementi che hai già restano invariati. Le credenziali IA restano non assegnate e i provider IA e i server MCP restano disattivati finché non li esamini.</value>
   </data>
   <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
     <value>Interrompi in caso di conflitti</value>
@@ -970,7 +970,7 @@
     <value>{reason} Le aree di lavoro importate si apriranno dopo il riavvio di Asura.</value>
   </data>
   <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
-    <value>Provider AI disabilitato per la revisione</value>
+    <value>Provider IA disabilitato per la revisione</value>
   </data>
   <data name="DefinitionIssueBlocking" xml:space="preserve">
     <value>Bloccante</value>
@@ -1024,16 +1024,16 @@
     <value>La mappatura tasti contiene una scorciatoia o una mappatura tasti di base che questa versione di Asura non può utilizzare.</value>
   </data>
   <data name="DefinitionItemNamed" xml:space="preserve">
-    <value>{kind, select, connection {la connessione “{name}”} layout {il layout “{name}”} screen {la schermata “{name}”} workspace {l’area di lavoro “{name}”} theme {il tema “{name}”} terminalProfile {il profilo terminale “{name}”} keymap {la mappatura tasti “{name}”} fileProvider {il provider di file “{name}”} aiProvider {il provider AI “{name}”} mcpServer {il server MCP “{name}”} browserProfile {il profilo browser “{name}”} kubernetesConnection {la connessione Kubernetes “{name}”} databaseConnection {la connessione database “{name}”} quickTerminal {l’impostazione Quick Terminal “{name}”} route {la rotta “{name}”} networkSettings {l’impostazione di rete “{name}”} other {l’elemento “{name}”}}</value>
+    <value>{kind, select, connection {la connessione “{name}”} layout {il layout “{name}”} screen {la schermata “{name}”} workspace {l’area di lavoro “{name}”} theme {il tema “{name}”} terminalProfile {il profilo terminale “{name}”} keymap {la mappatura tasti “{name}”} fileProvider {il provider di file “{name}”} aiProvider {il provider IA “{name}”} mcpServer {il server MCP “{name}”} browserProfile {il profilo browser “{name}”} kubernetesConnection {la connessione Kubernetes “{name}”} databaseConnection {la connessione database “{name}”} quickTerminal {l’impostazione Quick Terminal “{name}”} route {la rotta “{name}”} networkSettings {l’impostazione di rete “{name}”} other {l’elemento “{name}”}}</value>
   </data>
   <data name="DefinitionItemNamedAtStart" xml:space="preserve">
-    <value>{kind, select, connection {La connessione “{name}”} layout {Il layout “{name}”} screen {La schermata “{name}”} workspace {L’area di lavoro “{name}”} theme {Il tema “{name}”} terminalProfile {Il profilo terminale “{name}”} keymap {La mappatura tasti “{name}”} fileProvider {Il provider di file “{name}”} aiProvider {Il provider AI “{name}”} mcpServer {Il server MCP “{name}”} browserProfile {Il profilo browser “{name}”} kubernetesConnection {La connessione Kubernetes “{name}”} databaseConnection {La connessione database “{name}”} quickTerminal {L’impostazione Quick Terminal “{name}”} route {La rotta “{name}”} networkSettings {L’impostazione di rete “{name}”} other {L’elemento “{name}”}}</value>
+    <value>{kind, select, connection {La connessione “{name}”} layout {Il layout “{name}”} screen {La schermata “{name}”} workspace {L’area di lavoro “{name}”} theme {Il tema “{name}”} terminalProfile {Il profilo terminale “{name}”} keymap {La mappatura tasti “{name}”} fileProvider {Il provider di file “{name}”} aiProvider {Il provider IA “{name}”} mcpServer {Il server MCP “{name}”} browserProfile {Il profilo browser “{name}”} kubernetesConnection {La connessione Kubernetes “{name}”} databaseConnection {La connessione database “{name}”} quickTerminal {L’impostazione Quick Terminal “{name}”} route {La rotta “{name}”} networkSettings {L’impostazione di rete “{name}”} other {L’elemento “{name}”}}</value>
   </data>
   <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
     <value>Questa versione di Asura non può leggere uno degli elementi. Aggiorna Asura, poi riprova.</value>
   </data>
   <data name="DefinitionItemNoun" xml:space="preserve">
-    <value>{kind, select, connection {connessione} layout {layout} screen {schermata} workspace {area di lavoro} theme {tema} terminalProfile {profilo terminale} keymap {mappatura tasti} fileProvider {provider di file} aiProvider {provider AI} mcpServer {server MCP} browserProfile {profilo browser} kubernetesConnection {connessione Kubernetes} databaseConnection {connessione database} quickTerminal {impostazione Quick Terminal} route {rotta} networkSettings {impostazione di rete} other {elemento}}</value>
+    <value>{kind, select, connection {connessione} layout {layout} screen {schermata} workspace {area di lavoro} theme {tema} terminalProfile {profilo terminale} keymap {mappatura tasti} fileProvider {provider di file} aiProvider {provider IA} mcpServer {server MCP} browserProfile {profilo browser} kubernetesConnection {connessione Kubernetes} databaseConnection {connessione database} quickTerminal {impostazione Quick Terminal} route {rotta} networkSettings {impostazione di rete} other {elemento}}</value>
   </data>
   <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
     <value>La schermata utilizza un layout, un pannello o una connessione non disponibile.</value>
@@ -1045,7 +1045,7 @@
     <value>Il profilo terminale richiede una mappatura tasti. Scegline una, poi salva di nuovo.</value>
   </data>
   <data name="DefinitionItemThis" xml:space="preserve">
-    <value>{kind, select, connection {Questa connessione} layout {Questo layout} screen {Questa schermata} workspace {Questa area di lavoro} theme {Questo tema} terminalProfile {Questo profilo terminale} keymap {Questa mappatura tasti} fileProvider {Questo provider di file} aiProvider {Questo provider AI} mcpServer {Questo server MCP} browserProfile {Questo profilo browser} kubernetesConnection {Questa connessione Kubernetes} databaseConnection {Questa connessione database} quickTerminal {Questa impostazione Quick Terminal} route {Questa rotta} networkSettings {Questa impostazione di rete} other {Questo elemento}}</value>
+    <value>{kind, select, connection {Questa connessione} layout {Questo layout} screen {Questa schermata} workspace {Questa area di lavoro} theme {Questo tema} terminalProfile {Questo profilo terminale} keymap {Questa mappatura tasti} fileProvider {Questo provider di file} aiProvider {Questo provider IA} mcpServer {Questo server MCP} browserProfile {Questo profilo browser} kubernetesConnection {Questa connessione Kubernetes} databaseConnection {Questa connessione database} quickTerminal {Questa impostazione Quick Terminal} route {Questa rotta} networkSettings {Questa impostazione di rete} other {Questo elemento}}</value>
   </data>
   <data name="DefinitionItemTooLarge" xml:space="preserve">
     <value>Un elemento è troppo grande per essere importato o esportato.</value>
@@ -1054,10 +1054,10 @@
     <value>Utilizza un’impostazione che questa versione di Asura non riconosce.</value>
   </data>
   <data name="DefinitionItemWithArticle" xml:space="preserve">
-    <value>{kind, select, connection {una connessione} layout {un layout} screen {una schermata} workspace {un’area di lavoro} theme {un tema} terminalProfile {un profilo terminale} keymap {una mappatura tasti} fileProvider {un provider di file} aiProvider {un provider AI} mcpServer {un server MCP} browserProfile {un profilo browser} kubernetesConnection {una connessione Kubernetes} databaseConnection {una connessione database} quickTerminal {un’impostazione Quick Terminal} route {una rotta} networkSettings {un’impostazione di rete} other {un elemento}}</value>
+    <value>{kind, select, connection {una connessione} layout {un layout} screen {una schermata} workspace {un’area di lavoro} theme {un tema} terminalProfile {un profilo terminale} keymap {una mappatura tasti} fileProvider {un provider di file} aiProvider {un provider IA} mcpServer {un server MCP} browserProfile {un profilo browser} kubernetesConnection {una connessione Kubernetes} databaseConnection {una connessione database} quickTerminal {un’impostazione Quick Terminal} route {una rotta} networkSettings {un’impostazione di rete} other {un elemento}}</value>
   </data>
   <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
-    <value>{kind, select, connection {Una connessione} layout {Un layout} screen {Una schermata} workspace {Un’area di lavoro} theme {Un tema} terminalProfile {Un profilo terminale} keymap {Una mappatura tasti} fileProvider {Un provider di file} aiProvider {Un provider AI} mcpServer {Un server MCP} browserProfile {Un profilo browser} kubernetesConnection {Una connessione Kubernetes} databaseConnection {Una connessione database} quickTerminal {Un’impostazione Quick Terminal} route {Una rotta} networkSettings {Un’impostazione di rete} other {Un elemento}}</value>
+    <value>{kind, select, connection {Una connessione} layout {Un layout} screen {Una schermata} workspace {Un’area di lavoro} theme {Un tema} terminalProfile {Un profilo terminale} keymap {Una mappatura tasti} fileProvider {Un provider di file} aiProvider {Un provider IA} mcpServer {Un server MCP} browserProfile {Un profilo browser} kubernetesConnection {Una connessione Kubernetes} databaseConnection {Una connessione database} quickTerminal {Un’impostazione Quick Terminal} route {Una rotta} networkSettings {Un’impostazione di rete} other {Un elemento}}</value>
   </data>
   <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
     <value>La modalità YOLO si applica solo a una singola esecuzione e non può essere salvata nei criteri dell’agente.</value>
@@ -1352,7 +1352,7 @@ Esegue automaticamente:
     <value>Chiudi errore</value>
   </data>
   <data name="FailureAiProviderEditor" xml:space="preserve">
-    <value>Asura non ha potuto aprire o salvare il provider AI. Riprova.</value>
+    <value>Asura non ha potuto aprire o salvare il provider IA. Riprova.</value>
   </data>
   <data name="FailureBrowserNavigation" xml:space="preserve">
     <value>Il browser non ha potuto completare l'operazione in questo momento. Attendi il termine del caricamento della pagina, quindi riprova.</value>
@@ -1826,7 +1826,7 @@ Esegue automaticamente:
     <value>I criteri dell'agente delle schermate salvate aperte qui non possono essere combinati. Chiudi le schede per cui non ti serve l'agente oppure modifica i criteri dell'agente delle relative schermate salvate.</value>
   </data>
   <data name="MainAgentPolicyModelsDiffer" xml:space="preserve">
-    <value>Le schede qui provengono da schermate salvate i cui criteri dell'agente usano provider AI o modelli diversi. Chiudi le schede per cui non ti serve l'agente oppure scegli lo stesso provider e modello per tali schermate salvate.</value>
+    <value>Le schede qui provengono da schermate salvate i cui criteri dell'agente usano provider IA o modelli diversi. Chiudi le schede per cui non ti serve l'agente oppure scegli lo stesso provider e modello per tali schermate salvate.</value>
   </data>
   <data name="MainAgentRunFailedBody" xml:space="preserve">
     <value>L'agente in “{workspace}” si è interrotto con un errore. Apri il pannello dell'agente per vedere cosa non ha funzionato.</value>

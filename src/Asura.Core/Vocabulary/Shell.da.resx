@@ -301,7 +301,7 @@
     <value>Annuller sletning</value>
   </data>
   <data name="ConfirmCancelGitDeleteBranchAccessibleName" xml:space="preserve">
-    <value>Annuller sletning af gren</value>
+    <value>Annuller sletning af branch</value>
   </data>
   <data name="ConfirmCancelGitDiscardAccessibleName" xml:space="preserve">
     <value>Annuller kassering af ændring</value>
@@ -310,13 +310,13 @@
     <value>Annuller drop af stash</value>
   </data>
   <data name="ConfirmCancelGitMergeAccessibleName" xml:space="preserve">
-    <value>Annuller fletning af gren</value>
+    <value>Annuller fletning af branch</value>
   </data>
   <data name="ConfirmCancelGitPushAccessibleName" xml:space="preserve">
-    <value>Annuller push af gren</value>
+    <value>Annuller push af branch</value>
   </data>
   <data name="ConfirmCancelGitRebaseAccessibleName" xml:space="preserve">
-    <value>Annuller rebase af gren</value>
+    <value>Annuller rebase af branch</value>
   </data>
   <data name="ConfirmCancelGitRemoveRemoteAccessibleName" xml:space="preserve">
     <value>Annuller fjernelse af remote</value>
@@ -472,16 +472,16 @@
     <value>Bekræft tvungen lukning</value>
   </data>
   <data name="ConfirmGitDeleteBranchAccessibleName" xml:space="preserve">
-    <value>Bekræft sletning af gren</value>
+    <value>Bekræft sletning af branch</value>
   </data>
   <data name="ConfirmGitDeleteBranchButton" xml:space="preserve">
-    <value>Slet gren</value>
+    <value>Slet branch</value>
   </data>
   <data name="ConfirmGitDeleteBranchDetail" xml:space="preserve">
-    <value>Grenen slettes, selvom den ikke er flettet, så commits, der kun kan nås fra den, efterlades.</value>
+    <value>Branchen slettes, selvom den ikke er flettet, så commits, der kun kan nås fra den, efterlades.</value>
   </data>
   <data name="ConfirmGitDeleteBranchHeading" xml:space="preserve">
-    <value>Slet grenen “{name}”?</value>
+    <value>Slet branchen “{name}”?</value>
   </data>
   <data name="ConfirmGitDeleteBranchNotice" xml:space="preserve">
     <value>Asura kan ikke fortryde denne sletning; en ikke-flettet spids overlever kun i reflog, indtil Git rydder op i den.</value>
@@ -508,13 +508,13 @@
     <value>Asura kan ikke fortryde en droppet stash; dens post overlever kun, indtil Git rydder op i den.</value>
   </data>
   <data name="ConfirmGitMergeAccessibleName" xml:space="preserve">
-    <value>Bekræft fletning af gren</value>
+    <value>Bekræft fletning af branch</value>
   </data>
   <data name="ConfirmGitMergeButton" xml:space="preserve">
     <value>Flet</value>
   </data>
   <data name="ConfirmGitMergeDetail" xml:space="preserve">
-    <value>Fletningen committer ind i den aktuelle gren og omskriver arbejdstræet.</value>
+    <value>Fletningen committer ind i den aktuelle branch og omskriver arbejdstræet.</value>
   </data>
   <data name="ConfirmGitMergeHeading" xml:space="preserve">
     <value>Flet “{source}” ind i “{target}”?</value>
@@ -523,7 +523,7 @@
     <value>Filer med konflikter forbliver i arbejdssættet markeret som konflikter, indtil de er løst og committet.</value>
   </data>
   <data name="ConfirmGitPushAccessibleName" xml:space="preserve">
-    <value>Bekræft push af gren</value>
+    <value>Bekræft push af branch</value>
   </data>
   <data name="ConfirmGitPushButton" xml:space="preserve">
     <value>Push</value>
@@ -535,7 +535,7 @@
     <value>Push “{branch}” til “{remote}”?</value>
   </data>
   <data name="ConfirmGitRebaseAccessibleName" xml:space="preserve">
-    <value>Bekræft rebase af gren</value>
+    <value>Bekræft rebase af branch</value>
   </data>
   <data name="ConfirmGitRebaseButton" xml:space="preserve">
     <value>Rebase</value>
@@ -547,7 +547,7 @@
     <value>Rebase “{current}” på “{onto}”?</value>
   </data>
   <data name="ConfirmGitRebaseNotice" xml:space="preserve">
-    <value>En rebase, der støder på konflikter, afbrydes automatisk og efterlader grenen, som den var.</value>
+    <value>En rebase, der støder på konflikter, afbrydes automatisk og efterlader branchen, som den var.</value>
   </data>
   <data name="ConfirmGitRemoveRemoteAccessibleName" xml:space="preserve">
     <value>Bekræft fjernelse af remote</value>
@@ -556,7 +556,7 @@
     <value>Fjern remote</value>
   </data>
   <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
-    <value>Remoten og dens remote-tracking-grene fjernes fra dette repository.</value>
+    <value>Remoten og dens remote-tracking-branches fjernes fra dette repository.</value>
   </data>
   <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
     <value>Fjern remote “{name}”?</value>

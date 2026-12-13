@@ -85,10 +85,10 @@
     <value>Сервер Redis не відповів вчасно. Спробуйте ще раз або звузьте запит.</value>
   </data>
   <data name="CommandTls" xml:space="preserve">
-    <value>Помилка захищеного з’єднання із сервером Redis. Перепідключіться та спробуйте ще раз.</value>
+    <value>Помилка захищеного підключення до сервера Redis. Перепідключіться та спробуйте ще раз.</value>
   </data>
   <data name="CommandUnreachable" xml:space="preserve">
-    <value>З’єднання із сервером Redis втрачено. Перепідключіться та спробуйте ще раз.</value>
+    <value>Підключення до сервера Redis втрачено. Перепідключіться та спробуйте ще раз.</value>
   </data>
   <data name="CommandWrongType" xml:space="preserve">
     <value>Цей ключ тепер містить значення іншого типу. Оновіть ключ і спробуйте ще раз.</value>
@@ -100,19 +100,19 @@
     <value>Підключитися до Redis</value>
   </data>
   <data name="ConnectFailed" xml:space="preserve">
-    <value>Asura не вдалося підключитися до сервера Redis. Перевірте параметри підключення та спробуйте ще раз.</value>
+    <value>Asura не вдалося підключитися до сервера Redis. Перевірте налаштування підключення та спробуйте ще раз.</value>
   </data>
   <data name="ConnectPermission" xml:space="preserve">
     <value>Цьому користувачу Redis заборонено підключатися. Перевірте ім’я користувача або зверніться до адміністратора сервера по доступ.</value>
   </data>
   <data name="ConnectRefused" xml:space="preserve">
-    <value>Сервер Redis відхилив підключення. Перевірте параметри підключення та спробуйте ще раз.</value>
+    <value>Сервер Redis відхилив підключення. Перевірте налаштування підключення та спробуйте ще раз.</value>
   </data>
   <data name="ConnectTimedOut" xml:space="preserve">
     <value>Сервер Redis не відповів вчасно. Перевірте підключення та спробуйте ще раз.</value>
   </data>
   <data name="ConnectTls" xml:space="preserve">
-    <value>Asura не вдалося налаштувати захищене з’єднання із сервером Redis. Перевірте параметри TLS підключення та спробуйте ще раз.</value>
+    <value>Asura не вдалося встановити захищене підключення до сервера Redis. Перевірте налаштування TLS підключення та спробуйте ще раз.</value>
   </data>
   <data name="ConnectUnreachable" xml:space="preserve">
     <value>Asura не вдалося зв’язатися із сервером Redis. Перевірте, чи він запущений і чи правильно вказано хост і порт, а потім спробуйте ще раз.</value>

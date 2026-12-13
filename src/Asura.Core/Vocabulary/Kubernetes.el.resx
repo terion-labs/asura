@@ -1030,7 +1030,7 @@
     <value>Διαθέσιμα replicas</value>
   </data>
   <data name="PropertyClusterIP" xml:space="preserve">
-    <value>Cluster IP</value>
+    <value>IP συμπλέγματος</value>
   </data>
   <data name="PropertyContainerRuntime" xml:space="preserve">
     <value>Container runtime</value>
@@ -1243,10 +1243,10 @@
     <value>CSI Nodes</value>
   </data>
   <data name="ResourceTypeClusterRoleBindings" xml:space="preserve">
-    <value>Cluster Role Bindings</value>
+    <value>Δεσμεύσεις ρόλων συμπλέγματος</value>
   </data>
   <data name="ResourceTypeClusterRoles" xml:space="preserve">
-    <value>Cluster Roles</value>
+    <value>Ρόλοι συμπλέγματος</value>
   </data>
   <data name="ResourceTypeConfigMaps" xml:space="preserve">
     <value>Config Maps</value>
@@ -1438,7 +1438,7 @@
     <value>Ο επιλεγμένος πόρος διαγράφηκε. Το πρόχειρο του manifest σας διατηρήθηκε ώστε να μπορείτε να το αντιγράψετε.</value>
   </data>
   <data name="ServerUnavailableError" xml:space="preserve">
-    <value>Ο διακομιστής API του cluster δεν αποκρίθηκε. Ελέγξτε ότι το cluster εκτελείται και έπειτα ανανεώστε.</value>
+    <value>Ο διακομιστής API του συμπλέγματος δεν αποκρίθηκε. Ελέγξτε ότι το σύμπλεγμα εκτελείται και έπειτα ανανεώστε.</value>
   </data>
   <data name="ServiceForwardChoiceLabel" xml:space="preserve">
     <value>{pod} · Service {servicePort} → Pod {targetPort}</value>
@@ -1540,7 +1540,7 @@
     <value>{resources} σε όλα τα namespaces</value>
   </data>
   <data name="TableStatusCluster" xml:space="preserve">
-    <value>{resources} σε ολόκληρο το cluster</value>
+    <value>{resources} σε ολόκληρο το σύμπλεγμα</value>
   </data>
   <data name="TableStatusInNamespace" xml:space="preserve">
     <value>{resources} στο {namespaceName}</value>
@@ -1552,7 +1552,7 @@
     <value>Taints</value>
   </data>
   <data name="TargetChangedError" xml:space="preserve">
-    <value>Ο πόρος αντικαταστάθηκε στο cluster. Επιλέξτε τον ξανά πριν συνεχίσετε.</value>
+    <value>Ο πόρος αντικαταστάθηκε στο σύμπλεγμα. Επιλέξτε τον ξανά πριν συνεχίσετε.</value>
   </data>
   <data name="TerminalContainerName" xml:space="preserve">
     <value>Container τερματικού pod</value>
@@ -1573,10 +1573,10 @@
     <value>Εμφάνιση ή απόκρυψη πλοηγού</value>
   </data>
   <data name="TooManyRequestsError" xml:space="preserve">
-    <value>Το cluster είναι απασχολημένο και ζήτησε από το Asura να επιβραδύνει. Περιμένετε λίγο και έπειτα ανανεώστε.</value>
+    <value>Το σύμπλεγμα είναι απασχολημένο και ζήτησε από το Asura να επιβραδύνει. Περιμένετε λίγο και έπειτα ανανεώστε.</value>
   </data>
   <data name="UnauthorizedError" xml:space="preserve">
-    <value>Το cluster δεν αποδέχτηκε τα διαπιστευτήρια της σύνδεσης. Συνδεθείτε ξανά με το εργαλείο γραμμής εντολών του cluster εκεί όπου αυτός ο χώρος εργασίας εκτελεί εντολές και έπειτα ανανεώστε.</value>
+    <value>Το σύμπλεγμα δεν αποδέχτηκε τα διαπιστευτήρια της σύνδεσης. Συνδεθείτε ξανά με το εργαλείο γραμμής εντολών του συμπλέγματος εκεί όπου αυτός ο χώρος εργασίας εκτελεί εντολές και έπειτα ανανεώστε.</value>
   </data>
   <data name="UnavailableInEnvironment" xml:space="preserve">
     <value>Το Kubernetes δεν είναι διαθέσιμο σε αυτό το περιβάλλον εκτέλεσης του χώρου εργασίας.</value>
@@ -1588,7 +1588,7 @@
     <value>Uncordon του {node}. Η δοκιμαστική εκτέλεση (dry run) στον διακομιστή πέτυχε.</value>
   </data>
   <data name="UnsupportedError" xml:space="preserve">
-    <value>Αυτό το cluster ή η σύνδεση δεν υποστηρίζει αυτήν την ενέργεια.</value>
+    <value>Αυτό το σύμπλεγμα ή η σύνδεση δεν υποστηρίζει αυτήν την ενέργεια.</value>
   </data>
   <data name="UsageLine" xml:space="preserve">
     <value>CPU {cpu} · Μνήμη {memory}</value>

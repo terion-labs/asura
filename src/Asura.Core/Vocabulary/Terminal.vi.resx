@@ -19,7 +19,7 @@
     <value>{max, plural, other {Chọn từ 1 đến # terminal trong không gian làm việc này.}}</value>
   </data>
   <data name="AgentScopeActivePanel" xml:space="preserve">
-    <value>Khung đang hoạt động</value>
+    <value>Bảng đang hoạt động</value>
   </data>
   <data name="AgentScopeCurrentTab" xml:space="preserve">
     <value>Tab hiện tại</value>
@@ -49,7 +49,7 @@
     <value>{count, plural, other {Đã chọn # terminal. Lựa chọn sẽ bị khóa khi lượt chạy bắt đầu.}}</value>
   </data>
   <data name="AgentWorkingInPanel" xml:space="preserve">
-    <value>AI agent đang hoạt động trong khung này</value>
+    <value>AI agent đang hoạt động trong bảng này</value>
   </data>
   <data name="AnsiBlack" xml:space="preserve">
     <value>Đen</value>
@@ -94,7 +94,7 @@
     <value>Terminal này không thể xóa bộ đệm cuộn.</value>
   </data>
   <data name="CatalogKeymapMissing" xml:space="preserve">
-    <value>Bảng phím tắt terminal đã chọn không còn tồn tại. Hãy chọn bảng phím tắt khác.</value>
+    <value>Bộ phím tắt terminal đã chọn không còn tồn tại. Hãy chọn bộ phím tắt khác.</value>
   </data>
   <data name="ChooseConnectionToStart" xml:space="preserve">
     <value>Chọn một kết nối để khởi chạy terminal.</value>
@@ -220,10 +220,10 @@
     <value>Nhập màu con trỏ bằng sáu chữ số thập lục phân, chẳng hạn như #1E1E2E.</value>
   </data>
   <data name="DismissWithEscape" xml:space="preserve">
-    <value>Ẩn khung bằng phím tắt toàn cục, {closeKey} hoặc Escape.</value>
+    <value>Ẩn bảng bằng phím tắt toàn cục, {closeKey} hoặc Escape.</value>
   </data>
   <data name="DismissWithoutEscape" xml:space="preserve">
-    <value>Ẩn khung bằng phím tắt toàn cục hoặc {closeKey}. Phím Escape sẽ được gửi tới terminal.</value>
+    <value>Ẩn bảng bằng phím tắt toàn cục hoặc {closeKey}. Phím Escape sẽ được gửi tới terminal.</value>
   </data>
   <data name="DisplayActiveWindow" xml:space="preserve">
     <value>Cửa sổ đang hoạt động</value>
@@ -283,7 +283,7 @@
     <value>Ẩn Quick Terminal</value>
   </data>
   <data name="InteractiveTerminalHelp" xml:space="preserve">
-    <value>Đầu vào và đầu ra terminal cho khung đang hoạt động. Các thay đổi trạng thái terminal sẽ được thông báo nhẹ nhàng.</value>
+    <value>Đầu vào và đầu ra terminal cho bảng đang hoạt động. Các thay đổi trạng thái terminal sẽ được thông báo nhẹ nhàng.</value>
   </data>
   <data name="InteractiveTerminalName" xml:space="preserve">
     <value>Terminal tương tác</value>
@@ -430,7 +430,7 @@
     <value>Kích hoạt</value>
   </data>
   <data name="QuickTerminalAnimateDescription" xml:space="preserve">
-    <value>Trượt khung vào và ra thay vì hiển thị ngay lập tức.</value>
+    <value>Trượt bảng vào và ra thay vì hiển thị ngay lập tức.</value>
   </data>
   <data name="QuickTerminalAnimateLabel" xml:space="preserve">
     <value>Tạo hiệu ứng trượt thả xuống</value>
@@ -460,7 +460,7 @@
     <value>Asura không thể kết nối Quick Terminal. Hãy kiểm tra kết nối của nó trong Cài đặt, rồi thử lại.</value>
   </data>
   <data name="QuickTerminalDisplayDescription" xml:space="preserve">
-    <value>Chọn màn hình hiển thị khung và tỷ lệ vùng làm việc mà khung chiếm.</value>
+    <value>Chọn màn hình hiển thị bảng và tỷ lệ vùng làm việc mà bảng chiếm.</value>
   </data>
   <data name="QuickTerminalDisplayHeading" xml:space="preserve">
     <value>Màn hình &amp; kích thước</value>
@@ -472,7 +472,7 @@
     <value>Phím Escape ẩn Quick Terminal</value>
   </data>
   <data name="QuickTerminalEscapeHidesDescription" xml:space="preserve">
-    <value>Đóng khung bằng phím Escape. Khi tắt, phím Escape sẽ được truyền tới chương trình trong terminal, chẳng hạn như vim hoặc less.</value>
+    <value>Đóng bảng bằng phím Escape. Khi tắt, phím Escape sẽ được truyền tới chương trình trong terminal, chẳng hạn như vim hoặc less.</value>
   </data>
   <data name="QuickTerminalGlobalShortcutLabel" xml:space="preserve">
     <value>Phím tắt toàn cục</value>
@@ -484,13 +484,13 @@
     <value>Phần trăm vùng làm việc của màn hình đã chọn.</value>
   </data>
   <data name="QuickTerminalHeightLabel" xml:space="preserve">
-    <value>Chiều cao khung</value>
+    <value>Chiều cao bảng</value>
   </data>
   <data name="QuickTerminalHeightName" xml:space="preserve">
-    <value>Chiều cao khung Quick Terminal</value>
+    <value>Chiều cao bảng Quick Terminal</value>
   </data>
   <data name="QuickTerminalHideOnFocusLossDescription" xml:space="preserve">
-    <value>Ẩn khung khi chuyển tiêu điểm sang ứng dụng khác.</value>
+    <value>Ẩn bảng khi chuyển tiêu điểm sang ứng dụng khác.</value>
   </data>
   <data name="QuickTerminalHideOnFocusLossLabel" xml:space="preserve">
     <value>Ẩn khi mất tiêu điểm</value>
@@ -508,7 +508,7 @@
     <value>Giữ phiên Quick Terminal</value>
   </data>
   <data name="QuickTerminalMotionDescription" xml:space="preserve">
-    <value>Kiểm soát cách khung xuất hiện, ẩn đi và giữ lại phiên terminal.</value>
+    <value>Kiểm soát cách bảng xuất hiện, ẩn đi và giữ lại phiên terminal.</value>
   </data>
   <data name="QuickTerminalMotionHeading" xml:space="preserve">
     <value>Chuyển động &amp; hành vi</value>
@@ -868,7 +868,7 @@
     <value>Terminal không khả dụng.</value>
   </data>
   <data name="TerminalNotResponding" xml:space="preserve">
-    <value>Terminal đã ngừng phản hồi. Hãy đóng khung này và mở terminal mới.</value>
+    <value>Terminal đã ngừng phản hồi. Hãy đóng bảng này và mở terminal mới.</value>
   </data>
   <data name="TerminalPanelTitle" xml:space="preserve">
     <value>Terminal</value>
@@ -898,7 +898,7 @@
     <value>Zsh</value>
   </data>
   <data name="TerminalStartFailedClose" xml:space="preserve">
-    <value>Terminal không thể khởi động. Hãy đóng khung này và mở terminal mới.</value>
+    <value>Terminal không thể khởi động. Hãy đóng bảng này và mở terminal mới.</value>
   </data>
   <data name="TextColorInvalid" xml:space="preserve">
     <value>Nhập màu văn bản bằng sáu chữ số thập lục phân, chẳng hạn như #1E1E2E.</value>
@@ -907,7 +907,7 @@
     <value>Chưa thể thay đổi cỡ chữ cho đến khi terminal sẵn sàng.</value>
   </data>
   <data name="ToggleAgentPanel" xml:space="preserve">
-    <value>Hiện hoặc ẩn khung agent</value>
+    <value>Hiện hoặc ẩn bảng agent</value>
   </data>
   <data name="UnpinAgentPanel" xml:space="preserve">
     <value>Bỏ ghim — thả nổi phía trên Quick Terminal</value>

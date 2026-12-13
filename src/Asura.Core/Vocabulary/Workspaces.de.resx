@@ -169,10 +169,10 @@
     <value>Wählen Sie vor dem Speichern einen Arbeitsbereich zum Bearbeiten aus.</value>
   </data>
   <data name="CloseBeforeIsolationChange" xml:space="preserve">
-    <value>Schließen Sie diesen Arbeitsbereich, bevor Sie Isolierung oder Host-Mounts ändern.</value>
+    <value>Schließen Sie diesen Arbeitsbereich, bevor Sie Isolation oder Host-Mounts ändern.</value>
   </data>
   <data name="CloseBeforeIsolationChangeDetail" xml:space="preserve">
-    <value>Schließen Sie diesen Arbeitsbereich, bevor Sie Isolierung oder Host-Mounts ändern. Bereits laufende Prozesse können nicht in die neuen Isolierungseinstellungen verschoben werden.</value>
+    <value>Schließen Sie diesen Arbeitsbereich, bevor Sie Isolation oder Host-Mounts ändern. Bereits laufende Prozesse können nicht in die neuen Isolationseinstellungen verschoben werden.</value>
   </data>
   <data name="CommandClearScreen" xml:space="preserve">
     <value>Bildschirminhalt löschen</value>
@@ -691,7 +691,7 @@
     <value>Wählen Sie oben einen Tab aus, um seinen Namen, sein Ziel und seine Panels festzulegen.</value>
   </data>
   <data name="EditorNoTabs" xml:space="preserve">
-    <value>Dieser Arbeitsbereich öffnet leer. Fügen Sie unten eine Verbindung oder eine Ansicht hinzu.</value>
+    <value>Dieser Arbeitsbereich öffnet leer. Fügen Sie unten eine Verbindung oder einen Bildschirm hinzu.</value>
   </data>
   <data name="EditorOfferRouteAccessibleName" xml:space="preserve">
     <value>{name} in diesem Arbeitsbereich anbieten</value>
@@ -721,10 +721,10 @@
     <value>Dieser Arbeitsbereich hat eigene Netzwerkeinstellungen</value>
   </data>
   <data name="EditorOwnScreenDescription" xml:space="preserve">
-    <value>Diese Ansicht gehört zu diesem Arbeitsbereich. Sie wird nirgendwo sonst geöffnet.</value>
+    <value>Dieser Bildschirm gehört zu diesem Arbeitsbereich. Er wird nirgendwo sonst geöffnet.</value>
   </data>
   <data name="EditorOwnScreenHeading" xml:space="preserve">
-    <value>Arbeitsbereichseigene Ansicht</value>
+    <value>Arbeitsbereichseigener Bildschirm</value>
   </data>
   <data name="EditorPanelIncomplete" xml:space="preserve">
     <value>Wählen Sie vor dem Speichern einen verfügbaren Slot und legen Sie fest, was das Panel öffnet.</value>
@@ -799,13 +799,13 @@
     <value>Gespeicherter Bildschirm des Arbeitsbereich-Eintrags</value>
   </data>
   <data name="EditorSavedScreenHint" xml:space="preserve">
-    <value>Die verknüpfte Ansicht bleibt wiederverwendbar; künftige Änderungen an der Ansicht werden beim Öffnen dieses Arbeitsbereichs übernommen.</value>
+    <value>Der verknüpfte Bildschirm bleibt wiederverwendbar; künftige Änderungen am Bildschirm werden beim Öffnen dieses Arbeitsbereichs übernommen.</value>
   </data>
   <data name="EditorSavedScreenLabel" xml:space="preserve">
     <value>Gespeicherter Bildschirm</value>
   </data>
   <data name="EditorScreenNameLabel" xml:space="preserve">
-    <value>Name der Ansicht</value>
+    <value>Name des Bildschirms</value>
   </data>
   <data name="EditorSectionsName" xml:space="preserve">
     <value>Arbeitsbereichseinstellungen</value>
@@ -847,7 +847,7 @@
     <value>Optionale Bezeichnung, nur in diesem Arbeitsbereich verwendet</value>
   </data>
   <data name="EditorTabsDescription" xml:space="preserve">
-    <value>Jeder Tab öffnet eine gespeicherte Verbindung oder Ansicht oder eine, die nur für diesen Arbeitsbereich erstellt wurde. Sie werden in dieser Reihenfolge geöffnet.</value>
+    <value>Jeder Tab öffnet eine gespeicherte Verbindung, einen gespeicherten Bildschirm oder einen Eintrag, der nur für diesen Arbeitsbereich erstellt wurde. Sie werden in dieser Reihenfolge geöffnet.</value>
   </data>
   <data name="EditorTabsListName" xml:space="preserve">
     <value>Arbeitsbereichs-Tabs</value>
@@ -910,7 +910,7 @@
     <value>Fehlende Verbindung</value>
   </data>
   <data name="EntryMissingReference" xml:space="preserve">
-    <value>„{name}“ verwendet eine Ansicht oder ein Layout, das nicht mehr existiert. Wählen Sie eine andere Option oder entfernen Sie den Eintrag.</value>
+    <value>„{name}“ verwendet einen Bildschirm oder ein Layout, das nicht mehr existiert. Wählen Sie eine andere Option oder entfernen Sie den Eintrag.</value>
   </data>
   <data name="EntryMissingScreen" xml:space="preserve">
     <value>Fehlender gespeicherter Bildschirm</value>
@@ -2638,7 +2638,7 @@
     <value>Verbindung für {panel}</value>
   </data>
   <data name="ScreenEditorCreateButton" xml:space="preserve">
-    <value>Ansicht erstellen</value>
+    <value>Bildschirm erstellen</value>
   </data>
   <data name="ScreenEditorDeliveryFailureAccessibleName" xml:space="preserve">
     <value>Bei Zustellungsfehler für {panel}</value>
@@ -2662,7 +2662,7 @@
     <value>Dateianbieter für {panel}</value>
   </data>
   <data name="ScreenEditorFooterHint" xml:space="preserve">
-    <value>Änderungen werden beim nächsten Öffnen der Ansicht wirksam. Bereits geöffnete Tabs ändern sich nicht.</value>
+    <value>Änderungen werden beim nächsten Öffnen des Bildschirms wirksam. Bereits geöffnete Tabs ändern sich nicht.</value>
   </data>
   <data name="ScreenEditorLayoutAccessibleName" xml:space="preserve">
     <value>Layout für gespeicherten Bildschirm</value>
@@ -2716,16 +2716,16 @@
     <value>Richtlinienmodell</value>
   </data>
   <data name="ScreenEditorPolicyNote" xml:space="preserve">
-    <value>„Aus“, „Nachfragen“ und „Automatisch“ werden mit dieser Ansicht gespeichert. „Vollzugriff“ kann über den Agenten geändert werden.</value>
+    <value>„Aus“, „Nachfragen“ und „Automatisch“ werden mit diesem Bildschirm gespeichert. „Vollzugriff“ kann über den Agenten geändert werden.</value>
   </data>
   <data name="ScreenEditorProviderProfileAccessibleName" xml:space="preserve">
     <value>Anbieterprofil für die Agent-Richtlinie des gespeicherten Bildschirms</value>
   </data>
   <data name="ScreenEditorSaveButton" xml:space="preserve">
-    <value>Ansicht speichern</value>
+    <value>Bildschirm speichern</value>
   </data>
   <data name="ScreenEditorSaveRefused" xml:space="preserve">
-    <value>Asura konnte die Ansicht nicht speichern. Überprüfen Sie das Layout und die Panels und speichern Sie erneut.</value>
+    <value>Asura konnte den Bildschirm nicht speichern. Überprüfen Sie das Layout und die Panels und speichern Sie erneut.</value>
   </data>
   <data name="ScreenEditorSavedLayoutLabel" xml:space="preserve">
     <value>Gespeichertes Layout</value>
@@ -2764,7 +2764,7 @@
     <value>Dieser gespeicherte Bildschirm existiert nicht mehr.</value>
   </data>
   <data name="ScreenInvalidAgentPolicy" xml:space="preserve">
-    <value>Wählen Sie einen verfügbaren KI-Anbieter und geben Sie ein Modell für den Agenten der Ansicht ein, oder deaktivieren Sie den Agenten.</value>
+    <value>Wählen Sie einen verfügbaren KI-Anbieter und geben Sie ein Modell für den Agenten des Bildschirms ein, oder deaktivieren Sie den Agenten.</value>
   </data>
   <data name="ScreenInvalidBrowserAddress" xml:space="preserve">
     <value>Geben Sie für jedes Browser-Panel eine vollständige HTTP- oder HTTPS-Startadresse ein, oder lassen Sie die Adresse leer.</value>
@@ -2773,13 +2773,13 @@
     <value>Wählen Sie vor dem Speichern ein verfügbares Layout.</value>
   </data>
   <data name="ScreenNameRequired" xml:space="preserve">
-    <value>Geben Sie einen Namen für die Ansicht ein.</value>
+    <value>Geben Sie einen Namen für den Bildschirm ein.</value>
   </data>
   <data name="ScreenNeedsLayout" xml:space="preserve">
     <value>Erstellen Sie ein Layout, bevor Sie einen gespeicherten Bildschirm anlegen.</value>
   </data>
   <data name="ScreenSaveFailed" xml:space="preserve">
-    <value>Asura konnte die Ansicht nicht speichern. Versuchen Sie es erneut.</value>
+    <value>Asura konnte den Bildschirm nicht speichern. Versuchen Sie es erneut.</value>
   </data>
   <data name="ScreenUndoCanceled" xml:space="preserve">
     <value>Das Wiederherstellen von „{name}“ wurde abgebrochen. Versuchen Sie es erneut oder verwerfen Sie diese Rückgängigmachung.</value>
@@ -2788,7 +2788,7 @@
     <value>„{name}“ wurde gelöscht. Laufende Instanzen wurden nicht geändert. Über „Rückgängig“ wird dieser gespeicherte Bildschirm wiederhergestellt.</value>
   </data>
   <data name="ScreenUndoDismissed" xml:space="preserve">
-    <value>Rückgängigmachen des Löschens der gespeicherten Ansicht verworfen.</value>
+    <value>Rückgängigmachen des Löschens des gespeicherten Bildschirms verworfen.</value>
   </data>
   <data name="ScreenUndoFailed" xml:space="preserve">
     <value>Asura konnte „{name}“ nicht wiederherstellen. Versuchen Sie es erneut oder verwerfen Sie diese Rückgängigmachung.</value>
@@ -2806,7 +2806,7 @@
     <value>„{name}“ wird wiederhergestellt…</value>
   </data>
   <data name="ScreenUndoUnavailable" xml:space="preserve">
-    <value>Es liegt kein Löschen einer gespeicherten Ansicht zum Rückgängigmachen vor.</value>
+    <value>Es liegt kein Löschen eines gespeicherten Bildschirms zum Rückgängigmachen vor.</value>
   </data>
   <data name="ScreenValidationAgentPolicy" xml:space="preserve">
     <value>Die Agent-Richtlinie eines gespeicherten Bildschirms muss gültig sein. YOLO gilt nur für den aktuellen Lauf und kann nicht gespeichert werden.</value>
@@ -2830,10 +2830,10 @@
     <value>Nur Kubernetes-Panels können ein Kubernetes-Ziel binden und erfordern ein gültiges Ziel ohne Shell-Verbindung.</value>
   </data>
   <data name="ScreenValidationLayoutMismatch" xml:space="preserve">
-    <value>Das angegebene Layout stimmt nicht mit der Layout-ID der Ansicht überein.</value>
+    <value>Das angegebene Layout stimmt nicht mit der Layout-ID des Bildschirms überein.</value>
   </data>
   <data name="ScreenValidationLayoutRequired" xml:space="preserve">
-    <value>Eine Ansicht erfordert eine Layout-Referenz.</value>
+    <value>Ein Bildschirm erfordert eine Layout-Referenz.</value>
   </data>
   <data name="ScreenValidationNameRequired" xml:space="preserve">
     <value>Ein Ansichtsname ist erforderlich.</value>
@@ -2842,13 +2842,13 @@
     <value>Ein Ansichtspanel erfordert sowohl eine Panel-ID als auch eine Layout-Slot-ID.</value>
   </data>
   <data name="ScreenValidationPanelIdsUnique" xml:space="preserve">
-    <value>Panel-IDs einer Ansicht müssen vorhanden und eindeutig sein.</value>
+    <value>Panel-IDs eines Bildschirms müssen vorhanden und eindeutig sein.</value>
   </data>
   <data name="ScreenValidationPanelKindUnknown" xml:space="preserve">
-    <value>Ein Paneltyp der Ansicht wird nicht erkannt.</value>
+    <value>Ein Paneltyp des Bildschirms wird nicht erkannt.</value>
   </data>
   <data name="ScreenValidationSchemaVersion" xml:space="preserve">
-    <value>Die Schemaversion einer Ansicht muss mindestens eins betragen.</value>
+    <value>Die Schemaversion eines Bildschirms muss mindestens eins betragen.</value>
   </data>
   <data name="ScreenValidationSlotMappedOnce" xml:space="preserve">
     <value>Jeder Layout-Slot darf nur genau einem Ansichtspanel zugeordnet sein.</value>
@@ -3016,7 +3016,7 @@
     <value>Arbeitsbereich ist gültig.</value>
   </data>
   <data name="WorkspaceValidationAgentIsolation" xml:space="preserve">
-    <value>Der KI-Agent kann die Arbeitsbereichsisolierung nur verwenden, wenn der Arbeitsbereich isoliert ist.</value>
+    <value>Der KI-Agent kann die Arbeitsbereichsisolation nur verwenden, wenn der Arbeitsbereich isoliert ist.</value>
   </data>
   <data name="WorkspaceValidationAgentPolicy" xml:space="preserve">
     <value>Die gespeicherte Agent-Richtlinie eines Arbeitsbereichs muss gültig sein. YOLO gilt nur für den aktuellen Lauf und kann nicht gespeichert werden.</value>
@@ -3034,7 +3034,7 @@
     <value>Eine Arbeitsbereichs-ID ist erforderlich.</value>
   </data>
   <data name="WorkspaceValidationIsolationImage" xml:space="preserve">
-    <value>Das Isolierungs-Image des Arbeitsbereichs muss eine gültige OCI-Image-Referenz ohne Leer- oder Steuerzeichen sein.</value>
+    <value>Das Isolations-Image des Arbeitsbereichs muss eine gültige OCI-Image-Referenz ohne Leer- oder Steuerzeichen sein.</value>
   </data>
   <data name="WorkspaceValidationMountCount" xml:space="preserve">
     <value>Ein Arbeitsbereich darf höchstens {count, plural, one {# Host-Mount} other {# Host-Mounts}} haben.</value>

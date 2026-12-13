@@ -910,10 +910,10 @@
     <value>บริบท Kubernetes ที่พบ</value>
   </data>
   <data name="KubernetesDefaultNamespaceFieldName" xml:space="preserve">
-    <value>เนมสเปซเริ่มต้นของ Kubernetes</value>
+    <value>Namespace เริ่มต้นของ Kubernetes</value>
   </data>
   <data name="KubernetesDefaultNamespaceLabel" xml:space="preserve">
-    <value>เนมสเปซเริ่มต้น</value>
+    <value>Namespace เริ่มต้น</value>
   </data>
   <data name="KubernetesReviewConfigurationButton" xml:space="preserve">
     <value>ตรวจสอบการตั้งค่า</value>
@@ -1141,7 +1141,7 @@
     <value>สวิตช์ตัดเครือข่าย VPN ต้องใช้การแยกส่วนพื้นที่ทำงาน โดยจะไม่มีการเปลี่ยนแปลงการกำหนดเส้นทางทั้งเครื่องโฮสต์</value>
   </data>
   <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
-    <value>ผู้ใช้พื้นที่ทำงานไม่สามารถจัดการเนมสเปซเครือข่ายแบบแยกส่วนที่สวิตช์ตัดเครือข่ายต้องการได้</value>
+    <value>ผู้ใช้พื้นที่ทำงานไม่สามารถจัดการ Namespace เครือข่ายแบบแยกส่วนที่สวิตช์ตัดเครือข่ายต้องการได้</value>
   </data>
   <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
     <value>พื้นที่ทำงานแบบแยกส่วนต้องมี iproute2, nftables และ procps เพื่อบังคับใช้สวิตช์ตัดเครือข่าย</value>

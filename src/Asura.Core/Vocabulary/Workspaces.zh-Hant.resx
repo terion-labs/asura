@@ -244,7 +244,7 @@
     <value>預設路由已無法使用。</value>
   </data>
   <data name="DefaultRouteWithKillSwitch" xml:space="preserve">
-    <value>{name}，已開啟斷線保護開關。</value>
+    <value>{name}，已開啟斷網開關。</value>
   </data>
   <data name="DefaultWorkspaceDescription" xml:space="preserve">
     <value>Asura 工作區。</value>
@@ -586,13 +586,13 @@
     <value>隔離</value>
   </data>
   <data name="EditorKillSwitchAccessibleName" xml:space="preserve">
-    <value>工作區斷線保護開關</value>
+    <value>工作區斷網開關</value>
   </data>
   <data name="EditorKillSwitchDescription" xml:space="preserve">
     <value>當路由失敗時封鎖經由該路由的流量，而非改為直連。受隔離的工作區會強制所有程式遵守此規則；其他程式可能會忽略代理伺服器設定。</value>
   </data>
   <data name="EditorKillSwitchLabel" xml:space="preserve">
-    <value>斷線保護開關</value>
+    <value>斷網開關</value>
   </data>
   <data name="EditorKubernetesConnectionLabel" xml:space="preserve">
     <value>Kubernetes 連線</value>

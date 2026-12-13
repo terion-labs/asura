@@ -361,19 +361,19 @@
     <value>Signeringsnøgle tilbagekaldt</value>
   </data>
   <data name="ClientSubmoduleGone" xml:space="preserve">
-    <value>Den valgte sti er ikke længere et registreret submodule.</value>
+    <value>Den valgte sti er ikke længere et registreret undermodul.</value>
   </data>
   <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
-    <value>Git returnerede en ugyldig submodule-indekspost.</value>
+    <value>Git returnerede en ugyldig undermodulindekspost.</value>
   </data>
   <data name="ClientSubmoduleIndexTooLarge" xml:space="preserve">
-    <value>Submodule-indekset overskred sin outputgrænse.</value>
+    <value>Undermodulindekset overskred sin outputgrænse.</value>
   </data>
   <data name="ClientSubmoduleNotInitialized" xml:space="preserve">
-    <value>Initialiser submodulet, før du åbner eller sammenligner dets revisioner.</value>
+    <value>Initialiser undermodulet, før du åbner eller sammenligner dets revisioner.</value>
   </data>
   <data name="ClientSubmoduleReplaced" xml:space="preserve">
-    <value>Submodule-mappen blev erstattet eller er et symbolsk link. Opdater, før du åbner den.</value>
+    <value>Undermodulmappen blev erstattet eller er et symbolsk link. Opdater, før du åbner den.</value>
   </data>
   <data name="ClientTaskAuthenticated" xml:space="preserve">
     <value>Git fuldførte den godkendte handling.</value>
@@ -1674,7 +1674,7 @@ Remote: {remote}</value>
     <value>Tilføj remote…</value>
   </data>
   <data name="PanelAddSubmoduleMenu" xml:space="preserve">
-    <value>Tilføj submodul…</value>
+    <value>Tilføj undermodul…</value>
   </data>
   <data name="PanelAddWorktreeMenu" xml:space="preserve">
     <value>Tilføj worktree…</value>
@@ -1866,7 +1866,7 @@ Remote: {remote}</value>
     <value>Initialiser…</value>
   </data>
   <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
-    <value>Initialiser submoduler…</value>
+    <value>Initialiser undermoduler…</value>
   </data>
   <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
     <value>Interaktiv rebase…</value>
@@ -2031,7 +2031,7 @@ Remote: {remote}</value>
     <value>Remotes</value>
   </data>
   <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
-    <value>Fjern submodul…</value>
+    <value>Fjern undermodul…</value>
   </data>
   <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
     <value>Fjern upstream…</value>
@@ -2181,16 +2181,16 @@ Remote: {remote}</value>
     <value>Åbn et repository</value>
   </data>
   <data name="PanelSubmodulesLabel" xml:space="preserve">
-    <value>Submoduler</value>
+    <value>Undermoduler</value>
   </data>
   <data name="PanelSubmodulesMenu" xml:space="preserve">
-    <value>Submoduler</value>
+    <value>Undermoduler</value>
   </data>
   <data name="PanelSubmodulesName" xml:space="preserve">
-    <value>Submoduler</value>
+    <value>Undermoduler</value>
   </data>
   <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
-    <value>Synkroniser submoduler…</value>
+    <value>Synkroniser undermoduler…</value>
   </data>
   <data name="PanelTagsLabel" xml:space="preserve">
     <value>Tags</value>
@@ -2256,7 +2256,7 @@ Remote: {remote}</value>
     <value>Fjern sporing af mønster…</value>
   </data>
   <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
-    <value>Opdater submoduler…</value>
+    <value>Opdater undermoduler…</value>
   </data>
   <data name="PanelWorktreesLabel" xml:space="preserve">
     <value>Worktrees</value>
@@ -2936,7 +2936,7 @@ Remote: {remote}</value>
     <value>Opdater udtjekning…</value>
   </data>
   <data name="SwitchToNewBranchOption" xml:space="preserve">
-    <value>Skift til den nye gren</value>
+    <value>Skift til den nye branch</value>
   </data>
   <data name="TagCreateCreateTagButton" xml:space="preserve">
     <value>Opret tag</value>
@@ -3011,7 +3011,7 @@ Remote: {remote}</value>
     <value>Fil-blame</value>
   </data>
   <data name="TaskConflictForecastDetail" xml:space="preserve">
-    <value>Kør en prøvefletning uden at flytte grene eller ændre indekset eller arbejdstræet.</value>
+    <value>Kør en prøvefletning uden at flytte branches eller ændre indekset eller arbejdstræet.</value>
   </data>
   <data name="TaskConflictForecastTitle" xml:space="preserve">
     <value>Forhåndsvis flettekonflikter</value>
@@ -3122,28 +3122,28 @@ Remote: {remote}</value>
     <value>Vælg en mappe til “{branch}”</value>
   </data>
   <data name="WorktreeChooseFolderTitle" xml:space="preserve">
-    <value>Vælg en mappe til arbejdstræet</value>
+    <value>Vælg en mappe til worktreet</value>
   </data>
   <data name="WorktreeField" xml:space="preserve">
-    <value>Arbejdstræ</value>
+    <value>Worktree</value>
   </data>
   <data name="WorktreeFormTitle" xml:space="preserve">
-    <value>{action, select, Lock {Lås arbejdstræ} Unlock {Lås arbejdstræ op} other {Fjern arbejdstræ}}</value>
+    <value>{action, select, Lock {Lås worktree} Unlock {Lås worktree op} other {Fjern worktree}}</value>
   </data>
   <data name="WorktreeLockAction" xml:space="preserve">
     <value>Lås</value>
   </data>
   <data name="WorktreeLockDetail" xml:space="preserve">
-    <value>Et låst arbejdstræ forbliver registreret, selvom dets mappe ligger på et drev, der ikke er tilsluttet.</value>
+    <value>Et låst worktree forbliver registreret, selvom dets mappe ligger på et drev, der ikke er tilsluttet.</value>
   </data>
   <data name="WorktreePathField" xml:space="preserve">
-    <value>Sti til arbejdstræ</value>
+    <value>Sti til worktree</value>
   </data>
   <data name="WorktreeRemoveAction" xml:space="preserve">
-    <value>Fjern arbejdstræ</value>
+    <value>Fjern worktree</value>
   </data>
   <data name="WorktreeRemoveDetail" xml:space="preserve">
-    <value>Git fjerner kun rene arbejdstræer. Arbejdstræer med lokale ændringer eller en lås fjernes ikke.</value>
+    <value>Git fjerner kun rene worktrees. Worktrees med lokale ændringer eller en lås fjernes ikke.</value>
   </data>
   <data name="WorktreeRemoveVerb" xml:space="preserve">
     <value>Fjern</value>

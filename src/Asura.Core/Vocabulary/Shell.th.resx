@@ -301,7 +301,7 @@
     <value>ยกเลิกการลบ</value>
   </data>
   <data name="ConfirmCancelGitDeleteBranchAccessibleName" xml:space="preserve">
-    <value>ยกเลิกการลบบรานช์</value>
+    <value>ยกเลิกการลบแบรนช์</value>
   </data>
   <data name="ConfirmCancelGitDiscardAccessibleName" xml:space="preserve">
     <value>ยกเลิกการละทิ้งการเปลี่ยนแปลง</value>
@@ -310,13 +310,13 @@
     <value>ยกเลิกการทิ้งสแตช</value>
   </data>
   <data name="ConfirmCancelGitMergeAccessibleName" xml:space="preserve">
-    <value>ยกเลิกการ Merge บรานช์</value>
+    <value>ยกเลิกการ Merge แบรนช์</value>
   </data>
   <data name="ConfirmCancelGitPushAccessibleName" xml:space="preserve">
-    <value>ยกเลิกการ Push บรานช์</value>
+    <value>ยกเลิกการ Push แบรนช์</value>
   </data>
   <data name="ConfirmCancelGitRebaseAccessibleName" xml:space="preserve">
-    <value>ยกเลิกการ Rebase บรานช์</value>
+    <value>ยกเลิกการ Rebase แบรนช์</value>
   </data>
   <data name="ConfirmCancelGitRemoveRemoteAccessibleName" xml:space="preserve">
     <value>ยกเลิกการลบรีโมต</value>
@@ -472,16 +472,16 @@
     <value>ยืนยันการบังคับปิด</value>
   </data>
   <data name="ConfirmGitDeleteBranchAccessibleName" xml:space="preserve">
-    <value>ยืนยันการลบบรานช์</value>
+    <value>ยืนยันการลบแบรนช์</value>
   </data>
   <data name="ConfirmGitDeleteBranchButton" xml:space="preserve">
-    <value>ลบบรานช์</value>
+    <value>ลบแบรนช์</value>
   </data>
   <data name="ConfirmGitDeleteBranchDetail" xml:space="preserve">
-    <value>บรานช์จะถูกลบแม้จะยังไม่ได้ Merge ดังนั้นคอมมิตที่เข้าถึงได้จากบรานช์นี้เท่านั้นจะถูกทิ้งไว้ข้างหลัง</value>
+    <value>แบรนช์จะถูกลบแม้จะยังไม่ได้ Merge ดังนั้นคอมมิตที่เข้าถึงได้จากแบรนช์นี้เท่านั้นจะถูกทิ้งไว้ข้างหลัง</value>
   </data>
   <data name="ConfirmGitDeleteBranchHeading" xml:space="preserve">
-    <value>ลบบรานช์ “{name}” หรือไม่</value>
+    <value>ลบแบรนช์ “{name}” หรือไม่</value>
   </data>
   <data name="ConfirmGitDeleteBranchNotice" xml:space="preserve">
     <value>Asura ไม่สามารถเลิกทำการลบนี้ได้ ปลายบรานช์ที่ยังไม่ได้ Merge จะคงอยู่เฉพาะใน reflog จนกว่า Git จะล้างออก</value>
@@ -508,13 +508,13 @@
     <value>Asura ไม่สามารถเลิกทำการทิ้งสแตชได้ บันทึกของมันจะคงอยู่จนกว่า Git จะล้างออกเท่านั้น</value>
   </data>
   <data name="ConfirmGitMergeAccessibleName" xml:space="preserve">
-    <value>ยืนยันการ Merge บรานช์</value>
+    <value>ยืนยันการ Merge แบรนช์</value>
   </data>
   <data name="ConfirmGitMergeButton" xml:space="preserve">
     <value>Merge</value>
   </data>
   <data name="ConfirmGitMergeDetail" xml:space="preserve">
-    <value>การ Merge จะคอมมิตเข้าสู่บรานช์ปัจจุบันและเขียนทับ working tree ใหม่</value>
+    <value>การ Merge จะคอมมิตเข้าสู่แบรนช์ปัจจุบันและเขียนทับ working tree ใหม่</value>
   </data>
   <data name="ConfirmGitMergeHeading" xml:space="preserve">
     <value>Merge “{source}” เข้ากับ “{target}” หรือไม่</value>
@@ -523,19 +523,19 @@
     <value>ไฟล์ที่ขัดแย้งกันจะยังคงอยู่ในชุดการทำงานโดยถูกทำเครื่องหมายว่าขัดแย้ง จนกว่าจะได้รับการแก้ไขและคอมมิต</value>
   </data>
   <data name="ConfirmGitPushAccessibleName" xml:space="preserve">
-    <value>ยืนยันการ Push บรานช์</value>
+    <value>ยืนยันการ Push แบรนช์</value>
   </data>
   <data name="ConfirmGitPushButton" xml:space="preserve">
     <value>Push</value>
   </data>
   <data name="ConfirmGitPushDetail" xml:space="preserve">
-    <value>คอมมิตภายในเครื่องของบรานช์จะถูกอัปโหลดไปยังรีโมต และ remote-tracking ref ของบรานช์จะเลื่อนตามไปด้วย</value>
+    <value>คอมมิตภายในเครื่องของแบรนช์จะถูกอัปโหลดไปยังรีโมต และ remote-tracking ref ของแบรนช์จะเลื่อนตามไปด้วย</value>
   </data>
   <data name="ConfirmGitPushHeading" xml:space="preserve">
     <value>Push “{branch}” ไปยัง “{remote}” หรือไม่</value>
   </data>
   <data name="ConfirmGitRebaseAccessibleName" xml:space="preserve">
-    <value>ยืนยันการ Rebase บรานช์</value>
+    <value>ยืนยันการ Rebase แบรนช์</value>
   </data>
   <data name="ConfirmGitRebaseButton" xml:space="preserve">
     <value>Rebase</value>
@@ -547,7 +547,7 @@
     <value>Rebase “{current}” บน “{onto}” หรือไม่</value>
   </data>
   <data name="ConfirmGitRebaseNotice" xml:space="preserve">
-    <value>หากการ Rebase พบความขัดแย้ง ระบบจะยกเลิกโดยอัตโนมัติ และปล่อยให้บรานช์คงเดิม</value>
+    <value>หากการ Rebase พบความขัดแย้ง ระบบจะยกเลิกโดยอัตโนมัติ และปล่อยให้แบรนช์คงเดิม</value>
   </data>
   <data name="ConfirmGitRemoveRemoteAccessibleName" xml:space="preserve">
     <value>ยืนยันการลบรีโมต</value>
@@ -2665,7 +2665,7 @@
     <value>เรียกดูไฟล์ที่นี่หรือบนการเชื่อมต่อที่บันทึกไว้</value>
   </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
-    <value>Stage, commit และเรียกดูประวัติ</value>
+    <value>Stage, คอมมิต และเรียกดูประวัติ</value>
   </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>ทรัพยากรคลัสเตอร์ manifest และล็อกของ pod</value>

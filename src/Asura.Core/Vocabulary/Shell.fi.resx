@@ -322,7 +322,7 @@
     <value>Peruuta etävaraston poisto</value>
   </data>
   <data name="ConfirmCancelGitTrustAccessibleName" xml:space="preserve">
-    <value>Peruuta repositorioon luottaminen</value>
+    <value>Peruuta arkistoon luottaminen</value>
   </data>
   <data name="ConfirmCancelHistoryClearAccessibleName" xml:space="preserve">
     <value>Peruuta historian tyhjennys</value>
@@ -556,7 +556,7 @@
     <value>Poista etävarasto</value>
   </data>
   <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
-    <value>Etävarasto ja sen etäseurantahaarat poistetaan tästä repositoriosta.</value>
+    <value>Etävarasto ja sen etäseurantahaarat poistetaan tästä arkistosta.</value>
   </data>
   <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
     <value>Poistetaanko etävarasto ”{name}”?</value>
@@ -565,19 +565,19 @@
     <value>Mitään itse etäpalvelimella ei muuteta; etävaraston lisääminen uudelleen palauttaa sen.</value>
   </data>
   <data name="ConfirmGitTrustAccessibleName" xml:space="preserve">
-    <value>Vahvista repositorioon luottaminen</value>
+    <value>Vahvista arkistoon luottaminen</value>
   </data>
   <data name="ConfirmGitTrustButton" xml:space="preserve">
-    <value>Luota repositorioon</value>
+    <value>Luota arkistoon</value>
   </data>
   <data name="ConfirmGitTrustDetail" xml:space="preserve">
     <value>”{path}” kuuluu eri käyttäjälle kuin jolla tämä yhteys kirjautuu sisään, joten Git kieltäytyy avaamasta sitä. Asura suorittaa komennon git config --global --add safe.directory {path} kyseisellä koneella sisäänkirjautuneelle käyttäjälle.</value>
   </data>
   <data name="ConfirmGitTrustHeading" xml:space="preserve">
-    <value>Luotetaanko tähän repositorioon?</value>
+    <value>Luotetaanko tähän arkistoon?</value>
   </data>
   <data name="ConfirmGitTrustNotice" xml:space="preserve">
-    <value>Tämän jälkeen Git luottaa repositorion paikallisiin asetuksiin. Luota vain hallitsemiisi repositorioihin.</value>
+    <value>Tämän jälkeen Git luottaa arkiston paikallisiin asetuksiin. Luota vain hallitsemiisi arkistoihin.</value>
   </data>
   <data name="ConfirmHistoryClearAccessibleName" xml:space="preserve">
     <value>Vahvista historian tyhjennys</value>
@@ -2096,7 +2096,7 @@ Suorittaa automaattisesti:
     <value>Git-tuki ei ole käytettävissä tässä koontiversiossa.</value>
   </data>
   <data name="MainInvalidStartupLocation" xml:space="preserve">
-    <value>Tällä paneelilla on virheellinen aloitussijainti. Korjaa tallennettu näkymä sijainnilla, jota sen tiedostotarjoaja tukee.</value>
+    <value>Tällä paneelilla on virheellinen aloitussijainti. Korjaa tallennettu näkymä sijainnilla, jota sen tiedostontarjoaja tukee.</value>
   </data>
   <data name="MainInvalidStartupUrl" xml:space="preserve">
     <value>Tällä paneelilla on virheellinen aloitus-URL. Korjaa tallennettu näkymä täydellisellä HTTP- tai HTTPS-osoitteella.</value>
@@ -2519,10 +2519,10 @@ Suorittaa automaattisesti:
     <value>Avaa ”{name}” paneelissa</value>
   </data>
   <data name="OpenFolderAsNotRepository" xml:space="preserve">
-    <value>Ei Git-repositoriossa</value>
+    <value>Ei Git-arkistossa</value>
   </data>
   <data name="OpenFolderAsRepositoryAt" xml:space="preserve">
-    <value>Repositorio polussa {path}</value>
+    <value>Arkisto polussa {path}</value>
   </data>
   <data name="OpenFolderAsTerminalDescription" xml:space="preserve">
     <value>Komentotulkki tässä kansiossa</value>
@@ -2540,7 +2540,7 @@ Suorittaa automaattisesti:
     <value>Avaa työtila ennen kansion avaamista.</value>
   </data>
   <data name="OpenFolderNotRepository" xml:space="preserve">
-    <value>{path} ei ole Git-repositoriossa.</value>
+    <value>{path} ei ole Git-arkistossa.</value>
   </data>
   <data name="PaletteCloseName" xml:space="preserve">
     <value>Sulje komentopaletti</value>
@@ -2744,7 +2744,7 @@ Suorittaa automaattisesti:
     <value>Tyhjennä tilannevedos</value>
   </data>
   <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
-    <value>{count, plural, one {# tilannevedos yhdestä aiemmasta suorituskerrasta poistetaan pysyvästi.} other {# tilannevedosta yhdestä aiemmasta suorituskerrasta poistetaan pysyvästi.}}</value>
+    <value>{count, plural, one {# tilannevedos yhdestä aiemmasta ajosta poistetaan pysyvästi.} other {# tilannevedosta yhdestä aiemmasta ajosta poistetaan pysyvästi.}}</value>
   </data>
   <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
     <value>Tyhjennetäänkö tämä palautustilannevedos?</value>
@@ -2759,25 +2759,25 @@ Suorittaa automaattisesti:
     <value>Tyhjennetään {subject, select, run {tallennettua palautusta} other {tallennettuja palautustietoja}}…</value>
   </data>
   <data name="RecoveryDescription" xml:space="preserve">
-    <value>Tarkastele aiempien suorituskertojen palautustilannevedoksia.</value>
+    <value>Tarkastele aiempien ajojen palautustilannevedoksia.</value>
   </data>
   <data name="RecoveryEmptyBody" xml:space="preserve">
-    <value>Tämän suorituskerran oma tilannevedos on suojattu, joten sitä ei näytetä luettelossa.</value>
+    <value>Tämän ajon oma tilannevedos on suojattu, joten sitä ei näytetä luettelossa.</value>
   </data>
   <data name="RecoveryEmptyHeading" xml:space="preserve">
     <value>Ei tilannevedoksia aiemmilta suorituskerroilta</value>
   </data>
   <data name="RecoveryFootnote" xml:space="preserve">
-    <value>Asura säilyttää nämä, jotta työsi voidaan avata uudelleen kaatumisen jälkeen. Tämän suorituskerran omaa tilannevedosta ei näytetä luettelossa.</value>
+    <value>Asura säilyttää nämä, jotta työsi voidaan avata uudelleen kaatumisen jälkeen. Tämän ajon omaa tilannevedosta ei näytetä luettelossa.</value>
   </data>
   <data name="RecoveryHeading" xml:space="preserve">
     <value>Kaatumisen palautustiedot</value>
   </data>
   <data name="RecoveryInventory" xml:space="preserve">
-    <value>{snapshots, plural, one {# tilannevedos} other {# tilannevedosta}} {runs, plural, one {# aiemmalta suorituskerralta} other {# aiemmalta suorituskerralta}}.</value>
+    <value>{snapshots, plural, one {# tilannevedos} other {# tilannevedosta}} {runs, plural, one {# aiemmasta ajosta} other {# aiemmasta ajosta}}.</value>
   </data>
   <data name="RecoveryInventoryPartial" xml:space="preserve">
-    <value>Näytetään {snapshots, plural, one {# tilannevedos} other {# tilannevedosta}} {runs, plural, one {# uusimmalta aiemmalta suorituskerralta} other {# uusimmalta aiemmalta suorituskerralta}}. Myös vanhempia palautuskertoja on tallennettu.</value>
+    <value>Näytetään {snapshots, plural, one {# tilannevedos} other {# tilannevedosta}} {runs, plural, one {# uusimmasta aiemmasta ajosta} other {# uusimmasta aiemmasta ajosta}}. Myös vanhempia palautusajoja on tallennettu.</value>
   </data>
   <data name="RecoveryLoadFailed" xml:space="preserve">
     <value>Asura ei voinut ladata kaatumisen palautustietojen yksityiskohtia. Yritä uudelleen.</value>
@@ -2789,7 +2789,7 @@ Suorittaa automaattisesti:
     <value>Palautustilannevedoksia ei voitu ladata</value>
   </data>
   <data name="RecoveryLoadingBody" xml:space="preserve">
-    <value>Tämän suorituskerran oma tilannevedos pysyy suojattuna aiempien latautuessa.</value>
+    <value>Tämän ajon oma tilannevedos pysyy suojattuna aiempien latautuessa.</value>
   </data>
   <data name="RecoveryLoadingHeading" xml:space="preserve">
     <value>Ladataan palautustilannevedoksia…</value>
@@ -2801,7 +2801,7 @@ Suorittaa automaattisesti:
     <value>Kaatumisen palautustietojen metatiedot eivät ole käytettävissä. Palautustietoja ei muutettu.</value>
   </data>
   <data name="RecoveryNoData" xml:space="preserve">
-    <value>Ei tallennettuja kaatumisen palautustietoja aiemmilta suorituskerroilta.</value>
+    <value>Ei tallennettuja kaatumisen palautustietoja aiemmista ajoista.</value>
   </data>
   <data name="RecoveryOperationCanceled" xml:space="preserve">
     <value>Palautustietotoiminto peruutettiin.</value>

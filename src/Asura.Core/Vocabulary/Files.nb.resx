@@ -106,7 +106,7 @@
     <value>Last opp en fil fra denne maskinen</value>
   </data>
   <data name="AdapterLoaded" xml:space="preserve">
-    <value>Adapter lastet inn; påloggingsinformasjon hentes først når leverandøren brukes.</value>
+    <value>Adapter lastet inn; legitimasjon hentes først når leverandøren brukes.</value>
   </data>
   <data name="AddProviderFirst" xml:space="preserve">
     <value>Legg til en filleverandørprofil før du åpner Filer-panelet.</value>
@@ -178,7 +178,7 @@
     <value>Velg SSH-tilkoblingen som SFTP skal bruke.</value>
   </data>
   <data name="ChooseSmbCredential" xml:space="preserve">
-    <value>Velg den lagrede påloggingsinformasjonen som inneholder SMB-passordet.</value>
+    <value>Velg den lagrede legitimasjonen som inneholder SMB-passordet.</value>
   </data>
   <data name="ChooseTransferSource" xml:space="preserve">
     <value>Velg en fil eller mappe før du oppretter en overføring.</value>
@@ -652,10 +652,10 @@
     <value>Kunne ikke opprette FTP-mappen.</value>
   </data>
   <data name="FtpSessionCredentialEncoding" xml:space="preserve">
-    <value>FTP-påloggingsinformasjonen er ikke kompatibel med den konfigurerte kodingen for kontrollkanalen.</value>
+    <value>FTP-legitimasjonen er ikke kompatibel med den konfigurerte kodingen for kontrollkanalen.</value>
   </data>
   <data name="FtpSessionCredentialUnresolved" xml:space="preserve">
-    <value>Kunne ikke løse FTP-påloggingsinformasjonen.</value>
+    <value>Kunne ikke løse FTP-legitimasjonen.</value>
   </data>
   <data name="FtpSessionHandshakeFailed" xml:space="preserve">
     <value>FTPS-håndtrykket mislyktes.</value>
@@ -1198,7 +1198,7 @@
     <value>Leverandøren mislyktes uventet under lesing av elementmetadata.</value>
   </data>
   <data name="MissingCredential" xml:space="preserve">
-    <value>Manglende påloggingsinformasjon</value>
+    <value>Manglende legitimasjon</value>
   </data>
   <data name="MissingReference" xml:space="preserve">
     <value>Mangler · {reference}</value>
@@ -1270,7 +1270,7 @@
     <value>Filsøket ga ingen resultater</value>
   </data>
   <data name="NoStoredCredential" xml:space="preserve">
-    <value>Ingen lagret påloggingsinformasjon</value>
+    <value>Ingen lagret legitimasjon</value>
   </data>
   <data name="OnlyRegularItemsTransfer" xml:space="preserve">
     <value>Bare vanlige filer og mapper kan overføres.</value>
@@ -1498,10 +1498,10 @@
     <value>Denne tilkoblingen beskriver ikke hvem som kan lese eller endre filene.</value>
   </data>
   <data name="ProviderConfigCredentialEncoding" xml:space="preserve">
-    <value>Leverandørens påloggingsinformasjon må inneholde gyldig UTF-8-tekst.</value>
+    <value>Leverandørens legitimasjon må inneholde gyldig UTF-8-tekst.</value>
   </data>
   <data name="ProviderConfigCredentialReadFailed" xml:space="preserve">
-    <value>Asura kunne ikke lese leverandørens påloggingsinformasjon fra {store}. Kontroller at den er låst opp, og prøv igjen.</value>
+    <value>Asura kunne ikke lese leverandørens legitimasjon fra {store}. Kontroller at den er låst opp, og prøv igjen.</value>
   </data>
   <data name="ProviderConfigFtpDataMode" xml:space="preserve">
     <value>FTP-datatilkoblingsmodusen er ugyldig.</value>
@@ -1516,10 +1516,10 @@
     <value>Roten for den lokale leverandøren må være en absolutt bane.</value>
   </data>
   <data name="ProviderConfigS3CredentialMissing" xml:space="preserve">
-    <value>S3-påloggingsinformasjonen mangler ''{property}''.</value>
+    <value>S3-legitimasjonen mangler ''{property}''.</value>
   </data>
   <data name="ProviderConfigS3CredentialShape" xml:space="preserve">
-    <value>S3-påloggingsinformasjonen må være et JSON-objekt som inneholder accessKeyId og secretAccessKey.</value>
+    <value>S3-legitimasjonen må være et JSON-objekt som inneholder accessKeyId og secretAccessKey.</value>
   </data>
   <data name="ProviderConfigS3PrefixEmptySegment" xml:space="preserve">
     <value>Et innledende S3-prefiks kan ikke inneholde tomme hierarkiske segmenter.</value>
@@ -1537,7 +1537,7 @@
     <value>Leverandøroperasjonen ble avbrutt.</value>
   </data>
   <data name="ProviderDeferredInitFailed" xml:space="preserve">
-    <value>Kunne ikke initialisere leverandøren. Kontroller endepunktet og påloggingsinformasjonen.</value>
+    <value>Kunne ikke initialisere leverandøren. Kontroller endepunktet og legitimasjonen.</value>
   </data>
   <data name="ProviderDeferredUnreachable" xml:space="preserve">
     <value>Kunne ikke initialisere eller nå leverandøren.</value>
@@ -1552,7 +1552,7 @@
     <value>Filleverandøren gjentok et fortsettelsestoken.</value>
   </data>
   <data name="ProviderRuntimeFtpPlaintext" xml:space="preserve">
-    <value>FTP-påloggingsinformasjon og filinnhold overføres uten TLS.</value>
+    <value>FTP-legitimasjon og filinnhold overføres uten TLS.</value>
   </data>
   <data name="ProviderRuntimeIdReserved" xml:space="preserve">
     <value>Profil-ID-en 'builtin.files.home' er reservert for den innebygde Hjem-leverandøren.</value>
@@ -1570,7 +1570,7 @@
     <value>Plasseringens rotmappe finnes ikke. Velg en annen mappe i Innstillinger.</value>
   </data>
   <data name="ProviderRuntimeS3Prefix" xml:space="preserve">
-    <value>S3-rotprefikset velger den opprinnelige plasseringen i utforskeren; tilgang på bucket-nivå styres av policyen for påloggingsinformasjonen.</value>
+    <value>S3-rotprefikset velger den opprinnelige plasseringen i utforskeren; tilgang på bucket-nivå styres av policyen for legitimasjonen.</value>
   </data>
   <data name="ProviderRuntimeSettingsInvalid" xml:space="preserve">
     <value>Noen av innstillingene for denne filplasseringen er ufullstendige eller ugyldige. Kontroller dem, og prøv igjen.</value>
@@ -2107,7 +2107,7 @@
     <value>SFTP-tilkoblingen feilet.</value>
   </data>
   <data name="SftpSessionCredentialUnresolved" xml:space="preserve">
-    <value>Kunne ikke hente SFTP-påloggingsinformasjonen.</value>
+    <value>Kunne ikke hente SFTP-legitimasjonen.</value>
   </data>
   <data name="SftpSessionDenied" xml:space="preserve">
     <value>SFTP-serveren nektet operasjonen.</value>

@@ -643,10 +643,10 @@
     <value>Включить «Запрашивать» для этого запуска</value>
   </data>
   <data name="CapabilityEnableAskHelp" xml:space="preserve">
-    <value>Переключает это разрешение с «Выкл.» на «Запрашивать» на текущий запуск без одобрения каких-либо действий</value>
+    <value>Переключает эту возможность с «Выкл.» на «Запрашивать» на текущий запуск без одобрения каких-либо действий</value>
   </data>
   <data name="CapabilityEnableAskName" xml:space="preserve">
-    <value>Включить режим «Запрашивать» для этого разрешения на текущий запуск</value>
+    <value>Включить режим «Запрашивать» для этой возможности на текущий запуск</value>
   </data>
   <data name="CapabilityGitData" xml:space="preserve">
     <value>Данные Git</value>
@@ -661,7 +661,7 @@
     <value>Отклонить этот запрос</value>
   </data>
   <data name="CapabilityKeepOffName" xml:space="preserve">
-    <value>Оставить это разрешение ИИ-агента в состоянии «Выкл.»</value>
+    <value>Оставить эту возможность ИИ-агента в состоянии «Выкл.»</value>
   </data>
   <data name="CapabilityKubernetesControl" xml:space="preserve">
     <value>Изменения Kubernetes</value>
@@ -700,7 +700,7 @@
     <value>Запрос разрешения</value>
   </data>
   <data name="CapabilityRequestName" xml:space="preserve">
-    <value>Запрос разрешения ИИ-агента · {title} · с «Выкл.» на «Запрашивать» на этот запуск · цель {target} · истекает {time}</value>
+    <value>Запрос возможности ИИ-агента · {title} · с «Выкл.» на «Запрашивать» на этот запуск · цель {target} · истекает {time}</value>
   </data>
   <data name="CapabilityRunCommands" xml:space="preserve">
     <value>Выполнение команд</value>
@@ -2350,7 +2350,7 @@
     <value>Сохранить провайдера</value>
   </data>
   <data name="ProviderSaveRefused" xml:space="preserve">
-    <value>Asura не может сохранить провайдера с этими параметрами. Проверьте каждое значение и повторите попытку.</value>
+    <value>Asura не может сохранить провайдера с этими настройками. Проверьте каждое значение и повторите попытку.</value>
   </data>
   <data name="ProviderSecretKindApiKey" xml:space="preserve">
     <value>Ключ API</value>
@@ -2404,7 +2404,7 @@
     <value>Проверка отменена</value>
   </data>
   <data name="ProviderTestCannotStart" xml:space="preserve">
-    <value>Asura не может проверить провайдера с этими параметрами. Проверьте конечную точку и аутентификацию, затем повторите проверку.</value>
+    <value>Asura не может проверить провайдера с этими настройками. Проверьте конечную точку и аутентификацию, затем повторите проверку.</value>
   </data>
   <data name="ProviderTestDetailInitial" xml:space="preserve">
     <value>При проверке используются сохранённые учётные данные для загрузки списка моделей провайдера.</value>
@@ -3415,7 +3415,7 @@
     <value>Одобрение</value>
   </data>
   <data name="StateCapabilityRequest" xml:space="preserve">
-    <value>Запрос разрешения</value>
+    <value>Запрос возможности</value>
   </data>
   <data name="StateFailed" xml:space="preserve">
     <value>Ошибка</value>

@@ -730,7 +730,7 @@
     <value>Перевірка ключа хоста SSH</value>
   </data>
   <data name="HostKeyTrustRefused" xml:space="preserve">
-    <value>Asura не може довіряти ключу хоста, доки параметри постачальника не будуть заповнені повністю. Перевірте кожне значення й спробуйте ще раз.</value>
+    <value>Asura не може довіряти ключу хоста, доки налаштування постачальника не будуть заповнені повністю. Перевірте кожне значення й спробуйте ще раз.</value>
   </data>
   <data name="HostKeyTrusted" xml:space="preserve">
     <value>Ключ хоста довірений</value>
@@ -781,7 +781,7 @@
     <value>Розташування файлів недоступне</value>
   </data>
   <data name="IssueConfigurationAction" xml:space="preserve">
-    <value>Виберіть розташування файлів або налаштуйте його в «Параметрах».</value>
+    <value>Виберіть розташування файлів або налаштуйте його в «Налаштуваннях».</value>
   </data>
   <data name="IssueConflict" xml:space="preserve">
     <value>Конфлікт файлів</value>
@@ -862,16 +862,16 @@
     <value>Перегляньте сертифікат або ключ хоста підключення, а потім спробуйте ще раз.</value>
   </data>
   <data name="IssueUnexpectedAction" xml:space="preserve">
-    <value>Перевірте підключення в «Параметрах», а потім спробуйте ще раз.</value>
+    <value>Перевірте підключення в «Налаштуваннях», а потім спробуйте ще раз.</value>
   </data>
   <data name="IssueUnexpectedRetryAction" xml:space="preserve">
-    <value>Спробуйте ще раз. Якщо помилка повторюється, перевірте підключення в «Параметрах».</value>
+    <value>Спробуйте ще раз. Якщо помилка повторюється, перевірте підключення в «Налаштуваннях».</value>
   </data>
   <data name="IssueUnknownProfile" xml:space="preserve">
     <value>Розташування файлів не знайдено</value>
   </data>
   <data name="IssueUnknownProfileAction" xml:space="preserve">
-    <value>Виберіть інше розташування файлів або налаштуйте його в «Параметрах».</value>
+    <value>Виберіть інше розташування файлів або налаштуйте його в «Налаштуваннях».</value>
   </data>
   <data name="IssueUnsupported" xml:space="preserve">
     <value>Тут не підтримується</value>
@@ -1495,7 +1495,7 @@
     <value>Лише запис</value>
   </data>
   <data name="ProviderAccessControlUnsupported" xml:space="preserve">
-    <value>Це з’єднання не містить відомостей про те, хто може читати або змінювати його файли.</value>
+    <value>Це підключення не містить відомостей про те, хто може читати або змінювати його файли.</value>
   </data>
   <data name="ProviderConfigCredentialEncoding" xml:space="preserve">
     <value>Облікові дані постачальника мають містити дійсний текст UTF-8.</value>
@@ -1528,7 +1528,7 @@
     <value>Початковий префікс S3 не може починатися з «/»; точні ключі з початковим слешем не є ієрархічними коренями оглядача.</value>
   </data>
   <data name="ProviderConfigSftpConnection" xml:space="preserve">
-    <value>Постачальник SFTP посилається на недоступний профіль з’єднання або профіль, який не є SSH.</value>
+    <value>Постачальник SFTP посилається на недоступний профіль підключення або профіль, який не є SSH.</value>
   </data>
   <data name="ProviderConfigSmbAuthentication" xml:space="preserve">
     <value>Недійсний режим автентифікації SMB.</value>
@@ -1558,7 +1558,7 @@
     <value>Ідентифікатор профілю «builtin.files.home» зарезервовано для вбудованого постачальника Home.</value>
   </data>
   <data name="ProviderRuntimeOpenFailed" xml:space="preserve">
-    <value>Asura не вдалося відкрити це розташування файлів. Перевірте його параметри й спробуйте ще раз.</value>
+    <value>Asura не вдалося відкрити це розташування файлів. Перевірте його налаштування й спробуйте ще раз.</value>
   </data>
   <data name="ProviderRuntimeReloadFailed" xml:space="preserve">
     <value>Asura не вдалося перезавантажити збережені розташування файлів, тому досі використовуються завантажені раніше.</value>
@@ -1573,7 +1573,7 @@
     <value>Кореневий префікс S3 визначає початкове розташування в оглядачі; доступ на рівні бакета регулюється політикою облікових даних.</value>
   </data>
   <data name="ProviderRuntimeSettingsInvalid" xml:space="preserve">
-    <value>Деякі параметри цього розташування файлів не заповнені або недійсні. Перевірте їх і спробуйте ще раз.</value>
+    <value>Деякі налаштування цього розташування файлів не заповнені або недійсні. Перевірте їх і спробуйте ще раз.</value>
   </data>
   <data name="ProviderRuntimeTestCanceled" xml:space="preserve">
     <value>Перевірку скасовано.</value>
@@ -1594,7 +1594,7 @@
     <value>Можна зберегти без перевірки.</value>
   </data>
   <data name="ProviderTestRefused" xml:space="preserve">
-    <value>Asura не може перевірити постачальника файлів із такими параметрами. Перевірте кожне значення й повторіть перевірку.</value>
+    <value>Asura не може перевірити постачальника файлів із такими налаштуваннями. Перевірте кожне значення й повторіть перевірку.</value>
   </data>
   <data name="PutBackByHandAction" xml:space="preserve">
     <value>Скористайтеся командою «Повернути» в Кошику або перемістіть елемент назад вручну.</value>
@@ -1873,7 +1873,7 @@
     <value>{service, select, s3 {Сервіс S3 зайнятий і попросив Asura зачекати.} other {Сервер WebDAV зайнятий і попросив Asura зачекати.}}</value>
   </data>
   <data name="RemoteServiceClosedEarly" xml:space="preserve">
-    <value>{service, select, s3 {З’єднання із сервісом S3 закрилося до завершення передавання.} other {З’єднання із сервером WebDAV закрилося до завершення передавання.}}</value>
+    <value>{service, select, s3 {Підключення до сервісу S3 закрилося до завершення передавання.} other {Підключення до сервера WebDAV закрилося до завершення передавання.}}</value>
   </data>
   <data name="RemoteServiceConflict" xml:space="preserve">
     <value>{service, select, s3 {Сервіс S3 не зміг виконати зміну, оскільки одночасно змінилося щось інше або відсутня батьківська папка.} other {Сервер WebDAV не зміг виконати зміну, оскільки одночасно змінилося щось інше або відсутня батьківська папка.}}</value>
@@ -1885,7 +1885,7 @@
     <value>{service, select, s3 {Сервіс S3 не дозволяє цю дію для цього облікового запису.} other {Сервер WebDAV не дозволяє цю дію для цього облікового запису.}}</value>
   </data>
   <data name="RemoteServiceInterrupted" xml:space="preserve">
-    <value>{service, select, s3 {З’єднання із сервісом S3 перервалося.} other {З’єднання із сервером WebDAV перервалося.}}</value>
+    <value>{service, select, s3 {Підключення до сервісу S3 перервалося.} other {Підключення до сервера WebDAV перервалося.}}</value>
   </data>
   <data name="RemoteServiceItemChanged" xml:space="preserve">
     <value>{service, select, s3 {Елемент змінився в сервісі S3 після останнього читання Asura.} other {Елемент змінився на сервері WebDAV після останнього читання Asura.}}</value>
@@ -2053,7 +2053,7 @@
     <value>Збережений постачальник файлів недоступний</value>
   </data>
   <data name="SavedProviderUnavailableDetail" xml:space="preserve">
-    <value>Постачальник файлів цієї панелі недоступний. Виберіть іншого постачальника файлів для збереженого екрана в Налаштуваннях або перевірте параметри постачальника.</value>
+    <value>Постачальник файлів цієї панелі недоступний. Виберіть іншого постачальника файлів для збереженого екрана в Налаштуваннях або перевірте налаштування постачальника.</value>
   </data>
   <data name="SavedStartupLocationInvalid" xml:space="preserve">
     <value>Збережене початкове розташування недійсне</value>
@@ -2095,7 +2095,7 @@
     <value>Потрібно вказати URI сервісу.</value>
   </data>
   <data name="SftpEndpoint" xml:space="preserve">
-    <value>З’єднання SSH {connection} · {root}</value>
+    <value>Підключення SSH {connection} · {root}</value>
   </data>
   <data name="SftpSessionAdapterFailed" xml:space="preserve">
     <value>Помилка адаптера SFTP.</value>
@@ -2104,7 +2104,7 @@
     <value>Не вдалося автентифікуватися в SFTP.</value>
   </data>
   <data name="SftpSessionConnectionFailed" xml:space="preserve">
-    <value>Помилка з’єднання SFTP.</value>
+    <value>Помилка підключення SFTP.</value>
   </data>
   <data name="SftpSessionCredentialUnresolved" xml:space="preserve">
     <value>Не вдалося отримати облікові дані SFTP.</value>
@@ -2125,10 +2125,10 @@
     <value>Цей елемент є папкою.</value>
   </data>
   <data name="SftpSessionNetworkFailed" xml:space="preserve">
-    <value>Мережеве з’єднання SFTP зазнало збою.</value>
+    <value>Мережеве підключення SFTP зазнало збою.</value>
   </data>
   <data name="SftpSessionNoIdentity" xml:space="preserve">
-    <value>Спільний транспорт з’єднань не має доступної ідентифікації SSH.</value>
+    <value>Спільний транспорт підключень не має доступної ідентифікації SSH.</value>
   </data>
   <data name="SftpSessionNotFolder" xml:space="preserve">
     <value>Цей елемент не є папкою.</value>
@@ -2170,7 +2170,7 @@
     <value>Сервер SMB відхилив автентифікацію.</value>
   </data>
   <data name="SmbSessionCredentialUnavailable" xml:space="preserve">
-    <value>Asura не вдалося отримати дані для входу для цього з’єднання SMB.</value>
+    <value>Asura не вдалося отримати дані для входу для цього підключення SMB.</value>
   </data>
   <data name="SmbSessionExtraBytes" xml:space="preserve">
     <value>Сервер SMB повернув більше байтів, ніж запитувалося.</value>
@@ -2182,7 +2182,7 @@
     <value>Сервер SMB повідомив недійсну довжину запису.</value>
   </data>
   <data name="SmbSessionNetworkFailed" xml:space="preserve">
-    <value>Мережеве з’єднання SMB зазнало збою.</value>
+    <value>Мережеве підключення SMB зазнало збою.</value>
   </data>
   <data name="SmbSessionOpenFailed" xml:space="preserve">
     <value>Адаптеру SMB не вдалося відкрити сеанс.</value>
@@ -2200,7 +2200,7 @@
     <value>Помилка транспорту SMB.</value>
   </data>
   <data name="SmbSessionUnavailable" xml:space="preserve">
-    <value>З’єднання SMB більше недоступне.</value>
+    <value>Підключення SMB більше недоступне.</value>
   </data>
   <data name="SmbSessionUnreachable" xml:space="preserve">
     <value>Asura не вдалося зв’язатися із сервером SMB.</value>
@@ -2254,7 +2254,7 @@
     <value>Системний агент SSH недоступний.</value>
   </data>
   <data name="SshBridgeAuthenticationFailed" xml:space="preserve">
-    <value>Спільному транспорту з’єднань не вдалося автентифікувати це з’єднання SSH.</value>
+    <value>Спільному транспорту підключень не вдалося автентифікувати це підключення SSH.</value>
   </data>
   <data name="SshBridgeHostKeyChanged" xml:space="preserve">
     <value>Ключ хоста сервера SSH змінився.</value>
@@ -2263,10 +2263,10 @@
     <value>Ключ хоста сервера SSH не є довіреним.</value>
   </data>
   <data name="SshBridgeUnavailable" xml:space="preserve">
-    <value>Спільний транспорт з’єднань SSH недоступний.</value>
+    <value>Спільний транспорт підключень SSH недоступний.</value>
   </data>
   <data name="SshBridgeUnreachable" xml:space="preserve">
-    <value>Спільному транспорту з’єднань не вдалося зв’язатися із сервером SSH.</value>
+    <value>Спільному транспорту підключень не вдалося зв’язатися із сервером SSH.</value>
   </data>
   <data name="TestingLocation" xml:space="preserve">
     <value>Перевірка розташування файлів</value>

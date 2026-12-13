@@ -337,7 +337,7 @@
     <value>終了をキャンセル</value>
   </data>
   <data name="ConfirmCancelRecoveryClearAccessibleName" xml:space="preserve">
-    <value>クラッシュリカバリデータの消去をキャンセル</value>
+    <value>クラッシュ復旧データの消去をキャンセル</value>
   </data>
   <data name="ConfirmCancelRecreateEnvironmentAccessibleName" xml:space="preserve">
     <value>ワークスペース環境の再作成をキャンセル</value>
@@ -352,7 +352,7 @@
     <value>現在: {files}、{size}。消去開始時にこのカテゴリにあるすべてのファイルが Asura のストレージフォルダから完全に削除されます。</value>
   </data>
   <data name="ConfirmClearArtifactNotice" xml:space="preserve">
-    <value>保存済みのワークスペース、スクリーン、接続、シークレット、履歴、リカバリスナップショット、ターミナルの内容、システム管理データ、アクティブなセッションは影響を受けません。</value>
+    <value>保存済みのワークスペース、スクリーン、接続、シークレット、履歴、復旧スナップショット、ターミナルの内容、システム管理データ、アクティブなセッションは影響を受けません。</value>
   </data>
   <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
     <value>Asura のアプリ管理キャッシュの消去を確認</value>
@@ -628,19 +628,19 @@
     <value>Asura を終了しますか？</value>
   </data>
   <data name="ConfirmRecoveryClearAccessibleName" xml:space="preserve">
-    <value>クラッシュリカバリデータの消去を確認</value>
+    <value>クラッシュ復旧データの消去を確認</value>
   </data>
   <data name="ConfirmRecoveryClearButton" xml:space="preserve">
-    <value>リカバリデータを消去</value>
+    <value>復旧データを消去</value>
   </data>
   <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
-    <value>以前の実行時のリカバリスナップショットは完全に削除されます。</value>
+    <value>以前の実行時の復旧スナップショットは完全に削除されます。</value>
   </data>
   <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
-    <value>保存済みのクラッシュリカバリデータを消去しますか？</value>
+    <value>保存済みのクラッシュ復旧データを消去しますか？</value>
   </data>
   <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
-    <value>保存済みの接続、スクリーン、ワークスペース、シークレット、セッション履歴、アクティブなセッション、および今回の実行のリカバリスナップショットは影響を受けません。</value>
+    <value>保存済みの接続、スクリーン、ワークスペース、シークレット、セッション履歴、アクティブなセッション、および今回の実行の復旧スナップショットは影響を受けません。</value>
   </data>
   <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
     <value>ワークスペース環境の再作成を確認</value>
@@ -1475,7 +1475,7 @@
     <value>中断された最近のセッションの整合処理がキャンセルされました。</value>
   </data>
   <data name="HistoryReopenAvailable" xml:space="preserve">
-    <value>再オープンすると、現在保存されている状態のワークスペースまたはスクリーンが開きます。履歴には名前と時刻のみが保持され、画面上の内容は保持されません。</value>
+    <value>再オープンすると、現在保存されている状態のワークスペースまたはスクリーンが開きます。履歴には名前と時刻のみが保持され、スクリーン上の内容は保持されません。</value>
   </data>
   <data name="HistoryReopenUnavailable" xml:space="preserve">
     <value>そのセッションの元のワークスペースまたはスクリーンはすでに存在しないか、このコンピューターでは利用できません。詳細は確認用にここに残ります。</value>
@@ -2216,7 +2216,7 @@
     <value>信頼されていない</value>
   </data>
   <data name="MainMonitoredConnectionNotInCatalog" xml:space="preserve">
-    <value>このパネルが監視している接続はカタログに存在しません。現存する接続で保存済み画面を修復するか、パネルから削除してローカルホストを監視してください。</value>
+    <value>このパネルが監視している接続はカタログに存在しません。現存する接続で保存済みスクリーンを修復するか、パネルから削除してローカルホストを監視してください。</value>
   </data>
   <data name="MainNewWorkspace" xml:space="preserve">
     <value>新しいワークスペース</value>
@@ -2291,7 +2291,7 @@
     <value>タブでオブジェクトを開く前に、ワークスペースを開いてください。</value>
   </data>
   <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
-    <value>保存済み画面をタブとして追加する前に、ワークスペースを開いてください。</value>
+    <value>保存済みスクリーンをタブとして追加する前に、ワークスペースを開いてください。</value>
   </data>
   <data name="MainPanelCantSwitchConnection" xml:space="preserve">
     <value>この種類のパネルは接続の切り替えに対応していません。</value>
@@ -2303,7 +2303,7 @@
     <value>そのパネルはすでに閉じられています。</value>
   </data>
   <data name="MainPanelConnectionUnavailable" xml:space="preserve">
-    <value>このパネルは利用できない接続を参照しています。設定で保存済み画面を修復してください。</value>
+    <value>このパネルは利用できない接続を参照しています。設定で保存済みスクリーンを修復してください。</value>
   </data>
   <data name="MainPanelFallbackTitle" xml:space="preserve">
     <value>パネル</value>
@@ -2315,7 +2315,7 @@
     <value>その種類の最近のセッションはここでは再度開けません。</value>
   </data>
   <data name="MainRecentSourceUnavailable" xml:space="preserve">
-    <value>そのセッションの元となったワークスペースまたは画面は、すでに存在しないか、このコンピューターでは利用できません。</value>
+    <value>そのセッションの元となったワークスペースまたはスクリーンは、すでに存在しないか、このコンピューターでは利用できません。</value>
   </data>
   <data name="MainRecoveredBrowserAddressInvalid" xml:space="preserve">
     <value>復元されたブラウザのアドレスが無効です。</value>
@@ -2375,10 +2375,10 @@
     <value>保存済みのデータベース接続はすでに存在しません。</value>
   </data>
   <data name="MainScreenDefaultDescription" xml:space="preserve">
-    <value>再利用可能な画面</value>
+    <value>再利用可能なスクリーン</value>
   </data>
   <data name="MainScreenMissing" xml:space="preserve">
-    <value>その保存済み画面はすでに存在しません。</value>
+    <value>その保存済みスクリーンはすでに存在しません。</value>
   </data>
   <data name="MainScreenMissingLayout" xml:space="preserve">
     <value>レイアウトがありません</value>
@@ -2390,7 +2390,7 @@
     <value>最近のセッション · {kind}</value>
   </data>
   <data name="MainSearchScreenCategory" xml:space="preserve">
-    <value>保存済み画面 · {layout}</value>
+    <value>保存済みスクリーン · {layout}</value>
   </data>
   <data name="MainSelectRunningContainer" xml:space="preserve">
     <value>シェルを開く前に、実行中のコンテナを選択してください。</value>
@@ -2570,7 +2570,7 @@
     <value>コマンドと起動対象を検索</value>
   </data>
   <data name="PaletteSearchWatermark" xml:space="preserve">
-    <value>コマンド、接続、画面、ワークスペース、セッションを検索</value>
+    <value>コマンド、接続、スクリーン、ワークスペース、セッションを検索</value>
   </data>
   <data name="PanelCloseName" xml:space="preserve">
     <value>パネルを閉じる</value>
@@ -3011,13 +3011,13 @@
     <value>その他のワークスペースカラー</value>
   </data>
   <data name="SwatchPickerSampleColorGenericName" xml:space="preserve">
-    <value>画面から色をサンプリング</value>
+    <value>スクリーンから色をサンプリング</value>
   </data>
   <data name="SwatchPickerSampleColorTooltip" xml:space="preserve">
-    <value>画面から色をサンプリング</value>
+    <value>スクリーンから色をサンプリング</value>
   </data>
   <data name="SwatchPickerSampleWorkspaceColorName" xml:space="preserve">
-    <value>画面からワークスペースカラーをサンプリング</value>
+    <value>スクリーンからワークスペースカラーをサンプリング</value>
   </data>
   <data name="TabButtonHelp" xml:space="preserve">
     <value>ドラッグして並べ替え、中クリックで閉じます。コンテキストメニューを開くと、名前の変更、アイコンの変更、移動、閉じる操作ができます。</value>

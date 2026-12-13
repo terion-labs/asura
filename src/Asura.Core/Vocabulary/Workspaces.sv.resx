@@ -73,40 +73,40 @@
     <value>Kopiera den till den här arbetsytan</value>
   </data>
   <data name="AddTabCopyScreenAccessibleName" xml:space="preserve">
-    <value>Kopiera vyn till den här arbetsytan i stället för att länka den</value>
+    <value>Kopiera skärmen till den här arbetsytan i stället för att länka den</value>
   </data>
   <data name="AddTabCopyScreenNote" xml:space="preserve">
-    <value>Om vyn länkas förblir den delad och senare ändringar i den gäller även här. Om den kopieras behåller den här arbetsytan sin egen version.</value>
+    <value>Om skärmen länkas förblir den delad och senare ändringar i den gäller även här. Om den kopieras behåller den här arbetsytan sin egen version.</value>
   </data>
   <data name="AddTabFilter" xml:space="preserve">
-    <value>Filtrera anslutningar och vyer</value>
+    <value>Filtrera anslutningar och skärmar</value>
   </data>
   <data name="AddTabListName" xml:space="preserve">
-    <value>Anslutningar och vyer</value>
+    <value>Anslutningar och skärmar</value>
   </data>
   <data name="AddTabNewScreenName" xml:space="preserve">
-    <value>Ny vy</value>
+    <value>Ny skärm</value>
   </data>
   <data name="AddTabNewScreenRow" xml:space="preserve">
-    <value>Ny vy för den här arbetsytan</value>
+    <value>Ny skärm för den här arbetsytan</value>
   </data>
   <data name="AddTabNewScreenRowDetail" xml:space="preserve">
     <value>Välj en layout och sedan en anslutning för varje panel</value>
   </data>
   <data name="AddTabOwnScreenNote" xml:space="preserve">
-    <value>Den här vyn tillhör arbetsytan. Inget annat öppnar den, och ändringar i den påverkar inget annat.</value>
+    <value>Den här skärmen tillhör arbetsytan. Inget annat öppnar den, och ändringar i den påverkar inget annat.</value>
   </data>
   <data name="AddTabScreenBadge" xml:space="preserve">
-    <value>Vy</value>
+    <value>Skärm</value>
   </data>
   <data name="AddTabScreenLayoutAccessibleName" xml:space="preserve">
-    <value>Layout för den nya vyn</value>
+    <value>Layout för den nya skärmen</value>
   </data>
   <data name="AddTabScreenNameAccessibleName" xml:space="preserve">
-    <value>Namn på den nya vyn</value>
+    <value>Namn på den nya skärmen</value>
   </data>
   <data name="AddTabSubtitle" xml:space="preserve">
-    <value>En flik öppnar en anslutning eller en vy.</value>
+    <value>En flik öppnar en anslutning eller en skärm.</value>
   </data>
   <data name="AddTabTitle" xml:space="preserve">
     <value>Lägg till flik</value>
@@ -151,10 +151,10 @@
     <value>En panel använder en anslutning som inte längre finns. Välj en annan anslutning för den.</value>
   </data>
   <data name="CatalogScreenWouldBreak" xml:space="preserve">
-    <value>Den här ändringen skulle göra att den sparade vyn ”{screen}” slutar fungera. Ändra vyn först och spara sedan layouten igen.</value>
+    <value>Den här ändringen skulle göra att den sparade skärmen ”{screen}” slutar fungera. Ändra skärmen först och spara sedan layouten igen.</value>
   </data>
   <data name="CatalogWorkspaceDependencyMissing" xml:space="preserve">
-    <value>{kind, select, connection {Arbetsytan använder en anslutning som inte längre finns. Välj en annan anslutning eller ta bort den från arbetsytan.} screen {Arbetsytan använder en sparad vy som inte längre finns. Välj en annan sparad vy eller ta bort den från arbetsytan.} layout {Arbetsytan använder en layout som inte längre finns. Välj en annan layout eller ta bort den från arbetsytan.} fileProvider {Arbetsytan använder en filleverantör som inte längre finns. Välj en annan filleverantör eller ta bort den från arbetsytan.} other {Arbetsytan använder något som inte längre finns. Ta bort det från arbetsytan.}}</value>
+    <value>{kind, select, connection {Arbetsytan använder en anslutning som inte längre finns. Välj en annan anslutning eller ta bort den från arbetsytan.} screen {Arbetsytan använder en sparad skärm som inte längre finns. Välj en annan sparad skärm eller ta bort den från arbetsytan.} layout {Arbetsytan använder en layout som inte längre finns. Välj en annan layout eller ta bort den från arbetsytan.} fileProvider {Arbetsytan använder en filleverantör som inte längre finns. Välj en annan filleverantör eller ta bort den från arbetsytan.} other {Arbetsytan använder något som inte längre finns. Ta bort det från arbetsytan.}}</value>
   </data>
   <data name="CatalogWorkspaceGoneNothingAdded" xml:space="preserve">
     <value>Den arbetsytan finns inte längre, så inget kan läggas till i den.</value>
@@ -292,7 +292,7 @@
     <value>Panel</value>
   </data>
   <data name="DesignerPanelsNote" xml:space="preserve">
-    <value>Panelerna i en layout börjar tomma. Välj vad var och en ska öppna när du använder layouten i en vy.</value>
+    <value>Panelerna i en layout börjar tomma. Välj vad var och en ska öppna när du använder layouten i en skärm.</value>
   </data>
   <data name="DesignerRemovePanelAccessibleName" xml:space="preserve">
     <value>Ta bort {panel}</value>
@@ -331,7 +331,7 @@
     <value>Osparad ny layout</value>
   </data>
   <data name="DirtyStatusNewScreen" xml:space="preserve">
-    <value>Osparad ny vy</value>
+    <value>Osparad ny skärm</value>
   </data>
   <data name="DirtyStatusSaving" xml:space="preserve">
     <value>Sparar</value>
@@ -352,7 +352,7 @@
     <value>Kopia av {name}</value>
   </data>
   <data name="DuplicateScreenName" xml:space="preserve">
-    <value>Kopia av sparad vy</value>
+    <value>Kopia av sparad skärm</value>
   </data>
   <data name="EditorAddBrowser" xml:space="preserve">
     <value>Lägg till webbläsare</value>
@@ -403,7 +403,7 @@
     <value>Lägg till flik…</value>
   </data>
   <data name="EditorAddTabHint" xml:space="preserve">
-    <value>En sparad anslutning eller vy, eller en vy som bara tillhör den här arbetsytan.</value>
+    <value>En sparad anslutning eller skärm, eller en skärm som bara tillhör den här arbetsytan.</value>
   </data>
   <data name="EditorAddTerminal" xml:space="preserve">
     <value>Lägg till terminal</value>
@@ -565,7 +565,7 @@
     <value>Systemprompt för arbetsytans agent</value>
   </data>
   <data name="EditorInstructionsDescription" xml:space="preserve">
-    <value>Läggs till för varje flik i den här arbetsytan, om inte en sparad vy har egna instruktioner.</value>
+    <value>Läggs till för varje flik i den här arbetsytan, om inte en sparad skärm har egna instruktioner.</value>
   </data>
   <data name="EditorInstructionsLabel" xml:space="preserve">
     <value>Instruktioner</value>
@@ -691,7 +691,7 @@
     <value>Välj en flik ovan för att ange dess namn, vad den öppnar och dess paneler.</value>
   </data>
   <data name="EditorNoTabs" xml:space="preserve">
-    <value>Den här arbetsytan öppnas tom. Lägg till en anslutning eller en vy nedan.</value>
+    <value>Den här arbetsytan öppnas tom. Lägg till en anslutning eller en skärm nedan.</value>
   </data>
   <data name="EditorOfferRouteAccessibleName" xml:space="preserve">
     <value>Erbjud {name} i den här arbetsytan</value>
@@ -721,10 +721,10 @@
     <value>Den här arbetsytan har egna nätverksinställningar</value>
   </data>
   <data name="EditorOwnScreenDescription" xml:space="preserve">
-    <value>Den här vyn tillhör arbetsytan. Inget annat öppnar den.</value>
+    <value>Den här skärmen tillhör arbetsytan. Inget annat öppnar den.</value>
   </data>
   <data name="EditorOwnScreenHeading" xml:space="preserve">
-    <value>Vy endast för arbetsytan</value>
+    <value>Skärm endast för arbetsytan</value>
   </data>
   <data name="EditorPanelIncomplete" xml:space="preserve">
     <value>Välj en ledig plats och vad panelen öppnar innan du sparar.</value>
@@ -796,13 +796,13 @@
     <value>Spara arbetsytan först</value>
   </data>
   <data name="EditorSavedScreenAccessibleName" xml:space="preserve">
-    <value>Sparad vy för arbetsyteflik</value>
+    <value>Sparad skärm för arbetsyteflik</value>
   </data>
   <data name="EditorSavedScreenHint" xml:space="preserve">
-    <value>Den länkade vyn förblir återanvändbar; framtida ändringar av vyn gäller när den här arbetsytan öppnas.</value>
+    <value>Den länkade skärmen förblir återanvändbar; framtida ändringar av skärmen gäller när den här arbetsytan öppnas.</value>
   </data>
   <data name="EditorSavedScreenLabel" xml:space="preserve">
-    <value>Sparad vy</value>
+    <value>Sparad skärm</value>
   </data>
   <data name="EditorScreenNameLabel" xml:space="preserve">
     <value>Vynamn</value>
@@ -847,7 +847,7 @@
     <value>Valfri etikett som endast används i den här arbetsytan</value>
   </data>
   <data name="EditorTabsDescription" xml:space="preserve">
-    <value>Varje flik öppnar en sparad anslutning eller vy, eller en som skapats enbart för den här arbetsytan. De öppnas i den här ordningen.</value>
+    <value>Varje flik öppnar en sparad anslutning eller skärm, eller en som skapats enbart för den här arbetsytan. De öppnas i den här ordningen.</value>
   </data>
   <data name="EditorTabsListName" xml:space="preserve">
     <value>Arbetsytans flikar</value>
@@ -910,10 +910,10 @@
     <value>Anslutning saknas</value>
   </data>
   <data name="EntryMissingReference" xml:space="preserve">
-    <value>”{name}” använder en vy eller layout som inte längre finns. Välj en annan eller ta bort den.</value>
+    <value>”{name}” använder en skärm eller layout som inte längre finns. Välj en annan eller ta bort den.</value>
   </data>
   <data name="EntryMissingScreen" xml:space="preserve">
-    <value>Sparad vy saknas</value>
+    <value>Sparad skärm saknas</value>
   </data>
   <data name="EntryRemoveFailed" xml:space="preserve">
     <value>Det gick inte att ta bort objektet från arbetsytan.</value>
@@ -922,7 +922,7 @@
     <value>Välj en anslutning</value>
   </data>
   <data name="EntrySelectScreen" xml:space="preserve">
-    <value>Välj en sparad vy</value>
+    <value>Välj en sparad skärm</value>
   </data>
   <data name="EntryTabUnavailable" xml:space="preserve">
     <value>Flik inte tillgänglig</value>
@@ -1180,7 +1180,7 @@
     <value>Glob</value>
   </data>
   <data name="IconGrid" xml:space="preserve">
-    <value>Vyer</value>
+    <value>Skärmar</value>
   </data>
   <data name="IconHeart" xml:space="preserve">
     <value>Favoriter</value>
@@ -1705,7 +1705,7 @@
     <value>Checka ut gren</value>
   </data>
   <data name="MenuCheckOutBranchAsWorktreeEllipsis" xml:space="preserve">
-    <value>Checka ut gren som worktree…</value>
+    <value>Checka ut gren som arbetsträd…</value>
   </data>
   <data name="MenuCheckOutCommitEllipsis" xml:space="preserve">
     <value>Checka ut commit…</value>
@@ -1990,7 +1990,7 @@
     <value>Layoutdesigner…</value>
   </data>
   <data name="MenuLockWorktreeEllipsis" xml:space="preserve">
-    <value>Lås worktree…</value>
+    <value>Lås arbetsträd…</value>
   </data>
   <data name="MenuMergeBranchEllipsis" xml:space="preserve">
     <value>Slå ihop gren…</value>
@@ -2074,7 +2074,7 @@
     <value>Öppna med förvald app</value>
   </data>
   <data name="MenuOpenWorktree" xml:space="preserve">
-    <value>Öppna worktree</value>
+    <value>Öppna arbetsträd</value>
   </data>
   <data name="MenuPanelMenu" xml:space="preserve">
     <value>Panel</value>
@@ -2146,7 +2146,7 @@
     <value>Ta bort undermodul…</value>
   </data>
   <data name="MenuRemoveWorktreeEllipsis" xml:space="preserve">
-    <value>Ta bort worktree…</value>
+    <value>Ta bort arbetsträd…</value>
   </data>
   <data name="MenuRenameBranchEllipsis" xml:space="preserve">
     <value>Byt namn på gren…</value>
@@ -2302,7 +2302,7 @@
     <value>Överför…</value>
   </data>
   <data name="MenuUnlockWorktreeEllipsis" xml:space="preserve">
-    <value>Lås upp worktree…</value>
+    <value>Lås upp arbetsträd…</value>
   </data>
   <data name="MenuUnstageAllChanges" xml:space="preserve">
     <value>Ta bort alla ändringar från staging</value>
@@ -2335,7 +2335,7 @@
     <value>Arbetsyteinställningar…</value>
   </data>
   <data name="MenuWorktreeMenu" xml:space="preserve">
-    <value>Worktree</value>
+    <value>Arbetsträd</value>
   </data>
   <data name="MenuZoom" xml:space="preserve">
     <value>Zooma</value>

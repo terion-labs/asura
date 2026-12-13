@@ -37,13 +37,13 @@
     <value>Kết xuất terminal gốc và tích hợp shell</value>
   </data>
   <data name="ActivePanelNotTerminal" xml:space="preserve">
-    <value>Khung đang hoạt động không nhận đầu vào terminal.</value>
+    <value>Bảng đang hoạt động không nhận đầu vào terminal.</value>
   </data>
   <data name="ActivePanelNotTerminalShort" xml:space="preserve">
-    <value>Khung đang hoạt động không phải là terminal.</value>
+    <value>Bảng đang hoạt động không phải là terminal.</value>
   </data>
   <data name="AddPanelNoTab" xml:space="preserve">
-    <value>Hãy mở một tab không gian làm việc trước khi thêm khung.</value>
+    <value>Hãy mở một tab không gian làm việc trước khi thêm bảng.</value>
   </data>
   <data name="AppMenuQuit" xml:space="preserve">
     <value>Thoát {app}</value>
@@ -187,7 +187,7 @@
     <value>Kubernetes</value>
   </data>
   <data name="CommandCategoryPanels" xml:space="preserve">
-    <value>Khung</value>
+    <value>Bảng</value>
   </data>
   <data name="CommandCategoryProcesses" xml:space="preserve">
     <value>Tiến trình</value>
@@ -211,7 +211,7 @@
     <value>Không gian làm việc</value>
   </data>
   <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
-    <value>Hướng chuyển tiêu điểm khung không được hỗ trợ.</value>
+    <value>Hướng chuyển tiêu điểm bảng không được hỗ trợ.</value>
   </data>
   <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
     <value>Vị trí không gian làm việc đang mở phải nằm trong khoảng từ 0 đến 8.</value>
@@ -391,7 +391,7 @@
     <value>Không thể hoàn tất việc đóng</value>
   </data>
   <data name="ConfirmClosePanelHeading" xml:space="preserve">
-    <value>Đóng khung này?</value>
+    <value>Đóng bảng này?</value>
   </data>
   <data name="ConfirmCloseSessionHeading" xml:space="preserve">
     <value>Đóng phiên này?</value>
@@ -442,7 +442,7 @@
     <value>Hủy các thay đổi chưa lưu</value>
   </data>
   <data name="ConfirmDiscardLayoutDetail" xml:space="preserve">
-    <value>Các thay đổi chưa lưu đối với lưới, kích thước khung, thứ tự và kích thước tối thiểu sẽ bị mất.</value>
+    <value>Các thay đổi chưa lưu đối với lưới, kích thước bảng, thứ tự và kích thước tối thiểu sẽ bị mất.</value>
   </data>
   <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
     <value>Hủy các thay đổi bố cục?</value>
@@ -712,7 +712,7 @@
     <value>Bạn có chắc chắn không?</value>
   </data>
   <data name="DatabaseDiscardManyMessage" xml:space="preserve">
-    <value>{count, plural, other {Các thay đổi hàng chưa lưu trong # khung cơ sở dữ liệu sẽ bị mất.}}</value>
+    <value>{count, plural, other {Các thay đổi hàng chưa lưu trong # bảng cơ sở dữ liệu sẽ bị mất.}}</value>
   </data>
   <data name="DatabaseDiscardOneMessage" xml:space="preserve">
     <value>Các thay đổi hàng chưa lưu trong {name} sẽ bị mất.</value>
@@ -760,7 +760,7 @@
     <value>Hồ sơ Kubernetes đã nhập đã bị tắt; thông tin xác thực được quản lý và độ tin cậy thực thi đã được tách ra. Hãy xem lại tệp được liên kết, context chỉ định và trình trợ giúp xác thực trước khi kết nối.</value>
   </data>
   <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
-    <value>Không thể kiểm tra mức độ an toàn khi xuất đối với một đích cơ sở dữ liệu kiểu cũ. Hãy mở và kết nối lại khung đó trước khi xuất; chưa có bản xuất nào được tạo.</value>
+    <value>Không thể kiểm tra mức độ an toàn khi xuất đối với một đích cơ sở dữ liệu kiểu cũ. Hãy mở và kết nối lại bảng đó trước khi xuất; chưa có bản xuất nào được tạo.</value>
   </data>
   <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
     <value>Một màn hình cục bộ được liên kết đã được lưu thành bản chụp riêng biệt. Các phiên cơ sở dữ liệu của nó cần kết nối lại và không còn nhận cập nhật từ màn hình đã lưu gốc.</value>
@@ -817,7 +817,7 @@
     <value>Asura không thể chuẩn bị bản xuất. Hãy thử lại.</value>
   </data>
   <data name="DefinitionExportReconnectWarning" xml:space="preserve">
-    <value>{count, plural, other {# khung cơ sở dữ liệu cũ hơn trong bản xuất này cần chọn lại kết nối}} vì các kết nối đã lưu của chúng chứa thông tin xác thực. Các kết nối đã lưu trên máy tính này không bị thay đổi.</value>
+    <value>{count, plural, other {# bảng cơ sở dữ liệu cũ hơn trong bản xuất này cần chọn lại kết nối}} vì các kết nối đã lưu của chúng chứa thông tin xác thực. Các kết nối đã lưu trên máy tính này không bị thay đổi.</value>
   </data>
   <data name="DefinitionExportUnwritableValue" xml:space="preserve">
     <value>Thiết lập của bạn chứa một giá trị mà Asura không thể ghi vào tệp xuất.</value>
@@ -961,7 +961,7 @@
     <value>An toàn nhất. Các mục bạn đã có sẽ không bao giờ bị thay thế.</value>
   </data>
   <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
-    <value>Tôi đã xem xét và tin cậy các lệnh, image, thư mục gắn kết từ máy chủ và đích kết nối này. Mở một không gian làm việc hoặc khung đã nhập có thể chạy mã này hoặc kết nối với các thiết lập này.</value>
+    <value>Tôi đã xem xét và tin cậy các lệnh, image, thư mục gắn kết từ máy chủ và đích kết nối này. Mở một không gian làm việc hoặc bảng đã nhập có thể chạy mã này hoặc kết nối với các cài đặt này.</value>
   </data>
   <data name="DefinitionImportUnknownFormat" xml:space="preserve">
     <value>Tệp đã chọn sử dụng định dạng mà phiên bản Asura này không đọc được.</value>
@@ -1036,7 +1036,7 @@
     <value>{kind, select, connection {kết nối} layout {bố cục} screen {màn hình} workspace {không gian làm việc} theme {chủ đề} terminalProfile {hồ sơ terminal} keymap {bộ phím tắt} fileProvider {nhà cung cấp tệp} aiProvider {nhà cung cấp AI} mcpServer {máy chủ MCP} browserProfile {hồ sơ trình duyệt} kubernetesConnection {kết nối Kubernetes} databaseConnection {kết nối cơ sở dữ liệu} quickTerminal {thiết lập Quick Terminal} route {tuyến} networkSettings {thiết lập mạng} other {mục}}</value>
   </data>
   <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
-    <value>Màn hình đang sử dụng một bố cục, khung hoặc kết nối không khả dụng.</value>
+    <value>Màn hình đang sử dụng một bố cục, bảng hoặc kết nối không khả dụng.</value>
   </data>
   <data name="DefinitionItemSettingsConflict" xml:space="preserve">
     <value>Một số thiết lập của mục này không tương thích với nhau. Hãy kiểm tra lại rồi lưu.</value>
@@ -1081,7 +1081,7 @@
     <value>Mở không gian làm việc này sẽ khởi chạy mã từ image đó.</value>
   </data>
   <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
-    <value>Khung: {panelId}; kết nối: {connection}
+    <value>Bảng: {panelId}; kết nối: {connection}
 Đích: {address}
 Mở không gian làm việc hoặc màn hình này sẽ tự động tải địa chỉ này, kể cả trong các tab nền trước khi chúng được chọn.</value>
   </data>
@@ -1099,19 +1099,19 @@ Mở không gian làm việc hoặc màn hình này sẽ tự động tải đ�
   </data>
   <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
     <value>Đích/tùy chọn: {target}
-Mở khung này sẽ tự động kết nối; xác thực tích hợp có thể sử dụng quyền tài khoản của máy tính này.</value>
+Mở bảng này sẽ tự động kết nối; xác thực tích hợp có thể sử dụng quyền tài khoản của máy tính này.</value>
   </data>
   <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
     <value>Tự động kết nối cơ sở dữ liệu — {owner} / {panel}</value>
   </data>
   <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
-    <value>Mở khung cơ sở dữ liệu có thể tự động kết nối. Xác thực tích hợp sẽ sử dụng quyền tài khoản của máy tính này khi được cấu hình.</value>
+    <value>Mở bảng cơ sở dữ liệu có thể tự động kết nối. Xác thực tích hợp sẽ sử dụng quyền tài khoản của máy tính này khi được cấu hình.</value>
   </data>
   <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
     <value>Kết nối cơ sở dữ liệu — {name}</value>
   </data>
   <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
-    <value>Đích bảo mật cục bộ trên thiết bị không được nhập. Hãy chọn lại kết nối cơ sở dữ liệu này sau khi mở không gian làm việc. Khung đã nhập này không truy cập bất kỳ thông tin xác thực cơ sở dữ liệu hoặc SSH nào đã lưu.</value>
+    <value>Đích bảo mật cục bộ trên thiết bị không được nhập. Hãy chọn lại kết nối cơ sở dữ liệu này sau khi mở không gian làm việc. Bảng đã nhập này không truy cập bất kỳ thông tin xác thực cơ sở dữ liệu hoặc SSH nào đã lưu.</value>
   </data>
   <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
     <value>Cần kết nối lại cơ sở dữ liệu — {owner} / {panel}</value>
@@ -1158,12 +1158,12 @@ Các hồ sơ đã nhập vẫn bị tắt. Hãy xem xét các tệp thực thi 
     <value>Gắn kết máy chủ CÓ THỂ GHI: {hostPath} → {guestPath}</value>
   </data>
   <data name="DefinitionReviewPanelStartupDetails" xml:space="preserve">
-    <value>Khung: {panelId}; kết nối: {connection}
+    <value>Bảng: {panelId}; kết nối: {connection}
 Tự động chạy:
 {commands}</value>
   </data>
   <data name="DefinitionReviewPanelStartupHeading" xml:space="preserve">
-    <value>Khởi chạy khung — {owner} / {panel}</value>
+    <value>Khởi chạy bảng — {owner} / {panel}</value>
   </data>
   <data name="DefinitionReviewRunsLine" xml:space="preserve">
     <value>Tự động chạy: {command}</value>
@@ -1643,7 +1643,7 @@ Tự động chạy:
     <value>Thêm kết nối…</value>
   </data>
   <data name="LauncherCloseName" xml:space="preserve">
-    <value>Đóng trình khởi chạy thẻ mới hoặc phiên</value>
+    <value>Đóng trình khởi chạy tab mới hoặc phiên</value>
   </data>
   <data name="LauncherCloseTooltip" xml:space="preserve">
     <value>Đóng trình khởi chạy</value>
@@ -1682,7 +1682,7 @@ Tự động chạy:
     <value>Chưa có không gian làm việc nào được lưu.</value>
   </data>
   <data name="LauncherOpenSavedScreenName" xml:space="preserve">
-    <value>Mở màn hình đã lưu {name} trong một thẻ</value>
+    <value>Mở màn hình đã lưu {name} trong một tab</value>
   </data>
   <data name="LauncherReopenSessionName" xml:space="preserve">
     <value>Mở lại phiên {title}</value>
@@ -1847,7 +1847,7 @@ Tự động chạy:
     <value>Màn hình đã lưu đã thay đổi hoặc bị xóa. Hãy chọn lại rồi kiểm tra.</value>
   </data>
   <data name="MainAgentScreenChangedBeforeOpening" xml:space="preserve">
-    <value>Màn hình đã lưu đã thay đổi hoặc bị xóa. Hãy chọn lại trước khi mở trong một thẻ.</value>
+    <value>Màn hình đã lưu đã thay đổi hoặc bị xóa. Hãy chọn lại trước khi mở trong một tab.</value>
   </data>
   <data name="MainAgentScreenMismatch" xml:space="preserve">
     <value>Tab mới không còn khớp với màn hình đã lưu nữa, nên agent không có quyền truy cập. Hãy chọn lại màn hình đã lưu.</value>
@@ -1880,7 +1880,7 @@ Tự động chạy:
     <value>Tab mà agent được phép sử dụng không còn mở nữa. Hãy mở lại màn hình đã lưu và kiểm tra.</value>
   </data>
   <data name="MainAgentScreenTabNotVisible" xml:space="preserve">
-    <value>Thẻ bạn đã kiểm tra không còn là thẻ đang hiển thị nữa. Hãy quay lại thẻ đó hoặc mở lại màn hình đã lưu.</value>
+    <value>Tab bạn đã kiểm tra không còn là tab đang hiển thị nữa. Hãy quay lại tab đó hoặc mở lại màn hình đã lưu.</value>
   </data>
   <data name="MainAgentScreenUnavailable" xml:space="preserve">
     <value>Màn hình đã lưu đó không còn khả dụng nữa. Hãy chọn màn hình khác.</value>
@@ -1937,7 +1937,7 @@ Tự động chạy:
     <value>Trình duyệt chỉ có thể sử dụng kết nối cục bộ hoặc SSH.</value>
   </data>
   <data name="MainBrowserNeedsTab" xml:space="preserve">
-    <value>Hãy mở một thẻ trước, sau đó thêm bảng trình duyệt vào thẻ đó.</value>
+    <value>Hãy mở một tab trước, sau đó thêm bảng trình duyệt vào tab đó.</value>
   </data>
   <data name="MainBrowserRouteGone" xml:space="preserve">
     <value>Tuyến trình duyệt mà trang này sử dụng không còn khả dụng.</value>
@@ -1973,16 +1973,16 @@ Tự động chạy:
     <value>Hãy chọn một không gian làm việc cô lập đã lưu để tạo lại môi trường của nó.</value>
   </data>
   <data name="MainCloseEditorBeforeSavedTab" xml:space="preserve">
-    <value>Hãy đóng trình chỉnh sửa hiện tại trước khi thêm thẻ đã lưu.</value>
+    <value>Hãy đóng trình chỉnh sửa hiện tại trước khi thêm tab đã lưu.</value>
   </data>
   <data name="MainCloseOverlayBeforeChangingTabs" xml:space="preserve">
-    <value>Hãy đóng lớp phủ hiện tại trước khi chuyển thẻ.</value>
+    <value>Hãy đóng lớp phủ hiện tại trước khi chuyển tab.</value>
   </data>
   <data name="MainCloseOverlayBeforeCreatingTab" xml:space="preserve">
-    <value>Hãy đóng lớp phủ hiện tại trước khi tạo thẻ.</value>
+    <value>Hãy đóng lớp phủ hiện tại trước khi tạo tab.</value>
   </data>
   <data name="MainCloseOverlayBeforeTerminalTab" xml:space="preserve">
-    <value>Hãy đóng lớp phủ hiện tại trước khi tạo thẻ terminal.</value>
+    <value>Hãy đóng lớp phủ hiện tại trước khi tạo tab terminal.</value>
   </data>
   <data name="MainCommandNotAvailableHere" xml:space="preserve">
     <value>Không khả dụng tại đây</value>
@@ -2234,7 +2234,7 @@ Tự động chạy:
     <value>Mở Kubernetes</value>
   </data>
   <data name="MainOpenLocalWorkspaceBeforeCreatingTab" xml:space="preserve">
-    <value>Hãy mở một không gian làm việc có kết nối cục bộ trước khi tạo thẻ.</value>
+    <value>Hãy mở một không gian làm việc có kết nối cục bộ trước khi tạo tab.</value>
   </data>
   <data name="MainOpenProcesses" xml:space="preserve">
     <value>Mở Tiến trình</value>
@@ -2243,31 +2243,31 @@ Tự động chạy:
     <value>Mở Thống kê</value>
   </data>
   <data name="MainOpenTabBeforeAddingBrowser" xml:space="preserve">
-    <value>Hãy mở một thẻ không gian làm việc trước khi thêm bảng trình duyệt.</value>
+    <value>Hãy mở một tab không gian làm việc trước khi thêm bảng trình duyệt.</value>
   </data>
   <data name="MainOpenTabBeforeAddingDatabase" xml:space="preserve">
-    <value>Hãy mở một thẻ không gian làm việc trước khi thêm bảng cơ sở dữ liệu.</value>
+    <value>Hãy mở một tab không gian làm việc trước khi thêm bảng cơ sở dữ liệu.</value>
   </data>
   <data name="MainOpenTabBeforeAddingDocker" xml:space="preserve">
-    <value>Hãy mở một thẻ không gian làm việc trước khi thêm bảng Docker.</value>
+    <value>Hãy mở một tab không gian làm việc trước khi thêm bảng Docker.</value>
   </data>
   <data name="MainOpenTabBeforeAddingFiles" xml:space="preserve">
-    <value>Hãy mở một thẻ không gian làm việc trước khi thêm bảng Tệp.</value>
+    <value>Hãy mở một tab không gian làm việc trước khi thêm bảng Tệp.</value>
   </data>
   <data name="MainOpenTabBeforeAddingGit" xml:space="preserve">
-    <value>Hãy mở một thẻ không gian làm việc trước khi thêm bảng Git.</value>
+    <value>Hãy mở một tab không gian làm việc trước khi thêm bảng Git.</value>
   </data>
   <data name="MainOpenTabBeforeAddingPanel" xml:space="preserve">
-    <value>Hãy mở một thẻ không gian làm việc trước khi thêm bảng.</value>
+    <value>Hãy mở một tab không gian làm việc trước khi thêm bảng.</value>
   </data>
   <data name="MainOpenTabBeforeAddingProcesses" xml:space="preserve">
-    <value>Hãy mở một thẻ không gian làm việc trước khi thêm bảng Tiến trình.</value>
+    <value>Hãy mở một tab không gian làm việc trước khi thêm bảng Tiến trình.</value>
   </data>
   <data name="MainOpenTabBeforeAddingStatistics" xml:space="preserve">
-    <value>Hãy mở một thẻ không gian làm việc trước khi thêm bảng Thống kê.</value>
+    <value>Hãy mở một tab không gian làm việc trước khi thêm bảng Thống kê.</value>
   </data>
   <data name="MainOpenTabBeforeSplittingPanel" xml:space="preserve">
-    <value>Hãy mở một thẻ không gian làm việc trước khi chia bảng.</value>
+    <value>Hãy mở một tab không gian làm việc trước khi chia bảng.</value>
   </data>
   <data name="MainOpenTerminal" xml:space="preserve">
     <value>Mở Terminal</value>
@@ -2276,22 +2276,22 @@ Tự động chạy:
     <value>Hãy mở một không gian làm việc trước khi thêm bảng.</value>
   </data>
   <data name="MainOpenWorkspaceBeforeConnectionTab" xml:space="preserve">
-    <value>Hãy mở một không gian làm việc trước khi thêm kết nối đã lưu làm một thẻ.</value>
+    <value>Hãy mở một không gian làm việc trước khi thêm kết nối đã lưu làm một tab.</value>
   </data>
   <data name="MainOpenWorkspaceBeforeCreatingTab" xml:space="preserve">
-    <value>Hãy mở một không gian làm việc trước khi tạo thẻ.</value>
+    <value>Hãy mở một không gian làm việc trước khi tạo tab.</value>
   </data>
   <data name="MainOpenWorkspaceBeforeDatabaseTab" xml:space="preserve">
-    <value>Hãy mở một không gian làm việc trước khi mở thẻ cơ sở dữ liệu.</value>
+    <value>Hãy mở một không gian làm việc trước khi mở tab cơ sở dữ liệu.</value>
   </data>
   <data name="MainOpenWorkspaceBeforeObjectPanel" xml:space="preserve">
     <value>Hãy mở một không gian làm việc trước khi mở một đối tượng trong bảng.</value>
   </data>
   <data name="MainOpenWorkspaceBeforeObjectTab" xml:space="preserve">
-    <value>Hãy mở một không gian làm việc trước khi mở một đối tượng trong thẻ.</value>
+    <value>Hãy mở một không gian làm việc trước khi mở một đối tượng trong tab.</value>
   </data>
   <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
-    <value>Hãy mở một không gian làm việc trước khi thêm màn hình đã lưu làm một thẻ.</value>
+    <value>Hãy mở một không gian làm việc trước khi thêm màn hình đã lưu làm một tab.</value>
   </data>
   <data name="MainPanelCantSwitchConnection" xml:space="preserve">
     <value>Loại bảng này không hỗ trợ chuyển đổi kết nối.</value>
@@ -2402,7 +2402,7 @@ Tự động chạy:
     <value>Kết nối đường hầm SSH đó không còn tồn tại.</value>
   </data>
   <data name="MainTabMoved" xml:space="preserve">
-    <value>Đã chuyển thẻ “{tab}” đến vị trí {position, number} trên {count, number}.</value>
+    <value>Đã chuyển tab “{tab}” đến vị trí {position, number} trên {count, number}.</value>
   </data>
   <data name="MainTerminalAddNeedsLocal" xml:space="preserve">
     <value>Hãy mở một không gian làm việc có kết nối cục bộ trước khi thêm bảng terminal.</value>
@@ -2612,7 +2612,7 @@ Tự động chạy:
     <value>Không gian làm việc đã thay đổi trước khi có thể di chuyển bảng. Hãy thử kéo lại.</value>
   </data>
   <data name="PanelMoveToTabFailed" xml:space="preserve">
-    <value>Không thể chuyển bảng sang thẻ đó. Hãy thử lại.</value>
+    <value>Không thể chuyển bảng sang tab đó. Hãy thử lại.</value>
   </data>
   <data name="PanelPopOutMenuItem" xml:space="preserve">
     <value>Chuyển sang cửa sổ riêng</value>

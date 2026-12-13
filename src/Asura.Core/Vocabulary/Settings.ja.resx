@@ -172,13 +172,13 @@
     <value>確認</value>
   </data>
   <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
-    <value>すべての新しいエージェントの会話に追加される基本指示です。ワークスペースまたは保存済み画面で上書きできます。</value>
+    <value>すべての新しいエージェントの会話に追加される基本指示です。ワークスペースまたは保存済みスクリーンで上書きできます。</value>
   </data>
   <data name="AiCapabilityPermissionAccessibleName" xml:space="preserve">
     <value>{name} の権限</value>
   </data>
   <data name="AiChooseAgentDefaultsConnectDescription" xml:space="preserve">
-    <value>エージェントのデフォルト設定の選択、モデルプロバイダーの接続、MCP サーバーの管理を行います。ワークスペースや保存済み画面でデフォルト設定を上書きできます。</value>
+    <value>エージェントのデフォルト設定の選択、モデルプロバイダーの接続、MCP サーバーの管理を行います。ワークスペースや保存済みスクリーンでデフォルト設定を上書きできます。</value>
   </data>
   <data name="AiChooseAvailableProviderValidText" xml:space="preserve">
     <value>利用可能なプロバイダーと有効なモデルを選択してください。両方を設定するとデフォルトとして保存されます。</value>
@@ -238,7 +238,7 @@
     <value>デフォルトのエージェントツール権限</value>
   </data>
   <data name="AiDefaultEveryWorkspaceAgentDescription" xml:space="preserve">
-    <value>すべてのワークスペースのデフォルト設定です。現在のワークスペースまたは保存済み画面に独自の AI 設定がない限り、エージェントはこれを使用します。</value>
+    <value>すべてのワークスペースのデフォルト設定です。現在のワークスペースまたは保存済みスクリーンに独自の AI 設定がない限り、エージェントはこれを使用します。</value>
   </data>
   <data name="AiDefaultModelLabel" xml:space="preserve">
     <value>デフォルトモデル</value>
@@ -721,13 +721,13 @@
     <value>右</value>
   </data>
   <data name="AppearanceSampleAccentColorScreenAccessibleName" xml:space="preserve">
-    <value>画面からアクセントカラーをサンプル</value>
+    <value>スクリーンからアクセントカラーをサンプル</value>
   </data>
   <data name="AppearanceSampleColorHint" xml:space="preserve">
     <value>任意の場所をクリックして{field}の色をサンプル · Esc でキャンセル</value>
   </data>
   <data name="AppearanceSampleColorScreenTooltip" xml:space="preserve">
-    <value>画面から色をサンプル</value>
+    <value>スクリーンから色をサンプル</value>
   </data>
   <data name="AppearanceSampleColorWindowTooltip" xml:space="preserve">
     <value>ウィンドウから色をサンプル</value>
@@ -772,7 +772,7 @@
     <value>すべての Asura ウィンドウでアプリケーションの文字サイズを調整します。</value>
   </data>
   <data name="AppearanceScreensText" xml:space="preserve">
-    <value>画面</value>
+    <value>スクリーン</value>
   </data>
   <data name="AppearanceScrollbackRange" xml:space="preserve">
     <value>スクロールバックは 0 から 10,000,000 行の間で指定してください。</value>
@@ -1216,7 +1216,7 @@
     <value>診断のエクスポートをキャンセル</value>
   </data>
   <data name="DiagnosticsChooseDetailMessage" xml:space="preserve">
-    <value>含める診断情報の詳細度を選択してください。機密情報のフィルタリングは常に適用されます。</value>
+    <value>含める診断情報の詳細度を選択してください。シークレットのフィルタリングは常に適用されます。</value>
   </data>
   <data name="DiagnosticsCollecting" xml:space="preserve">
     <value>選択した診断情報を収集しています。</value>
@@ -1261,7 +1261,7 @@
     <value>診断情報をエクスポート</value>
   </data>
   <data name="DiagnosticsFullDescription" xml:space="preserve">
-    <value>対象となるアプリケーションログとクラッシュレポートを含めます。必須の機密情報フィルタリングは引き続き適用されます。</value>
+    <value>対象となるアプリケーションログとクラッシュレポートを含めます。必須のシークレットフィルタリングは引き続き適用されます。</value>
   </data>
   <data name="DiagnosticsFullOption" xml:space="preserve">
     <value>完全な診断</value>
@@ -1288,7 +1288,7 @@
     <value>最後の診断バンドルをファイルマネージャーで表示しました。</value>
   </data>
   <data name="DiagnosticsSafeOnlyMessage" xml:space="preserve">
-    <value>このインストール環境では、安全なサマリーのエクスポートのみがサポートされています。機密情報のフィルタリングは常に適用されます。</value>
+    <value>このインストール環境では、安全なサマリーのエクスポートのみがサポートされています。シークレットのフィルタリングは常に適用されます。</value>
   </data>
   <data name="DiagnosticsSafeSummaryDescription" xml:space="preserve">
     <value>最小限の診断詳細でコンポーネントの状態とパフォーマンスのサマリーをエクスポートします。</value>
@@ -1297,7 +1297,7 @@
     <value>安全なサマリー</value>
   </data>
   <data name="DiagnosticsSecretsNeverIncludedTitle" xml:space="preserve">
-    <value>機密情報は一切含まれません</value>
+    <value>シークレットは一切含まれません</value>
   </data>
   <data name="DiagnosticsShowFailed" xml:space="preserve">
     <value>診断ファイルを表示できませんでした。選択したフォルダ内でご確認ください。</value>
@@ -1540,7 +1540,7 @@
     <value>ターミナル</value>
   </data>
   <data name="NavWorkspacesScreensLabel" xml:space="preserve">
-    <value>ワークスペースと画面</value>
+    <value>ワークスペースとスクリーン</value>
   </data>
   <data name="NetworkConnectionMovedToWorkspace" xml:space="preserve">
     <value>「{connection}」はワークスペース「{workspace}」に属するようになりました。</value>
@@ -2602,7 +2602,7 @@
     <value>{status} キャッシュとログの最新詳細を読み込めませんでした。更新してもう一度お試しください。</value>
   </data>
   <data name="StorageSavedWorkspacesScreensConnectionsText" xml:space="preserve">
-    <value>保存済みのワークスペース、画面、接続、シークレット、履歴、復旧用スナップショット、ターミナルの内容、システムキャッシュ、デバッグトレース、および使用中のログがここから消去されることはありません。</value>
+    <value>保存済みのワークスペース、スクリーン、接続、シークレット、履歴、復旧用スナップショット、ターミナルの内容、システムキャッシュ、デバッグトレース、および使用中のログがここから消去されることはありません。</value>
   </data>
   <data name="StorageStatusAccessibleName" xml:space="preserve">
     <value>アプリ管理ストレージの状態: {status}</value>
@@ -2641,7 +2641,7 @@
     <value>互換性</value>
   </data>
   <data name="TerminalConnectionStartupSettingsLiveText" xml:space="preserve">
-    <value>接続の起動時設定は、各保存済み接続または保存済み画面パネルに保持されます。このプロファイルではターミナルの動作と描画のみを制御します。</value>
+    <value>接続の起動時設定は、各保存済み接続または保存済みスクリーンパネルに保持されます。このプロファイルではターミナルの動作と描画のみを制御します。</value>
   </data>
   <data name="TerminalContinuityHeading" xml:space="preserve">
     <value>継続性</value>
@@ -2782,10 +2782,10 @@
     <value>カスタムネットワーク</value>
   </data>
   <data name="WorkspacesDeleteSavedScreenTooltip" xml:space="preserve">
-    <value>保存済み画面を削除</value>
+    <value>保存済みスクリーンを削除</value>
   </data>
   <data name="WorkspacesDeleteSelectedSavedScreenAccessibleName" xml:space="preserve">
-    <value>選択した保存済み画面を削除</value>
+    <value>選択した保存済みスクリーンを削除</value>
   </data>
   <data name="WorkspacesDeleteSelectedWorkspaceAccessibleName" xml:space="preserve">
     <value>選択したワークスペースを削除</value>
@@ -2797,13 +2797,13 @@
     <value>閉じる</value>
   </data>
   <data name="WorkspacesDismissSavedScreenDeleteNoticeAccessibleName" xml:space="preserve">
-    <value>保存済み画面の削除通知を閉じる</value>
+    <value>保存済みスクリーンの削除通知を閉じる</value>
   </data>
   <data name="WorkspacesEditLayoutAccessibleName" xml:space="preserve">
     <value>レイアウト「{name}」を編集</value>
   </data>
   <data name="WorkspacesEditScreenAccessibleName" xml:space="preserve">
-    <value>保存済み画面「{name}」を編集</value>
+    <value>保存済みスクリーン「{name}」を編集</value>
   </data>
   <data name="WorkspacesEditWorkspaceAccessibleName" xml:space="preserve">
     <value>ワークスペース「{name}」を編集</value>
@@ -2815,7 +2815,7 @@
     <value>エクスポート…</value>
   </data>
   <data name="WorkspacesExportImportConnectionsScreensDescription" xml:space="preserve">
-    <value>接続、画面、レイアウト、プロファイル、テーマ、およびキーボードショートカットを 1 つの JSON ファイルとしてエクスポートまたはインポートします。</value>
+    <value>接続、スクリーン、レイアウト、プロファイル、テーマ、およびキーボードショートカットを 1 つの JSON ファイルとしてエクスポートまたはインポートします。</value>
   </data>
   <data name="WorkspacesExportImportHeading" xml:space="preserve">
     <value>エクスポートとインポート</value>
@@ -2869,16 +2869,16 @@
     <value>レイアウト</value>
   </data>
   <data name="WorkspacesManageSavedWorkspacesScreensDescription" xml:space="preserve">
-    <value>保存済みワークスペース、開く画面、および起動レイアウトを管理します。</value>
+    <value>保存済みワークスペース、開くスクリーン、および起動レイアウトを管理します。</value>
   </data>
   <data name="WorkspacesMoveAsuraSetupLabel" xml:space="preserve">
     <value>Asura の設定を移行</value>
   </data>
   <data name="WorkspacesNewSavedScreenAccessibleName" xml:space="preserve">
-    <value>新しい保存済み画面</value>
+    <value>新しい保存済みスクリーン</value>
   </data>
   <data name="WorkspacesNewSavedScreenTooltip" xml:space="preserve">
-    <value>新しい保存済み画面…</value>
+    <value>新しい保存済みスクリーン…</value>
   </data>
   <data name="WorkspacesNewWorkspaceAccessibleName" xml:space="preserve">
     <value>新しいワークスペース</value>
@@ -2905,7 +2905,7 @@
     <value>前回のセッションのタブ、パネル、接続、および場所を再度開きます。</value>
   </data>
   <data name="WorkspacesRestoreSavedScreenJustDeletedHelpText" xml:space="preserve">
-    <value>直前に削除した保存済み画面を復元します。</value>
+    <value>直前に削除した保存済みスクリーンを復元します。</value>
   </data>
   <data name="WorkspacesRestoreSessionsOnStartLabel" xml:space="preserve">
     <value>起動時にセッションを復元する</value>
@@ -2914,19 +2914,19 @@
     <value>独自の永続環境で実行されます</value>
   </data>
   <data name="WorkspacesSavedScreensHeading" xml:space="preserve">
-    <value>保存済み画面</value>
+    <value>保存済みスクリーン</value>
   </data>
   <data name="WorkspacesStartupHeading" xml:space="preserve">
     <value>起動時</value>
   </data>
   <data name="WorkspacesUndoBringsBackSavedHelpText" xml:space="preserve">
-    <value>元に戻すと、保存済み画面が削除前とまったく同じ状態で復元されます。すでにその画面を表示しているタブは変更されません。</value>
+    <value>元に戻すと、保存済みスクリーンが削除前とまったく同じ状態で復元されます。すでにそのスクリーンを表示しているタブは変更されません。</value>
   </data>
   <data name="WorkspacesUndoButton" xml:space="preserve">
     <value>元に戻す</value>
   </data>
   <data name="WorkspacesUndoDeletedSavedScreenAccessibleName" xml:space="preserve">
-    <value>保存済み画面の削除を元に戻す</value>
+    <value>保存済みスクリーンの削除を元に戻す</value>
   </data>
   <data name="WorkspacesWorkspacesHeading" xml:space="preserve">
     <value>ワークスペース</value>

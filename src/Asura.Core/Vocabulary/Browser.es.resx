@@ -520,10 +520,10 @@
     <value>Ejecutar acción de recuperación del navegador</value>
   </data>
   <data name="SandboxHelperNotSetUp" xml:space="preserve">
-    <value>El asistente del entorno aislado (sandbox) del navegador no está configurado y este sistema no permite espacios de nombres de usuario sin privilegios. Haz que {path} pertenezca a root con permisos 4755 o permite los espacios de nombres de usuario para Asura; la sección de Linux del README explica ambas opciones.</value>
+    <value>El asistente del entorno aislado (sandbox) del navegador no está configurado y este sistema no permite namespaces de usuario sin privilegios. Haz que {path} pertenezca a root con permisos 4755 o permite los namespaces de usuario para Asura; la sección de Linux del README explica ambas opciones.</value>
   </data>
   <data name="SandboxNoUserNamespaces" xml:space="preserve">
-    <value>El navegador necesita espacios de nombres de usuario sin privilegios, lo cual este sistema no permite. Instala el paquete .deb o .rpm en su lugar, o permite los espacios de nombres de usuario para Asura; la sección de Linux del README explica ambas opciones.</value>
+    <value>El navegador necesita namespaces de usuario sin privilegios, lo cual este sistema no permite. Instala el paquete .deb o .rpm en su lugar, o permite los namespaces de usuario para Asura; la sección de Linux del README explica ambas opciones.</value>
   </data>
   <data name="SandboxRunningAsRoot" xml:space="preserve">
     <value>El navegador no puede ejecutarse mientras Asura se ejecuta como root. Inicia Asura como usuario normal.</value>

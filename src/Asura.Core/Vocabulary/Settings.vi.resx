@@ -1444,7 +1444,7 @@
     <value>“{shortcut}” được macOS dành riêng cho {owner}, nên phím tắt này không bao giờ truyền tới Asura.</value>
   </data>
   <data name="KeymapIssueTerminalSequence" xml:space="preserve">
-    <value>Phím tắt terminal “{shortcut}” phải chứa đúng một tổ hợp phím. Chuỗi nhiều tổ hợp phím chỉ khả dụng trong sơ đồ phím ứng dụng.</value>
+    <value>Phím tắt terminal “{shortcut}” phải chứa đúng một tổ hợp phím. Chuỗi nhiều tổ hợp phím chỉ khả dụng trong bộ phím tắt ứng dụng.</value>
   </data>
   <data name="KeymapIssueUnknownCommand" xml:space="preserve">
     <value>Phiên bản Asura này không có lệnh “{command}”. Phím tắt của lệnh được giữ lại cho các phiên bản sau.</value>
@@ -2704,7 +2704,7 @@
     <value>Tích hợp shell</value>
   </data>
   <data name="TerminalTerminalKeymapLabel" xml:space="preserve">
-    <value>Sơ đồ phím terminal</value>
+    <value>Bộ phím tắt terminal</value>
   </data>
   <data name="TerminalTerminalSettingsApplyNewSessionsDescription" xml:space="preserve">
     <value>Cài đặt terminal áp dụng cho các phiên mới.</value>
@@ -2713,19 +2713,19 @@
     <value>Định dạng giờ</value>
   </data>
   <data name="TipAddPanel" xml:space="preserve">
-    <value>Thêm khung</value>
+    <value>Thêm bảng</value>
   </data>
   <data name="TipCloseTab" xml:space="preserve">
-    <value>Đóng thẻ</value>
+    <value>Đóng tab</value>
   </data>
   <data name="TipNewTab" xml:space="preserve">
-    <value>Thẻ mới</value>
+    <value>Tab mới</value>
   </data>
   <data name="TipRunStatement" xml:space="preserve">
     <value>Chạy câu lệnh</value>
   </data>
   <data name="TipToggleAgentPanel" xml:space="preserve">
-    <value>Hiện hoặc ẩn khung agent</value>
+    <value>Hiện hoặc ẩn bảng agent</value>
   </data>
   <data name="TwelveHour" xml:space="preserve">
     <value>12 giờ</value>
@@ -2902,7 +2902,7 @@
     <value>{name} có cài đặt mạng riêng</value>
   </data>
   <data name="WorkspacesReopenTabsPanelsConnectionsDescription" xml:space="preserve">
-    <value>Mở lại các thẻ, khung, kết nối và vị trí từ phiên làm việc trước.</value>
+    <value>Mở lại các tab, bảng, kết nối và vị trí từ phiên trước.</value>
   </data>
   <data name="WorkspacesRestoreSavedScreenJustDeletedHelpText" xml:space="preserve">
     <value>Khôi phục màn hình đã lưu bạn vừa xóa.</value>
@@ -2920,7 +2920,7 @@
     <value>Khởi động</value>
   </data>
   <data name="WorkspacesUndoBringsBackSavedHelpText" xml:space="preserve">
-    <value>Hoàn tác sẽ đưa màn hình đã lưu trở lại đúng như trước. Các thẻ đang hiển thị màn hình này sẽ không thay đổi.</value>
+    <value>Hoàn tác sẽ đưa màn hình đã lưu trở lại đúng như trước. Các tab đang hiển thị màn hình này sẽ không thay đổi.</value>
   </data>
   <data name="WorkspacesUndoButton" xml:space="preserve">
     <value>Hoàn tác</value>

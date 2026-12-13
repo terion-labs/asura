@@ -247,16 +247,16 @@
     <value>Mở</value>
   </data>
   <data name="PanelCount" xml:space="preserve">
-    <value>{count, plural, other {# khung}}</value>
+    <value>{count, plural, other {# bảng}}</value>
   </data>
   <data name="PanelCountInSentence" xml:space="preserve">
-    <value>{count, plural, =0 {không có khung nào} other {# khung}}</value>
+    <value>{count, plural, =0 {không có bảng nào} other {# bảng}}</value>
   </data>
   <data name="PanelCountOfKind" xml:space="preserve">
-    <value>{kind, select, Terminal {{count, plural, other {# khung Terminal}}} Browser {{count, plural, other {# khung Trình duyệt}}} FileViewer {{count, plural, other {# khung Tệp}}} Statistics {{count, plural, other {# khung Thống kê}}} ProcessMonitor {{count, plural, other {# khung Tiến trình}}} DatabaseViewer {{count, plural, other {# khung Cơ sở dữ liệu}}} Docker {{count, plural, other {# khung Docker}}} Kubernetes {{count, plural, other {# khung Kubernetes}}} Git {{count, plural, other {# khung Git}}} other {{count, plural, other {# khung}}}}</value>
+    <value>{kind, select, Terminal {{count, plural, other {# bảng Terminal}}} Browser {{count, plural, other {# bảng Trình duyệt}}} FileViewer {{count, plural, other {# bảng Tệp}}} Statistics {{count, plural, other {# bảng Thống kê}}} ProcessMonitor {{count, plural, other {# bảng Tiến trình}}} DatabaseViewer {{count, plural, other {# bảng Cơ sở dữ liệu}}} Docker {{count, plural, other {# bảng Docker}}} Kubernetes {{count, plural, other {# bảng Kubernetes}}} Git {{count, plural, other {# bảng Git}}} other {{count, plural, other {# bảng}}}}</value>
   </data>
   <data name="PanelCountOrNone" xml:space="preserve">
-    <value>{count, plural, =0 {Không có khung nào} other {# khung}}</value>
+    <value>{count, plural, =0 {Không có bảng nào} other {# bảng}}</value>
   </data>
   <data name="Password" xml:space="preserve">
     <value>Mật khẩu</value>

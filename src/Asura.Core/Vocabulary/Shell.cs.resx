@@ -445,7 +445,7 @@
     <value>Neuložené změny mřížky, velikostí panelů, pořadí a minimálních velikostí budou ztraceny.</value>
   </data>
   <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
-    <value>Zahodit změny rozložení?</value>
+    <value>Zahodit změny rozvržení?</value>
   </data>
   <data name="ConfirmDismissErrorAccessibleName" xml:space="preserve">
     <value>Zavřít chybu</value>
@@ -634,7 +634,7 @@
     <value>Vymazat data pro obnovení</value>
   </data>
   <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
-    <value>Snímky pro obnovení z předchozích spuštění budou trvale smazány.</value>
+    <value>Snímky pro obnovení z předchozích běhů budou trvale smazány.</value>
   </data>
   <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
     <value>Vymazat uložená data pro obnovení po pádu?</value>
@@ -661,10 +661,10 @@
     <value>Uložit změny</value>
   </data>
   <data name="ConfirmSaveLayoutHeading" xml:space="preserve">
-    <value>Chcete uložit změny rozložení „{name}“?</value>
+    <value>Chcete uložit změny rozvržení „{name}“?</value>
   </data>
   <data name="ConfirmSaveNewLayoutHeading" xml:space="preserve">
-    <value>Chcete uložit změny nového rozložení?</value>
+    <value>Chcete uložit změny nového rozvržení?</value>
   </data>
   <data name="ConfirmSaveNewWorkspaceHeading" xml:space="preserve">
     <value>Chcete uložit změny nového pracovního prostoru?</value>
@@ -868,10 +868,10 @@
     <value>Asura nenašla nadřazenou položku ({item}), která tuto položku používá. Zkuste to znovu. Pokud potíže potrvají, restartujte Asuru.</value>
   </data>
   <data name="DefinitionGraphScreenLayoutMissing" xml:space="preserve">
-    <value>{item} používá rozložení, které už neexistuje. Vyberte jiné rozložení.</value>
+    <value>{item} používá rozvržení, které už neexistuje. Vyberte jiné rozvržení.</value>
   </data>
   <data name="DefinitionGraphTabLayoutMissing" xml:space="preserve">
-    <value>Karta „{tab}“ ({workspace}) používá rozložení, které už neexistuje. Vyberte jiné rozložení.</value>
+    <value>Karta „{tab}“ ({workspace}) používá rozvržení, které už neexistuje. Vyberte jiné rozvržení.</value>
   </data>
   <data name="DefinitionGraphTerminalNeedsKeymap" xml:space="preserve">
     <value>{item} vyžaduje mapu kláves terminálu. Vyberte ji a uložte změny znovu.</value>
@@ -886,7 +886,7 @@
     <value>Tato změna by poškodila závislou položku ({item}), která ji používá. {reason}</value>
   </data>
   <data name="DefinitionImportBadLayout" xml:space="preserve">
-    <value>Vybraný soubor obsahuje rozložení, které je příliš velké nebo poškozené.</value>
+    <value>Vybraný soubor obsahuje rozvržení, které je příliš velké nebo poškozené.</value>
   </data>
   <data name="DefinitionImportBadLocation" xml:space="preserve">
     <value>Asura toto umístění nemůže otevřít. Vyberte jiný soubor.</value>
@@ -1024,19 +1024,19 @@
     <value>Mapa kláves obsahuje zkratku nebo výchozí mapu kláves, kterou tato verze Asury nemůže použít.</value>
   </data>
   <data name="DefinitionItemNamed" xml:space="preserve">
-    <value>{kind, select, connection {připojení „{name}“} layout {rozložení „{name}“} screen {obrazovka „{name}“} workspace {pracovní prostor „{name}“} theme {motiv „{name}“} terminalProfile {profil terminálu „{name}“} keymap {mapa kláves „{name}“} fileProvider {poskytovatel souborů „{name}“} aiProvider {poskytovatel AI „{name}“} mcpServer {server MCP „{name}“} browserProfile {profil prohlížeče „{name}“} kubernetesConnection {připojení Kubernetes „{name}“} databaseConnection {databázové připojení „{name}“} quickTerminal {nastavení Rychlého terminálu „{name}“} route {trasa „{name}“} networkSettings {nastavení sítě „{name}“} other {položka „{name}“}}</value>
+    <value>{kind, select, connection {připojení „{name}“} layout {rozvržení „{name}“} screen {obrazovka „{name}“} workspace {pracovní prostor „{name}“} theme {motiv „{name}“} terminalProfile {profil terminálu „{name}“} keymap {mapa kláves „{name}“} fileProvider {poskytovatel souborů „{name}“} aiProvider {poskytovatel AI „{name}“} mcpServer {server MCP „{name}“} browserProfile {profil prohlížeče „{name}“} kubernetesConnection {připojení Kubernetes „{name}“} databaseConnection {databázové připojení „{name}“} quickTerminal {nastavení Rychlého terminálu „{name}“} route {trasa „{name}“} networkSettings {nastavení sítě „{name}“} other {položka „{name}“}}</value>
   </data>
   <data name="DefinitionItemNamedAtStart" xml:space="preserve">
-    <value>{kind, select, connection {Připojení „{name}“} layout {Rozložení „{name}“} screen {Obrazovka „{name}“} workspace {Pracovní prostor „{name}“} theme {Motiv „{name}“} terminalProfile {Profil terminálu „{name}“} keymap {Mapa kláves „{name}“} fileProvider {Poskytovatel souborů „{name}“} aiProvider {Poskytovatel AI „{name}“} mcpServer {Server MCP „{name}“} browserProfile {Profil prohlížeče „{name}“} kubernetesConnection {Připojení Kubernetes „{name}“} databaseConnection {Databázové připojení „{name}“} quickTerminal {Nastavení Rychlého terminálu „{name}“} route {Trasa „{name}“} networkSettings {Nastavení sítě „{name}“} other {Položka „{name}“}}</value>
+    <value>{kind, select, connection {Připojení „{name}“} layout {Rozvržení „{name}“} screen {Obrazovka „{name}“} workspace {Pracovní prostor „{name}“} theme {Motiv „{name}“} terminalProfile {Profil terminálu „{name}“} keymap {Mapa kláves „{name}“} fileProvider {Poskytovatel souborů „{name}“} aiProvider {Poskytovatel AI „{name}“} mcpServer {Server MCP „{name}“} browserProfile {Profil prohlížeče „{name}“} kubernetesConnection {Připojení Kubernetes „{name}“} databaseConnection {Databázové připojení „{name}“} quickTerminal {Nastavení Rychlého terminálu „{name}“} route {Trasa „{name}“} networkSettings {Nastavení sítě „{name}“} other {Položka „{name}“}}</value>
   </data>
   <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
     <value>Tato verze Asury nedokáže přečíst jednu z položek. Aktualizujte Asuru a zkuste to znovu.</value>
   </data>
   <data name="DefinitionItemNoun" xml:space="preserve">
-    <value>{kind, select, connection {připojení} layout {rozložení} screen {obrazovka} workspace {pracovní prostor} theme {motiv} terminalProfile {profil terminálu} keymap {mapa kláves} fileProvider {poskytovatel souborů} aiProvider {poskytovatel AI} mcpServer {server MCP} browserProfile {profil prohlížeče} kubernetesConnection {připojení Kubernetes} databaseConnection {databázové připojení} quickTerminal {nastavení Rychlého terminálu} route {trasa} networkSettings {nastavení sítě} other {položka}}</value>
+    <value>{kind, select, connection {připojení} layout {rozvržení} screen {obrazovka} workspace {pracovní prostor} theme {motiv} terminalProfile {profil terminálu} keymap {mapa kláves} fileProvider {poskytovatel souborů} aiProvider {poskytovatel AI} mcpServer {server MCP} browserProfile {profil prohlížeče} kubernetesConnection {připojení Kubernetes} databaseConnection {databázové připojení} quickTerminal {nastavení Rychlého terminálu} route {trasa} networkSettings {nastavení sítě} other {položka}}</value>
   </data>
   <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
-    <value>Obrazovka používá rozložení, panel nebo připojení, které není k dispozici.</value>
+    <value>Obrazovka používá rozvržení, panel nebo připojení, které není k dispozici.</value>
   </data>
   <data name="DefinitionItemSettingsConflict" xml:space="preserve">
     <value>Některá nastavení si vzájemně odporují. Zkontrolujte je a uložte změny znovu.</value>
@@ -1045,7 +1045,7 @@
     <value>Profil terminálu vyžaduje mapu kláves. Vyberte ji a uložte změny znovu.</value>
   </data>
   <data name="DefinitionItemThis" xml:space="preserve">
-    <value>{kind, select, connection {Toto připojení} layout {Toto rozložení} screen {Tato obrazovka} workspace {Tento pracovní prostor} theme {Tento motiv} terminalProfile {Tento profil terminálu} keymap {Tato mapa kláves} fileProvider {Tento poskytovatel souborů} aiProvider {Tento poskytovatel AI} mcpServer {Tento server MCP} browserProfile {Tento profil prohlížeče} kubernetesConnection {Toto připojení Kubernetes} databaseConnection {Toto databázové připojení} quickTerminal {Toto nastavení Rychlého terminálu} route {Tato trasa} networkSettings {Toto nastavení sítě} other {Tato položka}}</value>
+    <value>{kind, select, connection {Toto připojení} layout {Toto rozvržení} screen {Tato obrazovka} workspace {Tento pracovní prostor} theme {Tento motiv} terminalProfile {Tento profil terminálu} keymap {Tato mapa kláves} fileProvider {Tento poskytovatel souborů} aiProvider {Tento poskytovatel AI} mcpServer {Tento server MCP} browserProfile {Tento profil prohlížeče} kubernetesConnection {Toto připojení Kubernetes} databaseConnection {Toto databázové připojení} quickTerminal {Toto nastavení Rychlého terminálu} route {Tato trasa} networkSettings {Toto nastavení sítě} other {Tato položka}}</value>
   </data>
   <data name="DefinitionItemTooLarge" xml:space="preserve">
     <value>Položka je příliš velká pro import nebo export.</value>
@@ -1054,10 +1054,10 @@
     <value>Používá nastavení, které tato verze Asury nerozpoznává.</value>
   </data>
   <data name="DefinitionItemWithArticle" xml:space="preserve">
-    <value>{kind, select, connection {připojení} layout {rozložení} screen {obrazovka} workspace {pracovní prostor} theme {motiv} terminalProfile {profil terminálu} keymap {mapa kláves} fileProvider {poskytovatel souborů} aiProvider {poskytovatel AI} mcpServer {server MCP} browserProfile {profil prohlížeče} kubernetesConnection {připojení Kubernetes} databaseConnection {databázové připojení} quickTerminal {nastavení Rychlého terminálu} route {trasa} networkSettings {nastavení sítě} other {položka}}</value>
+    <value>{kind, select, connection {připojení} layout {rozvržení} screen {obrazovka} workspace {pracovní prostor} theme {motiv} terminalProfile {profil terminálu} keymap {mapa kláves} fileProvider {poskytovatel souborů} aiProvider {poskytovatel AI} mcpServer {server MCP} browserProfile {profil prohlížeče} kubernetesConnection {připojení Kubernetes} databaseConnection {databázové připojení} quickTerminal {nastavení Rychlého terminálu} route {trasa} networkSettings {nastavení sítě} other {položka}}</value>
   </data>
   <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
-    <value>{kind, select, connection {Připojení} layout {Rozložení} screen {Obrazovka} workspace {Pracovní prostor} theme {Motiv} terminalProfile {Profil terminálu} keymap {Mapa kláves} fileProvider {Poskytovatel souborů} aiProvider {Poskytovatel AI} mcpServer {Server MCP} browserProfile {Profil prohlížeče} kubernetesConnection {Připojení Kubernetes} databaseConnection {Databázové připojení} quickTerminal {Nastavení Rychlého terminálu} route {Trasa} networkSettings {Nastavení sítě} other {Položka}}</value>
+    <value>{kind, select, connection {Připojení} layout {Rozvržení} screen {Obrazovka} workspace {Pracovní prostor} theme {Motiv} terminalProfile {Profil terminálu} keymap {Mapa kláves} fileProvider {Poskytovatel souborů} aiProvider {Poskytovatel AI} mcpServer {Server MCP} browserProfile {Profil prohlížeče} kubernetesConnection {Připojení Kubernetes} databaseConnection {Databázové připojení} quickTerminal {Nastavení Rychlého terminálu} route {Trasa} networkSettings {Nastavení sítě} other {Položka}}</value>
   </data>
   <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
     <value>Režim YOLO platí pouze pro jedno spuštění a nelze ho uložit v zásadách agenta.</value>
@@ -1169,7 +1169,7 @@ Automaticky spouští:
     <value>Automaticky spouští: {command}</value>
   </data>
   <data name="DefinitionReviewScreenCopyDetails" xml:space="preserve">
-    <value>Tato importovaná položka používá samostatnou kopii uložené obrazovky, odpojenou od budoucích aktualizací původní obrazovky. Kopie si zachovává zásady agenta a rozložení specifické pro tuto obrazovku, ale místní databázové relace vázané na zařízení vyžadují opětovné připojení; původní uložená obrazovka zůstává beze změny.</value>
+    <value>Tato importovaná položka používá samostatnou kopii uložené obrazovky, odpojenou od budoucích aktualizací původní obrazovky. Kopie si zachovává zásady agenta a rozvržení specifické pro tuto obrazovku, ale místní databázové relace vázané na zařízení vyžadují opětovné připojení; původní uložená obrazovka zůstává beze změny.</value>
   </data>
   <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
     <value>Tato importovaná položka se stane snímkem místním pro pracovní prostor, odpojeným od budoucích aktualizací propojené uložené obrazovky. Její místní databázové relace vázané na zařízení vyžadují opětovné připojení; původní uložená obrazovka zůstává beze změny.</value>
@@ -1211,19 +1211,19 @@ Automaticky spouští:
     <value>Uložená metadata závislostí jsou poškozená.</value>
   </data>
   <data name="DefinitionStoreGraphSaveCanceled" xml:space="preserve">
-    <value>Uložení rozložení a souvisejících položek bylo zrušeno a vráceno zpět.</value>
+    <value>Uložení rozvržení a souvisejících položek bylo zrušeno a vráceno zpět.</value>
   </data>
   <data name="DefinitionStoreItemDamaged" xml:space="preserve">
     <value>Uložená položka je poškozená a nelze ji přečíst.</value>
   </data>
   <data name="DefinitionStoreLayoutSaveCanceled" xml:space="preserve">
-    <value>Uložení rozložení bylo zrušeno a vráceno zpět.</value>
+    <value>Uložení rozvržení bylo zrušeno a vráceno zpět.</value>
   </data>
   <data name="DefinitionStoreLayoutSaveFailed" xml:space="preserve">
-    <value>Asura nemohla rozložení uložit. Zkuste to znovu.</value>
+    <value>Asura nemohla rozvržení uložit. Zkuste to znovu.</value>
   </data>
   <data name="DefinitionStoreLayoutUnwritable" xml:space="preserve">
-    <value>Tato verze Asury nemůže toto rozložení uložit.</value>
+    <value>Tato verze Asury nemůže toto rozvržení uložit.</value>
   </data>
   <data name="DefinitionStoreLoadCanceled" xml:space="preserve">
     <value>Načítání bylo zrušeno.</value>
@@ -1241,7 +1241,7 @@ Automaticky spouští:
     <value>Asura nemohla změnu uložit. Znovu ji otevřete a zkuste to znovu.</value>
   </data>
   <data name="DefinitionStoreScreenUnwritable" xml:space="preserve">
-    <value>Tato verze Asury nemůže uložit jednu z obrazovek, které toto rozložení používají.</value>
+    <value>Tato verze Asury nemůže uložit jednu z obrazovek, které toto rozvržení používají.</value>
   </data>
   <data name="DefinitionStoreUnsupportedKind" xml:space="preserve">
     <value>Asura nemůže tento typ položky uložit.</value>
@@ -1310,13 +1310,13 @@ Automaticky spouští:
     <value>Upravit uloženou obrazovku</value>
   </data>
   <data name="EditorTitleLayout" xml:space="preserve">
-    <value>Rozložení</value>
+    <value>Rozvržení</value>
   </data>
   <data name="EditorTitleLayoutDesigner" xml:space="preserve">
-    <value>Návrhář rozložení</value>
+    <value>Návrhář rozvržení</value>
   </data>
   <data name="EditorTitleNewLayout" xml:space="preserve">
-    <value>Nové rozložení</value>
+    <value>Nové rozvržení</value>
   </data>
   <data name="EditorTitleNewWorkspace" xml:space="preserve">
     <value>Nový pracovní prostor</value>
@@ -1832,7 +1832,7 @@ Automaticky spouští:
     <value>Agent v pracovním prostoru „{workspace}“ se zastavil s chybou. Otevřete panel agenta a podívejte se, co se pokazilo.</value>
   </data>
   <data name="MainAgentRunFailedTitle" xml:space="preserve">
-    <value>Spuštění agenta selhalo</value>
+    <value>Běh agenta selhal</value>
   </data>
   <data name="MainAgentRunning" xml:space="preserve">
     <value>Spuštěno</value>
@@ -2156,7 +2156,7 @@ Automaticky spouští:
     <value>Omezený provoz</value>
   </data>
   <data name="MainMcpEnabledForRuns" xml:space="preserve">
-    <value>Povoleno pro nová spuštění</value>
+    <value>Povoleno pro nové běhy</value>
   </data>
   <data name="MainMcpFailed" xml:space="preserve">
     <value>Selhalo</value>
@@ -2198,7 +2198,7 @@ Automaticky spouští:
     <value>Otestováno {completed}. Nalezeno: {discovered}; {enabled}</value>
   </data>
   <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
-    <value>Otestováno {completed}. Nalezeno: {discovered}; {enabled} Pro spuštění agenta nejsou povoleny žádné nástroje.</value>
+    <value>Otestováno {completed}. Nalezeno: {discovered}; {enabled} Pro běhy agenta nejsou povoleny žádné nástroje.</value>
   </data>
   <data name="MainMcpTestUnavailable" xml:space="preserve">
     <value>Test není k dispozici</value>
@@ -2744,7 +2744,7 @@ Automaticky spouští:
     <value>Vymazat snímek</value>
   </data>
   <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
-    <value>{count, plural, one {# snímek z jednoho předchozího spuštění bude trvale smazán.} few {# snímky z jednoho předchozího spuštění budou trvale smazány.} other {# snímků z jednoho předchozího spuštění bude trvale smazáno.}}</value>
+    <value>{count, plural, one {# snímek z jednoho předchozího běhu bude trvale smazán.} few {# snímky z jednoho předchozího běhu budou trvale smazány.} other {# snímků z jednoho předchozího běhu bude trvale smazáno.}}</value>
   </data>
   <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
     <value>Vymazat tento snímek pro obnovení?</value>
@@ -2759,25 +2759,25 @@ Automaticky spouští:
     <value>Mazání {subject, select, run {uloženého obnovení} other {uložených dat pro obnovení}}…</value>
   </data>
   <data name="RecoveryDescription" xml:space="preserve">
-    <value>Zkontrolujte snímky pro obnovení z předchozích spuštění.</value>
+    <value>Zkontrolujte snímky pro obnovení z předchozích běhů.</value>
   </data>
   <data name="RecoveryEmptyBody" xml:space="preserve">
-    <value>Vlastní snímek tohoto spuštění je chráněn, takže není v seznamu uveden.</value>
+    <value>Vlastní snímek tohoto běhu je chráněn, takže není v seznamu uveden.</value>
   </data>
   <data name="RecoveryEmptyHeading" xml:space="preserve">
     <value>Žádné snímky z dřívějších spuštění</value>
   </data>
   <data name="RecoveryFootnote" xml:space="preserve">
-    <value>Asura je uchovává, aby mohla po pádu znovu otevřít vaši práci. Vlastní snímek tohoto spuštění není uveden.</value>
+    <value>Asura je uchovává, aby mohla po pádu znovu otevřít vaši práci. Vlastní snímek tohoto běhu není uveden.</value>
   </data>
   <data name="RecoveryHeading" xml:space="preserve">
     <value>Data pro obnovení po pádu</value>
   </data>
   <data name="RecoveryInventory" xml:space="preserve">
-    <value>{snapshots, plural, one {# snímek} few {# snímky} other {# snímků}} z {runs, plural, one {# předchozího spuštění} few {# předchozích spuštění} other {# předchozích spuštění}}.</value>
+    <value>{snapshots, plural, one {# snímek} few {# snímky} other {# snímků}} z {runs, plural, one {# předchozího běhu} few {# předchozích běhů} other {# předchozích běhů}}.</value>
   </data>
   <data name="RecoveryInventoryPartial" xml:space="preserve">
-    <value>{snapshots, plural, one {Zobrazuje se # snímek} few {Zobrazují se # snímky} other {Zobrazuje se # snímků}} z {runs, plural, one {# nejnovějšího předchozího spuštění} few {# nejnovějších předchozích spuštění} other {# nejnovějších předchozích spuštění}}. Starší spuštění pro obnovení jsou také uložena.</value>
+    <value>{snapshots, plural, one {Zobrazuje se # snímek} few {Zobrazují se # snímky} other {Zobrazuje se # snímků}} z {runs, plural, one {# nejnovějšího předchozího běhu} few {# nejnovějších předchozích běhů} other {# nejnovějších předchozích běhů}}. Starší běhy pro obnovení jsou také uloženy.</value>
   </data>
   <data name="RecoveryLoadFailed" xml:space="preserve">
     <value>Aplikaci Asura se nepodařilo načíst podrobnosti o datech pro obnovení po pádu. Zkuste to znovu.</value>
@@ -2789,7 +2789,7 @@ Automaticky spouští:
     <value>Nepodařilo se načíst snímky pro obnovení</value>
   </data>
   <data name="RecoveryLoadingBody" xml:space="preserve">
-    <value>Vlastní snímek tohoto spuštění zůstává chráněn, zatímco se načítají dřívější snímky.</value>
+    <value>Vlastní snímek tohoto běhu zůstává chráněn, zatímco se načítají dřívější snímky.</value>
   </data>
   <data name="RecoveryLoadingHeading" xml:space="preserve">
     <value>Načítání snímků pro obnovení…</value>
@@ -2801,7 +2801,7 @@ Automaticky spouští:
     <value>Metadata obnovení po pádu nejsou k dispozici. Žádná data pro obnovení nebyla změněna.</value>
   </data>
   <data name="RecoveryNoData" xml:space="preserve">
-    <value>Žádná uložená data pro obnovení po pádu z předchozích spuštění.</value>
+    <value>Žádná uložená data pro obnovení po pádu z předchozích běhů.</value>
   </data>
   <data name="RecoveryOperationCanceled" xml:space="preserve">
     <value>Operace s daty pro obnovení byla zrušena.</value>
@@ -3107,7 +3107,7 @@ Automaticky spouští:
     <value>Otevřít tento pracovní prostor</value>
   </data>
   <data name="WorkspaceCardSaveLayout" xml:space="preserve">
-    <value>Uložit rozložení pracovního prostoru</value>
+    <value>Uložit rozvržení pracovního prostoru</value>
   </data>
   <data name="WorkspaceCardTerminateName" xml:space="preserve">
     <value>Ukončit tento pracovní prostor</value>

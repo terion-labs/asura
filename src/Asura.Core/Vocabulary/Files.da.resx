@@ -1498,10 +1498,10 @@
     <value>Denne forbindelse beskriver ikke, hvem der kan læse eller ændre dens filer.</value>
   </data>
   <data name="ProviderConfigCredentialEncoding" xml:space="preserve">
-    <value>Udbyderens loginoplysninger skal indeholde gyldig UTF-8-tekst.</value>
+    <value>Udbyderens legitimationsoplysning skal indeholde gyldig UTF-8-tekst.</value>
   </data>
   <data name="ProviderConfigCredentialReadFailed" xml:space="preserve">
-    <value>Asura kunne ikke læse udbyderens loginoplysninger fra {store}. Kontrollér, at den er låst op, og prøv derefter igen.</value>
+    <value>Asura kunne ikke læse udbyderens legitimationsoplysning fra {store}. Kontrollér, at den er låst op, og prøv derefter igen.</value>
   </data>
   <data name="ProviderConfigFtpDataMode" xml:space="preserve">
     <value>FTP-dataforbindelsestilstanden er ugyldig.</value>
@@ -1516,10 +1516,10 @@
     <value>Den lokale udbyderrod skal være en absolut sti.</value>
   </data>
   <data name="ProviderConfigS3CredentialMissing" xml:space="preserve">
-    <value>S3-loginoplysningerne mangler ''{property}''.</value>
+    <value>S3-legitimationsoplysningen mangler ''{property}''.</value>
   </data>
   <data name="ProviderConfigS3CredentialShape" xml:space="preserve">
-    <value>S3-loginoplysningerne skal være et JSON-objekt, der indeholder accessKeyId og secretAccessKey.</value>
+    <value>S3-legitimationsoplysningen skal være et JSON-objekt, der indeholder accessKeyId og secretAccessKey.</value>
   </data>
   <data name="ProviderConfigS3PrefixEmptySegment" xml:space="preserve">
     <value>Et indledende S3-præfiks må ikke indeholde tomme hierarkiske segmenter.</value>
@@ -1537,7 +1537,7 @@
     <value>Udbyderhandlingen blev annulleret.</value>
   </data>
   <data name="ProviderDeferredInitFailed" xml:space="preserve">
-    <value>Udbyderen kunne ikke initialiseres. Gennemgå dens endpoint og loginoplysninger.</value>
+    <value>Udbyderen kunne ikke initialiseres. Gennemgå dens endpoint og legitimationsoplysninger.</value>
   </data>
   <data name="ProviderDeferredUnreachable" xml:space="preserve">
     <value>Udbyderen kunne ikke initialiseres eller nås.</value>
@@ -1552,7 +1552,7 @@
     <value>Filudbyderen gentog et fortsættelsestoken.</value>
   </data>
   <data name="ProviderRuntimeFtpPlaintext" xml:space="preserve">
-    <value>FTP-loginoplysninger og filindhold overføres uden TLS.</value>
+    <value>FTP-legitimationsoplysninger og filindhold overføres uden TLS.</value>
   </data>
   <data name="ProviderRuntimeIdReserved" xml:space="preserve">
     <value>Profil-id'et 'builtin.files.home' er reserveret til den indbyggede Hjem-udbyder.</value>
@@ -1570,7 +1570,7 @@
     <value>Placeringens rodmappe findes ikke. Vælg en anden mappe i Indstillinger.</value>
   </data>
   <data name="ProviderRuntimeS3Prefix" xml:space="preserve">
-    <value>S3-rodpræfikset vælger den indledende browserplacering; adgang på bucket-niveau styres af loginoplysningernes politik.</value>
+    <value>S3-rodpræfikset vælger den indledende browserplacering; adgang på bucket-niveau styres af legitimationsoplysningens politik.</value>
   </data>
   <data name="ProviderRuntimeSettingsInvalid" xml:space="preserve">
     <value>Nogle af denne filplacerings indstillinger er ikke fuldstændige eller ikke gyldige. Kontrollér dem, og prøv derefter igen.</value>
@@ -2107,7 +2107,7 @@
     <value>SFTP-forbindelsen mislykkedes.</value>
   </data>
   <data name="SftpSessionCredentialUnresolved" xml:space="preserve">
-    <value>Kunne ikke finde SFTP-loginoplysningerne.</value>
+    <value>Kunne ikke finde SFTP-legitimationsoplysningen.</value>
   </data>
   <data name="SftpSessionDenied" xml:space="preserve">
     <value>SFTP-serveren nægtede handlingen.</value>

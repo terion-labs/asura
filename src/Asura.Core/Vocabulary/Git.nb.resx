@@ -145,7 +145,7 @@
     <value>Tilkoblingen mislyktes.</value>
   </data>
   <data name="ClientCredentialsNotSaved" xml:space="preserve">
-    <value>Git-operasjonen var vellykket, men påloggingsinformasjonen kunne ikke lagres.</value>
+    <value>Git-operasjonen var vellykket, men legitimasjonen kunne ikke lagres.</value>
   </data>
   <data name="ClientExitCode" xml:space="preserve">
     <value>Git avsluttet med kode {code}.</value>
@@ -214,13 +214,13 @@
     <value>Asura kunne ikke lese hostingkontoene dine fra {store}. Kontroller at den er låst opp, og prøv deretter igjen.</value>
   </data>
   <data name="ClientHostingApiAddress" xml:space="preserve">
-    <value>Bruk en HTTPS API-basis-URL uten påloggingsinformasjon, spørring eller fragment.</value>
+    <value>Bruk en HTTPS API-basis-URL uten legitimasjon, spørring eller fragment.</value>
   </data>
   <data name="ClientHostingCloneMismatch" xml:space="preserve">
     <value>Kloneadressen tilhører ikke den valgte hostingkontoen.</value>
   </data>
   <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
-    <value>Lagret påloggingsinformasjon for kontoen er ugyldig.</value>
+    <value>Lagret legitimasjon for kontoen er ugyldig.</value>
   </data>
   <data name="ClientHostingHttpStatus" xml:space="preserve">
     <value>Hostingleverandøren returnerte HTTP {status}.</value>
@@ -229,7 +229,7 @@
     <value>Kunne ikke lese listen over hostingrepositoryer. Kontroller tilkoblingen og API-adressen.</value>
   </data>
   <data name="ClientHostingRemoveFailed" xml:space="preserve">
-    <value>Kunne ikke fjerne påloggingsinformasjon for hosting.</value>
+    <value>Kunne ikke fjerne legitimasjon for hosting.</value>
   </data>
   <data name="ClientHostingResponseTooLarge" xml:space="preserve">
     <value>Svaret fra leverandøren overskrider grensen for repositorieleseren.</value>
@@ -1629,7 +1629,7 @@ Ekstern: {remote}</value>
     <value>Dette repositoriet har bare sin hoved-worktree, som Git ikke låser eller fjerner. Legg til en worktree først.</value>
   </data>
   <data name="NoLinkedWorktreesTitle" xml:space="preserve">
-    <value>Ingen koblede arbeidstrær</value>
+    <value>Ingen koblede worktrees</value>
   </data>
   <data name="OpenContextFileMissing" xml:space="preserve">
     <value>Den valgte filen finnes ikke i gjeldende arbeidstre.</value>
@@ -1674,7 +1674,7 @@ Ekstern: {remote}</value>
     <value>Legg til ekstern…</value>
   </data>
   <data name="PanelAddSubmoduleMenu" xml:space="preserve">
-    <value>Legg til submodul…</value>
+    <value>Legg til undermodul…</value>
   </data>
   <data name="PanelAddWorktreeMenu" xml:space="preserve">
     <value>Legg til worktree…</value>
@@ -1710,7 +1710,7 @@ Ekstern: {remote}</value>
     <value>Gren</value>
   </data>
   <data name="PanelBranchMenuTooltip" xml:space="preserve">
-    <value>Kommandoer for grener, historikk og arbeidstrær</value>
+    <value>Kommandoer for grener, historikk og worktrees</value>
   </data>
   <data name="PanelBranchName" xml:space="preserve">
     <value>Gren</value>
@@ -1866,7 +1866,7 @@ Ekstern: {remote}</value>
     <value>Initialiser…</value>
   </data>
   <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
-    <value>Initialiser submoduler…</value>
+    <value>Initialiser undermoduler…</value>
   </data>
   <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
     <value>Interaktiv rebase…</value>
@@ -2031,7 +2031,7 @@ Ekstern: {remote}</value>
     <value>Eksterne</value>
   </data>
   <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
-    <value>Fjern submodul…</value>
+    <value>Fjern undermodul…</value>
   </data>
   <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
     <value>Fjern oppstrøms…</value>
@@ -2181,16 +2181,16 @@ Ekstern: {remote}</value>
     <value>Åpne et repositorium</value>
   </data>
   <data name="PanelSubmodulesLabel" xml:space="preserve">
-    <value>Submoduler</value>
+    <value>Undermoduler</value>
   </data>
   <data name="PanelSubmodulesMenu" xml:space="preserve">
-    <value>Submoduler</value>
+    <value>Undermoduler</value>
   </data>
   <data name="PanelSubmodulesName" xml:space="preserve">
-    <value>Submoduler</value>
+    <value>Undermoduler</value>
   </data>
   <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
-    <value>Synkroniser submoduler…</value>
+    <value>Synkroniser undermoduler…</value>
   </data>
   <data name="PanelTagsLabel" xml:space="preserve">
     <value>Tagger</value>
@@ -2256,16 +2256,16 @@ Ekstern: {remote}</value>
     <value>Slutt å spore mønster…</value>
   </data>
   <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
-    <value>Oppdater submoduler…</value>
+    <value>Oppdater undermoduler…</value>
   </data>
   <data name="PanelWorktreesLabel" xml:space="preserve">
-    <value>Arbeidstrær</value>
+    <value>Worktrees</value>
   </data>
   <data name="PanelWorktreesMenu" xml:space="preserve">
-    <value>Arbeidstrær</value>
+    <value>Worktrees</value>
   </data>
   <data name="PanelWorktreesName" xml:space="preserve">
-    <value>Arbeidstrær</value>
+    <value>Worktrees</value>
   </data>
   <data name="PatchContentField" xml:space="preserve">
     <value>Patch-innhold</value>
@@ -3143,7 +3143,7 @@ Ekstern: {remote}</value>
     <value>Fjern worktree</value>
   </data>
   <data name="WorktreeRemoveDetail" xml:space="preserve">
-    <value>Git fjerner bare rene arbeidstrær. Arbeidstrær med lokale endringer eller en lås blir ikke fjernet.</value>
+    <value>Git fjerner bare rene worktrees. Worktrees med lokale endringer eller en lås blir ikke fjernet.</value>
   </data>
   <data name="WorktreeRemoveVerb" xml:space="preserve">
     <value>Fjern</value>

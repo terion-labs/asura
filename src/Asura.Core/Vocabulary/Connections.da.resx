@@ -1480,13 +1480,13 @@
     <value>Arbejdsområder med egne indstillinger</value>
   </data>
   <data name="NetworkingRoutesDescription" xml:space="preserve">
-    <value>Gemte proxyer og VPN'er, som alle arbejdsområder kan bruge. Adgangsoplysninger bliver i {store}.</value>
+    <value>Gemte proxyer og VPN'er, som alle arbejdsområder kan bruge. Legitimationsoplysninger bliver i {store}.</value>
   </data>
   <data name="NetworkingRoutesHeading" xml:space="preserve">
     <value>Ruter</value>
   </data>
   <data name="NewConnectionCredentialButtonName" xml:space="preserve">
-    <value>Ny adgangsoplysning til forbindelse</value>
+    <value>Ny legitimationsoplysning til forbindelse</value>
   </data>
   <data name="NewConnectionEllipsis" xml:space="preserve">
     <value>Ny forbindelse…</value>
@@ -1495,10 +1495,10 @@
     <value>Ny forbindelse</value>
   </data>
   <data name="NewCredentialButton" xml:space="preserve">
-    <value>Ny adgangsoplysning…</value>
+    <value>Ny legitimationsoplysning…</value>
   </data>
   <data name="NewFileCredentialButtonName" xml:space="preserve">
-    <value>Ny adgangsoplysning til filforbindelse</value>
+    <value>Ny legitimationsoplysning til filforbindelse</value>
   </data>
   <data name="NewPassphraseButton" xml:space="preserve">
     <value>Ny adgangsfrase…</value>
@@ -1513,7 +1513,7 @@
     <value>Ny rute</value>
   </data>
   <data name="NoCredentialDetail" xml:space="preserve">
-    <value>Brug ikke en adgangsoplysning til dette felt.</value>
+    <value>Brug ikke en legitimationsoplysning til dette felt.</value>
   </data>
   <data name="NoPassphraseOption" xml:space="preserve">
     <value>Ingen adgangsfrase</value>
@@ -1525,7 +1525,7 @@
     <value>Ingen tilgængelige ruter</value>
   </data>
   <data name="NoStoredCredentialOption" xml:space="preserve">
-    <value>Ingen gemt adgangsoplysning</value>
+    <value>Ingen gemt legitimationsoplysning</value>
   </data>
   <data name="OpenNetworkingSettingsName" xml:space="preserve">
     <value>Åbn netværksindstillinger</value>
@@ -1543,10 +1543,10 @@
     <value>Valgfri. Uden en gemt adgangskode bliver du spurgt hver gang, ruten opretter forbindelse.</value>
   </data>
   <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
-    <value>Adgangsoplysning til OpenVPN-profil</value>
+    <value>Legitimationsoplysning til OpenVPN-profil</value>
   </data>
   <data name="OpenVpnProfileReferenceRequired" xml:space="preserve">
-    <value>Angiv referencen til OpenVPN-profilens adgangsoplysning.</value>
+    <value>Angiv referencen til OpenVPN-profilens legitimationsoplysning.</value>
   </data>
   <data name="OpenVpnUsernameFieldName" xml:space="preserve">
     <value>OpenVPN-brugernavn</value>
@@ -1606,10 +1606,10 @@
     <value>Angiv adgangskoden til denne forbindelse.</value>
   </data>
   <data name="PreparingCredentialsDetail" xml:space="preserve">
-    <value>Forbereder adgangsoplysninger…</value>
+    <value>Forbereder legitimationsoplysninger…</value>
   </data>
   <data name="PreviousCredentialNotReplaced" xml:space="preserve">
-    <value>Den tidligere adgangsoplysning kunne ikke erstattes, fordi {store} ikke fjernede den. Prøv igen.</value>
+    <value>Den tidligere legitimationsoplysning kunne ikke erstattes, fordi {store} ikke fjernede den. Prøv igen.</value>
   </data>
   <data name="PrivateKeyPassphrasePickerName" xml:space="preserve">
     <value>Adgangsfrase til privat nøgle</value>
@@ -1627,7 +1627,7 @@
     <value>Bygger startplan</value>
   </data>
   <data name="ProgressCheckingCredentials" xml:space="preserve">
-    <value>Kontrollerer adgangsoplysninger</value>
+    <value>Kontrollerer legitimationsoplysninger</value>
   </data>
   <data name="ProgressDetectingRuntime" xml:space="preserve">
     <value>Registrerer runtime</value>
@@ -1681,7 +1681,7 @@
     <value>Påkrævet, når du bruger en adgangskode.</value>
   </data>
   <data name="ReadingRouteCredentialsDetail" xml:space="preserve">
-    <value>Læser denne rutes adgangsoplysninger fra {store}…</value>
+    <value>Læser denne rutes legitimationsoplysninger fra {store}…</value>
   </data>
   <data name="RecoveryEditProfile" xml:space="preserve">
     <value>Rediger forbindelsen, og prøv igen.</value>
@@ -1732,7 +1732,7 @@
     <value>Erstat betroet nøgle</value>
   </data>
   <data name="ReplacementValueRequired" xml:space="preserve">
-    <value>Angiv en erstatningsværdi, før du roterer adgangsoplysningen.</value>
+    <value>Angiv en erstatningsværdi, før du roterer legitimationsoplysningen.</value>
   </data>
   <data name="RepositoryBrowseRefusedFallback" xml:space="preserve">
     <value>Asura kan ikke gennemse efter et repository med disse indstillinger. Kontroller værts- og loginværdierne, og prøv igen.</value>
@@ -1777,7 +1777,7 @@
     <value>Forbindelsestests er ikke tilgængelige, før de kan bruge arbejdsområdets aktive netværksrute.</value>
   </data>
   <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
-    <value>{store} kunne ikke levere detaljerne for denne rutes adgangsoplysninger.</value>
+    <value>{store} kunne ikke levere detaljerne for denne rutes legitimationsoplysninger.</value>
   </data>
   <data name="RouteDeleteFailed" xml:space="preserve">
     <value>Asura kunne ikke slette ruten. Prøv igen.</value>
@@ -1786,13 +1786,13 @@
     <value>Slettede {name}.</value>
   </data>
   <data name="RouteDeletedCredentialNotRemoved" xml:space="preserve">
-    <value>Slettede "{name}", men en adgangsoplysning kunne ikke fjernes fra {store}. Slet den under Indstillinger › Sikkerhed og hemmeligheder.</value>
+    <value>Slettede "{name}", men en legitimationsoplysning kunne ikke fjernes fra {store}. Slet den under Indstillinger › Sikkerhed og hemmeligheder.</value>
   </data>
   <data name="RouteDraftDiscardedCredentialNotRemoved" xml:space="preserve">
-    <value>Rutekladden blev kasseret, men en ubrugt adgangsoplysning kunne ikke fjernes fra {store}. Slet den under Indstillinger › Sikkerhed og hemmeligheder.</value>
+    <value>Rutekladden blev kasseret, men en ubrugt legitimationsoplysning kunne ikke fjernes fra {store}. Slet den under Indstillinger › Sikkerhed og hemmeligheder.</value>
   </data>
   <data name="RouteEditorSubtitle" xml:space="preserve">
-    <value>Forbindelsen gemmer referencer til adgangsoplysninger; værdierne bliver i {store}.</value>
+    <value>Forbindelsen gemmer referencer til legitimationsoplysninger; værdierne bliver i {store}.</value>
   </data>
   <data name="RouteKindAnyConnectDescription" xml:space="preserve">
     <value>Cisco AnyConnect-kompatibel gateway via OpenConnect.</value>
@@ -1831,7 +1831,7 @@
     <value>Asura kunne ikke gemme ruten. Prøv igen.</value>
   </data>
   <data name="RouteSaveFailedCredentialNotRemoved" xml:space="preserve">
-    <value>{message} En ubrugt adgangsoplysning kunne ikke fjernes fra {store}.</value>
+    <value>{message} En ubrugt legitimationsoplysning kunne ikke fjernes fra {store}.</value>
   </data>
   <data name="RouteSaveRefusedFallback" xml:space="preserve">
     <value>Asura kan ikke gemme ruten med disse indstillinger. Kontroller hver værdi, og gem igen.</value>
@@ -1840,7 +1840,7 @@
     <value>Gemte {name}.</value>
   </data>
   <data name="RouteSavedCredentialNotRemoved" xml:space="preserve">
-    <value>Gemte "{name}", men en gammel adgangsoplysning kunne ikke fjernes fra {store}. Slet den under Indstillinger › Sikkerhed og hemmeligheder.</value>
+    <value>Gemte "{name}", men en gammel legitimationsoplysning kunne ikke fjernes fra {store}. Slet den under Indstillinger › Sikkerhed og hemmeligheder.</value>
   </data>
   <data name="RouteSettingsControlCharacters" xml:space="preserve">
     <value>Fjern linjeskift og andre kontroltegn fra rutens indstillinger.</value>
@@ -1870,10 +1870,10 @@
     <value>Asura kunne ikke afslutte testen af ruten. Prøv igen.</value>
   </data>
   <data name="RouteTestCredentialCleanupFailedDetail" xml:space="preserve">
-    <value>En midlertidig test-adgangsoplysning kunne ikke fjernes fra {store}. Annuller kladden for at prøve igen.</value>
+    <value>En midlertidig test-legitimationsoplysning kunne ikke fjernes fra {store}. Annuller kladden for at prøve igen.</value>
   </data>
   <data name="RouteTestCredentialCleanupFailedStatus" xml:space="preserve">
-    <value>Oprydning af adgangsoplysning mislykkedes</value>
+    <value>Oprydning af legitimationsoplysning mislykkedes</value>
   </data>
   <data name="RouteTestNotTestedDetail" xml:space="preserve">
     <value>Tester den aktuelle kladde uden at gemme den.</value>
@@ -1936,10 +1936,10 @@
     <value>Gem rute</value>
   </data>
   <data name="SavedCredentialHeading" xml:space="preserve">
-    <value>Gemt adgangsoplysning</value>
+    <value>Gemt legitimationsoplysning</value>
   </data>
   <data name="SavedCredentialUnavailableOption" xml:space="preserve">
-    <value>Gemt adgangsoplysning er ikke tilgængelig</value>
+    <value>Gemt legitimationsoplysning er ikke tilgængelig</value>
   </data>
   <data name="SavedSshConnectionPickerName" xml:space="preserve">
     <value>Brug en gemt SSH-forbindelse</value>
@@ -1948,16 +1948,16 @@
     <value>Angiv manuelt</value>
   </data>
   <data name="SavedSshSourceManualHint" xml:space="preserve">
-    <value>Angiv vært og adgangsoplysninger nedenfor.</value>
+    <value>Angiv vært og legitimationsoplysninger nedenfor.</value>
   </data>
   <data name="SavedSshSourceReferenceHint" xml:space="preserve">
-    <value>Bruger denne forbindelses vært og adgangsoplysninger. Ændringer til den gælder også her.</value>
+    <value>Bruger denne forbindelses vært og legitimationsoplysninger. Ændringer til den gælder også her.</value>
   </data>
   <data name="SecretEditorCredentialIdLabel" xml:space="preserve">
-    <value>Adgangsoplysnings-ID</value>
+    <value>Legitimationsoplysnings-ID</value>
   </data>
   <data name="SecretEditorLabelHint" xml:space="preserve">
-    <value>Ændring af etiketten ændrer ikke, hvor denne adgangsoplysning bruges.</value>
+    <value>Ændring af etiketten ændrer ikke, hvor denne legitimationsoplysning bruges.</value>
   </data>
   <data name="SecretEditorReplacementValueHint" xml:space="preserve">
     <value>Rotation erstatter den gemte værdi på stedet, så afhængigheder ikke behøver at blive redigeret.</value>
@@ -1978,7 +1978,7 @@
     <value>Værdier bliver i {store} og vises aldrig.</value>
   </data>
   <data name="SecretEditorTitle" xml:space="preserve">
-    <value>Administrer adgangsoplysning</value>
+    <value>Administrer legitimationsoplysning</value>
   </data>
   <data name="SecretStoreLocalVault" xml:space="preserve">
     <value>den lokale boks</value>
@@ -1993,10 +1993,10 @@
     <value>Gemt i {store}</value>
   </data>
   <data name="SecretStoreUnreachable" xml:space="preserve">
-    <value>Asura kan ikke nå {store}, så den kan ikke gemme adgangsoplysningen. Prøv igen senere.</value>
+    <value>Asura kan ikke nå {store}, så den kan ikke gemme legitimationsoplysningen. Prøv igen senere.</value>
   </data>
   <data name="SftpDescription" xml:space="preserve">
-    <value>SFTP bruger samme SSH-forbindelse og adgangsoplysninger som terminalen.</value>
+    <value>SFTP bruger samme SSH-forbindelse og legitimationsoplysninger som terminalen.</value>
   </data>
   <data name="ShellExecutableHint" xml:space="preserve">
     <value>Lad feltet være tomt for at bruge værtens standardshell.</value>
@@ -2059,7 +2059,7 @@
     <value>SSH-profilen kræver et eksplicit brugernavn for at rute en browser.</value>
   </data>
   <data name="SshTunnelCredentialReadFailed" xml:space="preserve">
-    <value>Asura kunne ikke læse SSH-adgangsoplysningen fra {store}. Kontroller, at den er låst op, og prøv igen.</value>
+    <value>Asura kunne ikke læse SSH-legitimationsoplysningen fra {store}. Kontroller, at den er låst op, og prøv igen.</value>
   </data>
   <data name="SshTunnelCredentialsRejected" xml:space="preserve">
     <value>Serveren accepterede ikke adgangsoplysningerne. Kontroller brugernavnet og adgangskoden eller nøglen i forbindelsen, og prøv igen.</value>
@@ -2245,7 +2245,7 @@
     <value>Forbindelseskonfigurationen er gyldig.</value>
   </data>
   <data name="VerificationConfigurationValidatedTerminal" xml:space="preserve">
-    <value>Runtime- og adgangsoplysningsreferencer er gyldige. Den gemte adgangsoplysning hentes først, når en terminal starter.</value>
+    <value>Runtime- og legitimationsoplysningsreferencer er gyldige. Den gemte legitimationsoplysning hentes først, når en terminal starter.</value>
   </data>
   <data name="VerificationContainerReachable" xml:space="preserve">
     <value>Docker-containeren kan nås.</value>
@@ -2266,10 +2266,10 @@
     <value>Tom, når godkendelse ikke er påkrævet</value>
   </data>
   <data name="WireGuardConfigurationCredentialLabel" xml:space="preserve">
-    <value>Adgangsoplysning til WireGuard-konfiguration</value>
+    <value>Legitimationsoplysning til WireGuard-konfiguration</value>
   </data>
   <data name="WireGuardConfigurationReferenceRequired" xml:space="preserve">
-    <value>Angiv referencen til WireGuard-konfigurationens adgangsoplysning.</value>
+    <value>Angiv referencen til WireGuard-konfigurationens legitimationsoplysning.</value>
   </data>
   <data name="WorkingDirectoryLabel" xml:space="preserve">
     <value>Arbejdsmappe</value>

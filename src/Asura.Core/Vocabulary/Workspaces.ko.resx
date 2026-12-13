@@ -241,7 +241,7 @@
     <value>직접 연결. 작업 공간 트래픽이 이 컴퓨터의 자체 네트워크를 사용합니다.</value>
   </data>
   <data name="DefaultRouteGone" xml:space="preserve">
-    <value>기본 라우트를 더 이상 사용할 수 없습니다.</value>
+    <value>기본 경로를 더 이상 사용할 수 없습니다.</value>
   </data>
   <data name="DefaultRouteWithKillSwitch" xml:space="preserve">
     <value>{name}(킬 스위치 켜짐).</value>
@@ -388,10 +388,10 @@
     <value>프로세스 추가</value>
   </data>
   <data name="EditorAddRouteAccessibleName" xml:space="preserve">
-    <value>이 작업 공간 전용 라우트 추가</value>
+    <value>이 작업 공간 전용 경로 추가</value>
   </data>
   <data name="EditorAddRouteButton" xml:space="preserve">
-    <value>이 작업 공간에 라우트 추가…</value>
+    <value>이 작업 공간에 경로 추가…</value>
   </data>
   <data name="EditorAddStatistics" xml:space="preserve">
     <value>통계 추가</value>
@@ -409,7 +409,7 @@
     <value>터미널 추가</value>
   </data>
   <data name="EditorAgentInEnvironmentDescription" xml:space="preserve">
-    <value>켜져 있으면 이 작업 공간의 라우트를 통해 공급자에 연결하며, 이 컴퓨터에서만 사용할 수 있는 공급자는 선택할 수 없습니다. 꺼져 있으면 이 컴퓨터의 네트워크를 통해 공급자에 연결합니다.</value>
+    <value>켜져 있으면 이 작업 공간의 경로를 통해 공급자에 연결하며, 이 컴퓨터에서만 사용할 수 있는 공급자는 선택할 수 없습니다. 꺼져 있으면 이 컴퓨터의 네트워크를 통해 공급자에 연결합니다.</value>
   </data>
   <data name="EditorAgentInEnvironmentLabel" xml:space="preserve">
     <value>작업 공간 환경에서 AI 에이전트 실행</value>
@@ -457,7 +457,7 @@
     <value>기본값 변경…</value>
   </data>
   <data name="EditorChangeDefaultRouteAccessibleName" xml:space="preserve">
-    <value>네트워킹 설정에서 기본 라우트 변경</value>
+    <value>네트워킹 설정에서 기본 경로 변경</value>
   </data>
   <data name="EditorChangedBeforeSave" xml:space="preserve">
     <value>저장을 시작하기 전에 작업 공간 편집기가 변경되었습니다.</value>
@@ -481,7 +481,7 @@
     <value>연결</value>
   </data>
   <data name="EditorCredentialsDescription" xml:space="preserve">
-    <value>이 작업 공간의 고유 연결 및 라우트를 위해 {store}에 저장됩니다.</value>
+    <value>이 작업 공간의 고유 연결 및 경로를 위해 {store}에 저장됩니다.</value>
   </data>
   <data name="EditorCredentialsHeading" xml:space="preserve">
     <value>자격 증명</value>
@@ -490,7 +490,7 @@
     <value>기본 공급자 및 모델</value>
   </data>
   <data name="EditorDefaultRouteLabel" xml:space="preserve">
-    <value>기본 라우트</value>
+    <value>기본 경로</value>
   </data>
   <data name="EditorDeleteConnectionAccessibleName" xml:space="preserve">
     <value>선택한 연결 삭제</value>
@@ -529,7 +529,7 @@
     <value>끌어서 순서 변경</value>
   </data>
   <data name="EditorEditRouteAccessibleName" xml:space="preserve">
-    <value>라우트 {name} 편집</value>
+    <value>경로 {name} 편집</value>
   </data>
   <data name="EditorEntryConnectionAccessibleName" xml:space="preserve">
     <value>작업 공간 진입 연결</value>
@@ -589,7 +589,7 @@
     <value>작업 공간 킬 스위치</value>
   </data>
   <data name="EditorKillSwitchDescription" xml:space="preserve">
-    <value>라우트 연결에 실패할 경우 직접 연결하지 않고 라우팅된 트래픽을 차단합니다. 격리된 작업 공간은 모든 프로그램에 이를 강제하지만, 격리되지 않은 프로그램은 프록시 설정을 무시할 수 있습니다.</value>
+    <value>경로 연결에 실패할 경우 직접 연결하지 않고 라우팅된 트래픽을 차단합니다. 격리된 작업 공간은 모든 프로그램에 이를 강제하지만, 격리되지 않은 프로그램은 프록시 설정을 무시할 수 있습니다.</value>
   </data>
   <data name="EditorKillSwitchLabel" xml:space="preserve">
     <value>킬 스위치</value>
@@ -616,16 +616,16 @@
     <value>설정에서 공유 연결 관리</value>
   </data>
   <data name="EditorManageRoutesAccessibleName" xml:space="preserve">
-    <value>네트워킹 설정에서 공유 라우트 관리</value>
+    <value>네트워킹 설정에서 공유 경로 관리</value>
   </data>
   <data name="EditorManageRoutesButton" xml:space="preserve">
-    <value>공유 라우트 관리…</value>
+    <value>공유 경로 관리…</value>
   </data>
   <data name="EditorMissingReferences" xml:space="preserve">
     <value>{count, plural, other {#개 탭}}에서 누락된 항목의 대체 대상을 선택하세요. 경고가 표시된 각 탭을 선택하여 수정하세요.</value>
   </data>
   <data name="EditorMissingRoutes" xml:space="preserve">
-    <value>이 작업 공간을 저장하기 전에 누락된 라우트의 선택을 해제하세요.</value>
+    <value>이 작업 공간을 저장하기 전에 누락된 경로의 선택을 해제하세요.</value>
   </data>
   <data name="EditorModelAccessibleName" xml:space="preserve">
     <value>작업 공간 AI 모델</value>
@@ -664,7 +664,7 @@
     <value>허용된 모든 네임스페이스</value>
   </data>
   <data name="EditorNetworkDescription" xml:space="preserve">
-    <value>이 작업 공간의 패널, 연결 및 터미널이 사용하는 프록시 또는 VPN 라우트입니다.</value>
+    <value>이 작업 공간의 패널, 연결 및 터미널이 사용하는 프록시 또는 VPN 경로입니다.</value>
   </data>
   <data name="EditorNetworkSettingsLabel" xml:space="preserve">
     <value>네트워크 설정</value>
@@ -682,7 +682,7 @@
     <value>AI 설정에 구성된 항목 없음</value>
   </data>
   <data name="EditorNoRoutes" xml:space="preserve">
-    <value>저장된 라우트가 아직 없습니다.</value>
+    <value>저장된 경로가 아직 없습니다.</value>
   </data>
   <data name="EditorNoSharedFolders" xml:space="preserve">
     <value>공유된 폴더가 없습니다. 폴더를 추가하기 전까지는 환경 내부 파일만 유지됩니다.</value>
@@ -697,10 +697,10 @@
     <value>이 작업 공간에서 {name} 제공</value>
   </data>
   <data name="EditorOfferedRoutesDescription" xml:space="preserve">
-    <value>이 작업 공간에서 전환할 수 있는 라우트입니다. 공유 라우트와 이 작업 공간 전용으로 추가된 라우트가 포함됩니다.</value>
+    <value>이 작업 공간에서 전환할 수 있는 경로입니다. 공유 경로와 이 작업 공간 전용으로 추가된 경로가 포함됩니다.</value>
   </data>
   <data name="EditorOfferedRoutesLabel" xml:space="preserve">
-    <value>이 작업 공간에서 제공하는 라우트</value>
+    <value>이 작업 공간에서 제공하는 경로</value>
   </data>
   <data name="EditorOwnAiTooltip" xml:space="preserve">
     <value>이 작업 공간에는 고유한 AI 설정이 있습니다</value>
@@ -775,13 +775,13 @@
     <value>복구 필요</value>
   </data>
   <data name="EditorRouteAccessibleName" xml:space="preserve">
-    <value>작업 공간 라우트</value>
+    <value>작업 공간 경로</value>
   </data>
   <data name="EditorRouteDescription" xml:space="preserve">
-    <value>직접 연결 또는 아래에서 제공되는 라우트 중 하나입니다. 설정을 열지 않고도 작업 공간의 제목 표시줄에서 전환할 수 있습니다.</value>
+    <value>직접 연결 또는 아래에서 제공되는 경로 중 하나입니다. 설정을 열지 않고도 작업 공간의 제목 표시줄에서 전환할 수 있습니다.</value>
   </data>
   <data name="EditorRouteLabel" xml:space="preserve">
-    <value>라우트</value>
+    <value>경로</value>
   </data>
   <data name="EditorRuntimeImageAccessibleName" xml:space="preserve">
     <value>작업 공간 환경 이미지</value>
@@ -2359,7 +2359,7 @@
     <value>누락됨 · {name}</value>
   </data>
   <data name="MissingRoutes" xml:space="preserve">
-    <value>누락된 라우트를 제거한 다음 사용 가능한 라우트를 선택하세요.</value>
+    <value>누락된 경로를 제거한 다음 사용 가능한 경로를 선택하세요.</value>
   </data>
   <data name="MissingSetup" xml:space="preserve">
     <value>{count, plural, other {설정이 누락된 #개 패널마다 필요한 {choices} 항목을 선택한 다음 다시 저장하세요.}}</value>
@@ -2383,7 +2383,7 @@
     <value>작업 공간 트래픽이 차단되었습니다. {reason}</value>
   </data>
   <data name="NetworkBrowserSignInResetFailed" xml:space="preserve">
-    <value>Asura가 새 라우트에 대해 브라우저에 저장된 로그인 정보를 지우지 못해 트래픽이 계속 차단됩니다. 다시 시도하려면 라우트를 다시 선택하세요.</value>
+    <value>Asura가 새 경로에 대해 브라우저에 저장된 로그인 정보를 지우지 못해 트래픽이 계속 차단됩니다. 다시 시도하려면 경로를 다시 선택하세요.</value>
   </data>
   <data name="NetworkCompactBlocked" xml:space="preserve">
     <value>트래픽 차단됨</value>
@@ -2401,10 +2401,10 @@
     <value>작업 공간 트래픽이 {route} 라우트를 사용합니다.</value>
   </data>
   <data name="NetworkConnectedTcpDns" xml:space="preserve">
-    <value>작업 공간 TCP 트래픽 및 DNS가 {route} 라우트를 사용합니다. 이 라우트는 다른 UDP 트래픽이나 ping을 지원하지 않습니다.</value>
+    <value>작업 공간 TCP 트래픽 및 DNS가 {route} 경로를 사용합니다. 이 경로는 다른 UDP 트래픽이나 ping을 지원하지 않습니다.</value>
   </data>
   <data name="NetworkConnectedTcpUdp" xml:space="preserve">
-    <value>작업 공간 TCP 및 UDP 트래픽이 {route} 라우트를 사용합니다. 이 라우트는 ping 또는 다른 IP 프로토콜을 지원하지 않습니다.</value>
+    <value>작업 공간 TCP 및 UDP 트래픽이 {route} 경로를 사용합니다. 이 경로는 ping 또는 다른 IP 프로토콜을 지원하지 않습니다.</value>
   </data>
   <data name="NetworkConnectingTo" xml:space="preserve">
     <value>{route}에 연결하는 중.</value>
@@ -2416,13 +2416,13 @@
     <value>네트워크</value>
   </data>
   <data name="NetworkModeCustomSummary" xml:space="preserve">
-    <value>이 작업 공간은 자체 라우트, 킬 스위치 및 제공되는 라우트 목록을 유지합니다.</value>
+    <value>이 작업 공간은 자체 경로, 킬 스위치 및 제공되는 경로 목록을 유지합니다.</value>
   </data>
   <data name="NetworkModeDefaultSummary" xml:space="preserve">
-    <value>{count, plural, =0 {이 작업 공간은 모든 작업 공간의 기본 설정을 따릅니다.} other {이 작업 공간은 모든 작업 공간의 기본 설정을 따릅니다. 자체 라우트 #개가 있으며, 이를 사용하려면 '사용자 지정'을 선택하세요.}}</value>
+    <value>{count, plural, =0 {이 작업 공간은 모든 작업 공간의 기본 설정을 따릅니다.} other {이 작업 공간은 모든 작업 공간의 기본 설정을 따릅니다. 자체 경로 #개가 있으며, 이를 사용하려면 '사용자 지정'을 선택하세요.}}</value>
   </data>
   <data name="NetworkRouteFailed" xml:space="preserve">
-    <value>라우트 연결에 실패했습니다.</value>
+    <value>경로 연결에 실패했습니다.</value>
   </data>
   <data name="NetworkStateBlocked" xml:space="preserve">
     <value>차단됨</value>
@@ -2437,7 +2437,7 @@
     <value>실패</value>
   </data>
   <data name="NetworkStatusDirect" xml:space="preserve">
-    <value>사용 중인 라우트가 없습니다. 작업 공간 트래픽이 직접 연결됩니다.</value>
+    <value>사용 중인 경로가 없습니다. 작업 공간 트래픽이 직접 연결됩니다.</value>
   </data>
   <data name="NetworkSwitchingToDirect" xml:space="preserve">
     <value>직접 연결로 전환하는 중입니다.</value>
@@ -2578,7 +2578,7 @@
     <value>탭 이름 변경</value>
   </data>
   <data name="RouteFallbackName" xml:space="preserve">
-    <value>라우트</value>
+    <value>경로</value>
   </data>
   <data name="RouteKindProxy" xml:space="preserve">
     <value>프록시</value>

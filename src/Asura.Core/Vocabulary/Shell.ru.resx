@@ -1009,7 +1009,7 @@
     <value>В настройках агента используются разрешения, которые эта версия Asura не распознаёт.</value>
   </data>
   <data name="DefinitionItemBrowserDefaultUnusable" xml:space="preserve">
-    <value>Профиль браузера по умолчанию содержит параметры, которые эта версия Asura не может использовать.</value>
+    <value>Профиль браузера по умолчанию содержит настройки, которые эта версия Asura не может использовать.</value>
   </data>
   <data name="DefinitionItemDamaged" xml:space="preserve">
     <value>Элемент повреждён и не может быть прочитан.</value>
@@ -1039,7 +1039,7 @@
     <value>Экран использует макет, панель или подключение, которые недоступны.</value>
   </data>
   <data name="DefinitionItemSettingsConflict" xml:space="preserve">
-    <value>Некоторые из его параметров несовместимы друг с другом. Проверьте их и сохраните снова.</value>
+    <value>Некоторые из его настроек несовместимы друг с другом. Проверьте их и сохраните снова.</value>
   </data>
   <data name="DefinitionItemTerminalNeedsKeymap" xml:space="preserve">
     <value>Профилю терминала требуется схема клавиш. Выберите её и сохраните снова.</value>
@@ -1361,7 +1361,7 @@
     <value>Asura не удалось выполнить эту команду. Повторите попытку.</value>
   </data>
   <data name="FailureConnectionEditor" xml:space="preserve">
-    <value>Asura не удалось завершить редактирование подключения. Проверьте его параметры и повторите попытку.</value>
+    <value>Asura не удалось завершить редактирование подключения. Проверьте его настройки и повторите попытку.</value>
   </data>
   <data name="FailureFileGone" xml:space="preserve">
     <value>Файл или папка больше не существует. Выберите заново.</value>
@@ -1394,7 +1394,7 @@
     <value>Произошла непредвиденная ошибка. Повторите попытку.</value>
   </data>
   <data name="FailureWorkspaceSave" xml:space="preserve">
-    <value>Asura не удалось сохранить рабочее пространство. Проверьте его параметры и повторите сохранение.</value>
+    <value>Asura не удалось сохранить рабочее пространство. Проверьте его настройки и повторите сохранение.</value>
   </data>
   <data name="HistoryChangeAlreadyRunning" xml:space="preserve">
     <value>Другое изменение истории сеансов уже выполняется.</value>
@@ -1646,7 +1646,7 @@
     <value>Закрыть лаунчер новой вкладки или сеанса</value>
   </data>
   <data name="LauncherCloseTooltip" xml:space="preserve">
-    <value>Закрыть окно запуска</value>
+    <value>Закрыть лаунчер</value>
   </data>
   <data name="LauncherDefaultTerminal" xml:space="preserve">
     <value>Терминал по умолчанию</value>
@@ -2114,7 +2114,7 @@
     <value>Изоляция рабочего пространства или монтирования хоста изменились во время восстановления рабочего пространства. Восстановите его снова, чтобы использовать сохранённую конфигурацию.</value>
   </data>
   <data name="MainIsolationRestartFailed" xml:space="preserve">
-    <value>Asura не удалось перезапустить рабочее пространство для применения новых параметров изоляции. Закройте рабочее пространство и откройте его снова.</value>
+    <value>Asura не удалось перезапустить рабочее пространство для применения новых настроек изоляции. Закройте рабочее пространство и откройте его снова.</value>
   </data>
   <data name="MainIsolationServicesUnavailable" xml:space="preserve">
     <value>Службы изоляции рабочих пространств недоступны в этой сборке приложения. На хосте не был запущен ни один процесс.</value>
@@ -2561,7 +2561,7 @@
     <value>Нет результатов</value>
   </data>
   <data name="PaletteNoResultsName" xml:space="preserve">
-    <value>Поиск в панели запуска не дал результатов</value>
+    <value>Поиск в лаунчере не дал результатов</value>
   </data>
   <data name="PaletteNoTargets" xml:space="preserve">
     <value>Нет доступных команд или сохранённых целей запуска.</value>
@@ -3116,7 +3116,7 @@
     <value>Завершить это рабочее пространство и всё, что в нём выполняется</value>
   </data>
   <data name="WorkspaceDiscardChangesMessage" xml:space="preserve">
-    <value>Несохранённый порядок рабочих пространств, вкладки, панели и параметры запуска будут потеряны.</value>
+    <value>Несохранённый порядок рабочих пространств, вкладки, панели и настройки запуска будут потеряны.</value>
   </data>
   <data name="WorkspaceDiscardChangesTitle" xml:space="preserve">
     <value>Отменить изменения рабочего пространства?</value>
@@ -3127,7 +3127,7 @@
 {problems}</value>
   </data>
   <data name="WorkspaceDiscardOnClose" xml:space="preserve">
-    <value>Несохранённый порядок рабочих пространств, вкладки, панели и параметры запуска будут потеряны при {closing, select, quit {выходе из Asura} other {закрытии этого окна}}.</value>
+    <value>Несохранённый порядок рабочих пространств, вкладки, панели и настройки запуска будут потеряны при {closing, select, quit {выходе из Asura} other {закрытии этого окна}}.</value>
   </data>
   <data name="WorkspaceIsolationChangeCanceled" xml:space="preserve">
     <value>Изменение изоляции рабочего пространства отменено.</value>

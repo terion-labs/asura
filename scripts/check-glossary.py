@@ -19,6 +19,7 @@ LOCALE_RESOLUTION_PATH = ROOT / "src" / "Asura.Application" / "Localization" / "
 
 PLACEHOLDER_RE = re.compile(r"\{[^{}]+\}")
 ICU_HEADER_RE = re.compile(r"\{([a-zA-Z0-9_]+)\s*,\s*(?:plural|select)\s*,")
+UKRAINIAN_ASCII_APOSTROPHE_RE = re.compile(r"[А-Яа-яІіЇїЄєҐґ]'[А-Яа-яІіЇїЄєҐґ]")
 
 
 def strip_placeholders(text: str) -> str:
@@ -244,6 +245,14 @@ def check_vocabulary(
                 if entry_id in allowlist or f"{entry_id}:{lang}" in allowlist:
                     continue
 
+                if lang == "uk":
+                    apostrophe_match = UKRAINIAN_ASCII_APOSTROPHE_RE.search(tr_plain)
+                    if apostrophe_match:
+                        errors.append(
+                            f"{res_path.name}: {key}: ASCII apostrophe inside Ukrainian word "
+                            f"'{apostrophe_match.group(0)}' (use typographic U+2019 '’')"
+                        )
+
                 for term in dnt_terms:
                     if not re.search(rf"\b{re.escape(term)}\b", en_plain):
                         continue
@@ -282,8 +291,9 @@ def check_vocabulary(
     majority_cfg = checks.get("majorityCheck")
     if majority_cfg:
         min_messages = int(majority_cfg.get("minMessages", 5))
-        min_ratio = float(majority_cfg.get("minRatio", 0.55))
+        min_ratio = float(majority_cfg.get("minRatio", 0.85))
         term_patterns: dict[str, str] = majority_cfg.get("termPatterns", {})
+        term_excludes: dict[str, str] = majority_cfg.get("termExcludes", {})
         stem_overrides: dict[str, str] = majority_cfg.get("stemOverrides", {})
         for row in rows:
             if row["note"].strip() == "do not translate":
@@ -291,7 +301,13 @@ def check_vocabulary(
             term = row["term"].strip()
             pat_src = term_patterns.get(term, rf"\b{re.escape(term)}s?\b")
             en_pat = re.compile(pat_src, re.IGNORECASE)
-            matched_keys = [k for k, en_plain in en_plain_by_key.items() if en_pat.search(en_plain)]
+            exc_src = term_excludes.get(term)
+            en_exc = re.compile(exc_src, re.IGNORECASE) if exc_src else None
+            matched_keys = [
+                k
+                for k, en_plain in en_plain_by_key.items()
+                if en_pat.search(en_plain) and (en_exc is None or not en_exc.search(en_plain))
+            ]
             if len(matched_keys) < min_messages:
                 continue
             for lang in langs:

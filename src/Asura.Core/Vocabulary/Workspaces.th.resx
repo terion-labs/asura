@@ -91,7 +91,7 @@
     <value>หน้าจอใหม่สำหรับพื้นที่ทำงานนี้</value>
   </data>
   <data name="AddTabNewScreenRowDetail" xml:space="preserve">
-    <value>เลือกเค้าโครง จากนั้นเลือกการเชื่อมต่อสำหรับแต่ละพาเนล</value>
+    <value>เลือกเลย์เอาต์ จากนั้นเลือกการเชื่อมต่อสำหรับแต่ละพาเนล</value>
   </data>
   <data name="AddTabOwnScreenNote" xml:space="preserve">
     <value>หน้าจอนี้เป็นของพื้นที่ทำงานนี้เท่านั้น ไม่มีที่อื่นเปิดใช้งานได้ และการแก้ไขหน้าจอนี้จะไม่กระทบส่วนอื่น</value>
@@ -100,7 +100,7 @@
     <value>หน้าจอ</value>
   </data>
   <data name="AddTabScreenLayoutAccessibleName" xml:space="preserve">
-    <value>เค้าโครงสำหรับหน้าจอใหม่</value>
+    <value>เลย์เอาต์สำหรับหน้าจอใหม่</value>
   </data>
   <data name="AddTabScreenNameAccessibleName" xml:space="preserve">
     <value>ชื่อสำหรับหน้าจอใหม่</value>
@@ -115,10 +115,10 @@
     <value>พื้นที่ทำงานนี้มีผู้ให้บริการ โมเดล คำสั่ง และสิทธิ์เครื่องมือเป็นของตัวเอง</value>
   </data>
   <data name="AutoSaveNotReady" xml:space="preserve">
-    <value>เค้าโครงพื้นที่ทำงานยังไม่พร้อมสำหรับบันทึก รอให้พาเนลเปิดจนเสร็จสิ้นแล้วลองอีกครั้ง</value>
+    <value>เลย์เอาต์พื้นที่ทำงานยังไม่พร้อมสำหรับบันทึก รอให้พาเนลเปิดจนเสร็จสิ้นแล้วลองอีกครั้ง</value>
   </data>
   <data name="AutoSaveSecretStoreLocked" xml:space="preserve">
-    <value>ไม่ได้บันทึกเค้าโครงพื้นที่ทำงานเนื่องจากไม่สามารถปกป้องการเชื่อมต่อฐานข้อมูลได้ โปรดปลดล็อก {store} หรือกู้คืนการเชื่อมต่อ แล้วลองอีกครั้ง พื้นที่ทำงานเดิมยังไม่มีการเปลี่ยนแปลง</value>
+    <value>ไม่ได้บันทึกเลย์เอาต์พื้นที่ทำงานเนื่องจากไม่สามารถปกป้องการเชื่อมต่อฐานข้อมูลได้ โปรดปลดล็อก {store} หรือกู้คืนการเชื่อมต่อ แล้วลองอีกครั้ง พื้นที่ทำงานเดิมยังไม่มีการเปลี่ยนแปลง</value>
   </data>
   <data name="BrowserProfileDescription" xml:space="preserve">
     <value>แชร์คุกกี้และพื้นที่จัดเก็บของเว็บไซต์กับพื้นที่ทำงานอื่นสำหรับเซสชันแอปนี้ หรือแยกพื้นที่ทำงานนี้ไว้ต่างหาก</value>
@@ -136,7 +136,7 @@
     <value>ใช้โปรไฟล์ส่วนกลางร่วมกัน</value>
   </data>
   <data name="CannotSaveLayoutYet" xml:space="preserve">
-    <value>Asura ยังไม่สามารถบันทึกเค้าโครงได้ {problems}</value>
+    <value>Asura ยังไม่สามารถบันทึกเลย์เอาต์ได้ {problems}</value>
   </data>
   <data name="CannotSaveYet" xml:space="preserve">
     <value>Asura ยังไม่สามารถบันทึกพื้นที่ทำงานได้ {problems}</value>
@@ -145,16 +145,16 @@
     <value>พื้นที่ทำงาน {name} มีอยู่เสมอและไม่สามารถลบได้</value>
   </data>
   <data name="CatalogLayoutMissing" xml:space="preserve">
-    <value>ไม่มีเค้าโครงที่เลือกอยู่อีกต่อไป</value>
+    <value>ไม่มีเลย์เอาต์ที่เลือกอยู่อีกต่อไป</value>
   </data>
   <data name="CatalogPanelConnectionMissing" xml:space="preserve">
     <value>มีพาเนลที่ใช้การเชื่อมต่อที่ไม่มีอยู่อีกต่อไป โปรดเลือกการเชื่อมต่ออื่นให้พาเนลนั้น</value>
   </data>
   <data name="CatalogScreenWouldBreak" xml:space="preserve">
-    <value>การเปลี่ยนแปลงนี้จะทำให้หน้าจอที่บันทึกไว้ “{screen}” เสียหาย แก้ไขหน้าจอดังกล่าวก่อน แล้วจึงบันทึกเค้าโครงอีกครั้ง</value>
+    <value>การเปลี่ยนแปลงนี้จะทำให้หน้าจอที่บันทึกไว้ “{screen}” เสียหาย แก้ไขหน้าจอดังกล่าวก่อน แล้วจึงบันทึกเลย์เอาต์อีกครั้ง</value>
   </data>
   <data name="CatalogWorkspaceDependencyMissing" xml:space="preserve">
-    <value>{kind, select, connection {พื้นที่ทำงานใช้การเชื่อมต่อที่ไม่มีอยู่อีกต่อไป เลือกการเชื่อมต่ออื่นหรือลบออกจากพื้นที่ทำงาน} screen {พื้นที่ทำงานใช้หน้าจอที่บันทึกไว้ที่ไม่มีอยู่อีกต่อไป เลือกหน้าจอที่บันทึกไว้อื่นหรือลบออกจากพื้นที่ทำงาน} layout {พื้นที่ทำงานใช้เค้าโครงที่ไม่มีอยู่อีกต่อไป เลือกเค้าโครงอื่นหรือลบออกจากพื้นที่ทำงาน} fileProvider {พื้นที่ทำงานใช้ผู้ให้บริการไฟล์ที่ไม่มีอยู่อีกต่อไป เลือกผู้ให้บริการไฟล์อื่นหรือลบออกจากพื้นที่ทำงาน} other {พื้นที่ทำงานใช้รายการที่ไม่มีอยู่อีกต่อไป ลบรายการนั้นออกจากพื้นที่ทำงาน}}</value>
+    <value>{kind, select, connection {พื้นที่ทำงานใช้การเชื่อมต่อที่ไม่มีอยู่อีกต่อไป เลือกการเชื่อมต่ออื่นหรือลบออกจากพื้นที่ทำงาน} screen {พื้นที่ทำงานใช้หน้าจอที่บันทึกไว้ที่ไม่มีอยู่อีกต่อไป เลือกหน้าจอที่บันทึกไว้อื่นหรือลบออกจากพื้นที่ทำงาน} layout {พื้นที่ทำงานใช้เลย์เอาต์ที่ไม่มีอยู่อีกต่อไป เลือกเลย์เอาต์อื่นหรือลบออกจากพื้นที่ทำงาน} fileProvider {พื้นที่ทำงานใช้ผู้ให้บริการไฟล์ที่ไม่มีอยู่อีกต่อไป เลือกผู้ให้บริการไฟล์อื่นหรือลบออกจากพื้นที่ทำงาน} other {พื้นที่ทำงานใช้รายการที่ไม่มีอยู่อีกต่อไป ลบรายการนั้นออกจากพื้นที่ทำงาน}}</value>
   </data>
   <data name="CatalogWorkspaceGoneNothingAdded" xml:space="preserve">
     <value>ไม่มีพื้นที่ทำงานนั้นอยู่อีกต่อไป จึงไม่สามารถเพิ่มสิ่งใดเข้าไปได้</value>
@@ -265,25 +265,25 @@
     <value>เพิ่มพาเนล</value>
   </data>
   <data name="DesignerCanvasName" xml:space="preserve">
-    <value>แคนวาสเค้าโครงที่แก้ไขได้</value>
+    <value>แคนวาสเลย์เอาต์ที่แก้ไขได้</value>
   </data>
   <data name="DesignerGridHint" xml:space="preserve">
     <value>แบ่งจากส่วนหัวของพาเนล · ลากเส้นแบ่งเพื่อปรับขนาด · ลากพาเนลไปวางบนอีกพาเนลเพื่อจัดเรียงใหม่</value>
   </data>
   <data name="DesignerLayoutName" xml:space="preserve">
-    <value>ชื่อเค้าโครง</value>
+    <value>ชื่อเลย์เอาต์</value>
   </data>
   <data name="DesignerLayoutNameWatermark" xml:space="preserve">
-    <value>เค้าโครงของฉัน</value>
+    <value>เลย์เอาต์ของฉัน</value>
   </data>
   <data name="DesignerNeedsOnePanel" xml:space="preserve">
-    <value>เค้าโครงต้องมีอย่างน้อยหนึ่งพาเนล</value>
+    <value>เลย์เอาต์ต้องมีอย่างน้อยหนึ่งพาเนล</value>
   </data>
   <data name="DesignerNothingToSplit" xml:space="preserve">
-    <value>เค้าโครงไม่มีพาเนลที่จะแบ่ง</value>
+    <value>เลย์เอาต์ไม่มีพาเนลที่จะแบ่ง</value>
   </data>
   <data name="DesignerPanelGone" xml:space="preserve">
-    <value>ไม่มีพาเนลนั้นอยู่ในเค้าโครงอีกต่อไป</value>
+    <value>ไม่มีพาเนลนั้นอยู่ในเลย์เอาต์อีกต่อไป</value>
   </data>
   <data name="DesignerPanelLabel" xml:space="preserve">
     <value>พาเนล {order}</value>
@@ -292,19 +292,19 @@
     <value>พาเนล</value>
   </data>
   <data name="DesignerPanelsNote" xml:space="preserve">
-    <value>พาเนลของเค้าโครงจะเริ่มต้นแบบว่างเปล่า เลือกว่าจะให้แต่ละพาเนลเปิดอะไรเมื่อคุณใช้เค้าโครงในหน้าจอ</value>
+    <value>พาเนลของเลย์เอาต์จะเริ่มต้นแบบว่างเปล่า เลือกว่าจะให้แต่ละพาเนลเปิดอะไรเมื่อคุณใช้เลย์เอาต์ในหน้าจอ</value>
   </data>
   <data name="DesignerRemovePanelAccessibleName" xml:space="preserve">
     <value>ลบ {panel}</value>
   </data>
   <data name="DesignerResetLayout" xml:space="preserve">
-    <value>รีเซ็ตเค้าโครง</value>
+    <value>รีเซ็ตเลย์เอาต์</value>
   </data>
   <data name="DesignerResetLayoutTooltip" xml:space="preserve">
-    <value>กู้คืนเค้าโครงที่บันทึกไว้</value>
+    <value>กู้คืนเลย์เอาต์ที่บันทึกไว้</value>
   </data>
   <data name="DesignerSavedLayoutsHeading" xml:space="preserve">
-    <value>เค้าโครงที่บันทึกไว้</value>
+    <value>เลย์เอาต์ที่บันทึกไว้</value>
   </data>
   <data name="DesignerSelectPanelFirst" xml:space="preserve">
     <value>เลือกพาเนลก่อน</value>
@@ -322,13 +322,13 @@
     <value>แบ่ง {panel} เป็นบนและล่าง</value>
   </data>
   <data name="DesignerTitle" xml:space="preserve">
-    <value>ตัวออกแบบเค้าโครง</value>
+    <value>ตัวออกแบบเลย์เอาต์</value>
   </data>
   <data name="DirtyStatusNew" xml:space="preserve">
     <value>พื้นที่ทำงานใหม่ที่ยังไม่บันทึก</value>
   </data>
   <data name="DirtyStatusNewLayout" xml:space="preserve">
-    <value>เค้าโครงใหม่ที่ยังไม่บันทึก</value>
+    <value>เลย์เอาต์ใหม่ที่ยังไม่บันทึก</value>
   </data>
   <data name="DirtyStatusNewScreen" xml:space="preserve">
     <value>หน้าจอใหม่ที่ยังไม่บันทึก</value>
@@ -598,16 +598,16 @@
     <value>การเชื่อมต่อ Kubernetes</value>
   </data>
   <data name="EditorKubernetesNamespaceAccessibleName" xml:space="preserve">
-    <value>เนมสเปซ Kubernetes</value>
+    <value>Namespace ของ Kubernetes</value>
   </data>
   <data name="EditorLayoutLabel" xml:space="preserve">
-    <value>เค้าโครง</value>
+    <value>เลย์เอาต์</value>
   </data>
   <data name="EditorLayoutMissing" xml:space="preserve">
-    <value>เค้าโครงที่บันทึกไว้หรือพาเนลใดพาเนลหนึ่งขาดหายไป</value>
+    <value>เลย์เอาต์ที่บันทึกไว้หรือพาเนลใดพาเนลหนึ่งขาดหายไป</value>
   </data>
   <data name="EditorLayoutSlotLabel" xml:space="preserve">
-    <value>ช่องเค้าโครง</value>
+    <value>ช่องเลย์เอาต์</value>
   </data>
   <data name="EditorManageButton" xml:space="preserve">
     <value>จัดการ…</value>
@@ -661,7 +661,7 @@
     <value>ปฏิบัติการ</value>
   </data>
   <data name="EditorNamespaceWatermark" xml:space="preserve">
-    <value>เนมสเปซทั้งหมดที่ได้รับอนุญาต</value>
+    <value>Namespace ทั้งหมดที่ได้รับอนุญาต</value>
   </data>
   <data name="EditorNetworkDescription" xml:space="preserve">
     <value>เส้นทางพร็อกซีหรือ VPN ที่พาเนล การเชื่อมต่อ และเทอร์มินัลของพื้นที่ทำงานนี้ใช้</value>
@@ -910,7 +910,7 @@
     <value>ขาดการเชื่อมต่อ</value>
   </data>
   <data name="EntryMissingReference" xml:space="preserve">
-    <value>“{name}” ใช้หน้าจอหรือเค้าโครงที่ไม่มีอยู่อีกต่อไป เลือกรายการอื่นหรือลบออก</value>
+    <value>“{name}” ใช้หน้าจอหรือเลย์เอาต์ที่ไม่มีอยู่อีกต่อไป เลือกรายการอื่นหรือลบออก</value>
   </data>
   <data name="EntryMissingScreen" xml:space="preserve">
     <value>ขาดหน้าจอที่บันทึกไว้</value>
@@ -1270,10 +1270,10 @@
     <value>ติดตั้ง {runtime}…</value>
   </data>
   <data name="IsolationInstallRuntimeAccessibleName" xml:space="preserve">
-    <value>ติดตั้งรันไทม์สำหรับแยกสภาพแวดล้อมพื้นที่ทำงาน</value>
+    <value>ติดตั้งรันไทม์สำหรับแยกส่วนพื้นที่ทำงาน</value>
   </data>
   <data name="IsolationInstallRuntimeButton" xml:space="preserve">
-    <value>ติดตั้งรันไทม์แยกสภาพแวดล้อม…</value>
+    <value>ติดตั้งรันไทม์การแยกส่วน…</value>
   </data>
   <data name="IsolationInstallRuntimeDescription" xml:space="preserve">
     <value>Asura ใช้ {runtime} เพื่อสร้างสภาพแวดล้อมแยกแบบถาวรของพื้นที่ทำงานนี้ ติดตั้งและเริ่มการทำงานของ {runtime} แล้วรีสตาร์ท Asura</value>
@@ -1285,10 +1285,10 @@
     <value>ติดตั้งรันไทม์สำหรับการแยกส่วนพื้นที่ทำงานที่รองรับก่อนเปิดใช้การแยกส่วน</value>
   </data>
   <data name="IsolationNoInstaller" xml:space="preserve">
-    <value>ไม่มีตัวติดตั้งรันไทม์สำหรับแยกสภาพแวดล้อมพื้นที่ทำงานบนโฮสต์นี้</value>
+    <value>ไม่มีตัวติดตั้งรันไทม์สำหรับแยกส่วนพื้นที่ทำงานบนโฮสต์นี้</value>
   </data>
   <data name="IsolationNoRuntimeDescription" xml:space="preserve">
-    <value>ไม่มีรันไทม์สำหรับแยกสภาพแวดล้อมพื้นที่ทำงานที่พร้อมใช้งานสำหรับแพลตฟอร์มนี้</value>
+    <value>ไม่มีรันไทม์สำหรับแยกส่วนพื้นที่ทำงานที่พร้อมใช้งานสำหรับแพลตฟอร์มนี้</value>
   </data>
   <data name="IsolationOpenCanceled" xml:space="preserve">
     <value>การเปิดพื้นที่ทำงานที่แยกสภาพแวดล้อมถูกยกเลิกแล้ว</value>
@@ -1705,7 +1705,7 @@
     <value>เช็กเอาต์แบรนช์</value>
   </data>
   <data name="MenuCheckOutBranchAsWorktreeEllipsis" xml:space="preserve">
-    <value>เช็กเอาต์แบรนช์เป็นเวิร์กทรี…</value>
+    <value>เช็กเอาต์แบรนช์เป็น worktree…</value>
   </data>
   <data name="MenuCheckOutCommitEllipsis" xml:space="preserve">
     <value>เช็กเอาต์คอมมิต…</value>
@@ -1990,7 +1990,7 @@
     <value>ตัวออกแบบเลย์เอาต์…</value>
   </data>
   <data name="MenuLockWorktreeEllipsis" xml:space="preserve">
-    <value>ล็อกเวิร์กทรี…</value>
+    <value>ล็อก worktree…</value>
   </data>
   <data name="MenuMergeBranchEllipsis" xml:space="preserve">
     <value>เมิร์จแบรนช์…</value>
@@ -2068,13 +2068,13 @@
     <value>เปิดโครงสร้าง</value>
   </data>
   <data name="MenuOpenSubmodule" xml:space="preserve">
-    <value>เปิดซับโมดูล</value>
+    <value>เปิด submodule</value>
   </data>
   <data name="MenuOpenWithDefaultApp" xml:space="preserve">
     <value>เปิดด้วยแอปเริ่มต้น</value>
   </data>
   <data name="MenuOpenWorktree" xml:space="preserve">
-    <value>เปิดเวิร์กทรี</value>
+    <value>เปิด worktree</value>
   </data>
   <data name="MenuPanelMenu" xml:space="preserve">
     <value>พาเนล</value>
@@ -2143,10 +2143,10 @@
     <value>ลบรีโมต…</value>
   </data>
   <data name="MenuRemoveSubmoduleEllipsis" xml:space="preserve">
-    <value>ลบซับโมดูล…</value>
+    <value>ลบ submodule…</value>
   </data>
   <data name="MenuRemoveWorktreeEllipsis" xml:space="preserve">
-    <value>ลบเวิร์กทรี…</value>
+    <value>ลบ worktree…</value>
   </data>
   <data name="MenuRenameBranchEllipsis" xml:space="preserve">
     <value>เปลี่ยนชื่อแบรนช์…</value>
@@ -2275,13 +2275,13 @@
     <value>หยุดทั้งหมด</value>
   </data>
   <data name="MenuSubmoduleDetailsEllipsis" xml:space="preserve">
-    <value>รายละเอียดซับโมดูล…</value>
+    <value>รายละเอียด submodule…</value>
   </data>
   <data name="MenuSubmoduleMenu" xml:space="preserve">
-    <value>ซับโมดูล</value>
+    <value>Submodule</value>
   </data>
   <data name="MenuSyncSubmoduleEllipsis" xml:space="preserve">
-    <value>ซิงค์ซับโมดูล…</value>
+    <value>ซิงค์ submodule…</value>
   </data>
   <data name="MenuSyncWithRemote" xml:space="preserve">
     <value>ซิงค์กับรีโมต</value>
@@ -2302,7 +2302,7 @@
     <value>โอนย้าย…</value>
   </data>
   <data name="MenuUnlockWorktreeEllipsis" xml:space="preserve">
-    <value>ปลดล็อกเวิร์กทรี…</value>
+    <value>ปลดล็อก worktree…</value>
   </data>
   <data name="MenuUnstageAllChanges" xml:space="preserve">
     <value>ยกเลิกการสเตจทั้งหมด</value>
@@ -2311,7 +2311,7 @@
     <value>ยกเลิกการสเตจฮังก์</value>
   </data>
   <data name="MenuUpdateSubmoduleEllipsis" xml:space="preserve">
-    <value>อัปเดตซับโมดูล…</value>
+    <value>อัปเดต submodule…</value>
   </data>
   <data name="MenuUploadEllipsis" xml:space="preserve">
     <value>อัปโหลด…</value>
@@ -2335,7 +2335,7 @@
     <value>การตั้งค่าพื้นที่ทำงาน…</value>
   </data>
   <data name="MenuWorktreeMenu" xml:space="preserve">
-    <value>เวิร์กทรี</value>
+    <value>Worktree</value>
   </data>
   <data name="MenuZoom" xml:space="preserve">
     <value>ซูม</value>
@@ -2971,10 +2971,10 @@
     <value>พื้นที่ทำงานใหม่…</value>
   </data>
   <data name="ViewNoWorkspace" xml:space="preserve">
-    <value>เปิดพื้นที่ทำงานจาก Launcher</value>
+    <value>เปิดพื้นที่ทำงานจากตัวเปิด</value>
   </data>
   <data name="ViewOpenLauncher" xml:space="preserve">
-    <value>เปิด Launcher</value>
+    <value>เปิดตัวเปิด</value>
   </data>
   <data name="ViewOpenTransfers" xml:space="preserve">
     <value>เปิดตัวจัดการการถ่ายโอน</value>

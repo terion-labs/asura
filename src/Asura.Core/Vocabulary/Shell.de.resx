@@ -352,7 +352,7 @@
     <value>Aktuell: {files}, {size}. Jede Datei in dieser Kategorie wird beim Start des Löschens endgültig aus dem eigenen Speicherordner von Asura gelöscht.</value>
   </data>
   <data name="ConfirmClearArtifactNotice" xml:space="preserve">
-    <value>Gespeicherte Arbeitsbereiche, Ansichten, Verbindungen, Geheimnisse, Verlauf, Wiederherstellungs-Snapshots, Terminal-Inhalte, vom System verwaltete Daten und aktive Sitzungen sind nicht betroffen.</value>
+    <value>Gespeicherte Arbeitsbereiche, Bildschirme, Verbindungen, Geheimnisse, Verlauf, Wiederherstellungs-Snapshots, Terminal-Inhalte, vom System verwaltete Daten und aktive Sitzungen sind nicht betroffen.</value>
   </data>
   <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
     <value>Leeren des von Asura verwalteten Caches bestätigen</value>
@@ -424,7 +424,7 @@
     <value>Browser-Profil löschen?</value>
   </data>
   <data name="ConfirmDeleteCredentialHeading" xml:space="preserve">
-    <value>Anmeldeinformationen löschen?</value>
+    <value>Zugangsdaten löschen?</value>
   </data>
   <data name="ConfirmDeleteFileHeading" xml:space="preserve">
     <value>Datei löschen?</value>
@@ -1095,7 +1095,7 @@ Beim Öffnen dieses Arbeitsbereichs oder Bildschirms wird diese Adresse automati
     <value>Verbindung: {id}</value>
   </data>
   <data name="DefinitionReviewCredentialLine" xml:space="preserve">
-    <value>Gespeicherte Anmeldedatenreferenz: {reference}</value>
+    <value>Gespeicherte Zugangsdatenreferenz: {reference}</value>
   </data>
   <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
     <value>Ziel/Optionen: {target}
@@ -1724,7 +1724,7 @@ Wird automatisch ausgeführt:
     <value>Lokalen Tresor schützen</value>
   </data>
   <data name="LockEnrollPrompt" xml:space="preserve">
-    <value>Asura konnte {store} nicht erreichen. Wählen Sie eine Passphrase mit mindestens {length, number} Zeichen, um die Anmeldeinformationen dieses Arbeitsbereichs zu verschlüsseln. Wenn Sie sie verlieren, können sie nicht wiederhergestellt werden.</value>
+    <value>Asura konnte {store} nicht erreichen. Wählen Sie eine Passphrase mit mindestens {length, number} Zeichen, um die Zugangsdaten dieses Arbeitsbereichs zu verschlüsseln. Wenn Sie sie verlieren, können sie nicht wiederhergestellt werden.</value>
   </data>
   <data name="LockHeading" xml:space="preserve">
     <value>Asura ist gesperrt</value>
@@ -2033,7 +2033,7 @@ Wird automatisch ausgeführt:
     <value>Lokale Standard-Shell</value>
   </data>
   <data name="MainDefinitionBundleIntro" xml:space="preserve">
-    <value>Exporte enthalten gespeicherte Einstellungen, aber keine Anmeldeinformationen oder Terminalinhalte.</value>
+    <value>Exporte enthalten gespeicherte Einstellungen, aber keine Zugangsdaten oder Terminalinhalte.</value>
   </data>
   <data name="MainDockerContainerDetail" xml:space="preserve">
     <value>Container {container}</value>
@@ -2102,25 +2102,25 @@ Wird automatisch ausgeführt:
     <value>Dieses Panel hat eine ungültige Start-URL. Reparieren Sie den gespeicherten Bildschirm mit einer vollständigen HTTP- oder HTTPS-Adresse.</value>
   </data>
   <data name="MainIsolationChangedWhileOpen" xml:space="preserve">
-    <value>Die Arbeitsbereichsisolierung hat sich geändert, während dieser Arbeitsbereich geöffnet war. Schließen Sie ihn und öffnen Sie ihn erneut, um die neue Isolierungseinstellung anzuwenden.</value>
+    <value>Die Arbeitsbereichsisolation hat sich geändert, während dieser Arbeitsbereich geöffnet war. Schließen Sie ihn und öffnen Sie ihn erneut, um die neue Isolationseinstellung anzuwenden.</value>
   </data>
   <data name="MainIsolationChangedWhileOpening" xml:space="preserve">
-    <value>Die Arbeitsbereichsisolierung oder Host-Mounts haben sich geändert, während der Arbeitsbereich geöffnet wurde. Öffnen Sie ihn erneut, um die gespeicherte Konfiguration zu verwenden.</value>
+    <value>Die Arbeitsbereichsisolation oder Host-Mounts haben sich geändert, während der Arbeitsbereich geöffnet wurde. Öffnen Sie ihn erneut, um die gespeicherte Konfiguration zu verwenden.</value>
   </data>
   <data name="MainIsolationChangedWhileRecovering" xml:space="preserve">
-    <value>Die Arbeitsbereichsisolierung oder Host-Mounts haben sich geändert, während die Wiederherstellung vorbereitet wurde. Verwerfen Sie den Wiederherstellungs-Snapshot oder stellen Sie ihn mit der gespeicherten Konfiguration erneut wieder her.</value>
+    <value>Die Arbeitsbereichsisolation oder Host-Mounts haben sich geändert, während die Wiederherstellung vorbereitet wurde. Verwerfen Sie den Wiederherstellungs-Snapshot oder stellen Sie ihn mit der gespeicherten Konfiguration erneut wieder her.</value>
   </data>
   <data name="MainIsolationChangedWhileRestoring" xml:space="preserve">
-    <value>Die Arbeitsbereichsisolierung oder Host-Mounts haben sich geändert, während der Arbeitsbereich wiederhergestellt wurde. Stellen Sie ihn erneut wieder her, um die gespeicherte Konfiguration zu verwenden.</value>
+    <value>Die Arbeitsbereichsisolation oder Host-Mounts haben sich geändert, während der Arbeitsbereich wiederhergestellt wurde. Stellen Sie ihn erneut wieder her, um die gespeicherte Konfiguration zu verwenden.</value>
   </data>
   <data name="MainIsolationRestartFailed" xml:space="preserve">
-    <value>Asura konnte den Arbeitsbereich nicht neu starten, um die neuen Isolierungseinstellungen anzuwenden. Schließen Sie den Arbeitsbereich und öffnen Sie ihn erneut.</value>
+    <value>Asura konnte den Arbeitsbereich nicht neu starten, um die neuen Isolationseinstellungen anzuwenden. Schließen Sie den Arbeitsbereich und öffnen Sie ihn erneut.</value>
   </data>
   <data name="MainIsolationServicesUnavailable" xml:space="preserve">
-    <value>Dienste für die Arbeitsbereichsisolierung sind in diesem App-Build nicht verfügbar. Auf dem Host wurde kein Prozess gestartet.</value>
+    <value>Dienste für die Arbeitsbereichsisolation sind in diesem App-Build nicht verfügbar. Auf dem Host wurde kein Prozess gestartet.</value>
   </data>
   <data name="MainIsolationUnavailableOnHost" xml:space="preserve">
-    <value>Arbeitsbereichsisolierung ist auf diesem Host nicht verfügbar.</value>
+    <value>Arbeitsbereichsisolation ist auf diesem Host nicht verfügbar.</value>
   </data>
   <data name="MainLauncherShortcutSummary" xml:space="preserve">
     <value>{workspaces} Arbeitsbereiche   {settings} Einstellungen   {search} Suche</value>
@@ -2135,7 +2135,7 @@ Wird automatisch ausgeführt:
     <value>Lokales System</value>
   </data>
   <data name="MainMcpAddMissingCredentials" xml:space="preserve">
-    <value>{count, plural, one {Fehlende Anmeldeinformation hinzufügen.} other {# fehlende Anmeldeinformationen hinzufügen.}}</value>
+    <value>{count, plural, one {Fehlende Zugangsdaten hinzufügen.} other {# fehlende Zugangsdaten hinzufügen.}}</value>
   </data>
   <data name="MainMcpChangedBeforeTest" xml:space="preserve">
     <value>Der MCP-Server wurde geändert, bevor der Test gestartet werden konnte.</value>
@@ -2150,7 +2150,7 @@ Wird automatisch ausgeführt:
     <value>Ein vorheriger MCP-Prozess läuft möglicherweise noch. Starten Sie Asura neu, bevor Sie es erneut versuchen.</value>
   </data>
   <data name="MainMcpCredentialMissing" xml:space="preserve">
-    <value>Anmeldeinformation fehlt</value>
+    <value>Zugangsdaten fehlen</value>
   </data>
   <data name="MainMcpDegraded" xml:space="preserve">
     <value>Beeinträchtigt</value>
@@ -2315,7 +2315,7 @@ Wird automatisch ausgeführt:
     <value>Diese Art von letzter Sitzung kann hier nicht erneut geöffnet werden.</value>
   </data>
   <data name="MainRecentSourceUnavailable" xml:space="preserve">
-    <value>Der Arbeitsbereich oder die Ansicht, aus der diese Sitzung stammt, existiert nicht mehr oder ist auf diesem Computer nicht verfügbar.</value>
+    <value>Der Arbeitsbereich oder der Bildschirm, aus dem diese Sitzung stammt, existiert nicht mehr oder ist auf diesem Computer nicht verfügbar.</value>
   </data>
   <data name="MainRecoveredBrowserAddressInvalid" xml:space="preserve">
     <value>Die wiederhergestellte Browseradresse ist ungültig.</value>
@@ -2375,7 +2375,7 @@ Wird automatisch ausgeführt:
     <value>Die gespeicherte Datenbankverbindung existiert nicht mehr.</value>
   </data>
   <data name="MainScreenDefaultDescription" xml:space="preserve">
-    <value>Wiederverwendbare Ansicht</value>
+    <value>Wiederverwendbarer Bildschirm</value>
   </data>
   <data name="MainScreenMissing" xml:space="preserve">
     <value>Dieser gespeicherte Bildschirm existiert nicht mehr.</value>
@@ -2570,7 +2570,7 @@ Wird automatisch ausgeführt:
     <value>Befehle und Startziele durchsuchen</value>
   </data>
   <data name="PaletteSearchWatermark" xml:space="preserve">
-    <value>Befehle, Verbindungen, Ansichten, Arbeitsbereiche und Sitzungen durchsuchen</value>
+    <value>Befehle, Verbindungen, Bildschirme, Arbeitsbereiche und Sitzungen durchsuchen</value>
   </data>
   <data name="PanelCloseName" xml:space="preserve">
     <value>Panel schließen</value>

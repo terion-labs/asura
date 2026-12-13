@@ -520,7 +520,7 @@
     <value>瀏覽器指令碼</value>
   </data>
   <data name="CapabilityCheck" xml:space="preserve">
-    <value>功能檢查</value>
+    <value>權限檢查</value>
   </data>
   <data name="CapabilityDatabaseRead" xml:space="preserve">
     <value>資料庫讀取</value>
@@ -643,10 +643,10 @@
     <value>為此次執行啟用「詢問」</value>
   </data>
   <data name="CapabilityEnableAskHelp" xml:space="preserve">
-    <value>針對目前執行將此功能從「關閉」變更為「詢問」，但不會核准任何動作</value>
+    <value>針對目前執行將此權限從「關閉」變更為「詢問」，但不會核准任何動作</value>
   </data>
   <data name="CapabilityEnableAskName" xml:space="preserve">
-    <value>為此次執行的此功能啟用「詢問」</value>
+    <value>為此次執行的此權限啟用「詢問」</value>
   </data>
   <data name="CapabilityGitData" xml:space="preserve">
     <value>Git 資料</value>
@@ -661,7 +661,7 @@
     <value>拒絕此要求</value>
   </data>
   <data name="CapabilityKeepOffName" xml:space="preserve">
-    <value>將此 AI 代理程式功能維持「關閉」</value>
+    <value>將此 AI 代理權限維持「關閉」</value>
   </data>
   <data name="CapabilityKubernetesControl" xml:space="preserve">
     <value>Kubernetes 變更</value>
@@ -700,7 +700,7 @@
     <value>權限要求</value>
   </data>
   <data name="CapabilityRequestName" xml:space="preserve">
-    <value>AI 代理程式功能權限要求 · {title} · 此次執行從「關閉」變更為「詢問」 · 目標 {target} · 將於 {time} 到期</value>
+    <value>AI 代理權限要求 · {title} · 此次執行從「關閉」變更為「詢問」 · 目標 {target} · 將於 {time} 到期</value>
   </data>
   <data name="CapabilityRunCommands" xml:space="preserve">
     <value>執行命令</value>
@@ -907,10 +907,10 @@
     <value>無法關閉預設 AI 設定。請先選擇其他預設設定。</value>
   </data>
   <data name="DefaultPolicyLoadBusy" xml:space="preserve">
-    <value>由於設定儲存空間忙碌中，Asura 無法讀取預設 AI 設定，因此已關閉代理程式功能。請重新啟動 Asura，或檢閱設定並儲存以重新開啟代理程式功能。</value>
+    <value>由於設定儲存空間忙碌中，Asura 無法讀取預設 AI 設定，因此已關閉代理權限。請重新啟動 Asura，或檢閱設定並儲存以重新開啟代理權限。</value>
   </data>
   <data name="DefaultPolicyLoadFailed" xml:space="preserve">
-    <value>Asura 無法讀取已儲存的預設 AI 設定，因此已關閉代理程式功能。請檢閱設定並儲存，以重新開啟代理程式功能。</value>
+    <value>Asura 無法讀取已儲存的預設 AI 設定，因此已關閉代理權限。請檢閱設定並儲存，以重新開啟代理權限。</value>
   </data>
   <data name="DefaultPolicySaveBusy" xml:space="preserve">
     <value>由於設定儲存空間忙碌中，Asura 無法儲存預設 AI 設定。請稍後再試。</value>
@@ -1879,7 +1879,7 @@
     <value>貼上的圖片過大。請調整大小後再貼上。</value>
   </data>
   <data name="PendingCapabilityNotice" xml:space="preserve">
-    <value>傳送時將依據所選的面板範圍驗證功能權限。</value>
+    <value>傳送時將依據所選的面板範圍驗證權限。</value>
   </data>
   <data name="PendingImagesCount" xml:space="preserve">
     <value>{count, plural, other {已附加 # 張圖片}}</value>
@@ -2722,13 +2722,13 @@
     <value>成品傳輸</value>
   </data>
   <data name="RuntimeCapabilityAskGranted" xml:space="preserve">
-    <value>此功能權限在此次執行中將改用一般的逐項動作核准。</value>
+    <value>此權限在此次執行中將改用一般的逐項動作核准。</value>
   </data>
   <data name="RuntimeCapabilityAuditNotPersisted" xml:space="preserve">
-    <value>無法儲存功能權限請求稽核紀錄。</value>
+    <value>無法儲存權限請求稽核紀錄。</value>
   </data>
   <data name="RuntimeCapabilityAuditUnconfirmed" xml:space="preserve">
-    <value>無法確認功能權限決定稽核紀錄。</value>
+    <value>無法確認權限決定稽核紀錄。</value>
   </data>
   <data name="RuntimeCapabilityDatabaseRead" xml:space="preserve">
     <value>資料庫讀取</value>
@@ -2737,13 +2737,13 @@
     <value>資料庫變更</value>
   </data>
   <data name="RuntimeCapabilityDecisionChecking" xml:space="preserve">
-    <value>已接受功能權限決定；正在檢查執行目標與原則…</value>
+    <value>已接受權限決定；正在檢查執行目標與原則…</value>
   </data>
   <data name="RuntimeCapabilityDecisionDiscarded" xml:space="preserve">
-    <value>執行目標已變更；已捨棄該功能權限決定。</value>
+    <value>執行目標已變更；已捨棄該權限決定。</value>
   </data>
   <data name="RuntimeCapabilityDecisionInProgress" xml:space="preserve">
-    <value>正在套用該功能權限請求的決定。</value>
+    <value>正在套用該權限請求的決定。</value>
   </data>
   <data name="RuntimeCapabilityDocker" xml:space="preserve">
     <value>Docker 控制</value>
@@ -2755,52 +2755,52 @@
     <value>檔案變更</value>
   </data>
   <data name="RuntimeCapabilityExpiredBeforeDecision" xml:space="preserve">
-    <value>該功能權限請求在決定獲接受前已過期。</value>
+    <value>該權限請求在決定獲接受前已過期。</value>
   </data>
   <data name="RuntimeCapabilityExpiredReturning" xml:space="preserve">
-    <value>功能權限請求已過期；正在將該結果傳回提供者…</value>
+    <value>權限請求已過期；正在將該結果傳回提供者…</value>
   </data>
   <data name="RuntimeCapabilityGit" xml:space="preserve">
     <value>Git 變更</value>
   </data>
   <data name="RuntimeCapabilityKeptOffContinuing" xml:space="preserve">
-    <value>已維持關閉此功能權限；正在繼續提供者回合…</value>
+    <value>已維持關閉此權限；正在繼續提供者回合…</value>
   </data>
   <data name="RuntimeCapabilityKeptOffReturning" xml:space="preserve">
-    <value>已維持關閉此功能權限；正在將該結果傳回提供者…</value>
+    <value>已維持關閉此權限；正在將該結果傳回提供者…</value>
   </data>
   <data name="RuntimeCapabilityNoLongerAvailable" xml:space="preserve">
-    <value>此執行作業已無法使用該功能權限。</value>
+    <value>此執行作業已無法使用該權限。</value>
   </data>
   <data name="RuntimeCapabilityPolicyChanged" xml:space="preserve">
     <value>在套用決定前，執行原則已變更。</value>
   </data>
   <data name="RuntimeCapabilityPolicyChangedDiscarded" xml:space="preserve">
-    <value>執行原則已變更；已捨棄該功能權限決定。</value>
+    <value>執行原則已變更；已捨棄該權限決定。</value>
   </data>
   <data name="RuntimeCapabilityProcessData" xml:space="preserve">
     <value>處理程序檢視</value>
   </data>
   <data name="RuntimeCapabilityQuarantined" xml:space="preserve">
-    <value>功能權限原則更新已失效關閉。該執行作業已遭隔離，且其權限已撤銷。</value>
+    <value>權限原則更新已失效關閉。該執行作業已遭隔離，且其權限已撤銷。</value>
   </data>
   <data name="RuntimeCapabilityQuarantinedClear" xml:space="preserve">
-    <value>功能權限原則更新已失效關閉。繼續前請先清除已隔離的執行作業。</value>
+    <value>權限原則更新已失效關閉。繼續前請先清除已隔離的執行作業。</value>
   </data>
   <data name="RuntimeCapabilityReadFiles" xml:space="preserve">
     <value>檔案讀取</value>
   </data>
   <data name="RuntimeCapabilityRemainsOff" xml:space="preserve">
-    <value>該功能權限維持關閉。</value>
+    <value>該權限維持關閉。</value>
   </data>
   <data name="RuntimeCapabilityRequestCanceled" xml:space="preserve">
-    <value>功能權限請求已取消。</value>
+    <value>權限請求已取消。</value>
   </data>
   <data name="RuntimeCapabilityRequestExpired" xml:space="preserve">
-    <value>該功能權限請求已過期。</value>
+    <value>該權限請求已過期。</value>
   </data>
   <data name="RuntimeCapabilityRequestNotPending" xml:space="preserve">
-    <value>該功能權限請求已不再處於待處理狀態。</value>
+    <value>該權限請求已不再處於待處理狀態。</value>
   </data>
   <data name="RuntimeCapabilityRunCommands" xml:space="preserve">
     <value>終端機指令</value>
@@ -2809,7 +2809,7 @@
     <value>工作區搜尋</value>
   </data>
   <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
-    <value>此次執行的功能權限已設為「詢問」；後續動作仍需經過核准。</value>
+    <value>此次執行的權限已設為「詢問」；後續動作仍需經過核准。</value>
   </data>
   <data name="RuntimeCapabilitySystemData" xml:space="preserve">
     <value>系統統計資料</value>
@@ -2821,13 +2821,13 @@
     <value>終端機讀取</value>
   </data>
   <data name="RuntimeCapabilityUnavailableDiscarded" xml:space="preserve">
-    <value>該功能權限已無法使用；已捨棄該決定。</value>
+    <value>該權限已無法使用；已捨棄該決定。</value>
   </data>
   <data name="RuntimeCapabilityUpdateFailedClosed" xml:space="preserve">
-    <value>功能權限更新已失效關閉；已停止該執行作業。</value>
+    <value>權限更新已失效關閉；已停止該執行作業。</value>
   </data>
   <data name="RuntimeCapabilityUpdateUnconfirmed" xml:space="preserve">
-    <value>無法確認功能權限原則更新。</value>
+    <value>無法確認權限原則更新。</value>
   </data>
   <data name="RuntimeCapabilityWebFetch" xml:space="preserve">
     <value>網頁存取</value>
@@ -3415,7 +3415,7 @@
     <value>待核准</value>
   </data>
   <data name="StateCapabilityRequest" xml:space="preserve">
-    <value>功能權限請求</value>
+    <value>權限請求</value>
   </data>
   <data name="StateFailed" xml:space="preserve">
     <value>失敗</value>

@@ -520,7 +520,7 @@
     <value>Selaimen komentosarjat</value>
   </data>
   <data name="CapabilityCheck" xml:space="preserve">
-    <value>Kyvykkyystarkistus</value>
+    <value>Oikeustarkistus</value>
   </data>
   <data name="CapabilityDatabaseRead" xml:space="preserve">
     <value>Tietokannan luku</value>
@@ -643,10 +643,10 @@
     <value>Ota Kysy käyttöön tässä ajossa</value>
   </data>
   <data name="CapabilityEnableAskHelp" xml:space="preserve">
-    <value>Muuttaa tämän kyvykkyyden tilasta Pois tilaan Kysy nykyisen ajon ajaksi hyväksymättä mitään toimintoa</value>
+    <value>Muuttaa tämän oikeuden tilasta Pois tilaan Kysy nykyisen ajon ajaksi hyväksymättä mitään toimintoa</value>
   </data>
   <data name="CapabilityEnableAskName" xml:space="preserve">
-    <value>Ota Kysy käyttöön tälle kyvykkyydelle tässä ajossa</value>
+    <value>Ota Kysy käyttöön tälle oikeudelle tässä ajossa</value>
   </data>
   <data name="CapabilityGitData" xml:space="preserve">
     <value>Git-tiedot</value>
@@ -661,7 +661,7 @@
     <value>Hylkää tämä pyyntö</value>
   </data>
   <data name="CapabilityKeepOffName" xml:space="preserve">
-    <value>Pidä tämä tekoälyagentin kyvykkyys pois päältä</value>
+    <value>Pidä tämä tekoälyagentin oikeus pois päältä</value>
   </data>
   <data name="CapabilityKubernetesControl" xml:space="preserve">
     <value>Kubernetes-muutokset</value>
@@ -700,7 +700,7 @@
     <value>Käyttöoikeuspyyntö</value>
   </data>
   <data name="CapabilityRequestName" xml:space="preserve">
-    <value>Tekoälyagentin kyvykkyyspyyntö · {title} · Pois tilaan Kysy tässä ajossa · kohde {target} · vanhenee {time}</value>
+    <value>Tekoälyagentin oikeuspyyntö · {title} · Pois tilaan Kysy tässä ajossa · kohde {target} · vanhenee {time}</value>
   </data>
   <data name="CapabilityRunCommands" xml:space="preserve">
     <value>Komentojen suoritus</value>
@@ -907,10 +907,10 @@
     <value>Oletustekoälyasetuksia ei voi poistaa käytöstä. Valitse ensin toinen oletus.</value>
   </data>
   <data name="DefaultPolicyLoadBusy" xml:space="preserve">
-    <value>Asura ei voinut lukea oletustekoälyasetuksia, koska asetustallennustila on varattu, joten agentin kyvykkyydet ovat pois päältä. Käynnistä Asura uudelleen tai tarkista asetukset ja tallenna ne ottaaksesi agentin kyvykkyydet takaisin käyttöön.</value>
+    <value>Asura ei voinut lukea oletustekoälyasetuksia, koska asetustallennustila on varattu, joten agentin oikeudet ovat pois päältä. Käynnistä Asura uudelleen tai tarkista asetukset ja tallenna ne ottaaksesi agentin oikeudet takaisin käyttöön.</value>
   </data>
   <data name="DefaultPolicyLoadFailed" xml:space="preserve">
-    <value>Asura ei voinut lukea tallennettuja oletustekoälyasetuksia, joten agentin kyvykkyydet ovat pois päältä. Tarkista asetukset ja tallenna ne ottaaksesi agentin kyvykkyydet takaisin käyttöön.</value>
+    <value>Asura ei voinut lukea tallennettuja oletustekoälyasetuksia, joten agentin oikeudet ovat pois päältä. Tarkista asetukset ja tallenna ne ottaaksesi agentin oikeudet takaisin käyttöön.</value>
   </data>
   <data name="DefaultPolicySaveBusy" xml:space="preserve">
     <value>Asura ei voinut tallentaa oletustekoälyasetuksia, koska asetustallennustila on varattu. Yritä hetken kuluttua uudelleen.</value>
@@ -1348,7 +1348,7 @@
     <value>Käytettävissä tälle MCP-palvelinprofiilille</value>
   </data>
   <data name="McpCredentialIdWatermark" xml:space="preserve">
-    <value>Tallennetun tunnistetiedon tunnus</value>
+    <value>Tallennetun tunnistetiedon ID</value>
   </data>
   <data name="McpCredentialMetadataNotFound" xml:space="preserve">
     <value>Tunnistetiedon metatietoja ei löytynyt</value>
@@ -1531,7 +1531,7 @@
     <value>Paikalliset työkalut</value>
   </data>
   <data name="McpNetworkKillSwitch" xml:space="preserve">
-    <value>Työtilan verkon hätäkatkaisin estää palvelimen.</value>
+    <value>Työtilan verkon katkaisukytkin estää palvelimen.</value>
   </data>
   <data name="McpNewTitle" xml:space="preserve">
     <value>Uusi MCP-palvelin</value>

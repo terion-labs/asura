@@ -1138,7 +1138,7 @@
     <value>Der Netzwerk-Kill-Switch des Arbeitsbereichs konnte den direkten ausgehenden Datenverkehr der isolierten Umgebung nicht wiederherstellen.</value>
   </data>
   <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
-    <value>Ein VPN-Kill-Switch erfordert eine Isolierung des Arbeitsbereichs; das hostweite Routing wird niemals geändert.</value>
+    <value>Ein VPN-Kill-Switch erfordert eine Isolation des Arbeitsbereichs; das hostweite Routing wird niemals geändert.</value>
   </data>
   <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
     <value>Der Benutzer des Arbeitsbereichs kann den für den Kill-Switch erforderlichen isolierten Netzwerk-Namespace nicht verwalten.</value>
@@ -1147,7 +1147,7 @@
     <value>Der isolierte Arbeitsbereich benötigt iproute2, nftables und procps, um seinen Netzwerk-Kill-Switch zu erzwingen.</value>
   </data>
   <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
-    <value>Diese Laufzeitumgebung zur Arbeitsbereichsisolierung kann den VPN-Kill-Switch nicht erzwingen.</value>
+    <value>Diese Laufzeitumgebung zur Arbeitsbereichsisolation kann den VPN-Kill-Switch nicht erzwingen.</value>
   </data>
   <data name="NetworkPasswordNeeded" xml:space="preserve">
     <value>{name} benötigt zum Verbinden ein Passwort.</value>
@@ -1498,7 +1498,7 @@
     <value>Neue Zugangsdaten…</value>
   </data>
   <data name="NewFileCredentialButtonName" xml:space="preserve">
-    <value>Neue Datei-Verbindungsanmeldedaten</value>
+    <value>Neue Zugangsdaten für Dateiverbindung</value>
   </data>
   <data name="NewPassphraseButton" xml:space="preserve">
     <value>Neue Passphrase…</value>
@@ -1543,10 +1543,10 @@
     <value>Optional. Ohne gespeichertes Passwort werden Sie bei jedem Verbindungsaufbau der Route danach gefragt.</value>
   </data>
   <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
-    <value>OpenVPN-Profilanmeldedaten</value>
+    <value>OpenVPN-Profilzugangsdaten</value>
   </data>
   <data name="OpenVpnProfileReferenceRequired" xml:space="preserve">
-    <value>Geben Sie die Referenz der OpenVPN-Profilanmeldedaten ein.</value>
+    <value>Geben Sie die Referenz der OpenVPN-Profilzugangsdaten ein.</value>
   </data>
   <data name="OpenVpnUsernameFieldName" xml:space="preserve">
     <value>OpenVPN-Benutzername</value>

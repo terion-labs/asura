@@ -31,7 +31,7 @@
     <value>กิจกรรม Git</value>
   </data>
   <data name="ActivityRefreshed" xml:space="preserve">
-    <value>รีเฟรชสถานะ repository แล้ว</value>
+    <value>รีเฟรชสถานะรีโพสิทอรีแล้ว</value>
   </data>
   <data name="ActivitySucceeded" xml:space="preserve">
     <value>สำเร็จ</value>
@@ -67,7 +67,7 @@
     <value>รายการทดสอบ Bisect: {sha}</value>
   </data>
   <data name="BisectFirstBad" xml:space="preserve">
-    <value>Bisect พบ commit แรกที่มีปัญหา: {sha}</value>
+    <value>Bisect พบคอมมิตแรกที่มีปัญหา: {sha}</value>
   </data>
   <data name="BisectGoodRevisionField" xml:space="preserve">
     <value>รีวิชันที่ทราบว่าใช้งานได้</value>
@@ -121,13 +121,13 @@
     <value>Check Out เป็น Worktree</value>
   </data>
   <data name="ClientAuthenticationFailed" xml:space="preserve">
-    <value>Git ไม่สามารถดำเนินการที่ต้องยืนยันตัวตนให้เสร็จสมบูรณ์ได้ โปรดตรวจสอบข้อมูลรับรองและสิทธิ์การเข้าถึง repository ของคุณ</value>
+    <value>Git ไม่สามารถดำเนินการที่ต้องยืนยันตัวตนให้เสร็จสมบูรณ์ได้ โปรดตรวจสอบข้อมูลรับรองและสิทธิ์การเข้าถึงรีโพสิทอรีของคุณ</value>
   </data>
   <data name="ClientCanceled" xml:space="preserve">
     <value>ยกเลิกการดำเนินการแล้ว</value>
   </data>
   <data name="ClientComparisonCommitInvalid" xml:space="preserve">
-    <value>Git ส่งคืน commit สำหรับการเปรียบเทียบที่ไม่ถูกต้อง</value>
+    <value>Git ส่งคืนคอมมิตสำหรับการเปรียบเทียบที่ไม่ถูกต้อง</value>
   </data>
   <data name="ClientConflictChanged" xml:space="preserve">
     <value>ข้อขัดแย้งมีการเปลี่ยนแปลงหลังจากเปิดเครื่องมือแก้ไข โปรดเปิดใหม่อีกครั้งก่อนบันทึกการแก้ไข</value>
@@ -169,7 +169,7 @@
     <value>โปรดแก้ไขและดำเนินการต่อ หรือยกเลิกการดำเนินการ Git ปัจจุบันก่อนทำ Git Flow finish นี้ต่อ</value>
   </data>
   <data name="ClientFlowSourceInvalid" xml:space="preserve">
-    <value>source commit ของ Git Flow ที่บันทึกไว้ไม่ถูกต้อง</value>
+    <value>คอมมิตต้นทางของ Git Flow ที่บันทึกไว้ไม่ถูกต้อง</value>
   </data>
   <data name="ClientFlowSourceMoved" xml:space="preserve">
     <value>แบรนช์ต้นทางของ Git Flow ถูกย้ายหลังจากเริ่ม finish โดยระบบได้เก็บรักษาไว้แล้ว</value>
@@ -178,10 +178,10 @@
     <value>Git Flow หยุดลงหลังจากเสร็จสิ้น {count, plural, other {# ขั้นตอน}} {reason}</value>
   </data>
   <data name="ClientFlowTagMoved" xml:space="preserve">
-    <value>แท็กเวอร์ชันชี้ไปยัง commit อื่นอยู่แล้ว โดยระบบได้เก็บรักษาไว้</value>
+    <value>แท็กเวอร์ชันชี้ไปยังคอมมิตอื่นอยู่แล้ว โดยระบบได้เก็บรักษาไว้</value>
   </data>
   <data name="ClientFlowTargetInvalid" xml:space="preserve">
-    <value>target commit ของ Git Flow ที่บันทึกไว้ไม่ถูกต้อง</value>
+    <value>คอมมิตปลายทางของ Git Flow ที่บันทึกไว้ไม่ถูกต้อง</value>
   </data>
   <data name="ClientFlowTargetMoved" xml:space="preserve">
     <value>แบรนช์เป้าหมายของ Git Flow ถูกย้ายนอกเหนือจาก merge ที่ค้างอยู่ โปรดละทิ้งแผน finish และตรวจสอบการ finish ใหม่ก่อนดำเนินการต่อ</value>
@@ -226,13 +226,13 @@
     <value>ผู้ให้บริการโฮสติ้งส่งคืน HTTP {status}</value>
   </data>
   <data name="ClientHostingListUnreadable" xml:space="preserve">
-    <value>ไม่สามารถอ่านรายการ repository ของโฮสติ้งได้ โปรดตรวจสอบการเชื่อมต่อและที่อยู่ API</value>
+    <value>ไม่สามารถอ่านรายการรีโพสิทอรีของโฮสติ้งได้ โปรดตรวจสอบการเชื่อมต่อและที่อยู่ API</value>
   </data>
   <data name="ClientHostingRemoveFailed" xml:space="preserve">
     <value>ไม่สามารถลบข้อมูลรับรองโฮสติ้งได้</value>
   </data>
   <data name="ClientHostingResponseTooLarge" xml:space="preserve">
-    <value>การตอบกลับจากผู้ให้บริการมีขนาดเกินขีดจำกัดของตัวเรียกดู repository</value>
+    <value>การตอบกลับจากผู้ให้บริการมีขนาดเกินขีดจำกัดของตัวเรียกดูรีโพสิทอรี</value>
   </data>
   <data name="ClientHostingSignInCanceled" xml:space="preserve">
     <value>ยกเลิกการลงชื่อเข้าใช้โฮสติ้งแล้ว</value>
@@ -241,7 +241,7 @@
     <value>การลงชื่อเข้าใช้โฮสติ้งล้มเหลว</value>
   </data>
   <data name="ClientHostingTokenRejected" xml:space="preserve">
-    <value>ผู้ให้บริการโฮสติ้งปฏิเสธโทเค็นนี้ โปรดตรวจสอบสิทธิ์การอ่าน repository ของโทเค็น</value>
+    <value>ผู้ให้บริการโฮสติ้งปฏิเสธโทเค็นนี้ โปรดตรวจสอบสิทธิ์การอ่านรีโพสิทอรีของโทเค็น</value>
   </data>
   <data name="ClientHostingUnavailable" xml:space="preserve">
     <value>ไม่สามารถเข้าถึงโฮสติ้งบนการเชื่อมต่อนี้ได้</value>
@@ -331,7 +331,7 @@
     <value>รายการ reflog มีรูปแบบไม่ถูกต้อง</value>
   </data>
   <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
-    <value>Git repository ต้องใช้การเชื่อมต่อแบบในเครื่องหรือ SSH</value>
+    <value>รีโพสิทอรี Git ต้องใช้การเชื่อมต่อแบบในเครื่องหรือ SSH</value>
   </data>
   <data name="ClientSignInCanceled" xml:space="preserve">
     <value>ยกเลิกการลงชื่อเข้าใช้ Git แล้ว</value>
@@ -415,7 +415,7 @@
     <value>โฟลเดอร์นี้ไม่ว่างเปล่า หากต้องการ clone ไปยังโฟลเดอร์ใหม่ภายในนี้ ให้ใช้ {path}</value>
   </data>
   <data name="CloneFormTitle" xml:space="preserve">
-    <value>Clone Repository</value>
+    <value>โคลนรีโพสิทอรี</value>
   </data>
   <data name="CloneProtocolField" xml:space="preserve">
     <value>โปรโตคอล</value>
@@ -424,13 +424,13 @@
     <value>{subject} โดย {author}, {date}, {sha}</value>
   </data>
   <data name="CommitCountInSentence" xml:space="preserve">
-    <value>{count, plural, =0 {ไม่มี commit} other {# commit}}</value>
+    <value>{count, plural, =0 {ไม่มีคอมมิต} other {# คอมมิต}}</value>
   </data>
   <data name="CommitNoSubject" xml:space="preserve">
     <value>(ไม่มีหัวข้อ)</value>
   </data>
   <data name="CommitSpellingTitle" xml:space="preserve">
-    <value>ตรวจตัวสะกด Commit</value>
+    <value>ตรวจตัวสะกดคอมมิต</value>
   </data>
   <data name="CommitSubjectGuide" xml:space="preserve">
     <value>{length}/{guide} อักขระ · เป็นเพียงแนวทาง</value>
@@ -535,7 +535,7 @@
     <value>ลบ “{name}”?</value>
   </data>
   <data name="ConflictDeleteNotice" xml:space="preserve">
-    <value>ทั้งสองเวอร์ชันจะยังคงอยู่ในประวัติของ repository</value>
+    <value>ทั้งสองเวอร์ชันจะยังคงอยู่ในประวัติของรีโพสิทอรี</value>
   </data>
   <data name="ConflictIncomingDeleted" xml:space="preserve">
     <value>ไฟล์นี้ถูกลบในเวอร์ชันที่เข้ามา</value>
@@ -547,7 +547,7 @@
     <value>ที่เข้ามา</value>
   </data>
   <data name="ConflictIncomingRebaseTip" xml:space="preserve">
-    <value>commit ที่กำลังถูกเล่นซ้ำ (replay)</value>
+    <value>คอมมิตที่กำลังถูกเล่นซ้ำ (replay)</value>
   </data>
   <data name="ConflictIncomingRevisionAndFileObjectName" xml:space="preserve">
     <value>รีวิชันและออบเจ็กต์ไฟล์ที่เข้ามา</value>
@@ -571,7 +571,7 @@
     <value>เก็บฝั่งที่เข้ามา</value>
   </data>
   <data name="ConflictNoIncomingCommit" xml:space="preserve">
-    <value>ไม่ได้เชื่อมโยงกับ incoming commit ที่ทราบ</value>
+    <value>ไม่ได้เชื่อมโยงกับคอมมิตขาเข้าที่ทราบ</value>
   </data>
   <data name="ConflictNotAvailable" xml:space="preserve">
     <value>ไม่มีข้อมูล</value>
@@ -664,16 +664,16 @@
     <value>คำสั่ง</value>
   </data>
   <data name="CustomCommandFormDetail" xml:space="preserve">
-    <value>การเชื่อมต่อ: {name} Repository: {path} อาร์กิวเมนต์แต่ละตัวแยกคนละบรรทัด ตัวแทนค่า (Placeholder): '{repository}', '{path}', '{revision}' รันในโฟลเดอร์ repository โดยตรง โปรดตรวจสอบก่อนรัน</value>
+    <value>การเชื่อมต่อ: {name} รีโพสิทอรี: {path} อาร์กิวเมนต์แต่ละตัวแยกคนละบรรทัด ตัวแทนค่า (Placeholder): '{repository}', '{path}', '{revision}' รันในโฟลเดอร์รีโพสิทอรีโดยตรง โปรดตรวจสอบก่อนรัน</value>
   </data>
   <data name="CustomCommandFormTitle" xml:space="preserve">
-    <value>รันคำสั่ง Repository</value>
+    <value>รันคำสั่งรีโพสิทอรี</value>
   </data>
   <data name="CustomCommandNewChoice" xml:space="preserve">
     <value>คำสั่งใหม่</value>
   </data>
   <data name="CustomCommandOutputTitle" xml:space="preserve">
-    <value>ผลลัพธ์คำสั่ง Repository</value>
+    <value>ผลลัพธ์คำสั่งรีโพสิทอรี</value>
   </data>
   <data name="CustomCommandPickAction" xml:space="preserve">
     <value>ดำเนินการต่อ…</value>
@@ -682,7 +682,7 @@
     <value>เลือกคำสั่งที่บันทึกไว้หรือกำหนดค่าคำสั่งใหม่</value>
   </data>
   <data name="CustomCommandPickTitle" xml:space="preserve">
-    <value>คำสั่ง Repository</value>
+    <value>คำสั่งรีโพสิทอรี</value>
   </data>
   <data name="CustomCommandRunAction" xml:space="preserve">
     <value>รัน</value>
@@ -841,7 +841,7 @@
     <value>{count, plural, other {ละทิ้งการเปลี่ยนแปลง # รายการ?}}</value>
   </data>
   <data name="DraftRestoreFailed" xml:space="preserve">
-    <value>Asura ไม่สามารถกู้คืนข้อความ commit ที่คุณกำลังเขียนอยู่ได้</value>
+    <value>Asura ไม่สามารถกู้คืนข้อความคอมมิตที่คุณกำลังเขียนอยู่ได้</value>
   </data>
   <data name="DraftSaveFailed" xml:space="preserve">
     <value>ข้อความคอมมิตของคุณยังคงอยู่ในพาเนลนี้ แต่ Asura ไม่สามารถบันทึกสำเนาไว้ได้ โปรดคอมมิตหรือคัดลอกไว้ก่อนปิดพาเนล</value>
@@ -922,7 +922,7 @@
     <value>โหลดรีวิชันเพิ่มเติม</value>
   </data>
   <data name="FileHistoryOpenResponsibleCommitName" xml:space="preserve">
-    <value>เปิด commit ที่เกี่ยวข้อง</value>
+    <value>เปิดคอมมิตที่เกี่ยวข้อง</value>
   </data>
   <data name="FileHistoryRevisionViewName" xml:space="preserve">
     <value>มุมมองรีวิชัน</value>
@@ -937,7 +937,7 @@
     <value>รีวิชันเริ่มต้นของประวัติไฟล์</value>
   </data>
   <data name="FileHistorySubtitle" xml:space="preserve">
-    <value>ติดตามรีวิชัน เปรียบเทียบการเปลี่ยนแปลง และสืบย้อนบรรทัดไปยัง commit</value>
+    <value>ติดตามรีวิชัน เปรียบเทียบการเปลี่ยนแปลง และสืบย้อนบรรทัดไปยังคอมมิต</value>
   </data>
   <data name="FilePathField" xml:space="preserve">
     <value>พาธไฟล์</value>
@@ -1048,7 +1048,7 @@
     <value>ไม่สามารถอ่านข้อมูล Git Flow finish ได้</value>
   </data>
   <data name="GitFlowPreviewNotice" xml:space="preserve">
-    <value>Repository: {path}\nGit Flow จะหยุดเมื่อเกิดข้อผิดพลาด โปรดแก้ไขและดำเนินการ merge ที่ค้างอยู่ให้เสร็จก่อนทำแผนที่บันทึกไว้นี้ต่อ</value>
+    <value>รีโพสิทอรี: {path}\nGit Flow จะหยุดเมื่อเกิดข้อผิดพลาด โปรดแก้ไขและดำเนินการ merge ที่ค้างอยู่ให้เสร็จก่อนทำแผนที่บันทึกไว้นี้ต่อ</value>
   </data>
   <data name="GitFlowReleasePrefixField" xml:space="preserve">
     <value>คำนำหน้า Release</value>
@@ -1087,7 +1087,7 @@
     <value>ลบแบรนช์ในเครื่อง {topic}</value>
   </data>
   <data name="GitFlowStepMerge" xml:space="preserve">
-    <value>Merge {topic} เข้าสู่ {branch} ด้วย merge commit</value>
+    <value>Merge {topic} เข้าสู่ {branch} ด้วยคอมมิตแบบ merge</value>
   </data>
   <data name="GitFlowStepPublish" xml:space="preserve">
     <value>Push {topic} ไปยัง {remote} และตั้งค่า upstream</value>
@@ -1123,7 +1123,7 @@
     <value>การดำเนินการนี้มีผลกับ checkout ปัจจุบัน {branch} ข้อขัดแย้งใดๆ จะยังคงอยู่ในพาเนลเพื่อให้คุณแก้ไข</value>
   </data>
   <data name="HistoryConfirmHeading" xml:space="preserve">
-    <value>{action, select, SoftReset {{count, plural, =1 {Soft Reset {sha}?} other {Soft Reset # commit?}}} MixedReset {{count, plural, =1 {Mixed Reset {sha}?} other {Mixed Reset # commit?}}} HardReset {{count, plural, =1 {Hard Reset {sha}?} other {Hard Reset # commit?}}} CherryPick {{count, plural, =1 {Cherry-Pick {sha}?} other {Cherry-Pick # commit?}}} Checkout {{count, plural, =1 {Check Out {sha}?} other {Check Out # commit?}}} other {{count, plural, =1 {Revert {sha}?} other {Revert # commit?}}}}</value>
+    <value>{action, select, SoftReset {{count, plural, =1 {Soft Reset {sha}?} other {Soft Reset # คอมมิต?}}} MixedReset {{count, plural, =1 {Mixed Reset {sha}?} other {Mixed Reset # คอมมิต?}}} HardReset {{count, plural, =1 {Hard Reset {sha}?} other {Hard Reset # คอมมิต?}}} CherryPick {{count, plural, =1 {Cherry-Pick {sha}?} other {Cherry-Pick # คอมมิต?}}} Checkout {{count, plural, =1 {Check Out {sha}?} other {Check Out # คอมมิต?}}} other {{count, plural, =1 {Revert {sha}?} other {Revert # คอมมิต?}}}}</value>
   </data>
   <data name="HistoryConfirmVerb" xml:space="preserve">
     <value>{action, select, SoftReset {Soft Reset} MixedReset {Mixed Reset} HardReset {Hard Reset} CherryPick {Cherry-Pick} Checkout {Check Out} other {Revert}}</value>
@@ -1132,7 +1132,7 @@
     <value>นำบัญชีออกจาก Asura แล้ว</value>
   </data>
   <data name="HostingCloneRepositoryButton" xml:space="preserve">
-    <value>Clone Repository…</value>
+    <value>โคลนรีโพสิทอรี…</value>
   </data>
   <data name="HostingCloneTitle" xml:space="preserve">
     <value>Clone {name}</value>
@@ -1141,10 +1141,10 @@
     <value>ป้อน HTTPS API base URL ของผู้ให้บริการ</value>
   </data>
   <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
-    <value>กรอง repository บนโฮสติ้ง</value>
+    <value>กรองรีโพสิทอรีบนโฮสติ้ง</value>
   </data>
   <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
-    <value>กรอง repository</value>
+    <value>กรองรีโพสิทอรี</value>
   </data>
   <data name="HostingHostingAccountName" xml:space="preserve">
     <value>บัญชีโฮสติ้ง</value>
@@ -1153,28 +1153,28 @@
     <value>ผู้ให้บริการโฮสติ้ง</value>
   </data>
   <data name="HostingHostingRepositoriesName" xml:space="preserve">
-    <value>Repository บนโฮสติ้ง</value>
+    <value>รีโพสิทอรีบนโฮสติ้ง</value>
   </data>
   <data name="HostingLoadHint" xml:space="preserve">
-    <value>เลือก โหลด Repository เพื่อแสดงรายการ repository ของบัญชีนี้</value>
+    <value>เลือก โหลดรีโพสิทอรี เพื่อแสดงรายการรีโพสิทอรีของบัญชีนี้</value>
   </data>
   <data name="HostingLoadMoreButton" xml:space="preserve">
     <value>โหลดเพิ่มเติม</value>
   </data>
   <data name="HostingLoadRepositoriesButton" xml:space="preserve">
-    <value>โหลด Repository</value>
+    <value>โหลดรีโพสิทอรี</value>
   </data>
   <data name="HostingLoadStarredHint" xml:space="preserve">
-    <value>เลือก โหลด Repository เพื่อแสดงรายการ repository ที่ติดดาวของบัญชีนี้</value>
+    <value>เลือก โหลดรีโพสิทอรี เพื่อแสดงรายการรีโพสิทอรีที่ติดดาวของบัญชีนี้</value>
   </data>
   <data name="HostingNoMatches" xml:space="preserve">
-    <value>ไม่พบ repository ที่ตรงกับ “{filter}”</value>
+    <value>ไม่พบรีโพสิทอรีที่ตรงกับ “{filter}”</value>
   </data>
   <data name="HostingNoRepositories" xml:space="preserve">
-    <value>บัญชีนี้ไม่มี repository</value>
+    <value>บัญชีนี้ไม่มีรีโพสิทอรี</value>
   </data>
   <data name="HostingNoStarred" xml:space="preserve">
-    <value>บัญชีนี้ยังไม่ได้ติดดาว repository ใดๆ</value>
+    <value>บัญชีนี้ยังไม่ได้ติดดาวรีโพสิทอรีใดๆ</value>
   </data>
   <data name="HostingPrivateLabel" xml:space="preserve">
     <value>ส่วนตัว</value>
@@ -1201,7 +1201,7 @@
     <value>{repositories} · มีเพิ่มเติม</value>
   </data>
   <data name="HostingRequestCanceled" xml:space="preserve">
-    <value>คำขอ repository ถูกยกเลิกหรือหมดเวลา</value>
+    <value>คำขอรีโพสิทอรีถูกยกเลิกหรือหมดเวลา</value>
   </data>
   <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
     <value>บัญชีโฮสติ้งที่บันทึกไว้</value>
@@ -1210,28 +1210,28 @@
     <value>ลงชื่อเข้าใช้…</value>
   </data>
   <data name="HostingSignInHint" xml:space="preserve">
-    <value>ลงชื่อเข้าใช้บัญชีโฮสติ้งเพื่อแสดงรายการ repository</value>
+    <value>ลงชื่อเข้าใช้บัญชีโฮสติ้งเพื่อแสดงรายการรีโพสิทอรี</value>
   </data>
   <data name="HostingStarredOnlyOption" xml:space="preserve">
     <value>เฉพาะที่ติดดาว</value>
   </data>
   <data name="HostingSubtitle" xml:space="preserve">
-    <value>เรียกดู repository และโปรเจกต์ที่ติดดาวของบัญชีคุณ ข้อมูลรับรองจะถูกเก็บไว้ใน {store} และคำขอจะใช้เส้นทางเครือข่ายของการเชื่อมต่อนี้</value>
+    <value>เรียกดูรีโพสิทอรีและโปรเจกต์ที่ติดดาวของบัญชีคุณ ข้อมูลรับรองจะถูกเก็บไว้ใน {store} และคำขอจะใช้เส้นทางเครือข่ายของการเชื่อมต่อนี้</value>
   </data>
   <data name="HostingTitle" xml:space="preserve">
-    <value>บัญชีโฮสติ้งและ Repository</value>
+    <value>บัญชีโฮสติ้งและรีโพสิทอรี</value>
   </data>
   <data name="IdentityFormDetail" xml:space="preserve">
-    <value>นี่คือการตั้งค่า Git ที่มีผลใช้อยู่ รวมถึงค่าส่วนกลาง การแทนที่ระดับ repository จะมีผลเฉพาะกับ repository นี้เท่านั้น หากการลงนามล้มเหลว ข้อความ commit ของคุณจะยังคงอยู่</value>
+    <value>นี่คือการตั้งค่า Git ที่มีผลใช้อยู่ รวมถึงค่าส่วนกลาง การแทนที่ระดับรีโพสิทอรีจะมีผลเฉพาะกับรีโพสิทอรีนี้เท่านั้น หากการลงนามล้มเหลว ข้อความคอมมิตของคุณจะยังคงอยู่</value>
   </data>
   <data name="IdentityFormTitle" xml:space="preserve">
-    <value>ข้อมูลประจำตัวและการลงนามของ Repository</value>
+    <value>ข้อมูลประจำตัวและการลงนามของรีโพสิทอรี</value>
   </data>
   <data name="IdentityInheritGlobal" xml:space="preserve">
     <value>สืบทอดการตั้งค่าส่วนกลาง</value>
   </data>
   <data name="IdentityRepositoryOverrides" xml:space="preserve">
-    <value>การแทนที่ระดับ Repository</value>
+    <value>การแทนที่ระดับรีโพสิทอรี</value>
   </data>
   <data name="IdentitySourceField" xml:space="preserve">
     <value>แหล่งที่มาของการตั้งค่า</value>
@@ -1312,7 +1312,7 @@
     <value>เลือกโฟลเดอร์เพื่อเริ่มต้น</value>
   </data>
   <data name="InitFormTitle" xml:space="preserve">
-    <value>เริ่มต้น Repository</value>
+    <value>เริ่มต้นรีโพสิทอรี</value>
   </data>
   <data name="InitialBranchField" xml:space="preserve">
     <value>แบรนช์เริ่มต้น</value>
@@ -1321,25 +1321,25 @@
     <value>การดำเนินการ Git ยังไม่ได้เริ่ม</value>
   </data>
   <data name="IssueBrowseRepositories" xml:space="preserve">
-    <value>ไม่สามารถเรียกดู repository ได้</value>
+    <value>ไม่สามารถเรียกดูรีโพสิทอรีได้</value>
   </data>
   <data name="IssueChooseLines" xml:space="preserve">
     <value>เลือกบรรทัด</value>
   </data>
   <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
-    <value>Clone repository แล้ว แต่ไม่สามารถบันทึกข้อมูลรับรองได้</value>
+    <value>โคลนรีโพสิทอรีแล้ว แต่ไม่สามารถบันทึกข้อมูลรับรองได้</value>
   </data>
   <data name="IssueCloneRepository" xml:space="preserve">
-    <value>ไม่สามารถ clone repository ได้</value>
+    <value>ไม่สามารถโคลนรีโพสิทอรีได้</value>
   </data>
   <data name="IssueCommitSavedPushFailed" xml:space="preserve">
-    <value>บันทึก commit แล้ว แต่การ push ล้มเหลว</value>
+    <value>บันทึกคอมมิตแล้ว แต่การ push ล้มเหลว</value>
   </data>
   <data name="IssueCompareRevisions" xml:space="preserve">
     <value>ไม่สามารถเปรียบเทียบรีวิชันได้</value>
   </data>
   <data name="IssueCreateRepository" xml:space="preserve">
-    <value>ไม่สามารถสร้าง repository ได้</value>
+    <value>ไม่สามารถสร้างรีโพสิทอรีได้</value>
   </data>
   <data name="IssueDraftStorage" xml:space="preserve">
     <value>ที่จัดเก็บฉบับร่างไม่พร้อมใช้งาน</value>
@@ -1348,19 +1348,19 @@
     <value>ไม่สามารถส่งออกสแตชได้</value>
   </data>
   <data name="IssueFindCommit" xml:space="preserve">
-    <value>ไม่พบ commit</value>
+    <value>ไม่พบคอมมิต</value>
   </data>
   <data name="IssueGitUnavailable" xml:space="preserve">
     <value>Git ไม่พร้อมใช้งาน</value>
   </data>
   <data name="IssueInitializeRepository" xml:space="preserve">
-    <value>ไม่สามารถเริ่มต้น repository ได้</value>
+    <value>ไม่สามารถเริ่มต้นรีโพสิทอรีได้</value>
   </data>
   <data name="IssueInspectStash" xml:space="preserve">
     <value>ไม่สามารถตรวจสอบสแตชได้</value>
   </data>
   <data name="IssueOpenRepository" xml:space="preserve">
-    <value>ไม่สามารถเปิด repository ได้</value>
+    <value>ไม่สามารถเปิดรีโพสิทอรีได้</value>
   </data>
   <data name="IssueOperationCanceled" xml:space="preserve">
     <value>ยกเลิกการทำงานของ Git แล้ว</value>

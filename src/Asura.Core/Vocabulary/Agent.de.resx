@@ -1312,13 +1312,13 @@
     <value>Remote-Endpunkt ändern</value>
   </data>
   <data name="McpChangeEnvironment" xml:space="preserve">
-    <value>Umgebungsvariablen ändern, die gespeicherte Anmeldeinformationen verwenden</value>
+    <value>Umgebungsvariablen ändern, die gespeicherte Zugangsdaten verwenden</value>
   </data>
   <data name="McpChangeExecutable" xml:space="preserve">
     <value>Ausführbare Datei ändern</value>
   </data>
   <data name="McpChangeHeaders" xml:space="preserve">
-    <value>HTTP-Header ändern, die gespeicherte Anmeldeinformationen verwenden</value>
+    <value>HTTP-Header ändern, die gespeicherte Zugangsdaten verwenden</value>
   </data>
   <data name="McpChangeRefused" xml:space="preserve">
     <value>Asura konnte diese Änderung am MCP-Server nicht vornehmen. Versuchen Sie es erneut.</value>
@@ -1342,19 +1342,19 @@
     <value>Verbunden und Tools geladen.</value>
   </data>
   <data name="McpCredentialAutomationName" xml:space="preserve">
-    <value>{binding} – gespeicherte Anmeldeinformation: {metadata}; {state}</value>
+    <value>{binding} – gespeicherte Zugangsdaten: {metadata}; {state}</value>
   </data>
   <data name="McpCredentialAvailable" xml:space="preserve">
     <value>Für dieses MCP-Serverprofil verfügbar</value>
   </data>
   <data name="McpCredentialIdWatermark" xml:space="preserve">
-    <value>ID der gespeicherten Anmeldeinformation</value>
+    <value>ID der gespeicherten Zugangsdaten</value>
   </data>
   <data name="McpCredentialMetadataNotFound" xml:space="preserve">
-    <value>Metadaten der Anmeldeinformation nicht gefunden</value>
+    <value>Metadaten der Zugangsdaten nicht gefunden</value>
   </data>
   <data name="McpCredentialMissing" xml:space="preserve">
-    <value>Fehlende Anmeldeinformation</value>
+    <value>Fehlende Zugangsdaten</value>
   </data>
   <data name="McpCredentialNotFound" xml:space="preserve">
     <value>Nicht gefunden</value>
@@ -1378,7 +1378,7 @@
     <value>Validierungsfehler des MCP-Servers</value>
   </data>
   <data name="McpEditorFooterHint" xml:space="preserve">
-    <value>Servereinstellungen und gespeicherte Anmeldeinformationen werden getrennt verwaltet.</value>
+    <value>Servereinstellungen und gespeicherte Zugangsdaten werden getrennt verwaltet.</value>
   </data>
   <data name="McpEditorReviewAndSaveButton" xml:space="preserve">
     <value>Überprüfen und speichern…</value>
@@ -1420,7 +1420,7 @@
     <value>Ein Streamable-HTTP-Endpunkt ist erforderlich.</value>
   </data>
   <data name="McpEnvironmentCredentialHelp" xml:space="preserve">
-    <value>Wählen Sie eine gespeicherte Anmeldeinformation aus. Geben Sie nicht den geheimen Wert ein.</value>
+    <value>Wählen Sie gespeicherte Zugangsdaten aus. Geben Sie nicht den geheimen Wert ein.</value>
   </data>
   <data name="McpEnvironmentHeading" xml:space="preserve">
     <value>Umgebungsbindungen</value>
@@ -1435,7 +1435,7 @@
     <value>Der Name der Umgebungsvariable ist erforderlich.</value>
   </data>
   <data name="McpEnvironmentNote" xml:space="preserve">
-    <value>Wählen Sie einen Namen für die Umgebungsvariable und die zu verwendende gespeicherte Anmeldeinformation.</value>
+    <value>Wählen Sie einen Namen für die Umgebungsvariable und die zu verwendenden gespeicherten Zugangsdaten.</value>
   </data>
   <data name="McpEnvironmentReferenceField" xml:space="preserve">
     <value>Geheimnisreferenz der Umgebungsbindung {position, number}</value>
@@ -1468,7 +1468,7 @@
     <value>/absoluter/pfad/zum/server</value>
   </data>
   <data name="McpHeaderCredentialHelp" xml:space="preserve">
-    <value>Wählen Sie eine gespeicherte Anmeldeinformation aus. Geben Sie nicht den HTTP-Header-Wert ein.</value>
+    <value>Wählen Sie gespeicherte Zugangsdaten aus. Geben Sie nicht den HTTP-Header-Wert ein.</value>
   </data>
   <data name="McpHeaderLimit" xml:space="preserve">
     <value>{maximum, plural, one {Ein MCP-Server kann nicht mehr als # HTTP-Header-Bindung haben. Entfernen Sie eine, bevor Sie eine weitere hinzufügen.} other {Ein MCP-Server kann nicht mehr als # HTTP-Header-Bindungen haben. Entfernen Sie eine, bevor Sie eine weitere hinzufügen.}}</value>
@@ -1492,7 +1492,7 @@
     <value>Geheime HTTP-Header</value>
   </data>
   <data name="McpHeadersNote" xml:space="preserve">
-    <value>Wählen Sie einen HTTP-Header-Namen und die zu verwendende gespeicherte Anmeldeinformation.</value>
+    <value>Wählen Sie einen HTTP-Header-Namen und die zu verwendenden gespeicherten Zugangsdaten.</value>
   </data>
   <data name="McpLaunchFailed" xml:space="preserve">
     <value>Der Server konnte nicht gestartet werden. Prüfen Sie Befehl und Argumente.</value>
@@ -1576,13 +1576,13 @@
     <value>Asura kann den MCP-Server mit diesen Einstellungen nicht speichern. Prüfen Sie jeden Wert und versuchen Sie es erneut.</value>
   </data>
   <data name="McpSecretInvalid" xml:space="preserve">
-    <value>Eine von diesem Server verwendete Anmeldeinformation liegt nicht in einem sendbaren Format vor.</value>
+    <value>Von diesem Server verwendete Zugangsdaten liegen nicht in einem sendbaren Format vor.</value>
   </data>
   <data name="McpSecretLimitExceeded" xml:space="preserve">
-    <value>Die Anmeldeinformationen dieses Servers sind zum Senden zu groß.</value>
+    <value>Die Zugangsdaten dieses Servers sind zum Senden zu groß.</value>
   </data>
   <data name="McpSecretUnavailable" xml:space="preserve">
-    <value>Eine von diesem Server verwendete Anmeldeinformation ist nicht verfügbar.</value>
+    <value>Von diesem Server verwendete Zugangsdaten sind nicht verfügbar.</value>
   </data>
   <data name="McpServerDisabled" xml:space="preserve">
     <value>Dieser Server ist für Agentenausführungen deaktiviert.</value>
@@ -3448,7 +3448,7 @@
     <value>Diesen Lauf stoppen, um das Modell zu wechseln oder eine neue Nachricht zu senden</value>
   </data>
   <data name="StoredCredentialCount" xml:space="preserve">
-    <value>{count, plural, one {# gespeicherte Anmeldeinformation} other {# gespeicherte Anmeldeinformationen}}</value>
+    <value>{count, plural, one {# gespeicherte Zugangsdaten} other {# gespeicherte Zugangsdaten}}</value>
   </data>
   <data name="TargetNounDatabase" xml:space="preserve">
     <value>Datenbank</value>

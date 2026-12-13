@@ -688,7 +688,7 @@ Fingerabdruck: {fingerprint}</value>
     <value>Die Vertrauensstellung der Kubernetes-Konfiguration muss ein SHA-256-Fingerabdruck sein.</value>
   </data>
   <data name="KubernetesProfileValidationCredentialTrust" xml:space="preserve">
-    <value>Die Vertrauensstellung des Anmeldeinformations-Programms muss ein SHA-256-Fingerabdruck sein.</value>
+    <value>Die Vertrauensstellung des Zugangsdaten-Programms muss ein SHA-256-Fingerabdruck sein.</value>
   </data>
   <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
     <value>Ein Kubernetes-Profil erfordert eine Identität, einen Namen und einen expliziten Kontext.</value>
@@ -718,7 +718,7 @@ Fingerabdruck: {fingerprint}</value>
     <value>Clientzertifikat</value>
   </data>
   <data name="KubernetesReviewAuthenticationExec" xml:space="preserve">
-    <value>Programm für Anmeldeinformationen</value>
+    <value>Programm für Zugangsdaten</value>
   </data>
   <data name="KubernetesReviewAuthenticationToken" xml:space="preserve">
     <value>Bearer-Token</value>
@@ -871,7 +871,7 @@ Fingerabdruck: {fingerprint}</value>
     <value>Kein Kontext ausgewählt</value>
   </data>
   <data name="NoCredentialFiles" xml:space="preserve">
-    <value>Keine externen Anmeldeinformationsdateien.</value>
+    <value>Keine externen Zugangsdaten-Dateien.</value>
   </data>
   <data name="NoListableTypes" xml:space="preserve">
     <value>Keine auflistbaren Ressourcentypen gefunden.</value>
@@ -1381,7 +1381,7 @@ Fingerabdruck: {fingerprint}</value>
     <value>Skalierung überprüfen</value>
   </data>
   <data name="ReviewStatusChanged" xml:space="preserve">
-    <value>Konfiguration geändert. Überprüfen Sie Endpunkt, TLS-Einstellungen und Anmeldedatenquellen vor dem Verbinden.</value>
+    <value>Konfiguration geändert. Überprüfen Sie Endpunkt, TLS-Einstellungen und Zugangsdatenquellen vor dem Verbinden.</value>
   </data>
   <data name="ReviewStatusContextsFound" xml:space="preserve">
     <value>{count, plural, =0 {Keine Kontexte gefunden} one {# Kontext gefunden} other {# Kontexte gefunden}}. Bei der Überprüfung werden weder Anmeldebefehle ausgeführt noch eine Verbindung hergestellt.</value>

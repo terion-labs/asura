@@ -38,30 +38,37 @@
       "en_exclude": "\\b(?:box|frame|border|dialog)\\b",
       "languages": {
         "th": ["แผง"],
-        "el": ["πάνελ", "πλαίσι\\w*"]
+        "el": ["πάνελ", "πλαίσι\\w*"],
+        "vi": ["\\bkhung\\b"]
       }
     },
     {
       "term": "layout",
       "en_pattern": "\\blayouts?\\b",
       "languages": {
+        "cs": ["\\brozlož\\w*"],
+        "nb": ["\\blayout\\w*"],
         "ro": ["\\bdispuner\\w*", "\\baspect\\w*"],
-        "pt-PT": ["\\bdisposiç(?:ão|ões)\\b"]
+        "pt-PT": ["\\bdisposiç(?:ão|ões)\\b"],
+        "th": ["โครงร่าง", "เค้าโครง"]
       }
     },
     {
       "term": "saved screen",
       "en_pattern": "\\bsaved\\s+screens?\\b",
       "languages": {
-        "de": ["gespeichert\\w*\\s+ansicht\\w*"]
+        "de": ["gespeichert\\w*\\s+ansicht\\w*"],
+        "ja": ["保存済み画面", "保存された画面"]
       }
     },
     {
       "term": "screen",
       "en_pattern": "\\bscreens?\\b",
-      "en_exclude": "\\bGNU\\s+Screen\\b|\\btmux\\s+with\\s+Screen\\b|\\bscreen\\s+reader\\b|\\bfull\\s*screen\\b|\\block\\s+screen\\b|\\bscreen\\s+recording\\b|\\bscreen\\s+sharing\\b",
+      "en_exclude": "\\bGNU\\s+Screen\\b|\\btmux\\b|\\bscreen\\s+reader\\b|\\bfull\\s*screen\\b|\\block\\s+screen\\b|\\bscreen\\s+recording\\b|\\bscreen\\s+sharing\\b|\\bwelcome\\s+screen\\b|\\bsplash\\s+screen\\b|\\boff-screen\\b",
       "languages": {
-        "de": ["\\bscreens?\\b"]
+        "de": ["\\bscreens?\\b", "\\bansicht(?:en)?\\b"],
+        "ja": ["画面"],
+        "sv": ["\\bvy(?:n|er|erna)?\\b"]
       }
     },
     {
@@ -71,7 +78,11 @@
         "ru": ["раскладк\\w*"],
         "uk": ["розкладк\\w*"],
         "de": ["\\bkeymap\\b"],
-        "fr": ["\\bmappage\\w*"]
+        "fr": ["\\bmappage\\w*"],
+        "nl": ["toetsindeling\\w*", "\\bkeymap\\b"],
+        "sv": ["tangentmappning\\w*"],
+        "vi": ["sơ\\s+đồ\\s+phím", "bảng\\s+phím\\s+tắt"],
+        "th": ["แผนผัง"]
       }
     },
     {
@@ -101,7 +112,10 @@
         "sv": ["\\bsnabbstart\\w*", "\\bstartprogram\\w*"],
         "da": ["\\blauncher\\w*"],
         "es": ["\\blanzador\\w*"],
-        "th": ["ตัวเรียกใช้งาน"]
+        "th": ["ตัวเรียกใช้งาน", "\\blauncher\\b"],
+        "pl": ["\\buruchamiacz\\w*", "ekran\\w*\\s+uruchamiania"],
+        "ru": ["\\bзапускател\\w*", "панел\\w*\\s+запуск\\w*", "окн\\w*\\s+запуск\\w*", "средств\\w*\\s+запуск\\w*"],
+        "uk": ["засіб\\s+запуск\\w*", "засоб\\w*\\s+запуск\\w*"]
       }
     },
     {
@@ -109,18 +123,21 @@
       "en_pattern": "\\brecover(?:y|ies)\\b",
       "en_exclude": "\\brestor\\w*\\b|\\breset\\w*\\b",
       "languages": {
-        "el": ["επαναφορ\\w*"]
+        "el": ["επαναφορ\\w*"],
+        "ja": ["リカバリ"]
       }
     },
     {
       "term": "settings",
       "en_pattern": "\\bsettings\\b",
-      "en_exclude": "\\bSystem\\s+Settings\\b",
+      "en_exclude": "\\bSystem\\s+Settings\\b|\\bparameters?\\b",
       "languages": {
         "pt-PT": ["\\bconfigurações\\b"],
         "pt-BR": ["\\bdefinições\\b"],
         "es": ["\\bajustes?\\b"],
-        "fr": ["\\bréglages?\\b"]
+        "fr": ["\\bréglages?\\b"],
+        "ru": ["\\bпараметр\\w*"],
+        "uk": ["\\bпараметр\\w*"]
       }
     },
     {
@@ -135,43 +152,49 @@
     {
       "term": "password",
       "en_pattern": "\\bpasswords?\\b",
+      "en_exclude": "\\bencrypt\\w*\\b|\\bcipher\\w*\\b",
       "languages": {
         "pt-PT": ["\\bsenhas?\\b"],
-        "pt-BR": ["\\bpalavras?-passe\\b"]
+        "pt-BR": ["\\bpalavras?-passe\\b"],
+        "ko": ["암호(?!화)"]
       }
     },
     {
       "term": "tab",
       "en_pattern": "\\btabs?\\b",
-      "en_exclude": "\\btab\\s+characters?\\b|\\bspaces?\\s+or\\s+tabs?\\b|\\btabs?\\s+and\\s+spaces?\\b",
+      "en_exclude": "\\btab\\s+characters?\\b|\\bspaces?\\s+or\\s+tabs?\\b|\\btabs?\\s+and\\s+spaces?\\b|\\bcards?\\b|\\btags?\\b",
       "languages": {
         "pt-PT": ["\\babas?\\b", "\\bguias?\\b"],
         "pt-BR": ["\\bseparadores?\\b"],
         "ru": ["\\bтаб(?:а|у|ом|е|ы|ов|ам|ами|ах)?\\b"],
-        "uk": ["\\bтаб(?:а|у|ом|і|и|ів|ам|ами|ах)?\\b"]
+        "uk": ["\\bтаб(?:а|у|ом|і|и|ів|ам|ами|ах)?\\b"],
+        "vi": ["\\bthẻ\\b"]
       }
     },
     {
       "term": "file provider",
       "en_pattern": "\\bfile\\s+providers?\\b",
       "languages": {
-        "uk": ["провайдер\\w*"],
-        "fi": ["tiedostopalveluntarjoaj\\w*"]
+        "uk": ["провайдер\\w*", "файлов\\w*\\s+постачальник\\w*"],
+        "fi": ["tiedostopalveluntarjoaj\\w*", "\\btiedostotarjoaj\\w*"]
       }
     },
     {
       "term": "AI provider",
       "en_pattern": "\\bAI\\s+providers?\\b",
       "languages": {
+        "it": ["\\bprovider\\s+AI\\b"],
         "uk": ["провайдер\\w*"],
-        "nb": ["\\bKI-leverandør\\w*"]
+        "nb": ["\\bKI-leverandør\\w*"],
+        "zh-Hant": ["AI\\s*供應商"]
       }
     },
     {
       "term": "folder",
       "en_pattern": "\\bfolders?\\b",
       "languages": {
-        "uk": ["\\bтек[аиуіою]\\b", "\\bтекам[и]?\\b", "\\bтеках\\b"]
+        "uk": ["\\bтек[аиуіою]\\b", "\\bтекам[и]?\\b", "\\bтеках\\b"],
+        "ro": ["\\bfolder\\w*"]
       }
     },
     {
@@ -179,14 +202,19 @@
       "en_pattern": "\\bconnections?\\b",
       "languages": {
         "pt-PT": ["\\bconex(?:ão|ões)\\b"],
-        "pt-BR": ["\\bligaç(?:ão|ões)\\b"]
+        "pt-BR": ["\\bligaç(?:ão|ões)\\b"],
+        "uk": ["з[’']єднан\\w*"]
       }
     },
     {
       "term": "credential",
       "en_pattern": "\\bcredentials?\\b",
+      "en_exclude": "\\busername\\b",
       "languages": {
-        "de": ["\\banmeldedaten\\b"],
+        "da": ["\\badgangsoplysning\\w*", "\\bloginoplysning\\w*"],
+        "de": ["anmeldedaten", "anmeldeinformation\\w*"],
+        "fi": ["\\bkirjautumistunnus\\w*", "\\bkäyttäjätunnus\\w*", "\\btunnuks\\w*", "\\btunnus\\b", "tunnustie\\w*"],
+        "nb": ["påloggings\\w*"],
         "nl": ["\\breferenties?\\b"],
         "sv": ["\\bautentiseringsuppgift\\w*"],
         "ja": ["認証情報"],
@@ -202,6 +230,10 @@
       "en_exclude": "\\bkeys?\\b|\\bsecret-tool\\b|\\bSecret\\s+Service\\b",
       "languages": {
         "de": ["\\bsecrets?\\b"],
+        "ja": ["機密"],
+        "ko": ["시크릿"],
+        "pt-BR": ["\\bsecrets?\\b"],
+        "pt-PT": ["\\bsecrets?\\b"],
         "zh-Hans": ["密钥"],
         "zh-Hant": ["密鑰"]
       }
@@ -210,14 +242,16 @@
       "term": "route",
       "en_pattern": "\\broutes?\\b",
       "languages": {
-        "it": ["\\broutes?\\b"]
+        "it": ["\\broutes?\\b"],
+        "ko": ["라우트"]
       }
     },
     {
       "term": "isolation",
       "en_pattern": "\\bisolation\\b",
       "languages": {
-        "th": ["การแยกสภาพแวดล้อม"],
+        "de": ["isolierung\\w*"],
+        "th": ["แยกสภาพแวดล้อม"],
         "nb": ["\\bisolasjon\\w*"],
         "da": ["\\bisolation\\w*"]
       }
@@ -227,12 +261,16 @@
       "en_pattern": "\\bkill\\s+switch(?:es)?\\b",
       "languages": {
         "es": ["interruptor\\s+de\\s+corte"],
+        "fi": ["hätäkatkaisin\\w*", "tappokytkin\\w*", "turvakatkaisin\\w*"],
         "pl": ["wyłącznik\\w*\\s+sieciow\\w*", "\\bkill\\s+switch\\b"],
         "th": ["คิลล์สวิตช์", "\\bkill\\s+switch\\b"],
         "el": ["\\bkill\\s+switch\\b"],
         "tr": ["acil\\s+kesme\\s+anahtar\\w*"],
-        "vi": ["\\bkill\\s+switch\\b"],
-        "hu": ["\\bkill\\s+switch\\b"]
+        "vi": ["\\bkill\\s+switch\\b", "công\\s+tắc\\s+ngắt(?!\\s+mạng)"],
+        "hu": ["\\bkill\\s+switch\\b", "\\bvészkapcsoló\\w*"],
+        "nb": ["\\bnødstopp\\w*"],
+        "zh-Hans": ["断网保护"],
+        "zh-Hant": ["斷線保護"]
       }
     },
     {
@@ -249,7 +287,8 @@
       "en_exclude": "\\bconfirm\\w*\\b",
       "languages": {
         "uk": ["підтверджен\\w*"],
-        "ru": ["подтвержден\\w*"]
+        "ru": ["подтвержден\\w*"],
+        "zh-Hans": ["审批"]
       }
     },
     {
@@ -258,9 +297,13 @@
       "en_exclude": "\\bpermissions?\\b",
       "languages": {
         "de": ["\\bfunktion(?:en)?\\b", "\\bberechtigung(?:en)?\\b"],
+        "fi": ["\\bkyvykkyy\\w*"],
+        "it": ["\\bfunzionalità\\b"],
         "nl": ["\\bmogelijkhed\\w*", "\\bmogelijkheid\\w*"],
         "ro": ["\\bcapabilit\\w*"],
-        "vi": ["khả\\s+năng", "quyền\\s+năng"]
+        "ru": ["\\bразрешени\\w*"],
+        "vi": ["khả\\s+năng", "quyền\\s+năng"],
+        "zh-Hant": ["功能"]
       }
     },
     {
@@ -274,8 +317,8 @@
       "term": "repository",
       "en_pattern": "\\brepositor(?:y|ies)\\b",
       "languages": {
-        "th": ["ที่เก็บ"],
-        "fi": ["tietovarast\\w*"],
+        "th": ["ที่เก็บ", "\\brepositor(?:y|ies)\\b"],
+        "fi": ["tietovarast\\w*", "\\brepositor\\w*"],
         "nb": ["\\brepository\\w*"],
         "zh-Hant": ["存放庫"],
         "ko": ["리포지토리"]
@@ -285,7 +328,17 @@
       "term": "branch",
       "en_pattern": "\\bbranch(?:es)?\\b",
       "languages": {
-        "th": ["\\bbranch(?:es)?\\b"]
+        "da": ["\\bgren(?:en|e|ene|s)?\\b"],
+        "th": ["\\bbranch(?:es)?\\b", "บรานช์"]
+      }
+    },
+    {
+      "term": "commit",
+      "en_pattern": "\\bcommits?\\b",
+      "en_exclude": "\\boperations?\\b|\\bactions?\\b|\\bprocess\\w*\\b",
+      "languages": {
+        "th": ["\\bcommits?\\b"],
+        "tr": ["\\bişlem(?:e|eyi|eler|eleri|lerin)?\\b"]
       }
     },
     {
@@ -295,29 +348,65 @@
         "pl": ["\\bstash\\w*"],
         "th": ["\\bstash\\b"],
         "ru": ["\\bstash\\b"],
-        "fr": ["\\bremis(?:es?|ages?)\\b"]
+        "fr": ["\\bremis(?:es?|ages?)\\b"],
+        "uk": ["\\bсховк\\w*"],
+        "zh-Hans": ["储藏"]
       }
     },
     {
       "term": "worktree",
       "en_pattern": "\\bworktrees?\\b",
       "languages": {
-        "tr": ["çalışma\\s+ağac\\w*"],
-        "nb": ["\\barbeidstre\\w*"]
+        "da": ["\\barbejdstræ\\w*"],
+        "es": ["\\bworktrees?\\b"],
+        "fi": ["\\bworktrees?\\b"],
+        "fr": ["\\bworktrees?\\b"],
+        "hu": ["\\bmunkaf[aá]\\w*"],
+        "nb": ["\\barbeidstr\\w*"],
+        "ru": ["\\bworktrees?\\b"],
+        "sv": ["\\bworktrees?\\b"],
+        "th": ["เวิร์กทรี"],
+        "tr": ["çalışma\\s+ağac\\w*"]
       }
     },
     {
       "term": "submodule",
       "en_pattern": "\\bsubmodules?\\b",
       "languages": {
-        "el": ["\\bsubmodules?\\b"]
+        "da": ["\\bsubmodul\\w*"],
+        "el": ["\\bsubmodules?\\b"],
+        "nb": ["\\bsubmodul\\w*"],
+        "sv": ["\\bsubmodul\\w*"],
+        "th": ["ซับโมดูล"]
       }
     },
     {
       "term": "container",
       "en_pattern": "\\bcontainers?\\b",
+      "en_exclude": "\\bApple\\s+Container\\b",
       "languages": {
-        "fi": ["\\bsäilö\\w*", "\\bkont(?:ti|in|tia|tien|teja|teihin|eissa|eista|issa|ista|illa|ilta|ille)\\w*"]
+        "fi": ["\\bsäilö\\w*", "\\bkont(?:ti|in|tia|tien|teja|teihin|eissa|eista|issa|ista|illa|ilta|ille)\\w*"],
+        "tr": ["\\bkapsayıcı\\w*"]
+      }
+    },
+    {
+      "term": "namespace",
+      "en_pattern": "\\bnamespaces?\\b",
+      "languages": {
+        "el": ["χώρ\\w*\\s+ονομάτων"],
+        "es": ["espacios?\\s+de\\s+nombres?"],
+        "pt-PT": ["espaços?\\s+de\\s+nomes?"],
+        "th": ["เนมสเปซ"]
+      }
+    },
+    {
+      "term": "cluster",
+      "en_pattern": "\\bclusters?\\b",
+      "languages": {
+        "da": ["\\bcluster\\w*"],
+        "el": ["\\bclusters?\\b"],
+        "hu": ["\\bfürt\\w*", "\\bcluster\\w*"],
+        "id": ["\\bclusters?\\b", "\\bkluster\\w*"]
       }
     },
     {
@@ -325,20 +414,26 @@
       "en_pattern": "\\b(?:agent|recovery|command|this|the|a|new|previous|last|active|current|failed|completed|running)\\s+runs?\\b|\\bruns?\\s+(?:history|list|log|status|output|summary)\\b",
       "en_exclude": "\\bexecut\\w*\\b|\\blaunch\\w*\\b|\\bstart\\w*\\b",
       "languages": {
-        "ru": ["выполнени\\w*\\s+агент\\w*"],
+        "cs": ["\\bspuštěn\\w*"],
         "de": ["\\bausführung(?:en)?\\b"],
+        "fi": ["\\bsuoritu\\w*"],
         "pl": ["\\buruchomien\\w*"],
+        "ru": ["выполнени\\w*\\s+агент\\w*"],
         "th": ["การทำงาน"]
       }
     }
   ],
   "allowlist": [
     "Settings:NotificationsAsuraPostsSystemsNotificationDescription",
-    "Settings:NotificationsChooseWhatAsuraPostsDescription"
+    "Settings:NotificationsChooseWhatAsuraPostsDescription",
+    "Connections:StartupCommandPlaceholder:cs",
+    "Settings:SecurityCredentialIDAccessibleName:fi",
+    "Settings:OnboardingVaultPassphrase:ko",
+    "Settings:VaultStoredInLoginStatus:nb"
   ],
   "majorityCheck": {
     "minMessages": 5,
-    "minRatio": 0.55,
+    "minRatio": 0.85,
     "termPatterns": {
       "run": "\\b(?:agent|recovery|command|this|the|a|new|previous|last|active|current|failed|completed|running)\\s+runs?\\b|\\bruns?\\s+(?:history|list|log|status|output|summary)\\b",
       "stash": "\\b(?:a|the|this|each|selected|git)\\s+stash(?:es)?\\b|\\bstashes\\b|\\bstash\\s+(?:entry|entries|list|item|patch)\\b",
@@ -354,6 +449,12 @@
       "settings": "\\bsettings\\b",
       "isolation": "\\bisolation\\b"
     },
+    "termExcludes": {
+      "container": "\\bApple\\s+Container\\b",
+      "secret": "\\bsecret-tool\\b|\\bSecret\\s+Service\\b|\\bsecret\\s+key\\b|\\bclient\\s+secret\\b",
+      "screen": "\\bGNU\\s+Screen\\b|\\btmux\\b|\\bscreen\\s+reader\\b|\\bfull\\s*screen\\b|\\block\\s+screen\\b|\\bscreen\\s+recording\\b|\\bscreen\\s+sharing\\b|\\bwelcome\\s+screen\\b|\\bsplash\\s+screen\\b|\\boff-screen\\b",
+      "query": "\\bsearch\\s+query\\b|\\bfind\\s+query\\b|\\bquery\\s+service\\b|\\bhistory\\s+queries\\b|\\bURL\\b|\\bfragment\\b|^Query\\b"
+    },
     "stemOverrides": {
       "uk:capability": "можлив",
       "hu:secret": "tit[ok]",
@@ -362,7 +463,34 @@
       "pt-BR:session": "sess[ao]",
       "pt-PT:session": "sess[ao]",
       "zh-Hans:saved screen": "已保存的?屏幕",
-      "zh-Hant:saved screen": "已儲存的?畫面"
+      "zh-Hant:saved screen": "已儲存的?畫面",
+      "uk:theme": "тем[аиіуо]",
+      "ru:theme": "тем[аыеуо]",
+      "da:run": "kørs(?:el|l)",
+      "ro:tab": "fil[ae]",
+      "uk:credential": "обліков\\w+\\s+дан",
+      "fi:route": "reit[it]",
+      "ro:route": "rut[ae]",
+      "cs:keymap": "map[ayeu]\\s+klaves",
+      "pl:keymap": "map[ayee]\\s+klawisz",
+      "pt-BR:secret": "segred|secret[oa]",
+      "pt-PT:secret": "segred|secret[oa]",
+      "cs:secret": "tajn",
+      "da:secret": "hemmelig",
+      "pl:secret": "sekret|tajn",
+      "th:secret": "ลับ",
+      "tr:secret": "gizli",
+      "da:isolation": "isoler",
+      "nb:isolation": "isoler",
+      "pl:approval": "zatwierdz",
+      "th:approval": "อนุมัติ",
+      "th:isolation": "แยกส่วน",
+      "ru:shortcut": "сочетан",
+      "uk:shortcut": "комбінац",
+      "vi:run": "chay",
+      "fi:AI provider": "tekoaly\\w*(?:palveluntarjoaj|tarjoaj)",
+      "fr:AI provider": "fournisseur\\w*.*\\bia\\b",
+      "it:AI provider": "provider\\w*.*\\bia\\b"
     }
   }
 }

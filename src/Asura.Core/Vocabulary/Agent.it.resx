@@ -520,7 +520,7 @@
     <value>Scripting del browser</value>
   </data>
   <data name="CapabilityCheck" xml:space="preserve">
-    <value>Verifica funzionalità</value>
+    <value>Verifica capacità</value>
   </data>
   <data name="CapabilityDatabaseRead" xml:space="preserve">
     <value>Lettura database</value>
@@ -643,10 +643,10 @@
     <value>Attiva Chiedi per questa esecuzione</value>
   </data>
   <data name="CapabilityEnableAskHelp" xml:space="preserve">
-    <value>Cambia questa funzionalità da Disattivato a Chiedi per l'esecuzione corrente senza approvare alcuna azione</value>
+    <value>Cambia questa capacità da Disattivato a Chiedi per l'esecuzione corrente senza approvare alcuna azione</value>
   </data>
   <data name="CapabilityEnableAskName" xml:space="preserve">
-    <value>Attiva Chiedi per questa funzionalità in questa esecuzione</value>
+    <value>Attiva Chiedi per questa capacità in questa esecuzione</value>
   </data>
   <data name="CapabilityGitData" xml:space="preserve">
     <value>Dati Git</value>
@@ -661,7 +661,7 @@
     <value>Rifiuta questa richiesta</value>
   </data>
   <data name="CapabilityKeepOffName" xml:space="preserve">
-    <value>Mantieni disattivata questa funzionalità dell'agente IA</value>
+    <value>Mantieni disattivata questa capacità dell'agente IA</value>
   </data>
   <data name="CapabilityKubernetesControl" xml:space="preserve">
     <value>Modifiche Kubernetes</value>
@@ -700,7 +700,7 @@
     <value>Richiesta di autorizzazione</value>
   </data>
   <data name="CapabilityRequestName" xml:space="preserve">
-    <value>Richiesta di funzionalità dell'agente IA · {title} · da Disattivato a Chiedi per questa esecuzione · destinazione {target} · scade: {time}</value>
+    <value>Richiesta di capacità dell'agente IA · {title} · da Disattivato a Chiedi per questa esecuzione · destinazione {target} · scade: {time}</value>
   </data>
   <data name="CapabilityRunCommands" xml:space="preserve">
     <value>Esecuzione comandi</value>
@@ -907,10 +907,10 @@
     <value>Le impostazioni IA predefinite non possono essere disattivate. Scegli prima un'altra impostazione predefinita.</value>
   </data>
   <data name="DefaultPolicyLoadBusy" xml:space="preserve">
-    <value>Asura non è riuscito a leggere le impostazioni IA predefinite perché l'archivio delle impostazioni è occupato, quindi le funzionalità dell'agente sono disattivate. Riavvia Asura oppure esamina e salva le impostazioni per riattivare le funzionalità dell'agente.</value>
+    <value>Asura non è riuscito a leggere le impostazioni IA predefinite perché l'archivio delle impostazioni è occupato, quindi le capacità dell'agente sono disattivate. Riavvia Asura oppure esamina e salva le impostazioni per riattivare le capacità dell'agente.</value>
   </data>
   <data name="DefaultPolicyLoadFailed" xml:space="preserve">
-    <value>Asura non è riuscito a leggere le impostazioni IA predefinite salvate, quindi le funzionalità dell'agente sono disattivate. Esamina e salva le impostazioni per riattivare le funzionalità dell'agente.</value>
+    <value>Asura non è riuscito a leggere le impostazioni IA predefinite salvate, quindi le capacità dell'agente sono disattivate. Esamina e salva le impostazioni per riattivare le capacità dell'agente.</value>
   </data>
   <data name="DefaultPolicySaveBusy" xml:space="preserve">
     <value>Asura non è riuscito a salvare le impostazioni IA predefinite perché l'archivio delle impostazioni è occupato. Riprova tra un momento.</value>
@@ -1879,7 +1879,7 @@
     <value>L'immagine incollata è troppo grande. Ridimensionala prima di incollarla di nuovo.</value>
   </data>
   <data name="PendingCapabilityNotice" xml:space="preserve">
-    <value>Le funzionalità vengono verificate rispetto all'ambito del pannello selezionato al momento dell'invio.</value>
+    <value>Le capacità vengono verificate rispetto all'ambito del pannello selezionato al momento dell'invio.</value>
   </data>
   <data name="PendingImagesCount" xml:space="preserve">
     <value>{count, plural, other {# immagini allegate}}</value>

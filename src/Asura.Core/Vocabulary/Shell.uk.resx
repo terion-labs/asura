@@ -694,7 +694,7 @@
     <value>Перезапустити робочий простір</value>
   </data>
   <data name="ConfirmWorkspaceRestartDetail" xml:space="preserve">
-    <value>Робочий простір перезапуститься, щоб застосувати нові параметри ізоляції.</value>
+    <value>Робочий простір перезапуститься, щоб застосувати нові налаштування ізоляції.</value>
   </data>
   <data name="ConfirmWorkspaceRestartHeading" xml:space="preserve">
     <value>Перезапустити «{workspace}»?</value>
@@ -1024,16 +1024,16 @@
     <value>Схема клавіш містить комбінацію клавіш або базову схему, які ця версія Asura не може використовувати.</value>
   </data>
   <data name="DefinitionItemNamed" xml:space="preserve">
-    <value>{kind, select, connection {підключення «{name}»} layout {макет «{name}»} screen {екран «{name}»} workspace {робочий простір «{name}»} theme {тема «{name}»} terminalProfile {профіль термінала «{name}»} keymap {схема клавіш «{name}»} fileProvider {файловий постачальник «{name}»} aiProvider {AI-постачальник «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {профіль браузера «{name}»} kubernetesConnection {підключення Kubernetes «{name}»} databaseConnection {підключення бази даних «{name}»} quickTerminal {налаштування швидкого термінала «{name}»} route {маршрут «{name}»} networkSettings {налаштування мережі «{name}»} other {елемент «{name}»}}</value>
+    <value>{kind, select, connection {підключення «{name}»} layout {макет «{name}»} screen {екран «{name}»} workspace {робочий простір «{name}»} theme {тема «{name}»} terminalProfile {профіль термінала «{name}»} keymap {схема клавіш «{name}»} fileProvider {постачальник файлів «{name}»} aiProvider {AI-постачальник «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {профіль браузера «{name}»} kubernetesConnection {підключення Kubernetes «{name}»} databaseConnection {підключення бази даних «{name}»} quickTerminal {налаштування швидкого термінала «{name}»} route {маршрут «{name}»} networkSettings {налаштування мережі «{name}»} other {елемент «{name}»}}</value>
   </data>
   <data name="DefinitionItemNamedAtStart" xml:space="preserve">
-    <value>{kind, select, connection {Підключення «{name}»} layout {Макет «{name}»} screen {Екран «{name}»} workspace {Робочий простір «{name}»} theme {Тема «{name}»} terminalProfile {Профіль термінала «{name}»} keymap {Схема клавіш «{name}»} fileProvider {Файловий постачальник «{name}»} aiProvider {AI-постачальник «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {Профіль браузера «{name}»} kubernetesConnection {Підключення Kubernetes «{name}»} databaseConnection {Підключення бази даних «{name}»} quickTerminal {Налаштування швидкого термінала «{name}»} route {Маршрут «{name}»} networkSettings {Налаштування мережі «{name}»} other {Елемент «{name}»}}</value>
+    <value>{kind, select, connection {Підключення «{name}»} layout {Макет «{name}»} screen {Екран «{name}»} workspace {Робочий простір «{name}»} theme {Тема «{name}»} terminalProfile {Профіль термінала «{name}»} keymap {Схема клавіш «{name}»} fileProvider {Постачальник файлів «{name}»} aiProvider {AI-постачальник «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {Профіль браузера «{name}»} kubernetesConnection {Підключення Kubernetes «{name}»} databaseConnection {Підключення бази даних «{name}»} quickTerminal {Налаштування швидкого термінала «{name}»} route {Маршрут «{name}»} networkSettings {Налаштування мережі «{name}»} other {Елемент «{name}»}}</value>
   </data>
   <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
     <value>Ця версія Asura не може прочитати один з елементів. Оновіть Asura та спробуйте ще раз.</value>
   </data>
   <data name="DefinitionItemNoun" xml:space="preserve">
-    <value>{kind, select, connection {підключення} layout {макет} screen {екран} workspace {робочий простір} theme {тема} terminalProfile {профіль термінала} keymap {схема клавіш} fileProvider {файловий постачальник} aiProvider {AI-постачальник} mcpServer {MCP-сервер} browserProfile {профіль браузера} kubernetesConnection {підключення Kubernetes} databaseConnection {підключення бази даних} quickTerminal {налаштування швидкого термінала} route {маршрут} networkSettings {налаштування мережі} other {елемент}}</value>
+    <value>{kind, select, connection {підключення} layout {макет} screen {екран} workspace {робочий простір} theme {тема} terminalProfile {профіль термінала} keymap {схема клавіш} fileProvider {постачальник файлів} aiProvider {AI-постачальник} mcpServer {MCP-сервер} browserProfile {профіль браузера} kubernetesConnection {підключення Kubernetes} databaseConnection {підключення бази даних} quickTerminal {налаштування швидкого термінала} route {маршрут} networkSettings {налаштування мережі} other {елемент}}</value>
   </data>
   <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
     <value>Екран використовує макет, панель або підключення, яке недоступне.</value>
@@ -1045,7 +1045,7 @@
     <value>Профіль термінала потребує схеми клавіш. Виберіть її й збережіть знову.</value>
   </data>
   <data name="DefinitionItemThis" xml:space="preserve">
-    <value>{kind, select, connection {Це підключення} layout {Цей макет} screen {Цей екран} workspace {Цей робочий простір} theme {Ця тема} terminalProfile {Цей профіль термінала} keymap {Ця схема клавіш} fileProvider {Цей файловий постачальник} aiProvider {Цей AI-постачальник} mcpServer {Цей MCP-сервер} browserProfile {Цей профіль браузера} kubernetesConnection {Це підключення Kubernetes} databaseConnection {Це підключення бази даних} quickTerminal {Це налаштування швидкого термінала} route {Цей маршрут} networkSettings {Це налаштування мережі} other {Цей елемент}}</value>
+    <value>{kind, select, connection {Це підключення} layout {Цей макет} screen {Цей екран} workspace {Цей робочий простір} theme {Ця тема} terminalProfile {Цей профіль термінала} keymap {Ця схема клавіш} fileProvider {Цей постачальник файлів} aiProvider {Цей AI-постачальник} mcpServer {Цей MCP-сервер} browserProfile {Цей профіль браузера} kubernetesConnection {Це підключення Kubernetes} databaseConnection {Це підключення бази даних} quickTerminal {Це налаштування швидкого термінала} route {Цей маршрут} networkSettings {Це налаштування мережі} other {Цей елемент}}</value>
   </data>
   <data name="DefinitionItemTooLarge" xml:space="preserve">
     <value>Один з елементів завеликий для імпорту або експорту.</value>
@@ -1054,10 +1054,10 @@
     <value>У ньому використано налаштування, яке ця версія Asura не розпізнає.</value>
   </data>
   <data name="DefinitionItemWithArticle" xml:space="preserve">
-    <value>{kind, select, connection {підключення} layout {макет} screen {екран} workspace {робочий простір} theme {тема} terminalProfile {профіль термінала} keymap {схема клавіш} fileProvider {файловий постачальник} aiProvider {AI-постачальник} mcpServer {MCP-сервер} browserProfile {профіль браузера} kubernetesConnection {підключення Kubernetes} databaseConnection {підключення бази даних} quickTerminal {налаштування швидкого термінала} route {маршрут} networkSettings {налаштування мережі} other {елемент}}</value>
+    <value>{kind, select, connection {підключення} layout {макет} screen {екран} workspace {робочий простір} theme {тема} terminalProfile {профіль термінала} keymap {схема клавіш} fileProvider {постачальник файлів} aiProvider {AI-постачальник} mcpServer {MCP-сервер} browserProfile {профіль браузера} kubernetesConnection {підключення Kubernetes} databaseConnection {підключення бази даних} quickTerminal {налаштування швидкого термінала} route {маршрут} networkSettings {налаштування мережі} other {елемент}}</value>
   </data>
   <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
-    <value>{kind, select, connection {Підключення} layout {Макет} screen {Екран} workspace {Робочий простір} theme {Тема} terminalProfile {Профіль термінала} keymap {Схема клавіш} fileProvider {Файловий постачальник} aiProvider {AI-постачальник} mcpServer {MCP-сервер} browserProfile {Профіль браузера} kubernetesConnection {Підключення Kubernetes} databaseConnection {Підключення бази даних} quickTerminal {Налаштування швидкого термінала} route {Маршрут} networkSettings {Налаштування мережі} other {Елемент}}</value>
+    <value>{kind, select, connection {Підключення} layout {Макет} screen {Екран} workspace {Робочий простір} theme {Тема} terminalProfile {Профіль термінала} keymap {Схема клавіш} fileProvider {Постачальник файлів} aiProvider {AI-постачальник} mcpServer {MCP-сервер} browserProfile {Профіль браузера} kubernetesConnection {Підключення Kubernetes} databaseConnection {Підключення бази даних} quickTerminal {Налаштування швидкого термінала} route {Маршрут} networkSettings {Налаштування мережі} other {Елемент}}</value>
   </data>
   <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
     <value>Режим YOLO діє лише для одного запуску й не може бути збережений у політиці агента.</value>
@@ -1471,7 +1471,7 @@
     <value>Повторне відкриття відкриває робочий простір або екран у поточному збереженому вигляді. Історія зберігає назви та час, а не те, що було на екрані.</value>
   </data>
   <data name="HistoryReopenUnavailable" xml:space="preserve">
-    <value>Робочий простір або екран, із якого було відкрито цей сеанс, більше не існує або недоступний на цьому комп'ютері. Його деталі залишаються тут для перегляду.</value>
+    <value>Робочий простір або екран, із якого було відкрито цей сеанс, більше не існує або недоступний на цьому комп’ютері. Його деталі залишаються тут для перегляду.</value>
   </data>
   <data name="HistoryResultCountMatched" xml:space="preserve">
     <value>Збігів: {count, number}</value>
@@ -1561,7 +1561,7 @@
     <value>Історію сеансів вимкнено в локальних налаштуваннях приватності.</value>
   </data>
   <data name="HistoryStatusEmpty" xml:space="preserve">
-    <value>Відкриті вами сеанси з'являтимуться тут без збереження вмісту термінала чи команд.</value>
+    <value>Відкриті вами сеанси з’являтимуться тут без збереження вмісту термінала чи команд.</value>
   </data>
   <data name="HistoryStatusListed" xml:space="preserve">
     <value>Нещодавні сеанси зберігають лише назви, час та подібні деталі. Команди й вивід термінала не зберігаються.</value>
@@ -2278,10 +2278,10 @@
     <value>Відкрийте робочий простір перед відкриттям вкладки бази даних.</value>
   </data>
   <data name="MainOpenWorkspaceBeforeObjectPanel" xml:space="preserve">
-    <value>Відкрийте робочий простір, перш ніж відкривати об'єкт у панелі.</value>
+    <value>Відкрийте робочий простір, перш ніж відкривати об’єкт у панелі.</value>
   </data>
   <data name="MainOpenWorkspaceBeforeObjectTab" xml:space="preserve">
-    <value>Відкрийте робочий простір, перш ніж відкривати об'єкт у вкладці.</value>
+    <value>Відкрийте робочий простір, перш ніж відкривати об’єкт у вкладці.</value>
   </data>
   <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
     <value>Відкрийте робочий простір, перш ніж додавати збережений екран як вкладку.</value>
@@ -2308,7 +2308,7 @@
     <value>Цей тип нещодавнього сеансу не можна повторно відкрити тут.</value>
   </data>
   <data name="MainRecentSourceUnavailable" xml:space="preserve">
-    <value>Робочий простір або екран, із якого було відкрито цей сеанс, більше не існує або недоступний на цьому комп'ютері.</value>
+    <value>Робочий простір або екран, із якого було відкрито цей сеанс, більше не існує або недоступний на цьому комп’ютері.</value>
   </data>
   <data name="MainRecoveredBrowserAddressInvalid" xml:space="preserve">
     <value>Відновлена адреса браузера недійсна.</value>
@@ -2347,7 +2347,7 @@
     <value>Підтримка Redis недоступна в цій збірці.</value>
   </data>
   <data name="MainRestorePreferenceLoadFailed" xml:space="preserve">
-    <value>Asura не вдалося завантажити параметр відновлення вікон. Перевірте його в Налаштуваннях.</value>
+    <value>Asura не вдалося завантажити налаштування відновлення вікон. Перевірте його в Налаштуваннях.</value>
   </data>
   <data name="MainRestorePreferenceSaveFailed" xml:space="preserve">
     <value>Asura не вдалося зберегти параметр відновлення вікон. Спробуйте ще раз.</value>
@@ -2674,19 +2674,19 @@
     <value>Процеси</value>
   </data>
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
-    <value>Спостереження за процесами, що працюють на цьому комп'ютері</value>
+    <value>Спостереження за процесами, що працюють на цьому комп’ютері</value>
   </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Статистика</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
-    <value>Використання CPU, пам'яті, диска та мережі в реальному часі</value>
+    <value>Використання CPU, пам’яті, диска та мережі в реальному часі</value>
   </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Термінал</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
-    <value>Ваша типова оболонка на цьому комп'ютері</value>
+    <value>Ваша типова оболонка на цьому комп’ютері</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>У цій панелі є непрочитане сповіщення</value>

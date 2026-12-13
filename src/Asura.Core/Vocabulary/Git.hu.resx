@@ -43,13 +43,13 @@
     <value>Távoli tároló hozzáadása</value>
   </data>
   <data name="AddWorktreeAction" xml:space="preserve">
-    <value>Munkafa hozzáadása</value>
+    <value>Worktree hozzáadása</value>
   </data>
   <data name="AddWorktreeDetail" xml:space="preserve">
-    <value>A Git létrehoz egy csatolt munkafát ezen az útvonalon, és oda veszi ki a kezdő revíziót.</value>
+    <value>A Git létrehoz egy csatolt worktree-t ezen az útvonalon, és oda veszi ki a kezdő revíziót.</value>
   </data>
   <data name="AddWorktreeTitle" xml:space="preserve">
-    <value>Munkafa hozzáadása</value>
+    <value>Worktree hozzáadása</value>
   </data>
   <data name="AuthorEmailField" xml:space="preserve">
     <value>Szerző e-mail-címe</value>
@@ -112,13 +112,13 @@
     <value>forrás: {path}</value>
   </data>
   <data name="CheckoutWorktreeAction" xml:space="preserve">
-    <value>Munkafa létrehozása</value>
+    <value>Worktree létrehozása</value>
   </data>
   <data name="CheckoutWorktreeDescription" xml:space="preserve">
-    <value>A(z) „{branch}” ág egy új csatolt munkafába lesz kivéve ezen az útvonalon.</value>
+    <value>A(z) „{branch}” ág egy új csatolt worktree-be lesz kivéve ezen az útvonalon.</value>
   </data>
   <data name="CheckoutWorktreeTitle" xml:space="preserve">
-    <value>Kivétel munkafaként</value>
+    <value>Kivétel worktree-ként</value>
   </data>
   <data name="ClientAuthenticationFailed" xml:space="preserve">
     <value>A Git nem tudta befejezni a hitelesített műveletet. Ellenőrizze a hitelesítő adatokat és a tárolóhoz való hozzáférést.</value>
@@ -151,7 +151,7 @@
     <value>A Git {code} kilépési kóddal lépett ki.</value>
   </data>
   <data name="ClientFlowFinishPending" xml:space="preserve">
-    <value>Ebben a munkafában már folyamatban van egy másik Git Flow-befejezés. Előbb folytassa azt, vagy vesse el a befejezési tervét.</value>
+    <value>Ebben a worktree-ben már folyamatban van egy másik Git Flow-befejezés. Előbb folytassa azt, vagy vesse el a befejezési tervét.</value>
   </data>
   <data name="ClientFlowFinishStopped" xml:space="preserve">
     <value>A Git Flow-befejezés leállt {count, plural, one {# befejezett lépés} other {# befejezett lépés}} után. A probléma megoldása után folytassa ugyanezt a befejezést. {reason}</value>

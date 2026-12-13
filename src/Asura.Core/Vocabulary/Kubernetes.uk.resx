@@ -115,7 +115,7 @@
     <value>Asura не може підключитися з цими налаштуваннями Kubernetes. Відредагуйте підключення, щоб перевірити контекст, облікові дані та сервер, а потім оновіть.</value>
   </data>
   <data name="ConnectionFailedError" xml:space="preserve">
-    <value>Asura не вдалося зв'язатися з кластером. Перевірте мережеве з'єднання робочого простору й адресу кластера, а потім оновіть.</value>
+    <value>Asura не вдалося зв’язатися з кластером. Перевірте мережеве підключення робочого простору й адресу кластера, а потім оновіть.</value>
   </data>
   <data name="ConnectionFieldsInvalid" xml:space="preserve">
     <value>Введіть назву, шлях до kubeconfig, явний контекст і коректний простір імен.</value>
@@ -289,7 +289,7 @@
     <value>доступ заборонено</value>
   </data>
   <data name="DrainReasonNoAnswer" xml:space="preserve">
-    <value>з'єднання перервалося до відповіді кластера</value>
+    <value>підключення перервалося до відповіді кластера</value>
   </data>
   <data name="DrainReasonNotFound" xml:space="preserve">
     <value>більше не існує</value>
@@ -307,7 +307,7 @@
     <value>ізоляцію вузла було знято під час дренування</value>
   </data>
   <data name="DrainReasonUnreachable" xml:space="preserve">
-    <value>не вдалося зв'язатися з кластером</value>
+    <value>не вдалося зв’язатися з кластером</value>
   </data>
   <data name="DrainResultWithReason" xml:space="preserve">
     <value>{result} Причина: {reason}.</value>
@@ -391,7 +391,7 @@
     <value>Не підтримується цим кластером</value>
   </data>
   <data name="EventsFirstHundred" xml:space="preserve">
-    <value>Показано перші 100 пов'язаних подій.</value>
+    <value>Показано перші 100 пов’язаних подій.</value>
   </data>
   <data name="EventsForbidden" xml:space="preserve">
     <value>У вас немає дозволу на читання подій у цьому просторі імен.</value>
@@ -400,7 +400,7 @@
     <value>Події</value>
   </data>
   <data name="EventsLoading" xml:space="preserve">
-    <value>Завантаження пов'язаних подій…</value>
+    <value>Завантаження пов’язаних подій…</value>
   </data>
   <data name="EventsNeedIdentity" xml:space="preserve">
     <value>Для перегляду подій потрібен коректний ідентифікатор ресурсу.</value>
@@ -412,7 +412,7 @@
     <value>Виберіть ресурс, щоб переглянути його події.</value>
   </data>
   <data name="EventsUnavailable" xml:space="preserve">
-    <value>Пов'язані події недоступні. Оновіть ресурс, щоб спробувати ще раз.</value>
+    <value>Пов’язані події недоступні. Оновіть ресурс, щоб спробувати ще раз.</value>
   </data>
   <data name="FilesAccessDenied" xml:space="preserve">
     <value>Користувач контейнера не може прочитати це розташування.</value>
@@ -469,10 +469,10 @@
     <value>Локальна адреса переадресації</value>
   </data>
   <data name="ForwardConnectionLostError" xml:space="preserve">
-    <value>Переадресація зупинилася, оскільки з'єднання з кластером було втрачено. Запустіть її знову.</value>
+    <value>Переадресація зупинилася, оскільки підключення до кластера було втрачено. Запустіть її знову.</value>
   </data>
   <data name="ForwardDatabaseCredentialsInvalid" xml:space="preserve">
-    <value>Перевірте назву бази даних і ім'я користувача для цього драйвера.</value>
+    <value>Перевірте назву бази даних і ім’я користувача для цього драйвера.</value>
   </data>
   <data name="ForwardDatabaseDriverName" xml:space="preserve">
     <value>Драйвер переадресованої бази даних</value>
@@ -496,7 +496,7 @@
     <value>Asura вибирає вільний локальний порт. Переадресації залишаються активними, доки ви їх не зупините або не закриєте робочий простір.</value>
   </data>
   <data name="ForwardOpenFailed" xml:space="preserve">
-    <value>Мережі робочого простору не вдалося відкрити цю переадресацію. Перевірте мережеве з'єднання робочого простору та спробуйте ще раз.</value>
+    <value>Мережі робочого простору не вдалося відкрити цю переадресацію. Перевірте мережеве підключення робочого простору та спробуйте ще раз.</value>
   </data>
   <data name="ForwardPasswordName" xml:space="preserve">
     <value>Сесійний пароль переадресованої бази даних</value>
@@ -508,10 +508,10 @@
     <value>Активно</value>
   </data>
   <data name="ForwardStatusConnectionClosed" xml:space="preserve">
-    <value>З'єднання закрито</value>
+    <value>Підключення закрито</value>
   </data>
   <data name="ForwardStatusEnded" xml:space="preserve">
-    <value>З'єднання переадресації завершено</value>
+    <value>Підключення переадресації завершено</value>
   </data>
   <data name="ForwardStatusStopped" xml:space="preserve">
     <value>Зупинено</value>
@@ -523,7 +523,7 @@
     <value>Переадресація зупинилася, оскільки її под було замінено або видалено. Запустіть нову переадресацію.</value>
   </data>
   <data name="ForwardUsernameName" xml:space="preserve">
-    <value>Ім'я користувача переадресованої бази даних</value>
+    <value>Ім’я користувача переадресованої бази даних</value>
   </data>
   <data name="ForwardedDatabaseTitle" xml:space="preserve">
     <value>Переадресована база даних</value>
@@ -664,7 +664,7 @@
     <value>{start}–{end} · інтервал 1 хв · Може містити попередні поди з цим іменем.</value>
   </data>
   <data name="HistoryStatusInitial" xml:space="preserve">
-    <value>Виберіть сервіс Prometheus у кластері. Історія охоплює це ім'я пода, включно із замінами.</value>
+    <value>Виберіть сервіс Prometheus у кластері. Історія охоплює це ім’я пода, включно із замінами.</value>
   </data>
   <data name="InitContainerName" xml:space="preserve">
     <value>Init · {name}</value>
@@ -694,7 +694,7 @@
     <value>Профіль Kubernetes потребує ідентифікатора, назви та явного контексту.</value>
   </data>
   <data name="KubernetesProfileValidationKubeconfigPath" xml:space="preserve">
-    <value>Пов'язаний шлях до kubeconfig некоректний.</value>
+    <value>Пов’язаний шлях до kubeconfig некоректний.</value>
   </data>
   <data name="KubernetesProfileValidationManagedReference" xml:space="preserve">
     <value>Посилання на керовану конфігурацію некоректне.</value>
@@ -706,7 +706,7 @@
     <value>Схема профілю Kubernetes не підтримується.</value>
   </data>
   <data name="KubernetesProfileValidationSource" xml:space="preserve">
-    <value>Увімкнений профіль Kubernetes потребує рівно одного пов'язаного або керованого джерела конфігурації.</value>
+    <value>Увімкнений профіль Kubernetes потребує рівно одного пов’язаного або керованого джерела конфігурації.</value>
   </data>
   <data name="KubernetesProfileValidationSshHop" xml:space="preserve">
     <value>Посилання на проміжний SSH-хост Kubernetes некоректне.</value>
@@ -751,7 +751,7 @@
     <value>Завантаження ресурсів Kubernetes</value>
   </data>
   <data name="LogContainerHint" xml:space="preserve">
-    <value>Необов'язково для подів з одним контейнером</value>
+    <value>Необов’язково для подів з одним контейнером</value>
   </data>
   <data name="LogContainerName" xml:space="preserve">
     <value>Контейнер журналу пода</value>
@@ -796,7 +796,7 @@
     <value>Подання маніфесту</value>
   </data>
   <data name="MemoryHistoryName" xml:space="preserve">
-    <value>Історія пам'яті контейнера {container} за останню годину</value>
+    <value>Історія пам’яті контейнера {container} за останню годину</value>
   </data>
   <data name="MetricHistoryName" xml:space="preserve">
     <value>Ряд історії метрик</value>
@@ -847,7 +847,7 @@
     <value>Зміну не було надіслано. Перегляньте помилку та спробуйте ще раз.</value>
   </data>
   <data name="MutationOutcomeUnknown" xml:space="preserve">
-    <value>З'єднання перервалося після надсилання зміни. Перевірте ресурс, перш ніж вносити іншу зміну.</value>
+    <value>Підключення перервалося після надсилання зміни. Перевірте ресурс, перш ніж вносити іншу зміну.</value>
   </data>
   <data name="MutationStatusInitial" xml:space="preserve">
     <value>Відредагуйте YAML або JSON. Перевірте пробний запуск на сервері перед застосуванням.</value>
@@ -937,7 +937,7 @@
     <value>Ізоляцію вузла знято. Нові поди можуть на ньому плануватися.</value>
   </data>
   <data name="NodeUsageUnavailable" xml:space="preserve">
-    <value>Споживання вузла недоступне. Сервісу метрик потрібні вибірки node-exporter, пов'язані з вузлами Kubernetes.</value>
+    <value>Споживання вузла недоступне. Сервісу метрик потрібні вибірки node-exporter, пов’язані з вузлами Kubernetes.</value>
   </data>
   <data name="NotAvailable" xml:space="preserve">
     <value>Н/Д</value>
@@ -973,7 +973,7 @@
     <value>Операцію не було надіслано.</value>
   </data>
   <data name="OperationOutcomeUnknown" xml:space="preserve">
-    <value>З'єднання перервалося після надсилання операції. Перевірте ресурс, перш ніж пробувати іншу операцію.</value>
+    <value>Підключення перервалося після надсилання операції. Перевірте ресурс, перш ніж пробувати іншу операцію.</value>
   </data>
   <data name="OperationReviewFailed" xml:space="preserve">
     <value>Asura не вдалося підготувати перевірку цієї зміни, тому її не можна підтвердити. Спробуйте ще раз.</value>
@@ -988,7 +988,7 @@
     <value>Перед підтвердженням кожна операція виконує пробний запуск на сервері.</value>
   </data>
   <data name="OptionalHint" xml:space="preserve">
-    <value>Необов'язково.</value>
+    <value>Необов’язково.</value>
   </data>
   <data name="OverviewTab" xml:space="preserve">
     <value>Огляд</value>
@@ -1018,7 +1018,7 @@
     <value>Попередній контейнер</value>
   </data>
   <data name="PrometheusUsageWindow" xml:space="preserve">
-    <value>Швидкість CPU за 5 хв; поточна пам'ять</value>
+    <value>Швидкість CPU за 5 хв; поточна пам’ять</value>
   </data>
   <data name="PropertiesHeading" xml:space="preserve">
     <value>Властивості</value>
@@ -1051,7 +1051,7 @@
     <value>Зовнішні IP</value>
   </data>
   <data name="PropertyExternalName" xml:space="preserve">
-    <value>Зовнішнє ім'я</value>
+    <value>Зовнішнє ім’я</value>
   </data>
   <data name="PropertyExternalTrafficPolicy" xml:space="preserve">
     <value>Політика зовнішнього трафіку</value>
@@ -1117,7 +1117,7 @@
     <value>Сервісний акаунт</value>
   </data>
   <data name="PropertySessionAffinity" xml:space="preserve">
-    <value>Прив'язка сесії</value>
+    <value>Прив’язка сесії</value>
   </data>
   <data name="PropertyStatus" xml:space="preserve">
     <value>Стан</value>
@@ -1171,10 +1171,10 @@
     <value>Оновити ресурси</value>
   </data>
   <data name="RelatedEventCount" xml:space="preserve">
-    <value>{count, plural, =0 {Для цього ресурсу подій не зафіксовано.} one {# пов'язана подія} few {# пов'язані події} many {# пов'язаних подій} other {# пов'язаних подій}}</value>
+    <value>{count, plural, =0 {Для цього ресурсу подій не зафіксовано.} one {# пов’язана подія} few {# пов’язані події} many {# пов’язаних подій} other {# пов’язаних подій}}</value>
   </data>
   <data name="RelatedResourceReplaced" xml:space="preserve">
-    <value>Пов'язаний ресурс було замінено. Оновіть перед відкриттям.</value>
+    <value>Пов’язаний ресурс було замінено. Оновіть перед відкриттям.</value>
   </data>
   <data name="RemotePortName" xml:space="preserve">
     <value>Віддалений порт пода</value>
@@ -1183,7 +1183,7 @@
     <value>Віддалений порт пода, 1–65535</value>
   </data>
   <data name="ReplicaCountInvalid" xml:space="preserve">
-    <value>Введіть невід'ємну кількість реплік.</value>
+    <value>Введіть невід’ємну кількість реплік.</value>
   </data>
   <data name="ReplicasLabel" xml:space="preserve">
     <value>Репліки</value>
@@ -1243,7 +1243,7 @@
     <value>Вузли CSI</value>
   </data>
   <data name="ResourceTypeClusterRoleBindings" xml:space="preserve">
-    <value>Прив'язки ролей кластера</value>
+    <value>Прив’язки ролей кластера</value>
   </data>
   <data name="ResourceTypeClusterRoles" xml:space="preserve">
     <value>Ролі кластера</value>
@@ -1321,7 +1321,7 @@
     <value>Квоти ресурсів</value>
   </data>
   <data name="ResourceTypeRoleBindings" xml:space="preserve">
-    <value>Прив'язки ролей</value>
+    <value>Прив’язки ролей</value>
   </data>
   <data name="ResourceTypeRoles" xml:space="preserve">
     <value>Ролі</value>

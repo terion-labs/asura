@@ -169,6 +169,36 @@ class GlossaryCheckTests(unittest.TestCase):
             )
             self.assertEqual(errors_after, [])
 
+    def test_rejects_ascii_apostrophe_inside_ukrainian_words(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            vocab = root / "vocab"
+            vocab.mkdir()
+            glossary = vocab / "glossary.csv"
+            glossary.write_text(
+                "term,note,uk\n"
+                "Git,do not translate,Git\n",
+                encoding="utf-8",
+            )
+            checks = root / "checks.json"
+            checks.write_text(
+                json.dumps({"doNotTranslate": {"stems": {}, "allowlist": {}, "rejected": {}}, "rules": []}),
+                encoding="utf-8",
+            )
+            write_resx(vocab / "Common.resx", [("Required", "Required"), ("Ok", "Required")])
+            write_resx(
+                vocab / "Common.uk.resx",
+                [("Required", "Поле обов'язкове."), ("Ok", "Поле обов’язкове.")],
+            )
+            errors = check_glossary.check_vocabulary(
+                vocab_dir=vocab,
+                glossary_path=glossary,
+                checks_path=checks,
+                shipped_languages=["uk"],
+            )
+            self.assertEqual(len(errors), 1)
+            self.assertIn("ASCII apostrophe inside Ukrainian word", errors[0])
+
 
 if __name__ == "__main__":
     unittest.main()

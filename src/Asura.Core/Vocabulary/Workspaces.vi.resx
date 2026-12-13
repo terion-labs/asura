@@ -244,7 +244,7 @@
     <value>Tuyến mặc định không còn khả dụng.</value>
   </data>
   <data name="DefaultRouteWithKillSwitch" xml:space="preserve">
-    <value>{name}, có bật công tắc ngắt.</value>
+    <value>{name}, có bật công tắc ngắt mạng.</value>
   </data>
   <data name="DefaultWorkspaceDescription" xml:space="preserve">
     <value>Một không gian làm việc của Asura.</value>
@@ -586,13 +586,13 @@
     <value>Cô lập</value>
   </data>
   <data name="EditorKillSwitchAccessibleName" xml:space="preserve">
-    <value>Công tắc ngắt của không gian làm việc</value>
+    <value>Công tắc ngắt mạng của không gian làm việc</value>
   </data>
   <data name="EditorKillSwitchDescription" xml:space="preserve">
     <value>Chặn lưu lượng đi qua tuyến nếu tuyến gặp sự cố thay vì kết nối trực tiếp. Không gian làm việc cô lập buộc mọi chương trình tuân theo thiết lập này; các chương trình khác có thể bỏ qua cài đặt proxy.</value>
   </data>
   <data name="EditorKillSwitchLabel" xml:space="preserve">
-    <value>Công tắc ngắt</value>
+    <value>Công tắc ngắt mạng</value>
   </data>
   <data name="EditorKubernetesConnectionLabel" xml:space="preserve">
     <value>Kết nối Kubernetes</value>
@@ -1567,7 +1567,7 @@
     <value>Bố cục đó không còn khả dụng nữa. Hãy chọn bố cục khác.</value>
   </data>
   <data name="LayoutGridSummary" xml:space="preserve">
-    <value>Lưới {columns} × {rows} · {count, plural, other {# khung}}</value>
+    <value>Lưới {columns} × {rows} · {count, plural, other {# bảng}}</value>
   </data>
   <data name="LayoutNameRequired" xml:space="preserve">
     <value>Cần nhập tên bố cục.</value>
@@ -1621,10 +1621,10 @@
     <value>Toàn màn hình</value>
   </data>
   <data name="LayoutSlotOption" xml:space="preserve">
-    <value>Khung {number} · {slot}</value>
+    <value>Bảng {number} · {slot}</value>
   </data>
   <data name="LayoutSlotsInvalid" xml:space="preserve">
-    <value>Một số khung bị chồng lên nhau hoặc vượt ra ngoài lưới. Hãy di chuyển hoặc thay đổi kích thước để từng khung nằm gọn bên trong.</value>
+    <value>Một số bảng bị chồng lên nhau hoặc vượt ra ngoài lưới. Hãy di chuyển hoặc thay đổi kích thước để từng bảng nằm gọn bên trong.</value>
   </data>
   <data name="LayoutValid" xml:space="preserve">
     <value>Bố cục hợp lệ.</value>
@@ -1660,7 +1660,7 @@
     <value>Cập nhật trực tiếp cho không gian làm việc tạm thời không khả dụng.</value>
   </data>
   <data name="LostTrackOfPanels" xml:space="preserve">
-    <value>Asura đã mất dấu các khung trong không gian làm việc này. Hãy đóng không gian làm việc rồi mở lại.</value>
+    <value>Asura đã mất dấu các bảng trong không gian làm việc này. Hãy đóng không gian làm việc rồi mở lại.</value>
   </data>
   <data name="MenuAboutAsura" xml:space="preserve">
     <value>Giới thiệu về Asura</value>
@@ -1669,7 +1669,7 @@
     <value>Kích thước thực</value>
   </data>
   <data name="MenuAddPanelEllipsis" xml:space="preserve">
-    <value>Thêm khung…</value>
+    <value>Thêm bảng…</value>
   </data>
   <data name="MenuAddRow" xml:space="preserve">
     <value>Thêm hàng</value>
@@ -1723,7 +1723,7 @@
     <value>Đóng các tab khác</value>
   </data>
   <data name="MenuClosePanel" xml:space="preserve">
-    <value>Đóng khung</value>
+    <value>Đóng bảng</value>
   </data>
   <data name="MenuCloseTab" xml:space="preserve">
     <value>Đóng tab</value>
@@ -1924,22 +1924,22 @@
     <value>Tìm trước đó</value>
   </data>
   <data name="MenuFocusNextPanel" xml:space="preserve">
-    <value>Chuyển tới khung tiếp theo</value>
+    <value>Chuyển tới bảng tiếp theo</value>
   </data>
   <data name="MenuFocusPanelDown" xml:space="preserve">
-    <value>Chuyển tới khung bên dưới</value>
+    <value>Chuyển tới bảng bên dưới</value>
   </data>
   <data name="MenuFocusPanelLeft" xml:space="preserve">
-    <value>Chuyển tới khung bên trái</value>
+    <value>Chuyển tới bảng bên trái</value>
   </data>
   <data name="MenuFocusPanelRight" xml:space="preserve">
-    <value>Chuyển tới khung bên phải</value>
+    <value>Chuyển tới bảng bên phải</value>
   </data>
   <data name="MenuFocusPanelUp" xml:space="preserve">
-    <value>Chuyển tới khung bên trên</value>
+    <value>Chuyển tới bảng bên trên</value>
   </data>
   <data name="MenuFocusPreviousPanel" xml:space="preserve">
-    <value>Chuyển tới khung trước đó</value>
+    <value>Chuyển tới bảng trước đó</value>
   </data>
   <data name="MenuGitMenu" xml:space="preserve">
     <value>Git</value>
@@ -1954,7 +1954,7 @@
     <value>Trợ giúp</value>
   </data>
   <data name="MenuHideAgentPanel" xml:space="preserve">
-    <value>Ẩn khung Agent</value>
+    <value>Ẩn bảng agent</value>
   </data>
   <data name="MenuHideQuickTerminal" xml:space="preserve">
     <value>Ẩn terminal nhanh</value>
@@ -2008,7 +2008,7 @@
     <value>Chuyển tiêu điểm tới vùng trước đó</value>
   </data>
   <data name="MenuMovePanelToWorkspaceMenu" xml:space="preserve">
-    <value>Chuyển khung sang không gian làm việc</value>
+    <value>Chuyển bảng sang không gian làm việc</value>
   </data>
   <data name="MenuMoveTabLeft" xml:space="preserve">
     <value>Chuyển tab sang trái</value>
@@ -2053,7 +2053,7 @@
     <value>Mở commit trên host</value>
   </data>
   <data name="MenuOpenInNewPanel" xml:space="preserve">
-    <value>Mở trong khung mới</value>
+    <value>Mở trong bảng mới</value>
   </data>
   <data name="MenuOpenInNewTab" xml:space="preserve">
     <value>Mở trong tab mới</value>
@@ -2077,7 +2077,7 @@
     <value>Mở worktree</value>
   </data>
   <data name="MenuPanelMenu" xml:space="preserve">
-    <value>Khung</value>
+    <value>Bảng</value>
   </data>
   <data name="MenuPasteAndMatchStyle" xml:space="preserve">
     <value>Dán và khớp định dạng</value>
@@ -2197,7 +2197,7 @@
     <value>Lưu bố cục không gian làm việc</value>
   </data>
   <data name="MenuSearchInPanel" xml:space="preserve">
-    <value>Tìm kiếm trong khung</value>
+    <value>Tìm kiếm trong bảng</value>
   </data>
   <data name="MenuSetValueFromFileEllipsis" xml:space="preserve">
     <value>Đặt giá trị từ tệp…</value>
@@ -2215,7 +2215,7 @@
     <value>Cài đặt…</value>
   </data>
   <data name="MenuShowAgentPanel" xml:space="preserve">
-    <value>Hiện khung Agent</value>
+    <value>Hiện bảng agent</value>
   </data>
   <data name="MenuShowJson" xml:space="preserve">
     <value>Hiện JSON</value>
@@ -2341,7 +2341,7 @@
     <value>Thu phóng</value>
   </data>
   <data name="MenuZoomPanel" xml:space="preserve">
-    <value>Phóng to khung</value>
+    <value>Phóng to bảng</value>
   </data>
   <data name="MissingChoiceConnection" xml:space="preserve">
     <value>một kết nối</value>
@@ -2362,7 +2362,7 @@
     <value>Hãy xóa các tuyến bị thiếu rồi chọn một tuyến khả dụng.</value>
   </data>
   <data name="MissingSetup" xml:space="preserve">
-    <value>{count, plural, other {Chọn {choices} cho # khung đang bị thiếu, rồi lưu lại.}}</value>
+    <value>{count, plural, other {Chọn {choices} cho # bảng đang bị thiếu, rồi lưu lại.}}</value>
   </data>
   <data name="MountRemoveAccessibleName" xml:space="preserve">
     <value>Gỡ mount máy chủ</value>
@@ -2446,7 +2446,7 @@
     <value>Mạng không gian làm việc không khả dụng trong bản dựng này.</value>
   </data>
   <data name="NewScreenDescription" xml:space="preserve">
-    <value>Bố cục khung có thể tái sử dụng.</value>
+    <value>Bố cục bảng có thể tái sử dụng.</value>
   </data>
   <data name="NewScreenName" xml:space="preserve">
     <value>Màn hình đã lưu</value>
@@ -2470,25 +2470,25 @@
     <value>Asura không thể xác nhận rằng không gian làm việc đã mở. Hãy thử lại.</value>
   </data>
   <data name="PanelAlreadyFirst" xml:space="preserve">
-    <value>Khung này đã ở vị trí đầu tiên.</value>
+    <value>Bảng này đã ở vị trí đầu tiên.</value>
   </data>
   <data name="PanelAlreadyLast" xml:space="preserve">
-    <value>Khung này đã ở vị trí cuối cùng.</value>
+    <value>Bảng này đã ở vị trí cuối cùng.</value>
   </data>
   <data name="PanelGoneFromTab" xml:space="preserve">
-    <value>Khung này không còn thuộc tab này nữa.</value>
+    <value>Bảng này không còn thuộc tab này nữa.</value>
   </data>
   <data name="PanelMovedBetweenWorkspaces" xml:space="preserve">
-    <value>Đã chuyển khung “{panel}” từ “{source}” sang “{destination}”.</value>
+    <value>Đã chuyển bảng “{panel}” từ “{source}” sang “{destination}”.</value>
   </data>
   <data name="PanelNoFreeSlot" xml:space="preserve">
-    <value>Bố cục đã chọn không còn ô trống nào cho khung khác.</value>
+    <value>Bố cục đã chọn không còn ô trống nào cho bảng khác.</value>
   </data>
   <data name="PanelTransferWorkspacesChanged" xml:space="preserve">
-    <value>Các không gian làm việc đang chạy đã thay đổi trước khi quá trình chuyển khung có thể bắt đầu.</value>
+    <value>Các không gian làm việc đang chạy đã thay đổi trước khi quá trình chuyển bảng có thể bắt đầu.</value>
   </data>
   <data name="PanelUnavailableHeading" xml:space="preserve">
-    <value>Khung không khả dụng</value>
+    <value>Bảng không khả dụng</value>
   </data>
   <data name="PlaceholderPanelKindLabel" xml:space="preserve">
     <value>CHỌN</value>
@@ -2647,7 +2647,7 @@
     <value>Mô tả màn hình đã lưu</value>
   </data>
   <data name="ScreenEditorDiscardDetail" xml:space="preserve">
-    <value>Tên, mô tả, các khung được gán và cài đặt khởi động chưa lưu sẽ bị mất.</value>
+    <value>Tên, mô tả, các bảng được gán và cài đặt khởi động chưa lưu sẽ bị mất.</value>
   </data>
   <data name="ScreenEditorDiscardTitle" xml:space="preserve">
     <value>Hủy thay đổi màn hình đã lưu?</value>
@@ -2677,10 +2677,10 @@
     <value>Cấu trúc trực tiếp</value>
   </data>
   <data name="ScreenEditorMissingDefinitions" xml:space="preserve">
-    <value>Trước khi lưu, hãy chọn mục thay thế cho phần bị thiếu trong {count, plural, other {# khung}}.</value>
+    <value>Trước khi lưu, hãy chọn mục thay thế cho phần bị thiếu trong {count, plural, other {# bảng}}.</value>
   </data>
   <data name="ScreenEditorMissingDefinitionsAccessibleName" xml:space="preserve">
-    <value>Chọn mục thay thế cho phần bị thiếu trong {count, plural, other {# khung}}</value>
+    <value>Chọn mục thay thế cho phần bị thiếu trong {count, plural, other {# bảng}}</value>
   </data>
   <data name="ScreenEditorNameAccessibleName" xml:space="preserve">
     <value>Tên màn hình đã lưu</value>
@@ -2698,16 +2698,16 @@
     <value>Tiêu đề cho {panel}</value>
   </data>
   <data name="ScreenEditorPanelTitleLabel" xml:space="preserve">
-    <value>Tiêu đề khung</value>
+    <value>Tiêu đề bảng</value>
   </data>
   <data name="ScreenEditorPanelTypeAccessibleName" xml:space="preserve">
-    <value>Loại khung cho {panel}</value>
+    <value>Loại bảng cho {panel}</value>
   </data>
   <data name="ScreenEditorPanelTypeLabel" xml:space="preserve">
-    <value>Loại khung</value>
+    <value>Loại bảng</value>
   </data>
   <data name="ScreenEditorPanelsHeading" xml:space="preserve">
-    <value>Khung &amp; kết nối</value>
+    <value>Bảng &amp; kết nối</value>
   </data>
   <data name="ScreenEditorPolicyModelAccessibleName" xml:space="preserve">
     <value>Mô hình chính sách Agent của màn hình đã lưu</value>
@@ -2797,7 +2797,7 @@
     <value>Màn hình đã lưu đang được khôi phục rồi.</value>
   </data>
   <data name="ScreenUndoNothing" xml:space="preserve">
-    <value>Không có màn hình đã xóa nào để khôi phục. Việc xóa màn hình đã lưu không làm thay đổi các thẻ đang mở.</value>
+    <value>Không có màn hình đã xóa nào để khôi phục. Việc xóa màn hình đã lưu không làm thay đổi các tab đang mở.</value>
   </data>
   <data name="ScreenUndoRestored" xml:space="preserve">
     <value>Đã khôi phục “{name}”.</value>
@@ -2899,19 +2899,19 @@
     <value>{message} Các lệnh khởi động đã lưu sẽ không được tự động thử lại. Terminal vẫn được giữ mở.</value>
   </data>
   <data name="TabMovedBetweenWorkspaces" xml:space="preserve">
-    <value>Đã chuyển thẻ “{tab}” từ “{source}” sang “{destination}”.</value>
+    <value>Đã chuyển tab “{tab}” từ “{source}” sang “{destination}”.</value>
   </data>
   <data name="TabMovedToNewWindow" xml:space="preserve">
-    <value>Đã chuyển thẻ “{tab}” từ “{source}” sang cửa sổ mới.</value>
+    <value>Đã chuyển tab “{tab}” từ “{source}” sang cửa sổ mới.</value>
   </data>
   <data name="TabStayedWorkspacesChanged" xml:space="preserve">
-    <value>Các không gian làm việc đã thay đổi trong lúc chuyển thẻ nên thẻ vẫn giữ nguyên vị trí cũ. Hãy thử chuyển lại.</value>
+    <value>Các không gian làm việc đã thay đổi trong lúc chuyển tab nên tab vẫn giữ nguyên vị trí cũ. Hãy thử chuyển lại.</value>
   </data>
   <data name="TabTransferWorkspacesChanged" xml:space="preserve">
-    <value>Các không gian làm việc đã thay đổi trước khi quá trình chuyển thẻ có thể bắt đầu.</value>
+    <value>Các không gian làm việc đã thay đổi trước khi quá trình chuyển tab có thể bắt đầu.</value>
   </data>
   <data name="TabWindowWorkspaceChanged" xml:space="preserve">
-    <value>Không gian làm việc đã thay đổi trước khi thẻ có thể chuyển sang cửa sổ mới.</value>
+    <value>Không gian làm việc đã thay đổi trước khi tab có thể chuyển sang cửa sổ mới.</value>
   </data>
   <data name="TerminalContinuityAutomaticOption" xml:space="preserve">
     <value>tmux với phương án dự phòng Screen</value>
@@ -2938,7 +2938,7 @@
     <value>Một không gian làm việc không thể có quá {count, plural, other {# thư mục được chia sẻ}}. Hãy xóa bớt một thư mục rồi thêm thư mục này.</value>
   </data>
   <data name="TransferIsolationMismatch" xml:space="preserve">
-    <value>Không thể di chuyển các thẻ và bảng đang mở giữa những không gian làm việc có chế độ cô lập khác nhau. Hãy mở lại mục đó trong không gian làm việc kia.</value>
+    <value>Không thể di chuyển các tab và bảng đang mở giữa những không gian làm việc có chế độ cô lập khác nhau. Hãy mở lại mục đó trong không gian làm việc kia.</value>
   </data>
   <data name="UntitledLayoutName" xml:space="preserve">
     <value>Bố cục chưa đặt tên</value>
@@ -2986,7 +2986,7 @@
     <value>Thử lại truyền tệp</value>
   </data>
   <data name="ViewTabOrderStatusAccessibleName" xml:space="preserve">
-    <value>Trạng thái thứ tự thẻ · {status}</value>
+    <value>Trạng thái thứ tự tab · {status}</value>
   </data>
   <data name="ViewToggleAgentPanel" xml:space="preserve">
     <value>Hiện hoặc ẩn bảng agent</value>
@@ -3058,10 +3058,10 @@
     <value>Mục màn hình của không gian làm việc cần có ID màn hình.</value>
   </data>
   <data name="WorkspaceValidationTabIdsUnique" xml:space="preserve">
-    <value>ID bảng và ID ô của thẻ chỉ thuộc không gian làm việc phải là duy nhất.</value>
+    <value>ID bảng và ID ô của tab chỉ thuộc không gian làm việc phải là duy nhất.</value>
   </data>
   <data name="WorkspaceValidationTabIncomplete" xml:space="preserve">
-    <value>Thẻ chỉ thuộc không gian làm việc cần có tên, bố cục và ít nhất một bảng.</value>
+    <value>Tab chỉ thuộc không gian làm việc cần có tên, bố cục và ít nhất một bảng.</value>
   </data>
   <data name="WorkspacesMenuAgentWorking" xml:space="preserve">
     <value>agent đang làm việc</value>

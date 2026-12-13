@@ -79,7 +79,7 @@
     <value>Доступна версія {version}.</value>
   </data>
   <data name="AboutUpdateCheckFailed" xml:space="preserve">
-    <value>Не вдалося перевірити оновлення. Перевірте з’єднання та спробуйте ще раз.</value>
+    <value>Не вдалося перевірити оновлення. Перевірте підключення та спробуйте ще раз.</value>
   </data>
   <data name="AboutUpdateChecking" xml:space="preserve">
     <value>Перевірка оновлень…</value>
@@ -760,7 +760,7 @@
     <value>Збережений вигляд</value>
   </data>
   <data name="AppearanceSavedConnectionsText" xml:space="preserve">
-    <value>Збережені з’єднання</value>
+    <value>Збережені підключення</value>
   </data>
   <data name="AppearanceSavedProfileShellRendersDescription" xml:space="preserve">
     <value>Збережений профіль у тому вигляді, як його зараз відображає оболонка.</value>
@@ -1120,34 +1120,34 @@
     <value>{count, plural, =0 {Конфліктів немає} one {# конфлікт} few {# конфлікти} many {# конфліктів} other {# конфліктів}}</value>
   </data>
   <data name="ConnectionsAddConnectionAccessibleName" xml:space="preserve">
-    <value>Додати з’єднання</value>
+    <value>Додати підключення</value>
   </data>
   <data name="ConnectionsAddConnectionReachServerDescription" xml:space="preserve">
-    <value>Додайте з’єднання для підключення до сервера, кластера, бази даних або віддалених файлів.</value>
+    <value>Додайте підключення для доступу до сервера, кластера, бази даних або віддалених файлів.</value>
   </data>
   <data name="ConnectionsAddConnectionTooltip" xml:space="preserve">
-    <value>Додати з’єднання…</value>
+    <value>Додати підключення…</value>
   </data>
   <data name="ConnectionsCredentialsStayIn" xml:space="preserve">
-    <value>Облікові дані для збережених з’єднань залишаються в {store}.</value>
+    <value>Облікові дані для збережених підключень залишаються в {store}.</value>
   </data>
   <data name="ConnectionsDeleteConnectionTooltip" xml:space="preserve">
-    <value>Видалити з’єднання</value>
+    <value>Видалити підключення</value>
   </data>
   <data name="ConnectionsDeleteSelectedConnectionAccessibleName" xml:space="preserve">
-    <value>Видалити вибране з’єднання</value>
+    <value>Видалити вибране підключення</value>
   </data>
   <data name="ConnectionsEditConnectionAccessibleName" xml:space="preserve">
-    <value>Редагувати з’єднання {name}</value>
+    <value>Редагувати підключення {name}</value>
   </data>
   <data name="ConnectionsFilterConnectionsWatermark" xml:space="preserve">
-    <value>Фільтрувати з’єднання</value>
+    <value>Фільтрувати підключення</value>
   </data>
   <data name="ConnectionsFilterSavedConnectionsAccessibleName" xml:space="preserve">
-    <value>Фільтрувати збережені з’єднання</value>
+    <value>Фільтрувати збережені підключення</value>
   </data>
   <data name="ConnectionsManageSavedTerminalFileDescription" xml:space="preserve">
-    <value>Керуйте збереженими з’єднаннями термінала, файлів, баз даних і Kubernetes.</value>
+    <value>Керуйте збереженими підключеннями термінала, файлів, баз даних і Kubernetes.</value>
   </data>
   <data name="ConnectionsMoveWorkspaceMenuItem" xml:space="preserve">
     <value>Перемістити до робочого простору</value>
@@ -1156,22 +1156,22 @@
     <value>Немає збігів</value>
   </data>
   <data name="ConnectionsNoSavedConnectionMatchesFilterDescription" xml:space="preserve">
-    <value>Жодне збережене з’єднання не відповідає фільтру.</value>
+    <value>Жодне збережене підключення не відповідає фільтру.</value>
   </data>
   <data name="ConnectionsNoSavedConnectionsHeading" xml:space="preserve">
-    <value>Немає збережених з’єднань</value>
+    <value>Немає збережених підключень</value>
   </data>
   <data name="ConnectionsSavedConnectionsHeading" xml:space="preserve">
-    <value>Збережені з’єднання</value>
+    <value>Збережені підключення</value>
   </data>
   <data name="ConnectionsSharedAllWorkspacesAnyDescription" xml:space="preserve">
     <value>Спільні для всіх робочих просторів: будь-який робочий простір може відкрити з’єднання у вкладці або панелі.</value>
   </data>
   <data name="ConnectionsTheseKeepConnectionsOnlyDescription" xml:space="preserve">
-    <value>Ці робочі простори зберігають власні з’єднання. Відкрийте налаштування робочого простору, щоб переглянути їх.</value>
+    <value>Ці робочі простори зберігають власні підключення. Відкрийте налаштування робочого простору, щоб переглянути їх.</value>
   </data>
   <data name="ConnectionsWorkspacesTheirOwnConnectionsLabel" xml:space="preserve">
-    <value>Робочі простори з власними з’єднаннями</value>
+    <value>Робочі простори з власними підключеннями</value>
   </data>
   <data name="DataCurrentSessionHistoryPrivacyAccessibleName" xml:space="preserve">
     <value>Поточна конфіденційність історії сеансів</value>
@@ -1360,7 +1360,7 @@
     <value>Автозавантаження попереднього перегляду до</value>
   </data>
   <data name="FilesChooseHowRemoteFilesDescription" xml:space="preserve">
-    <value>Виберіть спосіб попереднього перегляду та кешування віддалених файлів. Файлові з’єднання містяться на сторінці «З’єднання».</value>
+    <value>Виберіть спосіб попереднього перегляду та кешування віддалених файлів. Файлові підключення містяться на сторінці «Підключення».</value>
   </data>
   <data name="FilesClearCacheButton" xml:space="preserve">
     <value>Очистити кеш</value>
@@ -1663,7 +1663,7 @@
     <value>Не вдалося завантажити стан конфігурації. Повторіть спробу.</value>
   </data>
   <data name="OnboardingNeedsAttention" xml:space="preserve">
-    <value>Дещо нижче потребує уваги, але ви все одно можете користуватися засобом запуску.</value>
+    <value>Дещо нижче потребує уваги, але ви все одно можете користуватися панеллю запуску.</value>
   </data>
   <data name="OnboardingNoLocalTerminal" xml:space="preserve">
     <value>Локальний термінал не налаштовано. Додайте його в розділі «Підключення».</value>
@@ -1978,13 +1978,13 @@
     <value>Стан зберігання історії</value>
   </data>
   <data name="SecurityHistorySettingsBecomeAvailableDescription" xml:space="preserve">
-    <value>Налаштування історії стануть доступними після завантаження збереженого параметра.</value>
+    <value>Налаштування історії стануть доступними після завантаження збереженого налаштування.</value>
   </data>
   <data name="SecurityHowLongAppMayDescription" xml:space="preserve">
     <value>Як довго програма може залишатися бездіяльною перед автоматичним блокуванням. Будь-яке натискання клавіші чи дія вказівником вважається активністю.</value>
   </data>
   <data name="SecurityHowLongLauncherKeepsDescription" xml:space="preserve">
-    <value>Як довго засіб запуску зберігає записи про те, що відкривалося.</value>
+    <value>Як довго панель запуску зберігає записи про те, що відкривалося.</value>
   </data>
   <data name="SecurityKeepSessionHistoryLabel" xml:space="preserve">
     <value>Зберігати історію сеансів</value>
@@ -2041,7 +2041,7 @@
     <value>Немає збережених облікових даних</value>
   </data>
   <data name="SecurityOffUnlessTurnOnDescription" xml:space="preserve">
-    <value>Вимкнено, доки ви не ввімкнете. Коли ввімкнено, засіб запуску запам’ятовує, що ви відкривали: лише назви й розташування, ніколи — команди, вивід, змінні середовища чи облікові дані.</value>
+    <value>Вимкнено, доки ви не ввімкнете. Коли ввімкнено, панель запуску запам’ятовує, що ви відкривали: лише назви й розташування, ніколи — команди, вивід, змінні середовища чи облікові дані.</value>
   </data>
   <data name="SecurityPassphraseRefused" xml:space="preserve">
     <value>Не вдалося розблокувати це сховище за допомогою парольної фрази.</value>
@@ -2641,7 +2641,7 @@
     <value>Сумісність</value>
   </data>
   <data name="TerminalConnectionStartupSettingsLiveText" xml:space="preserve">
-    <value>Параметри запуску підключення зберігаються в кожному збереженому підключенні або на панелі збереженого екрана; цей профіль керує лише поведінкою та відображенням термінала.</value>
+    <value>Налаштування запуску підключення зберігаються в кожному збереженому підключенні або на панелі збереженого екрана; цей профіль керує лише поведінкою та відображенням термінала.</value>
   </data>
   <data name="TerminalContinuityHeading" xml:space="preserve">
     <value>Безперервність</value>

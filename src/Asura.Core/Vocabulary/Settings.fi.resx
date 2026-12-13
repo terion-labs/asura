@@ -1831,28 +1831,28 @@
     <value>Token</value>
   </data>
   <data name="SecretVaultAccessDenied" xml:space="preserve">
-    <value>{store} esti pääsyn tunnustietoon.</value>
+    <value>{store} esti pääsyn tunnistetietoon.</value>
   </data>
   <data name="SecretVaultAlreadyExists" xml:space="preserve">
-    <value>Kyseinen tunnustieto on jo kohteessa {store}. Valitse se uudelleen lisäämisen sijaan.</value>
+    <value>Kyseinen tunnistetieto on jo kohteessa {store}. Valitse se uudelleen lisäämisen sijaan.</value>
   </data>
   <data name="SecretVaultAuditFailed" xml:space="preserve">
-    <value>Tunnustiedon muutos onnistui, mutta Asura ei voinut kirjata sitä valvontalokiin. Tarkista tunnustieto kohdassa Asetukset › Turvallisuus ja salaisuudet ennen kuin yrität uudelleen.</value>
+    <value>Tunnistetiedon muutos onnistui, mutta Asura ei voinut kirjata sitä valvontalokiin. Tarkista tunnistetieto kohdassa Asetukset › Turvallisuus ja salaisuudet ennen kuin yrität uudelleen.</value>
   </data>
   <data name="SecretVaultAuthenticationRequired" xml:space="preserve">
     <value>Avaa kohteen {store} lukitus jatkaaksesi.</value>
   </data>
   <data name="SecretVaultCancelled" xml:space="preserve">
-    <value>Tunnustietopyyntö peruutettiin.</value>
+    <value>Tunnistetietopyyntö peruutettiin.</value>
   </data>
   <data name="SecretVaultCorruptEntry" xml:space="preserve">
-    <value>Kohteeseen {store} tallennettu tunnustieto on vioittunut. Poista se ja tallenna se uudelleen.</value>
+    <value>Kohteeseen {store} tallennettu tunnistetieto on vioittunut. Poista se ja tallenna se uudelleen.</value>
   </data>
   <data name="SecretVaultInvalidRequest" xml:space="preserve">
-    <value>Osa tunnustiedon tiedoista puuttuu. Tarkista ne ja yritä sitten uudelleen.</value>
+    <value>Osa tunnistetiedon tiedoista puuttuu. Tarkista ne ja yritä sitten uudelleen.</value>
   </data>
   <data name="SecretVaultNotFound" xml:space="preserve">
-    <value>Kyseinen tunnustieto ei ole enää kohteessa {store}. Tallenna se uudelleen.</value>
+    <value>Kyseinen tunnistetieto ei ole enää kohteessa {store}. Tallenna se uudelleen.</value>
   </data>
   <data name="SecretVaultPlatformFailure" xml:space="preserve">
     <value>{store} ei voinut suorittaa pyyntöä loppuun. Yritä uudelleen.</value>
@@ -1876,7 +1876,7 @@
     <value>Peruuta istuntohistorian vienti</value>
   </data>
   <data name="SecurityChooseConnectionError" xml:space="preserve">
-    <value>Valitse yhteys, jolle tämä tunnustieto kuuluu.</value>
+    <value>Valitse yhteys, jolle tämä tunnistetieto kuuluu.</value>
   </data>
   <data name="SecurityChooseConnectionWatermark" xml:space="preserve">
     <value>Valitse yhteys</value>
@@ -1888,7 +1888,7 @@
     <value>Valitse tiedostontarjoaja</value>
   </data>
   <data name="SecurityChooseKindError" xml:space="preserve">
-    <value>Valitse tunnustiedon tyyppi.</value>
+    <value>Valitse tunnistetiedon tyyppi.</value>
   </data>
   <data name="SecurityChoosePINLabel" xml:space="preserve">
     <value>Valitse PIN-koodi</value>
@@ -1909,13 +1909,13 @@
     <value>Yhteyksille, reiteille ja palveluntarjoajille, jotka ovat kaikkien työtilojen yhteisiä.</value>
   </data>
   <data name="SecurityCredentialIDAccessibleName" xml:space="preserve">
-    <value>Tunnustiedon tunnus</value>
+    <value>Tunnistetiedon tunnus</value>
   </data>
   <data name="SecurityCredentialLastUsed" xml:space="preserve">
     <value>Viimeksi käytetty: {time}</value>
   </data>
   <data name="SecurityCredentialsWorkspacesOwnConnectionsDescription" xml:space="preserve">
-    <value>Työtilan omien yhteyksien ja reittien tunnustiedot luetellaan sen asetuksissa.</value>
+    <value>Työtilan omien yhteyksien ja reittien tunnistetiedot luetellaan sen asetuksissa.</value>
   </data>
   <data name="SecurityCurrentPINLabel" xml:space="preserve">
     <value>Nykyinen PIN-koodi</value>
@@ -1930,13 +1930,13 @@
     <value>Asura ei voinut purkaa asetustietokantansa salausta, joten se säilytti avaimensa. Käynnistä Asura uudelleen, jotta se voi tarkistaa, mitä avainta tietokanta käyttää.</value>
   </data>
   <data name="SecurityDeleteCredentialTooltip" xml:space="preserve">
-    <value>Poista tunnustieto…</value>
+    <value>Poista tunnistetieto…</value>
   </data>
   <data name="SecurityDeleteSelectedCredentialAccessibleName" xml:space="preserve">
-    <value>Poista valittu tunnustieto</value>
+    <value>Poista valittu tunnistetieto</value>
   </data>
   <data name="SecurityEditCredentialAccessibleName" xml:space="preserve">
-    <value>Muokkaa tunnustietoa {label}</value>
+    <value>Muokkaa tunnistetietoa {label}</value>
   </data>
   <data name="SecurityEnableAppEncryptionLabel" xml:space="preserve">
     <value>Ota sovelluksen salaus käyttöön</value>
@@ -2023,25 +2023,25 @@
     <value>Lukitsee Asuran käynnistyksen yhteydessä ja valitun käyttämättömyysajan jälkeen.</value>
   </data>
   <data name="SecurityManageAppEncryptionSavedCredentialsDescription" xml:space="preserve">
-    <value>Hallitse sovelluksen salausta ja tallennettuja tunnustietoja.</value>
+    <value>Hallitse sovelluksen salausta ja tallennettuja tunnistetietoja.</value>
   </data>
   <data name="SecurityNeverDisplayedAgainWatermark" xml:space="preserve">
     <value>Ei näytetä uudelleen</value>
   </data>
   <data name="SecurityNewConnectionCredentialHeading" xml:space="preserve">
-    <value>Uusi yhteyden tunnustieto</value>
+    <value>Uusi yhteyden tunnistetieto</value>
   </data>
   <data name="SecurityNewFileProviderCredentialHeading" xml:space="preserve">
-    <value>Uusi tiedostopalveluntarjoajan tunnustieto</value>
+    <value>Uusi tiedostontarjoajan tunnistetieto</value>
   </data>
   <data name="SecurityNewStartupPINAccessibleName" xml:space="preserve">
     <value>Uusi käynnistys-PIN-koodi</value>
   </data>
   <data name="SecurityNoStoredCredentialsHeading" xml:space="preserve">
-    <value>Ei tallennettuja tunnustietoja</value>
+    <value>Ei tallennettuja tunnistetietoja</value>
   </data>
   <data name="SecurityOffUnlessTurnOnDescription" xml:space="preserve">
-    <value>Pois päältä, ellet ota sitä käyttöön. Kun asetus on päällä, käynnistin muistaa avaamasikohteet: vain nimet ja sijainnit, ei koskaan komentoja, tulosteita, ympäristöarvoja tai tunnustietoja.</value>
+    <value>Pois päältä, ellet ota sitä käyttöön. Kun asetus on päällä, käynnistin muistaa avaamasi kohteet: vain nimet ja sijainnit, ei koskaan komentoja, tulosteita, ympäristöarvoja tai tunnistetietoja.</value>
   </data>
   <data name="SecurityPassphraseRefused" xml:space="preserve">
     <value>Tunnuslause ei avannut tämän holvin lukitusta.</value>
@@ -2074,7 +2074,7 @@
     <value>Tuotantoympäristön salasana</value>
   </data>
   <data name="SecurityProductionProviderCredentialWatermark" xml:space="preserve">
-    <value>Tuotantopalveluntarjoajan tunnustieto</value>
+    <value>Tuotantopalveluntarjoajan tunnistetieto</value>
   </data>
   <data name="SecurityProtectionNeedsStore" xml:space="preserve">
     <value>Käynnistyssuojaus edellyttää kohdetta {store}, joka ei ole käytettävissä. {reason}</value>
@@ -2095,13 +2095,13 @@
     <value>Nollaa lukukelvoton istuntohistoria</value>
   </data>
   <data name="SecuritySaveProviderFirstThenText" xml:space="preserve">
-    <value>Tallenna palveluntarjoaja ensin ja tallenna ja valitse sitten sen tunnustieto.</value>
+    <value>Tallenna palveluntarjoaja ensin ja tallenna ja valitse sitten sen tunnistetieto.</value>
   </data>
   <data name="SecuritySavedCredentialsAppearHereDescription" xml:space="preserve">
-    <value>Tallennetut tunnustiedot näkyvät täällä.</value>
+    <value>Tallennetut tunnistetiedot näkyvät täällä.</value>
   </data>
   <data name="SecuritySavedCredentialsHeading" xml:space="preserve">
-    <value>Tallennetut tunnustiedot</value>
+    <value>Tallennetut tunnistetiedot</value>
   </data>
   <data name="SecuritySessionHistoryHeading" xml:space="preserve">
     <value>Istuntohistoria</value>
@@ -2137,16 +2137,16 @@
     <value>Käynnistyssuojaus on päällä.</value>
   </data>
   <data name="SecurityStoreConnectionCredentialAccessibleName" xml:space="preserve">
-    <value>Tallenna yhteyden tunnustieto</value>
+    <value>Tallenna yhteyden tunnistetieto</value>
   </data>
   <data name="SecurityStoreCredentialButton" xml:space="preserve">
-    <value>Tallenna tunnustieto</value>
+    <value>Tallenna tunnistetieto</value>
   </data>
   <data name="SecurityStoreFileProviderCredentialAccessibleName" xml:space="preserve">
-    <value>Tallenna tiedostopalveluntarjoajan tunnustieto</value>
+    <value>Tallenna tiedostontarjoajan tunnistetieto</value>
   </data>
   <data name="SecurityStoredCredentialsAccessibleName" xml:space="preserve">
-    <value>Tallennetut tunnustiedot</value>
+    <value>Tallennetut tunnistetiedot</value>
   </data>
   <data name="SecurityTurnOffButton" xml:space="preserve">
     <value>Poista käytöstä</value>
@@ -2161,7 +2161,7 @@
     <value>Ota käynnistyssuojaus käyttöön</value>
   </data>
   <data name="SecurityUseCredentialWhenEditingConnectionText" xml:space="preserve">
-    <value>Käytä tätä tunnustietoa yhteyttä muokatessa.</value>
+    <value>Käytä tätä tunnistetietoa yhteyttä muokatessa.</value>
   </data>
   <data name="SecurityVaultAlreadyOpening" xml:space="preserve">
     <value>Holvia avataan jo.</value>
@@ -2170,7 +2170,7 @@
     <value>Holvi on lukittu.</value>
   </data>
   <data name="SecurityWorkspacesTheirOwnCredentialsLabel" xml:space="preserve">
-    <value>Työtilat, joilla on omat tunnustiedot</value>
+    <value>Työtilat, joilla on omat tunnistetiedot</value>
   </data>
   <data name="SettingsWindowTitle" xml:space="preserve">
     <value>Asetukset</value>

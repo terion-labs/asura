@@ -430,7 +430,7 @@
     <value>Введіть інструкцію для виконання.</value>
   </data>
   <data name="ErrorConnectionLost" xml:space="preserve">
-    <value>З’єднання з базою даних втрачено.</value>
+    <value>Підключення до бази даних втрачено.</value>
   </data>
   <data name="ErrorNoticeTitle" xml:space="preserve">
     <value>Помилка бази даних</value>
@@ -442,7 +442,7 @@
     <value>Підключіться знову й повторіть спробу.</value>
   </data>
   <data name="ErrorSecureConnection" xml:space="preserve">
-    <value>Asura не змогла встановити захищене з’єднання. Перевірте параметри TLS цього підключення й повторіть спробу.</value>
+    <value>Asura не змогла встановити захищене підключення. Перевірте налаштування TLS цього підключення й повторіть спробу.</value>
   </data>
   <data name="ErrorServerSaid" xml:space="preserve">
     <value>Відповідь бази даних: {reason}</value>
@@ -736,7 +736,7 @@
     <value>Наступна сторінка</value>
   </data>
   <data name="NextStepCheckConnection" xml:space="preserve">
-    <value>Перевірте параметри підключення й підключіться знову.</value>
+    <value>Перевірте налаштування підключення й підключіться знову.</value>
   </data>
   <data name="NextStepCheckFilters" xml:space="preserve">
     <value>Перевірте фільтри й сортування та повторіть спробу.</value>
@@ -1261,13 +1261,13 @@
     <value>Допускає NULL</value>
   </data>
   <data name="TestCantOpenTunnel" xml:space="preserve">
-    <value>Asura не може відкрити SSH-тунель для цієї перевірки. Перевірте параметри тунелю й повторіть перевірку.</value>
+    <value>Asura не може відкрити SSH-тунель для цієї перевірки. Перевірте налаштування тунелю й повторіть перевірку.</value>
   </data>
   <data name="TestCantTestSettings" xml:space="preserve">
-    <value>Asura не може перевірити підключення із цими параметрами. Перевірте кожне значення й повторіть перевірку.</value>
+    <value>Asura не може перевірити підключення із цими налаштуваннями. Перевірте кожне значення й повторіть перевірку.</value>
   </data>
   <data name="TestConnectFailed" xml:space="preserve">
-    <value>Asura не змогла підключитися до бази даних. Перевірте параметри підключення й повторіть перевірку.</value>
+    <value>Asura не змогла підключитися до бази даних. Перевірте налаштування підключення й повторіть перевірку.</value>
   </data>
   <data name="TestConnected" xml:space="preserve">
     <value>Підключено</value>
@@ -1303,7 +1303,7 @@
     <value>Можна зберегти без перевірки.</value>
   </data>
   <data name="TestSecureConnection" xml:space="preserve">
-    <value>Asura не змогла встановити захищене з’єднання. Перевірте параметри TLS сервера й повторіть перевірку.</value>
+    <value>Asura не змогла встановити захищене підключення. Перевірте налаштування TLS сервера й повторіть перевірку.</value>
   </data>
   <data name="TestServerTimedOut" xml:space="preserve">
     <value>Сервер не відповів вчасно. Перевірте хост і порт, а потім повторіть перевірку.</value>

@@ -418,7 +418,7 @@
     <value>確認刪除</value>
   </data>
   <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
-    <value>要刪除 AI 供應商嗎？</value>
+    <value>要刪除 AI 提供者嗎？</value>
   </data>
   <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
     <value>要刪除瀏覽器設定檔嗎？</value>
@@ -721,7 +721,7 @@
     <value>要捨棄資料庫變更嗎？</value>
   </data>
   <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
-    <value>已停用匯入的 AI 供應商，並已中斷其 API 金鑰或 OAuth 繫結。啟用前，請先在「設定」中檢視其端點、模型、功能與驗證設定。</value>
+    <value>已停用匯入的 AI 提供者，並已中斷其 API 金鑰或 OAuth 繫結。啟用前，請先在「設定」中檢視其端點、模型、權限與驗證設定。</value>
   </data>
   <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
     <value>已停用匯入的應用程式網路設定。啟用前，請先在「設定」中檢視所選連線與憑證。</value>
@@ -826,16 +826,16 @@
     <value>Asura 無法寫入匯出檔案。請確認您有權儲存至該資料夾，然後再試一次。</value>
   </data>
   <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
-    <value>{item}的代理程式設定使用了已不存在的 AI 供應商。請選擇其他 AI 供應商後再重新儲存。</value>
+    <value>{item}的代理設定使用了已不存在的 AI 提供者。請選擇其他 AI 提供者後再重新儲存。</value>
   </data>
   <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
-    <value>{item}的代理程式設定使用了已關閉的 AI 供應商「{provider}」。請將其開啟，或選擇其他 AI 供應商。</value>
+    <value>{item}的代理設定使用了已關閉的 AI 提供者「{provider}」。請將其開啟，或選擇其他 AI 提供者。</value>
   </data>
   <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
-    <value>有個已儲存的 AI 供應商已損毀且無法讀取。請在「設定 › AI 供應商」中將其移除後重新新增。</value>
+    <value>有個已儲存的 AI 提供者已損毀且無法讀取。請在「設定 › AI 提供者」中將其移除後重新新增。</value>
   </data>
   <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
-    <value>AI 供應商「{first}」與「{second}」在清單中的位置相同。請移動其中一個後再重新儲存。</value>
+    <value>AI 提供者「{first}」與「{second}」在清單中的位置相同。請移動其中一個後再重新儲存。</value>
   </data>
   <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
     <value>{item}需要 SSH 連線，但目前使用的是{connection}。請選擇 SSH 連線後再重新儲存。</value>
@@ -952,7 +952,7 @@
     <value>檢視匯入內容</value>
   </data>
   <data name="DefinitionImportStopHint" xml:space="preserve">
-    <value>所有內容將會一次匯入，且您已擁有的項目會保持不變。AI 憑證將保持未指派狀態，且 AI 供應商與 MCP 伺服器在您檢視前會維持關閉。</value>
+    <value>所有內容將會一次匯入，且您已擁有的項目會保持不變。AI 憑證將保持未指派狀態，且 AI 提供者與 MCP 伺服器在您檢視前會維持關閉。</value>
   </data>
   <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
     <value>遇到衝突時停止</value>
@@ -970,7 +970,7 @@
     <value>{reason} 匯入的工作區將在 Asura 重新啟動後開啟。</value>
   </data>
   <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
-    <value>AI 供應商已停用以供檢視</value>
+    <value>AI 提供者已停用以供檢視</value>
   </data>
   <data name="DefinitionIssueBlocking" xml:space="preserve">
     <value>阻擋</value>
@@ -1024,16 +1024,16 @@
     <value>此按鍵對應包含此版本 Asura 無法使用的快捷鍵或基礎按鍵對應。</value>
   </data>
   <data name="DefinitionItemNamed" xml:space="preserve">
-    <value>{kind, select, connection {連線「{name}」} layout {版面配置「{name}」} screen {畫面「{name}」} workspace {工作區「{name}」} theme {佈景主題「{name}」} terminalProfile {終端機設定檔「{name}」} keymap {按鍵對應「{name}」} fileProvider {檔案提供者「{name}」} aiProvider {AI 供應商「{name}」} mcpServer {MCP 伺服器「{name}」} browserProfile {瀏覽器設定檔「{name}」} kubernetesConnection {Kubernetes 連線「{name}」} databaseConnection {資料庫連線「{name}」} quickTerminal {快速終端機設定「{name}」} route {路由「{name}」} networkSettings {網路設定「{name}」} other {項目「{name}」}}</value>
+    <value>{kind, select, connection {連線「{name}」} layout {版面配置「{name}」} screen {畫面「{name}」} workspace {工作區「{name}」} theme {佈景主題「{name}」} terminalProfile {終端機設定檔「{name}」} keymap {按鍵對應「{name}」} fileProvider {檔案提供者「{name}」} aiProvider {AI 提供者「{name}」} mcpServer {MCP 伺服器「{name}」} browserProfile {瀏覽器設定檔「{name}」} kubernetesConnection {Kubernetes 連線「{name}」} databaseConnection {資料庫連線「{name}」} quickTerminal {快速終端機設定「{name}」} route {路由「{name}」} networkSettings {網路設定「{name}」} other {項目「{name}」}}</value>
   </data>
   <data name="DefinitionItemNamedAtStart" xml:space="preserve">
-    <value>{kind, select, connection {連線「{name}」} layout {版面配置「{name}」} screen {畫面「{name}」} workspace {工作區「{name}」} theme {佈景主題「{name}」} terminalProfile {終端機設定檔「{name}」} keymap {按鍵對應「{name}」} fileProvider {檔案提供者「{name}」} aiProvider {AI 供應商「{name}」} mcpServer {MCP 伺服器「{name}」} browserProfile {瀏覽器設定檔「{name}」} kubernetesConnection {Kubernetes 連線「{name}」} databaseConnection {資料庫連線「{name}」} quickTerminal {快速終端機設定「{name}」} route {路由「{name}」} networkSettings {網路設定「{name}」} other {項目「{name}」}}</value>
+    <value>{kind, select, connection {連線「{name}」} layout {版面配置「{name}」} screen {畫面「{name}」} workspace {工作區「{name}」} theme {佈景主題「{name}」} terminalProfile {終端機設定檔「{name}」} keymap {按鍵對應「{name}」} fileProvider {檔案提供者「{name}」} aiProvider {AI 提供者「{name}」} mcpServer {MCP 伺服器「{name}」} browserProfile {瀏覽器設定檔「{name}」} kubernetesConnection {Kubernetes 連線「{name}」} databaseConnection {資料庫連線「{name}」} quickTerminal {快速終端機設定「{name}」} route {路由「{name}」} networkSettings {網路設定「{name}」} other {項目「{name}」}}</value>
   </data>
   <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
     <value>此版本的 Asura 無法讀取其中一個項目。請更新 Asura 後再試一次。</value>
   </data>
   <data name="DefinitionItemNoun" xml:space="preserve">
-    <value>{kind, select, connection {連線} layout {版面配置} screen {畫面} workspace {工作區} theme {佈景主題} terminalProfile {終端機設定檔} keymap {按鍵對應} fileProvider {檔案提供者} aiProvider {AI 供應商} mcpServer {MCP 伺服器} browserProfile {瀏覽器設定檔} kubernetesConnection {Kubernetes 連線} databaseConnection {資料庫連線} quickTerminal {快速終端機設定} route {路由} networkSettings {網路設定} other {項目}}</value>
+    <value>{kind, select, connection {連線} layout {版面配置} screen {畫面} workspace {工作區} theme {佈景主題} terminalProfile {終端機設定檔} keymap {按鍵對應} fileProvider {檔案提供者} aiProvider {AI 提供者} mcpServer {MCP 伺服器} browserProfile {瀏覽器設定檔} kubernetesConnection {Kubernetes 連線} databaseConnection {資料庫連線} quickTerminal {快速終端機設定} route {路由} networkSettings {網路設定} other {項目}}</value>
   </data>
   <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
     <value>此畫面使用了無法使用的版面配置、面板或連線。</value>
@@ -1045,7 +1045,7 @@
     <value>終端機設定檔需要一個按鍵對應。請選擇後再重新儲存。</value>
   </data>
   <data name="DefinitionItemThis" xml:space="preserve">
-    <value>{kind, select, connection {此連線} layout {此版面配置} screen {此畫面} workspace {此工作區} theme {此佈景主題} terminalProfile {此終端機設定檔} keymap {此按鍵對應} fileProvider {此檔案提供者} aiProvider {此 AI 供應商} mcpServer {此 MCP 伺服器} browserProfile {此瀏覽器設定檔} kubernetesConnection {此 Kubernetes 連線} databaseConnection {此資料庫連線} quickTerminal {此快速終端機設定} route {此路由} networkSettings {此網路設定} other {此項目}}</value>
+    <value>{kind, select, connection {此連線} layout {此版面配置} screen {此畫面} workspace {此工作區} theme {此佈景主題} terminalProfile {此終端機設定檔} keymap {此按鍵對應} fileProvider {此檔案提供者} aiProvider {此 AI 提供者} mcpServer {此 MCP 伺服器} browserProfile {此瀏覽器設定檔} kubernetesConnection {此 Kubernetes 連線} databaseConnection {此資料庫連線} quickTerminal {此快速終端機設定} route {此路由} networkSettings {此網路設定} other {此項目}}</value>
   </data>
   <data name="DefinitionItemTooLarge" xml:space="preserve">
     <value>有個項目過大，無法匯入或匯出。</value>
@@ -1054,10 +1054,10 @@
     <value>它使用了此版本 Asura 無法辨識的設定。</value>
   </data>
   <data name="DefinitionItemWithArticle" xml:space="preserve">
-    <value>{kind, select, connection {連線} layout {版面配置} screen {畫面} workspace {工作區} theme {佈景主題} terminalProfile {終端機設定檔} keymap {按鍵對應} fileProvider {檔案提供者} aiProvider {AI 供應商} mcpServer {MCP 伺服器} browserProfile {瀏覽器設定檔} kubernetesConnection {Kubernetes 連線} databaseConnection {資料庫連線} quickTerminal {快速終端機設定} route {路由} networkSettings {網路設定} other {項目}}</value>
+    <value>{kind, select, connection {連線} layout {版面配置} screen {畫面} workspace {工作區} theme {佈景主題} terminalProfile {終端機設定檔} keymap {按鍵對應} fileProvider {檔案提供者} aiProvider {AI 提供者} mcpServer {MCP 伺服器} browserProfile {瀏覽器設定檔} kubernetesConnection {Kubernetes 連線} databaseConnection {資料庫連線} quickTerminal {快速終端機設定} route {路由} networkSettings {網路設定} other {項目}}</value>
   </data>
   <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
-    <value>{kind, select, connection {連線} layout {版面配置} screen {畫面} workspace {工作區} theme {佈景主題} terminalProfile {終端機設定檔} keymap {按鍵對應} fileProvider {檔案提供者} aiProvider {AI 供應商} mcpServer {MCP 伺服器} browserProfile {瀏覽器設定檔} kubernetesConnection {Kubernetes 連線} databaseConnection {資料庫連線} quickTerminal {快速終端機設定} route {路由} networkSettings {網路設定} other {項目}}</value>
+    <value>{kind, select, connection {連線} layout {版面配置} screen {畫面} workspace {工作區} theme {佈景主題} terminalProfile {終端機設定檔} keymap {按鍵對應} fileProvider {檔案提供者} aiProvider {AI 提供者} mcpServer {MCP 伺服器} browserProfile {瀏覽器設定檔} kubernetesConnection {Kubernetes 連線} databaseConnection {資料庫連線} quickTerminal {快速終端機設定} route {路由} networkSettings {網路設定} other {項目}}</value>
   </data>
   <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
     <value>YOLO 模式僅適用於單次執行，無法儲存於代理程式原則中。</value>
@@ -1352,7 +1352,7 @@
     <value>關閉錯誤通知</value>
   </data>
   <data name="FailureAiProviderEditor" xml:space="preserve">
-    <value>Asura 無法開啟或儲存 AI 供應商。請再試一次。</value>
+    <value>Asura 無法開啟或儲存 AI 提供者。請再試一次。</value>
   </data>
   <data name="FailureBrowserNavigation" xml:space="preserve">
     <value>瀏覽器目前無法執行該動作。請等待頁面載入完成後再試一次。</value>
