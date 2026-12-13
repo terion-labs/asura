@@ -112,7 +112,7 @@
     <value>Połącz z klastrem Kubernetes</value>
   </data>
   <data name="ConnectSettingsError" xml:space="preserve">
-    <value>Asura nie może nawiązać połączenia przy użyciu tych ustawień Kubernetes. Edytuj połączenie, aby sprawdzić jego kontekst, dane uwierzytelniania i serwer, a następnie odśwież.</value>
+    <value>Asura nie może nawiązać połączenia przy użyciu tych ustawień Kubernetes. Edytuj połączenie, aby sprawdzić jego kontekst, poświadczenia i serwer, a następnie odśwież.</value>
   </data>
   <data name="ConnectionFailedError" xml:space="preserve">
     <value>Asura nie mogła połączyć się z klastrem. Sprawdź połączenie sieciowe przestrzeni roboczej oraz adres klastra, a następnie odśwież.</value>
@@ -165,7 +165,7 @@ Nazwy zmiennych środowiskowych: {names}
 Odcisk: {fingerprint}</value>
   </data>
   <data name="CredentialFilesList" xml:space="preserve">
-    <value>Pliki danych uwierzytelniania odczytywane podczas łączenia:
+    <value>Pliki poświadczeń odczytywane podczas łączenia:
 {paths}</value>
   </data>
   <data name="CurrentResourceHeading" xml:space="preserve">
@@ -481,7 +481,7 @@ Odcisk: {fingerprint}</value>
     <value>Nazwa przekierowanej bazy danych</value>
   </data>
   <data name="ForwardDatabaseNote" xml:space="preserve">
-    <value>Połączenie tymczasowe. Po ponownym uruchomieniu Asura otwórz przekierowanie ponownie. Dane uwierzytelniania nie są zapisywane.</value>
+    <value>Połączenie tymczasowe. Po ponownym uruchomieniu Asura otwórz przekierowanie ponownie. Poświadczenia nie są zapisywane.</value>
   </data>
   <data name="ForwardDatabaseWatermark" xml:space="preserve">
     <value>Baza danych</value>
@@ -688,7 +688,7 @@ Odcisk: {fingerprint}</value>
     <value>Zaufanie konfiguracji Kubernetes musi być odciskiem SHA-256.</value>
   </data>
   <data name="KubernetesProfileValidationCredentialTrust" xml:space="preserve">
-    <value>Zaufanie pliku wykonywalnego danych uwierzytelniania musi być odciskiem SHA-256.</value>
+    <value>Zaufanie pliku wykonywalnego poświadczeń musi być odciskiem SHA-256.</value>
   </data>
   <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
     <value>Profil Kubernetes wymaga identyfikatora, nazwy i jawnego kontekstu.</value>
@@ -871,7 +871,7 @@ Odcisk: {fingerprint}</value>
     <value>Nie wybrano kontekstu</value>
   </data>
   <data name="NoCredentialFiles" xml:space="preserve">
-    <value>Brak zewnętrznych plików danych uwierzytelniania.</value>
+    <value>Brak zewnętrznych plików poświadczeń.</value>
   </data>
   <data name="NoListableTypes" xml:space="preserve">
     <value>Nie wykryto typów zasobów możliwych do wyświetlenia na liście.</value>

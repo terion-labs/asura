@@ -2730,10 +2730,10 @@ Remote: {remote}</value>
     <value>Indlæsning annulleret.</value>
   </data>
   <data name="SpecialistRepositoryChanged" xml:space="preserve">
-    <value>Arkivet blev ændret under indlæsningen. Opdater denne visning.</value>
+    <value>Repositoryet blev ændret under indlæsningen. Opdater denne visning.</value>
   </data>
   <data name="SpecialistRepositoryClosed" xml:space="preserve">
-    <value>Arkivet er ikke længere åbent.</value>
+    <value>Repositoryet er ikke længere åbent.</value>
   </data>
   <data name="SpellingAllFound" xml:space="preserve">
     <value>Alle ord blev fundet i denne ordbog.</value>
@@ -2810,13 +2810,13 @@ Remote: {remote}</value>
     <value>Ingen commits endnu.</value>
   </data>
   <data name="StatisticsRepositorySizeTreemapName" xml:space="preserve">
-    <value>Trækort over arkivstørrelse</value>
+    <value>Trækort over repository-størrelse</value>
   </data>
   <data name="StatisticsRepositoryStatisticsTitle" xml:space="preserve">
-    <value>Arkivstatistik</value>
+    <value>Repository-statistik</value>
   </data>
   <data name="StatisticsSubtitle" xml:space="preserve">
-    <value>Sporede blob-størrelser ved HEAD. Hvert rektangel repræsenterer en mappe på øverste niveau; indhold i undermoduler tælles med i deres eget arkiv.</value>
+    <value>Sporede blob-størrelser ved HEAD. Hvert rektangel repræsenterer en mappe på øverste niveau; indhold i undermoduler tælles med i deres eget repository.</value>
   </data>
   <data name="SubjectGuideRange" xml:space="preserve">
     <value>Angiv et heltal fra {minimum} til {maximum}.</value>
@@ -2864,7 +2864,7 @@ Remote: {remote}</value>
     <value>Undermodul</value>
   </data>
   <data name="SubmoduleFormDetail" xml:space="preserve">
-    <value>Opdatering og initialisering kører rekursivt. Fjernelse af et undermodul klargør sletningen i det overordnede arkiv.</value>
+    <value>Opdatering og initialisering kører rekursivt. Fjernelse af et undermodul klargør sletningen i det overordnede repository.</value>
   </data>
   <data name="SubmoduleFormTitle" xml:space="preserve">
     <value>{action, select, Add {Tilføj undermodul} Initialize {Initialiser undermodul} Update {Opdater undermodul} Sync {Synkroniser undermodul} other {Fjern undermodul}}</value>
@@ -2873,7 +2873,7 @@ Remote: {remote}</value>
     <value>Initialiser…</value>
   </data>
   <data name="SubmoduleNoLongerRecorded" xml:space="preserve">
-    <value>Dette undermodul er ikke længere registreret i arkivet.</value>
+    <value>Dette undermodul er ikke længere registreret i repositoryet.</value>
   </data>
   <data name="SubmoduleNotCheckedOut" xml:space="preserve">
     <value>Ikke tjekket ud</value>
@@ -2969,7 +2969,7 @@ Remote: {remote}</value>
     <value>Slet tag</value>
   </data>
   <data name="TagDeleteDetail" xml:space="preserve">
-    <value>Fjerner tagget fra dette arkiv uden at påvirke de commits, det peger på.</value>
+    <value>Fjerner tagget fra dette repository uden at påvirke de commits, det peger på.</value>
   </data>
   <data name="TagDeleteRemotesOption" xml:space="preserve">
     <value>Slet også på fjernarkiver ({remotes})</value>
@@ -3089,7 +3089,7 @@ Remote: {remote}</value>
     <value>Commitsignatur</value>
   </data>
   <data name="TaskStatisticsTitle" xml:space="preserve">
-    <value>Arkivstatistik</value>
+    <value>Repository-statistik</value>
   </data>
   <data name="TaskUnsetUpstreamAction" xml:space="preserve">
     <value>Fjern sporingsgren</value>

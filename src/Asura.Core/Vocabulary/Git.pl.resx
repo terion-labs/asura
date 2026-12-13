@@ -121,7 +121,7 @@
     <value>Przełącz jako drzewo robocze</value>
   </data>
   <data name="ClientAuthenticationFailed" xml:space="preserve">
-    <value>Git nie mógł ukończyć operacji wymagającej uwierzytelnienia. Sprawdź dane logowania oraz dostęp do repozytorium.</value>
+    <value>Git nie mógł ukończyć operacji wymagającej uwierzytelnienia. Sprawdź poświadczenia oraz dostęp do repozytorium.</value>
   </data>
   <data name="ClientCanceled" xml:space="preserve">
     <value>Operacja została anulowana.</value>
@@ -145,7 +145,7 @@
     <value>Połączenie nie powiodło się.</value>
   </data>
   <data name="ClientCredentialsNotSaved" xml:space="preserve">
-    <value>Operacja Git powiodła się, ale nie udało się zapisać danych logowania.</value>
+    <value>Operacja Git powiodła się, ale nie udało się zapisać poświadczeń.</value>
   </data>
   <data name="ClientExitCode" xml:space="preserve">
     <value>Git zakończył działanie z kodem {code}.</value>
@@ -214,13 +214,13 @@
     <value>Asura nie mogła odczytać Twoich kont hostingu z {store}. Sprawdź, czy magazyn jest odblokowany, i spróbuj ponownie.</value>
   </data>
   <data name="ClientHostingApiAddress" xml:space="preserve">
-    <value>Użyj bazowego adresu URL API HTTPS bez danych logowania, parametrów zapytania ani fragmentu.</value>
+    <value>Użyj bazowego adresu URL API HTTPS bez poświadczeń, parametrów zapytania ani fragmentu.</value>
   </data>
   <data name="ClientHostingCloneMismatch" xml:space="preserve">
     <value>Adres klonowania nie należy do wybranego konta hostingu.</value>
   </data>
   <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
-    <value>Zapisane dane logowania konta są nieprawidłowe.</value>
+    <value>Zapisane poświadczenia konta są nieprawidłowe.</value>
   </data>
   <data name="ClientHostingHttpStatus" xml:space="preserve">
     <value>Dostawca hostingu zwrócił kod HTTP {status}.</value>
@@ -229,7 +229,7 @@
     <value>Nie udało się odczytać listy repozytoriów hostingu. Sprawdź połączenie i adres API.</value>
   </data>
   <data name="ClientHostingRemoveFailed" xml:space="preserve">
-    <value>Nie udało się usunąć danych logowania hostingu.</value>
+    <value>Nie udało się usunąć poświadczeń hostingu.</value>
   </data>
   <data name="ClientHostingResponseTooLarge" xml:space="preserve">
     <value>Odpowiedź dostawcy przekracza limit przeglądarki repozytoriów.</value>
@@ -1216,7 +1216,7 @@
     <value>Tylko oznaczone gwiazdką</value>
   </data>
   <data name="HostingSubtitle" xml:space="preserve">
-    <value>Przeglądaj repozytoria i projekty oznaczone gwiazdką na swoim koncie. Dane logowania pozostają w {store}, a żądania korzystają ze ścieżki sieciowej połączenia.</value>
+    <value>Przeglądaj repozytoria i projekty oznaczone gwiazdką na swoim koncie. Poświadczenia pozostają w {store}, a żądania korzystają z trasy sieciowej połączenia.</value>
   </data>
   <data name="HostingTitle" xml:space="preserve">
     <value>Konta hostingu i repozytoria</value>
@@ -1327,7 +1327,7 @@
     <value>Wybierz wiersze</value>
   </data>
   <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
-    <value>Repozytorium sklonowane, ale nie udało się zapisać danych logowania</value>
+    <value>Repozytorium sklonowane, ale nie udało się zapisać poświadczeń</value>
   </data>
   <data name="IssueCloneRepository" xml:space="preserve">
     <value>Nie udało się sklonować repozytorium</value>

@@ -118,7 +118,7 @@
     <value>Odpowiedź zakończona</value>
   </data>
   <data name="AnnounceRunStarted" xml:space="preserve">
-    <value>Uruchomienie agenta rozpoczęte</value>
+    <value>Przebieg agenta rozpoczęty</value>
   </data>
   <data name="AnnounceRunStopped" xml:space="preserve">
     <value>Uruchomienie zatrzymane</value>
@@ -1585,7 +1585,7 @@
     <value>Poświadczenie używane przez ten serwer jest niedostępne.</value>
   </data>
   <data name="McpServerDisabled" xml:space="preserve">
-    <value>Ten serwer jest wyłączony dla uruchomień agenta.</value>
+    <value>Ten serwer jest wyłączony dla przebiegów agenta.</value>
   </data>
   <data name="McpServerExited" xml:space="preserve">
     <value>Serwer zakończył działanie nieoczekiwanie.</value>
@@ -1609,7 +1609,7 @@
     <value>Serwer zatrzymał się po zapisaniu danych do strumienia błędów.</value>
   </data>
   <data name="McpStartingForAgentRun" xml:space="preserve">
-    <value>Uruchamianie serwera na potrzeby uruchomienia agenta…</value>
+    <value>Uruchamianie serwera na potrzeby przebiegu agenta…</value>
   </data>
   <data name="McpStartingServer" xml:space="preserve">
     <value>Uruchamianie serwera…</value>
@@ -2200,7 +2200,7 @@
     <value>Bazowy punkt końcowy API</value>
   </data>
   <data name="ProviderEndpointPolicy" xml:space="preserve">
-    <value>Wymagane jest HTTPS, z wyjątkiem dokładnego punktu końcowego loopback. Przekierowania, osadzone dane logowania, zapytania i fragmenty są odrzucane.</value>
+    <value>Wymagane jest HTTPS, z wyjątkiem dokładnego punktu końcowego loopback. Przekierowania, osadzone poświadczenia, zapytania i fragmenty są odrzucane.</value>
   </data>
   <data name="ProviderEndpointPolicyOAuth" xml:space="preserve">
     <value>Docelowe adresy żądań OAuth są przypięte do oficjalnego punktu końcowego dostawcy.</value>

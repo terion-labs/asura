@@ -25,7 +25,7 @@
     <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
-    <value>Noch keine Vorgänge in diesem Bereich.</value>
+    <value>Noch keine Vorgänge in diesem Panel.</value>
   </data>
   <data name="ActivityLogTitle" xml:space="preserve">
     <value>Git-Aktivität</value>
@@ -301,13 +301,13 @@
     <value>Der Status des Git-Vorgangs konnte nicht gelesen werden.</value>
   </data>
   <data name="ClientOutputTooLarge" xml:space="preserve">
-    <value>Git hat mehr Ausgabe erzeugt, als der Bereich lesen kann.</value>
+    <value>Git hat mehr Ausgabe erzeugt, als das Panel lesen kann.</value>
   </data>
   <data name="ClientOutputUnreadable" xml:space="preserve">
     <value>Git hat mit einer Ausgabe geantwortet, die Asura nicht lesen konnte. Aktualisieren Sie und versuchen Sie es dann erneut.</value>
   </data>
   <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
-    <value>Git-Bereiche unterstützen lokale und SSH-Verbindungen.</value>
+    <value>Git-Panels unterstützen lokale und SSH-Verbindungen.</value>
   </data>
   <data name="ClientPatchDiffChanged" xml:space="preserve">
     <value>Der Diff hat sich geändert oder kann nicht teilweise angewendet werden. Aktualisieren Sie und wählen Sie die Zeilen erneut aus.</value>
@@ -846,7 +846,7 @@ Dateiobjekt, Stufe 3: {fileObject}</value>
     <value>Asura konnte die Commit-Nachricht, die Sie geschrieben haben, nicht wiederherstellen.</value>
   </data>
   <data name="DraftSaveFailed" xml:space="preserve">
-    <value>Ihre Commit-Nachricht befindet sich noch in diesem Bereich, aber Asura konnte keine Kopie davon speichern. Committen oder kopieren Sie sie, bevor Sie den Bereich schließen.</value>
+    <value>Ihre Commit-Nachricht befindet sich noch in diesem Panel, aber Asura konnte keine Kopie davon speichern. Committen oder kopieren Sie sie, bevor Sie das Panel schließen.</value>
   </data>
   <data name="EditRemoteTitle" xml:space="preserve">
     <value>Remote bearbeiten</value>
@@ -933,7 +933,7 @@ Dateiobjekt, Stufe 3: {fileObject}</value>
     <value>Revision speichern…</value>
   </data>
   <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
-    <value>Commit im Bereich anzeigen</value>
+    <value>Commit im Panel anzeigen</value>
   </data>
   <data name="FileHistoryStartingRevisionName" xml:space="preserve">
     <value>Startrevision für Dateiverlauf</value>
@@ -1123,7 +1123,7 @@ Git Flow stoppt bei einem Fehler. Lösen Sie einen aktiven Merge und setzen Sie 
     <value>Zusammenfassen</value>
   </data>
   <data name="HistoryActionNotice" xml:space="preserve">
-    <value>Diese Aktion gilt für den aktuellen Checkout, {branch}. Eventuelle Konflikte bleiben zur Auflösung im Bereich bestehen.</value>
+    <value>Diese Aktion gilt für den aktuellen Checkout, {branch}. Eventuelle Konflikte bleiben zur Auflösung im Panel bestehen.</value>
   </data>
   <data name="HistoryConfirmHeading" xml:space="preserve">
     <value>{action, select, SoftReset {{count, plural, =1 {Soft-Reset für {sha}?} other {Soft-Reset für # Commits?}}} MixedReset {{count, plural, =1 {Mixed-Reset für {sha}?} other {Mixed-Reset für # Commits?}}} HardReset {{count, plural, =1 {Hard-Reset für {sha}?} other {Hard-Reset für # Commits?}}} CherryPick {{count, plural, =1 {Cherry-Pick für {sha}?} other {Cherry-Pick für # Commits?}}} Checkout {{count, plural, =1 {{sha} auschecken?} other {# Commits auschecken?}}} other {{count, plural, =1 {Revert für {sha}?} other {Revert für # Commits?}}}}</value>
@@ -2847,7 +2847,7 @@ Git Flow stoppt bei einem Fehler. Lösen Sie einen aktiven Merge und setzen Sie 
     <value>Erfasste Revision und Checkout vergleichen</value>
   </data>
   <data name="SubmoduleComparisonNote" xml:space="preserve">
-    <value>Vergleich der ausgecheckten Revision mit der erfassten Revision. Lokale, nicht committete Änderungen werden im geöffneten Submodul-Bereich angezeigt.</value>
+    <value>Vergleich der ausgecheckten Revision mit der erfassten Revision. Lokale, nicht committete Änderungen werden im geöffneten Submodul-Panel angezeigt.</value>
   </data>
   <data name="SubmoduleConfirmHeading" xml:space="preserve">
     <value>{action, select, Add {Submodul „{path}“ hinzufügen?} Initialize {Submodul „{path}“ initialisieren?} Update {Submodul „{path}“ aktualisieren?} Sync {Submodul „{path}“ synchronisieren?} other {Submodul „{path}“ entfernen?}}</value>

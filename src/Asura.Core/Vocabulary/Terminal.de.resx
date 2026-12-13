@@ -46,7 +46,7 @@
     <value>Ein ausgewähltes Terminal ist nicht mehr verbunden. Prüfen Sie die Auswahl vor dem Senden.</value>
   </data>
   <data name="AgentTerminalsSelected" xml:space="preserve">
-    <value>{count, plural, one {# Terminal ausgewählt. Die Auswahl wird beim Start der Ausführung gesperrt.} other {# Terminals ausgewählt. Die Auswahl wird beim Start der Ausführung gesperrt.}}</value>
+    <value>{count, plural, one {# Terminal ausgewählt. Die Auswahl wird beim Start des Laufs gesperrt.} other {# Terminals ausgewählt. Die Auswahl wird beim Start des Laufs gesperrt.}}</value>
   </data>
   <data name="AgentWorkingInPanel" xml:space="preserve">
     <value>KI-Agent arbeitet in diesem Panel</value>
@@ -868,7 +868,7 @@
     <value>Das Terminal ist nicht verfügbar.</value>
   </data>
   <data name="TerminalNotResponding" xml:space="preserve">
-    <value>Das Terminal reagiert nicht mehr. Schließen Sie diesen Bereich und öffnen Sie ein neues Terminal.</value>
+    <value>Das Terminal reagiert nicht mehr. Schließen Sie dieses Panel und öffnen Sie ein neues Terminal.</value>
   </data>
   <data name="TerminalPanelTitle" xml:space="preserve">
     <value>Terminal</value>
@@ -898,7 +898,7 @@
     <value>Zsh</value>
   </data>
   <data name="TerminalStartFailedClose" xml:space="preserve">
-    <value>Das Terminal konnte nicht gestartet werden. Schließen Sie diesen Bereich und öffnen Sie ein neues Terminal.</value>
+    <value>Das Terminal konnte nicht gestartet werden. Schließen Sie dieses Panel und öffnen Sie ein neues Terminal.</value>
   </data>
   <data name="TextColorInvalid" xml:space="preserve">
     <value>Geben Sie die Textfarbe als sechs Hexadezimalziffern ein, z. B. #1E1E2E.</value>
@@ -907,7 +907,7 @@
     <value>Die Textgröße kann erst geändert werden, wenn das Terminal bereit ist.</value>
   </data>
   <data name="ToggleAgentPanel" xml:space="preserve">
-    <value>Agentenbereich ein- oder ausblenden</value>
+    <value>Agent-Panel ein- oder ausblenden</value>
   </data>
   <data name="UnpinAgentPanel" xml:space="preserve">
     <value>Lösen — über Quick Terminal schweben lassen</value>

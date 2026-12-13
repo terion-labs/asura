@@ -211,7 +211,7 @@
     <value>Χώροι εργασίας</value>
   </data>
   <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
-    <value>Η κατεύθυνση εστίασης πλαισίου δεν υποστηρίζεται.</value>
+    <value>Η κατεύθυνση εστίασης πίνακα δεν υποστηρίζεται.</value>
   </data>
   <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
     <value>Η θέση ανοιχτού χώρου εργασίας πρέπει να είναι μεταξύ 0 και 8.</value>
@@ -391,7 +391,7 @@
     <value>Αδυναμία ολοκλήρωσης κλεισίματος</value>
   </data>
   <data name="ConfirmClosePanelHeading" xml:space="preserve">
-    <value>Κλείσιμο αυτού του πλαισίου;</value>
+    <value>Κλείσιμο αυτού του πίνακα;</value>
   </data>
   <data name="ConfirmCloseSessionHeading" xml:space="preserve">
     <value>Κλείσιμο αυτής της συνεδρίας;</value>
@@ -442,7 +442,7 @@
     <value>Απόρριψη μη αποθηκευμένων αλλαγών</value>
   </data>
   <data name="ConfirmDiscardLayoutDetail" xml:space="preserve">
-    <value>Οι μη αποθηκευμένες αλλαγές στο πλέγμα, στα μεγέθη πλαισίων, στη σειρά και στα ελάχιστα μεγέθη θα χαθούν.</value>
+    <value>Οι μη αποθηκευμένες αλλαγές στο πλέγμα, στα μεγέθη πινάκων, στη σειρά και στα ελάχιστα μεγέθη θα χαθούν.</value>
   </data>
   <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
     <value>Απόρριψη αλλαγών διάταξης;</value>
@@ -961,7 +961,7 @@
     <value>Η ασφαλέστερη επιλογή. Τα στοιχεία που έχετε ήδη δεν αντικαθίστανται ποτέ.</value>
   </data>
   <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
-    <value>Έχω ελέγξει και εμπιστεύομαι αυτές τις εντολές, τις εικόνες, τις προσαρτήσεις κεντρικού υπολογιστή και τους προορισμούς συνδέσεων. Το άνοιγμα ενός εισαγόμενου χώρου εργασίας ή πλαισίου μπορεί να εκτελέσει αυτόν τον κώδικα ή να συνδεθεί με αυτές τις ρυθμίσεις.</value>
+    <value>Έχω ελέγξει και εμπιστεύομαι αυτές τις εντολές, τις εικόνες, τις προσαρτήσεις κεντρικού υπολογιστή και τους προορισμούς συνδέσεων. Το άνοιγμα ενός εισαγόμενου χώρου εργασίας ή πίνακα μπορεί να εκτελέσει αυτόν τον κώδικα ή να συνδεθεί με αυτές τις ρυθμίσεις.</value>
   </data>
   <data name="DefinitionImportUnknownFormat" xml:space="preserve">
     <value>Το επιλεγμένο αρχείο χρησιμοποιεί μια μορφή που αυτή η έκδοση του Asura δεν μπορεί να διαβάσει.</value>
@@ -1099,13 +1099,13 @@
   </data>
   <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
     <value>Προορισμός/επιλογές: {target}
-Το άνοιγμα αυτού του πλαισίου συνδέεται αυτόματα· ο ενσωματωμένος έλεγχος ταυτότητας ενδέχεται να χρησιμοποιήσει την εξουσιοδότηση λογαριασμού αυτού του υπολογιστή.</value>
+Το άνοιγμα αυτού του πίνακα συνδέεται αυτόματα· ο ενσωματωμένος έλεγχος ταυτότητας ενδέχεται να χρησιμοποιήσει την εξουσιοδότηση λογαριασμού αυτού του υπολογιστή.</value>
   </data>
   <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
     <value>Αυτόματη σύνδεση βάσης δεδομένων — {owner} / {panel}</value>
   </data>
   <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
-    <value>Το άνοιγμα ενός πλαισίου βάσης δεδομένων μπορεί να συνδεθεί αυτόματα. Ο ενσωματωμένος έλεγχος ταυτότητας χρησιμοποιεί την εξουσιοδότηση λογαριασμού αυτού του υπολογιστή όταν έχει διαμορφωθεί.</value>
+    <value>Το άνοιγμα ενός πίνακα βάσης δεδομένων μπορεί να συνδεθεί αυτόματα. Ο ενσωματωμένος έλεγχος ταυτότητας χρησιμοποιεί την εξουσιοδότηση λογαριασμού αυτού του υπολογιστή όταν έχει διαμορφωθεί.</value>
   </data>
   <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
     <value>Σύνδεση βάσης δεδομένων — {name}</value>
@@ -1163,7 +1163,7 @@
 {commands}</value>
   </data>
   <data name="DefinitionReviewPanelStartupHeading" xml:space="preserve">
-    <value>Εκκίνηση πλαισίου — {owner} / {panel}</value>
+    <value>Εκκίνηση πίνακα — {owner} / {panel}</value>
   </data>
   <data name="DefinitionReviewRunsLine" xml:space="preserve">
     <value>Εκτελείται αυτόματα: {command}</value>
@@ -1967,7 +1967,7 @@
     <value>Αυτή η έκδοση του Asura δεν περιλαμβάνει υποστήριξη Git.</value>
   </data>
   <data name="MainChooseDatabaseConnection" xml:space="preserve">
-    <value>Επιλέξτε μια σύνδεση βάσης δεδομένων από τον επιλογέα πλαισίου.</value>
+    <value>Επιλέξτε μια σύνδεση βάσης δεδομένων από τον επιλογέα πίνακα.</value>
   </data>
   <data name="MainChooseIsolatedWorkspace" xml:space="preserve">
     <value>Επιλέξτε έναν αποθηκευμένο απομονωμένο χώρο εργασίας για να αναδημιουργήσετε το περιβάλλον του.</value>
@@ -2045,7 +2045,7 @@
     <value>Αυτός ο πίνακας Docker δεν είναι πλέον ανοιχτός.</value>
   </data>
   <data name="MainDockerPanelConnectionUnavailable" xml:space="preserve">
-    <value>Η σύνδεση του πλαισίου Docker δεν είναι πλέον διαθέσιμη.</value>
+    <value>Η σύνδεση του πίνακα Docker δεν είναι πλέον διαθέσιμη.</value>
   </data>
   <data name="MainDockerPanelsNeedLocalOrSsh" xml:space="preserve">
     <value>Οι πίνακες Docker μπορούν να χρησιμοποιούν μόνο τοπική σύνδεση ή σύνδεση SSH.</value>
@@ -2087,7 +2087,7 @@
     <value>Ένας πίνακας Git μπορεί να χρησιμοποιήσει μόνο τοπική σύνδεση ή σύνδεση SSH.</value>
   </data>
   <data name="MainGitPanelConnectionUnavailable" xml:space="preserve">
-    <value>Η σύνδεση του πλαισίου Git δεν είναι πλέον διαθέσιμη.</value>
+    <value>Η σύνδεση του πίνακα Git δεν είναι πλέον διαθέσιμη.</value>
   </data>
   <data name="MainGitPanelsNeedLocalOrSsh" xml:space="preserve">
     <value>Οι πίνακες Git μπορούν να χρησιμοποιούν μόνο τοπική σύνδεση ή σύνδεση SSH.</value>
@@ -2294,7 +2294,7 @@
     <value>Ανοίξτε έναν χώρο εργασίας πριν προσθέσετε μια αποθηκευμένη οθόνη ως καρτέλα.</value>
   </data>
   <data name="MainPanelCantSwitchConnection" xml:space="preserve">
-    <value>Αυτός ο τύπος πλαισίου δεν υποστηρίζει εναλλαγή σύνδεσης.</value>
+    <value>Αυτός ο τύπος πίνακα δεν υποστηρίζει εναλλαγή σύνδεσης.</value>
   </data>
   <data name="MainPanelChangedBeforeSwitch" xml:space="preserve">
     <value>Ο πίνακας άλλαξε προτού γίνει αλλαγή της σύνδεσής του.</value>
@@ -2339,7 +2339,7 @@
     <value>Η ανακτημένη σύνδεση παρακολούθησης δεν είναι πλέον διαθέσιμη.</value>
   </data>
   <data name="MainRecoveredPanelTypeUnavailable" xml:space="preserve">
-    <value>Αυτός ο ανακτημένος τύπος πλαισίου δεν είναι διαθέσιμος στην τρέχουσα έκδοση.</value>
+    <value>Αυτός ο ανακτημένος τύπος πίνακα δεν είναι διαθέσιμος στην τρέχουσα έκδοση.</value>
   </data>
   <data name="MainRecoveredTerminalUnavailable" xml:space="preserve">
     <value>Η ανακτημένη σύνδεση τερματικού δεν είναι πλέον διαθέσιμη. Επιδιορθώστε ή αναδημιουργήστε τη σύνδεση και, στη συνέχεια, ανοίξτε ξανά τον πίνακα.</value>
@@ -2366,7 +2366,7 @@
     <value>Το Asura δεν μπόρεσε να επαναφέρει τα προηγούμενα παράθυρά σας. Ανοίξτε ξανά τους χώρους εργασίας σας από την πλαϊνή γραμμή.</value>
   </data>
   <data name="MainRestoringWorkspace" xml:space="preserve">
-    <value>Επαναφορά πλαισίων και συνδέσεων χώρου εργασίας…</value>
+    <value>Επαναφορά πινάκων και συνδέσεων χώρου εργασίας…</value>
   </data>
   <data name="MainRouteMissing" xml:space="preserve">
     <value>Αυτή η διαδρομή δεν υπάρχει πλέον.</value>
@@ -2573,70 +2573,70 @@
     <value>Αναζήτηση εντολών, συνδέσεων, οθονών, χώρων εργασίας και συνεδριών</value>
   </data>
   <data name="PanelCloseName" xml:space="preserve">
-    <value>Κλείσιμο πλαισίου</value>
+    <value>Κλείσιμο πίνακα</value>
   </data>
   <data name="PanelCollapseMenuItem" xml:space="preserve">
-    <value>Σύμπτυξη πλαισίου</value>
+    <value>Σύμπτυξη πίνακα</value>
   </data>
   <data name="PanelCollapseName" xml:space="preserve">
-    <value>Σύμπτυξη αυτού του πλαισίου</value>
+    <value>Σύμπτυξη αυτού του πίνακα</value>
   </data>
   <data name="PanelCollapseTooltip" xml:space="preserve">
-    <value>Σύμπτυξη πλαισίου</value>
+    <value>Σύμπτυξη πίνακα</value>
   </data>
   <data name="PanelDockBackMenuItem" xml:space="preserve">
     <value>Επαναφορά στον χώρο εργασίας</value>
   </data>
   <data name="PanelDockBackName" xml:space="preserve">
-    <value>Επαναφορά αυτού του πλαισίου στον χώρο εργασίας</value>
+    <value>Επαναφορά αυτού του πίνακα στον χώρο εργασίας</value>
   </data>
   <data name="PanelDockBackTooltip" xml:space="preserve">
     <value>Επαναφορά στον χώρο εργασίας</value>
   </data>
   <data name="PanelDockHandleName" xml:space="preserve">
-    <value>Αναδιάταξη πλαισίου</value>
+    <value>Αναδιάταξη πίνακα</value>
   </data>
   <data name="PanelDockHandleTooltip" xml:space="preserve">
     <value>Σύρετε για αναδιάταξη</value>
   </data>
   <data name="PanelExpandMenuItem" xml:space="preserve">
-    <value>Ανάπτυξη πλαισίου</value>
+    <value>Ανάπτυξη πίνακα</value>
   </data>
   <data name="PanelExpandName" xml:space="preserve">
-    <value>Ανάπτυξη αυτού του πλαισίου</value>
+    <value>Ανάπτυξη αυτού του πίνακα</value>
   </data>
   <data name="PanelMoreActions" xml:space="preserve">
-    <value>Περισσότερες ενέργειες πλαισίου</value>
+    <value>Περισσότερες ενέργειες πίνακα</value>
   </data>
   <data name="PanelMoveChangedMeanwhile" xml:space="preserve">
     <value>Ο χώρος εργασίας άλλαξε προτού μετακινηθεί ο πίνακας. Δοκιμάστε να τον σύρετε ξανά.</value>
   </data>
   <data name="PanelMoveToTabFailed" xml:space="preserve">
-    <value>Δεν ήταν δυνατή η μετακίνηση του πλαισίου σε αυτήν την καρτέλα. Προσπαθήστε ξανά.</value>
+    <value>Δεν ήταν δυνατή η μετακίνηση του πίνακα σε αυτήν την καρτέλα. Προσπαθήστε ξανά.</value>
   </data>
   <data name="PanelPopOutMenuItem" xml:space="preserve">
     <value>Μετακίνηση σε δικό του παράθυρο</value>
   </data>
   <data name="PanelPopOutName" xml:space="preserve">
-    <value>Μετακίνηση αυτού του πλαισίου σε δικό του παράθυρο</value>
+    <value>Μετακίνηση αυτού του πίνακα σε δικό του παράθυρο</value>
   </data>
   <data name="PanelPopOutTooltip" xml:space="preserve">
     <value>Μετακίνηση σε δικό του παράθυρο</value>
   </data>
   <data name="PanelResizeName" xml:space="preserve">
-    <value>Αλλαγή μεγέθους αυτού του πλαισίου</value>
+    <value>Αλλαγή μεγέθους αυτού του πίνακα</value>
   </data>
   <data name="PanelRestoreAllMenuItem" xml:space="preserve">
-    <value>Επαναφορά όλων των πλαισίων</value>
+    <value>Επαναφορά όλων των πινάκων</value>
   </data>
   <data name="PanelRestoreAllName" xml:space="preserve">
-    <value>Επαναφορά όλων των πλαισίων</value>
+    <value>Επαναφορά όλων των πινάκων</value>
   </data>
   <data name="PanelSplitHorizontalMenuItem" xml:space="preserve">
     <value>Διαίρεση αριστερά και δεξιά</value>
   </data>
   <data name="PanelSplitHorizontalName" xml:space="preserve">
-    <value>Διαίρεση αυτού του πλαισίου αριστερά και δεξιά</value>
+    <value>Διαίρεση αυτού του πίνακα αριστερά και δεξιά</value>
   </data>
   <data name="PanelSplitHorizontalTooltip" xml:space="preserve">
     <value>Διαίρεση αριστερά/δεξιά</value>
@@ -2645,7 +2645,7 @@
     <value>Διαίρεση επάνω και κάτω</value>
   </data>
   <data name="PanelSplitVerticalName" xml:space="preserve">
-    <value>Διαίρεση αυτού του πλαισίου επάνω και κάτω</value>
+    <value>Διαίρεση αυτού του πίνακα επάνω και κάτω</value>
   </data>
   <data name="PanelSplitVerticalTooltip" xml:space="preserve">
     <value>Διαίρεση επάνω/κάτω</value>
@@ -2714,7 +2714,7 @@
     <value>Επιλογή φακέλου</value>
   </data>
   <data name="PlaceholderPanelCloseName" xml:space="preserve">
-    <value>Κλείσιμο νέου πλαισίου</value>
+    <value>Κλείσιμο νέου πίνακα</value>
   </data>
   <data name="PlaceholderPanelName" xml:space="preserve">
     <value>Νέος πίνακας</value>

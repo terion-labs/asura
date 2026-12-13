@@ -634,7 +634,7 @@
     <value>Wyczyść dane odzyskiwania</value>
   </data>
   <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
-    <value>Migawki odzyskiwania z poprzednich uruchomień zostaną trwale usunięte.</value>
+    <value>Migawki odzyskiwania z poprzednich przebiegów zostaną trwale usunięte.</value>
   </data>
   <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
     <value>Wyczyścić zapisane dane odzyskiwania po awarii?</value>
@@ -1018,7 +1018,7 @@
     <value>Wpisz nazwę.</value>
   </data>
   <data name="DefinitionItemHasSecret" xml:space="preserve">
-    <value>Element zawiera tajne dane, których Asura nigdy nie importuje ani nie eksportuje.</value>
+    <value>Element zawiera sekrety, których Asura nigdy nie importuje ani nie eksportuje.</value>
   </data>
   <data name="DefinitionItemKeymapUnusable" xml:space="preserve">
     <value>Mapa klawiszy zawiera skrót lub bazową mapę klawiszy, których ta wersja Asury nie może użyć.</value>
@@ -2156,7 +2156,7 @@ Uruchamia automatycznie:
     <value>Ograniczona sprawność</value>
   </data>
   <data name="MainMcpEnabledForRuns" xml:space="preserve">
-    <value>Włączony dla nowych uruchomień</value>
+    <value>Włączony dla nowych przebiegów</value>
   </data>
   <data name="MainMcpFailed" xml:space="preserve">
     <value>Błąd</value>
@@ -2198,7 +2198,7 @@ Uruchamia automatycznie:
     <value>Przetestowano {completed}. Znaleziono: {discovered}; {enabled}</value>
   </data>
   <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
-    <value>Przetestowano {completed}. Znaleziono: {discovered}; {enabled} Żadne narzędzia nie są włączone dla uruchomień agenta.</value>
+    <value>Przetestowano {completed}. Znaleziono: {discovered}; {enabled} Żadne narzędzia nie są włączone dla przebiegów agenta.</value>
   </data>
   <data name="MainMcpTestUnavailable" xml:space="preserve">
     <value>Test niedostępny</value>
@@ -2759,7 +2759,7 @@ Uruchamia automatycznie:
     <value>Czyszczenie {subject, select, run {zapisanego odzyskiwania} other {zapisanych danych odzyskiwania}}…</value>
   </data>
   <data name="RecoveryDescription" xml:space="preserve">
-    <value>Przejrzyj migawki odzyskiwania z poprzednich uruchomień.</value>
+    <value>Przejrzyj migawki odzyskiwania z poprzednich przebiegów.</value>
   </data>
   <data name="RecoveryEmptyBody" xml:space="preserve">
     <value>Własna migawka bieżącego przebiegu jest chroniona, dlatego nie znajduje się na liście.</value>
@@ -2801,7 +2801,7 @@ Uruchamia automatycznie:
     <value>Metadane odzyskiwania po awarii są niedostępne. Żadne dane odzyskiwania nie zostały zmienione.</value>
   </data>
   <data name="RecoveryNoData" xml:space="preserve">
-    <value>Brak zapisanych danych odzyskiwania po awarii z poprzednich uruchomień.</value>
+    <value>Brak zapisanych danych odzyskiwania po awarii z poprzednich przebiegów.</value>
   </data>
   <data name="RecoveryOperationCanceled" xml:space="preserve">
     <value>Operacja na danych odzyskiwania została anulowana.</value>

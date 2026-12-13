@@ -121,7 +121,7 @@
     <value>Check out thành worktree</value>
   </data>
   <data name="ClientAuthenticationFailed" xml:space="preserve">
-    <value>Git không thể hoàn tất thao tác cần xác thực. Hãy kiểm tra thông tin đăng nhập và quyền truy cập kho lưu trữ.</value>
+    <value>Git không thể hoàn tất thao tác cần xác thực. Hãy kiểm tra thông tin xác thực và quyền truy cập kho lưu trữ.</value>
   </data>
   <data name="ClientCanceled" xml:space="preserve">
     <value>Thao tác đã bị hủy.</value>
@@ -145,7 +145,7 @@
     <value>Kết nối thất bại.</value>
   </data>
   <data name="ClientCredentialsNotSaved" xml:space="preserve">
-    <value>Thao tác Git đã thành công, nhưng không thể lưu thông tin đăng nhập.</value>
+    <value>Thao tác Git đã thành công, nhưng không thể lưu thông tin xác thực.</value>
   </data>
   <data name="ClientExitCode" xml:space="preserve">
     <value>Git đã thoát với mã {code}.</value>
@@ -214,13 +214,13 @@
     <value>Asura không thể đọc các tài khoản lưu trữ của bạn từ {store}. Hãy kiểm tra xem kho đã được mở khóa chưa rồi thử lại.</value>
   </data>
   <data name="ClientHostingApiAddress" xml:space="preserve">
-    <value>Sử dụng URL gốc API HTTPS không chứa thông tin đăng nhập, chuỗi truy vấn hoặc phân đoạn.</value>
+    <value>Sử dụng URL gốc API HTTPS không chứa thông tin xác thực, chuỗi truy vấn hoặc phân đoạn.</value>
   </data>
   <data name="ClientHostingCloneMismatch" xml:space="preserve">
     <value>Địa chỉ clone không thuộc về tài khoản lưu trữ đã chọn.</value>
   </data>
   <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
-    <value>Thông tin đăng nhập tài khoản đã lưu không hợp lệ.</value>
+    <value>Thông tin xác thực tài khoản đã lưu không hợp lệ.</value>
   </data>
   <data name="ClientHostingHttpStatus" xml:space="preserve">
     <value>Nhà cung cấp lưu trữ đã trả về HTTP {status}.</value>
@@ -229,7 +229,7 @@
     <value>Không thể đọc danh sách kho lưu trữ từ dịch vụ lưu trữ. Hãy kiểm tra kết nối và địa chỉ API.</value>
   </data>
   <data name="ClientHostingRemoveFailed" xml:space="preserve">
-    <value>Không thể xóa thông tin đăng nhập của dịch vụ lưu trữ.</value>
+    <value>Không thể xóa thông tin xác thực của dịch vụ lưu trữ.</value>
   </data>
   <data name="ClientHostingResponseTooLarge" xml:space="preserve">
     <value>Phản hồi từ nhà cung cấp vượt quá giới hạn của trình duyệt kho lưu trữ.</value>
@@ -1219,7 +1219,7 @@ Git Flow sẽ dừng nếu gặp lỗi. Hãy giải quyết và tiếp tục lư
     <value>Chỉ mục đã gắn sao</value>
   </data>
   <data name="HostingSubtitle" xml:space="preserve">
-    <value>Duyệt các kho lưu trữ và dự án đã gắn sao của tài khoản. Thông tin đăng nhập được giữ trong {store}, và các yêu cầu sử dụng tuyến mạng của kết nối.</value>
+    <value>Duyệt các kho lưu trữ và dự án đã gắn sao của tài khoản. Thông tin xác thực được giữ trong {store}, và các yêu cầu sử dụng tuyến mạng của kết nối.</value>
   </data>
   <data name="HostingTitle" xml:space="preserve">
     <value>Tài khoản và kho lưu trữ</value>
@@ -1330,7 +1330,7 @@ Git Flow sẽ dừng nếu gặp lỗi. Hãy giải quyết và tiếp tục lư
     <value>Chọn dòng</value>
   </data>
   <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
-    <value>Đã clone kho lưu trữ, nhưng không thể lưu thông tin đăng nhập</value>
+    <value>Đã clone kho lưu trữ, nhưng không thể lưu thông tin xác thực</value>
   </data>
   <data name="IssueCloneRepository" xml:space="preserve">
     <value>Không thể clone kho lưu trữ</value>

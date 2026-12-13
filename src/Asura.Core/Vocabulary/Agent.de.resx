@@ -619,7 +619,7 @@
     <value>Internetressourcen suchen und abrufen.</value>
   </data>
   <data name="CapabilityDescriptionWorkspaceLayout" xml:space="preserve">
-    <value>Tabs und Bereiche in diesem Arbeitsbereich erstellen, teilen und schließen.</value>
+    <value>Tabs und Panels in diesem Arbeitsbereich erstellen, teilen und schließen.</value>
   </data>
   <data name="CapabilityDesktopControl" xml:space="preserve">
     <value>Desktop-App-Steuerung</value>
@@ -814,10 +814,10 @@
     <value>{title}; Tab {tab}; {state}; genaue Identität {identity}; Kontext {context}; Vorgänge {operations}</value>
   </data>
   <data name="ContextNoFiles" xml:space="preserve">
-    <value>Kein Dateien-Bereich verfügbar</value>
+    <value>Kein Dateien-Panel verfügbar</value>
   </data>
   <data name="ContextNoOperations" xml:space="preserve">
-    <value>Keine Vorgänge im Bereich „{kind}“</value>
+    <value>Keine Vorgänge im Panel „{kind}“</value>
   </data>
   <data name="ContextNotReported" xml:space="preserve">
     <value>Verbindung und Arbeitsverzeichnis nicht gemeldet</value>
@@ -1027,7 +1027,7 @@
     <value>Dateianhänge sind in diesem Arbeitsbereich nicht verfügbar.</value>
   </data>
   <data name="FileToolsScopeNotice" xml:space="preserve">
-    <value>Datei-Tools können nur auf den Ordner zugreifen, der im ausgewählten Dateien-Bereich geöffnet ist.</value>
+    <value>Datei-Tools können nur auf den Ordner zugreifen, der im ausgewählten Dateien-Panel geöffnet ist.</value>
   </data>
   <data name="ForkConversationName" xml:space="preserve">
     <value>Unterhaltung ab dieser Nachricht verzweigen</value>
@@ -1879,7 +1879,7 @@
     <value>Das eingefügte Bild ist zu groß. Verkleinern Sie es, bevor Sie es erneut einfügen.</value>
   </data>
   <data name="PendingCapabilityNotice" xml:space="preserve">
-    <value>Fähigkeiten werden beim Senden anhand des ausgewählten Panel-Bereichs überprüft.</value>
+    <value>Fähigkeiten werden beim Senden anhand des ausgewählten Panel-Umfangs überprüft.</value>
   </data>
   <data name="PendingImagesCount" xml:space="preserve">
     <value>{count, plural, other {# Bilder angehängt}}</value>
@@ -2611,13 +2611,13 @@
     <value>Bild entfernen</value>
   </data>
   <data name="ResizeFloatingPanelHeightName" xml:space="preserve">
-    <value>Höhe des schwebenden Agentenbereichs ändern</value>
+    <value>Höhe des schwebenden Agenten-Panels ändern</value>
   </data>
   <data name="ResizePanelHeightTooltip" xml:space="preserve">
     <value>Höhe ändern</value>
   </data>
   <data name="ResizePanelName" xml:space="preserve">
-    <value>Größe des Agentenbereichs ändern</value>
+    <value>Größe des Agenten-Panels ändern</value>
   </data>
   <data name="ResizePanelTooltip" xml:space="preserve">
     <value>Größe ändern</value>
@@ -2842,7 +2842,7 @@
     <value>Setzen Sie den aktuellen Lauf zurück, bevor Sie seine vertrauenswürdige Richtlinie ändern.</value>
   </data>
   <data name="RuntimeClearBeforeScopeChange" xml:space="preserve">
-    <value>Setzen Sie den aktuellen Lauf zurück, bevor Sie seinen Panel-Bereich ändern.</value>
+    <value>Setzen Sie den aktuellen Lauf zurück, bevor Sie seinen Panel-Umfang ändern.</value>
   </data>
   <data name="RuntimeClearExternalRunFirst" xml:space="preserve">
     <value>Setzen Sie den externen MCP-Lauf zurück, bevor Sie den internen Agenten starten.</value>
@@ -3085,7 +3085,7 @@
     <value>Die letzten Nachrichten konnten nicht gespeichert werden.</value>
   </data>
   <data name="RuntimeResolvingScope" xml:space="preserve">
-    <value>Ausgewählter Panel-Bereich wird aufgelöst…</value>
+    <value>Ausgewählter Panel-Umfang wird aufgelöst…</value>
   </data>
   <data name="RuntimeResumingConversation" xml:space="preserve">
     <value>Unterhaltung wird fortgesetzt…</value>
@@ -3304,7 +3304,7 @@
     <value>Wählen Sie vor dem Senden mindestens ein aktives Terminal aus.</value>
   </data>
   <data name="ScopeSelectCapablePanel" xml:space="preserve">
-    <value>Wählen Sie ein Panel vom Typ „Terminal“, „Browser“, „Dateien“, „Statistiken“ oder „Prozesse“ oder einen größeren Agenten-Bereich aus.</value>
+    <value>Wählen Sie ein Panel vom Typ „Terminal“, „Browser“, „Dateien“, „Statistiken“ oder „Prozesse“ oder einen größeren Agenten-Umfang aus.</value>
   </data>
   <data name="ScopeSelectNoMore" xml:space="preserve">
     <value>{maximum, plural, one {Wählen Sie höchstens # Terminal aus.} other {Wählen Sie höchstens # Terminals aus.}}</value>

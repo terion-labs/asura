@@ -208,7 +208,7 @@
     <value>Janela</value>
   </data>
   <data name="CommandCategoryWorkspaces" xml:space="preserve">
-    <value>Workspaces</value>
+    <value>Espaços de trabalho</value>
   </data>
   <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
     <value>A direção de foco do painel não é suportada.</value>
@@ -352,7 +352,7 @@
     <value>Agora: {files}, {size}. Todos os arquivos nesta categoria no início da limpeza serão excluídos permanentemente da pasta de armazenamento própria do Asura.</value>
   </data>
   <data name="ConfirmClearArtifactNotice" xml:space="preserve">
-    <value>Workspaces, telas, conexões, segredos, histórico, snapshots de recuperação, conteúdo de terminal, dados gerenciados pelo sistema e sessões ativas salvos não são afetados.</value>
+    <value>Espaços de trabalho, telas, conexões, segredos, histórico, snapshots de recuperação, conteúdo de terminal, dados gerenciados pelo sistema e sessões ativas salvos não são afetados.</value>
   </data>
   <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
     <value>Confirmar limpeza do cache gerenciado pelo aplicativo Asura</value>
@@ -583,13 +583,13 @@
     <value>Confirmar limpeza do histórico</value>
   </data>
   <data name="ConfirmHistoryClearDetail" xml:space="preserve">
-    <value>A lista de workspaces, telas e conexões abertos recentemente será limpa.</value>
+    <value>A lista de espaços de trabalho, telas e conexões abertos recentemente será limpa.</value>
   </data>
   <data name="ConfirmHistoryClearHeading" xml:space="preserve">
     <value>Limpar sessões recentes?</value>
   </data>
   <data name="ConfirmHistoryClearNotice" xml:space="preserve">
-    <value>Isso não fecha sessões ativas nem exclui conexões, telas ou workspaces salvos. Conteúdo de terminal e comandos nunca foram armazenados aqui.</value>
+    <value>Isso não fecha sessões ativas nem exclui conexões, telas ou espaços de trabalho salvos. Conteúdo de terminal e comandos nunca foram armazenados aqui.</value>
   </data>
   <data name="ConfirmHistoryResetAccessibleName" xml:space="preserve">
     <value>Confirmar redefinição do histórico ilegível</value>
@@ -604,7 +604,7 @@
     <value>Redefinir histórico ilegível?</value>
   </data>
   <data name="ConfirmHistoryResetNotice" xml:space="preserve">
-    <value>Isso não fecha sessões ativas nem exclui conexões, telas ou workspaces salvos. Não é possível limitar às entradas exibidas, porque as entradas danificadas não podem ser exibidas.</value>
+    <value>Isso não fecha sessões ativas nem exclui conexões, telas ou espaços de trabalho salvos. Não é possível limitar às entradas exibidas, porque as entradas danificadas não podem ser exibidas.</value>
   </data>
   <data name="ConfirmHistoryRetentionAccessibleName" xml:space="preserve">
     <value>Confirmar alteração da retenção do histórico</value>
@@ -613,7 +613,7 @@
     <value>Aplicar retenção de histórico mais rigorosa?</value>
   </data>
   <data name="ConfirmHistoryRetentionNotice" xml:space="preserve">
-    <value>O histórico fora do novo limite é removido imediatamente e não pode ser restaurado. Sessões ativas permanecem abertas, e conexões, telas e workspaces salvos não mudam.</value>
+    <value>O histórico fora do novo limite é removido imediatamente e não pode ser restaurado. Sessões ativas permanecem abertas, e conexões, telas e espaços de trabalho salvos não mudam.</value>
   </data>
   <data name="ConfirmKeepEditingAccessibleName" xml:space="preserve">
     <value>Continuar editando</value>
@@ -640,7 +640,7 @@
     <value>Limpar dados salvos de recuperação de falha?</value>
   </data>
   <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
-    <value>Conexões, telas, workspaces, segredos, histórico de sessões, sessões ativas salvos e o próprio snapshot de recuperação desta execução não são afetados.</value>
+    <value>Conexões, telas, espaços de trabalho, segredos, histórico de sessões, sessões ativas salvos e o próprio snapshot de recuperação desta execução não são afetados.</value>
   </data>
   <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
     <value>Confirmar recriação do ambiente do espaço de trabalho</value>
@@ -778,7 +778,7 @@
     <value>Sua configuração mudou depois que você revisou a importação. Importe o arquivo novamente para revisar as alterações.</value>
   </data>
   <data name="DefinitionBundleTooManyScreens" xml:space="preserve">
-    <value>A importação criaria mais telas do que o Asura pode comportar. Importe menos workspaces por vez.</value>
+    <value>A importação criaria mais telas do que o Asura pode comportar. Importe menos espaços de trabalho por vez.</value>
   </data>
   <data name="DefinitionBundleUnknownFormat" xml:space="preserve">
     <value>O arquivo usa um formato que esta versão do Asura não consegue ler.</value>
@@ -904,7 +904,7 @@
     <value>Escolher arquivo…</value>
   </data>
   <data name="DefinitionImportCloseWorkspaces" xml:space="preserve">
-    <value>Feche os workspaces que esta importação altera e importe novamente.</value>
+    <value>Feche os espaços de trabalho que esta importação altera e importe novamente.</value>
   </data>
   <data name="DefinitionImportCommandsHeading" xml:space="preserve">
     <value>Comandos e conexões</value>
@@ -943,7 +943,7 @@
     <value>Os itens que você já tem são substituídos pelos importados depois que você revisa a importação.</value>
   </data>
   <data name="DefinitionImportResult" xml:space="preserve">
-    <value>{inserted, plural, =0 {{replaced, plural, =0 {Nada foi importado} one {# item foi substituído} other {# itens foram substituídos}}} one {# novo item foi importado{replaced, plural, =0 {} one { e # item foi substituído} other { e # itens foram substituídos}}} other {# novos itens foram importados{replaced, plural, =0 {} one { e # item foi substituído} other { e # itens foram substituídos}}}}{outcome, select, reloaded {.} unavailable {, mas o Asura não conseguiu recarregar suas configurações. Os workspaces importados permanecem indisponíveis até que o Asura os recarregue ou seja reiniciado.} failed {, mas o Asura não conseguiu recarregar suas configurações.} other {}}</value>
+    <value>{inserted, plural, =0 {{replaced, plural, =0 {Nada foi importado} one {# item foi substituído} other {# itens foram substituídos}}} one {# novo item foi importado{replaced, plural, =0 {} one { e # item foi substituído} other { e # itens foram substituídos}}} other {# novos itens foram importados{replaced, plural, =0 {} one { e # item foi substituído} other { e # itens foram substituídos}}}}{outcome, select, reloaded {.} unavailable {, mas o Asura não conseguiu recarregar suas configurações. Os espaços de trabalho importados permanecem indisponíveis até que o Asura os recarregue ou seja reiniciado.} failed {, mas o Asura não conseguiu recarregar suas configurações.} other {}}</value>
   </data>
   <data name="DefinitionImportReviewSubtitle" xml:space="preserve">
     <value>O Asura verificou o arquivo. Nada foi importado ainda.</value>
@@ -967,7 +967,7 @@
     <value>O arquivo selecionado usa um formato que esta versão do Asura não consegue ler.</value>
   </data>
   <data name="DefinitionImportWorkspacesAfterRestart" xml:space="preserve">
-    <value>{reason} Os workspaces importados serão abertos após a reinicialização do Asura.</value>
+    <value>{reason} Os espaços de trabalho importados serão abertos após a reinicialização do Asura.</value>
   </data>
   <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
     <value>Provedor de IA desativado para revisão</value>
@@ -1687,10 +1687,10 @@
     <value>Telas salvas</value>
   </data>
   <data name="LauncherSavedWorkspacesName" xml:space="preserve">
-    <value>Workspaces salvos</value>
+    <value>Espaços de trabalho salvos</value>
   </data>
   <data name="LauncherSearchName" xml:space="preserve">
-    <value>Pesquisar comandos, conexões, telas, workspaces e histórico de sessões</value>
+    <value>Pesquisar comandos, conexões, telas, espaços de trabalho e histórico de sessões</value>
   </data>
   <data name="LauncherSearchPrompt" xml:space="preserve">
     <value>Pesquisar…</value>
@@ -1705,7 +1705,7 @@
     <value>Iniciar algo novo</value>
   </data>
   <data name="LauncherWorkspacesHeading" xml:space="preserve">
-    <value>Workspaces</value>
+    <value>Espaços de trabalho</value>
   </data>
   <data name="LockBiometricReason" xml:space="preserve">
     <value>desbloquear o Asura</value>
@@ -2116,7 +2116,7 @@
     <value>O isolamento de espaço de trabalho está indisponível neste host.</value>
   </data>
   <data name="MainLauncherShortcutSummary" xml:space="preserve">
-    <value>{workspaces} workspaces   {settings} configurações   {search} pesquisar</value>
+    <value>{workspaces} espaços de trabalho   {settings} configurações   {search} pesquisar</value>
   </data>
   <data name="MainLayoutSaveFailed" xml:space="preserve">
     <value>O Asura não conseguiu salvar o layout do espaço de trabalho. Tente novamente.</value>
@@ -2341,7 +2341,7 @@
     <value>O estado de recuperação contém um destino inválido.</value>
   </data>
   <data name="MainRecoveryReopenFailed" xml:space="preserve">
-    <value>O Asura não conseguiu reabrir o que estava aberto antes. Abra seus workspaces novamente pela barra lateral.</value>
+    <value>O Asura não conseguiu reabrir o que estava aberto antes. Abra seus espaços de trabalho novamente pela barra lateral.</value>
   </data>
   <data name="MainRedisUnavailable" xml:space="preserve">
     <value>O suporte ao Redis está indisponível nesta compilação.</value>
@@ -2353,10 +2353,10 @@
     <value>O Asura não conseguiu salvar a configuração para restaurar janelas. Tente novamente.</value>
   </data>
   <data name="MainRestoreReadFailed" xml:space="preserve">
-    <value>O Asura não conseguiu ler o que estava aberto antes. Abra seus workspaces novamente pela barra lateral.</value>
+    <value>O Asura não conseguiu ler o que estava aberto antes. Abra seus espaços de trabalho novamente pela barra lateral.</value>
   </data>
   <data name="MainRestoreWindowsFailed" xml:space="preserve">
-    <value>O Asura não conseguiu restaurar suas janelas anteriores. Abra seus workspaces novamente pela barra lateral.</value>
+    <value>O Asura não conseguiu restaurar suas janelas anteriores. Abra seus espaços de trabalho novamente pela barra lateral.</value>
   </data>
   <data name="MainRestoringWorkspace" xml:space="preserve">
     <value>Restaurando painéis e conexões do espaço de trabalho…</value>
@@ -2470,7 +2470,7 @@
     <value>As configurações do espaço de trabalho foram alteradas enquanto ele estava sendo aberto. Tente abri-lo novamente.</value>
   </data>
   <data name="MainWorkspacesMenuName" xml:space="preserve">
-    <value>Workspaces</value>
+    <value>Espaços de trabalho</value>
   </data>
   <data name="MainWslDistributionDetail" xml:space="preserve">
     <value>Distribuição {distribution}</value>

@@ -418,7 +418,7 @@
     <value>Vahvista poisto</value>
   </data>
   <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
-    <value>Poistetaanko tekoälytarjoaja?</value>
+    <value>Poistetaanko tekoälypalveluntarjoaja?</value>
   </data>
   <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
     <value>Poistetaanko selainprofiili?</value>
@@ -721,7 +721,7 @@
     <value>Hylätäänkö tietokantamuutokset?</value>
   </data>
   <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
-    <value>Tuotu tekoälytarjoaja poistettiin käytöstä ja sen API-avain- tai OAuth-sidonta irrotettiin. Tarkista sen päätepiste, malli, ominaisuudet ja todennus Asetuksista ennen käyttöönottoa.</value>
+    <value>Tuotu tekoälypalveluntarjoaja poistettiin käytöstä ja sen API-avain- tai OAuth-sidonta irrotettiin. Tarkista sen päätepiste, malli, ominaisuudet ja todennus Asetuksista ennen käyttöönottoa.</value>
   </data>
   <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
     <value>Tuotu sovelluksen verkkoyhteys poistettiin käytöstä. Tarkista valittu yhteys ja tunnistetiedot Asetuksista ennen käyttöönottoa.</value>
@@ -826,16 +826,16 @@
     <value>Asura ei voinut kirjoittaa vientitiedostoa. Tarkista, että voit tallentaa kyseiseen kansioon, ja yritä uudelleen.</value>
   </data>
   <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
-    <value>Kohteen {item} agenttiasetukset käyttävät tekoälytarjoajaa, jota ei enää ole. Valitse toinen tekoälytarjoaja ja tallenna uudelleen.</value>
+    <value>Kohteen {item} agenttiasetukset käyttävät tekoälypalveluntarjoajaa, jota ei enää ole. Valitse toinen tekoälypalveluntarjoaja ja tallenna uudelleen.</value>
   </data>
   <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
-    <value>Kohteen {item} agenttiasetukset käyttävät tekoälytarjoajaa ”{provider}”, joka on pois käytöstä. Ota se käyttöön tai valitse toinen tekoälytarjoaja.</value>
+    <value>Kohteen {item} agenttiasetukset käyttävät tekoälypalveluntarjoajaa ”{provider}”, joka on pois käytöstä. Ota se käyttöön tai valitse toinen tekoälypalveluntarjoaja.</value>
   </data>
   <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
-    <value>Tallennettu tekoälytarjoaja on vaurioitunut, eikä sitä voi lukea. Poista se kohdasta Asetukset › Tekoälytarjoajat ja lisää se sitten uudelleen.</value>
+    <value>Tallennettu tekoälypalveluntarjoaja on vaurioitunut, eikä sitä voi lukea. Poista se kohdasta Asetukset › Tekoälypalveluntarjoajat ja lisää se sitten uudelleen.</value>
   </data>
   <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
-    <value>Tekoälytarjoajilla ”{first}” ja ”{second}” on sama sija luettelossa. Siirrä toista niistä ja tallenna uudelleen.</value>
+    <value>Tekoälypalveluntarjoajilla ”{first}” ja ”{second}” on sama sija luettelossa. Siirrä toista niistä ja tallenna uudelleen.</value>
   </data>
   <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
     <value>{item} tarvitsee SSH-yhteyden, mutta sen käytössä on {connection}. Valitse SSH-yhteys ja tallenna uudelleen.</value>
@@ -934,7 +934,7 @@
     <value>Kokoonpanosi tuotiin, mutta Asura ei voinut päivittää luetteloitaan.</value>
   </data>
   <data name="DefinitionImportReplaceHint" xml:space="preserve">
-    <value>Vastaavat kohteet korvataan kerralla. Tuonnit eivät koskaan sisällä salaisia arvoja: tekoälyn tunnistetiedot jätetään määrittämättä, ja tekoälytarjoajat sekä MCP-palvelimet pysyvät pois käytöstä, kunnes tarkistat ne.</value>
+    <value>Vastaavat kohteet korvataan kerralla. Tuonnit eivät koskaan sisällä salaisia arvoja: tekoälyn tunnistetiedot jätetään määrittämättä, ja tekoälypalveluntarjoajat sekä MCP-palvelimet pysyvät pois käytöstä, kunnes tarkistat ne.</value>
   </data>
   <data name="DefinitionImportReplaceMatching" xml:space="preserve">
     <value>Korvaa vastaavat kohteet</value>
@@ -952,7 +952,7 @@
     <value>Tarkista tuonti</value>
   </data>
   <data name="DefinitionImportStopHint" xml:space="preserve">
-    <value>Kaikki tuodaan kerralla, ja jo olemassa olevat kohteet jäävät ennalleen. Tekoälyn tunnistetiedot jätetään määrittämättä, ja tekoälytarjoajat sekä MCP-palvelimet pysyvät pois käytöstä, kunnes tarkistat ne.</value>
+    <value>Kaikki tuodaan kerralla, ja jo olemassa olevat kohteet jäävät ennalleen. Tekoälyn tunnistetiedot jätetään määrittämättä, ja tekoälypalveluntarjoajat sekä MCP-palvelimet pysyvät pois käytöstä, kunnes tarkistat ne.</value>
   </data>
   <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
     <value>Pysäytä ristiriitatilanteissa</value>
@@ -970,7 +970,7 @@
     <value>{reason} Tuodut työtilat avautuvat Asuran uudelleenkäynnistyksen jälkeen.</value>
   </data>
   <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
-    <value>Tekoälytarjoaja poistettu käytöstä tarkistusta varten</value>
+    <value>Tekoälypalveluntarjoaja poistettu käytöstä tarkistusta varten</value>
   </data>
   <data name="DefinitionIssueBlocking" xml:space="preserve">
     <value>Estävä</value>
@@ -1024,16 +1024,16 @@
     <value>Näppäinkartassa on pikanäppäin tai perusnäppäinkartta, jota tämä Asuran versio ei voi käyttää.</value>
   </data>
   <data name="DefinitionItemNamed" xml:space="preserve">
-    <value>{kind, select, connection {yhteys ”{name}”} layout {asettelu ”{name}”} screen {näkymä ”{name}”} workspace {työtila ”{name}”} theme {teema ”{name}”} terminalProfile {pääteprofiili ”{name}”} keymap {näppäinkartta ”{name}”} fileProvider {tiedostontarjoaja ”{name}”} aiProvider {tekoälytarjoaja ”{name}”} mcpServer {MCP-palvelin ”{name}”} browserProfile {selainprofiili ”{name}”} kubernetesConnection {Kubernetes-yhteys ”{name}”} databaseConnection {tietokantayhteys ”{name}”} quickTerminal {Pikapääte-asetus ”{name}”} route {reitti ”{name}”} networkSettings {verkkoasetus ”{name}”} other {kohde ”{name}”}}</value>
+    <value>{kind, select, connection {yhteys ”{name}”} layout {asettelu ”{name}”} screen {näkymä ”{name}”} workspace {työtila ”{name}”} theme {teema ”{name}”} terminalProfile {pääteprofiili ”{name}”} keymap {näppäinkartta ”{name}”} fileProvider {tiedostontarjoaja ”{name}”} aiProvider {tekoälypalveluntarjoaja ”{name}”} mcpServer {MCP-palvelin ”{name}”} browserProfile {selainprofiili ”{name}”} kubernetesConnection {Kubernetes-yhteys ”{name}”} databaseConnection {tietokantayhteys ”{name}”} quickTerminal {Pikapääte-asetus ”{name}”} route {reitti ”{name}”} networkSettings {verkkoasetus ”{name}”} other {kohde ”{name}”}}</value>
   </data>
   <data name="DefinitionItemNamedAtStart" xml:space="preserve">
-    <value>{kind, select, connection {Yhteys ”{name}”} layout {Asettelu ”{name}”} screen {Näkymä ”{name}”} workspace {Työtila ”{name}”} theme {Teema ”{name}”} terminalProfile {Pääteprofiili ”{name}”} keymap {Näppäinkartta ”{name}”} fileProvider {Tiedostontarjoaja ”{name}”} aiProvider {Tekoälytarjoaja ”{name}”} mcpServer {MCP-palvelin ”{name}”} browserProfile {Selainprofiili ”{name}”} kubernetesConnection {Kubernetes-yhteys ”{name}”} databaseConnection {Tietokantayhteys ”{name}”} quickTerminal {Pikapääte-asetus ”{name}”} route {Reitti ”{name}”} networkSettings {Verkkoasetus ”{name}”} other {Kohde ”{name}”}}</value>
+    <value>{kind, select, connection {Yhteys ”{name}”} layout {Asettelu ”{name}”} screen {Näkymä ”{name}”} workspace {Työtila ”{name}”} theme {Teema ”{name}”} terminalProfile {Pääteprofiili ”{name}”} keymap {Näppäinkartta ”{name}”} fileProvider {Tiedostontarjoaja ”{name}”} aiProvider {Tekoälypalveluntarjoaja ”{name}”} mcpServer {MCP-palvelin ”{name}”} browserProfile {Selainprofiili ”{name}”} kubernetesConnection {Kubernetes-yhteys ”{name}”} databaseConnection {Tietokantayhteys ”{name}”} quickTerminal {Pikapääte-asetus ”{name}”} route {Reitti ”{name}”} networkSettings {Verkkoasetus ”{name}”} other {Kohde ”{name}”}}</value>
   </data>
   <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
     <value>Tämä Asuran versio ei osaa lukea yhtä kohteista. Päivitä Asura ja yritä uudelleen.</value>
   </data>
   <data name="DefinitionItemNoun" xml:space="preserve">
-    <value>{kind, select, connection {yhteys} layout {asettelu} screen {näkymä} workspace {työtila} theme {teema} terminalProfile {pääteprofiili} keymap {näppäinkartta} fileProvider {tiedostontarjoaja} aiProvider {tekoälytarjoaja} mcpServer {MCP-palvelin} browserProfile {selainprofiili} kubernetesConnection {Kubernetes-yhteys} databaseConnection {tietokantayhteys} quickTerminal {Pikapääte-asetus} route {reitti} networkSettings {verkkoasetus} other {kohde}}</value>
+    <value>{kind, select, connection {yhteys} layout {asettelu} screen {näkymä} workspace {työtila} theme {teema} terminalProfile {pääteprofiili} keymap {näppäinkartta} fileProvider {tiedostontarjoaja} aiProvider {tekoälypalveluntarjoaja} mcpServer {MCP-palvelin} browserProfile {selainprofiili} kubernetesConnection {Kubernetes-yhteys} databaseConnection {tietokantayhteys} quickTerminal {Pikapääte-asetus} route {reitti} networkSettings {verkkoasetus} other {kohde}}</value>
   </data>
   <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
     <value>Näkymä käyttää asettelua, paneelia tai yhteyttä, joka ei ole käytettävissä.</value>
@@ -1045,7 +1045,7 @@
     <value>Pääteprofiili tarvitsee näppäinkartan. Valitse näppäinkartta ja tallenna uudelleen.</value>
   </data>
   <data name="DefinitionItemThis" xml:space="preserve">
-    <value>{kind, select, connection {Tämä yhteys} layout {Tämä asettelu} screen {Tämä näkymä} workspace {Tämä työtila} theme {Tämä teema} terminalProfile {Tämä pääteprofiili} keymap {Tämä näppäinkartta} fileProvider {Tämä tiedostontarjoaja} aiProvider {Tämä tekoälytarjoaja} mcpServer {Tämä MCP-palvelin} browserProfile {Tämä selainprofiili} kubernetesConnection {Tämä Kubernetes-yhteys} databaseConnection {Tämä tietokantayhteys} quickTerminal {Tämä Pikapääte-asetus} route {Tämä reitti} networkSettings {Tämä verkkoasetus} other {Tämä kohde}}</value>
+    <value>{kind, select, connection {Tämä yhteys} layout {Tämä asettelu} screen {Tämä näkymä} workspace {Tämä työtila} theme {Tämä teema} terminalProfile {Tämä pääteprofiili} keymap {Tämä näppäinkartta} fileProvider {Tämä tiedostontarjoaja} aiProvider {Tämä tekoälypalveluntarjoaja} mcpServer {Tämä MCP-palvelin} browserProfile {Tämä selainprofiili} kubernetesConnection {Tämä Kubernetes-yhteys} databaseConnection {Tämä tietokantayhteys} quickTerminal {Tämä Pikapääte-asetus} route {Tämä reitti} networkSettings {Tämä verkkoasetus} other {Tämä kohde}}</value>
   </data>
   <data name="DefinitionItemTooLarge" xml:space="preserve">
     <value>Kohde on liian suuri tuotavaksi tai vietäväksi.</value>
@@ -1054,10 +1054,10 @@
     <value>Se käyttää asetusta, jota tämä Asuran versio ei tunnista.</value>
   </data>
   <data name="DefinitionItemWithArticle" xml:space="preserve">
-    <value>{kind, select, connection {yhteys} layout {asettelu} screen {näkymä} workspace {työtila} theme {teema} terminalProfile {pääteprofiili} keymap {näppäinkartta} fileProvider {tiedostontarjoaja} aiProvider {tekoälytarjoaja} mcpServer {MCP-palvelin} browserProfile {selainprofiili} kubernetesConnection {Kubernetes-yhteys} databaseConnection {tietokantayhteys} quickTerminal {Pikapääte-asetus} route {reitti} networkSettings {verkkoasetus} other {kohde}}</value>
+    <value>{kind, select, connection {yhteys} layout {asettelu} screen {näkymä} workspace {työtila} theme {teema} terminalProfile {pääteprofiili} keymap {näppäinkartta} fileProvider {tiedostontarjoaja} aiProvider {tekoälypalveluntarjoaja} mcpServer {MCP-palvelin} browserProfile {selainprofiili} kubernetesConnection {Kubernetes-yhteys} databaseConnection {tietokantayhteys} quickTerminal {Pikapääte-asetus} route {reitti} networkSettings {verkkoasetus} other {kohde}}</value>
   </data>
   <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
-    <value>{kind, select, connection {Yhteys} layout {Asettelu} screen {Näkymä} workspace {Työtila} theme {Teema} terminalProfile {Pääteprofiili} keymap {Näppäinkartta} fileProvider {Tiedostontarjoaja} aiProvider {Tekoälytarjoaja} mcpServer {MCP-palvelin} browserProfile {Selainprofiili} kubernetesConnection {Kubernetes-yhteys} databaseConnection {Tietokantayhteys} quickTerminal {Pikapääte-asetus} route {Reitti} networkSettings {Verkkoasetus} other {Kohde}}</value>
+    <value>{kind, select, connection {Yhteys} layout {Asettelu} screen {Näkymä} workspace {Työtila} theme {Teema} terminalProfile {Pääteprofiili} keymap {Näppäinkartta} fileProvider {Tiedostontarjoaja} aiProvider {Tekoälypalveluntarjoaja} mcpServer {MCP-palvelin} browserProfile {Selainprofiili} kubernetesConnection {Kubernetes-yhteys} databaseConnection {Tietokantayhteys} quickTerminal {Pikapääte-asetus} route {Reitti} networkSettings {Verkkoasetus} other {Kohde}}</value>
   </data>
   <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
     <value>YOLO-tila koskee vain yksittäistä ajoa, eikä sitä voi tallentaa agenttikäytäntöön.</value>
@@ -1352,7 +1352,7 @@ Suorittaa automaattisesti:
     <value>Sulje virheilmoitus</value>
   </data>
   <data name="FailureAiProviderEditor" xml:space="preserve">
-    <value>Asura ei voinut avata tai tallentaa tekoälytarjoajaa. Yritä uudelleen.</value>
+    <value>Asura ei voinut avata tai tallentaa tekoälypalveluntarjoajaa. Yritä uudelleen.</value>
   </data>
   <data name="FailureBrowserNavigation" xml:space="preserve">
     <value>Selain ei voinut tehdä tätä juuri nyt. Odota, että sivu latautuu loppuun, ja yritä sitten uudelleen.</value>
