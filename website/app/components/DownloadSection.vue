@@ -52,7 +52,7 @@ const linux = computed(() => builds.filter(build => build.arch === cpu.value))
 
 <style scoped>
 .section-lede { text-wrap: balance; }
-.mark { width: 44px; color: var(--accent); margin-bottom: 20px; }
+.mark { width: 44px; color: var(--orange); margin-bottom: 20px; }
 .options { margin-block: 44px; }
 .options > div { border-top: 1px solid var(--line); padding-top: 22px; }
 .row, .files { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }

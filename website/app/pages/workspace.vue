@@ -32,7 +32,6 @@ const boundaries = [
 <template>
   <main>
     <div class="wrap page-title">
-      <p class="eyebrow">Workspace</p>
       <h1>Every environment.<br /><em>Saved, continuous, isolated.</em></h1>
       <p class="section-lede">
         Organize work into separate workspaces — each with its own split layouts, persistent SSH
@@ -45,7 +44,6 @@ const boundaries = [
 
     <section id="panels" class="section section--alt">
       <div class="wrap">
-        <p class="eyebrow">Built-in panels</p>
         <h2 class="section-title">Ten native tools in one window.</h2>
         <p class="section-lede">
           Switch tabs below to inspect every built-in panel. Click any screenshot to open it at full
@@ -58,7 +56,6 @@ const boundaries = [
     <section id="continuity" class="wrap section">
       <div class="workspace-split">
         <div>
-          <p class="eyebrow">Session continuity</p>
           <h2 class="section-title">Close the lid. The build keeps running.</h2>
           <p class="section-lede">
             Your remote work shouldn’t die because you switched Wi-Fi networks, slept your laptop,
@@ -114,7 +111,6 @@ const boundaries = [
 
     <section id="isolation" class="section section--alt">
       <div class="wrap">
-        <p class="eyebrow">Networking &amp; isolation</p>
         <h2 class="section-title">Choose the exact boundary you need.</h2>
         <p class="section-lede">
           Route a single browser panel over SSH, put an entire workspace on its own userspace VPN,
@@ -135,7 +131,6 @@ const boundaries = [
 
     <section id="security" class="wrap section chapter">
       <div>
-        <p class="eyebrow">Security</p>
         <h2 class="section-title">Encrypted locally. Open source.</h2>
         <p class="section-lede">
           No cloud account required, no telemetry, and full source code available under
@@ -171,7 +166,6 @@ const boundaries = [
     <section id="stack" class="section section--alt">
       <div class="wrap chapter">
         <div>
-          <p class="eyebrow">Compatibility</p>
           <h2 class="section-title">Supported stack &amp; platforms.</h2>
         </div>
         <div class="rows">

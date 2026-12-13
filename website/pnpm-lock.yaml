@@ -11,9 +11,12 @@ importers:
       '@fontsource-variable/dm-sans':
         specifier: ^5.3.1
         version: 5.3.1
-      '@fontsource-variable/newsreader':
+      '@fontsource-variable/oxanium':
         specifier: ^5.3.1
         version: 5.3.1
+      '@fontsource/ibm-plex-mono':
+        specifier: ^5.3.2
+        version: 5.3.2
       '@lucide/vue':
         specifier: ^1.91.0
         version: 1.91.0(vue@3.5.41)
@@ -363,8 +366,11 @@ packages:
   '@fontsource-variable/dm-sans@5.3.1':
     resolution: {integrity: sha512-0BcrkzE8zG/6tShi1iXIZ2HXRflTtgtKICxRGOOls/+oxrOhDRbDGdmHvRIe4DY6XcDVP6fukIQJGBSmNEygeg==}
 
-  '@fontsource-variable/newsreader@5.3.1':
-    resolution: {integrity: sha512-4Q0C5ZKVhL2s6H89ZGsbqdSkA7mc4mcbjw1281TLggSU5ukNrCmF4Ut+4FQmirV/uXzqJ8bw68oe6xRs+tDf3A==}
+  '@fontsource-variable/oxanium@5.3.1':
+    resolution: {integrity: sha512-SyJ4EXDtrR7OMATBOm+mge+P7LfMsm5+99b7kL3KITOmtBtUUJ9x3ResUoDnpdHcvjSdsTPvIYRPzTuF5zMKsQ==}
+
+  '@fontsource/ibm-plex-mono@5.3.2':
+    resolution: {integrity: sha512-FTiS2Eikv25AeMo5qslJhEAV4VWzREQE37VzgXCd3ekccNCGaegEhJdj+rPTvAIxNbshImF1GzOcLFQR9d6T/w==}
 
   '@ioredis/commands@1.10.0':
     resolution: {integrity: sha512-UmeW7z4LfctwoQ5wkhVzgq8tXkreED2xZGpX+Bg+zA+WJFZCT6c062AfCK/Dfk81xZnnwdhJCUMkitihRaoC2Q==}
@@ -3460,7 +3466,9 @@ snapshots:
 
   '@fontsource-variable/dm-sans@5.3.1': {}
 
-  '@fontsource-variable/newsreader@5.3.1': {}
+  '@fontsource-variable/oxanium@5.3.1': {}
+
+  '@fontsource/ibm-plex-mono@5.3.2': {}
 
   '@ioredis/commands@1.10.0': {}
 

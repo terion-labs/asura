@@ -60,7 +60,7 @@ const year = new Date().getFullYear()
 }
 
 .footer__brand { display: flex; gap: 12px; align-items: flex-start; max-width: 280px; }
-.footer__logo { width: 30px; height: 24px; color: var(--accent); margin-top: 3px; flex-shrink: 0; }
+.footer__logo { width: 30px; height: 24px; color: var(--orange); margin-top: 3px; flex-shrink: 0; }
 .footer__name { font-size: 16px; }
 .footer__name b { font-weight: 700; }
 .footer__tag { color: var(--faint); font-size: 13.5px; margin-top: 4px; }

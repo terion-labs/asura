@@ -152,7 +152,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
 .dl__toggle {
   border-top-left-radius: 0;
   border-bottom-left-radius: 0;
-  border-left: 1px solid color-mix(in srgb, var(--surface) 30%, transparent);
+  border-left: 1px solid #26130250;
   padding: 12px 13px;
   cursor: pointer;
 }
@@ -176,7 +176,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
   top: calc(100% + 8px);
   left: 0;
   z-index: 20;
-  width: min(354px, 92vw);
+  width: min(354px, 100vw - 2 * var(--gutter));
   max-height: min(55dvh, 460px);
   overflow: auto;
   margin: 0;
@@ -184,7 +184,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
   list-style: none;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: var(--radius);
   box-shadow: 0 18px 48px rgba(45, 38, 30, 0.2);
   text-align: left;
 }
@@ -195,7 +195,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
   justify-content: space-between;
   gap: 18px;
   padding: 10px 12px;
-  border-radius: 8px;
+  border-radius: 2px;
   color: var(--text);
   text-decoration: none;
   font-size: 14px;

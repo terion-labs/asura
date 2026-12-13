@@ -21,7 +21,7 @@ useHead({
       document.documentElement.dataset.theme = theme;
     })()`,
   }],
-  meta: [{ name: 'theme-color', content: () => dark.value ? '#151515' : '#fcf9f2' }],
+  meta: [{ name: 'theme-color', content: () => dark.value ? '#0b1014' : '#f3f5f5' }],
 })
 
 function applyTheme(isDark: boolean) {
@@ -127,13 +127,13 @@ onBeforeUnmount(() => {
 </template>
 
 <style scoped>
-.header { position: relative; z-index: 30; }
+.header { position: relative; z-index: 30; background: var(--bg); border-bottom: 1px solid var(--line-soft); }
 nav > a.router-link-active { color: var(--accent); }
 .bar, nav, a, summary { display: flex; align-items: center; }
-.bar { height: 84px; gap: 28px; font-size: 14px; font-weight: 550; }
+.bar { height: 76px; gap: 28px; font-size: 14px; font-weight: 550; }
 a { gap: 5px; text-decoration: none; }
-.brand { font-size: 26px; font-weight: 750; letter-spacing: -.055em; gap: 9px; }
-.brand svg { width: 34px; color: #ed4d14; }
+.brand { font: 620 26px/1 'Oxanium', var(--sans); letter-spacing: -.045em; gap: 10px; }
+.brand svg { width: 32px; color: var(--orange); margin-bottom: 3px; }
 nav { gap: clamp(16px, 2.5vw, 36px); margin: 0 auto; }
 summary { list-style: none; cursor: pointer; gap: 6px; }
 summary::-webkit-details-marker { display: none; }
@@ -142,7 +142,7 @@ details { position: relative; }
 .links, .open {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: var(--radius);
   box-shadow: 0 15px 35px #391b0814;
   padding: 8px;
   position: absolute;
@@ -156,7 +156,7 @@ details { position: relative; }
   align-items: flex-start;
   gap: 2px;
   padding: 9px 14px;
-  border-radius: 8px;
+  border-radius: 2px;
 }
 .drop-link:hover {
   background: var(--surface-2);
@@ -182,7 +182,7 @@ details { position: relative; }
   height: 36px;
   border: 1px solid var(--line);
   background: color-mix(in srgb, var(--surface) 65%, transparent);
-  border-radius: 50%;
+  border-radius: var(--radius);
 }
 .theme .sun, html[data-theme="dark"] .theme .moon { display: none; }
 html[data-theme="dark"] .theme .sun { display: block; }
@@ -194,7 +194,7 @@ html[data-theme="dark"] .theme .sun { display: block; }
 .toggle { display: none; background: none; border: 0; padding: 6px; }
 @media (max-width: 1000px) {
   .bar { height: 70px; gap: 14px; }
-  .brand { margin-right: auto; font-size: 23px; }
+  .brand { margin-right: auto; font-size: 20px; }
   .brand svg { width: 29px; }
   .toggle { display: flex; order: 1; }
   .github span, nav { display: none; }
@@ -206,7 +206,7 @@ html[data-theme="dark"] .theme .sun { display: block; }
 @media (max-width: 460px) {
   .bar { gap: 8px; }
   .github { display: none; }
-  .brand { gap: 6px; }
+  .brand { gap: 6px; font-size: 21px; }
   .btn { padding-inline: 10px; }
 }
 </style>

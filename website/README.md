@@ -29,8 +29,10 @@ files to `.output/public`.
   `app/content/facts.ts` lists assets, providers, databases and routes.
   Keep it in sync with the registries named in its comments.
 
-The ink landscape is `public/ridge.webp`, and `public/share.png` is the
-social preview image. Newsreader and DM Sans are bundled through Fontsource.
+The Signal design uses `public/signal.webp` at night and `public/signal-day.webp`
+in light mode. The social preview is `public/share.png`. Oxanium, DM Sans,
+and IBM Plex Mono are bundled through Fontsource. The prior landscape design
+is preserved on `codex/asura-website` at `6f46da75`.
 
 ## Develop
 

@@ -57,7 +57,6 @@ const troubleshooting = [
 
     <section id="install" class="wrap section chapter">
       <div>
-        <p class="eyebrow">Quick install</p>
         <h2 class="section-title">Up and running in a minute.</h2>
         <p class="section-lede">
           On macOS, unzip and drag Asura to Applications (signed and notarized, with in-app
@@ -90,7 +89,6 @@ const troubleshooting = [
     <section id="first-session" class="section section--alt">
       <div class="wrap chapter">
         <div>
-          <p class="eyebrow">2-minute test</p>
           <h2 class="section-title">Try remote localhost over SSH.</h2>
           <p class="section-lede">
             The fastest way to see why Asura feels different — no AI API key required.
@@ -158,7 +156,7 @@ const troubleshooting = [
   font-size: 13px;
   font-weight: 550;
   padding: 6px 12px;
-  border-radius: 7px;
+  border-radius: 3px;
 }
 
 .install-tabs button.on {
@@ -170,9 +168,9 @@ const troubleshooting = [
 .code-block {
   margin: 0;
   padding: 16px 18px;
-  border-radius: 9px;
-  background: #1a1816;
-  color: #f3efe6;
+  border-radius: var(--radius);
+  background: #091416;
+  color: #d2fff2;
   font-size: 13px;
   line-height: 1.6;
   overflow-x: auto;

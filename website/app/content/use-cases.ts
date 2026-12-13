@@ -6,7 +6,6 @@ export interface UseCaseComparison {
 }
 
 export type UseCaseExample = {
-  tag: string
   title: string
   scenario: string
   points: string[]
@@ -16,16 +15,13 @@ export interface UseCase {
   slug: string
   /** Short title for nav dropdown and cards. */
   label: string
-  /** Audience/role tag shown on homepage cards. */
+  /** Context shown in the navigation menu. */
   audience: string
   /** Crisp one-liner describing the real-world job. */
   summary: string
-  /** Concrete tools highlighted on the card. */
-  stack: string
   pageTitle: string
   description: string
   hero: {
-    eyebrow: string
     headline: string
     emphasis: string
     lede: string
@@ -44,12 +40,10 @@ export const useCases: UseCase[] = [
     audience: 'Backend & Systems Engineers',
     summary:
       'Open remote localhost in a browser panel, browse files over SFTP, watch processes, and keep builds running across Wi-Fi drops — with nothing installed on the server.',
-    stack: 'Ghostty SSH · Remote Browser · SFTP · Processes · tmux',
     pageTitle: 'Asura for SSH & remote Linux servers',
     description:
       'Manage remote Linux servers from one native desktop window: Ghostty SSH terminals, an SSH-routed browser for remote localhost, SFTP files, live process stats, and automatic tmux/Screen continuity with zero server agents.',
     hero: {
-      eyebrow: 'For SSH & remote servers',
       headline: 'One SSH connection.',
       emphasis: 'Every tool on the box.',
       lede: 'Stop splitting server work across an SSH client, manual ssh -L tunnels, an SFTP app, and htop. Point Asura’s terminal, browser, files, database, and process panels at any SSH host — nothing to install on the server.',
@@ -72,7 +66,6 @@ export const useCases: UseCase[] = [
     ],
     examples: [
       {
-        tag: 'Real-world example 01',
         title: 'Inspect a private dev server or admin dashboard on a cloud VM',
         scenario:
           'Your service listens on 127.0.0.1:3000 on an internal server with no public port. Open a Browser panel beside your SSH terminal, switch its host picker to that SSH connection, and load http://localhost:3000 directly.',
@@ -85,7 +78,6 @@ export const useCases: UseCase[] = [
         alt: 'Embedded Chromium browser panel pointed at production-api over SSH loading localhost:3000',
       },
       {
-        tag: 'Real-world example 02',
         title: 'Close your laptop mid-build without killing the remote job',
         scenario:
           'Kick off a long compile, backup, or database migration on a remote box, then switch from office Wi-Fi to tethering or close the lid. Asura wraps remote shells in managed asura-* tmux or GNU Screen sessions already on the server.',
@@ -97,7 +89,6 @@ export const useCases: UseCase[] = [
         animation: 'continuity',
       },
       {
-        tag: 'Real-world example 03',
         title: 'Check runaway CPU, memory, and remote config files without installing agents',
         scenario:
           'A production VM slows down. Point Processes and Statistics at the SSH host to sort live processes and watch CPU, memory, and network graphs — then open Files over SFTP in the next pane to inspect logs or configs.',
@@ -131,12 +122,10 @@ export const useCases: UseCase[] = [
     audience: 'SREs & Platform Engineers',
     summary:
       'Keep Kubernetes pods, Helm releases, Docker logs, SQL databases, and private dashboards together in saved layouts — with optional AI help gated by explicit approval.',
-    stack: 'Kubernetes · Helm · Docker · PostgreSQL · Redis · AI Approvals',
     pageTitle: 'Asura for DevOps, Docker, and Kubernetes',
     description:
       'A native desktop workspace for SREs and platform engineers: Kubernetes workloads, pod logs, Helm history, Docker containers, databases, Redis, and SSH-routed dashboards in one window.',
     hero: {
-      eyebrow: 'For DevOps & SREs',
       headline: 'Clusters, containers, and logs',
       emphasis: 'without window sprawl.',
       lede: 'When an alert fires, you shouldn’t spend five minutes opening Lens, Docker Desktop, a SQL client, Chrome, and four terminal tabs. Keep the cluster, container logs, database, and private health page in one saved screen.',
@@ -159,7 +148,6 @@ export const useCases: UseCase[] = [
     ],
     examples: [
       {
-        tag: 'Real-world example 01',
         title: 'Trace a broken deploy from CrashLoopBackOff logs to Helm revision history',
         scenario:
           'A service starts returning 502s after a rollout. Open your saved production screen: inspect unready pods, read the previous crashed container’s logs, and compare recent Helm releases without leaving the window.',
@@ -172,7 +160,6 @@ export const useCases: UseCase[] = [
         alt: 'Asura Kubernetes panel displaying Helm releases and revision history beside cluster navigation',
       },
       {
-        tag: 'Real-world example 02',
         title: 'Inspect local or remote Docker stacks alongside live container logs',
         scenario:
           'Check a staging stack running on a remote host over SSH or your local Docker daemon. Group containers by Compose project, filter streaming logs, inspect volumes and networks, or drop into a container shell.',
@@ -185,7 +172,6 @@ export const useCases: UseCase[] = [
         alt: 'Asura Docker panel listing Compose stacks and containers beside searchable streaming logs',
       },
       {
-        tag: 'Real-world example 03',
         title: 'Let the optional AI agent inspect logs — and pause before changing the cluster',
         scenario:
           'Ask the agent to inspect failing pods or propose a replica change. It reads cluster state and presents a typed approval card showing the exact cluster, namespace, and change before anything executes.',
@@ -219,12 +205,10 @@ export const useCases: UseCase[] = [
     audience: 'Consultants & Multi-Client Teams',
     summary:
       'Run WireGuard, Tailscale, Cisco AnyConnect, and OpenVPN in separate workspaces at the same time — with isolated cookies, SSH connections, and optional Linux VMs.',
-    stack: 'WireGuard · Tailscale · AnyConnect · OpenVPN · Isolated VMs',
     pageTitle: 'Asura for consultants and multiple client VPNs',
     description:
       'Keep multiple client environments open simultaneously on one laptop: per-workspace userspace VPNs with a kill switch, separate encrypted browser cookies, and optional persistent Linux VMs.',
     hero: {
-      eyebrow: 'For consultants & agencies',
       headline: 'Two client VPNs. One laptop.',
       emphasis: 'Zero cross-contamination.',
       lede: 'Stop disconnecting from Client A’s VPN just to check a ticket for Client B — or watching your corporate VPN break personal calls and browsers. Give each client its own workspace, userspace tunnel, and browser profile.',
@@ -247,7 +231,6 @@ export const useCases: UseCase[] = [
     ],
     examples: [
       {
-        tag: 'Real-world example 01',
         title: 'Keep two client networks open side by side without hijacking your laptop',
         scenario:
           'Client A requires WireGuard; Client B uses Cisco AnyConnect; your own lab sits on a Tailscale exit node. Add all three routes once in Asura Networking and bind each workspace to its own tunnel.',
@@ -260,7 +243,6 @@ export const useCases: UseCase[] = [
         alt: 'Networking routes with Personal WireGuard as the default and Corporate AnyConnect assigned to the Field workspace',
       },
       {
-        tag: 'Real-world example 02',
         title: 'Isolate a sensitive client project inside its own persistent Linux VM',
         scenario:
           'A client repo requires specific Linux toolchains or strict host separation. Turn on Isolate workspace in Workspace Settings to run that workspace’s terminals, browser traffic, files, and database sessions inside a dedicated Linux VM.',
@@ -273,7 +255,6 @@ export const useCases: UseCase[] = [
         alt: 'Workspace editor with Isolate workspace enabled, ubuntu:24.04 image, and read-only/read-write shared folder mounts',
       },
       {
-        tag: 'Real-world example 03',
         title: 'Switch between client contexts in one click with color-coded workspaces',
         scenario:
           'Give each client a distinct workspace icon, color, browser session, and saved screens. Jump from a morning standup for Client A straight into a production review for Client B with zero mental overhead.',
@@ -307,12 +288,10 @@ export const useCases: UseCase[] = [
     audience: 'Product & Full-Stack Developers',
     summary:
       'Combine Ghostty terminals, an embedded browser, 11 SQL databases, Redis, Git diffs, Docker logs, and isolated project VMs in one fast native desktop app.',
-    stack: 'Ghostty · Browser · 11 SQL Engines · Redis · Git · Docker',
     pageTitle: 'Asura for full-stack development',
     description:
       'A fast native desktop workspace for full-stack developers: Ghostty terminals, embedded Chromium, PostgreSQL/MySQL/SQLite/ClickHouse, Redis, Git diff & staging, Docker logs, and isolated project environments.',
     hero: {
-      eyebrow: 'For full-stack developers',
       headline: 'Shell, browser, database, and Git.',
       emphasis: 'Zero Electron tax.',
       lede: 'Keep your dev server terminal, live app preview, PostgreSQL tables, Redis keys, and Git diff in one crisp native window — and point any of those same panels at staging over SSH when you deploy.',
@@ -335,7 +314,6 @@ export const useCases: UseCase[] = [
     ],
     examples: [
       {
-        tag: 'Real-world example 01',
         title: 'Inspect and edit PostgreSQL, MySQL, SQLite, or ClickHouse inline',
         scenario:
           'Testing a checkout flow locally or verifying a migration on staging? Open Database right beside your terminal to filter rows, edit values inline, inspect table structure, and run schema-aware SQL.',
@@ -348,7 +326,6 @@ export const useCases: UseCase[] = [
         alt: 'PostgreSQL table browser with inline row editor and SQL query bar inside Asura',
       },
       {
-        tag: 'Real-world example 02',
         title: 'Debug cached sessions and TTLs in Redis alongside API logs',
         scenario:
           'An API keeps returning stale user state. Open Redis next to your Docker or terminal logs to scan keys, inspect hashes and JSON trees, check remaining TTLs, or watch pub/sub channels live.',
@@ -361,7 +338,6 @@ export const useCases: UseCase[] = [
         alt: 'Asura Redis panel displaying scanned keys, TTLs, hash field values, and inline editor',
       },
       {
-        tag: 'Real-world example 03',
         title: 'Review diffs, stage hunks, and manage worktrees in the native Git panel',
         scenario:
           'Before pushing a branch, review unstaged changes, stage exact hunks, inspect commit history, switch branches, or jump across Git worktrees without opening another app.',
@@ -395,12 +371,10 @@ export const useCases: UseCase[] = [
     audience: 'Teams Using AI on Real Systems',
     summary:
       'Run an in-process AI agent inside your terminals, SSH-routed browsers, databases, and clusters — with Ask-mode approvals, instant keyboard takeover, and Keychain secret protection.',
-    stack: 'BYO Models · Ollama · Ask-Mode Approvals · Instant Override · MCP',
     pageTitle: 'Asura for safe AI-assisted server and dev workflows',
     description:
       'An optional, in-process AI agent that operates inside real SSH terminals, private browsers, databases, and Kubernetes clusters — with explicit approval prompts, instant keyboard takeover, OS Keychain secrets, and localhost MCP.',
     hero: {
-      eyebrow: 'For safe AI workflows',
       headline: 'An AI agent that uses your tools.',
       emphasis: 'Under your control.',
       lede: 'Most AI assistants are trapped in a code editor or fire off shell commands blindly. Asura’s in-process agent works inside the exact SSH terminals, private browsers, databases, and clusters you already opened — pausing for approval before changing state.',
@@ -423,7 +397,6 @@ export const useCases: UseCase[] = [
     ],
     examples: [
       {
-        tag: 'Real-world example 01',
         title: 'Approve every mutation with the exact target and preview diff in view',
         scenario:
           'Ask the agent to investigate a failing rollout or scale a deployment. In Ask mode, it gathers read-only evidence first, then stops on a typed approval card showing the exact cluster, resource, and change before running anything.',
@@ -436,7 +409,6 @@ export const useCases: UseCase[] = [
         alt: 'Kubernetes deployment approval showing the target cluster and a proposed change from two replicas to three',
       },
       {
-        tag: 'Real-world example 02',
         title: 'Drive interactive TUIs and remote SSH browsers — and take over with one keypress',
         scenario:
           'The agent types real keystrokes into your terminal (handling vim, CLI wizards, and interactive prompts) and navigates SSH-tunneled web apps via semantic accessibility snapshots instead of guessed pixel coordinates.',
@@ -449,7 +421,6 @@ export const useCases: UseCase[] = [
         alt: 'Asura AI Agent running a command in the highlighted production-api terminal with a Cancel Action button',
       },
       {
-        tag: 'Real-world example 03',
         title: 'Bring your own model — or connect Claude Code and Codex over localhost MCP',
         scenario:
           'Use your existing provider keys, run local open-weight models through Ollama, or turn on Asura’s opt-in localhost MCP server so external coding agents can operate your panels under the exact same workspace approvals.',

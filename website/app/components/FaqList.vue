@@ -11,7 +11,6 @@ const open = ref<number | null>(0)
 <template>
   <section id="faq" class="section">
     <div class="wrap">
-      <p class="eyebrow">Questions</p>
       <h2 data-reveal class="section-title">{{ props.title ?? 'FAQ' }}</h2>
       <div class="faq__list" data-reveal>
         <details

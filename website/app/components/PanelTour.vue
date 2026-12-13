@@ -152,7 +152,7 @@ const active = ref(panels.find(p => p.id === props.initial) ?? panels[0]!)
   color: var(--muted);
   background: var(--surface);
   border: 1px solid var(--line-soft);
-  border-radius: 7px;
+  border-radius: 3px;
   padding: 7px 15px 7px 12px;
   cursor: pointer;
   transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;

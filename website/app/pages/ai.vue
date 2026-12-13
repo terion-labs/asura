@@ -34,7 +34,6 @@ const permissions = [
 <template>
   <main>
     <div class="wrap page-title">
-      <p class="eyebrow">AI &amp; safety</p>
       <h1>An agent that works in your tools —<br /><em>only when you allow it.</em></h1>
       <p class="section-lede">
         Asura’s AI agent is completely optional. Turn it on when you want help across your
@@ -48,7 +47,6 @@ const permissions = [
 
     <section class="section section--alt">
       <div class="wrap">
-        <p class="eyebrow">How it operates</p>
         <h2 class="section-title">Real panels. Real approvals. Zero server footprint.</h2>
         <p class="section-lede">
           Instead of running blind background scripts or requiring a remote daemon, the agent runs
@@ -108,7 +106,6 @@ const permissions = [
     </section>
 
     <section class="wrap section">
-      <p class="eyebrow">Permission levels</p>
       <h2 class="section-title">Set boundaries per capability.</h2>
       <p class="section-lede">
         Every workspace enforces its own capability policy — prompts describe your goal, permissions
@@ -129,7 +126,6 @@ const permissions = [
     <section class="section section--alt">
       <div class="wrap chapter">
         <div>
-          <p class="eyebrow">Privacy &amp; models</p>
           <h2 class="section-title">Where does your data go?</h2>
           <p class="section-lede">
             Asura has no hosted AI proxy and no telemetry. You decide which model or external

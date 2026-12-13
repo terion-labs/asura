@@ -25,25 +25,21 @@ const advantages = [
   {
     icon: Terminal,
     title: 'Every tool works over plain SSH',
-    before: 'Usually: terminal + SFTP client + SQL GUI + Docker UI + htop scripts',
     text: 'Every panel in Asura has a host selector. Flip a terminal, browser, database, Docker, files, or process monitor from Local to an SSH connection and it works over that session. Nothing to install on your servers.',
   },
   {
     icon: Globe,
     title: 'Browse remote localhost without ssh -L',
-    before: 'Usually: juggling local port forwards and hitting port collisions',
     text: 'When a dev server or internal dashboard listens on a remote machine at localhost:3000, point Asura’s built-in Chromium panel at that SSH host and type the address. Traffic and DNS resolve on the server.',
   },
   {
     icon: RefreshCw,
     title: 'Sessions survive sleep, Wi-Fi drops, and restarts',
-    before: 'Usually: broken SSH pipes killing compiles, deploys, and log tails',
     text: 'Remote terminals run inside managed tmux or GNU Screen sessions already on the server. Close the lid, switch networks, or restart Asura — your jobs keep running and reattach automatically with scrollback intact.',
   },
   {
     icon: Network,
     title: 'Separate VPNs and VMs per workspace',
-    before: 'Usually: switching system-wide VPNs and leaking state between clients',
     text: 'Put one workspace on WireGuard, another on Tailscale or Cisco AnyConnect, at the same time — without touching your laptop’s routing table. You can also run a workspace in its own persistent Linux VM.',
   },
 ]
@@ -88,18 +84,18 @@ const faqs = [
 
 <template>
   <main>
-    <div class="landscape">
-      <div class="intro">
+    <div class="intro">
+      <section class="wrap hero">
         <div
-          class="ridge"
+          class="city"
           aria-hidden="true"
           :style="{
-            '--day': `url(${base}ridge.webp)`,
-            '--night': `url(${base}ridge-night.webp)`,
+            '--day': `url(${base}signal-day.webp)`,
+            '--night': `url(${base}signal.webp)`,
           }"
         />
-        <section class="hero">
-          <h1>Terminals, servers, and data<br /><em>in one native window.</em></h1>
+        <div class="hero-copy">
+          <h1>Terminals, servers,<br />and data in one<br /><em>native window.</em></h1>
           <p>
             Ghostty terminals with automatic reconnects, an SSH-routed browser, SQL &amp; Redis
             clients, Docker, Kubernetes, per-workspace VPNs, and an optional AI agent — built
@@ -120,16 +116,14 @@ const faqs = [
             <i class="chip" aria-hidden="true" />
             <span class="chip">No Electron</span>
           </div>
-        </section>
-      </div>
-
+        </div>
+      </section>
       <HeroShowcase />
     </div>
 
     <!-- Why switch -->
     <section id="why" class="section section--flush">
       <div class="wrap">
-        <p class="eyebrow">Why Asura</p>
         <h2 class="section-title">One app instead of six tools and a fragile VPN.</h2>
         <p class="section-lede">
           Working on remote servers usually means gluing together a terminal, manual port forwards,
@@ -143,7 +137,6 @@ const faqs = [
               <component :is="item.icon" :size="20" aria-hidden="true" />
             </div>
             <h3>{{ item.title }}</h3>
-            <p class="why-card__before">{{ item.before }}</p>
             <p class="why-card__text">{{ item.text }}</p>
           </article>
         </div>
@@ -160,7 +153,6 @@ const faqs = [
     <!-- Real-world use cases (also ad landing entry points) -->
     <section id="use-cases" class="section section--alt">
       <div class="wrap">
-        <p class="eyebrow">Who it’s built for</p>
         <h2 class="section-title">Real-world setups you can switch to today.</h2>
         <p class="section-lede">
           Whether you manage Linux servers over SSH, run Kubernetes clusters, juggle client VPNs, or
@@ -174,13 +166,9 @@ const faqs = [
             :to="`/for/${uc.slug}`"
             class="uc-card"
           >
-            <div class="uc-card__top">
-              <span class="uc-card__aud">{{ uc.audience }}</span>
-              <ArrowUpRight :size="18" aria-hidden="true" />
-            </div>
+            <ArrowUpRight :size="18" aria-hidden="true" />
             <h3>{{ uc.label }}</h3>
             <p class="uc-card__summary">{{ uc.summary }}</p>
-            <span class="uc-card__stack">{{ uc.stack }}</span>
           </NuxtLink>
         </div>
       </div>
@@ -191,7 +179,6 @@ const faqs = [
       <div class="wrap">
         <div class="panels-head">
           <div>
-            <p class="eyebrow">Built-in panels</p>
             <h2 class="section-title">Ten native tools. One host selector.</h2>
             <p class="section-lede">
               Dock, split, and save any arrangement as a screen you can reopen in one click. Point
@@ -211,7 +198,6 @@ const faqs = [
     <section id="continuity" class="section section--alt">
       <div class="wrap split-feature split-feature--flip">
         <div class="split-feature__copy">
-          <p class="eyebrow">Session continuity</p>
           <h2 class="section-title">Close the lid.<br /><em>The build keeps running.</em></h2>
           <p class="section-lede">
             Remote terminals stay alive inside the <code>tmux</code> or GNU Screen already on your
@@ -247,7 +233,6 @@ const faqs = [
     <section id="networking" class="section">
       <div class="wrap split-feature">
         <div class="split-feature__copy">
-          <p class="eyebrow">Networking &amp; isolation</p>
           <h2 class="section-title">Two VPNs. One laptop.<br /><em>Zero conflicts.</em></h2>
           <p class="section-lede">
             Keep work, personal, staging, and client environments open at the same time — each with
@@ -311,7 +296,6 @@ const faqs = [
       <div class="wrap">
         <div class="authority__head">
           <div>
-            <p class="eyebrow">Optional AI agent</p>
             <h2 class="section-title">An agent inside your tools.<br /><em>Never behind your back.</em></h2>
           </div>
           <p class="authority__lede">
@@ -376,111 +360,110 @@ const faqs = [
 </template>
 
 <style scoped>
-.intro { position: relative; }
-
-.ridge {
-  position: absolute;
-  z-index: -1;
-  top: -84px;
-  left: 0;
-  width: 100%;
-  aspect-ratio: 2;
-  background: var(--day) center / cover no-repeat;
-  mask-image: linear-gradient(black 82%, transparent);
+.intro {
+  position: relative;
+  isolation: isolate;
+  --fog: #f3f5f5;
+  --copy: #293b46;
 }
 
-html[data-theme="dark"] .ridge {
-  background-image: var(--night);
+html[data-theme="dark"] .intro {
+  --fog: #0c1216;
+  --copy: #d1dce1;
 }
-html[data-theme="dark"] .secondary {
-  background: var(--surface);
-  border-color: var(--faint);
-}
-html[data-theme="dark"] .secondary:hover { background: var(--surface-2); }
-html[data-theme="dark"] .availability { background: #171615d9; }
 
 .hero {
-  padding: clamp(44px, 4.2vw, 88px) 16px 0;
-  text-align: center;
+  position: relative;
+  padding-block: clamp(48px, 4.6vw, 84px) 58px;
+}
+
+.city {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 -126px;
+  background: var(--day) center 12% / cover no-repeat;
+  mask-image: linear-gradient(black 73%, transparent);
+}
+
+html[data-theme="dark"] .city { background-image: var(--night); }
+
+.city::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg,
+    var(--fog) 8%,
+    color-mix(in srgb, var(--fog) 84%, transparent) 38%,
+    transparent 61%);
 }
 
 h1 {
-  font-size: clamp(38px, 5.15vw, 82px);
-  line-height: 1.01;
-  font-weight: 490;
-  letter-spacing: -0.04em;
-  margin-inline: auto;
+  font-size: clamp(46px, 5vw, 74px);
+  line-height: 1.03;
+  font-weight: 560;
+  letter-spacing: -.06em;
 }
-
-h1 em { font-weight: 410; }
 
 .hero p {
-  margin: 22px auto 0;
-  color: var(--hero-copy);
-  max-width: 660px;
-  font-size: clamp(16.5px, 1.28vw, 19px);
-  line-height: 1.54;
-  text-wrap: balance;
+  margin-top: 19px;
+  color: var(--copy);
+  width: min(46vw, 532px);
+  font-size: clamp(16px, 1.2vw, 18px);
+  line-height: 1.6;
+  text-wrap: pretty;
 }
 
-.ctas { margin-top: 28px; }
+.ctas {
+  justify-content: flex-start;
+  margin-top: 30px;
+}
 
 .secondary {
-  background: rgba(255, 250, 240, 0.82);
-  border-color: rgba(64, 50, 37, 0.34);
+  color: var(--text);
+  background: color-mix(in srgb, var(--bg) 70%, transparent);
+  border-color: color-mix(in srgb, var(--text) 42%, transparent);
+  backdrop-filter: blur(7px);
 }
 
-.secondary:hover {
-  background: #fffaf0;
-  border-color: rgba(64, 50, 37, 0.6);
-}
+.secondary:hover { border-color: var(--accent); background: var(--surface); }
 
 .availability {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  justify-content: center;
   flex-wrap: wrap;
   gap: 10px;
-  color: var(--hero-copy);
-  margin: 18px auto 0;
-  padding: 6px 15px;
-  border-radius: 999px;
-  background: rgba(252, 249, 242, 0.84);
-  backdrop-filter: blur(6px);
+  margin-top: 18px;
   font-size: 13px;
+  color: var(--copy);
 }
 
 .availability i {
   width: 3px;
   height: 3px;
-  border-radius: 50%;
-  background: currentColor;
+  background: var(--signal);
 }
 
 /* Why switch */
 .why-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  gap: 1px;
+  border: 1px solid var(--line);
+  background: var(--line);
   margin-top: 44px;
 }
 
 .why-card {
-  background: var(--surface);
-  border: 1px solid var(--line-soft);
-  border-radius: var(--radius);
+  background: var(--bg);
   padding: 28px 30px;
   display: flex;
   flex-direction: column;
   gap: 10px;
-  box-shadow: 0 12px 28px -22px rgba(45, 31, 14, 0.28);
 }
 
 .why-card__icon {
-  width: 38px;
-  height: 38px;
-  border-radius: 9px;
-  background: var(--accent-soft);
+  width: 22px;
+  height: 24px;
   color: var(--accent);
   display: grid;
   place-items: center;
@@ -492,14 +475,6 @@ h1 em { font-weight: 410; }
   letter-spacing: -0.02em;
 }
 
-.why-card__before {
-  font-family: var(--mono);
-  font-size: 12px;
-  color: var(--faint);
-  padding-bottom: 10px;
-  border-bottom: 1px solid var(--line-soft);
-}
-
 .why-card__text {
   color: var(--muted);
   font-size: 15.5px;
@@ -509,7 +484,7 @@ h1 em { font-weight: 410; }
 .engineering-strip {
   margin-top: 26px;
   padding: 16px 22px;
-  border-radius: 10px;
+  border-radius: var(--radius);
   background: var(--bg-alt);
   border: 1px solid var(--line-soft);
   color: var(--muted);
@@ -524,80 +499,42 @@ h1 em { font-weight: 410; }
 
 /* Real-world use cases */
 .uc-grid {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 18px;
+  border-bottom: 1px solid var(--line);
   margin-top: 40px;
 }
 
 .uc-card {
-  grid-column: span 2;
-  background: var(--surface);
-  border: 1px solid var(--line-soft);
-  border-radius: var(--radius);
-  padding: 24px 26px;
-  text-decoration: none;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
-}
-
-.uc-card:nth-child(4),
-.uc-card:nth-child(5) {
-  grid-column: span 3;
-}
-
-.uc-card:hover {
-  border-color: var(--accent);
-  transform: translateY(-2px);
-  box-shadow: 0 14px 30px -20px rgba(45, 31, 14, 0.35);
-}
-
-.uc-card__top {
-  display: flex;
+  display: grid;
+  grid-template-columns: 28% 1fr 22px;
+  grid-template-areas: 'title summary arrow';
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  gap: 8px 5%;
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+  text-decoration: none;
+  transition: background-color .16s ease;
 }
 
-.uc-card__top svg {
-  color: var(--faint);
-  flex: none;
-  transition: color 0.15s ease, transform 0.15s ease;
+.uc-card:hover { background: var(--accent-soft); }
+.uc-card svg {
+  grid-area: arrow;
+  color: var(--signal);
+  align-self: center;
+  transition: transform .16s ease;
 }
 
-.uc-card:hover .uc-card__top svg {
-  color: var(--accent);
-  transform: translate(2px, -2px);
-}
-
-.uc-card__aud {
-  font-family: var(--mono);
-  font-size: 11px;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
+.uc-card:hover svg { transform: translate(2px, -2px); }
 
 .uc-card h3 {
-  font-size: 22px;
-  letter-spacing: -0.02em;
+  grid-area: title;
+  font-size: 23px;
+  letter-spacing: -.025em;
 }
 
 .uc-card__summary {
+  grid-area: summary;
   color: var(--muted);
-  font-size: 14.5px;
-  line-height: 1.58;
-}
-
-.uc-card__stack {
-  margin-top: auto;
-  padding-top: 12px;
-  border-top: 1px solid var(--line-soft);
-  font-family: var(--mono);
-  font-size: 11.5px;
-  color: var(--faint);
+  font-size: 15.5px;
 }
 
 /* Panels */
@@ -660,7 +597,7 @@ h1 em { font-weight: 410; }
   padding: 4px;
   background: var(--bg-alt);
   border: 1px solid var(--line-soft);
-  border-radius: 10px;
+  border-radius: var(--radius);
   margin-bottom: 16px;
 }
 
@@ -678,7 +615,7 @@ h1 em { font-weight: 410; }
   font-size: 13.5px;
   font-weight: 550;
   padding: 8px 14px;
-  border-radius: 7px;
+  border-radius: 2px;
   transition: background 0.15s ease, color 0.15s ease;
 }
 
@@ -700,14 +637,14 @@ h1 em { font-weight: 410; }
 
 /* Dark AI section */
 .authority {
-  background: #1a1816;
-  color: #faf7f0;
-  border-top-color: #2c2824;
+  background: #0c171d;
+  color: #f1f9f7;
+  border-top-color: #273940;
 }
 
-.authority .eyebrow,
+.authority .section-title em,
 .authority .more {
-  color: #fc9b72;
+  color: #b6d7e2;
 }
 
 .authority .more:hover {
@@ -723,7 +660,7 @@ h1 em { font-weight: 410; }
 }
 
 .authority__lede {
-  color: #cfc9c0;
+  color: #c1d3d3;
   font-size: 16.5px;
   line-height: 1.6;
 }
@@ -740,14 +677,14 @@ h1 em { font-weight: 410; }
 }
 
 .authority__shot {
-  border-color: #3a3530;
+  border-color: #3d5858;
   box-shadow: 0 28px 60px -24px rgba(0, 0, 0, 0.7);
 }
 
 .authority__figure figcaption {
   margin-top: 14px;
   font-size: 14px;
-  color: #b4ada3;
+  color: #9fb6b5;
 }
 
 .authority__rows > * {
@@ -760,16 +697,16 @@ h1 em { font-weight: 410; }
   gap: 10px;
   font-size: 19px;
   margin-bottom: 8px;
-  color: #faf7f0;
+  color: #f1f9f7;
 }
 
 .authority__rows h3 svg {
-  color: #fc9b72;
+  color: #b6d7e2;
   flex: none;
 }
 
 .authority__rows p {
-  color: #cfc9c0;
+  color: #c1d3d3;
   font-size: 15px;
   line-height: 1.6;
 }
@@ -777,24 +714,28 @@ h1 em { font-weight: 410; }
 .authority__rows code {
   background: rgba(255, 255, 255, 0.1);
   border-color: rgba(255, 255, 255, 0.14);
-  color: #faf7f0;
+  color: #f1f9f7;
 }
 
 .authority__cta {
   padding-top: 22px;
 }
 
-@media (min-width: 1800px) {
-  .ridge { top: calc(751px - 49vw); }
+@media (min-width: 1700px) {
+  .city { background-position: center 14%; }
 }
 
 @media (max-width: 1100px) {
-  .landscape { isolation: isolate; background: linear-gradient(var(--sky), var(--bg) 75%); }
-  .ridge { top: 16px; mask-image: linear-gradient(transparent, black 14% 80%, transparent); }
+  .city { background-position: 70% 10%; }
+  .city::before {
+    background: linear-gradient(90deg, var(--fog) 4%, color-mix(in srgb, var(--fog) 83%, transparent) 42%, transparent 62%);
+  }
+  .availability .chip { display: none; }
+  .hero p { width: 48vw; }
 }
 
 @media (max-width: 960px) {
-  .why-grid,
+  .why-grid { grid-template-columns: 1fr; }
   .split-feature,
   .split-feature--flip,
   .authority__head,
@@ -808,31 +749,41 @@ h1 em { font-weight: 410; }
     order: initial;
   }
 
-  .uc-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .uc-card,
-  .uc-card:nth-child(4),
-  .uc-card:nth-child(5) {
-    grid-column: span 1;
+  .uc-card {
+    grid-template-columns: 1fr 22px;
+    grid-template-areas: 'title arrow' 'summary summary';
   }
 }
 
 @media (max-width: 820px) {
-  .ridge { top: auto; bottom: -26vw; }
-  .hero { padding-top: 38px; }
-  h1 { font-size: clamp(34px, 9.6vw, 64px); text-wrap: balance; }
-  .hero p { width: 92%; font-size: 16px; }
   .why-card { padding: 22px; }
+  .city { background-position: 68% center; }
+  .city::before {
+    background: linear-gradient(90deg, var(--fog) 5%, color-mix(in srgb, var(--fog) 80%, transparent) 51%, transparent 70%);
+  }
+  .hero p { width: min(54vw, 420px); }
+  h1 { font-size: 5.8vw; }
+  .ctas { gap: 9px; }
+  .ctas :deep(.btn) { font-size: 14px; padding-inline: 12px; }
 }
 
-@media (max-width: 600px) {
-  .ridge { top: auto; bottom: -40vw; }
-  .hero { padding-top: 30px; }
-  .hero p { width: 100%; margin-top: 14px; }
-  .ctas { margin-top: 20px; gap: 8px; }
-  .chip { display: none; }
-  .ctas :deep(.btn) { font-size: 14px; }
+@media (max-width: 700px) {
+  .hero { padding-block: min(47vw, 258px) 36px; }
+  .city {
+    height: min(72vw, 400px);
+    background-position: 91% center;
+    mask-image: linear-gradient(black 40%, transparent 81%);
+  }
+  .city::before { display: none; }
+  h1 { font-size: clamp(30px, 10vw, 58px); }
+  .hero p { width: 100%; margin-top: 15px; }
+  .ctas { margin-top: 22px; }
+  .availability { font-size: clamp(10px, 3vw, 12px); gap: 7px; }
+}
+
+@media (max-width: 470px) {
+  .ctas :deep(.dl) { width: 100%; }
+  .ctas :deep(.dl__main), .ctas :deep(.dl__choose), .secondary { flex: 1; justify-content: center; }
+  .availability { justify-content: center; }
 }
 </style>

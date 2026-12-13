@@ -22,7 +22,6 @@ const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
     <section class="uc-hero">
       <div class="wrap">
         <div class="uc-hero__head">
-          <p class="eyebrow">{{ useCase.hero.eyebrow }}</p>
           <h1>
             {{ useCase.hero.headline }}<br />
             <em>{{ useCase.hero.emphasis }}</em>
@@ -51,7 +50,6 @@ const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
     <!-- Before vs With Asura -->
     <section class="section section--alt">
       <div class="wrap">
-        <p class="eyebrow">Why switch</p>
         <h2 class="section-title">What changes on day one.</h2>
         <div class="compare-grid">
           <article v-for="(pair, i) in useCase.comparisons" :key="i" class="compare-card">
@@ -77,7 +75,6 @@ const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
     >
       <div :class="['wrap', 'example', { 'example--flip': idx % 2 === 1 }]">
         <div class="example__copy">
-          <p class="eyebrow">{{ example.tag }}</p>
           <h2 class="section-title example__title">{{ example.title }}</h2>
           <p class="section-lede">{{ example.scenario }}</p>
           <ul class="example__points">
@@ -101,7 +98,6 @@ const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
     <!-- Explore other use cases -->
     <section class="section section--alt">
       <div class="wrap">
-        <p class="eyebrow">More ways engineers use Asura</p>
         <h2 class="section-title">Explore other use cases.</h2>
         <div class="other-grid">
           <NuxtLink
@@ -110,7 +106,6 @@ const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
             :to="`/for/${item.slug}`"
             class="other-card"
           >
-            <span class="other-card__aud">{{ item.audience }}</span>
             <h3>{{ item.label }}</h3>
             <p>{{ item.summary }}</p>
             <span class="other-card__go">See examples <ArrowRight :size="15" aria-hidden="true" /></span>
@@ -131,14 +126,10 @@ const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
 }
 
 .uc-hero h1 {
-  font-size: clamp(42px, 5.4vw, 82px);
+  font-size: clamp(36px, 5vw, 72px);
   line-height: 1;
-  font-weight: 490;
+  font-weight: 600;
   letter-spacing: -0.04em;
-}
-
-.uc-hero h1 em {
-  font-weight: 410;
 }
 
 .uc-hero__ctas {
@@ -274,14 +265,6 @@ const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
 .other-card:hover {
   border-color: var(--accent);
   transform: translateY(-2px);
-}
-
-.other-card__aud {
-  font-family: var(--mono);
-  font-size: 11.5px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--accent);
 }
 
 .other-card h3 {

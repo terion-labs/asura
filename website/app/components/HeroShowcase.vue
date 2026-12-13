@@ -7,27 +7,12 @@
 </template>
 
 <style scoped>
-.showcase {
-  margin-top: 42px;
-}
-
 .showcase__frame {
-  border-radius: 15px;
-  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 7px;
   background: #141416;
-  border: 1px solid #302d29;
-  box-shadow:
-    0 26px 64px -18px rgba(34, 21, 6, 0.44),
-    0 0 0 5px rgba(255, 252, 245, 0.42),
-    0 0 0 6px rgba(57, 40, 24, 0.16);
+  box-shadow: 0 24px 72px -30px #04102199;
 }
 
-html[data-theme="dark"] .showcase__frame {
-  border-color: #56514b;
-  box-shadow: 0 26px 64px -18px #000a, 0 0 0 5px #14141490, 0 0 0 6px #fff2;
-}
-
-@media (max-width: 1100px) {
-  .showcase { margin-top: 32px; }
-}
+.showcase__frame :deep(.film) { overflow: hidden; border-radius: 6px; }
 </style>
