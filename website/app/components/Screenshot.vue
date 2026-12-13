@@ -40,7 +40,7 @@ async function toggleZoom(event?: MouseEvent) {
     <button
       ref="trigger"
       type="button"
-      class="trigger"
+      class="trigger window-frame"
       aria-haspopup="dialog"
       :aria-label="`Enlarge screenshot of ${alt}`"
       @click="openPreview"
@@ -80,12 +80,15 @@ async function toggleZoom(event?: MouseEvent) {
 </template>
 
 <style scoped>
+.shot { width: 100%; container-type: inline-size; }
+
 .trigger {
   display: block;
-  width: 100%;
+  /* Reserve the image area during swaps, excluding the frame on both axes. */
+  box-sizing: content-box;
+  width: calc(100% - 2px);
+  aspect-ratio: 8 / 5;
   padding: 0;
-  border: 0;
-  background: transparent;
   cursor: zoom-in;
 }
 
@@ -111,7 +114,7 @@ async function toggleZoom(event?: MouseEvent) {
 }
 
 .preview::backdrop {
-  background: rgb(10 9 8 / 88%);
+  background: rgb(10 10 10 / 88%);
   backdrop-filter: blur(10px);
 }
 
@@ -150,7 +153,6 @@ async function toggleZoom(event?: MouseEvent) {
   width: auto;
   height: auto;
   max-height: 100%;
-  border-radius: 10px;
   cursor: zoom-in;
 }
 

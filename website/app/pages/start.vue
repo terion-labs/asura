@@ -176,6 +176,11 @@ const troubleshooting = [
   overflow-x: auto;
 }
 
+html[data-theme="dark"] .code-block {
+  background: var(--bg);
+  color: var(--text);
+}
+
 .code-block code {
   background: transparent;
   border: 0;

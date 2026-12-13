@@ -21,7 +21,7 @@ useHead({
       document.documentElement.dataset.theme = theme;
     })()`,
   }],
-  meta: [{ name: 'theme-color', content: () => dark.value ? '#0e1215' : '#f7f8f8' }],
+  meta: [{ name: 'theme-color', content: () => dark.value ? '#131313' : '#f7f8f8' }],
 })
 
 function applyTheme(isDark: boolean) {
