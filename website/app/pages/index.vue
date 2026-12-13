@@ -19,8 +19,6 @@ useSitePage(
   'A fast, native desktop workspace combining Ghostty terminals, an SSH-routed browser, automatic tmux/Screen continuity, SQL & Redis clients, Docker, Kubernetes, per-workspace VPNs, and an optional AI agent. Nothing to install on your servers.',
 )
 
-const base = useRuntimeConfig().app.baseURL
-
 const advantages = [
   {
     icon: Terminal,
@@ -86,14 +84,6 @@ const faqs = [
   <main>
     <div class="intro">
       <section class="wrap hero">
-        <div
-          class="city"
-          aria-hidden="true"
-          :style="{
-            '--day': `url(${base}signal-day.webp)`,
-            '--night': `url(${base}signal.webp)`,
-          }"
-        />
         <div class="hero-copy">
           <h1>Terminals, servers, and data<br /> in one native window.</h1>
           <p>
@@ -368,23 +358,21 @@ const faqs = [
   text-align: center;
 }
 
-.city {
-  position: absolute;
-  z-index: -1;
-  inset: 0 0 -200px;
-  background: var(--day) 65% center / cover no-repeat;
-  filter: saturate(.52);
-  opacity: .46;
-  mask-image: linear-gradient(transparent, #0005 32%, black 70%, transparent);
-}
-
-html[data-theme="dark"] .city { background-image: var(--night); filter: saturate(.18); }
-
-.city::before {
+.hero::before {
   content: '';
   position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse 52% 76% at 50% 34%, var(--bg) 10%, transparent 90%);
+  z-index: -1;
+  inset: 0 0 -160px;
+  background: url('../assets/images/signal-light.webp') center / 100% 100% no-repeat;
+  mask-image:
+    linear-gradient(black 62%, transparent),
+    radial-gradient(ellipse 48% 105% at 50% 38%, transparent 47%, black 84%);
+  mask-composite: intersect;
+  pointer-events: none;
+}
+
+html[data-theme="dark"] .hero::before {
+  background-image: url('../assets/images/signal-dark.webp');
 }
 
 h1 {
@@ -710,7 +698,23 @@ html:not([data-theme="dark"]) .authority {
   padding-top: 22px;
 }
 
+@media (max-width: 1200px) {
+  .hero::before {
+    mask-image:
+      linear-gradient(black 62%, transparent),
+      radial-gradient(ellipse 56% 110% at 50% 38%, transparent 53%, black 84%);
+  }
+}
+
 @media (max-width: 960px) {
+  .hero::before {
+    bottom: -90px;
+    background-size: cover;
+    background-position: 66% center;
+    mask-image:
+      linear-gradient(black 60%, transparent),
+      radial-gradient(ellipse 60% 115% at 50% 44%, transparent 64%, black 87%);
+  }
   .why-grid { grid-template-columns: 1fr; }
   .split-feature,
   .split-feature--flip,
@@ -739,11 +743,17 @@ html:not([data-theme="dark"]) .authority {
 }
 
 @media (max-width: 620px) {
+  .hero::before {
+    bottom: auto;
+    height: 224px;
+    background-position: right top;
+    mask-image:
+      linear-gradient(black 5%, transparent 95%),
+      radial-gradient(ellipse 62% 73% at 50% 52%, transparent 59%, black 92%);
+  }
   .hero p { margin-top: 16px; }
   .ctas { margin-top: 22px; }
   .availability { font-size: clamp(10px, 3vw, 12px); gap: 7px; }
-  .city { background-position: 70% center; }
-  .city::before { background: linear-gradient(var(--bg), transparent 76%); }
 }
 
 @media (max-width: 500px) {

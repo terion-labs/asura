@@ -29,8 +29,8 @@ files to `.output/public`.
   `app/content/facts.ts` lists assets, providers, databases and routes.
   Keep it in sync with the registries named in its comments.
 
-The Signal design uses `public/signal.webp` at night and `public/signal-day.webp`
-in light mode. The social preview is `public/share.png`. Oxanium, DM Sans,
+The Signal hero uses theme-specific WebP artwork in `app/assets/images/`.
+The social preview is `public/share.png`. Oxanium, DM Sans,
 and IBM Plex Mono are bundled through Fontsource. The prior landscape design
 is preserved on `codex/asura-website` at `6f46da75`.
 
@@ -39,6 +39,20 @@ is preserved on `codex/asura-website` at `6f46da75`.
 ```sh
 pnpm install
 pnpm dev
+```
+
+## Compare hero artwork
+
+Signal is the default. Prism uses the same page with a more geometric pair
+of backgrounds and a matching social image. Run these commands from `website/`
+to preview Prism separately without changing the default build.
+
+```sh
+preview=$(mktemp -d)
+cp -R app public package.json pnpm-lock.yaml nuxt.config.ts "$preview/"
+cp variants/prism/*.webp "$preview/app/assets/images/"
+cp variants/prism/share.png "$preview/public/"
+(cd "$preview" && pnpm install --frozen-lockfile && pnpm dev --port 4383)
 ```
 
 ## Build
