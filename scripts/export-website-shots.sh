@@ -35,7 +35,7 @@ site_routes=(
     workspace-process-monitor
     workspace-statistics
     settings-workspaces
-    settings-networking
+    settings-workspace-editor-networking
     settings-workspace-editor-isolated
     overlay-command-palette
     overlay-new-panel

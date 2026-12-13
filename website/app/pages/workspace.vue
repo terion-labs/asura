@@ -7,8 +7,6 @@ useSitePage(
   'Explore Asura’s 10 native panels, automatic tmux/Screen session continuity, saved workspace layouts, per-workspace VPNs, persistent Linux VM isolation, encryption at rest, and supported databases and protocols.',
 )
 
-const base = useRuntimeConfig().app.baseURL
-
 const boundaries = [
   {
     title: 'Per-panel SSH tunnel',
@@ -18,8 +16,8 @@ const boundaries = [
   },
   {
     title: 'Per-workspace VPN or proxy',
-    shot: 'settings-networking',
-    alt: 'Networking settings with WireGuard, Tailscale, AnyConnect, OpenVPN, and proxy routes',
+    shot: 'settings-workspace-editor-networking',
+    alt: 'Network settings for the Field workspace with Corporate AnyConnect selected, the kill switch on, and a workspace-only VPN route',
     text: 'Assign WireGuard, OpenVPN, Cisco AnyConnect, Tailscale, or a proxy to a workspace. Traffic runs in userspace without changing your host routing table, backed by a kill switch.',
   },
   {
@@ -103,35 +101,17 @@ const boundaries = [
         </div>
         <div class="workspace-shots">
           <figure class="workspace-shot">
-            <a
-              class="shot"
-              :href="`${base}shots/overlay-command-palette.webp`"
-              target="_blank"
-              rel="noopener"
-            >
-              <img
-                :src="`${base}shots/overlay-command-palette.webp`"
-                width="1760"
-                height="1100"
-                alt="Asura command palette searching commands, connections, saved screens, workspaces, and sessions"
-              />
-            </a>
+            <Screenshot
+              file="overlay-command-palette.webp"
+              alt="Asura command palette searching commands, connections, saved screens, workspaces, and sessions"
+            />
             <figcaption>Command palette reaching every panel, SSH connection, saved screen, and recent session.</figcaption>
           </figure>
           <figure class="workspace-shot">
-            <a
-              class="shot"
-              :href="`${base}shots/settings-workspaces.webp`"
-              target="_blank"
-              rel="noopener"
-            >
-              <img
-                :src="`${base}shots/settings-workspaces.webp`"
-                width="1760"
-                height="1100"
-                alt="Asura Workspaces and Screens settings showing named workspaces and saved multi-panel layouts"
-              />
-            </a>
+            <Screenshot
+              file="settings-workspaces.webp"
+              alt="Asura Workspaces and Screens settings showing named workspaces and saved multi-panel layouts"
+            />
             <figcaption>Restore sessions on start, color-coded workspaces, and saved multi-panel screens.</figcaption>
           </figure>
         </div>
@@ -148,19 +128,10 @@ const boundaries = [
         </p>
         <div class="boundaries">
           <article v-for="item in boundaries" :key="item.shot">
-            <a
-              class="shot"
-              :href="`${base}shots/${item.shot}.webp`"
-              target="_blank"
-              rel="noopener"
-            >
-              <img
-                :src="`${base}shots/${item.shot}.webp`"
-                width="1760"
-                height="1100"
-                :alt="item.alt"
-              />
-            </a>
+            <Screenshot
+              :file="`${item.shot}.webp`"
+              :alt="item.alt"
+            />
             <h3>{{ item.title }}</h3>
             <p>{{ item.text }}</p>
           </article>
@@ -275,7 +246,6 @@ const boundaries = [
   margin-top: 40px;
 }
 
-.shot { display: block; cursor: zoom-in; }
 .boundaries h3 { font-size: 21px; margin: 22px 0 8px; }
 .boundaries p { color: var(--muted); font-size: 15px; }
 

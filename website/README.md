@@ -64,7 +64,7 @@ command regenerates all of them, or the routes named as arguments:
 
 ```sh
 ./scripts/export-website-shots.sh
-./scripts/export-website-shots.sh workspace-agent settings-networking
+./scripts/export-website-shots.sh workspace-agent settings-workspace-editor-networking
 ```
 
 It needs `cwebp` (`brew install webp`) and SF Pro Text on the Mac; see

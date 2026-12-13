@@ -13,7 +13,6 @@ if (!useCase) {
 
 useSitePage(useCase.pageTitle, useCase.description)
 
-const base = useRuntimeConfig().app.baseURL
 const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
 </script>
 
@@ -40,21 +39,12 @@ const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
           </p>
         </div>
 
-        <a
-          class="shot uc-hero__shot"
-          :href="`${base}shots/${useCase.hero.shot}`"
-          target="_blank"
-          rel="noopener"
-          :aria-label="`Open full-size screenshot: ${useCase.label}`"
-        >
-          <img
-            :src="`${base}shots/${useCase.hero.shot}`"
-            :alt="useCase.hero.alt"
-            width="1760"
-            height="1100"
-            fetchpriority="high"
-          />
-        </a>
+        <Screenshot
+          class="uc-hero__shot"
+          :file="useCase.hero.shot"
+          :alt="useCase.hero.alt"
+          priority
+        />
       </div>
     </section>
 
@@ -93,19 +83,11 @@ const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
             <li v-for="point in example.points" :key="point">{{ point }}</li>
           </ul>
         </div>
-        <a
-          class="shot example__shot"
-          :href="`${base}shots/${example.shot}`"
-          target="_blank"
-          rel="noopener"
-        >
-          <img
-            :src="`${base}shots/${example.shot}`"
-            :alt="example.alt"
-            width="1760"
-            height="1100"
-          />
-        </a>
+        <Screenshot
+          class="example__shot"
+          :file="example.shot"
+          :alt="example.alt"
+        />
       </div>
     </section>
 
@@ -170,9 +152,7 @@ const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
 }
 
 .uc-hero__shot {
-  display: block;
   margin-top: 44px;
-  cursor: zoom-in;
 }
 
 /* Before / After */
@@ -266,11 +246,6 @@ const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
   line-height: 1.55;
   padding-left: 16px;
   border-left: 2px solid var(--line);
-}
-
-.example__shot {
-  display: block;
-  cursor: zoom-in;
 }
 
 /* Other use cases */

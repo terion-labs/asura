@@ -202,16 +202,14 @@ code {
 
 /* shots */
 .shot {
+  width: 100%;
+  aspect-ratio: 8 / 5;
   border: 1px solid var(--line);
   border-radius: 12px;
   overflow: hidden;
   background: #0e0e10;
   box-shadow: 0 24px 60px -30px rgba(33, 27, 20, 0.38);
 }
-
-.shot img { width: 100%; height: auto; }
-
-
 
 @media (max-width: 900px) {
   .section { padding-block: 72px; }

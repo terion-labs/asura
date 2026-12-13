@@ -1,6 +1,5 @@
 <script setup lang="ts">
 const props = defineProps<{ initial?: string }>()
-const base = useRuntimeConfig().app.baseURL
 
 // Fluent System Icons (20/regular), the same set the app's panel launcher uses.
 const icons: Record<string, string> = {
@@ -128,17 +127,10 @@ const active = ref(panels.find(p => p.id === props.initial) ?? panels[0]!)
     <Transition name="swap" mode="out-in">
       <p :key="active.id" class="tour__text">{{ active.text }}</p>
     </Transition>
-    <a class="shot tour__shot" :href="`${base}shots/${active.shot}`" :aria-label="`Enlarge ${active.label} screenshot`">
-      <Transition name="shotswap" mode="out-in">
-        <img
-          :key="active.id"
-          :src="`${base}shots/${active.shot}`"
-          :alt="active.alt"
-          width="1760"
-          height="1100"
-        />
-      </Transition>
-    </a>
+    <Screenshot
+      :file="active.shot"
+      :alt="active.alt"
+    />
   </div>
 </template>
 
@@ -189,14 +181,6 @@ const active = ref(panels.find(p => p.id === props.initial) ?? panels[0]!)
   margin-bottom: 24px;
 }
 
-.tour__shot { display: block; cursor: zoom-in; aspect-ratio: 8 / 5; }
-
-.tour__shot img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
 /* tab switch transitions */
 .swap-enter-active {
   transition: opacity 0.28s ease, transform 0.28s ease;
@@ -212,19 +196,4 @@ const active = ref(panels.find(p => p.id === props.initial) ?? panels[0]!)
 }
 
 .swap-leave-to { opacity: 0; }
-
-.shotswap-enter-active {
-  transition: opacity 0.35s ease, transform 0.35s ease;
-}
-
-.shotswap-leave-active {
-  transition: opacity 0.15s ease;
-}
-
-.shotswap-enter-from {
-  opacity: 0;
-  transform: scale(1.012);
-}
-
-.shotswap-leave-to { opacity: 0; }
 </style>

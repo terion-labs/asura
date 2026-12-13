@@ -51,9 +51,9 @@ const advantages = [
 const isolationTab = ref<'network' | 'vm'>('network')
 const isolationShots = {
   network: {
-    shot: 'settings-networking.webp',
-    alt: 'Asura Networking settings with WireGuard, Tailscale, Cisco AnyConnect, OpenVPN, and proxy routes plus kill switch',
-    caption: 'Userspace tunnels per workspace with a kill switch — your other apps stay on your host network.',
+    shot: 'settings-workspace-editor-networking.webp',
+    alt: 'Network settings for the Field workspace with Corporate AnyConnect selected, the kill switch on, and a workspace-only VPN route',
+    caption: 'Field uses Corporate AnyConnect. If the tunnel drops, the kill switch blocks routed traffic in this workspace.',
   },
   vm: {
     shot: 'settings-workspace-editor-isolated.webp',
@@ -297,19 +297,10 @@ const faqs = [
             </button>
           </div>
 
-          <a
-            class="shot split-feature__shot"
-            :href="`${base}shots/${isolationShots[isolationTab].shot}`"
-            target="_blank"
-            rel="noopener"
-          >
-            <img
-              :src="`${base}shots/${isolationShots[isolationTab].shot}`"
-              :alt="isolationShots[isolationTab].alt"
-              width="1760"
-              height="1100"
-            />
-          </a>
+          <Screenshot
+            :file="isolationShots[isolationTab].shot"
+            :alt="isolationShots[isolationTab].alt"
+          />
           <p class="split-feature__caption">{{ isolationShots[isolationTab].caption }}</p>
         </div>
       </div>
@@ -332,19 +323,11 @@ const faqs = [
 
         <div class="authority__grid">
           <figure class="authority__figure">
-            <a
-              class="shot authority__shot"
-              :href="`${base}shots/workspace-kubernetes-agent.webp`"
-              target="_blank"
-              rel="noopener"
-            >
-              <img
-                :src="`${base}shots/workspace-kubernetes-agent.webp`"
-                alt="Asura Kubernetes panel next to the AI Agent proposing a deployment scale from 2 to 3 replicas with Deny and Approve Once buttons"
-                width="1760"
-                height="1100"
-              />
-            </a>
+            <Screenshot
+              class="authority__shot"
+              file="workspace-kubernetes-agent.webp"
+              alt="Asura Kubernetes panel next to the AI Agent proposing a deployment scale from 2 to 3 replicas with Deny and Approve Once buttons"
+            />
             <figcaption>
               Real approval card in Ask mode: the exact target and diff wait for your click, and
               secrets stay hidden from the model by default.
@@ -709,11 +692,6 @@ h1 em { font-weight: 410; }
   box-shadow: 0 1px 3px rgba(32, 30, 27, 0.12);
 }
 
-.split-feature__shot {
-  display: block;
-  cursor: zoom-in;
-}
-
 .split-feature__caption {
   margin-top: 12px;
   font-size: 14px;
@@ -762,8 +740,6 @@ h1 em { font-weight: 410; }
 }
 
 .authority__shot {
-  display: block;
-  cursor: zoom-in;
   border-color: #3a3530;
   box-shadow: 0 28px 60px -24px rgba(0, 0, 0, 0.7);
 }

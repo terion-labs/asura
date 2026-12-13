@@ -231,8 +231,8 @@ export const useCases: UseCase[] = [
       headline: 'Two client VPNs. One laptop.',
       emphasis: 'Zero cross-contamination.',
       lede: 'Stop disconnecting from Client A’s VPN just to check a ticket for Client B — or watching your corporate VPN break personal calls and browsers. Give each client its own workspace, userspace tunnel, and browser profile.',
-      shot: 'settings-networking.webp',
-      alt: 'Asura Networking settings listing WireGuard, Tailscale, Cisco AnyConnect, OpenVPN, and SOCKS5 proxy routes with a kill switch',
+      shot: 'settings-workspace-editor-networking.webp',
+      alt: 'Network settings for the Field workspace with Corporate AnyConnect selected, the kill switch on, and a workspace-only VPN route',
     },
     comparisons: [
       {

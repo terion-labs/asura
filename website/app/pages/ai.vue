@@ -7,8 +7,6 @@ useSitePage(
   'Learn how Asura’s optional in-process AI agent works inside your terminals, SSH-routed browser, databases, and Kubernetes clusters with explicit approvals, instant keyboard takeover, and Keychain secret protection.',
 )
 
-const base = useRuntimeConfig().app.baseURL
-
 const permissions = [
   {
     level: 'Off',
@@ -96,19 +94,10 @@ const permissions = [
           </div>
 
           <figure>
-            <a
-              class="shot"
-              :href="`${base}shots/workspace-kubernetes-agent.webp`"
-              target="_blank"
-              rel="noopener"
-            >
-              <img
-                :src="`${base}shots/workspace-kubernetes-agent.webp`"
-                width="1760"
-                height="1100"
-                alt="Asura asking for explicit approval to scale deployment/api from 2 to 3 replicas, with Deny and Approve Once buttons and raw secret redaction enabled"
-              />
-            </a>
+            <Screenshot
+              file="workspace-kubernetes-agent.webp"
+              alt="Asura asking for explicit approval to scale deployment/api from 2 to 3 replicas, with Deny and Approve Once buttons and raw secret redaction enabled"
+            />
             <figcaption>
               Ask-mode approval for a Kubernetes mutation: exact cluster, namespace, and diff are
               shown before execution, with secret redaction active at the bottom right.
@@ -212,7 +201,6 @@ const permissions = [
 }
 
 figure { margin: 0; }
-.shot { display: block; cursor: zoom-in; }
 figcaption { font-size: 14px; color: var(--faint); margin-top: 14px; }
 
 .perm-grid {
