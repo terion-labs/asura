@@ -11,14 +11,16 @@ const visible = ref(false)
 const zoomed = ref(false)
 
 async function openPreview() {
+  zoomed.value = false
   visible.value = true
   await nextTick()
   dialog.value?.showModal()
 }
 
 function closePreview() {
+  // The browser may deliver a previous close event after a quick reopen.
+  if (dialog.value?.open) return
   visible.value = false
-  zoomed.value = false
   trigger.value?.focus({ preventScroll: true })
 }
 
