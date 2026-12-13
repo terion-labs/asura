@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Cable, Database, Globe, Layers, Maximize2, SquareTerminal } from '@lucide/vue'
+import { Cable, Database, Globe, Layers, Maximize2, Play, SquareTerminal } from '@lucide/vue'
 
 const base = useRuntimeConfig().app.baseURL
 
@@ -51,14 +51,16 @@ const views = [
   },
 ] as const
 
-const activeIndex = ref(0)
+const activeIndex = ref(-1)
 const active = computed(() => views[activeIndex.value]!)
 </script>
 
 <template>
   <section id="showcase" class="showcase" aria-label="Asura desktop app preview">
     <div class="showcase__frame">
+      <WorkflowFilm v-if="activeIndex === -1" />
       <a
+        v-else
         class="showcase__media"
         :href="`${base}shots/${active.shot}`"
         target="_blank"
@@ -72,7 +74,7 @@ const active = computed(() => views[activeIndex.value]!)
             :alt="active.alt"
             width="1760"
             height="1100"
-            :fetchpriority="activeIndex === 0 ? 'high' : 'auto'"
+            fetchpriority="high"
           />
         </Transition>
       </a>
@@ -80,6 +82,15 @@ const active = computed(() => views[activeIndex.value]!)
 
     <div class="showcase__bar">
       <div class="showcase__tabs" role="tablist" aria-label="App views">
+        <button
+          type="button"
+          role="tab"
+          :aria-selected="activeIndex === -1"
+          :class="['showcase__tab', { 'showcase__tab--on': activeIndex === -1 }]"
+          @click="activeIndex = -1"
+        >
+          <Play :size="14" aria-hidden="true" /> In motion
+        </button>
         <button
           v-for="(view, i) in views"
           :key="view.id"
@@ -95,7 +106,7 @@ const active = computed(() => views[activeIndex.value]!)
         </button>
       </div>
 
-      <div class="showcase__meta" aria-live="polite">
+      <div v-if="activeIndex !== -1" class="showcase__meta" aria-live="polite">
         <p>{{ active.caption }}</p>
         <a
           class="showcase__zoom"
@@ -230,7 +241,7 @@ const active = computed(() => views[activeIndex.value]!)
   opacity: 0;
 }
 
-@media (max-width: 820px) {
+@media (max-width: 1100px) {
   .showcase {
     width: 94%;
     margin-top: 32px;
