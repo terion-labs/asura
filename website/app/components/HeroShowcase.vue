@@ -1,5 +1,5 @@
 <template>
-  <section id="showcase" class="showcase" aria-label="Asura desktop app preview">
+  <section id="showcase" class="wrap showcase" aria-label="Asura desktop app preview">
     <div class="showcase__frame">
       <WorkflowFilm />
     </div>
@@ -8,8 +8,7 @@
 
 <style scoped>
 .showcase {
-  width: min(92%, 1140px);
-  margin: 42px auto 0;
+  margin-top: 42px;
 }
 
 .showcase__frame {
@@ -29,6 +28,6 @@ html[data-theme="dark"] .showcase__frame {
 }
 
 @media (max-width: 1100px) {
-  .showcase { width: 94%; margin-top: 32px; }
+  .showcase { margin-top: 32px; }
 }
 </style>

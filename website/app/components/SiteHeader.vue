@@ -130,7 +130,7 @@ onBeforeUnmount(() => {
 .header { position: relative; z-index: 30; }
 nav > a.router-link-active { color: var(--accent); }
 .bar, nav, a, summary { display: flex; align-items: center; }
-.bar { max-width: 1296px; height: 84px; gap: 28px; font-size: 14px; font-weight: 550; }
+.bar { height: 84px; gap: 28px; font-size: 14px; font-weight: 550; }
 a { gap: 5px; text-decoration: none; }
 .brand { font-size: 26px; font-weight: 750; letter-spacing: -.055em; gap: 9px; }
 .brand svg { width: 34px; color: #ed4d14; }
@@ -193,18 +193,18 @@ html[data-theme="dark"] .theme .sun { display: block; }
 .btn { padding: 8px 18px; font-size: 14px; }
 .toggle { display: none; background: none; border: 0; padding: 6px; }
 @media (max-width: 1000px) {
-  .bar { height: 70px; gap: 14px; padding-inline: 18px; }
+  .bar { height: 70px; gap: 14px; }
   .brand { margin-right: auto; font-size: 23px; }
   .brand svg { width: 29px; }
   .toggle { display: flex; order: 1; }
   .github span, nav { display: none; }
   .btn { padding: 7px 13px; font-size: 13px; }
-  nav.open { display: block; left: 4%; width: 92%; top: 94%; }
+  nav.open { display: block; inset-inline: var(--gutter); width: auto; top: 94%; }
   nav > a, summary { padding: 10px 15px; }
   .links { width: auto; position: static; box-shadow: none; border: none; padding: 0 10px 6px; }
 }
 @media (max-width: 460px) {
-  .bar { gap: 8px; padding-inline: 12px; }
+  .bar { gap: 8px; }
   .github { display: none; }
   .brand { gap: 6px; }
   .btn { padding-inline: 10px; }

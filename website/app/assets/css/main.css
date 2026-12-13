@@ -41,7 +41,8 @@
   --sans: 'DM Sans', sans-serif;
   --serif: 'Newsreader', Georgia, serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
-  --wrap: 1180px;
+  --content-width: 1140px;
+  --gutter: clamp(16px, 4vw, 24px);
   --radius: 12px;
 }
 
@@ -133,10 +134,8 @@ code {
 
 /* layout */
 .wrap {
-  width: 100%;
-  max-width: var(--wrap);
-  margin-inline: auto;
-  padding-inline: 24px;
+  /* Keep the content centered while section backgrounds and borders span the page. */
+  padding-inline: max(var(--gutter), (100% - var(--content-width)) / 2);
 }
 
 .section { padding-block: 104px; border-top: 1px solid var(--line-soft); }
