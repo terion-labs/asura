@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Ματαίωση συγχώνευσης;} Rebase {Ματαίωση rebase;} CherryPick {Ματαίωση cherry-pick;} Revert {Ματαίωση revert;} Bisect {Ματαίωση bisect;} other {Ματαίωση λειτουργίας;}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Δεν υποστηρίζεται εδώ} GitUnavailable {Το Git δεν είναι διαθέσιμο} NotARepository {Δεν είναι αποθετήριο Git} CommandFailed {Το Git ανέφερε σφάλμα} InvalidResponse {Μη αναγνώσιμη έξοδος Git} ConnectionFailed {Αδυναμία σύνδεσης} TimedOut {Λήξη χρονικού ορίου} Cancelled {Ακυρώθηκε} OwnershipUntrusted {Ο κάτοχος του αποθετηρίου δεν είναι αξιόπιστος} CredentialStorageFailed {Τα διαπιστευτήρια δεν αποθηκεύτηκαν} AuthenticationRequired {Απαιτείται σύνδεση} other {Αποτυχία}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>Δεν υπάρχουν ακόμη λειτουργίες σε αυτόν τον πίνακα.</value>
@@ -1044,7 +1044,7 @@
     <value>Όνομα / έκδοση</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Ολοκλήρωση Git Flow · Feature {name} · {completed}/{total} βήματα ολοκληρώθηκαν} Release {Ολοκλήρωση Git Flow · Release {name} · {completed}/{total} βήματα ολοκληρώθηκαν} Hotfix {Ολοκλήρωση Git Flow · Hotfix {name} · {completed}/{total} βήματα ολοκληρώθηκαν} other {Ολοκλήρωση Git Flow · {identifier} {name} · {completed}/{total} βήματα ολοκληρώθηκαν}}</value>
+    <value>{kind, select, Feature {Ολοκλήρωση Git Flow · feature «{name}» · {completed}/{total} βήματα ολοκληρώθηκαν} Release {Ολοκλήρωση Git Flow · release «{name}» · {completed}/{total} βήματα ολοκληρώθηκαν} Hotfix {Ολοκλήρωση Git Flow · hotfix «{name}» · {completed}/{total} βήματα ολοκληρώθηκαν} other {Ολοκλήρωση Git Flow · κλάδος «{name}» · {completed}/{total} βήματα ολοκληρώθηκαν}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Δεν ήταν δυνατή η ανάγνωση της ολοκλήρωσης Git Flow</value>

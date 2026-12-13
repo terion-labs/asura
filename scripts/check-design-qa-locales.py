@@ -6,16 +6,13 @@ language in the directory. A place without room that English also has is by
 design; one that only the language has is a finding, unless
 tools/Asura.DesignQa/locale-layout-allowlist.txt accepts it.
 
-Captures drawn at an enlarged text size are left out. They hold English to
-its layout at 200% and 250%; a language's longer words at those sizes run out
-of room in ways only a layout that reflows for text size can fix, and every
-view in them is also compared at the ordinary size.
+Captures drawn at an enlarged text size (200% and 250%) are compared like the
+rest: a place that holds in English at that size has to hold in the language.
 """
 
 from __future__ import annotations
 
 import json
-import re
 import sys
 from collections import defaultdict
 from dataclasses import dataclass, field
@@ -25,9 +22,6 @@ ROOT = Path(__file__).resolve().parent.parent
 ALLOWLIST_PATH = ROOT / "tools" / "Asura.DesignQa" / "locale-layout-allowlist.txt"
 ENGLISH = "en"
 LAYOUT_FILE = "layout.json"
-
-LARGE_TEXT = re.compile(r"-scale-\d+")
-"""In a capture's name, an enlarged text size: settings-appearance-scale-250."""
 
 Place = tuple[str, str, str]
 """A capture, a kind of finding, and the element's path from the capture's root."""
@@ -75,7 +69,7 @@ def new_places(
     return [
         entry
         for place, entry in language.items()
-        if place not in english and not LARGE_TEXT.search(place[0])
+        if place not in english
     ]
 
 

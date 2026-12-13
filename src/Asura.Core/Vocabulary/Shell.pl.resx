@@ -1547,10 +1547,10 @@ Uruchamia automatycznie:
     <value>Lokalne przechowywanie metadanych: maksymalnie {entries, number} wpisów przez {days} dni.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>Ustawienia prywatności historii są niedostępne ({code}).</value>
+    <value>{code, select, InvalidRecord {Ustawienia prywatności historii są niedostępne. Rekord sesji jest nieprawidłowy.} InvalidHistoryData {Ustawienia prywatności historii są niedostępne. Zapisana historia jest uszkodzona.} InvalidRetentionData {Ustawienia prywatności historii są niedostępne. Zapisane ustawienia są uszkodzone.} Conflict {Ustawienia prywatności historii zostały zmienione w innym miejscu. Spróbuj ponownie.} StorageUnavailable {Ustawienia prywatności historii są niedostępne. Dane są używane lub zablokowane. Spróbuj ponownie za chwilę.} StorageFailure {Ustawienia prywatności historii są niedostępne. Asura nie mogła odczytać ani zapisać danych.} Cancelled {Wczytywanie ustawień prywatności historii zostało anulowane.} other {Ustawienia prywatności historii są niedostępne.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura nie mogła zapisać listy ostatnich sesji. {reason}</value>
+    <value>{code, select, InvalidRecord {Asura nie mogła zapisać listy ostatnich sesji. Rekord sesji jest nieprawidłowy.} InvalidHistoryData {Asura nie mogła zapisać listy ostatnich sesji. Zapisana historia jest uszkodzona.} InvalidRetentionData {Asura nie mogła zapisać listy ostatnich sesji. Zapisane ustawienia prywatności historii są uszkodzone.} Conflict {Asura nie mogła zapisać listy ostatnich sesji. Lista została zmieniona w innym miejscu. Spróbuj ponownie.} StorageUnavailable {Asura nie mogła zapisać listy ostatnich sesji. Dane są używane lub zablokowane. Spróbuj ponownie za chwilę.} StorageFailure {Asura nie mogła zapisać listy ostatnich sesji. Asura nie mogła odczytać ani zapisać danych.} Cancelled {Zapisywanie listy ostatnich sesji zostało anulowane.} other {Asura nie mogła zapisać listy ostatnich sesji.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>Brak zachowanych sesji pasujących do zapytania „{query}”.</value>
@@ -1574,10 +1574,10 @@ Uruchamia automatycznie:
     <value>Ostatnie sesje przechowują wyłącznie nazwy, czasy i podobne szczegóły. Polecenia i dane wyjściowe terminala nie są zapisywane.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Metadane ostatnich sesji są tymczasowo niedostępne ({code}).</value>
+    <value>Metadane ostatnich sesji są tymczasowo niedostępne.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Metadane ostatnich sesji są niedostępne ({code}).</value>
+    <value>{code, select, InvalidRecord {Metadane ostatnich sesji są niedostępne. Rekord sesji jest nieprawidłowy.} InvalidHistoryData {Metadane ostatnich sesji są niedostępne. Zapisana historia jest uszkodzona.} InvalidRetentionData {Metadane ostatnich sesji są niedostępne. Zapisane ustawienia prywatności historii są uszkodzone.} Conflict {Metadane ostatnich sesji zostały zmienione w innym miejscu. Spróbuj ponownie.} StorageUnavailable {Metadane ostatnich sesji są niedostępne. Dane są używane lub zablokowane. Spróbuj ponownie za chwilę.} StorageFailure {Metadane ostatnich sesji są niedostępne. Asura nie mogła odczytać ani zapisać danych.} Cancelled {Wczytywanie metadanych ostatnich sesji zostało anulowane.} other {Metadane ostatnich sesji są niedostępne.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>Operacja została anulowana.</value>
@@ -2656,14 +2656,26 @@ Uruchamia automatycznie:
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Strony internetowe w panelu obok Twojej pracy</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>przeglądarka</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>utwórz nowy nowa panel</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Baza danych</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>Zapytania do baz SQLite, PostgreSQL lub MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>baza danych</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Kontenery, obrazy, wolumeny i sieci</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>kontener obraz wolumin sieć</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>Pliki</value>
@@ -2671,11 +2683,20 @@ Uruchamia automatycznie:
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Przeglądaj pliki lokalnie lub na zapisanym połączeniu</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>plik pliki przeglądarka plików</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Przygotowuj zmiany, twórz commity i przeglądaj historię</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>repozytorium gałąź różnice</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Zasoby klastra, manifesty i logi podów</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>klaster orkiestracja</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Procesy</value>
@@ -2683,17 +2704,26 @@ Uruchamia automatycznie:
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Monitoruj procesy działające na tym komputerze</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>proces procesy monitor procesów menedżer zadań</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Statystyki</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Bieżące użycie CPU, pamięci, dysku i sieci</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>statystyki metryki lokalny</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Terminal</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Twoja domyślna powłoka na tym komputerze</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>lokalny powłoka karta konsola</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>Ten panel ma nieprzeczytane powiadomienie</value>
@@ -2827,9 +2857,6 @@ Uruchamia automatycznie:
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Brakująca</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Usuń tę niedostępną trasę przed zapisaniem.</value>
   </data>
@@ -2912,13 +2939,13 @@ Uruchamia automatycznie:
     <value>Lokalny dziennik audytu agenta jest niedostępny lub nieprawidłowy.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>Zapisane połączenia i przestrzenie robocze są niedostępne ({code}).</value>
+    <value>{code, select, StorageUnavailable {Zapisane połączenia i przestrzenie robocze są niedostępne. Dane są używane lub zablokowane. Jeśli działa inna kopia aplikacji Asura, zamknij ją i spróbuj ponownie.} StorageFailure {Zapisane połączenia i przestrzenie robocze są niedostępne. Asura nie mogła odczytać ani zapisać danych.} InvalidDefinition {Zapisane połączenia i przestrzenie robocze są niedostępne. Część zapisanych danych jest uszkodzona.} UnsupportedSchema {Zapisane połączenia i przestrzenie robocze są niedostępne. Dane są zapisane w formacie, którego ta wersja aplikacji Asura nie potrafi odczytać.} other {Zapisane połączenia i przestrzenie robocze są niedostępne.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Wybierz przestrzeń roboczą do odzyskania</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>Lokalne dane aplikacji są niedostępne ({code}).</value>
+    <value>{code, select, StorageUnavailable {Lokalne dane aplikacji są niedostępne. Dane są używane lub zablokowane. Jeśli działa inna kopia aplikacji Asura, zamknij ją i spróbuj ponownie.} StorageFailure {Lokalne dane aplikacji są niedostępne. Asura nie mogła odczytać ani zapisać danych.} other {Lokalne dane aplikacji są niedostępne.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura nie mogła odczytać tego lokalnego sejfu. Sprawdź pliki profilu lub przywróć je z kopii zapasowej, a następnie otwórz aplikację Asura ponownie.</value>

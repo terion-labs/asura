@@ -141,7 +141,7 @@ public sealed class SmbFileProviderTests
         string expected,
         bool retryable)
     {
-        var error = SmbLibrarySession.MapStatus(status, "perform the requested operation");
+        var error = SmbLibrarySession.MapStatus(status, SmbOperation.Read);
 
         Assert.Equal(expected, error.Code.ToString());
         Assert.Equal(retryable, error.Retryable);
@@ -157,10 +157,80 @@ public sealed class SmbFileProviderTests
     [InlineData(0xC0000043u, "The item is in use, so the SMB server couldn't list the folder.")]
     public void StatusMessagesSayFolderAndUsePlainWords(uint status, string expected)
     {
-        var error = SmbLibrarySession.MapStatus(status, "list the folder");
+        var error = SmbLibrarySession.MapStatus(status, SmbOperation.List);
 
         Assert.Equal(expected, error.Message);
         Assert.DoesNotContain("directory", error.Message, StringComparison.OrdinalIgnoreCase);
+    }
+
+    /// <summary>
+    /// Every status class, for every operation, reads as one sentence the
+    /// vocabulary wrote whole, in English and in another language, and none
+    /// is assembled from the English operation phrases the adapter once passed.
+    /// </summary>
+    [Fact]
+    public void EveryOperationFailureIsAWholeTranslatedSentence()
+    {
+        uint[] statuses =
+        [
+            0xC0000034u, 0xC0000035u, 0xC0000022u, 0xC0000103u, 0xC00000BAu, 0xC0000101u,
+            0xC00000BBu, 0xC0000033u, 0xC00000B5u, 0xC0000043u, 0xC0000001u,
+        ];
+        string[] fragments =
+        [
+            "open the item", "finish deleting", "finish renaming", "close the file", "close the new folder",
+            "write the file", "read SMB entry metadata", "identify the item", "authenticate to the SMB server",
+            "connect to the configured SMB share",
+        ];
+        foreach (var status in statuses)
+        {
+            var english = Messages(status, "en-US");
+            var german = Messages(status, "de");
+
+            Assert.Equal(english.Length, english.Distinct(StringComparer.Ordinal).Count());
+            Assert.Equal(german.Length, german.Distinct(StringComparer.Ordinal).Count());
+            foreach (var (message, translated) in english.Zip(german))
+            {
+                Assert.EndsWith(".", message, StringComparison.Ordinal);
+                Assert.DoesNotContain('{', message);
+                Assert.All(fragments, fragment => Assert.DoesNotContain(fragment, message, StringComparison.Ordinal));
+                Assert.EndsWith(".", translated, StringComparison.Ordinal);
+                Assert.NotEqual(message, translated, StringComparer.Ordinal);
+                Assert.Contains("SMB", translated, StringComparison.Ordinal);
+            }
+        }
+    }
+
+    [Theory]
+    [InlineData(0xC0000022u, "de", "Der SMB-Server hat die Berechtigung verweigert, das Objekt zu löschen.")]
+    [InlineData(0xC0000101u, "ru", "SMB-серверу не удалось удалить элемент, так как папка не пуста.")]
+    [InlineData(0xC0000043u, "ja", "項目が使用中のため、SMB サーバーは項目を削除することができませんでした。")]
+    public void ADeleteFailureReadsInTheLanguageAsuraRunsIn(uint status, string language, string expected)
+    {
+        var previous = System.Globalization.CultureInfo.CurrentUICulture;
+        System.Globalization.CultureInfo.CurrentUICulture = System.Globalization.CultureInfo.GetCultureInfo(language);
+        try
+        {
+            Assert.Equal(expected, SmbLibrarySession.MapStatus(status, SmbOperation.Delete).Message);
+        }
+        finally
+        {
+            System.Globalization.CultureInfo.CurrentUICulture = previous;
+        }
+    }
+
+    private static string[] Messages(uint status, string language)
+    {
+        var previous = System.Globalization.CultureInfo.CurrentUICulture;
+        System.Globalization.CultureInfo.CurrentUICulture = System.Globalization.CultureInfo.GetCultureInfo(language);
+        try
+        {
+            return [.. Enum.GetValues<SmbOperation>().Select(operation => SmbLibrarySession.MapStatus(status, operation).Message)];
+        }
+        finally
+        {
+            System.Globalization.CultureInfo.CurrentUICulture = previous;
+        }
     }
 
     [Fact]

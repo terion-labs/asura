@@ -267,10 +267,13 @@ Done with the first translations:
 - CEF starts in the app's language (`BrowserEngineLocale`), which sets the
   embedded browser's own menus and error pages and the languages it asks
   sites for. The locale files ship in full with the runtime.
-
-Still open: when the Language override in Settings differs from the system
-language, AppKit's own panels follow the system. Writing the override to the
-app's `AppleLanguages` would fix that, and needs a check in the packaged app.
+- A language chosen in Settings reaches AppKit's own panels and menu items
+  too. At startup `MacOsSystemLocale.PreferLanguage` puts it first in
+  `AppleLanguages` in the defaults' argument domain, where a launch argument
+  would: it outranks the saved values and is never written, so System
+  Settings' per-app language and the next start's reading of the system are
+  untouched. The main bundle's localization is decided once per process,
+  which is one more reason a language change takes a restart.
 
 ### 2.6 Formats and other locale-sensitive behavior
 
@@ -288,7 +291,7 @@ panel never formats by hand (built in the formats slice; ADR 0062):
 | Lists in prose | `string.Join(", ")` | `ListText.Join` with the language's separators |
 | Enum labels | `EnumDisplayConverter` | A vocabulary entry per member; a test fails when a bound enum has none |
 | Sort order of visible names | ordinal | One `DisplayOrder` comparer: culture-aware, case-insensitive, numeric ("item2" before "item10"). Keys and identifiers stay ordinal |
-| Filtering and search | ordinal, case-insensitive | Unchanged for now. The command palette should also match a command's English name |
+| Filtering and search | ordinal, case-insensitive | Matching unchanged. Built: command palette rows, panel types, Settings pages and workspace icons also match their English titles and search words (`EnglishText.Of`) |
 | 12- or 24-hour clock | from the culture | Built: Asura reads the macOS switch and offers a third override; the time patterns of the format culture are adjusted at startup |
 
 Other items the survey turned up:
@@ -388,15 +391,11 @@ move:
   the interrupted-turn notice, hidden-content markers, terminal boundary
   labels such as "Local: {name}", and the agent target titles the app
   parses ("Current tab · 2").
-- A few values are still shown as their identifier: Git and history error
-  codes, route type names inside network messages, the kind of an
-  unsupported isolated connection, and the status words Kubernetes and Helm
-  report ("Running", "Available", "Deployed"). Kubernetes ages are written
+- The status words Kubernetes and Helm report ("Running", "Available",
+  "Deployed") are shown as those programs write them, and Kubernetes ages
   as kubectl writes them ("75d").
 - An approval card labels an argument the app has no name for by tidying
   the tool's own key ("maximum_matches" becomes "Maximum matches").
-- SMB failures are built from operation fragments in English.
-- Icon and command search keywords are matched in English only.
 - The failure details behind "Details" in the database connection test show
   the driver's own message.
 

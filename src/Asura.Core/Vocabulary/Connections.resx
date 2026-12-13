@@ -948,7 +948,7 @@
   </data>
   <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
     <value>The {kind} connection can't run inside this isolated workspace. Open it from a workspace without isolation.</value>
-    <comment>{kind} is the connection type, such as Docker or Wsl</comment>
+    <comment>{kind} is the connection type as its badge shows it, such as Docker or WSL.</comment>
   </data>
   <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
     <value>Connection tests are unavailable until they can run inside the isolated workspace.</value>
@@ -1128,7 +1128,7 @@
   </data>
   <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
     <value>The {kind} network provider is unavailable.</value>
-    <comment>Network route error shown in Settings › Networking and in the workspace network status. {kind} is the route type identifier, such as Proxy, OpenVpn, WireGuard, AnyConnect or Tailscale.</comment>
+    <comment>Network route error shown in Settings › Networking and in the workspace network status. {kind} is the route type as the route editor names it: Proxy (translated), WireGuard, OpenVPN, AnyConnect or Tailscale.</comment>
   </data>
   <data name="NetworkGatewayReasonChannelAuthentication" xml:space="preserve">
     <value>The packet channel failed authentication.</value>
@@ -1416,7 +1416,7 @@
   </data>
   <data name="NetworkRouteProviderNotAvailable" xml:space="preserve">
     <value>The {kind} network provider isn't available.</value>
-    <comment>Network route error shown in Settings › Networking and in the workspace network status. {kind} is the route type identifier, such as Proxy, OpenVpn, WireGuard, AnyConnect or Tailscale.</comment>
+    <comment>Network route error shown in Settings › Networking and in the workspace network status. {kind} is the route type as the route editor names it: Proxy (translated), WireGuard, OpenVPN, AnyConnect or Tailscale.</comment>
   </data>
   <data name="NetworkRouteProviderUnusable" xml:space="preserve">
     <value>The network provider didn't return a usable workspace route.</value>
@@ -1593,7 +1593,7 @@
   </data>
   <data name="NetworkVpnConfigurationMissing" xml:space="preserve">
     <value>The selected connection doesn't contain a {name} configuration.</value>
-    <comment>Network route error shown in Settings › Networking and in the workspace network status. {name} is the route software, a product name such as Cisco AnyConnect or Tailscale, or a route type identifier such as OpenVpn or WireGuard.</comment>
+    <comment>Network route error shown in Settings › Networking and in the workspace network status. {name} is the route software: a product name such as Cisco AnyConnect, OpenVPN, WireGuard or Tailscale, or the translated word for Proxy.</comment>
   </data>
   <data name="NetworkVpnConnectCanceled" xml:space="preserve">
     <value>Connecting {name} was canceled.</value>

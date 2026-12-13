@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Merge abbrechen?} Rebase {Rebase abbrechen?} CherryPick {Cherry-Pick abbrechen?} Revert {Revert abbrechen?} Bisect {Bisect abbrechen?} other {Vorgang abbrechen?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Hier nicht unterstützt} GitUnavailable {Git nicht verfügbar} NotARepository {Kein Git-Repository} CommandFailed {Git hat einen Fehler gemeldet} InvalidResponse {Unlesbare Git-Ausgabe} ConnectionFailed {Keine Verbindung möglich} TimedOut {Zeitüberschreitung} Cancelled {Abgebrochen} OwnershipUntrusted {Repository-Besitzer nicht vertrauenswürdig} CredentialStorageFailed {Zugangsdaten nicht gespeichert} AuthenticationRequired {Anmeldung erforderlich} other {Fehlgeschlagen}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>Noch keine Vorgänge in diesem Panel.</value>
@@ -1044,7 +1044,7 @@ Dateiobjekt, Stufe 3: {fileObject}</value>
     <value>Name / Version</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Git-Flow-Abschluss · Feature {name} · {completed}/{total} Schritte abgeschlossen} Release {Git-Flow-Abschluss · Release {name} · {completed}/{total} Schritte abgeschlossen} Hotfix {Git-Flow-Abschluss · Hotfix {name} · {completed}/{total} Schritte abgeschlossen} other {Git-Flow-Abschluss · {identifier} {name} · {completed}/{total} Schritte abgeschlossen}}</value>
+    <value>{kind, select, Feature {Git-Flow-Abschluss · Feature „{name}“ · {completed}/{total} Schritte abgeschlossen} Release {Git-Flow-Abschluss · Release „{name}“ · {completed}/{total} Schritte abgeschlossen} Hotfix {Git-Flow-Abschluss · Hotfix „{name}“ · {completed}/{total} Schritte abgeschlossen} other {Git-Flow-Abschluss · Branch „{name}“ · {completed}/{total} Schritte abgeschlossen}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Der Git-Flow-Abschluss konnte nicht gelesen werden</value>

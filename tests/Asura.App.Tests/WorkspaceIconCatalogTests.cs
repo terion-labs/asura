@@ -57,6 +57,35 @@ public sealed class WorkspaceIconCatalogTests
         Assert.Contains(WorkspaceIcons.Search(query), icon => string.Equals(icon.Id, expectedId, StringComparison.Ordinal));
     }
 
+    /// <summary>
+    /// The catalog is built once in the language Asura runs in; built in
+    /// another one, an icon answers to that language's name and words and
+    /// still to the English ones.
+    /// </summary>
+    [Theory]
+    [InlineData("de", "rakete", "rocket")]
+    [InlineData("de", "bereitstellung", "rocket")]
+    [InlineData("de", "deploy", "rocket")]
+    [InlineData("de", "rocket", "rocket")]
+    [InlineData("ru", "бд", "database")]
+    [InlineData("ru", "database", "database")]
+    [InlineData("ja", "本番", "rocket")]
+    public void A_catalog_in_another_language_finds_icons_by_its_words_and_by_English(
+        string language,
+        string term,
+        string expectedId)
+    {
+        IReadOnlyList<WorkspaceIconOption> icons;
+        using (new CultureScope(language))
+        {
+            icons = WorkspaceIcons.Build();
+        }
+
+        Assert.True(
+            icons.Single(icon => string.Equals(icon.Id, expectedId, StringComparison.Ordinal)).Matches(term),
+            $"'{term}' does not find '{expectedId}' in {language}.");
+    }
+
     [Fact]
     public void Every_search_term_must_match_so_a_second_word_narrows()
     {

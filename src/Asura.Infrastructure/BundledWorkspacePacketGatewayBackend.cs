@@ -683,7 +683,7 @@ internal sealed class BundledWorkspacePacketGatewayBackend : IHostWorkspacePacke
             return NetworkConnectionResult<INetworkConnectionSession>.Fail(new NetworkConnectionError(
                 NetworkConnectionErrorCode.RuntimeMissing,
                 "workspace_packet_gateway_provider_missing",
-                ConnectionsText.NetworkGatewayProviderUnavailable(connection.ConnectionKind.ToString()),
+                ConnectionsText.NetworkGatewayProviderUnavailable(RouteKindLabel.For(connection.ConnectionKind)),
                 retryable: false));
         }
 

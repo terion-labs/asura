@@ -1547,10 +1547,10 @@
     <value>本機中繼資料保留：最多 {entries, number} 筆記錄，保留 {days} 天。</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>無法使用記錄隱私權設定 ({code})。</value>
+    <value>{code, select, InvalidRecord {無法使用記錄隱私權設定。某個工作階段項目無效。} InvalidHistoryData {無法使用記錄隱私權設定。已儲存的記錄已損毀。} InvalidRetentionData {無法使用記錄隱私權設定。已儲存的設定已損毀。} Conflict {記錄隱私權設定已在別處變更。請再試一次。} StorageUnavailable {無法使用記錄隱私權設定。資料正在使用中或已鎖定。請稍後再試。} StorageFailure {無法使用記錄隱私權設定。Asura 無法讀取或寫入資料。} Cancelled {已取消載入記錄隱私權設定。} other {無法使用記錄隱私權設定。}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura 無法儲存最近的工作階段清單。{reason}</value>
+    <value>{code, select, InvalidRecord {Asura 無法儲存最近的工作階段清單。某個工作階段項目無效。} InvalidHistoryData {Asura 無法儲存最近的工作階段清單。已儲存的記錄已損毀。} InvalidRetentionData {Asura 無法儲存最近的工作階段清單。已儲存的記錄隱私權設定已損毀。} Conflict {Asura 無法儲存最近的工作階段清單。清單已在別處變更。請再試一次。} StorageUnavailable {Asura 無法儲存最近的工作階段清單。資料正在使用中或已鎖定。請稍後再試。} StorageFailure {Asura 無法儲存最近的工作階段清單。Asura 無法讀取或寫入資料。} Cancelled {已取消儲存最近的工作階段清單。} other {Asura 無法儲存最近的工作階段清單。}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>沒有符合「{query}」的已保留工作階段。</value>
@@ -1574,10 +1574,10 @@
     <value>最近的工作階段僅保留名稱、時間與類似的詳細資訊，不會儲存終端機指令與輸出內容。</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>暫時無法取得最近工作階段的中繼資料 ({code})。</value>
+    <value>暫時無法取得最近工作階段的中繼資料。</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>無法取得最近工作階段的中繼資料 ({code})。</value>
+    <value>{code, select, InvalidRecord {無法取得最近工作階段的中繼資料。某個工作階段項目無效。} InvalidHistoryData {無法取得最近工作階段的中繼資料。已儲存的記錄已損毀。} InvalidRetentionData {無法取得最近工作階段的中繼資料。已儲存的記錄隱私權設定已損毀。} Conflict {最近工作階段的中繼資料已在別處變更。請再試一次。} StorageUnavailable {無法取得最近工作階段的中繼資料。資料正在使用中或已鎖定。請稍後再試。} StorageFailure {無法取得最近工作階段的中繼資料。Asura 無法讀取或寫入資料。} Cancelled {已取消載入最近工作階段的中繼資料。} other {無法取得最近工作階段的中繼資料。}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>操作已取消。</value>
@@ -2656,14 +2656,26 @@
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>在工作旁的面板中顯示網頁</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>瀏覽器 網頁</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>建立 新增 新 面板</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>資料庫</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>查詢 SQLite、PostgreSQL 或 MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>資料庫</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>容器、映像檔、磁碟區與網路</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>容器 映像檔 磁碟區 網路</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>檔案</value>
@@ -2671,11 +2683,20 @@
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>瀏覽本機或已儲存連線上的檔案</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>檔案 檔案檢視器</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>暫存、提交與瀏覽歷程記錄</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>儲存庫 提交 分支 差異</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>叢集資源、資訊清單與 Pod 記錄</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>叢集 編排</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>處理程序</value>
@@ -2683,17 +2704,26 @@
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>檢視此電腦上正在執行的處理程序</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>程序 程序監視器 工作管理員</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>統計資料</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>即時 CPU、記憶體、磁碟與網路使用量</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>統計 指標 本機</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>終端機</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>此電腦上的預設 Shell</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>終端機 本機 命令列 分頁</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>此面板有未讀通知</value>
@@ -2827,9 +2857,6 @@
   <data name="RouteKindMissing" xml:space="preserve">
     <value>遺失</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>儲存前請先移除此無法使用的路由。</value>
   </data>
@@ -2912,13 +2939,13 @@
     <value>本機代理程式稽核記錄無法使用或無效。</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>無法使用已儲存的連線與工作區 ({code})。</value>
+    <value>{code, select, StorageUnavailable {無法使用已儲存的連線與工作區。資料正在使用中或已鎖定。如果有另一個 Asura 正在執行，請結束它後再試一次。} StorageFailure {無法使用已儲存的連線與工作區。Asura 無法讀取或寫入資料。} InvalidDefinition {無法使用已儲存的連線與工作區。部分已儲存的資料已損毀。} UnsupportedSchema {無法使用已儲存的連線與工作區。資料是以此版本 Asura 無法讀取的格式儲存。} other {無法使用已儲存的連線與工作區。}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>選擇要復原的工作區</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>無法使用本機應用程式資料 ({code})。</value>
+    <value>{code, select, StorageUnavailable {無法使用本機應用程式資料。資料正在使用中或已鎖定。如果有另一個 Asura 正在執行，請結束它後再試一次。} StorageFailure {無法使用本機應用程式資料。Asura 無法讀取或寫入資料。} other {無法使用本機應用程式資料。}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura 無法讀取此本機保管庫。請檢查設定檔檔案或從備份還原，然後重新開啟 Asura。</value>

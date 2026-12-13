@@ -757,6 +757,18 @@
     <value>Another app already uses this shortcut.</value>
     <comment>Global shortcut registration problem.</comment>
   </data>
+  <data name="ShortcutMacNotGlobal" xml:space="preserve">
+    <value>macOS can't use this shortcut as a global shortcut. Choose another one.</value>
+    <comment>Global shortcut registration problem (macOS).</comment>
+  </data>
+  <data name="ShortcutMacRejected" xml:space="preserve">
+    <value>macOS didn't accept this shortcut. Choose another one.</value>
+    <comment>Global shortcut registration problem (macOS).</comment>
+  </data>
+  <data name="ShortcutMacRejectedRetry" xml:space="preserve">
+    <value>macOS didn't accept this shortcut. Try again, or choose another one.</value>
+    <comment>Global shortcut registration problem (macOS).</comment>
+  </data>
   <data name="ShortcutNeedsModifier" xml:space="preserve">
     <value>Use at least one modifier with the key, for example {example}.</value>
     <comment>example is a shortcut such as ⌃`</comment>

@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {ยกเลิก Merge?} Rebase {ยกเลิก Rebase?} CherryPick {ยกเลิก Cherry-Pick?} Revert {ยกเลิก Revert?} Bisect {ยกเลิก Bisect?} other {ยกเลิกการดำเนินการ?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {ไม่รองรับที่นี่} GitUnavailable {ไม่มี Git ให้ใช้งาน} NotARepository {ไม่ใช่รีโพสิทอรี Git} CommandFailed {Git รายงานข้อผิดพลาด} InvalidResponse {อ่านเอาต์พุตของ Git ไม่ได้} ConnectionFailed {เชื่อมต่อไม่ได้} TimedOut {หมดเวลา} Cancelled {ยกเลิกแล้ว} OwnershipUntrusted {ไม่เชื่อถือเจ้าของรีโพสิทอรี} CredentialStorageFailed {ไม่ได้บันทึกข้อมูลรับรอง} AuthenticationRequired {ต้องลงชื่อเข้าใช้} other {ล้มเหลว}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>ยังไม่มีการดำเนินการในพาเนลนี้</value>
@@ -1042,7 +1042,7 @@
     <value>ชื่อ / เวอร์ชัน</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Git Flow finish · Feature {name} · เสร็จสิ้น {completed}/{total} ขั้นตอน} Release {Git Flow finish · Release {name} · เสร็จสิ้น {completed}/{total} ขั้นตอน} Hotfix {Git Flow finish · Hotfix {name} · เสร็จสิ้น {completed}/{total} ขั้นตอน} other {Git Flow finish · {identifier} {name} · เสร็จสิ้น {completed}/{total} ขั้นตอน}}</value>
+    <value>{kind, select, Feature {Git Flow finish · feature “{name}” · เสร็จสิ้น {completed}/{total} ขั้นตอน} Release {Git Flow finish · release “{name}” · เสร็จสิ้น {completed}/{total} ขั้นตอน} Hotfix {Git Flow finish · hotfix “{name}” · เสร็จสิ้น {completed}/{total} ขั้นตอน} other {Git Flow finish · แบรนช์ “{name}” · เสร็จสิ้น {completed}/{total} ขั้นตอน}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>ไม่สามารถอ่านข้อมูล Git Flow finish ได้</value>

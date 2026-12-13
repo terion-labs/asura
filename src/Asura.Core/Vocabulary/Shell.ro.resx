@@ -1547,10 +1547,10 @@ Rulează automat:
     <value>Păstrarea metadatelor locale: până la {entries, number} înregistrări timp de {days} zile.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>Setările de confidențialitate ale istoricului nu sunt disponibile ({code}).</value>
+    <value>{code, select, InvalidRecord {Setările de confidențialitate ale istoricului nu sunt disponibile. O înregistrare de sesiune nu este validă.} InvalidHistoryData {Setările de confidențialitate ale istoricului nu sunt disponibile. Istoricul salvat este deteriorat.} InvalidRetentionData {Setările de confidențialitate ale istoricului nu sunt disponibile. Setările salvate sunt deteriorate.} Conflict {Setările de confidențialitate ale istoricului au fost modificate în altă parte. Încercați din nou.} StorageUnavailable {Setările de confidențialitate ale istoricului nu sunt disponibile. Datele sunt în uz sau blocate. Încercați din nou peste câteva momente.} StorageFailure {Setările de confidențialitate ale istoricului nu sunt disponibile. Asura nu a putut citi sau scrie datele.} Cancelled {Încărcarea setărilor de confidențialitate ale istoricului a fost anulată.} other {Setările de confidențialitate ale istoricului nu sunt disponibile.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura nu a putut salva lista sesiunilor recente. {reason}</value>
+    <value>{code, select, InvalidRecord {Asura nu a putut salva lista sesiunilor recente. O înregistrare de sesiune nu este validă.} InvalidHistoryData {Asura nu a putut salva lista sesiunilor recente. Istoricul salvat este deteriorat.} InvalidRetentionData {Asura nu a putut salva lista sesiunilor recente. Setările de confidențialitate ale istoricului salvate sunt deteriorate.} Conflict {Asura nu a putut salva lista sesiunilor recente. Lista a fost modificată în altă parte. Încercați din nou.} StorageUnavailable {Asura nu a putut salva lista sesiunilor recente. Datele sunt în uz sau blocate. Încercați din nou peste câteva momente.} StorageFailure {Asura nu a putut salva lista sesiunilor recente. Asura nu a putut citi sau scrie datele.} Cancelled {Salvarea listei sesiunilor recente a fost anulată.} other {Asura nu a putut salva lista sesiunilor recente.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>Nicio sesiune păstrată nu corespunde căutării „{query}”.</value>
@@ -1574,10 +1574,10 @@ Rulează automat:
     <value>Sesiunile recente păstrează doar numele, orele și detalii similare. Comenzile și rezultatele din terminal nu sunt stocate.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Metadatele sesiunilor recente sunt temporar indisponibile ({code}).</value>
+    <value>Metadatele sesiunilor recente sunt temporar indisponibile.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Metadatele sesiunilor recente nu sunt disponibile ({code}).</value>
+    <value>{code, select, InvalidRecord {Metadatele sesiunilor recente nu sunt disponibile. O înregistrare de sesiune nu este validă.} InvalidHistoryData {Metadatele sesiunilor recente nu sunt disponibile. Istoricul salvat este deteriorat.} InvalidRetentionData {Metadatele sesiunilor recente nu sunt disponibile. Setările de confidențialitate ale istoricului salvate sunt deteriorate.} Conflict {Metadatele sesiunilor recente au fost modificate în altă parte. Încercați din nou.} StorageUnavailable {Metadatele sesiunilor recente nu sunt disponibile. Datele sunt în uz sau blocate. Încercați din nou peste câteva momente.} StorageFailure {Metadatele sesiunilor recente nu sunt disponibile. Asura nu a putut citi sau scrie datele.} Cancelled {Încărcarea metadatelor sesiunilor recente a fost anulată.} other {Metadatele sesiunilor recente nu sunt disponibile.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>Operațiunea a fost anulată.</value>
@@ -2656,14 +2656,26 @@ Rulează automat:
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Pagini web într-un panou lângă zona de lucru</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>navigator</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>creează nou nouă panou</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Bază de date</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>Interogați SQLite, PostgreSQL sau MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>bază de date</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Containere, imagini, volume și rețele</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>imagine volum rețea</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>Fișiere</value>
@@ -2671,11 +2683,20 @@ Rulează automat:
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Răsfoiți fișiere aici sau pe o conexiune salvată</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>fișier fișiere vizualizator de fișiere</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Faceți stage, commit și răsfoiți istoricul</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>depozit ramură diferențe</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Resurse de cluster, manifeste și jurnale de poduri</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>orchestrare</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Procese</value>
@@ -2683,17 +2704,26 @@ Rulează automat:
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Urmăriți procesele care rulează pe acest computer</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>proces procese monitor de procese manager de activități</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Statistici</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Utilizare live pentru CPU, memorie, disc și rețea</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>statistici metrici local</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Terminal</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Shell-ul dvs. implicit pe acest computer</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>local consolă filă</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>Acest panou are o notificare necitită</value>
@@ -2827,9 +2857,6 @@ Rulează automat:
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Lipsă</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Elimină această rută indisponibilă înainte de salvare.</value>
   </data>
@@ -2912,13 +2939,13 @@ Rulează automat:
     <value>Jurnalul de audit local al agentului este indisponibil sau invalid.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>Conexiunile și spațiile de lucru salvate sunt indisponibile ({code}).</value>
+    <value>{code, select, StorageUnavailable {Conexiunile și spațiile de lucru salvate sunt indisponibile. Datele sunt în uz sau blocate. Dacă rulează o altă copie Asura, închideți-o și încercați din nou.} StorageFailure {Conexiunile și spațiile de lucru salvate sunt indisponibile. Asura nu a putut citi sau scrie datele.} InvalidDefinition {Conexiunile și spațiile de lucru salvate sunt indisponibile. Unele date salvate sunt deteriorate.} UnsupportedSchema {Conexiunile și spațiile de lucru salvate sunt indisponibile. Datele sunt salvate într-un format pe care această versiune Asura nu îl poate citi.} other {Conexiunile și spațiile de lucru salvate sunt indisponibile.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Alege un spațiu de lucru de recuperat</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>Datele locale ale aplicației sunt indisponibile ({code}).</value>
+    <value>{code, select, StorageUnavailable {Datele locale ale aplicației sunt indisponibile. Datele sunt în uz sau blocate. Dacă rulează o altă copie Asura, închideți-o și încercați din nou.} StorageFailure {Datele locale ale aplicației sunt indisponibile. Asura nu a putut citi sau scrie datele.} other {Datele locale ale aplicației sunt indisponibile.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura nu a putut citi acest seif local. Verifică fișierele profilului sau restaurează-le dintr-un backup, apoi redeschide Asura.</value>

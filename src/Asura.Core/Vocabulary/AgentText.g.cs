@@ -1015,6 +1015,9 @@ public static partial class AgentText
     /// <summary>Add {model} to favorite models</summary>
     public static string FavoriteAddName(string model) => Catalog.Format(nameof(FavoriteAddName), MessageArgument.Of(model));
 
+    /// <summary>You've reached the limit of {count, number} favorite models. Remove one, then try again.</summary>
+    public static string FavoriteLimitReached(long count) => Catalog.Format(nameof(FavoriteLimitReached), MessageArgument.Of(count));
+
     /// <summary>Remove {model} from favorite models</summary>
     public static string FavoriteRemoveName(string model) => Catalog.Format(nameof(FavoriteRemoveName), MessageArgument.Of(model));
 

@@ -2160,6 +2160,33 @@
   <data name="ShownOfTotal" xml:space="preserve">
     <value>{shown, number} / {total}</value>
   </data>
+  <data name="SmbFailureConnect" xml:space="preserve">
+    <value>{reason, select, notfound {SMB サーバーで共有が見つかりませんでした。} exists {同じ名前の項目がすでに存在するため、SMB サーバーは共有に接続することができませんでした。} denied {SMB サーバーは共有に接続する権限を拒否しました。} notfolder {パスの一部がフォルダではないため、SMB サーバーは共有に接続することができませんでした。} isfolder {項目がフォルダであるため、SMB サーバーは共有に接続することができませんでした。} notempty {フォルダが空ではないため、SMB サーバーは共有に接続することができませんでした。} unsupported {SMB サーバーは共有に接続するために必要な機能をサポートしていません。} badname {SMB サーバーは共有に接続するために使われた名前を受け付けませんでした。} interrupted {共有に接続する際に SMB 接続が中断されました。} inuse {項目が使用中のため、SMB サーバーは共有に接続することができませんでした。} other {SMB サーバーは共有に接続することができませんでした。}}</value>
+  </data>
+  <data name="SmbFailureCreateFolder" xml:space="preserve">
+    <value>{reason, select, notfound {項目が見つからないため、SMB サーバーはフォルダを作成することができませんでした。} exists {同じ名前の項目がすでに存在するため、SMB サーバーはフォルダを作成することができませんでした。} denied {SMB サーバーはフォルダを作成する権限を拒否しました。} notfolder {パスの一部がフォルダではないため、SMB サーバーはフォルダを作成することができませんでした。} isfolder {項目がフォルダであるため、SMB サーバーはフォルダを作成することができませんでした。} notempty {フォルダが空ではないため、SMB サーバーはフォルダを作成することができませんでした。} unsupported {SMB サーバーはフォルダを作成するために必要な機能をサポートしていません。} badname {SMB サーバーはフォルダを作成するために使われた名前を受け付けませんでした。} interrupted {フォルダを作成する際に SMB 接続が中断されました。} inuse {項目が使用中のため、SMB サーバーはフォルダを作成することができませんでした。} other {SMB サーバーはフォルダを作成することができませんでした。}}</value>
+  </data>
+  <data name="SmbFailureDelete" xml:space="preserve">
+    <value>{reason, select, notfound {項目が見つからないため、SMB サーバーは項目を削除することができませんでした。} exists {同じ名前の項目がすでに存在するため、SMB サーバーは項目を削除することができませんでした。} denied {SMB サーバーは項目を削除する権限を拒否しました。} notfolder {パスの一部がフォルダではないため、SMB サーバーは項目を削除することができませんでした。} isfolder {項目がフォルダであるため、SMB サーバーは項目を削除することができませんでした。} notempty {フォルダが空ではないため、SMB サーバーは項目を削除することができませんでした。} unsupported {SMB サーバーは項目を削除するために必要な機能をサポートしていません。} badname {SMB サーバーは項目を削除するために使われた名前を受け付けませんでした。} interrupted {項目を削除する際に SMB 接続が中断されました。} inuse {項目が使用中のため、SMB サーバーは項目を削除することができませんでした。} other {SMB サーバーは項目を削除することができませんでした。}}</value>
+  </data>
+  <data name="SmbFailureInspect" xml:space="preserve">
+    <value>{reason, select, notfound {項目が見つからないため、SMB サーバーは項目の情報を取得することができませんでした。} exists {同じ名前の項目がすでに存在するため、SMB サーバーは項目の情報を取得することができませんでした。} denied {SMB サーバーは項目の情報を取得する権限を拒否しました。} notfolder {パスの一部がフォルダではないため、SMB サーバーは項目の情報を取得することができませんでした。} isfolder {項目がフォルダであるため、SMB サーバーは項目の情報を取得することができませんでした。} notempty {フォルダが空ではないため、SMB サーバーは項目の情報を取得することができませんでした。} unsupported {SMB サーバーは項目の情報を取得するために必要な機能をサポートしていません。} badname {SMB サーバーは項目の情報を取得するために使われた名前を受け付けませんでした。} interrupted {項目の情報を取得する際に SMB 接続が中断されました。} inuse {項目が使用中のため、SMB サーバーは項目の情報を取得することができませんでした。} other {SMB サーバーは項目の情報を取得することができませんでした。}}</value>
+  </data>
+  <data name="SmbFailureList" xml:space="preserve">
+    <value>{reason, select, notfound {項目が見つからないため、SMB サーバーはフォルダの内容を一覧表示することができませんでした。} exists {同じ名前の項目がすでに存在するため、SMB サーバーはフォルダの内容を一覧表示することができませんでした。} denied {SMB サーバーはフォルダの内容を一覧表示する権限を拒否しました。} notfolder {パスの一部がフォルダではないため、SMB サーバーはフォルダの内容を一覧表示することができませんでした。} isfolder {項目がフォルダであるため、SMB サーバーはフォルダの内容を一覧表示することができませんでした。} notempty {フォルダが空ではないため、SMB サーバーはフォルダの内容を一覧表示することができませんでした。} unsupported {SMB サーバーはフォルダの内容を一覧表示するために必要な機能をサポートしていません。} badname {SMB サーバーはフォルダの内容を一覧表示するために使われた名前を受け付けませんでした。} interrupted {フォルダの内容を一覧表示する際に SMB 接続が中断されました。} inuse {項目が使用中のため、SMB サーバーはフォルダの内容を一覧表示することができませんでした。} other {SMB サーバーはフォルダの内容を一覧表示することができませんでした。}}</value>
+  </data>
+  <data name="SmbFailureRead" xml:space="preserve">
+    <value>{reason, select, notfound {項目が見つからないため、SMB サーバーはファイルを読み込むことができませんでした。} exists {同じ名前の項目がすでに存在するため、SMB サーバーはファイルを読み込むことができませんでした。} denied {SMB サーバーはファイルを読み込む権限を拒否しました。} notfolder {パスの一部がフォルダではないため、SMB サーバーはファイルを読み込むことができませんでした。} isfolder {項目がフォルダであるため、SMB サーバーはファイルを読み込むことができませんでした。} notempty {フォルダが空ではないため、SMB サーバーはファイルを読み込むことができませんでした。} unsupported {SMB サーバーはファイルを読み込むために必要な機能をサポートしていません。} badname {SMB サーバーはファイルを読み込むために使われた名前を受け付けませんでした。} interrupted {ファイルを読み込む際に SMB 接続が中断されました。} inuse {項目が使用中のため、SMB サーバーはファイルを読み込むことができませんでした。} other {SMB サーバーはファイルを読み込むことができませんでした。}}</value>
+  </data>
+  <data name="SmbFailureRename" xml:space="preserve">
+    <value>{reason, select, notfound {項目が見つからないため、SMB サーバーは項目の名前を変更することができませんでした。} exists {同じ名前の項目がすでに存在するため、SMB サーバーは項目の名前を変更することができませんでした。} denied {SMB サーバーは項目の名前を変更する権限を拒否しました。} notfolder {パスの一部がフォルダではないため、SMB サーバーは項目の名前を変更することができませんでした。} isfolder {項目がフォルダであるため、SMB サーバーは項目の名前を変更することができませんでした。} notempty {フォルダが空ではないため、SMB サーバーは項目の名前を変更することができませんでした。} unsupported {SMB サーバーは項目の名前を変更するために必要な機能をサポートしていません。} badname {SMB サーバーは項目の名前を変更するために使われた名前を受け付けませんでした。} interrupted {項目の名前を変更する際に SMB 接続が中断されました。} inuse {項目が使用中のため、SMB サーバーは項目の名前を変更することができませんでした。} other {SMB サーバーは項目の名前を変更することができませんでした。}}</value>
+  </data>
+  <data name="SmbFailureSave" xml:space="preserve">
+    <value>{reason, select, notfound {項目が見つからないため、SMB サーバーはファイルを保存することができませんでした。} exists {同じ名前の項目がすでに存在するため、SMB サーバーはファイルを保存することができませんでした。} denied {SMB サーバーはファイルを保存する権限を拒否しました。} notfolder {パスの一部がフォルダではないため、SMB サーバーはファイルを保存することができませんでした。} isfolder {項目がフォルダであるため、SMB サーバーはファイルを保存することができませんでした。} notempty {フォルダが空ではないため、SMB サーバーはファイルを保存することができませんでした。} unsupported {SMB サーバーはファイルを保存するために必要な機能をサポートしていません。} badname {SMB サーバーはファイルを保存するために使われた名前を受け付けませんでした。} interrupted {ファイルを保存する際に SMB 接続が中断されました。} inuse {項目が使用中のため、SMB サーバーはファイルを保存することができませんでした。} other {SMB サーバーはファイルを保存することができませんでした。}}</value>
+  </data>
+  <data name="SmbFailureSignIn" xml:space="preserve">
+    <value>{reason, select, notfound {項目が見つからないため、SMB サーバーはサインインすることができませんでした。} exists {同じ名前の項目がすでに存在するため、SMB サーバーはサインインすることができませんでした。} denied {SMB サーバーはサインインする権限を拒否しました。} notfolder {パスの一部がフォルダではないため、SMB サーバーはサインインすることができませんでした。} isfolder {項目がフォルダであるため、SMB サーバーはサインインすることができませんでした。} notempty {フォルダが空ではないため、SMB サーバーはサインインすることができませんでした。} unsupported {SMB サーバーはサインインするために必要な機能をサポートしていません。} badname {SMB サーバーはサインインするために使われた名前を受け付けませんでした。} interrupted {サインインする際に SMB 接続が中断されました。} inuse {項目が使用中のため、SMB サーバーはサインインすることができませんでした。} other {SMB サーバーはサインインすることができませんでした。}}</value>
+  </data>
   <data name="SmbServerRequired" xml:space="preserve">
     <value>SMB サーバーは必須です。</value>
   </data>

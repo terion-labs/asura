@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Întrerupeți îmbinarea?} Rebase {Întrerupeți operațiunea rebase?} CherryPick {Întrerupeți operațiunea cherry-pick?} Revert {Întrerupeți operațiunea revert?} Bisect {Întrerupeți operațiunea bisect?} other {Întrerupeți operațiunea?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Neacceptat aici} GitUnavailable {Git nu este disponibil} NotARepository {Nu este un depozit Git} CommandFailed {Git a raportat o eroare} InvalidResponse {Ieșire Git ilizibilă} ConnectionFailed {Nu s-a putut conecta} TimedOut {Timp expirat} Cancelled {Anulat} OwnershipUntrusted {Proprietarul depozitului nu este de încredere} CredentialStorageFailed {Acreditările nu au fost salvate} AuthenticationRequired {Este necesară conectarea} other {Nereușit}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>Încă nu există operațiuni în acest panou.</value>
@@ -1044,7 +1044,7 @@ Obiect fișier, etapa 3: {fileObject}</value>
     <value>Nume / versiune</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Finalizare Git Flow · Feature {name} · {completed}/{total} pași finalizați} Release {Finalizare Git Flow · Release {name} · {completed}/{total} pași finalizați} Hotfix {Finalizare Git Flow · Hotfix {name} · {completed}/{total} pași finalizați} other {Finalizare Git Flow · {identifier} {name} · {completed}/{total} pași finalizați}}</value>
+    <value>{kind, select, Feature {Finalizare Git Flow · ramura feature „{name}” · {completed}/{total} pași finalizați} Release {Finalizare Git Flow · ramura release „{name}” · {completed}/{total} pași finalizați} Hotfix {Finalizare Git Flow · ramura hotfix „{name}” · {completed}/{total} pași finalizați} other {Finalizare Git Flow · ramura „{name}” · {completed}/{total} pași finalizați}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Nu s-a putut citi finalizarea Git Flow</value>

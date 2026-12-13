@@ -572,7 +572,7 @@
   </data>
   <data name="AppearanceEffectiveStatusHighContrast" xml:space="preserve">
     <value>Effective: {profile} · {mode} · High contrast</value>
-    <comment>{profile} is the platform profile in use, as an identifier such as MacOsClassic; {mode} is Light or Dark.</comment>
+    <comment>{profile} is the name of the platform profile in use, as the Platform profile menu writes it; {mode} is Light or Dark.</comment>
   </data>
   <data name="AppearanceExportDialogTitle" xml:space="preserve">
     <value>Export Appearance</value>
@@ -1974,6 +1974,66 @@
   <data name="RestartNote" xml:space="preserve">
     <value>Changes to language and region apply after Asura restarts.</value>
     <comment>Note under Language &amp; region when the choice differs from what Asura is running with.</comment>
+  </data>
+  <data name="SearchKeywordsAbout" xml:space="preserve">
+    <value>about version update updates license licenses acknowledgments</value>
+    <comment>Search words for the About page in the Settings search field. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
+  <data name="SearchKeywordsAgent" xml:space="preserve">
+    <value>ai agent model provider prompt mcp server tools llm compaction permissions desktop automation accessibility</value>
+    <comment>Search words for the AI page in the Settings search field. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
+  <data name="SearchKeywordsAppearance" xml:space="preserve">
+    <value>theme dark light mode color colour accent text size font scale density corners translucency transparency glass tab bar sidebar palette contrast</value>
+    <comment>Search words for the Appearance page in the Settings search field. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
+  <data name="SearchKeywordsBrowser" xml:space="preserve">
+    <value>browser web profile cookies http authentication private</value>
+    <comment>Search words for the Browser page in the Settings search field. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
+  <data name="SearchKeywordsConnections" xml:space="preserve">
+    <value>connection connections saved host server ssh local docker wsl kubernetes cluster database sql file provider sftp s3 credential</value>
+    <comment>Search words for the Connections page in the Settings search field. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
+  <data name="SearchKeywordsDiagnostics" xml:space="preserve">
+    <value>data diagnostics export support recovery onboarding storage logs</value>
+    <comment>Search words for the Data &amp; Diagnostics page in the Settings search field. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
+  <data name="SearchKeywordsFiles" xml:space="preserve">
+    <value>file files transfer preview cache download remote</value>
+    <comment>Search words for the Files &amp; Transfers page in the Settings search field. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
+  <data name="SearchKeywordsGit" xml:space="preserve">
+    <value>git executable commit subject spelling dictionary diff whitespace fetch custom commands</value>
+    <comment>Search words for the Git page in the Settings search field. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
+  <data name="SearchKeywordsKeybindings" xml:space="preserve">
+    <value>keybinding keybindings keyboard shortcut shortcuts hotkey key binding prefix tmux record</value>
+    <comment>Search words for the Keyboard Shortcuts page in the Settings search field. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
+  <data name="SearchKeywordsNetworking" xml:space="preserve">
+    <value>network proxy vpn socks tunnel route routes kill switch connection wireguard openvpn tailscale anyconnect direct</value>
+    <comment>Search words for the Networking page in the Settings search field. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
+  <data name="SearchKeywordsNotifications" xml:space="preserve">
+    <value>notification notifications alert alerts banner badge permission</value>
+    <comment>Search words for the Notifications page in the Settings search field. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
+  <data name="SearchKeywordsQuickTerminal" xml:space="preserve">
+    <value>quick terminal hotkey drop-down dropdown escape display monitor</value>
+    <comment>Search words for the Quick Terminal page in the Settings search field. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
+  <data name="SearchKeywordsSecrets" xml:space="preserve">
+    <value>security secret secrets credential credentials password keychain encryption pin lock history privacy</value>
+    <comment>Search words for the Security &amp; Secrets page in the Settings search field. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
+  <data name="SearchKeywordsTerminal" xml:space="preserve">
+    <value>terminal shell cursor scrollback clipboard bell ime multiplex tmux screen ssh links keymap close running sessions</value>
+    <comment>Search words for the Terminal page in the Settings search field. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
+  <data name="SearchKeywordsWorkspaces" xml:space="preserve">
+    <value>workspace screen saved screen layout restore sessions start isolation container import export definition</value>
+    <comment>Search words for the Workspaces &amp; Screens page in the Settings search field. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
   </data>
   <data name="SecretKindApiKey" xml:space="preserve">
     <value>API Key</value>

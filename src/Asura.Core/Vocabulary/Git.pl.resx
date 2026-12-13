@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Przerwać scalanie?} Rebase {Przerwać rebase?} CherryPick {Przerwać cherry-pick?} Revert {Przerwać wycofywanie?} Bisect {Przerwać bisect?} other {Przerwać operację?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Nieobsługiwane w tym miejscu} GitUnavailable {Git jest niedostępny} NotARepository {To nie jest repozytorium Git} CommandFailed {Git zgłosił błąd} InvalidResponse {Nieczytelne dane wyjściowe Git} ConnectionFailed {Nie można się połączyć} TimedOut {Przekroczono limit czasu} Cancelled {Anulowano} OwnershipUntrusted {Właściciel repozytorium nie jest zaufany} CredentialStorageFailed {Nie zapisano poświadczeń} AuthenticationRequired {Wymagane logowanie} other {Niepowodzenie}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>W tym panelu nie ma jeszcze żadnych operacji.</value>
@@ -1042,7 +1042,7 @@
     <value>Nazwa / wersja</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Kończenie Git Flow · Feature {name} · ukończono {completed}/{total} kroków} Release {Kończenie Git Flow · Release {name} · ukończono {completed}/{total} kroków} Hotfix {Kończenie Git Flow · Hotfix {name} · ukończono {completed}/{total} kroków} other {Kończenie Git Flow · {identifier} {name} · ukończono {completed}/{total} kroków}}</value>
+    <value>{kind, select, Feature {Kończenie Git Flow · gałąź feature „{name}” · ukończono {completed}/{total} kroków} Release {Kończenie Git Flow · wydanie „{name}” · ukończono {completed}/{total} kroków} Hotfix {Kończenie Git Flow · poprawka hotfix „{name}” · ukończono {completed}/{total} kroków} other {Kończenie Git Flow · gałąź „{name}” · ukończono {completed}/{total} kroków}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Nie udało się odczytać kończenia Git Flow</value>

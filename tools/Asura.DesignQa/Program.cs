@@ -2600,13 +2600,25 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             Height = 820,
             CanResize = false,
             ShowInTaskbar = false,
-            Content = new Border
+            // Hosted as the main window hosts it for an empty tab: in a
+            // scroller, so the tiles a narrow window stands in five rows can
+            // be reached. Without one this capture cut the last row off, in
+            // English too, and reported a fault the app does not have.
+            Content = new SurfaceCard
             {
-                Classes = { "FloatingSidebar" },
-                Padding = new Thickness(16),
-                Child = new Asura.App.Views.Components.LauncherView
+                Tone = SurfaceTone.Panel,
+                Padding = new Thickness(0),
+                ClipsContent = true,
+                Content = new ScrollViewer
                 {
-                    DataContext = CreateViewModel(),
+                    HorizontalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Disabled,
+                    VerticalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Auto,
+                    Content = new Asura.App.Views.Components.LauncherView
+                    {
+                        Margin = new Thickness(24),
+                        ShowCloseAction = false,
+                        DataContext = CreateViewModel(),
+                    },
                 },
             },
         }, null),

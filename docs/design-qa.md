@@ -68,7 +68,8 @@ writes beside its captures. It fails on a place where text fits in English and
 not in another language: a label that ends in an ellipsis, runs past its box,
 is broken in the middle of a word, has ink cut by what clips it, or pushes a
 control out of its parent. Pixels are not compared, so the committed
-references stay English, and captures at an enlarged text size are left out.
+references stay English. The captures at 200% and 250% text are compared like
+the rest.
 
 Like the reference comparison, it is run on demand and is not part of the
 repository gate: all languages take about half an hour. A place that is right as it

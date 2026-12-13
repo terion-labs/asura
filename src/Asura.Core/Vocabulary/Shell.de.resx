@@ -1547,10 +1547,10 @@ Wird automatisch ausgeführt:
     <value>Lokale Metadatenaufbewahrung: bis zu {entries, number} Einträge für {days} Tage.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>Datenschutzeinstellungen für den Verlauf sind nicht verfügbar ({code}).</value>
+    <value>{code, select, InvalidRecord {Datenschutzeinstellungen für den Verlauf sind nicht verfügbar. Ein Sitzungseintrag ist ungültig.} InvalidHistoryData {Datenschutzeinstellungen für den Verlauf sind nicht verfügbar. Der gespeicherte Verlauf ist beschädigt.} InvalidRetentionData {Datenschutzeinstellungen für den Verlauf sind nicht verfügbar. Die gespeicherten Einstellungen sind beschädigt.} Conflict {Die Datenschutzeinstellungen für den Verlauf wurden an anderer Stelle geändert. Versuchen Sie es erneut.} StorageUnavailable {Datenschutzeinstellungen für den Verlauf sind nicht verfügbar. Die Daten werden verwendet oder sind gesperrt. Versuchen Sie es gleich noch einmal.} StorageFailure {Datenschutzeinstellungen für den Verlauf sind nicht verfügbar. Asura konnte die Daten weder lesen noch schreiben.} Cancelled {Das Laden der Datenschutzeinstellungen für den Verlauf wurde abgebrochen.} other {Datenschutzeinstellungen für den Verlauf sind nicht verfügbar.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura konnte die Liste der letzten Sitzungen nicht speichern. {reason}</value>
+    <value>{code, select, InvalidRecord {Asura konnte die Liste der letzten Sitzungen nicht speichern. Ein Sitzungseintrag ist ungültig.} InvalidHistoryData {Asura konnte die Liste der letzten Sitzungen nicht speichern. Der gespeicherte Verlauf ist beschädigt.} InvalidRetentionData {Asura konnte die Liste der letzten Sitzungen nicht speichern. Die gespeicherten Datenschutzeinstellungen für den Verlauf sind beschädigt.} Conflict {Asura konnte die Liste der letzten Sitzungen nicht speichern. Die Liste wurde an anderer Stelle geändert. Versuchen Sie es erneut.} StorageUnavailable {Asura konnte die Liste der letzten Sitzungen nicht speichern. Die Daten werden verwendet oder sind gesperrt. Versuchen Sie es gleich noch einmal.} StorageFailure {Asura konnte die Liste der letzten Sitzungen nicht speichern. Asura konnte die Daten weder lesen noch schreiben.} Cancelled {Das Speichern der Liste der letzten Sitzungen wurde abgebrochen.} other {Asura konnte die Liste der letzten Sitzungen nicht speichern.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>Keine aufbewahrten Sitzungen entsprechen „{query}“.</value>
@@ -1574,10 +1574,10 @@ Wird automatisch ausgeführt:
     <value>Bei letzten Sitzungen werden nur Namen, Zeiten und ähnliche Details gespeichert. Terminalbefehle und -ausgaben werden nicht gespeichert.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Metadaten zu letzten Sitzungen sind vorübergehend nicht verfügbar ({code}).</value>
+    <value>Metadaten zu letzten Sitzungen sind vorübergehend nicht verfügbar.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Metadaten zu letzten Sitzungen sind nicht verfügbar ({code}).</value>
+    <value>{code, select, InvalidRecord {Metadaten zu letzten Sitzungen sind nicht verfügbar. Ein Sitzungseintrag ist ungültig.} InvalidHistoryData {Metadaten zu letzten Sitzungen sind nicht verfügbar. Der gespeicherte Verlauf ist beschädigt.} InvalidRetentionData {Metadaten zu letzten Sitzungen sind nicht verfügbar. Die gespeicherten Datenschutzeinstellungen für den Verlauf sind beschädigt.} Conflict {Die Metadaten zu letzten Sitzungen wurden an anderer Stelle geändert. Versuchen Sie es erneut.} StorageUnavailable {Metadaten zu letzten Sitzungen sind nicht verfügbar. Die Daten werden verwendet oder sind gesperrt. Versuchen Sie es gleich noch einmal.} StorageFailure {Metadaten zu letzten Sitzungen sind nicht verfügbar. Asura konnte die Daten weder lesen noch schreiben.} Cancelled {Das Laden der Metadaten zu letzten Sitzungen wurde abgebrochen.} other {Metadaten zu letzten Sitzungen sind nicht verfügbar.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>Der Vorgang wurde abgebrochen.</value>
@@ -2656,14 +2656,26 @@ Wird automatisch ausgeführt:
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Webseiten in einem Panel neben Ihrer Arbeit</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>webbrowser</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>erstellen neu neues</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Datenbank</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>SQLite, PostgreSQL oder MySQL abfragen</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>datenbank</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Container, Images, Volumes und Netzwerke</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>abbild netzwerk</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>Dateien</value>
@@ -2671,11 +2683,20 @@ Wird automatisch ausgeführt:
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Dateien hier oder auf einer gespeicherten Verbindung durchsuchen</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>datei dateien dateibrowser</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Stagen, committen und Verlauf durchsuchen</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>zweig unterschiede</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Cluster-Ressourcen, Manifeste und Pod-Logs</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>orchestrierung</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Prozesse</value>
@@ -2683,17 +2704,26 @@ Wird automatisch ausgeführt:
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Die auf diesem Computer laufenden Prozesse überwachen</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>prozess prozesse prozessmonitor aktivitätsanzeige</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Statistiken</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Live-Auslastung von CPU, Arbeitsspeicher, Datenträger und Netzwerk</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>statistik metriken lokal</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Terminal</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Ihre Standard-Shell auf diesem Computer</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>lokal konsole</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>Dieses Panel enthält eine ungelesene Benachrichtigung</value>
@@ -2827,9 +2857,6 @@ Wird automatisch ausgeführt:
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Fehlend</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Entfernen Sie diese nicht verfügbare Route vor dem Speichern.</value>
   </data>
@@ -2912,13 +2939,13 @@ Wird automatisch ausgeführt:
     <value>Das lokale Agent-Audit-Protokoll ist nicht verfügbar oder ungültig.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>Gespeicherte Verbindungen und Arbeitsbereiche sind nicht verfügbar ({code}).</value>
+    <value>{code, select, StorageUnavailable {Gespeicherte Verbindungen und Arbeitsbereiche sind nicht verfügbar. Die Daten werden verwendet oder sind gesperrt. Wenn eine weitere Instanz von Asura läuft, beenden Sie sie und versuchen Sie es erneut.} StorageFailure {Gespeicherte Verbindungen und Arbeitsbereiche sind nicht verfügbar. Asura konnte die Daten weder lesen noch schreiben.} InvalidDefinition {Gespeicherte Verbindungen und Arbeitsbereiche sind nicht verfügbar. Einige gespeicherte Daten sind beschädigt.} UnsupportedSchema {Gespeicherte Verbindungen und Arbeitsbereiche sind nicht verfügbar. Die Daten sind in einem Format gespeichert, das diese Version von Asura nicht lesen kann.} other {Gespeicherte Verbindungen und Arbeitsbereiche sind nicht verfügbar.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Arbeitsbereich zur Wiederherstellung auswählen</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>Lokale Anwendungsdaten sind nicht verfügbar ({code}).</value>
+    <value>{code, select, StorageUnavailable {Lokale Anwendungsdaten sind nicht verfügbar. Die Daten werden verwendet oder sind gesperrt. Wenn eine weitere Instanz von Asura läuft, beenden Sie sie und versuchen Sie es erneut.} StorageFailure {Lokale Anwendungsdaten sind nicht verfügbar. Asura konnte die Daten weder lesen noch schreiben.} other {Lokale Anwendungsdaten sind nicht verfügbar.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura konnte diesen lokalen Tresor nicht lesen. Überprüfen Sie die Profildateien oder stellen Sie sie aus einem Backup wieder her, und öffnen Sie Asura dann erneut.</value>

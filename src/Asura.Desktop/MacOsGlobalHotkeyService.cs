@@ -53,7 +53,7 @@ internal sealed class MacOsGlobalHotkeyService : IGlobalHotkeyService
             return Failure(
                 GlobalHotkeyRegistrationErrorCode.InvalidGesture,
                 "global_hotkey_invalid_gesture",
-                "macOS can't use this shortcut as a global shortcut. Choose another one.");
+                TerminalText.ShortcutMacNotGlobal);
         }
 
         var installStatus = EnsureHandler();
@@ -83,7 +83,7 @@ internal sealed class MacOsGlobalHotkeyService : IGlobalHotkeyService
                 EventHotKeyInvalidError => Failure(
                     GlobalHotkeyRegistrationErrorCode.InvalidGesture,
                     "global_hotkey_invalid_gesture",
-                    "macOS didn't accept this shortcut. Choose another one."),
+                    TerminalText.ShortcutMacRejected),
                 _ => NativeFailure("register", registrationStatus),
             };
         }
@@ -326,7 +326,7 @@ internal sealed class MacOsGlobalHotkeyService : IGlobalHotkeyService
         return Failure(
             GlobalHotkeyRegistrationErrorCode.NativeFailure,
             "global_hotkey_native_failure",
-            "macOS didn't accept this shortcut. Try again, or choose another one.");
+            TerminalText.ShortcutMacRejectedRetry);
     }
 
     [StructLayout(LayoutKind.Sequential)]

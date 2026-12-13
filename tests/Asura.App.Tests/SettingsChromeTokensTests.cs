@@ -45,12 +45,13 @@ public sealed class SettingsChromeTokensTests
     }
 
     /// <summary>
-    /// The sidebar widens with the text so a page's name keeps its room, up
-    /// to half again its width; the rows and tiles grow with the text.
+    /// The sidebar widens with the text so a page's name keeps its room (the
+    /// view holds it to a share of the window); the rows and tiles grow with
+    /// the text.
     /// </summary>
     [Theory]
-    [InlineData(2, 348, 64, 40)]
-    [InlineData(2.5, 348, 80, 50)]
+    [InlineData(2, 464, 64, 40)]
+    [InlineData(2.5, 580, 80, 50)]
     public void Large_text_widens_the_sidebar_and_grows_its_rows(double scale, double width, double row, double tile)
     {
         var tokens = Publish(HostColorScheme.Dark, textScale: scale);

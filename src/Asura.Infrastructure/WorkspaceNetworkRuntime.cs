@@ -540,7 +540,7 @@ public sealed partial class WorkspaceNetworkRuntime : IWorkspaceNetworkRuntime
                     new NetworkConnectionError(
                         NetworkConnectionErrorCode.RuntimeMissing,
                         "network_provider_missing",
-                        ConnectionsText.NetworkRouteProviderNotAvailable(selected.ConnectionKind.ToString()),
+                        ConnectionsText.NetworkRouteProviderNotAvailable(RouteKindLabel.For(selected.ConnectionKind)),
                         retryable: false));
             }
             else

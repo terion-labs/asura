@@ -1794,12 +1794,12 @@ Automatically runs:
     <comment>{entries} is the most records kept; {days} the number of days.</comment>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>History privacy settings are unavailable ({code}).</value>
-    <comment>{code} is an internal error code, shown as is.</comment>
+    <value>{code, select, InvalidRecord {History privacy settings are unavailable. A session record isn't valid.} InvalidHistoryData {History privacy settings are unavailable. The saved history is damaged.} InvalidRetentionData {History privacy settings are unavailable. The saved settings are damaged.} Conflict {History privacy settings changed elsewhere. Try again.} StorageUnavailable {History privacy settings are unavailable. The data is in use or locked. Try again in a moment.} StorageFailure {History privacy settings are unavailable. Asura couldn't read or write the data.} Cancelled {Loading history privacy settings was canceled.} other {History privacy settings are unavailable.}}</value>
+    <comment>Status of the history privacy settings when they can’t be loaded. The keys are error codes; translate the text in braces.</comment>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura couldn't save the list of recent sessions. {reason}</value>
-    <comment>{reason} is a sentence that says what went wrong.</comment>
+    <value>{code, select, InvalidRecord {Asura couldn't save the list of recent sessions. A session record isn't valid.} InvalidHistoryData {Asura couldn't save the list of recent sessions. The saved history is damaged.} InvalidRetentionData {Asura couldn't save the list of recent sessions. The saved history privacy settings are damaged.} Conflict {Asura couldn't save the list of recent sessions. The list changed elsewhere. Try again.} StorageUnavailable {Asura couldn't save the list of recent sessions. The data is in use or locked. Try again in a moment.} StorageFailure {Asura couldn't save the list of recent sessions. Asura couldn't read or write the data.} Cancelled {Saving the list of recent sessions was canceled.} other {Asura couldn't save the list of recent sessions.}}</value>
+    <comment>Shown when recent sessions couldn’t be saved before Asura quits. The keys are error codes; translate the text in braces.</comment>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>No retained sessions match “{query}”.</value>
@@ -1827,12 +1827,12 @@ Automatically runs:
     <value>Recent sessions keep only names, times, and similar details. Terminal commands and output aren't stored.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Recent-session metadata is temporarily unavailable ({code}).</value>
-    <comment>{code} is an internal error name, shown as is.</comment>
+    <value>Recent-session metadata is temporarily unavailable.</value>
+    <comment>The reason recent sessions couldn’t be saved, after an unexpected error.</comment>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Recent-session metadata is unavailable ({code}).</value>
-    <comment>{code} is an internal error code, shown as is.</comment>
+    <value>{code, select, InvalidRecord {Recent-session metadata is unavailable. A session record isn't valid.} InvalidHistoryData {Recent-session metadata is unavailable. The saved history is damaged.} InvalidRetentionData {Recent-session metadata is unavailable. The saved history privacy settings are damaged.} Conflict {Recent-session metadata changed elsewhere. Try again.} StorageUnavailable {Recent-session metadata is unavailable. The data is in use or locked. Try again in a moment.} StorageFailure {Recent-session metadata is unavailable. Asura couldn't read or write the data.} Cancelled {Loading recent-session metadata was canceled.} other {Recent-session metadata is unavailable.}}</value>
+    <comment>Status of the recent sessions list when it can’t be loaded. The keys are error codes; translate the text in braces.</comment>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>It was canceled.</value>
@@ -3044,6 +3044,14 @@ Automatically runs:
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Web pages in a panel beside your work</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>browser web chromium</value>
+    <comment>Search words for the Browser panel type when creating one from the command palette. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>create new panel</value>
+    <comment>Search words for every panel type when creating one from the command palette. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Database</value>
     <comment>Panel type name, used in the launcher, the Add Panel menu, the command palette, and as a new panel's title.</comment>
@@ -3051,8 +3059,16 @@ Automatically runs:
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>Query SQLite, PostgreSQL, or MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>database sql sqlite postgres mysql</value>
+    <comment>Search words for the Database panel type when creating one from the command palette. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Containers, images, volumes, and networks</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>docker container image volume network</value>
+    <comment>Search words for the Docker panel type when creating one from the command palette. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>Files</value>
@@ -3061,11 +3077,23 @@ Automatically runs:
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Browse files here or on a saved connection</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>file files viewer file viewer</value>
+    <comment>Search words for the Files panel type when creating one from the command palette. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Stage, commit, and browse history</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>git repository commit branch diff</value>
+    <comment>Search words for the Git panel type when creating one from the command palette. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Cluster resources, manifests, and pod logs</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>kubernetes k8s cluster</value>
+    <comment>Search words for the Kubernetes panel type when creating one from the command palette. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Processes</value>
@@ -3074,6 +3102,10 @@ Automatically runs:
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Watch the processes running on this computer</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>process processes process monitor local host</value>
+    <comment>Search words for the Processes panel type when creating one from the command palette. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Statistics</value>
     <comment>Panel type name, used in the launcher, the Add Panel menu, the command palette, and as a new panel's title.</comment>
@@ -3081,12 +3113,20 @@ Automatically runs:
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Live CPU, memory, disk, and network use</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>statistics stats metrics local host</value>
+    <comment>Search words for the Statistics panel type when creating one from the command palette. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Terminal</value>
     <comment>Panel type name, used in the launcher, the Add Panel menu, the command palette, and as a new panel's title.</comment>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Your default shell on this computer</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>terminal local shell pty tab</value>
+    <comment>Search words for the Terminal panel type when creating one from the command palette. Lower case, separated by spaces. Translate as the handful of words a speaker of your language would type to find it, including common abbreviations; English words match in every language, so repeat one only when people also type it in yours.</comment>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>This panel has an unread notification</value>
@@ -3237,10 +3277,6 @@ Automatically runs:
     <value>Missing</value>
     <comment>Kind of a network route that no longer exists.</comment>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
-    <comment>Network route kind.</comment>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Remove this unavailable route before saving.</value>
   </data>
@@ -3339,16 +3375,16 @@ Automatically runs:
     <comment>Startup failure alert message.</comment>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>Saved connections and workspaces are unavailable ({code}).</value>
-    <comment>Startup failure; {code} is an error code name.</comment>
+    <value>{code, select, StorageUnavailable {Saved connections and workspaces are unavailable. The data is in use or locked. If another copy of Asura is running, quit it and try again.} StorageFailure {Saved connections and workspaces are unavailable. Asura couldn't read or write the data.} InvalidDefinition {Saved connections and workspaces are unavailable. Some saved data is damaged.} UnsupportedSchema {Saved connections and workspaces are unavailable. The data is saved in a format this version of Asura can't read.} other {Saved connections and workspaces are unavailable.}}</value>
+    <comment>Startup failure alert message. The keys are error codes; translate the text in braces.</comment>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Choose a workspace to recover</value>
     <comment>Startup failure alert title.</comment>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>Local application data is unavailable ({code}).</value>
-    <comment>Startup failure; {code} is an error code name.</comment>
+    <value>{code, select, StorageUnavailable {Local application data is unavailable. The data is in use or locked. If another copy of Asura is running, quit it and try again.} StorageFailure {Local application data is unavailable. Asura couldn't read or write the data.} other {Local application data is unavailable.}}</value>
+    <comment>Startup failure alert message. The keys are error codes; translate the text in braces.</comment>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura couldn’t read this local vault. Check the profile files or restore them from a backup, then reopen Asura.</value>

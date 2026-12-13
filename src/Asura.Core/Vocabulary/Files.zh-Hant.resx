@@ -2160,6 +2160,33 @@
   <data name="ShownOfTotal" xml:space="preserve">
     <value>顯示 {shown, number}（共 {total}）</value>
   </data>
+  <data name="SmbFailureConnect" xml:space="preserve">
+    <value>{reason, select, notfound {SMB 伺服器找不到該共用。} exists {由於已存在同名項目，SMB 伺服器無法連線到共用。} denied {SMB 伺服器拒絕了連線到共用的權限。} notfolder {由於路徑的一部分不是資料夾，SMB 伺服器無法連線到共用。} isfolder {由於該項目是資料夾，SMB 伺服器無法連線到共用。} notempty {由於資料夾不是空的，SMB 伺服器無法連線到共用。} unsupported {SMB 伺服器不支援連線到共用所需的功能。} badname {SMB 伺服器不接受用於連線到共用的名稱。} interrupted {嘗試連線到共用時，SMB 連線中斷。} inuse {該項目正在使用中，因此 SMB 伺服器無法連線到共用。} other {SMB 伺服器無法連線到共用。}}</value>
+  </data>
+  <data name="SmbFailureCreateFolder" xml:space="preserve">
+    <value>{reason, select, notfound {由於找不到該項目，SMB 伺服器無法建立資料夾。} exists {由於已存在同名項目，SMB 伺服器無法建立資料夾。} denied {SMB 伺服器拒絕了建立資料夾的權限。} notfolder {由於路徑的一部分不是資料夾，SMB 伺服器無法建立資料夾。} isfolder {由於該項目是資料夾，SMB 伺服器無法建立資料夾。} notempty {由於資料夾不是空的，SMB 伺服器無法建立資料夾。} unsupported {SMB 伺服器不支援建立資料夾所需的功能。} badname {SMB 伺服器不接受用於建立資料夾的名稱。} interrupted {嘗試建立資料夾時，SMB 連線中斷。} inuse {該項目正在使用中，因此 SMB 伺服器無法建立資料夾。} other {SMB 伺服器無法建立資料夾。}}</value>
+  </data>
+  <data name="SmbFailureDelete" xml:space="preserve">
+    <value>{reason, select, notfound {由於找不到該項目，SMB 伺服器無法刪除項目。} exists {由於已存在同名項目，SMB 伺服器無法刪除項目。} denied {SMB 伺服器拒絕了刪除項目的權限。} notfolder {由於路徑的一部分不是資料夾，SMB 伺服器無法刪除項目。} isfolder {由於該項目是資料夾，SMB 伺服器無法刪除項目。} notempty {由於資料夾不是空的，SMB 伺服器無法刪除項目。} unsupported {SMB 伺服器不支援刪除項目所需的功能。} badname {SMB 伺服器不接受用於刪除項目的名稱。} interrupted {嘗試刪除項目時，SMB 連線中斷。} inuse {該項目正在使用中，因此 SMB 伺服器無法刪除項目。} other {SMB 伺服器無法刪除項目。}}</value>
+  </data>
+  <data name="SmbFailureInspect" xml:space="preserve">
+    <value>{reason, select, notfound {由於找不到該項目，SMB 伺服器無法取得項目資訊。} exists {由於已存在同名項目，SMB 伺服器無法取得項目資訊。} denied {SMB 伺服器拒絕了取得項目資訊的權限。} notfolder {由於路徑的一部分不是資料夾，SMB 伺服器無法取得項目資訊。} isfolder {由於該項目是資料夾，SMB 伺服器無法取得項目資訊。} notempty {由於資料夾不是空的，SMB 伺服器無法取得項目資訊。} unsupported {SMB 伺服器不支援取得項目資訊所需的功能。} badname {SMB 伺服器不接受用於取得項目資訊的名稱。} interrupted {嘗試取得項目資訊時，SMB 連線中斷。} inuse {該項目正在使用中，因此 SMB 伺服器無法取得項目資訊。} other {SMB 伺服器無法取得項目資訊。}}</value>
+  </data>
+  <data name="SmbFailureList" xml:space="preserve">
+    <value>{reason, select, notfound {由於找不到該項目，SMB 伺服器無法列出資料夾內容。} exists {由於已存在同名項目，SMB 伺服器無法列出資料夾內容。} denied {SMB 伺服器拒絕了列出資料夾內容的權限。} notfolder {由於路徑的一部分不是資料夾，SMB 伺服器無法列出資料夾內容。} isfolder {由於該項目是資料夾，SMB 伺服器無法列出資料夾內容。} notempty {由於資料夾不是空的，SMB 伺服器無法列出資料夾內容。} unsupported {SMB 伺服器不支援列出資料夾內容所需的功能。} badname {SMB 伺服器不接受用於列出資料夾內容的名稱。} interrupted {嘗試列出資料夾內容時，SMB 連線中斷。} inuse {該項目正在使用中，因此 SMB 伺服器無法列出資料夾內容。} other {SMB 伺服器無法列出資料夾內容。}}</value>
+  </data>
+  <data name="SmbFailureRead" xml:space="preserve">
+    <value>{reason, select, notfound {由於找不到該項目，SMB 伺服器無法讀取檔案。} exists {由於已存在同名項目，SMB 伺服器無法讀取檔案。} denied {SMB 伺服器拒絕了讀取檔案的權限。} notfolder {由於路徑的一部分不是資料夾，SMB 伺服器無法讀取檔案。} isfolder {由於該項目是資料夾，SMB 伺服器無法讀取檔案。} notempty {由於資料夾不是空的，SMB 伺服器無法讀取檔案。} unsupported {SMB 伺服器不支援讀取檔案所需的功能。} badname {SMB 伺服器不接受用於讀取檔案的名稱。} interrupted {嘗試讀取檔案時，SMB 連線中斷。} inuse {該項目正在使用中，因此 SMB 伺服器無法讀取檔案。} other {SMB 伺服器無法讀取檔案。}}</value>
+  </data>
+  <data name="SmbFailureRename" xml:space="preserve">
+    <value>{reason, select, notfound {由於找不到該項目，SMB 伺服器無法重新命名項目。} exists {由於已存在同名項目，SMB 伺服器無法重新命名項目。} denied {SMB 伺服器拒絕了重新命名項目的權限。} notfolder {由於路徑的一部分不是資料夾，SMB 伺服器無法重新命名項目。} isfolder {由於該項目是資料夾，SMB 伺服器無法重新命名項目。} notempty {由於資料夾不是空的，SMB 伺服器無法重新命名項目。} unsupported {SMB 伺服器不支援重新命名項目所需的功能。} badname {SMB 伺服器不接受用於重新命名項目的名稱。} interrupted {嘗試重新命名項目時，SMB 連線中斷。} inuse {該項目正在使用中，因此 SMB 伺服器無法重新命名項目。} other {SMB 伺服器無法重新命名項目。}}</value>
+  </data>
+  <data name="SmbFailureSave" xml:space="preserve">
+    <value>{reason, select, notfound {由於找不到該項目，SMB 伺服器無法儲存檔案。} exists {由於已存在同名項目，SMB 伺服器無法儲存檔案。} denied {SMB 伺服器拒絕了儲存檔案的權限。} notfolder {由於路徑的一部分不是資料夾，SMB 伺服器無法儲存檔案。} isfolder {由於該項目是資料夾，SMB 伺服器無法儲存檔案。} notempty {由於資料夾不是空的，SMB 伺服器無法儲存檔案。} unsupported {SMB 伺服器不支援儲存檔案所需的功能。} badname {SMB 伺服器不接受用於儲存檔案的名稱。} interrupted {嘗試儲存檔案時，SMB 連線中斷。} inuse {該項目正在使用中，因此 SMB 伺服器無法儲存檔案。} other {SMB 伺服器無法儲存檔案。}}</value>
+  </data>
+  <data name="SmbFailureSignIn" xml:space="preserve">
+    <value>{reason, select, notfound {由於找不到該項目，SMB 伺服器無法登入。} exists {由於已存在同名項目，SMB 伺服器無法登入。} denied {SMB 伺服器拒絕了登入的權限。} notfolder {由於路徑的一部分不是資料夾，SMB 伺服器無法登入。} isfolder {由於該項目是資料夾，SMB 伺服器無法登入。} notempty {由於資料夾不是空的，SMB 伺服器無法登入。} unsupported {SMB 伺服器不支援登入所需的功能。} badname {SMB 伺服器不接受用於登入的名稱。} interrupted {嘗試登入時，SMB 連線中斷。} inuse {該項目正在使用中，因此 SMB 伺服器無法登入。} other {SMB 伺服器無法登入。}}</value>
+  </data>
   <data name="SmbServerRequired" xml:space="preserve">
     <value>必須填寫 SMB 伺服器。</value>
   </data>

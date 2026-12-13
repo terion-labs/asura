@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Avbryte merge?} Rebase {Avbryte rebase?} CherryPick {Avbryte cherry-pick?} Revert {Avbryte revert?} Bisect {Avbryte bisect?} other {Avbryte operasjonen?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Støttes ikke her} GitUnavailable {Git er ikke tilgjengelig} NotARepository {Ikke et Git-repositorium} CommandFailed {Git rapporterte en feil} InvalidResponse {Uleselig utdata fra Git} ConnectionFailed {Kunne ikke koble til} TimedOut {Tidsavbrudd} Cancelled {Avbrutt} OwnershipUntrusted {Eieren av repositoriet er ikke klarert} CredentialStorageFailed {Legitimasjon ble ikke lagret} AuthenticationRequired {Innlogging kreves} other {Mislykket}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>Ingen operasjoner i dette panelet ennå.</value>
@@ -1044,7 +1044,7 @@ Filobjekt, trinn 3: {fileObject}</value>
     <value>Navn / versjon</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Git Flow-fullføring · Feature {name} · {completed}/{total} trinn fullført} Release {Git Flow-fullføring · Release {name} · {completed}/{total} trinn fullført} Hotfix {Git Flow-fullføring · Hotfix {name} · {completed}/{total} trinn fullført} other {Git Flow-fullføring · {identifier} {name} · {completed}/{total} trinn fullført}}</value>
+    <value>{kind, select, Feature {Git Flow-fullføring · feature «{name}» · {completed}/{total} trinn fullført} Release {Git Flow-fullføring · release «{name}» · {completed}/{total} trinn fullført} Hotfix {Git Flow-fullføring · hotfix «{name}» · {completed}/{total} trinn fullført} other {Git Flow-fullføring · grenen «{name}» · {completed}/{total} trinn fullført}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Kunne ikke lese Git Flow-fullføringen</value>

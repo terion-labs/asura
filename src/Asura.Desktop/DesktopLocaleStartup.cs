@@ -41,6 +41,10 @@ internal static class DesktopLocaleStartup
                 dataDirectory => FileLocalePreferencesStore.InDataDirectory(dataDirectory).Load());
             var (language, formats) = LocaleResolution.CreateCultures(startup.Resolved);
             ProcessLocale.Apply(language, formats);
+            if (OperatingSystem.IsMacOS() && SystemFrameworkLanguage(startup) is { } chosen)
+            {
+                MacOsSystemLocale.PreferLanguage(chosen);
+            }
         }
         catch (Exception exception) when (exception is not OutOfMemoryException)
         {
@@ -50,6 +54,17 @@ internal static class DesktopLocaleStartup
         }
 
         ProcessLocale.Record(startup);
+    }
+
+    /// <summary>
+    /// The language to hand the system's own panels and menus, or null to
+    /// leave them to the system: only a language the person chose in Settings
+    /// is handed on. Without a choice Asura follows the system, and so do they.
+    /// </summary>
+    internal static string? SystemFrameworkLanguage(LocaleStartup startup)
+    {
+        ArgumentNullException.ThrowIfNull(startup);
+        return startup.Preferences.Language is null ? null : startup.Resolved.Language;
     }
 
     internal static LocaleStartup Resolve(

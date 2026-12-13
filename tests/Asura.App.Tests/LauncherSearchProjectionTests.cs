@@ -200,6 +200,21 @@ public sealed class LauncherSearchProjectionTests
         Assert.Equal("right", command.Arguments["direction"]);
     }
 
+    /// <summary>
+    /// The group label is drawn in the current language, so it finds the row
+    /// as the English words in its search terms do.
+    /// </summary>
+    [Fact]
+    public void A_row_is_found_by_its_group_label()
+    {
+        var connection = Result(new LauncherSearchTarget.Connection(new ConnectionId("prod")), "prod-db") with
+        {
+            Group = "Verbindung · SSH",
+        };
+
+        Assert.Equal([connection], LauncherSearchProjection.Search("verbindung", [connection]));
+    }
+
     private static LauncherSearchResultViewModel Result(
         LauncherSearchTarget target,
         string title,

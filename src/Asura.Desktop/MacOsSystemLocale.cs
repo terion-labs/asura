@@ -62,6 +62,78 @@ internal static class MacOsSystemLocale
         }
     }
 
+    /// <summary>
+    /// Makes <paramref name="language"/> the first language AppKit and the
+    /// other system frameworks answer in for the rest of this process, or
+    /// with null leaves the choice to the system again. Asura draws its own
+    /// text from the language chosen in Settings; without this the Open panel
+    /// and the menu items macOS adds stayed in the system's.
+    ///
+    /// The choice goes in the defaults' argument domain, where a
+    /// <c>-AppleLanguages</c> launch argument would put it: it outranks every
+    /// saved value and is never written to disk, so System Settings' own
+    /// per-app language and <see cref="TryRead"/> in the next process are
+    /// left as they were. It has to be made before anything asks the main
+    /// bundle for its localization, which is decided once per process.
+    /// </summary>
+    public static bool PreferLanguage(string? language)
+    {
+        try
+        {
+            if (!NativeLibrary.TryLoad(FoundationLibrary, out _))
+            {
+                return false;
+            }
+
+            var pool = SendId(objc_getClass("NSAutoreleasePool"), Selector("new"));
+            if (pool == 0)
+            {
+                return false;
+            }
+
+            try
+            {
+                var defaults = SendId(objc_getClass("NSUserDefaults"), Selector("standardUserDefaults"));
+                if (defaults == 0)
+                {
+                    return false;
+                }
+
+                var domain = NSString("NSArgumentDomain");
+                var key = NSString("AppleLanguages");
+                var arguments = SendIdArgument(
+                    objc_getClass("NSMutableDictionary"),
+                    Selector("dictionaryWithDictionary:"),
+                    SendIdArgument(defaults, Selector("volatileDomainForName:"), domain));
+                if (language is null)
+                {
+                    SendVoidArgument(arguments, Selector("removeObjectForKey:"), key);
+                }
+                else
+                {
+                    var languages = SendIdArgument(objc_getClass("NSArray"), Selector("arrayWithObject:"), NSString(language));
+                    SendVoidArguments(arguments, Selector("setObject:forKey:"), languages, key);
+                }
+
+                // A volatile domain cannot be replaced while it is set.
+                SendVoidArgument(defaults, Selector("removeVolatileDomainForName:"), domain);
+                SendVoidArguments(defaults, Selector("setVolatileDomain:forName:"), arguments, domain);
+                return true;
+            }
+            finally
+            {
+                SendVoid(pool, Selector("drain"));
+            }
+        }
+        catch (Exception exception) when (exception is DllNotFoundException
+            or EntryPointNotFoundException
+            or MarshalDirectiveException
+            or InvalidOperationException)
+        {
+            return false;
+        }
+    }
+
     private static List<string> ReadLanguages(nint defaults)
     {
         var languages = new List<string>();
@@ -138,4 +210,10 @@ internal static class MacOsSystemLocale
 
     [DllImport(ObjectiveCLibrary, EntryPoint = "objc_msgSend")]
     private static extern void SendVoid(nint receiver, nint selector);
+
+    [DllImport(ObjectiveCLibrary, EntryPoint = "objc_msgSend")]
+    private static extern void SendVoidArgument(nint receiver, nint selector, nint argument);
+
+    [DllImport(ObjectiveCLibrary, EntryPoint = "objc_msgSend")]
+    private static extern void SendVoidArguments(nint receiver, nint selector, nint first, nint second);
 }

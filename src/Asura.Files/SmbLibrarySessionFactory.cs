@@ -115,7 +115,7 @@ internal sealed class SmbLibrarySessionFactory(
         var fileStore = client.TreeConnect(options.Share, out var treeStatus);
         if (fileStore is null || treeStatus != NTStatus.STATUS_SUCCESS)
         {
-            throw SmbLibrarySession.MapStatus(treeStatus, "connect to the configured SMB share");
+            throw SmbLibrarySession.MapStatus(treeStatus, SmbOperation.Connect);
         }
 
         return new SmbLibrarySession(client, fileStore);
@@ -191,7 +191,7 @@ internal sealed class SmbLibrarySessionFactory(
             or NTStatus.STATUS_ACCOUNT_LOCKED_OUT => new RemoteFileSessionException(
                 RemoteFileSessionErrorCode.AuthenticationFailed,
                 FilesText.SmbSessionAuthenticationRejected),
-        _ => SmbLibrarySession.MapStatus(status, "authenticate to the SMB server"),
+        _ => SmbLibrarySession.MapStatus(status, SmbOperation.SignIn),
     };
 
     private static RemoteFileSessionException MapException(Exception exception) => exception switch
@@ -258,6 +258,7 @@ internal sealed class SmbLibrarySession(
         () =>
         {
             var handle = OpenHandle(
+                SmbOperation.List,
                 path,
                 (AccessMask)DirectoryAccessMask.FILE_LIST_DIRECTORY
                 | (AccessMask)DirectoryAccessMask.FILE_READ_ATTRIBUTES
@@ -274,7 +275,7 @@ internal sealed class SmbLibrarySession(
                     FileInformationClass.FileIdBothDirectoryInformation);
                 if (status is not (NTStatus.STATUS_SUCCESS or NTStatus.STATUS_NO_MORE_FILES))
                 {
-                    throw MapStatus(status, "list the folder");
+                    throw MapStatus(status, SmbOperation.List);
                 }
 
                 return [.. listed
@@ -310,14 +311,14 @@ internal sealed class SmbLibrarySession(
                 return null;
             }
 
-            ThrowForStatus(status, "get information about the item");
+            ThrowForStatus(status, SmbOperation.Inspect);
             try
             {
                 status = fileStore.GetFileInformation(
                     out var information,
                     handle,
                     FileInformationClass.FileNetworkOpenInformation);
-                ThrowForStatus(status, "read SMB entry metadata");
+                ThrowForStatus(status, SmbOperation.Inspect);
                 if (information is not FileNetworkOpenInformation metadata)
                 {
                     throw new RemoteFileSessionException(
@@ -329,7 +330,7 @@ internal sealed class SmbLibrarySession(
                     out information,
                     handle,
                     FileInformationClass.FileInternalInformation);
-                ThrowForStatus(status, "identify the item");
+                ThrowForStatus(status, SmbOperation.Inspect);
                 if (information is not FileInternalInformation identity)
                 {
                     throw new RemoteFileSessionException(
@@ -354,6 +355,7 @@ internal sealed class SmbLibrarySession(
     {
         var handle = await ExecuteAsync(
             () => OpenHandle(
+                SmbOperation.Read,
                 path,
                 AccessMask.GENERIC_READ | AccessMask.SYNCHRONIZE,
                 SmbFileAttributes.Normal,
@@ -371,6 +373,7 @@ internal sealed class SmbLibrarySession(
     {
         var handle = await ExecuteAsync(
             () => OpenHandle(
+                SmbOperation.Save,
                 path,
                 AccessMask.GENERIC_WRITE | AccessMask.SYNCHRONIZE,
                 SmbFileAttributes.Normal,
@@ -387,13 +390,14 @@ internal sealed class SmbLibrarySession(
             () =>
             {
                 var handle = OpenHandle(
+                    SmbOperation.CreateFolder,
                     path,
                     (AccessMask)DirectoryAccessMask.FILE_ADD_SUBDIRECTORY | AccessMask.SYNCHRONIZE,
                     SmbFileAttributes.Directory,
                     CreateDisposition.FILE_CREATE,
                     CreateOptions.FILE_SYNCHRONOUS_IO_NONALERT
                     | CreateOptions.FILE_DIRECTORY_FILE);
-                CloseHandle(handle, "close the new folder");
+                CloseHandle(handle, SmbOperation.CreateFolder);
             },
             cancellationToken);
 
@@ -404,6 +408,7 @@ internal sealed class SmbLibrarySession(
         () =>
         {
             var handle = OpenHandle(
+                SmbOperation.Rename,
                 sourcePath,
                 AccessMask.DELETE | AccessMask.SYNCHRONIZE,
                 0,
@@ -418,14 +423,14 @@ internal sealed class SmbLibrarySession(
                     FileName = ToSmbPath(destinationPath),
                 };
                 var status = fileStore.SetFileInformation(handle, rename);
-                ThrowForStatus(status, "rename the item");
+                ThrowForStatus(status, SmbOperation.Rename);
                 renamed = true;
             }
             finally
             {
                 if (renamed)
                 {
-                    CloseHandle(handle, "finish renaming the item");
+                    CloseHandle(handle, SmbOperation.Rename);
                 }
                 else
                 {
@@ -465,7 +470,7 @@ internal sealed class SmbLibrarySession(
                 return [];
             }
 
-            ThrowForStatus(status, "read the file");
+            ThrowForStatus(status, SmbOperation.Read);
             return bytes ?? [];
         },
         cancellationToken);
@@ -478,7 +483,7 @@ internal sealed class SmbLibrarySession(
         () =>
         {
             var status = fileStore.WriteFile(out var written, handle, offset, bytes);
-            ThrowForStatus(status, "write the file");
+            ThrowForStatus(status, SmbOperation.Save);
             return written;
         },
         cancellationToken);
@@ -487,11 +492,11 @@ internal sealed class SmbLibrarySession(
         () =>
         {
             var status = fileStore.FlushFileBuffers(handle);
-            ThrowForStatus(status, "save the file");
+            ThrowForStatus(status, SmbOperation.Save);
         },
         cancellationToken);
 
-    internal async ValueTask CloseAsync(object handle)
+    internal async ValueTask CloseAsync(object handle, SmbOperation operation)
     {
         if (Volatile.Read(ref _aborted) != 0 || Volatile.Read(ref _disposed) != 0)
         {
@@ -499,7 +504,7 @@ internal sealed class SmbLibrarySession(
         }
 
         await ExecuteAsync(
-            () => CloseHandle(handle, "close the file"),
+            () => CloseHandle(handle, operation),
             CancellationToken.None).ConfigureAwait(false);
     }
 
@@ -533,67 +538,65 @@ internal sealed class SmbLibrarySession(
         return smbPath;
     }
 
-    internal static RemoteFileSessionException MapStatus(NTStatus status, string operation) => status switch
+    /// <summary>
+    /// Classifies an SMB status. The code and retry flag come from the status
+    /// alone; the sentence names what was being done, and each language words
+    /// it as a whole sentence.
+    /// </summary>
+    internal static RemoteFileSessionException MapStatus(NTStatus status, SmbOperation operation)
     {
-        NTStatus.STATUS_OBJECT_NAME_NOT_FOUND
-            or NTStatus.STATUS_OBJECT_PATH_NOT_FOUND
-            or NTStatus.STATUS_NO_SUCH_FILE
-            or NTStatus.STATUS_NOT_FOUND
-            or NTStatus.STATUS_BAD_NETWORK_NAME => Error(
-                RemoteFileSessionErrorCode.NotFound,
-                $"The SMB server couldn't {operation} because the item wasn't found."),
-        NTStatus.STATUS_OBJECT_NAME_EXISTS
-            or NTStatus.STATUS_OBJECT_NAME_COLLISION => Error(
-                RemoteFileSessionErrorCode.AlreadyExists,
-                $"The SMB server couldn't {operation} because an item with that name already exists."),
-        NTStatus.STATUS_ACCESS_DENIED
-            or NTStatus.STATUS_PRIVILEGE_NOT_HELD
-            or NTStatus.STATUS_MEDIA_WRITE_PROTECTED => Error(
-                RemoteFileSessionErrorCode.AccessDenied,
-                $"The SMB server denied permission to {operation}."),
-        NTStatus.STATUS_NOT_A_DIRECTORY
-            or NTStatus.STATUS_OBJECT_PATH_INVALID => Error(
-                RemoteFileSessionErrorCode.NotDirectory,
-                $"The SMB server couldn't {operation} because part of the path isn't a folder."),
-        NTStatus.STATUS_FILE_IS_A_DIRECTORY => Error(
-                RemoteFileSessionErrorCode.IsDirectory,
-                $"The SMB server couldn't {operation} because the item is a folder."),
-        NTStatus.STATUS_DIRECTORY_NOT_EMPTY => Error(
-                RemoteFileSessionErrorCode.DirectoryNotEmpty,
-                $"The SMB server couldn't {operation} because the folder isn't empty."),
-        NTStatus.STATUS_NOT_SUPPORTED
-            or NTStatus.STATUS_NOT_IMPLEMENTED
-            or NTStatus.STATUS_INVALID_INFO_CLASS => Error(
-                RemoteFileSessionErrorCode.Unsupported,
-                $"The SMB server doesn't support what's needed to {operation}."),
-        NTStatus.STATUS_OBJECT_NAME_INVALID
-            or NTStatus.STATUS_OBJECT_PATH_SYNTAX_BAD
-            or NTStatus.STATUS_INVALID_PARAMETER => Error(
-                RemoteFileSessionErrorCode.InvalidName,
-                $"The SMB server didn't accept the name used to {operation}."),
-        NTStatus.STATUS_IO_TIMEOUT
-            or NTStatus.STATUS_NETWORK_NAME_DELETED
-            or NTStatus.STATUS_USER_SESSION_DELETED
-            or NTStatus.STATUS_INVALID_SMB
-            or NTStatus.STATUS_CANCELLED => Error(
-                RemoteFileSessionErrorCode.Transient,
-                $"The SMB connection was interrupted while trying to {operation}.",
-                retryable: true),
-        NTStatus.STATUS_SHARING_VIOLATION
-            or NTStatus.STATUS_FILE_LOCK_CONFLICT
-            or NTStatus.STATUS_LOCK_NOT_GRANTED
-            or NTStatus.STATUS_DELETE_PENDING
-            or NTStatus.STATUS_CANNOT_DELETE => Error(
-                RemoteFileSessionErrorCode.IoFailure,
-                $"The item is in use, so the SMB server couldn't {operation}.",
-                retryable: true),
-        _ => Error(
-                RemoteFileSessionErrorCode.IoFailure,
-                $"The SMB server couldn't {operation}."),
-    };
+        var (code, reason, retryable) = status switch
+        {
+            NTStatus.STATUS_OBJECT_NAME_NOT_FOUND
+                or NTStatus.STATUS_OBJECT_PATH_NOT_FOUND
+                or NTStatus.STATUS_NO_SUCH_FILE
+                or NTStatus.STATUS_NOT_FOUND
+                or NTStatus.STATUS_BAD_NETWORK_NAME => (RemoteFileSessionErrorCode.NotFound, "notfound", false),
+            NTStatus.STATUS_OBJECT_NAME_EXISTS
+                or NTStatus.STATUS_OBJECT_NAME_COLLISION => (RemoteFileSessionErrorCode.AlreadyExists, "exists", false),
+            NTStatus.STATUS_ACCESS_DENIED
+                or NTStatus.STATUS_PRIVILEGE_NOT_HELD
+                or NTStatus.STATUS_MEDIA_WRITE_PROTECTED => (RemoteFileSessionErrorCode.AccessDenied, "denied", false),
+            NTStatus.STATUS_NOT_A_DIRECTORY
+                or NTStatus.STATUS_OBJECT_PATH_INVALID => (RemoteFileSessionErrorCode.NotDirectory, "notfolder", false),
+            NTStatus.STATUS_FILE_IS_A_DIRECTORY => (RemoteFileSessionErrorCode.IsDirectory, "isfolder", false),
+            NTStatus.STATUS_DIRECTORY_NOT_EMPTY => (RemoteFileSessionErrorCode.DirectoryNotEmpty, "notempty", false),
+            NTStatus.STATUS_NOT_SUPPORTED
+                or NTStatus.STATUS_NOT_IMPLEMENTED
+                or NTStatus.STATUS_INVALID_INFO_CLASS => (RemoteFileSessionErrorCode.Unsupported, "unsupported", false),
+            NTStatus.STATUS_OBJECT_NAME_INVALID
+                or NTStatus.STATUS_OBJECT_PATH_SYNTAX_BAD
+                or NTStatus.STATUS_INVALID_PARAMETER => (RemoteFileSessionErrorCode.InvalidName, "badname", false),
+            NTStatus.STATUS_IO_TIMEOUT
+                or NTStatus.STATUS_NETWORK_NAME_DELETED
+                or NTStatus.STATUS_USER_SESSION_DELETED
+                or NTStatus.STATUS_INVALID_SMB
+                or NTStatus.STATUS_CANCELLED => (RemoteFileSessionErrorCode.Transient, "interrupted", true),
+            NTStatus.STATUS_SHARING_VIOLATION
+                or NTStatus.STATUS_FILE_LOCK_CONFLICT
+                or NTStatus.STATUS_LOCK_NOT_GRANTED
+                or NTStatus.STATUS_DELETE_PENDING
+                or NTStatus.STATUS_CANNOT_DELETE => (RemoteFileSessionErrorCode.IoFailure, "inuse", true),
+            _ => (RemoteFileSessionErrorCode.IoFailure, "other", false),
+        };
+        return Error(code, FailureText(operation, reason), retryable);
+    }
 
-    internal static RemoteFileSessionException MapStatus(uint status, string operation) =>
+    internal static RemoteFileSessionException MapStatus(uint status, SmbOperation operation) =>
         MapStatus((NTStatus)status, operation);
+
+    private static string FailureText(SmbOperation operation, string reason) => operation switch
+    {
+        SmbOperation.Connect => FilesText.SmbFailureConnect(reason),
+        SmbOperation.SignIn => FilesText.SmbFailureSignIn(reason),
+        SmbOperation.List => FilesText.SmbFailureList(reason),
+        SmbOperation.Inspect => FilesText.SmbFailureInspect(reason),
+        SmbOperation.CreateFolder => FilesText.SmbFailureCreateFolder(reason),
+        SmbOperation.Rename => FilesText.SmbFailureRename(reason),
+        SmbOperation.Delete => FilesText.SmbFailureDelete(reason),
+        SmbOperation.Read => FilesText.SmbFailureRead(reason),
+        _ => FilesText.SmbFailureSave(reason),
+    };
 
     private static bool IsNotFound(NTStatus status) => status is
         NTStatus.STATUS_OBJECT_NAME_NOT_FOUND
@@ -694,6 +697,7 @@ internal sealed class SmbLibrarySession(
         () =>
         {
             var handle = OpenHandle(
+                SmbOperation.Delete,
                 path,
                 AccessMask.DELETE | AccessMask.SYNCHRONIZE,
                 0,
@@ -704,7 +708,7 @@ internal sealed class SmbLibrarySession(
             {
                 var disposition = new FileDispositionInformation { DeletePending = true };
                 var status = fileStore.SetFileInformation(handle, disposition);
-                ThrowForStatus(status, "delete the item");
+                ThrowForStatus(status, SmbOperation.Delete);
                 deletePending = true;
             }
             finally
@@ -712,7 +716,7 @@ internal sealed class SmbLibrarySession(
                 if (deletePending)
                 {
                     // SMB completes delete-on-close only after the handle closes successfully.
-                    CloseHandle(handle, "finish deleting the item");
+                    CloseHandle(handle, SmbOperation.Delete);
                 }
                 else
                 {
@@ -723,6 +727,7 @@ internal sealed class SmbLibrarySession(
         cancellationToken);
 
     private object OpenHandle(
+        SmbOperation operation,
         string path,
         AccessMask access,
         SmbFileAttributes attributes,
@@ -739,11 +744,11 @@ internal sealed class SmbLibrarySession(
             disposition,
             createOptions,
             securityContext: null!);
-        ThrowForStatus(status, "open the item");
+        ThrowForStatus(status, operation);
         return handle;
     }
 
-    private void CloseHandle(object handle, string operation)
+    private void CloseHandle(object handle, SmbOperation operation)
     {
         var status = fileStore.CloseFile(handle);
         ThrowForStatus(status, operation);
@@ -861,7 +866,7 @@ internal sealed class SmbLibrarySession(
 
     }
 
-    private static void ThrowForStatus(NTStatus status, string operation)
+    private static void ThrowForStatus(NTStatus status, SmbOperation operation)
     {
         if (status != NTStatus.STATUS_SUCCESS)
         {
@@ -873,4 +878,18 @@ internal sealed class SmbLibrarySession(
         RemoteFileSessionErrorCode code,
         string message,
         bool retryable = false) => new(code, message, retryable);
+}
+
+/// <summary>What an SMB request was doing, which its failure names.</summary>
+internal enum SmbOperation
+{
+    Connect,
+    SignIn,
+    List,
+    Inspect,
+    CreateFolder,
+    Rename,
+    Delete,
+    Read,
+    Save,
 }

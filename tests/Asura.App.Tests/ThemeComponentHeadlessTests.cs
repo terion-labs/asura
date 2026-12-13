@@ -620,6 +620,38 @@ public sealed class ThemeComponentHeadlessTests
         });
 
     /// <summary>
+    /// A label keeps its longest word whole. At a large text size one long
+    /// compound is wider than the room a label has beside its control, and
+    /// the control goes under the label instead of the word being broken.
+    /// </summary>
+    [Theory]
+    [InlineData(1.0, false)]
+    [InlineData(2.5, true)]
+    public Task A_row_moves_its_control_under_a_label_whose_longest_word_needs_the_row(double textScale, bool wraps) =>
+        RunHeadlessAsync(
+            window =>
+            {
+                var picker = new ComboBox { ItemsSource = new[] { "Standard" }, SelectedIndex = 0 };
+                var row = new SettingRow { Label = "Terminaltastaturgenveje", Content = picker };
+                Show(window, new SettingsGroup { Items = { row }, Width = 700 });
+
+                Assert.Equal(wraps, row.IsWrapped);
+                var label = Part<TextBlock>(row, "PART_Label");
+                if (wraps)
+                {
+                    // Under it, the control leaves the label more of the row
+                    // than the two could share side by side.
+                    Assert.True(picker.TranslatePoint(default, row)!.Value.Y >= label.TranslatePoint(default, row)!.Value.Y + label.Bounds.Height);
+                    Assert.True(label.Bounds.Width + picker.Bounds.Width > row.Bounds.Width - row.Padding.Left - row.Padding.Right);
+                }
+                else
+                {
+                    Assert.Single(label.TextLayout.TextLines);
+                }
+            },
+            textScale);
+
+    /// <summary>
     /// A switch takes its own width, not the group's control column: the
     /// label and description fill the row up to the switch. Reserving a
     /// 300-point column for a 38-point switch wrapped a three-word setting

@@ -11,20 +11,21 @@ AgentWorkspaceView	trimmed	Border#PART_Surface[0]/ContentPresenter[0]/TextBlock[
 BrowserRuntimePanelView	trimmed	Grid[0]/Border[0]/TextBlock#AddressDisplay[0]
 
 # In the narrowest Files panel the Size and Modified headings give way to the
-# name column, and the preview's Preview/Source strip is narrower than its
-# labels. asura-z756.
+# name column, which is the one a person reads; each heading's tooltip has
+# the whole word, and the columns are theirs to widen.
 FileRuntimePanelView	trimmed	ContentPresenter#PART_ContentPresenter[0]/Grid[0]/TextBlock[0]
-FileRuntimePanelView	trimmed	Border#SegmentRoot[0]/ContentPresenter[0]/TextBlock[0]
-
-# In the narrowest Kubernetes inspector the metrics-provider prompt and the
-# five tabs are wider than the inspector. asura-z756.
-KubernetesInspectorOverviewView	trimmed	ContentPresenter#PART_ContentPresenter[0]/Grid[0]/TextBlock#PlaceholderTextBlock[0]
-KubernetesRuntimePanelView	trimmed	Border#SegmentRoot[0]/ContentPresenter[0]/TextBlock[0]
 
 # A resource's name is data and shortens in the middle when a language's
 # longer column headings take more of the table.
 KubernetesRuntimePanelView	trimmed	Grid#PART_CellRoot[0]/ContentPresenter[0]/TextBlock[0]
 
-# The narrow chooser cuts its last row in English too; a longer description
-# moves the cut up into the tile's title. asura-w0l1.
-LauncherView	cut	Border#PART_Surface[0]/StackPanel[0]/TextBlock#PART_Title[0]
+# At 250% in the smallest window a pop-up's value can be wider than the page:
+# the pop-up is already under its label at the row's whole width, so the value
+# ends in an ellipsis there and is whole in the menu it opens.
+AppearanceSettingsPageView	trimmed	ContentControl#ContentPresenter[0]/ContentPresenter#PART_ContentPresenter[0]/TextBlock[0]
+
+# The Appearance preview is a miniature in a frame of a set height. At 250%
+# the frame shows only its corner and the sample buttons are outside it, in
+# English too ("New Tab" overflows, "Cancel" is cut); a language only changes
+# which of the two each label is counted as. asura-zltv.
+AppearanceSettingsPageView	overflow	WrapPanel[0]/Border[1]/TextBlock[0]

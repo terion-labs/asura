@@ -66,7 +66,7 @@ public sealed partial class GitRuntimePanelViewModel
     private void RecordActivity(DateTimeOffset started, GitResult<GitUnit> result)
     {
         Activity.Insert(0, result is GitResult<GitUnit>.Failure failure
-            ? new(started, GitText.ActivityFailureOutcome(failure.Error.Code.ToString(), failure.Error.Code.ToString()), failure.Error.Message)
+            ? new(started, GitText.ActivityFailureOutcome(failure.Error.Code.ToString()), failure.Error.Message)
             : new(started, GitText.ActivitySucceeded, GitText.ActivityRefreshed));
         while (Activity.Count > 100)
         {
