@@ -100,13 +100,7 @@ const boundaries = [
           </div>
         </div>
         <div class="workspace-shots">
-          <figure class="workspace-shot">
-            <Screenshot
-              file="overlay-command-palette.webp"
-              alt="Asura command palette searching commands, connections, saved screens, workspaces, and sessions"
-            />
-            <figcaption>Command palette reaching every panel, SSH connection, saved screen, and recent session.</figcaption>
-          </figure>
+          <SessionContinuity />
           <figure class="workspace-shot">
             <Screenshot
               file="settings-workspaces.webp"

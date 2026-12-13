@@ -72,6 +72,7 @@ const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
     <section
       v-for="(example, idx) in useCase.examples"
       :key="example.title"
+      :id="'animation' in example ? example.animation : undefined"
       :class="['section', { 'section--alt': idx % 2 === 1 }]"
     >
       <div :class="['wrap', 'example', { 'example--flip': idx % 2 === 1 }]">
@@ -83,8 +84,10 @@ const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
             <li v-for="point in example.points" :key="point">{{ point }}</li>
           </ul>
         </div>
+        <SessionContinuity v-if="'animation' in example" class="example__visual" />
         <Screenshot
-          class="example__shot"
+          v-else
+          class="example__visual"
           :file="example.shot"
           :alt="example.alt"
         />
@@ -223,7 +226,7 @@ const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
   order: 2;
 }
 
-.example--flip .example__shot {
+.example--flip .example__visual {
   order: 1;
 }
 
@@ -315,7 +318,7 @@ const otherUseCases = useCases.filter(item => item.slug !== useCase.slug)
   }
 
   .example--flip .example__copy,
-  .example--flip .example__shot {
+  .example--flip .example__visual {
     order: initial;
   }
 }

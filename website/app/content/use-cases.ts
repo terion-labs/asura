@@ -5,14 +5,12 @@ export interface UseCaseComparison {
   after: string
 }
 
-export interface UseCaseExample {
+export type UseCaseExample = {
   tag: string
   title: string
   scenario: string
   points: string[]
-  shot: string
-  alt: string
-}
+} & ({ shot: string; alt: string } | { animation: 'continuity' })
 
 export interface UseCase {
   slug: string
@@ -96,8 +94,7 @@ export const useCases: UseCase[] = [
           'Zero server-side daemon or agent to install — if neither tmux nor Screen exists, Asura falls back cleanly to plain SSH.',
           'Pull up any saved host, screen, or panel instantly from the command palette or global Quick Terminal.',
         ],
-        shot: 'overlay-command-palette.webp',
-        alt: 'Asura command palette searching commands, connections, screens, workspaces, and sessions',
+        animation: 'continuity',
       },
       {
         tag: 'Real-world example 03',
@@ -259,8 +256,8 @@ export const useCases: UseCase[] = [
           'Swap or pause a workspace’s route from the title bar without affecting other workspaces or other apps on your machine.',
           'Built-in kill switch stops routed workspace traffic if a tunnel drops instead of leaking onto your direct connection.',
         ],
-        shot: 'workspace-browser-remote.webp',
-        alt: 'Embedded Chromium browser routed through an SSH tunnel loading a private internal application',
+        shot: 'settings-networking.webp',
+        alt: 'Networking routes with Personal WireGuard as the default and Corporate AnyConnect assigned to the Field workspace',
       },
       {
         tag: 'Real-world example 02',
@@ -407,8 +404,8 @@ export const useCases: UseCase[] = [
       headline: 'An AI agent that uses your tools.',
       emphasis: 'Under your control.',
       lede: 'Most AI assistants are trapped in a code editor or fire off shell commands blindly. Asura’s in-process agent works inside the exact SSH terminals, private browsers, databases, and clusters you already opened — pausing for approval before changing state.',
-      shot: 'workspace-kubernetes-agent.webp',
-      alt: 'Asura Kubernetes panel next to the AI Agent proposing a deployment scale from 2 to 3 replicas with Deny and Approve Once buttons',
+      shot: 'workspace-agent-approval.webp',
+      alt: 'Asura AI Agent waiting for approval to open fleet.example.dev in the embedded browser beside an SSH terminal',
     },
     comparisons: [
       {
@@ -435,8 +432,8 @@ export const useCases: UseCase[] = [
           'Kubernetes and desktop app automation start Off by default until you explicitly enable them.',
           'Raw secrets pasted into chat stay redacted by default before messages leave your computer.',
         ],
-        shot: 'workspace-kubernetes-logs.webp',
-        alt: 'Asura Kubernetes panel inspecting pods and streaming container logs before proposing a cluster change',
+        shot: 'workspace-kubernetes-agent.webp',
+        alt: 'Kubernetes deployment approval showing the target cluster and a proposed change from two replicas to three',
       },
       {
         tag: 'Real-world example 02',
@@ -448,8 +445,8 @@ export const useCases: UseCase[] = [
           'Press any key in a terminal the agent is using and its input lease is revoked immediately.',
           'Switch models mid-conversation without losing visible chat history or workspace context.',
         ],
-        shot: 'workspace-browser-remote.webp',
-        alt: 'Embedded browser routed through production-api SSH tunnel displaying a private localhost web page',
+        shot: 'workspace-agent.webp',
+        alt: 'Asura AI Agent running a command in the highlighted production-api terminal with a Cancel Action button',
       },
       {
         tag: 'Real-world example 03',
@@ -461,8 +458,8 @@ export const useCases: UseCase[] = [
           'Localhost MCP server is off by default; when enabled, external agents inherit Asura’s permissions, approvals, and audit trail.',
           'Turn AI off completely anytime — every panel in Asura is a full-featured native tool on its own.',
         ],
-        shot: 'workspace-terminals.webp',
-        alt: 'Multi-host terminal grid inside Asura showing SSH, local, and Docker sessions',
+        shot: 'settings-sheet-ai-provider.webp',
+        alt: 'New AI Provider settings showing the OpenAI endpoint, default model, and API key authentication',
       },
     ],
     faqs: [

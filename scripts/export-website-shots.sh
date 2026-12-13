@@ -37,7 +37,8 @@ site_routes=(
     settings-workspaces
     settings-workspace-editor-networking
     settings-workspace-editor-isolated
-    overlay-command-palette
+    settings-networking
+    settings-sheet-ai-provider
     overlay-new-panel
 )
 
