@@ -1,10 +1,17 @@
 <script setup lang="ts">
 import {
   ArrowUp, Bot, Box, Check, ChevronDown, CircleCheck, Cloud, Columns2,
-  Maximize, Minus, RefreshCw, Search, Shield, X,
+  Maximize, Minus, RefreshCw, Search, Shield, SquareTerminal, X,
 } from '@lucide/vue'
 
-const props = defineProps<{ time: number, openAgent: number, ask: number, review: number, approve: number, glow: number }>()
+const props = defineProps<{
+  time: number
+  openAgent: number
+  ask: number
+  review: number
+  approve: number
+  glow: number
+}>()
 const approval = ref<HTMLElement>()
 const composer = ref<HTMLElement>()
 defineExpose({ approval, composer })
@@ -14,53 +21,61 @@ const progress = (start: number, length = 200) => Math.min(1, Math.max(0, (props
 const sent = computed(() => props.time >= props.ask + 1300)
 const approved = computed(() => props.time >= props.approve)
 const pods = [
-  { id: 'k4h2s', previous: 'gnf8x', node: 'worker-01' },
-  { id: 'q69cx', previous: 'vh9wp', node: 'worker-02' },
-  { id: 'f8dzn', previous: 'sw5dk', node: 'worker-03' },
+  { id: 'k4h2s', node: 'worker-01' },
+  { id: 'q69cx', node: 'worker-02' },
+  { id: 'f8dzn', node: 'worker-03' },
 ]
-const replaced = computed(() => Math.floor(progress(props.approve, 1500) * pods.length))
-const healthy = computed(() => replaced.value === pods.length)
+const command = './relay migrate 042'
+const applied = computed(() => props.time >= props.approve + 1300)
 </script>
 
 <template>
   <div class="cluster" :class="{ expanded: time < openAgent }">
-    <div class="workload">
-      <div v-if="glow" class="takeover" :style="{ opacity: glow }" />
-      <div class="bar">
-        <i /><strong>Staging <ChevronDown /></strong> Kubernetes
-        <span /><RefreshCw /><Minus /><Maximize /><Columns2 /><X />
-      </div>
-      <div class="resources">
-        <aside>
-          <b><Cloud /> staging</b>
-          <div class="faint"><ChevronDown /> Cluster</div>
-          <div>Nodes</div><div>Namespaces</div><div>Events</div>
-          <div class="faint"><ChevronDown /> Workloads</div>
-          <div class="selected">Pods</div>
-          <div>Deployments</div><div>Replica Sets</div><div>Jobs</div>
-        </aside>
-        <div class="list">
-          <div class="tools"><b>Pods</b> <strong>staging <ChevronDown /></strong><span class="search"><Search /> relay</span></div>
-          <div class="row head"><span>Name</span><span>Ready</span><span class="node">Node</span><span>Status</span></div>
-          <div v-for="(pod, index) in pods" :key="pod.id" class="row" :class="{ selected: index === 2 }">
-            <span>relay-{{ index < replaced ? '59d7b-' + pod.previous : '7bd9c-' + pod.id }}</span>
-            <span>1/1</span><span class="node">{{ pod.node }}</span><span class="ok">Running</span>
-          </div>
-          <div class="inspector">
-            <b><Box /> {{ healthy ? 'relay-59d7b-sw5dk' : 'relay-7bd9c-f8dzn' }}</b>
-            <div class="tabs"><span>Overview</span><span class="selected">Logs</span><span>Ports</span><span>Actions</span></div>
-            <div class="tools">Container <strong>relay <ChevronDown /></strong> <span class="ok">● Follow</span></div>
-            <div class="logs">
-              <div>INFO   Starting relay:{{ healthy ? 'v41' : 'v42' }}</div>
-              <div class="extra">INFO   Connected to PostgreSQL</div>
-              <div class="ok">GET    /healthz    200</div>
-              <template v-if="!healthy">
+    <div class="panels">
+      <div class="workload">
+        <div v-if="glow && !approved" class="takeover" :style="{ opacity: glow }" />
+        <div class="bar">
+          <i /><strong>Staging <ChevronDown /></strong> Kubernetes
+          <span /><RefreshCw /><Minus /><Maximize /><Columns2 /><X />
+        </div>
+        <div class="resources">
+          <aside>
+            <b><Cloud /> staging</b>
+            <div class="faint"><ChevronDown /> Cluster</div>
+            <div>Nodes</div><div>Namespaces</div><div>Events</div>
+            <div class="faint"><ChevronDown /> Workloads</div>
+            <div class="selected">Pods</div>
+            <div>Deployments</div><div>Replica Sets</div><div>Jobs</div>
+          </aside>
+          <div class="list">
+            <div class="tools"><b>Pods</b> <strong>staging <ChevronDown /></strong><span class="search"><Search /> relay</span></div>
+            <div class="row head"><span>Name</span><span>Ready</span><span class="node">Node</span><span>Status</span></div>
+            <div v-for="(pod, index) in pods" :key="pod.id" class="row" :class="{ selected: index === 2 }">
+              <span>relay-7bd9c-{{ pod.id }}</span>
+              <span>1/1</span><span class="node">{{ pod.node }}</span><span class="ok">Running</span>
+            </div>
+            <div class="inspector">
+              <b><Box /> relay-7bd9c-f8dzn</b>
+              <div class="tabs"><span>Overview</span><span class="selected">Logs</span><span>Ports</span><span>Actions</span></div>
+              <div class="logs">
+                <div>INFO   Starting relay:v42</div>
+                <div class="ok">GET    /healthz    200</div>
                 <div class="bad">POST   /api/bookings    500</div>
                 <div class="bad">ERROR  column "zone_id" does not exist</div>
-              </template>
-              <div v-else class="ok">GET    /readyz     200</div>
+              </div>
             </div>
           </div>
+        </div>
+      </div>
+      <div class="pod">
+        <div v-if="glow && approved" class="takeover" :style="{ opacity: glow }" />
+        <div class="bar"><SquareTerminal /> relay-7bd9c-f8dzn <span /> staging <Columns2 /><X /></div>
+        <div class="output">
+          <div>$ ./relay migrate status</div>
+          <div class="amber">Pending  042_add_zone_id</div>
+          <div>$ {{ command.slice(0, Math.floor(command.length * progress(approve + 100, 700))) }}</div>
+          <div v-if="applied" class="ok">✓ 042 applied · bookings.zone_id</div>
+          <div v-else-if="time >= approve + 800">Applying 042…</div>
         </div>
       </div>
     </div>
@@ -81,23 +96,22 @@ const healthy = computed(() => replaced.value === pods.length)
           transform: `translateY(${(1 - progress(ask + 1300)) * 14}px)`,
         }">{{ prompt }}</p>
         <div class="activity" :style="{ opacity: progress(ask + 1500) }">
-          <Check v-if="time >= ask + 2200" /><Search v-else /> {{ time < ask + 2200 ? 'Reading pod logs…' : 'Read logs · deployment/relay' }}
+          <Check v-if="time >= ask + 2200" /><Search v-else /> {{ time < ask + 2200 ? 'Reading pod logs…' : 'Checked logs and migration status' }}
         </div>
-        <p :style="{ opacity: progress(ask + 2200) }">v42 needs a <b>zone_id</b> column that staging lacks. I can restore v41 and leave the database untouched.</p>
+        <p :style="{ opacity: progress(ask + 2200) }">v42 expects <b>zone_id</b>. Migration 042 adds it to <b>bookings</b>. Apply it on staging?</p>
         <div class="review" :style="{ opacity: progress(review) }">
           <b :class="approved ? 'ok' : 'amber'">
             <component :is="approved ? CircleCheck : Shield" />
             {{ approved ? 'Approved once' : 'Approval required' }}
           </b>
           <div class="change">
-            <span>staging · deployment/relay</span>
-            <div class="bad">− image: relay:v42</div>
-            <div class="ok">+ image: relay:v41</div>
+            <span>staging · relay-7bd9c-f8dzn</span>
+            <div class="amber">{{ command }}</div>
           </div>
           <div class="buttons" :style="{ visibility: approved ? 'hidden' : 'visible' }"><strong>Deny</strong><strong ref="approval">Approve Once</strong></div>
-          <div v-if="approved" class="rollout" :class="{ ok: healthy }">
-            <span v-for="i in 3" :key="i" :class="{ up: i <= replaced }" />
-            {{ healthy ? 'v41 ready' : 'Rolling back…' }} {{ replaced }}/3
+          <div v-if="approved" class="result" :class="{ ok: applied }">
+            <CircleCheck v-if="applied" />
+            {{ applied ? 'Migration 042 applied' : 'Running migration…' }}
           </div>
         </div>
       </div>
@@ -122,7 +136,10 @@ const healthy = computed(() => replaced.value === pods.length)
   min-height: 0;
   overflow: hidden;
 }
-.workload { grid-area: 1 / 1; position: relative; }
+.panels { grid-area: 1 / 1; display: grid; grid-template-rows: 1fr auto; gap: .55em; min-height: 0; }
+.workload, .pod { position: relative; }
+.pod { background: #1c1c1c; border: 1px solid #414141; border-radius: .75em; overflow: hidden; }
+.output { font: 1em/1.55 var(--mono); padding: .7em 1.1em; height: 7.6em; }
 /* ShellAgentPanelGlowShadow scaled with the simulated panel's type size. */
 .takeover {
   position: absolute;
@@ -137,11 +154,11 @@ const healthy = computed(() => replaced.value === pods.length)
     inset 0 0 3.2em #ff84007a,
     inset 0 0 1.1em #ff8400c0;
 }
-.expanded .workload { grid-column: 1 / -1; }
+.expanded .panels { grid-column: 1 / -1; }
 .agent { grid-area: 1 / 2; }
 .workload, .agent { background: #141414; border: 1px solid #cc7a24; border-radius: .75em; overflow: hidden; }
 .agent { display: flex; flex-direction: column; background: #232323; border-color: #414141; }
-.bar, .tools, .tabs, .rollout, aside div, strong, b, .search, .activity, .buttons, .composer {
+.bar, .tools, .tabs, .result, aside div, strong, b, .search, .activity, .buttons, .composer {
   display: flex;
   align-items: center;
   gap: .6em;
@@ -166,9 +183,8 @@ strong, .search, .mode { background: #3a3a3a; border-radius: .35em; padding: .35
 .bad { color: #ff9288; }
 .inspector { border-top: 1px solid #414141; background: #202020; flex: 1; }
 .list { display: flex; flex-direction: column; }
-.tabs { margin-top: 1em; padding: .2em; background: #181818; }
+.tabs { margin: .65em 0; padding: .2em; background: #181818; }
 .tabs span { padding: .4em 0; text-align: center; flex: 1; }
-.inspector .tools { padding-inline: 0; }
 .logs .bad { background: #402724; }
 .logs, .change { font: .96em/1.8 var(--mono); white-space: pre; }
 .thread { padding: 1.3em; line-height: 1.5; font-size: 1.08em; }
@@ -180,9 +196,7 @@ strong, .search, .mode { background: #3a3a3a; border-radius: .35em; padding: .35
 .change span { color: #ccc; font: .96em var(--sans); }
 .buttons strong { flex: 1; justify-content: center; padding: .55em .2em; }
 .buttons strong:last-child, .composer svg { background: #b96104; color: white; font-weight: 700; }
-.rollout { position: absolute; bottom: 1em; font-size: .94em; min-height: 2.7em; }
-.rollout span { background: #63523c; height: .48em; width: 1.6em; border-radius: .15em; }
-.rollout .up { background: #75d797; }
+.result { position: absolute; bottom: 1em; font-size: .94em; min-height: 2.7em; }
 .composer { padding: .9em; background: #181818; border: 1px solid #414141; border-radius: .6em; margin: auto 1em 1em; min-height: 4.7em; justify-content: space-between; }
 .cluster .composer :deep(svg.lucide) { padding: .4em; border-radius: 50%; width: 2em; height: 2em; }
 @container (max-width: 1000px) {
@@ -194,22 +208,24 @@ strong, .search, .mode { background: #3a3a3a; border-radius: .35em; padding: .35
 @container (max-width: 695px) {
   .cluster { grid-column: 1; grid-template-columns: 1fr; grid-template-rows: auto 1fr; font-size: 1em; }
   .agent { grid-area: 2 / 1; }
-  .expanded .workload { grid-row: 1 / -1; }
+  .expanded .panels { grid-row: 1 / -1; }
   .expanded .inspector { padding: 1em; }
-  .expanded .inspector b, .expanded .tabs, .expanded .inspector .tools, .expanded .list > .tools { display: flex; }
+  .expanded .inspector b, .expanded .tabs, .expanded .list > .tools { display: flex; }
   .expanded .row { padding-block: .7em; }
   .expanded .logs { line-height: 2; }
-  .node, .inspector b, .inspector .tools, .tabs, .extra, .tools .search, .resources .tools { display: none; }
+  .node, .inspector b, .tabs, .tools .search, .resources .tools { display: none; }
   .bar { height: 2.45em; }
   .row { grid-template-columns: 2fr .78fr 1fr; padding-block: .3em; }
   .inspector { padding: .5em 1em; }
-  /* Keep the agent pane anchored when the shorter, healthy logs replace the error. */
-  .logs { min-height: 7.2em; }
+  .cluster:not(.expanded) .row { display: none; }
+  .cluster:not(.expanded) .logs { line-height: 1.45; }
+  .cluster:not(.expanded) .logs div:first-child { display: none; }
+  .cluster:not(.expanded) .output { font-size: .96em; line-height: 1.42; height: 6.5em; padding: .35em 1em; }
   .thread { padding: .65em 1em; }
   .question { padding: .5em .8em; }
   .activity, .review { margin: .55em 0; }
   .review { padding: .6em; }
-  .rollout { bottom: .6em; }
+  .result { bottom: .6em; }
   .change { margin: .45em 0; padding: .4em .7em; }
   .composer { padding: .55em; min-height: 3.6em; }
 }

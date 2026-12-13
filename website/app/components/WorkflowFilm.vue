@@ -52,11 +52,11 @@ const caption = computed(() => {
   if (time.value < attempt + 450) return 'Switch SSH hosts and test the booking on staging.'
   if (time.value < openCluster) return 'Booking failed. The API returned a 500.'
   if (time.value < ask + 2200) return 'Ask the AI agent to investigate in Kubernetes.'
-  if (time.value < approve) return 'Review the image change before the agent applies it.'
-  if (time.value < backToApp) return 'Watch the previous version roll out across three pods.'
+  if (time.value < approve) return 'Review the pending migration for staging.'
+  if (time.value < backToApp) return 'Run migration 042 in the staging pod. Keep v42 live.'
   if (time.value < query - 700) return 'Retry the same booking on staging.'
-  if (!refreshed.value) return 'Check that PostgreSQL saved the booking.'
-  return 'Booking #1042 matches in the browser, API log, and database.'
+  if (!refreshed.value) return 'Check the booking and its zone in PostgreSQL.'
+  return 'PostgreSQL confirms booking #1042 with zone_id 7.'
 })
 
 const command = './deploy staging --follow'
@@ -66,15 +66,15 @@ const lines = [
   [2530, '✓ relay:v42 deployed', 'ok'],
   [switchHost + 270, 'GET   /                200', ''],
   [attempt + 390, 'POST  /api/bookings    500', 'error'],
-  [approve + 1530, '✓ relay:v41 restored', 'ok'],
+  [approve + 1530, 'INFO  migration 042 applied', 'ok'],
   [book + 220, 'POST  /api/bookings    201', 'ok'],
   [book + 550, '↳ created booking #1042', 'highlight'],
 ] as const
 const records = [
-  ['1042', 'West End', 'booked', '$14.00'],
-  ['1041', 'South Bank', 'en route', '$18.50'],
-  ['1040', 'Old Town', 'delivered', '$12.00'],
-  ['1039', 'West End', 'delivered', '$16.00'],
+  ['1042', 'West End', 'booked', '$14.00', '7'],
+  ['1041', 'South Bank', 'en route', '$18.50', '—'],
+  ['1040', 'Old Town', 'delivered', '$12.00', '—'],
+  ['1039', 'West End', 'delivered', '$16.00', '—'],
 ]
 
 const scrollLines = computed(() =>
@@ -191,7 +191,7 @@ onBeforeUnmount(() => {
         </div>
       </section>
 
-      <section class="pane sql" :class="{ active: time >= query }">
+      <section class="pane sql" :class="{ active: time >= query, migrated: refreshed }">
         <div class="title">
           <i /><Database /> PostgreSQL <ChevronDown /> <span class="muted">staging-web</span>
           <span class="spacer" /><Maximize /><X />
@@ -201,11 +201,11 @@ onBeforeUnmount(() => {
           <span class="spacer" />
           <span ref="run" class="run" :class="{ pressed: time >= query && !refreshed }"><Play fill="currentColor" /></span>
         </div>
-        <div class="record headings"><span>id</span><span>pickup</span><span>status</span><span>total</span></div>
+        <div class="record headings"><span>id</span><span>pickup</span><span>status</span><span>total</span><span v-if="refreshed">zone_id</span></div>
         <div class="rows">
           <div :style="{ transform: `translateY(${(progress(query + 300, 250) - 1) * 25}%)` }">
             <div v-for="row in records" :key="row[0]" class="record">
-              <span v-for="value in row" :key="value">{{ value }}</span>
+              <span v-for="value in row.slice(0, refreshed ? 5 : 4)" :key="value">{{ value }}</span>
             </div>
           </div>
         </div>
@@ -277,7 +277,7 @@ onBeforeUnmount(() => {
       />
       <span class="counter">0:{{ stamp }} / 0:{{ duration / 1000 }}</span>
     </div>
-    <p class="description">A developer deploys v42 from remote-dev-server. Booking a courier on staging fails. The developer switches to Kubernetes and opens the AI agent from the toolbar. The agent finds a missing database column in the logs. The developer approves restoring the v41 image. The same booking succeeds and appears in PostgreSQL as booking 1042.</p>
+    <p class="description">A developer deploys v42 from remote-dev-server. Booking a courier on staging fails. The developer switches to Kubernetes and opens the AI agent from the toolbar. The agent finds a missing database column in the logs. The developer approves the pending migration in the staging pod terminal. The app stays on v42. The retry succeeds. PostgreSQL shows booking 1042 with zone_id 7.</p>
   </div>
 </template>
 
@@ -375,6 +375,7 @@ onBeforeUnmount(() => {
 .statement span { color: #87bfff; }
 .statement .run { color: #83d1a2; padding: .5em; border-radius: .3em; background: #263a31; display: flex; }
 .record { display: grid; grid-template-columns: .68fr 1.25fr 1.12fr .85fr; font-size: .92em; }
+.migrated .record { grid-template-columns: .65fr 1.15fr 1.08fr .85fr .85fr; }
 .record span { padding: .45em 0 .45em 1em; border-right: 1px solid #333; }
 .record:nth-child(even) { background: #202020; }
 .headings { background: #2a2a2a; color: #d4d3d2; font-weight: 600; }
@@ -474,6 +475,7 @@ onBeforeUnmount(() => {
   .statement { padding: .4em 1em; line-height: 1.25; }
   .rows { height: calc(2 * 2.25em * .92); }
   .record span { padding-left: .65em; }
+  .migrated .record span { padding-left: .35em; }
   .controls { display: grid; grid-template-columns: 36px 1fr auto; gap: 2px 10px; padding: 8px 12px; }
   .caption { grid-column: 2 / -1; min-height: 2.7em; display: flex; align-items: center; }
   .controls input { grid-column: 2; width: 100%; }
