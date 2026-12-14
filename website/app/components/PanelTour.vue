@@ -1,5 +1,8 @@
 <script setup lang="ts">
-const props = defineProps<{ initial?: string }>()
+import type { PanelId } from '~/i18n/types'
+
+const props = defineProps<{ initial?: PanelId }>()
+const { m } = useI18n()
 
 // Fluent System Icons (20/regular), the same set the app's panel launcher uses.
 const icons: Record<string, string> = {
@@ -22,101 +25,41 @@ const icons: Record<string, string> = {
     'M14 3C15.6569 3 17 4.34315 17 6V14C17 15.6569 15.6569 17 14 17H6C4.34315 17 3 15.6569 3 14V6C3 4.34315 4.34315 3 6 3H14ZM6 4C4.89543 4 4 4.89543 4 6V14C4 15.1046 4.89543 16 6 16H14C15.1046 16 16 15.1046 16 14V6C16 4.89543 15.1046 4 14 4H6ZM8.50391 6C8.71376 6.00165 8.90012 6.13439 8.9707 6.33203L11.0771 12.2285L12.0527 10.2764C12.1374 10.107 12.3106 10 12.5 10H14.5C14.7761 10 15 10.2239 15 10.5C15 10.7761 14.7761 11 14.5 11H12.8086L11.4473 13.7236C11.3577 13.9028 11.1697 14.0111 10.9697 13.999C10.7699 13.9869 10.5966 13.8566 10.5293 13.668L8.48828 7.9541L7.46777 10.6758C7.39451 10.8708 7.20831 11 7 11H5.5C5.22386 11 5 10.7761 5 10.5C5 10.2239 5.22386 10 5.5 10H6.65332L8.03223 6.32422C8.106 6.12791 8.29418 5.99836 8.50391 6Z',
 }
 
-const panels = [
-  {
-    id: 'terminal',
-    label: 'Terminal',
-    icon: 'terminal',
-    shot: 'workspace-terminals.webp',
-    alt: 'Four terminal panels in a grid: two SSH hosts, a local shell, and a Docker container',
-    text: 'Native terminals powered by Ghostty (libghostty-vt) rendered directly in Avalonia. Supports Kitty graphics, clickable links, semantic prompt jumps, and tmux or GNU Screen reconnects over SSH.',
-  },
-  {
-    id: 'browser',
-    label: 'Browser',
-    icon: 'globe',
-    shot: 'workspace-browser-remote.webp',
-    alt: 'Embedded Chromium browser panel pointed at production-api over SSH loading localhost:3000',
-    text: 'Embedded Chromium with DevTools and WebAuthn. Select an SSH connection in the host picker and load remote localhost ports or internal hostnames directly through the tunnel. Browser cookies stay isolated per workspace.',
-  },
-  {
-    id: 'database',
-    label: 'Database',
-    icon: 'database',
-    shot: 'workspace-database.webp',
-    alt: 'Database panel showing a PostgreSQL table grid, inline row editor, and SQL bar',
-    text: 'PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, ClickHouse, DuckDB, Oracle, Firebird, CockroachDB, and Amazon Redshift. Browse tables, edit rows inline, and run schema-aware SQL locally or over your SSH tunnels.',
-  },
-  {
-    id: 'redis',
-    label: 'Redis',
-    icon: 'database',
-    shot: 'workspace-redis.webp',
-    alt: 'Redis panel with a key tree and JSON value view',
-    text: 'A key browser with type-aware views, search, TTLs, and pub/sub. JSON values render as trees, not strings. Standalone, Sentinel, and Cluster.',
-  },
-  {
-    id: 'docker',
-    label: 'Docker',
-    icon: 'box',
-    shot: 'workspace-docker-logs.webp',
-    alt: 'Docker panel streaming and searching container logs',
-    text: 'Containers, images, volumes, and networks for a local daemon or a remote engine. The Linux panel is read-only. On macOS, you can also manage containers. Stream and search logs or inspect container details.',
-  },
-  {
-    id: 'kubernetes',
-    label: 'Kubernetes',
-    icon: 'kube',
-    shot: 'workspace-kubernetes.webp',
-    alt: 'Kubernetes panel listing pods across namespaces with CPU and memory',
-    text: 'Contexts from your kubeconfig, namespaces, and workloads with live updates. Streaming pod logs, exec terminals, port forwards that open in a browser or database panel, manifests you can apply after review, Helm releases, and node drains.',
-  },
-  {
-    id: 'git',
-    label: 'Git',
-    icon: 'branch',
-    shot: 'workspace-git.webp',
-    alt: 'Git panel with staged files and a diff view',
-    text: 'On macOS, stage hunks, write commits and follow the commit graph. Branches, stash, rebase, cherry-pick, bisect, blame, conflicts, submodules, and signing. Work directly in your repository.',
-  },
-  {
-    id: 'files',
-    label: 'Files',
-    icon: 'folder',
-    shot: 'workspace-file-viewer.webp',
-    alt: 'File panel listing a remote directory',
-    text: 'One file panel for local disks, SFTP, FTP, S3, WebDAV, and SMB. Previews for text, images, PDFs, hex, and archives. Transfers queue in the background and survive panel moves.',
-  },
-  {
-    id: 'monitor',
-    label: 'Processes',
-    icon: 'gauge',
-    shot: 'workspace-process-monitor.webp',
-    alt: 'Processes panel with CPU and memory per process',
-    text: 'A live process list with CPU, memory, and PID, sortable and searchable. Point it at a remote host and it watches over plain SSH. No agent on the box.',
-  },
-  {
-    id: 'stats',
-    label: 'Statistics',
-    icon: 'pulse',
-    shot: 'workspace-statistics.webp',
-    alt: 'Statistics panel charting CPU, process memory, and network traffic',
-    text: 'CPU, process memory, and network receive and send charts for the machine you pick, local or remote. Nothing gets installed on the server to make it happen.',
-  },
+const panelDefs: readonly { id: PanelId; icon: string; shot: string }[] = [
+  { id: 'terminal', icon: 'terminal', shot: 'workspace-terminals.webp' },
+  { id: 'browser', icon: 'globe', shot: 'workspace-browser-remote.webp' },
+  { id: 'database', icon: 'database', shot: 'workspace-database.webp' },
+  { id: 'redis', icon: 'database', shot: 'workspace-redis.webp' },
+  { id: 'docker', icon: 'box', shot: 'workspace-docker-logs.webp' },
+  { id: 'kubernetes', icon: 'kube', shot: 'workspace-kubernetes.webp' },
+  { id: 'git', icon: 'branch', shot: 'workspace-git.webp' },
+  { id: 'files', icon: 'folder', shot: 'workspace-file-viewer.webp' },
+  { id: 'monitor', icon: 'gauge', shot: 'workspace-process-monitor.webp' },
+  { id: 'stats', icon: 'pulse', shot: 'workspace-statistics.webp' },
 ]
 
-const active = ref(panels.find(p => p.id === props.initial) ?? panels[0]!)
+const panels = computed(() =>
+  panelDefs.map((def) => {
+    const copy = m.value.panelTour.panels[def.id]
+    return { ...def, label: copy.label, alt: copy.alt, text: copy.text }
+  }),
+)
+
+const activeId = ref<PanelId>(
+  panelDefs.some(p => p.id === props.initial) ? props.initial! : panelDefs[0]!.id,
+)
+const active = computed(() => panels.value.find(p => p.id === activeId.value) ?? panels.value[0]!)
 </script>
 
 <template>
   <div class="tour">
-    <div class="tour__tabs" role="group" aria-label="Panels">
+    <div class="tour__tabs" role="group" :aria-label="m.panelTour.groupAria">
       <button
         v-for="p in panels"
         :key="p.id"
         :aria-pressed="active.id === p.id"
         :class="['tour__tab', { 'tour__tab--on': active.id === p.id }]"
-        @click="active = p"
+        @click="activeId = p.id"
       >
         <svg viewBox="0 0 20 20" aria-hidden="true">
           <path :d="icons[p.icon]" :fill-rule="p.icon === 'kube' ? 'evenodd' : undefined" />

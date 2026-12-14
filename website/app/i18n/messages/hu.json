@@ -1,0 +1,1066 @@
+{
+  "common": {
+    "brandHomeAria": "Asura kezdőlap",
+    "navigationAria": "Navigáció",
+    "mainNavAria": "Főmenü",
+    "darkModeAria": "Sötét mód",
+    "switchToLight": "Váltás világos módra",
+    "switchToDark": "Váltás sötét módra",
+    "githubAria": "Asura a GitHubon",
+    "languageAria": "Nyelv",
+    "languageMenuAria": "Nyelv kiválasztása",
+    "faqDefaultTitle": "GYIK",
+    "useCaseNotFound": "A felhasználási eset nem található"
+  },
+  "header": {
+    "workspace": "Munkaterület",
+    "ai": "AI és biztonság",
+    "security": "Biztonság",
+    "useCases": "Felhasználási esetek",
+    "getStarted": "Első lépések",
+    "github": "GitHub",
+    "download": "Letöltés"
+  },
+  "footer": {
+    "tagline": "Natív asztali munkaterület terminálokhoz, szerverekhez és fejlesztői eszközökhöz.",
+    "useCasesHeading": "Felhasználási esetek",
+    "productHeading": "Termék",
+    "projectHeading": "Projekt",
+    "workspacePanels": "Munkaterület és panelek",
+    "sessionContinuity": "Munkamenet-folytonosság",
+    "vpnsIsolation": "VPN-ek és VM-elkülönítés",
+    "aiSafety": "AI és biztonság",
+    "security": "Biztonság",
+    "download": "Letöltés",
+    "sourceOnGithub": "Forráskód a GitHubon",
+    "releases": "Kiadások",
+    "issues": "Hibajegyek",
+    "license": "AGPL-3.0-only",
+    "copyright": "© {year} Terion Labs",
+    "builtWith": "Natív fejlesztés .NET 10, Avalonia, libghostty-vt és Chromium alapokon."
+  },
+  "facts": {
+    "archAppleSilicon": "Apple silicon",
+    "fitsMacos": "macOS 13 vagy újabb",
+    "fitsDebian": "Debian, Ubuntu",
+    "fitsFedora": "Fedora, RHEL",
+    "fitsAppImage": "Frissítés az alkalmazásban",
+    "fitsTar": "Bármely disztribúció",
+    "providerOpenAiCompatible": "Bármely OpenAI-kompatibilis végpont",
+    "fileProviderLocalDisk": "helyi lemez",
+    "networkRouteTailscale": "Tailscale kilépési csomópont",
+    "networkRouteProxy": "SOCKS5, HTTP vagy HTTPS proxy",
+    "platformShipped": "macOS 13 vagy újabb, Apple silicon platformon",
+    "platformLinux": "Linux x64 és arm64 rendszereken, X11 vagy XWayland alatt",
+    "platformUpcoming": "A Windows-verzió már készül"
+  },
+  "downloadButton": {
+    "downloadForOs": "Letöltés ({os})",
+    "download": "Letöltés",
+    "otherDownloadsAria": "További letöltések",
+    "downloadsMenuAria": "Letöltések",
+    "upcomingNote": "{upcoming}."
+  },
+  "downloadSection": {
+    "titleStandalone": "Összes letöltés",
+    "titleEmbedded": "Az Asura letöltése",
+    "lede": "Ingyenes és nyílt forráskódú (AGPL-3.0-only). Korai alfa macOS-re és Linuxra. A Windows-verzió már készül.",
+    "macosSubtitle": "Apple silicon · macOS 13 vagy újabb",
+    "downloadZip": ".zip letöltése",
+    "macosNote": "Aláírt és hitelesített. Az alkalmazáson belül frissül.",
+    "archAria": "Processzorarchitektúra",
+    "linuxSubtitle": "Aláíratlan buildek · X11 vagy XWayland",
+    "linuxNote": "Csak az AppImage frissül az alkalmazáson belül. [Telepítési útmutató](linuxInstall)",
+    "releaseNotes": "Kiadási megjegyzések és SHA-256 ellenőrző összegek",
+    "buildFromSource": "Fordítás forráskódból"
+  },
+  "screenshot": {
+    "enlargeAria": "Képernyőkép nagyítása: {alt}",
+    "previewAria": "Képernyőkép előnézete",
+    "zoomOutAria": "Kicsinyítés",
+    "zoomInAria": "Nagyítás",
+    "closePreviewAria": "Előnézet bezárása"
+  },
+  "useCaseList": {
+    "titleOthers": "További felhasználási esetek.",
+    "titleDefault": "Valós munkakörnyezetek, amelyekre már ma átállhatsz.",
+    "lede": "Akár Linux-szervereket kezelsz SSH-n, Kubernetes-klasztereket üzemeltetsz, ügyfél-VPN-ek között váltasz, vagy helyben fejlesztesz full-stack alkalmazásokat — nézd meg, hogyan illeszkedik az Asura a napi munkádhoz."
+  },
+  "sessionContinuity": {
+    "laptop": "Laptop",
+    "server": "Szerver",
+    "reconnecting": "Újracsatlakozás…",
+    "reattached": "Újrakapcsolódva",
+    "connected": "Csatlakozva",
+    "remoteBuild": "Távoli build",
+    "complete": "Kész",
+    "running": "Fut",
+    "captionAttached": "Az Asura újracsatlakozik és helyreállítja a kihagyott kimenetet.",
+    "captionOffline": "Megszakad a Wi-Fi. A build tovább fut a szerveren.",
+    "captionStart": "Indíts el egy buildet SSH-n bekapcsolt munkamenet-folytonossággal.",
+    "replayAria": "SSH-újracsatlakozás újrajátszása",
+    "playAria": "SSH-újracsatlakozás lejátszása",
+    "pauseAria": "SSH-újracsatlakozás szüneteltetése",
+    "description": "Egy build fut a szerveren tmuxban, miközben a laptop elveszíti a Wi-Fi kapcsolatot. Az Asura újracsatlakozik ugyanahhoz a shellhez, és megjeleníti a befejezett buildet."
+  },
+  "workflowFilm": {
+    "groupAria": "Animált példa egy full-stack telepítésre",
+    "showcaseAria": "Az Asura asztali alkalmazás előnézete",
+    "aiAgentTooltip": "AI-ügynök",
+    "staging": "Staging",
+    "development": "Fejlesztés",
+    "bikeCourier": "Biciklis futár",
+    "bookingNumber": "#1042-es foglalás",
+    "bookingFailed": "A foglalás sikertelen. Próbáld újra.",
+    "courierBooked": "Futár lefoglalva",
+    "bookingProgress": "Foglalás…",
+    "tryAgain": "Újrapróbálás",
+    "bookCourier": "Futár rendelése",
+    "loading": "Betöltés…",
+    "ready": "Kész",
+    "eta": "18 perc",
+    "replayAria": "Animáció újrajátszása",
+    "playAria": "Animáció lejátszása",
+    "pauseAria": "Animáció szüneteltetése",
+    "positionAria": "Animáció pozíciója",
+    "positionValueText": "{current} / {total} másodperc",
+    "description": "Egy fejlesztő telepíti a v42-es verziót a remote-dev-server gépről Tailneten keresztül. A futárrendelés stagingen hibára fut. A fejlesztő átvált a Kubernetes nézetre, és megnyitja az AI-ügynököt az eszköztárról. Az ügynök megtalálja a hiányzó adatbázis-oszlopot a naplókban. A fejlesztő jóváhagyja a függőben lévő migrációt a staging pod termináljában. Az alkalmazás a v42 verzión marad. Az újrapróbálás sikeres. A PostgreSQL a 1042-es foglalást mutatja 7-es zone_id értékkel.",
+    "captions": [
+      "Telepítsd a v42 verziót a távoli fejlesztői szerverről.",
+      "Válts SSH-gépet és teszteld a foglalást stagingen.",
+      "A foglalás sikertelen. Az API 500-as hibát adott vissza.",
+      "Kérd meg az AI-ügynököt, hogy vizsgálja meg a hibát Kubernetesben.",
+      "Ellenőrizd a staginghez függőben lévő migrációt.",
+      "Futtasd a 042-es migrációt a staging podban. A v42 maradjon élesben.",
+      "Próbáld újra ugyanazt a foglalást stagingen.",
+      "Ellenőrizd a foglalást és a zónáját PostgreSQL-ben.",
+      "A PostgreSQL megerősíti a #1042-es foglalást zone_id = 7 értékkel."
+    ]
+  },
+  "rolloutPanel": {
+    "staging": "Staging",
+    "cluster": "Klaszter",
+    "nodes": "Csomópontok",
+    "namespaces": "Névterek",
+    "events": "Események",
+    "workloads": "Munkaterhelések",
+    "pods": "Podok",
+    "deployments": "Deploymentek",
+    "replicaSets": "ReplicaSetek",
+    "jobs": "Jobok",
+    "colName": "Név",
+    "colReady": "Kész",
+    "colNode": "Csomópont",
+    "colStatus": "Állapot",
+    "statusRunning": "Fut",
+    "tabOverview": "Áttekintés",
+    "tabLogs": "Naplók",
+    "tabPorts": "Portok",
+    "tabActions": "Műveletek",
+    "aiAgent": "AI-ügynök",
+    "modeAsk": "Kérdezés",
+    "prompt": "A telepítés óta hibáznak a foglalások. Javítsd stagingen.",
+    "readingLogs": "Pod naplóinak olvasása…",
+    "checkedLogs": "Naplók és migrációs állapot ellenőrizve",
+    "agentSummary": "A v42 a **zone_id** oszlopot várja. A 042-es migráció hozzáadja a **bookings** táblához. Alkalmazzam stagingen?",
+    "approvedOnce": "Egyszer jóváhagyva",
+    "approvalRequired": "Jóváhagyás szükséges",
+    "deny": "Elutasítás",
+    "approveOnce": "Jóváhagyás egyszer",
+    "migrationApplied": "042-es migráció alkalmazva",
+    "runningMigration": "Migráció futtatása…",
+    "composerPlaceholder": "Kérdezd az Asurát…"
+  },
+  "panelTour": {
+    "groupAria": "Panelek",
+    "panels": {
+      "terminal": {
+        "label": "Terminál",
+        "alt": "Négy terminálpanel rácsban: két SSH-gép, egy helyi shell és egy Docker-konténer",
+        "text": "Ghostty (libghostty-vt) alapú natív terminálok közvetlenül Avaloniában renderelve. Támogatja a Kitty-grafikát, a kattintható hivatkozásokat, a szemantikus prompt-ugrást, valamint a tmux vagy GNU Screen újracsatlakozást SSH-n."
+      },
+      "browser": {
+        "label": "Böngésző",
+        "alt": "Beágyazott Chromium böngészőpanel a production-api SSH-kapcsolatra irányítva, a localhost:3000 címet töltve",
+        "text": "Beágyazott Chromium DevTools és WebAuthn támogatással. Válassz ki egy SSH-kapcsolatot a gépválasztóban, és nyisd meg közvetlenül a távoli localhost portokat vagy belső gépneveket az alagúton át. A sütik munkaterületenként elkülönülnek."
+      },
+      "database": {
+        "label": "Adatbázis",
+        "alt": "Adatbázis panel PostgreSQL táblázattal, helyben szerkeszthető sorokkal és SQL-sávval",
+        "text": "PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, ClickHouse, DuckDB, Oracle, Firebird, CockroachDB és Amazon Redshift. Böngéssz táblákat, szerkessz sorokat helyben, és futtass sématudatos SQL-t helyben vagy az SSH-alagutakon át."
+      },
+      "redis": {
+        "label": "Redis",
+        "alt": "Redis panel kulcsfával és JSON-érték nézettel",
+        "text": "Kulcsböngésző típustudatos nézetekkel, kereséssel, TTL-ekkel és pub/sub támogatással. A JSON-értékek nyers szöveg helyett faként jelennek meg. Támogatja a Standalone, Sentinel és klaszter telepítéseket."
+      },
+      "docker": {
+        "label": "Docker",
+        "alt": "Docker panel élőben folyó és kereshető konténernaplókkal",
+        "text": "Konténerek, lemezképek, kötetek és hálózatok helyi daemonhoz vagy távoli motorhoz. Linuxon a panel csak olvasható. macOS-en a konténereket is kezelheted. Kövesd és keresd a naplókat, vagy vizsgáld meg a konténerek részleteit."
+      },
+      "kubernetes": {
+        "label": "Kubernetes",
+        "alt": "Kubernetes panel névterek szerinti pod-listával, CPU- és memóriahasználattal",
+        "text": "Kontextusok a kubeconfigodból, névterek és munkaterhelések élő frissítéssel. Folyamatos pod-naplók, exec terminálok, böngészőben vagy adatbázis panelben nyíló porttovábbítások, ellenőrzés után alkalmazható manifesztok, Helm-kiadások és csomópont-ürítés."
+      },
+      "git": {
+        "label": "Git",
+        "alt": "Git panel előkészített fájlokkal és diff nézettel",
+        "text": "macOS-en előkészíthetsz egyes változásblokkokat, írhatsz commitokat, és követheted a commit-gráfot. Ágak, stash, rebase, cherry-pick, bisect, blame, ütközések, almodulok és aláírás. Dolgozz közvetlenül a tárolódban."
+      },
+      "files": {
+        "label": "Fájlok",
+        "alt": "Fájlpanel egy távoli könyvtár listájával",
+        "text": "Egyetlen fájlpanel helyi lemezekhez, SFTP, FTP, S3, WebDAV és SMB kapcsolatokhoz. Előnézet szövegekhez, képekhez, PDF-ekhez, hexadecimális fájlokhoz és archívumokhoz. Az átvitelek a háttérben sorba állnak, és túlélik a panelek áthelyezését."
+      },
+      "monitor": {
+        "label": "Folyamatok",
+        "alt": "Folyamatok panel folyamatonkénti CPU- és memóriahasználattal",
+        "text": "Élő, rendezhető és kereshető folyamatlista CPU-, memória- és PID-adatokkal. Irányítsd egy távoli gépre, és sima SSH-n figyeli azt — szerveroldali ügynök nélkül."
+      },
+      "stats": {
+        "label": "Statisztikák",
+        "alt": "Statisztikák panel CPU-, folyamatmemória- és hálózatiforgalom-diagramokkal",
+        "text": "CPU-, folyamatmemória-, valamint bejövő és kimenő hálózatiforgalom-diagramok a kiválasztott helyi vagy távoli géphez. Semmit sem kell telepíteni a szerverre."
+      }
+    }
+  },
+  "home": {
+    "metaTitle": "Terminálok, szerverek és fejlesztői eszközök egy natív alkalmazásban",
+    "metaDescription": "Gyors, natív asztali munkaterület Ghostty terminálokkal, SSH-n irányított böngészővel, automatikus tmux/Screen folytonossággal, SQL- és Redis-kliensekkel, Dockerrel, Kubernetesszel, munkaterületenkénti VPN-ekkel és opcionális AI-ügynökkel. Semmit sem kell telepíteni a szerverekre.",
+    "heroHeadline1": "Terminálok, szerverek és adatok",
+    "heroHeadline2": "egyetlen natív ablakban.",
+    "heroLede": "Ghostty terminálok automatikus újracsatlakozással, SSH-n irányított böngésző, SQL- és Redis-kliensek, Docker, Kubernetes, munkaterületenkénti VPN-ek és opcionális AI-ügynök — natívan megépítve, szerveroldali telepítés nélkül.",
+    "seeAllPanels": "Mind a 10 panel megtekintése",
+    "availOpenSource": "Nyílt forráskódú (AGPL-3.0)",
+    "availEarlyAlpha": "Korai alfa",
+    "availMacos": "macOS",
+    "availAppleSilicon": " (Apple silicon)",
+    "availAndLinux": " és Linux",
+    "availNoElectron": "Nincs Electron",
+    "whyTitle": "Egy alkalmazás hat külön eszköz és egy törékeny VPN helyett.",
+    "whyLede": "A távoli szervereken való munka általában egy terminál, kézi porttovábbítások, egy adatbázis-kliens, egy SFTP-program, egy klaszter-irányítópult és egy rendszerszintű VPN összetákolását jelenti. Az Asura eleve összeköti őket.",
+    "advantages": [
+      {
+        "title": "Minden eszköz sima SSH-n működik",
+        "text": "Az Asurában minden panelnek van gépválasztója. Válts át egy terminált, böngészőt, adatbázist, Dockert, fájlkezelőt vagy folyamatfigyelőt Helyiről egy SSH-kapcsolatra, és minden azon a munkameneten fut. Semmit sem kell telepíteni a szerverekre."
+      },
+      {
+        "title": "Távoli localhost megnyitása ssh -L nélkül",
+        "text": "Ha egy fejlesztői szerver vagy belső felület egy távoli gép localhost:3000 címén figyel, irányítsd az Asura beépített Chromium paneljét arra az SSH-gépre, és írd be a címet. A forgalom és a DNS-feloldás a szerveren történik."
+      },
+      {
+        "title": "A munkamenetek túlélik az alvást, a Wi-Fi-szakadást és az újraindítást",
+        "text": "A távoli terminálok a szerveren már meglévő, kezelt tmux vagy GNU Screen munkamenetekben futnak. Csukd le a laptopot, válts hálózatot vagy indítsd újra az Asurát — a folyamatok tovább futnak, és automatikusan újracsatlakoznak teljes görgetési előzménnyel."
+      },
+      {
+        "title": "Külön VPN és VM munkaterületenként",
+        "text": "Futtass egy munkaterületet WireGuardon, egy másikat pedig Tailscale-en vagy Cisco AnyConnecten egyszerre — anélkül, hogy hozzányúlnál a laptopod útválasztási táblájához. A munkaterületet saját, perzisztens Linux VM-ben is futtathatod."
+      }
+    ],
+    "engineeringStrip": "Natív alapokon: **.NET 10**, **Avalonia**, **libghostty-vt** és **Chromium** — nincs Electron, nincs Node.js háttérfolyamat, nincs telemetria, [titkosított helyi tárolás](security), **AGPL-3.0-only**.",
+    "panelsTitle": "Tíz natív eszköz. Egy gépválasztó.",
+    "panelsLede": "Dokkolj, ossz meg és ments el bármilyen elrendezést egy képernyőként, amelyet egy kattintással újranyithatsz. Irányíts bármely panelt a helyi gépedre vagy egy SSH-szerverre.",
+    "panelsMore": "Teljes technológiai és platformtámogatás",
+    "continuityTitle": "Csukd le a laptopot.",
+    "continuityEmphasis": "A build tovább fut.",
+    "continuityLede": "A távoli terminálok életben maradnak a szerveren már megtalálható `tmux` vagy GNU Screen munkamenetben — szakadjon meg a Wi-Fi, válts hálózatot vagy indítsd újra az Asurát, pontosan ott folytathatod, ahol abbahagytad.",
+    "continuityPoints": [
+      {
+        "lead": "Automatikus SSH-újracsatlakozás:",
+        "body": "A kezelt `asura-*` munkamenetek elkülönülnek a többi tmux vagy Screen munkamenetedtől, és tisztán visszaállnak sima SSH-ra, ha egyik sincs telepítve."
+      },
+      {
+        "lead": "Mentett képernyők és munkamenet-visszaállítás:",
+        "body": "Nyiss meg egy teljes terminál-, böngésző-, SQL- és napló-elrendezést egy kattintással. A bezárt lapok újranyithatók, az összeomlás utáni helyreállítás pedig visszahozza a munkaterületedet."
+      }
+    ],
+    "continuityMore": "SSH és folytonossági példák",
+    "networkingTitle": "Két VPN. Egy laptop.",
+    "networkingEmphasis": "Nulla ütközés.",
+    "networkingLede": "Tartsd egyszerre nyitva a munkahelyi, saját, staging és ügyfélkörnyezeteket — mindegyiket saját lapokkal, titkosított böngészősütikkel és felhasználói téri hálózati útvonallal.",
+    "networkingPoints": [
+      {
+        "lead": "Munkaterületenkénti VPN-ek:",
+        "body": "Rendelj WireGuardot, OpenVPN-t, Cisco AnyConnectet, Tailscale kilépési csomópontot vagy SOCKS5/HTTP proxyt munkaterületenként. A gazdagép útválasztási táblája és a többi alkalmazás érintetlen marad."
+      },
+      {
+        "lead": "Beépített vészleállító:",
+        "body": "Ha megszakad az alagút, az irányított munkaterületi forgalom leáll ahelyett, hogy észrevétlenül a közvetlen kapcsolatodra váltana."
+      },
+      {
+        "lead": "Opcionális Linux VM-elkülönítés:",
+        "body": "Futtass egy munkaterületet saját, perzisztens Linux VM-ben macOS-en. Csak az általad csatolt gazdamappák láthatók benne."
+      }
+    ],
+    "networkingMore": "Többügyfeles VPN- és VM-példák",
+    "isolationTabsAria": "Munkaterület-elkülönítési nézetek",
+    "isolationTabNetwork": "Munkaterületenkénti VPN-ek",
+    "isolationTabVm": "Elszigetelt Linux VM",
+    "isolationShots": {
+      "network": {
+        "alt": "A Field munkaterület hálózati beállításai kiválasztott Corporate AnyConnecttel, bekapcsolt vészleállítóval és csak a munkaterületre érvényes VPN-útvonallal",
+        "caption": "A Field a Corporate AnyConnectet használja. Ha az alagút megszakad, a vészleállító blokkolja az irányított forgalmat ebben a munkaterületben."
+      },
+      "vm": {
+        "alt": "Az Asura munkaterület-szerkesztője a Munkaterület elkülönítése kapcsolóval, ubuntu:24.04 lemezképpel és kijelölt gazdamappa-csatolásokkal",
+        "caption": "Az elszigetelt munkaterület saját kernelt, fájlrendszert és hálózati névteret kap."
+      }
+    },
+    "agentTitle": "Ügynök az eszközeidben.",
+    "agentEmphasis": "Soha nem a hátad mögött.",
+    "agentLede": "A csak helyi fájlokat látó szerkesztői oldalsávokkal szemben az Asura beépített ügynöke a már megnyitott terminálokban, SSH-n irányított böngészőkben, adatbázisokban és klaszterekben dolgozik — szigorú jogosultsági korlátok között.",
+    "agentShotAlt": "Az Asura Kubernetes panelje az AI-ügynök mellett, amely egy deployment 2-ről 3 replikára skálázását javasolja Elutasítás és Jóváhagyás egyszer gombokkal",
+    "agentShotCaption": "Valódi jóváhagyási kártya Kérdezés módban: a pontos cél és a diff megvárja a kattintásodat, a titkok pedig alapértelmezés szerint rejtve maradnak a modell elől.",
+    "agentRows": [
+      {
+        "title": "Nulla lábnyom a távoli szervereken",
+        "body": "Az ügynök helyben fut az Asurán belül, és sima SSH-n dolgozik. Valódi billentyűleütéseket küld — így kezeli az interaktív kérdéseket, a `vim`-et és a TUI-kat —, és az SSH-n irányított böngésződön át vizsgálja a belső weboldalakat."
+      },
+      {
+        "title": "Módosítás előtt kérdez",
+        "body": "A parancsok, fájlmódosítások, SQL-írások és Kubernetes-változtatások Kérdezés módban jóváhagyásra várnak. A Kubernetes és asztali műveletek alapértelmezés szerint ki vannak kapcsolva. Bármely billentyű lenyomásával azonnal visszaveheted a terminál irányítását."
+      },
+      {
+        "title": "A te kulcsaid, a te modelled — vagy kikapcsolva",
+        "body": "Az ügynök munkamenet-azonosítókkal dolgozik a mentett kapcsolataidon. Használj Anthropic, OpenAI, Ollama, OpenRouter vagy GitHub Copilot szolgáltatót, csatlakoztass külső ügynököket helyi MCP-n, vagy hagyd az AI-t kikapcsolva."
+      }
+    ],
+    "agentMore": "Így működnek a jogosultságok, titkok és az MCP",
+    "securityTitle": "Biztonság az",
+    "securityEmphasis": "SSH-alagúton túl is.",
+    "securityLede": "Az SSH titkosítja a szerver felé menő forgalmat. Az Asura azt is megvédi, ami a laptopodon marad.",
+    "securityPoints": [
+      {
+        "lead": "Titkosítás tároláskor.",
+        "body": "Az új profilok alapértelmezés szerint titkosítják a kapcsolatbeállításokat, a gyorsítótárazott előnézeteket és a mentett böngésző-munkameneteket."
+      },
+      {
+        "lead": "Hitelesítő adatok a trezorban.",
+        "body": "Az Asura a jelszavakat és kulcsokat a kapcsolatbeállításokon kívül tartja, és naplózza minden mentett titok elérését."
+      },
+      {
+        "lead": "Zárolás, ha felállsz a géptől.",
+        "body": "Állíts be indítási PIN-kódot a titkosítási kulcsok védelmére, és add meg, mennyi tétlenség után zároljon az Asura."
+      }
+    ],
+    "securityMore": "Így védi az Asura az adataidat",
+    "securityShotAlt": "Az Asura Biztonság és titkok beállításai bekapcsolt alkalmazástitkosítással és ötperces tétlenségi zárolással",
+    "securityShotCaption": "A munkamenet-előzmények alapértelmezés szerint ki vannak kapcsolva. Bekapcsolva megjegyzi a neveket és helyeket; a parancsok, terminálkimenetek és hitelesítő adatok kimaradnak belőle.",
+    "faqTitle": "Gyakori kérdések",
+    "faqs": [
+      {
+        "q": "Kell bármit telepítenem a szervereimre?",
+        "a": "Nem. Minden távoli funkció szabványos SSH-n és SFTP-n működik. A munkamenet-folytonosság a szerveren már meglévő tmuxot vagy GNU Screent használja, a folyamat- és erőforrás-figyelés sima SSH-parancsokkal olvas, az ügynök pedig normál PTY-t vezérel. Nincs daemon, nincs kiegészítő ügynök, nincs plusz nyitott port."
+      },
+      {
+        "q": "Hogyan működik a munkamenet-folytonosság, ha megszakad a Wi-Fi?",
+        "a": "Ha egy gépen engedélyezve van a folytonosság, az Asura kezelt asura-* tmux vagy GNU Screen munkamenetekhez csatolja a távoli shelleket a szerveren. Ha a laptop elalszik, hálózatot vált vagy újraindul, a távoli folyamat tovább fut, és teljes görgetési előzménnyel csatlakozik vissza. Ha sem tmux, sem Screen nincs a gépen, az Asura sima SSH-ra vált."
+      },
+      {
+        "q": "Miért használjak Asurát Ghostty + Chrome + TablePlus + Lens + Claude Code helyett?",
+        "a": "Nem kell minden szervercsatlakozáskor vagy ügyfélváltáskor újra összeraknod a környezetedet. Egyetlen SSH-kapcsolat táplálja együtt a terminált, a privát böngészőt, az adatbázis-klienst, a fájlokat és a folyamatfigyelőt; a mentett képernyők egy kattintással újranyitják az egész összeállítást; a munkaterületenkénti VPN-ek pedig teljesen elválasztják az ügyfélhálózatokat és sütiket."
+      },
+      {
+        "q": "Használhatom az Asurát AI nélkül?",
+        "a": "Igen. Minden panel — terminálok, SSH-n irányított böngésző, 11 adatbázismotor, Redis, Docker, Kubernetes, Git, fájlok, figyelés, munkamenet-folytonosság és munkaterületenkénti VPN-ek — teljes mértékben működik AI-szolgáltató beállítása nélkül is."
+      },
+      {
+        "q": "Mely platformok támogatottak jelenleg?",
+        "a": "Az Asura korai alfa állapotban van, aláírt és hitelesített buildekkel {shipped}, valamint aláíratlan buildekkel (.deb, .rpm, AppImage, .tar.gz) {linux}. A Linux Docker panel csak olvasható, a Git panel és az elszigetelt munkaterületek pedig jelenleg macOS-en érhetők el. {upcoming}."
+      }
+    ]
+  },
+  "workspace": {
+    "metaTitle": "Munkaterület, panelek, folytonosság és elkülönítés",
+    "metaDescription": "Ismerd meg az Asura 10 natív paneljét, az automatikus tmux/Screen munkamenet-folytonosságot, a mentett munkaterület-elrendezéseket, a munkaterületenkénti VPN-eket, a perzisztens Linux VM-elkülönítést, a tárolási titkosítást és a támogatott adatbázisokat, protokollokat.",
+    "heroHeadline": "Egy munkaterület",
+    "heroEmphasis": "minden projekthez.",
+    "heroLede": "Mentsd el együtt a panelelrendezést, az SSH-munkameneteket, a böngészőprofilt és a hálózati útvonalat. Nyisd meg újra, ahányszor projektet váltasz.",
+    "heroCta": "Mind a 10 panel felfedezése",
+    "topicsAria": "Munkaterület témakörök",
+    "topics": {
+      "panels": "Natív panelek",
+      "continuity": "Folytonosság",
+      "isolation": "Elkülönítés",
+      "security": "Helyi adatok",
+      "stack": "Kompatibilitás"
+    },
+    "panelsTitle": "Tíz natív eszköz egyetlen ablakban.",
+    "panelsLede": "Válassz ki egy panelt, hogy lásd működés közben. Kattints bármely képernyőképre a nagyobb nézethez.",
+    "continuityTitle": "Csukd le a laptopot. A build tovább fut.",
+    "continuityLede": "Tartsd életben a távoli folyamatokat, amikor Wi-Fi-t váltasz, elaltatod a laptopot vagy újraindítod az Asurát.",
+    "continuityRows": [
+      {
+        "title": "Kezelt tmux és GNU Screen a szerveren",
+        "body": "Engedélyezd a munkamenet-folytonosságot egy SSH-gépen, és az Asura a szerveren már megtalálható, kezelt `asura-*` tmux vagy Screen munkamenetekben futtatja a távoli terminálokat. Későbbi újracsatlakozáskor a futó feladatok és a görgetési előzmények automatikusan visszatérnek — szerverdaemon nélkül, tiszta visszaállással sima SSH-ra, ha egyik sincs telepítve."
+      },
+      {
+        "title": "Mentett képernyők, visszaállítás indításkor és összeomlás utáni helyreállítás",
+        "body": "Oszd fel a terminálokat, böngészőket, SQL-klienseket és naplókat elnevezett képernyőkre, és nyisd meg a teljes környezetet egy kattintással. A nyitott munkamenetek indításkor helyreállnak, a bezárt lapok újranyithatók, az összeomlás utáni helyreállítás pedig visszahozza a munkaterületedet."
+      },
+      {
+        "title": "Parancspaletta és globális Gyorsterminál",
+        "body": "Ugorj billentyűzetről bármely panelre, SSH-gépre, mentett képernyőre vagy legutóbbi munkamenetre, vagy hívj elő egy Gyorsterminált bármilyen ablak fölé globális billentyűparanccsal (macOS és Linux X11)."
+      },
+      {
+        "title": "Különálló, titkosított böngészőprofilok",
+        "body": "Minden munkaterület saját sütiket és webhelyadatokat őriz, így a staging, az éles rendszer és több ügyfélfiók egyszerre, teljesen elkülönítve maradhat bejelentkezve."
+      }
+    ],
+    "continuityShotAlt": "Az Asura Munkaterületek és képernyők beállításai elnevezett munkaterületekkel és mentett többpaneles elrendezésekkel",
+    "continuityShotCaption": "Munkamenetek visszaállítása indításkor, színkódolt munkaterületek és mentett többpaneles képernyők.",
+    "isolationTitle": "Mely eszközöknek van szükségük privát hálózatra?",
+    "isolationLede": "Irányíts egyetlen böngészőpanelt SSH-n keresztül, adj saját VPN-t egy teljes munkaterületnek, vagy futtasd perzisztens Linux VM-ben.",
+    "boundaries": [
+      {
+        "title": "Panelenkénti SSH-alagút",
+        "alt": "Beágyazott Chromium böngészőpanel a production-api SSH-kapcsolatra irányítva, a localhost:3000 címet töltve",
+        "text": "Válassz SSH-kapcsolatot a Böngésző panelben a távoli localhost portok vagy belső gépnevek közvetlen megnyitásához. A többi panel továbbra is a helyi hálózatodat használja."
+      },
+      {
+        "title": "Munkaterületenkénti VPN vagy proxy",
+        "alt": "A Field munkaterület hálózati beállításai kiválasztott Corporate AnyConnecttel, bekapcsolt vészleállítóval és csak a munkaterületre érvényes VPN-útvonallal",
+        "text": "Rendelj WireGuardot, OpenVPN-t, Cisco AnyConnectet, Tailscale-t vagy proxyt egy munkaterülethez. A forgalom felhasználói térben halad a gazdagép útválasztási táblájának módosítása nélkül, vészleállítóval védve."
+      },
+      {
+        "title": "Elszigetelt, perzisztens Linux VM",
+        "alt": "Munkaterület-szerkesztő bekapcsolt Munkaterület elkülönítése opcióval, ubuntu:24.04 lemezképpel és csatolt gazdamappákkal",
+        "text": "Futtasd a munkaterületet saját, perzisztens Linux VM-ben macOS-en. Válassz indítható OCI-lemezképet, például ubuntu:24.04-et, és csak a projekthez szükséges mappákat csatold."
+      }
+    ],
+    "securityTitle": "Hogyan tárolódnak a munkaterület adatai?",
+    "securityBody": "Az új profilok alapértelmezés szerint titkosítják a beállításokat, a gyorsítótárazott előnézeteket és a mentett böngésző-munkameneteket. A mentett hitelesítő adatok a trezorodban tárolódnak. Indítási PIN-kódot is beállíthatsz, és megadhatod, mennyi tétlenség után zároljon az Asura.",
+    "securityMore": "Így védi az Asura az adataidat",
+    "stackTitle": "Támogatott eszközök és platformok.",
+    "stackDatabasesTitle": "Adatbázisok és gyorsítótárak",
+    "stackDatabasesBody": "{databases} — valamint egy külön Redis-böngésző kulcskereséssel, TTL-ellenőrzéssel és pub/sub támogatással.",
+    "stackFilesTitle": "Fájlprotokollok",
+    "stackFilesBody": "Böngéssz, nézz előnézetet és indíts háttérátviteleket: {fileProviders}.",
+    "stackNetworkTitle": "Hálózati útvonalak",
+    "stackNetworkBody": "Beépített felhasználói téri motorok: {networkRoutes}.",
+    "stackPlatformsTitle": "Asztali platformok",
+    "stackMacos": "**macOS:** {shipped} (aláírt és hitelesített, alkalmazáson belüli frissítések).",
+    "stackLinux": "**Linux:** {linux} (aláíratlan korai alfa; a Docker panel jelenleg csak olvasható, a Git panel és az elszigetelt munkaterületek jelenleg csak macOS-en érhetők el).",
+    "stackWindows": "**Windows:** {upcoming}.",
+    "stackDownloadMore": "Letöltés a platformodra"
+  },
+  "security": {
+    "metaTitle": "Munkaterület-biztonság és adatvédelem",
+    "metaDescription": "Tudd meg, hogyan titkosítja az Asura a helyi adatokat, hogyan kezeli az SSH-hitelesítő adatokat, hogyan választja el az ügyfélhálózatokat, és hogyan szabályozza, mit láthat és küldhet modellnek az AI-ügynök.",
+    "heroHeadline": "Így védi az Asura",
+    "heroEmphasis": "a munkaterületedet.",
+    "heroLede": "Tárold a hitelesítő adatokat helyi trezorban, válaszd külön az ügyfélhálózatokat, és döntsd el, mit láthat és tehet az AI-ügynök.",
+    "heroCta": "Titkosítási kód megtekintése",
+    "topicsAria": "Biztonsági témakörök",
+    "topics": {
+      "device": "Helyi adatok",
+      "credentials": "Hitelesítő adatok",
+      "isolation": "Ügyfél-elkülönítés",
+      "vpn": "VPN vészleállító",
+      "agent": "AI-hozzáférés",
+      "data": "Kimenő adatok"
+    },
+    "deviceTitle": "Mi történik, ha elveszítem a laptopomat?",
+    "deviceP1": "Az új Asura-profilok alapértelmezés szerint titkosítják a kapcsolatbeállításokat és a gyorsítótárazott fájlelőnézeteket, mindkettőt külön véletlen kulccsal. Kilépéskor az Asura titkosítja a mentett böngésző-munkameneteket, beleértve a sütiket, a webhelyadatokat és a böngészési előzményeket.",
+    "deviceP2": "Ha nyitva hagyod az Asurát, amikor felállsz a géptől, a tétlenségi zár távol tarthat másokat a munkameneteidtől. Állíts be indítási PIN-kódot és időkorlátot a **Beállítások → Biztonság és titkok** menüben.",
+    "deviceShotAlt": "Biztonság és titkok beállítások bekapcsolt titkosítással, ötperces tétlenségi zárral és munkamenet-előzmény megőrzési opciókkal",
+    "deviceShotCaption": "A munkamenet-előzmények alapértelmezés szerint ki vannak kapcsolva. Ez a példa legfeljebb 100 bejegyzést őriz meg 30 napig. Az előzmények csak neveket és helyeket tárolnak; parancsokat, kimeneteket és hitelesítő adatokat nem.",
+    "pinSummary": "Hogyan védi a PIN a kulcsaimat?",
+    "pinP1": "A rendszertrezorral együtt az Asura kombinálja a PIN-kódodat egy trezorból származó titokkal, és 600 000 PBKDF2-iterációval származtatja a titkosítási kulcsaidat védő kulcsot. Az ismételt hibás próbálkozások növekvő késleltetést váltanak ki, amely újraindítás után is fennmarad.",
+    "pinP2": "Ha a kulcsok indításkor le vannak zárva, a feloldáshoz a PIN szükséges. A támogatott Mac gépeken tétlenségi zárolás után a Touch ID is feloldhatja az alkalmazást.",
+    "pinLink": "Indítási védelem megtekintése",
+    "clipboardSummary": "Módosíthatják a terminálprogramok a vágólapomat?",
+    "clipboardP1": "A terminálprofilok külön szabályozzák a vágólap olvasását és írását. Állítsd a vágólap-írást Kérdezés módra, hogy jóváhagyhasd egy program kérését, mielőtt felülírná a vágólapod tartalmát.",
+    "clipboardP2": "Beillesztéskor az Asura a vezérlőkaraktereket — például az Escape-et — szóközre cseréli. A sortörések megmaradnak, ezért többsoros parancsokat beillesztés előtt mindig nézz át.",
+    "credentialsTitle": "Hol tárolódnak a hitelesítő adataim?",
+    "credentialsP1": "Az Asura az SSH-jelmondatokat, adatbázis-jelszavakat, VPN-hitelesítő adatokat és API-kulcsokat a macOS Keychainben vagy Linux Secret Service-ben tárolja. Ha a rendszertároló nem érhető el, egy új profil jelmondattal védett, titkosított helyi trezort is használhat.",
+    "credentialsFlowTitle": "Hogyan jut el egy mentett jelszó az OpenSSH-hoz",
+    "credentialsFlow": [
+      {
+        "title": "Kapcsolat",
+        "body": "A profil csak egy hivatkozást tárol a mentett jelszóra."
+      },
+      {
+        "title": "Egyszer használatos jegy",
+        "body": "Az ehhez a kapcsolathoz kiadott jegy 30 másodperc múlva lejár."
+      },
+      {
+        "title": "Trezor",
+        "body": "Az Asura ellenőrzi a jegyet, mielőtt lekéri a jelszót."
+      },
+      {
+        "title": "OpenSSH",
+        "body": "Egy segédprogram válaszol a kérdésre anélkül, hogy a jelszó a parancssorba kerülne."
+      }
+    ],
+    "credentialsP2": "Az Asura helyi naplóban rögzíti a trezor elérését. A napló álnevet használ a hitelesítő adathoz, és sosem tartalmazza annak értékét.",
+    "credentialsP3": "**SSH-gazdakulcsok.** Az Asura megkér, hogy ellenőrizz minden új gazdakulcsot, és rögzíti a megbízható kulcsot. Ha a kulcs megváltozik, elfogadás előtt egyeztesd az ujjlenyomatot a szerver tulajdonosával.",
+    "credentialsLink": "Hitelesítőadat-közvetítő tervezése",
+    "isolationTitle": "Hogyan tartok elkülönítve két ügyfelet?",
+    "isolationP1": "Adj mindkét ügyfélnek saját munkaterületet külön böngészőprofillal és hálózati útvonallal. Egyszerre lehetsz bejelentkezve két azonos című irányítópultra eltérő sütikkel, még akkor is, ha mindkét ügyfél ugyanazt a privát IP-tartományt használja. Egyszeri bejelentkezéshez a privát böngészőprofil a panel bezárásakor törlődik.",
+    "isolationP2": "Ha egy projektnek külön fájlrendszerre és kernelre van szüksége, futtasd a munkaterületet perzisztens Linux VM-ben macOS-en. Válaszd ki, mely gazdamappákat csatolod. A csatolt mappa megosztásra kerül a vendéggéppel, ezért csak azt csatold, amire a projektnek szüksége van.",
+    "isolationShotAlt": "Munkaterület-szerkesztő bekapcsolt Linux-elkülönítéssel, OCI-lemezkép választóval és gazdamappa-csatolásokkal",
+    "isolationLink": "Ügyfél-munkaterület összeállítások",
+    "vpnTitle": "Mi történik, ha megszakad a VPN?",
+    "vpnP1": "Bekapcsolt vészleállítóval az Asura blokkolja a munkaterület útvonalát használó forgalmat az újracsatlakozásig. A többi munkaterület zavartalanul használhatja a saját útvonalát.",
+    "vpnRegularTerm": "Normál munkaterület",
+    "vpnRegularDesc": "A vészleállító az irányított forgalomra vonatkozik. Egy proxybeállításokat figyelmen kívül hagyó program továbbra is csatlakozhat a géped hálózatán keresztül.",
+    "vpnIsolatedTerm": "Elszigetelt munkaterület",
+    "vpnIsolatedDesc": "A VM a hálózati határon kényszeríti ki a vészleállítót. Akkor használd, ha alagútszakadás esetén a vendégrendszer minden folyamatának le kell állítania a forgalmat.",
+    "vpnLink": "Elkülönítési architektúra megtekintése",
+    "agentTitle": "Mit láthat és tehet egy AI-ügynök?",
+    "agentP1": "Az AI opcionális. Ha bekapcsolod, munkaterületenként állíthatod be a jogosultságokat minden képességhez. Kérdezés módban ellenőrizheted a javasolt műveletet és célpontját, mielőtt a Jóváhagyás egyszer vagy Elutasítás gombra kattintasz. A terminálba gépelve azonnal visszaveszed az irányítást.",
+    "agentShotAlt": "AI-ügynök engedélyt kér a fleet.example.dev megnyitására a böngészőben, Elutasítás és Jóváhagyás egyszer gombokkal",
+    "agentShotCaption": "A kérés jóváhagyása egyetlen navigálást engedélyez a megjelenített címre.",
+    "agentP2": "Az Asura munkamenet-azonosítót ad az ügynöknek anélkül, hogy átadná a mentett jelszót. A chatbe beillesztett felismert titkokat alapértelmezés szerint kitakarja. A megosztott terminálkimenetet külön ellenőrizd, mert a parancsok kiírhatnak érzékeny értékeket.",
+    "agentPermissionsLink": "Jogosultsági módok összehasonlítása",
+    "agentThreatModelLink": "Az ügynök fenyegetési modellje",
+    "dataTitle": "Mi hagyja el a gépemet?",
+    "dataLede": "Az Asura nem igényel felhőfiókot, és nem küld használati telemetriát.",
+    "dataItems": [
+      {
+        "term": "Szerverek és szolgáltatások",
+        "desc": "A parancsok, lekérdezések és fájlátvitelek a kiválasztott gépekre mennek, az adott panelhez beállított kapcsolaton és hálózati útvonalon keresztül."
+      },
+      {
+        "term": "AI-szolgáltatók",
+        "desc": "Az üzenetek és a megosztott kontextus — beleértve a terminálkimenetet és a megvizsgált oldalakat — a beállított modellszolgáltatóhoz jutnak el. Válassz helyben futtatott modellt, ha a gépeden szeretnéd tartani a következtetést."
+      },
+      {
+        "term": "Külső eszközök",
+        "desc": "Az Asura helyi MCP-szervere alapértelmezés szerint ki van kapcsolva. Ha engedélyezed, a csatlakozó kliensek a munkaterületed jogosultságai alatt kérhetnek eszközöket és kaphatják meg azok eredményeit. Minden kliens maga dönti el, mit küld tovább."
+      },
+      {
+        "term": "Frissítés-ellenőrzés",
+        "desc": "Az alkalmazáson belüli frissítéssel rendelkező buildek a GitHubon ellenőrzik az új kiadásokat. [Frissítési kód megtekintése](updateCode)."
+      }
+    ],
+    "finishTitle": "Próbáld ki az Asurát",
+    "finishCta": "Letöltés macOS-re vagy Linuxra"
+  },
+  "ai": {
+    "metaTitle": "AI-ügynök, jogosultságok és adatvédelem",
+    "metaDescription": "Ismerd meg, hogyan dolgozik az Asura opcionális, folyamaton belüli AI-ügynöke a termináljaidban, az SSH-n irányított böngészőben, adatbázisokban és Kubernetes-klaszterekben kifejezett jóváhagyásokkal, azonnali billentyűzet-átvétellel és trezorral.",
+    "heroHeadline": "AI az eszközeidben,",
+    "heroEmphasis": "a te feltételeiddel.",
+    "heroLede": "Engedd meg egy opcionális ügynöknek, hogy a termináljaidban, böngészőidben, adatbázisaidban és klasztereidben dolgozzon. Válassz saját szolgáltatót, vagy futtass helyi modellt Ollamával.",
+    "heroCta": "Jogosultságok összehasonlítása",
+    "topicsAria": "AI témakörök",
+    "topics": {
+      "agent": "Ügynök vezérlése",
+      "permissions": "Jogosultságok",
+      "data": "Adatmegosztás"
+    },
+    "agentTitle": "Hogyan működik az ügynök?",
+    "agentLede": "Az ügynök helyben fut az Asurán belül, és a már megnyitott munkameneteidben dolgozik. Semmit sem kell telepítened a szervereidre.",
+    "agentShotAlt": "Az Asura kifejezett jóváhagyást kér a deployment/api 2-ről 3 replikára skálázásához, Elutasítás és Jóváhagyás egyszer gombokkal és bekapcsolt nyers titokkitakarással",
+    "agentShotCaption": "Kérdezés módú jóváhagyás Kubernetes-módosításhoz: a pontos klaszter, névtér és diff végrehajtás előtt megjelenik, a jobb alsó sarokban aktív titokkitakarással.",
+    "agentRows": [
+      {
+        "title": "Valódi terminálokat és SSH-n irányított böngészőket vezérel",
+        "body": "Valódi billentyűleütéseket küld a meglévő SSH-munkameneteden — így kezeli az interaktív kérdéseket, a `vim`-et és a TUI-kat —, és találgatott koordináták helyett szemantikus akadálymentességi pillanatképeken át vizsgálja az SSH-alagúton elért weboldalakat."
+      },
+      {
+        "title": "Típusos jóváhagyások pontos célponttal",
+        "body": "Kérdezés módban minden állapotot módosító művelet megmutatja a pontos erőforrást, parancsot vagy diff-előnézetet. Egy kattintással jóváhagyhatod egyszer vagy elutasíthatod."
+      },
+      {
+        "title": "Azonnali átvétel billentyűzettel",
+        "body": "Nyomj meg bármilyen billentyűt az ügynök által vezérelt terminálban, és a beviteli jogosultsága azonnal megszűnik. Soha nem kell megküzdened az ügynökkel a shell irányításáért."
+      },
+      {
+        "title": "A mentett hitelesítő adatok a trezorban maradnak",
+        "body": "Az ügynök munkamenet-azonosítókkal kezeli a mentett kapcsolatokat. Az Asura csatlakozáskor lekéri a hitelesítő adatokat a trezorból, és alapértelmezés szerint kitakarja a chatbe beillesztett felismert titkokat."
+      }
+    ],
+    "permissionsTitle": "Mit tehet az ügynök önállóan?",
+    "permissionsLede": "Állíts be jogosultsági szintet minden képességhez, munkaterületenként.",
+    "permissions": [
+      {
+        "level": "Ki",
+        "badge": "Letiltva",
+        "text": "A képesség egyáltalán nem érhető el az ügynök számára. A Kubernetes és az asztali alkalmazás-automatizálás alapértelmezés szerint Ki állapotban indul."
+      },
+      {
+        "level": "Kérdezés",
+        "badge": "Alapértelmezett módosításoknál",
+        "text": "Minden javasolt parancs, fájlmódosítás, SQL-írás vagy klaszterváltoztatás megáll, és megmutatja a pontos célpontot, amíg a Jóváhagyás egyszer vagy az Elutasítás gombra nem kattintasz."
+      },
+      {
+        "level": "Automatikus",
+        "badge": "Rutin és csak olvasható",
+        "text": "Engedélyezi a jogosult megfigyeléseket és rutinműveleteket minden alkalommal történő rákérdezés nélkül. A más asztali alkalmazásokban végzett kattintások és leütések továbbra is jóváhagyást igényelnek."
+      },
+      {
+        "level": "Teljes hozzáférés",
+        "badge": "Időkorlátos",
+        "text": "Kifejezetten tágabb önállóságot ad egy általad választott, meghatározott időablakra az aktuális munkaterületen belül."
+      }
+    ],
+    "dataTitle": "Hová kerülnek az adataid?",
+    "dataLede": "Te választod meg, melyik modell vagy külső eszköz látja a munkaterület kontextusát. Az Asurának nincs saját felhős AI-proxyja, és nem küld használati telemetriát.",
+    "dataLocalTitle": "A gépeden marad",
+    "dataLocalBody": "Az ügynök az asztali alkalmazáson belül fut. Az Asura a mentett hitelesítő adatokat a [trezorodban](credentials) tárolja. A terminálba kiírt titkok ettől függetlenül megjelenhetnek a modellel megosztott kimenetben.",
+    "dataModelTitle": "Csak az általad választott modellhez kerül",
+    "dataModelBody": "Az üzenetek, a kijelölt terminálkimenet és a megvizsgált oldaltartalom közvetlenül a gépedről megy a beállított szolgáltatóhoz — vagy Ollamával 100%-ban helyben marad.",
+    "dataSupportedNow": "**Jelenleg támogatott:** {providers}.",
+    "dataComingSoon": "Hamarosan: {providersComingSoon}.",
+    "dataMcpTitle": "Külső ügynökök helyi MCP-n keresztül",
+    "dataMcpBody": "Inkább Claude Code-ot, Codexet vagy más MCP-klienst használnál? Kapcsold be az Asura opcionális helyi MCP-szerverét (alapértelmezés szerint ki van kapcsolva). A külső eszközök pontosan ugyanazokon a munkaterületi jogosultságokon, jóváhagyásokon és naplózáson mennek keresztül.",
+    "dataMcpLink": "MCP-beállítási útmutató"
+  },
+  "start": {
+    "metaTitle": "Letöltés és első lépések",
+    "metaDescription": "Töltsd le az Asurát macOS-re (Apple silicon) vagy Linuxra (.deb, .rpm, AppImage, .tar.gz), telepítsd másodpercek alatt, és próbáld ki az első SSH-n irányított munkaterületedet.",
+    "heroHeadline": "Szerezd be az Asurát",
+    "heroEmphasis": "macOS-re és Linuxra.",
+    "heroLede": "Ingyenes és nyílt forráskódú AGPL-3.0-only licenc alatt. A korai alfa Apple siliconon és Linuxon fut. A Windows-verzió már készül.",
+    "heroCta": "Telepítési útmutató",
+    "installTitle": "Egy perc alatt munkára kész.",
+    "installLede": "macOS-en csomagold ki, és húzd az Asurát az Alkalmazások mappába (aláírt és hitelesített, alkalmazáson belüli frissítésekkel). Linuxon másold ki az alábbi csomagparancsot.",
+    "installMore": "Teljes Linux- és sandbox-megjegyzések",
+    "installTabsAria": "Linux csomagformátum",
+    "installTabs": {
+      "deb": {
+        "label": "Debian / Ubuntu (.deb)",
+        "note": "Az /opt/asura könyvtárba telepít, felveszi az asura parancsot a PATH-ba, és beállítja a Chromium sandbox-segédprogramját. ARM gépen cseréld a linux-x64 részt linux-arm64-re."
+      },
+      "rpm": {
+        "label": "Fedora / RHEL (.rpm)",
+        "note": "Az /opt/asura könyvtárba telepít, felveszi az asura parancsot a PATH-ba, és beállítja a szükséges függvénykönyvtárakat. ARM gépen cseréld a linux-x64 részt linux-arm64-re."
+      },
+      "appimage": {
+        "label": "AppImage (alkalmazáson belüli frissítés)",
+        "note": "Helyben frissíti önmagát. FUSE (fuse3) és feloldott asztali kulcstartó szükséges hozzá. ARM gépen az Asura-aarch64.AppImage fájlt használd."
+      }
+    },
+    "firstSessionTitle": "Próbáld ki a távoli localhostot SSH-n.",
+    "firstSessionLede": "A leggyorsabb módja, hogy érezd, miben más az Asura — nincs szükség AI API-kulcsra.",
+    "firstSessionSteps": [
+      {
+        "title": "01   Csatlakoztass egy SSH-terminált",
+        "body": "Hozz létre egy új SSH-kapcsolatot a meglévő kulcsoddal, SSH-ügynökkel vagy jelszóval, és nyiss meg egy terminálpanelt azon a gépen."
+      },
+      {
+        "title": "02   Irányíts egy Böngésző panelt ugyanarra a gépre",
+        "body": "Ossz meg egy Böngésző panelt a terminál mellé, váltsd át a gépválasztóját `Helyi`-ről az SSH-kapcsolatodra, és nyiss meg egy távoli szerveren figyelő szolgáltatást (például `http://localhost:3000`)."
+      },
+      {
+        "title": "03   Mentsd el az elrendezést képernyőként",
+        "body": "Adj hozzá egy Adatbázis, Docker vagy Folyamatok panelt ugyanarra a gépre irányítva, majd mentsd el a képernyőt, hogy legközelebb egy kattintással újranyithasd a teljes környezetet."
+      }
+    ],
+    "firstSessionMore": "Összes panel és munkaterület-funkció",
+    "faqTitle": "Telepítési és platform GYIK",
+    "faqs": [
+      {
+        "q": "Az SSH-terminálom csatlakozik, de a Böngésző panel nem éri el a szerver localhostját.",
+        "a": "Ellenőrizd, hogy a Böngésző panel gépválasztója az SSH-kapcsolatodra van-e állítva (nem Helyire), hogy a szolgáltatásod valóban figyel-e azon a porton, és hogy az SSH-szerver engedélyezi-e a TCP-továbbítást (AllowTcpForwarding yes)."
+      },
+      {
+        "q": "Melyik Linux-csomagot válasszam?",
+        "a": "Debian/Ubuntu rendszeren a .deb, Fedora/RHEL rendszeren az .rpm csomagot használd — mindkettő automatikusan beállítja a Chromium sandbox-segédprogramját (Ubuntu 24.04+ alatt szükséges, ahol a nem kiemelt felhasználói névterek korlátozottak). Válaszd az AppImage-et, ha alkalmazáson belüli frissítést szeretnél, vagy a .tar.gz archívumot más disztribúciókhoz."
+      },
+      {
+        "q": "Mik a jelenlegi platformbeli különbségek macOS és Linux között?",
+        "a": "A {shipped} rendszerre készült Asura tartalmazza a Git panelt, az elszigetelt munkaterületeket, az aláírt buildeket és az alkalmazáson belüli frissítéseket. A {linux} korai buildjei aláíratlanok és csak olvasható Docker panelt tartalmaznak. {upcoming}."
+      },
+      {
+        "q": "Használhatom az Asurát teljesen helyben, távoli szerverek és AI nélkül?",
+        "a": "Igen. Nyiss helyi Ghostty terminálokat, irányítsd a Böngészőt a helyi fejlesztői szerveredre, böngéssz helyi SQLite-, PostgreSQL- és Docker-példányokat, és ments el többpaneles elrendezéseket — az AI beállítása nélkül."
+      }
+    ],
+    "onwardBuild": "Fordítás forráskódból a GitHubon",
+    "onwardAi": "Olvasd el, hogyan működik az AI és a jogosultságkezelés →"
+  },
+  "useCasePage": {
+    "exploreAllPanels": "Mind a 10 panel megtekintése",
+    "overviewTopic": "Áttekintés",
+    "tableBefore": "Előtte",
+    "tableAfter": "Az Asurával",
+    "faqTitle": "{label} – GYIK"
+  },
+  "useCases": {
+    "remote-servers": {
+      "label": "SSH és távoli szerverek",
+      "audience": "Backend- és rendszermérnökök",
+      "summary": "Nyisd meg a távoli localhostot egy böngészőpanelben, böngéssz fájlokat SFTP-n, figyelj folyamatokat, és tartsd életben a buildeket Wi-Fi-szakadáson át is — szerveroldali telepítés nélkül.",
+      "pageTitle": "Asura SSH-hoz és távoli Linux-szerverekhez",
+      "description": "Kezelj távoli Linux-szervereket egyetlen natív asztali ablakból: Ghostty SSH-terminálok, SSH-n irányított böngésző távoli localhosthoz, SFTP-fájlok, élő folyamatstatisztikák és automatikus tmux/Screen folytonosság szerverügynökök nélkül.",
+      "hero": {
+        "headline": "Egy SSH-gép.",
+        "emphasis": "Minden eszközöd.",
+        "lede": "Böngészd a távoli localhostot, szerkessz fájlokat, kérdezz le adatbázisokat és figyelj folyamatokat ugyanazon az SSH-kapcsolaton. Semmit sem kell telepíteni a szerverre.",
+        "alt": "Négy natív Asura terminál osztott rácsban a production-api, staging-web, local-dev gépekhez és egy Docker-konténerhez csatlakozva"
+      },
+      "comparisons": [
+        {
+          "before": "Minden alkalommal ssh -L 3000:localhost:3000 futtatása, amikor távoli fejlesztői szerverre vagy belső adminfelületre van szükséged.",
+          "after": "Válaszd ki az SSH-gépet az Asura Böngésző paneljében, és nyisd meg közvetlenül a localhost:3000 címet. A DNS és a forgalom a szerveren oldódik fel."
+        },
+        {
+          "before": "Egy 20 perces build vagy migrációs napló elvesztése, ha a laptop elalszik vagy megszakad a Wi-Fi.",
+          "after": "A kezelt tmux vagy GNU Screen folytonosság életben tartja a távoli folyamatokat, és teljes görgetési előzménnyel csatlakozik vissza."
+        },
+        {
+          "before": "Cyberduck megnyitása fájlokhoz, TablePlus az SQL-hez, és külön szkriptek a CPU és memória figyeléséhez.",
+          "after": "Válts át bármely panelt Helyiről az SSH-gépedre — a fájlok, adatbázisok, folyamatok és statisztikák ugyanazon az SSH-kapcsolaton futnak."
+        }
+      ],
+      "examples": {
+        "localhost": {
+          "label": "Távoli böngésző",
+          "title": "Vizsgálj meg egy privát fejlesztői szervert vagy adminfelületet felhős VM-en",
+          "scenario": "A szolgáltatásod a 127.0.0.1:3000 címen figyel egy belső szerveren, publikus port nélkül. Nyiss egy Böngésző panelt az SSH-terminálod mellé, állítsd a gépválasztót erre az SSH-kapcsolatra, és töltsd be közvetlenül a http://localhost:3000 címet.",
+          "points": [
+            "A belső gépnevek és privát alhálózati IP-k a távoli gépen oldódnak fel, nem a laptopodon.",
+            "Frissítsd az oldalt, miközben mellette élőben figyeled a szerver hozzáférési naplóit.",
+            "Mentsd el az osztott nézetet képernyőként, hogy legközelebb egy kattintással nyithasd meg mindkét panelt."
+          ],
+          "alt": "Beágyazott Chromium böngészőpanel a production-api SSH-kapcsolatra irányítva, a localhost:3000 címet töltve"
+        },
+        "continuity": {
+          "label": "Folytonosság",
+          "title": "Csukd le a laptopot build közben anélkül, hogy megszakítanád a távoli feladatot",
+          "scenario": "Indíts el egy hosszú fordítást, mentést vagy adatbázis-migrációt távoli szerveren, majd válts irodai Wi-Fi-ről mobilmegosztásra, vagy csukd le a gépet. Az Asura a szerveren már megtalálható, kezelt asura-* tmux vagy GNU Screen munkamenetekbe csomagolja a távoli shelleket.",
+          "points": [
+            "Újracsatlakozáskor vagy az Asura újranyitásakor a terminál a futó munkamenethez kapcsolódik vissza, megőrzött görgetési előzménnyel.",
+            "Nulla szerveroldali daemon vagy ügynök — ha sem tmux, sem Screen nincs a szerveren, az Asura tisztán sima SSH-ra vált.",
+            "Bármely mentett gépet, képernyőt vagy panelt azonnal előhívhatsz a parancspalettából vagy a globális Gyorsterminálból."
+          ]
+        },
+        "processes": {
+          "label": "Folyamatok",
+          "title": "Ellenőrizd az elszabadult CPU-t, memóriát és távoli konfigfájlokat ügynökök nélkül",
+          "scenario": "Belassul egy éles VM. Irányítsd a Folyamatok és Statisztikák panelt az SSH-gépre az élő folyamatok rendezéséhez és a CPU-, memória- és hálózati grafikonok megtekintéséhez — majd nyisd meg a Fájlok panelt SFTP-n mellette a naplók vagy beállítások megvizsgálásához.",
+          "points": [
+            "A Fájlok támogatja a következőket: {fileProviders}, beépített előnézettel szövegekhez, képekhez, PDF-ekhez, hexadecimális fájlokhoz és archívumokhoz.",
+            "A figyelés sima parancsokkal mintavételez a meglévő SSH-munkameneteden — nem kell exporter portokat nyitni.",
+            "Az Asura a jelszavakat és SSH-jelmondatokat a trezorodban tárolja."
+          ],
+          "alt": "Élő, rendezhető folyamatfigyelő PID, CPU és memóriahasználat listájával az Asurában"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Telepít az Asura bármit a Linux-szervereimre?",
+          "a": "Nem. Minden távoli funkció szabványos SSH-t és SFTP-t használ. A munkamenet-folytonosság a gépre már telepített tmuxot vagy GNU Screent veszi igénybe, a figyelés pedig szabványos rendszerparancsokat futtat SSH-n."
+        },
+        {
+          "q": "Mire van szüksége a távoli böngészőnek az SSH-szerveren?",
+          "a": "Csak szabványos SSH TCP-továbbításra (AllowTcpForwarding yes). Nem kell tűzfalportokat nyitnod vagy fordított proxyt futtatnod a gépen."
+        },
+        {
+          "q": "Működik a meglévő ~/.ssh/config fájlommal és az ssh-agenttel?",
+          "a": "Igen. Csatlakozhatsz SSH-kulcsokkal, ssh-agenttel vagy jelszóval, gazdakulcs-ellenőrzéssel és a trezorodban tárolt hitelesítő adatokkal."
+        }
+      ]
+    },
+    "devops": {
+      "label": "DevOps és Kubernetes",
+      "audience": "SRE- és platformmérnökök",
+      "summary": "Tartsd együtt a Kubernetes-podokat, Helm-kiadásokat, Docker-naplókat, SQL-adatbázisokat és privát irányítópultokat mentett elrendezésekben — opcionális, kifejezett jóváhagyáshoz kötött AI-segítséggel.",
+      "pageTitle": "Asura DevOpshoz, Dockerhez és Kuberneteshez",
+      "description": "Natív asztali munkaterület SRE- és platformmérnököknek: Kubernetes-munkaterhelések, pod-naplók, Helm-előzmények, Docker-konténerek, adatbázisok, Redis és SSH-n irányított irányítópultok egy ablakban.",
+      "hero": {
+        "headline": "A klasztered",
+        "emphasis": "egyetlen nézetben.",
+        "lede": "Tartsd együtt a Kubernetes-podokat, konténernaplókat, adatbázis-lekérdezéseket és privát irányítópultokat. Nyisd meg újra a teljes elrendezést a következő riasztásnál.",
+        "alt": "Az Asura Kubernetes panelje névterek szerinti podokkal és élőben folyó konténernaplókkal, előző konténer kapcsolóval"
+      },
+      "comparisons": [
+        {
+          "before": "Ugrálás az egyik terminálban futó kubectl, egy másik ablakban lévő Lens, a Docker Desktop és a metrikák böngészője között.",
+          "after": "Vizsgálj podokat, korábbi konténernaplókat, Helm-verziókat, Docker-folyamokat és belső webes felületeket egymás mellett."
+        },
+        {
+          "before": "A porttovábbítások és terminálfelosztások újraépítése minden alkalommal, amikor ugyanarra a szolgáltatásra érkezik riasztás.",
+          "after": "Ments el egyszer egy szolgáltatásra szabott képernyő-elrendezést, és nyisd meg a pontos incidenskezelő munkaterületet egy kattintással."
+        },
+        {
+          "before": "Aggodalom, hogy egy AI-kódoló asszisztens kérdés nélkül futtat egy romboló kubectl parancsot.",
+          "after": "A Kubernetes-műveletek Ki állapotban indulnak; Kérdezés módban minden skálázás, visszaállítás vagy manifeszt-módosítás megmutatja a pontos diffet és megvárja a kattintásodat."
+        }
+      ],
+      "examples": {
+        "helm": {
+          "label": "Helm-kiadások",
+          "title": "Kövesd vissza a hibás telepítést a CrashLoopBackOff naplóktól a Helm-verziótörténetig",
+          "scenario": "Egy szolgáltatás 502-es hibákat kezd visszaadni frissítés után. Nyisd meg a mentett éles képernyődet: vizsgáld meg a nem kész podokat, olvasd el az előző összeomlott konténer naplóit, és hasonlítsd össze a legutóbbi Helm-kiadásokat az ablak elhagyása nélkül.",
+          "points": [
+            "A meglévő kubeconfig kontextusaidat használja, névtereken átívelő élő munkaterhelés-frissítésekkel.",
+            "Kövesd a pod-naplókat, nyiss interaktív exec shelleket, kezeld a porttovábbításokat, és nézd át vagy alkalmazd a manifesztokat ellenőrzés után.",
+            "Kövesd a Helm-kiadások előzményeit, hasonlíts össze verziókat, és végezz csomópont-karbantartást ugyanabban a natív panelben."
+          ],
+          "alt": "Az Asura Kubernetes panelje Helm-kiadásokkal és verziótörténettel a klaszternavigáció mellett"
+        },
+        "docker": {
+          "label": "Docker-naplók",
+          "title": "Vizsgálj helyi vagy távoli Docker-stackeket élő konténernaplók mellett",
+          "scenario": "Ellenőrizz egy távoli szerveren SSH-n keresztül futó staging stacket vagy a helyi Docker-daemont. Csoportosítsd a konténereket Compose-projekt szerint, szűrd az élő naplókat, vizsgáld a köteteket és hálózatokat, vagy lépj be egy konténer shelljébe.",
+          "points": [
+            "Működik a helyi Docker-motorral és az SSH-n elért távoli daemonokkal egyaránt.",
+            "Kövesd és keresd a konténernaplókat környező sorokkal, miközben mellette nyitva van az adatbázis- vagy Redis-panel.",
+            "Megjegyzés: Linuxon a Docker panel jelenleg csak olvasható; a teljes konténer-életciklus kezelés macOS-en érhető el."
+          ],
+          "alt": "Az Asura Docker panelje Compose-stackekkel és konténerekkel kereshető élő naplók mellett"
+        },
+        "approval": {
+          "label": "AI-jóváhagyások",
+          "title": "Engedd az opcionális AI-ügynöknek a naplók elemzését — és állítsd meg a klaszter módosítása előtt",
+          "scenario": "Kérd meg az ügynököt, hogy vizsgálja meg a hibázó podokat vagy javasoljon replikaszám-módosítást. Elolvassa a klaszter állapotát, és egy típusos jóváhagyási kártyán megmutatja a pontos klasztert, névteret és változtatást, mielőtt bármit végrehajtana.",
+          "points": [
+            "A Kubernetes- és asztali képességek alapértelmezés szerint Ki állapotban indulnak — munkaterületenként csak azt kapcsold be, amire szükséged van.",
+            "Válaszd a Jóváhagyás egyszer vagy Elutasítás opciót minden módosításnál. A mentett hitelesítő adatok a trezorodban maradnak.",
+            "Claude Code-ot vagy Codexet használnál inkább? Tedd elérhetővé az Asura eszközeit az opcionális helyi MCP-szerveren pontosan ugyanazokkal a jóváhagyásokkal."
+          ],
+          "alt": "Kubernetes pod panel az Asura AI-ügynök mellett, amely jóváhagyási kártyát mutat a deployment/api 2-ről 3 replikára skálázásához"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Az Asura kiváltja a kubectlt és a Helmet, vagy mellettük működik?",
+          "a": "Mindkettő. Kapsz egy gyors, natív Kubernetes-felületet munkaterhelésekhez, naplókhoz, exechez, porttovábbításokhoz, manifesztokhoz és Helm-előzményekhez — és mellette ott vannak a Ghostty terminálok, amikor nyers kubectlt akarsz futtatni."
+        },
+        {
+          "q": "Figyelhetek távoli szervereket Prometheus- vagy Datadog-ügynökök nélkül?",
+          "a": "Igen. Az Asura Folyamatok és Statisztikák paneljei közvetlenül sima SSH-n mintavételezik a CPU-, memória- és hálózati adatokat, a Kubernetes pedig a klasztermetrikákkal is együttműködik, ha azok elérhetők."
+        },
+        {
+          "q": "A Docker macOS-en és Linuxon is támogatott?",
+          "a": "Igen, azonban a jelenlegi korai Linux alfában a Docker panel csak olvasható (konténerek vizsgálata és naplófolyam). A teljes konténerkezelés macOS-en érhető el."
+        }
+      ]
+    },
+    "client-work": {
+      "label": "Ügyfélhálózatok és VPN-ek",
+      "audience": "Tanácsadók és többügyfeles csapatok",
+      "summary": "Futtass WireGuardot, Tailscale-t, Cisco AnyConnectet és OpenVPN-t egyszerre, külön munkaterületekben — elszigetelt sütikkel, SSH-kapcsolatokkal és opcionális Linux VM-ekkel.",
+      "pageTitle": "Asura tanácsadóknak és több ügyfél-VPN-hez",
+      "description": "Tarts egyszerre több ügyfélkörnyezetet nyitva egyetlen laptopon: munkaterületenkénti felhasználói téri VPN-ek vészleállítóval, külön titkosított böngészősütik és opcionális perzisztens Linux VM-ek.",
+      "hero": {
+        "headline": "Két ügyfél-VPN.",
+        "emphasis": "Egy laptop.",
+        "lede": "Adj minden ügyfélnek saját munkaterületet külön VPN-útvonallal és böngészőprofillal. Maradj bejelentkezve mindkét hálózatba, miközben a laptopod megtartja a megszokott kapcsolatát.",
+        "alt": "A Field munkaterület hálózati beállításai kiválasztott Corporate AnyConnecttel, bekapcsolt vészleállítóval és csak a munkaterületre érvényes VPN-útvonallal"
+      },
+      "comparisons": [
+        {
+          "before": "Rendszerszintű VPN-kliensek ki-be kapcsolgatása egész nap, mert két ügyfél ugyanazt a privát alhálózatot vagy az admin.internal címet használja.",
+          "after": "Futtass WireGuardot az A munkaterületben és Cisco AnyConnectet vagy Tailscale-t a B munkaterületben egyszerre — a gazdagéped hálózata érintetlen marad."
+        },
+        {
+          "before": "Kijelentkezés az AWS-ből, Grafanából vagy adminfelületekről minden alkalommal, amikor ügyfelek között böngészőprofilt váltasz.",
+          "after": "Minden munkaterület saját titkosított Chromium-profillal és sütikkel rendelkezik, így minden ügyfél-irányítópult külön bejelentkezve marad."
+        },
+        {
+          "before": "Az egyik ügyfél SDK-inak, CLI-eszközeinek és tanúsítványainak telepítése a gazda operációs rendszerre mindenki másé mellé.",
+          "after": "Adj minden ügyfélnek egy perzisztens Linux VM-et macOS-en, és csak az ő projektmappáit csatold hozzá."
+        }
+      ],
+      "examples": {
+        "vpn": {
+          "label": "VPN-irányítás",
+          "title": "Tarts két ügyfélhálózatot egymás mellett nyitva anélkül, hogy kisajátítanák a laptopodat",
+          "scenario": "Az A ügyfél WireGuardot igényel; a B ügyfél Cisco AnyConnectet használ; a saját laborod pedig Tailscale kilépési csomóponton van. Add hozzá mindhárom útvonalat egyszer az Asura Hálózatkezelés részben, és kösd mindegyik munkaterületet a saját alagútjához.",
+          "points": [
+            "Beépített felhasználói téri motorok: {networkRoutes} — nincs szükség kernelbővítményre vagy rendszerszintű VPN-profilra.",
+            "Válts vagy szüneteltess egy munkaterületi útvonalat a címsorból anélkül, hogy az más munkaterületekre vagy alkalmazásokra hatna.",
+            "A beépített vészleállító leállítja az irányított munkaterületi forgalmat, ha az alagút megszakad, ahelyett hogy a közvetlen kapcsolatodra szivárogna."
+          ],
+          "alt": "Hálózati útvonalak alapértelmezett Personal WireGuarddal és a Field munkaterülethez rendelt Corporate AnyConnecttel"
+        },
+        "isolation": {
+          "label": "Linux VM-ek",
+          "title": "Különíts el egy érzékeny ügyfélprojektet saját, perzisztens Linux VM-be",
+          "scenario": "Egy ügyféltároló speciális Linux-eszközláncokat vagy szigorú gazdagép-elkülönítést igényel. Kapcsold be a Munkaterület elkülönítése opciót a Munkaterület beállításaiban macOS-en, hogy a munkaterület termináljai, böngészőforgalma, fájljai és adatbázis-munkamenetei dedikált Linux VM-ben fussanak.",
+          "points": [
+            "A munkaterület bezárásakor a VM leáll. A lemeze megőrzi a csomagjaidat és fájljaidat a következő munkamenetre.",
+            "Csak a kiválasztott gazdamappákat csatold — csak olvashatóként vagy írható-olvashatóként —, vagy ne csatolj semmit.",
+            "Párosítsd a VM-elkülönítést munkaterületi VPN-nel, így a VM minden folyamata kizárólag azon az alagúton át léphet ki."
+          ],
+          "alt": "Munkaterület-szerkesztő bekapcsolt Munkaterület elkülönítése opcióval, ubuntu:24.04 lemezképpel és csak olvasható / írható-olvasható megosztott mappacsatolásokkal"
+        },
+        "switching": {
+          "label": "Munkaterületek",
+          "title": "Válts ügyfélkontextusok között egy kattintással színkódolt munkaterületekkel",
+          "scenario": "Adj minden ügyfélnek saját munkaterület-ikont, színt, böngésző-munkamenetet és mentett képernyőket. Ugorj az A ügyfél reggeli standupjáról közvetlenül a B ügyfél éles áttekintésére, nulla szellemi terheléssel.",
+          "points": [
+            "A kapcsolatok, útvonalak, böngészősütik és mentett elrendezések átláthatóan elkülönülnek munkaterületenként.",
+            "Az Asura a VPN-hitelesítő adatokat a trezorodban tárolja, és automatikusan zárolhat, ha felállsz a géptől.",
+            "Az AI-ügynök szigorúan csak annak a munkaterületnek a paneljeit látja, amelyben fut."
+          ],
+          "alt": "Munkaterületek és képernyők beállítások elnevezett munkaterületekkel, Elszigetelt és Egyéni hálózat jelvényekkel a mentett képernyők mellett"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Módosítja a munkaterületi VPN a laptopom rendszerszintű útválasztási tábláját?",
+          "a": "Nem. Az Asura minden alagutat felhasználói térben, az alkalmazáson belül futtat. A normál böngésződ, a Slack, a videohívások és a többi munkaterület a saját útvonalát használja tovább."
+        },
+        {
+          "q": "Mi történik, ha egy ügyfél-VPN váratlanul megszakad?",
+          "a": "Bekapcsolt vészleállítóval az adott munkaterület irányított forgalma leáll ahelyett, hogy észrevétlenül a közvetlen kapcsolatodra váltana. Egy elszigetelt Linux VM-ben magának a VM-nek nincs is más kiútja."
+        },
+        {
+          "q": "Mikor van szükségem VM-re a VPN mellett?",
+          "a": "A munkaterületi VPN az ügyfél hálózati forgalmát irányítja. Akkor adj hozzá VM-et, ha a projektnek saját Linux-eszközláncra, fájlrendszerre vagy a látható gazdamappák korlátozására is szüksége van."
+        }
+      ]
+    },
+    "full-stack": {
+      "label": "Full-stack fejlesztés",
+      "audience": "Termék- és full-stack fejlesztők",
+      "summary": "Egyesítsd a Ghostty terminálokat, a beágyazott böngészőt, 11 SQL-adatbázist, a Redist, a Git-diffeket, a Docker-naplókat és az elszigetelt projekt-VM-eket egy gyors, natív asztali alkalmazásban.",
+      "pageTitle": "Asura full-stack fejlesztéshez",
+      "description": "Gyors, natív asztali munkaterület full-stack fejlesztőknek: Ghostty terminálok, beágyazott Chromium, PostgreSQL, MySQL, SQLite és ClickHouse, Redis, Git-diffek és előkészítés, Docker-naplók és elszigetelt projektkörnyezetek.",
+      "hero": {
+        "headline": "A teljes stacked",
+        "emphasis": "egyetlen ablakban.",
+        "lede": "Futtass szervert, nézd meg az alkalmazásod előnézetét, vizsgáld a PostgreSQL-t és Redist, és ellenőrizd a Git-módosításokat együtt. Irányítsd ugyanezeket a paneleket stagingre SSH-n.",
+        "alt": "Az Asura többgépes terminálrácsa helyi fejlesztéssel, staginggel, éles rendszerrel és Docker shellekkel egymás mellett"
+      },
+      "comparisons": [
+        {
+          "before": "Alt-Tabolás a terminál, a Chrome, a TablePlus, egy Redis GUI, a Docker Desktop és egy Git-kliens között.",
+          "after": "Ossz meg és ments el projektenként egyetlen munkaterület-elrendezést, ahol minden eszköz natív és ugyanazokhoz a kapcsolatokhoz van kötve."
+        },
+        {
+          "before": "Küzdés az ütköző Node.js-, Python- vagy PostgreSQL-verziókkal a laptopod különböző projektjei között.",
+          "after": "Adj minden projektnek egy perzisztens Linux VM-et macOS-en, saját függőségekkel és eszközökkel."
+        },
+        {
+          "before": "Külön előfizetések fizetése pusztán SQL-táblák, Redis-kulcsok és SFTP-szerverek böngészéséért.",
+          "after": "11 SQL-adatbázismotor, Redis, SFTP-, S3- és SMB-fájlok, Docker, Kubernetes és Git — mind beépített és nyílt forráskódú."
+        }
+      ],
+      "examples": {
+        "sql": {
+          "label": "SQL-táblák",
+          "title": "Vizsgálj és szerkessz PostgreSQL-, MySQL-, SQLite- vagy ClickHouse-adatokat helyben",
+          "scenario": "Helyben tesztelsz egy fizetési folyamatot, vagy egy staging migrációt ellenőrzöl? Nyisd meg az Adatbázis panelt közvetlenül a terminálod mellett sorok szűréséhez, helyben szerkesztéséhez, táblaszerkezet vizsgálatához és sématudatos SQL futtatásához.",
+          "points": [
+            "Beépített támogatás: {databases}.",
+            "Csatlakozz helyben, vagy alagutazz zökkenőmentesen bármely mentett SSH-kapcsolaton át.",
+            "Válts az adatok, a szerkezet és az indexek között a panel elhagyása nélkül."
+          ],
+          "alt": "PostgreSQL táblaböngésző helyben szerkeszthető sorokkal és SQL-lekérdezősávval az Asurában"
+        },
+        "redis": {
+          "label": "Redis-kulcsok",
+          "title": "Hibakeress gyorsítótárazott munkameneteket és TTL-eket Redisben az API-naplók mellett",
+          "scenario": "Egy API elavult felhasználói állapotot ad vissza. Nyisd meg a Redist a Docker- vagy terminálnaplók mellett kulcsok beolvasásához, hashek és JSON-fák vizsgálatához, hátralévő TTL-ek ellenőrzéséhez vagy pub/sub csatornák élő követéséhez.",
+          "points": [
+            "Típustudatos nézetek hashekhez, listákhoz, halmazokhoz, rendezett halmazokhoz, streamekhez, JSON-fákhoz és idősorokhoz.",
+            "Vizsgáld és módosítsd a TTL-eket vagy szerkessz mezőket közvetlenül; működik Standalone, Sentinel és klaszter összeállításokkal.",
+            "Tartsd az adatbázist, a Redist és a Docker-naplófolyamot egymás mellett egy mentett hibakereső képernyőn."
+          ],
+          "alt": "Az Asura Redis panelje beolvasott kulcsokkal, TTL-ekkel, hash-mezőértékekkel és helybeni szerkesztővel"
+        },
+        "git": {
+          "label": "Git-módosítások",
+          "title": "Nézz át diffeket, készíts elő blokkokat és kezelj worktree-ket a natív Git panelben",
+          "scenario": "Egy ág feltöltése előtt nézd át a még nem előkészített módosításokat, készíts elő pontos blokkokat, vizsgáld meg a commit-előzményeket, válts ágat, vagy ugorj Git worktree-k között másik alkalmazás megnyitása nélkül.",
+          "points": [
+            "Natív diff-nézegető, blokkonkénti előkészítés, ágak, stashek, worktree-k, rebase, cherry-pick, bisect, blame és commit-aláírás.",
+            "Tartsd futva a helyi fejlesztői szervereket Ghostty terminálokban közvetlenül a Git-diff és a beágyazott böngésző mellett.",
+            "Megjegyzés: a Git panel jelenleg macOS-en érhető el, a Linux-támogatás tervben van."
+          ],
+          "alt": "Az Asura Git panelje ágakkal, worktree-kkel, előkészített/előkészítetlen fájlfával és szintaxiskiemelt diff-nézegetővel"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Kiváltja az Asura a kódszerkesztőmet vagy IDE-met?",
+          "a": "Nem — használd továbbra is a VS Code-ot, Neovimet, JetBrainst vagy bármely kedvenc szerkesztődet. Az Asura a körülötte burjánzó terminálokat, SSH-alagutakat, adatbázis-felületeket, Redis-eszközöket, Docker- és Kubernetes-irányítópultokat és VPN-váltókat váltja ki."
+        },
+        {
+          "q": "Megnyithatok egy projektmappát közvetlenül a shellből?",
+          "a": "Igen. Telepítsd a CLI-segédprogramot a Beállításokból vagy a Linux-csomagból, majd futtasd az asura open PATH parancsot egy mappa közvetlen munkaterületbe nyitásához."
+        },
+        {
+          "q": "Mely adatbázismotorok érhetők el alapból?",
+          "a": "{databases}, valamint egy dedikált Redis kulcs- és pub/sub-böngésző."
+        }
+      ]
+    },
+    "ai-agent": {
+      "label": "Biztonságos AI-műveletek",
+      "audience": "Valós rendszereken AI-t használó csapatok",
+      "summary": "Futtass folyamaton belüli AI-ügynököt a termináljaidban, SSH-n irányított böngészőidben, adatbázisaidban és klasztereidben — Kérdezés módú jóváhagyásokkal, azonnali billentyűzet-átvétellel és trezorral.",
+      "pageTitle": "Asura biztonságos, AI-támogatott szerver- és fejlesztői munkafolyamatokhoz",
+      "description": "Opcionális, folyamaton belüli AI-ügynök, amely valódi SSH-terminálokban, privát böngészőkben, adatbázisokban és Kubernetes-klaszterekben dolgozik — kifejezett jóváhagyásokkal, azonnali billentyűzet-átvétellel, trezoros hitelesítő adatokkal és helyi MCP-vel.",
+      "hero": {
+        "headline": "Egy ügynök, amelyet",
+        "emphasis": "bármikor megszakíthatsz.",
+        "lede": "Vizsgálj meg egy hibás telepítést AI-val ugyanabban a munkaterületben. Ellenőrizd a javasolt változtatásokat Kérdezés módban, és egyetlen billentyűleütéssel vedd vissza a terminált.",
+        "alt": "Az Asura AI-ügynök jóváhagyásra vár a fleet.example.dev megnyitásához a beágyazott böngészőben egy SSH-terminál mellett"
+      },
+      "comparisons": [
+        {
+          "before": "Terminálkimenetek, SQL-hibák és képernyőképek másolgatása egy különálló AI-chatablakba.",
+          "after": "Az ügynök közvetlenül látja az aktív munkaterület termináljait, SSH-n irányított böngészőoldalait, adatbázisait és klasztereit — szerverügynök nélkül."
+        },
+        {
+          "before": "Egy önálló CLI-ügynök hagyása, hogy ellenőrizetlen shell-parancsokat futtasson vagy véletlenül kiszivárogtasson környezeti titkokat.",
+          "after": "A módosító műveletek megvárják a kattintásodat Kérdezés módban, az ügynök munkamenet-azonosítókat használ, gépeléssel pedig azonnal visszaveszed a terminált."
+        },
+        {
+          "before": "Fizetés még egy zárt AI-előfizetésért, vagy érzékeny naplók átirányítása egy harmadik fél felhős proxyján.",
+          "after": "Hozd a saját API-kulcsodat, futtass 100%-ban helyben Ollamával, vagy csatlakoztasd a Claude Code-ot vagy Codexet az opcionális helyi MCP-szerveren át."
+        }
+      ],
+      "examples": {
+        "approval": {
+          "label": "Jóváhagyások",
+          "title": "Hagyj jóvá minden módosítást a pontos célponttal és diff-előnézettel szemed előtt",
+          "scenario": "Kérd meg az ügynököt, hogy vizsgáljon meg egy hibás telepítést vagy skálázzon egy deploymentet. Kérdezés módban először csak olvasható bizonyítékokat gyűjt, majd megáll egy típusos jóváhagyási kártyánál a pontos klaszterrel, erőforrással és változtatással, mielőtt bármit lefuttatna.",
+          "points": [
+            "Négy képességszint munkaterületenként: Ki, Kérdezés (alapértelmezett módosításoknál), Automatikus (rutin és csak olvasható), valamint időkorlátos Teljes hozzáférés.",
+            "A Kubernetes és az asztali alkalmazás-automatizálás alapértelmezés szerint Ki állapotban indul, amíg kifejezetten be nem kapcsolod.",
+            "A chatbe beillesztett nyers titkok alapértelmezés szerint kitakarásra kerülnek, mielőtt az üzenetek elhagynák a gépedet."
+          ],
+          "alt": "Kubernetes deployment jóváhagyás a célklaszterrel és a kettőről három replikára javasolt változtatással"
+        },
+        "takeover": {
+          "label": "Átvétel",
+          "title": "Vezérelj interaktív TUI-kat és távoli SSH-böngészőket — és vedd át egy gombnyomással",
+          "scenario": "Az ügynök valódi billentyűleütéseket ír a terminálodba (kezelve a vim-et, CLI-varázslókat és interaktív kérdéseket), és találgatott képpontkoordináták helyett szemantikus akadálymentességi pillanatképekkel navigál az SSH-alagúton elért webalkalmazásokban.",
+          "points": [
+            "Nulla lábnyom távoli gépeken: az ügynök helyben, folyamaton belül fut, és a normál SSH-munkameneteden kommunikál.",
+            "Nyomj meg bármilyen billentyűt az ügynök által használt terminálban, és a beviteli jogosultsága azonnal visszavonódik.",
+            "Válts modellt beszélgetés közben a látható chatelőzmények vagy a munkaterület-kontextus elvesztése nélkül."
+          ],
+          "alt": "Az Asura AI-ügynök parancsot futtat a kiemelt production-api terminálban, Művelet megszakítása gombbal"
+        },
+        "models": {
+          "label": "Modellek és MCP",
+          "title": "Hozd a saját modelledet — vagy csatlakoztasd a Claude Code-ot és Codexet helyi MCP-n",
+          "scenario": "Használd a meglévő szolgáltatói kulcsaidat, futtass helyi nyílt súlyú modelleket Ollamán keresztül, vagy kapcsold be az Asura opcionális helyi MCP-szerverét, hogy külső kódoló ügynökök pontosan ugyanazokkal a munkaterületi jóváhagyásokkal kezelhessék a paneljeidet.",
+          "points": [
+            "Támogatott szolgáltatók: {providers}.",
+            "A helyi MCP-szerver alapértelmezés szerint ki van kapcsolva; engedélyezésekor a külső ügynökök öröklik az Asura jogosultságait, jóváhagyásait és naplózását.",
+            "Kapcsold ki az AI-t teljesen bármikor — az Asura minden panelje önmagában is teljes értékű natív eszköz."
+          ],
+          "alt": "Új AI-szolgáltató beállításai OpenAI-végponttal, alapértelmezett modellel és API-kulcsos hitelesítéssel"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Küld az Asura adatokat a Terion Labs szervereire?",
+          "a": "Nem. Az Asurának nincs üzemeltetett AI-proxyja és nincs telemetriája. Az üzenetek és a megosztott kontextus csak a gépedről az általad választott modellszolgáltatóhoz jutnak el — Ollamával pedig sosem hagyják el a gépedet."
+        },
+        {
+          "q": "Elolvashatja az ügynök az SSH-kulcsaimat vagy adatbázis-jelszavaimat?",
+          "a": "Az Asura munkamenet-azonosítókat ad az ügynöknek, a mentett hitelesítő adatokat pedig a trezorodban tartja. A terminálba kiírt titkok ettől függetlenül megjelenhetnek a modellel megosztott kimenetben."
+        },
+        {
+          "q": "Hogyan állítom le az ügynököt, ha rosszat kezd csinálni egy terminálban?",
+          "a": "Egyszerűen kezdj el gépelni abban a terminálban. Abban a pillanatban, hogy lenyomsz egy billentyűt, az Asura azonnal visszavonja az ügynök beviteli jogosultságát."
+        }
+      ]
+    }
+  }
+}

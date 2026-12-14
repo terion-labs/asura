@@ -1,84 +1,66 @@
 <script setup lang="ts">
 import { ArrowRight } from '@lucide/vue'
-import { linuxInstallUrl, platforms, repoUrl } from '~/content/facts'
+import { linuxInstallUrl, repoUrl } from '~/content/facts'
+
+const { m, fmt, localePath, localizedFacts } = useI18n()
 
 useSitePage(
-  'Download and get started',
-  'Download Asura for macOS (Apple silicon) or Linux (.deb, .rpm, AppImage, .tar.gz), install in seconds, and test your first SSH-routed workspace.',
+  () => m.value.start.metaTitle,
+  () => m.value.start.metaDescription,
 )
 
 const linuxTab = ref<'deb' | 'rpm' | 'appimage'>('deb')
 
-const installCommands: Record<'deb' | 'rpm' | 'appimage', { label: string; cmd: string; note: string }> = {
-  deb: {
-    label: 'Debian / Ubuntu (.deb)',
-    cmd: `curl -fLO https://github.com/terion-labs/asura/releases/latest/download/Asura-linux-x64.deb
+const installCmds: Record<'deb' | 'rpm' | 'appimage', string> = {
+  deb: `curl -fLO https://github.com/terion-labs/asura/releases/latest/download/Asura-linux-x64.deb
 sudo apt install ./Asura-linux-x64.deb`,
-    note: 'Installs /opt/asura, puts asura on PATH, and sets up Chromium’s sandbox helper. Replace linux-x64 with linux-arm64 on ARM.',
-  },
-  rpm: {
-    label: 'Fedora / RHEL (.rpm)',
-    cmd: `curl -fLO https://github.com/terion-labs/asura/releases/latest/download/Asura-linux-x64.rpm
+  rpm: `curl -fLO https://github.com/terion-labs/asura/releases/latest/download/Asura-linux-x64.rpm
 sudo dnf install ./Asura-linux-x64.rpm`,
-    note: 'Installs /opt/asura, puts asura on PATH, and configures required libraries. Replace linux-x64 with linux-arm64 on ARM.',
-  },
-  appimage: {
-    label: 'AppImage (in-app updates)',
-    cmd: `curl -fLO https://github.com/terion-labs/asura/releases/latest/download/Asura-x86_64.AppImage
+  appimage: `curl -fLO https://github.com/terion-labs/asura/releases/latest/download/Asura-x86_64.AppImage
 chmod +x Asura-x86_64.AppImage
 ./Asura-x86_64.AppImage`,
-    note: 'Updates itself in place. Needs FUSE (fuse3) and an unlocked desktop keyring. Use Asura-aarch64.AppImage on ARM.',
-  },
 }
 
-const troubleshooting = [
-  {
-    q: 'My SSH terminal connects, but the Browser panel cannot reach localhost on the server.',
-    a: 'Check that the Browser panel’s host selector is set to your SSH connection (not Local), that your service is listening on that port, and that the SSH server allows TCP forwarding (AllowTcpForwarding yes).',
-  },
-  {
-    q: 'Which Linux package should I pick?',
-    a: 'Use .deb on Debian/Ubuntu and .rpm on Fedora/RHEL — both configure Chromium’s sandbox helper automatically (needed on Ubuntu 24.04+ where unprivileged user namespaces are restricted). Use the AppImage if you want in-app updates, or the .tar.gz archive for other distros.',
-  },
-  {
-    q: 'What are the current platform differences between macOS and Linux?',
-    a: `Asura for ${platforms.shipped} includes the Git panel, signed builds, and in-app updates. Early builds for ${platforms.linux} are unsigned and include a read-only Docker panel. ${platforms.upcoming}.`,
-  },
-  {
-    q: 'Can I use Asura purely locally without any remote servers or AI?',
-    a: 'Yes. Open local Ghostty terminals, point the Browser at your local dev server, browse local SQLite/Postgres/Docker instances, and save multi-panel layouts — with AI completely unconfigured.',
-  },
-]
+const installCommands = computed(() => ({
+  deb: { label: m.value.start.installTabs.deb.label, cmd: installCmds.deb, note: m.value.start.installTabs.deb.note },
+  rpm: { label: m.value.start.installTabs.rpm.label, cmd: installCmds.rpm, note: m.value.start.installTabs.rpm.note },
+  appimage: { label: m.value.start.installTabs.appimage.label, cmd: installCmds.appimage, note: m.value.start.installTabs.appimage.note },
+}))
+
+const troubleshooting = computed(() => {
+  const { shipped, linux, upcoming } = localizedFacts.value.platforms
+  return m.value.start.faqs.map(item => ({
+    q: item.q,
+    a: fmt(item.a, { shipped, linux, upcoming }),
+  }))
+})
 </script>
 
 <template>
   <main>
     <PageHero
       art="start"
-      headline="Get Asura for"
-      emphasis="macOS and Linux."
-      lede="Free and open source under AGPL-3.0-only. The early alpha runs on Apple silicon and Linux. Windows is on the way."
+      :headline="m.start.heroHeadline"
+      :emphasis="m.start.heroEmphasis"
+      :lede="m.start.heroLede"
     >
       <DownloadButton />
-      <a class="btn" href="#install">Installation guide <ArrowRight :size="17" aria-hidden="true" /></a>
+      <a class="btn" href="#install">{{ m.start.heroCta }} <ArrowRight :size="17" aria-hidden="true" /></a>
     </PageHero>
 
     <DownloadSection standalone />
 
     <section id="install" class="wrap section chapter">
       <div>
-        <h2 class="section-title">Up and running in a minute.</h2>
-        <p class="section-lede">
-          On macOS, unzip and drag Asura to Applications (signed and notarized, with in-app
-          updates). On Linux, copy the package command below.
-        </p>
+        <h2 class="section-title">{{ m.start.installTitle }}</h2>
+        <p class="section-lede">{{ m.start.installLede }}</p>
         <a class="more" :href="linuxInstallUrl">
-          Full Linux &amp; sandbox notes <ArrowRight :size="17" aria-hidden="true" />
+          {{ m.start.installMore }} <ArrowRight :size="17" aria-hidden="true" />
         </a>
       </div>
 
       <div class="install-box">
-        <div class="install-tabs" role="tablist" aria-label="Linux package format">
+        <div class="install-tabs" role="tablist" :aria-label="m.start.installTabsAria">
           <button
             v-for="(item, key) in installCommands"
             :key="key"
@@ -99,46 +81,26 @@ const troubleshooting = [
     <section id="first-session" class="section section--alt">
       <div class="wrap chapter">
         <div>
-          <h2 class="section-title">Try remote localhost over SSH.</h2>
-          <p class="section-lede">
-            The fastest way to see why Asura feels different — no AI API key required.
-          </p>
+          <h2 class="section-title">{{ m.start.firstSessionTitle }}</h2>
+          <p class="section-lede">{{ m.start.firstSessionLede }}</p>
         </div>
         <div class="rows">
-          <div>
-            <h3>01 &nbsp; Connect an SSH terminal</h3>
-            <p>
-              Create a new SSH connection using your existing key, SSH agent, or password, and open
-              a terminal panel on that host.
-            </p>
-          </div>
-          <div>
-            <h3>02 &nbsp; Point a Browser panel at the same host</h3>
-            <p>
-              Split a Browser panel beside the terminal, switch its host selector from
-              <code>Local</code> to your SSH connection, and open a service listening on the remote
-              box (for example <code>http://localhost:3000</code>).
-            </p>
-          </div>
-          <div>
-            <h3>03 &nbsp; Save the layout as a screen</h3>
-            <p>
-              Add a Database, Docker, or Processes panel pointed at the same host, then save the
-              screen so the whole environment reopens in one click next time.
-            </p>
-            <NuxtLink class="more" to="/workspace">
-              Explore all panels &amp; workspace features <ArrowRight :size="17" aria-hidden="true" />
+          <div v-for="(step, index) in m.start.firstSessionSteps" :key="index">
+            <h3>{{ step.title }}</h3>
+            <p><RichText :text="step.body" /></p>
+            <NuxtLink v-if="index === m.start.firstSessionSteps.length - 1" class="more" :to="localePath('/workspace')">
+              {{ m.start.firstSessionMore }} <ArrowRight :size="17" aria-hidden="true" />
             </NuxtLink>
           </div>
         </div>
       </div>
     </section>
 
-    <FaqList :faqs="troubleshooting" title="Installation &amp; platform FAQ" />
+    <FaqList :faqs="troubleshooting" :title="m.start.faqTitle" />
 
     <div class="wrap onward">
-      <a :href="`${repoUrl}#build-from-source`">Build from source on GitHub</a>
-      <NuxtLink to="/ai">Read how AI &amp; permissions work →</NuxtLink>
+      <a :href="`${repoUrl}#build-from-source`">{{ m.start.onwardBuild }}</a>
+      <NuxtLink :to="localePath('/ai')">{{ m.start.onwardAi }}</NuxtLink>
     </div>
   </main>
 </template>

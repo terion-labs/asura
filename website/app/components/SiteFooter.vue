@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { releasesUrl, repoUrl } from '~/content/facts'
-import { useCases } from '~/content/use-cases'
+import { useLocalizedUseCases } from '~/content/use-cases'
 
+const { m, fmt, localePath } = useI18n()
+const { useCases } = useLocalizedUseCases()
 const year = new Date().getFullYear()
 </script>
 
@@ -12,35 +14,35 @@ const year = new Date().getFullYear()
         <AsuraLogo class="footer__logo" />
         <div>
           <div class="footer__name"><b>Asura</b></div>
-          <p class="footer__tag">Native desktop workspace for terminals, servers, and developer tools.</p>
+          <p class="footer__tag">{{ m.footer.tagline }}</p>
         </div>
       </div>
-      <nav class="footer__links" aria-label="Use Cases">
-        <span class="footer__heading">Use Cases</span>
-        <NuxtLink v-for="c in useCases" :key="c.slug" :to="`/for/${c.slug}`">
+      <nav class="footer__links" :aria-label="m.footer.useCasesHeading">
+        <span class="footer__heading">{{ m.footer.useCasesHeading }}</span>
+        <NuxtLink v-for="c in useCases" :key="c.slug" :to="localePath(`/for/${c.slug}`)">
           {{ c.label }}
         </NuxtLink>
       </nav>
-      <nav class="footer__links" aria-label="Product">
-        <span class="footer__heading">Product</span>
-        <NuxtLink to="/workspace">Workspace &amp; Panels</NuxtLink>
-        <NuxtLink to="/workspace#continuity">Session Continuity</NuxtLink>
-        <NuxtLink to="/workspace#isolation">VPNs &amp; VM Isolation</NuxtLink>
-        <NuxtLink to="/ai">AI &amp; Safety</NuxtLink>
-        <NuxtLink to="/security">Security</NuxtLink>
-        <NuxtLink to="/start#download">Download</NuxtLink>
+      <nav class="footer__links" :aria-label="m.footer.productHeading">
+        <span class="footer__heading">{{ m.footer.productHeading }}</span>
+        <NuxtLink :to="localePath('/workspace')">{{ m.footer.workspacePanels }}</NuxtLink>
+        <NuxtLink :to="localePath('/workspace#continuity')">{{ m.footer.sessionContinuity }}</NuxtLink>
+        <NuxtLink :to="localePath('/workspace#isolation')">{{ m.footer.vpnsIsolation }}</NuxtLink>
+        <NuxtLink :to="localePath('/ai')">{{ m.footer.aiSafety }}</NuxtLink>
+        <NuxtLink :to="localePath('/security')">{{ m.footer.security }}</NuxtLink>
+        <NuxtLink :to="localePath('/start#download')">{{ m.footer.download }}</NuxtLink>
       </nav>
-      <nav class="footer__links" aria-label="Project">
-        <span class="footer__heading">Project</span>
-        <a :href="repoUrl">Source on GitHub</a>
-        <a :href="releasesUrl">Releases</a>
-        <a :href="`${repoUrl}/issues`">Issues</a>
-        <a :href="`${repoUrl}/blob/main/LICENSE`">AGPL-3.0-only</a>
+      <nav class="footer__links" :aria-label="m.footer.projectHeading">
+        <span class="footer__heading">{{ m.footer.projectHeading }}</span>
+        <a :href="repoUrl">{{ m.footer.sourceOnGithub }}</a>
+        <a :href="releasesUrl">{{ m.footer.releases }}</a>
+        <a :href="`${repoUrl}/issues`">{{ m.footer.issues }}</a>
+        <a :href="`${repoUrl}/blob/main/LICENSE`">{{ m.footer.license }}</a>
       </nav>
     </div>
     <div class="wrap footer__meta">
-      <span>© {{ year }} Terion Labs</span>
-      <span>Built natively with .NET 10, Avalonia, libghostty-vt, and Chromium.</span>
+      <span>{{ fmt(m.footer.copyright, { year }) }}</span>
+      <span>{{ m.footer.builtWith }}</span>
     </div>
   </footer>
 </template>

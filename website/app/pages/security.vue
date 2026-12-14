@@ -5,243 +5,149 @@ import {
 } from '@lucide/vue'
 import { repoUrl } from '~/content/facts'
 
+const { m, localePath } = useI18n()
+
 useSitePage(
-  'Workspace security and privacy',
-  'Learn how Asura encrypts local data, handles SSH credentials, separates client networks, and controls what AI agents can access and send to a model.',
+  () => m.value.security.metaTitle,
+  () => m.value.security.metaDescription,
 )
 
 const source = `${repoUrl}/blob/main`
-const topics = [
-  { id: 'device', label: 'Local data', icon: Laptop },
-  { id: 'credentials', label: 'Credentials', icon: KeyRound },
-  { id: 'isolation', label: 'Client isolation', icon: PanelsTopLeft },
-  { id: 'vpn', label: 'VPN kill switch', icon: Cable },
-  { id: 'agent', label: 'AI access', icon: Bot },
-  { id: 'data', label: 'Outgoing data', icon: Network },
-]
+const topics = computed(() => [
+  { id: 'device', label: m.value.security.topics.device, icon: Laptop },
+  { id: 'credentials', label: m.value.security.topics.credentials, icon: KeyRound },
+  { id: 'isolation', label: m.value.security.topics.isolation, icon: PanelsTopLeft },
+  { id: 'vpn', label: m.value.security.topics.vpn, icon: Cable },
+  { id: 'agent', label: m.value.security.topics.agent, icon: Bot },
+  { id: 'data', label: m.value.security.topics.data, icon: Network },
+])
+
+const flowIcons = [Database, Ticket, Vault, SquareTerminal] as const
 </script>
 
 <template>
   <main>
     <PageHero
       art="security"
-      headline="How Asura protects"
-      emphasis="your workspace."
-      lede="Store credentials in your local vault, separate client networks, and choose what an AI agent can see and do."
+      :headline="m.security.heroHeadline"
+      :emphasis="m.security.heroEmphasis"
+      :lede="m.security.heroLede"
     >
       <a class="btn" :href="`${source}/src/Asura.Infrastructure/ApplicationEncryptionRuntime.cs`">
-        Inspect the encryption code <ArrowUpRight :size="17" aria-hidden="true" />
+        {{ m.security.heroCta }} <ArrowUpRight :size="17" aria-hidden="true" />
       </a>
     </PageHero>
 
-    <TopicGuide label="Security topics" :topics="topics">
+    <TopicGuide :label="m.security.topicsAria" :topics="topics">
       <section id="device">
-        <h2>What if I lose my laptop?</h2>
-        <p>
-          New Asura profiles encrypt your connection settings and cached file previews
-          by default, with a separate random key for each. When you quit, Asura encrypts
-          saved browser sessions, including cookies, site storage, and browsing history.
-        </p>
-        <p>
-          If you step away with Asura still open, an idle lock can keep someone else
-          out of your sessions. Set a startup PIN and choose a timeout in
-          <strong>Settings → Security &amp; Secrets</strong>.
-        </p>
+        <h2>{{ m.security.deviceTitle }}</h2>
+        <p>{{ m.security.deviceP1 }}</p>
+        <p><RichText :text="m.security.deviceP2" /></p>
         <figure>
           <Screenshot
             file="settings-secrets.webp"
-            alt="Security and Secrets settings with encryption enabled, a five-minute idle lock, and session history retention options"
+            :alt="m.security.deviceShotAlt"
           />
-          <figcaption>
-            Session history is off by default. This example keeps up to 100 entries for 30 days.
-            The history records names and locations and excludes commands, output, and credentials.
-          </figcaption>
+          <figcaption>{{ m.security.deviceShotCaption }}</figcaption>
         </figure>
         <details>
-          <summary>How does the PIN protect my keys?</summary>
-          <p>
-            With the system vault, Asura combines your PIN with a secret from the vault and
-            runs 600,000 rounds of PBKDF2 to derive the key that wraps your encryption keys.
-            Repeated wrong guesses trigger longer delays that survive a restart.
-          </p>
-          <p>
-            When the keys are sealed at startup, you need the PIN to open them. On supported
-            Macs, Touch ID can unlock the app after an idle lock.
-          </p>
+          <summary>{{ m.security.pinSummary }}</summary>
+          <p>{{ m.security.pinP1 }}</p>
+          <p>{{ m.security.pinP2 }}</p>
           <a class="more" :href="`${source}/src/Asura.Infrastructure/StartupProtectionRuntime.cs`">
-            Inspect startup protection <ArrowUpRight :size="16" aria-hidden="true" />
+            {{ m.security.pinLink }} <ArrowUpRight :size="16" aria-hidden="true" />
           </a>
         </details>
         <details>
-          <summary>Can terminal programs change my clipboard?</summary>
-          <p>
-            Terminal profiles have separate controls for reading and writing the clipboard.
-            Set clipboard writes to Ask to review a program’s request before it replaces
-            your clipboard contents.
-          </p>
-          <p>
-            When you paste, Asura replaces control characters such as Escape with spaces.
-            Line breaks still work, so review multiline commands before pasting.
-          </p>
+          <summary>{{ m.security.clipboardSummary }}</summary>
+          <p>{{ m.security.clipboardP1 }}</p>
+          <p>{{ m.security.clipboardP2 }}</p>
         </details>
       </section>
 
       <section id="credentials">
-        <h2>Where are my credentials stored?</h2>
-        <p>
-          Asura saves SSH passphrases, database passwords, VPN credentials, and API keys
-          in macOS Keychain or Linux Secret Service. If the system store is unavailable,
-          a new profile can use an encrypted local vault protected by a passphrase.
-        </p>
-        <h3>How a saved password reaches OpenSSH</h3>
+        <h2>{{ m.security.credentialsTitle }}</h2>
+        <p>{{ m.security.credentialsP1 }}</p>
+        <h3>{{ m.security.credentialsFlowTitle }}</h3>
         <ol class="flow">
-          <li>
-            <Database aria-hidden="true" />
-            <strong>Connection</strong>
-            The profile holds a reference to the saved password.
-          </li>
-          <li>
-            <Ticket aria-hidden="true" />
-            <strong>One-use ticket</strong>
-            A ticket for this connection expires after 30 seconds.
-          </li>
-          <li>
-            <Vault aria-hidden="true" />
-            <strong>Vault</strong>
-            Asura verifies the ticket before retrieving the password.
-          </li>
-          <li>
-            <SquareTerminal aria-hidden="true" />
-            <strong>OpenSSH</strong>
-            A helper answers the prompt without putting the password on the command line.
+          <li v-for="(step, index) in m.security.credentialsFlow" :key="index">
+            <component :is="flowIcons[index]" aria-hidden="true" />
+            <strong>{{ step.title }}</strong>
+            {{ step.body }}
           </li>
         </ol>
-        <p>
-          Asura records vault access in a local audit log. The log uses a pseudonym for
-          the credential and omits its value.
-        </p>
-        <p>
-          <strong>SSH host keys.</strong> Asura asks you to review a new host key and pins
-          the key you trust. If the key changes, verify the fingerprint with the server
-          owner before accepting it.
-        </p>
+        <p>{{ m.security.credentialsP2 }}</p>
+        <p><RichText :text="m.security.credentialsP3" /></p>
         <a class="more" :href="`${source}/docs/adr/0014-lifetime-bound-connection-credential-broker.md`">
-          Read the credential broker design <ArrowUpRight :size="16" aria-hidden="true" />
+          {{ m.security.credentialsLink }} <ArrowUpRight :size="16" aria-hidden="true" />
         </a>
       </section>
 
       <section id="isolation">
-        <h2>How do I keep two clients separate?</h2>
-        <p>
-          Give each client a workspace with its own browser profile and network route.
-          You can stay signed in to two dashboards at the same address with different
-          cookies, even when both clients use the same private IP range. For a one-off
-          login, a private browser profile is discarded when its panel closes.
-        </p>
-        <p>
-          For projects that need a separate filesystem and kernel, run the workspace
-          in a persistent Linux VM. Choose which host folders to mount. A mounted
-          folder is shared with the guest, so only mount what the project needs.
-        </p>
+        <h2>{{ m.security.isolationTitle }}</h2>
+        <p>{{ m.security.isolationP1 }}</p>
+        <p>{{ m.security.isolationP2 }}</p>
         <figure>
           <Screenshot
             file="settings-workspace-editor-isolated.webp"
-            alt="Workspace editor with Linux isolation enabled, an OCI image selector, and host folder mounts"
+            :alt="m.security.isolationShotAlt"
           />
         </figure>
-        <NuxtLink class="more" to="/for/client-work">
-          Explore client workspace setups <ArrowRight :size="16" aria-hidden="true" />
+        <NuxtLink class="more" :to="localePath('/for/client-work')">
+          {{ m.security.isolationLink }} <ArrowRight :size="16" aria-hidden="true" />
         </NuxtLink>
       </section>
 
       <section id="vpn">
-        <h2>What happens if my VPN drops?</h2>
-        <p>
-          With the kill switch enabled, Asura blocks traffic that uses the workspace
-          route until it reconnects. Other workspaces can keep using their own routes.
-        </p>
+        <h2>{{ m.security.vpnTitle }}</h2>
+        <p>{{ m.security.vpnP1 }}</p>
         <dl>
           <div>
-            <dt>Regular workspace</dt>
-            <dd>
-              The switch covers routed traffic. A program that ignores proxy settings
-              can still connect through your computer’s network.
-            </dd>
+            <dt>{{ m.security.vpnRegularTerm }}</dt>
+            <dd>{{ m.security.vpnRegularDesc }}</dd>
           </div>
           <div>
-            <dt>Isolated workspace</dt>
-            <dd>
-              The VM enforces the switch at the network boundary. Use this when every
-              process in the guest must stop sending traffic if the tunnel fails.
-            </dd>
+            <dt>{{ m.security.vpnIsolatedTerm }}</dt>
+            <dd>{{ m.security.vpnIsolatedDesc }}</dd>
           </div>
         </dl>
         <a class="more" :href="`${source}/docs/adr/0053-persistent-workspace-execution-isolation.md`">
-          Read the isolation design <ArrowUpRight :size="16" aria-hidden="true" />
+          {{ m.security.vpnLink }} <ArrowUpRight :size="16" aria-hidden="true" />
         </a>
       </section>
 
       <section id="agent">
-        <h2>What can an AI agent see and do?</h2>
-        <p>
-          AI is optional. If you enable it, set permissions for each capability in the
-          workspace. In Ask mode, review the proposed action and its target before you
-          approve it once or deny it. Typing in a terminal takes back control from the agent.
-        </p>
+        <h2>{{ m.security.agentTitle }}</h2>
+        <p>{{ m.security.agentP1 }}</p>
         <figure>
           <Screenshot
             file="workspace-agent-approval.webp"
-            alt="AI Agent asking permission to open fleet.example.dev in the browser, with Deny and Approve Once buttons"
+            :alt="m.security.agentShotAlt"
           />
-          <figcaption>Approving this request allows one navigation to the displayed address.</figcaption>
+          <figcaption>{{ m.security.agentShotCaption }}</figcaption>
         </figure>
-        <p>
-          Asura gives the agent a handle to a session without handing over the saved
-          password. It redacts recognized secrets pasted into chat by default. Review
-          shared terminal output separately, since commands can print sensitive values.
-        </p>
+        <p>{{ m.security.agentP2 }}</p>
         <div class="links">
-          <NuxtLink class="more" to="/ai#permissions">
-            Compare permission modes <ArrowRight :size="16" aria-hidden="true" />
+          <NuxtLink class="more" :to="localePath('/ai#permissions')">
+            {{ m.security.agentPermissionsLink }} <ArrowRight :size="16" aria-hidden="true" />
           </NuxtLink>
           <a class="more" :href="`${source}/docs/security/agent-tool-threat-model.md`">
-            Read the agent threat model <ArrowUpRight :size="16" aria-hidden="true" />
+            {{ m.security.agentThreatModelLink }} <ArrowUpRight :size="16" aria-hidden="true" />
           </a>
         </div>
       </section>
 
       <section id="data">
-        <h2>What leaves my machine?</h2>
-        <p>Asura requires no cloud account and sends no usage telemetry.</p>
+        <h2>{{ m.security.dataTitle }}</h2>
+        <p>{{ m.security.dataLede }}</p>
         <dl>
-          <div>
-            <dt>Servers and services</dt>
+          <div v-for="(item, index) in m.security.dataItems" :key="index">
+            <dt>{{ item.term }}</dt>
             <dd>
-              Commands, queries, and file transfers go to the hosts you select, using
-              the connection and network route configured for each panel.
-            </dd>
-          </div>
-          <div>
-            <dt>AI providers</dt>
-            <dd>
-              Messages and shared context, including terminal output and inspected
-              pages, go to your configured model provider. Choose a locally hosted
-              model to keep inference on your machine.
-            </dd>
-          </div>
-          <div>
-            <dt>External tools</dt>
-            <dd>
-              Asura’s local MCP server is off by default. If you enable it, connected
-              clients can request tools under your workspace permissions and receive
-              their results. Each client controls what it sends onward.
-            </dd>
-          </div>
-          <div>
-            <dt>Update checks</dt>
-            <dd>
-              Builds with in-app updates contact GitHub to check for new releases.
-              <a :href="`${source}/src/Asura.Updates/VelopackApplicationUpdateService.cs`">Inspect the update code</a>.
+              <RichText
+                :text="item.desc"
+                :links="{ updateCode: `${source}/src/Asura.Updates/VelopackApplicationUpdateService.cs` }"
+              />
             </dd>
           </div>
         </dl>
@@ -249,9 +155,9 @@ const topics = [
     </TopicGuide>
 
     <div class="wrap finish">
-      <h2 class="section-title">Try Asura</h2>
-      <NuxtLink class="btn btn--primary" to="/start#download">
-        Download for macOS or Linux <ArrowRight :size="17" aria-hidden="true" />
+      <h2 class="section-title">{{ m.security.finishTitle }}</h2>
+      <NuxtLink class="btn btn--primary" :to="localePath('/start#download')">
+        {{ m.security.finishCta }} <ArrowRight :size="17" aria-hidden="true" />
       </NuxtLink>
     </div>
   </main>

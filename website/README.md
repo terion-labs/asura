@@ -41,6 +41,20 @@ The social preview is `public/share.png`. Oxanium, DM Sans,
 and IBM Plex Mono are bundled through Fontsource. The prior landscape design
 is preserved on `codex/asura-website` at `6f46da75`.
 
+## Localization
+
+The site ships in all 27 languages supported by the Asura desktop app
+(`src/Asura.Application/Localization/LocaleResolution.cs`). English lives at the
+root (`/`, `/workspace`, …) and the other 26 locales live under lowercase BCP-47
+prefixes (`/de`, `/ja/workspace`, `/pt-br/start`, `/zh-hans/security`, …), with
+`<html lang>`, canonical URLs, and `hreflang` alternates emitted on every page.
+
+- Locale metadata and path helpers live in `app/i18n/locales.ts`.
+- Message catalogs live in `app/i18n/messages/<slug>.json` and are code-split
+  and loaded on demand by `app/i18n/loader.ts` and `app/plugins/i18n.ts`.
+- Run `pnpm check:i18n` to verify key parity, placeholders, and inline link keys
+  across all 27 message catalogs against `en.json`.
+
 ## Develop
 
 ```sh

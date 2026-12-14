@@ -1,0 +1,1066 @@
+{
+  "common": {
+    "brandHomeAria": "Asura 首頁",
+    "navigationAria": "導覽",
+    "mainNavAria": "主導覽",
+    "darkModeAria": "深色模式",
+    "switchToLight": "切換至淺色模式",
+    "switchToDark": "切換至深色模式",
+    "githubAria": "GitHub 上的 Asura",
+    "languageAria": "語言",
+    "languageMenuAria": "選擇語言",
+    "faqDefaultTitle": "常見問題",
+    "useCaseNotFound": "找不到此使用情境"
+  },
+  "header": {
+    "workspace": "工作區",
+    "ai": "AI 與安全性",
+    "security": "安全性",
+    "useCases": "使用情境",
+    "getStarted": "開始使用",
+    "github": "GitHub",
+    "download": "下載"
+  },
+  "footer": {
+    "tagline": "整合終端機、伺服器與開發者工具的原生桌面工作區。",
+    "useCasesHeading": "使用情境",
+    "productHeading": "產品",
+    "projectHeading": "專案",
+    "workspacePanels": "工作區與面板",
+    "sessionContinuity": "工作階段延續性",
+    "vpnsIsolation": "VPN 與 VM 隔離",
+    "aiSafety": "AI 與安全性",
+    "security": "安全性",
+    "download": "下載",
+    "sourceOnGithub": "GitHub 原始碼",
+    "releases": "發行版本",
+    "issues": "問題回報",
+    "license": "AGPL-3.0-only",
+    "copyright": "© {year} Terion Labs",
+    "builtWith": "以 .NET 10、Avalonia、libghostty-vt 與 Chromium 原生打造。"
+  },
+  "facts": {
+    "archAppleSilicon": "Apple silicon",
+    "fitsMacos": "macOS 13 或以上版本",
+    "fitsDebian": "Debian、Ubuntu",
+    "fitsFedora": "Fedora、RHEL",
+    "fitsAppImage": "支援應用程式內更新",
+    "fitsTar": "適用任何發行版",
+    "providerOpenAiCompatible": "任何相容 OpenAI 的端點",
+    "fileProviderLocalDisk": "本機磁碟",
+    "networkRouteTailscale": "Tailscale 出口節點",
+    "networkRouteProxy": "SOCKS5、HTTP 或 HTTPS 代理伺服器",
+    "platformShipped": "Apple silicon 上的 macOS 13 或以上版本",
+    "platformLinux": "X11 或 XWayland 上的 Linux（x64 與 arm64）",
+    "platformUpcoming": "Windows 版本正在開發中"
+  },
+  "downloadButton": {
+    "downloadForOs": "下載 {os} 版",
+    "download": "下載",
+    "otherDownloadsAria": "其他下載項目",
+    "downloadsMenuAria": "下載清單",
+    "upcomingNote": "{upcoming}。"
+  },
+  "downloadSection": {
+    "titleStandalone": "所有下載項目",
+    "titleEmbedded": "下載 Asura",
+    "lede": "免費且開源（AGPL-3.0-only）。現已推出 macOS 與 Linux 早期 Alpha 版本，Windows 版本開發中。",
+    "macosSubtitle": "Apple silicon · macOS 13 或以上版本",
+    "downloadZip": "下載 .zip",
+    "macosNote": "已完成簽章與公證，支援應用程式內自動更新。",
+    "archAria": "處理器架構",
+    "linuxSubtitle": "未簽章建置 · X11 或 XWayland",
+    "linuxNote": "僅 AppImage 支援應用程式內更新。[安裝指南](linuxInstall)",
+    "releaseNotes": "版本資訊與 SHA-256 雜湊校驗碼",
+    "buildFromSource": "從原始碼建置"
+  },
+  "screenshot": {
+    "enlargeAria": "放大檢視 {alt} 螢幕截圖",
+    "previewAria": "螢幕截圖預覽",
+    "zoomOutAria": "縮小",
+    "zoomInAria": "放大",
+    "closePreviewAria": "關閉預覽"
+  },
+  "useCaseList": {
+    "titleOthers": "探索其他使用情境。",
+    "titleDefault": "今天就派上用場的實務配置。",
+    "lede": "無論你透過 SSH 管理 Linux 伺服器、維運 Kubernetes 叢集、同時切換多個客戶端 VPN，或在本機開發全端應用程式，看看 Asura 如何融入你的日常工作。"
+  },
+  "sessionContinuity": {
+    "laptop": "筆電",
+    "server": "伺服器",
+    "reconnecting": "重新連線中…",
+    "reattached": "已重新掛回",
+    "connected": "已連線",
+    "remoteBuild": "遠端建置",
+    "complete": "完成",
+    "running": "執行中",
+    "captionAttached": "Asura 自動重新掛回工作階段，並補齊斷線期間遺漏的輸出。",
+    "captionOffline": "Wi-Fi 中斷，伺服器上的建置依然持續執行。",
+    "captionStart": "啟用工作階段延續性，透過 SSH 開始建置。",
+    "replayAria": "重播 SSH 重新連線動畫",
+    "playAria": "播放 SSH 重新連線動畫",
+    "pauseAria": "暫停 SSH 重新連線動畫",
+    "description": "當筆電 Wi-Fi 斷線時，伺服器上的 tmux 仍持續執行建置。Asura 重新連線回同一個 Shell 並顯示已完成的建置結果。"
+  },
+  "workflowFilm": {
+    "groupAria": "全端部署動畫示範",
+    "showcaseAria": "Asura 桌面應用程式預覽",
+    "aiAgentTooltip": "AI 代理程式",
+    "staging": "預備環境",
+    "development": "開發環境",
+    "bikeCourier": "單車快遞",
+    "bookingNumber": "預約 #1042",
+    "bookingFailed": "預約失敗，請再試一次。",
+    "courierBooked": "已預約快遞",
+    "bookingProgress": "預約中…",
+    "tryAgain": "再試一次",
+    "bookCourier": "預約快遞",
+    "loading": "載入中…",
+    "ready": "已就緒",
+    "eta": "18 分鐘",
+    "replayAria": "重播動畫",
+    "playAria": "播放動畫",
+    "pauseAria": "暫停動畫",
+    "positionAria": "動畫進度",
+    "positionValueText": "第 {current} 秒，共 {total} 秒",
+    "description": "開發者透過 Tailnet 從 remote-dev-server 部署 v42。預備環境的快遞預約失敗。開發者切換至 Kubernetes 並從工具列開啟 AI 代理程式。代理程式在記錄中找出缺少的資料庫欄位。開發者在預備環境的 Pod 終端機核准待執行的資料庫遷移。應用程式維持在 v42，重試預約成功。PostgreSQL 顯示預約 1042 的 zone_id 為 7。",
+    "captions": [
+      "從遠端開發伺服器部署 v42。",
+      "切換 SSH 主機並在預備環境測試預約流程。",
+      "預約失敗，API 回傳 500 錯誤。",
+      "請 AI 代理程式在 Kubernetes 中排查問題。",
+      "檢視預備環境待執行的遷移腳本。",
+      "在預備環境 Pod 執行遷移 042，維持 v42 線上運作。",
+      "於預備環境重試同一筆預約。",
+      "在 PostgreSQL 中確認預約資料與區域欄位。",
+      "PostgreSQL 顯示預約 #1042 的 zone_id 為 7。"
+    ]
+  },
+  "rolloutPanel": {
+    "staging": "預備環境",
+    "cluster": "叢集",
+    "nodes": "Node",
+    "namespaces": "Namespace",
+    "events": "事件",
+    "workloads": "工作負載",
+    "pods": "Pod",
+    "deployments": "Deployment",
+    "replicaSets": "ReplicaSet",
+    "jobs": "Job",
+    "colName": "名稱",
+    "colReady": "已就緒",
+    "colNode": "Node",
+    "colStatus": "狀態",
+    "statusRunning": "執行中",
+    "tabOverview": "概覽",
+    "tabLogs": "記錄",
+    "tabPorts": "通訊埠",
+    "tabActions": "動作",
+    "aiAgent": "AI 代理程式",
+    "modeAsk": "詢問",
+    "prompt": "部署後預約功能失敗，請修復預備環境。",
+    "readingLogs": "正在讀取 Pod 記錄…",
+    "checkedLogs": "已檢查記錄與遷移狀態",
+    "agentSummary": "v42 需要 **zone_id** 欄位。遷移 042 會將其新增至 **bookings** 資料表。要在預備環境套用嗎？",
+    "approvedOnce": "已核准一次",
+    "approvalRequired": "需要核准",
+    "deny": "拒絕",
+    "approveOnce": "核准一次",
+    "migrationApplied": "已套用遷移 042",
+    "runningMigration": "正在執行遷移…",
+    "composerPlaceholder": "詢問 Asura…"
+  },
+  "panelTour": {
+    "groupAria": "面板",
+    "panels": {
+      "terminal": {
+        "label": "終端機",
+        "alt": "以格線排列的四個終端機面板：兩台 SSH 主機、一個本機 Shell 與一個 Docker 容器",
+        "text": "由 Ghostty（libghostty-vt）驅動並於 Avalonia 直接繪製的原生終端機。支援 Kitty 圖形協定、可點選連結、語意提示字元跳轉，以及透過 SSH 自動重新連線 tmux 或 GNU Screen。"
+      },
+      "browser": {
+        "label": "瀏覽器",
+        "alt": "透過 SSH 指向 production-api 並載入 localhost:3000 的內嵌 Chromium 瀏覽器面板",
+        "text": "內嵌支援 DevTools 與 WebAuthn 的 Chromium。在主機選取器中挑選 SSH 連線，即可直接透過通道開啟遠端 localhost 通訊埠或內部主機名稱。瀏覽器 Cookie 依工作區彼此隔離。"
+      },
+      "database": {
+        "label": "資料庫",
+        "alt": "顯示 PostgreSQL 資料表格線、行內編輯器與 SQL 輸入列的資料庫面板",
+        "text": "支援 PostgreSQL、MySQL、MariaDB、SQLite、SQL Server、ClickHouse、DuckDB、Oracle、Firebird、CockroachDB 與 Amazon Redshift。無論本機或透過 SSH 通道，皆可瀏覽資料表、行內編輯資料並執行具備結構感知的 SQL。"
+      },
+      "redis": {
+        "label": "Redis",
+        "alt": "顯示鍵值樹狀結構與 JSON 檢視的 Redis 面板",
+        "text": "提供依型別區分的檢視方式、搜尋、TTL 檢視與發佈/訂閱的鍵值瀏覽器。JSON 內容以樹狀結構呈現而非純字串，支援 Standalone、Sentinel 與 Cluster 架構。"
+      },
+      "docker": {
+        "label": "Docker",
+        "alt": "即時串流與搜尋容器記錄的 Docker 面板",
+        "text": "檢視本機守護程式或遠端引擎的容器、映像檔、磁碟區與網路。Linux 版目前為唯讀面板，macOS 版另支援管理容器操作。可即時串流搜尋記錄或檢視容器詳細資訊。"
+      },
+      "kubernetes": {
+        "label": "Kubernetes",
+        "alt": "列出各 Namespace 下 Pod 與 CPU、記憶體用量的 Kubernetes 面板",
+        "text": "直接讀取 kubeconfig 上下文，即時更新 Namespace 與工作負載。支援 Pod 記錄串流、exec 終端機、可於瀏覽器或資料庫面板開啟的通訊埠轉發、審查後套用清單、Helm 版本與 Node 排空。"
+      },
+      "git": {
+        "label": "Git",
+        "alt": "顯示已暫存檔案與差異檢視的 Git 面板",
+        "text": "在 macOS 上支援區塊級暫存、撰寫提交與追蹤提交圖譜。涵蓋分支、暫存區（stash）、變基、挑選提交、bisect、blame、衝突排解、子模組與簽章，直接在儲存庫中作業。"
+      },
+      "files": {
+        "label": "檔案",
+        "alt": "列出遠端目錄內容的檔案面板",
+        "text": "單一檔案面板整合本機磁碟、SFTP、FTP、S3、WebDAV 與 SMB。內建文字、圖片、PDF、十六進位與壓縮檔預覽。傳輸作業於背景佇列執行，移動面板也不中斷。"
+      },
+      "monitor": {
+        "label": "處理程序",
+        "alt": "顯示各處理程序 CPU 與記憶體用量的處理程序面板",
+        "text": "可排序、可搜尋的即時處理程序清單，清楚呈現 CPU、記憶體與 PID。切換至遠端主機後直接透過標準 SSH 監控，完全免在伺服器安裝代理程式。"
+      },
+      "stats": {
+        "label": "統計資料",
+        "alt": "繪製 CPU、處理程序記憶體與網路流量的統計資料面板",
+        "text": "為你選取的本機或遠端機器即時繪製 CPU、處理程序記憶體與網路收發圖表，伺服器端無須安裝任何套件。"
+      }
+    }
+  },
+  "home": {
+    "metaTitle": "終端機、伺服器與開發工具，盡在單一原生應用程式",
+    "metaDescription": "高速原生桌面工作區，結合 Ghostty 終端機、SSH 路由瀏覽器、自動 tmux/Screen 工作階段延續、SQL 與 Redis 用戶端、Docker、Kubernetes、工作區獨立 VPN 與選用 AI 代理程式。伺服器端零安裝。",
+    "heroHeadline1": "終端機、伺服器與資料，",
+    "heroHeadline2": "收進同一個原生視窗。",
+    "heroLede": "自動重連的 Ghostty 終端機、SSH 路由瀏覽器、SQL 與 Redis 用戶端、Docker、Kubernetes、工作區獨立 VPN 與選用 AI 代理程式——全面原生打造，伺服器端完全免安裝。",
+    "seeAllPanels": "查看全部 10 個面板",
+    "availOpenSource": "開源（AGPL-3.0）",
+    "availEarlyAlpha": "早期 Alpha",
+    "availMacos": "macOS",
+    "availAppleSilicon": "（Apple silicon）",
+    "availAndLinux": " 與 Linux",
+    "availNoElectron": "非 Electron",
+    "whyTitle": "一款應用程式，取代六個工具與不穩定的 VPN。",
+    "whyLede": "管理遠端伺服器時，你常常得拼湊終端機、手動通訊埠轉發、資料庫 GUI、SFTP 工具、叢集儀表板與全系統 VPN。Asura 從一開始就把這一切原生串聯。",
+    "advantages": [
+      {
+        "title": "所有工具皆直接透過標準 SSH 運作",
+        "text": "Asura 每個面板都內建主機選取器。只要將終端機、瀏覽器、資料庫、Docker、檔案或處理程序監控從本機切換至 SSH 連線，即可共用該連線作業，伺服器端無須安裝任何東西。"
+      },
+      {
+        "title": "不必再打 ssh -L，直接開啟遠端 localhost",
+        "text": "當開發伺服器或內部後台監聽在遠端機器的 localhost:3000 時，只要在 Asura 內嵌 Chromium 面板選取該 SSH 主機並輸入網址，流量與 DNS 解析都在遠端伺服器完成。"
+      },
+      {
+        "title": "休眠、Wi-Fi 斷線與重新啟動皆不掉線",
+        "text": "遠端終端機執行在伺服器既有的受管 tmux 或 GNU Screen 工作階段中。蓋上筆電、切換網路或重開 Asura，任務仍照常執行並自動重新掛回，完整保留捲動記錄。"
+      },
+      {
+        "title": "每個工作區各自獨立 VPN 與 VM",
+        "text": "無須更動筆電路由表，就能同時讓一個工作區走 WireGuard、另一個走 Tailscale 或 Cisco AnyConnect，還能將整個工作區放進專屬的持續性 Linux VM 中執行。"
+      }
+    ],
+    "engineeringStrip": "採用 **.NET 10**、**Avalonia**、**libghostty-vt** 與 **Chromium** 原生建置 — 無 Electron、無 Node.js 輔助程序、無遙測、[本機加密儲存](security)、**AGPL-3.0-only**。",
+    "panelsTitle": "十個原生工具，單一主機選取器。",
+    "panelsLede": "自由停靠、分割並將任意配置存為畫面，按一下即可重開。每個面板都能隨時切換至本機或 SSH 伺服器。",
+    "panelsMore": "完整技術堆疊與平台支援",
+    "continuityTitle": "蓋上筆電，",
+    "continuityEmphasis": "建置依舊不中斷。",
+    "continuityLede": "遠端終端機持續運行於伺服器既有的 `tmux` 或 GNU Screen 中——就算 Wi-Fi 斷線、切換網路或重新啟動 Asura，也能保留完整捲動記錄無縫接續。",
+    "continuityPoints": [
+      {
+        "lead": "自動 SSH 重新連線：",
+        "body": "受管的 `asura-*` 工作階段會與其他 tmux 或 Screen 工作階段保持分離；若伺服器未安裝這兩者，則乾淨退回標準 SSH。"
+      },
+      {
+        "lead": "已儲存的畫面與工作階段還原：",
+        "body": "按一下就能重開包含終端機、瀏覽器、SQL 與記錄的完整版面配置，同時支援重新開啟關閉的分頁與當機還原。"
+      }
+    ],
+    "continuityMore": "查看 SSH 與延續性範例",
+    "networkingTitle": "兩條 VPN，一台筆電。",
+    "networkingEmphasis": "零衝突。",
+    "networkingLede": "同時開啟工作、個人、預備與多個客戶環境——彼此擁有獨立分頁、加密瀏覽器 Cookie 與使用者空間網路路由。",
+    "networkingPoints": [
+      {
+        "lead": "工作區獨立 VPN：",
+        "body": "為各工作區分別指定 WireGuard、OpenVPN、Cisco AnyConnect、Tailscale 出口節點或 SOCKS5/HTTP 代理伺服器，不影響主機路由表與其他應用程式。"
+      },
+      {
+        "lead": "內建斷網開關：",
+        "body": "通道中斷時立即封鎖該工作區的路由流量，絕不悄悄改走你的直接連線。"
+      },
+      {
+        "lead": "選用 Linux VM 隔離：",
+        "body": "在 macOS 上可將工作區執行於專屬持續性 Linux VM 中，僅你明確掛載的主機資料夾會對 VM 可見。"
+      }
+    ],
+    "networkingMore": "查看多客戶 VPN 與 VM 範例",
+    "isolationTabsAria": "工作區隔離檢視",
+    "isolationTabNetwork": "工作區獨立 VPN",
+    "isolationTabVm": "隔離 Linux VM",
+    "isolationShots": {
+      "network": {
+        "alt": "Field 工作區的網路設定，已選取 Corporate AnyConnect、開啟斷網開關並套用工作區專屬 VPN 路由",
+        "caption": "Field 使用 Corporate AnyConnect。若通道中斷，斷網開關會封鎖此工作區的路由流量。"
+      },
+      "vm": {
+        "alt": "顯示隔離工作區開關、ubuntu:24.04 映像檔與明確主機資料夾掛載的 Asura 工作區編輯器",
+        "caption": "已隔離的工作區擁有獨立的核心、檔案系統與網路命名空間。"
+      }
+    },
+    "agentTitle": "就在工具裡的代理程式，",
+    "agentEmphasis": "絕不擅作主張。",
+    "agentLede": "不同於只能讀取本機檔案的編輯器側邊欄，Asura 的同程序代理程式直接在你已開啟的終端機、SSH 路由瀏覽器、資料庫與叢集中協作，全程受嚴格權限把關。",
+    "agentShotAlt": "Asura Kubernetes 面板旁的 AI 代理程式提議將 Deployment 從 2 個複本擴展至 3 個，並提供拒絕與核准一次按鈕",
+    "agentShotCaption": "詢問模式下的真實核准卡片：明確列出目標與變更差異等你點選，機密資訊預設對模型隱藏。",
+    "agentRows": [
+      {
+        "title": "遠端伺服器零痕跡",
+        "body": "代理程式於 Asura 本機執行並透過標準 SSH 運作。它送出真實按鍵——能操作互動提示、`vim` 與各種 TUI——也能經由 SSH 路由瀏覽器檢視內部網頁。"
+      },
+      {
+        "title": "修改狀態前先詢問",
+        "body": "在詢問模式下，指令執行、檔案編輯、SQL 寫入與 Kubernetes 變更都須經你核准。Kubernetes 與桌面動作預設關閉。在終端機按下任何鍵即可立刻取回輸入控制權。"
+      },
+      {
+        "title": "自備金鑰、自選模型，或徹底關閉",
+        "body": "代理程式僅透過工作階段控制代碼操作已儲存的連線。可串接 Anthropic、OpenAI、Ollama、OpenRouter 或 GitHub Copilot，透過 localhost MCP 連接外部代理程式，或完全停用 AI。"
+      }
+    ],
+    "agentMore": "了解權限、機密與 MCP 的運作方式",
+    "securityTitle": "安全防護，",
+    "securityEmphasis": "超越 SSH 通道。",
+    "securityLede": "SSH 加密傳往伺服器的連線，Asura 進一步保護留在你筆電上的所有資料。",
+    "securityPoints": [
+      {
+        "lead": "靜態資料加密。",
+        "body": "新設定檔預設加密連線設定、快取的檔案預覽與已儲存的瀏覽器工作階段。"
+      },
+      {
+        "lead": "憑證收納於保管庫。",
+        "body": "Asura 將密碼與金鑰抽離連線設定，並記錄每一筆已儲存機密的存取行為。"
+      },
+      {
+        "lead": "離開座位自動鎖定。",
+        "body": "可設定啟動 PIN 保護加密金鑰，並自訂 Asura 閒置多久後自動鎖定。"
+      }
+    ],
+    "securityMore": "了解 Asura 如何保護你的資料",
+    "securityShotAlt": "已開啟應用程式加密並設定五分鐘閒置鎖定的 Asura 安全性與機密設定",
+    "securityShotCaption": "工作階段記錄預設關閉。開啟後僅記住名稱與位置，指令、終端機輸出與憑證皆不會寫入記錄。",
+    "faqTitle": "常見問題",
+    "faqs": [
+      {
+        "q": "我需要在伺服器上安裝任何東西嗎？",
+        "a": "不需要。所有遠端操作都透過標準 SSH 與 SFTP 完成。工作階段延續性使用伺服器既有的 tmux 或 GNU Screen，處理程序與資源監控透過標準 SSH 指令讀取，代理程式也直接驅動標準 PTY。免守護程式、免輔助程序、免額外開啟通訊埠。"
+      },
+      {
+        "q": "Wi-Fi 斷線時，工作階段延續性如何運作？",
+        "a": "在主機啟用延續性後，Asura 會把遠端 Shell 掛接至伺服器受管的 asura-* tmux 或 GNU Screen 工作階段。就算筆電休眠、切換網路或重新啟動，遠端程序仍繼續執行並於重連後保留完整捲動記錄。若兩者皆未安裝，則平滑退回一般 SSH 工作階段。"
+      },
+      {
+        "q": "為什麼選擇 Asura，而不是 Ghostty + Chrome + TablePlus + Lens + Claude Code？",
+        "a": "你不必每次連上伺服器或切換客戶時重新拼裝環境。一條 SSH 連線即可同時服務終端機、私密瀏覽器、資料庫工具、檔案與處理程序監控；已儲存的畫面一鍵還原整套配置；工作區獨立 VPN 則徹底區隔客戶網路與 Cookie。"
+      },
+      {
+        "q": "可以不使用 AI，單純使用 Asura 嗎？",
+        "a": "可以。終端機、SSH 路由瀏覽器、11 種資料庫引擎、Redis、Docker、Kubernetes、Git、檔案、監控、工作階段延續性與工作區獨立 VPN 等所有面板，完全不設定任何 AI 服務提供者也能完整運作。"
+      },
+      {
+        "q": "目前支援哪些作業平台？",
+        "a": "Asura 現正處於早期 Alpha 階段，提供 {shipped} 的已簽章公證版本，以及 {linux} 的未簽章版本（.deb、.rpm、AppImage、.tar.gz）。Linux 的 Docker 面板目前為唯讀，Git 面板與隔離工作區目前僅支援 macOS。{upcoming}。"
+      }
+    ]
+  },
+  "workspace": {
+    "metaTitle": "工作區、面板、延續性與隔離",
+    "metaDescription": "探索 Asura 的 10 個原生面板、自動 tmux/Screen 工作階段延續性、已儲存的工作區版面配置、工作區獨立 VPN、持續性 Linux VM 隔離、靜態加密，以及支援的資料庫與協定。",
+    "heroHeadline": "每個專案，",
+    "heroEmphasis": "專屬一個工作區。",
+    "heroLede": "將面板版面配置、SSH 工作階段、瀏覽器設定檔與網路路由一併保存，切換專案時隨時原封不動重新開啟。",
+    "heroCta": "探索全部 10 個面板",
+    "topicsAria": "工作區主題",
+    "topics": {
+      "panels": "原生面板",
+      "continuity": "延續性",
+      "isolation": "隔離機制",
+      "security": "本機資料",
+      "stack": "相容性"
+    },
+    "panelsTitle": "十款原生工具，齊聚單一視窗。",
+    "panelsLede": "點選任一面板查看實際介面，按一下螢幕截圖即可放大檢視。",
+    "continuityTitle": "蓋上筆電，建置依舊進行。",
+    "continuityLede": "切換 Wi-Fi、讓筆電進入休眠或重開 Asura，遠端作業照樣穩定執行。",
+    "continuityRows": [
+      {
+        "title": "伺服器端的受管 tmux 與 GNU Screen",
+        "body": "在 SSH 主機啟用工作階段延續性後，Asura 會將遠端終端機運行在伺服器既有的受管 `asura-*` tmux 或 Screen 工作階段中。重新連線時自動掛回執行中的任務與捲動記錄——不需伺服器端守護程式，若皆未安裝則平滑退回標準 SSH。"
+      },
+      {
+        "title": "已儲存的畫面、啟動還原與當機回復",
+        "body": "把分割好的終端機、瀏覽器、SQL 用戶端與記錄存成命名畫面，按一下重開整套環境。啟動時自動還原工作階段、支援重開已關閉分頁與當機回復。"
+      },
+      {
+        "title": "指令面板與全域快速終端機",
+        "body": "純鍵盤即可快速跳轉至任何面板、SSH 主機、已儲存的畫面或近期工作階段，也能以全域快捷鍵（macOS 與 Linux X11）在任何視窗上方即時叫出快速終端機。"
+      },
+      {
+        "title": "獨立加密的瀏覽器設定檔",
+        "body": "每個工作區各自保有獨立的 Cookie 與網站儲存空間，預備環境、正式環境與多個客戶帳號可同時保持登入、互不干擾。"
+      }
+    ],
+    "continuityShotAlt": "顯示命名工作區與已儲存多面板版面配置的 Asura 工作區與畫面設定",
+    "continuityShotCaption": "啟動時還原工作階段、色標區分的工作區，以及已儲存的多面板畫面。",
+    "isolationTitle": "哪些工具需要私有網路？",
+    "isolationLede": "依需求挑選隔離範圍：讓單一瀏覽器面板走 SSH、為整個工作區綁定專屬 VPN，或直接放進持續性 Linux VM 執行。",
+    "boundaries": [
+      {
+        "title": "單一面板 SSH 通道",
+        "alt": "透過 SSH 指向 production-api 並載入 localhost:3000 的內嵌 Chromium 瀏覽器面板",
+        "text": "在瀏覽器面板選取 SSH 連線即可直接開啟遠端 localhost 通訊埠或內部主機名稱，其他面板照常使用本機網路。"
+      },
+      {
+        "title": "工作區獨立 VPN 或代理伺服器",
+        "alt": "Field 工作區的網路設定，已選取 Corporate AnyConnect、開啟斷網開關並套用工作區專屬 VPN 路由",
+        "text": "為工作區指派 WireGuard、OpenVPN、Cisco AnyConnect、Tailscale 或代理伺服器。流量於使用者空間處理，不動到主機路由表，並搭配斷網開關防護。"
+      },
+      {
+        "title": "隔離的持續性 Linux VM",
+        "alt": "已啟用隔離工作區、選取 ubuntu:24.04 並掛載主機資料夾的工作區編輯器",
+        "text": "在 macOS 上讓工作區運行於專屬的持續性 Linux VM 內。選擇如 ubuntu:24.04 等可開機 OCI 映像檔，只掛載該專案真正需要的資料夾。"
+      }
+    ],
+    "securityTitle": "工作區資料如何存放？",
+    "securityBody": "新設定檔預設加密設定、快取預覽與已儲存的瀏覽器工作階段，憑證則保存在保管庫中。你也可設定啟動 PIN 與閒置自動鎖定時間。",
+    "securityMore": "了解 Asura 如何保護你的資料",
+    "stackTitle": "支援的工具與平台。",
+    "stackDatabasesTitle": "資料庫與快取",
+    "stackDatabasesBody": "{databases}——另附專屬 Redis 瀏覽器，支援鍵值搜尋、TTL 檢視與發佈/訂閱。",
+    "stackFilesTitle": "檔案協定",
+    "stackFilesBody": "跨 {fileProviders} 進行瀏覽、預覽與背景佇列傳輸。",
+    "stackNetworkTitle": "網路路由",
+    "stackNetworkBody": "內建支援 {networkRoutes} 的使用者空間引擎。",
+    "stackPlatformsTitle": "桌面平台",
+    "stackMacos": "**macOS：** {shipped}（已簽章公證，支援應用程式內更新）。",
+    "stackLinux": "**Linux：** {linux}（未簽章早期 Alpha；Docker 面板目前為唯讀，Git 面板與隔離工作區目前僅支援 macOS）。",
+    "stackWindows": "**Windows：** {upcoming}。",
+    "stackDownloadMore": "下載適用你平台的版本"
+  },
+  "security": {
+    "metaTitle": "工作區安全性與隱私權",
+    "metaDescription": "了解 Asura 如何加密本機資料、處理 SSH 憑證、區隔客戶網路，以及控管 AI 代理程式可存取與傳送給模型的內容。",
+    "heroHeadline": "Asura 如何保護",
+    "heroEmphasis": "你的工作區。",
+    "heroLede": "將憑證妥善存放在本機保管庫、隔離客戶網路，並由你掌控 AI 代理程式能看見與執行的範圍。",
+    "heroCta": "檢視加密程式碼",
+    "topicsAria": "安全性主題",
+    "topics": {
+      "device": "本機資料",
+      "credentials": "憑證管理",
+      "isolation": "客戶隔離",
+      "vpn": "VPN 斷網開關",
+      "agent": "AI 存取權限",
+      "data": "外送資料"
+    },
+    "deviceTitle": "如果筆電遺失怎麼辦？",
+    "deviceP1": "新建的 Asura 設定檔預設以各自獨立的隨機金鑰加密連線設定與快取的檔案預覽。結束應用程式時，Asura 會加密已儲存的瀏覽器工作階段，涵蓋 Cookie、網站儲存空間與瀏覽記錄。",
+    "deviceP2": "就算離開座位時未關閉 Asura，閒置鎖定也能防止他人存取你的工作階段。請至 **設定 → 安全性與機密** 設定啟動 PIN 與逾時時間。",
+    "deviceShotAlt": "顯示已啟用加密、五分鐘閒置鎖定與工作階段記錄保留選項的安全性與機密設定",
+    "deviceShotCaption": "工作階段記錄預設關閉。此範例最多保留 30 天內的 100 筆紀錄，僅記錄名稱與位置，不包含指令、輸出與憑證。",
+    "pinSummary": "PIN 如何保護我的金鑰？",
+    "pinP1": "搭配系統保管庫時，Asura 會結合你的 PIN 與保管庫中的機密，執行 600,000 次 PBKDF2 衍生出用來包裝加密金鑰的金鑰。多次輸入錯誤會觸發更長的等待延遲，即使重新啟動也持續生效。",
+    "pinP2": "若金鑰於啟動時處於封存狀態，必須輸入 PIN 才能解鎖。在支援的 Mac 上，閒置鎖定後可用 Touch ID 解鎖應用程式。",
+    "pinLink": "檢視啟動保護程式碼",
+    "clipboardSummary": "終端機程式會改動我的剪貼簿嗎？",
+    "clipboardP1": "終端機設定檔針對剪貼簿讀取與寫入提供獨立控制。將剪貼簿寫入設為詢問，即可在程式覆寫剪貼簿內容前先審核請求。",
+    "clipboardP2": "貼上時，Asura 會將 Escape 等控制字元取代為空白。換行符號仍會保留，因此貼上多行指令前請先確認內容。",
+    "credentialsTitle": "我的憑證儲存在哪裡？",
+    "credentialsP1": "Asura 會將 SSH 金鑰密碼片語、資料庫密碼、VPN 憑證與 API 金鑰存放於 macOS Keychain 或 Linux Secret Service。若系統存放區無法使用，新設定檔可採用以密碼片語保護的加密本機保管庫。",
+    "credentialsFlowTitle": "已儲存的密碼如何傳遞給 OpenSSH",
+    "credentialsFlow": [
+      {
+        "title": "連線",
+        "body": "設定檔僅保存指向已儲存密碼的參照。"
+      },
+      {
+        "title": "單次票證",
+        "body": "此連線專用的票證將於 30 秒後過期。"
+      },
+      {
+        "title": "保管庫",
+        "body": "Asura 驗證票證有效後才會取出密碼。"
+      },
+      {
+        "title": "OpenSSH",
+        "body": "輔助工具直接回應提示，不讓密碼出現在指令列上。"
+      }
+    ],
+    "credentialsP2": "Asura 會將保管庫存取記錄寫入本機稽核日誌。日誌僅以代稱標記憑證，不會紀錄其實際內容。",
+    "credentialsP3": "**SSH 主機金鑰。** 遇到新的主機金鑰時，Asura 會請你確認並釘選你信任的金鑰。若金鑰發生變動，接受前請先向伺服器管理員核對指紋。",
+    "credentialsLink": "閱讀憑證仲介設計文件",
+    "isolationTitle": "如何徹底隔開兩個客戶環境？",
+    "isolationP1": "為每位客戶建立各自擁有專屬瀏覽器設定檔與網路路由的工作區。即便兩家客戶使用相同的私有 IP 網段，你仍能以不同 Cookie 同時登入同一個位址的兩個後台。臨時登入可使用私密瀏覽器設定檔，關閉面板即自動清除。",
+    "isolationP2": "對於需要獨立檔案系統與核心的專案，可在 macOS 上將工作區執行於持續性 Linux VM。由你挑選要掛載的主機資料夾——已掛載的資料夾會與客體系統共用，因此僅掛載該專案所需目錄即可。",
+    "isolationShotAlt": "已啟用 Linux 隔離並顯示 OCI 映像檔選取器與主機資料夾掛載的工作區編輯器",
+    "isolationLink": "探索客戶工作區配置",
+    "vpnTitle": "VPN 斷線時會發生什麼事？",
+    "vpnP1": "啟用斷網開關後，在通道重新連上之前，Asura 會封鎖使用該工作區路由的所有流量，其他工作區仍可繼續使用各自的路由。",
+    "vpnRegularTerm": "一般工作區",
+    "vpnRegularDesc": "斷網開關涵蓋經由路由轉送的流量。忽略代理伺服器設定的程式仍可能透過電腦一般網路連線。",
+    "vpnIsolatedTerm": "已隔離工作區",
+    "vpnIsolatedDesc": "由 VM 在網路邊界強制執行斷網開關。若通道中斷時必須確保客體內所有處理程序停止對外連線，請選用此模式。",
+    "vpnLink": "閱讀隔離架構設計",
+    "agentTitle": "AI 代理程式能看見什麼、能做什麼？",
+    "agentP1": "AI 為選用功能。若啟用，請為每個工作區的各項能力分別設定權限。在詢問模式下，先檢視提議的動作與目標，再選擇核准一次或拒絕。在終端機打字就能立即拿回控制權。",
+    "agentShotAlt": "AI 代理程式請求在瀏覽器開啟 fleet.example.dev，並顯示拒絕與核准一次按鈕",
+    "agentShotCaption": "核准此請求後，僅允許單次導覽至顯示的網址。",
+    "agentP2": "Asura 只把工作階段控制代碼交給代理程式，絕不洩漏已儲存的密碼，並預設遮蔽貼入對話中的已辨識機密。因指令輸出本身可能印出敏感值，分享終端機輸出時仍請額外檢查。",
+    "agentPermissionsLink": "比較權限模式",
+    "agentThreatModelLink": "閱讀代理程式威脅模型",
+    "dataTitle": "哪些資料會離開我的電腦？",
+    "dataLede": "Asura 不需要雲端帳號，也不會傳送任何使用遙測。",
+    "dataItems": [
+      {
+        "term": "伺服器與服務",
+        "desc": "指令、查詢與檔案傳輸只會依各面板設定的連線與網路路由，傳送到你指定的主機。"
+      },
+      {
+        "term": "AI 服務提供者",
+        "desc": "訊息與分享的上下文（包含終端機輸出與檢視過的網頁）會傳送給你設定的模型服務提供者。選用本機託管模型即可將推論完全留在電腦上。"
+      },
+      {
+        "term": "外部工具",
+        "desc": "Asura 的本機 MCP 伺服器預設關閉。啟用後，已連線的用戶端可在你的工作區權限內呼叫工具並接收結果，後續資料流向由各用戶端自行掌控。"
+      },
+      {
+        "term": "更新檢查",
+        "desc": "支援應用程式內更新的版本會連線至 GitHub 檢查新發行版本。[檢視更新程式碼](updateCode)。"
+      }
+    ],
+    "finishTitle": "立即試用 Asura",
+    "finishCta": "下載 macOS 或 Linux 版"
+  },
+  "ai": {
+    "metaTitle": "AI 代理程式、權限與隱私權",
+    "metaDescription": "了解 Asura 選用的同程序 AI 代理程式如何在終端機、SSH 路由瀏覽器、資料庫與 Kubernetes 叢集中運作，並提供明確核准、即時鍵盤接管與憑證保管庫。",
+    "heroHeadline": "工具裡的 AI，",
+    "heroEmphasis": "照你的規矩來。",
+    "heroLede": "讓選用代理程式在你的終端機、瀏覽器、資料庫與叢集中協助作業。自由選擇模型提供者，或透過 Ollama 執行本機模型。",
+    "heroCta": "比較權限層級",
+    "topicsAria": "AI 主題",
+    "topics": {
+      "agent": "代理程式控制",
+      "permissions": "權限",
+      "data": "資料分享"
+    },
+    "agentTitle": "代理程式如何運作？",
+    "agentLede": "代理程式於 Asura 本機執行，直接操作你已開啟的工作階段，伺服器端完全無須安裝任何元件。",
+    "agentShotAlt": "Asura 請求明確核准將 deployment/api 從 2 個複本擴展至 3 個，顯示拒絕與核准一次按鈕並開啟原始機密遮蔽",
+    "agentShotCaption": "Kubernetes 變更的詢問模式核准：執行前清楚顯示目標叢集、Namespace 與差異，右下角已啟用機密遮蔽。",
+    "agentRows": [
+      {
+        "title": "操作真實終端機與 SSH 路由瀏覽器",
+        "body": "透過既有 SSH 連線送出真實按鍵——可處理互動提示、`vim` 與 TUI——並以語意無障礙快照而非猜測座標來檢視經由 SSH 通道載入的網頁。"
+      },
+      {
+        "title": "清楚標示目標的型別化核准",
+        "body": "在詢問模式下，每一項會改變狀態的操作都會列出確切資源、指令或預覽差異，按一下即可核准一次或拒絕。"
+      },
+      {
+        "title": "即時鍵盤接管",
+        "body": "在代理程式正在操作的終端機按下任何鍵，其輸入授權會立即撤銷，完全不必與代理程式搶奪 Shell 控制權。"
+      },
+      {
+        "title": "已儲存憑證留在保管庫內",
+        "body": "代理程式使用工作階段控制代碼操作已儲存的連線。建立連線時由 Asura 從保管庫取出憑證，貼入對話的已辨識機密也會預設自動遮蔽。"
+      }
+    ],
+    "permissionsTitle": "代理程式能自行做哪些事？",
+    "permissionsLede": "在每個工作區中，針對每項能力分別設定權限層級。",
+    "permissions": [
+      {
+        "level": "關閉",
+        "badge": "已停用",
+        "text": "代理程式完全無法使用該能力。Kubernetes 與桌面應用程式自動化預設為關閉。"
+      },
+      {
+        "level": "詢問",
+        "badge": "變更作業預設",
+        "text": "所有提議的指令、檔案編輯、SQL 寫入或叢集異動都會暫停並顯示確切目標，直到你點選核准一次或拒絕。"
+      },
+      {
+        "level": "自動",
+        "badge": "例行與唯讀",
+        "text": "允許符合條件的檢視與例行動作免逐次確認即可執行。其他桌面應用程式中的點擊與按鍵仍須經過核准。"
+      },
+      {
+        "level": "完全存取",
+        "badge": "限時授權",
+        "text": "於目前工作區中，在你指定的時間範圍內明確授予更廣泛的自主權限。"
+      }
+    ],
+    "dataTitle": "你的資料會傳到哪裡？",
+    "dataLede": "哪些模型或外部工具能看見工作區上下文由你決定。Asura 沒有託管式 AI 代理伺服器，也不會傳送使用遙測。",
+    "dataLocalTitle": "留在你的電腦上",
+    "dataLocalBody": "代理程式在桌面應用程式內部執行，已儲存憑證存放於[你的憑證保管庫](credentials)。需注意，終端機輸出的機密仍可能出現在你分享給模型的內容裡。",
+    "dataModelTitle": "僅傳送給你指定的模型",
+    "dataModelBody": "訊息、選取的終端機輸出與檢視過的網頁內容會從你的電腦直接傳給設定好的模型提供者——使用 Ollama 則 100% 留在本機。",
+    "dataSupportedNow": "**現已支援：** {providers}。",
+    "dataComingSoon": "即將推出：{providersComingSoon}。",
+    "dataMcpTitle": "透過 localhost MCP 串接外部代理程式",
+    "dataMcpBody": "偏好使用 Claude Code、Codex 或其他 MCP 用戶端？啟用 Asura 選用的 localhost MCP 伺服器（預設關閉），外部工具同樣會經過完全一致的工作區權限、核准提示與稽核軌跡。",
+    "dataMcpLink": "閱讀 MCP 設定指南"
+  },
+  "start": {
+    "metaTitle": "下載並開始使用",
+    "metaDescription": "下載 macOS（Apple silicon）或 Linux（.deb、.rpm、AppImage、.tar.gz）版 Asura，數秒完成安裝並體驗你的第一個 SSH 路由工作區。",
+    "heroHeadline": "下載 Asura，",
+    "heroEmphasis": "支援 macOS 與 Linux。",
+    "heroLede": "採用 AGPL-3.0-only 授權的免費開源軟體。早期 Alpha 支援 Apple silicon 與 Linux，Windows 版本正在開發中。",
+    "heroCta": "安裝指南",
+    "installTitle": "一分鐘內完成安裝並上線。",
+    "installLede": "在 macOS 上解壓縮並將 Asura 拖進「應用程式」即可（已簽章公證，支援應用程式內更新）。在 Linux 上直接複製下方的套件指令。",
+    "installMore": "完整 Linux 與沙箱說明",
+    "installTabsAria": "Linux 套件格式",
+    "installTabs": {
+      "deb": {
+        "label": "Debian / Ubuntu (.deb)",
+        "note": "安裝至 /opt/asura、將 asura 加入 PATH，並設定 Chromium 沙箱輔助程式。ARM 裝置請將 linux-x64 改為 linux-arm64。"
+      },
+      "rpm": {
+        "label": "Fedora / RHEL (.rpm)",
+        "note": "安裝至 /opt/asura、將 asura 加入 PATH，並配置必要函式庫。ARM 裝置請將 linux-x64 改為 linux-arm64。"
+      },
+      "appimage": {
+        "label": "AppImage（應用程式內更新）",
+        "note": "可就地自我更新。需要 FUSE（fuse3）與已解鎖的桌面鑰匙圈。ARM 裝置請使用 Asura-aarch64.AppImage。"
+      }
+    },
+    "firstSessionTitle": "體驗透過 SSH 開啟遠端 localhost。",
+    "firstSessionLede": "不需任何 AI API 金鑰，就能在第一時間感受 Asura 的與眾不同。",
+    "firstSessionSteps": [
+      {
+        "title": "01   連上 SSH 終端機",
+        "body": "使用現有金鑰、SSH 代理程式或密碼建立新的 SSH 連線，並在該主機開啟一個終端機面板。"
+      },
+      {
+        "title": "02   將瀏覽器面板指向同一台主機",
+        "body": "在終端機旁分割開啟瀏覽器面板，將主機選取器從 `本機` 切換為該 SSH 連線，直接開啟遠端伺服器上監聽的服務（例如 `http://localhost:3000`）。"
+      },
+      {
+        "title": "03   將版面配置存成畫面",
+        "body": "再加入指向同一主機的資料庫、Docker 或處理程序面板並儲存畫面，下次按一下就能還原整套環境。"
+      }
+    ],
+    "firstSessionMore": "探索所有面板與工作區特色",
+    "faqTitle": "安裝與平台常見問題",
+    "faqs": [
+      {
+        "q": "SSH 終端機能連上，但瀏覽器面板連不到伺服器上的 localhost。",
+        "a": "請確認瀏覽器面板的主機選取器已切換至該 SSH 連線（而非本機）、服務確實監聽於該通訊埠，且 SSH 伺服器允許 TCP 轉發（AllowTcpForwarding yes）。"
+      },
+      {
+        "q": "我應該挑選哪種 Linux 套件？",
+        "a": "Debian/Ubuntu 建議使用 .deb，Fedora/RHEL 建議使用 .rpm——兩者皆會自動設定 Chromium 沙箱輔助程式（於限制非特權使用者命名空間的 Ubuntu 24.04 以上版本特別需要）。若希望應用程式內自動更新請選 AppImage，其他發行版可使用 .tar.gz 壓縮檔。"
+      },
+      {
+        "q": "目前 macOS 與 Linux 版本有哪些差異？",
+        "a": "{shipped} 版 Asura 包含 Git 面板、隔離工作區、已簽章建置與應用程式內更新。{linux} 的早期建置尚未簽章，且 Docker 面板目前為唯讀。{upcoming}。"
+      },
+      {
+        "q": "完全不連遠端伺服器也不用 AI，能純本機使用 Asura 嗎？",
+        "a": "可以。你可以開啟本機 Ghostty 終端機、用瀏覽器預覽本機開發伺服器、管理本機 SQLite、PostgreSQL 與 Docker 執行個體並儲存多面板版面配置——完全不必設定任何 AI。"
+      }
+    ],
+    "onwardBuild": "在 GitHub 從原始碼建置",
+    "onwardAi": "了解 AI 與權限運作方式 →"
+  },
+  "useCasePage": {
+    "exploreAllPanels": "探索全部 10 個面板",
+    "overviewTopic": "概覽",
+    "tableBefore": "使用前",
+    "tableAfter": "改用 Asura",
+    "faqTitle": "{label} 常見問題"
+  },
+  "useCases": {
+    "remote-servers": {
+      "label": "SSH 與遠端伺服器",
+      "audience": "後端與系統工程師",
+      "summary": "在瀏覽器面板直連遠端 localhost、透過 SFTP 瀏覽檔案、檢視處理程序，並在 Wi-Fi 斷線後繼續建置——伺服器端免安裝任何程式。",
+      "pageTitle": "專為 SSH 與遠端 Linux 伺服器打造的 Asura",
+      "description": "在單一原生桌面視窗中管理遠端 Linux 伺服器：Ghostty SSH 終端機、可直連遠端 localhost 的 SSH 路由瀏覽器、SFTP 檔案管理、即時處理程序統計，以及免伺服器代理程式的自動 tmux/Screen 延續性。",
+      "hero": {
+        "headline": "單一 SSH 主機，",
+        "emphasis": "完整工具隨手就位。",
+        "lede": "透過同一條 SSH 連線瀏覽遠端 localhost、編輯檔案、查詢資料庫並監控處理程序，伺服器端什麼都不用裝。",
+        "alt": "以分割格線排列的四個原生 Asura 終端機，分別連線至 production-api、staging-web、local-dev 與 Docker 容器"
+      },
+      "comparisons": [
+        {
+          "before": "每次要看遠端開發伺服器或內部後台，都得手動輸入 ssh -L 3000:localhost:3000。",
+          "after": "在 Asura 瀏覽器面板選擇 SSH 主機就能直接開啟 localhost:3000，DNS 與流量都在遠端伺服器解析。"
+        },
+        {
+          "before": "筆電一休眠或 Wi-Fi 斷線，跑了 20 分鐘的建置或遷移記錄瞬間中斷。",
+          "after": "受管 tmux 或 GNU Screen 延續性會讓遠端程序持續運作，重連後自動掛回並保留完整捲動記錄。"
+        },
+        {
+          "before": "檔案用 Cyberduck、SQL 用 TablePlus，查 CPU 與記憶體還得另外跑腳本。",
+          "after": "把任意面板從本機切到 SSH 主機——檔案、資料庫、處理程序與統計資料全面共用同一條 SSH 連線。"
+        }
+      ],
+      "examples": {
+        "localhost": {
+          "label": "遠端瀏覽器",
+          "title": "直接檢視雲端 VM 上的私有開發伺服器或管理後台",
+          "scenario": "你的服務監聽在內部伺服器的 127.0.0.1:3000 且未對外開放通訊埠。在 SSH 終端機旁開啟瀏覽器面板，將主機選取器切至該 SSH 連線，即可直接載入 http://localhost:3000。",
+          "points": [
+            "內部主機名稱與私有子網段 IP 在遠端機器解析，而不是你的筆電。",
+            "重新整理頁面的同時，旁邊就能即時盯著伺服器存取記錄串流。",
+            "將分割檢視存為畫面，下次按一下就能同時打開兩個面板。"
+          ],
+          "alt": "透過 SSH 指向 production-api 並載入 localhost:3000 的內嵌 Chromium 瀏覽器面板"
+        },
+        "continuity": {
+          "label": "工作階段延續性",
+          "title": "建置到一半蓋上筆電，遠端任務依舊不中斷",
+          "scenario": "在遠端伺服器啟動耗時的編譯、備份或資料庫遷移後，放心從辦公室 Wi-Fi 切換成手機熱點或蓋上筆電。Asura 會以伺服器既有的受管 asura-* tmux 或 GNU Screen 工作階段包覆遠端 Shell。",
+          "points": [
+            "重新連網或再次開啟 Asura 時，終端機會自動掛回執行中的工作階段並保留捲動記錄。",
+            "無須安裝伺服器端守護程式或代理程式；若主機沒有 tmux 與 Screen，則乾淨退回標準 SSH。",
+            "透過指令面板或全域快速終端機，瞬間呼叫任何已儲存的主機、畫面或面板。"
+          ]
+        },
+        "processes": {
+          "label": "處理程序",
+          "title": "免裝代理程式，即時排查飆高的 CPU、記憶體與遠端設定檔",
+          "scenario": "正式環境 VM 變慢時，將處理程序與統計資料面板指向該 SSH 主機，即時排序處理程序並觀察 CPU、記憶體與網路曲線，再於旁邊透過 SFTP 開啟檔案檢視記錄或設定檔。",
+          "points": [
+            "檔案面板支援 {fileProviders}，內建文字、圖片、PDF、十六進位與壓縮檔預覽。",
+            "監控透過既有 SSH 工作階段執行標準指令取樣，不須額外開啟 exporter 通訊埠。",
+            "密碼與 SSH 金鑰密碼片語全數安全存放在憑證保管庫中。"
+          ],
+          "alt": "在 Asura 中即時排序顯示 PID、CPU 與記憶體用量的處理程序監控器"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Asura 會在我的 Linux 伺服器上安裝任何東西嗎？",
+          "a": "不會。所有遠端操作皆使用標準 SSH 與 SFTP。工作階段延續性採用主機既有的 tmux 或 GNU Screen，監控則透過 SSH 執行標準系統指令完成。"
+        },
+        {
+          "q": "使用遠端瀏覽器需要 SSH 伺服器做哪些設定？",
+          "a": "僅需標準 SSH TCP 轉發（AllowTcpForwarding yes），不必開啟防火牆通訊埠，也不用在伺服器架設反向代理。"
+        },
+        {
+          "q": "能相容我現有的 ~/.ssh/config 與 ssh-agent 嗎？",
+          "a": "可以。支援以 SSH 金鑰、ssh-agent 或密碼連線，並提供主機金鑰驗證與保管庫憑證儲存。"
+        }
+      ]
+    },
+    "devops": {
+      "label": "DevOps 與 Kubernetes",
+      "audience": "SRE 與平台工程師",
+      "summary": "將 Kubernetes Pod、Helm 版本、Docker 記錄、SQL 資料庫與內部儀表板整合進已儲存的版面配置——並搭配須經明確核准的選用 AI 協助。",
+      "pageTitle": "專為 DevOps、Docker 與 Kubernetes 打造的 Asura",
+      "description": "為 SRE 與平台工程師打造的原生桌面工作區：將 Kubernetes 工作負載、Pod 記錄、Helm 歷程、Docker 容器、資料庫、Redis 與 SSH 路由儀表板匯聚於同一視窗。",
+      "hero": {
+        "headline": "整座叢集，",
+        "emphasis": "一覽無遺。",
+        "lede": "把 Kubernetes Pod、容器記錄、資料庫查詢與私有儀表板放在同一個畫面，下次告警響起時直接還原整套版面配置。",
+        "alt": "按 Namespace 列出 Pod 並於側邊串流顯示容器記錄（附前一個容器切換鈕）的 Asura Kubernetes 面板"
+      },
+      "comparisons": [
+        {
+          "before": "一下在終端機跑 kubectl、一下切到 Lens、Docker Desktop，再開瀏覽器看監控指標。",
+          "after": "並排檢視 Pod、前一個當機容器記錄、Helm 修訂版本、Docker 記錄串流與內部 Web 介面。"
+        },
+        {
+          "before": "同一服務每次觸發告警，都得重新建立通訊埠轉發與終端機分割。",
+          "after": "為每個服務儲存一次畫面版面配置，下次處理事件按一下就還原專屬排錯工作區。"
+        },
+        {
+          "before": "擔心 AI 寫程式助理未經同意就執行具破壞性的 kubectl 指令。",
+          "after": "Kubernetes 動作預設關閉；在詢問模式下，每次擴縮容、回滾或清單變更都會顯示確切差異並等待你點選核准。"
+        }
+      ],
+      "examples": {
+        "helm": {
+          "label": "Helm 版本",
+          "title": "從 CrashLoopBackOff 記錄一路追查至 Helm 修訂歷程",
+          "scenario": "發布更新後服務開始回傳 502。開啟已儲存的正式環境畫面：檢視未就緒 Pod、讀取前一個當機容器記錄，並在同一個視窗內比對近期 Helm 版本。",
+          "points": [
+            "直接使用既有的 kubeconfig 上下文，跨 Namespace 即時更新工作負載。",
+            "支援串流檢視 Pod 記錄、啟動互動式容器 exec 終端機、管理通訊埠轉發與審查後套用清單。",
+            "在同一個原生面板中追蹤 Helm 版本歷程、比對修訂差異並執行 Node 維護。"
+          ],
+          "alt": "於叢集導覽旁顯示 Helm 版本與修訂歷程的 Asura Kubernetes 面板"
+        },
+        "docker": {
+          "label": "Docker 記錄",
+          "title": "對照即時容器記錄，檢視本機或遠端 Docker 堆疊",
+          "scenario": "檢查透過 SSH 連線的遠端主機或本機 Docker 守護程式上的預備堆疊。依 Compose 專案分類容器、篩選串流記錄、檢視磁碟區與網路，或直接進入容器 Shell。",
+          "points": [
+            "同時支援本機 Docker 引擎與透過 SSH 存取的遠端守護程式。",
+            "在資料庫或 Redis 面板旁，連同前後文即時串流並搜尋容器記錄。",
+            "備註：Linux 的 Docker 面板目前為唯讀，完整的容器生命週期控制目前於 macOS 提供。"
+          ],
+          "alt": "於可搜尋串流記錄旁列出 Compose 堆疊與容器的 Asura Docker 面板"
+        },
+        "approval": {
+          "label": "AI 核准",
+          "title": "讓選用 AI 代理程式協助判讀記錄——修改叢集前必定暫停",
+          "scenario": "請代理程式排查異常 Pod 或提出複本調整建議。它會先以唯讀方式取得叢集狀態，在執行任何變更前顯示型別化核准卡片，明確列出叢集、Namespace 與修改內容。",
+          "points": [
+            "Kubernetes 與桌面能力預設關閉——依工作區需求逐項啟用。",
+            "每次變更都可選擇核准一次或拒絕，已儲存的憑證始終留在保管庫內。",
+            "習慣使用 Claude Code 或 Codex？可透過選用的 localhost MCP 伺服器開放 Asura 工具，沿用相同的核准把關。"
+          ],
+          "alt": "Kubernetes Pod 面板旁的 Asura AI 代理程式顯示將 deployment/api 從 2 個複本擴展至 3 個的核准卡片"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Asura 會取代 kubectl 與 Helm，還是與它們搭配使用？",
+          "a": "兩者兼備。你既有高速原生的 Kubernetes 介面可處理工作負載、記錄、exec、通訊埠轉發、清單與 Helm 歷程，想直接下 kubectl 指令時旁邊就是 Ghostty 終端機。"
+        },
+        {
+          "q": "沒有安裝 Prometheus 或 Datadog 代理程式也能監控遠端主機嗎？",
+          "a": "可以。Asura 的處理程序與統計資料面板直接透過標準 SSH 取樣 CPU、記憶體與網路資料；若叢集已有指標服務，Kubernetes 面板也能整合顯示。"
+        },
+        {
+          "q": "macOS 與 Linux 都支援 Docker 嗎？",
+          "a": "皆支援，但在目前的 Linux 早期 Alpha 版中，Docker 面板為唯讀（提供容器檢視與記錄串流）；完整容器操作目前於 macOS 提供。"
+        }
+      ]
+    },
+    "client-work": {
+      "label": "客戶網路與 VPN",
+      "audience": "顧問與多客戶服務團隊",
+      "summary": "在不同工作區同時運作 WireGuard、Tailscale、Cisco AnyConnect 與 OpenVPN——Cookie、SSH 連線與選用 Linux VM 全面隔離。",
+      "pageTitle": "專為顧問與多客戶 VPN 打造的 Asura",
+      "description": "在一台筆電上同時開啟多個客戶環境：附斷網開關的工作區使用者空間 VPN、獨立加密瀏覽器 Cookie 與選用持續性 Linux VM。",
+      "hero": {
+        "headline": "兩條客戶 VPN，",
+        "emphasis": "一台筆電搞定。",
+        "lede": "為每個客戶配置專屬 VPN 路由與瀏覽器設定檔的工作區。同時登入兩個內部網路，筆電原本的日常連線絲毫不受影響。",
+        "alt": "Field 工作區的網路設定，已選取 Corporate AnyConnect、開啟斷網開關並套用工作區專屬 VPN 路由"
+      },
+      "comparisons": [
+        {
+          "before": "因為兩家客戶都使用相同私有網段或 admin.internal，整天不斷切換全系統 VPN 用戶端。",
+          "after": "工作區 A 跑 WireGuard、工作區 B 同時跑 Cisco AnyConnect 或 Tailscale，主機網路完全不動。"
+        },
+        {
+          "before": "每次在客戶之間切換瀏覽器設定檔，都得登出再重新登入 AWS、Grafana 與管理後台。",
+          "after": "每個工作區擁有專屬的加密 Chromium 設定檔與 Cookie，各客戶後台各自保持登入狀態。"
+        },
+        {
+          "before": "把各客戶的 SDK、CLI 工具與憑證通通裝在同一台主機作業系統裡互相干擾。",
+          "after": "在 macOS 上替每位客戶配置一台持續性 Linux VM，只掛載該客戶的專案資料夾。"
+        }
+      ],
+      "examples": {
+        "vpn": {
+          "label": "VPN 路由",
+          "title": "並排保持兩個客戶網路暢通，絕不劫持整台筆電",
+          "scenario": "客戶 A 要求 WireGuard、客戶 B 使用 Cisco AnyConnect、你自己的實驗室掛在 Tailscale 出口節點。在 Asura 網路設定一次新增三條路由，分別綁定至各工作區即可。",
+          "points": [
+            "內建 {networkRoutes} 使用者空間引擎——免核心擴充元件，也不需建立系統 VPN 設定檔。",
+            "從標題列隨時切換或暫停單一工作區的路由，不影響其他工作區或電腦上的其他應用程式。",
+            "內建斷網開關可在通道中斷時攔截該工作區的路由流量，避免外洩至直接連線。"
+          ],
+          "alt": "將 Personal WireGuard 設為預設、並把 Corporate AnyConnect 指派給 Field 工作區的網路路由設定"
+        },
+        "isolation": {
+          "label": "Linux VM",
+          "title": "將敏感客戶專案隔離在專屬的持續性 Linux VM 中",
+          "scenario": "客戶儲存庫需要特定 Linux 工具鏈或嚴格的主機隔離時，在 macOS 的工作區設定中開啟隔離工作區，即可讓該工作區的終端機、瀏覽器流量、檔案與資料庫工作階段全數於專屬 Linux VM 內運行。",
+          "points": [
+            "關閉工作區即停止 VM，虛擬磁碟上的套件與檔案會完整留存至下次使用。",
+            "只掛載你指定的主機資料夾（唯讀或可讀寫），也可完全不掛載。",
+            "搭配 VM 隔離與工作區 VPN，VM 內的所有處理程序都只能透過該通道對外連線。"
+          ],
+          "alt": "已啟用隔離工作區並顯示 ubuntu:24.04 映像檔與唯讀/讀寫共享資料夾掛載的工作區編輯器"
+        },
+        "switching": {
+          "label": "工作區",
+          "title": "透過色標區分的工作區，一鍵切換客戶情境",
+          "scenario": "為每位客戶設定專屬圖示、色彩、瀏覽器工作階段與已儲存的畫面。從客戶 A 的每日站會無縫切入客戶 B 的正式環境檢討，零認知負擔。",
+          "points": [
+            "連線、路由、瀏覽器 Cookie 與已儲存版面配置依工作區井然有序地管理。",
+            "VPN 憑證存放於保管庫中，並支援離席自動鎖定。",
+            "AI 代理程式嚴格限制在所屬工作區的面板範圍內運作。"
+          ],
+          "alt": "顯示附有已隔離與自訂網路徽章的命名工作區及已儲存的畫面的工作區與畫面設定"
+        }
+      },
+      "faqs": [
+        {
+          "q": "工作區 VPN 會修改筆電的系統路由表嗎？",
+          "a": "不會。Asura 在應用程式內的使用者空間執行每一條通道，你平常用的瀏覽器、Slack、視訊會議與其他工作區都維持原本的連線路由。"
+        },
+        {
+          "q": "如果客戶 VPN 突然斷線會怎麼樣？",
+          "a": "開啟斷網開關時，該工作區的路由流量會立即中止，而不會悄悄改走直接連線。在已隔離的 Linux VM 內，VM 本身也沒有其他對外路由。"
+        },
+        {
+          "q": "什麼情況下除了 VPN 還需要 VM？",
+          "a": "工作區 VPN 用於區隔客戶流量。若專案還需要獨立的 Linux 工具鏈、檔案系統，或必須限制其能存取的主機資料夾，再一併啟用 VM。"
+        }
+      ]
+    },
+    "full-stack": {
+      "label": "全端開發",
+      "audience": "產品與全端開發者",
+      "summary": "以單一高速原生桌面應用程式整合 Ghostty 終端機、內嵌瀏覽器、11 種 SQL 資料庫、Redis、Git 差異、Docker 記錄與隔離專案 VM。",
+      "pageTitle": "專為全端開發打造的 Asura",
+      "description": "專為全端開發者打造的高速原生桌面工作區：Ghostty 終端機、內嵌 Chromium、PostgreSQL、MySQL、SQLite、ClickHouse、Redis、Git 差異與暫存、Docker 記錄及隔離專案環境。",
+      "hero": {
+        "headline": "你的全端開發流程，",
+        "emphasis": "全部收進同一視窗。",
+        "lede": "啟動伺服器、預覽應用程式、檢視 PostgreSQL 與 Redis、審查 Git 變更一次到位；同一組面板也能直接透過 SSH 切至預備環境。",
+        "alt": "並排顯示本機開發、預備環境、正式環境與 Docker Shell 的 Asura 多主機終端機格線"
+      },
+      "comparisons": [
+        {
+          "before": "在終端機、Chrome、TablePlus、Redis GUI、Docker Desktop 與 Git 用戶端之間反覆 Alt-Tab 切換。",
+          "after": "為每個專案分割並儲存一套工作區版面配置，所有原生工具共用同一組連線。"
+        },
+        {
+          "before": "在筆電上處理不同專案彼此打架的 Node.js、Python 或 PostgreSQL 版本。",
+          "after": "在 macOS 上替每個專案配置專屬持續性 Linux VM，各自獨立管理相依套件與工具。"
+        },
+        {
+          "before": "只是想看 SQL 資料表、Redis 鍵值與 SFTP 伺服器，就得分別花錢訂閱多套工具。",
+          "after": "11 種 SQL 資料庫引擎、Redis、SFTP、S3 與 SMB 檔案、Docker、Kubernetes 與 Git 全數內建且開源。"
+        }
+      ],
+      "examples": {
+        "sql": {
+          "label": "SQL 資料表",
+          "title": "行內檢視並編輯 PostgreSQL、MySQL、SQLite 或 ClickHouse",
+          "scenario": "無論在本機測試結帳流程，或到預備環境驗證遷移結果，在終端機旁開啟資料庫面板就能篩選資料列、行內改值、檢視資料表結構，並執行具結構提示的 SQL。",
+          "points": [
+            "原生內建支援 {databases}。",
+            "支援本機連線，也可無縫透過任何已儲存的 SSH 連線建立通道。",
+            "不必離開面板即可切換資料、結構與索引檢視。"
+          ],
+          "alt": "Asura 內附行內編輯與 SQL 查詢列的 PostgreSQL 資料表瀏覽器"
+        },
+        "redis": {
+          "label": "Redis 鍵值",
+          "title": "搭配 API 記錄即時除錯 Redis 快取工作階段與 TTL",
+          "scenario": "API 總是回傳過期的使用者狀態？在 Docker 或終端機記錄旁打開 Redis 面板，掃描鍵值、展開雜湊與 JSON 樹、檢視剩餘 TTL 或即時監看發佈/訂閱頻道。",
+          "points": [
+            "為雜湊、清單、集合、有序集合、串流、JSON 樹與時間序列提供型別感知檢視。",
+            "可直接檢視與調整 TTL 或編輯欄位，支援 Standalone、Sentinel 與 Cluster 架構。",
+            "把資料庫、Redis 與 Docker 記錄串流並排存成專屬除錯畫面。"
+          ],
+          "alt": "顯示掃描鍵值、TTL、雜湊欄位值與行內編輯器的 Asura Redis 面板"
+        },
+        "git": {
+          "label": "Git 變更",
+          "title": "在原生 Git 面板審查差異、區塊級暫存並管理工作樹",
+          "scenario": "推送分支前不必開啟其他程式，即可檢視未暫存變更、精準暫存區塊、查閱提交歷程、切換分支或在多個 Git 工作樹間自如切換。",
+          "points": [
+            "內建原生差異檢視器、區塊級暫存、分支、暫存區（stash）、工作樹、變基、挑選提交、bisect、blame 與提交簽章。",
+            "在 Git 差異與內嵌瀏覽器旁，讓本機開發伺服器持續於 Ghostty 終端機中運行。",
+            "備註：Git 面板目前於 macOS 提供，Linux 支援已在規劃中。"
+          ],
+          "alt": "顯示分支、工作樹、已暫存/未暫存檔案樹與語法醒目提示差異檢視的 Asura Git 面板"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Asura 會取代我的程式碼編輯器或 IDE 嗎？",
+          "a": "不會——請照常使用你喜愛的 VS Code、Neovim、JetBrains 或其他編輯器。Asura 整合的是圍繞開發散落四周的終端機、SSH 通道、資料庫 GUI、Redis 工具、Docker 與 Kubernetes 儀表板以及 VPN 切換器。"
+        },
+        {
+          "q": "可以從 Shell 直接開啟專案資料夾嗎？",
+          "a": "可以。從設定或 Linux 套件安裝 CLI 輔助工具後，執行 asura open PATH 就能直接將該資料夾開進工作區。"
+        },
+        {
+          "q": "開箱內建哪些資料庫引擎？",
+          "a": "{databases}，外加專屬的 Redis 鍵值與發佈/訂閱瀏覽器。"
+        }
+      ]
+    },
+    "ai-agent": {
+      "label": "安全的 AI 維運",
+      "audience": "在真實系統導入 AI 的團隊",
+      "summary": "在終端機、SSH 路由瀏覽器、資料庫與叢集中運行同程序 AI 代理程式——具備詢問模式核准、即時鍵盤接管與憑證保管庫。",
+      "pageTitle": "專為安全 AI 輔助伺服器與開發流程打造的 Asura",
+      "description": "選用的同程序 AI 代理程式，直接操作真實 SSH 終端機、私密瀏覽器、資料庫與 Kubernetes 叢集——內建明確核准提示、即時鍵盤接管、保管庫保護憑證與 localhost MCP。",
+      "hero": {
+        "headline": "隨時能打斷的",
+        "emphasis": "AI 代理程式。",
+        "lede": "在同一個工作區裡與 AI 一起排查失敗部署。透過詢問模式逐項審查變更提案，敲一下鍵盤就能立即取回終端機。",
+        "alt": "在 SSH 終端機旁的內嵌瀏覽器中等待核准開啟 fleet.example.dev 的 Asura AI 代理程式"
+      },
+      "comparisons": [
+        {
+          "before": "不斷將終端機輸出、SQL 錯誤與螢幕截圖複製貼上到獨立的 AI 聊天視窗。",
+          "after": "代理程式直接看見目前工作區的終端機、SSH 路由瀏覽器頁面、資料庫與叢集——且無須伺服器代理程式。"
+        },
+        {
+          "before": "擔心自主 CLI 代理程式未經審查就執行 Shell 指令，或不小心外洩環境變數中的機密。",
+          "after": "異動操作在詢問模式下須點選核准，代理程式僅持有工作階段控制代碼，打字即可瞬間接管終端機。"
+        },
+        {
+          "before": "再多買一份綁定平台的 AI 訂閱，或把敏感記錄導經第三方雲端代理伺服器。",
+          "after": "自備 API 金鑰、用 Ollama 100% 本機執行，或透過選用 localhost MCP 伺服器連接 Claude Code 與 Codex。"
+        }
+      ],
+      "examples": {
+        "approval": {
+          "label": "核准機制",
+          "title": "看清確切目標與差異預覽，再核准每一次異動",
+          "scenario": "請代理程式調查失敗的發布或擴展 Deployment。詢問模式下它會先以唯讀方式蒐集線索，執行任何動作前停在型別化核准卡片，清楚呈現叢集、資源與變更內容。",
+          "points": [
+            "每個工作區提供四個能力層級：關閉、詢問（變更預設）、自動（例行與唯讀）與限時的完全存取。",
+            "Kubernetes 與桌面應用程式自動化預設關閉，直到你明確啟用。",
+            "貼入對話的原始機密在訊息離開電腦前預設會自動遮蔽。"
+          ],
+          "alt": "顯示目標叢集與提議將複本數從 2 調整為 3 的 Kubernetes Deployment 核准卡片"
+        },
+        "takeover": {
+          "label": "即時接管",
+          "title": "操作互動式 TUI 與遠端 SSH 瀏覽器——按一鍵即刻接管",
+          "scenario": "代理程式會向終端機送出真實按鍵（支援 vim、CLI 精靈與互動提示），並透過語意無障礙快照而非猜測像素座標來操作 SSH 通道內的 Web 應用程式。",
+          "points": [
+            "遠端機器零負擔：代理程式於本機同程序執行，經由標準 SSH 工作階段互動。",
+            "在代理程式使用的終端機按下任何鍵，其輸入授權立刻撤銷。",
+            "對話中途可自由切換模型，不遺失既有對話記錄或工作區上下文。"
+          ],
+          "alt": "醒目標示 production-api 終端機並附有取消動作按鈕、正在執行指令的 Asura AI 代理程式"
+        },
+        "models": {
+          "label": "模型與 MCP",
+          "title": "自備模型——或透過 localhost MCP 串接 Claude Code 與 Codex",
+          "scenario": "使用現有的模型提供者金鑰、以 Ollama 執行本機開源權重模型，或開啟 Asura 選用的 localhost MCP 伺服器，讓外部寫程式代理程式在同樣的工作區核准機制下操作面板。",
+          "points": [
+            "支援的模型提供者：{providers}。",
+            "localhost MCP 伺服器預設關閉；啟用後外部代理程式自動沿用 Asura 的權限、核准流程與稽核軌跡。",
+            "隨時可徹底關閉 AI——Asura 裡每個面板本身都是功能完整的原生工具。"
+          ],
+          "alt": "顯示 OpenAI 端點、預設模型與 API 金鑰驗證的新增 AI 服務提供者設定"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Asura 會把我的資料傳送到 Terion Labs 伺服器嗎？",
+          "a": "不會。Asura 沒有託管式 AI 代理伺服器，也沒有任何遙測。訊息與分享的上下文只會從你的電腦直接傳給你選擇的模型提供者；使用 Ollama 時則完全不離開本機。"
+        },
+        {
+          "q": "代理程式能讀取我的 SSH 金鑰或資料庫密碼嗎？",
+          "a": "Asura 僅提供工作階段控制代碼給代理程式，並將已儲存憑證鎖在保管庫中。不過終端機直接印出的機密仍可能出現在你分享給模型的輸出裡。"
+        },
+        {
+          "q": "如果代理程式在終端機開始做錯事，要怎麼馬上攔下來？",
+          "a": "直接在該終端機打字即可。你按下按鍵的那一瞬間，Asura 就會立即撤銷代理程式的輸入授權。"
+        }
+      ]
+    }
+  }
+}

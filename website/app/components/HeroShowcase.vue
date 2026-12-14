@@ -1,5 +1,9 @@
+<script setup lang="ts">
+const { m } = useI18n()
+</script>
+
 <template>
-  <section id="showcase" class="wrap showcase" aria-label="Asura desktop app preview">
+  <section id="showcase" class="wrap showcase" :aria-label="m.workflowFilm.showcaseAria">
     <div class="window-frame">
       <WorkflowFilm />
     </div>

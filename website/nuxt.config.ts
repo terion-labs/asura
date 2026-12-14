@@ -1,5 +1,22 @@
+import type { NuxtPage } from 'nuxt/schema'
+import { getAllPrerenderRoutes, localeRouteParamPattern } from './app/i18n/locales'
+
 // asura.sh serves the site at the domain root. Override for preview subpaths.
 const baseURL = process.env.NUXT_APP_BASE_URL ?? '/'
+
+function addLocalizedPages(pages: NuxtPage[]) {
+  const prefix = `/:locale(${localeRouteParamPattern})`
+  const localized: NuxtPage[] = []
+  for (const page of pages) {
+    if (!page.path || page.path.startsWith('/:locale(')) continue
+    localized.push({
+      ...page,
+      name: page.name ? `localized-${page.name}` : undefined,
+      path: page.path === '/' ? prefix : `${prefix}${page.path}`,
+    })
+  }
+  pages.push(...localized)
+}
 
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
@@ -10,6 +27,11 @@ export default defineNuxtConfig({
   devServer: { port: 4180 },
   devtools: { enabled: false },
   css: ['~/assets/css/main.css'],
+  hooks: {
+    'pages:extend'(pages) {
+      addLocalizedPages(pages)
+    },
+  },
   app: {
     baseURL,
     buildAssetsDir: 'assets',
@@ -27,7 +49,10 @@ export default defineNuxtConfig({
   },
   nitro: {
     preset: 'static',
-    prerender: { crawlLinks: true, routes: ['/', '/404.html'] },
+    prerender: {
+      crawlLinks: true,
+      routes: getAllPrerenderRoutes(),
+    },
   },
   experimental: { payloadExtraction: false },
 })

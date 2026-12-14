@@ -3,18 +3,24 @@ import {
   Activity, Box, Cable, Database, GitBranch, Globe, History, Keyboard,
   KeyRound, Layers, LayoutGrid, Monitor, Network, PanelsTopLeft, ShieldCheck,
 } from '@lucide/vue'
-import { findUseCase } from '~/content/use-cases'
+import { useLocalizedUseCases } from '~/content/use-cases'
 
 definePageMeta({ key: route => route.path })
 const route = useRoute()
-const slug = String(route.params.slug ?? '')
-const useCase = findUseCase(slug)
+const { m, fmt, localePath } = useI18n()
+const { findUseCase } = useLocalizedUseCases()
 
-if (!useCase) {
-  throw createError({ statusCode: 404, statusMessage: 'Use case not found' })
+const slug = computed(() => String(route.params.slug ?? ''))
+const useCase = computed(() => findUseCase(slug.value))
+
+if (!useCase.value) {
+  throw createError({ statusCode: 404, statusMessage: m.value.common.useCaseNotFound })
 }
 
-useSitePage(useCase.pageTitle, useCase.description)
+useSitePage(
+  () => useCase.value!.pageTitle,
+  () => useCase.value!.description,
+)
 
 const exampleIcons: Record<string, typeof Layers> = {
   localhost: Globe,
@@ -32,14 +38,15 @@ const exampleIcons: Record<string, typeof Layers> = {
   takeover: Keyboard,
   models: Network,
 }
-const topics = [
-  { id: 'overview', label: 'Overview', icon: LayoutGrid },
-  ...useCase.examples.map(({ id, label }) => ({ id, label, icon: exampleIcons[id] ?? Layers })),
-]
+
+const topics = computed(() => [
+  { id: 'overview', label: m.value.useCasePage.overviewTopic, icon: LayoutGrid },
+  ...useCase.value!.examples.map(({ id, label }) => ({ id, label, icon: exampleIcons[id] ?? Layers })),
+])
 </script>
 
 <template>
-  <main>
+  <main v-if="useCase">
     <PageHero
       :art="useCase.slug"
       :headline="useCase.hero.headline"
@@ -47,8 +54,8 @@ const topics = [
       :lede="useCase.hero.lede"
     >
       <DownloadButton />
-      <NuxtLink class="btn" to="/workspace#panels">
-        <Layers :size="15" aria-hidden="true" /> Explore all 10 panels
+      <NuxtLink class="btn" :to="localePath('/workspace#panels')">
+        <Layers :size="15" aria-hidden="true" /> {{ m.useCasePage.exploreAllPanels }}
       </NuxtLink>
     </PageHero>
 
@@ -58,10 +65,10 @@ const topics = [
         <Screenshot class="visual" :file="useCase.hero.shot" :alt="useCase.hero.alt" priority />
         <table>
           <thead>
-            <tr><th scope="col">Before</th><th scope="col">With Asura</th></tr>
+            <tr><th scope="col">{{ m.useCasePage.tableBefore }}</th><th scope="col">{{ m.useCasePage.tableAfter }}</th></tr>
           </thead>
           <tbody>
-            <tr v-for="pair in useCase.comparisons" :key="pair.before">
+            <tr v-for="(pair, index) in useCase.comparisons" :key="index">
               <td>{{ pair.before }}</td>
               <td>{{ pair.after }}</td>
             </tr>
@@ -75,14 +82,14 @@ const topics = [
         <SessionContinuity v-if="'animation' in example" class="visual" />
         <Screenshot v-else class="visual" :file="example.shot" :alt="example.alt" />
         <ul>
-          <li v-for="point in example.points" :key="point">{{ point }}</li>
+          <li v-for="(point, index) in example.points" :key="index">{{ point }}</li>
         </ul>
       </section>
     </TopicGuide>
 
     <UseCaseList :exclude="useCase.slug" />
     <DownloadSection />
-    <FaqList :faqs="useCase.faqs" :title="`${useCase.label} FAQ`" />
+    <FaqList :faqs="useCase.faqs" :title="fmt(m.useCasePage.faqTitle, { label: useCase.label })" />
   </main>
 </template>
 

@@ -10,72 +10,53 @@ import {
   ShieldCheck,
   Terminal,
 } from '@lucide/vue'
-import { platforms } from '~/content/facts'
+
+const { m, fmt, localePath, localizedFacts } = useI18n()
 
 useSitePage(
-  'Terminals, servers, and dev tools in one native app',
-  'A fast, native desktop workspace combining Ghostty terminals, an SSH-routed browser, automatic tmux/Screen continuity, SQL & Redis clients, Docker, Kubernetes, per-workspace VPNs, and an optional AI agent. Nothing to install on your servers.',
+  () => m.value.home.metaTitle,
+  () => m.value.home.metaDescription,
 )
 
-const advantages = [
-  {
-    icon: Terminal,
-    title: 'Every tool works over plain SSH',
-    text: 'Every panel in Asura has a host selector. Flip a terminal, browser, database, Docker, files, or process monitor from Local to an SSH connection and it works over that session. Nothing to install on your servers.',
-  },
-  {
-    icon: Globe,
-    title: 'Browse remote localhost without ssh -L',
-    text: 'When a dev server or internal dashboard listens on a remote machine at localhost:3000, point Asura’s built-in Chromium panel at that SSH host and type the address. Traffic and DNS resolve on the server.',
-  },
-  {
-    icon: RefreshCw,
-    title: 'Sessions survive sleep, Wi-Fi drops, and restarts',
-    text: 'Remote terminals run inside managed tmux or GNU Screen sessions already on the server. Close the lid, switch networks, or restart Asura — your jobs keep running and reattach automatically with scrollback intact.',
-  },
-  {
-    icon: Network,
-    title: 'Separate VPNs and VMs per workspace',
-    text: 'Put one workspace on WireGuard, another on Tailscale or Cisco AnyConnect, at the same time — without touching your laptop’s routing table. You can also run a workspace in its own persistent Linux VM.',
-  },
-]
+const advantageIcons = [Terminal, Globe, RefreshCw, Network] as const
+const advantages = computed(() =>
+  m.value.home.advantages.map((item, i) => ({
+    icon: advantageIcons[i]!,
+    title: item.title,
+    text: item.text,
+  })),
+)
 
 const isolationTab = ref<'network' | 'vm'>('network')
-const isolationShots = {
+const isolationShots = computed(() => ({
   network: {
     shot: 'settings-workspace-editor-networking.webp',
-    alt: 'Network settings for the Field workspace with Corporate AnyConnect selected, the kill switch on, and a workspace-only VPN route',
-    caption: 'Field uses Corporate AnyConnect. If the tunnel drops, the kill switch blocks routed traffic in this workspace.',
+    alt: m.value.home.isolationShots.network.alt,
+    caption: m.value.home.isolationShots.network.caption,
   },
   vm: {
     shot: 'settings-workspace-editor-isolated.webp',
-    alt: 'Asura workspace editor showing the Isolate workspace switch, ubuntu:24.04 image, and explicit host folder mounts',
-    caption: 'An isolated workspace gets its own kernel, filesystem, and network namespace.',
+    alt: m.value.home.isolationShots.vm.alt,
+    caption: m.value.home.isolationShots.vm.caption,
   },
-} as const
+}))
 
-const faqs = [
-  {
-    q: 'Do I have to install anything on my servers?',
-    a: 'No. Everything remote runs over standard SSH and SFTP. Session continuity uses the tmux or GNU Screen already on the server, process and resource monitors read via plain SSH commands, and the agent drives a normal PTY. No daemon, no sidecar, no extra open ports.',
-  },
-  {
-    q: 'How does session continuity work when my Wi-Fi drops?',
-    a: 'When continuity is enabled on a host, Asura attaches remote shells to managed asura-* tmux or GNU Screen sessions on the server. If your laptop sleeps, switches networks, or restarts, the remote process keeps running and reattaches with scrollback intact. If neither tmux nor Screen is available, Asura falls back cleanly to a plain SSH session.',
-  },
-  {
-    q: 'Why use Asura instead of Ghostty + Chrome + TablePlus + Lens + Claude Code?',
-    a: 'You don’t have to re-assemble your environment every time you connect to a server or switch clients. One SSH connection feeds your terminal, private browser, database client, files, and process monitor together; saved screens reopen the whole setup in one click; and per-workspace VPNs keep client networks and cookies completely separate.',
-  },
-  {
-    q: 'Can I use Asura without AI?',
-    a: 'Yes. Every panel — terminals, SSH-routed browser, 11 database engines, Redis, Docker, Kubernetes, Git, files, monitoring, session continuity, and per-workspace VPNs — works fully without any AI provider configured.',
-  },
-  {
-    q: 'Which platforms are supported right now?',
-    a: `Asura is in early alpha with signed, notarized builds for ${platforms.shipped}, plus unsigned builds (.deb, .rpm, AppImage, .tar.gz) for ${platforms.linux}. The Linux Docker panel is read-only. The Git panel currently ships on macOS. ${platforms.upcoming}.`,
-  },
-]
+const agentRowIcons = [Terminal, ShieldCheck, KeyRound] as const
+const agentRows = computed(() =>
+  m.value.home.agentRows.map((row, i) => ({
+    icon: agentRowIcons[i]!,
+    title: row.title,
+    body: row.body,
+  })),
+)
+
+const faqs = computed(() => {
+  const { shipped, linux, upcoming } = localizedFacts.value.platforms
+  return m.value.home.faqs.map(item => ({
+    q: item.q,
+    a: fmt(item.a, { shipped, linux, upcoming }),
+  }))
+})
 </script>
 
 <template>
@@ -83,26 +64,22 @@ const faqs = [
     <div class="intro">
       <section class="wrap hero">
         <div class="hero-copy">
-          <h1>Terminals, servers, and data<br /> in one native window.</h1>
-          <p>
-            Ghostty terminals with automatic reconnects, an SSH-routed browser, SQL &amp; Redis
-            clients, Docker, Kubernetes, per-workspace VPNs, and an optional AI agent — built
-            natively with nothing to install on your servers.
-          </p>
+          <h1>{{ m.home.heroHeadline1 }}<br /> {{ m.home.heroHeadline2 }}</h1>
+          <p>{{ m.home.heroLede }}</p>
           <div class="ctas">
             <DownloadButton />
             <a class="btn secondary" href="#panels">
-              <Layers :size="15" aria-hidden="true" /> See all 10 panels
+              <Layers :size="15" aria-hidden="true" /> {{ m.home.seeAllPanels }}
             </a>
           </div>
           <div class="availability">
-            <span>Open source (AGPL-3.0)</span>
+            <span>{{ m.home.availOpenSource }}</span>
             <i aria-hidden="true" />
-            <span>Early alpha</span>
+            <span>{{ m.home.availEarlyAlpha }}</span>
             <i aria-hidden="true" />
-            <span>macOS<span class="chip"> (Apple silicon)</span> &amp; Linux</span>
+            <span>{{ m.home.availMacos }}<span class="chip">{{ m.home.availAppleSilicon }}</span>{{ m.home.availAndLinux }}</span>
             <i class="chip" aria-hidden="true" />
-            <span class="chip">No Electron</span>
+            <span class="chip">{{ m.home.availNoElectron }}</span>
           </div>
         </div>
       </section>
@@ -112,15 +89,11 @@ const faqs = [
     <!-- Why switch -->
     <section id="why" class="section section--flush">
       <div class="wrap">
-        <h2 class="section-title">One app instead of six tools and a fragile VPN.</h2>
-        <p class="section-lede">
-          Working on remote servers usually means gluing together a terminal, manual port forwards,
-          a database GUI, an SFTP client, a cluster dashboard, and a system-wide VPN. Asura wires
-          them together from the start.
-        </p>
+        <h2 class="section-title">{{ m.home.whyTitle }}</h2>
+        <p class="section-lede">{{ m.home.whyLede }}</p>
 
         <div class="why-grid">
-          <article v-for="item in advantages" :key="item.title" class="why-card">
+          <article v-for="(item, index) in advantages" :key="index" class="why-card">
             <div class="why-card__icon">
               <component :is="item.icon" :size="20" aria-hidden="true" />
             </div>
@@ -130,10 +103,7 @@ const faqs = [
         </div>
 
         <p class="engineering-strip">
-          Built natively with <strong>.NET 10</strong>, <strong>Avalonia</strong>,
-          <strong>libghostty-vt</strong>, and <strong>Chromium</strong> — no Electron, no Node
-          sidecar, no telemetry, <NuxtLink to="/#security">encrypted local storage</NuxtLink>,
-          <strong>AGPL-3.0-only</strong>.
+          <RichText :text="m.home.engineeringStrip" :links="{ security: localePath('/#security') }" />
         </p>
       </div>
     </section>
@@ -143,14 +113,11 @@ const faqs = [
       <div class="wrap">
         <div class="panels-head">
           <div>
-            <h2 class="section-title">Ten native tools. One host selector.</h2>
-            <p class="section-lede">
-              Dock, split, and save any arrangement as a screen you can reopen in one click. Point
-              any panel at your local machine or an SSH server.
-            </p>
+            <h2 class="section-title">{{ m.home.panelsTitle }}</h2>
+            <p class="section-lede">{{ m.home.panelsLede }}</p>
           </div>
-          <NuxtLink class="more" to="/workspace">
-            Full stack &amp; platform support <ArrowRight :size="17" aria-hidden="true" />
+          <NuxtLink class="more" :to="localePath('/workspace')">
+            {{ m.home.panelsMore }} <ArrowRight :size="17" aria-hidden="true" />
           </NuxtLink>
         </div>
 
@@ -162,28 +129,19 @@ const faqs = [
     <section id="continuity" class="section">
       <div class="wrap split-feature split-feature--flip">
         <div class="split-feature__copy">
-          <h2 class="section-title">Close the lid.<br /><em>The build keeps running.</em></h2>
+          <h2 class="section-title">{{ m.home.continuityTitle }}<br /><em>{{ m.home.continuityEmphasis }}</em></h2>
           <p class="section-lede">
-            Remote terminals stay alive inside the <code>tmux</code> or GNU Screen already on your
-            server — drop Wi-Fi, switch networks, or restart Asura, and pick up right where you
-            left off with scrollback intact.
+            <RichText :text="m.home.continuityLede" />
           </p>
 
           <ul class="feature-points">
-            <li>
-              <strong>Automatic SSH reconnects:</strong> Managed <code>asura-*</code> sessions stay
-              separate from your other tmux sessions and fall back cleanly to plain SSH when neither
-              tmux nor Screen is present.
-            </li>
-            <li>
-              <strong>Saved screens &amp; session restore:</strong> Reopen a full terminal, browser,
-              SQL, and log layout in one click. Closed tabs reopen and crash recovery restores your
-              workspace.
+            <li v-for="(point, index) in m.home.continuityPoints" :key="index">
+              <strong>{{ point.lead }}</strong> <RichText :text="point.body" />
             </li>
           </ul>
 
-          <NuxtLink class="more" to="/for/remote-servers">
-            See SSH &amp; continuity examples <ArrowRight :size="17" aria-hidden="true" />
+          <NuxtLink class="more" :to="localePath('/for/remote-servers')">
+            {{ m.home.continuityMore }} <ArrowRight :size="17" aria-hidden="true" />
           </NuxtLink>
         </div>
 
@@ -197,35 +155,22 @@ const faqs = [
     <section id="networking" class="section section--alt">
       <div class="wrap split-feature">
         <div class="split-feature__copy">
-          <h2 class="section-title">Two VPNs. One laptop.<br /><em>Zero conflicts.</em></h2>
-          <p class="section-lede">
-            Keep work, personal, staging, and client environments open at the same time — each with
-            its own tabs, encrypted browser cookies, and userspace network route.
-          </p>
+          <h2 class="section-title">{{ m.home.networkingTitle }}<br /><em>{{ m.home.networkingEmphasis }}</em></h2>
+          <p class="section-lede">{{ m.home.networkingLede }}</p>
 
           <ul class="feature-points">
-            <li>
-              <strong>Per-workspace VPNs:</strong> Assign WireGuard, OpenVPN, Cisco AnyConnect, a
-              Tailscale exit node, or a SOCKS5/HTTP proxy per workspace. Your host routing table and
-              other apps stay untouched.
-            </li>
-            <li>
-              <strong>Built-in kill switch:</strong> If a tunnel drops, routed workspace traffic
-              stops instead of silently falling back to your direct connection.
-            </li>
-            <li>
-              <strong>Optional Linux VM isolation:</strong> Run a workspace in its own persistent Linux VM.
-              Only the host folders you mount are visible inside it.
+            <li v-for="(point, index) in m.home.networkingPoints" :key="index">
+              <strong>{{ point.lead }}</strong> {{ point.body }}
             </li>
           </ul>
 
-          <NuxtLink class="more" to="/for/client-work">
-            See multi-client VPN &amp; VM examples <ArrowRight :size="17" aria-hidden="true" />
+          <NuxtLink class="more" :to="localePath('/for/client-work')">
+            {{ m.home.networkingMore }} <ArrowRight :size="17" aria-hidden="true" />
           </NuxtLink>
         </div>
 
         <div class="split-feature__visual">
-          <div class="seg" role="tablist" aria-label="Workspace isolation views">
+          <div class="seg" role="tablist" :aria-label="m.home.isolationTabsAria">
             <button
               type="button"
               role="tab"
@@ -233,7 +178,7 @@ const faqs = [
               :class="{ on: isolationTab === 'network' }"
               @click="isolationTab = 'network'"
             >
-              <Network :size="15" aria-hidden="true" /> Per-workspace VPNs
+              <Network :size="15" aria-hidden="true" /> {{ m.home.isolationTabNetwork }}
             </button>
             <button
               type="button"
@@ -242,7 +187,7 @@ const faqs = [
               :class="{ on: isolationTab === 'vm' }"
               @click="isolationTab = 'vm'"
             >
-              <HardDrive :size="15" aria-hidden="true" /> Isolated Linux VM
+              <HardDrive :size="15" aria-hidden="true" /> {{ m.home.isolationTabVm }}
             </button>
           </div>
 
@@ -260,13 +205,9 @@ const faqs = [
       <div class="wrap">
         <div class="authority__head">
           <div>
-            <h2 class="section-title">An agent inside your tools.<br /><em>Never behind your back.</em></h2>
+            <h2 class="section-title">{{ m.home.agentTitle }}<br /><em>{{ m.home.agentEmphasis }}</em></h2>
           </div>
-          <p class="authority__lede">
-            Unlike editor sidebars that only see local files, Asura’s in-process agent works inside
-            the terminals, SSH-routed browsers, databases, and clusters you already have open —
-            under strict permission gates.
-          </p>
+          <p class="authority__lede">{{ m.home.agentLede }}</p>
         </div>
 
         <div class="authority__grid">
@@ -274,41 +215,19 @@ const faqs = [
             <Screenshot
               class="authority__shot"
               file="workspace-kubernetes-agent.webp"
-              alt="Asura Kubernetes panel next to the AI Agent proposing a deployment scale from 2 to 3 replicas with Deny and Approve Once buttons"
+              :alt="m.home.agentShotAlt"
             />
-            <figcaption>
-              Real approval card in Ask mode: the exact target and diff wait for your click, and
-              secrets stay hidden from the model by default.
-            </figcaption>
+            <figcaption>{{ m.home.agentShotCaption }}</figcaption>
           </figure>
 
           <div class="rows authority__rows">
-            <div>
-              <h3><Terminal :size="18" aria-hidden="true" /> Zero footprint on remote servers</h3>
-              <p>
-                The agent runs locally inside Asura and works over plain SSH. It sends real
-                keystrokes — so it can handle interactive prompts, <code>vim</code>, and TUIs — and
-                inspects private web pages through your SSH-routed browser.
-              </p>
-            </div>
-            <div>
-              <h3><ShieldCheck :size="18" aria-hidden="true" /> Ask before changing state</h3>
-              <p>
-                Commands, file edits, SQL writes, and Kubernetes changes wait for your approval in
-                Ask mode. Kubernetes and desktop actions start turned off. Press any key in a
-                terminal to take back input control instantly.
-              </p>
-            </div>
-            <div>
-              <h3><KeyRound :size="18" aria-hidden="true" /> Your keys, your model, or off</h3>
-              <p>
-                The agent uses session handles to work with your saved connections. Bring Anthropic, OpenAI, Ollama, OpenRouter, or GitHub Copilot, connect
-                external agents over localhost MCP, or leave AI turned off.
-              </p>
+            <div v-for="(row, index) in agentRows" :key="index">
+              <h3><component :is="row.icon" :size="18" aria-hidden="true" /> {{ row.title }}</h3>
+              <p><RichText :text="row.body" /></p>
             </div>
             <div class="authority__cta">
-              <NuxtLink class="more" to="/ai">
-                How permissions, secrets, and MCP work <ArrowRight :size="17" aria-hidden="true" />
+              <NuxtLink class="more" :to="localePath('/ai')">
+                {{ m.home.agentMore }} <ArrowRight :size="17" aria-hidden="true" />
               </NuxtLink>
             </div>
           </div>
@@ -319,37 +238,23 @@ const faqs = [
     <section id="security" class="section section--alt" aria-labelledby="security-title">
       <div class="wrap split-feature security">
         <div>
-          <h2 id="security-title" class="section-title">Security beyond<br /><em>the SSH tunnel.</em></h2>
-          <p class="section-lede">
-            SSH encrypts traffic to your server. Asura also protects what stays on your laptop.
-          </p>
+          <h2 id="security-title" class="section-title">{{ m.home.securityTitle }}<br /><em>{{ m.home.securityEmphasis }}</em></h2>
+          <p class="section-lede">{{ m.home.securityLede }}</p>
           <ul class="feature-points">
-            <li>
-              <strong>Encryption at rest.</strong> New profiles encrypt connection settings,
-              cached file previews, and saved browser sessions by default.
-            </li>
-            <li>
-              <strong>Credentials in a vault.</strong> Asura keeps passwords and keys out of
-              connection settings and logs access to each saved secret.
-            </li>
-            <li>
-              <strong>Lock when you step away.</strong> Set a startup PIN to protect the encryption
-              keys and choose how long Asura can sit idle before it locks.
+            <li v-for="(point, index) in m.home.securityPoints" :key="index">
+              <strong>{{ point.lead }}</strong> {{ point.body }}
             </li>
           </ul>
-          <NuxtLink class="more" to="/security">
-            How Asura protects your data <ArrowRight :size="17" aria-hidden="true" />
+          <NuxtLink class="more" :to="localePath('/security')">
+            {{ m.home.securityMore }} <ArrowRight :size="17" aria-hidden="true" />
           </NuxtLink>
         </div>
         <div>
           <Screenshot
             file="settings-secrets.webp"
-            alt="Asura Security &amp; Secrets settings with app encryption on and a five-minute idle lock"
+            :alt="m.home.securityShotAlt"
           />
-          <p class="split-feature__caption">
-            Session history is off by default. Turn it on to remember names and locations.
-            Commands, terminal output, and credentials stay out of that history.
-          </p>
+          <p class="split-feature__caption">{{ m.home.securityShotCaption }}</p>
         </div>
       </div>
     </section>
@@ -357,7 +262,7 @@ const faqs = [
     <UseCaseList />
     <DownloadSection />
 
-    <FaqList :faqs="faqs" title="Common questions" />
+    <FaqList :faqs="faqs" :title="m.home.faqTitle" />
   </main>
 </template>
 

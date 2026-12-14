@@ -2,6 +2,7 @@
 import { X, ZoomIn, ZoomOut } from '@lucide/vue'
 
 const props = defineProps<{ file: string; alt: string; priority?: boolean }>()
+const { m, fmt } = useI18n()
 const base = useRuntimeConfig().app.baseURL
 const src = computed(() => `${base}shots/${props.file}`)
 const trigger = useTemplateRef('trigger')
@@ -42,7 +43,7 @@ async function toggleZoom(event?: MouseEvent) {
       type="button"
       class="trigger window-frame"
       aria-haspopup="dialog"
-      :aria-label="`Enlarge screenshot of ${alt}`"
+      :aria-label="fmt(m.screenshot.enlargeAria, { alt })"
       @click="openPreview"
     >
       <Transition name="shotswap" mode="out-in">
@@ -54,15 +55,15 @@ async function toggleZoom(event?: MouseEvent) {
       v-if="visible"
       ref="dialog"
       class="preview"
-      aria-label="Screenshot preview"
+      :aria-label="m.screenshot.previewAria"
       @click.self="dialog?.close()"
       @close="closePreview"
     >
       <div class="controls">
-        <button type="button" :aria-label="zoomed ? 'Zoom out' : 'Zoom in'" @click="toggleZoom()">
+        <button type="button" :aria-label="zoomed ? m.screenshot.zoomOutAria : m.screenshot.zoomInAria" @click="toggleZoom()">
           <component :is="zoomed ? ZoomOut : ZoomIn" :size="20" />
         </button>
-        <button type="button" aria-label="Close preview" autofocus @click="dialog?.close()">
+        <button type="button" :aria-label="m.screenshot.closePreviewAria" autofocus @click="dialog?.close()">
           <X :size="22" />
         </button>
       </div>

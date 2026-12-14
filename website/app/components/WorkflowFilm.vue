@@ -5,6 +5,8 @@ import {
   Pause, Play, Plus, RefreshCw, RotateCcw, Search, Settings, Shield, SquareTerminal, X,
 } from '@lucide/vue'
 
+const { m, fmt } = useI18n()
+
 const duration = 22000
 const stage = ref<HTMLElement>()
 const { time, paused, reduced, finished, toggle, sceneOpacity } = useFilm(stage, duration)
@@ -48,15 +50,16 @@ const posting = computed(() =>
 )
 const refreshed = computed(() => time.value >= query + 300)
 const caption = computed(() => {
-  if (time.value < openHost) return 'Deploy v42 from the remote dev server.'
-  if (time.value < attempt + 450) return 'Switch SSH hosts and test the booking on staging.'
-  if (time.value < openCluster) return 'Booking failed. The API returned a 500.'
-  if (time.value < ask + 2200) return 'Ask the AI agent to investigate in Kubernetes.'
-  if (time.value < approve) return 'Review the pending migration for staging.'
-  if (time.value < backToApp) return 'Run migration 042 in the staging pod. Keep v42 live.'
-  if (time.value < query - 700) return 'Retry the same booking on staging.'
-  if (!refreshed.value) return 'Check the booking and its zone in PostgreSQL.'
-  return 'PostgreSQL confirms booking #1042 with zone_id 7.'
+  const c = m.value.workflowFilm.captions
+  if (time.value < openHost) return c[0]
+  if (time.value < attempt + 450) return c[1]
+  if (time.value < openCluster) return c[2]
+  if (time.value < ask + 2200) return c[3]
+  if (time.value < approve) return c[4]
+  if (time.value < backToApp) return c[5]
+  if (time.value < query - 700) return c[6]
+  if (!refreshed.value) return c[7]
+  return c[8]
 })
 
 const command = './deploy staging --follow'
@@ -155,7 +158,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div class="film" role="group" aria-label="Animated example of a full-stack deployment">
+  <div class="film" role="group" :aria-label="m.workflowFilm.groupAria">
     <div ref="stage" class="stage" :style="{ opacity: sceneOpacity }" aria-hidden="true">
       <div class="chrome">
         <div class="traffic"><i /><i /><i /></div>
@@ -169,7 +172,7 @@ onBeforeUnmount(() => {
           <Bot :style="{ color: activity ? '#eee' : undefined }" />
           <Bot v-if="activity" class="pulse" :style="{ opacity: activity.icon }" />
           <i v-if="waiting" class="decision" />
-          <span v-if="agentHover" class="tooltip">AI Agent</span>
+          <span v-if="agentHover" class="tooltip">{{ m.workflowFilm.aiAgentTooltip }}</span>
         </span>
         <Columns2 /><Search />
       </div>
@@ -224,27 +227,27 @@ onBeforeUnmount(() => {
           </div>
         </div>
         <div class="store">
-          <div class="brand"><Bike /> Relay <span class="spacer" /><span>{{ staging ? 'Staging' : 'Development' }}</span></div>
+          <div class="brand"><Bike /> Relay <span class="spacer" /><span>{{ staging ? m.workflowFilm.staging : m.workflowFilm.development }}</span></div>
           <DeliveryMap
             :route="1 - progress(switchHost, 180) + progress(switchHost + 210, 680)"
             :arrival="progress(book + 500, 2300)"
           />
           <div class="order" :class="{ failure: failed }">
             <div class="summary">
-              <strong>{{ booked ? 'Booking #1042' : 'Bike courier' }}</strong>
+              <strong>{{ booked ? m.workflowFilm.bookingNumber : m.workflowFilm.bikeCourier }}</strong>
               <span class="spacer" />$14.00
             </div>
-            <div v-if="failed" class="route warning"><CircleAlert /> Booking failed. Please try again.</div>
+            <div v-if="failed" class="route warning"><CircleAlert /> {{ m.workflowFilm.bookingFailed }}</div>
             <div v-else class="route"><Package /> West End <ArrowRight /> Old Town</div>
             <div ref="submit" class="submit" :class="{ booked, pressed: posting }">
-              <template v-if="booked"><CircleCheck /> Courier booked</template>
-              <template v-else-if="posting">Booking…</template>
-              <template v-else-if="failed"><RefreshCw /> Try again</template>
-              <template v-else>Book courier <ArrowRight /></template>
+              <template v-if="booked"><CircleCheck /> {{ m.workflowFilm.courierBooked }}</template>
+              <template v-else-if="posting">{{ m.workflowFilm.bookingProgress }}</template>
+              <template v-else-if="failed"><RefreshCw /> {{ m.workflowFilm.tryAgain }}</template>
+              <template v-else>{{ m.workflowFilm.bookCourier }} <ArrowRight /></template>
             </div>
           </div>
         </div>
-        <div class="status"><span>{{ staging ? 'SSH · staging-web' : 'SSH · remote-dev-server' }}</span><span class="spacer" />{{ staging && time < switchHost + 550 ? 'Loading…' : 'Ready' }}</div>
+        <div class="status"><span>{{ staging ? 'SSH · staging-web' : 'SSH · remote-dev-server' }}</span><span class="spacer" />{{ staging && time < switchHost + 550 ? m.workflowFilm.loading : m.workflowFilm.ready }}</div>
       </section>
       <RolloutPanel
         ref="rollout"
@@ -261,7 +264,7 @@ onBeforeUnmount(() => {
       </svg>
     </div>
     <div class="controls">
-      <button type="button" :aria-label="finished ? 'Replay animation' : paused ? 'Play animation' : 'Pause animation'" @click="toggle">
+      <button type="button" :aria-label="finished ? m.workflowFilm.replayAria : paused ? m.workflowFilm.playAria : m.workflowFilm.pauseAria" @click="toggle">
         <component :is="finished ? RotateCcw : paused ? Play : Pause" :size="16" :fill="finished ? 'none' : 'currentColor'" />
       </button>
       <span class="caption" aria-hidden="true">{{ caption }}</span>
@@ -272,13 +275,13 @@ onBeforeUnmount(() => {
         :max="duration"
         step="100"
         :style="{ backgroundSize: `${time / duration * 100}% 3px, 100% 3px` }"
-        aria-label="Animation position"
-        :aria-valuetext="`${Number(stamp)} of ${duration / 1000} seconds`"
+        :aria-label="m.workflowFilm.positionAria"
+        :aria-valuetext="fmt(m.workflowFilm.positionValueText, { current: Number(stamp), total: duration / 1000 })"
         @input="paused = true"
       />
       <span class="counter">0:{{ stamp }} / 0:{{ duration / 1000 }}</span>
     </div>
-    <p class="description">A developer deploys v42 from remote-dev-server over Tailnet. Booking a courier on staging fails. The developer switches to Kubernetes and opens the AI agent from the toolbar. The agent finds a missing database column in the logs. The developer approves the pending migration in the staging pod terminal. The app stays on v42. The retry succeeds. PostgreSQL shows booking 1042 with zone_id 7.</p>
+    <p class="description">{{ m.workflowFilm.description }}</p>
   </div>
 </template>
 

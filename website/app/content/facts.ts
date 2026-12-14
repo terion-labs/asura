@@ -17,37 +17,59 @@ export type BuildId =
   | `linux-${LinuxCpu}-appimage`
   | `linux-${LinuxCpu}-tar`
 export type BuildOs = 'macOS' | 'Linux'
+export type BuildArchKey = 'apple-silicon' | 'x64' | 'arm64'
+export type BuildFitsKey = 'macos' | 'debian' | 'fedora' | 'appimage' | 'tar'
 
 export interface Build {
   id: BuildId
   os: BuildOs
   /** The CPU the download is built for, as the button prints it. */
   arch: string
+  archKey: BuildArchKey
   file: '.zip' | '.deb' | '.rpm' | '.AppImage' | '.tar.gz'
   /** Which systems the download installs on, as the menu prints it. */
   fits: string
+  fitsKey: BuildFitsKey
   url: string
   checksumUrl: string
 }
 
-function build(id: BuildId, os: BuildOs, arch: string, file: Build['file'], fits: string, asset: string, publishedUrl?: string): Build {
+function build(
+  id: BuildId,
+  os: BuildOs,
+  arch: string,
+  archKey: BuildArchKey,
+  file: Build['file'],
+  fits: string,
+  fitsKey: BuildFitsKey,
+  asset: string,
+  publishedUrl?: string,
+): Build {
   const url = publishedUrl || `${releasesUrl}/download/${asset}`
-  return { id, os, arch, file, fits, url, checksumUrl: `${url}.sha256` }
+  return { id, os, arch, archKey, file, fits, fitsKey, url, checksumUrl: `${url}.sha256` }
 }
 
 function linux(cpu: LinuxCpu): Build[] {
   return [
-    build(`linux-${cpu}-deb`, 'Linux', cpu, '.deb', 'Debian, Ubuntu', `Asura-linux-${cpu}.deb`),
-    build(`linux-${cpu}-rpm`, 'Linux', cpu, '.rpm', 'Fedora, RHEL', `Asura-linux-${cpu}.rpm`),
-    build(`linux-${cpu}-appimage`, 'Linux', cpu, '.AppImage', 'Updates in-app',
+    build(`linux-${cpu}-deb`, 'Linux', cpu, cpu, '.deb', 'Debian, Ubuntu', 'debian', `Asura-linux-${cpu}.deb`),
+    build(`linux-${cpu}-rpm`, 'Linux', cpu, cpu, '.rpm', 'Fedora, RHEL', 'fedora', `Asura-linux-${cpu}.rpm`),
+    build(
+      `linux-${cpu}-appimage`,
+      'Linux',
+      cpu,
+      cpu,
+      '.AppImage',
+      'Updates in-app',
+      'appimage',
       `Asura-${cpu === 'x64' ? 'x86_64' : 'aarch64'}.AppImage`,
-      cpu === 'x64' ? import.meta.env.VITE_APPIMAGE_X64_URL : import.meta.env.VITE_APPIMAGE_ARM64_URL),
-    build(`linux-${cpu}-tar`, 'Linux', cpu, '.tar.gz', 'any distribution', `Asura-linux-${cpu}.tar.gz`),
+      cpu === 'x64' ? import.meta.env.VITE_APPIMAGE_X64_URL : import.meta.env.VITE_APPIMAGE_ARM64_URL,
+    ),
+    build(`linux-${cpu}-tar`, 'Linux', cpu, cpu, '.tar.gz', 'Any distribution', 'tar', `Asura-linux-${cpu}.tar.gz`),
   ]
 }
 
 export const builds: readonly Build[] = [
-  build('macos-arm64', 'macOS', 'Apple silicon', '.zip', 'macOS 13 or later', 'Asura-macOS-arm64.zip'),
+  build('macos-arm64', 'macOS', 'Apple silicon', 'apple-silicon', '.zip', 'macOS 13 or later', 'macos', 'Asura-macOS-arm64.zip'),
   ...linux('x64'),
   ...linux('arm64'),
 ]
@@ -56,7 +78,7 @@ export const builds: readonly Build[] = [
 export const defaultBuild = builds[0]!
 
 // src/Asura.Core/AiProviderCatalog.cs. Only runtime-supported providers.
-export const providers = [
+export const baseProviders = [
   'Anthropic',
   'OpenAI',
   'xAI',
@@ -65,8 +87,9 @@ export const providers = [
   'OpenRouter',
   'GitHub Copilot',
   'Ollama',
-  'Any OpenAI-compatible endpoint',
-]
+] as const
+
+export const providers = [...baseProviders, 'Any OpenAI-compatible endpoint']
 
 // Catalog entries with isRuntimeSupported: false.
 export const providersComingSoon = ['Google', 'Amazon Bedrock']
@@ -87,13 +110,18 @@ export const databases = [
 ]
 
 // src/Asura.Core/FileProviderKind.cs
-export const fileProviders = ['local disk', 'SFTP', 'FTP', 'S3', 'WebDAV', 'SMB']
+export const baseFileProviders = ['SFTP', 'FTP', 'S3', 'WebDAV', 'SMB'] as const
+export const fileProviders = ['local disk', ...baseFileProviders]
 
 // src/Asura.Core/NetworkConnectionKind.cs and NetworkProxyProtocol.cs
-export const networkRoutes = [
+export const baseNetworkRoutes = [
   'WireGuard',
   'OpenVPN',
   'Cisco AnyConnect',
+] as const
+
+export const networkRoutes = [
+  ...baseNetworkRoutes,
   'Tailscale exit node',
   'SOCKS5, HTTP, or HTTPS proxy',
 ]

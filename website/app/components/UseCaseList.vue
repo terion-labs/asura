@@ -1,24 +1,26 @@
 <script setup lang="ts">
 import { ArrowUpRight } from '@lucide/vue'
-import { useCases } from '~/content/use-cases'
+import { useLocalizedUseCases } from '~/content/use-cases'
 
 defineProps<{ exclude?: string }>()
+
+const { m, localePath } = useI18n()
+const { useCases } = useLocalizedUseCases()
 </script>
 
 <template>
   <section id="use-cases" class="section">
     <div class="wrap">
-      <h2 class="section-title">{{ exclude ? 'Explore other use cases.' : 'Real-world setups you can switch to today.' }}</h2>
+      <h2 class="section-title">{{ exclude ? m.useCaseList.titleOthers : m.useCaseList.titleDefault }}</h2>
       <p v-if="!exclude" class="section-lede">
-        Whether you manage Linux servers over SSH, run Kubernetes clusters, juggle client VPNs, or
-        build full-stack apps locally — see how Asura fits your day-to-day work.
+        {{ m.useCaseList.lede }}
       </p>
 
       <div class="uc-grid">
         <NuxtLink
           v-for="uc in useCases.filter(item => item.slug !== exclude)"
           :key="uc.slug"
-          :to="`/for/${uc.slug}`"
+          :to="localePath(`/for/${uc.slug}`)"
           class="uc-card"
         >
           <ArrowUpRight :size="18" aria-hidden="true" />

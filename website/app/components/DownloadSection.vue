@@ -4,6 +4,8 @@ import { builds, linuxInstallUrl, releasesUrl, repoUrl } from '~/content/facts'
 
 defineProps<{ standalone?: boolean }>()
 
+const { m, buildFits } = useI18n()
+
 const cpu = ref<'x64' | 'arm64'>('x64')
 const { current } = useDetectedBuild()
 watch(current, build => {
@@ -16,32 +18,34 @@ const linux = computed(() => builds.filter(build => build.arch === cpu.value))
   <section id="download" class="section" :class="standalone ? 'section--flush' : 'section--alt'">
     <div class="wrap">
       <AsuraLogo v-if="!standalone" class="mark" />
-      <h2 class="section-title">{{ standalone ? 'All downloads' : 'Download Asura' }}</h2>
-      <p v-if="!standalone" class="section-lede">Free and open source (AGPL-3.0-only). Early alpha for macOS and Linux. Windows is on the way.</p>
+      <h2 class="section-title">{{ standalone ? m.downloadSection.titleStandalone : m.downloadSection.titleEmbedded }}</h2>
+      <p v-if="!standalone" class="section-lede">{{ m.downloadSection.lede }}</p>
       <div class="options chapter">
         <div>
           <h3>macOS</h3>
-          <p>Apple silicon · macOS 13 or later</p>
+          <p>{{ m.downloadSection.macosSubtitle }}</p>
           <div class="files">
-            <a class="btn btn--primary" :href="builds[0]!.url">Download .zip <ArrowUpRight :size="16" /></a>
+            <a class="btn btn--primary" :href="builds[0]!.url">{{ m.downloadSection.downloadZip }} <ArrowUpRight :size="16" /></a>
           </div>
-          <p>Signed and notarized. Updates in the app.</p>
+          <p>{{ m.downloadSection.macosNote }}</p>
         </div>
         <div>
           <div class="row">
             <h3>Linux</h3>
-            <div role="group" aria-label="Processor architecture">
+            <div role="group" :aria-label="m.downloadSection.archAria">
               <button v-for="arch in (['x64', 'arm64'] as const)" :key="arch" :aria-pressed="cpu === arch" @click="cpu = arch">{{ arch }}</button>
             </div>
           </div>
-          <p>Unsigned builds · X11 or XWayland</p>
+          <p>{{ m.downloadSection.linuxSubtitle }}</p>
           <div class="files">
-            <a v-for="build in linux" :key="build.id" class="btn" :href="build.url" :title="build.fits">{{ build.file }}</a>
+            <a v-for="build in linux" :key="build.id" class="btn" :href="build.url" :title="buildFits(build.fitsKey)">{{ build.file }}</a>
           </div>
-          <p>Only the AppImage updates in the app. <a :href="linuxInstallUrl">Install guide</a></p>
+          <p><RichText :text="m.downloadSection.linuxNote" :links="{ linuxInstall: linuxInstallUrl }" /></p>
         </div>
       </div>
-      <p class="release"><a :href="releasesUrl">Release notes and SHA-256 checksums</a> · <a :href="`${repoUrl}#build-from-source`">Build from source</a></p>
+      <p class="release">
+        <a :href="releasesUrl">{{ m.downloadSection.releaseNotes }}</a> · <a :href="`${repoUrl}#build-from-source`">{{ m.downloadSection.buildFromSource }}</a>
+      </p>
     </div>
   </section>
 </template>

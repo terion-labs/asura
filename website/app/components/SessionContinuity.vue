@@ -1,15 +1,17 @@
 <script setup lang="ts">
 import { Laptop, Pause, Play, RotateCcw, Server, SquareTerminal, Wifi, WifiOff } from '@lucide/vue'
 
+const { m } = useI18n()
+
 const stage = ref<HTMLElement>()
 const { time, paused, finished, toggle, sceneOpacity } = useFilm(stage, 8000)
 const offline = computed(() => time.value >= 2200 && time.value < 5200)
 const attached = computed(() => time.value >= 5200)
 const built = computed(() => time.value >= 4400)
 const caption = computed(() => {
-  if (attached.value) return 'Asura reattaches and restores the output you missed.'
-  if (offline.value) return 'Wi-Fi drops. The build keeps running on the server.'
-  return 'Start a build over SSH with session continuity enabled.'
+  if (attached.value) return m.value.sessionContinuity.captionAttached
+  if (offline.value) return m.value.sessionContinuity.captionOffline
+  return m.value.sessionContinuity.captionStart
 })
 </script>
 
@@ -17,14 +19,14 @@ const caption = computed(() => {
   <figure ref="stage" class="continuity">
     <div class="example" aria-hidden="true">
       <div class="link" :class="{ offline }">
-        <span><Laptop /> Laptop</span>
+        <span><Laptop /> {{ m.sessionContinuity.laptop }}</span>
         <i /><component :is="offline ? WifiOff : Wifi" /><i />
-        <span><Server /> Server</span>
+        <span><Server /> {{ m.sessionContinuity.server }}</span>
       </div>
       <div class="machine">
         <div class="shell-title">
           <SquareTerminal :size="16" /> remote-dev-server
-          <span :class="{ warning: offline }">{{ offline ? 'Reconnecting…' : attached ? 'Reattached' : 'Connected' }}</span>
+          <span :class="{ warning: offline }">{{ offline ? m.sessionContinuity.reconnecting : attached ? m.sessionContinuity.reattached : m.sessionContinuity.connected }}</span>
         </div>
         <div class="output" :style="{ opacity: sceneOpacity }">
           <div class="path">~/relay <span>main</span></div>
@@ -39,18 +41,18 @@ const caption = computed(() => {
         <div class="session">tmux · asura-relay <span>SSH</span></div>
       </div>
       <div class="job">
-        <span>Remote build</span>
+        <span>{{ m.sessionContinuity.remoteBuild }}</span>
         <div class="track"><i :style="{ transform: `translateX(${Math.min(time / 4400, 1) * 100 - 100}%)` }" /></div>
-        <strong>{{ built ? 'Complete' : 'Running' }}</strong>
+        <strong>{{ built ? m.sessionContinuity.complete : m.sessionContinuity.running }}</strong>
       </div>
     </div>
     <figcaption>
-      <button type="button" :aria-label="finished ? 'Replay SSH reconnect' : paused ? 'Play SSH reconnect' : 'Pause SSH reconnect'" @click="toggle">
+      <button type="button" :aria-label="finished ? m.sessionContinuity.replayAria : paused ? m.sessionContinuity.playAria : m.sessionContinuity.pauseAria" @click="toggle">
         <component :is="finished ? RotateCcw : paused ? Play : Pause" :size="16" />
       </button>
       <span>{{ caption }}</span>
     </figcaption>
-    <span class="description">A build runs on the server in tmux while the laptop loses Wi-Fi. Asura reconnects to the same shell and displays the completed build.</span>
+    <span class="description">{{ m.sessionContinuity.description }}</span>
   </figure>
 </template>
 

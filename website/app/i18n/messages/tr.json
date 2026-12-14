@@ -1,0 +1,1066 @@
+{
+  "common": {
+    "brandHomeAria": "Asura ana sayfa",
+    "navigationAria": "Gezinme",
+    "mainNavAria": "Ana gezinme",
+    "darkModeAria": "Karanlık mod",
+    "switchToLight": "Açık moda geç",
+    "switchToDark": "Karanlık moda geç",
+    "githubAria": "GitHub'da Asura",
+    "languageAria": "Dil",
+    "languageMenuAria": "Dil seç",
+    "faqDefaultTitle": "SSS",
+    "useCaseNotFound": "Kullanım senaryosu bulunamadı"
+  },
+  "header": {
+    "workspace": "Çalışma alanı",
+    "ai": "Yapay Zeka ve Güvenlik",
+    "security": "Güvenlik",
+    "useCases": "Kullanım Senaryoları",
+    "getStarted": "Başlarken",
+    "github": "GitHub",
+    "download": "İndir"
+  },
+  "footer": {
+    "tagline": "Terminaller, sunucular ve geliştirici araçları için yerel masaüstü çalışma alanı.",
+    "useCasesHeading": "Kullanım Senaryoları",
+    "productHeading": "Ürün",
+    "projectHeading": "Proje",
+    "workspacePanels": "Çalışma Alanı ve Paneller",
+    "sessionContinuity": "Oturum Sürekliliği",
+    "vpnsIsolation": "VPN'ler ve VM Yalıtımı",
+    "aiSafety": "Yapay Zeka ve Güvenlik",
+    "security": "Güvenlik",
+    "download": "İndir",
+    "sourceOnGithub": "GitHub'da Kaynak Kod",
+    "releases": "Sürümler",
+    "issues": "Sorunlar",
+    "license": "AGPL-3.0-only",
+    "copyright": "© {year} Terion Labs",
+    "builtWith": ".NET 10, Avalonia, libghostty-vt ve Chromium ile yerel olarak geliştirildi."
+  },
+  "facts": {
+    "archAppleSilicon": "Apple silicon",
+    "fitsMacos": "macOS 13 veya üzeri",
+    "fitsDebian": "Debian, Ubuntu",
+    "fitsFedora": "Fedora, RHEL",
+    "fitsAppImage": "Uygulama içi güncelleme",
+    "fitsTar": "Herhangi bir dağıtım",
+    "providerOpenAiCompatible": "Herhangi bir OpenAI uyumlu uç nokta",
+    "fileProviderLocalDisk": "yerel disk",
+    "networkRouteTailscale": "Tailscale çıkış düğümü",
+    "networkRouteProxy": "SOCKS5, HTTP veya HTTPS proxy",
+    "platformShipped": "Apple silicon üzerinde macOS 13 veya üzeri",
+    "platformLinux": "x64 ve arm64 üzerinde Linux, X11 veya XWayland ile",
+    "platformUpcoming": "Windows sürümü yolda"
+  },
+  "downloadButton": {
+    "downloadForOs": "{os} için indir",
+    "download": "İndir",
+    "otherDownloadsAria": "Diğer indirmeler",
+    "downloadsMenuAria": "İndirmeler",
+    "upcomingNote": "{upcoming}."
+  },
+  "downloadSection": {
+    "titleStandalone": "Tüm indirmeler",
+    "titleEmbedded": "Asura'yı İndir",
+    "lede": "Ücretsiz ve açık kaynaklı (AGPL-3.0-only). macOS ve Linux için erken alfa. Windows yolda.",
+    "macosSubtitle": "Apple silicon · macOS 13 veya üzeri",
+    "downloadZip": ".zip indir",
+    "macosNote": "İmzalı ve noter onaylı. Uygulama içinden güncellenir.",
+    "archAria": "İşlemci mimarisi",
+    "linuxSubtitle": "İmzasız derlemeler · X11 veya XWayland",
+    "linuxNote": "Uygulama içinde yalnızca AppImage güncellenir. [Kurulum kılavuzu](linuxInstall)",
+    "releaseNotes": "Sürüm notları ve SHA-256 sağlama toplamları",
+    "buildFromSource": "Kaynaktan derle"
+  },
+  "screenshot": {
+    "enlargeAria": "{alt} ekran görüntüsünü büyüt",
+    "previewAria": "Ekran görüntüsü önizlemesi",
+    "zoomOutAria": "Uzaklaştır",
+    "zoomInAria": "Yakınlaştır",
+    "closePreviewAria": "Önizlemeyi kapat"
+  },
+  "useCaseList": {
+    "titleOthers": "Diğer kullanım senaryolarını keşfedin.",
+    "titleDefault": "Bugün geçebileceğiniz gerçek dünya kurulumları.",
+    "lede": "İster SSH üzerinden Linux sunucuları yönetin, ister Kubernetes kümeleri çalıştırın, ister birden fazla müşteri VPN'ini idare edin veya yerelde full-stack uygulamalar geliştirin — Asura'nın günlük iş akışınıza nasıl uyduğunu görün."
+  },
+  "sessionContinuity": {
+    "laptop": "Dizüstü",
+    "server": "Sunucu",
+    "reconnecting": "Yeniden bağlanıyor…",
+    "reattached": "Yeniden bağlandı",
+    "connected": "Bağlı",
+    "remoteBuild": "Uzak derleme",
+    "complete": "Tamamlandı",
+    "running": "Çalışıyor",
+    "captionAttached": "Asura yeniden bağlanır ve kaçırdığınız çıktıyı geri yükler.",
+    "captionOffline": "Wi-Fi kesilir. Derleme sunucuda çalışmaya devam eder.",
+    "captionStart": "Oturum sürekliliği açıkken SSH üzerinden bir derleme başlatın.",
+    "replayAria": "SSH yeniden bağlantısını tekrar oynat",
+    "playAria": "SSH yeniden bağlantısını oynat",
+    "pauseAria": "SSH yeniden bağlantısını duraklat",
+    "description": "Dizüstü bilgisayarın Wi-Fi bağlantısı kesilirken sunucuda tmux içinde bir derleme çalışır. Asura aynı kabuğa yeniden bağlanır ve tamamlanan derlemeyi gösterir."
+  },
+  "workflowFilm": {
+    "groupAria": "Full-stack dağıtımın animasyonlu örneği",
+    "showcaseAria": "Asura masaüstü uygulaması önizlemesi",
+    "aiAgentTooltip": "Yapay Zeka Ajanı",
+    "staging": "Hazırlık",
+    "development": "Geliştirme",
+    "bikeCourier": "Bisikletli kurye",
+    "bookingNumber": "Rezervasyon #1042",
+    "bookingFailed": "Rezervasyon başarısız oldu. Lütfen tekrar deneyin.",
+    "courierBooked": "Kurye çağrıldı",
+    "bookingProgress": "Rezervasyon yapılıyor…",
+    "tryAgain": "Tekrar dene",
+    "bookCourier": "Kurye çağır",
+    "loading": "Yükleniyor…",
+    "ready": "Hazır",
+    "eta": "18 dk",
+    "replayAria": "Animasyonu tekrar oynat",
+    "playAria": "Animasyonu oynat",
+    "pauseAria": "Animasyonu duraklat",
+    "positionAria": "Animasyon konumu",
+    "positionValueText": "{total} saniyeden {current}. saniye",
+    "description": "Bir geliştirici Tailnet üzerinden remote-dev-server'dan v42 sürümünü dağıtır. Hazırlık ortamında kurye rezervasyonu başarısız olur. Geliştirici Kubernetes'e geçer ve araç çubuğundan Yapay Zeka Ajanını açar. Ajan günlüklerde eksik bir veritabanı sütunu bulur. Geliştirici hazırlık pod terminalinde bekleyen geçişi onaylar. Uygulama v42 üzerinde kalır. Tekrar deneme başarılı olur. PostgreSQL, zone_id değeri 7 olan 1042 numaralı rezervasyonu gösterir.",
+    "captions": [
+      "Uzak geliştirme sunucusundan v42'yi dağıtın.",
+      "SSH sunucusunu değiştirin ve hazırlık ortamında rezervasyonu test edin.",
+      "Rezervasyon başarısız oldu. API 500 hatası döndürdü.",
+      "Yapay Zeka Ajanından Kubernetes içinde inceleme yapmasını isteyin.",
+      "Hazırlık ortamı için bekleyen geçişi inceleyin.",
+      "Hazırlık pod'unda 042 geçişini çalıştırın. v42 yayında kalsın.",
+      "Aynı rezervasyonu hazırlık ortamında tekrar deneyin.",
+      "PostgreSQL'de rezervasyonu ve bölgesini kontrol edin.",
+      "PostgreSQL, zone_id 7 ile #1042 rezervasyonunu doğrular."
+    ]
+  },
+  "rolloutPanel": {
+    "staging": "Hazırlık",
+    "cluster": "Küme",
+    "nodes": "Nodes",
+    "namespaces": "Namespaces",
+    "events": "Olaylar",
+    "workloads": "İş yükleri",
+    "pods": "Pods",
+    "deployments": "Deployments",
+    "replicaSets": "Replica Sets",
+    "jobs": "Jobs",
+    "colName": "Ad",
+    "colReady": "Hazır",
+    "colNode": "Düğüm",
+    "colStatus": "Durum",
+    "statusRunning": "Çalışıyor",
+    "tabOverview": "Genel bakış",
+    "tabLogs": "Günlükler",
+    "tabPorts": "Portlar",
+    "tabActions": "Eylemler",
+    "aiAgent": "Yapay Zeka Ajanı",
+    "modeAsk": "Sor",
+    "prompt": "Dağıtım sonrası rezervasyonlar hata veriyor. Hazırlık ortamını düzelt.",
+    "readingLogs": "Pod günlükleri okunuyor…",
+    "checkedLogs": "Günlükler ve geçiş durumu kontrol edildi",
+    "agentSummary": "v42, **zone_id** sütununu bekliyor. 042 geçişi bunu **bookings** tablosuna ekler. Hazırlık ortamında uygulansın mı?",
+    "approvedOnce": "Bir kez onaylandı",
+    "approvalRequired": "Onay gerekiyor",
+    "deny": "Reddet",
+    "approveOnce": "Bir Kez Onayla",
+    "migrationApplied": "042 geçişi uygulandı",
+    "runningMigration": "Geçiş çalıştırılıyor…",
+    "composerPlaceholder": "Asura'ya sor…"
+  },
+  "panelTour": {
+    "groupAria": "Paneller",
+    "panels": {
+      "terminal": {
+        "label": "Terminal",
+        "alt": "Izgara düzeninde dört terminal paneli: iki SSH sunucusu, bir yerel kabuk ve bir Docker konteyneri",
+        "text": "Doğrudan Avalonia içinde işlenen, Ghostty (libghostty-vt) destekli yerel terminaller. Kitty grafikleri, tıklanabilir bağlantılar, anlamsal istem atlamaları ve SSH üzerinden tmux ya da GNU Screen yeniden bağlantıları desteklenir."
+      },
+      "browser": {
+        "label": "Tarayıcı",
+        "alt": "SSH üzerinden production-api sunucusuna yönlendirilmiş ve localhost:3000 açan gömülü Chromium tarayıcı paneli",
+        "text": "DevTools ve WebAuthn içeren gömülü Chromium. Sunucu seçicide bir SSH bağlantısı seçin ve uzak localhost portlarını veya iç ana bilgisayar adlarını doğrudan tünel üzerinden açın. Tarayıcı çerezleri her çalışma alanında yalıtılmış kalır."
+      },
+      "database": {
+        "label": "Veritabanı",
+        "alt": "PostgreSQL tablo ızgarası, satır içi düzenleyici ve SQL çubuğunu gösteren Veritabanı paneli",
+        "text": "PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, ClickHouse, DuckDB, Oracle, Firebird, CockroachDB ve Amazon Redshift. Tabloları gezin, satırları yerinde düzenleyin ve yerel olarak ya da SSH tünelleriniz üzerinden şema duyarlı SQL çalıştırın."
+      },
+      "redis": {
+        "label": "Redis",
+        "alt": "Anahtar ağacı ve JSON değer görünümü içeren Redis paneli",
+        "text": "Tür duyarlı görünümler, arama, TTL değerleri ve pub/sub içeren anahtar tarayıcısı. JSON değerleri düz metin değil ağaç olarak gösterilir. Standalone, Sentinel ve Cluster kurulumlarını destekler."
+      },
+      "docker": {
+        "label": "Docker",
+        "alt": "Konteyner günlüklerini canlı akıtan ve arayan Docker paneli",
+        "text": "Yerel daemon veya uzak motor için konteynerler, imajlar, birimler ve ağlar. Linux paneli salt okunurdur. macOS'ta konteynerleri de yönetebilirsiniz. Günlükleri canlı akıtıp arayın veya konteyner ayrıntılarını inceleyin."
+      },
+      "kubernetes": {
+        "label": "Kubernetes",
+        "alt": "Namespaces genelindeki pod'ları CPU ve bellek değerleriyle listeleyen Kubernetes paneli",
+        "text": "kubeconfig dosyanızdaki bağlamlar, ad alanları ve canlı güncellenen iş yükleri. Canlı pod günlükleri, exec terminalleri, tarayıcı veya veritabanı panelinde açılan port yönlendirmeleri, inceleme sonrası uygulanabilen manifestler, Helm sürümleri ve düğüm tahliyeleri."
+      },
+      "git": {
+        "label": "Git",
+        "alt": "Hazırlanmış dosyalar ve fark görünümü içeren Git paneli",
+        "text": "macOS'ta değişiklik parçalarını hazırlayın, commit yazın ve commit grafiğini izleyin. Dallar, stash, rebase, cherry-pick, bisect, blame, çakışmalar, alt modüller ve imzalama. Doğrudan deponuzda çalışın."
+      },
+      "files": {
+        "label": "Dosyalar",
+        "alt": "Uzak bir dizini listeleyen Dosyalar paneli",
+        "text": "Yerel diskler, SFTP, FTP, S3, WebDAV ve SMB için tek dosya paneli. Metin, görsel, PDF, hex ve arşiv önizlemeleri. Aktarımlar arka planda sıraya alınır ve paneller taşındığında kesintiye uğramaz."
+      },
+      "monitor": {
+        "label": "İşlemler",
+        "alt": "Her işlem için CPU ve bellek kullanımını gösteren İşlemler paneli",
+        "text": "CPU, bellek ve PID bilgilerini gösteren, sıralanabilir ve aranabilir canlı işlem listesi. Uzak bir sunucuya yönlendirdiğinizde düz SSH üzerinden izler. Sunucuda hiçbir ajan gerekmez."
+      },
+      "stats": {
+        "label": "İstatistikler",
+        "alt": "CPU, işlem belleği ve ağ trafiğini grafiklerle gösteren İstatistikler paneli",
+        "text": "Seçtiğiniz yerel veya uzak makine için CPU, işlem belleği ve ağ alım/gönderim grafikleri. Bunun için sunucuya hiçbir şey kurulmaz."
+      }
+    }
+  },
+  "home": {
+    "metaTitle": "Terminaller, sunucular ve geliştirici araçları tek yerel uygulamada",
+    "metaDescription": "Ghostty terminalleri, SSH üzerinden yönlendirilen tarayıcı, otomatik tmux/Screen sürekliliği, SQL ve Redis istemcileri, Docker, Kubernetes, çalışma alanı bazlı VPN'ler ve isteğe bağlı Yapay Zeka Ajanını birleştiren hızlı, yerel masaüstü çalışma alanı. Sunucularınıza kurulum gerekmez.",
+    "heroHeadline1": "Terminaller, sunucular ve veriler",
+    "heroHeadline2": "tek yerel pencerede.",
+    "heroLede": "Otomatik yeniden bağlanan Ghostty terminalleri, SSH yönlendirmeli tarayıcı, SQL ve Redis istemcileri, Docker, Kubernetes, çalışma alanı bazlı VPN'ler ve isteğe bağlı Yapay Zeka Ajanı — sunucularınıza hiçbir şey kurmadan, tamamen yerel.",
+    "seeAllPanels": "10 panelin tamamını gör",
+    "availOpenSource": "Açık kaynak (AGPL-3.0)",
+    "availEarlyAlpha": "Erken alfa",
+    "availMacos": "macOS",
+    "availAppleSilicon": " (Apple silicon)",
+    "availAndLinux": " ve Linux",
+    "availNoElectron": "Electron yok",
+    "whyTitle": "Altı araç ve kırılgan bir VPN yerine tek uygulama.",
+    "whyLede": "Uzak sunucularla çalışmak genellikle bir terminal, elle port yönlendirmeleri, bir veritabanı arayüzü, bir SFTP istemcisi, bir küme panosu ve sistem geneli bir VPN'i bir araya getirmek demektir. Asura hepsini en baştan birbirine bağlar.",
+    "advantages": [
+      {
+        "title": "Her araç düz SSH üzerinden çalışır",
+        "text": "Asura'daki her panelin bir sunucu seçicisi vardır. Terminal, tarayıcı, veritabanı, Docker, dosyalar veya işlem izleyicisini Yerel konumundan bir SSH bağlantısına çevirin; doğrudan o oturum üzerinden çalışır. Sunucularınıza hiçbir şey kurmanız gerekmez."
+      },
+      {
+        "title": "ssh -L olmadan uzak localhost'a erişin",
+        "text": "Bir geliştirme sunucusu veya iç yönetim paneli uzak makinede localhost:3000 adresini dinliyorsa, Asura'nın yerleşik Chromium panelini o SSH sunucusuna yönlendirip adresi yazın. Trafik ve DNS sunucu tarafında çözülür."
+      },
+      {
+        "title": "Oturumlar uyku, Wi-Fi kesintisi ve yeniden başlatmalara dayanır",
+        "text": "Uzak terminaller sunucuda halihazırda bulunan yönetilen tmux veya GNU Screen oturumları içinde çalışır. Kapağı kapatın, ağ değiştirin veya Asura'yı yeniden başlatın — işleriniz çalışmaya devam eder ve kaydırma geçmişi korunarak otomatik yeniden bağlanır."
+      },
+      {
+        "title": "Her çalışma alanı için ayrı VPN ve VM",
+        "text": "Dizüstünüzün yönlendirme tablosuna dokunmadan aynı anda bir çalışma alanını WireGuard, diğerini Tailscale veya Cisco AnyConnect üzerinden çalıştırın. Ayrıca bir çalışma alanını kendi kalıcı Linux VM'i içinde de çalıştırabilirsiniz."
+      }
+    ],
+    "engineeringStrip": "**.NET 10**, **Avalonia**, **libghostty-vt** ve **Chromium** ile yerel olarak geliştirildi — Electron yok, Node.js yan süreci yok, telemetri yok, [şifreli yerel depolama](security), **AGPL-3.0-only**.",
+    "panelsTitle": "On yerel araç. Tek sunucu seçici.",
+    "panelsLede": "Herhangi bir düzeni sabitleyin, bölün ve tek tıkla yeniden açabileceğiniz bir ekran olarak kaydedin. İstediğiniz paneli yerel makinenize veya bir SSH sunucusuna yönlendirin.",
+    "panelsMore": "Tam yığın ve platform desteği",
+    "continuityTitle": "Kapağı kapatın.",
+    "continuityEmphasis": "Derleme çalışmaya devam etsin.",
+    "continuityLede": "Uzak terminaller sunucunuzdaki `tmux` veya GNU Screen içinde canlı kalır — Wi-Fi kesilsin, ağ değişsin ya da Asura yeniden başlasın, kaydırma geçmişiniz korunarak kaldığınız yerden devam edin.",
+    "continuityPoints": [
+      {
+        "lead": "Otomatik SSH yeniden bağlantıları:",
+        "body": "Yönetilen `asura-*` oturumları diğer tmux veya Screen oturumlarınızdan ayrı tutulur ve sunucuda ikisi de yoksa sorunsuzca düz SSH bağlantısına geçer."
+      },
+      {
+        "lead": "Kayıtlı ekranlar ve oturum kurtarma:",
+        "body": "Terminal, tarayıcı, SQL ve günlüklerden oluşan tam bir düzeni tek tıkla yeniden açın. Kapatılan sekmeler geri açılır ve çökme kurtarma çalışma alanınızı geri getirir."
+      }
+    ],
+    "continuityMore": "SSH ve süreklilik örneklerini gör",
+    "networkingTitle": "İki VPN. Tek dizüstü.",
+    "networkingEmphasis": "Sıfır çakışma.",
+    "networkingLede": "İş, kişisel, hazırlık ve müşteri ortamlarını aynı anda açık tutun — her birinin kendi sekmeleri, şifreli tarayıcı çerezleri ve kullanıcı alanı ağ rotası olsun.",
+    "networkingPoints": [
+      {
+        "lead": "Çalışma alanı bazlı VPN'ler:",
+        "body": "Her çalışma alanına WireGuard, OpenVPN, Cisco AnyConnect, Tailscale çıkış düğümü veya SOCKS5/HTTP proxy atayın. Ana makinenizin yönlendirme tablosu ve diğer uygulamalar etkilenmez."
+      },
+      {
+        "lead": "Yerleşik ağ kesici:",
+        "body": "Tünel koparsa çalışma alanının yönlendirilen trafiği doğrudan bağlantınıza sessizce sızmak yerine durdurulur."
+      },
+      {
+        "lead": "İsteğe bağlı Linux VM yalıtımı:",
+        "body": "macOS'ta bir çalışma alanını kendi kalıcı Linux VM'i içinde çalıştırın. İçeride yalnızca bağladığınız ana makine klasörleri görünür."
+      }
+    ],
+    "networkingMore": "Çoklu müşteri VPN ve VM örneklerini gör",
+    "isolationTabsAria": "Çalışma alanı yalıtım görünümleri",
+    "isolationTabNetwork": "Çalışma alanı bazlı VPN'ler",
+    "isolationTabVm": "Yalıtılmış Linux VM",
+    "isolationShots": {
+      "network": {
+        "alt": "Corporate AnyConnect seçili, ağ kesici açık ve yalnızca çalışma alanına özel VPN rotasına sahip Field çalışma alanının Ağ ayarları",
+        "caption": "Field, Corporate AnyConnect kullanır. Tünel koparsa ağ kesici bu çalışma alanındaki yönlendirilen trafiği engeller."
+      },
+      "vm": {
+        "alt": "Çalışma alanını yalıt anahtarı, ubuntu:24.04 imajı ve açık ana makine klasör bağlamalarını gösteren Asura çalışma alanı düzenleyicisi",
+        "caption": "Yalıtılmış bir çalışma alanı kendi çekirdeğine, dosya sistemine ve ağ ad alanına sahip olur."
+      }
+    },
+    "agentTitle": "Araçlarınızın içinde bir ajan.",
+    "agentEmphasis": "Asla arkanızdan iş çevirmez.",
+    "agentLede": "Yalnızca yerel dosyaları gören editör kenar çubuklarının aksine, Asura'nın uygulama içi ajanı zaten açık olan terminallerinizde, SSH yönlendirmeli tarayıcılarınızda, veritabanlarınızda ve kümelerinizde sıkı izin kapıları altında çalışır.",
+    "agentShotAlt": "Reddet ve Bir Kez Onayla düğmeleriyle bir dağıtımı 2 replikadan 3 replikaya ölçeklendirmeyi öneren Yapay Zeka Ajanının yanında Asura Kubernetes paneli",
+    "agentShotCaption": "Sor modunda gerçek onay kartı: tam hedef ve fark tıklamanızı bekler, gizli bilgiler ise varsayılan olarak modelden gizlenir.",
+    "agentRows": [
+      {
+        "title": "Uzak sunucularda sıfır iz",
+        "body": "Ajan yerelde Asura içinde çalışır ve düz SSH üzerinden iletişim kurar. Gerçek tuş vuruşları gönderir — bu sayede etkileşimli istemleri, `vim` ve TUI uygulamalarını yönetebilir — ve SSH yönlendirmeli tarayıcınız üzerinden özel web sayfalarını inceleyebilir."
+      },
+      {
+        "title": "Durumu değiştirmeden önce sorar",
+        "body": "Komutlar, dosya düzenlemeleri, SQL yazma işlemleri ve Kubernetes değişiklikleri Sor modunda onayınızı bekler. Kubernetes ve masaüstü eylemleri varsayılan olarak Kapalı başlar. Giriş kontrolünü anında geri almak için terminalde herhangi bir tuşa basın."
+      },
+      {
+        "title": "Kendi anahtarınız, kendi modeliniz veya tamamen kapalı",
+        "body": "Ajan kayıtlı bağlantılarınızla oturum tanıtıcıları üzerinden çalışır. Anthropic, OpenAI, Ollama, OpenRouter veya GitHub Copilot bağlayın, localhost MCP üzerinden harici ajanlar kullanın ya da yapay zekayı kapalı bırakın."
+      }
+    ],
+    "agentMore": "İzinler, gizli bilgiler ve MCP nasıl çalışır",
+    "securityTitle": "SSH tünelinin ötesinde",
+    "securityEmphasis": "güvenlik.",
+    "securityLede": "SSH sunucunuza giden trafiği şifreler. Asura dizüstünüzde kalan verileri de korur.",
+    "securityPoints": [
+      {
+        "lead": "Diskte şifreleme.",
+        "body": "Yeni profiller bağlantı ayarlarını, önbelleğe alınmış dosya önizlemelerini ve kayıtlı tarayıcı oturumlarını varsayılan olarak şifreler."
+      },
+      {
+        "lead": "Kimlik bilgileri kasada.",
+        "body": "Asura parolaları ve anahtarları bağlantı ayarlarının dışında tutar ve her kayıtlı gizli bilgiye erişimi günlüğe kaydeder."
+      },
+      {
+        "lead": "Masadan kalktığınızda kilitleyin.",
+        "body": "Şifreleme anahtarlarını korumak için bir başlangıç PIN'i belirleyin ve Asura'nın boşta kaldıktan ne kadar süre sonra kilitleneceğini seçin."
+      }
+    ],
+    "securityMore": "Asura verilerinizi nasıl korur",
+    "securityShotAlt": "Uygulama şifrelemesi açık ve beş dakikalık boşta kilidi etkin Asura Güvenlik ve Gizli Bilgiler ayarları",
+    "securityShotCaption": "Oturum Geçmişi varsayılan olarak kapalıdır. Adları ve konumları hatırlamak için açabilirsiniz. Komutlar, terminal çıktısı ve kimlik bilgileri bu geçmişin dışında kalır.",
+    "faqTitle": "Sık sorulan sorular",
+    "faqs": [
+      {
+        "q": "Sunucularıma herhangi bir şey kurmam gerekiyor mu?",
+        "a": "Hayır. Tüm uzak işlemler standart SSH ve SFTP üzerinden yürür. Oturum sürekliliği sunucuda zaten bulunan tmux veya GNU Screen'i kullanır, işlem ve kaynak izleyicileri düz SSH komutlarıyla okuma yapar ve ajan normal bir PTY kullanır. Ek daemon, yan süreç veya açık port gerekmez."
+      },
+      {
+        "q": "Wi-Fi kesildiğinde oturum sürekliliği nasıl çalışır?",
+        "a": "Bir sunucuda süreklilik etkinleştirildiğinde Asura uzak kabukları sunucudaki yönetilen asura-* tmux veya GNU Screen oturumlarına bağlar. Dizüstünüz uyku moduna geçerse, ağ değiştirirse veya yeniden başlarsa uzak süreç çalışmayı sürdürür ve kaydırma geçmişi korunarak yeniden bağlanır. Ne tmux ne de Screen varsa Asura sorunsuzca düz SSH oturumuna geçer."
+      },
+      {
+        "q": "Ghostty + Chrome + TablePlus + Lens + Claude Code yerine neden Asura kullanayım?",
+        "a": "Bir sunucuya her bağlandığınızda veya müşteri değiştirdiğinizde çalışma ortamınızı sıfırdan kurmak zorunda kalmazsınız. Tek bir SSH bağlantısı terminalinizi, özel tarayıcınızı, veritabanı istemcinizi, dosyalarınızı ve işlem izleyicinizi birlikte besler; kayıtlı ekranlar tüm kurulumu tek tıkla geri açar ve çalışma alanı bazlı VPN'ler müşteri ağlarıyla çerezlerini tamamen ayrı tutar."
+      },
+      {
+        "q": "Asura'yı yapay zeka olmadan kullanabilir miyim?",
+        "a": "Evet. Her panel — terminaller, SSH yönlendirmeli tarayıcı, 11 veritabanı motoru, Redis, Docker, Kubernetes, Git, dosyalar, izleme, oturum sürekliliği ve çalışma alanı bazlı VPN'ler — herhangi bir yapay zeka sağlayıcısı yapılandırmadan eksiksiz çalışır."
+      },
+      {
+        "q": "Şu anda hangi platformlar destekleniyor?",
+        "a": "Asura şu anda {shipped} için imzalı ve noter onaylı derlemeler ile {linux} için imzasız derlemeler (.deb, .rpm, AppImage, .tar.gz) sunan erken alfa aşamasındadır. Linux'ta Docker paneli salt okunurdur; Git paneli ve yalıtılmış çalışma alanları şu an yalnızca macOS'ta bulunur. {upcoming}."
+      }
+    ]
+  },
+  "workspace": {
+    "metaTitle": "Çalışma alanı, paneller, süreklilik ve yalıtım",
+    "metaDescription": "Asura'nın 10 yerel panelini, otomatik tmux/Screen oturum sürekliliğini, kayıtlı çalışma alanı düzenlerini, çalışma alanı bazlı VPN'leri, kalıcı Linux VM yalıtımını, diskte şifrelemeyi ve desteklenen veritabanları ile protokolleri keşfedin.",
+    "heroHeadline": "Her proje için",
+    "heroEmphasis": "tek çalışma alanı.",
+    "heroLede": "Panel düzeninizi, SSH oturumlarınızı, tarayıcı profilinizi ve ağ rotanızı birlikte kaydedin. Projeler arasında geçiş yaptığınızda hepsini yeniden açın.",
+    "heroCta": "10 panelin tamamını keşfet",
+    "topicsAria": "Çalışma alanı konuları",
+    "topics": {
+      "panels": "Yerel paneller",
+      "continuity": "Süreklilik",
+      "isolation": "Yalıtım",
+      "security": "Yerel veriler",
+      "stack": "Uyumluluk"
+    },
+    "panelsTitle": "Tek pencerede on yerel araç.",
+    "panelsLede": "İş başında görmek için bir panel seçin. Yakından bakmak için herhangi bir ekran görüntüsüne tıklayın.",
+    "continuityTitle": "Kapağı kapatın. Derleme çalışmaya devam etsin.",
+    "continuityLede": "Wi-Fi ağlarını değiştirirken, dizüstünüzü uyku moduna alırken veya Asura'yı yeniden başlatırken uzak işlerin çalışmasını sürdürün.",
+    "continuityRows": [
+      {
+        "title": "Sunucuda yönetilen tmux ve GNU Screen",
+        "body": "Bir SSH sunucusunda oturum sürekliliğini açtığınızda Asura uzak terminalleri sunucuda zaten bulunan yönetilen `asura-*` tmux veya Screen oturumları içinde çalıştırır. Daha sonra yeniden bağlandığınızda çalışan işleriniz ve kaydırma geçmişiniz otomatik olarak geri gelir — sunucu daemon'ı gerekmez, ikisi de kurulu değilse düz SSH'ye sorunsuz geçiş yapılır."
+      },
+      {
+        "title": "Kayıtlı ekranlar, başlangıçta geri yükleme ve çökme kurtarma",
+        "body": "Terminalleri, tarayıcıları, SQL istemcilerini ve günlükleri adlandırılmış ekranlarda bölün ve tüm ortamı tek tıkla yeniden açın. Açık oturumlar başlangıçta geri yüklenir, kapatılan sekmeler yeniden açılır ve çökme kurtarma çalışma alanınızı geri getirir."
+      },
+      {
+        "title": "Komut paleti ve genel Hızlı Terminal",
+        "body": "Klavyeden herhangi bir panele, SSH sunucusuna, kayıtlı ekrana veya son oturuma atlayın ya da genel bir kısayol tuşuyla yaptığınız işin üzerine Hızlı Terminal açın (macOS ve Linux X11)."
+      },
+      {
+        "title": "Ayrı şifreli tarayıcı profilleri",
+        "body": "Her çalışma alanı kendi çerezlerini ve site depolamasını tutar; böylece hazırlık, üretim ve birden fazla müşteri hesabı yan yana, tamamen ayrı biçimde oturum açık kalır."
+      }
+    ],
+    "continuityShotAlt": "Adlandırılmış çalışma alanlarını ve kayıtlı çok panelli düzenleri gösteren Asura Çalışma Alanları ve Ekranlar ayarları",
+    "continuityShotCaption": "Başlangıçta oturum geri yükleme, renk kodlu çalışma alanları ve kayıtlı çok panelli ekranlar.",
+    "isolationTitle": "Hangi araçların özel bir ağa ihtiyacı var?",
+    "isolationLede": "Tek bir tarayıcı panelini SSH üzerinden yönlendirin, tüm çalışma alanına kendi VPN'ini verin veya kalıcı bir Linux VM içinde çalıştırın.",
+    "boundaries": [
+      {
+        "title": "Panel bazlı SSH tüneli",
+        "alt": "SSH üzerinden production-api sunucusuna yönlendirilmiş ve localhost:3000 açan gömülü Chromium tarayıcı paneli",
+        "text": "Uzak localhost portlarını veya iç ana bilgisayar adlarını doğrudan açmak için Tarayıcı panelinde bir SSH bağlantısı seçin. Diğer paneller yerel ağınızı kullanmaya devam eder."
+      },
+      {
+        "title": "Çalışma alanı bazlı VPN veya proxy",
+        "alt": "Corporate AnyConnect seçili, ağ kesici açık ve yalnızca çalışma alanına özel VPN rotasına sahip Field çalışma alanının Ağ ayarları",
+        "text": "Bir çalışma alanına WireGuard, OpenVPN, Cisco AnyConnect, Tailscale veya proxy atayın. Trafik, ana makinenizin yönlendirme tablosunu değiştirmeden kullanıcı alanında ve ağ kesici korumasıyla çalışır."
+      },
+      {
+        "title": "Yalıtılmış kalıcı Linux VM",
+        "alt": "Çalışma alanını yalıt etkin, ubuntu:24.04 ve bağlı ana makine klasörlerini gösteren çalışma alanı düzenleyicisi",
+        "text": "macOS'ta çalışma alanını kendi kalıcı Linux VM'i içinde çalıştırın. ubuntu:24.04 gibi önyüklenebilir bir OCI imajı seçin ve yalnızca o projenin ihtiyaç duyduğu klasörleri bağlayın."
+      }
+    ],
+    "securityTitle": "Çalışma alanı verileri nasıl saklanır?",
+    "securityBody": "Yeni profiller ayarları, önbelleğe alınmış önizlemeleri ve kayıtlı tarayıcı oturumlarını varsayılan olarak şifreler. Kayıtlı kimlik bilgileri kasanızda saklanır. Ayrıca bir başlangıç PIN'i ayarlayabilir ve Asura'nın boşta kaldıktan ne kadar süre sonra kilitleneceğini seçebilirsiniz.",
+    "securityMore": "Asura verilerinizi nasıl korur",
+    "stackTitle": "Desteklenen araçlar ve platformlar.",
+    "stackDatabasesTitle": "Veritabanları ve önbellekler",
+    "stackDatabasesBody": "{databases} — ayrıca anahtar arama, TTL inceleme ve pub/sub özellikli özel bir Redis tarayıcısı.",
+    "stackFilesTitle": "Dosya protokolleri",
+    "stackFilesBody": "{fileProviders} genelinde gezinin, önizleyin ve arka plan aktarımlarını sıraya alın.",
+    "stackNetworkTitle": "Ağ rotaları",
+    "stackNetworkBody": "{networkRoutes} için yerleşik kullanıcı alanı motorları.",
+    "stackPlatformsTitle": "Masaüstü platformları",
+    "stackMacos": "**macOS:** {shipped} (imzalı ve noter onaylı, uygulama içi güncellemeler).",
+    "stackLinux": "**Linux:** {linux} (imzasız erken alfa; Docker paneli şu anda salt okunurdur ve Git paneli ile yalıtılmış çalışma alanları şu an yalnızca macOS'ta bulunur).",
+    "stackWindows": "**Windows:** {upcoming}.",
+    "stackDownloadMore": "Platformunuz için indirin"
+  },
+  "security": {
+    "metaTitle": "Çalışma alanı güvenliği ve gizliliği",
+    "metaDescription": "Asura'nın yerel verileri nasıl şifrelediğini, SSH kimlik bilgilerini nasıl yönettiğini, müşteri ağlarını nasıl ayırdığını ve yapay zeka ajanlarının nelere erişip modele neler gönderebileceğini nasıl kontrol ettiğini öğrenin.",
+    "heroHeadline": "Asura çalışma alanınızı",
+    "heroEmphasis": "nasıl korur?",
+    "heroLede": "Kimlik bilgilerini yerel kasanızda saklayın, müşteri ağlarını ayırın ve bir yapay zeka ajanının ne görüp ne yapabileceğini siz seçin.",
+    "heroCta": "Şifreleme kodunu incele",
+    "topicsAria": "Güvenlik konuları",
+    "topics": {
+      "device": "Yerel veriler",
+      "credentials": "Kimlik bilgileri",
+      "isolation": "Müşteri yalıtımı",
+      "vpn": "VPN ağ kesici",
+      "agent": "Yapay zeka erişimi",
+      "data": "Giden veriler"
+    },
+    "deviceTitle": "Dizüstümü kaybedersem ne olur?",
+    "deviceP1": "Yeni Asura profilleri bağlantı ayarlarınızı ve önbelleğe alınmış dosya önizlemelerinizi her biri için ayrı rastgele anahtarla varsayılan olarak şifreler. Uygulamadan çıktığınızda Asura çerezler, site depolaması ve gezinme geçmişi dahil kayıtlı tarayıcı oturumlarını şifreler.",
+    "deviceP2": "Asura açıkken masadan kalkarsanız boşta kilidi başkalarının oturumlarınıza erişmesini engelleyebilir. **Ayarlar → Güvenlik ve Gizli Bilgiler** bölümünden bir başlangıç PIN'i belirleyin ve zaman aşımı seçin.",
+    "deviceShotAlt": "Şifreleme açık, beş dakikalık boşta kilidi ve oturum geçmişi saklama seçenekleriyle Güvenlik ve Gizli Bilgiler ayarları",
+    "deviceShotCaption": "Oturum Geçmişi varsayılan olarak kapalıdır. Bu örnek 30 gün boyunca en fazla 100 kayıt tutar. Geçmiş adları ve konumları kaydeder; komutları, çıktıları ve kimlik bilgilerini hariç tutar.",
+    "pinSummary": "PIN anahtarlarımı nasıl korur?",
+    "pinP1": "Sistem kasası ile Asura, PIN'inizi kasadan alınan bir gizli bilgiyle birleştirir ve şifreleme anahtarlarınızı saran anahtarı türetmek için 600.000 tur PBKDF2 çalıştırır. Tekrarlanan yanlış denemeler yeniden başlatmadan sonra da süren daha uzun gecikmeleri tetikler.",
+    "pinP2": "Anahtarlar başlangıçta mühürlendiğinde açmak için PIN gerekir. Desteklenen Mac'lerde Touch ID boşta kilidi sonrasında uygulamanın kilidini açabilir.",
+    "pinLink": "Başlangıç korumasını incele",
+    "clipboardSummary": "Terminal programları panomu değiştirebilir mi?",
+    "clipboardP1": "Terminal profillerinde panoyu okuma ve yazma için ayrı denetimler bulunur. Bir programın panonuzun içeriğini değiştirmeden önce isteğini incelemek için pano yazma ayarını Sor olarak seçin.",
+    "clipboardP2": "Yapıştırma sırasında Asura, Escape gibi kontrol karakterlerini boşluklarla değiştirir. Satır sonları çalışmaya devam eder, bu nedenle çok satırlı komutları yapıştırmadan önce gözden geçirin.",
+    "credentialsTitle": "Kimlik bilgilerim nerede saklanır?",
+    "credentialsP1": "Asura; SSH parolalarını, veritabanı parolalarını, VPN kimlik bilgilerini ve API anahtarlarını macOS Keychain veya Linux Secret Service içinde saklar. Sistem deposu kullanılamıyorsa yeni bir profil parola cümlesiyle korunan şifreli yerel bir kasa kullanabilir.",
+    "credentialsFlowTitle": "Kayıtlı bir parola OpenSSH'ye nasıl ulaşır",
+    "credentialsFlow": [
+      {
+        "title": "Bağlantı",
+        "body": "Profil kayıtlı parolaya yalnızca bir başvuru tutar."
+      },
+      {
+        "title": "Tek kullanımlık bilet",
+        "body": "Bu bağlantı için oluşturulan bilet 30 saniye sonra geçersiz olur."
+      },
+      {
+        "title": "Kasa",
+        "body": "Asura parolayı almadan önce bileti doğrular."
+      },
+      {
+        "title": "OpenSSH",
+        "body": "Yardımcı süreç, parolayı komut satırına yazmadan istemi yanıtlar."
+      }
+    ],
+    "credentialsP2": "Asura kasa erişimini yerel bir denetim günlüğüne kaydeder. Günlük kimlik bilgisi için takma ad kullanır ve değerini kaydetmez.",
+    "credentialsP3": "**SSH sunucu anahtarları.** Asura yeni bir sunucu anahtarını incelemenizi ister ve güvendiğiniz anahtarı sabitler. Anahtar değişirse kabul etmeden önce parmak izini sunucu sahibiyle doğrulayın.",
+    "credentialsLink": "Kimlik bilgisi aracısı tasarımını oku",
+    "isolationTitle": "İki müşteriyi nasıl ayrı tutarım?",
+    "isolationP1": "Her müşteriye kendi tarayıcı profili ve ağ rotasına sahip bir çalışma alanı verin. Her iki müşteri aynı özel IP aralığını kullansa bile aynı adresteki iki panoda farklı çerezlerle oturum açık tutabilirsiniz. Tek seferlik oturum açma için özel tarayıcı profili panel kapatıldığında silinir.",
+    "isolationP2": "Ayrı bir dosya sistemi ve çekirdek gerektiren projeler için çalışma alanını macOS'ta kalıcı bir Linux VM içinde çalıştırın. Hangi ana makine klasörlerinin bağlanacağını siz seçin. Bağlanan klasör konuk sistemle paylaşılır; bu nedenle yalnızca projenin ihtiyaç duyduklarını bağlayın.",
+    "isolationShotAlt": "Linux yalıtımı etkin, OCI imaj seçici ve ana makine klasör bağlamalarıyla çalışma alanı düzenleyicisi",
+    "isolationLink": "Müşteri çalışma alanı kurulumlarını keşfet",
+    "vpnTitle": "VPN bağlantım koparsa ne olur?",
+    "vpnP1": "Ağ kesici etkinken Asura, yeniden bağlanana kadar çalışma alanı rotasını kullanan trafiği engeller. Diğer çalışma alanları kendi rotalarını kullanmaya devam edebilir.",
+    "vpnRegularTerm": "Normal çalışma alanı",
+    "vpnRegularDesc": "Ağ kesici yönlendirilen trafiği kapsar. Proxy ayarlarını yok sayan bir program yine de bilgisayarınızın ağı üzerinden bağlanabilir.",
+    "vpnIsolatedTerm": "Yalıtılmış çalışma alanı",
+    "vpnIsolatedDesc": "VM, ağ kesiciyi ağ sınırında zorunlu kılar. Tünel koparsa konuktaki her sürecin trafik göndermeyi durdurması gerektiğinde bunu kullanın.",
+    "vpnLink": "Yalıtım tasarımını oku",
+    "agentTitle": "Yapay Zeka Ajanı ne görebilir ve ne yapabilir?",
+    "agentP1": "Yapay zeka isteğe bağlıdır. Etkinleştirirseniz çalışma alanındaki her yetenek için izin düzeyini belirleyin. Sor modunda önerilen eylemi ve hedefini inceleyip Bir Kez Onayla veya Reddet seçin. Terminalde yazmaya başlamak kontrolü ajandan geri alır.",
+    "agentShotAlt": "Reddet ve Bir Kez Onayla düğmeleriyle tarayıcıda fleet.example.dev adresini açmak için izin isteyen Yapay Zeka Ajanı",
+    "agentShotCaption": "Bu isteği onaylamak gösterilen adrese tek bir gezinmeye izin verir.",
+    "agentP2": "Asura ajana kayıtlı parolayı vermeden bir oturum tanıtıcısı verir. Sohbete yapıştırılan tanınmış gizli bilgileri varsayılan olarak sansürler. Paylaşılan terminal çıktısını ayrıca gözden geçirin, çünkü komutlar hassas değerler yazdırabilir.",
+    "agentPermissionsLink": "İzin modlarını karşılaştır",
+    "agentThreatModelLink": "Ajan tehdit modelini oku",
+    "dataTitle": "Bilgisayarımdan dışarı ne gider?",
+    "dataLede": "Asura bulut hesabı gerektirmez ve kullanım telemetrisi göndermez.",
+    "dataItems": [
+      {
+        "term": "Sunucular ve servisler",
+        "desc": "Komutlar, sorgular ve dosya aktarımları her panel için yapılandırılan bağlantı ve ağ rotası kullanılarak seçtiğiniz sunuculara gider."
+      },
+      {
+        "term": "Yapay zeka sağlayıcıları",
+        "desc": "Terminal çıktısı ve incelenen sayfalar dahil mesajlar ve paylaşılan bağlam yapılandırdığınız model sağlayıcısına gönderilir. Çıkarımı makinenizde tutmak için yerel olarak barındırılan bir model seçin."
+      },
+      {
+        "term": "Harici araçlar",
+        "desc": "Asura'nın yerel MCP sunucusu varsayılan olarak kapalıdır. Etkinleştirirseniz bağlı istemciler çalışma alanı izinleriniz kapsamında araç çağırabilir ve sonuçlarını alabilir. Her istemci veriyi nereye göndereceğini kendisi belirler."
+      },
+      {
+        "term": "Güncelleme kontrolleri",
+        "desc": "Uygulama içi güncellemeye sahip derlemeler yeni sürümleri kontrol etmek için GitHub'a bağlanır. [Güncelleme kodunu incele](updateCode)."
+      }
+    ],
+    "finishTitle": "Asura'yı Deneyin",
+    "finishCta": "macOS veya Linux için indir"
+  },
+  "ai": {
+    "metaTitle": "Yapay Zeka Ajanı, izinler ve gizlilik",
+    "metaDescription": "Asura'nın isteğe bağlı uygulama içi Yapay Zeka Ajanının açık onaylar, anında klavye devralma ve kimlik bilgisi kasalarıyla terminallerinizde, SSH yönlendirmeli tarayıcınızda, veritabanlarınızda ve Kubernetes kümelerinizde nasıl çalıştığını öğrenin.",
+    "heroHeadline": "Araçlarınızda yapay zeka,",
+    "heroEmphasis": "sizin kurallarınızla.",
+    "heroLede": "İsteğe bağlı bir ajanın terminallerinizde, tarayıcılarınızda, veritabanlarınızda ve kümelerinizde çalışmasına izin verin. Kendi sağlayıcınızı seçin veya Ollama ile yerel bir model çalıştırın.",
+    "heroCta": "İzinleri karşılaştır",
+    "topicsAria": "Yapay zeka konuları",
+    "topics": {
+      "agent": "Ajan denetimleri",
+      "permissions": "İzinler",
+      "data": "Veri paylaşımı"
+    },
+    "agentTitle": "Ajan nasıl çalışır?",
+    "agentLede": "Ajan yerelde Asura içinde çalışır ve zaten açık olan oturumlarınızda görev alır. Sunucularınıza hiçbir şey kurmanız gerekmez.",
+    "agentShotAlt": "Reddet ve Bir Kez Onayla düğmeleri ve ham gizli bilgi sansürleme etkin halde deployment/api dağıtımını 2'den 3 replikaya ölçeklendirmek için açık onay isteyen Asura",
+    "agentShotCaption": "Bir Kubernetes değişikliği için Sor modu onayı: çalıştırılmadan önce tam küme, ad alanı ve fark gösterilir; sağ altta gizli bilgi sansürleme aktiftir.",
+    "agentRows": [
+      {
+        "title": "Gerçek terminalleri ve SSH yönlendirmeli tarayıcıları kullanır",
+        "body": "Mevcut SSH oturumunuza gerçek tuş vuruşları gönderir — bu sayede etkileşimli istemleri, `vim` ve TUI uygulamalarını yönetebilir — ve tahmin edilen koordinatlar yerine anlamsal erişilebilirlik anlık görüntüleriyle SSH tünelli web sayfalarını inceler."
+      },
+      {
+        "title": "Tam hedefli türlendirilmiş onaylar",
+        "body": "Sor modunda durumu değiştiren her eylem tam kaynağı, komutu veya fark önizlemesini gösterir. Tek tıkla bir kez onaylayın veya reddedin."
+      },
+      {
+        "title": "Anında klavye devralma",
+        "body": "Ajanın kullandığı bir terminalde herhangi bir tuşa bastığınızda giriş izni anında iptal edilir. Bir kabuğun kontrolü için ajanla asla yarışmanız gerekmez."
+      },
+      {
+        "title": "Kayıtlı kimlik bilgileri kasanızda kalır",
+        "body": "Ajan kayıtlı bağlantılarla çalışmak için oturum tanıtıcılarını kullanır. Asura bağlanırken kimlik bilgilerini kasadan alır ve sohbete yapıştırılan tanınmış gizli bilgileri varsayılan olarak sansürler."
+      }
+    ],
+    "permissionsTitle": "Ajan kendi başına neler yapabilir?",
+    "permissionsLede": "Her çalışma alanında her yetenek için bir izin düzeyi belirleyin.",
+    "permissions": [
+      {
+        "level": "Kapalı",
+        "badge": "Devre dışı",
+        "text": "Yetenek ajan için tamamen kapalıdır. Kubernetes ve masaüstü uygulaması otomasyonu varsayılan olarak Kapalı başlar."
+      },
+      {
+        "level": "Sor",
+        "badge": "Değişiklikler için varsayılan",
+        "text": "Önerilen her komut, dosya düzenlemesi, SQL yazma işlemi veya küme değişikliği duraklatılır ve siz Bir Kez Onayla veya Reddet diyene kadar tam hedefini gösterir."
+      },
+      {
+        "level": "Otomatik",
+        "badge": "Rutin ve salt okunur",
+        "text": "Uygun gözlemlere ve rutin eylemlere her seferinde sormadan izin verir. Diğer masaüstü uygulamalarındaki tıklama ve tuş vuruşları yine de onay gerektirir."
+      },
+      {
+        "level": "Tam erişim",
+        "badge": "Süre sınırlı",
+        "text": "Mevcut çalışma alanı içinde seçtiğiniz sabit bir süre boyunca açıkça daha geniş özerklik verir."
+      }
+    ],
+    "dataTitle": "Verileriniz nereye gider?",
+    "dataLede": "Çalışma alanı bağlamını hangi modelin veya harici aracın göreceğini siz seçersiniz. Asura'nın barındırılan bir yapay zeka proxy'si yoktur ve kullanım telemetrisi göndermez.",
+    "dataLocalTitle": "Bilgisayarınızda kalır",
+    "dataLocalBody": "Ajan masaüstü uygulamasının içinde çalışır. Asura kayıtlı kimlik bilgilerini [kimlik bilgisi kasanızda](credentials) saklar. Terminalde yazdırılan gizli bilgiler bir modelle paylaştığınız çıktıda yine de görünebilir.",
+    "dataModelTitle": "Yalnızca seçtiğiniz modele gönderilir",
+    "dataModelBody": "Mesajlar, seçilen terminal çıktısı ve incelenen sayfa içeriği doğrudan makinenizden yapılandırdığınız sağlayıcıya gider — ya da Ollama ile %100 yerelde kalır.",
+    "dataSupportedNow": "**Şimdi desteklenenler:** {providers}.",
+    "dataComingSoon": "Yakında: {providersComingSoon}.",
+    "dataMcpTitle": "localhost MCP üzerinden harici ajanlar",
+    "dataMcpBody": "Claude Code, Codex veya başka bir MCP istemcisi mi tercih ediyorsunuz? Asura'nın isteğe bağlı localhost MCP sunucusunu açın (varsayılan olarak kapalıdır). Harici araçlar birebir aynı çalışma alanı izinlerinden, onay istemlerinden ve denetim günlüğünden geçer.",
+    "dataMcpLink": "MCP kurulum kılavuzunu oku"
+  },
+  "start": {
+    "metaTitle": "İndir ve başla",
+    "metaDescription": "macOS (Apple silicon) veya Linux (.deb, .rpm, AppImage, .tar.gz) için Asura'yı indirin, saniyeler içinde kurun ve ilk SSH yönlendirmeli çalışma alanınızı deneyin.",
+    "heroHeadline": "macOS ve Linux için",
+    "heroEmphasis": "Asura'yı edinin.",
+    "heroLede": "AGPL-3.0-only lisansı altında ücretsiz ve açık kaynaklı. Erken alfa Apple silicon ve Linux'ta çalışır. Windows yolda.",
+    "heroCta": "Kurulum kılavuzu",
+    "installTitle": "Bir dakikada hazır.",
+    "installLede": "macOS'ta arşivi açın ve Asura'yı Uygulamalar klasörüne sürükleyin (imzalı, noter onaylı ve uygulama içi güncellemeli). Linux'ta aşağıdaki paket komutunu kopyalayın.",
+    "installMore": "Tüm Linux ve korumalı alan notları",
+    "installTabsAria": "Linux paket biçimi",
+    "installTabs": {
+      "deb": {
+        "label": "Debian / Ubuntu (.deb)",
+        "note": "/opt/asura dizinine kurar, asura komutunu PATH üzerine ekler ve Chromium korumalı alan yardımcısını ayarlar. ARM üzerinde linux-x64 yerine linux-arm64 yazın."
+      },
+      "rpm": {
+        "label": "Fedora / RHEL (.rpm)",
+        "note": "/opt/asura dizinine kurar, asura komutunu PATH üzerine ekler ve gerekli kütüphaneleri yapılandırır. ARM üzerinde linux-x64 yerine linux-arm64 yazın."
+      },
+      "appimage": {
+        "label": "AppImage (uygulama içi güncelleme)",
+        "note": "Kendini yerinde günceller. FUSE (fuse3) ve kilidi açılmış masaüstü anahtarlığı gerektirir. ARM üzerinde Asura-aarch64.AppImage kullanın."
+      }
+    },
+    "firstSessionTitle": "SSH üzerinden uzak localhost'u deneyin.",
+    "firstSessionLede": "Asura'nın farkını görmenin en hızlı yolu — yapay zeka API anahtarı gerekmez.",
+    "firstSessionSteps": [
+      {
+        "title": "01   Bir SSH terminali bağlayın",
+        "body": "Mevcut anahtarınız, SSH ajanı veya parolanızla yeni bir SSH bağlantısı oluşturun ve o sunucuda bir terminal paneli açın."
+      },
+      {
+        "title": "02   Aynı sunucuya bir Tarayıcı paneli yönlendirin",
+        "body": "Terminalin yanına bölünmüş bir Tarayıcı paneli açın, sunucu seçicisini `Local` değerinden SSH bağlantınıza çevirin ve uzak sunucuda dinleyen bir servisi açın (örneğin `http://localhost:3000`)."
+      },
+      {
+        "title": "03   Düzeni ekran olarak kaydedin",
+        "body": "Aynı sunucuya yönlendirilmiş bir Veritabanı, Docker veya İşlemler paneli ekleyin, ardından bir dahaki sefere tüm ortamı tek tıkla açmak için ekranı kaydedin."
+      }
+    ],
+    "firstSessionMore": "Tüm panelleri ve çalışma alanı özelliklerini keşfet",
+    "faqTitle": "Kurulum ve platform SSS",
+    "faqs": [
+      {
+        "q": "SSH terminalim bağlanıyor ancak Tarayıcı paneli sunucudaki localhost'a ulaşamıyor.",
+        "a": "Tarayıcı panelinin sunucu seçicisinin Yerel yerine SSH bağlantınıza ayarlı olduğunu, servisinizin o portta dinlediğini ve SSH sunucusunun TCP yönlendirmesine izin verdiğini (AllowTcpForwarding yes) kontrol edin."
+      },
+      {
+        "q": "Hangi Linux paketini seçmeliyim?",
+        "a": "Debian/Ubuntu için .deb, Fedora/RHEL için .rpm kullanın — her ikisi de Chromium korumalı alan yardımcısını otomatik yapılandırır (ayrıcalıksız kullanıcı ad alanlarının kısıtlandığı Ubuntu 24.04+ sürümlerinde gerekir). Uygulama içi güncellemeler için AppImage, diğer dağıtımlar için .tar.gz arşivini seçin."
+      },
+      {
+        "q": "Şu anda macOS ve Linux arasındaki platform farkları neler?",
+        "a": "{shipped} için Asura; Git panelini, yalıtılmış çalışma alanlarını, imzalı derlemeleri ve uygulama içi güncellemeleri içerir. {linux} için erken derlemeler imzasızdır ve salt okunur Docker paneli içerir. {upcoming}."
+      },
+      {
+        "q": "Asura'yı uzak sunucular ve yapay zeka olmadan tamamen yerel olarak kullanabilir miyim?",
+        "a": "Evet. Yerel Ghostty terminalleri açın, Tarayıcıyı yerel geliştirme sunucunuza yönlendirin, yerel SQLite, PostgreSQL ve Docker örneklerini inceleyin ve çok panelli düzenler kaydedin — yapay zeka tamamen yapılandırılmamış halde."
+      }
+    ],
+    "onwardBuild": "GitHub'da kaynaktan derle",
+    "onwardAi": "Yapay zeka ve izinlerin nasıl çalıştığını oku →"
+  },
+  "useCasePage": {
+    "exploreAllPanels": "10 panelin tamamını keşfet",
+    "overviewTopic": "Genel bakış",
+    "tableBefore": "Öncesi",
+    "tableAfter": "Asura ile",
+    "faqTitle": "{label} SSS"
+  },
+  "useCases": {
+    "remote-servers": {
+      "label": "SSH ve Uzak Sunucular",
+      "audience": "Arka Uç ve Sistem Mühendisleri",
+      "summary": "Uzak localhost'u tarayıcı panelinde açın, SFTP üzerinden dosya gezin, işlemleri izleyin ve Wi-Fi kesintilerinde derlemeleri ayakta tutun — sunucuya hiçbir şey kurmadan.",
+      "pageTitle": "SSH ve uzak Linux sunucuları için Asura",
+      "description": "Uzak Linux sunucularını tek yerel masaüstü penceresinden yönetin: Ghostty SSH terminalleri, uzak localhost için SSH yönlendirmeli tarayıcı, SFTP dosyaları, canlı işlem istatistikleri ve sunucu ajanı olmadan otomatik tmux/Screen sürekliliği.",
+      "hero": {
+        "headline": "Tek SSH sunucusu.",
+        "emphasis": "Tüm araçlarınız.",
+        "lede": "Aynı SSH bağlantısı üzerinden uzak localhost'ta gezinin, dosya düzenleyin, veritabanı sorgulayın ve işlemleri izleyin. Sunucuya kurulum gerekmez.",
+        "alt": "production-api, staging-web, local-dev ve bir Docker konteynerine bağlı, bölünmüş ızgarada dört yerel Asura terminali"
+      },
+      "comparisons": [
+        {
+          "before": "Uzak bir geliştirme sunucusuna veya iç yönetim paneline her ihtiyaç duyduğunuzda ssh -L 3000:localhost:3000 çalıştırmak.",
+          "after": "Asura'nın Tarayıcı panelinde SSH sunucusunu seçip localhost:3000 adresini doğrudan açın. DNS ve trafik sunucuda çözülür."
+        },
+        {
+          "before": "Dizüstünüz uykuya geçtiğinde veya Wi-Fi koptuğunda 20 dakikalık bir derlemeyi ya da geçiş günlüğünü kaybetmek.",
+          "after": "Yönetilen tmux veya GNU Screen sürekliliği uzak süreçleri canlı tutar ve kaydırma geçmişi bozulmadan otomatik yeniden bağlanır."
+        },
+        {
+          "before": "Dosyalar için Cyberduck, SQL için TablePlus, CPU ve bellek için ayrı betikler açmak.",
+          "after": "Herhangi bir paneli Yerel konumundan SSH sunucunuza çevirin — dosyalar, veritabanları, işlemler ve istatistikler aynı SSH bağlantısı üzerinden çalışır."
+        }
+      ],
+      "examples": {
+        "localhost": {
+          "label": "Uzak tarayıcı",
+          "title": "Bir bulut VM'indeki özel geliştirme sunucusunu veya yönetim panosunu inceleyin",
+          "scenario": "Servisiniz herkese açık portu olmayan bir iç sunucuda 127.0.0.1:3000 üzerinde dinliyor. SSH terminalinizin yanında bir Tarayıcı paneli açın, sunucu seçicisini o SSH bağlantısına çevirin ve http://localhost:3000 adresini doğrudan yükleyin.",
+          "points": [
+            "İç ana bilgisayar adları ve özel alt ağ IP'leri dizüstünüzde değil uzak makinede çözülür.",
+            "Sunucunun erişim günlükleri hemen yanında akarken sayfayı yenileyin.",
+            "Bir dahaki sefere iki paneli tek tıkla yeniden açmak için bölünmüş görünümü ekran olarak kaydedin."
+          ],
+          "alt": "SSH üzerinden production-api sunucusuna yönlendirilmiş ve localhost:3000 açan gömülü Chromium tarayıcı paneli"
+        },
+        "continuity": {
+          "label": "Süreklilik",
+          "title": "Uzak işi sonlandırmadan derlemenin ortasında dizüstünüzü kapatın",
+          "scenario": "Uzak bir sunucuda uzun bir derleme, yedekleme veya veritabanı geçişi başlatın; ardından ofis Wi-Fi ağından telefon paylaşımına geçin ya da kapağı kapatın. Asura uzak kabukları sunucuda zaten bulunan yönetilen asura-* tmux veya GNU Screen oturumlarıyla sarar.",
+          "points": [
+            "Yeniden bağlandığınızda veya Asura'yı yeniden açtığınızda terminal kaydırma geçmişi korunarak çalışan oturuma geri bağlanır.",
+            "Sunucu tarafında kurulacak daemon veya ajan yok — ne tmux ne de Screen varsa Asura sorunsuzca düz SSH'ye döner.",
+            "Komut paletinden veya genel Hızlı Terminal'den herhangi bir kayıtlı sunucuyu, ekranı veya paneli anında açın."
+          ]
+        },
+        "processes": {
+          "label": "İşlemler",
+          "title": "Ajan kurmadan aşırı CPU kullanımını, belleği ve uzak yapılandırma dosyalarını kontrol edin",
+          "scenario": "Bir üretim VM'i yavaşladı. Canlı işlemleri sıralamak ve CPU, bellek ile ağ grafiklerini izlemek için İşlemler ve İstatistikler panellerini SSH sunucusuna yönlendirin — ardından günlükleri veya yapılandırmaları incelemek için yan panelde SFTP üzerinden Dosyalar'ı açın.",
+          "points": [
+            "Dosyalar; metin, görsel, PDF, hex ve arşiv için yerleşik önizlemelerle {fileProviders} desteğine sahiptir.",
+            "İzleme, mevcut SSH oturumunuz üzerinden düz komutlarla örnekleme yapar — dışa aktarıcı portları açmanız gerekmez.",
+            "Asura parolaları ve SSH parola cümlelerini kimlik bilgisi kasanızda saklar."
+          ],
+          "alt": "Asura içinde PID, CPU ve bellek kullanımını listeleyen canlı sıralanabilir işlem izleyicisi"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Asura Linux sunucularıma bir şey kurar mı?",
+          "a": "Hayır. Tüm uzak işlemler standart SSH ve SFTP kullanır. Oturum sürekliliği sunucuda zaten kurulu olan tmux veya GNU Screen'i, izleme ise SSH üzerinden standart sistem komutlarını kullanır."
+        },
+        {
+          "q": "Uzak tarayıcının SSH sunucusunda neye ihtiyacı vardır?",
+          "a": "Yalnızca standart SSH TCP yönlendirmesi (AllowTcpForwarding yes). Güvenlik duvarı portu açmanıza veya makinede ters proxy çalıştırmanıza gerek yoktur."
+        },
+        {
+          "q": "Mevcut ~/.ssh/config dosyam ve ssh-agent ile çalışır mı?",
+          "a": "Evet. Sunucu anahtarı doğrulaması ve kasanızda saklanan kimlik bilgileriyle SSH anahtarları, ssh-agent veya parolalarla bağlanabilirsiniz."
+        }
+      ]
+    },
+    "devops": {
+      "label": "DevOps ve Kubernetes",
+      "audience": "SRE ve Platform Mühendisleri",
+      "summary": "Kubernetes pod'larını, Helm sürümlerini, Docker günlüklerini, SQL veritabanlarını ve özel panoları kayıtlı düzenlerde bir arada tutun — açık onaya bağlı isteğe bağlı yapay zeka desteğiyle.",
+      "pageTitle": "DevOps, Docker ve Kubernetes için Asura",
+      "description": "SRE ve platform mühendisleri için yerel masaüstü çalışma alanı: tek pencerede Kubernetes iş yükleri, pod günlükleri, Helm geçmişi, Docker konteynerleri, veritabanları, Redis ve SSH yönlendirmeli panolar.",
+      "hero": {
+        "headline": "Kümeniz",
+        "emphasis": "tek görünümde.",
+        "lede": "Kubernetes pod'larını, konteyner günlüklerini, veritabanı sorgularını ve özel panoları bir arada tutun. Bir sonraki uyarı geldiğinde tüm düzeni tek seferde yeniden açın.",
+        "alt": "Önceki konteyner anahtarıyla canlı konteyner günlüklerinin yanında ad alanları genelindeki pod'ları gösteren Asura Kubernetes paneli"
+      },
+      "comparisons": [
+        {
+          "before": "Bir terminalde kubectl, başka pencerede Lens, Docker Desktop ve metrikler için tarayıcı arasında gidip gelmek.",
+          "after": "Pod'ları, önceki konteyner günlüklerini, Helm revizyonlarını, Docker akışlarını ve iç web arayüzlerini yan yana inceleyin."
+        },
+        {
+          "before": "Aynı servis için her nöbet uyarısı aldığınızda port yönlendirmelerini ve terminal bölmelerini baştan kurmak.",
+          "after": "Servis başına bir ekran düzenini bir kez kaydedin ve tam olay müdahale çalışma alanınızı tek tıkla yeniden açın."
+        },
+        {
+          "before": "Bir yapay zeka kodlama asistanının sormadan yıkıcı bir kubectl komutu çalıştırmasından endişe etmek.",
+          "after": "Kubernetes eylemleri Kapalı başlar; Sor modunda her ölçeklendirme, geri alma veya manifest değişikliği tam farkı gösterir ve tıklamanızı bekler."
+        }
+      ],
+      "examples": {
+        "helm": {
+          "label": "Helm sürümleri",
+          "title": "Bozuk bir dağıtımı CrashLoopBackOff günlüklerinden Helm revizyon geçmişine kadar izleyin",
+          "scenario": "Bir yayının ardından servis 502 döndürmeye başladı. Kayıtlı üretim ekranınızı açın: hazır olmayan pod'ları inceleyin, çöken önceki konteynerin günlüklerini okuyun ve pencereden ayrılmadan son Helm sürümlerini karşılaştırın.",
+          "points": [
+            "Mevcut kubeconfig bağlamlarınızı ad alanları genelinde canlı iş yükü güncellemeleriyle kullanır.",
+            "Pod günlüklerini canlı izleyin, etkileşimli konteyner exec kabukları açın, port yönlendirmelerini yönetin ve inceleme sonrasında manifestleri görüntüleyip uygulayın.",
+            "Aynı yerel panelde Helm sürüm geçmişini izleyin, revizyonları karşılaştırın ve düğüm bakımını yönetin."
+          ],
+          "alt": "Küme gezinmesinin yanında Helm sürümlerini ve revizyon geçmişini gösteren Asura Kubernetes paneli"
+        },
+        "docker": {
+          "label": "Docker günlükleri",
+          "title": "Yerel veya uzak Docker yığınlarını canlı konteyner günlükleriyle birlikte inceleyin",
+          "scenario": "SSH üzerinden uzak bir sunucuda veya yerel Docker daemon'ınızda çalışan bir hazırlık yığınını kontrol edin. Konteynerleri Compose projesine göre gruplayın, canlı günlükleri filtreleyin, birimleri ve ağları inceleyin ya da bir konteyner kabuğuna girin.",
+          "points": [
+            "Hem yerel Docker motoruyla hem de SSH üzerinden erişilen uzak daemon'larla çalışır.",
+            "Veritabanı veya Redis paneliniz hemen yanında açıkken konteyner günlüklerini bağlam satırlarıyla canlı izleyin ve arayın.",
+            "Not: Linux'ta Docker paneli şu anda salt okunurdur; tam konteyner yaşam döngüsü denetimleri macOS'ta sunulur."
+          ],
+          "alt": "Aranabilir canlı günlüklerin yanında Compose yığınlarını ve konteynerleri listeleyen Asura Docker paneli"
+        },
+        "approval": {
+          "label": "Yapay zeka onayları",
+          "title": "İsteğe bağlı Yapay Zeka Ajanı günlükleri incelesin — kümeyi değiştirmeden önce dursun",
+          "scenario": "Ajandan hata veren pod'ları incelemesini veya bir replika değişikliği önermesini isteyin. Küme durumunu okur ve herhangi bir işlem çalıştırmadan önce tam kümeyi, ad alanını ve değişikliği gösteren türlendirilmiş bir onay kartı sunar.",
+          "points": [
+            "Kubernetes ve masaüstü yetenekleri varsayılan olarak Kapalı başlar — çalışma alanı başına yalnızca istediklerinizi açın.",
+            "Her değişiklik için Bir Kez Onayla veya Reddet seçin. Kayıtlı kimlik bilgileri kasanızda kalır.",
+            "Claude Code veya Codex mi tercih ediyorsunuz? İsteğe bağlı localhost MCP sunucusuyla Asura araçlarını birebir aynı onaylarla açın."
+          ],
+          "alt": "deployment/api dağıtımını 2'den 3 replikaya ölçeklendirmek için onay kartı gösteren Asura Yapay Zeka Ajanının yanında Kubernetes pod'ları paneli"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Asura, kubectl ve Helm'in yerini mi alır yoksa onlarla birlikte mi çalışır?",
+          "a": "İkisi de. İş yükleri, günlükler, exec, port yönlendirmeleri, manifestler ve Helm geçmişi için hızlı yerel bir Kubernetes arayüzü elde edersiniz — ham kubectl istediğinizde de Ghostty terminalleri hemen yanınızdadır."
+        },
+        {
+          "q": "Prometheus veya Datadog ajanları olmadan uzak sunucuları izleyebilir miyim?",
+          "a": "Evet. Asura'nın İşlemler ve İstatistikler panelleri CPU, bellek ve ağı doğrudan düz SSH üzerinden örnekler; Kubernetes de mevcut olduğunda küme metrikleriyle bütünleşir."
+        },
+        {
+          "q": "Docker hem macOS hem de Linux'ta destekleniyor mu?",
+          "a": "Evet, ancak mevcut erken Linux alfa sürümünde Docker paneli salt okunurdur (konteyner inceleme ve günlük akışı). Tam konteyner eylemleri macOS'ta sunulur."
+        }
+      ]
+    },
+    "client-work": {
+      "label": "Müşteri Ağları ve VPN'ler",
+      "audience": "Danışmanlar ve Çoklu Müşteri Ekipleri",
+      "summary": "WireGuard, Tailscale, Cisco AnyConnect ve OpenVPN'i ayrı çalışma alanlarında aynı anda çalıştırın — yalıtılmış çerezler, SSH bağlantıları ve isteğe bağlı Linux VM'leriyle.",
+      "pageTitle": "Danışmanlar ve çoklu müşteri VPN'leri için Asura",
+      "description": "Tek dizüstünde birden fazla müşteri ortamını aynı anda açık tutun: ağ kesicili çalışma alanı bazlı kullanıcı alanı VPN'leri, ayrı şifreli tarayıcı çerezleri ve isteğe bağlı kalıcı Linux VM'leri.",
+      "hero": {
+        "headline": "İki müşteri VPN'i.",
+        "emphasis": "Tek dizüstü.",
+        "lede": "Her müşteriye kendi VPN rotası ve tarayıcı profiline sahip bir çalışma alanı verin. Dizüstünüz normal bağlantısını korurken her iki ağda da oturum açık kalın.",
+        "alt": "Corporate AnyConnect seçili, ağ kesici açık ve yalnızca çalışma alanına özel VPN rotasına sahip Field çalışma alanının Ağ ayarları"
+      },
+      "comparisons": [
+        {
+          "before": "İki müşteri de aynı özel alt ağları veya admin.internal adresini kullandığı için gün boyu sistem geneli VPN istemcilerini açıp kapatmak.",
+          "after": "A Çalışma Alanında WireGuard ve B Çalışma Alanında Cisco AnyConnect veya Tailscale'i aynı anda çalıştırın — ana makine ağınız etkilenmez."
+        },
+        {
+          "before": "Müşteriler arasında tarayıcı profili değiştirirken her seferinde AWS, Grafana veya yönetim panolarından çıkış yapmak.",
+          "after": "Her çalışma alanının kendi şifreli Chromium profili ve çerezleri vardır; böylece her müşteri panosu ayrı ayrı oturum açık kalır."
+        },
+        {
+          "before": "Bir müşterinin SDK'larını, CLI araçlarını ve sertifikalarını herkesinkiyle birlikte ana işletim sisteminize kurmak.",
+          "after": "macOS'ta her müşteriye kalıcı bir Linux VM verin ve yalnızca kendi proje klasörlerini bağlayın."
+        }
+      ],
+      "examples": {
+        "vpn": {
+          "label": "VPN yönlendirme",
+          "title": "Dizüstünüzün tüm trafiğini devralmadan iki müşteri ağını yan yana açık tutun",
+          "scenario": "A Müşterisi WireGuard gerektiriyor; B Müşterisi Cisco AnyConnect kullanıyor; kendi laboratuvarınız ise bir Tailscale çıkış düğümünde. Üç rotayı da Asura Ağ bölümüne bir kez ekleyin ve her çalışma alanını kendi tüneline bağlayın.",
+          "points": [
+            "{networkRoutes} için yerleşik kullanıcı alanı motorları — çekirdek uzantısı veya sistem VPN profili gerekmez.",
+            "Başlık çubuğundan bir çalışma alanının rotasını makinenizdeki diğer çalışma alanlarını veya uygulamaları etkilemeden değiştirin ya da duraklatın.",
+            "Yerleşik ağ kesici, tünel koparsa yönlendirilen çalışma alanı trafiğini doğrudan bağlantınıza sızdırmak yerine durdurur."
+          ],
+          "alt": "Personal WireGuard varsayılan, Corporate AnyConnect ise Field çalışma alanına atanmış Ağ rotaları"
+        },
+        "isolation": {
+          "label": "Linux VM'leri",
+          "title": "Hassas bir müşteri projesini kendi kalıcı Linux VM'i içinde yalıtın",
+          "scenario": "Bir müşteri deposu belirli Linux araç zincirleri veya sıkı ana makine ayrımı gerektiriyor. O çalışma alanının terminallerini, tarayıcı trafiğini, dosyalarını ve veritabanı oturumlarını özel bir Linux VM içinde çalıştırmak için macOS'ta Çalışma alanı ayarları bölümünden Çalışma alanını yalıt seçeneğini açın.",
+          "points": [
+            "Çalışma alanını kapatmak VM'i durdurur. Diski paketlerinizi ve dosyalarınızı bir sonraki oturum için saklar.",
+            "Yalnızca seçtiğiniz ana makine klasörlerini — salt okunur veya okuma-yazma olarak — bağlayın ya da hiçbir şey bağlamayın.",
+            "VM yalıtımını bir çalışma alanı VPN'i ile eşleştirin; VM içindeki her süreç yalnızca o tünelden dışarı çıkabilir."
+          ],
+          "alt": "Çalışma alanını yalıt etkin, ubuntu:24.04 imajı ve salt okunur/okuma-yazma paylaşılan klasör bağlamalarıyla çalışma alanı düzenleyicisi"
+        },
+        "switching": {
+          "label": "Çalışma Alanları",
+          "title": "Renk kodlu çalışma alanlarıyla müşteriler arasında tek tıkla geçiş yapın",
+          "scenario": "Her müşteriye ayrı bir çalışma alanı simgesi, renk, tarayıcı oturumu ve kayıtlı ekranlar verin. A Müşterisi için sabah toplantısından sıfır zihinsel yükle doğrudan B Müşterisinin üretim incelemesine geçin.",
+          "points": [
+            "Bağlantılar, rotalar, tarayıcı çerezleri ve kayıtlı düzenler çalışma alanı bazında düzenli biçimde ayrılır.",
+            "Asura VPN kimlik bilgilerini kasanızda saklar ve masadan kalktığınızda otomatik kilitlenebilir.",
+            "Yapay Zeka Ajanı yalnızca bulunduğu çalışma alanındaki panellerle sıkı biçimde sınırlıdır."
+          ],
+          "alt": "Kayıtlı ekranların yanında Yalıtılmış ve Özel ağ rozetlerine sahip adlandırılmış çalışma alanlarını gösteren Çalışma Alanları ve Ekranlar ayarları"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Çalışma alanı VPN'i dizüstümün sistem yönlendirme tablosunu değiştirir mi?",
+          "a": "Hayır. Asura her tüneli uygulama içinde kullanıcı alanında çalıştırır. Normal tarayıcınız, Slack, görüntülü görüşmeler ve diğer çalışma alanları kendi rotalarını kullanmaya devam eder."
+        },
+        {
+          "q": "Bir müşteri VPN'i beklenmedik şekilde koparsa ne olur?",
+          "a": "Ağ kesici etkinken o çalışma alanındaki yönlendirilen trafik doğrudan bağlantınıza sessizce geçmek yerine durdurulur. Yalıtılmış bir Linux VM içinde VM'in dışarı çıkacak başka bir rotası zaten yoktur."
+        },
+        {
+          "q": "VPN'e ek olarak ne zaman VM gerekir?",
+          "a": "Çalışma alanı VPN'i o müşterinin trafiğini yönlendirir. Projenin ayrıca kendi Linux araç zincirine, dosya sistemine veya görebileceği ana makine klasörleri üzerinde bir sınıra ihtiyacı olduğunda VM ekleyin."
+        }
+      ]
+    },
+    "full-stack": {
+      "label": "Full-Stack Geliştirme",
+      "audience": "Ürün ve Full-Stack Geliştiricileri",
+      "summary": "Ghostty terminallerini, gömülü tarayıcıyı, 11 SQL veritabanını, Redis'i, Git farklarını, Docker günlüklerini ve yalıtılmış proje VM'lerini tek hızlı yerel masaüstü uygulamasında birleştirin.",
+      "pageTitle": "Full-stack geliştirme için Asura",
+      "description": "Full-stack geliştiriciler için hızlı yerel masaüstü çalışma alanı: Ghostty terminalleri, gömülü Chromium, PostgreSQL, MySQL, SQLite ve ClickHouse, Redis, Git farkları ve hazırlama, Docker günlükleri ve yalıtılmış proje ortamları.",
+      "hero": {
+        "headline": "Tüm yığınınız",
+        "emphasis": "tek pencerede.",
+        "lede": "Bir sunucu çalıştırın, uygulamanızı önizleyin, PostgreSQL ve Redis'i inceleyin ve Git değişikliklerini bir arada gözden geçirin. Aynı panelleri SSH üzerinden hazırlık ortamına yönlendirin.",
+        "alt": "Yerel geliştirme, hazırlık, üretim ve Docker kabuklarını yan yana gösteren Asura çoklu sunucu terminal ızgarası"
+      },
+      "comparisons": [
+        {
+          "before": "Terminal, Chrome, TablePlus, bir Redis arayüzü, Docker Desktop ve bir Git istemcisi arasında sürekli Alt-Tab yapmak.",
+          "after": "Her aracın yerel olduğu ve aynı bağlantılara bağlandığı proje başına tek çalışma alanı düzenini bölüp kaydedin."
+        },
+        {
+          "before": "Dizüstünüzdeki projeler arasında çakışan Node.js, Python veya PostgreSQL sürümleriyle uğraşmak.",
+          "after": "macOS'ta her projeye kendi bağımlılıkları ve araçlarıyla kalıcı bir Linux VM verin."
+        },
+        {
+          "before": "Sadece SQL tablolarına, Redis anahtarlarına ve SFTP sunucularına bakmak için ayrı abonelikler ödemek.",
+          "after": "11 SQL veritabanı motoru, Redis, SFTP, S3 ve SMB dosyaları, Docker, Kubernetes ve Git yerleşik ve açık kaynaklıdır."
+        }
+      ],
+      "examples": {
+        "sql": {
+          "label": "SQL tabloları",
+          "title": "PostgreSQL, MySQL, SQLite veya ClickHouse tablolarını satır içi inceleyip düzenleyin",
+          "scenario": "Yerelde bir ödeme akışını mı test ediyorsunuz yoksa hazırlık ortamında bir geçişi mi doğruluyorsunuz? Satırları filtrelemek, değerleri yerinde düzenlemek, tablo yapısını incelemek ve şema duyarlı SQL çalıştırmak için terminalinizin hemen yanında Veritabanı'nı açın.",
+          "points": [
+            "{databases} için yerleşik destek.",
+            "Yerel olarak bağlanın veya kayıtlı herhangi bir SSH bağlantısı üzerinden sorunsuzca tünelle bağlanın.",
+            "Panelden ayrılmadan Veri, Yapı ve Dizinler arasında geçiş yapın."
+          ],
+          "alt": "Asura içinde satır içi düzenleyici ve SQL sorgu çubuğuna sahip PostgreSQL tablo tarayıcısı"
+        },
+        "redis": {
+          "label": "Redis anahtarları",
+          "title": "API günlüklerinin yanında Redis'teki önbellekli oturumları ve TTL değerlerini hata ayıklayın",
+          "scenario": "Bir API sürekli eski kullanıcı durumu döndürüyor. Anahtarları taramak, hash ve JSON ağaçlarını incelemek, kalan TTL sürelerine bakmak veya pub/sub kanallarını canlı izlemek için Docker ya da terminal günlüklerinizin yanında Redis'i açın.",
+          "points": [
+            "Hash, liste, küme, sıralı küme, akış, JSON ağacı ve zaman serisi için tür duyarlı görünümler.",
+            "TTL değerlerini inceleyip ayarlayın veya alanları doğrudan düzenleyin; Standalone, Sentinel ve Cluster kurulumlarıyla çalışır.",
+            "Veritabanınızı, Redis'i ve Docker günlük akışını kayıtlı bir hata ayıklama ekranında yan yana açık tutun."
+          ],
+          "alt": "Taranan anahtarları, TTL değerlerini, hash alan değerlerini ve satır içi düzenleyiciyi gösteren Asura Redis paneli"
+        },
+        "git": {
+          "label": "Git değişiklikleri",
+          "title": "Yerel Git panelinde farkları inceleyin, parçaları hazırlayın ve worktree'leri yönetin",
+          "scenario": "Bir dalı göndermeden önce başka bir uygulama açmadan hazırlanmamış değişiklikleri inceleyin, tam olarak istediğiniz parçaları hazırlayın, commit geçmişine bakın, dal değiştirin veya Git worktree'leri arasında geçiş yapın.",
+          "points": [
+            "Yerel fark görüntüleyici, parça hazırlama, dallar, stash, worktree, rebase, cherry-pick, bisect, blame ve commit imzalama.",
+            "Git farkınızın ve gömülü tarayıcınızın hemen yanında Ghostty terminallerinde yerel geliştirme sunucularını çalıştırın.",
+            "Not: Git paneli şu anda macOS'ta sunulmaktadır; Linux desteği planlanmaktadır."
+          ],
+          "alt": "Dallar, worktree'ler, hazırlanmış/hazırlanmamış dosya ağacı ve sözdizimi vurgulu fark görüntüleyici içeren Asura Git paneli"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Asura kod editörümün veya IDE'min yerini mi alır?",
+          "a": "Hayır — VS Code, Neovim, JetBrains veya sevdiğiniz herhangi bir editörü kullanmaya devam edin. Asura etrafındaki dağınıklığın yerini alır: terminaller, SSH tünelleri, veritabanı arayüzleri, Redis araçları, Docker ve Kubernetes panoları ve VPN değiştiriciler."
+        },
+        {
+          "q": "Kabuğumdan doğrudan bir proje klasörü açabilir miyim?",
+          "a": "Evet. Ayarlar'dan veya Linux paketinden CLI yardımcısını kurun, ardından bir klasörü doğrudan çalışma alanında açmak için asura open PATH komutunu çalıştırın."
+        },
+        {
+          "q": "Kutudan çıktığı anda hangi veritabanı motorları dahildir?",
+          "a": "{databases} ve buna ek olarak özel bir Redis anahtar ve pub/sub tarayıcısı."
+        }
+      ]
+    },
+    "ai-agent": {
+      "label": "Güvenli Yapay Zeka Operasyonları",
+      "audience": "Gerçek Sistemlerde Yapay Zeka Kullanan Ekipler",
+      "summary": "Sor modu onayları, anında klavye devralma ve kimlik bilgisi kasalarıyla terminallerinizde, SSH yönlendirmeli tarayıcılarınızda, veritabanlarınızda ve kümelerinizde uygulama içi bir Yapay Zeka Ajanı çalıştırın.",
+      "pageTitle": "Güvenli yapay zeka destekli sunucu ve geliştirme iş akışları için Asura",
+      "description": "Gerçek SSH terminallerinde, özel tarayıcılarda, veritabanlarında ve Kubernetes kümelerinde çalışan isteğe bağlı uygulama içi Yapay Zeka Ajanı — açık onay istemleri, anında klavye devralma, kasa destekli kimlik bilgileri ve localhost MCP ile.",
+      "hero": {
+        "headline": "İstediğiniz an",
+        "emphasis": "durdurabileceğiniz ajan.",
+        "lede": "Aynı çalışma alanında başarısız bir dağıtımı yapay zeka ile inceleyin. Sor modunda önerilen değişiklikleri gözden geçirin ve tek tuşla terminali geri alın.",
+        "alt": "Bir SSH terminalinin yanında gömülü tarayıcıda fleet.example.dev adresini açmak için onay bekleyen Asura Yapay Zeka Ajanı"
+      },
+      "comparisons": [
+        {
+          "before": "Terminal çıktısını, SQL hatalarını ve ekran görüntülerini ayrı bir yapay zeka sohbet penceresine kopyalayıp yapıştırmak.",
+          "after": "Ajan etkin çalışma alanının terminallerini, SSH yönlendirmeli tarayıcı sayfalarını, veritabanlarını ve kümelerini doğrudan görür — sunucu ajanı gerekmez."
+        },
+        {
+          "before": "Özerk bir CLI ajanının incelenmemiş kabuk komutları çalıştırmasına veya ortam gizli bilgilerini yanlışlıkla sızdırmasına izin vermek.",
+          "after": "Durum değiştiren eylemler Sor modunda tıklamanızı bekler, ajan oturum tanıtıcılarını kullanır ve yazmaya başladığınızda terminal anında size döner."
+        },
+        {
+          "before": "Başka bir kapalı yapay zeka aboneliğine ödeme yapmak veya hassas günlükleri üçüncü taraf bulut proxy'sinden geçirmek.",
+          "after": "Kendi API anahtarınızı getirin, Ollama ile %100 yerel çalıştırın veya isteğe bağlı localhost MCP sunucusuyla Claude Code ya da Codex bağlayın."
+        }
+      ],
+      "examples": {
+        "approval": {
+          "label": "Onaylar",
+          "title": "Tam hedef ve fark önizlemesi gözünüzün önündeyken her değişikliği onaylayın",
+          "scenario": "Ajandan başarısız bir yayını incelemesini veya bir dağıtımı ölçeklendirmesini isteyin. Sor modunda önce salt okunur kanıtları toplar, ardından bir şey çalıştırmadan önce tam kümeyi, kaynağı ve değişikliği gösteren türlendirilmiş bir onay kartında durur.",
+          "points": [
+            "Çalışma alanı başına dört yetenek düzeyi: Kapalı, Sor (değişiklikler için varsayılan), Otomatik (rutin ve salt okunur) ve süre sınırlı Tam erişim.",
+            "Kubernetes ve masaüstü uygulaması otomasyonu siz açıkça etkinleştirene kadar varsayılan olarak Kapalı başlar.",
+            "Sohbete yapıştırılan ham gizli bilgiler, mesajlar bilgisayarınızdan ayrılmadan önce varsayılan olarak sansürlenir."
+          ],
+          "alt": "Hedef kümeyi ve iki replikadan üç replikaya önerilen değişikliği gösteren Kubernetes dağıtım onayı"
+        },
+        "takeover": {
+          "label": "Devralma",
+          "title": "Etkileşimli TUI'leri ve uzak SSH tarayıcılarını kullanın — tek tuşla kontrolü devralın",
+          "scenario": "Ajan terminalinize gerçek tuş vuruşları yazar (vim, CLI sihirbazları ve etkileşimli istemleri yönetir) ve tahmin edilen piksel koordinatları yerine anlamsal erişilebilirlik anlık görüntüleriyle SSH tünelli web uygulamalarında gezinir.",
+          "points": [
+            "Uzak makinelerde sıfır iz: ajan yerelde uygulama içinde çalışır ve normal SSH oturumunuz üzerinden iletişim kurar.",
+            "Ajanın kullandığı bir terminalde herhangi bir tuşa basın; giriş izni anında iptal edilir.",
+            "Görünür sohbet geçmişini veya çalışma alanı bağlamını kaybetmeden konuşma ortasında model değiştirin."
+          ],
+          "alt": "Eylemi İptal Et düğmesiyle vurgulanan production-api terminalinde bir komut çalıştıran Asura Yapay Zeka Ajanı"
+        },
+        "models": {
+          "label": "Modeller ve MCP",
+          "title": "Kendi modelinizi getirin — veya localhost MCP üzerinden Claude Code ve Codex bağlayın",
+          "scenario": "Mevcut sağlayıcı anahtarlarınızı kullanın, Ollama üzerinden yerel açık ağırlıklı modeller çalıştırın ya da harici kodlama ajanlarının birebir aynı çalışma alanı onaylarıyla panellerinizi kullanabilmesi için Asura'nın isteğe bağlı localhost MCP sunucusunu açın.",
+          "points": [
+            "Desteklenen sağlayıcılar: {providers}.",
+            "localhost MCP sunucusu varsayılan olarak kapalıdır; etkinleştirildiğinde harici ajanlar Asura'nın izinlerini, onaylarını ve denetim günlüğünü devralır.",
+            "Yapay zekayı istediğiniz zaman tamamen kapatın — Asura'daki her panel tek başına eksiksiz bir yerel araçtır."
+          ],
+          "alt": "OpenAI uç noktası, varsayılan model ve API anahtarı kimlik doğrulamasını gösteren Yeni Yapay Zeka Sağlayıcısı ayarları"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Asura verilerimi Terion Labs sunucularına gönderir mi?",
+          "a": "Hayır. Asura'nın barındırılan bir yapay zeka proxy'si ve telemetrisi yoktur. Mesajlar ve paylaşılan bağlam yalnızca bilgisayarınızdan seçtiğiniz model sağlayıcısına gider — veya Ollama kullanırken makinenizden hiç çıkmaz."
+        },
+        {
+          "q": "Ajan SSH anahtarlarımı veya veritabanı parolalarımı okuyabilir mi?",
+          "a": "Asura ajana oturum tanıtıcıları verir ve kayıtlı kimlik bilgilerini kasanızda tutar. Terminalde yazdırılan gizli bilgiler bir modelle paylaştığınız çıktıda yine de görünebilir."
+        },
+        {
+          "q": "Ajan bir terminalde yanlış bir şey yapmaya başlarsa onu nasıl durdururum?",
+          "a": "O terminalde yazmaya başlamanız yeterli. Bir tuşa bastığınız anda Asura ajanın giriş iznini derhal iptal eder."
+        }
+      ]
+    }
+  }
+}

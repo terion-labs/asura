@@ -1,0 +1,1066 @@
+{
+  "common": {
+    "brandHomeAria": "Asura ホーム",
+    "navigationAria": "ナビゲーション",
+    "mainNavAria": "メイン",
+    "darkModeAria": "ダークモード",
+    "switchToLight": "ライトモードに切り替え",
+    "switchToDark": "ダークモードに切り替え",
+    "githubAria": "GitHub の Asura",
+    "languageAria": "言語",
+    "languageMenuAria": "言語を選択",
+    "faqDefaultTitle": "よくある質問",
+    "useCaseNotFound": "ユースケースが見つかりません"
+  },
+  "header": {
+    "workspace": "ワークスペース",
+    "ai": "AI と安全性",
+    "security": "セキュリティ",
+    "useCases": "ユースケース",
+    "getStarted": "はじめる",
+    "github": "GitHub",
+    "download": "ダウンロード"
+  },
+  "footer": {
+    "tagline": "ターミナル、サーバー、開発ツールをひとつにまとめたネイティブデスクトップワークスペース。",
+    "useCasesHeading": "ユースケース",
+    "productHeading": "製品",
+    "projectHeading": "プロジェクト",
+    "workspacePanels": "ワークスペースとパネル",
+    "sessionContinuity": "セッション継続性",
+    "vpnsIsolation": "VPN と VM 分離",
+    "aiSafety": "AI と安全性",
+    "security": "セキュリティ",
+    "download": "ダウンロード",
+    "sourceOnGithub": "GitHub のソースコード",
+    "releases": "リリース",
+    "issues": "Issues",
+    "license": "AGPL-3.0-only",
+    "copyright": "© {year} Terion Labs",
+    "builtWith": ".NET 10、Avalonia、libghostty-vt、Chromium によるネイティブ構築。"
+  },
+  "facts": {
+    "archAppleSilicon": "Apple silicon",
+    "fitsMacos": "macOS 13 以降",
+    "fitsDebian": "Debian、Ubuntu",
+    "fitsFedora": "Fedora、RHEL",
+    "fitsAppImage": "アプリ内アップデート対応",
+    "fitsTar": "各種ディストリビューション対応",
+    "providerOpenAiCompatible": "任意の OpenAI 互換エンドポイント",
+    "fileProviderLocalDisk": "ローカルディスク",
+    "networkRouteTailscale": "Tailscale イグジットノード",
+    "networkRouteProxy": "SOCKS5、HTTP、HTTPS プロキシ",
+    "platformShipped": "Apple silicon 搭載の macOS 13 以降",
+    "platformLinux": "X11 または XWayland 上の Linux（x64 / arm64）",
+    "platformUpcoming": "Windows 版は現在開発中です"
+  },
+  "downloadButton": {
+    "downloadForOs": "{os} 版をダウンロード",
+    "download": "ダウンロード",
+    "otherDownloadsAria": "その他のダウンロード",
+    "downloadsMenuAria": "ダウンロード一覧",
+    "upcomingNote": "{upcoming}。"
+  },
+  "downloadSection": {
+    "titleStandalone": "すべてのダウンロード",
+    "titleEmbedded": "Asura をダウンロード",
+    "lede": "無料のオープンソース（AGPL-3.0-only）。macOS・Linux 向けの初期アルファ版を公開中。Windows 版も開発中です。",
+    "macosSubtitle": "Apple silicon · macOS 13 以降",
+    "downloadZip": ".zip をダウンロード",
+    "macosNote": "署名・公証済み。アプリ内で自動更新できます。",
+    "archAria": "プロセッサアーキテクチャ",
+    "linuxSubtitle": "未署名ビルド · X11 または XWayland",
+    "linuxNote": "アプリ内アップデートに対応しているのは AppImage のみです。[インストールガイド](linuxInstall)",
+    "releaseNotes": "リリースノートと SHA-256 チェックサム",
+    "buildFromSource": "ソースからビルド"
+  },
+  "screenshot": {
+    "enlargeAria": "{alt} のスクリーンショットを拡大",
+    "previewAria": "スクリーンショットのプレビュー",
+    "zoomOutAria": "縮小",
+    "zoomInAria": "拡大",
+    "closePreviewAria": "プレビューを閉じる"
+  },
+  "useCaseList": {
+    "titleOthers": "他のユースケースを見る。",
+    "titleDefault": "今すぐ切り替えられる実務ワークフロー。",
+    "lede": "SSH での Linux サーバー管理、Kubernetes クラスター運用、複数クライアントの VPN 切り替え、ローカルでのフルスタック開発まで、日々の業務に Asura がどう馴染むかをご覧ください。"
+  },
+  "sessionContinuity": {
+    "laptop": "ノートPC",
+    "server": "サーバー",
+    "reconnecting": "再接続中…",
+    "reattached": "再アタッチ済み",
+    "connected": "接続済み",
+    "remoteBuild": "リモートビルド",
+    "complete": "完了",
+    "running": "実行中",
+    "captionAttached": "Asura が再アタッチし、切断中に出力されたログを復元します。",
+    "captionOffline": "Wi-Fi が切断されても、サーバー上のビルドは継続します。",
+    "captionStart": "セッション継続性を有効にして SSH 経由でビルドを開始します。",
+    "replayAria": "SSH 再接続を再生",
+    "playAria": "SSH 再接続を再生",
+    "pauseAria": "SSH 再接続を一時停止",
+    "description": "ノートPC の Wi-Fi が切断されている間もサーバー上の tmux でビルドが継続し、Asura が同じシェルに再接続して完了したビルドを表示します。"
+  },
+  "workflowFilm": {
+    "groupAria": "フルスタックデプロイのアニメーション例",
+    "showcaseAria": "Asura デスクトップアプリのプレビュー",
+    "aiAgentTooltip": "AIエージェント",
+    "staging": "ステージング",
+    "development": "開発環境",
+    "bikeCourier": "自転車便",
+    "bookingNumber": "予約 #1042",
+    "bookingFailed": "予約に失敗しました。もう一度お試しください。",
+    "courierBooked": "配送を予約しました",
+    "bookingProgress": "予約中…",
+    "tryAgain": "再試行",
+    "bookCourier": "配送を予約",
+    "loading": "読み込み中…",
+    "ready": "準備完了",
+    "eta": "18分",
+    "replayAria": "アニメーションを再生",
+    "playAria": "アニメーションを再生",
+    "pauseAria": "アニメーションを一時停止",
+    "positionAria": "再生位置",
+    "positionValueText": "{total} 秒中 {current} 秒",
+    "description": "開発者が Tailnet 経由で remote-dev-server から v42 をデプロイします。ステージングでの配送予約が失敗します。開発者は Kubernetes に切り替え、ツールバーから AIエージェント を開きます。エージェントがログから欠落したデータベースカラムを発見します。開発者はステージングの Pod ターミナルで保留中のマイグレーションを承認します。アプリは v42 のまま維持され、再試行が成功します。PostgreSQL には zone_id 7 の予約 1042 が表示されます。",
+    "captions": [
+      "リモート開発サーバーから v42 をデプロイします。",
+      "SSH ホストを切り替えてステージングで予約をテストします。",
+      "予約が失敗しました。API が 500 を返しています。",
+      "AIエージェント に Kubernetes での調査を依頼します。",
+      "ステージング向けの保留中マイグレーションを確認します。",
+      "ステージング Pod でマイグレーション 042 を実行し、v42 を稼働させたままにします。",
+      "ステージングで同じ予約を再試行します。",
+      "PostgreSQL で予約内容とゾーンを確認します。",
+      "PostgreSQL で zone_id 7 の予約 #1042 を確認できました。"
+    ]
+  },
+  "rolloutPanel": {
+    "staging": "ステージング",
+    "cluster": "クラスター",
+    "nodes": "Node",
+    "namespaces": "Namespace",
+    "events": "イベント",
+    "workloads": "ワークロード",
+    "pods": "Pod",
+    "deployments": "Deployment",
+    "replicaSets": "ReplicaSet",
+    "jobs": "Job",
+    "colName": "名前",
+    "colReady": "準備完了",
+    "colNode": "Node",
+    "colStatus": "ステータス",
+    "statusRunning": "実行中",
+    "tabOverview": "概要",
+    "tabLogs": "ログ",
+    "tabPorts": "ポート",
+    "tabActions": "操作",
+    "aiAgent": "AIエージェント",
+    "modeAsk": "確認",
+    "prompt": "デプロイ後に予約が失敗します。ステージングを修正してください。",
+    "readingLogs": "Pod のログを読み取り中…",
+    "checkedLogs": "ログとマイグレーション状態を確認しました",
+    "agentSummary": "v42 は **zone_id** を必要とします。マイグレーション 042 で **bookings** に追加されます。ステージングに適用しますか？",
+    "approvedOnce": "1回のみ承認済み",
+    "approvalRequired": "承認が必要です",
+    "deny": "拒否",
+    "approveOnce": "1回のみ承認",
+    "migrationApplied": "マイグレーション 042 を適用しました",
+    "runningMigration": "マイグレーションを実行中…",
+    "composerPlaceholder": "Asura に質問…"
+  },
+  "panelTour": {
+    "groupAria": "パネル",
+    "panels": {
+      "terminal": {
+        "label": "ターミナル",
+        "alt": "グリッド配置された4つのターミナルパネル：2つの SSH ホスト、ローカルシェル、Docker コンテナ",
+        "text": "Ghostty（libghostty-vt）を採用し Avalonia 上で直接描画するネイティブターミナル。Kitty グラフィックス、クリック可能なリンク、セマンティックプロンプトジャンプ、SSH 越しの tmux・GNU Screen 自動再接続に対応しています。"
+      },
+      "browser": {
+        "label": "ブラウザ",
+        "alt": "SSH 経由で production-api に接続し localhost:3000 を読み込む組み込み Chromium ブラウザパネル",
+        "text": "DevTools と WebAuthn を備えた組み込み Chromium。ホストセレクターで SSH 接続を選ぶだけで、リモートの localhost ポートや内部ホスト名をトンネル越しに直接開けます。Cookie はワークスペースごとに分離されます。"
+      },
+      "database": {
+        "label": "データベース",
+        "alt": "PostgreSQL のテーブルグリッド、インライン行エディタ、SQL バーを表示するデータベースパネル",
+        "text": "PostgreSQL、MySQL、MariaDB、SQLite、SQL Server、ClickHouse、DuckDB、Oracle、Firebird、CockroachDB、Amazon Redshift に対応。テーブル閲覧、行のインライン編集、スキーマ補完付き SQL 実行をローカルでも SSH トンネル経由でも行えます。"
+      },
+      "redis": {
+        "label": "Redis",
+        "alt": "キーのツリー表示と JSON 値ビューを備えた Redis パネル",
+        "text": "データ型に応じた表示、検索、TTL 確認、Pub/Sub を備えたキーブラウザ。JSON 値は文字列ではなくツリーで表示されます。Standalone、Sentinel、Cluster 構成に対応しています。"
+      },
+      "docker": {
+        "label": "Docker",
+        "alt": "コンテナログのストリーミングと検索を行う Docker パネル",
+        "text": "ローカルデーモンやリモートエンジンのコンテナ、イメージ、ボリューム、ネットワークを一覧表示。Linux 版は読み取り専用で、macOS 版ではコンテナ操作も可能です。ログのストリーミング・検索やコンテナ詳細の検査を行えます。"
+      },
+      "kubernetes": {
+        "label": "Kubernetes",
+        "alt": "各 Namespace の Pod と CPU・メモリ使用量を一覧表示する Kubernetes パネル",
+        "text": "kubeconfig のコンテキスト、Namespace、ワークロードをリアルタイム更新で表示。Pod ログのストリーミング、exec ターミナル、ブラウザやデータベースパネルで開けるポートフォワード、レビュー後に適用できるマニフェスト、Helm リリース、Node のドレインに対応しています。"
+      },
+      "git": {
+        "label": "Git",
+        "alt": "ステージ済みファイルと差分ビューを表示する Git パネル",
+        "text": "macOS ではハンク単位のステージング、コミット作成、コミットグラフの追跡が可能。ブランチ、スタッシュ、リベース、チェリーピック、bisect、blame、コンフリクト解決、サブモジュール、署名に対応し、リポジトリ上で直接作業できます。"
+      },
+      "files": {
+        "label": "ファイル",
+        "alt": "リモートディレクトリを一覧表示するファイルパネル",
+        "text": "ローカルディスク、SFTP、FTP、S3、WebDAV、SMB をひとつのファイルパネルで操作。テキスト、画像、PDF、16進ダンプ、アーカイブをプレビューでき、転送はバックグラウンドでキュー管理されパネル移動後も継続します。"
+      },
+      "monitor": {
+        "label": "プロセス",
+        "alt": "プロセスごとの CPU・メモリ使用量を表示するプロセスパネル",
+        "text": "CPU、メモリ、PID を並べ替え・検索できるリアルタイムのプロセス一覧。リモートホストを指定すれば標準の SSH 経由で監視でき、サーバー側へのエージェント導入は不要です。"
+      },
+      "stats": {
+        "label": "統計",
+        "alt": "CPU、プロセスメモリ、ネットワークトラフィックのグラフを表示する統計パネル",
+        "text": "ローカル・リモートを問わず選択したマシンの CPU、プロセスメモリ、ネットワーク送受信量をグラフ化。サーバー側に何かをインストールする必要はありません。"
+      }
+    }
+  },
+  "home": {
+    "metaTitle": "ターミナル、サーバー、開発ツールをひとつのネイティブアプリに",
+    "metaDescription": "Ghostty ターミナル、SSH ルーティング対応ブラウザ、tmux/Screen 自動継続、SQL・Redis クライアント、Docker、Kubernetes、ワークスペース別 VPN、任意の AIエージェントを統合した高速ネイティブワークスペース。サーバー側への導入は不要です。",
+    "heroHeadline1": "ターミナル、サーバー、データを",
+    "heroHeadline2": "ひとつのネイティブウィンドウに。",
+    "heroLede": "自動再接続対応の Ghostty ターミナル、SSH ルーティング対応ブラウザ、SQL・Redis クライアント、Docker、Kubernetes、ワークスペース別 VPN、任意の AIエージェントをネイティブ実装。サーバー側へのインストールは一切不要です。",
+    "seeAllPanels": "10のパネルをすべて見る",
+    "availOpenSource": "オープンソース（AGPL-3.0）",
+    "availEarlyAlpha": "初期アルファ版",
+    "availMacos": "macOS",
+    "availAppleSilicon": "（Apple silicon）",
+    "availAndLinux": " & Linux",
+    "availNoElectron": "Electron 不使用",
+    "whyTitle": "6つのツールと不安定な VPN を、ひとつのアプリに。",
+    "whyLede": "リモートサーバー作業では、ターミナル、手動のポートフォワード、データベース GUI、SFTP クライアント、クラスターダッシュボード、システム全体の VPN をつなぎ合わせるのが当たり前でした。Asura は最初からこれらを一体で設計しています。",
+    "advantages": [
+      {
+        "title": "すべてのツールが標準の SSH で動作",
+        "text": "Asura の各パネルにはホストセレクターがあります。ターミナル、ブラウザ、データベース、Docker、ファイル、プロセス監視をローカルから SSH 接続へ切り替えるだけで、そのセッション越しに動作します。サーバー側への導入は不要です。"
+      },
+      {
+        "title": "ssh -L なしでリモートの localhost を閲覧",
+        "text": "開発サーバーや内部ダッシュボードがリモートマシンの localhost:3000 で待ち受けているとき、Asura の組み込み Chromium パネルでその SSH ホストを選びアドレスを入力するだけ。通信も DNS 解決もサーバー側で行われます。"
+      },
+      {
+        "title": "スリープ、Wi-Fi 切断、再起動後もセッションを維持",
+        "text": "リモートターミナルはサーバー上にある管理対象の tmux または GNU Screen セッション内で動作します。PC を閉じても、ネットワークを切り替えても、Asura を再起動しても、ジョブは継続しスクロールバック付きで自動再アタッチします。"
+      },
+      {
+        "title": "ワークスペースごとに VPN と VM を分離",
+        "text": "ノートPC のルーティングテーブルに触れることなく、あるワークスペースは WireGuard、別のワークスペースは Tailscale や Cisco AnyConnect に同時接続できます。永続的な Linux VM 内でワークスペースを動かすことも可能です。"
+      }
+    ],
+    "engineeringStrip": "**.NET 10**、**Avalonia**、**libghostty-vt**、**Chromium** でネイティブ構築 — Electron なし、Node.js サイドカーなし、テレメトリなし、[暗号化ローカルストレージ](security)、**AGPL-3.0-only**。",
+    "panelsTitle": "10のネイティブツール。ひとつのホストセレクター。",
+    "panelsLede": "自由にドッキング・分割したレイアウトをスクリーンとして保存し、ワンクリックで復元。どのパネルもローカルマシンや SSH サーバーに向けられます。",
+    "panelsMore": "対応スタックとプラットフォーム一覧",
+    "continuityTitle": "ノートPC を閉じても、",
+    "continuityEmphasis": "ビルドは止まりません。",
+    "continuityLede": "リモートターミナルはサーバーに既存の `tmux` や GNU Screen 内で動き続けます。Wi-Fi が切れても、回線を切り替えても、Asura を再起動しても、スクロールバックを残したまま途中から再開できます。",
+    "continuityPoints": [
+      {
+        "lead": "自動 SSH 再接続：",
+        "body": "管理対象の `asura-*` セッションは他の tmux・Screen セッションと分離され、どちらも存在しない環境では通常の SSH にクリーンにフォールバックします。"
+      },
+      {
+        "lead": "保存済みスクリーンとセッション復元：",
+        "body": "ターミナル、ブラウザ、SQL、ログのレイアウト全体をワンクリックで再開。閉じたタブの再オープンやクラッシュ復旧にも対応しています。"
+      }
+    ],
+    "continuityMore": "SSH と継続性の活用例を見る",
+    "networkingTitle": "2つの VPN。1台のノートPC。",
+    "networkingEmphasis": "競合はゼロ。",
+    "networkingLede": "仕事用、個人用、ステージング、クライアント環境を同時に開いたまま作業できます。それぞれ独立したタブ、暗号化されたブラウザ Cookie、ユーザー空間ネットワーク経路を持ちます。",
+    "networkingPoints": [
+      {
+        "lead": "ワークスペース別 VPN：",
+        "body": "WireGuard、OpenVPN、Cisco AnyConnect、Tailscale イグジットノード、SOCKS5/HTTP プロキシをワークスペース単位で割り当て可能。ホストのルーティングテーブルや他アプリには影響しません。"
+      },
+      {
+        "lead": "組み込みキルスイッチ：",
+        "body": "トンネルが切断されると、直接接続へ静かにフォールバックするのではなく、そのワークスペースの経路通信を確実に遮断します。"
+      },
+      {
+        "lead": "オプションの Linux VM 分離：",
+        "body": "macOS ではワークスペースを専用の永続 Linux VM 内で実行可能。明示的にマウントしたホストフォルダだけが VM 内から参照できます。"
+      }
+    ],
+    "networkingMore": "複数クライアント VPN と VM の活用例を見る",
+    "isolationTabsAria": "ワークスペース分離のビュー",
+    "isolationTabNetwork": "ワークスペース別 VPN",
+    "isolationTabVm": "分離された Linux VM",
+    "isolationShots": {
+      "network": {
+        "alt": "Corporate AnyConnect を選択し、キルスイッチを有効にしてワークスペース専用 VPN 経路を設定した Field ワークスペースのネットワーク設定",
+        "caption": "Field は Corporate AnyConnect を使用中。トンネルが切れると、キルスイッチがこのワークスペースの経路通信を遮断します。"
+      },
+      "vm": {
+        "alt": "ワークスペースを分離のスイッチ、ubuntu:24.04 イメージ、明示的なホストフォルダマウントを表示する Asura ワークスペースエディタ",
+        "caption": "分離されたワークスペースには専用のカーネル、ファイルシステム、ネットワーク名前空間が割り当てられます。"
+      }
+    },
+    "agentTitle": "ツールの中で動くエージェント。",
+    "agentEmphasis": "勝手な操作はしません。",
+    "agentLede": "ローカルファイルしか見えないエディタのサイドバーとは異なり、Asura のインプロセスエージェントは開いているターミナル、SSH 経由のブラウザ、データベース、クラスター上で厳格な権限管理のもと動作します。",
+    "agentShotAlt": "Asura の Kubernetes パネルの隣で、AIエージェントが Deployment のレプリカ数を2から3へスケールする提案と「拒否」「1回のみ承認」ボタンを表示している様子",
+    "agentShotCaption": "確認モードの承認カード：実行前に正確な対象と差分が表示され、シークレットはデフォルトでモデルから隠されます。",
+    "agentRows": [
+      {
+        "title": "リモートサーバーへのフットプリントゼロ",
+        "body": "エージェントは Asura 内のローカルで動作し、標準の SSH 経由で操作します。実際のキー入力を送るため対話プロンプト、`vim`、TUI も扱え、SSH ルーティングされたブラウザ経由で社内 Web ページも検査できます。"
+      },
+      {
+        "title": "状態を変える前に必ず確認",
+        "body": "確認モードでは、コマンド、ファイル編集、SQL 書き込み、Kubernetes 変更はいずれも承認待ちになります。Kubernetes とデスクトップ操作は初期状態でオフ。ターミナルで任意のキーを押せば即座に入力制御を取り戻せます。"
+      },
+      {
+        "title": "自分のキー、自分のモデル、あるいは完全オフ",
+        "body": "エージェントはセッションハンドル経由で保存済み接続を扱います。Anthropic、OpenAI、Ollama、OpenRouter、GitHub Copilot を利用でき、localhost MCP 経由で外部エージェントを接続することも、AI を完全にオフにすることもできます。"
+      }
+    ],
+    "agentMore": "権限、シークレット、MCP の仕組みを見る",
+    "securityTitle": "SSH トンネルのその先まで、",
+    "securityEmphasis": "しっかり保護。",
+    "securityLede": "SSH はサーバーへの通信を暗号化します。Asura はノートPC に残るデータも守ります。",
+    "securityPoints": [
+      {
+        "lead": "保存時暗号化。",
+        "body": "新しいプロファイルでは、接続設定、キャッシュされたファイルプレビュー、保存済みブラウザセッションがデフォルトで暗号化されます。"
+      },
+      {
+        "lead": "資格情報はボールトに隔離。",
+        "body": "パスワードや鍵を接続設定から分離して保管し、保存済みシークレットへのアクセスを監査ログに記録します。"
+      },
+      {
+        "lead": "離席時に自動ロック。",
+        "body": "暗号化キーを保護する起動 PIN を設定でき、無操作で自動ロックされるまでの時間も選べます。"
+      }
+    ],
+    "securityMore": "Asura のデータ保護の仕組みを見る",
+    "securityShotAlt": "アプリ暗号化が有効で5分のアイドルロックを設定した Asura の「セキュリティとシークレット」設定",
+    "securityShotCaption": "セッション履歴はデフォルトでオフです。有効にすると名前と場所を記録しますが、コマンド、ターミナル出力、資格情報は含まれません。",
+    "faqTitle": "よくある質問",
+    "faqs": [
+      {
+        "q": "サーバー側に何かインストールする必要がありますか？",
+        "a": "いいえ。リモート操作はすべて標準の SSH と SFTP 経由で動作します。セッション継続性はサーバー上の既存の tmux または GNU Screen を使い、プロセス・リソース監視は通常の SSH コマンドで取得、エージェントも通常の PTY を操作します。デーモンもサイドカーも追加ポートも不要です。"
+      },
+      {
+        "q": "Wi-Fi が切れたとき、セッション継続性はどう機能しますか？",
+        "a": "ホストで継続性を有効にすると、Asura はリモートシェルをサーバー上の管理対象 asura-* tmux または GNU Screen セッションに接続します。ノートPC のスリープ、回線切り替え、再起動が起きてもリモートプロセスは継続し、スクロールバックを保持したまま再アタッチします。tmux も Screen もない場合は通常の SSH セッションへクリーンにフォールバックします。"
+      },
+      {
+        "q": "Ghostty + Chrome + TablePlus + Lens + Claude Code の組み合わせと何が違いますか？",
+        "a": "サーバー接続やクライアント切り替えのたびに環境を組み直す必要がありません。ひとつの SSH 接続をターミナル、プライベートブラウザ、データベースクライアント、ファイル、プロセス監視で共有し、保存済みスクリーンで環境全体をワンクリック復元。さらにワークスペース別 VPN でクライアントのネットワークと Cookie を完全に分離できます。"
+      },
+      {
+        "q": "AI なしで Asura を使えますか？",
+        "a": "はい。ターミナル、SSH ルーティング対応ブラウザ、11種類のデータベースエンジン、Redis、Docker、Kubernetes、Git、ファイル、監視、セッション継続性、ワークスペース別 VPN まで、AI プロバイダーを一切設定せずに全パネルを利用できます。"
+      },
+      {
+        "q": "現在サポートされているプラットフォームは？",
+        "a": "Asura は初期アルファ版として、{shipped} 向けの署名・公証済みビルドと、{linux} 向けの未署名ビルド（.deb、.rpm、AppImage、.tar.gz）を提供しています。Linux 版の Docker パネルは読み取り専用で、Git パネルと分離ワークスペースは現在 macOS のみ対応です。{upcoming}。"
+      }
+    ]
+  },
+  "workspace": {
+    "metaTitle": "ワークスペース、パネル、継続性、分離",
+    "metaDescription": "Asura の10のネイティブパネル、tmux/Screen 自動セッション継続性、保存済みワークスペースレイアウト、ワークスペース別 VPN、永続 Linux VM 分離、保存時暗号化、対応データベース・プロトコルをご紹介します。",
+    "heroHeadline": "プロジェクトごとに、",
+    "heroEmphasis": "ひとつのワークスペース。",
+    "heroLede": "パネルレイアウト、SSH セッション、ブラウザプロファイル、ネットワーク経路をまとめて保存。プロジェクトを切り替えるたびにそのまま再開できます。",
+    "heroCta": "10のパネルをすべて見る",
+    "topicsAria": "ワークスペースのトピック",
+    "topics": {
+      "panels": "ネイティブパネル",
+      "continuity": "継続性",
+      "isolation": "分離",
+      "security": "ローカルデータ",
+      "stack": "互換性"
+    },
+    "panelsTitle": "ひとつのウィンドウに10のネイティブツール。",
+    "panelsLede": "パネルを選んで実際の動作を確認できます。スクリーンショットをクリックすると拡大表示します。",
+    "continuityTitle": "PC を閉じても、ビルドは止まらない。",
+    "continuityLede": "Wi-Fi を切り替えても、ノートPC をスリープしても、Asura を再起動しても、リモートジョブは稼働し続けます。",
+    "continuityRows": [
+      {
+        "title": "サーバー上の管理対象 tmux・GNU Screen",
+        "body": "SSH ホストでセッション継続性を有効にすると、Asura はサーバーに既存の tmux または Screen 上で管理対象 `asura-*` セッションとしてリモートターミナルを実行します。再接続時には実行中のジョブとスクロールバックが自動再アタッチされ、専用デーモンは不要。未インストール環境では標準の SSH にフォールバックします。"
+      },
+      {
+        "title": "保存済みスクリーン、起動時復元、クラッシュ復旧",
+        "body": "ターミナル、ブラウザ、SQL クライアント、ログの分割構成を名前付きスクリーンとして保存し、ワンクリックで環境全体を再開。起動時のセッション復元、閉じたタブの再オープン、クラッシュ復旧も備えています。"
+      },
+      {
+        "title": "コマンドパレットとグローバル クイックターミナル",
+        "body": "キーボード操作だけで任意のパネル、SSH ホスト、保存済みスクリーン、最近のセッションへ瞬時に移動。グローバルホットキー（macOS および Linux X11）で作業中の最前面にクイックターミナルを呼び出せます。"
+      },
+      {
+        "title": "暗号化された独立ブラウザプロファイル",
+        "body": "ワークスペースごとに Cookie とサイトストレージが分離されるため、ステージング、本番、複数クライアントのアカウントに同時ログインしたまま安全に使い分けられます。"
+      }
+    ],
+    "continuityShotAlt": "名前付きワークスペースと保存済みマルチパネルレイアウトを表示する Asura のワークスペース・スクリーン設定",
+    "continuityShotCaption": "起動時のセッション復元、色分けされたワークスペース、保存済みマルチパネルスクリーン。",
+    "isolationTitle": "どのツールにプライベートネットワークが必要ですか？",
+    "isolationLede": "ブラウザパネル単体を SSH 経由にする、ワークスペース全体に専用 VPN を割り当てる、あるいは永続的な Linux VM 内で実行する――必要な範囲で選べます。",
+    "boundaries": [
+      {
+        "title": "パネル単位の SSH トンネル",
+        "alt": "SSH 経由で production-api に接続し localhost:3000 を読み込む組み込み Chromium ブラウザパネル",
+        "text": "ブラウザパネルで SSH 接続を選ぶだけで、リモートの localhost ポートや内部ホスト名を直接開けます。他のパネルは引き続きローカルネットワークを使用します。"
+      },
+      {
+        "title": "ワークスペース単位の VPN・プロキシ",
+        "alt": "Corporate AnyConnect を選択し、キルスイッチを有効にしてワークスペース専用 VPN 経路を設定した Field ワークスペースのネットワーク設定",
+        "text": "WireGuard、OpenVPN、Cisco AnyConnect、Tailscale、またはプロキシをワークスペースに割り当て。通信はユーザー空間で完結しホストのルーティングテーブルを変更せず、キルスイッチで保護されます。"
+      },
+      {
+        "title": "分離された永続 Linux VM",
+        "alt": "ワークスペースを分離を有効にし、ubuntu:24.04 とホストフォルダのマウントを表示するワークスペースエディタ",
+        "text": "macOS 上でワークスペースを専用の永続 Linux VM 内で実行します。ubuntu:24.04 などの起動可能な OCI イメージを選び、そのプロジェクトに必要なフォルダだけをマウントできます。"
+      }
+    ],
+    "securityTitle": "ワークスペースのデータはどう保存されますか？",
+    "securityBody": "新しいプロファイルでは設定、キャッシュされたプレビュー、保存済みブラウザセッションがデフォルトで暗号化され、資格情報はボールトに保管されます。起動 PIN やアイドル時の自動ロック時間も設定可能です。",
+    "securityMore": "Asura のデータ保護の仕組みを見る",
+    "stackTitle": "対応ツールとプラットフォーム。",
+    "stackDatabasesTitle": "データベースとキャッシュ",
+    "stackDatabasesBody": "{databases} に加え、キー検索・TTL 確認・Pub/Sub 対応の専用 Redis ブラウザを内蔵。",
+    "stackFilesTitle": "ファイルプロトコル",
+    "stackFilesBody": "{fileProviders} に対応し、閲覧・プレビュー・バックグラウンド転送キューを利用できます。",
+    "stackNetworkTitle": "ネットワーク経路",
+    "stackNetworkBody": "{networkRoutes} 向けのユーザー空間エンジンを内蔵。",
+    "stackPlatformsTitle": "デスクトッププラットフォーム",
+    "stackMacos": "**macOS:** {shipped}（署名・公証済み、アプリ内アップデート対応）。",
+    "stackLinux": "**Linux:** {linux}（未署名の初期アルファ版。現在 Docker パネルは読み取り専用、Git パネルと分離ワークスペースは macOS のみ対応）。",
+    "stackWindows": "**Windows:** {upcoming}。",
+    "stackDownloadMore": "お使いのプラットフォーム向けにダウンロード"
+  },
+  "security": {
+    "metaTitle": "ワークスペースのセキュリティとプライバシー",
+    "metaDescription": "Asura がローカルデータをどう暗号化し、SSH 資格情報をどう扱い、クライアントネットワークをどう分離し、AIエージェントのアクセスとモデルへの送信内容をどう制御するか解説します。",
+    "heroHeadline": "Asura が守る、",
+    "heroEmphasis": "あなたのワークスペース。",
+    "heroLede": "資格情報はローカルのボールトに保管し、クライアントネットワークを分離。AIエージェントが見られる情報と実行できる操作も自分で制御できます。",
+    "heroCta": "暗号化コードを確認する",
+    "topicsAria": "セキュリティのトピック",
+    "topics": {
+      "device": "ローカルデータ",
+      "credentials": "資格情報",
+      "isolation": "クライアント分離",
+      "vpn": "VPN キルスイッチ",
+      "agent": "AI アクセス",
+      "data": "外部送信データ"
+    },
+    "deviceTitle": "ノートPC を紛失したらどうなりますか？",
+    "deviceP1": "新しい Asura プロファイルでは、接続設定とキャッシュされたファイルプレビューがそれぞれ個別のランダム鍵でデフォルト暗号化されます。終了時には Cookie、サイトストレージ、閲覧履歴を含む保存済みブラウザセッションも暗号化されます。",
+    "deviceP2": "Asura を開いたまま離席する場合も、アイドルロックで第三者によるセッション操作を防げます。**設定 → セキュリティとシークレット** から起動 PIN とタイムアウトを設定してください。",
+    "deviceShotAlt": "暗号化が有効、5分のアイドルロック、セッション履歴の保持設定を表示する「セキュリティとシークレット」設定",
+    "deviceShotCaption": "セッション履歴はデフォルトでオフです。この例では最大100件を30日間保持します。履歴に記録されるのは名前と場所のみで、コマンド、出力、資格情報は除外されます。",
+    "pinSummary": "PIN はどのように鍵を保護しますか？",
+    "pinP1": "システムボールト利用時、Asura は PIN とボールト内のシークレットを組み合わせて 600,000 回の PBKDF2 を実行し、暗号化鍵をラップする鍵を導出します。連続して誤入力すると再起動をまたいで遅延が長くなります。",
+    "pinP2": "起動時に鍵がシールされている場合、開くには PIN が必要です。対応する Mac では、アイドルロック後の解除に Touch ID を使用できます。",
+    "pinLink": "起動時保護の実装を確認する",
+    "clipboardSummary": "ターミナルのプログラムがクリップボードを変更することはありますか？",
+    "clipboardP1": "ターミナルプロファイルにはクリップボードの読み取り・書き込みを個別に制御する設定があります。書き込みを「確認」に設定すれば、プログラムがクリップボードを上書きする前にリクエストを確認できます。",
+    "clipboardP2": "貼り付け時、Asura は Escape などの制御文字をスペースに置換します。改行はそのまま保持されるため、複数行コマンドを貼り付ける際は事前に内容を確認してください。",
+    "credentialsTitle": "資格情報はどこに保存されますか？",
+    "credentialsP1": "Asura は SSH パスフレーズ、データベースパスワード、VPN 資格情報、API キーを macOS Keychain または Linux Secret Service に保存します。システムストアが利用できない場合、新しいプロファイルではパスフレーズで保護された暗号化ローカルボールトを使用できます。",
+    "credentialsFlowTitle": "保存済みパスワードが OpenSSH に渡される仕組み",
+    "credentialsFlow": [
+      {
+        "title": "接続",
+        "body": "プロファイルは保存済みパスワードへの参照だけを保持します。"
+      },
+      {
+        "title": "ワンタイムチケット",
+        "body": "この接続用のチケットは30秒で失効します。"
+      },
+      {
+        "title": "ボールト",
+        "body": "Asura はチケットを検証したうえでパスワードを取得します。"
+      },
+      {
+        "title": "OpenSSH",
+        "body": "ヘルパーがパスワードをコマンドラインに出さずにプロンプトへ応答します。"
+      }
+    ],
+    "credentialsP2": "Asura はボールトへのアクセスをローカルの監査ログに記録します。ログには資格情報の仮名のみが記録され、値は含まれません。",
+    "credentialsP3": "**SSH ホスト鍵。** 新しいホスト鍵は確認を求められ、信頼した鍵がピン留めされます。鍵が変化した場合は、受け入れる前にサーバー管理者にフィンガープリントを確認してください。",
+    "credentialsLink": "資格情報ブローカーの設計を読む",
+    "isolationTitle": "2つのクライアントをどう分離しますか？",
+    "isolationP1": "クライアントごとに専用のブラウザプロファイルとネットワーク経路を持つワークスペースを作成します。両クライアントが同じプライベート IP 帯域を使っていても、同一アドレスの2つのダッシュボードに別々の Cookie で同時ログインできます。一時的なログインには、パネルを閉じると破棄されるプライベートブラウザプロファイルを使えます。",
+    "isolationP2": "ファイルシステムやカーネルの分離が必要なプロジェクトでは、macOS 上の永続 Linux VM でワークスペースを実行できます。マウントするホストフォルダを明示的に選択でき、マウントしたフォルダのみがゲストと共有されます。",
+    "isolationShotAlt": "Linux 分離を有効にし、OCI イメージセレクターとホストフォルダマウントを表示するワークスペースエディタ",
+    "isolationLink": "クライアント向けワークスペース構成を見る",
+    "vpnTitle": "VPN が切断されるとどうなりますか？",
+    "vpnP1": "キルスイッチが有効な場合、Asura は再接続されるまでワークスペース経路を使う通信をブロックします。他のワークスペースはそれぞれの経路を引き続き利用できます。",
+    "vpnRegularTerm": "通常のワークスペース",
+    "vpnRegularDesc": "キルスイッチは経路指定された通信を対象にします。プロキシ設定を無視するプログラムは、コンピュータの通常ネットワーク経由で接続する可能性があります。",
+    "vpnIsolatedTerm": "分離されたワークスペース",
+    "vpnIsolatedDesc": "VM がネットワーク境界でキルスイッチを強制します。トンネル切断時にゲスト内の全プロセスからの通信を確実に止めたい場合に使用します。",
+    "vpnLink": "分離設計を読む",
+    "agentTitle": "AIエージェントは何を見て、何ができますか？",
+    "agentP1": "AI は任意機能です。有効にする場合、ワークスペースごとに各機能単位の権限を設定します。確認モードでは、提案された操作と対象を確認したうえで「1回のみ承認」または「拒否」を選べます。ターミナルでキー入力すればエージェントから即座に制御を取り戻せます。",
+    "agentShotAlt": "ブラウザで fleet.example.dev を開く許可を求める AIエージェントと、「拒否」「1回のみ承認」ボタン",
+    "agentShotCaption": "このリクエストを承認すると、表示されたアドレスへの遷移が1回だけ許可されます。",
+    "agentP2": "Asura は保存済みパスワードを渡すことなく、セッションハンドルをエージェントに提供します。チャットに貼り付けられた既知のシークレットはデフォルトでマスクされます。ただしコマンドが重要な値を出力する可能性があるため、共有するターミナル出力は別途確認してください。",
+    "agentPermissionsLink": "権限モードを比較する",
+    "agentThreatModelLink": "エージェントの脅威モデルを読む",
+    "dataTitle": "マシンの外に何が送信されますか？",
+    "dataLede": "Asura にクラウドアカウントは不要で、利用状況のテレメトリも一切送信しません。",
+    "dataItems": [
+      {
+        "term": "サーバーとサービス",
+        "desc": "コマンド、クエリ、ファイル転送は、各パネルで設定した接続とネットワーク経路を使って指定先のホストにのみ送信されます。"
+      },
+      {
+        "term": "AI プロバイダー",
+        "desc": "メッセージや共有コンテキスト（ターミナル出力や検査したページを含む）は、設定したモデルプロバイダーへ送信されます。ローカルホストのモデルを選べば推論もマシン内で完結します。"
+      },
+      {
+        "term": "外部ツール",
+        "desc": "Asura のローカル MCP サーバーはデフォルトでオフです。有効にすると、接続クライアントがワークスペースの権限範囲でツールを呼び出し結果を受け取れます。その先の送信先は各クライアントが管理します。"
+      },
+      {
+        "term": "アップデート確認",
+        "desc": "アプリ内アップデート対応ビルドは、新しいリリースを確認するために GitHub へ接続します。[アップデートコードを確認](updateCode)。"
+      }
+    ],
+    "finishTitle": "Asura を試す",
+    "finishCta": "macOS・Linux 版をダウンロード"
+  },
+  "ai": {
+    "metaTitle": "AIエージェント、権限、プライバシー",
+    "metaDescription": "ターミナル、SSH ルーティング対応ブラウザ、データベース、Kubernetes クラスター内で動作する Asura の任意インプロセス AIエージェントを解説。明示的な承認、即時キーボード引き継ぎ、資格情報ボールトを備えています。",
+    "heroHeadline": "ツールの中の AI を、",
+    "heroEmphasis": "自分のルールで。",
+    "heroLede": "任意の AIエージェントがターミナル、ブラウザ、データベース、クラスター上で作業を支援。好みのプロバイダーを選ぶか、Ollama でローカルモデルを動かせます。",
+    "heroCta": "権限を比較する",
+    "topicsAria": "AI のトピック",
+    "topics": {
+      "agent": "エージェント制御",
+      "permissions": "権限",
+      "data": "データ共有"
+    },
+    "agentTitle": "エージェントはどう動作しますか？",
+    "agentLede": "エージェントは Asura 内のローカルで動作し、すでに開いているセッションを直接扱います。サーバー側に何もインストールする必要はありません。",
+    "agentShotAlt": "deployment/api を2から3レプリカへスケールする明示的な承認を求める Asura。「拒否」「1回のみ承認」ボタンとシークレットのマスク機能が有効",
+    "agentShotCaption": "Kubernetes 変更に対する確認モードの承認：実行前に正確なクラスター、Namespace、差分が表示され、右下でシークレットのマスクが有効になっています。",
+    "agentRows": [
+      {
+        "title": "本物のターミナルと SSH 経由ブラウザを操作",
+        "body": "既存の SSH セッション越しに実際のキー入力を送るため、対話プロンプト、`vim`、TUI もそのまま操作可能。SSH トンネル経由の Web ページも推測座標ではなくセマンティックなアクセシビリティスナップショットで検査します。"
+      },
+      {
+        "title": "正確な対象を示す型付き承認",
+        "body": "確認モードでは、状態を変更するすべての操作で正確なリソース、コマンド、差分プレビューを表示。「1回のみ承認」か「拒否」をワンクリックで選べます。"
+      },
+      {
+        "title": "瞬時のキーボード引き継ぎ",
+        "body": "エージェントが操作中のターミナルで任意のキーを押すと、入力リースが即座に取り消されます。シェルの操作権を取り合うことはありません。"
+      },
+      {
+        "title": "保存済み資格情報はボールトに保持",
+        "body": "エージェントはセッションハンドル経由で保存済み接続を利用します。接続時には Asura がボールトから資格情報を取得し、チャットに貼り付けられた既知のシークレットはデフォルトでマスクします。"
+      }
+    ],
+    "permissionsTitle": "エージェントが自律的にできることは？",
+    "permissionsLede": "ワークスペースごとに、機能単位で権限レベルを設定できます。",
+    "permissions": [
+      {
+        "level": "オフ",
+        "badge": "無効",
+        "text": "その機能はエージェントから完全に利用できません。Kubernetes とデスクトップアプリ自動化はデフォルトでオフです。"
+      },
+      {
+        "level": "確認",
+        "badge": "変更時のデフォルト",
+        "text": "提案されたコマンド、ファイル編集、SQL 書き込み、クラスター変更はすべて一時停止し、正確な対象を表示して「1回のみ承認」または「拒否」のクリックを待ちます。"
+      },
+      {
+        "level": "自動",
+        "badge": "定型・読み取り専用",
+        "text": "条件を満たす参照や定型操作を確認なしで許可します。他のデスクトップアプリへのクリックやキー入力には引き続き承認が必要です。"
+      },
+      {
+        "level": "フルアクセス",
+        "badge": "時間制限付き",
+        "text": "現在のワークスペース内で、指定した時間だけより広い自律性を明示的に付与します。"
+      }
+    ],
+    "dataTitle": "データはどこへ送信されますか？",
+    "dataLede": "ワークスペースのコンテキストをどのモデルや外部ツールに見せるかは自分で決められます。Asura にホスト型 AI プロキシはなく、利用状況テレメトリも送信しません。",
+    "dataLocalTitle": "コンピュータ内にとどまるデータ",
+    "dataLocalBody": "エージェントはデスクトップアプリ内で動作し、保存済み資格情報は[資格情報ボールト](credentials)に保管されます。なお、ターミナルに出力されたシークレットはモデルと共有する出力に含まれる場合があります。",
+    "dataModelTitle": "選んだモデルだけに送信",
+    "dataModelBody": "メッセージ、選択したターミナル出力、検査したページ内容はマシンから設定済みプロバイダーへ直接送信されます。Ollama を使えば 100% ローカルで完結します。",
+    "dataSupportedNow": "**現在対応中：** {providers}。",
+    "dataComingSoon": "近日対応予定：{providersComingSoon}。",
+    "dataMcpTitle": "localhost MCP 経由の外部エージェント",
+    "dataMcpBody": "Claude Code、Codex、その他の MCP クライアントを使いたい場合は、Asura のオプトイン localhost MCP サーバー（デフォルトはオフ）を有効にしてください。外部ツールもワークスペースとまったく同じ権限、承認プロンプト、監査ログを通ります。",
+    "dataMcpLink": "MCP セットアップガイドを読む"
+  },
+  "start": {
+    "metaTitle": "ダウンロードとはじめ方",
+    "metaDescription": "macOS（Apple silicon）または Linux（.deb、.rpm、AppImage、.tar.gz）向けに Asura をダウンロード。数秒でインストールして最初の SSH ルーティングワークスペースを試せます。",
+    "heroHeadline": "Asura を入手",
+    "heroEmphasis": "macOS と Linux 対応。",
+    "heroLede": "AGPL-3.0-only の無料オープンソース。初期アルファ版は Apple silicon と Linux で動作します。Windows 版も開発中です。",
+    "heroCta": "インストールガイド",
+    "installTitle": "1分で起動して使い始められます。",
+    "installLede": "macOS では zip を展開して Asura をアプリケーションフォルダへドラッグするだけ（署名・公証済み、アプリ内アップデート対応）。Linux では下のパッケージコマンドをコピーしてください。",
+    "installMore": "Linux とサンドボックスの詳細ノート",
+    "installTabsAria": "Linux パッケージ形式",
+    "installTabs": {
+      "deb": {
+        "label": "Debian / Ubuntu (.deb)",
+        "note": "/opt/asura にインストールし、asura を PATH に追加、Chromium のサンドボックスヘルパーを設定します。ARM 環境では linux-x64 を linux-arm64 に置き換えてください。"
+      },
+      "rpm": {
+        "label": "Fedora / RHEL (.rpm)",
+        "note": "/opt/asura にインストールし、asura を PATH に追加、必要なライブラリを構成します。ARM 環境では linux-x64 を linux-arm64 に置き換えてください。"
+      },
+      "appimage": {
+        "label": "AppImage（アプリ内アップデート対応）",
+        "note": "その場で自動更新できます。FUSE（fuse3）とロック解除済みのデスクトップキーリングが必要です。ARM 環境では Asura-aarch64.AppImage を使用してください。"
+      }
+    },
+    "firstSessionTitle": "SSH 越しにリモート localhost を試す。",
+    "firstSessionLede": "Asura の違いを最も早く体感できる手順です。AI API キーは不要です。",
+    "firstSessionSteps": [
+      {
+        "title": "01   SSH ターミナルに接続",
+        "body": "既存の鍵、SSH エージェント、またはパスワードで新しい SSH 接続を作成し、そのホストのターミナルパネルを開きます。"
+      },
+      {
+        "title": "02   ブラウザパネルを同じホストに向ける",
+        "body": "ターミナルの横にブラウザパネルを分割表示し、ホストセレクターを `ローカル` からその SSH 接続へ切り替え、リモートサーバー上のサービス（例：`http://localhost:3000`）を開きます。"
+      },
+      {
+        "title": "03   レイアウトをスクリーンとして保存",
+        "body": "同じホストに向けたデータベース、Docker、またはプロセスパネルを追加してスクリーンを保存すれば、次回から環境全体をワンクリックで開けます。"
+      }
+    ],
+    "firstSessionMore": "全パネルとワークスペース機能を見る",
+    "faqTitle": "インストール・プラットフォーム FAQ",
+    "faqs": [
+      {
+        "q": "SSH ターミナルは接続できるのに、ブラウザパネルからサーバーの localhost に届きません。",
+        "a": "ブラウザパネルのホストセレクターが「ローカル」ではなく対象の SSH 接続になっているか、サービスがそのポートで待ち受けているか、SSH サーバーで TCP フォワーディング（AllowTcpForwarding yes）が許可されているか確認してください。"
+      },
+      {
+        "q": "どの Linux パッケージを選べばよいですか？",
+        "a": "Debian/Ubuntu なら .deb、Fedora/RHEL なら .rpm をおすすめします。どちらも Chromium のサンドボックスヘルパーを自動設定します（非特権ユーザー名前空間が制限される Ubuntu 24.04 以降で必要）。アプリ内アップデートが必要なら AppImage、その他のディストリビューションでは .tar.gz を使用してください。"
+      },
+      {
+        "q": "現時点での macOS 版と Linux 版の違いは何ですか？",
+        "a": "{shipped} 向け Asura には、Git パネル、分離ワークスペース、署名済みビルド、アプリ内アップデートが含まれます。{linux} 向けの初期ビルドは未署名で、Docker パネルは読み取り専用です。{upcoming}。"
+      },
+      {
+        "q": "リモートサーバーや AI なしで、完全にローカルだけで使えますか？",
+        "a": "はい。ローカルの Ghostty ターミナルを開き、ブラウザでローカル開発サーバーを確認し、ローカルの SQLite・PostgreSQL・Docker を閲覧してマルチパネルレイアウトを保存する――すべて AI 未設定のままで利用できます。"
+      }
+    ],
+    "onwardBuild": "GitHub でソースからビルド",
+    "onwardAi": "AI と権限の仕組みを読む →"
+  },
+  "useCasePage": {
+    "exploreAllPanels": "10のパネルをすべて見る",
+    "overviewTopic": "概要",
+    "tableBefore": "これまで",
+    "tableAfter": "Asura なら",
+    "faqTitle": "{label} FAQ"
+  },
+  "useCases": {
+    "remote-servers": {
+      "label": "SSH とリモートサーバー",
+      "audience": "バックエンド・システムエンジニア向け",
+      "summary": "ブラウザパネルでリモートの localhost を開き、SFTP でファイルを閲覧、プロセスを監視、Wi-Fi が切れてもビルドを継続。サーバー側への導入は不要です。",
+      "pageTitle": "SSH・リモート Linux サーバー向け Asura",
+      "description": "ひとつのネイティブデスクトップウィンドウでリモート Linux サーバーを管理。Ghostty SSH ターミナル、リモート localhost 用 SSH 経由ブラウザ、SFTP ファイル、リアルタイムプロセス統計、サーバーエージェント不要の tmux/Screen 自動継続。",
+      "hero": {
+        "headline": "ひとつの SSH ホストに、",
+        "emphasis": "すべてのツールを。",
+        "lede": "同じ SSH 接続のままリモートの localhost を閲覧し、ファイルを編集、データベースをクエリ、プロセスを監視。サーバー側にインストールするものは何もありません。",
+        "alt": "production-api、staging-web、local-dev、Docker コンテナに接続された4つのネイティブ Asura ターミナルの分割グリッド"
+      },
+      "comparisons": [
+        {
+          "before": "リモート開発サーバーや管理パネルを開くたびに ssh -L 3000:localhost:3000 を実行している。",
+          "after": "Asura のブラウザパネルで SSH ホストを選び localhost:3000 をそのまま開くだけ。DNS も通信もサーバー側で解決されます。"
+        },
+        {
+          "before": "ノートPC のスリープや Wi-Fi 切断で、20分かけたビルドやマイグレーションログが消える。",
+          "after": "管理対象の tmux・GNU Screen 継続性によりリモートプロセスは稼働し続け、スクロールバックを保持したまま自動再アタッチします。"
+        },
+        {
+          "before": "ファイルは Cyberduck、SQL は TablePlus、CPU とメモリ確認は別スクリプトとツールを行き来している。",
+          "after": "どのパネルも「ローカル」から SSH ホストへ切り替えるだけ。ファイル、データベース、プロセス、統計が同じ SSH 接続で動きます。"
+        }
+      ],
+      "examples": {
+        "localhost": {
+          "label": "リモートブラウザ",
+          "title": "クラウド VM 上の非公開開発サーバーや管理ダッシュボードを確認",
+          "scenario": "公開ポートのない内部サーバーでサービスが 127.0.0.1:3000 に待ち受けているとき、SSH ターミナルの隣にブラウザパネルを開き、ホストセレクターをその SSH 接続へ切り替えて http://localhost:3000 を直接読み込みます。",
+          "points": [
+            "内部ホスト名やプライベートサブネット IP はノートPC ではなくリモートマシン側で解決されます。",
+            "すぐ横でサーバーのアクセスログをストリーミングしながらページを再読み込みできます。",
+            "分割ビューをスクリーンとして保存すれば、次回から両パネルをワンクリックで再開できます。"
+          ],
+          "alt": "SSH 経由で production-api に接続し localhost:3000 を読み込む組み込み Chromium ブラウザパネル"
+        },
+        "continuity": {
+          "label": "継続性",
+          "title": "ビルド途中でノートPC を閉じてもリモートジョブを止めない",
+          "scenario": "リモートサーバーで長時間のコンパイル、バックアップ、DB マイグレーションを開始してから、オフィスの Wi-Fi からテザリングへ切り替えたり PC を閉じたりできます。Asura はサーバーに既存の管理対象 asura-* tmux または GNU Screen セッションでリモートシェルをラップします。",
+          "points": [
+            "再接続や Asura の再起動時に、スクロールバックを保ったまま実行中セッションへ再アタッチします。",
+            "サーバー側のデーモンやエージェント導入は不要。tmux も Screen もなければ標準の SSH にクリーンにフォールバックします。",
+            "コマンドパレットやグローバル クイックターミナルから保存済みホスト・スクリーン・パネルを即座に呼び出せます。"
+          ]
+        },
+        "processes": {
+          "label": "プロセス",
+          "title": "エージェントを入れずに暴走 CPU・メモリとリモート設定ファイルを確認",
+          "scenario": "本番 VM が重くなったとき、プロセスと統計パネルをその SSH ホストへ向けてリアルタイムにプロセスを並べ替え、CPU・メモリ・ネットワークのグラフを確認。隣のパネルで SFTP 経由のファイルを開いてログや設定を検査できます。",
+          "points": [
+            "ファイルパネルは {fileProviders} に対応し、テキスト、画像、PDF、16進ダンプ、アーカイブの内蔵プレビューを備えています。",
+            "監視は既存の SSH セッション上で標準コマンドを実行してサンプリングするため、エクスポーター用ポートを開く必要はありません。",
+            "パスワードや SSH パスフレーズは資格情報ボールトに保管されます。"
+          ],
+          "alt": "PID、CPU、メモリ使用量を一覧表示する Asura の並べ替え可能なリアルタイムプロセスモニター"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Linux サーバー側に何かインストールされますか？",
+          "a": "いいえ。リモート操作はすべて標準の SSH と SFTP を使います。セッション継続性はホストに既存の tmux または GNU Screen を利用し、監視は SSH 経由の標準システムコマンドで行います。"
+        },
+        {
+          "q": "リモートブラウザを使うために SSH サーバー側で必要な設定は？",
+          "a": "標準の SSH TCP フォワーディング（AllowTcpForwarding yes）のみです。ファイアウォールポートを開けたりリバースプロキシを立てたりする必要はありません。"
+        },
+        {
+          "q": "既存の ~/.ssh/config や ssh-agent と連携できますか？",
+          "a": "はい。SSH 鍵、ssh-agent、パスワードで接続でき、ホスト鍵検証とボールトでの資格情報保管に対応しています。"
+        }
+      ]
+    },
+    "devops": {
+      "label": "DevOps と Kubernetes",
+      "audience": "SRE・プラットフォームエンジニア向け",
+      "summary": "Kubernetes の Pod、Helm リリース、Docker ログ、SQL データベース、社内ダッシュボードを保存済みレイアウトに集約。明示的な承認のもとで任意の AI 支援も使えます。",
+      "pageTitle": "DevOps・Docker・Kubernetes 向け Asura",
+      "description": "SRE とプラットフォームエンジニアのためのネイティブデスクトップワークスペース。Kubernetes ワークロード、Pod ログ、Helm 履歴、Docker コンテナ、データベース、Redis、SSH 経由ダッシュボードをひとつのウィンドウに。",
+      "hero": {
+        "headline": "クラスター全体を、",
+        "emphasis": "ひとつのビューに。",
+        "lede": "Kubernetes の Pod、コンテナログ、データベースクエリ、非公開ダッシュボードを並べて管理。次のアラートが来たら保存済みレイアウトごと即座に開けます。",
+        "alt": "Namespace ごとの Pod 一覧と前回コンテナ切り替え付きログストリームを表示する Asura の Kubernetes パネル"
+      },
+      "comparisons": [
+        {
+          "before": "あるターミナルで kubectl、別ウィンドウで Lens、さらに Docker Desktop とメトリクス用ブラウザを行き来している。",
+          "after": "Pod、前回コンテナのログ、Helm リビジョン、Docker ストリーム、内部 Web UI を並べて確認できます。"
+        },
+        {
+          "before": "同じサービスでアラート対応するたびにポートフォワードとターミナル分割を作り直している。",
+          "after": "サービスごとのスクリーンレイアウトを一度保存しておけば、障害対応ワークスペースをワンクリックで再開できます。"
+        },
+        {
+          "before": "AI コーディングアシスタントが勝手に破壊的な kubectl コマンドを実行しないか不安。",
+          "after": "Kubernetes 操作は初期状態でオフ。確認モードではスケール、ロールバック、マニフェスト変更のたびに正確な差分を表示してクリックを待ちます。"
+        }
+      ],
+      "examples": {
+        "helm": {
+          "label": "Helm リリース",
+          "title": "CrashLoopBackOff のログから Helm リビジョン履歴まで一気に追跡",
+          "scenario": "ロールアウト後にサービスが 502 を返し始めたら、保存済みの本番スクリーンを開いて未準備の Pod を確認し、クラッシュした前回コンテナのログを読み、ウィンドウを離れずに直近の Helm リリースを比較できます。",
+          "points": [
+            "既存の kubeconfig コンテキストを使い、Namespace をまたいでワークロードをリアルタイム更新します。",
+            "Pod ログのストリーミング、対話型コンテナ exec シェル起動、ポートフォワード管理、レビュー後のマニフェスト適用に対応。",
+            "同じネイティブパネル内で Helm リリース履歴の追跡、リビジョン比較、Node メンテナンスを行えます。"
+          ],
+          "alt": "クラスターナビゲーションの隣に Helm リリースとリビジョン履歴を表示する Asura の Kubernetes パネル"
+        },
+        "docker": {
+          "label": "Docker ログ",
+          "title": "ローカル・リモートの Docker スタックをリアルタイムログと並べて検査",
+          "scenario": "SSH 越しのリモートホストやローカル Docker デーモン上のステージング構成を確認。Compose プロジェクト単位でコンテナをまとめ、ストリーミングログを絞り込み、ボリュームやネットワークを検査したりコンテナシェルに入ったりできます。",
+          "points": [
+            "ローカルの Docker エンジンと SSH 経由のリモートデーモンの両方に対応します。",
+            "データベースや Redis パネルを横に開いたまま、前後の行を含めてコンテナログをストリーミング検索できます。",
+            "注：Linux 版の Docker パネルは現在読み取り専用です。コンテナライフサイクル操作は macOS 版で提供されています。"
+          ],
+          "alt": "Compose スタックとコンテナ一覧の隣に検索可能なストリーミングログを表示する Asura の Docker パネル"
+        },
+        "approval": {
+          "label": "AI 承認",
+          "title": "任意の AIエージェントにログを調査させ、クラスター変更前には必ず一時停止",
+          "scenario": "障害中の Pod 調査やレプリカ変更の提案をエージェントに依頼できます。クラスター状態を読み取ったうえで、実行前に正確なクラスター、Namespace、変更内容を示す型付き承認カードを提示します。",
+          "points": [
+            "Kubernetes とデスクトップ機能はデフォルトでオフ。ワークスペースごとに必要なものだけ有効にできます。",
+            "変更ごとに「1回のみ承認」または「拒否」を選択。保存済み資格情報はボールト内に留まります。",
+            "Claude Code や Codex を使いたい場合は、オプトインの localhost MCP サーバー経由で同じ承認フローのまま Asura のツールを公開できます。"
+          ],
+          "alt": "Kubernetes の Pod パネルの隣で、deployment/api を2から3レプリカへスケールする承認カードを表示する Asura AIエージェント"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Asura は kubectl や Helm を置き換えるものですか、併用するものですか？",
+          "a": "両方の役割を果たします。ワークロード、ログ、exec、ポートフォワード、マニフェスト、Helm 履歴を高速に扱えるネイティブ Kubernetes UI に加え、生の kubectl を使いたいときはすぐ横に Ghostty ターミナルがあります。"
+        },
+        {
+          "q": "Prometheus や Datadog エージェントなしでリモートホストを監視できますか？",
+          "a": "はい。Asura のプロセスと統計パネルは標準の SSH 経由で CPU、メモリ、ネットワークを直接サンプリングします。Kubernetes パネルもクラスターメトリクスがあれば連携します。"
+        },
+        {
+          "q": "Docker は macOS と Linux の両方で対応していますか？",
+          "a": "はい。ただし現在の Linux 初期アルファ版では Docker パネルは読み取り専用（コンテナ検査とログストリーミング）です。コンテナ操作機能は macOS 版で提供しています。"
+        }
+      ]
+    },
+    "client-work": {
+      "label": "クライアントネットワークと VPN",
+      "audience": "コンサルタント・複数クライアント担当チーム向け",
+      "summary": "WireGuard、Tailscale、Cisco AnyConnect、OpenVPN を別々のワークスペースで同時運用。Cookie、SSH 接続、オプションの Linux VM も完全に分離します。",
+      "pageTitle": "コンサルタント・複数クライアント VPN 向け Asura",
+      "description": "1台のノートPC で複数のクライアント環境を同時に開いたまま作業。キルスイッチ付きワークスペース別ユーザー空間 VPN、暗号化された独立ブラウザ Cookie、任意の永続 Linux VM に対応。",
+      "hero": {
+        "headline": "2つのクライアント VPN を、",
+        "emphasis": "1台のノートPC で。",
+        "lede": "クライアントごとに専用の VPN 経路とブラウザプロファイルを持つワークスペースを用意。PC 本体の通常接続を保ったまま両ネットワークへログインし続けられます。",
+        "alt": "Corporate AnyConnect を選択し、キルスイッチを有効にしてワークスペース専用 VPN 経路を設定した Field ワークスペースのネットワーク設定"
+      },
+      "comparisons": [
+        {
+          "before": "2つのクライアントが同じプライベートサブネットや admin.internal を使うため、一日中システム全体の VPN を切り替えている。",
+          "after": "ワークスペース A で WireGuard、ワークスペース B で Cisco AnyConnect や Tailscale を同時稼働。ホストネットワークには一切影響しません。"
+        },
+        {
+          "before": "クライアントを切り替えるたびにブラウザプロファイルを変え、AWS や Grafana、管理ダッシュボードからログアウトしている。",
+          "after": "各ワークスペースが暗号化された独自の Chromium プロファイルと Cookie を持つため、すべてのクライアント管理ツールに別々にログインしたまま保てます。"
+        },
+        {
+          "before": "クライアントごとの SDK、CLI ツール、証明書をすべて同じホスト OS に混在させてインストールしている。",
+          "after": "macOS でクライアントごとに永続 Linux VM を割り当て、その案件のフォルダだけをマウントできます。"
+        }
+      ],
+      "examples": {
+        "vpn": {
+          "label": "VPN ルーティング",
+          "title": "ノートPC 全体を乗っ取らずに2つのクライアントネットワークを並べて接続",
+          "scenario": "クライアント A は WireGuard、クライアント B は Cisco AnyConnect、自分の検証環境は Tailscale イグジットノードを使用。Asura のネットワーク設定に3つの経路を一度登録すれば、各ワークスペースを専用トンネルに紐づけられます。",
+          "points": [
+            "{networkRoutes} 向けのユーザー空間エンジンを内蔵。カーネル拡張やシステム VPN プロファイルは不要です。",
+            "タイトルバーからワークスペースの経路を切り替え・一時停止でき、他のワークスペースや PC 上の他アプリには影響しません。",
+            "組み込みキルスイッチにより、トンネル切断時に直接接続へ漏洩せずワークスペースの経路通信を確実に遮断します。"
+          ],
+          "alt": "Personal WireGuard をデフォルトにし、Corporate AnyConnect を Field ワークスペースに割り当てたネットワーク経路設定"
+        },
+        "isolation": {
+          "label": "Linux VM",
+          "title": "取り扱いに注意が必要なクライアント案件を専用の永続 Linux VM に分離",
+          "scenario": "特定の Linux ツールチェーンや厳格なホスト分離が求められるクライアントリポジトリでは、macOS のワークスペース設定で「ワークスペースを分離」をオンにするだけで、そのワークスペースのターミナル、ブラウザ通信、ファイル、データベースセッションを専用 Linux VM 内で動かせます。",
+          "points": [
+            "ワークスペースを閉じると VM は停止し、ディスク上のパッケージやファイルは次回セッションまで保持されます。",
+            "選んだホストフォルダだけを読み取り専用または読み書き可能でマウントでき、何もマウントしない運用も可能です。",
+            "VM 分離とワークスペース VPN を組み合わせれば、VM 内のすべてのプロセスはそのトンネル経由でのみ外部と通信できます。"
+          ],
+          "alt": "ワークスペースを分離を有効にし、ubuntu:24.04 イメージと読み取り専用・読み書き共有フォルダマウントを表示するワークスペースエディタ"
+        },
+        "switching": {
+          "label": "ワークスペース",
+          "title": "色分けされたワークスペースでクライアント案件をワンクリック切り替え",
+          "scenario": "クライアントごとに固有のアイコン、カラー、ブラウザセッション、保存済みスクリーンを設定。クライアント A の朝会からクライアント B の本番レビューへ、頭を切り替える負荷なく瞬時に移れます。",
+          "points": [
+            "接続、経路、ブラウザ Cookie、保存済みレイアウトがワークスペース単位で整理されます。",
+            "VPN 資格情報はボールトに保管され、離席時の自動ロックにも対応します。",
+            "AIエージェントの作用範囲は、それが属するワークスペース内のパネルに厳密に限定されます。"
+          ],
+          "alt": "「分離」やカスタムネットワークのバッジが付いた名前付きワークスペースと保存済みスクリーンを表示するワークスペース・スクリーン設定"
+        }
+      },
+      "faqs": [
+        {
+          "q": "ワークスペース VPN はノートPC のシステムルーティングテーブルを変更しますか？",
+          "a": "いいえ。Asura は各トンネルをアプリ内のユーザー空間で実行します。普段使いのブラウザ、Slack、ビデオ通話、他のワークスペースは引き続きそれぞれの経路を使います。"
+        },
+        {
+          "q": "クライアント VPN が予期せず切断されたらどうなりますか？",
+          "a": "キルスイッチが有効なら、直接接続へ静かに切り替わるのではなくそのワークスペースの経路通信が停止します。分離された Linux VM 内では、VM 自体に他の出口経路がありません。"
+        },
+        {
+          "q": "VPN に加えて VM も必要になるのはどんなときですか？",
+          "a": "ワークスペース VPN はクライアント向けの通信経路を分離します。さらに専用の Linux ツールチェーンやファイルシステム、参照できるホストフォルダの制限が必要な場合に VM を組み合わせてください。"
+        }
+      ]
+    },
+    "full-stack": {
+      "label": "フルスタック開発",
+      "audience": "プロダクト・フルスタック開発者向け",
+      "summary": "Ghostty ターミナル、組み込みブラウザ、11種類の SQL データベース、Redis、Git 差分、Docker ログ、分離プロジェクト VM をひとつの高速ネイティブアプリに統合。",
+      "pageTitle": "フルスタック開発向け Asura",
+      "description": "フルスタック開発者のための高速ネイティブデスクトップワークスペース。Ghostty ターミナル、組み込み Chromium、PostgreSQL・MySQL・SQLite・ClickHouse、Redis、Git 差分とステージング、Docker ログ、分離プロジェクト環境をひとつに。",
+      "hero": {
+        "headline": "フルスタック開発を、",
+        "emphasis": "ひとつのウィンドウで。",
+        "lede": "サーバー起動、アプリプレビュー、PostgreSQL と Redis の確認、Git 変更レビューをまとめて完結。同じパネルをそのまま SSH 経由でステージングにも向けられます。",
+        "alt": "ローカル開発、ステージング、本番、Docker シェルを並べて表示する Asura のマルチホストターミナルグリッド"
+      },
+      "comparisons": [
+        {
+          "before": "ターミナル、Chrome、TablePlus、Redis GUI、Docker Desktop、Git クライアントを何度も切り替えている。",
+          "after": "プロジェクトごとに1つのワークスペースレイアウトを分割保存し、全ツールをネイティブかつ同じ接続先で連動させられます。"
+        },
+        {
+          "before": "ノートPC 上でプロジェクトごとの Node.js、Python、PostgreSQL のバージョン競合に悩まされる。",
+          "after": "macOS でプロジェクトごとに専用の永続 Linux VM を用意し、依存関係とツールを分離できます。"
+        },
+        {
+          "before": "SQL テーブル、Redis キー、SFTP サーバーを見るためだけに複数の有料サブスクリプションを契約している。",
+          "after": "11種類の SQL データベースエンジン、Redis、SFTP・S3・SMB ファイル、Docker、Kubernetes、Git をすべて内蔵し、オープンソースで提供します。"
+        }
+      ],
+      "examples": {
+        "sql": {
+          "label": "SQL テーブル",
+          "title": "PostgreSQL、MySQL、SQLite、ClickHouse をその場で閲覧・編集",
+          "scenario": "ローカルで決済フローを検証するときも、ステージングのマイグレーションを確認するときも、ターミナルの横にデータベースパネルを開いて行の絞り込み、インライン編集、テーブル構造の確認、スキーマ補完付き SQL 実行を行えます。",
+          "points": [
+            "{databases} に標準対応。",
+            "ローカル接続はもちろん、保存済み SSH 接続越しにもシームレスにトンネリングできます。",
+            "パネルを離れずにデータ、構造、インデックスを切り替えられます。"
+          ],
+          "alt": "インライン行エディタと SQL クエリバーを備えた Asura 内の PostgreSQL テーブルブラウザ"
+        },
+        "redis": {
+          "label": "Redis キー",
+          "title": "API ログと並べて Redis のキャッシュセッションと TTL をデバッグ",
+          "scenario": "API が古いユーザー状態を返し続けるとき、Docker やターミナルのログの隣に Redis パネルを開き、キーのスキャン、ハッシュや JSON ツリーの検査、残り TTL の確認、Pub/Sub チャンネルのリアルタイム監視ができます。",
+          "points": [
+            "ハッシュ、リスト、セット、ソート済みセット、ストリーム、JSON ツリー、時系列データに対応した型別ビュー。",
+            "TTL の確認・変更やフィールドの直接編集が可能。Standalone、Sentinel、Cluster 構成に対応します。",
+            "データベース、Redis、Docker ログストリームを並べたデバッグ用スクリーンとして保存できます。"
+          ],
+          "alt": "スキャンしたキー、TTL、ハッシュフィールド値、インラインエディタを表示する Asura の Redis パネル"
+        },
+        "git": {
+          "label": "Git 変更",
+          "title": "ネイティブ Git パネルで差分確認、ハンク単位ステージング、ワークツリー管理",
+          "scenario": "ブランチをプッシュする前に、未ステージの変更確認、ハンク単位のステージング、コミット履歴の調査、ブランチ切り替え、Git ワークツリー間の移動まで別アプリを開かずに完結できます。",
+          "points": [
+            "ネイティブ差分ビューア、ハンクステージング、ブランチ、スタッシュ、ワークツリー、リベース、チェリーピック、bisect、blame、コミット署名に対応。",
+            "Git 差分や組み込みブラウザのすぐ隣で、Ghostty ターミナル上のローカル開発サーバーを動かし続けられます。",
+            "注：Git パネルは現在 macOS 版で提供しており、Linux 対応も予定しています。"
+          ],
+          "alt": "ブランチ、ワークツリー、ステージ済み・未ステージのファイルツリー、構文ハイライト付き差分ビューアを表示する Asura の Git パネル"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Asura はコードエディタや IDE を置き換えるものですか？",
+          "a": "いいえ。VS Code、Neovim、JetBrains など愛用のエディタはそのまま使い続けてください。Asura が置き換えるのは、その周囲に散らばるターミナル、SSH トンネル、データベース GUI、Redis ツール、Docker・Kubernetes ダッシュボード、VPN 切り替えツールです。"
+        },
+        {
+          "q": "シェルからプロジェクトフォルダを直接開けますか？",
+          "a": "はい。設定または Linux パッケージから CLI ヘルパーをインストールし、asura open PATH を実行すればフォルダを直接ワークスペースで開けます。"
+        },
+        {
+          "q": "標準で内蔵されているデータベースエンジンは？",
+          "a": "{databases}、さらに専用の Redis キー・Pub/Sub ブラウザを内蔵しています。"
+        }
+      ]
+    },
+    "ai-agent": {
+      "label": "安全な AI 運用",
+      "audience": "本番・実環境で AI を活用するチーム向け",
+      "summary": "ターミナル、SSH 経由ブラウザ、データベース、クラスター内で動作するインプロセス AIエージェント。確認モードの承認、即時キーボード引き継ぎ、資格情報ボールトを備えています。",
+      "pageTitle": "安全な AI 支援サーバー・開発ワークフロー向け Asura",
+      "description": "本物の SSH ターミナル、プライベートブラウザ、データベース、Kubernetes クラスター内で動作する任意のインプロセス AIエージェント。明示的な承認プロンプト、即時キーボード引き継ぎ、ボールト保護された資格情報、localhost MCP を搭載。",
+      "hero": {
+        "headline": "いつでも止められる、",
+        "emphasis": "AIエージェント。",
+        "lede": "同じワークスペース内で AI と障害中のデプロイを調査。確認モードで変更提案をレビューし、キーを1回押すだけでターミナルの制御を取り戻せます。",
+        "alt": "SSH ターミナルの隣の組み込みブラウザで fleet.example.dev を開く承認を待つ Asura AIエージェント"
+      },
+      "comparisons": [
+        {
+          "before": "ターミナル出力、SQL エラー、スクリーンショットを別の AI チャットウィンドウへ何度もコピペしている。",
+          "after": "エージェントが現在のワークスペースのターミナル、SSH 経由ブラウザ、データベース、クラスターを直接参照。サーバー側エージェントは不要です。"
+        },
+        {
+          "before": "自律型 CLI エージェントが未確認のシェルコマンドを実行したり環境変数のシークレットを漏らしたりしないか心配。",
+          "after": "確認モードでは変更操作ごとにクリック承認を待ち、エージェントはセッションハンドルのみを使用。キー入力で瞬時にターミナルを取り戻せます。"
+        },
+        {
+          "before": "囲い込み型の AI サブスクリプションを追加契約したり、機微なログを第三者のクラウドプロキシ経由で送ったりしている。",
+          "after": "自分の API キーを持ち込むか、Ollama で 100% ローカル実行、あるいはオプトインの localhost MCP サーバー経由で Claude Code や Codex を接続できます。"
+        }
+      ],
+      "examples": {
+        "approval": {
+          "label": "承認",
+          "title": "正確な対象と差分プレビューを確認してからすべての変更を承認",
+          "scenario": "障害中のロールアウト調査や Deployment のスケールをエージェントに依頼。確認モードではまず読み取り専用で証拠を集め、実行前に正確なクラスター、リソース、変更内容を示す型付き承認カードで一時停止します。",
+          "points": [
+            "ワークスペースごとに4段階の権限レベル：オフ、確認（変更時のデフォルト）、自動（定型・読み取り専用）、時間制限付きフルアクセス。",
+            "Kubernetes とデスクトップアプリ自動化は明示的に有効化するまでデフォルトでオフです。",
+            "チャットに貼り付けられた生のシークレットは、メッセージが PC を離れる前にデフォルトでマスクされます。"
+          ],
+          "alt": "対象クラスターとレプリカ数を2から3へ変更する提案を表示する Kubernetes Deployment の承認カード"
+        },
+        "takeover": {
+          "label": "引き継ぎ",
+          "title": "対話型 TUI や SSH 経由ブラウザを操作――キー1打で即座に引き継ぎ",
+          "scenario": "エージェントはターミナルに本物のキー入力を送り（vim、CLI ウィザード、対話プロンプトにも対応）、SSH トンネル経由の Web アプリも推測ピクセル座標ではなくセマンティックなアクセシビリティスナップショットで操作します。",
+          "points": [
+            "リモートマシンへのフットプリントゼロ：エージェントはローカルのインプロセスで動作し、通常の SSH セッション経由で対話します。",
+            "エージェントが使用中のターミナルで任意のキーを押すと、入力リースが即座に取り消されます。",
+            "チャット履歴やワークスペースのコンテキストを失わずに会話の途中でモデルを切り替えられます。"
+          ],
+          "alt": "ハイライトされた production-api ターミナルでコマンドを実行中の Asura AIエージェントと「操作をキャンセル」ボタン"
+        },
+        "models": {
+          "label": "モデルと MCP",
+          "title": "好みのモデルを持ち込む、または localhost MCP で Claude Code・Codex を接続",
+          "scenario": "手持ちのプロバイダーキーを使う、Ollama でローカルのオープンウェイトモデルを動かす、あるいは Asura のオプトイン localhost MCP サーバーを有効にして、外部コーディングエージェントに同じワークスペース承認のもとでパネルを操作させることができます。",
+          "points": [
+            "対応プロバイダー：{providers}。",
+            "localhost MCP サーバーはデフォルトでオフ。有効にすると外部エージェントにも Asura の権限、承認、監査ログがそのまま適用されます。",
+            "AI はいつでも完全にオフにでき、Asura の全パネルは単体でもフル機能のネイティブツールとして動作します。"
+          ],
+          "alt": "OpenAI エンドポイント、デフォルトモデル、API キー認証を表示する新しい AI プロバイダー設定"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Asura はデータを Terion Labs のサーバーに送信しますか？",
+          "a": "いいえ。Asura にはホスト型 AI プロキシもテレメトリもありません。メッセージと共有コンテキストはあなたのコンピュータから選んだモデルプロバイダーへ直接送られるだけで、Ollama を使えばマシンの外へ一切出ません。"
+        },
+        {
+          "q": "エージェントは SSH 鍵やデータベースパスワードを読めますか？",
+          "a": "Asura はエージェントにセッションハンドルだけを渡し、保存済み資格情報はボールトに保管します。ただしターミナルに出力されたシークレットは、モデルと共有する出力に含まれる可能性があります。"
+        },
+        {
+          "q": "エージェントがターミナルで意図しない操作を始めたらどう止めればよいですか？",
+          "a": "そのターミナルにそのままキー入力してください。キーを押した瞬間に Asura がエージェントの入力リースを即座に取り消します。"
+        }
+      ]
+    }
+  }
+}

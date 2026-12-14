@@ -1,0 +1,1066 @@
+{
+  "common": {
+    "brandHomeAria": "Asura startsida",
+    "navigationAria": "Navigering",
+    "mainNavAria": "Huvudmeny",
+    "darkModeAria": "Mörkt läge",
+    "switchToLight": "Byt till ljust läge",
+    "switchToDark": "Byt till mörkt läge",
+    "githubAria": "Asura på GitHub",
+    "languageAria": "Språk",
+    "languageMenuAria": "Välj språk",
+    "faqDefaultTitle": "Vanliga frågor",
+    "useCaseNotFound": "Användningsfall hittades inte"
+  },
+  "header": {
+    "workspace": "Arbetsyta",
+    "ai": "AI och säkerhet",
+    "security": "Säkerhet",
+    "useCases": "Användningsfall",
+    "getStarted": "Kom igång",
+    "github": "GitHub",
+    "download": "Ladda ner"
+  },
+  "footer": {
+    "tagline": "Inbyggd skrivbordsarbetsyta för terminaler, servrar och utvecklarverktyg.",
+    "useCasesHeading": "Användningsfall",
+    "productHeading": "Produkt",
+    "projectHeading": "Projekt",
+    "workspacePanels": "Arbetsyta och paneler",
+    "sessionContinuity": "Sessionskontinuitet",
+    "vpnsIsolation": "VPN:er och VM-isolering",
+    "aiSafety": "AI och säkerhet",
+    "security": "Säkerhet",
+    "download": "Ladda ner",
+    "sourceOnGithub": "Källkod på GitHub",
+    "releases": "Utgåvor",
+    "issues": "Ärenden",
+    "license": "AGPL-3.0-only",
+    "copyright": "© {year} Terion Labs",
+    "builtWith": "Byggd inbyggt med .NET 10, Avalonia, libghostty-vt och Chromium."
+  },
+  "facts": {
+    "archAppleSilicon": "Apple silicon",
+    "fitsMacos": "macOS 13 eller senare",
+    "fitsDebian": "Debian, Ubuntu",
+    "fitsFedora": "Fedora, RHEL",
+    "fitsAppImage": "Uppdateras i appen",
+    "fitsTar": "Valfri distribution",
+    "providerOpenAiCompatible": "Valfri OpenAI-kompatibel slutpunkt",
+    "fileProviderLocalDisk": "lokal disk",
+    "networkRouteTailscale": "Tailscale-utgångsnod",
+    "networkRouteProxy": "SOCKS5-, HTTP- eller HTTPS-proxy",
+    "platformShipped": "macOS 13 eller senare på Apple silicon",
+    "platformLinux": "Linux på x64 och arm64, med X11 eller via XWayland",
+    "platformUpcoming": "En Windows-version är på väg"
+  },
+  "downloadButton": {
+    "downloadForOs": "Ladda ner för {os}",
+    "download": "Ladda ner",
+    "otherDownloadsAria": "Andra nedladdningar",
+    "downloadsMenuAria": "Nedladdningar",
+    "upcomingNote": "{upcoming}."
+  },
+  "downloadSection": {
+    "titleStandalone": "Alla nedladdningar",
+    "titleEmbedded": "Ladda ner Asura",
+    "lede": "Gratis och öppen källkod (AGPL-3.0-only). Tidig alfa för macOS och Linux. Windows är på väg.",
+    "macosSubtitle": "Apple silicon · macOS 13 eller senare",
+    "downloadZip": "Ladda ner .zip",
+    "macosNote": "Signerad och notariserad. Uppdateras i appen.",
+    "archAria": "Processorarkitektur",
+    "linuxSubtitle": "Osignerade byggen · X11 eller XWayland",
+    "linuxNote": "Endast AppImage uppdateras i appen. [Installationsguide](linuxInstall)",
+    "releaseNotes": "Versionsinformation och SHA-256-kontrollsummor",
+    "buildFromSource": "Bygg från källkod"
+  },
+  "screenshot": {
+    "enlargeAria": "Förstora skärmdump av {alt}",
+    "previewAria": "Förhandsvisning av skärmdump",
+    "zoomOutAria": "Zooma ut",
+    "zoomInAria": "Zooma in",
+    "closePreviewAria": "Stäng förhandsvisning"
+  },
+  "useCaseList": {
+    "titleOthers": "Utforska andra användningsfall.",
+    "titleDefault": "Verkliga upplägg du kan byta till idag.",
+    "lede": "Oavsett om du hanterar Linux-servrar via SSH, kör Kubernetes-kluster, växlar mellan kund-VPN:er eller bygger fullstack-appar lokalt — se hur Asura passar i din vardag."
+  },
+  "sessionContinuity": {
+    "laptop": "Laptop",
+    "server": "Server",
+    "reconnecting": "Återansluter…",
+    "reattached": "Återkopplad",
+    "connected": "Ansluten",
+    "remoteBuild": "Fjärrbygge",
+    "complete": "Klar",
+    "running": "Körs",
+    "captionAttached": "Asura kopplar tillbaka och återställer utdata du missade.",
+    "captionOffline": "Wi-Fi bryts. Bygget fortsätter köra på servern.",
+    "captionStart": "Starta ett bygge via SSH med sessionskontinuitet aktiverad.",
+    "replayAria": "Spela upp SSH-återanslutning igen",
+    "playAria": "Spela upp SSH-återanslutning",
+    "pauseAria": "Pausa SSH-återanslutning",
+    "description": "Ett bygge körs på servern i tmux medan laptopen tappar Wi-Fi. Asura återansluter till samma skal och visar det färdiga bygget."
+  },
+  "workflowFilm": {
+    "groupAria": "Animerat exempel på en fullstack-driftsättning",
+    "showcaseAria": "Förhandsvisning av skrivbordsappen Asura",
+    "aiAgentTooltip": "AI-agent",
+    "staging": "Staging",
+    "development": "Utveckling",
+    "bikeCourier": "Cykelbud",
+    "bookingNumber": "Bokning #1042",
+    "bookingFailed": "Bokningen misslyckades. Försök igen.",
+    "courierBooked": "Bud bokat",
+    "bookingProgress": "Bokar…",
+    "tryAgain": "Försök igen",
+    "bookCourier": "Boka bud",
+    "loading": "Läser in…",
+    "ready": "Redo",
+    "eta": "18 min",
+    "replayAria": "Spela upp animationen igen",
+    "playAria": "Spela upp animationen",
+    "pauseAria": "Pausa animationen",
+    "positionAria": "Animationsposition",
+    "positionValueText": "{current} av {total} sekunder",
+    "description": "En utvecklare driftsätter v42 från remote-dev-server över Tailnet. Att boka ett bud i staging misslyckas. Utvecklaren byter till Kubernetes och öppnar AI-agenten från verktygsfältet. Agenten hittar en saknad databaskolumn i loggarna. Utvecklaren godkänner den väntande migreringen i staging-poddens terminal. Appen ligger kvar på v42. Det nya försöket lyckas. PostgreSQL visar bokning 1042 med zone_id 7.",
+    "captions": [
+      "Driftsätt v42 från fjärrutvecklingsservern.",
+      "Byt SSH-värd och testa bokningen i staging.",
+      "Bokningen misslyckades. API:et svarade med 500.",
+      "Be AI-agenten undersöka felet i Kubernetes.",
+      "Granska den väntande migreringen för staging.",
+      "Kör migrering 042 i staging-podden. Behåll v42 live.",
+      "Försök med samma bokning i staging igen.",
+      "Kontrollera bokningen och dess zon i PostgreSQL.",
+      "PostgreSQL bekräftar bokning #1042 med zone_id 7."
+    ]
+  },
+  "rolloutPanel": {
+    "staging": "Staging",
+    "cluster": "Kluster",
+    "nodes": "Noder",
+    "namespaces": "Namnrymder",
+    "events": "Händelser",
+    "workloads": "Arbetslaster",
+    "pods": "Poddar",
+    "deployments": "Deployments",
+    "replicaSets": "ReplicaSets",
+    "jobs": "Jobb",
+    "colName": "Namn",
+    "colReady": "Redo",
+    "colNode": "Nod",
+    "colStatus": "Status",
+    "statusRunning": "Körs",
+    "tabOverview": "Översikt",
+    "tabLogs": "Loggar",
+    "tabPorts": "Portar",
+    "tabActions": "Åtgärder",
+    "aiAgent": "AI-agent",
+    "modeAsk": "Fråga",
+    "prompt": "Bokningar misslyckas efter deploy. Fixa staging.",
+    "readingLogs": "Läser poddloggar…",
+    "checkedLogs": "Kontrollerade loggar och migreringsstatus",
+    "agentSummary": "v42 förväntar sig **zone_id**. Migrering 042 lägger till den i **bookings**. Köra den på staging?",
+    "approvedOnce": "Godkänd en gång",
+    "approvalRequired": "Godkännande krävs",
+    "deny": "Neka",
+    "approveOnce": "Godkänn en gång",
+    "migrationApplied": "Migrering 042 tillämpad",
+    "runningMigration": "Kör migrering…",
+    "composerPlaceholder": "Fråga Asura…"
+  },
+  "panelTour": {
+    "groupAria": "Paneler",
+    "panels": {
+      "terminal": {
+        "label": "Terminal",
+        "alt": "Fyra terminalpaneler i ett rutnät: två SSH-värdar, ett lokalt skal och en Docker-container",
+        "text": "Inbyggda terminaler drivna av Ghostty (libghostty-vt), renderade direkt i Avalonia. Stöder Kitty-grafik, klickbara länkar, semantiska prompthopp och automatiska tmux- eller GNU Screen-återanslutningar via SSH."
+      },
+      "browser": {
+        "label": "Webbläsare",
+        "alt": "Inbäddad Chromium-webbläsarpanel riktad mot production-api via SSH som laddar localhost:3000",
+        "text": "Inbäddad Chromium med DevTools och WebAuthn. Välj en SSH-anslutning i värdväljaren och ladda fjärr-localhost-portar eller interna värdnamn direkt genom tunneln. Webbläsarcookies hålls isolerade per arbetsyta."
+      },
+      "database": {
+        "label": "Databas",
+        "alt": "Databaspanel med PostgreSQL-tabellrutnät, radredigering direkt i tabellen och SQL-fält",
+        "text": "PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, ClickHouse, DuckDB, Oracle, Firebird, CockroachDB och Amazon Redshift. Bläddra i tabeller, redigera rader direkt på plats och kör schemamedveten SQL lokalt eller över dina SSH-tunnlar."
+      },
+      "redis": {
+        "label": "Redis",
+        "alt": "Redis-panel med nyckelträd och JSON-värdepresentation",
+        "text": "En nyckelbläddrare med typmedveten visning, sökning, TTL:er och pub/sub. JSON-värden visas som träd, inte strängar. Stöder Standalone-, Sentinel- och Cluster-upplägg."
+      },
+      "docker": {
+        "label": "Docker",
+        "alt": "Docker-panel som strömmar och söker i containerloggar",
+        "text": "Containrar, avbilder, volymer och nätverk för en lokal daemon eller en fjärrmotor. På Linux är panelen skrivskyddad. På macOS kan du även hantera containrar. Strömma och sök i loggar eller inspektera containerdetaljer."
+      },
+      "kubernetes": {
+        "label": "Kubernetes",
+        "alt": "Kubernetes-panel som listar poddar över namnrymder med CPU och minne",
+        "text": "Kontexter från din kubeconfig, namnrymder och arbetslaster med liveuppdateringar. Strömmande poddloggar, exec-terminaler, portvidarebefordringar som öppnas i en webbläsar- eller databaspanel, manifest du kan tillämpa efter granskning, Helm-utgåvor och nodtömningar."
+      },
+      "git": {
+        "label": "Git",
+        "alt": "Git-panel med köade filer och diff-visning",
+        "text": "På macOS kan du köa enskilda kodblock, skriva commits och följa commit-grafen. Grenar, stash, rebase, cherry-pick, bisect, blame, konflikter, undermoduler och signering. Arbeta direkt i din kodbas."
+      },
+      "files": {
+        "label": "Filer",
+        "alt": "Filpanel som listar en fjärrkatalog",
+        "text": "En filpanel för lokala diskar, SFTP, FTP, S3, WebDAV och SMB. Förhandsvisning för text, bilder, PDF:er, hex och arkiv. Överföringar köas i bakgrunden och fortsätter även när du flyttar paneler."
+      },
+      "monitor": {
+        "label": "Processer",
+        "alt": "Processpanel med CPU och minne per process",
+        "text": "En live-processlista med CPU, minne och PID, sorterbar och sökbar. Rikta den mot en fjärrvärd så övervakar den via vanlig SSH. Ingen agent på servern."
+      },
+      "stats": {
+        "label": "Statistik",
+        "alt": "Statistikpanel med diagram för CPU, processminne och nätverkstrafik",
+        "text": "Diagram för CPU, processminne samt mottagen och skickad nätverkstrafik för den maskin du väljer, lokalt eller på distans. Inget installeras på servern för att få det att fungera."
+      }
+    }
+  },
+  "home": {
+    "metaTitle": "Terminaler, servrar och utvecklarverktyg i en inbyggd app",
+    "metaDescription": "En snabb, inbyggd skrivbordsarbetsyta som kombinerar Ghostty-terminaler, en SSH-routad webbläsare, automatisk tmux/Screen-kontinuitet, SQL- och Redis-klienter, Docker, Kubernetes, VPN:er per arbetsyta och en valfri AI-agent. Inget att installera på dina servrar.",
+    "heroHeadline1": "Terminaler, servrar och data",
+    "heroHeadline2": "i ett enda inbyggt fönster.",
+    "heroLede": "Ghostty-terminaler med automatisk återanslutning, en SSH-routad webbläsare, SQL- och Redis-klienter, Docker, Kubernetes, VPN:er per arbetsyta och en valfri AI-agent — byggd inbyggt utan något att installera på dina servrar.",
+    "seeAllPanels": "Se alla 10 paneler",
+    "availOpenSource": "Öppen källkod (AGPL-3.0)",
+    "availEarlyAlpha": "Tidig alfa",
+    "availMacos": "macOS",
+    "availAppleSilicon": " (Apple silicon)",
+    "availAndLinux": " & Linux",
+    "availNoElectron": "Ingen Electron",
+    "whyTitle": "En app i stället för sex verktyg och en skör VPN.",
+    "whyLede": "Att jobba mot fjärrservrar innebär oftast att limma ihop en terminal, manuella portvidarebefordringar, en databas-GUI, en SFTP-klient, en klusterpanel och en systemövergripande VPN. Asura kopplar ihop allt från start.",
+    "advantages": [
+      {
+        "title": "Varje verktyg fungerar över vanlig SSH",
+        "text": "Varje panel i Asura har en värdväljare. Byt en terminal, webbläsare, databas, Docker, filer eller processövervakare från Lokal till en SSH-anslutning så fungerar den över den sessionen. Inget att installera på dina servrar."
+      },
+      {
+        "title": "Surfa till fjärr-localhost utan ssh -L",
+        "text": "När en utvecklingsserver eller intern panel lyssnar på localhost:3000 på en fjärrmaskin pekar du Asuras inbyggda Chromium-panel mot den SSH-värden och skriver in adressen. Trafik och DNS löses på servern."
+      },
+      {
+        "title": "Sessioner överlever viloläge, Wi-Fi-avbrott och omstarter",
+        "text": "Fjärrterminaler körs i hanterade tmux- eller GNU Screen-sessioner som redan finns på servern. Stäng locket, byt nätverk eller starta om Asura — dina jobb fortsätter köra och återkopplas automatiskt med rullningshistoriken i behåll."
+      },
+      {
+        "title": "Separata VPN:er och virtuella maskiner per arbetsyta",
+        "text": "Kör en arbetsyta på WireGuard och en annan på Tailscale eller Cisco AnyConnect samtidigt — utan att röra din laptops routningstabell. Du kan också köra en arbetsyta i en egen beständig Linux-VM."
+      }
+    ],
+    "engineeringStrip": "Byggd inbyggt med **.NET 10**, **Avalonia**, **libghostty-vt** och **Chromium** — ingen Electron, ingen Node.js-sidecar, ingen telemetri, [krypterad lokal lagring](security), **AGPL-3.0-only**.",
+    "panelsTitle": "Tio inbyggda verktyg. En värdväljare.",
+    "panelsLede": "Docka, dela upp och spara valfri layout som en skärm du öppnar igen med ett klick. Rikta valfri panel mot din lokala dator eller en SSH-server.",
+    "panelsMore": "Full stack och plattformsstöd",
+    "continuityTitle": "Stäng locket.",
+    "continuityEmphasis": "Bygget fortsätter köra.",
+    "continuityLede": "Fjärrterminaler hålls vid liv i `tmux` eller GNU Screen som redan finns på din server — tappa Wi-Fi, byt nätverk eller starta om Asura och fortsätt exakt där du slutade med rullningshistoriken intakt.",
+    "continuityPoints": [
+      {
+        "lead": "Automatiska SSH-återanslutningar:",
+        "body": "Hanterade `asura-*`-sessioner hålls åtskilda från dina övriga tmux- eller Screen-sessioner och faller snyggt tillbaka på vanlig SSH om varken tmux eller Screen finns."
+      },
+      {
+        "lead": "Sparade skärmar och sessionsåterställning:",
+        "body": "Öppna en komplett layout med terminal, webbläsare, SQL och loggar igen med ett klick. Stängda flikar kan öppnas igen och kraschåterställning tar tillbaka din arbetsyta."
+      }
+    ],
+    "continuityMore": "Se exempel på SSH och kontinuitet",
+    "networkingTitle": "Två VPN:er. En laptop.",
+    "networkingEmphasis": "Noll konflikter.",
+    "networkingLede": "Ha jobb, privat, staging och kundmiljöer öppna samtidigt — var och en med egna flikar, krypterade webbläsarcookies och användarrymdsbaserad nätverksrutt.",
+    "networkingPoints": [
+      {
+        "lead": "VPN:er per arbetsyta:",
+        "body": "Tilldela WireGuard, OpenVPN, Cisco AnyConnect, en Tailscale-utgångsnod eller en SOCKS5/HTTP-proxy per arbetsyta. Värdens routningstabell och andra appar lämnas orörda."
+      },
+      {
+        "lead": "Inbyggd kill switch:",
+        "body": "Om en tunnel bryts stoppas den routade trafiken för arbetsytan i stället för att tyst falla tillbaka på din direkta anslutning."
+      },
+      {
+        "lead": "Valfri Linux-VM-isolering:",
+        "body": "Kör en arbetsyta i en egen beständig Linux-VM på macOS. Endast de värdmappar du monterar syns inuti den."
+      }
+    ],
+    "networkingMore": "Se exempel på flera kund-VPN:er och VM:er",
+    "isolationTabsAria": "Alternativ för arbetsyteisolering",
+    "isolationTabNetwork": "VPN:er per arbetsyta",
+    "isolationTabVm": "Isolerad Linux-VM",
+    "isolationShots": {
+      "network": {
+        "alt": "Nätverksinställningar för arbetsytan Field med Corporate AnyConnect valt, kill switch aktiverad och en VPN-rutt endast för arbetsytan",
+        "caption": "Field använder Corporate AnyConnect. Om tunneln bryts blockerar kill switch routad trafik i den här arbetsytan."
+      },
+      "vm": {
+        "alt": "Redigeraren för arbetsytor i Asura med reglaget Isolera arbetsyta på, avbilden ubuntu:24.04 och uttryckligen monterade värdmappar",
+        "caption": "En isolerad arbetsyta får sin egen kärna, sitt eget filsystem och en egen nätverksnamnrymd."
+      }
+    },
+    "agentTitle": "En agent i dina verktyg.",
+    "agentEmphasis": "Aldrig bakom din rygg.",
+    "agentLede": "Till skillnad från sidopaneler i redigerare som bara ser lokala filer arbetar Asuras inbyggda agent direkt i de terminaler, SSH-routade webbläsare, databaser och kluster du redan har öppna — bakom strikta behörighetsspärrar.",
+    "agentShotAlt": "Asuras Kubernetes-panel bredvid AI-agenten som föreslår att skala en deployment från 2 till 3 repliker med knapparna Neka och Godkänn en gång",
+    "agentShotCaption": "Riktigt godkännandekort i läget Fråga: exakt mål och diff väntar på ditt klick, och hemligheter döljs för modellen som standard.",
+    "agentRows": [
+      {
+        "title": "Noll avtryck på fjärrservrar",
+        "body": "Agenten körs lokalt i Asura och arbetar över vanlig SSH. Den skickar riktiga tangenttryckningar — så den hanterar interaktiva prompter, `vim` och TUI:er — och inspekterar privata webbsidor via din SSH-routade webbläsare."
+      },
+      {
+        "title": "Frågar innan något ändras",
+        "body": "Kommandon, filredigeringar, SQL-skrivningar och Kubernetes-ändringar väntar på ditt godkännande i läget Fråga. Kubernetes- och skrivbordsåtgärder är avstängda från start. Tryck på valfri tangent i en terminal för att omedelbart ta tillbaka kontrollen."
+      },
+      {
+        "title": "Dina nycklar, din modell — eller av",
+        "body": "Agenten använder sessionshandtag för att arbeta med dina sparade anslutningar. Använd Anthropic, OpenAI, Ollama, OpenRouter eller GitHub Copilot, anslut externa agenter över localhost MCP eller lämna AI avstängt."
+      }
+    ],
+    "agentMore": "Så fungerar behörigheter, hemligheter och MCP",
+    "securityTitle": "Säkerhet bortom",
+    "securityEmphasis": "SSH-tunneln.",
+    "securityLede": "SSH krypterar trafiken till din server. Asura skyddar också det som stannar på din laptop.",
+    "securityPoints": [
+      {
+        "lead": "Kryptering i vila.",
+        "body": "Nya profiler krypterar anslutningsinställningar, cachade filförhandsvisningar och sparade webbläsarsessioner som standard."
+      },
+      {
+        "lead": "Inloggningsuppgifter i ett valv.",
+        "body": "Asura håller lösenord och nycklar borta från anslutningsinställningarna och loggar åtkomst till varje sparad hemlighet."
+      },
+      {
+        "lead": "Lås när du går ifrån datorn.",
+        "body": "Ställ in en start-PIN för att skydda krypteringsnycklarna och välj hur länge Asura får vara inaktivt innan appen låses."
+      }
+    ],
+    "securityMore": "Så skyddar Asura dina data",
+    "securityShotAlt": "Asuras inställningar för Säkerhet och hemligheter med appkryptering på och fem minuters inaktivitetslås",
+    "securityShotCaption": "Sessionshistorik är av som standard. Slå på den för att minnas namn och platser. Kommandon, terminalutdata och inloggningsuppgifter hålls utanför den historiken.",
+    "faqTitle": "Vanliga frågor",
+    "faqs": [
+      {
+        "q": "Måste jag installera något på mina servrar?",
+        "a": "Nej. Allt fjärrarbete går över vanlig SSH och SFTP. Sessionskontinuitet använder den tmux eller GNU Screen som redan finns på servern, process- och resursövervakare läser via vanliga SSH-kommandon och agenten styr en normal PTY. Ingen daemon, ingen sidecar, inga extra öppna portar."
+      },
+      {
+        "q": "Hur fungerar sessionskontinuitet när mitt Wi-Fi bryts?",
+        "a": "När kontinuitet är aktiverat för en värd kopplar Asura fjärrskal till hanterade asura-*-sessioner i tmux eller GNU Screen på servern. Om laptopen går i viloläge, byter nätverk eller startar om fortsätter fjärrprocessen att köra och återkopplas med rullningshistoriken bevarad. Om varken tmux eller Screen finns faller Asura snyggt tillbaka på en vanlig SSH-session."
+      },
+      {
+        "q": "Varför använda Asura i stället för Ghostty + Chrome + TablePlus + Lens + Claude Code?",
+        "a": "Du slipper bygga ihop miljön på nytt varje gång du ansluter till en server eller byter kund. En SSH-anslutning driver terminal, privat webbläsare, databasklient, filer och processövervakare tillsammans; sparade skärmar öppnar hela upplägget igen med ett klick; och VPN:er per arbetsyta håller kundnätverk och cookies helt åtskilda."
+      },
+      {
+        "q": "Kan jag använda Asura utan AI?",
+        "a": "Ja. Varje panel — terminaler, SSH-routad webbläsare, 11 databasmotorer, Redis, Docker, Kubernetes, Git, filer, övervakning, sessionskontinuitet och VPN:er per arbetsyta — fungerar fullt ut utan någon AI-leverantör konfigurerad."
+      },
+      {
+        "q": "Vilka plattformar stöds just nu?",
+        "a": "Asura är i tidig alfa med signerade, notariserade byggen för {shipped}, samt osignerade byggen (.deb, .rpm, AppImage, .tar.gz) för {linux}. Docker-panelen på Linux är skrivskyddad, och Git-panelen och isolerade arbetsytor finns för närvarande på macOS. {upcoming}."
+      }
+    ]
+  },
+  "workspace": {
+    "metaTitle": "Arbetsyta, paneler, kontinuitet och isolering",
+    "metaDescription": "Utforska Asuras 10 inbyggda paneler, automatisk tmux/Screen-sessionskontinuitet, sparade arbetsyte-layouter, VPN:er per arbetsyta, beständig Linux-VM-isolering, kryptering i vila samt databaser och protokoll som stöds.",
+    "heroHeadline": "En arbetsyta",
+    "heroEmphasis": "för varje projekt.",
+    "heroLede": "Spara panellayout, SSH-sessioner, webbläsarprofil och nätverksrutt tillsammans. Öppna dem igen när du byter projekt.",
+    "heroCta": "Utforska alla 10 paneler",
+    "topicsAria": "Ämnen om arbetsytor",
+    "topics": {
+      "panels": "Inbyggda paneler",
+      "continuity": "Kontinuitet",
+      "isolation": "Isolering",
+      "security": "Lokala data",
+      "stack": "Kompatibilitet"
+    },
+    "panelsTitle": "Tio inbyggda verktyg i ett fönster.",
+    "panelsLede": "Välj en panel för att se den i aktion. Klicka på valfri skärmdump för att se närmare.",
+    "continuityTitle": "Stäng locket. Bygget fortsätter köra.",
+    "continuityLede": "Låt fjärrjobb fortsätta köra när du byter Wi-Fi-nätverk, sätter laptopen i viloläge eller startar om Asura.",
+    "continuityRows": [
+      {
+        "title": "Hanterad tmux och GNU Screen på servern",
+        "body": "Aktivera sessionskontinuitet på en SSH-värd så kör Asura fjärrterminaler i hanterade `asura-*`-sessioner i tmux eller Screen som redan finns på servern. Återanslut senare så kopplas dina körande jobb och rullningshistoriken på igen automatiskt — helt utan serverdaemon, med ren återgång till vanlig SSH om inget av dem är installerat."
+      },
+      {
+        "title": "Sparade skärmar, återställning vid start och kraschåterställning",
+        "body": "Dela upp terminaler, webbläsare, SQL-klienter och loggar i namngivna skärmar och öppna en hel miljö igen med ett klick. Öppna sessioner återställs vid start, stängda flikar kan öppnas igen och kraschåterställning tar tillbaka din arbetsyta."
+      },
+      {
+        "title": "Kommandopalett och global Snabbterminal",
+        "body": "Hoppa till valfri panel, SSH-värd, sparad skärm eller nyligen använd session från tangentbordet, eller fäll ner en Snabbterminal över det du gör med ett globalt kortkommando (macOS och Linux X11)."
+      },
+      {
+        "title": "Separata krypterade webbläsarprofiler",
+        "body": "Varje arbetsyta har egna cookies och webbplatsdata, så staging, produktion och flera kundkonton kan vara inloggade sida vid sida, helt åtskilda."
+      }
+    ],
+    "continuityShotAlt": "Asuras inställningar för Arbetsytor och Skärmar med namngivna arbetsytor och sparade flerpanelsskärmar",
+    "continuityShotCaption": "Återställ sessioner vid start, färgkodade arbetsytor och sparade skärmar med flera paneler.",
+    "isolationTitle": "Vilka verktyg behöver ett privat nätverk?",
+    "isolationLede": "Routa en enskild webbläsarpanel över SSH, ge en hel arbetsyta en egen VPN eller kör den i en beständig Linux-VM.",
+    "boundaries": [
+      {
+        "title": "SSH-tunnel per panel",
+        "alt": "Inbäddad Chromium-webbläsarpanel riktad mot production-api via SSH som laddar localhost:3000",
+        "text": "Välj en SSH-anslutning i Webbläsarpanelen för att öppna fjärr-localhost-portar eller interna värdnamn direkt. Övriga paneler fortsätter använda ditt lokala nätverk."
+      },
+      {
+        "title": "VPN eller proxy per arbetsyta",
+        "alt": "Nätverksinställningar för arbetsytan Field med Corporate AnyConnect valt, kill switch aktiverad och en VPN-rutt endast för arbetsytan",
+        "text": "Tilldela WireGuard, OpenVPN, Cisco AnyConnect, Tailscale eller en proxy till en arbetsyta. Trafiken körs i användarrymden utan att ändra värdens routningstabell, skyddad av en kill switch."
+      },
+      {
+        "title": "Isolerad beständig Linux-VM",
+        "alt": "Arbetsyteredigerare med Isolera arbetsyta aktiverat, ubuntu:24.04 och monterade värdmappar",
+        "text": "Kör arbetsytan i en egen beständig Linux-VM på macOS. Välj en startbar OCI-avbild som ubuntu:24.04 och montera bara de mappar som projektet behöver."
+      }
+    ],
+    "securityTitle": "Hur lagras arbetsytans data?",
+    "securityBody": "Nya profiler krypterar inställningar, cachade förhandsvisningar och sparade webbläsarsessioner som standard. Sparade inloggningsuppgifter ligger i ditt valv. Du kan även ange en start-PIN och välja hur länge Asura får vara inaktivt innan appen låses.",
+    "securityMore": "Så skyddar Asura dina data",
+    "stackTitle": "Verktyg och plattformar som stöds.",
+    "stackDatabasesTitle": "Databaser och cacheminnen",
+    "stackDatabasesBody": "{databases} — plus en dedikerad Redis-bläddrare med nyckelsökning, TTL-inspektion och pub/sub.",
+    "stackFilesTitle": "Filprotokoll",
+    "stackFilesBody": "Bläddra, förhandsvisa och köa bakgrundsöverföringar över {fileProviders}.",
+    "stackNetworkTitle": "Nätverksrutter",
+    "stackNetworkBody": "Inbyggda användarrymdsmotorer för {networkRoutes}.",
+    "stackPlatformsTitle": "Skrivbordsplattformar",
+    "stackMacos": "**macOS:** {shipped} (signerad och notariserad, uppdateringar i appen).",
+    "stackLinux": "**Linux:** {linux} (osignerad tidig alfa; Docker-panelen är för närvarande skrivskyddad, och Git-panelen samt isolerade arbetsytor finns för närvarande bara på macOS).",
+    "stackWindows": "**Windows:** {upcoming}.",
+    "stackDownloadMore": "Ladda ner för din plattform"
+  },
+  "security": {
+    "metaTitle": "Säkerhet och integritet för arbetsytan",
+    "metaDescription": "Lär dig hur Asura krypterar lokala data, hanterar SSH-inloggningsuppgifter, separerar kundnätverk och styr vad AI-agenter får se och skicka till en modell.",
+    "heroHeadline": "Så skyddar Asura",
+    "heroEmphasis": "din arbetsyta.",
+    "heroLede": "Lagra inloggningsuppgifter i ditt lokala valv, skilj kundnätverk åt och bestäm själv vad en AI-agent får se och göra.",
+    "heroCta": "Granska krypteringskoden",
+    "topicsAria": "Säkerhetsämnen",
+    "topics": {
+      "device": "Lokala data",
+      "credentials": "Inloggningsuppgifter",
+      "isolation": "Kundisolering",
+      "vpn": "VPN kill switch",
+      "agent": "AI-åtkomst",
+      "data": "Utgående data"
+    },
+    "deviceTitle": "Vad händer om jag tappar bort min laptop?",
+    "deviceP1": "Nya Asura-profiler krypterar dina anslutningsinställningar och cachade filförhandsvisningar som standard, med en egen slumpmässig nyckel för varje. När du avslutar krypterar Asura sparade webbläsarsessioner, inklusive cookies, webbplatslagring och surfhistorik.",
+    "deviceP2": "Om du lämnar datorn med Asura öppet hindrar ett inaktivitetslås andra från att komma åt dina sessioner. Ställ in en start-PIN och tidsgräns i **Inställningar → Säkerhet och hemligheter**.",
+    "deviceShotAlt": "Inställningar för Säkerhet och hemligheter med kryptering aktiverad, fem minuters inaktivitetslås och lagringsalternativ för sessionshistorik",
+    "deviceShotCaption": "Sessionshistorik är av som standard. Det här exemplet sparar upp till 100 poster i 30 dagar. Historiken sparar namn och platser men utesluter kommandon, utdata och inloggningsuppgifter.",
+    "pinSummary": "Hur skyddar PIN-koden mina nycklar?",
+    "pinP1": "Med systemvalvet kombinerar Asura din PIN med en hemlighet från valvet och kör 600 000 omgångar PBKDF2 för att härleda nyckeln som skyddar dina krypteringsnycklar. Upprepade felaktiga gissningar ger längre fördröjningar som kvarstår efter omstart.",
+    "pinP2": "När nycklarna är förseglade vid start behöver du PIN-koden för att öppna dem. På Mac-datorer som stöder det kan Touch ID låsa upp appen efter ett inaktivitetslås.",
+    "pinLink": "Granska startskyddet",
+    "clipboardSummary": "Kan terminalprogram ändra mitt urklipp?",
+    "clipboardP1": "Terminalprofiler har separata kontroller för att läsa och skriva till urklipp. Sätt skrivning till urklipp till Fråga om du vill granska ett programs begäran innan det ersätter innehållet i urklipp.",
+    "clipboardP2": "När du klistrar in ersätter Asura styrtecken som Escape med mellanslag. Radbrytningar fungerar fortfarande, så granska flerradiga kommandon innan du klistrar in.",
+    "credentialsTitle": "Var lagras mina inloggningsuppgifter?",
+    "credentialsP1": "Asura sparar SSH-lösenfraser, databaslösenord, VPN-inloggningsuppgifter och API-nycklar i macOS Keychain eller Linux Secret Service. Om systemvalvet inte är tillgängligt kan en ny profil använda ett krypterat lokalt valv skyddat med en lösenfras.",
+    "credentialsFlowTitle": "Så når ett sparat lösenord OpenSSH",
+    "credentialsFlow": [
+      {
+        "title": "Anslutning",
+        "body": "Profilen lagrar en referens till det sparade lösenordet."
+      },
+      {
+        "title": "Engångsbiljett",
+        "body": "En biljett för den här anslutningen löper ut efter 30 sekunder."
+      },
+      {
+        "title": "Valv",
+        "body": "Asura verifierar biljetten innan lösenordet hämtas."
+      },
+      {
+        "title": "OpenSSH",
+        "body": "En hjälpare svarar på frågan utan att lägga lösenordet på kommandoraden."
+      }
+    ],
+    "credentialsP2": "Asura registrerar valvåtkomst i en lokal granskningslogg. Loggen använder en pseudonym för inloggningsuppgiften och utelämnar dess värde.",
+    "credentialsP3": "**SSH-värdnycklar.** Asura ber dig granska nya värdnycklar och fäster den nyckel du litar på. Om nyckeln ändras bör du kontrollera fingeravtrycket med serverägaren innan du accepterar den.",
+    "credentialsLink": "Läs designen för credential broker",
+    "isolationTitle": "Hur håller jag två kunder åtskilda?",
+    "isolationP1": "Ge varje kund en arbetsyta med egen webbläsarprofil och nätverksrutt. Du kan vara inloggad i två kontrollpaneler på samma adress med olika cookies, även när båda kunderna använder samma privata IP-intervall. För en engångsinloggning kasseras en privat webbläsarprofil när panelen stängs.",
+    "isolationP2": "För projekt som kräver ett separat filsystem och egen kärna kör du arbetsytan i en beständig Linux-VM på macOS. Välj vilka värdmappar som ska monteras. En monterad mapp delas med gästen, så montera bara det projektet behöver.",
+    "isolationShotAlt": "Arbetsyteredigerare med Linux-isolering aktiverad, val av OCI-avbild och monterade värdmappar",
+    "isolationLink": "Utforska upplägg för kundarbetsytor",
+    "vpnTitle": "Vad händer om min VPN bryts?",
+    "vpnP1": "Med kill switch aktiverad blockerar Asura trafik som använder arbetsytans rutt tills den återansluter. Andra arbetsytor kan fortsätta använda sina egna rutter.",
+    "vpnRegularTerm": "Vanlig arbetsyta",
+    "vpnRegularDesc": "Kill switch täcker routad trafik. Ett program som ignorerar proxyinställningar kan fortfarande ansluta via datorns nätverk.",
+    "vpnIsolatedTerm": "Isolerad arbetsyta",
+    "vpnIsolatedDesc": "Den virtuella maskinen tvingar igenom kill switch vid nätverksgränsen. Använd det när varje process i gästen måste sluta skicka trafik om tunneln faller.",
+    "vpnLink": "Läs isoleringsdesignen",
+    "agentTitle": "Vad kan en AI-agent se och göra?",
+    "agentP1": "AI är valfritt. Om du aktiverar det ställer du in behörigheter för varje förmåga i arbetsytan. I läget Fråga granskar du den föreslagna åtgärden och dess mål innan du väljer Godkänn en gång eller Neka. Om du skriver i en terminal tar du direkt tillbaka kontrollen från agenten.",
+    "agentShotAlt": "AI-agent som ber om tillstånd att öppna fleet.example.dev i webbläsaren, med knapparna Neka och Godkänn en gång",
+    "agentShotCaption": "Att godkänna den här begäran tillåter en navigering till den visade adressen.",
+    "agentP2": "Asura ger agenten ett handtag till en session utan att lämna ut det sparade lösenordet. Kända hemligheter som klistras in i chatten maskeras som standard. Granska delad terminalutdata separat, eftersom kommandon kan skriva ut känsliga värden.",
+    "agentPermissionsLink": "Jämför behörighetslägen",
+    "agentThreatModelLink": "Läs hotmodellen för agenten",
+    "dataTitle": "Vad lämnar min dator?",
+    "dataLede": "Asura kräver inget molnkonto och skickar ingen användningstelemetri.",
+    "dataItems": [
+      {
+        "term": "Servrar och tjänster",
+        "desc": "Kommandon, frågor och filöverföringar går till de värdar du väljer, via den anslutning och nätverksrutt som konfigurerats för varje panel."
+      },
+      {
+        "term": "AI-leverantörer",
+        "desc": "Meddelanden och delad kontext, inklusive terminalutdata och inspekterade sidor, går till din konfigurerade modellleverantör. Välj en lokalt körd modell för att behålla inferensen på din egen dator."
+      },
+      {
+        "term": "Externa verktyg",
+        "desc": "Asuras lokala MCP-server är avstängd som standard. Om du aktiverar den kan anslutna klienter begära verktyg enligt din arbetsytas behörigheter och ta emot resultaten. Varje klient styr själv vad den skickar vidare."
+      },
+      {
+        "term": "Uppdateringskontroller",
+        "desc": "Byggen med uppdateringar i appen kontaktar GitHub för att leta efter nya utgåvor. [Granska uppdateringskoden](updateCode)."
+      }
+    ],
+    "finishTitle": "Prova Asura",
+    "finishCta": "Ladda ner för macOS eller Linux"
+  },
+  "ai": {
+    "metaTitle": "AI-agent, behörigheter och integritet",
+    "metaDescription": "Lär dig hur Asuras valfria inbyggda AI-agent arbetar i dina terminaler, SSH-routade webbläsare, databaser och Kubernetes-kluster med uttryckliga godkännanden, omedelbart tangentbordsövertagande och valv för inloggningsuppgifter.",
+    "heroHeadline": "AI i dina verktyg,",
+    "heroEmphasis": "på dina villkor.",
+    "heroLede": "Låt en valfri agent arbeta i dina terminaler, webbläsare, databaser och kluster. Välj din egen leverantör eller kör en lokal modell med Ollama.",
+    "heroCta": "Jämför behörigheter",
+    "topicsAria": "AI-ämnen",
+    "topics": {
+      "agent": "Agentkontroller",
+      "permissions": "Behörigheter",
+      "data": "Datadelning"
+    },
+    "agentTitle": "Hur fungerar agenten?",
+    "agentLede": "Agenten körs lokalt i Asura och arbetar i de sessioner du redan har öppna. Du behöver inte installera något på dina servrar.",
+    "agentShotAlt": "Asura ber om uttryckligt godkännande för att skala deployment/api från 2 till 3 repliker, med knapparna Neka och Godkänn en gång och maskering av råa hemligheter aktiverad",
+    "agentShotCaption": "Godkännande i läget Fråga för en Kubernetes-ändring: exakt kluster, namnrymd och diff visas före körning, med maskering av hemligheter aktiv nere till höger.",
+    "agentRows": [
+      {
+        "title": "Styr riktiga terminaler och SSH-routade webbläsare",
+        "body": "Skickar riktiga tangenttryckningar över din befintliga SSH-session — så den hanterar interaktiva prompter, `vim` och TUI:er — och inspekterar SSH-tunnlade webbsidor via semantiska tillgänglighetsögonblicksbilder i stället för gissade koordinater."
+      },
+      {
+        "title": "Typade godkännanden med exakta mål",
+        "body": "I läget Fråga visar varje tillståndsändrande åtgärd exakt resurs, kommando eller förhandsvisningsdiff. Godkänn en gång eller neka med ett klick."
+      },
+      {
+        "title": "Omedelbart övertagande med tangentbordet",
+        "body": "Tryck på valfri tangent i en terminal som agenten styr så återkallas dess inmatningslån omedelbart. Du behöver aldrig slåss med agenten om kontrollen över ett skal."
+      },
+      {
+        "title": "Sparade inloggningsuppgifter stannar i valvet",
+        "body": "Agenten använder sessionshandtag för att arbeta med sparade anslutningar. Asura hämtar inloggningsuppgifter ur valvet när den ansluter och maskerar kända hemligheter som klistras in i chatten som standard."
+      }
+    ],
+    "permissionsTitle": "Vad får agenten göra på egen hand?",
+    "permissionsLede": "Ställ in en behörighetsnivå för varje förmåga i varje arbetsyta.",
+    "permissions": [
+      {
+        "level": "Av",
+        "badge": "Inaktiverad",
+        "text": "Förmågan är helt otillgänglig för agenten. Kubernetes och automatisering av skrivbordsappar står på Av som standard."
+      },
+      {
+        "level": "Fråga",
+        "badge": "Standard för ändringar",
+        "text": "Varje föreslaget kommando, filredigering, SQL-skrivning eller klusterändring pausar och visar sitt exakta mål tills du klickar på Godkänn en gång eller Neka."
+      },
+      {
+        "level": "Automatisk",
+        "badge": "Rutin och skrivskyddat",
+        "text": "Tillåter godkända avläsningar och rutinåtgärder utan att fråga varje gång. Klick och tangenttryckningar i andra skrivbordsappar kräver fortfarande godkännande."
+      },
+      {
+        "level": "Full åtkomst",
+        "badge": "Tidsbegränsad",
+        "text": "Ger uttryckligen bredare autonomi under ett bestämt tidsfönster du själv väljer i den aktuella arbetsytan."
+      }
+    ],
+    "dataTitle": "Vart tar dina data vägen?",
+    "dataLede": "Du väljer vilken modell eller vilket externt verktyg som ser arbetsytans kontext. Asura har ingen värdbaserad AI-proxy och skickar ingen användningstelemetri.",
+    "dataLocalTitle": "Stannar på din dator",
+    "dataLocalBody": "Agenten körs i skrivbordsappen. Asura lagrar sparade inloggningsuppgifter i [ditt valv för inloggningsuppgifter](credentials). Hemligheter som skrivs ut i terminalen kan ändå synas i utdata du delar med en modell.",
+    "dataModelTitle": "Skickas bara till den modell du väljer",
+    "dataModelBody": "Meddelanden, vald terminalutdata och inspekterat sidinnehåll går direkt från din dator till din konfigurerade leverantör — eller stannar 100 % lokalt med Ollama.",
+    "dataSupportedNow": "**Stöds nu:** {providers}.",
+    "dataComingSoon": "Kommer snart: {providersComingSoon}.",
+    "dataMcpTitle": "Externa agenter via localhost MCP",
+    "dataMcpBody": "Föredrar du Claude Code, Codex eller en annan MCP-klient? Slå på Asuras valfria localhost MCP-server (av som standard). Externa verktyg går igenom exakt samma arbetsytebehörigheter, godkännandefrågor och granskningslogg.",
+    "dataMcpLink": "Läs guiden för MCP-konfiguration"
+  },
+  "start": {
+    "metaTitle": "Ladda ner och kom igång",
+    "metaDescription": "Ladda ner Asura för macOS (Apple silicon) eller Linux (.deb, .rpm, AppImage, .tar.gz), installera på några sekunder och testa din första SSH-routade arbetsyta.",
+    "heroHeadline": "Hämta Asura för",
+    "heroEmphasis": "macOS och Linux.",
+    "heroLede": "Gratis och öppen källkod under AGPL-3.0-only. Den tidiga alfan körs på Apple silicon och Linux. Windows är på väg.",
+    "heroCta": "Installationsguide",
+    "installTitle": "Igång på en minut.",
+    "installLede": "På macOS packar du upp och drar Asura till Program (signerad och notariserad, med uppdateringar i appen). På Linux kopierar du paketkommandot nedan.",
+    "installMore": "Fullständiga Linux- och sandbox-anteckningar",
+    "installTabsAria": "Linux-paketformat",
+    "installTabs": {
+      "deb": {
+        "label": "Debian / Ubuntu (.deb)",
+        "note": "Installerar i /opt/asura, lägger till asura i PATH och konfigurerar Chromiums sandbox-hjälpare. Ersätt linux-x64 med linux-arm64 på ARM."
+      },
+      "rpm": {
+        "label": "Fedora / RHEL (.rpm)",
+        "note": "Installerar i /opt/asura, lägger till asura i PATH och konfigurerar nödvändiga bibliotek. Ersätt linux-x64 med linux-arm64 på ARM."
+      },
+      "appimage": {
+        "label": "AppImage (uppdateringar i appen)",
+        "note": "Uppdaterar sig själv på plats. Kräver FUSE (fuse3) och en upplåst skrivbordsnyckelring. Använd Asura-aarch64.AppImage på ARM."
+      }
+    },
+    "firstSessionTitle": "Prova fjärr-localhost via SSH.",
+    "firstSessionLede": "Det snabbaste sättet att märka varför Asura känns annorlunda — ingen AI-API-nyckel krävs.",
+    "firstSessionSteps": [
+      {
+        "title": "01   Anslut en SSH-terminal",
+        "body": "Skapa en ny SSH-anslutning med din befintliga nyckel, SSH-agent eller lösenord och öppna en terminalpanel på den värden."
+      },
+      {
+        "title": "02   Rikta en Webbläsarpanel mot samma värd",
+        "body": "Dela upp med en Webbläsarpanel bredvid terminalen, byt värdväljaren från `Lokal` till din SSH-anslutning och öppna en tjänst som lyssnar på fjärrservern (till exempel `http://localhost:3000`)."
+      },
+      {
+        "title": "03   Spara layouten som en skärm",
+        "body": "Lägg till en Databas-, Docker- eller Processpanel riktad mot samma värd och spara skärmen så att hela miljön öppnas igen med ett klick nästa gång."
+      }
+    ],
+    "firstSessionMore": "Utforska alla paneler och arbetsytefunktioner",
+    "faqTitle": "Vanliga frågor om installation och plattformar",
+    "faqs": [
+      {
+        "q": "Min SSH-terminal ansluter, men Webbläsarpanelen når inte localhost på servern.",
+        "a": "Kontrollera att Webbläsarpanelens värdväljare är inställd på din SSH-anslutning (inte Lokal), att din tjänst lyssnar på den porten och att SSH-servern tillåter TCP-vidarebefordran (AllowTcpForwarding yes)."
+      },
+      {
+        "q": "Vilket Linux-paket ska jag välja?",
+        "a": "Använd .deb på Debian/Ubuntu och .rpm på Fedora/RHEL — båda konfigurerar Chromiums sandbox-hjälpare automatiskt (krävs på Ubuntu 24.04+ där opriviligierade användarnamnrymder begränsas). Använd AppImage om du vill ha uppdateringar i appen, eller .tar.gz-arkivet för andra distributioner."
+      },
+      {
+        "q": "Vilka plattformsskillnader finns just nu mellan macOS och Linux?",
+        "a": "Asura för {shipped} inkluderar Git-panelen, isolerade arbetsytor, signerade byggen och uppdateringar i appen. Tidiga byggen för {linux} är osignerade och har en skrivskyddad Docker-panel. {upcoming}."
+      },
+      {
+        "q": "Kan jag använda Asura helt lokalt utan fjärrservrar eller AI?",
+        "a": "Ja. Öppna lokala Ghostty-terminaler, rikta Webbläsaren mot din lokala utvecklingsserver, bläddra i lokala SQLite-, PostgreSQL- och Docker-instanser och spara layouter med flera paneler — med AI helt okonfigurerat."
+      }
+    ],
+    "onwardBuild": "Bygg från källkod på GitHub",
+    "onwardAi": "Läs hur AI och behörigheter fungerar →"
+  },
+  "useCasePage": {
+    "exploreAllPanels": "Utforska alla 10 paneler",
+    "overviewTopic": "Översikt",
+    "tableBefore": "Före",
+    "tableAfter": "Med Asura",
+    "faqTitle": "{label} – vanliga frågor"
+  },
+  "useCases": {
+    "remote-servers": {
+      "label": "SSH och fjärrservrar",
+      "audience": "Backend- och systemutvecklare",
+      "summary": "Öppna fjärr-localhost i en webbläsarpanel, bläddra bland filer via SFTP, övervaka processer och håll byggen igång över Wi-Fi-avbrott — utan att installera något på servern.",
+      "pageTitle": "Asura för SSH och Linux-fjärrservrar",
+      "description": "Hantera Linux-fjärrservrar i ett inbyggt skrivbordsfönster: Ghostty SSH-terminaler, en SSH-routad webbläsare för fjärr-localhost, SFTP-filer, live-processstatistik och automatisk tmux/Screen-kontinuitet helt utan serveragenter.",
+      "hero": {
+        "headline": "En SSH-värd.",
+        "emphasis": "Alla dina verktyg.",
+        "lede": "Öppna fjärr-localhost, redigera filer, fråga databaser och övervaka processer via samma SSH-anslutning. Inget att installera på servern.",
+        "alt": "Fyra inbyggda Asura-terminaler i ett delat rutnät anslutna till production-api, staging-web, local-dev och en Docker-container"
+      },
+      "comparisons": [
+        {
+          "before": "Köra ssh -L 3000:localhost:3000 varje gång du behöver en fjärrutvecklingsserver eller en intern administrationspanel.",
+          "after": "Välj SSH-värden i Asuras Webbläsarpanel och öppna localhost:3000 direkt. DNS och trafik löses på servern."
+        },
+        {
+          "before": "Förlora ett 20-minutersbygge eller en migreringslogg när laptopen somnar eller Wi-Fi bryts.",
+          "after": "Hanterad tmux- eller GNU Screen-kontinuitet håller fjärrprocesser vid liv och återkopplar automatiskt med rullningshistoriken bevarad."
+        },
+        {
+          "before": "Öppna Cyberduck för filer, TablePlus för SQL och egna skript för CPU och minne.",
+          "after": "Byt valfri panel från Lokal till din SSH-värd — filer, databaser, processer och statistik fungerar över samma SSH-anslutning."
+        }
+      ],
+      "examples": {
+        "localhost": {
+          "label": "Fjärrwebbläsare",
+          "title": "Inspektera en privat utvecklingsserver eller adminpanel på en moln-VM",
+          "scenario": "Din tjänst lyssnar på 127.0.0.1:3000 på en intern server utan publik port. Öppna en Webbläsarpanel bredvid din SSH-terminal, ställ värdväljaren på den SSH-anslutningen och ladda http://localhost:3000 direkt.",
+          "points": [
+            "Interna värdnamn och privata subnäts-IP:er löses på fjärrmaskinen, inte på din laptop.",
+            "Ladda om sidan medan du ser serverns åtkomstloggar strömma direkt bredvid.",
+            "Spara den delade layouten som en skärm så kan du öppna båda panelerna igen med ett klick nästa gång."
+          ],
+          "alt": "Inbäddad Chromium-webbläsarpanel riktad mot production-api via SSH som laddar localhost:3000"
+        },
+        "continuity": {
+          "label": "Kontinuitet",
+          "title": "Stäng laptopen mitt i ett bygge utan att döda fjärrjobbet",
+          "scenario": "Starta en lång kompilering, säkerhetskopiering eller databasmigrering på en fjärrserver och byt sedan från kontors-Wi-Fi till internetdelning eller stäng locket. Asura kör fjärrskal i hanterade asura-*-sessioner i tmux eller GNU Screen som redan finns på servern.",
+          "points": [
+            "När du återansluter eller öppnar Asura igen kopplar terminalen på den pågående sessionen med rullningshistoriken bevarad.",
+            "Ingen serverdaemon eller agent att installera — om varken tmux eller Screen finns faller Asura snyggt tillbaka på vanlig SSH.",
+            "Ta fram valfri sparad värd, skärm eller panel direkt från kommandopaletten eller den globala Snabbterminalen."
+          ]
+        },
+        "processes": {
+          "label": "Processer",
+          "title": "Kontrollera skenande CPU, minne och fjärrkonfigurationsfiler utan agenter",
+          "scenario": "En produktions-VM blir seg. Rikta Processer och Statistik mot SSH-värden för att sortera live-processer och följa CPU-, minnes- och nätverksgrafer — och öppna sedan Filer över SFTP i nästa panel för att granska loggar eller konfigurationer.",
+          "points": [
+            "Filer stöder {fileProviders} med inbyggda förhandsvisningar för text, bilder, PDF:er, hex och arkiv.",
+            "Övervakningen mäter med vanliga kommandon över din befintliga SSH-session — inga exportportar att öppna.",
+            "Asura lagrar lösenord och SSH-lösenfraser i ditt valv för inloggningsuppgifter."
+          ],
+          "alt": "Live-sorterbar processövervakare som listar PID, CPU och minnesanvändning i Asura"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Installerar Asura något på mina Linux-servrar?",
+          "a": "Nej. Allt fjärrarbete använder standard-SSH och SFTP. Sessionskontinuitet använder den tmux eller GNU Screen som redan är installerad på värden, och övervakningen använder vanliga systemkommandon över SSH."
+        },
+        {
+          "q": "Vad kräver fjärrwebbläsaren på SSH-servern?",
+          "a": "Endast vanlig SSH TCP-vidarebefordran (AllowTcpForwarding yes). Du behöver inte öppna brandväggsportar eller köra en omvänd proxy på maskinen."
+        },
+        {
+          "q": "Fungerar det med min befintliga ~/.ssh/config och ssh-agent?",
+          "a": "Ja. Du kan ansluta med SSH-nycklar, ssh-agent eller lösenord, med verifiering av värdnycklar och inloggningsuppgifter sparade i ditt valv."
+        }
+      ]
+    },
+    "devops": {
+      "label": "DevOps och Kubernetes",
+      "audience": "SRE:er och plattformsutvecklare",
+      "summary": "Håll Kubernetes-poddar, Helm-utgåvor, Docker-loggar, SQL-databaser och privata kontrollpaneler samlade i sparade layouter — med valfri AI-hjälp bakom uttryckligt godkännande.",
+      "pageTitle": "Asura för DevOps, Docker och Kubernetes",
+      "description": "En inbyggd skrivbordsarbetsyta för SRE:er och plattformsutvecklare: Kubernetes-arbetslaster, poddloggar, Helm-historik, Docker-containrar, databaser, Redis och SSH-routade paneler i ett fönster.",
+      "hero": {
+        "headline": "Ditt kluster",
+        "emphasis": "i ett fönster.",
+        "lede": "Håll Kubernetes-poddar, containerloggar, databasfrågor och privata kontrollpaneler samlade. Öppna hela layouten igen när nästa larm kommer in.",
+        "alt": "Asuras Kubernetes-panel som visar poddar över namnrymder bredvid strömmande containerloggar med reglage för föregående container"
+      },
+      "comparisons": [
+        {
+          "before": "Hoppa mellan kubectl i en terminal, Lens i ett annat fönster, Docker Desktop och en webbläsare för mätvärden.",
+          "after": "Inspektera poddar, loggar från föregående containrar, Helm-revisioner, Docker-strömmar och interna webbgränssnitt sida vid sida."
+        },
+        {
+          "before": "Bygga upp portvidarebefordringar och terminaldelningar på nytt varje gång du får larm för samma tjänst.",
+          "after": "Spara en skärmlayout per tjänst en gång och öppna din exakta incidentarbetsyta igen med ett klick."
+        },
+        {
+          "before": "Oroa dig för att en AI-kodassistent ska köra ett destruktivt kubectl-kommando oombedd.",
+          "after": "Kubernetes-åtgärder startar på Av; i läget Fråga visar varje skalning, återställning eller manifeständring exakt diff och väntar på ditt klick."
+        }
+      ],
+      "examples": {
+        "helm": {
+          "label": "Helm-utgåvor",
+          "title": "Spåra en trasig deploy från CrashLoopBackOff-loggar till Helm-revisionshistorik",
+          "scenario": "En tjänst börjar svara med 502 efter en utrullning. Öppna din sparade produktionsskärm: inspektera poddar som inte är redo, läs loggarna från föregående kraschade container och jämför senaste Helm-utgåvorna utan att lämna fönstret.",
+          "points": [
+            "Använder dina befintliga kubeconfig-kontexter med liveuppdateringar av arbetslaster över namnrymder.",
+            "Strömma poddloggar, starta interaktiva container-exec-skal, hantera portvidarebefordringar och granska eller tillämpa manifest.",
+            "Följ historiken för Helm-utgåvor, jämför revisioner och hantera nodunderhåll i samma inbyggda panel."
+          ],
+          "alt": "Asuras Kubernetes-panel som visar Helm-utgåvor och revisionshistorik bredvid klusternavigering"
+        },
+        "docker": {
+          "label": "Docker-loggar",
+          "title": "Inspektera lokala eller fjärrkörda Docker-stackar bredvid live-containerloggar",
+          "scenario": "Kontrollera en staging-stack som körs på en fjärrvärd via SSH eller i din lokala Docker-daemon. Gruppera containrar efter Compose-projekt, filtrera strömmande loggar, inspektera volymer och nätverk eller kliv in i ett containerskal.",
+          "points": [
+            "Fungerar mot både din lokala Docker-motor och fjärr-daemoner nådda via SSH.",
+            "Strömma och sök i containerloggar med sammanhangsrader medan databas- eller Redis-panelen är öppen bredvid.",
+            "Obs: på Linux är Docker-panelen för närvarande skrivskyddad; full livscykelhantering av containrar finns på macOS."
+          ],
+          "alt": "Asuras Docker-panel som listar Compose-stackar och containrar bredvid sökbara strömmande loggar"
+        },
+        "approval": {
+          "label": "AI-godkännanden",
+          "title": "Låt den valfria AI-agenten granska loggar — och pausa innan klustret ändras",
+          "scenario": "Be agenten undersöka felande poddar eller föreslå en ändring av antalet repliker. Den läser klustrets tillstånd och visar ett typat godkännandekort med exakt kluster, namnrymd och ändring innan något körs.",
+          "points": [
+            "Kubernetes- och skrivbordsförmågor startar på Av som standard — aktivera bara det du vill ha per arbetsyta.",
+            "Välj Godkänn en gång eller Neka för varje ändring. Sparade inloggningsuppgifter stannar i ditt valv.",
+            "Föredrar du Claude Code eller Codex? Exponera Asura-verktyg över den valfria localhost MCP-servern med exakt samma godkännanden."
+          ],
+          "alt": "Kubernetes-poddpanel bredvid Asuras AI-agent som visar ett godkännandekort för att skala deployment/api från 2 till 3 repliker"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Ersätter Asura kubectl och Helm eller fungerar det bredvid dem?",
+          "a": "Både och. Du får ett snabbt inbyggt Kubernetes-gränssnitt för arbetslaster, loggar, exec, portvidarebefordringar, manifest och Helm-historik — plus Ghostty-terminaler direkt bredvid när du vill köra ren kubectl."
+        },
+        {
+          "q": "Kan jag övervaka fjärrservrar utan Prometheus- eller Datadog-agenter?",
+          "a": "Ja. Asuras paneler Processer och Statistik mäter CPU, minne och nätverk direkt över vanlig SSH, och Kubernetes integrerar också med klustermätvärden när sådana finns."
+        },
+        {
+          "q": "Stöds Docker på både macOS och Linux?",
+          "a": "Ja, men i den nuvarande tidiga Linux-alfan är Docker-panelen skrivskyddad (containerinspektion och loggströmning). Fullständiga containeråtgärder finns på macOS."
+        }
+      ]
+    },
+    "client-work": {
+      "label": "Kundnätverk och VPN:er",
+      "audience": "Konsulter och team med flera kunder",
+      "summary": "Kör WireGuard, Tailscale, Cisco AnyConnect och OpenVPN i separata arbetsytor samtidigt — med isolerade cookies, SSH-anslutningar och valfria Linux-VM:er.",
+      "pageTitle": "Asura för konsulter och flera kund-VPN:er",
+      "description": "Ha flera kundmiljöer öppna samtidigt på en laptop: användarrymds-VPN:er per arbetsyta med kill switch, separata krypterade webbläsarcookies och valfria beständiga Linux-VM:er.",
+      "hero": {
+        "headline": "Två kund-VPN:er.",
+        "emphasis": "En laptop.",
+        "lede": "Ge varje kund en arbetsyta med egen VPN-rutt och webbläsarprofil. Var inloggad på båda nätverken samtidigt som din laptop behåller sin vanliga anslutning.",
+        "alt": "Nätverksinställningar för arbetsytan Field med Corporate AnyConnect valt, kill switch aktiverad och en VPN-rutt endast för arbetsytan"
+      },
+      "comparisons": [
+        {
+          "before": "Slå av och på systemövergripande VPN-klienter hela dagen eftersom två kunder båda använder privata subnät eller admin.internal.",
+          "after": "Kör WireGuard i Arbetsyta A och Cisco AnyConnect eller Tailscale i Arbetsyta B samtidigt — värdnätverket lämnas orört."
+        },
+        {
+          "before": "Logga ut ur AWS, Grafana eller adminpaneler varje gång du byter webbläsarprofil mellan kunder.",
+          "after": "Varje arbetsyta har en egen krypterad Chromium-profil med cookies, så varje kundpanel förblir inloggad separat."
+        },
+        {
+          "before": "Installera en kunds SDK:er, CLI-verktyg och certifikat direkt på ditt värd-OS tillsammans med alla andras.",
+          "after": "Ge varje kund en beständig Linux-VM på macOS och montera bara deras projektmappar."
+        }
+      ],
+      "examples": {
+        "vpn": {
+          "label": "VPN-routning",
+          "title": "Håll två kundnätverk öppna sida vid sida utan att kapa din laptop",
+          "scenario": "Kund A kräver WireGuard; Kund B använder Cisco AnyConnect; ditt eget labb ligger bakom en Tailscale-utgångsnod. Lägg till alla tre rutterna en gång i Asura Nätverk och bind varje arbetsyta till sin egen tunnel.",
+          "points": [
+            "Inbyggda användarrymdsmotorer för {networkRoutes} — ingen kärntilläggsmodul eller system-VPN-profil behövs.",
+            "Byt eller pausa en arbetsytas rutt från namnlisten utan att påverka andra arbetsytor eller appar på din dator.",
+            "Inbyggd kill switch stoppar routad arbetsytetrafik om en tunnel bryts i stället för att läcka ut över din direkta anslutning."
+          ],
+          "alt": "Nätverksrutter med Personal WireGuard som standard och Corporate AnyConnect tilldelad arbetsytan Field"
+        },
+        "isolation": {
+          "label": "Linux-VM:er",
+          "title": "Isolera ett känsligt kundprojekt i en egen beständig Linux-VM",
+          "scenario": "En kunds kodbas kräver specifika Linux-verktygskedjor eller strikt avskiljning från värddatorn. Slå på Isolera arbetsyta i Inställningar för arbetsyta på macOS för att köra arbetsytans terminaler, webbläsartrafik, filer och databassessioner i en dedikerad Linux-VM.",
+          "points": [
+            "Att stänga arbetsytan stoppar den virtuella maskinen. Dess disk sparar dina paket och filer till nästa session.",
+            "Montera bara de värdmappar du väljer — skrivskyddat eller med läs- och skrivrättigheter — eller montera inga alls.",
+            "Kombinera VM-isolering med en arbetsyte-VPN så kan varje process i den virtuella maskinen bara gå ut genom den tunneln."
+          ],
+          "alt": "Arbetsyteredigerare med Isolera arbetsyta aktiverat, ubuntu:24.04-avbild och skrivskyddade/skrivbara delade mappar"
+        },
+        "switching": {
+          "label": "Arbetsytor",
+          "title": "Byt mellan kundkontexter med ett klick tack vare färgkodade arbetsytor",
+          "scenario": "Ge varje kund en egen arbetsyteikon, färg, webbläsarsession och sparade skärmar. Hoppa från ett morgonmöte för Kund A rakt in i en produktionsgranskning för Kund B utan mental friktion.",
+          "points": [
+            "Anslutningar, rutter, webbläsarcookies och sparade layouter hålls snyggt organiserade per arbetsyta.",
+            "Asura lagrar VPN-inloggningsuppgifter i ditt valv och kan låsa automatiskt när du går ifrån datorn.",
+            "AI-agenten är strikt begränsad till panelerna i den arbetsyta den befinner sig i."
+          ],
+          "alt": "Inställningar för Arbetsytor och Skärmar med namngivna arbetsytor, märkena Isolerad och Anpassat nätverk samt sparade skärmar"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Ändrar en arbetsyte-VPN min laptops systemroutningstabell?",
+          "a": "Nej. Asura kör varje tunnel i användarrymden inuti appen. Din vanliga webbläsare, Slack, videosamtal och andra arbetsytor fortsätter använda sina egna rutter."
+        },
+        {
+          "q": "Vad händer om en kund-VPN bryts oväntat?",
+          "a": "Med kill switch aktiverad stoppas routad trafik i den arbetsytan i stället för att tyst falla tillbaka på din direkta anslutning. Inuti en isolerad Linux-VM har själva VM:en ingen annan väg ut."
+        },
+        {
+          "q": "När behöver jag en VM utöver en VPN?",
+          "a": "En arbetsyte-VPN routar trafiken för kunden. Lägg till en VM när projektet också behöver en egen Linux-verktygskedja, ett eget filsystem eller en gräns för vilka värdmappar det kan se."
+        }
+      ]
+    },
+    "full-stack": {
+      "label": "Fullstack-utveckling",
+      "audience": "Produkt- och fullstack-utvecklare",
+      "summary": "Kombinera Ghostty-terminaler, en inbäddad webbläsare, 11 SQL-databaser, Redis, Git-diffar, Docker-loggar och isolerade projekt-VM:er i en snabb inbyggd skrivbordsapp.",
+      "pageTitle": "Asura för fullstack-utveckling",
+      "description": "En snabb inbyggd skrivbordsarbetsyta för fullstack-utvecklare: Ghostty-terminaler, inbäddad Chromium, PostgreSQL, MySQL, SQLite och ClickHouse, Redis, Git-diffar och staging, Docker-loggar samt isolerade projektmiljöer.",
+      "hero": {
+        "headline": "Hela din stack",
+        "emphasis": "i ett fönster.",
+        "lede": "Kör en server, förhandsvisa din app, inspektera PostgreSQL och Redis och granska Git-ändringar på samma plats. Rikta samma paneler mot staging via SSH.",
+        "alt": "Asuras terminalrutnät för flera värdar med lokal utveckling, staging, produktion och Docker-skal sida vid sida"
+      },
+      "comparisons": [
+        {
+          "before": "Alt-tabba mellan terminal, Chrome, TablePlus, ett Redis-gränssnitt, Docker Desktop och en Git-klient.",
+          "after": "Dela upp och spara en arbetsyte-layout per projekt där varje verktyg är inbyggt och kopplat till samma anslutningar."
+        },
+        {
+          "before": "Brottas med krockande versioner av Node.js, Python eller PostgreSQL mellan olika projekt på laptopen.",
+          "after": "Ge varje projekt en beständig Linux-VM på macOS med egna beroenden och verktyg."
+        },
+        {
+          "before": "Betala för separata abonnemang bara för att bläddra i SQL-tabeller, Redis-nycklar och SFTP-servrar.",
+          "after": "11 SQL-databasmotorer, Redis, SFTP-, S3- och SMB-filer, Docker, Kubernetes och Git är alla inbyggda och öppen källkod."
+        }
+      ],
+      "examples": {
+        "sql": {
+          "label": "SQL-tabeller",
+          "title": "Inspektera och redigera PostgreSQL, MySQL, SQLite eller ClickHouse direkt på plats",
+          "scenario": "Testar du ett kassaflöde lokalt eller kontrollerar en migrering i staging? Öppna Databas direkt bredvid din terminal för att filtrera rader, redigera värden direkt i tabellen, inspektera tabellstrukturen och köra schemamedveten SQL.",
+          "points": [
+            "Inbyggt stöd för {databases}.",
+            "Anslut lokalt eller tunnla sömlöst genom valfri sparad SSH-anslutning.",
+            "Växla mellan Data, Struktur och Index utan att lämna panelen."
+          ],
+          "alt": "PostgreSQL-tabellbläddrare med direkt radredigering och SQL-frågefält i Asura"
+        },
+        "redis": {
+          "label": "Redis-nycklar",
+          "title": "Felsök cachade sessioner och TTL:er i Redis bredvid API-loggar",
+          "scenario": "Ett API fortsätter returnera inaktuellt användartillstånd. Öppna Redis bredvid dina Docker- eller terminalloggar för att skanna nycklar, inspektera hashar och JSON-träd, kolla kvarvarande TTL:er eller följa pub/sub-kanaler live.",
+          "points": [
+            "Typmedveten visning för hashar, listor, mängder, sorterade mängder, strömmar, JSON-träd och tidsserier.",
+            "Inspektera och justera TTL:er eller redigera fält direkt; fungerar med Standalone-, Sentinel- och Cluster-upplägg.",
+            "Håll databasen, Redis och Docker-loggströmmen öppna sida vid sida i en sparad felsökningsskärm."
+          ],
+          "alt": "Asuras Redis-panel som visar skannade nycklar, TTL:er, hashfältvärden och direkt redigering"
+        },
+        "git": {
+          "label": "Git-ändringar",
+          "title": "Granska diffar, köa kodblock och hantera arbetsträd i den inbyggda Git-panelen",
+          "scenario": "Innan du pushar en gren kan du granska oköade ändringar, köa exakta kodblock, inspektera commit-historiken, byta gren eller hoppa mellan Git-arbetsträd utan att öppna en annan app.",
+          "points": [
+            "Inbyggd diff-läsare, blockvis köning, grenar, stashes, arbetsträd, rebase, cherry-pick, bisect, blame och commit-signering.",
+            "Ha lokala utvecklingsservrar igång i Ghostty-terminaler direkt bredvid din Git-diff och inbäddade webbläsare.",
+            "Obs: Git-panelen finns för närvarande på macOS, och Linux-stöd är planerat."
+          ],
+          "alt": "Asuras Git-panel med grenar, arbetsträd, filträd för köade/oköade filer och diff-läsare med syntaxmarkering"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Ersätter Asura min kodredigerare eller IDE?",
+          "a": "Nej — fortsätt använda VS Code, Neovim, JetBrains eller den redigerare du gillar. Asura ersätter röran runt omkring av terminaler, SSH-tunnlar, databas-GUI:er, Redis-verktyg, Docker- och Kubernetes-paneler och VPN-växlare."
+        },
+        {
+          "q": "Kan jag öppna en projektmapp direkt från mitt skal?",
+          "a": "Ja. Installera CLI-hjälparen från Inställningar eller Linux-paketet och kör sedan asura open PATH för att öppna en mapp rakt in i en arbetsyta."
+        },
+        {
+          "q": "Vilka databasmotorer ingår från start?",
+          "a": "{databases}, plus en dedikerad Redis-bläddrare för nycklar och pub/sub."
+        }
+      ]
+    },
+    "ai-agent": {
+      "label": "Säker AI-drift",
+      "audience": "Team som använder AI på riktiga system",
+      "summary": "Kör en inbyggd AI-agent i dina terminaler, SSH-routade webbläsare, databaser och kluster — med godkännanden i läget Fråga, omedelbart tangentbordsövertagande och valv för inloggningsuppgifter.",
+      "pageTitle": "Asura för säkra AI-stödda server- och utvecklingsflöden",
+      "description": "En valfri, inbyggd AI-agent som arbetar i riktiga SSH-terminaler, privata webbläsare, databaser och Kubernetes-kluster — med uttryckliga godkännandefrågor, omedelbart tangentbordsövertagande, valvskyddade inloggningsuppgifter och localhost MCP.",
+      "hero": {
+        "headline": "En agent som du",
+        "emphasis": "kan avbryta.",
+        "lede": "Undersök en misslyckad driftsättning med AI i samma arbetsyta. Granska föreslagna ändringar i läget Fråga och ta tillbaka terminalen med en tangenttryckning.",
+        "alt": "Asuras AI-agent som väntar på godkännande för att öppna fleet.example.dev i den inbäddade webbläsaren bredvid en SSH-terminal"
+      },
+      "comparisons": [
+        {
+          "before": "Kopiera och klistra in terminalutdata, SQL-fel och skärmdumpar i ett separat AI-chattfönster.",
+          "after": "Agenten ser direkt den aktiva arbetsytans terminaler, SSH-routade webbläsarsidor, databaser och kluster — ingen serveragent krävs."
+        },
+        {
+          "before": "Låta en autonom CLI-agent köra ogranskade skalkommandon eller av misstag läcka miljöhemligheter.",
+          "after": "Ändrande åtgärder väntar på ditt klick i läget Fråga, agenten använder sessionshandtag och att skriva i terminalen tar tillbaka kontrollen direkt."
+        },
+        {
+          "before": "Betala för ännu ett inlåst AI-abonnemang eller skicka känsliga loggar genom en tredjeparts molnproxy.",
+          "after": "Ta med din egen API-nyckel, kör 100 % lokalt med Ollama eller anslut Claude Code eller Codex via den valfria localhost MCP-servern."
+        }
+      ],
+      "examples": {
+        "approval": {
+          "label": "Godkännanden",
+          "title": "Godkänn varje ändring med exakt mål och förhandsvisningsdiff framför dig",
+          "scenario": "Be agenten undersöka en misslyckad utrullning eller skala en deployment. I läget Fråga samlar den först in skrivskyddade underlag och stannar sedan på ett typat godkännandekort med exakt kluster, resurs och ändring innan något körs.",
+          "points": [
+            "Fyra förmågenivåer per arbetsyta: Av, Fråga (standard för ändringar), Automatisk (rutin och skrivskyddat) och tidsbegränsad Full åtkomst.",
+            "Kubernetes och automatisering av skrivbordsappar börjar på Av som standard tills du uttryckligen slår på dem.",
+            "Råa hemligheter som klistras in i chatten förblir maskerade som standard innan meddelanden lämnar din dator."
+          ],
+          "alt": "Godkännande för Kubernetes-deployment som visar målklustret och en föreslagen ändring från två repliker till tre"
+        },
+        "takeover": {
+          "label": "Övertagande",
+          "title": "Styr interaktiva TUI:er och SSH-fjärrwebbläsare — och ta över med ett knapptryck",
+          "scenario": "Agenten skriver riktiga tangenttryckningar i din terminal (och klarar vim, CLI-guider och interaktiva prompter) samt navigerar SSH-tunnlade webbappar via semantiska tillgänglighetsögonblicksbilder i stället för gissade pixelkoordinater.",
+          "points": [
+            "Noll avtryck på fjärrmaskiner: agenten körs lokalt i processen och pratar över din vanliga SSH-session.",
+            "Tryck på valfri tangent i en terminal som agenten använder så återkallas dess inmatningslån omedelbart.",
+            "Byt modell mitt i en konversation utan att tappa synlig chatthistorik eller arbetsytans kontext."
+          ],
+          "alt": "Asuras AI-agent som kör ett kommando i den markerade terminalen production-api med knappen Avbryt åtgärd"
+        },
+        "models": {
+          "label": "Modeller och MCP",
+          "title": "Ta med din egen modell — eller anslut Claude Code och Codex över localhost MCP",
+          "scenario": "Använd dina befintliga leverantörsnycklar, kör lokala modeller med öppna vikter via Ollama eller slå på Asuras valfria localhost MCP-server så att externa kodagenter kan använda dina paneler under exakt samma arbetsytegodkännanden.",
+          "points": [
+            "Leverantörer som stöds: {providers}.",
+            "Localhost MCP-servern är avstängd som standard; när den är aktiverad ärver externa agenter Asuras behörigheter, godkännanden och granskningslogg.",
+            "Stäng av AI helt när som helst — varje panel i Asura är ett fullfjädrat inbyggt verktyg på egen hand."
+          ],
+          "alt": "Inställningar för ny AI-leverantör som visar OpenAI-slutpunkt, standardmodell och autentisering med API-nyckel"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Skickar Asura mina data till Terion Labs servrar?",
+          "a": "Nej. Asura har ingen värdbaserad AI-proxy och ingen telemetri. Meddelanden och delad kontext går bara från din dator till den modellleverantör du väljer — eller lämnar aldrig din dator när du använder Ollama."
+        },
+        {
+          "q": "Kan agenten läsa mina SSH-nycklar eller databaslösenord?",
+          "a": "Asura ger agenten sessionshandtag och håller sparade inloggningsuppgifter i ditt valv. Hemligheter som skrivs ut i terminalen kan ändå synas i utdata du delar med en modell."
+        },
+        {
+          "q": "Hur stoppar jag agenten om den börjar göra fel i en terminal?",
+          "a": "Bara skriv i den terminalen. Samma ögonblick som du trycker på en tangent återkallar Asura agentens inmatningslån omedelbart."
+        }
+      ]
+    }
+  }
+}

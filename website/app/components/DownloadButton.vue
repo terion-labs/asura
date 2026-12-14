@@ -3,8 +3,9 @@
 // visitor's machine, the chevron opens a menu with every build. When no
 // build fits, the whole button opens the menu.
 import { Download } from '@lucide/vue'
-import { builds, platforms } from '~/content/facts'
+import { builds } from '~/content/facts'
 
+const { m, fmt, buildArch, buildFits, localizedFacts } = useI18n()
 const { current } = useDetectedBuild()
 
 const root = ref<HTMLElement | null>(null)
@@ -77,9 +78,9 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
 <template>
   <div ref="root" class="dl" :class="{ 'dl--open': open }">
     <template v-if="current">
-      <a class="btn btn--primary dl__main" :href="current.url" :title="`${current.arch} ${current.file}`">
+      <a class="btn btn--primary dl__main" :href="current.url" :title="`${buildArch(current.archKey)} ${current.file}`">
         <Download :size="17" aria-hidden="true" />
-        Download for {{ current.os }}
+        {{ fmt(m.downloadButton.downloadForOs, { os: current.os }) }}
         <span v-if="current.os === 'Linux'" class="btn__sub">{{ current.file }}</span>
       </a>
       <button
@@ -88,7 +89,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
         aria-haspopup="menu"
         :aria-expanded="open"
         :aria-controls="menuId"
-        aria-label="Other downloads"
+        :aria-label="m.downloadButton.otherDownloadsAria"
         @click="toggle"
       >
         <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
@@ -105,7 +106,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
       :aria-controls="menuId"
       @click="toggle"
     >
-      <Download :size="17" aria-hidden="true" /> Download
+      <Download :size="17" aria-hidden="true" /> {{ m.downloadButton.download }}
       <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
         <path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
       </svg>
@@ -117,7 +118,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
       ref="menu"
       class="dl__menu"
       role="menu"
-      aria-label="Downloads"
+      :aria-label="m.downloadButton.downloadsMenuAria"
       @keydown="onMenuKeydown"
     >
       <li v-for="build in builds" :key="build.id" role="none">
@@ -128,11 +129,11 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
           :aria-current="current?.id === build.id ? 'true' : undefined"
           @click="close"
         >
-          <span class="dl__os">{{ build.os }} <span class="dl__fits">{{ build.fits }}</span></span>
-          <span class="dl__meta">{{ build.arch }} · {{ build.file }}</span>
+          <span class="dl__os">{{ build.os }} <span class="dl__fits">{{ buildFits(build.fitsKey) }}</span></span>
+          <span class="dl__meta">{{ buildArch(build.archKey) }} · {{ build.file }}</span>
         </a>
       </li>
-      <li class="dl__note" role="none">{{ platforms.upcoming }}.</li>
+      <li class="dl__note" role="none">{{ fmt(m.downloadButton.upcomingNote, { upcoming: localizedFacts.platforms.upcoming }) }}</li>
     </ul>
   </div>
 </template>
@@ -176,7 +177,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
   top: calc(100% + 8px);
   left: 0;
   z-index: 20;
-  width: min(354px, 100vw - 2 * var(--gutter));
+  width: min(390px, 100vw - 2 * var(--gutter));
   max-height: min(55dvh, 460px);
   overflow: auto;
   margin: 0;
@@ -236,7 +237,6 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
   padding: 8px 12px 6px;
   font-size: 12px;
   color: var(--faint);
-  white-space: nowrap;
 }
 
 @media (max-width: 700px) {

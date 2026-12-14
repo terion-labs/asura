@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { Bike } from '@lucide/vue'
 
+const { m } = useI18n()
 defineProps<{ route: number, arrival: number }>()
 </script>
 
@@ -43,7 +44,7 @@ defineProps<{ route: number, arrival: number }>()
       <circle cx="408" cy="55" r="5" fill="white" />
       <g class="eta" transform="translate(210 71)">
         <path d="M8 0h77q8 0 8 8v18q0 8-8 8H54l-7 7-7-7H8q-8 0-8-8V8q0-8 8-8" fill="#22211e" />
-        <text x="46" y="22" font-weight="700" font-size="14" text-anchor="middle" fill="white">18 min</text>
+        <text x="46" y="22" font-weight="700" font-size="14" text-anchor="middle" fill="white">{{ m.workflowFilm.eta }}</text>
       </g>
       <g :style="{ opacity: Math.min(1, arrival * 8), transform: `translate(${48 + 64 * arrival}px, ${215 - 28 * arrival}px)` }">
         <circle r="27" fill="#ff6229" opacity=".22" />
