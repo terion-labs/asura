@@ -91,6 +91,8 @@ onBeforeUnmount(() => {
       </button>
       <nav id="navigation" :class="{ open }" aria-label="Main">
         <NuxtLink to="/workspace">Workspace</NuxtLink>
+        <NuxtLink to="/ai">AI &amp; Safety</NuxtLink>
+        <NuxtLink to="/security">Security</NuxtLink>
         <details ref="cases">
           <summary>Use Cases <ChevronDown :size="14" aria-hidden="true" /></summary>
           <div class="links">
@@ -100,8 +102,6 @@ onBeforeUnmount(() => {
             </NuxtLink>
           </div>
         </details>
-        <NuxtLink to="/ai">AI &amp; Safety</NuxtLink>
-        <NuxtLink to="/security">Security</NuxtLink>
         <NuxtLink to="/start">Get Started</NuxtLink>
       </nav>
       <button

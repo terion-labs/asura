@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ArrowRight, ArrowUpRight, Hand, KeyRound, LockKeyhole, Terminal } from '@lucide/vue'
+import { ArrowRight, ArrowUpRight, Bot, Hand, Network, SlidersHorizontal, KeyRound, LockKeyhole, Terminal } from '@lucide/vue'
 import { providers, providersComingSoon, repoUrl } from '~/content/facts'
 
 useSitePage(
@@ -29,109 +29,97 @@ const permissions = [
     text: 'Explicitly grants broader autonomy for a fixed window you choose inside the current workspace.',
   },
 ]
+
+const topics = [
+  { id: 'agent', label: 'Agent controls', icon: Bot },
+  { id: 'permissions', label: 'Permissions', icon: SlidersHorizontal },
+  { id: 'data', label: 'Data sharing', icon: Network },
+]
 </script>
 
 <template>
   <main>
-    <div class="wrap page-title">
-      <h1>An agent that works in your tools —<br /><em>only when you allow it.</em></h1>
-      <p class="section-lede">
-        Asura’s AI agent is completely optional. Turn it on when you want help across your
-        terminals, private web apps, databases, and clusters — using your own API keys or local
-        Ollama models, with hard approval boundaries.
-      </p>
-      <NuxtLink class="btn btn--primary" to="/start#download">
-        Download Asura <ArrowRight :size="16" aria-hidden="true" />
-      </NuxtLink>
-    </div>
+    <PageHero
+      art="ai"
+      headline="AI in your tools,"
+      emphasis="on your terms."
+      lede="Let an optional agent work in your terminals, browsers, databases, and clusters. Choose your own provider or run a local model with Ollama."
+    >
+      <a class="btn" href="#permissions">Compare permissions <ArrowRight :size="17" aria-hidden="true" /></a>
+    </PageHero>
 
-    <section class="section section--alt">
-      <div class="wrap">
-        <h2 class="section-title">Real panels. Real approvals. Zero server footprint.</h2>
-        <p class="section-lede">
-          Instead of running blind background scripts or requiring a remote daemon, the agent runs
-          locally inside Asura and uses the exact sessions you already opened.
+    <TopicGuide label="AI topics" :topics="topics">
+      <section id="agent">
+        <h2>How does the agent work?</h2>
+        <p>
+          The agent runs locally inside Asura and works in the sessions you already have open.
+          You don’t need to install anything on your servers.
         </p>
-
-        <div class="review">
-          <div class="rows">
-            <div>
-              <Terminal aria-hidden="true" />
-              <h3>Drives real terminals &amp; SSH browsers</h3>
-              <p>
-                Sends real keystrokes over your existing SSH session — so it can handle interactive
-                prompts, <code>vim</code>, and TUIs — and inspects SSH-tunneled web pages through
-                semantic accessibility snapshots instead of guessed coordinates.
-              </p>
-            </div>
-            <div>
-              <LockKeyhole aria-hidden="true" />
-              <h3>Typed approvals with exact targets</h3>
-              <p>
-                In Ask mode, every state-changing action displays the exact resource, command, or
-                preview diff. Approve once or deny in one click.
-              </p>
-            </div>
-            <div>
-              <Hand aria-hidden="true" />
-              <h3>Instant keyboard takeover</h3>
-              <p>
-                Press any key in a terminal the agent is driving and its input lease is revoked
-                immediately. You never have to fight the agent for control of a shell.
-              </p>
-            </div>
-            <div>
-              <KeyRound aria-hidden="true" />
-              <h3>Saved credentials stay in your vault</h3>
-              <p>
-                The agent uses session handles to work with saved connections. Asura retrieves
-                credentials from the vault when it connects and redacts recognized secrets
-                pasted into chat by default.
-              </p>
-            </div>
+        <figure>
+          <Screenshot
+            file="workspace-kubernetes-agent.webp"
+            alt="Asura asking for explicit approval to scale deployment/api from 2 to 3 replicas, with Deny and Approve Once buttons and raw secret redaction enabled"
+          />
+          <figcaption>
+            Ask-mode approval for a Kubernetes mutation: exact cluster, namespace, and diff are
+            shown before execution, with secret redaction active at the bottom right.
+          </figcaption>
+        </figure>
+        <div class="rows">
+          <div>
+            <Terminal aria-hidden="true" />
+            <h3>Drives real terminals &amp; SSH browsers</h3>
+            <p>
+              Sends real keystrokes over your existing SSH session — so it can handle interactive
+              prompts, <code>vim</code>, and TUIs — and inspects SSH-tunneled web pages through
+              semantic accessibility snapshots instead of guessed coordinates.
+            </p>
           </div>
-
-          <figure>
-            <Screenshot
-              file="workspace-kubernetes-agent.webp"
-              alt="Asura asking for explicit approval to scale deployment/api from 2 to 3 replicas, with Deny and Approve Once buttons and raw secret redaction enabled"
-            />
-            <figcaption>
-              Ask-mode approval for a Kubernetes mutation: exact cluster, namespace, and diff are
-              shown before execution, with secret redaction active at the bottom right.
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="permissions" class="wrap section">
-      <h2 class="section-title">Set boundaries per capability.</h2>
-      <p class="section-lede">
-        Every workspace enforces its own capability policy — prompts describe your goal, permissions
-        enforce what the agent is actually allowed to execute.
-      </p>
-
-      <div class="perm-grid">
-        <article v-for="item in permissions" :key="item.level" class="perm-card">
-          <div class="perm-card__head">
-            <h3>{{ item.level }}</h3>
-            <span>{{ item.badge }}</span>
+          <div>
+            <LockKeyhole aria-hidden="true" />
+            <h3>Typed approvals with exact targets</h3>
+            <p>
+              In Ask mode, every state-changing action displays the exact resource, command, or
+              preview diff. Approve once or deny in one click.
+            </p>
           </div>
-          <p>{{ item.text }}</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section section--alt">
-      <div class="wrap chapter">
-        <div>
-          <h2 class="section-title">Where does your data go?</h2>
-          <p class="section-lede">
-            Asura has no hosted AI proxy and no telemetry. You decide which model or external
-            harness sees workspace context.
-          </p>
+          <div>
+            <Hand aria-hidden="true" />
+            <h3>Instant keyboard takeover</h3>
+            <p>
+              Press any key in a terminal the agent is driving and its input lease is revoked
+              immediately. You never have to fight the agent for control of a shell.
+            </p>
+          </div>
+          <div>
+            <KeyRound aria-hidden="true" />
+            <h3>Saved credentials stay in your vault</h3>
+            <p>
+              The agent uses session handles to work with saved connections. Asura retrieves
+              credentials from the vault when it connects and redacts recognized secrets
+              pasted into chat by default.
+            </p>
+          </div>
         </div>
+      </section>
+
+      <section id="permissions">
+        <h2>What can the agent do on its own?</h2>
+        <p>Set a permission level for each capability in each workspace.</p>
+        <div class="rows">
+          <article v-for="item in permissions" :key="item.level">
+            <h3>{{ item.level }} <span>{{ item.badge }}</span></h3>
+            <p>{{ item.text }}</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="data">
+        <h2>Where does your data go?</h2>
+        <p>
+          You choose which model or external tool sees workspace context.
+          Asura has no hosted AI proxy and sends no usage telemetry.
+        </p>
         <div class="rows">
           <div>
             <h3>Stays on your computer</h3>
@@ -164,80 +152,23 @@ const permissions = [
             </a>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </TopicGuide>
   </main>
 </template>
 
 <style scoped>
-.review {
-  display: grid;
-  grid-template-columns: minmax(0, 42%) minmax(0, 1fr);
-  gap: 5%;
-  align-items: start;
-  margin-top: 44px;
-}
-
-.review svg {
+#agent .rows svg {
   float: left;
   width: 20px;
   margin-right: 10px;
   margin-top: 2px;
   color: var(--accent);
 }
-
-.review h3 {
-  font-size: 19px;
-  margin-bottom: 8px;
-}
-
-.review p {
-  color: var(--muted);
-  font-size: 15px;
-}
-
-figure { margin: 0; }
-figcaption { font-size: 14px; color: var(--faint); margin-top: 14px; }
-
-.perm-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-  margin-top: 40px;
-}
-
-.perm-card {
-  background: var(--surface);
-  border: 1px solid var(--line-soft);
-  border-radius: var(--radius);
-  padding: 24px 26px;
-}
-
-.perm-card__head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 10px;
-}
-
-.perm-card__head h3 {
-  font-size: 20px;
-}
-
-.perm-card__head span {
-  font-family: var(--mono);
-  font-size: 11.5px;
-  color: var(--accent);
-  background: var(--accent-soft);
-  padding: 3px 9px;
-  border-radius: 999px;
-}
-
-.perm-card p {
-  color: var(--muted);
-  font-size: 15px;
-}
+figure { margin: 28px 0 0; }
+figcaption { font-size: 14px; color: var(--faint); margin-top: 12px; }
+article h3 { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+article span { font: 13px var(--mono); color: var(--faint); }
 
 .provider-list {
   margin-top: 12px;
@@ -247,13 +178,5 @@ figcaption { font-size: 14px; color: var(--faint); margin-top: 14px; }
 
 .provider-list span {
   color: var(--faint);
-}
-
-@media (max-width: 860px) {
-  .review,
-  .perm-grid {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
 }
 </style>

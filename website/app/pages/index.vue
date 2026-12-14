@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import {
   ArrowRight,
-  ArrowUpRight,
   Globe,
   HardDrive,
   KeyRound,
@@ -12,7 +11,6 @@ import {
   Terminal,
 } from '@lucide/vue'
 import { platforms } from '~/content/facts'
-import { useCases } from '~/content/use-cases'
 
 useSitePage(
   'Terminals, servers, and dev tools in one native app',
@@ -140,32 +138,8 @@ const faqs = [
       </div>
     </section>
 
-    <!-- Real-world use cases (also ad landing entry points) -->
-    <section id="use-cases" class="section section--alt">
-      <div class="wrap">
-        <h2 class="section-title">Real-world setups you can switch to today.</h2>
-        <p class="section-lede">
-          Whether you manage Linux servers over SSH, run Kubernetes clusters, juggle client VPNs, or
-          build full-stack apps locally — see how Asura fits your day-to-day work.
-        </p>
-
-        <div class="uc-grid">
-          <NuxtLink
-            v-for="uc in useCases"
-            :key="uc.slug"
-            :to="`/for/${uc.slug}`"
-            class="uc-card"
-          >
-            <ArrowUpRight :size="18" aria-hidden="true" />
-            <h3>{{ uc.label }}</h3>
-            <p class="uc-card__summary">{{ uc.summary }}</p>
-          </NuxtLink>
-        </div>
-      </div>
-    </section>
-
     <!-- All 10 panels -->
-    <section id="panels" class="section">
+    <section id="panels" class="section section--alt">
       <div class="wrap">
         <div class="panels-head">
           <div>
@@ -185,7 +159,7 @@ const faqs = [
     </section>
 
     <!-- Session continuity & daily flow -->
-    <section id="continuity" class="section section--alt">
+    <section id="continuity" class="section">
       <div class="wrap split-feature split-feature--flip">
         <div class="split-feature__copy">
           <h2 class="section-title">Close the lid.<br /><em>The build keeps running.</em></h2>
@@ -220,7 +194,7 @@ const faqs = [
     </section>
 
     <!-- Per-workspace networking & VM isolation -->
-    <section id="networking" class="section">
+    <section id="networking" class="section section--alt">
       <div class="wrap split-feature">
         <div class="split-feature__copy">
           <h2 class="section-title">Two VPNs. One laptop.<br /><em>Zero conflicts.</em></h2>
@@ -342,7 +316,7 @@ const faqs = [
       </div>
     </section>
 
-    <section id="security" class="section" aria-labelledby="security-title">
+    <section id="security" class="section section--alt" aria-labelledby="security-title">
       <div class="wrap split-feature security">
         <div>
           <h2 id="security-title" class="section-title">Security beyond<br /><em>the SSH tunnel.</em></h2>
@@ -380,7 +354,8 @@ const faqs = [
       </div>
     </section>
 
-    <DownloadSection heading-tag="h2" />
+    <UseCaseList />
+    <DownloadSection />
 
     <FaqList :faqs="faqs" title="Common questions" />
   </main>
@@ -400,7 +375,7 @@ const faqs = [
   position: absolute;
   z-index: -1;
   inset: 0 0 -160px;
-  background: url('../assets/images/signal-light.webp') center / 100% 100% no-repeat;
+  background: url('../assets/images/home-light.webp') center / 100% 100% no-repeat;
   mask-image:
     linear-gradient(black 62%, transparent),
     radial-gradient(ellipse 48% 105% at 50% 38%, transparent 47%, black 84%);
@@ -409,7 +384,7 @@ const faqs = [
 }
 
 html[data-theme="dark"] .hero::before {
-  background-image: url('../assets/images/signal-dark.webp');
+  background-image: url('../assets/images/home-dark.webp');
 }
 
 h1 {
@@ -503,46 +478,6 @@ h1 {
 .engineering-strip strong {
   color: var(--text);
   font-weight: 600;
-}
-
-/* Real-world use cases */
-.uc-grid {
-  border-bottom: 1px solid var(--line);
-  margin-top: 40px;
-}
-
-.uc-card {
-  display: grid;
-  grid-template-columns: minmax(max-content, 28%) 1fr 22px;
-  grid-template-areas: 'title summary arrow';
-  align-items: center;
-  gap: 8px 5%;
-  padding: 28px var(--gutter);
-  border-top: 1px solid var(--line);
-  text-decoration: none;
-  transition: background-color .16s ease;
-}
-
-.uc-card:is(:hover, :focus-visible) { background: var(--accent-soft); }
-.uc-card svg {
-  grid-area: arrow;
-  color: var(--faint);
-  justify-self: center;
-  transition: transform .16s ease;
-}
-
-.uc-card:hover svg { transform: translate(2px, -2px); }
-
-.uc-card h3 {
-  grid-area: title;
-  font-size: 23px;
-  letter-spacing: -.025em;
-}
-
-.uc-card__summary {
-  grid-area: summary;
-  color: var(--muted);
-  font-size: 15.5px;
 }
 
 /* Panels */
@@ -768,10 +703,6 @@ html:not([data-theme="dark"]) .authority {
     order: initial;
   }
 
-  .uc-card {
-    grid-template-columns: 1fr 22px;
-    grid-template-areas: 'title arrow' 'summary summary';
-  }
 }
 
 @media (max-width: 820px) {

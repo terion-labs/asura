@@ -8,11 +8,11 @@ files to `.output/public`.
 ## Structure
 
 - `/` presents Asura directly: a real multi-view app showcase, why Asura
-  replaces a stack of separate tools, real-world use cases, the interactive
+  replaces a stack of separate tools, the interactive
   10-panel tour, session continuity (`tmux`/Screen reconnects, saved screens,
   command palette, Quick Terminal), per-workspace VPNs and VM isolation, the
   optional AI agent with explicit approvals, security and encryption
-  (`/#security`), platform downloads, and FAQ.
+  (`/#security`), real-world use cases, platform downloads, and FAQ.
 - `/for/<slug>` provides standalone use-case and ad landing pages
   (`remote-servers`, `devops`, `client-work`, `full-stack`, `ai-agent`)
   defined in `app/content/use-cases.ts`, each with a tailored hero,
@@ -33,7 +33,10 @@ files to `.output/public`.
   `app/content/facts.ts` lists assets, providers, databases and routes.
   Keep it in sync with the registries named in its comments.
 
-The Signal hero uses theme-specific WebP artwork in `app/assets/images/`.
+The Prism homepage uses theme-specific WebP artwork in `app/assets/images/`.
+Each inner page uses `PageHero` with paired files in `public/prism/` named
+`<art>-light.webp` and `<art>-dark.webp`. Use cases use the route slug as the
+art name. `TopicGuide` provides the section index for longer pages.
 The social preview is `public/share.png`. Oxanium, DM Sans,
 and IBM Plex Mono are bundled through Fontsource. The prior landscape design
 is preserved on `codex/asura-website` at `6f46da75`.
@@ -47,16 +50,16 @@ pnpm dev
 
 ## Compare hero artwork
 
-Signal is the default. Prism uses the same page with a more geometric pair
+Prism is the default. Signal uses the same homepage with an alternate pair
 of backgrounds and a matching social image. Run these commands from `website/`
-to preview Prism separately without changing the default build.
+to preview Signal separately without changing the default build.
 
 ```sh
 preview=$(mktemp -d)
 cp -R app public package.json pnpm-lock.yaml nuxt.config.ts "$preview/"
-cp variants/prism/*.webp "$preview/app/assets/images/"
-cp variants/prism/share.png "$preview/public/"
-(cd "$preview" && pnpm install --frozen-lockfile && pnpm dev --port 4383)
+cp variants/signal/*.webp "$preview/app/assets/images/"
+cp variants/signal/share.png "$preview/public/"
+(cd "$preview" && pnpm install --frozen-lockfile && pnpm dev --port 4382)
 ```
 
 ## Build

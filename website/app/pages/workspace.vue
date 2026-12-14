@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ArrowRight } from '@lucide/vue'
+import { ArrowRight, Cable, History, Layers, List, LockKeyhole } from '@lucide/vue'
 import { databases, fileProviders, networkRoutes, platforms } from '~/content/facts'
 
 useSitePage(
@@ -27,111 +27,103 @@ const boundaries = [
     text: 'Run the workspace inside its own persistent Linux VM. Choose a bootable OCI image such as ubuntu:24.04 and mount only the folders that project needs.',
   },
 ]
+
+const topics = [
+  { id: 'panels', label: 'Native panels', icon: Layers },
+  { id: 'continuity', label: 'Continuity', icon: History },
+  { id: 'isolation', label: 'Isolation', icon: Cable },
+  { id: 'security', label: 'Local data', icon: LockKeyhole },
+  { id: 'stack', label: 'Compatibility', icon: List },
+]
 </script>
 
 <template>
   <main>
-    <div class="wrap page-title">
-      <h1>Every environment.<br /><em>Saved, continuous, isolated.</em></h1>
-      <p class="section-lede">
-        Organize work into separate workspaces — each with its own split layouts, persistent SSH
-        sessions, encrypted browser cookies, network route, and optional Linux VM.
-      </p>
-      <NuxtLink class="btn btn--primary" to="/start#download">
-        Download Asura <ArrowRight :size="17" aria-hidden="true" />
-      </NuxtLink>
-    </div>
+    <PageHero
+      art="workspace"
+      headline="One workspace"
+      emphasis="for each project."
+      lede="Save your panel layout, SSH sessions, browser profile, and network route together. Reopen them whenever you switch projects."
+    >
+      <a class="btn" href="#panels">Explore all 10 panels <ArrowRight :size="17" aria-hidden="true" /></a>
+    </PageHero>
 
-    <section id="panels" class="section section--alt">
-      <div class="wrap">
-        <h2 class="section-title">Ten native tools in one window.</h2>
-        <p class="section-lede">
-          Switch tabs below to inspect every built-in panel. Click any screenshot to open it at full
-          resolution.
-        </p>
+    <TopicGuide label="Workspace topics" :topics="topics">
+      <section id="panels">
+        <h2>Ten native tools in one window.</h2>
+        <p>Choose a panel to see it in action. Select any screenshot for a closer look.</p>
         <PanelTour />
-      </div>
-    </section>
+      </section>
 
-    <section id="continuity" class="wrap section">
-      <div class="workspace-split">
-        <div>
-          <h2 class="section-title">Close the lid. The build keeps running.</h2>
-          <p class="section-lede">
-            Your remote work shouldn’t die because you switched Wi-Fi networks, slept your laptop,
-            or restarted your terminal.
-          </p>
-          <div class="rows persistence-rows">
-            <div>
-              <h3>Managed tmux &amp; GNU Screen on the server</h3>
-              <p>
-                Enable session continuity on an SSH host and Asura runs remote terminals inside
-                managed <code>asura-*</code> tmux or Screen sessions already on the box. Reconnect
-                later and your running jobs and scrollback reattach automatically — zero server
-                daemon required, with a clean fallback to plain SSH if neither is installed.
-              </p>
-            </div>
-            <div>
-              <h3>Saved screens, restore on start &amp; crash recovery</h3>
-              <p>
-                Split terminals, browsers, SQL clients, and logs into named screens and reopen an
-                entire environment in one click. Open sessions restore on launch, closed tabs reopen,
-                and crash recovery brings your workspace back.
-              </p>
-            </div>
-            <div>
-              <h3>Command palette &amp; global Quick Terminal</h3>
-              <p>
-                Jump to any panel, SSH host, saved screen, or recent session from the keyboard, or
-                drop a Quick Terminal over whatever you are doing with a global hotkey (macOS and
-                Linux X11).
-              </p>
-            </div>
-            <div>
-              <h3>Separate encrypted browser profiles</h3>
-              <p>
-                Each workspace keeps its own cookies and site storage, so staging, production, and
-                multiple client accounts stay signed in side by side with zero bleed.
-              </p>
-            </div>
+      <section id="continuity">
+        <h2>Close the lid. The build keeps running.</h2>
+        <p>
+          Keep remote jobs running when you switch Wi-Fi networks, put your laptop to sleep,
+          or restart Asura.
+        </p>
+        <SessionContinuity class="demo" />
+        <div class="rows">
+          <div>
+            <h3>Managed tmux &amp; GNU Screen on the server</h3>
+            <p>
+              Enable session continuity on an SSH host and Asura runs remote terminals inside
+              managed <code>asura-*</code> tmux or Screen sessions already on the box. Reconnect
+              later and your running jobs and scrollback reattach automatically — zero server
+              daemon required, with a clean fallback to plain SSH if neither is installed.
+            </p>
+          </div>
+          <div>
+            <h3>Saved screens, restore on start &amp; crash recovery</h3>
+            <p>
+              Split terminals, browsers, SQL clients, and logs into named screens and reopen an
+              entire environment in one click. Open sessions restore on launch, closed tabs reopen,
+              and crash recovery brings your workspace back.
+            </p>
+          </div>
+          <div>
+            <h3>Command palette &amp; global Quick Terminal</h3>
+            <p>
+              Jump to any panel, SSH host, saved screen, or recent session from the keyboard, or
+              drop a Quick Terminal over whatever you are doing with a global hotkey (macOS and
+              Linux X11).
+            </p>
+          </div>
+          <div>
+            <h3>Separate encrypted browser profiles</h3>
+            <p>
+              Each workspace keeps its own cookies and site storage, so staging, production, and
+              multiple client accounts stay signed in side by side with zero bleed.
+            </p>
           </div>
         </div>
-        <div class="workspace-shots">
-          <SessionContinuity />
-          <figure class="workspace-shot">
-            <Screenshot
-              file="settings-workspaces.webp"
-              alt="Asura Workspaces and Screens settings showing named workspaces and saved multi-panel layouts"
-            />
-            <figcaption>Restore sessions on start, color-coded workspaces, and saved multi-panel screens.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
+        <figure>
+          <Screenshot
+            file="settings-workspaces.webp"
+            alt="Asura Workspaces and Screens settings showing named workspaces and saved multi-panel layouts"
+          />
+          <figcaption>Restore sessions on start, color-coded workspaces, and saved multi-panel screens.</figcaption>
+        </figure>
+      </section>
 
-    <section id="isolation" class="section section--alt">
-      <div class="wrap">
-        <h2 class="section-title">Choose the exact boundary you need.</h2>
-        <p class="section-lede">
-          Route a single browser panel over SSH, put an entire workspace on its own userspace VPN,
-          or lock everything inside a persistent Linux VM.
+      <section id="isolation">
+        <h2>Which tools need a private network?</h2>
+        <p>
+          Route a single browser panel over SSH, give an entire workspace its own VPN,
+          or run it inside a persistent Linux VM.
         </p>
-        <div class="boundaries">
+        <div class="rows">
           <article v-for="item in boundaries" :key="item.shot">
-            <Screenshot
-              :file="`${item.shot}.webp`"
-              :alt="item.alt"
-            />
-            <h3>{{ item.title }}</h3>
-            <p>{{ item.text }}</p>
+            <div>
+              <h3>{{ item.title }}</h3>
+              <p>{{ item.text }}</p>
+            </div>
+            <Screenshot :file="`${item.shot}.webp`" :alt="item.alt" />
           </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="security" class="wrap section chapter">
-      <h2 class="section-title">How is workspace data stored?</h2>
-      <div>
+      <section id="security">
+        <h2>How is workspace data stored?</h2>
         <p>
           New profiles encrypt settings, cached previews, and saved browser sessions by default.
           Saved credentials live in your vault. You can also set a startup PIN and choose
@@ -140,14 +132,10 @@ const boundaries = [
         <NuxtLink class="more" to="/security">
           How Asura protects your data <ArrowRight :size="17" aria-hidden="true" />
         </NuxtLink>
-      </div>
-    </section>
+      </section>
 
-    <section id="stack" class="section section--alt">
-      <div class="wrap chapter">
-        <div>
-          <h2 class="section-title">Supported stack &amp; platforms.</h2>
-        </div>
+      <section id="stack">
+        <h2>Supported tools and platforms.</h2>
         <div class="rows">
           <div>
             <h3>Databases &amp; caches</h3>
@@ -175,51 +163,22 @@ const boundaries = [
             </NuxtLink>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </TopicGuide>
   </main>
 </template>
 
 <style scoped>
-.tour { margin-top: 34px; }
+.tour, .demo, figure { margin: 30px 0 0; }
 #security .more { margin-top: 16px; }
-
-.workspace-split {
+figcaption { margin-top: 12px; font-size: 14px; color: var(--faint); }
+article {
   display: grid;
-  grid-template-columns: minmax(0, 44%) minmax(0, 1fr);
-  gap: 6%;
-  align-items: start;
-}
-
-.persistence-rows { margin-top: 32px; }
-.persistence-rows h3 { font-size: 20px; margin-bottom: 8px; }
-.persistence-rows p { color: var(--muted); }
-
-.workspace-shots {
-  display: flex;
-  flex-direction: column;
+  grid-template-columns: 1fr 1fr;
   gap: 28px;
+  align-items: center;
 }
-
-.workspace-shot { margin: 0; }
-.workspace-shot figcaption {
-  margin-top: 12px;
-  font-size: 14px;
-  color: var(--faint);
-}
-
-.boundaries {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 28px;
-  margin-top: 40px;
-}
-
-.boundaries h3 { font-size: 21px; margin: 22px 0 8px; }
-.boundaries p { color: var(--muted); font-size: 15px; }
-
-@media (max-width: 900px) {
-  .workspace-split { grid-template-columns: minmax(0, 1fr); gap: 36px; }
-  .boundaries { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 680px) {
+  article { grid-template-columns: minmax(0, 1fr); gap: 18px; }
 }
 </style>

@@ -53,7 +53,17 @@ const troubleshooting = [
 
 <template>
   <main>
-    <DownloadSection />
+    <PageHero
+      art="start"
+      headline="Get Asura for"
+      emphasis="macOS and Linux."
+      lede="Free and open source under AGPL-3.0-only. The early alpha runs on Apple silicon and Linux. Windows is on the way."
+    >
+      <DownloadButton />
+      <a class="btn" href="#install">Installation guide <ArrowRight :size="17" aria-hidden="true" /></a>
+    </PageHero>
+
+    <DownloadSection standalone />
 
     <section id="install" class="wrap section chapter">
       <div>
@@ -169,8 +179,8 @@ const troubleshooting = [
   margin: 0;
   padding: 16px 18px;
   border-radius: var(--radius);
-  background: #091416;
-  color: #d2fff2;
+  background: var(--bg-alt);
+  color: var(--text);
   font-size: 13px;
   line-height: 1.6;
   overflow-x: auto;

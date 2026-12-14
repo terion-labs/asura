@@ -2,11 +2,7 @@
 import { ArrowUpRight } from '@lucide/vue'
 import { builds, linuxInstallUrl, releasesUrl, repoUrl } from '~/content/facts'
 
-const props = withDefaults(defineProps<{
-  headingTag?: 'h1' | 'h2'
-}>(), {
-  headingTag: 'h1',
-})
+defineProps<{ standalone?: boolean }>()
 
 const cpu = ref<'x64' | 'arm64'>('x64')
 const { current } = useDetectedBuild()
@@ -17,11 +13,11 @@ const linux = computed(() => builds.filter(build => build.arch === cpu.value))
 </script>
 
 <template>
-  <section id="download" class="section section--alt">
+  <section id="download" class="section" :class="standalone ? 'section--flush' : 'section--alt'">
     <div class="wrap">
-      <AsuraLogo class="mark" />
-      <component :is="props.headingTag" class="section-title">Download Asura</component>
-      <p class="section-lede">Free and open source (AGPL-3.0-only). Early alpha for macOS and Linux. Windows is on the way.</p>
+      <AsuraLogo v-if="!standalone" class="mark" />
+      <h2 class="section-title">{{ standalone ? 'All downloads' : 'Download Asura' }}</h2>
+      <p v-if="!standalone" class="section-lede">Free and open source (AGPL-3.0-only). Early alpha for macOS and Linux. Windows is on the way.</p>
       <div class="options chapter">
         <div>
           <h3>macOS</h3>
@@ -51,6 +47,9 @@ const linux = computed(() => builds.filter(build => build.arch === cpu.value))
 </template>
 
 <style scoped>
+.section--flush { padding-block: clamp(42px, 5vw, 72px); }
+.section--flush h2 { font-size: clamp(30px, 3vw, 42px); }
+.section--flush .options { margin-top: 24px; }
 .section-lede { text-wrap: balance; }
 .mark { width: 44px; color: var(--orange); margin-bottom: 20px; }
 .options { margin-block: 44px; }

@@ -79,7 +79,7 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
+    transition: none !important;
   }
 }
 
@@ -277,11 +277,7 @@ html.has-reveal [data-reveal].in {
 .more { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; text-decoration: none; }
 .more:hover { color: var(--accent); }
 .more svg { flex: none; }
-.page-title { padding-block: clamp(56px, 7vw, 112px); }
-.page-title h1 { font-size: clamp(38px, 6vw, 80px); max-width: 19ch; line-height: .99; }
 h1 em, .section-title em { font-style: normal; color: var(--emphasis); }
-.page-title .section-lede { font-size: clamp(17px, 1.6vw, 20px); max-width: 57ch; }
-.page-title .btn { margin-top: 28px; }
 .chapter { display: grid; grid-template-columns: 40% minmax(0,1fr); gap: 8%; }
 .chapter h2 { max-width: 15ch; }
 .chapter h3 { margin-bottom: 9px; font-size: 21px; }
