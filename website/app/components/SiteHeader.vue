@@ -101,7 +101,7 @@ onBeforeUnmount(() => {
           </div>
         </details>
         <NuxtLink to="/ai">AI &amp; Safety</NuxtLink>
-        <NuxtLink to="/#security">Security</NuxtLink>
+        <NuxtLink to="/security">Security</NuxtLink>
         <NuxtLink to="/start">Get Started</NuxtLink>
       </nav>
       <button

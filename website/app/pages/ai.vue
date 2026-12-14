@@ -105,7 +105,7 @@ const permissions = [
       </div>
     </section>
 
-    <section class="wrap section">
+    <section id="permissions" class="wrap section">
       <h2 class="section-title">Set boundaries per capability.</h2>
       <p class="section-lede">
         Every workspace enforces its own capability policy — prompts describe your goal, permissions
@@ -137,7 +137,7 @@ const permissions = [
             <h3>Stays on your computer</h3>
             <p>
               The agent runs inside the desktop app. Asura stores saved credentials in
-              <NuxtLink to="/workspace#security">your credential vault</NuxtLink>.
+              <NuxtLink to="/security#credentials">your credential vault</NuxtLink>.
               Secrets printed in the terminal can still appear in output you share with a model.
             </p>
           </div>

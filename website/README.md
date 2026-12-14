@@ -21,6 +21,9 @@ files to `.output/public`.
 - `/workspace` covers all 10 panels, session continuity and saved screens,
   network and VM isolation boundaries, local encryption and Keychain storage,
   and full database/protocol/platform compatibility.
+- `/security` covers local encryption, credential handling, workspace isolation,
+  VPN failure, agent access, and outgoing data. The homepage keeps its
+  `/#security` overview and links to the full page.
 - `/ai` explains how the optional in-process AI agent works inside terminals
   and SSH-routed browsers, permission levels (`Off`, `Ask`, `Auto`,
   `Full access`), instant keyboard takeover, Keychain secret handling,

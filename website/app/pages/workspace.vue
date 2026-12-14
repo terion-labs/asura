@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ArrowRight } from '@lucide/vue'
-import { databases, fileProviders, networkRoutes, platforms, repoUrl } from '~/content/facts'
+import { databases, fileProviders, networkRoutes, platforms } from '~/content/facts'
 
 useSitePage(
   'Workspace, panels, continuity, and isolation',
@@ -129,53 +129,17 @@ const boundaries = [
       </div>
     </section>
 
-    <section id="security" class="wrap section chapter" aria-labelledby="security-title">
+    <section id="security" class="wrap section chapter">
+      <h2 class="section-title">How is workspace data stored?</h2>
       <div>
-        <h2 id="security-title" class="section-title">How Asura protects your data.</h2>
-        <p class="section-lede">
-          Open Security &amp; Secrets in Settings to manage encryption, saved credentials,
-          session history, and the idle lock. No Asura account required.
+        <p>
+          New profiles encrypt settings, cached previews, and saved browser sessions by default.
+          Saved credentials live in your vault. You can also set a startup PIN and choose
+          how long Asura can sit idle before it locks.
         </p>
-      </div>
-      <div class="rows">
-        <div>
-          <h3>Encrypted SSH connections</h3>
-          <p>
-            Asura asks you to review a new or changed host key. Once you trust a server,
-            Asura pins its key and checks it on each connection. Panels routed over SSH use
-            the encrypted tunnel to that host.
-          </p>
-        </div>
-        <div>
-          <h3>Separate keys for settings and previews</h3>
-          <p>
-            New profiles use separate random keys for the configuration database and the file
-            preview cache. Asura encrypts persistent browser profiles when you quit, including
-            cookies, site storage, and browsing history. Private profiles are discarded when
-            you close the panel.
-          </p>
-        </div>
-        <div>
-          <h3>Saved credentials and access logs</h3>
-          <p>
-            Asura stores SSH passphrases, database passwords, VPN credentials, and API keys
-            in macOS Keychain or Linux Secret Service. If the system store is unavailable,
-            a new profile can use an encrypted local vault protected by a passphrase.
-            Asura logs credential access without recording the secret itself.
-          </p>
-        </div>
-        <div>
-          <h3>Startup PIN and idle lock</h3>
-          <p>
-            With the system vault, you can add a startup PIN. Asura combines it with a secret
-            from the vault and runs 600,000 rounds of PBKDF2 to derive a key that protects
-            your encryption keys. Repeated wrong guesses trigger longer delays, even after
-            a restart. You can also set Asura to lock automatically when idle.
-          </p>
-          <a class="more" :href="`${repoUrl}/blob/main/src/Asura.Infrastructure/StartupProtectionRuntime.cs`">
-            Inspect startup protection on GitHub <ArrowRight :size="17" aria-hidden="true" />
-          </a>
-        </div>
+        <NuxtLink class="more" to="/security">
+          How Asura protects your data <ArrowRight :size="17" aria-hidden="true" />
+        </NuxtLink>
       </div>
     </section>
 
@@ -218,6 +182,7 @@ const boundaries = [
 
 <style scoped>
 .tour { margin-top: 34px; }
+#security .more { margin-top: 16px; }
 
 .workspace-split {
   display: grid;

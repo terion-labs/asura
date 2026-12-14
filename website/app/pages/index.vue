@@ -363,7 +363,7 @@ const faqs = [
               keys and choose how long Asura can sit idle before it locks.
             </li>
           </ul>
-          <NuxtLink class="more" to="/workspace#security">
+          <NuxtLink class="more" to="/security">
             How Asura protects your data <ArrowRight :size="17" aria-hidden="true" />
           </NuxtLink>
         </div>
