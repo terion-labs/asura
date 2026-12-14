@@ -44,6 +44,7 @@ onMounted(() => {
 
 <style scoped>
 .guide {
+  overflow-wrap: anywhere;
   display: grid;
   grid-template-columns: 23% minmax(0, 1fr);
   gap: 7%;

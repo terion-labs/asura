@@ -59,7 +59,7 @@ function followLink(e: MouseEvent) {
 
 function outside(e: Event) {
   const target = e.target as Element
-  if (!target.closest('.header')) close()
+  if (!target.closest('.header') || target.closest('.lang')) close()
   else if (cases.value && !cases.value.contains(target)) cases.value.open = false
 }
 
@@ -135,11 +135,11 @@ onBeforeUnmount(() => {
 .header { position: relative; z-index: 30; background: var(--bg); border-bottom: 1px solid var(--line-soft); }
 nav > a.router-link-active { color: var(--accent); }
 .bar, nav, a, summary { display: flex; align-items: center; }
-.bar { height: 76px; gap: 20px; font-size: 14px; font-weight: 550; }
+.bar { height: 76px; gap: 16px; font-size: 14px; font-weight: 550; }
 a { gap: 5px; text-decoration: none; }
 .brand { font: 620 26px/1 'Oxanium', var(--sans); letter-spacing: -.045em; gap: 10px; flex: none; }
 .brand svg { width: 32px; color: var(--orange); margin-bottom: 3px; }
-nav { gap: clamp(14px, 2vw, 30px); margin: 0 auto; white-space: nowrap; }
+nav { gap: clamp(14px, 1.5vw, 21px); margin: 0 auto; white-space: nowrap; }
 summary { list-style: none; cursor: pointer; gap: 6px; white-space: nowrap; }
 summary::-webkit-details-marker { display: none; }
 nav a:hover, summary:hover, .github:hover { color: var(--accent); }
@@ -198,12 +198,15 @@ html[data-theme="dark"] .theme .sun { display: block; }
 .github { gap: 8px; flex: none; }
 .btn { padding: 8px 18px; font-size: 14px; flex: none; white-space: nowrap; }
 .toggle { display: none; background: none; border: 0; padding: 6px; }
+@media (max-width: 1190px) {
+  .github span { display: none; }
+}
 @media (max-width: 1120px) {
   .bar { height: 70px; gap: 12px; }
   .brand { margin-right: auto; font-size: 20px; }
   .brand svg { width: 29px; }
   .toggle { display: flex; order: 1; }
-  .github span, nav { display: none; }
+  nav { display: none; }
   .btn { padding: 7px 13px; font-size: 13px; }
   nav.open { display: block; inset-inline: var(--gutter); width: auto; top: 94%; }
   nav > a, summary { padding: 10px 15px; }
@@ -214,5 +217,9 @@ html[data-theme="dark"] .theme .sun { display: block; }
   .github { display: none; }
   .brand { gap: 6px; font-size: 21px; }
   .btn { padding-inline: 10px; }
+}
+@media (max-width: 375px) {
+  .brand { font-size: 0; gap: 0; }
+  .bar { gap: 6px; }
 }
 </style>

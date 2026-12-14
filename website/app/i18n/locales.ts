@@ -1,7 +1,7 @@
 // Matches the 27 production languages shipped in the Asura desktop app:
 // src/Asura.Application/Localization/LocaleResolution.cs
 
-export interface LocaleInfo {
+interface LocaleDefinition {
   /** Canonical BCP-47 tag (matches app locale code and <html lang> / hreflang). */
   readonly code: string
   /** Lowercase URL path prefix; empty string for the default English locale. */
@@ -42,11 +42,13 @@ export const locales = [
   { code: 'vi', slug: 'vi', nativeName: 'Tiếng Việt', shortLabel: 'VI', ogLocale: 'vi_VN' },
   { code: 'zh-Hans', slug: 'zh-hans', nativeName: '简体中文', shortLabel: '简中', ogLocale: 'zh_CN' },
   { code: 'zh-Hant', slug: 'zh-hant', nativeName: '繁體中文', shortLabel: '繁中', ogLocale: 'zh_TW' },
-] as const satisfies readonly LocaleInfo[]
+] as const satisfies readonly LocaleDefinition[]
 
-export type LocaleCode = (typeof locales)[number]['code']
+export type LocaleInfo = (typeof locales)[number]
+export type LocaleCode = LocaleInfo['code']
 
-export const defaultLocale: LocaleInfo = locales[0]
+export const defaultLocale = locales[0]
+export const localePreferenceKey = 'asura-language'
 
 export const nonDefaultLocaleSlugs: readonly string[] = locales
   .filter(item => item.slug !== '')

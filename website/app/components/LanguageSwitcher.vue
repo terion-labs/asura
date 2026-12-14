@@ -1,7 +1,13 @@
 <script setup lang="ts">
 import { Check, ChevronDown, Globe } from '@lucide/vue'
+import { localePreferenceKey, type LocaleCode } from '~/i18n/locales'
 
 const { locale, locales, m, switchLocalePath } = useI18n()
+
+// The static HTML has no knowledge of a visitor's query or fragment.
+const route = useRoute()
+const mounted = ref(false)
+const suffix = computed(() => mounted.value ? route.fullPath.slice(route.path.length) : '')
 
 const root = ref<HTMLElement | null>(null)
 const trigger = ref<HTMLButtonElement | null>(null)
@@ -10,6 +16,16 @@ const menuId = useId()
 
 function close() {
   open.value = false
+}
+
+function choose(code: LocaleCode, event: MouseEvent) {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+  try {
+    localStorage.setItem(localePreferenceKey, code.toLowerCase())
+  } catch {
+    // The link still works when the browser blocks persistent storage.
+  }
+  close()
 }
 
 function toggle() {
@@ -29,6 +45,7 @@ function onDocumentFocus(event: FocusEvent) {
 }
 
 onMounted(() => {
+  mounted.value = true
   document.addEventListener('pointerdown', onDocumentPointer)
   document.addEventListener('focusin', onDocumentFocus)
 })
@@ -72,13 +89,13 @@ onBeforeUnmount(() => {
       <ul class="lang__list">
         <li v-for="item in locales" :key="item.code">
           <NuxtLink
-            :to="switchLocalePath(item.code)"
+            :to="switchLocalePath(item.code) + suffix"
             :lang="item.code"
             :hreflang="item.code"
             class="lang__item"
             :class="{ 'lang__item--active': item.code === locale.code }"
             :aria-current="item.code === locale.code ? 'page' : undefined"
-            @click="close"
+            @click="choose(item.code, $event)"
           >
             <span>{{ item.nativeName }}</span>
             <Check v-if="item.code === locale.code" :size="14" aria-hidden="true" />
@@ -187,6 +204,15 @@ onBeforeUnmount(() => {
   flex: none;
 }
 
+@media (max-width: 860px) {
+  .lang__menu {
+    position: fixed;
+    right: var(--gutter);
+    top: 76px;
+    max-height: 70dvh;
+  }
+}
+
 @media (max-width: 520px) {
   .lang__code,
   .lang__chev {
@@ -197,15 +223,6 @@ onBeforeUnmount(() => {
     width: 36px;
     justify-content: center;
     padding: 0;
-  }
-
-  .lang__menu {
-    position: fixed;
-    left: var(--gutter);
-    right: var(--gutter);
-    top: 76px;
-    width: auto;
-    max-height: 70dvh;
   }
 
   .lang__list {

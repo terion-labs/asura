@@ -49,11 +49,21 @@ root (`/`, `/workspace`, …) and the other 26 locales live under lowercase BCP-
 prefixes (`/de`, `/ja/workspace`, `/pt-br/start`, `/zh-hans/security`, …), with
 `<html lang>`, canonical URLs, and `hreflang` alternates emitted on every page.
 
+On initial visits to unprefixed URLs, a small script in the page head chooses
+the first supported browser language. Choosing a language in the menu saves
+it in `asura-language` for future visits, including an explicit choice of
+English. Prefixed links always open as written and leave the saved preference
+alone. Both detection and manual changes preserve the page, query and anchor.
+With JavaScript disabled, unprefixed pages stay in English and the language
+links still work.
+
 - Locale metadata and path helpers live in `app/i18n/locales.ts`.
 - Message catalogs live in `app/i18n/messages/<slug>.json` and are code-split
   and loaded on demand by `app/i18n/loader.ts` and `app/plugins/i18n.ts`.
 - Run `pnpm check:i18n` to verify key parity, placeholders, and inline link keys
   across all 27 message catalogs against `en.json`.
+- After `pnpm generate`, run `pnpm check:prerender` with Node 22.6 or newer
+  to verify the localized HTML, alternate URLs and browser language selection.
 
 ## Develop
 

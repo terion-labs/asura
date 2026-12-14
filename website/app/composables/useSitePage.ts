@@ -1,12 +1,26 @@
 import type { MaybeRefOrGetter } from 'vue'
+import detectLanguage from '~/i18n/detect.js?raw'
 import { siteUrl } from '~/content/facts'
-import { defaultLocale, locales, localizePath } from '~/i18n/locales'
+import { defaultLocale, localePreferenceKey, locales, localizePath } from '~/i18n/locales'
 
 export function useSitePage(
   name: MaybeRefOrGetter<string>,
   description: MaybeRefOrGetter<string>,
 ) {
   const { locale, canonicalPath } = useI18n()
+
+  // A prefixed link is an explicit choice, even if the browser prefers another language.
+  if (import.meta.server && locale.value.code === defaultLocale.code) {
+    useServerHead({
+      script: [{
+        key: 'detect-language',
+        'data-base': useRuntimeConfig().app.baseURL,
+        'data-slugs': locales.map(item => item.code.toLowerCase()).join(' '),
+        'data-preference': localePreferenceKey,
+        innerHTML: detectLanguage,
+      }],
+    })
+  }
 
   const title = computed(() => `${toValue(name)} — Asura`)
   const desc = computed(() => toValue(description))

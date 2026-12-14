@@ -8,7 +8,8 @@
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
-    "check:i18n": "node scripts/validate-i18n.mjs"
+    "check:i18n": "node scripts/validate-i18n.mjs",
+    "check:prerender": "node --experimental-strip-types scripts/check-prerender.mjs"
   },
   "devDependencies": {
     "nuxt": "^4.0.3",
