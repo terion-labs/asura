@@ -132,7 +132,7 @@ const applied = computed(() => props.time >= props.approve + 1300)
   grid-template-columns: 1.65fr 1fr;
   gap: .55em;
   background: #1c1c1c;
-  font-size: .95em;
+  font-size: var(--panel-font-size);
   min-height: 0;
   overflow: hidden;
 }
@@ -206,7 +206,7 @@ strong, .search, .mode { background: #3a3a3a; border-radius: .35em; padding: .35
   .thread { font-size: 1.04em; padding: 1em; }
 }
 @container (max-width: 695px) {
-  .cluster { grid-column: 1; grid-template-columns: 1fr; grid-template-rows: auto 1fr; font-size: 1em; }
+  .cluster { grid-column: 1; grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
   .agent { grid-area: 2 / 1; }
   .expanded .panels { grid-row: 1 / -1; }
   .expanded .inspector { padding: 1em; }

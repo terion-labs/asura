@@ -291,6 +291,7 @@ onBeforeUnmount(() => {
   font-variant-numeric: tabular-nums;
 }
 .stage {
+  --panel-font-size: clamp(11.5px, 1.1cqw, 12px);
   --panel-header-height: clamp(26px, 2.5cqw, 30px);
   --header-font-size: clamp(10.5px, 1cqw, 12px);
   position: relative;
@@ -367,15 +368,15 @@ onBeforeUnmount(() => {
 .stage .rail svg:nth-child(2) { background: #475353; }
 .stage .rail svg:nth-child(3) { background: #cd863e; color: #241e16; }
 .stage .rail svg:nth-child(4) { background: #272727; }
-.pane { display: flex; flex-direction: column; overflow: hidden; border-radius: .75em; border: 1px solid #414141; }
+.pane { font-size: var(--panel-font-size); display: flex; flex-direction: column; overflow: hidden; border-radius: .75em; border: 1px solid #414141; }
 .active { border-color: #cc7a24; }
 .title, .status { font-weight: 600; font-size: var(--header-font-size); padding: 0 .85em; background: #262626; height: var(--panel-header-height); flex: none; }
 .title i { width: .66em; height: .66em; }
 .title svg { color: #b4b4b4; }
 .terminal { grid-area: terminal; }
 .shell {
-  font: .98em/1.5 var(--mono);
-  padding: 1em 1.35em;
+  font: .98em/1.7 var(--mono);
+  padding: 1.25em 1.5em;
   white-space: pre;
 }
 .branch { color: #9bcbee; margin-bottom: .45em; }
@@ -404,8 +405,8 @@ onBeforeUnmount(() => {
 .menu { position: absolute; top: 95%; left: 2em; padding: .4em; border-radius: .6em; background: #292929; z-index: 1; box-shadow: 0 6px 20px #0004; }
 .menu span { padding: .6em .9em; border-radius: .4em; }
 .chosen { background: #494949; }
-.status { height: 2.3em; font-size: .8em; font-weight: 450; color: #ccc; }
-.store { display: grid; grid-template-rows: auto 1fr auto; flex: 1; background: #fffdf8; color: #24231f; }
+.status { height: 2.3em; font-weight: 450; color: #ccc; }
+.store { display: grid; grid-template-rows: auto minmax(26cqw, 1fr) auto; flex: 1; background: #fffdf8; color: #24231f; }
 .brand { letter-spacing: -.045em; font-weight: 800; font-size: 1.55em; padding: .7em 1.15em; gap: .32em; }
 .stage .brand svg { color: #ed4b12; width: 1.25em; height: 1.25em; }
 .brand span:last-child { font-size: .54em; letter-spacing: .02em; color: #706c65; font-weight: 550; }
@@ -469,6 +470,7 @@ html[data-theme="dark"] .warning { color: #ffac99; }
 @container (min-width: 695.01px) { .shell { transform: none !important; } }
 @container (max-width: 695px) {
   .stage {
+    --panel-font-size: 1em;
     padding-left: .6em;
     grid-template: 'chrome' 2.15em 'terminal' 11.3em 'browser' auto 'sql' auto / 1fr;
     font-size: clamp(11px, 3.1cqw, 13px);
