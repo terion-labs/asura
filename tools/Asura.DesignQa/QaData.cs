@@ -664,12 +664,12 @@ problem.
     };
 }
 
-/// <summary>A startup gate that is locked, for the lock-screen capture.</summary>
-internal sealed class QaLockedProtection : Asura.Application.IStartupProtection
+/// <summary>Show startup protection on the lock screen or in an unlocked workspace.</summary>
+internal sealed class QaStartupProtection(bool locked) : Asura.Application.IStartupProtection
 {
     public bool IsEnabled => true;
 
-    public bool IsLocked => true;
+    public bool IsLocked => locked;
 
     public TimeSpan? LockTimeout => TimeSpan.FromMinutes(5);
 

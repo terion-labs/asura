@@ -11,7 +11,8 @@ files to `.output/public`.
   replaces a stack of separate tools, real-world use cases, the interactive
   10-panel tour, session continuity (`tmux`/Screen reconnects, saved screens,
   command palette, Quick Terminal), per-workspace VPNs and VM isolation, the
-  optional AI agent with explicit approvals, platform downloads, and FAQ.
+  optional AI agent with explicit approvals, security and encryption
+  (`/#security`), platform downloads, and FAQ.
 - `/for/<slug>` provides standalone use-case and ad landing pages
   (`remote-servers`, `devops`, `client-work`, `full-stack`, `ai-agent`)
   defined in `app/content/use-cases.ts`, each with a tailored hero,

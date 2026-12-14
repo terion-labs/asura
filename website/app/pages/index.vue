@@ -134,7 +134,7 @@ const faqs = [
         <p class="engineering-strip">
           Built natively with <strong>.NET 10</strong>, <strong>Avalonia</strong>,
           <strong>libghostty-vt</strong>, and <strong>Chromium</strong> — no Electron, no Node
-          sidecar, no telemetry, OS Keychain secrets, encrypted local storage,
+          sidecar, no telemetry, <NuxtLink to="/#security">encrypted local storage</NuxtLink>,
           <strong>AGPL-3.0-only</strong>.
         </p>
       </div>
@@ -328,8 +328,7 @@ const faqs = [
             <div>
               <h3><KeyRound :size="18" aria-hidden="true" /> Your keys, your model, or off</h3>
               <p>
-                Credentials stay in macOS Keychain or Linux Secret Service — never handed raw to a
-                model. Bring Anthropic, OpenAI, Ollama, OpenRouter, or GitHub Copilot, connect
+                The agent uses session handles to work with your saved connections. Bring Anthropic, OpenAI, Ollama, OpenRouter, or GitHub Copilot, connect
                 external agents over localhost MCP, or leave AI turned off.
               </p>
             </div>
@@ -339,6 +338,44 @@ const faqs = [
               </NuxtLink>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="security" class="section" aria-labelledby="security-title">
+      <div class="wrap split-feature security">
+        <div>
+          <h2 id="security-title" class="section-title">Security beyond<br /><em>the SSH tunnel.</em></h2>
+          <p class="section-lede">
+            SSH encrypts traffic to your server. Asura also protects what stays on your laptop.
+          </p>
+          <ul class="feature-points">
+            <li>
+              <strong>Encryption at rest.</strong> New profiles encrypt connection settings,
+              cached file previews, and saved browser sessions by default.
+            </li>
+            <li>
+              <strong>Credentials in a vault.</strong> Asura keeps passwords and keys out of
+              connection settings and logs access to each saved secret.
+            </li>
+            <li>
+              <strong>Lock when you step away.</strong> Set a startup PIN to protect the encryption
+              keys and choose how long Asura can sit idle before it locks.
+            </li>
+          </ul>
+          <NuxtLink class="more" to="/workspace#security">
+            How Asura protects your data <ArrowRight :size="17" aria-hidden="true" />
+          </NuxtLink>
+        </div>
+        <div>
+          <Screenshot
+            file="settings-secrets.webp"
+            alt="Asura Security &amp; Secrets settings with app encryption on and a five-minute idle lock"
+          />
+          <p class="split-feature__caption">
+            Session history is off by default. Turn it on to remember names and locations.
+            Commands, terminal output, and credentials stay out of that history.
+          </p>
         </div>
       </div>
     </section>
@@ -525,6 +562,8 @@ h1 {
   gap: 6%;
   align-items: start;
 }
+
+.security { align-items: center; }
 
 .split-feature--flip {
   align-items: center;

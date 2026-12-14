@@ -38,6 +38,7 @@ site_routes=(
     settings-workspace-editor-networking
     settings-workspace-editor-isolated
     settings-networking
+    settings-secrets
     settings-sheet-ai-provider
     overlay-new-panel
 )

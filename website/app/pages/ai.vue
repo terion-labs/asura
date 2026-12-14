@@ -4,7 +4,7 @@ import { providers, providersComingSoon, repoUrl } from '~/content/facts'
 
 useSitePage(
   'AI agent, permissions, and privacy',
-  'Learn how Asura’s optional in-process AI agent works inside your terminals, SSH-routed browser, databases, and Kubernetes clusters with explicit approvals, instant keyboard takeover, and Keychain secret protection.',
+  'Learn how Asura’s optional in-process AI agent works inside your terminals, SSH-routed browser, databases, and Kubernetes clusters with explicit approvals, instant keyboard takeover, and credential vaults.',
 )
 
 const permissions = [
@@ -82,11 +82,11 @@ const permissions = [
             </div>
             <div>
               <KeyRound aria-hidden="true" />
-              <h3>Secrets stay in your OS vault</h3>
+              <h3>Saved credentials stay in your vault</h3>
               <p>
-                Stored passwords, SSH keys, and tokens stay in macOS Keychain or Linux Secret
-                Service. The agent receives opaque session handles, and secrets pasted into chat are
-                redacted before leaving your machine.
+                The agent uses session handles to work with saved connections. Asura retrieves
+                credentials from the vault when it connects and redacts recognized secrets
+                pasted into chat by default.
               </p>
             </div>
           </div>
@@ -136,9 +136,9 @@ const permissions = [
           <div>
             <h3>Stays on your computer</h3>
             <p>
-              The agent loop runs in-process inside the native desktop app. Credentials stay in macOS
-              Keychain or Linux Secret Service. Note that any secret printed directly to terminal
-              output can still appear in terminal text you share with a model.
+              The agent runs inside the desktop app. Asura stores saved credentials in
+              <NuxtLink to="/workspace#security">your credential vault</NuxtLink>.
+              Secrets printed in the terminal can still appear in output you share with a model.
             </p>
           </div>
           <div>

@@ -95,7 +95,7 @@ export const useCases: UseCase[] = [
         points: [
           `Files supports ${fileProviders.join(', ')} with built-in previews for text, images, PDFs, hex, and archives.`,
           'Monitoring samples using plain commands over your existing SSH session — no exporter ports to open.',
-          'Credentials and SSH passphrases stay in macOS Keychain or Linux Secret Service.',
+          'Asura stores passwords and SSH passphrases in your credential vault.',
         ],
         shot: 'workspace-process-monitor.webp',
         alt: 'Live sortable process monitor listing PID, CPU, and memory usage inside Asura',
@@ -112,7 +112,7 @@ export const useCases: UseCase[] = [
       },
       {
         q: 'Does it work with my existing ~/.ssh/config and ssh-agent?',
-        a: 'Yes. You can connect with SSH keys, ssh-agent, or passwords, with host-key verification and credentials stored in your OS Keychain or Secret Service.',
+        a: 'Yes. You can connect with SSH keys, ssh-agent, or passwords, with host-key verification and credentials stored in your vault.',
       },
     ],
   },
@@ -177,7 +177,7 @@ export const useCases: UseCase[] = [
           'Ask the agent to inspect failing pods or propose a replica change. It reads cluster state and presents a typed approval card showing the exact cluster, namespace, and change before anything executes.',
         points: [
           'Kubernetes and desktop capabilities start Off by default — enable only what you want per workspace.',
-          'Approve Once or Deny every mutation; secrets stay in your OS Keychain and redacted from chat.',
+          'Choose Approve Once or Deny for each change. Saved credentials stay in your vault.',
           'Prefer Claude Code or Codex? Expose Asura tools over the opt-in localhost MCP server with the exact same approvals.',
         ],
         shot: 'workspace-kubernetes-agent.webp',
@@ -260,7 +260,7 @@ export const useCases: UseCase[] = [
           'Give each client a distinct workspace icon, color, browser session, and saved screens. Jump from a morning standup for Client A straight into a production review for Client B with zero mental overhead.',
         points: [
           'Connections, routes, browser cookies, and saved layouts stay neatly organized per workspace.',
-          'Secrets and VPN credentials stay in macOS Keychain or Linux Secret Service, with optional startup PIN encryption.',
+          'Asura stores VPN credentials in your vault and can lock automatically when you step away.',
           'The AI agent is strictly scoped to the panels inside the workspace it lives in.',
         ],
         shot: 'settings-workspaces.webp',
@@ -370,10 +370,10 @@ export const useCases: UseCase[] = [
     label: 'Safe AI Operations',
     audience: 'Teams Using AI on Real Systems',
     summary:
-      'Run an in-process AI agent inside your terminals, SSH-routed browsers, databases, and clusters — with Ask-mode approvals, instant keyboard takeover, and Keychain secret protection.',
+      'Run an in-process AI agent inside your terminals, SSH-routed browsers, databases, and clusters — with Ask-mode approvals, instant keyboard takeover, and credential vaults.',
     pageTitle: 'Asura for safe AI-assisted server and dev workflows',
     description:
-      'An optional, in-process AI agent that operates inside real SSH terminals, private browsers, databases, and Kubernetes clusters — with explicit approval prompts, instant keyboard takeover, OS Keychain secrets, and localhost MCP.',
+      'An optional, in-process AI agent that operates inside real SSH terminals, private browsers, databases, and Kubernetes clusters — with explicit approval prompts, instant keyboard takeover, vault-backed credentials, and localhost MCP.',
     hero: {
       headline: 'An AI agent that uses your tools.',
       emphasis: 'Under your control.',
@@ -388,7 +388,7 @@ export const useCases: UseCase[] = [
       },
       {
         before: 'Letting an autonomous CLI agent run unreviewed shell commands or accidentally leak environment secrets.',
-        after: 'Mutating actions wait for your click in Ask mode, Keychain credentials stay opaque to the model, and typing takes back the terminal instantly.',
+        after: 'Mutating actions wait for your click in Ask mode, the agent uses session handles, and typing takes back the terminal instantly.',
       },
       {
         before: 'Paying for another locked-in AI subscription or routing sensitive logs through a third-party cloud proxy.',
@@ -440,7 +440,7 @@ export const useCases: UseCase[] = [
       },
       {
         q: 'Can the agent read my SSH keys or database passwords?',
-        a: 'No. Secrets live in macOS Keychain or Linux Secret Service, and the agent works with opaque session handles. Note that secrets printed directly to terminal stdout can appear in terminal text you share with a model.',
+        a: 'Asura gives the agent session handles and keeps saved credentials in your vault. Secrets printed in the terminal can still appear in output you share with a model.',
       },
       {
         q: 'How do I stop the agent if it starts doing the wrong thing in a terminal?',

@@ -129,36 +129,52 @@ const boundaries = [
       </div>
     </section>
 
-    <section id="security" class="wrap section chapter">
+    <section id="security" class="wrap section chapter" aria-labelledby="security-title">
       <div>
-        <h2 class="section-title">Encrypted locally. Open source.</h2>
+        <h2 id="security-title" class="section-title">How Asura protects your data.</h2>
         <p class="section-lede">
-          No cloud account required, no telemetry, and full source code available under
-          AGPL-3.0-only.
+          Open Security &amp; Secrets in Settings to manage encryption, saved credentials,
+          session history, and the idle lock. No Asura account required.
         </p>
       </div>
       <div class="rows">
         <div>
-          <h3>OS Keychain &amp; Secret Service</h3>
+          <h3>Encrypted SSH connections</h3>
           <p>
-            SSH passphrases, database passwords, VPN configs, and API keys live in macOS Keychain or
-            Linux Secret Service — never stored in plaintext config files.
+            Asura asks you to review a new or changed host key. Once you trust a server,
+            Asura pins its key and checks it on each connection. Panels routed over SSH use
+            the encrypted tunnel to that host.
           </p>
         </div>
         <div>
-          <h3>Encrypted local databases</h3>
+          <h3>Separate keys for settings and previews</h3>
           <p>
-            Connection profiles, session history, and workspace browser profiles are encrypted at
-            rest. Optional startup PIN protection wraps keys with 600,000 rounds of PBKDF2 and
-            persistent guessing backoff.
+            New profiles use separate random keys for the configuration database and the file
+            preview cache. Asura encrypts persistent browser profiles when you quit, including
+            cookies, site storage, and browsing history. Private profiles are discarded when
+            you close the panel.
           </p>
         </div>
         <div>
-          <h3>Auditable codebase</h3>
+          <h3>Saved credentials and access logs</h3>
           <p>
-            Inspect how Asura handles sessions, tunnels, and credentials directly in the repository.
+            Asura stores SSH passphrases, database passwords, VPN credentials, and API keys
+            in macOS Keychain or Linux Secret Service. If the system store is unavailable,
+            a new profile can use an encrypted local vault protected by a passphrase.
+            Asura logs credential access without recording the secret itself.
           </p>
-          <a class="more" :href="repoUrl">Read the source on GitHub <ArrowRight :size="17" aria-hidden="true" /></a>
+        </div>
+        <div>
+          <h3>Startup PIN and idle lock</h3>
+          <p>
+            With the system vault, you can add a startup PIN. Asura combines it with a secret
+            from the vault and runs 600,000 rounds of PBKDF2 to derive a key that protects
+            your encryption keys. Repeated wrong guesses trigger longer delays, even after
+            a restart. You can also set Asura to lock automatically when idle.
+          </p>
+          <a class="more" :href="`${repoUrl}/blob/main/src/Asura.Infrastructure/StartupProtectionRuntime.cs`">
+            Inspect startup protection on GitHub <ArrowRight :size="17" aria-hidden="true" />
+          </a>
         </div>
       </div>
     </section>

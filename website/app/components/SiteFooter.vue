@@ -27,6 +27,7 @@ const year = new Date().getFullYear()
         <NuxtLink to="/workspace#continuity">Session Continuity</NuxtLink>
         <NuxtLink to="/workspace#isolation">VPNs &amp; VM Isolation</NuxtLink>
         <NuxtLink to="/ai">AI &amp; Safety</NuxtLink>
+        <NuxtLink to="/#security">Security</NuxtLink>
         <NuxtLink to="/start#download">Download</NuxtLink>
       </nav>
       <nav class="footer__links" aria-label="Project">
