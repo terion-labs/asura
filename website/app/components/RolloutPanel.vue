@@ -129,7 +129,7 @@ const applied = computed(() => props.time >= props.approve + 1300)
   grid-area: terminal-start / terminal-start / sql-end / browser-end;
   z-index: 1;
   display: grid;
-  grid-template-columns: 1.65fr 1fr;
+  grid-template-columns: 1fr max(23em, 25.5%);
   gap: .55em;
   background: #1c1c1c;
   font-size: var(--panel-font-size);
@@ -200,7 +200,6 @@ strong, .search, .mode { background: #3a3a3a; border-radius: .35em; padding: .35
 .composer { padding: .9em; background: #181818; border: 1px solid #414141; border-radius: .6em; margin: auto 1em 1em; min-height: 4.7em; justify-content: space-between; }
 .cluster .composer :deep(svg.lucide) { padding: .4em; border-radius: 50%; width: 2em; height: 2em; }
 @container (max-width: 1000px) {
-  .cluster { grid-template-columns: 1.3fr 1fr; }
   aside { display: none; }
   .resources { display: block; }
   .thread { font-size: 1.04em; padding: 1em; }

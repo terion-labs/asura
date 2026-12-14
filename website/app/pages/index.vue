@@ -513,21 +513,21 @@ h1 {
 
 .uc-card {
   display: grid;
-  grid-template-columns: 28% 1fr 22px;
+  grid-template-columns: minmax(max-content, 28%) 1fr 22px;
   grid-template-areas: 'title summary arrow';
   align-items: center;
   gap: 8px 5%;
-  padding: 28px 0;
+  padding: 28px var(--gutter);
   border-top: 1px solid var(--line);
   text-decoration: none;
   transition: background-color .16s ease;
 }
 
-.uc-card:hover { background: var(--accent-soft); }
+.uc-card:is(:hover, :focus-visible) { background: var(--accent-soft); }
 .uc-card svg {
   grid-area: arrow;
   color: var(--faint);
-  align-self: center;
+  justify-self: center;
   transition: transform .16s ease;
 }
 
