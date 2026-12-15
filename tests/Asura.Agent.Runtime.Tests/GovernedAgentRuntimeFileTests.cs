@@ -308,7 +308,10 @@ public sealed class GovernedAgentRuntimeFileTests
             message => message.Role == AgentMessageRole.Assistant
                 && message.ToolCalls.Length > 0);
         var failedAction = Assert.Single(failedActionMessage.ToolCalls);
-        Assert.Equal(BuiltInAgentTools.FilesCreateDirectory, failedAction.ToolName);
+        // The transcript a provider receives names the tool as the model sees it.
+        Assert.Equal(
+            ProviderToolRules.RuleFor(BuiltInAgentTools.FilesCreateDirectory).Name,
+            failedAction.ToolName);
         Assert.Equal(
             "deploy",
             failedAction.Arguments
@@ -445,7 +448,7 @@ public sealed class GovernedAgentRuntimeFileTests
             Assert.Single(selected.Files.Actions).Request);
         var firstRequest = selected.Provider.Requests.ToArray()[0];
         var listTool = Assert.Single(
-            firstRequest.Tools,
+            firstRequest.InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.FilesList, StringComparison.Ordinal));
         Assert.Equal(
             [FileRuntimeContextProxy.FilePanelId.Value],

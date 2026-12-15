@@ -249,6 +249,7 @@ public sealed class PolicyMatrixEvidenceTests
         // the person to System Settings until they dismiss it (amendment 30).
         Assert.True(turn.Result.IsSuccess, turn.Result.Code);
         Assert.Equal(16, provider.AdvertisedDesktopTools().Length);
+        Assert.Contains("desktop_act", provider.ProviderFacingDesktopTools(), StringComparer.Ordinal);
         Assert.Single(turn.DesktopAccessRequests);
         Assert.Empty(turn.Cards);
         Assert.Equal(AgentDesktopStableCodes.PermissionDenied, provider.ToolResultOf("listed").StableCode);

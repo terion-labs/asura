@@ -31,7 +31,7 @@ public sealed partial class GovernedAgentRuntimeProcessTests
             system.Content,
             StringComparison.Ordinal);
         Assert.Contains(
-            request.Tools,
+            request.InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.RedisListIndexes, StringComparison.Ordinal));
     }
 
@@ -60,7 +60,7 @@ public sealed partial class GovernedAgentRuntimeProcessTests
             Assert.Single(fixture.Database.Actions).Request.PanelId);
         var initial = fixture.Provider.Requests.ToArray()[0];
         var tool = Assert.Single(
-            initial.Tools,
+            initial.InternalTools(),
             candidate => string.Equals(candidate.Name, BuiltInAgentTools.DatabaseReadState, StringComparison.Ordinal));
         Assert.Empty(tool.InputSchema.GetProperty("properties").EnumerateObject());
         var system = Assert.Single(

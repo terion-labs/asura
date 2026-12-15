@@ -616,7 +616,7 @@ public sealed partial class GovernedAgentRuntimeTests
         var providerRequests = fixture.Provider.Requests.ToArray();
         Assert.Equal(2, providerRequests.Length);
         Assert.All(
-            providerRequests[0].Tools,
+            providerRequests[0].InternalTools(),
             tool =>
             {
                 Assert.DoesNotContain(
@@ -2699,7 +2699,7 @@ public sealed partial class GovernedAgentRuntimeTests
         Assert.True(result.IsSuccess);
         var request = Assert.Single(provider.Requests);
         Assert.DoesNotContain(
-            request.Tools,
+            request.InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.TerminalResize, StringComparison.Ordinal));
         var context = Assert.Single(fixture.Runtime.Snapshot.ContextItems);
         Assert.DoesNotContain(

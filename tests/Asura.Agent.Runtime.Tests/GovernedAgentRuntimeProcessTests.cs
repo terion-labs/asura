@@ -56,7 +56,7 @@ public sealed partial class GovernedAgentRuntimeProcessTests
 
         var initialRequest = fixture.Provider.Requests.ToArray()[0];
         var tool = Assert.Single(
-            initialRequest.Tools,
+            initialRequest.InternalTools(),
             candidate => string.Equals(candidate.Name, BuiltInAgentTools.ProcessesList, StringComparison.Ordinal));
         Assert.DoesNotContain(
             "panel_id",
@@ -287,7 +287,7 @@ public sealed partial class GovernedAgentRuntimeProcessTests
         Assert.Equal(
             "invalid_tool_arguments",
             ToolResultFromLastRequest(omitted.Provider).StableCode);
-        var schema = omitted.Provider.Requests.ToArray()[0].Tools
+        var schema = omitted.Provider.Requests.ToArray()[0].InternalTools()
             .Single(tool => string.Equals(tool.Name, BuiltInAgentTools.ProcessesList, StringComparison.Ordinal))
             .InputSchema;
         Assert.Equal(

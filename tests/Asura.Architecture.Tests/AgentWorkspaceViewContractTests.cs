@@ -493,7 +493,7 @@ public sealed class AgentWorkspaceViewContractTests
             element => string.Equals(element.Name.LocalName, "ComboBox"
 , StringComparison.Ordinal) && string.Equals(AttributeValue(element, "AutomationProperties.Name")
 , "AI reasoning effort", StringComparison.Ordinal));
-        Assert.Equal("2", AttributeValue(reasoning, "Grid.Column"));
+        Assert.Equal("1", AttributeValue(reasoning, "Grid.Column"));
         Assert.DoesNotContain(reasoning, picker.Descendants());
         Assert.Equal("{Binding AgentChat.HasMultipleReasoningEfforts}", AttributeValue(reasoning, "IsVisible"));
         var serviceTier = Assert.Single(

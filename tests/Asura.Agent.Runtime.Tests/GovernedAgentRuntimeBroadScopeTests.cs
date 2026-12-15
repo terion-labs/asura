@@ -42,7 +42,7 @@ public sealed partial class GovernedAgentRuntimeTests
             systemPrompt,
             StringComparison.Ordinal);
         var sendText = Assert.Single(
-            firstRequest.Tools,
+            firstRequest.InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.TerminalSendText, StringComparison.Ordinal));
         Assert.Contains(
             sendText.InputSchema
@@ -130,7 +130,7 @@ public sealed partial class GovernedAgentRuntimeTests
             StringComparison.Ordinal);
 
         var sendText = Assert.Single(
-            firstRequest.Tools,
+            firstRequest.InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.TerminalSendText, StringComparison.Ordinal));
         var advertisedPanelIds = sendText.InputSchema
             .GetProperty("properties")

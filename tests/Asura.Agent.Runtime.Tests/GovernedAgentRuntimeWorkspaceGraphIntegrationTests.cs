@@ -43,37 +43,37 @@ public sealed partial class GovernedAgentRuntimeTests
         Assert.All(
             WorkspaceGraphToolNames,
             toolName => Assert.Contains(
-                requests[0].Tools,
+                requests[0].InternalTools(),
                 tool => string.Equals(tool.Name, toolName, StringComparison.Ordinal)));
         Assert.Contains(
-            requests[0].Tools,
+            requests[0].InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.TabCreate, StringComparison.Ordinal));
         Assert.Contains(
-            requests[0].Tools,
+            requests[0].InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.PanelAdd, StringComparison.Ordinal));
         Assert.Contains(
-            requests[0].Tools,
+            requests[0].InternalTools(),
             tool => tool.Name.StartsWith("terminal.", StringComparison.Ordinal));
         Assert.Contains(
-            requests[0].Tools,
+            requests[0].InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.BrowserReadState, StringComparison.Ordinal));
         Assert.Contains(
-            requests[0].Tools,
+            requests[0].InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.FilesList, StringComparison.Ordinal));
         Assert.Contains(
-            requests[0].Tools,
+            requests[0].InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.ProcessesList, StringComparison.Ordinal));
         Assert.Contains(
-            requests[0].Tools,
+            requests[0].InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.StatisticsRead, StringComparison.Ordinal));
         Assert.Contains(
-            requests[0].Tools,
+            requests[0].InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.DatabaseReadState, StringComparison.Ordinal));
         Assert.Contains(
-            requests[0].Tools,
+            requests[0].InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.RedisScan, StringComparison.Ordinal));
         Assert.Contains(
-            requests[0].Tools,
+            requests[0].InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.DockerReadState, StringComparison.Ordinal));
         Assert.Contains(
             "kind=\"placeholder\"",
@@ -164,10 +164,10 @@ public sealed partial class GovernedAgentRuntimeTests
         Assert.True(result.IsSuccess);
         var request = Assert.Single(provider.Requests);
         Assert.Contains(
-            request.Tools,
+            request.InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.TerminalReadScreen, StringComparison.Ordinal));
         Assert.Contains(
-            request.Tools,
+            request.InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.WorkspaceInspect, StringComparison.Ordinal));
         Assert.Contains(
             "terminal_count=1",
@@ -260,10 +260,10 @@ public sealed partial class GovernedAgentRuntimeTests
         Assert.All(
             WorkspaceGraphToolNames,
             toolName => Assert.Contains(
-                requests[0].Tools,
+                requests[0].InternalTools(),
                 tool => string.Equals(tool.Name, toolName, StringComparison.Ordinal)));
         Assert.Contains(
-            requests[0].Tools,
+            requests[0].InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.TerminalReadScreen, StringComparison.Ordinal));
 
         var graphResult = ToolResult(requests[1], "workspace-graph-call-1");
@@ -339,10 +339,10 @@ public sealed partial class GovernedAgentRuntimeTests
         Assert.All(
             WorkspaceGraphToolNames,
             toolName => Assert.DoesNotContain(
-                request.Tools,
+                request.InternalTools(),
                 tool => string.Equals(tool.Name, toolName, StringComparison.Ordinal)));
         Assert.Contains(
-            request.Tools,
+            request.InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.TerminalReadScreen, StringComparison.Ordinal));
         Assert.Equal(0, fixture.GraphHost.CallCount);
     }
@@ -372,7 +372,7 @@ public sealed partial class GovernedAgentRuntimeTests
 
         Assert.True(result.IsSuccess);
         Assert.Contains(
-            provider.Requests.ToArray()[0].Tools,
+            provider.Requests.ToArray()[0].InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.WorkspaceInspect, StringComparison.Ordinal));
         Assert.Equal(0, fixture.GraphHost.CallCount);
         var rejected = ToolResult(
