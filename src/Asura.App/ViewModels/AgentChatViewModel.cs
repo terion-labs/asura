@@ -827,9 +827,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         AgentText.SendRawSecretsExplanation(SelectedProvider?.Name ?? AgentText.SelectedProviderFallback, SelectedModelName);
 
     /// <summary>
-    /// The one line under the checkbox: what happens to secrets in the next
-    /// message with the box as it is now. The full rules stay in the
-    /// checkbox's help text for assistive technology.
+    /// The tooltip reflects the current choice. The checkbox's help text
+    /// keeps the full rules available to assistive technology.
     /// </summary>
     public string SendRawSecretsHelp => SendRawSecrets
         ? AgentText.SendRawSecretsHelpOn(SelectedProvider?.Name ?? AgentText.SelectedProviderFallback, SelectedModelName)
