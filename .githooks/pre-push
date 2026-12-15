@@ -3,20 +3,32 @@ set -euo pipefail
 
 repository_dir="$(git rev-parse --show-toplevel)"
 release_tags=()
+mode=--quick
+has_updates=false
 
 while read -r local_ref local_oid remote_ref remote_oid; do
-    if [[ "${remote_ref}" == refs/tags/v* \
-        && "${local_oid}" != "0000000000000000000000000000000000000000" ]]; then
-        release_tags+=("${local_ref#refs/tags/}")
+    # Git sends one line per destination. Deletions have no code to check.
+    if [[ "${local_ref}" == "(delete)" ]]; then
+        continue
     fi
+    has_updates=true
+    case "${remote_ref}" in
+        refs/heads/main) mode=--full ;;
+        refs/tags/v*) release_tags+=("${remote_ref#refs/tags/}") ;;
+    esac
 done
+
+if [[ "${has_updates}" == false ]]; then
+    exit 0
+fi
 
 # Git exports repository-local variables to hooks. Clear them before the gate
 # starts so tests can create and operate on isolated temporary repositories.
 unset $(git rev-parse --local-env-vars)
 
+# Release rehearsal already includes the full gate.
 if [[ ${#release_tags[@]} -eq 0 ]]; then
-    exec "${repository_dir}/scripts/check.sh" --full
+    exec "${repository_dir}/scripts/check.sh" "${mode}"
 fi
 
 for release_tag in "${release_tags[@]}"; do

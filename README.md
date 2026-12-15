@@ -189,6 +189,8 @@ To run the full suite of unit, integration, and architecture contract tests:
 ./scripts/check.sh --full
 ```
 
+The Git hooks run the quick check on commit and on ordinary branch pushes. A push to remote `main` runs the full suite. Version tags (`v*`) run the macOS release rehearsal, which includes the full suite. Deletion-only and up-to-date pushes skip validation.
+
 ## Project structure
 
 | Path | Description |

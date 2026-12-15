@@ -38,10 +38,6 @@
     <Style Selector="Border#AgentComposer">
       <Setter Property="BorderBrush" Value="{DynamicResource ShellBorderBrush}" />
     </Style>
-    <!-- The raw-secrets help dims with its checkbox, as one option. -->
-    <Style Selector="TextBlock#AgentSendRawSecretsHelp:disabled">
-      <Setter Property="Opacity" Value="0.48" />
-    </Style>
     <!-- A conversation that can't be opened reads as disabled, but its row
          stays enabled so its context menu and Delete still reach it. -->
     <Style Selector="Button.ConversationRow.unavailable StackPanel.ConversationRowText">
@@ -1217,33 +1213,34 @@
           </StackPanel>
           <Border Grid.Row="4" BorderThickness="0,1,0,0"
               BorderBrush="{DynamicResource ShellBorderBrush}" Padding="{controls:Inset Top=Xs}">
-            <Grid ColumnDefinitions="Auto,*,Auto,Auto" RowDefinitions="Auto,Auto">
-              <!-- A minor option for one message, so a checkbox rather than a
-                   switch, and its consequence is written out rather than kept
-                   in a tooltip. The whole row, box and label, is the 28 pt
-                   hit target. -->
-              <CheckBox
-                  x:Name="AgentSendRawSecrets"
-                  MinHeight="{controls:TextScaled 28}"
-                  VerticalAlignment="Center"
-                  FontSize="{DynamicResource ShellFontSize11}"
-                  Content="{x:Static v:AgentText.SendRawSecretsCheckBox}"
-                  IsChecked="{Binding AgentChat.SendRawSecrets, Mode=TwoWay}"
-                  IsEnabled="{Binding AgentChat.CanUseComposerOptions}"
-                  IsVisible="{Binding !AgentChat.HasFailedTurn}"
-                  AutomationProperties.Name="{x:Static v:AgentText.SendRawSecretsCheckBox}"
-                  AutomationProperties.HelpText="{Binding AgentChat.SendRawSecretsExplanation}" />
-              <TextBlock
-                  x:Name="AgentSendRawSecretsHelp"
-                  Grid.Row="1"
-                  Grid.ColumnSpan="4"
-                  Classes="Muted"
-                  FontSize="{DynamicResource ShellSecondaryFontSize}"
-                  Text="{Binding AgentChat.SendRawSecretsHelp}"
-                  TextWrapping="Wrap"
-                  Classes.dimmed="{Binding !AgentChat.CanUseComposerOptions}"
-                  IsVisible="{Binding !AgentChat.HasFailedTurn}" />
-              <ComboBox Grid.Column="2" MinWidth="{controls:TextScaled 104}" Margin="4,0" MinHeight="{controls:TextScaled 26}"
+            <Grid ColumnDefinitions="*,Auto">
+              <Grid ColumnDefinitions="*,Auto" HorizontalAlignment="Left"
+                  IsVisible="{Binding !AgentChat.HasFailedTurn}">
+                <CheckBox
+                    x:Name="AgentSendRawSecrets"
+                    MinHeight="{controls:TextScaled 28}"
+                    VerticalAlignment="Center"
+                    FontSize="{DynamicResource ShellFontSize11}"
+                    IsChecked="{Binding AgentChat.SendRawSecrets, Mode=TwoWay}"
+                    IsEnabled="{Binding AgentChat.CanUseComposerOptions}"
+                    AutomationProperties.Name="{x:Static v:AgentText.SendRawSecretsCheckBox}"
+                    AutomationProperties.HelpText="{Binding AgentChat.SendRawSecretsExplanation}">
+                  <TextBlock Text="{x:Static v:AgentText.SendRawSecretsCheckBox}" TextWrapping="Wrap" />
+                </CheckBox>
+                <Border
+                    x:Name="AgentSendRawSecretsHelp"
+                    Grid.Column="1"
+                    Width="{controls:TextScaled 24}"
+                    VerticalAlignment="Center"
+                    Height="{controls:TextScaled 28}"
+                    Background="Transparent"
+                    ToolTip.Tip="{Binding AgentChat.SendRawSecretsHelp}">
+                  <icons:SymbolIcon Symbol="Info" FontSize="{DynamicResource ShellIconSizeSm}"
+                      Foreground="{DynamicResource ShellMutedBrush}"
+                      HorizontalAlignment="Center" VerticalAlignment="Center" />
+                </Border>
+              </Grid>
+              <ComboBox Grid.Column="1" MinWidth="{controls:TextScaled 104}" Margin="4,0" MinHeight="{controls:TextScaled 26}"
                   VerticalAlignment="Center"
                   FontSize="{DynamicResource ShellFontSize11}"
                   ItemsSource="{Binding AgentChat.ReasoningEfforts}"
