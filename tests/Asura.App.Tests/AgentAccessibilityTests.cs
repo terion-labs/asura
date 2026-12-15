@@ -913,13 +913,19 @@ public sealed partial class AgentChatViewModelTests
                 window.Show();
                 window.UpdateLayout();
                 var option = view.FindControl<CheckBox>("AgentSendRawSecrets")!;
-                var help = view.FindControl<TextBlock>("AgentSendRawSecretsHelp")!;
+                var help = view.FindControl<Border>("AgentSendRawSecretsHelp")!;
 
                 Assert.True(option.IsVisible);
                 Assert.True(option.Bounds.Height >= 20, $"Hit target is {option.Bounds.Height} pt tall.");
                 Assert.True(option.Bounds.Width >= 20, $"Hit target is {option.Bounds.Width} pt wide.");
                 Assert.True(help.IsVisible);
-                Assert.Equal(model.SendRawSecretsHelp, help.Text);
+                Assert.True(help.Bounds.Left >= option.Bounds.Right);
+                Assert.True(help.Bounds.Center.Y >= option.Bounds.Top && help.Bounds.Center.Y <= option.Bounds.Bottom);
+                Assert.Equal(model.SendRawSecretsHelp, ToolTip.GetTip(help));
+
+                option.IsChecked = true;
+                Assert.True(model.SendRawSecrets);
+                Assert.Equal(model.SendRawSecretsHelp, ToolTip.GetTip(help));
             }
             finally
             {
