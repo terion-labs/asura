@@ -725,7 +725,7 @@ public sealed class AgentWorkspaceViewContractTests
     }
 
     [Fact]
-    public void Send_raw_secrets_is_a_checkbox_that_explains_itself_in_view()
+    public void Send_raw_secrets_has_a_separate_info_tooltip_beside_the_checkbox()
     {
         var root = Assert.IsType<XElement>(LoadView().Root);
         Assert.DoesNotContain(
@@ -734,16 +734,19 @@ public sealed class AgentWorkspaceViewContractTests
 
         var option = FindNamedElement(root, "AgentSendRawSecrets");
         Assert.Equal("CheckBox", option.Name.LocalName);
-        Assert.Equal("Send raw secrets", AttributeValue(option, "Content"));
+        var label = Assert.Single(option.Elements());
+        Assert.Equal("Send raw secrets", AttributeValue(label, "Text"));
+        Assert.Equal("Wrap", AttributeValue(label, "TextWrapping"));
+        Assert.Equal("{Binding AgentChat.SendRawSecretsExplanation}", AttributeValue(option, "AutomationProperties.HelpText"));
         Assert.Equal(
             "{Binding AgentChat.SendRawSecrets, Mode=TwoWay}",
             AttributeValue(option, "IsChecked"));
         Assert.Null(AttributeValue(option, "ToolTip.Tip"));
 
         var help = FindNamedElement(root, "AgentSendRawSecretsHelp");
-        Assert.Equal("TextBlock", help.Name.LocalName);
-        Assert.Equal("{Binding AgentChat.SendRawSecretsHelp}", AttributeValue(help, "Text"));
-        Assert.Equal("Wrap", AttributeValue(help, "TextWrapping"));
+        Assert.Equal("1", AttributeValue(help, "Grid.Column"));
+        Assert.Equal("Info", AttributeValue(Assert.Single(help.Elements()), "Symbol"));
+        Assert.Equal("{Binding AgentChat.SendRawSecretsHelp}", AttributeValue(help, "ToolTip.Tip"));
         Assert.Same(option.Parent, help.Parent);
     }
 
