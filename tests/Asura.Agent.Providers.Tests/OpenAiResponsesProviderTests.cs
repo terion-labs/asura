@@ -177,13 +177,15 @@ public sealed partial class OpenAiResponsesProviderTests
         Assert.Equal(image.Content.ToArray(), restoredImage.Content.ToArray());
     }
 
-    [Fact]
-    public async Task FunctionCallContinuationUsesResponsesItemsAndCallId()
+    [Theory]
+    [InlineData("{\"path\":\"/tmp/a\"}")]
+    [InlineData("{\r\n\t\"path\": \"/tmp/a\"\r\n}")]
+    public async Task FunctionCallContinuationUsesResponsesItemsAndCallId(string arguments)
     {
         using var vault = new InMemorySecretVault();
         var profile = await CreateProfileAsync(vault);
         using var handler = new CapturingHandler(
-            ResponsesToolStream("call-1", "fc-1", "read_file", "{\"path\":\"/tmp/a\"}"),
+            ResponsesToolStream("call-1", "fc-1", "read_file", arguments),
             ResponsesTextStream("handled"));
         using var factory = new AiProviderFactory(vault, handler);
         var provider = factory.Create(profile);
@@ -232,7 +234,7 @@ public sealed partial class OpenAiResponsesProviderTests
                 Assert.Equal("call-1", item.GetProperty("call_id").GetString());
                 Assert.Equal("read_file", item.GetProperty("name").GetString());
                 Assert.Equal(
-                    "{\"path\":\"/tmp/a\"}",
+                    arguments,
                     item.GetProperty("arguments").GetString());
             },
             item =>
