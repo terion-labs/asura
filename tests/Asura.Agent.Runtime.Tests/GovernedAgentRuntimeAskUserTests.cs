@@ -23,7 +23,7 @@ public sealed partial class GovernedAgentRuntimeTests
             CancellationToken.None);
 
         Assert.True(result.IsSuccess);
-        var tools = Assert.Single(provider.Requests).Tools;
+        var tools = Assert.Single(provider.Requests).InternalTools();
         var tool = Assert.Single(
             tools,
             candidate => string.Equals(candidate.Name, IntrinsicAgentTools.AskUser, StringComparison.Ordinal));
@@ -1007,10 +1007,10 @@ public sealed partial class GovernedAgentRuntimeTests
             request =>
             {
                 Assert.Single(
-                    request.Tools,
+                    request.InternalTools(),
                     tool => string.Equals(tool.Name, IntrinsicAgentTools.AskUser, StringComparison.Ordinal));
                 Assert.Single(
-                    request.Tools,
+                    request.InternalTools(),
                     tool => string.Equals(tool.Name
 , IntrinsicAgentTools.ReportProgress, StringComparison.Ordinal));
             });

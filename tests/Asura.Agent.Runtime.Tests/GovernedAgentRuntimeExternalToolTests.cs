@@ -172,6 +172,11 @@ public sealed partial class GovernedAgentRuntimeTests
         Assert.Equal(2, json.RootElement.GetProperty("executed_steps").GetInt32());
         Assert.Equal("workspace_inspected", json.RootElement.GetProperty("results")[0].GetProperty("code").GetString());
         Assert.Equal("policy_denied", json.RootElement.GetProperty("results")[1].GetProperty("code").GetString());
+        // An external caller names tools by their internal names and reads
+        // them back the same way; only a model sees the provider-facing ones.
+        Assert.Equal(
+            BuiltInAgentTools.WorkspaceInspect,
+            json.RootElement.GetProperty("results")[0].GetProperty("tool").GetString());
         Assert.Empty(provider.Requests);
     }
 }

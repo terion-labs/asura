@@ -27,7 +27,7 @@ public sealed partial class GovernedAgentRuntimeTests
         Assert.Equal(foreign ? 0 : 1, attachments.OpenCount);
         var toolResult = provider.Requests.Last().Messages.Single(message => message.Role == AgentMessageRole.Tool).Content;
         Assert.Contains(foreign ? "attachment_not_in_conversation" : "file content", toolResult, StringComparison.Ordinal);
-        Assert.Contains(provider.Requests.First().Tools, tool => tool.Name == "attachments.open");
+        Assert.Contains(provider.Requests.First().InternalTools(), tool => tool.Name == "attachments.open");
         Assert.Equal("notes.txt", Assert.Single(fixture.Runtime.Snapshot.Messages.Single(message => message.Role == AgentChatMessageRole.User).Files!));
     }
 

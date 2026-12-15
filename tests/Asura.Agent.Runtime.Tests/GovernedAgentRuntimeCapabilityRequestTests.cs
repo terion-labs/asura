@@ -24,7 +24,7 @@ public sealed partial class GovernedAgentRuntimeTests
 
         var request = Assert.Single(provider.Requests);
         var intrinsic = Assert.Single(
-            request.Tools,
+            request.InternalTools(),
             tool => string.Equals(tool.Name, IntrinsicAgentTools.RequestCapability, StringComparison.Ordinal));
         var schema = intrinsic.InputSchema;
         Assert.Equal("object", schema.GetProperty("type").GetString());
@@ -45,7 +45,7 @@ public sealed partial class GovernedAgentRuntimeTests
                 .EnumerateArray()
                 .Select(item => item.GetString()), StringComparer.Ordinal);
         Assert.Contains(
-            request.Tools,
+            request.InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.TerminalSendText, StringComparison.Ordinal));
         Assert.DoesNotContain(
             AgentCapabilityProtocol.ProcessControl,
@@ -64,7 +64,7 @@ public sealed partial class GovernedAgentRuntimeTests
             CancellationToken.None)).IsSuccess);
 
         Assert.DoesNotContain(
-            Assert.Single(provider.Requests).Tools,
+            Assert.Single(provider.Requests).InternalTools(),
             tool => string.Equals(tool.Name, IntrinsicAgentTools.RequestCapability, StringComparison.Ordinal));
     }
 
@@ -203,7 +203,7 @@ public sealed partial class GovernedAgentRuntimeTests
             """{"ok":true,"capability":"run_commands","permission":"ask","scope":"run","action_approval_required":true}""",
             receipt.Value.Content);
         Assert.DoesNotContain(
-            provider.Requests.ToArray()[1].Tools,
+            provider.Requests.ToArray()[1].InternalTools(),
             tool => string.Equals(tool.Name, IntrinsicAgentTools.RequestCapability, StringComparison.Ordinal));
 
         provider.ReleaseBlockedCall.TrySetResult();
@@ -523,7 +523,7 @@ public sealed partial class GovernedAgentRuntimeTests
             fixture.Prompt("Second turn."),
             CancellationToken.None)).IsSuccess);
         Assert.Contains(
-            provider.Requests.ToArray()[2].Tools,
+            provider.Requests.ToArray()[2].InternalTools(),
             tool => string.Equals(tool.Name, IntrinsicAgentTools.RequestCapability, StringComparison.Ordinal));
         Assert.Equal(
             AgentPermission.Ask,
@@ -562,7 +562,7 @@ public sealed partial class GovernedAgentRuntimeTests
             CancellationToken.None)).IsAccepted);
         Assert.True((await afterClear.WaitAsync(TimeSpan.FromSeconds(5))).IsSuccess);
         Assert.Contains(
-            provider.Requests.ToArray()[3].Tools,
+            provider.Requests.ToArray()[3].InternalTools(),
             tool => string.Equals(tool.Name, IntrinsicAgentTools.RequestCapability, StringComparison.Ordinal));
     }
 
@@ -578,7 +578,7 @@ public sealed partial class GovernedAgentRuntimeTests
             fixture.Prompt("Bind the run."),
             CancellationToken.None)).IsSuccess);
         Assert.Contains(
-            provider.Requests.ToArray()[0].Tools,
+            provider.Requests.ToArray()[0].InternalTools(),
             tool => string.Equals(tool.Name, IntrinsicAgentTools.RequestCapability, StringComparison.Ordinal));
         Assert.True((await fixture.Runtime.EnableYoloAsync(
             TimeSpan.FromMinutes(1),
@@ -587,12 +587,12 @@ public sealed partial class GovernedAgentRuntimeTests
         Assert.True((await fixture.Runtime.SendAsync(
             fixture.Prompt("YOLO turn."),
             CancellationToken.None)).IsSuccess);
-        var initialSchema = provider.Requests.ToArray()[0].Tools
+        var initialSchema = provider.Requests.ToArray()[0].InternalTools()
             .Single(tool => string.Equals(tool.Name, IntrinsicAgentTools.RequestCapability, StringComparison.Ordinal))
             .InputSchema.GetRawText();
         Assert.Equal(
             initialSchema,
-            provider.Requests.ToArray()[1].Tools
+            provider.Requests.ToArray()[1].InternalTools()
                 .Single(tool => string.Equals(tool.Name, IntrinsicAgentTools.RequestCapability, StringComparison.Ordinal))
                 .InputSchema.GetRawText());
         Assert.True((await fixture.Runtime.DisableYoloAsync(
@@ -602,11 +602,11 @@ public sealed partial class GovernedAgentRuntimeTests
             fixture.Prompt("Restored turn."),
             CancellationToken.None)).IsSuccess);
         Assert.Contains(
-            provider.Requests.ToArray()[2].Tools,
+            provider.Requests.ToArray()[2].InternalTools(),
             tool => string.Equals(tool.Name, IntrinsicAgentTools.RequestCapability, StringComparison.Ordinal));
         Assert.Equal(
             initialSchema,
-            provider.Requests.ToArray()[2].Tools
+            provider.Requests.ToArray()[2].InternalTools()
                 .Single(tool => string.Equals(tool.Name, IntrinsicAgentTools.RequestCapability, StringComparison.Ordinal))
                 .InputSchema.GetRawText());
     }

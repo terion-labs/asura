@@ -59,7 +59,7 @@ public sealed partial class GovernedAgentRuntimeTests
             ],
             [.. logs.SupportedOperations]);
 
-        var operations = fixture.Provider.Requests.First().Tools
+        var operations = fixture.Provider.Requests.First().InternalTools()
             .Select(tool => tool.Name)
             .ToHashSet(StringComparer.Ordinal);
         Assert.All(
@@ -110,7 +110,7 @@ public sealed partial class GovernedAgentRuntimeTests
         var firstRequest = fixture.Provider.Requests.First();
         Assert.Equal(
             expected,
-            firstRequest.Tools.Any(
+            firstRequest.InternalTools().Any(
                 tool => string.Equals(tool.Name, BuiltInAgentTools.TerminalPaste, StringComparison.Ordinal)));
         var context = Assert.Single(fixture.Runtime.Snapshot.ContextItems);
         Assert.Equal(
@@ -222,17 +222,17 @@ public sealed partial class GovernedAgentRuntimeTests
             ],
             fixture.Runtime.Snapshot.ContextItems.Select(item => item.PanelId));
         var continuation = fixture.Provider.Requests.ToArray()[1];
-        var refreshedPanelSchema = continuation.Tools
+        var refreshedPanelSchema = continuation.InternalTools()
             .Single(tool => string.Equals(tool.Name, BuiltInAgentTools.TerminalReadScreen, StringComparison.Ordinal))
             .InputSchema
             .GetProperty("properties")
             .GetProperty("panel_id");
         Assert.False(refreshedPanelSchema.TryGetProperty("enum", out _));
         Assert.Equal(
-            fixture.Provider.Requests.ToArray()[0].Tools
+            fixture.Provider.Requests.ToArray()[0].InternalTools()
                 .Single(tool => string.Equals(tool.Name, BuiltInAgentTools.TerminalReadScreen, StringComparison.Ordinal))
                 .InputSchema.GetRawText(),
-            continuation.Tools
+            continuation.InternalTools()
                 .Single(tool => string.Equals(tool.Name, BuiltInAgentTools.TerminalReadScreen, StringComparison.Ordinal))
                 .InputSchema.GetRawText());
         Assert.Equal(

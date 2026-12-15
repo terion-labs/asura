@@ -597,9 +597,9 @@ public sealed class GovernedAgentRuntimeBrowserTests
         Assert.True(result.IsSuccess);
         var firstRequest = fixture.Provider.Requests.ToArray()[0];
         Assert.Contains(
-            firstRequest.Tools,
+            firstRequest.InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.TerminalReadScreen, StringComparison.Ordinal));
-        var browserTools = firstRequest.Tools
+        var browserTools = firstRequest.InternalTools()
             .Where(tool => tool.Name.StartsWith("browser.", StringComparison.Ordinal))
             .ToArray();
         Assert.Equal(scope == BrowserScope.Workspace ? 15 : 12, browserTools.Length);
@@ -655,7 +655,7 @@ public sealed class GovernedAgentRuntimeBrowserTests
         Assert.True(result.IsSuccess);
         var request = Assert.Single(fixture.Provider.Requests);
         Assert.DoesNotContain(
-            request.Tools,
+            request.InternalTools(),
             tool => tool.Name.StartsWith("browser.", StringComparison.Ordinal));
         var item = Assert.Single(fixture.Runtime.Snapshot.ContextItems);
         Assert.Equal(PanelKind.Browser, item.Kind);

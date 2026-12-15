@@ -89,6 +89,7 @@ public sealed class LibraryFlavorEvidenceTests
             AgentDesktopAccessState.Unavailable,
             await stack.Host.GetAgentDesktopAccessAsync(CancellationToken.None));
         Assert.Empty(provider.AdvertisedDesktopTools());
+        Assert.Empty(provider.ProviderFacingDesktopTools());
         Assert.False(turn.Result.IsSuccess);
         Assert.Equal("invalid_provider_stream", turn.Result.Code);
         Assert.DoesNotContain(stack.Engine.Calls, call => call.Kind != EngineCallKind.Release);

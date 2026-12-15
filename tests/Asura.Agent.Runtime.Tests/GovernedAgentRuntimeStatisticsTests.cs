@@ -44,12 +44,12 @@ public sealed partial class GovernedAgentRuntimeProcessTests
 
         var initial = fixture.Provider.Requests.ToArray()[0];
         var tool = Assert.Single(
-            initial.Tools,
+            initial.InternalTools(),
             candidate => string.Equals(candidate.Name, BuiltInAgentTools.StatisticsRead, StringComparison.Ordinal));
         Assert.Empty(tool.InputSchema.GetProperty("properties").EnumerateObject());
         Assert.DoesNotContain("panel_id", tool.InputSchema.GetRawText());
         Assert.DoesNotContain(
-            initial.Tools,
+            initial.InternalTools(),
             candidate => string.Equals(candidate.Name, BuiltInAgentTools.ProcessesList, StringComparison.Ordinal));
         var system = Assert.Single(
             initial.Messages,
@@ -186,7 +186,7 @@ public sealed partial class GovernedAgentRuntimeProcessTests
         Assert.Equal(
             "invalid_tool_arguments",
             ToolResultFromLastRequest(omitted.Provider).StableCode);
-        var schema = omitted.Provider.Requests.ToArray()[0].Tools
+        var schema = omitted.Provider.Requests.ToArray()[0].InternalTools()
             .Single(tool => string.Equals(tool.Name, BuiltInAgentTools.StatisticsRead, StringComparison.Ordinal))
             .InputSchema;
         Assert.Equal(
