@@ -71,6 +71,36 @@ public sealed class AgentProviderReplayStateToolCallTests
     }
 
     [Fact]
+    public void Arguments_a_provider_formatted_keep_their_formatting_when_only_the_name_changes()
+    {
+        // A Responses model may write its arguments over several lines, and
+        // the adapter replays that text as it was. Respelling the tool name
+        // must not reflow it.
+        const string Formatted = "{\r\n\t\"path\": \"/tmp/a\"\r\n}";
+        var state = OpenAi(
+        [
+            new AgentProviderReplayItem(
+                0,
+                AgentProviderReplayItemKind.OpenAiFunctionCall,
+                JsonSerializer.Serialize(new Dictionary<string, string>(StringComparer.Ordinal)
+                {
+                    ["type"] = "function_call",
+                    ["call_id"] = "call-1",
+                    ["name"] = "files_read",
+                    ["arguments"] = Formatted,
+                }),
+                toolIndex: 0),
+        ]);
+
+        var (_, arguments) = Assert.Single(state.ReadToolCalls())!.Value;
+        var mapped = Assert.IsType<AgentProviderReplayState>(
+            state.WithToolCalls([(AgentToolDefinition.GetProviderName("files.read"), arguments)]));
+
+        using var payload = JsonDocument.Parse(Assert.Single(mapped.Items).PayloadJson);
+        Assert.Equal(Formatted, payload.RootElement.GetProperty("arguments").GetString());
+    }
+
+    [Fact]
     public void A_call_with_no_entry_or_unreadable_arguments_is_left_as_it_was()
     {
         var state = OpenAi(
