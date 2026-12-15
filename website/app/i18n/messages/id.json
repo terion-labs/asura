@@ -24,7 +24,7 @@
     "download": "Unduh"
   },
   "footer": {
-    "tagline": "Ruang kerja desktop native untuk terminal, server, dan alat pengembang.",
+    "tagline": "Ruang kerja desktop native untuk terminal, server, dan alat pengembang — dengan AI Anda sendiri.",
     "useCasesHeading": "Kasus Penggunaan",
     "productHeading": "Produk",
     "projectHeading": "Proyek",
@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Semua unduhan",
     "titleEmbedded": "Unduh Asura",
-    "lede": "Gratis dan sumber terbuka (AGPL-3.0-only). Alfa awal untuk macOS dan Linux. Windows segera hadir.",
+    "lede": "Gratis dan sumber terbuka (AGPL-3.0-only) — bawa AI Anda sendiri tanpa markup token. Alfa awal untuk macOS dan Linux. Windows segera hadir.",
     "macosSubtitle": "Apple silicon · macOS 13 atau lebih baru",
     "downloadZip": "Unduh .zip",
     "macosNote": "Ditandatangani dan dinotariskan. Pembaruan langsung di aplikasi.",
@@ -229,11 +229,11 @@
     }
   },
   "home": {
-    "metaTitle": "Terminal, server, dan alat dev dalam satu aplikasi native",
-    "metaDescription": "Ruang kerja desktop native yang cepat menggabungkan terminal Ghostty, browser yang dirutekan lewat SSH, kelangsungan tmux/Screen otomatis, klien SQL dan Redis, Docker, Kubernetes, VPN per ruang kerja, serta Agen AI opsional. Tanpa perlu memasang apa pun di server Anda.",
+    "metaTitle": "Terminal, server, dan alat dev — dengan AI Anda sendiri",
+    "metaDescription": "Ruang kerja desktop native yang cepat menggabungkan terminal Ghostty, browser yang dirutekan lewat SSH, kelangsungan tmux/Screen otomatis, klien SQL dan Redis, Docker, Kubernetes, VPN per ruang kerja, serta agen bawa-AI-sendiri opsional tanpa markup token. Tanpa perlu memasang apa pun di server Anda.",
     "heroHeadline1": "Terminal, server, dan data",
-    "heroHeadline2": "dalam satu jendela native.",
-    "heroLede": "Terminal Ghostty dengan sambung ulang otomatis, browser yang dirutekan lewat SSH, klien SQL dan Redis, Docker, Kubernetes, VPN per ruang kerja, dan Agen AI opsional — dibangun secara native tanpa perlu memasang apa pun di server Anda.",
+    "heroHeadline2": "dalam satu jendela, dengan AI Anda sendiri.",
+    "heroLede": "Terminal Ghostty dengan sambung ulang otomatis, browser yang dirutekan lewat SSH, klien SQL dan Redis, Docker, Kubernetes, VPN per ruang kerja, dan agen opsional yang ditenagai AI Anda sendiri — dibangun secara native, tanpa markup token dan tanpa perlu memasang apa pun di server Anda.",
     "seeAllPanels": "Lihat semua 10 panel",
     "availOpenSource": "Sumber terbuka (AGPL-3.0)",
     "availEarlyAlpha": "Alfa awal",
@@ -261,7 +261,7 @@
         "text": "Jalankan satu ruang kerja di WireGuard dan ruang kerja lain di Tailscale atau Cisco AnyConnect secara bersamaan — tanpa menyentuh tabel perutean laptop Anda. Anda juga dapat menjalankan ruang kerja di dalam VM Linux persisten miliknya sendiri."
       }
     ],
-    "engineeringStrip": "Dibangun secara native dengan **.NET 10**, **Avalonia**, **libghostty-vt**, dan **Chromium** — tanpa Electron, tanpa sidecar Node.js, tanpa telemetri, [penyimpanan lokal terenkripsi](security), **AGPL-3.0-only**.",
+    "engineeringStrip": "Dibangun secara native dengan **.NET 10**, **Avalonia**, **libghostty-vt**, dan **Chromium** — tanpa Electron, tanpa sidecar Node.js, tanpa telemetri, tanpa penagihan AI bawaan, [penyimpanan lokal terenkripsi](security), **AGPL-3.0-only**.",
     "panelsTitle": "Sepuluh alat native. Satu pemilih host.",
     "panelsLede": "Susun, bagi, dan simpan tata letak mana pun sebagai layar yang bisa dibuka kembali dalam satu klik. Arahkan panel mana pun ke mesin lokal Anda atau server SSH.",
     "panelsMore": "Dukungan teknologi & platform lengkap",
@@ -312,7 +312,7 @@
     },
     "agentTitle": "Agen di dalam alat Anda.",
     "agentEmphasis": "Tak pernah bertindak di belakang Anda.",
-    "agentLede": "Berbeda dengan sidebar editor yang hanya melihat file lokal, agen dalam proses milik Asura bekerja di dalam terminal, browser yang dirutekan SSH, database, dan klaster yang sudah Anda buka — di bawah gerbang izin yang ketat.",
+    "agentLede": "Berbeda dengan sidebar editor yang hanya melihat file lokal — atau alat yang mengunci Anda pada penagihan token mereka sendiri — agen dalam proses milik Asura berjalan dengan AI Anda sendiri di dalam terminal, browser yang dirutekan SSH, database, dan klaster yang sudah Anda buka, di bawah gerbang izin yang ketat.",
     "agentShotAlt": "Panel Kubernetes Asura di samping Agen AI yang mengusulkan penskalaan deployment dari 2 ke 3 replika dengan tombol Tolak dan Setujui Sekali",
     "agentShotCaption": "Kartu persetujuan nyata di mode Tanya: target dan diff yang tepat menunggu klik Anda, sementara rahasia tetap tersembunyi dari model secara default.",
     "agentRows": [
@@ -325,8 +325,8 @@
         "body": "Perintah, pengeditan file, penulisan SQL, dan perubahan Kubernetes menunggu persetujuan Anda di mode Tanya. Tindakan Kubernetes dan desktop dimulai dalam keadaan Nonaktif. Tekan tombol apa pun di terminal untuk langsung mengambil alih kendali input."
       },
       {
-        "title": "Kunci Anda, model Anda, atau nonaktifkan",
-        "body": "Agen memakai handle sesi untuk bekerja dengan koneksi tersimpan Anda. Gunakan Anthropic, OpenAI, Ollama, OpenRouter, atau GitHub Copilot, hubungkan agen eksternal lewat MCP localhost, atau biarkan AI tetap nonaktif."
+        "title": "Bawa AI Anda sendiri — jangan pernah beli token dari kami",
+        "body": "Gunakan kunci API, langganan, atau model Ollama lokal Anda secara langsung — Asura tidak pernah menjual kembali token atau berada di tengah. Hubungkan Anthropic, OpenAI, OpenRouter, GitHub Copilot, atau agen eksternal lewat MCP localhost, atau biarkan AI tetap nonaktif."
       }
     ],
     "agentMore": "Cara kerja izin, rahasia, dan MCP",
@@ -365,8 +365,8 @@
         "a": "Anda tidak perlu menyusun ulang lingkungan setiap kali terhubung ke server atau berpindah klien. Satu koneksi SSH melayani terminal, browser privat, klien database, file, dan pemantau proses secara bersamaan; layar tersimpan membuka kembali seluruh rangkaian dalam satu klik; dan VPN per ruang kerja menjaga jaringan serta cookie klien tetap terpisah sepenuhnya."
       },
       {
-        "q": "Bisakah saya menggunakan Asura tanpa AI?",
-        "a": "Ya. Setiap panel — terminal, browser yang dirutekan SSH, 11 mesin database, Redis, Docker, Kubernetes, Git, file, pemantauan, kelangsungan sesi, dan VPN per ruang kerja — bekerja penuh tanpa penyedia AI apa pun dikonfigurasi."
+        "q": "Apakah saya harus membeli token AI dari Asura — atau memakai AI sama sekali?",
+        "a": "Tidak untuk keduanya. Asura tidak pernah menjual token atau memaksakan langganan AI: bawa langsung kunci API Anda sendiri, GitHub Copilot, atau model Ollama lokal, atau biarkan AI tidak dikonfigurasi sama sekali. Setiap panel — terminal, browser yang dirutekan SSH, 11 mesin database, Redis, Docker, Kubernetes, Git, file, pemantauan, kelangsungan sesi, dan VPN per ruang kerja — bekerja penuh tanpa AI."
       },
       {
         "q": "Platform apa saja yang didukung saat ini?",
@@ -545,9 +545,9 @@
   "ai": {
     "metaTitle": "Agen AI, izin, dan privasi",
     "metaDescription": "Pelajari cara Agen AI dalam proses opsional milik Asura bekerja di terminal, browser yang dirutekan SSH, database, dan klaster Kubernetes Anda dengan persetujuan eksplisit, ambil alih papan ketik instan, dan brankas kredensial.",
-    "heroHeadline": "AI di alat Anda,",
-    "heroEmphasis": "sesuai kendali Anda.",
-    "heroLede": "Izinkan agen opsional membantu di terminal, browser, database, dan klaster Anda. Pilih penyedia sendiri atau jalankan model lokal dengan Ollama.",
+    "heroHeadline": "AI Anda sendiri,",
+    "heroEmphasis": "di dalam alat Anda.",
+    "heroLede": "Bawa kunci API Anda sendiri, paket penyedia yang sudah ada, atau model Ollama lokal — Asura tidak pernah menjual token atau memaksakan proksi terkelola. Izinkan agen opsional bekerja di terminal, browser, database, dan klaster Anda.",
     "heroCta": "Bandingkan izin",
     "topicsAria": "Topik AI",
     "topics": {
@@ -602,11 +602,11 @@
       }
     ],
     "dataTitle": "Ke mana data Anda pergi?",
-    "dataLede": "Anda memilih model atau alat eksternal mana yang melihat konteks ruang kerja. Asura tidak memiliki proksi AI terkelola dan tidak mengirim telemetri penggunaan.",
+    "dataLede": "Anda membayar penyedia model secara langsung — atau jalankan secara lokal gratis dengan Ollama. Asura tidak memiliki proksi AI terkelola, tanpa markup token, dan tidak mengirim telemetri penggunaan.",
     "dataLocalTitle": "Tetap di komputer Anda",
     "dataLocalBody": "Agen berjalan di dalam aplikasi desktop. Asura menyimpan kredensial tersimpan di [brankas kredensial Anda](credentials). Rahasia yang tercetak di terminal tetap dapat muncul pada output yang Anda bagikan ke model.",
-    "dataModelTitle": "Hanya dikirim ke model pilihan Anda",
-    "dataModelBody": "Pesan, output terminal terpilih, dan konten halaman yang diperiksa dikirim langsung dari mesin Anda ke penyedia yang dikonfigurasi — atau tetap 100% lokal dengan Ollama.",
+    "dataModelTitle": "Langsung ke model Anda sendiri — tanpa perantara",
+    "dataModelBody": "Bawa kunci atau model lokal Anda sendiri. Pesan, output terminal terpilih, dan konten halaman yang diperiksa dikirim langsung dari mesin Anda ke penyedia yang dikonfigurasi — tidak pernah melewati proksi atau lapisan penagihan token Asura — atau tetap 100% lokal dengan Ollama.",
     "dataSupportedNow": "**Didukung sekarang:** {providers}.",
     "dataComingSoon": "Segera hadir: {providersComingSoon}.",
     "dataMcpTitle": "Agen eksternal lewat MCP localhost",
@@ -991,13 +991,13 @@
     "ai-agent": {
       "label": "Operasi AI yang Aman",
       "audience": "Tim yang Memakai AI di Sistem Nyata",
-      "summary": "Jalankan Agen AI dalam proses di dalam terminal, browser yang dirutekan SSH, database, dan klaster Anda — dengan persetujuan mode Tanya, ambil alih papan ketik instan, dan brankas kredensial.",
+      "summary": "Bawa Agen AI Anda sendiri di dalam terminal, browser yang dirutekan SSH, database, dan klaster Anda — tanpa markup token, dengan persetujuan mode Tanya, ambil alih papan ketik instan, dan brankas kredensial.",
       "pageTitle": "Asura untuk alur kerja server dan dev berbantuan AI yang aman",
-      "description": "Agen AI dalam proses opsional yang beroperasi di terminal SSH nyata, browser privat, database, dan klaster Kubernetes — dengan prompt persetujuan eksplisit, ambil alih papan ketik instan, kredensial di brankas, dan MCP localhost.",
+      "description": "Agen dalam proses bawa-AI-sendiri opsional tanpa markup token yang beroperasi di terminal SSH nyata, browser privat, database, dan klaster Kubernetes — dengan prompt persetujuan eksplisit, ambil alih papan ketik instan, kredensial di brankas, dan MCP localhost.",
       "hero": {
         "headline": "Agen yang selalu",
         "emphasis": "bisa Anda hentikan.",
-        "lede": "Selidiki deployment yang gagal dengan AI di ruang kerja yang sama. Tinjau perubahan yang diusulkan di mode Tanya dan ambil alih terminal cukup dengan satu tombol.",
+        "lede": "Selidiki deployment yang gagal dengan AI Anda sendiri — kunci API, Copilot, atau Ollama lokal, tanpa markup token dari kami. Tinjau perubahan yang diusulkan di mode Tanya dan ambil alih terminal cukup dengan satu tombol.",
         "alt": "Agen AI Asura menunggu persetujuan untuk membuka fleet.example.dev di browser tertanam di samping terminal SSH"
       },
       "comparisons": [
@@ -1010,8 +1010,8 @@
           "after": "Tindakan yang mengubah status menunggu klik Anda di mode Tanya, agen memakai handle sesi, dan mengetik langsung mengambil alih terminal seketika."
         },
         {
-          "before": "Membayar langganan AI terkunci lainnya atau mengirim log sensitif lewat proksi cloud pihak ketiga.",
-          "after": "Bawa kunci API Anda sendiri, jalankan 100% lokal dengan Ollama, atau hubungkan Claude Code maupun Codex lewat server MCP localhost opsional."
+          "before": "Dipaksa membeli token AI bermarkup atau langganan terkunci lainnya lewat proksi cloud pihak ketiga.",
+          "after": "Bawa kunci API atau paket Anda yang sudah ada, jalankan 100% lokal dengan Ollama, atau hubungkan Claude Code maupun Codex lewat MCP localhost — kami tidak pernah menjual kembali token."
         }
       ],
       "examples": {
@@ -1039,8 +1039,8 @@
         },
         "models": {
           "label": "Model & MCP",
-          "title": "Gunakan model Anda sendiri — atau hubungkan Claude Code dan Codex lewat MCP localhost",
-          "scenario": "Pakai kunci penyedia Anda yang ada, jalankan model open-weight lokal lewat Ollama, atau aktifkan server MCP localhost opsional Asura agar agen coding eksternal dapat mengoperasikan panel Anda di bawah persetujuan ruang kerja yang sama persis.",
+          "title": "Bawa AI Anda sendiri — tanpa markup token, atau hubungkan Claude Code dan Codex lewat MCP",
+          "scenario": "Asura tidak pernah memaksa Anda membeli token dari kami. Sambungkan kunci atau langganan penyedia Anda yang sudah ada, jalankan model open-weight lokal lewat Ollama, atau aktifkan server MCP localhost opsional Asura agar agen coding eksternal dapat mengoperasikan panel Anda di bawah persetujuan ruang kerja yang sama persis.",
           "points": [
             "Penyedia yang didukung: {providers}.",
             "Server MCP localhost nonaktif secara default; saat aktif, agen eksternal mewarisi izin, persetujuan, dan jejak audit Asura.",
@@ -1051,8 +1051,8 @@
       },
       "faqs": [
         {
-          "q": "Apakah Asura mengirim data saya ke server Terion Labs?",
-          "a": "Tidak. Asura tidak memiliki proksi AI terkelola dan tidak ada telemetri. Pesan dan konteks bersama hanya dikirim dari komputer Anda ke penyedia model pilihan Anda — atau tidak pernah meninggalkan mesin Anda saat memakai Ollama."
+          "q": "Apakah Asura menjual token AI atau merutekan data saya lewat server Terion Labs?",
+          "a": "Tidak. Asura tidak memiliki penagihan token, tidak memiliki proksi AI terkelola, dan tidak ada telemetri. Bawa kunci API, langganan, atau model Ollama lokal Anda sendiri — pesan dan konteks bersama dikirim langsung dari komputer Anda ke penyedia pilihan Anda, atau tidak pernah meninggalkan mesin Anda saat memakai Ollama."
         },
         {
           "q": "Bisakah agen membaca kunci SSH atau kata sandi database saya?",

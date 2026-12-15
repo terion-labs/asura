@@ -24,7 +24,7 @@
     "download": "Scarica"
   },
   "footer": {
-    "tagline": "Area di lavoro desktop nativa per terminali, server e strumenti di sviluppo.",
+    "tagline": "Area di lavoro desktop nativa per terminali, server e strumenti di sviluppo — con la tua IA.",
     "useCasesHeading": "Casi d’uso",
     "productHeading": "Prodotto",
     "projectHeading": "Progetto",
@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Tutti i download",
     "titleEmbedded": "Scarica Asura",
-    "lede": "Gratuito e open source (AGPL-3.0-only). Prima alpha per macOS e Linux. Windows è in arrivo.",
+    "lede": "Gratuito e open source (AGPL-3.0-only) — porta la tua IA senza ricarico sui token. Prima alpha per macOS e Linux. Windows è in arrivo.",
     "macosSubtitle": "Apple silicon · macOS 13 o successivo",
     "downloadZip": "Scarica .zip",
     "macosNote": "Firmato e notarizzato. Si aggiorna direttamente nell’app.",
@@ -229,11 +229,11 @@
     }
   },
   "home": {
-    "metaTitle": "Terminali, server e strumenti dev in una sola app nativa",
-    "metaDescription": "Un’area di lavoro desktop nativa e veloce che unisce terminali Ghostty, browser instradato via SSH, continuità automatica tmux/Screen, client SQL e Redis, Docker, Kubernetes, VPN per area di lavoro e un Agente IA opzionale. Nulla da installare sui server.",
+    "metaTitle": "Terminali, server e strumenti dev — con la tua IA",
+    "metaDescription": "Un’area di lavoro desktop nativa e veloce che unisce terminali Ghostty, browser instradato via SSH, continuità automatica tmux/Screen, client SQL e Redis, Docker, Kubernetes, VPN per area di lavoro e un agente opzionale con la tua IA senza ricarico sui token. Nulla da installare sui server.",
     "heroHeadline1": "Terminali, server e dati",
-    "heroHeadline2": "in un’unica finestra nativa.",
-    "heroLede": "Terminali Ghostty con riconnessione automatica, browser instradato via SSH, client SQL e Redis, Docker, Kubernetes, VPN per area di lavoro e Agente IA opzionale — realizzati nativamente senza installare nulla sui tuoi server.",
+    "heroHeadline2": "in un’unica finestra, con la tua IA.",
+    "heroLede": "Terminali Ghostty con riconnessione automatica, browser instradato via SSH, client SQL e Redis, Docker, Kubernetes, VPN per area di lavoro e un agente opzionale alimentato dalla tua IA — realizzato nativamente, senza ricarico sui token e senza installare nulla sui tuoi server.",
     "seeAllPanels": "Scopri tutti i 10 pannelli",
     "availOpenSource": "Open source (AGPL-3.0)",
     "availEarlyAlpha": "Prima alpha",
@@ -261,7 +261,7 @@
         "text": "Metti un’area di lavoro su WireGuard e un’altra su Tailscale o Cisco AnyConnect nello stesso momento — senza toccare la tabella di routing del tuo portatile. Puoi anche eseguire un’area di lavoro nella propria VM Linux persistente."
       }
     ],
-    "engineeringStrip": "Realizzato nativamente con **.NET 10**, **Avalonia**, **libghostty-vt** e **Chromium** — niente Electron, niente sidecar Node.js, nessuna telemetria, [archiviazione locale cifrata](security), **AGPL-3.0-only**.",
+    "engineeringStrip": "Realizzato nativamente con **.NET 10**, **Avalonia**, **libghostty-vt** e **Chromium** — niente Electron, niente sidecar Node.js, nessuna telemetria, nessuna fatturazione IA integrata, [archiviazione locale cifrata](security), **AGPL-3.0-only**.",
     "panelsTitle": "Dieci strumenti nativi. Un solo selettore host.",
     "panelsLede": "Aggancia, dividi e salva qualsiasi layout come schermata da riaprire con un clic. Punta ogni pannello alla tua macchina locale o a un server SSH.",
     "panelsMore": "Stack completo e piattaforme supportate",
@@ -312,7 +312,7 @@
     },
     "agentTitle": "Un agente dentro i tuoi strumenti.",
     "agentEmphasis": "Mai alle tue spalle.",
-    "agentLede": "A differenza delle barre laterali degli editor che vedono solo file locali, l’agente integrato di Asura lavora nei terminali, nei browser instradati via SSH, nei database e nei cluster che hai già aperti — dietro rigorosi controlli di autorizzazione.",
+    "agentLede": "A differenza delle barre laterali degli editor che vedono solo file locali — o degli strumenti che ti vincolano alla loro fatturazione dei token — l’agente integrato di Asura funziona con la tua IA nei terminali, nei browser instradati via SSH, nei database e nei cluster che hai già aperti, dietro rigorosi controlli di autorizzazione.",
     "agentShotAlt": "Pannello Kubernetes di Asura accanto all’Agente IA che propone di scalare un deployment da 2 a 3 repliche con i pulsanti Nega e Approva una volta",
     "agentShotCaption": "Scheda di approvazione reale in modalità Chiedi: obiettivo esatto e diff attendono il tuo clic, e i segreti restano nascosti al modello per impostazione predefinita.",
     "agentRows": [
@@ -325,8 +325,8 @@
         "body": "Comandi, modifiche ai file, scritture SQL e interventi su Kubernetes attendono la tua approvazione in modalità Chiedi. Le azioni Kubernetes e desktop partono disattivate. Premi qualsiasi tasto in un terminale per riprendere subito il controllo."
       },
       {
-        "title": "Le tue chiavi, il tuo modello o nulla",
-        "body": "L’agente utilizza handle di sessione per lavorare con le connessioni salvate. Usa Anthropic, OpenAI, Ollama, OpenRouter o GitHub Copilot, collega agenti esterni tramite MCP su localhost o lascia l’IA disattivata."
+        "title": "Porta la tua IA — non comprare mai token da noi",
+        "body": "Usa direttamente le tue chiavi API, i tuoi abbonamenti o modelli Ollama locali — Asura non rivende mai token e non si mette mai in mezzo. Collega Anthropic, OpenAI, OpenRouter, GitHub Copilot o agenti esterni tramite MCP su localhost, oppure lascia l’IA disattivata."
       }
     ],
     "agentMore": "Come funzionano permessi, segreti e MCP",
@@ -365,8 +365,8 @@
         "a": "Non devi ricostruire il tuo ambiente ogni volta che ti colleghi a un server o cambi cliente. Una sola connessione SSH alimenta terminale, browser privato, client database, file e monitor processi; le schermate salvate riaprono tutto con un clic; e le VPN per area di lavoro tengono completamente separati reti e cookie dei clienti."
       },
       {
-        "q": "Posso usare Asura senza IA?",
-        "a": "Sì. Ogni pannello — terminali, browser instradato via SSH, 11 motori database, Redis, Docker, Kubernetes, Git, file, monitoraggio, continuità di sessione e VPN per area di lavoro — funziona integralmente senza configurare alcun provider IA."
+        "q": "Devo acquistare token IA da Asura — o usare l’IA per forza?",
+        "a": "No a entrambe le domande. Asura non vende mai token e non impone alcun abbonamento IA: porta direttamente le tue chiavi API, GitHub Copilot o modelli Ollama locali, oppure lascia l’IA completamente non configurata. Ogni pannello — terminali, browser instradato via SSH, 11 motori database, Redis, Docker, Kubernetes, Git, file, monitoraggio, continuità di sessione e VPN per area di lavoro — funziona integralmente senza IA."
       },
       {
         "q": "Quali piattaforme sono supportate al momento?",
@@ -545,9 +545,9 @@
   "ai": {
     "metaTitle": "Agente IA, permessi e privacy",
     "metaDescription": "Scopri come l’Agente IA integrato e opzionale di Asura opera nei tuoi terminali, browser instradato via SSH, database e cluster Kubernetes con approvazioni esplicite, ripresa immediata da tastiera e vault delle credenziali.",
-    "heroHeadline": "L’IA nei tuoi strumenti,",
-    "heroEmphasis": "alle tue condizioni.",
-    "heroLede": "Lascia che un agente opzionale lavori nei tuoi terminali, browser, database e cluster. Scegli il tuo provider IA o esegui un modello locale con Ollama.",
+    "heroHeadline": "La tua IA,",
+    "heroEmphasis": "dentro i tuoi strumenti.",
+    "heroLede": "Porta le tue chiavi API, il piano del tuo provider esistente o modelli Ollama locali — Asura non vende mai token né impone un proxy ospitato. Lascia che un agente opzionale lavori nei tuoi terminali, browser, database e cluster.",
     "heroCta": "Confronta i permessi",
     "topicsAria": "Argomenti IA",
     "topics": {
@@ -602,11 +602,11 @@
       }
     ],
     "dataTitle": "Dove vanno i tuoi dati?",
-    "dataLede": "Scegli tu quale modello o strumento esterno può vedere il contesto dell’area di lavoro. Asura non ha proxy IA ospitati e non invia telemetria di utilizzo.",
+    "dataLede": "Paghi direttamente il tuo provider di modelli — oppure lavori gratis in locale con Ollama. Asura non ha proxy IA ospitati, nessun ricarico sui token e non invia telemetria di utilizzo.",
     "dataLocalTitle": "Resta sul tuo computer",
     "dataLocalBody": "L’agente viene eseguito nell’app desktop. Asura archivia le credenziali salvate nel [tuo vault delle credenziali](credentials). I segreti stampati nel terminale possono comunque comparire nell’output che condividi con un modello.",
-    "dataModelTitle": "Inviato solo al modello che scegli",
-    "dataModelBody": "Messaggi, output selezionato del terminale e contenuto delle pagine ispezionate vanno direttamente dalla tua macchina al provider IA configurato — oppure restano 100% locali con Ollama.",
+    "dataModelTitle": "Diretto al tuo modello — zero intermediari",
+    "dataModelBody": "Porta le tue chiavi o i tuoi modelli locali. Messaggi, output selezionato del terminale e contenuto delle pagine ispezionate vanno direttamente dalla tua macchina al provider configurato — mai attraverso un proxy di Asura né un livello di fatturazione dei token — oppure restano 100% locali con Ollama.",
     "dataSupportedNow": "**Supportati ora:** {providers}.",
     "dataComingSoon": "In arrivo: {providersComingSoon}.",
     "dataMcpTitle": "Agenti esterni tramite MCP su localhost",
@@ -991,13 +991,13 @@
     "ai-agent": {
       "label": "Operazioni IA sicure",
       "audience": "Team che usano l’IA su sistemi reali",
-      "summary": "Esegui un Agente IA integrato nei tuoi terminali, browser instradati via SSH, database e cluster — con approvazioni in modalità Chiedi, ripresa istantanea da tastiera e vault delle credenziali.",
+      "summary": "Porta il tuo Agente IA dentro i tuoi terminali, browser instradati via SSH, database e cluster — senza ricarico sui token, con approvazioni in modalità Chiedi, ripresa istantanea da tastiera e vault delle credenziali.",
       "pageTitle": "Asura per flussi server e di sviluppo sicuri con IA",
-      "description": "Un Agente IA integrato e opzionale che opera in terminali SSH reali, browser privati, database e cluster Kubernetes — con richieste di approvazione esplicite, ripresa immediata da tastiera, credenziali nel vault e MCP su localhost.",
+      "description": "Un agente integrato e opzionale con la tua IA e senza ricarico sui token che opera in terminali SSH reali, browser privati, database e cluster Kubernetes — con richieste di approvazione esplicite, ripresa immediata da tastiera, credenziali nel vault e MCP su localhost.",
       "hero": {
         "headline": "Un agente che",
         "emphasis": "puoi interrompere.",
-        "lede": "Analizza un deployment fallito con l’IA nella stessa area di lavoro. Esamina le modifiche proposte in modalità Chiedi e riprendi il terminale con un solo tasto.",
+        "lede": "Analizza un deployment fallito con la tua IA — chiavi API, Copilot o Ollama in locale, senza alcun ricarico sui token da parte nostra. Esamina le modifiche proposte in modalità Chiedi e riprendi il terminale con un solo tasto.",
         "alt": "Agente IA di Asura in attesa di approvazione per aprire fleet.example.dev nel browser integrato accanto a un terminale SSH"
       },
       "comparisons": [
@@ -1010,8 +1010,8 @@
           "after": "Le azioni che modificano lo stato aspettano il tuo clic in modalità Chiedi, l’agente usa handle di sessione e digitare riprende subito il terminale."
         },
         {
-          "before": "Pagare un altro abbonamento IA vincolato o inviare log sensibili attraverso un proxy cloud di terze parti.",
-          "after": "Usa la tua chiave API, lavora 100% in locale con Ollama oppure collega Claude Code o Codex tramite il server MCP localhost opzionale."
+          "before": "Essere costretti a comprare token IA con ricarico o un altro abbonamento vincolato tramite un proxy cloud di terze parti.",
+          "after": "Porta la tua chiave API o il tuo piano esistente, lavora 100% in locale con Ollama oppure collega Claude Code o Codex via MCP su localhost — non rivendiamo mai token."
         }
       ],
       "examples": {
@@ -1039,8 +1039,8 @@
         },
         "models": {
           "label": "Modelli e MCP",
-          "title": "Porta il tuo modello — oppure collega Claude Code e Codex via MCP su localhost",
-          "scenario": "Usa le tue chiavi esistenti, esegui modelli locali open-weight con Ollama o attiva il server MCP su localhost opzionale di Asura affinché agenti esterni operino sui tuoi pannelli sotto le stesse identiche approvazioni dell’area di lavoro.",
+          "title": "Porta la tua IA — senza ricarico sui token, oppure collega Claude Code e Codex via MCP",
+          "scenario": "Asura non ti obbliga mai a comprare token da noi. Collega le tue chiavi o abbonamenti esistenti, esegui modelli locali open-weight con Ollama o attiva il server MCP su localhost opzionale di Asura affinché agenti di coding esterni operino sui tuoi pannelli sotto le stesse identiche approvazioni dell’area di lavoro.",
           "points": [
             "Provider IA supportati: {providers}.",
             "Il server MCP su localhost è disattivato di default; quando abilitato, gli agenti esterni ereditano permessi, approvazioni e log di audit di Asura.",
@@ -1051,8 +1051,8 @@
       },
       "faqs": [
         {
-          "q": "Asura invia i miei dati ai server di Terion Labs?",
-          "a": "No. Asura non ha alcun proxy IA ospitato né telemetria. Messaggi e contesto condiviso vanno solo dal tuo computer al provider IA scelto — oppure non lasciano mai la tua macchina quando usi Ollama."
+          "q": "Asura vende token IA o instrada i miei dati attraverso i server di Terion Labs?",
+          "a": "No. Asura non ha alcuna fatturazione dei token, nessun proxy IA ospitato né telemetria. Porta le tue chiavi API, i tuoi abbonamenti o modelli Ollama locali — messaggi e contesto condiviso vanno direttamente dal tuo computer al provider che scegli, oppure non lasciano mai la tua macchina con Ollama."
         },
         {
           "q": "L’agente può leggere le mie chiavi SSH o le password dei database?",

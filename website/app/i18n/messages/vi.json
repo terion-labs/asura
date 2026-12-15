@@ -24,7 +24,7 @@
     "download": "Tải xuống"
   },
   "footer": {
-    "tagline": "Không gian làm việc desktop gốc cho terminal, máy chủ và công cụ lập trình.",
+    "tagline": "Không gian làm việc desktop gốc cho terminal, máy chủ và công cụ lập trình — với AI của riêng bạn.",
     "useCasesHeading": "Trường hợp sử dụng",
     "productHeading": "Sản phẩm",
     "projectHeading": "Dự án",
@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Tất cả bản tải xuống",
     "titleEmbedded": "Tải xuống Asura",
-    "lede": "Miễn phí và mã nguồn mở (AGPL-3.0-only). Bản alpha sớm cho macOS và Linux. Windows đang được phát triển.",
+    "lede": "Miễn phí và mã nguồn mở (AGPL-3.0-only) — tự mang AI của riêng bạn, không đội giá token. Bản alpha sớm cho macOS và Linux. Windows đang được phát triển.",
     "macosSubtitle": "Apple silicon · macOS 13 trở lên",
     "downloadZip": "Tải .zip",
     "macosNote": "Đã ký và công chứng. Cập nhật ngay trong ứng dụng.",
@@ -229,11 +229,11 @@
     }
   },
   "home": {
-    "metaTitle": "Terminal, máy chủ và công cụ lập trình trong một ứng dụng gốc",
-    "metaDescription": "Không gian làm việc desktop gốc tốc độ cao kết hợp terminal Ghostty, trình duyệt định tuyến qua SSH, tự động duy trì phiên tmux/Screen, trình khách SQL và Redis, Docker, Kubernetes, VPN theo từng không gian làm việc và AI Agent tùy chọn. Không cần cài gì lên máy chủ.",
+    "metaTitle": "Terminal, máy chủ và công cụ lập trình — với AI của riêng bạn",
+    "metaDescription": "Không gian làm việc desktop gốc tốc độ cao kết hợp terminal Ghostty, trình duyệt định tuyến qua SSH, tự động duy trì phiên tmux/Screen, trình khách SQL và Redis, Docker, Kubernetes, VPN theo từng không gian làm việc và AI Agent tự mang tùy chọn, không đội giá token. Không cần cài gì lên máy chủ.",
     "heroHeadline1": "Terminal, máy chủ và dữ liệu",
-    "heroHeadline2": "trong một cửa sổ gốc.",
-    "heroLede": "Terminal Ghostty tự động kết nối lại, trình duyệt định tuyến qua SSH, trình khách SQL và Redis, Docker, Kubernetes, VPN theo từng không gian làm việc và AI Agent tùy chọn — xây dựng gốc, không cần cài gì lên máy chủ.",
+    "heroHeadline2": "trong một cửa sổ, với AI của riêng bạn.",
+    "heroLede": "Terminal Ghostty tự động kết nối lại, trình duyệt định tuyến qua SSH, trình khách SQL và Redis, Docker, Kubernetes, VPN theo từng không gian làm việc và một agent tùy chọn chạy bằng AI của riêng bạn — xây dựng gốc, không đội giá token và không cần cài gì lên máy chủ.",
     "seeAllPanels": "Xem tất cả 10 bảng",
     "availOpenSource": "Mã nguồn mở (AGPL-3.0)",
     "availEarlyAlpha": "Alpha sớm",
@@ -261,7 +261,7 @@
         "text": "Đặt một không gian làm việc trên WireGuard và không gian làm việc khác trên Tailscale hoặc Cisco AnyConnect cùng lúc — mà không chạm vào bảng định tuyến của laptop. Bạn cũng có thể chạy một không gian làm việc trong máy ảo Linux bền vững riêng."
       }
     ],
-    "engineeringStrip": "Xây dựng gốc với **.NET 10**, **Avalonia**, **libghostty-vt** và **Chromium** — không Electron, không sidecar Node.js, không telemetry, [lưu trữ cục bộ được mã hóa](security), **AGPL-3.0-only**.",
+    "engineeringStrip": "Xây dựng gốc với **.NET 10**, **Avalonia**, **libghostty-vt** và **Chromium** — không Electron, không sidecar Node.js, không telemetry, không gộp gói tính phí AI, [lưu trữ cục bộ được mã hóa](security), **AGPL-3.0-only**.",
     "panelsTitle": "Mười công cụ gốc. Một bộ chọn máy chủ.",
     "panelsLede": "Gắn, chia đôi và lưu bất kỳ bố cục nào thành một màn hình để mở lại chỉ với một cú nhấp. Trỏ bất kỳ bảng nào vào máy cục bộ hoặc máy chủ SSH.",
     "panelsMore": "Đầy đủ công nghệ & nền tảng hỗ trợ",
@@ -312,7 +312,7 @@
     },
     "agentTitle": "Một agent ngay trong công cụ của bạn.",
     "agentEmphasis": "Không bao giờ tự ý hành động.",
-    "agentLede": "Khác với thanh bên trình soạn thảo chỉ nhìn thấy tệp cục bộ, agent chạy cùng tiến trình của Asura làm việc trực tiếp trong các terminal, trình duyệt định tuyến SSH, cơ sở dữ liệu và cluster bạn đang mở — dưới các chốt phê duyệt nghiêm ngặt.",
+    "agentLede": "Khác với thanh bên trình soạn thảo chỉ nhìn thấy tệp cục bộ — hay những công cụ khóa chặt bạn vào gói tính phí token riêng của họ — agent chạy cùng tiến trình của Asura vận hành bằng AI của chính bạn ngay trong các terminal, trình duyệt định tuyến SSH, cơ sở dữ liệu và cluster bạn đang mở, dưới các chốt phê duyệt nghiêm ngặt.",
     "agentShotAlt": "Bảng Kubernetes của Asura cạnh AI Agent đang đề xuất thay đổi số replica của deployment từ 2 lên 3 kèm nút Từ chối và Phê duyệt một lần",
     "agentShotCaption": "Thẻ phê duyệt thực tế ở chế độ Hỏi: mục tiêu chính xác và diff chờ bạn nhấp chuột, còn dữ liệu bí mật mặc định được ẩn khỏi mô hình.",
     "agentRows": [
@@ -325,8 +325,8 @@
         "body": "Lệnh chạy, chỉnh sửa tệp, câu lệnh ghi SQL và thay đổi Kubernetes đều chờ bạn phê duyệt ở chế độ Hỏi. Các thao tác Kubernetes và desktop mặc định ở trạng thái Tắt. Nhấn bất kỳ phím nào trong terminal để giành lại quyền nhập ngay lập tức."
       },
       {
-        "title": "Khóa của bạn, mô hình của bạn, hoặc tắt hẳn",
-        "body": "Agent dùng handle phiên để làm việc với các kết nối đã lưu của bạn. Tự mang khóa Anthropic, OpenAI, Ollama, OpenRouter hay GitHub Copilot, kết nối agent bên ngoài qua MCP cục bộ, hoặc tắt hoàn toàn AI."
+        "title": "Tự mang AI của bạn — không bao giờ phải mua token từ chúng tôi",
+        "body": "Dùng trực tiếp khóa API, gói đăng ký sẵn có hoặc mô hình Ollama cục bộ của riêng bạn — Asura không bao giờ bán lại token hay đứng giữa làm trung gian. Kết nối Anthropic, OpenAI, OpenRouter, GitHub Copilot, hoặc các agent bên ngoài qua MCP localhost, hoặc cứ để AI tắt."
       }
     ],
     "agentMore": "Cách hoạt động của quyền, bí mật và MCP",
@@ -365,8 +365,8 @@
         "a": "Bạn không phải ghép lại toàn bộ môi trường làm việc mỗi lần kết nối máy chủ hay chuyển khách hàng. Một kết nối SSH nuôi đồng thời terminal, trình duyệt riêng, trình khách cơ sở dữ liệu, tệp và trình theo dõi tiến trình; màn hình đã lưu mở lại toàn bộ bố cục bằng một cú nhấp; và VPN theo từng không gian làm việc giữ mạng khách hàng lẫn cookie hoàn toàn tách biệt."
       },
       {
-        "q": "Tôi có thể dùng Asura mà không cần AI không?",
-        "a": "Có. Mọi bảng — terminal, trình duyệt định tuyến SSH, 11 hệ quản trị cơ sở dữ liệu, Redis, Docker, Kubernetes, Git, tệp, giám sát, duy trì phiên và VPN theo từng không gian làm việc — đều hoạt động đầy đủ mà không cần cấu hình bất kỳ nhà cung cấp AI nào."
+        "q": "Tôi có phải mua token AI từ Asura — hay bắt buộc phải dùng AI không?",
+        "a": "Không cho cả hai. Asura không bao giờ bán token hay ép mua gói AI: bạn cứ dùng trực tiếp khóa API, GitHub Copilot hay mô hình Ollama cục bộ của riêng mình, hoặc không cần cấu hình AI chút nào. Mọi bảng — terminal, trình duyệt định tuyến SSH, 11 hệ quản trị cơ sở dữ liệu, Redis, Docker, Kubernetes, Git, tệp, giám sát, duy trì phiên và VPN theo từng không gian làm việc — đều hoạt động đầy đủ mà không cần AI."
       },
       {
         "q": "Hiện tại những nền tảng nào được hỗ trợ?",
@@ -545,9 +545,9 @@
   "ai": {
     "metaTitle": "AI Agent, quyền hạn và quyền riêng tư",
     "metaDescription": "Tìm hiểu cách AI Agent chạy cùng tiến trình tùy chọn của Asura làm việc trong terminal, trình duyệt định tuyến SSH, cơ sở dữ liệu và cluster Kubernetes với phê duyệt tường minh, giành lại bàn phím tức thì và kho thông tin xác thực.",
-    "heroHeadline": "AI ngay trong công cụ,",
-    "heroEmphasis": "theo điều kiện của bạn.",
-    "heroLede": "Để một agent tùy chọn hỗ trợ trong terminal, trình duyệt, cơ sở dữ liệu và cluster của bạn. Chọn nhà cung cấp của riêng bạn hoặc chạy mô hình cục bộ với Ollama.",
+    "heroHeadline": "AI của riêng bạn,",
+    "heroEmphasis": "ngay trong công cụ của bạn.",
+    "heroLede": "Tự mang khóa API, gói nhà cung cấp sẵn có hoặc mô hình Ollama cục bộ — Asura không bao giờ bán token hay ép qua proxy lưu trữ trung gian. Để một agent tùy chọn làm việc trong terminal, trình duyệt, cơ sở dữ liệu và cluster của bạn.",
     "heroCta": "So sánh quyền hạn",
     "topicsAria": "Chủ đề AI",
     "topics": {
@@ -602,11 +602,11 @@
       }
     ],
     "dataTitle": "Dữ liệu của bạn đi đâu?",
-    "dataLede": "Bạn quyết định mô hình hay công cụ bên ngoài nào được thấy ngữ cảnh không gian làm việc. Asura không có proxy AI lưu trữ trung gian và không gửi telemetry sử dụng.",
+    "dataLede": "Bạn trả trực tiếp cho nhà cung cấp mô hình của mình — hoặc chạy cục bộ miễn phí với Ollama. Asura không có proxy AI lưu trữ trung gian, không đội giá token và không gửi telemetry sử dụng.",
     "dataLocalTitle": "Ở lại trên máy tính của bạn",
     "dataLocalBody": "Agent chạy ngay trong ứng dụng desktop. Asura lưu thông tin xác thực đã lưu trong [kho thông tin xác thực của bạn](credentials). Bí mật in ra trên terminal vẫn có thể xuất hiện trong đầu ra bạn chia sẻ với mô hình.",
-    "dataModelTitle": "Chỉ gửi tới mô hình bạn chọn",
-    "dataModelBody": "Tin nhắn, đầu ra terminal được chọn và nội dung trang đã kiểm tra đi thẳng từ máy bạn tới nhà cung cấp đã cấu hình — hoặc giữ 100% cục bộ với Ollama.",
+    "dataModelTitle": "Đi thẳng tới mô hình của bạn — không qua trung gian",
+    "dataModelBody": "Tự mang khóa hoặc mô hình cục bộ của riêng bạn. Tin nhắn, đầu ra terminal được chọn và nội dung trang đã kiểm tra đi thẳng từ máy bạn tới nhà cung cấp đã cấu hình — không bao giờ qua proxy hay lớp tính phí token của Asura — hoặc giữ 100% cục bộ với Ollama.",
     "dataSupportedNow": "**Hỗ trợ hiện tại:** {providers}.",
     "dataComingSoon": "Sắp hỗ trợ: {providersComingSoon}.",
     "dataMcpTitle": "Agent bên ngoài qua MCP cục bộ",
@@ -991,13 +991,13 @@
     "ai-agent": {
       "label": "Vận hành AI An toàn",
       "audience": "Đội ngũ dùng AI trên hệ thống thực",
-      "summary": "Chạy một AI Agent cùng tiến trình ngay trong terminal, trình duyệt định tuyến SSH, cơ sở dữ liệu và cluster — với phê duyệt chế độ Hỏi, giành lại bàn phím tức thì và kho thông tin xác thực.",
+      "summary": "Đưa AI Agent của riêng bạn vào ngay trong terminal, trình duyệt định tuyến SSH, cơ sở dữ liệu và cluster — không đội giá token, kèm phê duyệt chế độ Hỏi, giành lại bàn phím tức thì và kho thông tin xác thực.",
       "pageTitle": "Asura cho quy trình máy chủ và lập trình có AI hỗ trợ an toàn",
-      "description": "AI Agent tùy chọn chạy cùng tiến trình hoạt động trực tiếp trong terminal SSH thật, trình duyệt riêng, cơ sở dữ liệu và cluster Kubernetes — kèm lời nhắc phê duyệt tường minh, giành lại bàn phím tức thì, thông tin xác thực lưu trong kho và MCP cục bộ.",
+      "description": "Một agent chạy cùng tiến trình tùy chọn, tự mang AI của riêng bạn và không đội giá token, hoạt động trực tiếp trong terminal SSH thật, trình duyệt riêng, cơ sở dữ liệu và cluster Kubernetes — kèm lời nhắc phê duyệt tường minh, giành lại bàn phím tức thì, thông tin xác thực lưu trong kho và MCP localhost.",
       "hero": {
         "headline": "Một agent bạn",
         "emphasis": "luôn ngắt được ngay.",
-        "lede": "Điều tra bản triển khai lỗi bằng AI ngay trong cùng không gian làm việc. Rà soát thay đổi đề xuất ở chế độ Hỏi và giành lại terminal chỉ bằng một phím bấm.",
+        "lede": "Điều tra bản triển khai lỗi bằng AI của riêng bạn — khóa API, Copilot hoặc Ollama cục bộ, không bị chúng tôi đội giá token. Rà soát thay đổi đề xuất ở chế độ Hỏi và giành lại terminal chỉ bằng một phím bấm.",
         "alt": "AI Agent của Asura đang chờ phê duyệt mở fleet.example.dev trong trình duyệt nhúng bên cạnh một terminal SSH"
       },
       "comparisons": [
@@ -1010,8 +1010,8 @@
           "after": "Mọi thao tác thay đổi đều chờ bạn nhấp chuột ở chế độ Hỏi, agent chỉ dùng handle phiên và gõ phím sẽ giành lại terminal tức thì."
         },
         {
-          "before": "Trả tiền thêm cho một gói AI đóng kín khác hoặc đẩy nhật ký nhạy cảm đi qua proxy đám mây bên thứ ba.",
-          "after": "Dùng khóa API của riêng bạn, chạy 100% cục bộ với Ollama hoặc kết nối Claude Code hay Codex qua máy chủ MCP localhost tùy chọn."
+          "before": "Bị ép mua token AI bị đội giá hoặc thêm một gói đăng ký đóng kín khác đi qua proxy đám mây bên thứ ba.",
+          "after": "Tự mang khóa API hoặc gói sẵn có của bạn, chạy 100% cục bộ với Ollama, hoặc kết nối Claude Code hay Codex qua MCP localhost — chúng tôi không bao giờ bán lại token."
         }
       ],
       "examples": {
@@ -1039,8 +1039,8 @@
         },
         "models": {
           "label": "Mô hình & MCP",
-          "title": "Dùng mô hình của riêng bạn — hoặc kết nối Claude Code và Codex qua MCP cục bộ",
-          "scenario": "Dùng khóa nhà cung cấp sẵn có, chạy mô hình mở cục bộ qua Ollama, hoặc bật máy chủ MCP localhost tùy chọn của Asura để các agent lập trình bên ngoài có thể vận hành các bảng của bạn dưới đúng quy trình phê duyệt không gian làm việc.",
+          "title": "Tự mang AI của bạn — không đội giá token, hoặc kết nối Claude Code và Codex qua MCP",
+          "scenario": "Asura không bao giờ ép bạn mua token từ chúng tôi. Gắn khóa hoặc gói đăng ký nhà cung cấp sẵn có, chạy mô hình mở cục bộ qua Ollama, hoặc bật máy chủ MCP localhost tùy chọn của Asura để các agent lập trình bên ngoài vận hành các bảng của bạn dưới đúng quy trình phê duyệt không gian làm việc.",
           "points": [
             "Nhà cung cấp được hỗ trợ: {providers}.",
             "Máy chủ MCP localhost mặc định tắt; khi bật, agent bên ngoài kế thừa toàn bộ quyền, phê duyệt và nhật ký kiểm toán của Asura.",
@@ -1051,8 +1051,8 @@
       },
       "faqs": [
         {
-          "q": "Asura có gửi dữ liệu của tôi về máy chủ Terion Labs không?",
-          "a": "Không. Asura không có proxy AI lưu trữ trung gian và không có telemetry. Tin nhắn và ngữ cảnh chia sẻ chỉ đi từ máy tính của bạn tới nhà cung cấp mô hình bạn chọn — hoặc không bao giờ rời khỏi máy khi dùng Ollama."
+          "q": "Asura có bán token AI hay định tuyến dữ liệu của tôi qua máy chủ Terion Labs không?",
+          "a": "Không. Asura không tính phí token, không có proxy AI lưu trữ trung gian và không có telemetry. Tự mang khóa API, gói đăng ký hoặc mô hình Ollama cục bộ của bạn — tin nhắn và ngữ cảnh chia sẻ đi thẳng từ máy tính của bạn tới nhà cung cấp bạn chọn, hoặc không bao giờ rời khỏi máy khi dùng Ollama."
         },
         {
           "q": "Agent có thể đọc khóa SSH hay mật khẩu cơ sở dữ liệu của tôi không?",

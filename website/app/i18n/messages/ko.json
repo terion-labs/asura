@@ -24,7 +24,7 @@
     "download": "다운로드"
   },
   "footer": {
-    "tagline": "터미널, 서버, 개발자 도구를 하나로 통합한 네이티브 데스크톱 작업 공간.",
+    "tagline": "터미널, 서버, 개발자 도구를 하나로 통합한 네이티브 데스크톱 작업 공간 — 내 AI와 함께.",
     "useCasesHeading": "활용 사례",
     "productHeading": "제품",
     "projectHeading": "프로젝트",
@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "전체 다운로드",
     "titleEmbedded": "Asura 다운로드",
-    "lede": "무료 오픈 소스(AGPL-3.0-only). macOS 및 Linux용 초기 알파 버전을 제공하며 Windows 버전도 준비 중입니다.",
+    "lede": "무료 오픈 소스(AGPL-3.0-only) — 토큰 마진 없이 내 AI를 직접 연결하세요. macOS 및 Linux용 초기 알파 버전을 제공하며 Windows 버전도 준비 중입니다.",
     "macosSubtitle": "Apple silicon · macOS 13 이상",
     "downloadZip": ".zip 다운로드",
     "macosNote": "서명 및 공증 완료. 앱 내 자동 업데이트를 지원합니다.",
@@ -229,11 +229,11 @@
     }
   },
   "home": {
-    "metaTitle": "터미널, 서버, 개발 도구를 하나의 네이티브 앱에",
-    "metaDescription": "Ghostty 터미널, SSH 경로 지정 브라우저, 자동 tmux/Screen 세션 연속성, SQL 및 Redis 클라이언트, Docker, Kubernetes, 작업 공간별 VPN, 선택형 AI 에이전트를 결합한 빠른 네이티브 데스크톱 작업 공간. 서버 설치가 필요 없습니다.",
+    "metaTitle": "터미널, 서버, 개발 도구 — 내 AI와 함께",
+    "metaDescription": "Ghostty 터미널, SSH 경로 지정 브라우저, 자동 tmux/Screen 세션 연속성, SQL 및 Redis 클라이언트, Docker, Kubernetes, 작업 공간별 VPN, 그리고 토큰 마진 없이 내 AI를 연결하는 선택형 에이전트를 결합한 빠른 네이티브 데스크톱 작업 공간. 서버 설치가 필요 없습니다.",
     "heroHeadline1": "터미널, 서버, 데이터를",
-    "heroHeadline2": "하나의 네이티브 창에서.",
-    "heroLede": "자동 재연결 Ghostty 터미널, SSH 경로 브라우저, SQL 및 Redis 클라이언트, Docker, Kubernetes, 작업 공간별 VPN, 선택형 AI 에이전트까지 네이티브로 구현했습니다. 서버에는 아무것도 설치하지 않아도 됩니다.",
+    "heroHeadline2": "하나의 창에서, 내 AI와 함께.",
+    "heroLede": "자동 재연결 Ghostty 터미널, SSH 경로 브라우저, SQL 및 Redis 클라이언트, Docker, Kubernetes, 작업 공간별 VPN, 그리고 내 AI로 구동되는 선택형 에이전트까지 — 토큰 마진도, 서버 설치도 없는 네이티브 구현입니다.",
     "seeAllPanels": "10개 패널 모두 보기",
     "availOpenSource": "오픈 소스(AGPL-3.0)",
     "availEarlyAlpha": "초기 알파",
@@ -261,7 +261,7 @@
         "text": "노트북의 라우팅 테이블을 건드리지 않고 한 작업 공간에는 WireGuard, 다른 작업 공간에는 Tailscale이나 Cisco AnyConnect를 동시에 연결하세요. 작업 공간을 전용 영구 Linux VM 안에서 실행할 수도 있습니다."
       }
     ],
-    "engineeringStrip": "**.NET 10**, **Avalonia**, **libghostty-vt**, **Chromium**으로 네이티브 구축 — Electron 없음, Node.js 사이드카 없음, 텔레메트리 없음, [암호화된 로컬 저장소](security), **AGPL-3.0-only**.",
+    "engineeringStrip": "**.NET 10**, **Avalonia**, **libghostty-vt**, **Chromium**으로 네이티브 구축 — Electron 없음, Node.js 사이드카 없음, 텔레메트리 없음, 묶음 AI 과금 없음, [암호화된 로컬 저장소](security), **AGPL-3.0-only**.",
     "panelsTitle": "10개의 네이티브 도구. 하나의 호스트 선택기.",
     "panelsLede": "원하는 대로 패널을 도킹하고 분할한 뒤 화면으로 저장해 한 번의 클릭으로 다시 여세요. 어떤 패널이든 로컬 머신이나 SSH 서버에 바로 연결할 수 있습니다.",
     "panelsMore": "전체 스택 및 플랫폼 지원 보기",
@@ -312,7 +312,7 @@
     },
     "agentTitle": "도구 안에서 일하는 에이전트.",
     "agentEmphasis": "절대 몰래 행동하지 않습니다.",
-    "agentLede": "로컬 파일만 보는 에디터 사이드바와 달리 Asura의 인프로세스 에이전트는 이미 열어 둔 터미널, SSH 경로 브라우저, 데이터베이스, 클러스터 내부에서 엄격한 권한 제어 아래 작동합니다.",
+    "agentLede": "로컬 파일만 보는 에디터 사이드바나 자체 토큰 과금에 묶어 두는 도구와 달리, Asura의 인프로세스 에이전트는 이미 열어 둔 터미널, SSH 경로 브라우저, 데이터베이스, 클러스터 내부에서 내 AI로 엄격한 권한 제어 아래 작동합니다.",
     "agentShotAlt": "Asura Kubernetes 패널 옆에서 디플로이먼트 레플리카를 2개에서 3개로 확장하는 제안과 거부·한 번만 승인 버튼을 표시하는 AI 에이전트",
     "agentShotCaption": "묻기 모드의 실제 승인 카드: 정확한 대상과 변경 diff를 확인하고 클릭할 때까지 기다리며, 보안 비밀은 기본적으로 모델에 숨겨집니다.",
     "agentRows": [
@@ -325,8 +325,8 @@
         "body": "묻기 모드에서는 명령 실행, 파일 편집, SQL 쓰기, Kubernetes 변경 모두 승인을 기다립니다. Kubernetes와 데스크톱 동작은 기본값이 끔입니다. 터미널에서 아무 키나 누르면 즉시 입력 제어권을 되찾습니다."
       },
       {
-        "title": "내 키, 내 모델, 또는 완전히 끄기",
-        "body": "에이전트는 저장된 연결을 세션 핸들로만 다룹니다. Anthropic, OpenAI, Ollama, OpenRouter, GitHub Copilot을 연결하거나 localhost MCP로 외부 에이전트를 연동할 수 있고, AI를 아예 꺼 둘 수도 있습니다."
+        "title": "내 AI 직접 연결 — 토큰을 따로 살 필요 없음",
+        "body": "보유한 API 키, 구독, 로컬 Ollama 모델을 직접 사용하세요 — Asura는 토큰을 재판매하거나 중간에 끼어들지 않습니다. Anthropic, OpenAI, OpenRouter, GitHub Copilot을 연결하거나 localhost MCP로 외부 에이전트를 연동할 수 있고, AI를 끈 상태로 둘 수도 있습니다."
       }
     ],
     "agentMore": "권한, 보안 비밀, MCP 작동 방식 보기",
@@ -365,8 +365,8 @@
         "a": "서버에 접속하거나 고객사를 바꿀 때마다 작업 환경을 다시 조립할 필요가 없습니다. 하나의 SSH 연결이 터미널, 격리 브라우저, 데이터베이스 클라이언트, 파일, 프로세스 모니터를 함께 연결하고, 저장된 화면으로 전체 구성을 한 번에 다시 열며, 작업 공간별 VPN으로 고객사 네트워크와 쿠키를 완벽하게 분리합니다."
       },
       {
-        "q": "AI 없이도 Asura를 사용할 수 있나요?",
-        "a": "네. 터미널, SSH 경로 브라우저, 11개 데이터베이스 엔진, Redis, Docker, Kubernetes, Git, 파일, 모니터링, 세션 연속성, 작업 공간별 VPN까지 모든 패널이 AI 공급자를 전혀 설정하지 않아도 온전히 작동합니다."
+        "q": "Asura에서 AI 토큰을 구매해야 하나요, 아니면 AI를 꼭 써야 하나요?",
+        "a": "둘 다 아닙니다. Asura는 토큰을 판매하거나 AI 구독을 강요하지 않습니다. 보유한 API 키, GitHub Copilot, 로컬 Ollama 모델을 직접 연결하거나 AI를 전혀 설정하지 않아도 됩니다. 터미널, SSH 경로 브라우저, 11개 데이터베이스 엔진, Redis, Docker, Kubernetes, Git, 파일, 모니터링, 세션 연속성, 작업 공간별 VPN까지 모든 패널이 AI 없이도 온전히 작동합니다."
       },
       {
         "q": "현재 어떤 플랫폼을 지원하나요?",
@@ -545,9 +545,9 @@
   "ai": {
     "metaTitle": "AI 에이전트, 권한 및 개인정보 보호",
     "metaDescription": "명시적 승인, 즉각적인 키보드 제어권 회수, 자격 증명 금고를 갖추고 터미널, SSH 경로 브라우저, 데이터베이스, Kubernetes 클러스터 내부에서 동작하는 Asura의 선택형 인프로세스 AI 에이전트를 알아보세요.",
-    "heroHeadline": "내 도구 안의 AI,",
-    "heroEmphasis": "내가 정한 규칙대로.",
-    "heroLede": "선택형 에이전트가 터미널, 브라우저, 데이터베이스, 클러스터 안에서 함께 작업합니다. 원하는 공급자를 고르거나 Ollama로 로컬 모델을 실행하세요.",
+    "heroHeadline": "나만의 AI,",
+    "heroEmphasis": "내 도구 안에서.",
+    "heroLede": "보유한 API 키, 기존 공급자 요금제, 로컬 Ollama 모델을 그대로 연결하세요 — Asura는 토큰을 판매하거나 호스팅 프록시를 강요하지 않습니다. 선택형 에이전트가 터미널, 브라우저, 데이터베이스, 클러스터 안에서 함께 작업합니다.",
     "heroCta": "권한 비교하기",
     "topicsAria": "AI 주제",
     "topics": {
@@ -602,11 +602,11 @@
       }
     ],
     "dataTitle": "내 데이터는 어디로 가나요?",
-    "dataLede": "어떤 모델이나 외부 도구가 작업 공간 컨텍스트를 볼지 직접 선택합니다. Asura에는 호스팅 AI 프록시가 없으며 사용량 텔레메트리도 전송하지 않습니다.",
+    "dataLede": "모델 공급자에게 직접 결제하거나 Ollama로 로컬에서 무료로 실행하세요. Asura에는 호스팅 AI 프록시도, 토큰 마진도 없으며 사용량 텔레메트리도 전송하지 않습니다.",
     "dataLocalTitle": "내 컴퓨터에 머무는 데이터",
     "dataLocalBody": "에이전트는 데스크톱 앱 내부에서 실행됩니다. Asura는 저장된 자격 증명을 [자격 증명 금고](credentials)에 보관합니다. 다만 터미널에 출력된 보안 비밀은 모델과 공유하는 출력에 포함될 수 있습니다.",
-    "dataModelTitle": "내가 고른 모델에만 전송",
-    "dataModelBody": "메시지, 선택한 터미널 출력, 점검한 페이지 내용은 내 머신에서 설정한 공급자로 직접 전송되며 Ollama를 쓰면 100% 로컬에 머뭅니다.",
+    "dataModelTitle": "내 모델로 직통 연결 — 중개자 제로",
+    "dataModelBody": "내 키나 로컬 모델을 그대로 쓰세요. 메시지, 선택한 터미널 출력, 점검한 페이지 내용은 Asura 프록시나 토큰 과금 계층을 거치지 않고 내 머신에서 설정한 공급자로 직접 전송되며, Ollama를 쓰면 100% 로컬에 머뭅니다.",
     "dataSupportedNow": "**현재 지원:** {providers}.",
     "dataComingSoon": "지원 예정: {providersComingSoon}.",
     "dataMcpTitle": "localhost MCP를 통한 외부 에이전트 연동",
@@ -991,13 +991,13 @@
     "ai-agent": {
       "label": "안전한 AI 운영",
       "audience": "실제 시스템에서 AI를 활용하는 팀",
-      "summary": "터미널, SSH 경로 브라우저, 데이터베이스, 클러스터 안에서 동작하는 인프로세스 AI 에이전트. 묻기 모드 승인, 즉각적인 키보드 제어권 회수, 자격 증명 금고를 제공합니다.",
+      "summary": "토큰 마진 없이 내 AI 에이전트를 터미널, SSH 경로 브라우저, 데이터베이스, 클러스터 안에서 활용하세요 — 묻기 모드 승인, 즉각적인 키보드 제어권 회수, 자격 증명 금고를 제공합니다.",
       "pageTitle": "안전한 AI 지원 서버 및 개발 워크플로를 위한 Asura",
-      "description": "실제 SSH 터미널, 사설 브라우저, 데이터베이스, Kubernetes 클러스터 내부에서 동작하는 선택형 인프로세스 AI 에이전트. 명시적 승인 프롬프트, 즉각적인 키보드 제어권 회수, 금고 기반 자격 증명, localhost MCP 지원.",
+      "description": "토큰 마진 없이 내 AI를 연결해 실제 SSH 터미널, 사설 브라우저, 데이터베이스, Kubernetes 클러스터 내부에서 동작하는 선택형 인프로세스 에이전트 — 명시적 승인 프롬프트, 즉각적인 키보드 제어권 회수, 금고 기반 자격 증명, localhost MCP 지원.",
       "hero": {
         "headline": "언제든 멈출 수 있는",
         "emphasis": "AI 에이전트.",
-        "lede": "같은 작업 공간에서 AI와 함께 실패한 배포를 조사하세요. 묻기 모드에서 제안된 변경을 검토하고 키 한 번으로 터미널 제어권을 되찾으세요.",
+        "lede": "토큰 마진 없이 보유한 API 키, Copilot, 로컬 Ollama 등 내 AI로 실패한 배포를 조사하세요. 묻기 모드에서 제안된 변경을 검토하고 키 한 번으로 터미널 제어권을 되찾으세요.",
         "alt": "SSH 터미널 옆 내장 브라우저에서 fleet.example.dev를 열 승인을 기다리는 Asura AI 에이전트"
       },
       "comparisons": [
@@ -1010,8 +1010,8 @@
           "after": "변경 동작은 묻기 모드에서 클릭 승인을 기다리고, 에이전트는 세션 핸들만 사용하며, 타이핑하면 즉시 터미널을 되찾습니다."
         },
         {
-          "before": "또 다른 종속형 AI 구독을 결제하거나 민감한 로그를 서드파티 클라우드 프록시로 전송.",
-          "after": "보유한 API 키를 직접 연결하거나 Ollama로 100% 로컬 실행하고, 선택형 localhost MCP 서버로 Claude Code나 Codex를 연동하세요."
+          "before": "서드파티 클라우드 프록시를 통해 마진이 붙은 AI 토큰을 사거나 또 다른 종속형 구독을 강요받음.",
+          "after": "보유한 API 키나 기존 요금제를 연결하거나, Ollama로 100% 로컬 실행하거나, localhost MCP로 Claude Code나 Codex를 연동하세요 — 토큰은 절대 재판매하지 않습니다."
         }
       ],
       "examples": {
@@ -1039,8 +1039,8 @@
         },
         "models": {
           "label": "모델 및 MCP",
-          "title": "원하는 모델 연결 — 또는 localhost MCP로 Claude Code와 Codex 연동",
-          "scenario": "기존 공급자 키를 사용하거나 Ollama로 로컬 오픈 웨이트 모델을 실행하거나, Asura의 선택형 localhost MCP 서버를 켜 외부 코딩 에이전트가 동일한 작업 공간 승인 아래 패널을 조작하게 하세요.",
+          "title": "내 AI 직접 연결 — 토큰 마진 없음, 또는 MCP로 Claude Code와 Codex 연동",
+          "scenario": "Asura는 토큰 구매를 강요하지 않습니다. 기존 공급자 키나 구독을 연결하거나 Ollama로 로컬 오픈 웨이트 모델을 실행하거나, Asura의 선택형 localhost MCP 서버를 켜 외부 코딩 에이전트가 동일한 작업 공간 승인 아래 패널을 조작하게 하세요.",
           "points": [
             "지원 공급자: {providers}.",
             "localhost MCP 서버는 기본값이 꺼짐이며, 활성화하면 외부 에이전트도 Asura의 권한, 승인, 감사 기록을 그대로 따릅니다.",
@@ -1051,8 +1051,8 @@
       },
       "faqs": [
         {
-          "q": "Asura가 내 데이터를 Terion Labs 서버로 전송하나요?",
-          "a": "아니요. Asura에는 호스팅 AI 프록시도 텔레메트리도 없습니다. 메시지와 공유 컨텍스트는 내 컴퓨터에서 선택한 모델 공급자로만 전송되며 Ollama 사용 시 머신 밖으로 나가지 않습니다."
+          "q": "Asura가 AI 토큰을 판매하거나 내 데이터를 Terion Labs 서버로 경유하나요?",
+          "a": "아니요. Asura에는 토큰 과금도, 호스팅 AI 프록시도, 텔레메트리도 없습니다. 보유한 API 키, 구독, 로컬 Ollama 모델을 연결하면 메시지와 공유 컨텍스트가 내 컴퓨터에서 선택한 공급자로 직접 전송되며, Ollama 사용 시 머신 밖으로 나가지 않습니다."
         },
         {
           "q": "에이전트가 내 SSH 키나 데이터베이스 비밀번호를 읽을 수 있나요?",
